@@ -1914,9 +1914,6 @@ local Text_Stage = readonly({
   Stage_130163_Name = {
     Text = "Tổn thương não· sáu"
   },
-  Stage_130372_Name = {
-    Text = "Satoquya cấp độ dùng thử"
-  },
   Stage_130373_Name = {
     Text = "Màn chơi thử nghiệm của Saya"
   },
@@ -2841,7 +2838,7 @@ local Text_Stage = readonly({
     Text = "Lông Vũ·bốn"
   },
   Stage_141750_Desc = {
-    Text = "Ồ, mảnh vỡ nhỏ bé của thần linh, đấng cứu thế của Cađas, hy vọng của mọi sự hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn đến tận hôm nay, lòng bạn tràn đầy quyết tâm.\nĐược rồi, câu đó nói thế nào nhỉ...? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
+    Text = "Ồ, mảnh vỡ bé nhỏ của thần linh, đấng cứu thế của Cađas, niềm hy vọng của mọi hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn tới ngày hôm nay, trái tim bạn tràn đầy quyết tâm.\nĐược rồi, câu nói đó là gì nhỉ…? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
   },
   Stage_141750_Name = {
     Text = "Chìa Khóa· thứ ba"
@@ -2907,7 +2904,7 @@ local Text_Stage = readonly({
     Text = "Đôi Mắt· sáu"
   },
   Stage_141761_Desc = {
-    Text = "Ồ, mảnh vỡ nhỏ bé của thần linh, đấng cứu thế của Cađas, hy vọng của mọi sự hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn đến tận hôm nay, lòng bạn tràn đầy quyết tâm.\nĐược rồi, câu đó nói thế nào nhỉ...? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
+    Text = "Ồ, mảnh vỡ bé nhỏ của thần linh, đấng cứu thế của Cađas, niềm hy vọng của mọi hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn tới ngày hôm nay, trái tim bạn tràn đầy quyết tâm.\nĐược rồi, câu nói đó là gì nhỉ…? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
   },
   Stage_141761_Name = {
     Text = "Chìa Khóa· năm"
@@ -2949,7 +2946,7 @@ local Text_Stage = readonly({
     Text = "Gương·thứ hai"
   },
   Stage_141768_Desc = {
-    Text = "Ồ, mảnh vỡ nhỏ bé của thần linh, đấng cứu thế của Cađas, hy vọng của mọi sự hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn đến tận hôm nay, lòng bạn tràn đầy quyết tâm.\nĐược rồi, câu đó nói thế nào nhỉ...? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
+    Text = "Ồ, mảnh vỡ bé nhỏ của thần linh, đấng cứu thế của Cađas, niềm hy vọng của mọi hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn tới ngày hôm nay, trái tim bạn tràn đầy quyết tâm.\nĐược rồi, câu nói đó là gì nhỉ…? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
   },
   Stage_141768_Name = {
     Text = "Chìa Khóa· một trong"
@@ -2985,7 +2982,7 @@ local Text_Stage = readonly({
     Text = "Sợi Chỉ· một trong"
   },
   Stage_141774_Desc = {
-    Text = "Ồ, mảnh vỡ nhỏ bé của thần linh, đấng cứu thế của Cađas, hy vọng của mọi sự hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn đến tận hôm nay, lòng bạn tràn đầy quyết tâm.\nĐược rồi, câu đó nói thế nào nhỉ...? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
+    Text = "Ồ, mảnh vỡ bé nhỏ của thần linh, đấng cứu thế của Cađas, niềm hy vọng của mọi hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn tới ngày hôm nay, trái tim bạn tràn đầy quyết tâm.\nĐược rồi, câu nói đó là gì nhỉ…? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
   },
   Stage_141774_Name = {
     Text = "Chìa Khóa· sáu"
@@ -3009,7 +3006,7 @@ local Text_Stage = readonly({
     Text = "Vương Miện· thứ ba"
   },
   Stage_141778_Desc = {
-    Text = "Ồ, mảnh vỡ nhỏ bé của thần linh, đấng cứu thế của Cađas, hy vọng của mọi sự hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn đến tận hôm nay, lòng bạn tràn đầy quyết tâm.\nĐược rồi, câu đó nói thế nào nhỉ...? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
+    Text = "Ồ, mảnh vỡ bé nhỏ của thần linh, đấng cứu thế của Cađas, niềm hy vọng của mọi hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn tới ngày hôm nay, trái tim bạn tràn đầy quyết tâm.\nĐược rồi, câu nói đó là gì nhỉ…? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
   },
   Stage_141778_Name = {
     Text = "Chìa Khóa·Điên rồ"
@@ -3051,13 +3048,13 @@ local Text_Stage = readonly({
     Text = "Lông Vũ·thứ hai"
   },
   Stage_141785_Desc = {
-    Text = "Ồ, mảnh vỡ nhỏ bé của thần linh, đấng cứu thế của Cađas, hy vọng của mọi sự hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn đến tận hôm nay, lòng bạn tràn đầy quyết tâm.\nĐược rồi, câu đó nói thế nào nhỉ...? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
+    Text = "Ồ, mảnh vỡ bé nhỏ của thần linh, đấng cứu thế của Cađas, niềm hy vọng của mọi hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn tới ngày hôm nay, trái tim bạn tràn đầy quyết tâm.\nĐược rồi, câu nói đó là gì nhỉ…? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
   },
   Stage_141785_Name = {
     Text = "Chìa Khóa·bốn"
   },
   Stage_141786_Desc = {
-    Text = "Ồ, mảnh vỡ nhỏ bé của thần linh, đấng cứu thế của Cađas, hy vọng của mọi sự hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn đến tận hôm nay, lòng bạn tràn đầy quyết tâm.\nĐược rồi, câu đó nói thế nào nhỉ...? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
+    Text = "Ồ, mảnh vỡ bé nhỏ của thần linh, đấng cứu thế của Cađas, niềm hy vọng của mọi hủy diệt, sự tái sinh trong mọi tuyệt cảnh, người giữ bí mật duy nhất của Misaque.\nBạn nắm chặt chiếc chìa khóa đã đồng hành cùng bạn tới ngày hôm nay, trái tim bạn tràn đầy quyết tâm.\nĐược rồi, câu nói đó là gì nhỉ…? Nguyện chìa khóa bạc dẫn đường cho chúng ta!"
   },
   Stage_141786_Name = {
     Text = "Chìa Khóa·thứ hai"
@@ -3837,426 +3834,6 @@ local Text_Stage = readonly({
   Stage_146355_Name = {
     Text = "Đại Mộng"
   },
-  Stage_146724_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146724_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146725_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146725_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146726_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146726_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146727_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146727_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146728_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146728_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146729_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146729_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146730_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146730_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146731_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146731_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146732_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146732_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146733_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146733_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146734_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146734_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146735_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146735_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146736_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146736_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146737_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146737_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146738_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146738_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146739_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146739_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146740_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146740_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146741_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146741_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146742_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146742_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146743_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146743_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146744_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146744_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146745_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146745_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146746_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146746_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146747_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146747_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146748_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146748_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146749_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146749_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146750_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146750_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146751_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146751_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146752_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146752_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146753_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146753_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146754_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146754_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146755_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146755_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146756_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146756_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146757_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146757_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146758_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146758_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146759_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146759_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146760_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146760_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146761_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146761_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146762_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146762_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146763_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146763_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146764_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146764_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146765_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146765_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146766_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146766_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146767_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146767_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146768_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146768_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146769_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146769_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146770_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146770_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146771_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146771_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146772_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146772_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146773_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146773_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146774_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146774_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146775_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146775_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146776_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146776_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146777_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146777_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146778_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146778_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146779_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146779_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146780_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146780_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146781_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146781_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146782_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146782_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146783_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146783_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146784_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146784_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146785_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146785_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146786_Desc = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146786_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Stage_146928_Desc = {
-    Text = "Công chúa lâm nạn được hiệp sĩ giải cứu, đây là câu chuyện truyền thống ai ai cũng biết."
-  },
-  Stage_146928_Name = {
-    Text = "Công chúa"
-  },
-  Stage_146929_Desc = {
-    Text = "Rồng thức giấc, hận thù một lần nữa trỗi dậy. Hơi thở của dã thú phun trào từ trong đá, nọc độc chiến tranh bùng cháy dữ dội, đến nay vẫn chưa tắt.\nMặt đất vang lên tiếng sấm rền."
-  },
-  Stage_146929_Name = {
-    Text = "Hang Rồng"
-  },
-  Stage_146930_Desc = {
-    Text = "Hiệp sĩ bước lên con đường xa lạ, đi qua những cánh đồng hoang vu và đồi núi, chỉ có bóng mình làm bạn đồng hành.\nCó lẽ chàng đã chết từ lâu, nhưng không ai làm chứng, nên cũng đành quên đi.\nThế giới im lặng đến vậy."
-  },
-  Stage_146930_Name = {
-    Text = "Mộ Phần"
-  },
-  Stage_146931_Desc = {
-    Text = "Mưa lớn đổ xuống mặt đất suốt bốn mươi ngày đêm, chúng ta không thể tiếp tục, nhưng chúng ta vẫn sẽ tiếp tục."
-  },
-  Stage_146931_Name = {
-    Text = "Đảo Táo"
-  },
-  Stage_146932_Desc = {
-    Text = "Rồng thức giấc, hận thù một lần nữa trỗi dậy. Hơi thở của dã thú phun trào từ trong đá, nọc độc chiến tranh bùng cháy dữ dội, đến nay vẫn chưa tắt.\nMặt đất vang lên tiếng sấm rền."
-  },
-  Stage_146932_Name = {
-    Text = "Hang Rồng"
-  },
-  Stage_146933_Desc = {
-    Text = "Đó là rễ và hoa của vườn thiên đường, là vương miện của mọi ước nguyện trần thế, sự sung túc không bao giờ cạn kiệt.\nHãy uống cạn chén rượu đi, ngươi sẽ thấy điều mình khao khát nhất."
-  },
-  Stage_146933_Name = {
-    Text = "Chén Thánh"
-  },
-  Stage_146934_Desc = {
-    Text = "Rồng thức giấc, hận thù một lần nữa trỗi dậy. Hơi thở của dã thú phun trào từ trong đá, nọc độc chiến tranh bùng cháy dữ dội, đến nay vẫn chưa tắt.\nMặt đất vang lên tiếng sấm rền."
-  },
-  Stage_146934_Name = {
-    Text = "Hang Rồng"
-  },
   Stage_147302_Desc = {
     Text = "Văn bản tạm thời"
   },
@@ -4611,8 +4188,2690 @@ local Text_Stage = readonly({
   Stage_148358_Name = {
     Text = "Tàu hỏa hạnh phúc lao nhanh·khó khăn"
   },
+  Stage_148700_Desc = {
+    Text = "Đất trời bao la vô tận, hành trình cũng chẳng có điểm dừng.\nĐiều may mắn duy nhất là, trên cánh đồng hoang vắng này, không chỉ có một người lẻ loi độc hành."
+  },
+  Stage_148700_Name = {
+    Text = "Tận cùng hoang nguyên· sáu"
+  },
+  Stage_148701_Desc = {
+    Text = "Đất trời bao la vô tận, hành trình cũng chẳng có điểm dừng.\nĐiều may mắn duy nhất là, trên cánh đồng hoang vắng này, không chỉ có một người lẻ loi độc hành."
+  },
+  Stage_148701_Name = {
+    Text = "Tận cùng hoang nguyên·bốn"
+  },
+  Stage_148702_Desc = {
+    Text = "Bạn có còn nhớ mình đã vứt bỏ ước nguyện và lời hẹn ước thời thơ ấu ở góc nào không?\nSự đến muộn vẫn có ý nghĩa, ít nhất là, đối với trái tim ấy."
+  },
+  Stage_148702_Name = {
+    Text = "Lời Hẹn Chưa Đến· sáu"
+  },
+  Stage_148703_Desc = {
+    Text = "Máu thịt thối rữa nơi đất hoang, xác thân mặc cho kền kền rỉa thịt, từng là người yêu của ai, và là con của ai?\nAnh nhắm mắt lại, tự nhủ đừng nghĩ về điều đó nữa.\nĐó vốn là câu hỏi đã có sẵn câu trả lời rõ ràng, một câu hỏi vô nghĩa."
+  },
+  Stage_148703_Name = {
+    Text = "Xương khô sau cuộc chiến· một trong"
+  },
+  Stage_148704_Desc = {
+    Text = "Nhiều khi, không phải số phận tìm đến bạn, mà là bạn đã lựa chọn số phận."
+  },
+  Stage_148704_Name = {
+    Text = "Vị trí nguy hiểm·Điên rồ"
+  },
+  Stage_148705_Desc = {
+    Text = "Nhiều khi, không phải số phận tìm đến bạn, mà là bạn đã lựa chọn số phận."
+  },
+  Stage_148705_Name = {
+    Text = "Vị trí nguy hiểm· thứ ba"
+  },
+  Stage_148706_Desc = {
+    Text = "Rồng thức giấc, hận thù một lần nữa trỗi dậy. Hơi thở của dã thú phun trào từ trong đá, nọc độc chiến tranh bùng cháy dữ dội, đến nay vẫn chưa tắt.\nMặt đất vang lên tiếng sấm rền."
+  },
+  Stage_148706_Name = {
+    Text = "Hang Rồng"
+  },
+  Stage_148707_Desc = {
+    Text = "Đất trời bao la vô tận, hành trình cũng chẳng có điểm dừng.\nĐiều may mắn duy nhất là, trên cánh đồng hoang vắng này, không chỉ có một người lẻ loi độc hành."
+  },
+  Stage_148707_Name = {
+    Text = "Tận cùng hoang nguyên·thứ hai"
+  },
+  Stage_148708_Desc = {
+    Text = "Hỡi người anh hùng, vượt muôn ngàn gian khổ đến trước tòa tháp, khi tiếng tù và vang lên, lại chẳng hay biết phía trước sẽ là chiến thắng hay diệt vong."
+  },
+  Stage_148708_Name = {
+    Text = "Tháp Bóng Tối· năm"
+  },
+  Stage_148709_Desc = {
+    Text = "Bạn có còn nhớ mình đã vứt bỏ ước nguyện và lời hẹn ước thời thơ ấu ở góc nào không?\nSự đến muộn vẫn có ý nghĩa, ít nhất là, đối với trái tim ấy."
+  },
+  Stage_148709_Name = {
+    Text = "Cuộc hẹn chưa đến·thứ hai"
+  },
+  Stage_148710_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_148710_Name = {
+    Text = "Về Với Ánh Sáng· một trong"
+  },
+  Stage_148711_Desc = {
+    Text = "Luôn bầu bạn, không bao giờ phản bội, nó là người bạn và kẻ thù tốt nhất của bạn.\nBạn vĩnh viễn không thể thoát khỏi nó, từ lúc sinh ra, cho đến khi chết đi.\nNó là cái bóng của bạn."
+  },
+  Stage_148711_Name = {
+    Text = "Cám dỗ của yêu ảnh· sáu"
+  },
+  Stage_148712_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_148712_Name = {
+    Text = "Kỵ Sĩ Vô Hình· sáu"
+  },
+  Stage_148713_Desc = {
+    Text = "Đất trời bao la vô tận, hành trình cũng chẳng có điểm dừng.\nĐiều may mắn duy nhất là, trên cánh đồng hoang vắng này, không chỉ có một người lẻ loi độc hành."
+  },
+  Stage_148713_Name = {
+    Text = "Tận cùng hoang nguyên· thứ ba"
+  },
+  Stage_148714_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_148714_Name = {
+    Text = "Kỵ Sĩ Vô Hình· năm"
+  },
+  Stage_148716_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_148716_Name = {
+    Text = "Về Với Ánh Sáng· thứ ba"
+  },
+  Stage_148717_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_148717_Name = {
+    Text = "Về Với Ánh Sáng·bốn"
+  },
+  Stage_148718_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_148718_Name = {
+    Text = "Kỵ Sĩ Vô Hình· một trong"
+  },
+  Stage_148719_Desc = {
+    Text = "Hiệp sĩ bước lên con đường xa lạ, đi qua những cánh đồng hoang vu và đồi núi, chỉ có bóng mình làm bạn đồng hành.\nCó lẽ chàng đã chết từ lâu, nhưng không ai làm chứng, nên cũng đành quên đi.\nThế giới im lặng đến vậy."
+  },
+  Stage_148719_Name = {
+    Text = "Mộ Phần"
+  },
+  Stage_148720_Desc = {
+    Text = "Bạn có còn nhớ mình đã vứt bỏ ước nguyện và lời hẹn ước thời thơ ấu ở góc nào không?\nSự đến muộn vẫn có ý nghĩa, ít nhất là, đối với trái tim ấy."
+  },
+  Stage_148720_Name = {
+    Text = "Lời Hẹn Chưa Đến· năm"
+  },
+  Stage_148721_Desc = {
+    Text = "Máu thịt thối rữa nơi đất hoang, xác thân mặc cho kền kền rỉa thịt, từng là người yêu của ai, và là con của ai?\nAnh nhắm mắt lại, tự nhủ đừng nghĩ về điều đó nữa.\nĐó vốn là câu hỏi đã có sẵn câu trả lời rõ ràng, một câu hỏi vô nghĩa."
+  },
+  Stage_148721_Name = {
+    Text = "Hài cốt sau trận chiến· sáu"
+  },
+  Stage_148722_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_148722_Name = {
+    Text = "Kỵ Sĩ Vô Hình· thứ ba"
+  },
+  Stage_148724_Desc = {
+    Text = "Bạn có thể tự do lựa chọn đối tượng để tin thờ, thần linh hay ác quỷ.\nChỉ đến khi sự sa ngã ập tới, nhiều người mới nhận ra:\nThiên thần chỉ biết cúi nhìn chúng sinh, còn ác quỷ lại thường kề vai sát cánh cùng bạn."
+  },
+  Stage_148724_Name = {
+    Text = "Hành hương về oán hận· thứ ba"
+  },
+  Stage_148725_Desc = {
+    Text = "Máu thịt thối rữa nơi đất hoang, xác thân mặc cho kền kền rỉa thịt, từng là người yêu của ai, và là con của ai?\nAnh nhắm mắt lại, tự nhủ đừng nghĩ về điều đó nữa.\nĐó vốn là câu hỏi đã có sẵn câu trả lời rõ ràng, một câu hỏi vô nghĩa."
+  },
+  Stage_148725_Name = {
+    Text = "Hài cốt sau trận chiến·Điên rồ"
+  },
+  Stage_148726_Desc = {
+    Text = "Bạn có thể tự do lựa chọn đối tượng để tin thờ, thần linh hay ác quỷ.\nChỉ đến khi sự sa ngã ập tới, nhiều người mới nhận ra:\nThiên thần chỉ biết cúi nhìn chúng sinh, còn ác quỷ lại thường kề vai sát cánh cùng bạn."
+  },
+  Stage_148726_Name = {
+    Text = "Hành hương về oán hận· sáu"
+  },
+  Stage_148727_Desc = {
+    Text = "Luôn bầu bạn, không bao giờ phản bội, nó là người bạn và kẻ thù tốt nhất của bạn.\nBạn vĩnh viễn không thể thoát khỏi nó, từ lúc sinh ra, cho đến khi chết đi.\nNó là cái bóng của bạn."
+  },
+  Stage_148727_Name = {
+    Text = "Cám dỗ của yêu ảnh·bốn"
+  },
+  Stage_148728_Desc = {
+    Text = "Luôn bầu bạn, không bao giờ phản bội, nó là người bạn và kẻ thù tốt nhất của bạn.\nBạn vĩnh viễn không thể thoát khỏi nó, từ lúc sinh ra, cho đến khi chết đi.\nNó là cái bóng của bạn."
+  },
+  Stage_148728_Name = {
+    Text = "Cám dỗ của yêu ảnh·Điên rồ"
+  },
+  Stage_148729_Desc = {
+    Text = "Bạn có còn nhớ mình đã vứt bỏ ước nguyện và lời hẹn ước thời thơ ấu ở góc nào không?\nSự đến muộn vẫn có ý nghĩa, ít nhất là, đối với trái tim ấy."
+  },
+  Stage_148729_Name = {
+    Text = "Cuộc hẹn chưa đến· một trong"
+  },
+  Stage_148730_Desc = {
+    Text = "Hỡi người anh hùng, vượt muôn ngàn gian khổ đến trước tòa tháp, khi tiếng tù và vang lên, lại chẳng hay biết phía trước sẽ là chiến thắng hay diệt vong."
+  },
+  Stage_148730_Name = {
+    Text = "Tháp Bóng Tối· một trong"
+  },
+  Stage_148731_Desc = {
+    Text = "Hỡi người anh hùng, vượt muôn ngàn gian khổ đến trước tòa tháp, khi tiếng tù và vang lên, lại chẳng hay biết phía trước sẽ là chiến thắng hay diệt vong."
+  },
+  Stage_148731_Name = {
+    Text = "Tháp Bóng Tối· thứ ba"
+  },
   Stage_148732_Name = {
-    Text = "Bội Thề·Màn chơi thử Orci"
+    Text = "Ải chơi thử Ogier: Tử Thệ"
+  },
+  Stage_148733_Desc = {
+    Text = "Bạn có thể tự do lựa chọn đối tượng để tin thờ, thần linh hay ác quỷ.\nChỉ đến khi sự sa ngã ập tới, nhiều người mới nhận ra:\nThiên thần chỉ biết cúi nhìn chúng sinh, còn ác quỷ lại thường kề vai sát cánh cùng bạn."
+  },
+  Stage_148733_Name = {
+    Text = "Hành hương về oán hận·thứ hai"
+  },
+  Stage_148734_Desc = {
+    Text = "Hỡi người anh hùng, vượt muôn ngàn gian khổ đến trước tòa tháp, khi tiếng tù và vang lên, lại chẳng hay biết phía trước sẽ là chiến thắng hay diệt vong."
+  },
+  Stage_148734_Name = {
+    Text = "Tháp Bóng Tối·Điên rồ"
+  },
+  Stage_148735_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_148735_Name = {
+    Text = "Về Với Ánh Sáng· năm"
+  },
+  Stage_148736_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_148736_Name = {
+    Text = "Kỵ Sĩ Vô Hình·bốn"
+  },
+  Stage_148737_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_148737_Name = {
+    Text = "Kỵ Sĩ Vô Hình·Điên rồ"
+  },
+  Stage_148738_Desc = {
+    Text = "Hỡi người anh hùng, vượt muôn ngàn gian khổ đến trước tòa tháp, khi tiếng tù và vang lên, lại chẳng hay biết phía trước sẽ là chiến thắng hay diệt vong."
+  },
+  Stage_148738_Name = {
+    Text = "Tháp Bóng Tối·bốn"
+  },
+  Stage_148739_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_148739_Name = {
+    Text = "Kỵ Sĩ Vô Hình·thứ hai"
+  },
+  Stage_148740_Desc = {
+    Text = "Mưa lớn đổ xuống mặt đất suốt bốn mươi ngày đêm, chúng ta không thể tiếp tục, nhưng chúng ta vẫn sẽ tiếp tục."
+  },
+  Stage_148740_Name = {
+    Text = "Viễn Chinh"
+  },
+  Stage_148741_Desc = {
+    Text = "Rồng thức giấc, hận thù một lần nữa trỗi dậy. Hơi thở của dã thú phun trào từ trong đá, nọc độc chiến tranh bùng cháy dữ dội, đến nay vẫn chưa tắt.\nMặt đất vang lên tiếng sấm rền."
+  },
+  Stage_148741_Name = {
+    Text = "Hang Rồng"
+  },
+  Stage_148742_Desc = {
+    Text = "Hỡi người anh hùng, vượt muôn ngàn gian khổ đến trước tòa tháp, khi tiếng tù và vang lên, lại chẳng hay biết phía trước sẽ là chiến thắng hay diệt vong."
+  },
+  Stage_148742_Name = {
+    Text = "Tháp Bóng Tối· sáu"
+  },
+  Stage_148743_Desc = {
+    Text = "Bạn có còn nhớ mình đã vứt bỏ ước nguyện và lời hẹn ước thời thơ ấu ở góc nào không?\nSự đến muộn vẫn có ý nghĩa, ít nhất là, đối với trái tim ấy."
+  },
+  Stage_148743_Name = {
+    Text = "Lời Hẹn Chưa Đến· thứ ba"
+  },
+  Stage_148744_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_148744_Name = {
+    Text = "Về Với Ánh Sáng·Điên rồ"
+  },
+  Stage_148745_Desc = {
+    Text = "Bạn có còn nhớ mình đã vứt bỏ ước nguyện và lời hẹn ước thời thơ ấu ở góc nào không?\nSự đến muộn vẫn có ý nghĩa, ít nhất là, đối với trái tim ấy."
+  },
+  Stage_148745_Name = {
+    Text = "Lời Hẹn Chưa Đến·bốn"
+  },
+  Stage_148746_Desc = {
+    Text = "Bạn có thể tự do lựa chọn đối tượng để tin thờ, thần linh hay ác quỷ.\nChỉ đến khi sự sa ngã ập tới, nhiều người mới nhận ra:\nThiên thần chỉ biết cúi nhìn chúng sinh, còn ác quỷ lại thường kề vai sát cánh cùng bạn."
+  },
+  Stage_148746_Name = {
+    Text = "Hành hương về oán hận·Điên rồ"
+  },
+  Stage_148747_Desc = {
+    Text = "Bạn có còn nhớ mình đã vứt bỏ ước nguyện và lời hẹn ước thời thơ ấu ở góc nào không?\nSự đến muộn vẫn có ý nghĩa, ít nhất là, đối với trái tim ấy."
+  },
+  Stage_148747_Name = {
+    Text = "Lời Hẹn Chưa Đến·Điên rồ"
+  },
+  Stage_148748_Desc = {
+    Text = "Luôn bầu bạn, không bao giờ phản bội, nó là người bạn và kẻ thù tốt nhất của bạn.\nBạn vĩnh viễn không thể thoát khỏi nó, từ lúc sinh ra, cho đến khi chết đi.\nNó là cái bóng của bạn."
+  },
+  Stage_148748_Name = {
+    Text = "Cám dỗ của yêu ảnh·thứ hai"
+  },
+  Stage_148749_Desc = {
+    Text = "Nhiều khi, không phải số phận tìm đến bạn, mà là bạn đã lựa chọn số phận."
+  },
+  Stage_148749_Name = {
+    Text = "Vị trí nguy hiểm· một trong"
+  },
+  Stage_148750_Desc = {
+    Text = "Luôn bầu bạn, không bao giờ phản bội, nó là người bạn và kẻ thù tốt nhất của bạn.\nBạn vĩnh viễn không thể thoát khỏi nó, từ lúc sinh ra, cho đến khi chết đi.\nNó là cái bóng của bạn."
+  },
+  Stage_148750_Name = {
+    Text = "Cám dỗ của yêu ảnh· thứ ba"
+  },
+  Stage_148751_Desc = {
+    Text = "Nhiều khi, không phải số phận tìm đến bạn, mà là bạn đã lựa chọn số phận."
+  },
+  Stage_148751_Name = {
+    Text = "Vị trí nguy hiểm· năm"
+  },
+  Stage_148752_Desc = {
+    Text = "Đó là rễ và hoa của vườn thiên đường, là vương miện của mọi ước nguyện trần thế, sự sung túc không bao giờ cạn kiệt.\nHãy uống cạn chén rượu đi, ngươi sẽ thấy điều mình khao khát nhất."
+  },
+  Stage_148752_Name = {
+    Text = "Chén Thánh"
+  },
+  Stage_148753_Desc = {
+    Text = "Máu thịt thối rữa nơi đất hoang, xác thân mặc cho kền kền rỉa thịt, từng là người yêu của ai, và là con của ai?\nAnh nhắm mắt lại, tự nhủ đừng nghĩ về điều đó nữa.\nĐó vốn là câu hỏi đã có sẵn câu trả lời rõ ràng, một câu hỏi vô nghĩa."
+  },
+  Stage_148753_Name = {
+    Text = "Xương khô sau cuộc chiến·thứ hai"
+  },
+  Stage_148754_Desc = {
+    Text = "Luôn bầu bạn, không bao giờ phản bội, nó là người bạn và kẻ thù tốt nhất của bạn.\nBạn vĩnh viễn không thể thoát khỏi nó, từ lúc sinh ra, cho đến khi chết đi.\nNó là cái bóng của bạn."
+  },
+  Stage_148754_Name = {
+    Text = "Cám dỗ của yêu ảnh· một trong"
+  },
+  Stage_148755_Desc = {
+    Text = "Luôn bầu bạn, không bao giờ phản bội, nó là người bạn và kẻ thù tốt nhất của bạn.\nBạn vĩnh viễn không thể thoát khỏi nó, từ lúc sinh ra, cho đến khi chết đi.\nNó là cái bóng của bạn."
+  },
+  Stage_148755_Name = {
+    Text = "Cám dỗ của yêu ảnh· năm"
+  },
+  Stage_148756_Desc = {
+    Text = "Máu thịt thối rữa nơi đất hoang, xác thân mặc cho kền kền rỉa thịt, từng là người yêu của ai, và là con của ai?\nAnh nhắm mắt lại, tự nhủ đừng nghĩ về điều đó nữa.\nĐó vốn là câu hỏi đã có sẵn câu trả lời rõ ràng, một câu hỏi vô nghĩa."
+  },
+  Stage_148756_Name = {
+    Text = "Hài cốt sau trận chiến· năm"
+  },
+  Stage_148757_Desc = {
+    Text = "Đất trời bao la vô tận, hành trình cũng chẳng có điểm dừng.\nĐiều may mắn duy nhất là, trên cánh đồng hoang vắng này, không chỉ có một người lẻ loi độc hành."
+  },
+  Stage_148757_Name = {
+    Text = "Tận cùng hoang nguyên·Điên rồ"
+  },
+  Stage_148758_Desc = {
+    Text = "Hỡi người anh hùng, vượt muôn ngàn gian khổ đến trước tòa tháp, khi tiếng tù và vang lên, lại chẳng hay biết phía trước sẽ là chiến thắng hay diệt vong."
+  },
+  Stage_148758_Name = {
+    Text = "Tháp Bóng Tối·thứ hai"
+  },
+  Stage_148759_Desc = {
+    Text = "Máu thịt thối rữa nơi đất hoang, xác thân mặc cho kền kền rỉa thịt, từng là người yêu của ai, và là con của ai?\nAnh nhắm mắt lại, tự nhủ đừng nghĩ về điều đó nữa.\nĐó vốn là câu hỏi đã có sẵn câu trả lời rõ ràng, một câu hỏi vô nghĩa."
+  },
+  Stage_148759_Name = {
+    Text = "Hài cốt sau trận chiến·bốn"
+  },
+  Stage_148760_Desc = {
+    Text = "Nhiều khi, không phải số phận tìm đến bạn, mà là bạn đã lựa chọn số phận."
+  },
+  Stage_148760_Name = {
+    Text = "Vị trí nguy hiểm·thứ hai"
+  },
+  Stage_148761_Desc = {
+    Text = "Bạn có thể tự do lựa chọn đối tượng để tin thờ, thần linh hay ác quỷ.\nChỉ đến khi sự sa ngã ập tới, nhiều người mới nhận ra:\nThiên thần chỉ biết cúi nhìn chúng sinh, còn ác quỷ lại thường kề vai sát cánh cùng bạn."
+  },
+  Stage_148761_Name = {
+    Text = "Hành hương về oán hận·bốn"
+  },
+  Stage_148762_Desc = {
+    Text = "Nhiều khi, không phải số phận tìm đến bạn, mà là bạn đã lựa chọn số phận."
+  },
+  Stage_148762_Name = {
+    Text = "Vị trí nguy hiểm·bốn"
+  },
+  Stage_148763_Desc = {
+    Text = "Đất trời bao la vô tận, hành trình cũng chẳng có điểm dừng.\nĐiều may mắn duy nhất là, trên cánh đồng hoang vắng này, không chỉ có một người lẻ loi độc hành."
+  },
+  Stage_148763_Name = {
+    Text = "Tận cùng hoang nguyên· năm"
+  },
+  Stage_148764_Desc = {
+    Text = "Nhiều khi, không phải số phận tìm đến bạn, mà là bạn đã lựa chọn số phận."
+  },
+  Stage_148764_Name = {
+    Text = "Vị trí nguy hiểm· sáu"
+  },
+  Stage_148765_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_148765_Name = {
+    Text = "Về Với Ánh Sáng·thứ hai"
+  },
+  Stage_148766_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_148766_Name = {
+    Text = "Về Với Ánh Sáng· sáu"
+  },
+  Stage_148767_Desc = {
+    Text = "Rồng thức giấc, hận thù một lần nữa trỗi dậy. Hơi thở của dã thú phun trào từ trong đá, nọc độc chiến tranh bùng cháy dữ dội, đến nay vẫn chưa tắt.\nMặt đất vang lên tiếng sấm rền."
+  },
+  Stage_148767_Name = {
+    Text = "Hang Rồng"
+  },
+  Stage_148768_Desc = {
+    Text = "Bạn có thể tự do lựa chọn đối tượng để tin thờ, thần linh hay ác quỷ.\nChỉ đến khi sự sa ngã ập tới, nhiều người mới nhận ra:\nThiên thần chỉ biết cúi nhìn chúng sinh, còn ác quỷ lại thường kề vai sát cánh cùng bạn."
+  },
+  Stage_148768_Name = {
+    Text = "Hành hương về oán hận· năm"
+  },
+  Stage_148769_Desc = {
+    Text = "Công chúa lâm nạn được hiệp sĩ giải cứu, đây là câu chuyện truyền thống ai ai cũng biết."
+  },
+  Stage_148769_Name = {
+    Text = "Công chúa"
+  },
+  Stage_148770_Desc = {
+    Text = "Bạn có thể tự do lựa chọn đối tượng để tin thờ, thần linh hay ác quỷ.\nChỉ đến khi sự sa ngã ập tới, nhiều người mới nhận ra:\nThiên thần chỉ biết cúi nhìn chúng sinh, còn ác quỷ lại thường kề vai sát cánh cùng bạn."
+  },
+  Stage_148770_Name = {
+    Text = "Hành hương về oán hận· một trong"
+  },
+  Stage_148771_Desc = {
+    Text = "Máu thịt thối rữa nơi đất hoang, xác thân mặc cho kền kền rỉa thịt, từng là người yêu của ai, và là con của ai?\nAnh nhắm mắt lại, tự nhủ đừng nghĩ về điều đó nữa.\nĐó vốn là câu hỏi đã có sẵn câu trả lời rõ ràng, một câu hỏi vô nghĩa."
+  },
+  Stage_148771_Name = {
+    Text = "Xương khô sau cuộc chiến· thứ ba"
+  },
+  Stage_148772_Desc = {
+    Text = "Đất trời bao la vô tận, hành trình cũng chẳng có điểm dừng.\nĐiều may mắn duy nhất là, trên cánh đồng hoang vắng này, không chỉ có một người lẻ loi độc hành."
+  },
+  Stage_148772_Name = {
+    Text = "Tận cùng hoang nguyên· một trong"
+  },
+  Stage_150901_Desc = {
+    Text = "Mô phỏng chiến đấu"
+  },
+  Stage_150901_Name = {
+    Text = "Thử nghiệm trận đánh mô phỏng"
+  },
+  Stage_150977_Desc = {
+    Text = "Chuyên dùng cho thử nghiệm nội bộ"
+  },
+  Stage_150977_Name = {
+    Text = "Môi trường thử nghiệm·Âm thanh ngẫu nhiên"
+  },
+  Stage_151420_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151420_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151421_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151421_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151422_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151422_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151423_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151423_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151424_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151424_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151425_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151425_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151426_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151426_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151427_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151427_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151428_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151428_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151429_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151429_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151430_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151430_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151431_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151431_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151432_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151432_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151433_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151433_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151434_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151434_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151435_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151435_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151436_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151436_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151437_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151437_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151438_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151438_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151439_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151439_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151440_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151440_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151441_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151441_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151442_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151442_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151443_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151443_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151444_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151444_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151445_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151445_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151446_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151446_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_151778_Desc = {
+    Text = "Hỡi những kẻ sát nhân đoàn kết, Trăng Đỏ đã lên cao, hãy mở mắt ra và xác nhận sự hiện diện của nhau.\nLiếm sạch máu trên móng vuốt, biến khu rừng yên bình này thành lò mổ của các ngươi.\nTrước khi bình minh ló dạng, các ngươi là chủ nhân tuyệt đối."
+  },
+  Stage_151778_Name = {
+    Text = "Sát Nhân·Điên rồ"
+  },
+  Stage_151779_Desc = {
+    Text = "Lặng lẽ thôi, thật lặng lẽ, đừng để những sinh linh nguy hiểm kia phát hiện ra nơi ẩn náu của bạn.\nNhà Tiên Tri là mạch sống của những dân lành; chỉ bạn mới có thể dò ra hơi thở của những kẻ sát nhân."
+  },
+  Stage_151779_Name = {
+    Text = "Tiên Tri·thứ ba"
+  },
+  Stage_151780_Desc = {
+    Text = "Đêm xuống rồi, những người chơi.\nCũng như ngoài đời, trong trò chơi, thân phận của người tham gia chưa bao giờ do chính họ quyết định."
+  },
+  Stage_151780_Name = {
+    Text = "Đêm Đến, Nhắm Mắt Lại·bốn"
+  },
+  Stage_151781_Desc = {
+    Text = "Hiệp sĩ đáng yêu. Hiệp sĩ mang theo chiếc khiên khổng lồ. Hiệp sĩ bị bóng tối xâm thực. Hiệp sĩ chỉ có thể bảo vệ một người.\nBạn có thể nhận ra Công Chúa Phù Thủy quan trọng nhất đối với mình giữa bóng tối lúc nửa đêm không?"
+  },
+  Stage_151781_Name = {
+    Text = "Bảo Vệ· năm"
+  },
+  Stage_151782_Desc = {
+    Text = "Hiệp sĩ đáng yêu. Hiệp sĩ mang theo chiếc khiên khổng lồ. Hiệp sĩ bị bóng tối xâm thực. Hiệp sĩ chỉ có thể bảo vệ một người.\nBạn có thể nhận ra Công Chúa Phù Thủy quan trọng nhất đối với mình giữa bóng tối lúc nửa đêm không?"
+  },
+  Stage_151782_Name = {
+    Text = "Bảo Vệ· thứ ba"
+  },
+  Stage_151783_Desc = {
+    Text = "Phù thủy, hãy mở mắt. Bạn có một lọ thuốc độc và một lọ thuốc giải, nhưng lưỡi dao của kẻ sát nhân đang kề trên đầu bạn; thuốc giải không thể cứu mạng chính bạn.\nĐây là thuốc độc của bạn, chỉ cần một giọt là đủ khiến người ta mất mạng.\nBạn sẽ đổ nó xuống núi sông chứ?"
+  },
+  Stage_151783_Name = {
+    Text = "Phù Thủy· một trong"
+  },
+  Stage_151784_Desc = {
+    Text = "Hỡi những kẻ sát nhân đoàn kết, Trăng Đỏ đã lên cao, hãy mở mắt ra và xác nhận sự hiện diện của nhau.\nLiếm sạch máu trên móng vuốt, biến khu rừng yên bình này thành lò mổ của các ngươi.\nTrước khi bình minh ló dạng, các ngươi là chủ nhân tuyệt đối."
+  },
+  Stage_151784_Name = {
+    Text = "Sát Nhân· một trong"
+  },
+  Stage_151785_Desc = {
+    Text = "Đêm xuống rồi, những người chơi.\nCũng như ngoài đời, trong trò chơi, thân phận của người tham gia chưa bao giờ do chính họ quyết định."
+  },
+  Stage_151785_Name = {
+    Text = "Đêm Đến, Nhắm Mắt Lại· năm"
+  },
+  Stage_151786_Desc = {
+    Text = "Lặng lẽ thôi, thật lặng lẽ, đừng để những sinh linh nguy hiểm kia phát hiện ra nơi ẩn náu của bạn.\nNhà Tiên Tri là mạch sống của những dân lành; chỉ bạn mới có thể dò ra hơi thở của những kẻ sát nhân."
+  },
+  Stage_151786_Name = {
+    Text = "Tiên Tri· năm"
+  },
+  Stage_151787_Desc = {
+    Text = "Có lẽ chúng ta sẽ không bao giờ gặp lại nhau.\nĐiều khiến nó trở nên vô cùng quý giá chính là khoảng thời gian chậm rãi trôi qua trong lúc chờ đợi."
+  },
+  Stage_151787_Name = {Text = "Thư"},
+  Stage_151788_Desc = {
+    Text = "Trong khu rừng tàn khốc nơi kẻ mạnh ăn thịt kẻ yếu này, ngoài tiếng súng vang lên lúc lâm chung, bạn chẳng còn gì cả."
+  },
+  Stage_151788_Name = {
+    Text = "Thợ Săn· một trong"
+  },
+  Stage_151789_Desc = {
+    Text = "Phù thủy, hãy mở mắt. Bạn có một lọ thuốc độc và một lọ thuốc giải, nhưng lưỡi dao của kẻ sát nhân đang kề trên đầu bạn; thuốc giải không thể cứu mạng chính bạn.\nĐây là thuốc độc của bạn, chỉ cần một giọt là đủ khiến người ta mất mạng.\nBạn sẽ đổ nó xuống núi sông chứ?"
+  },
+  Stage_151789_Name = {
+    Text = "Phù Thủy·Điên rồ"
+  },
+  Stage_151790_Desc = {
+    Text = "Hỡi những linh hồn thân yêu, hãy cùng nắm tay nhau.\nTrong bình minh mới, tất cả chúng ta sẽ trở về dòng sông hư vô, bước vào vòng luân hồi tiếp theo."
+  },
+  Stage_151790_Name = {
+    Text = "Bình Minh Hé Lộ· thứ ba"
+  },
+  Stage_151791_Desc = {
+    Text = "Hỡi những kẻ sát nhân đoàn kết, Trăng Đỏ đã lên cao, hãy mở mắt ra và xác nhận sự hiện diện của nhau.\nLiếm sạch máu trên móng vuốt, biến khu rừng yên bình này thành lò mổ của các ngươi.\nTrước khi bình minh ló dạng, các ngươi là chủ nhân tuyệt đối."
+  },
+  Stage_151791_Name = {
+    Text = "Sát Nhân·bốn"
+  },
+  Stage_151792_Desc = {
+    Text = "Lặng lẽ thôi, thật lặng lẽ, đừng để những sinh linh nguy hiểm kia phát hiện ra nơi ẩn náu của bạn.\nNhà Tiên Tri là mạch sống của những dân lành; chỉ bạn mới có thể dò ra hơi thở của những kẻ sát nhân."
+  },
+  Stage_151792_Name = {
+    Text = "Tiên Tri·bốn"
+  },
+  Stage_151793_Desc = {
+    Text = "Trong khu rừng tàn khốc nơi kẻ mạnh ăn thịt kẻ yếu này, ngoài tiếng súng vang lên lúc lâm chung, bạn chẳng còn gì cả."
+  },
+  Stage_151793_Name = {
+    Text = "Thợ Săn·Điên rồ"
+  },
+  Stage_151794_Desc = {
+    Text = "Đêm xuống rồi, những người chơi.\nCũng như ngoài đời, trong trò chơi, thân phận của người tham gia chưa bao giờ do chính họ quyết định."
+  },
+  Stage_151794_Name = {
+    Text = "Đêm Đến, Nhắm Mắt Lại· một trong"
+  },
+  Stage_151795_Desc = {
+    Text = "Lặng lẽ thôi, thật lặng lẽ, đừng để những sinh linh nguy hiểm kia phát hiện ra nơi ẩn náu của bạn.\nNhà Tiên Tri là mạch sống của những dân lành; chỉ bạn mới có thể dò ra hơi thở của những kẻ sát nhân."
+  },
+  Stage_151795_Name = {
+    Text = "Tiên Tri·thứ hai"
+  },
+  Stage_151796_Desc = {
+    Text = "Trong khu rừng tàn khốc nơi kẻ mạnh ăn thịt kẻ yếu này, ngoài tiếng súng vang lên lúc lâm chung, bạn chẳng còn gì cả."
+  },
+  Stage_151796_Name = {
+    Text = "Thợ Săn· sáu"
+  },
+  Stage_151797_Desc = {
+    Text = "Bạn nhìn chằm chằm vào chiếc mũ, chiếc mũ cũng nhìn chằm chằm vào bạn.\nNó nói: Gubble?\nNó không bao giờ thốt thêm lời nào nữa."
+  },
+  Stage_151797_Name = {Text = "Gulu Gulu"},
+  Stage_151798_Desc = {
+    Text = "Phù thủy, hãy mở mắt. Bạn có một lọ thuốc độc và một lọ thuốc giải, nhưng lưỡi dao của kẻ sát nhân đang kề trên đầu bạn; thuốc giải không thể cứu mạng chính bạn.\nĐây là thuốc độc của bạn, chỉ cần một giọt là đủ khiến người ta mất mạng.\nBạn sẽ đổ nó xuống núi sông chứ?"
+  },
+  Stage_151798_Name = {
+    Text = "Phù Thủy·bốn"
+  },
+  Stage_151799_Desc = {
+    Text = "Đôi khi, cô cảm thấy mình như một nguyên liệu hảo hạng được ướp trong tình yêu.\nCô tự nguyện sao? Cô không tự nguyện sao? Cô còn lựa chọn nào khác không?\nKhông ai biết đáp án cho câu hỏi này, kể cả Nhà Tiên Tri uyên bác nhất thế gian."
+  },
+  Stage_151799_Name = {
+    Text = "Tại Aquidan"
+  },
+  Stage_151800_Desc = {
+    Text = "Hiệp sĩ đáng yêu. Hiệp sĩ mang theo chiếc khiên khổng lồ. Hiệp sĩ bị bóng tối xâm thực. Hiệp sĩ chỉ có thể bảo vệ một người.\nBạn có thể nhận ra Công Chúa Phù Thủy quan trọng nhất đối với mình giữa bóng tối lúc nửa đêm không?"
+  },
+  Stage_151800_Name = {
+    Text = "Bảo Vệ·Điên rồ"
+  },
+  Stage_151801_Desc = {
+    Text = "Trong khu rừng tàn khốc nơi kẻ mạnh ăn thịt kẻ yếu này, ngoài tiếng súng vang lên lúc lâm chung, bạn chẳng còn gì cả."
+  },
+  Stage_151801_Name = {
+    Text = "Thợ Săn·bốn"
+  },
+  Stage_151802_Desc = {
+    Text = "Hỡi những linh hồn thân yêu, hãy cùng nắm tay nhau.\nTrong bình minh mới, tất cả chúng ta sẽ trở về dòng sông hư vô, bước vào vòng luân hồi tiếp theo."
+  },
+  Stage_151802_Name = {
+    Text = "Bình Minh Hé Lộ·Điên rồ"
+  },
+  Stage_151803_Desc = {
+    Text = "Hỡi những linh hồn thân yêu, hãy cùng nắm tay nhau.\nTrong bình minh mới, tất cả chúng ta sẽ trở về dòng sông hư vô, bước vào vòng luân hồi tiếp theo."
+  },
+  Stage_151803_Name = {
+    Text = "Bình Minh Hé Lộ·bốn"
+  },
+  Stage_151804_Desc = {
+    Text = "Đêm xuống rồi, những người chơi.\nCũng như ngoài đời, trong trò chơi, thân phận của người tham gia chưa bao giờ do chính họ quyết định."
+  },
+  Stage_151804_Name = {
+    Text = "Đêm Đến, Nhắm Mắt Lại·thứ ba"
+  },
+  Stage_151805_Desc = {
+    Text = "Đêm xuống rồi, những người chơi.\nCũng như ngoài đời, trong trò chơi, thân phận của người tham gia chưa bao giờ do chính họ quyết định."
+  },
+  Stage_151805_Name = {
+    Text = "Đêm Đến, Nhắm Mắt Lại· sáu"
+  },
+  Stage_151806_Name = {
+    Text = "Màn chơi dùng thử Vivian"
+  },
+  Stage_151807_Desc = {
+    Text = "Hỡi những kẻ sát nhân đoàn kết, Trăng Đỏ đã lên cao, hãy mở mắt ra và xác nhận sự hiện diện của nhau.\nLiếm sạch máu trên móng vuốt, biến khu rừng yên bình này thành lò mổ của các ngươi.\nTrước khi bình minh ló dạng, các ngươi là chủ nhân tuyệt đối."
+  },
+  Stage_151807_Name = {
+    Text = "Sát Nhân· sáu"
+  },
+  Stage_151808_Desc = {
+    Text = "Hiệp sĩ đáng yêu. Hiệp sĩ mang theo chiếc khiên khổng lồ. Hiệp sĩ bị bóng tối xâm thực. Hiệp sĩ chỉ có thể bảo vệ một người.\nBạn có thể nhận ra Công Chúa Phù Thủy quan trọng nhất đối với mình giữa bóng tối lúc nửa đêm không?"
+  },
+  Stage_151808_Name = {
+    Text = "Bảo Vệ·thứ hai"
+  },
+  Stage_151809_Desc = {
+    Text = "Hỡi những linh hồn thân yêu, hãy cùng nắm tay nhau.\nTrong bình minh mới, tất cả chúng ta sẽ trở về dòng sông hư vô, bước vào vòng luân hồi tiếp theo."
+  },
+  Stage_151809_Name = {
+    Text = "Bình Minh Hé Lộ· năm"
+  },
+  Stage_151810_Desc = {
+    Text = "Phù thủy, hãy mở mắt. Bạn có một lọ thuốc độc và một lọ thuốc giải, nhưng lưỡi dao của kẻ sát nhân đang kề trên đầu bạn; thuốc giải không thể cứu mạng chính bạn.\nĐây là thuốc độc của bạn, chỉ cần một giọt là đủ khiến người ta mất mạng.\nBạn sẽ đổ nó xuống núi sông chứ?"
+  },
+  Stage_151810_Name = {
+    Text = "Phù Thủy· sáu"
+  },
+  Stage_151811_Desc = {
+    Text = "Đêm xuống rồi, những người chơi.\nCũng như ngoài đời, trong trò chơi, thân phận của người tham gia chưa bao giờ do chính họ quyết định."
+  },
+  Stage_151811_Name = {
+    Text = "Đêm Đến, Nhắm Mắt Lại·Điên rồ"
+  },
+  Stage_151812_Desc = {
+    Text = "Sự đã rồi.\nĐiều quan trọng nhất là mau chóng ngủ một giấc thật ngon."
+  },
+  Stage_151812_Name = {Text = "Ngủ"},
+  Stage_151813_Desc = {
+    Text = "Đêm xuống rồi, những người chơi.\nCũng như ngoài đời, trong trò chơi, thân phận của người tham gia chưa bao giờ do chính họ quyết định."
+  },
+  Stage_151813_Name = {
+    Text = "Đêm Đến, Nhắm Mắt Lại·thứ hai"
+  },
+  Stage_151814_Desc = {
+    Text = "Hỡi những kẻ sát nhân đoàn kết, Trăng Đỏ đã lên cao, hãy mở mắt ra và xác nhận sự hiện diện của nhau.\nLiếm sạch máu trên móng vuốt, biến khu rừng yên bình này thành lò mổ của các ngươi.\nTrước khi bình minh ló dạng, các ngươi là chủ nhân tuyệt đối."
+  },
+  Stage_151814_Name = {
+    Text = "Sát Nhân·thứ hai"
+  },
+  Stage_151815_Desc = {
+    Text = "Hỡi những linh hồn thân yêu, hãy cùng nắm tay nhau.\nTrong bình minh mới, tất cả chúng ta sẽ trở về dòng sông hư vô, bước vào vòng luân hồi tiếp theo."
+  },
+  Stage_151815_Name = {
+    Text = "Bình Minh Hé Lộ· sáu"
+  },
+  Stage_151816_Desc = {
+    Text = "Trong khu rừng tàn khốc nơi kẻ mạnh ăn thịt kẻ yếu này, ngoài tiếng súng vang lên lúc lâm chung, bạn chẳng còn gì cả."
+  },
+  Stage_151816_Name = {
+    Text = "Thợ Săn· năm"
+  },
+  Stage_151817_Desc = {
+    Text = "Hỡi những kẻ sát nhân đoàn kết, Trăng Đỏ đã lên cao, hãy mở mắt ra và xác nhận sự hiện diện của nhau.\nLiếm sạch máu trên móng vuốt, biến khu rừng yên bình này thành lò mổ của các ngươi.\nTrước khi bình minh ló dạng, các ngươi là chủ nhân tuyệt đối."
+  },
+  Stage_151817_Name = {
+    Text = "Sát Nhân·thứ ba"
+  },
+  Stage_151818_Desc = {
+    Text = "Hiệp sĩ đáng yêu. Hiệp sĩ mang theo chiếc khiên khổng lồ. Hiệp sĩ bị bóng tối xâm thực. Hiệp sĩ chỉ có thể bảo vệ một người.\nBạn có thể nhận ra Công Chúa Phù Thủy quan trọng nhất đối với mình giữa bóng tối lúc nửa đêm không?"
+  },
+  Stage_151818_Name = {
+    Text = "Bảo Vệ·bốn"
+  },
+  Stage_151819_Desc = {
+    Text = "Lặng lẽ thôi, thật lặng lẽ, đừng để những sinh linh nguy hiểm kia phát hiện ra nơi ẩn náu của bạn.\nNhà Tiên Tri là mạch sống của những dân lành; chỉ bạn mới có thể dò ra hơi thở của những kẻ sát nhân."
+  },
+  Stage_151819_Name = {
+    Text = "Tiên Tri·Điên rồ"
+  },
+  Stage_151820_Desc = {
+    Text = "Trong khu rừng tàn khốc nơi kẻ mạnh ăn thịt kẻ yếu này, ngoài tiếng súng vang lên lúc lâm chung, bạn chẳng còn gì cả."
+  },
+  Stage_151820_Name = {
+    Text = "Thợ Săn· thứ ba"
+  },
+  Stage_151821_Desc = {
+    Text = "Hỡi những linh hồn thân yêu, hãy cùng nắm tay nhau.\nTrong bình minh mới, tất cả chúng ta sẽ trở về dòng sông hư vô, bước vào vòng luân hồi tiếp theo."
+  },
+  Stage_151821_Name = {
+    Text = "Bình Minh Hé Lộ·thứ hai"
+  },
+  Stage_151822_Desc = {
+    Text = "Hiệp sĩ đáng yêu. Hiệp sĩ mang theo chiếc khiên khổng lồ. Hiệp sĩ bị bóng tối xâm thực. Hiệp sĩ chỉ có thể bảo vệ một người.\nBạn có thể nhận ra Công Chúa Phù Thủy quan trọng nhất đối với mình giữa bóng tối lúc nửa đêm không?"
+  },
+  Stage_151822_Name = {
+    Text = "Bảo Vệ· sáu"
+  },
+  Stage_151823_Desc = {
+    Text = "Hiệp sĩ đáng yêu. Hiệp sĩ mang theo chiếc khiên khổng lồ. Hiệp sĩ bị bóng tối xâm thực. Hiệp sĩ chỉ có thể bảo vệ một người.\nBạn có thể nhận ra Công Chúa Phù Thủy quan trọng nhất đối với mình giữa bóng tối lúc nửa đêm không?"
+  },
+  Stage_151823_Name = {
+    Text = "Bảo Vệ· một trong"
+  },
+  Stage_151824_Desc = {
+    Text = "Phù thủy, hãy mở mắt. Bạn có một lọ thuốc độc và một lọ thuốc giải, nhưng lưỡi dao của kẻ sát nhân đang kề trên đầu bạn; thuốc giải không thể cứu mạng chính bạn.\nĐây là thuốc độc của bạn, chỉ cần một giọt là đủ khiến người ta mất mạng.\nBạn sẽ đổ nó xuống núi sông chứ?"
+  },
+  Stage_151824_Name = {
+    Text = "Phù Thủy· thứ ba"
+  },
+  Stage_151825_Desc = {
+    Text = "Hỡi những linh hồn thân yêu, hãy cùng nắm tay nhau.\nTrong bình minh mới, tất cả chúng ta sẽ trở về dòng sông hư vô, bước vào vòng luân hồi tiếp theo."
+  },
+  Stage_151825_Name = {
+    Text = "Bình Minh Hé Lộ· một trong"
+  },
+  Stage_151826_Desc = {
+    Text = "Lặng lẽ thôi, thật lặng lẽ, đừng để những sinh linh nguy hiểm kia phát hiện ra nơi ẩn náu của bạn.\nNhà Tiên Tri là mạch sống của những dân lành; chỉ bạn mới có thể dò ra hơi thở của những kẻ sát nhân."
+  },
+  Stage_151826_Name = {
+    Text = "Tiên Tri· một trong"
+  },
+  Stage_151828_Desc = {
+    Text = "Phù thủy, hãy mở mắt. Bạn có một lọ thuốc độc và một lọ thuốc giải, nhưng lưỡi dao của kẻ sát nhân đang kề trên đầu bạn; thuốc giải không thể cứu mạng chính bạn.\nĐây là thuốc độc của bạn, chỉ cần một giọt là đủ khiến người ta mất mạng.\nBạn sẽ đổ nó xuống núi sông chứ?"
+  },
+  Stage_151828_Name = {
+    Text = "Phù Thủy·thứ hai"
+  },
+  Stage_151829_Desc = {
+    Text = "Trong khu rừng tàn khốc nơi kẻ mạnh ăn thịt kẻ yếu này, ngoài tiếng súng vang lên lúc lâm chung, bạn chẳng còn gì cả."
+  },
+  Stage_151829_Name = {
+    Text = "Thợ Săn·thứ hai"
+  },
+  Stage_151830_Desc = {
+    Text = "Chúng ta luôn muốn tìm ra cách chắc thắng, nhưng chưa bao giờ nghĩ rằng có thể chính nó lại là nguyên nhân dẫn đến thất bại."
+  },
+  Stage_151830_Name = {
+    Text = "Thất Đền thánh"
+  },
+  Stage_151831_Desc = {
+    Text = "Hỡi những kẻ sát nhân đoàn kết, Trăng Đỏ đã lên cao, hãy mở mắt ra và xác nhận sự hiện diện của nhau.\nLiếm sạch máu trên móng vuốt, biến khu rừng yên bình này thành lò mổ của các ngươi.\nTrước khi bình minh ló dạng, các ngươi là chủ nhân tuyệt đối."
+  },
+  Stage_151831_Name = {
+    Text = "Sát Nhân· năm"
+  },
+  Stage_151832_Desc = {
+    Text = "Phù thủy, hãy mở mắt. Bạn có một lọ thuốc độc và một lọ thuốc giải, nhưng lưỡi dao của kẻ sát nhân đang kề trên đầu bạn; thuốc giải không thể cứu mạng chính bạn.\nĐây là thuốc độc của bạn, chỉ cần một giọt là đủ khiến người ta mất mạng.\nBạn sẽ đổ nó xuống núi sông chứ?"
+  },
+  Stage_151832_Name = {
+    Text = "Phù Thủy· năm"
+  },
+  Stage_151833_Desc = {
+    Text = "Lặng lẽ thôi, thật lặng lẽ, đừng để những sinh linh nguy hiểm kia phát hiện ra nơi ẩn náu của bạn.\nNhà Tiên Tri là mạch sống của những dân lành; chỉ bạn mới có thể dò ra hơi thở của những kẻ sát nhân."
+  },
+  Stage_151833_Name = {
+    Text = "Tiên Tri· sáu"
+  },
+  Stage_152428_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152428_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152429_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152429_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152430_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152430_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152431_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152431_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152432_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152432_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_152720_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_152720_Name = {
+    Text = "Về Với Ánh Sáng·bốn"
+  },
+  Stage_152721_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_152721_Name = {
+    Text = "Về Với Ánh Sáng· sáu"
+  },
+  Stage_152722_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_152722_Name = {
+    Text = "Kỵ Sĩ Vô Hình·Điên rồ"
+  },
+  Stage_152723_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_152723_Name = {
+    Text = "Về Với Ánh Sáng·Điên rồ"
+  },
+  Stage_152724_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_152724_Name = {
+    Text = "Kỵ Sĩ Vô Hình· sáu"
+  },
+  Stage_152725_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_152725_Name = {
+    Text = "Kỵ Sĩ Vô Hình·thứ hai"
+  },
+  Stage_152726_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_152726_Name = {
+    Text = "Về Với Ánh Sáng· năm"
+  },
+  Stage_152727_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_152727_Name = {
+    Text = "Kỵ Sĩ Vô Hình·bốn"
+  },
+  Stage_152728_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_152728_Name = {
+    Text = "Về Với Ánh Sáng·thứ hai"
+  },
+  Stage_152729_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_152729_Name = {
+    Text = "Kỵ Sĩ Vô Hình· năm"
+  },
+  Stage_152730_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_152730_Name = {
+    Text = "Về Với Ánh Sáng· một trong"
+  },
+  Stage_152731_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_152731_Name = {
+    Text = "Kỵ Sĩ Vô Hình· một trong"
+  },
+  Stage_152732_Desc = {
+    Text = "Thường vào những giây phút cuối đời, con người mới có thể nhìn thấy ánh sáng thực sự.\nHọ thấy, sâu trong ảo ảnh chói lòa ấy, hiện lên hình bóng bản thân thuở ấu thơ."
+  },
+  Stage_152732_Name = {
+    Text = "Về Với Ánh Sáng· thứ ba"
+  },
+  Stage_152733_Desc = {
+    Text = "Kỵ sĩ vốn là thứ không tồn tại, chỉ có lòng trung thành, quả cảm và đức hạnh mới tạo nên hình hài cho nó.\nKhi câu chuyện đi đến hồi kết, vương quốc cuối cùng còn sở hữu kỵ sĩ cũng diệt vong, thế gian không còn tồn tại danh xưng cổ xưa ấy nữa.\nCó lẽ, kỵ sĩ không vướng chút bụi trần, ngay từ thuở ban đầu đã vô hình vô ảnh..."
+  },
+  Stage_152733_Name = {
+    Text = "Kỵ Sĩ Vô Hình· thứ ba"
+  },
+  Stage_153176_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153177_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153177_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153178_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153178_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153179_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153179_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153180_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153181_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153181_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153182_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153183_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153183_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153184_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153185_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153185_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153369_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153369_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153370_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153371_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153372_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153372_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153373_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153374_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153374_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153375_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153376_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153377_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153377_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153378_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153379_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153379_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153380_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153380_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153381_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153382_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153382_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153383_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153384_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153385_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153385_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153386_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153386_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153387_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153387_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153388_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153389_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153389_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153390_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153391_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153392_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153392_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153393_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153393_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153394_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153394_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153395_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153396_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153396_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153397_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153398_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153399_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153400_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153400_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153401_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153401_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153402_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153403_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153403_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153404_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153404_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153405_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153405_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153406_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153406_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153407_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153407_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153408_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153408_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153409_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153409_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153410_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153411_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153412_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153413_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153414_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153414_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153415_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153415_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153416_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153416_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153417_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153417_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153418_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153419_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153419_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153420_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153420_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153421_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153421_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153422_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153423_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153424_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153425_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153425_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153426_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153427_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153427_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153428_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153429_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153430_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153430_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153431_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153432_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153432_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153433_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153433_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153434_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153434_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153435_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153435_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153436_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153436_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153437_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153438_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153439_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153440_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153440_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153441_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153442_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153443_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153443_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153444_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153445_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153446_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153446_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153447_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153448_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153448_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153449_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153450_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153450_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153451_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153451_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153452_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153453_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153453_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153454_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153455_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153455_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153456_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153456_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153457_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153457_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153458_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153459_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153459_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153460_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153461_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153461_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153462_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153463_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153464_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153465_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153466_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153467_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153468_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153469_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153470_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153470_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153471_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153472_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153473_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153473_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153474_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153474_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153475_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153475_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153476_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153476_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153477_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153477_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153478_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153478_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153479_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153479_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153480_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153480_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153481_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153481_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153482_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153483_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153483_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153484_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153484_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153485_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153486_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153486_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153487_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153487_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153488_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153488_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153489_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153490_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153491_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153491_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153492_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153492_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153493_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153493_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153494_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153494_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153495_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153496_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153497_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153497_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153498_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153499_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153500_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153500_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153501_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153501_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153502_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153502_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153503_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153503_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153504_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153504_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153505_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153506_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153507_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153507_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153508_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153509_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153509_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153510_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153510_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153511_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153511_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153512_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153512_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153513_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153514_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153514_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153515_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153515_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153516_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153517_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153517_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153518_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153518_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153519_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153520_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153521_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153521_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153522_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153522_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153523_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153523_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153524_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153525_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153526_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153526_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153527_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153527_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153528_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153529_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153529_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153530_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153530_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153531_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153532_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153532_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153533_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153533_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153534_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153535_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153536_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153536_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153537_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153537_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153538_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153539_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153539_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153540_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153541_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153542_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153542_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153543_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153543_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153544_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153544_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153545_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153546_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153547_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153547_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153548_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153549_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153550_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153550_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153551_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153552_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153552_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153553_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153554_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153555_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153555_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153556_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153557_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153557_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153558_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153558_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153559_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153560_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153560_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153561_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153561_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153562_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153563_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153563_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153564_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153564_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153565_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153566_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153566_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153567_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153567_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153568_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153568_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153569_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153570_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153570_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153571_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153571_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153572_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153572_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153573_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153573_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153574_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153575_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153575_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153576_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153576_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153577_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153577_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153578_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153578_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153579_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153579_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153580_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153581_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153581_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153582_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153582_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153583_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153583_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153584_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153585_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153585_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153586_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153587_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153587_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153588_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153588_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153589_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153590_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153591_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153591_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153592_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153593_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153593_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153594_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153594_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153595_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153595_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153596_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153596_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153597_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153597_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153598_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153599_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153599_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153600_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153601_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153601_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153602_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153603_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153604_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153605_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153605_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153606_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153606_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153607_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153607_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153608_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153609_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153609_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153610_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153611_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153611_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153612_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153612_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153613_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153613_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153614_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153615_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153615_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153616_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153616_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153617_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153617_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153618_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153618_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153619_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153619_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153620_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153620_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153621_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153621_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153622_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153622_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153623_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153623_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153624_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153624_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153625_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153626_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153626_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153627_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153627_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153628_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153628_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153629_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153629_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153630_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153631_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153631_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153632_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153632_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153633_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153634_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153634_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153635_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153636_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153636_Name = {
+    Text = "Khu Cấm Thứ Năm·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153637_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153638_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153639_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153639_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153640_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153640_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153641_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153641_Name = {
+    Text = "Khu Cấm Thứ Ba·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153642_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153642_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153643_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153643_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153644_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153645_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153645_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153646_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153646_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153647_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153647_Name = {
+    Text = "Khu Cấm Thứ Nhất·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153648_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153649_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153649_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153650_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153651_Name = {
+    Text = "Khu Cấm Thứ Hai·@4"
+  },
+  Stage_153652_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153652_Name = {
+    Text = "Khu Cấm Thứ Tư·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153653_Name = {
+    Text = "Khu Cấm Thứ Ba·@4"
+  },
+  Stage_153654_Name = {
+    Text = "Khu Cấm Thứ Nhất·@4"
+  },
+  Stage_153655_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153655_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153656_Desc = {
+    Text = "Bia ranh giới giữa hiện thế và vực thẳm vẫn đang sụp đổ, thứ Hắc Triều nuốt chửng không còn chỉ là thể xác. Hắc Triều cuộn trào, giam cầm, cuốn theo linh tri thức của kẻ xâm nhập, cùng nhau chìm vào sự hủy diệt vĩnh hằng."
+  },
+  Stage_153656_Name = {
+    Text = "Khu Cấm Thứ Hai·Cấp độ nguy hiểm SSS"
+  },
+  Stage_153657_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153657_Name = {
+    Text = "Khu Cấm Thứ Năm·@4"
+  },
+  Stage_153658_Name = {
+    Text = "Khu Cấm Thứ Tư·@4"
+  },
+  Stage_153768_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153768_Name = {
+    Text = "Mãnh Thú Bị Vây·thứ hai"
+  },
+  Stage_153769_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153769_Name = {
+    Text = "Mãnh Thú Bị Vây· thứ ba"
+  },
+  Stage_153770_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153770_Name = {
+    Text = "Điện Đường Sát Thương· sáu"
+  },
+  Stage_153771_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153771_Name = {
+    Text = "Triều Cống· một trong"
+  },
+  Stage_153772_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153772_Name = {
+    Text = "Mãnh Thú Bị Vây·Điên rồ"
+  },
+  Stage_153773_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153773_Name = {
+    Text = "Vương Miện Quyền Vọng· thứ ba"
+  },
+  Stage_153774_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153774_Name = {
+    Text = "Triều Cống·Điên rồ"
+  },
+  Stage_153775_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153775_Name = {
+    Text = "Gương Vô Nhân· một trong"
+  },
+  Stage_153776_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153776_Name = {
+    Text = "Gương Vô Nhân· sáu"
+  },
+  Stage_153777_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153777_Name = {
+    Text = "Gương Vô Nhân·Điên rồ"
+  },
+  Stage_153778_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153778_Name = {
+    Text = "Điện Đường Sát Thương· thứ ba"
+  },
+  Stage_153779_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153779_Name = {
+    Text = "Vương Miện Quyền Vọng· một trong"
+  },
+  Stage_153780_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153780_Name = {
+    Text = "Triều Cống·thứ hai"
+  },
+  Stage_153781_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153781_Name = {
+    Text = "Triều Cống· sáu"
+  },
+  Stage_153782_Name = {
+    Text = "Thần Vương·Tulô màn chơi thử nghiệm"
+  },
+  Stage_153783_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153783_Name = {
+    Text = "Điện Đường Sát Thương·thứ hai"
+  },
+  Stage_153784_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153784_Name = {
+    Text = "Vương Miện Quyền Vọng·thứ hai"
+  },
+  Stage_153785_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153785_Name = {
+    Text = "Mãnh Thú Bị Vây·bốn"
+  },
+  Stage_153786_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153786_Name = {
+    Text = "Vương Miện Quyền Vọng·Điên rồ"
+  },
+  Stage_153787_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153787_Name = {
+    Text = "Vương Miện Quyền Vọng· sáu"
+  },
+  Stage_153788_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153788_Name = {
+    Text = "Điện Đường Sát Thương· một trong"
+  },
+  Stage_153790_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153790_Name = {
+    Text = "Vương Miện Quyền Vọng· năm"
+  },
+  Stage_153791_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153791_Name = {
+    Text = "Điện Đường Sát Thương·Điên rồ"
+  },
+  Stage_153792_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153792_Name = {
+    Text = "Triều Cống· năm"
+  },
+  Stage_153793_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153793_Name = {
+    Text = "Mãnh Thú Bị Vây· một trong"
+  },
+  Stage_153794_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153794_Name = {
+    Text = "Gương Vô Nhân· năm"
+  },
+  Stage_153795_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153795_Name = {
+    Text = "Triều Cống· thứ ba"
+  },
+  Stage_153796_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153796_Name = {
+    Text = "Điện Đường Sát Thương·bốn"
+  },
+  Stage_153797_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153797_Name = {
+    Text = "Gương Vô Nhân· thứ ba"
+  },
+  Stage_153798_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153798_Name = {
+    Text = "Gương Vô Nhân·bốn"
+  },
+  Stage_153799_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153799_Name = {
+    Text = "Mãnh Thú Bị Vây· năm"
+  },
+  Stage_153800_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153800_Name = {
+    Text = "Mãnh Thú Bị Vây· sáu"
+  },
+  Stage_153801_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153801_Name = {
+    Text = "Điện Đường Sát Thương· năm"
+  },
+  Stage_153802_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153802_Name = {
+    Text = "Gương Vô Nhân·thứ hai"
+  },
+  Stage_153803_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153803_Name = {
+    Text = "Vương Miện Quyền Vọng·bốn"
+  },
+  Stage_153804_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  Stage_153804_Name = {
+    Text = "Triều Cống·bốn"
   },
   Stage_20089_Desc = {
     Text = "Cô ấy đã thực hiện lời hứa của mình, cuối cùng các bạn có thể về nhà cùng nhau rồi."
@@ -8311,31 +10570,31 @@ local Text_Stage = readonly({
     Text = "Rễ non · Lời Nhị Thức Thứ Năm"
   },
   Stage_49326_Desc = {
-    Text = "Sự nảy mầm là sự thử nghiệm ngây thơ. \n Mầm non mỏng manh đâm xuyên im lặng qua lớp đất cứng, chào đón những thử thách chưa biết."
+    Text = "Nảy mầm là sự dò dẫm ngây ngô.\nChồi non mơn mởn lặng lẽ đội lớp đất cứng vươn lên, đón nhận thử thách chưa biết trước."
   },
   Stage_49326_Name = {
     Text = "Khởi sinh·Lời nói mơ thứ nhất"
   },
   Stage_49327_Desc = {
-    Text = "Sự nảy mầm là sự thử nghiệm ngây thơ. \n Mầm non mỏng manh đâm xuyên im lặng qua lớp đất cứng, chào đón những thử thách chưa biết."
+    Text = "Nảy mầm là sự dò dẫm ngây ngô.\nChồi non mơn mởn lặng lẽ đội lớp đất cứng vươn lên, đón nhận thử thách chưa biết trước."
   },
   Stage_49327_Name = {
     Text = "Budding · Lời thì thầm lần hai"
   },
   Stage_49328_Desc = {
-    Text = "Sự nảy mầm là sự thử nghiệm ngây thơ. \n Mầm non mỏng manh đâm xuyên im lặng qua lớp đất cứng, chào đón những thử thách chưa biết."
+    Text = "Nảy mầm là sự dò dẫm ngây ngô.\nChồi non mơn mởn lặng lẽ đội lớp đất cứng vươn lên, đón nhận thử thách chưa biết trước."
   },
   Stage_49328_Name = {
     Text = "Budding · Tiếng thì thầm mơ màng"
   },
   Stage_49329_Desc = {
-    Text = "Sự nảy mầm là sự thử nghiệm ngây thơ. \n Mầm non mỏng manh đâm xuyên im lặng qua lớp đất cứng, chào đón những thử thách chưa biết."
+    Text = "Nảy mầm là sự dò dẫm ngây ngô.\nChồi non mơn mởn lặng lẽ đội lớp đất cứng vươn lên, đón nhận thử thách chưa biết trước."
   },
   Stage_49329_Name = {
     Text = "Budding · Lời thì thầm thứ tư"
   },
   Stage_49330_Desc = {
-    Text = "Sự nảy mầm là sự thử nghiệm ngây thơ. \n Mầm non mỏng manh đâm xuyên im lặng qua lớp đất cứng, chào đón những thử thách chưa biết."
+    Text = "Nảy mầm là sự dò dẫm ngây ngô.\nChồi non mơn mởn lặng lẽ đội lớp đất cứng vươn lên, đón nhận thử thách chưa biết trước."
   },
   Stage_49330_Name = {
     Text = "Budding · Lời nói mê thứ năm"
@@ -12050,19 +14309,19 @@ local Text_Stage = readonly({
     Text = "Thi thiên 1843"
   },
   Stage_55551_Desc = {
-    Text = "Ngọn tuyết sơn này có sức sống, trong khe núi vang vọng tiếng gào thét, đó là nó đang gọi con gái của mình. \nNhanh lên nào, nhanh lên nào. \nLà con gái đi về phía mẹ, hay là mẹ đi về phía con gái? \nTại đỉnh tuyết sơn, hai chiếc dạ dày trống rỗng cuối cùng đã gặp nhau."
+    Text = "Ngọn núi tuyết này có sinh mệnh, giữa núi non vang vọng từng hồi gầm rít, đó là nó đang gọi đứa con gái của mình.\nHãy mau đến đây, mau đến đây.\nLà con gái đi về phía người mẹ, hay người mẹ đi về phía đứa con gái?\nTrên đỉnh núi tuyết, hai cái dạ dày trống rỗng cuối cùng cũng gặp nhau."
   },
   Stage_55551_Name = {
     Text = "Kiến Sơn·Thứ Ba"
   },
   Stage_55552_Desc = {
-    Text = "Ngọn tuyết sơn này có sức sống, trong khe núi vang vọng tiếng gào thét, đó là nó đang gọi con gái của mình. \nNhanh lên nào, nhanh lên nào. \nLà con gái đi về phía mẹ, hay là mẹ đi về phía con gái? \nTại đỉnh tuyết sơn, hai chiếc dạ dày trống rỗng cuối cùng đã gặp nhau."
+    Text = "Ngọn núi tuyết này có sinh mệnh, giữa núi non vang vọng từng hồi gầm rít, đó là nó đang gọi đứa con gái của mình.\nHãy mau đến đây, mau đến đây.\nLà con gái đi về phía người mẹ, hay người mẹ đi về phía đứa con gái?\nTrên đỉnh núi tuyết, hai cái dạ dày trống rỗng cuối cùng cũng gặp nhau."
   },
   Stage_55552_Name = {
     Text = "Thấy núi·Phần Hai"
   },
   Stage_55553_Desc = {
-    Text = "Ngọn tuyết sơn này có sức sống, trong khe núi vang vọng tiếng gào thét, đó là nó đang gọi con gái của mình. \nNhanh lên nào, nhanh lên nào. \nLà con gái đi về phía mẹ, hay là mẹ đi về phía con gái? \nTại đỉnh tuyết sơn, hai chiếc dạ dày trống rỗng cuối cùng đã gặp nhau."
+    Text = "Ngọn núi tuyết này có sinh mệnh, giữa núi non vang vọng từng hồi gầm rít, đó là nó đang gọi đứa con gái của mình.\nHãy mau đến đây, mau đến đây.\nLà con gái đi về phía người mẹ, hay người mẹ đi về phía đứa con gái?\nTrên đỉnh núi tuyết, hai cái dạ dày trống rỗng cuối cùng cũng gặp nhau."
   },
   Stage_55553_Name = {
     Text = "Thấy núi·Thứ nhất"
@@ -12074,26 +14333,26 @@ local Text_Stage = readonly({
     Text = "Phá đất · Số 5"
   },
   Stage_55555_Desc = {
-    Text = "Ngọn tuyết sơn này có sức sống, trong khe núi vang vọng tiếng gào thét, đó là nó đang gọi con gái của mình. \nNhanh lên nào, nhanh lên nào. \nLà con gái đi về phía mẹ, hay là mẹ đi về phía con gái? \nTại đỉnh tuyết sơn, hai chiếc dạ dày trống rỗng cuối cùng đã gặp nhau."
+    Text = "Ngọn núi tuyết này có sinh mệnh, giữa núi non vang vọng từng hồi gầm rít, đó là nó đang gọi đứa con gái của mình.\nHãy mau đến đây, mau đến đây.\nLà con gái đi về phía người mẹ, hay người mẹ đi về phía đứa con gái?\nTrên đỉnh núi tuyết, hai cái dạ dày trống rỗng cuối cùng cũng gặp nhau."
   },
   Stage_55555_Name = {
     Text = "Núi Hiện · điên cuồng"
   },
   Stage_55555_StageInitStateText = {Text = "Sinh sản"},
   Stage_55556_Desc = {
-    Text = "Ngọn tuyết sơn này có sức sống, trong khe núi vang vọng tiếng gào thét, đó là nó đang gọi con gái của mình. \nNhanh lên nào, nhanh lên nào. \nLà con gái đi về phía mẹ, hay là mẹ đi về phía con gái? \nTại đỉnh tuyết sơn, hai chiếc dạ dày trống rỗng cuối cùng đã gặp nhau."
+    Text = "Ngọn núi tuyết này có sinh mệnh, giữa núi non vang vọng từng hồi gầm rít, đó là nó đang gọi đứa con gái của mình.\nHãy mau đến đây, mau đến đây.\nLà con gái đi về phía người mẹ, hay người mẹ đi về phía đứa con gái?\nTrên đỉnh núi tuyết, hai cái dạ dày trống rỗng cuối cùng cũng gặp nhau."
   },
   Stage_55556_Name = {
     Text = "Thấy núi·lục"
   },
   Stage_55557_Desc = {
-    Text = "Ngọn tuyết sơn này có sức sống, trong khe núi vang vọng tiếng gào thét, đó là nó đang gọi con gái của mình. \nNhanh lên nào, nhanh lên nào. \nLà con gái đi về phía mẹ, hay là mẹ đi về phía con gái? \nTại đỉnh tuyết sơn, hai chiếc dạ dày trống rỗng cuối cùng đã gặp nhau."
+    Text = "Ngọn núi tuyết này có sinh mệnh, giữa núi non vang vọng từng hồi gầm rít, đó là nó đang gọi đứa con gái của mình.\nHãy mau đến đây, mau đến đây.\nLà con gái đi về phía người mẹ, hay người mẹ đi về phía đứa con gái?\nTrên đỉnh núi tuyết, hai cái dạ dày trống rỗng cuối cùng cũng gặp nhau."
   },
   Stage_55557_Name = {
     Text = "Thấy núi·thứ năm"
   },
   Stage_55558_Desc = {
-    Text = "Ngọn tuyết sơn này có sức sống, trong khe núi vang vọng tiếng gào thét, đó là nó đang gọi con gái của mình. \nNhanh lên nào, nhanh lên nào. \nLà con gái đi về phía mẹ, hay là mẹ đi về phía con gái? \nTại đỉnh tuyết sơn, hai chiếc dạ dày trống rỗng cuối cùng đã gặp nhau."
+    Text = "Ngọn núi tuyết này có sinh mệnh, giữa núi non vang vọng từng hồi gầm rít, đó là nó đang gọi đứa con gái của mình.\nHãy mau đến đây, mau đến đây.\nLà con gái đi về phía người mẹ, hay người mẹ đi về phía đứa con gái?\nTrên đỉnh núi tuyết, hai cái dạ dày trống rỗng cuối cùng cũng gặp nhau."
   },
   Stage_55558_Name = {
     Text = "Kiến Sơn·Phần 4"
@@ -16572,13 +18831,13 @@ local Text_Stage = readonly({
   },
   Stage_70105_StageInitStateText = {Text = "Sinh sản"},
   Stage_70106_Desc = {
-    Text = "Sự nảy mầm là sự thử nghiệm ngây thơ. \n Mầm non mỏng manh đâm xuyên im lặng qua lớp đất cứng, chào đón những thử thách chưa biết."
+    Text = "Nảy mầm là sự dò dẫm ngây ngô.\nChồi non mơn mởn lặng lẽ đội lớp đất cứng vươn lên, đón nhận thử thách chưa biết trước."
   },
   Stage_70106_Name = {
     Text = "Khởi sinh · Lời nói mê thứ sáu"
   },
   Stage_70107_Desc = {
-    Text = "Sự nảy mầm là sự thử nghiệm ngây thơ. \n Mầm non mỏng manh đâm xuyên im lặng qua lớp đất cứng, chào đón những thử thách chưa biết."
+    Text = "Nảy mầm là sự dò dẫm ngây ngô.\nChồi non mơn mởn lặng lẽ đội lớp đất cứng vươn lên, đón nhận thử thách chưa biết trước."
   },
   Stage_70107_Name = {
     Text = "Budding · Lời Nói Nhảm Điên Cuồng"
@@ -19366,7 +21625,7 @@ local Text_Stage = readonly({
     Text = "Bóng Ma Thế Giới Ngoài III"
   },
   Stage_7649_Desc = {
-    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ và lớp sương mù màu chì xám bao phủ thành phố. \nSương mù hiện diện khắp nơi, đối với người đi đường, nó giống như một sự bất tiện ngẫu nhiên và không đáng kể."
+    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ, cùng làn sương mù màu xám chì bao phủ khắp nội ô.\nSương mù hiện diện khắp nơi, đối với người đi đường nó giống như một sự bất tiện ngẫu nhiên và vô nghĩa hơn."
   },
   Stage_7649_Name = {
     Text = "Thành phố Sương Quái II"
@@ -22158,7 +24417,7 @@ local Text_Stage = readonly({
     Text = "Hải Uyên Ảnh Tàn I"
   },
   Stage_7864_Desc = {
-    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ và lớp sương mù màu chì xám bao phủ thành phố. \nSương mù hiện diện khắp nơi, đối với người đi đường, nó giống như một sự bất tiện ngẫu nhiên và không đáng kể."
+    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ, cùng làn sương mù màu xám chì bao phủ khắp nội ô.\nSương mù hiện diện khắp nơi, đối với người đi đường nó giống như một sự bất tiện ngẫu nhiên và vô nghĩa hơn."
   },
   Stage_7864_Name = {
     Text = "Thành phố Sương Quái I"
@@ -22206,9 +24465,6 @@ local Text_Stage = readonly({
   },
   Stage_7872_Name = {
     Text = "Hạt giống định mệnh"
-  },
-  Stage_78738_Name = {
-    Text = "Chủ nhân nguồn gốc đang ngủ say - Màn chơi thử"
   },
   Stage_7873_Desc = {
     Text = "Chúng vặn vẹo, hòa quyện trong bóng tối, rồi được cẩn thận bảo quản trong tượng. \nĐây là một cuộc hội ngộ đã được dự mưu từ lâu."
@@ -23087,7 +25343,7 @@ local Text_Stage = readonly({
   },
   Stage_7984_Name = {Text = "Phòng"},
   Stage_7985_Desc = {
-    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ và lớp sương mù màu chì xám bao phủ thành phố. \nSương mù hiện diện khắp nơi, đối với người đi đường, nó giống như một sự bất tiện ngẫu nhiên và không đáng kể."
+    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ, cùng làn sương mù màu xám chì bao phủ khắp nội ô.\nSương mù hiện diện khắp nơi, đối với người đi đường nó giống như một sự bất tiện ngẫu nhiên và vô nghĩa hơn."
   },
   Stage_7985_Name = {
     Text = "Thành phố Sương Quái III"
@@ -24694,7 +26950,7 @@ local Text_Stage = readonly({
     Text = "Chuyến đi Siêu việt·Khe hở V"
   },
   Stage_8161_Desc = {
-    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ và lớp sương mù màu chì xám bao phủ thành phố. \nSương mù hiện diện khắp nơi, đối với người đi đường, nó giống như một sự bất tiện ngẫu nhiên và không đáng kể."
+    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ, cùng làn sương mù màu xám chì bao phủ khắp nội ô.\nSương mù hiện diện khắp nơi, đối với người đi đường nó giống như một sự bất tiện ngẫu nhiên và vô nghĩa hơn."
   },
   Stage_8161_Name = {
     Text = "Thành phố sương quái IV"
@@ -24787,7 +27043,7 @@ local Text_Stage = readonly({
     Text = "Thông qua bức điêu khắc ngà voi đó, ánh mắt của Người đã hạ xuống nhân gian.\nTừ đó, cả hai chúng ta đều chìm đắm trong ý chí của Người."
   },
   Stage_81758_Name = {
-    Text = "Ánh nhìn của thánh tượng"
+    Text = "Ánh Nhìn Của Thánh Tượng"
   },
   Stage_81759_Desc = {
     Text = "Vũ trụ vô hạn hội tụ trong cơ thể của ngươi, như những vì sao lao về khoảnh khắc liên kết.\nHãy đáp lại tiếng gọi từ hư không này! Con của Ngài. Con rối của Ngài."
@@ -24874,10 +27130,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 1"
   },
   Stage_81787_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81787_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_81788_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -24886,10 +27142,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 1"
   },
   Stage_81789_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81789_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_8178_Desc = {
     Text = "Người dùng ý chí của mình để cải tạo thế giới, và dùng ý chí đó để thay đổi bản thân."
@@ -24934,28 +27190,28 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 1"
   },
   Stage_81796_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81796_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_81797_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81797_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_81798_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81798_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_81799_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81799_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_8179_Desc = {
     Text = "Quốc độ của Ngài là xác thân của vũ trụ, ham muốn của Ngài không giới hạn."
@@ -24964,10 +27220,10 @@ local Text_Stage = readonly({
     Text = "Nơi của Giun IV"
   },
   Stage_81800_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81800_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_81801_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -25065,11 +27321,41 @@ local Text_Stage = readonly({
   Stage_81815_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 1"
   },
+  Stage_81816_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81816_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81817_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81817_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81818_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81818_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81819_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81819_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_8181_Desc = {
     Text = "\"Nó là duy nhất. Nó là tất cả. Nó là hi vọng để mở ra cánh cổng Chân Lý.\"\nVô số chìa khóa tụ thành một vòng tròn. Chúng từ bầu trời rơi xuống, đem đến hi vọng nặng trĩu cho nhân loại.\nCũng như, những nấm mồ nặng tựa Thái Sơn."
   },
   Stage_8181_Name = {
     Text = "Thâm Nhập Mộng Ảo III"
+  },
+  Stage_81820_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81820_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
   },
   Stage_81821_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -25078,31 +27364,31 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 3"
   },
   Stage_81822_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81822_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
   },
   Stage_81823_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81823_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
   },
   Stage_81824_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81824_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
   },
   Stage_81825_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81825_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
   },
   Stage_81826_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81826_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
@@ -25150,28 +27436,28 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 4"
   },
   Stage_81833_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81833_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_81834_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81834_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_81835_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81835_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_81836_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81836_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_81837_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -25180,16 +27466,16 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 3"
   },
   Stage_81838_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81838_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_81839_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81839_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_8183_Desc = {
     Text = "\"Cửa\" sắp mở ra, bạn nhìn thấy một phần sự thật. \nKhông phải màu đen, cũng không phải màu trắng — sự thật là đa sắc màu, cũng như mờ đục."
@@ -25231,7 +27517,7 @@ local Text_Stage = readonly({
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_81845_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_81846_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -25270,34 +27556,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 3"
   },
   Stage_81851_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81851_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_81852_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81852_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_81853_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81853_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_81854_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81854_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_81855_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81855_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_81856_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -25351,7 +27637,7 @@ local Text_Stage = readonly({
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_81863_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_81864_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -25371,6 +27657,12 @@ local Text_Stage = readonly({
   Stage_81866_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 1"
   },
+  Stage_81867_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81867_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_81868_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
@@ -25381,7 +27673,7 @@ local Text_Stage = readonly({
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81869_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_8186_Desc = {
     Text = "\"cửa\"đã được mở, ảo mộng sắp tỉnh giấc. \n Suỵt... đừng nhìn, đừng nghe."
@@ -25393,49 +27685,61 @@ local Text_Stage = readonly({
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81870_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_81871_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81871_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_81872_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81872_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_81873_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81873_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_81874_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81874_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81875_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81875_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
   },
   Stage_81876_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81876_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_81877_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81877_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_81878_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81878_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_81879_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81879_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_8187_Desc = {
     Text = "Không xem điều bất nhã, không nghe điều bất nhã, không nói điều bất nhã."
@@ -25444,10 +27748,10 @@ local Text_Stage = readonly({
     Text = "Đừng nói điều bất kính"
   },
   Stage_81880_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81880_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_81881_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -25516,34 +27820,58 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 3"
   },
   Stage_81891_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81891_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_81892_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81892_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_81893_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81893_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_81894_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81894_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_81895_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81895_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
+  },
+  Stage_81896_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81896_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81897_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81897_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81898_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81898_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81899_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81899_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
   },
   Stage_8189_Desc = {
     Text = "\"Bàn Tay\" vén lên bức màn của đêm đen, lặng lẽ tiến vào thế giới này."
@@ -25551,59 +27879,65 @@ local Text_Stage = readonly({
   Stage_8189_Name = {
     Text = "Thâm Nhập Mộng Ảo I"
   },
+  Stage_81900_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81900_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_81901_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81901_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_81902_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81902_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_81903_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81903_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_81904_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81904_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_81905_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81905_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_81906_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81906_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_81907_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81907_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_81908_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81908_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_81909_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81909_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_8190_Desc = {
     Text = "\"Bàn Tay\" vén lên bức màn của đêm đen, lặng lẽ tiến vào thế giới này."
@@ -25612,10 +27946,10 @@ local Text_Stage = readonly({
     Text = "Thâm Nhập Mộng Ảo II"
   },
   Stage_81910_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81910_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_81911_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -25725,41 +28059,71 @@ local Text_Stage = readonly({
   Stage_81927_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 1"
   },
+  Stage_81928_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81928_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81929_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81929_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_8192_Desc = {
     Text = "\"Bàn Tay\" vén lên bức màn của đêm đen, lặng lẽ tiến vào thế giới này."
   },
   Stage_8192_Name = {
     Text = "Thâm Nhập Mộng Ảo IV"
   },
+  Stage_81930_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81930_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81931_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81931_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81932_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81932_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_81933_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81933_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_81934_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81934_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_81935_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81935_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_81936_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81936_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_81937_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81937_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_81938_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -25780,19 +28144,19 @@ local Text_Stage = readonly({
     Text = "Thâm Nhập Mộng Ảo IV"
   },
   Stage_81940_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81940_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
   },
   Stage_81941_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81941_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
   },
   Stage_81942_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81942_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
@@ -25804,7 +28168,7 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 5"
   },
   Stage_81944_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_81944_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
@@ -25821,6 +28185,24 @@ local Text_Stage = readonly({
   Stage_81946_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 5"
   },
+  Stage_81947_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81947_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81948_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81948_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81949_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81949_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_8194_Desc = {
     Text = "\"Bàn Tay\" vén lên bức màn của đêm đen, lặng lẽ tiến vào thế giới này."
   },
@@ -25832,6 +28214,12 @@ local Text_Stage = readonly({
   },
   Stage_81950_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 5"
+  },
+  Stage_81951_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81951_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
   },
   Stage_81952_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -25845,11 +28233,41 @@ local Text_Stage = readonly({
   Stage_81953_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 5"
   },
+  Stage_81954_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81954_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81955_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81955_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81956_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81956_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81957_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81957_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_81958_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_81958_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_81959_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81959_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_8195_Desc = {
     Text = "\"Bàn Tay\" vén lên bức màn của đêm đen, lặng lẽ tiến vào thế giới này."
@@ -25858,58 +28276,58 @@ local Text_Stage = readonly({
     Text = "Thâm Nhập Mộng Ảo VII"
   },
   Stage_81960_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81960_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_81961_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81961_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_81962_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81962_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_81963_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81963_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_81964_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81964_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_81965_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81965_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_81966_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81966_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_81967_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81967_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_81968_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_81968_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_81969_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -25948,34 +28366,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 1"
   },
   Stage_81974_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81974_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_81975_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81975_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_81976_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81976_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_81977_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81977_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_81978_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_81978_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_81979_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -26110,10 +28528,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 4"
   },
   Stage_81999_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_81999_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_8199_Desc = {
     Text = "Chúng vốn là tập hợp vô thức của nỗi buồn, sự méo mó và bối rối, \n nhưng lại được ngụy trang thành những đứa trẻ, người lớn và thú cưng hạnh phúc. \n Vì chưa bao giờ biết đến hạnh phúc, chúng trở thành những diễn viên tồi tệ nhất."
@@ -26122,64 +28540,64 @@ local Text_Stage = readonly({
     Text = "Bí mật bình tượng nến IV"
   },
   Stage_82000_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82000_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
-  },
-  Stage_82001_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82001_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
-  },
-  Stage_82002_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82002_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
-  },
-  Stage_82003_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82003_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
-  },
-  Stage_82004_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82004_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
-  },
-  Stage_82005_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82005_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
-  },
-  Stage_82006_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82006_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
-  },
-  Stage_82007_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82007_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
-  },
-  Stage_82008_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82008_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
-  },
-  Stage_82009_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
+  Stage_82000_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82001_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82001_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82002_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82002_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82003_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82003_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82004_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82004_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82005_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82005_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82006_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82006_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82007_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82007_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82008_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82008_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82009_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
   Stage_82009_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_8200_Desc = {
     Text = "\nĐã từng có một trường đại học tồn tại, nỗ lực đem đến tia hi vọng mong manh cùng dũng khí cho loài người \nVề phần kết cục của nó, hiện tại chúng ta đang được chứng kiến - bị chôn vùi trong vụn vỡ và hoang tàn."
@@ -26188,64 +28606,64 @@ local Text_Stage = readonly({
     Text = "Thâm Nhập Mộng Ảo III"
   },
   Stage_82010_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82010_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82011_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82011_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82012_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82012_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82013_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82013_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82014_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82014_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82015_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82015_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82016_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82016_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82017_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82017_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82018_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82018_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82019_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82019_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_8201_Desc = {
     Text = "\nĐã từng có một trường đại học tồn tại, nỗ lực đem đến tia hi vọng mong manh cùng dũng khí cho loài người \nVề phần kết cục của nó, hiện tại chúng ta đang được chứng kiến - bị chôn vùi trong vụn vỡ và hoang tàn."
@@ -26254,46 +28672,46 @@ local Text_Stage = readonly({
     Text = "Thâm Nhập Mộng Ảo II"
   },
   Stage_82020_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82020_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82021_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82021_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82022_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82022_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82023_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82023_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82024_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82024_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82025_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82025_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82026_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82026_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82027_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -26344,22 +28762,22 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 1"
   },
   Stage_82034_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82034_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82035_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82035_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82036_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82036_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82037_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -26395,7 +28813,7 @@ local Text_Stage = readonly({
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82041_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82042_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -26458,58 +28876,58 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 4"
   },
   Stage_82051_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82051_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82052_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82052_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82053_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82053_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82054_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82054_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82055_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82055_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82056_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82056_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82057_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82057_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82058_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82058_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82059_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82059_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_8205_Desc = {
     Text = "\nĐã từng có một trường đại học tồn tại, nỗ lực đem đến tia hi vọng mong manh cùng dũng khí cho loài người \nVề phần kết cục của nó, hiện tại chúng ta đang được chứng kiến - bị chôn vùi trong vụn vỡ và hoang tàn."
@@ -26518,37 +28936,37 @@ local Text_Stage = readonly({
     Text = "Thâm Nhập Mộng Ảo VI"
   },
   Stage_82060_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82060_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82061_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82061_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
   },
   Stage_82062_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82062_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
   },
   Stage_82063_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82063_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
   },
   Stage_82064_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82064_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
   },
   Stage_82065_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82065_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
@@ -26626,22 +29044,22 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 5"
   },
   Stage_82077_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82077_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82078_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82078_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82079_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82079_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_8207_Desc = {
     Text = "\nĐã từng có một trường đại học tồn tại, nỗ lực đem đến tia hi vọng mong manh cùng dũng khí cho loài người \nVề phần kết cục của nó, hiện tại chúng ta đang được chứng kiến - bị chôn vùi trong vụn vỡ và hoang tàn."
@@ -26668,46 +29086,46 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 2"
   },
   Stage_82083_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82083_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82084_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82084_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82085_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82085_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82086_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82086_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82087_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82087_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82088_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82088_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82089_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82089_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_8208_Desc = {
     Text = "Chúng vặn vẹo, hòa quyện trong bóng tối, rồi được cẩn thận bảo quản trong tượng. \nĐây là một cuộc hội ngộ đã được dự mưu từ lâu."
@@ -26745,71 +29163,131 @@ local Text_Stage = readonly({
   Stage_82094_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 3"
   },
+  Stage_82095_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82095_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82096_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82096_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82097_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82097_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82098_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82098_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82099_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82099_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82100_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82100_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82101_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82101_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82102_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82102_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82103_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82103_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82104_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82104_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82105_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82105_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82106_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82106_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82107_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82107_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82108_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82108_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82109_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82109_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82110_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82110_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 5"
+  },
+  Stage_82111_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82111_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82112_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82112_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82113_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82113_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82114_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82114_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82115_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82115_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82116_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -26842,34 +29320,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 1"
   },
   Stage_82121_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82121_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82122_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82122_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82123_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82123_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82124_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82124_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82125_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82125_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82126_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -26938,28 +29416,28 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 5"
   },
   Stage_82136_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82136_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82137_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82137_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82138_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82138_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82139_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82139_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_8213_Desc = {
     Text = "\"cửa\"đã được mở, ảo mộng sắp tỉnh giấc. \n Suỵt... đừng nhìn, đừng nghe."
@@ -26968,58 +29446,64 @@ local Text_Stage = readonly({
     Text = "Chuyến hành trình Siêu Việt · Khe hở Luân chuyển IV"
   },
   Stage_82140_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82140_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82141_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82141_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82142_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82142_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82143_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82143_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82144_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82144_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82145_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82145_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82146_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82146_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82147_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82147_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
+  },
+  Stage_82148_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82148_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82149_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82149_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_8214_Desc = {
     Text = "\"cửa\"đã được mở, ảo mộng sắp tỉnh giấc. \n Suỵt... đừng nhìn, đừng nghe."
@@ -27027,11 +29511,29 @@ local Text_Stage = readonly({
   Stage_8214_Name = {
     Text = "Chuyến hành trình Siêu Việt · Khe hở Luân chuyển IV"
   },
+  Stage_82150_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82150_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82151_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82151_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82152_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82152_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82153_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82153_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82154_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -27063,11 +29565,41 @@ local Text_Stage = readonly({
   Stage_82158_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 5"
   },
+  Stage_82159_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82159_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_8215_Desc = {
     Text = "\"cửa\"đã được mở, ảo mộng sắp tỉnh giấc. \n Suỵt... đừng nhìn, đừng nghe."
   },
   Stage_8215_Name = {
     Text = "Chuyến du siêu việt · Khe hở xoay vòng III"
+  },
+  Stage_82160_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82160_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82161_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82161_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82162_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82162_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82163_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82163_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82164_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -27166,10 +29698,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 3"
   },
   Stage_82179_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82179_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_8217_Desc = {
     Text = "\"cửa\"đã được mở, ảo mộng sắp tỉnh giấc. \n Suỵt... đừng nhìn, đừng nghe."
@@ -27178,55 +29710,55 @@ local Text_Stage = readonly({
     Text = "Chuyến du siêu việt · Khe hở xoay vòng III"
   },
   Stage_82180_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82180_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82181_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82181_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82182_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82182_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82183_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82183_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82184_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82184_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
   },
   Stage_82185_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82185_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
   },
   Stage_82186_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82186_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
   },
   Stage_82187_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82187_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
   },
   Stage_82188_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82188_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
@@ -27339,6 +29871,36 @@ local Text_Stage = readonly({
   Stage_82206_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 4"
   },
+  Stage_82207_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82207_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82208_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82208_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82209_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82209_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82210_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82210_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82211_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82211_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82212_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
@@ -27370,40 +29932,40 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 3"
   },
   Stage_82217_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82217_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
-  },
-  Stage_82218_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82218_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
-  },
-  Stage_82219_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82219_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
-  },
-  Stage_82220_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82220_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
-  },
-  Stage_82221_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
-  },
-  Stage_82221_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
-  },
-  Stage_82222_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
+  Stage_82217_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82218_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82218_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82219_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82219_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82220_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82220_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82221_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+  },
+  Stage_82221_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_82222_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
   Stage_82222_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82223_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -27436,88 +29998,88 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 2"
   },
   Stage_82228_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82228_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82229_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82229_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82230_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82230_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82231_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82231_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82232_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82232_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82233_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82233_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82234_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82234_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82235_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82235_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82236_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82236_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82237_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82237_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82238_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82238_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82239_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82239_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82240_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82240_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82241_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82241_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82242_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -27613,61 +30175,61 @@ local Text_Stage = readonly({
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82257_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82258_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82258_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82259_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82259_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82260_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82260_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82261_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82261_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82262_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82262_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82263_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82263_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82264_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82264_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82265_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82265_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82266_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82266_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82267_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -27700,46 +30262,46 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 4"
   },
   Stage_82272_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82272_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82273_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82273_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82274_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82274_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82275_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82275_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82276_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82276_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82277_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82277_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82278_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82278_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82279_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -27748,22 +30310,22 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 4"
   },
   Stage_82280_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82280_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82281_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82281_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82282_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82282_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82283_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -27808,10 +30370,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 4"
   },
   Stage_82290_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82290_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82291_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -27838,10 +30400,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 5"
   },
   Stage_82295_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82295_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82296_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -27885,35 +30447,65 @@ local Text_Stage = readonly({
   Stage_82302_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 2"
   },
+  Stage_82303_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82303_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82304_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82304_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82305_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82305_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82306_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82306_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82307_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82307_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82308_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82308_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82309_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82309_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82310_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82310_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82311_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82311_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82312_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82312_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82313_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -27957,6 +30549,12 @@ local Text_Stage = readonly({
   Stage_82324_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 3"
   },
+  Stage_82325_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82325_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82326_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
@@ -27988,70 +30586,70 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 5"
   },
   Stage_82331_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82331_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82332_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82332_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82333_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82333_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82334_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82334_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82335_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82335_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82336_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82336_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82337_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82337_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82338_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82338_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82339_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82339_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82340_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82340_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82341_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82341_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82342_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -28083,65 +30681,95 @@ local Text_Stage = readonly({
   Stage_82346_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 5"
   },
+  Stage_82347_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82347_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82348_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82348_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82349_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82349_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82350_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82350_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82351_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82351_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82352_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82352_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82353_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82353_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82354_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82354_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82355_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82355_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82356_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82356_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82357_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82357_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82358_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82358_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82359_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82359_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82360_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82360_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82361_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82361_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82362_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -28209,11 +30837,23 @@ local Text_Stage = readonly({
   Stage_82372_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 3"
   },
+  Stage_82373_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82373_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82374_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82374_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 3"
+  },
+  Stage_82375_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82375_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82376_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -28287,23 +30927,53 @@ local Text_Stage = readonly({
   Stage_82387_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 2"
   },
+  Stage_82388_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82388_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82389_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82389_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82390_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82390_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82391_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82391_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82392_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82392_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82393_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82393_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82394_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82394_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82395_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82395_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82396_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -28312,16 +30982,16 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 2"
   },
   Stage_82397_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82397_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82398_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82398_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82399_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -28375,31 +31045,31 @@ local Text_Stage = readonly({
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82407_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82408_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82408_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82409_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82409_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82410_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82410_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82411_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82411_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82412_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -28480,16 +31150,16 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 1"
   },
   Stage_82425_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82425_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82426_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82426_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82427_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -28522,52 +31192,52 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 1"
   },
   Stage_82432_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82432_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82433_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82433_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82434_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82434_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82435_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82435_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82436_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82436_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82437_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82437_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82438_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82438_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82439_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82439_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82440_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -28636,34 +31306,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 4"
   },
   Stage_82451_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82451_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82452_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82452_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82453_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82453_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82454_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82454_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82455_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82455_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82456_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -28696,52 +31366,52 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 1"
   },
   Stage_82461_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82461_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82462_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82462_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82463_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82463_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82464_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82464_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82465_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82465_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82466_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82466_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82467_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82467_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82468_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82468_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82469_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -28777,61 +31447,61 @@ local Text_Stage = readonly({
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82474_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82475_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82475_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82476_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82476_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82477_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82477_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82478_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82478_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82479_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82479_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82480_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82480_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82481_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82481_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82482_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82482_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82483_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82483_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82484_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -28894,34 +31564,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 2"
   },
   Stage_82494_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82494_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82495_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82495_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82496_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82496_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82497_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82497_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82498_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82498_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82499_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -28963,55 +31633,61 @@ local Text_Stage = readonly({
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82505_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82506_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82506_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82507_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82507_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82508_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82508_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82509_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82509_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82510_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82510_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82511_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82511_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82512_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82512_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82513_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82513_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 1"
+  },
+  Stage_82514_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82514_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82515_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -29024,6 +31700,36 @@ local Text_Stage = readonly({
   },
   Stage_82516_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 1"
+  },
+  Stage_82517_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82517_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82518_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82518_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82519_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82519_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82520_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82520_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82521_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82521_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82522_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -29110,34 +31816,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 4"
   },
   Stage_82536_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82536_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82537_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82537_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82538_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82538_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82539_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82539_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82540_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82540_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82541_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -29145,41 +31851,59 @@ local Text_Stage = readonly({
   Stage_82541_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 2"
   },
+  Stage_82542_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82542_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82543_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82543_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 2"
   },
-  Stage_82546_Desc = {
+  Stage_82544_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82544_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82545_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82545_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82546_Desc = {
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82546_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82547_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82547_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82548_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82548_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82549_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82549_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82550_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82550_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82551_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -29260,64 +31984,94 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 3"
   },
   Stage_82564_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82564_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82565_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82565_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82566_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82566_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82567_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82567_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82568_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82568_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82569_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82569_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82570_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82570_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82571_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82571_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82572_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82572_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82573_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82573_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
+  },
+  Stage_82574_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82574_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82575_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82575_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82576_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82576_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82577_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82577_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82578_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82578_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82579_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -29329,37 +32083,37 @@ local Text_Stage = readonly({
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82580_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82581_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82581_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82582_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82582_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82583_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82583_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82584_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82584_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82585_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82585_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82586_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -29368,22 +32122,22 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 3"
   },
   Stage_82587_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82587_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82588_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82588_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82589_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82589_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82590_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -29467,31 +32221,31 @@ local Text_Stage = readonly({
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82603_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82604_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82604_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82605_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82605_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82606_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82606_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82607_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82607_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82608_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -29524,22 +32278,22 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 5"
   },
   Stage_82613_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82613_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82614_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82614_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82615_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82615_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82616_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -29548,10 +32302,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 1"
   },
   Stage_82617_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82617_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82618_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -29560,16 +32314,16 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 1"
   },
   Stage_82619_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82619_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82620_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82620_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82621_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -29602,10 +32356,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 2"
   },
   Stage_82626_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82626_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82627_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -29638,16 +32392,16 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 5"
   },
   Stage_82632_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82632_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82633_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82633_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82634_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -29656,40 +32410,40 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 3"
   },
   Stage_82635_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82635_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82636_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82636_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82637_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82637_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82638_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82638_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82639_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82639_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82640_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82640_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82641_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -29698,220 +32452,220 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 4"
   },
   Stage_82642_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82642_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82643_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82643_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82644_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82644_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82645_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82645_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82646_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82646_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82647_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82647_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82648_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82648_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82649_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82649_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82650_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82650_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82651_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82651_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82652_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82652_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82653_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82653_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82654_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82654_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82655_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82655_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82656_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82656_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82657_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82657_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82658_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82658_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82659_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82659_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82660_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82660_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82661_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82661_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82662_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82662_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82663_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82663_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82664_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82664_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82665_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82665_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82666_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82666_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82667_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82667_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82668_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82668_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82669_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82669_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82670_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82670_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82671_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82671_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82672_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82672_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82673_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82673_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82674_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82674_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82675_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82675_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82676_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82676_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82677_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82677_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82678_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -30034,34 +32788,64 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 4"
   },
   Stage_82698_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82698_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82699_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82699_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82700_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82700_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82701_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82701_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82702_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82702_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
+  },
+  Stage_82703_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82703_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82704_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82704_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82705_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82705_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82706_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82706_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82707_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_82707_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82708_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -30093,11 +32877,35 @@ local Text_Stage = readonly({
   Stage_82712_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 4"
   },
+  Stage_82713_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82713_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82714_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82714_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82715_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82715_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 1"
+  },
+  Stage_82716_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82716_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82717_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82717_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82718_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -30106,16 +32914,28 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 1"
   },
   Stage_82719_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82719_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
+  },
+  Stage_82720_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82720_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82721_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82721_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 2"
+  },
+  Stage_82722_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82722_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82723_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -30129,107 +32949,137 @@ local Text_Stage = readonly({
   Stage_82724_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 2"
   },
+  Stage_82725_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82725_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82726_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82726_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82727_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82727_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82728_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82728_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82729_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82729_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82730_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82730_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82731_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82731_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82732_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82732_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82733_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82733_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82734_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82734_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82735_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82735_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82736_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82736_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82737_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82737_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82738_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82738_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82739_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82739_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82740_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82740_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82741_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82741_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82742_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82742_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82743_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82743_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82744_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82744_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82745_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82745_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82746_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82746_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82747_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -30271,31 +33121,31 @@ local Text_Stage = readonly({
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82753_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82754_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82754_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82755_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82755_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82756_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82756_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82757_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82757_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82758_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -30370,64 +33220,82 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 3"
   },
   Stage_82770_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82770_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82771_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82771_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82772_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82772_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82773_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82773_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82774_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82774_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82775_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82775_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82776_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82776_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
+  },
+  Stage_82777_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82777_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82778_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82778_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82779_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82779_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
+  },
+  Stage_82780_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82780_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82781_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82781_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82782_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82782_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82783_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -30448,7 +33316,7 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 5"
   },
   Stage_82786_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82786_Name = {
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
@@ -30484,34 +33352,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 3"
   },
   Stage_82792_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82792_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82793_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82793_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82794_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82794_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82795_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82795_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82796_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82796_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82797_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -30538,10 +33406,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 5"
   },
   Stage_82801_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82801_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82802_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -30556,10 +33424,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 4"
   },
   Stage_82804_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82804_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82805_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -30610,64 +33478,64 @@ local Text_Stage = readonly({
     Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
   },
   Stage_82813_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82813_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82814_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82814_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82815_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82815_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82816_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82816_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82817_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82817_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82818_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82818_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82819_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82819_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82820_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82820_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82821_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82821_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82822_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82822_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82823_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -30700,10 +33568,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 4"
   },
   Stage_82828_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82828_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82829_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -30829,25 +33697,25 @@ local Text_Stage = readonly({
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82849_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82850_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82850_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82851_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82851_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82852_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
   },
   Stage_82852_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82853_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -30867,107 +33735,113 @@ local Text_Stage = readonly({
   Stage_82855_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 5"
   },
+  Stage_82856_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82856_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
   Stage_82857_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82857_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82858_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82858_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82859_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82859_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82860_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82860_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82861_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82861_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82862_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82862_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82863_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82863_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82864_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82864_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_82865_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82865_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_82866_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82866_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_82867_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82867_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_82868_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_82868_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_82869_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82869_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82870_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82870_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82871_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82871_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82872_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82872_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82873_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82873_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82874_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -31000,46 +33874,76 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 2"
   },
   Stage_82879_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82879_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82880_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82880_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82881_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82881_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82882_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82882_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82883_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82883_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
+  },
+  Stage_82884_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82884_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82885_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82885_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82886_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82886_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82887_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82887_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_82888_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82888_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82889_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82889_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82890_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82890_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82891_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -31048,10 +33952,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 4"
   },
   Stage_82892_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82892_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82893_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -31153,13 +34057,13 @@ local Text_Stage = readonly({
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82909_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82910_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82910_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82911_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -31195,13 +34099,13 @@ local Text_Stage = readonly({
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82916_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82917_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82917_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82918_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -31240,10 +34144,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 4"
   },
   Stage_82924_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82924_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82925_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -31282,22 +34186,22 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 4"
   },
   Stage_82931_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82931_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_82932_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82932_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82933_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82933_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82934_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -31306,16 +34210,16 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 4"
   },
   Stage_82935_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82935_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82936_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82936_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_82937_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -31384,94 +34288,94 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 1"
   },
   Stage_82948_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82948_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82949_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82949_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82950_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82950_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82951_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82951_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82952_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82952_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82953_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82953_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82954_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82954_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82955_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82955_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82956_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82956_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82957_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82957_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82958_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82958_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82959_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82959_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82960_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82960_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_82961_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82961_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82962_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82962_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82963_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -31492,34 +34396,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 5"
   },
   Stage_82966_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82966_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_82967_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82967_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_82968_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82968_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_82969_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82969_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_82970_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_82970_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_82971_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -31570,58 +34474,70 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 1"
   },
   Stage_82979_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82979_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_82980_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82980_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_82981_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82981_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_82982_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82982_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_82983_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82983_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_82984_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_82984_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_82985_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82985_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
+  },
+  Stage_82986_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82986_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82987_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82987_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_82988_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_82988_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
+  },
+  Stage_82989_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_82989_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
   },
   Stage_82990_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -31744,34 +34660,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 3"
   },
   Stage_83010_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83010_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_83011_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83011_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_83012_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83012_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_83013_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83013_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_83014_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83014_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_83015_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -31804,34 +34720,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 5"
   },
   Stage_83020_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83020_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_83021_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83021_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_83022_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83022_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83023_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83023_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_83024_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83024_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_83025_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -31843,97 +34759,127 @@ local Text_Stage = readonly({
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83026_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83027_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83027_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_83028_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83028_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_83029_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83029_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_83030_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83030_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_83031_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83031_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_83032_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83032_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_83033_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83033_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_83034_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83034_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_83035_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83035_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_83036_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83036_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
+  },
+  Stage_83037_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83037_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83038_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83038_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83039_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83039_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83040_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83040_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83041_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83041_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
   },
   Stage_83042_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83042_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_83043_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83043_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_83044_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83044_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_83045_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83045_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_83046_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83046_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_83047_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -31966,34 +34912,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 5"
   },
   Stage_83052_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83052_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_83053_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83053_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_83054_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83054_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83055_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83055_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_83056_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83056_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_83057_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -32026,34 +34972,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 2"
   },
   Stage_83062_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83062_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_83063_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83063_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_83064_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83064_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_83065_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83065_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_83066_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83066_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_83067_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -32086,34 +35032,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 5"
   },
   Stage_83072_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83072_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_83073_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83073_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_83074_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83074_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_83075_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83075_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_83076_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83076_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_83077_Desc = {
     Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
@@ -32164,34 +35110,64 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Hai: Cảnh Báo Bậc 5"
   },
   Stage_83085_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83085_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_83086_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83086_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_83087_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83087_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_83088_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83088_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_83089_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83089_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 5"
+  },
+  Stage_83090_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83090_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83091_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83091_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83092_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83092_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83093_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83093_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83094_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83094_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
   },
   Stage_83095_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -32233,61 +35209,61 @@ local Text_Stage = readonly({
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83101_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_83102_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83102_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_83103_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83103_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_83104_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83104_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_83105_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83105_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83106_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83106_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_83107_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83107_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_83108_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83108_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_83109_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83109_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
   },
   Stage_83110_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83110_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_83111_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
@@ -32320,106 +35296,166 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 5"
   },
   Stage_83116_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83116_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
+  },
+  Stage_83117_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83117_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83118_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83118_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
   },
   Stage_83119_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83119_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
+  },
+  Stage_83120_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83120_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83121_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83121_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83122_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83122_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
   },
   Stage_83123_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83123_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_83124_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83124_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83125_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83125_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83126_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83126_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_83127_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83127_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_83128_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83128_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_83129_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83129_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83130_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83130_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_83131_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83131_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_83132_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83132_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_83133_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83133_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_83134_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83134_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83135_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83135_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_83136_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83136_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_83137_Desc = {
     Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83137_Name = {
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 5"
+  },
+  Stage_83138_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83138_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83139_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83139_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83140_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83140_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83141_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83141_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83142_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83142_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
   },
   Stage_83143_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -32452,34 +35488,64 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 4"
   },
   Stage_83148_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83148_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_83149_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83149_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_83150_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83150_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_83151_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83151_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_83152_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83152_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
+  },
+  Stage_83153_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83153_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83154_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83154_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83155_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83155_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83156_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83156_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83157_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83157_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
   },
   Stage_83158_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -32512,10 +35578,10 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 3"
   },
   Stage_83163_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83163_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_83164_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -32554,34 +35620,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 5"
   },
   Stage_83170_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83170_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83171_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83171_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_83172_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83172_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_83173_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83173_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_83174_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83174_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_83175_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -32620,64 +35686,64 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Đầu Tiên: Cảnh Báo Bậc 1"
   },
   Stage_83186_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83186_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_83187_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83187_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
   },
   Stage_83188_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83188_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_83189_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83189_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_83190_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83190_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Bình thường"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm C"
   },
   Stage_83191_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83191_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83192_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83192_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_83193_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83193_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_83194_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83194_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_83195_Desc = {
-    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
   },
   Stage_83195_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_83196_Desc = {
     Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
@@ -32710,10 +35776,40 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Năm: Cảnh Báo Bậc 5"
   },
   Stage_83201_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83201_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
+  },
+  Stage_83202_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83202_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83203_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83203_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83204_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83204_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83205_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83205_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83206_Desc = {
+    Text = "Khi bóng đêm của vực sâu tràn ra; tất cả kẻ xâm nhập đều quằn quại trong nỗi kinh hoàng tột độ trước khi bị nó nuốt chửng."
+  },
+  Stage_83206_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
   },
   Stage_83207_Desc = {
     Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
@@ -32752,34 +35848,34 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Tư: Cảnh Báo Bậc 4"
   },
   Stage_83213_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83213_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·khó khăn"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm B"
   },
   Stage_83214_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83214_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_83215_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83215_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_83216_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83216_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_83217_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83217_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_83218_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
@@ -32842,112 +35938,172 @@ local Text_Stage = readonly({
     Text = "Vùng Cấm - Thảm Họa Phân Giải: Đợt Thứ Ba: Cảnh Báo Bậc 2"
   },
   Stage_83228_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83228_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Ác mộng"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm A"
   },
   Stage_83229_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83229_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Ác mộng"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm A"
   },
   Stage_83230_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83230_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Ác mộng"
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm A"
   },
   Stage_83231_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83231_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Ác mộng"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm A"
   },
   Stage_83232_Desc = {
-    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+    Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83232_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Ác mộng"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm A"
+  },
+  Stage_83233_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83233_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83234_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83234_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83235_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83235_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83236_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83236_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83237_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83237_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
   },
   Stage_83238_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83238_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Điên loạn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm S"
   },
   Stage_83239_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83239_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Điên loạn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm S"
   },
   Stage_83240_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83240_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 1·Điên loạn"
+    Text = "Vùng Cấm Thứ Nhất · Cấp Độ Nguy Hiểm S"
   },
   Stage_83241_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83241_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Điên loạn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm S"
   },
   Stage_83242_Desc = {
     Text = "Vào thời khắc thảm họa vô hình sống lại, lịch sử và hiện tại của thế giới vật chất dần chìm vào tận cùng vực sâu."
   },
   Stage_83242_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Điên loạn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm S"
   },
   Stage_83243_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83243_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·Bình thường"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm C"
   },
   Stage_83244_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83244_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·Bình thường"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm C"
   },
   Stage_83245_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83245_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 2·khó khăn"
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm B"
   },
   Stage_83246_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83246_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng 3·khó khăn"
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm B"
   },
   Stage_83247_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83247_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·khó khăn"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm B"
   },
   Stage_83248_Desc = {
-    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
   },
   Stage_83248_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·khó khăn"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm B"
   },
   Stage_83249_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83249_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 5·Bình thường"
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm C"
   },
   Stage_83250_Desc = {
-    Text = "Thủy Triều Đen đã dâng trào vượt quá ranh giới cảnh báo; giờ đây một gợn sóng nhỏ nhất cũng là mối nguy khôn lường, sẵn sàng nuốt chửng những kẻ thiếu cảnh giác."
+    Text = "Lốc xoáy Thủy Triều Đen cuồn cuộn; vùng đất tràn ngập điềm báo hiểm họa vào thời khắc bóng đêm dày đặc trở thành nhà tù giam cầm những kẻ mở đường."
   },
   Stage_83250_Name = {
-    Text = "Vùng cấm hòa hợp với thiên tai·Sóng thứ 4·Bình thường"
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm C"
+  },
+  Stage_83251_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83251_Name = {
+    Text = "Vùng Cấm Thứ Ba · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83252_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83252_Name = {
+    Text = "Vùng Cấm Thứ Hai · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83253_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83253_Name = {
+    Text = "Vùng Cấm Đầu Tiên · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83254_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83254_Name = {
+    Text = "Vùng Cấm Thứ Năm · Cấp Độ Nguy Hiểm SS"
+  },
+  Stage_83255_Desc = {
+    Text = "Thiên tai cổ xưa nay đã thức tỉnh----vượt qua ranh giới để tiến vào thực tại, rực cháy giữa đại dương sa đọa mênh mông."
+  },
+  Stage_83255_Name = {
+    Text = "Vùng Cấm Thứ Tư · Cấp Độ Nguy Hiểm SS"
   },
   Stage_88880_Desc = {
     Text = "Tôi giữ ngọn lửa mà bạn đã thắp sáng.\n Bạn đã dẫn dắt tôi, tôi sẽ trở thành mắt của bạn, giúp bạn thấy ánh sáng trở lại.\n Con đường mà bạn đã đi, tôi sẽ tiếp bước cho bạn, tất cả mọi hàng rào gỉ sét sẽ sụp đổ trước ngọn lửa này."
@@ -33996,7 +37152,7 @@ local Text_Stage = readonly({
     Text = "Bài hát của địa ngục·Năm"
   },
   Stage_95706_Desc = {
-    Text = "Những linh hồn đau thương, xinh đẹp, mang trong mình quá nhiều ký ức, chính là lý do độc nhất cho mỗi nguyên liệu.\nĐể mỗi tầng lớp, chiến đấu với đầu lưỡi của bạn, rồi hòa làm một.\n——Mỗi người đã khuất trong suốt cuộc đời đều mong chờ khoảnh khắc bị nuốt chửng này."
+    Text = "Những linh hồn đau khổ, tươi đẹp, chất chứa biết bao ký ức ấy, chính là lý do khiến mỗi nguyên liệu đều là độc nhất vô nhị.\nHãy để từng tầng vị đối kháng, giằng xé nơi đầu lưỡi của bạn, rồi các bạn hợp nhất thành một.\n— Điều mỗi người chết cả đời chờ đợi, chính là khoảnh khắc bị nuốt chửng này."
   },
   Stage_95706_Name = {
     Text = "Tiệc tùng ở linh thánh·Sáu"
@@ -34026,7 +37182,7 @@ local Text_Stage = readonly({
     Text = "Điều chế phân hủy - phần ba"
   },
   Stage_95711_Desc = {
-    Text = "Chúng tôi tôn vinh hương vị và sự vĩnh cửu, ngọn lửa chính là phản nghĩa của chúng.\nNhưng hương vị tinh túy nhất và tuyệt diệu nhất trên đời, lại đến từ ngọn lửa.\nMột sự mỉa mai tuyệt vời, phải không?"
+    Text = "Chúng ta ca ngợi sự tinh tế và vĩnh cửu, còn ngọn lửa lại là đối lập của chúng.\nThế nhưng những hương vị tuyệt vời và lâu bền nhất trên đời, lại chính là đến từ ngọn lửa.\nMột sự mỉa mai thú vị, phải không?"
   },
   Stage_95711_Name = {
     Text = "Hồn lửa chết chóc·Lần thứ nhất"
@@ -34038,7 +37194,7 @@ local Text_Stage = readonly({
     Text = "Tách biệt xương thịt·Phần một"
   },
   Stage_95713_Desc = {
-    Text = "Chúng tôi tôn vinh hương vị và sự vĩnh cửu, ngọn lửa chính là phản nghĩa của chúng.\nNhưng hương vị tinh túy nhất và tuyệt diệu nhất trên đời, lại đến từ ngọn lửa.\nMột sự mỉa mai tuyệt vời, phải không?"
+    Text = "Chúng ta ca ngợi sự tinh tế và vĩnh cửu, còn ngọn lửa lại là đối lập của chúng.\nThế nhưng những hương vị tuyệt vời và lâu bền nhất trên đời, lại chính là đến từ ngọn lửa.\nMột sự mỉa mai thú vị, phải không?"
   },
   Stage_95713_Name = {
     Text = "Làn sóng thiêu đốt·Phần 2"
@@ -34077,13 +37233,13 @@ local Text_Stage = readonly({
     Text = "Tách biệt xương thịt·Phần năm"
   },
   Stage_95720_Desc = {
-    Text = "Những linh hồn đau thương, xinh đẹp, mang trong mình quá nhiều ký ức, chính là lý do độc nhất cho mỗi nguyên liệu.\nĐể mỗi tầng lớp, chiến đấu với đầu lưỡi của bạn, rồi hòa làm một.\n——Mỗi người đã khuất trong suốt cuộc đời đều mong chờ khoảnh khắc bị nuốt chửng này."
+    Text = "Những linh hồn đau khổ, tươi đẹp, chất chứa biết bao ký ức ấy, chính là lý do khiến mỗi nguyên liệu đều là độc nhất vô nhị.\nHãy để từng tầng vị đối kháng, giằng xé nơi đầu lưỡi của bạn, rồi các bạn hợp nhất thành một.\n— Điều mỗi người chết cả đời chờ đợi, chính là khoảnh khắc bị nuốt chửng này."
   },
   Stage_95720_Name = {
     Text = "Tiệc tùng ở linh thánh·Một"
   },
   Stage_95721_Desc = {
-    Text = "Chúng tôi tôn vinh hương vị và sự vĩnh cửu, ngọn lửa chính là phản nghĩa của chúng.\nNhưng hương vị tinh túy nhất và tuyệt diệu nhất trên đời, lại đến từ ngọn lửa.\nMột sự mỉa mai tuyệt vời, phải không?"
+    Text = "Chúng ta ca ngợi sự tinh tế và vĩnh cửu, còn ngọn lửa lại là đối lập của chúng.\nThế nhưng những hương vị tuyệt vời và lâu bền nhất trên đời, lại chính là đến từ ngọn lửa.\nMột sự mỉa mai thú vị, phải không?"
   },
   Stage_95721_Name = {
     Text = "Hồn lửa chết chóc·Lần thứ sáu"
@@ -34101,13 +37257,13 @@ local Text_Stage = readonly({
     Text = "Tách biệt xương thịt·Phần hai"
   },
   Stage_95724_Desc = {
-    Text = "Chúng tôi tôn vinh hương vị và sự vĩnh cửu, ngọn lửa chính là phản nghĩa của chúng.\nNhưng hương vị tinh túy nhất và tuyệt diệu nhất trên đời, lại đến từ ngọn lửa.\nMột sự mỉa mai tuyệt vời, phải không?"
+    Text = "Chúng ta ca ngợi sự tinh tế và vĩnh cửu, còn ngọn lửa lại là đối lập của chúng.\nThế nhưng những hương vị tuyệt vời và lâu bền nhất trên đời, lại chính là đến từ ngọn lửa.\nMột sự mỉa mai thú vị, phải không?"
   },
   Stage_95724_Name = {
     Text = "Hồn lửa chết chóc·Lần thứ năm"
   },
   Stage_95725_Desc = {
-    Text = "Những linh hồn đau thương, xinh đẹp, mang trong mình quá nhiều ký ức, chính là lý do độc nhất cho mỗi nguyên liệu.\nĐể mỗi tầng lớp, chiến đấu với đầu lưỡi của bạn, rồi hòa làm một.\n——Mỗi người đã khuất trong suốt cuộc đời đều mong chờ khoảnh khắc bị nuốt chửng này."
+    Text = "Những linh hồn đau khổ, tươi đẹp, chất chứa biết bao ký ức ấy, chính là lý do khiến mỗi nguyên liệu đều là độc nhất vô nhị.\nHãy để từng tầng vị đối kháng, giằng xé nơi đầu lưỡi của bạn, rồi các bạn hợp nhất thành một.\n— Điều mỗi người chết cả đời chờ đợi, chính là khoảnh khắc bị nuốt chửng này."
   },
   Stage_95725_Name = {
     Text = "Tiệc tùng ở linh thánh·Năm"
@@ -34131,7 +37287,7 @@ local Text_Stage = readonly({
     Text = "Điều chế phân hủy - phần hai"
   },
   Stage_95730_Desc = {
-    Text = "Chúng tôi tôn vinh hương vị và sự vĩnh cửu, ngọn lửa chính là phản nghĩa của chúng.\nNhưng hương vị tinh túy nhất và tuyệt diệu nhất trên đời, lại đến từ ngọn lửa.\nMột sự mỉa mai tuyệt vời, phải không?"
+    Text = "Chúng ta ca ngợi sự tinh tế và vĩnh cửu, còn ngọn lửa lại là đối lập của chúng.\nThế nhưng những hương vị tuyệt vời và lâu bền nhất trên đời, lại chính là đến từ ngọn lửa.\nMột sự mỉa mai thú vị, phải không?"
   },
   Stage_95730_Name = {
     Text = "Hồn lửa chết chóc·Lần thứ ba"
@@ -34149,13 +37305,13 @@ local Text_Stage = readonly({
     Text = "Tách biệt xương thịt·Điên loạn"
   },
   Stage_95733_Desc = {
-    Text = "Những linh hồn đau thương, xinh đẹp, mang trong mình quá nhiều ký ức, chính là lý do độc nhất cho mỗi nguyên liệu.\nĐể mỗi tầng lớp, chiến đấu với đầu lưỡi của bạn, rồi hòa làm một.\n——Mỗi người đã khuất trong suốt cuộc đời đều mong chờ khoảnh khắc bị nuốt chửng này."
+    Text = "Những linh hồn đau khổ, tươi đẹp, chất chứa biết bao ký ức ấy, chính là lý do khiến mỗi nguyên liệu đều là độc nhất vô nhị.\nHãy để từng tầng vị đối kháng, giằng xé nơi đầu lưỡi của bạn, rồi các bạn hợp nhất thành một.\n— Điều mỗi người chết cả đời chờ đợi, chính là khoảnh khắc bị nuốt chửng này."
   },
   Stage_95733_Name = {
     Text = "Tiệc tùng ở linh thánh·Bốn"
   },
   Stage_95734_Desc = {
-    Text = "Chúng tôi tôn vinh hương vị và sự vĩnh cửu, ngọn lửa chính là phản nghĩa của chúng.\nNhưng hương vị tinh túy nhất và tuyệt diệu nhất trên đời, lại đến từ ngọn lửa.\nMột sự mỉa mai tuyệt vời, phải không?"
+    Text = "Chúng ta ca ngợi sự tinh tế và vĩnh cửu, còn ngọn lửa lại là đối lập của chúng.\nThế nhưng những hương vị tuyệt vời và lâu bền nhất trên đời, lại chính là đến từ ngọn lửa.\nMột sự mỉa mai thú vị, phải không?"
   },
   Stage_95734_Name = {
     Text = "Hồn lửa chết chóc·Lần thứ tư"
@@ -34167,7 +37323,7 @@ local Text_Stage = readonly({
     Text = "Mở quan tài·Điên loạn"
   },
   Stage_95736_Desc = {
-    Text = "Những linh hồn đau thương, xinh đẹp, mang trong mình quá nhiều ký ức, chính là lý do độc nhất cho mỗi nguyên liệu.\nĐể mỗi tầng lớp, chiến đấu với đầu lưỡi của bạn, rồi hòa làm một.\n——Mỗi người đã khuất trong suốt cuộc đời đều mong chờ khoảnh khắc bị nuốt chửng này."
+    Text = "Những linh hồn đau khổ, tươi đẹp, chất chứa biết bao ký ức ấy, chính là lý do khiến mỗi nguyên liệu đều là độc nhất vô nhị.\nHãy để từng tầng vị đối kháng, giằng xé nơi đầu lưỡi của bạn, rồi các bạn hợp nhất thành một.\n— Điều mỗi người chết cả đời chờ đợi, chính là khoảnh khắc bị nuốt chửng này."
   },
   Stage_95736_Name = {
     Text = "Tiệc tùng ở linh thánh·Hai"
@@ -34179,7 +37335,7 @@ local Text_Stage = readonly({
     Text = "Điều chế phân hủy - phần một"
   },
   Stage_95738_Desc = {
-    Text = "Những linh hồn đau thương, xinh đẹp, mang trong mình quá nhiều ký ức, chính là lý do độc nhất cho mỗi nguyên liệu.\nĐể mỗi tầng lớp, chiến đấu với đầu lưỡi của bạn, rồi hòa làm một.\n——Mỗi người đã khuất trong suốt cuộc đời đều mong chờ khoảnh khắc bị nuốt chửng này."
+    Text = "Những linh hồn đau khổ, tươi đẹp, chất chứa biết bao ký ức ấy, chính là lý do khiến mỗi nguyên liệu đều là độc nhất vô nhị.\nHãy để từng tầng vị đối kháng, giằng xé nơi đầu lưỡi của bạn, rồi các bạn hợp nhất thành một.\n— Điều mỗi người chết cả đời chờ đợi, chính là khoảnh khắc bị nuốt chửng này."
   },
   Stage_95738_Name = {
     Text = "Tiệc tùng ở linh thánh·Điên loạn"
@@ -34191,13 +37347,13 @@ local Text_Stage = readonly({
     Text = "Tách biệt xương thịt·Phần ba"
   },
   Stage_95740_Desc = {
-    Text = "Chúng tôi tôn vinh hương vị và sự vĩnh cửu, ngọn lửa chính là phản nghĩa của chúng.\nNhưng hương vị tinh túy nhất và tuyệt diệu nhất trên đời, lại đến từ ngọn lửa.\nMột sự mỉa mai tuyệt vời, phải không?"
+    Text = "Chúng ta ca ngợi sự tinh tế và vĩnh cửu, còn ngọn lửa lại là đối lập của chúng.\nThế nhưng những hương vị tuyệt vời và lâu bền nhất trên đời, lại chính là đến từ ngọn lửa.\nMột sự mỉa mai thú vị, phải không?"
   },
   Stage_95740_Name = {
     Text = "Hồn lửa chết chóc·Điên loạ"
   },
   Stage_95741_Desc = {
-    Text = "Những linh hồn đau thương, xinh đẹp, mang trong mình quá nhiều ký ức, chính là lý do độc nhất cho mỗi nguyên liệu.\nĐể mỗi tầng lớp, chiến đấu với đầu lưỡi của bạn, rồi hòa làm một.\n——Mỗi người đã khuất trong suốt cuộc đời đều mong chờ khoảnh khắc bị nuốt chửng này."
+    Text = "Những linh hồn đau khổ, tươi đẹp, chất chứa biết bao ký ức ấy, chính là lý do khiến mỗi nguyên liệu đều là độc nhất vô nhị.\nHãy để từng tầng vị đối kháng, giằng xé nơi đầu lưỡi của bạn, rồi các bạn hợp nhất thành một.\n— Điều mỗi người chết cả đời chờ đợi, chính là khoảnh khắc bị nuốt chửng này."
   },
   Stage_95741_Name = {
     Text = "Tiệc tùng ở linh thánh·Ba"
@@ -34401,7 +37557,7 @@ local Text_Stage = readonly({
     Text = "Múa điên Kim Ngưu·chiếc thứ ba"
   },
   Stage_97089_Desc = {
-    Text = "Những vũ công cuồng nhiệt xoay quanh thần tượng hư ảo, không ai đoái hoài đến tàn tích của tín ngưỡng, chỉ có vòng xoáy hoan lạc cuốn chặt hơn trong sự mất kiểm soát.\nKhoảnh khắc này, mọi xấu hổ và e dè đều tan biến trong vòng xoay cuồng nhiệt, chúng sinh chỉ cuồng vũ vì ảo ảnh. \nPickman cười lớn, mời bạn gia nhập điệu nhảy cuồng nhiệt này."
+    Text = "Vũ công cuồng nhiệt xoay quanh thần tượng mộng ảo, không ai để ý đến đống đổ nát của niềm tin, chỉ có xoáy lạc thú càng ngày càng chặt trong mất kiểm soát.\nLúc này, tất cả sự xấu hổ và e ngại tan biến trong vòng xoay cuồng nhiệt, mỗi sinh linh chỉ điên cuồng nhảy múa vì ảo ảnh. \nPikeman cười lớn, mời bạn tham gia điệu nhảy cuồng nhiệt này."
   },
   Stage_97089_Name = {
     Text = "Múa điên Kim Ngưu·chiếc thứ nhất"
@@ -34467,7 +37623,7 @@ local Text_Stage = readonly({
     Text = "Màu đỏ lan tỏa · Một"
   },
   Stage_97100_Desc = {
-    Text = "Những vũ công cuồng nhiệt xoay quanh thần tượng hư ảo, không ai đoái hoài đến tàn tích của tín ngưỡng, chỉ có vòng xoáy hoan lạc cuốn chặt hơn trong sự mất kiểm soát.\nKhoảnh khắc này, mọi xấu hổ và e dè đều tan biến trong vòng xoay cuồng nhiệt, chúng sinh chỉ cuồng vũ vì ảo ảnh. \nPickman cười lớn, mời bạn gia nhập điệu nhảy cuồng nhiệt này."
+    Text = "Vũ công cuồng nhiệt xoay quanh thần tượng mộng ảo, không ai để ý đến đống đổ nát của niềm tin, chỉ có xoáy lạc thú càng ngày càng chặt trong mất kiểm soát.\nLúc này, tất cả sự xấu hổ và e ngại tan biến trong vòng xoay cuồng nhiệt, mỗi sinh linh chỉ điên cuồng nhảy múa vì ảo ảnh. \nPikeman cười lớn, mời bạn tham gia điệu nhảy cuồng nhiệt này."
   },
   Stage_97100_Name = {
     Text = "Múa điên Kim Ngưu·chiếc thứ hai"

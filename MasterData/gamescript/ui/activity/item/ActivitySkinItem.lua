@@ -14,6 +14,14 @@ function ActivitySkinItem:OnBind(binder)
   self.binder:SetImage(self.ui.Image_Quality, AwakerSkinCfgUtils.GetSkinQualityImage(self.skinTid))
   self.binder:SetActive(self.ui.Image_RedDot, false)
   self.binder:BindButtonClick(self.ui.Btn_Skin_Click, System.fn(self, self.OnClickSkin))
+  if self.ui.Group_Own then
+    if self.ui.Text_Own then
+      self.binder:SetText(self.ui.Text_Own, LT.Text("Owned"))
+    end
+    self.binder:BindToVisible(self.ui.Group_Own, function()
+      return AwakerSkinUtils.IsOwnSkin(self.skinTid)
+    end)
+  end
 end
 
 function ActivitySkinItem:OnClickSkin()

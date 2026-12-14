@@ -73,12 +73,19 @@ end
 function BattleSpineComp:UnloadAssetFunc()
   for index, animCfg in ipairs(self.allAnimConfigs) do
     local pooledGameObject = self.pooledGameObjectMap[index]
-    if self.entity.role.camp == bc.BattleCamp.Camp1 then
-      local spineAssetPath = animCfg.spineName
-      self:ResetDissolveProgress()
-      Pool.FreeWithTag(PooledGameObject, spineAssetPath, pooledGameObject)
-    else
-      pooledGameObject:Dispose()
+    if pooledGameObject then
+      local returnToPool = self.entity.role.camp == bc.BattleCamp.Camp1 and not IsNil(pooledGameObject.rootNode)
+      if returnToPool then
+        self:ResetDissolveProgress()
+        Pool.FreeWithTag(PooledGameObject, animCfg.spineName, pooledGameObject)
+      else
+        local pool = pooledGameObject.pool
+        if pool then
+          pool.usingObjects[pooledGameObject] = nil
+          pooledGameObject.pool = nil
+        end
+        pooledGameObject:Dispose()
+      end
     end
   end
 end
@@ -96,6 +103,9 @@ function BattleSpineComp:ResetDissolveProgress()
 end
 
 function BattleSpineComp:SetPosition(positionIndex)
+  if IsNil(self.visualNode) then
+    return
+  end
   positionIndex = positionIndex or 0
   self.visualNode.transform.localPosition = Vector3_Zero
   local positionShift = self.visualNode:GetComponent(typeof(PositionShift))
@@ -116,8 +126,7 @@ function BattleSpineComp:GetTentacleHitPos()
   if root then
     return root.transform.position
   end
-  do return self.GetFootPosition end
-  return self.GetFootPosition, self
+  return self:GetFootPosition()
 end
 
 function BattleSpineComp:GetFootPosition()
@@ -203,8 +212,7 @@ end
 
 function BattleSpineComp:GetIdleTimelineData(animName)
   local newAniName = animName or "Idle_1"
-  do return self.GetActTimelineData, self end
-  return self.GetActTimelineData, self, newAniName
+  return self:GetActTimelineData(newAniName)
 end
 
 function BattleSpineComp:GetSpineAnimDuration(animName)

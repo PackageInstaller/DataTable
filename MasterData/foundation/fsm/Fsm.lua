@@ -50,8 +50,7 @@ function Fsm:GetState(state)
 end
 
 function Fsm:GetStateInstance(state, T)
-  do return self:GetState(state).Instance.cast, self:GetState(state).Instance end
-  return self:GetState(state).Instance.cast, self:GetState(state).Instance, T
+  return self:GetState(state).Instance:cast(T)
 end
 
 function Fsm:HasState(state)
@@ -144,8 +143,7 @@ function Fsm:CheckTrigger(input, target)
 end
 
 function Fsm:State(state)
-  do return self.AddOrGetState, self end
-  return self.AddOrGetState, self, state
+  return self:AddOrGetState(state)
 end
 
 function Fsm:OnStateChanged(e)
@@ -154,8 +152,7 @@ function Fsm:OnStateChanged(e)
 end
 
 function Fsm:GlobalTransitionTo(state)
-  do return self.AddOrGetGlobalTransition, self end
-  return self.AddOrGetGlobalTransition, self, state
+  return self:AddOrGetGlobalTransition(state)
 end
 
 return Fsm

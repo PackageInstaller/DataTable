@@ -70,8 +70,7 @@ function AwakerLevelUpPanel:OnBind(binder)
     end
     local tid = self.model.selectAwakerId
     local currLevelLimit = self.model:GetAwakerCurrLevelLimit(tid)
-    do return math.min, model.targetLevel end
-    return math.min, model.targetLevel, currLevelLimit
+    return math.min(model.targetLevel, currLevelLimit)
   end)
   binder:BindToText(self.ui.Text_Level_Total, function()
     local showStr = string.format("/ %s", model.maxLevel)
@@ -106,12 +105,10 @@ function AwakerLevelUpPanel:OnBind(binder)
     return model.level < model.targetLevel
   end)
   binder:BindToImage(self.ui.Image_Coin_Icon, function()
-    do return model.GetExpIcon end
-    return model.GetExpIcon, model
+    return model:GetExpIcon()
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Levelup_List, function()
-    do return model.GetImproveAttrList end
-    return model.GetImproveAttrList, model
+    return model:GetImproveAttrList()
   end, function(itemBinder, obj, index)
     local list = model:GetImproveAttrList()
     local data = list[index]

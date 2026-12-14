@@ -227,13 +227,13 @@ local Text_Voice = readonly({
     Text = "Chat: About Hameln"
   },
   Voice_100372_UnlockDesc = {
-    Text = "Unlocks after acquiring Awakener \"Sanga\""
+    Text = "Unlocks after acquiring Awakener \"Hameln\""
   },
   Voice_100373_AwakerVoiceContent = {
     Text = "Look, Keeper! The eternal, mad scene on the canvas! So beautiful, so devastating! What grows from this madness and pain is art..."
   },
   Voice_100373_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_100373_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -280,7 +280,7 @@ local Text_Voice = readonly({
     Text = "Hahaha! Mine, all mine! All of Mythag's candies belong to me! What are you waiting for? Follow me, the great Candy Witch! We're going to conquer every candy shop in Londinium right now!"
   },
   Voice_117792_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_117792_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -540,14 +540,12 @@ local Text_Voice = readonly({
   Voice_122115_AwakerVoiceContent = {
     Text = "Illusion, Inversion... These are the instruments of Fate!"
   },
-  Voice_122115_AwakerVoiceTitle = {
-    Text = "Over-Exaltation"
-  },
+  Voice_122115_AwakerVoiceTitle = {Text = "Over-Exalt"},
   Voice_122117_AwakerVoiceContent = {
     Text = "Illusion, Inversion... These are the instruments of Fate!"
   },
   Voice_122117_AwakerVoiceTitle = {
-    Text = "Over-Exaltation: II"
+    Text = "Over-Exalt: II"
   },
   Voice_123312_AwakerVoiceContent = {
     Text = "So my true self doesn't scare you because you've \"seen true terror\"? Hmph... a cunning reply. But that just makes me... want to pick you apart even more."
@@ -694,7 +692,7 @@ local Text_Voice = readonly({
     Text = "I know as much about Dissolution as I do about the Mist Disaster back home—nothing, that is. But that's precisely what makes them so fascinating, right?"
   },
   Voice_123787_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_123788_AwakerVoiceContent = {
     Text = "Name's Mouchette, investigator of... Oh right, I'm not A.U.G.E.'s vanguard anymore. Let me reintroduce myself—I'm Mouchette, just a sweet, cute girl."
@@ -749,7 +747,7 @@ local Text_Voice = readonly({
     Text = "Chat: About Salvador"
   },
   Voice_123797_UnlockDesc = {
-    Text = "Unlock after acquiring Awakener \"Salvador\""
+    Text = "Unlocks after acquiring Awakener \"Salvador\""
   },
   Voice_123798_AwakerVoiceContent = {
     Text = "Hah, not bad..."
@@ -776,7 +774,7 @@ local Text_Voice = readonly({
     Text = "You know, it doesn't seem so bad to stay here for a while. I'll remember everything that happens here, write it down, and share it with them back home. How about the title <Italic:Mouchette's Otherworld Adventure>? It has a nice ring to it, right?"
   },
   Voice_123802_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_123802_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -788,7 +786,7 @@ local Text_Voice = readonly({
     Text = "Chat: About Murphy"
   },
   Voice_123803_UnlockDesc = {
-    Text = "Unlock after acquiring Awakener \"Murphy\""
+    Text = "Unlocks after acquiring Awakener \"Murphy\""
   },
   Voice_123804_AwakerVoiceContent = {
     Text = "I'm still stuck here, but hey, getting stronger is always nice."
@@ -803,7 +801,7 @@ local Text_Voice = readonly({
     Text = "Chat: About Karen"
   },
   Voice_123805_UnlockDesc = {
-    Text = "Unlock after acquiring Awakener \"Karen\""
+    Text = "Unlocks after acquiring Awakener \"Karen\""
   },
   Voice_123806_AwakerVoiceContent = {
     Text = "Haha, now this is the life! Beats the boring daily grind any day!"
@@ -995,7 +993,7 @@ Do not trouble yourself; you are not like those common multitude.
 Hush. Do not look behind me. Pay no mind to the unseen caress. Look into my eyes, and my eyes alone.]]
   },
   Voice_126972_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_126972_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -1051,7 +1049,7 @@ All things end in the Void. Why not seek some further pleasure with me before th
 Rest assured, should the day come that you cannot resist the Dissolution further, I shall not allow It to claim you first.]]
   },
   Voice_126983_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_126984_AwakerVoiceContent = {Text = "Boring."},
   Voice_126984_AwakerVoiceTitle = {Text = "Strike: I"},
@@ -1185,7 +1183,7 @@ Ah, mere happy ravings. Please pay them no mind.]]
     Text = "No, no! Coalsie, Vortice protect!"
   },
   Voice_129664_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_129665_AwakerVoiceContent = {
     Text = "Again? Again!"
@@ -1220,7 +1218,7 @@ Ah, mere happy ravings. Please pay them no mind.]]
     Text = "Whirlpool! Strong! Good!"
   },
   Voice_129672_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_129672_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -1368,7 +1366,7 @@ Ah, mere happy ravings. Please pay them no mind.]]
     Text = "The tragedy before you is only one glance among countless possibilities.\n\nBeyond fate's curtain lies a stage swallowed in darkness—\nlights extinguished, players gone, everything returning to the deep.\n\nBut that is not where it ends.\nI carry the resolve to endure this thankless labor, until the day the lights return."
   },
   Voice_133721_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_133722_AwakerVoiceContent = {
     Text = "Every soul's fate is carried along by threads... but yours is a script I cannot decipher. I find myself looking forward to whatever improvisation you will bring to this world."
@@ -1386,7 +1384,7 @@ Ah, mere happy ravings. Please pay them no mind.]]
     Text = "Everything is a past epilogue. Everything is a new prologue. The new chapter between us waits for you to write it, Keeper."
   },
   Voice_133725_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_133725_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -1477,7 +1475,7 @@ That is precisely what makes this story so captivating.]]
     Text = "Chat: About Hameln"
   },
   Voice_133737_UnlockDesc = {
-    Text = "Unlocks after acquiring Awakener \"Sanga\""
+    Text = "Unlocks after acquiring Awakener \"Hameln\""
   },
   Voice_133738_AwakerVoiceContent = {
     Text = "Another story, beautifully complete, draws to its close."
@@ -1542,7 +1540,7 @@ In those moments, I go to the theater. To perform the sorrows and joys I have sp
   },
   Voice_133747_AwakerVoiceContent = {Text = "Ugh..."},
   Voice_133747_AwakerVoiceTitle = {Text = "Hit: III"},
-  Voice_133748_AwakerVoiceContent = {Text = "Heh..."},
+  Voice_133748_AwakerVoiceContent = {Text = "Ah..."},
   Voice_133748_AwakerVoiceTitle = {Text = "Strike: I"},
   Voice_133749_AwakerVoiceContent = {
     Text = "Here it is woven. Here it is weighed. Here it is severed."
@@ -1754,7 +1752,7 @@ The curtain has risen, Keeper. This is where your story, and mine, begins.]]
     Text = "After all my tests, I understand a lot more now. The \"spirituality\" each Awakener carries—they're all completely different. And, it seems like my Silver Core's spirituality is... \"love.\""
   },
   Voice_139884_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_139884_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -1770,7 +1768,9 @@ The curtain has risen, Keeper. This is where your story, and mine, begins.]]
   },
   Voice_139886_AwakerVoiceTitle = {Text = "Over-Exalt"},
   Voice_139887_AwakerVoiceContent = {
-    Text = "\"<Italic:On one of these stars, my flower is blooming...>\"\nI feel like you’ve said something like that before."
+    Text = [[
+"<Italic:On one of these stars, my flower is blooming...>"
+I feel like you've said something like that before.]]
   },
   Voice_139887_AwakerVoiceTitle = {
     Text = "Affinity: II"
@@ -1901,7 +1901,7 @@ I'm Saya, and... nice to meet you!]]
     Text = "Certain threats out there could bring darkness great enough to destroy this world, right? I know. Professor Doll told me all about it."
   },
   Voice_140539_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_140540_AwakerVoiceContent = {
     Text = "I don't like people who are rough. They give me a bad feeling..."
@@ -1934,7 +1934,7 @@ I'm Saya, and... nice to meet you!]]
     Text = "Such a pity. When you change your mind, you know where to find me."
   },
   Voice_143501_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_143501_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -2025,7 +2025,7 @@ It's right here, in my body. You're welcome to come back anytime.]]
     Text = "Erasing memory. Erasing existence. Familiar, isn't it? You know what I mean. Different origins—and yet They always breed in the dark."
   },
   Voice_143518_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_143519_AwakerVoiceContent = {
     Text = "Fools. To even dare encroach upon me..."
@@ -2231,7 +2231,7 @@ And some fools actually put us on the same altar? What an insult!]]
     Text = "I care little for the fading of this world—but I will not let it hinder my pursuit of strength."
   },
   Voice_146167_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_146168_AwakerVoiceContent = {
     Text = "Doubting the value of existence simply because oblivion awaits... I have no interest in such childish debates. Destruction means nothing, nor does memory. Power itself is the meaning."
@@ -2240,7 +2240,7 @@ And some fools actually put us on the same altar? What an insult!]]
     Text = "Chat: About Doll: Inferno"
   },
   Voice_146168_UnlockDesc = {
-    Text = "Unlock after acquiring Awakener \"Doll: Inferno\"."
+    Text = "Unlocks after acquiring Awakener \"Doll: Inferno\""
   },
   Voice_146169_AwakerVoiceContent = {
     Text = "I see an alien will in your eyes. Impure, but tenacious enough. Come, show me what strength or longing brought you before me."
@@ -2387,7 +2387,7 @@ And some fools actually put us on the same altar? What an insult!]]
     Text = "Ah, I see... there never was an end to power. The true challenge has only just begun! It was you who brought me here and showed me the reality. Soon, I shall present a more perfect warrior before you. Ensure that you return even stronger, my \"opponent.\""
   },
   Voice_146193_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_146193_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -2468,17 +2468,17 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
     Text = "Unlocks at Enlighten Level 1"
   },
   Voice_147494_AwakerVoiceContent = {
-    Text = "(A passage of hoarse, gentle singing)"
+    Text = "(Slow, husky singing)"
   },
-  Voice_147494_AwakerVoiceTitle = {Text = "Skill·II"},
+  Voice_147494_AwakerVoiceTitle = {Text = "Skill: II"},
   Voice_147495_AwakerVoiceContent = {
-    Text = "The Audience, I need more Audience..."
+    Text = "An audience... I need more of an audience..."
   },
   Voice_147495_AwakerVoiceTitle = {
     Text = "Investigation Halted"
   },
   Voice_147496_AwakerVoiceContent = {
-    Text = "Sand... A white desert... It's dangerous here. Hurry, come with me and leave."
+    Text = "Sand... a white desert... It's dangerous here. Quickly, come away with me."
   },
   Voice_147496_AwakerVoiceTitle = {
     Text = "Affinity: II"
@@ -2487,7 +2487,7 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
     Text = "Unlocks at Affinity Level 4"
   },
   Voice_147497_AwakerVoiceContent = {
-    Text = "I still remember the maps of the new homeland—all in color, so beautiful. That's where we're supposed to go. We can sing, and we can find happiness."
+    Text = "I still remember the maps of our new home. All in color, so very beautiful. That's where we're meant to go. We can sing there. We can be happy there."
   },
   Voice_147497_AwakerVoiceTitle = {
     Text = "Chat: What I Like"
@@ -2501,22 +2501,22 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
   Voice_147499_UnlockDesc = {
     Text = "Unlocks at Affinity Level 10"
   },
-  Voice_147500_AwakerVoiceContent = {Text = "Hmm...?"},
+  Voice_147500_AwakerVoiceContent = {Text = "Huh...?"},
   Voice_147500_AwakerVoiceTitle = {Text = "Hit: I"},
   Voice_147501_AwakerVoiceContent = {
-    Text = "That is... the voice of the Astral Dome..."
+    Text = "That is... the Voice of the Firmament..."
   },
   Voice_147501_AwakerVoiceTitle = {
     Text = "Upgrade: III"
   },
   Voice_147502_AwakerVoiceContent = {
-    Text = "You're here again. Just like before, sit beside me and join The Vigil. What are we waiting for...? The Vigil... is Just The Vigil."
+    Text = "You've come again. Sit beside me, like before, and let's wait together. Wait for what...? We just wait. Waiting is just... waiting."
   },
   Voice_147502_AwakerVoiceTitle = {
     Text = "Chat: About the Keeper"
   },
   Voice_147503_AwakerVoiceContent = {
-    Text = "A perfect rehearsal. I think I'm ready to take the stage."
+    Text = "A flawless rehearsal. I believe I'm ready for the stage."
   },
   Voice_147503_AwakerVoiceTitle = {
     Text = "Enlighten: Elevate"
@@ -2527,25 +2527,25 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
   Voice_147504_AwakerVoiceContent = {Text = "Fall."},
   Voice_147504_AwakerVoiceTitle = {Text = "Strike: I"},
   Voice_147505_AwakerVoiceContent = {
-    Text = "Dedicated to desolation and death."
+    Text = "To desolation, and to death."
   },
   Voice_147505_AwakerVoiceTitle = {Text = "Rouse"},
   Voice_147506_AwakerVoiceContent = {
-    Text = "I am neither a madman, nor have I ever felt sorrow. Pay no heed to such absurd rumors."
+    Text = "I am not mad, nor have I ever known sorrow. Pay no mind to such absurd rumors."
   },
   Voice_147506_AwakerVoiceTitle = {
     Text = "Chat: What I Hate"
   },
   Voice_147507_AwakerVoiceContent = {
-    Text = "Strange, they seem to be terrified of my singing..."
+    Text = "How strange... They seem terrified of my singing..."
   },
   Voice_147507_AwakerVoiceTitle = {
-    Text = "Investigation Successful"
+    Text = "Investigation Success"
   },
   Voice_147508_AwakerVoiceContent = {Text = "Shh..."},
   Voice_147508_AwakerVoiceTitle = {Text = "Skill: I"},
   Voice_147509_AwakerVoiceContent = {
-    Text = "What a beautiful stage costume, all sparkly, so sparkly..."
+    Text = "What a lovely stage costume. So sparkly... so sparkly..."
   },
   Voice_147509_AwakerVoiceTitle = {
     Text = "Enlighten: Insight"
@@ -2556,13 +2556,13 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
   Voice_147510_AwakerVoiceContent = {Text = "—"},
   Voice_147510_AwakerVoiceTitle = {Text = "Upgrade: I"},
   Voice_147511_AwakerVoiceContent = {
-    Text = "O colors of the Stars that endure to this day."
+    Text = "O Colours of the stars, lingering still..."
   },
   Voice_147511_AwakerVoiceTitle = {Text = "Exalt"},
   Voice_147512_AwakerVoiceContent = {Text = "Sing."},
-  Voice_147512_AwakerVoiceTitle = {Text = "Strike·II"},
+  Voice_147512_AwakerVoiceTitle = {Text = "Strike: II"},
   Voice_147513_AwakerVoiceContent = {
-    Text = "Proper vocal training...? But I'm quite happy with my voice as it is."
+    Text = "Proper voice training...? But I like my voice just the way it is."
   },
   Voice_147513_AwakerVoiceTitle = {
     Text = "Enlighten: Ponder"
@@ -2575,7 +2575,7 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
     Text = "Chat: Touch"
   },
   Voice_147515_AwakerVoiceContent = {
-    Text = "My voice seems to have changed a little..."
+    Text = "My voice... it seems to have changed a little..."
   },
   Voice_147515_AwakerVoiceTitle = {
     Text = "Enlighten: Reflect"
@@ -2584,64 +2584,64 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
     Text = "Unlocks at Enlighten Level 3"
   },
   Voice_147516_AwakerVoiceContent = {
-    Text = "So, how is it? Do you like my singing?"
+    Text = "Well? Did you enjoy my singing?"
   },
   Voice_147516_AwakerVoiceTitle = {Text = "Awaken"},
   Voice_147517_AwakerVoiceContent = {
-    Text = "Sleep peacefully..."
+    Text = "Rest now..."
   },
   Voice_147517_AwakerVoiceTitle = {Text = "Skill: I"},
   Voice_147518_AwakerVoiceContent = {Text = "—"},
   Voice_147518_AwakerVoiceTitle = {
     Text = "Investigation Begins"
   },
-  Voice_147519_AwakerVoiceContent = {Text = "Okay."},
+  Voice_147519_AwakerVoiceContent = {Text = "All right."},
   Voice_147519_AwakerVoiceTitle = {
     Text = "Defense: II"
   },
   Voice_147520_AwakerVoiceContent = {Text = "Ah!"},
   Voice_147520_AwakerVoiceTitle = {Text = "Hit: III"},
   Voice_147521_AwakerVoiceContent = {
-    Text = "Thank you... Should I be saying thank you?"
+    Text = "Thank you... Is \"thank you\" what I'm supposed to say?"
   },
   Voice_147521_AwakerVoiceTitle = {
     Text = "Upgrade: II"
   },
-  Voice_147522_AwakerVoiceContent = {Text = "*sigh*..."},
+  Voice_147522_AwakerVoiceContent = {Text = "Sigh..."},
   Voice_147522_AwakerVoiceTitle = {Text = "Defense: I"},
   Voice_147523_AwakerVoiceContent = {
-    Text = "Shine your radiance."
+    Text = "Shine forth."
   },
   Voice_147523_AwakerVoiceTitle = {Text = "Exalt"},
   Voice_147524_AwakerVoiceContent = {
-    Text = "A feeling I haven't felt in so long... Finally, a Return to the stage. Thank you, Keeper."
+    Text = "It's been so long... At last, I'm back on stage. Thank you, Keeper."
   },
   Voice_147524_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_147524_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
   },
   Voice_147525_AwakerVoiceContent = {
-    Text = "Pardon the intrusion... Could you Unleash me down from this tree? I don't remember why I climbed up here. Perhaps it was because the clouds overhead stirred a certain nostalgia..."
+    Text = "Sorry to bother you... Could you help me down from this tree? I can't remember why I climbed up. Perhaps the clouds overhead felt a little... nostalgic."
   },
   Voice_147525_AwakerVoiceTitle = {
     Text = "Chat: About Mythag"
   },
   Voice_147526_AwakerVoiceContent = {
-    Text = "My people never left me. They Only went somewhere very, very far away."
+    Text = "My people never left me. They've only gone somewhere far, far away."
   },
   Voice_147526_AwakerVoiceTitle = {
-    Text = "Chat: About Her Clansmen"
+    Text = "Chat: About Her People"
   },
   Voice_147527_AwakerVoiceContent = {
-    Text = "Did you hear it?"
+    Text = "Can you hear it?"
   },
-  Voice_147527_AwakerVoiceTitle = {Text = "Skill·II"},
+  Voice_147527_AwakerVoiceTitle = {Text = "Skill: II"},
   Voice_147528_AwakerVoiceContent = {Text = "Oh."},
   Voice_147528_AwakerVoiceTitle = {Text = "Hit: II"},
   Voice_147529_AwakerVoiceContent = {
-    Text = "You always seem to be lingering around me... I see, you must be a fan of my singing."
+    Text = "You always seem to linger near me... Oh, I see. You must be a fan."
   },
   Voice_147529_AwakerVoiceTitle = {
     Text = "Affinity: III"
@@ -2650,13 +2650,13 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
     Text = "Unlocks at Affinity Level 6"
   },
   Voice_147530_AwakerVoiceContent = {
-    Text = "Lalala...Hmm? A world-ending disaster is happening? I see... but first, I gotta do my hair and go find Tinct..."
+    Text = "La la la... Hm? A world-ending catastrophe, here? Oh... Then I'd better brush my hair properly, and go find my sister..."
   },
   Voice_147530_AwakerVoiceTitle = {
     Text = "Chat: About Dissolution"
   },
   Voice_147531_AwakerVoiceContent = {
-    Text = "Shh... Don't say a word. Bad people are coming. They're going to take me and my sister away, and they won't let us board the ship..."
+    Text = "Shh... Don't make a sound. Bad people are coming. They want to take my sister and me away... and they won't let us on the ship..."
   },
   Voice_147531_AwakerVoiceTitle = {
     Text = "Chat: About Safety"
@@ -2669,7 +2669,7 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
     Text = "Unlocks at Affinity Level 2"
   },
   Voice_147533_AwakerVoiceContent = {
-    Text = "When I awoke, the planet was in Destruction. I saw the night sky peeling away, strip by strip. The world became a canvas filled with great Wind—first it warped, then it was Rent apart and shattered."
+    Text = "When I woke, the planet was dying. I watched the night sky peel away, strip by strip. The world became a canvas swollen by a gale. First it warped, then it tore, then it shattered."
   },
   Voice_147533_AwakerVoiceTitle = {
     Text = "Affinity: IV"
@@ -2678,7 +2678,7 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
     Text = "Unlocks at Affinity Level 8"
   },
   Voice_147534_AwakerVoiceContent = {
-    Text = "This is my signed poster, drawn by Mr. Pickman. You can have it, %player%."
+    Text = "Here's my signed poster. Mr. Pickman painted it for me. I'd like you to have it."
   },
   Voice_147534_AwakerVoiceTitle = {
     Text = "Chat: About Faint"
@@ -2713,7 +2713,7 @@ Until you reach your peak, I shall be your most reliable blade. This promise has
     Text = "Come, stand here beside your Fairy. What? Everyone shares the offerings and eats together? ...Well. If that's Mythag's custom... then I... I certainly have no objection at all. Come now, everyone, let's make it a party!"
   },
   Voice_149671_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_149671_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -2902,9 +2902,9 @@ Anyway... I think I deserve a little treat for sharing my true feelings with you
     Text = "Caraboo's blessing can cure every illness in the world—including this black plague, of course... Of course it's true! You just have to be devout enough, trust Caraboo enough, hehe."
   },
   Voice_149702_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
-  Voice_149703_AwakerVoiceContent = {Text = "Owie~"},
+  Voice_149703_AwakerVoiceContent = {Text = "Shut up!"},
   Voice_149703_AwakerVoiceTitle = {Text = "Hit: II"},
   Voice_149704_AwakerVoiceContent = {
     Text = "Behold the Fairy's radiance!"
@@ -2913,9 +2913,7 @@ Anyway... I think I deserve a little treat for sharing my true feelings with you
   Voice_149705_AwakerVoiceContent = {
     Text = "The sevenfold rite, the threefold vow—offer them up, and buy yourself the Fairy's absolution!"
   },
-  Voice_149705_AwakerVoiceTitle = {
-    Text = "Over-Exaltation"
-  },
+  Voice_149705_AwakerVoiceTitle = {Text = "Over-Exalt"},
   Voice_150079_AwakerVoiceContent = {Text = "Feel it!"},
   Voice_150079_AwakerVoiceTitle = {Text = "Strike: II"},
   Voice_150104_AwakerVoiceContent = {
@@ -2926,6 +2924,519 @@ Anyway... I think I deserve a little treat for sharing my true feelings with you
   },
   Voice_150104_UnlockDesc = {
     Text = "Unlocks after acquiring Awakener \"Ogier\""
+  },
+  Voice_150442_AwakerVoiceContent = {
+    Text = "I'll cover you."
+  },
+  Voice_150442_AwakerVoiceTitle = {
+    Text = "Defense: II"
+  },
+  Voice_150443_AwakerVoiceContent = {
+    Text = "It feels so much like the power that coils about my body, only... more evil. Is this what you've been fighting all this time, my lord?"
+  },
+  Voice_150443_AwakerVoiceTitle = {
+    Text = "Chat: About Dissolution"
+  },
+  Voice_150444_AwakerVoiceContent = {
+    Text = "I know the wrongs I have committed can never be undone. \"Atonement\" is nothing but a comfort I offer myself. But even so... Wait... please don't pat my head, my lord."
+  },
+  Voice_150444_AwakerVoiceTitle = {
+    Text = "Affinity: IV"
+  },
+  Voice_150444_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 8"
+  },
+  Voice_150445_AwakerVoiceContent = {
+    Text = "That which is formless... may become all things."
+  },
+  Voice_150445_AwakerVoiceTitle = {Text = "Rouse"},
+  Voice_150446_AwakerVoiceContent = {
+    Text = "Victory, as expected."
+  },
+  Voice_150446_AwakerVoiceTitle = {
+    Text = "Investigation Success"
+  },
+  Voice_150448_AwakerVoiceContent = {
+    Text = "Just a scratch."
+  },
+  Voice_150448_AwakerVoiceTitle = {Text = "Hit: I"},
+  Voice_150449_AwakerVoiceContent = {
+    Text = "Again... I could not... protect them..."
+  },
+  Voice_150449_AwakerVoiceTitle = {
+    Text = "Investigation Halted"
+  },
+  Voice_150450_AwakerVoiceContent = {
+    Text = "It still whispers in my ear, urging me to turn my spear upon the innocent... But worry not. I know I can resist. Your faith in me has given me the strength to believe in myself."
+  },
+  Voice_150450_AwakerVoiceTitle = {
+    Text = "Enlighten: Elevate"
+  },
+  Voice_150450_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 11"
+  },
+  Voice_150451_AwakerVoiceContent = {
+    Text = "The formless power keeps churning... It's harder to master than I imagined."
+  },
+  Voice_150451_AwakerVoiceTitle = {
+    Text = "Enlighten: Observe"
+  },
+  Voice_150451_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 1"
+  },
+  Voice_150452_AwakerVoiceContent = {
+    Text = "Stay behind me."
+  },
+  Voice_150452_AwakerVoiceTitle = {
+    Text = "Investigation Begins"
+  },
+  Voice_150453_AwakerVoiceContent = {
+    Text = "I despise the weak, the wavering, and those who harm the innocent. Because... that's exactly who I used to be. I loathe myself for all the sins I've committed."
+  },
+  Voice_150453_AwakerVoiceTitle = {
+    Text = "Chat: What I Hate"
+  },
+  Voice_150454_AwakerVoiceContent = {Text = "Stay back!"},
+  Voice_150454_AwakerVoiceTitle = {
+    Text = "Skill: I - Undertow 1"
+  },
+  Voice_150455_AwakerVoiceContent = {
+    Text = "Don't touch me! ...No, forgive me. I only feared I might hurt you."
+  },
+  Voice_150455_AwakerVoiceTitle = {
+    Text = "Chat: Touch"
+  },
+  Voice_150456_AwakerVoiceContent = {
+    Text = "I know—only the unwavering can master this dreadful power. I have wrestled with It deep within for far too long."
+  },
+  Voice_150456_AwakerVoiceTitle = {
+    Text = "Enlighten: Reflect"
+  },
+  Voice_150456_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 3"
+  },
+  Voice_150457_AwakerVoiceContent = {
+    Text = "Though his power is limited and his hopes naive, he remains pure, unstained. I think that's what a real knight ought to be. Yet I can never again become someone like him."
+  },
+  Voice_150457_AwakerVoiceTitle = {
+    Text = "Chat: About Ogier"
+  },
+  Voice_150457_UnlockDesc = {
+    Text = "Unlocks after acquiring Awakener \"Ogier\""
+  },
+  Voice_150458_AwakerVoiceContent = {
+    Text = "Return... to the formless!"
+  },
+  Voice_150458_AwakerVoiceTitle = {Text = "Skill: II"},
+  Voice_150459_AwakerVoiceContent = {Text = "Be gone."},
+  Voice_150459_AwakerVoiceTitle = {Text = "Strike: I"},
+  Voice_150460_AwakerVoiceContent = {
+    Text = "Its restlessness seems to have abated. Is it because... you are here?"
+  },
+  Voice_150460_AwakerVoiceTitle = {
+    Text = "Enlighten: Insight"
+  },
+  Voice_150460_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 7"
+  },
+  Voice_150461_AwakerVoiceContent = {
+    Text = "Have you commands for me, my lord? If not, I shall return to my patrol."
+  },
+  Voice_150461_AwakerVoiceTitle = {
+    Text = "Affinity: I"
+  },
+  Voice_150461_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 2"
+  },
+  Voice_150462_AwakerVoiceContent = {
+    Text = "The drift of hearth-smoke at dusk, rain-swept meadows, the smiling faces of the people... all of these speak of peace. That is what I cherish. And I shall give my all to guard it."
+  },
+  Voice_150462_AwakerVoiceTitle = {
+    Text = "Chat: What I Like"
+  },
+  Voice_150463_AwakerVoiceContent = {
+    Text = [[
+I feel a strength beyond measure, yet that tormenting voice has vanished. It must be your tireless encouragement that has steeled my will to stand against it.
+...Thank you. Thank you, my lord.]]
+  },
+  Voice_150463_AwakerVoiceTitle = {
+    Text = "Enlighten: Flourish"
+  },
+  Voice_150463_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 15"
+  },
+  Voice_150464_AwakerVoiceContent = {
+    Text = "You are curious about the black slime clinging to my body?\nIt is the source of my power—and my despair, too. Restless as it is, it can take any shape, so it serves me well in battle. I shape it into spear and shield, for someone once took great care to teach me how to wield them... What? You wish to touch it? I must refuse. It is far too dangerous."
+  },
+  Voice_150464_AwakerVoiceTitle = {
+    Text = "Affinity: II"
+  },
+  Voice_150464_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 4"
+  },
+  Voice_150465_AwakerVoiceContent = {
+    Text = "Mythag... it is such a beautiful, peaceful place. I had a home like this once, though now, not even a record of it remains."
+  },
+  Voice_150465_AwakerVoiceTitle = {
+    Text = "Chat: About Mythag"
+  },
+  Voice_150466_AwakerVoiceContent = {
+    Text = "If it isn't too much trouble, could you tell me about your time as a Keeper? No, I do not seek a tale—I only wish to learn. After all, on this path of \"protection,\" you have walked long before me."
+  },
+  Voice_150466_AwakerVoiceTitle = {
+    Text = "Affinity: III"
+  },
+  Voice_150466_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 6"
+  },
+  Voice_150467_AwakerVoiceContent = {
+    Text = "I never dared hope to protect another, nor to find a path to atonement—yet you made it possible. For someone like me, my lord... you are the only reason I'm still here."
+  },
+  Voice_150467_AwakerVoiceTitle = {
+    Text = "Chat: About the Keeper"
+  },
+  Voice_150468_AwakerVoiceContent = {
+    Text = "Silence! ...Forgive me, my lord. That demon grows more restless as my power grows."
+  },
+  Voice_150468_AwakerVoiceTitle = {
+    Text = "Upgrade: II"
+  },
+  Voice_150469_AwakerVoiceContent = {
+    Text = "Black slime, stand forth as a rampart!"
+  },
+  Voice_150469_AwakerVoiceTitle = {Text = "Over-Exalt"},
+  Voice_150470_AwakerVoiceContent = {Text = "It's okay."},
+  Voice_150470_AwakerVoiceTitle = {Text = "Hit: II"},
+  Voice_150471_AwakerVoiceContent = {
+    Text = "Honor, justice, loyalty... every virtue worth the name perished by my own hand. What you have summoned is no knight of virtue, but a mere sinner. Even so, I will guard you with this broken body. Please give the order... if you can still trust me."
+  },
+  Voice_150471_AwakerVoiceTitle = {Text = "Awaken"},
+  Voice_150472_AwakerVoiceContent = {Text = "Hmph..."},
+  Voice_150472_AwakerVoiceTitle = {Text = "Defense: I"},
+  Voice_150473_AwakerVoiceContent = {
+    Text = "You truly wish to elevate me? ...As you wish, my lord. Thank you."
+  },
+  Voice_150473_AwakerVoiceTitle = {Text = "Upgrade: I"},
+  Voice_150474_AwakerVoiceContent = {
+    Text = "<Italic:Devour... Destroy...> Tch—do not think to sway me! I will not bend to your will again!"
+  },
+  Voice_150474_AwakerVoiceTitle = {
+    Text = "Enlighten: Ponder"
+  },
+  Voice_150474_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 2"
+  },
+  Voice_150475_AwakerVoiceContent = {
+    Text = "My lord, I must confess—each time I watch you give your all to fight the calamities and save this world, a quiet longing stirs within me. If only I could be of some use to you... You truly permit it? I see.\nThen... allow me to stay by your side until your journey reaches its end. As your knight, and yours alone, I shall spend what remains of this life clearing every obstacle before you."
+  },
+  Voice_150475_AwakerVoiceTitle = {
+    Text = "Affinity: V"
+  },
+  Voice_150475_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 10"
+  },
+  Voice_150477_AwakerVoiceContent = {
+    Text = "I shall be your fortress!"
+  },
+  Voice_150477_AwakerVoiceTitle = {Text = "Exalt"},
+  Voice_150478_AwakerVoiceContent = {Text = "Hah!"},
+  Voice_150478_AwakerVoiceTitle = {Text = "Strike: II"},
+  Voice_150479_AwakerVoiceContent = {
+    Text = "With this power, I can protect more people..."
+  },
+  Voice_150479_AwakerVoiceTitle = {
+    Text = "Upgrade: III"
+  },
+  Voice_152209_AwakerVoiceContent = {Text = "Pierce!"},
+  Voice_152209_AwakerVoiceTitle = {
+    Text = "Skill: I - Undertow 3"
+  },
+  Voice_152211_AwakerVoiceContent = {
+    Text = "I shall be your fortress!"
+  },
+  Voice_152211_AwakerVoiceTitle = {Text = "Exalt: II"},
+  Voice_152212_AwakerVoiceContent = {Text = "Hmph!"},
+  Voice_152212_AwakerVoiceTitle = {
+    Text = "Skill: I - Undertow 2"
+  },
+  Voice_152214_AwakerVoiceContent = {
+    Text = "Return... to the formless!"
+  },
+  Voice_152214_AwakerVoiceTitle = {Text = "Skill: II"},
+  Voice_152216_AwakerVoiceContent = {
+    Text = "Black slime, stand forth as a rampart!"
+  },
+  Voice_152216_AwakerVoiceTitle = {
+    Text = "Over-Exalt: II"
+  },
+  Voice_152465_AwakerVoiceContent = {
+    Text = "Miss Helot: Catena's power seems to stem from a profound hatred. But hatred, once kindled, keeps spreading until it swallows everything. I fear that one day it will cost her far more than she can bear."
+  },
+  Voice_152465_AwakerVoiceTitle = {
+    Text = "Chat: About Helot: Catena"
+  },
+  Voice_152465_UnlockDesc = {
+    Text = "Unlocks after acquiring Awakener \"Helot: Catena\""
+  },
+  Voice_152466_AwakerVoiceContent = {
+    Text = "Even if all I once cherished turns to dust, I will protect others to the end—I will not die with regret again."
+  },
+  Voice_152466_AwakerVoiceTitle = {
+    Text = "Chat: Cherished Things"
+  },
+  Voice_154125_AwakerVoiceContent = {
+    Text = [[
+In theory, no one person can be my best friend, my ancestor, my master, and my hat all at once. And yet somehow, you've managed it.
+
+Ah, is the word "master" too much? It seems to be very popular in the picture books lately. You're the master of a witch-princess now. Go and tell everyone. No need to thank me.]]
+  },
+  Voice_154125_AwakerVoiceTitle = {
+    Text = "Chat: About the Keeper"
+  },
+  Voice_154126_AwakerVoiceContent = {
+    Text = "A pessimist? Certainly not. I'm fascinated by knowledge, and by the unknown. Any fool reckless enough—arrogant enough to have never once looked up at the sky—I am perfectly willing to hand them the most horrifying knowledge this world contains."
+  },
+  Voice_154126_AwakerVoiceTitle = {
+    Text = "Enlighten: Reflect"
+  },
+  Voice_154126_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 3"
+  },
+  Voice_154127_AwakerVoiceContent = {
+    Text = "Games I can play from my room without moving, books, snacks... and, naturally, my absolute favorite. Surely you can guess what that is. If Miryam had any real respect for her god, she'd enshrine sleep as the first article of faith, and I would give joining Lemuria serious consideration. I'm not joking!"
+  },
+  Voice_154127_AwakerVoiceTitle = {
+    Text = "Chat: What I Like"
+  },
+  Voice_154128_AwakerVoiceContent = {Text = "Ugh!"},
+  Voice_154128_AwakerVoiceTitle = {Text = "Hit: I"},
+  Voice_154129_AwakerVoiceContent = {
+    Text = "Sleep... only sleep matters. Go to sleep. A dreamless sleep is unbearably sweet. Dreams have their dangers too, naturally, but set beside the unmeasurable things waiting between the stars, the dangers of a dream is hardly worth mentioning. So long as They don't notice you in there."
+  },
+  Voice_154129_AwakerVoiceTitle = {
+    Text = "Enlighten: Ponder"
+  },
+  Voice_154129_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 2"
+  },
+  Voice_154130_AwakerVoiceContent = {
+    Text = "Why, exactly? What on earth do mortals keep inside their little heads, Keeper? They're exhausting, aren't they? Always acting on their own. Always doing entirely unnecessary things, and then filing them under love. I can't make sense of them at all. Can't they simply show up when they need someone to play board game with, then leave neatly once it's over?"
+  },
+  Voice_154130_AwakerVoiceTitle = {
+    Text = "Affinity: III"
+  },
+  Voice_154130_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 6"
+  },
+  Voice_154132_AwakerVoiceContent = {
+    Text = "You understand, don't you? Thanks to the power you've given me, I see what you truly are now. I understand the position you stand in, so utterly at odds with the identity you were born to carry. We're the same kind."
+  },
+  Voice_154132_AwakerVoiceTitle = {
+    Text = "Enlighten: Elevate"
+  },
+  Voice_154132_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 11"
+  },
+  Voice_154133_AwakerVoiceContent = {Text = "Begone."},
+  Voice_154133_AwakerVoiceTitle = {Text = "Strike: I"},
+  Voice_154134_AwakerVoiceContent = {
+    Text = "Now you've woken a witch!"
+  },
+  Voice_154134_AwakerVoiceTitle = {
+    Text = "Special Skill: I"
+  },
+  Voice_154135_AwakerVoiceContent = {
+    Text = "What would you like in exchange? I can teach you how to bottle f@2e, brew gl@3, and even st... Oh. You caught me. I picked that line up from a recent novel. It's fun to say a line like that out loud, isn't it?"
+  },
+  Voice_154135_AwakerVoiceTitle = {
+    Text = "Upgrade: III"
+  },
+  Voice_154136_AwakerVoiceContent = {
+    Text = "Disappointing."
+  },
+  Voice_154136_AwakerVoiceTitle = {Text = "Defense: I"},
+  Voice_154138_AwakerVoiceContent = {
+    Text = "Haaa—aaah. If there's nothing else, I'm going back to sleep."
+  },
+  Voice_154138_AwakerVoiceTitle = {
+    Text = "Investigation Success"
+  },
+  Voice_154139_AwakerVoiceContent = {
+    Text = "My people are not yours to touch!"
+  },
+  Voice_154139_AwakerVoiceTitle = {Text = "Exalt"},
+  Voice_154140_AwakerVoiceContent = {
+    Text = "All right, all right. Put it away. I'd have helped when it mattered anyway."
+  },
+  Voice_154140_AwakerVoiceTitle = {
+    Text = "Upgrade: II"
+  },
+  Voice_154141_AwakerVoiceContent = {Text = "Rubbish."},
+  Voice_154141_AwakerVoiceTitle = {
+    Text = "Defense: II"
+  },
+  Voice_154142_AwakerVoiceContent = {
+    Text = "I could teach you a great many things... You wouldn't want to end up knowing less than a hat, would you?"
+  },
+  Voice_154142_AwakerVoiceTitle = {Text = "Upgrade: I"},
+  Voice_154143_AwakerVoiceContent = {
+    Text = "Insufferable. I'm turning every last one of you into toads!"
+  },
+  Voice_154143_AwakerVoiceTitle = {
+    Text = "Investigation Halted"
+  },
+  Voice_154144_AwakerVoiceContent = {
+    Text = "Yes. I really was lucky. Father and Mother got precisely what they'd always wanted: to spend themselves on our country and its honour, holding it together down to the final moment. Their people lived, especially the children. So no, I've never regretted it. Given the chance to do it over, I would make the same choice. Next time before the water came to a boil, I'd remember to chew a few more belladonna leaves for the pain, though."
+  },
+  Voice_154144_AwakerVoiceTitle = {
+    Text = "Affinity: II"
+  },
+  Voice_154144_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 4"
+  },
+  Voice_154145_AwakerVoiceContent = {
+    Text = "Gubble, poison them!"
+  },
+  Voice_154145_AwakerVoiceTitle = {Text = "Skill: I"},
+  Voice_154146_AwakerVoiceContent = {
+    Text = [[
+Have you heard the theory? Everything in this world came from a egg. An egg that stands outside time, outside space, outside every physical concept. It cycles endlessly, beginning and ending in a circle. Everything can exist at once, and yet there is always only one of it. 
+I am you. Gubble is you. You are me. We can all be a hat called Gubble.]]
+  },
+  Voice_154146_AwakerVoiceTitle = {
+    Text = "Chat: About Gubble"
+  },
+  Voice_154147_AwakerVoiceContent = {
+    Text = "Didn't your mother ever teach you? Never provoke a witch."
+  },
+  Voice_154147_AwakerVoiceTitle = {
+    Text = "Investigation Begins"
+  },
+  Voice_154148_AwakerVoiceContent = {Text = "Argh!"},
+  Voice_154148_AwakerVoiceTitle = {Text = "Hit: II"},
+  Voice_154149_AwakerVoiceContent = {
+    Text = "Alright, alright. Stop looking at me like that. Yeah, I'm talking out of both sides of my mouth. But you understand me, right? We're rather alike, after all. Things like us—beings that aren't truly human—get played like pieces by these dumb, adorable humans, and still we bend over backwards to keep them alive."
+  },
+  Voice_154149_AwakerVoiceTitle = {
+    Text = "Affinity: IV"
+  },
+  Voice_154149_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 8"
+  },
+  Voice_154150_AwakerVoiceContent = {
+    Text = "Down into the stars with you!"
+  },
+  Voice_154150_AwakerVoiceTitle = {Text = "Over-Exalt"},
+  Voice_154151_AwakerVoiceContent = {
+    Text = "Dissolution... I used it to protect the last of my subjects, but it was also what brought my countrty down. A pity. Of all the knowledge They poured into me, not one page contained a way to prevent something like that."
+  },
+  Voice_154151_AwakerVoiceTitle = {
+    Text = "Chat: About Dissolution"
+  },
+  Voice_154152_AwakerVoiceContent = {
+    Text = "Have you ever wondered... if ignorance is a lovely, necessary veil between humanity and the Great Horror? But only those who choose to lift it can buy a little precious time—a chance at survival—for those cute, foolish creatures when cruelty finally arrives."
+  },
+  Voice_154152_AwakerVoiceTitle = {
+    Text = "Enlighten: Insight"
+  },
+  Voice_154152_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 7"
+  },
+  Voice_154153_AwakerVoiceContent = {
+    Text = [[
+<Italic:*a very loud swear*>
+This is... unspeakably awful.
+This is... absolutely wonderful.
+So be it then, Keeper. Let's think ourselves to shreds. Let's worry our hearts down to nothing. Use my power however you like. Put everything I know to work. In the middle of all this meaninglessness, let us spend everything we have on the few that aren't.]]
+  },
+  Voice_154153_AwakerVoiceTitle = {
+    Text = "Affinity: V"
+  },
+  Voice_154153_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 10"
+  },
+  Voice_154154_AwakerVoiceContent = {
+    Text = "No royals here. No subjects. No princess. Hooray! And that's before we discuss the glory of Silver comms, and food that arrives at the door, and... and the fact that I never again have to keep a perfect eight-tooth smile bolted onto my face in public, simply to avoid an hour of sighing, tutting, circular lecturing from elderly ministers!"
+  },
+  Voice_154154_AwakerVoiceTitle = {
+    Text = "Chat: About Mythag"
+  },
+  Voice_154155_AwakerVoiceContent = {Text = "Perish."},
+  Voice_154155_AwakerVoiceTitle = {Text = "Strike: II"},
+  Voice_154156_AwakerVoiceContent = {
+    Text = "Struggling is a waste of what little time you have."
+  },
+  Voice_154156_AwakerVoiceTitle = {Text = "Skill: II"},
+  Voice_154157_AwakerVoiceContent = {
+    Text = "The stars are packed full of secrets. They are so vast, so appaling. In front of the stars, any one person's busy little efforts, and their attempts to understand the world, amounts to almost nothing."
+  },
+  Voice_154157_AwakerVoiceTitle = {
+    Text = "Enlighten: Observe"
+  },
+  Voice_154157_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 1"
+  },
+  Voice_154158_AwakerVoiceContent = {
+    Text = [[
+Don't worry. From now on, when you're standing between the unknown and the reality you're so fond of, setting yourself against powers beyond comprehension, you won't be there alone. 
+You have... one very powerful witch. One very small witch. One princess who learned what love is by watching mortals do it. She'll be with you, always.]]
+  },
+  Voice_154158_AwakerVoiceTitle = {
+    Text = "Enlighten: Flourish"
+  },
+  Voice_154158_UnlockDesc = {
+    Text = "Unlocks at Enlighten Level 15"
+  },
+  Voice_154159_AwakerVoiceContent = {
+    Text = "Wake me one more time when I'm right on the edge of sleep, and I will have my hat bite you. That is not a joke."
+  },
+  Voice_154159_AwakerVoiceTitle = {
+    Text = "Chat: Touch"
+  },
+  Voice_154160_AwakerVoiceContent = {
+    Text = "Mm...? Is it out-of-bed o'clock already? Nnh—haaa—aaah... Barbaric. So sleepy..."
+  },
+  Voice_154160_AwakerVoiceTitle = {Text = "Awaken"},
+  Voice_154161_AwakerVoiceContent = {
+    Text = [[
+Would you like to know something? In my earliest memories, I couldn't feel fear. Or sorrow. Or joy, or anger. Nothing at all.
+Deep down, there was simply nothing there. Everything felt like a nuisance. All I wanted was to be left alone, collect more knowledge, and think for as long as I pleased.
+
+It's entirely possible I'm some Other thing wearing a girl's skin. But as Other things go, I was incredibly lucky. My father, my mother, my brothers and sisters... They never cared what kind of bottomless well they were pouring their love into. And somehow, that well really was filled.]]
+  },
+  Voice_154161_AwakerVoiceTitle = {
+    Text = "Affinity: I"
+  },
+  Voice_154161_UnlockDesc = {
+    Text = "Unlocks at Affinity Level 2"
+  },
+  Voice_154162_AwakerVoiceContent = {
+    Text = "The vermins have overstayed their welcome."
+  },
+  Voice_154162_AwakerVoiceTitle = {Text = "Rouse"},
+  Voice_154163_AwakerVoiceContent = {
+    Text = "No. I am not attending a salon, and I am not attending a tea party. This place hosts a frankly horrifying number of them. And I have a strong suspicion that the only reason they insist on seating me in the guest of honour's chair is the word princess. I'm a collectible doll, and they like the way I look on the shelf."
+  },
+  Voice_154163_AwakerVoiceTitle = {
+    Text = "Chat: What I Hate"
+  },
+  Voice_154175_AwakerVoiceContent = {
+    Text = "Do you understand how fortunate it is to have another Awakener who loves sleep as much as I do—one who was Awakened earlier than me, and has therefore had far more time to experiment? You have no idea how many excellent sleeping tips he gave me."
+  },
+  Voice_154175_AwakerVoiceTitle = {
+    Text = "Chat: About Tulu"
+  },
+  Voice_154175_UnlockDesc = {
+    Text = "Unlocks after acquiring Awakener \"Tulu\""
+  },
+  Voice_154176_AwakerVoiceContent = {
+    Text = "I really ought to find a chance to apologize to him. I didn't realize the potion would take so long to work. I thought he might at least survive, perhaps even save a few more... He had such a fierce, kind, burning little heart."
+  },
+  Voice_154176_AwakerVoiceTitle = {
+    Text = "Chat: About Ogier: Oathbound"
+  },
+  Voice_154176_UnlockDesc = {
+    Text = "Unlocks after acquiring Awakener \"Ogier: Oathbound\""
   },
   Voice_22276_AwakerVoiceContent = {
     Text = "Quick, wrap it up! Don't linger on the streets."
@@ -2942,7 +3453,7 @@ I heard he came willingly, wanting to abandon his human form to become a full Se
     Text = "Chat: About Caecus"
   },
   Voice_36679_UnlockDesc = {
-    Text = "Unlocked after completing Main Story Chapter 6"
+    Text = "Clear Main Story Chapter 6"
   },
   Voice_36680_AwakerVoiceContent = {
     Text = "Goliath was never a loyal pet. I cannot understand why Miryam values him so much... If he wasn't chained, he would have run off and betrayed her immediately."
@@ -2951,7 +3462,7 @@ I heard he came willingly, wanting to abandon his human form to become a full Se
     Text = "Chat: About Goliath"
   },
   Voice_36680_UnlockDesc = {
-    Text = "Unlocked after completing Main Story Chapter 6"
+    Text = "Clear Main Story Chapter 6"
   },
   Voice_36681_AwakerVoiceContent = {
     Text = "Seafarers are not born this way. To blend in, they live their first half just like humans...\nYou'd better watch out—your favorite cake shop owner might be one of them!"
@@ -2960,7 +3471,7 @@ I heard he came willingly, wanting to abandon his human form to become a full Se
     Text = "Chat: About Seafarers"
   },
   Voice_36681_UnlockDesc = {
-    Text = "Unlocked after completing Main Story Chapter 6"
+    Text = "Clear Main Story Chapter 6"
   },
   Voice_36682_AwakerVoiceContent = {
     Text = "Celeste's off-key sea shanty, the captain's signature smoked fish stew, blankets stiff and fishy from the sea breeze... Though tense and dangerous, I will never forget those months in exile at sea."
@@ -2969,7 +3480,7 @@ I heard he came willingly, wanting to abandon his human form to become a full Se
     Text = "Chat: About the \"Ghost Ship\""
   },
   Voice_36682_UnlockDesc = {
-    Text = "Unlocked after completing Main Story Chapter 6"
+    Text = "Clear Main Story Chapter 6"
   },
   Voice_36683_AwakerVoiceContent = {
     Text = [[
@@ -2981,7 +3492,7 @@ Working together toward the same goal... Hmph, I suppose it's not entirely awful
     Text = "Chat: About Mythag II"
   },
   Voice_36683_UnlockDesc = {
-    Text = "Unlocked after completing Main Story Chapter 6"
+    Text = "Clear Main Story Chapter 6"
   },
   Voice_36684_AwakerVoiceContent = {
     Text = [[
@@ -2992,7 +3503,7 @@ However, since you're here, I suppose I can tolerate it. Reluctantly.]]
     Text = "Chat: About the Keeper III"
   },
   Voice_36684_UnlockDesc = {
-    Text = "Unlocked after completing Main Story Chapter 6"
+    Text = "Clear Main Story Chapter 6"
   },
   Voice_36685_AwakerVoiceContent = {
     Text = [[
@@ -3003,7 +3514,7 @@ Wait, why are you laughing?! You just want to see me flustered!]]
     Text = "Chat: About the Keeper II"
   },
   Voice_36685_UnlockDesc = {
-    Text = "Unlocked after completing Main Story Chapter 6"
+    Text = "Clear Main Story Chapter 6"
   },
   Voice_36686_AwakerVoiceContent = {
     Text = [[
@@ -3015,7 +3526,7 @@ What you do with her is your business, just keep her away from me.]]
     Text = "Chat: About Miryam II"
   },
   Voice_36686_UnlockDesc = {
-    Text = "Unlocked after completing Main Story Chapter 6"
+    Text = "Clear Main Story Chapter 6"
   },
   Voice_36687_AwakerVoiceContent = {
     Text = [[
@@ -3026,7 +3537,7 @@ My heart has stopped, yet my body is still warm... Hey, come here and touch my h
     Text = "Chat: About \"Awakeners\""
   },
   Voice_36687_UnlockDesc = {
-    Text = "Unlocked after completing Main Story Chapter 6"
+    Text = "Clear Main Story Chapter 6"
   },
   Voice_45153_AwakerVoiceContent = {
     Text = "I may not have been born in the Kingdom of Leo, but the Church of Redemption is where I received my second life. Why, then, can I not consider this place my home?"
@@ -3185,7 +3696,7 @@ But I know the true flame is the soul burning within you and me.]]
     Text = "We're...ready. Please give the order, Keeper."
   },
   Voice_4925_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_4925_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -3483,7 +3994,7 @@ But I know the true flame is the soul burning within you and me.]]
     Text = "Thus, I shall bear all suffering, to pave the way for all beings to a land free from pain."
   },
   Voice_4976_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_4976_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -3807,7 +4318,7 @@ But I know the true flame is the soul burning within you and me.]]
     Text = "I often gaze at the horizon, imagining the scenes on that distant land—the one I draw closer to but can never reach. If that day ever comes, please come with me to see it."
   },
   Voice_5033_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5033_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -3878,7 +4389,7 @@ But I know the true flame is the soul burning within you and me.]]
     Text = "I will include your name in my acknowledgments. It is you who allowed these feet, tainted by dark blood, to step into the wonderful world of ballet once more. From now on, please watch me dance, Keeper."
   },
   Voice_5047_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5047_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -4096,7 +4607,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "I have been searching for tens of thousands of years; a fleeting century is nothing in comparison. Until you reach the end of your life, I will continue to assist you."
   },
   Voice_5082_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5082_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -4132,7 +4643,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "What do you expect in return from me? Anything beside lending you power in battles?"
   },
   Voice_5086_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5086_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -4168,7 +4679,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "Chat: About The Mother Tree"
   },
   Voice_50899_UnlockDesc = {
-    Text = "Unlocks after completing Main Story Chapter 7"
+    Text = "Clear Main Story Chapter 7"
   },
   Voice_5089_AwakerVoiceContent = {
     Text = "Pay the price for your betrayal!"
@@ -4181,7 +4692,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "Chat: About Keygrave"
   },
   Voice_50900_UnlockDesc = {
-    Text = "Unlocks after completing Main Story Chapter 7"
+    Text = "Clear Main Story Chapter 7"
   },
   Voice_50901_AwakerVoiceContent = {
     Text = "That wolf-boy... Did you know? He and that N have something... indescribable, going on between them."
@@ -4199,7 +4710,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "Chat: About the Keeper - 3"
   },
   Voice_50902_UnlockDesc = {
-    Text = "Unlocks after completing Main Story Chapter 7"
+    Text = "Clear Main Story Chapter 7"
   },
   Voice_50903_AwakerVoiceContent = {
     Text = "She's an overcautious child. Not that I blame her—without her, my free-spirited people would've perished long ago, no?"
@@ -4238,7 +4749,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "Chat: About Aram"
   },
   Voice_50907_UnlockDesc = {
-    Text = "Unlocks after completing Main Story Chapter 7"
+    Text = "Clear Main Story Chapter 7"
   },
   Voice_50908_AwakerVoiceContent = {
     Text = "Spiders... Mmm~ I adore them. They are born walking and fertile beyond envy..."
@@ -4256,7 +4767,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "Chat: About Offsprings"
   },
   Voice_50909_UnlockDesc = {
-    Text = "Unlocks after completing Main Story Chapter 7"
+    Text = "Clear Main Story Chapter 7"
   },
   Voice_5090_AwakerVoiceContent = {
     Text = "My wares? You could say I have everything to satisfy all your desires... for a price."
@@ -4328,7 +4839,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "The sleeping sovereign murmurs in my ear, the ruins of the deep sea constantly reconstruct before my eyes... Have the countless dream scenes finally come true?"
   },
   Voice_5098_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5098_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -4697,7 +5208,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "Worms. Stars. I am... Uvhash! Kill... let me kill!"
   },
   Voice_5173_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5173_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -4860,7 +5371,7 @@ Does it hurt, you ask? No. I haven't thought about it.]]
     Text = "Fine. You've put in enough effort. I suppose I'll tolerate you as a companion."
   },
   Voice_5198_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5198_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -4967,7 +5478,7 @@ Understood. Lily will hide them right away.]]
     Text = "I see your resolve. Before returning to the void, This One shall bear witness to mankind's heir defying fate. But now... rest is required."
   },
   Voice_5211_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5211_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -5074,7 +5585,7 @@ Understood. Lily will hide them right away.]]
     Text = "I still haven't grown my gills, but I no longer feel anxious about it. Keeper, I'll be your shield, and protect you with my fins."
   },
   Voice_5227_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5227_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -5153,7 +5664,7 @@ Understood. Lily will hide them right away.]]
     Text = "To express my gratitude... I will construct a hidden altar for you in the depths of my anguish."
   },
   Voice_5245_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5245_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -5411,7 +5922,7 @@ Understood. Lily will hide them right away.]]
     Text = "Master! My voice... it's fading... Help..."
   },
   Voice_5284_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5284_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -5587,7 +6098,7 @@ Understood. Lily will hide them right away.]]
     Text = "Welcome to my final Enlightenment Ceremony! All of this was meticulously designed by me. Of course, you contributed... a tiny bit."
   },
   Voice_5320_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5320_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -5789,7 +6300,7 @@ Will you... be my beacon?]]
     Text = "This body can barely contain this Power, but it's not yet time to switch puppets. Why are you merely standing there? Assist me with this leg; adjustments are required."
   },
   Voice_5354_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5354_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -5804,7 +6315,7 @@ Will you... be my beacon?]]
     Text = "Your trust is why I exist as a knight."
   },
   Voice_5356_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5356_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -5840,7 +6351,7 @@ Will you... be my beacon?]]
     Text = "I have been wholly restored as an Awakener... Now the Divine Realm's chorus resonates within me..."
   },
   Voice_5360_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5360_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -6153,7 +6664,7 @@ Will you... be my beacon?]]
     Text = "Investigation Halted"
   },
   Voice_5415_AwakerVoiceContent = {Text = "Get lost!"},
-  Voice_5415_AwakerVoiceTitle = {Text = "Strike: I"},
+  Voice_5415_AwakerVoiceTitle = {Text = "Strike: II"},
   Voice_5416_AwakerVoiceContent = {Text = "Hmph!"},
   Voice_5416_AwakerVoiceTitle = {Text = "Strike: I"},
   Voice_5417_AwakerVoiceContent = {
@@ -6322,7 +6833,7 @@ Look at the way you watch Brown.
 ...Heh heh, the great Brown wants to chew on some coward's toes tonight. Who's the lucky sod?]]
   },
   Voice_5445_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5445_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -6430,11 +6941,11 @@ Look at the way you watch Brown.
   },
   Voice_54602_AwakerVoiceTitle = {Text = "Over-Exalt"},
   Voice_54605_AwakerVoiceContent = {
-    Text = "Here's your meal!"
+    Text = "Here's Your Meal!"
   },
   Voice_54605_AwakerVoiceTitle = {Text = "Over-Exalt"},
   Voice_54606_AwakerVoiceContent = {
-    Text = "Here's your meal!"
+    Text = "Here's Your Meal!"
   },
   Voice_54606_AwakerVoiceTitle = {
     Text = "Over-Exalt: II"
@@ -6681,7 +7192,7 @@ Look at the way you watch Brown.
     Text = "Finally. Welcome to the ritual where we shall witness His divine birth... What? You say His demise is also destined? ...No! That can't be... I have already made such great sacrifices..."
   },
   Voice_5480_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5480_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -6887,7 +7398,7 @@ Are you hiding well? I'm about to insert the sword~ Oh, I assure you there are n
     Text = "My salon is the soil, the garden, where intoxicating beauty and power will flourish..."
   },
   Voice_5513_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5513_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -7308,7 +7819,7 @@ You are a good Mommy.]]
     Text = "I often feel as though I exist in the space between life and death. Wherever I am, melancholy spreads like a tide, and tragedies unfold, one after another. Even so, would you still wish for me to write a poem for you? Hmm... perhaps you deserve the sweetest one..."
   },
   Voice_5578_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5578_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -7361,7 +7872,7 @@ You are a good Mommy.]]
     Text = "Hehe, do you want to see a universe being destroyed? Oh, it's too late to back out now!"
   },
   Voice_5583_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5583_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -8030,7 +8541,7 @@ A warm and fuzzy feeling in my chest... Lily, Lily is so happy, the tears are...
 Mommy, let's celebrate together.]]
   },
   Voice_5682_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5682_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -8940,7 +9451,7 @@ Will Lily become stronger after this ritual?]]
     Text = "I... I can't bear heavy responsibilities. I can only chase the light. So, please, don't stop shining..."
   },
   Voice_5821_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5821_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -8968,7 +9479,7 @@ Will Lily become stronger after this ritual?]]
   },
   Voice_5824_AwakerVoiceTitle = {Text = "Exalt"},
   Voice_5825_AwakerVoiceContent = {
-    Text = "Here's your meal!"
+    Text = "Here's Your Meal!"
   },
   Voice_5825_AwakerVoiceTitle = {Text = "Exalt: II"},
   Voice_5826_AwakerVoiceContent = {
@@ -9142,7 +9653,7 @@ Will Lily become stronger after this ritual?]]
     Text = "Although I still look like a child... Now I have the power to protect you."
   },
   Voice_5857_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5857_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -9560,7 +10071,7 @@ Will Lily become stronger after this ritual?]]
     Text = "A companion? ... I'll consider it. Don't die on me before I make my decision."
   },
   Voice_5937_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_5937_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -9736,7 +10247,7 @@ Will Lily become stronger after this ritual?]]
   Voice_5962_AwakerVoiceContent = {
     Text = "Abyss Hymns!"
   },
-  Voice_5962_AwakerVoiceTitle = {Text = "Skill: IV"},
+  Voice_5962_AwakerVoiceTitle = {Text = "Skill: II"},
   Voice_5963_AwakerVoiceContent = {
     Text = "Behold what I have been bestowed—"
   },
@@ -10054,7 +10565,7 @@ Don't you forget it! You mess up our names, and I'll whack your *Beep* with my l
     Text = "Haha! Now Aurita's Friends won't disappear again!"
   },
   Voice_6025_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6025_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -10292,7 +10803,7 @@ Don't you forget it! You mess up our names, and I'll whack your *Beep* with my l
     Text = "For all that you have given me, your love has already become one with mine..."
   },
   Voice_6058_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6058_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -10309,7 +10820,7 @@ Don't you forget it! You mess up our names, and I'll whack your *Beep* with my l
     Text = "You've worked so hard; it's time to enjoy the fruits of your labor, right? Come closer, I won't disappoint you~"
   },
   Voice_6061_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6061_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -10318,7 +10829,7 @@ Don't you forget it! You mess up our names, and I'll whack your *Beep* with my l
     Text = "I... I understand your intention. Though I'm still clumsy, I will fight for you with all I have!"
   },
   Voice_6062_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6062_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -10703,7 +11214,7 @@ If given the chance, I truly hope we could collaborate.]]
     Text = "Yes, yes, that's it—the final mass, a requiem for the music itself!"
   },
   Voice_61010_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_61010_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -11124,7 +11635,7 @@ What I mean is, if commanding Awakeners is a performance, you're doing well.]]
     Text = "Chat: About \"N\""
   },
   Voice_6155_UnlockDesc = {
-    Text = "Unlocks after completing Main Story Chapter 7"
+    Text = "Clear Main Story Chapter 7"
   },
   Voice_6156_AwakerVoiceContent = {
     Text = "Why did I answer your call? To finish what I started, of course. And if you grow strong enough to challenge me, that's just a bonus."
@@ -11194,7 +11705,7 @@ I'm just a kid, you wouldn't push me too hard, would you?]]
     Text = "Curious what I saw at the universe's beginning? Sure, I can tell you. I saw nothing."
   },
   Voice_6163_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6163_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -11452,7 +11963,7 @@ I'm just a kid, you wouldn't push me too hard, would you?]]
     Text = "Thank you sincerely for your trust in training me to this level. You must also be someone who pursues justice; thus, I will continue to bring glory to our cause here."
   },
   Voice_6211_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6211_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -11502,7 +12013,7 @@ I'm just a kid, you wouldn't push me too hard, would you?]]
     Text = "I saw... It climbing up from the darkness of the well; countless eyes appearing on its flesh egg. They stared at me, calling me... Maze God!"
   },
   Voice_6220_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6220_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -11886,7 +12397,7 @@ I'm just a kid, you wouldn't push me too hard, would you?]]
     Text = "When the final bell tolls... will I still be here?"
   },
   Voice_6288_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6288_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -11902,7 +12413,7 @@ I'm just a kid, you wouldn't push me too hard, would you?]]
     Text = "Chat: About Jenkin"
   },
   Voice_6290_UnlockDesc = {
-    Text = "Unlocks after clearing Main Story Chapter 2"
+    Text = "Clear Main Story Chapter 2"
   },
   Voice_6292_AwakerVoiceContent = {
     Text = "Thank you. You're too kind."
@@ -12150,7 +12661,7 @@ You say you're not a rookie? No, I can tell by the look in your eyes; there are 
     Text = "This is the power to counter \"Green Corruption\"... You've touched something forbidden. As for me, I will never relinquish you again."
   },
   Voice_6337_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6337_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -12340,7 +12851,7 @@ You say you're not a rookie? No, I can tell by the look in your eyes; there are 
     Text = "Next time, let us go see the sea together. Febvre is fine; I can be your guide. Or anywhere else, even to the ends of the earth—I want to go with you."
   },
   Voice_6364_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6364_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -12487,7 +12998,7 @@ You say you're not a rookie? No, I can tell by the look in your eyes; there are 
     Text = "Reparation complete! An unknown adventure, a mysterious world, here I come!"
   },
   Voice_6387_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6387_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -12513,7 +13024,7 @@ You say you're not a rookie? No, I can tell by the look in your eyes; there are 
     Text = "Let's go. We have a world to save."
   },
   Voice_6391_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6391_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -12558,7 +13069,7 @@ You say you're not a rookie? No, I can tell by the look in your eyes; there are 
     Text = "The humiliation I've endured, everything I've lost... I will make them pay. I will make them all pay."
   },
   Voice_6396_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6396_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -12627,7 +13138,7 @@ You say you're not a rookie? No, I can tell by the look in your eyes; there are 
   },
   Voice_6409_AwakerVoiceTitle = {Text = "Defense: I"},
   Voice_6410_AwakerVoiceContent = {
-    Text = "Can you hear me? Hear my voice?"
+    Text = "Do you hear me? Do you truly hear my voice?"
   },
   Voice_6410_AwakerVoiceTitle = {Text = "Skill: IV"},
   Voice_6411_AwakerVoiceContent = {
@@ -12954,7 +13465,7 @@ You say you're not a rookie? No, I can tell by the look in your eyes; there are 
     Text = "Well, looks like we gotta bring out the big guns, right? Where's the crime scene? I'll burn every last bit of my luck to bring the suspect in before the deadline!"
   },
   Voice_6463_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6463_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -13074,7 +13585,7 @@ You don't want to...? Ha. This isn't a request; it is a command.]]
     Text = "It has been a long time since I felt this way. I will take the stage in perfect form and deliver a song that embraces the whole cosmos just for you."
   },
   Voice_6477_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6477_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -13535,7 +14046,7 @@ Oh dear... what you wish for comes at quite a price, doesn't it?]]
     Text = "I saw it. Everything should <Del:perish in the eternal current>. S-s-sorry, the module seems—Warning, warning. Non-Erica consciousness activity increasing. Destroy, destroydestroyDESTROY... Hello, how may I assist you?"
   },
   Voice_6562_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6562_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -14166,7 +14677,7 @@ Oh dear... what you wish for comes at quite a price, doesn't it?]]
     Text = "This moment has finally arrived, after thousands of years of waiting... I am the Philistines' one and only ruler!"
   },
   Voice_6680_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_6680_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -14260,7 +14771,7 @@ Oh dear... what you wish for comes at quite a price, doesn't it?]]
     Text = "Chat: About Herbert"
   },
   Voice_6695_UnlockDesc = {
-    Text = "Unlocks after clearing Main Story Chapter 2"
+    Text = "Clear Main Story Chapter 2"
   },
   Voice_6696_AwakerVoiceContent = {
     Text = "That woman Murphy dresses too flashy... No way, Karen can't lose to her! Or maybe, I'll just kill her..."
@@ -14610,7 +15121,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "The Ultimate Gate. The final void linking countless universes. Pass through it, and the mysteries of the world will be revealed to you."
   },
   Voice_67294_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_67294_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -14742,7 +15253,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "It is Their will... No, it is an unconscious gaze that encompasses all things within Their breath."
   },
   Voice_67316_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_67317_AwakerVoiceContent = {
     Text = "I failed... to see it all...."
@@ -15067,7 +15578,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "Congratulations, you have been healed. Yes, those hallucinations and illusions are normal; they are proof of your recovery."
   },
   Voice_81150_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_81150_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -15168,7 +15679,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "Mental illness is not exclusive to this era; it transcends time and space. Dissolution is the same. Both transcend the boundaries of human cognition, don't they?"
   },
   Voice_81170_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_81171_AwakerVoiceContent = {
     Text = "Shh... quiet. Now, walk toward the ending I'll guide you to."
@@ -15221,7 +15732,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "The ritual is complete. Thank you for your cooperation. Next time, I'll prepare special flags to guide us more safely through it."
   },
   Voice_84187_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_84187_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -15230,7 +15741,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "I don't know why it exists. I know only this: I must navigate successfully, and bring everyone home."
   },
   Voice_84188_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_84189_AwakerVoiceContent = {
     Text = "Rest assured, I shall use this power to guide the ship safely, and I will never misuse it."
@@ -15705,7 +16216,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "These wings are fully grown now. So sturdy, so powerful. Now I can carry both Pollux and you. Call for me when you wish to fly."
   },
   Voice_90369_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_90369_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -15733,7 +16244,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "I was immersed in that black, sticky ooze for a long, long time—so long that I forgot about time itself, so long that even Pollux forgot about me. It didn't bring physical pain... just dread, watching my soul dissolve away."
   },
   Voice_90373_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_90374_AwakerVoiceContent = {
     Text = "We weren't allowed to talk to other people since childhood. \"Friend\" was a foreign concept to me... until recently. Pollux and I were everything to each other: brothers, friends, fellow prisoners, each other's only solace. Now... perhaps I should make some new friends."
@@ -15837,7 +16348,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "Investigation Success"
   },
   Voice_95065_AwakerVoiceContent = {
-    Text = "The sins of the past are committed; I shall flee them no longer. I must also correct the Lantern's mistakes and guide the strayed back to the true path. Let me bear my sins. Then, I shall answer the light of your call and tread the right path as the Divus."
+    Text = "The sins of the past have been committed; I shall flee them no longer. I must also correct the Lantern's mistakes and guide the strayed back to the true path. Let me bear my sins. Then, I shall answer the light of your call and tread the right path as the Divus."
   },
   Voice_95065_AwakerVoiceTitle = {
     Text = "Enlighten: Elevate"
@@ -15879,7 +16390,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "Chat: About Mythag"
   },
   Voice_95070_AwakerVoiceContent = {
-    Text = "You have lead me and granted me Light. For so long I was blinded by false purpose. Now, I have found my true calling: to correct the ignorant and distorted heretics and bring everlasting Light to this world. I know of your selflessness; You have no need for my devotion or offerings. Then I beg this: allow me to walk at your side, to record every sacred word and deed, that they may guide my path through the darkness."
+    Text = "You have lead me and granted me Light. For so long I was blinded by false purpose. Now, I have found my true calling: to correct the ignorant and distorted heretics and bring everlasting Light to this world. I know of your selflessness; You have no need for my devotion or offerings. Then I beg of this: allow me to walk at your side, to record every sacred word and deed, that they may guide my path through the darkness."
   },
   Voice_95070_AwakerVoiceTitle = {
     Text = "Affinity: V"
@@ -15897,7 +16408,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "Unlocks at Enlighten Level 7"
   },
   Voice_95072_AwakerVoiceContent = {
-    Text = "I have lost my light, and this blind suffering torments me. I beg you, save my lost soul. Please, take my hand as I guide yours over this Holy Heart in my chest. Please, guide toward the light..."
+    Text = "I have lost my light, and this blind suffering torments me. I beg you, save my lost soul. Please, take my hand as I guide yours over this Holy Heart in my chest. Please, guide me toward the light..."
   },
   Voice_95072_AwakerVoiceTitle = {
     Text = "Affinity: III"
@@ -15945,7 +16456,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
   },
   Voice_95078_AwakerVoiceTitle = {Text = "Exalt"},
   Voice_95079_AwakerVoiceContent = {Text = "Hah!"},
-  Voice_95079_AwakerVoiceTitle = {Text = "Strike: I"},
+  Voice_95079_AwakerVoiceTitle = {Text = "Strike: II"},
   Voice_95080_AwakerVoiceContent = {
     Text = "In my youth, I was determined to break free from that place. It brought me only pain, and I deemed it unworthy of longing. But now, granted a second life, I see that freedom is not my sole desire. The true meaning of being Divus is to witness the devoted, hopeful, and grateful countenances of the followers when they learn redemption is at hand."
   },
@@ -15962,7 +16473,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "Unlocks at Enlighten Level 1"
   },
   Voice_95082_AwakerVoiceContent = {
-    Text = "Your bestowed gift I shall wield, with deepest gratitude."
+    Text = "Your bestowed gift I shall wield, with the deepest gratitude."
   },
   Voice_95082_AwakerVoiceTitle = {Text = "Upgrade: I"},
   Voice_95083_AwakerVoiceContent = {Text = "Impudence!"},
@@ -16005,7 +16516,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "Upgrade: III"
   },
   Voice_95091_AwakerVoiceContent = {
-    Text = "D-Do you have an order for me, my Light? Your Apostle stands ever-ready to hear your teaching."
+    Text = "Do... do you have an order for me, my Light? Your Apostle stands ever-ready to hear your teaching."
   },
   Voice_95091_AwakerVoiceTitle = {
     Text = "Chat: Touch"
@@ -16014,7 +16525,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "Please illuminate me, my guiding light! By your light, I have now seen all that must be seen... I shall use this cursed form to purify all that has passed, and let all that is to come bask in your radiance!"
   },
   Voice_95092_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_95092_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -16195,7 +16706,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "What do I think of Dissolution? Ask a sewer rat what it thinks of the king. My answer is simple: a deep, instinctual disgust. Give me the chance, and I'll pour a glass of camel milk wine and listen to their scream as my guns burns them to ashes."
   },
   Voice_95423_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_95424_AwakerVoiceContent = {
     Text = "Wanna make the flames burn even brighter?"
@@ -16270,7 +16781,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "We are the Fire. The Eternal Flame. The Undying Chaos. And We will bring you all... home..."
   },
   Voice_95435_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_95435_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -16293,7 +16804,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "Have I finally piqued your interest? Do come, my dear guest, join me at my table and partake in this grand banquet. Allow me to guide you as we savour the delicate afterglow of every spirit together."
   },
   Voice_96364_AwakerVoiceTitle = {
-    Text = "Enlighten: Florish"
+    Text = "Enlighten: Flourish"
   },
   Voice_96364_UnlockDesc = {
     Text = "Unlocks at Enlighten Level 15"
@@ -16311,7 +16822,7 @@ Wait, you didn't know? Oops, let the cat out of the bag.]]
     Text = "My people and I revere the beauty of permanence. Dissolution slowly weathers a living person, wiping away all traces of their existence... Such cruel torture should not be allowed."
   },
   Voice_96366_AwakerVoiceTitle = {
-    Text = "Chat: About the Crisis"
+    Text = "Chat: About Dissolution"
   },
   Voice_96367_AwakerVoiceContent = {
     Text = "Like me, Mr. Pickman is in pursuit of immortalized beauty. We could have become closer friends. But he sees eating as a violation of preserved eternity. Such a narrow artistic philosophy."

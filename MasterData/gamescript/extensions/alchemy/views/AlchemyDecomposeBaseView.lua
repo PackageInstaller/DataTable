@@ -39,8 +39,7 @@ function AlchemyDecomposeBaseView:_OnInitOriListView()
     end
     return #self.model.oriLit
   end, function(view, index)
-    do return self._OriItemCellAtIndex, self, view end
-    return self._OriItemCellAtIndex, self, view, index
+    return self:_OriItemCellAtIndex(view, index)
   end)
 end
 
@@ -67,11 +66,9 @@ function AlchemyDecomposeBaseView:_OriItemCellAtIndex(view, index)
   
   local function isUsingFunc()
     if type == CommonDefine.ItemType.Weapon then
-      do return AwakerWeaponExtModel.Instance.IsWeaponUsing, AwakerWeaponExtModel.Instance end
-      return AwakerWeaponExtModel.Instance.IsWeaponUsing, AwakerWeaponExtModel.Instance, uid
+      return AwakerWeaponExtModel.Instance:IsWeaponUsing(uid)
     elseif type == CommonDefine.ItemType.Trinket then
-      do return self.model.IsTrinketUsing, self.model end
-      return self.model.IsTrinketUsing, self.model, uid
+      return self.model:IsTrinketUsing(uid)
     end
     return false
   end
@@ -193,8 +190,7 @@ function AlchemyDecomposeBaseView:_OriItemCellAtIndex(view, index)
   end
   
   local function selectedFunc()
-    do return table.contains, self.model.curSelectItemUidGroup end
-    return table.contains, self.model.curSelectItemUidGroup, uid
+    return table.contains(self.model.curSelectItemUidGroup, uid)
   end
   
   local itemData = {
@@ -212,8 +208,7 @@ function AlchemyDecomposeBaseView:_OriItemCellAtIndex(view, index)
     itemData.alchemyItemType = AlchemyDefine.AlchemyItemType.DecomposeItem
     
     function itemData.numFunc()
-      do return ItemDataUtils.GetItemNum end
-      return ItemDataUtils.GetItemNum, tid
+      return ItemDataUtils.GetItemNum(tid)
     end
     
     function itemData.itemLockFunc()

@@ -128,11 +128,9 @@ end
 function ShareSummonView:_GetHeadRes()
   local avatarItemTid = DataCenter.playerData.DRole.icon
   if avatarItemTid and ItemDataUtils.IsAvatarItem(avatarItemTid) then
-    do return ItemDataUtils.GetAvatarIcon end
-    return ItemDataUtils.GetAvatarIcon, avatarItemTid
+    return ItemDataUtils.GetAvatarIcon(avatarItemTid)
   else
-    do return end
-    return GenderDataUtils.GetMainHeadRes, avatarItemTid
+    return GenderDataUtils.GetMainHeadRes()
   end
 end
 

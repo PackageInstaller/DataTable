@@ -3,59 +3,57 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_MonsterConfig = readonly({
   MonsterConfig_117855_Desc = {
-    Text = "Una mutación ocurre bajo la influencia del ritual, extendiendo la desgracia del joven pez."
+    Text = "Alevín deformado por un ritual, que propaga infortunio y calamidad."
   },
   MonsterConfig_117855_MonsterName = {
-    Text = "Doomscale fry"
+    Text = "Cría de pez maldito"
   },
   MonsterConfig_117856_Desc = {
-    Text = "Una mutación ocurre bajo la influencia del ritual, heredando la línea de sangre manchada del joven pez."
+    Text = "Alevín corrompido por un ritual, heredero de un linaje contaminado."
   },
   MonsterConfig_117856_MonsterName = {
-    Text = "Frito de sangre foul"
+    Text = "Cría de pez de sangre corrupta"
   },
   MonsterConfig_117857_Desc = {
-    Text = "Una mutación ocurre bajo la influencia del ritual, el joven pez está completamente en descomposición y podrido."
+    Text = "Alevín mutado por la influencia de un ritual, ahora putrefacto y en descomposición."
   },
   MonsterConfig_117857_MonsterName = {
-    Text = "Alevín Blightfin"
+    Text = "Pez joven en descomposición"
   },
   MonsterConfig_117858_Desc = {
-    Text = "Alevines putrescentes se agrupan, formando una marea de peces apestosa y en descomposición."
+    Text = "Alevines pútridos se congregan, un enjambre fétido de podredumbre."
   },
   MonsterConfig_117858_MonsterName = {
-    Text = "Enjambre de Blightfin"
+    Text = "Marea de peces en putrefacción"
   },
   MonsterConfig_117859_Desc = {
-    Text = "Los alevines de sangre corrupta se reúnen para formar una marea de peces sucia y profanada."
+    Text = "Alevines de sangre corrompida se reúnen, formando una marea profana de inmundicia."
   },
   MonsterConfig_117859_MonsterName = {
-    Text = "Enjambre de sangre foul"
+    Text = "Marea de peces de sangre corrupta"
   },
   MonsterConfig_117860_Desc = {
-    Text = "Los peces jóvenes malditos se agrupan, formando una marea de peces que propaga desastre."
+    Text = "Alevines malditos convergen, una ola cataclísmica de perdición."
   },
   MonsterConfig_117860_MonsterName = {
-    Text = "Enjambre de Doomscale"
+    Text = "Marea de maldición"
   },
   MonsterConfig_118019_Desc = {
-    Text = "Congregación ordinaria de la iglesia de los portadores de luz, que vino aquí lejos de su hogar debido a su fe."
+    Text = "Devotos comunes del Santuario del Portador de Luz, que dejaron su hogar por la fe."
   },
   MonsterConfig_118019_MonsterName = {
-    Text = "Creyente de la linterna"
+    Text = "Creyente Linterna"
   },
   MonsterConfig_118020_Desc = {
-    Text = "No importa qué identidad tuvo antes, ahora es solo un objeto ritual esperando que el \"mensajero\" lo posea."
+    Text = "Sea lo que fuera antes, ahora no es más que un recipiente a la espera del \"Mensajero Divino\"."
   },
   MonsterConfig_118020_MonsterName = {
     Text = "\"Sacrificio\""
   },
   MonsterConfig_118021_Desc = {
-    Text = "Una existencia retorcida creada por el \"suma sacerdote\", débil en poder y comúnmente encontrada."
+    Text = "Una creación deforme de la Gran Sacerdotisa, débil y ordinaria."
   },
-  MonsterConfig_118021_MonsterName = {
-    Text = "El que predica"
-  },
+  MonsterConfig_118021_MonsterName = {Text = "Predicador"},
   MonsterConfig_118022_Desc = {
     Text = "\"Lámpara siempre encendida...\""
   },
@@ -63,51 +61,51 @@ local Text_MonsterConfig = readonly({
     Text = "\"Guardián de la lámpara\""
   },
   MonsterConfig_118023_Desc = {
-    Text = "Una existencia retorcida creada por el \"suma sacerdote\", impulsada por su lealtad absoluta al \"suma sacerdote\"."
+    Text = "Un ser grotesco creado por la Gran Sacerdotisa, impulsado por una lealtad absoluta."
   },
-  MonsterConfig_118023_MonsterName = {Text = "El elegido"},
+  MonsterConfig_118023_MonsterName = {Text = "El Elegido"},
   MonsterConfig_118024_Desc = {
-    Text = "Una existencia retorcida creada por el \"suma sacerdote\", poderosa y de confianza para el \"suma sacerdote\"."
+    Text = "Una entidad distorsionada forjada por la Gran Sacerdotisa, poderosa y de profunda confianza."
   },
   MonsterConfig_118024_MonsterName = {
     Text = "\"Sacerdote Bendecido\""
   },
   MonsterConfig_118025_Desc = {
-    Text = "Los sirvientes que cambian de forma para acercarse a la voluntad de la \"Diosa Madre\" están dispuestos a darlo todo por la \"Diosa Madre\""
+    Text = "Un sirviente que altera su forma para alinearse con la voluntad de la \"Madre divina\", sacrificándolo todo por ella."
   },
   MonsterConfig_118025_MonsterName = {
     Text = "Mayordomo personal"
   },
   MonsterConfig_118026_Desc = {
-    Text = "Los sirvientes que cambian de forma para acercarse a la voluntad de la \"Diosa Madre\" tienen el deber de asegurar que el decreto de la \"Diosa Madre\" sea transmitido y ejecutado"
+    Text = "Un sirviente rehecho para encarnar la voluntad de la \"Madre divina\", encargado de asegurar que sus mandatos se cumplan."
   },
   MonsterConfig_118026_MonsterName = {
     Text = "\"Apóstol del Edicto\""
   },
   MonsterConfig_118027_Desc = {
-    Text = "Los sirvientes que cambian de forma para acercarse a la voluntad de la \"Diosa Madre\" se sienten orgullosos de su misión"
+    Text = "Un sirviente que se remodela para servir mejor la voluntad de la \"Madre divina\", orgulloso de su misión."
   },
   MonsterConfig_118027_MonsterName = {
-    Text = "Sirviente normal"
+    Text = "Sirviente común"
   },
   MonsterConfig_118028_Desc = {
-    Text = "Este sueño eventualmente colapsará, pero está bien, siempre se reiniciará."
+    Text = "Este sueño se quebrará, pero no importa—siempre comenzará de nuevo."
   },
   MonsterConfig_118028_MonsterName = {
-    Text = "\"velo del paraíso\""
+    Text = "\"Velo del Paraíso\""
   },
   MonsterConfig_118029_Desc = {
     Text = "\"No soy la primera madre que es sacrificada, ni seré la última... pero quiero vivir!\""
   },
   MonsterConfig_118029_MonsterName = {Text = "\"24\""},
   MonsterConfig_118030_Desc = {
-    Text = "Aquellos que creen que \"la mecha que se quema a sí misma seguramente obtendrá redención\" son devotos y valientes debido a su fe."
+    Text = "Creyentes en que \"la mecha que arde será redimida\", intrépidos por su devoción."
   },
   MonsterConfig_118030_MonsterName = {
-    Text = "Devoto de la linterna"
+    Text = "Piedoso de la Linterna"
   },
   MonsterConfig_118031_Desc = {
-    Text = "En este momento, sus acciones no están impulsadas por la locura causada por la dimensión espiritual, sino por la fe más devota en Dios."
+    Text = "En este momento, ella no actúa por locura, sino por la fe más profunda."
   },
   MonsterConfig_118031_MonsterName = {
     Text = "\"Apóstol del Mar\""
@@ -119,31 +117,31 @@ local Text_MonsterConfig = readonly({
     Text = "\"Madre de los dioses del mar\""
   },
   MonsterConfig_118033_Desc = {
-    Text = "No importa qué identidad tuvo antes, ahora es solo un objeto ritual esperando que el \"mensajero\" lo posea."
+    Text = "Sea lo que fuera antes, ahora no es más que un recipiente a la espera del \"Mensajero Divino\"."
   },
   MonsterConfig_118033_MonsterName = {
     Text = "\"Sacrificio\""
   },
   MonsterConfig_118644_Desc = {
-    Text = "Los peces jóvenes malditos se agrupan, formando una marea de peces que propaga desastre."
+    Text = "Alevines malditos convergen, una ola cataclísmica de perdición."
   },
   MonsterConfig_118644_MonsterName = {
-    Text = "Enjambre de Doomscale"
+    Text = "Marea de maldición"
   },
   MonsterConfig_118645_Desc = {
-    Text = "Alevines putrescentes se agrupan, formando una marea de peces apestosa y en descomposición."
+    Text = "Alevines pútridos se congregan, un enjambre fétido de podredumbre."
   },
   MonsterConfig_118645_MonsterName = {
-    Text = "Enjambre de Blightfin"
+    Text = "Marea de peces en putrefacción"
   },
   MonsterConfig_118646_Desc = {
-    Text = "Los alevines de sangre corrupta se reúnen para formar una marea de peces sucia y profanada."
+    Text = "Alevines de sangre corrompida se reúnen, formando una marea profana de inmundicia."
   },
   MonsterConfig_118646_MonsterName = {
-    Text = "Enjambre de sangre foul"
+    Text = "Marea de peces de sangre corrupta"
   },
   MonsterConfig_118647_Desc = {
-    Text = "El patético fracaso. Su débil concha no es suficiente para soportar el poder del \"Mensajero de Dios\""
+    Text = "Un fracaso lamentable—su frágil caparazón no puede soportar el poder del \"Mensajero Divino\"."
   },
   MonsterConfig_118647_MonsterName = {
     Text = "\"¿Mensajero Divino?\""
@@ -598,7 +596,7 @@ local Text_MonsterConfig = readonly({
     Text = "Te mostraré la verdad de este mundo..."
   },
   MonsterConfig_129795_MonsterName = {
-    Text = "\"El Pintor\""
+    Text = "\"Dibujante\""
   },
   MonsterConfig_129796_Desc = {
     Text = "La chica Lily, enloquecida por los extraños susurros"
@@ -683,22 +681,22 @@ local Text_MonsterConfig = readonly({
     Text = "Enjambre de arañas gélidas"
   },
   MonsterConfig_131421_Desc = {
-    Text = "Imitan el andar de las arañas gélidas, pero no tienen hilos a los que aferrarse. Sirvientes sin amo, al servicio de un futuro que ya ha sido borrado."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Enjambre del Abismo"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "Enjambres de arañas gélidas, moléculas de la red del destino. Lo que sus innumerables cuerpos forman al congregarse es el destino mismo."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Enjambre de arañas gélidas"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "Imitan el andar de las arañas gélidas, pero no tienen hilos a los que aferrarse. Sirvientes sin amo, al servicio de un futuro que ya ha sido borrado."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Enjambre del Abismo"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "Enjambres de arañas gélidas, moléculas de la red del destino. Lo que sus innumerables cuerpos forman al congregarse es el destino mismo."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Enjambre de arañas gélidas"
   },
   MonsterConfig_131424_Desc = {
     Text = "Enjambres de arañas gélidas, moléculas de la red del destino. Lo que sus innumerables cuerpos forman al congregarse es el destino mismo."
@@ -707,10 +705,10 @@ local Text_MonsterConfig = readonly({
     Text = "Enjambre de arañas gélidas"
   },
   MonsterConfig_131425_Desc = {
-    Text = "Enjambres de arañas gélidas, moléculas de la red del destino. Lo que sus innumerables cuerpos forman al congregarse es el destino mismo."
+    Text = "Imitan el andar de las arañas gélidas, pero no tienen hilos a los que aferrarse. Sirvientes sin amo, al servicio de un futuro que ya ha sido borrado."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Enjambre de arañas gélidas"
+    Text = "Enjambre del Abismo"
   },
   MonsterConfig_131426_Desc = {
     Text = "Imitan el andar de las arañas gélidas, pero no tienen hilos a los que aferrarse. Sirvientes sin amo, al servicio de un futuro que ya ha sido borrado."
@@ -731,16 +729,16 @@ local Text_MonsterConfig = readonly({
     Text = "Enjambre del Abismo"
   },
   MonsterConfig_131429_Desc = {
-    Text = "Imitan el andar de las arañas gélidas, pero no tienen hilos a los que aferrarse. Sirvientes sin amo, al servicio de un futuro que ya ha sido borrado."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Enjambre del Abismo"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "Enjambres de arañas gélidas, moléculas de la red del destino. Lo que sus innumerables cuerpos forman al congregarse es el destino mismo."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Enjambre de arañas gélidas"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "Imitan el andar de las arañas gélidas, pero no tienen hilos a los que aferrarse. Sirvientes sin amo, al servicio de un futuro que ya ha sido borrado."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Enjambre del Abismo"
   },
   MonsterConfig_131431_Desc = {
     Text = "Imitan el andar de las arañas gélidas, pero no tienen hilos a los que aferrarse. Sirvientes sin amo, al servicio de un futuro que ya ha sido borrado."
@@ -1697,13 +1695,13 @@ local Text_MonsterConfig = readonly({
     Text = "\"Recuerdos lejanos\""
   },
   MonsterConfig_14091_Desc = {
-    Text = "Los transformadores eligieron este cuerpo, antiguo y constante. Cuidado con sus ataques parasitarios"
+    Text = "Los Cambiaformas han elegido esta forma—antigua y perdurable. Ten cuidado con su ataque de Parásito."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "Criatura marina"
   },
   MonsterConfig_14092_Desc = {
-    Text = "Los transformadores eligieron este cuerpo, ágil y resistente. Cuidado con sus ataques parasitarios"
+    Text = "Los Cambiaformas han elegido esta forma—flexible y resistente. Ten cuidado con su ataque de Parásito."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "Criatura marina"
@@ -1861,7 +1859,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Cosechador de Almas\""
   },
   MonsterConfig_148509_Desc = {
-    Text = "Una cantante entre las estrellas, pero su hermosa voz solo se eleva para arrullar a su hermana hasta que se duerma."
+    Text = "La cantante entre las estrellas, pero su hermosa voz solo suena para el sueño de su hermana."
   },
   MonsterConfig_148509_MonsterName = {
     Text = "\"La Cantante\""
@@ -2020,8 +2018,90 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "La Manada de Hati"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "\"El Gusano Colosal\""
+  MonsterConfig_150109_Desc = {
+    Text = "Él es el deseo. Él es la gula. Él es la codicia.\nÉl es la montaña."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "\"Gusano de la Montaña\""
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Monstruo de fusión corrosiva de recipientes"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Monstruo de fusión corrosiva de recipientes"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Monstruo de fusión corrosiva de plantas B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Monstruo de fusión corrosiva de plantas A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Monstruo de fusión corrosiva de plantas de élite"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Líder monstruo de fusión corrosiva de plantas"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Monstruo de fusión corrosiva de plantas A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Monstruo de fusión corrosiva de plantas B"
+  },
+  MonsterConfig_153213_MonsterName = {Text = "Nefruri"},
+  MonsterConfig_153987_MonsterName = {
+    Text = "Texto provisional"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Texto provisional"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Texto provisional"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "Texto temporal"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Texto provisional"
   },
   MonsterConfig_20789_Desc = {
     Text = "Los estudiantes de Mitag corroídos por la disolución tienen una apariencia horrible"
@@ -3356,7 +3436,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_81366_MonsterName = {Text = "Metamorph"},
   MonsterConfig_84437_Desc = {
-    Text = "Calculando, planeando, agitando la bandera. ¡Ella logrará su misión a toda costa!"
+    Text = "Calcula, planifica y alza el estandarte. Completará su misión, sin importar el coste."
   },
   MonsterConfig_84437_MonsterName = {
     Text = "\"Luz Fría\""
@@ -3531,7 +3611,7 @@ local Text_MonsterConfig = readonly({
     Text = "Te mostraré la verdad de este mundo..."
   },
   MonsterConfig_99114_MonsterName = {
-    Text = "\"El Pintor\""
+    Text = "\"Dibujante\""
   }
 })
 return Text_MonsterConfig

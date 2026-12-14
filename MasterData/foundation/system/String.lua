@@ -13,8 +13,7 @@ function string:split(delimiter)
   assert("" ~= delimiter, "empty separator")
   local pos, arr = 0, {}
   for st, sp in function()
-    do return string.find, self, delimiter, pos end
-    return string.find, self, delimiter, pos, true
+    return string.find(self, delimiter, pos, true)
   end, nil, nil, nil do
     table.insert(arr, string.sub(self, pos, st - 1))
     pos = sp + 1
@@ -58,8 +57,7 @@ function string:color(color)
   if not color then
     return self
   end
-  do return string.format, "<color=%s>%s</color>", color end
-  return string.format, "<color=%s>%s</color>", color, self
+  return string.format("<color=%s>%s</color>", color, self)
 end
 
 function string:colorFirstLine(color)
@@ -67,8 +65,7 @@ function string:colorFirstLine(color)
   if arr[1] then
     arr[1] = string.color(arr[1], color)
   end
-  do return string.join, arr end
-  return string.join, arr, "\n"
+  return string.join(arr, "\n")
 end
 
 function string:islower()
@@ -98,38 +95,31 @@ function string:isempty()
 end
 
 function string:at(pos)
-  do return string.sub, self, pos end
-  return string.sub, self, pos, pos
+  return string.sub(self, pos, pos)
 end
 
 function string:tonumber()
-  do return tonumber end
-  return tonumber, self
+  return tonumber(self)
 end
 
 function string:trim(sub)
   if nil == sub then
-    do return string.gsub, self, "^%s*(.-)%s*$" end
-    return string.gsub, self, "^%s*(.-)%s*$", "%1"
+    return string.gsub(self, "^%s*(.-)%s*$", "%1")
   end
-  do return self:trimleft(sub).trimright, (self:trimleft(sub)) end
-  return self:trimleft(sub).trimright, self:trimleft(sub), sub, "%1"
+  return self:trimleft(sub):trimright(sub)
 end
 
 function string:trimleft(sub)
-  do return string.gsub, self, "^" .. sub end
-  return string.gsub, self, "^" .. sub, ""
+  return string.gsub(self, "^" .. sub, "")
 end
 
 function string:trimright(sub)
-  do return string.gsub, self, sub .. "$" end
-  return string.gsub, self, sub .. "$", ""
+  return string.gsub(self, sub .. "$", "")
 end
 
 function string.replace(s, pattern, repl, plain)
   if not plain then
-    do return string.gsub, s, pattern end
-    return string.gsub, s, pattern, repl, nil, nil, nil, nil, nil, nil
+    return string.gsub(s, pattern, repl)
   end
   local i, j = string.find(s, pattern, 1, true)
   if i and j then
@@ -142,25 +132,21 @@ function string.replace(s, pattern, repl, plain)
       i, j = string.find(s, pattern, start, true)
     end
     table.insert(ret, string.sub(s, start))
-    do return table.concat end
-    return table.concat, ret, string.sub(s, start)
+    return table.concat(ret)
   end
   return s
 end
 
 function string:left(n)
-  do return string.sub, self, 1 end
-  return string.sub, self, 1, n
+  return string.sub(self, 1, n)
 end
 
 function string:mid(s, n)
-  do return string.sub, self, s end
-  return string.sub, self, s, s + n - 1
+  return string.sub(self, s, s + n - 1)
 end
 
 function string:right(n)
-  do return string.sub, self end
-  return string.sub, self, #self - n + 1
+  return string.sub(self, #self - n + 1)
 end
 
 function string:tableformat(t)

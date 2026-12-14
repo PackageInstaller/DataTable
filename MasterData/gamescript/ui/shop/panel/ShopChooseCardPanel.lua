@@ -39,8 +39,7 @@ function ShopChooseCardPanel:OnBind(binder)
       local hasGold = CopiesDataUtils.GetCopiesMoney()
       local cost = math.abs(self.cost)
       local isEnough = hasGold >= cost
-      do return StrUtils.GetCostStr, cost end
-      return StrUtils.GetCostStr, cost, isEnough
+      return StrUtils.GetCostStr(cost, isEnough)
     end)
   else
     self.ui.Text_Number:SetActive(false)
@@ -51,14 +50,12 @@ function ShopChooseCardPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.Close), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, self.confirmWord
+    return LT.Text(self.confirmWord)
   end)
   binder:BindZ1Button(self.ui.Btn_Remove, System.fn(self, self.OnConfirm), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, self.confirmWord
+    return LT.Text(self.confirmWord)
   end)
   binder:BindToRaw(function(_, newUid, _)
     if self.chooseCard ~= nil then

@@ -13,23 +13,20 @@ end
 function BuffListItem:OnBind(binder)
   local stateDataClient = BattleStateDataClient(self.buff)
   binder:BindToText(self.ui.Text_Information_Name, function()
-    do return stateDataClient.GetBuffName end
-    return stateDataClient.GetBuffName, stateDataClient
+    return stateDataClient:GetBuffName()
   end)
   binder:BindToText(self.ui.Text_Buff_Count, function()
     if 0 == self.buff.layer or not self.buff.layer then
       return
     end
-    do return stateDataClient.GetLifeText end
-    return stateDataClient.GetLifeText, stateDataClient
+    return stateDataClient:GetLifeText()
   end)
   binder:BindToVisible(self.ui.Text_Buff_Count, function()
     local life = self.buff.layer or 0
     return life > 1
   end)
   binder:BindToText(self.ui.Text_Information_Explain, function()
-    do return stateDataClient.GetDesc end
-    return stateDataClient.GetDesc, stateDataClient
+    return stateDataClient:GetDesc()
   end)
   binder:BindToImage(self.ui.Image_Information_Icon, function()
     if stateDataClient.configData.Icon ~= nil then
@@ -39,8 +36,7 @@ function BuffListItem:OnBind(binder)
   self.ui.Text_Information_Count:SetActive(false)
   self.ui.Btn_Information_Down:SetActive(false)
   binder:BindToText(self.ui.Text_Tips_Name, function()
-    do return stateDataClient.GetBuffTypeDesc end
-    return stateDataClient.GetBuffTypeDesc, stateDataClient
+    return stateDataClient:GetBuffTypeDesc()
   end)
 end
 

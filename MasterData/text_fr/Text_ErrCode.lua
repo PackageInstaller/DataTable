@@ -3,40 +3,40 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_ErrCode = readonly({
   ErrCode_CMD_UNDEFINED_Desc = {
-    Text = "La commande n'existe pas"
+    Text = "Commande inexistante"
   },
   ErrCode_ERR_ACTIVITY_FINISH_Desc = {
     Text = "Événement terminé"
   },
   ErrCode_ERR_ACTIVITY_LOGINDAILY_Desc = {
-    Text = "Jours de connexion insuffisants pour réclamer des récompenses"
+    Text = "Jours de connexion insuffisants, récompense non disponible"
   },
   ErrCode_ERR_ACTIVITY_NOT_CONDITION_Desc = {
-    Text = "Conditions pour participer à l'événement non remplies"
+    Text = "Conditions non remplies pour participer à l'événement"
   },
   ErrCode_ERR_ACTIVITY_NOT_FIND_Desc = {
-    Text = "Cet événement n'existe pas"
+    Text = "Activité inexistante"
   },
   ErrCode_ERR_ACTIVITY_NOT_HANDLE_CLASS_Desc = {
-    Text = "Événement encore en développement"
+    Text = "Événement non développé"
   },
   ErrCode_ERR_ACTIVITY_NOT_OPEN_Desc = {
-    Text = "L'événement n'a pas encore commencé"
+    Text = "Événement non commencé"
   },
   ErrCode_ERR_ACTIVITY_TASK_NOT_FINISH_Desc = {
-    Text = "Mission d'événement non terminée"
+    Text = "Événement non terminé"
   },
   ErrCode_ERR_ACTIVITY_TRIALSTAGE_FAIL_Desc = {
-    Text = "Événement démo : Les récompenses ne peuvent pas être réclamées pour les phases incomplètes."
+    Text = "Événement d'essai, les niveaux non terminés ne peuvent pas recevoir de récompenses"
   },
   ErrCode_ERR_ACTIVITY_TRIAL_NOT_STAGE_Desc = {
-    Text = "Événement d'Essai : Ce niveau n'a pas été trouvé."
+    Text = "Événement d'essai, niveau introuvable"
   },
   ErrCode_ERR_ASSISTED_ONCE_Desc = {
-    Text = "Le Gardien de cet événement vous a déjà apporté son soutien une fois."
+    Text = "Ce gardien a déjà fourni une assistance pour cette activité"
   },
   ErrCode_ERR_ASSIST_NEED_FOLLOW_EACHOTHER_Desc = {
-    Text = "Cet événement nécessite une attention mutuelle entre les Gardiens pour fournir un soutien."
+    Text = "Seuls les gardiens mutuellement abonnés peuvent s'entraider dans cette activité"
   },
   ErrCode_ERR_ASSIST_STAR_LIMIT_Desc = {
     Text = "Le nombre d'assistance au combat courante du Gardien a atteint sa limite, veuillez ajuster la liste d'assistance au combat courante"
@@ -48,61 +48,64 @@ local Text_ErrCode = readonly({
     Text = "Le grade du réveilleur n'est pas suffisant pour l'élévation"
   },
   ErrCode_ERR_AWAKER_START_DROP_DATE_Desc = {
-    Text = "L'Éveilleur n'a pas encore atteint l'heure d'ouverture."
+    Text = "L'éveillé ne sera disponible qu'à partir de [date/heure]"
   },
   ErrCode_ERR_AWAKER_USED_Desc = {
-    Text = "L'Éveilleur a déjà été utilisé"
+    Text = "L'éveillé a déjà été utilisé"
   },
   ErrCode_ERR_AlREADY_BAN_Desc = {
-    Text = "Impossible d'être bloqué à nouveau"
+    Text = "Ne pas bloquer à nouveau"
   },
   ErrCode_ERR_BANNED_Desc = {
     Text = "Vous avez été ajouté à la liste noire de l'adversaire, vous ne pouvez pas agir"
   },
   ErrCode_ERR_BANNED_FOLLOW_LIKE_Desc = {
-    Text = "Vous avez été black-listé par cet utilisateur et vous ne pouvez pas le suivre ou l'aimer."
+    Text = "Tu as été mis sur la liste noire par l'autre personne, tu ne peux pas suivre ou aimer"
   },
   ErrCode_ERR_BAN_FOLLOW_LIKE_Desc = {
-    Text = "Tu as mis cet utilisateur sur liste noire et tu ne peux pas aimer ou le suivre."
+    Text = "Tu as mis l'autre personne sur la liste noire, tu ne peux pas aimer ou suivre"
   },
   ErrCode_ERR_BAN_NUM_LIMIT_Desc = {
-    Text = "Limite de liste noire atteinte"
+    Text = "Nombre maximum de personnes bloquées atteint"
   },
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "Échec de la création du combat"
   },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "Le combat est terminé"
+  },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
-    Text = "Monnaie insuffisante pour acheter le niveau de Pass"
+    Text = "Les fonds nécessaires pour acheter le niveau de passe sont insuffisants"
   },
   ErrCode_ERR_BP_FAIL_Desc = {
     Text = "Échec de l'opération"
   },
   ErrCode_ERR_BP_NOT_CONFIG_PRIZE_Desc = {
-    Text = "Prix du privilège d'achat de passage non configuré"
+    Text = "Prix des privilèges d'achat non configuré pour le pass"
   },
   ErrCode_ERR_BP_PRIVILEGELEVEL_MAX_Desc = {
-    Text = "Le niveau de privilège Pass est au maximum, incapacité à acheter à nouveau."
+    Text = "Niveau de privilège du pass déjà atteint, impossible de racheter à nouveau"
   },
   ErrCode_ERR_BP_PRIVILEGE_LEVEL_NOT_ENOUGH_Desc = {
-    Text = "Niveau de privilège insuffisant pour réclamer la récompense"
+    Text = "Niveau de privilège insuffisant, impossible de recevoir"
   },
   ErrCode_ERR_BP_REWARD_NOT_EXISTS_Desc = {
-    Text = "La récompense n'existe pas"
+    Text = "Récompense inexistante"
   },
   ErrCode_ERR_BP_REWARD_RECEIVED_Desc = {
     Text = "Récompense reçue"
   },
   ErrCode_ERR_BUY_TICKET_NO_MONEY_Desc = {
-    Text = "Prime d'argent insuffisante"
+    Text = "Liquide source de cœur d'argent insuffisant"
   },
   ErrCode_ERR_BUY_TICKET_NO_TIMES_Desc = {
     Text = "Nombre d'achats par preuve insuffisant"
   },
   ErrCode_ERR_CANT_ENCHANCE_RELIC_Desc = {
-    Text = "Les Reliques ne soutiennent pas le renforcement."
+    Text = "Création ne peut pas être améliorée"
   },
   ErrCode_ERR_CARD_MAX_LEVEL_Desc = {
-    Text = "Cette carte a atteint le niveau maximum et ne peut pas être renforcée."
+    Text = "Cette carte a atteint son niveau maximum, ne peut pas être renforcée"
   },
   ErrCode_ERR_CARD_NOT_UPDRADE_Desc = {
     Text = "Cette carte ne peut pas être renforcée"
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "Ligne de scénario de défi de donjon non trouvée"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "Les données de la scène de plongée fantomale sont en cours de mise à jour. Veuillez réessayer plus tard."
+    Text = "Mise à jour des données de la Plongée dans l'illusion. Veuillez réessayer plus tard."
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "Défi terminé, récompense non disponible"
@@ -156,7 +159,7 @@ local Text_ErrCode = readonly({
     Text = "Récompense de chapitre reçue"
   },
   ErrCode_ERR_CHOOSE_GEAR_NOT_FIND_Desc = {
-    Text = "Nœud actuel introuvable"
+    Text = "Sélection du nœud actuel introuvable"
   },
   ErrCode_ERR_CHREATE_ROLE_Desc = {
     Text = "Nom de personnage en double"
@@ -165,106 +168,106 @@ local Text_ErrCode = readonly({
     Text = "Erreur de données du client"
   },
   ErrCode_ERR_CLOSE_GEAR_NOT_FIND_Desc = {
-    Text = "Nœud actuel non trouvé. Impossible à fermer."
+    Text = "Fermeture du nœud actuel impossible : nœud introuvable"
   },
   ErrCode_ERR_CONFIG_Desc = {
     Text = "Erreur de configuration"
   },
   ErrCode_ERR_COURSE_CREDIT_NOT_ENOUGH_Desc = {
-    Text = "Incapable de réclamer des récompenses"
+    Text = "Impossible de recevoir la récompense"
   },
   ErrCode_ERR_COURSE_MODULE_NOT_FINISH_Desc = {
-    Text = "Conditions de récompense pas encore remplies"
+    Text = "Conditions de récompense non atteintes"
   },
   ErrCode_ERR_COURSE_NOT_BARRIES_DATA_Desc = {
-    Text = "Aucune donnée de tâche de niveau disponible"
+    Text = "Pas de données de score de sujet pour le niveau"
   },
   ErrCode_ERR_COURSE_NOT_FIND_COPIES_Desc = {
-    Text = "Pas de points pour cette quête d'instance"
+    Text = "Pas de points de sujet pour ce donjon"
   },
   ErrCode_ERR_COURSE_NOT_FIND_MODULE_Desc = {
-    Text = "Module pour le score du sujet introuvable"
+    Text = "Module du projet non trouvé"
   },
   ErrCode_ERR_COURSE_NOT_FIND_TASK_Desc = {
-    Text = "Aucune tâche trouvée jusqu'à présent"
+    Text = "Mission non trouvée"
   },
   ErrCode_ERR_COURSE_NOT_FIND_UNIT_Desc = {
-    Text = "Aucune donnée d'unité trouvée pour le sujet"
+    Text = "Données de l'unité de cours non trouvées"
   },
   ErrCode_ERR_COURSE_PRIZE_Desc = {
     Text = "Unité soumise, pas besoin de soumettre à nouveau"
   },
   ErrCode_ERR_COURSE_TASK_CONDITION_NOT_FINISH_Desc = {
-    Text = "Les sous-tâches de la mission sont incomplètes"
+    Text = "Sous-mission non terminée"
   },
   ErrCode_ERR_COURSE_TASK_FINISH_Desc = {
     Text = "Mission terminée"
   },
   ErrCode_ERR_COURSE_UNIT_NOT_FINISH_Desc = {
-    Text = "Les tâches sous l'unité n'ont pas été entièrement complétées et ne peuvent pas être soumises."
+    Text = "Les tâches sous l'unité ne sont pas toutes terminées, impossible de soumettre"
   },
   ErrCode_ERR_CREATE_ROLE_CLOSE_Desc = {
-    Text = "L'enregistrement de nouveaux Gardiens est actuellement en pause."
+    Text = "Inscription de nouveaux gardiens suspendue"
   },
   ErrCode_ERR_CREATE_ROLE_Desc = {
-    Text = "Aucun personnage trouvé. Veuillez en créer un."
+    Text = "Pas de personnage, besoin de créer"
   },
   ErrCode_ERR_CUSTOM_CMD_USE_LIMIT_Desc = {
-    Text = "L'utilisation de commande personnalisée a atteint la limite."
+    Text = "Nombre d'utilisations des commandes personnalisées atteint la limite"
   },
   ErrCode_ERR_ENCHANCE_RELIC_EXIST_Desc = {
-    Text = "La Relique a été renforcée."
+    Text = "Création renforcée"
   },
   ErrCode_ERR_ENERGY_STORE_MAX_Desc = {
     Text = "Menophin suffisant, aucun complément nécessaire"
   },
   ErrCode_ERR_ENHANCE_RELIC_Desc = {
-    Text = "Les sacrifices ne peuvent pas être offerts en ce moment."
+    Text = "Impossible de réaliser un rituel pour le moment"
   },
   ErrCode_ERR_EQUIP_NOT_FIND_Desc = {
-    Text = "L'accessoire n'existe pas"
+    Text = "Accessoire inexistant"
   },
   ErrCode_ERR_EVENT_AREA_NOT_MATCH_Desc = {
-    Text = "Erreur dans la zone d'événement"
+    Text = "Erreur de zone d'événement"
   },
   ErrCode_ERR_EVENT_CHOOSE_CARD_DATA_Desc = {
-    Text = "La Carte de Sélection d'Événement n'existe pas"
+    Text = "Carte de sélection d'événement inexistante"
   },
   ErrCode_ERR_EVENT_CHOOSE_CARD_NUM_MAX_Desc = {
-    Text = "Trop de cartes Événement"
+    Text = "Nombre de cartes de sélection d'événement trop élevé"
   },
   ErrCode_ERR_EVENT_CHOOSE_RELIC_DATA_Desc = {
     Text = "Création de sélection d'événement inexistante"
   },
   ErrCode_ERR_EVENT_CHOOSE_RELIC_NUM_MAX_Desc = {
-    Text = "Trop de reliques sélectionnées pour l'événement"
+    Text = "Nombre de créations de sélection d'événement trop élevé"
   },
   ErrCode_ERR_EVENT_CONFIG_NOTYPE_Desc = {
-    Text = ": Type d'événement incorrect dans le tableau de configuration du donjon"
+    Text = "Erreur de type dans le tableau de configuration des événements de donjon"
   },
   ErrCode_ERR_EVENT_DATA_Desc = {
     Text = "Erreur de données d'événement"
   },
   ErrCode_ERR_EVENT_DROP_CARD_NO_REFRESH_NUM_Desc = {
-    Text = "Le nombre de fois où les cartes de rafraîchissement de chute de bataille peuvent être utilisées n'est pas limité."
+    Text = "Pas de limite de carte de rafraîchissement lors des chutes de combat"
   },
   ErrCode_ERR_EVENT_DROP_RELIC_NO_REFRESH_NUM_Desc = {
-    Text = "Pas de limite au nombre de fois que les reliques des batailles peuvent être rafraîchies"
+    Text = "Pas de limite de raffraîchissement des reliques lors des chutes de combat"
   },
   ErrCode_ERR_EVENT_FINISH_Desc = {
-    Text = "Événement complété"
+    Text = "Événement de donjon terminé"
   },
   ErrCode_ERR_EVENT_NOT_FIND_Desc = {
-    Text = "L'événement n'existe pas dans le donjon"
+    Text = "Événement de donjon inexistant"
   },
   ErrCode_ERR_EVENT_NOT_MONEY_ENOUGT_Desc = {
-    Text = "Mithril insuffisant. Impossible d'acheter."
+    Text = "Pas assez d'argent secret pour acheter"
   },
   ErrCode_ERR_EVENT_NOT_NODE_Desc = {
-    Text = "Événement introuvable à ce nœud"
+    Text = "Nœud d'événement introuvable"
   },
   ErrCode_ERR_EVENT_RANDOM_POND_Desc = {
-    Text = "Aucune donnée dans le pool aléatoire de l'Événement"
+    Text = "Pas de données dans le pool aléatoire d'événement"
   },
   ErrCode_ERR_EVENT_REST_FUNCLOCK_Desc = {
     Text = "La fonction de point de contact est verrouillée"
@@ -276,13 +279,13 @@ local Text_ErrCode = readonly({
     Text = "Fonction du campement épuisée"
   },
   ErrCode_ERR_EVENT_SHOP_NOT_REFRESH_NUM_Desc = {
-    Text = "Le rafraîchissement de la boutique d'événements n'a pas de limite sur le nombre de fois."
+    Text = "Pas de rafraîchissement disponible dans la boutique d'événements"
   },
   ErrCode_ERR_EVENT_SHOP_NOT_REMOVECARD_Desc = {
     Text = "Nombre de suppressions de cartes dans la boutique d'événements épuisé"
   },
   ErrCode_ERR_EVENT__CHOOSE_CARD_NUM_Desc = {
-    Text = "Nombre de cartes d'événement sélectionnées insuffisantes"
+    Text = "Nombre de cartes de sélection d'événement insuffisant"
   },
   ErrCode_ERR_EVENT__CHOOSE_RELIC_NUM_Desc = {
     Text = "Nombre de créations de sélection d'événement insuffisant"
@@ -339,49 +342,49 @@ local Text_ErrCode = readonly({
     Text = "Objets nécessaires pour améliorer/construire insuffisants"
   },
   ErrCode_ERR_GAIN_BATTLE_PRIZE_Desc = {
-    Text = "Aucune récompense disponible au nœud actuel."
+    Text = "Aucune récompense n'est disponible pour le nœud actuel"
   },
   ErrCode_ERR_GAMECOPY_CHALLENGETIMES_NOT_ENOUGH_Desc = {
     Text = "Pas de tentatives de défi"
   },
   ErrCode_ERR_GAMECOPY_ENERGY_NOT_ENOUGH_Desc = {
-    Text = "Actuellement faible en endurance, vous êtes dans un état de faiblesse."
+    Text = "Énergie actuelle trop basse, vous êtes en état de faiblesse"
   },
   ErrCode_ERR_GAMECOPY_MOPPING_LOCK_Desc = {
-    Text = "Débloqué lorsque le niveau d'exploration atteint 2"
+    Text = "Niveau d'exploration du donjon atteint 2, déverrouillé"
   },
   ErrCode_ERR_GAMECOPY_NOF_FINISH_Desc = {
-    Text = "Après avoir réussi à compléter une exploration, vous pouvez immédiatement explorer à nouveau."
+    Text = ": Exploration instantanée après une exploration réussie"
   },
   ErrCode_ERR_GAMECOPY_NOT_Desc = {
     Text = "Erreur de donjon"
   },
   ErrCode_ERR_GAMECOPY_NOT_FIND_Desc = {
-    Text = "Aucune instance trouvée"
+    Text = "Pas de donjon trouvé"
   },
   ErrCode_ERR_GEAR_BLOCK_Desc = {
-    Text = "Nœud verrouillé"
+    Text = "Nœud non déverrouillé"
   },
   ErrCode_ERR_GEAR_FINISH_Desc = {
-    Text = "Nœud Complété"
+    Text = "Nœud complété"
   },
   ErrCode_ERR_GEAR_NOT_FINISH_Desc = {
-    Text = "Noeud non complété"
+    Text = "Nœud non complété"
   },
   ErrCode_ERR_GEAR_NOT_NEIGHBORING_Desc = {
-    Text = "Les nœuds ne sont pas adjacents"
+    Text = "Nœud non adjacent"
   },
   ErrCode_ERR_GEAR_SHOP_NOT_NUM_Desc = {
-    Text = "Rafraîchissements de magasin insuffisants"
+    Text = "Pas assez de rafraîchissements de magasin"
   },
   ErrCode_ERR_HOME_PLAYERLEVEL_LOCK_Desc = {
     Text = "Niveau du joueur insuffisant"
   },
   ErrCode_ERR_ILLEGAL_CHARACTER_Desc = {
-    Text = "La description contient des caractères illégaux. Veuillez ressaisir."
+    Text = ": La description contient des caractères illégaux, veuillez réessayer"
   },
   ErrCode_ERR_INOTHERBATTLE_Desc = {
-    Text = "L'adversaire est en train d'enquêter ou dans un autre mode."
+    Text = "L'adversaire est en enquête ou dans un autre mode de jeu"
   },
   ErrCode_ERR_INVALID_INDEX_Desc = {
     Text = "Index erroné"
@@ -395,23 +398,26 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "Erreur d'état du donjon, veuillez vous reconnecter"
   },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "Vous êtes déjà en train de regarder le match."
+  },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
-    Text = "Inventaire plein"
+    Text = "Sac à dos plein"
   },
   ErrCode_ERR_ITEM_CHARGES_USEDUP_Desc = {
     Text = "Nombre maximum d'achats atteint aujourd'hui"
   },
   ErrCode_ERR_ITEM_HAS_BEEN_EQUIP_Desc = {
-    Text = "Objet a été équipé"
+    Text = "Objet déjà équipé"
   },
   ErrCode_ERR_ITEM_HAS_LOCKED_Desc = {
-    Text = "L'objet est verrouillé"
+    Text = "Objet verrouillé"
   },
   ErrCode_ERR_ITEM_HAS_UNLOCKED_Desc = {
-    Text = "Objet Non Verrouillé"
+    Text = "Objet non verrouillé"
   },
   ErrCode_ERR_ITEM_MAX_STAGE_Desc = {
-    Text = "Objet a atteint le niveau maximum"
+    Text = "Objet au niveau maximum"
   },
   ErrCode_ERR_ITEM_NOT_ENOUGH_Desc = {
     Text = "Objets insuffisants"
@@ -420,16 +426,16 @@ local Text_ErrCode = readonly({
     Text = "Objet non trouvé"
   },
   ErrCode_ERR_ITEM_NOT_MATCH_Desc = {
-    Text = "Incompatibilité d'objet"
+    Text = "Objet non compatible"
   },
   ErrCode_ERR_ITEM_NOT_USE_Desc = {
-    Text = "Objet ne peut pas être utilisé"
+    Text = "Objet inutilisable"
   },
   ErrCode_ERR_ITEM_REPEAT_Desc = {
-    Text = "Objet dupliqué"
+    Text = "Objet en double"
   },
   ErrCode_ERR_ITEM_START_DROP_DATE_Desc = {
-    Text = "La Roue du Destin ou la Posse n'a pas encore atteint son heure d'ouverture"
+    Text = "La roue du destin ou la clé ne sont pas encore disponibles."
   },
   ErrCode_ERR_ITEM_SUB_NUM_FAULT_Desc = {
     Text = "Erreur de quantité d'objets"
@@ -438,10 +444,10 @@ local Text_ErrCode = readonly({
     Text = "Objet inutilisable"
   },
   ErrCode_ERR_LAST_GEAR_NOT_FIND_Desc = {
-    Text = "Nœud de déclenchement précédent introuvable"
+    Text = "Nœud déclenché précédent introuvable"
   },
   ErrCode_ERR_LEAVE_NOT_CONDITION_Desc = {
-    Text = "L'énergie actuellement collectée est insuffisante pour activer le portail. {s1} points d'énergie sont nécessaires."
+    Text = "Énergie insuffisante pour activer le portail, besoin de {s1} énergie"
   },
   ErrCode_ERR_LEVEL_MAX_Desc = {
     Text = "Niveau maximum atteint"
@@ -462,28 +468,28 @@ local Text_ErrCode = readonly({
     Text = "La ligne de scénario choisie n'est pas débloquée"
   },
   ErrCode_ERR_LOGIN_SERVER_Desc = {
-    Text = "Erreur du serveur de connexion"
+    Text = "Erreur de serveur"
   },
   ErrCode_ERR_MAIL_ITEM_GAIN_Desc = {
-    Text = "Pièce jointe revendiquée"
+    Text = "Pièce jointe reçue"
   },
   ErrCode_ERR_MAIL_NOT_FIND_Desc = {
     Text = "Le courrier n'existe pas"
   },
   ErrCode_ERR_MATCH_FAIL_Desc = {
-    Text = "Échec de la partie"
+    Text = "Échec de la correspondance"
   },
   ErrCode_ERR_MAXSUMMONLIMIT_Desc = {
     Text = "Nombre maximum de réveils atteint !"
   },
   ErrCode_ERR_MONEYCHALLENGE_NOT_CHALLENGE_Desc = {
-    Text = "Impossible de défier le Donjon d'Or spécifié."
+    Text = "Défi du donjon d'or désigné impossible"
   },
   ErrCode_ERR_MONEYCHALLENGE_NOT_CHOOSE_ROUSE_Desc = {
     Text = "Choisissez l'éveillé à déployer"
   },
   ErrCode_ERR_MONEYCHALLENGE_NOT_CONDITION_Desc = {
-    Text = "Donjon d'Or Désigné Verrouillé - Veuillez compléter le donjon d'Investigation spécifié"
+    Text = "Donjon d'or désigné non déverrouillé - veuillez compléter le donjon d'enquête désigné"
   },
   ErrCode_ERR_NAME_CHANGE_COOLTIME_Desc = {
     Text = "Le délai avant de pouvoir changer de nom à nouveau n'est pas encore écoulé, veuillez Attendre"
@@ -495,7 +501,7 @@ local Text_ErrCode = readonly({
     Text = "La longueur du nom est invalide, elle doit être de 2 à 4 caractères"
   },
   ErrCode_ERR_NOTE_LENGTH_LIMIT_Desc = {
-    Text = "La chaîne d'entrée est trop longue"
+    Text = "Caractères trop longs"
   },
   ErrCode_ERR_NOTE_LENGTH_SHORT_Desc = {
     Text = "Saisie trop courte"
@@ -506,35 +512,39 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "Vous n'avez pas cet objet"
   },
-  ErrCode_ERR_NOT_MOVE_Desc = {
-    Text = "Impossible de bouger"
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "L'autre joueur a quitté le JcJ."
   },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "Vous n'êtes plus en train de regarder le match."
+  },
+  ErrCode_ERR_NOT_MOVE_Desc = {Text = "Immobile"},
   ErrCode_ERR_NOT_OPEN_Desc = {
-    Text = "Fonction pas encore disponible"
+    Text = "Fonction non disponible"
   },
   ErrCode_ERR_NOT_PRIZE_CONDITION_Desc = {
-    Text = "Conditions de récompense non remplies. Impossible à réclamer."
+    Text = "Conditions non remplies, impossible de recevoir la récompense"
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "Mise à jour du profil en cours, veuillez revenir plus tard."
+    Text = "Mise à jour du profil, veuillez vérifier plus tard."
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "Aucun match amical en cours"
   },
   ErrCode_ERR_NO_TRINKET_Desc = {
-    Text = "Pas de Pacte inactif"
+    Text = "Actuellement, aucun pacte inactif"
   },
   ErrCode_ERR_NPC_DATA_Desc = {
     Text = "Erreur de données NPC"
   },
   ErrCode_ERR_NPC_FINISH_Desc = {
-    Text = "Le NPC a déjà été déclenché"
+    Text = "NPC déjà déclenché"
   },
   ErrCode_ERR_NPC_NOT_FIND_Desc = {
     Text = "NPC inexistant"
   },
   ErrCode_ERR_OFFLINE_Desc = {
-    Text = "L'adversaire est actuellement hors ligne"
+    Text = "L'adversaire n'est pas en ligne"
   },
   ErrCode_ERR_PLAYERLEVEL_NOT_ENOUGH_Desc = {
     Text = "Niveau du joueur insuffisant"
@@ -543,7 +553,7 @@ local Text_ErrCode = readonly({
     Text = "Étoiles de la ligne de scénario insuffisantes, balayage impossible"
   },
   ErrCode_ERR_PLOTSAY_NOT_END_Desc = {
-    Text = "Aucun événement de dialogue d'intrigue trouvé"
+    Text = "Aucun événement de dialogue narratif trouvé"
   },
   ErrCode_ERR_PLOT_BUY_TIMES_NOT_ENOUGH_Desc = {
     Text = "Nombre d'achats de défis de la ligne de scénario insuffisant"
@@ -552,19 +562,19 @@ local Text_ErrCode = readonly({
     Text = "Récompense reçue"
   },
   ErrCode_ERR_PRIZE_NOT_FIND_Desc = {
-    Text = "Pas de telle récompense"
+    Text = "Pas de récompense"
   },
   ErrCode_ERR_PUTENCHANT_FAIL_Desc = {
-    Text = "Échec de l'encrage de rune"
+    Text = "Échec de l'incrustation de rune"
   },
   ErrCode_ERR_PVPCOLLECT_NOT_FIND_Desc = {
-    Text = "Collection PVP Non Obtenue"
+    Text = "Collection PVP non obtenue"
   },
   ErrCode_ERR_PVPTEAM_NEED_KEEPERSKILL_Desc = {
-    Text = "Le roster de Traphase manque suffisamment de Posses."
+    Text = "Il n'y a pas assez de clés posées pour l'équipe de Traphase"
   },
   ErrCode_ERR_PVPTEAM_NEED_WEAPON_Desc = {
-    Text = "Roue du destin insuffisante pour le déploiement de l'équipe Traphase"
+    Text = "Il n'y a pas assez de roues du destin alignées pour l'équipe de Traphase"
   },
   ErrCode_ERR_PVP_DRAFT_LOCK_Desc = {
     Text = "Conditions de déverrouillage du mode de sélection de roue non remplies"
@@ -582,10 +592,10 @@ local Text_ErrCode = readonly({
     Text = "Choisissez l'éveillé à déployer"
   },
   ErrCode_ERR_PVP_OverWinTime_Desc = {
-    Text = "Un des deux joueurs a réalisé deux victoires. Aucun tour supplémentaire n'est autorisé."
+    Text = "L'un des deux a déjà remporté deux victoires, impossible de rejouer"
   },
   ErrCode_ERR_PVP_QUIT_Desc = {
-    Text = "L'adversaire a quitté le jeu"
+    Text = "L'adversaire a quitté"
   },
   ErrCode_ERR_PVP_ROOM_NOT_EXIST_Desc = {
     Text = "Combat de mot de passe n'existe pas ou a expiré"
@@ -600,70 +610,70 @@ local Text_ErrCode = readonly({
     Text = "Recharge gratuite déjà effectuée, impossible de recharger à nouveau"
   },
   ErrCode_ERR_REFRESH_NUM_LIMIT_Desc = {
-    Text = "Le nombre de rafraîchissements d'objets a atteint la limite supérieure."
+    Text = "Nombre de rafraîchissements des articles atteint la limite"
   },
   ErrCode_ERR_RELATION_Desc = {
-    Text = "Pas dans un état de suivi mutuel"
+    Text = "Pas d'abonnement mutuel avec l'autre partie"
   },
   ErrCode_ERR_RELIC_FULL_Desc = {
-    Text = "Reliques pleines"
+    Text = "Inventaire plein"
   },
   ErrCode_ERR_REQUEST_CD_Desc = {
-    Text = "Demande trop fréquente. Veuillez réessayer plus tard."
+    Text = "Trop de requêtes, veuillez réessayer plus tard"
   },
   ErrCode_ERR_ROLE_ADVANCE_NOT_ITEM_Desc = {
-    Text = "Matériaux insuffisants pour l'amélioration élite"
+    Text = "Matériaux insuffisants pour l'élitisation"
   },
   ErrCode_ERR_ROLE_ADVANCE_NOT_MONEY_Desc = {
-    Text = "Monnaie insuffisante pour améliorer le Réveilleur"
+    Text = "Monnaie insuffisante pour l'amélioration du corps éveillé"
   },
   ErrCode_ERR_ROLE_DATA_Desc = {
     Text = "Erreur de données du personnage"
   },
   ErrCode_ERR_ROLE_ENERGY_FULL_Desc = {
-    Text = "Le taux d'arrivée de l'Éveillé est au maximum et ne peut plus être augmenté."
+    Text = "Le taux de descente du réveilleur est plein, impossible de continuer à s’élever"
   },
   ErrCode_ERR_ROLE_LEVEl_NOENOUGH_Desc = {
-    Text = "Niveau d'Éveilleur insuffisant"
+    Text = "Niveau de l'éveillé insuffisant"
   },
   ErrCode_ERR_ROLE_MAX_LEVEL_Desc = {
-    Text = "L'Éveilleur a atteint le niveau maximum et ne peut pas être amélioré."
+    Text = "L'éveillé a atteint le niveau maximum, impossible de monter de niveau"
   },
   ErrCode_ERR_ROLE_MONEY_NOT_ENOUGH_Desc = {
     Text = "Fonds insuffisants"
   },
   ErrCode_ERR_ROLE_NOT_ADVANCE_Desc = {
-    Text = "L'Éveilleur a atteint le plus haut niveau d'Édification."
+    Text = "Le réveilleur a atteint le niveau le plus élevé"
   },
   ErrCode_ERR_ROLE_NOT_ARRIVED_MAXLEVEL_Desc = {
-    Text = "Impossible d'avancer sans atteindre le niveau maximum"
+    Text = "Pas au niveau maximum, impossible de progresser"
   },
   ErrCode_ERR_ROLE_NOT_FIND_Desc = {
     Text = "Pas de données d'éveillés trouvées"
   },
   ErrCode_ERR_ROLE_NOT_SKILL_Desc = {
-    Text = "L'Éveilleur n'a pas encore de compétences."
+    Text = "L'éveillé n'a pas de compétence"
   },
   ErrCode_ERR_ROLE_NOT_SLOTDATA_Desc = {
     Text = "Pas d'informations de slot"
   },
   ErrCode_ERR_ROLE_POTENCY_MAX_Desc = {
-    Text = "Le potentiel de l'Éveillé a atteint le niveau maximum."
+    Text = "Le potentiel de l'éveillé a atteint le niveau maximum"
   },
   ErrCode_ERR_ROLE_POTENCY_UPGRADE_NOT_ITEM_Desc = {
-    Text = "Articles insuffisants pour améliorer le potentiel du Réveilleur"
+    Text = "Objets d'amélioration du potentiel de l'éveillé insuffisants"
   },
   ErrCode_ERR_ROLE_SKILL_LOCKED_Desc = {
-    Text = "Compétences d'Éveilleur pas encore déverrouillées"
+    Text = "Compétence de l'éveillé non débloquée"
   },
   ErrCode_ERR_ROLE_SKILL_MAX_Desc = {
     Text = "Compétence au niveau maximum"
   },
   ErrCode_ERR_ROLE_SKILL_UPGRADE_NOT_ITEM_Desc = {
-    Text = "Pas assez d'Objets de Mise à Niveau de Compétences"
+    Text = "Objets d'amélioration de compétence insuffisants"
   },
   ErrCode_ERR_ROLE_SKILL_UPGRADE_NOT_MONEY_Desc = {
-    Text = "Monnaie insuffisante pour les mises à niveau de compétence"
+    Text = "Monnaie d'amélioration de compétence insuffisante"
   },
   ErrCode_ERR_ROLE_SLOT_MAX_LEVEL_Desc = {
     Text = "Niveau maximum atteint"
@@ -672,25 +682,25 @@ local Text_ErrCode = readonly({
     Text = "Plus de tentatives de mise à niveau manuelle"
   },
   ErrCode_ERR_ROLE_STAGE_Desc = {
-    Text = "Déjà avancé. Ne peut plus avancer."
+    Text = "Avancé, pas de nouvelle avancée possible"
   },
   ErrCode_ERR_ROLE_UPLEVEL_NOT_ITEM_Desc = {
-    Text = "Articles insuffisants pour la consommation de mise à niveau du Réveilleur"
+    Text = "Objets insuffisants pour l'amélioration du corps éveillé"
   },
   ErrCode_ERR_ROLE_UPLEVEL_NOT_MONEY_Desc = {
-    Text = "Monnaie insuffisante pour améliorer le Réveilleur"
+    Text = "Monnaie insuffisante pour l'amélioration du corps éveillé"
   },
   ErrCode_ERR_SCHOOL_NOT_MATCH_Desc = {
-    Text = "Le Royaume ne remplit pas les conditions"
+    Text = "Domaine ne remplit pas les conditions"
   },
   ErrCode_ERR_SCHOOL_TOWN_AWAKER_REQUIREMENT_Desc = {
-    Text = "Les Éveilleurs déployés dans la Tour du Royaume ne remplissent pas les exigences du Royaume."
+    Text = "Les éveils de la tour de domaine ne remplissent pas les conditions"
   },
   ErrCode_ERR_SCHOOL_TOWN_BATCH_MATCH_Desc = {
-    Text = "Le niveau que vous avez atteint n'est actuellement pas disponible."
+    Text = "Le niveau entré n'est pas parmi les niveaux actuellement ouverts"
   },
   ErrCode_ERR_SCHOOL_TOWN_SAME_AWAKER_Desc = {
-    Text = "Impossible de déployer des Réveilleurs identiques dans la Tour du Royaume"
+    Text = "Même éveil non autorisé dans la tour de domaine"
   },
   ErrCode_ERR_SENIORMONEY_NOT_ENOUGH_Desc = {
     Text = "Noyau d'argent insuffisant"
@@ -705,10 +715,10 @@ local Text_ErrCode = readonly({
     Text = "Article acheté"
   },
   ErrCode_ERR_SHOP_CUSTOM_CMD_Desc = {
-    Text = "Actuellement incapable de percevoir"
+    Text = "Impossible de capter une résonance pour le moment"
   },
   ErrCode_ERR_SHOP_GOODS_EXPIRE_Desc = {
-    Text = "L'article a expiré et ne peut pas être échangé."
+    Text = "Article expiré, non échangeable"
   },
   ErrCode_ERR_SHOP_GOODS_NOT_ENGHOU_Desc = {
     Text = "L'article vendu est en rupture de stock"
@@ -723,137 +733,146 @@ local Text_ErrCode = readonly({
     Text = "Pas de produit à vendre"
   },
   ErrCode_ERR_SHOP_NOT_GOODS_SELL_Desc = {
-    Text = "Le magasin ne porte pas cet article."
+    Text = "Cet article n'est pas en vente dans le magasin"
   },
   ErrCode_ERR_SHOP_NOT_REFRESH_NUM_Desc = {
     Text = "Pas de tentatives de rafraîchissement"
   },
   ErrCode_ERR_SHOP_NOT_SELL_Desc = {
-    Text = "Cet objet n'est pas disponible dans le magasin."
+    Text = "Cet article n'est pas disponible dans le magasin"
   },
   ErrCode_ERR_SHOP_REFRESH_Desc = {
-    Text = "Actuellement, ce n'est pas un nœud de boutique et ne peut pas être actualisé."
+    Text = "Il ne s'agit actuellement pas d'un nœud de magasin, le rafraîchissement est impossible"
   },
   ErrCode_ERR_SOCIAL_NO_ROLE_Desc = {
-    Text = "Le joueur n'existe pas."
+    Text = "Ce joueur n'existe pas"
   },
   ErrCode_ERR_STAGE_GROUP_BAN_BY_TASK_Desc = {
-    Text = "Tous les avatars de la Vision Primordiale ont été vaincus"
+    Text = "Tous les clones de « Vision primitive » ont été tués"
   },
   ErrCode_ERR_STAGE_GROUP_TYPE_BAN_BY_DAILY_WIN_COUNT_Desc = {
-    Text = "Le compteur de défis quotidiens du type de quête a atteint la limite"
+    Text = "Nombre de tentatives quotidiennes pour ce type de niveau atteint la limite"
   },
   ErrCode_ERR_SUMMON_CLICKTOOFAST_Desc = {
-    Text = "Cliquez trop fréquemment. Veuillez réessayer plus tard."
+    Text = "Cliquez trop fréquemment, veuillez réessayer plus tard"
   },
   ErrCode_ERR_SUMMON_NOT_OPEN_Desc = {
-    Text = "Fonction réveil non activée"
+    Text = "Fonction d'éveil non activée"
   },
   ErrCode_ERR_TALENT_ACTIVE_CONDITION_Desc = {
-    Text = "Conditions d'activation non remplies"
+    Text = "Conditions d'activation insuffisantes"
   },
   ErrCode_ERR_TALENT_ACTIVE_Desc = {
     Text = "Résonance activée, pas besoin de réactiver"
   },
   ErrCode_ERR_TALENT_INIT_STATE_NOT_RESET_Desc = {
-    Text = "L'état de Résonance initial ne peut pas être réinitialisé."
+    Text = "L'état initial de résonance ne peut pas être réinitialisé"
   },
   ErrCode_ERR_TALENT_ITEM_NOT_ENOUGH_Desc = {
-    Text = "Matériaux de Résonance insuffisants."
+    Text = "Matériaux de résonance insuffisants"
   },
   ErrCode_ERR_TALENT_MAX_LEVEL_Desc = {
-    Text = "Le Point de Résonance a atteint le niveau maximum."
+    Text = "Points de résonance au niveau maximum"
   },
   ErrCode_ERR_TALENT_NOT_COPIES_Desc = {
-    Text = "Aucune résonance trouvée dans l'instance"
+    Text = "Résonance non trouvée dans le donjon"
   },
   ErrCode_ERR_TALENT_NOT_FIND_Desc = {
-    Text = "Aucune donnée de résonance trouvée"
+    Text = "Pas de données de résonance trouvées"
   },
   ErrCode_ERR_TALENT_NOT_FIND_LEVEL_Desc = {
-    Text = "Aucune donnée liée au niveau de Résonance trouvée"
+    Text = "Aucune donnée de niveau de résonance trouvée"
   },
   ErrCode_ERR_TALENT_NOT_RESET_NUM_Desc = {
-    Text = "Aucune tentative de réinitialisation disponible"
+    Text = "Pas de réinitialisations"
   },
   ErrCode_ERR_TALENT_UNLOCK_Desc = {
-    Text = "Effets de production d'Éveilleur déverrouillés ; pas besoin de déverrouiller à nouveau."
+    Text = "L'effet de production de l'éveillé est débloqué, pas besoin de le débloquer à nouveau"
   },
   ErrCode_ERR_TASKMODULE_PRIZE_NOT_GAIN_Desc = {
     Text = "Récompense reçue"
   },
   ErrCode_ERR_TASK_APPOINT_TASK_FINISH_Desc = {
-    Text = "La mission déléguée est complète et ne peut être rappelée."
+    Text = "Mission déléguée terminée, non révocable"
   },
   ErrCode_ERR_TASK_DELEGATE_NOT_COND_Desc = {
-    Text = "Conditions d'attribution insuffisantes"
+    Text = "Conditions de mission déléguée insuffisantes"
   },
   ErrCode_ERR_TASK_FINISH_Desc = {
     Text = "Mission terminée"
   },
   ErrCode_ERR_TASK_NOT_FIND_Desc = {
-    Text = "Tâche non trouvée"
+    Text = "Mission non trouvée"
   },
   ErrCode_ERR_TASK_NOT_GAINPRIZE_Desc = {
-    Text = "Quête incomplète, récompense indisponible"
+    Text = "Mission non terminée, récompense non disponible"
   },
   ErrCode_ERR_TEAM_NAME_ILLEGLE_Desc = {
-    Text = "Le nom de l'équipe ne peut contenir que des caractères chinois ou anglais."
+    Text = "Nom de l'équipe ne peut contenir que des caractères chinois ou anglais"
   },
   ErrCode_ERR_TEAM_NAME_TOO_LONG_Desc = {
     Text = "Nom de l'équipe ne peut dépasser 8 caractères"
   },
   ErrCode_ERR_TEAM_NEED_4_AWAKER_Desc = {
-    Text = "Au moins quatre Réveillés sont requis dans l'équipe pour entrer sur la scène."
+    Text = "Il faut quatre membres éveillés pour entrer dans le niveau"
   },
   ErrCode_ERR_TEAM_NO_TEAM_Desc = {
-    Text = "Configuration de l'équipe non trouvée"
+    Text = "Configuration d'équipe introuvable"
   },
   ErrCode_ERR_TEAM_NO_WEAPON_SLOT_Desc = {
-    Text = "L'Awakener de l'équipe n'a pas mis en place la Roue du Destin."
+    Text = "Aucun Mandala n'est équipé pour les membres éveillés de l'équipe"
   },
   ErrCode_ERR_TEAM_SCHOOLMIX_Desc = {
-    Text = "Il y a un conflit de royaume avec les Éveilleurs dans l'équipe, veuillez apporter des ajustements"
+    Text = "Il y a un conflit de royaume avec l'Éveilleur dans l'équipe, veuillez procéder à des ajustements"
   },
   ErrCode_ERR_TEAM_WEAPON_NOT_EXISTS_Desc = {
-    Text = "La Pile du Destin n'existe pas"
+    Text = "Roulette du destin inexistante"
   },
   ErrCode_ERR_TICKET_NOT_ENOUGH_Desc = {
     Text = "Preuve insuffisante"
   },
   ErrCode_ERR_TOKEN_Desc = {
-    Text = "Erreur de jeton de connexio"
+    Text = "Erreur de Token"
   },
   ErrCode_ERR_TRIGGER_NOT_FIND_Desc = {
-    Text = "Nœud de déclenchement actuel introuvable"
+    Text = "Nœud déclenché actuel introuvable"
   },
   ErrCode_ERR_TRINKET_NOT_TRAINING_Desc = {
-    Text = "Accessoire non enregistré, impossible de remplacer les attributs"
+    Text = "Accessoire non transcrit, impossible de remplacer les attributs"
   },
   ErrCode_ERR_UNATTEN_FIRST_Desc = {
-    Text = "Se désabonner d'abord, puis bloquer"
+    Text = "Annule d'abord le suivi avant de bloquer"
   },
   ErrCode_ERR_UNIT_USED_ONCE_Desc = {
-    Text = "Les Réveilleurs, la Roue du Destin ou Posse ont été utilisés dans cette gameplay aujourd'hui."
+    Text = "Le corps éveillé, la roue du destin ou le sceau a déjà été utilisé aujourd'hui dans ce mode de jeu."
   },
   ErrCode_ERR_UNLOCK_SUB_PLOT_AVAILABLE_Desc = {
-    Text = "Échec du déverrouillage de la quête secondaire : Quête secondaire disponible"
+    Text = "Échec du déverrouillage de la quête secondaire : quête disponible"
   },
   ErrCode_ERR_UNLOCK_SUB_PLOT_NOT_OPEN_Desc = {
-    Text = "Échec du déblocage de la quête secondaire : quête secondaire non activée"
+    Text = "Échec du déverrouillage de la quête secondaire : quête non activée"
   },
   ErrCode_ERR_UNLOCK_SUB_PLOT_NO_UNLOCKITEM_Desc = {
-    Text = "Échec du déblocage de la quête secondaire : Aucun objet requis pour le déblocage"
+    Text = "Échec du déverrouillage de la quête secondaire : pas besoin d'objet de déverrouillage"
   },
   ErrCode_ERR_UNLOCK_SUB_PLOT_UNLOCKED_Desc = {
-    Text = "Échec du déverrouillage de la quête secondaire : Quête secondaire déjà déverrouillée."
+    Text = "Échec du déverrouillage de la quête secondaire : quête déjà déverrouillée"
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
-    Text = "Incompatibilité de version. Veuillez mettre à jour vers le dernier client ; si déjà mis à jour, veuillez attendre la fin de la maintenance du campus."
+    Text = "Version incompatible, veuillez mettre à jour le client ; si déjà fait, attendez la fin de la maintenance"
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "Il n'y a plus de place pour des spectateurs dans la partie de l'autre joueur."
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "L'autre joueur a désactivé le mode spectateur."
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "Vous avez été retiré de la liste des spectateurs de ce match et ne pouvez pas le rejoindre à nouveau."
   },
   ErrCode_FAILED_Desc = {Text = "Échec"},
   ErrCode_IS_CREATE_ROLE_Desc = {
-    Text = "Les personnages existants n'ont pas besoin d'être recréés."
+    Text = "Personnage existant, pas besoin de recréer"
   },
   ErrCode_SUCCESS_Desc = {
     Text = "Opération réussie"

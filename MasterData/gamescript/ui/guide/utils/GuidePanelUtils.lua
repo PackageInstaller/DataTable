@@ -8,11 +8,9 @@ function GuidePanelUtils.IsViewAtTop(guideViewName)
     return panel
   end
   if GuidePanelUtils[guideViewName] then
-    do return end
-    return GuidePanelUtils[guideViewName], guideViewName
+    return GuidePanelUtils[guideViewName]()
   end
-  do return GuidePanelUtils._IsViewAtTop end
-  return GuidePanelUtils._IsViewAtTop, guideViewName
+  return GuidePanelUtils._IsViewAtTop(guideViewName)
 end
 
 function GuidePanelUtils._IsViewAtTop(viewUrl)
@@ -36,8 +34,7 @@ function GuidePanelUtils.GuidePanel_NormalSummon()
 end
 
 function GuidePanelUtils.GuidePanel_SummonResult()
-  do return GuidePanelUtils._IsViewAtTop end
-  return GuidePanelUtils._IsViewAtTop, Urls.SummonResultPanel
+  return GuidePanelUtils._IsViewAtTop(Urls.SummonResultPanel)
 end
 
 function GuidePanelUtils.IsNodeShow(guideNodeName)
@@ -51,8 +48,7 @@ function GuidePanelUtils.GetNodeGo(guideNodeName)
     return nodeGo
   end
   if GuidePanelUtils[guideNodeName] then
-    do return end
-    return GuidePanelUtils[guideNodeName], NewbieGuideManager.Instance, guideNodeName, 0, true, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return GuidePanelUtils[guideNodeName]()
   end
   local uiList = string.split(guideNodeName, ".")
   local rootName = uiList[1]

@@ -47,8 +47,7 @@ function SummonChoiceAwakerItem:OnBind(binder)
   self:_BindMaskShow(binder)
   if self.ui.Image_Selected then
     binder:BindToVisible(self.ui.Image_Selected, function()
-      do return self._IsSelected end
-      return self._IsSelected, self
+      return self:_IsSelected()
     end)
   end
   if self.ui.Btn_Click then
@@ -124,13 +123,11 @@ function SummonChoiceAwakerItem:_BindPotencyShow(binder)
     }
   end)
   binder:BindToVisible(self.ui.UI_Common_Item_Potency, function()
-    do return AwakerDataUtils.HasOwnedAwaker end
-    return AwakerDataUtils.HasOwnedAwaker, self.awakerTid
+    return AwakerDataUtils.HasOwnedAwaker(self.awakerTid)
   end)
   if self.ui.Image_Mask then
     binder:BindToVisible(self.ui.Image_Mask, function()
-      do return AwakerDataUtils.HasOwnedAwaker end
-      return AwakerDataUtils.HasOwnedAwaker, self.awakerTid
+      return AwakerDataUtils.HasOwnedAwaker(self.awakerTid)
     end)
   end
 end

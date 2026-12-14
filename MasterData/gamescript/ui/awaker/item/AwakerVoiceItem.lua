@@ -23,12 +23,10 @@ function AwakerVoiceItem:OnBind(binder)
     return self.data.soundEventStr and not self:IsPlaying()
   end)
   binder:BindToVisible(self.ui.UI_Vx_Awaker_Story_Main_Voice_1, function()
-    do return self.IsPlaying end
-    return self.IsPlaying, self
+    return self:IsPlaying()
   end)
   binder:BindToVisible(self.ui.UI_Vx_Awaker_Story_Main_Voice_2, function()
-    do return self.IsPlaying end
-    return self.IsPlaying, self
+    return self:IsPlaying()
   end)
   binder:BindToImage(self.ui.Image_Icon_Play_Select, function()
     return "UIResources/AtlasSource/UI_Awaker_Image/UI_Awaker_Btn_Play.png"
@@ -60,20 +58,16 @@ function AwakerVoiceItem:OnBind(binder)
     end
   end)
   binder:BindToText(self.ui.Text_Story_Lock, function()
-    do return LT.Text end
-    return LT.Text, self.data.title
+    return LT.Text(self.data.title)
   end)
   binder:BindToText(self.ui.Text_Story_Select, function()
-    do return LT.Text end
-    return LT.Text, self.data.title
+    return LT.Text(self.data.title)
   end)
   binder:BindToText(self.ui.Text_Story_Normal, function()
-    do return LT.Text end
-    return LT.Text, self.data.title
+    return LT.Text(self.data.title)
   end)
   binder:BindToText(self.ui.Text_Story_Lock_Select, function()
-    do return LT.Text end
-    return LT.Text, self.data.title
+    return LT.Text(self.data.title)
   end)
 end
 

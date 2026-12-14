@@ -29,8 +29,7 @@ end
 
 function GetEnergyCheckUtils.TaskConfigCheckEnergyOver(taskConfig)
   if taskConfig and taskConfig.CompleteAward then
-    do return GetEnergyCheckUtils.CompleteAwardCheckEnergyOver end
-    return GetEnergyCheckUtils.CompleteAwardCheckEnergyOver, taskConfig.CompleteAward
+    return GetEnergyCheckUtils.CompleteAwardCheckEnergyOver(taskConfig.CompleteAward)
   end
   return false
 end

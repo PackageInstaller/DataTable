@@ -23,12 +23,10 @@ function PvpReplayAnglePanel:OnBind(binder)
   end
   self.model:SetTeamSettleDataGroup(statsData)
   binder:BindToText(self.ui.Text_BattleType, function()
-    do return self.GetPVPGameplayType end
-    return self.GetPVPGameplayType, self
+    return self:GetPVPGameplayType()
   end)
   self.binder:BindToText(self.ui.Text_Time, function()
-    do return PvPSeasonDataUtils.GetPvpBattleTimeDesc end
-    return PvPSeasonDataUtils.GetPvpBattleTimeDesc, self.recordData.timestamp
+    return PvPSeasonDataUtils.GetPvpBattleTimeDesc(self.recordData.timestamp)
   end)
   self.binder:SetActive(self.ui.Text_BattleType, not string.isempty(self:GetPVPGameplayType()))
   self.binder:SetActive(self.ui.Btn_Confirm, true)
@@ -67,12 +65,10 @@ end
 function PvpReplayAnglePanel:GetPVPGameplayType()
   local PVPGameplayType = self.recordData.PVPGameplayType
   if PVPGameplayType == CommonDefine.PVPGameplayType.Match then
-    do return LT.Text end
-    return LT.Text, "PvpMatchBattle"
+    return LT.Text("PvpMatchBattle")
   end
   if PVPGameplayType == CommonDefine.PVPGameplayType.Friend then
-    do return LT.Text end
-    return LT.Text, "PvpFriendBattle"
+    return LT.Text("PvpFriendBattle")
   end
   return ""
 end

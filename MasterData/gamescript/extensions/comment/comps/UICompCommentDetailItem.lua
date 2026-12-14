@@ -17,7 +17,6 @@ function UICompCommentDetailItem:OnEnterComponent()
   self:LoadAllLangFont(self.ui.Text_View_Comment)
   self._commentTmpComp = self.ui.Text_Comment:GetComponent(typeof(TextMeshProUGUI))
   self._viewCommentTmpComp = self.ui.Text_View_Comment:GetComponent(typeof(TextMeshProUGUI))
-  self:SetText(self.ui.Text_Btn_Hide, LT.Text("CommonItemHide"))
   self:_RefreshView()
 end
 
@@ -30,6 +29,8 @@ function UICompCommentDetailItem:RegisterEvents()
   self:AddButtonClickListener(self.ui.Btn_GmHide, System.fn(self, self._OnClickGmHide))
   self:BindEvent(EventMgr.Instance.PvpCollectionLikeComment, System.fn(self, self._OnPvpCollectionLikeComment))
   self:BindEvent(EventMgr.Instance.PvpCollectionUnlikeComment, System.fn(self, self._OnPvpCollectionUnlikeComment))
+  self:BindEvent(EventMgr.Instance.PvpCollectionHideComment, System.fn(self, self._OnHideStateChanged))
+  self:BindEvent(EventMgr.Instance.PvpCollectionUnHideComment, System.fn(self, self._OnHideStateChanged))
   self:BindEvent(EventMgr.Instance.SocialAttention, System.fn(self, self._OnSocialAttention))
 end
 
@@ -45,13 +46,30 @@ function UICompCommentDetailItem:_OnSocialAttention(targetUid, newRelation)
 end
 
 function UICompCommentDetailItem:_OnClickGmHide()
-  if CommentModel.Instance:GetIsCommentManager() then
-    Alert.Show("PvpHideCommentConfirm", function()
-      local targetCommentId = self._commentMO:GetCommentId()
-      CommentController.Instance:ReqGmUnhideComment(targetCommentId, self._commentMO:GetUid())
-    end, function()
+  if not CommentModel.Instance:GetIsCommentManager() then
+    return
+  end
+  local targetCommentId = self._commentMO:GetCommentId()
+  local targetUid = self._commentMO:GetUid()
+  if self._commentMO:GetIsHide() then
+    Alert.Show("PvpRecoverHideCommentConfirm", nil, function()
+      CommentController.Instance:ReqGmUnhideComment(targetCommentId, targetUid)
+    end)
+  else
+    Alert.Show("PvpHideCommentConfirm", nil, function()
+      CommentController.Instance:ReqGmHideComment(targetCommentId, targetUid)
     end)
   end
+end
+
+function UICompCommentDetailItem:_OnHideStateChanged(commentId, uid)
+  if not self._commentMO then
+    return
+  end
+  if commentId ~= self._commentMO:GetCommentId() or uid ~= self._commentMO:GetUid() then
+    return
+  end
+  self:_RefreshBtnState()
 end
 
 function UICompCommentDetailItem:_OnPvpCollectionLikeComment()
@@ -142,6 +160,8 @@ function UICompCommentDetailItem:_RefreshBtnState()
   self:SetActive(self.ui.Btn_Copy, true)
   self:SetActive(self.ui.Btn_Remove, isMyComment)
   self:SetActive(self.ui.Btn_GmHide, needShowHideBtn)
+  local hideBtnTextKey = self._commentMO:GetIsHide() and "PvpRecoverHideBtnText" or "CommonItemHide"
+  self:SetText(self.ui.Text_Btn_Hide, LT.Text(hideBtnTextKey))
   self:SetActive(self.ui.Btn_Edit, false)
 end
 

@@ -28,8 +28,7 @@ function AssistStarPanel:_OnBindCount()
   self.binder:BindToText(self.ui.Text_Count, function()
     local limit = DT.GetConstant("CommonUseBattleHelpNumLimit")
     local count = #self.model.starAssistList
-    do return LT.Textf, "CommonlyAssistCount", count end
-    return LT.Textf, "CommonlyAssistCount", count, limit
+    return LT.Textf("CommonlyAssistCount", count, limit)
   end)
 end
 

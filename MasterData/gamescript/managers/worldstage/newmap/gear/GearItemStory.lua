@@ -43,8 +43,7 @@ function GearItemStory:GetGearTypeName()
   if skipPlot then
     return ""
   else
-    do return Super.GetGearTypeName end
-    return Super.GetGearTypeName, self
+    return Super.GetGearTypeName(self)
   end
 end
 
@@ -53,13 +52,19 @@ function GearItemStory:GetIconPath()
   if skipPlot then
     return nil
   else
-    do return Super.GetIconPath end
-    return Super.GetIconPath, self
+    return Super.GetIconPath(self)
   end
 end
 
 function GearItemStory:AfterTrigger()
   Super.AfterTrigger(self)
+  local model = self:GetModel()
+  if model and model:IsGearAvgLinkNode(self:GetUid()) then
+    self.curPlot = nil
+    self.manager.parent:PlayBGM()
+    self.manager:RemoveGearByUid(self:GetUid())
+    return
+  end
   ProtoManager.Instance:ReqServer("WorldRequest", "OnGearClose", function(data)
   end, nil, self:GetUid())
   self.curPlot = nil

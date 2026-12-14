@@ -30,15 +30,13 @@ function ScarletBloodStatusUIItem:OnBind(binder)
       end
     end
   end, function()
-    do return self.role.GetProperty, self.role end
-    return self.role.GetProperty, self.role, bc.BattleProperty.max_scarlet_blood_count
+    return self.role:GetProperty(bc.BattleProperty.max_scarlet_blood_count)
   end)
   self.activePrefab = binder:LoadAsset("UI/UI_Battle/UI_Battle_Prefab/UI_Battle_ScarletBlood_Item_Active.prefab")
   binder:BindToRaw(function(_, nowVal, _)
     self:CreateItem(nowVal)
   end, function()
-    do return self.role.GetProperty, self.role end
-    return self.role.GetProperty, self.role, bc.BattleProperty.scarlet_blood_count
+    return self.role:GetProperty(bc.BattleProperty.scarlet_blood_count)
   end)
 end
 

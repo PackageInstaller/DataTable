@@ -20,8 +20,7 @@ function TaskMainPanel:OnBind(binder)
     self.uiAnimController:PlayMultiState(animName, callBack)
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "Main_Title_3"
+    return LT.Text("Main_Title_3")
   end)
   self.closeBtnGO = binder:BindComponent(BtnCloseItem(self.ui.UI_Common_Btn_Back3, function()
     if not self.clickClose then
@@ -94,8 +93,7 @@ function TaskMainPanel:OnBindToggle(binder)
     local toggleUI = self.toggleInfoMap[tabIndex].toggleUI
     binder:BindToZ1Toggle(toggleBtn, nil, onToggle)
     binder:BindComponent(RedDotComponent(UI_Common_Item_Toggle_3Resource(toggleBtn).Com_RedDot, CommonDefine.RedDotType.Dot, nil, function()
-      do return RedPointDataUtils.IsShowTaskRedPoint end
-      return RedPointDataUtils.IsShowTaskRedPoint, self.toggleInfoMap[tabIndex].serverIdx, tabIndex
+      return RedPointDataUtils.IsShowTaskRedPoint(self.toggleInfoMap[tabIndex].serverIdx)
     end))
     binder:BindToTextColorOld(UI_Common_Item_Toggle_3Resource(toggleBtn).Text_C_Name, function()
       if self.page.value == tabIndex then

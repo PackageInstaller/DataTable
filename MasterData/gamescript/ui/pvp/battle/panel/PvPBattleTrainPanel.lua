@@ -93,7 +93,7 @@ function PvPBattleTrainPanel:OnWeapons()
       end
     end
   end
-  UIManager.Instance:Reopen(Urls.PVPTrainCardSelectPanel, cardList, {
+  UIManager.Instance:Reopen(Urls.PVPTrainCardSelectView, cardList, {
     callback = function(selectedCards)
       if not selectedCards or not table.next(selectedCards) then
         return
@@ -126,7 +126,7 @@ function PvPBattleTrainPanel:OnKeeperSkills()
       end
     end
   end
-  UIManager.Instance:Reopen(Urls.PVPTrainCardSelectPanel, cardList, {
+  UIManager.Instance:Reopen(Urls.PVPTrainCardSelectView, cardList, {
     callback = function(selectedCards)
       if not selectedCards or not table.next(selectedCards) then
         return

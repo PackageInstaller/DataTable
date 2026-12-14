@@ -9,8 +9,7 @@ function UIEffectMgr:ctor()
       table.remove(UIEffectCaches, 1)
       return resObject
     end
-    do return end
-    return UIEffect, UIEffectCaches, 1
+    return UIEffect()
   end
   
   local function ReleaseFunc(resObject)

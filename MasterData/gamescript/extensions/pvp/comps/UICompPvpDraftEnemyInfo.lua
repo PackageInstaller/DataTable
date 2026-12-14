@@ -5,14 +5,20 @@ function UICompPvpDraftEnemyInfo:OnBuildComponent()
 end
 
 function UICompPvpDraftEnemyInfo:_GetPlayerData()
-  do return PvpDraftModel.Instance.GetEnemyPlayerData end
-  return PvpDraftModel.Instance.GetEnemyPlayerData, PvpDraftModel.Instance
+  return PvpDraftModel.Instance:GetEnemyPlayerData()
 end
 
 function UICompPvpDraftEnemyInfo:_GetShowCollectionTid()
   local rst = PvpDraftModel.Instance:GetEnemySelectCollectionTid()
   rst = rst or self:_GetLastCollectionTid()
   return rst
+end
+
+function UICompPvpDraftEnemyInfo:_GetAwakerPortraitExtParams()
+  return {
+    animationMode = true,
+    rtSizeOverride = {1999, 1499}
+  }
 end
 
 return UICompPvpDraftEnemyInfo

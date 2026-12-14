@@ -148,8 +148,7 @@ function ActivityGamePassportComp:RefreshGamePassPort()
 end
 
 function ActivityGamePassportComp:GetTaskList(activityTid)
-  do return ActivityDataUtils.GetGamePassportTaskList end
-  return ActivityDataUtils.GetGamePassportTaskList, activityTid
+  return ActivityDataUtils.GetGamePassportTaskList(activityTid)
 end
 
 function ActivityGamePassportComp:CreateTaskTableView()
@@ -347,8 +346,7 @@ function ActivityGamePassportComp:GetAllPlusRewards()
     local cfg1 = a.itemCfg
     local cfg2 = b.itemCfg
     if not ItemDataUtils.IsSameQuality(cfg1, cfg2) then
-      do return ItemDataUtils.IsSeniorQuality, cfg1 end
-      return ItemDataUtils.IsSeniorQuality, cfg1, cfg2
+      return ItemDataUtils.IsSeniorQuality(cfg1, cfg2)
     end
     return cfg1.BaseSortID < cfg2.BaseSortID
   end)

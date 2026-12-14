@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การดำเนินการสืบสวน」บทที่ 4 ของดวงดาว ·ยาก"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "ทำสำเร็จ 「การดำเนินการสืบสวน」 เผยแผนดาว ตอนที่ 3·ยาก และตอนที่ 4·ปกติ หลังปลดล็อค"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การดำเนินการสืบสวน「สวนสนุก」·ระดับความยากถูกเปิดใช้งาน>"
+    Text = "ทำสำเร็จ 「การดำเนินการสืบสวน」 เผยแผนดาว ตอนที่ 3·ปกติ หลังปลดล็อค"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "ยังไม่เปิดใช้งาน"
@@ -84,10 +81,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การสอบสวนดำเนินการ」บทของดวงดาว บทที่ 5 ·ยาก"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」บทของดวงดาวบทที่ 4 · ยาก และบทที่ 5 · ปกติ"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「โรงละครชะตากรรม」·ระดับความยากได้เปิดแล้ว>"
+    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」บทของดวงดาวบทที่ 4·ปกติ"
   },
   FeatureUnlock_128099_FeatureName = {
     Text = "ระเบียงแห่งความทรงจำ"
@@ -177,28 +171,13 @@ local Text_FeatureUnlock = readonly({
     Text = "ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」บทของดวงดาวบทที่ 5·ปกติ"
   },
   FeatureUnlock_146356_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「ห้วงเวลาแห่งดวงดาวตรงตำแหน่ง·ยามขุนเขาเริงสำราญ」已开启>\n\n<FeatureUnlockDesc:บนรถที่โคลงเคลง ผู้รักษาความลับได้เดินทางมาถึงทวีปเหนือสุดที่ระดับความสูงสี่พันเมตร. บนยอดเขาหิมะที่ปกคลุมด้วยเมฆหมอก พิธีกรรมอันลึกลับกำลังรอคอยการมาถึงของผู้ที่ปีนขึ้นมา...>"
+    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「ห้วงเวลาแห่งดวงดาวตรงตำแหน่ง·ยามขุนเขาเริงสำราญ」เปิดแล้ว>\n\n<FeatureUnlockDesc:บนรถที่โคลงเคลง ผู้รักษาความลับได้เดินทางมาถึงทวีปเหนือสุดที่ระดับความสูงสี่พันเมตร. บนยอดเขาหิมะที่ปกคลุมด้วยเมฆหมอก พิธีกรรมอันลึกลับกำลังรอคอยการมาถึงของผู้ที่ปีนขึ้นมา...>"
   },
   FeatureUnlock_146357_FeatureName = {
     Text = "「การสอบสวนดำเนินการ」บทของดวงดาวบทที่ 6 ·ยาก"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」บทของดวงดาวบทที่ 5 · ยาก และบทที่ 6·ปกติ"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「ยามขุนเขาเริงสำราญ」·ระดับความยากยากได้เปิดใช้งานแล้ว>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "ปลดล็อกหลังจากเสร็จสิ้น 「五日谈」·ปกติ"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "ยังไม่เปิดใช้งาน"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」1-2·ปกติ>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "กิจกรรมต้นกำเนิดโอเกียร์"
+    Text = "ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」บทของดวงดาวบทที่ 5·ปกติ"
   },
   FeatureUnlock_147392_LockTip = {
     Text = "<Posse:ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」1-2·ปกติ>"
@@ -232,6 +211,48 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:การรวมพันธสัญญาได้เปิดใช้งานแล้ว>\n\n<FeatureUnlockDesc:มิซากะได้ถอดรหัสจากคัมภีร์โบราณ พบสูตรการรวมที่สามารถแกะสลักพันธสัญญาลงในแกนวิญญาณ ซึ่งสามารถเพิ่มประสิทธิภาพการขยายผลของพันธสัญญาได้อย่างมาก ลองดูเลย.\nรวมพันธสัญญากับผู้ปลุกตื่น เพื่อรับโบนัสคุณสมบัติหลักเพิ่มเติม.>"
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "กิจกรรมโอเกียร์: ผู้ทรยศคำสัตย์"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "ปลดล็อกหลังจากสำเร็จ 「นิทานห้าทิวา」·ทั่วไป"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」1-2·ปกติ>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "ยังไม่เปิดใช้งาน"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "「การสอบสวนดำเนินการ」บทดวงดารา บทที่ 7"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "ปลดล็อกหลังสำเร็จ 「การสอบสวนดำเนินการ」บทดวงดารา บทที่ 6·ระดับทั่วไป"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「ช่วงเวลาดวงดาวเที่ยงตรง·ข้อความชั่วคราว」เปิดแล้ว>\n\n<FeatureUnlockDesc:ข้อความชั่วคราว>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "「การสอบสวนดำเนินการ」บทดวงดารา บทที่ 7 ·ระดับยาก"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "ปลดล็อกหลังสำเร็จ 「การสอบสวนดำเนินการ」บทดวงดารา บทที่ 6·ระดับทั่วไป"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "กิจกรรมวิเวียน"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」1-2·ปกติ>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "กิจกรรมไท่ซุ่ย"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」1-2·ปกติ>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "กิจกรรมธูลู: เทวราช"
   },
   FeatureUnlock_16955_FeatureName = {
     Text = "การสร้างวัสดุ"
@@ -510,10 +531,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การสอบสวน」บทที่ 4 ·ยาก"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "ปลดล็อกหลังจากเสร็จสิ้น 「ภารกิจสืบสวน」บทที่ 3 (ยาก) และบทที่ 4 (ปกติ)"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「ในที่เงียบงัน」·ยากได้เปิดใช้งานแล้ว>"
+    Text = "ปลดล็อคหลังเสร็จสิ้น 「การสอบสวนดำเนินการ」บทที่ 3·ปกติ"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "คอหอยชวาทซ์ชิลท์"
@@ -642,10 +660,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การสอบสวนดำเนินการ」บทที่ 2 · ยาก"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」1-8·ยาก"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「หุ่นขี้ผึ้ง」·ยากได้ถูกเปิดใช้งาน>"
+    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「การสอบสวนปฏิบัติการ」บทที่ 1·ปกติ"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "ระดับสอบสวน 35 ปลดล็อก"
@@ -711,10 +726,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การสอบสวน」บทที่ 5 ·ยาก"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」บทที่ 4·ยาก และบทที่ 5·ปกติ"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「ตาพายุ」·ยากได้เปิดใช้งาน>"
+    Text = "ปลดล็อกหลังจากเสร็จสิ้น 「ปฏิบัติการสอบสวน」บทที่ 4·ปกติ"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "บทสรรเสริญแห่งครรภ์ศักดิ์สิทธิ์"
@@ -756,10 +768,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การสอบสวนดำเนินการ」บทที่ 3 ·ยาก"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "ปลดล็อกเมื่อเสร็จสิ้น 「การสอบสวนดำเนินการ」3-5·ปกติ และ บทที่2·ยาก"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「ระวังสุนัขดุ」·ความยากได้รับการเปิดใช้งาน>"
+    Text = "ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」บทที่ 2·ปกติ"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "การแยกสลายวงล้อมชีวิต"
@@ -899,9 +908,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17068_FeatureName = {
     Text = "「การสอบสวนดำเนินการ」บทที่ 1 ·ยาก"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「การสอบสวน」3-5·ธรรมดา"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "「การสอบสวนดำเนินการ」·ท้าทาย"
   },
@@ -915,10 +921,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การสอบสวนดำเนินการ」บทที่ 6 ·ยาก"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "ปลดล็อกเมื่อเสร็จสิ้น 「การสอบสวน」บทที่ 5·ยาก และบทที่ 6·ทั่วไป"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:ปฏิบัติการสอบสวน「ดวงดาวที่ผิดเพี้ยน」·ยากได้เปิดใช้งาน>"
+    Text = "ปลดล็อคเมื่อเสร็จสิ้น 「การสอบสวนดำเนินการ」บทที่ 5·ปกติ"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "เรือแห่งทะเลมืด"
@@ -1185,10 +1188,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「ปฏิบัติการสอบสวน」บทที่ 7 ·ยาก"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」ด่าน 6·ยาก และด่าน 7·ปกติ"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「Yuhe」·ยากได้เปิดใช้งาน>"
+    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「การสอบสวนปฏิบัติการ」บทที่ 6·ปกติ"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "「การสอบสวน」บทที่ 7 ·บ้าคลั่ง"
@@ -1438,19 +1438,13 @@ local Text_FeatureUnlock = readonly({
     Text = "「การสอบสวนดำเนินการ」บทสุดท้าย ·ยาก"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「ภารกิจสืบสวน」บทที่ 8·ยาก และบทที่ 9·ปกติ"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวน「ยาวฝันสิ้นสุด」·ยาก เปิดใช้งานแล้ว>"
+    Text = "ปลดล็อคเมื่อเสร็จสิ้น 「การสอบสวนดำเนินการ」บทที่ 8 (ปกติ)"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "「การสอบสวน」บทที่ 8 ·ยาก"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」บทที่ 7·ยาก และบทที่ 8·ปกติ"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「เพลงสุดท้าย」·ยากได้เปิดใช้งาน>"
+    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」บทที่ 7·ทั่วไป"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "「การสอบสวน」บทที่ 8 ·บ้าคลั่ง"
@@ -1493,9 +1487,6 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_68887_FeatureName = {
     Text = "กิจกรรมคลีเมนไทน์"
-  },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "กิจกรรมต้นกำเนิดตูรู"
   },
   FeatureUnlock_68889_FeatureName = {
     Text = "\"กิจกรรมตูรู\""
@@ -1543,10 +1534,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การสอบสวนดำเนินการ」บทดารา บทที่ 1 ·ยาก"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」 บทท้องฟ้า บทที่ 1 · ระดับปกติ"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การสอบสวนดำเนินการ「เมืองหมอกอีกครั้ง」·ระดับความยากยากได้เปิดใช้งาน>"
+    Text = "ปลดล็อกหลังจากเสร็จสิ้น “การสอบสวนดำเนินการ” บทที่ 9·ปกติ"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "กิจกรรม Remake มอร์ฟี่"
@@ -1603,10 +1591,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การดำเนินการสืบสวน」บทที่ 2 ของดาว · ยาก"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "เสร็จสิ้น 「การดำเนินการสำรวจ」บทที่ 1 · ยาก และบทที่ 2 · ปกติ หลังจากปลดล็อก"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:การดำเนินการสืบสวน「การแปรสภาพ」ยากระดับมีเปิดแล้ว>"
+    Text = "ปลดล็อคหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」 บทท้องฟ้า บทที่ 1 · ระดับปกติ"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "「การดำเนินการสืบสวน」บทที่ 2 ของดาว"
@@ -1660,10 +1645,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「การดำเนินการสืบสวน」บทที่ 3 ดาราศาสตร์ ·ยาก"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "ทำภารกิจ「การดำเนินการสืบสวน」บทที่ 2 · ยาก และบทที่ 3 · ปกติ แล้วปลดล็อก"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: การสืบสวน「การเฉลิมฉลอง」· ระดับความยากได้เปิดแล้ว>"
+    Text = "ทำภารกิจ「การดำเนินการสืบสวน」บทที่ 2 · ปกติ แล้วปลดล็อก"
   },
   FeatureUnlock_91238_LockTip = {
     Text = "<Posse:ปลดล็อกหลังจากเสร็จสิ้น 「การสอบสวนดำเนินการ」1-2·ปกติ>"

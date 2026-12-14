@@ -9,8 +9,7 @@ function PortraitUtils.GetFullName(awakerResource, portraitType)
   if string.contains(awakerResource, "SpChar") then
     fullNamePattern = "Portrait_%s_%s"
   end
-  do return string.format, fullNamePattern, portraitType end
-  return string.format, fullNamePattern, portraitType, awakerResource
+  return string.format(fullNamePattern, portraitType, awakerResource)
 end
 
 function PortraitUtils.GetAwakerPrefabPath(awakerResource, portraitType)
@@ -37,16 +36,14 @@ end
 function PortraitUtils.GetAwakerTidMiniHead(awakerTid, face)
   local awakerCfg = AwakerDataUtils.GetAwakerConfig(awakerTid)
   if awakerCfg and awakerCfg.AwakerResNum then
-    do return PortraitUtils.GetMiniHead, awakerCfg.AwakerResNum end
-    return PortraitUtils.GetMiniHead, awakerCfg.AwakerResNum, face
+    return PortraitUtils.GetMiniHead(awakerCfg.AwakerResNum, face)
   end
 end
 
 function PortraitUtils.GetAwakerTidMiddleHead(awakerTid, face)
   local awakerCfg = AwakerDataUtils.GetAwakerConfig(awakerTid)
   if awakerCfg and awakerCfg.AwakerResNum then
-    do return PortraitUtils.GetFaceImg, awakerCfg.AwakerResNum end
-    return PortraitUtils.GetFaceImg, awakerCfg.AwakerResNum, face
+    return PortraitUtils.GetFaceImg(awakerCfg.AwakerResNum, face)
   end
 end
 
@@ -59,15 +56,13 @@ function PortraitUtils.GetMiniHead(awakerResource, face)
     if string.contains(awakerResource, "SpChar") then
       pathPattern = "Portraits/Minihead/Portrait_Minihead_%s.png"
     end
-    do return string.format, pathPattern end
-    return string.format, pathPattern, awakerResource, nil, nil
+    return string.format(pathPattern, awakerResource)
   else
     local pathPattern = "Portraits/Miniface/Portrait_Minihead_Awaker_%s_Face_%s.png"
     if string.contains(awakerResource, "SpChar") then
       pathPattern = "Portraits/Miniface/Portrait_Minihead_%s_Face_%s.png"
     end
-    do return string.format, pathPattern, awakerResource, PortraitUtils.CapitalFirstStr(face) end
-    return string.format, pathPattern, awakerResource, PortraitUtils.CapitalFirstStr(face)
+    return string.format(pathPattern, awakerResource, PortraitUtils.CapitalFirstStr(face))
   end
 end
 

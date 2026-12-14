@@ -4,14 +4,13 @@ function MainCopyMonsterDetailItem:ctor(uiNode, stageId, monsterTid)
   Super.ctor(self)
   self.ui = UI_Chapter_Popup_Blame_TipResource(uiNode)
   self.stageId = stageId
-  self.monsterTid = monsterTid
+  self.monsterTid = Vue.ref(monsterTid)
   self.stateList = {}
   self.monsterItem = nil
 end
 
 function MainCopyMonsterDetailItem:OnBind(binder)
   self.binder = binder
-  self.model = binder:createModel(MainCopyMonsterDetailModel, self.monsterTid)
   self:_BindMonsterItem()
   binder:BindToText(self.ui.Text_Name, System.fn(self, self._GetMonsterName))
   binder:BindToText(self.ui.Text_Desc, System.fn(self, self._GetMonsterDesc))
@@ -22,11 +21,11 @@ end
 function MainCopyMonsterDetailItem:_BindMonsterItem()
   self:_UnbindMonsterItem()
   local binder = self.binder
-  self.monsterItem = binder:BindComponent(MainCopyMonsterItem(self.ui.UI_Chapter_Item_Monster, self.stageId, self.monsterTid))
+  self.monsterItem = binder:BindComponent(MainCopyMonsterItem(self.ui.UI_Chapter_Item_Monster, self.stageId, self.monsterTid.value))
 end
 
 function MainCopyMonsterDetailItem:_GetExtraList()
-  self.stateList = CopyDataUtils.GetMonsterStateComputeList(self.stageId, self.model.monsterTid)
+  self.stateList = CopyDataUtils.GetMonsterStateComputeList(self.stageId, self.monsterTid.value)
   return self.stateList
 end
 
@@ -38,18 +37,11 @@ function MainCopyMonsterDetailItem:_OnUpdateExtraItem(itemBinder, go, index)
 end
 
 function MainCopyMonsterDetailItem:_GetMonsterName()
-  do return self.model.GetMonsterName end
-  return self.model.GetMonsterName, self.model
+  return CopyDataUtils.GetMonsterName(self.monsterTid.value)
 end
 
 function MainCopyMonsterDetailItem:_GetMonsterDesc()
-  do return self.model.GetMonsterIntro end
-  return self.model.GetMonsterIntro, self.model
-end
-
-function MainCopyMonsterDetailItem:_GetMonsterTypeName()
-  do return self.model.GetMonsterTypeName end
-  return self.model.GetMonsterTypeName, self.model
+  return CopyDataUtils.GetMonsterDesc(self.monsterTid.value)
 end
 
 function MainCopyMonsterDetailItem:_IsExtraListVisible()
@@ -80,10 +72,11 @@ function MainCopyMonsterDetailItem:SetStageTid(stageId)
 end
 
 function MainCopyMonsterDetailItem:SetMonsterTid(monsterTid)
-  if monsterTid == self.model.monsterTid then
+  if monsterTid == self.monsterTid.value then
     return
   end
-  self.model:SetMonsterTid(monsterTid)
+  monsterTid = monsterTid or 0
+  self.monsterTid.value = monsterTid
   if self.monsterItem then
     self.monsterItem:SetMonsterTid(monsterTid)
   end

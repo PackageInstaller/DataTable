@@ -44,13 +44,11 @@ function AvgDialogHistoryText:GetColoredContent(content, isCurrent, isOption)
   local color
   if isCurrent then
     color = "#f5df94"
-    do return string.format, "<color=%s>%s</color>", color end
-    return string.format, "<color=%s>%s</color>", color, content
+    return string.format("<color=%s>%s</color>", color, content)
   end
   if isOption then
     color = "#75ecff"
-    do return string.format, "<color=%s>%s</color>", color end
-    return string.format, "<color=%s>%s</color>", color, content
+    return string.format("<color=%s>%s</color>", color, content)
   end
   return content
 end

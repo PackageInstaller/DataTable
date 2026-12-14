@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "Himmelswärts-Fata-Morgana"
   },
+  MapNodeType_151501_Desc = {
+    Text = "Der Silberschlüssel hat dich hierher geführt, um mit dem hier existierenden Objekt zu resonieren"
+  },
+  MapNodeType_151501_Name = {
+    Text = "Himmelswärts-Fata-Morgana"
+  },
   MapNodeType_18391_Desc = {
     Text = "Gefahr oder Chance, das hängt von deiner Entscheidung ab"
   },

@@ -50,7 +50,6 @@ function UICompPvpHistoryLevelItem:_RefreshReward()
   local rewardInfos = self:_GetRewardInfos()
   local parentTs = self.ui.Group_Rewards.transform
   self:ReserveChildren(parentTs, #rewardInfos)
-  print("revv rew", table.tostring(rewardInfos))
   for i = 1, #rewardInfos do
     local rewardInfo = rewardInfos[i]
     local rewardQuality = ItemCfgUtils.GetCfgField("Quality", rewardInfo.tid)

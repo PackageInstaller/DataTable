@@ -23,8 +23,7 @@ function GuideNoteWeeklyTaskView:_GetSidebarModuleType()
 end
 
 function GuideNoteWeeklyTaskView:_GetActivityItemTid()
-  do return DT.GetConstant end
-  return DT.GetConstant, ActivityItemConstKey
+  return DT.GetConstant(ActivityItemConstKey)
 end
 
 function GuideNoteWeeklyTaskView:_BuildLivenessRewardCfg()

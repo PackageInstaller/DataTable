@@ -27,8 +27,7 @@ local function async_to_sync(async_func, callback_pos)
         coroutine.yield()
       }
     end
-    do return unpack end
-    return unpack, rets, coroutine.yield()
+    return unpack(rets)
   end
 end
 
@@ -101,8 +100,7 @@ local function auto_id_map()
       end
       xlua.private_accessible(cs)
     else
-      do return org_hotfix, cs, field end
-      return org_hotfix, cs, field, func, pairs(tbl)
+      return org_hotfix(cs, field, func)
     end
   end
 end
@@ -116,8 +114,7 @@ local function hotfix_ex(cs, field, func)
       func(...)
     }
     xlua.hotfix(cs, field, func_after)
-    do return unpack end
-    return unpack, ret, field, func_after
+    return unpack(ret)
   end
   
   xlua.hotfix(cs, field, func_after)
@@ -125,8 +122,7 @@ end
 
 local function bind(func, obj)
   return function(...)
-    do return func, obj, ... end
-    return func, obj, ...
+    return func(obj, ...)
   end
 end
 
@@ -144,8 +140,7 @@ end
 local function createdelegate(delegate_cls, obj, impl_cls, method_name, parameter_type_list)
   local flag = enum_or_op_ex(CS.System.Reflection.BindingFlags.Public, CS.System.Reflection.BindingFlags.NonPublic, CS.System.Reflection.BindingFlags.Instance, CS.System.Reflection.BindingFlags.Static)
   local m = parameter_type_list and typeof(impl_cls):GetMethod(method_name, flag, nil, parameter_type_list, nil) or typeof(impl_cls):GetMethod(method_name, flag)
-  do return CS.System.Delegate.CreateDelegate, typeof(delegate_cls), obj end
-  return CS.System.Delegate.CreateDelegate, typeof(delegate_cls), obj, m, parameter_type_list, nil
+  return CS.System.Delegate.CreateDelegate(typeof(delegate_cls), obj, m)
 end
 
 local function state(csobj, state)

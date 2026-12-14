@@ -62,8 +62,7 @@ function ActivitySubplotPassTaskPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Confirm, function()
     self.onClickConfirm()
   end, nil, function()
-    do return LT.Text end
-    return LT.Text, "GoTo"
+    return LT.Text("GoTo")
   end)
 end
 

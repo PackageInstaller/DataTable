@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_SdkErrorCode = readonly({
   SdkErrorCode_67975_Content = {
-    Text = "Datei Lese-/Schreibfehler. Bitte versuchen Sie, das Spiel neu zu starten oder den Client zu reparieren."
+    Text = "Dateilese-/Schreibfehler, bitte versuchen Sie das Spiel neu zu starten oder den Client zu reparieren"
   },
   SdkErrorCode_67988_Content = {
     Text = "Netzwerkverbindung fehlerhaft, bitte Spiel neu starten oder Netzwerk überprüfen"
@@ -33,7 +33,7 @@ local Text_SdkErrorCode = readonly({
     Text = "Datei-Download-Fehler, bitte überprüfen Sie den verfügbaren Speicherplatz auf dem Gerät"
   },
   SdkErrorCode_68023_Content = {
-    Text = "Schlechte Netzwerkverbindung. Bitte überprüfe dein Netzwerk und versuche es erneut."
+    Text = "Netzwerkverbindung schlecht, bitte überprüfen Sie das Netzwerk und versuchen Sie es erneut"
   },
   SdkErrorCode_68024_Content = {
     Text = "Keine Netzwerkverbindung, bitte überprüfen Sie die Netzwerkverbindung und versuchen Sie es erneut"
@@ -42,16 +42,16 @@ local Text_SdkErrorCode = readonly({
     Text = "Keine Netzwerkverbindung, bitte überprüfen Sie die Netzwerkverbindung und versuchen Sie es erneut"
   },
   SdkErrorCode_68033_Content = {
-    Text = "Datei Lese-/Schreibfehler. Bitte versuchen Sie, das Spiel neu zu starten."
+    Text = "Dateilese-/Schreibfehler, bitte versuchen Sie, das Spiel neu zu starten"
   },
   SdkErrorCode_68035_Content = {
-    Text = "Datei Lese-/Schreibfehler. Bitte versuchen Sie, das Spiel neu zu starten."
+    Text = "Dateilese-/Schreibfehler, bitte versuchen Sie, das Spiel neu zu starten"
   },
   SdkErrorCode_68037_Content = {
-    Text = "Wenn das Spiel die Erwerbsschnittstelle innerhalb kurzer Zeit mehrfach aufruft, besteht eine gewisse Wahrscheinlichkeit, eines der ungültigen ejoy_tokens zu erhalten (die 16 Tokens überschreiben sich gegenseitig). Der Versuch, sich mit solch einem Token am Spieleserver anzumelden, führt zu einem 401-Fehler."
+    Text = "Bei mehrfachem Aufruf der acquire-Schnittstelle innerhalb kurzer Zeit kann mit einer gewissen Wahrscheinlichkeit ein ungültiger ejoy_token abgerufen werden (von insgesamt 16 Tokens, die sich gegenseitig überschreiben). Die Verwendung eines ungültigen Tokens beim Anmelden auf dem Spielserver führt zu einer Fehlermeldung 401."
   },
   SdkErrorCode_68058_Content = {
-    Text = "Datei Lese-/Schreibfehler. Bitte versuchen Sie, das Spiel neu zu starten oder die Anwendungsberechtigungen zu überprüfen."
+    Text = "Dateilese-/Schreibfehler, bitte versuchen Sie, das Spiel neu zu starten oder die App-Berechtigungen zu prüfen"
   },
   SdkErrorCode_68060_Content = {
     Text = "Netzwerkverbindung fehlerhaft, bitte Spiel neu starten oder Netzwerk überprüfen"
@@ -90,10 +90,10 @@ local Text_SdkErrorCode = readonly({
     Text = "Netzwerkverbindung fehlerhaft, bitte Spiel neu starten oder Netzwerk überprüfen"
   },
   SdkErrorCode_68073_Content = {
-    Text = "Datei Lese-/Schreibfehler. Bitte versuchen Sie, das Spiel neu zu starten."
+    Text = "Dateilese-/Schreibfehler, bitte versuchen Sie, das Spiel neu zu starten"
   },
   SdkErrorCode_68077_Content = {
-    Text = "Cache-Lese-Fehler. Bitte versuche, das Spiel neu zu starten."
+    Text = "Zwischenspeicher-Lese-/Schreibfehler, bitte versuchen Sie, das Spiel neu zu starten"
   },
   SdkErrorCode_68078_Content = {
     Text = "Netzwerkverbindung fehlerhaft, bitte Spiel neu starten oder Netzwerk überprüfen"
@@ -132,10 +132,10 @@ local Text_SdkErrorCode = readonly({
     Text = "Netzwerkverbindung fehlerhaft, bitte Spiel neu starten oder Netzwerk überprüfen"
   },
   SdkErrorCode_68119_Content = {
-    Text = "Datei Lese-/Schreibfehler. Bitte versuchen Sie, das Spiel neu zu starten."
+    Text = "Dateilese-/Schreibfehler, bitte versuchen Sie, das Spiel neu zu starten"
   },
   SdkErrorCode_68120_Content = {
-    Text = "Datei Lese-/Schreibfehler. Bitte versuchen Sie, das Spiel neu zu starten."
+    Text = "Dateilese-/Schreibfehler, bitte versuchen Sie, das Spiel neu zu starten"
   },
   SdkErrorCode_68121_Content = {
     Text = "Netzwerkverbindung fehlerhaft, bitte Spiel neu starten oder Netzwerk überprüfen"
@@ -147,25 +147,25 @@ local Text_SdkErrorCode = readonly({
     Text = "Netzwerkverbindung fehlerhaft, bitte Spiel neu starten oder Netzwerk überprüfen"
   },
   SdkErrorCode_68158_Content = {
-    Text = "Netzwerk beschäftigt. Bitte versuche es später erneut."
+    Text = "Das Netzwerk ist ausgelastet. Bitte versuche es später erneut."
   },
   SdkErrorCode_68159_Content = {
     Text = "Datei-Download-Fehler, bitte überprüfen Sie den verfügbaren Speicherplatz auf dem Gerät"
   },
   SdkErrorCode_68170_Content = {
-    Text = "Netzwerk beschäftigt. Bitte versuche es später erneut."
+    Text = "Das Netzwerk ist ausgelastet. Bitte versuche es später erneut."
   },
   SdkErrorCode_68173_Content = {
-    Text = "Netzwerk beschäftigt. Bitte versuche es später erneut."
+    Text = "Das Netzwerk ist ausgelastet. Bitte versuche es später erneut."
   },
   SdkErrorCode_68174_Content = {
-    Text = "Netzwerk beschäftigt. Bitte versuche es später erneut."
+    Text = "Das Netzwerk ist ausgelastet. Bitte versuche es später erneut."
   },
   SdkErrorCode_68175_Content = {
-    Text = "Netzwerk beschäftigt. Bitte versuche es später erneut."
+    Text = "Das Netzwerk ist ausgelastet. Bitte versuche es später erneut."
   },
   SdkErrorCode_68176_Content = {
-    Text = "Keine Netzwerkverbindung. Bitte überprüfen Sie Ihr Netzwerk."
+    Text = "Keine Netzwerkverbindung, bitte überprüfen Sie die Netzwerkverbindung"
   },
   SdkErrorCode_68189_Content = {
     Text = "Netzwerkverbindung fehlerhaft, bitte Spiel neu starten oder Netzwerk überprüfen"
@@ -180,43 +180,43 @@ local Text_SdkErrorCode = readonly({
     Text = "Netzwerkverbindung unterbrochen, bitte überprüfen Sie die Netzwerkverbindung"
   },
   SdkErrorCode_68202_Content = {
-    Text = "Netzwerkfehler. Bitte überprüfe dein Netzwerk."
+    Text = "Netzwerkfehler, bitte überprüfen Sie die Netzwerkverbindung"
   },
   SdkErrorCode_68205_Content = {
     Text = "Netzwerkverbindung unterbrochen, bitte überprüfen Sie die Netzwerkverbindung"
   },
   SdkErrorCode_68207_Content = {
-    Text = "Netzwerkverbindung unterbrochen. Bitte überprüfe dein Netzwerk."
+    Text = "Netzwerkverbindung unterbrochen, bitte das Netzwerk überprüfen"
   },
   SdkErrorCode_68210_Content = {
-    Text = "Netzwerkfehler. Bitte überprüfe dein Netzwerk."
+    Text = "Netzwerkfehler, bitte überprüfen Sie die Netzwerkverbindung"
   },
   SdkErrorCode_68235_Content = {
-    Text = "Schlechte Netzwerkverbindung. Bitte überprüfe dein Netzwerk und versuche es erneut."
+    Text = "Netzwerkverbindung schlecht, bitte überprüfen Sie das Netzwerk und versuchen Sie es erneut"
   },
   SdkErrorCode_68236_Content = {
     Text = "Keine Netzwerkverbindung, bitte überprüfen Sie die Netzwerkverbindung und versuchen Sie es erneut"
   },
   SdkErrorCode_68241_Content = {
-    Text = "Schlechte Netzwerkverbindung. Bitte überprüfe dein Netzwerk und versuche es erneut."
+    Text = "Netzwerkverbindung schlecht, bitte überprüfen Sie das Netzwerk und versuchen Sie es erneut"
   },
   SdkErrorCode_68245_Content = {
     Text = "Netzwerkverbindungsfehler. Bitte überprüfe deine Netzwerkverbindung und versuche es erneut."
   },
   SdkErrorCode_68246_Content = {
-    Text = "Schlechte Netzwerkverbindung. Bitte überprüfe dein Netzwerk und versuche es erneut."
+    Text = "Netzwerkverbindung schlecht, bitte überprüfen Sie das Netzwerk und versuchen Sie es erneut"
   },
   SdkErrorCode_68248_Content = {
-    Text = "Netzwerk beschäftigt. Bitte versuche es später erneut."
+    Text = "Das Netzwerk ist ausgelastet. Bitte versuche es später erneut."
   },
   SdkErrorCode_68250_Content = {
     Text = "Datei-Download-Fehler, bitte überprüfen Sie den verfügbaren Speicherplatz auf dem Gerät"
   },
   SdkErrorCode_68252_Content = {
-    Text = "Dateidownloadfehler. Bitte starten Sie das Spiel neu oder reparieren Sie den Client."
+    Text = "Datei-Download-Fehler, bitte starten Sie das Spiel neu oder reparieren Sie den Client"
   },
   SdkErrorCode_68261_Content = {
-    Text = "Datei Lese-/Schreibfehler. Bitte versuchen Sie, das Spiel neu zu starten."
+    Text = "Dateilese-/Schreibfehler, bitte versuchen Sie, das Spiel neu zu starten"
   },
   SdkErrorCode_68268_Content = {
     Text = "Netzwerkverbindung schlecht, bitte überprüfen Sie die Netzwerkverbindung oder starten Sie das Spiel neu und versuchen Sie es erneut"
@@ -225,7 +225,7 @@ local Text_SdkErrorCode = readonly({
     Text = "Netzwerkverbindung schlecht, bitte überprüfen Sie die Netzwerkverbindung oder starten Sie das Spiel neu und versuchen Sie es erneut"
   },
   SdkErrorCode_68278_Content = {
-    Text = "Datei Lese-/Schreibfehler. Bitte versuchen Sie, das Spiel neu zu starten oder den Client zu reparieren."
+    Text = "Dateilese-/Schreibfehler, bitte versuchen Sie das Spiel neu zu starten oder den Client zu reparieren"
   }
 })
 return Text_SdkErrorCode

@@ -112,30 +112,12 @@ local function FindSourceTeamDataForTeamTbl(sourceTeams, teamTbl)
   if not (teamTbl and teamTbl.awakerTidList) or not sourceTeams then
     return nil
   end
+  if teamTbl.sourceKey and sourceTeams[teamTbl.sourceKey] then
+    return sourceTeams[teamTbl.sourceKey]
+  end
   for _, data in pairs(sourceTeams) do
     if data and data.awakerTids == teamTbl.awakerTidList then
       return data
-    end
-  end
-  return nil
-end
-
-local function FindSourceTeamByTidContents(sourceTeams, teamTbl)
-  if not (teamTbl and teamTbl.awakerTidList) or not sourceTeams then
-    return nil
-  end
-  for _, data in pairs(sourceTeams) do
-    if data and data.awakerTids then
-      local same = true
-      for i = 1, MaxBattleNum do
-        if (data.awakerTids[i] or 0) ~= (teamTbl.awakerTidList[i] or 0) then
-          same = false
-          break
-        end
-      end
-      if same then
-        return data
-      end
     end
   end
   return nil
@@ -187,7 +169,7 @@ local function SanitizeTempTeamsOwnedAwakers(tempTeams, sourceTeams, teamMode, t
   for key, teamTbl in pairs(tempTeams) do
     if teamTbl and teamTbl.awakerTidList then
       SanitizeAwakerTidListOwnedOrFake(teamMode, tFakeAwakerDatas, teamTbl.awakerTidList)
-      local dbgTeam = sourceTeams[key] or FindSourceTeamDataForTeamTbl(sourceTeams, teamTbl)
+      local dbgTeam = FindSourceTeamDataForTeamTbl(sourceTeams, teamTbl)
       if dbgTeam then
         teamTbl.weaponsGroup = CreateWeaponsGroup(dbgTeam, teamTbl)
         teamTbl.trinketsGroup = CreateTrinketsGroup(dbgTeam, teamTbl)
@@ -196,11 +178,12 @@ local function SanitizeTempTeamsOwnedAwakers(tempTeams, sourceTeams, teamMode, t
   end
 end
 
-local function CrearteDBGPanelTeamData(targetTbl, idx, dbgteamData)
+local function CrearteDBGPanelTeamData(targetTbl, idx, dbgteamData, sourceKey)
   targetTbl[idx].awakerTidList = dbgteamData.awakerTids
   targetTbl[idx].weaponsGroup = CreateWeaponsGroup(dbgteamData, targetTbl[idx])
   targetTbl[idx].trinketsGroup = CreateTrinketsGroup(dbgteamData, targetTbl[idx])
   targetTbl[idx].keeperSkillTid = dbgteamData.keeperSkill
+  targetTbl[idx].sourceKey = sourceKey
   return targetTbl
 end
 
@@ -218,7 +201,7 @@ local function CreateNormalTypeTeam(teamType, inPutTeams)
       if not data.awakerTids[maxNum] then
         data.awakerTids[maxNum] = 0
       end
-      rst = CrearteDBGPanelTeamData(rst, key, data)
+      rst = CrearteDBGPanelTeamData(rst, key, data, key)
     end
   end
   return rst
@@ -251,7 +234,7 @@ local function CreateTeamWithStageIdKey(teamType, inPutTeams, stageGroupId, stag
   table.insert(rst, GetDefaultTeamTbl())
   for key, data in pairs(inPutTeams) do
     if key == stageId and data and data.awakerTids then
-      rst = CrearteDBGPanelTeamData(rst, 1, data)
+      rst = CrearteDBGPanelTeamData(rst, 1, data, key)
       break
     end
   end
@@ -265,7 +248,7 @@ local function CreateTeamWithStageIdKey(teamType, inPutTeams, stageGroupId, stag
   local curPassStageTid = stageDataList and stageDataList.curPassStageTid or 0
   for key, data in pairs(inPutTeams) do
     if key == curPassStageTid and data and data.awakerTids then
-      rst = CrearteDBGPanelTeamData(rst, 1, data)
+      rst = CrearteDBGPanelTeamData(rst, 1, data, key)
       break
     end
   end
@@ -277,7 +260,7 @@ local function CreateTeamWithStageIdKey(teamType, inPutTeams, stageGroupId, stag
     if data and data.awakerTids then
       local stageCfg = DT.Stage[key]
       if stageCfg and stageCfg.BelongGroup == stageGroupId and not CheckTeamIsEmpty(data.awakerTids) then
-        rst = CrearteDBGPanelTeamData(rst, 1, data)
+        rst = CrearteDBGPanelTeamData(rst, 1, data, key)
         break
       end
     end
@@ -439,8 +422,7 @@ local function createDBGTeamBuildModelState(data)
     if state.teamMode == eStageTeamMode.Normal then
       return MaxBattleNum
     elseif state.teamMode == eStageTeamMode.Special then
-      do return TeamAssignDataUtils.GetMaxBattleNum end
-      return TeamAssignDataUtils.GetMaxBattleNum, state.tSlotState
+      return TeamAssignDataUtils.GetMaxBattleNum(state.tSlotState)
     elseif state.teamMode == eStageTeamMode.Preview then
       return MaxBattleNum
     end
@@ -658,14 +640,11 @@ local function createDBGTeamBuildModelState(data)
   
   function state.curTeamName()
     if state.teamMode == eStageTeamMode.Special then
-      do return LT.Text end
-      return LT.Text, "SpecialTeamAssignTitle", nil
+      return LT.Text("SpecialTeamAssignTitle")
     elseif state.teamMode == eStageTeamMode.Preview then
-      do return LT.Text end
-      return LT.Text, "SpecialTeamAssignTitle", nil
+      return LT.Text("SpecialTeamAssignTitle")
     else
-      do return DBGTeamDataUtils.GetDBGTeamName, state.teamType end
-      return DBGTeamDataUtils.GetDBGTeamName, state.teamType, state.curTeamIndex
+      return DBGTeamDataUtils.GetDBGTeamName(state.teamType, state.curTeamIndex)
     end
   end
   
@@ -695,8 +674,7 @@ local function createDBGTeamBuildModelState(data)
   }
   
   function state.limitSchoolAwaker()
-    do return CopyDataUtils.GetAwakerRequirementMap end
-    return CopyDataUtils.GetAwakerRequirementMap, state.stageId
+    return CopyDataUtils.GetAwakerRequirementMap(state.stageId)
   end
   
   state.page = CommonDefine.DBGTeamBuildPage.Main
@@ -762,14 +740,12 @@ local function createDBGTeamBuildModelViews(model)
     if self:IsAbyssChallenge() then
       return true
     end
-    do return self.IsLimitAwakersByStageType end
-    return self.IsLimitAwakersByStageType, self
+    return self:IsLimitAwakersByStageType()
   end
   
   function views:IsLimitAwakersByStageType()
     local limitTypes = DT.GetOriginalConstant("AwakerUseTimesLimitByStageGroupType") or {}
-    do return table.contains, limitTypes end
-    return table.contains, limitTypes, model.stageGroupType
+    return table.contains(limitTypes, model.stageGroupType)
   end
   
   function views:IsDailyChallenge()
@@ -789,8 +765,7 @@ local function createDBGTeamBuildModelViews(model)
   end
   
   function views:IsTeamUnlocked(index)
-    do return DBGTeamDataUtils.IsTeamUnlocked, model.teamType end
-    return DBGTeamDataUtils.IsTeamUnlocked, model.teamType, index
+    return DBGTeamDataUtils.IsTeamUnlocked(model.teamType, index)
   end
   
   function views:GetTeamAwakerTids()
@@ -798,15 +773,13 @@ local function createDBGTeamBuildModelViews(model)
   end
   
   function views:IsAwakerInTeam(awakerTid)
-    do return table.contains, model.teamAwakerTids end
-    return table.contains, model.teamAwakerTids, awakerTid
+    return table.contains(model.teamAwakerTids, awakerTid)
   end
   
   function views:IsAwakerInBuildingTeam(awakerTid, isIncludeAbs)
     local buildingAwakers = model.curBuildingAwakerTeam
     if not isIncludeAbs then
-      do return table.contains, buildingAwakers end
-      return table.contains, buildingAwakers, awakerTid
+      return table.contains(buildingAwakers, awakerTid)
     else
       return table.contains(buildingAwakers, awakerTid) or table.contains(buildingAwakers, awakerTid * -1)
     end
@@ -851,8 +824,7 @@ local function createDBGTeamBuildModelViews(model)
         end
       end
     end
-    do return table.contains, changeFormAwakerTids end
-    return table.contains, changeFormAwakerTids, curSelectTid, pairs(teamAwakerTids)
+    return table.contains(changeFormAwakerTids, curSelectTid)
   end
   
   function views:IsWrongCareer(awakerId)
@@ -936,8 +908,7 @@ local function createDBGTeamBuildModelViews(model)
   
   function views:GetUniqueSkillItem()
     if type(self.stageCfg.KeeperSkillLimit) == "number" then
-      do return KeeperSkillUtils.GetItemIdBySkill end
-      return KeeperSkillUtils.GetItemIdBySkill, self.stageCfg.KeeperSkillLimit
+      return KeeperSkillUtils.GetItemIdBySkill(self.stageCfg.KeeperSkillLimit)
     end
   end
   
@@ -1033,8 +1004,7 @@ local function createDBGTeamBuildModelViews(model)
   end
   
   function views:GetStageLevel()
-    do return MainCopyDataUtils.GetStageLevel end
-    return MainCopyDataUtils.GetStageLevel, self.stageId
+    return MainCopyDataUtils.GetStageLevel(self.stageId)
   end
   
   function views:IsAwakerFight_ExceptAssistSlot(awakerId)
@@ -1096,8 +1066,7 @@ local function createDBGTeamBuildModelViews(model)
     if not awakerTid or 0 == awakerTid then
       return false
     end
-    do return self.IsPresetFakeAwakerData, self, self:GetAwakerDataByCfgId(awakerTid) end
-    return self.IsPresetFakeAwakerData, self, self:GetAwakerDataByCfgId(awakerTid)
+    return self:IsPresetFakeAwakerData(self:GetAwakerDataByCfgId(awakerTid))
   end
   
   function views:GetAwakerSkillLevelDisplay(awakerData, useStageAdjust)
@@ -1123,8 +1092,7 @@ local function createDBGTeamBuildModelViews(model)
       end
       local skillLevel = skillData and skillData.level or 1
       if useStageAdjust and awakerSkillAjustLv > 0 and skillLevel < awakerSkillAjustLv then
-        do return string.color, awakerSkillAjustLv end
-        return string.color, awakerSkillAjustLv, ajustColor, nil, nil, skill.slot
+        return string.color(awakerSkillAjustLv, ajustColor)
       end
       return skillLevel
     end
@@ -1265,8 +1233,7 @@ local function createDBGTeamBuildModelViews(model)
     if not adjustLevel then
       return realLevel
     end
-    do return math.max, realLevel end
-    return math.max, realLevel, adjustLevel
+    return math.max(realLevel, adjustLevel)
   end
   
   function views:IsAssistSlot(slot)
@@ -1375,8 +1342,7 @@ local function createDBGTeamBuildModelViews(model)
   end
   
   function views:IsBanTid(tid)
-    do return TeamDataUtils.IsBanTid, self.stageGroupType, math.abs(tid) end
-    return TeamDataUtils.IsBanTid, self.stageGroupType, math.abs(tid)
+    return TeamDataUtils.IsBanTid(self.stageGroupType, math.abs(tid))
   end
   
   function views:IsBanUnitByStageType()
@@ -1597,8 +1563,7 @@ local function createDBGTeamBuildModelViews(model)
   end
   
   function views:IsInSpecialTeamForbids(awakerTid)
-    do return table.contains, model.specialTeamForbids end
-    return table.contains, model.specialTeamForbids, awakerTid
+    return table.contains(model.specialTeamForbids, awakerTid)
   end
   
   function views:GetAwakerSlot(list, awakerTid)
@@ -1621,16 +1586,14 @@ local function createDBGTeamBuildModelViews(model)
   end
   
   function views:GetSortTypeName(sortType)
-    do return AwakerDataUtils.GetSortTypeTitle end
-    return AwakerDataUtils.GetSortTypeTitle, sortType
+    return AwakerDataUtils.GetSortTypeTitle(sortType)
   end
   
   function views:GetSortTypeTagContent(sortType, awakerData, level)
     if not sortType or not awakerData then
       return
     end
-    do return AwakerDataUtils.GetSortTypeTagContent, sortType, awakerData end
-    return AwakerDataUtils.GetSortTypeTagContent, sortType, awakerData, level
+    return AwakerDataUtils.GetSortTypeTagContent(sortType, awakerData, level)
   end
   
   function views:GetFightAwakerNum(arr)
@@ -1677,8 +1640,7 @@ local function createDBGTeamBuildModelViews(model)
   
   function views:IsForceAssistStage()
     local stageGroupId = model.stageCfg and model.stageCfg.BelongGroup
-    do return CopyDataUtils.IsForceAssistStageGroup end
-    return CopyDataUtils.IsForceAssistStageGroup, stageGroupId
+    return CopyDataUtils.IsForceAssistStageGroup(stageGroupId)
   end
   
   function views:InTeamAndNotCurSelect(awakerId, isCfgAwaker)
@@ -1711,8 +1673,7 @@ local function createDBGTeamBuildModelViews(model)
   
   function views:GetAssistItem()
     if model.assistUid then
-      do return DBGTeamDataUtils.NormalizeAssistItems end
-      return DBGTeamDataUtils.NormalizeAssistItems, model.assistItems
+      return DBGTeamDataUtils.NormalizeAssistItems(model.assistItems)
     else
       return nil
     end
@@ -2022,7 +1983,7 @@ local function createDBGTeamBuildModelActions(model)
     local anyChanged = false
     for i, teamTbl in pairs(model.allTeamList) do
       if teamTbl and teamTbl.awakerTidList then
-        local dbgTeam = sourceTeams[i] or FindSourceTeamByTidContents(sourceTeams, teamTbl)
+        local dbgTeam = FindSourceTeamDataForTeamTbl(sourceTeams, teamTbl)
         if dbgTeam then
           local newGroup = CreateTrinketsGroup(dbgTeam, teamTbl)
           if not IsSameTrinketsGroup(teamTbl.trinketsGroup, newGroup) then
@@ -2087,9 +2048,9 @@ local function createDBGTeamBuildModelActions(model)
     for key, teamInfo in pairs(model.allTeamList) do
       if key == index then
         teamInfo.isSelect = true
+        model:SetTeamTrinketsGroup(teamInfo.trinketsGroup, true)
         model:SetTeamAwakerTids(teamInfo.awakerTidList, nil, nil, true)
         model:SetTeamWeaponsGroup(teamInfo.weaponsGroup, true)
-        model:SetTeamTrinketsGroup(teamInfo.trinketsGroup, true)
         model:SetKeeperSkill(teamInfo.keeperSkillTid, true)
         model:SetCurTeamIndex(key)
       else

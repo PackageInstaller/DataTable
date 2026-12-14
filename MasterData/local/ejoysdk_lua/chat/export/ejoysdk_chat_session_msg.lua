@@ -75,11 +75,9 @@ function M:get_mapped_msg()
 end
 
 function M:query_msg_idx(msg)
-  do return self._find_idx_binary, self end
-  return self._find_idx_binary, self, function(msg2)
-    do return msg_util._cmp, msg end
-    return msg_util._cmp, msg, msg2
-  end
+  return self:_find_idx_binary(function(msg2)
+    return msg_util._cmp(msg, msg2)
+  end)
 end
 
 function M:get_msg_by_range(start_idx, end_idx)
@@ -128,8 +126,7 @@ end
 function M:_find_insert_idx(v)
   return self:_find_idx_from_back(function(msg1)
     local msg2 = v
-    do return msg_util.greater, msg2 end
-    return msg_util.greater, msg2, msg1
+    return msg_util.greater(msg2, msg1)
   end) + 1
 end
 

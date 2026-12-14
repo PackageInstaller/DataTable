@@ -133,8 +133,7 @@ function CopyStageDetailModel:IsHighDiffculty(stageId)
 end
 
 function CopyStageDetailModel:IsSubplotInActivity(stageGroupId)
-  do return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance end
-  return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance, stageGroupId
+  return ActivityManager.Instance:HasOpeningSubplotActivity(stageGroupId)
 end
 
 function CopyStageDetailModel:IsEnergyEnough(stageId)
@@ -201,8 +200,7 @@ function CopyStageDetailModel:IsMeltDisaster(stageId)
   if isStoryReviewMode then
     return false
   end
-  do return StageInitialStateModel.Instance.ExistsInitialState, StageInitialStateModel.Instance end
-  return StageInitialStateModel.Instance.ExistsInitialState, StageInitialStateModel.Instance, stageId
+  return StageInitialStateModel.Instance:ExistsInitialState(stageId)
 end
 
 function CopyStageDetailModel:IsCanChanllenge(stageId)

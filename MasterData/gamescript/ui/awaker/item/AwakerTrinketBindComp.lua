@@ -1,4 +1,8 @@
+local PATH_PANEL_MAIN = "UI_Awaker_Panel_Main(Clone)"
 local PATH_CONTAINER_AWAKER = "UI_Awaker_Panel_Main(Clone).Container_Awaker"
+local Vector2 = CS.UnityEngine.Vector2
+local typeof = _ENV.typeof
+local UIAnimationController = CS.Z1Client.UIAnimationController
 local AwakerTrinketBindComp, Super = System.NewComponent("AwakerTrinketBindComp", AwakerBasePageComp)
 
 function AwakerTrinketBindComp:ctor(uiNode, model)
@@ -13,13 +17,14 @@ end
 function AwakerTrinketBindComp:GetOpenAnim()
   self.gameObject:SetActive(true)
   self:_SetAwakerContainerActive(false)
-  return "", nil
+  return "UI_Awaker_Panel_Popup_Trinket_Bind_Main_Open", nil
 end
 
 function AwakerTrinketBindComp:GetCloseAnim()
+  self:_StopPanelTransAnim()
   self.gameObject:SetActive(false)
   self:_SetAwakerContainerActive(true)
-  return "", nil
+  return "UI_Awaker_Panel_Popup_Trinket_Bind_Main_Close", nil
 end
 
 function AwakerTrinketBindComp:GetEnterDetailAnim()
@@ -28,6 +33,10 @@ end
 
 function AwakerTrinketBindComp:GetExitDetailAnim()
   return "", nil
+end
+
+function AwakerTrinketBindComp:OnCloseAnimFinish()
+  self.gameObject:SetActive(false)
 end
 
 function AwakerTrinketBindComp:OnBind(binder)
@@ -98,8 +107,7 @@ function AwakerTrinketBindComp:_BindTrinketParts(binder)
   if self.ui.Group_Parts then
     binder:BindToVisible(self.ui.Group_Parts, function()
       local _ = self.refreshCounter.value
-      do return self._HasBoundTrinkets end
-      return self._HasBoundTrinkets, self
+      return self:_HasBoundTrinkets()
     end)
   end
   for i = 1, CommonDefine.MaxEquipTrinketsNum do
@@ -117,8 +125,7 @@ function AwakerTrinketBindComp:_BindOneTrinketPart(binder, part)
   local imageObj = self:FindChild(btnObj, "Image_Parts_" .. part)
   if imageObj then
     local lightComp = UIUtils.BindBoundTrinketIconWithLight(binder, imageObj, function()
-      do return self._GetBoundTrinketData, self end
-      return self._GetBoundTrinketData, self, part
+      return self:_GetBoundTrinketData(part)
     end, part)
     table.insert(self.boundTrinketLightComps, lightComp)
   end
@@ -138,8 +145,7 @@ function AwakerTrinketBindComp:_BindTrinketSuitGatherAll(binder)
   binder:BindToVisible(imageFinish, function()
     local _ = self.refreshCounter.value
     local boundTrinkets = AwakerDataUtils.GetBoundTrinkets(self.model.selectAwakerId)
-    do return TrinketModel.Instance.IsSuitGatherAll, TrinketModel.Instance end
-    return TrinketModel.Instance.IsSuitGatherAll, TrinketModel.Instance, boundTrinkets
+    return TrinketModel.Instance:IsSuitGatherAll(boundTrinkets)
   end)
   binder:BindToImage(imageFinish, function()
     local _ = self.refreshCounter.value
@@ -151,8 +157,7 @@ function AwakerTrinketBindComp:_BindTrinketSuitGatherAll(binder)
     if not trinket then
       return
     end
-    do return AwakerTrinketDataUtils.GetSuitIcon end
-    return AwakerTrinketDataUtils.GetSuitIcon, trinket.suitId
+    return AwakerTrinketDataUtils.GetSuitIcon(trinket.suitId)
   end)
 end
 
@@ -171,8 +176,7 @@ function AwakerTrinketBindComp:_CanEditBinding()
   if table.next(AwakerDataUtils.GetMockAwakerMap()) then
     return false
   end
-  do return AwakerDataUtils.HasOwnedAwaker end
-  return AwakerDataUtils.HasOwnedAwaker, self.model.selectAwakerId
+  return AwakerDataUtils.HasOwnedAwaker(self.model.selectAwakerId)
 end
 
 function AwakerTrinketBindComp:_OnClickTrinketPart(part)
@@ -225,8 +229,7 @@ function AwakerTrinketBindComp:_BindBindBtn(binder)
   end
   binder:BindToVisible(btnBind, function()
     local _ = self.refreshCounter.value
-    do return self._CanEditBinding end
-    return self._CanEditBinding, self
+    return self:_CanEditBinding()
   end)
   local textBind = self:FindChild(btnBind, "Text_C_Bind")
   if textBind then
@@ -236,12 +239,10 @@ function AwakerTrinketBindComp:_BindBindBtn(binder)
       if 0 ~= part then
         local uid = AwakerDataUtils.GetBoundTrinketUid(self.model.selectAwakerId, part)
         if uid and uid > 0 then
-          do return LT.Text end
-          return LT.Text, "TrinketChangeBind"
+          return LT.Text("TrinketChangeBind")
         end
       end
-      do return LT.Text end
-      return LT.Text, "TrinketBind", "TrinketChangeBind"
+      return LT.Text("TrinketBind")
     end)
   end
   binder:BindButtonClick(btnBind, function()
@@ -289,8 +290,7 @@ function AwakerTrinketBindComp:_BindUnbindAllBtn(binder)
     if not self:_CanEditBinding() then
       return false
     end
-    do return self._HasBoundTrinkets end
-    return self._HasBoundTrinkets, self
+    return self:_HasBoundTrinkets()
   end)
   binder:BindButtonClick(btnUnbindAll, function()
     if not self:_CanEditBinding() then
@@ -316,6 +316,7 @@ function AwakerTrinketBindComp:_RefreshAttrList(childBinder)
   local uidList = self:_GetBoundUidList()
   local attrList = TrinketModel.Instance:GetActiveTrinketAttrsByUids(uidList)
   local bindBonusDisplayMap = AwakerTrinketDataUtils.GetBindBonusAttrDisplayMap(uidList, attrList)
+  local recAttrTidMap = AwakerTrinketDataUtils.GetRecommendAttrTidMap(self.model.selectAwakerId)
   local ctTransform = self.ui.Content_Props.transform
   local cnt = self:_ReserveChildren(ctTransform, #attrList)
   local showNum = math.min(#attrList, cnt)
@@ -338,6 +339,7 @@ function AwakerTrinketBindComp:_RefreshAttrList(childBinder)
       local itemData = {
         showAttr = showAttr,
         clientAttr = attr,
+        showRecAttr = recAttrTidMap[attr.tid] == true,
         resourceCls = UI_Awaker_Item_Trinket_AttributeResource
       }
       local go = ctTransform:GetChild(i - 1).gameObject
@@ -354,8 +356,7 @@ end
 function AwakerTrinketBindComp:_GetBindBonusRateStr()
   local rateCfg = DT.Constant.TrinketMainAttrBindBonusRate
   local rate = rateCfg and rateCfg.Data and rateCfg.Data[1] or 0
-  do return StrUtils.GetPercentNum end
-  return StrUtils.GetPercentNum, rate
+  return StrUtils.GetPercentNum(rate)
 end
 
 function AwakerTrinketBindComp:_RefreshSuitEffects(childBinder)
@@ -376,7 +377,6 @@ function AwakerTrinketBindComp:_RefreshSuitEffects(childBinder)
     local go = ctTransform:GetChild(i - 1).gameObject
     go:SetActive(false)
   end
-  CS.Framework.UIUtilTool.RefreshLayout(contentGo)
 end
 
 function AwakerTrinketBindComp:_GetSuitDescList()
@@ -421,6 +421,8 @@ function AwakerTrinketBindComp:_RefreshOneSuitEffect(childBinder, suitData, go)
   local ctTransform = groupSuit.transform
   local cnt = self:_ReserveChildren(ctTransform, #effectDescList)
   local showNum = math.min(#effectDescList, cnt)
+  local descGoHeight = 41
+  local space = 12
   for i = 1, showNum do
     local descGo = ctTransform:GetChild(i - 1).gameObject
     descGo:SetActive(true)
@@ -444,8 +446,14 @@ function AwakerTrinketBindComp:_RefreshOneSuitEffect(childBinder, suitData, go)
           wordEffectKey = "TrinketSuitOn"
         end
         local config = DT.WordsEffectConfig[wordEffectKey]
-        do return StrUtils.GetWordsEffectColor end
-        return StrUtils.GetWordsEffectColor, config
+        return StrUtils.GetWordsEffectColor(config)
+      end)
+      childBinder:BindTimer(0.01, 0, nil, function()
+        if i > 1 then
+          descGoHeight = descGoHeight + space
+        end
+        descGoHeight = descGoHeight + StrUtils.SetPreferredHeight(descGo)
+        self.ui.Content_Suit.transform.sizeDelta = Vector2(self.ui.Content_Suit.transform.sizeDelta.x, descGoHeight)
       end)
     end
   end
@@ -529,8 +537,7 @@ function AwakerTrinketBindComp:_GetBoundTrinketData(part)
   if not uid or 0 == uid then
     return nil
   end
-  do return ItemDataUtils.GetItemByUid end
-  return ItemDataUtils.GetItemByUid, uid
+  return ItemDataUtils.GetItemByUid(uid)
 end
 
 function AwakerTrinketBindComp:_GetBoundUidList()
@@ -550,6 +557,17 @@ function AwakerTrinketBindComp:_SetAwakerContainerActive(state)
     return
   end
   containerGo:SetActive(state)
+end
+
+function AwakerTrinketBindComp:_StopPanelTransAnim()
+  local panelGo = GuidePanelUtils.GetNodeGo(PATH_PANEL_MAIN)
+  if not panelGo then
+    return
+  end
+  local animCtrl = panelGo:GetComponent(typeof(UIAnimationController))
+  if animCtrl then
+    animCtrl:StopPlayableGraph()
+  end
 end
 
 function AwakerTrinketBindComp:FindChild(go, childName)

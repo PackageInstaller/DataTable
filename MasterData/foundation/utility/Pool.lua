@@ -19,8 +19,7 @@ function Pool.GetWithTag(class, tag, ...)
     tagPool = Pool.CreatePool(1, class, tag, ...)
     tagPools[tag] = tagPool
   end
-  do return tagPool.Get, tagPool, tag, ... end
-  return tagPool.Get, tagPool, tag, ...
+  return tagPool:Get(tag, ...)
 end
 
 function Pool.Get(class, ...)
@@ -29,8 +28,7 @@ function Pool.Get(class, ...)
     classPool = Pool.CreatePool(DefaultPoolSize, class, ...)
     Pool.classPools[class] = classPool
   end
-  do return classPool.Get, classPool, ... end
-  return classPool.Get, classPool, ...
+  return classPool:Get(...)
 end
 
 function Pool.FreeWithTag(class, tag, obj)
@@ -52,13 +50,11 @@ function Pool.Free(class, obj)
 end
 
 function Pool.CreateWithTag(class, tag, size, ...)
-  do return Pool.CreateWithTagAndCreator, class, tag, size, class, ... end
-  return Pool.CreateWithTagAndCreator, class, tag, size, class, ...
+  return Pool.CreateWithTagAndCreator(class, tag, size, class, ...)
 end
 
 function Pool.Create(class, size, ...)
-  do return Pool.CreateWithCreator, class, size, class, ... end
-  return Pool.CreateWithCreator, class, size, class, ...
+  return Pool.CreateWithCreator(class, size, class, ...)
 end
 
 function Pool.CreateWithTagAndCreator(class, tag, size, creator, ...)

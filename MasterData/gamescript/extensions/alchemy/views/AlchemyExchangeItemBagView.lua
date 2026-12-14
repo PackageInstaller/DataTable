@@ -43,8 +43,7 @@ function AlchemyExchangeItemBagView:_OnInitCostListView()
     end
     return #self.model.curCanCostItemGroup
   end, function(view, index)
-    do return self._CostItemCellAtIndex, self, view end
-    return self._CostItemCellAtIndex, self, view, index
+    return self:_CostItemCellAtIndex(view, index)
   end)
   self.costListView:ReloadData()
 end
@@ -57,8 +56,7 @@ function AlchemyExchangeItemBagView:_CostItemCellAtIndex(view, index)
   local uid = itemData and itemData.uid or 0
   
   local function selectedFunc()
-    do return self.model.GetCurSelectCostItemByTid, self.model end
-    return self.model.GetCurSelectCostItemByTid, self.model, tid
+    return self.model:GetCurSelectCostItemByTid(tid)
   end
   
   local function selectNumFunc()
@@ -71,8 +69,7 @@ function AlchemyExchangeItemBagView:_CostItemCellAtIndex(view, index)
   end
   
   local function selectedPlanFunc()
-    do return self.model.GetExchangePlan, self.model end
-    return self.model.GetExchangePlan, self.model, tid
+    return self.model:GetExchangePlan(tid)
   end
   
   local function selectedPlanNumFunc()
@@ -112,8 +109,7 @@ function AlchemyExchangeItemBagView:_CostItemCellAtIndex(view, index)
     }
     
     function selectCostItemFunc()
-      do return self.model.GetCurSelectCostItemByTid, self.model end
-      return self.model.GetCurSelectCostItemByTid, self.model, tid
+      return self.model:GetCurSelectCostItemByTid(tid)
     end
   end
   self:AddViewComponentOnce(cell.gameObject, CompAclhemyExhcangeCostBagItem, viewData, selectCostItemFunc)

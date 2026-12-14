@@ -30,8 +30,7 @@ function AvgOptionComp:OnBind(binder)
     end
     self:ShowOptionItems(false)
   end, function()
-    do return self.IsShowOption end
-    return self.IsShowOption, self
+    return self:IsShowOption()
   end)
 end
 

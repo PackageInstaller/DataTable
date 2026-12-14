@@ -44,8 +44,7 @@ function SocialRelationFollowPanel:_OnBindFilter()
       end
     end
   end, function()
-    do return end
-    return SocialDataUtils.GetUnfollowListLen, nil
+    return SocialDataUtils.GetUnfollowListLen()
   end)
   local commonFilterListData = {
     sortTypeList = model.relationSortTypeList,
@@ -106,14 +105,11 @@ end
 
 function SocialRelationFollowPanel:_GetUnfollowBtnState()
   if self.unFollowBtnState == SocialRelationFollowPanel.UnfollowBtnState.default then
-    do return LT.Text("SocializeBatchCancel").color, (LT.Text("SocializeBatchCancel")) end
-    return LT.Text("SocializeBatchCancel").color, LT.Text("SocializeBatchCancel"), "#C5C4BE"
+    return LT.Text("SocializeBatchCancel"):color("#C5C4BE")
   elseif self.unFollowBtnState == SocialRelationFollowPanel.UnfollowBtnState.exit then
-    do return LT.Text("SocializeExitCancel").color, (LT.Text("SocializeExitCancel")) end
-    return LT.Text("SocializeExitCancel").color, LT.Text("SocializeExitCancel"), "#C5C4BE"
+    return LT.Text("SocializeExitCancel"):color("#C5C4BE")
   elseif self.unFollowBtnState == SocialRelationFollowPanel.UnfollowBtnState.finish then
-    do return LT.Text("SocializeFinishCancel").color, (LT.Text("SocializeFinishCancel")) end
-    return LT.Text("SocializeFinishCancel").color, LT.Text("SocializeFinishCancel"), "#FF6262"
+    return LT.Text("SocializeFinishCancel"):color("#FF6262")
   end
 end
 
@@ -148,12 +144,10 @@ function SocialRelationFollowPanel:_OnBindFollowNum()
   self.ui.Group_Tips:SetActive(false)
   self.ui.Btn_Click_Fans:SetActive(false)
   binder:BindToText(self.ui.Text_Concern, function()
-    do return LT.Text end
-    return LT.Text, "SocialSystemFollow"
+    return LT.Text("SocialSystemFollow")
   end)
   binder:BindToText(self.ui.Text_Num, function()
-    do return LT.Text end
-    return LT.Text, model.followNum
+    return LT.Text(model.followNum)
   end)
   binder:SetText(self.ui.Text_NoTask, LT.Text("SocialSystemFollowEmptyStatusTitle"))
   binder:SetText(self.ui.Text_Time, LT.Text("SocialSystemFollowEmptyStatusDesc"))

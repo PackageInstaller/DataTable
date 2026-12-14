@@ -377,22 +377,20 @@ end
 function GuideManager:_OnBattleEventCommonFunc(eventName, eventData)
   local battleTid, boutNum = table.unpack(eventData)
   self:LoopCheckToStartGuide(function(guideInfo)
-    do return self.CheckGuideEffect, self, guideInfo, eventName, battleTid end
-    return self.CheckGuideEffect, self, guideInfo, eventName, battleTid, boutNum
+    return self:CheckGuideEffect(guideInfo, eventName, battleTid, boutNum)
   end)
 end
 
 function GuideManager:_OnBattleEventBout(_, eventData)
   local battleTid, boutNum = table.unpack(eventData)
-  do return self.LoopCheckToStartGuide, self end
-  return self.LoopCheckToStartGuide, self, function(guideInfo)
+  return self:LoopCheckToStartGuide(function(guideInfo)
     if guideInfo.TriggerState and guideInfo.TriggerState ~= GuideBattle.GuideCondBoutBegin then
       return
     end
     if guideInfo.BattleIndex and guideInfo.BattleIndex == battleTid and guideInfo.BoutIndex == boutNum then
       return true
     end
-  end
+  end)
 end
 
 function GuideManager:_OnBattleEventBegin(_, eventData)
@@ -456,8 +454,7 @@ function GuideManager:_OnBattleEventGuideCondAfterUseUltiSkill(_, eventData)
   self:CloseGuide()
   local battleTid, boutNum = table.unpack(eventData)
   self:LoopCheckToStartGuide(function(guideInfo)
-    do return self.CheckGuideEffect, self, guideInfo, GuideBattle.GuideCondAfterUseUltiSkill, battleTid end
-    return self.CheckGuideEffect, self, guideInfo, GuideBattle.GuideCondAfterUseUltiSkill, battleTid, boutNum
+    return self:CheckGuideEffect(guideInfo, GuideBattle.GuideCondAfterUseUltiSkill, battleTid, boutNum)
   end)
 end
 

@@ -30,14 +30,11 @@ local function createBattlePassTaskModelViews(_)
       local countDown = TimeCfgUtils.GetNextMonday()
       local d, h, m = TimeUtils.ConvertTime(countDown)
       if countDown >= 86400 then
-        do return LT.Textf, "BattlePassLeftTimeMore", d end
-        return LT.Textf, "BattlePassLeftTimeMore", d, h
+        return LT.Textf("BattlePassLeftTimeMore", d, h)
       end
-      do return LT.Textf, "BattlePassLeftTimeLess", h end
-      return LT.Textf, "BattlePassLeftTimeLess", h, m
+      return LT.Textf("BattlePassLeftTimeLess", h, m)
     elseif numPage == TaskServerIndex.Period then
-      do return end
-      return BattlePassDataUtils.GetEndCountDown, TimeUtils.ConvertTime(countDown)
+      return BattlePassDataUtils.GetEndCountDown()
     end
     return rst
   end
@@ -60,19 +57,16 @@ local function createBattlePassTaskModelViews(_)
     local countDown = endTs - TimeUtils.GetServerTime()
     local d, h, m = TimeUtils.ConvertTime(countDown)
     if countDown >= 86400 then
-      do return LT.Textf, "BattlePassLeftTimeMore", d end
-      return LT.Textf, "BattlePassLeftTimeMore", d, h
+      return LT.Textf("BattlePassLeftTimeMore", d, h)
     end
-    do return LT.Textf, "BattlePassLeftTimeLess", h end
-    return LT.Textf, "BattlePassLeftTimeLess", h, m
+    return LT.Textf("BattlePassLeftTimeLess", h, m)
   end
   
   function views.GetTaskProgress(numUid)
     local taskCfg = TaskDataUtils.GetTaskConfigByUid(numUid)
     local count = TaskDataUtils.GetTaskData(numUid).count
     local taskProgressLimit = TaskDataUtils.GetTaskProgressLimit(taskCfg.ID)
-    do return string.format, "%s/%s", count end
-    return string.format, "%s/%s", count, taskProgressLimit
+    return string.format("%s/%s", count, taskProgressLimit)
   end
   
   return views

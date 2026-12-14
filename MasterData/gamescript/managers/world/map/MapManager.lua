@@ -46,24 +46,21 @@ end
 
 function MapManager:GetNodeInfoByKeyId(keyId)
   if self.currentMap ~= nil then
-    do return self.currentMap.GetNodeInfoByKeyId, self.currentMap end
-    return self.currentMap.GetNodeInfoByKeyId, self.currentMap, keyId
+    return self.currentMap:GetNodeInfoByKeyId(keyId)
   end
   return nil
 end
 
 function MapManager:GetPatrolPathById(pathId)
   if self.currentMap then
-    do return self.currentMap.GetPathById, self.currentMap end
-    return self.currentMap.GetPathById, self.currentMap, pathId
+    return self.currentMap:GetPathById(pathId)
   end
   error("GetPatrolPathById 错误:currentMap未创建")
 end
 
 function MapManager:GetMapPath()
   if self.currentMap ~= nil then
-    do return self.currentMap.GetMapPath end
-    return self.currentMap.GetMapPath, self.currentMap
+    return self.currentMap:GetMapPath()
   end
 end
 
@@ -97,8 +94,7 @@ end
 
 function MapManager:GetNodeInfoByNodeType(nodeType)
   if self.currentMap ~= nil then
-    do return self.currentMap.GetNodeInfoByNodeType, self.currentMap end
-    return self.currentMap.GetNodeInfoByNodeType, self.currentMap, nodeType
+    return self.currentMap:GetNodeInfoByNodeType(nodeType)
   end
   return nil
 end

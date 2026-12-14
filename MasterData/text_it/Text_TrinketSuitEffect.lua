@@ -27,7 +27,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Padronanza del Reame +12"
   },
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: Unico per Squadra>: All'inizio della battaglia successiva, ottieni FOR pari al 12% dell'ATT del portatore. Se il Reame attuale è Aequor, l'effetto cambia in \"A inizio turno, c'è una probabilità del (50 + 0,25 * Padronanza del Reame della squadra)% di ottenere 1 accumulo di Raduno dei tentacoli. È possibile ottenere più accumuli se la probabilità supera il 100%, e la probabilità raddoppia nelle Battaglia Boss.\""
+    Text = "<TeamUnique:Unicità di Squadra>: All'inizio della battaglia, il portatore ottiene FOR pari al 12% del proprio ATT. Se il Reame attuale è Aequor, ottiene invece il seguente effetto: \"All'inizio di ogni turno, c'è una probabilità del (50 + 0.25 × la Padronanza del Reame della squadra)% di ottenere 1 accumulo di Raduno di Tentacoli. Se questa probabilità supera il 100%, è possibile ottenere accumuli multipli. Questa probabilità raddoppia nelle Battaglie Boss.\""
   },
   TrinketSuitEffect_18338_Name = {
     Text = "Coniglio Maledetto"

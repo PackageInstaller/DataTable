@@ -63,11 +63,9 @@ end
 
 function FriendMatchItem:_GetPlayerStateDesc()
   if self.playerInfo.value.pvpType == PvpDefine.PvpType.PreBuilt then
-    do return LT.Text end
-    return LT.Text, "FriendGameInviteTipsNormal"
+    return LT.Text("FriendGameInviteTipsNormal")
   else
-    do return LT.Text end
-    return LT.Text, "FriendGameInviteTipsDraft"
+    return LT.Text("FriendGameInviteTipsDraft")
   end
 end
 
@@ -125,14 +123,11 @@ end
 
 function FriendMatchItem:GetInvalidText(status)
   if status == cd.FriendMatchStatus.Timeout then
-    do return LT.Text end
-    return LT.Text, "TimeoutText"
+    return LT.Text("TimeoutText")
   elseif status == cd.FriendMatchStatus.Refused then
-    do return LT.Text end
-    return LT.Text, "RefusedText"
+    return LT.Text("RefusedText")
   elseif status == cd.FriendMatchStatus.Close then
-    do return LT.Text end
-    return LT.Text, "CanceledText"
+    return LT.Text("CanceledText")
   end
 end
 

@@ -60,8 +60,7 @@ function M.set_mobile_run_mode(mode)
 end
 
 function M.get_mobile_run_mode()
-  do return end
-  return CSTAT.get_mobile_run_mode, nil
+  return CSTAT.get_mobile_run_mode()
 end
 
 function M._connect_cloud_sucess()
@@ -409,8 +408,7 @@ function M.get_cloud_mode()
 end
 
 function M.get_server_config_data()
-  do return end
-  return cloud_adapter.get_server_config_data, nil
+  return cloud_adapter.get_server_config_data()
 end
 
 function M.start_cloud_game(cb, ex_params)
@@ -447,13 +445,11 @@ function M.disable_download()
 end
 
 function M.is_mobile_network()
-  do return end
-  return cloud_adapter.is_mobile_network, nil
+  return cloud_adapter.is_mobile_network()
 end
 
 function M.is_network_available()
-  do return end
-  return cloud_adapter.is_network_available, nil
+  return cloud_adapter.is_network_available()
 end
 
 function M.get_play_config()

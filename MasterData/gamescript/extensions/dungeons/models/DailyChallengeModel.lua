@@ -104,8 +104,7 @@ function DailyChallengeModel:UpdateDailyChallengeInfo(serverData)
 end
 
 function DailyChallengeModel:GetSeasonId()
-  do return SeasonRotationModel.Instance.GetSeasonId, SeasonRotationModel.Instance end
-  return SeasonRotationModel.Instance.GetSeasonId, SeasonRotationModel.Instance, CommonDefine.SeasonGameplayType.ConsciousnessDiving
+  return SeasonRotationModel.Instance:GetSeasonId(CommonDefine.SeasonGameplayType.ConsciousnessDiving)
 end
 
 function DailyChallengeModel:GetSeasonEndTime()
@@ -229,8 +228,7 @@ function DailyChallengeModel:CutClassStateFinish()
 end
 
 function DailyChallengeModel:GetShowRankId(curRankId)
-  do return DailyChallengeDataUtils.GetShowRankId end
-  return DailyChallengeDataUtils.GetShowRankId, curRankId
+  return DailyChallengeDataUtils.GetShowRankId(curRankId)
 end
 
 function DailyChallengeModel:GetLastRewardRankId()

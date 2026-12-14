@@ -532,6 +532,26 @@ local Constant = readonly({
     CnID = "常量@任务类型-全服活动",
     Data = {19}
   },
+  LevelAchievements = {
+    Key = "LevelAchievements",
+    CnID = "常量@关卡成就",
+    Data = {19}
+  },
+  LevelStarRating = {
+    Key = "LevelStarRating",
+    CnID = "常量@关卡星级",
+    Data = {20}
+  },
+  EmptyTaskGroup = {
+    Key = "EmptyTaskGroup",
+    CnID = "常量@空任务组",
+    Data = {21}
+  },
+  DailyChallengeSpecialScore = {
+    Key = "DailyChallengeSpecialScore",
+    CnID = "常量@日常挑战特殊评分任务",
+    Data = {22}
+  },
   TaskType_RailWay = {
     Key = "TaskType_RailWay",
     CnID = "常量@任务类型-疾驰的欢愉专列",
@@ -571,6 +591,11 @@ local Constant = readonly({
     Key = "TaskType_CollectionHall",
     CnID = "常量@任务类型-典藏馆收集",
     Data = {41}
+  },
+  MainCopyOverKill = {
+    Key = "MainCopyOverKill",
+    CnID = "常量@主线通关碾压",
+    Data = {42}
   },
   Task_Daily_Picture = {
     Key = "Task_Daily_Picture",
@@ -934,6 +959,10 @@ local Constant = readonly({
     Key = "SSRNotUPNumMax",
     CnID = "常量@最多连续几次抽到的SSR不是UP",
     Data = {3}
+  },
+  OverflowDynamicRemoval = {
+    Key = "OverflowDynamicRemoval",
+    CnID = "常量@溢出动态剔除"
   },
   SSRNotUPMaxSummonType = {
     Key = "SSRNotUPMaxSummonType",
@@ -3030,10 +3059,25 @@ local Constant = readonly({
     CnID = "常量@克珀珊特活动关卡界面货币栏",
     Data = {81250, 9578}
   },
+  ChallengeCurrencies_CastorActivity = {
+    Key = "ChallengeCurrencies_CastorActivity",
+    CnID = "常量@卡斯托尔活动关卡界面货币栏",
+    Data = {
+      88804,
+      88844,
+      88809,
+      9578
+    }
+  },
   ChallengeCurrencies_RomeActivity = {
     Key = "ChallengeCurrencies_RomeActivity",
     CnID = "常量@罗马活动关卡界面货币栏",
     Data = {90957, 9578}
+  },
+  ChallengeCurrencies_DoresainActivity = {
+    Key = "ChallengeCurrencies_DoresainActivity",
+    CnID = "常量@杜勒赛因活动关卡界面货币栏",
+    Data = {95678, 9578}
   },
   ChallengeCurrencies_KathiguRaActivity = {
     Key = "ChallengeCurrencies_KathiguRaActivity",
@@ -3147,8 +3191,8 @@ local Constant = readonly({
   },
   ChallengeCurrencies_GenesisOgierActivity = {
     Key = "ChallengeCurrencies_GenesisOgierActivity",
-    CnID = "常量@本源奥吉尔活动关卡界面货币栏",
-    Data = {146872, 9578}
+    CnID = "常量@负誓·奥吉尔活动关卡界面货币栏",
+    Data = {148640, 9578}
   },
   ChallengeCurrencies_GenesisTinctActivity = {
     Key = "ChallengeCurrencies_GenesisTinctActivity",
@@ -3163,12 +3207,22 @@ local Constant = readonly({
   ChallengeCurrencies_TaisuiActivity = {
     Key = "ChallengeCurrencies_TaisuiActivity",
     CnID = "常量@太岁活动关卡界面货币栏",
+    Data = {152693, 9578}
+  },
+  ChallengeCurrencies_VivianActivity = {
+    Key = "ChallengeCurrencies_VivianActivity",
+    CnID = "常量@薇薇安活动关卡界面货币栏",
     Data = {
-      143937,
-      143938,
-      143940,
+      151700,
+      151734,
+      151713,
       9578
     }
+  },
+  ChallengeCurrencies_TuluGodkingActivity = {
+    Key = "ChallengeCurrencies_TuluGodkingActivity",
+    CnID = "常量@神王·图鲁活动关卡界面货币栏",
+    Data = {153963, 9578}
   },
   ActivityType_UniqueOpen = {
     Key = "ActivityType_UniqueOpen",
@@ -3191,6 +3245,8 @@ local Constant = readonly({
       "OriginDollActivity",
       "DaffodilActivity",
       "ClementineActivity",
+      "StElmosFireActivity",
+      "CastorActivity",
       "DoresainActivity",
       "RomeActivity",
       "KathiguRaActivity",
@@ -3212,8 +3268,9 @@ local Constant = readonly({
       "ModiglianActivity",
       "AntrakActivity",
       "LulimActivity",
-      "OriginTuluActivity",
-      "TaisuiActivity"
+      "TuluGodking",
+      "TaisuiActivity",
+      "VivianActivity"
     }
   },
   LargeSubplotCurrencies = {
@@ -3292,16 +3349,6 @@ local Constant = readonly({
     Key = "DiamondShop",
     CnID = "常量@银芯购买商店",
     Data = {18652}
-  },
-  LevelAchievements = {
-    Key = "LevelAchievements",
-    CnID = "常量@关卡成就",
-    Data = {19}
-  },
-  LevelStarRating = {
-    Key = "LevelStarRating",
-    CnID = "常量@关卡星级",
-    Data = {20}
   },
   MonsterHpBarLength = {
     Key = "MonsterHpBarLength",
@@ -3557,6 +3604,17 @@ local Constant = readonly({
       5000,
       "Resonance_Group_Desc_x6",
       "Resonance_Group_Desc_x6"
+    }
+  },
+  ResonanceGroup2Chapter7 = {
+    Key = "ResonanceGroup2Chapter7",
+    CnID = "常量@共鸣组星辰第七章",
+    Data = {
+      151409,
+      10108,
+      5000,
+      "Resonance_Group_Desc_x7",
+      "Resonance_Group_Desc_x7"
     }
   },
   ResonanceGroupMagicStoryActivity = {
@@ -4148,12 +4206,12 @@ local Constant = readonly({
   },
   SeniorBPUpgradeReward = {
     Key = "SeniorBPUpgradeReward",
-    CnID = "常量@高级课题升级核心课题赠送银芯",
+    CnID = "常量@高阶课题升级核心课题赠送银芯",
     Data = {9567, 780}
   },
   DoubleExSeniorBPUpgradeReward = {
     Key = "DoubleExSeniorBPUpgradeReward",
-    CnID = "常量@双倍周期高级课题升级核心课题赠送银芯",
+    CnID = "常量@双倍周期高阶课题升级核心课题赠送银芯",
     Data = {9567, 390}
   },
   BPExpItemTid = {
@@ -4551,7 +4609,12 @@ local Constant = readonly({
   ItemTipsNum = {
     Key = "ItemTipsNum",
     CnID = "常量@需要在道具tips中显示剩余数量的道具",
-    Data = {"TopBarItem", "Material"}
+    Data = {
+      "TopBarItem",
+      "Material",
+      "Weapon",
+      "Special"
+    }
   },
   Batltle_Constant_Cost = {
     Key = "Batltle_Constant_Cost",
@@ -4733,7 +4796,13 @@ local Constant = readonly({
       "BUnit_Monster_S2B0004_previous_Iron",
       "BUnit_Petrifaction_Materia_S2B0004_previous_Iron",
       "BUnit_Monster_S2B0004_yarn",
-      "BUnit_Petrifaction_Materia_S2B0004_yarn"
+      "BUnit_Petrifaction_Materia_S2B0004_yarn",
+      "BUnit_Monster_S2B0006",
+      "BUnit_Petrifaction_Material_S2B0006",
+      "Monster_S2B0006_front1",
+      "BUnit_Petrifaction_Material_S2B0006_front1",
+      "Monster_S2B0006_front2",
+      "BUnit_Petrifaction_Material_S2B0006_front2"
     }
   },
   EffectType_VajraBody_SpecialMatTemple = {
@@ -4771,7 +4840,13 @@ local Constant = readonly({
       "BUnit_Monster_S2B0004_previous_Iron",
       "BUnit_GoldenBody_Materia_S2B0004_previous_Iron",
       "BUnit_Monster_S2B0004_yarn",
-      "BUnit_GoldenBody_Materia_S2B0004_yarn"
+      "BUnit_GoldenBody_Materia_S2B0004_yarn",
+      "BUnit_Monster_S2B0006",
+      "BUnit_GoldenBody_Material_S2B0006",
+      "Monster_S2B0006_front1",
+      "BUnit_GoldenBody_Material_S2B0006_front1",
+      "Monster_S2B0006_front2",
+      "BUnit_GoldenBody_Material_S2B0006_front2"
     }
   },
   NameChangeIntervalTime = {
@@ -4980,6 +5055,8 @@ local Constant = readonly({
       62,
       63,
       64,
+      65,
+      66,
       100,
       111,
       113,
@@ -6090,11 +6167,6 @@ local Constant = readonly({
       11,
       14
     }
-  },
-  DailyChallengeSpecialScore = {
-    Key = "DailyChallengeSpecialScore",
-    CnID = "常量@日常挑战特殊评分任务",
-    Data = {22}
   },
   DefaultSupportAwaker = {
     Key = "DefaultSupportAwaker",
@@ -8148,6 +8220,11 @@ local Constant = readonly({
     CnID = "常量@V260融灾禁区难度重构切换时间",
     Data = 1788138000
   },
+  AbyssChallengeStageRetainTs = {
+    Key = "AbyssChallengeStageRetainTs",
+    CnID = "常量@融灾禁区关卡数据保留时间",
+    Data = 3628800
+  },
   AbyssChallengeScoreV260 = {
     Key = "AbyssChallengeScoreV260",
     CnID = "常量@V260融灾禁区新分数",
@@ -8303,6 +8380,302 @@ local Constant = readonly({
       {67378, 1},
       {67378, 1},
       {67378, 1}
+    }
+  },
+  AbyssChallengeV261Ts = {
+    Key = "AbyssChallengeV261Ts",
+    CnID = "常量@V261融灾禁区难度重构切换时间",
+    Data = 1790557200
+  },
+  AbyssChallengeScoreV261 = {
+    Key = "AbyssChallengeScoreV261",
+    CnID = "常量@V261融灾禁区新分数",
+    Data = {
+      50,
+      100,
+      150,
+      250,
+      350,
+      355,
+      360,
+      365,
+      370,
+      375,
+      380,
+      385,
+      390,
+      395,
+      400,
+      405,
+      410,
+      415,
+      420,
+      425,
+      430,
+      435,
+      440,
+      445,
+      450,
+      455,
+      460,
+      465,
+      470,
+      475,
+      480,
+      485,
+      490,
+      495,
+      500
+    }
+  },
+  AbyssChallengeScoreRewardV261 = {
+    Key = "AbyssChallengeScoreRewardV261",
+    CnID = "常量@V261融灾禁区新积分奖励",
+    Data = {
+      {
+        9567,
+        300,
+        20481,
+        1000
+      },
+      {
+        9567,
+        300,
+        20481,
+        1000
+      },
+      {
+        9567,
+        300,
+        20481,
+        1000
+      },
+      {
+        9567,
+        300,
+        20481,
+        1000
+      },
+      {
+        25218,
+        1,
+        9567,
+        300,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        9567,
+        300,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        20481,
+        1000
+      },
+      {
+        25219,
+        5,
+        9567,
+        300,
+        20481,
+        1000
+      },
+      {
+        69986,
+        5,
+        67377,
+        5,
+        10108,
+        150000
+      },
+      {
+        69986,
+        5,
+        67377,
+        5,
+        10108,
+        150000
+      },
+      {
+        69986,
+        5,
+        67377,
+        5,
+        10108,
+        150000
+      },
+      {
+        69986,
+        5,
+        67377,
+        5,
+        10108,
+        150000
+      },
+      {
+        69986,
+        5,
+        9567,
+        300,
+        67377,
+        5,
+        10108,
+        150000
+      },
+      {
+        69986,
+        5,
+        67377,
+        5,
+        10108,
+        200000
+      },
+      {
+        69986,
+        5,
+        67377,
+        5,
+        10108,
+        200000
+      },
+      {
+        69986,
+        5,
+        67377,
+        5,
+        10108,
+        200000
+      },
+      {
+        69986,
+        5,
+        67377,
+        5,
+        10108,
+        200000
+      },
+      {
+        69986,
+        5,
+        9567,
+        300,
+        67377,
+        5,
+        10108,
+        200000
+      },
+      {
+        67377,
+        5,
+        10108,
+        250000
+      },
+      {
+        67377,
+        5,
+        10108,
+        250000
+      },
+      {
+        67377,
+        5,
+        10108,
+        250000
+      },
+      {
+        67377,
+        5,
+        10108,
+        250000
+      },
+      {
+        67378,
+        5,
+        67377,
+        5,
+        10108,
+        250000
+      },
+      {
+        67377,
+        5,
+        10108,
+        300000
+      },
+      {
+        67377,
+        5,
+        10108,
+        300000
+      },
+      {
+        67377,
+        5,
+        10108,
+        300000
+      },
+      {
+        67377,
+        5,
+        10108,
+        300000
+      },
+      {
+        67378,
+        5,
+        67377,
+        5,
+        10108,
+        300000
+      }
     }
   },
   AbyssChallengeAwakerSupportTimes = {
@@ -8481,10 +8854,10 @@ local Constant = readonly({
       130224,
       141229,
       77872,
-      94445,
+      148664,
       147229,
-      130364,
-      78758,
+      151754,
+      153764,
       77868,
       77903,
       94441,
@@ -8598,11 +8971,6 @@ local Constant = readonly({
     Key = "DailyChallengeSkipConsume",
     CnID = "常量@幻梦深潜逃课消耗",
     Data = {44809, 1}
-  },
-  EmptyTaskGroup = {
-    Key = "EmptyTaskGroup",
-    CnID = "常量@空任务组",
-    Data = {21}
   },
   RankRewardChangeTime = {
     Key = "RankRewardChangeTime",
@@ -8722,15 +9090,16 @@ local Constant = readonly({
       141202,
       145277,
       78880,
-      94447,
+      148665,
       147234,
-      130468,
-      68688,
+      151763,
+      153745,
       78872,
       78881,
       78873,
       78882,
-      78879
+      78879,
+      144225
     }
   },
   InitialAvatarFrame = {
@@ -9630,7 +9999,7 @@ local Constant = readonly({
       15602,
       15589,
       145363,
-      94451
+      148578
     }
   },
   StageFinalShow = {
@@ -10798,6 +11167,7 @@ local Constant = readonly({
       "ghostboots",
       "Goz",
       "Haps",
+      "Huining",
       "Hierarch",
       "Insigible",
       "Jun",
@@ -11689,10 +12059,10 @@ local Constant = readonly({
       141302,
       145363,
       77921,
-      94451,
+      148578,
       147397,
-      130384,
-      78754
+      151844,
+      153811
     }
   },
   LastRecRoleInit = {
@@ -11808,7 +12178,12 @@ local Constant = readonly({
   MaxBacktrackRounds = {
     Key = "MaxBacktrackRounds",
     CnID = "常量@时序逆行回溯回合数",
-    Data = {25}
+    Data = {101}
+  },
+  BacktrackDailyFreeTimes = {
+    Key = "BacktrackDailyFreeTimes",
+    CnID = "常量@时序逆行每日免费回溯次数",
+    Data = 5
   },
   AvgLongCapAutoDefaultDuration = {
     Key = "AvgLongCapAutoDefaultDuration",
@@ -12067,12 +12442,16 @@ local Constant = readonly({
   ReplayDownloadTime = {
     Key = "ReplayDownloadTime",
     CnID = "常量@录像下载时间",
-    Data = 30
+    Data = 120
   },
   NewChaosSchoolAwakerList = {
     Key = "NewChaosSchoolAwakerList",
     CnID = "常量@新混沌唤醒体列表",
-    Data = {145363, 94451}
+    Data = {
+      145363,
+      148578,
+      151844
+    }
   },
   NewOceanSchoolAwakerList = {
     Key = "NewOceanSchoolAwakerList",
@@ -12080,7 +12459,8 @@ local Constant = readonly({
     Data = {
       15589,
       130901,
-      141302
+      141302,
+      153811
     }
   },
   NewBloodSchoolAwakerList = {
@@ -12238,7 +12618,7 @@ local Constant = readonly({
   FateCutState = {
     Key = "FateCutState",
     CnID = "常量@命运裁断状态",
-    Data = 134285
+    Data = {134285, 153175}
   },
   BacktrackSkipClearOriginItemBpIds = {
     Key = "BacktrackSkipClearOriginItemBpIds",
@@ -12529,7 +12909,7 @@ local Constant = readonly({
     Data = {
       {
         144311,
-        1791766800,
+        4102448400,
         122411
       }
     }
@@ -12575,33 +12955,28 @@ local Constant = readonly({
     Data = {
       {
         "DailyChallengeInstructionsV2",
-        1791766800,
+        4102448400,
         "DailyChallengeInstructions"
       },
       {
         "RailWayStageCrazyMileExpGetDescV2",
-        1790557200,
+        4102448400,
         "RailWayStageCrazyMileExpGetDesc"
       },
       {
         "RailWayStageCrazyNowDescV2",
-        1790557200,
+        4102448400,
         "RailWayStageCrazyNowDesc"
       },
       {
         "RailWayStageDifficultyBuffContent3V2",
-        1790557200,
+        4102448400,
         "RailWayStageDifficultyBuffContent3"
       },
       {
         "RailWayRulesContentV2",
-        1790557200,
+        4102448400,
         "RailWayRulesContent"
-      },
-      {
-        "AbyssChallengeTipsV2",
-        1788138000,
-        "AbyssChallengeTips"
       }
     }
   },
@@ -12624,6 +12999,204 @@ local Constant = readonly({
     Key = "BlessingCardType",
     CnID = "常量@卡拉布赐福卡标记",
     Data = 149947
+  },
+  StageOverkillTask = {
+    Key = "StageOverkillTask",
+    CnID = "常量@碾压检测条件",
+    Data = {
+      150526,
+      150525,
+      151358
+    }
+  },
+  StageOverkillConsecutiveNum = {
+    Key = "StageOverkillConsecutiveNum",
+    CnID = "常量@碾压检测连续场数",
+    Data = 3
+  },
+  InGamedownloadReward = {
+    Key = "InGamedownloadReward",
+    CnID = "常量@资源全量下载奖励",
+    Data = {9567, 100}
+  },
+  PVPWatchDisconnectTime = {
+    Key = "PVPWatchDisconnectTime",
+    CnID = "常量@相位对弈观战掉线退出时长",
+    Data = 7
+  },
+  GoogleAchievTaskID = {
+    Key = "GoogleAchievTaskID",
+    CnID = "常量@Google成就任务ID",
+    Data = {
+      147676,
+      147679,
+      147678,
+      147677,
+      10916,
+      10652,
+      10918,
+      11007,
+      22387,
+      36142,
+      50037,
+      62322,
+      43838,
+      43839,
+      43836,
+      56008,
+      56007,
+      62329,
+      62324,
+      62327,
+      43832,
+      43833,
+      43889,
+      43890,
+      43891,
+      43892,
+      43885,
+      43886,
+      56004,
+      74222,
+      74295,
+      131768,
+      56009,
+      56107,
+      133297,
+      117489,
+      124797
+    }
+  },
+  GoogleAchievGlobalID = {
+    Key = "GoogleAchievGlobalID",
+    CnID = "常量@Google返回国际服ID"
+  },
+  GoogleAchievJapanID = {
+    Key = "GoogleAchievJapanID",
+    CnID = "常量@Google返回日服ID",
+    Data = {
+      "CgkItrez0MMGEAIQMA",
+      "CgkItrez0MMGEAIQIg",
+      "CgkItrez0MMGEAIQMQ",
+      "CgkItrez0MMGEAIQIw",
+      "CgkItrez0MMGEAIQOg",
+      "CgkItrez0MMGEAIQNg",
+      "CgkItrez0MMGEAIQLA",
+      "CgkItrez0MMGEAIQLw",
+      "CgkItrez0MMGEAIQOA",
+      "CgkItrez0MMGEAIQMw",
+      "CgkItrez0MMGEAIQLQ",
+      "CgkItrez0MMGEAIQGg",
+      "CgkItrez0MMGEAIQLg",
+      "CgkItrez0MMGEAIQHg",
+      "CgkItrez0MMGEAIQJQ",
+      "CgkItrez0MMGEAIQOQ",
+      "CgkItrez0MMGEAIQJA",
+      "CgkItrez0MMGEAIQNQ",
+      "CgkItrez0MMGEAIQJg",
+      "CgkItrez0MMGEAIQKA",
+      "CgkItrez0MMGEAIQKw",
+      "CgkItrez0MMGEAIQGA",
+      "CgkItrez0MMGEAIQKQ",
+      "CgkItrez0MMGEAIQHA",
+      "CgkItrez0MMGEAIQNA",
+      "CgkItrez0MMGEAIQGw",
+      "CgkItrez0MMGEAIQMg",
+      "CgkItrez0MMGEAIQJw",
+      "CgkItrez0MMGEAIQPA",
+      "CgkItrez0MMGEAIQHQ",
+      "CgkItrez0MMGEAIQIQ",
+      "CgkItrez0MMGEAIQGQ",
+      "CgkItrez0MMGEAIQNw",
+      "CgkItrez0MMGEAIQOw",
+      "CgkItrez0MMGEAIQIA",
+      "CgkItrez0MMGEAIQKg",
+      "CgkItrez0MMGEAIQHw"
+    }
+  },
+  GoogleAchievTWID = {
+    Key = "GoogleAchievTWID",
+    CnID = "常量@Google返回台服ID",
+    Data = {
+      "CgkI9vud0pQLEAIQSw",
+      "CgkI9vud0pQLEAIQYQ",
+      "CgkI9vud0pQLEAIQTA",
+      "CgkI9vud0pQLEAIQRA",
+      "CgkI9vud0pQLEAIQRQ",
+      "CgkI9vud0pQLEAIQUw",
+      "CgkI9vud0pQLEAIQUQ",
+      "CgkI9vud0pQLEAIQYA",
+      "CgkI9vud0pQLEAIQSA",
+      "CgkI9vud0pQLEAIQXQ",
+      "CgkI9vud0pQLEAIQVw",
+      "CgkI9vud0pQLEAIQQw",
+      "CgkI9vud0pQLEAIQSQ",
+      "CgkI9vud0pQLEAIQSg",
+      "CgkI9vud0pQLEAIQUg",
+      "CgkI9vud0pQLEAIQTw",
+      "CgkI9vud0pQLEAIQUA",
+      "CgkI9vud0pQLEAIQWA",
+      "CgkI9vud0pQLEAIQQQ",
+      "CgkI9vud0pQLEAIQQg",
+      "CgkI9vud0pQLEAIQWw",
+      "CgkI9vud0pQLEAIQWQ",
+      "CgkI9vud0pQLEAIQZA",
+      "CgkI9vud0pQLEAIQXw",
+      "CgkI9vud0pQLEAIQVQ",
+      "CgkI9vud0pQLEAIQZQ",
+      "CgkI9vud0pQLEAIQXA",
+      "CgkI9vud0pQLEAIQTQ",
+      "CgkI9vud0pQLEAIQWg",
+      "CgkI9vud0pQLEAIQRg",
+      "CgkI9vud0pQLEAIQXg",
+      "CgkI9vud0pQLEAIQYw",
+      "CgkI9vud0pQLEAIQRw",
+      "CgkI9vud0pQLEAIQYg",
+      "CgkI9vud0pQLEAIQVA",
+      "CgkI9vud0pQLEAIQVg",
+      "CgkI9vud0pQLEAIQTg"
+    }
+  },
+  TuluGodkingIn = {
+    Key = "TuluGodkingIn",
+    CnID = "常量@神王·图鲁进场演出",
+    Data = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C01EX_AF/BUnit_Awaker_C01EX_AF_ExSkill.prefab"
+  },
+  TuluGodkingOut = {
+    Key = "TuluGodkingOut",
+    CnID = "常量@神王·图鲁退场演出",
+    Data = "TimelineRoot/Skill/Awaker/BUnit_Awaker_C15_AF/BUnit_Awaker_C15_AF_ExSkill.prefab"
+  },
+  GodRealmStarSkillList = {
+    Key = "GodRealmStarSkillList",
+    CnID = "常量@神国降临星象牌堆初始化",
+    Data = {
+      152332,
+      152333,
+      152334
+    }
+  },
+  GodRealmAwakerWhitelist = {
+    Key = "GodRealmAwakerWhitelist",
+    CnID = "常量@神国降临唤醒体白名单",
+    Data = {132374}
+  },
+  GodRealmPlayerStateWhitelist = {
+    Key = "GodRealmPlayerStateWhitelist",
+    CnID = "常量@神国降临守密人状态白名单",
+    Data = {
+      154116,
+      154115,
+      154114,
+      154124,
+      2900,
+      2403
+    }
+  },
+  MemoryInstcriptionMax = {
+    Key = "MemoryInstcriptionMax",
+    CnID = "常量@神国降临记忆铭文上界值",
+    Data = 50
   }
 })
 return Constant

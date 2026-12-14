@@ -156,8 +156,7 @@ function MainPanelSummonBannerComp:_RefreshDotGroup()
 end
 
 function MainPanelSummonBannerComp:_GetOriBannerList()
-  do return end
-  return SummonDataUtils.GetDisplayBannerList
+  return SummonDataUtils.GetDisplayBannerList()
 end
 
 function MainPanelSummonBannerComp:RollBanner(idx)

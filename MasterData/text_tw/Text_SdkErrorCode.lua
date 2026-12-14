@@ -147,22 +147,22 @@ local Text_SdkErrorCode = readonly({
     Text = "網路連接異常，請嘗試重啟遊戲或檢查網路"
   },
   SdkErrorCode_68158_Content = {
-    Text = "網路繁忙，請稍後重試"
+    Text = "網路繁忙，請稍候重試"
   },
   SdkErrorCode_68159_Content = {
     Text = "文件下載異常，請檢查設備剩餘空間"
   },
   SdkErrorCode_68170_Content = {
-    Text = "網路繁忙，請稍後重試"
+    Text = "網路繁忙，請稍候重試"
   },
   SdkErrorCode_68173_Content = {
-    Text = "網路繁忙，請稍後重試"
+    Text = "網路繁忙，請稍候重試"
   },
   SdkErrorCode_68174_Content = {
-    Text = "網路繁忙，請稍後重試"
+    Text = "網路繁忙，請稍候重試"
   },
   SdkErrorCode_68175_Content = {
-    Text = "網路繁忙，請稍後重試"
+    Text = "網路繁忙，請稍候重試"
   },
   SdkErrorCode_68176_Content = {
     Text = "沒有網路連接，請檢查網路"
@@ -207,7 +207,7 @@ local Text_SdkErrorCode = readonly({
     Text = "網路不佳，請檢查網路並重試"
   },
   SdkErrorCode_68248_Content = {
-    Text = "網路繁忙，請稍後重試"
+    Text = "網路繁忙，請稍候重試"
   },
   SdkErrorCode_68250_Content = {
     Text = "文件下載異常，請檢查設備剩餘空間"

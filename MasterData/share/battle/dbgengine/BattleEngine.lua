@@ -160,8 +160,7 @@ function BattleEngine:GetCmdFunc(cmdStr, fenv)
     local func = LoadFuncUtils.GetFunc(cmdStr)
     
     function cmdFunc()
-      do return func end
-      return func, fenv
+      return func(fenv)
     end
   else
     cmdFunc = load("return " .. cmdStr, nil, nil, fenv)
@@ -488,7 +487,14 @@ end
 
 function BattleEngine:CanRecoverFromSnapShot()
   local privilegeLevel = self.initData.privilegeLevel or 0
-  return privilegeLevel >= ConstGlobal.BPPrivilege.Core
+  if privilegeLevel >= ConstGlobal.BPPrivilege.Core then
+    return true
+  end
+  local freeRewindLeftTimes = self:GetFreeRewindLeftTimes()
+  if freeRewindLeftTimes > 0 then
+    return true
+  end
+  return false
 end
 
 function BattleEngine:ShouldSaveBoutSnapshot()
@@ -561,7 +567,9 @@ function BattleEngine:RecoverFromSnapShot(snapShot)
       self:Info("RecoverFromSnapShot 补回额外累增生命: +%s lives=%s", extraAddedLivesDelta, player.data.lives)
     end
   end
+  self:SetCurCard(nil)
   self.recovering = false
+  self.snapshotMgr:SyncMaxRewindBoutProperty()
   self:InitSchoolData()
   self:Info("快照恢复完成，快照数量: %s", self.snapshotMgr:GetSnapshotCount())
 end
@@ -583,8 +591,10 @@ function BattleEngine:RewindToBout(targetBoutNumber)
   if self.scheduler and self.scheduler.Reset then
     self.scheduler:Reset()
   end
+  local costStartTs = BattleUtilServer.GetCurTime(self)
   local snapshot = self.snapshotMgr:Get(targetBoutNumber)
   self:RecoverFromSnapShot(table.deepclone(snapshot))
+  local costRecoverTs = BattleUtilServer.GetCurTime(self)
   if self.cardMgr and self.cardMgr.UpdateCardArgs then
     self.cardMgr:UpdateCardArgs()
   end
@@ -603,7 +613,11 @@ function BattleEngine:RewindToBout(targetBoutNumber)
   if self.snapshotMgr then
     self.snapshotMgr:OnRewind(currentBoutNumber, targetBoutNumber)
   end
+  local costEndTs = BattleUtilServer.GetCurTime(self)
   self:Info(string.format("RewindToBout 回溯成功, 当前回合:%s, 目标回合:%s", currentBoutNumber, targetBoutNumber))
+  if targetBoutNumber >= bc.rewindBoutLimitLogThreshold then
+    self:Info(string.format("RewindToBout 目标回合:%s 回溯总耗时: %.3f秒, 恢复耗时: %.3f秒, 刷新参数耗时: %.3f秒", targetBoutNumber, costEndTs - costStartTs, costRecoverTs - costStartTs, costEndTs - costRecoverTs))
+  end
   self:LogBattleWithTab("回溯到第 %s 回合", targetBoutNumber)
   return true
 end
@@ -627,20 +641,23 @@ function BattleEngine:GetClientStatsData()
   return statsData
 end
 
-function BattleEngine:ReconnectBattle(camp)
+function BattleEngine:BuildRecoverBattleData(camp, isWatcher)
   local roleDataList = self.roleMgr:GetCampRoleDataList(bc.BattleCamp.Camp1)
   local monsterDataList = self.roleMgr:GetCampRoleDataList(bc.BattleCamp.Camp2)
   local boutLeftTime
   if self:IsPVP() then
-    self.gameplay:GetSelectInitCardRecord()
+    if not isWatcher then
+      self.gameplay:GetSelectInitCardRecord()
+    end
     boutLeftTime = self.gameplay:GetBoutLeftTime()
   end
-  local lives
+  local lives, freeRewindLeftTimes
   if self:IsPVE() then
     local player = self.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
     lives = player:GetData("lives")
+    freeRewindLeftTimes = self:GetFreeRewindLeftTimes()
   end
-  local data = {
+  return {
     cardDataList = self.cardMgr:GetAllCardData(),
     roleDataList = roleDataList,
     monsterDataList = monsterDataList,
@@ -655,6 +672,7 @@ function BattleEngine:ReconnectBattle(camp)
     boutDamage = self.statsMgr:GetCurBoutStats(bc.StatsKey.MonsterBeDamage),
     lastRecordList = self.recordMgr:GetRecordData(),
     lives = lives,
+    freeRewindLeftTimes = freeRewindLeftTimes,
     gender = self.data.gender,
     playerName = self.data.playerName,
     camp = camp,
@@ -667,6 +685,10 @@ function BattleEngine:ReconnectBattle(camp)
     initCamp = self.boutMgr.initCamp,
     draftRelicTid = self.data.draftRelicTid
   }
+end
+
+function BattleEngine:ReconnectBattle(camp)
+  local data = self:BuildRecoverBattleData(camp, false)
   self:SendCommand(BattleCommand.rd_RecoverBattle, data)
 end
 
@@ -701,10 +723,11 @@ function BattleEngine:__StartBattle()
         v.properties[BP.enchant_upgrade_per] = old + (worldAttrs[BP.enchant_upgrade_per] or 0)
       end
     end
-    local lives
+    local lives, freeRewindLeftTimes
     if self:IsPVE() then
       local player = self.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
       lives = player:GetData("lives")
+      freeRewindLeftTimes = self:GetFreeRewindLeftTimes()
     end
     self:SendCommand(BattleCommand.rd_InitBattle, {
       battleUuid = self.data.battleUuid,
@@ -716,6 +739,7 @@ function BattleEngine:__StartBattle()
       stress = self.data.stress,
       gameSpeed = self.data.gameSpeed,
       lives = lives,
+      freeRewindLeftTimes = freeRewindLeftTimes,
       gender = self.data.gender,
       playerName = self.data.playerName,
       battleEngineUuid = self.data.battleEngineUuid,
@@ -1067,11 +1091,10 @@ function BattleEngine:lg_UseCard(msgData)
     local maxPlay = self.battleDT.GetConstant("MaxPlayPerBout", 299)
     if usedCount >= maxPlay then
       self:Warn(string.format("本回合出牌达上限 %s，强制结束回合 bout:%s player:%s usedCount:%s", maxPlay, self.boutMgr:GetBoutNum(), msgData.playerId, usedCount))
-      do return self.lg_BoutEnd, self end
-      return self.lg_BoutEnd, self, {
+      return self:lg_BoutEnd({
         playerId = msgData.playerId,
         boutNumber = self.boutMgr:GetBoutNum()
-      }, self.boutMgr:GetBoutNum(), self.boutMgr, string.format("本回合出牌达上限 %s，强制结束回合 bout:%s player:%s usedCount:%s", maxPlay, self.boutMgr:GetBoutNum(), msgData.playerId, usedCount)
+      })
     end
   end
   local cardUid = msgData.cardUid
@@ -1116,7 +1139,11 @@ function BattleEngine:lg_BoutEnd(msgData)
     return
   end
   local curBoutNum = self.boutMgr:GetBoutNum()
-  if self:IsServerBattle() and curBoutNum > bc.ServerBattleBoutLimit then
+  local enterExtraBout = false
+  if self:IsPVE() then
+    enterExtraBout = self.boutMgr:CheckIsExtraBout()
+  end
+  if self:IsServerBattle() and curBoutNum >= bc.ServerBattleBoutLimit and not enterExtraBout then
     self:Warn(string.format("ERROR：回合数超过上限，自动判负 limit=%s boutNumber=%s", bc.ServerBattleBoutLimit, curBoutNum))
     local player = self.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
     if not player then
@@ -1134,6 +1161,7 @@ function BattleEngine:lg_BoutEnd(msgData)
         })
       end, {}, nil)
     else
+      self.data.finishType = bc.BattleEndType.BoutLimit
       self:RunEffectOrder(function()
         self:ActiveBattleEnd(enemyCamp)
       end, {}, nil)
@@ -1143,7 +1171,7 @@ function BattleEngine:lg_BoutEnd(msgData)
   local msg = string.format("结束回合，发送的当前回合数=%s", msgData.boutNum)
   self:Info(msg)
   if self:IsPVE() then
-    msgData.isEnterExtraBout = self.boutMgr:CheckIsExtraBout()
+    msgData.isEnterExtraBout = enterExtraBout
   end
   self:CommandResult(msgData, true)
   self.boutMgr:EndBout()
@@ -1166,8 +1194,7 @@ function BattleEngine:lg_ExtraBout(msgData)
     player:DimensionalSkill()
     return true
   else
-    do return self.lg_BoutEnd, self end
-    return self.lg_BoutEnd, self, msgData, player, msgData, true
+    return self:lg_BoutEnd(msgData)
   end
 end
 
@@ -1380,8 +1407,7 @@ function BattleEngine:lg_ConfirmRewindToFirst(msgData)
   if not (waitingCommand == BattleCommand.lg_Confirm and yieldData) or yieldData.isReliveChoose ~= true then
     self:Warn("rewindToFirst 拒绝: 非死亡复活确认挂起态, waiting=%s", tostring(waitingCommand))
     msgData.rewindToFirst = nil
-    do return self.lg_Confirm, self end
-    return self.lg_Confirm, self, msgData, tostring(waitingCommand)
+    return self:lg_Confirm(msgData)
   end
   if msgData.effectUid ~= yieldData.effectUid then
     self:Warn("rewindToFirst 拒绝: effectUid 不匹配, 传入=%s 期望=%s", tostring(msgData.effectUid), tostring(yieldData.effectUid))
@@ -1391,8 +1417,7 @@ function BattleEngine:lg_ConfirmRewindToFirst(msgData)
   if not snapshotMgr or not snapshotMgr:Has(1) then
     self:Error("rewindToFirst 失败: 回合1快照不存在，回退普通确认")
     msgData.rewindToFirst = nil
-    do return self.lg_Confirm, self end
-    return self.lg_Confirm, self, msgData, false, tostring(yieldData.effectUid)
+    return self:lg_Confirm(msgData)
   end
   effectMgr:ClearAll()
   self:RunEffectOrder(function()
@@ -1410,6 +1435,7 @@ function BattleEngine:lg_ConfirmRewindToFirst(msgData)
     msgData.errorMsg = nil
     msgData.currentBout = self.boutMgr:GetBoutNum()
     self:SendCommand(BattleCommand.rd_CommandResult, msgData)
+    self:UpdateFreeRewindTimes(1)
   end, {
     func = function()
       self.boutMgr:AfterSnapshotBout(0)
@@ -1422,8 +1448,7 @@ end
 
 function BattleEngine:lg_Confirm(msgData)
   if msgData.rewindToFirst == true then
-    do return self.lg_ConfirmRewindToFirst, self end
-    return self.lg_ConfirmRewindToFirst, self, msgData, nil, nil, nil, nil, nil
+    return self:lg_ConfirmRewindToFirst(msgData)
   end
   local waitingCommand = self.effectMgr:GetEffectOrderInterrupted()
   if waitingCommand ~= BattleCommand.lg_Confirm then
@@ -1590,6 +1615,51 @@ function BattleEngine:lg_UpdatePrivilegeLevel(msgData)
   return true
 end
 
+function BattleEngine:GetFreeRewindLeftTimes()
+  local totalTimes = self.data.freeRewindTotalTimes or 0
+  local useTimes = self.data.freeRewindUseTimes or 0
+  return math.max(0, totalTimes - useTimes)
+end
+
+function BattleEngine:ApplyFreeRewindDayReset(totalTimes)
+  if not self:IsPVE() or not self:IsServerBattle() then
+    return false
+  end
+  totalTimes = math.max(0, tonumber(totalTimes) or 0)
+  local oldLeft = self:GetFreeRewindLeftTimes()
+  local oldUse = self.data.freeRewindUseTimes or 0
+  self.data.freeRewindUseTimes = 0
+  self.data.freeRewindTotalTimes = totalTimes
+  local newLeft = self:GetFreeRewindLeftTimes()
+  self.logger:InfoS("ApplyFreeRewindDayReset {leftTimes} {totalTimes} {oldLeft} {oldUse}", newLeft, totalTimes, oldLeft, oldUse)
+  if self.instantRecordMgr and (newLeft ~= oldLeft or 0 ~= oldUse) then
+    self.instantRecordMgr:OnSyncFreeRewind(newLeft)
+  end
+  return true
+end
+
+function BattleEngine:UpdateFreeRewindTimes(targetBoutNumber)
+  if not self:IsPVE() then
+    self.logger:WarnS("UpdateFreeRewindTimes not PVE")
+    return
+  end
+  local changed = false
+  local oldUseTimes = self.data.freeRewindUseTimes or 0
+  local totalTimes = self.data.freeRewindTotalTimes or 0
+  if 1 == targetBoutNumber then
+    self.logger:InfoS("UpdateFreeRewindTimes resetFreeTimes {oldUseTimes} {totalTimes}", oldUseTimes, totalTimes)
+    changed = 0 ~= oldUseTimes
+    self.data.freeRewindUseTimes = 0
+  elseif (self.initData.privilegeLevel or 0) < ConstGlobal.BPPrivilege.Core then
+    self.data.freeRewindUseTimes = oldUseTimes + 1
+    changed = true
+    self.logger:InfoS("UpdateFreeRewindTimes addFreeTimes {curUseTimes} {totalTimes}", self.data.freeRewindUseTimes, totalTimes)
+  end
+  if changed and self.instantRecordMgr then
+    self.instantRecordMgr:OnSyncFreeRewind(self:GetFreeRewindLeftTimes())
+  end
+end
+
 function BattleEngine:lg_RewindToBout(msgData)
   self:Info("收到回溯指令: boutNumber=%s", msgData and msgData.boutNumber)
   local targetBoutNumber = msgData and msgData.boutNumber
@@ -1601,7 +1671,7 @@ function BattleEngine:lg_RewindToBout(msgData)
   end
   if 1 ~= targetBoutNumber and not self:CanRecoverFromSnapShot() then
     msgData.ret = false
-    msgData.errorMsg = "回溯功能未开放"
+    msgData.errorMsg = "无可用回溯次数"
     self:SendCommand(BattleCommand.rd_CommandResult, msgData)
     return false
   end
@@ -1612,10 +1682,13 @@ function BattleEngine:lg_RewindToBout(msgData)
     msgData.errorMsg = err
     msgData.currentBout = self.boutMgr:GetBoutNum()
     self:SendCommand(BattleCommand.rd_CommandResult, msgData)
-    if ok and self:IsPVE() and self.instantRecordMgr then
-      local player = self.roleMgr and self.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
-      if player then
-        self.instantRecordMgr:OnSyncLives(player.data.lives)
+    if ok and self:IsPVE() then
+      self:UpdateFreeRewindTimes(targetBoutNumber)
+      if self.instantRecordMgr then
+        local player = self.roleMgr and self.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
+        if player then
+          self.instantRecordMgr:OnSyncLives(player.data.lives)
+        end
       end
     end
   end, {
@@ -1679,18 +1752,15 @@ local MsgId2FuncName = {
 function BattleEngine:OnReceiveCommand(msgId, msgData)
   self:LogBattle("使用指令：" .. msgId)
   if msgId == BattleCommand.lg_GM then
-    do return self.lg_GM, self end
-    return self.lg_GM, self, msgData, msgId, nil, nil, nil, nil, nil, nil
+    return self:lg_GM(msgData)
   end
   msgData = msgData or {}
   msgData.msgId = msgId
   if msgId == BattleCommand.lg_RobotAction then
-    do return self.lg_RobotAction, self end
-    return self.lg_RobotAction, self, msgData, msgId, nil, nil, nil, nil, nil, nil
+    return self:lg_RobotAction(msgData)
   end
   if msgId == BattleCommand.lg_ClientAction then
-    do return self.lg_ClientAction, self end
-    return self.lg_ClientAction, self, msgData, msgId, nil, nil, nil, nil, nil, nil
+    return self:lg_ClientAction(msgData)
   end
   if self:IsPVP() then
     local player = self.roleMgr:GetRoleByPlayerId(msgData.playerId)
@@ -1748,7 +1818,47 @@ function BattleEngine:OnReceiveCommand(msgId, msgData)
   end
   self.data.waitingTimes = 0
   local ret = funcName(self, msgData)
+  if true == ret and not BattleCommand.IgnoreRewindHasActionCommands[msgId] then
+    self:SetRewindBoutHasAction(true)
+  end
   return ret
+end
+
+function BattleEngine:SetRewindBoutHasAction(hasAction)
+  if not self:IsPVE() then
+    return
+  end
+  local player = self.roleMgr and self.roleMgr:GetPlayer(bc.BattleCamp.Camp1)
+  if not player or not player.property then
+    return
+  end
+  local attrName = bc.RoleProperty.rewind_bout_has_action
+  local value = hasAction and 1 or 0
+  local preValue = player:GetProperty(attrName) or 0
+  if preValue == value then
+    return
+  end
+  local reason = bc.PropertyChangeReason.AttrSet
+  local extraData = {reason = reason}
+  player.property:SetPropertySilent(attrName, value, extraData)
+  if self.recordMgr and self.recordMgr.isRecording then
+    return
+  end
+  if not self.instantRecordMgr then
+    return
+  end
+  self.instantRecordMgr:PushRecord({
+    time = self:GetCurPassTime(),
+    eventId = BattleRenderEvent.PropertyChanged,
+    data = {
+      uid = player.uid,
+      propertyType = attrName,
+      changedValue = value - preValue,
+      value = value,
+      reason = reason,
+      extraData = extraData
+    }
+  })
 end
 
 function BattleEngine:SetPassTime(passTime)
@@ -1877,6 +1987,8 @@ function BattleEngine:GetBattleFinishData(winCamp)
     finishType = self:GetFinishType(),
     syncAttrs = syncAttrs,
     roleRespawnedNum = player:GetData("respawnedNum") or 0,
+    freeRewindUseTimes = self.data.freeRewindUseTimes or 0,
+    usedFirstFreeRespawn = player:GetData("usedFirstFreeRespawn") == true,
     battleTid = self.data.battleTid,
     gearType = self.data.gearType,
     stateList = stateList,
@@ -1950,8 +2062,7 @@ function BattleEngine:GetCurCard()
   if not self.curCardUid then
     return
   end
-  do return self.GetObj, self end
-  return self.GetObj, self, self.curCardUid
+  return self:GetObj(self.curCardUid)
 end
 
 function BattleEngine:GetRelicCount(quality)
@@ -2148,8 +2259,7 @@ function BattleEngine:GetSkillTargetType(castRoleUid, skillId, skillLevel, break
     end
     return matchResult
   end
-  do return BattleUtilServer.GetTQText, skillCfg.CmdTarget, breakSkillLevel end
-  return BattleUtilServer.GetTQText, skillCfg.CmdTarget, breakSkillLevel, potencyLevel, #condList, 1, -1, nil, condList[i], condCfg[1], self:IsCondMatch(cmdParser, cond), self, cmdParser, cond
+  return BattleUtilServer.GetTQText(skillCfg.CmdTarget, breakSkillLevel, potencyLevel)
 end
 
 return BattleEngine

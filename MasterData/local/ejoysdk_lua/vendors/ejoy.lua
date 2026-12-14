@@ -108,8 +108,7 @@ EJOY_DEFAULT_OPT.__index = EJOY_DEFAULT_OPT
 
 local function init_opt(opt)
   assert(type(opt) == "table", "opt should be table")
-  do return setmetatable, opt end
-  return setmetatable, opt, EJOY_DEFAULT_OPT
+  return setmetatable(opt, EJOY_DEFAULT_OPT)
 end
 
 function EJOY.init(opt, cb)
@@ -134,11 +133,10 @@ function EJOY.open_webview(webview_url)
     acceptable = E.HTTP.CT_JSON
   }, function(resp)
     if resp.status ~= 200 or 0 ~= resp.body.code then
-      do return cb_handler, false end
-      return cb_handler, false, {
+      return cb_handler(false, {
         code = EJOY.EC_OAUTH_FAILED,
         msg = "oauth failed"
-      }, EJOY.EC_OAUTH_FAILED, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      })
     end
     local server_secret = _ejoysdk_crypt.base64decode(resp.body.secret)
     local ticket_encrypted = _ejoysdk_crypt.base64decode(resp.body.ticket)
@@ -167,8 +165,7 @@ function EJOY.simple_token()
 end
 
 function EJOY.merge_info(info, pinfo)
-  do return EJOY.merge_helper, info end
-  return EJOY.merge_helper, info, pinfo
+  return EJOY.merge_helper(info, pinfo)
 end
 
 function EJOY.login(_outsource, _info)

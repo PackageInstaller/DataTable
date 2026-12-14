@@ -200,7 +200,8 @@ function CopiesDataUtils.ConvertPrizeArr(prizeArr)
         awardType = prize.awardType,
         configId = prize.tid,
         uid = prize.uid,
-        extraOrigin = prize.extraOrigin
+        extraOrigin = prize.extraOrigin,
+        sourceStageTid = prize.sourceStageTid
       }
       if ItemDataUtils.GetItemType(tmpData.configId) ~= CommonDefine.ItemType.Trinket or tmpData.uid then
         tableInsert(tmpTable[prize.awardType][prize.tid], tmpData)
@@ -280,13 +281,11 @@ function CopiesDataUtils.OnSyncAwakerFavorLvUpGrade(data)
 end
 
 function CopiesDataUtils.PopAwakerShow()
-  do return table.remove end
-  return table.remove, DataCenter.copiesData.AwakerShowLikeList
+  return table.remove(DataCenter.copiesData.AwakerShowLikeList)
 end
 
 function CopiesDataUtils.PopAwakerFavorLvUpShow()
-  do return table.remove end
-  return table.remove, DataCenter.copiesData.AwakerFavorLvUpGradeList
+  return table.remove(DataCenter.copiesData.AwakerFavorLvUpGradeList)
 end
 
 function CopiesDataUtils.CleanBackpack()
@@ -356,13 +355,11 @@ function CopiesDataUtils.GetCurrency(curType)
 end
 
 function CopiesDataUtils.GetCopiesMoney()
-  do return CopiesDataUtils.GetCurrency end
-  return CopiesDataUtils.GetCurrency, CommonDefine.MoneyVariable.CopiesMoney
+  return CopiesDataUtils.GetCurrency(CommonDefine.MoneyVariable.CopiesMoney)
 end
 
 function CopiesDataUtils.GetExclusiveMoney()
-  do return CopiesDataUtils.GetCurrency end
-  return CopiesDataUtils.GetCurrency, CommonDefine.MoneyVariable.ExclusiveMoney
+  return CopiesDataUtils.GetCurrency(CommonDefine.MoneyVariable.ExclusiveMoney)
 end
 
 function CopiesDataUtils.GetGiveupSelectMoney()

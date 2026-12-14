@@ -77,8 +77,15 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "Sacchetto fortunato triplo tipo difesa hk"
   },
+  Charge_153709_Name = {
+    Text = "Scorta Speciale di Pozioni"
+  },
+  Charge_153710_Name = {
+    Text = "Buono Regalo dell'Informe"
+  },
+  Charge_153711_Name = {Text = "Buono Rosa"},
   Charge_18362_Name = {
-    Text = "Veglia lunare"
+    Text = "Veglia della Luna"
   },
   Charge_18363_Name = {
     Text = "6480 Essenza di Silver Core"

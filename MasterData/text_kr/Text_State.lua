@@ -3,12 +3,12 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_State = readonly({
   State_100291_Desc = {
-    Text = "모든 깨어남체가 주는 광기가 50% 증가한다."
+    Text = "모든 각성체가 주는 광기가 50% 증가한다."
   },
   State_100291_Name = {Text = "고백"},
   State_100292_Name = {Text = "턴 시작"},
   State_100293_Desc = {
-    Text = "모든 깨어남체가 주는 광기가 50% 감소한다."
+    Text = "모든 각성체가 주는 광기가 50% 감소한다."
   },
   State_100293_Name = {
     Text = "인격 그림자"
@@ -17,19 +17,19 @@ local Text_State = readonly({
     Text = "피해 감청"
   },
   State_100296_Desc = {
-    Text = "스택당 턴 시작 시 모든 깨어남체가 <Energy:5>의 광기를 획득한다."
+    Text = "스택당 턴 시작 시 모든 각성체가 <Energy:5>의 광기를 획득한다."
   },
   State_100296_Name = {
     Text = "자아의 어두운 면"
   },
   State_100297_Desc = {
-    Text = "모든 깨어남체가 주는 광기가 50% 증가하며, 턴 종료 시 최대 HP의 20%만큼 실타래드를 획득한다."
+    Text = "모든 각성체가 주는 광기가 50% 증가하며, 턴 종료 시 최대 HP의 20%만큼 방어막을 획득한다."
   },
   State_100297_Name = {
     Text = "정신의 벽"
   },
   State_100298_Desc = {
-    Text = "턴 시작 후 현재 HP의 10%를 잃고, [DescArg1]의 <PowerIconKeywords:힘>을 획득한다. 모든 깨어남체가 주는 광기가 50% 감소한다."
+    Text = "턴 시작 후 현재 HP의 10%를 잃고, [DescArg1]의 <PowerIconKeywords:힘>을 획득한다. 모든 각성체가 주는 광기가 50% 감소한다."
   },
   State_100298_Name = {
     Text = "장벽 붕괴"
@@ -44,37 +44,37 @@ local Text_State = readonly({
     Text = "광기 폭발 감청"
   },
   State_100307_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 광기 폭발을 발동한 후 「공동 창조」 1스택을 획득한다. 이번 턴 내에 다른 깨어남체의 광기 폭발이 「공동 창조」를 소모하여, 해당 광기 폭발의 치명타율을 <WeaponEffect_Num:[StateArg1]%> 증가시킬 수 있으며, 「공동 창조」를 소모한 깨어남체가 장착한 깨어남체의 광기 회충량의 <WeaponEffect_Num:[StateArg1]%>만큼 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 광기 폭발을 발동한 후 「공동 창조」 1스택을 획득한다. 이번 턴 내에 다른 각성체의 광기 폭발이 「공동 창조」를 소모하여, 해당 광기 폭발의 치명타율을 <WeaponEffect_Num:[StateArg1]%> 증가시킬 수 있으며, 「공동 창조」를 소모한 각성체가 장착한 각성체의 광기 회충량의 <WeaponEffect_Num:[StateArg1]%>만큼 광기를 획득한다."
   },
   State_100307_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 발동한 후 「공동 창조」 1스택을 획득한다. 이번 턴 내에 다른 깨어남체의 광기 폭발이 「공동 창조」를 소모하여, 해당 광기 폭발의 치명타율을 <WeaponEffect_Num:[StateArg1]%> 증가시키며, 「공동 창조」를 소모한 깨어남체가 <WeaponEffect_Num:[DescArg1]>의 광기를 획득한다."
+    Text = "장착한 각성체가 광기 폭발을 발동한 후 「공동 창조」 1스택을 획득한다. 이번 턴 내에 다른 각성체의 광기 폭발이 「공동 창조」를 소모하여, 해당 광기 폭발의 치명타율을 <WeaponEffect_Num:[StateArg1]%> 증가시키며, 「공동 창조」를 소모한 각성체가 <WeaponEffect_Num:[DescArg1]>의 광기를 획득한다."
   },
   State_100326_Desc = {
-    Text = "스택당 턴 시작 시 모든 깨어남체가 <Energy:3>의 광기를 획득한다."
+    Text = "스택당 턴 시작 시 모든 각성체가 <Energy:3>의 광기를 획득한다."
   },
   State_100326_Name = {
     Text = "<DarkEgo:자아의 어두운 면>"
   },
   State_100327_Desc = {
-    Text = "모든 깨어남체가 주는 광기가 50% 증가하며, 턴 종료 시 최대 HP의 20%만큼 실타래드를 획득한다."
+    Text = "모든 각성체가 주는 광기가 50% 증가하며, 턴 종료 시 최대 HP의 20%만큼 방어막을 획득한다."
   },
   State_100327_Name = {
     Text = "<MindWall:심리 장벽>"
   },
   State_100328_Desc = {
-    Text = "모든 깨어남체가 주는 광기가 50% 증가한다."
+    Text = "모든 각성체가 주는 광기가 50% 증가한다."
   },
   State_100328_Name = {
     Text = "<TrueConfess:고백>"
   },
   State_100329_Desc = {
-    Text = "모든 깨어남체가 주는 광기가 50% 감소하며, 턴 종료 후 <DarkEgo:자아의 어두운 면> 1스택을 획득한다. <DarkEgo:자아의 어두운 면>: 턴 시작 시 모든 깨어남체가 광기 3을 획득한다."
+    Text = "모든 각성체가 주는 광기가 50% 감소하며, 턴 종료 후 1스택의 「<DarkEgo:자아의 어두운 면>」을 획득한다. 턴 시작 시 모든 각성체가 광기 3을 획득한다."
   },
   State_100329_Name = {
     Text = "<ShadowSelf:인격 그림자>"
   },
   State_100330_Desc = {
-    Text = "턴 시작 후 현재 HP의 10%를 잃고, [DescArg1]의 <PowerIconKeywords:힘>을 획득한다. 모든 깨어남체가 주는 광기가 50% 감소한다."
+    Text = "턴 시작 후 현재 HP의 10%를 잃고, [DescArg1]의 <PowerIconKeywords:힘>을 획득한다. 모든 각성체가 주는 광기가 50% 감소한다."
   },
   State_100330_Name = {
     Text = "<BarrierCrash:장벽 붕괴>"
@@ -90,7 +90,7 @@ local Text_State = readonly({
   },
   State_100527_Name = {Text = "광상"},
   State_100541_Desc = {
-    Text = "현재 「창의」가 10스택일 경우, 픽맨이 광기 폭발 발동 후 모든 「창의」를 소모하여 광상 1스택을 획득하고 모든 깨어남체가 광기 15를 획득한다. 창의의 최대치는 10스택이며, 다음 전투로 이월된다."
+    Text = "현재 「창의」가 10스택일 경우, 픽맨이 광기 폭발 발동 후 모든 「창의」를 소모하여 광상 1스택을 획득하고 모든 각성체가 광기 15를 획득한다. 창의의 최대치는 10스택이며, 다음 전투로 이월된다."
   },
   State_100541_Name = {
     Text = "<Chuangyi:창의>"
@@ -105,16 +105,16 @@ local Text_State = readonly({
     Text = "달콤한 민달팽이"
   },
   State_100544_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드와 HP 회복이 6% 증가한다. 장착한 깨어남체의 영역 숙련이 50을 초과할 경우, 실타래드와 HP 회복이 추가로 6% 증가한다."
+    Text = "장착한 각성체가 주는 실드와 HP 회복이 6% 증가한다. 장착한 각성체의 영역 숙련이 50을 초과할 경우, 실드와 HP 회복이 추가로 6% 증가한다."
   },
   State_100545_Name = {
     Text = "달콤한 민달팽이"
   },
   State_100545_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드와 HP 회복이 6% 증가한다. 장착한 깨어남체의 영역 숙련이 50을 초과할 경우, 실타래드와 HP 회복이 추가로 6% 증가한다."
+    Text = "장착한 각성체가 주는 실드와 HP 회복이 6% 증가한다. 장착한 각성체의 영역 숙련이 50을 초과할 경우, 실드와 HP 회복이 추가로 6% 증가한다."
   },
   State_100558_Desc = {
-    Text = "이번 턴에 다른 깨어남체의 다음 광기 폭발 치명타율이 [StateArg1]% 증가하며, 사용 후 [DescArg1]의 광기를 획득한다."
+    Text = "이번 턴에 다른 각성체의 다음 광기 폭발 치명타율이 [StateArg1]% 증가하며, 사용 후 [DescArg1]의 광기를 획득한다."
   },
   State_100558_Name = {
     Text = "공동 창작"
@@ -129,7 +129,7 @@ local Text_State = readonly({
     Text = "이번 턴에 사용하는 다음 [Layer]장의 명령 카드 행동력 소모가 2 감소한다."
   },
   State_100562_Name = {
-    Text = "진실타래이자 환상"
+    Text = "진실이자 환상"
   },
   State_100564_Desc = {
     Text = "다음 「각인」을 포함한다: 계산, 묘수, 광화, 촉매, 난폭, 철벽, 쇠약, 영감."
@@ -215,13 +215,13 @@ local Text_State = readonly({
     Text = "<PVPCardLockColour:카드 봉쇄>"
   },
   State_117154_Desc = {
-    Text = "이 효과는 팀의 모든 깨어남체에 대해 단 1회만 발동하며, 반복해서 발동할 수 없다."
+    Text = "이 효과는 팀의 모든 각성체에 대해 단 1회만 발동하며, 반복해서 발동할 수 없다."
   },
   State_117154_Name = {
     Text = "<TeamUnique:팀 고유>"
   },
   State_117212_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「스킬」 전과 턴 종료 시, <HPAndShieldMax:HP와 방어막가 가장 높은> 적에게 <Damage:[Damage:StateArg1]> 스택의 <PVPCorrosionKeywords:죄인>을 부여한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「스킬」 사용 전 및 턴 종료 시, <HPAndShieldMax:HP와 실드가 가장 높은> 적에게 <Damage:[Damage:StateArg1]>스택의 <PVPCorrosionKeywords:죄인>을 부여한다."
   },
   State_117212_Name = {
     Text = "왜곡된 기사시"
@@ -243,10 +243,10 @@ local Text_State = readonly({
     Text = "신의 새 계약"
   },
   State_117357_Desc = {
-    Text = "팀 유일: 「융흔」과 「잿더미 유적」이 새로고침된 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
+    Text = "팀 유일: 「융흔」과 「잿더미 유적」이 새로고침된 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
   },
   State_117357_WeaponDesc = {
-    Text = "「융흔」과 「잿더미 유적」이 새로고침된 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
+    Text = "「융흔」과 「잿더미 유적」이 새로고침된 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
   },
   State_117358_Desc = {
     Text = "스택당 폴룩스가 주는 피해에 1%의 출혈이 추가로 부여된다."
@@ -273,24 +273,24 @@ local Text_State = readonly({
   },
   State_117756_Name = {Text = "기절"},
   State_117776_Desc = {
-    Text = "이번 턴에 [Layer]장의 명령 카드 최종 피해와 실타래드가 [StateArg1]% 증가한다."
+    Text = "이번 턴에 [Layer]장의 명령 카드 최종 피해와 실드가 [StateArg1]% 증가한다."
   },
   State_117776_Name = {Text = "신염"},
   State_117777_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 카드가 주는 기본 피해와 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시 및 장착한 깨어남체가 광기 폭발을 발동한 후, 「심화」 1스택을 획득한다. 장착한 깨어남체가 이번 턴에 명령 카드를 사용할 때 「심화」 1스택을 소모하여, 해당 카드의 최종 피해와 실타래드가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 초차원 턴에서는 「신염」을 획득하며, 효과가 2배로 증가한다."
+    Text = "팀 유일: 장착한 각성체의 카드가 주는 기본 피해와 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시 및 장착한 각성체가 광기 폭발을 발동한 후, 「심화」 1스택을 획득한다. 장착한 각성체가 이번 턴에 명령 카드를 사용할 때 「심화」 1스택을 소모하여, 해당 카드의 최종 피해와 실드가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 초차원 턴에서는 「신염」을 획득하며, 효과가 2배로 증가한다."
   },
   State_117777_WeaponDesc = {
-    Text = "장착한 깨어남체의 카드가 주는 기본 피해와 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시 및 장착한 깨어남체가 광기 폭발을 발동한 후, 「심화」 1스택을 획득한다. 장착한 깨어남체가 이번 턴에 명령 카드를 사용할 때 「심화」 1스택을 소모하여, 해당 카드의 최종 피해와 실타래드가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 초차원 턴에서는 「신염」을 획득하며, 효과가 2배로 증가한다."
+    Text = "장착한 각성체의 카드가 주는 기본 피해와 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시 및 장착한 각성체가 광기 폭발을 발동한 후, 「심화」 1스택을 획득한다. 장착한 각성체가 이번 턴에 명령 카드를 사용할 때 「심화」 1스택을 소모하여, 해당 카드의 최종 피해와 실드가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 초차원 턴에서는 「신염」을 획득하며, 효과가 2배로 증가한다."
   },
   State_117778_Desc = {
-    Text = "이번 턴에 [Layer]장의 명령 카드 최종 피해와 실타래드가 [StateArg1]% 증가한다."
+    Text = "이번 턴에 [Layer]장의 명령 카드 최종 피해와 실드가 [StateArg1]% 증가한다."
   },
   State_117778_Name = {Text = "심화"},
   State_117779_Desc = {
-    Text = "팀 유일: 초차원 턴에 장착한 깨어남체가 「심화」 3스택을 획득한다. 장착한 깨어남체가 이번 턴에 명령 카드를 사용할 때 1스택을 소모하여, 해당 카드의 최종 피해와 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "팀 유일: 초차원 턴에 장착한 각성체가 「심화」 3스택을 획득한다. 장착한 각성체가 이번 턴에 명령 카드를 사용할 때 1스택을 소모하여, 해당 카드의 최종 피해와 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_117779_WeaponDesc = {
-    Text = "초차원 턴에 장착한 깨어남체가 「심화」 3스택을 획득한다. 장착한 깨어남체가 이번 턴에 명령 카드를 사용할 때 1스택을 소모하여, 해당 카드의 최종 피해와 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "초차원 턴에 장착한 각성체가 「심화」 3스택을 획득한다. 장착한 각성체가 이번 턴에 명령 카드를 사용할 때 1스택을 소모하여, 해당 카드의 최종 피해와 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_117851_Desc = {
     Text = "폴룩스의 각 명령 카드가 추가로 50%의 「고통 구원」 효과를 받으며, [Layer]턴 동안 지속된다."
@@ -299,7 +299,7 @@ local Text_State = readonly({
     Text = "백야를 비추는 빛"
   },
   State_117853_Desc = {
-    Text = "폴룩스가 이번 턴에 사용하는 다음 [Layer]장의 명령 카드 피해가 [DescArg1] 증가하고, 실타래드가 [DescArg2] 증가하며, 광기 10을 획득한다."
+    Text = "폴룩스가 이번 턴에 사용하는 다음 [Layer]장의 명령 카드 피해가 [DescArg1] 증가하고, 실드가 [DescArg2] 증가하며, 광기 10을 획득한다."
   },
   State_117853_Name = {
     Text = "고통 구원"
@@ -335,7 +335,7 @@ local Text_State = readonly({
     Text = "어군 비상 추가 발동"
   },
   State_117883_Desc = {
-    Text = "5스택에 도달하면, 모든 깨어남체를 즉시 봉인하고 의도를 「레무리아의 영광!+」으로 변경한다."
+    Text = "5스택에 도달하면, 모든 각성체에게 즉시 <Exalt_Seal:광기 봉인> 1스택을 부여하고 의도를 「레무리아의 영광!+」으로 변경한다."
   },
   State_117883_Name = {Text = "호출"},
   State_117885_Desc = {
@@ -357,13 +357,13 @@ local Text_State = readonly({
     Text = "고통 역치 I"
   },
   State_118113_Desc = {
-    Text = "능동 피해를 받고 HP를 잃은 후, 잃은 HP의 15%에 해당하는 실타래드와 잃은 HP의 5%에 해당하는 <AlertIconKeywords:임시 경계>를 획득한다."
+    Text = "능동 피해를 받고 HP를 잃은 후, 잃은 HP의 15%에 해당하는 실드와 잃은 HP의 5%에 해당하는 <AlertIconKeywords:임시 경계>를 획득한다."
   },
   State_118113_Name = {
     Text = "연체 특성 I"
   },
   State_118114_Desc = {
-    Text = "능동 피해를 받고 HP를 잃은 후, 잃은 HP의 35%에 해당하는 실타래드와 잃은 HP의 10%에 해당하는 <AlertIconKeywords:임시 경계>를 획득한다."
+    Text = "능동 피해를 받고 HP를 잃은 후, 잃은 HP의 35%에 해당하는 실드와 잃은 HP의 10%에 해당하는 <AlertIconKeywords:임시 경계>를 획득한다."
   },
   State_118114_Name = {
     Text = "연체 특성 III"
@@ -393,7 +393,7 @@ local Text_State = readonly({
     Text = "촉수 집결"
   },
   State_118119_Desc = {
-    Text = "능동 피해를 받고 HP를 잃은 후, 잃은 HP의 25%에 해당하는 실타래드와 잃은 HP의 5%에 해당하는 <AlertIconKeywords:임시 경계>를 획득한다."
+    Text = "능동 피해를 받고 HP를 잃은 후, 잃은 HP의 25%에 해당하는 실드와 잃은 HP의 5%에 해당하는 <AlertIconKeywords:임시 경계>를 획득한다."
   },
   State_118119_Name = {
     Text = "연체 특성 II"
@@ -505,7 +505,7 @@ local Text_State = readonly({
     Text = "몬스터 머피 의도 감청"
   },
   State_118938_Desc = {
-    Text = "「심해 숙녀」가 깨어남하여, 생성하는 실타래드량이 크게 증가한다!"
+    Text = "「심해 숙녀」가 각성하여, 생성하는 실드량이 크게 증가한다!"
   },
   State_118938_Name = {Text = "피조물"},
   State_118943_Desc = {
@@ -518,10 +518,10 @@ local Text_State = readonly({
     Text = "인내의 반역 관리"
   },
   State_119051_Desc = {
-    Text = "턴 종료 시 발동하며, 발동 시 동일한 스택 수만큼의 순수 피해를 받고 스택의 절반을 제거한다. 해제 불가."
+    Text = "턴 종료 시 발동하며, 스택 수만큼의 순수 피해를 받고 스택의 절반을 제거한다. 해제 불가."
   },
   State_119051_Name = {
-    Text = "<PVPSacrificeKeyWords:희생>"
+    Text = "<PVPSacrificeKeyWords:헌제>"
   },
   State_119052_Desc = {
     Text = "능동 피해를 받은 후, 받은 피해의 [Layer]%만큼 희생을 획득한다."
@@ -542,7 +542,7 @@ local Text_State = readonly({
     Text = "어둠 속의 안식"
   },
   State_119059_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후, 전체 적이 이번 턴에 능동 피해를 받으면 받은 피해의 [StateArg1]%만큼 <PVPSacrificeKeyWords:희생>을 획득한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후, 전체 적이 이번 턴에 능동 피해를 받으면 받은 피해의 [StateArg1]%만큼 희생을 획득한다."
   },
   State_119059_Name = {
     Text = "푸른 고리 독소"
@@ -564,25 +564,23 @@ local Text_State = readonly({
   },
   State_119063_Name = {Text = "호출"},
   State_119075_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_119075_Name = {
-    Text = "미깨어남"
-  },
+  State_119075_Name = {Text = "미각성"},
   State_119076_Desc = {
-    Text = "전방에 빈 자리가 있다면, 행동 후 1스택을 잃고, 무작위로 「레무리아 깨어남체」 1개를 소환한다."
+    Text = "전방에 빈 자리가 있다면, 행동 후 1스택을 잃고, 무작위로 「레무리아 각성체」 1개를 소환한다."
   },
   State_119076_Name = {
     Text = "상호 계약: 레무리아"
   },
   State_119077_Desc = {
-    Text = "「호출」이 5스택에 도달하면, 모든 깨어남체를 즉시 봉인한다."
+    Text = "「호출」이 5스택에 도달하면, 모든 각성체에게 즉시 <Exalt_Seal:광기 봉인> 1스택을 부여한다."
   },
   State_119077_Name = {
-    Text = "미리암 깨어남!"
+    Text = "미리암 각성!"
   },
   State_119077_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_119080_Desc = {
     Text = "「혼돈 기억」 또는 「잊혀지지 않은 새벽」을 발동할 때, 선택한 열쇠 지령이 추가로 1회 발동한다."
@@ -591,7 +589,7 @@ local Text_State = readonly({
     Text = "망각에서 비롯됨"
   },
   State_119082_Desc = {
-    Text = "깨어남체가 광기 폭발을 발동할 때마다, 기본 광기가 10 증가한다."
+    Text = "각성체가 광기 폭발을 발동할 때마다, 기본 광기가 10 증가한다."
   },
   State_119082_Name = {
     Text = "광기 고갈"
@@ -637,10 +635,10 @@ local Text_State = readonly({
     Text = "신국의 질서 관리"
   },
   State_119108_Desc = {
-    Text = "HP를 잃을 때, 스택당 잃은 HP의 1%만큼 <SacrificeKeyWord:희생>을 획득한다."
+    Text = "HP를 잃을 때, 스택당 잃은 HP의 1%에 해당하는 <SacrificeKeyWord:헌제>를 획득한다."
   },
   State_119108_Name = {
-    Text = "강생 의식"
+    Text = "강탄의 의식"
   },
   State_119109_Desc = {
     Text = "<SacrificeKeyWord:희생> 이외의 피해를 받으면, 받은 피해량만큼 「신국 질서」를 잃고, 피해량의 50%만큼 <SacrificeKeyWord:희생>을 획득한다. 스택이 0이 되면 「명계」 1스택을 획득하고 스택이 초기화된다."
@@ -670,14 +668,11 @@ local Text_State = readonly({
     Text = "광기 의식 카운터"
   },
   State_119365_Desc = {
-    Text = "모든 깨어남체의 HP 회복 및 실타래드가 40% 증가한다."
+    Text = "모든 각성체의 HP 회복 및 방어막이 40% 증가한다."
   },
   State_119365_Name = {Text = "침착"},
   State_119366_Desc = {
     Text = "버린 후 다시 손으로 돌아온다."
-  },
-  State_119366_Name = {
-    Text = "버린 후 손으로 돌아옴"
   },
   State_119367_Name = {
     Text = "생명 의식 카운터"
@@ -687,7 +682,7 @@ local Text_State = readonly({
   },
   State_119368_Name = {Text = "통찰"},
   State_119369_Desc = {
-    Text = "모든 깨어남체가 획득하는 광기가 50% 증가한다."
+    Text = "모든 각성체가 획득하는 광기가 50% 증가한다."
   },
   State_119369_Name = {
     Text = "위엄 있는 지휘"
@@ -721,13 +716,13 @@ local Text_State = readonly({
     Text = "팀 유니크: 능동적으로 촉수 자세를 전환하거나, 진홍빛 용광로를 사용하거나, 「소멸」을 해제한 후, 장착자의 명령 카드를 1장 드로우합니다. 각 효과는 3턴 쿨다운입니다. 모든 각성체가 탐색으로 획득하는 동조율이 <WeaponEffect_Num:[StateArg1]%> 증가합니다."
   },
   State_119590_WeaponDesc = {
-    Text = "촉수 자세를 능동적으로 전환(현재 남은 [DescArg1]턴 쿨다운), 핏빛 용광로 사용(현재 남은 [DescArg2]턴 쿨다운), 「소멸」 발동 후(현재 남은 [DescArg3]턴 쿨다운), 장착한 깨어남체의 명령 카드 1장을 드로우한다. 각 효과는 3턴 쿨다운을 가진다. 탐색 완료 후, 모든 깨어남체가 획득하는 동조율이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "촉수 자세를 능동적으로 전환(현재 남은 [DescArg1]턴 쿨다운), 핏빛 용광로 사용(현재 남은 [DescArg2]턴 쿨다운), 「소멸」 발동 후(현재 남은 [DescArg3]턴 쿨다운), 장착한 각성체의 명령 카드 1장을 드로우한다. 각 효과는 3턴 쿨다운을 가진다. 탐색 완료 후, 모든 각성체가 획득하는 동조율이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_119591_Name = {
     Text = "심해 쿨다운"
   },
   State_119741_Desc = {
-    Text = "모든 깨어남체의 힘 획득 효과가 50% 감소한다."
+    Text = "모든 각성체의 힘 획득 효과가 50% 감소한다."
   },
   State_119741_Name = {
     Text = "성상 저주: 쇠퇴의 슬픔"
@@ -739,7 +734,7 @@ local Text_State = readonly({
     Text = "성상 축복: 영원한 꿈"
   },
   State_119743_Desc = {
-    Text = "모든 깨어남체의 HP 회복량이 50% 감소한다."
+    Text = "모든 각성체의 HP 회복량이 50% 감소한다."
   },
   State_119743_Name = {
     Text = "성상 저주: 파멸의 원한"
@@ -751,7 +746,7 @@ local Text_State = readonly({
     Text = "성상 저주 면역: 파멸의 원한"
   },
   State_119746_Name = {
-    Text = "심연의 사슬 소실타래 횟수"
+    Text = "심연의 사슬 소실 횟수"
   },
   State_119747_Desc = {
     Text = "피해를 받지 않으며, 1턴 동안 지속된다."
@@ -787,7 +782,7 @@ local Text_State = readonly({
     Text = "어두운 심연의 조류 카운터"
   },
   State_119754_Desc = {
-    Text = "모든 깨어남체가 획득하는 광기가 50% 감소한다."
+    Text = "모든 각성체가 획득하는 광기가 50% 감소한다."
   },
   State_119754_Name = {
     Text = "성상 저주: 어리석음의 탄식"
@@ -802,13 +797,13 @@ local Text_State = readonly({
     Text = "성상 저주 면역: 어리석음의 탄식"
   },
   State_119757_Desc = {
-    Text = "수호자 턴 시작 시, 「<Abyssallock:꿈의 족쇄>」 스택 수만큼 손패의 카드에 <SlowIconKeywords:둔화> 1스택을 부여한다. 「낙원의 장막」이 능동 피해로 파괴될 때마다 1스택씩 감소하며, 파괴한 깨어남체를 1턴간 「완전 봉인」한다."
+    Text = "수호자 턴 시작 시, 「<Abyssallock:꿈의 족쇄>」 스택 수만큼 손패의 카드에 <SlowIconKeywords:둔화> 1스택을 부여한다. 「낙원의 장막」이 능동 피해로 파괴될 때마다 1스택씩 감소하며, 파괴한 각성체를 1턴간 「완전 봉인」한다."
   },
   State_119757_Name = {
     Text = "꿈의 족쇄"
   },
   State_119758_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 10을 획득한다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 10을 획득한다."
   },
   State_119758_Name = {
     Text = "성상 축복: 지식의 꿈"
@@ -841,13 +836,13 @@ local Text_State = readonly({
     Text = "<Rune_20:심해의 메아리>"
   },
   State_119958_Desc = {
-    Text = "사망 후 즉시 무작위 「물고기 떼」 1개를 소환하여, 해당 물고기 떼의 「물고기 떼 회유」를 1스택 감소시킨다."
+    Text = "사망 후 즉시 무작위 「물고기 떼」 1개를 소환하여, 해당 물고기 떼의 「물고기 떼 회유」를 1스택 감소시킨다. 예비"
   },
   State_119958_Name = {
     Text = "어군 회유"
   },
   State_119959_Desc = {
-    Text = "사망 후 즉시 무작위 「태아 떼」 1개를 소환하여, 해당 태아 떼의 「생생불식」을 1스택 감소시킨다."
+    Text = "사망 후 즉시 무작위 「태아 떼」 1개를 소환하여, 해당 태아 떼의 「생생불식」을 1스택 감소시킨다. 예비"
   },
   State_119959_Name = {
     Text = "생생불식"
@@ -856,10 +851,10 @@ local Text_State = readonly({
     Text = "가하는 주동 및 촉수 피해가 35% 감소하며, 플레이어의 현재 HP가 50% 초과 시 제거됩니다."
   },
   State_119960_Name = {
-    Text = "<PurpleKeyWord:부패>"
+    Text = "<RedKeyWord:부패>"
   },
   State_120215_Desc = {
-    Text = "수호자 턴 시작 시, 「<Abyssallock:꿈의 족쇄>」 스택 수만큼 손패의 카드에 <SlowIconKeywords:둔화> 1스택을 부여한다. 「낙원의 장막」이 능동 피해로 파괴될 때마다 1스택씩 감소하며, 파괴한 깨어남체를 1턴간 「완전 봉인」한다."
+    Text = "수호자 턴 시작 시, 「<Abyssallock:꿈의 족쇄>」 스택 수만큼 손패의 카드에 <SlowIconKeywords:둔화> 1스택을 부여한다. 「낙원의 장막」이 능동 피해로 파괴될 때마다 1스택씩 감소하며, 파괴한 각성체를 1턴간 「완전 봉인」한다."
   },
   State_120215_Name = {
     Text = "심연의 사슬"
@@ -886,7 +881,7 @@ local Text_State = readonly({
     Text = "수용되지 않은 아픔"
   },
   State_120312_Desc = {
-    Text = "사망 후 즉시 무작위 「물고기 왕」 1명을 소환하여, 해당 물고기 왕의 「물고기 떼 회유」를 1스택 감소시킨다."
+    Text = "사망 후 즉시 무작위 「물고기 왕」 1명을 소환하여, 해당 물고기 왕의 「물고기 떼 회유」를 1스택 감소시킨다. 예비"
   },
   State_120312_Name = {
     Text = "어군 회유"
@@ -902,16 +897,16 @@ local Text_State = readonly({
     Text = "<DwmofeiKeywords:강생 의식>"
   },
   State_120322_Desc = {
-    Text = "팀 유일: 손패 상한이 2 증가하며, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장착한 깨어남체의 은열쇠 충전, 광기 폭발이 주는 최종 피해 및 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 「정해」 자세로 전환할 때, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 3턴 쿨다운. 「노도」 자세로 전환할 때, 모든 적에게 <WeaponEffect_Num:[StateArg3]>스택의 <DwmofeiKeywords:강생 의식>을 부여한다. 3턴 쿨다운."
+    Text = "팀 유일: 손패 상한이 2 증가하며, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장착한 각성체의 은열쇠 충전, 광기 폭발이 주는 최종 피해 및 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 「정해」 자세로 전환할 때, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 3턴 쿨다운. 「노도」 자세로 전환할 때, 모든 적에게 <WeaponEffect_Num:[StateArg3]>스택의 <DwmofeiKeywords:강생 의식>을 부여한다. 3턴 쿨다운."
   },
   State_120322_WeaponDesc = {
-    Text = "손패 상한이 2 증가하며, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장착한 깨어남체의 은열쇠 충전, 광기 폭발이 주는 최종 피해 및 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 「정해」 자세로 전환할 때, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 3턴 쿨다운. 「노도」 자세로 전환할 때, 모든 적에게 <WeaponEffect_Num:[StateArg3]>스택의 <DwmofeiKeywords:강생 의식>을 부여한다. 3턴 쿨다운."
+    Text = "손패 상한이 2 증가하며, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장착한 각성체의 은열쇠 충전, 광기 폭발이 주는 최종 피해 및 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 「정해」 자세로 전환할 때, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 3턴 쿨다운. 「노도」 자세로 전환할 때, 모든 적에게 <WeaponEffect_Num:[StateArg3]>스택의 <DwmofeiKeywords:강생 의식>을 부여한다. 3턴 쿨다운."
   },
   State_120324_Desc = {
-    Text = "주동 또는 촉수 피해를 받을 때 [Layer]% 피해의 헌제가 추가되며, 턴 종료 시 제거됩니다. 최대 75스택까지 중첩됩니다."
+    Text = "공격을 받을 때 피해량의 [Layer]%만큼 희생을 부여하며, 턴 종료 시 제거된다. 최대 75스택까지 중첩된다."
   },
   State_120324_Name = {
-    Text = "강생 의식"
+    Text = "강탄의 의식"
   },
   State_120351_Desc = {
     Text = "[Layer]턴 후에 다시 「신국·고요한 바다」로 전환할 수 있다."
@@ -933,10 +928,10 @@ local Text_State = readonly({
     Text = "일반 몬스터 희생 관리"
   },
   State_120363_Desc = {
-    Text = "턴 종료 후 [Layer]의 피해를 받고 <SacrificeKeyWord:희생> 스택의 50%가 감소한다."
+    Text = "턴 종료 후 피해를 [Layer]pt 받고 <SacrificeKeyWord:헌제> 스택 수의 50%가 감소한다."
   },
   State_120363_Name = {
-    Text = "<BlueKeyWord:희생>"
+    Text = "<BlueKeyWord:헌제>"
   },
   State_120364_Desc = {
     Text = "자신이 사망하면 「도해자 근위대」를 소환한다."
@@ -954,13 +949,13 @@ local Text_State = readonly({
     Text = "푸른고리 문어 플레이어 HP 기록"
   },
   State_120462_Desc = {
-    Text = "전투 종료 후에도 덱에 보존되지만, 사용하거나 소모되면 영구적으로 제거됩니다."
+    Text = "전투 종료 후에도 덱에 보존되지만, 사용하거나 소모되면 영구적으로 제거된다."
   },
   State_120462_Name = {
-    Text = "<DestructionKeywords:폐기>"
+    Text = "<DestructionKeywords:파괴>"
   },
   State_120900_Name = {
-    Text = "「레무리아 깨어남체」 소환 준비 카운터"
+    Text = "「레무리아 각성체」 소환 준비 카운터"
   },
   State_120907_Desc = {
     Text = "촉수가 공격할 때 방어될 경우, [DescArg1]스택의 <IntoxicationIconKeywords:중독>을 부여한다."
@@ -1007,16 +1002,16 @@ local Text_State = readonly({
     Text = "피의 맹세"
   },
   State_121006_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 은열쇠 충전, 광기 폭발이 주는 최종 피해 및 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "팀 유일: 장착한 각성체의 은열쇠 충전, 광기 폭발이 주는 최종 피해 및 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_121006_WeaponDesc = {
-    Text = "장착한 깨어남체의 은열쇠 충전, 광기 폭발이 주는 최종 피해 및 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "장착한 각성체의 은열쇠 충전, 광기 폭발이 주는 최종 피해 및 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_121014_Name = {
     Text = "성태의 보호"
   },
   State_121015_Desc = {
-    Text = "턴 시작 시 실타래드가 제거되지 않는다. 실타래드를 보유하고 있을 때 <ReinforcePVEKeywords:보강> 50스택을 보유한다. 실타래드가 파괴되면 <ReinforcePVEKeywords:보강>이 제거된다."
+    Text = "턴 시작 시 실드가 제거되지 않는다. 실드를 보유하고 있을 때 <ReinforcePVEKeywords:보강> 50스택을 보유한다. 실드가 파괴되면 <ReinforcePVEKeywords:보강>이 제거된다."
   },
   State_121015_Name = {
     Text = "성태의 보호"
@@ -1027,13 +1022,13 @@ local Text_State = readonly({
   State_121151_Name = {
     Text = "<SeastriderCurse:도해자의 저주>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "전체 적에게 부정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여, 2회 발동"
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "카드 2장을 뽑고 행동력 2pt 획득"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "전체 아군에게 긍정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여, 2회 발동"
   },
   State_121213_Desc = {
@@ -1051,20 +1046,20 @@ local Text_State = readonly({
   State_121365_Desc = {
     Text = "추가로 [Layer]%의 촉수 피해를 받는다."
   },
-  State_121377_Name = {
-    Text = "<RetainIconKeywords:유지>: 매 턴 시작 시 은열쇠 에너지 500pt 획득"
+  State_121377_Desc = {
+    Text = "<RetainIconKeywords:보존>: 매 턴 시작 시 은열쇠 에너지 500pt 획득"
   },
-  State_121378_Name = {
-    Text = "<RetainIconKeywords:유지>: 모든 깨어남체의 HP 회복 및 실타래드 40% 증가"
+  State_121378_Desc = {
+    Text = "<RetainIconKeywords:유지>: 모든 각성체의 HP 회복 및 실드 40% 증가"
   },
-  State_121380_Name = {
-    Text = "<RetainIconKeywords:유지>: 모든 깨어남체의 광기 획득량 50% 증가"
+  State_121380_Desc = {
+    Text = "<RetainIconKeywords:유지>: 모든 각성체의 광기 획득량 50% 증가"
   },
-  State_121719_Name = {
+  State_121719_Desc = {
     Text = "<RippleKeywords:여파>: 카드 1장 뽑고, 임시 <PowerIconKeywords:힘> [DescArg1]pt 획득"
   },
   State_121734_Desc = {
-    Text = "명령 카드 1장을 사용할 때마다, 해당 깨어남체의 행동력 소모가 가장 낮은 카드 1장을 버린다."
+    Text = "명령 카드 1장을 사용할 때마다, 해당 각성체의 행동력 소모가 가장 낮은 카드 1장을 버린다."
   },
   State_121734_Name = {
     Text = "광란의 격류"
@@ -1088,13 +1083,13 @@ local Text_State = readonly({
     Text = "살을 에는 급류"
   },
   State_121738_Desc = {
-    Text = "깨어남체가 부여하는 힘 효과가 75% 감소한다. HP를 잃을 때마다 [DescArg1]의 실타래드와 임시 보강 1스택을 획득한다."
+    Text = "각성체가 부여하는 힘 효과가 75% 감소한다. HP를 잃을 때마다 [DescArg1]의 실드와 임시 보강 1스택을 획득한다."
   },
   State_121738_Name = {
     Text = "이단의 격류"
   },
   State_121739_Desc = {
-    Text = "모든 깨어남체의 광기 상한이 50% 증가한다. 매 턴 종료 시, 모든 깨어남체의 광기 10을 차감하고, 자신은 최대 HP의 3%를 회복한다."
+    Text = "모든 각성체의 광기 상한이 50% 증가한다. 매 턴 종료 시, 모든 각성체의 광기 10을 차감하고, 자신은 최대 HP의 3%를 회복한다."
   },
   State_121739_Name = {
     Text = "공포의 격류"
@@ -1106,13 +1101,13 @@ local Text_State = readonly({
     Text = "기괴한 격류"
   },
   State_121797_Desc = {
-    Text = "가하는 모든 피해, 치유 및 보호막 효과가 10% 감소합니다. 상한 2층, 해제 불가. 치취의 마지막 시전자가 사망하면 피시전자의 모든 치취가 제거됩니다."
+    Text = "스택당 이번 전투에서 「명령 카드」, 「광기 폭발」이 주는 모든 피해, 치유 및 실드 효과를 10% 감소시키며, 최대 2스택까지 적용된다.\n<StatusApplier:> 처치 시 제거. 해제할 수 없다."
   },
   State_121797_Name = {
     Text = "<PVPLostSoulKeyWords:치취>"
   },
   State_121798_Desc = {
-    Text = "가하는 피해, 치유 및 방어막 효과가 [DescArg1]% 감소하며, 해제 불가. 최대 2스택.\n<StatusApplier:> 처치 후 제거됨."
+    Text = "「명령 카드」, 「광기 폭발」이 주는 피해, 치유 및 실드 효과가 [DescArg1]% 감소하며, 해제할 수 없다. 최대 2스택까지 적용된다.\n<StatusApplier:> 처치 시 제거."
   },
   State_121798_Name = {Text = "치취"},
   State_121799_Name = {
@@ -1124,18 +1119,16 @@ local Text_State = readonly({
   State_121850_Name = {
     Text = "골리아·지원"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:여파>: 카드 2장 뽑기"
   },
   State_121878_Name = {
     Text = "역전 저주 스토리 최초 선택"
   },
   State_122428_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_122428_Name = {
-    Text = "미깨어남"
-  },
+  State_122428_Name = {Text = "미각성"},
   State_122431_Desc = {
     Text = "무셰트가 방어되지 않은 피해를 입힐 때, <Monster_Fervor:임시 열광> 2스택을 획득한다."
   },
@@ -1167,7 +1160,7 @@ local Text_State = readonly({
     Text = "<Seal1:봉인>"
   },
   State_122636_Desc = {
-    Text = "매 턴 첫 번째로 사용하는 「스킬」의 피해, 치유 및 실타래드가 [StateArg1]% 증가한다."
+    Text = "매 턴 첫 번째로 사용하는 「스킬」의 피해, 치유 및 실드가 [StateArg1]% 증가한다."
   },
   State_122636_Name = {
     Text = "루비 브로치"
@@ -1181,7 +1174,7 @@ local Text_State = readonly({
   State_122654_Name = {
     Text = "매 턴 시작 및 행동 종료 시 빈 플레이어 덱을 리셋하려고 시도하며, 비어 있지 않으면 리셋하지 않는다.「개발 전용」"
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:재회 소원>"
   },
   State_122707_Desc = {
@@ -1229,16 +1222,16 @@ local Text_State = readonly({
     Text = "탐색 시작 후, 「카운트다운 순간: 5」 1장을 덱에 추가한다. 「카운트다운 순간: 5」: 사용 후 카드 1장을 드로우하고, 다음 「카운트다운 순간」을 버린 카드 더미에 섞어 넣는다. 「<DestructionKeywords:폐기>」. 「카운트다운 순간: 0」: 카드 3장을 드로우하고 행동력 3을 획득하며, <WeaponEffect_Num:[StateArg1]%> 확률로 「카운트다운 순간: 5」를 버린 카드 더미에 섞어 넣는다. 유지. 「<DestructionKeywords:폐기>」."
   },
   State_123520_Desc = {
-    Text = "팀 유일: 매 턴 처음으로 열쇠 지령을 발동한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 장착한 깨어남체의 「타격」 1장을 드로우한다."
+    Text = "팀 유일: 매 턴 처음으로 열쇠 지령을 발동한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 장착한 각성체의 「타격」 1장을 드로우한다."
   },
   State_123520_WeaponDesc = {
-    Text = "매 턴 처음으로 열쇠 지령을 발동한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 장착한 깨어남체의 「타격」 1장을 드로우한다."
+    Text = "매 턴 처음으로 열쇠 지령을 발동한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 장착한 각성체의 「타격」 1장을 드로우한다."
   },
   State_123521_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 광기 폭발과 추격 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 이번 턴에 임의의 깨어남체의 「타격」을 사용한 후, 장착한 깨어남체의 「타격」 피해가 장착한 깨어남체의 공격력의 <WeaponEffect_Num:[StateArg2]%>만큼 임시로 증가하며, 매 턴 최대 8회 발동된다."
+    Text = "팀 유일: 장착한 각성체의 광기 폭발과 추격 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 이번 턴에 임의의 각성체의 「타격」을 사용한 후, 장착한 각성체의 「타격」 피해가 장착한 각성체의 공격력의 <WeaponEffect_Num:[StateArg2]%>만큼 임시로 증가하며, 매 턴 최대 8회 발동된다."
   },
   State_123521_WeaponDesc = {
-    Text = "장착한 깨어남체의 광기 폭발과 추격 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 이번 턴에 임의의 깨어남체의 「타격」을 사용한 후, 장착한 깨어남체의 「타격」 피해가 임시로 <WeaponEffect_Num:[DescArg2]> 증가하며, 매 턴 최대 8회 발동된다."
+    Text = "장착한 각성체의 광기 폭발과 추격 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 이번 턴에 임의의 각성체의 「타격」을 사용한 후, 장착한 각성체의 「타격」 피해가 임시로 <WeaponEffect_Num:[DescArg2]> 증가하며, 매 턴 최대 8회 발동된다."
   },
   State_123810_Desc = {
     Text = "적의 현재 의도를 「행동 불가」로 대체한다."
@@ -1271,23 +1264,21 @@ local Text_State = readonly({
     Text = "극적인 만남"
   },
   State_124034_Desc = {
-    Text = "모든 깨어남체의 「타격」 피해가 [StateArg1] 증가하며, [Layer]턴 동안 지속된다."
+    Text = "모든 각성체의 「타격」 피해가 [StateArg1] 증가하며, [Layer]턴 동안 지속된다."
   },
   State_124034_Name = {
     Text = "샤이닝☆토네이도"
   },
   State_124037_Desc = {
-    Text = "무셰트의 피해 횟수가 1 증가하며, 모든 깨어남체의 「타격」 피해가 [StateArg1] 증가하고, [Layer]턴 동안 지속된다."
+    Text = "무셰트의 피해 횟수가 1 증가하며, 모든 각성체의 「타격」 피해가 [StateArg1] 증가하고, [Layer]턴 동안 지속된다."
   },
   State_124037_Name = {
     Text = "샤이닝☆토네이도"
   },
   State_124107_Desc = {
-    Text = "「별의 새싹」이 사망하면 모든 피해에 면역되고 깨어남하며, 최대 HP가 2배로 증가하고 남은 HP와 동일한 최대 HP를 추가로 획득한다. 깨어남 후 모든 부정 상태를 해제한다."
+    Text = "「별의 새싹」이 사망하면 모든 피해에 면역되고 각성하며, 최대 HP가 2배로 증가하고 남은 HP와 동일한 최대 HP를 추가로 획득한다. 각성 후 모든 부정 상태를 해제한다."
   },
-  State_124107_Name = {
-    Text = "미깨어남"
-  },
+  State_124107_Name = {Text = "미각성"},
   State_124108_Name = {
     Text = "경계 외의 소리 카운터"
   },
@@ -1298,17 +1289,15 @@ local Text_State = readonly({
     Text = "재생 포대기"
   },
   State_124111_Desc = {
-    Text = "죽음 저항의 HP 회복 효과가 25%로 증가한다. 적이 명령 카드를 1장 사용할 때마다, <PowerIconKeywords:힘>을 [DescArg1] 임시로 탈취한다."
+    Text = "죽음 저항의 HP 회복 효과가 25%로 증가한다. 적이 명령 카드를 1장 사용할 때마다, <PowerIconKeywords:힘>을 [DescArg1] 임시로 <TouquKeywords:탈취>한다."
   },
   State_124111_Name = {
     Text = "무한한 별빛"
   },
   State_124112_Desc = {
-    Text = "「노래자」가 사망하면 모든 피해에 면역되고 깨어남하며, 최대 HP가 2배로 증가하고 남은 HP와 동일한 최대 HP를 추가로 획득한다."
+    Text = "「노래자」가 사망하면 모든 피해에 면역되고 각성하며, 최대 HP가 2배로 증가하고 남은 HP와 동일한 최대 HP를 추가로 획득한다."
   },
-  State_124112_Name = {
-    Text = "미깨어남"
-  },
+  State_124112_Name = {Text = "미각성"},
   State_124113_Desc = {
     Text = "상대 턴 종료 시 손패를 버리지 않는다. 턴 종료 시 순서대로 <FragileIconKeywords:손상>, <WeaknessIconKeywords:허약>, <HeavyInjuryKeywords:중상>, <VulnerabilityIconKeywords:취약>을 2스택 부여한다."
   },
@@ -1343,61 +1332,61 @@ local Text_State = readonly({
     Text = "행성 여행자"
   },
   State_124277_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124277_Name = {
     Text = "출력값 2"
   },
   State_124278_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124278_Name = {
     Text = "출력값 4"
   },
   State_124279_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124279_Name = {
     Text = "출력값 5"
   },
   State_124280_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124280_Name = {
     Text = "출력값 1"
   },
   State_124282_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124282_Name = {
     Text = "출력값 7"
   },
   State_124283_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124283_Name = {
     Text = "출력값 8"
   },
   State_124284_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124284_Name = {
     Text = "출력값 9"
   },
   State_124285_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124285_Name = {
     Text = "출력값 10"
   },
   State_124286_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124286_Name = {
     Text = "출력값 6"
   },
   State_124287_Desc = {
-    Text = "실타래행 과정의 중간값을 가시화한다."
+    Text = "실행 과정의 중간값을 가시화한다."
   },
   State_124287_Name = {
     Text = "출력값 3"
@@ -1415,7 +1404,7 @@ local Text_State = readonly({
     Text = "감청 테스트 2"
   },
   State_124748_Desc = {
-    Text = "적이 <BurningKeywords:연소> 카드를 사용할 때, 자신에게 <MonsterExFlameKeywords:폭염> 1스택을 부여하지만, <PowerIconKeywords:힘>이 [DescArg1] 임시로 감소한다."
+    Text = "적이 <BurningKeywords:연소> 카드를 사용할 때, 자신에게 <MonsterExFlameKeywords:폭염> 1스택을 부여하지만, <ExhaustionIconKeywords:힘>이 [DescArg1] 임시로 감소한다."
   },
   State_124748_Name = {
     Text = "꺼지지 않는 불꽃"
@@ -1490,17 +1479,17 @@ local Text_State = readonly({
     Text = "감청 테스트 9"
   },
   State_124886_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착한 깨어남체의 스킬 카드를 사용한 후, [StateArg1]장의 카드를 드로우하며, 다른 깨어남체의 카드를 우선적으로 드로우한다. 매 턴 최대 1회 발동한다."
+    Text = "<PVPWeaponKeywords:명륜>: 장착한 각성체의 스킬 카드를 사용한 후, [StateArg1]장의 카드를 드로우하며, 다른 각성체의 카드를 우선적으로 드로우한다. 매 턴 최대 1회 발동한다."
   },
   State_124886_Name = {
     Text = "숙명의 물레"
   },
   State_124887_Desc = {
-    Text = "해당 깨어남체의 「짜기」 피해 횟수가 [Layer] 증가합니다."
+    Text = "해당 각성체의 「짜기」 피해 횟수가 [Layer] 증가합니다."
   },
   State_124887_Name = {Text = "직조"},
   State_124888_Desc = {
-    Text = "카드를 사용할 때마다 적의 손에 있는 무작위 「스킬」로 변화하며, 그 행동력 소모를 -2 합니다."
+    Text = "카드를 사용할 때마다 적의 손에 있는 무작위 「스킬」로 변화하며, 해당 스킬의 행동력 소모가 1 감소한다."
   },
   State_124888_Name = {
     Text = "<CardKeyWord:예언>"
@@ -1511,7 +1500,7 @@ local Text_State = readonly({
   State_124890_Name = {
     Text = "영원한 직조의 그물"
   },
-  State_124892_Name = {
+  State_124892_Desc = {
     Text = "<CardKeyWord:예언>"
   },
   State_124916_Desc = {
@@ -1545,32 +1534,28 @@ local Text_State = readonly({
     Text = "<PVPEternalDimensionKeyWords:운명, 이로써 고하노라>"
   },
   State_125002_Name = {
-    Text = "상태@일반 플레이어 버림 단계 후 실타래드값 감청"
+    Text = "상태@일반 플레이어 버림 단계 후 실드값 감청"
   },
-  State_125003_Name = {
-    Text = "실타래드값"
-  },
+  State_125003_Name = {Text = "실드값"},
   State_125004_Name = {
-    Text = "상태@일반 플레이어 실타래드 카운터 적용"
+    Text = "상태@일반 플레이어 실드 카운터 적용"
   },
   State_125472_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 <HPAndShieldMax:HP와 방어막가 가장 높은> 적에게 [StateArg1] 스택 <PVPLostSoulKeyWords:도취>를 부여합니다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후, <HPAndShieldMax:HP와 실드가 가장 높은> 적에게 [StateArg1]스택의 <PVPLostSoulKeyWords:치취>를 부여한다."
   },
   State_125472_Name = {
     Text = "목련의 미끼"
   },
   State_125486_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 다른 아군이 「광기 폭발」한 후, 손에 있는 장착한 깨어남체의 모든 「스킬」의 행동력 소모가 [StateArg1] 감소한다."
+    Text = "<PVPWeaponKeywords:명륜>: 다른 아군이 「광기 폭발」한 후, 손에 있는 장착한 각성체의 모든 「스킬」의 행동력 소모가 [StateArg1] 감소한다."
   },
   State_125486_Name = {
     Text = "부질없는 찡그림"
   },
   State_125925_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_125925_Name = {
-    Text = "미깨어남"
-  },
+  State_125925_Name = {Text = "미각성"},
   State_125926_Name = {
     Text = "상태@몬스터 타비 의도 전환 플레이어 감청"
   },
@@ -1581,7 +1566,7 @@ local Text_State = readonly({
     Text = "네 날개 돋기"
   },
   State_125928_Desc = {
-    Text = "명령 카드를 사용한 후, 해당 깨어남체의 광기 폭발과 모든 명령 카드를 2턴간 봉인한다."
+    Text = "명령 카드를 사용한 후, 해당 각성체의 광기 폭발과 모든 카드를 2턴간 봉인한다."
   },
   State_125928_Name = {
     Text = "시공을 가르는 날개"
@@ -1599,7 +1584,7 @@ local Text_State = readonly({
     Text = "두 날개의 맥동"
   },
   State_125934_Desc = {
-    Text = "행동력을 소모할 때 획득하는 은열쇠 에너지가 50% 감소한다. 타비가 방어되지 않은 피해를 입힌 후, 「<DerivativeCardKeywords_131:진·윤회 역설>」 1장을 손에 넣는다."
+    Text = "행동력을 소모할 때, 획득하는 은열쇠 에너지가 50% 감소한다. 타비가 방어되지 않은 피해를 입힌 후, 「<DerivativeCardKeywords_131:진·윤회 역설>」 1장을 손에 넣는다."
   },
   State_125934_Name = {
     Text = "은열쇠의 문"
@@ -1609,7 +1594,7 @@ local Text_State = readonly({
     Text = "뽑았을 때 자신에게 1턴간 허약을 부여한다. 사용 시 모든 적에게 1턴간 허약을 부여한다. 판매 불가."
   },
   State_125937_Desc = {
-    Text = "명령 카드를 사용한 후, 해당 깨어남체의 광기 폭발과 모든 명령 카드를 2턴간 봉인한다."
+    Text = "명령 카드를 사용한 후, 해당 각성체의 광기 폭발과 모든 카드를 2턴간 봉인한다."
   },
   State_125937_Name = {
     Text = "시공을 가르는 날개"
@@ -1621,10 +1606,10 @@ local Text_State = readonly({
     Text = "은열쇠의 문"
   },
   State_126010_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 잠금 중독 및 중독 발동 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 혈육 계역 자동 회복되는 <EmbryoFusionIconKeywords:배아 융합>이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 깨어남체가 매 턴 처음으로 「공진」을 발동할 때 다른 깨어남체들이 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 주는 잠금 중독 및 중독 발동 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 혈육 계역 자동 회복되는 <EmbryoFusionIconKeywords:배아 융합>이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 각성체가 매 턴 처음으로 「공진」을 발동할 때 다른 각성체들이 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_126010_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 잠금 중독 및 중독 발동 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 혈육 계역 자동 회복되는 <EmbryoFusionIconKeywords:배아 융합>이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 깨어남체가 매 턴 처음으로 「공진」을 발동할 때 다른 깨어남체들이 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "장착한 각성체가 주는 잠금 중독 및 중독 발동 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 혈육 계역 자동 회복되는 <EmbryoFusionIconKeywords:배아 융합>이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 각성체가 매 턴 처음으로 「공진」을 발동할 때 다른 각성체들이 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_126463_Name = {
     Text = "상태@몬스터 리즈 유혹의 불꽃 피해 감청"
@@ -1645,11 +1630,9 @@ local Text_State = readonly({
     Text = "불멸 녹염"
   },
   State_126467_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작하며, 「고통의 춤」에 부정 상태를 해제하는 능력을 부여한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작하며, 「고통의 춤」에 부정 상태를 해제하는 능력을 부여한다."
   },
-  State_126467_Name = {
-    Text = "미깨어남"
-  },
+  State_126467_Name = {Text = "미각성"},
   State_126468_Name = {
     Text = "상태@몬스터 리즈 비취 영상 관리"
   },
@@ -1675,19 +1658,19 @@ local Text_State = readonly({
     Text = "안개에 묶인 맹세"
   },
   State_126568_Desc = {
-    Text = "깨어남체가 능동 피해를 줄 때마다, 촉수 1개로 대상을 공격하여 [Layer]%의 촉수 피해를 입힌다."
+    Text = "각성체가 능동 피해를 줄 때마다, 촉수 1개로 대상을 공격하여 [Layer]%의 촉수 피해를 입힌다."
   },
   State_126568_Name = {
     Text = "노도의 광란"
   },
   State_126569_Desc = {
-    Text = "깨어남체가 능동 피해를 줄 때마다, 촉수 1개로 대상을 공격하여 50%의 촉수 피해를 입힌다."
+    Text = "각성체가 능동 피해를 줄 때마다, 촉수 1개로 대상을 공격하여 50%의 촉수 피해를 입힌다."
   },
   State_126569_Name = {
     Text = "노도의 광란"
   },
   State_126643_Desc = {
-    Text = "본 상태의 MaxLayer=1. 출처 깨어남체: [DescArg1]"
+    Text = "본 상태의 MaxLayer=1. 출처 각성체: [DescArg1]"
   },
   State_126643_Name = {
     Text = "제한 1스택"
@@ -1715,10 +1698,10 @@ local Text_State = readonly({
     Text = "몬스터 추격시키기"
   },
   State_126653_Desc = {
-    Text = "획득 후, 위치 1의 깨어남체에게 후속 행동을 추가하여 해당 깨어남체의 타격 카드를 사용하게 한다."
+    Text = "획득 후, 위치 1의 각성체에게 후속 행동을 추가하여 해당 각성체의 타격 카드를 사용하게 한다."
   },
   State_126653_Name = {
-    Text = "깨어남체 추격시키기"
+    Text = "각성체 추격시키기"
   },
   State_126654_Desc = {
     Text = "지명 감지가 발동될 때, 카운트를 1회 출력한다."
@@ -1754,10 +1737,10 @@ local Text_State = readonly({
     Text = "고래 도약의 모든 피해 횟수가 1 증가한다."
   },
   State_126776_Desc = {
-    Text = "스택당 받는 잠금 중독이 5% 증가하며, 주는 피해가 [DescArg1]% 감소한다. 최대 [DescArg2]스택까지 중첩된다."
+    Text = "스택당 받는 고정 중독이 5% 증가하며, 주는 피해가 [DescArg1]% 감소한다. 최대 [DescArg2]스택까지 중첩된다."
   },
   State_126776_Name = {
-    Text = "<WitherKeywords:치취>"
+    Text = "<WitherKeywords:도취>"
   },
   State_126783_Name = {
     Text = "임시 폐기"
@@ -1767,13 +1750,13 @@ local Text_State = readonly({
   },
   State_126784_Name = {Text = "치취"},
   State_126785_Desc = {
-    Text = "다른 깨어남체가 누적 X장의 명령 카드를 사용한 경우, 사용 후 후속 효과가 발동된다. 자신의 명령 카드를 사용하거나 턴 종료 후 자신의 공진 카운트가 초기화된다."
+    Text = "다른 각성체가 누적 X장의 명령 카드를 사용한 경우, 사용 후 후속 효과가 발동된다. 자신의 명령 카드를 사용하거나 턴 종료 후 자신의 공진 카운트가 초기화된다."
   },
   State_126785_Name = {
     Text = "<ResonanceKeywords:공진 X>"
   },
   State_126789_Desc = {
-    Text = "모든 적에게 <WitherKeywords:치취> 2스택을 부여한다."
+    Text = "전체 적에게 <WitherKeywords:도취> 2스택을 부여한다."
   },
   State_126789_Name = {
     Text = "<WitherKeywords1:상약>"
@@ -1794,7 +1777,7 @@ local Text_State = readonly({
     Text = "상태@운명 초차원 순수 표식"
   },
   State_126895_Desc = {
-    Text = "이 카드가 가하는 피해, 고정 힘과 촉수 데미지 증가, 고정 중독, 고정 반격의 최종 효과가 [DescArg1]% 증가하고, 가하는 고정 방어막, 고정 HP 회복, 힘 감소 효과가 [DescArg2]% 증가합니다. 「특이점 비콘」을 가진 카드는 더 이상 「초차원 공간」에 복사될 수 없습니다."
+    Text = "이 카드가 주는 피해, 힘, 촉수 피해, 잠금 중독, 잠금 반격의 최종 효과가 [DescArg1]% 증가하며, 주는 실드, HP 회복, 힘 감소 효과가 [DescArg2]% 증가한다. 「특이점 비콘」을 보유한 카드는 더 이상 「초차원 공간」에 복사될 수 없다."
   },
   State_126895_Name = {
     Text = "<SingularityKeywords:특이점 비콘 [DescArg2]>"
@@ -1812,31 +1795,31 @@ local Text_State = readonly({
     Text = "상태@초차원 공간 초거리 표식"
   },
   State_126927_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 잠금 중독 및 중독 발동 효과가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 매 턴 처음으로 「공진」을 발동할 때 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 주는 잠금 중독 및 중독 발동 효과가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 매 턴 처음으로 「공진」을 발동할 때 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다."
   },
   State_126927_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 잠금 중독 및 중독 발동 효과가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 매 턴 처음으로 「공진」을 발동할 때 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다."
+    Text = "장착한 각성체가 주는 잠금 중독 및 중독 발동 효과가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 매 턴 처음으로 「공진」을 발동할 때 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다."
   },
   State_126990_Name = {
     Text = "<IntoxicationColour:중독>"
   },
   State_127108_Desc = {
-    Text = "모든 적에게 <WitherKeywords:치취> 5스택을 부여한다."
+    Text = "전체 적에게 <WitherKeywords:도취> 5스택을 부여한다."
   },
   State_127108_Name = {
     Text = "<WitherKeywords3:상약>"
   },
   State_127109_Desc = {
-    Text = "모든 적의 <WitherKeywords:도취>를 제거하며, 1스택 제거할 때마다 체력의 20%에 해당하는 진홍빛 용광로를 쌓고, 대상 최대 HP의 [DescArg1]% <FixedDamage:순수 피해>를 가하며 40% 중독을 발동합니다."
+    Text = "모든 적의 <WitherKeywords:도취>를 제거하고, 1스택을 제거할 때마다 체력의 15%만큼 진홍빛 용광로를 적립하며, 대상 최대 HP의 [DescArg1]%에 해당하는 <FixedDamage:순수 피해>를 주고 중독 40%를 발동시킨다."
   },
   State_127109_Name = {
     Text = "<WitherKeywords4:탈백>"
   },
   State_127176_Desc = {
-    Text = "스택당 받는 잠금 중독이 5% 증가하며, 주는 피해가 [DescArg1]% 감소한다. 최대 [DescArg2]스택까지 중첩된다."
+    Text = "스택당 받는 고정 중독이 5% 증가하며, 주는 피해가 [DescArg1]% 감소한다. 최대 [DescArg2]스택까지 중첩된다."
   },
   State_127176_Name = {
-    Text = "<WitherKeywords0:치취>"
+    Text = "<WitherKeywords0:도취>"
   },
   State_127264_Desc = {
     Text = "이 카드를 사용할 때, 「각자」는 <MonsterTimeBeacon:회귀> 1스택을 획득한다. 이 카드를 버릴 경우, 「각자」는 <MonsterTimeBeacon:회귀> 1스택을 잃는다."
@@ -1845,11 +1828,9 @@ local Text_State = readonly({
     Text = "<MonsterSightUnbound:초월의 눈>"
   },
   State_127266_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_127266_Name = {
-    Text = "미깨어남"
-  },
+  State_127266_Name = {Text = "미각성"},
   State_127267_Desc = {
     Text = "턴 종료 후, <MonsterTimeBeacon:회귀> 1스택을 획득한다."
   },
@@ -1869,10 +1850,10 @@ local Text_State = readonly({
     Text = "<WhiteWord:회전>"
   },
   State_127275_Desc = {
-    Text = "스택당 받는 잠금 중독이 5% 증가하며, 주는 피해가 [DescArg1]% 감소한다. 최대 [DescArg2]스택까지 중첩된다."
+    Text = "스택당 받는 고정 중독이 5% 증가하며, 주는 피해가 [DescArg1]% 감소한다. 최대 [DescArg2]스택까지 중첩된다."
   },
   State_127275_Name = {
-    Text = "<WitherKeywords:치취>"
+    Text = "<WitherKeywords:도취>"
   },
   State_127276_Desc = {
     Text = "이 카드를 사용할 때, 「각자」는 <MonsterTimeBeacon:회귀> 1스택을 획득한다. 이 카드를 버릴 경우, 「각자」는 <MonsterTimeBeacon:회귀> 1스택을 잃는다."
@@ -1881,7 +1862,7 @@ local Text_State = readonly({
     Text = "<MonsterSightUnbound:초월의 눈>"
   },
   State_127312_Desc = {
-    Text = "깨어남체의 인격 심화가 +12에 도달하면 「최종 법칙」이 활성화되며, 활성화 후 일부 고유한 효과를 획득할 수 있다."
+    Text = "각성체의 인격 심화가 +12에 도달하면 「최종 법칙」이 활성화되며, 활성화 후 일부 고유한 효과를 획득할 수 있다."
   },
   State_127312_Name = {
     Text = "<UltraPotencyKeywords:최종 법칙>"
@@ -1899,22 +1880,22 @@ local Text_State = readonly({
     Text = "적이 비명령 카드를 사용한 후, 모든 아군이 [DescArg1]스택의 <PowerIconKeywords:힘>을 획득한다. 옛날 잔재가 파괴된 후 효과가 사라진다."
   },
   State_127708_Name = {
-    Text = "혼란의 실타래"
+    Text = "혼란의 실"
   },
   State_127709_Name = {
-    Text = "검은 실타래 플레이어 상태"
+    Text = "검은 실 플레이어 상태"
   },
   State_127710_Name = {
-    Text = "검은 실타래 발동"
+    Text = "검은 실 발동"
   },
   State_128026_Name = {
-    Text = "흰 실타래 플레이어 상태"
+    Text = "흰 실 플레이어 상태"
   },
   State_128027_Desc = {
     Text = "적이 명령 카드를 사용한 후, 모든 아군이 [DescArg1]스택의 임시 <ReinforcePVEKeywords:보강>을 획득한다. 옛날 잔재가 파괴된 후 효과가 사라진다."
   },
   State_128027_Name = {
-    Text = "율법의 실타래"
+    Text = "율법의 실"
   },
   State_128028_Desc = {
     Text = "카드가 조작되었습니다! 사용 후 <FixedDamage:순수 피해>를 받으며, <BrokenCard:암중 파괴> 스택이 절반으로 줄어듭니다."
@@ -1926,7 +1907,7 @@ local Text_State = readonly({
     Text = "카드를 사용한 후 [StateArg1]의 피해를 받는다."
   },
   State_128029_Name = {
-    Text = "흰 실타래 발동"
+    Text = "흰 실 발동"
   },
   State_128067_Name = {
     Text = "상태@냉거미 시녀 잔여 감청"
@@ -1965,7 +1946,7 @@ local Text_State = readonly({
     Text = "백색 윤회 플레이어 상태"
   },
   State_128245_Desc = {
-    Text = "턴 시작 시 초기화된다. 10스택에 도달하면, 다음에 카드를 사용한 후 즉시 행동하여 <Chapter5_Monster_Fervor2:열광>을 제거하고, 의도를 <FragileIconKeywords:손상>을 부여하며 <BrokenCard:암중 파괴>를 무작위로 부여하는 「붕괴의 실타래」로 전환한다."
+    Text = "턴 시작 시 초기화된다. 10스택에 도달하면, 다음에 카드를 사용한 후 즉시 행동하여 <Chapter5_Monster_Fervor2:열광>을 제거하고, 의도를 <FragileIconKeywords:손상>을 부여하며 <BrokenCard:암중 파괴>를 무작위로 부여하는 「붕괴의 실」로 전환한다."
   },
   State_128245_Name = {
     Text = "임시 열광"
@@ -2022,7 +2003,7 @@ local Text_State = readonly({
     Text = "만면 동조"
   },
   State_128646_Name = {
-    Text = "상태@혼란된 운명 실타래격 강타 카드 사용 검사"
+    Text = "상태@혼란된 운명 실격 강타 카드 사용 검사"
   },
   State_128648_Desc = {
     Text = "다음 턴 시작 시까지, 명령 카드를 1장 사용할 때마다 [DescArg1]의 임시 <PowerIconKeywords:힘>을 획득한다."
@@ -2079,7 +2060,7 @@ local Text_State = readonly({
     Text = "팀 유니크: 장착자가 각성체 「회귀·라모나」인 경우, 다른 각성체가 탐색 스테이지에서 획득하는 동조율이 <WeaponEffect_Num:[StateArg1]%> 증가하지만, 자신은 동조율을 획득하지 않습니다."
   },
   State_129650_WeaponDesc = {
-    Text = "장착한 깨어남체가 깨어남체 「순행·라모나」일 경우, 스테이지 완료 시 다른 깨어남체들이 획득하는 동조율이 <WeaponEffect_Num:[StateArg1]%> 증가하지만, 자신은 동조율을 획득하지 않는다."
+    Text = "장착한 각성체가 각성체 「순행·라모나」일 경우, 스테이지 완료 시 다른 각성체들이 획득하는 동조율이 <WeaponEffect_Num:[StateArg1]%> 증가하지만, 자신은 동조율을 획득하지 않는다."
   },
   State_129761_Desc = {
     Text = "플레이어의 게임 내 성장 강도 인터페이스의 반환값을 수정하며, 1스택당 1%씩 증가한다."
@@ -2088,13 +2069,11 @@ local Text_State = readonly({
     Text = "게임 내 성장 강도 수정"
   },
   State_129845_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_129845_Name = {
-    Text = "미깨어남"
-  },
+  State_129845_Name = {Text = "미각성"},
   State_129846_Name = {
-    Text = "끊긴 실타래의 진동 카운터"
+    Text = "끊긴 실의 진동 카운터"
   },
   State_129848_Desc = {
     Text = "[DescArg1]장의 카드가 차원 균열을 떠날 때마다 <BrokenCard:암중 파괴> [DescArg2]스택을 부여한다."
@@ -2106,30 +2085,28 @@ local Text_State = readonly({
     Text = "매 턴 적이 사용한 첫 번째 명령 카드의 복사본을 차원 균열에 넣는다. 카드가 차원 균열에 들어가면 <DepleteIconKeywords:소모>를 부여한다. 매 턴 최초로 열쇠 지령을 사용하면 가장 왼쪽의 카드를 꺼내 덱 맨 위에 놓는다."
   },
   State_129849_Name = {
-    Text = "운명의 실타래 조종"
+    Text = "운명의 실 조종"
   },
   State_129850_Desc = {
     Text = "차원 균열에 명령 카드가 1장 있을 때마다 플레이어의 손패 상한이 1 감소한다. 차원 균열이 가득 차 있다면, 다음에 카드를 사용할 때 「영원의 직조」가 즉시 행동하고, 행동 후 차원 균열을 비우며 의도를 「운명을 초월하는 비가」로 조정한다."
   },
   State_129850_Name = {
-    Text = "끊긴 실타래의 진동"
+    Text = "끊긴 실의 진동"
   },
   State_129854_Desc = {
     Text = "차원 균열에 명령 카드가 1장 있을 때마다, 플레이어의 손패 상한이 1 감소한다. 차원 균열이 가득 차 있다면, 다음에 카드를 사용할 때 「영원의 그물」이 즉시 행동하고, 행동 후 차원 균열을 비우며 의도를 「운명, 이로써 고하노라」로 조정한다."
   },
   State_129854_Name = {
-    Text = "끊긴 실타래의 진동"
+    Text = "끊긴 실의 진동"
   },
   State_129864_Desc = {
     Text = "카드를 사용할 때마다 「졸음」 1스택을 제거한다. 턴 시작 시 12스택의 「졸음」으로 회복된다."
   },
   State_129864_Name = {Text = "진노"},
   State_129865_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_129865_Name = {
-    Text = "미깨어남"
-  },
+  State_129865_Name = {Text = "미각성"},
   State_129872_Desc = {
     Text = "임시 변수."
   },
@@ -2155,19 +2132,16 @@ local Text_State = readonly({
     Text = "마리오네트"
   },
   State_130387_Desc = {
-    Text = "「마리오네트」가 소모된 후, 이후 매 턴 첫 번째 명령 카드가 추가로 2회 발동한다. 보스전일 경우, 모든 깨어남체가 광기 50을 획득하고 은열쇠 에너지 1000을 획득한다."
+    Text = "「마리오네트」가 소모된 후, 이후 매 턴 첫 번째 명령 카드가 추가로 2회 발동한다. 보스전일 경우, 모든 각성체가 광기 50을 획득하고 은열쇠 에너지 1000을 획득한다."
   },
   State_130387_Name = {
     Text = "운명의 장례식"
   },
-  State_130388_Name = {
-    Text = "<RetainIconKeywords:유지>: 은열쇠 에너지 [DescArg1]pt 획득"
+  State_130388_Desc = {
+    Text = "<RetainIconKeywords:보존>: 은열쇠 에너지 [DescArg1]pt 획득"
   },
   State_130389_Desc = {
-    Text = "사용 후 모든 깨어남체가 [DescArg1]의 광기를 획득한다."
-  },
-  State_130389_Name = {
-    Text = "사용 후 모든 깨어남체가 광기 [DescArg1]pt 획득"
+    Text = "사용 후 모든 각성체가 [DescArg1]의 광기를 획득한다."
   },
   State_130390_Desc = {
     Text = "행동력 상한과 손패 상한이 1 증가한다."
@@ -2182,7 +2156,7 @@ local Text_State = readonly({
     Text = "불결한 여운"
   },
   State_130490_Desc = {
-    Text = "이 카드가 주는 피해, 실타래드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
+    Text = "이 카드가 주는 피해, 실드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
   },
   State_130490_Name = {
     Text = "특이점 비콘 α"
@@ -2218,7 +2192,7 @@ local Text_State = readonly({
     Text = "도박의 지혜"
   },
   State_131046_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 자신이 <Block:[Block:StateArg1]> 방어막과 <DelayKeywords:지연>: <Energy:[Energy:StateArg2]> 광기를 획득합니다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 자신이 <Block:[Block:StateArg1]>의 실드와 <DelayKeywords:지연>: <Energy:[Energy:StateArg2]>의 광기를 획득한다."
   },
   State_131046_Name = {
     Text = "아득한 에덴동산"
@@ -2230,23 +2204,23 @@ local Text_State = readonly({
     Text = "이중 발사 열쇠 지령"
   },
   State_131048_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 매 턴 첫 번째로 「스킬」 사용 후 <HPAndShieldMin:HP와 방어막가 가장 낮은> 적에게 <Damage:[Damage:StateArg1]> 피해를 줍니다."
+    Text = "<PVPWeaponKeywords:명륜>: 매 턴 처음으로 「스킬」을 사용한 후, <HPAndShieldMin:HP와 실드가 가장 낮은> 적에게 <Damage:[Damage:StateArg1]>의 피해를 준다."
   },
   State_131048_Name = {
     Text = "갇힌 광기"
   },
   State_131055_Desc = {
-    Text = "매 턴 드로우 수가 1 감소한다. 모든 깨어남체가 주는 실타래드와 HP 회복이 20% 증가한다."
+    Text = "매 턴 드로우 수가 1 감소한다. 모든 각성체가 주는 실드와 HP 회복이 20% 증가한다."
   },
   State_131055_Name = {Text = "털 정리"},
   State_131056_Desc = {
-    Text = "HP를 잃은 후, 잃은 HP와 동일한 양의 지연 광기를 실타래드로 전환한다."
+    Text = "HP를 잃은 후, 잃은 HP와 동일한 양의 지연 광기를 실드로 전환한다."
   },
   State_131056_Name = {
-    Text = "소용돌이 실타래드"
+    Text = "소용돌이 실드"
   },
   State_131058_Desc = {
-    Text = "모든 깨어남체의 기본 광기가 10 증가한다. 광기 폭발을 발동한 후 행동력 1을 획득하며, 각 깨어남체는 1턴에 1회만 발동할 수 있다."
+    Text = "모든 각성체의 기본 광기가 10 증가한다. 광기 폭발을 발동한 후 행동력 1을 획득하며, 각 각성체는 1턴에 1회만 발동할 수 있다."
   },
   State_131058_Name = {
     Text = "부비부비"
@@ -2261,20 +2235,20 @@ local Text_State = readonly({
     Text = "간식 먹이기"
   },
   State_131064_Desc = {
-    Text = "광기 폭발을 발동한 후 행동력 1을 획득하며, 각 깨어남체는 1턴에 1회만 발동할 수 있다."
+    Text = "광기 폭발을 발동한 후 행동력 1을 획득하며, 각 각성체는 1턴에 1회만 발동할 수 있다."
   },
   State_131064_Name = {
     Text = "부비부비"
   },
   State_131069_Desc = {
-    Text = "모든 깨어남체가 주는 실타래드와 HP 회복이 20% 증가한다."
+    Text = "모든 각성체가 주는 실드와 HP 회복이 20% 증가한다."
   },
   State_131069_Name = {Text = "털 정리"},
   State_131073_Desc = {
-    Text = "팀 유일: 전투 시작 시 기본 광기의 <WeaponEffect_Num:[StateArg1]%>만큼 광기를 획득한다. 장착한 깨어남체의 광기 폭발 최종 피해가 증가하며, 그 증가량은 기본 광기의 <WeaponEffect_Num:[StateArg2]%>이다. 「노도」 자세로 전환할 때, 현재 영역 숙련의 <WeaponEffect_Num:[StateArg3]%>만큼 임시 영역 숙련을 획득한다. 3턴 쿨다운."
+    Text = "팀 유일: 전투 시작 시 기본 광기의 <WeaponEffect_Num:[StateArg1]%>만큼 광기를 획득한다. 장착한 각성체의 광기 폭발 최종 피해가 증가하며, 그 증가량은 기본 광기의 <WeaponEffect_Num:[StateArg2]%>이다. 「노도」 자세로 전환할 때, 현재 영역 숙련의 <WeaponEffect_Num:[StateArg3]%>만큼 임시 영역 숙련을 획득한다. 3턴 쿨다운."
   },
   State_131073_WeaponDesc = {
-    Text = "전투 시작 시 [DescArg1]의 광기를 획득한다. 장착한 깨어남체의 광기 폭발 최종 피해가 [DescArg2]% 증가한다. 「노도」 자세로 전환할 때, [DescArg3]의 임시 영역 숙련을 획득한다. 3턴 쿨다운(현재 남은 [DescArg4]턴)."
+    Text = "전투 시작 시 [DescArg1]의 광기를 획득한다. 장착한 각성체의 광기 폭발 최종 피해가 [DescArg2]% 증가한다. 「노도」 자세로 전환할 때, [DescArg3]의 임시 영역 숙련을 획득한다. 3턴 쿨다운(현재 남은 [DescArg4]턴)."
   },
   State_131078_Desc = {
     Text = "매 턴 최초로 사용하는 열쇠 지령이 2회 발동된다."
@@ -2322,13 +2296,13 @@ local Text_State = readonly({
     Text = "인지 장애"
   },
   State_131242_Desc = {
-    Text = "이 카드가 주는 피해, 실타래드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
+    Text = "이 카드가 주는 피해, 실드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
   },
   State_131242_Name = {
     Text = "특이점 비콘 β"
   },
   State_131258_Desc = {
-    Text = "물레의 실타래을 돌려 잘못된 운명을 교란한다. 열쇠 명령을 해제하거나 「운명의 파편」 카드를 사용한 후 1단계 제거되며, 모두 제거되면 아라크네가 「운명의 실타래, 제자리로」 추격을 발동하여 막대한 피해를 입힌다. 3회 해제 후 적의 「천사의 고치」를 완전히 파괴한다!"
+    Text = "방적기의 실을 돌려 잘못된 운명을 교란한다. 은열쇠를 해제하거나 「운명 파편」 카드를 사용한 후 1층 제거, 전부 제거되면 아라크네가 「제자리의 운명의 실」 추격을 발동하여 대량의 피해를 입힌다. 3회 발동 후 적의 「실타래 고치」를 완전히 파괴한다!"
   },
   State_131258_Name = {
     Text = "명망 교란"
@@ -2337,7 +2311,7 @@ local Text_State = readonly({
     Text = "파멸 극장"
   },
   State_131351_Desc = {
-    Text = "다른 깨어남체가 광기 폭발을 발동한 후 1스택을 소모하고, 모스가 「소용돌이! 흐름! 탄!」을 발사하여 추격한다."
+    Text = "다른 각성체가 광기 폭발을 발동한 후 1스택을 소모하고, 모스가 「소용돌이! 흐름! 탄!」을 발사하여 추격한다."
   },
   State_131351_Name = {
     Text = "소용돌이 장전"
@@ -2349,13 +2323,13 @@ local Text_State = readonly({
     Text = "마리오네트"
   },
   State_131637_Desc = {
-    Text = "사망 후 즉시 무작위 「심연옥 거미 떼」 또는 「냉거미 떼」를 소환하여 해당 대상의 「군집 효과」를 1단계 감소시킨다."
+    Text = "사망 후 즉시 무작위 「심연옥 거미 떼」 또는 「냉거미 떼」를 소환하여 해당 대상의 「군집 효과」를 1단계 감소시킨다. 예비"
   },
   State_131637_Name = {
     Text = "군집 효과"
   },
   State_131638_Desc = {
-    Text = "사망 후 즉시 무작위 「파상 모체」 또는 「속박사 모체」를 소환하여 해당 대상의 「군집 효과」를 1단계 감소시킨다."
+    Text = "사망 후 즉시 무작위 「파상 모체」 또는 「속박사 모체」를 소환하여 해당 대상의 「군집 효과」를 1단계 감소시킨다. 예비"
   },
   State_131638_Name = {
     Text = "군집 효과"
@@ -2367,7 +2341,7 @@ local Text_State = readonly({
     Text = "「노도」 자세로 전환할 때, [DescArg2]의 임시 영역 숙련을 획득한다. 3턴 쿨다운(현재 남은 [DescArg1]턴)."
   },
   State_131657_Desc = {
-    Text = "다른 깨어남체가 광기 폭발을 발동한 후 1스택을 소모하고, 모스가 「소용돌이! 흐름! 탄!」을 발사하여 추격한다."
+    Text = "다른 각성체가 광기 폭발을 발동한 후 1스택을 소모하고, 모스가 「소용돌이! 흐름! 탄!」을 발사하여 추격한다."
   },
   State_131657_Name = {
     Text = "<WhirlpoolKeywords:소용돌이 장전>"
@@ -2391,10 +2365,10 @@ local Text_State = readonly({
     Text = "모스크스! 대! 폭! 발!"
   },
   State_131749_Desc = {
-    Text = "팀 유일: 탐색 시작 후, 「도박의 지혜」 1장을 덱에 섞어 넣는다. 「도박의 지혜」: 행동력 1을 소모한다. 손에 있는 모든 명령 카드를 무작위로 덱에 섞어 넣으며, 섞인 명령 카드는 다음에 사용할 때 <WeaponEffect_Num:[StateArg1]%> 확률로 1회 추가 발동한다. 또한 명령 카드 1장을 섞어 넣을 때마다 모든 깨어남체가 광기 2를 획득한다. <RetainIconKeywords:유지>. <DepleteIconKeywords:소모>. <GuyouKeywords:고유>."
+    Text = "팀 유일: 탐색 시작 후, 「도박의 지혜」 1장을 덱에 섞어 넣는다. 「도박의 지혜」: 행동력 1을 소모한다. 손에 있는 모든 명령 카드를 무작위로 덱에 섞어 넣으며, 섞인 명령 카드는 다음에 사용할 때 <WeaponEffect_Num:[StateArg1]%> 확률로 1회 추가 발동한다. 또한 명령 카드 1장을 섞어 넣을 때마다 모든 각성체가 광기 2를 획득한다. <RetainIconKeywords:유지>. <DepleteIconKeywords:소모>. <GuyouKeywords:고유>."
   },
   State_131749_WeaponDesc = {
-    Text = "탐색 시작 후, 「도박의 지혜」 1장을 덱에 섞어 넣는다. 「도박의 지혜」: 행동력 1을 소모한다. 손에 있는 모든 명령 카드를 무작위로 덱에 섞어 넣으며, 섞인 명령 카드는 다음에 사용할 때 <WeaponEffect_Num:[StateArg1]%> 확률로 1회 추가 발동한다. 또한 명령 카드 1장을 섞어 넣을 때마다 모든 깨어남체가 광기 2를 획득한다. <RetainIconKeywords:유지>. <DepleteIconKeywords:소모>. <GuyouKeywords:고유>."
+    Text = "탐색 시작 후, 「도박의 지혜」 1장을 덱에 섞어 넣는다. 「도박의 지혜」: 행동력 1을 소모한다. 손에 있는 모든 명령 카드를 무작위로 덱에 섞어 넣으며, 섞인 명령 카드는 다음에 사용할 때 <WeaponEffect_Num:[StateArg1]%> 확률로 1회 추가 발동한다. 또한 명령 카드 1장을 섞어 넣을 때마다 모든 각성체가 광기 2를 획득한다. <RetainIconKeywords:유지>. <DepleteIconKeywords:소모>. <GuyouKeywords:고유>."
   },
   State_131769_Name = {
     Text = "상태@번식 혈육 직업 초기화 1"
@@ -2418,13 +2392,13 @@ local Text_State = readonly({
     Text = "상태@몬스터 타비 의도 전환 플레이어 감청"
   },
   State_131846_Desc = {
-    Text = "사망 후 즉시 무작위 「심연옥 거미 떼」 또는 「냉거미 떼」를 소환하여 해당 대상의 「군집 효과」를 1단계 감소시킨다."
+    Text = "사망 후 즉시 무작위 「심연옥 거미 떼」 또는 「냉거미 떼」를 소환하여 해당 대상의 「군집 효과」를 1단계 감소시킨다. 예비"
   },
   State_131846_Name = {
     Text = "군집 효과"
   },
   State_131908_Desc = {
-    Text = "대상의 HP, 실타래드, 광기를 분담하지만, 전투 통계는 발생하지 않는다."
+    Text = "대상의 HP, 실드, 광기를 분담하지만, 전투 통계는 발생하지 않는다."
   },
   State_131908_Name = {
     Text = "부패의 연회 점프대"
@@ -2436,17 +2410,17 @@ local Text_State = readonly({
     Text = "영구 봉인"
   },
   State_132366_Desc = {
-    Text = "다른 깨어남체가 타격 카드 사용 후 추격을 실타래행한다."
+    Text = "다른 각성체가 타격 카드 사용 후 추격을 실행한다."
   },
   State_132366_Name = {Text = "추격"},
   State_132465_Desc = {
-    Text = "이 깨어남체가 주는 피해, 실타래드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
+    Text = "이 각성체가 주는 피해, 실드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
   },
   State_132465_Name = {
     Text = "강화 포식 α"
   },
   State_132469_Desc = {
-    Text = "이 깨어남체가 주는 피해, 실타래드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
+    Text = "이 각성체가 주는 피해, 실드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
   },
   State_132469_Name = {
     Text = "강화 포식 β"
@@ -2474,21 +2448,21 @@ local Text_State = readonly({
     Text = "잊혀진 집념"
   },
   State_132609_Desc = {
-    Text = "조각사가 실타래드를 부여할 때, 촉수 피해가 [StateArg1] 증가한다."
+    Text = "조각사가 실드를 부여할 때, 촉수 피해가 [StateArg1] 증가한다."
   },
   State_132609_Name = {
     Text = "무아의 경지"
   },
   State_132609_WeaponDesc = {
-    Text = "조각사가 실타래드를 부여할 때, 촉수 피해가 [StateArg1] 증가한다."
+    Text = "조각사가 실드를 부여할 때, 촉수 피해가 [StateArg1] 증가한다."
   },
   State_132669_Desc = {
-    Text = "이 깨어남체의 카드가 주는 피해, 실타래드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
+    Text = "이 각성체의 카드가 주는 피해, 실드, 치유, 힘, 쇠약, 촉수 피해, 잠금 중독, 잠금 반격이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
   },
   State_132669_Name = {
     Text = "운명 초차원 α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "\"24\"의 명령 카드 인격 효과 보너스 2배. 광기 폭발 발동 후, 인격 보너스 2배 효과 이번 턴에 무효"
   },
   State_132891_Desc = {
@@ -2525,10 +2499,10 @@ local Text_State = readonly({
     Text = "은열쇠의 문"
   },
   State_133372_Desc = {
-    Text = "현재 초차원 턴일 경우, 특이점 도약 효과를 발동한다. 「특이점 소멸」도 이번 턴의 다음 특이점 도약을 반드시 발동시킬 수 있다."
+    Text = "현재 초차원 턴일 경우, 특이점 워프 효과를 발동한다. 「특이점 소멸」도 이번 턴의 다음 특이점 워프를 확정 발동시킬 수 있다."
   },
   State_133372_Name = {
-    Text = "<SingularityKeywords:특이점 도약>"
+    Text = "<SingularityKeywords:특이점 워프>"
   },
   State_133391_Desc = {
     Text = "해당 상태의 스택 수가 대상의 HP 이상일 경우, 모든 운명 재단을 제거하고 대상을 즉시 처치한다. 부여하는 잠금 운명 재단은 피해 강효의 영향을 받는다."
@@ -2537,7 +2511,7 @@ local Text_State = readonly({
     Text = "<CutKeywords:운명 재단>"
   },
   State_133395_Desc = {
-    Text = "이후에 사용하는 다음 [Layer]장의 명령 카드가 「차원 이동」을 발동한다."
+    Text = "다음으로 사용하는 [Layer]장의 명령 카드가 「차원 이동」을 발동합니다."
   },
   State_133395_Name = {
     Text = "차원 이동"
@@ -2549,7 +2523,7 @@ local Text_State = readonly({
     Text = "카드 속성 전파"
   },
   State_133774_Desc = {
-    Text = "스택당 해당 카드가 주는 피해, 고정 힘과 촉수 피해 증가, 고정 중독, 고정 반격 최종 효과 2% 증가; 고정 방어막, 고정 HP 회복, 힘 감소의 최종 효과 1% 증가. 특이점 비콘을 보유한 카드는 「차원 이동」을 발동할 수 없음."
+    Text = "스택당 해당 카드가 주는 피해, 힘 및 촉수 피해, 잠금 중독, 잠금 반격의 최종 효과가 2% 증가하며, 실드, HP 회복, 힘 감소의 최종 효과가 1% 증가한다. 특이점 비콘을 보유한 카드는 「차원 이동」을 발동할 수 없다."
   },
   State_133774_Name = {
     Text = "<SingularityKeywords1:특이점 비콘>"
@@ -2572,20 +2546,14 @@ local Text_State = readonly({
   State_133994_Name = {
     Text = "특이점 프리즘"
   },
-  State_133998_Desc = {
-    Text = "이 카드가 주는 피해, 실타래드, 힘 변화가 [DescArg2]% 증가하며, 촉수 피해, HP 회복, 잠금 중독, 잠금 반격의 최종 효과가 [DescArg1]% 증가한다. 턴 종료 또는 사용 후 제거된다."
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:임시 강화 [DescArg1]>"
-  },
   State_133999_Desc = {
-    Text = "스택당 해당 카드가 주는 피해, 고정 힘과 촉수 피해 증가, 고정 중독, 고정 반격 최종 효과 2% 증가; 고정 방어막, 고정 HP 회복, 힘 감소의 최종 효과 1% 증가, 턴 종료 또는 사용 후 제거."
+    Text = "스택당 해당 카드가 주는 피해, 힘 및 촉수 피해, 잠금 중독, 잠금 반격의 최종 효과가 2% 증가하며, 실드, HP 회복, 힘 감소의 최종 효과가 1% 증가한다. 턴 종료 또는 사용 후 제거된다."
   },
   State_133999_Name = {
     Text = "<TempPowerKeywords:임시 강화>"
   },
   State_134100_Desc = {
-    Text = "이번 전투에서 치명적 피해를 받을 시, 부활하여 [Layer]pt의 HP를 회복하고 모든 깨어남체가 [StateArg1]pt의 광기와 [DescArg1]pt의 임시 촉수 피해를 획득한다. 해제할 수 없다."
+    Text = "이번 전투에서 치명적 피해를 받을 시, 부활하여 [Layer]pt의 HP를 회복하고 모든 각성체가 [StateArg1]pt의 광기와 [DescArg1]pt의 임시 촉수 피해를 획득한다. 해제할 수 없다."
   },
   State_134100_Name = {
     Text = "불멸의 극락조"
@@ -2603,7 +2571,7 @@ local Text_State = readonly({
     Text = "삼상의 힘 α1"
   },
   State_134196_Desc = {
-    Text = "이 깨어남체의 명령 카드가 주는 잠금 중독, 잠금 반격, 잠금 운명 재단 스택이 증가하며, 독립적으로 1+[StateArg1]%가 곱해진다."
+    Text = "이 각성체의 명령 카드가 주는 잠금 중독, 잠금 반격, 잠금 운명 재단 스택이 증가하며, 독립적으로 1+[StateArg1]%가 곱해진다."
   },
   State_134196_Name = {
     Text = "삼상의 힘β3"
@@ -2615,37 +2583,37 @@ local Text_State = readonly({
     Text = "삼상의 힘β1"
   },
   State_134198_Desc = {
-    Text = "이 깨어남체의 명령 카드가 주는 잠금 중독, 잠금 반격, 잠금 운명 재단 스택이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
+    Text = "이 각성체의 명령 카드가 주는 잠금 중독, 잠금 반격, 잠금 운명 재단 스택이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
   },
   State_134198_Name = {
     Text = "삼상의 힘α3"
   },
   State_134199_Desc = {
-    Text = "이 깨어남체의 광기 폭발이 주는 잠금 중독, 잠금 반격, 잠금 운명 재단 스택이 증가하며, 독립적으로 1+[StateArg1]%가 곱해진다."
+    Text = "이 각성체의 광기 폭발이 주는 잠금 중독, 잠금 반격, 잠금 운명 재단 스택이 증가하며, 독립적으로 1+[StateArg1]%가 곱해진다."
   },
   State_134199_Name = {
     Text = "삼상의 힘β2"
   },
   State_134200_Desc = {
-    Text = "이 깨어남체의 광기 폭발이 주는 잠금 중독, 잠금 반격, 잠금 운명 재단 스택이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
+    Text = "이 각성체의 광기 폭발이 주는 잠금 중독, 잠금 반격, 잠금 운명 재단 스택이 증가하며, 독립적으로 1+[Layer]%가 곱해진다."
   },
   State_134200_Name = {
     Text = "삼상의 힘α2"
   },
   State_134227_Desc = {
-    Text = "아라크네가 운명을 짜는 자의 선줄기. 최대 [DescArg1] 층, 광기 폭발에 의해 소모되어 「끝없는 실타래타래」 추격을 발동할 수 있다. 「직명」은 다음 전투로 계승된다."
+    Text = "아라크네가 운명을 짜서 이끌어낸 실타래. 최대 [DescArg1]스택까지 중첩되며, 전투를 넘어 유지된다. 광기 폭발로 소모하여 「끝없는 실타래」 추격을 발동할 수 있다."
   },
   State_134227_Name = {
     Text = "<SilkKeywords:직명>"
   },
   State_134231_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 장착한 깨어남체가 「추격」 시 임시 강효가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 매 턴 최대 5회 발동한다. 「차원 이동」이 발동될 때마다 장착한 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 장착한 각성체가 「추격」 시 임시 강효가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 매 턴 최대 5회 발동한다. 「차원 이동」이 발동될 때마다 장착한 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_134231_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 장착한 깨어남체가 「추격」 시 임시 강효가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 매 턴 최대 5회 발동한다. 「차원 이동」이 발동될 때마다 장착한 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 장착한 각성체가 「추격」 시 임시 강효가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 매 턴 최대 5회 발동한다. 「차원 이동」이 발동될 때마다 장착한 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_134237_Desc = {
-    Text = "아라크네가 운명을 엮어 이끌어낸 실타래타래, 최대 [DescArg1] 층이며, 광기 폭발로 소모하여 「<DerivativeCardKeywords_144:무한한 실타래타래>」 추격을 발동할 수 있다. 「직명」은 다음 전투로 계승된다."
+    Text = "아라크네가 운명을 짜서 이끌어낸 실타래. 최대 [DescArg1]스택까지 중첩되며, 전투를 넘어 유지된다. 광기 폭발로 소모하여 「<DerivativeCardKeywords_144:끝없는 실타래>」 추격을 발동할 수 있다."
   },
   State_134237_Name = {Text = "직명"},
   State_134240_Desc = {
@@ -2673,19 +2641,19 @@ local Text_State = readonly({
     Text = "운명 재단"
   },
   State_134313_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 장착한 깨어남체가 「추격」 시 임시 강효가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 매 턴 최대 5회 발동한다."
+    Text = "팀 유일: 장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 장착한 각성체가 「추격」 시 임시 강효가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 매 턴 최대 5회 발동한다."
   },
   State_134313_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 장착한 깨어남체가 「추격」 시 임시 강효가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 매 턴 최대 5회 발동한다."
+    Text = "장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 장착한 각성체가 「추격」 시 임시 강효가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 매 턴 최대 5회 발동한다."
   },
   State_134384_Desc = {
-    Text = "이후에 사용하는 다음 [Layer]장의 명령 카드가 「차원 이동」을 발동한다."
+    Text = "다음으로 사용하는 [Layer]장의 명령 카드가 「차원 이동」을 발동합니다."
   },
   State_134384_Name = {
     Text = "차원 이동"
   },
   State_134389_Desc = {
-    Text = "이 카드가 가하는 피해, 고정 힘과 촉수 데미지 증가, 고정 중독, 고정 반격의 최종 효과가 [DescArg1]% 증가하고, 가하는 고정 방어막, 고정 HP 회복, 힘 감소 효과가 [DescArg2]% 증가합니다. 「특이점 비콘」을 가진 카드는 더 이상 「초차원 공간」에 복사될 수 없습니다."
+    Text = "이 카드가 주는 피해, 힘, 촉수 피해, 잠금 중독, 잠금 반격의 최종 효과가 [DescArg1]% 증가하며, 주는 실드, HP 회복, 힘 감소 효과가 [DescArg2]% 증가한다. 「특이점 비콘」을 보유한 카드는 더 이상 「초차원 공간」에 복사될 수 없다."
   },
   State_134389_Name = {
     Text = "<SingularityKeywords:특이점 비콘 [DescArg2]>"
@@ -2696,20 +2664,20 @@ local Text_State = readonly({
   State_134391_Name = {
     Text = "<SingularityKeywords3:차원 이동>"
   },
-  State_135232_Name = {
-    Text = "<AwakerCard_24Lost:<SingularityKeywords:특이점 도약>: 이번 턴 남은 시간 동안 다른 깨어남체가 명령 카드를 사용한 후, <SilkKeywords:직명> 1스택을 소모하여 「<DerivativeCardKeywords_144:끝없는 실타래타래>」 추격 발동>"
+  State_135232_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:특이점 워프>: 해당 턴 남은 시간 동안 다른 각성체가 명령 카드를 사용한 후, <SilkKeywords:직명> 1스택을 소모해 「<DerivativeCardKeywords_144:끝없는 실타래>」를 추격 발동한다.>"
   },
-  State_135233_Name = {
-    Text = "<SingularityKeywords:특이점 도약>: 이번 턴 남은 시간 동안 다른 깨어남체가 명령 카드를 사용한 후, <SilkKeywords:직명> 1스택을 소모하여 「<DerivativeCardKeywords_144:끝없는 실타래타래>」 추격 발동"
+  State_135233_Desc = {
+    Text = "<SingularityKeywords:특이점 도약>: 이번 턴 남은 시간 동안 다른 각성체가 명령 카드를 사용한 후, <SilkKeywords:직명> 1스택을 소모하여 「<DerivativeCardKeywords_144:끝없는 실>」 추격 발동"
   },
-  State_135919_Name = {
-    Text = "<AwakerCard_24Lost:<SingularityKeywords:특이점 도약>: 이번 턴 남은 시간 동안 다른 깨어남체가 명령 카드를 사용한 후, <SilkKeywords:직명> 1스택을 소모하여 「<DerivativeCardKeywords_144:끝없는 실타래타래>」 추격 발동>"
+  State_135919_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:특이점 워프>: 이번 턴 남은 시간 동안 다른 각성체가 명령 카드를 사용한 후, <SilkKeywords:직명> 1스택을 소모하여 「<DerivativeCardKeywords_144:끝없는 실타래>」를 발동해 추격한다.>"
   },
-  State_135920_Name = {
-    Text = "<SingularityKeywords:특이점 도약>: 이번 턴 남은 시간 동안 다른 깨어남체가 명령 카드를 사용한 후, <SilkKeywords:직명> 1스택을 소모하여 「<DerivativeCardKeywords_144:끝없는 실타래타래>」 추격 발동"
+  State_135920_Desc = {
+    Text = "<SingularityKeywords:특이점 도약>: 이번 턴 남은 시간 동안 다른 각성체가 명령 카드를 사용한 후, <SilkKeywords:직명> 1스택을 소모하여 「<DerivativeCardKeywords_144:끝없는 실>」 추격 발동"
   },
   State_135921_Desc = {
-    Text = "깨어남체가 주는 피해가 25% 증가한다."
+    Text = "각성체가 주는 피해가 25% 증가한다."
   },
   State_135921_Name = {
     Text = "<CardKeyWord:꾸짖음, 은원을 갚기 위하여>"
@@ -2721,7 +2689,7 @@ local Text_State = readonly({
     Text = "<KaiHuajishu1:우종>"
   },
   State_139039_Desc = {
-    Text = "해당 깨어남체의 해당 턴 다음 광기 폭발로 인한 피해, 잠금 방어막, 잠금 HP 회복, 잠금 힘, 힘 감소, 촉수 피해 증가, 잠금 중독, 잠금 반격의 최종 효과가 [Layer]% 증가한다."
+    Text = "해당 각성체의 해당 턴 다음 광기 폭발로 인한 피해, 잠금 방어막, 잠금 HP 회복, 잠금 힘, 힘 감소, 촉수 피해 증가, 잠금 중독, 잠금 반격의 최종 효과가 [Layer]% 증가한다."
   },
   State_139039_Name = {
     Text = "<BreedingKeywords2:번식 축전>"
@@ -2733,10 +2701,10 @@ local Text_State = readonly({
     Text = "<KaiHuajishu:우종>"
   },
   State_139688_Desc = {
-    Text = "팀 유니크: 최대 산출력 +1, 동일 유형 효과는 중첩 불가. 장착자의 광기 최대치가 10 포인트마다, 주는 고정 <Corrosion:침식> 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 주는 배아 융합이 <WeaponEffect_Num:[Float:StateArg2]%> 증가합니다."
+    Text = "팀 유니크: 최대 산출력 +1, 동일 효과는 중첩 불가. 장비자의 기초 광기 10포인트마다 가하는 고정 <Corrosion:침식> 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 가하는 <EmbryoFusionIconKeywords:배아 융합>이 <WeaponEffect_Num:[Float:StateArg2]%> 증가합니다."
   },
   State_139688_WeaponDesc = {
-    Text = "최대 산출력 +1, 동일 유형 효과는 중첩 불가. 장착자의 광기 최대치가 10 포인트마다, 주는 고정 <Corrosion:침식> 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 주는 배아 융합이 <WeaponEffect_Num:[Float:StateArg2]%> 증가합니다."
+    Text = "최대 산출력 +1, 동일 효과는 중첩 불가. 장비자의 기초 광기 10포인트마다 가하는 고정 <Corrosion:침식> 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 가하는 <EmbryoFusionIconKeywords:배아 융합>이 <WeaponEffect_Num:[Float:StateArg2]%> 증가합니다."
   },
   State_139689_Desc = {
     Text = "팀 유니크: 「진홍빛 용광로」 사용 후, 장착자가 광기 최대치의 <WeaponEffect_Num:[StateArg1]%>에 해당하는 광기를 획득합니다. 3턴 쿨다운."
@@ -2745,7 +2713,7 @@ local Text_State = readonly({
     Text = "「핏빛 용광로」 사용 후, 장착자가 <WeaponEffect_Num:[StateArg1]%> 광기 최대치의 광기를 획득합니다. 3턴 쿨다운."
   },
   State_139977_Desc = {
-    Text = "이번 턴에 「타격」을 사용하면, 「타격」+ [DescArg1]% 피해 관통; 그렇지 않으면 턴 종료 시 +[Layer] 배리어."
+    Text = "이번 라운드 동안 「타격」은 대상 뒤의 적에게도 피해의 절반을 줍니다. 「타격」을 사용하지 않고 라운드가 끝나면 +[Layer] 장벽."
   },
   State_139977_Name = {Text = "성수"},
   State_140063_Desc = {
@@ -2759,16 +2727,16 @@ local Text_State = readonly({
   },
   State_140068_Name = {Text = "깨달음"},
   State_140135_Desc = {
-    Text = "1스택 보유 시마다, 해당 깨어남체의 이번 턴 다음 광기 폭발로 인한 데미지, 잠금 방어막, 잠금 HP 회복, 잠금 힘, 힘 감소, 터치손상 증가, 잠금 중독, 잠금 반격의 최종 효과가 1% 증가합니다."
+    Text = "1스택 보유 시마다, 해당 각성체의 이번 턴 다음 광기 폭발로 인한 데미지, 잠금 방어막, 잠금 HP 회복, 잠금 힘, 힘 감소, 터치손상 증가, 잠금 중독, 잠금 반격의 최종 효과가 1% 증가합니다."
   },
   State_140135_Name = {
-    Text = "<BreedingKeywords2:번식 축전>"
+    Text = "번식 축전<BreedingKeywords1:번식 축전>"
   },
   State_140186_WeaponDesc = {
     Text = "고래 도약의 모든 피해 횟수가 1 증가한다."
   },
   State_140454_Desc = {
-    Text = "파티 유일: 장착자 자신, 명륜, 밀계에서 검은 인장 드롭이 1%씩 있을 때마다, 전투 종료 후 최대 생명력의 <WeaponEffect_Num:[StateArg1]%>를 회복하며, 매 라운드 종료 시 해당 회복 효과가 30% 감소하고, 여러 번 독립적으로 계산됩니다. 「잿더미 유적」에서 「감응」을 사용한 후, 이번 「잿더미 유적」 갱신 시 검은 인장을 소모하지 않습니다."
+    Text = "파티 유일: 장비자 자신, 명륜, 밀계에서 검은 인장 드롭이 1%씩 있을 때마다, 전투 종료 후 최대 생명력의 <WeaponEffect_Num:[StateArg1]%>를 회복하며, 매 라운드 종료 시 해당 회복 효과가 30% 감소하고, 여러 번 독립적으로 계산됩니다. 「잿더미 유적」에서 「감응」을 사용한 후, 이번 「잿더미 유적」 갱신 시 검은 인장을 소모하지 않습니다."
   },
   State_140454_WeaponDesc = {
     Text = "파티 유일: 전투 종료 후 최대 생명력의 <WeaponEffect_Num:[DescArg2]%> 회복([DescArg1]), 매 턴 종료 시 해당 회복 효과 30% 감소. 「잿더미 유적」에서 「감응」 발동 후, 이번 「잿더미 유적」 갱신 시 검은 인장 소모 불필요."
@@ -2777,27 +2745,27 @@ local Text_State = readonly({
     Text = "사용 후 영구적으로 제거된다."
   },
   State_140458_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>:장착 시 및 임의의 깨어남체가 「광기 폭발」을 발동한 후, 자신이 <Block:[Block:StateArg1]> 보호막을 획득합니다."
+    Text = "<PVPWeaponKeywords:명륜>:장착 시 및 임의의 각성체가 「광기 폭발」을 발동한 후, 자신이 <Block:[Block:StateArg1]> 보호막을 획득합니다."
   },
   State_140458_Name = {
     Text = "별들에게"
   },
   State_140489_Desc = {
-    Text = "동일한 양의 최대 생명력을 획득하며, 층수는 깨어남체의 초기 최대 생명력을 초과하지 않는다."
+    Text = "동일한 양의 최대 HP를 획득하며, 스택수는 각성체의 초기 최대 HP를 초과하지 않는다."
   },
-  State_140489_Name = {Text = "깃종"},
+  State_140489_Name = {Text = "우종"},
   State_140490_Desc = {
-    Text = "동일한 양의 최대 생명력을 획득하며, 층수는 해당 깨어남체의 초기 최대 생명력 [DescArg1]을 초과하지 않는다."
+    Text = "동일한 양의 최대 생명력을 획득하며, 스택수는 해당 각성체의 초기 최대 생명력 [DescArg1]을 초과하지 않는다."
   },
-  State_140490_Name = {Text = "깃종"},
+  State_140490_Name = {Text = "우종"},
   State_140495_Desc = {
     Text = "다음 「스킬」 소모 행동력 - [Layer]."
   },
-  State_140495_Name = {Text = "개서"},
+  State_140495_Name = {Text = "개사"},
   State_140517_Desc = {
     Text = "다음 「스킬」이 소모하는 행동력 - [DescArg1]."
   },
-  State_140517_Name = {Text = "개서"},
+  State_140517_Name = {Text = "개사"},
   State_140547_Desc = {
     Text = "해당 효과는 최대 배아 융합+ 100이며, 배아 융합 효과 증가 보너스의 영향을 받지 않습니다."
   },
@@ -2909,7 +2877,7 @@ local Text_State = readonly({
     Text = "먹이 지키기"
   },
   State_140730_Desc = {
-    Text = "커맨드 카드를 사용한 후, 소속 깨어남체의 모든 카드에 <AdaptKeywords:적응> 10층을 부여하고, 다른 깨어남체의 카드에서 <AdaptKeywords:적응> 5층을 제거합니다. <AdaptKeywords:적응> 1층마다 카드가 주는 데미지, 힘, 터치손상, 잠금 중독, 잠금 반격, 방어막, HP 회복, 힘 감소의 최종 효과가 1% 감소하며, 최대 [DescArg1]층까지 중첩됩니다."
+    Text = "커맨드 카드를 사용한 후, 소속 각성체의 모든 카드에 <AdaptKeywords:적응> 10스택을 부여하고, 다른 각성체의 카드에서 <AdaptKeywords:적응> 5스택을 제거합니다. <AdaptKeywords:적응> 1스택마다 카드가 주는 데미지, 힘, 터치손상, 잠금 중독, 잠금 반격, 방어막, HP 회복, 힘 감소의 최종 효과가 1% 감소하며, 최대 [DescArg1]스택까지 중첩됩니다."
   },
   State_140730_Name = {Text = "모방"},
   State_140838_Desc = {
@@ -2919,19 +2887,19 @@ local Text_State = readonly({
     Text = "태양을 가리는 악몽의 벽"
   },
   State_140839_Desc = {
-    Text = "이번 턴 모든 깨어남체의 최종 피해가 [Layer]% 증가합니다."
+    Text = "이번 턴 모든 각성체의 최종 피해가 [Layer]% 증가합니다."
   },
   State_140839_Name = {
     Text = "수행 사냥꾼"
   },
   State_140856_Desc = {
-    Text = "행동 불가 상태가 되며, 턴 종료 시 의식 간섭 1층을 제거한다. 전부 제거된 후 해당 깨어남체가 다음 1번 광기 폭발을 사용할 때 초월 폭발을 사용한 것으로 간주하며, 이미 초월 폭발을 사용한 경우 광기 최대치를 100% 반환합니다."
+    Text = "행동 불가 상태가 되며, 턴 종료 시 의식 간섭 1스택을 제거한다. 전부 제거된 후 해당 각성체가 다음 1번 광기 폭발을 사용할 때 초월 폭발을 사용한 것으로 간주하며, 이미 초월 폭발을 사용한 경우 광기 최대치를 100% 반환합니다."
   },
   State_140856_Name = {
     Text = "<Yishiganshe:의식 간섭>"
   },
   State_140860_Desc = {
-    Text = "행동 불가 상태가 되며, 턴 종료 시 의식 간섭 1층을 제거한다. 전부 제거된 후 해당 깨어남체가 다음 1번 광기 폭발을 사용할 때 초월 폭발을 사용한 것으로 간주하며, 이미 초월 폭발을 사용한 경우 광기 최대치를 100% 반환합니다."
+    Text = "행동 불가 상태가 되며, 턴 종료 시 의식 간섭 1스택을 제거한다. 전부 제거된 후 해당 각성체가 다음 1번 광기 폭발을 사용할 때 초월 폭발을 사용한 것으로 간주하며, 이미 초월 폭발을 사용한 경우 광기 최대치를 100% 반환합니다."
   },
   State_140860_Name = {
     Text = "<Yishiganshe:의식 간섭>"
@@ -2948,7 +2916,7 @@ local Text_State = readonly({
   State_140873_Name = {
     Text = "<AdaptKeywords:적응>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "[DescArg1]회 추가 발동"
   },
   State_141468_Desc = {
@@ -2962,7 +2930,7 @@ local Text_State = readonly({
   },
   State_141504_Name = {Text = "잔해"},
   State_141950_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 턴 종료 시, <PVPVoidKeywords:공허>가 부여된 「스킬」 카드를 [StateArg1]장 <PVPDiscoveryKeyWords:발견>하여 손에 넣습니다."
+    Text = "<PVPWeaponKeywords:명륜>: 장착 및 턴 종료 시, <PVPVoidKeywords:공허>가 부여된 「스킬」 카드를 [StateArg1]장 <PVPDiscoveryKeyWords:발견>하여 손에 넣는다."
   },
   State_141950_Name = {
     Text = "위를 향한 추락"
@@ -2980,19 +2948,19 @@ local Text_State = readonly({
     Text = "<CardKeyWord:발견>"
   },
   State_141991_Desc = {
-    Text = "본 깨어남체의 광기 폭발이 주는 피해, 방어막, 치유, 부여하는 힘, 쇠약, 터치손상, 중독, 반격, 운명 재단, 잠금 중독, 잠금 반격, 잠금 운명 재단의 효과가 [Layer]% 증가합니다."
+    Text = "본 각성체의 광기 폭발이 주는 피해, 방어막, 치유, 부여하는 힘, 쇠약, 터치손상, 중독, 반격, 운명 재단, 잠금 중독, 잠금 반격, 잠금 운명 재단의 효과가 [Layer]% 증가합니다."
   },
   State_141991_Name = {
     Text = "광기 폭발 홀로그래픽"
   },
   State_141992_Desc = {
-    Text = "본 깨어남체의 카드가 주는 피해, 방어막, 치유, 부여하는 힘, 쇠약, 터치손상, 중독, 반격, 운명 재단, 잠금 중독, 잠금 반격, 잠금 운명 재단의 효과가 [Layer]% 증가합니다."
+    Text = "본 각성체의 카드가 주는 피해, 방어막, 치유, 부여하는 힘, 쇠약, 터치손상, 중독, 반격, 운명 재단, 잠금 중독, 잠금 반격, 잠금 운명 재단의 효과가 [Layer]% 증가합니다."
   },
   State_141992_Name = {
     Text = "본 카드 홀로그래픽"
   },
   State_141993_Desc = {
-    Text = "본 깨어남체의 커맨드 카드가 주는 피해, 방어막, 치유, 부여하는 힘, 쇠약, 터치손상, 중독, 반격, 운명 재단, 잠금 중독, 잠금 반격, 잠금 운명 재단의 효과가 [Layer]% 증가합니다."
+    Text = "본 각성체의 커맨드 카드가 주는 피해, 방어막, 치유, 부여하는 힘, 쇠약, 터치손상, 중독, 반격, 운명 재단, 잠금 중독, 잠금 반격, 잠금 운명 재단의 효과가 [Layer]% 증가합니다."
   },
   State_141993_Name = {
     Text = "커맨드 카드 홀로그래픽"
@@ -3010,7 +2978,7 @@ local Text_State = readonly({
     Text = "궁전의 초대장"
   },
   State_142057_Desc = {
-    Text = "키오더 사용 후 자신의 의도를 전환하며, 전투 시작 후 모든 깨어남체의 은열 충전 등급이 25% 증가합니다."
+    Text = "모든 각성체의 은열 충전 등급이 25% 증가합니다."
   },
   State_142057_Name = {
     Text = "깨달음 인과"
@@ -3070,7 +3038,7 @@ local Text_State = readonly({
     Text = "육익 배증 카운트"
   },
   State_142092_Desc = {
-    Text = "모든 깨어남체의 은열 충전 등급이 25% 증가합니다."
+    Text = "모든 각성체의 은열 충전 등급이 25% 증가합니다."
   },
   State_142092_Name = {
     Text = "깨달음 인과"
@@ -3151,22 +3119,10 @@ local Text_State = readonly({
     Text = "약간 마비됨"
   },
   State_142954_Desc = {
-    Text = "최대 산출력의 최솟값은 0이며, 매 턴 시작 시 10 미만이면 1씩 증가함. 10에 도달한 후 최대 산출력을 추가로 획득하면 동일한 수량의 카드를 드로우하는 것으로 전환됨."
+    Text = "행동력 상한의 최솟값은 0이며, 매 턴 시작 시 10 미만일 시에는 1씩 증가한다. 10에 도달한 후 행동력을 추가로 획득할 경우에는 동일한 수량의 카드를 드로우하는 것으로 조정된다."
   },
   State_142954_Name = {
     Text = "행동력 상한"
-  },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 미설정"
-  },
-  State_143002_Name = {
-    Text = "사토구야SR(임시 텍스트)"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 미설정"
-  },
-  State_143004_Name = {
-    Text = "사토구아 전용 무기(임시 텍스트)"
   },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:명륜>: 미설정"
@@ -3216,12 +3172,6 @@ local Text_State = readonly({
   State_143012_Name = {
     Text = "샨타크 SR (임시 텍스트)"
   },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 미설정"
-  },
-  State_143013_Name = {
-    Text = "본원 오지에 SR (임시 텍스트)"
-  },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 전 현재 HP의 25%를 잃고; 「광기 폭발」 후 전체 적에게 [StateArg1] 피해를 주고 동량의 HP를 흡수한다."
   },
@@ -3240,23 +3190,11 @@ local Text_State = readonly({
   State_143017_Name = {
     Text = "란티고스 전용 무기 (임시 텍스트)"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 미설정"
-  },
-  State_143018_Name = {
-    Text = "본원 툴루 SR (임시 텍스트)"
-  },
   State_143019_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 적 전체에게 [StateArg1] 스택 <PVPBless:축복>을 부여합니다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 적 전체에게 [StateArg1]중첩의 <PVPBless:축복> 부여."
   },
   State_143019_Name = {
-    Text = "달콤한 진실타래"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 미설정"
-  },
-  State_143020_Name = {
-    Text = "본원 오지에 전용 무기(임시 텍스트)"
+    Text = "달콤한 진실"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:명륜>: 미설정"
@@ -3277,13 +3215,13 @@ local Text_State = readonly({
     Text = "깨달음 인과"
   },
   State_143331_Desc = {
-    Text = "다음 턴 종료 전까지 <StatusApplier:>을(를) 위해 피해의 절반을 대신 받습니다. 이 상태는 팀 유니크이며, 연결된 양측 중 한 명이 사망하면 효과가 제거되고, 해제할 수 없습니다."
+    Text = "다음 턴 종료 전까지 <StatusApplier:>을(를) 위해 피해의 절반에 해당하는 HP 손실을 대신 받는다. 이 상태는 파티 유일이며, 이 유닛 또는 <StatusApplier:> 중 한 명이 사망 시 해당 효과가 제거된다. 해제 불가."
   },
   State_143331_Name = {
     Text = "피해 감수"
   },
   State_143333_Desc = {
-    Text = "다음 턴 시작 전 <StatusApplier:>이(가) 피해의 절반을 대신 받습니다. 이 상태는 팀 유니크이며, 연결된 양측 중 한 명이 사망하면 효과가 제거되고, 해제할 수 없습니다."
+    Text = "다음 턴 시작 전까지 <StatusApplier:>이(가) 대상을 위해 피해의 절반에 해당하는 HP 손실을 대신 받는다. 이 상태는 파티 유일이며, 이 유닛 또는 <StatusApplier:> 중 한 명이 사망 시 해당 효과가 제거된다. 해제 불가."
   },
   State_143333_Name = {
     Text = "피해 이전"
@@ -3298,7 +3236,7 @@ local Text_State = readonly({
     Text = "「건트」에 1번 추가로 발동을 부여한다. 「건트」 사용 시 1층을 소모하며, 상한은 9층이고 전투 종료 시 제거되지 않는다."
   },
   State_143340_Name = {
-    Text = "<BattueKeywords:사냥>"
+    Text = "사냥<BattueKeywords1:포위 사냥>"
   },
   State_143386_Desc = {
     Text = "<StatusApplier:>을(를) 위해 피해의 절반을 대신 받습니다. 해제할 수 없습니다."
@@ -3312,17 +3250,17 @@ local Text_State = readonly({
   State_143387_Name = {
     Text = "피해 이전"
   },
-  State_143406_Name = {
+  State_143406_Desc = {
     Text = "이 카드 추가 발동 [DescArg1] 회"
   },
   State_143408_Desc = {
-    Text = "적 깨어남체의 공격을 받을 때 공격자의 [Layer] 광기로 전환합니다."
+    Text = "적 각성체의 공격을 받을 때 공격자의 [Layer] 광기로 전환합니다."
   },
   State_143408_Name = {
     Text = "갈림길을 가리키는 나침반"
   },
   State_143409_Desc = {
-    Text = "적 깨어남체의 공격을 받을 때 스택 수만큼 공격자의 광기로 전환합니다."
+    Text = "적 각성체의 공격을 받을 때 스택 수만큼 공격자의 광기로 전환합니다."
   },
   State_143409_Name = {
     Text = "<CardKeyWord:갈림길을 가리키는 나침반>"
@@ -3340,25 +3278,25 @@ local Text_State = readonly({
     Text = "지연 행동력 차감"
   },
   State_143441_Desc = {
-    Text = "제[StateArg1]라운드 조작 시 선택된 깨어남체."
+    Text = "제[StateArg1]라운드 조작 시 선택된 각성체."
   },
   State_143441_Name = {
     Text = "테스트 마커1"
   },
   State_143442_Desc = {
-    Text = "제[StateArg1]라운드 조작 시 선택된 깨어남체."
+    Text = "제[StateArg1]라운드 조작 시 선택된 각성체."
   },
   State_143442_Name = {
     Text = "테스트 마커2"
   },
   State_143444_Desc = {
-    Text = "제[StateArg1]라운드 조작 시 선택된 깨어남체."
+    Text = "제[StateArg1]라운드 조작 시 선택된 각성체."
   },
   State_143444_Name = {
     Text = "테스트 마커4"
   },
   State_143445_Desc = {
-    Text = "제[StateArg1]라운드 조작 시 선택된 깨어남체."
+    Text = "제[StateArg1]라운드 조작 시 선택된 각성체."
   },
   State_143445_Name = {
     Text = "테스트 마커3"
@@ -3381,37 +3319,37 @@ local Text_State = readonly({
     Text = "방어막를 부여하고 상태를 추가, 몬스터, 분기1."
   },
   State_143548_Name = {
-    Text = "몬스터 실타래드 전환1"
+    Text = "몬스터 방어막 전환1"
   },
   State_143549_Desc = {
-    Text = "방어막를 부여하고 상태를 추가, 깨어남체, 분기2."
+    Text = "상태 추가 후, 카드 사용 후, 각 각성체의 은열쇠 충전 레벨을 갱신하고 출력합니다."
   },
   State_143549_Name = {
-    Text = "캐릭터 실타래드 전환2"
+    Text = "캐릭터 방어막 전환2"
   },
   State_143550_Desc = {
-    Text = "방어막를 부여하고 상태를 추가, 깨어남체, 분기1."
+    Text = "방어막를 부여하고 상태를 추가, 각성체, 분기1."
   },
   State_143550_Name = {
-    Text = "캐릭터 실타래드 전환1"
+    Text = "캐릭터 방어막 전환1"
   },
   State_143551_Desc = {
     Text = "방어막를 생성하고 상태를 추가합니다, 몬스터, 분기 2."
   },
   State_143551_Name = {
-    Text = "몬스터 실타래드 전환2"
+    Text = "몬스터 방어막 전환2"
   },
   State_143552_Desc = {
     Text = "방어막를 부여하고 상태를 추가, 플레이어, 분기1."
   },
   State_143552_Name = {
-    Text = "플레이어 실타래드 전환1"
+    Text = "플레이어 방어막 전환1"
   },
   State_143553_Desc = {
     Text = "방어막를 부여하고 상태를 추가, 플레이어, 분기2."
   },
   State_143553_Name = {
-    Text = "플레이어 실타래드 전환2"
+    Text = "플레이어 방어막 전환2"
   },
   State_143573_Desc = {
     Text = "건트는 폰토스의 강화 카드로, 총 3종류가 있다: 「약식의 건트」 「교란의 건트」 「사냥의 건트」. 영구 「건트」를 생성할 때 영구 「건트」가 6장을 초과하면, 무작위 영구 「건트」를 산출력 소모 +1이지만 1번 추가로 발동하는 「쌍생 건트」로 업그레이드하며, 「쌍생 건트」는 덱 안에서 「건트」 2장으로 취급한다. 모든 「건트」가 이미 업그레이드된 경우 <DestructionKeywords:파괴>가 있는 「고급 영감」 1장을 손패에 넣는다."
@@ -3442,7 +3380,7 @@ local Text_State = readonly({
     Text = "장착자가 가하는 힘 감소 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 적 1명을 처치할 때마다 장착자의 이번 탐색 회합 종료 시 잠금 회복되는 광기가 2포인트 증가하고, 최대 <WeaponEffect_Num:[StateArg2]> 회 중첩됩니다. 「노도」 자세로 전환 후 임시 크리티컬 데미지가 <WeaponEffect_Num:[DescArg1]%> 증가합니다. 3회합 쿨다운."
   },
   State_143683_Desc = {
-    Text = "이 깨어남체의 추격이 봉인되어 사용할 수 없으며, [Layer] 회합 후 봉인이 해제됩니다."
+    Text = "이 각성체의 추격이 봉인되어 사용할 수 없으며, [Layer] 회합 후 봉인이 해제됩니다."
   },
   State_143683_Name = {
     Text = "<Seal1:추격 봉인>"
@@ -3454,19 +3392,19 @@ local Text_State = readonly({
     Text = "<Yishiganshe:의식 간섭>"
   },
   State_144441_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 아군이 사망 시, 자신이 <Energy:[Energy:StateArg1]> 광기를 획득한다. 아군이 소생 시, 해당 아군이 <Energy:[Energy:StateArg2]> 광기를 획득한다. 광기 획득 효과는 대상의 광기가 가득 차지 않았을 때만 발동하며, 남은 발동 횟수 [Layer] 회, 횟수 소진 후 해당 명륜을 파괴한다."
+    Text = "<PVPWeaponKeywords:명륜>: 아군 사망 시, 자신이 광기를 <Energy:[Energy:StateArg1]> 획득한다. 아군 부활 시, 해당 아군이 광기를 <Energy:[Energy:StateArg2]> 획득한다. 광기 획득 효과는 대상의 광기가 가득 차지 않았을 때만 발동하며, 남은 발동 횟수인 [Layer]회를 모두 소진 후에는 해당 명륜은 파괴된다."
   },
   State_144441_Name = {
     Text = "영혼의 동조"
   },
   State_144494_Desc = {
-    Text = "총 7가지 효과가 있으며, 다음을 포함합니다: 카드 8장 뽑기, 행동력 6점 획득, 은열쇠 에너지 획득, 모든 각성체가 고정 광기 획득, 힘 획득, 모든 적의 힘 임시 감소, 임시 피해 증폭 증가."
+    Text = "총 7가지 효과로 구성되어 있다: 카드 8장 드로우, 행동력 6pt 획득, 은열쇠 에너지 획득, 모든 각성체 고정 광기 획득, 힘 획득, 전체 적의 임시 힘 감소, 임시 피해 증폭 효과 증가."
   },
   State_144494_Name = {
     Text = "<Blessing:선물>"
   },
   State_144508_Desc = {
-    Text = "「대가」는 총 3가지로, 「놓쳐진 기회」, 「허풍」, 「은폐된 살의」가 있습니다.\n「놓쳐진 기회」: 2턴 후 「선물」 효과를 획득합니다.\n「허풍」: 「선물」 효과가 50% 감소합니다.\n「은폐된 살의」: 자신에게 무작위로 1가지 다른 효과를 부여합니다: 2턴 허약, 2턴 손상, 2턴 치명타, 자신의 최대 HP 1%에 해당하는 중독, 2스택 공허, 손 안의 무작위 카드 2장에 1스택 둔화 부여, 임시 증상 카드 2장 생성(전투 간 계승 불가)하여 드로우 덱 상단에 추가."
+    Text = "「대가」는 총 3종(「놓쳐진 기회」, 「허풍」, 「은폐된 살의」)로 구성되어 있다.\n「놓쳐진 기회」: 2턴 후 「선물」 효과를 획득한다.\n「허풍」: 「선물」 효과가 50% 감소한다.\n「은폐된 살의」: 자신에게 랜덤 효과 1종을 부여한다: 2턴 허약, 2턴 손상, 2턴 중상, 최대 HP의 1%에 해당하는 중독, 공허 2스택, 손에 든 랜덤 카드 2장에 둔화 1스택 부여, 드로우 덱 상단에 임시 증상 카드 2장(전투 간 계승 불가) 생성 후 추가."
   },
   State_144508_Name = {
     Text = "<BlessingNegativeEffect:대가>"
@@ -3478,10 +3416,10 @@ local Text_State = readonly({
     Text = "신 혼돈 영역정"
   },
   State_145228_Name = {
-    Text = "<WormGrowth:포식>"
+    Text = "<WormGrowth:과식>"
   },
   State_145229_Desc = {
-    Text = "당신도 축복의 일부랍니다~. 카라부의 광기 폭발로 소모되어 버프를 획득할 수 있으며, 이 상태는 최대 5스택까지 쌓입니다. 전투 종료 후 제거되지 않습니다."
+    Text = "당신도 축복의 일부랍니다~. 카라부의 광기 폭발로 소모되어 버프를 획득할 수 있으며, 이 상태는 최대 5층까지 쌓이고 전투 종료 후 제거되지 않습니다."
   },
   State_145229_Name = {
     Text = "<SacrificialMark:봉헌>"
@@ -3499,13 +3437,13 @@ local Text_State = readonly({
     Text = "하늘의 추락"
   },
   State_145456_Desc = {
-    Text = "대상 선택 시 도발, 잠행, 잠금을 무시합니다. 여러 대상의 조건이 동일할 경우, 앞에 있는 깨어남체를 우선 선택합니다."
+    Text = "대상 선택 시 도발, 잠행, 잠금을 무시합니다. 여러 대상의 조건이 동일할 경우, 앞에 있는 각성체를 우선 선택합니다."
   },
   State_145456_Name = {
     Text = "HP와 방어막 최저"
   },
   State_145457_Desc = {
-    Text = "대상 선택 시 도발, 잠행, 잠금을 무시합니다. 여러 대상의 조건이 동일할 경우, 앞에 있는 깨어남체를 우선 선택합니다."
+    Text = "대상 선택 시 도발, 잠행, 잠금을 무시합니다. 여러 대상의 조건이 동일할 경우, 앞에 있는 각성체를 우선 선택합니다."
   },
   State_145457_Name = {
     Text = "HP와 방어막 최고"
@@ -3517,16 +3455,16 @@ local Text_State = readonly({
     Text = "<CardKeyWord:쌍발>"
   },
   State_145554_Desc = {
-    Text = "팀 유일: 탐색 시작 후, 1장의 <Falltospace1[StateArg3]:「인세로의 내딛음」>을 덱에 추가한다. 「인세로의 내딛음」: 행동력 0 소모. 모든 적에게 장착자 공격력 <WeaponEffect_Num:[StateArg1]%> 및 최대 HP <WeaponEffect_Num:[Float:StateArg4]%>의 잠금 <Corrosion:부식> 피해를 주고, 각 위치의 다른 깨어남체의 명령 카드에 <ErosionColorInkKeywords:인지 착란>을 부여하며 1장의 <Falltospace2[StateArg3]:「위를 향한 추락」>을 드오루 덱에 셔플한다. <RetainIconKeywords:보존>. <DepleteIconKeywords:소모>."
+    Text = "파티 유일: 탐색 시작 시, <Falltospace1[StateArg3]:「인세로의 내딛음」> 1장을 생성하여 덱에 넣는다. 「인세로의 내딛음」: 행동력 소모 0. 전체 적에게 장착자의 공격력 <WeaponEffect_Num:[StateArg1]%> 및 대상 최대 HP의 <WeaponEffect_Num:[Float:StateArg4]%>만큼 고정 <Corrosion:침식> 피해를 입히고, 다른 각성체의 명령 카드에 <ErosionColorInkKeywords:「인지 착란」>을 부여한다. <Falltospace2[StateArg3]:「위를 향한 추락」> 1장을 생성해 드로우 덱에 넣는다. <RetainIconKeywords:보존>. <DepleteIconKeywords:소모>."
   },
   State_145554_Name = {
     Text = "위를 향한 추락"
   },
   State_145554_WeaponDesc = {
-    Text = "탐색 시작 후, 1장의 <Falltospace1[StateArg3]:「인세로의 내딛음」>을 덱에 추가합니다. 「인세로의 내딛음」: 행동력 0 소모. 모든 적에게 장착자 공격력 <WeaponEffect_Num:[StateArg1]%> 및 최대 HP <WeaponEffect_Num:[Float:StateArg4]%>의 잠금 <Corrosion:부식> 피해를 주고, 각 위치의 다른 깨어남체의 명령 카드에 <ErosionColorInkKeywords:인지 착란>을 부여하며 1장의 <Falltospace2[StateArg3]:「위를 향한 추락」>을 드오루 덱에 셔플한다. <RetainIconKeywords:보존>. <DepleteIconKeywords:소모>"
+    Text = "탐색 시작 시, <Falltospace1[StateArg3]:「인세로의 내딛음」> 1장을 생성하여 덱에 넣는다. 「인세로의 내딛음」: 행동력 소모 0. 전체 적에게 장착자의 공격력 <WeaponEffect_Num:[StateArg1]%> 및 대상 최대 HP의 <WeaponEffect_Num:[Float:StateArg4]%>만큼 고정 <Corrosion:침식> 피해를 입히고, 다른 각성체의 명령 카드에 <ErosionColorInkKeywords:「인지 착란」>을 부여한다. <Falltospace2[StateArg3]:「위를 향한 추락」> 1장을 생성해 드로우 덱에 넣는다. <RetainIconKeywords:보존>. <DepleteIconKeywords:소모>."
   },
   State_145572_Desc = {
-    Text = "매 턴 시작 시, 다른 모든 깨어남체가 <Damage:[Damage:Layer]> 관통 피해를 입힙니다."
+    Text = "매 턴 시작 시, 다른 모든 각성체가 <Damage:[Damage:Layer]> 관통 피해를 입힙니다."
   },
   State_145572_Name = {
     Text = "고래를 삼킨 폭풍"
@@ -3546,14 +3484,14 @@ local Text_State = readonly({
   State_145619_Name = {Text = "중상"},
   State_145620_Name = {Text = "공허"},
   State_145621_Desc = {
-    Text = "「선물」 효과가 50% 감소합니다."
+    Text = "「선물」 효과가 50% 감소한다."
   },
   State_145621_Name = {
     Text = "<Bleesing_Exaggerate:허풍>"
   },
   State_145622_Name = {Text = "둔화"},
   State_145623_Desc = {
-    Text = "자신에게 무작위로 1가지 다른 효과를 부여합니다: 2턴 허약, 2턴 손상, 2턴 치명타, 최대 HP 1%에 해당하는 중독 부여, 2스택 공허, 손 안의 무작위 카드 2장에 1스택 둔화 부여, 임시 증상 카드 2장 생성(전투 간 계승 불가)하여 드로우 덱 상단에 추가."
+    Text = "자신에게 랜덤 효과 1종을 부여한다: 2턴 허약, 2턴 손상, 2턴 중상, 최대 HP의 1%에 해당하는 중독, 공허 2스택, 손에 든 랜덤 카드 2장에 둔화 1스택 부여, 드로우 덱 상단에 임시 증상 카드 2장(전투 간 계승 불가) 생성 후 추가."
   },
   State_145623_Name = {
     Text = "<Bleesing_Negative:은폐된 살의>"
@@ -3565,7 +3503,7 @@ local Text_State = readonly({
   State_145626_Name = {Text = "손상"},
   State_145627_Name = {Text = "중독"},
   State_145628_Desc = {
-    Text = "2턴 후 「선물」 효과를 획득합니다."
+    Text = "2턴 후 「선물」 효과를 획득한다."
   },
   State_145628_Name = {
     Text = "<Bleesing_Delay:놓쳐진 기회>"
@@ -3647,16 +3585,13 @@ local Text_State = readonly({
     Text = "리셋 후 HP 변화"
   },
   State_145693_Desc = {
-    Text = "턴 종료 후, 행동력 소모가 [Layer] 감소하며, 버려진 후에도 이 효과가 발동된다."
+    Text = "턴 종료 후, 행동력 소모가 [Layer] 감소하며, 버린 후에도 해당 효과가 발동된다."
   },
   State_145693_Name = {
     Text = "<PrepareKeypvewordscolour:예비[Layer]>"
   },
   State_145693_WeaponDesc = {
-    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
-  },
-  State_145694_Name = {
-    Text = "흑소와의 공생"
+    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있게 된다."
   },
   State_145698_Desc = {
     Text = "잠금된 <StatusApplier:>을 우선 공격하며, 단일 대상 선택 시 잠금 대상만 선택 가능하고 도발과 은신을 무시합니다."
@@ -3667,13 +3602,13 @@ local Text_State = readonly({
   },
   State_145699_Name = {Text = "잠금"},
   State_145709_Desc = {
-    Text = "스택당 카라부 체력의 10%에 해당하는 최대 HP가 증가하며, 「과식」은 최대 50스택까지 쌓입니다. 이 상태를 획득할 때 이미 상한에 도달한 경우, 초과 1스택마다 동일량의 3배에 해당하는 HP를 회복합니다. 보스전이 아닌 전투 1회당 최대 10스택의 「과식」을 획득할 수 있습니다. 전투 종료 시 제거되지 않습니다."
+    Text = "스택당 카라부 체력의 10%에 해당하는 HP 상한이 증가하고, 「과식」은 최대 50스택까지 중첩된다. 해당 상태 획득 시 이미 상한에 도달했을 경우에는, 초과되는 1스택당 3배에 해당하는 HP를 회복하는 것으로 대체된다. 보스가 등장하지 않는 전투마다 「과식」을 최대 10스택까지 획득할 수 있다. 전투 종료 시 제거되지 않는다."
   },
   State_145709_Name = {
-    Text = "<WormGrowth1:포식>"
+    Text = "<WormGrowth1:과식>"
   },
   State_145710_Desc = {
-    Text = "당신도 축복의 일부랍니다~. 카라부의 광기 폭발로 소모되어 버프를 획득할 수 있으며, 이 상태는 최대 5스택까지 쌓입니다. 전투 종료 후 제거되지 않습니다."
+    Text = "당신도 축복의 일부랍니다~. 카라부의 광기 폭발로 소모되어 버프를 획득할 수 있으며, 이 상태는 최대 5층까지 쌓이고 전투 종료 후 제거되지 않습니다."
   },
   State_145710_Name = {
     Text = "<SacrificialMark1:봉헌>"
@@ -3685,7 +3620,7 @@ local Text_State = readonly({
     Text = "리셋 후 HP 변화"
   },
   State_146041_Desc = {
-    Text = "해당 각성체가 세속의 소란에서 벗어난 듯한 느낌을 받는다.\n·턴 종료 전까지 어떠한 행동도 할 수 없으며, 피해를 99% 감소시킨다. 대상에게 내성이 없을 경우 대상에게 내성을 부여한다.\n·효과 종료 시 아군 전체에게 <Damage:[Layer]> 의 순수 피해를 입힌다.\n·부여 시 대상이 내성을 보유하고 있을 경우, 즉시 기만을 종료하고 대상에게 입히는 피해가 2배가 된다."
+    Text = "해당 각성체가 세속의 소란에서 벗어난 듯한 느낌을 받는다.\n·턴 종료 전까지 어떠한 행동도 할 수 없으며, 피해를 99% 감소시킨다. 예비 대상에게 내성이 없을 경우 대상에게 내성을 부여한다.\n·효과 종료 시 아군 전체에게 <Damage:[Layer]> 의 순수 피해를 입힌다.\n·부여 시 대상이 내성을 보유하고 있을 경우, 즉시 기만을 종료하고 대상에게 입히는 피해가 2배가 된다."
   },
   State_146041_Name = {Text = "기만"},
   State_146043_Desc = {
@@ -3737,7 +3672,7 @@ local Text_State = readonly({
     Text = "<Shimieluotanhuodong2:전의>"
   },
   State_146129_Desc = {
-    Text = "모든 깨어남체의 최종 피해 +[Layer]%."
+    Text = "모든 각성체의 최종 피해 +[Layer]%."
   },
   State_146129_Name = {
     Text = "별하늘 고래의 살의"
@@ -3749,18 +3684,18 @@ local Text_State = readonly({
     Text = "<Shimieluotanhuodong1:전의>"
   },
   State_146154_Desc = {
-    Text = "해당 깨어남체가 기분 좋게 느끼도록 합니다. 해당 깨어남체의 「스킬」이 「축복?」으로 변화되며, 변화 후 동일한 스택 수를 소비합니다."
+    Text = "해당 각성체가 기분 좋게 느끼도록 합니다. 해당 각성체의 「스킬」이 「축복?」으로 변화되며, 변화 후 동일한 스택 수를 소비합니다."
   },
   State_146154_Name = {
     Text = "<PVPBlessColour:축복>"
   },
   State_146155_Desc = {
-    Text = "이 깨어남체의 컨디션이 좋습니다.\n·앞으로 [Layer] 장의 「스킬」이 「축복?」으로 변화되며, 변화 후 동일한 스택 수를 소모합니다."
+    Text = "이 각성체의 컨디션이 좋습니다.\n·앞으로 [Layer] 장의 「스킬」이 「축복?」으로 변화되며, 변화 후 동일한 스택 수를 소모합니다."
   },
   State_146155_Name = {Text = "축복"},
   State_146155_WeaponDesc = {Text = "아니요"},
   State_146202_Desc = {
-    Text = "해당 각성체가 세속의 소란에서 벗어난 듯한 느낌을 받게 한다.\n·턴 종료 전까지 어떠한 행동도 할 수 없으며, 피해를 99% 감소시킨다. 대상에게 내성이 없을 경우 대상에게 내성을 부여한다.\n·효과 종료 시 아군 전체에게 동일한 스택 수만큼의 순수 피해를 입힌다.\n·부여 시 대상이 내성을 보유하고 있을 경우, 즉시 기만을 종료하고 대상에게 입히는 피해가 2배가 된다."
+    Text = "해당 각성체가 세속의 소란에서 벗어난 듯한 느낌을 받게 한다.\n·턴 종료 전까지 어떠한 행동도 할 수 없으며, 피해를 99% 감소시킨다. 예비 대상에게 내성이 없을 경우 대상에게 내성을 부여한다.\n·효과 종료 시 아군 전체에게 동일한 스택 수만큼의 순수 피해를 입힌다.\n·부여 시 대상이 내성을 보유하고 있을 경우, 즉시 기만을 종료하고 대상에게 입히는 피해가 2배가 된다."
   },
   State_146202_Name = {
     Text = "<CardKeyWord:현혹>"
@@ -3776,7 +3711,7 @@ local Text_State = readonly({
     Text = "거짓이 아닌 것"
   },
   State_146383_Desc = {
-    Text = "상태 추가 후, 카드 사용 후, 각 깨어남체의 은열쇠 충전 레벨을 갱신하고 출력합니다."
+    Text = "영지 각성은 예비 1을 획득하며, 매 턴 첫 번째로 사용 시 보유한 은열쇠를 자동으로 해방한다."
   },
   State_146383_Name = {
     Text = "효율 입구"
@@ -3786,7 +3721,7 @@ local Text_State = readonly({
   },
   State_146384_Name = {Text = "효율 값"},
   State_146385_Desc = {
-    Text = "상태 추가 후, 카드 사용 후, 각 깨어남체의 은열쇠 충전 레벨을 갱신하고 출력합니다."
+    Text = "상태 추가 후, 카드 사용 후, 각 각성체의 은열쇠 충전 레벨을 갱신하고 출력합니다."
   },
   State_146385_Name = {
     Text = "레벨 입구"
@@ -3796,13 +3731,13 @@ local Text_State = readonly({
   },
   State_146386_Name = {Text = "레벨 값"},
   State_146446_Desc = {
-    Text = "깨어남체 방어력, P1: [StateArg1], P2: [StateArg2], P3: [StateArg3], P4: [StateArg4]."
+    Text = "각성체 방어력, P1: [StateArg1], P2: [StateArg2], P3: [StateArg3], P4: [StateArg4]."
   },
   State_146446_Name = {
     Text = "방어 속성 목록"
   },
   State_146448_Desc = {
-    Text = "깨어남체 공격력, P1: 힘[StateArg1] 강도[StateArg2], P2: 힘[StateArg3] 강도[StateArg4], P3: 힘[StateArg5] 강도[StateArg6], P4: 힘[StateArg7] 강도[StateArg8]."
+    Text = "각성체 공격력, P1: 힘[StateArg1] 강도[StateArg2], P2: 힘[StateArg3] 강도[StateArg4], P3: 힘[StateArg5] 강도[StateArg6], P4: 힘[StateArg7] 강도[StateArg8]."
   },
   State_146448_Name = {
     Text = "공격 속성 목록"
@@ -3838,37 +3773,37 @@ local Text_State = readonly({
     Text = "원초 혼돈 메커니즘"
   },
   State_146644_Desc = {
-    Text = "영지 깨어남은 예비 1을 획득하며, 매 턴 첫 번째로 사용 시 보유한 은열쇠를 자동으로 해방한다."
+    Text = "신 혼돈 영역에서 매 턴 첫 번째로 영지 각성을 사용할 때 보유한 은열쇠를 자동으로 해방한다. 현재 사용 가능."
   },
   State_146644_Name = {
     Text = "원초의 메아리"
   },
   State_146645_Desc = {
-    Text = "신 혼돈 영역에서 매 턴 첫 번째로 영지 깨어남을 사용할 때 보유한 은열쇠를 자동으로 해방한다. 현재 사용 가능."
+    Text = "신 혼돈 영역에서 매 턴 첫 번째로 영지 각성을 사용할 때 보유한 은열쇠를 자동으로 해방한다. 현재 사용 가능."
   },
   State_146645_Name = {
     Text = "사용 가능 표식"
   },
   State_146646_Desc = {
-    Text = "기본 은열쇠 에너지 상한이 2000으로 변경된다. 은열쇠 에너지 획득 규칙이 다음으로 대체된다: 깨어남체가 매 턴 첫 번째로 명령 카드를 사용할 때, 은열쇠 충전 레벨의 3배 + 100의 은열쇠 에너지를 획득한다."
+    Text = "기본 은열쇠 에너지 상한이 2000으로 변경된다. 은열쇠 에너지 획득 규칙이 다음으로 대체된다: 각성체가 매 턴 첫 번째로 명령 카드를 사용할 때, 은열쇠 충전 레벨의 3배 + 100의 은열쇠 에너지를 획득한다."
   },
   State_146646_Name = {
     Text = "신 혼돈 열쇠의 힘 규칙"
   },
   State_146651_Desc = {
-    Text = "이 깨어남체의 공격력 속성을 [Layer]% 높인다."
+    Text = "이 각성체의 공격력 속성을 [Layer]% 높인다."
   },
   State_146651_Name = {
     Text = "혼돈·공격"
   },
   State_146652_Desc = {
-    Text = "전투 시작 후 1회에 한해, 각 깨어남체의 은열쇠 충전 효율을 은열쇠 충전 레벨의 평균값으로 변경한다."
+    Text = "전투 시작 후 1회에 한해, 각 각성체의 은열쇠 충전 효율을 은열쇠 충전 레벨의 평균값으로 변경한다."
   },
   State_146652_Name = {
     Text = "원초 균형"
   },
   State_146653_Desc = {
-    Text = "이 깨어남체의 방어력 속성을 [Layer]% 높입니다."
+    Text = "이 각성체의 방어력 속성을 [Layer]% 높입니다."
   },
   State_146653_Name = {
     Text = "혼돈·방어"
@@ -3880,7 +3815,7 @@ local Text_State = readonly({
     Text = "고래를 삼킨 폭풍"
   },
   State_147058_Name = {
-    Text = "장식품 36호실타래의 고리"
+    Text = "장식품 36호실의 고리"
   },
   State_147079_Desc = {
     Text = "이 카드는 버릴 수 없으며, 변화할 수 없습니다."
@@ -3902,7 +3837,7 @@ local Text_State = readonly({
     Text = "다음에 사용하는 <DerivativeCardKeywords_152:「선녀의 은총」>의 <Blessing:은총> 효과가 50% 증가"
   },
   State_147737_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착 시 [StateArg1] <MaxHPKeywords:최대 HP>를 획득한다. 턴 시작 시, 적 전체에게 <Damage:[Damage:StateArg2]> <PVPBleedingKeywords:출혈> 피해를 입힌다,"
+    Text = "<PVPWeaponKeywords:명륜>: 장착 시 [StateArg1] <MaxHPKeywords:최대 HP>를 획득한다. 턴 시작 시, 모든 적에게 <Damage:[Damage:StateArg2]> <PVPBleedingKeywords:출혈> 피해를 입힌다."
   },
   State_147737_Name = {
     Text = "어둠에서 어둠으로"
@@ -3938,7 +3873,7 @@ local Text_State = readonly({
     Text = "상태@카라부 활동 임시 열쇠의 힘 상한 추가_일반 혼돈"
   },
   State_147797_Desc = {
-    Text = "광기, <PowerIconKeywords:힘>, HP, 은열쇠 에너지, 행동력 및 드로우를 획득하거나 잃을 수 있습니다."
+    Text = "광기, HP, 은열쇠 에너지, 행동력 및 드로우를 획득하거나 잃을 수 있으며, <PowerIconKeywords:힘>을 획득하거나 <ExhaustionIconKeywords:힘>이 감소할 수도 있습니다."
   },
   State_147797_Name = {
     Text = "로열 마리 초콜릿"
@@ -3949,23 +3884,23 @@ local Text_State = readonly({
   State_147800_Name = {
     Text = "로열 마리 초콜릿"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "[Layer]장 카드 뽑기"
   },
-  State_147870_Name = {
+  State_147870_Desc = {
     Text = "전체 적에게 [Layer]턴 허약 부여"
   },
-  State_147871_Name = {
+  State_147871_Desc = {
     Text = "광기 [Energy:DescArg1]pt 획득"
   },
-  State_147872_Name = {
+  State_147872_Desc = {
     Text = "전체 적에게 [Layer]턴 취약 부여"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "[Layer] 행동력 획득"
   },
-  State_147874_Name = {
-    Text = "[Block:DescArg1] 실타래드 획득"
+  State_147874_Desc = {
+    Text = "[Block:DescArg1] 실드 획득"
   },
   State_147962_Desc = {
     Text = "이후 플레이어가 「<DerivativeCardKeywords_158:대죄>」를 사용할 때 <MonsterSinMarkKeywords:죄인> 스택을 50%만 해제하며, 명령 카드를 1장 사용할 때마다 「성자·백야」가 <MonsterSinMarkKeywords:죄인> 1 스택을 획득합니다."
@@ -3990,11 +3925,9 @@ local Text_State = readonly({
     Text = "신의 새 계약"
   },
   State_147971_Desc = {
-    Text = "이 각성체는 아직 각성하지 않았습니다… 쓰러지기 직전에 HP를 회복하고 <InvincibleUntilRoused:은심 고정> 1 스택을 획득하며, 각성 후 <InvincibleUntilRoused:은심 고정>을 해제하고 진정한 형태로 전투를 시작합니다."
+    Text = "이 각성체는 아직 각성하지 않았음…쓰러지기 직전에 HP를 회복하고 1단계 <InvincibleUntilRoused:은심 고정>을 획득하며, 각성 발동 후, 턴 종료 시 <InvincibleUntilRoused:은심 고정>을 해제하고 진정한 형태로 전투를 시작함."
   },
-  State_147971_Name = {
-    Text = "미깨어남"
-  },
+  State_147971_Name = {Text = "미각성"},
   State_147972_Desc = {
     Text = "스택당 「성자·백야」가 가하는 피해에 1% <BleedingIconKeywords:출혈>을 추가합니다."
   },
@@ -4020,25 +3953,13 @@ local Text_State = readonly({
     Text = "고통 구원"
   },
   State_148020_Desc = {
-    Text = "모든 피해에 면역되고 HP를 잃을 수 없으며, 각성 후 제거됩니다."
+    Text = "모든 피해에 면역되며 HP를 잃을 수 없음. 각성 발동 후, 턴 종료 시 제거."
   },
   State_148020_Name = {
-    Text = "은심 잠금"
+    Text = "은심 고정"
   },
   State_148021_Name = {
     Text = "상태@몬스터 공용 소생 각성 전 면역 해제 표식"
-  },
-  State_148073_Name = {
-    Text = "카드 1장을 뽑습니다"
-  },
-  State_148074_Desc = {
-    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:유지>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
   },
   State_148076_Name = {
     Text = "정화의 길 카드 사용 감지"
@@ -4071,19 +3992,17 @@ local Text_State = readonly({
     Text = "턴 종료까지 방어막을 획득할 수 없습니다."
   },
   State_148386_Name = {
-    Text = "속박의 사슬"
+    Text = "구속의 사슬"
   },
   State_148387_Desc = {
-    Text = "이 각성체는 아직 각성하지 않았습니다… 쓰러지기 직전에 HP를 회복하고 <InvincibleUntilRoused:은심 고정> 1 스택을 획득하며, 각성 후 <InvincibleUntilRoused:은심 고정>을 해제하고 진정한 형태로 전투를 시작합니다."
+    Text = "이 각성체는 아직 각성하지 않았음…쓰러지기 직전에 HP를 회복하고 1단계 <InvincibleUntilRoused:은심 고정>을 획득하며, 각성 발동 후, 턴 종료 시 <InvincibleUntilRoused:은심 고정>을 해제하고 진정한 형태로 전투를 시작함."
   },
-  State_148387_Name = {
-    Text = "미깨어남"
-  },
+  State_148387_Name = {Text = "미각성"},
   State_148391_Desc = {
     Text = "턴 종료까지 자신이 가하는 피해에 100% <BleedingIconKeywords:출혈>을 추가합니다."
   },
   State_148391_Name = {
-    Text = "속박의 사슬"
+    Text = "구속의 사슬"
   },
   State_148392_Desc = {
     Text = "턴 시작 후 해제됩니다. 10 스택에 도달하면, 다음에 카드를 사용한 직후 즉시 행동하고, 광열을 제거하며 의도를 「선혈의 사슬」로 전환합니다."
@@ -4095,7 +4014,7 @@ local Text_State = readonly({
     Text = "턴 시작 시 <ResentChainsKeywords:증오의 사슬> 1 스택을 획득합니다. 의도가 「피에 굶주린 철구」로 전환될 때, 적의 턴 종료까지 모든 피해와 HP 손실 효과에 면역됩니다."
   },
   State_148394_Name = {
-    Text = "영혼 사냥 선언"
+    Text = "영혼을 거두리"
   },
   State_148395_Desc = {
     Text = "모든 피해(관통 피해 포함)에 면역되며 HP를 잃을 수 없습니다. 적의 턴 종료 후 제거됩니다."
@@ -4140,13 +4059,13 @@ local Text_State = readonly({
     Text = "지연 힘1"
   },
   State_148511_Desc = {
-    Text = "팀 유니크: 탐색 시작 후, <Backupbody[StateArg3]:「영혼의 동조」> 카드 1장을 덱에 추가합니다. 「영혼의 동조」: 행동력 소비 0, 사용 후 행동력 1 포인트 획득. <RetainIconKeywords:보존>: 장착자 체력의 <WeaponEffect_Num:[StateArg1]%>에 해당하는 고정 HP 회복량과 <WeaponEffect_Num:[StateArg2]> 포인트의 고정 광기를 이 카드에 축적합니다. 이 카드가 파괴되지 않은 경우, 한 번의 사망을 면역하고 축적된 모든 HP 회복량과 광기를 방출한 후 이 카드를 <DestructionKeywords:파괴>합니다."
+    Text = "파티 유일: 탐색 시작 시, <Backupbody[StateArg3]:「영혼의 동조」> 1장을 생성하여 덱에 넣는다. 「영혼의 동조」: 행동력 소모 0, 사용 시 행동력을 1pt 획득한다. <RetainIconKeywords:보존>: 장착자 체력의 <WeaponEffect_Num:[StateArg1]%>에 해당하는 고정 HP 회복량과 고정 광기 <WeaponEffect_Num:[StateArg2]>pt를 해당 카드에 적립한다. 해당 카드가 파괴되지 않았다면, 죽음을 1회 면역하고 적립된 모든 HP 회복량과 광기를 방출한 후, 카드를 <DestructionKeywords:파괴>시킨다."
   },
   State_148511_Name = {
     Text = "영혼의 동조"
   },
   State_148511_WeaponDesc = {
-    Text = "탐색 시작 후, <Backupbody[StateArg3]:「영혼의 동조」> 카드 1장을 덱에 추가합니다. 「영혼의 동조」: 행동력 소비 0, 사용 후 행동력 1 포인트 획득. <RetainIconKeywords:보존>: 장착자 체력의 <WeaponEffect_Num:[StateArg1]%>에 해당하는 고정 HP 회복량과 <WeaponEffect_Num:[StateArg2]> 포인트의 고정 광기를 이 카드에 축적합니다. 이 카드가 파괴되지 않은 경우, 한 번의 사망을 면역하고 축적된 모든 HP 회복량과 광기를 방출한 후 이 카드를 <DestructionKeywords:파괴>합니다."
+    Text = "탐색 시작 시, <Backupbody[StateArg3]:「영혼의 동조」> 1장을 생성하여 덱에 넣는다. 「영혼의 동조」: 행동력 소모 0, 사용 시 행동력을 1pt 획득한다. <RetainIconKeywords:보존>: 장착자 체력의 <WeaponEffect_Num:[StateArg1]%>에 해당하는 고정 HP 회복량과 고정 광기 <WeaponEffect_Num:[StateArg2]>pt를 해당 카드에 적립한다. 해당 카드가 파괴되지 않았다면, 죽음을 1회 면역하고 적립된 모든 HP 회복량과 광기를 방출한 후, 카드를 <DestructionKeywords:파괴>시킨다."
   },
   State_148513_Desc = {
     Text = "상대 턴 종료 시 손패를 버리지 않는다. 턴 종료 시 순서대로 <FragileIconKeywords:손상>, <WeaknessIconKeywords:허약>, <HeavyInjuryKeywords:중상>, <VulnerabilityIconKeywords:취약>을 2스택 부여한다."
@@ -4160,19 +4079,13 @@ local Text_State = readonly({
   State_148520_Name = {
     Text = "사슬에 묶인 원한"
   },
-  State_148522_Desc = {
-    Text = "팀 유니크: 장착자의 「광기 폭발」이 주는 보호막과 힘이 <WeaponEffect_Num:[StateArg1]%> 증가합니다."
-  },
-  State_148524_Desc = {
-    Text = "팀 유니크: 장착자의 「광기 폭발」이 주는 보호막과 힘이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 장착자의 「방어」가 주는 보호막이 <WeaponEffect_Num:[StateArg2]%> 증가합니다. 장착자가 「방어」를 사용한 후 장착자 공격력의 <WeaponEffect_Num:[StateArg3]%>에 해당하는 힘을 획득합니다."
-  },
   State_148540_Desc = {
     Text = "지연[Layer] : <AwakerName:[DescArg1]>의 행동력이 가장 높은 [StateArg1]장의 명령 카드의 행동력 소비가 [StateArg2] 감소합니다."
   },
   State_148540_Name = {
     Text = "예지의 거울 - 지연[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "손에서 선택한 각성체 카드의 「둔화」 효과 제거"
   },
   State_148544_Desc = {
@@ -4193,7 +4106,7 @@ local Text_State = readonly({
   State_148548_Name = {
     Text = "그림자에 스며들다"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "손에 있는 모든 「예비」 효과 발동"
   },
   State_148553_Desc = {
@@ -4232,11 +4145,11 @@ local Text_State = readonly({
   State_148561_Name = {
     Text = "<ExclamationPointColour:왜곡된 소망>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "선택한 각성체가 광기 10점 획득"
   },
   State_148563_Desc = {
-    Text = "지연[Layer] : <AwakerName:[DescArg1]>의 다음 광기 폭발 시 획득하는 방어막과 HP 회복이 [StateArg1]% 증가합니다."
+    Text = "지연[Layer] ：<AwakerName:[DescArg1]> 이(가) 다음 광기 폭발로 획득하는 최종 실드와 HP 회복이 [StateArg1]％ 증가한다."
   },
   State_148563_Name = {
     Text = "공정의 깃털 - 지연[Layer]"
@@ -4245,10 +4158,10 @@ local Text_State = readonly({
     Text = "<AwakerName:[DescArg1]>의 다음 광기 폭발이 주는 피해에 [Layer]% 운명 재단을 추가로 부여합니다."
   },
   State_148566_Name = {
-    Text = "운명의 실타래"
+    Text = "운명의 실"
   },
   State_148569_Desc = {
-    Text = "<AwakerName:[DescArg1]>의 다음 광기 폭발 시 획득하는 방어막과 HP 회복이 [Layer]% 증가합니다."
+    Text = "<AwakerName:[DescArg1]> 이(가) 다음 광기 폭발로 획득하는 최종 실드와 HP 회복이 [Layer]％ 증가한다."
   },
   State_148569_Name = {
     Text = "공정의 깃털"
@@ -4265,8 +4178,32 @@ local Text_State = readonly({
   State_148574_Name = {
     Text = "운명의 실 - 지연[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "선택한 각성체가 광기 20점 획득"
+  },
+  State_148975_Desc = {
+    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:보존>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:명륜>: 미설정"
+  },
+  State_148978_Name = {
+    Text = "서약·오지에 SR(임시 텍스트)"
+  },
+  State_148980_Desc = {
+    Text = "카드 1장을 뽑습니다"
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:명륜>: 미설정"
+  },
+  State_148985_Name = {
+    Text = "서약·오지에 전용 무기(임시 텍스트)"
   },
   State_149089_Name = {
     Text = "상태@등불견 소형 삼킴 광기 표식"
@@ -4276,10 +4213,10 @@ local Text_State = readonly({
   },
   State_149092_Name = {Text = "삼킴"},
   State_149094_Desc = {
-    Text = "팀 유니크: 장착자의 광기 폭발이 주는 기초 보호막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 장착자가 <WeaknessIconKeywords:허약>을 유발하는 명령 카드를 사용한 후, 다음 장착자의 명령 카드가 주는 기초 보호막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 「진홍빛 용광로」 사용 시 장착자의 행동력 소비가 가장 높은 스킬 카드 1장을 뽑고, <EmbryoFusionIconKeywords:배아 융합> +<WeaponEffect_Num: [StateArg1]>, 3턴 쿨다운."
+    Text = "팀 유니크: 장비자의 광기 폭발로 가하는 기초 보호막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 장비자가 <WeaknessIconKeywords:허약>을 유발하는 명령 카드를 사용한 후, 다음 장비자 명령 카드가 가하는 기초 보호막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 「진홍빛 용광로」 사용 시 장비자의 행동력 소비가 가장 높은 스킬 카드를 1장 드로우하고, <EmbryoFusionIconKeywords:배아 융합> +<WeaponEffect_Num: [StateArg1]>, 3턴 쿨다운."
   },
   State_149094_WeaponDesc = {
-    Text = "장착자의 광기 폭발이 주는 기초 보호막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 장착자가 <WeaknessIconKeywords:허약>을 유발하는 명령 카드를 사용한 후, 다음 장착자의 명령 카드가 주는 기초 보호막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 「진홍빛 용광로」 사용 시 장착자의 행동력 소비가 가장 높은 스킬 카드 1장을 뽑고, <EmbryoFusionIconKeywords:배아 융합> +<WeaponEffect_Num: [StateArg1]>, 3턴 쿨다운."
+    Text = "장비자의 광기 폭발로 가하는 기초 보호막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 장비자가 <WeaknessIconKeywords:허약>을 유발하는 명령 카드를 사용한 후, 다음 장비자 명령 카드가 가하는 기초 보호막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 「진홍빛 용광로」 사용 시 장비자의 행동력 소비가 가장 높은 스킬 카드를 1장 드로우하고, <EmbryoFusionIconKeywords:배아 융합> +<WeaponEffect_Num: [StateArg1]>, 3턴 쿨다운."
   },
   State_149122_Desc = {
     Text = "사망 후 즉시 무작위 「하티 사냥 무리」 또는 「스콜 사냥 무리」 1명을 소환하여 해당 개체의 「군집 효과」를 1 스택 감소시킵니다."
@@ -4349,7 +4286,7 @@ local Text_State = readonly({
     Text = "<BlueKeyWord:뼈를 에는 추위>"
   },
   State_149169_Desc = {
-    Text = "스택당 카라부 체력의 15%에 해당하는 최대 HP가 증가하며, 「과식」은 최대 50스택까지 쌓입니다. 이 상태를 획득할 때 이미 상한에 도달한 경우, 초과 1스택마다 동일량의 3배에 해당하는 HP를 회복합니다. 보스전이 아닌 전투 1회당 최대 10스택의 「과식」을 획득할 수 있습니다. 전투 종료 시 제거되지 않습니다."
+    Text = "스택당 카라부 체력의 15%에 해당하는 HP 상한이 증가하고, 「과식」은 최대 50스택까지 중첩된다. 해당 상태 획득 시 이미 상한에 도달했을 경우에는, 초과되는 1스택당 3배에 해당하는 HP를 회복하는 것으로 대체된다. 보스가 등장하지 않는 전투마다 「과식」을 최대 10스택까지 획득할 수 있다. 전투 종료 시 제거되지 않는다."
   },
   State_149169_Name = {
     Text = "<WormGrowth2:과식>"
@@ -4491,7 +4428,7 @@ local Text_State = readonly({
     Text = "받는 광기 폭발 피해 +50%"
   },
   State_149265_Desc = {
-    Text = "사망 후 즉시 무작위 「웬디고」를 소환하고, 해당 개체의 「군집 효과」를 1층 감소시킵니다."
+    Text = "사망 후 즉시 「망설자 군집」 또는 「등불 포식자 군집」을 소환하여, 해당 대상의 「군집 효과」를 1단계 감소시킨다. 예비"
   },
   State_149265_Name = {
     Text = "군집 효과"
@@ -4509,7 +4446,7 @@ local Text_State = readonly({
     Text = "어둠 속으로 잠기다"
   },
   State_149270_Desc = {
-    Text = "사망 후 즉시 무작위 「웬디고」를 소환하고, 해당 개체의 「군집 효과」를 1층 감소시킵니다."
+    Text = "사망 후 즉시 「등불 포식자 군집」 또는 「망설자 군집」을 소환하여, 해당 대상의 「군집 효과」를 1단계 감소시킨다. 예비"
   },
   State_149270_Name = {
     Text = "군집 효과"
@@ -4518,11 +4455,9 @@ local Text_State = readonly({
     Text = "상태@등불 기도자 둔화 스택 기록"
   },
   State_149391_Desc = {
-    Text = "이 각성체는 아직 각성하지 않았습니다… 쓰러지기 직전에 HP를 회복하고 <InvincibleUntilRoused:은심 고정> 1 스택을 획득하며, 각성 후 <InvincibleUntilRoused:은심 고정>을 해제하고 진정한 형태로 전투를 시작합니다."
+    Text = "이 각성체는 아직 각성하지 않았음…쓰러지기 직전에 HP를 회복하고 1단계 <InvincibleUntilRoused:은심 고정>을 획득하며, 각성 발동 후, 턴 종료 시 <InvincibleUntilRoused:은심 고정>을 해제하고 진정한 형태로 전투를 시작함."
   },
-  State_149391_Name = {
-    Text = "미깨어남"
-  },
+  State_149391_Name = {Text = "미각성"},
   State_149398_Desc = {
     Text = "「백설 요정」의 의도가 「흩날리는 눈의 저주」로 전환될 때 1층을 소모하고, 의도를 「기적의 축복」으로 변경합니다."
   },
@@ -4537,7 +4472,7 @@ local Text_State = readonly({
     Text = "크리티컬 불가, 기본 피해로 간주하지 않으며, 최종 피해 등의 보너스 영향을 받지 않음."
   },
   State_149418_Name = {
-    Text = "<RealDamage:잠금 피해>"
+    Text = "<RealDamage:고정 피해>"
   },
   State_149419_Name = {
     Text = "<Rune_6:철벽>"
@@ -4580,13 +4515,13 @@ local Text_State = readonly({
   },
   State_149576_Name = {Text = "과식"},
   State_149618_Desc = {
-    Text = "2 턴 후, 다음 효과 발동:\n[DescArg1] 점 행동력 획득. \n[DescArg2] 점 힘 획득. \n[DescArg3] 점 은열쇠 에너지 획득. \n[DescArg5] 점 광기 획득. \n[DescArg6] 장 드로우.\n[DescArg7] 점 임시 피해 증폭 획득.\n모든 적의 힘을 임시로 [DescArg4] 점 감소시킨다."
+    Text = "2 턴 후, 다음 효과 발동:\n행동력 [DescArg1] 점 획득. \n힘 [DescArg2] 점 획득. \n은열쇠 에너지 [DescArg3] 점 획득. \n고정 광기 [DescArg5] 점 획득. \n카드 [DescArg6] 장 드로우.\n임시 피해 증폭 [DescArg7] 점 획득.\n모든 적의 힘을 임시로 [DescArg4] 점 감소."
   },
   State_149618_Name = {
     Text = "놓쳐진 기회2"
   },
   State_149619_Desc = {
-    Text = "1턴 후, 다음 효과를 발동합니다:\n[DescArg1] 점의 행동력을 획득합니다. \n[DescArg2] 점의 힘을 획득합니다. \n[DescArg3] 점의 은열쇠 에너지를 획득합니다. \n[DescArg5] 점의 광기를 획득합니다. \n카드를 [DescArg6] 장 드로우합니다.\n[DescArg7] 점의 임시 피해 증폭을 획득합니다.\n모든 적의 힘을 임시로 [DescArg4] 점 감소시킵니다."
+    Text = "1 턴 후, 다음 효과 발동:\n행동력 [DescArg1] 점 획득. \n힘 [DescArg2] 점 획득. \n은열쇠 에너지 [DescArg3] 점 획득. \n고정 광기 [DescArg5] 점 획득. \n카드 [DescArg6] 장 드로우.\n임시 피해 증폭 [DescArg7] 점 획득.\n모든 적의 힘을 임시로 [DescArg4] 점 감소."
   },
   State_149619_Name = {
     Text = "놓쳐진 기회1"
@@ -4665,7 +4600,7 @@ local Text_State = readonly({
     Text = "달콤한 열매의 낭설"
   },
   State_149744_Desc = {
-    Text = "다음 [Layer] 장 사용하는 축복이 부정적 효과를 발동하지 않는다"
+    Text = "다음 [Layer] 장의 카라부 「축복」은 「대가」를 발동하지 않습니다."
   },
   State_149744_Name = {
     Text = "요정님이 보우하사"
@@ -4688,35 +4623,17 @@ local Text_State = readonly({
   State_149782_Name = {
     Text = "천변만화의 열매"
   },
-  State_149787_Desc = {
-    Text = "1 중첩당 부서약·오지에의 명령 카드 최종 피해가 [DescArg2]% 증가하고, 턴 시작 시 드로우 수 -1, 치명타 피해가 [DescArg3]% 증가하며, 상한 [DescArg1] 중첩, 전투 종료 시 제거되지 않는다."
-  },
-  State_149787_Name = {
-    Text = "<KuangNu:암류>"
-  },
-  State_149788_Desc = {
-    Text = "부서약·오지에의 「스킬」을 사용할 때, 1 중첩을 소모하여 「방어」 1장을 드로우하고, 다음에 사용하기 전까지 보존 상태가 되며, 상한 [DescArg1] 중첩, 전투 종료 시 제거되지 않는다."
-  },
-  State_149788_Name = {
-    Text = "<ShuZui:자죄>"
-  },
   State_149789_Desc = {
     Text = "1 중첩당 부서약·오지에의 명령 카드 최종 피해가 33% 증가하고, 턴 시작 시 드로우 수 -1, 상한 [DescArg1] 중첩, 전투 종료 시 제거되지 않는다."
   },
   State_149789_Name = {
-    Text = "<KuangNu:암류>"
-  },
-  State_149790_Desc = {
-    Text = "1 중첩당 부서약·오지에의 명령 카드 최종 피해가 [DescArg2]% 증가하고, 턴 시작 시 드로우 수 -1, 상한 [DescArg1] 중첩, 전투 종료 시 제거되지 않는다."
-  },
-  State_149790_Name = {
-    Text = "<KuangNu:암류>"
+    Text = "<AnYong:암류>"
   },
   State_149791_Desc = {
-    Text = "부서약·오지에의 「스킬」을 사용할 때, 1 중첩을 소모하여 「방어」 1장을 드로우하고, 다음에 사용하기 전까지 보존 상태가 되며, 상한 [DescArg1] 중첩, 전투 종료 시 제거되지 않는다."
+    Text = "서약·오지에의 「스킬」을 사용할 때, 1스택을 소모하여 서약·오지에의 「방어」를 1장 뽑고 다음 사용 전까지 보존을 획득합니다. 최대 [DescArg1]스택, 전투 종료 시 제거되지 않습니다."
   },
   State_149791_Name = {
-    Text = "<ShuZui:자죄>"
+    Text = "<ZiZui:자신의 죄>"
   },
   State_149814_Desc = {
     Text = "임시 피해 증폭 +[Layer]%."
@@ -4732,51 +4649,75 @@ local Text_State = readonly({
     Text = "다음 [Layer] 장의 <AwakerName:[DescArg1]> 명령 카드가 주는 기초 보호막이 [StateArg1]% 증가합니다."
   },
   State_149892_Name = {
-    Text = "평온한 진실타래"
+    Text = "평온한 진실"
+  },
+  State_149913_Desc = {
+    Text = "턴 종료 전 <WeaknessIconKeywords:허약>, <VulnerabilityIconKeywords:취약> 상태를 적에게 반전시킵니다. 【심각하게 손상되어 효과를 발휘할 수 없습니다】"
   },
   State_149913_Name = {
-    Text = "상태@대식충 보물 특수효과_틴커트 파손"
+    Text = "예견의 거울（파손）"
+  },
+  State_149914_Desc = {
+    Text = "안개 방패 0층 보유, 턴 종료 후 적의 은열쇠 에너지 0 점 제거.【완전히 손상되어 효과 없음, 수리 불가】"
   },
   State_149914_Name = {
-    Text = "상태@대식충 보물 특수효과_윌리엄 파손"
+    Text = "악마의 열쇠（파손）"
+  },
+  State_149915_Desc = {
+    Text = "안개 방패 50층 보유, 턴 종료 후 적의 은열쇠 에너지 350 점 제거.【「은빛 열쇠의 이름으로·재주조」 발동 후 영구 파괴】"
   },
   State_149915_Name = {
-    Text = "상태@대식충 보물 특수효과_윌리엄"
+    Text = "악마의 열쇠"
+  },
+  State_149916_Desc = {
+    Text = "턴 시작 시 최대 HP의 0%에 해당하는 <CardKeyWord:서리 방패>를 획득합니다.【심각하게 손상되어 효과 없음】"
   },
   State_149916_Name = {
-    Text = "상태@대식충 보물 특수효과_카스토르 파손"
+    Text = "공정의 깃털（파손）"
+  },
+  State_149917_Desc = {
+    Text = "피해 적중 시 0% <BleedingIconKeywords:출혈>을 추가합니다.【심각하게 손상되어 효과 없음】"
   },
   State_149917_Name = {
-    Text = "상태@대식충 보물 특수효과_블러드 체인 히로 파손"
+    Text = "필멸의 눈（파손）"
   },
-  State_149918_Name = {
-    Text = "상태@대식충 턴 시작 테스트"
+  State_149919_Desc = {
+    Text = "턴 종료 전 <WeaknessIconKeywords:허약>, <VulnerabilityIconKeywords:취약> 상태를 적에게 반전시킵니다.【적의 공격을 1 턴 완전 방어 후 파괴】"
   },
   State_149919_Name = {
-    Text = "상태@대식충 보물 특수효과_틴커트"
+    Text = "예지의 거울"
+  },
+  State_149920_Desc = {
+    Text = "매 턴 [DescArg1] 층의 <MonsterCutKeywords:운명 재단>을 부여. 【깊은 상흔을 보유하면 깊은 상흔을 파괴하고 제거】"
   },
   State_149920_Name = {
-    Text = "상태@대식충 보물 특수효과_아라크네"
+    Text = "운명의 실"
+  },
+  State_149921_Desc = {
+    Text = "매 턴 [DescArg1] 층의 <MonsterCutKeywords:운명 재단>을 부여. 【심각한 손상, 효과 발동 불가】"
   },
   State_149921_Name = {
-    Text = "상태@대식충 보물 특수효과_아라크네 파손"
+    Text = "운명의 실（파손）"
+  },
+  State_149922_Desc = {
+    Text = "턴 시작 시 최대 HP의 3%에 해당하는 <CardKeyWord:서리 방패> ([DescArg2])를 획득합니다.【<CardKeyWord:서리 방패>를 2회 격파 후 파괴, 남은 횟수 [DescArg1] 회】"
   },
   State_149922_Name = {
-    Text = "상태@대식충 보물 특수효과_카스토르"
+    Text = "공정의 깃털"
+  },
+  State_149923_Desc = {
+    Text = "피해 적중 시 35% <BleedingIconKeywords:출혈>을 추가합니다.【광기 폭발 5회 발동 후 파괴, 남은 횟수 [DescArg1] 회】"
   },
   State_149923_Name = {
-    Text = "상태@대식충 보물 특수효과_블러드 체인 히로"
+    Text = "필멸의 눈"
   },
   State_149930_Desc = {
     Text = "1 중첩당 부서약·오지에의 명령 카드 최종 피해가 50% 증가하고, 턴 시작 시 드로우 수 -1, 상한 [DescArg1] 중첩, 전투 종료 시 제거되지 않는다."
   },
   State_149930_Name = {
-    Text = "<KuangNu:암류>"
+    Text = "<AnYong2:암류>"
   },
   State_149931_Desc = {
-    Text = "총 7가지 효과가 있으며, 다음을 포함합니다: 힘 획득, 드로우, 행동력 획득, 은열쇠 에너지 획득, 임시 피해 증폭 증가, 모든 각성체 광기 획득, 모든 적의 힘 임시 감소."
-  },
-  State_149931_Name = {
     Text = "<Blessing:선물>"
   },
   State_149933_Name = {
@@ -4789,7 +4730,889 @@ local Text_State = readonly({
     Text = "턴 종료까지 방어막을 획득할 수 없습니다."
   },
   State_149939_Name = {
-    Text = "속박의 사슬"
+    Text = "구속의 사슬"
+  },
+  State_150110_Desc = {
+    Text = "막히지 않은 피해를 가할 때, 5%를 <IntoxicationIconKeywords:중독>으로 전환하고 자신의 최대 HP를 1% 증가시킵니다. HP를 잃을 때마다 최대 최대 HP의 5%까지만 잃습니다 ([DescArg1])."
+  },
+  State_150110_Name = {
+    Text = "유혹의 열매"
+  },
+  State_150116_Desc = {
+    Text = "턴 시작 후 제거된다. 10단계에 도달한 후, 다음 카드 사용 후 즉시 행동하고 다음 의도로 전환한다."
+  },
+  State_150116_Name = {
+    Text = "임시 열광"
+  },
+  State_150118_Desc = {
+    Text = "초기에 임시 열광 10층을 보유합니다. 능동 피해를 1회 받을 때마다 임시 열광 1층을 획득합니다."
+  },
+  State_150118_Name = {
+    Text = "극통 광란"
+  },
+  State_150121_Desc = {
+    Text = "초기에 임시 열광 10층을 보유합니다. 능동 피해를 1회 받을 때마다 임시 열광 1층을 획득합니다."
+  },
+  State_150121_Name = {
+    Text = "극통 광란"
+  },
+  State_150413_Desc = {
+    Text = "턴 시작 후 제거된다. 10단계에 도달한 후, 다음 카드 사용 후 즉시 행동하고 다음 의도로 전환한다."
+  },
+  State_150413_Name = {
+    Text = "임시 열광"
+  },
+  State_150441_Desc = {
+    Text = "행동 불가, 턴 종료 시 1층 제거."
+  },
+  State_150441_Name = {
+    Text = "만물 질식"
+  },
+  State_150483_Name = {
+    Text = "피해 최고 각성체"
+  },
+  State_150484_Name = {
+    Text = "피해 최고 각성체"
+  },
+  State_150488_Desc = {
+    Text = "테스트 표시"
+  },
+  State_150488_Name = {
+    Text = "상태@거대 식세포 지렁이 현재 보물 카운트"
+  },
+  State_150510_Desc = {
+    Text = "<RetainIconKeywordsColour:집적 [Layer]>"
+  },
+  State_150512_Desc = {
+    Text = "<RetainIconKeywordsColour:집적 [Layer]>"
+  },
+  State_150534_Desc = {
+    Text = "매 턴 최대 HP의 1%에 해당하는 옛날 잔재를 획득하지만, 적은 매 턴 최대 HP의 15%에 해당하는 <BoneHitKeywords:작열>을 획득합니다."
+  },
+  State_150534_Name = {Text = "분리"},
+  State_150541_Name = {
+    Text = "칠성연주"
+  },
+  State_150543_Desc = {
+    Text = "행동 불가, 턴 종료 시 1층 제거."
+  },
+  State_150543_Name = {
+    Text = "만물 질식"
+  },
+  State_150544_Desc = {
+    Text = "손에 같은 이름의 카드가 2장 있으면, 같은 이름의 카드를 합쳐 업그레이드합니다."
+  },
+  State_150544_Name = {Text = "집적 2"},
+  State_150620_Name = {
+    Text = "예지의 거울"
+  },
+  State_150634_Desc = {
+    Text = "행동 불가, 잔여 [DescArg1] 턴."
+  },
+  State_150634_Name = {
+    Text = "만물 질식"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:사용 후 적 즉시 행동>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour:중독>"
+  },
+  State_151504_Desc = {
+    Text = "테스트. 플레이어 속성, 선택 가능.\n<BlueKeyWord:test_gcrbf_target_flg> 속성을 수정합니다.\n0=대상 계산 안 함, 1=전열 적, 2=후열 적, 3=무작위 적."
+  },
+  State_151504_Name = {
+    Text = "테스트·목표 식별"
+  },
+  State_151505_Desc = {
+    Text = "테스트. 플레이어 속성, 선택.\n<BlueKeyWord:test_gcrbf_caster_flg> 속성을 수정한다.\n0=기본 시전자, 1/2/3/4=각성체 배치 순서, 5=플레이어."
+  },
+  State_151505_Name = {
+    Text = "테스트·시전 식별자"
+  },
+  State_151506_Desc = {
+    Text = "테스트. 플레이어 속성, 필수.\n<BlueKeyWord:test_gcrbf_fm_flg> 속성을 수정한다.\n1=피해, 2=치유, 3=방어막, 4=광기, 5=중독, 6=힘, 7=촉상, 8=반격, 9=재단, 10=고갈, 11=침식."
+  },
+  State_151506_Name = {
+    Text = "테스트·유형 식별자"
+  },
+  State_151523_Desc = {
+    Text = "이번 턴에 피해를 1회 입힐 때마다 대상에게 [DescArg1]% <PowerIconKeywords:임시 힘>의 <FixedDamage:순수 피해>를 1회 입힙니다."
+  },
+  State_151523_Name = {
+    Text = "레무리아 소집"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips1: 네크로비아 오라>"
+  },
+  State_151540_Desc = {
+    Text = "매 라운드 첫 번째 「명령 카드」의 행동력 소비 -[Layer] ."
+  },
+  State_151540_Name = {
+    Text = "<School_4:운명 극장 오라>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips1: 네크로비아 오라>, <Unit7Resonance_Tips2: 레무리아 오라>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips3: 운명 극장 오라>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips1: 네크로비아 오라>, <Unit7Resonance_Tips3: 운명 극장 오라>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips1: 네크로비아 오라>, <Unit7Resonance_Tips2: 레무리아 오라>, <Unit7Resonance_Tips3: 운명 극장 오라>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips2: 레무리아 오라>, <Unit7Resonance_Tips3: 운명 극장 오라>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "플레이 전에 카드의 산출력을 변경"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips2: 레무리아 오라>"
+  },
+  State_151550_Desc = {
+    Text = "매 턴 첫 명령 카드의 행동력 소비 -[DescArg1], 세력을 소집한 후 소멸."
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3: 운명 극장 오라>"
+  },
+  State_151551_Desc = {
+    Text = "턴 종료 후 HP가 가장 높은 적에게 대상 최대 HP [DescArg1]%의 피해를 입히며, 세력 소집 후 소모된다."
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2: 레무리아 오라>"
+  },
+  State_151552_Desc = {
+    Text = "턴 종료 후 모든 각성체가 광기 [DescArg1]을 획득하며, 세력 소집 후 소모된다."
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: 네크로비아 오라>"
+  },
+  State_151569_Desc = {
+    Text = "테스트. 공식에 따른 계산 결과 인터페이스의 반환값."
+  },
+  State_151569_Name = {
+    Text = "테스트·공식 결과"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:명륜>: 미설정"
+  },
+  State_151909_Name = {
+    Text = "선지자의 수수께끼"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:명륜>: 미설정"
+  },
+  State_151910_Name = {
+    Text = "그녀와 그녀의 나무 구멍"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips4: 신왕 오라>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips1: 네크로비아 오라>, <Unit7Resonance_Tips4: 신왕 오라>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips2: 레무리아 오라>, <Unit7Resonance_Tips4: 신왕 오라>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips1: 네크로비아 오라>, <Unit7Resonance_Tips2: 레무리아 오라>, <Unit7Resonance_Tips4: 신왕 오라>"
+  },
+  State_151926_Desc = {
+    Text = "턴 종료 후 손패의 모든 예비 명령 카드의 행동력 소비 -[DescArg1], 세력을 소집한 후 소멸."
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4: 신왕 오라>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips3: 운명 극장 오라>, <Unit7Resonance_Tips4: 신왕 오라>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips2: 레무리아 오라>, <Unit7Resonance_Tips3: 운명 극장 오라>, <Unit7Resonance_Tips4: 신왕 오라>"
+  },
+  State_151930_Desc = {
+    Text = "다음 1회 각성체의 광기 폭발을 초월 폭발로 간주하며, 이미 초월 폭발이라면 광기 최대치의 100%를 반환합니다. 발동 후 그 카드들을 모두 뽑고 행동력 소비를 0으로 만듭니다."
+  },
+  State_151930_Name = {
+    Text = "신왕의 증표"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips1: 네크로비아 오라>, <Unit7Resonance_Tips2: 레무리아 오라>, <Unit7Resonance_Tips3: 운명 극장 오라>, <Unit7Resonance_Tips4: 신왕 오라>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:보존>: <Unit7Resonance_Tips1: 네크로비아 오라>, <Unit7Resonance_Tips3: 운명 극장 오라>, <Unit7Resonance_Tips4: 신왕 오라>"
+  },
+  State_151948_Desc = {
+    Text = "[DescArg1]회 추가 발동"
+  },
+  State_151950_Desc = {
+    Text = "이번 턴에 「스킬」을 통해 이미 광기를 [Layer]회 획득했다."
+  },
+  State_151950_Name = {Text = "속삭임"},
+  State_151995_Desc = {
+    Text = "다음 열쇠 지령 전개 후, 최대 HP의 10%를 회복한다."
+  },
+  State_151995_Name = {
+    Text = "클레멘타인 지원"
+  },
+  State_152002_Desc = {
+    Text = "스택마다 그 「명령 카드」가 [DescArg2] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩됩니다.\n이번 탐색에서 누적 5/10/15/20/25 스택을 얻을 때마다 <Chongzubiaoben:「충족 표본」> 1장을 생성하여 영구적으로 덱에 넣습니다. (현재 누적 획득 [DescArg3] 스택)"
+  },
+  State_152002_Name = {
+    Text = "청진 기록"
+  },
+  State_152003_Desc = {
+    Text = "이번 라운드에 능동 또는 촉수 피해를 1회 받을 때마다, 다음 라운드 시작 시 장착자는 「청진 기록」 1스택을 얻습니다. 스택마다 그 「명령 카드」가 [DescArg1] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩되고 라운드 종료 시 제거됩니다."
+  },
+  State_152003_Name = {Text = "청진"},
+  State_152004_Desc = {
+    Text = "스택마다 그 「명령 카드」가 [DescArg2] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩됩니다.\n이번 탐색에서 누적 5/10/15/20/25 스택을 얻을 때마다 <Chongzubiaoben:「충족 표본」> 1장을 생성하여 영구적으로 덱에 넣습니다. (현재 누적 획득 [DescArg3] 스택)"
+  },
+  State_152004_Name = {
+    Text = "청진 기록"
+  },
+  State_152006_Desc = {
+    Text = "이번 라운드에 능동 또는 촉수 피해를 1회 받을 때마다, 다음 라운드 시작 시 장착자는 「청진 기록」 1스택을 얻습니다. 스택마다 그 「명령 카드」가 [DescArg1] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩되고 라운드 종료 시 제거됩니다."
+  },
+  State_152006_Name = {Text = "청진"},
+  State_152007_Desc = {
+    Text = "이번 라운드에 능동 또는 촉수 피해를 1회 받을 때마다, 다음 라운드 시작 시 장착자는 「청진 기록」 1스택을 얻습니다. 스택마다 그 「명령 카드」가 [DescArg1] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩되고 라운드 종료 시 제거됩니다."
+  },
+  State_152007_Name = {Text = "청진"},
+  State_152008_Desc = {
+    Text = "스택마다 그 「명령 카드」가 [DescArg2] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩됩니다.\n이번 탐색에서 누적 5/10/15/20/25 스택을 얻을 때마다 <Chongzubiaoben:「충족 표본」> 1장을 생성하여 영구적으로 덱에 넣습니다. (현재 누적 획득 [DescArg3] 스택)"
+  },
+  State_152008_Name = {
+    Text = "청진 기록"
+  },
+  State_152009_Desc = {
+    Text = "스택마다 그 「명령 카드」가 [DescArg2] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩됩니다.\n이번 탐색에서 누적 5/10/15/20/25 스택을 얻을 때마다 <Chongzubiaoben:「충족 표본」> 1장을 생성하여 영구적으로 덱에 넣습니다. (현재 누적 획득 [DescArg3] 스택)"
+  },
+  State_152009_Name = {
+    Text = "청진 기록"
+  },
+  State_152010_Desc = {
+    Text = "이번 라운드에 능동 또는 촉수 피해를 1회 받을 때마다, 다음 라운드 시작 시 장착자는 「청진 기록」 1스택을 얻습니다. 스택마다 그 「명령 카드」가 [DescArg1] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩되고 라운드 종료 시 제거됩니다."
+  },
+  State_152010_Name = {Text = "청진"},
+  State_152011_Desc = {
+    Text = "이번 라운드에 능동 또는 촉수 피해를 1회 받을 때마다, 다음 라운드 시작 시 장착자는 「청진 기록」 1스택을 얻습니다. 스택마다 그 「명령 카드」가 [DescArg1] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩되고 라운드 종료 시 제거됩니다."
+  },
+  State_152011_Name = {Text = "청진"},
+  State_152012_Desc = {
+    Text = "이번 라운드에 능동 또는 촉수 피해를 1회 받을 때마다, 다음 라운드 시작 시 장착자는 「청진 기록」 1스택을 얻습니다. 스택마다 그 「명령 카드」가 [DescArg1] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩되고 라운드 종료 시 제거됩니다."
+  },
+  State_152012_Name = {Text = "청진"},
+  State_152013_Desc = {
+    Text = "스택마다 소유자의 「명령 카드」가 [DescArg2] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩됩니다.\n이번 탐색에서 누적 5/10/15/20/25 스택을 얻을 때마다 <Chongzubiaoben:「충족 표본」> 1장을 생성하여 영구적으로 덱에 넣습니다."
+  },
+  State_152013_Name = {
+    Text = "청진 기록"
+  },
+  State_152014_Desc = {
+    Text = "이번 라운드에 능동 또는 촉수 피해를 1회 받을 때마다, 다음 라운드 시작 시 장착자는 「청진 기록」 1스택을 얻습니다. 스택마다 그 「명령 카드」가 [DescArg1] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩되고 라운드 종료 시 제거됩니다."
+  },
+  State_152014_Name = {Text = "청진"},
+  State_152015_Desc = {
+    Text = "이번 라운드에 능동 또는 촉수 피해를 1회 받을 때마다, 다음 라운드 시작 시 장착자는 「청진 기록」 1스택을 얻습니다. 스택마다 그 「명령 카드」가 [DescArg1] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩되고 라운드 종료 시 제거됩니다."
+  },
+  State_152015_Name = {Text = "청진"},
+  State_152016_Desc = {
+    Text = "스택마다 소유자의 「명령 카드」가 [DescArg2] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩됩니다.\n이번 탐색에서 누적 5/10/15/20/25 스택을 얻을 때마다 <Chongzubiaoben:「충족 표본」> 1장을 생성하여 영구적으로 덱에 넣습니다."
+  },
+  State_152016_Name = {
+    Text = "청진 기록"
+  },
+  State_152017_Desc = {
+    Text = "스택마다 소유자의 「명령 카드」가 [DescArg2] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩됩니다.\n이번 탐색에서 누적 5/10/15/20/25 스택을 얻을 때마다 <Chongzubiaoben:「충족 표본」> 1장을 생성하여 영구적으로 덱에 넣습니다."
+  },
+  State_152017_Name = {
+    Text = "청진 기록"
+  },
+  State_152018_Desc = {
+    Text = "스택마다 소유자의 「명령 카드」가 [DescArg2] 스택의 <PowerKeywords:강화>를 가진 것으로 취급되며, 최대 5스택까지 중첩됩니다.\n이번 탐색에서 누적 5/10/15/20/25 스택을 얻을 때마다 <Chongzubiaoben:「충족 표본」> 1장을 생성하여 영구적으로 덱에 넣습니다."
+  },
+  State_152018_Name = {
+    Text = "청진 기록"
+  },
+  State_152061_Desc = {
+    Text = "모든 각성체가 가하는 힘이 [DescArg1]% 증가합니다."
+  },
+  State_152061_Name = {Text = "질주"},
+  State_152062_Desc = {
+    Text = "파티 유일: 장착자의 「광기 폭발」로 생성되는 기본 방어막과 고정 힘이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+  },
+  State_152064_Desc = {
+    Text = "1 중첩당 부서약·오지에의 명령 카드 최종 피해가 [DescArg2]% 증가하고, 턴 시작 시 드로우 수 -1, 치명타 피해가 [DescArg3]% 증가하며, 상한 [DescArg1] 중첩, 전투 종료 시 제거되지 않는다."
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:암류>"
+  },
+  State_152067_Desc = {
+    Text = "「방어」 방어막 +64%, 현재 영구 힘의 32%에 해당하는 임시 힘을 획득합니다."
+  },
+  State_152067_Name = {
+    Text = "영광을 향해 전진하라"
+  },
+  State_152068_Desc = {
+    Text = "서약·오지에의 「스킬」을 사용할 때, 1스택을 소모하여 서약·오지에의 「방어」를 1장 뽑고 다음 사용 전까지 보존을 획득합니다. 최대 [DescArg1]스택, 전투 종료 시 제거되지 않습니다."
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:자신의 죄>"
+  },
+  State_152071_Desc = {
+    Text = "파티 유일: 장착자의 「광기 폭발」로 생성되는 기본 방어막과 고정 힘이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착자의 「방어」로 생성되는 기본 방어막이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착자가 「방어」를 사용한 후 장착자 공격력 <WeaponEffect_Num:[StateArg3]%>만큼의 힘을 획득한다."
+  },
+  State_152072_Desc = {
+    Text = "1 중첩당 부서약·오지에의 명령 카드 최종 피해가 [DescArg2]% 증가하고, 턴 시작 시 드로우 수 -1, 상한 [DescArg1] 중첩, 전투 종료 시 제거되지 않는다."
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:암류>"
+  },
+  State_152073_Desc = {
+    Text = "모든 각성체가 가하는 방어막과 HP 회복 효과가 [DescArg1]% 감소하고, 턴 시작 시 모든 각성체가 광기 [DescArg2]을(를) 획득합니다."
+  },
+  State_152073_Name = {Text = "돌격"},
+  State_152087_Desc = {
+    Text = "[DescArg1]장 투입됨. <DerivativeCardKeywords_165:「마법 물약」> 효과 발동: 조합 「기본 타격」, 「기본 방어」, 기술의 효과가 [DescArg2]% 증가합니다."
+  },
+  State_152087_Name = {
+    Text = "레시피: 버프"
+  },
+  State_152088_Desc = {
+    Text = "[DescArg2]장 투입됨. <DerivativeCardKeywords_165:「마법 물약」> 효과 발동: [Power:DescArg1] 포인트의 <PowerIconKeywords:힘>을 얻습니다."
+  },
+  State_152088_Name = {
+    Text = "제조법: 기본 타격"
+  },
+  State_152089_Desc = {
+    Text = "[DescArg1]장 투입됨. 공허를 재료로 삼았기에 어떠한 유용한 결과도 얻지 못합니다."
+  },
+  State_152089_Name = {
+    Text = "레시피: 증상"
+  },
+  State_152090_Desc = {
+    Text = "[DescArg1]장 투입됨. <DerivativeCardKeywords_165:「마법 물약」> 효과 발동: [DescArg1]장의 <DerivativeCardKeywords_115:「상급 영감」>을 손패에 넣습니다."
+  },
+  State_152090_Name = {
+    Text = "레시피: 스킬"
+  },
+  State_152091_Desc = {
+    Text = "[DescArg1]장 투입됨. 공허를 재료로 삼았기에 어떠한 유용한 결과도 얻지 못합니다."
+  },
+  State_152091_Name = {
+    Text = "레시피: 상태"
+  },
+  State_152092_Desc = {
+    Text = "[DescArg2]장 투입됨. <DerivativeCardKeywords_165:「마법 물약」> 효과 발동: <Block:[Block:DescArg1]> 포인트의 방어막을 얻습니다."
+  },
+  State_152092_Name = {
+    Text = "제조법: 기본 방어"
+  },
+  State_152101_Desc = {
+    Text = "이번 라운드 「명령 카드」는 [Layer] 스택의 <PowerKeywords:강화>를 가진 것으로 간주합니다."
+  },
+  State_152101_Name = {
+    Text = "이마고의 진료실"
+  },
+  State_152115_Desc = {
+    Text = "해당 효과는 턴마다 최대 1회 발동한다."
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:턴 유일>"
+  },
+  State_152118_Desc = {
+    Text = "테스트.\n플레이어의 test_expect_new_cost 속성값에 따라 이 카드를 사용한 후 현재 행동력이 얼마로 변경될지 결정됩니다. 상한값 규칙의 제약을 받습니다. <BlueKeyWord:상태@테스트_현재 행동력 설정_감지>와(과) 함께 검증해야 합니다."
+  },
+  State_152118_Name = {
+    Text = "테스트·조작 설명"
+  },
+  State_152119_Desc = {
+    Text = "테스트.\n<BlueKeyWord:행동력 소모 후> 감지가 [Layer]회 발동되었습니다."
+  },
+  State_152119_Name = {
+    Text = "테스트·조작 설명2"
+  },
+  State_152120_Desc = {
+    Text = "테스트.\n<BlueKeyWord:행동력 획득 후> 및 <BlueKeyWord:행동력 소모 후> 이벤트를 감지합니다."
+  },
+  State_152120_Name = {
+    Text = "테스트·행동력 감지"
+  },
+  State_152121_Desc = {
+    Text = "테스트.\n<BlueKeyWord:행동력 획득 후> 감지가 [Layer]회 발동되었습니다."
+  },
+  State_152121_Name = {
+    Text = "테스트·조작 설명1"
+  },
+  State_152165_Desc = {
+    Text = "이 카드가 입히는 피해, 고정 힘과 촉수 피해 증가, 고정 중독, 고정 반격의 최종 효과가 [DescArg2]% 증가하고, 부여하는 고정 방어막, 고정 HP 회복, 힘 감소의 최종 효과가 [DescArg1]% 증가한다. 턴 종료 또는 사용 후 제거된다."
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:임시 강화 [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "[DescArg1]장 투입됨. <DerivativeCardKeywords_165:「마법 물약」> 효과 발동: 투입된 <DerivativeCardKeywords_164:「가마솥」>의 영지 각성을 손패에 넣고, 그 행동력 소비를 0으로 만듭니다."
+  },
+  State_152219_Name = {
+    Text = "레시피: 영지 각성"
+  },
+  State_152225_Desc = {
+    Text = "테스트.\n현재 상태가 부여된 후, 턴이 시작된 후 모두 <BlueKeyWord:현재 행동력 설정>을(를) 통해 행동력을 7로 변경합니다."
+  },
+  State_152225_Name = {
+    Text = "테스트·행동력 설정"
+  },
+  State_152240_Desc = {
+    Text = "다음 [Layer]장의 「타격」이 추가 1회 발동한다."
+  },
+  State_152240_Name = {
+    Text = "흑조 재생"
+  },
+  State_152241_Desc = {
+    Text = "파티 유일: 탐색 시작 후 <FallNight[StateArg2]:「밤으로의 추락」> 1장을 생성하여 덱에 넣는다.<SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152241_Name = {
+    Text = "어둠에서 어둠으로"
+  },
+  State_152241_WeaponDesc = {
+    Text = "탐색 시작 후 <FallNight[StateArg2]:「밤으로의 추락」> 1장을 생성하여 덱에 넣는다.<SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "1스택마다 모든 각성체가 가하는 힘이 4% 증가합니다. 최대 8스택."
+  },
+  State_152251_Name = {Text = "질주"},
+  State_152252_Desc = {
+    Text = "1스택마다 모든 각성체가 가하는 방어막과 HP 회복 효과가 4% 감소하고, 턴 시작 시 모든 각성체가 광기 4를 획득합니다. 최대 16스택."
+  },
+  State_152252_Name = {Text = "돌격"},
+  State_152316_Desc = {
+    Text = "「기본 타격」 3장을 투입하면, <DerivativeCardKeywords_165:「마법 물약」> 효과 획득: 출전 중인 각성체의 「기본 타격」을 무작위로 생성하여 손패를 채우며, 여기에 <DepleteIconKeywords:소멸>을 부여. 사용 후 추가 1회 발동."
+  },
+  State_152316_Name = {
+    Text = "<Red:강화>"
+  },
+  State_152317_Desc = {
+    Text = "「기본 방어」 3장을 투입하면, <DerivativeCardKeywords_165:「마법 물약」> 효과 획득: 출전 중인 각성체의 「기본 방어」를 무작위로 생성하여 손패를 채우며, 여기에 <DepleteIconKeywords:소멸>을 부여. 사용 후 추가 1회 발동."
+  },
+  State_152317_Name = {
+    Text = "<Red:강화>"
+  },
+  State_152318_Desc = {
+    Text = "「기술」 3장을 투입하면, <DerivativeCardKeywords_165:「마법 물약」> 효과 획득: 출전 중인 각성체의 「기술」을 무작위로 생성하여 손패를 채우며, 여기에 <DepleteIconKeywords:소멸>을 부여. 사용 후 추가 1회 발동."
+  },
+  State_152318_Name = {
+    Text = "<Red:강화>"
+  },
+  State_152325_Desc = {
+    Text = "서로 다른 각성체의 「명령 카드」 3장을 투입하며, 최소한 「기본 타격」, 「기본 방어」, 「기술」 중 두 종류를 포함해야 함. <DerivativeCardKeywords_165:「마법 물약」> 효과 획득: 투입한 카드가 속한 각성체의 다음 광기 폭발은 초월 폭발로 간주하며, 이미 초월 폭발이라면 기본 광기 100%를 반환."
+  },
+  State_152325_Name = {
+    Text = "<Purple:근위병>"
+  },
+  State_152326_Desc = {
+    Text = "동일한 각성체의 「기본 타격」, 「기본 방어」, 「기술」을 투입하면, <DerivativeCardKeywords_165:「마법 물약」> 효과 획득: 해당 각성체는 매 턴 시작 시 <Yellow:[DescArg1]> 고정 광기를 획득."
+  },
+  State_152326_Name = {
+    Text = "<Yellow:격앙>"
+  },
+  State_152327_Desc = {
+    Text = "동일한 비파생 명령 카드 3장을 투입하면, <DerivativeCardKeywords_165:「마법 물약」> 효과 발동: 최종 피해 +[DescArg1]%. 주는 방어막과 HP 회복 +[DescArg1]%."
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:마녀 수프>"
+  },
+  State_152328_Desc = {
+    Text = "매 턴 시작 시 <AwakerName:[DescArg1]>은 <Yellow:[Layer]> 고정 광기를 획득."
+  },
+  State_152328_Name = {
+    Text = "<Yellow:격앙>"
+  },
+  State_152330_Desc = {
+    Text = "사용할 수 없다."
+  },
+  State_152330_Name = {
+    Text = "사용 불가"
+  },
+  State_152330_WeaponDesc = {
+    Text = "카드를 사용할 수 없다."
+  },
+  State_152342_Desc = {
+    Text = "별 단계는 [DescArg1]이며, 스택은 별의 색을 나타냅니다 (빨강 1/파랑 2/초록 3)"
+  },
+  State_152342_Name = {Text = "성상 2"},
+  State_152343_Desc = {
+    Text = "별 단계는 [DescArg1]이며, 스택은 별의 색을 나타냅니다 (빨강 1/파랑 2/초록 3)"
+  },
+  State_152343_Name = {Text = "성상 3"},
+  State_152344_Desc = {
+    Text = "별 단계는 [DescArg1]이며, 스택은 별의 색을 나타냅니다 (빨강 1/파랑 2/초록 3)"
+  },
+  State_152344_Name = {Text = "성상 1"},
+  State_152347_Desc = {
+    Text = "<PowerIconKeywords:힘>을 [Power:DescArg1] 획득합니다"
+  },
+  State_152359_Desc = {
+    Text = "의미 없는 공허이며, 어떠한 특수 효과도 없습니다."
+  },
+  State_152360_Desc = {
+    Text = "<Block:[Block:DescArg1]> 포인트의 방어막을 얻습니다."
+  },
+  State_152361_Desc = {
+    Text = "투입된 <DerivativeCardKeywords_164:「가마솥」>의 영지 각성을 손패에 넣고, 그 행동력 소비를 0으로 만듭니다."
+  },
+  State_152362_Desc = {
+    Text = "<DerivativeCardKeywords_115:「상급 영감」> [DescArg1]장을 손에 넣는다."
+  },
+  State_152363_Desc = {
+    Text = "의미 없는 공허이며, 어떠한 특수 효과도 없습니다."
+  },
+  State_152364_Desc = {
+    Text = "의미 없는 공허이며, 어떠한 특수 효과도 없습니다."
+  },
+  State_152377_Desc = {
+    Text = "사용 후 <DerivativeCardKeywords_164:「가마솥」> 1장을 손패에 생성합니다"
+  },
+  State_152542_Desc = {
+    Text = "비비안이 「완벽한 수면」 추가 능력치를 발동할 때 1 중첩을 소모하여 효과를 없애며, 그 행동으로 가하는 힘, 침식, 광기가 [DescArg1]% 증가합니다. 턴 종료 시 제거됩니다."
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:불타는 분노>"
+  },
+  State_152833_Desc = {
+    Text = "자신이 사망하기 전, 수용 1스택마다 모든 아군이 힘 [DescArg1]을 얻습니다. 6턴 후 의도를 「자폭」으로 전환합니다."
+  },
+  State_152833_Name = {Text = "저주"},
+  State_152834_Desc = {
+    Text = "이 명령 카드는 그릇형 융식 괴물에게 수용되었습니다. 그릇형 융식 괴물이 죽으면 반환됩니다."
+  },
+  State_152834_Name = {Text = "수용됨"},
+  State_152835_Desc = {
+    Text = "카드가 조작되었습니다! 사용 후 [Layer] 피해를 받으며, <CardKeyWord:암중 파괴> 스택이 절반으로 줄어듭니다."
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord:암중 파괴>"
+  },
+  State_152836_Desc = {
+    Text = "명령 카드 [DescArg1]장을 수용했습니다. 자신이 죽기 전 수용한 명령 카드를 반환하며, 수용된 카드는 「매혹」과 「저주」를 강화합니다."
+  },
+  State_152836_Name = {Text = "수용"},
+  State_152858_Desc = {
+    Text = "수용한 카드 수를 기록합니다. 자신이 죽기 전 수용한 명령 카드를 반환하며, 수용된 카드는 「매혹」과 「저주」를 강화합니다."
+  },
+  State_152858_Name = {Text = "수용"},
+  State_152890_Desc = {
+    Text = "스택당 자신이 가하는 최종 피해, HP 회복, 방어막이 20% 감소합니다(최대 5 스택). 턴 종료 시 스택이 +1 되며, 명령 카드를 사용할 때마다 스택이 -1 됩니다. 5 스택에 도달하면 포박 효과가 제거되고 광기가 50% 감소하며, 동시에 광기 최대치가 +50 됩니다."
+  },
+  State_152890_Name = {
+    Text = "<BoneHitKeywords:포박>"
+  },
+  State_152892_Desc = {
+    Text = "각성체가 명령 카드를 사용할 때 점성 촉수 1 스택을 소모하여 대상에게 포박 2 스택을 부여합니다."
+  },
+  State_152892_Name = {
+    Text = "점성 촉수"
+  },
+  State_152894_Desc = {
+    Text = "턴 종료 후 점성 촉수 1 스택을 얻습니다."
+  },
+  State_152894_Name = {
+    Text = "영성 흡착"
+  },
+  State_152895_Desc = {
+    Text = "광기 최대치가 50 증가합니다."
+  },
+  State_152895_Name = {Text = "개화됨"},
+  State_152896_Desc = {
+    Text = "스택당 각성체가 가하는 최종 피해, HP 회복, 방어막이 20% 감소합니다(최대 5 스택). 턴 종료 시 스택이 +1 되며, 명령 카드를 사용할 때마다 스택이 -1 됩니다. 5 스택에 도달하면 포박 효과가 제거되고 광기가 50% 감소하며, 동시에 광기 최대치가 +50 됩니다."
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:포박>"
+  },
+  State_152897_Desc = {
+    Text = "<WrathKeywords:불타는 분노>를 1 중첩 얻습니다.\n투입한 재료에 따라 다른 효과를 얻습니다:\n「시냇물초」: 카드를 2장 뽑습니다.\n「구슬나리」: 행동력을 2 얻습니다.\n「울부짖는 열매」: 모든 각성체가 고정 광기를 10 얻습니다.\n선택된 재료는 재료 보관소에서 제거되며, 모든 재료가 선택되면 초기화됩니다."
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:재료>"
+  },
+  State_152898_Desc = {
+    Text = "비비안이 「완벽한 수면」 추가 능력치를 발동할 때 1 중첩을 소모하여 효과를 없애며, 그 행동으로 가하는 힘, 침식, 광기가 [DescArg1]% 증가합니다. 턴 종료 시 제거됩니다."
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:불타는 분노>"
+  },
+  State_152904_Desc = {
+    Text = "「타격」 추가 1회 발동. <TurnUniqueKeywords:턴당 1회>: 「타격」 사용 시 「죄로 물든 창끝」 1장을 드로우한다."
+  },
+  State_152904_Name = {
+    Text = "희미한 빛을 위한 명심"
+  },
+  State_152906_Desc = {
+    Text = "턴 종료 후, 「포박」 상태인 각성체 한 명당 최대 HP가 0.5% 증가합니다."
+  },
+  State_152906_Name = {
+    Text = "몽식 성장"
+  },
+  State_152946_Desc = {
+    Text = "받는 능동 피해가 [Layer]% 감소합니다. 능동 피해와 촉수 피해를 받은 후, 「공생 모체」에게 [DescArg1]%의 <FixedDamage:순수 피해>를 줍니다. 사망 시 「공생 모체」가 <ReinforcePVEKeywords:임시 보강> [DescArg2]스택을 얻습니다."
+  },
+  State_152946_Name = {Text = "공생"},
+  State_152948_Desc = {
+    Text = "전투 시작 시 다른 아군에게 「공생」을 부여합니다. 받는 능동 피해와 촉수 피해가 [Layer]% 감소하지만, 다른 「공생」 유닛은 [DescArg1]%의 <FixedDamage:순수 피해>를 받습니다. 필드에 다른 「공생」 아군이 있을 경우 자신이 주는 피해가 20% 증가합니다."
+  },
+  State_152948_Name = {
+    Text = "공생 모체"
+  },
+  State_152976_Name = {
+    Text = "공생 수량"
+  },
+  State_152980_Desc = {
+    Text = "의미 없는 공허이며, 어떠한 특수 효과도 없습니다."
+  },
+  State_153000_Desc = {
+    Text = "전투 시작 시 다른 아군에게 「공생」을 부여합니다. 받는 능동 피해와 촉수 피해가 [Layer]% 감소하지만, 다른 「공생」 유닛은 [DescArg1]%의 <FixedDamage:순수 피해>를 받습니다. 필드에 다른 「공생」 아군이 있을 경우 자신이 주는 피해가 30% 증가합니다."
+  },
+  State_153000_Name = {
+    Text = "공생 모체"
+  },
+  State_153022_Desc = {
+    Text = "앞열에 빈자리가 있다면, 행동 후 1스택을 잃고 「식물 융식 괴물」 1기를 소환합니다."
+  },
+  State_153022_Name = {
+    Text = "상호 계약: 식물 융식 괴물"
+  },
+  State_153068_Desc = {
+    Text = "별의 궤도 내 성상 수는 [DescArg1]입니다."
+  },
+  State_153068_Name = {
+    Text = "별의 궤도"
+  },
+  State_153069_Desc = {
+    Text = "성서는 [DescArg1] (무질서 1/순차 2/동일 3)"
+  },
+  State_153069_Name = {Text = "성서"},
+  State_153075_WeaponDesc = {
+    Text = "전투 시작 후 이 카드는 손에 잠금된다."
+  },
+  State_153126_Desc = {
+    Text = "<AwakerName:[DescArg1]>: [DescArg2] 스택.\n<AwakerName:[DescArg3]>: [DescArg4] 스택.\n<AwakerName:[DescArg5]>: [DescArg6] 스택.\n<AwakerName:[DescArg7]>: [DescArg8] 스택.\n"
+  },
+  State_153126_Name = {Text = "엉킴"},
+  State_153131_Desc = {
+    Text = "자신이 가하는 최종 피해, HP 회복, 방어막이 [DescArg1]% 감소합니다."
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:포박 [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "모든 각성체의 최종 피해 +[DescArg1]%, 주는 방어막과 HP 회복 +[DescArg1]%."
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:마녀 수프>"
+  },
+  State_153175_Desc = {
+    Text = "턴 종료 후, 이 상태의 스택이 대상의 HP 이상이면 모든 <MonsterCutKeywords:운명 재단>을 제거하고 대상을 즉시 처치합니다."
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:운명 재단>"
+  },
+  State_153200_Desc = {
+    Text = "받는 모든 피해가 50% 증가합니다."
+  },
+  State_153200_Name = {
+    Text = "임시 폐기"
+  },
+  State_153201_Desc = {
+    Text = "다른 아군이 존재하면, 자신이 <ReinforcePVEKeywords:보강> 50스택을 가지며, 매 턴 종료 후 적에게 [DescArg1]스택의 <MonsterCutKeywords:운명 재단>을 부여합니다.\n다른 아군이 존재하지 않고 <MutualAid4:상호 계약: 심연 하인>이 모두 제거되면, <RetainIconKeywordsColour:실타래 고치>가 영구적으로 파괴됩니다."
+  },
+  State_153201_Name = {
+    Text = "운명 극장"
+  },
+  State_153202_Desc = {
+    Text = "매 턴 시작 시 <AshesPastKeyWord:옛날 잔재>가 [DescArg1]만큼 증가하며, <AshesPastKeyWord:옛날 잔재>가 완전히 제거되면 적의 최대 HP를 20% 감소시키는 <MonsterCutKeywords:운명 재단>을 부여합니다."
+  },
+  State_153202_Name = {
+    Text = "운명의 잔불"
+  },
+  State_153204_Name = {
+    Text = "상태@각성체 네프레아 소형 몬스터 사망 감지"
+  },
+  State_153205_Desc = {
+    Text = "앞열에 빈자리가 있다면, 행동 후 1스택을 잃고 「연옥 거미」 또는 「냉주」 1기를 소환합니다."
+  },
+  State_153205_Name = {
+    Text = "상호 계약: 심연 하인"
+  },
+  State_153208_Desc = {
+    Text = "피해를 받거나 HP를 잃을 때마다, 최대 HP의 [DescArg1]%를 넘을 수 없습니다."
+  },
+  State_153208_Name = {
+    Text = "천사의 고치"
+  },
+  State_153220_Name = {
+    Text = "상태@각성체 네프레아 잡몹 표식"
+  },
+  State_153696_Desc = {
+    Text = "이번 턴에 받는 주동 및 촉수 피해가 [DescArg1]% 증가합니다."
+  },
+  State_153696_Name = {
+    Text = "신전의 계약"
+  },
+  State_153706_Desc = {
+    Text = "스택 1개당 해당 카드가 주는 피해, 고정 힘 및 촉수 피해의 증가, 고정 중독, 고정 반격의 최종 효과가 2% 증가합니다. 고정 방어막, 고정 HP 회복, 힘 감소의 최종 효과는 1% 증가합니다."
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:강화>"
+  },
+  State_153707_Desc = {
+    Text = "파티 유일: 탐색 시작 후 <Cuimian[StateArg2]:「이마고의 진료실」>을(를) 생성하여 덱에 넣습니다. <Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "이마고의 진료실"
+  },
+  State_153707_WeaponDesc = {
+    Text = "탐색 시작 후 <Cuimian[StateArg2]:「이마고의 진료실」>을(를) 생성하여 덱에 넣습니다. <Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "턴 종료 후, 이 상태의 스택이 대상의 HP 이상이면 모든 <MonsterCutKeywords:운명 재단>을 제거하고 대상을 즉시 처치합니다."
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:운명 재단>"
+  },
+  State_153712_Desc = {
+    Text = "<AwakerName:[DescArg1]>, <AwakerName:[DescArg2]>, <AwakerName:[DescArg3]>의 다음 광기 폭발은 초월 폭발로 간주하며, 이미 초월 폭발이라면 기본 광기 100%를 반환."
+  },
+  State_153712_Name = {
+    Text = "<Purple:근위병>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:명륜>: 미설정"
+  },
+  State_153927_Name = {
+    Text = "신왕·툴루SR(임시 텍스트)"
+  },
+  State_153930_Desc = {
+    Text = "신왕·툴루를 소모하여 이득을 얻을 수 있습니다."
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:기억 명문>"
+  },
+  State_153991_Desc = {
+    Text = "적용 시 해당 각성체는 이번 턴에 행동할 수 없습니다."
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:완벽한 수면>"
+  },
+  State_153993_Desc = {
+    Text = "적용 시 해당 각성체는 이번 턴에 행동할 수 없습니다."
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:완벽한 수면>"
+  },
+  State_154016_Desc = {
+    Text = "파티 유일: 장착자가 가하는 고정 <Corrosion:침식> 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 광기 폭발이 가하는 고정 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가합니다."
+  },
+  State_154016_WeaponDesc = {
+    Text = "장착자가 가하는 고정 <Corrosion:침식> 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 광기 폭발이 가하는 고정 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가합니다."
+  },
+  State_154017_Desc = {
+    Text = "파티 유일: 장착자가 가하는 고정 <Corrosion:침식> 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 광기 폭발이 가하는 고정 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가합니다. 장착자가 광기 폭발을 전개한 후, 현재 영구 힘의 <WeaponEffect_Num:[StateArg3]%>에 해당하는 임시 힘을 얻으며, 3 턴 쿨다운입니다."
+  },
+  State_154017_WeaponDesc = {
+    Text = "장착자가 가하는 고정 <Corrosion:침식> 효과가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 광기 폭발이 가하는 고정 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가합니다. 장착자가 광기 폭발을 전개한 후, 현재 영구 힘의 <WeaponEffect_Num:[StateArg3]%>에 해당하는 임시 힘을 얻으며, 3 턴 쿨다운입니다."
+  },
+  State_154024_Desc = {
+    Text = "턴당 1회: 비비안이 「타격」 또는 「방어」를 사용한 후, 「기술」을 1장 뽑습니다. 손에 없는 「기술」을 우선으로 뽑습니다."
+  },
+  State_154024_Name = {
+    Text = "불결한 두꺼비 신"
+  },
+  State_154040_Desc = {
+    Text = "광기 폭발을 발동할 수 없으며, 턴 종료 시 1스택이 제거된다."
+  },
+  State_154040_Name = {
+    Text = "<Seal1:광기의 봉인>"
+  },
+  State_154061_Desc = {
+    Text = "성색: [DescArg1] (잡색1/삼색2/동색3)"
+  },
+  State_154061_Name = {Text = "성색"},
+  State_154072_Desc = {
+    Text = "이번 전투 동안 카드를 덱에서 제거합니다."
+  },
+  State_154072_Name = {
+    Text = "<DepleteIconKeywords2:소모>"
+  },
+  State_154072_WeaponDesc = {
+    Text = "사용 후 버린 카드 더미로 들어가지 않으며, 이번 전투에서 다시 사용할 수 없다."
+  },
+  State_154082_Desc = {
+    Text = "이번 턴 명령 카드가 피해를 줄 때 100% <CutKeywords:운명 재단>을 추가하며, 명령 카드 1장을 사용할 때마다 적이 이번 턴에 가하는 주동 및 촉수 피해를 2% 감소."
+  },
+  State_154082_Name = {
+    Text = "운명 극장 소집"
+  },
+  State_154083_Desc = {
+    Text = "가하는 주동 및 촉수 피해가 [DescArg1]% 감소."
+  },
+  State_154083_Name = {
+    Text = "운명 극장 소집"
+  },
+  State_154087_Desc = {
+    Text = "지연[Layer]: 운명 극장 효과를 1회 중복 발동."
+  },
+  State_154087_Name = {
+    Text = "운명 극장 - 지연[Layer]"
+  },
+  State_154097_Desc = {
+    Text = "다음 1회 각성체의 광기 폭발을 초월 폭발로 간주하며, 이미 초월 폭발이라면 광기 최대치의 100%를 반환합니다. 발동 후 그 카드들을 모두 뽑고 행동력 소비를 0으로 만듭니다."
+  },
+  State_154097_Name = {
+    Text = "신왕의 증표"
+  },
+  State_154098_Desc = {
+    Text = "소집을 선택한 후, 「은열쇠의 미광」 1장을 손패에 넣는다"
+  },
+  State_154099_Desc = {
+    Text = "소멸 후, 모든 각성체가 [DescArg1] 광기를 획득"
+  },
+  State_154104_Desc = {
+    Text = "「마법 물약 가마솥」을 조제할 때마다 카운트다운이 +3 됩니다. 각 「마법 물약 가마솥」은 최대 [DescArg1]회까지 조제할 수 있습니다 ([DescArg2]/[DescArg1]). 손에 「마법 물약 가마솥」이 없으면 이를 생성하고 마법 물약 효과가 될 재료를 1개 선택하며, 있으면 마법 물약 효과가 100% 증가합니다."
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:마법 물약 조제>"
+  },
+  State_154114_Desc = {
+    Text = "테스트. 신국 강림이 이미 발동된 것으로 간주합니다."
+  },
+  State_154114_Name = {
+    Text = "테스트 신국 강림 표식 1"
+  },
+  State_154115_Desc = {
+    Text = "테스트. 플레이어 사망 후 신국 강림이 발동되는지 감시합니다."
+  },
+  State_154115_Name = {
+    Text = "테스트 신국 강림 관리"
+  },
+  State_154116_Desc = {
+    Text = "테스트. 신국 강림 초기화 기믹."
+  },
+  State_154116_Name = {
+    Text = "테스트 신국 강림 초기화"
+  },
+  State_154124_Desc = {
+    Text = "테스트. 신국 강림이 이미 종료된 것으로 간주합니다."
+  },
+  State_154124_Name = {
+    Text = "테스트 신국 강림 표식 2"
+  },
+  State_154164_Desc = {
+    Text = "<WrathKeywords1:불타는 분노>를 1 중첩 얻으며, 모든 적이 이번 턴에 받는 주동 또는 촉수 피해가 10% 증가합니다.\n투입한 재료에 따라 다른 효과를 얻습니다:\n「시냇물초」: 카드를 2장 뽑습니다.\n「구슬나리」: 행동력을 2 얻습니다.\n「울부짖는 열매」: 모든 각성체가 고정 광기를 10 얻습니다.\n선택된 재료는 재료 보관소에서 제거되며, 모든 재료가 선택되면 초기화됩니다."
+  },
+  State_154164_Name = {
+    Text = "<MatterKeywords:재료>"
   },
   State_19507_Desc = {
     Text = "다음 턴 시작 전까지 받는 능동 공격 피해와 출혈 스택이 25% 증가하며, 적용 시 보강과 상쇄된다."
@@ -4816,7 +5639,7 @@ local Text_State = readonly({
     Text = "사망 시 손패를 환상으로 교체하는 트리거__「개발 전용」"
   },
   State_19513_Name = {
-    Text = "<EnergyStorageColour:사투>를 부여한다「개발 전용」"
+    Text = "사투를 부여한다「개발 전용」"
   },
   State_19516_Name = {
     Text = "카드 행동력 임시 변경__「개발 전용」"
@@ -4848,10 +5671,10 @@ local Text_State = readonly({
   },
   State_19524_Name = {Text = "반격"},
   State_19525_Desc = {
-    Text = "턴 시작 전 깨어남체의 실타래드를 제거한다.「개발 전용」"
+    Text = "턴 시작 전 각성체의 방어막을 제거한다.「개발 전용」"
   },
   State_19525_Name = {
-    Text = "턴 시작 전 캐릭터의 실타래드를 제거한다__「개발 전용」"
+    Text = "턴 시작 전 캐릭터의 실드를 제거한다__「개발 전용」"
   },
   State_19527_Desc = {
     Text = "스택당 「스킬」의 이번 턴 행동력 소모+1, 최대 3스택, 사용 후 스택이 1보다 크면 스택-1."
@@ -4872,7 +5695,7 @@ local Text_State = readonly({
     Text = "<CardKeyWord:환영 [Layer]>"
   },
   State_19530_Desc = {
-    Text = "· 상대의 우선 공격 대상이 되며, 상대가 단일 대상을 선택할 때 도발 깨어남체만 선택할 수 있다.\n· 도발 획득 시 자신의 잠행과 다른 아군의 도발을 해제하고, 동시에 적의 잠행을 제거한다."
+    Text = "· 상대의 우선 공격 대상이 되며, 상대가 단일 대상을 선택할 때 도발 각성체만 선택할 수 있다.\n· 도발 획득 시 자신의 잠행과 다른 아군의 도발을 해제하고, 동시에 적의 잠행을 제거한다."
   },
   State_19530_Name = {
     Text = "<TauntColour:도발>"
@@ -4892,7 +5715,7 @@ local Text_State = readonly({
   },
   State_19534_Name = {Text = "취약"},
   State_19535_Desc = {
-    Text = "· 상대의 우선 공격 대상이 되며, 상대가 단일 대상을 선택할 때 도발 깨어남체만 선택할 수 있다.\n\n· 도발 획득 시 자신의 잠행과 다른 아군의 도발을 해제하고, 동시에 적의 잠행을 제거한다."
+    Text = "· 상대의 우선 공격 대상이 되며, 상대가 단일 대상을 선택할 때 도발 각성체만 선택할 수 있다.\n· 도발 획득 시 자신의 잠행과 다른 아군의 도발을 해제하고, 동시에 적의 잠행을 제거한다."
   },
   State_19535_Name = {Text = "도발"},
   State_19536_Desc = {
@@ -4906,7 +5729,7 @@ local Text_State = readonly({
   },
   State_19537_Name = {Text = "강화"},
   State_19538_Desc = {
-    Text = "· 8번째 및 9번째 턴 시작 시 각각 1스택을 획득한다.\n\n· 스택당 받는 실타래드와 HP 회복량이 50% 감소하며, 장벽의 중첩 가능 횟수가 1 감소한다.\n\n· 사투는 해제할 수 없으며, 사망한 깨어남체에도 적용된다."
+    Text = "· 8번째 및 9번째 턴 시작 시 각각 1스택을 획득한다.\n\n· 스택당 받는 실드와 HP 회복량이 50% 감소하며, 장벽의 중첩 가능 횟수가 1 감소한다.\n\n· 사투는 해제할 수 없으며, 사망한 각성체에도 적용된다.\n"
   },
   State_19538_Name = {Text = "사투"},
   State_19540_Name = {
@@ -4942,11 +5765,9 @@ local Text_State = readonly({
     Text = "<ReinforceColour:강화>"
   },
   State_19552_Desc = {
-    Text = "현재 실타래드 [Layer]pt 보유하며, 실타래드는 최대 HP를 초과할 수 없다. 1턴 동안 지속된다."
+    Text = "현재 실드 [Layer]pt 보유하며, 실드는 최대 HP를 초과할 수 없다. 1턴 동안 지속된다."
   },
-  State_19552_Name = {
-    Text = "실타래드"
-  },
+  State_19552_Name = {Text = "실드"},
   State_19553_Desc = {
     Text = "드로우 단계 후 후발제인을 획득한다.「개발 전용」"
   },
@@ -4961,9 +5782,6 @@ local Text_State = readonly({
   },
   State_19555_Name = {Text = "둔화"},
   State_19556_Desc = {
-    Text = "턴 종료 시, 이 카드의 행동력 소모가 [Layer] 감소한다."
-  },
-  State_19556_Name = {
     Text = "<PrepareKeywords:예비 [Layer]>"
   },
   State_19557_Desc = {
@@ -4977,7 +5795,7 @@ local Text_State = readonly({
     Text = "턴 종료 전까지 광기 폭발을 사용할 수 없다."
   },
   State_19560_Name = {Text = "봉인"},
-  State_19561_Name = {
+  State_19561_Desc = {
     Text = "3회 사용 가능"
   },
   State_19990_Desc = {
@@ -4987,7 +5805,7 @@ local Text_State = readonly({
     Text = "지연 광기"
   },
   State_19992_Desc = {
-    Text = "턴 종료 전까지 어떠한 행동도 할 수 없으며, 실타래신 데미지를 받으면 대상은 내성을 획득합니다. 내성을 가진 상태에서 다시 실타래신 데미지를 받으면 실타래신 효과가 상쇄되고 데미지가 두 배로 증가합니다. 이 상태는 해제할 수 없습니다."
+    Text = "턴 종료 전까지 아무런 행동도 할 수 없다. 실신 피해를 받으면 대상이 내성을 획득하며, 내성 보유 시 다시 실신 피해를 받으면 실신 효과를 상쇄하고 피해가 2배가 된다."
   },
   State_19992_Name = {
     Text = "<ComaColour:기절>"
@@ -5026,7 +5844,7 @@ local Text_State = readonly({
     Text = "상태@시계추 거울"
   },
   State_20014_Name = {
-    Text = "시령추「미실타래」"
+    Text = "시계추 「로스트」"
   },
   State_20016_Name = {
     Text = "유물 마술 장갑"
@@ -5051,7 +5869,7 @@ local Text_State = readonly({
     Text = "전투 시작 후, 광기 충전 2장을 덱에 넣는다."
   },
   State_20024_Desc = {
-    Text = "광기 폭발을 발동할 때마다, [Arg1]의 중독을 부여하는 「독성 감염」 1장을 획득한다. 턴 종료 시, 손에 있는 「독성 감염」 3장마다 중독을 발동하는 「독성 발작」 1장으로 합성할 수 있다."
+    Text = "광기 폭발을 시전할 때마다 [Arg1]의 중독을 부여할 수 있는 「독성 감염」을 1장 획득한다. 턴 종료 시 손패에 「독성 감염」이 3장 있을 때마다 중독을 발동시키는 「독성 발작」 1장으로 합성할 수 있다."
   },
   State_20024_Name = {
     Text = "상태@유물 이화 이종 후두"
@@ -5072,7 +5890,7 @@ local Text_State = readonly({
     Text = "상태@시계추 잠식"
   },
   State_20029_Desc = {
-    Text = "광기 폭발을 발동할 때마다, [Arg1]의 중독을 부여하는 「독성 감염」 1장을 획득한다. 턴 종료 시, 손에 있는 「독성 감염」 3장마다 중독을 발동하는 「독성 발작」 1장으로 합성할 수 있다."
+    Text = "광기 폭발을 시전할 때마다 [Arg1]의 중독을 부여할 수 있는 「독성 감염」을 1장 획득한다. 턴 종료 시 손패에 「독성 감염」이 3장 있을 때마다 중독을 발동시키는 「독성 발작」 1장으로 합성할 수 있다."
   },
   State_20029_Name = {
     Text = "상태@유물 이화 이종 후두"
@@ -5084,7 +5902,7 @@ local Text_State = readonly({
     Text = "혼돈 공생체"
   },
   State_20038_WeaponDesc = {
-    Text = "팀이 혼돈과 다른 직업으로 구성될 때, 턴 시작 시 모든 깨어남체가 광기 20을 획득한다."
+    Text = "팀이 혼돈과 다른 직업으로 구성될 때, 턴 시작 시 모든 각성체가 광기 20을 획득한다."
   },
   State_20039_Desc = {
     Text = "버리기 단계에서 손에 남아 있을 경우, 카드가 소모되며 이번 전투에서 다시 등장하지 않는다."
@@ -5123,7 +5941,7 @@ local Text_State = readonly({
     Text = "피해를 1회 입힐 때마다 대상에게 [Arg1]스택의 중독을 부여한다. 이번 전투에서 누적 25회 발동되면 즉시 모든 적의 중독을 발동시킨다."
   },
   State_20425_Desc = {
-    Text = "턴 시작 시, [Layer]의 임시 <PowerIconKeywords:힘>과 실타래드를 획득한다."
+    Text = "턴 시작 시, [Layer]의 임시 <PowerIconKeywords:힘>과 실드를 획득한다."
   },
   State_20425_Name = {
     Text = "갈증의 포식자"
@@ -5163,13 +5981,13 @@ local Text_State = readonly({
   },
   State_20606_Name = {Text = "광란"},
   State_20607_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「타격」이 <HPAndShieldMax:HP와 방어막가 가장 높은> 적을 공격하고, 추가로 피해의 [StateArg1]%에 해당하는 <PVPBleedingKeywords:출혈>을 입힌다."
+    Text = "<PVPWeaponKeywords:명륜>: 「타격」이 <HPAndShieldMax:HP와 실드가 가장 높은> 적을 공격하며, 추가로 피해량의 [StateArg1]%만큼 <PVPBleedingKeywords:출혈> 피해를 준다."
   },
   State_20607_Name = {
     Text = "절단과 피해"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「스킬」 사용 시 및 턴 종료 시, 자신이 <Energy:[Energy:StateArg1]>의 광기를 획득한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「스킬」 후 자신은 <Energy:[Energy:StateArg1]> 광기를 획득하며, 턴마다 최대 5회 발동한다(현재 [DescArg1]회 발동)."
   },
   State_20608_Name = {Text = "속삭임"},
   State_20609_Desc = {
@@ -5185,17 +6003,17 @@ local Text_State = readonly({
     Text = "별하늘의 짐승"
   },
   State_20611_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「스킬」 사용 시 및 턴 종료 시, HP 손실타래이 가장 큰 아군의 HP를 <Heal:[Heal:StateArg1]> 회복한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「스킬」 사용 시 및 턴 종료 시, HP 손실이 가장 큰 아군의 HP를 <Heal:[Heal:StateArg1]> 회복한다."
   },
   State_20611_Name = {Text = "희망"},
   State_20612_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 광기가 가장 낮은 아군이 <Energy:[Energy:StateArg1]>의 광기를 획득하고, HP 손실타래이 가장 많은 아군의 HP를 <Heal:[Heal:StateArg2]> 회복한다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 광기가 가장 낮은 아군이 <Energy:[Energy:StateArg1]>의 광기를 획득하고, HP 손실이 가장 많은 아군의 HP를 <Heal:[Heal:StateArg2]> 회복한다."
   },
   State_20612_Name = {
     Text = "자비로운 양육"
   },
   State_20613_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 다른 아군이 <Block:[Block:StateArg1]>의 실타래드를 획득한다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 다른 아군이 <Block:[Block:StateArg1]>의 실드를 획득한다."
   },
   State_20613_Name = {
     Text = "존재하지 않는 곳"
@@ -5217,7 +6035,7 @@ local Text_State = readonly({
     Text = "아쿠트의 봄"
   },
   State_20617_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, <Block:[Block:StateArg1]>의 실타래드를 획득한다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, <Block:[Block:StateArg1]>의 실드를 획득한다."
   },
   State_20617_Name = {Text = "추방"},
   State_20618_Desc = {
@@ -5227,7 +6045,7 @@ local Text_State = readonly({
     Text = "행복한 매직 쇼"
   },
   State_20619_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착 시 <Energy:[Energy:StateArg1]> 광기를 획득합니다. 아군 깨어남체가 「광기 폭발」을 발동한 후, 자신은 <DelayKeywords:지연>: <Energy:[Energy:StateArg2]> 광기를 획득합니다."
+    Text = "<PVPWeaponKeywords:명륜>: 장착 시 <Energy:[Energy:StateArg1]> 광기를 획득합니다. 아군 각성체가 「광기 폭발」을 발동한 후, 자신은 <DelayKeywords:지연>: <Energy:[Energy:StateArg2]> 광기를 획득합니다."
   },
   State_20619_Name = {
     Text = "신왕의 찬송가"
@@ -5277,19 +6095,19 @@ local Text_State = readonly({
   },
   State_20627_Name = {Text = "은총"},
   State_20628_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 다른 아군이 <Energy:[Energy:StateArg1]>의 광기를 획득하며, 이 효과로 넘치는 광기는 절반으로 감소하여 장착한 깨어남체에게 반환된다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 다른 아군이 <Energy:[Energy:StateArg1]>의 광기를 획득하며, 이 효과로 넘치는 광기는 절반으로 감소하여 장착한 각성체에게 반환된다."
   },
   State_20628_Name = {
     Text = "책임의 무게"
   },
   State_20629_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」이 주는 피해, 치유 및 실타래드 효과가 [StateArg1]% 증가한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」이 주는 피해, 치유 및 실드 효과가 [StateArg1]% 증가한다."
   },
   State_20629_Name = {
     Text = "장미의 이름으로"
   },
   State_20630_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, <Block:[Block:StateArg1]>의 실타래드와 <Energy:[Energy:StateArg2]>의 광기를 획득한다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, <Block:[Block:StateArg1]>의 실드와 <Energy:[Energy:StateArg2]>의 광기를 획득한다."
   },
   State_20630_Name = {
     Text = "겨울밤의 추억"
@@ -5311,7 +6129,7 @@ local Text_State = readonly({
     Text = "창백한 후예"
   },
   State_20634_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「타격」「스킬」「광기 폭발」이 주는 피해, 치료 및 실타래드가 [DescArg1]% 증가하며, <PVPGrowthKeywords:성장> [StateArg2]% 증가한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「타격」「스킬」「광기 폭발」이 주는 피해, 치료 및 실드가 [DescArg1]% 증가하며, <PVPGrowthKeywords:성장> [StateArg2]% 증가한다."
   },
   State_20634_Name = {
     Text = "태양의 몰락"
@@ -5333,13 +6151,13 @@ local Text_State = readonly({
     Text = "정보는 생명"
   },
   State_20639_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 장착자가 <HPAndShieldMax:HP와 방어막가 가장 높은> 적에게 [StateArg1] 피해를 주고, <PVPMethysisKeywords:중독>을 부여한다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 장비자가 <HPAndShieldMax:HP와 방어막이 가장 높은> 적에게 [StateArg1] 피해를 입히고, <PVPMethysisKeywords:중독> 상태로 만듭니다."
   },
   State_20639_Name = {
     Text = "부패의 선물"
   },
   State_20640_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 턴 시작 시, 장착한 깨어남체가 전체 적에게 <Damage:[Damage:StateArg1]>의 <PVPBleedingKeywords:출혈> 피해를 주며, 대상이 손패를 1장 가질 때마다 <PVPBleedingKeywords:출혈> 피해가 [StateArg2] 증가한다."
+    Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 턴 시작 시, 모든 적에게 <Damage:[Damage:StateArg1]> <PVPBleedingKeywords:출혈> 피해를 입힌다. 대상의 손패 1장당 <PVPBleedingKeywords:출혈> 피해 +[StateArg2]."
   },
   State_20640_Name = {
     Text = "혈육의 광연"
@@ -5390,7 +6208,7 @@ local Text_State = readonly({
     Text = "소리 없는 잔치"
   },
   State_20649_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 이전 턴 마지막에 사용한 「스킬」을 손에 넣고, 그 스킬의 행동력 소모를 1 감소시킨다. 이 효과가 여러 번 발동할 경우 이전 턴으로 거슬러 올라간다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 이전 턴 마지막에 사용한 「스킬」을 손에 넣고, 그 스킬의 행동력 소모를 1 감소시킨다. 예비 이 효과가 여러 번 발동할 경우 이전 턴으로 거슬러 올라간다."
   },
   State_20649_Name = {
     Text = "역행 시계"
@@ -5408,7 +6226,7 @@ local Text_State = readonly({
   },
   State_20652_Name = {Text = "징벌"},
   State_20653_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「타격」이 대상을 선택할 수 있으며, 대상의 <Energy:[Energy:StateArg1]> 광기를 감소시킨다."
+    Text = "<PVPWeaponKeywords:명륜>: 「타격」이 대상을 선택할 수 있으며, 대상의 <Energy:[Energy:StateArg1]> 광기를 감소시킨다. 예비"
   },
   State_20653_Name = {
     Text = "떠도는 욕망"
@@ -5440,11 +6258,11 @@ local Text_State = readonly({
     Text = "속박된 노래"
   },
   State_20659_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 사망 후, 다음 턴 시작 시 자신이 <PVPResurrectionKeywords:부활>하고, <Heal:[Heal:StateArg1]>의 HP와 <Block:[Block:StateArg2]>의 실타래드를 획득하며, 이 「명륜」을 파괴한다."
+    Text = "<PVPWeaponKeywords:명륜>: 사망 후, 다음 턴 시작 시 자신이 <PVPResurrectionKeywords:부활>하고, <Heal:[Heal:StateArg1]>의 HP와 <Block:[Block:StateArg2]>의 실드를 획득하며, 이 「명륜」을 파괴한다."
   },
   State_20659_Name = {Text = "활성"},
   State_20660_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 전체 아군이 <Block:[Block:StateArg1]>의 실타래드를 획득한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 전체 아군이 <Block:[Block:StateArg1]>의 실드를 획득한다."
   },
   State_20660_Name = {
     Text = "마음의 장벽"
@@ -5456,7 +6274,7 @@ local Text_State = readonly({
     Text = "잃어버린 길"
   },
   State_20662_Desc = {
-    Text = "<PVPWeaponKeywords:운명의 바퀴>：턴 종료 시, <PVPCapKeywords:연산력 상한> 1점마다 <HPAndShieldMin:생명과 보호막이 가장 낮은> 적에게 [StateArg1] <PVPBleedingKeywords:출혈>을 부여하며, 총 <Damage:[Damage:DescArg1]> <PVPBleedingKeywords:출혈> 피해를 입힙니다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, <PVPCapKeywords:최대 산출력> 1포인트당 <HPAndShieldMin:HP와 방어막이 가장 낮은> 적에게 [StateArg1] <PVPBleedingKeywords:출혈>을 부여하며, 총 <Damage:[Damage:DescArg1]> <PVPBleedingKeywords:출혈> 피해를 입힙니다."
   },
   State_20662_Name = {
     Text = "밤의 그림자 속에서"
@@ -5480,25 +6298,25 @@ local Text_State = readonly({
     Text = "인도하는 돛"
   },
   State_20666_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 <HPAndShieldMin:HP와 방어막가 가장 낮은> 아군이 [StateArg1] 스택의 <PVPProtectiveKeywords:장벽>을 얻는다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후, <HPAndShieldMin:HP와 실드가 가장 낮은> 아군이 [StateArg1]스택의 <PVPProtectiveKeywords:장벽>을 획득한다."
   },
   State_20666_Name = {
     Text = "나의 소중한 친구에게"
   },
   State_20667_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 매 턴 장착한 깨어남체가 처음 사용하는 「스킬」의 피해가 [StateArg1]% 증가한다."
+    Text = "<PVPWeaponKeywords:명륜>: 매 턴 장착한 각성체가 처음 사용하는 「스킬」의 피해가 [StateArg1]% 증가한다."
   },
   State_20667_Name = {
     Text = "거인의 검"
   },
   State_20668_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 아군 깨어남체가 죽을 때, 전체 적에게 <Damage:[Damage:StateArg1]>의 <PVPBleedingKeywords:출혈> 피해를 준다. 장착한 깨어남체가 죽을 때 추가로 <Damage:[Damage:StateArg2]>의 <PVPBleedingKeywords:출혈> 피해를 준다."
+    Text = "<PVPWeaponKeywords:명륜>: 아군 각성체가 죽을 때, 전체 적에게 <Damage:[Damage:StateArg1]>의 <PVPBleedingKeywords:출혈> 피해를 준다. 장착한 각성체가 죽을 때 추가로 <Damage:[Damage:StateArg2]>의 <PVPBleedingKeywords:출혈> 피해를 준다."
   },
   State_20668_Name = {
     Text = "산호 여인의 죽음"
   },
   State_20669_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 턴 시작 시, 자신에게 <PVPProtectiveKeywords:장벽>이 없으면 [StateArg1]스택의 <PVPProtectiveKeywords:장벽>을 획득하고, 그렇지 않으면 손에 있는 자신의 행동력 소모가 가장 높은 「스킬」 1장의 행동력 소모를 1 감소시킨다."
+    Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 턴 시작 시, 자신에게 <PVPProtectiveKeywords:장벽>이 없으면 [StateArg1]스택의 <PVPProtectiveKeywords:장벽>을 획득하고, 그렇지 않으면 손에 있는 자신의 행동력 소모가 가장 높은 「스킬」 1장의 행동력 소모를 1 감소시킨다. 예비"
   },
   State_20669_Name = {
     Text = "신언 석판"
@@ -5516,13 +6334,13 @@ local Text_State = readonly({
     Text = "죽음을 넘어"
   },
   State_20672_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 행동력 소모가 가장 높은 손패 1장의 행동력 소모를 [StateArg1] 감소시킨다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 행동력 소모가 가장 높은 손패 1장의 행동력 소모를 [StateArg1] 감소시킨다. <PrepareKeywords:예비>"
   },
   State_20672_Name = {
     Text = "정신 집중"
   },
   State_20673_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 자신이 <Block:[Block:StateArg1]>의 실타래드를 획득하고, 다른 아군이 <Energy:[Energy:StateArg2]>의 광기를 획득한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 자신이 <Block:[Block:StateArg1]>의 실드를 획득하고, 다른 아군이 <Energy:[Energy:StateArg2]>의 광기를 획득한다."
   },
   State_20673_Name = {
     Text = "완성 불가능한 연산"
@@ -5579,7 +6397,7 @@ local Text_State = readonly({
     Text = "<DepleteIconKeywords:소모>"
   },
   State_20820_Desc = {
-    Text = "다음 턴 시작 시 부활하며, HP [Layer]pt와 실타래드 [Layer]pt를 획득한다."
+    Text = "다음 턴 시작 시 부활하며, HP [Layer]pt와 실드 [Layer]pt를 획득한다."
   },
   State_20820_Name = {
     Text = "지연 부활"
@@ -5588,20 +6406,18 @@ local Text_State = readonly({
     Text = "카드 부여"
   },
   State_20981_Desc = {
-    Text = "「핏빛」이 깨어남했으며, 주는 피해가 대폭 증가한다."
+    Text = "「핏빛」이 각성했으며, 주는 피해가 대폭 증가한다."
   },
   State_20981_Name = {
-    Text = "유우하시 깨어남!"
+    Text = "유우하시 각성!"
   },
   State_20981_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_20982_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_20982_Name = {
-    Text = "미깨어남"
-  },
+  State_20982_Name = {Text = "미각성"},
   State_20988_Desc = {
     Text = "초기 광기 +80. 매 턴 광기 20을 획득한다."
   },
@@ -5664,13 +6480,13 @@ local Text_State = readonly({
     Text = "<CardKeyWord:치명타>"
   },
   State_21546_Desc = {
-    Text = "다음 턴 시작 시, [Layer]의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, [Layer]의 실드를 획득한다."
   },
   State_21546_Name = {
-    Text = "지연 실타래드"
+    Text = "지연 실드"
   },
   State_21547_Desc = {
-    Text = "턴 시작 시, 실타래드의 절반을 유지한다."
+    Text = "턴 시작 시, 실드의 절반을 유지한다."
   },
   State_21547_Name = {Text = "강인"},
   State_21548_Desc = {
@@ -5684,16 +6500,16 @@ local Text_State = readonly({
   },
   State_21580_Name = {Text = "추적"},
   State_21587_Name = {
-    Text = "이번 턴에 새로운 무작위 깨어남체 발견됨"
+    Text = "이번 턴에 새로운 무작위 각성체 발견됨"
   },
   State_21590_Name = {
-    Text = "새로운 깨어남체 탐색 시도 횟수"
+    Text = "새로운 각성체 탐색 시도 횟수"
   },
   State_21601_Name = {
-    Text = "새로운 깨어남체 발견"
+    Text = "새로운 각성체 발견"
   },
   State_21616_Desc = {
-    Text = "광기 폭발 사용 후 모든 깨어남체를 1턴간 봉인한다."
+    Text = "광기 폭발 사용 후 모든 각성체를 1턴간 봉인한다."
   },
   State_21616_Name = {
     Text = "여정의 유골"
@@ -5701,35 +6517,35 @@ local Text_State = readonly({
   State_21671_Name = {
     Text = "범위 피해를 준다「개발 전용」"
   },
-  State_21688_Name = {
+  State_21688_Desc = {
     Text = "1회 사용 가능"
   },
-  State_21689_Name = {
+  State_21689_Desc = {
     Text = "2회 사용 가능"
   },
   State_21720_Desc = {
-    Text = "대상 뒤의 깨어남체에 동일한 효과를 부여하고, 만약 그 뒤에 깨어남체가 없다면 단순히 대상에게 효과를 부여합니다."
+    Text = "대상 뒤의 각성체에게 동일한 효과를 적용하며, 뒤에 각성체가 없을 경우 대상에게만 효과를 적용한다."
   },
   State_21720_Name = {
     Text = "<CardKeyWord:관통>"
   },
   State_21726_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착한 깨어남체가 매 턴 처음으로 「스킬」을 사용한 후, 그 스킬의 행동력 소모가 [StateArg1] 감소한 복사본 1장을 덱에 섞어 넣는다."
+    Text = "<PVPWeaponKeywords:명륜>: 장착한 각성체가 매 턴 처음으로 「스킬」을 사용한 후, 그 스킬의 행동력 소모가 [StateArg1] 감소한 복사본 1장을 덱에 섞어 넣는다."
   },
   State_21726_Name = {
     Text = "회전, 회전"
   },
   State_21744_Name = {
-    Text = "새로운 깨어남체 탐색 시도 횟수"
+    Text = "새로운 각성체 탐색 시도 횟수"
   },
   State_21745_Name = {
-    Text = "새로운 깨어남체 발견"
+    Text = "새로운 각성체 발견"
   },
   State_21746_Name = {
-    Text = "이번 턴에 새로운 무작위 깨어남체 발견됨"
+    Text = "이번 턴에 새로운 무작위 각성체 발견됨"
   },
   State_21747_Desc = {
-    Text = "[Layer]명의 깨어남체가 사냥당하고 있다. 사냥당하는 깨어남체가 카드를 1장 사용할 때마다, 「폭주 해골 사냥꾼」이 사냥의 표식 1스택을 획득한다."
+    Text = "[Layer]명의 각성체가 사냥당하고 있다. 사냥당하는 각성체가 카드를 1장 사용할 때마다, 「폭주 해골 사냥꾼」이 사냥의 표식 1스택을 획득한다."
   },
   State_21747_Name = {
     Text = "사냥 의식"
@@ -5741,13 +6557,13 @@ local Text_State = readonly({
     Text = "<CardKeyWord:사냥당함>"
   },
   State_21754_Desc = {
-    Text = "사망 후, 「폭주 해골 사냥꾼」의 모든 임시 힘을 해제하고, 그의 「사냥의 표식」 스택을 절반으로 감소시킨다."
+    Text = "사망 후, 「폭주 해골 사냥꾼」의 모든 임시 힘을 해제하고, 그의 「사냥의 표식」 스택을 절반으로 감소시킨다. 예비"
   },
   State_21754_Name = {
     Text = "일시적 해방"
   },
   State_21765_Desc = {
-    Text = "· 아군 깨어남체 1명에게 「명륜」을 장착하여 해당 「명륜」의 효과를 발휘하게 한다.\n\n· 깨어남체에게 「명륜」을 중복 장착할 경우, 기존 「명륜」은 파괴되고 새로운 「명륜」이 유지된다.\n\n· 깨어남체 사망 시 장착한 「명륜」은 파괴된다.\n\n· 사망한 깨어남체에게 「명륜」을 장착할 경우 해당 「명륜」은 파괴되며, 환상 1장을 획득하고 소모한 행동력을 반환받는다."
+    Text = "· 아군 각성체 1명에게 「명륜」을 장착하여 해당 「명륜」의 효과를 발휘하게 한다.\n\n· 각성체에게 「명륜」을 중복 장착할 경우, 기존 「명륜」은 파괴되고 새로운 「명륜」이 유지된다.\n\n· 각성체 사망 시 장착한 「명륜」은 파괴된다.\n\n· 사망한 각성체에게 「명륜」을 장착할 경우 해당 「명륜」은 파괴되며, 환상 1장을 획득하고 소모한 행동력을 반환받는다."
   },
   State_21765_Name = {
     Text = "<PVPWeaponKeywords:명륜>"
@@ -5781,11 +6597,9 @@ local Text_State = readonly({
     Text = "등장 대사"
   },
   State_22055_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_22055_Name = {
-    Text = "미깨어남"
-  },
+  State_22055_Name = {Text = "미각성"},
   State_22067_Desc = {
     Text = "턴 종료 후, 촉수 1개가 [Layer]회 공격한다."
   },
@@ -5796,7 +6610,7 @@ local Text_State = readonly({
     Text = "7턴 생존 시 의도가 응시로 변경되고, 8턴 이상에서는 의도가 모독으로 변경된다."
   },
   State_22134_Desc = {
-    Text = "관통 피해는 대상의 HP, 방어막, 장벽을 동시에 손상시킵니다."
+    Text = "대상의 실드, HP, 장벽을 동시에 공격한다."
   },
   State_22134_Name = {
     Text = "<CardKeyWord:관통 피해>"
@@ -5824,7 +6638,7 @@ local Text_State = readonly({
     Text = "플레이어 데스매치__「개발 전용」"
   },
   State_22239_Name = {
-    Text = "플레이어에게 <EnergyStorageColour:사투>를 부여한다__「개발 전용」"
+    Text = "플레이어에게 사투를 부여한다__「개발 전용」"
   },
   State_22249_Desc = {
     Text = "다음 턴 시작 후, [Layer]장의 카드를 적게 드로우한다."
@@ -5839,7 +6653,7 @@ local Text_State = readonly({
     Text = "타격 카드 무장 해제로 사용 불가__「개발 전용」"
   },
   State_22303_Desc = {
-    Text = "피해를 받을 때마다 손패의 무작위 카드에 임시 「둔화」 1스택을 부여하며, 실타래드가 파괴되면 「서리 방패」 상태를 제거한다."
+    Text = "피해를 받을 때마다 손패의 무작위 카드에 임시 「둔화」 1스택을 부여하며, 실드가 파괴되면 「서리 방패」 상태를 제거한다."
   },
   State_22303_Name = {
     Text = "서리 방패"
@@ -5875,11 +6689,11 @@ local Text_State = readonly({
     Text = "트라우마"
   },
   State_22404_Desc = {
-    Text = "이번 전투 내에서 생성되는 실타래드가 [Layer]pt 증가한다."
+    Text = "이번 전투 내에서 생성되는 실드가 [Layer]pt 증가한다."
   },
   State_22404_Name = {Text = "경계"},
   State_22405_Desc = {
-    Text = "이번 전투 내에서 생성되는 실타래드가 증가한다."
+    Text = "이번 전투 내에서 생성되는 실드가 증가한다."
   },
   State_22405_Name = {
     Text = "<PVPAlertKeywords:경계>"
@@ -5897,22 +6711,20 @@ local Text_State = readonly({
     Text = "매 턴 카드 사용 후 플레이어에게 돌격 상태를 부여하여 표시한다.__「개발 전용」"
   },
   State_22707_Name = {
-    Text = "<PVPRaidKeywords:돌격> 트리거__「개발 전용」"
+    Text = "돌격 트리거__「개발 전용」"
   },
   State_22721_Name = {
-    Text = "시령추「미실타래」"
+    Text = "시계추 「로스트」"
   },
   State_23405_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여, 현재 반격 스택과 동일한 힘을 획득하고 HP를 회복하며 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여, 현재 반격 스택과 동일한 힘을 획득하고 HP를 회복하며 진정한 형태로 전투를 시작한다."
   },
-  State_23405_Name = {
-    Text = "미깨어남"
-  },
+  State_23405_Name = {Text = "미각성"},
   State_23406_Desc = {
     Text = "「침연자」는 매 턴 종료 시 [StateArg1]스택의 반격을 획득한다."
   },
   State_23406_Name = {
-    Text = "카이커스 깨어남!"
+    Text = "카이커스 각성!"
   },
   State_23512_Name = {
     Text = "천면환상 부여"
@@ -5937,33 +6749,31 @@ local Text_State = readonly({
   },
   State_23519_Name = {Text = "의도 2b"},
   State_23520_Name = {Text = "의도 2c"},
-  State_23521_Name = {
-    Text = "버릴 시 소모되며, 전체 깨어남체 [StateArg1]pt 광기 차감 및 「증상」 5장을 플레이어의 덱에 섞어 넣기"
+  State_23521_Desc = {
+    Text = "버릴 시 소모되며, 전체 각성체 [StateArg1]pt 광기 차감 및 「증상」 5장을 플레이어의 덱에 섞어 넣기"
   },
-  State_23522_Name = {
-    Text = "버릴 시 소모되며, 전체 깨어남체 [StateArg1]pt 광기 차감"
+  State_23522_Desc = {
+    Text = "버릴 시 소모되며, 전체 각성체 [StateArg1]pt 광기 차감"
   },
   State_23524_Name = {Text = "의도3a"},
   State_23525_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_23525_Name = {
-    Text = "미깨어남"
-  },
+  State_23525_Name = {Text = "미각성"},
   State_23526_Name = {Text = "의도 2a"},
   State_23527_Name = {Text = "의도3c"},
   State_23528_Name = {Text = "의도 3b"},
   State_23529_Desc = {
-    Text = "힘 증가 / 추가 피해 / 실타래드 획득"
+    Text = "힘 증가 / 추가 피해 / 실드 획득"
   },
   State_23529_Name = {
     Text = "<CardKeyWord:의도 선택>"
   },
   State_23530_Desc = {
-    Text = "「천면환상」을 사용할 때 두 번의 의도 선택이 필요하다. 버릴 경우, 모든 깨어남체가 광기 20을 잃고, 「증상」 카드 5장을 플레이어의 덱에 섞어 넣는다."
+    Text = "「천면환상」을 사용할 때 두 번의 의도 선택이 필요하다. 버릴 경우, 모든 각성체가 광기 20을 잃고, 「증상」 카드 5장을 플레이어의 덱에 섞어 넣는다."
   },
   State_23530_Name = {
-    Text = "다프다엘 깨어남!"
+    Text = "다프다엘 각성!"
   },
   State_23531_Name = {
     Text = "천면환상 부여"
@@ -5990,7 +6800,7 @@ local Text_State = readonly({
     Text = "시령추「조수」"
   },
   State_23726_Desc = {
-    Text = "다음 턴까지 깨어남체의 사망을 1회 막는다. 최대 1스택."
+    Text = "다음 턴까지 각성체의 사망을 1회 막는다. 최대 1스택."
   },
   State_23726_Name = {
     Text = "죽음 저항"
@@ -6023,39 +6833,37 @@ local Text_State = readonly({
     Text = "소환 카운터"
   },
   State_23769_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_23769_Name = {
-    Text = "미깨어남"
-  },
+  State_23769_Name = {Text = "미각성"},
   State_23771_Desc = {
-    Text = "「기술사」가 깨어남했다. 그녀가 「환영」으로 만드는 분신을 조심하라. 깨어남 후 상대가 카드를 1장 사용할 때마다 카시아가 「환영」 1스택을 획득한다."
+    Text = "「기술사」가 각성했다. 그녀가 「환영」으로 만드는 분신을 조심하라. 각성 후 상대가 카드를 1장 사용할 때마다 카시아가 「환영」 1스택을 획득한다."
   },
   State_23771_Name = {
-    Text = "카시아 깨어남!"
+    Text = "카시아 각성!"
   },
   State_23771_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_23782_Desc = {
-    Text = "환영 10스택을 획득한 후, 「환영」 스택을 초기화하고 전방에 분신 1개를 소환하며, 최대 2개의 분신이 존재할 수 있다. 분신은 소환 시 <PVPProtectiveKeywords:장벽> 3스택을 보유한다."
+    Text = "환영 10스택을 획득한 후, 「환영」 스택을 초기화하고 전방에 분신 1개를 소환하며, 최대 2개의 분신이 존재할 수 있다. 분신은 소환 시 <ParcloseIconKeywords:장벽> 3스택을 보유한다."
   },
   State_23782_Name = {Text = "환영"},
   State_23786_Name = {
-    Text = "상태@깨어남체 카시아 공중 물체 획득"
+    Text = "상태@각성체 카시아 공중 물체 획득"
   },
   State_23787_Name = {
-    Text = "상태@깨어남체 카시아@공중 물체 획득@드로우 감소"
+    Text = "상태@각성체 카시아@공중 물체 획득@드로우 감소"
   },
   State_23788_Desc = {
-    Text = "3턴 시작 시, 「과거의 메아리 — 모든 손패를 버리고, 현재 HP와 실타래드가 이전 턴 종료 시의 상태로 돌아간다. 유지, 소모됨.」 1장을 손에 넣는다."
+    Text = "3턴 시작 시, 「과거의 메아리 — 모든 손패를 버리고, 현재 HP와 실드가 이전 턴 종료 시의 상태로 돌아간다. 유지, 소모됨.」 1장을 손에 넣는다."
   },
   State_23791_Name = {
     Text = "오프닝 안내"
   },
   State_23823_Name = {Text = "폭탄 1"},
   State_23825_Name = {
-    Text = "상태@깨어남체 카시아@모두 사라져라"
+    Text = "상태@각성체 카시아@모두 사라져라"
   },
   State_23827_Desc = {
     Text = "사용 후, 최대 HP가 [DescArg1] 감소하며, 대마술사는 이번 턴에 「의기양양」 1스택을 획득한다."
@@ -6079,14 +6887,12 @@ local Text_State = readonly({
     Text = "상태@공중 물체 획득 핸드 감청"
   },
   State_23935_Name = {
-    Text = "상태@깨어남체 카시아@공중 물체 획득 적용"
+    Text = "상태@각성체 카시아@공중 물체 획득 적용"
   },
   State_2393_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_2393_Name = {
-    Text = "미깨어남"
-  },
+  State_2393_Name = {Text = "미각성"},
   State_2394_Name = {
     Text = "핏빛 힘 계령 보너스"
   },
@@ -6094,13 +6900,13 @@ local Text_State = readonly({
     Text = "장식품 먼 곳의 향연"
   },
   State_2395_WeaponDesc = {
-    Text = "[방어]가 주는 실타래드가 30% 증가한다. 장착한 깨어남체의 검은 인장 드롭률이 15%를 초과할 경우, [방어]가 주는 실타래드가 추가로 30% 증가한다."
+    Text = "[방어]가 주는 실드가 30% 증가한다. 장착한 각성체의 검은 인장 드롭률이 15%를 초과할 경우, [방어]가 주는 실드가 추가로 30% 증가한다."
   },
   State_2396_Desc = {
-    Text = "치명타 피해가 20% 증가한다. 실타래드가 있는 적에게 주는 피해는 반드시 치명타로 적중한다."
+    Text = "치명타 피해가 20% 증가한다. 실드가 있는 적에게 주는 피해는 반드시 치명타로 적중한다."
   },
   State_2398_Desc = {
-    Text = "피해를 받을 때 [Layer]의 실타래드를 획득하며, 피해를 받을 때마다 실타래드가 계속 증가한다. 턴 종료 시 회복된다."
+    Text = "피해를 받을 때 [Layer]의 실드를 획득하며, 피해를 받을 때마다 실드가 계속 증가한다. 턴 종료 시 회복된다."
   },
   State_2398_Name = {
     Text = "차원 장벽"
@@ -6109,7 +6915,7 @@ local Text_State = readonly({
     Text = "받는 능동 피해가 [Layer] 증가한다. 피해를 받을 때마다 융식 상처가 확대되며, 턴 시작 시 회복된다."
   },
   State_2399_Desc = {
-    Text = "HP를 회복한 후, 모든 깨어남체가 광기 3을 획득한다. 5번째 HP를 회복한 후, 이번 전투에서 광기 폭발 피해가 [Arg1] 증가한다."
+    Text = "HP를 회복한 후, 모든 각성체가 광기 3을 획득한다. 5번째 HP를 회복한 후, 이번 전투에서 광기 폭발 피해가 [Arg1] 증가한다."
   },
   State_2400_Desc = {
     Text = "촉수 상한이 1 증가한다. HP가 50% 미만일 때, 촉수 피해가 [StateArg1] 증가한다."
@@ -6127,11 +6933,11 @@ local Text_State = readonly({
     Text = "턴 시작 시, 초차원 공간에 있는 카드 1장당 이번 턴에 [Arg1]의 임시 힘을 획득한다."
   },
   State_2403_Desc = {
-    Text = "이번 전투 내에서 생성하는 실타래드가 [Layer]pt 증가한다."
+    Text = "이번 전투 내에서 생성하는 실드가 [Layer]pt 증가한다."
   },
   State_2403_Name = {Text = "경계"},
   State_2403_WeaponDesc = {
-    Text = "이번 전투 내에서 생성하는 실타래드가 [Layer]pt 증가한다."
+    Text = "이번 전투 내에서 생성하는 실드가 [Layer]pt 증가한다."
   },
   State_2404_Desc = {
     Text = "획득 시 증상 카드 1장을 삭제한다. 행운의 각인 확률이 50% 증가한다."
@@ -6146,7 +6952,7 @@ local Text_State = readonly({
     Text = "임시로 카드의 행동력 변경"
   },
   State_2406_Desc = {
-    Text = "마지막 1pt의 행동력을 소모할 때, 행동력 2를 획득한다. 매 턴 최대 2회 발동된다."
+    Text = "마지막 행동력 1을 모두 소모하면 행동력을 2 획득합니다. 턴마다 최대 2회 발동합니다."
   },
   State_2407_Name = {Text = "관측값"},
   State_2408_Name = {
@@ -6188,33 +6994,8 @@ local Text_State = readonly({
   State_2412_WeaponDesc = {
     Text = "다음 턴에 주는 피해가 2배로 증가한다."
   },
-  State_2413_Desc = {
-    Text = "타격과 방어로 획득하는 광기가 [Layer]% 감소한다."
-  },
-  State_2413_Name = {Text = "공허"},
-  State_2413_WeaponDesc = {
-    Text = "타격과 방어로 획득하는 광기가 [StateArg1]%가 된다."
-  },
-  State_2415_Desc = {
-    Text = "이전 턴에 피해를 받았다면, 턴 시작 시 1턴간 면역을 획득한다."
-  },
-  State_2415_Name = {
-    Text = "최후의 외침"
-  },
-  State_2415_WeaponDesc = {
-    Text = "이전 턴에 피해를 받았다면, 턴 시작 시 1턴간 면역을 획득한다."
-  },
-  State_2416_Desc = {
-    Text = "소환된 몬스터의 HP와 피해가 2배로 증가한다."
-  },
-  State_2416_Name = {
-    Text = "「밀랍 세계」"
-  },
-  State_2416_WeaponDesc = {
-    Text = "소환된 몬스터의 HP와 피해가 2배로 증가한다."
-  },
   State_24174_Desc = {
-    Text = "해당 깨어남체는 더 이상 피해로 인해 HP가 1 미만으로 떨어지지 않는다."
+    Text = "해당 각성체는 더 이상 피해로 인해 HP가 1 미만으로 떨어지지 않는다."
   },
   State_24174_Name = {
     Text = "죽음 면역"
@@ -6247,12 +7028,12 @@ local Text_State = readonly({
     Text = "신국 완지 - 열쇠 지령"
   },
   State_24211_Desc = {
-    Text = "· 턴 종료 후, 전방 적에게 [DescArg4]회 [DescArg2]의 피해를 준다. 적을 처치할 경우, 해당 피해가 [DescArg3] 증가하며, 최대 5회 증가한다(현재 [DescArg6]회).\n· 깨어남체가 광기 폭발을 사용할 때마다, 이번 턴에 공격을 1회 추가로 발동한다.\n· 수호자가 열쇠 지령을 사용한 후, 이번 턴에 발동하는 공격 대상이 모든 적으로 변경된다. 보스전일 경우, 「신국 완지」가 주는 피해가 [DescArg5] 추가로 증가한다."
+    Text = "· 턴 종료 후, 전방 적에게 [DescArg4]회 [DescArg2]의 피해를 준다. 적을 처치할 경우, 해당 피해가 [DescArg3] 증가하며, 최대 5회 증가한다(현재 [DescArg6]회).\n· 각성체가 광기 폭발을 사용할 때마다, 이번 턴에 공격을 1회 추가로 발동한다.\n· 수호자가 열쇠 지령을 사용한 후, 이번 턴에 발동하는 공격 대상이 모든 적으로 변경된다. 보스전일 경우, 「신국 완지」가 주는 피해가 [DescArg5] 추가로 증가한다."
   },
   State_24211_Name = {
     Text = "신국 완지"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "이 카드가 손에 있을 경우, 턴 종료 시 150pt 은열쇠 에너지 획득"
   },
   State_24214_Desc = {
@@ -6267,14 +7048,14 @@ local Text_State = readonly({
   State_24215_Name = {
     Text = "신국 완지"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "자신의 <VulnerabilityIconKeywords:취약>, <WeaknessIconKeywords:허약>, <FragileIconKeywords:손상> 상태를 해제한다."
   },
-  State_24220_Name = {
-    Text = "실타래드 [DescArg1]pt 획득"
+  State_24220_Desc = {
+    Text = "실드 [DescArg1]pt 획득"
   },
   State_24222_Desc = {
-    Text = "· 턴 종료 후, 전방 적에게 [DescArg4]회 [DescArg2]의 피해를 준다. 적을 처치할 경우, 해당 피해가 [DescArg3] 증가하며, 최대 5회 증가한다(현재 [DescArg5]회).\n· 깨어남체가 광기 폭발을 사용할 때마다, 이번 턴에 공격을 1회 추가로 발동한다.\n· 수호자가 열쇠 지령을 사용할 때마다, 이번 턴에 발동하는 공격 대상이 모든 적으로 변경된다."
+    Text = "· 턴 종료 후, 전방 적에게 [DescArg4]회 [DescArg2]의 피해를 준다. 적을 처치할 경우, 해당 피해가 [DescArg3] 증가하며, 최대 5회 증가한다(현재 [DescArg5]회).\n· 각성체가 광기 폭발을 사용할 때마다, 이번 턴에 공격을 1회 추가로 발동한다.\n· 수호자가 열쇠 지령을 사용할 때마다, 이번 턴에 발동하는 공격 대상이 모든 적으로 변경된다."
   },
   State_24222_Name = {
     Text = "신국 완지"
@@ -6286,25 +7067,25 @@ local Text_State = readonly({
     Text = "신국 완지"
   },
   State_24224_Desc = {
-    Text = "· 턴 종료 후, 전방 적에게 [DescArg4]회 [DescArg2]의 피해를 준다. 적을 처치할 경우, 해당 피해가 [DescArg3] 증가하며, 최대 5회 증가한다(현재 [DescArg5]회).\n· 깨어남체가 광기 폭발을 사용할 때마다, 이번 턴에 공격을 1회 추가로 발동한다."
+    Text = "· 턴 종료 후, 전방 적에게 [DescArg4]회 [DescArg2]의 피해를 준다. 적을 처치할 경우, 해당 피해가 [DescArg3] 증가하며, 최대 5회 증가한다(현재 [DescArg5]회).\n· 각성체가 광기 폭발을 사용할 때마다, 이번 턴에 공격을 1회 추가로 발동한다."
   },
   State_24224_Name = {
     Text = "신국 완지"
   },
   State_24226_Desc = {
-    Text = "· 턴 종료 후, 전방 적에게 [DescArg4]회 [DescArg2]의 피해를 준다. 적을 처치할 경우, 해당 피해가 [DescArg3] 증가하며, 최대 5회 증가한다(현재 [DescArg6]회).\n· 깨어남체가 광기 폭발을 사용할 때마다, 이번 턴에 공격을 1회 추가로 발동한다.\n· 보스전에서 수호자가 열쇠 지령을 사용할 때마다, 「신국 완지」의 피해가 [DescArg5] 증가한다."
+    Text = "· 턴 종료 후, 전방 적에게 [DescArg4]회 [DescArg2]의 피해를 준다. 적을 처치할 경우, 해당 피해가 [DescArg3] 증가하며, 최대 5회 증가한다(현재 [DescArg6]회).\n· 각성체가 광기 폭발을 사용할 때마다, 이번 턴에 공격을 1회 추가로 발동한다.\n· 보스전에서 수호자가 열쇠 지령을 사용할 때마다, 「신국 완지」의 피해가 [DescArg5] 증가한다."
   },
   State_24226_Name = {
     Text = "신국 완지"
   },
   State_24227_Desc = {
-    Text = "· 턴 종료 후, 전방 적에게 [DescArg2]의 피해를 준다. 적을 처치할 경우, 해당 피해가 [DescArg3] 증가하며, 최대 5회 증가한다(현재 [DescArg5]회).\n· 수호자가 열쇠 지령을 사용한 후, 이번 턴에 발동하는 공격 대상이 모든 적으로 변경된다. 보스전일 경우, 「신국 완지」가 주는 피해가 [DescArg4] 추가로 증가한다."
+    Text = "·턴 종료 후, 전열의 적에게 [DescArg2]의 피해를 준다. 적을 처치하면 해당 피해가 [DescArg3] 증가하며, 최대 5회까지 증가한다(현재 [DescArg5]회).\n·수호자가 열쇠 지령을 사용한 후, 이번 턴에 발동하는 공격 대상을 전체 적으로 변경한다. 보스전일 경우, 「신국의 손길」이 주는 피해가 추가로 [DescArg4] 증가한다."
   },
   State_24227_Name = {
     Text = "신국 완지"
   },
   State_2422_Desc = {
-    Text = "사용 후 [StateArg1]의 실타래드를 획득한다."
+    Text = "사용 후 [StateArg1]의 실드를 획득한다."
   },
   State_2422_Name = {
     Text = "<Rune_6:철벽>"
@@ -6322,7 +7103,7 @@ local Text_State = readonly({
     Text = "뱀 형태 장벽"
   },
   State_2425_Desc = {
-    Text = "사용 후 소모된다. 명령 카드일 경우, 피해와 실타래드가 2배로 증가한다."
+    Text = "사용 후 소모된다. 명령 카드일 경우, 피해와 실드가 2배로 증가한다."
   },
   State_2425_Name = {
     Text = "<CardKeyWord:용해>"
@@ -6334,7 +7115,7 @@ local Text_State = readonly({
     Text = "상태@환몽 은열쇠: 혈연의 심장 카운터"
   },
   State_2428_Desc = {
-    Text = "악의 화의 <PVPProtectiveKeywords:장벽> 수량이 [Layer]스택 증가한다."
+    Text = "악의 화의 <ParcloseIconKeywords:장벽> 수량이 [Layer]스택 증가한다."
   },
   State_2428_Name = {
     Text = "원한 장벽"
@@ -6357,20 +7138,11 @@ local Text_State = readonly({
   State_2429_WeaponDesc = {
     Text = "주는 모든 피해가 [Layer]% 감소한다."
   },
-  State_2430_Desc = {
-    Text = "전투 시작 시, 모든 아군이 [왁스 갑옷] 3스택을 획득한다. 턴 종료 시, 아군 팀에 [Arg1]스택의 출혈을 부여한다."
-  },
-  State_2430_Name = {
-    Text = "「밀랍의 신사」"
-  },
-  State_2430_WeaponDesc = {
-    Text = "전투 시작 시, 모든 아군이 [왁스 갑옷] 3스택을 획득한다. 턴 종료 시, 아군 팀에 [Arg1]스택의 출혈을 부여한다."
-  },
   State_2431_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 실타래드와 HP 회복이 증가하며, 증가량은 장착한 깨어남체의 체질 <WeaponEffect_Num:[StateArg1]%>이다. 장착한 깨어남체가 주는 반격이 <WeaponEffect_Num:[StateArg3]%> 증가하고, 「방어」 사용 시 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg4]%>만큼의 <RetaliateIconKeywords:반격>을 추가로 획득한다. 전투 시작 후, 장착한 깨어남체의 체질 <WeaponEffect_Num:[StateArg2]%>만큼의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 동일한 양의 촉수 피해를 추가로 획득한다."
+    Text = "팀 유일: 장착한 각성체가 주는 실드와 HP 회복이 증가하며, 증가량은 장착한 각성체의 체질 <WeaponEffect_Num:[StateArg1]%>이다. 장착한 각성체가 주는 반격이 <WeaponEffect_Num:[StateArg3]%> 증가하고, 「방어」 사용 시 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg4]%>만큼의 <RetaliateIconKeywords:반격>을 추가로 획득한다. 전투 시작 후, 장착한 각성체의 체질 <WeaponEffect_Num:[StateArg2]%>만큼의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 동일한 양의 촉수 피해를 추가로 획득한다."
   },
   State_2431_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드와 HP 회복이 <WeaponEffect_Num:[DescArg1]> 증가하며, 장착한 깨어남체가 주는 반격이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 「방어」 사용 시, <WeaponEffect_Num:[Counterattack:DescArg3]>의 <RetaliateIconKeywords:반격>을 추가로 획득한다. 전투 시작 후, <WeaponEffect_Num:[Power:DescArg2]>의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 동일한 양의 촉수 피해를 추가로 획득한다."
+    Text = "장착한 각성체가 주는 실드와 HP 회복이 <WeaponEffect_Num:[DescArg1]> 증가하며, 장착한 각성체가 주는 반격이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 「방어」 사용 시, <WeaponEffect_Num:[Counterattack:DescArg3]>의 <RetaliateIconKeywords:반격>을 추가로 획득한다. 전투 시작 후, <WeaponEffect_Num:[Power:DescArg2]>의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 동일한 양의 촉수 피해를 추가로 획득한다."
   },
   State_2432_Desc = {
     Text = "받는 능동 피해 및 촉수 피해가 50% 증가하며, 턴 종료 시 1 스택을 제거한다."
@@ -6386,10 +7158,10 @@ local Text_State = readonly({
   },
   State_2433_Name = {Text = "분노"},
   State_2434_Name = {
-    Text = "장식품 36호실타래의 고리"
+    Text = "장식품 36호실의 고리"
   },
   State_2434_WeaponDesc = {
-    Text = "장착한 깨어남체의 카드를 드로우할 때, 해당 카드의 행동력 소모가 0~3 사이에서 무작위로 변화한다."
+    Text = "장착한 각성체의 카드를 드로우할 때, 해당 카드의 행동력 소모가 0~3 사이에서 무작위로 변화한다."
   },
   State_2435_Desc = {
     Text = "이벤트19_2"
@@ -6401,7 +7173,7 @@ local Text_State = readonly({
     Text = "이벤트19_2"
   },
   State_2436_Desc = {
-    Text = "획득하는 힘과 실타래드가 50% 감소하며, [Layer]턴 동안 지속된다."
+    Text = "획득하는 힘과 실드가 50% 감소하며, [Layer]턴 동안 지속된다."
   },
   State_2436_Name = {
     Text = "임시 저주"
@@ -6418,32 +7190,32 @@ local Text_State = readonly({
   State_2438_WeaponDesc = {
     Text = "상태@유물 은백색 차분기 카운트"
   },
-  State_2440_Name = {
-    Text = "카드 1장 뽑음"
+  State_2440_Desc = {
+    Text = "카드 1장을 뽑습니다"
   },
-  State_2441_Name = {
+  State_2441_Desc = {
     Text = "행동력 1pt 획득"
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "전체 적에게 <VulnerabilityIconKeywords:취약>을 1스택 부여한다."
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "전체 적에게 <WeaknessIconKeywords:허약> 1스택 부여"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "광기 <Energy:[DescArg1]>pt 획득"
   },
-  State_2445_Name = {
-    Text = "다른 깨어남체가 광기 <Energy:[DescArg1]>pt 획득"
+  State_2445_Desc = {
+    Text = "다른 각성체가 광기 <Energy:[DescArg1]>pt 획득"
   },
-  State_2446_Name = {
+  State_2446_Desc = {
     Text = "<DerivativeCardKeywords_4:「영감」> 1장을 덱에 넣기"
   },
   State_2447_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 명령 카드 치명타율과 치명타 피해, 명령 카드가 주는 실타래드, HP 회복, 광기 및 힘이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 현재 계역이 「초차원」일 경우, 「소멸」을 발동한 후 <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다. 초차원 턴에 진입한 후, 이번 턴의 다음 열쇠 지령이 2회 발동한다."
+    Text = "팀 유일: 장착한 각성체의 명령 카드 치명타율과 치명타 피해, 명령 카드가 주는 실드, HP 회복, 광기 및 힘이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 현재 계역이 「초차원」일 경우, 「소멸」을 발동한 후 <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다. 초차원 턴에 진입한 후, 이번 턴의 다음 열쇠 지령이 2회 발동한다."
   },
   State_2447_WeaponDesc = {
-    Text = "장착한 깨어남체의 명령 카드 치명타율과 치명타 피해, 명령 카드가 주는 실타래드, HP 회복, 광기 및 힘이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 현재 계역이 「초차원」일 경우, 「소멸」을 발동한 후 <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다. 초차원 턴에 진입한 후, 이번 턴의 다음 열쇠 지령이 2회 발동한다."
+    Text = "장착한 각성체의 명령 카드 치명타율과 치명타 피해, 명령 카드가 주는 실드, HP 회복, 광기 및 힘이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 현재 계역이 「초차원」일 경우, 「소멸」을 발동한 후 <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다. 초차원 턴에 진입한 후, 이번 턴의 다음 열쇠 지령이 2회 발동한다."
   },
   State_2448_Desc = {
     Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
@@ -6451,21 +7223,8 @@ local Text_State = readonly({
   State_2448_Name = {
     Text = "<CardKeyWord:유지>"
   },
-  State_2449_Desc = {
-    Text = "실타래제 피해를 받은 후 [Layer]의 실타래드를 획득한다."
-  },
-  State_2449_Name = {Text = "버퍼"},
-  State_2449_WeaponDesc = {
-    Text = "실타래제 피해를 받은 후 [Layer]의 실타래드를 획득한다."
-  },
   State_2450_Desc = {
     Text = "「타격」이 반드시 치명타로 적중한다. 치명타 피해가 50% 증가한다."
-  },
-  State_2451_Desc = {
-    Text = "턴 종료 시, 다른 아군이 [Layer]의 힘을 획득한다."
-  },
-  State_2451_Name = {
-    Text = "「계명의 불꽃」"
   },
   State_2452_Desc = {
     Text = "사용 후 [StateArg1]의 힘을 획득한다."
@@ -6477,7 +7236,7 @@ local Text_State = readonly({
     Text = "장식품 광합성 제례"
   },
   State_2453_WeaponDesc = {
-    Text = "전투 시작 후, 장착한 깨어남체의 모든 카드가 유지를 획득한다."
+    Text = "전투 시작 후, 장착한 각성체의 모든 카드가 유지를 획득한다."
   },
   State_2454_Desc = {
     Text = "사용 후 버린 카드 더미로 들어가지 않고, 덱에서 제거된다."
@@ -6515,8 +7274,8 @@ local Text_State = readonly({
   State_2456_Name = {
     Text = "상태@청염 무사 계령 15"
   },
-  State_2457_Name = {
-    Text = "카드 1장 뽑기"
+  State_2457_Desc = {
+    Text = "카드 1장을 뽑습니다"
   },
   State_24584_Name = {
     Text = "상태@N의 분신@속삭임 1 상태 전환"
@@ -6529,7 +7288,7 @@ local Text_State = readonly({
   },
   State_24593_Name = {Text = "혼돈"},
   State_24595_Desc = {
-    Text = "사망 후 즉시 「N」의 「혼돈」 1스택을 감소시킨다."
+    Text = "사망 후 즉시 「N」의 「혼돈」 1스택을 감소시킨다. 예비"
   },
   State_24595_Name = {Text = "확산"},
   State_24596_Desc = {
@@ -6537,19 +7296,19 @@ local Text_State = readonly({
   },
   State_24596_Name = {Text = "어둠"},
   State_2460_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 기본 피해, <IntoxicationIconKeywords:중독> 및 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg1]%> 증가하며, 치명타율과 치명타 피해가 <WeaponEffect_Num:[StateArg2]%> 증가한다."
+    Text = "팀 유일: 장착한 각성체가 주는 기본 피해, <IntoxicationIconKeywords:중독> 및 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg1]%> 증가하며, 치명타율과 치명타 피해가 <WeaponEffect_Num:[StateArg2]%> 증가한다."
   },
   State_2460_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해, <IntoxicationIconKeywords:중독> 및 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg1]%> 증가하며, 치명타율과 치명타 피해가 <WeaponEffect_Num:[StateArg2]%> 증가한다."
+    Text = "장착한 각성체가 주는 기본 피해, <IntoxicationIconKeywords:중독> 및 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg1]%> 증가하며, 치명타율과 치명타 피해가 <WeaponEffect_Num:[StateArg2]%> 증가한다."
   },
   State_2461_Desc = {
-    Text = "이번 전투에서 치명적 피해를 받을 때 부활하며, [Layer]pt의 HP를 회복하고 모든 깨어남체가 [StateArg1]pt의 광기를 획득한다. 해제할 수 없다."
+    Text = "이번 전투에서 치명적 피해를 받을 때 부활하며, [Layer]pt의 HP를 회복하고 모든 각성체가 [StateArg1]pt의 광기를 획득한다. 해제할 수 없다."
   },
   State_2461_Name = {
     Text = "불멸의 극락조"
   },
   State_2463_Desc = {
-    Text = "전투 시작 시 배아 융합이 20% 증가한다. 깨어남체의 광기가 가득 찬 상태일 때마다 배아 융합이 추가로 20% 증가한다."
+    Text = "전투 시작 시 배아 융합이 20% 증가한다. 각성체의 광기가 가득 찬 상태일 때마다 배아 융합이 추가로 20% 증가한다."
   },
   State_24640_Desc = {
     Text = "전투 시작 후, 배아 융합이 [Blood:DescArg1] 증가하며, 죽음 저항이 발동될 때마다 배아 융합이 [Blood:DescArg1] 증가한다. 소렐이 피해를 줄 때마다, 이번 턴 동안 자신이 주는 피해가 공격력의 4%만큼 증가한다."
@@ -6646,27 +7405,20 @@ local Text_State = readonly({
     Text = "운명의 부활"
   },
   State_24719_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
-  },
-  State_2471_Desc = {
-    Text = "턴 시작 시, 아군 팀의 경계가 1 감소한다."
-  },
-  State_2471_Name = {Text = "부식"},
-  State_2471_WeaponDesc = {
-    Text = "턴 시작 시, 아군 팀의 경계가 1 감소한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_24720_Desc = {
     Text = "미지의 존재의 힘은 아직 검은 웅덩이 아래에 잠들어 있으며, 패배 직전에 완전히 부활하여 HP를 회복하고 해방된 모습으로 전투를 시작한다."
   },
   State_24720_Name = {Text = "잠복"},
   State_2472_Desc = {
-    Text = "실타래드와 HP에 동시에 피해를 주며, 면역될 수 없다."
+    Text = "실드와 HP에 동시에 피해를 주며, 면역될 수 없다."
   },
   State_2472_Name = {
     Text = "<PunctureDamagewords:관통 피해>"
   },
   State_2472_WeaponDesc = {
-    Text = "관통 피해는 대상의 실타래드와 피해 감소를 무시하고 직접 피해를 준다."
+    Text = "관통 피해는 대상의 실드와 피해 감소를 무시하고 직접 피해를 준다."
   },
   State_24730_Desc = {
     Text = "임시 초차원 공간을 추가하며, 상한은 10이다. 다음 초차원 턴 진입 시, 임시 초차원 공간의 카드가 손으로 이동하고, 임시 초차원 공간이 제거된다."
@@ -6702,22 +7454,22 @@ local Text_State = readonly({
     Text = "공격력이 [Layer]% 증가한다."
   },
   State_2475_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 능동 피해가 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg3]%>만큼 증가한다. 장착한 깨어남체의 명령 카드를 1장 사용하거나 버릴 때마다, 무작위 적에게 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 <IntoxicationIconKeywords:중독>을 부여한다. 초차원 턴 종료 후, <WeaponEffect_Num:[StateArg2]%> 확률로 모든 적의 중독을 100% 발동시킨다."
+    Text = "팀 유일: 장착한 각성체가 주는 능동 피해가 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg3]%>만큼 증가한다. 장착한 각성체의 명령 카드를 1장 사용하거나 버릴 때마다, 무작위 적에게 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 <IntoxicationIconKeywords:중독>을 부여한다. 초차원 턴 종료 후, <WeaponEffect_Num:[StateArg2]%> 확률로 모든 적의 중독을 100% 발동시킨다."
   },
   State_2475_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 능동 피해가 <WeaponEffect_Num:[DescArg2]> 증가한다. 장착한 깨어남체의 명령 카드를 1장 사용하거나 버릴 때마다, 무작위 적에게 <WeaponEffect_Num:[DescArg1]>스택의 <IntoxicationIconKeywords:중독>을 부여한다. 초차원 턴 종료 후, <WeaponEffect_Num:[StateArg2]%> 확률로 모든 적의 중독을 [DescArg3]% 발동시킨다."
+    Text = "장착한 각성체가 주는 능동 피해가 <WeaponEffect_Num:[DescArg2]> 증가한다. 장착한 각성체의 명령 카드를 1장 사용하거나 버릴 때마다, 무작위 적에게 <WeaponEffect_Num:[DescArg1]>스택의 <IntoxicationIconKeywords:중독>을 부여한다. 초차원 턴 종료 후, <WeaponEffect_Num:[StateArg2]%> 확률로 모든 적의 중독을 [DescArg3]% 발동시킨다."
   },
   State_2476_Name = {
     Text = "상태@본원 지자 계령1"
   },
   State_2478_Desc = {
-    Text = "노틸러스가 부여하는 실타래드가 2배로 증가한다."
+    Text = "노틸러스가 부여하는 실드가 2배로 증가한다."
   },
   State_2478_Name = {
     Text = "수리 전문가"
   },
   State_2478_WeaponDesc = {
-    Text = "노틸러스가 부여하는 실타래드가 2배로 증가한다."
+    Text = "노틸러스가 부여하는 실드가 2배로 증가한다."
   },
   State_2479_Desc = {
     Text = "청화염이 피해를 줄 때마다, 스택이 1 증가한다."
@@ -6744,23 +7496,23 @@ local Text_State = readonly({
     Text = "상태@프롤로그 덱 초기화 0_2_3_1"
   },
   State_2482_Desc = {
-    Text = "HP가 50% 미만일 때 동일한 HP를 가진 융식 삼각형 중 1개를 소환한다."
+    Text = "HP 50% 미만 시 동일한 HP의 융식 삼각 1개 소환"
   },
   State_2482_Name = {Text = "소환"},
   State_2482_WeaponDesc = {
-    Text = "HP가 50% 미만일 때 동일한 HP를 가진 융식 삼각형 중 1개를 소환한다."
+    Text = "HP 50% 미만 시 동일한 HP의 융식 삼각 1개 소환"
   },
   State_2486_Desc = {
     Text = "턴 시작 시 적 1명당 행동력 1을 획득한다. 능동 피해로 적을 처치할 때, 다른 적에게 과잉 피해와 동일한 양의 출혈을 부여한다."
   },
   State_24879_Desc = {
-    Text = "천 년이 지나고, 만 년이 지나도, 그들은 영원한 어둠의 폐허에서 은총을 기다린다. 사망 후 즉시 「N」의 「혼돈」 1스택이 감소하며, 「N」은 [DescArg1]의 실타래드와 [DescArg2]의 힘을 획득한다."
+    Text = "천 년이 지나고, 만 년이 지나도, 그들은 영원한 어둠의 폐허에서 은총을 기다린다. 사망 후 즉시 「N」의 「혼돈」 1스택이 감소하며, 「N」은 [DescArg1]의 실드와 [DescArg2]의 힘을 획득한다."
   },
   State_24879_Name = {
     Text = "허상 분신"
   },
   State_2488_Desc = {
-    Text = "「강화 카드」/「증상 카드」/「상태 카드」를 사용할 때마다, 광기가 가장 낮은 깨어남체가 광기 10을 획득한다."
+    Text = "「강화 카드」/「증상 카드」/「상태 카드」를 사용할 때마다, 광기가 가장 낮은 각성체가 광기 10을 획득한다."
   },
   State_2489_Desc = {
     Text = "치명타율이 10% 증가한다. 매 턴 처음으로 치명타를 발생시킨 후 치명타율이 추가로 20% 증가하며, 매 턴 3번째 치명타를 발생시키면 치명타 피해가 추가로 50% 증가한다."
@@ -6770,17 +7522,10 @@ local Text_State = readonly({
   },
   State_2490_Name = {Text = "기도"},
   State_2491_Desc = {
-    Text = "HP를 회복할 때 회복량과 동일한 실타래드를 획득한다."
+    Text = "HP를 회복할 때 회복량과 동일한 실드를 획득한다."
   },
   State_2491_Name = {
     Text = "임시 경화"
-  },
-  State_2492_Desc = {
-    Text = "매 턴 첫 번째 능동 피해를 면역한다."
-  },
-  State_2492_Name = {Text = "견고"},
-  State_2492_WeaponDesc = {
-    Text = "매 턴 첫 번째 능동 피해를 면역한다."
   },
   State_2493_Desc = {
     Text = "주는 능동 피해가 [Layer]pt 감소한다."
@@ -6812,53 +7557,47 @@ local Text_State = readonly({
     Text = "턴 시작 시 [Arg1]의 HP를 회복한다. HP가 50% 미만일 경우, 회복량이 [Arg2]로 변경된다."
   },
   State_2496_Name = {
-    Text = "은사의 피"
+    Text = "은혜의 피"
   },
   State_24976_Desc = {
-    Text = "「볼록 달의 시녀」가 깨어남했다. 특제 요리가 가져올 위험을 조심하라!"
+    Text = "「차오르는 달의 시녀」가 각성했습니다. 특제 요리가 가져올 위험에 대비하세요!"
   },
   State_24976_Name = {
-    Text = "가렌 깨어남!"
+    Text = "가렌 각성!"
   },
   State_24976_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_24977_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_24977_Name = {
-    Text = "미깨어남"
-  },
+  State_24977_Name = {Text = "미각성"},
   State_2497_Desc = {
-    Text = "릴리는 플레이어가 매 턴 사용한 첫 번째 명령 카드를 모방한다. 타격 카드일 경우 릴리의 공격 횟수가 1 증가하고, 방어 카드일 경우 릴리는 최대 HP의 10%만큼 실타래드를 획득한다. 다른 명령 카드일 경우, 릴리도 무슨 일인지 모르고 여기에 농포를 하나 둔다."
+    Text = "릴리는 플레이어가 매 턴 사용한 첫 번째 명령 카드를 모방한다. 타격 카드일 경우 릴리의 공격 횟수가 1 증가하고, 방어 카드일 경우 릴리는 최대 HP의 10%만큼 실드를 획득한다. 다른 명령 카드일 경우, 릴리도 무슨 일인지 모르고 여기에 농포를 하나 둔다."
   },
   State_2497_Name = {
-    Text = "릴리 깨어남!"
+    Text = "릴리 각성!"
   },
   State_2497_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_2498_Name = {
     Text = "장식품 저주 토끼"
   },
   State_2498_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드와 HP 회복이 6% 증가한다. 장착한 깨어남체의 영역 숙련이 50을 초과할 경우, 실타래드와 HP 회복이 추가로 6% 증가한다."
+    Text = "장착한 각성체가 주는 실드와 HP 회복이 6% 증가한다. 장착한 각성체의 영역 숙련이 50을 초과할 경우, 실드와 HP 회복이 추가로 6% 증가한다."
   },
   State_2499_Name = {
     Text = "정체의 저주"
   },
-  State_2500_Desc = {
-    Text = "실타래제 피해를 입힐 때마다 중독을 부여한다."
-  },
-  State_2500_Name = {Text = "독소"},
   State_2501_Desc = {
-    Text = "팀 유일: 팀의 최대 HP가 10% 증가한다. 장착한 깨어남체가 주는 치유와 실타래드가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 깨어남체의 「타격」 사용 후, 잃은 HP의 <WeaponEffect_Num:[StateArg1]%>를 회복한다. 장착한 깨어남체의 「방어」 사용 후, 현재 HP의 <WeaponEffect_Num:[StateArg2]%>만큼 실타래드를 획득한다. 이 효과는 매 턴 각각 최대 1회 발동된다."
+    Text = "팀 유일: 팀의 최대 HP가 10% 증가한다. 장착한 각성체가 주는 치유와 실드가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 각성체의 「타격」 사용 후, 잃은 HP의 <WeaponEffect_Num:[StateArg1]%>를 회복한다. 장착한 각성체의 「방어」 사용 후, 현재 HP의 <WeaponEffect_Num:[StateArg2]%>만큼 실드를 획득한다. 이 효과는 매 턴 각각 최대 1회 발동된다."
   },
   State_2501_Name = {
     Text = "영혼의 탄생"
   },
   State_2501_WeaponDesc = {
-    Text = "팀의 최대 HP가 10% 증가한다. 장착한 깨어남체가 주는 치유와 실타래드가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 깨어남체의 「타격」 사용 후, 잃은 HP의 [StateArg1]%(<WeaponEffect_Num:[Heal:DescArg1]>)를 회복한다. 장착한 깨어남체의 「방어」 사용 후, 현재 HP의 [StateArg1]%(<WeaponEffect_Num:[Block:DescArg2]>)만큼 실타래드를 획득한다. 이 효과는 매 턴 각각 최대 1회 발동된다."
+    Text = "팀의 최대 HP가 10% 증가한다. 장착한 각성체가 주는 치유와 실드가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 각성체의 「타격」 사용 후, 잃은 HP의 [StateArg1]%(<WeaponEffect_Num:[Heal:DescArg1]>)를 회복한다. 장착한 각성체의 「방어」 사용 후, 현재 HP의 [StateArg1]%(<WeaponEffect_Num:[Block:DescArg2]>)만큼 실드를 획득한다. 이 효과는 매 턴 각각 최대 1회 발동된다."
   },
   State_2502_Desc = {
     Text = "가하는 능동 및 촉수 피해가 50 % 감소."
@@ -6870,10 +7609,10 @@ local Text_State = readonly({
     Text = "주는 모든 피해가 50% 감소한다."
   },
   State_2503_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 카드가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시, <WeaponEffect_Num:[StateArg2]%> 확률로 장착한 깨어남체의 무작위 카드 1장을 손에 생성하며, 소모를 부여한다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체에게 「배아」를 사용할 때, 장착한 깨어남체의 이번 턴 다음 타격 카드의 치명타율이 <WeaponEffect_Num:+[StateArg3]%> 증가한다."
+    Text = "팀 유일: 장착한 각성체의 카드가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시, <WeaponEffect_Num:[StateArg2]%> 확률로 장착한 각성체의 무작위 카드 1장을 손에 생성하며, 소모를 부여한다. 현재 계역이 「혈육」일 경우, 장착한 각성체에게 「배아」를 사용할 때, 장착한 각성체의 이번 턴 다음 타격 카드의 치명타율이 <WeaponEffect_Num:+[StateArg3]%> 증가한다."
   },
   State_2503_WeaponDesc = {
-    Text = "장착한 깨어남체의 카드가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시, <WeaponEffect_Num:[StateArg2]%> 확률로 장착한 깨어남체의 무작위 카드 1장을 손에 생성하며, 소모를 부여한다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체에게 「배아」를 사용할 때, 장착한 깨어남체의 이번 턴 다음 타격 카드의 치명타율이 <WeaponEffect_Num:+[StateArg3]%> 증가한다."
+    Text = "장착한 각성체의 카드가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시, <WeaponEffect_Num:[StateArg2]%> 확률로 장착한 각성체의 무작위 카드 1장을 손에 생성하며, 소모를 부여한다. 현재 계역이 「혈육」일 경우, 장착한 각성체에게 「배아」를 사용할 때, 장착한 각성체의 이번 턴 다음 타격 카드의 치명타율이 <WeaponEffect_Num:+[StateArg3]%> 증가한다."
   },
   State_2504_Desc = {
     Text = "「타격」이 행동력 2를 획득하고, 무작위로 카드 1장을 버린다. 「방어」가 카드 2장을 드로우하고, 행동력 1을 잃는다."
@@ -6890,7 +7629,7 @@ local Text_State = readonly({
     Text = "장식품 사월의 찬가"
   },
   State_2505_WeaponDesc = {
-    Text = "전투 시작 후, 장착한 깨어남체의 직업이 초차원일 경우 공격력이 25% 증가한다."
+    Text = "전투 시작 후, 장착한 각성체의 직업이 초차원일 경우 공격력이 25% 증가한다."
   },
   State_2507_Desc = {
     Text = "획득 시 최대 HP가 100% 증가하고, 턴 시작 시 [Arg1]의 HP를 잃는다."
@@ -6911,13 +7650,13 @@ local Text_State = readonly({
     Text = "행동력 소모가 3 이상인 카드를 1장 사용하면, 카드 1장을 드로우하고 행동력 1을 획득한다."
   },
   State_2514_Desc = {
-    Text = "이번 전투 내에서 생성하는 실타래드가 [Layer]pt 감소한다."
+    Text = "이번 전투 내에서 생성하는 실드가 [Layer]pt 감소한다."
   },
   State_2514_Name = {
     Text = "경계 감소"
   },
   State_2514_WeaponDesc = {
-    Text = "이번 전투 내에서 생성하는 실타래드가 [Layer]pt 감소한다."
+    Text = "이번 전투 내에서 생성하는 실드가 [Layer]pt 감소한다."
   },
   State_2515_Desc = {
     Text = "[타격]이 모든 적에게 [StateArg1]스택의 중독을 부여한다."
@@ -6974,7 +7713,7 @@ local Text_State = readonly({
     Text = "상태@프롤로그 덱 초기화 0_1_1_3"
   },
   State_25194_Desc = {
-    Text = "사망 후 「N」에게 [DescArg1]의 실타래드와 [DescArg2]의 영구적인 힘을 추가한다."
+    Text = "사망 후 「N」에게 [DescArg1]의 실드와 [DescArg2]의 영구적인 힘을 추가한다."
   },
   State_2519_Desc = {
     Text = "상태@프롤로그 덱 초기화 0_1_1_3"
@@ -7007,10 +7746,10 @@ local Text_State = readonly({
     Text = "상태@프롤로그 덱 초기화 0_1_1_2"
   },
   State_2522_Desc = {
-    Text = "히로가 이미 깨어남했으며, 공격 강도와 공격성이 향상될 것이다."
+    Text = "히로가 이미 각성했으며, 공격 강도와 공격성이 향상될 것이다."
   },
   State_2522_Name = {
-    Text = "히로 깨어남"
+    Text = "히로 각성"
   },
   State_2523_Desc = {
     Text = "홀수 턴 시작 시, 이번 턴 내에서 [Arg1]의 힘을 획득한다. 짝수 턴 시작 시, 이번 턴 내에서 [Arg2]의 경계를 획득한다."
@@ -7029,7 +7768,7 @@ local Text_State = readonly({
     Text = "핏빛 힘 보너스"
   },
   State_2528_Desc = {
-    Text = "실타래제 행동력 소모가 3인 카드를 1장 사용할 때, 카드 1장을 드로우하고 행동력 2를 획득한다."
+    Text = "실제 행동력 소모가 3인 카드를 1장 사용할 때, 카드 1장을 드로우하고 행동력 2를 획득한다."
   },
   State_2529_Desc = {
     Text = "이번 턴 내에서 치명타 피해가 [Layer]% 증가한다."
@@ -7074,13 +7813,13 @@ local Text_State = readonly({
     Text = "상태@임시 타격 카드 치명타 피해 증가"
   },
   State_2537_Desc = {
-    Text = "공상의 검이 실타래드를 부여할 때, [StateArg2]의 임시 경계를 획득한다."
+    Text = "공상의 검이 실드를 부여할 때, [StateArg2]의 임시 경계를 획득한다."
   },
   State_2537_Name = {
-    Text = "전장의 탁견"
+    Text = "전장의 통찰"
   },
   State_2537_WeaponDesc = {
-    Text = "공상의 검이 실타래드를 부여할 때, [StateArg2]의 임시 경계를 획득한다."
+    Text = "공상의 검이 실드를 부여할 때, [StateArg2]의 임시 경계를 획득한다."
   },
   State_2538_Desc = {
     Text = "사용 후 [StateArg1] 층의 반격을 획득하고, 모든 적에게 반격의 [StateArg2]% <FixedDamage:순수 피해>를 가함."
@@ -7089,7 +7828,7 @@ local Text_State = readonly({
     Text = "<Rune_9_High:고급 가시>"
   },
   State_25391_Desc = {
-    Text = "팀에 이미 한 명의 깨어남체가 「행운의 관객」으로 선택되었다. 해당 깨어남체의 모든 카드는 「환호」 효과를 가진다."
+    Text = "팀에 이미 한 명의 각성체가 「행운의 관객」으로 선택되었다. 해당 각성체의 모든 카드는 「환호」 효과를 가진다."
   },
   State_25391_Name = {
     Text = "행운의 관객"
@@ -7107,7 +7846,7 @@ local Text_State = readonly({
     Text = "손패 상한 무시"
   },
   State_25403_Desc = {
-    Text = "촉수 피해가 50% 감소하며, 촉수 피해를 1회 줄 때마다 [Layer]pt의 실타래드를 획득한다."
+    Text = "촉수 피해가 50% 감소하며, 촉수 피해를 1회 줄 때마다 [Layer]pt의 실드를 획득한다."
   },
   State_25403_Name = {Text = "정해"},
   State_25405_Desc = {
@@ -7152,7 +7891,7 @@ local Text_State = readonly({
     Text = "상태@프롤로그 몬스터 패시브"
   },
   State_2545_Desc = {
-    Text = "전투 시작 시 배아 융합이 20% 증가한다. 깨어남체의 광기가 가득 찬 상태일 때마다 배아 융합이 추가로 20% 증가한다."
+    Text = "전투 시작 시 배아 융합이 20% 증가한다. 각성체의 광기가 가득 찬 상태일 때마다 배아 융합이 추가로 20% 증가한다."
   },
   State_2547_Desc = {
     Text = "턴 시작 시, 이번 턴에 [Arg1]의 힘을 획득하는 「작살」 1장을 손에 넣는다. 광기 폭발을 발동한 후, 손에 있는 모든 「작살」의 힘을 [Arg2] 증가시킨다."
@@ -7173,7 +7912,7 @@ local Text_State = readonly({
     Text = "<ExhaustionIconKeywords:힘 감소>"
   },
   State_2549_WeaponDesc = {
-    Text = "각 스택의 쇠약은 주는 피해와 촉수 피해를 1 감소시킨다."
+    Text = "각 스택의 쇠약은 주는 피해와 촉수 피해를 1 감소시킨다. 예비"
   },
   State_2550_Desc = {
     Text = "뽑았을 때 자신에게 1턴간 손상을 부여한다. 사용 시 모든 적에게 1턴간 취약을 부여한다. 판매 불가."
@@ -7185,13 +7924,13 @@ local Text_State = readonly({
     Text = "뽑았을 때 자신에게 1턴간 손상을 부여한다. 사용 시 모든 적에게 1턴간 취약을 부여한다. 판매 불가."
   },
   State_2552_Desc = {
-    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
+    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있게 된다."
   },
   State_2552_Name = {
-    Text = "<RetainIconKeywords:유지>"
+    Text = "<RetainIconKeywords:보존>"
   },
   State_2552_WeaponDesc = {
-    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
+    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있게 된다."
   },
   State_2553_Desc = {
     Text = "턴 시작 시, 행동력 1을 획득한다."
@@ -7206,19 +7945,19 @@ local Text_State = readonly({
     Text = "퍼트니 조간신문"
   },
   State_2556_Desc = {
-    Text = "HP가 감소한 후, 감소한 수치의 [Layer]%만큼 실타래드를 획득한다."
+    Text = "HP가 감소한 후, 감소한 수치의 [Layer]%만큼 실드를 획득한다."
   },
   State_2556_Name = {
     Text = "피의 보호막"
   },
   State_2556_WeaponDesc = {
-    Text = "HP가 감소한 후, 감소한 수치의 [Layer]%만큼 실타래드를 획득한다."
+    Text = "HP가 감소한 후, 감소한 수치의 [Layer]%만큼 실드를 획득한다."
   },
   State_2557_Desc = {
-    Text = "다음 턴 시작 시, [Layer]pt의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, [Layer]pt의 실드를 획득한다."
   },
   State_2557_Name = {
-    Text = "고통과 환희 실타래드"
+    Text = "고통과 환희 실드"
   },
   State_2558_Desc = {
     Text = "HP가 50%([StateArg1]) 미만일 때, 동일한 HP를 가진 「간섭형 융식체」 2개로 분열된다."
@@ -7234,13 +7973,13 @@ local Text_State = readonly({
     Text = "충동의 대가"
   },
   State_2560_Desc = {
-    Text = "다음 턴 시작 후 [Layer]pt의 실타래드를 획득한다."
+    Text = "다음 턴 시작 후 [Layer]pt의 실드를 획득한다."
   },
   State_2560_Name = {
     Text = "폐쇄적 창작"
   },
   State_2560_WeaponDesc = {
-    Text = "다음 턴 시작 후 [Layer]pt의 실타래드를 획득한다."
+    Text = "다음 턴 시작 후 [Layer]pt의 실드를 획득한다."
   },
   State_2561_Desc = {
     Text = "우울한 재능"
@@ -7264,34 +8003,19 @@ local Text_State = readonly({
     Text = "매 10번째 카드를 사용할 때마다, 촉수 피해가 2 증가하며, 모든 촉수가 1회 공격한다."
   },
   State_2564_Desc = {
-    Text = "획득하는 모든 실타래드가 [DescArg1]% 감소한다."
+    Text = "획득하는 모든 실드가 [DescArg1]% 감소한다."
   },
   State_2564_Name = {
     Text = "<FragileColour:손상>"
   },
   State_2564_WeaponDesc = {
-    Text = "획득하는 모든 실타래드가 33% 감소한다."
+    Text = "획득하는 모든 실드가 33% 감소한다."
   },
   State_2565_Name = {
     Text = "장식품 핏빛의 포옹"
   },
   State_2565_WeaponDesc = {
-    Text = "장착한 깨어남체가 피해를 입힐 때 은열쇠 에너지 20을 획득하며, 치명타 피해를 입힐 경우 은열쇠 에너지 50을 획득한다. 매 턴 최대 3회 발동된다."
-  },
-  State_2566_Desc = {
-    Text = "한 턴 내에 3번 공격을 받으면 임시 <MadnessColour:발광> 1스택을 획득합니다."
-  },
-  State_2566_Name = {
-    Text = "「달콤한 고통」"
-  },
-  State_2567_Desc = {
-    Text = "[Layer] 번 피해를 받았으며, 3번에 달하면 「달콤한 악귀」가 이번 턴 내 <MadnessColour:발광> 1스택을 획득합니다."
-  },
-  State_2567_Name = {
-    Text = "「달콤한 고통」 횟수"
-  },
-  State_2567_WeaponDesc = {
-    Text = "이미 [Layer]회 피해를 받았으며, 3회에 도달하면 「달콤한 악귀」가 이번 턴 동안 광란 1스택을 획득한다."
+    Text = "장착한 각성체가 피해를 입힐 때 은열쇠 에너지 20을 획득하며, 치명타 피해를 입힐 경우 은열쇠 에너지 50을 획득한다. 매 턴 최대 3회 발동된다."
   },
   State_2569_Desc = {
     Text = "계역 추천 보너스 효과가 50%로 증가하며, 스테이지 시작 시 영역 숙련이 100 증가한다."
@@ -7306,26 +8030,19 @@ local Text_State = readonly({
     Text = "<Rune_3:묘수>"
   },
   State_2571_Desc = {
-    Text = "팀에 있는 【혼돈】 직업 깨어남체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
+    Text = "팀에 있는 【혼돈】 직업 각성체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
   },
   State_2571_Name = {
     Text = "혼돈 보너스"
   },
   State_2571_WeaponDesc = {
-    Text = "팀에 있는 【혼돈】 직업 깨어남체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
+    Text = "팀에 있는 【혼돈】 직업 각성체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
   },
   State_2572_Desc = {
     Text = "사용 후 배아 융합 +[StateArg1]."
   },
   State_2572_Name = {
     Text = "<Rune_12:흡혈>"
-  },
-  State_2573_Desc = {
-    Text = "[도화선] 5스택을 보유한다. 카드를 사용하면 스택이 1 감소한다. 스택이 0이 되면 자폭하여 공격력 × 2.5의 피해를 준다."
-  },
-  State_2573_Name = {Text = "폭탄"},
-  State_2573_WeaponDesc = {
-    Text = "[도화선] 5스택을 보유한다. 카드를 사용하면 스택이 1 감소한다. 스택이 0이 되면 자폭하여 공격력 × 2.5의 피해를 준다."
   },
   State_2574_Desc = {
     Text = "치명타 피해가 50% 증가한다. 특정 턴에 공격하지 않았다면, 다음 턴에는 주는 피해가 반드시 치명타로 적중한다."
@@ -7334,10 +8051,10 @@ local Text_State = readonly({
     Text = "상태@환몽 은열쇠: 윤무"
   },
   State_2575_Desc = {
-    Text = "팀 유일: 전투 시작 시, 유물 1개당 장착한 깨어남체의 명령 카드 치명타율이 [StateArg1]% 증가한다. 장착한 깨어남체가 광기 폭발을 발동한 후 4면체 주사위를 던져, 장착한 깨어남체가 주사위 눈금 × <WeaponEffect_Num:[StateArg2]>만큼의 광기와 임시 치명타 피해를 획득한다. 4 이상이 나올 경우, 다른 깨어남체도 그 절반을 획득한다."
+    Text = "팀 유일: 전투 시작 시, 유물 1개당 장착한 각성체의 명령 카드 치명타율이 [StateArg1]% 증가한다. 장착한 각성체가 광기 폭발을 발동한 후 4면체 주사위를 던져, 장착한 각성체가 주사위 눈금 × <WeaponEffect_Num:[StateArg2]>만큼의 광기와 임시 치명타 피해를 획득한다. 4 이상이 나올 경우, 다른 각성체도 그 절반을 획득한다."
   },
   State_2575_WeaponDesc = {
-    Text = "전투 시작 시, 유물 1개당 장착한 깨어남체의 명령 카드 치명타율이 [StateArg1]% 증가한다. 장착한 깨어남체가 광기 폭발을 발동한 후 4면체 주사위를 던져, 장착한 깨어남체가 주사위 눈금 × <WeaponEffect_Num:[StateArg2]>만큼의 광기와 임시 치명타 피해를 획득한다. 4 이상이 나올 경우, 다른 깨어남체도 그 절반을 획득한다."
+    Text = "전투 시작 시, 유물 1개당 장착한 각성체의 명령 카드 치명타율이 [StateArg1]% 증가한다. 장착한 각성체가 광기 폭발을 발동한 후 4면체 주사위를 던져, 장착한 각성체가 주사위 눈금 × <WeaponEffect_Num:[StateArg2]>만큼의 광기와 임시 치명타 피해를 획득한다. 4 이상이 나올 경우, 다른 각성체도 그 절반을 획득한다."
   },
   State_2576_Desc = {
     Text = "카드가 초차원 공간에 들어갈 때마다, 해당 카드의 행동력 소모가 1 감소한다."
@@ -7355,46 +8072,37 @@ local Text_State = readonly({
     Text = "차원 투영"
   },
   State_2581_Desc = {
-    Text = "모든 깨어남체의 은열쇠 충전이 30 증가한다. 열쇠 지령 발동 후, <DerivativeCardKeywords_4:「영감」> 3장을 덱에 섞어 넣는다."
+    Text = "모든 각성체의 은열쇠 충전이 30 증가한다. 열쇠 지령 발동 후, <DerivativeCardKeywords_4:「영감」> 3장을 덱에 섞어 넣는다."
   },
   State_2581_Name = {
     Text = "상태@시계추 통찰"
   },
   State_2582_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_2582_Name = {
     Text = "상태@테스트 레이저포 광기"
   },
   State_2583_Desc = {
-    Text = "능동 피해를 받을 때마다 아군 팀의 카운트가 1 증가한다."
+    Text = "능동 피해를 받을 때마다 아군 파티에 카운트 1중첩을 추가한다."
   },
   State_2583_Name = {
     Text = "상태@복수의 거대한 검 참수 중상 카운트"
   },
   State_2583_WeaponDesc = {
-    Text = "능동 피해를 받을 때마다 아군 팀의 카운트가 1 증가한다."
+    Text = "능동 피해를 받을 때마다 아군 파티에 카운트 1중첩을 추가한다."
   },
   State_2584_Desc = {
     Text = "덱이 초기화될 때마다, [Arg1]의 힘을 획득한다."
   },
   State_2586_Desc = {
-    Text = "획득하는 모든 실타래드가 25% 감소하며, 턴 종료 시 1스택이 제거된다."
+    Text = "획득하는 모든 방어막이 25% 감소하며, 턴 종료 시 1스택 제거된다."
   },
   State_2586_Name = {
     Text = "<FragileIconKeywords:손상>"
   },
   State_2586_WeaponDesc = {
-    Text = "획득하는 모든 실타래드가 25% 감소한다."
-  },
-  State_2587_Desc = {
-    Text = "상처 피해가 2배로 증가한다. 실타래제 피해를 입힐 때마다 [Layer]pt의 실타래드를 획득한다."
-  },
-  State_2587_Name = {
-    Text = "「천식의 이빨」"
-  },
-  State_2587_WeaponDesc = {
-    Text = "상처 피해가 2배로 증가한다. 실타래제 피해를 입힐 때마다 [Layer]pt의 실타래드를 획득한다."
+    Text = "획득하는 모든 방어막이 25% 감소한다."
   },
   State_2588_Desc = {
     Text = "턴 종료 후, [Layer] 포인트의 <FixedDamage:순수 피해>를 받고 해당 상태를 제거합니다. HP 회복 시 회복량의 2배에 해당하는 출혈 스택을 제거합니다."
@@ -7409,7 +8117,7 @@ local Text_State = readonly({
     Text = "장식품 왜곡된 쌍자 흑"
   },
   State_2589_WeaponDesc = {
-    Text = "홀수 턴 시작 후, 소모와 허무가 부여된 장착한 깨어남체의 [타격] 1장을 손에 넣는다."
+    Text = "홀수 턴 시작 후, 소모와 허무가 부여된 장착한 각성체의 [타격] 1장을 손에 넣는다."
   },
   State_2590_Desc = {
     Text = "이동 시 검은 인장 10을 획득한다."
@@ -7421,22 +8129,13 @@ local Text_State = readonly({
     Text = "이동 시 검은 인장 10을 획득한다."
   },
   State_2592_Desc = {
-    Text = "HP 1을 잃을 때마다 1스택이 제거되며, 스택이 0이 되면 [DescArg1]의 실타래드를 획득한다."
+    Text = "HP 1을 잃을 때마다 1스택이 제거되며, 스택이 0이 되면 [DescArg1]의 실드를 획득한다."
   },
   State_2592_Name = {
     Text = "차원 장벽"
   },
   State_2593_Name = {
     Text = "상태@핏빛 피와 모래의 찬가"
-  },
-  State_2594_Desc = {
-    Text = "실타래제 피해를 입히면 실타래드를 획득한다."
-  },
-  State_2594_Name = {
-    Text = "「천식의 이빨」"
-  },
-  State_2594_WeaponDesc = {
-    Text = "실타래제 피해를 입히면 실타래드를 획득한다."
   },
   State_2595_Desc = {
     Text = "피해를 1회 줄 때마다 [StateArg2]의 임시 힘을 획득한다."
@@ -7445,26 +8144,19 @@ local Text_State = readonly({
     Text = "지자의 여왕의 검 개시"
   },
   State_2597_Desc = {
-    Text = "턴 시작 후, [Layer]pt의 실타래드를 획득한다."
+    Text = "턴 시작 후, [Layer]pt의 실드를 획득한다."
   },
   State_2597_Name = {
-    Text = "지연 실타래드"
+    Text = "지연 실드"
   },
   State_2597_WeaponDesc = {
-    Text = "턴 시작 후, [Layer]pt의 실타래드를 획득한다."
+    Text = "턴 시작 후, [Layer]pt의 실드를 획득한다."
   },
   State_2600_Desc = {
-    Text = "HP를 잃을 때마다 광기가 가장 낮은 깨어남체가 광기 10을 획득한다. HP를 5회 잃을 때마다 장벽 1스택을 획득한다."
+    Text = "HP를 잃을 때마다 광기가 가장 낮은 각성체가 광기 10을 획득한다. HP를 5회 잃을 때마다 장벽 1스택을 획득한다."
   },
   State_2600_Name = {
     Text = "시령추「해석」"
-  },
-  State_2601_Desc = {
-    Text = "짝수 턴에 받는 피해가 50% 감소하고, 주는 피해가 33% 증가한다."
-  },
-  State_2601_Name = {Text = "변덕"},
-  State_2601_WeaponDesc = {
-    Text = "짝수 턴에 받는 피해가 50% 감소하고, 주는 피해가 33% 증가한다."
   },
   State_2602_Desc = {
     Text = "당신이 잠겼습니다! 사용 후 영원한 열광자가 [StateArg1]의 임시 힘을 획득하고, 해당 지령의 심해 낙인을 제거한다."
@@ -7491,14 +8183,14 @@ local Text_State = readonly({
     Text = "이번 턴 내에서 치명타율이 [Layer]% 증가한다."
   },
   State_2605_Desc = {
-    Text = "HP가 95%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실타래험 습작」 2개로 분열된다."
+    Text = "HP가 95%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실험 습작」 2개로 분열된다."
   },
   State_2605_Name = {Text = "분열"},
   State_2605_WeaponDesc = {
     Text = "HP가 30%([StateArg1]) 미만일 때, 동일한 HP를 가진 「II형 융식체 밀랍상」 3개로 분열된다."
   },
   State_2606_Desc = {
-    Text = "HP가 90%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실타래험 습작」 2개로 분열된다."
+    Text = "HP가 90%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실험 습작」 2개로 분열된다."
   },
   State_2606_Name = {Text = "분열"},
   State_2606_WeaponDesc = {
@@ -7508,27 +8200,27 @@ local Text_State = readonly({
     Text = "전투 종료 후, HP 5를 회복한다."
   },
   State_2607_Name = {
-    Text = "융기월의 시녀 계령 3"
+    Text = "차오르는 달의 시녀 계령 3"
   },
   State_2607_WeaponDesc = {
     Text = "전투 종료 후, HP 5를 회복한다."
   },
   State_2609_Desc = {
-    Text = "HP가 30%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실타래험 습작」 2개로 분열된다."
+    Text = "HP가 30%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실험 습작」 2개로 분열된다."
   },
   State_2609_Name = {Text = "분열"},
   State_2609_WeaponDesc = {
     Text = "HP가 30%([StateArg1]) 미만일 때, 동일한 HP를 가진 「II형 융식체 밀랍상」 3개로 분열된다."
   },
   State_2610_Desc = {
-    Text = "HP가 70%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실타래험 습작」 2개로 분열된다."
+    Text = "HP가 70%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실험 습작」 2개로 분열된다."
   },
   State_2610_Name = {Text = "분열"},
   State_2610_WeaponDesc = {
     Text = "HP가 30%([StateArg1]) 미만일 때, 동일한 HP를 가진 「II형 융식체 밀랍상」 3개로 분열된다."
   },
   State_2611_Desc = {
-    Text = "HP가 50%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실타래험 습작」 2개로 분열된다."
+    Text = "HP가 50%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실험 습작」 2개로 분열된다."
   },
   State_2611_Name = {Text = "분열"},
   State_2611_WeaponDesc = {
@@ -7544,10 +8236,10 @@ local Text_State = readonly({
     Text = "고대자 모방"
   },
   State_2614_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 명령 카드를 사용한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 버린 카드 더미에서 손으로 다시 가져온다. 이 효과는 단일 턴에 1회만 발동된다."
+    Text = "팀 유일: 장착한 각성체의 명령 카드를 사용한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 버린 카드 더미에서 손으로 다시 가져온다. 이 효과는 단일 턴에 1회만 발동된다."
   },
   State_2614_WeaponDesc = {
-    Text = "장착한 깨어남체의 명령 카드를 사용한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 버린 카드 더미에서 손으로 다시 가져온다. 이 효과는 단일 턴에 1회만 발동된다."
+    Text = "장착한 각성체의 명령 카드를 사용한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 버린 카드 더미에서 손으로 다시 가져온다. 이 효과는 단일 턴에 1회만 발동된다."
   },
   State_2617_Desc = {
     Text = "다음 턴 시작 시, 추가로 [DescArg1]장의 카드를 드로우한다."
@@ -7586,7 +8278,7 @@ local Text_State = readonly({
   State_2626_Desc = {
     Text = "촉수 상한이 1 감소한다. 턴 종료 시 모든 촉수가 추가로 1회 공격한다."
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "[StateArg1] 열쇠 에너지 획득"
   },
   State_2627_WeaponDesc = {
@@ -7760,12 +8452,6 @@ local Text_State = readonly({
     Text = "다음 턴 시작 시 도망간다!!!!!!"
   },
   State_2656_Name = {Text = "도망"},
-  State_2660_Desc = {
-    Text = "전투 시작 시 힘을 획득하지만, 받는 피해가 5씩 증가한다."
-  },
-  State_2660_Name = {
-    Text = "최후의 외침"
-  },
   State_2661_Desc = {
     Text = "전투 시작 시, 모든 적이 [Arg1]의 힘을 잃는다."
   },
@@ -7809,24 +8495,15 @@ local Text_State = readonly({
     Text = "치명타 피해"
   },
   State_2670_Desc = {
-    Text = "허약을 부여하면 [Arg1]pt의 실타래드를 획득하고, 취약을 부여하면 [Arg2]pt의 힘을 획득한다. 1턴 내에 이 두 효과가 모두 발동하면, 추가로 [Arg1]pt의 실타래드와 [Arg2]pt의 힘을 획득한다."
+    Text = "허약을 부여하면 [Arg1]pt의 실드를 획득하고, 취약을 부여하면 [Arg2]pt의 힘을 획득한다. 1턴 내에 이 두 효과가 모두 발동하면, 추가로 [Arg1]pt의 실드와 [Arg2]pt의 힘을 획득한다."
   },
   State_2670_Name = {
     Text = "무거운 액자"
   },
   State_2671_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_2671_Name = {
-    Text = "미깨어남"
-  },
-  State_2672_Desc = {
-    Text = "매 턴 시작 시, 아군 팀에 [속박]을 부여한다."
-  },
-  State_2672_Name = {Text = "속박"},
-  State_2672_WeaponDesc = {
-    Text = "매 턴 시작 시, 아군 팀에 [속박]을 부여한다."
-  },
+  State_2671_Name = {Text = "미각성"},
   State_2674_Desc = {
     Text = "이번 턴 내에서 치명타율이 [Layer]% 증가한다."
   },
@@ -7837,16 +8514,7 @@ local Text_State = readonly({
     Text = "장식품 핏빛의 심계"
   },
   State_2676_WeaponDesc = {
-    Text = "열쇠 지령 발동 후, 장착한 깨어남체가 임시 치명타율 15%를 획득한다. 장착한 깨어남체의 현재 치명타 피해가 80%를 초과할 경우, 임시 치명타율 15%를 추가로 획득한다."
-  },
-  State_2677_Desc = {
-    Text = "매 턴 처음 3회 받는 능동/촉수 피해가 75% 감소한다."
-  },
-  State_2677_Name = {
-    Text = "「불멸의 잔해」"
-  },
-  State_2677_WeaponDesc = {
-    Text = "매 턴 처음 3회 받는 능동/촉수 피해가 75% 감소한다."
+    Text = "열쇠 지령 발동 후, 장착한 각성체가 임시 치명타율 15%를 획득한다. 장착한 각성체의 현재 치명타 피해가 80%를 초과할 경우, 임시 치명타율 15%를 추가로 획득한다."
   },
   State_2679_Name = {
     Text = "상태@장3_공명7_표식"
@@ -7855,19 +8523,17 @@ local Text_State = readonly({
     Text = "치명타율이 20% 증가한다. 턴 시작 시 HP가 25% 미만일 경우, 이번 턴에 주는 피해가 반드시 치명타로 적중한다."
   },
   State_2681_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_2681_Name = {
-    Text = "미깨어남"
-  },
+  State_2681_Name = {Text = "미각성"},
   State_2682_Desc = {
-    Text = "실타래드와 치유 강효가 50% 증가한다."
+    Text = "실드와 치유 강효가 50% 증가한다."
   },
   State_2682_Name = {
     Text = "이화된 정원의 수호자"
   },
   State_2682_WeaponDesc = {
-    Text = "실타래드와 치유 강효가 50% 증가한다."
+    Text = "실드와 치유 강효가 50% 증가한다."
   },
   State_2683_Desc = {
     Text = "상태 스택만큼 카드를 드로우한다."
@@ -7922,10 +8588,10 @@ local Text_State = readonly({
     Text = "기사의 열정"
   },
   State_2691_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[StateArg1]>의 광기와 <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다. 손패 4장당 1회 반복된다. 현재 계역이 「초차원」일 경우, 장착한 깨어남체의 카드가 초차원 공간에 들어간 후, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg3]%>만큼의 임시 힘을 획득하며, 매 턴 최대 2회 발동된다."
+    Text = "팀 유일: 장착한 각성체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[StateArg1]>의 광기와 <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다. 손패 4장당 1회 반복된다. 현재 계역이 「초차원」일 경우, 장착한 각성체의 카드가 초차원 공간에 들어간 후, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg3]%>만큼의 임시 힘을 획득하며, 매 턴 최대 2회 발동된다."
   },
   State_2691_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[StateArg1]>의 광기와 <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다. 손패 4장당 1회 반복된다. 현재 계역이 「초차원」일 경우, 장착한 깨어남체의 카드가 초차원 공간에 들어간 후, <WeaponEffect_Num:[Power:DescArg1]>의 임시 힘을 획득하며, 매 턴 최대 2회 발동된다."
+    Text = "장착한 각성체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[StateArg1]>의 광기와 <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다. 손패 4장당 1회 반복된다. 현재 계역이 「초차원」일 경우, 장착한 각성체의 카드가 초차원 공간에 들어간 후, <WeaponEffect_Num:[Power:DescArg1]>의 임시 힘을 획득하며, 매 턴 최대 2회 발동된다."
   },
   State_2693_Desc = {
     Text = "상태@프롤로그 광기 0_1_2 효과"
@@ -7937,16 +8603,16 @@ local Text_State = readonly({
     Text = "상태@프롤로그 광기 0_1_2 효과"
   },
   State_2694_Desc = {
-    Text = "검은 인장 1을 소모할 때마다 모든 깨어남체가 광기 1을 획득한다."
+    Text = "검은 인장 1을 소모할 때마다 모든 각성체가 광기 1을 획득한다."
   },
   State_2694_Name = {
     Text = "상태@유물 역생화"
   },
   State_2694_WeaponDesc = {
-    Text = "검은 인장 1을 소모할 때마다 모든 깨어남체가 광기 1을 획득한다."
+    Text = "검은 인장 1을 소모할 때마다 모든 각성체가 광기 1을 획득한다."
   },
   State_2695_Desc = {
-    Text = "깨어남체의 카드가 초차원 공간에 들어갈 때마다, 해당 깨어남체가 광기 15를 획득한다."
+    Text = "각성체의 카드가 초차원 공간에 들어갈 때마다, 해당 각성체가 광기 15를 획득한다."
   },
   State_2696_Desc = {
     Text = "상태@프롤로그 광기 0_1_2 발동"
@@ -7957,18 +8623,18 @@ local Text_State = readonly({
   State_2696_WeaponDesc = {
     Text = "상태@프롤로그 광기 0_1_2 발동"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "다음 턴 시작 시 행동력 +1"
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "다음 턴 시작 시 행동력 +2"
   },
   State_2701_Desc = {
-    Text = "심해 숙녀가 실타래드를 획득할 때, 임시 촉수 피해가 [StateArg1] 증가한다."
+    Text = "심해 숙녀가 실드를 획득할 때, 임시 촉수 피해가 [StateArg1] 증가한다."
   },
   State_2701_Name = {Text = "피조물"},
   State_2701_WeaponDesc = {
-    Text = "심해 숙녀가 실타래드를 획득할 때, 임시 촉수 피해가 [StateArg1] 증가한다."
+    Text = "심해 숙녀가 실드를 획득할 때, 임시 촉수 피해가 [StateArg1] 증가한다."
   },
   State_2702_Desc = {
     Text = "획득 시 죽음 저항 100%를 획득한다. 죽음 저항이 발동된 후, 이번 전투에서 매 턴 시작 시 [Arg1]의 HP를 회복한다."
@@ -7977,7 +8643,7 @@ local Text_State = readonly({
     Text = "인공호흡"
   },
   State_2703_Desc = {
-    Text = "매 턴 처음으로 사용한 깨어남체 카드의 임시 복사본이 차원 균열로 들어간다. 이 복사본은 위험한 순간에 자신을 보호하는 데 사용할 수 있다!"
+    Text = "매 턴 처음으로 사용한 각성체 카드의 임시 복사본이 차원 균열로 들어간다. 이 복사본은 위험한 순간에 자신을 보호하는 데 사용할 수 있다!"
   },
   State_2703_Name = {
     Text = "차원 균열"
@@ -8028,44 +8694,37 @@ local Text_State = readonly({
     Text = "임시로 카드의 행동력 변경"
   },
   State_2712_Desc = {
-    Text = "생성하는 실타래드가 증가한다."
+    Text = "생성하는 실드가 증가한다."
   },
   State_2712_Name = {
     Text = "<AlertIconKeywords:경계>"
   },
   State_2712_WeaponDesc = {
-    Text = "획득하는 실타래드가 증가한다."
+    Text = "획득하는 실드가 증가한다."
   },
   State_2713_Desc = {
     Text = "복수의 거대한 칼날은 매 턴마다 힘을 획득한다."
   },
   State_2713_Name = {
-    Text = "복수의 거대한 검 깨어남"
+    Text = "복수의 거대한 검 각성"
   },
   State_2713_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_2715_Desc = {
-    Text = "이번 스테이지 내에서 생성하는 실타래드가 [Layer]pt 증가한다."
+    Text = "이번 스테이지 내에서 생성하는 실드가 [Layer]pt 증가한다."
   },
   State_2715_Name = {
     Text = "영구 경계"
   },
   State_2715_WeaponDesc = {
-    Text = "이번 스테이지 내에서 생성하는 실타래드가 [Layer]pt 증가한다."
+    Text = "이번 스테이지 내에서 생성하는 실드가 [Layer]pt 증가한다."
   },
   State_2718_Desc = {
-    Text = "팀 유일: 턴 종료 시 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득하며, 장착한 깨어남체의 은열쇠 충전량과 동일한 은열쇠 에너지를 획득한다."
+    Text = "팀 유일: 턴 종료 시 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득하며, 장착한 각성체의 은열쇠 충전량과 동일한 은열쇠 에너지를 획득한다."
   },
   State_2718_WeaponDesc = {
-    Text = "턴 종료 시 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득하며, 장착한 깨어남체의 은열쇠 충전량과 동일한 은열쇠 에너지를 획득한다."
-  },
-  State_2720_Desc = {
-    Text = "실타래제 피해를 입힐 때, 광기가 가장 높은 깨어남체의 광기를 10 감소시킨다."
-  },
-  State_2720_Name = {Text = "공허"},
-  State_2720_WeaponDesc = {
-    Text = "실타래제 피해를 입힐 때, 광기가 가장 높은 깨어남체의 광기를 10 감소시킨다."
+    Text = "턴 종료 시 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득하며, 장착한 각성체의 은열쇠 충전량과 동일한 은열쇠 에너지를 획득한다."
   },
   State_2721_Name = {
     Text = "상태@스테이지 2-9 전투 5 말풍선 1"
@@ -8094,30 +8753,23 @@ local Text_State = readonly({
   State_2726_Name = {
     Text = "<Rune_10_High:고급 독소>"
   },
-  State_2727_Desc = {
-    Text = "사망 직전에 HP 1을 회복하고 해당 상태를 제거한다."
-  },
-  State_2727_Name = {Text = "근성"},
-  State_2727_WeaponDesc = {
-    Text = "사망 직전에 HP 1을 회복하고 해당 상태를 제거한다."
-  },
   State_2728_Desc = {
-    Text = "턴 시작 시 다른 아군 1명당 <PVPProtectiveKeywords:장벽> 1스택을 획득한다."
+    Text = "턴 시작 시 다른 아군 1명당 <ParcloseIconKeywords:장벽> 1스택을 획득한다."
   },
   State_2728_Name = {
     Text = "링크 장벽"
   },
   State_2728_WeaponDesc = {
-    Text = "턴 시작 시 다른 아군 1명당 최대 HP의 [Layer]%만큼 실타래드를 획득한다."
+    Text = "턴 시작 시 다른 아군 1명당 최대 HP의 [Layer]%만큼 실드를 획득한다."
   },
   State_2729_Desc = {
-    Text = "발동 시 해당 깨어남체의 카드 1장을 드로우한다."
+    Text = "발동 시 해당 각성체의 카드 1장을 드로우한다."
   },
   State_2729_Name = {
     Text = "이화된 공간 왜곡기 드로우"
   },
   State_2729_WeaponDesc = {
-    Text = "발동 시 해당 깨어남체의 카드 1장을 드로우한다."
+    Text = "발동 시 해당 각성체의 카드 1장을 드로우한다."
   },
   State_2730_Desc = {
     Text = "자신이 사망하면, 히드라의 「만사조시」 상태가 1스택 감소한다."
@@ -8132,7 +8784,7 @@ local Text_State = readonly({
   State_2732_WeaponDesc = {
     Text = "상태@프롤로그 광기 초기화 0_2_3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "다음 턴 시작 시 드로우 수 +1"
   },
   State_2735_Desc = {
@@ -8172,26 +8824,26 @@ local Text_State = readonly({
     Text = "「미완성된 밀랍상」 노드에서 복제한 카드와 그 원본의 행동력 소모가 1 감소한다."
   },
   State_2742_Desc = {
-    Text = "딱딱 소리내는 자가 피해를 1회 줄 때마다 [StateArg2]의 임시 힘을 획득하며, 실타래드를 1회 획득할 때마다 [StateArg3]의 임시 경계를 획득한다."
+    Text = "딱딱 소리내는 자가 피해를 1회 줄 때마다 [StateArg2]의 임시 힘을 획득하며, 실드를 1회 획득할 때마다 [StateArg3]의 임시 경계를 획득한다."
   },
   State_2742_Name = {
     Text = "매개변수 조정"
   },
   State_2744_Desc = {
-    Text = "깨어남체의 카드가 초차원 공간에 들어갈 때마다, 해당 카드의 소속 깨어남체가 광기 15를 획득한다."
+    Text = "각성체의 카드가 초차원 공간에 들어갈 때마다, 해당 카드의 소속 각성체가 광기 15를 획득한다."
   },
   State_2744_Name = {
     Text = "유물 도약 장치"
   },
   State_2744_WeaponDesc = {
-    Text = "깨어남체의 카드가 초차원 공간에 들어갈 때마다, 해당 카드의 소속 깨어남체가 광기 15를 획득한다."
+    Text = "각성체의 카드가 초차원 공간에 들어갈 때마다, 해당 카드의 소속 각성체가 광기 15를 획득한다."
   },
   State_2746_Desc = {
     Text = "공격 횟수가 1 증가하고, [Layer]의 힘을 잃는다."
   },
   State_2746_Name = {Text = "초조"},
   State_2747_Desc = {
-    Text = "사용 후 다른 깨어남체가 [StateArg1]의 광기를 획득한다."
+    Text = "사용 후 다른 각성체가 [StateArg1]의 광기를 획득한다."
   },
   State_2747_Name = {
     Text = "<Rune_16:촉매>"
@@ -8215,7 +8867,7 @@ local Text_State = readonly({
     Text = "나와 함께 바다로 가라·········"
   },
   State_2750_Name = {
-    Text = "님피아 깨어남"
+    Text = "님피아 각성"
   },
   State_2752_Desc = {
     Text = "수련이 피해를 줄 때, [StateArg2]의 광기를 획득한다."
@@ -8239,13 +8891,13 @@ local Text_State = readonly({
     Text = "증상: 의심"
   },
   State_2758_Desc = {
-    Text = "모든 HP 회복 효과가 [Arg1] 증가하며, 초과 회복된 HP는 동일한 양의 실타래드로 전환된다."
+    Text = "모든 HP 회복 효과가 [Arg1] 증가하며, 초과 회복된 HP는 동일한 양의 실드로 전환된다."
   },
   State_2758_Name = {
     Text = "나비 표본"
   },
   State_2760_Desc = {
-    Text = "깨어남체 1명이 포식을 1회 수행할 때마다, 다른 깨어남체들이 광기 10을 획득한다."
+    Text = "각성체 1명이 포식을 1회 수행할 때마다, 다른 각성체들이 광기 10을 획득한다."
   },
   State_2762_Desc = {
     Text = "사용 후 추가로 [StateArg1]회 발동하며, [StateArg2]의 검은 인장을 획득한다. 소모됨. 고유."
@@ -8278,11 +8930,9 @@ local Text_State = readonly({
     Text = "상태@검은 인장 및 은열쇠 충전 효율"
   },
   State_2769_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_2769_Name = {
-    Text = "미깨어남"
-  },
+  State_2769_Name = {Text = "미각성"},
   State_2771_Desc = {
     Text = "몬스터 힘"
   },
@@ -8293,7 +8943,7 @@ local Text_State = readonly({
     Text = "상태@스테이지 2-5 전투 3 말풍선 1"
   },
   State_2773_Desc = {
-    Text = "전투 시작 시, 「아름다운 순간 - 턴 종료까지 손에 있는 모든 깨어남체의 카드를 「타격」으로 교체한다. 유지, 소모됨.」 1장을 손에 넣는다."
+    Text = "전투 시작 시, 「아름다운 순간 - 턴 종료까지 손에 있는 모든 각성체의 카드를 「타격」으로 교체한다. 유지, 소모됨.」 1장을 손에 넣는다."
   },
   State_2775_Desc = {
     Text = "드로우 수 복귀"
@@ -8308,7 +8958,7 @@ local Text_State = readonly({
     Text = "상태@장3_빈 상태"
   },
   State_2778_Desc = {
-    Text = "전투 시작 시 [Arg1]의 실타래드를 획득한다. 이번 전투에서 「방어」를 7회 사용하면 즉시 [Arg2]의 실타래드를 획득한다."
+    Text = "전투 시작 시 [Arg1]의 실드를 획득한다. 이번 전투에서 「방어」를 7회 사용하면 즉시 [Arg2]의 실드를 획득한다."
   },
   State_2778_Name = {
     Text = "퍼트니 조간신문"
@@ -8339,13 +8989,10 @@ local Text_State = readonly({
     Text = "초차원 턴이 아니더라도 매 턴마다 한 번의 도약 효과를 발동할 수 있다. 초차원 공간 용량이 2 증가한다."
   },
   State_2785_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 카드를 사용하면, 장착한 깨어남체가 광기 1을 획득한다. 전투 시작 시, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 추가로 <WeaponEffect_Num:[StateArg2]%>만큼의 <CardKeyWord:촉수 피해>를 획득한다. 이후 매 턴 시작 시, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg3]%>만큼의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 추가로 <WeaponEffect_Num:[StateArg4]%>만큼의 <CardKeyWord:촉수 피해>를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 카드를 사용하면, 장착한 각성체가 광기 1을 획득한다. 전투 시작 시, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 추가로 <WeaponEffect_Num:[StateArg2]%>만큼의 <CardKeyWord:촉수 피해>를 획득한다. 이후 매 턴 시작 시, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg3]%>만큼의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 추가로 <WeaponEffect_Num:[StateArg4]%>만큼의 <CardKeyWord:촉수 피해>를 획득한다."
   },
   State_2785_WeaponDesc = {
-    Text = "장착한 깨어남체가 카드를 사용한 후, 장착한 깨어남체가 광기 1을 획득한다. 전투 시작 시, <WeaponEffect_Num:[Power:DescArg1]>의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 추가로 <WeaponEffect_Num:[DescArg2]>의 <CardKeyWord:촉수 피해>를 획득한다. 이후 매 턴 시작 시, <WeaponEffect_Num:[Power:DescArg3]>의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 추가로 <WeaponEffect_Num:[DescArg4]>의 <CardKeyWord:촉수 피해>를 획득한다."
-  },
-  State_2786_Name = {
-    Text = "상태@유물 피 묻은 자갈 카운터"
+    Text = "장착한 각성체가 카드를 사용한 후, 장착한 각성체가 광기 1을 획득한다. 전투 시작 시, <WeaponEffect_Num:[Power:DescArg1]>의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 추가로 <WeaponEffect_Num:[DescArg2]>의 <CardKeyWord:촉수 피해>를 획득한다. 이후 매 턴 시작 시, <WeaponEffect_Num:[Power:DescArg3]>의 <PowerIconKeywords:힘>을 획득한다. 현재 계역이 「심해」일 경우, 추가로 <WeaponEffect_Num:[DescArg4]>의 <CardKeyWord:촉수 피해>를 획득한다."
   },
   State_2787_Desc = {
     Text = "HP를 회복하고, 「허무 종결」 1장을 버린 카드 더미에 섞어 넣는다. 영속, 폐기."
@@ -8383,15 +9030,6 @@ local Text_State = readonly({
   State_2790_WeaponDesc = {
     Text = "턴 종료 시 [StateArg1]장의 손패를 유지할 수 있다."
   },
-  State_2792_Desc = {
-    Text = "전투 시작 시, 모든 아군이 [왁스 갑옷] 3스택을 획득한다. 턴 시작 시, [경련] 1장을 아군 팀의 덱에 섞어 넣는다."
-  },
-  State_2792_Name = {
-    Text = "「밀랍의 숙녀」"
-  },
-  State_2792_WeaponDesc = {
-    Text = "전투 시작 시, 모든 아군이 [왁스 갑옷] 3스택을 획득한다. 턴 시작 시, [경련] 1장을 아군 팀의 덱에 섞어 넣는다."
-  },
   State_2793_Desc = {
     Text = "상태@석화의 눈 죽음의 투쟁"
   },
@@ -8408,13 +9046,13 @@ local Text_State = readonly({
     Text = "턴 시작 시, 이번 턴에 [Arg1]의 경계를 획득하는 「양산」 1장을 손에 넣는다. 카드 6장을 사용한 후, 손에 있는 모든 「양산」의 경계를 [Arg2] 증가시킨다."
   },
   State_2798_Desc = {
-    Text = "인애 주제가 실타래드를 부여할 때, 무작위 손패 1장의 행동력 소모가 사용 전까지 1 감소한다."
+    Text = "인애 주제가 실드를 부여할 때, 무작위 손패 1장의 행동력 소모가 사용 전까지 1 감소한다."
   },
   State_2798_Name = {
     Text = "아버지의 자비"
   },
   State_2798_WeaponDesc = {
-    Text = "인애 주제가 실타래드를 부여할 때, 무작위 손패 1장의 행동력 소모가 사용 전까지 1 감소한다."
+    Text = "인애 주제가 실드를 부여할 때, 무작위 손패 1장의 행동력 소모가 사용 전까지 1 감소한다."
   },
   State_2799_Desc = {
     Text = "달해파리가 능동 피해를 가할 때, [StateArg1]개의 촉수가 해당 대상을 공격합니다."
@@ -8426,19 +9064,19 @@ local Text_State = readonly({
     Text = "해월이 피해를 줄 때, [StateArg1]개의 촉수가 해당 대상을 공격한다."
   },
   State_2800_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_2800_Name = {
     Text = "상태@테스트 단검 치명타 피해"
   },
   State_2801_Desc = {
-    Text = "실타래제 피해를 받으면 깊은 융식 스택이 증가한다."
+    Text = "실제 피해를 받으면 깊은 융식 스택이 증가한다."
   },
   State_2801_Name = {
     Text = "피해를 받을 시 깊은 융식 스택 증가"
   },
   State_2801_WeaponDesc = {
-    Text = "실타래제 피해를 받으면 깊은 융식 스택이 증가한다."
+    Text = "실제 피해를 받으면 깊은 융식 스택이 증가한다."
   },
   State_2802_Desc = {
     Text = "턴 시작 시 임시 힘이 증가한다."
@@ -8447,16 +9085,10 @@ local Text_State = readonly({
     Text = "임시 힘 증가"
   },
   State_2804_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_2804_Name = {
     Text = "상태@테스트 레이저포 치명타 피해"
-  },
-  State_2805_Desc = {
-    Text = "턴 종료 시, 다른 아군이 힘을 획득한다."
-  },
-  State_2805_Name = {
-    Text = "「계명의 불꽃」"
   },
   State_2807_Desc = {
     Text = "턴 시작 시, 이번 턴에 [Arg1]의 경계를 획득하는 「양산」 1장을 손에 넣는다. 카드 6장을 사용한 후, 손에 있는 모든 「양산」의 경계를 [Arg2] 증가시킨다."
@@ -8489,11 +9121,9 @@ local Text_State = readonly({
     Text = "증상 카드를 드로우할 때 [Arg1]의 힘을 얻는다. 저주 각인 또는 저주 유물을 1개 보유할 때마다 치명타율과 치명타 피해가 10% 증가한다."
   },
   State_2812_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_2812_Name = {
-    Text = "미깨어남"
-  },
+  State_2812_Name = {Text = "미각성"},
   State_2813_Desc = {
     Text = "턴 시작 시 행동력을 잃는다."
   },
@@ -8529,10 +9159,10 @@ local Text_State = readonly({
     Text = "임시 취약 면역"
   },
   State_2823_Desc = {
-    Text = "팀 유니크: 전투 시작 시 전열 적에게 2중첩 <VulnerabilityIconKeywords:약점> 부여. 턴 시작 시, 약점 상태의 적이 장착자 공격력의 <WeaponEffect_Num:[StateArg1]%> 에 해당하는 임시 <PowerIconKeywords:힘>을 잃음. 현재 영역이 「혈육」이면, 장착자가 「광기 폭발」 발동 후 배아 융합 +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "팀 유니크: 전투 시작 시 앞줄 적에게 2층 <VulnerabilityIconKeywords:취약>을 부여합니다. 턴 시작 시, 취약 상태의 적은 장비자의 공격력 <WeaponEffect_Num:[StateArg1]%>에 해당하는 임시 <PowerIconKeywords:힘>을 잃습니다. 현재 영역이 「혈육」일 때, 장비자가 「광기 폭발」을 발동한 후 <EmbryoFusionIconKeywords:배아 융합> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2823_WeaponDesc = {
-    Text = "전투 시작 시, 전열 적에게 2중첩 <VulnerabilityIconKeywords:약점> 부여. 턴 시작 시, 약점 상태의 적이 <WeaponEffect_Num:[Power:DescArg1]> 점 임시 <PowerIconKeywords:힘>을 잃음. 현재 영역이 「혈육」이면, 장착자가 「광기 폭발」 발동 후 배아 융합 +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "전투 시작 시, 앞줄 적에게 2층 <VulnerabilityIconKeywords:취약>을 부여합니다. 턴 시작 시, 취약 상태의 적은 <WeaponEffect_Num:[Power:DescArg1]> 포인트의 임시 <PowerIconKeywords:힘>을 잃습니다. 현재 영역이 「혈육」일 때, 장비자가 「광기 폭발」을 발동한 후 <EmbryoFusionIconKeywords:배아 융합> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2825_Desc = {
     Text = "몬스터 초차원 카드 슬롯 상한"
@@ -8544,7 +9174,7 @@ local Text_State = readonly({
     Text = "몬스터 초차원 카드 슬롯 상한"
   },
   State_2826_Desc = {
-    Text = "연속 2회, 이전 카드보다 행동력 소모가 낮은 카드를 사용할 때, 현재 광기가 가장 낮은 깨어남체가 광기 50을 획득한다."
+    Text = "연속 2회, 이전 카드보다 행동력 소모가 낮은 카드를 사용할 때, 현재 광기가 가장 낮은 각성체가 광기 50을 획득한다."
   },
   State_2826_Name = {
     Text = "유물 아르카나 유물"
@@ -8555,23 +9185,17 @@ local Text_State = readonly({
   State_2827_Name = {
     Text = "<CardKeyWord:업그레이드>"
   },
-  State_2829_Desc = {
-    Text = "실타래제 피해를 입힐 때, [Layer]의 힘을 획득한다."
-  },
-  State_2829_Name = {
-    Text = "「혼란한 인격」"
-  },
   State_2830_Desc = {
-    Text = "팀에 있는 【심해】 직업 깨어남체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
+    Text = "팀에 있는 【심해】 직업 각성체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
   },
   State_2830_Name = {
     Text = "심해 보너스"
   },
   State_2830_WeaponDesc = {
-    Text = "팀에 있는 【심해】 직업 깨어남체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
+    Text = "팀에 있는 【심해】 직업 각성체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
   },
   State_2832_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_2832_Name = {
     Text = "상태@테스트 레이저포 죽음 저항"
@@ -8607,13 +9231,13 @@ local Text_State = readonly({
     Text = "<Rune_9:가시>"
   },
   State_2843_Desc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다 [StateArg1]스택의 실타래드를 획득한다. 1턴 동안 지속된다."
+    Text = "아군 팀이 카드를 1장 사용할 때마다 [StateArg1]스택의 실드를 획득한다. 1턴 동안 지속된다."
   },
   State_2843_Name = {
     Text = "비상하는 깃털"
   },
   State_2843_WeaponDesc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다 [StateArg1]스택의 실타래드를 획득한다. 1턴 동안 지속된다."
+    Text = "아군 팀이 카드를 1장 사용할 때마다 [StateArg1]스택의 실드를 획득한다. 1턴 동안 지속된다."
   },
   State_2844_Desc = {
     Text = "매 전투에서 처음으로 HP를 잃을 때, 피해를 1회 면역하는 장벽을 획득한다."
@@ -8622,7 +9246,7 @@ local Text_State = readonly({
     Text = "장식품 매장지의 속삭임"
   },
   State_2845_WeaponDesc = {
-    Text = "스테이지 시작 시 죽음 저항이 25% 증가한다. 죽음 저항이 발동된 후, 장착한 깨어남체가 광기 50을 획득한다."
+    Text = "스테이지 시작 시 죽음 저항이 25% 증가한다. 죽음 저항이 발동된 후, 장착한 각성체가 광기 50을 획득한다."
   },
   State_2846_Desc = {
     Text = "사망을 1회 면역하며, 발동 후 [Arg1]의 HP를 회복하고 해당 유물을 영구적으로 무효화한다."
@@ -8631,7 +9255,7 @@ local Text_State = readonly({
     Text = "대역 인형"
   },
   State_2847_Desc = {
-    Text = "사냥당한 깨어남체가 카드를 1장 사용할 때마다, 사냥의 표식 1스택을 획득하며, 사냥의 표식 스택의 절반에 해당하는 카드를 드로우한다."
+    Text = "사냥당한 각성체가 카드를 1장 사용할 때마다, 사냥의 표식 1스택을 획득하며, 사냥의 표식 스택의 절반에 해당하는 카드를 드로우한다."
   },
   State_2847_Name = {
     Text = "사냥 의식"
@@ -8645,13 +9269,6 @@ local Text_State = readonly({
   State_2853_Desc = {
     Text = "유물 영구 안락 의자 카운트"
   },
-  State_2854_Desc = {
-    Text = "사망 후 깨어남체에게 광기를 제공하지 않는다."
-  },
-  State_2854_Name = {Text = "이기적"},
-  State_2854_WeaponDesc = {
-    Text = "사망 후 깨어남체에게 광기를 제공하지 않는다."
-  },
   State_2855_Desc = {
     Text = "타격 카드의 피해가 [StateArg1]% 증가하며, [Layer]턴 동안 지속된다."
   },
@@ -8662,13 +9279,13 @@ local Text_State = readonly({
     Text = "이번 턴에 타격 카드의 피해가 [Layer]% 증가한다."
   },
   State_2856_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실타래드를 줄 때 아군 전체가 <WeaponEffect_Num:[StateArg3]%>의 임시 치명타율과 장착한 깨어남체의 은열쇠 충전량의 <WeaponEffect_Num:[StateArg4]%>만큼 은열쇠 에너지를 획득한다. 매 턴 최대 2회 발동된다. 현재 계역이 「심해」일 경우, 촉수 1개가 공격할 때마다 장착한 깨어남체가 광기 1을 획득하며, 매 턴 최대 <WeaponEffect_Num:[StateArg2]>까지 획득할 수 있다."
+    Text = "팀 유일: 장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실드를 줄 때 아군 전체가 <WeaponEffect_Num:[StateArg3]%>의 임시 치명타율과 장착한 각성체의 은열쇠 충전량의 <WeaponEffect_Num:[StateArg4]%>만큼 은열쇠 에너지를 획득한다. 매 턴 최대 2회 발동된다. 현재 계역이 「심해」일 경우, 촉수 1개가 공격할 때마다 장착한 각성체가 광기 1을 획득하며, 매 턴 최대 <WeaponEffect_Num:[StateArg2]>까지 획득할 수 있다."
   },
   State_2856_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실타래드를 줄 때 아군 전체가 <WeaponEffect_Num:[StateArg3]%>의 임시 치명타율과 장착한 깨어남체의 은열쇠 충전량의 <WeaponEffect_Num:[StateArg4]%>만큼 은열쇠 에너지를 획득한다. 매 턴 최대 2회 발동된다. 현재 계역이 「심해」일 경우, 촉수 1개가 공격할 때마다 장착한 깨어남체가 광기 1을 획득하며, 매 턴 최대 <WeaponEffect_Num:[StateArg2]>까지 획득할 수 있다."
+    Text = "장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실드를 줄 때 아군 전체가 <WeaponEffect_Num:[StateArg3]%>의 임시 치명타율과 장착한 각성체의 은열쇠 충전량의 <WeaponEffect_Num:[StateArg4]%>만큼 은열쇠 에너지를 획득한다. 매 턴 최대 2회 발동된다. 현재 계역이 「심해」일 경우, 촉수 1개가 공격할 때마다 장착한 각성체가 광기 1을 획득하며, 매 턴 최대 <WeaponEffect_Num:[StateArg2]>까지 획득할 수 있다."
   },
   State_2857_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 10을 획득한다. 최대 HP가 50% 감소한다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 10을 획득한다. 최대 HP가 50% 감소한다."
   },
   State_2858_Name = {
     Text = "사용 시 추가로 장벽 2pt 획득"
@@ -8680,15 +9297,15 @@ local Text_State = readonly({
     Text = "<CardKeyWord:고유>"
   },
   State_2860_Desc = {
-    Text = "뽑았을 때 자신의 최대 HP가 10% 감소한다. 사용 후 모든 깨어남체의 이번 턴 치명타 피해가 100% 증가한다. 판매 불가."
+    Text = "뽑았을 때 자신의 최대 HP가 10% 감소한다. 사용 후 모든 각성체의 이번 턴 치명타 피해가 100% 증가한다. 판매 불가."
   },
   State_2860_Name = {
     Text = "상태 저위 융식"
   },
   State_2860_WeaponDesc = {
-    Text = "뽑았을 때 자신의 최대 HP가 10% 감소한다. 사용 후 모든 깨어남체의 이번 턴 치명타 피해가 100% 증가한다. 판매 불가."
+    Text = "뽑았을 때 자신의 최대 HP가 10% 감소한다. 사용 후 모든 각성체의 이번 턴 치명타 피해가 100% 증가한다. 판매 불가."
   },
-  State_2861_Name = {
+  State_2861_Desc = {
     Text = "(잔여: [Layer])"
   },
   State_2862_Desc = {
@@ -8707,32 +9324,32 @@ local Text_State = readonly({
     Text = "진화 단계 수"
   },
   State_2864_Desc = {
-    Text = "「24」가 깨어남했다. 마지막 「살려줘」를 사용하여 기회를 찾아라!"
+    Text = "「24」가 각성했다. 마지막 「살려줘」를 사용하여 기회를 찾아라!"
   },
   State_2864_Name = {
-    Text = "\"24\" 깨어남!"
+    Text = "\"24\" 각성!"
   },
   State_2864_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_2866_Desc = {
-    Text = "팀 유니크: 최대 손패 매수 +2, 턴 종료 시 장착자의 <WeaponEffect_Num:[StateArg1]%> 은열쇠 충전에 해당하는 은열쇠 에너지를 획득한다. 열쇠 지령을 발동할 때마다 모든 깨어남체가 <WeaponEffect_Num:[StateArg2]> 광기를 획득하며, 현재 계역이 「혈육」일 경우 배아 융합이 <WeaponEffect_Num:+[Blood:StateArg3]> 증가한다."
+    Text = "팀 유니크: 손패 상한 +2, 턴 종료 시 장비자의 <WeaponEffect_Num:[StateArg1]%> 은열쇠 충전에 해당하는 은열쇠 에너지를 획득합니다. 은열쇠 발동 시마다 모든 각성체가 <WeaponEffect_Num:[StateArg2]> 포인트의 광기를 획득하며, 현재 영역이 「혈육」일 때 <EmbryoFusionIconKeywords:배아 융합> <WeaponEffect_Num:+[Blood:StateArg3]> 도 발생합니다."
   },
   State_2866_WeaponDesc = {
-    Text = "최대 손패 매수 +2, 턴 종료 시 <WeaponEffect_Num:[DescArg1]> 은열쇠 에너지를 획득합니다. 키오더를 사용할 때마다 모든 깨어남체가 <WeaponEffect_Num:[StateArg2]> 광기를 획득하며, 현재 영역이 「혈육」인 경우 배아 융합 <WeaponEffect_Num:+[Blood:StateArg3]> 도 적용됩니다."
+    Text = "손패 상한 +2, 턴 종료 시 <WeaponEffect_Num:[DescArg1]> 포인트의 은열쇠 에너지를 획득합니다. 은열쇠 발동 시마다 모든 각성체가 <WeaponEffect_Num:[StateArg2]> 포인트의 광기를 획득하며, 현재 영역이 「혈육」일 때 <EmbryoFusionIconKeywords:배아 융합> <WeaponEffect_Num:+[Blood:StateArg3]> 도 발생합니다."
   },
   State_2868_Desc = {
-    Text = "턴 종료 시 손에 남은 카드 1장당 모든 깨어남체가 광기 2를 획득한다."
+    Text = "턴 종료 시 손에 남은 카드 1장당 모든 각성체가 광기 2를 획득한다."
   },
   State_2871_Desc = {
-    Text = "HP가 50%([StateArg1]) 미만일 때 동일한 HP를 가진 융식 삼각형 중 1개를 소환한다."
+    Text = "HP 50%([StateArg1]) 미만 시 동일한 HP의 융식 삼각 1개 소환"
   },
   State_2871_Name = {Text = "소환"},
   State_2871_WeaponDesc = {
-    Text = "HP가 50%([StateArg1]) 미만일 때 동일한 HP를 가진 융식 삼각형 중 1개를 소환한다."
+    Text = "HP 50%([StateArg1]) 미만 시 동일한 HP의 융식 삼각 1개 소환"
   },
   State_2874_Desc = {
-    Text = "깨어남체가 해골 사냥꾼의 주목을 받고 있을 때, 해당 깨어남체의 카드를 사용하면 추가로 카드 2장을 드로우할 수 있다."
+    Text = "각성체가 해골 사냥꾼의 주목을 받고 있을 때, 해당 각성체의 카드를 사용하면 추가로 카드 2장을 드로우할 수 있다."
   },
   State_2875_Desc = {
     Text = "사용 후 배아 융합 +[StateArg1]."
@@ -8752,18 +9369,11 @@ local Text_State = readonly({
   State_2877_Name = {
     Text = "환영 특권"
   },
-  State_2878_Desc = {
-    Text = "피해 횟수가 1 증가하지만, 피해량이 25% 감소한다."
-  },
-  State_2878_Name = {Text = "광란"},
-  State_2878_WeaponDesc = {
-    Text = "피해 횟수가 1 증가하지만, 피해량이 25% 감소한다."
-  },
   State_2879_Name = {
     Text = "달콤한 민달팽이"
   },
   State_2879_WeaponDesc = {
-    Text = "「소멸」 사용 후, 이번 턴이 정해 자세일 경우, 장착한 깨어남체의 이번 턴 실타래드와 치유 효과가 30% 증가한다."
+    Text = "「소멸」 사용 후, 이번 턴이 정해 자세일 경우, 장착한 각성체의 이번 턴 실드와 치유 효과가 30% 증가한다."
   },
   State_2880_Name = {
     Text = "상태@바다의 사도 계령 7"
@@ -8780,17 +9390,17 @@ local Text_State = readonly({
   State_2883_WeaponDesc = {
     Text = "장착자가 능동 피해를 입힌 후, <WeaponEffect_Num:[StateArg1]%> 확률로 장착자의 명령 카드 1장을 뽑고 해당 카드의 행동력 소비를 1 감소시킵니다. 이 효과는 단일 턴에 1회만 발동합니다."
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "가하는 피해는 <PunctureDamagewords:관통 피해>임. 손에 있는 행동력이 가장 높은 카드 1장의 행동력 소모 1 감소"
   },
   State_2885_Name = {
     Text = "상태@턴 시작 시 드로우 +2"
   },
   State_2887_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 광기 폭발을 발동한 후, 이번 턴의 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 손에 있는 모든 장착한 깨어남체의 카드가 <WeaponEffect_Num:[StateArg2]%> 확률로 이번 턴 내 행동력 소모가 1 감소한다."
+    Text = "팀 유일: 장착한 각성체가 광기 폭발을 발동한 후, 이번 턴의 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 손에 있는 모든 장착한 각성체의 카드가 <WeaponEffect_Num:[StateArg2]%> 확률로 이번 턴 내 행동력 소모가 1 감소한다."
   },
   State_2887_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 발동한 후, 이번 턴의 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 손에 있는 모든 장착한 깨어남체의 카드가 <WeaponEffect_Num:[StateArg2]%> 확률로 이번 턴 내 행동력 소모가 1 감소한다."
+    Text = "장착한 각성체가 광기 폭발을 발동한 후, 이번 턴의 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 손에 있는 모든 장착한 각성체의 카드가 <WeaponEffect_Num:[StateArg2]%> 확률로 이번 턴 내 행동력 소모가 1 감소한다."
   },
   State_2888_Desc = {
     Text = "손에 「배아」가 있을 경우, 1장을 소모하고 후속 효과를 발동한다."
@@ -8801,17 +9411,8 @@ local Text_State = readonly({
   State_2888_WeaponDesc = {
     Text = "손의 배아를 소모하여 강력한 포식 효과를 발동한다."
   },
-  State_2889_Name = {
-    Text = "깨어남체 한 명을 선택하여 광기 <Energy:[DescArg1]>pt 부여"
-  },
-  State_2890_Desc = {
-    Text = "전투 시작 시, 아군 팀에 손상 1스택을 부여한다."
-  },
-  State_2890_Name = {
-    Text = "방어구 관통"
-  },
-  State_2890_WeaponDesc = {
-    Text = "전투 시작 시, 아군 팀에 손상 1스택을 부여한다."
+  State_2889_Desc = {
+    Text = "각성체 한 명을 선택하여 광기 <Energy:[DescArg1]>pt 부여"
   },
   State_2891_Name = {
     Text = "광기 시작 회복 증가"
@@ -8826,13 +9427,13 @@ local Text_State = readonly({
     Text = "턴 종료 시까지, 처치할 때마다 [Layer]pt의 HP를 회복한다."
   },
   State_2897_Desc = {
-    Text = "본원 강림 발동 시, 적의 임시 힘을 감소시킨다."
+    Text = "본원 강림 발동 시, 적의 임시 힘을 감소시킨다. 예비"
   },
   State_2897_Name = {
     Text = "공포의 광기"
   },
   State_2899_Desc = {
-    Text = "상대의 손패 수가 4 이상일 때, 피해를 받으면 [StateArg1]의 실타래드를 획득한다."
+    Text = "상대의 손패 수가 4 이상일 때, 피해를 받으면 [StateArg1]의 실드를 획득한다."
   },
   State_2899_Name = {Text = "뱀 형태"},
   State_2900_Desc = {
@@ -8861,29 +9462,23 @@ local Text_State = readonly({
     Text = "통 속의 뇌의 HP 회복량이 2배로 증가한다."
   },
   State_2903_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_2903_Name = {
     Text = "상태@테스트 단검 치명타"
   },
   State_2904_Desc = {
-    Text = "실타래제 피해를 받을 때마다 실타래드 10을 획득한다."
+    Text = "실제 피해를 받을 때마다 실드 10을 획득한다."
   },
   State_2904_Name = {Text = "버퍼링"},
   State_2904_WeaponDesc = {
-    Text = "실타래제 피해를 받을 때마다 실타래드 10을 획득한다."
+    Text = "실제 피해를 받을 때마다 실드 10을 획득한다."
   },
   State_2905_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 「광기 폭발」이 생성하는 실타래드가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 깨어남체가 「광기 폭발」을 사용한 후, 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 획득한다. 아군 팀이 <FragileIconKeywords:손상> 상태일 경우, 효과가 2배로 증가한다."
+    Text = "팀 유일: 장착한 각성체의 「광기 폭발」이 생성하는 실드가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 각성체가 「광기 폭발」을 사용한 후, 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 획득한다. 아군 팀이 <FragileIconKeywords:손상> 상태일 경우, 효과가 2배로 증가한다."
   },
   State_2905_WeaponDesc = {
-    Text = "장착한 깨어남체의 「광기 폭발」이 생성하는 실타래드가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 깨어남체가 「광기 폭발」을 사용한 후, [Power:DescArg1]pt의 임시 <PowerIconKeywords:힘>을 획득한다. 아군 팀이 <FragileIconKeywords:손상> 상태일 경우, 효과가 2배로 증가한다."
-  },
-  State_2906_Desc = {
-    Text = "실타래제 피해를 입힌 후, 아군 팀의 힘을 임시로 [Layer]pt 감소시킨다."
-  },
-  State_2906_Name = {
-    Text = "마비 전격"
+    Text = "장착한 각성체의 「광기 폭발」이 생성하는 실드가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 각성체가 「광기 폭발」을 사용한 후, [Power:DescArg1]pt의 임시 <PowerIconKeywords:힘>을 획득한다. 아군 팀이 <FragileIconKeywords:손상> 상태일 경우, 효과가 2배로 증가한다."
   },
   State_2909_Desc = {
     Text = "[Layer]의 광기를 보유한다. 광기가 5 이상일 경우, 의도가 「뒤틀린 시체의 광연」으로 변경되며, 광기가 감소하면 원래대로 돌아온다."
@@ -8895,10 +9490,10 @@ local Text_State = readonly({
     Text = "[Layer]의 광기를 보유한다. 광기가 5 이상일 경우, 의도가 「뒤틀린 시체의 광연」으로 변경되며, 광기가 감소하면 원래대로 돌아온다."
   },
   State_2910_Desc = {
-    Text = "팀 유일: 탐색 시작 시 「영감」 1장과 장착한 깨어남체의 「타격」을 덱에 추가한다. 장착한 깨어남체의 「타격」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 사용 후 <WeaponEffect_Num:[StateArg2]%> 확률로 카드 1장을 드로우한다. 이 효과는 매 턴 최대 1회 발동된다. 현재 계역이 「초차원」이고 초차원 턴 중일 경우, 「타격」이 「영감」 1장을 손에 넣는다. 해당 턴에 최대 1회 발동된다."
+    Text = "팀 유일: 탐색 시작 시 「영감」 1장과 장착한 각성체의 「타격」을 덱에 추가한다. 장착한 각성체의 「타격」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 사용 후 <WeaponEffect_Num:[StateArg2]%> 확률로 카드 1장을 드로우한다. 이 효과는 매 턴 최대 1회 발동된다. 현재 계역이 「초차원」이고 초차원 턴 중일 경우, 「타격」이 「영감」 1장을 손에 넣는다. 해당 턴에 최대 1회 발동된다."
   },
   State_2910_WeaponDesc = {
-    Text = "탐색 시작 시 「영감」 1장과 장착한 깨어남체의 「타격」을 덱에 추가한다. 장착한 깨어남체의 「타격」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 사용 후 <WeaponEffect_Num:[StateArg2]%> 확률로 카드 1장을 드로우한다. 이 효과는 매 턴 최대 1회 발동된다. 현재 계역이 「초차원」이고 초차원 턴 중일 경우, 「타격」이 「영감」 1장을 손에 넣는다. 해당 턴에 최대 1회 발동된다."
+    Text = "탐색 시작 시 「영감」 1장과 장착한 각성체의 「타격」을 덱에 추가한다. 장착한 각성체의 「타격」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 사용 후 <WeaponEffect_Num:[StateArg2]%> 확률로 카드 1장을 드로우한다. 이 효과는 매 턴 최대 1회 발동된다. 현재 계역이 「초차원」이고 초차원 턴 중일 경우, 「타격」이 「영감」 1장을 손에 넣는다. 해당 턴에 최대 1회 발동된다."
   },
   State_2911_Desc = {
     Text = "상태@순백의 공상 세계 개조 카운트"
@@ -8927,13 +9522,6 @@ local Text_State = readonly({
   State_2913_WeaponDesc = {
     Text = "전투 시작 시 자신에게 3턴간 손상을 부여한다."
   },
-  State_2914_Desc = {
-    Text = "HP가 50% 미만일 때, 의도가 동일한 HP를 가진 [융식 삼각형 중]을 소환하는 것으로 변경된다."
-  },
-  State_2914_Name = {Text = "분열"},
-  State_2914_WeaponDesc = {
-    Text = "HP가 50% 미만일 때, 의도가 동일한 HP를 가진 [융식 삼각형 중]을 소환하는 것으로 변경된다."
-  },
   State_2915_Desc = {
     Text = "「끝없는 원한」의 피해 횟수가 [Layer] 증가한다."
   },
@@ -8947,15 +9535,6 @@ local Text_State = readonly({
   State_2917_Name = {
     Text = "상태@환몽 은열쇠: 연산"
   },
-  State_2918_Desc = {
-    Text = "받는 피해가 99% 감소한다. 능동 피해를 받은 후 1스택이 제거되며, 턴 시작 시 3스택으로 회복된다."
-  },
-  State_2918_Name = {
-    Text = "「불멸의 잔해」"
-  },
-  State_2918_WeaponDesc = {
-    Text = "받는 피해가 99% 감소한다. 능동 피해를 받은 후 1스택이 제거되며, 턴 시작 시 3스택으로 회복된다."
-  },
   State_2919_Desc = {
     Text = "상태@청화 비취 영상 사전"
   },
@@ -8966,7 +9545,7 @@ local Text_State = readonly({
     Text = "상태@청화 비취 영상 사전"
   },
   State_2922_Desc = {
-    Text = "행동력 1을 소모할 때마다, 해당 깨어남체가 광기 2를 획득한다."
+    Text = "행동력 1을 소모할 때마다, 해당 각성체가 광기 2를 획득한다."
   },
   State_2923_Desc = {
     Text = "턴 종료 시, 힘이 [Layer] 증가한다."
@@ -8990,10 +9569,10 @@ local Text_State = readonly({
     Text = "상태@저주 섬망 변화"
   },
   State_2929_Desc = {
-    Text = "팀 유니크: 장착자가 피해를 1번 줄 때마다 <WeaponEffect_Num:[StateArg3]%> 확률로 장착자가 임시 크리티컬 데미지 2%를 획득합니다. 장착자가 광기 폭발을 사용한 후 무작위 적에게 장착자 공격의 <WeaponEffect_Num:[StateArg1]%> 에 해당하는 능동 피해를 3번 줍니다. 현재 영역이 「혈육」인 경우 장착자가 배아를 포식할 때마다 배아 융합 +<WeaponEffect_Num:[Blood:StateArg2]> 이 적용됩니다."
+    Text = "팀 유니크: 장비자가 피해를 1회 가할 때마다 <WeaponEffect_Num:[StateArg3]%> 확률로 장비자가 2% 일시적 치명타 피해 보정을 획득합니다. 장비자가 광기 폭발 발동 후 무작위 적에게 장비자 공격력 <WeaponEffect_Num:[StateArg1]%>에 해당하는 능동 피해를 3회 가합니다. 현재 영역이 「혈육」일 때, 장비자가 배아를 포식할 때마다 <EmbryoFusionIconKeywords:배아 융합> +<WeaponEffect_Num:[Blood:StateArg2]> ."
   },
   State_2929_WeaponDesc = {
-    Text = "장착자가 피해를 1번 줄 때마다 <WeaponEffect_Num:[StateArg3]%> 확률로 장착자가 임시 크리티컬 데미지 2%를 획득합니다. 장착자가 광기 폭발을 사용한 후 무작위 적에게 [DescArg1] 능동 피해를 3번 줍니다. 현재 영역이 「혈육」인 경우 장착자가 배아를 포식할 때마다 배아 융합 +<WeaponEffect_Num:[Blood:StateArg2]> 이 적용됩니다."
+    Text = "장비자가 피해를 1회 가할 때마다 <WeaponEffect_Num:[StateArg3]%> 확률로 장비자가 2% 일시적 치명타 피해 보정을 획득합니다. 장비자가 광기 폭발 발동 후 무작위 적에게 [DescArg1] 포인트의 능동 피해를 3회 가합니다. 현재 영역이 「혈육」일 때, 장비자가 배아를 포식할 때마다 <EmbryoFusionIconKeywords:배아 융합> +<WeaponEffect_Num:[Blood:StateArg2]> ."
   },
   State_2930_Name = {
     Text = "상태@조지@사망 시 힘 획득"
@@ -9008,7 +9587,7 @@ local Text_State = readonly({
     Text = "장식품 왜곡된 쌍자 백"
   },
   State_2933_WeaponDesc = {
-    Text = "짝수 턴 시작 후, 소모와 허무가 부여된 장착한 깨어남체의 [방어] 1장을 손에 넣는다."
+    Text = "짝수 턴 시작 후, 소모와 허무가 부여된 장착한 각성체의 [방어] 1장을 손에 넣는다."
   },
   State_2934_Desc = {
     Text = "받는 능동 및 촉수 피해가 [DescArg1] % 증가."
@@ -9020,7 +9599,7 @@ local Text_State = readonly({
     Text = "받는 모든 피해가 50% 증가한다."
   },
   State_2937_Desc = {
-    Text = "3번째 실타래드를 획득할 때마다, 획득한 실타래드와 동일한 양의 반격을 추가로 획득한다."
+    Text = "3번째 실드를 획득할 때마다, 획득한 실드와 동일한 양의 반격을 추가로 획득한다."
   },
   State_2938_Desc = {
     Text = "턴 시작 시 카드 1장을 드로우하고, 턴 종료 시 손패 1장을 선택하여 유지할 수 있다."
@@ -9045,15 +9624,6 @@ local Text_State = readonly({
   },
   State_2942_Name = {
     Text = "전장 구조"
-  },
-  State_2946_Desc = {
-    Text = "광란 연격으로 매우 높은 실타래드를 획득한다."
-  },
-  State_2946_Name = {
-    Text = "「정지 요새」"
-  },
-  State_2946_WeaponDesc = {
-    Text = "광란 연격으로 매우 높은 실타래드를 획득한다."
   },
   State_2947_Name = {Text = "용해 2"},
   State_2948_Desc = {
@@ -9091,18 +9661,11 @@ local Text_State = readonly({
     Text = "모든 적이 HP를 잃는다. 영속, 폐기."
   },
   State_2956_Desc = {
-    Text = "피해를 1회 받을 때마다 모든 깨어남체가 [StateArg1]의 광기를 획득한다."
+    Text = "피해를 1회 받을 때마다 모든 각성체가 [StateArg1]의 광기를 획득한다."
   },
   State_2956_Name = {Text = "환상 빛"},
   State_2956_WeaponDesc = {
-    Text = "피해를 1회 받을 때마다 모든 깨어남체가 [StateArg1]의 광기를 획득한다."
-  },
-  State_2957_Desc = {
-    Text = "사망 후, 원래 위치에 자신의 HP 1/3의 [융식 삼각형 중]을 소환한다."
-  },
-  State_2957_Name = {Text = "융식"},
-  State_2957_WeaponDesc = {
-    Text = "사망 후, 원래 위치에 자신의 HP 1/3의 [융식 삼각형 중]을 소환한다."
+    Text = "피해를 1회 받을 때마다 모든 각성체가 [StateArg1]의 광기를 획득한다."
   },
   State_2960_Desc = {
     Text = "짝수 턴에 행동력이 0일 때, 행동력 2를 획득한다."
@@ -9114,10 +9677,10 @@ local Text_State = readonly({
     Text = "짝수 턴에 행동력이 0일 때, 행동력 2를 획득한다."
   },
   State_2961_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 부여하는 <IntoxicationIconKeywords:중독>이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동하기 전, 모든 적에게 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg2]%>만큼의 중독을 부여한다. 열쇠 지령 사용 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 부여하는 <IntoxicationIconKeywords:중독>이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 광기 폭발을 발동하기 전, 모든 적에게 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg2]%>만큼의 중독을 부여한다. 열쇠 지령 사용 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_2961_WeaponDesc = {
-    Text = "장착한 깨어남체가 부여하는 <IntoxicationIconKeywords:중독>이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동하기 전, 모든 적에게 <WeaponEffect_Num:[Poison:DescArg1]>스택의 중독을 부여한다. 열쇠 지령 사용 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "장착한 각성체가 부여하는 <IntoxicationIconKeywords:중독>이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 광기 폭발을 발동하기 전, 모든 적에게 <WeaponEffect_Num:[Poison:DescArg1]>스택의 중독을 부여한다. 열쇠 지령 사용 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_2962_Desc = {
     Text = "사용 후 전체 적에게 [StateArg1]턴간 허약을 부여한다."
@@ -9126,16 +9689,16 @@ local Text_State = readonly({
     Text = "<Rune_2:허약>"
   },
   State_2965_Name = {
-    Text = "상태@융기월의 시녀 계령 7"
+    Text = "상태@차오르는 달의 시녀 계령 7"
   },
   State_2967_Desc = {
     Text = "증상 카드 사용 시, 판디아의 상태가 \"초조\"와 \"방종\" 사이에서 변화함. 초조: 가하는 능동 피해 횟수+1, 힘 감소. 방종: 가하는 능동 피해 횟수-1, 힘 증가."
   },
   State_2967_Name = {
-    Text = "판디아 깨어남!"
+    Text = "판디아 각성!"
   },
   State_2967_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_2968_Name = {
     Text = "상태@스테이지 2-14 전투 8 말풍선 4"
@@ -9171,7 +9734,7 @@ local Text_State = readonly({
     Text = "매 전투의 처음 5회 도약 효과가 추가로 1회 발동된다."
   },
   State_2976_Desc = {
-    Text = "턴 종료 시, 실타래드가 0 또는 10의 배수일 경우 [Arg1]의 실타래드를 획득한다. HP가 10의 배수일 경우 [Arg2]의 힘을 획득한다."
+    Text = "턴 종료 시, 실드가 0 또는 10의 배수일 경우 [Arg1]의 실드를 획득한다. HP가 10의 배수일 경우 [Arg2]의 힘을 획득한다."
   },
   State_2976_Name = {
     Text = "구조 신호"
@@ -9195,13 +9758,13 @@ local Text_State = readonly({
     Text = "피해 1pt를 받을 때마다 1스택이 감소한다. 스택이 0이 되면 방어 모드로 전환된다."
   },
   State_2979_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 중독 및 실타래드가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 깨어남체의 「타격」 치명타율과 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 최대 HP의 <WeaponEffect_Num:[StateArg2]%>만큼 실타래드를 획득한다. 실타래드 효과는 매 턴 최대 1회 발동된다."
+    Text = "팀 유일: 장착한 각성체가 주는 중독 및 실드가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 각성체의 「타격」 치명타율과 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 최대 HP의 <WeaponEffect_Num:[StateArg2]%>만큼 실드를 획득한다. 실드 효과는 매 턴 최대 1회 발동된다."
   },
   State_2979_Name = {
     Text = "고통을 넘어"
   },
   State_2979_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 중독 및 실타래드가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 깨어남체의 「타격」 치명타율과 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 최대 HP의 [StateArg2]%([DescArg1])만큼 실타래드를 획득한다. 실타래드 효과는 매 턴 최대 1회 발동된다."
+    Text = "장착한 각성체가 주는 중독 및 실드가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 각성체의 「타격」 치명타율과 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 최대 HP의 [StateArg2]%([DescArg1])만큼 실드를 획득한다. 실드 효과는 매 턴 최대 1회 발동된다."
   },
   State_2983_Desc = {
     Text = "버리기 단계에서 손에 남아 있을 경우, 카드가 소모되며 이번 전투에서 다시 등장하지 않는다."
@@ -9240,7 +9803,7 @@ local Text_State = readonly({
     Text = "배아를 포식할 때, 버린 카드 더미에서 손으로 되돌아오며, 행동력 소모가 0이 된다."
   },
   State_2989_Desc = {
-    Text = "깨어남체의 카드를 사용한 후, 행동력 소모가 1 감소한 해당 카드의 임시 복사본을 덱에 섞어 넣는다."
+    Text = "각성체의 카드를 사용한 후, 행동력 소모가 1 감소한 해당 카드의 임시 복사본을 덱에 섞어 넣는다."
   },
   State_2990_Desc = {
     Text = "사용 후 모든 적이 [StateArg1]의 임시 힘을 잃는다."
@@ -9249,11 +9812,11 @@ local Text_State = readonly({
     Text = "<Rune_18_High:고급 쇠약>"
   },
   State_2992_Desc = {
-    Text = "「공허」를 뽑은 후, 이번 턴 내 모든 깨어남체가 획득하는 광기가 50% 감소한다."
+    Text = "「공허」를 뽑은 후, 이번 턴 내 모든 각성체가 획득하는 광기가 50% 감소한다."
   },
   State_2992_Name = {Text = "공허"},
   State_2992_WeaponDesc = {
-    Text = "「공허」를 뽑은 후, 이번 턴 내 모든 깨어남체가 획득하는 광기가 50% 감소한다."
+    Text = "「공허」를 뽑은 후, 이번 턴 내 모든 각성체가 획득하는 광기가 50% 감소한다."
   },
   State_2993_Name = {
     Text = "상태@유물 괴뱀 허물 카운터"
@@ -9274,7 +9837,7 @@ local Text_State = readonly({
     Text = "<Rune_11:지배>"
   },
   State_2997_Desc = {
-    Text = "매 턴 3번째 피해를 입힌 후 [Arg1]의 실타래드를 획득한다. 매 턴 6번째 피해를 입힌 후 [Arg2]의 힘을 획득한다."
+    Text = "매 턴 3번째 피해를 입힌 후 [Arg1]의 실드를 획득한다. 매 턴 6번째 피해를 입힌 후 [Arg2]의 힘을 획득한다."
   },
   State_2997_Name = {
     Text = "안전 출구"
@@ -9283,7 +9846,7 @@ local Text_State = readonly({
     Text = "공격을 받을 때 획득하는 광기가 2 증가한다."
   },
   State_3002_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3002_Name = {
     Text = "상태@테스트 레이저포 행운"
@@ -9307,10 +9870,10 @@ local Text_State = readonly({
     Text = "매 턴 시작 시, 상대 손에 남은 카드에 둔화 1스택을 부여한다. 행동력 소모가 5를 초과하는 카드는 돌로 변환된다."
   },
   State_3008_Name = {
-    Text = "아이기스 깨어남!"
+    Text = "아이기스 각성!"
   },
   State_3008_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_3011_Desc = {
     Text = "팀 유일: 장착자의 「광기 폭발」 크리티컬 확률과 크리티컬 데미지가 <WeaponEffect_Num:[StateArg2]%> 증가합니다. 장착자가 「광기 폭발」을 시전한 후, 장착자의 체질 <WeaponEffect_Num:[StateArg1]%>에 상응하는 <PowerIconKeywords:힘>을 획득합니다. 만약 이번 광기 폭발이 <CardKeyWord:흡수> 효과를 발동했다면, 추가로 1회 <PowerIconKeywords:힘>을 획득합니다."
@@ -9334,7 +9897,7 @@ local Text_State = readonly({
     Text = "피를 갈망하는 자"
   },
   State_3014_Desc = {
-    Text = "상대의 손패 수가 4 이상일 때, 피해를 받으면 [StateArg1]의 실타래드를 획득한다."
+    Text = "상대의 손패 수가 4 이상일 때, 피해를 받으면 [StateArg1]의 실드를 획득한다."
   },
   State_3014_Name = {Text = "뱀 형태"},
   State_3015_Desc = {
@@ -9346,20 +9909,11 @@ local Text_State = readonly({
   State_3015_WeaponDesc = {
     Text = "상태@왁스 갑옷 아군 팀"
   },
-  State_3016_Desc = {
-    Text = "소환된 몬스터의 HP가 2배로 증가한다."
-  },
-  State_3016_Name = {
-    Text = "「괴로움의 물결」"
-  },
-  State_3016_WeaponDesc = {
-    Text = "소환된 몬스터의 HP가 2배로 증가한다."
-  },
   State_3017_Name = {
     Text = "상태@저주 섬망"
   },
   State_3018_Desc = {
-    Text = "「차원을 관통하는 개」가 HP 1을 잃을 때마다 1스택이 제거되며, 스택이 0이 되면 [StateArg1]의 실타래드를 획득하고, [StateArg2]스택의 차원 장벽을 다시 획득한다."
+    Text = "「차원을 관통하는 개」가 HP 1을 잃을 때마다 1스택이 제거되며, 스택이 0이 되면 [StateArg1]의 실드를 획득하고, [StateArg2]스택의 차원 장벽을 다시 획득한다."
   },
   State_3018_Name = {
     Text = "차원 장벽"
@@ -9372,15 +9926,6 @@ local Text_State = readonly({
   },
   State_3019_WeaponDesc = {
     Text = "검은 인장 10을 소모할 때마다 HP 1%를 회복한다."
-  },
-  State_3020_Desc = {
-    Text = "이전 턴에 피해를 받았다면, 턴 시작 시 1턴간 면역을 획득한다."
-  },
-  State_3020_Name = {
-    Text = "최후의 외침"
-  },
-  State_3020_WeaponDesc = {
-    Text = "이전 턴에 피해를 받았다면, 턴 시작 시 1턴간 면역을 획득한다."
   },
   State_3021_Desc = {
     Text = "턴 시작 시 행동력 1을 획득한다."
@@ -9398,7 +9943,7 @@ local Text_State = readonly({
     Text = "능동 피해를 받을 때마다, 공격자에게 [Layer] 의 <FixedDamage:순수 피해>를 가함."
   },
   State_3024_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3024_Name = {
     Text = "상태@테스트 단검 죽음 저항"
@@ -9434,10 +9979,10 @@ local Text_State = readonly({
     Text = "매 10장의 카드를 사용할 때마다 모든 피해를 막는 장벽 1스택을 획득한다. 이미 장벽을 보유 중이라면, 대신 [Arg1]의 HP를 회복한다."
   },
   State_3034_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 카드를 1장 사용할 때마다 <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 이 효과는 단일 턴에 최대 3회 발동된다."
+    Text = "팀 유일: 장착한 각성체의 카드를 1장 사용할 때마다 <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 이 효과는 단일 턴에 최대 3회 발동된다."
   },
   State_3034_WeaponDesc = {
-    Text = "장착한 깨어남체의 카드를 1장 사용할 때마다 <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 이 효과는 한 턴에 최대 3회 발동된다."
+    Text = "장착한 각성체의 카드를 1장 사용할 때마다 <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 이 효과는 한 턴에 최대 3회 발동된다."
   },
   State_3035_Desc = {
     Text = "사용 후 촉수 1개가 [StateArg1]회 공격한다."
@@ -9460,27 +10005,11 @@ local Text_State = readonly({
   State_30369_Name = {
     Text = "최대 손패 수"
   },
-  State_3036_Desc = {
-    Text = "부여하는 손상 및 허약 효과가 33%에서 50%로 변경된다."
-  },
-  State_3036_Name = {
-    Text = "「적멸 여파」"
-  },
-  State_3036_WeaponDesc = {
-    Text = "부여하는 손상 및 허약 효과가 33%에서 50%로 변경된다."
-  },
   State_3038_Desc = {
-    Text = "팀 유일: 열쇠 지령을 발동한 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
+    Text = "팀 유일: 열쇠 지령을 발동한 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
   },
   State_3038_WeaponDesc = {
-    Text = "열쇠 지령을 발동한 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
-  },
-  State_3040_Desc = {
-    Text = "매 턴 시작 시, 아군 팀에 [속박] [Layer]스택을 부여한다."
-  },
-  State_3040_Name = {Text = "속박"},
-  State_3040_WeaponDesc = {
-    Text = "매 턴 시작 시, 아군 팀에 [속박] [Layer]스택을 부여한다."
+    Text = "열쇠 지령을 발동한 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
   },
   State_3041_Desc = {
     Text = "덱에 영구적으로 남는다."
@@ -9491,27 +10020,20 @@ local Text_State = readonly({
   State_3042_Desc = {
     Text = "피해를 입힐 때마다, 이번 턴 내에서 [Arg1]의 힘을 획득한다. 최대 3회 중첩되며, 최대 중첩 시 효과가 2배로 증가한다."
   },
-  State_3043_Desc = {
-    Text = "짝수 턴에 받는 피해가 50% 감소하고, 주는 피해가 33% 증가한다."
-  },
-  State_3043_Name = {Text = "변덕"},
-  State_3043_WeaponDesc = {
-    Text = "짝수 턴에 받는 피해가 50% 감소하고, 주는 피해가 33% 증가한다."
-  },
   State_3045_Desc = {
-    Text = "광기 폭발을 발동한 후, 해당 깨어남체가 광기 20을 획득한다."
+    Text = "광기 폭발을 발동한 후, 해당 각성체가 광기 20을 획득한다."
   },
   State_3045_Name = {
     Text = "이름 없는 신의 베일"
   },
   State_3046_Desc = {
-    Text = "팀 유일: 적이 사망할 때마다 [StateArg1]의 검은 인장을 획득한다. 장착한 깨어남체가 적을 처치한 후, 이번 스테이지에서 장착한 깨어남체의 치명타 피해가 영구적으로 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩된다. 장착한 깨어남체가 도약 효과를 발동할 때마다, 해당 턴 동안 장착한 깨어남체가 주는 최종 피해가 <WeaponEffect_Num:[StateArg3]%> 증가하며, 최대 3회 중첩된다."
+    Text = "팀 유일: 적이 사망할 때마다 [StateArg1]의 검은 인장을 획득한다. 장착한 각성체가 적을 처치한 후, 이번 스테이지에서 장착한 각성체의 치명타 피해가 영구적으로 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩된다. 장착한 각성체가 도약 효과를 발동할 때마다, 해당 턴 동안 장착한 각성체가 주는 최종 피해가 <WeaponEffect_Num:[StateArg3]%> 증가하며, 최대 3회 중첩된다."
   },
   State_3046_WeaponDesc = {
-    Text = "적이 사망할 때마다 [StateArg1]의 검은 인장을 획득한다. 장착한 깨어남체가 적을 처치한 후, 이번 스테이지에서 장착한 깨어남체의 치명타 피해가 영구적으로 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩된다. 장착한 깨어남체가 도약 효과를 발동할 때마다, 해당 턴 동안 장착한 깨어남체가 주는 최종 피해가 <WeaponEffect_Num:[StateArg3]%> 증가하며, 최대 3회 중첩된다."
+    Text = "적이 사망할 때마다 [StateArg1]의 검은 인장을 획득한다. 장착한 각성체가 적을 처치한 후, 이번 스테이지에서 장착한 각성체의 치명타 피해가 영구적으로 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩된다. 장착한 각성체가 도약 효과를 발동할 때마다, 해당 턴 동안 장착한 각성체가 주는 최종 피해가 <WeaponEffect_Num:[StateArg3]%> 증가하며, 최대 3회 중첩된다."
   },
   State_3047_Desc = {
-    Text = "턴 시작 시 [Arg1]의 실타래드를 획득하며, 1턴이 지날 때마다 이 실타래드량이 [Arg2] 증가한다."
+    Text = "턴 시작 시 [Arg1]의 실드를 획득하며, 1턴이 지날 때마다 이 실드량이 [Arg2] 증가한다."
   },
   State_3047_Name = {
     Text = "수호의 손"
@@ -9520,7 +10042,7 @@ local Text_State = readonly({
     Text = "로탄의 전의는 결코 멈추지 않는다. 매 턴 종료 시, 로탄은 허약과 취약을 3스택 해제한다."
   },
   State_3048_Name = {
-    Text = "로탄 깨어남"
+    Text = "로탄 각성"
   },
   State_3049_Desc = {
     Text = "조지의 다음 공격 피해 횟수가 1 증가한다."
@@ -9529,61 +10051,27 @@ local Text_State = readonly({
   State_3049_WeaponDesc = {
     Text = "조지의 다음 공격 피해 횟수가 1 증가한다."
   },
-  State_3050_Desc = {
-    Text = "전투 시작 시, [경련] 1장을 덱에 섞어 넣는다."
-  },
-  State_3050_Name = {Text = "공포"},
-  State_3050_WeaponDesc = {
-    Text = "전투 시작 시, [경련] 1장을 덱에 섞어 넣는다."
-  },
-  State_3051_Desc = {
-    Text = "방어되지 않은 피해를 입혔을 때, 「절규」 1장을 덱에 섞어 넣는다."
-  },
-  State_3051_Name = {
-    Text = "타오르는 밀랍의 욕망"
-  },
-  State_3051_WeaponDesc = {
-    Text = "실타래제 피해를 입힐 때, 「절규」 1장을 덱에 섞어 넣는다."
-  },
   State_3054_Name = {
     Text = "상태@저주 쇼크"
-  },
-  State_3055_Desc = {
-    Text = "전투 시작 시, 아군 팀에 손상 1스택을 부여한다."
-  },
-  State_3055_Name = {Text = "관통"},
-  State_3055_WeaponDesc = {
-    Text = "전투 시작 시, 아군 팀에 손상 1스택을 부여한다."
   },
   State_3056_Desc = {
     Text = "턴 종료 시, 허약과 취약을 1스택 제거한다."
   },
   State_3056_Name = {Text = "위압"},
   State_3058_Desc = {
-    Text = "촉수 1개당, 턴 종료 시 [Arg1]의 실타래드를 획득한다."
+    Text = "촉수 1개당, 턴 종료 시 [Arg1]의 실드를 획득한다."
   },
   State_3058_Name = {
     Text = "무명 부속지"
   },
   State_3060_Desc = {
-    Text = "다음 턴 시작 시 [Layer]pt의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시 [Layer]pt의 실드를 획득한다."
   },
   State_3060_Name = {
     Text = "정신 재건"
   },
   State_3060_WeaponDesc = {
     Text = "다음 턴 시작 시 [Layer]장의 카드를 드로우한다."
-  },
-  State_3063_Desc = {
-    Text = "실타래제 피해를 입힐 때마다 [Layer]스택의 중독을 부여한다."
-  },
-  State_3063_Name = {Text = "독소"},
-  State_3064_Desc = {
-    Text = "카드를 사용하기 전에 스택 수만큼의 피해를 받는다. 턴 종료 후 해제된다."
-  },
-  State_3064_Name = {Text = "속박"},
-  State_3064_WeaponDesc = {
-    Text = "카드를 사용하기 전에 스택 수만큼의 피해를 받는다. 턴 종료 후 해제된다."
   },
   State_3065_Name = {
     Text = "상태@유물 과거의 공물 2"
@@ -9604,43 +10092,43 @@ local Text_State = readonly({
     Text = "매 전투의 첫 번째 턴에 행동력 1을 추가로 획득한다."
   },
   State_3070_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 「타격」이 대상 적에게 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 잃게 한다. 이 효과는 한 턴 내에서 최대 3회 발동된다."
+    Text = "팀 유일: 장착한 각성체의 「타격」이 대상 적에게 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 잃게 한다. 이 효과는 한 턴 내에서 최대 3회 발동된다."
   },
   State_3070_WeaponDesc = {
-    Text = "장착한 깨어남체의 「타격」이 대상 적의 임시 <PowerIconKeywords:힘>을 <WeaponEffect_Num:[Power:DescArg1]> 감소시킨다. 이 효과는 한 턴 내에서 최대 3회 발동된다."
+    Text = "장착한 각성체의 「타격」이 대상 적의 임시 <ExhaustionIconKeywords:힘>을 <WeaponEffect_Num:[Power:DescArg1]> 감소시킨다. 예비 이 효과는 한 턴 내에서 최대 3회 발동된다."
   },
   State_3071_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 「방어」를 사용한 후, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 획득한다."
+    Text = "팀 유일: 장착한 각성체의 「방어」를 사용한 후, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 획득한다."
   },
   State_3071_WeaponDesc = {
     Text = "장비 착용자의 「방어」를 무너뜨린 후, <WeaponEffect_Num:[Power:DescArg1]> 점의 일시적인 <PowerIconKeywords:힘>을 획득합니다."
   },
   State_3072_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 적을 처치한 후, <WeaponEffect_Num:[StateArg1]>의 광기를 획득하고, 치명타 피해 1%를 획득한다. 이 효과는 탐색 전체에 걸쳐 유지된다."
+    Text = "팀 유일: 장착한 각성체가 적을 처치한 후, <WeaponEffect_Num:[StateArg1]>의 광기를 획득하고, 치명타 피해 1%를 획득한다. 이 효과는 탐색 전체에 걸쳐 유지된다."
   },
   State_3072_WeaponDesc = {
-    Text = "장착한 깨어남체가 적을 처치한 후, <WeaponEffect_Num:[StateArg1]>의 광기를 획득하고, 치명타 피해 1%를 추가로 획득한다. 이 효과는 탐색 전체에 걸쳐 유지된다."
+    Text = "장착한 각성체가 적을 처치한 후, <WeaponEffect_Num:[StateArg1]>의 광기를 획득하고, 치명타 피해 1%를 추가로 획득한다. 이 효과는 탐색 전체에 걸쳐 유지된다."
   },
   State_3073_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 광기 폭발을 사용한 후, 모든 아군의 이번 턴 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "팀 유일: 장착한 각성체가 광기 폭발을 사용한 후, 모든 아군의 이번 턴 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_3073_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 모든 아군의 이번 턴 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 모든 아군의 이번 턴 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_3074_Desc = {
-    Text = "팀 유일: 증상 카드를 1장 사용한 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 이 효과는 한 턴 내 최대 2회 발동된다. 장착한 깨어남체가 명령 카드 1장을 사용한 후, 광기 1을 획득한다."
+    Text = "팀 유일: 증상 카드를 1장 사용한 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 이 효과는 한 턴 내 최대 2회 발동된다. 장착한 각성체가 명령 카드 1장을 사용한 후, 광기 1을 획득한다."
   },
   State_3074_WeaponDesc = {
-    Text = "증상 카드를 사용한 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 이 효과는 한 턴 내 최대 2회 발동된다. 장착한 깨어남체가 명령 카드 1장을 사용한 후, 광기 1을 획득한다."
+    Text = "증상 카드를 사용한 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 이 효과는 한 턴 내 최대 2회 발동된다. 장착한 각성체가 명령 카드 1장을 사용한 후, 광기 1을 획득한다."
   },
   State_3075_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 광기 폭발을 발동한 후, 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 실타래드를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 광기 폭발을 발동한 후, 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 실드를 획득한다."
   },
   State_3075_Name = {
     Text = "마음의 장벽"
   },
   State_3075_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, <WeaponEffect_Num:[Block:DescArg1]>의 실타래드를 획득한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, <WeaponEffect_Num:[Block:DescArg1]>의 실드를 획득한다."
   },
   State_3076_Desc = {
     Text = "팀 유니크: 장착자가 능동 피해를 입힌 후 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가하며, 크리티컬 발생 후 해당 효과로 획득한 치명타율을 초기화합니다."
@@ -9658,19 +10146,19 @@ local Text_State = readonly({
     Text = "이번 턴 내에서 치명타율이 100% 증가한다."
   },
   State_3082_Desc = {
-    Text = "광기 폭발을 발동한 후, 해당 깨어남체의 무작위 카드 1장을 손에 넣는다. 이 카드는 소모와 허무를 부여받는다."
+    Text = "광기 폭발을 발동한 후, 해당 각성체의 무작위 카드 1장을 손에 넣는다. 이 카드는 소모와 허무를 부여받는다."
   },
   State_3082_Name = {
     Text = "의사의 가방"
   },
   State_3084_Desc = {
-    Text = "사용 후 카드의 복사본 [StateArg1]장을 임시 <DimensionalSpaceIconKeywords:초차원 공간>에 넣는다."
+    Text = "사용 후 해당 카드의 복사본 [StateArg1]장을 임시 <DimensionalSpaceIconKeywords:초차원 공간>에 추가한다."
   },
   State_3084_Name = {
-    Text = "<Rune_13_High:고급 워프>"
+    Text = "<Rune_13_High:상급 워프>"
   },
   State_3084_WeaponDesc = {
-    Text = "사용 후 소모되지만, 임시 원본 복사본 [StateArg1]장이 초차원 공간으로 들어간다."
+    Text = "사용 후 소모되지만, 임시 기본 복제 [StateArg1]장을 초차원 공간에 넣는다."
   },
   State_3087_Desc = {
     Text = "타격 카드의 피해가 [Layer]% 증가한다."
@@ -9690,8 +10178,8 @@ local Text_State = readonly({
   State_3088_WeaponDesc = {
     Text = "받는 능동 피해가 [Layer] 증가한다. 피해를 받을 때마다 융식 상처가 확대되며, 턴 시작 시 회복된다."
   },
-  State_3092_Name = {
-    Text = "보스전일 경우, 전체 깨어남체 30pt 광기 획득 및 봉인 상태 해제"
+  State_3092_Desc = {
+    Text = "보스전일 경우, 전체 각성체 30pt 광기 획득 및 봉인 상태 해제"
   },
   State_3093_Name = {
     Text = "상태@곡예사 모방쇼 카운트"
@@ -9716,7 +10204,7 @@ local Text_State = readonly({
     Text = "로탄을 설득하는 길은 아직 멀었다."
   },
   State_3096_Name = {
-    Text = "로탄 깨어남"
+    Text = "로탄 각성"
   },
   State_3098_Desc = {
     Text = "획득 후 카드 1장을 선택하여 해당 카드의 행동력 소모를 영구적으로 1로 만든다."
@@ -9737,7 +10225,7 @@ local Text_State = readonly({
     Text = "이번 턴 내에서, 능동 피해를 1회 받을 때마다 「달콤한 악귀」의 피해 횟수가 1 증가한다."
   },
   State_3106_Desc = {
-    Text = "HP가 50%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실타래험 습작」 2개로 분열된다."
+    Text = "HP가 50%([StateArg1]) 미만일 때, 동일한 HP를 가진 「실험 습작」 2개로 분열된다."
   },
   State_3106_Name = {Text = "분열"},
   State_3106_WeaponDesc = {
@@ -9749,41 +10237,29 @@ local Text_State = readonly({
   State_3108_WeaponDesc = {
     Text = "짝수 턴 시작 후, 행동력 1을 획득한다."
   },
-  State_3109_Name = {
-    Text = "상태@제4장 공명@행동력 -1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "「순진한 답례」의 행동력 소모가 1 감소한다."
-  },
-  State_3110_Name = {
-    Text = "상태@제4장 공명@행동력 -1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "「순진한 답례」의 행동력 소모가 1 감소한다."
-  },
   State_3111_Desc = {
-    Text = "다음 턴 시작 시, 남은 실타래드를 HP의 2배로 전환한다."
+    Text = "다음 턴 시작 시, 남은 실드를 HP의 2배로 전환한다."
   },
   State_3111_Name = {
     Text = "불멸의 꽃"
   },
   State_3112_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 부여하는 중독이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동한 후, 장착한 깨어남체의 체질 <WeaponEffect_Num:[StateArg1]%>만큼 HP를 회복하며, 남은 행동력 1pt당 장착한 깨어남체의 체질 <WeaponEffect_Num:[StateArg2]%>만큼 HP를 추가로 회복한다."
+    Text = "팀 유일: 장착한 각성체가 부여하는 중독이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 각성체가 광기 폭발을 발동한 후, 장착한 각성체의 체질 <WeaponEffect_Num:[StateArg1]%>만큼 HP를 회복하며, 남은 행동력 1pt당 장착한 각성체의 체질 <WeaponEffect_Num:[StateArg2]%>만큼 HP를 추가로 회복한다."
   },
   State_3112_Name = {
     Text = "소리 없는 잔치"
   },
   State_3112_WeaponDesc = {
-    Text = "장착한 깨어남체가 부여하는 중독이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[Heal:DescArg1]>의 HP를 회복하며, 남은 행동력 1pt당 <WeaponEffect_Num:[Heal:DescArg2]>의 HP를 추가로 회복한다."
+    Text = "장착한 각성체가 부여하는 중독이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 장착한 각성체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[Heal:DescArg1]>의 HP를 회복하며, 남은 행동력 1pt당 <WeaponEffect_Num:[Heal:DescArg2]>의 HP를 추가로 회복한다."
   },
   State_3113_Desc = {
-    Text = "상태@프롤로그 광기 0_1_4"
+    Text = "상태@프롤로그 광기 0_1_4__「仅开发用」"
   },
   State_3113_Name = {
-    Text = "상태@프롤로그 광기 0_1_4"
+    Text = "상태@프롤로그 광기 0_1_4__「仅开发用」"
   },
   State_3113_WeaponDesc = {
-    Text = "상태@프롤로그 광기 0_1_4"
+    Text = "상태@프롤로그 광기 0_1_4__「仅开发用」"
   },
   State_3114_Desc = {
     Text = "상태@프롤로그 광기 0_1_2"
@@ -9807,10 +10283,10 @@ local Text_State = readonly({
     Text = "상태@프롤로그 광기 0_1_1"
   },
   State_3117_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 「타격」과 「광기 폭발」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 「타격」을 사용하면, 장착한 깨어남체가 임시 치명타율 5%를 획득하며, 매 턴 최대 3회까지 중첩된다. 3회에 도달하면 임시 치명타 피해 15%를 추가로 획득한다."
+    Text = "팀 유일: 장착한 각성체의 「타격」과 「광기 폭발」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 「타격」을 사용하면, 장착한 각성체가 임시 치명타율 5%를 획득하며, 매 턴 최대 3회까지 중첩된다. 3회에 도달하면 임시 치명타 피해 15%를 추가로 획득한다."
   },
   State_3117_WeaponDesc = {
-    Text = "장착한 깨어남체의 「타격」과 「광기 폭발」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 「타격」을 사용하면, 장착한 깨어남체가 임시 치명타율 5%를 획득하며, 매 턴 최대 3회까지 중첩된다. 3회에 도달하면 임시 치명타 피해 15%를 추가로 획득한다."
+    Text = "장착한 각성체의 「타격」과 「광기 폭발」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 「타격」을 사용하면, 장착한 각성체가 임시 치명타율 5%를 획득하며, 매 턴 최대 3회까지 중첩된다. 3회에 도달하면 임시 치명타 피해 15%를 추가로 획득한다."
   },
   State_3118_Desc = {
     Text = "턴 시작 시 잃은 HP의 [Layer]%를 회복한다."
@@ -9822,13 +10298,13 @@ local Text_State = readonly({
     Text = "[방어]가 [Arg1]스택의 반격을 획득한다."
   },
   State_3121_Desc = {
-    Text = "적의 의도가 공격이 아닐 경우, 해당 적에게 능동 피해 또는 촉수 피해를 입힌 후, 피해량의 절반만큼 출혈을 추가로 부여한다."
+    Text = "적의 의도가 공격이 아닐 경우, 대상에게 능동 또는 촉수 피해를 입힌 후 피해의 절반에 해당하는 출혈을 부여한다."
   },
   State_3123_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 공격을 1회 받을 때마다, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 획득한다. 장착한 깨어남체가 광기 폭발을 사용한 후, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg2]%>만큼의 <RetaliateIconKeywords:반격>을 획득한다."
+    Text = "팀 유일: 장착한 각성체가 주는 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 공격을 1회 받을 때마다, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 획득한다. 장착한 각성체가 광기 폭발을 사용한 후, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg2]%>만큼의 <RetaliateIconKeywords:반격>을 획득한다."
   },
   State_3123_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 반격이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 공격을 1회 받을 때마다, <WeaponEffect_Num:[Power:DescArg1]>의 임시 <PowerIconKeywords:힘>을 획득한다. 장착한 깨어남체가 광기 폭발을 사용한 후, <WeaponEffect_Num:[Counterattack:DescArg2]>의 반격을 획득한다."
+    Text = "장착한 각성체가 주는 반격이 <WeaponEffect_Num:[StateArg3]%> 증가한다. 공격을 1회 받을 때마다, <WeaponEffect_Num:[Power:DescArg1]>의 임시 <PowerIconKeywords:힘>을 획득한다. 장착한 각성체가 광기 폭발을 사용한 후, <WeaponEffect_Num:[Counterattack:DescArg2]>의 반격을 획득한다."
   },
   State_3124_Desc = {
     Text = "행운의 탐정이 획득하는 검은 인장이 2배로 증가한다."
@@ -9843,7 +10319,7 @@ local Text_State = readonly({
     Text = "상태@스테이지 2-10 전투 3 말풍선 1"
   },
   State_3128_Desc = {
-    Text = "모든 깨어남체가 주는 실타래드와 HP 회복이 [StateArg1]% 증가한다."
+    Text = "모든 각성체가 주는 실드와 HP 회복이 [StateArg1]% 증가한다."
   },
   State_3128_Name = {Text = "요람"},
   State_3129_Desc = {
@@ -9873,7 +10349,7 @@ local Text_State = readonly({
     Text = "장식품 이율배반"
   },
   State_3138_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 아군이 장착한 깨어남체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 아군이 장착한 각성체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
   },
   State_3139_Desc = {
     Text = "초차원 턴에 진입한 후, 자신의 허약과 손상 상태를 해제하고, 모든 적에게 2턴간 허약과 취약을 부여한다."
@@ -9881,12 +10357,8 @@ local Text_State = readonly({
   State_3140_Desc = {
     Text = "전투 시작 시, 「환각」을 초차원 공간에 넣는다. 초차원 공간이 4장에 도달할 때까지 반복한다."
   },
-  State_3143_Desc = {
-    Text = "실타래제 피해를 입힐 때, 아군 팀이 임시 힘 [Layer]을 잃는다."
-  },
-  State_3143_Name = {Text = "마비"},
-  State_3144_Name = {
-    Text = "아군 팀 \"중독\"과 \"출혈\" 스택 절반 감소"
+  State_3144_Desc = {
+    Text = "아군 파티의 중독 및 출혈 스택이 절반으로 감소한다"
   },
   State_3145_Desc = {
     Text = "[Layer]턴 동안 카드를 사용할 수 없다."
@@ -9912,12 +10384,6 @@ local Text_State = readonly({
   State_3149_WeaponDesc = {
     Text = "받는 모든 피해가 50% 증가한다."
   },
-  State_3150_Desc = {
-    Text = "한 턴 내에 3번 공격을 받으면 임시 <MadnessColour:발광> 1스택을 획득합니다."
-  },
-  State_3150_Name = {
-    Text = "「달콤한 고통」"
-  },
   State_3151_Desc = {
     Text = "획득 시 영구적으로 [Arg1]의 힘을 얻는다."
   },
@@ -9925,20 +10391,10 @@ local Text_State = readonly({
     Text = "상태@장식품 재진화"
   },
   State_3152_WeaponDesc = {
-    Text = "장착한 깨어남체의 턴 종료 후 광기 3을 획득한다. 장착한 깨어남체의 광기 회충량이 10을 초과할 경우, 광기 2를 추가로 획득한다."
+    Text = "장착한 각성체의 턴 종료 후 광기 3을 획득한다. 장착한 각성체의 광기 회충량이 10을 초과할 경우, 광기 2를 추가로 획득한다."
   },
   State_3153_Name = {
     Text = "상태@저주 섬망 원상복구"
-  },
-  State_3154_Name = {
-    Text = "치명타율"
-  },
-  State_3155_Desc = {
-    Text = "매 턴마다 잃은 HP의 10%를 회복한다."
-  },
-  State_3155_Name = {Text = "메딕"},
-  State_3155_WeaponDesc = {
-    Text = "매 턴마다 잃은 HP의 10%를 회복한다."
   },
   State_3156_Desc = {
     Text = "매 턴 받는 첫 번째 피해가 5배로 증가한다."
@@ -9968,7 +10424,7 @@ local Text_State = readonly({
   State_3165_Name = {
     Text = "기어 다니는 자 계령 3"
   },
-  State_3166_Name = {
+  State_3166_Desc = {
     Text = "본 전투 발동됨"
   },
   State_3168_Desc = {
@@ -9992,12 +10448,6 @@ local Text_State = readonly({
   State_3171_Name = {
     Text = "상태@스테이지 2-1 전투 3 말풍선 1"
   },
-  State_3172_Desc = {
-    Text = "피해를 입힐 때마다 [StateArg1]의 임시 힘을 획득하며, 최대 [StateArg2]회 중첩된다. 최대 중첩 시 효과가 2배로 증가한다."
-  },
-  State_3172_Name = {
-    Text = "유물 피 묻은 자갈"
-  },
   State_3174_Desc = {
     Text = "최대 HP가 30% 감소한다."
   },
@@ -10008,13 +10458,13 @@ local Text_State = readonly({
     Text = "최대 HP가 30% 감소한다."
   },
   State_3175_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 10을 획득한다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 10을 획득한다."
   },
   State_3175_Name = {
     Text = "유물 육분의 1"
   },
   State_3175_WeaponDesc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 10을 획득한다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 10을 획득한다."
   },
   State_3176_Desc = {
     Text = "프롤로그 덱 초기화 0_1_1_1"
@@ -10042,22 +10492,19 @@ local Text_State = readonly({
     Text = "각 스택의 둔화는 카드의 행동력 소모를 1 증가시킨다."
   },
   State_3179_Desc = {
-    Text = "전투 시작 시 실타래드 20을 획득한다. 매 턴 시작 시 실타래드가 존재할 경우, 해당 턴의 실타래드와 치유 강효가 50% 증가한다."
+    Text = "전투 시작 시 실드 20을 획득한다. 매 턴 시작 시 실드가 존재할 경우, 해당 턴의 실드와 치유 강효가 50% 증가한다."
   },
   State_3179_Name = {
     Text = "이화된 정원의 수호자"
   },
   State_3179_WeaponDesc = {
-    Text = "전투 시작 시 실타래드 20을 획득한다. 매 턴 시작 시 실타래드가 존재할 경우, 해당 턴의 실타래드와 치유 강효가 50% 증가한다."
+    Text = "전투 시작 시 실드 20을 획득한다. 매 턴 시작 시 실드가 존재할 경우, 해당 턴의 실드와 치유 강효가 50% 증가한다."
   },
   State_3180_Desc = {
     Text = "치명타율이 25% 증가한다. HP를 회복한 후, 회복을 발생시킨 대상의 치명타율에 비례하여 추가로 HP 회복이 1회 발생할 수 있다."
   },
   State_3180_Name = {
     Text = "상태@환몽 은열쇠: 치명타 치유"
-  },
-  State_3181_Name = {
-    Text = "치명타율"
   },
   State_3183_Desc = {
     Text = "이번 턴 내에서 치명타 피해가 [Layer]% 증가한다."
@@ -10081,13 +10528,13 @@ local Text_State = readonly({
     Text = "유물 열쇠"
   },
   State_3193_Desc = {
-    Text = "다음 턴 시작 후 [Layer]pt의 실타래드를 획득한다."
+    Text = "다음 턴 시작 후 [Layer]pt의 실드를 획득한다."
   },
   State_3193_Name = {
     Text = "잃어버린 예술"
   },
   State_3193_WeaponDesc = {
-    Text = "다음 턴 시작 후 [Layer]pt의 실타래드를 획득한다."
+    Text = "다음 턴 시작 후 [Layer]pt의 실드를 획득한다."
   },
   State_3196_Desc = {
     Text = "사용 후 [StateArg1]의 행동력을 획득한다."
@@ -10099,28 +10546,28 @@ local Text_State = readonly({
     Text = "사용 후 [StateArg1]의 행동력을 획득한다."
   },
   State_3197_Desc = {
-    Text = "「타격」으로 [Arg1]의 HP를 회복하고, 자신의 출혈과 중독 스택을 절반으로 감소시킨다."
+    Text = "「타격」으로 [Arg1]의 HP를 회복하고, 자신의 출혈과 중독 스택을 절반으로 감소시킨다. 예비"
   },
   State_3197_Name = {
     Text = "지혈 클램프"
   },
   State_3200_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 기본 피해와 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 탐색 시작 시 장착한 깨어남체의 「타격」과 「방어」를 덱에 추가한다. 장착한 깨어남체가 「방어」를 사용한 후, 장착한 깨어남체의 다음 「타격」의 치명타율과 치명타 피해가 15% 증가한다. 장착한 깨어남체가 「타격」을 사용한 후, 장착한 깨어남체의 다음 「방어」의 실타래드가 15% 증가하며, 최대 3회 중첩된다."
+    Text = "팀 유일: 장착한 각성체가 주는 기본 피해와 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 탐색 시작 시 장착한 각성체의 「타격」과 「방어」를 덱에 추가한다. 장착한 각성체가 「방어」를 사용한 후, 장착한 각성체의 다음 「타격」의 치명타율과 치명타 피해가 15% 증가한다. 장착한 각성체가 「타격」을 사용한 후, 장착한 각성체의 다음 「방어」의 실드가 15% 증가하며, 최대 3회 중첩된다."
   },
   State_3200_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해와 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 탐색 시작 시 장착한 깨어남체의 「타격」과 「방어」를 덱에 추가한다. 장착한 깨어남체가 「방어」를 사용한 후, 장착한 깨어남체의 다음 「타격」의 치명타율과 치명타 피해가 15% 증가한다. 장착한 깨어남체가 「타격」을 사용한 후, 장착한 깨어남체의 다음 「방어」의 실타래드가 15% 증가하며, 최대 3회 중첩된다."
+    Text = "장착한 각성체가 주는 기본 피해와 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 탐색 시작 시 장착한 각성체의 「타격」과 「방어」를 덱에 추가한다. 장착한 각성체가 「방어」를 사용한 후, 장착한 각성체의 다음 「타격」의 치명타율과 치명타 피해가 15% 증가한다. 장착한 각성체가 「타격」을 사용한 후, 장착한 각성체의 다음 「방어」의 실드가 15% 증가하며, 최대 3회 중첩된다."
   },
   State_3201_Name = {
     Text = "끝없는 원한"
   },
   State_3203_Desc = {
-    Text = "팀 유니크: 장착자가 주는 방어막 [<WeaponEffect_Num:[StateArg3]%>] 증가. 장착자의 「방어」가 HP가 가장 높은 적에게 장착자 방어력의 <WeaponEffect_Num:[StateArg1]%> 에 해당하는 <IntoxicationIconKeywords:중독>을 부여. 현재 영역이 「혈육」이면, <IntoxicationIconKeywords:중독> 부여 시 <EmbryoFusionIconKeywords:배아 융합> + <WeaponEffect_Num:[Blood:StateArg2]>, 해당 효과는 턴당 최대 3회 발동."
+    Text = "팀 유니크: 장착자가 주는 방어막 <WeaponEffect_Num:[StateArg3]%> 증가. 장착자의 「방어」가 HP가 가장 높은 적에게 장착자 방어력의 <WeaponEffect_Num:[StateArg1]%> 에 해당하는 <IntoxicationIconKeywords:중독>을 부여. 현재 영역이 「혈육」이면, <IntoxicationIconKeywords:중독> 부여 시 <EmbryoFusionIconKeywords:배아 융합> + <WeaponEffect_Num:[Blood:StateArg2]>, 해당 효과는 턴당 최대 3회 발동."
   },
   State_3203_WeaponDesc = {
     Text = "장착자가 주는 방어막 <WeaponEffect_Num:[StateArg3]%> 증가. 장착자의 「방어」가 HP가 가장 높은 적에게 <WeaponEffect_Num:[Poison:DescArg1]> 중첩의 <IntoxicationIconKeywords:중독>을 부여. 현재 영역이 「혈육」이면, <IntoxicationIconKeywords:중독> 부여 시 <EmbryoFusionIconKeywords:배아 융합> +<WeaponEffect_Num:[Blood:StateArg2]>, 해당 효과는 턴당 최대 3회 발동."
   },
   State_3204_Desc = {
-    Text = "실타래제 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
+    Text = "실제 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
   },
   State_3204_Name = {Text = "열상"},
   State_3204_WeaponDesc = {
@@ -10136,7 +10583,7 @@ local Text_State = readonly({
     Text = "카드를 1장 사용할 때마다, 이번 턴 내 치명타율이 [StateArg1]% 증가하며, 최대 [StateArg2]회 중첩된다. 최대 중첩 시 효과가 2배로 증가한다."
   },
   State_3207_Desc = {
-    Text = "HP 1을 잃을 때마다 1스택이 제거되며, 스택이 0이 되면 [DescArg1]의 실타래드를 획득한다."
+    Text = "HP 1을 잃을 때마다 1스택이 제거되며, 스택이 0이 되면 [DescArg1]의 실드를 획득한다."
   },
   State_3207_Name = {
     Text = "차원 장벽"
@@ -10151,7 +10598,7 @@ local Text_State = readonly({
     Text = "장식품 생명력 착취"
   },
   State_3209_WeaponDesc = {
-    Text = "전투 시작 후, 장착한 깨어남체의 직업이 혈육일 경우 공격력이 25% 증가한다."
+    Text = "전투 시작 후, 장착한 각성체의 직업이 혈육일 경우 공격력이 25% 증가한다."
   },
   State_3210_Name = {
     Text = "상태@복수의 거대한 칼날 계령 1"
@@ -10169,13 +10616,13 @@ local Text_State = readonly({
     Text = "주는 모든 피해가 25% 감소한다."
   },
   State_3213_Desc = {
-    Text = "실타래드와 치유 효과가 [Layer]% 증가한다."
+    Text = "실드와 치유 효과가 [Layer]% 증가한다."
   },
   State_3213_Name = {
-    Text = "임시 실타래드 및 치유 강효"
+    Text = "임시 실드 및 치유 강효"
   },
   State_3213_WeaponDesc = {
-    Text = "실타래드와 치유 효과가 [Layer]% 증가한다."
+    Text = "실드와 치유 효과가 [Layer]% 증가한다."
   },
   State_3215_Name = {
     Text = "시령추「은밀」"
@@ -10218,13 +10665,13 @@ local Text_State = readonly({
     Text = "모든 유물의 가격이 50% 감소한다."
   },
   State_3228_Desc = {
-    Text = "턴 시작 시, 광기가 가장 낮은 깨어남체가 광기 25를 획득한다."
+    Text = "턴 시작 시, 광기가 가장 낮은 각성체가 광기 25를 획득한다."
   },
   State_3228_Name = {
     Text = "상태@유물 아르카나 광기"
   },
   State_3228_WeaponDesc = {
-    Text = "턴 시작 시, 광기가 가장 낮은 깨어남체가 광기 25를 획득한다."
+    Text = "턴 시작 시, 광기가 가장 낮은 각성체가 광기 25를 획득한다."
   },
   State_3229_Desc = {
     Text = "프롤로그 덱 초기화 0_1_1_1"
@@ -10247,20 +10694,8 @@ local Text_State = readonly({
   State_3232_WeaponDesc = {
     Text = "상태@몬스터 초차원 카드 슬롯 트리거"
   },
-  State_3234_Desc = {
-    Text = "전투 시작 시 힘 3을 획득하지만, 받는 피해가 5씩 증가한다."
-  },
-  State_3234_Name = {
-    Text = "최후의 외침"
-  },
-  State_3235_Desc = {
-    Text = "전투 시작 시 [Layer]의 힘을 획득하지만, 받는 피해가 5씩 증가한다."
-  },
-  State_3235_Name = {
-    Text = "최후의 외침"
-  },
   State_3236_Desc = {
-    Text = "사용 후 다른 깨어남체가 [StateArg1]의 광기를 획득한다."
+    Text = "사용 후 다른 각성체가 [StateArg1]의 광기를 획득한다."
   },
   State_3236_Name = {
     Text = "<Rune_16_High:고급 촉매>"
@@ -10286,7 +10721,7 @@ local Text_State = readonly({
   State_3239_WeaponDesc = {
     Text = "공격력이 [Layer]pt 증가한다."
   },
-  State_3242_Name = {
+  State_3242_Desc = {
     Text = "<DerivativeCardKeywords_4:「영감」> 2장을 덱에 넣기"
   },
   State_3243_Desc = {
@@ -10297,22 +10732,6 @@ local Text_State = readonly({
   },
   State_3243_WeaponDesc = {
     Text = "카드의 행동력이 증가한다."
-  },
-  State_3244_Desc = {
-    Text = "소환된 몬스터의 HP가 2배로 증가한다."
-  },
-  State_3244_Name = {
-    Text = "「괴로움의 물결」"
-  },
-  State_3244_WeaponDesc = {
-    Text = "소환된 몬스터의 HP가 2배로 증가한다."
-  },
-  State_3245_Desc = {
-    Text = "전투 시작 시, 아군 팀의 치명타율이 30% 감소하고, 치명타 피해가 30% 증가한다."
-  },
-  State_3245_Name = {Text = "억제"},
-  State_3245_WeaponDesc = {
-    Text = "전투 시작 시, 아군 팀의 치명타율이 30% 감소하고, 치명타 피해가 30% 증가한다."
   },
   State_3246_Desc = {
     Text = "전투 시작 시 일반 적의 HP가 30% 증가하고, 전투 승리 후 추가로 검은 인장 25를 제공한다."
@@ -10332,20 +10751,11 @@ local Text_State = readonly({
   State_3247_WeaponDesc = {
     Text = "[광기 폭발]로 모든 손패의 행동력 소모가 1 감소한다."
   },
-  State_3249_Desc = {
-    Text = "다른 아군이 <MadnessColour:발광> 1스택을 획득하며, 자신이 사망하면 해제됩니다."
-  },
-  State_3249_Name = {
-    Text = "안절부절"
-  },
-  State_3249_WeaponDesc = {
-    Text = "다른 아군이 광란 1스택을 획득하며, 자신이 사망하면 해제된다."
-  },
   State_3250_Desc = {
-    Text = "전투 종료 후에도 덱에 보존되지만, 사용하거나 소모되면 영구적으로 제거됩니다."
+    Text = "전투 종료 후에도 덱에 보존되지만, 사용하거나 소모되면 영구적으로 제거된다."
   },
   State_3250_Name = {
-    Text = "<DestructionKeywords:폐기>"
+    Text = "<DestructionKeywords:파괴>"
   },
   State_3250_WeaponDesc = {
     Text = "사용 후 영구적으로 제거된다."
@@ -10357,13 +10767,13 @@ local Text_State = readonly({
     Text = "<ParcloseColour:임시 장벽>"
   },
   State_3252_Desc = {
-    Text = "진흙의 꽃이 실타래드를 부여할 때, 최대 HP가 [StateArg2] 증가한다."
+    Text = "진흙의 꽃이 실드를 부여할 때, 최대 HP가 [StateArg2] 증가한다."
   },
   State_3252_Name = {
     Text = "점액 응집"
   },
   State_3252_WeaponDesc = {
-    Text = "진흙의 꽃이 실타래드를 부여할 때, 최대 HP가 [StateArg2] 증가한다."
+    Text = "진흙의 꽃이 실드를 부여할 때, 최대 HP가 [StateArg2] 증가한다."
   },
   State_3253_Desc = {
     Text = "[StateArg1]의 임시 경계를 획득한다."
@@ -10393,15 +10803,6 @@ local Text_State = readonly({
   State_3260_WeaponDesc = {
     Text = "초차원 공간이 가득 찼을 때, 추가 초차원 턴을 획득하며, 모든 초차원 공간 카드를 손에 넣는다."
   },
-  State_3261_Desc = {
-    Text = "그가 소환한 몬스터의 피해가 2배로 증가한다."
-  },
-  State_3261_Name = {
-    Text = "「밀랍 군단」"
-  },
-  State_3261_WeaponDesc = {
-    Text = "그가 소환한 몬스터의 피해가 2배로 증가한다."
-  },
   State_3262_Desc = {
     Text = "상태@왁스 코팅 아군 팀"
   },
@@ -10417,7 +10818,7 @@ local Text_State = readonly({
   State_3264_Name = {
     Text = "필사 치명타"
   },
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "버릴 시 제거됨"
   },
   State_3266_Desc = {
@@ -10425,15 +10826,6 @@ local Text_State = readonly({
   },
   State_3266_Name = {
     Text = "상태@죽음의 꿈도시 강화 도약"
-  },
-  State_3267_Desc = {
-    Text = "전투 시작 시, [왁스 갑옷] 5스택을 획득한다."
-  },
-  State_3267_Name = {
-    Text = "「밀랍의 신사」"
-  },
-  State_3267_WeaponDesc = {
-    Text = "전투 시작 시, [왁스 갑옷] 5스택을 획득한다."
   },
   State_3268_Desc = {
     Text = "턴 시작 시 카드 1장을 드로우한다. 카드를 드로우할 때마다 해당 카드의 행동력 소모가 무작위로 변경된다 (0-4)."
@@ -10445,7 +10837,7 @@ local Text_State = readonly({
     Text = "턴 시작 시 카드 1장을 드로우한다. 카드를 드로우할 때마다 해당 카드의 행동력 소모가 무작위로 변경된다 (0-4)."
   },
   State_3269_Desc = {
-    Text = "매 턴 2번째 실타래드를 획득하면 [Arg1]스택의 반격을 획득한다. 매 턴 4번째 실타래드를 획득하면 모든 적에게 반격 수치만큼 피해를 1회 준다."
+    Text = "매 턴 2번째 실드를 획득하면 [Arg1]스택의 반격을 획득한다. 매 턴 4번째 실드를 획득하면 모든 적에게 반격 수치만큼 피해를 1회 준다."
   },
   State_3269_Name = {
     Text = "아는 것은 모두 말하다"
@@ -10457,29 +10849,29 @@ local Text_State = readonly({
     Text = "[타격]이 모든 적에게 [Arg1]스택의 중독을 부여한다."
   },
   State_3272_Desc = {
-    Text = "방어되지 않은 피해를 입혔을 때, 실타래제 피해량의 3배만큼 HP를 회복한다. 피해를 입힐 때 제거된다."
+    Text = "방어되지 않은 피해를 입혔을 때, 실제 피해량의 3배만큼 HP를 회복한다. 피해를 입힐 때 제거된다."
   },
   State_3272_Name = {Text = "흡혈"},
   State_3273_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 카드를 사용한 후, 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 실타래드를 획득하며, 촉수 1개당 실타래드가 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg2]%>만큼 증가한다. 이 효과는 단일 턴에 1회만 발동된다."
+    Text = "팀 유일: 장착한 각성체의 카드를 사용한 후, 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 실드를 획득하며, 촉수 1개당 실드가 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg2]%>만큼 증가한다. 이 효과는 단일 턴에 1회만 발동된다."
   },
   State_3273_Name = {
     Text = "산호 여인의 죽음"
   },
   State_3273_WeaponDesc = {
-    Text = "장착한 깨어남체의 카드를 사용한 후, <WeaponEffect_Num:[Block:DescArg1]>의 실타래드를 획득하며, 촉수 1개당 실타래드가 <WeaponEffect_Num:[DescArg2]> 증가한다. 이 효과는 단일 턴에 1회만 발동된다."
+    Text = "장착한 각성체의 카드를 사용한 후, <WeaponEffect_Num:[Block:DescArg1]>의 실드를 획득하며, 촉수 1개당 실드가 <WeaponEffect_Num:[DescArg2]> 증가한다. 이 효과는 단일 턴에 1회만 발동된다."
   },
   State_3274_Desc = {
-    Text = "능동 피해를 받을 때마다 아군 팀의 카운트가 1 증가한다."
+    Text = "능동 피해를 받을 때마다 아군 파티에 카운트 1중첩을 추가한다."
   },
   State_3274_Name = {
     Text = "상태@복수의 거대한 검 중상 아군 팀 카운트"
   },
   State_3274_WeaponDesc = {
-    Text = "능동 피해를 받을 때마다 아군 팀의 카운트가 1 증가한다."
+    Text = "능동 피해를 받을 때마다 아군 파티에 카운트 1중첩을 추가한다."
   },
   State_3277_Desc = {
-    Text = "사용 후 소속 깨어남체가 [StateArg1]의 광기를 획득한다."
+    Text = "사용 후 소속 각성체가 [StateArg1]의 광기를 획득한다."
   },
   State_3277_Name = {
     Text = "<Rune_5:광화>"
@@ -10539,10 +10931,6 @@ local Text_State = readonly({
     Text = "한때 「미리암」이었던 이형은 극도의 편집증과 절망에 빠져 있다. 그녀의 마지막 망집을 깨뜨려 이 수천 년간의 광기를 종식시켜라."
   },
   State_3290_Name = {Text = "망집"},
-  State_3291_Desc = {
-    Text = "실타래제 피해를 입힐 때, 아군 팀이 임시 힘 3을 잃는다."
-  },
-  State_3291_Name = {Text = "마비"},
   State_3292_Desc = {
     Text = "광기 폭발을 발동할 때, 적이 1회 피해를 줄 때마다 해당 적에게 [Arg1]스택의 중독을 부여한다."
   },
@@ -10596,7 +10984,7 @@ local Text_State = readonly({
     Text = "영원한 응결을 부여한다."
   },
   State_3304_Desc = {
-    Text = "매 턴 마지막으로 사용한 명령 카드에 대응하는 깨어남체가 턴 종료 시 광기 15를 획득한다. 「어머니 상」을 보유 중이라면, 다른 깨어남체도 광기 5를 추가로 획득한다."
+    Text = "매 턴 마지막으로 사용한 명령 카드에 대응하는 각성체가 턴 종료 시 광기 15를 획득한다. 「어머니 상」을 보유 중이라면, 다른 각성체도 광기 5를 추가로 획득한다."
   },
   State_3305_Desc = {
     Text = "사용 후 「영감」 [StateArg1]장을 덱에 섞어 넣는다. 「영감」: 행동력 1을 획득하고, 카드 1장을 드로우하며, 유지, 소모됨."
@@ -10604,26 +10992,26 @@ local Text_State = readonly({
   State_3305_Name = {
     Text = "<Rune_17:영감>"
   },
-  State_3307_Name = {
+  State_3307_Desc = {
     Text = "(잔여: [Layer])"
   },
   State_3308_Desc = {
     Text = "턴 시작 시, 이전 턴에 남은 손패가 2장 이상이라면, 행동력 2를 획득한다."
   },
   State_3309_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3309_Name = {
     Text = "상태@테스트 장검 죽음 저항"
   },
   State_3310_Desc = {
-    Text = "이동자가 실타래드를 부여할 때, <Energy:[Energy:StateArg2]>의 광기를 획득한다."
+    Text = "이동자가 실드를 부여할 때, [Energy:StateArg2]의 광기를 획득한다."
   },
   State_3310_Name = {
     Text = "자기 봉쇄"
   },
   State_3310_WeaponDesc = {
-    Text = "이동자가 실타래드를 부여할 때, <Energy:[Energy:StateArg2]>의 광기를 획득한다."
+    Text = "이동자가 실드를 부여할 때, [Energy:StateArg2]의 광기를 획득한다."
   },
   State_3312_Desc = {
     Text = "HP를 회복할 때마다 [Arg1]의 반격을 획득하며, HP가 75%를 초과하면 추가로 [Arg2]의 반격을 획득한다."
@@ -10632,11 +11020,9 @@ local Text_State = readonly({
     Text = "턴 시작 시 이번 턴 동안 [Arg1]의 힘을 획득한다. 카드를 1장 사용할 때마다 이번 턴 동안 [Arg2]의 힘을 잃는다."
   },
   State_3314_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_3314_Name = {
-    Text = "미깨어남"
-  },
+  State_3314_Name = {Text = "미각성"},
   State_3315_Desc = {
     Text = "매 턴 첫 번째 카드를 사용한 후, 무작위 손패 2장을 해당 카드의 원본 버전 복사본으로 변환하고, 턴 종료 시 원래대로 돌아온다."
   },
@@ -10644,16 +11030,16 @@ local Text_State = readonly({
     Text = "유물 미혹의 풍령"
   },
   State_3316_Desc = {
-    Text = "턴 종료 시 실타래드가 유지된다."
+    Text = "턴 종료 시 실드가 유지된다."
   },
   State_3316_Name = {
     Text = "수호 방벽"
   },
   State_3316_WeaponDesc = {
-    Text = "턴 종료 시 실타래드가 유지된다."
+    Text = "턴 종료 시 실드가 유지된다."
   },
   State_3317_Desc = {
-    Text = "턴 종료 시 모든 실타래드를 잃는다."
+    Text = "턴 종료 시 모든 실드를 잃는다."
   },
   State_3317_Name = {
     Text = "속박: 생부"
@@ -10662,7 +11048,7 @@ local Text_State = readonly({
     Text = "상태@갈혈자의 아첨의 포옹 포식 식별자"
   },
   State_3323_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3323_Name = {
     Text = "상태@테스트 장검 광기"
@@ -10678,13 +11064,6 @@ local Text_State = readonly({
   },
   State_3325_Desc = {
     Text = "덱을 재설정할 때마다, 이번 턴 동안 [Arg1]의 힘을 획득하는 「작살」 2장과 이번 턴 동안 [Arg2]의 경계를 획득하는 「양산」 1장을 손에 넣는다."
-  },
-  State_3326_Desc = {
-    Text = "매 턴 첫 번째 능동 피해를 면역한다."
-  },
-  State_3326_Name = {Text = "견고"},
-  State_3326_WeaponDesc = {
-    Text = "매 턴 첫 번째 능동 피해를 면역한다."
   },
   State_3327_Desc = {
     Text = "몬스터가 사망하기 전의 HP"
@@ -10741,7 +11120,7 @@ local Text_State = readonly({
     Text = "공격력이 [Layer]pt 증가한다."
   },
   State_3340_Desc = {
-    Text = "광기 폭발을 발동한 후, 이번 전투 내에서 광기 폭발 피해가 [Arg1] 증가하며, 최대 5회 중첩된다. 최대 중첩 시 해당 광기 폭발을 발동한 깨어남체가 광기 100을 획득한다."
+    Text = "광기 폭발을 발동한 후, 이번 전투 내에서 광기 폭발 피해가 [Arg1] 증가하며, 최대 5회 중첩된다. 최대 중첩 시 해당 광기 폭발을 발동한 각성체가 광기 100을 획득한다."
   },
   State_3341_Desc = {
     Text = "상태@프롤로그 덱 초기화 0_1_2_1"
@@ -10837,10 +11216,10 @@ local Text_State = readonly({
     Text = "지연 촉수 피해"
   },
   State_3358_Desc = {
-    Text = "다음 턴 시작 후, [Layer]의 실타래드를 획득한다."
+    Text = "다음 턴 시작 후, [Layer]의 실드를 획득한다."
   },
   State_3358_Name = {
-    Text = "잃어버린 예술 - 실타래드"
+    Text = "잃어버린 예술 - 실드"
   },
   State_3359_Desc = {
     Text = "사용하는 카드 3장마다 해당 카드가 2회 발동한다."
@@ -10907,22 +11286,20 @@ local Text_State = readonly({
     Text = "모든 포식 효과가 무한 포식으로 변경된다."
   },
   State_3370_Desc = {
-    Text = "이번 스테이지 내에서 생성하는 실타래드가 [Layer]pt 감소한다."
+    Text = "이번 스테이지 내에서 생성하는 실드가 [Layer]pt 감소한다."
   },
   State_3370_Name = {
     Text = "영구 경계 감소"
   },
   State_3370_WeaponDesc = {
-    Text = "이번 스테이지 내에서 생성하는 실타래드가 [Layer]pt 감소한다."
+    Text = "이번 스테이지 내에서 생성하는 실드가 [Layer]pt 감소한다."
   },
   State_3372_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_3372_Name = {
-    Text = "미깨어남"
-  },
+  State_3372_Name = {Text = "미각성"},
   State_3373_Desc = {
-    Text = "실타래제 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
+    Text = "실제 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
   },
   State_3373_Name = {Text = "질식"},
   State_3373_WeaponDesc = {
@@ -10953,13 +11330,6 @@ local Text_State = readonly({
   State_3379_WeaponDesc = {
     Text = "HP가 50% 미만일 때, 사슬 파괴자가 광포해진다."
   },
-  State_3380_Desc = {
-    Text = "전투 시작 시, [혼란] 1장을 덱에 섞어 넣는다."
-  },
-  State_3380_Name = {Text = "환혹"},
-  State_3380_WeaponDesc = {
-    Text = "전투 시작 시, [혼란] 1장을 덱에 섞어 넣는다."
-  },
   State_3381_Name = {
     Text = "초차원 직업 초기화"
   },
@@ -10969,17 +11339,8 @@ local Text_State = readonly({
   State_3383_Name = {
     Text = "초차원 직업 초기화"
   },
-  State_3385_Desc = {
-    Text = "받는 능동 및 촉수 피해가 33% 감소한다."
-  },
-  State_3385_Name = {
-    Text = "거울 방패"
-  },
-  State_3385_WeaponDesc = {
-    Text = "받는 능동 및 촉수 피해가 33% 감소한다."
-  },
   State_3386_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3386_Name = {
     Text = "상태@테스트 장검 치명타"
@@ -10994,11 +11355,9 @@ local Text_State = readonly({
     Text = "<Rune_14:난폭>"
   },
   State_3389_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_3389_Name = {
-    Text = "미깨어남"
-  },
+  State_3389_Name = {Text = "미각성"},
   State_3390_Desc = {
     Text = "전투 시작 시, 모든 적에게 1턴간 허약과 취약을 부여한다."
   },
@@ -11008,14 +11367,14 @@ local Text_State = readonly({
   State_3393_Desc = {
     Text = "턴 시작 시 배아 융합이 30% 증가한다. 모든 포식 효과가 무한 포식으로 변경된다."
   },
-  State_3394_Name = {
+  State_3394_Desc = {
     Text = "<DerivativeCardKeywords_4:「영감」> 1장을 덱에 넣기"
   },
   State_3395_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 「타격」 기본 피해가 25% 증가하고, 「방어」 기본 실타래드가 25% 증가한다. 장착한 깨어남체의 「타격」 사용 시 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 획득하며, 장착한 깨어남체의 「방어」 사용 시 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg2]%>만큼의 임시 <AlertIconKeywords:경계>를 획득한다. 현재 계역이 「초차원」일 경우, 초차원 턴 진입 시 임시 <PowerIconKeywords:힘>과 임시 <AlertIconKeywords:경계>를 획득한다."
+    Text = "팀 유일: 장착한 각성체의 「타격」 기본 피해가 25% 증가하고, 「방어」 기본 실드가 25% 증가한다. 장착한 각성체의 「타격」 사용 시 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 임시 <PowerIconKeywords:힘>을 획득하며, 장착한 각성체의 「방어」 사용 시 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg2]%>만큼의 임시 <AlertIconKeywords:경계>를 획득한다. 현재 계역이 「초차원」일 경우, 초차원 턴 진입 시 임시 <PowerIconKeywords:힘>과 임시 <AlertIconKeywords:경계>를 획득한다."
   },
   State_3395_WeaponDesc = {
-    Text = "장착한 깨어남체의 「타격」 기본 피해가 25% 증가하고, 「방어」 기본 실타래드가 25% 증가한다. 장착한 깨어남체의 「타격」 사용 시 <WeaponEffect_Num:[Power:DescArg1]>의 임시 <PowerIconKeywords:힘>을 획득하며, 장착한 깨어남체의 「방어」 사용 시 <WeaponEffect_Num:[DescArg2]>의 임시 <AlertIconKeywords:경계>를 획득한다. 현재 계역이 「초차원」일 경우, 초차원 턴 진입 시 임시 <PowerIconKeywords:힘>과 임시 <AlertIconKeywords:경계>를 획득한다."
+    Text = "장착한 각성체의 「타격」 기본 피해가 25% 증가하고, 「방어」 기본 실드가 25% 증가한다. 장착한 각성체의 「타격」 사용 시 <WeaponEffect_Num:[Power:DescArg1]>의 임시 <PowerIconKeywords:힘>을 획득하며, 장착한 각성체의 「방어」 사용 시 <WeaponEffect_Num:[DescArg2]>의 임시 <AlertIconKeywords:경계>를 획득한다. 현재 계역이 「초차원」일 경우, 초차원 턴 진입 시 임시 <PowerIconKeywords:힘>과 임시 <AlertIconKeywords:경계>를 획득한다."
   },
   State_3397_Desc = {
     Text = "매 10번째 카드를 사용할 때마다, 촉수 피해가 [Arg1] 증가하며, 모든 촉수가 1회 공격한다."
@@ -11039,31 +11398,29 @@ local Text_State = readonly({
     Text = "곡괭이 루센의 강타 피해가 [Layer]% 증가한다."
   },
   State_3403_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_3403_Name = {
-    Text = "미깨어남"
+  State_3403_Name = {Text = "미각성"},
+  State_3405_Desc = {
+    Text = "모든 적의 <ExhaustionIconKeywords:힘>이 [Exhaustion:StateArg1]만큼 임시로 감소하며, 1 턴 동안 얻는 방어막과 <ExhaustionIconKeywords:힘>이 50% 감소합니다"
   },
-  State_3405_Name = {
-    Text = "전체 적의 <PowerIconKeywords:힘> [Power:StateArg1]pt 일시 감소, 1턴 동안 획득하는 실타래드와 <PowerIconKeywords:힘> 50% 감소"
+  State_3406_Desc = {
+    Text = "[Power:StateArg1] 점의 <PowerIconKeywords:힘>을 획득"
   },
-  State_3406_Name = {
-    Text = "<PowerIconKeywords:힘> [StateArg1]pt 획득"
-  },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "덱에서 카드 1장을 골라 손으로 가져오고, 해당 카드의 행동력 소모 1 감소"
   },
-  State_3408_Name = {
+  State_3408_Desc = {
     Text = "<Posse:[DescArg1]> 점의 은열에너지를 획득합니다. 이번 전투에서 「목을 자르는 일격」과 「천면환상」의 기본 데미지가 10% 증가합니다."
   },
-  State_3409_Name = {
-    Text = "깨어남체 한 명을 선택하여 광기 <Energy:[DescArg1]>pt 부여"
+  State_3409_Desc = {
+    Text = "각성체 한 명을 선택하여 광기 <Energy:[DescArg1]>pt 부여"
   },
-  State_3410_Name = {
+  State_3410_Desc = {
     Text = "이 카드 치명타율과 치명타 피해 50% 증가, 관통 피해를 입힘"
   },
-  State_3411_Name = {
-    Text = "1턴 동안 자신이 <FragileIconKeywords:손상>, <WeaknessIconKeywords:허약>, <VulnerabilityIconKeywords:취약>에 면역된다. 실타래드를 <Block:[Block:StateArg1]>pt 획득한다."
+  State_3411_Desc = {
+    Text = "1턴 동안 자신이 <FragileIconKeywords:손상>, <WeaknessIconKeywords:허약>, <VulnerabilityIconKeywords:취약>에 면역된다. 실드를 <Block:[Block:StateArg1]>pt 획득한다."
   },
   State_3412_Desc = {
     Text = "부정 상태에 면역이며, 턴 종료 또는 치명타 피격 후 1스택이 감소한다."
@@ -11084,10 +11441,10 @@ local Text_State = readonly({
     Text = "획득 시 3개의 부패 각인 중 1개를 선택하여 획득한다. 부패 각인은 일반 각인보다 강력하지만, 사용 시 카드를 소모한다."
   },
   State_3416_Desc = {
-    Text = "팀 유니크: 전투 시작 후, 장착자 방어력의 <WeaponEffect_Num:[StateArg1]%> 에 해당하는 반격 획득. <DeathResistanceIconKeywords: 죽음 저항> 발동 후, 최대 총 2중첩의 「요람」 획득: 전체 아군이 주는 방어막와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가하며, 턴 종료 시 1중첩 제거. 현재 영역이 「혈육」이면, <DeathResistanceIconKeywords: 죽음 저항> 발동 후 배아 융합 <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "팀 유니크: 전투 시작 후, 장비자의 방어력 <WeaponEffect_Num:[StateArg1]%>에 해당하는 반격을 획득합니다. <DeathResistanceIconKeywords: 죽음 저항> 발동 후, 최대 총 2층 「요람」을 획득합니다: 아군 전체가 가하는 방어막과 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가하며, 턴 종료 시 1층 제거. 현재 영역이 「혈육」일 때, <DeathResistanceIconKeywords: 죽음 저항> 발동 후 <EmbryoFusionIconKeywords:배아 융합> <WeaponEffect_Num:+[Blood:StateArg3]> ."
   },
   State_3416_WeaponDesc = {
-    Text = "전투 시작 후, <WeaponEffect_Num:[Counterattack:DescArg1]> 중첩의 반격 획득. <DeathResistanceIconKeywords: 죽음 저항> 발동 후, 최대 총 2중첩의 「요람」 획득: 전체 아군이 주는 방어막와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가하며, 턴 종료 시 1중첩 제거. 현재 영역이 「혈육」이면, <DeathResistanceIconKeywords: 죽음 저항> 발동 후 배아 융합 <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "전투 시작 후, <WeaponEffect_Num:[Counterattack:DescArg1]> 층 반격을 획득합니다. <DeathResistanceIconKeywords: 죽음 저항> 발동 후, 최대 총 2층 「요람」을 획득합니다: 아군 전체가 가하는 방어막과 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가하며, 턴 종료 시 1층 제거. 현재 영역이 「혈육」일 때, <DeathResistanceIconKeywords: 죽음 저항> 발동 후 <EmbryoFusionIconKeywords:배아 융합> <WeaponEffect_Num:+[Blood:StateArg3]> ."
   },
   State_3418_Desc = {
     Text = "턴 종료 후, 임시 힘을 잃는다."
@@ -11098,13 +11455,6 @@ local Text_State = readonly({
   State_3419_Desc = {
     Text = "획득 시 고급 또는 저주 각인이 있는 카드 3장을 표시하고, 1장을 선택하여 해당 각인을 부여한다."
   },
-  State_3420_Desc = {
-    Text = "행동할 때마다 출혈을 부여하며, 치유로 출혈 스택을 절반으로 감소시킬 수 있다."
-  },
-  State_3420_Name = {Text = "혈흔"},
-  State_3420_WeaponDesc = {
-    Text = "행동할 때마다 출혈을 부여하며, 치유로 출혈 스택을 절반으로 감소시킬 수 있다."
-  },
   State_3421_Desc = {
     Text = "턴 시작 시, 이번 턴에 [Arg1]의 힘을 획득하는 「작살」 1장을 손에 넣는다. 광기 폭발을 발동한 후, 손에 있는 모든 「작살」의 힘을 [Arg2] 증가시킨다."
   },
@@ -11112,7 +11462,7 @@ local Text_State = readonly({
     Text = "상태@장식품 무구한 묵시록"
   },
   State_3422_WeaponDesc = {
-    Text = "열쇠 지령 발동 후, [DescArg1]의 HP를 회복한다. 장착한 깨어남체의 은열쇠 충전 등급이 20을 초과할 경우, [DescArg1]의 HP를 추가로 회복한다. 동일한 효과는 중복 적용되지 않는다."
+    Text = "열쇠 지령 발동 후, [DescArg1]의 HP를 회복한다. 장착한 각성체의 은열쇠 충전 등급이 20을 초과할 경우, [DescArg1]의 HP를 추가로 회복한다. 동일한 효과는 중복 적용되지 않는다."
   },
   State_3423_Desc = {
     Text = "영역 숙련 100, 피해를 입힐 때 임시 촉수 피해를 추가로 부여한다."
@@ -11131,13 +11481,6 @@ local Text_State = readonly({
   },
   State_3425_WeaponDesc = {
     Text = "HP가 50%([StateArg1]) 미만일 때, 의도를 「궁지 생존」으로 변경한다: 손상, 허약 및 중독 상태를 제거하고, 아군 팀에 허약과 손상 99스택을 부여한다."
-  },
-  State_3429_Desc = {
-    Text = "행동할 때마다 출혈을 부여하며, 치유로 출혈 효과를 제거할 수 있다."
-  },
-  State_3429_Name = {Text = "중상"},
-  State_3429_WeaponDesc = {
-    Text = "행동할 때마다 출혈을 부여하며, 치유로 출혈 효과를 제거할 수 있다."
   },
   State_3430_Desc = {
     Text = "광기 폭발을 사용한 후, [Arg1]의 반격을 획득한다. 이번 전투 중 6번째로 발동될 경우, 반격 수치가 2배가 된다."
@@ -11158,7 +11501,7 @@ local Text_State = readonly({
     Text = "상태@일반 취약 부여 보정"
   },
   State_3436_Desc = {
-    Text = "[Layer]명의 깨어남체가 사냥당하고 있다."
+    Text = "[Layer]명의 각성체가 사냥당하고 있다."
   },
   State_3436_Name = {
     Text = "사냥당함"
@@ -11214,20 +11557,6 @@ local Text_State = readonly({
   State_3445_WeaponDesc = {
     Text = "방어력이 [Layer]% 증가한다."
   },
-  State_3446_Desc = {
-    Text = "[도화선] 5스택을 보유한다. 카드를 사용하면 스택이 1 감소한다. 스택이 0이 되면 자폭하여 공격력 × 2.5의 피해를 준다."
-  },
-  State_3446_Name = {Text = "폭탄"},
-  State_3446_WeaponDesc = {
-    Text = "[도화선] 5스택을 보유한다. 카드를 사용하면 스택이 1 감소한다. 스택이 0이 되면 자폭하여 공격력 × 2.5의 피해를 준다."
-  },
-  State_3447_Desc = {
-    Text = "[도화선] 5스택을 보유한다. 카드를 사용하면 스택이 1 감소한다. 스택이 0이 되면 자폭하여 공격력 × 2.5의 피해를 준다."
-  },
-  State_3447_Name = {Text = "폭탄"},
-  State_3447_WeaponDesc = {
-    Text = "[도화선] 5스택을 보유한다. 카드를 사용하면 스택이 1 감소한다. 스택이 0이 되면 자폭하여 공격력 × 2.5의 피해를 준다."
-  },
   State_3448_Desc = {
     Text = "매 턴 종료 후, 모든 촉수를 발동한다."
   },
@@ -11254,15 +11583,6 @@ local Text_State = readonly({
   },
   State_3450_WeaponDesc = {
     Text = "받는 피해 99% 감소, 피해를 받은 후 1스택 감소."
-  },
-  State_3451_Desc = {
-    Text = "사망 시 모든 깨어남체가 광기 10을 획득한다."
-  },
-  State_3451_Name = {
-    Text = "죽음의 은빛 비늘"
-  },
-  State_3451_WeaponDesc = {
-    Text = "사망 시 모든 깨어남체가 광기 10을 획득한다."
   },
   State_3452_Desc = {
     Text = "카드를 사용할 때마다 [StateArg1]의 피해를 받고 1스택을 제거한다. 턴 종료 시에도 남아 있을 경우, 「바다 속의 존재」를 부화시키며, 스택 1당 HP가 10%씩 증가한다."
@@ -11292,7 +11612,7 @@ local Text_State = readonly({
     Text = "취약 면역"
   },
   State_3458_Desc = {
-    Text = "[타격]과 [방어]를 사용한 후, 해당 깨어남체가 광기 35를 획득한다. 단, 해당 카드들의 행동력 소모가 1 증가한다."
+    Text = "[타격]과 [방어]를 사용한 후, 해당 각성체가 광기 35를 획득한다. 단, 해당 카드들의 행동력 소모가 1 증가한다."
   },
   State_3459_Desc = {
     Text = "이번 전투 내에서 광기 폭발이 주는 피해가 [Layer]pt 증가한다."
@@ -11322,7 +11642,7 @@ local Text_State = readonly({
     Text = "해당 카드는 전투에서 가지고 나갈 수 있으며, 스테이지 내에서 유효하다."
   },
   State_3466_Desc = {
-    Text = "획득 시 깨어남체 1명을 선택하여 깨어남시키면, 해당 깨어남체의 깨어남 카드 행동력 소모가 영구적으로 1 감소한다."
+    Text = "획득 시 각성체 1명을 선택하여 각성시키면, 해당 각성체의 각성 카드 행동력 소모가 영구적으로 1 감소한다."
   },
   State_34671_Desc = {
     Text = "사용 후 손으로 되돌아온다."
@@ -11418,13 +11738,13 @@ local Text_State = readonly({
     Text = "상태@장식품 표준 비밀 계약"
   },
   State_3479_Desc = {
-    Text = "검은 인장 1을 소모할 때마다 모든 깨어남체가 광기 1을 획득한다."
+    Text = "검은 인장 1을 소모할 때마다 모든 각성체가 광기 1을 획득한다."
   },
   State_3479_Name = {
     Text = "유물 역생화"
   },
   State_3479_WeaponDesc = {
-    Text = "검은 인장 1을 소모할 때마다 모든 깨어남체가 광기 1을 획득한다."
+    Text = "검은 인장 1을 소모할 때마다 모든 각성체가 광기 1을 획득한다."
   },
   State_3480_Desc = {
     Text = "턴 종료 시까지, HP가 0으로 떨어지지 않는다."
@@ -11443,19 +11763,6 @@ local Text_State = readonly({
   },
   State_3482_Desc = {
     Text = "부여하는 취약 효과가 25% 증가한다. 매 3턴마다 모든 적에게 취약을 1스택 추가한다."
-  },
-  State_3483_Desc = {
-    Text = "행동할 때마다 출혈을 부여하며, 치유로 출혈 효과를 제거할 수 있다."
-  },
-  State_3483_Name = {Text = "중상"},
-  State_3483_WeaponDesc = {
-    Text = "행동할 때마다 출혈을 부여하며, 치유로 출혈 효과를 제거할 수 있다."
-  },
-  State_3484_Desc = {
-    Text = "실타래제 피해를 입힐 때, 힘을 획득한다."
-  },
-  State_3484_Name = {
-    Text = "「혼란한 인격」"
   },
   State_3485_Desc = {
     Text = "상태@등불 의식 발동"
@@ -11487,17 +11794,6 @@ local Text_State = readonly({
   State_3490_Name = {
     Text = "재기생됨"
   },
-  State_3492_Desc = {
-    Text = "매 짝수 턴에 아군 팀의 힘이 [Layer] 감소한다."
-  },
-  State_3492_Name = {Text = "힘 해제"},
-  State_3495_Desc = {
-    Text = "행동할 때마다 [Layer]스택의 출혈을 부여한다."
-  },
-  State_3495_Name = {Text = "중상"},
-  State_3495_WeaponDesc = {
-    Text = "행동할 때마다 [Layer]스택의 출혈을 부여하며, 치유로 출혈 효과를 제거할 수 있다."
-  },
   State_34964_Desc = {
     Text = "턴 시작 후, 최대 HP의 10%만큼 <PainWord:인내>를 획득한다."
   },
@@ -11511,22 +11807,22 @@ local Text_State = readonly({
     Text = "턴 종료 시 손 또는 초차원 공간에 있으면 강화된다."
   },
   State_3497_Desc = {
-    Text = "팀이 서로 다른 직업의 깨어남체로 구성될 때, 팀의 HP와 모든 깨어남체의 공격력과 방어력이 200% 증가한다."
+    Text = "팀이 서로 다른 직업의 각성체로 구성될 때, 팀의 HP와 모든 각성체의 공격력과 방어력이 200% 증가한다."
   },
   State_3497_Name = {
     Text = "믹스 매치 보너스"
   },
   State_3497_WeaponDesc = {
-    Text = "팀이 서로 다른 직업의 깨어남체로 구성될 때, 팀의 HP와 모든 깨어남체의 공격력과 방어력이 200% 증가한다."
+    Text = "팀이 서로 다른 직업의 각성체로 구성될 때, 팀의 HP와 모든 각성체의 공격력과 방어력이 200% 증가한다."
   },
   State_3499_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 생성하는 광기가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 생성하는 광기가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다."
   },
   State_3499_WeaponDesc = {
-    Text = "장착한 깨어남체가 생성하는 광기가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다."
+    Text = "장착한 각성체가 생성하는 광기가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 광기 폭발을 발동한 후, <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다."
   },
   State_3502_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3502_Name = {
     Text = "상태@테스트 단검 광기"
@@ -11544,22 +11840,22 @@ local Text_State = readonly({
     Text = "장식품 유기 형태"
   },
   State_3507_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 이번 턴 내에서 자신의 실타래드와 치유 강효가 2배로 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 이번 턴 내에서 자신의 실드와 치유 강효가 2배로 증가한다."
   },
   State_3508_Name = {
     Text = "장식품 소녀의 번데기"
   },
   State_3508_WeaponDesc = {
-    Text = "전투 시작 후, 장착한 깨어남체의 직업이 혼돈일 경우 공격력이 25% 증가한다."
+    Text = "전투 시작 후, 장착한 각성체의 직업이 혼돈일 경우 공격력이 25% 증가한다."
   },
   State_3510_Desc = {
-    Text = "깨어남체가 생성하는 실타래드가 [Layer]pt 증가한다."
+    Text = "각성체가 생성하는 실드가 [Layer]pt 증가한다."
   },
   State_3510_Name = {
     Text = "<AlertColour:경계>"
   },
   State_3511_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3511_Name = {
     Text = "상태@테스트 장검 행운"
@@ -11586,11 +11882,9 @@ local Text_State = readonly({
     Text = "시령추「입미」"
   },
   State_3515_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_3515_Name = {
-    Text = "미깨어남"
-  },
+  State_3515_Name = {Text = "미각성"},
   State_35161_Name = {
     Text = "시령추「축적」"
   },
@@ -11613,7 +11907,7 @@ local Text_State = readonly({
     Text = "초차원 턴이 아니더라도 매 턴마다 한 번씩 도약 효과를 발동할 수 있다."
   },
   State_3520_Desc = {
-    Text = "전투 시작 시, 깨어남체 1명을 선택하여 광기 50을 부여한다."
+    Text = "전투 시작 시, 각성체 1명을 선택하여 광기 50을 부여한다."
   },
   State_35228_Name = {
     Text = "시령추「축적」"
@@ -11622,10 +11916,10 @@ local Text_State = readonly({
     Text = "상태@유물 작살 카운터"
   },
   State_35238_Desc = {
-    Text = "팀 유일: 장착자가 생성한 방패와 중독이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 죽음 저항이 발동될 때마다 모든 깨어남체가 <WeaponEffect_Num:[StateArg2]%>의 임시 크리티컬 확률과 크리티컬 피해를 부여받는다."
+    Text = "팀 유니크: 장비자가 생성한 방어막과 중독이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 죽음 저항이 발동될 때마다 모든 각성체가 <WeaponEffect_Num:[StateArg2]%>의 임시 크리티컬 확률과 치명타 피해를 획득합니다."
   },
   State_35238_WeaponDesc = {
-    Text = "장착자의 방어막과 중독이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 사망 저항이 발동할 때마다 모든 웨이크업 바디는 <WeaponEffect_Num:[StateArg2]%>의 임시 크리티컬 확률과 크리티컬 데미지를 획득합니다."
+    Text = "장비자의 방어막과 중독이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 죽음 저항이 발동될 때마다 모든 각성체가 <WeaponEffect_Num:[StateArg2]%>의 임시 크리티컬 확률과 치명타 피해를 획득합니다."
   },
   State_3523_Desc = {
     Text = "사용 후 전체 적에게 [StateArg1]턴간 허약을 부여한다."
@@ -11642,15 +11936,6 @@ local Text_State = readonly({
   State_3524_WeaponDesc = {
     Text = "받는 피해가 [Layer]pt 증가한다."
   },
-  State_3525_Desc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다, 그들에게 [속박] 2스택을 부여한다."
-  },
-  State_3525_Name = {
-    Text = "「동구 특공」"
-  },
-  State_3525_WeaponDesc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다, 그들에게 [속박] 2스택을 부여한다."
-  },
   State_35264_Desc = {
     Text = "이번 턴에 카드를 1장 사용할 때마다 「기술사」가 환영 1스택을 획득한다."
   },
@@ -11661,10 +11946,10 @@ local Text_State = readonly({
     Text = "카시아의 마법 방어"
   },
   State_3527_Desc = {
-    Text = "매 턴 첫 번째 명령 카드에 대응하는 깨어남체가 턴 종료 시 광기 15를 획득한다. 「헌신 정신」을 동시에 보유하고 있으면, 다른 깨어남체도 광기 5를 획득한다."
+    Text = "매 턴 첫 번째 명령 카드에 대응하는 각성체가 턴 종료 시 광기 15를 획득한다. 「헌신 정신」을 동시에 보유하고 있으면, 다른 각성체도 광기 5를 획득한다."
   },
   State_3528_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3528_Name = {
     Text = "상태@테스트 레이저포 계역"
@@ -11685,10 +11970,10 @@ local Text_State = readonly({
     Text = "상태@행운의 탐정 올인 표식 8"
   },
   State_3531_Desc = {
-    Text = "팀 유일: 전투 시작 시 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 다른 깨어남체가 광기 폭발을 발동할 때마다, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 현재 계역이 「심해」일 경우, 장착한 깨어남체가 광기 폭발을 발동한 후, 공격력의 <WeaponEffect_Num:[StateArg3]%>만큼 촉수 피해를 획득한다."
+    Text = "팀 유일: 전투 시작 시 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 다른 각성체가 광기 폭발을 발동할 때마다, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 현재 계역이 「심해」일 경우, 장착한 각성체가 광기 폭발을 발동한 후, 공격력의 <WeaponEffect_Num:[StateArg3]%>만큼 촉수 피해를 획득한다."
   },
   State_3531_WeaponDesc = {
-    Text = "전투 시작 시 장착한 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 다른 깨어남체가 광기 폭발을 발동할 때마다, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 현재 계역이 「심해」일 경우, 장착한 깨어남체가 광기 폭발을 발동한 후, 촉수 피해가 <WeaponEffect_Num:+[DescArg1]> 증가한다."
+    Text = "전투 시작 시 장착한 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 다른 각성체가 광기 폭발을 발동할 때마다, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 현재 계역이 「심해」일 경우, 장착한 각성체가 광기 폭발을 발동한 후, 촉수 피해가 <WeaponEffect_Num:+[DescArg1]> 증가한다."
   },
   State_3532_Desc = {
     Text = "턴 시작 시 [StateArg1]의 행동력을 획득한다."
@@ -11714,17 +11999,17 @@ local Text_State = readonly({
   State_3535_WeaponDesc = {
     Text = "카드의 행동력 소모가 [Layer]pt 증가한다."
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "보스전에서 3회 사용 가능"
   },
   State_3537_Desc = {
-    Text = "「순진한 답례」를 획득하면 각인을 1회 수행할 수 있다."
+    Text = "「순진한 답례」 획득 시 각인을 1회 진행할 수 있다."
   },
   State_3537_Name = {
     Text = "상태@장1_공명4"
   },
   State_3537_WeaponDesc = {
-    Text = "「순진한 답례」를 획득하면 각인을 1회 수행할 수 있다."
+    Text = "「순진한 답례」 획득 시 각인을 1회 진행할 수 있다."
   },
   State_3538_Desc = {
     Text = "「순진한 답례」 사용 시 광기 획득량이 증가한다."
@@ -11771,24 +12056,6 @@ local Text_State = readonly({
   State_3545_WeaponDesc = {
     Text = "카드를 1장 사용할 때마다 [StateArg1]%의 죽음 저항을 획득한다. 죽음 저항을 획득할 때, [StateArg2]의 HP를 회복한다."
   },
-  State_3546_Desc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다, 그들에게 [속박] [Layer]스택을 부여한다."
-  },
-  State_3546_Name = {
-    Text = "「동구 특공」"
-  },
-  State_3546_WeaponDesc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다, 그들에게 [속박] [Layer]스택을 부여한다."
-  },
-  State_3547_Desc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다, 그들에게 [속박] [Layer]스택을 부여한다."
-  },
-  State_3547_Name = {
-    Text = "「동구 특공」"
-  },
-  State_3547_WeaponDesc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다, 그들에게 [속박] [Layer]스택을 부여한다."
-  },
   State_3548_Desc = {
     Text = "뽑았을 때 자신에게 1턴간 허약을 부여한다. 사용 시 모든 적에게 1턴간 허약을 부여한다. 판매 불가."
   },
@@ -11802,7 +12069,7 @@ local Text_State = readonly({
     Text = "상태@장식품 황야의 늑대"
   },
   State_3549_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 10% 증가한다. 장착한 깨어남체의 피해 강효가 20%를 초과할 경우, 기본 피해가 추가로 10% 증가한다."
+    Text = "장착한 각성체가 주는 기본 피해가 10% 증가한다. 장착한 각성체의 피해 강효가 20%를 초과할 경우, 기본 피해가 추가로 10% 증가한다."
   },
   State_35503_Name = {
     Text = "시령추「만연」"
@@ -11829,13 +12096,13 @@ local Text_State = readonly({
     Text = "상태@환몽 은열쇠: 치명타 치유"
   },
   State_3554_Desc = {
-    Text = "실타래드와 치유 효과가 [Layer]% 증가한다."
+    Text = "실드와 치유 효과가 [Layer]% 증가한다."
   },
   State_3554_Name = {
-    Text = "실타래드 및 치유 강효"
+    Text = "실드 및 치유 강효"
   },
   State_3554_WeaponDesc = {
-    Text = "실타래드와 치유 효과가 [Layer]% 증가한다."
+    Text = "실드와 치유 효과가 [Layer]% 증가한다."
   },
   State_3555_Desc = {
     Text = "획득 시 죽음 저항 100%를 획득한다. 죽음 저항이 발동된 후, 이번 전투에서 매 턴 시작 시 [Arg1]의 HP를 회복한다."
@@ -11856,22 +12123,16 @@ local Text_State = readonly({
     Text = "날카로운 발톱"
   },
   State_3559_WeaponDesc = {
-    Text = "실타래제 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
+    Text = "실제 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
   },
   State_3561_Name = {
     Text = "상태@환몽 은열쇠: 난무 카운터"
   },
-  State_3562_Desc = {
-    Text = "사망 후, 다른 아군의 힘이 [Layer] 증가한다."
-  },
-  State_3562_Name = {
-    Text = "죽음의 속삭임"
-  },
   State_35635_Name = {
-    Text = "상태@깨어남체 카시아 공중 물체 획득 발동 가능"
+    Text = "상태@각성체 카시아 공중 물체 획득 발동 가능"
   },
   State_35636_Name = {
-    Text = "상태@깨어남체 카시아 공중 물체 획득 추가"
+    Text = "상태@각성체 카시아 공중 물체 획득 추가"
   },
   State_3563_Desc = {
     Text = "방어되지 않은 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
@@ -11880,7 +12141,7 @@ local Text_State = readonly({
     Text = "예리한 칼날"
   },
   State_3563_WeaponDesc = {
-    Text = "실타래제 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
+    Text = "실제 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
   },
   State_35645_Desc = {
     Text = "이번 턴의 드로우 수가 [Layer] 감소한다."
@@ -11901,13 +12162,13 @@ local Text_State = readonly({
     Text = "<Rune_15_High:고급 폭발>"
   },
   State_3565_Desc = {
-    Text = "조각사가 실타래드를 부여할 때, 촉수 피해가 [StateArg1] 증가한다."
+    Text = "조각사가 실드를 부여할 때, 촉수 피해가 [StateArg1] 증가한다."
   },
   State_3565_Name = {
     Text = "무아의 경지"
   },
   State_3565_WeaponDesc = {
-    Text = "조각사가 실타래드를 부여할 때, 촉수 피해가 [StateArg1] 증가한다."
+    Text = "조각사가 실드를 부여할 때, 촉수 피해가 [StateArg1] 증가한다."
   },
   State_3566_Desc = {
     Text = "턴 시작 시 임시 힘 3을 획득한다. [광기 폭발]이 이 임시 힘을 2배로 증가시키며, 최대 2회 중첩된다."
@@ -11916,7 +12177,7 @@ local Text_State = readonly({
     Text = "유물 괴뱀 허물"
   },
   State_3567_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3567_Name = {
     Text = "상태@테스트 레이저포 치명타"
@@ -11928,7 +12189,7 @@ local Text_State = readonly({
     Text = "공포의 광기"
   },
   State_35685_Desc = {
-    Text = "본원 강림 발동 시, 적의 임시 힘을 감소시킨다."
+    Text = "본원 강림 발동 시, 적의 임시 힘을 감소시킨다. 예비"
   },
   State_35685_Name = {
     Text = "공포의 광기"
@@ -11942,18 +12203,11 @@ local Text_State = readonly({
   State_3568_WeaponDesc = {
     Text = "라모나가 피해를 줄 때, [StateArg1]의 행동력을 획득한다."
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "다음 턴 시작 시 드로우 수 +2"
   },
   State_3571_Name = {
     Text = "임시 허약 면역"
-  },
-  State_3572_Desc = {
-    Text = "그가 소환한 몬스터의 피해가 2배로 증가한다."
-  },
-  State_3572_Name = {Text = "지휘관"},
-  State_3572_WeaponDesc = {
-    Text = "그가 소환한 몬스터의 피해가 2배로 증가한다."
   },
   State_3573_Desc = {
     Text = "매 턴 처음 받는 피해가 5배로 증가한다."
@@ -11963,19 +12217,19 @@ local Text_State = readonly({
     Text = "매 턴 처음 받는 피해가 2배로 증가한다."
   },
   State_3574_Desc = {
-    Text = "동일한 깨어남체의 카드를 연속으로 사용할 때마다, 해당 깨어남체가 광기 10을 획득한다."
+    Text = "동일한 각성체의 카드를 연속으로 사용할 때마다, 해당 각성체가 광기 10을 획득한다."
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "은열쇠 에너지 300pt 획득"
   },
-  State_35769_Name = {
+  State_35769_Desc = {
     Text = "행동력 1pt 획득"
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "자신의 <IntoxicationIconKeywords:중독>, 봉인, <SlowIconKeywords:둔화> 상태 해제"
   },
-  State_35771_Name = {
-    Text = "최대 HP의 [DescArg1]%(<Block:[DescArg2]>) 실타래드 획득"
+  State_35771_Desc = {
+    Text = "최대 HP의 [DescArg1]%(<Block:[DescArg2]>) 실드 획득"
   },
   State_35772_Name = {
     Text = "보스전에서 추가로 [StateArg1]회 사용 가능"
@@ -12011,7 +12265,7 @@ local Text_State = readonly({
     Text = "망상의 계승자"
   },
   State_35819_Desc = {
-    Text = "턴 종료 시 머피가 광기 5를 획득한다. 열쇠 지령 발동 후, 최대 HP의 2%만큼 <SacrificeKeyWord:희생>을 제거한다."
+    Text = "턴 종료 시 머피가 광기를 5pt 획득한다. 열쇠 지령 발동 후, 최대 HP의 2%에 해당하는 <SacrificeKeyWord:헌제>를 제거한다."
   },
   State_35819_Name = {
     Text = "홍차와 케이크"
@@ -12023,16 +12277,16 @@ local Text_State = readonly({
     Text = "상태@붉은 부인 권력의 원무 카운트"
   },
   State_3582_Desc = {
-    Text = "초차원 턴이 아니더라도 매 턴마다 한 번의 도약 효과를 발동할 수 있다. 발동 시 해당 깨어남체의 카드 1장을 드로우한다."
+    Text = "초차원 턴이 아니더라도 매 턴마다 한 번의 도약 효과를 발동할 수 있다. 발동 시 해당 각성체의 카드 1장을 드로우한다."
   },
   State_3582_Name = {
     Text = "이화된 공간 왜곡기"
   },
   State_3582_WeaponDesc = {
-    Text = "초차원 턴이 아니더라도 매 턴마다 한 번의 도약 효과를 발동할 수 있다. 발동 시 해당 깨어남체의 카드 1장을 드로우한다."
+    Text = "초차원 턴이 아니더라도 매 턴마다 한 번의 도약 효과를 발동할 수 있다. 발동 시 해당 각성체의 카드 1장을 드로우한다."
   },
   State_3584_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3584_Name = {
     Text = "상태@테스트 단검 계역"
@@ -12080,13 +12334,10 @@ local Text_State = readonly({
     Text = "촉수가 주는 피해량이 증가한다."
   },
   State_3593_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 <IntoxicationIconKeywords:중독>이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 「타격」이 대상 적에게 공격력의 <WeaponEffect_Num:[StateArg2]%>만큼 <IntoxicationIconKeywords:중독>을 부여한다. 이 효과는 매 턴 최대 3회 발동된다."
+    Text = "팀 유일: 장착한 각성체가 주는 <IntoxicationIconKeywords:중독>이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 「타격」이 대상 적에게 공격력의 <WeaponEffect_Num:[StateArg2]%>만큼 <IntoxicationIconKeywords:중독>을 부여한다. 이 효과는 매 턴 최대 3회 발동된다."
   },
   State_3593_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 <IntoxicationIconKeywords:중독>이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 「타격」이 대상 적에게 <WeaponEffect_Num:[Poison:DescArg1]>스택의 <IntoxicationIconKeywords:중독>을 부여한다. 이 효과는 매 턴 최대 3회 발동된다."
-  },
-  State_3596_Name = {
-    Text = "잔여 은심"
+    Text = "장착한 각성체가 주는 <IntoxicationIconKeywords:중독>이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 「타격」이 대상 적에게 <WeaponEffect_Num:[Poison:DescArg1]>스택의 <IntoxicationIconKeywords:중독>을 부여한다. 이 효과는 매 턴 최대 3회 발동된다."
   },
   State_35970_Desc = {
     Text = "사망 후, 플레이어에게 1턴간 <VulnerabilityIconKeywords:취약>을 부여한다."
@@ -12095,38 +12346,29 @@ local Text_State = readonly({
     Text = "조기 사망"
   },
   State_35971_Desc = {
-    Text = "등장 시, 최대 HP의 50%에 해당하는 실타래드를 획득한다."
+    Text = "등장 시, 최대 HP의 50%에 해당하는 실드를 획득한다."
   },
   State_35971_Name = {
     Text = "알껍데기"
   },
-  State_3597_Name = {
-    Text = "잔여 은심"
-  },
-  State_3598_Name = {
-    Text = "잔여 은심"
-  },
   State_3599_Desc = {
-    Text = "실타래제 행동력 소모가 4 이상인 카드를 1장 사용할 때, 다른 손패의 행동력 소모가 1 감소한다."
+    Text = "실제 행동력 소모가 4 이상인 카드를 1장 사용할 때, 다른 손패의 행동력 소모가 1 감소한다."
   },
   State_36006_Desc = {
     Text = "사망 후 원래 위치에 「잠의 자식」이 생성된다."
   },
   State_36006_Name = {Text = "화신"},
-  State_3600_Name = {
-    Text = "잔여 은심"
-  },
   State_36013_Desc = {
-    Text = "이 상태는 <SacrificeKeyWord:희생>으로 간주되며, 다음 턴 시작 시 [Layer]스택의 <SacrificeKeyWord:희생> 상태를 획득한다."
+    Text = "해당 상태는 <SacrificeKeyWord:헌제>로 간주되며, 다음 턴 시작 시 <SacrificeKeyWord:헌제> 상태를 [Layer]스택 획득한다."
   },
   State_36013_Name = {
-    Text = "<BlueKeyWord:지연 희생>"
+    Text = "<BlueKeyWord:지연 헌제>"
   },
   State_36014_Desc = {
-    Text = "턴 종료 시 [Layer]pt의 피해를 받고 <SacrificeKeyWord:희생> 스택의 50%를 제거한다."
+    Text = "턴 종료 시 피해를 [Layer]pt 받고 <SacrificeKeyWord:헌제> 스택 수의 50%가 감소한다."
   },
   State_36014_Name = {
-    Text = "<BlueKeyWord:희생>"
+    Text = "<BlueKeyWord:헌제>"
   },
   State_3601_Name = {
     Text = "상태@환몽 은열쇠: 윤무 카운터"
@@ -12143,28 +12385,28 @@ local Text_State = readonly({
     Text = "사망 후 다른 아군이 존재할 경우, 「잠의 자식」을 생성한다."
   },
   State_36024_Name = {Text = "화신"},
-  State_3603_Name = {
+  State_3603_Desc = {
     Text = "보스전에서 2회 사용 가능하며 첫 사용 후 손으로 돌아옴"
   },
   State_3604_Desc = {
-    Text = "팀이 서로 다른 직업의 깨어남체로 구성될 때, 팀의 HP와 모든 깨어남체의 공격력과 방어력이 200% 증가한다."
+    Text = "팀이 서로 다른 직업의 각성체로 구성될 때, 팀의 HP와 모든 각성체의 공격력과 방어력이 200% 증가한다."
   },
   State_3604_Name = {
     Text = "상태@믹스 매치 보너스"
   },
   State_3604_WeaponDesc = {
-    Text = "팀이 서로 다른 직업의 깨어남체로 구성될 때, 팀의 HP와 모든 깨어남체의 공격력과 방어력이 200% 증가한다."
+    Text = "팀이 서로 다른 직업의 각성체로 구성될 때, 팀의 HP와 모든 각성체의 공격력과 방어력이 200% 증가한다."
   },
   State_3607_Desc = {
-    Text = "사용 후 이번 전투에서 해당 깨어남체가 특수한 능력 향상을 획득한다. 영지 깨어남을 반복해서 사용해도 중첩되지 않는다."
+    Text = "사용 후 이번 전투에서 해당 각성체가 특수한 능력 향상을 획득한다. 영지 각성을 반복해서 사용해도 중첩되지 않는다."
   },
   State_3607_Name = {
-    Text = "<ExaltIconKeywords:영지 깨어남>"
+    Text = "<ExaltIconKeywords:영지 각성>"
   },
   State_3607_WeaponDesc = {
-    Text = "영지 깨어남은 사용 후 이번 전투에서 해당 깨어남체가 특수한 능력 향상을 획득할 수 있다. 단, 반복해서 사용한 영지 깨어남은 중첩되어 발동되지 않는다."
+    Text = "영지 각성은 사용 후 이번 전투에서 해당 각성체가 특수한 능력 향상을 획득할 수 있다. 단, 반복해서 사용한 영지 각성은 중첩되어 발동되지 않는다."
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "전체 아군이 [StateArg1]pt 광기 획득"
   },
   State_36092_Desc = {
@@ -12183,7 +12425,7 @@ local Text_State = readonly({
   State_36094_Name = {
     Text = "영각 숙주"
   },
-  State_3609_Name = {
+  State_3609_Desc = {
     Text = "보스전에서 2회 사용 가능하며, 첫 사용 후 손으로 돌아오고, 다시 뽑은 카드의 이번 턴 행동력 소모 1 감소"
   },
   State_36111_Desc = {
@@ -12216,8 +12458,8 @@ local Text_State = readonly({
   State_3612_WeaponDesc = {
     Text = "상태@프롤로그 몬스터 패시브13"
   },
-  State_36136_Name = {
-    Text = "손에 있는 동안, 다른 카드를 1장 사용할 때마다 [StateArg1] 포인트의 <FixedDamage:순수 피해>를 받습니다."
+  State_36136_Desc = {
+    Text = "손패에 있을 때 다른 카드를 1장 사용할 때마다 [StateArg1]의 <FixedDamage:순수 피해>를 받는다"
   },
   State_3613_Desc = {
     Text = "상태@프롤로그 몬스터 패시브10"
@@ -12261,10 +12503,10 @@ local Text_State = readonly({
   State_3616_WeaponDesc = {
     Text = "상태@프롤로그 몬스터 패시브14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "보스전에서 [DescArg1]회 사용 가능"
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "(잔여 횟수: [Layer])"
   },
   State_3617_Desc = {
@@ -12276,15 +12518,8 @@ local Text_State = readonly({
   State_3617_WeaponDesc = {
     Text = "상태@프롤로그 몬스터 패시브15"
   },
-  State_36182_Name = {
-    Text = "최대 HP의 [DescArg1]%(<Block:[DescArg2]>) 실타래드 및 동일한 양의 HP 회복, 실타래드는 잃은 HP에 비례하여 증가"
-  },
-  State_3618_Desc = {
-    Text = "실타래제 피해를 받을 때 실타래드를 획득한다."
-  },
-  State_3618_Name = {Text = "버퍼"},
-  State_3618_WeaponDesc = {
-    Text = "실타래제 피해를 받을 때 실타래드를 획득한다."
+  State_36182_Desc = {
+    Text = "최대 HP의 [DescArg1]%(<Block:[DescArg2]>) 실드 및 동일한 양의 HP 회복, 실드는 잃은 HP에 비례하여 증가"
   },
   State_36196_Desc = {
     Text = "로탄의 「타격」 피해가 30% 증가한다."
@@ -12320,7 +12555,7 @@ local Text_State = readonly({
     Text = "사냥의 표식"
   },
   State_36242_Desc = {
-    Text = "전투 시작 후 [StateArg1]의 실타래드를 획득한다. HP를 잃으면, 「성아」가 깊은 잠에서 깨어나 울기 시작한다."
+    Text = "전투 시작 후 [StateArg1]의 실드를 획득한다. HP를 잃으면, 「성아」가 깊은 잠에서 깨어나 울기 시작한다."
   },
   State_36242_Name = {Text = "숙면"},
   State_3624_Desc = {
@@ -12330,7 +12565,7 @@ local Text_State = readonly({
     Text = "상태@지자 공세 추진 힘 감소"
   },
   State_3625_Desc = {
-    Text = "실타래드를 보유하고 있을 때 주는 피해가 [Arg1] 증가한다. 실타래드가 현재 HP보다 높을 때 주는 피해가 추가로 [Arg2] 증가한다."
+    Text = "실드를 보유하고 있을 때 주는 피해가 [Arg1] 증가한다. 실드가 현재 HP보다 높을 때 주는 피해가 추가로 [Arg2] 증가한다."
   },
   State_36263_Desc = {
     Text = "더 이상 피해를 받지 않으며, 「수태의 씨앗」 발동을 준비한다."
@@ -12339,10 +12574,10 @@ local Text_State = readonly({
   State_3628_Name = {
     Text = "상태@사용 후 방어 붕괴"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "카드 2장 뽑음"
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "전체 적에게 <VulnerabilityIconKeywords:취약>을 2스택 부여한다."
   },
   State_36315_Desc = {
@@ -12351,10 +12586,10 @@ local Text_State = readonly({
   State_36315_Name = {
     Text = "신의 은총"
   },
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "행동력 2pt 획득"
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "광기 <Energy:[DescArg1]>pt 획득"
   },
   State_36332_Desc = {
@@ -12369,7 +12604,7 @@ local Text_State = readonly({
   State_36334_Name = {
     Text = "레무리아의 부름"
   },
-  State_3633_Name = {
+  State_3633_Desc = {
     Text = "전체 적에게 <WeaknessIconKeywords:허약> 2스택 부여"
   },
   State_36346_Desc = {
@@ -12378,11 +12613,11 @@ local Text_State = readonly({
   State_36346_Name = {
     Text = "수태의 씨앗"
   },
-  State_3634_Name = {
+  State_3634_Desc = {
     Text = "<DerivativeCardKeywords_4:「영감」> 2장을 덱에 넣기"
   },
-  State_3635_Name = {
-    Text = "다른 깨어남체가 광기 <Energy:[DescArg1]>pt 획득"
+  State_3635_Desc = {
+    Text = "다른 각성체가 광기 <Energy:[DescArg1]>pt 획득"
   },
   State_36360_Desc = {
     Text = "턴 시작 후 [DescArg1]% 확률로 촉수 집결 1스택을 획득한다. 100%를 초과할 경우 여러 스택을 획득할 수 있다."
@@ -12449,19 +12684,19 @@ local Text_State = readonly({
     Text = "상태@유물 아르카나 기록 카운터"
   },
   State_3648_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 HP 회복 효과가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 턴 시작 시, 이전 턴에 잃은 HP의 <WeaponEffect_Num:[StateArg1]%>만큼 임시 <PowerIconKeywords:힘>과 실타래드를 획득한다."
+    Text = "팀 유일: 장착한 각성체의 HP 회복 효과가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 턴 시작 시, 이전 턴에 잃은 HP의 <WeaponEffect_Num:[StateArg1]%>만큼 임시 <PowerIconKeywords:힘>과 실드를 획득한다."
   },
   State_3648_WeaponDesc = {
-    Text = "장착한 깨어남체의 HP 회복 효과가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 턴 시작 시, 이전 턴에 잃은 HP의 <WeaponEffect_Num:[StateArg1]%>만큼 임시 <PowerIconKeywords:힘>과 실타래드를 획득한다."
+    Text = "장착한 각성체의 HP 회복 효과가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 턴 시작 시, 이전 턴에 잃은 HP의 <WeaponEffect_Num:[StateArg1]%>만큼 임시 <PowerIconKeywords:힘>과 실드를 획득한다."
   },
   State_3649_Desc = {
-    Text = "팀에 있는 [초차원] 직업 깨어남체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
+    Text = "팀에 있는 [초차원] 직업 각성체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
   },
   State_3649_Name = {
     Text = "초차원 보너스"
   },
   State_3649_WeaponDesc = {
-    Text = "팀에 있는 [초차원] 직업 깨어남체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
+    Text = "팀에 있는 [초차원] 직업 각성체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
   },
   State_3651_Desc = {
     Text = "사용 전에 카드의 행동력 변경"
@@ -12494,11 +12729,9 @@ local Text_State = readonly({
     Text = "다음 턴 시작 전까지 HP를 잃지 않으면, 다음 턴의 치명타율이 [StateArg1]% 증가한다."
   },
   State_3656_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_3656_Name = {
-    Text = "미깨어남"
-  },
+  State_3656_Name = {Text = "미각성"},
   State_3658_Desc = {
     Text = "손패의 마지막 1장을 사용할 때, 카드 2장을 드로우한다. 매 턴 최대 2회 발동할 수 있다."
   },
@@ -12509,13 +12742,13 @@ local Text_State = readonly({
     Text = "상태@장식품 데우스 엑스 마키나 카운터"
   },
   State_3661_Desc = {
-    Text = "실타래제 피해를 받으면 깊은 융식 스택이 증가한다."
+    Text = "실제 피해를 받으면 깊은 융식 스택이 증가한다."
   },
   State_3661_Name = {
     Text = "피해를 받을 시 깊은 융식 스택 증가"
   },
   State_3661_WeaponDesc = {
-    Text = "실타래제 피해를 받으면 깊은 융식 스택이 증가한다."
+    Text = "실제 피해를 받으면 깊은 융식 스택이 증가한다."
   },
   State_3662_Desc = {
     Text = "이번 전투 내에서 치명타 피해가 [Layer]% 증가한다."
@@ -12547,7 +12780,7 @@ local Text_State = readonly({
   },
   State_36637_Name = {Text = "잉태"},
   State_3663_Desc = {
-    Text = "매 턴 첫 번째 카드를 사용한 후, 해당 깨어남체의 「타격」 1장을 손에 넣는다."
+    Text = "매 턴 첫 번째 카드를 사용한 후, 해당 각성체의 「타격」 1장을 손에 넣는다."
   },
   State_3664_Desc = {
     Text = "사용 후 광기 5를 획득한다."
@@ -12575,13 +12808,13 @@ local Text_State = readonly({
     Text = "상태@장식품 재진화 카운터"
   },
   State_36670_WeaponDesc = {
-    Text = "장착한 깨어남체의 턴 종료 후 광기 3을 획득한다. 장착한 깨어남체의 광기 회충량이 10을 초과할 경우, 광기 2를 추가로 획득한다."
+    Text = "장착한 각성체의 턴 종료 후 광기 3을 획득한다. 장착한 각성체의 광기 회충량이 10을 초과할 경우, 광기 2를 추가로 획득한다."
   },
   State_3667_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg4]%> 증가한다. 장착한 깨어남체가 카드를 사용하면 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 <RetaliateIconKeywords:반격>을 획득하며, 매 턴 최대 2회 발동된다. 해당 카드가 초차원 공간에 진입했다면, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 추가로 획득한다. 광기 폭발을 발동한 후, 모든 적이 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg3]%>만큼의 임시 힘을 잃는다."
+    Text = "팀 유일: 장착한 각성체가 주는 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg4]%> 증가한다. 장착한 각성체가 카드를 사용하면 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 <RetaliateIconKeywords:반격>을 획득하며, 매 턴 최대 2회 발동된다. 해당 카드가 초차원 공간에 진입했다면, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 추가로 획득한다. 광기 폭발을 발동한 후, 모든 적이 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg3]%>만큼의 임시 힘을 잃는다."
   },
   State_3667_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg4]%> 증가한다. 장착한 깨어남체가 카드를 사용하면 <WeaponEffect_Num:[Counterattack:DescArg1]>의 <RetaliateIconKeywords:반격>을 획득하며, 매 턴 최대 2회 발동된다. 해당 카드가 초차원 공간에 진입했다면, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 추가로 획득한다. 광기 폭발을 발동한 후, 모든 적의 임시 힘이 <WeaponEffect_Num:[Power:DescArg2]> 감소한다."
+    Text = "장착한 각성체가 주는 <RetaliateIconKeywords:반격>이 <WeaponEffect_Num:[StateArg4]%> 증가한다. 장착한 각성체가 카드를 사용하면 <WeaponEffect_Num:[Counterattack:DescArg1]>의 <RetaliateIconKeywords:반격>을 획득하며, 매 턴 최대 2회 발동된다. 해당 카드가 초차원 공간에 진입했다면, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 추가로 획득한다. 광기 폭발을 발동한 후, 모든 적의 임시 힘이 <WeaponEffect_Num:[Power:DescArg2]> 감소한다."
   },
   State_3668_Desc = {
     Text = "상태@이화된 정원의 수호자 표식"
@@ -12610,14 +12843,7 @@ local Text_State = readonly({
   State_3673_Name = {
     Text = "유물 블랙스타 연소의 잿더미"
   },
-  State_3674_Desc = {
-    Text = "턴 종료 시, 모든 깨어남체의 광기를 10 감소시킨다."
-  },
-  State_3674_Name = {Text = "적멸"},
-  State_3674_WeaponDesc = {
-    Text = "턴 종료 시, 모든 깨어남체의 광기를 10 감소시킨다."
-  },
-  State_3675_Name = {
+  State_3675_Desc = {
     Text = "버린 카드 수 + 1장 드로우"
   },
   State_3676_Desc = {
@@ -12658,28 +12884,19 @@ local Text_State = readonly({
     Text = "피해를 1회 입힐 때마다 대상에게 [Arg1]스택의 중독을 부여한다. 이번 전투에서 누적 25회 발동되면 즉시 모든 적의 중독을 발동시킨다."
   },
   State_3681_Desc = {
-    Text = "막히지 않은 피해를 가할 때, 무작위 2장의 「명령 카드」에 [DescArg1] 층의 <BrokenCard:암중 파괴>를 부여."
+    Text = "막히지 않은 피해를 입힐 때, 무작위 「명령 카드」 2장에 <BrokenCard:암중 파괴> [DescArg1]중첩을 부여한다."
   },
   State_3681_Name = {
-    Text = "젠킨 깨어남!"
+    Text = "젠킨 각성!"
   },
   State_3681_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
-  },
-  State_3682_Desc = {
-    Text = "HP가 10% 감소할 때마다 모든 깨어남체가 광기 10을 획득하며, 사망 후 촉수 피해가 증가한다."
-  },
-  State_3682_Name = {
-    Text = "깊이 묻힌 은심"
-  },
-  State_3682_WeaponDesc = {
-    Text = "HP가 10% 감소할 때마다 모든 깨어남체가 광기 10을 획득하며, 사망 후 촉수 피해가 증가한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_3683_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 명령 카드가 주는 치유량이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 깨어남체가 「광기 폭발」을 사용하기 전, 다른 깨어남체들이 <WeaponEffect_Num:[StateArg1]>pt의 광기를 획득한다. 아군 팀이 <VulnerabilityIconKeywords:취약> 상태일 경우, 효과가 2배로 증가한다."
+    Text = "팀 유일: 장착한 각성체의 명령 카드가 주는 치유량이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 각성체가 「광기 폭발」을 사용하기 전, 다른 각성체들이 <WeaponEffect_Num:[StateArg1]>pt의 광기를 획득한다. 아군 팀이 <VulnerabilityIconKeywords:취약> 상태일 경우, 효과가 2배로 증가한다."
   },
   State_3683_WeaponDesc = {
-    Text = "장착한 깨어남체의 명령 카드가 주는 치유량이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 깨어남체가 광기 폭발을 사용하기 전, 다른 깨어남체들이 <WeaponEffect_Num:[StateArg1]>pt의 광기를 획득한다. 아군 팀이 <VulnerabilityIconKeywords:취약> 상태일 경우, 효과가 2배로 증가한다."
+    Text = "장착한 각성체의 명령 카드가 주는 치유량이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 각성체가 광기 폭발을 사용하기 전, 다른 각성체들이 <WeaponEffect_Num:[StateArg1]>pt의 광기를 획득한다. 아군 팀이 <VulnerabilityIconKeywords:취약> 상태일 경우, 효과가 2배로 증가한다."
   },
   State_3684_Desc = {
     Text = "피해 1pt를 받을 때마다 1스택이 감소한다. 스택이 0이 되면 의도를 「불멸의 꽃」으로 대체하고, 방어에 중점을 둔 스킬 세트를 사용한다."
@@ -12689,13 +12906,6 @@ local Text_State = readonly({
   },
   State_3684_WeaponDesc = {
     Text = "피해 1pt를 받을 때마다 1스택이 감소한다. 스택이 0이 되면 방어 모드로 전환된다."
-  },
-  State_3685_Desc = {
-    Text = "뽑았을 때 행동력 1을 잃고, 카드 1장을 드로우한다."
-  },
-  State_3685_Name = {Text = "현혹"},
-  State_3685_WeaponDesc = {
-    Text = "뽑았을 때 행동력 1을 잃고, 카드 1장을 드로우한다."
   },
   State_3686_Desc = {
     Text = "뽑았을 때 행동력 1을 잃고, 카드 1장을 드로우한다."
@@ -12707,19 +12917,19 @@ local Text_State = readonly({
     Text = "뽑았을 때 행동력 1을 잃고, 카드 1장을 드로우한다."
   },
   State_36884_Desc = {
-    Text = "이번 전투에서 마지막 맹세는 더 이상 능동적으로 죽음 저항을 발동하여 실타래드를 획득할 수 없다."
+    Text = "이번 전투에서 마지막 맹세는 더 이상 능동적으로 죽음 저항을 발동하여 실드를 획득할 수 없다."
   },
   State_36884_Name = {
     Text = "마지막 맹세"
   },
   State_3688_Desc = {
-    Text = "연속으로 2회, 이전 카드보다 행동력 소모가更高的 카드를 사용할 때, 행동력 2를 획득한다."
+    Text = "이전에 사용한 카드보다 행동력 소모가 더 높은 카드를 2회 연속으로 사용하면, 행동력 2를 획득한다."
   },
   State_3688_Name = {
     Text = "유물 아르카나 기록"
   },
   State_3688_WeaponDesc = {
-    Text = "연속으로 2회, 이전 카드보다 행동력 소모가更高的 카드를 사용할 때, 행동력 2를 획득한다."
+    Text = "이전에 사용한 카드보다 행동력 소모가 더 높은 카드를 2회 연속으로 사용하면, 행동력 2를 획득한다."
   },
   State_3689_Desc = {
     Text = "턴 시작 시 영역 숙련이 30 증가한다. 부정 상태에 있지 않을 때, 영역 숙련 증가량이 100으로 변경된다."
@@ -12740,7 +12950,7 @@ local Text_State = readonly({
     Text = "상태@환몽 은열쇠: 치명타 치유"
   },
   State_3696_Desc = {
-    Text = "피해를 1회 입힐 때마다 이번 턴 내에 [Arg1]의 경계를 획득한다. 턴 시작 시 남은 실타래드가 3pt마다 이번 턴 내에 힘 1을 획득한다."
+    Text = "피해를 1회 입힐 때마다 이번 턴 내에 [Arg1]의 경계를 획득한다. 턴 시작 시 남은 실드가 3pt마다 이번 턴 내에 힘 1을 획득한다."
   },
   State_3696_Name = {
     Text = "시령추「은밀」"
@@ -12749,13 +12959,10 @@ local Text_State = readonly({
     Text = "턴 시작 시 카드 1장을 드로우한다. 연속 2회, 이전 카드와 동일한 행동력 소모를 가진 카드를 사용하면 추가로 카드 1장을 드로우한다."
   },
   State_3698_Desc = {
-    Text = "사용 후 카드의 복사본 [StateArg1]장을 임시 <DimensionalSpaceIconKeywords:초차원 공간>에 넣는다."
+    Text = "사용 후 해당 카드의 복사본 [StateArg1]장을 임시 <DimensionalSpaceIconKeywords:초차원 공간>에 추가한다."
   },
   State_3698_Name = {
     Text = "<Rune_13:워프>"
-  },
-  State_3699_Name = {
-    Text = "잔여 은심"
   },
   State_3700_Desc = {
     Text = "공격력이 [Layer]% 증가한다."
@@ -12808,19 +13015,12 @@ local Text_State = readonly({
   State_3709_WeaponDesc = {
     Text = "홀수 턴 종료 시, 남은 행동력 1pt당 다음 턴 시작 시 카드 1장을 드로우한다."
   },
-  State_3711_Desc = {
-    Text = "행동할 때마다 [Layer]스택의 출혈을 부여한다."
-  },
-  State_3711_Name = {Text = "혈흔"},
-  State_3711_WeaponDesc = {
-    Text = "행동할 때마다 [Layer]스택의 출혈을 부여하며, 치유로 출혈 스택을 절반으로 감소시킬 수 있다."
-  },
   State_3712_Desc = {
-    Text = "카드를 사용한 후 소모되며, 명령 카드는 3배의 피해와 실타래드를 생성한다. 1턴 동안 지속된다."
+    Text = "카드를 사용한 후 소모되며, 명령 카드는 3배의 피해와 실드를 생성한다. 1턴 동안 지속된다."
   },
   State_3712_Name = {Text = "용해"},
   State_3714_Desc = {
-    Text = "사용 후 [StateArg1]의 실타래드를 획득한다."
+    Text = "사용 후 [StateArg1]의 실드를 획득한다."
   },
   State_3714_Name = {
     Text = "<Rune_6:철벽>"
@@ -12832,7 +13032,7 @@ local Text_State = readonly({
     Text = "치명타율"
   },
   State_3719_Desc = {
-    Text = "능동 피해를 받을 때, 촉수 반격 피해의 출처로 만들며, [Layer] 턴 동안 지속됩니다."
+    Text = "능동 피해를 받을 때, 촉수가 피해 출처에게 반격합니다. 지속 [Layer] 턴."
   },
   State_3719_Name = {
     Text = "이단의 혈통"
@@ -12852,15 +13052,6 @@ local Text_State = readonly({
   State_3721_Name = {Text = "소모"},
   State_3721_WeaponDesc = {
     Text = "사용 후 버린 카드 더미로 들어가지 않으며, 이번 전투에서 다시 사용할 수 없다."
-  },
-  State_3722_Desc = {
-    Text = "피해를 입힐 때마다 임시 촉수 피해가 [StateArg1] 증가하며, 최대 5회 중첩된다. 최대 중첩 시 촉수 1개를 생성한다."
-  },
-  State_3722_Name = {
-    Text = "유물 제사장의 지팡이"
-  },
-  State_3722_WeaponDesc = {
-    Text = "피해를 입힐 때마다 임시 촉수 피해가 [StateArg1] 증가하며, 최대 5회 중첩된다. 최대 중첩 시 촉수 1개를 생성한다."
   },
   State_3723_Name = {
     Text = "유물 흑색 거울면"
@@ -12904,8 +13095,8 @@ local Text_State = readonly({
   State_3733_Desc = {
     Text = "홀수 턴 종료 시, 남은 행동력이 다음 턴의 추가 드로우로 전환된다. 짝수 턴 종료 시, 남은 손패가 다음 턴의 추가 행동력으로 전환된다."
   },
-  State_3735_Name = {
-    Text = "아군 팀 \"중독\" 스택 절반 감소"
+  State_3735_Desc = {
+    Text = "아군 파티의 중독 레벨이 절반으로 감소한다."
   },
   State_3738_Desc = {
     Text = "턴 종료 시 배아 융합이 15% 증가하며, 손에 「배아」가 있을 경우 [Arg1]의 HP를 회복한다."
@@ -12917,13 +13108,13 @@ local Text_State = readonly({
     Text = "장식품 유기 형태 효과"
   },
   State_3739_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 이번 턴 내에서 자신의 실타래드와 치유 강효가 2배로 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 이번 턴 내에서 자신의 실드와 치유 강효가 2배로 증가한다."
   },
   State_3740_Name = {
     Text = "상태@달콤한 악귀 폭격 카운트"
   },
   State_3741_Desc = {
-    Text = "3턴 시작 시, 「과거의 메아리 — 모든 손패를 버리고, 현재 HP와 실타래드가 이전 턴 종료 시의 상태로 돌아간다. 유지, 소모됨.」 1장을 손에 넣는다."
+    Text = "3턴 시작 시, 「과거의 메아리 — 모든 손패를 버리고, 현재 HP와 실드가 이전 턴 종료 시의 상태로 돌아간다. 유지, 소모됨.」 1장을 손에 넣는다."
   },
   State_3742_Desc = {
     Text = "사용 후 전체 적에게 [StateArg1]턴간 취약을 부여한다."
@@ -12940,47 +13131,47 @@ local Text_State = readonly({
   State_3744_Name = {
     Text = "상태@유물 멤피스 의식 거울 카운터"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "덱에서 카드 1장을 골라 손으로 가져오기"
   },
-  State_3748_Name = {
+  State_3748_Desc = {
     Text = "가하는 피해의 치명타 확률이 [DescArg1]% 증가, 치명타 피해가 [DescArg2]% 증가"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "임시 치명타율 +[DescArg1]%. 이 전투에서 「경추 절단」과 「천면환상」 기본 피해 5% 증가"
   },
-  State_3751_Name = {
-    Text = "<PowerIconKeywords:힘> [StateArg1]pt 획득"
+  State_3751_Desc = {
+    Text = "[Power:StateArg1] 점의 <PowerIconKeywords:힘>을 획득"
   },
-  State_3752_Name = {
-    Text = "<Posse:[DescArg1]> 점의 은열에너지를 획득했습니다. <Block:[Block:StateArg1]> 점의 방어막을 획득했습니다."
+  State_3752_Desc = {
+    Text = "<Posse:[DescArg1]> 점의 은열쇠 에너지를 획득합니다. <Block:[Block:StateArg1]> 점의 방어막을 획득합니다."
   },
   State_3753_Desc = {
-    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
+    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있게 된다."
   },
   State_3753_Name = {
-    Text = "<RetainIconKeywords:유지>"
+    Text = "<RetainIconKeywords:보존>"
   },
   State_3753_WeaponDesc = {
-    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
+    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있게 된다."
   },
   State_3754_Desc = {
     Text = "능동 피해를 입힐 때, 이번 턴 내에서 촉수 피해가 [Arg1] 증가하며, 최대 3회 중첩된다. 최대 중첩 시 촉수 1개를 생성하고, 턴 종료 후 제거된다."
   },
   State_3755_Desc = {
-    Text = "팀 유일: 장착자가 생성하는 방어막이 <WeaponEffect_Num:[StateArg1]%> 증가하고, 생명 회복이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 홀수 턴 종료 시 장착자의 크리티컬 확률이 +<WeaponEffect_Num:[StateArg2]%> 증가하고, <WeaponEffect_Num:[StateArg3]> 광기를 획득합니다; 짝수 턴 종료 시 장착자의 크리티컬 데미지가 +<WeaponEffect_Num:[StateArg2]%> 증가하고, <WeaponEffect_Num:[StateArg4]> 은열에너지를 획득합니다. 현재 경계역이 「혈육」인 경우, 진홍색 용광로의 축적 상한이 <WeaponEffect_Num:[StateArg5]%> 증가합니다."
+    Text = "팀 유일: 장착자가 생성하는 방어막이 <WeaponEffect_Num:[StateArg1]%> 증가하고, 생명 회복이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 홀수 턴 종료 시 장착자의 크리티컬 확률이 +<WeaponEffect_Num:[StateArg2]%> 증가하고, <WeaponEffect_Num:[StateArg3]> 광기를 획득합니다; 짝수 턴 종료 시 장착자의 크리티컬 데미지가 +<WeaponEffect_Num:[StateArg2]%> 증가하고, <WeaponEffect_Num:[StateArg4]> 은열쇠 에너지를 획득합니다. 현재 영역이 「혈육」인 경우, 진홍빛 용광로의 축적 상한이 <WeaponEffect_Num:[StateArg5]%> 증가합니다."
   },
   State_3755_WeaponDesc = {
-    Text = "장착자가 생성하는 방어막이 <WeaponEffect_Num:[StateArg1]%> 증가하고, 생명력 회복이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 홀수 턴 종료 시 장착자의 크리티컬 확률이 +<WeaponEffect_Num:[StateArg2]%> 증가하고, 광기를 <WeaponEffect_Num:[StateArg3]> 포인트 획득합니다. 짝수 턴 종료 시 장착자의 크리티컬 데미지가 +<WeaponEffect_Num:[StateArg2]%> 증가하고, <WeaponEffect_Num:[StateArg4]> 은열에너지를 획득합니다. 현재 경계역이 ‘혈육’일 경우, 진홍색 용광로의 축적 상한치가 <WeaponEffect_Num:[StateArg5]%> 증가합니다."
+    Text = "장착자가 생성하는 방어막이 <WeaponEffect_Num:[StateArg1]%> 증가하고, 생명력 회복이 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 홀수 턴 종료 시 장착자의 크리티컬 확률이 +<WeaponEffect_Num:[StateArg2]%> 증가하고, 광기를 <WeaponEffect_Num:[StateArg3]> 포인트 획득합니다. 짝수 턴 종료 시 장착자의 크리티컬 데미지가 +<WeaponEffect_Num:[StateArg2]%> 증가하고, <WeaponEffect_Num:[StateArg4]> 은열쇠 에너지를 획득합니다. 현재 영역이 「혈육」일 경우, 진홍빛 용광로의 축적 상한치가 <WeaponEffect_Num:[StateArg5]%> 증가합니다."
   },
   State_3757_Desc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다 [StateArg1]스택의 실타래드를 획득한다. 1턴 동안 지속된다."
+    Text = "아군 팀이 카드를 1장 사용할 때마다 [StateArg1]스택의 실드를 획득한다. 1턴 동안 지속된다."
   },
   State_3757_Name = {
     Text = "비상하는 깃털"
   },
   State_3757_WeaponDesc = {
-    Text = "아군 팀이 카드를 1장 사용할 때마다 [StateArg1]스택의 실타래드를 획득한다. 1턴 동안 지속된다."
+    Text = "아군 팀이 카드를 1장 사용할 때마다 [StateArg1]스택의 실드를 획득한다. 1턴 동안 지속된다."
   },
   State_3759_Name = {
     Text = "기계 장비 1"
@@ -13053,7 +13244,7 @@ local Text_State = readonly({
     Text = "턴 시작 시 피해를 받는다."
   },
   State_3774_Desc = {
-    Text = "광기 폭발을 발동할 때마다, [Arg1]의 중독을 부여하는 「독성 감염」 1장을 획득한다. 턴 종료 시, 손에 있는 「독성 감염」 3장마다 중독을 발동하는 「독성 발작」 1장으로 합성할 수 있다."
+    Text = "광기 폭발을 시전할 때마다 [Arg1]의 중독을 부여할 수 있는 「독성 감염」을 1장 획득한다. 턴 종료 시 손패에 「독성 감염」이 3장 있을 때마다 중독을 발동시키는 「독성 발작」 1장으로 합성할 수 있다."
   },
   State_3776_Desc = {
     Text = "능동 피해를 받을 때마다 「경계」가 1스택 증가한다. 「경계」가 3스택에 도달하면 후퇴한다."
@@ -13065,13 +13256,13 @@ local Text_State = readonly({
     Text = "능동 피해를 받을 때마다 「경계」가 1스택 증가한다. 「경계」가 3스택에 도달하면 후퇴한다."
   },
   State_3777_Desc = {
-    Text = "사용 후 소속 깨어남체가 [StateArg1]의 광기를 획득한다."
+    Text = "사용 후 소속 각성체가 [StateArg1]의 광기를 획득한다."
   },
   State_3777_Name = {
     Text = "<Rune_5_High:고급 광화>"
   },
   State_3777_WeaponDesc = {
-    Text = "사용 후 소속 깨어남체가 [StateArg1]의 광기를 획득한다."
+    Text = "사용 후 소속 각성체가 [StateArg1]의 광기를 획득한다."
   },
   State_3778_Desc = {
     Text = "부정 상태에 있는 적에게 주는 피해가 25% 증가하고, 적을 처치한 후 처치자가 광기 20을 획득한다."
@@ -13085,32 +13276,23 @@ local Text_State = readonly({
   State_3779_WeaponDesc = {
     Text = "촉수 상한이 2 감소한다. 턴 종료 시 모든 촉수가 추가로 1회 공격한다."
   },
-  State_3781_Desc = {
-    Text = "턴 시작 시, 덱 맨 위의 카드 2장에 「정체의 저주」를 부여한다."
-  },
-  State_3781_Name = {
-    Text = "「심연의 저주 눈」"
-  },
-  State_3781_WeaponDesc = {
-    Text = "턴 시작 시, 덱 맨 위의 카드 2장에 「정체의 저주」를 부여한다."
-  },
   State_3782_Desc = {
-    Text = "팀 유일: 탐색 시작 시 장착자의 「방어」를 덱에 추가하고, 장착자의 「방어」 방어막이 <WeaponEffect_Num:[StateArg1]}> 증가합니다."
+    Text = "팀 유일: 탐색 시작 시 장착자의 「방어」를 덱에 추가하고, 장착자의 「방어」 방어막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다."
   },
   State_3782_WeaponDesc = {
     Text = "탐색이 시작될 때, 장착자의 「방어」를 덱에 추가하고, 장착자의 「방어」 방어막이 <WeaponEffect_Num:[StateArg1]%> 증가합니다."
   },
   State_3783_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실타래드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다."
+    Text = "팀 유일: 장착한 각성체의 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다."
   },
   State_3783_WeaponDesc = {
-    Text = "장착한 깨어남체의 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실타래드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다."
+    Text = "장착한 각성체의 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다."
   },
   State_3784_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 명령 카드 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실타래드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다."
+    Text = "팀 유일: 장착한 각성체의 명령 카드 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다."
   },
   State_3784_WeaponDesc = {
-    Text = "장착한 깨어남체의 명령 카드 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실타래드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다."
+    Text = "장착한 각성체의 명령 카드 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다."
   },
   State_3786_Desc = {
     Text = "당신이 잠겼습니다! 사용 후 모든 몬스터가 [StateArg1]의 임시 힘을 획득하고, 해당 지령의 심해 낙인을 제거한다."
@@ -13122,16 +13304,16 @@ local Text_State = readonly({
     Text = "카드를 사용한 후 심해 잠수자가 [StateArg1]의 임시 힘을 획득한다."
   },
   State_3787_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 광기 폭발을 발동한 후, 모든 아군이 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 광기 폭발을 발동한 후, 모든 아군이 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
   },
   State_3787_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 발동한 후, 모든 아군이 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
+    Text = "장착한 각성체가 광기 폭발을 발동한 후, 모든 아군이 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다."
   },
   State_3788_Desc = {
-    Text = "팀 유일: 탐색 시작 시 장착한 깨어남체의 「타격」 1장을 덱에 추가하며, 장착한 깨어남체의 「타격」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "팀 유일: 탐색 시작 시 장착한 각성체의 「타격」 1장을 덱에 추가하며, 장착한 각성체의 「타격」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_3788_WeaponDesc = {
-    Text = "탐색 시작 시 장착한 깨어남체의 「타격」 1장을 덱에 추가하며, 장착한 깨어남체의 「타격」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "탐색 시작 시 장착한 각성체의 「타격」 1장을 덱에 추가하며, 장착한 각성체의 「타격」 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_3790_Desc = {
     Text = "상태@불확정 물질 카운트"
@@ -13143,7 +13325,7 @@ local Text_State = readonly({
     Text = "상태@불확정 물질 카운트"
   },
   State_3791_Desc = {
-    Text = "피해를 입힐 때마다 [Arg1]의 실타래드를 획득한다. 매 턴 최대 5회 중첩되며, 최대 중첩 시 「영감」 1장을 손에 넣는다."
+    Text = "피해를 입힐 때마다 [Arg1]의 실드를 획득한다. 매 턴 최대 5회 중첩되며, 최대 중첩 시 「영감」 1장을 손에 넣는다."
   },
   State_3792_Desc = {
     Text = "더 이상 석화의 영향을 받지 않는다."
@@ -13164,19 +13346,10 @@ local Text_State = readonly({
     Text = "이번 스테이지 내에서 치명타 피해가 [Layer]% 증가한다."
   },
   State_3794_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3794_Name = {
     Text = "상태@테스트 장검 치명타 피해"
-  },
-  State_3796_Desc = {
-    Text = "HP가 20% 감소할 때마다 모든 깨어남체가 광기 10을 획득하며, 사망 후 촉수 피해가 증가한다."
-  },
-  State_3796_Name = {
-    Text = "석출된 은 알갱이"
-  },
-  State_3796_WeaponDesc = {
-    Text = "HP가 20% 감소할 때마다 모든 깨어남체가 광기 10을 획득하며, 사망 후 촉수 피해가 증가한다."
   },
   State_3797_Desc = {
     Text = "피해를 받을 때마다 [StateArg1]의 임시 힘을 획득하며, 턴 시작 시 제거된다."
@@ -13191,25 +13364,25 @@ local Text_State = readonly({
     Text = "영역 숙련"
   },
   State_3798_Desc = {
-    Text = "실타래제 피해를 입힌 후 HP를 회복한다."
+    Text = "실제 피해를 입힌 후 HP를 회복한다."
   },
   State_3798_Name = {
     Text = "흡혈의 검"
   },
   State_3798_WeaponDesc = {
-    Text = "실타래제 피해를 입힌 후 HP를 회복한다."
+    Text = "실제 피해를 입힌 후 HP를 회복한다."
   },
   State_3799_Desc = {
-    Text = "팀에 있는 [혈육] 직업 깨어남체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
+    Text = "팀에 있는 [혈육] 직업 각성체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
   },
   State_3799_Name = {
     Text = "혈육 보너스"
   },
   State_3799_WeaponDesc = {
-    Text = "팀에 있는 [혈육] 직업 깨어남체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
+    Text = "팀에 있는 [혈육] 직업 각성체 1명당, 팀의 최대 HP, 방어력, 공격력이 50% 증가한다."
   },
   State_3800_Desc = {
-    Text = "모든 적에게 피해를 준다. 이 피해에는 <CardKeyWord:힘>이 배수로 적용된다."
+    Text = "모든 적에게 피해를 준다. 이 피해에는 <CardKeyWord:힘>이 배수로 적용된다.\n"
   },
   State_3800_Name = {
     Text = "<CardKeyWord:거대한 검의 위엄>"
@@ -13228,7 +13401,7 @@ local Text_State = readonly({
     Text = "손에 있을 때, 카드를 1장 사용할 때마다 해당 카드의 행동력 소모가 0인 복사본으로 변한다."
   },
   State_3803_Desc = {
-    Text = "전투 시작 시, 현재 행동력 소모가 1인 모든 카드의 이번 전투 동안 피해, 실타래드 및 치유량이 [Arg1] 증가한다."
+    Text = "전투 시작 시, 현재 행동력 소모가 1인 모든 카드의 이번 전투 동안 피해, 실드 및 치유량이 [Arg1] 증가한다."
   },
   State_3804_Desc = {
     Text = "이화된 작살 카운트"
@@ -13243,7 +13416,7 @@ local Text_State = readonly({
     Text = "장식품 약재의 꿈"
   },
   State_3807_WeaponDesc = {
-    Text = "전투 시작 후, 추가로 장착한 깨어남체의 한 세트 카드를 덱에 섞어 넣는다."
+    Text = "전투 시작 후, 추가로 장착한 각성체의 한 세트 카드를 덱에 섞어 넣는다."
   },
   State_3808_Desc = {
     Text = "상태@일반 현재 HP 변경"
@@ -13253,12 +13426,6 @@ local Text_State = readonly({
   },
   State_3808_WeaponDesc = {
     Text = "상태@일반 현재 HP 변경"
-  },
-  State_3810_Desc = {
-    Text = "사망 후, 다른 아군의 힘이 증가한다."
-  },
-  State_3810_Name = {
-    Text = "죽음의 속삭임"
   },
   State_3811_Desc = {
     Text = "상태@프롤로그 덱 초기화 0_1_4_1"
@@ -13273,7 +13440,7 @@ local Text_State = readonly({
     Text = "허약 면역"
   },
   State_3815_Desc = {
-    Text = "턴 종료 시 모든 깨어남체가 [Layer]pt의 광기를 잃는다."
+    Text = "턴 종료 시 모든 각성체가 [Layer]pt의 광기를 잃는다."
   },
   State_3815_Name = {
     Text = "<EnergyColour:공허>"
@@ -13298,22 +13465,22 @@ local Text_State = readonly({
     Text = "고대자 모방"
   },
   State_3821_Desc = {
-    Text = "턴 시작 시, 이전 턴에 잃은 HP의 절반만큼 실타래드를 획득한다."
+    Text = "턴 시작 시, 이전 턴에 잃은 HP의 절반만큼 실드를 획득한다."
   },
   State_3821_Name = {
     Text = "고통과 환희"
   },
   State_3821_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_3824_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 광기 폭발 기본 피해가 [StateArg1]% 증가한다. 탐색 시작 시, 장착한 깨어남체가 학자 인격 상태로 진입한다. 장착한 깨어남체가 광기 폭발을 발동한 후 학자 인격과 광대 인격 사이를 전환한다.\n\n학자 인격: 턴 종료 시, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다.\n\n광대 인격: 턴 종료 시, 장착한 깨어남체의 치명타율과 치명타 피해가 <WeaponEffect_Num:+[StateArg3]%> 증가한다."
+    Text = "팀 유일: 장착한 각성체의 광기 폭발 기본 피해가 [StateArg1]% 증가한다. 탐색 시작 시, 장착한 각성체가 학자 인격 상태로 진입한다. 장착한 각성체가 광기 폭발을 발동한 후 학자 인격과 광대 인격 사이를 전환한다.\n\n학자 인격: 턴 종료 시, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다.\n\n광대 인격: 턴 종료 시, 장착한 각성체의 치명타율과 치명타 피해가 <WeaponEffect_Num:+[StateArg3]%> 증가한다."
   },
   State_3824_WeaponDesc = {
-    Text = "장착한 깨어남체의 광기 폭발 기본 피해가 [StateArg1]% 증가한다. 탐색 시작 시, 장착한 깨어남체가 학자 인격 상태로 진입한다. 장착한 깨어남체가 광기 폭발을 발동한 후 학자 인격과 광대 인격 사이를 전환한다.\n\n학자 인격: 턴 종료 시, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다.\n\n광대 인격: 턴 종료 시, 장착한 깨어남체의 치명타율과 치명타 피해가 <WeaponEffect_Num:+[StateArg3]%> 증가한다."
+    Text = "장착한 각성체의 광기 폭발 기본 피해가 [StateArg1]% 증가한다. 탐색 시작 시, 장착한 각성체가 학자 인격 상태로 진입한다. 장착한 각성체가 광기 폭발을 발동한 후 학자 인격과 광대 인격 사이를 전환한다.\n\n학자 인격: 턴 종료 시, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다.\n\n광대 인격: 턴 종료 시, 장착한 각성체의 치명타율과 치명타 피해가 <WeaponEffect_Num:+[StateArg3]%> 증가한다."
   },
   State_3825_Desc = {
-    Text = "능동 피해를 받을 때, 피해 원천에게 동일한 스택 수만큼의 <FixedDamage:순수 피해>를 입힌다."
+    Text = "능동 피해를 받을 때, 피해 출처에게 같은 수치의 스택만큼 <FixedDamage:순수 피해>를 줍니다."
   },
   State_3825_Name = {
     Text = "<RetaliateIconKeywords:반격>"
@@ -13325,12 +13492,12 @@ local Text_State = readonly({
     Text = "상태@환몽 은열쇠: 폭발 카운터"
   },
   State_3827_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 HP 회복량이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 광기 폭발을 사용한 후, 다음 턴 시작 시 잃은 HP의 <WeaponEffect_Num:[StateArg2]%>를 회복한다."
+    Text = "팀 유일: 장착한 각성체의 HP 회복량이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 광기 폭발을 사용한 후, 다음 턴 시작 시 잃은 HP의 <WeaponEffect_Num:[StateArg2]%>를 회복한다."
   },
   State_3827_WeaponDesc = {
-    Text = "장착한 깨어남체의 HP 회복량이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 광기 폭발을 사용한 후, 다음 턴 시작 시 잃은 HP의 <WeaponEffect_Num:[DescArg1]%>를 회복한다."
+    Text = "장착한 각성체의 HP 회복량이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 광기 폭발을 사용한 후, 다음 턴 시작 시 잃은 HP의 <WeaponEffect_Num:[DescArg1]%>를 회복한다."
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "추가 1회 발동"
   },
   State_3831_Name = {
@@ -13377,13 +13544,6 @@ local Text_State = readonly({
   State_3842_WeaponDesc = {
     Text = "주는 모든 피해가 [DescArg1]% 감소한다."
   },
-  State_3843_Desc = {
-    Text = "행동할 때마다 [Layer]스택의 출혈을 부여한다."
-  },
-  State_3843_Name = {Text = "중상"},
-  State_3843_WeaponDesc = {
-    Text = "행동할 때마다 [Layer]스택의 출혈을 부여하며, 치유로 출혈 효과를 제거할 수 있다."
-  },
   State_3844_Desc = {
     Text = "고래 도약의 모든 피해 횟수가 1 증가한다."
   },
@@ -13406,7 +13566,7 @@ local Text_State = readonly({
     Text = "유물 비취 탁본"
   },
   State_3848_Desc = {
-    Text = "이번 전투 내에서 무작위 깨어남체 1명의 광기 폭발이 봉인되어 사용할 수 없다."
+    Text = "이번 전투 내에서 무작위 각성체 1명의 광기 폭발이 봉인되어 사용할 수 없다."
   },
   State_3848_Name = {Text = "봉인"},
   State_3850_Desc = {
@@ -13422,7 +13582,7 @@ local Text_State = readonly({
     Text = "장식품 극장 고양이"
   },
   State_3851_WeaponDesc = {
-    Text = "주는 모든 피해가 증가하며, 증가량은 장착한 깨어남체의 최대 HP의 10%에 해당한다."
+    Text = "주는 모든 피해가 증가하며, 증가량은 장착한 각성체의 최대 HP의 10%에 해당한다."
   },
   State_3852_Desc = {
     Text = "물어뜯기 피해 횟수가 [Layer] 증가한다."
@@ -13468,7 +13628,7 @@ local Text_State = readonly({
     Text = "풍요의 숨결이 제공하는 광기가 2배로 증가한다."
   },
   State_3860_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3860_Name = {
     Text = "상태@테스트 단검 행운"
@@ -13489,13 +13649,13 @@ local Text_State = readonly({
     Text = "초차원 직업 카운터"
   },
   State_3868_Desc = {
-    Text = "이번 턴 내에서 생성하는 실타래드가 [Layer]pt 증가한다."
+    Text = "이번 턴 내에서 생성하는 실드가 [Layer]pt 증가한다."
   },
   State_3868_Name = {
     Text = "임시 경계"
   },
   State_3868_WeaponDesc = {
-    Text = "이번 턴 내에서 생성하는 실타래드가 [Layer]pt 증가한다."
+    Text = "이번 턴 내에서 생성하는 실드가 [Layer]pt 증가한다."
   },
   State_3872_Desc = {
     Text = "피해를 입으면 임시 힘이 취소된다."
@@ -13524,20 +13684,14 @@ local Text_State = readonly({
   State_3874_Name = {
     Text = "상태@풍령 카드 원상복구"
   },
-  State_3876_Desc = {
-    Text = "매 짝수 턴에 아군 팀의 힘이 감소한다."
-  },
-  State_3876_Name = {
-    Text = "「죽음의 구멍」"
-  },
   State_3878_Desc = {
-    Text = "HP 2를 잃을 때마다 다음 턴 시작 시 [Layer]pt의 실타래드를 획득한다."
+    Text = "HP 2를 잃을 때마다 다음 턴 시작 시 [Layer]pt의 실드를 획득한다."
   },
   State_3878_Name = {
     Text = "고통과 환희"
   },
   State_3878_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_3879_Desc = {
     Text = "획득 시 최대 HP가 [Arg1] 증가한다. 획득 시 HP가 25% 미만일 경우, 최대 HP 증가량이 [Arg2]로 변경된다."
@@ -13552,11 +13706,9 @@ local Text_State = readonly({
     Text = "상태@몬스터 조지가 밀랍상 몬스터를 먹는다"
   },
   State_3882_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_3882_Name = {
-    Text = "미깨어남"
-  },
+  State_3882_Name = {Text = "미각성"},
   State_3883_Desc = {
     Text = "이번 스테이지 내에서 치명타율이 [Layer]% 증가한다."
   },
@@ -13582,13 +13734,13 @@ local Text_State = readonly({
     Text = "<CardKeyWord:봉인>"
   },
   State_3888_WeaponDesc = {
-    Text = "모든 깨어남체의 광기 폭발을 사용할 수 없다."
+    Text = "모든 각성체의 광기 폭발을 사용할 수 없다."
   },
-  State_3890_Name = {
+  State_3890_Desc = {
     Text = "버린 카드 수 + [DescArg1]장 드로우"
   },
   State_3893_Desc = {
-    Text = "피해를 입힐 때 [Arg1]의 실타래드를 획득한다. HP를 회복할 때 [Arg2]의 임시 힘을 획득한다."
+    Text = "피해를 입힐 때 [Arg1]의 실드를 획득한다. HP를 회복할 때 [Arg2]의 임시 힘을 획득한다."
   },
   State_3893_Name = {
     Text = "우리의 집"
@@ -13610,16 +13762,13 @@ local Text_State = readonly({
     Text = "이번 턴 내에서 치명타율이 [Layer]% 증가한다."
   },
   State_3898_Desc = {
-    Text = "다음 턴 시작 시 [Layer]pt의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시 [Layer]pt의 실드를 획득한다."
   },
   State_3898_Name = {
-    Text = "고통과 환희 실타래드"
+    Text = "고통과 환희 실드"
   },
   State_3900_Name = {
     Text = "카드가 봉인되어 사용할 수 없으며, 버릴 때 해제된다"
-  },
-  State_3901_Name = {
-    Text = "상태@유물 제사장의 지팡이 카운터"
   },
   State_3902_Desc = {
     Text = "이번 턴 내에서 주는 능동 피해가 [Layer]pt 감소한다."
@@ -13629,10 +13778,10 @@ local Text_State = readonly({
     Text = "이번 턴 내에서 주는 피해가 [Layer]pt 감소한다."
   },
   State_3904_Desc = {
-    Text = "HP 1을 잃을 때마다 1스택이 제거되며, 스택이 0이 되면 [StateArg1]의 실타래드를 획득하고, [StateArg2]스택의 혈액 장벽을 다시 획득한다."
+    Text = "HP 1을 잃을 때마다 1스택이 제거되며, 스택이 0이 되면 [StateArg1]의 실드를 획득하고, [StateArg2]스택의 혈액 장벽을 다시 획득한다."
   },
   State_3904_Name = {
-    Text = "깨어남 - 피의 장벽"
+    Text = "각성 - 피의 장벽"
   },
   State_3905_Desc = {
     Text = "능동 피해를 받을 때마다, 피해 출처에게 [Layer] 의 <FixedDamage:순수 피해>를 가함."
@@ -13641,47 +13790,23 @@ local Text_State = readonly({
   State_3905_WeaponDesc = {
     Text = "능동 피해를 받을 때마다, 공격자에게 [Layer] 의 <FixedDamage:순수 피해>를 가함."
   },
-  State_3906_Name = {
-    Text = "잔여 은심"
-  },
-  State_3907_Name = {
-    Text = "잔여 은심"
-  },
   State_3908_Desc = {
     Text = "통 속의 뇌가 회복을 줄 때, [Arg2]장의 카드를 드로우한다."
   },
   State_3908_Name = {
-    Text = "허실타래 이중성"
+    Text = "허실 이중성"
   },
   State_3908_WeaponDesc = {
     Text = "통 속의 뇌가 회복을 줄 때, [Arg2]장의 카드를 드로우한다."
   },
-  State_3909_Name = {
-    Text = "잔여 은심"
-  },
-  State_3910_Name = {
-    Text = "잔여 은심"
-  },
-  State_3911_Name = {
-    Text = "잔여 은심"
-  },
-  State_3912_Name = {
-    Text = "잔여 은심"
-  },
   State_3913_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시, 남은 실타래드의 <WeaponEffect_Num:[StateArg2]%>를 유지한다. 유지되는 실타래드는 최대 HP의 <WeaponEffect_Num:[StateArg3]%>까지 가능하다."
+    Text = "팀 유일: 장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시, 남은 실드의 <WeaponEffect_Num:[StateArg2]%>를 유지한다. 유지되는 실드는 최대 HP의 <WeaponEffect_Num:[StateArg3]%>까지 가능하다."
   },
   State_3913_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시, 남은 실타래드의 <WeaponEffect_Num:[StateArg2]%>를 유지한다. 유지되는 실타래드는 최대 HP의 <WeaponEffect_Num:[StateArg3]%>까지 가능하다."
+    Text = "장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 턴 시작 시, 남은 실드의 <WeaponEffect_Num:[StateArg2]%>를 유지한다. 유지되는 실드는 최대 HP의 <WeaponEffect_Num:[StateArg3]%>까지 가능하다."
   },
   State_3914_Desc = {
-    Text = "매 턴 2번째 광기 폭발을 발동한 후, 모든 깨어남체가 광기 10을 획득한다. 매 턴 3번째 광기 폭발을 발동한 후, 모든 깨어남체의 광기 폭발 쿨다운이 초기화되고 광기 10을 획득한다."
-  },
-  State_3915_Name = {
-    Text = "잔여 은심"
-  },
-  State_3916_Name = {
-    Text = "잔여 은심"
+    Text = "매 턴 2번째 광기 폭발을 발동한 후, 모든 각성체가 광기 10을 획득한다. 매 턴 3번째 광기 폭발을 발동한 후, 모든 각성체의 광기 폭발 쿨다운이 초기화되고 광기 10을 획득한다."
   },
   State_3917_Desc = {
     Text = "다음 턴에 임시 힘이 증가한다."
@@ -13695,13 +13820,13 @@ local Text_State = readonly({
     Text = "매 턴 시작 시 처음 받는 피해가 2배로 적용되는 상태를 획득한다."
   },
   State_3921_Desc = {
-    Text = "이번 턴의 카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
+    Text = "해당 턴의 카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있게 된다."
   },
   State_3921_Name = {
-    Text = "<RetainIconKeywords:유지>"
+    Text = "<RetainIconKeywords:보존>"
   },
   State_3921_WeaponDesc = {
-    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
+    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있게 된다."
   },
   State_3923_Desc = {
     Text = "카드의 행동력이 감소한다."
@@ -13723,11 +13848,11 @@ local Text_State = readonly({
     Text = "「조증」 피해가 증가한다."
   },
   State_3927_Desc = {
-    Text = "「공허」를 뽑은 후, 이번 턴 내 모든 깨어남체가 획득하는 광기가 [Layer]% 감소한다."
+    Text = "「공허」를 뽑은 후, 이번 턴 내 모든 각성체가 획득하는 광기가 [Layer]% 감소한다."
   },
   State_3927_Name = {Text = "공허"},
   State_3927_WeaponDesc = {
-    Text = "「공허」를 뽑은 후, 이번 턴 내 모든 깨어남체가 획득하는 광기가 [Layer]% 감소한다."
+    Text = "「공허」를 뽑은 후, 이번 턴 내 모든 각성체가 획득하는 광기가 [Layer]% 감소한다."
   },
   State_3928_Desc = {
     Text = "달콤한 악귀가 피해를 줄 때, [StateArg2]의 반격을 획득한다."
@@ -13736,7 +13861,7 @@ local Text_State = readonly({
     Text = "주고받기"
   },
   State_3929_Desc = {
-    Text = "획득하는 힘과 실타래드가 50% 감소하며, 턴 종료 시 1스택이 제거된다."
+    Text = "획득하는 힘과 실드가 50% 감소하며, 턴 종료 시 1스택이 제거된다."
   },
   State_3929_Name = {
     Text = "<CardKeyWord:저주>"
@@ -13769,26 +13894,26 @@ local Text_State = readonly({
     Text = "방어력이 [Layer]pt 증가한다."
   },
   State_3934_Desc = {
-    Text = "획득하는 모든 실타래드가 50% 감소한다."
+    Text = "획득하는 모든 실드가 50% 감소한다."
   },
   State_3934_Name = {
     Text = "적멸의 손상"
   },
   State_3934_WeaponDesc = {
-    Text = "획득하는 모든 실타래드가 50% 감소한다."
+    Text = "획득하는 모든 실드가 50% 감소한다."
   },
   State_3935_Desc = {
     Text = "아군 팀이 손패 1장을 사용할 때마다 「관측」 1스택을 획득하며, 10스택에 도달하면 자신이 기절한다."
   },
   State_3935_Name = {Text = "관측"},
   State_3936_Desc = {
-    Text = "장착한 깨어남체가 주는 피해, 실타래드, 치유량이 [StateArg1]% 증가한다. (임시)"
+    Text = "장착한 각성체가 주는 피해, 실드, 치유량이 [StateArg1]% 증가한다. (임시)"
   },
   State_3936_Name = {
     Text = "상태@테스트 장검 계역"
   },
   State_3937_Desc = {
-    Text = "가시 여왕이 반격을 획득할 때, 반격 수치의 절반만큼 실타래드를 획득한다."
+    Text = "가시 여왕이 반격을 획득할 때, 반격 수치의 절반만큼 실드를 획득한다."
   },
   State_3937_Name = {
     Text = "좀비의 벽"
@@ -13809,16 +13934,14 @@ local Text_State = readonly({
     Text = "장식품 해귀선"
   },
   State_3942_WeaponDesc = {
-    Text = "전투 시작 후, 장착한 깨어남체의 직업이 심해일 경우 공격력이 25% 증가한다."
+    Text = "전투 시작 후, 장착한 각성체의 직업이 심해일 경우 공격력이 25% 증가한다."
   },
   State_3943_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_3943_Name = {
-    Text = "미깨어남"
-  },
+  State_3943_Name = {Text = "미각성"},
   State_3944_Desc = {
-    Text = "턴 종료 후 모든 깨어남체가 광기 5를 획득한다. 남은 행동력 1pt당 모든 깨어남체가 추가로 광기 3을 획득한다."
+    Text = "턴 종료 후 모든 각성체가 광기 5를 획득한다. 남은 행동력 1pt당 모든 각성체가 추가로 광기 3을 획득한다."
   },
   State_3945_Desc = {
     Text = "모든 유물의 가격이 50% 감소한다."
@@ -13845,10 +13968,10 @@ local Text_State = readonly({
     Text = "장미의 승리 - 회복"
   },
   State_41340_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 실타래드와 반격이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 공격을 받을 때마다 <WeaponEffect_Num:[StateArg2]%> 확률로 모든 깨어남체가 광기 1을 획득한다."
+    Text = "팀 유일: 장착한 각성체가 주는 실드와 반격이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 공격을 받을 때마다 <WeaponEffect_Num:[StateArg2]%> 확률로 모든 각성체가 광기 1을 획득한다."
   },
   State_41340_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드와 반격이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 공격을 받을 때마다 <WeaponEffect_Num:[StateArg2]%> 확률로 모든 깨어남체가 광기 1을 획득한다."
+    Text = "장착한 각성체가 주는 실드와 반격이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 공격을 받을 때마다 <WeaponEffect_Num:[StateArg2]%> 확률로 모든 각성체가 광기 1을 획득한다."
   },
   State_41342_Name = {
     Text = "효과 변화__「개발 전용」"
@@ -13869,18 +13992,16 @@ local Text_State = readonly({
     Text = "잠꼬대 메아리"
   },
   State_43818_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_43818_Name = {
-    Text = "미깨어남"
-  },
+  State_43818_Name = {Text = "미각성"},
   State_44398_Desc = {
-    Text = "매 턴 첫 번째 카드를 사용한 후, 해당 깨어남체의 「방어」 1장을 손에 넣는다."
+    Text = "매 턴 첫 번째 카드를 사용한 후, 해당 각성체의 「방어」 1장을 손에 넣는다."
   },
   State_44484_Name = {
     Text = "보스전에서 3회 사용 가능"
   },
-  State_44485_Name = {
+  State_44485_Desc = {
     Text = "(잔여: [Layer])"
   },
   State_44491_Name = {
@@ -13890,13 +14011,13 @@ local Text_State = readonly({
     Text = "효과 비활성화"
   },
   State_44575_Desc = {
-    Text = "이번 턴에 남은 실타래드는 제거되지 않고 다음 턴까지 유지된다."
+    Text = "이번 턴에 남은 실드는 제거되지 않고 다음 턴까지 유지된다."
   },
   State_44575_Name = {
-    Text = "실타래드 유지"
+    Text = "실드 유지"
   },
   State_44653_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 20을 획득한다. 획득 시 최대 HP가 50% 감소한다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 20을 획득한다. 획득 시 최대 HP가 50% 감소한다."
   },
   State_44665_Desc = {
     Text = "이번 턴 「타격」의 치명타율이 [Layer]% 증가한다."
@@ -13911,7 +14032,7 @@ local Text_State = readonly({
     Text = "거인의 패도"
   },
   State_44671_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 25를 획득한다. 획득 시 최대 HP가 3배로 증가한다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 25를 획득한다. 획득 시 최대 HP가 3배로 증가한다."
   },
   State_44672_Name = {
     Text = "축복·군체 의식"
@@ -13974,7 +14095,7 @@ local Text_State = readonly({
     Text = "유물 검은 양초 1"
   },
   State_44752_Desc = {
-    Text = "「소피아」가 HP 1을 잃을 때마다 1스택이 감소하고, 스택이 0이 되면 의도를 「눈에는 눈」으로 교체하고 [StateArg2]의 실타래드를 획득한다. 최초 발동 시 모든 스택이 회복된다."
+    Text = "「소피아」가 HP 1을 잃을 때마다 1스택이 감소하고, 스택이 0이 되면 의도를 「눈에는 눈」으로 교체하고 [StateArg2]의 실드를 획득한다. 최초 발동 시 모든 스택이 회복된다."
   },
   State_44752_Name = {
     Text = "매장된 충동"
@@ -13984,10 +14105,10 @@ local Text_State = readonly({
   },
   State_44762_Name = {Text = "찢기"},
   State_44763_Desc = {
-    Text = "모든 깨어남체의 치명타 피해 수치가 절반으로 감소한다."
+    Text = "모든 각성체의 치명타 피해 수치가 절반으로 감소한다."
   },
   State_44763_Name = {
-    Text = "<PurpleKeyWord:실타래명>"
+    Text = "<PurpleKeyWord:실명>"
   },
   State_44764_Desc = {
     Text = "「타격」을 사용할 때, 「상처」 1장을 덱에 섞어 넣는다."
@@ -14002,16 +14123,16 @@ local Text_State = readonly({
     Text = "매장된 살육"
   },
   State_44819_Desc = {
-    Text = "<PVPProtectiveKeywords:장벽>이 없을 경우 임시 <PVPProtectiveKeywords:장벽> 1스택을 획득하고, 그렇지 않으면 치명타율과 치명타 피해가 10% 증가한다."
+    Text = "<ParcloseIconKeywords:장벽>이 없을 경우 임시 <ParcloseIconKeywords:장벽> 1스택을 획득하고, 그렇지 않으면 치명타율과 치명타 피해가 10% 증가한다."
   },
   State_44819_Name = {
     Text = "<CardKeyWord:부신의 수호>"
   },
   State_44828_Desc = {
-    Text = "팀 유니크: 턴 종료 시, 장착자가 [StateArg1] 포인트의 광기를 획득합니다. 능동 피해 및 촉수 피해를 받을 때, 다음 턴 시작 시 피해의 <WeaponEffect_Num:[StateArg2]%>에 해당하는 방어막을 획득합니다. 현재 영역이 혈육인 경우, 방어막 지연을 획득하지 않고 대신 피해의 <WeaponEffect_Num:[StateArg2]%>에 해당하는 회복량을 진홍빛 용광로에 축적합니다."
+    Text = "팀 유니크: 턴 종료 시, 장비자가 [StateArg1] 포인트의 광기를 획득합니다. 능동 피해 및 촉수 피해를 받을 때, 다음 턴 시작 시 피해의 <WeaponEffect_Num:[StateArg2]%>에 해당하는 방어막을 획득합니다. 현재 영역이 혈육인 경우, 방어막 지연을 획득하지 않고 대신 피해의 <WeaponEffect_Num:[StateArg2]%>에 해당하는 회복량을 진홍빛 용광로에 축적합니다."
   },
   State_44828_WeaponDesc = {
-    Text = "턴 종료 시, 장착자가 <WeaponEffect_Num:[StateArg1]> 포인트의 광기를 획득합니다. 능동 피해 또는 촉수 피해를 받을 때, 다음 턴 시작 시 <WeaponEffect_Num:[Float:StateArg2]%> 피해에 해당하는 방어막을 획득합니다. 현재 영역이 혈육인 경우, 방어막 지연을 획득하지 않고 대신 <WeaponEffect_Num:[Float:StateArg2]%> 피해에 해당하는 회복량을 진홍빛 용광로에 축적합니다."
+    Text = "턴 종료 시, 장비자가 <WeaponEffect_Num:[StateArg1]> 포인트의 광기를 획득합니다. 능동 피해 또는 촉수 피해를 받을 때, 다음 턴 시작 시 <WeaponEffect_Num:[Float:StateArg2]%> 피해에 해당하는 방어막을 획득합니다. 현재 영역이 혈육인 경우, 방어막 지연을 획득하지 않고 대신 <WeaponEffect_Num:[Float:StateArg2]%> 피해에 해당하는 회복량을 진홍빛 용광로에 축적합니다."
   },
   State_44889_Name = {
     Text = "상태@인면개 보스@종언의 거울 1"
@@ -14046,7 +14167,7 @@ local Text_State = readonly({
   },
   State_45032_Name = {Text = "출혈"},
   State_45039_Desc = {
-    Text = "다음 턴 시작 전까지, 능동 또는 촉수 피해를 받을 때마다 다음 턴 시작 시 피해의 [Layer]%에 해당하는 방어막 획득."
+    Text = "다음 턴 시작 시까지, 공격 피해를 받을 때마다 다음 턴 시작 시 받은 피해의 [Layer]%만큼 실드를 획득한다."
   },
   State_45039_Name = {
     Text = "기적의 강림"
@@ -14058,11 +14179,11 @@ local Text_State = readonly({
     Text = "기적의 강림"
   },
   State_45049_Desc = {
-    Text = "다음 주동 공격 피해로 인한 HP 손실타래을 상쇄합니다. 최대 3 스택까지 쌓을 수 있으며, 사투 1 스택마다 장벽의 최대 스택 수가 -1 됩니다. 이미 획득한 장벽은 최대 스택 수가 감소해도 줄어들지 않습니다."
+    Text = "다음 능동 공격 피해를 상쇄한다. 최대 3스택까지 중첩할 수 있다. 스택당 사투는 실드의 중첩 가능 횟수를 1 감소시키며, 이미 획득한 실드는 중첩 가능 횟수가 감소해도 줄어들지 않는다."
   },
   State_45049_Name = {Text = "장벽"},
   State_45050_Desc = {
-    Text = "다음 주동 공격 피해로 인한 HP 손실타래을 상쇄합니다. 최대 3 스택까지 쌓을 수 있으며, 사투 1 스택마다 장벽의 최대 스택 수가 -1 됩니다. 이미 획득한 장벽은 최대 스택 수가 감소해도 줄어들지 않습니다."
+    Text = "다음 능동 공격 피해를 상쇄하며, 최대 3스택까지 중첩할 수 있다. 스택당 사투는 실드의 중첩 가능 횟수를 1 감소시키며, 이미 획득한 실드는 중첩 가능 횟수가 감소해도 줄어들지 않는다."
   },
   State_45050_Name = {
     Text = "<ReinforceColour:장벽>"
@@ -14080,11 +14201,11 @@ local Text_State = readonly({
     Text = "카드의 행동력이 감소한다."
   },
   State_45076_Desc = {
-    Text = "적용 시 대상의 실타래드와 지연 치유를 해제하고, 턴 종료 전까지 받는 치유와 실타래드 효과가 50% 감소한다."
+    Text = "적용 시 대상의 실드와 지연 치유를 해제하고, 턴 종료 전까지 받는 치유와 실드 효과가 50% 감소한다."
   },
   State_45076_Name = {Text = "중상"},
   State_45137_Desc = {
-    Text = "광기 폭발 사용 후 모든 깨어남체를 1턴간 봉인하고, 1턴간 취약을 부여한다."
+    Text = "광기 폭발 사용 후 모든 각성체를 1턴간 봉인하고, 1턴간 취약을 부여한다."
   },
   State_45137_Name = {
     Text = "원죄·행도의 해골"
@@ -14096,36 +14217,36 @@ local Text_State = readonly({
     Text = "축복·여정의 유골"
   },
   State_45148_Desc = {
-    Text = "모든 깨어남체의 치명타 피해 수치가 절반으로 감소한다."
+    Text = "모든 각성체의 치명타 피해 수치가 절반으로 감소한다."
   },
   State_45148_Name = {
-    Text = "<PurpleKeyWord:실타래명>"
+    Text = "<PurpleKeyWord:실명>"
   },
   State_45166_Desc = {
     Text = "턴 종료 전까지 장착한 명륜이 무효화된다."
   },
   State_45166_Name = {Text = "엉킴"},
   State_45206_Desc = {
-    Text = "신앙으로 세상을 구원한다. 모든 핏빛 용광로의 남은 회복량을 소모하여, 소모량의 150%에 해당하는 실타래드를 획득한다. 이 실타래드는 실타래드 보너스와 약화 효과의 영향을 받지 않으며, 실타래드 상한을 무시한다."
+    Text = "신앙으로 세상을 구원한다. 모든 핏빛 용광로의 남은 회복량을 소모하여, 소모량의 150%에 해당하는 실드를 획득한다. 이 실드는 실드 보너스와 약화 효과의 영향을 받지 않으며, 실드 상한을 무시한다."
   },
   State_45206_Name = {Text = "구원"},
   State_45248_Name = {
     Text = "카운터__[개발 전용]"
   },
   State_45328_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 자신이 <TauntKeywords:도발>과 <Block:[Block:StateArg1]>의 실타래드를 획득한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 자신이 <TauntKeywords:도발>과 <Block:[Block:StateArg1]>의 실드를 획득한다."
   },
   State_45328_Name = {
     Text = "35mm의 마법"
   },
   State_45329_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「타격」이 대상을 선택할 수 있으며, 「타격」 전에 대상의 해제 가능한 모든 긍정 상태를 그 뒤의 깨어남체에게 <PVPRepelKeywords:밀쳐내기>한다."
+    Text = "<PVPWeaponKeywords:명륜>: 「타격」이 대상을 선택할 수 있으며, 「타격」 전에 대상의 해제 가능한 모든 긍정 상태를 그 뒤의 각성체에게 <PVPRepelKeywords:밀쳐내기>한다."
   },
   State_45329_Name = {
     Text = "심해의 부름"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 「타격」 후, 손에 있는 장착한 깨어남체의 비파생 「스킬」이 순서대로 장착한 깨어남체의 다른 「스킬」로 변화한다. [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]"
+    Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 「타격」 전, 손패에 있는 장착자의 비파생 「스킬」이 순서대로 장착자의 다른 「스킬」로 변화한다. [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]"
   },
   State_45331_Name = {
     Text = "지난날의 꽃과 시"
@@ -14167,13 +14288,13 @@ local Text_State = readonly({
     Text = "사용 불가__「개발 전용」"
   },
   State_45356_Desc = {
-    Text = "턴 종료 시, 마지막으로 사용한 「스킬」 카드로 변화하며 해당 카드의 행동력 소모가 2 감소한다. 사용 후 「안개 드리운 진실타래」를 덱에 섞어 넣는다."
+    Text = "턴 종료 시, 마지막으로 사용한 「스킬」 카드로 변화하며 해당 카드의 행동력 소모가 2 감소한다. 사용 후 「안개 드리운 진실」를 덱에 섞어 넣는다."
   },
   State_45356_Name = {
-    Text = "<CardKeyWord:안개 드리운 진실타래>"
+    Text = "<CardKeyWord:안개 드리운 진실>"
   },
   State_45364_Desc = {
-    Text = "다음 턴 시작 시, 해당 깨어남체가 「타격」 [Layer]장을 획득한다."
+    Text = "다음 턴 시작 시, 해당 각성체가 「타격」 [Layer]장을 획득한다."
   },
   State_45364_Name = {
     Text = "지연 타격 획득"
@@ -14359,17 +14480,17 @@ local Text_State = readonly({
     Text = "고통 전환"
   },
   State_46508_Desc = {
-    Text = "실타래신을 받을 때 저항을 획득합니다. 저항을 보유한 상태에서 다시 실타래신 피해를 받으면 실타래신 효과를 무효화하고 데미지가 2배로 증가합니다. 이 상태는 제거할 수 없습니다."
+    Text = "실신 피해를 받으면 내성을 획득한다. 내성 보유 시 다시 실신 피해를 받으면 실신 효과를 상쇄하고 피해가 2배가 된다. 이 상태는 해제할 수 없다."
   },
   State_46508_Name = {Text = "내성"},
   State_46511_Desc = {
-    Text = "해당 깨어남체의 「천면 중첩」 피해가 [Layer] 증가합니다."
+    Text = "해당 각성체의 「천면 중첩」 피해가 [Layer] 증가합니다."
   },
   State_46511_Name = {
     Text = "천면중첩"
   },
   State_46512_Desc = {
-    Text = "턴 종료 전까지, 해당 깨어남체가 카드를 사용한 후 [Layer]의 피해를 받는다."
+    Text = "턴 종료 전까지, 해당 각성체가 카드를 사용한 후 [Layer]의 피해를 받는다."
   },
   State_46512_Name = {
     Text = "카드 봉쇄"
@@ -14405,89 +14526,89 @@ local Text_State = readonly({
   State_47096_Name = {
     Text = "원질 침전"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "광란 인격으로 전환. 혈육·우울: <EmbryoFusionIconKeywords:배아 융합> +[Blood:StateArg5], [StateArg6] 점 핏빛 용광로 회복량 축적"
   },
-  State_47192_Name = {
-    Text = "우울 인격: 다른 깨어남체도 [DescArg1]배 광기 획득. 조증 인격: 추가로 [DescArg2]배 광기 획득"
+  State_47192_Desc = {
+    Text = "우울 인격: 다른 각성체도 [DescArg1]배 광기 획득. 조증 인격: 추가로 [DescArg2]배 광기 획득"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "우울 인격으로 전환합니다. 혈육·조증: 피해량에 [DescArg1]배 <PowerIconKeywords:힘> 계수가 적용되고 목표에 200% 피해량의 <BleedingIconKeywords:출혈>을 부여하며, [StateArg7] <PowerIconKeywords:힘>을 획득합니다"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "조증 인격으로 전환. 혼돈·우울: 은열쇠 에너지 <Posse:[StateArg1]>pt 획득, 다음 열쇠 지령 2회 발동"
   },
-  State_47206_Name = {
+  State_47206_Desc = {
     Text = "조증 인격으로 전환. 심해·우울: 대상에게 <WeaknessIconKeywords:허약> 및 <VulnerabilityIconKeywords:취약>을 2턴간 부여하고, 촉수 1개 생성하며, <TentacleInjurieIconKeywords:촉수 피해> [TentaclePower:StateArg3] 증가한다."
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "우울한 인격으로 전환. 초차원·조증: 가한 피해의 15%만큼 <RetaliateIconKeywords:반격>을 획득한 후, 다른 적들에게 동일한 양의 <FixedDamage:순수 피해>를 가합니다. 이번 턴에 「영감」을 1장 사용할 때마다 해당 피해가 이번 턴 내에 [StateArg9] 증가하며, 최대 [StateArg10] 증가합니다"
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "우울 인격: 손패에서 행동력이 가장 높은 카드 [DescArg1]장의 행동력 소모 1 감소, 임시 <RetainIconKeywords:유지>를 획득. 조증 인격: 추가로 [DescArg2]회 피해"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = "\"24\"가 우울과 조증 인격 사이를 전환하며, 현재 계역과 인격에 따라 추가 효과 발동"
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "우울 인격으로 전환. 심해·조증: 이 피해는 [StateArg4]% <TentacleInjurieIconKeywords:촉수 피해> 보너스 적용, 모든 적에게 피해량의 30% <IntoxicationIconKeywords:중독> 부여"
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "우울 인격으로 전환. 혼돈·조증: 피해 3회, \"24\"가 주는 모든 피해 [StateArg2]pt 증가"
   },
-  State_47218_Name = {
-    Text = "조증 인격으로 전환. 초차원·우울: 「영감」 2장 획득, 대상의 <PowerIconKeywords:힘> [Power:StateArg8]pt 임시 감소"
+  State_47218_Desc = {
+    Text = "조광 인격으로 전환한다. 초차원·우울: 「영감」 2장을 손에 추가하고, 대상의 <ExhaustionIconKeywords:힘>을(를) 임시로 [Power:StateArg8]포인트 감소시킨다."
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "우울 인격: 손패에서 행동력이 가장 높은 카드 [DescArg1]장의 행동력 소모 1 감소, 임시 <RetainIconKeywords:유지>를 획득. <AwakerCard_24Lost:조증 인격: 추가로 [DescArg2]회 피해>"
   },
-  State_47224_Name = {
-    Text = "우울 인격: 다른 깨어남체도 [DescArg1]배 광기 획득. <AwakerCard_24Lost:조증 인격: 추가로 [DescArg2]배 광기 획득>"
+  State_47224_Desc = {
+    Text = "우울 인격: 다른 각성체도 [DescArg1]배 광기 획득. <AwakerCard_24Lost:조증 인격: 추가로 [DescArg2]배 광기 획득>"
   },
-  State_47228_Name = {
-    Text = "<AwakerCard_24Lost:우울 인격: 다른 깨어남체도 [DescArg1]배 광기 획득.> 조증 인격: 추가로 [DescArg2]배 광기 획득"
+  State_47228_Desc = {
+    Text = "<AwakerCard_24Lost:우울 인격: 다른 각성체도 [DescArg1]배 광기 획득.> 조증 인격: 추가로 [DescArg2]배 광기 획득"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:우울 인격: 손패에서 행동력이 가장 높은 카드 [DescArg1]장의 행동력 소모 1 감소, 임시 <RetainIconKeywords:유지>를 획득.> 조증 인격: 추가로 [DescArg2]회 피해"
   },
   State_47451_Name = {
     Text = "라이커 열쇠 지령 명륜 효과 사용 금지__「개발 전용」"
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "우울 인격: 손패에서 행동력이 가장 높은 카드 [DescArg1]장의 행동력 소모 2 감소, 임시 <RetainIconKeywords:유지>를 획득. 조증 인격: 추가로 [DescArg2]회 피해"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "우울 인격: 손패에서 행동력이 가장 높은 카드 [DescArg1]장의 행동력 소모 2 감소, 임시 <RetainIconKeywords:유지>를 획득. <AwakerCard_24Lost:조증 인격: 추가로 [DescArg2]회 피해>"
   },
-  State_47488_Name = {
-    Text = "우울 인격: 추가로 <Energy:[DescArg1]>pt 광기 획득. 조증 인격: 추가로 [DescArg2]회 실타래드 획득"
+  State_47488_Desc = {
+    Text = "우울 인격: 추가로 <Energy:[DescArg1]>pt 광기 획득. 조증 인격: 추가로 [DescArg2]회 실드 획득"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:우울 인격: 손패에서 행동력이 가장 높은 카드 [DescArg1]장의 행동력 소모 2 감소, 임시 <RetainIconKeywords:유지>를 획득.> 조증 인격: 추가로 [DescArg2]회 피해"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "우울 인격: 추가로 <Energy:[DescArg1]>pt 광기 획득. <AwakerCard_24Lost:조증 인격: 추가로 [DescArg2]회 피해>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "우울 인격: 추가로 <Energy:[DescArg1]>pt 광기 획득. 조증 인격: 추가로 [DescArg2]회 피해"
   },
-  State_47494_Name = {
-    Text = "우울 인격: 다른 깨어남체에게 [DescArg1]배 광기 부여하고, 모든 적에게 [DescArg3]턴 동안 <WeaknessIconKeywords:허약>을 부여한다. 조증 인격: 추가로 [DescArg2]배 광기 획득하고, 모든 적에게 [DescArg3]턴 동안 <VulnerabilityIconKeywords:취약>을 부여한다."
+  State_47494_Desc = {
+    Text = "우울 인격: 다른 각성체에게 [DescArg1]배 광기 부여하고, 모든 적에게 [DescArg3]턴 동안 <WeaknessIconKeywords:허약>을 부여한다. 조증 인격: 추가로 [DescArg2]배 광기 획득하고, 모든 적에게 [DescArg3]턴 동안 <VulnerabilityIconKeywords:취약>을 부여한다."
   },
-  State_47495_Name = {
-    Text = "우울 인격: 다른 깨어남체에게 [DescArg1]배 광기 부여하고, 모든 적에게 [DescArg3]턴 동안 <WeaknessIconKeywords:허약>을 부여한다. <AwakerCard_24Lost:조증 인격: 추가로 [DescArg2]배 광기 획득하고, 모든 적에게 [DescArg3]턴 동안 <VulnerabilityIconKeywords:취약>을 부여한다>"
+  State_47495_Desc = {
+    Text = "우울 인격: 다른 각성체에게 [DescArg1]배 광기 부여하고, 모든 적에게 [DescArg3]턴 동안 <WeaknessIconKeywords:허약>을 부여한다. <AwakerCard_24Lost:조증 인격: 추가로 [DescArg2]배 광기 획득하고, 모든 적에게 [DescArg3]턴 동안 취약을 부여한다>"
   },
-  State_47496_Name = {
-    Text = "<AwakerCard_24Lost:우울 인격: 다른 깨어남체에게 [DescArg1]배 광기 부여하고, 모든 적에게 [DescArg3]턴 동안 허약을 부여한다.> 조증 인격: 추가로 [DescArg2]배 광기 획득하고, 모든 적에게 [DescArg3]턴 동안 <VulnerabilityIconKeywords:취약>을 부여한다."
+  State_47496_Desc = {
+    Text = "<AwakerCard_24Lost:우울 인격: 다른 각성체에게 [DescArg1]배 광기 부여하고, 모든 적에게 [DescArg3]턴 동안 허약을 부여한다.> 조증 인격: 추가로 [DescArg2]배 광기 획득하고, 모든 적에게 [DescArg3]턴 동안 <VulnerabilityIconKeywords:취약>을 부여한다."
   },
-  State_47498_Name = {
-    Text = "<AwakerCard_24Lost:우울 인격: 추가로 <Energy:[DescArg1]>pt 광기 획득.> 조증 인격: 추가로 [DescArg2]회 피해"
+  State_47498_Desc = {
+    Text = "<AwakerCard_24Lost:우울 인격: 추가로 [DescArg1]pt 광기 획득.> 조증 인격: 추가로 [DescArg2]회 피해"
   },
-  State_47499_Name = {
-    Text = "<AwakerCard_24Lost:우울 인격: 추가로 <Energy:[DescArg1]>pt 광기 획득.> 조증 인격: 추가로 [DescArg2]회 실타래드 획득"
+  State_47499_Desc = {
+    Text = "<AwakerCard_24Lost:우울 인격: 추가로 [DescArg1]pt 광기 획득.> 조증 인격: 추가로 [DescArg2]회 실드 획득"
   },
-  State_47500_Name = {
-    Text = "우울 인격: 추가로 <Energy:[DescArg1]>pt 광기 획득. <AwakerCard_24Lost:조증 인격: 추가로 [DescArg2]회 실타래드 획득>"
+  State_47500_Desc = {
+    Text = "우울 인격: 추가로 <Energy:[DescArg1]>pt 광기 획득. <AwakerCard_24Lost:조증 인격: 추가로 [DescArg2]회 실드 획득>"
   },
   State_47517_Desc = {
     Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 다른 웨이크업 바디의 [StateArg1] 장 카드를 버리고, 버리기에 성공하면 [StateArg2] 장의 카드를 뽑습니다."
@@ -14499,7 +14620,7 @@ local Text_State = readonly({
     Text = "은빛 물고기의 결심 카운터__[개발 전용]"
   },
   State_47528_Desc = {
-    Text = "본 턴에 「타격」 + [DescArg1]% 피해 <PVPPenetrateKeywords:관통>."
+    Text = "이번 턴에 「타격」이 대상 뒤의 적에게도 절반의 피해를 준다."
   },
   State_47528_Name = {Text = "여위"},
   State_47530_Desc = {
@@ -14545,13 +14666,13 @@ local Text_State = readonly({
     Text = "<WeaknessColour:얽힘>"
   },
   State_47830_Desc = {
-    Text = "적용 시 대상의 실타래드와 지연 치유를 해제하고, 턴 종료 전까지 받는 치유와 실타래드 효과가 50% 감소한다."
+    Text = "적용 시 대상의 실드와 지연 치유를 해제하고, 턴 종료 전까지 받는 치유와 실드 효과가 50% 감소한다."
   },
   State_47830_Name = {
     Text = "<PVPVulnerabilityIconColour:중상>"
   },
   State_47831_Desc = {
-    Text = "턴 종료 전까지 어떠한 행동도 할 수 없으며, 실타래신 데미지를 받으면 대상은 내성을 획득합니다. 내성을 가진 상태에서 다시 실타래신 데미지를 받으면 실타래신 효과가 상쇄되고 데미지가 두 배로 증가합니다. 이 상태는 해제할 수 없습니다."
+    Text = "턴 종료 전까지 아무런 행동도 할 수 없다. 실신 피해를 받으면 대상이 내성을 획득하며, 내성 보유 시 다시 실신 피해를 받으면 실신 효과를 상쇄하고 피해가 2배가 된다."
   },
   State_47831_Name = {
     Text = "<ComaColour:석화>"
@@ -14581,7 +14702,7 @@ local Text_State = readonly({
     Text = "<PVPEmptinessColour:공허>"
   },
   State_47843_Desc = {
-    Text = "깨어남체를 사망 상태에서 벗어나게 하여 해당 깨어남체의 전체 카드를 덱에 넣는다."
+    Text = "각성체를 사망 상태에서 벗어나게 하여 해당 각성체의 전체 카드를 덱에 넣는다."
   },
   State_47843_Name = {
     Text = "<PVPResurrectionColour:부활>"
@@ -14604,19 +14725,19 @@ local Text_State = readonly({
   State_47873_Name = {
     Text = "<PVPVulnerabilityIconColour:출혈>"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "현재 팀 계역에 따라 다른 효과 적용"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "혈육: 「24」가 행동력 1pt 소모 시 <EmbryoFusionIconKeywords:배아 융합> +[Blood:DescArg1], <PowerIconKeywords:힘>을 [StateArg3]pt 획득, 「24」 광기 폭발 추가로 300% 힘 보너스 적용"
   },
-  State_47889_Name = {
+  State_47889_Desc = {
     Text = "심해: \"24\"가 주는 피해에 [StateArg2]% <TentacleInjurieIconKeywords:촉수 피해> 보너스 적용, 피해량의 10% <IntoxicationIconKeywords:중독> 부여. \"24\"의 광기 폭발 시 적의 <IntoxicationIconKeywords:중독> [StateArg6]% 발동"
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "혼돈: 「24」의 크리티컬 확률 및 크리티컬 피해 +[StateArg4]%. 키오더 사용 시마다 「24」의 광기 폭발 최종 피해 [StateArg1]% 증가"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "초차원: \"24\"가 주는 피해에 [StateArg5]% <RetaliateIconKeywords:반격> 보너스 적용, 턴 종료 시 버린 카드 더미에 「영감」 1장 추가, 손패 상한 +2"
   },
   State_48009_Desc = {
@@ -14652,16 +14773,16 @@ local Text_State = readonly({
   State_48013_Name = {
     Text = "<CardKeyWord:각인: 고급 합주>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:모의 연역>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord:영혼의 탄생>"
   },
-  State_48021_Name = {
-    Text = "<CardKeyWord:안개 드리운 진실타래>"
+  State_48021_Desc = {
+    Text = "<CardKeyWord:안개 드리운 진실>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:별빛 모방>"
   },
   State_48099_Desc = {
@@ -14671,22 +14792,22 @@ local Text_State = readonly({
     Text = "파블로프 행동 연구"
   },
   State_48099_WeaponDesc = {
-    Text = "장착한 깨어남체의 턴 종료 후 광기 3pt를 획득한다. 장착한 깨어남체의 광기 회충이 10을 초과할 경우, 추가로 광기 2pt를 획득한다."
+    Text = "장착한 각성체의 턴 종료 후 광기 3pt를 획득한다. 장착한 각성체의 광기 회충이 10을 초과할 경우, 추가로 광기 2pt를 획득한다."
   },
   State_48100_Name = {
     Text = "상태@24 파블로프 행동 연구 카운트"
   },
   State_48100_WeaponDesc = {
-    Text = "장착한 깨어남체의 턴 종료 후 광기 3pt를 획득한다. 장착한 깨어남체의 광기 회충이 10을 초과할 경우, 추가로 광기 2pt를 획득한다."
+    Text = "장착한 각성체의 턴 종료 후 광기 3pt를 획득한다. 장착한 각성체의 광기 회충이 10을 초과할 경우, 추가로 광기 2pt를 획득한다."
   },
   State_48107_Desc = {
-    Text = "매 턴 장착한 깨어남체가 처음 사용하는 「스킬」의 피해가 [StateArg1]% 증가한다."
+    Text = "매 턴 장착한 각성체가 처음 사용하는 「스킬」의 피해가 [StateArg1]% 증가한다."
   },
   State_48107_Name = {
     Text = "거인의 검"
   },
   State_48108_Desc = {
-    Text = "장착한 깨어남체가 매 턴 처음으로 「스킬」을 사용한 후, 그 스킬의 행동력 소모가 [StateArg1] 감소한 복사본 1장을 덱에 섞어 넣는다."
+    Text = "장착한 각성체가 매 턴 처음으로 「스킬」을 사용한 후, 그 스킬의 행동력 소모가 [StateArg1] 감소한 복사본 1장을 덱에 섞어 넣는다."
   },
   State_48108_Name = {
     Text = "회전, 회전"
@@ -14698,7 +14819,7 @@ local Text_State = readonly({
     Text = "거울 속의 사람"
   },
   State_48140_Desc = {
-    Text = "탐색 시작 시, '24'는 우울한 인격 상태로 진입합니다.\n<School_1:혼돈·우울>: <Posse:[StateArg1]> 점의 은열쇠 에너지를 획득하고, 다음 은열쇠가 2회 발동됩니다.\n<School_1:혼돈·조증>: 3회 피해를 가하며, '24'가 가하는 모든 피해가 [StateArg2] 증가합니다.\n<School_2:심해·우울>: 대상에게 <WeaknessIconKeywords:허약>과 <VulnerabilityIconKeywords:취약>을 2턴 부여하고, 촉수 1개를 생성하며, <TentacleInjurieIconKeywords:촉수 피해>+ [StateArg3].\n<School_2:심해·조증>: 해당 피해는 [StateArg4]% <TentacleInjurieIconKeywords:촉수 피해> 보너스를 받으며, 모든 적에게 가한 피해의 30%만큼 <IntoxicationIconKeywords:중독>을 부여합니다.\n<School_3:혈육·우울>: <EmbryoFusionIconKeywords:배아 융합> +[Blood:StateArg5], [StateArg6] 점의 진홍빛 용광로 회복량을 축적합니다.\n<School_3:혈육·조증>: 피해는 6배의 <PowerIconKeywords:힘> 보너스를 받으며 대상에게 가한 피해의 200%만큼 <BleedingIconKeywords:출혈>을 부여하고, [StateArg7] 점의 <PowerIconKeywords:힘>을 획득합니다.\n<School_4:초차원·우울>: 「영감」 2장을 손에 추가하고, 대상의 <PowerIconKeywords:힘>을 임시로 [StateArg8] 감소시킵니다.\n<School_4:초차원·조증>: 가한 피해의 15%만큼 <RetaliateIconKeywords:반격>을 획득한 후, 다른 적들에게 동일한 양의 <FixedDamage:순수 피해>를 가합니다. 이번 턴에 「영감」을 1장 사용할 때마다 해당 피해가 이번 턴 내에 [StateArg9] 증가하며, 최대 [StateArg10] 증가합니다."
+    Text = "탐색 시작 시, 「24」가 우울 인격 상태에 진입한다.\n\n<School_1:혼돈·우울>: <Posse:[StateArg1]>의 은열쇠 에너지를 획득하고, 다음 열쇠 지령이 2회 발동한다.\n\n<School_1:혼돈·조증>: 피해를 3회 주고, 「24」가 주는 모든 피해가 [StateArg2]pt 증가한다.\n\n<School_2:심해·우울>: 대상에게 <WeaknessIconKeywords:허약>과 <VulnerabilityIconKeywords:취약>을 2턴간 부여하고, 촉수 1개를 생성하며, <TentacleInjurieIconKeywords:촉수 피해>가 [StateArg3]pt 증가한다.\n\n<School_2:심해·조증>: 이 피해는 [StateArg4]%의 <TentacleInjurieIconKeywords:촉수 피해> 보너스를 받으며, 모든 적에게 피해량의 30%만큼 <IntoxicationIconKeywords:중독>을 부여한다.\n\n<School_3:혈육·우울>: <EmbryoFusionIconKeywords:배아 융합>이 [Blood:StateArg5]% 증가하고, [StateArg6]pt의 핏빛 용광로 회복량을 적립한다.\n\n<School_3:혈육·조증>: 피해는 6배의 <PowerIconKeywords:힘> 보너스를 받으며, 대상에게 피해량의 200%만큼 <BleedingIconKeywords:출혈>을 부여하고, [StateArg7]pt의 <PowerIconKeywords:힘>을 획득한다.\n\n<School_4:초차원·우울>: 「영감」 2장을 손에 넣고, 대상의 <ExhaustionIconKeywords:힘>을 [StateArg8]pt 임시 감소시킨다.\n\n<School_4:초차원·조증>: 피해량의 15%만큼 <RetaliateIconKeywords:반격>을 획득한 후, 다른 모든 적에게 동일한 <FixedDamage:잠금 피해>를 준다. 이번 턴에 「영감」을 1장 사용할 때마다, 해당 피해가 이번 턴 내에서 [StateArg9]pt 증가하며, 최대 [StateArg10]pt까지 증가한다."
   },
   State_48140_Name = {
     Text = "계역과 인격 효과"
@@ -14731,11 +14852,9 @@ local Text_State = readonly({
     Text = "'24' 체험"
   },
   State_48589_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러질 때 깨어남하여 HP를 회복하고 원래의 2배로 증가하며 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러질 때 각성하여 HP를 회복하고 원래의 2배로 증가하며 진정한 형태로 전투를 시작한다."
   },
-  State_48589_Name = {
-    Text = "미깨어남"
-  },
+  State_48589_Name = {Text = "미각성"},
   State_48607_Name = {
     Text = "공용 카드 원본 행동력 감소__「개발 전용」"
   },
@@ -14746,13 +14865,13 @@ local Text_State = readonly({
     Text = "생생불식"
   },
   State_48923_Desc = {
-    Text = "그림자 「24」가 깨어남했다. 마지막 「살려줘」를 사용하여 기회를 찾아라!"
+    Text = "그림자 「24」가 각성했다. 마지막 「살려줘」를 사용하여 기회를 찾아라!"
   },
   State_48923_Name = {
-    Text = "그림자 \"24\" 깨어남!"
+    Text = "그림자 \"24\" 각성!"
   },
   State_48923_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_49063_Desc = {
     Text = "로탄의 「타격」 피해가 30% 증가한다."
@@ -14784,7 +14903,7 @@ local Text_State = readonly({
   State_49149_WeaponDesc = {
     Text = "사용 후 영구적으로 제거된다."
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "열쇠 에너지 100 획득"
   },
   State_49225_Desc = {
@@ -14841,7 +14960,7 @@ local Text_State = readonly({
   },
   State_49526_Name = {Text = "파종"},
   State_49542_Desc = {
-    Text = "팀 유일: 전투 시작 후, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 힘을 획득한다. 현재 계역이 「심해」일 경우, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg2]%>만큼의 촉수 피해가 추가로 증가한다."
+    Text = "팀 유일: 전투 시작 후, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 힘을 획득한다. 현재 계역이 「심해」일 경우, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg2]%>만큼의 촉수 피해가 추가로 증가한다."
   },
   State_49542_WeaponDesc = {
     Text = "전투 시작 후, <WeaponEffect_Num:[Power:DescArg1]>의 힘을 획득한다. 현재 계역이 「심해」일 경우, <WeaponEffect_Num:[DescArg2]>의 촉수 피해를 추가로 획득한다."
@@ -14851,7 +14970,7 @@ local Text_State = readonly({
   },
   State_49546_Name = {Text = "열진"},
   State_49547_Desc = {
-    Text = "사망 후, 아란 대장이 [StateArg1]의 힘과 최대 HP의 50%에 해당하는 실타래드를 획득한다."
+    Text = "사망 후, 아란 대장이 [StateArg1]의 힘과 최대 HP의 50%에 해당하는 실드를 획득한다."
   },
   State_49547_Name = {Text = "충성"},
   State_49558_Desc = {
@@ -14861,31 +14980,29 @@ local Text_State = readonly({
     Text = "모래의 기원"
   },
   State_49582_Desc = {
-    Text = "이번 전투에서 매 턴 남은 실타래드는 제거되지 않고 계속 유지된다."
+    Text = "이번 전투에서 매 턴 남은 실드는 제거되지 않고 계속 유지된다."
   },
   State_49582_Name = {
-    Text = "실타래드 영구 유지"
+    Text = "실드 영구 유지"
   },
   State_49583_Desc = {
-    Text = "턴 종료 시, [StateArg1]의 실타래드를 획득하며, 경계 보너스가 적용된다."
+    Text = "턴 종료 시, [StateArg1]의 실드를 획득하며, 경계 보너스가 적용된다.\n"
   },
   State_49583_Name = {
-    Text = "아란의 실타래드"
+    Text = "아란의 실드"
   },
   State_49595_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_49595_Name = {
-    Text = "미깨어남"
-  },
+  State_49595_Name = {Text = "미각성"},
   State_49596_Desc = {
-    Text = "「공상의 검」이 깨어남하여, 더 많은 실타래드와 힘을 획득하게 되었다."
+    Text = "「공상의 검」이 각성하여, 더 많은 실드와 힘을 획득하게 되었다."
   },
   State_49596_Name = {
-    Text = "엘바 깨어남!"
+    Text = "엘바 각성!"
   },
   State_49596_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_49597_Name = {
     Text = "이번 턴에 이미 마비됨__[개발 전용]"
@@ -14936,7 +15053,7 @@ local Text_State = readonly({
     Text = "주는 모든 피해가 [DescArg1]% 감소한다."
   },
   State_49627_Desc = {
-    Text = "초기에 <PVPProtectiveKeywords:장벽> 2스택을 보유한다. 사망 시, 모든 「누비아」가 [StateArg1]의 힘을 획득한다."
+    Text = "초기에 <ParcloseIconKeywords:장벽> 2스택을 보유한다. 사망 시, 모든 「누비아」가 [StateArg1]의 힘을 획득한다."
   },
   State_49627_Name = {
     Text = "혈맥 분출"
@@ -14951,7 +15068,7 @@ local Text_State = readonly({
     Text = "블랙 산양 시리즈 몬스터인지 확인하는 상태"
   },
   State_49833_Desc = {
-    Text = "턴 종료 시, 모든 적에게 1턴간 「실타래명」 상태를 부여한다. 자신의 실타래드가 파괴되면, 「실타래명」 상태가 취소된다."
+    Text = "턴 종료 시, 모든 적에게 1턴간 「실명」 상태를 부여한다. 자신의 실드가 파괴되면, 「실명」 상태가 취소된다."
   },
   State_49833_Name = {
     Text = "모래먼지 벽장"
@@ -14963,7 +15080,7 @@ local Text_State = readonly({
     Text = "턴 종료 후 <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 죽음 저항이 발동된 후 <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다. 응급 영지체 사용 후, 행동력 상한이 3 증가하고, 매 턴 드로우 수가 3 증가한다."
   },
   State_49877_Desc = {
-    Text = "카드의 행동력 소모를 감소시킨다. 사용 후, 변이 1스택당 무작위 변이 카드 1장을 손에 넣고, 해당 상태를 제거한다. 이 상태는 전투 종료 후에도 유지된다."
+    Text = "카드의 행동력 소모를 감소시킨다. 예비 사용 후, 변이 1스택당 무작위 변이 카드 1장을 손에 넣고, 해당 상태를 제거한다. 이 상태는 전투 종료 후에도 유지된다."
   },
   State_49877_Name = {
     Text = "<AberrationKeywords:변이>"
@@ -14972,10 +15089,10 @@ local Text_State = readonly({
     Text = "각 스택의 둔화는 카드의 행동력 소모를 1 증가시킨다."
   },
   State_49954_Desc = {
-    Text = "모든 깨어남체의 치명타 피해 수치가 절반으로 감소한다."
+    Text = "모든 각성체의 치명타 피해 수치가 절반으로 감소한다."
   },
   State_49954_Name = {
-    Text = "<BlindingKeywords:실타래명>"
+    Text = "<BlindingKeywords:실명>"
   },
   State_49954_WeaponDesc = {
     Text = "각 스택의 둔화는 카드의 행동력 소모를 1 증가시킨다."
@@ -14990,7 +15107,7 @@ local Text_State = readonly({
     Text = "각 스택의 둔화는 카드의 행동력 소모를 1 증가시킨다."
   },
   State_49958_Desc = {
-    Text = "능동 피해 및 촉수 피해를 받을 때, 공격 각성체의 광기 폭발과 모든 카드를 1턴 봉인하고, <ResentChainsKeywords:증오의 사슬> 1층을 제거합니다."
+    Text = "능동 피해를 받을 때, 공격한 각성체의 광기 폭발과 모든 카드를 1턴간 봉인하고, <ResentChainsKeywords:증오의 사슬> 1스택을 제거한다. 턴 시작 시 모두 제거된다."
   },
   State_49958_Name = {
     Text = "<ResentChainsKeywords1:원한의 사슬>"
@@ -15026,7 +15143,7 @@ local Text_State = readonly({
     Text = "지연 열쇠 지령"
   },
   State_50333_Desc = {
-    Text = "턴 종료 시 모든 깨어남체가 광기를 잃는다."
+    Text = "턴 종료 시 모든 각성체가 광기를 잃는다."
   },
   State_50333_Name = {
     Text = "<EmptinessKeywords:공허>"
@@ -15118,19 +15235,17 @@ local Text_State = readonly({
     Text = "피해 면역"
   },
   State_51695_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_51695_Name = {
-    Text = "미깨어남"
-  },
+  State_51695_Name = {Text = "미각성"},
   State_51696_Desc = {
-    Text = "「바다의 사도」가 깨어남했으며, 그녀는 광기 폭발에 대해 더 강력한 대응 수단을 가졌다."
+    Text = "「바다의 사도」가 각성했으며, 그녀는 광기 폭발에 대해 더 강력한 대응 수단을 가졌다."
   },
   State_51696_Name = {
-    Text = "미리암 깨어남!"
+    Text = "미리암 각성!"
   },
   State_51696_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_51739_Desc = {
     Text = "턴 종료 시 무작위로 「신국의 환영」 1장을 획득한다. 해제할 수 없다."
@@ -15145,7 +15260,7 @@ local Text_State = readonly({
     Text = "불멸의 경건"
   },
   State_51741_Desc = {
-    Text = "턴 시작 시 [Layer]pt의 실타래드를 획득한다. 해제할 수 없다."
+    Text = "턴 시작 시 [Layer]pt의 실드를 획득한다. 해제할 수 없다."
   },
   State_51741_Name = {
     Text = "확고한 자아"
@@ -15157,7 +15272,7 @@ local Text_State = readonly({
     Text = "헌신의 계시"
   },
   State_51743_Desc = {
-    Text = "이번 턴에 촉수가 공격할 때마다, 촉수 자세에 따라 다음 효과를 획득한다. 조수: 모든 깨어남체가 <Energy:[Energy:StateArg1]>의 광기를 획득한다. 정해: 모든 적에게 [StateArg2]pt의 <IntoxicationIconKeywords:중독>을 부여한다. 노도: 임시 <TentacleInjurieIconKeywords:촉수 피해>가 [StateArg3] 증가한다."
+    Text = "이번 턴에 촉수가 공격할 때마다, 촉수 자세에 따라 다음 효과를 획득한다. 조수: 모든 각성체가 <Energy:[Energy:StateArg1]>의 광기를 획득한다. 정해: 모든 적에게 [StateArg2]pt의 <IntoxicationIconKeywords:중독>을 부여한다. 노도: 임시 <TentacleInjurieIconKeywords:촉수 피해>가 [StateArg3] 증가한다."
   },
   State_51743_Name = {
     Text = "모신의 축복"
@@ -15184,7 +15299,7 @@ local Text_State = readonly({
     Text = "「잉태」가 추가 효과를 획득한다: 5스택일 때 즉시 「물의 자식」 1명을 소환하며, 최대 2명의 「물의 자식」까지 존재할 수 있다."
   },
   State_51820_Name = {
-    Text = "미리암 깨어남"
+    Text = "미리암 각성"
   },
   State_51822_Desc = {
     Text = "광기 폭발을 발동할 때마다 「잉태」 1스택이 증가하며, 잉태 1스택당 [StateArg1]의 힘을 획득한다. 최대 5스택까지 증가할 수 있다."
@@ -15205,7 +15320,7 @@ local Text_State = readonly({
     Text = "부활 쿨다운"
   },
   State_52116_Desc = {
-    Text = "턴 종료 전까지, 해당 깨어남체가 광기 폭발을 사용한 후 [Layer]의 피해를 받는다."
+    Text = "턴 종료 전까지, 해당 각성체가 광기 폭발을 사용한 후 [Layer]의 피해를 받는다."
   },
   State_52116_Name = {
     Text = "폭발 봉인"
@@ -15223,7 +15338,7 @@ local Text_State = readonly({
     Text = "심연을 향한 기도"
   },
   State_53144_Desc = {
-    Text = "매 턴 시작 시 <Block:[Block:StateArg1]>의 실타래드를 획득한다."
+    Text = "매 턴 시작 시 <Block:[Block:StateArg1]>의 실드를 획득한다."
   },
   State_53144_Name = {
     Text = "<CardKeyWord:자아 견지>"
@@ -15235,7 +15350,7 @@ local Text_State = readonly({
     Text = "<CardKeyWord:헌신의 계시>"
   },
   State_53673_Desc = {
-    Text = "선체 분열의 최대 보유 수량은 10장이다."
+    Text = "선체 분열은 최대 10장까지 보유할 수 있다."
   },
   State_53673_Name = {
     Text = "선체 분열 제한"
@@ -15247,25 +15362,25 @@ local Text_State = readonly({
     Text = "미리암 체험"
   },
   State_53755_Desc = {
-    Text = "모든 깨어남체가 부여하는 <PowerIconKeywords:힘>, <RetaliateIconKeywords:반격>, <IntoxicationIconKeywords:중독>이 [DescArg1]% 증가한다. 「분화 장편」이 부여하는 <PowerIconKeywords:힘>이 증가한다."
+    Text = "모든 각성체가 부여하는 <PowerIconKeywords:힘>, <RetaliateIconKeywords:반격>, <IntoxicationIconKeywords:중독>이 [DescArg1]% 증가한다. 「분화 장편」이 부여하는 <PowerIconKeywords:힘>이 증가한다."
   },
   State_53755_Name = {
     Text = "기이시편·공포"
   },
   State_53756_Desc = {
-    Text = "모든 깨어남체가 획득하는 광기가 [DescArg1]% 증가하며, 턴 종료 시의 행동력과 명령 카드는 다음 턴까지 유지된다. 「분화 장편」이 주는 광기 획득량이 증가한다."
+    Text = "모든 각성체가 획득하는 광기가 [DescArg1]% 증가하며, 턴 종료 시의 행동력과 명령 카드는 다음 턴까지 유지된다. 「분화 장편」이 주는 광기 획득량이 증가한다."
   },
   State_53756_Name = {
     Text = "환몽시편·희"
   },
   State_53758_Desc = {
-    Text = "모든 깨어남체가 주는 최종 피해가 [DescArg1]% 증가하며, 「분화 장편」이 증가시키는 치명타율과 치명타 피해가 증가한다."
+    Text = "모든 각성체가 주는 최종 피해가 [DescArg1]% 증가하며, 「분화 장편」이 증가시키는 치명타율과 치명타 피해가 증가한다."
   },
   State_53758_Name = {
     Text = "망상시편·노"
   },
   State_53759_Desc = {
-    Text = "모든 깨어남체가 주는 실타래드와 HP 회복, 부여하는 <PowerIconKeywords:힘> 감소 효과가 [DescArg1]% 증가하며, 「분화 장편」이 주는 회복량이 증가한다."
+    Text = "모든 각성체가 주는 실드와 HP 회복, 부여하는 <ExhaustionIconKeywords:힘> 감소 효과가 [DescArg1]% 증가하며, 「분화 장편」이 주는 회복량이 증가한다."
   },
   State_53759_Name = {
     Text = "애통시편·애"
@@ -15274,37 +15389,37 @@ local Text_State = readonly({
     Text = "장식품 이율배반"
   },
   State_53772_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 아군이 장착한 깨어남체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 아군이 장착한 각성체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
   },
   State_53870_Name = {
-    Text = "장식품 36호실타래의 고리"
+    Text = "장식품 36호실의 고리"
   },
   State_53870_WeaponDesc = {
-    Text = "장착한 깨어남체의 카드를 드로우할 때, 해당 카드의 행동력 소모가 0~3 사이에서 무작위로 변화한다."
+    Text = "장착한 각성체의 카드를 드로우할 때, 해당 카드의 행동력 소모가 0~3 사이에서 무작위로 변화한다."
   },
   State_53981_Name = {
     Text = "장식품 약재의 꿈 검은 인장 교정"
   },
   State_53981_WeaponDesc = {
-    Text = "전투 시작 후, 추가로 장착한 깨어남체의 한 세트 카드를 덱에 섞어 넣는다."
+    Text = "전투 시작 후, 추가로 장착한 각성체의 한 세트 카드를 덱에 섞어 넣는다."
   },
   State_54002_Name = {
     Text = "상태@장식품 약재의 꿈 필터링 표식"
   },
   State_54002_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 아군이 장착한 깨어남체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 아군이 장착한 각성체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
   },
   State_54011_Name = {
     Text = "상태@장식품 약재의 꿈 복제1 사용 가능"
   },
   State_54011_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 아군이 장착한 깨어남체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 아군이 장착한 각성체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
   },
   State_54012_Name = {
     Text = "상태@장식품 약재의 꿈 복제2 사용 가능"
   },
   State_54012_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 아군이 장착한 깨어남체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 아군이 장착한 각성체의 방어력의 100%만큼 <RetaliateIconKeywords:반격>을 획득한다. 그리고 자신의 현재 <RetaliateIconKeywords:반격>이 10% 증가한다."
   },
   State_54013_Desc = {
     Text = "이번 턴 내에서 영역 숙련이 [Layer]pt 증가한다."
@@ -15319,7 +15434,7 @@ local Text_State = readonly({
     Text = "영역 숙련"
   },
   State_54043_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 이번 턴 내에서 자신의 실타래드와 치유 강효가 2배로 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 이번 턴 내에서 자신의 실드와 치유 강효가 2배로 증가한다."
   },
   State_54044_Desc = {
     Text = "2배의 피해를 입히고 환형 라모나의 은열쇠 충전에 상응하는 은열쇠 에너지를 추가로 600% 획득하지만, 사용 후 <DepleteIconKeywords:소모>됩니다."
@@ -15337,13 +15452,13 @@ local Text_State = readonly({
     Text = "턴 시작 시, [StateArg1]의 HP를 회복하며, [Layer]턴 동안 지속된다."
   },
   State_54046_Name = {
-    Text = "이성, 진리와 현실타래"
+    Text = "이성, 진리와 현실"
   },
   State_54071_Desc = {
     Text = "오지에가 가하는 능동 피해 횟수 +1, [Layer] 턴 동안 지속됩니다."
   },
   State_54071_Name = {
-    Text = "칠예, 팔덕"
+    Text = "헌신의 결의"
   },
   State_54121_Desc = {
     Text = "이번 전투에서 「혼돈의 짐승」이 주는 기본 피해가 [Layer]% 증가한다."
@@ -15364,7 +15479,7 @@ local Text_State = readonly({
     Text = "자아의 장례식"
   },
   State_54416_Desc = {
-    Text = "깨어남체의 최대 광기 보유량이 2배로 증가한다. 광기가 기본 광기의 2배에 도달하면 초한 폭발을 발동할 수 있으며, 광기 폭발 발동 후 남은 광기가 절반으로 감소한다."
+    Text = "각성체의 최대 광기 보유량이 2배로 증가한다. 광기가 기본 광기의 2배에 도달하면 초한 폭발을 발동할 수 있으며, 광기 폭발 발동 후 남은 광기가 절반으로 감소한다."
   },
   State_54416_Name = {
     Text = "<OverLimitUtlSkillKeywords:초한 폭발>"
@@ -15373,16 +15488,16 @@ local Text_State = readonly({
     Text = "손의 배아를 소모하여 강력한 포식 효과를 발동한다."
   },
   State_54561_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 피해가 장착한 깨어남체의 공격력의 <WeaponEffect_Num:[StateArg1]%>만큼 증가한다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체가 포식 효과를 발동할 때마다 추가로 장착한 깨어남체가 주는 피해가 장착한 깨어남체의 공격력의 3%만큼 증가한다."
+    Text = "팀 유일: 장착한 각성체가 주는 피해가 장착한 각성체의 공격력의 <WeaponEffect_Num:[StateArg1]%>만큼 증가한다. 현재 계역이 「혈육」일 경우, 장착한 각성체가 포식 효과를 발동할 때마다 추가로 장착한 각성체가 주는 피해가 장착한 각성체의 공격력의 3%만큼 증가한다."
   },
   State_54561_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 피해가 [DescArg1] 증가한다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체가 포식 효과를 발동할 때마다 추가로 장착한 깨어남체가 주는 피해가 [DescArg2] 증가한다."
+    Text = "장착한 각성체가 주는 피해가 [DescArg1] 증가한다. 현재 계역이 「혈육」일 경우, 장착한 각성체가 포식 효과를 발동할 때마다 추가로 장착한 각성체가 주는 피해가 [DescArg2] 증가한다."
   },
   State_54568_Name = {
     Text = "행성의 종말에 이를 때까지"
   },
   State_54597_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 적의 깨어남체가 사망한 후, [StateArg1] <StrongEffectKeywords:증폭>을 얻고, 그의 산출력 소모가 가장 높으며 <PVPVoidKeywords:허무>가 부여된 「스킬」을 손에 넣습니다."
+    Text = "<PVPWeaponKeywords:명륜>: 적의 각성체가 사망하면, [StateArg1]의 <StrongEffectKeywords:강효>를 획득하고, 그 각성체의 행동력 소모가 가장 높은 <PVPVoidKeywords:공허> 「스킬」을 손에 넣는다."
   },
   State_54597_Name = {
     Text = "무수한 총애의 시선"
@@ -15394,17 +15509,17 @@ local Text_State = readonly({
     Text = "뒤틀린 시체의 광연"
   },
   State_54798_Desc = {
-    Text = "모든 깨어남체가 주는 실타래드, HP 회복, 힘 감소 효과가 [StateArg1]% 증가하며, 분화 장편의 회복 효과가 증가한다."
+    Text = "모든 각성체가 주는 실드, HP 회복, 힘 감소 효과가 [StateArg1]% 증가하며, 분화 장편의 회복 효과가 증가한다."
   },
   State_54798_Name = {Text = "「애」"},
   State_54799_Desc = {
-    Text = "모든 깨어남체가 주는 반격, 중독, 힘 획득 효과가 [StateArg1]% 증가한다. 분화 장편의 힘 획득량이 증가한다."
+    Text = "모든 각성체가 주는 반격, 중독, 힘 획득 효과가 [StateArg1]% 증가한다. 분화 장편의 힘 획득량이 증가한다."
   },
   State_54799_Name = {
     Text = "「공포」"
   },
   State_54800_Desc = {
-    Text = "모든 깨어남체가 주는 최종 피해가 [StateArg1]% 증가하며, 분화 장편의 치명타율과 치명타 피해가 증가한다."
+    Text = "모든 각성체가 주는 최종 피해가 [StateArg1]% 증가하며, 분화 장편의 치명타율과 치명타 피해가 증가한다."
   },
   State_54800_Name = {Text = "「노」"},
   State_55108_Desc = {
@@ -15422,23 +15537,23 @@ local Text_State = readonly({
   State_55113_Name = {
     Text = "꽃과 시의 재회"
   },
-  State_55465_Name = {
+  State_55465_Desc = {
     Text = "은유「노」 [Layer]스택 소모, 추가로 [DescArg1]회 피해를 입힘"
   },
-  State_55466_Name = {
+  State_55466_Desc = {
     Text = "은유「애」 [Layer]스택 소모, HP <Heal:[Heal:DescArg1]>pt 회복"
   },
-  State_55467_Name = {
+  State_55467_Desc = {
     Text = "은유「공포」 [Layer]스택 소모, <PowerIconKeywords:힘> [Power:DescArg1]pt 추가 획득"
   },
-  State_55469_Name = {
+  State_55469_Desc = {
     Text = "은유「희」 [Layer]스택 소모, 광기 <Energy:[Energy:DescArg1]>pt 추가 획득"
   },
   State_55470_Name = {
     Text = "경추 절단"
   },
   State_55485_Desc = {
-    Text = "카시아가 사용하는 다음 [Layer]장의 카드가 자신의 공격력 10%에 해당하는 힘을 획득합니다."
+    Text = "카시아가 사용하는 다음 [Layer]장의 카드가 <PowerIconKeywords:힘> [StateArg1]을 획득한다."
   },
   State_55485_Name = {
     Text = "유쾌한 웃음"
@@ -15447,24 +15562,24 @@ local Text_State = readonly({
     Text = "죽음의 꿈도시 초월 폭발 시 꿈의 인도 소모 면제"
   },
   State_55487_Desc = {
-    Text = "에리카의 「타격」이 추가로 2회 데미지를 주고, 「방어」가 추가로 2회 방어막을 얻으며, 지속 [Layer] 턴입니다."
+    Text = "에리카의 「타격」이 추가로 2회 피해를 주고, 「방어」가 추가로 2회 방어막을 얻으며, 지속 [Layer] 턴입니다."
   },
   State_55487_Name = {
     Text = "다중 계산"
   },
   State_55489_Name = {
-    Text = "시공간 점프"
+    Text = "시공간 워프"
   },
-  State_55806_Name = {
+  State_55806_Desc = {
     Text = "<PoetryKeywords:헌시>: 전체 적에게 부정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여 또는 전체 아군에게 긍정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여 또는 카드 1장을 뽑고 행동력 1pt 획득. 마지막 헌시는 2회 발동된다"
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "카드 1장을 뽑고 행동력 1pt 획득"
   },
-  State_55808_Name = {
+  State_55808_Desc = {
     Text = "<PoetryKeywords:헌시>: 전체 아군에게 긍정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여 또는 카드 1장을 뽑고 행동력 1pt 획득. 마지막 헌시는 2회 발동된다"
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "전체 적에게 부정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여"
   },
   State_55811_Desc = {
@@ -15473,13 +15588,13 @@ local Text_State = readonly({
   State_55811_Name = {
     Text = "<ComaColour:결정>"
   },
-  State_55813_Name = {
+  State_55813_Desc = {
     Text = "<PoetryKeywords:헌시>: 전체 적에게 부정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여 또는 카드 1장을 뽑고 행동력 1pt 획득. 마지막 헌시는 2회 발동된다"
   },
-  State_55814_Name = {
+  State_55814_Desc = {
     Text = "<PoetryKeywords:헌시>: 전체 적에게 부정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여 또는 전체 아군에게 긍정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여. 마지막 헌시는 2회 발동된다"
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "전체 아군에게 긍정적 <PVPWonderfulEffectKeywords:기묘한 효과> 부여"
   },
   State_55824_Desc = {
@@ -15498,10 +15613,10 @@ local Text_State = readonly({
     Text = "획득 시 다른 모든 유물을 잃고, 무작위로 황금 유물 2개를 획득한다."
   },
   State_55866_Desc = {
-    Text = "팀 유일: 전투 시작 시 장착한 깨어남체의 명령 카드 1장을 드로우하며, <WeaponEffect_Num:[StateArg1]%> 확률로 해당 카드의 행동력 소모가 1 감소한다. 죽음 저항이 발동될 때마다 이 효과가 1회 반복된다."
+    Text = "팀 유일: 전투 시작 시 장착한 각성체의 명령 카드 1장을 드로우하며, <WeaponEffect_Num:[StateArg1]%> 확률로 해당 카드의 행동력 소모가 1 감소한다. 죽음 저항이 발동될 때마다 이 효과가 1회 반복된다."
   },
   State_55866_WeaponDesc = {
-    Text = "전투 시작 시 장착한 깨어남체의 명령 카드 1장을 드로우하며, <WeaponEffect_Num:[StateArg1]%> 확률로 해당 카드의 행동력 소모가 1 감소한다. 죽음 저항이 발동될 때마다 이 효과가 1회 반복된다."
+    Text = "전투 시작 시 장착한 각성체의 명령 카드 1장을 드로우하며, <WeaponEffect_Num:[StateArg1]%> 확률로 해당 카드의 행동력 소모가 1 감소한다. 죽음 저항이 발동될 때마다 이 효과가 1회 반복된다."
   },
   State_55992_Desc = {
     Text = "행동력이 부족할 경우 카드에 소모와 표식을 부여한다."
@@ -15523,29 +15638,29 @@ local Text_State = readonly({
     Text = "뮤즈의 은혜 - 힘"
   },
   State_56030_Desc = {
-    Text = "이번 턴에 깨어남체가 주는 실타래드와 치유량이 [Layer]% 증가한다."
+    Text = "이번 턴에 각성체가 주는 실드와 치유량이 [Layer]% 증가한다."
   },
   State_56030_Name = {Text = "눈"},
   State_56031_Desc = {
-    Text = "이번 턴에 피해를 1회 줄 때마다, 임시 치명타율이 [Layer]% 증가한다."
+    Text = "이번 턴에 능동 피해 또는 촉수 피해를 1회 입힐 때마다 임시 크리티컬 확률 +[Layer]%."
   },
   State_56031_Name = {Text = "나비"},
   State_56034_Desc = {
-    Text = "각 「은유」는 최대 3스택까지 중첩된다. 다른 「은유」는 시편의 다른 효과를 증폭시킨다:\n\n<망상 시편>: 모든 은유 「노」를 소모하며, 스택당 추가로 2회 피해를 준다.\n\n<애통 시편>: 모든 은유 「애」를 소모하며, 스택당 추가로 HP를 회복한다.\n\n<환몽 시편>: 모든 은유 「희」를 소모하며, 스택당 추가로 광기 10을 획득한다.\n\n<기묘 시편>: 모든 은유 「공포」를 소모하며, 스택당 추가로 <PowerIconKeywords:힘>을 획득한다."
+    Text = "각 「은유」는 최대 3스택까지 중첩된다. 다른 「은유」는 시편의 다른 효과를 증폭시킨다:\n\n<D06CardKeyWordnu:망상 시편>: 모든 은유 「노」를 소모하며, 스택당 추가로 2회 피해를 준다.\n\n<D06CardKeyWordai:애통 시편>: 모든 은유 「애」를 소모하며, 스택당 추가로 HP를 회복한다.\n\n<D06CardKeyWordxi:환몽 시편>: 모든 은유 「희」를 소모하며, 스택당 추가로 광기 10을 획득한다.\n\n<D06CardKeyWordju:기묘 시편>: 모든 은유 「공포」를 소모하며, 스택당 추가로 <PowerIconKeywords:힘>을 획득한다."
   },
   State_56034_Name = {Text = "은유"},
   State_56208_Desc = {
-    Text = "비의 예찬가: HP <Heal:[DescArg1]> 회복.\n바람의 송가: [DescArg2] 포인트 <PowerIconKeywords:힘> 획득.\n꽃의 찬미가: 모든 깨어남체가 [DescArg3] 포인트 광기 획득.\n달의 찬양가: 임시 크리티컬 확률 [DescArg4]% 증가."
+    Text = "비의 예찬가: HP <Heal:[DescArg1]> 회복.\n바람의 송가: [DescArg2] 포인트 <PowerIconKeywords:힘> 획득.\n꽃의 찬미가: 모든 각성체가 [DescArg3] 포인트 광기 획득.\n달의 찬양가: 임시 크리티컬 확률 [DescArg4]% 증가."
   },
   State_56208_Name = {Text = "시편"},
   State_56330_Desc = {
-    Text = "[DescArg1]의 실타래드를 획득한다. 이번 턴에 광기 폭발을 3회 발동했다면, 이 카드가 추가로 1회 발동한다."
+    Text = "[DescArg1]의 실드를 획득한다. 이번 턴에 광기 폭발을 3회 발동했다면, 이 카드가 추가로 1회 발동한다."
   },
   State_56330_Name = {
     Text = "고급 이미지"
   },
   State_56331_Desc = {
-    Text = "덱과 버린 카드 더미에서 명령 카드 1장을 선택하여 손에 넣고, 해당 카드의 행동력 소모를 2 감소시킨다."
+    Text = "덱과 버린 카드 더미에서 명령 카드 1장을 선택하여 손에 넣고, 해당 카드의 행동력 소모를 2 감소시킨다. 예비"
   },
   State_56331_Name = {
     Text = "고급 이미지"
@@ -15569,7 +15684,7 @@ local Text_State = readonly({
     Text = "고급 이미지"
   },
   State_56335_Desc = {
-    Text = "자신의 최대 HP의 150%에 해당하는 <FixedDamage:순수 피해>를 입히며, 해당 피해는 10배의 <PowerIconKeywords:힘> 보정을 받습니다."
+    Text = "자신의 최대 HP의 150%에 해당하는 <FixedDamage:고정 피해>를 주며, 이 피해는 10배의 <PowerIconKeywords:힘> 보너스를 받는다."
   },
   State_56335_Name = {
     Text = "고급 이미지"
@@ -15581,7 +15696,7 @@ local Text_State = readonly({
     Text = "고급 이미지"
   },
   State_56337_Desc = {
-    Text = "[DescArg1]의 임시 <AlertIconKeywords:경계>를 획득한다. 사용 후 이번 턴에 주는 실타래드와 회복량이 [DescArg2]% 증가한다."
+    Text = "[DescArg1]의 임시 <AlertIconKeywords:경계>를 획득한다. 사용 후 이번 턴에 주는 실드와 회복량이 [DescArg2]% 증가한다."
   },
   State_56337_Name = {
     Text = "고급 이미지"
@@ -15611,7 +15726,7 @@ local Text_State = readonly({
     Text = "고급 이미지"
   },
   State_56342_Desc = {
-    Text = "모든 깨어남체가 광기 15를 획득한다."
+    Text = "모든 각성체가 광기 15를 획득한다."
   },
   State_56342_Name = {
     Text = "고급 이미지"
@@ -15627,20 +15742,20 @@ local Text_State = readonly({
   },
   State_56372_Name = {Text = "꽃과 시"},
   State_56400_Desc = {
-    Text = "「타격」 후, 손에 있는 자신의 「스킬」이 순서대로 다른 「스킬」로 변화한다. [ShowIfState:， <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]"
+    Text = "「타격」 후, 손패에 있는 자신의 「스킬」을 순서대로 다른 「스킬」로 변경한다 [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_56400_Name = {
     Text = "지난날의 꽃과 시"
   },
   State_56402_Desc = {
-    Text = "은유 「노」 [DescArg2]스택 보유: 「망상 시편」이 도약을 발동할 때 추가로 피해를 준다.\n\n은유 「애」 [DescArg3]스택 보유: 「애통 시편」이 도약을 발동할 때 추가로 HP를 회복한다.\n\n은유 「희」 [DescArg1]스택 보유: 「환몽 시편」이 도약을 발동할 때 추가로 깨어남체가 광기를 획득한다.\n\n은유 「공포」 [DescArg4]스택 보유: 「기묘 시편」이 도약을 발동할 때 추가로 힘을 획득한다."
+    Text = "은유 <D06CardKeyWordnu:「노」> [DescArg2]스택 보유: 「망상 시편」이 도약을 발동할 때 추가로 피해를 준다.\n\n은유 <D06CardKeyWordai:「애」> [DescArg3]스택 보유: 「애통 시편」이 도약을 발동할 때 추가로 HP를 회복한다.\n\n은유 <D06CardKeyWordxi:「희」> [DescArg1]스택 보유: 「환몽 시편」이 도약을 발동할 때 추가로 각성체의 광기를 획득하게 한다.\n\n은유 <D06CardKeyWordju:「공포」> [DescArg4]스택 보유: 「기묘 시편」이 도약을 발동할 때 추가로 힘을 획득한다."
   },
   State_56402_Name = {Text = "은유"},
   State_57166_Desc = {
-    Text = "깨어남체가 주는 피해가 25% 증가한다."
+    Text = "각성체가 주는 피해가 25% 증가한다."
   },
   State_57170_Desc = {
-    Text = "손패 상한이 2 증가한다. 턴 종료 시, 손패 1장을 선택하여 유지를 부여하고 그 카드의 행동력 소모를 1 감소시킨다. 3턴 동안 지속된다."
+    Text = "손패 상한이 2 증가한다. 턴 종료 시, 손패 1장을 선택하여 유지를 부여하고 그 카드의 행동력 소모를 1 감소시킨다. 예비 3턴 동안 지속된다."
   },
   State_57170_Name = {
     Text = "항해의 빛"
@@ -15658,24 +15773,24 @@ local Text_State = readonly({
     Text = "<PVPFlowerKeywords:지난날의 꽃과 시>"
   },
   State_57324_Desc = {
-    Text = "이 깨어남체가 「지난날의 꽃과 시」를 발동하면, 이 카드는 <CardKeyWord:<SkillName1:>>로 변한다."
+    Text = "이 각성체가 「지난날의 꽃과 시」를 발동하면, 이 카드는 <CardKeyWord:<SkillName1:>>로 변한다."
   },
   State_57324_Name = {
     Text = "지난날의 꽃과 시"
   },
   State_57325_Desc = {
-    Text = "이 깨어남체가 「지난날의 꽃과 시」를 발동하면, 이 카드는 <CardKeyWord:<SkillName2:>>로 변한다."
+    Text = "이 각성체가 「지난날의 꽃과 시」를 발동하면, 이 카드는 <CardKeyWord:<SkillName2:>>로 변한다."
   },
   State_57325_Name = {
     Text = "지난날의 꽃과 시"
   },
   State_57326_Desc = {
-    Text = "이 깨어남체가 「지난날의 꽃과 시」를 발동하면, 이 카드는 <CardKeyWord:<SkillName3:>>로 변한다."
+    Text = "이 각성체가 「지난날의 꽃과 시」를 발동하면, 이 카드는 <CardKeyWord:<SkillName3:>>로 변한다."
   },
   State_57326_Name = {
     Text = "지난날의 꽃과 시"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "[DescArg1]배 힘 보너스 추가 적용"
   },
   State_57356_Name = {
@@ -15684,8 +15799,8 @@ local Text_State = readonly({
   State_57368_Name = {
     Text = "상태@침연자 반격 점프대"
   },
-  State_57413_Name = {
-    Text = "실타래드 1pt당 이 카드의 피해가 [DescArg1]pt 증가"
+  State_57413_Desc = {
+    Text = "실드 1pt당 이 카드의 피해가 [DescArg1]pt 증가"
   },
   State_57417_Desc = {
     Text = "죽음 저항이 발동될 때마다 100% 반격의 <FixedDamage:순수 피해>를 가하며, 이번 전투에서 죽음 저항이 발동될 때마다 <FixedDamage:순수 피해>가 25% 증가합니다."
@@ -15712,10 +15827,10 @@ local Text_State = readonly({
     Text = "피의 선물"
   },
   State_57751_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 열쇠 지령 발동 후 모든 깨어남체가 <WeaponEffect_Num:[StateArg2]%>의 임시 치명타율과 치명타 피해를 획득하지만, 최대 HP의 3%만큼 희생을 부여한다. 현재 계역이 「심해」일 경우, 열쇠 지령 발동 후 촉수 피해가 장착한 깨어남체의 공격력의 <WeaponEffect_Num:[StateArg3]%>만큼 증가한다."
+    Text = "팀 유일: 장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 열쇠 지령 발동 후 모든 각성체가 <WeaponEffect_Num:[StateArg2]%>의 임시 치명타율과 치명타 피해를 획득하지만, 최대 HP의 3%만큼 희생을 부여한다. 현재 계역이 「심해」일 경우, 열쇠 지령 발동 후 촉수 피해가 장착한 각성체의 공격력의 <WeaponEffect_Num:[StateArg3]%>만큼 증가한다."
   },
   State_57751_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 열쇠 지령 발동 후 모든 깨어남체가 <WeaponEffect_Num:[StateArg2]%>의 임시 치명타율과 치명타 피해를 획득하지만, [DescArg1]의 희생을 부여한다. 현재 계역이 「심해」일 경우, 열쇠 지령 발동 후 촉수 피해가 [DescArg2] 증가한다."
+    Text = "장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 열쇠 지령 발동 후 모든 각성체가 <WeaponEffect_Num:[StateArg2]%>의 임시 치명타율과 치명타 피해를 획득하지만, [DescArg1]의 희생을 부여한다. 현재 계역이 「심해」일 경우, 열쇠 지령 발동 후 촉수 피해가 [DescArg2] 증가한다."
   },
   State_57753_Desc = {
     Text = "<PVPWeaponKeywords:명륜>: 장착 시 [StateArg1]스택의 <PVPSleepKeywords:정제된 수면>을 획득한다."
@@ -15730,7 +15845,7 @@ local Text_State = readonly({
     Text = "목자의 지팡이"
   },
   State_57767_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, <Energy:[Energy:StateArg1]>의 광기를 차감하여 <PVPDerivativeCardKeywords_12:「작은 소원」>으로 전환한다. 전환에 실타래패하면 <Energy:[Energy:StateArg2]>의 광기를 획득한다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, <Energy:[Energy:StateArg1]>의 광기를 차감하여 <PVPDerivativeCardKeywords_12:「작은 소원」>으로 전환한다. 전환에 실패하면 <Energy:[Energy:StateArg2]>의 광기를 획득한다."
   },
   State_57767_Name = {
     Text = "끝없는 연주"
@@ -15742,13 +15857,13 @@ local Text_State = readonly({
     Text = "설산이 녹을 때까지"
   },
   State_57769_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착한 깨어남체의 스킬 카드를 사용한 후, 장착한 깨어남체의 스킬 카드 1장을 뽑는다. 매 턴 최대 1회 발동한다."
+    Text = "<PVPWeaponKeywords:명륜>: 장착한 각성체의 스킬 카드를 사용한 후, 장착한 각성체의 스킬 카드 1장을 뽑는다. 매 턴 최대 1회 발동한다."
   },
   State_57769_Name = {
     Text = "진리의 문"
   },
   State_57770_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「스킬」이 가하는 피해, 치유 및 방어막 효과 증가 [StateArg1]~[StateArg2]%(현재 [Layer] %), <PhantomKeywords:환영>."
+    Text = "<PVPWeaponKeywords:명륜>: 「스킬」이 주는 피해, 치유 및 방어막 효과가 [StateArg1]～[StateArg2]% 증가하며(현재 [Layer]%), <PhantomKeywords:환영>."
   },
   State_57770_Name = {
     Text = "운명의 룰렛"
@@ -15763,7 +15878,7 @@ local Text_State = readonly({
     Text = "정제된 수면"
   },
   State_57854_Desc = {
-    Text = "턴 시작 시 [StateArg1]pt의 실타래드와 [StateArg2]pt의 촉수 피해를 획득하고, 임시 촉수 2개를 생성한다. [Layer]턴 동안 지속된다."
+    Text = "턴 시작 시 [StateArg1]pt의 실드와 [StateArg2]pt의 촉수 피해를 획득하고, 임시 촉수 2개를 생성한다. [Layer]턴 동안 지속된다."
   },
   State_57854_Name = {
     Text = "자유의 맹세"
@@ -15783,7 +15898,7 @@ local Text_State = readonly({
   },
   State_57952_Name = {Text = "심잠"},
   State_57953_Desc = {
-    Text = "턴 종료 시, 촉수 1개를 생성한다. 깨어남 후 이 상태를 제거한다."
+    Text = "턴 종료 시, 촉수 1개를 생성한다. 각성 후 해당 상태를 제거한다."
   },
   State_57953_Name = {Text = "깊은 잠"},
   State_57955_Desc = {
@@ -15802,7 +15917,7 @@ local Text_State = readonly({
     Text = "신모의 가호"
   },
   State_57976_Desc = {
-    Text = "「어둠의 아이」가 강제 융합을 실행한 후, 「망각의 시작」에게 자신의 현재 HP의 3배에 해당하는 <FixedDamage:순수 피해>를 입힙니다."
+    Text = "「어둠의 자식」이 강제 융합을 수행한 후, 「망각의 시작」에게 자신의 현재 HP의 3배에 해당하는 <FixedDamage:고정 피해>를 준다."
   },
   State_57976_Name = {Text = "희생"},
   State_58051_Desc = {
@@ -15821,7 +15936,7 @@ local Text_State = readonly({
     Text = "습득물 반환"
   },
   State_58063_Desc = {
-    Text = "깨어남체가 주는 피해가 25% 증가하며, [Layer]턴 동안 지속된다."
+    Text = "각성체가 주는 피해가 25% 증가하며, [Layer]턴 동안 지속된다."
   },
   State_58063_Name = {
     Text = "만고를 초월한 응시"
@@ -15836,10 +15951,10 @@ local Text_State = readonly({
     Text = "이번 스테이지 내에서 치명타율이 [Layer]% 증가한다."
   },
   State_58259_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 적을 처치한 후 <WeaponEffect_Num:[StateArg2]>의 검은 인장을 획득하며, 탐색 중 최대 3회 발동된다. 3회 발동 후 이번 탐색에서 장착한 깨어남체의 치명타율이 영구적으로 <WeaponEffect_Num:[StateArg3]%> 증가한다."
+    Text = "팀 유일: 장착한 각성체의 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 적을 처치한 후 <WeaponEffect_Num:[StateArg2]>의 검은 인장을 획득하며, 탐색 중 최대 3회 발동된다. 3회 발동 후 이번 탐색에서 장착한 각성체의 치명타율이 영구적으로 <WeaponEffect_Num:[StateArg3]%> 증가한다."
   },
   State_58259_WeaponDesc = {
-    Text = "장착한 깨어남체의 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 적을 처치한 후 <WeaponEffect_Num:[DescArg2]>의 검은 인장을 획득하며, 탐색 중 최대 3회([DescArg1]/3) 발동된다. 3회 발동 후 이번 탐색에서 장착한 깨어남체의 치명타율이 영구적으로 <WeaponEffect_Num:[StateArg3]%> 증가한다."
+    Text = "장착한 각성체의 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 적을 처치한 후 <WeaponEffect_Num:[DescArg2]>의 검은 인장을 획득하며, 탐색 중 최대 3회([DescArg1]/3) 발동된다. 3회 발동 후 이번 탐색에서 장착한 각성체의 치명타율이 영구적으로 <WeaponEffect_Num:[StateArg3]%> 증가한다."
   },
   State_58297_Desc = {
     Text = "라이커가 적을 처치할 경우 검은 인장 [DescArg3]개를 획득하며, 탐사 동안 최대 5회 적용됩니다 ([DescArg1]/5). \n전투를 통해 검은 인장 50/125/250개를 획득할 때마다 최대 유물 수량이 1 증가하며, 전투 종료 시 「혼돈의 유산」 중 하나를 선택하여 유물 목록에 추가합니다. (현재 획득한 검은 인장: [DescArg2])"
@@ -15848,13 +15963,13 @@ local Text_State = readonly({
     Text = "승자독식"
   },
   State_58447_Desc = {
-    Text = "다음 세 가지 유물을 포함한다:\n\n「행운의 코트」: 모든 깨어남체의 치명타율이 10% 증가한다. 모든 라이커와 주사위의 무작위 결과에 최솟값이 나오지 않는다.\n\n<업그레이드>: 치명타율 증가가 15%로 변경되며, 무작위 결과의 최댓값이 1 증가한다.\n\n「편방 주사위」: 열쇠 지령을 발동할 때마다 「<C05_yansheng1:편방 주사위>」 1장을 손에 넣는다.\n\n<업그레이드>: 「<C05_yansheng2:빛나는 편방 주사위>」 1장을 손에 넣는 것으로 변경된다.\n\n「큰입 단추」: 턴 시작 시 및 라이커 또는 주사위의 무작위 효과가 발동될 때, 은열쇠 에너지 50과 치명타 피해 2%를 획득하며, 최대 치명타 피해 30%까지 획득할 수 있다.\n\n<업그레이드>: 은열쇠 에너지 100과 치명타 피해 4%를 획득하며, 최대 치명타 피해 50%까지 획득할 수 있도록 변경된다."
+    Text = "다음 세 가지 유물을 포함한다:\n\n「행운의 코트」: 모든 각성체의 치명타율이 10% 증가한다. 모든 라이커와 주사위의 무작위 결과에 최솟값이 나오지 않는다.\n\n<TentacleInjurieIconKeywords:업그레이드>: 치명타율 증가가 15%로 변경되며, 무작위 결과의 최댓값이 1 증가한다.\n\n「편방 주사위」: 열쇠 지령을 발동할 때마다 「<C05_yansheng1:편방 주사위>」 1장을 손에 넣는다.\n\n<TentacleInjurieIconKeywords:업그레이드>: 「<C05_yansheng2:빛나는 편방 주사위>」 1장을 손에 넣는 것으로 변경된다.\n\n「큰입 단추」: 턴 시작 시 및 라이커 또는 주사위의 무작위 효과가 발동될 때, 은열쇠 에너지 50과 치명타 피해 2%를 획득하며, 최대 치명타 피해 30%까지 획득할 수 있다.\n\n<TentacleInjurieIconKeywords:업그레이드>: 은열쇠 에너지 100과 치명타 피해 4%를 획득하며, 최대 치명타 피해 50%까지 획득할 수 있도록 변경된다."
   },
   State_58447_Name = {
     Text = "<CardKeyWord:혼돈의 유산>"
   },
   State_58490_Desc = {
-    Text = "졸음이 모두 제거될 때, 모든 깨어남체와 카드를 봉인하고, 「침묵의 군주」의 의도를 「왕권의 위엄」으로 조정한다."
+    Text = "졸음이 모두 제거될 때, 모든 각성체와 카드를 봉인하고, 「침묵의 군주」의 의도를 「왕권의 위엄」으로 조정한다."
   },
   State_58490_Name = {Text = "졸음"},
   State_58491_Desc = {
@@ -15862,11 +15977,9 @@ local Text_State = readonly({
   },
   State_58491_Name = {Text = "진노"},
   State_58492_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_58492_Name = {
-    Text = "미깨어남"
-  },
+  State_58492_Name = {Text = "미각성"},
   State_58493_Desc = {
     Text = "카드를 사용할 때마다 「졸음」 1스택을 제거한다. 턴 시작 시 12스택의 「졸음」으로 회복된다."
   },
@@ -15874,13 +15987,13 @@ local Text_State = readonly({
   State_58947_Desc = {
     Text = "이번 스테이지 내에서 치명타율이 [Layer]% 증가한다."
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = ", 1회 사용 가능"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = ", 2회 사용 가능"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = ", 3회 사용 가능"
   },
   State_59117_Desc = {
@@ -15890,13 +16003,13 @@ local Text_State = readonly({
     Text = "치명타 피해"
   },
   State_59160_Desc = {
-    Text = "입히는 모든 피해, 치료 및 방패 효과가 10% 증가하며, 해제가 불가합니다."
+    Text = "입히는 모든 피해, 치유 및 방어막 효과가 10% 증가하며, 해제할 수 없다."
   },
   State_59160_Name = {
-    Text = "<CardKeyWord:강효>"
+    Text = "<CardKeyWord:증폭 효과>"
   },
   State_59161_Desc = {
-    Text = "가하는 피해, 치료 및 방패 효과가 [DescArg1]% 증가하며, 해제 불가입니다."
+    Text = "「명령 카드」, 「광기 폭발」이 주는 피해, 치유 및 실드 효과가 [DescArg1]% 증가하며, 해제할 수 없다."
   },
   State_59161_Name = {Text = "강효"},
   State_59169_Desc = {
@@ -15909,13 +16022,13 @@ local Text_State = readonly({
     Text = "이 표식이 존재할 경우, 다중 타격이 진행 중임을 나타내며, 다중 타격이 다시 발동되지 않는다.「개발 전용」"
   },
   State_59208_Desc = {
-    Text = "입히는 모든 피해, 치료 및 방패 효과가 10% 감소하며, 해제가 불가합니다."
+    Text = "스택당 이번 전투에서 「명령 카드」, 「광기 폭발」이 주는 모든 피해, 치유 및 실드 효과가 10% 감소하며, 해제할 수 없다."
   },
   State_59208_Name = {
     Text = "<WeaknessColour:강효 감소>"
   },
   State_59209_Desc = {
-    Text = "가하는 피해, 치료 및 방패 효과가 [DescArg1]% 감소하며, 해제 불가입니다."
+    Text = "「명령 카드」, 「광기 폭발」이 주는 피해, 치유 및 실드 효과가 [DescArg1]% 감소하며, 해제할 수 없다."
   },
   State_59209_Name = {
     Text = "강효 감소"
@@ -15938,26 +16051,26 @@ local Text_State = readonly({
   State_59439_Name = {
     Text = "특정 상태를 보유하고 있으면 받는 피해가 2배로 증가함__[개발 전용]"
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "덱 또는 버린 카드 더미에서 명령 카드 1장을 선택하여 손에 넣고, 행동력 소모를 0으로 만든다."
   },
   State_59520_Desc = {
-    Text = "사용 후 카드 2장을 드로우하고, 각인 카드의 실타래제 행동력 소모만큼 해당 카드들의 행동력 소모를 감소시킨다. 매 전투 1회만 발동한다."
+    Text = "사용 후 카드 2장을 드로우하고, 각인 카드의 실제 행동력 소모만큼 해당 카드들의 행동력 소모를 감소시킨다. 예비 매 전투 1회만 발동한다."
   },
   State_59520_Name = {
     Text = "<WhiteQuality:지혜의 이치>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "현재 HP의 10%([DescArg1]) 잃음"
   },
   State_59522_Desc = {
-    Text = "사용 후 해당 깨어남체 이외의 모든 카드를 버리고, 무작위 비깨어남체 카드 5장을 획득한다. 매 전투 1회만 발동한다."
+    Text = "사용 후 해당 각성체 이외의 모든 카드를 버리고, 무작위 비각성체 카드 5장을 획득한다. 매 전투 1회만 발동한다."
   },
   State_59522_Name = {
     Text = "<WhiteQuality:환희의 이치>"
   },
-  State_59525_Name = {
-    Text = "해당 명령 카드의 깨어남체가 50pt 광기 획득"
+  State_59525_Desc = {
+    Text = "해당 명령 카드의 각성체가 50pt 광기 획득"
   },
   State_59526_Desc = {
     Text = "사용 후 <RetainIconKeywords:유지>와 <DepleteIconKeywords:소모>가 부여된 원본 복사본 3장을 획득한다. 매 전투 1회만 발동한다."
@@ -15966,16 +16079,16 @@ local Text_State = readonly({
     Text = "<WhiteQuality:번식의 이치>"
   },
   State_59534_Name = {
-    Text = "이 표식이 존재할 경우, 이 카드는 <PhantomKeywords:환영> 발동이 금지됨을 나타낸다.「개발 전용」"
+    Text = "이 표식이 존재할 경우, 이 카드는 환영 발동이 금지됨을 나타낸다.「개발 전용」"
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "3대 질체 각인이 있는 카드 1장을 선택하여 손에 넣음"
   },
   State_59671_Desc = {
-    Text = "이번 턴에 모든 깨어남체의 최종 피해가 15% 증가한다."
+    Text = "이번 턴에 모든 각성체의 최종 피해가 15% 증가한다."
   },
   State_59671_Name = {
-    Text = "초현실타래 회중시계"
+    Text = "초현실 회중시계"
   },
   State_59673_Name = {
     Text = "작은 오르골"
@@ -15989,10 +16102,10 @@ local Text_State = readonly({
   State_59878_Name = {
     Text = "혼돈 강림"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = ", 이 카드를 사용할 때 최대 5스택의 <EnergyStorageKeywords:차지>를 소모한다"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "잃은 HP의 10%([DescArg1]) 회복"
   },
   State_60000_Desc = {
@@ -16002,12 +16115,12 @@ local Text_State = readonly({
     Text = "쌓이는 분노"
   },
   State_60028_Desc = {
-    Text = "플레이어 턴 시작 시, 무작위 손패 1장의 행동력 소모를 이번 턴 동안 3으로 변경한다. 사망 후 이 효과는 무효화되며, 처치한 깨어남체의 모든 카드 행동력 소모가 이번 턴 동안 1 감소한다."
+    Text = "플레이어 턴 시작 시, 무작위 손패 1장의 행동력 소모를 이번 턴 동안 3으로 변경한다. 사망 후 이 효과는 무효화되며, 처치한 각성체의 모든 카드 행동력 소모가 이번 턴 동안 1 감소한다."
   },
   State_60028_Name = {
     Text = "망상의 감옥"
   },
-  State_60044_Name = {
+  State_60044_Desc = {
     Text = "[Layer]회 사용 후 소모"
   },
   State_60083_Desc = {
@@ -16053,7 +16166,7 @@ local Text_State = readonly({
     Text = "<ReinforcePVEKeywords:보강>"
   },
   State_60088_WeaponDesc = {
-    Text = "획득하는 모든 실타래드가 25% 감소한다."
+    Text = "획득하는 모든 방어막이 25% 감소한다."
   },
   State_60089_Desc = {
     Text = "받는 모든 피해가 [Layer] % 감소."
@@ -16065,13 +16178,13 @@ local Text_State = readonly({
     Text = "주는 모든 피해가 [DescArg1]% 감소한다."
   },
   State_60106_Desc = {
-    Text = "턴 시작 후, 무작위 손패 1장의 행동력 소모를 3으로 변경하며, 턴 종료 시 원래대로 회복된다."
+    Text = "턴 시작 후, 무작위 손패 1장의 행동력 소비가 3으로 변경되며 턴 종료 시 원래대로 돌아간다."
   },
   State_60106_Name = {
     Text = "망상의 감옥"
   },
   State_60112_Desc = {
-    Text = "이번 턴 내에 명령 카드를 1장 사용할 때마다, 모든 깨어남체가 광기 1을 획득한다."
+    Text = "이번 턴 내에 명령 카드를 1장 사용할 때마다, 모든 각성체가 광기 1을 획득한다."
   },
   State_60112_Name = {Text = "협주곡"},
   State_60115_Desc = {
@@ -16103,19 +16216,17 @@ local Text_State = readonly({
     Text = "매개변수 조정"
   },
   State_60150_Desc = {
-    Text = "플레이어가 열쇠 지령을 발동할 때마다, 즉시 전개와 수축 두 형태 사이를 전환한다. 전개로 전환 시 즉시 [StateArg1]의 임시 힘을 획득한다. 수축으로 전환 시 즉시 [StateArg2]의 실타래드를 획득한다."
+    Text = "플레이어가 열쇠 지령을 발동할 때마다, 즉시 전개와 수축 두 형태 사이를 전환한다. 전개로 전환 시 즉시 [StateArg1]의 임시 힘을 획득한다. 수축으로 전환 시 즉시 [StateArg2]의 실드를 획득한다."
   },
   State_60150_Name = {
     Text = "기능 감지"
   },
   State_60151_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_60151_Name = {
-    Text = "미깨어남"
-  },
+  State_60151_Name = {Text = "미각성"},
   State_60154_Desc = {
-    Text = "현재 형태는 수축이다. 기계 장비가 실타래드와 경계를 획득하며, 의도는 주로 방어에 집중된다."
+    Text = "현재 형태는 수축이다. 기계 장비가 실드와 경계를 획득하며, 의도는 주로 방어에 집중된다."
   },
   State_60154_Name = {
     Text = "기계 무장-수축"
@@ -16146,7 +16257,7 @@ local Text_State = readonly({
     Text = "몬스터 지연 힘"
   },
   State_60263_Desc = {
-    Text = "부여하는 손상 효과가 실타래드 획득량을 [Layer]% 감소시키는 것으로 변경된다."
+    Text = "부여하는 손상 효과가 실드 획득량을 [Layer]% 감소시키는 것으로 변경된다."
   },
   State_60263_Name = {
     Text = "<Rune_14_High:손상 심화>"
@@ -16163,7 +16274,7 @@ local Text_State = readonly({
   State_60265_Name = {
     Text = "<BleedingColour: 용혈>"
   },
-  State_60279_Name = {
+  State_60279_Desc = {
     Text = "턴 종료 시 이 카드는 소모"
   },
   State_60284_Desc = {
@@ -16182,7 +16293,7 @@ local Text_State = readonly({
     Text = "진리의 물음"
   },
   State_60297_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_60298_Desc = {
     Text = "미지의 존재의 힘은 아직 검은 웅덩이 아래에 잠들어 있으며, 패배 직전에 완전히 부활하여 HP를 회복하고 해방된 모습으로 전투를 시작한다."
@@ -16192,20 +16303,20 @@ local Text_State = readonly({
     Text = "매 턴 누적 HP 10%만큼 피해를 받을 때마다 임시 「보강」을 [Layer]스택 획득한다."
   },
   State_60312_Name = {
-    Text = "융식 안개 실타래드"
+    Text = "융식 안개 실드"
   },
   State_60315_Desc = {
     Text = "이번 턴에 광기 폭발을 발동한 후, 잃은 HP의 5%([DescArg1])를 회복한다."
   },
   State_60315_Name = {Text = "진혼곡"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "사용 후 행동력 1pt 및 카드 1장 획득, 하지만 이 카드는 소모됨"
   },
-  State_60339_Name = {
+  State_60339_Desc = {
     Text = "이번 턴에 사용 시 행동력 1pt 및 카드 1장 획득, 하지만 이 카드는 소모됨"
   },
   State_60367_Desc = {
-    Text = "플레이어 턴 시작 시, 무작위 손패 1장의 행동력 소모를 이번 턴 동안 3으로 변경한다. 사망 후 이 효과는 무효화되며, 처치한 깨어남체의 모든 카드 행동력 소모가 이번 턴 동안 1 감소한다."
+    Text = "플레이어 턴 시작 시, 무작위 손패 1장의 행동력 소모를 이번 턴 동안 3으로 변경한다. 사망 후 이 효과는 무효화되며, 처치한 각성체의 모든 카드 행동력 소모가 이번 턴 동안 1 감소한다."
   },
   State_60367_Name = {
     Text = "망상의 감옥"
@@ -16235,28 +16346,28 @@ local Text_State = readonly({
     Text = "종언의 거울"
   },
   State_60429_Name = {
-    Text = "상태@깨어남체 하멜른@원초의 선율"
+    Text = "상태@각성체 하멜른@원초의 선율"
   },
   State_60430_Desc = {
-    Text = "실타래제 행동력 소모와 의도 표시가 일치하는 카드를 사용할 때 해당 카드를 소모하고, 모든 적이 [DescArg1]의 임시 힘을 잃게 한다."
+    Text = "실제 행동력 소모와 의도 표시가 일치하는 카드를 사용할 때 해당 카드를 소모하고, 모든 적이 [DescArg1]의 임시 힘을 잃게 한다."
   },
   State_60430_Name = {
     Text = "음표 율령"
   },
   State_60431_Name = {
-    Text = "상태@깨어남체 하멜른@상행음"
+    Text = "상태@각성체 하멜른@상행음"
   },
   State_60432_Name = {
-    Text = "상태@깨어남체 하멜른@영혼의 서곡"
+    Text = "상태@각성체 하멜른@영혼의 서곡"
   },
   State_60433_Name = {
-    Text = "상태@깨어남체 하멜른@하행음"
+    Text = "상태@각성체 하멜른@하행음"
   },
   State_60434_Name = {
-    Text = "상태@깨어남체 하멜른@추억의 회전곡"
+    Text = "상태@각성체 하멜른@추억의 회전곡"
   },
   State_60435_Name = {
-    Text = "상태@깨어남체 하멜른@영혼의 서곡 카운터"
+    Text = "상태@각성체 하멜른@영혼의 서곡 카운터"
   },
   State_60436_Desc = {
     Text = "방어되지 않은 피해를 입힐 때, [StateArg1]장의 「상처」를 덱에 섞어 넣는다."
@@ -16265,50 +16376,48 @@ local Text_State = readonly({
     Text = "영혼의 서곡"
   },
   State_60438_Name = {
-    Text = "상태@깨어남체 하멜른@상행음 감청"
+    Text = "상태@각성체 하멜른@상행음 감청"
   },
   State_60439_Name = {
-    Text = "상태@깨어남체 하멜른@하행음 감청"
+    Text = "상태@각성체 하멜른@하행음 감청"
   },
   State_60440_Name = {
-    Text = "상태@깨어남체 하멜른@영혼의 서곡 감청"
+    Text = "상태@각성체 하멜른@영혼의 서곡 감청"
   },
   State_60441_Name = {
-    Text = "상태@깨어남체 하멜른@추억의 회전곡 감청"
+    Text = "상태@각성체 하멜른@추억의 회전곡 감청"
   },
   State_60442_Name = {
-    Text = "상태@깨어남체 하멜른@원초의 선율 감청"
+    Text = "상태@각성체 하멜른@원초의 선율 감청"
   },
   State_60486_Desc = {
-    Text = "전투 시작 시, 모든 깨어남체의 광기가 절반으로 감소한다."
+    Text = "전투 시작 시, 모든 각성체의 광기가 절반으로 감소한다."
   },
   State_60486_Name = {
     Text = "모신 흡수"
   },
   State_60487_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 최대 HP가 200% 증가하고, HP를 회복하며 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 최대 HP가 200% 증가하고, HP를 회복하며 진정한 형태로 전투를 시작한다."
   },
-  State_60487_Name = {
-    Text = "미깨어남"
-  },
+  State_60487_Name = {Text = "미각성"},
   State_60490_Desc = {
-    Text = "사망 후 모든 깨어남체가 광기 30을 획득한다."
+    Text = "사망 후 모든 각성체가 광기 30을 획득한다."
   },
   State_60490_Name = {
     Text = "생의 욕망"
   },
   State_60491_Desc = {
-    Text = "모든 깨어남체가 획득하는 광기가 50% 감소한다."
+    Text = "모든 각성체가 획득하는 광기가 50% 감소한다."
   },
   State_60491_Name = {
     Text = "모목 의식"
   },
   State_60493_Desc = {
-    Text = "HP가 누적 [Layer] 감소할 때마다, 모방 깨어남체 1개를 소환한다. 필드에 모방 깨어남체가 이미 2개일 경우, 모든 모방 깨어남체의 최대 HP를 50% 증가시킨다."
+    Text = "HP가 누적 [Layer] 감소할 때마다, 모방 각성체 1개를 소환한다. 필드에 모방 각성체가 이미 2개일 경우, 모든 모방 각성체의 최대 HP를 50% 증가시킨다."
   },
   State_60493_Name = {Text = "양육모"},
   State_60500_Desc = {
-    Text = "현재 모방 깨어남체가 존재할 경우, 자신이 「은폐」 50스택을 획득한다."
+    Text = "현재 모방 각성체가 존재할 경우, 자신이 「은폐」 50스택을 획득한다."
   },
   State_60500_Name = {
     Text = "숲속에 은닉"
@@ -16338,7 +16447,7 @@ local Text_State = readonly({
     Text = "주는 모든 피해가 [DescArg1]% 감소한다."
   },
   State_60527_Desc = {
-    Text = "사용 후 소모되지만, 적의 임시 힘을 감소시킨다."
+    Text = "사용 후 소모되지만, 적의 임시 힘을 감소시킨다. 예비"
   },
   State_60527_Name = {
     Text = "<CardKeyWord:멜로디 헤븐>"
@@ -16349,14 +16458,14 @@ local Text_State = readonly({
   State_60543_Name = {
     Text = "심지의 불꽃"
   },
-  State_60554_Name = {
-    Text = "<HuihuanbKeywords:회전 선율>"
+  State_60554_Desc = {
+    Text = "<HuihuanbKeywords:반복되는 선율>"
   },
-  State_60558_Name = {
-    Text = "<HuihuanbKeywords:회전 선율>"
+  State_60558_Desc = {
+    Text = "<HuihuanbKeywords:반복되는 선율>"
   },
   State_60562_Desc = {
-    Text = "사용 후 2회 발동하며, 「기합 선율」로 변경된다."
+    Text = "사용 후 추가 1회 발동하고 「크레셴도」로 변화한다."
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:회전 선율>"
@@ -16371,12 +16480,12 @@ local Text_State = readonly({
     Text = "사용 후 하멜른이 광기 3을 획득한다."
   },
   State_60567_Name = {
-    Text = "<XushiAKeywords:기합 선율>"
+    Text = "<XushiBKeywords:기합 선율>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:기합 선율>"
+  State_60568_Desc = {
+    Text = "<XushiAKeywords:크레셴도>"
   },
-  State_60569_Name = {
+  State_60569_Desc = {
     Text = "<XushiBKeywords:기합 선율>"
   },
   State_60570_Desc = {
@@ -16385,11 +16494,11 @@ local Text_State = readonly({
   State_60570_Name = {
     Text = "<XushiBKeywords:기합 선율>"
   },
-  State_60571_Name = {
-    Text = "<HuihuanaKeywords:회전 선율>"
+  State_60571_Desc = {
+    Text = "<HuihuanaKeywords:반복되는 선율>"
   },
   State_60576_Desc = {
-    Text = "플레이어 턴 시작 시, 무작위 손패 1장의 행동력 소모를 이번 턴 동안 3으로 변경한다. 사망 후 이 효과는 무효화되며, 처치한 깨어남체의 모든 카드 행동력 소모가 이번 턴 동안 1 감소한다."
+    Text = "플레이어 턴 시작 시, 무작위 손패 1장의 행동력 소모를 이번 턴 동안 3으로 변경한다. 사망 후 이 효과는 무효화되며, 처치한 각성체의 모든 카드 행동력 소모가 이번 턴 동안 1 감소한다."
   },
   State_60576_Name = {
     Text = "망상의 감옥"
@@ -16405,13 +16514,13 @@ local Text_State = readonly({
     Text = "탐색 시작 시, 「은열쇠의 새벽빛」 1장을 드로우 덱에 셔플하고 <DestructionKeywords:파괴>를 부여합니다. 은열쇠를 해제한 후, 장착자의 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가합니다. 장착자가 능동 피해를 입힐 때, <WeaponEffect_Num:[DescArg1]> 포인트의 은열쇠 에너지와 <WeaponEffect_Num:[StateArg3]%> 임시 크리티컬 확률을 획득하며, 매 턴 최대 5회 발동합니다."
   },
   State_60594_Desc = {
-    Text = "팀 유일: 턴 종료 후, 장착한 깨어남체가 광기 5를 획득한다. 장착한 깨어남체가 광기 폭발을 발동한 후, 이번 턴에 사용하는 다음 명령 카드의 치명타율, 치명타 피해, 실타래드, HP 회복이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "팀 유일: 턴 종료 후, 장착한 각성체가 광기 5를 획득한다. 장착한 각성체가 광기 폭발을 발동한 후, 이번 턴에 사용하는 다음 명령 카드의 치명타율, 치명타 피해, 실드, HP 회복이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_60594_WeaponDesc = {
-    Text = "턴 종료 후, 장착한 깨어남체가 광기 5를 획득한다. 장착한 깨어남체가 광기 폭발을 발동한 후, 이번 턴에 다음으로 사용하는 장착한 깨어남체의 명령 카드의 치명타율, 치명타 피해, 실타래드, HP 회복이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "턴 종료 후, 장착한 각성체가 광기 5를 획득한다. 장착한 각성체가 광기 폭발을 발동한 후, 이번 턴에 다음으로 사용하는 장착한 각성체의 명령 카드의 치명타율, 치명타 피해, 실드, HP 회복이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_60898_Desc = {
-    Text = "능동 피해 및 촉수 피해를 받을 때, 공격 각성체의 광기 폭발과 모든 카드를 1턴 봉인하고, <ResentChainsKeywords:증오의 사슬> 1층을 제거합니다."
+    Text = "능동 피해를 받을 때, 공격한 각성체의 광기 폭발과 모든 카드를 1턴간 봉인하고, <ResentChainsKeywords:증오의 사슬> 1스택을 제거한다. 턴 시작 시 모두 제거된다."
   },
   State_60898_Name = {
     Text = "<ResentChainsKeywords1:원한의 사슬>"
@@ -16470,7 +16579,7 @@ local Text_State = readonly({
     Text = "네번째 악장"
   },
   State_61085_Desc = {
-    Text = "행동력 소모가 2 감소하고, 사용 후 2회 발동하며, 「기합 선율」로 변경된다."
+    Text = "행동력 소비 -2, 사용 후 추가 1회 발동하고 「크레셴도」로 변화한다."
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:회전 선율>"
@@ -16485,7 +16594,7 @@ local Text_State = readonly({
     Text = "<BleedingColour: 출혈>"
   },
   State_61174_Desc = {
-    Text = "실타래드를 획득할 수 없다."
+    Text = "실드를 획득할 수 없다."
   },
   State_61174_Name = {
     Text = "잔당의 장례"
@@ -16533,13 +16642,13 @@ local Text_State = readonly({
     Text = "혹한의 추위"
   },
   State_62338_Desc = {
-    Text = "이 카드는 사용할 수 없으며, 턴 종료 시 버려지지 않고, 소속 깨어남체가 광기 5를 획득한다. 소속 깨어남체가 광기 폭발을 발동한 후, 동결이 해제된다."
+    Text = "이 카드는 사용할 수 없으며, 턴 종료 시 버려지지 않고, 소속 각성체가 광기 5를 획득한다. 소속 각성체가 광기 폭발을 발동한 후, 동결이 해제된다."
   },
   State_62338_Name = {
     Text = "<CardKeyWord:동결>"
   },
   State_65332_Desc = {
-    Text = "사망 후 모든 깨어남체가 광기 30을 획득한다."
+    Text = "사망 후 모든 각성체가 광기 30을 획득한다."
   },
   State_65332_Name = {Text = "소멸"},
   State_65342_Desc = {
@@ -16551,24 +16660,24 @@ local Text_State = readonly({
   },
   State_65346_Name = {Text = "상강"},
   State_65358_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동하기 전, 임시 손패 상한이 1 증가하고, 장착한 깨어남체의 명령 카드 1장을 드로우한다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체가 포식을 발동할 때 임시 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 매 턴 최대 1회 발동된다."
+    Text = "팀 유일: 장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 광기 폭발을 발동하기 전, 임시 손패 상한이 1 증가하고, 장착한 각성체의 명령 카드 1장을 드로우한다. 현재 계역이 「혈육」일 경우, 장착한 각성체가 포식을 발동할 때 임시 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 매 턴 최대 1회 발동된다."
   },
   State_65358_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동하기 전, 임시 손패 상한이 1 증가하고, 장착한 깨어남체의 명령 카드 1장을 드로우한다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체가 포식을 발동할 때 임시 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 매 턴 최대 1회 발동된다."
+    Text = "장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 광기 폭발을 발동하기 전, 임시 손패 상한이 1 증가하고, 장착한 각성체의 명령 카드 1장을 드로우한다. 현재 계역이 「혈육」일 경우, 장착한 각성체가 포식을 발동할 때 임시 치명타 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 매 턴 최대 1회 발동된다."
   },
   State_65360_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 전투 시작 시, 장착한 깨어남체가 「빙설」 25스택을 획득한다. 장착한 깨어남체가 카드를 사용하면 광기 2를 획득하고 1스택을 제거한다. 「빙설」이 모두 제거된 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]%>의 치명타율을 획득한다."
+    Text = "팀 유일: 장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 전투 시작 시, 장착한 각성체가 「빙설」 25스택을 획득한다. 장착한 각성체가 카드를 사용하면 광기 2를 획득하고 1스택을 제거한다. 「빙설」이 모두 제거된 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]%>의 치명타율을 획득한다."
   },
   State_65360_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 전투 시작 시, 장착한 깨어남체가 「빙설」 25스택을 획득한다. 장착한 깨어남체가 카드를 사용하면 광기 2를 획득하고 1스택을 제거한다. 「빙설」이 모두 제거된 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]%>의 치명타율을 획득한다(현재 남은 빙설 [DescArg1]스택)."
+    Text = "장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 전투 시작 시, 장착한 각성체가 「빙설」 25스택을 획득한다. 장착한 각성체가 카드를 사용하면 광기 2를 획득하고 1스택을 제거한다. 「빙설」이 모두 제거된 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]%>의 치명타율을 획득한다(현재 남은 빙설 [DescArg1]스택)."
   },
   State_65362_Desc = {
-    Text = "누적 [StateArg1]회 능동 피해를 받을 때마다(남은 횟수: [Layer]회), 손패의 명령 카드 1장을 무작위로 동결한다."
+    Text = "능동 피해를 누적 [StateArg1]회 받을 때마다(남은 횟수: [Layer]회), 손패의 명령 카드 1장을 무작위로 동결한다."
   },
   State_65362_Name = {
     Text = "서리 반환"
   },
-  State_65463_Name = {
+  State_65463_Desc = {
     Text = "검은 인장 5pt 획득"
   },
   State_65490_Desc = {
@@ -16600,20 +16709,20 @@ local Text_State = readonly({
   State_65559_Name = {
     Text = "태고의 파편"
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = "\n<D05EX_Relic:탐사대원들이 히로에 대한 의심을 계속 깊게 하고 있어, 적이 접근하기 전에 선택을 해야 하며 혼란에 빠진 팀을 안정시켜야 합니다>"
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = "\n<D05EX_Relic:대원들의 의심을 무시하고 계속 전진하기>"
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = "\n<D05EX_Relic:탐사대와 상황 설명하기>"
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = "\n<D05EX_Relic:히로를 단속하여 대원들을 보호하기>"
   },
-  State_65568_Name = {
-    Text = "\n<D05EX_Relic:히로를 단속하고, 깨어남체의 힘을 사용하여 대원들을 최대한 보호하기>"
+  State_65568_Desc = {
+    Text = "\n<D05EX_Relic:히로를 단속하고, 각성체의 힘을 사용하여 대원들을 최대한 보호하기>"
   },
   State_65585_Desc = {
     Text = "이 카드를 사용한 후 손으로 되돌아가며, 턴 종료까지 각인이 무효화된다."
@@ -16628,7 +16737,7 @@ local Text_State = readonly({
     Text = "영원을 꿰뚫는 자물쇠"
   },
   State_66306_Desc = {
-    Text = "능동 피해 및 촉수 피해를 받을 때, 공격 각성체의 광기 폭발과 모든 카드를 1턴 봉인하고, <ResentChainsKeywords:증오의 사슬> 1층을 제거합니다."
+    Text = "능동 피해를 받을 때, 공격한 각성체의 광기 폭발과 모든 카드를 1턴간 봉인하고, <ResentChainsKeywords:증오의 사슬> 1스택을 제거한다. 턴 시작 시 모두 제거된다."
   },
   State_66306_Name = {
     Text = "<ResentChainsKeywords1:원한의 사슬>"
@@ -16640,13 +16749,13 @@ local Text_State = readonly({
     Text = "태고의 혼돈"
   },
   State_66311_Desc = {
-    Text = "깨어남체들의 기억이 당신의 머릿속 가장자리에서 솟아나와 뇌리에 뿌리를 내리고 자란다. 당신이 그것들을 몇 번을 잘라내든, 융식이 그것들을 몇 번을 뒤집어엎든, 그것들은 결코 떠나지 않았다."
+    Text = "각성체들의 기억이 당신의 머릿속 가장자리에서 솟아나와 뇌리에 뿌리를 내리고 자란다. 당신이 그것들을 몇 번을 잘라내든, 융식이 그것들을 몇 번을 뒤집어엎든, 그것들은 결코 떠나지 않았다."
   },
   State_66311_Name = {
     Text = "파괴된 기억"
   },
   State_66313_Desc = {
-    Text = "명령 카드 1장을 사용할 때마다, 해당 깨어남체의 행동력 소모가 가장 낮은 카드 1장을 버린다."
+    Text = "명령 카드 1장을 사용할 때마다, 해당 각성체의 행동력 소모가 가장 낮은 카드 1장을 버린다."
   },
   State_66313_Name = {
     Text = "최고 의지의 위압"
@@ -16658,13 +16767,13 @@ local Text_State = readonly({
     Text = "피해 완전 면역"
   },
   State_66317_Desc = {
-    Text = "깨어남체들의 기억이 당신의 머릿속 가장자리에서 솟아나와 뇌리에 뿌리를 내리고 자란다. 당신이 그것들을 몇 번을 잘라내든, 융식이 그것들을 몇 번을 뒤집어엎든, 그것들은 결코 떠나지 않았다. 매 턴 시작 시 행동력 상한 1과 손패 상한 2를 회복한다."
+    Text = "각성체들의 기억이 당신의 머릿속 가장자리에서 솟아나와 뇌리에 뿌리를 내리고 자란다. 당신이 그것들을 몇 번을 잘라내든, 융식이 그것들을 몇 번을 뒤집어엎든, 그것들은 결코 떠나지 않았다. 매 턴 시작 시 행동력 상한 1과 손패 상한 2를 회복한다."
   },
   State_66317_Name = {
     Text = "기억의 조각"
   },
   State_66325_Desc = {
-    Text = "깨어남체들의 기억이 당신의 머릿속 가장자리에서 솟아나와 뇌리에 뿌리를 내리고 자란다. 당신이 그것들을 몇 번을 잘라내든, 융식이 그것들을 몇 번을 뒤집어엎든, 그것들은 결코 떠나지 않았다. 매 턴 시작 시 행동력 상한 1과 손패 상한 2를 회복한다."
+    Text = "각성체들의 기억이 당신의 머릿속 가장자리에서 솟아나와 뇌리에 뿌리를 내리고 자란다. 당신이 그것들을 몇 번을 잘라내든, 융식이 그것들을 몇 번을 뒤집어엎든, 그것들은 결코 떠나지 않았다. 매 턴 시작 시 행동력 상한 1과 손패 상한 2를 회복한다."
   },
   State_66325_Name = {
     Text = "기억의 조각"
@@ -16731,7 +16840,7 @@ local Text_State = readonly({
     Text = "별들의 술"
   },
   State_66553_Desc = {
-    Text = "「타격」과 「방어」를 사용한 후, 해당 깨어남체가 광기 35를 획득한다. 단, 해당 카드들의 행동력 소모가 1 증가한다."
+    Text = "「타격」과 「방어」를 사용한 후, 해당 각성체가 광기 35를 획득한다. 단, 해당 카드들의 행동력 소모가 1 증가한다."
   },
   State_66553_Name = {
     Text = "불완전한 얼굴"
@@ -16749,7 +16858,7 @@ local Text_State = readonly({
     Text = "활성 주사기"
   },
   State_66556_Desc = {
-    Text = "동일한 깨어남체의 카드를 연속으로 사용할 때마다, 해당 깨어남체가 광기 8을 획득한다."
+    Text = "동일한 각성체의 카드를 연속으로 사용할 때마다, 해당 각성체가 광기 8을 획득한다."
   },
   State_66556_Name = {
     Text = "정밀 계측기"
@@ -16768,7 +16877,7 @@ local Text_State = readonly({
     Text = "행동력 소모가 3 이상인 카드를 1장 사용하면, 카드 1장을 드로우하고 행동력 1을 획득한다."
   },
   State_66559_Name = {
-    Text = "상실타래의 아름다움"
+    Text = "상실의 아름다움"
   },
   State_66560_Desc = {
     Text = "「타격」이 행동력 2를 획득하고 무작위로 카드 1장을 버린다. 「방어」가 카드 2장을 드로우하고 행동력 1을 잃는다. 매 턴 최대 3회 발동된다."
@@ -16777,13 +16886,13 @@ local Text_State = readonly({
     Text = "행복한 레코드"
   },
   State_66561_Desc = {
-    Text = "매 3턴마다 모든 적에게 <VulnerabilityIconKeywords:취약>을 1스택 부여한다. <VulnerabilityIconKeywords:취약> 상태의 적에게 피해를 입힌 후, 해당 적이 [DescArg1]pt의 임시 <PowerIconKeywords:힘>을 잃는다. 매 턴 최대 3회 발동된다."
+    Text = "매 3턴마다 모든 적에게 <VulnerabilityIconKeywords:취약>을 1스택 부여한다. <VulnerabilityIconKeywords:취약> 상태의 적에게 피해를 입힌 후, 해당 적이 [DescArg1]pt의 임시 <ExhaustionIconKeywords:힘>을 잃는다. 매 턴 최대 3회 발동된다."
   },
   State_66561_Name = {
     Text = "봄의 제전"
   },
   State_66562_Desc = {
-    Text = "매 4턴마다 모든 적이 해당 턴에 받는 피해가 2배로 증가하며, 해당 턴에 광기 폭발을 사용하면 모든 깨어남체를 1턴간 봉인한다."
+    Text = "매 4턴마다 모든 적이 해당 턴에 받는 피해가 2배로 증가하며, 해당 턴에 광기 폭발을 사용하면 모든 각성체를 1턴간 봉인한다."
   },
   State_66562_Name = {
     Text = "여정의 유골"
@@ -16811,10 +16920,10 @@ local Text_State = readonly({
     Text = "인어의 눈물"
   },
   State_66703_Desc = {
-    Text = "팀 유일: 은열쇠 적립 상한이 100% 증가한다. 손패 상한이 2 증가하며, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장착한 깨어남체의 은열쇠 충전이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 카드를 사용한 후, 이번 턴 동안 장착한 깨어남체의 명령 카드 치명타율과 치명타 피해, 주는 실타래드, 광기 및 힘 획득 효과가 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩된다."
+    Text = "팀 유일: 은열쇠 적립 상한이 100% 증가한다. 손패 상한이 2 증가하며, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장착한 각성체의 은열쇠 충전이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 카드를 사용한 후, 이번 턴 동안 장착한 각성체의 명령 카드 치명타율과 치명타 피해, 주는 실드, 광기 및 힘 획득 효과가 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩된다."
   },
   State_66703_WeaponDesc = {
-    Text = "은열쇠 적립 상한이 100% 증가한다. 손패 상한이 2 증가하며, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장착한 깨어남체의 은열쇠 충전이 <WeaponEffect_Num:[DescArg2]> 증가한다. 장착한 깨어남체가 카드를 사용한 후, 이번 턴 동안 장착한 깨어남체의 명령 카드 치명타율과 치명타 피해, 주는 실타래드, 광기 및 힘이 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩된다(현재 [DescArg1]중첩)."
+    Text = "은열쇠 적립 상한이 100% 증가한다. 손패 상한이 2 증가하며, 다른 명륜이 제공하는 손패 상한과 중첩되지 않는다. 장착한 각성체의 은열쇠 충전이 <WeaponEffect_Num:[DescArg2]> 증가한다. 장착한 각성체가 카드를 사용한 후, 이번 턴 동안 장착한 각성체의 명령 카드 치명타율과 치명타 피해, 주는 실드, 광기 및 힘이 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩된다(현재 [DescArg1]중첩)."
   },
   State_66722_Desc = {
     Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 턴 시작 시, 자신에게 <PVPProtectiveKeywords:장벽>이 없으면 [StateArg1]스택의 <PVPProtectiveKeywords:장벽>을 획득하고, 그렇지 않으면 <StrengthenKeywords:강화>를 획득한다."
@@ -16823,7 +16932,7 @@ local Text_State = readonly({
     Text = "은세의 윤회"
   },
   State_66872_Desc = {
-    Text = "타비가 주는 피해, 실타래드, HP 회복이 임시로 [StateArg1]% 증가하며, [Layer]턴 동안 지속된다."
+    Text = "타비가 주는 피해, 실드, HP 회복이 임시로 [StateArg1]% 증가하며, [Layer]턴 동안 지속된다."
   },
   State_66872_Name = {
     Text = "무한한 억만의 빛"
@@ -16835,16 +16944,16 @@ local Text_State = readonly({
     Text = "<PrepareKeypvewords:예비1>"
   },
   State_66888_Desc = {
-    Text = "팀 유일: 열쇠 지령을 발동한 후, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 <PowerIconKeywords:힘>과 방어력 <WeaponEffect_Num:[StateArg2]%>만큼의 실타래드를 획득한다. 응급 영지체 사용 후, 턴 종료 시 모든 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "팀 유일: 열쇠 지령을 발동한 후, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg1]%>만큼의 <PowerIconKeywords:힘>과 방어력 <WeaponEffect_Num:[StateArg2]%>만큼의 실드를 획득한다. 응급 영지체 사용 후, 턴 종료 시 모든 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_66888_Name = {
     Text = "순수한 은빛의 초심"
   },
   State_66888_WeaponDesc = {
-    Text = "열쇠 지령을 발동한 후, <WeaponEffect_Num:[Power:DescArg1]>의 <PowerIconKeywords:힘>과 <WeaponEffect_Num:[Block:DescArg2]>의 실타래드를 획득한다. 응급 영지체 사용 후, 턴 종료 시 모든 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "열쇠 지령을 발동한 후, <WeaponEffect_Num:[Power:DescArg1]>의 <PowerIconKeywords:힘>과 <WeaponEffect_Num:[Block:DescArg2]>의 실드를 획득한다. 응급 영지체 사용 후, 턴 종료 시 모든 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_66893_Desc = {
-    Text = "팀 유일: 전투 시작 후, 장착한 깨어남체의 은열쇠 충전량의 <WeaponEffect_Num:[StateArg1]%>만큼 은열쇠 에너지를 획득한다. 매 전투 최초로 열쇠 지령을 발동한 후, 이 효과를 한 번 더 반복한다."
+    Text = "팀 유일: 전투 시작 후, 장착한 각성체의 은열쇠 충전량의 <WeaponEffect_Num:[StateArg1]%>만큼 은열쇠 에너지를 획득한다. 매 전투 최초로 열쇠 지령을 발동한 후, 이 효과를 한 번 더 반복한다."
   },
   State_66893_WeaponDesc = {
     Text = "전투 시작 후, <WeaponEffect_Num:[DescArg1]>의 은열쇠 에너지를 획득한다. 매 전투 최초로 열쇠 지령을 발동한 후, 이 효과를 한 번 더 반복한다."
@@ -16853,19 +16962,19 @@ local Text_State = readonly({
     Text = "사용 전에 카드의 행동력을 변경한다."
   },
   State_66900_Desc = {
-    Text = "이 카드의 피해, 치유, 실타래드가 [StateArg1]% 증가한다."
+    Text = "이 카드의 피해, 치유, 실드가 [StateArg1]% 증가한다."
   },
   State_66900_Name = {
     Text = "순은의 초심"
   },
   State_66901_Desc = {
-    Text = "가하는 피해, 치료 및 방패 효과가 [DescArg1]% 증가하며, 1 턴 지속됩니다"
+    Text = "「명령 카드」, 「광기 폭발」이 주는 피해, 치유 및 실드 효과가 [DescArg1]% 증가하며, 1턴 동안 지속된다."
   },
   State_66901_Name = {
     Text = "임시 강효"
   },
   State_66902_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 다른 아군 깨어남체가 사망한 후, <Block:[Block:StateArg1]>의 실타래드를 획득하고, 그 깨어남체의 행동력 소모가 가장 낮은 「스킬」을 손에 넣는다."
+    Text = "<PVPWeaponKeywords:명륜>: 다른 아군 각성체가 사망한 후, <Block:[Block:StateArg1]>의 방어막을 획득하고, 그 각성체의 행동력 소모가 가장 낮은 「스킬」을 손에 넣는다."
   },
   State_66902_Name = {
     Text = "순은의 초심"
@@ -16883,9 +16992,7 @@ local Text_State = readonly({
   State_67235_Desc = {
     Text = "사망 시 모든 HP를 회복하고, 최대 HP가 100% 증가하며, 「영혼의 역병」을 발동한다."
   },
-  State_67235_Name = {
-    Text = "미깨어남"
-  },
+  State_67235_Name = {Text = "미각성"},
   State_67237_Desc = {
     Text = "10스택에 도달하면, 의도가 「허무 종결」로 변경된다: 상대의 최대 HP를 1로 만든다."
   },
@@ -16905,15 +17012,11 @@ local Text_State = readonly({
   State_67241_Desc = {
     Text = "사망 시 모든 HP를 회복하고, 최대 HP가 100% 증가하며, 「기사의 열정」을 발동한다."
   },
-  State_67241_Name = {
-    Text = "미깨어남"
-  },
+  State_67241_Name = {Text = "미각성"},
   State_67242_Desc = {
     Text = "사망 시 모든 HP를 회복하고, 최대 HP가 100% 증가하며, 「영혼과 육체@1분」을 발동한다."
   },
-  State_67242_Name = {
-    Text = "미깨어남"
-  },
+  State_67242_Name = {Text = "미각성"},
   State_67243_Desc = {
     Text = "턴 종료 시, 「통 속의 뇌 분체」 1명을 소환한다. 통 속의 뇌 분체가 「영질 분리」를 발동할 때, 플레이어의 힘을 추가로 5% 탈취한다."
   },
@@ -16927,7 +17030,7 @@ local Text_State = readonly({
     Text = "기사의 열정"
   },
   State_67246_Desc = {
-    Text = "매 턴 최초로 실타래드가 파괴될 때, 최대 HP의 25%를 잃고 [Power:DescArg1]의 <PowerIconKeywords:임시 힘>과 [Layer]스택의 임시 보강을 획득한다. 다음 턴 시작 시, <Block:[Block:DescArg2]>스택의 실타래드를 다시 획득하며, 「기사의 신앙」이 발동될 때마다 실타래드를 1회 추가로 획득한다."
+    Text = "매 턴 최초로 실드가 파괴될 때, 최대 HP의 25%를 잃고 [Power:DescArg1]의 <PowerIconKeywords:임시 힘>과 [Layer]스택의 임시 보강을 획득한다. 다음 턴 시작 시, <Block:[Block:DescArg2]>스택의 실드를 다시 획득하며, 「기사의 신앙」이 발동될 때마다 실드를 1회 추가로 획득한다."
   },
   State_67246_Name = {
     Text = "기사의 신앙"
@@ -16953,9 +17056,7 @@ local Text_State = readonly({
   State_67255_Desc = {
     Text = "사망 시 모든 HP를 회복하고, 최대 HP가 100% 증가하며, 「제일 철학」을 발동한다."
   },
-  State_67255_Name = {
-    Text = "미깨어남"
-  },
+  State_67255_Name = {Text = "미각성"},
   State_67256_Desc = {
     Text = "드로우 단계 후, 손에서 무작위 명령 카드 3장을 공개하고, 1장을 선택하여 「메아리」 각인을 부여하며, 나머지 카드는 버린다."
   },
@@ -16963,13 +17064,13 @@ local Text_State = readonly({
     Text = "제일 철학"
   },
   State_67257_Desc = {
-    Text = "매 턴 최초로 열쇠 지령을 발동하면, 모든 깨어남체가 광기 10을 획득하지만, 열쇠 지령 소모가 영구적으로 10% 증가한다."
+    Text = "매 턴 최초로 열쇠 지령을 발동하면, 모든 각성체가 광기 10을 획득하지만, 열쇠 지령 소모가 영구적으로 10% 증가한다."
   },
   State_67257_Name = {
     Text = "점점 부서지는 링크"
   },
   State_67258_Desc = {
-    Text = "전투 시작 시, <Block:[Block:DescArg1]>스택의 실타래드를 획득한다. 턴 종료 시, 실타래드가 사라지지 않는다."
+    Text = "전투 시작 시, <Block:[Block:DescArg1]>스택의 실드를 획득한다. 턴 종료 시, 실드가 사라지지 않는다."
   },
   State_67258_Name = {
     Text = "기사의 결의"
@@ -16985,7 +17086,7 @@ local Text_State = readonly({
   },
   State_67353_Name = {Text = "용해"},
   State_67358_Desc = {
-    Text = "플레이어가 행동력 1을 소모할 때마다, 즉시 <Block:[Block:StateArg1]>의 실타래드와 임시 보강 3스택을 획득한다."
+    Text = "플레이어가 행동력 1을 소모할 때마다, 즉시 <Block:[Block:StateArg1]>의 실드와 임시 보강 3스택을 획득한다."
   },
   State_67358_Name = {
     Text = "부정형 장벽"
@@ -16997,31 +17098,31 @@ local Text_State = readonly({
     Text = "만상의 본원과의 대면"
   },
   State_67418_Desc = {
-    Text = "사용 후 해당 깨어남체 이외의 모든 카드를 버리고, 무작위 비깨어남체 카드 5장을 획득한다. 매 전투 1회만 발동한다."
+    Text = "사용 후 해당 각성체 이외의 모든 카드를 버리고, 무작위 비각성체 카드 5장을 획득한다. 매 전투 1회만 발동한다."
   },
   State_67418_Name = {
     Text = "<WhiteQuality:고급 환희의 이치>"
   },
   State_67419_Desc = {
-    Text = "사용 후 <RetainIconKeywords:유지>와 <DepleteIconKeywords:소모>가 부여된 원본 복사본 3장을 획득하고, 해당 카드들의 행동력 소모를 1 감소시킨다. 매 전투 1회만 발동한다."
+    Text = "사용 후 <RetainIconKeywords:유지>와 <DepleteIconKeywords:소모>가 부여된 원본 복사본 3장을 획득하고, 해당 카드들의 행동력 소모를 1 감소시킨다. 예비 매 전투 1회만 발동한다."
   },
   State_67419_Name = {
     Text = "<WhiteQuality:고급 번식의 이치>"
   },
   State_67420_Desc = {
-    Text = "사용 후 카드 4장을 드로우하고, 각인 카드의 실타래제 행동력 소모만큼 해당 카드들의 행동력 소모를 감소시킨다. 매 전투 1회만 발동한다."
+    Text = "사용 후 카드 4장을 드로우하고, 각인 카드의 실제 행동력 소모만큼 해당 카드들의 행동력 소모를 감소시킨다. 예비 매 전투 1회만 발동한다."
   },
   State_67420_Name = {
     Text = "<WhiteQuality:고급 지혜의 이치>"
   },
   State_67598_Desc = {
-    Text = "광기 폭발을 사용한 후, 해당 깨어남체의 무작위 카드 1장을 손에 넣는다. 해당 카드는 <DepleteIconKeywords:소모>와 <NothingnessIconKeywords:허무>를 획득한다. 전투 종료 후, [DescArg1]의 HP를 회복한다."
+    Text = "광기 폭발을 사용한 후, 해당 각성체의 무작위 카드 1장을 손에 넣는다. 해당 카드는 <DepleteIconKeywords:소모>와 <NothingnessIconKeywords:허무>를 획득한다. 전투 종료 후, [DescArg1]의 HP를 회복한다."
   },
   State_67598_Name = {
     Text = "의사의 가방"
   },
   State_67599_Desc = {
-    Text = "「타격」「방어」가 아닌 명령 카드를 사용한 후, 해당 깨어남체가 광기 15를 획득하며, 매 턴 최대 5회 발동된다. 매 턴 최초 발동 시, 사용한 카드를 다시 손으로 되돌린다."
+    Text = "「타격」「방어」가 아닌 명령 카드를 사용한 후, 해당 각성체가 광기 15를 획득하며, 매 턴 최대 5회 발동된다. 매 턴 최초 발동 시, 사용한 카드를 다시 손으로 되돌린다."
   },
   State_67599_Name = {
     Text = "시계추·투사"
@@ -17040,13 +17141,13 @@ local Text_State = readonly({
     Text = "제사장의 지팡이"
   },
   State_67604_Desc = {
-    Text = "이전에 사용한 깨어남체와 다른 깨어남체의 명령 카드를 사용할 때, 해당 깨어남체가 광기 3을 획득하고 「활성」 1스택을 적립한다. 「활성」이 10스택에 도달하면 모든 「활성」을 소모하고, 모든 깨어남체의 행동력 소모가 1 감소하며 「소모」가 부여된 무작위 명령 카드를 각각 1장씩 손에 넣는다. 매 턴 최대 1회 발동된다."
+    Text = "이전에 사용한 각성체와 다른 각성체의 명령 카드를 사용할 때, 해당 각성체가 광기 3을 획득하고 「활성」 1스택을 적립한다. 「활성」이 10스택에 도달하면 모든 「활성」을 소모하고, 모든 각성체의 행동력 소모가 1 감소하며 「소모」가 부여된 무작위 명령 카드를 각각 1장씩 손에 넣는다. 매 턴 최대 1회 발동된다."
   },
   State_67604_Name = {
     Text = "시계추·진화"
   },
   State_67605_Desc = {
-    Text = "실타래드를 보유하고 있을 때, 해당 유물이 [DescArg1]의 임시 <PowerIconKeywords:힘>을 제공한다. 실타래드가 현재 HP보다 높을 때, [DescArg2]의 임시 <PowerIconKeywords:힘>을 추가로 제공한다."
+    Text = "실드를 보유하고 있을 때, 해당 유물이 [DescArg1]의 임시 <PowerIconKeywords:힘>을 제공한다. 실드가 현재 HP보다 높을 때, [DescArg2]의 임시 <PowerIconKeywords:힘>을 추가로 제공한다."
   },
   State_67605_Name = {
     Text = "비둘기 깃털 부채"
@@ -17058,7 +17159,7 @@ local Text_State = readonly({
     Text = "군중의 노래"
   },
   State_67607_Desc = {
-    Text = "5회 광기 폭발을 발동할 때마다, 광기 폭발을 발동한 깨어남체가 광기 100을 획득한다."
+    Text = "5회 광기 폭발을 발동할 때마다, 광기 폭발을 발동한 각성체가 광기 100을 획득한다."
   },
   State_67607_Name = {
     Text = "작은 포대기"
@@ -17083,7 +17184,7 @@ local Text_State = readonly({
     Text = "아름다운 순간 β"
   },
   State_67614_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 25를 획득한다. 획득 시 최대 HP가 1.5배가 된다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 25를 획득한다. 획득 시 최대 HP가 1.5배가 된다."
   },
   State_67614_Name = {
     Text = "축복·악몽의 표상 β"
@@ -17096,7 +17197,7 @@ local Text_State = readonly({
   },
   State_67616_Name = {Text = "폐기"},
   State_67618_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 25를 획득한다. 획득 시 최대 HP가 1.5배가 된다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 25를 획득한다. 획득 시 최대 HP가 1.5배가 된다."
   },
   State_67619_Desc = {
     Text = "손패 상한이 5 증가한다. 획득 시, 손패를 상한까지 보충한다. 턴 시작 시 추가로 카드 1장을 드로우한다. 턴 종료 시 손에 있는 모든 증상 카드와 상태 카드를 버리고, 다른 카드는 유지한다."
@@ -17117,7 +17218,7 @@ local Text_State = readonly({
     Text = "축복·재앙 의식의 새"
   },
   State_67622_Desc = {
-    Text = "마지막 1pt의 행동력을 소모할 때, 행동력 2를 획득한다. 매 턴 최대 2회 발동된다."
+    Text = "마지막 행동력 1을 모두 소모하면 행동력을 2 획득합니다. 턴마다 최대 2회 발동합니다."
   },
   State_67622_Name = {
     Text = "은백 연산기"
@@ -17151,25 +17252,25 @@ local Text_State = readonly({
   },
   State_67632_Name = {Text = "폐기"},
   State_67634_Desc = {
-    Text = "턴 종료 시 손에 남은 카드 1장당, 모든 깨어남체가 광기 2를 획득한다."
+    Text = "턴 종료 시 손에 남은 카드 1장당, 모든 각성체가 광기 2를 획득한다."
   },
   State_67634_Name = {
     Text = "불균형한 저울"
   },
   State_67635_Desc = {
-    Text = "획득 시, 모든 깨어남체가 광기 50을 획득하며, <DerivativeCardKeywords_1:「유영의 메아리」> 2장을 덱에 섞어 넣는다."
+    Text = "획득 시, 모든 각성체가 광기 50을 획득하며, <DerivativeCardKeywords_1:「유영의 메아리」> 2장을 덱에 섞어 넣는다."
   },
   State_67635_Name = {
     Text = "통신 장비+β"
   },
   State_67636_Desc = {
-    Text = "치명타 피해가 15% 증가한다. 실타래드가 있는 적에게 주는 피해는 반드시 치명타로 적중한다."
+    Text = "치명타 피해가 15% 증가한다. 실드가 있는 적에게 주는 피해는 반드시 치명타로 적중한다."
   },
   State_67636_Name = {
     Text = "미학 원리"
   },
   State_67637_Desc = {
-    Text = "턴 시작 시 카드 2장을 드로우하고, 행동력 2를 획득한다. 명령 카드나 영지 깨어남을 드로우할 때마다, 해당 카드의 행동력 소모가 무작위로 변화한다 (0-4)."
+    Text = "턴 시작 시 카드 2장을 드로우하고, 행동력 2를 획득한다. 명령 카드나 영지 각성을 드로우할 때마다, 해당 카드의 행동력 소모가 무작위로 변화한다 (0-4)."
   },
   State_67637_Name = {
     Text = "속임수의 모자"
@@ -17187,7 +17288,7 @@ local Text_State = readonly({
     Text = "축복·기괴한 갈고리발톱"
   },
   State_67640_Desc = {
-    Text = "치명타율과 치명타 피해가 100% 증가한다. 피해 또는 촉수 피해를 1회 줄 때마다, 이번 턴 동안 모든 깨어남체의 치명타율과 치명타 피해가 10% 감소하며, 최대 50%까지 감소한다. 주는 중독과 반격이 10% 증가하며, 최대 50%까지 증가한다."
+    Text = "치명타율과 치명타 피해가 100% 증가한다. 피해 또는 촉수 피해를 1회 줄 때마다, 이번 턴 동안 모든 각성체의 치명타율과 치명타 피해가 10% 감소하며, 최대 50%까지 감소한다. 주는 중독과 반격이 10% 증가하며, 최대 50%까지 증가한다."
   },
   State_67640_Name = {
     Text = "시계추·물결"
@@ -17199,7 +17300,7 @@ local Text_State = readonly({
     Text = "무거운 자물쇠"
   },
   State_67643_Desc = {
-    Text = "능동 피해를 입힐 때 [DescArg1]의 실타래드를 획득한다. HP를 회복할 때, [DescArg2]의 임시 <PowerIconKeywords:힘>을 획득한다."
+    Text = "능동 피해를 입힐 때 [DescArg1]의 실드를 획득한다. HP를 회복할 때, [DescArg2]의 임시 <PowerIconKeywords:힘>을 획득한다."
   },
   State_67643_Name = {
     Text = "우리의 집"
@@ -17235,18 +17336,18 @@ local Text_State = readonly({
     Text = "시계추·쌍둥이"
   },
   State_67651_Desc = {
-    Text = "획득 시 팀의 영역 숙련이 원래 값의 150%로 변경된다. 매 턴 5번째 명령 카드를 사용한 후, 모든 깨어남체가 광기 20을 획득한다."
+    Text = "획득 시 팀의 영역 숙련이 원래 값의 150%로 변경된다. 매 턴 5번째 명령 카드를 사용한 후, 모든 각성체가 광기 20을 획득한다."
   },
   State_67651_Name = {
     Text = "시계추·불결"
   },
   State_67653_Desc = {
-    Text = "매 턴 광기 폭발을 2회 발동한 후, 모든 깨어남체가 광기 8을 획득하며, 3회 발동한 후, 모든 깨어남체가 다시 광기 8을 획득한다."
+    Text = "매 턴 광기 폭발을 2회 발동한 후, 모든 각성체가 광기 8을 획득하며, 3회 발동한 후, 모든 각성체가 다시 광기 8을 획득한다."
   },
   State_67653_Name = {
     Text = "잊혀진 자의 피"
   },
-  State_67654_Name = {
+  State_67654_Desc = {
     Text = "[DescArg1]회 추가 발동"
   },
   State_67656_Desc = {
@@ -17262,7 +17363,7 @@ local Text_State = readonly({
     Text = "만상 영지의 신비 의식"
   },
   State_67658_Desc = {
-    Text = "실타래제 행동력 소모가 3인 카드를 1장 사용하면, 카드 1장을 드로우하고 행동력 2를 획득한다. 실타래제 행동력 소모가 4 이상인 카드를 1장 사용하면, 다른 손패의 행동력 소모가 1 감소한다."
+    Text = "실제 행동력 소모가 3인 카드를 1장 사용하면, 카드 1장을 드로우하고 행동력 2를 획득한다. 실제 행동력 소모가 4 이상인 카드를 1장 사용하면, 다른 손패의 행동력 소모가 1 감소한다."
   },
   State_67658_Name = {
     Text = "시계추·눈"
@@ -17274,7 +17375,7 @@ local Text_State = readonly({
     Text = "군중의 노래+"
   },
   State_67660_Desc = {
-    Text = "매 3번째 「타격」을 사용할 때마다, 모든 적에게 [DescArg1]의 피해를 주고, 해당 깨어남체가 광기 15를 획득한다."
+    Text = "매 3번째 「타격」을 사용할 때마다, 모든 적에게 [DescArg1]의 피해를 주고, 해당 각성체가 광기 15를 획득한다."
   },
   State_67660_Name = {
     Text = "녹슨 메스"
@@ -17286,13 +17387,13 @@ local Text_State = readonly({
     Text = "시계추·불면"
   },
   State_67662_Desc = {
-    Text = "깨어남체가 아닌 카드를 사용할 때마다, 광기가 가장 낮은 깨어남체가 광기 10을 획득한다."
+    Text = "각성체가 아닌 카드를 사용할 때마다, 광기가 가장 낮은 각성체가 광기 10을 획득한다."
   },
   State_67662_Name = {
     Text = "이국의 우표집"
   },
   State_67665_Desc = {
-    Text = "최대 행동력이 2 증가한다. 「타격」 또는 「방어」를 사용한 후, 해당 깨어남체가 광기 5를 획득한다. 광기 폭발을 발동한 후, 해당 깨어남체의 소모와 허무가 부여된 「타격」 1장을 획득한다. 열쇠 지령을 발동한 후, 무작위로 소모와 허무가 부여된 「방어」 1장을 획득한다."
+    Text = "최대 행동력이 2 증가한다. 「타격」 또는 「방어」를 사용한 후, 해당 각성체가 광기 5를 획득한다. 광기 폭발을 발동한 후, 해당 각성체의 소모와 허무가 부여된 「타격」 1장을 획득한다. 열쇠 지령을 발동한 후, 무작위로 소모와 허무가 부여된 「방어」 1장을 획득한다."
   },
   State_67665_Name = {
     Text = "시계추·날개"
@@ -17302,7 +17403,7 @@ local Text_State = readonly({
   },
   State_67666_Name = {Text = "줄마노"},
   State_67667_Desc = {
-    Text = "턴 종료 후 모든 깨어남체가 광기 5를 획득한다. 남은 행동력 1pt당 모든 깨어남체가 추가로 광기 3을 획득한다."
+    Text = "턴 종료 후 모든 각성체가 광기 5를 획득한다. 남은 행동력 1pt당 모든 각성체가 추가로 광기 3을 획득한다."
   },
   State_67667_Name = {
     Text = "원형 배터리"
@@ -17351,7 +17452,7 @@ local Text_State = readonly({
     Text = "해와 달의 룰렛+"
   },
   State_67677_Desc = {
-    Text = "<WeaknessIconKeywords:허약>을 부여할 때 [DescArg1]pt의 실타래드를 획득하고, <VulnerabilityIconKeywords:취약>을 부여할 때 [DescArg2]pt의 임시 <PowerIconKeywords:힘>을 획득한다. 1턴 내에 이 두 효과가 모두 발동하면, 추가로 [DescArg1]pt의 실타래드와 [DescArg2]pt의 임시 <PowerIconKeywords:힘>을 획득한다."
+    Text = "<WeaknessIconKeywords:허약>을 부여할 때 [DescArg1]pt의 실드를 획득하고, <VulnerabilityIconKeywords:취약>을 부여할 때 [DescArg2]pt의 임시 <PowerIconKeywords:힘>을 획득한다. 1턴 내에 이 두 효과가 모두 발동하면, 추가로 [DescArg1]pt의 실드와 [DescArg2]pt의 임시 <PowerIconKeywords:힘>을 획득한다."
   },
   State_67677_Name = {
     Text = "무거운 액자"
@@ -17363,12 +17464,12 @@ local Text_State = readonly({
     Text = "미사그 배지"
   },
   State_67704_Desc = {
-    Text = "광기 폭발을 발동한 후, 해당 깨어남체가 광기 10을 획득하고, [DescArg1]의 실타래드를 획득한다."
+    Text = "광기 폭발을 발동한 후, 해당 각성체가 광기 10을 획득하고, [DescArg1]의 실드를 획득한다."
   },
   State_67704_Name = {
     Text = "무명 신의 베일"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords:만물의 이치를 통달함>: 사용 후 원래대로 돌아오며, 광기 <Energy:[StateArg1]>pt 획득"
   },
   State_67841_WeaponDesc = {
@@ -17400,13 +17501,13 @@ local Text_State = readonly({
     Text = "기괴한 격류"
   },
   State_68622_Desc = {
-    Text = "깨어남체가 부여하는 힘 효과가 75% 감소한다. HP를 잃을 때마다 [DescArg1]의 실타래드와 임시 보강 1스택을 획득한다."
+    Text = "각성체가 부여하는 힘 효과가 75% 감소한다. HP를 잃을 때마다 [DescArg1]의 실드와 임시 보강 1스택을 획득한다."
   },
   State_68622_Name = {
     Text = "이단의 격류"
   },
   State_68623_Desc = {
-    Text = "명령 카드 1장을 사용할 때마다, 해당 깨어남체의 행동력 소모가 가장 낮은 카드 1장을 버린다."
+    Text = "명령 카드 1장을 사용할 때마다, 해당 각성체의 행동력 소모가 가장 낮은 카드 1장을 버린다."
   },
   State_68623_Name = {
     Text = "광란의 격류"
@@ -17418,7 +17519,7 @@ local Text_State = readonly({
     Text = "강림의 격류"
   },
   State_68626_Desc = {
-    Text = "모든 깨어남체의 기본 광기가 50% 증가한다. 매 턴 종료 시, 모든 깨어남체의 광기 10을 차감하고, 자신은 최대 HP의 3%를 회복한다."
+    Text = "모든 각성체의 기본 광기가 50% 증가한다. 매 턴 종료 시, 모든 각성체의 광기 10을 차감하고, 자신은 최대 HP의 3%를 회복한다."
   },
   State_68626_Name = {
     Text = "공포의 격류"
@@ -17439,7 +17540,7 @@ local Text_State = readonly({
     Text = "「순은의 핵심·공포」"
   },
   State_68637_Desc = {
-    Text = "HP를 잃을 때, 잃은 만큼 스택이 감소한다. 스택이 0이 되면, 플레이어가 임시 장벽 2스택을 획득하고, 자신이 [DescArg1]스택의 실타래드와 [DescArg2]스택의 임시 보강을 획득하며, [DescArg3]스택의 차원 장벽을 다시 획득한다."
+    Text = "HP를 잃을 때, 잃은 만큼 스택이 감소한다. 스택이 0이 되면, 플레이어가 임시 장벽 2스택을 획득하고, 자신이 [DescArg1]스택의 실드와 [DescArg2]스택의 임시 보강을 획득하며, [DescArg3]스택의 차원 장벽을 다시 획득한다."
   },
   State_68637_Name = {
     Text = "차원 장벽"
@@ -17448,7 +17549,7 @@ local Text_State = readonly({
     Text = "「순은의 핵심·사신」"
   },
   State_68646_Desc = {
-    Text = "기본 피해와 실타래드량이 200% 증가하지만, 사용 후 소모된다."
+    Text = "기본 피해와 실드량이 200% 증가하지만, 사용 후 소모된다."
   },
   State_68646_Name = {
     Text = "<RedQuality1:임시 용해>"
@@ -17476,25 +17577,25 @@ local Text_State = readonly({
     Text = "받는 피해 99% 감소, 피해를 받을 때마다 1스택 감소."
   },
   State_70026_Desc = {
-    Text = "이 카드는 「유지」를 가지며, 사용 후 모든 깨어남체의 임시 치명타율이 [StateArg1]% 증가하고 「불멸의 지배」가 제거된다. 현재 계역이 심해일 경우, 「불멸의 지배」 제거 후 행동력 1을 획득한다."
+    Text = "이 카드는 「유지」를 가지며, 사용 후 모든 각성체의 임시 치명타율이 [StateArg1]% 증가하고 「불멸의 지배」가 제거된다. 현재 계역이 심해일 경우, 「불멸의 지배」 제거 후 행동력 1을 획득한다."
   },
   State_70026_Name = {
     Text = "<OrangeQuality:불멸의 지배>"
   },
   State_70031_Desc = {
-    Text = "팀 유일: 전투 시작 시, 덱에 있는 장착한 깨어남체의 모든 행동력 소모가 3 이상인 명령 카드에 「불멸의 지배」 효과를 부여한다. 「불멸의 지배」: 이 카드는 「유지」를 가지며, 사용 후 모든 깨어남체의 임시 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가하고 「불멸의 지배」가 제거된다. 현재 계역이 심해일 경우, 「불멸의 지배」 제거 후 행동력 1을 획득한다."
+    Text = "팀 유일: 전투 시작 시, 덱에 있는 장착한 각성체의 모든 행동력 소모가 3 이상인 명령 카드에 「불멸의 지배」 효과를 부여한다. 「불멸의 지배」: 이 카드는 「유지」를 가지며, 사용 후 모든 각성체의 임시 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가하고 「불멸의 지배」가 제거된다. 현재 계역이 심해일 경우, 「불멸의 지배」 제거 후 행동력 1을 획득한다."
   },
   State_70031_WeaponDesc = {
-    Text = "전투 시작 시, 덱에 있는 장착한 깨어남체의 모든 행동력 소모가 3 이상인 명령 카드에 「불멸의 지배」 효과를 부여한다. 「불멸의 지배」: 이 카드는 「유지」를 가지며, 사용 후 모든 깨어남체의 임시 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가하고 「불멸의 지배」가 제거된다. 현재 계역이 심해일 경우, 「불멸의 지배」 제거 후 행동력 1을 획득한다."
+    Text = "전투 시작 시, 덱에 있는 장착한 각성체의 모든 행동력 소모가 3 이상인 명령 카드에 「불멸의 지배」 효과를 부여한다. 「불멸의 지배」: 이 카드는 「유지」를 가지며, 사용 후 모든 각성체의 임시 치명타율이 <WeaponEffect_Num:[StateArg1]%> 증가하고 「불멸의 지배」가 제거된다. 현재 계역이 심해일 경우, 「불멸의 지배」 제거 후 행동력 1을 획득한다."
   },
   State_70182_Desc = {
-    Text = "획득하는 모든 실타래드가 [DescArg1]% 감소한다."
+    Text = "획득하는 모든 실드가 [DescArg1]% 감소한다."
   },
   State_70182_Name = {
     Text = "<FragileColour:손상>"
   },
   State_70182_WeaponDesc = {
-    Text = "획득하는 모든 실타래드가 33% 감소한다."
+    Text = "획득하는 모든 실드가 33% 감소한다."
   },
   State_70277_Desc = {
     Text = "능동 또는 촉수 피해를 받은 후, [StateArg1]% 피해를 진홍빛 용광로 회복량으로 전환하며, [Layer] 턴 동안 지속됩니다."
@@ -17503,19 +17604,19 @@ local Text_State = readonly({
     Text = "창조 의식"
   },
   State_70287_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 손에 있는 장착한 깨어남체의 모든 「스킬」이 주는 피해, 치유 및 실타래드 효과를 [StateArg1]% 증가시킨다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, 손에 있는 장착한 각성체의 모든 「스킬」이 주는 피해, 치유 및 실드 효과를 [StateArg1]% 증가시킨다."
   },
   State_70287_Name = {
     Text = "청석 왕좌"
   },
   State_70288_Desc = {
-    Text = "이 카드가 주는 피해, 치료 및 실타래드가 [DescArg1]% 증가한다."
+    Text = "이 카드가 주는 피해, 치료 및 실드가 [DescArg1]% 증가한다."
   },
   State_70288_Name = {
     Text = "청석 왕좌"
   },
   State_70313_Desc = {
-    Text = "보스전에서 턴 시작 시 및 「융해·돌」이 광기 폭발을 발동한 후, 「종말」 1스택을 획득한다. 「종말」은 최대 10스택까지 보유할 수 있으며, 10스택에 도달하면 「허무 종결」 1장을 손에 넣는다."
+    Text = "보스전에서 턴 시작 시 및 「융해·돌」이 광기 폭발을 발동한 후, 「<Zhongmowuqiling:종말>」 1스택을 획득한다. 「종말」은 최대 10스택까지 보유할 수 있으며, 10스택에 도달하면 「허무 종결」 1장을 손에 넣는다."
   },
   State_70313_Name = {
     Text = "소멸의 길"
@@ -17529,15 +17630,15 @@ local Text_State = readonly({
   },
   State_70322_Name = {Text = "종말"},
   State_70330_Desc = {
-    Text = "1턴간 「흥분」 상태를 획득한다: 피해 증폭 +[Arg2]%."
+    Text = "1턴간 「흥분」 상태를 획득한다: 피해 증폭 +[StateArg2]%."
   },
   State_70330_Name = {Text = "흥분"},
   State_70346_Desc = {
-    Text = "모든 적에게 [StateArg1]턴간 <WeaknessIconKeywords:허약>을 부여하고, 이번 턴 동안 <PowerIconKeywords:힘>을 [Exhaustion:StateArg3] 감소시킨다."
+    Text = "모든 적에게 [StateArg1]턴간 <WeaknessIconKeywords:허약>을 부여하고, 이번 턴 동안 <ExhaustionIconKeywords:힘>을 [Exhaustion:StateArg3] 감소시킨다. 예비"
   },
   State_70346_Name = {Text = "저주"},
   State_70347_Desc = {
-    Text = "모든 적의 <PowerIconKeywords:힘>을 이번 턴 동안 [Exhaustion:StateArg3] 감소시킨다."
+    Text = "모든 적의 <ExhaustionIconKeywords:힘>을 이번 턴 동안 [Exhaustion:StateArg3] 감소시킨다. 예비"
   },
   State_70347_Name = {Text = "저주"},
   State_70374_Desc = {
@@ -17575,34 +17676,34 @@ local Text_State = readonly({
     Text = "전투 시작 시 모든 적에게 중독 1280을 부여하며, 보스전에서는 효과가 2배로 증가한다."
   },
   State_70598_Desc = {
-    Text = "카드가 초차원 공간에 들어갈 때, 해당 카드가 다른 초차원 공간 카드의 소속 깨어남체와 다를 경우, 「영감」 0.5장/1장을 손에 넣는다."
+    Text = "카드가 초차원 공간에 들어갈 때, 해당 카드가 다른 초차원 공간 카드의 소속 각성체와 다를 경우, 「영감」 0.5장/1장을 손에 넣는다."
   },
   State_70600_Desc = {
     Text = "턴 종료 시 HP 32를 회복한다."
   },
   State_70600_Name = {
-    Text = "은사의 피"
+    Text = "은혜의 피"
   },
   State_70602_Desc = {
-    Text = "은열쇠 깨어남 사용 후 카드 4장을 드로우한다."
+    Text = "은열쇠 각성 사용 후 카드 4장을 드로우한다."
   },
   State_70603_Desc = {
-    Text = "은열쇠 깨어남 사용 후 모든 깨어남체가 광기 10을 획득한다."
+    Text = "은열쇠 각성 사용 후 모든 각성체가 광기 10을 획득한다."
   },
   State_70605_Desc = {
-    Text = "은열쇠 깨어남 사용 후 힘 32를 획득한다."
+    Text = "은열쇠 각성 사용 후 힘 32를 획득한다."
   },
   State_70607_Desc = {
     Text = "연속 2회, 이전 카드보다 행동력 소모가 높은 카드를 사용할 때, 반격 24/48을 획득하며, 매 턴 최대 5회 발동된다."
   },
   State_70609_Desc = {
-    Text = "은열쇠 깨어남 사용 후 실타래드 96을 획득한다."
+    Text = "은열쇠 각성 사용 후 실드 96을 획득한다."
   },
   State_70609_Name = {
     Text = "나비 표본"
   },
   State_70611_Desc = {
-    Text = "은열쇠 깨어남 사용 후 모든 깨어남체가 주는 기본 피해가 25%/50% 증가한다."
+    Text = "은열쇠 각성 사용 후 모든 각성체가 주는 기본 피해가 25%/50% 증가한다."
   },
   State_70614_Name = {
     Text = "레이저 턱뼈+"
@@ -17617,31 +17718,31 @@ local Text_State = readonly({
     Text = "「타격」이 피해량의 10%/20%만큼 중독을 부여하며, 매 턴 최대 320/640까지 중독 피해를 준다."
   },
   State_70620_Desc = {
-    Text = "적에게 공격받을 때 해당 적에게 아군 최대 HP의 25%/50%에 해당하는 <FixedDamage:순수 피해>를 1회 입힙니다. 이 피해는 100%/200% 반격 계수를 적용받으며, 각 적마다 매 턴 최대 1회 발동합니다."
+    Text = "적의 공격을 받을 때, 해당 적에게 아군 최대 HP의 25%/50%에 해당하는 <FixedDamage:순수 피해>를 1회 주며, 이 피해는 100%/200%의 반격 보너스를 받는다. 각 적은 매 턴 최대 1회 발동된다."
   },
   State_70620_Name = {
-    Text = "유실타래된 제사 단검"
+    Text = "잃어버린 제사용 검"
   },
   State_70621_Desc = {
-    Text = "은열쇠 깨어남 사용 후 실타래드 192를 획득한다."
+    Text = "은열쇠 각성 사용 후 실드 192를 획득한다."
   },
   State_70621_Name = {
     Text = "나비 표본+"
   },
   State_70623_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 10을 획득한다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 10을 획득한다."
   },
   State_70624_Desc = {
-    Text = "은열쇠 깨어남 사용 후 모든 깨어남체가 광기 20을 획득한다."
+    Text = "은열쇠 각성 사용 후 모든 각성체가 광기 20을 획득한다."
   },
   State_70628_Desc = {
     Text = "턴 시작 시 카드 2장을 드로우한다."
   },
   State_70629_Desc = {
-    Text = "매 턴 최초 포식 시, 다른 깨어남체가 광기 10/20을 획득한다."
+    Text = "매 턴 최초 포식 시, 다른 각성체가 광기 10/20을 획득한다."
   },
   State_70635_Desc = {
-    Text = "은열쇠 깨어남 사용 후 반격 416을 획득한다."
+    Text = "은열쇠 각성 사용 후 반격 416을 획득한다."
   },
   State_70636_Desc = {
     Text = "HP를 잃을 때, 잃은 HP의 10%/20%만큼 핏빛 용광로를 획득한다."
@@ -17650,10 +17751,10 @@ local Text_State = readonly({
     Text = "전투 시작 시, 촉수 상한이 1/2 증가하고, 촉수 1/2개를 획득한다."
   },
   State_70641_Desc = {
-    Text = "소멸로 실타래드 160/320을 획득하며, 3턴 쿨다운을 가진다."
+    Text = "소멸로 실드 160/320을 획득하며, 3턴 쿨다운을 가진다."
   },
   State_70641_Name = {
-    Text = "초현실타래 회중시계"
+    Text = "초현실 회중시계"
   },
   State_70643_Desc = {
     Text = "턴 시작 시 행동력 1을 획득한다."
@@ -17665,16 +17766,16 @@ local Text_State = readonly({
     Text = "턴 시작 시 행동력 2를 획득한다."
   },
   State_70646_Name = {
-    Text = "유실타래된 제사 단검+"
+    Text = "잃어버린 제사용 검+"
   },
   State_70647_Desc = {
-    Text = "모든 깨어남체가 주는 기본 피해가 30% 증가한다."
+    Text = "모든 각성체가 주는 기본 피해가 30% 증가한다."
   },
   State_70648_Desc = {
     Text = "전투 시작 시 모든 적에게 중독 640을 부여하며, 보스전에서는 효과가 2배로 증가한다."
   },
   State_70656_Desc = {
-    Text = "「타격」이 추가로 1/2회, 깨어남체 공격력의 60%만큼 피해를 추가로 주며, 매 턴 최대 3회 발동된다."
+    Text = "「타격」이 추가로 1/2회, 각성체 공격력의 60%만큼 피해를 추가로 주며, 매 턴 최대 3회 발동된다."
   },
   State_70657_Desc = {
     Text = "전투 시작 시 힘 32를 획득한다."
@@ -17689,16 +17790,16 @@ local Text_State = readonly({
     Text = "은혜의 피+"
   },
   State_70662_Desc = {
-    Text = "은열쇠 깨어남 사용 후 행동력 2를 획득한다."
+    Text = "은열쇠 각성 사용 후 행동력 2를 획득한다."
   },
   State_70664_Desc = {
-    Text = "은열쇠 깨어남 사용 후 힘 16을 획득한다."
+    Text = "은열쇠 각성 사용 후 힘 16을 획득한다."
   },
   State_70666_Desc = {
-    Text = "전투 시작 후, 영역 숙련 100/200을 획득한다. 모든 깨어남체가 주는 기본 중독과 유물이 주는 중독이 10%/20% 증가한다."
+    Text = "전투 시작 후, 영역 숙련 100/200을 획득한다. 모든 각성체가 주는 기본 중독과 유물이 주는 중독이 10%/20% 증가한다."
   },
   State_70667_Desc = {
-    Text = "은열쇠 깨어남 사용 후 행동력 4를 획득한다."
+    Text = "은열쇠 각성 사용 후 행동력 4를 획득한다."
   },
   State_70670_Desc = {
     Text = "전투 시작 시 반격 320을 획득하며, 보스전에서는 효과가 2배로 증가한다."
@@ -17710,31 +17811,31 @@ local Text_State = readonly({
     Text = "전투 시작 시 반격 640을 획득하며, 보스전에서는 효과가 2배로 증가한다."
   },
   State_70681_Desc = {
-    Text = "모든 깨어남체가 주는 기본 피해가 60% 증가한다."
+    Text = "모든 각성체가 주는 기본 피해가 60% 증가한다."
   },
   State_70682_Desc = {
     Text = "손패가 2장 이하일 때, 카드 1/2장을 드로우한다. 매 턴 최대 2회 발동된다."
   },
   State_70683_Desc = {
-    Text = "소멸로 광기가 가장 낮은 깨어남체가 광기 50/100을 획득하며, 3턴 쿨다운을 가진다."
+    Text = "소멸로 광기가 가장 낮은 각성체가 광기 50/100을 획득하며, 3턴 쿨다운을 가진다."
   },
   State_70684_Desc = {
     Text = "턴 시작 시, HP가 25% 미만이면 임시 힘 72/144를 획득한다."
   },
   State_70685_Desc = {
-    Text = "은열쇠 깨어남 사용 후 모든 적에게 중독 416을 부여한다."
+    Text = "은열쇠 각성 사용 후 모든 적에게 중독 416을 부여한다."
   },
   State_70686_Desc = {
-    Text = "광기 폭발 발동 후, 모든 적에게 아군 최대 HP의 15%/30%에 해당하는 <FixedDamage:순수 피해>를 1회 입히고, 10%/20% 중독을 발동합니다."
+    Text = "광기 폭발을 발동한 후, 전체 적에게 아군 최대 HP의 15%/30%에 해당하는 <FixedDamage:순수 피해>를 1회 주고, 중독 10%/20%를 발동시킨다."
   },
   State_70687_Name = {
     Text = "초한 회중시계+"
   },
   State_70689_Desc = {
-    Text = "은열쇠 깨어남 사용 후 모든 적에게 중독 832을 부여한다."
+    Text = "은열쇠 각성 사용 후 모든 적에게 중독 832을 부여한다."
   },
   State_70690_Desc = {
-    Text = "전투 시작 후, 영역 숙련 100/200을 획득한다. 모든 깨어남체가 주는 기본 반격과 유물이 주는 반격이 10%/20% 증가한다."
+    Text = "전투 시작 후, 영역 숙련 100/200을 획득한다. 모든 각성체가 주는 기본 반격과 유물이 주는 반격이 10%/20% 증가한다."
   },
   State_70691_Desc = {
     Text = "피해를 입힐 때마다 임시 힘 4/8을 획득하며, 매 턴 최대 15회 발동된다."
@@ -17743,13 +17844,13 @@ local Text_State = readonly({
     Text = "배아 융합 자동 획득량이 100%/200% 증가한다."
   },
   State_70694_Desc = {
-    Text = "은열쇠 깨어남 사용 후 카드 2장을 드로우한다."
+    Text = "은열쇠 각성 사용 후 카드 2장을 드로우한다."
   },
   State_70695_Desc = {
-    Text = "매 턴 시작 시 모든 깨어남체가 광기 5를 획득한다."
+    Text = "매 턴 시작 시 모든 각성체가 광기 5를 획득한다."
   },
   State_70696_Desc = {
-    Text = "은열쇠 깨어남 사용 후 반격 208을 획득한다."
+    Text = "은열쇠 각성 사용 후 반격 208을 획득한다."
   },
   State_70698_Desc = {
     Text = "방어가 임시 반격 200/400을 획득한다. 매 턴 최대 3회 발동된다."
@@ -17758,7 +17859,7 @@ local Text_State = readonly({
     Text = "생사의 한계"
   },
   State_70805_Desc = {
-    Text = "전투 시작 후, 모든 적에게 허약 1/2스택을 부여하며, 보스에게는 효과가 2배로 적용된다. 모든 깨어남체가 주는 기본 피해가 15%/30% 증가한다."
+    Text = "전투 시작 후, 모든 적에게 허약 1/2스택을 부여하며, 보스에게는 효과가 2배로 적용된다.\n 모든 각성체가 주는 기본 피해가 15%/30% 증가한다."
   },
   State_70806_Name = {
     Text = "수호의 손+"
@@ -17767,7 +17868,7 @@ local Text_State = readonly({
     Text = "정해 자세를 사용하여 모든 적에게 쇠약 64/128을 부여한다. 3턴 쿨다운."
   },
   State_70809_Desc = {
-    Text = "턴 시작 시, HP가 25% 미만이면 실타래드 100/200을 획득한다."
+    Text = "턴 시작 시, HP가 25% 미만이면 실드 100/200을 획득한다."
   },
   State_70809_Name = {
     Text = "수호의 손"
@@ -17776,28 +17877,28 @@ local Text_State = readonly({
     Text = "노도 자세를 사용하여 즉시 모든 촉수가 적을 1/2회 공격하게 한다. 3턴 쿨다운."
   },
   State_70812_Desc = {
-    Text = "전투 시작 후, 모든 적에게 취약을 1/2스택 부여하며, 보스에게는 효과가 2배로 적용된다. 모든 깨어남체가 주는 기본 피해가 15%/30% 증가한다."
+    Text = "전투 시작 후, 모든 적에게 취약을 1/2스택 부여하며, 보스에게는 효과가 2배로 적용된다.\n 모든 각성체가 주는 기본 피해가 15%/30% 증가한다."
   },
   State_70832_Desc = {
-    Text = "팀 유일: 전투 시작 시, 장착한 깨어남체가 장착한 깨어남체의 광기 회충량의 <WeaponEffect_Num:[StateArg1]%>만큼 광기를 획득한다. 장착한 깨어남체가 매 전투 최초로 광기 폭발을 발동한 후, 이 효과를 한 번 더 반복한다."
+    Text = "팀 유일: 전투 시작 시, 장착한 각성체가 장착한 각성체의 광기 회충량의 <WeaponEffect_Num:[StateArg1]%>만큼 광기를 획득한다. 장착한 각성체가 매 전투 최초로 광기 폭발을 발동한 후, 이 효과를 한 번 더 반복한다."
   },
   State_70832_WeaponDesc = {
-    Text = "전투 시작 시, 장착한 깨어남체가 장착한 깨어남체의 광기 회충량의 <WeaponEffect_Num:[StateArg1]%>만큼 광기를 획득한다(<WeaponEffect_Num:[DescArg1]>). 장착한 깨어남체가 매 전투 최초로 광기 폭발을 발동한 후, 이 효과를 한 번 더 반복한다."
+    Text = "전투 시작 시, 장착한 각성체가 장착한 각성체의 광기 회충량의 <WeaponEffect_Num:[StateArg1]%>만큼 광기를 획득한다(<WeaponEffect_Num:[DescArg1]>). 장착한 각성체가 매 전투 최초로 광기 폭발을 발동한 후, 이 효과를 한 번 더 반복한다."
   },
   State_70835_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 광기, 중독, HP 회복이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동한 후, 이번 광기 소모량의 <WeaponEffect_Num:[StateArg2]%>에 해당하는 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 주는 광기, 중독, HP 회복이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 광기 폭발을 발동한 후, 이번 광기 소모량의 <WeaponEffect_Num:[StateArg2]%>에 해당하는 광기를 획득한다."
   },
   State_70835_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 광기, 중독, HP 회복이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체가 광기 폭발을 발동한 후, 이번 광기 소모량의 <WeaponEffect_Num:[StateArg2]%>에 해당하는 광기를 획득한다."
+    Text = "장착한 각성체가 주는 광기, 중독, HP 회복이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체가 광기 폭발을 발동한 후, 이번 광기 소모량의 <WeaponEffect_Num:[StateArg2]%>에 해당하는 광기를 획득한다."
   },
   State_70989_Desc = {
     Text = "한 턴에 광기 폭발을 4회 발동한 후, 행동력 3/6을 획득한다. 3턴 쿨다운."
   },
   State_71001_Desc = {
-    Text = "한 턴 내에 서로 다른 깨어남체에 속한 명령 카드 4장을 사용한 후, 모든 깨어남체가 광기 20/40을 획득한다. 3턴 쿨다운."
+    Text = "한 턴 내에 서로 다른 각성체에 속한 명령 카드 4장을 사용한 후, 모든 각성체가 광기 20/40을 획득한다. 3턴 쿨다운."
   },
   State_71153_Desc = {
-    Text = "턴 시작 시 케익스가 광기 15를 획득한다. 케익스가 실타래드를 획득하면 실타래드량의 50%만큼 HP를 회복한다."
+    Text = "턴 시작 시 케익스가 광기 15를 획득한다. 케익스가 실드를 획득하면 실드량의 50%만큼 HP를 회복한다."
   },
   State_71154_Desc = {
     Text = "턴 시작 시 아이기스가 광기 15pt를 획득한다. 아이기스가 취약 상태의 적에게 피해를 입힐 때, 해당 적의 임시 힘 10pt를 탈취한다. 매 턴 최대 5회 발동된다."
@@ -17809,7 +17910,7 @@ local Text_State = readonly({
     Text = "턴 시작 시 아그리파가 광기 15를 획득한다. 「불인한 시혜」는 아그리파가 이번 턴 동안 행동력 소모를 1 감소시키며, 매 턴 최대 1회 발동된다."
   },
   State_71157_Desc = {
-    Text = "턴 시작 시 산이 광기 15를 획득한다. 전투 시작 시 산의 모든 명령 카드에 유지, 예비 1을 부여하고 실타래드 24를 획득한다."
+    Text = "턴 시작 시 산이 광기 15를 획득한다. 전투 시작 시 산의 모든 명령 카드에 유지, 예비 1을 부여하고 실드 24를 획득한다."
   },
   State_71157_Name = {
     Text = "차원 영상 · 산"
@@ -17824,7 +17925,7 @@ local Text_State = readonly({
     Text = "턴 시작 시 「24」가 광기 15를 획득한다. 턴 시작 시 「24」가 「우울 인격」 상태일 경우 광기 25를 추가로 획득하고, 「조증 인격」 상태일 경우 「24」의 임시 치명타율과 임시 치명타 피해가 35% 증가한다."
   },
   State_71161_Desc = {
-    Text = "턴 시작 시 파인트가 광기 15를 획득한다. 죽음 저항이 발동될 때마다 파인트가 이번 탐색에서 주는 실타래드, 반격, HP 회복이 20% 증가하며, 최대 5회 발동된다."
+    Text = "턴 시작 시 파인트가 광기 15를 획득한다. 죽음 저항이 발동될 때마다 파인트가 이번 탐색에서 주는 실드, 반격, HP 회복이 20% 증가하며, 최대 5회 발동된다."
   },
   State_71162_Desc = {
     Text = "턴 시작 시 골리아가 광기 15를 획득한다. 골리아가 1턴 내에 피해를 3회 입혔을 경우, 골리아가 주는 피해는 이번 전투에서 추가로 1배의 힘 보너스를 받는다. 3턴 쿨다운."
@@ -17854,19 +17955,19 @@ local Text_State = readonly({
     Text = "턴 시작 시 미리암이 광기 15를 획득하고, 「성례」 1장을 손에 넣는다."
   },
   State_71172_Desc = {
-    Text = "턴 시작 시 융해·돌이 광기 15를 획득한다. 융해·돌이 광기 폭발을 발동한 후, 광기 20을 소모할 때마다 다른 깨어남체가 광기 1을 획득한다."
+    Text = "턴 시작 시 융해·돌이 광기 15를 획득한다. 융해·돌이 광기 폭발을 발동한 후, 광기 20을 소모할 때마다 다른 각성체가 광기 1을 획득한다."
   },
   State_71173_Desc = {
     Text = "턴 시작 시 살바도르가 광기 15를 획득한다. 핏빛 용광로를 적립할 때마다 적립량의 5%만큼 힘을 추가로 획득한다. 살바도르의 「타격」과 「응소지고」가 추가로 1배의 힘 보너스를 받는다."
   },
   State_71175_Desc = {
-    Text = "턴 시작 시 노틸라가 광기 15를 획득한다. 노틸라의 「광기 폭발」을 사용한 후, 현재 실타래드의 50%에 해당하는 반격을 획득하며, 매 턴 최대 1회 발동된다."
+    Text = "턴 시작 시 노틸라가 광기 15를 획득한다. 노틸라의 「광기 폭발」을 사용한 후, 현재 실드의 50%에 해당하는 반격을 획득하며, 매 턴 최대 1회 발동된다."
   },
   State_71177_Desc = {
     Text = "턴 시작 시 리즈가 광기 15를 획득한다. 「고통의 춤」으로 버린 카드가 추가로 1회 발동된다. 3턴 쿨다운."
   },
   State_71178_Desc = {
-    Text = "턴 시작 시 라모나가 광기 15를 획득한다. 매 3번째 라모나의 명령 카드를 사용할 때마다, 해당 명령 카드가 추가로 1회 발동된다."
+    Text = "턴 시작 시 라모나가 광기를 15 획득한다. 라모나의 명령 카드를 3장 사용할 때마다 해당 명령 카드가 추가 1회 발동한다."
   },
   State_71179_Desc = {
     Text = "턴 시작 시 유우하시가 광기 15를 획득한다. 유우하시의 광기 소모가 10 감소하며, 광기 폭발을 발동할 때마다 광기 소모가 추가로 5 감소한다. 매 턴 광기 폭발을 2회 발동할 수 있다."
@@ -17893,7 +17994,7 @@ local Text_State = readonly({
     Text = "턴 시작 시 님피아가 광기 15를 획득한다. 님피아의 「타격」을 사용한 후, 님피아가 이번 전투에서 부여하는 중독이 20% 증가한다. 님피아의 「방어」를 사용한 후, 모든 적의 중독을 50% 발동시킨다. 매 턴 각각 최대 1회 발동된다."
   },
   State_71190_Desc = {
-    Text = "턴 시작 시 오지에이 광기 15를 획득한다. 매 턴 최초로 오지에의 「관통의 창」 또는 「타격」을 사용한 후, 오지에이 이번 턴 내에 주는 실타래드와 힘이 50% 증가한다."
+    Text = "턴 시작 시 오지에이 광기 15를 획득한다. 매 턴 최초로 오지에의 「관통의 창」 또는 「타격」을 사용한 후, 오지에이 이번 턴 내에 주는 실드와 힘이 50% 증가한다."
   },
   State_71191_Desc = {
     Text = "턴 시작 시 라이커가 광기 15를 획득한다. 매 턴 최초 주사위 결과는 항상 6이다."
@@ -17926,26 +18027,29 @@ local Text_State = readonly({
     Text = "턴 시작 시 에리카가 광기 15를 획득한다. 에리카가 1턴 내에 명령 카드 3장을 사용하면, 「영감」 1장을 획득하고 이번 전투에서 「전자기 폭발」이 받는 힘과 경계 보너스가 1배 증가한다."
   },
   State_71277_Desc = {
-    Text = "턴 시작 시 카시아가 광기 15를 획득한다. 카드 1장을 드로우할 때마다 카시아가 광기 1을 획득한다. 카시아가 광기 폭발을 사용할 때 모든 적이 힘 32를 잃는다."
+    Text = "턴 시작 시 카시아가 광기를 15 획득한다. 카드를 1장 뽑을 때마다 카시아가 광기를 1 획득한다. 카시아가 광기 폭발을 전개할 때 모든 적이 힘을 32 잃는다."
   },
   State_71278_Desc = {
-    Text = "턴 시작 시 윙클이 광기 15를 획득한다. 다른 깨어남체가 광기 폭발을 발동할 때마다 윙클이 광기 5를 획득하고, 손에 있는 「정신 재건」의 행동력 소모가 1 감소한다."
+    Text = "턴 시작 시 윙클이 광기 15를 획득한다. 다른 각성체가 광기 폭발을 발동할 때마다 윙클이 광기 5를 획득하고, 손에 있는 「정신 재건」의 행동력 소모가 1 감소한다."
   },
   State_71279_Desc = {
     Text = "피해 증폭 +[StateArg1]%, [Layer] 턴 유지."
   },
   State_71279_Name = {Text = "흥분"},
-  State_71503_Name = {
-    Text = "「종말 형태」: 추가로 카드 3장 드로우, 행동력 3pt 획득, 전체 적에게 [DescArg1]% <IntoxicationIconKeywords:중독> 발동, 「융해·돌」의 광기 상한 50pt 증가 (최대 3회)"
+  State_71503_Desc = {
+    Text = "「종말 형태」: 카드를 3장 추가로 뽑고, 행동력을 3 획득하며, 모든 적의 [DescArg1]% <IntoxicationIconKeywords:중독>을 발동한다. 「융해·돌」의 광기 상한이 50 증가하며, 최대 3회까지 증가한다"
   },
   State_71581_Name = {
     Text = "영혼 단련"
   },
   State_71589_Name = {
-    Text = "촉수 1개로 적을 공격하고 8pt 회복"
+    Text = "촉수 1개를 격발하여 적을 공격하고 HP를 8 회복한다."
+  },
+  State_71605_Desc = {
+    Text = "실드 [StateArg1]pt 획득"
   },
   State_71605_Name = {
-    Text = "실타래드 [StateArg1]pt 획득"
+    Text = "<OrangeQuality:차원 영상 · 산>"
   },
   State_71650_Desc = {
     Text = "사망 후 부활하고 분신을 여러 개 소환하지만, 부활 후에는 어떤 보강이나 면역도 획득하지 않는다. [Layer]회 더 발동될 수 있다."
@@ -17966,7 +18070,7 @@ local Text_State = readonly({
     Text = "카이커스·지원"
   },
   State_71708_Desc = {
-    Text = "턴 종료 시, 손에 있는 카드 1장당 모든 깨어남체가 [DescArg1]의 광기를 획득한다."
+    Text = "턴 종료 시, 손에 있는 카드 1장당 모든 각성체가 [DescArg1]의 광기를 획득한다."
   },
   State_71708_Name = {
     Text = "카시아·지원"
@@ -17978,7 +18082,7 @@ local Text_State = readonly({
     Text = "윙클·지원"
   },
   State_71711_Desc = {
-    Text = "깨어남체가 주는 피해가 25% 증가하며, [Layer]턴 동안 지속된다."
+    Text = "각성체가 주는 피해가 25% 증가하며, [Layer]턴 동안 지속된다."
   },
   State_71711_Name = {
     Text = "젠킨·지원"
@@ -17993,25 +18097,25 @@ local Text_State = readonly({
     Text = "해월이 피해를 줄 때, [StateArg1]개의 촉수가 해당 대상을 공격한다."
   },
   State_71713_Desc = {
-    Text = "「포식」을 수행할 때마다, 「타격」 2장을 드로우하고 해당 카드들의 행동력 소모를 1 감소시킨다. [Layer]턴 동안 지속된다."
+    Text = "「포식」을 수행할 때마다, 「타격」 2장을 드로우하고 해당 카드들의 행동력 소모를 1 감소시킨다. 예비 [Layer]턴 동안 지속된다."
   },
   State_71713_Name = {
     Text = "히로·지원"
   },
   State_71740_Desc = {
-    Text = "다음 턴 시작 시 [Layer]pt의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시 [Layer]pt의 실드를 획득한다."
   },
   State_71740_Name = {
-    Text = "레아·지원 실타래드"
+    Text = "레아·지원 실드"
   },
   State_71741_Desc = {
-    Text = "다음 턴 시작 시, 이번 턴에 잃은 HP만큼의 실타래드를 획득하며, [Layer]턴 동안 지속된다."
+    Text = "다음 턴 시작 시, 이번 턴에 잃은 HP만큼의 실드를 획득하며, [Layer]턴 동안 지속된다."
   },
   State_71741_Name = {
     Text = "레아·지원"
   },
   State_71741_WeaponDesc = {
-    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실타래드를 획득한다."
+    Text = "다음 턴 시작 시, 이전 턴에 잃은 HP와 동일한 양의 실드를 획득한다."
   },
   State_71742_Desc = {
     Text = "타격 카드의 피해가 [Layer]% 증가한다."
@@ -18029,7 +18133,7 @@ local Text_State = readonly({
     Text = "지연 취약"
   },
   State_71839_Desc = {
-    Text = "「깨어남」을 사용할 때, [Layer]의 행동력을 획득한다. 현재 계역이 「심해」일 경우, 추가로 임시 촉수 [Layer]개를 생성한다."
+    Text = "「각성」을 사용할 때, [Layer]의 행동력을 획득한다. 현재 계역이 「심해」일 경우, 추가로 임시 촉수 [Layer]개를 생성한다."
   },
   State_71839_Name = {
     Text = "별빛의 보호"
@@ -18044,7 +18148,7 @@ local Text_State = readonly({
     Text = "혈육 정통"
   },
   State_72018_WeaponDesc = {
-    Text = "피해를 1회 받을 때마다, 모든 깨어남체가 광기 1을 획득한다."
+    Text = "피해를 1회 받을 때마다, 모든 각성체가 광기 1을 획득한다."
   },
   State_72033_Name = {Text = "촉수"},
   State_72036_Name = {
@@ -18058,23 +18162,23 @@ local Text_State = readonly({
   State_72137_Name = {
     Text = "행동력 가득"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "연구 진행도 「[DescArg1] / 15」"
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "연구 진행도 「[DescArg1] / 2」"
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "연구 진행도 「[DescArg1] / 10」"
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "연구 진행도 「[DescArg1] / 30」"
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "연구 진행도 「[DescArg1] / 5」"
   },
   State_73518_Desc = {
-    Text = "주는 피해가 100% 증가하며, HP를 잃은 후 해당 상태는 해제되지만, 최대 HP의 50%만큼 실타래드를 획득한다."
+    Text = "주는 피해가 100% 증가하며, HP를 잃은 후 해당 상태는 해제되지만, 최대 HP의 50%만큼 실드를 획득한다."
   },
   State_73518_Name = {
     Text = "「암살자」"
@@ -18098,25 +18202,25 @@ local Text_State = readonly({
     Text = "자체 보호"
   },
   State_73566_Desc = {
-    Text = "비명령 카드를 1장 사용할 때마다, [Power:StateArg1]의 <PowerIconKeywords:힘>과 <Block:[Block:StateArg2]>의 실타래드를 획득한다."
+    Text = "비명령 카드를 1장 사용할 때마다, [Power:StateArg1]의 <PowerIconKeywords:힘>과 <Block:[Block:StateArg2]>의 실드를 획득한다."
   },
   State_73566_Name = {
     Text = "「통신자」"
   },
   State_73567_Desc = {
-    Text = "비명령 카드를 1장 사용할 때마다, [Power:StateArg1]의 <PowerIconKeywords:힘>과 <Block:[Block:StateArg2]>의 실타래드를 획득한다."
+    Text = "비명령 카드를 1장 사용할 때마다, [Power:StateArg1]의 <PowerIconKeywords:힘>과 <Block:[Block:StateArg2]>의 실드를 획득한다."
   },
   State_73567_Name = {
     Text = "「통신자」"
   },
   State_73570_Desc = {
-    Text = "비명령 카드를 1장 사용할 때마다, [Power:StateArg1]의 <PowerIconKeywords:힘>과 <Block:[Block:StateArg2]>의 실타래드를 획득한다."
+    Text = "비명령 카드를 1장 사용할 때마다, [Power:StateArg1]의 <PowerIconKeywords:힘>과 <Block:[Block:StateArg2]>의 실드를 획득한다."
   },
   State_73570_Name = {
     Text = "「통신자」"
   },
   State_73573_Desc = {
-    Text = "비명령 카드를 1장 사용할 때마다, [Power:StateArg1]의 <PowerIconKeywords:힘>과 <Block:[Block:StateArg2]>의 실타래드를 획득한다."
+    Text = "비명령 카드를 1장 사용할 때마다, [Power:StateArg1]의 <PowerIconKeywords:힘>과 <Block:[Block:StateArg2]>의 실드를 획득한다."
   },
   State_73573_Name = {
     Text = "「통신자」"
@@ -18134,34 +18238,37 @@ local Text_State = readonly({
     Text = "장식품 유기 형태 효과"
   },
   State_73664_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 사용한 후, 이번 턴 내에서 자신의 실타래드와 치유 강효가 2배로 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 사용한 후, 이번 턴 내에서 자신의 실드와 치유 강효가 2배로 증가한다."
   },
   State_74012_Desc = {
-    Text = "모든 적에게 최대 HP의 [StateArg1]%에 해당하는 <FixedDamage:순수 피해>를 입힙니다(최소 [DescArg1]). 사용 후 「융해·돌」의 특정 스킬이 「종말 형태」로 변경됩니다."
+    Text = "전체 적에게 최대 HP의 [StateArg1]%에 해당하는 <FixedDamage:순수 피해>(최소 [DescArg1])를 주며, 사용 후 「융해·돌」의 특정 스킬이 「종말 형태」로 변경된다."
   },
   State_74012_Name = {
     Text = "허무의 종말"
   },
   State_74013_Desc = {
-    Text = "모든 적에게 최대 HP의 [StateArg1]%에 해당하는 <FixedDamage:순수 피해>를 입힙니다. 이 피해는 자신의 최대 HP의 500% 미만이 될 수 없으며, 사용 후 「융해·돌」의 특정 스킬이 「종말 형태」로 변경됩니다."
+    Text = "전체 적에게 최대 HP의 [StateArg1]%에 해당하는 <FixedDamage:순수 피해>를 주며, 이 피해는 자신의 최대 HP의 500%보다 미만이 되지 않는다. 사용 후 「융해·돌」의 특정 스킬이 「종말 형태」로 변경된다."
   },
   State_74013_Name = {
     Text = "허무의 종말"
   },
   State_74014_Desc = {
-    Text = "모든 적에게 최대 HP의 [StateArg1]%에 해당하는 <FixedDamage:순수 피해>를 입힙니다(이 피해는 자신의 최대 HP의 500% 미만이 될 수 없습니다). HP 소모의 30%를 회복하며, 사용 후 「융해·돌」의 특정 스킬이 「종말 형태」로 변경됩니다."
+    Text = "모든 적에게 최대 HP의 [StateArg1]%에 해당하는 <FixedDamage:순수 피해>를 주며(이 피해는 자신의 최대 HP의 500%보다 미만이 되지 않는다), 잃은 HP의 30%를 회복한다. 사용 후 「융해·돌」의 특정 스킬이 「종말 형태」로 변경된다."
   },
   State_74014_Name = {
     Text = "허무의 종말"
   },
   State_74015_Desc = {
-    Text = "모든 적에게 최대 HP의 [StateArg1]%에 해당하는 <FixedDamage:순수 피해>를 입힙니다(최소 [DescArg1]). <Heal:[Heal:DescArg2]> HP를 회복하며, 사용 후 「융해·돌」의 특정 스킬이 「종말 형태」로 변경됩니다."
+    Text = "전체 적에게 최대 HP의 [StateArg1]%에 해당하는 <FixedDamage:순수 피해>(최소 [DescArg1])를 주고, HP를 <Heal:[Heal:DescArg2]>pt 회복한다. 사용 후 「융해·돌」의 특정 스킬이 「종말 형태」로 변경된다."
   },
   State_74015_Name = {
     Text = "허무의 종말"
   },
+  State_74016_Name = {
+    Text = "(폐기됨)"
+  },
   State_74019_Desc = {
-    Text = "모든 깨어남체가 주는 중독, 반격, 기본 피해가 [Layer]% 증가한다."
+    Text = "모든 각성체가 주는 중독, 반격, 기본 피해가 [Layer]% 증가한다."
   },
   State_74019_Name = {
     Text = "광기 감염"
@@ -18172,11 +18279,11 @@ local Text_State = readonly({
   State_74142_Name = {
     Text = "영혼 적성"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "사용 후 손으로 돌아옴"
   },
   State_74273_Desc = {
-    Text = "혈쇄·히로가 능동 피해를 입힐 때, [StateArg1]%의 출혈을 부여하며, [Layer]턴 동안 지속된다."
+    Text = "혈쇄·히로가 능동 피해를 입힐 때, [StateArg1]%의 출혈을 부여하며 [Layer]턴 동안 지속된다."
   },
   State_74273_Name = {
     Text = "속박의 사슬"
@@ -18188,82 +18295,82 @@ local Text_State = readonly({
     Text = "광기 상한"
   },
   State_74788_Desc = {
-    Text = "·존재의 역설: 탐색 시작 시, 죽음 저항의 75%가 최대 HP 보너스로 전환되며, 최대 300%의 죽음 저항을 전환하고 최대 10%의 최대 HP를 증가시킨다. 죽음 저항이 발동될 때마다 추가로 「은열쇠 미광」 1장을 손에 넣는다.\n\n·끝없는 상처: 보스전에서, 아군이 받는 HP 회복량이 HP 상한의 100%에 도달할 때마다 이후 받는 HP 회복 효과가 25% 감소하지만, 현재 죽음 저항 총량이 25% 증가한다. 최대 3회 발동된다.\n\n·프리즘 렌즈: 턴 시작 시, 반격이 HP 상한의 750%를 초과할 경우 초과된 스택을 절반으로 감소시키며, 영구 반격은 최대 HP 상한의 2250%까지 중첩된다. 적의 중독이 HP 상한의 1000%를 초과할 경우 초과된 스택을 절반으로 감소시키며, 중독은 최대 HP 상한의 3000%까지 중첩된다. 깨어남체가 반격으로 얻는 피해 보너스량이 70% 감소하지만, 주는 모든 중독과 반격이 10% 증가한다. 적 턴 시작 시, 영지 깨어남이 활성화된 깨어남체 1명당 현재 영구 반격의 25%만큼 임시 반격을 획득하고, 모든 적의 중독을 25% 발동시킨다.\n\n·운명의 광추: 일반 몬스터가 「응시」를 발동하는 턴 수가 6턴으로 변경된다. 모든 전투는 15턴의 제한을 가지며, 15턴 시작 시 「광추의 경계」 1장을 손에 넣는다. 해당 카드는 은열쇠 에너지를 최대치까지 획득하고, 모든 깨어남체의 광기를 최대치까지 채운다."
+    Text = "·존재의 역설: 탐색 시작 시, 죽음 저항의 75%가 최대 HP 보너스로 전환되며, 최대 300%의 죽음 저항을 전환하고 최대 10%의 최대 HP를 증가시킨다. 죽음 저항이 발동될 때마다 추가로 「은열쇠 미광」 1장을 손에 넣는다.\n\n·끝없는 상처: 보스전에서, 아군이 받는 HP 회복량이 HP 상한의 100%에 도달할 때마다 이후 받는 HP 회복 효과가 25% 감소하지만, 현재 죽음 저항 총량이 25% 증가한다. 최대 3회 발동된다.\n\n·프리즘 렌즈: 턴 시작 시, 반격이 HP 상한의 750%를 초과할 경우 초과된 스택을 절반으로 감소시키며, 영구 반격은 최대 HP 상한의 2250%까지 중첩된다. 적의 중독이 HP 상한의 1000%를 초과할 경우 초과된 스택을 절반으로 감소시키며, 중독은 최대 HP 상한의 3000%까지 중첩된다. 각성체가 반격으로 얻는 피해 보너스량이 70% 감소하지만, 주는 모든 중독과 반격이 10% 증가한다. 적 턴 시작 시, 영지 각성이 활성화된 각성체 1명당 현재 영구 반격의 25%만큼 임시 반격을 획득하고, 모든 적의 중독을 25% 발동시킨다.\n\n·운명의 광추: 일반 몬스터가 「응시」를 발동하는 턴 수가 6턴으로 변경된다. 모든 전투는 15턴의 제한을 가지며, 15턴 시작 시 「광추의 경계」 1장을 손에 넣는다. 해당 카드는 은열쇠 에너지를 최대치까지 획득하고, 모든 각성체의 광기를 최대치까지 채운다."
   },
   State_74788_Name = {
     Text = "(일시적 폐기)"
   },
   State_74791_Desc = {
-    Text = "\n·행동력 조화: 한 턴 내에 사용한 카드가 명령 카드 10장에 도달하면, 명령 카드를 1장 사용할 때마다 「행동력 조화」 1스택을 획득합니다. 「행동력 조화」는 이번 턴 내 명령 카드를 사용할 때마다 행동력 소비+1이 되며, 이로 인해 소비된 추가 행동력 1점당 100% 각성체 은열쇠 충전의 은열쇠 에너지로 전환됩니다. 중첩 가능합니다. 초차원 공간 발동 후 행동력 조화 효과가 초기화됩니다.\n·행동력 과다: 카드 사용 후 해당 카드의 이번 턴 내 행동력 소비 감소 효과를 제거합니다. 전투 중 현재 행동력이 12를 초과하면, 초과된 행동력 1점당 자동으로 300% 팀 평균 은열쇠 충전의 은열쇠 에너지로 전환됩니다.\n·광기 조화: 광기 백분율 증가 효과가 절반으로 감소합니다. 각성체가 광기 폭발을 발동할 때마다 해당 각성체의 광기 최대치 +10. 턴 종료 시 광기 폭발을 발동하지 않은 각성체 1명당 200% 팀 평균 은열쇠 충전의 은열쇠 에너지를 획득합니다."
+    Text = "\n· 행동력 조화: 단일 턴 내에 명령 카드를 10장 사용할 시, 명령 카드를 1장 사용할 때마다 「행동력 조화」 1스택을 획득한다. 「행동력 조화」는 이번 턴 내에 명령 카드를 사용할 때마다 행동력 소모를 1 증가시키며, 이로 인해 소모된 추가 행동력 1pt당 각성체 은열쇠 충전량의 100%에 해당하는 은열쇠 에너지로 전환시킨다. 중첩 가능. 초차원 공간 발동 시 행동력 조화 효과가 초기화 된다.\n· 행동력 과다: 명령 카드를 사용한 후, 이번 턴 내에 적용된 행동력 소모 감소 효과를 제거한다. 전투 중 현재 행동력이 12를 초과할 시, 초과된 행동력 1pt당 파티 평균 은열쇠 충전량의 300%에 해당하는 은열쇠 에너지로 전환시킨다.\n· 광기 조화: 광기 비율 증가 효과가 절반으로 감소한다. 각성체가 광기 폭발을 발동할 때마다, 기본 광기가 10 증가한다. 턴 종료 시 광기 폭발을 발동하지 않은 각성체 1명당, 파티 평균 은열쇠 충전량의 200%에 해당하는 은열쇠 에너지를 획득한다."
   },
   State_74791_Name = {
     Text = "열쇠 에너지 조화"
   },
-  State_74809_Name = {
-    Text = "「종말 형태」: 추가로 카드 3장 드로우, 행동력 3pt 획득, 모든 적에게 [DescArg1]% <IntoxicationIconKeywords:중독> 발동, 「융해·돌」의 광기 상한 50pt 증가 (최대 3회)"
+  State_74809_Desc = {
+    Text = "「종말 형태」: 카드를 3장 추가로 뽑고, 행동력을 3 획득하며, 모든 적의 [DescArg1]% <IntoxicationIconKeywords:중독>을 발동한다. 「융해·돌」의 광기 상한이 50 증가하며, 최대 3회까지 증가한다"
   },
-  State_74826_Name = {
-    Text = "무작위로 <FixedDamage:순수 피해> [DescArg1]을 [DescArg2]회 입힙니다(이 피해는 힘 1배 계수를 적용받습니다)"
+  State_74826_Desc = {
+    Text = "랜덤으로 <FixedDamage:순수 피해> [DescArg1]pt씩 [DescArg2]회 (해당 피해는 힘 보너스 1배 적용)"
   },
-  State_74827_Name = {
-    Text = "이번 턴 모든 깨어남체의 치명타율 및 치명타 피해 [DescArg1]% 증가"
+  State_74827_Desc = {
+    Text = "이번 턴 모든 각성체의 치명타율 및 치명타 피해 [DescArg1]% 증가"
   },
-  State_74828_Name = {
+  State_74828_Desc = {
     Text = "전체 적에게 [DescArg1]pt 중독 부여"
   },
-  State_74829_Name = {
-    Text = "모든 적에게 HP 소모의 [DescArg1]%에 해당하는 <FixedDamage:순수 피해>를 입힙니다"
+  State_74829_Desc = {
+    Text = "전체 적에게 잃은 HP의 [DescArg1]%에 해당하는 FixedDamage:<FixedDamage:순수 피해>> 부여"
   },
-  State_74830_Name = {
+  State_74830_Desc = {
     Text = "힘 [DescArg1]pt 획득"
   },
-  State_74831_Name = {
-    Text = "모든 깨어남체가 [DescArg1]pt 광기 획득"
+  State_74831_Desc = {
+    Text = "모든 각성체가 광기를 [DescArg1] 획득한다"
   },
   State_74847_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 매 턴 사용하는 첫 번째 명령 카드가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 해당 카드가 초차원 공간에 진입했다면, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 매 턴 사용하는 첫 번째 명령 카드가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 해당 카드가 초차원 공간에 진입했다면, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다."
   },
   State_74847_WeaponDesc = {
-    Text = "장착한 깨어남체가 매 턴 사용하는 첫 번째 명령 카드가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 해당 카드가 초차원 공간에 진입했다면, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다."
+    Text = "장착한 각성체가 매 턴 사용하는 첫 번째 명령 카드가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 해당 카드가 초차원 공간에 진입했다면, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다."
   },
-  State_74879_Name = {
+  State_74879_Desc = {
     Text = "[DescArg1]pt 행동력 획득"
   },
-  State_74881_Name = {
-    Text = "깨어남체 1명을 선택하여 광기 [DescArg1]pt 획득"
+  State_74881_Desc = {
+    Text = "각성체 1명을 선택하여 광기 [DescArg1]pt 획득"
   },
-  State_74882_Name = {
+  State_74882_Desc = {
     Text = "영역 숙련 [DescArg1]pt 획득"
   },
-  State_74883_Name = {
+  State_74883_Desc = {
     Text = "다음 [DescArg1]장의 명령 카드가 추가로 열쇠 에너지 [DescArg2]pt 획득"
   },
-  State_74884_Name = {
+  State_74884_Desc = {
     Text = "이번 턴 중독, 반격, 출혈 [DescArg1]% 증가"
   },
-  State_74885_Name = {
-    Text = "모든 깨어남체가 광기 [DescArg1]pt 획득"
+  State_74885_Desc = {
+    Text = "모든 각성체가 광기를 [DescArg1] 획득한다"
   },
-  State_74887_Name = {
-    Text = "실타래드 [DescArg1]pt 획득"
+  State_74887_Desc = {
+    Text = "실드 [DescArg1]pt 획득"
   },
-  State_74888_Name = {
+  State_74888_Desc = {
     Text = "[DescArg1]pt 죽음 저항 획득"
   },
-  State_74889_Name = {
+  State_74889_Desc = {
     Text = "[DescArg1]스택 반격 획득"
   },
-  State_74890_Name = {
+  State_74890_Desc = {
     Text = "모든 적에게서 임시 힘 [DescArg1]pt 탈취"
   },
-  State_74891_Name = {
-    Text = "무작위로 <FixedDamage:순수 피해> [DescArg1]을 [DescArg2]회 입힙니다(이 피해는 힘 1배 계수를 적용받습니다)"
+  State_74891_Desc = {
+    Text = "랜덤으로 <FixedDamage:순수 피해> [DescArg1]pt씩 [DescArg2]회 (해당 피해는 힘 보너스 1배 적용)"
   },
   State_74910_Desc = {
     Text = "팀 유니크: 장착자가 각성체 「라몬나」인 경우, 탐색 스테이지에서 획득하는 동조율이 <WeaponEffect_Num:[StateArg1]%> 증가합니다."
   },
   State_74910_WeaponDesc = {
-    Text = "장착한 깨어남체가 깨어남체 「라모나」일 경우, 스테이지 완료 시 획득하는 동조율이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "장착한 각성체가 각성체 「라모나」일 경우, 스테이지 완료 시 획득하는 동조율이 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_74932_Desc = {
     Text = "「타격」 카드, 「방어」 카드, 「스킬」 카드를 사용할 때 「금지된 거래」의 해당 효과가 업그레이드된다."
@@ -18272,7 +18379,7 @@ local Text_State = readonly({
     Text = "금지된 거래"
   },
   State_74947_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 시작 시, <HPAndShieldMin:HP와 방어막가 가장 낮은> 적에게 [StateArg1] 스택의 행동 봉쇄를 부여합니다. 장착자가 처치 후, 즉시 이 효과를 한 번 발동합니다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 시작 시, <HPAndShieldMin:HP와 방어막이 가장 낮은> 적에게 [StateArg1] 층 행동 봉쇄를 부여합니다. 장비자가 처치 후, 즉시 해당 효과를 1회 발동합니다."
   },
   State_74947_Name = {
     Text = "마녀의 챙 넓은 모자"
@@ -18284,106 +18391,106 @@ local Text_State = readonly({
     Text = "최면 진자"
   },
   State_76236_Desc = {
-    Text = "\n·은열쇠 깨어남: 은열쇠 에너지가 가득 찰 때, 추가로 「银钥觉醒」을 선택하여 지정한 깨어남체의 영지 깨어남 카드를 손에 넣고 「보존」을 부여할 수 있으며, 이번 전투 동안 유효합니다. 「银钥觉醒」은 매 턴 1회만 발동할 수 있으며, 「은열쇠」와 독립적으로 쿨다운됩니다.\n·열쇠의 힘 과부하: 「银钥觉醒」 사용 시, 영지 깨어남이 해금된 깨어남체가 1개 있을 때마다 은열쇠 에너지를 추가로 1000 감소시키며, 이 효과로 인해 은열쇠 에너지가 음수가 될 수 있습니다.\n·기록 각인: 수호자가 은열쇠를 1개 보유할 때마다 「물상 연구」와 「영식 연구」를 1% 향상시키며, 최대 50%까지 향상됩니다. 모든 R 명륜의 효과가 장착자의 차원 영상 유물이 등장할 확률을 100% 높이는 것으로 변경됩니다."
+    Text = "\n· 은열쇠 각성: 은열쇠 에너지가 가득 찰 시, 지정된 각성체의 영지 각성 카드를 손에 넣고 이번 전투에서 유효하고 「보존」을 부여하는 「은열쇠 각성」을 추가로 선택할 수 있다. 「은열쇠 각성」은 매 턴 1회만 발동할 수 있으며, 「열쇠 지령」과는 독립적인 재사용 대기 시간을 가진다.\n· 열쇠 에너지 과부하: 「은열쇠 각성」을 사용 시, 영지 각성이 해제된 각성체 1명당 은열쇠 에너지를 추가로 1000pt 감소시키며, 해당 효과로 은열쇠 에너지가 마이너스 형태(-)가 될 수도 있다.\n· 기록 각인: 수호자가 열쇠 지령 1개를 보유할 때마다 「물상 연구」와 「영식 연구」가 1% 증가하며, 이는 최대 50%까지 증가한다. 모든 R 등급 명륜의 효과가 장착한 각성체의 차원 영상 유물 출현 확률 100% 증가로 조정된다."
   },
   State_76236_Name = {
     Text = "찬란한 은빛"
   },
   State_76277_Desc = {
-    Text = "팀 유일: 보스전 시작 후, 최대 50의 검은 인장을 소모하며, 검은 인장 1pt를 소모할 때마다 <WeaponEffect_Num:[StateArg1]%>의 <DeathResistanceIconKeywords:죽음 저항>을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 보스전 시작 후, 최대 50의 검은 인장을 소모하며, 검은 인장 1pt를 소모할 때마다 <WeaponEffect_Num:[StateArg1]%>의 <DeathResistanceIconKeywords:죽음 저항>을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76277_WeaponDesc = {
-    Text = "보스전 시작 후, 최대 50의 검은 인장을 소모하며, 검은 인장 1pt를 소모할 때마다 <WeaponEffect_Num:[StateArg1]%>의 <DeathResistanceIconKeywords:죽음 저항>을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "보스전 시작 후, 최대 50의 검은 인장을 소모하며, 검은 인장 1pt를 소모할 때마다 <WeaponEffect_Num:[StateArg1]%>의 <DeathResistanceIconKeywords:죽음 저항>을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76278_Desc = {
-    Text = "팀 유일: 새로운 칸을 지날 때마다, 잃은 HP의 <WeaponEffect_Num:[StateArg1]%>를 회복한다. 응급 영지체 사용 후, 모든 깨어남체의 치명타율과 치명타 피해가 100% 증가한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 새로운 칸을 지날 때마다, 잃은 HP의 <WeaponEffect_Num:[StateArg1]%>를 회복한다. 응급 영지체 사용 후, 모든 각성체의 치명타율과 치명타 피해가 100% 증가한다. 성신편 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76278_WeaponDesc = {
-    Text = "새로운 칸을 지날 때마다, 잃은 HP의 [StateArg1]%([DescArg1])를 회복한다. 응급 영지체 사용 후, 모든 깨어남체의 치명타율과 치명타 피해가 100% 증가한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "새로운 칸을 지날 때마다, 잃은 HP의 [StateArg1]%([DescArg1])를 회복한다. 응급 영지체 사용 후, 모든 각성체의 치명타율과 치명타 피해가 100% 증가한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76279_Desc = {
-    Text = "팀 유일: 융흔에서 깨어남체 깨어남 비용이 <WeaponEffect_Num:[StateArg1]>의 검은 인장만큼 감소한다. 장착한 깨어남체의 영지 깨어남이 고유를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 융흔에서 각성체 각성 비용이 <WeaponEffect_Num:[StateArg1]>의 검은 인장만큼 감소한다. 장착한 각성체의 영지 각성이 고유를 획득한다. 성신편 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76279_WeaponDesc = {
-    Text = "융흔에서 깨어남체 깨어남 비용이 <WeaponEffect_Num:[StateArg1]>의 검은 인장만큼 감소한다. 장착한 깨어남체의 영지 깨어남이 고유를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "융흔에서 각성체 각성 비용이 <WeaponEffect_Num:[StateArg1]>의 검은 인장만큼 감소한다. 장착한 각성체의 영지 각성이 고유를 획득한다. 성신편 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76280_Desc = {
-    Text = "팀 유일: 휴식처의 회복량이 <WeaponEffect_Num:[StateArg1]%> 증가하며, HP 회복을 선택한 후 「영감」 2장을 덱에 추가한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 휴식처의 회복량이 <WeaponEffect_Num:[StateArg1]%> 증가하며, HP 회복을 선택한 후 「영감」 2장을 덱에 추가한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76280_WeaponDesc = {
-    Text = "휴식처의 회복량이 <WeaponEffect_Num:[StateArg1]%> 증가하며, HP 회복을 선택한 후 「영감」 2장을 덱에 추가한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "휴식처의 회복량이 <WeaponEffect_Num:[StateArg1]%> 증가하며, HP 회복을 선택한 후 「영감」 2장을 덱에 추가한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76281_Desc = {
-    Text = "팀 유일: 전투 종료 후, 광기가 가장 낮은 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 전투 종료 후, 광기가 가장 낮은 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 성신편 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76281_WeaponDesc = {
-    Text = "전투 종료 후, 광기가 가장 낮은 깨어남체가 <WeaponEffect_Num:[Energy:StateArg1]>의 광기를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "전투 종료 후, 광기가 가장 낮은 각성체가 <WeaponEffect_Num:[Energy:StateArg1]>의 광기를 획득한다. 성신편 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76282_Desc = {
-    Text = "팀 유일: 융흔 새로고침 횟수가 1 증가하며, 새로고침 비용이 <WeaponEffect_Num:[StateArg1]>의 검은 인장만큼 감소한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 융흔 새로고침 횟수가 1 증가하며, 새로고침 비용이 <WeaponEffect_Num:[StateArg1]>의 검은 인장만큼 감소한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76282_WeaponDesc = {
-    Text = "융흔 새로고침 횟수가 1 증가하며, 새로고침 비용이 <WeaponEffect_Num:[StateArg1]>의 검은 인장만큼 감소한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "융흔 새로고침 횟수가 1 증가하며, 새로고침 비용이 <WeaponEffect_Num:[StateArg1]>의 검은 인장만큼 감소한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76283_Desc = {
-    Text = "팀 유일: 융흔 유물 슬롯이 3개로 변경되며, 그중 하나는 저주 유물이다. 저주 유물 구매 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 융흔 유물 슬롯이 3개로 변경되며, 그중 하나는 저주 유물이다. 저주 유물 구매 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76283_WeaponDesc = {
-    Text = "융흔 유물 슬롯이 3개로 변경되며, 그중 하나는 저주 유물이다. 저주 유물 구매 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "융흔 유물 슬롯이 3개로 변경되며, 그중 하나는 저주 유물이다. 저주 유물 구매 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76284_Desc = {
-    Text = "팀 유일: 스테이지 시작 후, 모든 깨어남체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 보스전 시작 후, 카드 2장을 드로우한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 스테이지 시작 후, 모든 각성체가 <WeaponEffect_Num:[StateArg1]>의 광기를 획득한다. 보스전 시작 후, 카드 2장을 드로우한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76284_WeaponDesc = {
-    Text = "스테이지 시작 후, 모든 깨어남체가 <WeaponEffect_Num:[Energy:StateArg1]>의 광기를 획득한다. 보스전 시작 후, 카드 2장을 드로우한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "스테이지 시작 후, 모든 각성체가 <WeaponEffect_Num:[Energy:StateArg1]>의 광기를 획득한다. 보스전 시작 후, 카드 2장을 드로우한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76285_Desc = {
-    Text = "팀 유일: 스테이지 시작 후, <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 보스전 시작 후, 행동력 2를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 스테이지 시작 후, <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 보스전 시작 후, 행동력 2를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76285_WeaponDesc = {
-    Text = "스테이지 시작 후, <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 보스전 시작 후, 행동력 2를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "스테이지 시작 후, <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 보스전 시작 후, 행동력 2를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76286_Desc = {
-    Text = "팀 유일: 휴식처에서 추가 옵션이 제공된다: 최대 3장의 증상을 제거하고 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 휴식처에서 추가 옵션이 제공된다: 최대 3장의 증상을 제거하고 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76286_WeaponDesc = {
-    Text = "휴식처에서 추가 옵션이 제공된다: 최대 3장의 증상을 제거하고 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "휴식처에서 추가 옵션이 제공된다: 최대 3장의 증상을 제거하고 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76287_Desc = {
-    Text = "팀 유일: 일반 전투 종료 후 선택 가능한 각인 수가 4개로 증가하며, 장착한 깨어남체 카드의 각인이 <WeaponEffect_Num:[StateArg1]%> 확률로 고급 각인으로 업그레이드된다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 일반 전투 종료 후 선택 가능한 각인 수가 4개로 증가하며, 장착한 각성체 카드의 각인이 <WeaponEffect_Num:[StateArg1]%> 확률로 고급 각인으로 업그레이드된다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76287_WeaponDesc = {
-    Text = "일반 전투 종료 후 선택 가능한 각인 수가 4개로 증가하며, 장착한 깨어남체 카드의 각인이 <WeaponEffect_Num:[StateArg1]%> 확률로 고급 각인으로 업그레이드된다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "일반 전투 종료 후 선택 가능한 각인 수가 4개로 증가하며, 장착한 각성체 카드의 각인이 <WeaponEffect_Num:[StateArg1]%> 확률로 고급 각인으로 업그레이드된다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76288_Desc = {
-    Text = "팀 유일: 전투 종료 후, <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 전투 종료 후, <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76288_WeaponDesc = {
-    Text = "전투 종료 후, <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "전투 종료 후, <WeaponEffect_Num:[StateArg1]>의 은열쇠 에너지를 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76289_Desc = {
-    Text = "팀 유일: 탐색 중 시야가 1 증가하며, 지도 시야가 모두 열린 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 보스전 시작 시, 모든 적에게 1턴간 허약과 취약을 부여한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 탐색 중 시야가 1 증가하며, 지도 시야가 모두 열린 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 보스전 시작 시, 모든 적에게 1턴간 <WeaknessIconKeywords:허약>과 <VulnerabilityIconKeywords:취약>을 부여한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76289_WeaponDesc = {
-    Text = "탐색 중 시야가 1 증가하며, 지도 시야가 모두 열린 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 보스전 시작 시, 모든 적에게 1턴간 허약과 취약을 부여한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "탐색 중 시야가 1 증가하며, 지도 시야가 모두 열린 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 보스전 시작 시, 모든 적에게 1턴간 <WeaknessIconKeywords:허약>과 <VulnerabilityIconKeywords:취약>을 부여한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76290_Desc = {
-    Text = "팀 유일: 일반 전투 종료 후, 각인 포기를 선택할 수 있으며, 최대 HP가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 이 효과는 최대 2회 발동된다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 일반 전투 종료 후, 각인 포기를 선택할 수 있으며, 최대 HP가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 이 효과는 최대 2회 발동된다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76290_WeaponDesc = {
-    Text = "일반 전투 종료 후, 각인 포기를 선택할 수 있으며, 최대 HP가 <WeaponEffect_Num:[DescArg1]> 증가한다. 이 효과는 최대 2회 발동된다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "일반 전투 종료 후, 각인 포기를 선택할 수 있으며, 최대 HP가 <WeaponEffect_Num:[DescArg1]> 증가한다. 이 효과는 최대 2회 발동된다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76291_Desc = {
-    Text = "팀 유일: 스테이지 시작 후, <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 유물 상한이 2 증가한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 스테이지 시작 후, <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 유물 상한이 2 증가한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76291_WeaponDesc = {
-    Text = "스테이지 시작 후, <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 유물 상한이 2 증가한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "스테이지 시작 후, <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 유물 상한이 2 증가한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76292_Desc = {
-    Text = "팀 유일: 융흔 카드 판매처에서 증상 카드를 판매할 수 있으며, 증상 카드 판매 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "팀 유일: 융흔 카드 판매처에서 증상 카드를 판매할 수 있으며, 증상 카드 판매 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76292_WeaponDesc = {
-    Text = "융흔 카드 판매처에서 증상 카드를 판매할 수 있으며, 증상 카드 판매 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 깨어남체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
+    Text = "융흔 카드 판매처에서 증상 카드를 판매할 수 있으며, 증상 카드 판매 후 <WeaponEffect_Num:[StateArg1]>의 검은 인장을 획득한다. 별의 시대 챕터에서는 효과가 「장착한 각성체의 차원 영상 유물 출현 확률이 100% 증가」로 변경된다."
   },
   State_76321_Name = {
     Text = "프리즘 렌즈"
@@ -18422,7 +18529,7 @@ local Text_State = readonly({
     Text = "행동력 조화"
   },
   State_76434_Desc = {
-    Text = "명령 카드를 사용할 때, 행동력 조화로 인해 추가로 행동력을 소모했다면, 깨어남체 은열쇠 충전량의 100%만큼 은열쇠 에너지를 추가로 획득한다. 중첩 가능."
+    Text = "명령 카드를 사용할 때, 행동력 조화로 인해 추가로 행동력을 소모했다면, 각성체 은열쇠 충전량의 100%만큼 은열쇠 에너지를 추가로 획득한다. 중첩 가능."
   },
   State_76434_Name = {
     Text = "행동력 조화"
@@ -18430,11 +18537,11 @@ local Text_State = readonly({
   State_76435_Name = {
     Text = "프리즘 렌즈"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "이 카드는 「타격」으로 간주하기"
   },
   State_76529_Desc = {
-    Text = "획득 시 깨어남체의 카드 1장을 선택하여 해당 카드의 행동력 소모를 1 감소시키고, 사용 후 카드 1장을 드로우하며, 해당 카드를 「타격」으로 간주한다."
+    Text = "획득 시 각성체의 카드 1장을 선택하여 해당 카드의 행동력 소모를 1 감소시키고, 사용 후 카드 1장을 드로우하며, 해당 카드를 「타격」으로 간주한다."
   },
   State_76533_Desc = {
     Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 턴 종료 시, 상대의 무작위 손패 [StateArg1]장에 <PVPAcheKeywords:감춰진 고통> [StateArg2]스택을 부여한다."
@@ -18478,10 +18585,10 @@ local Text_State = readonly({
     Text = "과주파수 마비"
   },
   State_78694_Desc = {
-    Text = "전투 시작 시 [Arg1]의 힘을 획득한다. 턴 시작 시 영구 힘 [Arg2]pt당 [Arg3]의 임시 힘을 획득하며, 최대 [Arg4]의 임시 힘을 얻을 수 있다. 그리고 턴 종료 시 해당 유물로 획득한 임시 힘의 절반만큼 실타래드를 잃는다."
+    Text = "전투 시작 시 [Arg1]의 힘을 획득한다. 턴 시작 시 영구 힘 [Arg2]pt당 [Arg3]의 임시 힘을 획득하며, 최대 [Arg4]의 임시 힘을 얻을 수 있다. 그리고 턴 종료 시 해당 유물로 획득한 임시 힘의 절반만큼 실드를 잃는다."
   },
   State_78696_Desc = {
-    Text = "은열쇠 깨어남 사용 후 해당 깨어남체의 「스킬」 [Arg1]장을 소모하고, 소모가 부여된 복사본 [Arg2]장을 덱에 섞어 넣는다."
+    Text = "은열쇠 각성 사용 후 해당 각성체의 「스킬」 [Arg1]장을 소모하고, 소모가 부여된 복사본 [Arg2]장을 덱에 섞어 넣는다."
   },
   State_78697_Desc = {
     Text = "턴 시작 시, [Arg2]스택의 중독을 받으며, 초차원 공간의 빈 슬롯 1개당 [Arg1]의 힘을 획득한다."
@@ -18493,19 +18600,19 @@ local Text_State = readonly({
     Text = "드로우 후 추가로 [Arg1]장의 카드를 드로우하지만, [Arg2]장의 손패를 버려야 한다."
   },
   State_78700_Desc = {
-    Text = "모든 깨어남체의 기본 피해가 [Arg1]% 증가하고, 덱 초기화 시 추가로 [Arg2]% 증가하지만, 「비틀거림」 1장을 손에 넣는다. 증가치는 최대 [Arg3]%까지이다."
+    Text = "모든 각성체의 기본 피해가 [Arg1]% 증가하고, 덱 초기화 시 추가로 [Arg2]% 증가하지만, 「비틀거림」 1장을 손에 넣는다. 증가치는 최대 [Arg3]%까지이다."
   },
   State_78701_Desc = {
     Text = "턴 시작 시 [Arg1]개를 초과하는 영구 촉수가 있다면, [Arg2]개의 촉수를 잃고 [Arg3]개의 임시 촉수를 획득한다. 그렇지 않으면 [Arg4]개의 임시 촉수를 획득한다."
   },
   State_78702_Desc = {
-    Text = "은열쇠 깨어남 후 [Arg1]의 은열쇠 에너지를 추가로 소모하여, 획득한 영지 깨어남 카드의 행동력 소모를 0으로 만든다. 사용 시 해당 깨어남체가 [Arg2]의 광기를 추가로 획득한다."
+    Text = "은열쇠 각성 후 [Arg1]의 은열쇠 에너지를 추가로 소모하여, 획득한 영지 각성 카드의 행동력 소모를 0으로 만든다. 사용 시 해당 각성체가 [Arg2]의 광기를 추가로 획득한다."
   },
   State_78703_Desc = {
     Text = "전투 시작 시 모든 적에게 [Arg1]의 중독을 부여한다. 턴 시작 전 적의 중독 [Arg2]%를 제거하고, 제거량의 [Arg3]%만큼 출혈을 부여한다."
   },
   State_78710_Desc = {
-    Text = "명령 카드를 1장 사용할 때마다, 해당 깨어남체가 이번 턴에 주는 최종 피해가 [Arg1]% 증가하지만, [Arg2]의 광기를 잃는다. 매 턴 최대 [Arg3]회 발동된다."
+    Text = "명령 카드를 1장 사용할 때마다, 해당 각성체가 이번 턴에 주는 최종 피해가 [Arg1]% 증가하지만, [Arg2]의 광기를 잃는다. 매 턴 최대 [Arg3]회 발동된다."
   },
   State_78712_Desc = {
     Text = "턴 시작 시 배아 융합도 + [Arg1], 당신의 배아는 턴 종료 시 폐기됩니다."
@@ -18523,10 +18630,10 @@ local Text_State = readonly({
     Text = "사용 후 「맑은 기억」이 1 증가하여 10에 도달하면 1턴 동안 잠그고 「영감」 3장을 획득하며, 다음 턴 시작 시 5로 초기화된다."
   },
   State_79405_Name = {
-    Text = "진실타래된 과거"
+    Text = "진실된 과거"
   },
   State_79406_Desc = {
-    Text = "사용 후 「맑은 기억」이 1 감소하고, 0에 도달하면 1턴 동안 잠그고 모든 깨어남체가 광기 30을 획득한다. 다음 턴 시작 시 5로 초기화된다."
+    Text = "사용 후 「맑은 기억」이 1 감소하고, 0에 도달하면 1턴 동안 잠그고 모든 각성체가 광기 30을 획득한다. 다음 턴 시작 시 5로 초기화된다."
   },
   State_79406_Name = {
     Text = "화려한 환몽"
@@ -18537,16 +18644,16 @@ local Text_State = readonly({
   },
   State_80052_WeaponDesc = {Text = "테스트"},
   State_80161_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 은열쇠 충전이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 초차원 턴에 진입한 후, 모든 깨어남체가 <WeaponEffect_Num:[StateArg4]>의 광기를 획득한다. 「소멸」을 발동한 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체의 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 은열쇠 충전이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 초차원 턴에 진입한 후, 모든 각성체가 <WeaponEffect_Num:[StateArg4]>의 광기를 획득한다. 「소멸」을 발동한 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_80161_WeaponDesc = {
-    Text = "장착한 깨어남체의 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 은열쇠 충전이 <WeaponEffect_Num:[DescArg1]> 증가한다. 초차원 턴에 진입한 후, 모든 깨어남체가 <WeaponEffect_Num:[StateArg4]>의 광기를 획득한다. 「소멸」을 발동한 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "장착한 각성체의 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 은열쇠 충전이 <WeaponEffect_Num:[DescArg1]> 증가한다. 초차원 턴에 진입한 후, 모든 각성체가 <WeaponEffect_Num:[StateArg4]>의 광기를 획득한다. 「소멸」을 발동한 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_80174_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 은열쇠 충전이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 첫 번째 전투 시작 후, 모든 적에게 허약과 취약을 1스택 부여한다."
+    Text = "팀 유일: 장착한 각성체의 은열쇠 충전이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 첫 번째 전투 시작 후, 모든 적에게 허약과 취약을 1스택 부여한다."
   },
   State_80174_WeaponDesc = {
-    Text = "장착한 깨어남체의 은열쇠 충전이 <WeaponEffect_Num:[DescArg1]>pt 증가한다. 첫 번째 전투 시작 후, 모든 적에게 허약과 취약을 1스택 부여한다."
+    Text = "장착한 각성체의 은열쇠 충전이 <WeaponEffect_Num:[DescArg1]>pt 증가한다. 첫 번째 전투 시작 후, 모든 적에게 허약과 취약을 1스택 부여한다."
   },
   State_80207_Desc = {
     Text = "이 카드를 사용한 후 「차원 이동」이 발동되면 후속 효과를 발동하며, 초차원 공간에서 꺼낼 경우 행동력 소모가 1 감소한다."
@@ -18608,7 +18715,7 @@ local Text_State = readonly({
     Text = "옛날 잔재"
   },
   State_80777_Desc = {
-    Text = "전투 시작 시, 모든 깨어남체의 치명타율을 10% 감소시킨다. 사망 후, 다른 아군이 [DescArg1]의 힘과 [DescArg2]스택의 「옛날 잔재」를 획득한다."
+    Text = "전투 시작 시, 모든 각성체의 치명타율을 10% 감소시킨다. 예비 사망 후, 다른 아군이 [DescArg1]의 힘과 [DescArg2]스택의 「옛날 잔재」를 획득한다."
   },
   State_80777_Name = {
     Text = "군체 공감 - 전승"
@@ -18620,7 +18727,7 @@ local Text_State = readonly({
     Text = "군체 공감 - 융합"
   },
   State_80782_Desc = {
-    Text = "이번 전투에서 모든 깨어남체의 치명타율이 [Layer]% 감소한다."
+    Text = "이번 전투에서 모든 각성체의 치명타율이 [Layer]% 감소한다."
   },
   State_80782_Name = {
     Text = "치명타율 감소"
@@ -18665,12 +18772,6 @@ local Text_State = readonly({
   State_80792_Name = {
     Text = "군체 공감 - 이차원"
   },
-  State_80794_Desc = {
-    Text = "카드를 사용할 수 없으며, 턴 종료 시에도 손에 남아 있다."
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:속박>"
-  },
   State_80807_Desc = {
     Text = "5턴이 시작되거나 사망 직전일 때, 다른 모든 적을 제거하고 의도를 「변화의 순간」으로 전환한다."
   },
@@ -18690,13 +18791,13 @@ local Text_State = readonly({
     Text = "옛날 잔재"
   },
   State_80827_Desc = {
-    Text = "누적 15장의 카드를 사용할 때마다, 현재 의도를 「상처 강타」로 대체한다(현재 [Layer]장 남음)."
+    Text = "카드를 누적 15장 사용할 때마다, 현재 의도를 「상처 타격」으로 교체합니다 (현재 [Layer]장 남음)."
   },
   State_80827_Name = {
     Text = "분노의 처벌"
   },
   State_81022_WeaponDesc = {
-    Text = "피해를 1회 받을 때마다, 모든 깨어남체가 광기 1을 획득한다."
+    Text = "피해를 1회 받을 때마다, 모든 각성체가 광기 1을 획득한다."
   },
   State_81027_Desc = {
     Text = "이 카드의 소속은 「충족」이며, 행동력 소모가 1 감소하고, 사용 후 「소모」된다."
@@ -18747,7 +18848,7 @@ local Text_State = readonly({
     Text = "군체 공감 - 분열"
   },
   State_81278_Desc = {
-    Text = "매 턴 최초로 열쇠 지령을 발동하면, 모든 깨어남체가 광기 10을 획득하지만, 열쇠 지령 소모가 영구적으로 10% 증가한다."
+    Text = "매 턴 최초로 열쇠 지령을 발동하면, 모든 각성체가 광기 10을 획득하지만, 열쇠 지령 소모가 영구적으로 10% 증가한다."
   },
   State_81278_Name = {
     Text = "은열쇠 억제"
@@ -18759,7 +18860,7 @@ local Text_State = readonly({
     Text = "우주 윤회"
   },
   State_81331_Desc = {
-    Text = "턴 시작 시, 깨어남체 1명을 선택하여, 해당 깨어남체의 모든 카드와 광기 폭발을 3턴간 봉인한다."
+    Text = "턴 시작 시, 각성체 1명을 선택하여, 해당 각성체의 모든 카드와 광기 폭발을 3턴간 봉인한다."
   },
   State_81331_Name = {
     Text = "의식 유폐"
@@ -18771,7 +18872,7 @@ local Text_State = readonly({
     Text = "<Seal1:카드 봉인>"
   },
   State_81341_Desc = {
-    Text = "이 깨어남체의 광기 폭발은 봉인되어 사용할 수 없으며, [Layer]턴 후 봉인이 해제된다."
+    Text = "이 각성체의 광기 폭발은 봉인되어 사용할 수 없으며, [Layer]턴 후 봉인이 해제된다."
   },
   State_81341_Name = {
     Text = "<Seal1:광기의 봉인>"
@@ -18804,7 +18905,7 @@ local Text_State = readonly({
     Text = "「정박」"
   },
   State_83593_Desc = {
-    Text = "이번 턴 모든 깨어남체가 주는 최종 피해가 증가한다."
+    Text = "이번 턴 모든 각성체가 주는 최종 피해가 증가한다."
   },
   State_83593_Name = {
     Text = "최종 피해"
@@ -18816,16 +18917,16 @@ local Text_State = readonly({
     Text = "에라스모의 인도 - 「출항」"
   },
   State_83607_Desc = {
-    Text = "보스 누적 HP 10% 손실타래 표식"
+    Text = "보스 누적 HP 10% 손실 표식"
   },
   State_83607_Name = {
-    Text = "상태@보스 누적 HP 10% 손실타래 표식"
+    Text = "상태@보스 누적 HP 10% 손실 표식"
   },
   State_83609_Desc = {
-    Text = "플레이어 누적 HP 10% 손실타래 표식"
+    Text = "플레이어 누적 HP 10% 손실 표식"
   },
   State_83609_Name = {
-    Text = "상태@플레이어 10%의 HP 누적 손실타래 표식"
+    Text = "상태@플레이어 10%의 HP 누적 손실 표식"
   },
   State_83614_Desc = {
     Text = "플레이어의 HP 10% 수치"
@@ -18870,16 +18971,16 @@ local Text_State = readonly({
     Text = "파라미터 출력"
   },
   State_83621_Desc = {
-    Text = "보스 HP 10% 손실타래 카운트 중간값"
+    Text = "보스 HP 10% 손실 카운트 중간값"
   },
   State_83621_Name = {
-    Text = "상태@보스 HP 10% 손실타래 카운터 중간값"
+    Text = "상태@보스 HP 10% 손실 카운터 중간값"
   },
   State_83622_Desc = {
-    Text = "플레이어 HP 10% 손실타래 카운트 중간값"
+    Text = "플레이어 HP 10% 손실 카운트 중간값"
   },
   State_83622_Name = {
-    Text = "상태@플레이어 HP 10% 손실타래 카운터 중간값"
+    Text = "상태@플레이어 HP 10% 손실 카운터 중간값"
   },
   State_83627_Desc = {
     Text = "[DescArg1]의 HP를 잃은 후, 「출항」 1스택을 획득한다."
@@ -18915,26 +19016,26 @@ local Text_State = readonly({
   State_84140_Name = {
     Text = "소란스러운 바다"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "이 스킬은 추가로 힘 보너스 [Layer]% 적용"
   },
   State_84255_Desc = {
-    Text = "팀 유일: 전투 시작 시, 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 실타래드를 획득한다. 죽음 저항이 발동된 후, 다음 턴 시작 시 이 효과가 다시 발동된다."
+    Text = "팀 유일: 전투 시작 시, 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg1]%>만큼의 실드를 획득한다. 죽음 저항이 발동된 후, 다음 턴 시작 시 이 효과가 다시 발동된다."
   },
   State_84255_Name = {
     Text = "바다의 길잡이"
   },
   State_84255_WeaponDesc = {
-    Text = "전투 시작 시, <WeaponEffect_Num:[Block:DescArg1]>의 실타래드를 획득한다. 죽음 저항이 발동된 후, 다음 턴 시작 시 이 효과가 다시 발동된다."
+    Text = "전투 시작 시, <WeaponEffect_Num:[Block:DescArg1]>의 실드를 획득한다. 죽음 저항이 발동된 후, 다음 턴 시작 시 이 효과가 다시 발동된다."
   },
   State_84257_Desc = {
-    Text = "팀 유일: 장착한 깨어남체의 광기 폭발이 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 광기 폭발 발동 후 모든 깨어남체의 임시 치명타 피해가 <WeaponEffect_Num:[StateArg2]%> 증가하고, 촉수 1개당 추가로 1% 증가한다. 각 탐색에서 최초로 죽음 저항이 발동된 후, 다음 턴 시작 시 최대 HP의 <WeaponEffect_Num:[StateArg3]%>를 회복한다."
+    Text = "팀 유일: 장착한 각성체의 광기 폭발이 주는 방어막이 <WeaponEffect_Num:[StateArg1]%> 증가하며, 광기 폭발 발동 후 모든 각성체의 임시 치명타 피해가 <WeaponEffect_Num:[StateArg2]%> 증가하고, 촉수 1개당 추가로 1% 증가한다. 각 탐색에서 최초로 죽음 저항이 발동된 후, 다음 턴 시작 시 최대 HP의 <WeaponEffect_Num:[StateArg3]%>를 회복한다."
   },
   State_84257_WeaponDesc = {
-    Text = "장착한 깨어남체의 광기 폭발이 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 광기 폭발 발동 후 모든 깨어남체의 임시 치명타 피해가 <WeaponEffect_Num:[StateArg2]%> 증가하고, 촉수 1개당 추가로 1% 증가한다. 각 탐색에서 최초로 죽음 저항이 발동된 후, 다음 턴 시작 시 최대 HP의 <WeaponEffect_Num:[StateArg3]%>를 회복한다."
+    Text = "장착한 각성체의 광기 폭발이 주는 방어막이 <WeaponEffect_Num:[StateArg1]%> 증가하며, 광기 폭발 발동 후 모든 각성체의 임시 치명타 피해가 <WeaponEffect_Num:[StateArg2]%> 증가하고, 촉수 1개당 추가로 1% 증가한다. 각 탐색에서 최초로 죽음 저항이 발동된 후, 다음 턴 시작 시 최대 HP의 <WeaponEffect_Num:[StateArg3]%>를 회복한다."
   },
   State_84272_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, HP 손실타래이 가장 많은 아군의 HP를 <Heal:[Heal:StateArg1]> 회복한다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시, HP 손실이 가장 많은 아군의 HP를 <Heal:[Heal:StateArg1]> 회복한다."
   },
   State_84272_Name = {
     Text = "바다의 항해자"
@@ -18958,7 +19059,7 @@ local Text_State = readonly({
     Text = "먼 바다에서의 침몰"
   },
   State_84375_Desc = {
-    Text = "턴 시작 시, [Layer]pt의 실타래드를 획득한다."
+    Text = "턴 시작 시, [Layer]pt의 실드를 획득한다."
   },
   State_84375_Name = {
     Text = "바다의 항해자"
@@ -18994,19 +19095,19 @@ local Text_State = readonly({
     Text = "촉수 취약"
   },
   State_89422_Desc = {
-    Text = "모든 깨어남체가 생성하는 광기가 100% 증가하며, 매 턴 광기 폭발을 2회 발동할 수 있다."
+    Text = "모든 각성체가 생성하는 광기가 100% 증가하며, 매 턴 광기 폭발을 2회 발동할 수 있다."
   },
   State_89422_Name = {
     Text = "「불굴의 마음」"
   },
   State_89447_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>:패 상한 + [StateArg2]. 「광기 폭발」 후 [StateArg1] 계산력을 획득합니다."
+    Text = "<PVPWeaponKeywords:명륜>: 손패 상한이 [StateArg3] 증가한다. 「광기 폭발」 후 손에 있는 기본 행동력 소모가 [StateArg1]인 「스킬」의 행동력 소모가 [StateArg2]만큼 감소한다."
   },
   State_89447_Name = {
     Text = "견딜 수 없는 자유"
   },
   State_89448_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>:턴 종료 시 생명과 방어막이 가장 낮은 아군이 [StateArg1] 장의 <PVPDerivativeCardKeywords_16:「흑우」>를 획득합니다."
+    Text = "<PVPWeaponKeywords:명륜>: 턴 종료 시 HP와 방어막이 가장 낮은 아군이 [StateArg1] 장의 <PVPDerivativeCardKeywords_16:「검은 깃털」>을 획득합니다."
   },
   State_89448_Name = {
     Text = "외로운 깃털"
@@ -19015,16 +19116,16 @@ local Text_State = readonly({
     Text = "운명의 광추"
   },
   State_89555_Desc = {
-    Text = "팀 유니크: 장착자가 광기 폭발을 해제한 후, 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 방어막과 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩됩니다. 장착자가 탐색으로 획득하는 동조율이 <WeaponEffect_Num:[StateArg3]%> 증가합니다."
+    Text = "팀 유니크: 장비자가 광기 폭발을 해제한 후, 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하고, 방어막과 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가하며, 최대 5회 중첩됩니다. 장비자가 탐색으로 획득하는 동조율이 <WeaponEffect_Num:[StateArg3]%> 증가합니다."
   },
   State_89555_WeaponDesc = {
-    Text = "장착한 깨어남체가 광기 폭발을 발동한 후, 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실타래드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 최대 5회 중첩된다. 탐색 완료 후, 장착한 깨어남체가 획득하는 동조율이 <WeaponEffect_Num:[StateArg3]%> 증가한다."
+    Text = "장착한 각성체가 광기 폭발을 발동한 후, 광기 폭발 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 실드와 HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 최대 5회 중첩된다. 탐색 완료 후, 장착한 각성체가 획득하는 동조율이 <WeaponEffect_Num:[StateArg3]%> 증가한다."
   },
   State_89557_Name = {
     Text = "프리즘 렌즈"
   },
   State_89559_Desc = {
-    Text = "\n·존재의 역설: 탐색 시작 시, 죽음 저항의 75%가 최대 HP 보너스로 전환되며, 최대 300%의 죽음 저항을 전환하고, 최대 HP를 최대 10% 증가시킵니다. 죽음 저항이 발동될 때마다 추가로 「은열쇠의 미광」 1장을 손에 넣습니다.\n·깊은 상흔: 보스전에서, 아군이 받는 HP 회복량이 HP 상한의 100%에 도달할 때마다, 이후 받는 HP 회복 효과가 25% 감소하지만, 현재 죽음 저항 총량이 25% 증가합니다. 최대 3회 발동됩니다.\n·프리즘 렌즈: 턴 시작 시, 반격이 HP 상한의 2000%를 초과하면 초과분의 스택을 절반으로 줄이고, 영구 반격은 최대 HP 상한의 6000%까지만 중첩됩니다. 적의 중독이 HP 상한의 3000%를 초과하면 초과분의 스택을 절반으로 줄이고, 중독은 최대 HP 상한의 9000%까지 중첩됩니다. 깨어남체가 반격으로 얻는 데미지 보너스량이 70% 감소하지만, 가하는 모든 중독과 반격이 10% 증가합니다. 깨어남체를 깨어남시킬 때마다: 턴 종료 후 현재 영구 반격의 25%에 해당하는 임시 반격을 획득하고, 적 턴 종료 시 모든 적의 중독 25%를 추가로 발동합니다.\n·운명의 광추: 일반 몬스터가 「응시」를 발동하는 턴 수가 6턴으로 변경됩니다. 15턴 시작 시, 「광추의 경계」 1장을 손에 넣습니다: 은열쇠 에너지와 모든 깨어남체의 광기를 최대치로 채웁니다."
+    Text = "\n· 존재의 역설: 탐색 시작 시, 죽음 저항의 75%가 최대 HP 보너스로 전환되며, 최대 300%의 죽음 저항을 전환하고 최대 10%의 최대 HP를 증가시킨다. 죽음 저항이 발동될 때마다 추가로 「은열쇠 미광」 1장을 손에 넣는다.\n· 깊은 상흔: 보스전에서, 아군이 받는 HP 회복량이 HP 상한의 100%에 도달할 때마다 이후 받는 HP 회복 효과가 25% 감소하지만, 현재 죽음 저항 총량이 25% 증가한다. 최대 3회 발동된다.\n· 프리즘 렌즈: 턴 시작 시, 반격이 HP 상한의 2000%를 초과할 경우 초과된 스택을 절반으로 감소시키며, 영구 반격은 최대 HP 상한의 6000%까지 중첩된다. 적의 중독이 HP 상한의 3000%를 초과할 경우 초과된 스택을 절반으로 감소시키며, 중독은 최대 HP 상한의 9000%까지 중첩된다. 각성체가 반격으로 얻는 피해 보너스량이 70% 감소하지만, 주는 모든 중독과 반격이 10% 증가한다. 각성체 1명을 각성시킬 때마다, 턴 종료 후 현재 영구 반격의 25%만큼 임시 반격을 획득하고, 적 턴 종료 시 모든 적의 중독을 25% 추가로 발동시킨다.\n· 운명의 광추: 일반 적이 「응시」를 발동하는 턴 수가 6턴으로 조정된다. 15턴 시작 시, 「광추의 경계」 1장을 손에 넣는다. 해당 카드는 은열쇠 에너지 상한치에 해당하는 은열쇠 에너지를 획득하고, 모든 각성체가 광기 상한치만큼 광기를 획득한다."
   },
   State_89559_Name = {
     Text = "시공 왜곡"
@@ -19036,7 +19137,7 @@ local Text_State = readonly({
     Text = "폐허로부터의 부활"
   },
   State_89568_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착한 깨어남체가 사망한 후, 자신의 행동력 소모가 [StateArg1] 감소한 모든 「스킬」을 덱에 섞어 넣고, 소속자를 남은 HP가 가장 높은 아군으로 변경한다."
+    Text = "<PVPWeaponKeywords:명륜>: 장착한 각성체가 사망한 후, 자신의 행동력 소모가 [StateArg1] 감소한 모든 「스킬」을 덱에 섞어 넣고, 소속자를 남은 HP가 가장 높은 아군으로 변경한다."
   },
   State_89568_Name = {
     Text = "폐허로부터의 부활"
@@ -19051,16 +19152,16 @@ local Text_State = readonly({
     Text = "「불타는 극장」"
   },
   State_89626_Desc = {
-    Text = "은열쇠 깨어남 사용 후, 「은열쇠 미광」 1장을 손에 넣는다. 모든 깨어남체의 깨어남이 완료된 후, 매 턴 시작 시 무작위 깨어남체의 지원 1장을 발견한다."
+    Text = "은열쇠 각성 사용 후, 「은열쇠 미광」 1장을 손에 넣는다. 모든 각성체의 각성이 완료된 후, 매 턴 시작 시 무작위 각성체의 지원 1장을 발견한다."
   },
   State_89631_Desc = {
     Text = "추가 도약 [Layer]회"
   },
   State_89634_Desc = {
-    Text = "영지 깨어남4"
+    Text = "영지 각성4"
   },
   State_89634_Name = {
-    Text = "영지 깨어남 4"
+    Text = "영지 각성 4"
   },
   State_89637_Desc = {
     Text = "매 턴 첫 번째 명령 카드가 추가로 1회 발동한다. 소멸 시 촉수 1개를 생성한다. 촉수 자세를 「노도」로 전환한 후, 이번 턴에 다음 2장의 명령 카드 도약 효과가 반드시 발동하며 초차원 공간으로 들어간다. 3턴 쿨다운."
@@ -19072,10 +19173,10 @@ local Text_State = readonly({
     Text = "손패 상한이 2 증가하며, 광기 폭발 발동 후 임시 최종 피해가 10% 증가한다. 카드가 초차원 공간에 들어간 후, 손에 있는 「배아」 1개가 「성결의 자식」으로 변환된다. 「배아」를 1개 생성할 때마다, 초차원 공간의 무작위 카드 1장의 행동력 소모가 1 감소한다."
   },
   State_89669_Desc = {
-    Text = "은열쇠 깨어남4"
+    Text = "은열쇠 각성4"
   },
   State_89669_Name = {
-    Text = "은열쇠 깨어남 4"
+    Text = "은열쇠 각성 4"
   },
   State_89759_Desc = {
     Text = "열쇠 지령 발동 후, 라모나가 임시 치명타율 50%를 획득한다."
@@ -19094,19 +19195,19 @@ local Text_State = readonly({
     Text = "검은 깃털"
   },
   State_90218_Desc = {
-    Text = "팀 유일: 손패 상한이 2 증가하며, 동일한 효과는 중첩되지 않는다. 장착한 깨어남체가 주는 실타래드와 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 초차원 턴에 진입한 후 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 「소멸」을 발동한 후 모든 깨어남체의 임시 치명타 피해가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 3턴 쿨다운."
+    Text = "팀 유일: 손패 상한이 2 증가하며, 동일한 효과는 중첩되지 않는다. 장착한 각성체가 주는 실드와 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 초차원 턴에 진입한 후 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 「소멸」을 발동한 후 모든 각성체의 임시 치명타 피해가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 3턴 쿨다운."
   },
   State_90218_WeaponDesc = {
-    Text = "손패 상한이 2 증가하며, 동일한 효과는 중첩되지 않는다. 장착한 깨어남체가 주는 실타래드와 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 초차원 턴에 진입한 후 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 「소멸」을 발동한 후 모든 깨어남체의 임시 치명타 피해가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 3턴 쿨다운."
+    Text = "손패 상한이 2 증가하며, 동일한 효과는 중첩되지 않는다. 장착한 각성체가 주는 실드와 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 초차원 턴에 진입한 후 <WeaponEffect_Num:[StateArg2]>의 광기를 획득한다. 「소멸」을 발동한 후 모든 각성체의 임시 치명타 피해가 <WeaponEffect_Num:[StateArg3]%> 증가한다. 3턴 쿨다운."
   },
   State_90221_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 턴 종료 시 장착한 깨어남체의 방어력 <WeaponEffect_Num:[StateArg2]%>만큼의 실타래드를 획득한다. 매 턴 방어력이 2%씩 증가한다."
+    Text = "팀 유일: 장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 턴 종료 시 장착한 각성체의 방어력 <WeaponEffect_Num:[StateArg2]%>만큼의 실드를 획득한다. 매 턴 방어력이 2%씩 증가한다."
   },
   State_90221_Name = {
     Text = "고독한 깃털"
   },
   State_90221_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 턴 종료 시 <WeaponEffect_Num:[Block:DescArg1]>의 실타래드를 획득한다."
+    Text = "장착한 각성체가 주는 실드가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 턴 종료 시 <WeaponEffect_Num:[Block:DescArg1]>의 실드를 획득한다."
   },
   State_90294_Desc = {
     Text = "이번 턴에 능동 또는 촉수 피해를 받을 때, 받은 피해량만큼 침식을 제거하고 제거량의 [DescArg1]%만큼 HP를 잃는다. 기타 피해를 받을 때는 피해량의 50%만큼 침식을 제거한다."
@@ -19114,25 +19215,25 @@ local Text_State = readonly({
   State_90294_Name = {
     Text = "<Corrosion:침식>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "「영감」 [Layer]장을 손에 넣기"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "및 임시 경계 [Layer]pt 획득"
   },
-  State_90599_Name = {
-    Text = "모든 깨어남체가 광기 [Layer]pt 획득"
+  State_90599_Desc = {
+    Text = "모든 각성체가 광기 [Layer]pt 획득"
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "은열쇠 에너지 [Layer]pt 획득"
   },
-  State_90601_Name = {
+  State_90601_Desc = {
     Text = "(<harmonyKeyWord:「조화」> 남은 횟수 [DescArg1]회)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "임시 힘 [Layer]pt 획득"
   },
-  State_90604_Name = {
+  State_90604_Desc = {
     Text = "잃은 HP에 비례하여 HP [Layer]pt 회복"
   },
   State_90696_Desc = {
@@ -19149,7 +19250,7 @@ local Text_State = readonly({
     Text = "창백한 알"
   },
   State_91235_Desc = {
-    Text = "HP를 잃을 때 동일한 수만큼 스택이 감소하며, 부상 스택이 0이 되면 모든 각성체가 광기 10을 획득하고 부상 스택이 초기화됩니다."
+    Text = "HP를 잃을 때 동일한 양의 스택이 감소하며, 부상이 0이 되면 모든 각성체가 광기 10을 획득하고 부상 스택을 초기화합니다."
   },
   State_91235_Name = {Text = "부상"},
   State_91236_Name = {
@@ -19166,7 +19267,7 @@ local Text_State = readonly({
     Text = "파트너 특훈"
   },
   State_91522_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 턴 종료 시, 장착한 깨어남체가 후열 적에게 <Damage:[Damage:StateArg1]>의 피해를 준다."
+    Text = "<PVPWeaponKeywords:명륜>: 장착 시 및 턴 종료 시, 장착한 각성체가 후열 적에게 <Damage:[Damage:StateArg1]>의 피해를 준다."
   },
   State_91522_Name = {Text = "개강일"},
   State_91676_Desc = {
@@ -19189,19 +19290,19 @@ local Text_State = readonly({
     Text = "검은 깃털"
   },
   State_91761_Desc = {
-    Text = "「성자·검은 깃털」의 파괴되지 않은 실타래드의 50%는 다음 턴까지 유지되며, 턴 종료 후 <Guaiwuheiyu:검은 깃털> 1스택을 획득한다."
+    Text = "「성자·검은 깃털」의 파괴되지 않은 실드의 50%는 다음 턴까지 유지되며, 턴 종료 후 <Guaiwuheiyu:검은 깃털> 1스택을 획득한다."
   },
   State_91761_Name = {
     Text = "비상하는 숙원"
   },
   State_91797_Desc = {
-    Text = "이 카드는 사용 후 및 버려진 후 전방 적에게 스택 수만큼의 실타래드를 부여한다."
+    Text = "이 카드는 사용 후 및 버려진 후 전방 적에게 스택 수만큼의 실드를 부여한다."
   },
   State_91797_Name = {
     Text = "<PVPredKeyword:감춰진 고통>"
   },
   State_91799_Desc = {
-    Text = "이 카드를 사용하면 전방 적에게 [Layer]의 실타래드를 부여한다."
+    Text = "이 카드를 사용하면 전방 적에게 [Layer]의 실드를 부여한다."
   },
   State_91799_Name = {
     Text = "<PVPredKeyword:감춰진 고통 [Layer]>"
@@ -19219,7 +19320,7 @@ local Text_State = readonly({
     Text = "<CardKeyWord:성장>"
   },
   State_91827_Desc = {
-    Text = "「타격」이 대상을 선택할 수 있으며, 「타격」 전에 대상의 해제 가능한 모든 긍정 상태를 그 뒤의 깨어남체에게 밀쳐낸다."
+    Text = "「타격」이 대상을 선택할 수 있으며, 「타격」 전에 대상의 해제 가능한 모든 긍정 상태를 그 뒤의 각성체에게 밀쳐낸다."
   },
   State_91827_Name = {
     Text = "<CardKeyWord:심해의 부름>"
@@ -19231,10 +19332,10 @@ local Text_State = readonly({
     Text = "매 턴 시작 및 행동 종료 시 빈 플레이어 덱을 리셋하려고 시도하며, 비어 있지 않으면 리셋하지 않는다.「개발 전용」"
   },
   State_94426_Name = {
-    Text = "수동 실타래드__[개발 전용]"
+    Text = "수동 실드__[개발 전용]"
   },
   State_94540_Desc = {
-    Text = "대상 뒤에 다른 깨어남체가 없을 경우, 대상의 긍정 상태를 해제한다."
+    Text = "대상 뒤에 다른 각성체가 없을 경우, 대상의 긍정 상태를 해제한다."
   },
   State_94540_Name = {
     Text = "<CardKeyWord:긍정 상태 밀쳐내기>"
@@ -19368,7 +19469,7 @@ local Text_State = readonly({
     Text = "구울 흡수 대기"
   },
   State_95937_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 [StateArg1]장의 카드를 뽑으며, 자신의 「스킬」을 우선적으로 뽑고, 그 스킬의 행동력 소모를 [StateArg2] 감소시킨다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 [StateArg1]장의 카드를 뽑으며, 자신의 「스킬」을 우선적으로 뽑고, 그 스킬의 행동력 소모를 [StateArg2] 감소시킨다. 예비"
   },
   State_95937_Name = {Text = "진미"},
   State_95938_Desc = {
@@ -19382,10 +19483,10 @@ local Text_State = readonly({
     Text = "정면 교란"
   },
   State_95944_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 처치를 1회 달성할 때마다 장착한 깨어남체의 이번 탐색 내 치명타율이 2% 증가하며, 광기 폭발이 주는 기본 피해가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 최대 10회 중첩된다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체에게 「배아」를 직접 사용할 때 추가로 <WeaponEffect_Num:[StateArg4]>의 광기를 획득한다. 3턴 쿨다운."
+    Text = "팀 유일: 장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 처치를 1회 달성할 때마다 장착한 각성체의 이번 탐색 내 치명타율이 2% 증가하며, 광기 폭발이 주는 기본 피해가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 최대 10회 중첩된다. 현재 계역이 「혈육」일 경우, 장착한 각성체에게 「배아」를 직접 사용할 때 추가로 <WeaponEffect_Num:[StateArg4]>의 광기를 획득한다. 3턴 쿨다운."
   },
   State_95944_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 처치를 1회 달성할 때마다 장착한 깨어남체의 이번 탐색 내 치명타율이 2% 증가하며, 광기 폭발이 주는 기본 피해가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 최대 10회 중첩된다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체에게 「배아」를 직접 사용할 때 추가로 <WeaponEffect_Num:[StateArg4]>의 광기를 획득한다. 3턴 쿨다운."
+    Text = "장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 처치를 1회 달성할 때마다 장착한 각성체의 이번 탐색 내 치명타율이 2% 증가하며, 광기 폭발이 주는 기본 피해가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 최대 10회 중첩된다. 현재 계역이 「혈육」일 경우, 장착한 각성체에게 「배아」를 직접 사용할 때 추가로 <WeaponEffect_Num:[StateArg4]>의 광기를 획득한다. 3턴 쿨다운."
   },
   State_95948_Name = {
     Text = "구울 흡수"
@@ -19403,7 +19504,7 @@ local Text_State = readonly({
     Text = "속삭임의 장막"
   },
   State_95954_Name = {
-    Text = "구울 흡수 깨어남판"
+    Text = "구울 흡수 각성판"
   },
   State_95960_Desc = {
     Text = "잔해 수량은 「잔해 수집」의 효과를 증가시킨다."
@@ -19413,13 +19514,13 @@ local Text_State = readonly({
     Text = "처치 수__[개발 전용]"
   },
   State_95964_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체가 적을 처치할 때 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg2]%>만큼 핏빛 용광로를 적립한다."
+    Text = "팀 유일: 장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 현재 계역이 「혈육」일 경우, 장착한 각성체가 적을 처치할 때 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg2]%>만큼 핏빛 용광로를 적립한다."
   },
   State_95964_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 현재 계역이 「혈육」일 경우, 장착한 깨어남체가 적을 처치할 때 <WeaponEffect_Num:[DescArg1]>의 핏빛 용광로를 적립한다."
+    Text = "장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 현재 계역이 「혈육」일 경우, 장착한 각성체가 적을 처치할 때 <WeaponEffect_Num:[DescArg1]>의 핏빛 용광로를 적립한다."
   },
   State_95966_Desc = {
-    Text = "다음 턴 시작 시, [Layer]장의 해당 깨어남체 카드를 드로우한다."
+    Text = "다음 턴 시작 시, 해당 각성체 카드를 [Layer]장 뽑는다."
   },
   State_95966_Name = {
     Text = "잔혹한 인사"
@@ -19431,7 +19532,7 @@ local Text_State = readonly({
     Text = "<Guaiwucanhai:잔해>"
   },
   State_95968_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 장비 시 <StrongEffectKeywords:증폭 효과>를 [StateArg1] 획득한다. 적 처치 시 넘치는 피해는 후방의 깨어남체에게 전달된다."
+    Text = "<PVPWeaponKeywords:명륜>: 장비 시 <StrongEffectKeywords:증폭 효과>를 [StateArg1] 획득한다. 적 처치 시 넘치는 피해는 후방의 각성체에게 전달된다."
   },
   State_95968_Name = {
     Text = "안식의 입맞춤"
@@ -19452,7 +19553,7 @@ local Text_State = readonly({
     Text = "식전 예절"
   },
   State_96330_Desc = {
-    Text = "자신의 HP가 1% 잃을 때마다, 듀레세인의 명령 카드가 주는 기본 피해, 실타래드, 광기가 1% 증가한다."
+    Text = "자신의 HP가 1% 잃을 때마다, 듀레세인의 명령 카드가 주는 기본 피해, 실드, 광기가 1% 증가한다."
   },
   State_96330_Name = {
     Text = "유령의 속삭임"
@@ -19499,7 +19600,7 @@ local Text_State = readonly({
   State_96416_Name = {
     Text = "치명타 저항"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "이번 턴에 사용하지 않을 경우, 다음 턴 시작 시 「조화」 효과 1회 발동"
   },
   State_96610_Name = {
@@ -19509,7 +19610,7 @@ local Text_State = readonly({
     Text = "파도의 감청"
   },
   State_96650_Desc = {
-    Text = "스택당 모든 깨어남체의 치명타율이 [DescArg1]% 증가한다."
+    Text = "스택당 모든 각성체의 치명타율이 [DescArg1]% 증가한다."
   },
   State_96650_Name = {
     Text = "<ExclamationPointColour:심연의 불꽃>"
@@ -19527,7 +19628,7 @@ local Text_State = readonly({
     Text = "<Overload:끝없는 폭염>"
   },
   State_96732_Desc = {
-    Text = "스택당 모든 깨어남체의 치명타율이 [DescArg1]% 증가한다."
+    Text = "스택당 모든 각성체의 치명타율이 [DescArg1]% 증가한다."
   },
   State_96732_Name = {
     Text = "<Heat:심연의 불꽃>"
@@ -19619,7 +19720,7 @@ local Text_State = readonly({
     Text = "속삭임의 장막"
   },
   State_97131_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「스킬」이 소모하는 행동력 1당 피해량 증가 [StateArg1]%. 처치 후 「광기 폭발」 피해량 증가 [StateArg2]%, 현재 보너스 [DescArg1]%."
+    Text = "<PVPWeaponKeywords:명륜>: 「스킬」이 소모하는 행동력 1마다 피해가 [StateArg1]% 증가된다. 처치 후 「광기 폭발」 피해가 [StateArg2] 증가된다, 현재 보너스 [DescArg1]%."
   },
   State_97131_Name = {
     Text = "호박색 죽음"
@@ -19658,11 +19759,11 @@ local Text_State = readonly({
     Text = "가시의 여왕"
   },
   State_97251_Desc = {
-    Text = "· 상대의 우선 공격 대상이 되지 않으며, 상대가 단일 대상을 선택할 때 잠행 깨어남체를 선택할 수 없다.\n\n· 잠행 획득 시 자신의 도발과 다른 아군의 잠행을 해제한다. 다른 아군이 없거나 적이 도발을 획득할 경우 잠행을 해제한다."
+    Text = "· 상대의 우선 공격 대상이 되지 않으며, 상대가 단일 대상을 선택할 때 잠행 각성체를 선택할 수 없다.\n· 잠행 획득 시 자신의 도발과 다른 아군의 잠행을 해제한다. 다른 아군이 없거나 적이 도발을 획득할 경우 잠행을 해제한다."
   },
   State_97251_Name = {Text = "잠행"},
   State_97252_Desc = {
-    Text = "· 상대의 우선 공격 대상이 되지 않으며, 상대가 단일 대상을 선택할 때 잠행 깨어남체를 선택할 수 없다.\n\n· 잠행 획득 시 자신의 도발과 다른 아군의 잠행을 해제한다. 다른 아군이 없거나 적이 도발을 획득할 경우 잠행을 해제한다."
+    Text = "· 상대의 우선 공격 대상이 되지 않으며, 상대가 단일 대상을 선택할 때 잠행 각성체를 선택할 수 없다.\n\n· 잠행 획득 시 자신의 도발과 다른 아군의 잠행을 해제한다. 다른 아군이 없거나 적이 도발을 획득할 경우 잠행을 해제한다."
   },
   State_97252_Name = {
     Text = "<PVPSneakKeywords:잠행>"
@@ -19717,15 +19818,13 @@ local Text_State = readonly({
     Text = "행동력 유지 카운터"
   },
   State_98055_Desc = {
-    Text = "턴 종료 시, 촉수 1개를 생성한다. 깨어남 후 이 상태를 제거한다."
+    Text = "턴 종료 시, 촉수 1개를 생성한다. 각성 후 해당 상태를 제거한다."
   },
   State_98055_Name = {Text = "깊은 잠"},
   State_98060_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_98060_Name = {
-    Text = "미깨어남"
-  },
+  State_98060_Name = {Text = "미각성"},
   State_98068_Desc = {
     Text = "「폭염」 10스택을 보유할 때, 행동력 2를 획득하고 모든 「페타 플레어」를 「엑사 플레어」로 업그레이드한다."
   },
@@ -19745,22 +19844,20 @@ local Text_State = readonly({
     Text = "<BurningColor:폭염>"
   },
   State_98147_Desc = {
-    Text = "적이 <BurningKeywords:연소> 카드를 사용할 때, 자신에게 <MonsterExFlameKeywords:폭염> 1스택을 부여하지만, <PowerIconKeywords:힘>이 [DescArg1] 임시로 감소한다."
+    Text = "적이 <BurningKeywords:연소> 카드를 사용할 때, 자신에게 <MonsterExFlameKeywords:폭염> 1스택을 부여하지만, <ExhaustionIconKeywords:힘>이 [DescArg1] 임시로 감소한다."
   },
   State_98147_Name = {
     Text = "꺼지지 않는 불꽃"
   },
   State_98148_Desc = {
-    Text = "이 깨어남체는 아직 깨어남하지 않았다… 쓰러지기 직전에 깨어남하여 남은 모든 손패를 버리고 <BurningKeywords:연소>를 부여하며, HP를 회복하고 진정한 형태로 전투를 시작한다."
+    Text = "이 각성체는 아직 각성하지 않았다… 쓰러지기 직전에 각성하여 남은 모든 손패를 버리고 <BurningKeywords:연소>를 부여하며, HP를 회복하고 진정한 형태로 전투를 시작한다."
   },
-  State_98148_Name = {
-    Text = "미깨어남"
-  },
+  State_98148_Name = {Text = "미각성"},
   State_98302_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 힘 획득 효과가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 깨어남체의 명령 카드를 사용한 후, 장착한 깨어남체의 공격력 <WeaponEffect_Num:[StateArg3]%>만큼의 임시 힘을 획득한다. 매 턴 최대 5회 발동된다."
+    Text = "팀 유일: 장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 힘 획득 효과가 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 각성체의 명령 카드를 사용한 후, 장착한 각성체의 공격력 <WeaponEffect_Num:[StateArg3]%>만큼의 임시 힘을 획득한다. 매 턴 최대 5회 발동된다."
   },
   State_98302_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 주는 힘이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 깨어남체의 명령 카드를 사용한 후, <WeaponEffect_Num:[Power:DescArg1]>의 임시 힘을 획득한다. 매 턴 최대 5회 발동된다(현재 [DescArg2]/5회 발동됨)."
+    Text = "장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가하며, 주는 힘이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 장착한 각성체의 명령 카드를 사용한 후, <WeaponEffect_Num:[Power:DescArg1]>의 임시 힘을 획득한다. 매 턴 최대 5회 발동된다(현재 [DescArg2]/5회 발동됨)."
   },
   State_98323_Desc = {
     Text = "카드가 버려진 후 다시 손으로 되돌아온다."
@@ -19790,13 +19887,13 @@ local Text_State = readonly({
     Text = "턴 시작 시, 은열쇠 에너지가 [Arg1]보다 크면 [Arg1]의 은열쇠 에너지를 소모하여 <DerivativeCardKeywords_115:「고급 영감」> 1장을 손에 넣는다."
   },
   State_98435_Desc = {
-    Text = "빨간색과 파란색의 조화로 이루어졌으며, 능동 피해를 1회 줄 때마다 <Block:[DescArg1]>의 실타래드를 획득한다."
+    Text = "빨간색과 파란색의 조화로 이루어졌으며, 능동 피해를 1회 줄 때마다 <Block:[DescArg1]>의 실드를 획득한다."
   },
   State_98435_Name = {
     Text = "<PurpleKeyWord:이상·퍼플>"
   },
   State_98436_Desc = {
-    Text = "빨간색과 노란색의 조화로 이루어졌으며, 광기 폭발 후 해당 깨어남체가 <Energy:15>의 광기를 획득한다."
+    Text = "빨간색과 노란색의 조화로 이루어졌으며, 광기 폭발 후 해당 각성체가 <Energy:15>의 광기를 획득한다."
   },
   State_98436_Name = {
     Text = "<ExclamationPointColour:이상·오렌지>"
@@ -19820,30 +19917,30 @@ local Text_State = readonly({
     Text = "<GreenWord:이상·그린>"
   },
   State_98440_Desc = {
-    Text = "빨간색과 파란색의 조화로 이루어졌으며, 능동 피해를 1회 줄 때마다 <Block:[DescArg1]>의 실타래드를 획득한다."
+    Text = "빨간색과 파란색의 조화로 이루어졌으며, 능동 피해를 1회 줄 때마다 <Block:[DescArg1]>의 실드를 획득한다."
   },
   State_98440_Name = {
     Text = "<PurpleKeyWord:이상·퍼플>"
   },
   State_98441_Desc = {
-    Text = "빨간색과 노란색의 조화로 이루어졌으며, 광기 폭발 후 해당 깨어남체가 <Energy:15>의 광기를 획득한다."
+    Text = "빨간색과 노란색의 조화로 이루어졌으며, 광기 폭발 후 해당 각성체가 <Energy:15>의 광기를 획득한다."
   },
   State_98441_Name = {
     Text = "<ExclamationPointColour:이상·오렌지>"
   },
   State_98444_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체의 명령 카드 5장을 사용한 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]%>의 임시 치명타율을 획득한다. 이 효과는 매 턴 1회만 발동된다."
+    Text = "팀 유일: 장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체의 명령 카드 5장을 사용한 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]%>의 임시 치명타율을 획득한다. 이 효과는 매 턴 1회만 발동된다."
   },
   State_98444_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 깨어남체의 명령 카드 5장을 사용한 후, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg2]%>의 임시 치명타율을 획득한다. 이 효과는 매 턴 1회만 발동된다(현재 사용한 장수: [DescArg1]/5장)."
+    Text = "장착한 각성체가 주는 기본 피해가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 장착한 각성체의 명령 카드 5장을 사용한 후, 장착한 각성체가 <WeaponEffect_Num:[StateArg2]%>의 임시 치명타율을 획득한다. 이 효과는 매 턴 1회만 발동된다(현재 사용한 장수: [DescArg1]/5장)."
   },
-  State_98466_Name = {
+  State_98466_Desc = {
     Text = "<HuoyanKeywords1:활염 1>"
   },
-  State_98468_Name = {
+  State_98468_Desc = {
     Text = "<HuoyanKeywords3:활염 3>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:활염 2>"
   },
   State_98474_Desc = {
@@ -19854,25 +19951,25 @@ local Text_State = readonly({
     Text = "잊혀진 고난의 바다"
   },
   State_98485_Desc = {
-    Text = "이 카드가 주는 실타래드와 광기가 [DescArg2]% 증가하며, 최종 피해와 힘이 [DescArg1]% 증가하고, 「유지」를 획득한다. 사용 후 모든 「활염」을 소모하고 1스택의 「활염」을 손에 있는 다른 케티구라의 명령 카드 1장으로 전이한다."
+    Text = "이 카드가 주는 실드와 광기가 [DescArg2]% 증가하며, 최종 피해와 힘이 [DescArg1]% 증가하고, 「유지」를 획득한다. 사용 후 모든 「활염」을 소모하고 1스택의 「활염」을 손에 있는 다른 케티구라의 명령 카드 1장으로 전이한다."
   },
   State_98485_Name = {
     Text = "<HuoyanKeywords2:활염 2>"
   },
   State_98486_Desc = {
-    Text = "이 카드가 주는 실타래드와 광기가 [DescArg2]% 증가하며, 최종 피해와 힘이 [DescArg1]% 증가하고, 「유지」를 획득한다. 사용 후 모든 「활염」을 소모하고 1스택의 「활염」을 손에 있는 다른 케티구라의 명령 카드 1장으로 전이한다."
+    Text = "이 카드가 주는 실드와 광기가 [DescArg2]% 증가하며, 최종 피해와 힘이 [DescArg1]% 증가하고, 「유지」를 획득한다. 사용 후 모든 「활염」을 소모하고 1스택의 「활염」을 손에 있는 다른 케티구라의 명령 카드 1장으로 전이한다."
   },
   State_98486_Name = {
     Text = "<HuoyanKeywords3:활염 3>"
   },
   State_98487_Desc = {
-    Text = "이 카드가 주는 실타래드와 광기가 [DescArg2]% 증가하며, 최종 피해와 힘이 [DescArg1]% 증가하고, 「유지」를 획득한다. 사용 후 모든 「활염」을 소모하고 1스택의 「활염」을 손에 있는 다른 케티구라의 명령 카드 1장으로 전이한다."
+    Text = "이 카드가 주는 실드와 광기가 [DescArg2]% 증가하며, 최종 피해와 힘이 [DescArg1]% 증가하고, 「유지」를 획득한다. 사용 후 모든 「활염」을 소모하고 1스택의 「활염」을 손에 있는 다른 케티구라의 명령 카드 1장으로 전이한다."
   },
   State_98487_Name = {
     Text = "<HuoyanKeywords1:활염 1>"
   },
   State_98488_Desc = {
-    Text = "「활염」 1스택당 카드가 주는 최종 피해, 실타래드, 광기, 힘이 30% 증가하며, 최대 3스택까지 중첩된다. 「활염」을 보유한 카드는 「유지」를 획득하며, 사용 후 모든 「활염」을 소모하고 1스택의 「활염」을 손에 있는 다른 케티구라의 명령 카드 1장으로 전이한다."
+    Text = "「활염」 1스택당 카드가 주는 최종 피해, 실드, 광기, 힘이 30% 증가하며, 최대 3스택까지 중첩된다. 「활염」을 보유한 카드는 「유지」를 획득하며, 사용 후 모든 「활염」을 소모하고 1스택의 「활염」을 손에 있는 다른 케티구라의 명령 카드 1장으로 전이한다."
   },
   State_98488_Name = {
     Text = "<HuoyanKeywords:활염>"
@@ -19908,7 +20005,7 @@ local Text_State = readonly({
     Text = "전투 시작 시 [Arg1]%의 강효를 획득한다. 매 턴 최초로 중독을 부여한 후, [Arg2]장의 카드를 드로우한다."
   },
   State_98556_Desc = {
-    Text = "모든 깨어남체의 HP 회복과 실타래드의 기본 효과가 [Arg1]% 증가한다."
+    Text = "모든 각성체의 HP 회복과 실드의 기본 효과가 [Arg1]% 증가한다."
   },
   State_98557_Desc = {
     Text = "「배아」 1개를 생성할 때마다 [Arg1]의 핏빛 용광로를 획득한다. 매 턴 최대 3회 발동된다."
@@ -19917,7 +20014,7 @@ local Text_State = readonly({
     Text = "카드를 1장 드로우하거나 버릴 때마다 [Arg1]의 임시 힘을 획득하며, 최대 [Arg2]의 임시 힘을 획득할 수 있다."
   },
   State_98560_Desc = {
-    Text = "모든 깨어남체가 주는 기본 피해가 [Arg1]% 증가한다. 광기 폭발을 발동하기 전, 발동한 깨어남체가 주는 기본 피해가 임시로 [Arg2]% 증가한다."
+    Text = "모든 각성체가 주는 기본 피해가 [Arg1]% 증가한다. 광기 폭발을 발동하기 전, 발동한 각성체가 주는 기본 피해가 임시로 [Arg2]% 증가한다."
   },
   State_98561_Desc = {
     Text = "턴 시작 시, HP가 50% 미만일 경우 임시 피해 증폭이 [Arg1]% 증가한다. HP가 25% 미만일 경우, 추가로 [Arg2]장의 카드를 드로우하고 행동력을 [Arg2] 획득한다."
@@ -19932,10 +20029,10 @@ local Text_State = readonly({
     Text = "「광기 폭발」로 [Arg1]의 은열쇠 에너지를 획득한다. 매 턴 최대 3회 발동된다."
   },
   State_98565_Desc = {
-    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 깨어남체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
+    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 각성체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
   },
   State_98567_Desc = {
-    Text = "턴 종료 전, 손에 있는 각 명령 카드의 소속 깨어남체가 [Arg1]의 광기를 획득한다."
+    Text = "턴 종료 전, 손에 있는 각 명령 카드의 소속 각성체가 [Arg1]의 광기를 획득한다."
   },
   State_98568_Desc = {
     Text = "전투 시작 시 피해 강효가 [Arg1]% 증가한다. 능동 피해를 입힌 후 모든 적에게 [Arg2]의 중독을 부여하며, 매 턴 최대 5회 추가로 발동된다."
@@ -19944,13 +20041,13 @@ local Text_State = readonly({
     Text = "매 턴 최초의 「열쇠 지령」 발동 후, 모든 적에게 [Arg1]스택의 중독을 부여하고 [Arg2]스택의 반격을 획득한다."
   },
   State_98571_Desc = {
-    Text = "은열쇠 깨어남 사용 후 [Arg1]의 HP를 회복하고, [Arg2]의 은열쇠 에너지를 획득한다."
+    Text = "은열쇠 각성 사용 후 [Arg1]의 HP를 회복하고, [Arg2]의 은열쇠 에너지를 획득한다."
   },
   State_98571_Name = {
     Text = "여행용 양산"
   },
   State_98572_Desc = {
-    Text = "매 턴 두 번째로 「열쇠 지령」을 발동한 후, [Arg1]의 은열쇠 에너지를 획득하고, 모든 깨어남체가 [Arg2]의 광기를 획득한다."
+    Text = "매 턴 두 번째로 「열쇠 지령」을 발동한 후, [Arg1]의 은열쇠 에너지를 획득하고, 모든 각성체가 [Arg2]의 광기를 획득한다."
   },
   State_98575_Desc = {
     Text = "전투 시작 시 피해 강효가 [Arg1]% 증가한다. 능동 피해를 입힌 후 모든 적에게 [Arg2]의 중독을 부여하며, 매 턴 최대 5회 추가로 발동된다."
@@ -19959,28 +20056,28 @@ local Text_State = readonly({
     Text = "전투 시작 시 모든 적에게 [Arg1]스택의 허약과 취약을 부여한다. 「소멸」 후에도 이 효과가 발동되지만, 3턴의 재사용 대기 시간이 있다."
   },
   State_98577_Desc = {
-    Text = "모든 깨어남체가 주는 기본 피해가 [Arg1]% 증가한다. 광기 폭발을 발동하기 전, 발동한 깨어남체가 주는 기본 피해가 임시로 [Arg2]% 증가한다."
+    Text = "모든 각성체가 주는 기본 피해가 [Arg1]% 증가한다. 광기 폭발을 발동하기 전, 발동한 각성체가 주는 기본 피해가 임시로 [Arg2]% 증가한다."
   },
   State_98579_Desc = {
     Text = "턴 시작 시, HP가 50% 미만일 경우 임시 피해 증폭이 [Arg1]% 증가한다. HP가 25% 미만일 경우, 추가로 [Arg2]장의 카드를 드로우하고 행동력을 [Arg2] 획득한다."
   },
   State_98581_Desc = {
-    Text = "모든 깨어남체의 매 턴 최초 「명령 카드」는 [Arg1]의 은열쇠 에너지를 획득한다."
+    Text = "모든 각성체의 매 턴 최초 「명령 카드」는 [Arg1]의 은열쇠 에너지를 획득한다."
   },
   State_98582_Desc = {
     Text = "「광기 폭발」을 5회 발동한 후, 다음에 사용하는 [Arg1]장의 비파생 명령 카드가 추가로 1회 발동한다."
   },
   State_98583_Desc = {
-    Text = "모든 깨어남체의 매 턴 최초 「명령 카드」는 [Arg1]의 은열쇠 에너지를 획득한다."
+    Text = "모든 각성체의 매 턴 최초 「명령 카드」는 [Arg1]의 은열쇠 에너지를 획득한다."
   },
   State_98586_Desc = {
-    Text = "턴 시작 시, 광기 폭발을 발동하기에 광기가 부족한 모든 깨어남체가 [Arg1]의 광기를 획득한다."
+    Text = "턴 시작 시, 광기 폭발을 발동하기에 광기가 부족한 모든 각성체가 [Arg1]의 광기를 획득한다."
   },
   State_98587_Desc = {
     Text = "카드를 1장 드로우하거나 버릴 때마다 [Arg1]의 임시 힘을 획득하며, 최대 [Arg2]의 임시 힘을 획득할 수 있다."
   },
   State_98588_Desc = {
-    Text = "턴 종료 전, 손에 있는 각 명령 카드의 소속 깨어남체가 [Arg1]의 광기를 획득한다."
+    Text = "턴 종료 전, 손에 있는 각 명령 카드의 소속 각성체가 [Arg1]의 광기를 획득한다."
   },
   State_98589_Desc = {
     Text = "전투 시작 시 모든 적의 임시 힘을 [Arg1]만큼 잃게 한다. 「핏빛 용광로」를 사용할 때도 이 효과가 발동되지만, 3턴의 쿨다운이 있다."
@@ -19992,10 +20089,10 @@ local Text_State = readonly({
     Text = "매 턴 최초의 「열쇠 지령」 발동 후, 모든 적에게 [Arg1]스택의 중독을 부여하고 [Arg2]스택의 반격을 획득한다."
   },
   State_98596_Desc = {
-    Text = "매 턴 최초의 「열쇠 지령」 사용 후 소모한 은열쇠 에너지의 [Arg1]%를 반환한다."
+    Text = "턴마다 처음 사용하는 「열쇠 지령」은 소모한 은열쇠 에너지의 [Arg1]%를 반환한다."
   },
   State_98597_Desc = {
-    Text = "은열쇠 깨어남 사용 후 [Arg1]의 HP를 회복하고, [Arg2]의 은열쇠 에너지를 획득한다."
+    Text = "은열쇠 각성 사용 후 [Arg1]의 HP를 회복하고, [Arg2]의 은열쇠 에너지를 획득한다."
   },
   State_98597_Name = {
     Text = "여행용 양산+"
@@ -20016,16 +20113,16 @@ local Text_State = readonly({
     Text = "전투 시작 시 피해 증폭 +[Arg1]%를 획득합니다. 주동 또는 촉수 피해를 받은 후 반격 [Arg2]을 획득하며, 매 턴 최대 3회 발동합니다."
   },
   State_98606_Desc = {
-    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 깨어남체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
+    Text = "각 카드가 초차원으로 들어올 시, 드로우 덱에서 해당 카드 소속 각성체의 명령 카드를 [Arg1]장 드로우한다. 드로우할 수 없다면 동일한 양의 행동력을 획득한다. 매 턴 최대 2번 발동할 수 있다."
   },
   State_98607_Desc = {
     Text = "매 턴 최초의 「열쇠 지령」으로 모든 촉수가 적을 [Arg1]회 공격하며, 50%의 피해를 입힌다."
   },
   State_98608_Desc = {
-    Text = "전투 시작 시 [Arg1]%의 피해 강효를 획득한다. 다른 깨어남체의 명령 카드를 1장 사용할 때마다 추가로 15/30%의 임시 피해 강효를 획득한다."
+    Text = "전투 시작 시 [Arg1]%의 피해 강효를 획득한다. 다른 각성체의 명령 카드를 1장 사용할 때마다 추가로 15/30%의 임시 피해 강효를 획득한다."
   },
   State_98610_Desc = {
-    Text = "은열쇠 깨어남 사용 후 손에서 행동력 소모가 가장 높은 2/4장의 카드가 다음 사용 전까지 유지와 예비를 획득하고, 은열쇠 에너지 100/200을 획득한다."
+    Text = "은열쇠 각성 사용 후 손에서 행동력 소모가 가장 높은 2/4장의 카드가 다음 사용 전까지 유지와 예비를 획득하고, 은열쇠 에너지 100/200을 획득한다."
   },
   State_98611_Desc = {
     Text = "전투 시작 시 영역 숙련이 [Arg1] 증가한다. 홀수 턴 시작 시 카드 1장을 드로우하고, 짝수 턴 시작 시 행동력 1을 획득한다."
@@ -20034,16 +20131,16 @@ local Text_State = readonly({
     Text = "매 턴 최초의 「열쇠 지령」으로 임시 피해 강효가 [Arg1]% 증가한다. HP가 낮을수록 효과가 더 강력하다."
   },
   State_98613_Desc = {
-    Text = "전투 시작 시 [Arg1]%의 피해 강효를 획득한다. 다른 깨어남체의 명령 카드를 1장 사용할 때마다 추가로 15/30%의 임시 피해 강효를 획득한다."
+    Text = "전투 시작 시 [Arg1]%의 피해 강효를 획득한다. 다른 각성체의 명령 카드를 1장 사용할 때마다 추가로 15/30%의 임시 피해 강효를 획득한다."
   },
   State_98614_Desc = {
     Text = "「광기 폭발」을 5회 발동한 후, 다음에 사용하는 [Arg1]장의 비파생 명령 카드가 추가로 1회 발동한다."
   },
   State_98615_Desc = {
-    Text = "매 턴 최초의 「열쇠 지령」 사용 후 소모한 은열쇠 에너지의 [Arg1]%를 반환한다."
+    Text = "턴마다 처음 사용하는 「열쇠 지령」은 소모한 은열쇠 에너지의 [Arg1]%를 반환한다."
   },
   State_98616_Desc = {
-    Text = "모든 깨어남체의 HP 회복과 실타래드의 기본 효과가 [Arg1]% 증가한다."
+    Text = "모든 각성체의 HP 회복과 실드의 기본 효과가 [Arg1]% 증가한다."
   },
   State_98617_Desc = {
     Text = "능동 피해 또는 촉수 피해를 입힌 후, 대상이 이번 턴에 받는 촉수 피해가 [Arg1]% 증가한다. 매 턴 최대 20회 발동된다."
@@ -20055,7 +20152,7 @@ local Text_State = readonly({
     Text = "턴 종료 시 은열쇠 에너지가 가득 차 있다면, [Arg1]의 은열쇠 에너지를 소모하여 「은열쇠 서광」 1장을 손에 넣는다."
   },
   State_98623_Desc = {
-    Text = "턴 시작 시, 광기 폭발을 발동하기에 광기가 부족한 모든 깨어남체가 [Arg1]의 광기를 획득한다."
+    Text = "턴 시작 시, 광기 폭발을 발동하기에 광기가 부족한 모든 각성체가 [Arg1]의 광기를 획득한다."
   },
   State_98624_Desc = {
     Text = "전투 시작 시 및 죽음 저항 발동 후, [Arg1]의 은열쇠 에너지를 획득한다."
@@ -20073,13 +20170,19 @@ local Text_State = readonly({
     Text = "매 턴 최초의 「열쇠 지령」으로 모든 촉수가 적을 [Arg1]회 공격하며, 50%의 피해를 입힌다."
   },
   State_98629_Desc = {
-    Text = "매 턴 두 번째로 「열쇠 지령」을 발동한 후, [Arg1]의 은열쇠 에너지를 획득하고, 모든 깨어남체가 [Arg2]의 광기를 획득한다."
+    Text = "매 턴 두 번째로 「열쇠 지령」을 발동한 후, [Arg1]의 은열쇠 에너지를 획득하고, 모든 각성체가 [Arg2]의 광기를 획득한다."
   },
   State_98630_Desc = {
     Text = "전투 시작 시 및 죽음 저항 발동 후, [Arg1]의 은열쇠 에너지를 획득한다."
   },
   State_98632_Desc = {
     Text = "전투 시작 시 피해 증폭을 [Arg1]% 획득한다. 매 턴 첫 반격을 획득한 후, 행동력 1/2을 획득한다."
+  },
+  State_98685_Desc = {
+    Text = "카드는 버리기 단계에서 버린 카드 더미로 들어가지 않고, 손에 남아 있다."
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:보존>"
   },
   State_98686_Desc = {
     Text = "다음에 사용하는 [Layer]장의 비파생 명령 카드가 추가로 1회 발동한다."
@@ -20094,7 +20197,7 @@ local Text_State = readonly({
     Text = "거미 여인의 키스"
   },
   State_98742_Desc = {
-    Text = "부여하는 중독이 100% 증가하며, 매 턴 종료 시 <Block:[Block:DescArg1]>의 실타래드를 획득한다."
+    Text = "부여하는 중독이 100% 증가하며, 매 턴 종료 시 <Block:[Block:DescArg1]>의 실드를 획득한다."
   },
   State_98742_Name = {
     Text = "방황의 길"
@@ -20122,13 +20225,13 @@ local Text_State = readonly({
     Text = "구원의 성등"
   },
   State_98912_Desc = {
-    Text = "스택당 모든 깨어남체가 주는 실타래드와 HP 회복이 10% 감소한다."
+    Text = "스택당 모든 각성체가 주는 실드와 HP 회복이 10% 감소한다."
   },
   State_98912_Name = {
     Text = "<LostWay:로스트>"
   },
   State_98913_Desc = {
-    Text = "스택당 모든 깨어남체가 주는 실타래드와 HP 회복이 10% 감소한다."
+    Text = "스택당 모든 각성체가 주는 실드와 HP 회복이 10% 감소한다."
   },
   State_98913_Name = {Text = "로스트"},
   State_99007_Desc = {
@@ -20147,16 +20250,16 @@ local Text_State = readonly({
     Text = "갈망의 붓"
   },
   State_99055_Desc = {
-    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 장착한 깨어남체의 「스킬」 [StateArg1]장을 무작위로 손에 넣고, 해당 스킬의 행동력 소모를 0으로 만든다."
+    Text = "<PVPWeaponKeywords:명륜>: 「광기 폭발」 후 장착한 각성체의 「스킬」 [StateArg1]장을 무작위로 손에 넣고, 해당 스킬의 행동력 소모를 0으로 만든다."
   },
   State_99055_Name = {
-    Text = "사실타래주의 역설"
+    Text = "사실주의 역설"
   },
   State_99056_Desc = {
-    Text = "팀 유일: 열쇠 지령을 발동한 후, 장착한 깨어남체의 치명타율이 임시로 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "팀 유일: 열쇠 지령을 발동한 후, 장착한 각성체의 치명타율이 임시로 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_99056_WeaponDesc = {
-    Text = "열쇠 지령을 발동한 후, 장착한 깨어남체의 치명타율이 임시로 <WeaponEffect_Num:[StateArg1]%> 증가한다."
+    Text = "열쇠 지령을 발동한 후, 장착한 각성체의 치명타율이 임시로 <WeaponEffect_Num:[StateArg1]%> 증가한다."
   },
   State_99134_Desc = {
     Text = "「화가」가 그림을 그리는 데 사용되는 염료로, 스킬 효과를 강화할 수 있다. 최대 10스택까지 가능하다."
@@ -20168,32 +20271,32 @@ local Text_State = readonly({
     Text = "상태 장식품 비상"
   },
   State_99237_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 10% 증가한다. 장착한 깨어남체의 피해 강효가 20%를 초과할 경우, 기본 피해가 추가로 10% 증가한다."
+    Text = "장착한 각성체가 주는 기본 피해가 10% 증가한다. 장착한 각성체의 피해 강효가 20%를 초과할 경우, 기본 피해가 추가로 10% 증가한다."
   },
   State_99238_Name = {
     Text = "상태@장식품 부식질"
   },
   State_99238_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 10% 증가한다. 장착한 깨어남체의 피해 강효가 20%를 초과할 경우, 기본 피해가 추가로 10% 증가한다."
+    Text = "장착한 각성체가 주는 기본 피해가 10% 증가한다. 장착한 각성체의 피해 강효가 20%를 초과할 경우, 기본 피해가 추가로 10% 증가한다."
   },
   State_99239_Name = {
     Text = "상태 장식품 스틱스"
   },
   State_99239_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 기본 피해가 10% 증가한다. 장착한 깨어남체의 피해 강효가 20%를 초과할 경우, 기본 피해가 추가로 10% 증가한다."
+    Text = "장착한 각성체가 주는 기본 피해가 10% 증가한다. 장착한 각성체의 피해 강효가 20%를 초과할 경우, 기본 피해가 추가로 10% 증가한다."
   },
   State_99258_Desc = {
-    Text = "팀 유일: 매 턴 2번째 열쇠 지령을 발동한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 장착한 깨어남체의 명령 카드 1장을 드로우한다. 매 턴 3번째 장착한 깨어남체의 명령 카드를 사용한 후, <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다."
+    Text = "팀 유일: 매 턴 2번째 열쇠 지령을 발동한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 장착한 각성체의 명령 카드 1장을 드로우한다. 매 턴 3번째 장착한 각성체의 명령 카드를 사용한 후, <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다."
   },
   State_99258_WeaponDesc = {
-    Text = "매 턴 2번째 열쇠 지령을 발동한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 장착한 깨어남체의 명령 카드 1장을 드로우한다. 매 턴 3번째 장착한 깨어남체의 명령 카드를 사용한 후, <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다."
+    Text = "매 턴 2번째 열쇠 지령을 발동한 후, <WeaponEffect_Num:[StateArg1]%> 확률로 장착한 각성체의 명령 카드 1장을 드로우한다. 매 턴 3번째 장착한 각성체의 명령 카드를 사용한 후, <WeaponEffect_Num:[StateArg2]>의 은열쇠 에너지를 획득한다."
   },
   State_99294_Desc = {
-    Text = "모든 깨어남체가 획득하는 광기가 [DescArg1]% 증가하며, 턴 종료 시의 행동력과 명령 카드는 다음 턴까지 유지된다. 화려한 장편의 광기 획득량이 증가한다."
+    Text = "모든 각성체가 획득하는 광기가 [DescArg1]% 증가하며, 턴 종료 시의 행동력과 명령 카드는 다음 턴까지 유지된다. 화려한 장편의 광기 획득량이 증가한다."
   },
   State_99294_Name = {Text = "「희」"},
   State_99295_Desc = {
-    Text = "모든 깨어남체가 획득하는 광기가 [StateArg1]% 증가하며, 턴 종료 시의 행동력과 명령 카드는 다음 턴까지 유지된다. 분화 장편의 광기 획득량이 증가한다."
+    Text = "모든 각성체가 획득하는 광기가 [StateArg1]% 증가하며, 턴 종료 시의 행동력과 명령 카드는 다음 턴까지 유지된다. 분화 장편의 광기 획득량이 증가한다."
   },
   State_99295_Name = {Text = "「희」"},
   State_99336_Desc = {
@@ -20206,23 +20309,23 @@ local Text_State = readonly({
     Text = "장식품 소녀의 번데기"
   },
   State_99533_WeaponDesc = {
-    Text = "전투 시작 후, 장착한 깨어남체의 직업이 혼돈일 경우 공격력이 25% 증가한다."
+    Text = "전투 시작 후, 장착한 각성체의 직업이 혼돈일 경우 공격력이 25% 증가한다."
   },
   State_99534_Name = {
     Text = "달콤한 민달팽이"
   },
   State_99534_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 실타래드와 HP 회복이 6% 증가한다. 장착한 깨어남체의 영역 숙련이 50을 초과할 경우, 실타래드와 HP 회복이 추가로 6% 증가한다."
+    Text = "장착한 각성체가 주는 실드와 HP 회복이 6% 증가한다. 장착한 각성체의 영역 숙련이 50을 초과할 경우, 실드와 HP 회복이 추가로 6% 증가한다."
   },
   State_99640_Desc = {
-    Text = "현재 「창의」가 10스택일 경우, 픽맨이 광기 폭발을 발동한 후 모든 창의를 소모하여, 모든 깨어남체가 광기 15를 획득하고 「광상」 1스택을 획득한다. 창의의 최대치는 10스택이며, 다음 전투로 이월된다."
+    Text = "현재 「창의」가 10스택일 경우, 픽맨이 광기 폭발을 발동한 후 모든 창의를 소모하여, 모든 각성체가 광기 15를 획득하고 「광상」 1스택을 획득한다. 창의의 최대치는 10스택이며, 다음 전투로 이월된다."
   },
   State_99640_Name = {Text = "창의"},
   State_99723_Desc = {
-    Text = "팀 유일: 장착한 깨어남체가 주는 광기 및 힘 획득 효과가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 광기 폭발을 발동한 후, 이번 턴에 다음으로 발동하는 다른 깨어남체의 광기 폭발 최종 피해, 실타래드, HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 이번 광기 폭발이 「포식」을 발동했다면, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "팀 유일: 장착한 각성체가 주는 광기 및 힘 획득 효과가 <WeaponEffect_Num:[StateArg1]%> 증가한다. 광기 폭발을 발동한 후, 이번 턴에 다음으로 발동하는 다른 각성체의 광기 폭발 최종 피해, 실드, HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 이번 광기 폭발이 「포식」을 발동했다면, 장착한 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   },
   State_99723_WeaponDesc = {
-    Text = "장착한 깨어남체가 주는 광기 및 힘이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 광기 폭발을 발동한 후, 이번 턴에 다음으로 발동하는 다른 깨어남체의 광기 폭발 최종 피해, 실타래드, HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 이번 광기 폭발이 「포식」을 발동했다면, 장착한 깨어남체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
+    Text = "장착한 각성체가 주는 광기 및 힘이 <WeaponEffect_Num:[StateArg1]%> 증가한다. 광기 폭발을 발동한 후, 이번 턴에 다음으로 발동하는 다른 각성체의 광기 폭발 최종 피해, 실드, HP 회복이 <WeaponEffect_Num:[StateArg2]%> 증가한다. 이번 광기 폭발이 「포식」을 발동했다면, 장착한 각성체가 <WeaponEffect_Num:[StateArg3]>의 광기를 획득한다."
   }
 })
 return Text_State

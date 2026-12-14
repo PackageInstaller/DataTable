@@ -27,8 +27,7 @@ end
 
 function UIBattlePopupKeeperSkillTip:BindRole()
   self.binder:BindToImage(self.ui.Icon_Awaker, function()
-    do return GenderDataUtils.GetBattleMainHeadRes end
-    return GenderDataUtils.GetBattleMainHeadRes, self.roleInfo.gender
+    return GenderDataUtils.GetBattleMainHeadRes(self.roleInfo.gender)
   end)
   self.binder:BindToText(self.ui.Text_Awaker_Name, function()
     return self.roleInfo.name
@@ -37,34 +36,28 @@ end
 
 function UIBattlePopupKeeperSkillTip:_GetKeeperSkillArgs()
   if self.roleInfo.GetKeeperSkillArgs then
-    do return end
-    return self.roleInfo.GetKeeperSkillArgs
+    return self.roleInfo.GetKeeperSkillArgs()
   end
   return self.roleInfo.keeperSkillArgs
 end
 
 function UIBattlePopupKeeperSkillTip:BindKeeperSkill()
   self.binder:BindToImage(self.ui.Image_Icon, function()
-    do return KeeperSkillUtils.GetSkillIcon, self.roleInfo.GetKeeperSkillId() end
-    return KeeperSkillUtils.GetSkillIcon, self.roleInfo.GetKeeperSkillId()
+    return KeeperSkillUtils.GetSkillIcon(self.roleInfo.GetKeeperSkillId())
   end)
   self.binder:BindToText(self.ui.Text_Skill_Name, function()
-    do return KeeperSkillUtils.GetSkillName, self.roleInfo.GetKeeperSkillId() end
-    return KeeperSkillUtils.GetSkillName, self.roleInfo.GetKeeperSkillId()
+    return KeeperSkillUtils.GetSkillName(self.roleInfo.GetKeeperSkillId())
   end)
   self.binder:BindToText(self.ui.Text_Skill_Desc, function()
-    do return KeeperSkillUtils.GetKeeperSkillDesc, self.roleInfo.GetKeeperSkillId(), self:_GetKeeperSkillArgs() end
-    return KeeperSkillUtils.GetKeeperSkillDesc, self.roleInfo.GetKeeperSkillId(), self:_GetKeeperSkillArgs()
+    return KeeperSkillUtils.GetKeeperSkillDesc(self.roleInfo.GetKeeperSkillId(), self:_GetKeeperSkillArgs())
   end, nil, nil, {banKeywordBtn = true})
   self.binder:BindToText(self.ui.Text_Maniac, function()
-    do return self.GetSkillManiacDesc end
-    return self.GetSkillManiacDesc, self
+    return self:GetSkillManiacDesc()
   end)
   self.ui.Text_Maniac:SetActive(Utils.IsLangChinese())
   self.binder:SetText(self.ui.Text_Skill2_EN, LT.Textf("KeeperSkillEnergy", ""))
   self.binder:BindToText(self.ui.Text_Maniac_EN, function()
-    do return self.GetSkillManiacDesc end
-    return self.GetSkillManiacDesc, self
+    return self:GetSkillManiacDesc()
   end)
   self.ui.Text_Skill2_EN:SetActive(not Utils.IsLangChinese())
 end
@@ -87,12 +80,10 @@ function UIBattlePopupKeeperSkillTip:GetSkillManiacDesc()
     max_keeper_energy = CopyAwakerDataUtils.GetAwakerAttrs(0, "max_keeper_energy") or 0
   end
   if 0 == keeper_energy_cost_per then
-    do return StrUtils.ParseEmojiNumber, num end
-    return StrUtils.ParseEmojiNumber, num, "Number2", nil, nil, nil, nil
+    return StrUtils.ParseEmojiNumber(num, "Number2")
   else
     local maxValue = math.floor(max_keeper_energy * (1 + keeper_energy_cost_per / 100))
-    do return string.format, "%s<size=38>/</size> %s", StrUtils.ParseEmojiNumber(num, "Number2"), StrUtils.ParseEmojiNumber(maxValue, "Number2") end
-    return string.format, "%s<size=38>/</size> %s", StrUtils.ParseEmojiNumber(num, "Number2"), StrUtils.ParseEmojiNumber(maxValue, "Number2")
+    return string.format("%s<size=38>/</size> %s", StrUtils.ParseEmojiNumber(num, "Number2"), StrUtils.ParseEmojiNumber(maxValue, "Number2"))
   end
 end
 
@@ -124,12 +115,10 @@ function UIBattlePopupKeeperSkillTip:BindReviveItem()
   }
   self.binder:BindComponent(CommonIconItemType2(self.ui.UI_Common_Item_WuPin_Type2, itemData))
   self.binder:BindToText(self.ui.Text_Name, function()
-    do return ItemDataUtils.GetItemName end
-    return ItemDataUtils.GetItemName, reviveItemId
+    return ItemDataUtils.GetItemName(reviveItemId)
   end)
   self.binder:BindToText(self.ui.Text_Content, function()
-    do return LT.Text end
-    return LT.Text, "ResurrectionCoinSkillDescription"
+    return LT.Text("ResurrectionCoinSkillDescription")
   end)
 end
 
@@ -163,22 +152,19 @@ function UIBattlePopupKeeperSkillTip:BindSomeAwakerAttrs()
         local final_add = bg.battleDataCenter:GetPlayerRoleProperty(BP.occupation_master_final_add) or 0
         return value * (1 + final_add / 100)
       else
-        do return CopyAwakerDataUtils.GetAwakerAttrs, 0 end
-        return CopyAwakerDataUtils.GetAwakerAttrs, 0, bc.RoleProperty.occupation_master, BP.occupation_master_final_add
+        return CopyAwakerDataUtils.GetAwakerAttrs(0, bc.RoleProperty.occupation_master)
       end
     end,
     [bc.RoleProperty.blackcoin_upgrade_per] = function()
       if bg.battleDataCenter then
-        do return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter end
-        return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter, BP.blackcoin_upgrade_per
+        return bg.battleDataCenter:GetPlayerRoleProperty(BP.blackcoin_upgrade_per)
       else
         return stageData.role.blackcoin_upgrade_per or 0
       end
     end,
     [bc.RoleProperty.basic_damage_per] = function()
       if bg.battleDataCenter then
-        do return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter end
-        return bg.battleDataCenter.GetPlayerRoleProperty, bg.battleDataCenter, BP.basic_damage_per
+        return bg.battleDataCenter:GetPlayerRoleProperty(BP.basic_damage_per)
       else
         return stageData.role.basic_damage_per or 0
       end
@@ -197,12 +183,10 @@ function UIBattlePopupKeeperSkillTip:BindSomeAwakerAttrs()
         coffPlus = stageData.role.death_resist_coefficient_plus or 0
         deathResistCoff = 1 - (cfgCoff - coffPlus / 100)
       end
-      do return math.ceil end
-      return math.ceil, deathResist * deathResistCoff ^ deathResistTimes, BP.death_resist_coefficient_plus
+      return math.ceil(deathResist * deathResistCoff ^ deathResistTimes)
     end,
     [bc.RoleProperty.AccountLvBattleCurve] = function()
-      do return AttrUtils.GetAwakersAccountLvBattleCurve, awakerTidList, awakerLevelDict end
-      return AttrUtils.GetAwakersAccountLvBattleCurve, awakerTidList, awakerLevelDict, playerLevel
+      return AttrUtils.GetAwakersAccountLvBattleCurve(awakerTidList, awakerLevelDict, playerLevel)
     end
   }
   local datalist = AwakerDataUtils.Process2ShowAttrs(attrs)
@@ -213,8 +197,7 @@ function UIBattlePopupKeeperSkillTip:BindSomeAwakerAttrs()
       getAttrValue = function()
         local getter = attrValueGetter[data.attrName]
         if getter then
-          do return end
-          return getter
+          return getter()
         else
           return 0
         end

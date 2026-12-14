@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "Mirage Céleste"
   },
+  MapNodeType_151501_Desc = {
+    Text = "La clé d'argent t'a guidé ici, résonne avec ce qui existe en ce lieu"
+  },
+  MapNodeType_151501_Name = {
+    Text = "Mirage Céleste"
+  },
   MapNodeType_18391_Desc = {
     Text = "Danger ou opportunité, à toi de choisir"
   },

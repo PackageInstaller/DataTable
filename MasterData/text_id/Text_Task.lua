@@ -1735,7 +1735,7 @@ Kamu harus berusaha sepenuhnya agar mereka tidak ketinggalan.]]
     Text = "Menyelesaikan tahap"
   },
   Task_10472_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan 2 \"Demi Nama Patung Lilin\""
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   Task_10473_CompleteCondDesc = {
     Text = "Total Level Tugas>={s1}"
@@ -1967,13 +1967,13 @@ Mereka bergulir dalam ketakutan yang tak mereka sadari.
     Text = "Membuka cakrawala baru"
   },
   Task_10514_Desc = {
-    Text = "Jumlah Kartu jenis X saat menyelesaikan level kurang dari atau sama dengan 3"
+    Text = "Jumlah kartu Jenis X kurang dari atau sama dengan 3 saat menyelesaikan tahap"
   },
   Task_10514_Name = {
     Text = "Garis Depan Kekebalan"
   },
   Task_10515_Desc = {
-    Text = "Jumlah Kartu jenis X lebih besar atau sama dengan 3 saat menyelesaikan level"
+    Text = "Jumlah kartu Jenis X lebih dari atau sama dengan 3 saat menyelesaikan tahap"
   },
   Task_10515_Name = {
     Text = "Pemberitahuan Kondisi Kritis"
@@ -2015,7 +2015,7 @@ Mereka bergulir dalam ketakutan yang tak mereka sadari.
   },
   Task_10523_Name = {Text = "Misi 2"},
   Task_10524_Desc = {
-    Text = "Selesaikan Acara Utama Penyelidikan·Keras 1-8"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\" pada tingkat Keras"
   },
   Task_10524_Name = {Text = "Misi 3"},
   Task_10525_Desc = {
@@ -2109,7 +2109,7 @@ Angkat kuas Anda, seni tidak memerlukan persiapan apa pun.]]
     Text = "Tahap Kedua"
   },
   Task_10540_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 1 \"Rahasia Timur\" kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\" pada tingkat Keras"
   },
   Task_10544_Desc = {
     Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
@@ -3842,7 +3842,7 @@ Konon, Mythag didirikan oleh sekelompok alkemis terasing yang ambisinya jauh leb
     Text = "Penguasa Ultra-Dimensi V"
   },
   Task_10880_Desc = {
-    Text = "Selesaikan Acara Utama Penyelidikan·Keras 2-11"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\" pada tingkat Keras"
   },
   Task_10880_Name = {Text = "Misi 3"},
   Task_10881_Desc = {
@@ -4213,7 +4213,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Sisa Hidup  <size=20><color=#747474>Setiap 1% Hidup yang tersisa saat menyelesaikan memberikan 1 poin, maksimal 100 poin</color></size>"
   },
   Task_10953_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan Bab 2 \"Demi Nama Patung Lilin\" Kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\" pada tingkat Keras"
   },
   Task_10954_Desc = {
     Text = "\"Menenangkan\"anak-anak yang marah"
@@ -4327,7 +4327,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Penyelidikan Acara 1-13 telah dibuka"
   },
   Task_10976_Desc = {
-    Text = "Selesaikan Acara Utama Penyelidikan·Keras 4-12"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\" pada tingkat Keras"
   },
   Task_10976_Name = {Text = "Misi 3"},
   Task_10977_Desc = {
@@ -5226,7 +5226,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Segar dan berenergi"
   },
   Task_11156_Desc = {
-    Text = "Selesaikan bab utama penyelidikan 1 \"Rahasia Timur\""
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\""
   },
   Task_11157_Desc = {
     Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
@@ -5816,7 +5816,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Keruntuhan Surga"
   },
   Task_120504_Desc = {
-    Text = "Menyelesaikan bab 4 bagian Bintang 4-6"
+    Text = "Selesaikan Bagian 2 4-6 dalam Operasi Investigasi"
   },
   Task_120505_Desc = {
     Text = "Selesaikan acara penyelidikan \"Taman\" dalam kesulitan tinggi"
@@ -5840,7 +5840,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_120509_Desc = {
-    Text = "Menyelesaikan bab 4 bagian Bintang \"Surga\" dengan kesulita"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\" pada tingkat kesulitan Keras"
   },
   Task_120510_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
@@ -5849,7 +5849,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_120512_Desc = {
-    Text = "Menyelesaikan bab 4 bagian Bintang 4-6"
+    Text = "Selesaikan Bagian 2 4-6 dalam Operasi Investigasi"
   },
   Task_120514_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
@@ -5858,16 +5858,16 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_120516_Desc = {
-    Text = "Menyelesaikan bab 4 bagian Bintang tingkat kesulitan 4-5"
+    Text = "Selesaikan 5 level pertama Bab 4 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_120517_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_120518_Desc = {
-    Text = "Menyelesaikan bab 4 bagian Bintang tingkat kesulitan 4-5"
+    Text = "Selesaikan 5 level pertama Bab 4 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_120519_Desc = {
-    Text = "Menyelesaikan bab 4 bagian Bintang \"Surga\""
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   Task_120520_Desc = {
     Text = "Dalam penyelidikan acara \"@1@2\", terjadi resonansi sebanyak 7 kali."
@@ -5879,7 +5879,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Gema Khayalan IV"
   },
   Task_120521_Desc = {
-    Text = "Menyelesaikan bab 4 bagian Bintang \"Surga\" dengan kesulita"
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\" pada tingkat kesulitan Keras"
   },
   Task_120522_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
@@ -5894,7 +5894,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Gema Khayalan II"
   },
   Task_120524_Desc = {
-    Text = "Menyelesaikan bab 4 bagian Bintang \"Surga\""
+    Text = "Selesaikan Operasi Bagian 2 Bab 4 \"Taman Hiburan\""
   },
   Task_120535_Desc = {
     Text = "Selesaikan Bab 4 Penghapusan \"Di Tempat Sunyi\""
@@ -6479,7 +6479,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Lulus dengan sempurna"
   },
   Task_121843_Desc = {
-    Text = "Menderita semua kutukan dari Simbol Suci dan mengalahkan \"Proyeksi Surga\" dalam 15 ronde."
+    Text = "Tanggung semua kutukan patung suci, dan kalahkan \"Proyeksi Taman Hiburan\" dalam 15 putaran."
   },
   Task_121843_Name = {
     Text = "Kehancuran Surga·Tersembunyi"
@@ -6605,10 +6605,10 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Gunakan Pembangun Alam Kekacauan untuk memenangkan \"Diri yang Hilang\"sebanyak 2 kali"
   },
   Task_122411_Desc = {
-    Text = "Saat bertarung dengan 1/2 Awakener yang diperkuat, dapatkan 250 / 500 poin. (Saat ini bertarung: {s1})"
+    Text = "Saat menggunakan 1/2 Awakener Memperkuat dalam pertempuran, dapatkan 250 / 500 poin. (Saat ini bertempur: {s1})"
   },
   Task_122411_Name = {
-    Text = "Panggilan Jurang<size=20><color=#747474>Saat bertarung dengan 1/2 Awakener yang diperkuat, dapatkan 250 / 500 poin </color></size>"
+    Text = "Panggilan Jurang<size=20><color=#747474>Saat menggunakan 1/2 Awakener Memperkuat dalam pertempuran, dapatkan 250 / 500 poin </color></size>"
   },
   Task_122584_Name = {
     Text = "Kalahkan semua bos"
@@ -7203,13 +7203,13 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Selesaikan \"Pembalikan, Pembalikan\" di sembarang tingkat kesulitan"
   },
   Task_126385_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang ke-5 \"Teater Merajut Hidup\" tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   Task_126386_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang ke-5 \"Teater Merajut Hidup\" tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\" pada tingkat kesulitan Keras"
   },
   Task_126387_Desc = {
-    Text = "Selesaikan Bab Bintang Bab 5 5-7"
+    Text = "Selesaikan Bagian 2 5-7 dalam Operasi Investigasi"
   },
   Task_126388_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
@@ -7230,22 +7230,22 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_126395_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang ke-5 \"Teater Merajut Hidup\""
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   Task_126396_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_126397_Desc = {
-    Text = "Selesaikan Bab Bintang Bab 5 5-6 tingkat kesulitan Sulit"
+    Text = "Selesaikan 6 level pertama Bab 5 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_126398_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_126399_Desc = {
-    Text = "Selesaikan Bab Bintang Bab 5 5-6 tingkat kesulitan Sulit"
+    Text = "Selesaikan 6 level pertama Bab 5 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_126400_Desc = {
-    Text = "Selesaikan Bab Bintang Bab 5 5-7"
+    Text = "Selesaikan Bagian 2 5-7 dalam Operasi Investigasi"
   },
   Task_126401_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
@@ -7254,7 +7254,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_126403_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang ke-5 \"Teater Merajut Hidup\""
+    Text = "Selesaikan Operasi Bagian 2 Bab 5 \"Teater Penenun Takdir\""
   },
   Task_126493_Desc = {
     Text = "Koleksi Negara KunoVII"
@@ -7604,15 +7604,6 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   Task_130213_Desc = {
     Text = "Menang 2 kali di \"Kelahiran Baru yang Terbalik\" menggunakan Awakened Body Ranah Chaos"
   },
-  Task_130412_Desc = {
-    Text = "Mencerahkan 2 saat mendapatkan Genesis Ogier"
-  },
-  Task_130412_Name = {
-    Text = "Mencerahkan 2 saat mendapatkan Genesis Ogier"
-  },
-  Task_130412_UnlockCondDesc = {
-    Text = "Aktivitas@Pembangun Genesis Ogier Mencerahkan Paket 2 Aktivitas"
-  },
   Task_130413_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
@@ -7634,58 +7625,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   Task_130416_UnlockCondDesc = {
     Text = "Aktivitas@Bangun Pembangun Saye Mencerahkan Paket 2 Aktivitas"
   },
-  Task_130417_Desc = {
-    Text = "Mencerahkan Satogua saat memperoleh 2"
-  },
-  Task_130417_Name = {
-    Text = "Mencerahkan Satogua saat memperoleh 2"
-  },
-  Task_130417_UnlockCondDesc = {
-    Text = "Aktivitas@Paket Hadiah Pembangun Satogua Mencerahkan 2 Aktivitas"
-  },
-  Task_130418_Desc = {
-    Text = "Mendapatkan Satogua saat Mencerahkan 6"
-  },
-  Task_130418_Name = {
-    Text = "Mendapatkan Satogua saat Mencerahkan 6"
-  },
-  Task_130418_UnlockCondDesc = {
-    Text = "Aktivitas@Paket Hadiah Pembangun Satogua Mencerahkan 2 Aktivitas"
-  },
-  Task_130420_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_130421_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
   Task_130424_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_130425_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_130427_Desc = {
-    Text = "Mencerahkan 6 saat mendapatkan Ogier Genesis"
-  },
-  Task_130427_Name = {
-    Text = "Mencerahkan 6 saat mendapatkan Ogier Genesis"
-  },
-  Task_130427_UnlockCondDesc = {
-    Text = "Aktivitas@Pembangun Genesis Ogier Mencerahkan Paket 2 Aktivitas"
-  },
-  Task_130429_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_130440_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_130441_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_130442_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_130446_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_130447_UnlockCondDesc = {
@@ -7693,12 +7633,6 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   },
   Task_130448_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_130459_Desc = {
-    Text = "Tingkat afinitas Genesis Ogier mencapai level 10"
-  },
-  Task_130460_Desc = {
-    Text = "Affiniti Satogua mencapai Level 10"
   },
   Task_130461_Desc = {
     Text = "Affiniti Saya mencapai level 10"
@@ -8785,14 +8719,8 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   Task_134125_Desc = {
     Text = "Saya mencapai Pendalaman Persona 12"
   },
-  Task_134126_Desc = {
-    Text = "Tsathoggua mencapai Pendalaman Persona 12"
-  },
   Task_134127_Desc = {
     Text = "Taiyisi mencapai Pendalaman Persona 12"
-  },
-  Task_134128_Desc = {
-    Text = "Origin Sleeping Lord mencapai Pendalaman Persona 12"
   },
   Task_134129_Desc = {
     Text = "Shilo mencapai Pendalaman Persona 12"
@@ -9526,112 +9454,85 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Tinggal di Epoyanis"
   },
   Task_144311_Desc = {
-    Text = "Saat bertarung dengan 1/2/3/4 Awakener yang telah Memperkuat, dapatkan 250 / 500 750 / 1000 poin. (Saat ini bertarung: {s1})"
+    Text = "Saat menggunakan 1/2/3/4 Awakener Memperkuat dalam pertempuran, dapatkan 250 / 500 750 / 1000 poin. (Saat ini bertempur: {s1})"
   },
   Task_144311_Name = {
-    Text = "Panggilan Jurang<size=20><color=#747474>Saat bertarung dengan 1/2/3/4 Awakener yang diperkuat, dapatkan 250 / 500 / 750 / 1000 poin </color></size>"
+    Text = "Panggilan Jurang<size=20><color=#747474>Saat menggunakan 1/2/3/4 Awakener Memperkuat dalam pertempuran, dapatkan 250 / 500 / 750 / 1000 poin </color></size>"
   },
   Task_144312_Desc = {
     Text = "Selesaikan kesadaran berkelana \"Teks Sementara\""
   },
   Task_144313_Desc = {
-    Text = "Kelahiran Kembali yang Terbalik · Selesaikan"
+    Text = "Perjalanan Mencari Cawan Suci · Selesai"
   },
   Task_144314_Desc = {
-    Text = "Menyelesaikan tahap \"Kerusakan Otak\" di kesulitan Kegilaan"
-  },
-  Task_144315_Desc = {
-    Text = "Menang 1 kali di \"Kelahiran Baru yang Terbalik\" menggunakan Awakened Body Ranah Laut Dalam"
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_144316_Desc = {
-    Text = "Menyelesaikan tahap \"Tegukan Terakhir\" di kesulitan Kegilaan"
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_144317_Desc = {
-    Text = "Menyelesaikan tahap \"Tegukan Terakhir\" di kesulitan apa pun"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144318_Desc = {
-    Text = "Kelahiran Kembali yang Terbalik · Realm"
+    Text = "Perjalanan Mencari Cawan Suci · Wilayah"
   },
   Task_144319_Desc = {
-    Text = "Selesaikan \"Rumah Sakit\" di tingkat kesulitan apa pun"
-  },
-  Task_144320_Desc = {
-    Text = "Menang 2 kali di \"Kelahiran Baru yang Terbalik\" menggunakan Awakened Body Ranah Laut Dalam"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144321_Desc = {
-    Text = "Menyelesaikan tahap \"Meja Makan\" di kesulitan apa pun"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144322_Desc = {
-    Text = "Menyelesaikan tahap \"Meja Makan\" di kesulitan Kegilaan"
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_144323_Desc = {
-    Text = "Selesaikan \"Rumah\" di tingkat kesulitan apa pun"
-  },
-  Task_144324_Desc = {
-    Text = "Menang 1 kali di \"Kelahiran Baru yang Terbalik\" menggunakan Awakened Body Ranah Hyperdimensi"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144325_Desc = {
-    Text = "Menyelesaikan tahap \"Sumur\" di kesulitan apa pun"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144326_Desc = {
-    Text = "Selesaikan \"Rumah\" di tingkat kesulitan apa pun"
-  },
-  Task_144327_Desc = {
-    Text = "Menang 2 kali di \"Kelahiran Baru yang Terbalik\" menggunakan Awakened Body Ranah Chaos"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144328_Desc = {
-    Text = "Selesaikan \"Rumah Sakit\" di tingkat kesulitan apa pun"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144329_Desc = {
-    Text = "Menyelesaikan tahap \"Sumur\" di kesulitan apa pun"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144330_Desc = {
-    Text = "Menyelesaikan tahap \"Sekolah\" di kesulitan apa pun"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144331_Desc = {
-    Text = "Menyelesaikan tahap \"Kerusakan Otak\" di kesulitan apa pun"
-  },
-  Task_144332_Desc = {
-    Text = "Selesaikan semua pencapaian \"Kelahiran Baru yang Terbalik · Penyelesaian\""
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144333_Desc = {
-    Text = "Menyelesaikan tahap \"Meja Makan\" di kesulitan apa pun"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144334_Desc = {
-    Text = "Menyelesaikan tahap \"Sekolah\" di kesulitan Kegilaan"
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_144335_Desc = {
-    Text = "Selesaikan \"Rumah\" tingkat kesulitan Gila"
-  },
-  Task_144336_Desc = {
-    Text = "Menang 1 kali di \"Kelahiran Baru yang Terbalik\" menggunakan Awakened Body Ranah Daging"
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_144337_Desc = {
-    Text = "Menyelesaikan tahap \"Kerusakan Otak\" di kesulitan apa pun"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144338_Desc = {
-    Text = "Menyelesaikan tahap \"Sekolah\" di kesulitan apa pun"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144339_Desc = {
-    Text = "Menyelesaikan tahap \"Tegukan Terakhir\" di kesulitan apa pun"
-  },
-  Task_144340_Desc = {
-    Text = "Menang 2 kali di \"Kelahiran Baru yang Terbalik\" menggunakan Awakened Body Ranah Daging"
-  },
-  Task_144341_Desc = {
-    Text = "Menang 1 kali di \"Kelahiran Baru yang Terbalik\" menggunakan Awakened Body Ranah Chaos"
-  },
-  Task_144342_Desc = {
-    Text = "Menang 2 kali di \"Kelahiran Baru yang Terbalik\" menggunakan Awakened Body Ranah Hyperdimensi"
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_144343_Desc = {
-    Text = "Kelahiran Kembali yang Terbalik · Kegilaan"
+    Text = "Perjalanan Mencari Cawan Suci · Kegilaan"
   },
   Task_144344_Desc = {
-    Text = "Menyelesaikan tahap \"Sumur\" di kesulitan Kegilaan"
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_144345_Desc = {
-    Text = "Selesaikan \"Rumah Sakit\" tingkat kesulitan Gila"
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_144360_Desc = {
     Text = "Total mainkan 300 kartu"
@@ -9807,9 +9708,6 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   Task_145479_Name = {
     Text = "Akulah Badai"
   },
-  Task_145576_Desc = {
-    Text = "Teks Sementara·Eksklusif Terbatas"
-  },
   Task_145578_Desc = {
     Text = "Kreasi Seribu Harapan·Eksklusif Terbatas"
   },
@@ -9823,28 +9721,28 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_146545_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang Bab 6 6-9"
+    Text = "Selesaikan Bagian 2 6-9 dalam Operasi Investigasi"
   },
   Task_146546_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang Bab 6 \"Kala Gunung Bersuka-ria\" tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\" pada tingkat kesulitan Keras"
   },
   Task_146547_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_146548_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang Bab 6 \"Kala Gunung Bersuka-ria\" tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\" pada tingkat kesulitan Keras"
   },
   Task_146549_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_146550_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang Bab 6 6-9"
+    Text = "Selesaikan Bagian 2 6-9 dalam Operasi Investigasi"
   },
   Task_146552_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_146553_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang Bab 6 \"Kala Gunung Bersuka-ria\""
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
   },
   Task_146554_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
@@ -9853,10 +9751,10 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_146556_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang Bab 6 6-5 Tingkat Keras"
+    Text = "Selesaikan 5 level pertama Bab 6 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_146557_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang Bab 6 6-5 Tingkat Keras"
+    Text = "Selesaikan 5 level pertama Bab 6 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_146558_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
@@ -9865,127 +9763,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_146560_Desc = {
-    Text = "Menyelesaikan tahap Bab Bintang Bab 6 \"Kala Gunung Bersuka-ria\""
-  },
-  Task_146801_Desc = {
-    Text = "Menggunakan alam laut dalam Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
-  },
-  Task_146802_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146803_Desc = {
-    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
-  },
-  Task_146804_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146805_Desc = {
-    Text = "Menggunakan alam caro Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
-  },
-  Task_146806_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146807_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146808_Desc = {
-    Text = "Menyelesaikan Yang berkelana \"Lima Hari Bicara\""
-  },
-  Task_146809_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146810_Desc = {
-    Text = "Menggunakan alam laut dalam Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
-  },
-  Task_146811_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146812_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146813_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146814_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146815_Desc = {
-    Text = "Menggunakan alam kekacauan Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
-  },
-  Task_146816_Desc = {
-    Text = "Menggunakan alam ultra Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
-  },
-  Task_146817_Desc = {
-    Text = "Teks Sementara·Penyelesaian"
-  },
-  Task_146818_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146819_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146820_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146821_Desc = {
-    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
-  },
-  Task_146822_Desc = {
-    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
-  },
-  Task_146823_Desc = {
-    Text = "Teks Sementara·Alam"
-  },
-  Task_146824_Desc = {
-    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
-  },
-  Task_146825_Desc = {
-    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
-  },
-  Task_146826_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146827_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146828_Desc = {
-    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
-  },
-  Task_146829_Desc = {
-    Text = "Menggunakan alam kekacauan Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
-  },
-  Task_146830_Desc = {
-    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
-  },
-  Task_146831_Desc = {
-    Text = "Menggunakan alam ultra Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
-  },
-  Task_146832_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146833_Desc = {
-    Text = "Menggunakan alam caro Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
-  },
-  Task_146834_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146835_Desc = {
-    Text = "Teks Sementara·Kegilaan"
-  },
-  Task_146836_Desc = {
-    Text = "Selesaikan semua prestasi \"Teks Sementara·Lulus\""
-  },
-  Task_146837_Desc = {
-    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
-  },
-  Task_146838_Desc = {
-    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
-  },
-  Task_146839_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
-  },
-  Task_146840_Desc = {
-    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+    Text = "Selesaikan Operasi Bagian 2 Bab 6 \"Kala Gunung Bersuka-ria\""
   },
   Task_147442_Desc = {
     Text = "Menggunakan alam caro Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
@@ -10026,12 +9804,6 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   Task_147461_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
-  Task_147464_Desc = {
-    Text = "Menyelesaikan Yang berkelana \"Teks Sementara\""
-  },
-  Task_147464_Name = {
-    Text = "Teks sementara"
-  },
   Task_147465_Desc = {
     Text = "Mencerahkan 6 saat mendapatkan Bintang Senja·Tinkter"
   },
@@ -10055,12 +9827,6 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   },
   Task_147476_Desc = {
     Text = "Selesaikan semua prestasi \"Teks Sementara·Lulus\""
-  },
-  Task_147478_Desc = {
-    Text = "Selesaikan Yang berkelana \"Teks Sementara\" tingkat kesulitan Keras"
-  },
-  Task_147478_Name = {
-    Text = "Teks Sementara·Keras"
   },
   Task_147483_Desc = {
     Text = "Menggunakan alam ultra Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
@@ -10099,7 +9865,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_147563_Desc = {
-    Text = "Teks Sementara·Kegilaan"
+    Text = "Teks Sementara·Kesetanan"
   },
   Task_147564_Desc = {
     Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
@@ -10117,7 +9883,7 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_147569_Desc = {
-    Text = "Teks Sementara·Alam"
+    Text = "Teks Sementara·Realm"
   },
   Task_147570_Desc = {
     Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
@@ -10132,69 +9898,41 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
   },
   Task_147574_Desc = {
-    Text = "Teks Sementara·Penyelesaian"
+    Text = "Teks Sementara·Menyelesaikan tahap"
   },
   Task_147575_Desc = {
     Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
   },
   Task_147676_Desc = {
-    Text = "Tingkat pemain mencapai level 2"
+    Text = "Penjaga mencapai Peningkatan pertama"
   },
   Task_147676_Name = {
-    Text = "(Menunggu Pengemasan)"
+    Text = "Pelajaran Pertama"
   },
   Task_147677_Desc = {
-    Text = "Memiliki 1 Awakener level 10"
+    Text = "Awakener mencapai Peningkatan pertama"
   },
   Task_147677_Name = {
-    Text = "(Menunggu Pengemasan)"
+    Text = "Awal Pembentukan"
   },
   Task_147678_Desc = {
     Text = "Selesaikan Investigasi kejadian \"Hari Masuk Sekolah\""
   },
   Task_147678_Name = {
-    Text = "(Menunggu Pengemasan)"
+    Text = "Malam yang Panjang"
   },
   Task_147679_Desc = {
-    Text = "Memiliki 5 Awakener"
+    Text = "Menyelesaikan Awaken pertama"
   },
   Task_147679_Name = {
-    Text = "(Menunggu Pengemasan)"
+    Text = "Dari Seberang"
   },
-  Task_147894_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147894_Name = {Text = "Tujuan"},
   Task_147895_Desc = {
     Text = "Selesaikan Investigasi kejadian \"Kala Gunung Bersuka-ria\" tingkat kesulitan Keras"
   },
   Task_147895_Name = {
     Text = "Tidur Abadi di Ketinggian 8840 Meter·Keras"
   },
-  Task_147896_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147896_Name = {Text = "Tujuan"},
-  Task_147897_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147897_Name = {Text = "Tujuan"},
-  Task_147898_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147898_Name = {Text = "Tujuan"},
-  Task_147899_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147899_Name = {Text = "Tujuan"},
-  Task_147900_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147900_Name = {Text = "Tujuan"},
-  Task_147901_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147901_Name = {Text = "Tujuan"},
   Task_147902_Desc = {
     Text = "Dalam penyelidikan acara \"@1@2\", terjadi resonansi sebanyak 9 kali."
   },
@@ -10204,14 +9942,6 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   Task_147902_Name2 = {
     Text = "Tujuh Doa Sang Tak Pernah Berbohong IV"
   },
-  Task_147903_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147903_Name = {Text = "Tujuan"},
-  Task_147904_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147904_Name = {Text = "Tujuan"},
   Task_147905_Desc = {
     Text = "Dalam penyelidikan acara \"@1@2\", resonansi terjadi sebanyak 3 kali."
   },
@@ -10248,14 +9978,6 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   Task_147908_Name2 = {
     Text = "Tidur Abadi di Ketinggian 8840 Meter"
   },
-  Task_147909_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147909_Name = {Text = "Tujuan"},
-  Task_147910_Desc = {
-    Text = "Teks sementara"
-  },
-  Task_147910_Name = {Text = "Tujuan"},
   Task_148121_Desc = {
     Text = "Selesaikan 15 kali pengiriman"
   },
@@ -10304,27 +10026,777 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
   Task_148136_Desc = {
     Text = "Total mainkan 300 kartu"
   },
-  Task_148489_Desc = {
+  Task_148901_Desc = {
+    Text = "Gunakan Awakener dari Alam ultra untuk menang 1 kali dalam \"Perjalanan Mencari Cawan Suci\""
+  },
+  Task_148903_Desc = {
+    Text = "Selesaikan \"Kembali ke Dalam Cahaya\" pada Tingkat Kegilaan"
+  },
+  Task_148904_Desc = {
+    Text = "Selesaikan \"Ksatria Tak Berwujud\" pada tingkat kesulitan apa pun"
+  },
+  Task_148905_Desc = {
+    Text = "Selesaikan \"Ujung Tanah Gersang\" pada tingkat kesulitan apa pun"
+  },
+  Task_148906_Desc = {
+    Text = "Gunakan Pembangun dari Wilayah Daging untuk menang 1 kali dalam \"Perjalanan Mencari Cawan Suci\""
+  },
+  Task_148907_Desc = {
+    Text = "Selesaikan \"Janji yang Tak Terpenuhi\" pada Tingkat Kegilaan"
+  },
+  Task_148908_Desc = {
+    Text = "Selesaikan \"Ksatria Tak Berwujud\" pada Tingkat Kegilaan"
+  },
+  Task_148909_Desc = {
+    Text = "Selesaikan \"Godaan Bayangan Iblis\" pada tingkat kesulitan apa pun"
+  },
+  Task_148910_Desc = {
+    Text = "Selesaikan \"Ujung Tanah Gersang\" pada Tingkat Kegilaan"
+  },
+  Task_148911_Desc = {
+    Text = "Selesaikan \"Tulang Sisa Perang\" pada tingkat kesulitan apa pun"
+  },
+  Task_148912_Desc = {
+    Text = "Selesaikan \"Kursi Berbahaya\" pada tingkat kesulitan apa pun"
+  },
+  Task_148913_Desc = {
+    Text = "Selesaikan \"Tulang Sisa Perang\" pada Tingkat Kegilaan"
+  },
+  Task_148914_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_148915_Desc = {
+    Text = "Selesaikan \"Menara Kegelapan\" pada Tingkat Kegilaan"
+  },
+  Task_148916_Desc = {
+    Text = "Affiniti Pengemban Sumpah·Ogier mencapai Level 10"
+  },
+  Task_148917_Desc = {
+    Text = "Selesaikan \"Menara Kegelapan\" pada tingkat kesulitan apa pun"
+  },
+  Task_148918_Desc = {
+    Text = "Selesaikan \"Ziarah Menuju Kebencian\" pada Tingkat Kegilaan"
+  },
+  Task_148919_Desc = {
+    Text = "Gunakan Pembangun dari Wilayah Laut Dalam untuk menang 2 kali dalam \"Perjalanan Mencari Cawan Suci\""
+  },
+  Task_148920_Desc = {
+    Text = "Selesaikan \"Ziarah Menuju Kebencian\" pada tingkat kesulitan apa pun"
+  },
+  Task_148921_Desc = {
+    Text = "Selesaikan \"Ujung Tanah Gersang\" pada tingkat kesulitan apa pun"
+  },
+  Task_148922_Desc = {
+    Text = "Selesaikan \"Janji yang Tak Terpenuhi\" pada tingkat kesulitan apa pun"
+  },
+  Task_148923_Desc = {
+    Text = "Perjalanan Mencari Cawan Suci · Kegilaan"
+  },
+  Task_148924_Desc = {
+    Text = "Mencerahkan Ogier: Oathbound 2 kali saat memperolehnya"
+  },
+  Task_148924_Name = {
+    Text = "Mencerahkan Ogier: Oathbound 2 kali saat memperolehnya"
+  },
+  Task_148924_UnlockCondDesc = {
+    Text = "Acara@Paket Mencerahkan Awakener Ogier: Oathbound 2 Acara"
+  },
+  Task_148926_Desc = {
+    Text = "Selesaikan \"Godaan Bayangan Iblis\" pada tingkat kesulitan apa pun"
+  },
+  Task_148927_Desc = {
+    Text = "Selesaikan semua pencapaian \"Perjalanan Mencari Cawan Suci · Selesai\""
+  },
+  Task_148928_Desc = {
+    Text = "Perjalanan Mencari Cawan Suci · Selesai"
+  },
+  Task_148929_Desc = {
+    Text = "Selesaikan \"Tulang Sisa Perang\" pada tingkat kesulitan apa pun"
+  },
+  Task_148930_Desc = {
+    Text = "Gunakan Awakener dari Alam ultra untuk menang 2 kali dalam \"Perjalanan Mencari Cawan Suci\""
+  },
+  Task_148931_Desc = {
+    Text = "Selesaikan \"Kursi Berbahaya\" pada Tingkat Kegilaan"
+  },
+  Task_148933_Desc = {
+    Text = "Gunakan Pembangun dari Wilayah Laut Dalam untuk menang 1 kali dalam \"Perjalanan Mencari Cawan Suci\""
+  },
+  Task_148934_Desc = {
+    Text = "Selesaikan \"Kembali ke Dalam Cahaya\" pada tingkat kesulitan apa pun"
+  },
+  Task_148935_Desc = {
+    Text = "Selesaikan \"Janji yang Tak Terpenuhi\" pada tingkat kesulitan apa pun"
+  },
+  Task_148936_Desc = {
+    Text = "Selesaikan \"Kembali ke Dalam Cahaya\" pada tingkat kesulitan apa pun"
+  },
+  Task_148937_Desc = {
+    Text = "Selesaikan \"Kursi Berbahaya\" pada tingkat kesulitan apa pun"
+  },
+  Task_148938_Desc = {
+    Text = "Gunakan Pembangun dari Wilayah Kekacauan untuk menang 1 kali dalam \"Perjalanan Mencari Cawan Suci\""
+  },
+  Task_148939_Desc = {
+    Text = "Gunakan Pembangun dari Wilayah Daging untuk menang 2 kali dalam \"Perjalanan Mencari Cawan Suci\""
+  },
+  Task_148940_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_148941_Desc = {
+    Text = "Selesaikan \"Godaan Bayangan Iblis\" pada Tingkat Kegilaan"
+  },
+  Task_148942_Desc = {
     Text = "Menyelesaikan Yang berkelana \"Lima Hari Bicara\""
   },
-  Task_148489_Name = {
-    Text = "Kemenangan Orang yang Kehilangan Tanah Air"
+  Task_148943_Desc = {
+    Text = "Perjalanan Mencari Cawan Suci · Wilayah"
   },
-  Task_148490_Desc = {
-    Text = "Menyelesaikan Yang berkelana \"Lima Hari Bicara\" tingkat kesulitan Keras"
+  Task_148944_Desc = {
+    Text = "Selesaikan \"Menara Kegelapan\" pada tingkat kesulitan apa pun"
   },
-  Task_148490_Name = {
-    Text = "Kemenangan Orang yang Kehilangan Tanah Air·Keras"
+  Task_148945_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
-  Task_149335_Desc = {
-    Text = "Membunuh Naga"
+  Task_148946_Desc = {
+    Text = "Selesaikan \"Ziarah Menuju Kebencian\" pada tingkat kesulitan apa pun"
   },
-  Task_149335_Name = {Text = "Tujuan"},
+  Task_148947_Desc = {
+    Text = "Mencerahkan Ogier: Oathbound 6 kali saat memperolehnya"
+  },
+  Task_148947_Name = {
+    Text = "Mencerahkan Ogier: Oathbound 6 kali saat memperolehnya"
+  },
+  Task_148947_UnlockCondDesc = {
+    Text = "Acara@Paket Mencerahkan Awakener Ogier: Oathbound 2 Acara"
+  },
+  Task_148948_Desc = {
+    Text = "Gunakan Pembangun dari Wilayah Kekacauan untuk menang 2 kali dalam \"Perjalanan Mencari Cawan Suci\""
+  },
+  Task_148949_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_148950_Desc = {
+    Text = "Selesaikan \"Ksatria Tak Berwujud\" pada tingkat kesulitan apa pun"
+  },
   Task_149989_Desc = {
     Text = "Menyelesaikan tahap Bab Bintang Bab 6 6-1"
   },
   Task_149990_Desc = {
-    Text = "Genesis Ogier mencapai pendalaman kepribadian 12"
+    Text = "Pengemban Sumpah·Ogier mencapai mendalamkan kepribadian 12"
+  },
+  Task_150430_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150430_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150431_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150431_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150432_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150432_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150433_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150433_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150434_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150434_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150435_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150435_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150436_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150436_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150437_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150437_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150438_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150438_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150439_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150439_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_150525_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_150526_Desc = {
+    Text = "Saat Menyelesaikan tahap, HP tidak kurang dari 60%"
+  },
+  Task_150612_Desc = {
+    Text = "Dalam Negara semua hartanya rusak parah, kalahkan \"Cacing Gunung\" dalam 15 giliran."
+  },
+  Task_150612_Name = {
+    Text = "Tujuh Bintang Sejajar·Tersembunyi"
+  },
+  Task_150931_Name = {
+    Text = "Main ulang Misi sampingan Pengemban Sumpah·Ogier Normal 5"
+  },
+  Task_151264_Desc = {
+    Text = "Bangun 30 kali"
+  },
+  Task_151265_Desc = {
+    Text = "Login terkumpul selama 1 hari"
+  },
+  Task_151266_Desc = {
+    Text = "Total mainkan 300 kartu"
+  },
+  Task_151267_Desc = {
+    Text = "Bangun 30 kali"
+  },
+  Task_151268_Desc = {
+    Text = "Gunakan bantuan pertempuran sebanyak 3 kali"
+  },
+  Task_151269_Desc = {
+    Text = "Selesaikan 15 kali pengiriman"
+  },
+  Task_151270_Desc = {
+    Text = "Nilai pelatihan khusus Efek regional mencapai 100"
+  },
+  Task_151271_Desc = {
+    Text = "Nilai pelatihan khusus Efek regional mencapai 100"
+  },
+  Task_151272_Desc = {
+    Text = "Gunakan bantuan pertempuran sebanyak 3 kali"
+  },
+  Task_151273_Desc = {
+    Text = "Selesaikan misi musim apa pun di \"Ujian Terlarang\""
+  },
+  Task_151274_Desc = {
+    Text = "\"Ion Aktif Murni\" mencapai 1000"
+  },
+  Task_151275_Desc = {
+    Text = "Selesaikan 15 kali pengiriman"
+  },
+  Task_151276_Desc = {
+    Text = "Login terkumpul selama 1 hari"
+  },
+  Task_151277_Desc = {
+    Text = "\"Ion Aktif Murni\" mencapai 1000"
+  },
+  Task_151278_Desc = {
+    Text = "Selesaikan misi musim apa pun di \"Ujian Terlarang\""
+  },
+  Task_151279_Desc = {
+    Text = "Total mainkan 300 kartu"
+  },
+  Task_151306_Desc = {
+    Text = "Operasi Malam Penyihir·Eksklusif Waktu Terbatas"
+  },
+  Task_151307_Desc = {
+    Text = "Operasi Malam Penyihir VII"
+  },
+  Task_151308_Desc = {
+    Text = "Operasi Malam Penyihir II"
+  },
+  Task_151309_Desc = {
+    Text = "Operasi Malam Penyihir III"
+  },
+  Task_151311_Desc = {
+    Text = "Operasi Malam Penyihir I"
+  },
+  Task_151313_Desc = {
+    Text = "Operasi Malam Penyihir VI"
+  },
+  Task_151315_Desc = {
+    Text = "Operasi Malam Penyihir V"
+  },
+  Task_151318_Desc = {
+    Text = "Operasi Malam Penyihir IV"
+  },
+  Task_151321_Desc = {
+    Text = "Operasi Malam Penyihir·Gratis"
+  },
+  Task_151358_Desc = {
+    Text = "Pertarungan terakhir harus dimenangkan dalam 10 putaran atau kurang."
+  },
+  Task_151469_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151469_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151470_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151470_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151471_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151471_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151472_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151472_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151473_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151473_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151474_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151474_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151475_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151475_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151476_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151476_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151477_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151477_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151478_Desc = {
+    Text = "Tidak memicu Gnosis darurat untuk menyelesaikan tantangan"
+  },
+  Task_151478_Name = {
+    Text = "Lulus dengan sempurna"
+  },
+  Task_151857_Desc = {
+    Text = "Menyelesaikan tahap \"Fajar Telah Tiba\" pada tingkat kesulitan apa pun"
+  },
+  Task_151858_Desc = {
+    Text = "Menyelesaikan tahap \"Para Pembunuh\" pada tingkat kesulitan apa pun"
+  },
+  Task_151859_Desc = {
+    Text = "Menyelesaikan semua pencapaian \"Malam Misteri Pembunuhan·Menyelesaikan tahap\""
+  },
+  Task_151860_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Penujum\" pada tingkat kesulitan apa pun"
+  },
+  Task_151861_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Ksatria\" pada tingkat kesulitan apa pun"
+  },
+  Task_151862_Desc = {
+    Text = "Malam Misteri Pembunuhan·Menyelesaikan tahap"
+  },
+  Task_151863_Desc = {
+    Text = "Menang 1 kali dalam \"Malam Misteri Pembunuhan\" menggunakan Pembangun Alam Caro"
+  },
+  Task_151864_Desc = {
+    Text = "Mencerahkan 6 saat memperoleh Vivian"
+  },
+  Task_151864_Name = {
+    Text = "Mencerahkan 6 saat memperoleh Vivian"
+  },
+  Task_151864_UnlockCondDesc = {
+    Text = "Event@Event Paket Hadiah Mencerahkan 2 Awakener Vivian"
+  },
+  Task_151865_Desc = {
+    Text = "Menang 1 kali dalam \"Malam Misteri Pembunuhan\" menggunakan Pembangun Alam Ultra"
+  },
+  Task_151866_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Penyihir\" pada tingkat kesulitan apa pun"
+  },
+  Task_151867_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Penujum\" pada tingkat kesulitan apa pun"
+  },
+  Task_151868_Desc = {
+    Text = "Menyelesaikan tahap \"Fajar Telah Tiba\" pada Kegilaan"
+  },
+  Task_151869_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Ksatria\" pada Kegilaan"
+  },
+  Task_151870_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Penyihir\" pada Kegilaan"
+  },
+  Task_151872_Desc = {
+    Text = "Menang 2 kali dalam \"Malam Misteri Pembunuhan\" menggunakan Pembangun Alam Caro"
+  },
+  Task_151874_Desc = {
+    Text = "Malam Misteri Pembunuhan·Realm"
+  },
+  Task_151875_Desc = {
+    Text = "Menyelesaikan tahap Yang berkelana \"Catatan Harian Tuan Putri\""
+  },
+  Task_151876_Desc = {
+    Text = "Menang 1 kali dalam \"Malam Misteri Pembunuhan\" menggunakan Pembangun Alam Kekacauan"
+  },
+  Task_151877_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Pemburu\" pada tingkat kesulitan apa pun"
+  },
+  Task_151878_Desc = {
+    Text = "Menyelesaikan tahap \"Malam Tiba, Mata Terpejam\" pada Kegilaan"
+  },
+  Task_151879_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Pemburu\" pada tingkat kesulitan apa pun"
+  },
+  Task_151880_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Penujum\" pada Kegilaan"
+  },
+  Task_151881_Desc = {
+    Text = "Mencerahkan 2 saat memperoleh Vivian"
+  },
+  Task_151881_Name = {
+    Text = "Mencerahkan 2 saat memperoleh Vivian"
+  },
+  Task_151881_UnlockCondDesc = {
+    Text = "Event@Event Paket Hadiah Mencerahkan 2 Awakener Vivian"
+  },
+  Task_151882_Desc = {
+    Text = "Menang 2 kali dalam \"Malam Misteri Pembunuhan\" menggunakan Pembangun Alam laut dalam"
+  },
+  Task_151883_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_151884_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_151885_Desc = {
+    Text = "Menyelesaikan tahap \"Para Pembunuh\" pada Kegilaan"
+  },
+  Task_151886_Desc = {
+    Text = "Menyelesaikan tahap \"Malam Tiba, Mata Terpejam\" pada tingkat kesulitan apa pun"
+  },
+  Task_151887_Desc = {
+    Text = "Menyelesaikan tahap \"Malam Tiba, Mata Terpejam\" pada tingkat kesulitan apa pun"
+  },
+  Task_151889_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_151890_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Ksatria\" pada tingkat kesulitan apa pun"
+  },
+  Task_151891_Desc = {
+    Text = "Menang 2 kali dalam \"Malam Misteri Pembunuhan\" menggunakan Pembangun Alam Kekacauan"
+  },
+  Task_151892_Desc = {
+    Text = "Menang 2 kali dalam \"Malam Misteri Pembunuhan\" menggunakan Pembangun Alam Ultra"
+  },
+  Task_151893_Desc = {
+    Text = "Menyelesaikan tahap \"Para Pembunuh\" pada tingkat kesulitan apa pun"
+  },
+  Task_151894_Desc = {
+    Text = "Menyelesaikan tahap \"Fajar Telah Tiba\" pada tingkat kesulitan apa pun"
+  },
+  Task_151895_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Pemburu\" pada Kegilaan"
+  },
+  Task_151896_Desc = {
+    Text = "Menang 1 kali dalam \"Malam Misteri Pembunuhan\" menggunakan Pembangun Alam laut dalam"
+  },
+  Task_151897_Desc = {
+    Text = "Malam Misteri Pembunuhan·Kesetanan"
+  },
+  Task_151898_Desc = {
+    Text = "Menyelesaikan tahap \"Sang Penyihir\" pada tingkat kesulitan apa pun"
+  },
+  Task_151899_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_151900_Desc = {
+    Text = "Affiniti Vivian mencapai Level 10"
+  },
+  Task_151901_Desc = {
+    Text = "Vivian mencapai mendalamkan kepribadian 12"
+  },
+  Task_152047_Desc = {
+    Text = "Membunuh Naga"
+  },
+  Task_152047_Name = {Text = "Tujuan"},
+  Task_152048_Desc = {
+    Text = "Selesaikan Yang berkelana \"Kisah Lima Hari\""
+  },
+  Task_152048_Name = {
+    Text = "Kemenangan Mereka yang Kehilangan Kampung Halaman"
+  },
+  Task_152049_Desc = {
+    Text = "Selesaikan Yang berkelana \"Kisah Lima Hari\" pada tingkat kesulitan Keras"
+  },
+  Task_152049_Name = {
+    Text = "Kemenangan Mereka yang Kehilangan Kampung Halaman·Keras"
+  },
+  Task_152382_Desc = {
+    Text = "Teks sementara·Gratis"
+  },
+  Task_152383_Desc = {
+    Text = "Teks sementara III"
+  },
+  Task_152384_Desc = {
+    Text = "Teks sementara VII"
+  },
+  Task_152385_Desc = {
+    Text = "Teks Sementara II"
+  },
+  Task_152386_Desc = {
+    Text = "Teks Sementara I"
+  },
+  Task_152387_Desc = {
+    Text = "Teks sementara V"
+  },
+  Task_152388_Desc = {
+    Text = "Teks sementara VI"
+  },
+  Task_152389_Desc = {
+    Text = "Teks Sementara·Eksklusif Terbatas"
+  },
+  Task_152390_Desc = {
+    Text = "Teks sementara IV"
+  },
+  Task_152741_Desc = {
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
+  },
+  Task_152742_Desc = {
+    Text = "Menggunakan alam caro Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
+  },
+  Task_152743_Desc = {
+    Text = "Menggunakan alam laut dalam Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
+  },
+  Task_152744_Desc = {
+    Text = "Menggunakan alam caro Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
+  },
+  Task_152745_Desc = {
+    Text = "Menggunakan alam ultra Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
+  },
+  Task_152746_Desc = {
+    Text = "Menggunakan alam kekacauan Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
+  },
+  Task_152747_Desc = {
+    Text = "Menggunakan alam kekacauan Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
+  },
+  Task_152748_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_152749_Desc = {
+    Text = "Selesaikan semua prestasi \"Teks Sementara·Lulus\""
+  },
+  Task_152750_Desc = {
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
+  },
+  Task_152751_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_152752_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_152753_Desc = {
+    Text = "Menggunakan alam ultra Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
+  },
+  Task_152754_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_152755_Desc = {
+    Text = "Menggunakan alam laut dalam Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
+  },
+  Task_152910_Desc = {
+    Text = "Tautkan akun Discord di \"Asosiasi Alumni-Komunitas\""
+  },
+  Task_152954_Desc = {
+    Text = "Login terkumpul selama 1 hari"
+  },
+  Task_152955_Desc = {
+    Text = "Selesaikan misi musim apa pun di \"Ujian Terlarang\""
+  },
+  Task_152956_Desc = {
+    Text = "\"Ion Aktif Murni\" mencapai 1000"
+  },
+  Task_152957_Desc = {
+    Text = "Selesaikan 15 kali pengiriman"
+  },
+  Task_152958_Desc = {
+    Text = "Selesaikan misi musim apa pun di \"Ujian Terlarang\""
+  },
+  Task_152959_Desc = {
+    Text = "Bangun 30 kali"
+  },
+  Task_152960_Desc = {
+    Text = "Nilai pelatihan khusus Efek regional mencapai 100"
+  },
+  Task_152961_Desc = {
+    Text = "Login terkumpul selama 1 hari"
+  },
+  Task_152962_Desc = {
+    Text = "Total mainkan 300 kartu"
+  },
+  Task_152963_Desc = {
+    Text = "Bangun 30 kali"
+  },
+  Task_152964_Desc = {
+    Text = "Total mainkan 300 kartu"
+  },
+  Task_152965_Desc = {
+    Text = "Gunakan bantuan pertempuran sebanyak 3 kali"
+  },
+  Task_152966_Desc = {
+    Text = "\"Ion Aktif Murni\" mencapai 1000"
+  },
+  Task_152967_Desc = {
+    Text = "Gunakan bantuan pertempuran sebanyak 3 kali"
+  },
+  Task_152968_Desc = {
+    Text = "Nilai pelatihan khusus Efek regional mencapai 100"
+  },
+  Task_152969_Desc = {
+    Text = "Selesaikan 15 kali pengiriman"
+  },
+  Task_153844_Desc = {
+    Text = "Mencerahkan 2 saat memperoleh Tulu: Sovereign"
+  },
+  Task_153844_Name = {
+    Text = "Mencerahkan 2 saat memperoleh Tulu: Sovereign"
+  },
+  Task_153844_UnlockCondDesc = {
+    Text = "Event@Event Paket Mencerahkan 2 Awakener Tulu: Sovereign"
+  },
+  Task_153845_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_153846_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_153847_Desc = {
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
+  },
+  Task_153848_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153849_Desc = {
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
+  },
+  Task_153850_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_153851_Desc = {
+    Text = "Menggunakan alam laut dalam Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
+  },
+  Task_153852_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153853_Desc = {
+    Text = "Menggunakan alam caro Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
+  },
+  Task_153854_Desc = {
+    Text = "Menggunakan alam kekacauan Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
+  },
+  Task_153855_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153856_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153857_Desc = {
+    Text = "Tulu: Sovereign mencapai pendalaman kepribadian 12"
+  },
+  Task_153858_Desc = {
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
+  },
+  Task_153859_Desc = {
+    Text = "Menggunakan alam kekacauan Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
+  },
+  Task_153860_Desc = {
+    Text = "Menggunakan alam laut dalam Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
+  },
+  Task_153861_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153862_Desc = {
+    Text = "Menggunakan alam caro Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
+  },
+  Task_153863_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153864_Desc = {
+    Text = "Selesaikan semua prestasi \"Teks Sementara·Lulus\""
+  },
+  Task_153865_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153866_Desc = {
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
+  },
+  Task_153867_Desc = {
+    Text = "Affiniti Tulu: Sovereign mencapai level 10"
+  },
+  Task_153868_Desc = {
+    Text = "Teks Sementara·Kesetanan"
+  },
+  Task_153869_Desc = {
+    Text = "Teks Sementara·Realm"
+  },
+  Task_153870_Desc = {
+    Text = "Mencerahkan 6 saat memperoleh Tulu: Sovereign"
+  },
+  Task_153870_Name = {
+    Text = "Mencerahkan 6 saat memperoleh Tulu: Sovereign"
+  },
+  Task_153870_UnlockCondDesc = {
+    Text = "Event@Event Paket Mencerahkan 2 Awakener Tulu: Sovereign"
+  },
+  Task_153871_Desc = {
+    Text = "Menggunakan alam ultra Pembangun untuk memenangkan dalam \" teks sementara\" sekali"
+  },
+  Task_153872_Desc = {
+    Text = "Menggunakan alam ultra Pembangun untuk memenangkan dalam \" teks sementara\" dua kali"
+  },
+  Task_153873_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153874_Desc = {
+    Text = "Teks Sementara·Menyelesaikan tahap"
+  },
+  Task_153875_Desc = {
+    Text = "Menyelesaikan tingkat kesulitan Kegilaan \"Teks Sementara\""
+  },
+  Task_153877_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153878_Desc = {
+    Text = "Selesaikan \"Teks Sementara\"pada tingkat kesulitan apa pun"
+  },
+  Task_153880_UnlockCondDesc = {
+    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
+  },
+  Task_153964_Desc = {
+    Text = "Menyelesaikan Yang berkelana \"Catatan Harian Tuan Putri\""
+  },
+  Task_153964_Name = {
+    Text = "Topi Terburuk di Dunia"
   },
   Task_19734_Desc = {
     Text = "Menyelesaikan Perjalanan Ultra·Retakan VI"
@@ -13364,44 +13836,34 @@ Seperti aliran waktu yang tak pernah berhenti, itu adalah awal dari akhir.]]
     Text = "Realitas Pencarian<size=20><color=#747474>Memiliki 6 Relik</color></size>"
   },
   Task_40471_Desc = {
-    Text = [[
-Pertarungan terakhir dalam 11/10/9/8 putaran untuk menang, dapatkan 250/500/750/1000
-/1000 poin.]]
+    Text = "Menang dalam 11/10/9/8 ronde di Pertempuran Akhir, memperoleh 250/500/750/1000 poin."
   },
   Task_40471_Name = {
-    Text = "Berlari dalam Mimpi<size=20><color=#747474>Kalahkan bos dalam 8 putaran</color></size>"
+    Text = "Lari Cepat dalam Mimpi<size=20><color=#747474>Kalahkan bos dalam 8 ronde</color></size>"
   },
   Task_40472_Desc = {
-    Text = [[
-Pertarungan terakhir dalam 11/10/9/8 putaran untuk menang, dapatkan 250/500/750/1000
-/1000 poin.]]
+    Text = "Menang dalam 11/10/9/8 ronde di Pertempuran Akhir, memperoleh 250/500/750/1000 poin."
   },
   Task_40472_Name = {
-    Text = "Berlari dalam Mimpi<size=20><color=#747474>Kalahkan bos dalam 8 putaran</color></size>"
+    Text = "Lari Cepat dalam Mimpi<size=20><color=#747474>Kalahkan bos dalam 8 ronde</color></size>"
   },
   Task_40473_Desc = {
-    Text = [[
-Pertarungan terakhir dalam 11/10/9/8 putaran untuk menang, dapatkan 250/500/750/1000
-/1000 poin.]]
+    Text = "Menang dalam 11/10/9/8 ronde di Pertempuran Akhir, memperoleh 250/500/750/1000 poin."
   },
   Task_40473_Name = {
-    Text = "Berlari dalam Mimpi Buruk<size=20><color=#747474>Kalahkan bos utama dalam 9 ronde</color></size>"
+    Text = "Lari Cepat dalam Mimpi<size=20><color=#747474>Kalahkan bos dalam 9 ronde</color></size>"
   },
   Task_40474_Desc = {
-    Text = [[
-Pertarungan terakhir dalam 11/10/9/8 putaran untuk menang, dapatkan 250/500/750/1000
-/1000 poin.]]
+    Text = "Menang dalam 11/10/9/8 ronde di Pertempuran Akhir, memperoleh 250/500/750/1000 poin."
   },
   Task_40474_Name = {
-    Text = "Berlari dalam Mimpi<size=20><color=#747474>Kalahkan bos utama dalam 10 ronde</color></size>"
+    Text = "Lari Cepat dalam Mimpi<size=20><color=#747474>Kalahkan boss dalam 10 ronde</color></size>"
   },
   Task_40475_Desc = {
-    Text = [[
-Pertarungan terakhir dalam 11/10/9/8 putaran untuk menang, dapatkan 250/500/750/1000
-/1000 poin.]]
+    Text = "Menang dalam 11/10/9/8 ronde di Pertempuran Akhir, memperoleh 250/500/750/1000 poin."
   },
   Task_40475_Name = {
-    Text = "Berlari dalam Mimpi<size=20><color=#747474>Kalahkan bos dalam 11 putaran atau kurang</color></size>"
+    Text = "Lari Cepat dalam Mimpi<size=20><color=#747474>Kalahkan boss dalam 11 ronde</color></size>"
   },
   Task_40476_Desc = {
     Text = "Pertarungan terakhir berhasil dimenangkan, mendapatkan 1000 poin."
@@ -13466,28 +13928,28 @@ Pertarungan terakhir dalam 11/10/9/8 putaran untuk menang, dapatkan 250/500/750/
   },
   Task_43514_Name = {Text = "Tujuan"},
   Task_43561_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 6 \"Bintang bengkok\""
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\""
   },
   Task_43562_Desc = {
-    Text = "Selesaikan misi utama Penyelidikan Bab 5 \"Mata badai\""
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   Task_43563_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan 3 \"Awas anjing\""
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   Task_43564_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 6 \"Bintang bengkok\" tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\" pada tingkat Keras"
   },
   Task_43565_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan 4 \"Di Tempat Sunyi\" Tingkat Kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\" pada tingkat Keras"
   },
   Task_43566_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan Bab 3 \"Awas anjing\" Tingkat Kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\" pada tingkat Keras"
   },
   Task_43567_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan Bab 5 \"Mata Badai\" Tingkat Kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\" pada tingkat Keras"
   },
   Task_43568_Desc = {
-    Text = "Selesaikan bab utama penyelidikan ke-4 \"Di Tempat Sunyi\""
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\""
   },
   Task_43822_Desc = {
     Text = "Memiliki 1 Pembangun Bangun level 80"
@@ -15895,7 +16357,7 @@ Geografi adalah kebohongan para penguasa.
   },
   Task_55852_Name = {Text = "Misi 2"},
   Task_55853_Desc = {
-    Text = "Selesaikan Operasi·Mode Normal Bab 7"
+    Text = "Selesaikan Bab 7 \"Sungai Keinginan\" dalam Operasi Investigasi"
   },
   Task_55853_Name = {Text = "Misi 3"},
   Task_55854_Desc = {
@@ -15927,7 +16389,7 @@ Geografi adalah kebohongan para penguasa.
   },
   Task_55859_Name = {Text = "Misi 2"},
   Task_55860_Desc = {
-    Text = "Selesaikan Operasi Penyelidikan·Mode Normal Bab 6"
+    Text = "Selesaikan Bab 6 \"Bintang bengkok\" dalam Operasi Investigasi"
   },
   Task_55860_Name = {Text = "Misi 3"},
   Task_55861_Desc = {
@@ -16309,13 +16771,13 @@ Geografi adalah kebohongan para penguasa.
     Text = "Selesaikan \"algojo\" pada tingkat kesulitan apa pun"
   },
   Task_56414_Desc = {
-    Text = "Rahim Kegelapan·Selesai"
+    Text = "Uterus Gelap·Menyelesaikan tahap"
   },
   Task_56415_Desc = {
     Text = "Selesaikan \"Kain Kafan\" pada tingkat kesulitan apa pun"
   },
   Task_56416_Desc = {
-    Text = "Rahim Kegelapan·Alam"
+    Text = "Uterus Gelap·Realm"
   },
   Task_56417_Desc = {
     Text = "Selesaikan \"Zhefu\" dengan tingkat kesulitan apa pun"
@@ -16378,19 +16840,19 @@ Geografi adalah kebohongan para penguasa.
     Text = "Gunakan Pembangun Alam ultra untuk memenangkan 1 kali di \"Rahim Kegelapan\""
   },
   Task_57137_Desc = {
-    Text = "Rahim Kegelapan·Kegilaan"
+    Text = "Uterus Gelap·Kesetanan"
   },
   Task_57369_Desc = {
     Text = "Selesaikan \"Membawa Cabang\"dengan tingkat kesulitan apa pun"
   },
   Task_57370_Desc = {
-    Text = "Cerita di bawah sinar bulan·Kegilaan"
+    Text = "Cerita di bawah sinar bulan·Kesetanan"
   },
   Task_57371_Desc = {
     Text = "Selesaikan \"Puzzle Ruang Rahasia\" pada tingkat kesulitan apa pun"
   },
   Task_57372_Desc = {
-    Text = "Cerita di bawah sinar bulan·Selesai"
+    Text = "Cerita di bawah sinar bulan·Menyelesaikan tahap"
   },
   Task_57373_Desc = {
     Text = "Menyelesaikan kesulitan \"Kegilaan\"di level \"Membawa Cabang\""
@@ -16447,7 +16909,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Gunakan Pembangun Alam Kekacauan untuk memenangkan \"Cerita di bawah sinar bulan\" sebanyak 1 kali."
   },
   Task_57391_Desc = {
-    Text = "Cerita di bawah sinar bulan·Alam"
+    Text = "Cerita di bawah sinar bulan·Realm"
   },
   Task_57392_Desc = {
     Text = "Menyelesaikan tingkat kesulitan \"Kegilaan\"di \"Teman Detektif\""
@@ -16600,7 +17062,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Menyelesaikan acara penyelidikan \"{s1}\""
   },
   Task_58500_Desc = {
-    Text = "Dentuman Suara·Tamat"
+    Text = "Suara bergemuruh·Menyelesaikan tahap"
   },
   Task_58501_Desc = {
     Text = "Menyelesaikan kesulitan \"Kegilaan\" di \"Orkestrasi\""
@@ -16639,7 +17101,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Selesaikan \"Pengalih Mimpi yang Hilang\" pada tingkat kesulitan apa pun"
   },
   Task_58513_Desc = {
-    Text = "Dentuman·Alam"
+    Text = "Suara bergemuruh·Realm"
   },
   Task_58514_Desc = {
     Text = "Menyelesaikan \"Sisa Nada\" tingkat kesulitan Kegilaan"
@@ -16648,7 +17110,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Selesaikan \"Menuet\" dengan tingkat kesulitan apa pun"
   },
   Task_58516_Desc = {
-    Text = "Dentuman Gila·Kegilaan"
+    Text = "Suara bergemuruh·Kesetanan"
   },
   Task_58517_Desc = {
     Text = "Selesaikan \"Fast Beat\" dengan tingkat kesulitan apa pun"
@@ -17087,7 +17549,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Setelah menyelesaikan level 8-10, fitur akan terbuka."
   },
   Task_60443_Desc = {
-    Text = "Selesaikan bab utama penyelidikan ke-4 \"Di Tempat Sunyi\""
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\""
   },
   Task_60444_Desc = {
     Text = "Nilai pelatihan khusus pertama kali mencapai 150"
@@ -17102,43 +17564,43 @@ Geografi adalah kebohongan para penguasa.
     Text = "Nilai pelatihan khusus mencapai 100 untuk pertama kalinya"
   },
   Task_60448_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan 4 \"Di Tempat Sunyi\" Tingkat Kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 4 \"Di tempat yang hening\" pada tingkat Keras"
   },
   Task_60449_Desc = {
     Text = "Nilai pelatihan mencapai 300 untuk pertama kalinya"
   },
   Task_60450_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan 2 \"Demi Nama Patung Lilin\""
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\""
   },
   Task_60451_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan Bab 5 \"Mata Badai\" Tingkat Kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\" pada tingkat Keras"
   },
   Task_60452_Desc = {
     Text = "Nilai pelatihan khusus pertama kali mencapai 225"
   },
   Task_60453_Desc = {
-    Text = "Selesaikan bab utama penyelidikan 1 \"Rahasia Timur\""
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\""
   },
   Task_60454_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 6 \"Bintang bengkok\" tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\" pada tingkat Keras"
   },
   Task_60455_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan Bab 2 \"Demi Nama Patung Lilin\" Kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 2 \"Dengan nama patung lilin\" pada tingkat Keras"
   },
   Task_60456_Desc = {
-    Text = "Selesaikan misi utama Penyelidikan Bab 5 \"Mata badai\""
+    Text = "Selesaikan Operasi Bab 5 \"Mata badai\""
   },
   Task_60457_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan Bab 3 \"Awas anjing\" Tingkat Kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\" pada tingkat Keras"
   },
   Task_60458_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 1 \"Rahasia Timur\" kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 1 \"Rahasia timur\" pada tingkat Keras"
   },
   Task_60459_Desc = {
-    Text = "Selesaikan Bab Utama Penyelidikan 3 \"Awas anjing\""
+    Text = "Selesaikan Operasi Bab 3 \"Awas anjing\""
   },
   Task_60460_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 6 \"Bintang bengkok\""
+    Text = "Selesaikan Operasi Bab 6 \"Bintang bengkok\""
   },
   Task_60461_Desc = {
     Text = "Nilai pelatihan mencapai 350 untuk pertama kalinya"
@@ -17657,28 +18119,28 @@ Geografi adalah kebohongan para penguasa.
     Text = "Dapatkan Murphy"
   },
   Task_61157_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 8 \"Symphony terakhir\" tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\" pada tingkat Keras"
   },
   Task_61158_Desc = {
-    Text = "Selesaikan misi utama penyelidikan Bab 7 \"Sungai Keinginan\""
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   Task_61159_Desc = {
-    Text = "Selesaikan bab utama Penyelidikan Bab 7 \"Sungai Keinginan\" kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\" pada tingkat Keras"
   },
   Task_61160_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 8 \"Symphony terakhir\" tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\" pada tingkat Keras"
   },
   Task_61161_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 8 \"Symphony Terakhir\""
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\""
   },
   Task_61162_Desc = {
-    Text = "Selesaikan bab utama Penyelidikan Bab 7 \"Sungai Keinginan\" kesulitan Keras"
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\" pada tingkat Keras"
   },
   Task_61163_Desc = {
-    Text = "Selesaikan misi utama penyelidikan Bab 7 \"Sungai Keinginan\""
+    Text = "Selesaikan Operasi Bab 7 \"Sungai Keinginan\""
   },
   Task_61164_Desc = {
-    Text = "Selesaikan bab utama penyelidikan Bab 8 \"Symphony Terakhir\""
+    Text = "Selesaikan Operasi Bab 8 \"Symphony terakhir\""
   },
   Task_61186_Desc = {
     Text = "Selesaikan \"Memori\" dengan tingkat kesulitan apa pun"
@@ -23482,52 +23944,52 @@ Geografi adalah kebohongan para penguasa.
     Text = "Selesaikan \"Itu dan Dia\" pada tingkat kesulitan apa pun"
   },
   Task_76237_Desc = {
-    Text = "Selesaikan Bab 1-5 Kesulitan Keras dari Cerita Bintang"
+    Text = "Selesaikan 5 level pertama Bab 1 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_76238_Desc = {
-    Text = "Selesaikan bab terakhir \"Saat Mimpi Panjang Berakhir\""
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   Task_76239_Desc = {
-    Text = "Selesaikan Bab 1-6 dari Cerita Bintang"
+    Text = "Selesaikan Bagian 2 1-6 dalam Operasi Investigasi"
   },
   Task_76240_Desc = {
-    Text = "Selesaikan Bab Akhir 9-3 (Kesulitan: Keras)"
+    Text = "Selesaikan 3 level pertama Bab Akhir pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_76241_Desc = {
-    Text = "Selesaikan bab terakhir \"Saat Mimpi Panjang Berakhir\"pada kesulitan Keras"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\" pada tingkat Keras"
   },
   Task_76242_Desc = {
-    Text = "Selesaikan bab terakhir \"Saat Mimpi Panjang Berakhir\""
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\""
   },
   Task_76243_Desc = {
-    Text = "Selesaikan Bab 1 dari Arc Bintang \"Kembali ke Kota Kabut\" dalam kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\" pada tingkat kesulitan Keras"
   },
   Task_76244_Desc = {
-    Text = "Selesaikan Bab 1 dari Arc Bintang \"Kembali ke Kota Kabut\" dalam kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\" pada tingkat kesulitan Keras"
   },
   Task_76245_Desc = {
-    Text = "Selesaikan bab terakhir 9-4"
+    Text = "Selesaikan Bab Akhir 9-4 dalam Operasi Investigasi"
   },
   Task_76246_Desc = {
-    Text = "Selesaikan Bab 1-6 dari Cerita Bintang"
+    Text = "Selesaikan Bagian 2 1-6 dalam Operasi Investigasi"
   },
   Task_76247_Desc = {
-    Text = "Menyelesaikan Bab 1 dari Arc Bintang\"Kembali ke Kota Kabut\""
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\""
   },
   Task_76248_Desc = {
-    Text = "Selesaikan Bab 1-5 Kesulitan Keras dari Cerita Bintang"
+    Text = "Selesaikan 5 level pertama Bab 1 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_76249_Desc = {
-    Text = "Selesaikan bab terakhir \"Saat Mimpi Panjang Berakhir\"pada kesulitan Keras"
+    Text = "Selesaikan Bab Akhir Operasi \"Akhir Mimpi Panjang\" pada tingkat Keras"
   },
   Task_76250_Desc = {
-    Text = "Selesaikan Bab Akhir 9-3 (Kesulitan: Keras)"
+    Text = "Selesaikan 3 level pertama Bab Akhir pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_76251_Desc = {
-    Text = "Selesaikan bab terakhir 9-4"
+    Text = "Selesaikan Bab Akhir 9-4 dalam Operasi Investigasi"
   },
   Task_76252_Desc = {
-    Text = "Menyelesaikan Bab 1 dari Arc Bintang\"Kembali ke Kota Kabut\""
+    Text = "Selesaikan Operasi Bagian 2 Bab 1 \"Kembali ke Kota Kabut\""
   },
   Task_76339_Desc = {
     Text = "Selesaikan \"Kembali ke Laut Abu\" dengan tingkat kesulitan apa pun"
@@ -24665,39 +25127,6 @@ Geografi adalah kebohongan para penguasa.
   Task_78730_Desc = {
     Text = "Gelombang Gelap Serangga IV"
   },
-  Task_78740_Desc = {
-    Text = "Mendapatkan Genesis Tuan Tidur dengan Mencerahkan 6"
-  },
-  Task_78740_Name = {
-    Text = "Mendapatkan Genesis Tuan Tidur dengan Mencerahkan 6"
-  },
-  Task_78740_UnlockCondDesc = {
-    Text = "Aktivitas@Paket Hadiah Mencerahkan Sang Pemilik Genesis Pembangun Aktivitas"
-  },
-  Task_78741_Desc = {
-    Text = "Affiniti Genesis mencapai level 10"
-  },
-  Task_78742_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_78743_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_78745_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_78746_UnlockCondDesc = {
-    Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
-  },
-  Task_78748_Desc = {
-    Text = "Mendapatkan Genesis Tuan Tidur saat Mencerahkan 2"
-  },
-  Task_78748_Name = {
-    Text = "Mendapatkan Genesis Tuan Tidur saat Mencerahkan 2"
-  },
-  Task_78748_UnlockCondDesc = {
-    Text = "Aktivitas@Paket Hadiah Mencerahkan Sang Pemilik Genesis Pembangun Aktivitas"
-  },
   Task_78763_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
@@ -25257,10 +25686,10 @@ Geografi adalah kebohongan para penguasa.
   },
   Task_80241_Name = {Text = "Tujuan"},
   Task_80286_Desc = {
-    Text = "Menyelesaikan bab 2-9 dari bagian Starry"
+    Text = "Selesaikan Bagian 2 2-9 dalam Operasi Investigasi"
   },
   Task_80287_Desc = {
-    Text = "Menyelesaikan bab 2-6 dari bagian Starry dengan tingkat kesulitan Keras"
+    Text = "Selesaikan 6 level pertama Bab 2 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_80288_Desc = {
     Text = "Menyelesaikan acara penyelidikan \"@1@2\""
@@ -25284,13 +25713,13 @@ Geografi adalah kebohongan para penguasa.
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_80292_Desc = {
-    Text = "Menyelesaikan Chapter 2 \"Metamorfosis\" dari Star Chapter"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   Task_80293_Desc = {
-    Text = "Menyelesaikan Chapter 2 \"Metamorfosis\" dari Star Chapter dengan tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\" pada tingkat kesulitan Keras"
   },
   Task_80294_Desc = {
-    Text = "Menyelesaikan bab 2-6 dari bagian Starry dengan tingkat kesulitan Keras"
+    Text = "Selesaikan 6 level pertama Bab 2 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_80295_Desc = {
     Text = "Dalam penyelidikan acara \"@1@2\", terjadi resonansi sebanyak 9 kali."
@@ -25320,7 +25749,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Gema Transformasi"
   },
   Task_80298_Desc = {
-    Text = "Menyelesaikan bab 2-9 dari bagian Starry"
+    Text = "Selesaikan Bagian 2 2-9 dalam Operasi Investigasi"
   },
   Task_80299_Desc = {
     Text = "Dalam penyelidikan acara \"@1@2\" terjadi resonansi sebanyak 11 kali."
@@ -25335,7 +25764,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_80301_Desc = {
-    Text = "Menyelesaikan Chapter 2 \"Metamorfosis\" dari Star Chapter"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\""
   },
   Task_80302_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
@@ -25359,7 +25788,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_80310_Desc = {
-    Text = "Menyelesaikan Chapter 2 \"Metamorfosis\" dari Star Chapter dengan tingkat kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 2 \"Metamorfosis\" pada tingkat kesulitan Keras"
   },
   Task_80419_Name = {
     Text = "Ulangi melawan bagian bintang 2_18"
@@ -25485,7 +25914,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Ventilasi Mimpi"
   },
   Task_81083_Desc = {
-    Text = "Kedalaman Laut yang Misterius·Kegilaan"
+    Text = "Terdampar di Laut Mendalam·Kesetanan"
   },
   Task_81084_Desc = {
     Text = "Menyelesaikan \"Elegi Terakhir\" pada tingkat kesulitan apapun"
@@ -25572,7 +26001,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Menyelesaikan \"Elegi Terakhir\" pada tingkat kesulitan Kegilaan"
   },
   Task_81112_Desc = {
-    Text = "Kedalaman Laut yang Misterius·Menang"
+    Text = "Terdampar di Laut Mendalam·Menyelesaikan tahap"
   },
   Task_81113_Desc = {
     Text = "Menyelesaikan \"Lintasan Bintang\" pada tingkat kesulitan apapun"
@@ -25593,7 +26022,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Menyelesaikan \"Piringan Bintang Pudar\" pada tingkat kesulitan apapun"
   },
   Task_81119_Desc = {
-    Text = "Kedalaman Laut yang Misterius·Alam"
+    Text = "Terdampar di Laut Mendalam·Realm"
   },
   Task_81120_Desc = {
     Text = "Menggunakan Pembangun alam Kekacauan untuk menang dalam \"Pengembaraan Laut dalam\" sebanyak 2 kali"
@@ -25961,14 +26390,8 @@ Geografi adalah kebohongan para penguasa.
   Task_90867_Desc = {
     Text = "Kreasi Seribu Harapan I"
   },
-  Task_90868_Desc = {
-    Text = "Teks sementara·Gratis"
-  },
   Task_90869_Desc = {
     Text = "Lagu Duka Ruang KepalaVII"
-  },
-  Task_90870_Desc = {
-    Text = "Teks sementara IV"
   },
   Task_90871_Desc = {
     Text = "Takdir Koneksional III"
@@ -25981,9 +26404,6 @@ Geografi adalah kebohongan para penguasa.
   },
   Task_90874_Desc = {
     Text = "Gerakan dari Laut Abadi VI"
-  },
-  Task_90875_Desc = {
-    Text = "Teks Sementara I"
   },
   Task_90876_Desc = {
     Text = "Gerakan dari Laut Abadi · Gratis"
@@ -26006,17 +26426,8 @@ Geografi adalah kebohongan para penguasa.
   Task_90882_Desc = {
     Text = "Takdir Konekat II"
   },
-  Task_90883_Desc = {
-    Text = "Teks sementara V"
-  },
   Task_90884_Desc = {
     Text = "Lagu Duka Ruang KepalaV"
-  },
-  Task_90885_Desc = {
-    Text = "Teks sementara VI"
-  },
-  Task_90886_Desc = {
-    Text = "Teks sementara VII"
   },
   Task_90887_Desc = {
     Text = "Jalan Takdir Konjugasi VI"
@@ -26038,9 +26449,6 @@ Geografi adalah kebohongan para penguasa.
   },
   Task_90893_Desc = {
     Text = "Gerakan dari Laut Abadi II"
-  },
-  Task_90894_Desc = {
-    Text = "Teks sementara III"
   },
   Task_90895_Desc = {
     Text = "Jalan Takdir KonjugatVII"
@@ -26071,9 +26479,6 @@ Geografi adalah kebohongan para penguasa.
   },
   Task_90904_Desc = {
     Text = "Kreasi Seribu Harapan VII"
-  },
-  Task_90905_Desc = {
-    Text = "Teks Sementara II"
   },
   Task_91028_Desc = {
     Text = "Selesaikan\"Mahkota Pejuang\"dengan tingkat kesulitan kegilaa"
@@ -26275,7 +26680,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_91358_Desc = {
-    Text = "Menyelesaikan Bagian Utama Bintang Bab 3 3-5"
+    Text = "Selesaikan Bagian 2 3-5 dalam Operasi Investigasi"
   },
   Task_91359_Desc = {
     Text = "Menyelesaikan acara penyelidikan \"@1@2\""
@@ -26290,10 +26695,10 @@ Geografi adalah kebohongan para penguasa.
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_91361_Desc = {
-    Text = "Menyelesaikan Bagian Utama Bintang Bab 3 3-5 dengan kesulitan Keras"
+    Text = "Selesaikan 5 level pertama Bab 3 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_91362_Desc = {
-    Text = "Menyelesaikan Bagian Utama Bintang Bab 3\"Menyenangkan\"dengan kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\" pada tingkat kesulitan Keras"
   },
   Task_91363_Desc = {
     Text = "Selesaikan investigasi peristiwa \"Santapan\" dalam tingkat kesulitan keras"
@@ -26305,7 +26710,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_91365_Desc = {
-    Text = "Menyelesaikan Bagian Utama Bintang Bab 3\"Menyenangkan\""
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\""
   },
   Task_91366_UnlockCondDesc = {
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
@@ -26329,16 +26734,16 @@ Geografi adalah kebohongan para penguasa.
     Text = "Silakan dapatkan paket hadiah sebelumnya terlebih dahulu."
   },
   Task_91379_Desc = {
-    Text = "Menyelesaikan Bagian Utama Bintang Bab 3 2-5 dengan kesulitan Keras"
+    Text = "Selesaikan 5 level pertama Bab 3 Bagian 2 pada tingkat Keras dalam Operasi Investigasi"
   },
   Task_91380_Desc = {
-    Text = "Menyelesaikan Bagian Utama Bintang Bab 3 2-5"
+    Text = "Selesaikan Bagian 2 3-5 dalam Operasi Investigasi"
   },
   Task_91381_Desc = {
-    Text = "Menyelesaikan Bagian Utama Bintang Bab 3\"Menyenangkan\"dengan kesulitan Keras"
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\" pada tingkat kesulitan Keras"
   },
   Task_91382_Desc = {
-    Text = "Menyelesaikan Bagian Utama Bintang Bab 3\"Menyenangkan\""
+    Text = "Selesaikan Operasi Bagian 2 Bab 3 \"Kenyang\""
   },
   Task_91436_Desc = {
     Text = "Mencapai total 1 kemenangan di musim ini"
@@ -26865,7 +27270,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Menyelesaikan 1 kali Tingkat Uji Coba Kekacauan \"24\""
   },
   Task_96840_Desc = {
-    Text = "Gulungan Gambar Dimensi Lain · Menyelesaikan"
+    Text = "Gulungan Dunia Lain·Menyelesaikan tahap"
   },
   Task_96841_Desc = {
     Text = "Menyelesaikan\"Perubahan Neraka\"dalam kesulitan yang diinginkan"
@@ -26913,7 +27318,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Menyelesaikan\"Pesta yang Terhenti\"dalam kesulitan apa pu"
   },
   Task_96856_Desc = {
-    Text = "Gulungan Gambar Dimensi Lain · Alam"
+    Text = "Gulungan Dunia Lain·Realm"
   },
   Task_96857_Desc = {
     Text = "Menggunakan Pembangun di Alam laut dalam untuk menang 2 kali di\"Gulungan Dunia yang Berbeda\""
@@ -26946,7 +27351,7 @@ Geografi adalah kebohongan para penguasa.
     Text = "Menyelesaikan\"Tumpukan Mimpi\"dalam kesulitan apa pu"
   },
   Task_96867_Desc = {
-    Text = "Gulungan Gambar Dimensi Lain · Kegilaan"
+    Text = "Gulungan Dunia Lain·Kesetanan"
   },
   Task_96868_Desc = {
     Text = "Menyelesaikan\"Pesta yang Terhenti\"dalam kesulitan apa pu"

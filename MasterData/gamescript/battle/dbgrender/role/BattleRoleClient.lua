@@ -305,9 +305,17 @@ function BattleRoleClient:OnMonsterChangePos(battleFieldPos)
   end
   local monsterSpawnPoints = bg.battleScene.spawnPointMap[camp]
   local spawnPoint = monsterSpawnPoints[battleFieldPos]
+  local moveDuration = 0.3
   for i, awakerClient in ipairs(self.awakerList) do
     awakerClient.spawnPoint = spawnPoint
-    awakerClient.rootNode.transform:DOMove(awakerClient:GetSpawnPosition(), 0.3)
+    awakerClient.rootNode.transform:DOMove(awakerClient:GetSpawnPosition(), moveDuration)
+  end
+  if self.statusUI and self.statusUI.RebindFloatingTextPos then
+    bg.battleRender:PerformWithDelay(moveDuration, function()
+      if self.statusUI and self.statusUI.RebindFloatingTextPos then
+        self.statusUI:RebindFloatingTextPos()
+      end
+    end, self)
   end
 end
 
@@ -617,8 +625,7 @@ function BattleRoleClient:RecreateRoleUINode()
           end
         end
       end, function()
-        do return bg.battlePanel.GetUIVisible end
-        return bg.battlePanel.GetUIVisible, bg.battlePanel
+        return bg.battlePanel:GetUIVisible()
       end, true)
     end
   end
@@ -739,8 +746,7 @@ function BattleRoleClient:GetFootPos()
 end
 
 function BattleRoleClient:GetRootNode()
-  do return bg.battleScene.GetSfxAttachmentPoint, bg.battleScene end
-  return bg.battleScene.GetSfxAttachmentPoint, bg.battleScene, self.camp
+  return bg.battleScene:GetSfxAttachmentPoint(self.camp)
 end
 
 function BattleRoleClient:GetEnergy()
@@ -1084,8 +1090,7 @@ function BattleRoleClient:OnTentacleAttack(data)
 end
 
 function BattleRoleClient:GetProperty(propertyType)
-  do return self.roleDataModel.GetProperty, self.roleDataModel end
-  return self.roleDataModel.GetProperty, self.roleDataModel, propertyType
+  return self.roleDataModel:GetProperty(propertyType)
 end
 
 function BattleRoleClient:GetAwakerProperty(awakerUid, propertyType)
@@ -1094,8 +1099,7 @@ function BattleRoleClient:GetAwakerProperty(awakerUid, propertyType)
 end
 
 function BattleRoleClient:GetAwakerLevel(awakerTid)
-  do return self.roleDataModel.GetAwakerLevel, self.roleDataModel end
-  return self.roleDataModel.GetAwakerLevel, self.roleDataModel, awakerTid
+  return self.roleDataModel:GetAwakerLevel(awakerTid)
 end
 
 function BattleRoleClient:GetTeamLevel()
@@ -1151,14 +1155,12 @@ end
 function BattleRoleClient:GetSchoolName()
   local school = self.roleDataModel.schoolConfigId
   local schoolCfg = bg.DT.SchoolConfig[school]
-  do return LT.Text end
-  return LT.Text, schoolCfg.Name
+  return LT.Text(schoolCfg.Name)
 end
 
 function BattleRoleClient:GetSchoolTips(schoolId)
   local schoolArgs = self.roleDataModel.schoolArgs[schoolId] or {}
-  do return AwakerDataUtils.GetSchoolTips, schoolId, bg.isPVE end
-  return AwakerDataUtils.GetSchoolTips, schoolId, bg.isPVE, schoolArgs
+  return AwakerDataUtils.GetSchoolTips(schoolId, bg.isPVE, schoolArgs)
 end
 
 function BattleRoleClient:GetSchoolTipsIcon(schoolId)
@@ -1207,8 +1209,7 @@ end
 
 function BattleRoleClient:GetPlayingPvpVoiceTid()
   if self.statusUI then
-    do return self.statusUI.GetPlayingPvpVoiceTid end
-    return self.statusUI.GetPlayingPvpVoiceTid, self.statusUI
+    return self.statusUI:GetPlayingPvpVoiceTid()
   end
 end
 

@@ -5,6 +5,16 @@ function AlertConfirm3View:ctor(data, callback, params, playAnim)
   self.params = params
 end
 
+function AlertConfirm3View:OnEnterView()
+  Super.OnEnterView(self)
+  if self.params and self.params.forbidBack then
+    function self._backExpandFunc()
+    end
+    
+    UIManager.Instance:UpdateBackExpandFunc(self._backExpandFunc)
+  end
+end
+
 function AlertConfirm3View:PushBackCommand()
   if self.params and self.params.forbidBack then
     return

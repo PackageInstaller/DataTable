@@ -78,8 +78,7 @@ function Transition:ConditionsMet(input)
 end
 
 function Transition:On(trigger)
-  do return self.AddTrigger, self end
-  return self.AddTrigger, self, trigger
+  return self:AddTrigger(trigger)
 end
 
 function Transition:OnAny()
@@ -93,8 +92,7 @@ function Transition:If(condition)
 end
 
 function Transition:TransitionTo(state)
-  do return self:getOwnerState().TransitionTo, (self:getOwnerState()) end
-  return self:getOwnerState().TransitionTo, self:getOwnerState(), state
+  return self:getOwnerState():TransitionTo(state)
 end
 
 function Transition:OnEnter(enter)
@@ -108,13 +106,11 @@ function Transition:OnExit(exit)
 end
 
 function Transition:State(state)
-  do return self:getOwnerState().OwnerFsm.AddOrGetState, self:getOwnerState().OwnerFsm end
-  return self:getOwnerState().OwnerFsm.AddOrGetState, self:getOwnerState().OwnerFsm, state
+  return self:getOwnerState().OwnerFsm:AddOrGetState(state)
 end
 
 function Transition:GlobalTransitionTo(state)
-  do return self:getOwnerState().OwnerFsm.AddOrGetGlobalTransition, self:getOwnerState().OwnerFsm end
-  return self:getOwnerState().OwnerFsm.AddOrGetGlobalTransition, self:getOwnerState().OwnerFsm, state
+  return self:getOwnerState().OwnerFsm:AddOrGetGlobalTransition(state)
 end
 
 function Transition:SetPriority(priority)

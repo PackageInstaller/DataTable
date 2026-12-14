@@ -11,15 +11,13 @@ function SettleAwardItemNew:OnBind(binder)
   self.binder = binder
   binder:SetText(self.ui.Text_Obtain, string.format("+%s", self.data.itemCount))
   binder:BindToImageSync(self.ui.Image_Icon, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, self.data.itemTid
+    return ItemDataUtils.GetItemIcon(self.data.itemTid)
   end)
   if self.ui.Image_Icon then
     local IconImageComp = self.ui.Image_Icon:GetComponent(T_Image)
     if IconImageComp and IconImageComp.sprite == nil then
       binder:BindToImage(self.ui.Image_Icon, function()
-        do return ItemDataUtils.GetItemIcon end
-        return ItemDataUtils.GetItemIcon, self.data.itemTid
+        return ItemDataUtils.GetItemIcon(self.data.itemTid)
       end)
     end
   end
@@ -40,8 +38,7 @@ function SettleAwardItemNew:NeedShowExpLimitItem()
   end
   local expBonus = PlayerDataUtils.GetDRoleByField("expBonus") or 0
   if expBonus > 0 then
-    do return self._IsBonusExp end
-    return self._IsBonusExp, self
+    return self:_IsBonusExp()
   end
   return not self:_IsBonusExp()
 end

@@ -34,8 +34,7 @@ function Item2IconComp:OnBind(binder)
       if self.runtimeData.awaker == nil or 0 == self.runtimeData.awaker then
         return ""
       end
-      do return AwakerDataUtils.GetLittleIcon end
-      return AwakerDataUtils.GetLittleIcon, self.runtimeData.awaker
+      return AwakerDataUtils.GetLittleIcon(self.runtimeData.awaker)
     end)
     binder:BindToRaw(function(_, value)
       local groupStarTransform = self.ui.Group_Stars.transform

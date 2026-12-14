@@ -49,8 +49,7 @@ function AlchemyCompositeView:_OnInitConsumeListView()
     end
     return #self.model:GetShowConsumeList()
   end, function(view, index)
-    do return self._ConsumeItemCellAtIndex, self, view end
-    return self._ConsumeItemCellAtIndex, self, view, index
+    return self:_ConsumeItemCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -64,8 +63,7 @@ function AlchemyCompositeView:_OnInitCompositeListView()
     end
     return #self.model.compositeItemList
   end, function(view, index)
-    do return self._CompositeItemCellAtIndex, self, view end
-    return self._CompositeItemCellAtIndex, self, view, index
+    return self:_CompositeItemCellAtIndex(view, index)
   end)
   self.compositeListView:ReloadData()
 end
@@ -264,12 +262,12 @@ function AlchemyCompositeView:GetPayText()
   end
   local haveNum = ItemDataUtils.GetItemNum(self.model.curCompositeCurrencyTid)
   local costNum = self.model.curCompositeCurrencyCostNum
+  local haveStr = UICurrencyUtils.FormatTradeNum(haveNum)
+  local costStr = UICurrencyUtils.FormatTradeNum(costNum)
   if haveNum < costNum then
-    do return string.format, "<color=#FA3A50>%s</color>/%s", haveNum end
-    return string.format, "<color=#FA3A50>%s</color>/%s", haveNum, costNum
+    return string.format("<color=#FA3A50>%s</color>/%s", haveStr, costStr)
   end
-  do return string.format, "%s/%s", haveNum end
-  return string.format, "%s/%s", haveNum, costNum
+  return string.format("%s/%s", haveStr, costStr)
 end
 
 function AlchemyCompositeView:GetMoneyImage()

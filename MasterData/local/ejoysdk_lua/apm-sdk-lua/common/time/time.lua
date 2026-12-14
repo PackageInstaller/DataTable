@@ -126,8 +126,7 @@ end
 
 function M.localdate(sec, tz, t)
   tz = tz or M.TZ
-  do return M.date, sec + tz * secondsPerHour end
-  return M.date, sec + tz * secondsPerHour, t
+  return M.date(sec + tz * secondsPerHour, t)
 end
 
 local tmp = {}
@@ -138,8 +137,7 @@ function M.format(sec, utc)
   else
     M.localdate(sec, nil, tmp)
   end
-  do return string.format, "%4d-%02d-%02d %02d:%02d:%02d", tmp.year, tmp.month, tmp.day, tmp.hour, tmp.min end
-  return string.format, "%4d-%02d-%02d %02d:%02d:%02d", tmp.year, tmp.month, tmp.day, tmp.hour, tmp.min, tmp.sec
+  return string.format("%4d-%02d-%02d %02d:%02d:%02d", tmp.year, tmp.month, tmp.day, tmp.hour, tmp.min, tmp.sec)
 end
 
 function M.parse(str)

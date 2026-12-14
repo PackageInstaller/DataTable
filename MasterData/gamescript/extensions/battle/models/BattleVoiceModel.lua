@@ -20,6 +20,9 @@ function BattleVoiceModel:AddToPlayVoiceInfo(voiceInfo)
   if bg and bg.isReplay then
     return
   end
+  if not bg or not bg.isPVP then
+    return
+  end
   table.insert(self._toPlayVoiceInfoList, voiceInfo)
   EventMgr.Instance.PvpAddToPlayVoiceInfo:Dispatch(voiceInfo.voiceTid)
 end

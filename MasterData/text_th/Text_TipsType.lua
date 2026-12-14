@@ -525,10 +525,10 @@ local Text_TipsType = readonly({
     Text = "ซ่อมเสร็จแล้ว"
   },
   TipsType_10133_Desc = {
-    Text = "GM เพิ่มไอเทมตามชื่อไอเทม【\"..arg1..\"】ไม่พบไอเทมที่ตรงกัน"
+    Text = "GM เพิ่มไอเทมตามชื่อไอเทม【{s1}】ไม่พบไอเทมที่เกี่ยวข้อง"
   },
   TipsType_10134_Desc = {
-    Text = "เหตุการณ์【\"..arg1..\"】ไม่มีอยู่"
+    Text = "อีเวนต์【{s1}】ไม่มีอยู่"
   },
   TipsType_10135_Desc = {
     Text = "ปัจจุบัน: กด{s1}"
@@ -939,7 +939,7 @@ local Text_TipsType = readonly({
     Text = "ยืนยัน"
   },
   TipsType_10272_Desc = {
-    Text = "เซิร์ฟเวอร์ยังไม่เปิดให้บริการ โปรดลองอีกครั้งในภายหลัง。"
+    Text = "เซิร์ฟเวอร์ยังไม่เปิดให้บริการ โปรดลองใหม่อีกครั้งในภายหลัง."
   },
   TipsType_10273_Desc = {
     Text = "ดำเนินการสำเร็จ"
@@ -1785,7 +1785,7 @@ local Text_TipsType = readonly({
     Text = "ขณะนี้คุณได้ครอบครองสิ่งสร้างนี้แล้ว ไม่สามารถรับซ้ำได้"
   },
   TipsType_10558_Desc = {
-    Text = "กำลังจะรับเนื้อหาจากคลิปบอร์ดและทำการ<Positive:【วาง】>，\nคุณต้องการยืนยันหรือไม่?"
+    Text = "กำลังจะรับเนื้อหาจากคลิปบอร์ดของระบบและทำการ<Positive:【วาง】>,\nยืนยันหรือไม่?"
   },
   TipsType_10558_LeftBtnDesc = {
     Text = "ยกเลิก"
@@ -1821,7 +1821,7 @@ local Text_TipsType = readonly({
     Text = "ระบบการสื่อสารเงินใจมีปัญหา กรุณาตรวจสอบเน็ตเวิร์คแล้วลองใหม่({s1})"
   },
   TipsType_10566_Desc = {
-    Text = "เงินใจการสื่อสารผิดปกติ, กรุณาลองอีกครั้งในภายหลัง({s1})"
+    Text = "การสื่อสารเงินใจผิดปกติ โปรดลองใหม่อีกครั้งในภายหลัง({s1})"
   },
   TipsType_10567_Desc = {
     Text = "ไม่สามารถรับข้อมูลเซิร์ฟเวอร์ได้！{s1}"
@@ -2049,7 +2049,7 @@ local Text_TipsType = readonly({
     Text = "คำแนะนำ"
   },
   TipsType_10628_Desc = {
-    Text = "ชื่อใหม่ต้องไม่ซ้ำกับชื่อเดิม"
+    Text = "การเปลี่ยนชื่อไม่สามารถซ้ำกับชื่อปัจจุบันได้"
   },
   TipsType_10629_Desc = {
     Text = "โปรดป้อน {s1}~{s2} ตัวอักษร"
@@ -2226,7 +2226,7 @@ local Text_TipsType = readonly({
     Text = "ได้เปลี่ยนเป็นความเร็ว 2 เท่า"
   },
   TipsType_10722_Desc = {
-    Text = "ทางเข้าโรงเรียนกำลังแน่น กรุณาลองใหม่ภายหลัง"
+    Text = "ทางเข้าโรงเรียนกำลังแออัด โปรดลองใหม่อีกครั้งในภายหลัง"
   },
   TipsType_10723_Desc = {
     Text = "การบันทึกเสร็จสมบูรณ์"
@@ -2421,7 +2421,7 @@ local Text_TipsType = readonly({
     Text = "การดำเนินการแทนวันนี้ได้เสร็จสิ้นแล้ว ไม่สามารถทำซ้ำได้"
   },
   TipsType_10821_Desc = {
-    Text = "ขณะนี้ยังไม่มีสิ่งของ กรุณากลับมาใหม่อีกครั้งในภายหลัง"
+    Text = "ขณะนี้ยังไม่มีเสบียง โปรดกลับมาใหม่ในภายหลัง"
   },
   TipsType_10822_Desc = {
     Text = "กิจกรรมได้สิ้นสุดลงแล้ว"
@@ -4384,7 +4384,7 @@ local Text_TipsType = readonly({
     Text = "ยืนยัน"
   },
   TipsType_20188_Desc = {
-    Text = "พื้นที่จัดเก็บไม่เพียงพอ ต้องสำรองพื้นที่อย่างน้อย{s1} หากไม่เช่นนั้นอาจทำให้เกิดการสูญเสียทรัพยากรในระหว่างการทำงาน คุณต้องการดาวน์โหลดใหม่หรือไม่?"
+    Text = "พื้นที่จัดเก็บข้อมูลไม่เพียงพอ จำเป็นต้องสำรองพื้นที่จัดเก็บข้อมูลอย่างน้อย {s1} มิฉะนั้นอาจทำให้ทรัพยากรสูญหายระหว่างการทำงาน ต้องการดาวน์โหลดทรัพยากรใหม่ต่อไปหรือไม่?"
   },
   TipsType_20188_LeftBtnDesc = {
     Text = "ยกเลิก"
@@ -4640,7 +4640,7 @@ local Text_TipsType = readonly({
     Text = "ยืนยัน"
   },
   TipsType_20222_Desc = {
-    Text = "พื้นที่จัดเก็บไม่เพียงพอ ต้องสำรองพื้นที่อย่างน้อย{s1} มิฉะนั้นอาจทำให้เกิดการสูญเสียทรัพยากรในระหว่างการทำงาน คุณต้องการดาวน์โหลดใหม่หรือไม่?"
+    Text = "พื้นที่จัดเก็บข้อมูลไม่เพียงพอ จำเป็นต้องสำรองพื้นที่จัดเก็บข้อมูลอย่างน้อย {s1} มิฉะนั้นอาจทำให้ทรัพยากรสูญหายระหว่างการทำงาน ต้องการดาวน์โหลดทรัพยากรใหม่ต่อไปหรือไม่?"
   },
   TipsType_20222_LeftBtnDesc = {
     Text = "ยกเลิก"
@@ -4897,7 +4897,7 @@ local Text_TipsType = readonly({
     Text = "การยืนยันคำเชิญ"
   },
   TipsType_20353_Desc = {
-    Text = "รหัสเชิญถูกคัดลอกไปยังคลิปบอร์ดแล้ว"
+    Text = "รหัสเชิญถูกคัดลอกไปยังคลิปบอร์ดแล้ว."
   },
   TipsType_20354_Desc = {
     Text = "ท่านเป็นผู้เชิญของอีกฝ่ายแล้ว"
@@ -5137,6 +5137,30 @@ local Text_TipsType = readonly({
   TipsType_AwakerRandomChestConfirm_Title = {
     Text = "ยืนยันการใช้"
   },
+  TipsType_BacktrackJumptoPassportTips_Desc = {
+    Text = "ปลดล็อกหัวข้อหลัก เพื่อย้อนกลับไปเล่นการต่อสู้ได้ไม่จำกัดจำนวนครั้งในช่วงเวลาที่หัวข้อประจำรอบนี้ยังดำเนินอยู่。\nต้องการไปปลดล็อกหรือไม่？"
+  },
+  TipsType_BacktrackJumptoPassportTips_LeftBtnDesc = {
+    Text = "ยกเลิก"
+  },
+  TipsType_BacktrackJumptoPassportTips_RightBtnDesc = {
+    Text = "ยืนยัน"
+  },
+  TipsType_BacktrackJumptoPassportTips_Title = {
+    Text = "ย้อนลำดับเวลา"
+  },
+  TipsType_BacktrackNoActionTips_Desc = {
+    Text = "รอบนี้ยังไม่ได้ดำเนินการใดๆ。\nยืนยันการย้อนกลับหรือไม่？"
+  },
+  TipsType_BacktrackNoActionTips_LeftBtnDesc = {
+    Text = "ยกเลิก"
+  },
+  TipsType_BacktrackNoActionTips_RightBtnDesc = {
+    Text = "ยืนยัน"
+  },
+  TipsType_BacktrackNoActionTips_Title = {
+    Text = "ย้อนลำดับเวลา"
+  },
   TipsType_BattleCreateFail_Desc = {
     Text = "การสร้างการต่อสู้ล้มเหลว"
   },
@@ -5237,7 +5261,7 @@ local Text_TipsType = readonly({
     Text = "ยกเลิกการเก็บ"
   },
   TipsType_CoinBulkBuyConfirm_Desc = {
-    Text = "ต้องการใช้「คูปองทองกุหลาบ」× {s1} เพื่อซื้อหรือไม่?"
+    Text = "ต้องการใช้「{s1}」× {s2} เพื่อซื้อหรือไม่？"
   },
   TipsType_CoinBulkBuyConfirm_LeftBtnDesc = {
     Text = "ยกเลิก"
@@ -5261,7 +5285,7 @@ local Text_TipsType = readonly({
     Text = "ยืนยัน"
   },
   TipsType_DiskSpaceNotEnough_Desc = {
-    Text = "พื้นที่จัดเก็บไม่เพียงพอ คุณต้องการดำเนินการดาวน์โหลดต่อหรือไม่?"
+    Text = "พื้นที่จัดเก็บไม่เพียงพอ ต้องการดำเนินการดาวน์โหลดต่อหรือไม่?"
   },
   TipsType_DiskSpaceNotEnough_LeftBtnDesc = {
     Text = "ยกเลิก"
@@ -5287,6 +5311,15 @@ local Text_TipsType = readonly({
   TipsType_FilterMaxAwakerCountTips_Desc = {
     Text = "เลือกผู้ปลุกได้สูงสุด {s1} คนเพื่อทำการกรอง"
   },
+  TipsType_FirstFreeRevivalTips_Desc = {
+    Text = "กุญแจเงินสัมผัสได้ถึงวิกฤตร้ายแรง เปิดใช้งานร่างกายจิตวิญญาณฉุกเฉินหรือไม่?\n<Blue:(การฟื้นคืนชีพครั้งแรกไม่ใช้ร่างกายจิตวิญญาณฉุกเฉิน)>"
+  },
+  TipsType_FirstFreeRevivalTips_RightBtnDesc = {
+    Text = "ยืนยัน"
+  },
+  TipsType_FirstFreeRevivalTips_Title = {
+    Text = "ยืนยันฟื้นคืนชีพ"
+  },
   TipsType_FollowBackConfirm_Desc = {
     Text = "คุณแน่ใจหรือว่าจะติดตามผู้ติดตามจำนวน <color=#5EF2FF>{s1}</color> คนในหน้าปัจจุบัน?\n\n<color=#96947F>ติดตามปัจจุบัน </color>{s2}<color=#A0A0A0>/{s3}\nหลังจากเกินขีดจำกัด จะไม่สามารถติดตามได้</color>"
   },
@@ -5310,6 +5343,15 @@ local Text_TipsType = readonly({
   },
   TipsType_FrenziedOmenUpgradeConfirm_Title = {
     Text = "ยืนยันการเสริมสร้าง"
+  },
+  TipsType_GMVersionCheckTips_Desc = {
+    Text = "ตรวจพบเวอร์ชันใหม่ โปรดอัปเดตทันที：\n{s1}\n(สามารถปิดได้ใน GM)"
+  },
+  TipsType_GMVersionCheckTips_RightBtnDesc = {
+    Text = "ยืนยัน"
+  },
+  TipsType_GMVersionCheckTips_Title = {
+    Text = "ข้อมูลเวอร์ชัน"
   },
   TipsType_GnosticPotentialUpgradeConfirm_Desc = {
     Text = "การดำเนินการนี้จะใช้ทรัพยากรจำนวนมาก เหมาะสำหรับผู้ที่ต้องการพัฒนาความสามารถของร่างตื่นให้ถึงขีดสุด ยืนยันการเสริมสร้าง「จิตวิญญาณภายใน」หรือไม่?"
@@ -5346,6 +5388,9 @@ local Text_TipsType = readonly({
   },
   TipsType_LimitAwakerEnlightenmentOverflowTips_Title = {
     Text = "ตกลง"
+  },
+  TipsType_MainCopyHardUnlockTips_Desc = {
+    Text = "ปลดล็อกหลังจากผ่าน{s1}ด่าน「{s2}」."
   },
   TipsType_MainResetBG_Desc = {
     Text = "ต้องการรีเซ็ตพื้นหลังหอพัก <Blue:「ภาพ」> และ <Blue:「ดนตรี」> ให้เป็นค่าเริ่มต้นหรือไม่?"
@@ -5384,10 +5429,10 @@ local Text_TipsType = readonly({
     Text = "การสอบสวนล้มเหลว"
   },
   TipsType_PVEReplayErrorTips_Desc = {
-    Text = "เกิดข้อผิดพลาดในการตรวจสอบการเล่นย้อนหลัง กรุณาลองอีกครั้งในภายหลัง"
+    Text = "รับรีเพลย์การต่อสู้ล้มเหลว โปรดลองใหม่อีกครั้งในภายหลัง"
   },
   TipsType_PVEReplayMaxRounds_Desc = {
-    Text = "การเล่นซ้ำได้เกินขีดจำกัดสูงสุด 25 รอบ,     \nการเล่นซ้ำสิ้นสุดลง."
+    Text = "การเล่นซ้ำถึงขีดจำกัดสูงสุดที่ {s1} รอบแล้ว，\nการเล่นซ้ำสิ้นสุดลง。"
   },
   TipsType_PVEReplayMaxRounds_RightBtnDesc = {
     Text = "ยืนยัน"
@@ -5414,7 +5459,7 @@ local Text_TipsType = readonly({
     Text = "คัดลอกไปยังคลิปบอร์ดแล้ว"
   },
   TipsType_PVETeamShareCodeError_Desc = {
-    Text = "ไม่สามารถระบุได้อย่างถูกต้องว่ามีในคลิปบอร์ด <color=#5EF2FF>การดำเนินการสืบสวน</color> การจัดทีม"
+    Text = "ไม่สามารถระบุทีม <color=#5EF2FF>ปฏิบัติการสืบสวน</color> ในคลิปบอร์ดได้อย่างถูกต้อง"
   },
   TipsType_PVETeamShareCodeSaveTips_Desc = {
     Text = "ต้องการยืนยันการบันทึกการจัดทีมที่ตรงกับรหัสนี้หรือไม่?\nส่วนที่ไม่ถือครองการจัดทีมจะถูกเว้นว่าง."
@@ -5462,7 +5507,7 @@ local Text_TipsType = readonly({
     Text = "ยืนยันยอมแพ้"
   },
   TipsType_PVPTeamShareCodeError_Desc = {
-    Text = "ไม่สามารถระบุได้อย่างถูกต้องว่ามีในคลิปบอร์ด <color=#5EF2FF>การเล่นร่วมกันในเฟส</color> การจัดทีม"
+    Text = "ไม่สามารถระบุทีม <color=#5EF2FF>ประลองเฟส</color> ในคลิปบอร์ดได้อย่างถูกต้อง"
   },
   TipsType_PVP_PasswordBattle_BlockTips_Desc = {
     Text = "ต้องการบล็อกผู้พิทักษ์คนนี้หรือไม่?"
@@ -5502,13 +5547,13 @@ local Text_TipsType = readonly({
     Text = "「ไอออนพื้นฐานที่มีฤทธิ์」\n·หลังปลดล็อก ในช่วงหัวข้อหลักของเทอมนี้ รางวัลสะสม「ไอออนพื้นฐานที่มีฤทธิ์」ที่ได้รับจาก「การฝึกประจำวัน」ซึ่งรวมถึง「จุดเริ่มต้นของความเป็นจริง」,     「แกนบริสุทธิ์」,     「ประสบการณ์」,     「เงินใจ」จะเพิ่มเป็น 3 เท่า หลังซื้อ「หัวข้อหลัก」จะได้รับส่วนต่างโบนัสเพิ่มเติมของรางวัลสะสม「ไอออนพื้นฐานที่มีฤทธิ์」ที่รับไปแล้วในเทอมนี้ย้อนหลัง"
   },
   TipsType_PassportHoistTips2_Desc = {
-    Text = "「การย้อนเวลา」\n·สามารถย้อนกลับไปยังรอบที่เคยประสบในระหว่างการต่อสู้.\n·สามารถย้อนกลับไปยังรอบใดก็ได้ใน 25 รอบแรกของการต่อสู้.\n·ยังสามารถใช้ฟังก์ชันย้อนกลับไปยังรอบก่อนหน้านี้หลังจากการท้าชิงใหม่."
+    Text = "「การย้อนเวลา」\n·ผู้รักษาความลับมีโอกาส「การย้อนเวลา」วันละ 5 ครั้ง。\n·หลังปลดล็อกหัวข้อหลักแล้ว สามารถใช้「การย้อนเวลา」ได้<color=#5EF2FF>ไม่จำกัดจำนวนครั้ง</color>。\n·「การย้อนเวลา」สามารถย้อนกลับไปยังรอบใดก็ได้ที่ผ่านไปแล้วในการต่อสู้。\n·หลังท้าทายใหม่แล้ว ยังคงสามารถใช้ฟังก์ชันการย้อนเวลาเพื่อกลับไปยังรอบก่อนหน้าได้。"
   },
   TipsType_PassportHoistTips3_Desc = {
     Text = "「การเล่นในมิติ」\n·หลังจากปลดล็อก ระยะเวลาโครงการนี้สามารถใช้งาน「การเล่นในมิติ」การ์ดทั้งหมด"
   },
   TipsType_Password_CopiedTips_Desc = {
-    Text = "<color=#5EF2FF>ค่าของเฟส</color> ถูกคัดลอกไปยังคลิปบอร์ดแล้ว"
+    Text = "<color=#5EF2FF>ค่าเฟส</color> ถูกคัดลอกไปยังคลิปบอร์ดแล้ว"
   },
   TipsType_PayMoneyBuyConfirmDescDetail_Desc = {
     Text = "ต้องการใช้<Blue:「ของเหลวต้นกำเนิด」× {s1} >เพื่อซื้อหรือไม่?\n\n<size=30><color=#ACBFCA>เมื่อใช้「ของเหลวต้นกำเนิด」จะหักจาก「ของเหลวต้นกำเนิด」ที่ได้รับเป็นของขวัญก่อน\n(สกัด：{s2},     ของขวัญ：{s3})</color></size>"
@@ -5547,6 +5592,32 @@ local Text_TipsType = readonly({
   },
   TipsType_PvpMatchingInterruptTips_Desc = {
     Text = "ตรวจพบเครือข่ายผิดปกติ การจับคู่ถูกขัดจังหวะ."
+  },
+  TipsType_PvpRecoverHideCommentConfirm_Desc = {
+    Text = "ต้องการกู้คืนความคิดเห็นทั้งหมดของเขาหรือไม่?"
+  },
+  TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc = {Text = "ไม่"},
+  TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc = {Text = "ใช่"},
+  TipsType_PvpRecoverHideCommentConfirm_Title = {
+    Text = "กู้คืนที่ซ่อนไว้"
+  },
+  TipsType_PvpSpectateNotCorAttentionTip_Desc = {
+    Text = "ต้องติดตามกันและกันจึงจะเข้าชมการต่อสู้ได้"
+  },
+  TipsType_PvpSpectateNotKickTip_Desc = {
+    Text = "คุณถูกเชิญออกจากการเข้าชมการต่อสู้นี้แล้ว"
+  },
+  TipsType_PvpSpectateNotKickTip_RightBtnDesc = {
+    Text = "ยืนยัน"
+  },
+  TipsType_PvpSpectateNotKickTip_Title = {
+    Text = "คำแนะนำ"
+  },
+  TipsType_PvpSpectateNotOnlineTip_Desc = {
+    Text = "ขณะนี้อีกฝ่ายไม่ได้อยู่ในการประลองเฟส จึงไม่สามารถเข้าชมได้"
+  },
+  TipsType_PvpSpectateNotOpenTip_Desc = {
+    Text = "ผู้รักษาความลับคนนี้ไม่ได้เปิดให้เข้าชมการต่อสู้"
   },
   TipsType_RailWayContinueReconnectSeasonSwitchTips_Desc = {
     Text = "อยู่ในระหว่างการต่อสู้ ต้องการสู้ต่อจากเดิมหรือไม่? \n「ขบวนรถแห่งปิติสุขที่แล่นเร็ว」ซีซันได้รับการอัปเดตแล้ว. การสู้ต่อสามารถทำภารกิจซีซันล่าสุดได้ แต่จะไม่สามารถเข้า「รายชื่อแขกวีไอพี」ได้."
@@ -5624,7 +5695,7 @@ local Text_TipsType = readonly({
     Text = "เกินจำนวนที่เลือกไว้"
   },
   TipsType_ServerRankDataLoading_Desc = {
-    Text = "ข้อมูลกระดานจัดอันดับนี้ยังโหลดไม่เสร็จสมบูรณ์ กรุณาเปิดหน้าจอใหม่อีกครั้งในภายหลัง"
+    Text = "ข้อมูลการจัดอันดับนี้ยังโหลดไม่เสร็จสิ้น โปรดเปิดหน้าต่างใหม่อีกครั้งในภายหลัง."
   },
   TipsType_ServerRankDataLoading_RightBtnDesc = {
     Text = "ยืนยัน"
@@ -5646,6 +5717,18 @@ local Text_TipsType = readonly({
   },
   TipsType_SocialRecordHideTips_Desc = {
     Text = "บันทึกการต่อสู้ถูกซ่อนอยู่"
+  },
+  TipsType_StageOverkillTips_Desc = {
+    Text = "ความยากระดับนี้ไม่มีอะไรต้องลุ้นสำหรับผู้รักษาความลับอีกต่อไป ความยากระดับยากมีรางวัลพิเศษเฉพาะ ต้องการลองท้าทายดูหรือไม่?"
+  },
+  TipsType_StageOverkillTips_LeftBtnDesc = {
+    Text = "ไว้คราวหน้าละกัน"
+  },
+  TipsType_StageOverkillTips_RightBtnDesc = {
+    Text = "ยืนยัน"
+  },
+  TipsType_StageOverkillTips_Title = {
+    Text = "รับมือได้อย่างง่ายดาย"
   },
   TipsType_SteamOverlayEnabledTips_Desc = {
     Text = "กรุณาเปิดใช้งาน 「ใช้งาน Steam Overlay ขณะเล่นเกม」 ใน Steam 「การตั้งค่า-ในเกม」 และ 「คุณสมบัติ-ทั่วไป」 ของเกมนี้ จากนั้นรีสตาร์ทเกมแล้วลองใหม่อีกครั้ง."
@@ -5693,6 +5776,16 @@ local Text_TipsType = readonly({
     Text = "ยังต้องสอบสวน"
   },
   TipsType_SubBestExperienceTips_ChapterS2_Title = {
+    Text = "สอบสวนตรวจสอบ"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc = {
+    Text = "เพื่อให้มั่นใจว่าประสบการณ์เนื้อเรื่องดีที่สุด ขอแนะนำให้เสร็จสิ้นการเควสต์การสำรวจต่อไปนี้."
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc = {Text = "ออก"},
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc = {
+    Text = "ยังต้องสอบสวน"
+  },
+  TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title = {
     Text = "สอบสวนตรวจสอบ"
   },
   TipsType_SummonFailureTips_Desc = {
@@ -5858,7 +5951,7 @@ local Text_TipsType = readonly({
     Text = "ยืนยันการแยก"
   },
   TipsType_TryAgainLaterTips_Desc = {
-    Text = "<color=#5EF2FF>ค่าของเฟส</color> นี้กำลังถูกใช้งาน กรุณาลองอีกครั้งในภายหลัง"
+    Text = "<color=#5EF2FF>ค่าเฟส</color> นี้กำลังถูกใช้งาน โปรดลองใหม่อีกครั้งในภายหลัง"
   },
   TipsType_WaitOppositeSideAccept_Desc = {
     Text = "กำลังรอ\n{s1}\nตอบรับคำเชิญจาก<Blue:{s2}>"

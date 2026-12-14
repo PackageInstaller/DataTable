@@ -130,8 +130,7 @@ function PVPRankPanel:_BindSeasonList(binder)
   binder:BindToText(self.ui.Label_Season, function()
     if self.pvpRankModel.seasonTid > 0 then
       local cfg = DT.PVPSeason[self.pvpRankModel.seasonTid]
-      do return LT.Text end
-      return LT.Text, cfg.Name
+      return LT.Text(cfg.Name)
     end
     return ""
   end)

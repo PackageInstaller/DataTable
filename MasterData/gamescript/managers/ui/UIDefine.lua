@@ -43,7 +43,8 @@ UIDefine.IgnoreCountUrls = {
   Urls.NewbieGuideView,
   Urls.CommonCardKeyWorldDescPanel,
   Urls.FeatureUnlockPanel,
-  Urls.FeatureBottomTipsPanel
+  Urls.FeatureBottomTipsPanel,
+  Urls.FuncBattleCardDisplayPanel
 }
 UIDefine.ExceptUrls = {
   Urls.GmPanel,

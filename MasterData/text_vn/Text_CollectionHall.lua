@@ -130,7 +130,7 @@ local Text_CollectionHall = readonly({
     Text = "Nàng rời xa ký ức và quá khứ, nàng vượt qua bùn lầy giữa cái chết và sự sống, lặng lẽ tái ngộ với bạn."
   },
   CollectionHall_117958_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_117958_Title = {
     Text = "Tái ngộ trong quan tài"
@@ -184,7 +184,7 @@ local Text_CollectionHall = readonly({
     Text = "Cất tiếng, hãy múa lên, khi mật và sữa hòa quyện bên ánh lửa.\nSự tận cùng đã đến gần, bằng chân leo lên, bằng tay quấn lấy, bằng cổ hôn nhau——sinh sản! Sinh sản! Dưới bóng cây mẹ, cuối cùng sẽ có giống mạch nhận được sự thương tiếc!"
   },
   CollectionHall_117964_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_117964_Title = {
     Text = "Tái sinh, tái sinh!"
@@ -193,7 +193,7 @@ local Text_CollectionHall = readonly({
     Text = "Đánh bại chúng tôi, giết chết chúng tôi. Rồi, cứu rỗi chúng tôi."
   },
   CollectionHall_117965_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 8-10 mở khóa"
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\" ở độ khó Khó khăn"
   },
   CollectionHall_117965_Title = {
     Text = "Vận mệnh sắp đế"
@@ -211,7 +211,7 @@ local Text_CollectionHall = readonly({
     Text = "Thân thể của nữ hoàng bị tấn công bởi sự phân rã, dân tộc của Arlan phải lưu vong trong cát vàng.  \nThời gian được chứng kiến từ các kẽ hở, bởi những kẻ đã khuất, chứng kiến số phận không thể làm gì được với Arlan hàng trăm năm."
   },
   CollectionHall_117967_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 7-12 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\" ở độ khó Khó khăn"
   },
   CollectionHall_117967_Title = {
     Text = "Chứng kiến trăm năm"
@@ -220,7 +220,7 @@ local Text_CollectionHall = readonly({
     Text = "Đó là sự không thể diễn tả, không thể chống cự, sự tồn tại ngu ngốc mù quáng.\nNó đã trỗi dậy, nó đã nửa tỉnh, nó đã phơi bày áp lực khủng khiếp mà khổng lồ."
   },
   CollectionHall_117969_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 8-10 mở khóa"
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\" ở độ khó Khó khăn"
   },
   CollectionHall_117969_Title = {
     Text = "Chống lại quyền thần"
@@ -229,7 +229,7 @@ local Text_CollectionHall = readonly({
     Text = "Im lặng, tiến lên. Khúc mở màn đã vang lên.  \nTôi sẽ đồng hành cùng bạn đến với, số phận, vĩ đại, chương cuối tuyệt đẹp."
   },
   CollectionHall_117970_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 8-14 mở khóa"
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\""
   },
   CollectionHall_117970_Title = {
     Text = "Quy tắc vĩ đại"
@@ -265,7 +265,7 @@ local Text_CollectionHall = readonly({
     Text = "Nữ hoàng của ngày xưa, nữ hoàng bị lãng quên, cô vẫn đang chờ đợi giữa sự cô đơn vô bờ.\nChờ đợi máu và dòng giống của cô được mang đến thế giới mới sau sự diệt vong."
   },
   CollectionHall_117974_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_117974_Title = {
     Text = "Hạt giống biến dạng phong phú"
@@ -319,7 +319,7 @@ local Text_CollectionHall = readonly({
     Text = "Nước mật đã được rót đầy, khách quý đã đến, hãy mang đến Lemvachi những hạt giống mới, hãy tận hưởng niềm đam mê thấm đẫm khát vọng!"
   },
   CollectionHall_117980_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_117980_Title = {
     Text = "Thời khắc nồng nhiệt"
@@ -328,7 +328,7 @@ local Text_CollectionHall = readonly({
     Text = "Thời gian, sự sống, hư vô, định mệnh.\nTất cả những giấc mơ mơ hồ, thực tại mờ mịt, đều hòa vào dòng chảy, biến mất như chưa từng tồn tại, từng bước không dừng lại, hướng về biển cả."
   },
   CollectionHall_117981_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 7-12 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\" ở độ khó Khó khăn"
   },
   CollectionHall_117981_Title = {
     Text = "Quay trở lại biển"
@@ -337,7 +337,7 @@ local Text_CollectionHall = readonly({
     Text = "Nàng bước qua những gợn sóng đen nơi cát, nàng dẫn dắt bạn, nắm chặt bạn, mang đến cho bạn mọi thứ từ sự hoang tàn.  \nÁnh trăng đêm nay che giấu một bí mật lấp lánh và phức tạp, nàng vừa giải đáp nghi vấn của bạn trong điệu múa, cũng để lại cho bạn nhiều câu đố hơn trong một điệu múa."
   },
   CollectionHall_117982_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_117982_Title = {
     Text = "Vũ điệu của biển cát bạc"
@@ -355,7 +355,7 @@ local Text_CollectionHall = readonly({
     Text = "Điềm xấu và âm thanh vui vẻ giao thoa hạ xuống, hắn vừa là kẻ thù vừa là bạn, hắn mơ hồ khó lường."
   },
   CollectionHall_117984_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 8-14 mở khóa"
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\""
   },
   CollectionHall_117984_Title = {
     Text = "Khúc dạo đầu của vận mệnh"
@@ -364,7 +364,7 @@ local Text_CollectionHall = readonly({
     Text = "Bắt lấy từng nốt nhạc, rơi vào đúng nhịp điệu.\nCẩn thận, chú ý, đối mặt với người chỉ huy khó tính, đi sai một bước có thể khiến bạn rơi vào cảnh không thể cứu rỗi."
   },
   CollectionHall_117985_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 8-14 mở khóa"
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\""
   },
   CollectionHall_117985_Title = {
     Text = "Nhảy theo nhịp"
@@ -391,7 +391,7 @@ local Text_CollectionHall = readonly({
     Text = "Ngài không giỏi về âm nhạc, cũng không thích giải đố.\nNhưng ngài bình tĩnh và thanh nhã dệt ngài vào trong bản giao hưởng, bí hiểm mà bất lịch sự ném ra câu đố của mình."
   },
   CollectionHall_117988_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 8-14 mở khóa"
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\""
   },
   CollectionHall_117988_Title = {
     Text = "Câu đố của người chỉ huy"
@@ -452,7 +452,7 @@ local Text_CollectionHall = readonly({
     Text = "Dân tộc Aran đã đi qua những vùng sa mạc, họ sinh ra nơi đây, lớn lên nơi đây, họ định mệnh phải thịnh vượng ở đây, và cũng phải diệt vong ở đây."
   },
   CollectionHall_117995_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_117995_Title = {
     Text = "Con đường cuối cùng phong phú"
@@ -461,7 +461,7 @@ local Text_CollectionHall = readonly({
     Text = "Đứa trẻ ngoan, bảo bối của mẹ, Sông thiêng sẽ an ủi những tiếng khóc trẻ thơ của bạn, Sông thiêng sẽ đón nhận linh hồn đã trôi đi của bạn."
   },
   CollectionHall_117996_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_117996_Title = {
     Text = "Còn lại bên Sông thiêng"
@@ -506,14 +506,14 @@ local Text_CollectionHall = readonly({
     Text = "Họ ôm chầm lấy huyết mạch, anh em, người yêu, bạn bè, họ hiến dâng bản thân, hòa tan trong một cuộc sống lại ngọt ngào đen tối.\nXương cốt của họ quy về Cây mẹ, thịt của họ chảy vào Sông thiêng."
   },
   CollectionHall_118001_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 7-12 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\" ở độ khó Khó khăn"
   },
   CollectionHall_118001_Title = {Text = "Mẹ"},
   CollectionHall_118002_Desc = {
     Text = "Mặt trời rực rỡ sắp chết, gió cuốn theo cát bụi sẽ dập tắt nó.\nMặt trời chìm xuống, rơi xuống giữa trời và cát."
   },
   CollectionHall_118002_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_118002_Title = {
     Text = "Rơi vào cát vàng"
@@ -531,7 +531,7 @@ local Text_CollectionHall = readonly({
     Text = "Con đường nguồn cội, xây dựng từ sinh mạng, gào thét với nó, chống lại sức mạnh không thể phản kháng. Trả lại dòng máu cho Alan, trả lại sự phong phú cho Alan!"
   },
   CollectionHall_118004_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_118004_Title = {
     Text = "Bức tường bão"
@@ -576,7 +576,7 @@ local Text_CollectionHall = readonly({
     Text = "Gần kề, vị thần đã chết, hơi thở cuối cùng, quá khứ huyền thoại nhưng chưa được biết đến, một cuộc chia ly dừng lại và nhẹ nhàng."
   },
   CollectionHall_118009_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 7-12 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\" ở độ khó Khó khăn"
   },
   CollectionHall_118009_Title = {
     Text = "Chuông tử vong của những người tiên phong"
@@ -585,7 +585,7 @@ local Text_CollectionHall = readonly({
     Text = "Từ miệng cô ấy xuống, là lời tiên tri hay chỉ là mệnh lệnh của vua, là ân huệ hay ham muốn cá nhân.  \nLinh hồn cây và búp bê cộng hưởng, hứa hẹn cho cô sự cô đơn vĩnh cửu."
   },
   CollectionHall_118010_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 7-12 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\" ở độ khó Khó khăn"
   },
   CollectionHall_118010_Title = {
     Text = "Lời sấm không âm thanh"
@@ -594,7 +594,7 @@ local Text_CollectionHall = readonly({
     Text = "Tôi đã quên hình dáng của Ngài, tôi đã quên tên của Ngài.\nNhưng tôi sẽ từ bỏ tư lợi, tôi mong muốn trở thành một con kiến bạc, chờ đợi Ngài trở lại, chờ đợi Ngài trở về.\nChờ khi bà ôm tôi vào lòng, chờ khi bà phủ nhận tiếng thở dài ấy."
   },
   CollectionHall_118011_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 7-12 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\" ở độ khó Khó khăn"
   },
   CollectionHall_118011_Title = {
     Text = "Dành cho người đã khuất"
@@ -612,7 +612,7 @@ local Text_CollectionHall = readonly({
     Text = "Không ai nhớ đến quá khứ của cô, không ai biết đến những lời thì thầm của cô.\nCô gần gũi với người định mệnh, hơi thở đan xen, hình bóng bên nhau.\nCúi đầu，ngẩng cổ."
   },
   CollectionHall_118013_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_118013_Title = {
     Text = "Nàng sẵn lòng nhẫn nhịn"
@@ -621,14 +621,14 @@ local Text_CollectionHall = readonly({
     Text = "Xin hãy đóng mắt lại, để nụ hôn rơi xuống đầu ngón tay.\nBởi vì cô ấy yêu bạn đến thế, vì hành trình dài có thể làm bạn mệt mỏi, nhưng sẽ không khiến bạn do dự."
   },
   CollectionHall_118014_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 7-19 mở khóa"
+    Text = "Hoàn thành chương 7 của điều tra hành động \"Sông Dục Vọng\""
   },
   CollectionHall_118014_Title = {Text = "mắt"},
   CollectionHall_118015_Desc = {
     Text = "Con người thường dễ rơi vào trạng thái mơ màng và im lặng vào lúc hoàng hôn, vì ánh mặt trời còn lại không nhiều, vì những khoảng thời gian đẹp đẽ vẫn chưa bị tiêu hao hết."
   },
   CollectionHall_118015_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 8-14 mở khóa"
+    Text = "Hoàn thành chương 8 của điều tra hành động \"Bản giao hưởng cuối\""
   },
   CollectionHall_118015_Title = {
     Text = "Hoàng hôn"
@@ -644,6 +644,15 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_118559_Title = {
     Text = "Giao tiếp ảo thực"
+  },
+  CollectionHall_118561_Desc = {
+    Text = "Sau cả nghìn năm, vẫn chẳng ai hiểu nổi vì sao trong một câu chuyện diễn ra giữa khu rừng nửa đêm dưới Mặt Trăng Máu, có phù thủy, có Nhà Tiên Tri, mà vẫn cần phải bầu ra một viên cảnh sát trưởng."
+  },
+  CollectionHall_118561_LockTip = {
+    Text = "Mở khóa trong sự kiện \"Và Rồi Chẳng Còn Ai\""
+  },
+  CollectionHall_118561_Title = {
+    Text = "<OrangeQuality:Huy Hiệu Cảnh Sát Trưởng>"
   },
   CollectionHall_118563_LockTip = {
     Text = "Có thể mở khóa tại Hành Động Điều Tra 4-10"
@@ -774,6 +783,15 @@ local Text_CollectionHall = readonly({
   CollectionHall_118586_Title = {
     Text = "<OrangeQuality:Hình ảnh chiều không gian>"
   },
+  CollectionHall_118589_Desc = {
+    Text = "Biểu tượng thuộc về kỵ sĩ, do đích thân đức vua ban tặng, mạ ánh hoàng kim.\nCòn với tư cách là một kỵ sĩ tập sự, cậu chỉ có thể sở hữu một cặp đồ bạc — còn khả năng được mạ vàng thì đã hoàn toàn chấm dứt từ lâu."
+  },
+  CollectionHall_118589_LockTip = {
+    Text = "Có thể mở khóa trong sự kiện \"Vinh Quang Lụi Tàn\""
+  },
+  CollectionHall_118589_Title = {
+    Text = "<OrangeQuality:Cựa Giày Lễ Nghi>"
+  },
   CollectionHall_118592_LockTip = {
     Text = "Có thể mở khóa tại Hành Động Điều Tra 7-11"
   },
@@ -835,7 +853,7 @@ local Text_CollectionHall = readonly({
     Text = "Có thể mở khóa trong sự kiện \"Chôn dưới ký ức\""
   },
   CollectionHall_118603_Title = {
-    Text = "<OrangeQuality:「Ký ức」 và 「Giấc mơ」>"
+    Text = "<OrangeQuality:\"Ký ức\" và \"Giấc mơ\">"
   },
   CollectionHall_118604_Desc = {
     Text = "Lấp lánh không chỉ là vẻ bề ngoài, mà còn là trái tim kiên cường bất khuất.\nNhìn chằm chằm vào nó quá năm giây, bạn sẽ thu hút @2."
@@ -1093,7 +1111,7 @@ local Text_CollectionHall = readonly({
     Text = "Họ quanh bạn, họ kính trọng bạn, họ đồng hành cùng bạn.\nHọ hướng đến Đấng sáng tạo."
   },
   CollectionHall_121384_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Chương cuối 9-11 để mở khóa"
   },
   CollectionHall_121384_Title = {
     Text = "Lên thuyền về phía thần sáng tạo"
@@ -1111,7 +1129,7 @@ local Text_CollectionHall = readonly({
     Text = "Trong giấc mơ absurde và hỗn mang, Ngài ấy đã định phải đối diện với số phận của mình ngay từ đầu.\nNhưng Ngài đã trải qua quá nhiều, và đã định nghĩa quá nhiều.\nNgài đã quyết định với lý trí lớn nhất mà con người có thể giữ, quan sát nguồn gốc của mình, Thần tối cao đó."
   },
   CollectionHall_121386_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Chương cuối 9-11 để mở khóa"
   },
   CollectionHall_121386_Title = {
     Text = "Trận chiến số mệnh nguyên thủy"
@@ -1120,7 +1138,7 @@ local Text_CollectionHall = readonly({
     Text = "Nhận được, mất đi, chặt đứt, hy sinh.\nNgười anh hùng đã trả giá tất cả, quyền năng bảo vệ của báu vật chính là phần thưởng của ngài."
   },
   CollectionHall_121387_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121387_Title = {Text = "Mắt mù"},
   CollectionHall_121388_Desc = {
@@ -1145,7 +1163,7 @@ local Text_CollectionHall = readonly({
     Text = "Một huyền thoại hoàn chỉnh không thể thiếu việc biến kẻ thù thành bạn."
   },
   CollectionHall_121390_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 9-10 mở khóa"
+    Text = "Hoàn thành 10 màn đầu tiên ở độ khó khó khăn của điều tra hành động Chương cuối"
   },
   CollectionHall_121390_Title = {
     Text = "Kẻ thù, bạn bè"
@@ -1154,13 +1172,13 @@ local Text_CollectionHall = readonly({
     Text = "Từ nay trở đi, bạn sẽ mang danh hiệu Người Giữ Gìn, cùng với vạn nghìn học sinh và giáo viên của Misaque."
   },
   CollectionHall_121391_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 9-11 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\" ở độ khó Khó khăn"
   },
   CollectionHall_121392_Desc = {
     Text = "Có thể chúng ta chỉ là những khoảnh khắc nhỏ bé trong vĩnh cửu, những viên cát trong dòng chảy mạnh mẽ.\nNhưng vĩnh cửu chính là giá trị quý báu của chúng ta, vì bất kể thế giới điên cuồng và hỗn loạn ra sao —\nnhân phẩm của con người sẽ được xây dựng trên ánh sáng của lý trí."
   },
   CollectionHall_121392_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Chương cuối 9-11 để mở khóa"
   },
   CollectionHall_121392_Title = {
     Text = "Ca ngợi vĩnh cửu"
@@ -1205,7 +1223,7 @@ local Text_CollectionHall = readonly({
     Text = "Gọi tên của tôi, trước khi bình minh bị lãng quên."
   },
   CollectionHall_121397_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 9-11 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\" ở độ khó Khó khăn"
   },
   CollectionHall_121397_Title = {
     Text = "Từ sự quên @2"
@@ -1232,7 +1250,7 @@ local Text_CollectionHall = readonly({
     Text = "Rời bỏ chủ, đối mặt với chủ, phản bội chủ.\nCâu chuyện của bạn không ai biết, ký ức của bạn mãi mãi tồn tại trong thế giới."
   },
   CollectionHall_121400_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121400_Title = {
     Text = "Chúa tể ngu ngốc của sự sáng tạo"
@@ -1241,7 +1259,7 @@ local Text_CollectionHall = readonly({
     Text = "Mọi thứ không còn có ý nghĩa nữa, vì vậy bạn có thể đứng ở đây.\nMọi ký ức trong quá khứ, chính là toàn bộ ý nghĩa mà bạn đã định nghĩa, vì vậy bạn đứng ở đây."
   },
   CollectionHall_121401_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121401_Title = {
     Text = "Hiện sinh"
@@ -1250,7 +1268,7 @@ local Text_CollectionHall = readonly({
     Text = "Con đường dẫn đến họ, con đường xa rời họ.\nMọi thứ sắp tách biệt, mọi thứ sắp kết thúc, mọi thứ sắp bắt đầu.\nHình bóng trước cánh cửa bắt đầu một cuộc chờ đợi dài dằng dặc, chờ đợi chìa khóa bạc chỉ dẫn về nhà bạn."
   },
   CollectionHall_121402_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121402_Title = {
     Text = "Con đường dẫn đến họ"
@@ -1259,7 +1277,7 @@ local Text_CollectionHall = readonly({
     Text = "Các khả năng của họ, phân ly, thu gọn, tan rã.\nCho đến khi đón nhận vị cứu tinh duy nhất, cho đến khi cuối cùng bước vào cái kết duy nhất."
   },
   CollectionHall_121403_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 9-10 mở khóa"
+    Text = "Hoàn thành 11 màn đầu tiên ở độ khó khó khăn của điều tra hành động Chương cuối"
   },
   CollectionHall_121403_Title = {
     Text = "Kết thúc duy nhất"
@@ -1286,7 +1304,7 @@ local Text_CollectionHall = readonly({
     Text = "Chúa nhìn bạn, bạn đã đâm vào mắt Chúa."
   },
   CollectionHall_121406_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121406_Title = {
     Text = "Đích đến của sự kết thúc"
@@ -1295,7 +1313,7 @@ local Text_CollectionHall = readonly({
     Text = "Chiến binh, kẻ báo thù, nô lệ, chủ, thương nhân.\nCùng một vị trí? Khác vị trí? Cùng một vị trí."
   },
   CollectionHall_121407_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Chương cuối 9-11 để mở khóa"
   },
   CollectionHall_121407_Title = {
     Text = "Khúc ca đa dạng tính"
@@ -1304,7 +1322,7 @@ local Text_CollectionHall = readonly({
     Text = "Bạn biết đấy, bạn không đang tranh đấu vì những điều vĩ đại.\nĐể trốn học, để làm bài tập, để ăn đồ ngọt, để gặp gỡ bạn bè, để bên lò sưởi, để lãng phí thời gian.\nBạn chỉ là một người bình thường, mà phải ra đi mỗi ngày."
   },
   CollectionHall_121408_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 9-11 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\" ở độ khó Khó khăn"
   },
   CollectionHall_121408_Title = {
     Text = "Dành cho những người đi đến cái chết hàng ngày"
@@ -1313,7 +1331,7 @@ local Text_CollectionHall = readonly({
     Text = "Động vật, tất cả các động vật bậc cao, đều không thể tránh khỏi bị điều khiển bởi hành vi xã hội.\nTuy nhiên, cô ấy đã tự mình đối mặt với cái chết, như mong muốn cấu trúc lại sự thật.\nMột thiên tài điên cuồng, không giống ai, cô ấy thà để sự hủy diệt đến với chính mình, cô ban phước cho mọi sinh linh được thoát khỏi mang tên hy vọng."
   },
   CollectionHall_121409_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121409_Title = {
     Text = "Giải cấu trúc hành vi cộng đồng"
@@ -1331,7 +1349,7 @@ local Text_CollectionHall = readonly({
     Text = "Ngài ấy tạm biệt với mong đợi tái ngộ.\nBởi vì đây là một người quý giá, vì đây là cái chết của một người quý giá không được định sẵn."
   },
   CollectionHall_121411_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Chương cuối 9-11 để mở khóa"
   },
   CollectionHall_121411_Title = {
     Text = "Cái chết của một kẻ quý giá"
@@ -1340,7 +1358,7 @@ local Text_CollectionHall = readonly({
     Text = "Nghỉ một chút, thở phào đi.  \nNgay cả khi chủ đề phải đối mặt là ngày tận thế, không phải ai cũng có cơ hội cùng lúc đối mặt với ba vị thầy nặng ký như vậy."
   },
   CollectionHall_121412_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121412_Title = {
     Text = "Giữa màn kịch"
@@ -1358,7 +1376,7 @@ local Text_CollectionHall = readonly({
     Text = "Điên loạn, khúc dạo đầu của hủy diệt, đây là logic nền tảng của thế giới có trật tự.\nNgài có hủy diệt không, thế giới có hủy diệt không?\nKhông ai biết.\nNhưng trước mặt Thượng Đế sáng tạo, điên loạn đang nuôi dưỡng sự tái sinh mới của Ngài và thế giới."
   },
   CollectionHall_121414_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Chương cuối 9-11 để mở khóa"
   },
   CollectionHall_121414_Title = {
     Text = "Điên loạn fugue"
@@ -1367,14 +1385,14 @@ local Text_CollectionHall = readonly({
     Text = "Điều không hợp lý nhất trên thế giới là gì?  \nNó không có mục đích, không quan hệ đến ân oán, không phân biệt thiện ác.  \nNó chỉ muốn biến mọi thứ sinh ra trong giấc mơ thành tro bụi khi tỉnh dậy."
   },
   CollectionHall_121415_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121415_Title = {Text = "Bột"},
   CollectionHall_121416_Desc = {
     Text = "Như một mảnh ghép độc nhất, trở thành thần rất đơn giản.  \nVậy thì, cái giá phải trả là gì?"
   },
   CollectionHall_121416_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121416_Title = {
     Text = "Trở thành thần"
@@ -1383,7 +1401,7 @@ local Text_CollectionHall = readonly({
     Text = "Trong nền văn minh nhân loại dài lâu, chúng ta đã xây dựng nhiều thứ.\nVề vật chất, về tinh thần, về sự sống, yêu thương, khói lửa và cuộc xung đột.\nNhưng đó chỉ là tiếng ồn không đáng kể trong giấc mơ của Đấng tạo hóa, và là tác phẩm hư cấu mà người ta chưa khám phá."
   },
   CollectionHall_121417_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 9-13 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\""
   },
   CollectionHall_121417_Title = {
     Text = "Tập hợp tưởng tượng"
@@ -1392,7 +1410,7 @@ local Text_CollectionHall = readonly({
     Text = "Myrthag, nhân vật giữ gìn nhát gan nhất trong lịch sử, đã chết trong niềm hạnh phúc khổng lồ."
   },
   CollectionHall_121418_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 9-11 mở khóa"
+    Text = "Hoàn thành Chương cuối của điều tra hành động \"Giấc mơ dài tàn\" ở độ khó Khó khăn"
   },
   CollectionHall_121418_Title = {
     Text = "Anh hùng quyết tâm bỏ chạy"
@@ -1422,7 +1440,7 @@ local Text_CollectionHall = readonly({
     Text = "Bạn có khả năng gặp gỡ mặt thứ hai của nhiều tồn tại, dù đó có thể là một đứa trẻ không nên tồn tại, hoặc được sinh ra từ một vị thần sai lầm."
   },
   CollectionHall_124124_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124124_Title = {
     Text = "Mặt thứ hai"
@@ -1431,7 +1449,7 @@ local Text_CollectionHall = readonly({
     Text = "Ôi... hóa ra còn một kết cục tệ hơn."
   },
   CollectionHall_124125_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124125_Title = {
     Text = "Cô ấy, anh ấy và cái chết của Ngài"
@@ -1440,7 +1458,7 @@ local Text_CollectionHall = readonly({
     Text = "Bạn sẽ mô tả như thế nào về một người đồng hành ra đi khi quá chói lọi? \n Đừng mô tả sự chói lọi của anh ấy, hãy mô tả cánh tay của anh ấy, mô tả mùi hương gỗ tuyết tùng mà bạn ngửi thấy trên người anh ấy."
   },
   CollectionHall_124126_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124126_Title = {
     Text = "Gỗ tuyết tùng"
@@ -1449,7 +1467,7 @@ local Text_CollectionHall = readonly({
     Text = "Ở cuối hành trình, bạn biết có ai đang đợi bạn. \n Nhưng bạn vẫn chưa thể trốn thoát, bạn lại rơi xuống từ độ cao."
   },
   CollectionHall_124127_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra · Khó khăn Chương Sao 4-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\" ở độ khó khó khăn"
   },
   CollectionHall_124127_Title = {
     Text = "Rơi xuống"
@@ -1458,7 +1476,7 @@ local Text_CollectionHall = readonly({
     Text = "Đứa trẻ không thuộc về người mẹ, nó đã quyết định, mọi người đều phải ở lại đây. \nỞ lại thiên đường ngọt ngào vĩnh cửu của nó."
   },
   CollectionHall_124128_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra · Khó khăn Chương Sao 4-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\" ở độ khó khó khăn"
   },
   CollectionHall_124128_Title = {
     Text = "Khu vui chơi ngọt ngào"
@@ -1467,7 +1485,7 @@ local Text_CollectionHall = readonly({
     Text = "Bạn không kịp cứu cô ấy, cô ấy đã không thoát ra được. \n Cô ấy đã bị chia chác, cô ấy cô đơn không ai giúp đỡ, cô ấy đã buộc một sợi dây rốn giả."
   },
   CollectionHall_124129_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124129_Title = {
     Text = "Cuống rốn giả"
@@ -1476,7 +1494,7 @@ local Text_CollectionHall = readonly({
     Text = "3.14159@2,3.141592@3,3.14159265@4……\nHình tròn không bao giờ kết thúc trong tuyết, số pi tàn nhẫn, sẽ không bao giờ kết thúc."
   },
   CollectionHall_124130_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra · Khó khăn Chương Sao 4-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\" ở độ khó khó khăn"
   },
   CollectionHall_124130_Title = {
     Text = "\"3.14159@4\""
@@ -1485,7 +1503,7 @@ local Text_CollectionHall = readonly({
     Text = "Bạn lại đến muộn một chút, đừng dừng lại, nhanh lên, nhanh hơn nữa. \n Nhanh chóng đến với kết cục tiếp theo."
   },
   CollectionHall_124131_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124131_Title = {
     Text = "Một cái kết"
@@ -1494,7 +1512,7 @@ local Text_CollectionHall = readonly({
     Text = "Ôm tôi đi, em yêu của tôi, cha của tôi, số phận của tôi."
   },
   CollectionHall_124132_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra · Khó khăn Chương Sao 4-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\" ở độ khó khó khăn"
   },
   CollectionHall_124132_Title = {
     Text = "Trong tử cung hắc ám của con gái anh ấy"
@@ -1503,7 +1521,7 @@ local Text_CollectionHall = readonly({
     Text = "Bầu trời sắp sáng, hãy để chúng ta nói lời tạm biệt với ngày hôm qua. \n Tạm biệt những nỗi đau, sự vô nghĩa, và sự lúng túng của ngày hôm qua, \n chào đón một ngày mai tươi sáng hơn, ở hai phương trời khác nhau."
   },
   CollectionHall_124133_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra · Khó khăn Chương Sao 4-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\" ở độ khó khó khăn"
   },
   CollectionHall_124133_Title = {
     Text = "Tạm biệt vào lúc bình minh"
@@ -1512,7 +1530,7 @@ local Text_CollectionHall = readonly({
     Text = "Cô ấy đã dựng lên một chiếc lá chắn nhỏ giữa thực tại và ảo tưởng. \n Chiếc lá chắn được làm từ bột mì, trứng, chanh, mật ong, đường, bột nở và bơ."
   },
   CollectionHall_124134_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124134_Title = {
     Text = "Khiên Bột"
@@ -1521,7 +1539,7 @@ local Text_CollectionHall = readonly({
     Text = "Thế giới này vẫn như mọi khi, đứa trẻ phụ thuộc vào mẹ, đứa trẻ cũng nói dối mẹ."
   },
   CollectionHall_124135_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124135_Title = {
     Text = "Giọng nói của kẻ nói dối"
@@ -1530,7 +1548,7 @@ local Text_CollectionHall = readonly({
     Text = "Ngày thứ 7 của sự ra đời của thần. \n Ôi, thần ơi, thần ơi…… \n Chỉ là những sai lầm vô lý và những lời nói dối giả tạo."
   },
   CollectionHall_124136_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra · Khó khăn Chương Sao 4-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\" ở độ khó khó khăn"
   },
   CollectionHall_124136_Title = {
     Text = "Thần thối rữa"
@@ -1539,7 +1557,7 @@ local Text_CollectionHall = readonly({
     Text = "Hãy ngủ đi, hãy ngủ đi, đứa trẻ của biển cả, để ánh trăng đen tối chiếu xuống chiếc khăn ẵm tăm tối của con, để giấc mơ ngàn năm vĩnh cửu này chìm vào hư vô vĩnh hằng."
   },
   CollectionHall_124137_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124137_Title = {
     Text = "Ánh sáng đen của mặt trăng"
@@ -1548,7 +1566,7 @@ local Text_CollectionHall = readonly({
     Text = "Trốn chạy đi, hai con cá nhảy lên mặt nước. \n Chúng tạm thời bỏ lại mọi thứ, cố gắng lén lút sống cùng nhau trong cuộc sống lưu vong."
   },
   CollectionHall_124138_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124138_Title = {
     Text = "Lưu vong bí mật"
@@ -1557,7 +1575,7 @@ local Text_CollectionHall = readonly({
     Text = "Cha sinh ra con gái, con gái mang thai cha. \n Hư vọng, đảo lộn, số phận chu kỳ mà cô rơi vào."
   },
   CollectionHall_124139_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124139_Title = {
     Text = "Thai nghén của sự hư vọng đảo lộn"
@@ -1566,7 +1584,7 @@ local Text_CollectionHall = readonly({
     Text = "Có điều gì đáng sợ hơn cái chết và nỗi đau không?\nĐối với bạn, đây không phải là một câu hỏi khó để giải đáp."
   },
   CollectionHall_124140_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124140_Title = {
     Text = "Quay lại điểm xuất phát"
@@ -1575,14 +1593,14 @@ local Text_CollectionHall = readonly({
     Text = "Cô ấy và cô ấy có tín tâm của họ, anh ấy và anh ấy có sự phản bội và trung thành của họ. \n Cô ấy dệt nên một lời nói dối khổng lồ, anh ấy và anh ấy và cô ấy và cô ấy cùng cô ấy diễn kịch. \n Gia đình, mọi người tạo nên một mái ấm ngọt ngào và không thể tách rời."
   },
   CollectionHall_124141_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124141_Title = {Text = "Nhà"},
   CollectionHall_124142_Desc = {
     Text = "Hãy gọi tên của thần quốc nổi lên từ biển - Lemuria, Lemuria."
   },
   CollectionHall_124142_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 4-16"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 4 \"Công viên\""
   },
   CollectionHall_124142_Title = {
     Text = "Quốc hải"
@@ -1600,7 +1618,7 @@ local Text_CollectionHall = readonly({
     Text = "Kiếm Xương Bất Diệt"
   },
   CollectionHall_124397_Desc = {
-    Text = "Nhiều năm sau, đối diện với thủy thủ đang cầu nguyện nằm dưới đất, Murphy tưởng tượng sẽ nhớ lại buổi chiều xa xăm khi \"mẹ\" kể cho cô nghe về câu chuyện con bạch tuộc vòng xanh.\nDi vật trong cái bình vừa mềm mại lại rực rỡ, màu xanh kỳ lạ nổi trong nước, dụ dỗ cô bé gần sát hơn không tự chủ.\nNhưng Miryam lại vuốt đầu cô, với lực đạo không thể từ chối khiến cô nhìn vào góc mờ mịt của khoang tàu — Một xác thủy thủ gục xuống đất, trông như bị độc tố hút cạn, trở nên hư vô nhợt nhạt.\n\"Hãy nhớ, biển yên tĩnh nhất cũng chết chóc nhất, thường là loại đẹp nhất.\"\nÁnh sáng lạnh từ cái chai thủy tinh sáng lên bóng dáng nhân từ của cô, Murphy chỉ cảm thấy một sự sợ hãi được bao bọc bởi cái đẹp.\n\nNăm tháng lặng lẽ trôi theo nhịp điệu của các ngôi sao, Murphy như thường ngày kiêu ngạo, nhưng lại học được cách im lặng và quan sát.\n\"Lemuria, Lemuria...\"\nCho tới khi trên bàn thờ, khuôn mặt luôn bình tĩnh và dịu dàng đó dần bị điên loạn thấm đẫm, cô mới ngỡ ngàng nhận ra, hóa ra mình chưa bao giờ thực sự hiểu Miryam. Đôi tay dịu dàng của \"mẹ\" từng vuốt lên đầu cô, cũng có thể dành cho kẻ thù của vùng đất thần thánh sự trừng phạt nghiêm khắc nhất.\nLúc đó, nỗi sợ được lưu giữ trong ký ức sâu thẳm đột ngột hồi sinh, cuối cùng kết tinh thành nhận thức lạnh giá — Sự nhân từ của cô chỉ là miếng vải chân tay giả, còn vòng xanh đẹp đẽ bên ngoài chỉ là độc tố chết người khép kín.\n\nTới ngày hôm nay, thần hư vô cuối cùng đã trao vương miện cho Murphy. Cô cúi xuống nhìn các thủy thủ nằm bò, đối diện với ánh mắt của Miryam, ánh nhìn không bao giờ bị dập tắt, gần như là sự kỳ vọng mỉa mai, như thể cô lại thấy bản thân nhỏ bé của mình đứng trước cái bình thủy tinh, nhìn sinh vật đẹp và run rẩy."
+    Text = "Nhiều năm sau, đối diện với những Kẻ Đạp Sóng quỳ phục cầu nguyện, Đản Vọng·Murphy sẽ nhớ lại buổi chiều xa xôi ấy, khi \"Mẹ\" kể cho cô nghe câu chuyện về bạch tuộc đốm xanh.\nSinh vật trong lọ mềm mại và rực rỡ, ánh xanh kỳ lạ trôi nổi trong nước, dụ dỗ cô bé nhỏ nhoi không tự chủ được mà tiến lại gần.\nNhưng Miriam lại xoa đầu cô, với lực đạo không thể từ chối, bắt cô nhìn về góc tối của khoang tàu — một thi thể của Kẻ Đạp Sóng nằm sụp xuống đất, hiện lên vẻ trắng bệch hư vô sau khi bị độc tố hút cạn kiệt.\n\"Hãy ghi nhớ, trong đại dương, thứ yên tĩnh nhất, cũng chết chóc nhất, thường là thứ đẹp đẽ nhất.\"\nÁnh sáng lạnh lẽo từ lọ thủy tinh chiếu sáng bóng dáng từ bi của bà, Đản Vọng·Murphy chỉ cảm thấy một nỗi sợ hãi được bao bọc bởi vẻ đẹp.\n\nNăm tháng lặng lẽ trôi theo nhịp điệu của tinh tú, Đản Vọng·Murphy vẫn kiêu ngạo như xưa, nhưng cũng đã học được sự im lặng và quan sát.\n\"Lemuria, Lemuria…\"\nMãi đến khi trên bàn tế, gương mặt vốn luôn bình tĩnh dịu dàng ấy dần bị sự điên cuồng nhuốm đầy, cô mới chợt nhận ra, hóa ra mình chưa bao giờ thực sự hiểu Miriam. Bàn tay dịu dàng của người mẹ từng xoa đầu cô, cũng sẽ giáng xuống kẻ thù của thần quốc những hình phạt nghiêm khắc nhất.\nKhi ấy, nỗi sợ hãi bị phong ấn trong ký ức sâu thẳm bỗng chốc hồi sinh, cuối cùng đông cứng thành một nhận thức lạnh lẽo — lòng từ bi của bà chẳng qua chỉ là xúc tu ngụy trang, còn vẻ đẹp bên ngoài dịu dàng hóa thành vòng xanh tuyệt mỹ, chính là chất độc phong hầu kiến huyết.\n\nĐến ngày hôm nay, vị thần minh hư vô cuối cùng đã đội vương miện cho Đản Vọng·Murphy. Cô cúi nhìn những Kẻ Đạp Sóng quỳ phục, đón lấy trong ánh mắt Miriam một tia hy vọng chưa từng tắt, gần như hoang đường, tựa như một lần nữa nhìn thấy bản thân nhỏ bé năm xưa, đứng trước lọ thủy tinh, run rẩy ngắm nhìn sinh vật tuyệt đẹp."
   },
   CollectionHall_124397_Title = {
     Text = "Độc tố vòng xanh"
@@ -1609,7 +1627,7 @@ local Text_CollectionHall = readonly({
     Text = "Dịch bệnh vô danh nuốt chửng thị trấn và làng mạc, những kẻ hiếu chiến thỏa sức tàn sát trong cơn hỗn loạn, bản giao hưởng của sắt và máu sôi sục điên cuồng.\nVì sợ hãi, hay lợi dụng sợ hãi.\nSợ hãi là kẻ thù vô hình, kẻ thù cổ xưa, kẻ thù chết người.\nChàng là một hiệp sĩ không xứng danh, chàng đã thua trước nỗi sợ hãi.\nThế nhưng lời thề từng long trọng tuyên thệ vẫn vang vọng bên tai, năm này qua ngày khác, xuyên qua cố hương đã từ lâu trở thành hư vô.\n\"Ta sẽ đối xử nhân từ với kẻ yếu, ta sẽ dũng cảm đối mặt với kẻ thù mạnh.\"\nBóng đêm che giấu dấu chân của kẻ hành hung, dòng thác tiếng la hét và khóc lóc nhấn chìm phố phường, đám đông như bầy cừu hoảng loạn.\n\"Ta sẽ không ngần ngại chống lại kẻ ác, ta sẽ chiến đấu vì những người không thể chiến đấu.\"\nĐầu giáo nhuốm máu, khiên bạc han gỉ, bóng tối mỉm cười thỏa mãn, đàn quạ lượn vòng trên đỉnh đầu, trong đồng tử lóe lên ánh sáng của ác quỷ.\n\"Ta sẽ giúp đỡ những người cần ta giúp đỡ.\"\n\"Là hắn, hắn đến rồi.\" Người ta thì thầm lầm bầm, nỗi sợ hãi bóp méo khuôn mặt họ, \"Quái vật rỗng ruột, bóng ma báo thù, từ vực thẳm của cái chết trở về, để kéo kẻ thù của hắn xuống đầm lầy đen tối của oán hận.\"\nLà chàng. Chàng chưa quên, chàng chưa bao giờ quên.\nTại sao phải kiên trì? Nếu như vạn vật rốt cuộc đều sẽ tiêu vong, dù là vinh quang hay tín ngưỡng.\nTại sao phải rút lui? Đã biết rằng dù số phận có chế giễu thế nào, con người cũng chỉ có thể quỳ gối thuận theo.\nChẳng lẽ chỉ để trung thành với lòng trung thành, dâng hiến cho sự dâng hiến?\nVị hiệp sĩ cuối cùng của công quốc hỏi một cách vô vọng, linh hồn cũng hoang tàn như thân xác tàn tạ, cặn bã của nỗi sợ hãi tự do chảy tràn, hội tụ thành đại dương của sự hủy diệt.\nNhưng lồng ngực trống rỗng vẫn im lặng không lên tiếng, câu trả lời đã mất vẫn chưa biết nơi đâu."
   },
   CollectionHall_124400_Title = {
-    Text = "Quá Khứ Như Bóng Theo Hình"
+    Text = "Quá Khứ Ám Ảnh"
   },
   CollectionHall_124404_Desc = {
     Text = "Đó là năm thứ hai tôi và cha chuyển đến thành phố biển, những lời khóc lóc trong thư của Evelyn khiến tôi bối rối, tôi đã quyết tâm chia tay cô ấy. Đây là vùng đất giàu có được trang trí bằng lụa và gỗ mun, tất cả những kẻ ăn xác thối đều ngửi thấy sự hỗn loạn khi nó đang ngủ, giá trị của tiền giấy có thể đổi lấy vàng nặng bằng nó, nắm giữ những tuyến đường đó, có thể khuấy động hàng triệu lần tài sản với chi phí rất nhỏ. \n Tuy nhiên, Evelyn, có lẽ do nguồn gốc kỳ lạ khó nắm bắt dẫn đến tính khí thần kinh, người phụ nữ này tin tưởng vào thông điệp từ tổ tiên, ở phương Đông có những nhánh phụ của họ thờ phụng những vị thần quái dị, như một loại cá nào đó ở biển sâu, sẽ treo những mồi ngon để dẫn dụ con mồi vào một cuộc ăn uống chậm rãi khó phát hiện. \n Cô ấy đã sai, thành phố biển không có chút mặn nào từ biển cả. \n Chỉ có những bông hoa ngọc lan chồng chất, nồng nàn đến mức khiến người ta say mê, nhưng cũng đầy sợ hãi. \n Những bông hoa ngọc lan đã khiến tôi và cha cùng sa vào. \n Khi tôi nhìn thấy cô ấy, hình bóng người phụ nữ tên là \"Xu\" xuất hiện trong tầm mắt tôi ngay giây đầu tiên, tôi đã không còn khả năng thoát khỏi vùng đất cổ xưa này nữa. \n Cô ấy khiến người ta muốn lại gần, cô ấy khiến người ta muốn chiếm hữu, cô ấy khiến người ta muốn @3 \n Cô ấy khiến người ta muốn muốn muốn muốn muốn \n cắt nhỏ, chẻ ra, đập vỡ mãi mãi mãi mãi mãi mãi... @2@3@2!! \n Ôi, tại sao tôi lại đến đây? Tôi muốn mang đi điều gì? Tôi là... ai? \n Không còn quan trọng nữa, cô ấy đã mời tôi, tôi ngồi trước bàn ăn trong ngôi nhà lớn đó. \n Cha tôi, người đã điên cuồng như tôi, trên mặt mang nụ cười ngoan ngoãn, những món ăn phong phú đã được bày trên bàn ăn, khiến đĩa ăn kim loại có nắp trở nên lạc lõng. \n Xu ngồi ngược ánh sáng trong ánh hoàng hôn, hào quang bao quanh cô ấy bằng một lớp viền vàng nhung, từ từ, chiếc quạt đen đó đã hạ xuống. \n Giống như Evelyn, giống như bạn bè thời thơ ấu của tôi, giống như một cuộc tình thoáng qua mờ ảo... giống như mẹ tôi. \n Đó là một gương mặt đẹp đẽ như tượng thần được dát vàng trong đền thờ. \n Tôi không nghe thấy tiếng hút, cũng không ngửi thấy mùi tanh từ cha, chỉ chăm chú nhìn gương mặt đó, và chủ nhân của gương mặt đó đưa ra một bàn tay trắng muốt, mở nắp đĩa, nhặt lấy miếng thịt phù hợp, cô ấy dùng hai que gỗ mảnh để gắp nó lên, nâng cao. \n Cô ấy gọi tôi, mỡ động vật đã được nướng rơi xuống khóe miệng tôi. \n \"Tiểu tiên sinh, cậu nên ăn một chút.\"\n\n Tôi ngoan ngoãn và ngớ ngẩn mở miệng. \n Hoa ngọc lan đã nở, nó đang lủng lẳng hướng về phía tôi. \n —— \"Nhật ký của người vô danh\"\n"
@@ -1629,6 +1647,12 @@ local Text_CollectionHall = readonly({
   CollectionHall_124407_Title = {
     Text = "Vòng quay định mệnh"
   },
+  CollectionHall_124409_Desc = {
+    Text = "Zvil không thích Vivian, từ cái tên không lên nổi mặt bàn của nàng, đến chuyện nàng sinh trước mình vài năm, huống chi là tính cách hai mặt mà nàng ghét cay ghét đắng.\nZvil không sao hiểu nổi sao mình lại có một người chị như vậy. Dù thỉnh thoảng Zvil nghe thấy Vivian lẩm bẩm than phiền trong phòng sau những buổi giao tiếp cường độ cao, nhưng phần lớn thời gian, Vivian đối với mọi người đều dịu dàng thân thiết, dịu dàng thân thiết đến thế, trừ mình ra.\n\"Zvil——em gái yêu quý của chị.\"\nZvil đang giãy giụa điên cuồng như một con nhện nhảy ngu ngốc, bị Vivian dùng một tay xách ra khỏi hốc cây. Nàng tức đến đỏ bừng mặt, quay đầu lại gào lên với Vivian.\n\"Em không đi nghe mấy bài học khó hiểu đó nữa, một chữ cũng không! Dù sao chị cũng lớn tuổi nhất, lại thông minh nhất, còn em đến cuối cùng chỉ có thể tìm một cái hốc cây cũ nát trên vùng đất nhỏ của mình, ngoài ăn và chơi bùn, thì chỉ ngủ cả đời, vậy sao em không bắt đầu từ bây giờ?\"\n\"Vì em không thể chỉ vì không học được cùng lượng kiến thức như chị ở cùng độ tuổi mà nổi giận, em cũng không thể cướp mất lý tưởng cuộc đời của chị.\"\nZvil trợn tròn mắt.\n\"Chui vào hốc cây là việc em muốn làm, còn chị từ năm 4 tuổi đã hứng thú với những sắc lệnh thuế và luật pháp rồi. Chị đã lén dùng bao nhiêu tiền may sắm của mình để chi cho những người dân thường đó? Chị thật lòng yêu họ, còn em thật lòng thấy phiền họ.\"\n\"Đương nhiên, đừng nghĩ chị sẽ thiên vị em. Nếu em muốn chiếc vương miện nặng chết đi được kia... các em, mỗi người phải gặm bao nhiêu sách, chịu bao nhiêu khổ, đều như nhau.\"\n\"Nhưng chị sẽ dốc toàn lực, dạy hết mọi kiến thức chị đã học cho các em, bảo vệ các em, phụ tá các em, cho đến khi cha mẹ cần các em ngồi lên vị trí đó, và ngày người phù hợp nhất trong số các em cũng đã sẵn sàng.\"\n\"Đến ngày đó, chị sẽ hài lòng viên mãn, không chút nghỉ ngơi chui thẳng vào hốc cây của chị, không bao giờ ra nữa, còn các em phải đúng hạn đặt tất cả những thứ chị cần ở cửa hang, rồi cút đi thật xa.\"\n……\nNhiều năm sau, Zvil rời quê hương, cuối cùng vẫn cùng thần dân của mình tái lập một quốc gia nhỏ bé, không được ghi lại trong bất kỳ cuốn sách nào.\nThỉnh thoảng vào buổi chiều thu, nàng nhìn chằm chằm hốc cây trong rừng mà thất thần.\nNàng luôn cảm thấy mình đã quên điều gì đó. Đương nhiên, thứ sức mạnh màu đen kia đã khiến mọi người quên đi quốc gia đó, và tất cả những người còn ở lại trong cung điện ấy.\nNàng đã quên một vị công chúa tên là Vivian.\nVivian là vị công chúa tệ nhất thế giới.\nNàng thông minh, duyên dáng, phóng khoáng.\nVivian là vị công chúa tốt nhất thế giới.\nNàng thô lỗ, lười biếng, tự ý làm theo ý mình.\nVivian đã tự nấu mình thành một nồi canh."
+  },
+  CollectionHall_124409_Title = {
+    Text = "Công Chúa Và Hốc Cây"
+  },
   CollectionHall_124410_Desc = {
     Text = "Ăn đi ăn đi ăn đi ăn đi...\nHuyễn hoặc của ác mộng.\nNghiền nát nghiền nát nghiền nát nghiền nát...\nLời thì thầm của đại dương.\nHủy diệt! Hủy diệt!! Hủy diệt!!! Hủy diệt！！！！\nCơn điên không thể kiềm chế.\n \"Mosk đói quá.\"\nCô gái nuốt những miếng thịt nhỏ giọt máu tươi, nhưng dù ăn bao nhiêu cũng không thể làm dịu đi sự trống rỗng trong dạ dày.\n \"Mosk khát quá.\"\nCô gái nuốt nước biển có mùi tanh hôi, nhưng dù uống bao nhiêu cũng không thể xóa tan đi sự khô khốc trong cổ họng.\n \"Mosk buồn ngủ quá.\"\nCô gái đánh vào bản thân tỉnh táo, nhưng dù ngủ bao lâu cũng không thể kiềm chế sự mệt mỏi trong tư duy.\nBởi vì chỉ có sự hủy diệt thuần túy mới có thể thỏa mãn Thần bên trong cô.\n \"Nhưng, Mosk, đừng!\"\nNhưng cô gái đã từ chối tiếng gọi của số mệnh, thép đặc chế trở thành chiếc lồng mà cô không thể gỡ bỏ.\nCô đã tự tạo cho mình một nhà tù vững như bàn thạch, dùng sự ràng buộc mang tên chính mình, giam cầm cơn điên từ sâu thẳm đại dương.\n \"Mosk, đã bị nhốt lại, kẻ xấu!\"\nĐến đây, từ khi AF 1■■ xuất hiện, nuốt chửng vô số sinh linh, cơn lốc lớn Musk đã hoàn toàn trở về im lặng vào AF 31■.\n\n\n\n\n"
   },
@@ -1636,7 +1660,7 @@ local Text_CollectionHall = readonly({
     Text = "Điên rồ bị giam cầm"
   },
   CollectionHall_124413_Desc = {
-    Text = "Trên giá sách, ngoài những tài liệu nghiên cứu khô khan, còn có vài cuốn sách thiếu nhi trông rất thú vị.\n《Cô bé Lọ Lem》, 《Bạch Tuyết》, 《Nàng Tiên Cá》, 《Công chúa tóc dài》…… Chủ nhân của chúng vì sao lại cất những cuốn sách này trên giá — giờ đây đã không thể biết được.\nNhững câu chuyện ấy dệt nên những tình tiết hoàn toàn khác biệt với hiện thực. \"Hoàng tử\", \"Công chúa\", \"Tình yêu\"…… Những từ ngữ ấy khiến trái tim thiếu nữ rung động xao xuyến.\nVô số ánh sáng lấp lánh trên bầu trời đêm đổ xuống mặt đất, tựa như sắp hội tụ thành một dòng sông ánh sáng tuôn chảy.\nTrong ánh trăng tỏa rạng, thiếu nữ lặng lẽ kiễng chân, giả vờ đang mang một đôi giày thủy tinh trong suốt. Dường như luôn mong chờ — đêm dài tĩnh mịch, cô đơn này rồi sẽ bừng sáng……"
+    Text = "Trên giá sách, ngoài những tài liệu nghiên cứu khô khan, còn có vài cuốn sách thiếu nhi trông rất thú vị.\n\"Cô bé Lọ Lem\", \"Bạch Tuyết\", \"Nàng Tiên Cá\", \"Công chúa tóc dài\"…… Chủ nhân của chúng vì sao lại cất những cuốn sách này trên giá — giờ đây đã không thể biết được.\nNhững câu chuyện ấy dệt nên những tình tiết hoàn toàn khác biệt với hiện thực. \"Hoàng tử\", \"Công chúa\", \"Tình yêu\"…… Những từ ngữ ấy khiến trái tim thiếu nữ rung động xao xuyến.\nVô số ánh sáng lấp lánh trên bầu trời đêm đổ xuống mặt đất, tựa như sắp hội tụ thành một dòng sông ánh sáng tuôn chảy.\nTrong ánh trăng tỏa rạng, thiếu nữ lặng lẽ kiễng chân, giả vờ đang mang một đôi giày thủy tinh trong suốt. Dường như luôn mong chờ — đêm dài tĩnh mịch, cô đơn này rồi sẽ bừng sáng……"
   },
   CollectionHall_124413_Title = {
     Text = "Cổ tích trong bùn lầy"
@@ -1652,6 +1676,12 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_124415_Title = {
     Text = "Chân Lý Thanh Yên"
+  },
+  CollectionHall_124418_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  CollectionHall_124418_Title = {
+    Text = "Văn bản tạm thời"
   },
   CollectionHall_124844_Desc = {
     Text = "<Title:Tóm tắt>\nCô gái bí ẩn đến từ Thái Mô Lân. Theo mô tả của cô, nguyên bản là sinh viên chuẩn tại một trường đại học địa phương, vì một \"cuộc gặp gỡ lãng mạn như số phận\" mà trở thành tiền phong của Đoàn điều tra sương mù.\nTrong sự kiện \"Thảm họa sương mù\" của Hội Phồn Tinh Lê Minh, Mouchette vô tình được gọi đến thế giới này, sau đó trong nghi thức giữa bạc và máu, cô đã trải qua lễ rửa tội, từ con người biến thành Thể thức tỉnh, và kết thúc \"Thảm họa sương mù\".\nỞ trong thế giới không thuộc về mình, cô vẫn tìm kiếm cách trở về, nhưng đồng thời, cô cũng đầy hứng thú với tương lai của thế giới này, khao khát chứng kiến \"kết thúc của thế giới\"."
@@ -1715,7 +1745,7 @@ local Text_CollectionHall = readonly({
     Text = "Sinh mới của Người nói sương"
   },
   CollectionHall_126475_Desc = {
-    Text = "Dưới thế giới tàn khốc, linh hồn của một người có thể dễ dàng bị thiêu rụi. \n Vì vậy, chúng ta tìm kiếm từ người khác và thế giới, tình cảm gia đình, tình yêu, tình bạn, nỗi nhớ quê hương… \n Những cảm xúc không thể chạm tới ấy, từ đây trở thành sức mạnh vô hình, sự sống tiếp diễn, giúp mọi người cháy lâu hơn trong thế giới này, lâu hơn một chút…"
+    Text = "Dưới thế giới tàn khốc, linh hồn của một người có thể dễ dàng bị thiêu rụi hoàn toàn.\nVì thế chúng ta tìm kiếm từ người khác và thế giới: tình thân, tình yêu, tình bạn, nỗi nhớ quê hương…\nNhững cảm xúc không thể chạm tới ấy, cứ thế hóa thành sức mạnh vô hình, kéo dài sinh mệnh, để con người có thể bùng cháy trong thế giới này lâu hơn một chút, lâu hơn một chút nữa…"
   },
   CollectionHall_126475_LockTip = {
     Text = "Hoàn thành kết nối đa chiều \"Lễ rửa bạc và máu\""
@@ -1809,13 +1839,13 @@ local Text_CollectionHall = readonly({
     Text = "Trái tim bạc"
   },
   CollectionHall_127119_Desc = {
-    Text = "Thời gian trôi qua, lơ-tan đã không còn nhớ rõ lắm về ký ức của thời điểm hành tinh mới sinh. \nCô chỉ nhớ rằng, mình là một sinh linh được chọn. \n\nĐó là câu chuyện xảy ra trước khi mọi khái niệm ra đời. \n「Sức sống」chưa kịp bén rễ, 「thần minh」cũng xa xôi ngoài trời cao. \nTrong đám mây sao hỗn loạn, hỗn độn va chạm với nhau, vật chất dần thành hình trong sự va đập và khuấy đảo. \nHành tinh nhỏ thu thập bụi sao, đá núi nhô lên thành hình, khí quyển lắng xuống thành những vùng nước lớn. \nRồi, nơi đây được tuyên bố trở thành một 「hành tinh」. \n\nLinh hồn hỗn loạn bị giam cầm trong nhà tù của thời gian, va đập vào đất mới sinh. \nKhông thể kiểm soát bản tính tàn bạo, bị dục vọng phá hủy điều khiển, Người ấy đã làm sụp đổ vô số dãy núi, lấp đầy vô số dòng sông. \nRồi——「thần minh」đã vượt qua các vì sao xa xôi, giáng xuống hành tinh hoang vu. \n\n「thần minh」đem đến hạt giống của văn minh, cũng giam giữ linh hồn hỗn loạn trong thân thể của 「trật tự」. \n「Hãy……kết một giao ước với tôi.」 \nĐối mặt với linh hồn hỗn loạn đang gầm thét, thần minh bọc trong vải trắng thì thầm. \n「Một nền văn minh vĩ đại sẽ ra đời ở đây.」 \n「Bạn sẽ gặp những trí giả vô vi, sẽ đối đầu với những lưỡi kiếm do dự……trong tương lai, bạn sẽ không còn bị kiểm soát bởi sự phá hủy và hủy diệt.」 \n「Trước khi ngày đó đến……trước khi chúng ta tái ngộ, hãy thay tôi bảo vệ nơi này.」"
+    Text = "Thời gian trôi qua, lơ-tan đã không còn nhớ rõ lắm về ký ức của thời điểm hành tinh mới sinh. \nCô chỉ nhớ rằng, mình là một sinh linh được chọn. \n\nĐó là câu chuyện xảy ra trước khi mọi khái niệm ra đời. \n\"Sức sống\"chưa kịp bén rễ, \"thần minh\"cũng xa xôi ngoài trời cao. \nTrong đám mây sao hỗn loạn, hỗn độn va chạm với nhau, vật chất dần thành hình trong sự va đập và khuấy đảo. \nHành tinh nhỏ thu thập bụi sao, đá núi nhô lên thành hình, khí quyển lắng xuống thành những vùng nước lớn. \nRồi, nơi đây được tuyên bố trở thành một \"hành tinh\". \n\nLinh hồn hỗn loạn bị giam cầm trong nhà tù của thời gian, va đập vào đất mới sinh. \nKhông thể kiểm soát bản tính tàn bạo, bị dục vọng phá hủy điều khiển, Người ấy đã làm sụp đổ vô số dãy núi, lấp đầy vô số dòng sông. \nRồi——\"thần minh\"đã vượt qua các vì sao xa xôi, giáng xuống hành tinh hoang vu. \n\n\"thần minh\"đem đến hạt giống của văn minh, cũng giam giữ linh hồn hỗn loạn trong thân thể của \"trật tự\". \n\"Hãy……kết một giao ước với tôi.\" \nĐối mặt với linh hồn hỗn loạn đang gầm thét, thần minh bọc trong vải trắng thì thầm. \n\"Một nền văn minh vĩ đại sẽ ra đời ở đây.\" \n\"Bạn sẽ gặp những trí giả vô vi, sẽ đối đầu với những lưỡi kiếm do dự……trong tương lai, bạn sẽ không còn bị kiểm soát bởi sự phá hủy và hủy diệt.\" \n\"Trước khi ngày đó đến……trước khi chúng ta tái ngộ, hãy thay tôi bảo vệ nơi này.\""
   },
   CollectionHall_127119_Title = {
     Text = "Thần thú nơi thiên đường"
   },
   CollectionHall_127120_Desc = {
-    Text = "Anh ta được Đại công chỉ định làm hiệp sĩ khi mới chỉ chứng kiến bảy mùa trên thế giới. \n\nLời đùa của Đại công với đứa trẻ đã bị mọi người coi là thật. \nCác hiệp sĩ huấn luyện anh ta về cưỡi ngựa và võ nghệ, các nữ quan dạy anh ta về lễ nghi, và công chúa cũng tin tưởng và dựa vào hiệp sĩ nhỏ bé này. \n\nDạo bước trên đồng cỏ cao nguyên của Aquitaine và thung lũng, hiệp sĩ trẻ tuổi dắt ngựa của công chúa. Công chúa nằm bất lực trên lưng ngựa, bóng tối vô hình đang tiêu thụ thân thể cô. \n\n \"Công chúa, chúng ta không thể đi tiếp nữa.\"\nQua thung lủng này, qua dòng sông kia, sẽ rời xa đất đai nuôi dưỡng họ. \nChiến tranh lan rộng bên ngoài, kẻ thù dòm ngó mảnh đất màu mỡ từ bên kia bờ. \nVới rào cản tự nhiên, mảnh đất nhỏ bé có thể sống sót, duy trì danh dự của một \"quốc gia\". \nTại đầu thung lủng, họ chứng kiến sự sụp đổ và nỗi đau bên kia bờ. \nLời cầu nguyện và nỗi buồn của những người vô tội rơi xuống dòng sông, trở thành một phần của bài thơ chiến thắng. \n\nDù là quốc gia vĩ đại đến đâu, cũng không thể cản được bị cuốn vào dòng lịch sử. \n\nKẻ thù chặt đứt đôi tay non nớt, anh ta không còn có thể cầm giáo và khiên. \nKẻ thù dẫm nát đôi chân yếu đuối, khiến anh ta chỉ có thể nhìn trân trối khi kỵ binh địch đập mở cửa cung điện. \nHiệp sĩ cố gắng cắn vào chân ngựa của quân địch, nhưng không thể ngăn chặn hành động tàn bạo của kẻ thù. \n\nRồi, anh ta lần đầu tiên thấy \"dịch hạch đen\" mà công chúa nói. \n\nDòng lũ đen ào ạt ra khỏi cửa cung điện, lấp kín giáp chân của kỵ binh, nhưng không ai dừng lại vì điều đó. \nDòng \"dịch hạch đen\" cuồn cuộn tràn vào miệng mũi, xâm nhập vào phổi, nhưng anh ta vẫn không muốn gục ngã tại đây. \nSau đó, giọng nói quen thuộc nhất trực tiếp vang lên trong đầu anh. \n \"Anh đã làm đủ rồi... hiệp sĩ trung thành nhất của tôi.\"\n\nCuối cùng, trước mắt chỉ còn trống rỗng."
+    Text = "Khi cậu được Đại công tước chỉ định làm kỵ sĩ, cậu mới chỉ chứng kiến bảy mùa luân chuyển trên cõi đời này.\n\nLời nói đùa trong lúc cao hứng trêu chọc con trẻ của Đại công tước, lại được mọi người xem là thật.\nCác kỵ sĩ huấn luyện võ nghệ cưỡi ngựa bắn cung cho cậu, các nữ quan dạy dỗ lễ nghi cho cậu, và công chúa cũng tin tưởng dựa dẫm vào kỵ sĩ bé nhỏ này.\n\nRảo bước trên cao nguyên hoang dã giữa Aquitaine và hẻm núi, người kỵ sĩ trẻ tuổi dắt ngựa cho công chúa. Công chúa yếu ớt nằm sấp trên lưng ngựa, bóng tối vô hình đang dần nuốt chửng cơ thể nàng.\n\n\"Công chúa, chúng ta không thể đi tiếp nữa.\"\nBăng qua hẻm núi này, vượt qua con sông này, sẽ rời khỏi mảnh đất đã nuôi dưỡng họ.\nKhói lửa chiến tranh lan tràn bên ngoài, kẻ thù bên kia bờ thèm khát nhìn chăm chú vào mảnh đất phì nhiêu.\nNhờ có hiểm trở tự nhiên ngăn cách, mảnh đất nhỏ bé mới có thể kéo dài chút hơi tàn để sống sót, duy trì tôn nghiêm của một \"quốc gia\".\nỞ bờ bên này của hẻm núi, họ đã chứng kiến sự diệt vong và thống khổ của bờ bên kia.\nLời cầu xin và nỗi bi thương của những kẻ vô tội rơi xuống dòng sông, trở thành một phần trong khúc ca thắng trận của kẻ chiến thắng.\n\nDù là vương quốc vĩ đại đến đâu, cũng sẽ không thể ngăn cản việc bị cuốn vào dòng chảy lịch sử.\n\nKẻ thù chém đứt đôi bàn tay non nớt, cậu không còn có thể nâng lên ngọn giáo và chiếc khiên.\nKẻ thù giẫm nát đôi đầu gối mỏng manh, khiến cậu chỉ có thể trơ mắt nhìn thiết kỵ đập tan cổng hành cung.\nNgười kỵ sĩ giãy giụa cắn vào chân chiến mã của quân địch, nhưng vẫn không thể ngăn cản được hành vi tàn bạo của chúng.\n\nSau đó, lần đầu tiên cậu nhìn thấy \"bệnh dịch đen\" trong lời kể của công chúa.\n\nDòng chất lỏng đen ngòm như lũ quét tràn ra khỏi cửa hành cung, ngập qua giáp chân của lũ thiết kỵ, nhưng không một ai vì thế mà dừng lại.\nCơn sóng cuộn trào của \"bệnh dịch đen\" tràn vào mũi miệng, sặc vào buồng phổi, nhưng cậu vẫn không muốn ngã gục tại nơi này.\nRồi sau đó, giọng nói vô cùng quen thuộc vang lên trực tiếp trong tâm trí cậu.\n\"Ngươi đã làm đủ nhiều rồi… người kỵ sĩ trung thành nhất của ta.\"\n\nCuối cùng, trước mắt chỉ còn lại một màu trắng xóa."
   },
   CollectionHall_127120_Title = {
     Text = "Trái tim hiệp sĩ"
@@ -1839,7 +1869,7 @@ local Text_CollectionHall = readonly({
     Text = "Nụ hôn yên nghĩ"
   },
   CollectionHall_127124_Desc = {
-    Text = "Bạn lần đầu tiên gặp một golem sống là tại nhà của nữ học giả. \n「Cho đến tận bây giờ, cô ấy vẫn làm tôi ngạc nhiên. Đối với tôi, cô ấy chính là vũ trụ.」\nGolem mỉm cười cơ khí với bạn, miệng lảm nhảm những lời mơ hồ. \nBạn nhìn vào đôi mắt xám của cô ấy, cảm thấy như đang đứng giữa một biển xám cuồn cuộn, ánh sáng lấp lánh đang bò từ một đường chân trời sang đường chân trời khác. \n\nTrước khi rời đi, nữ học giả đưa cho bạn một cuốn sổ cũ nát, ghi chép cách chế tạo golem. \nĐêm hôm đó, bạn trải ra nó và nghiên cứu những công thức và chú ngữ viết vội, nhưng trong đầu bạn đầy rẫy nụ cười khó nắm bắt của golem. \nBạn không thể quên cô ấy. \n\nMấy ngày sau, bạn tìm một lý do để ghé thăm lại. \nBạn bước qua đống sách, dụng cụ, xương cốt chất cao như núi, tách ra lớp màn dày và mạng nhện bị cuốn vào, cuối cùng ngồi xổm trước golem. \nNữ học giả co ro ở góc phòng. Chỉ vài ngày, cô ấy đã tiều tụy, ánh mắt đã mất hết ánh sáng. \n「Bạn vẫn đến... giống như họ.」\nNữ học giả ho yếu đuối. \n「Đúng vậy... tôi đến rồi.」\nBạn nhặt lấy tay golem và hôn liên tục. \nNgón tay lạnh nhẹ vuốt cổ bạn, kèm theo chút đau đớn nhỏ, bạn nhắm mắt. \n\nKhi tỉnh dậy, bạn đang tắm trong ánh nắng trắng ấm áp, thân thể di chuyển theo nhịp sóng biển dịu dàng. \nBạn cảm thấy nhẹ nhàng chưa từng có, như linh hồn đã rời khỏi thân thể. \nBạn quay đầu, nhìn thấy những đầu lâu màu xám đen. \nHọ hét lên, vặn vẹo, như những bông hoa đen hoang dã, rải rác trên biển nguyên chất xám. \n「Không——」\nHọng ói ra chất lỏng đen, bạn không thể cử động. \nThì ra bạn cũng đã trở thành một phần của những đầu lâu đó. \n\n「@2 năm 6 tháng, nhà luyện kim nổi tiếng Romanin Ludwig được phát hiện chết một cách kỳ lạ trong thư phòng nhà mình, đầu lâu biến mất, cùng với cuốn sách luyện kim bí ẩn...」\n\n(Nội dung trên được ghi chép trong Tập II của 「Những Điều Thú Vị về Luyện Kim」 tại Thư viện Misaque)"
+    Text = "Bạn lần đầu tiên gặp một golem sống là tại nhà của nữ học giả. \n\"Cho đến tận bây giờ, cô ấy vẫn làm tôi ngạc nhiên. Đối với tôi, cô ấy chính là vũ trụ.\"\nGolem mỉm cười cơ khí với bạn, miệng lảm nhảm những lời mơ hồ. \nBạn nhìn vào đôi mắt xám của cô ấy, cảm thấy như đang đứng giữa một biển xám cuồn cuộn, ánh sáng lấp lánh đang bò từ một đường chân trời sang đường chân trời khác. \n\nTrước khi rời đi, nữ học giả đưa cho bạn một cuốn sổ cũ nát, ghi chép cách chế tạo golem. \nĐêm hôm đó, bạn trải ra nó và nghiên cứu những công thức và chú ngữ viết vội, nhưng trong đầu bạn đầy rẫy nụ cười khó nắm bắt của golem. \nBạn không thể quên cô ấy. \n\nMấy ngày sau, bạn tìm một lý do để ghé thăm lại. \nBạn bước qua đống sách, dụng cụ, xương cốt chất cao như núi, tách ra lớp màn dày và mạng nhện bị cuốn vào, cuối cùng ngồi xổm trước golem. \nNữ học giả co ro ở góc phòng. Chỉ vài ngày, cô ấy đã tiều tụy, ánh mắt đã mất hết ánh sáng. \n\"Bạn vẫn đến... giống như họ.\"\nNữ học giả ho yếu đuối. \n\"Đúng vậy... tôi đến rồi.\"\nBạn nhặt lấy tay golem và hôn liên tục. \nNgón tay lạnh nhẹ vuốt cổ bạn, kèm theo chút đau đớn nhỏ, bạn nhắm mắt. \n\nKhi tỉnh dậy, bạn đang tắm trong ánh nắng trắng ấm áp, thân thể di chuyển theo nhịp sóng biển dịu dàng. \nBạn cảm thấy nhẹ nhàng chưa từng có, như linh hồn đã rời khỏi thân thể. \nBạn quay đầu, nhìn thấy những đầu lâu màu xám đen. \nHọ hét lên, vặn vẹo, như những bông hoa đen hoang dã, rải rác trên biển nguyên chất xám. \n\"Không——\"\nHọng ói ra chất lỏng đen, bạn không thể cử động. \nThì ra bạn cũng đã trở thành một phần của những đầu lâu đó. \n\n\"@2 năm 6 tháng, nhà luyện kim nổi tiếng Romanin Ludwig được phát hiện chết một cách kỳ lạ trong thư phòng nhà mình, đầu lâu biến mất, cùng với cuốn sách luyện kim bí ẩn...\"\n\n(Nội dung trên được ghi chép trong Tập II của \"Những Điều Thú Vị về Luyện Kim\" tại Thư viện Misaque)"
   },
   CollectionHall_127124_Title = {
     Text = "Bộ sưu tập quý giá nhất"
@@ -1863,7 +1893,7 @@ local Text_CollectionHall = readonly({
     Text = "Khúc cầu hồn vĩnh cửu"
   },
   CollectionHall_127128_Desc = {
-    Text = "Dù không có ký ức về đoạn đời trước, từ cơ bắp chưa phát triển của bạn có thể thấy bạn chắc hẳn không phải là người yêu thích thể thao hay bạo lực.\nBạn thực sự không hiểu tại sao tiêu chuẩn chiến đấu mà Misaque đặt ra cho điều tra viên lại cao đến vậy, toàn diện đến vậy.\nChẳng lẽ trọng tâm của điều tra viên không phải là hai chữ \"điều tra\", không phải là trí tuệ, logic chặt chẽ và một chút vận may vừa đủ sao?\nMỗi lần bị Ramona kéo dậy từ chăn ở ký túc xá, đứng trên sân tập trống rỗng đối mặt với những đợt tấn công liên tiếp, bạn lại đặc biệt nhớ đến những bài học logic châm biếm của giáo sư Đóa. Ngay cả những bài tập dồn dập và những bài kiểm tra khiến bạn đau đầu cũng nhẹ nhàng hơn nhiều so với nỗi đau bị đánh đập và ngã trong huấn luyện chiến đấu.\nLần thứ 19, bạn bị thanh kiếm chặn tất cả lối đi ép mất thăng bằng, ngã ngồi xuống đất, cảm giác như toàn thân sắp gãy vụn.\nThở hổn hển, bạn chán nản lau mồ hôi trên trán, nhất quyết không chịu đứng dậy nữa.\nRamona không có biểu hiện bất ngờ nào, cô ấy vung một đường kiếm đẹp mắt rồi thu kiếm lại, gót giày vang lên từng tiếng khi tiến về phía bạn. Bạn nhắm mắt lại, quyết tâm chịu đựng mọi lời chỉ trích và phê bình.\nĐáng ngạc nhiên là không có bất kỳ cú đánh hay lời mắng chửi nào đến, ba giây sau bạn mở mắt, chỉ thấy một gương mặt tươi cười nhẹ nhàng ở gần.\nRamona hơi cúi người, một bàn tay được bao bởi găng tay trắng chìa ra phía bạn.\n「Thực ra bạn đã rất cố gắng rồi, tôi biết. Nhưng những gì chúng ta phải đối mặt luôn là nỗi sợ hãi và nguy hiểm không thể biết trước, ngay cả tôi cũng sẽ có những khoảnh khắc bất ngờ không thể lường trước.」\n「Thì cứ coi như để tôi yên tâm một chút, làm lại lần nữa nhé, đồng đội.」"
+    Text = "Dù không có ký ức về đoạn đời trước, từ cơ bắp chưa phát triển của bạn có thể thấy bạn chắc hẳn không phải là người yêu thích thể thao hay bạo lực.\nBạn thực sự không hiểu tại sao tiêu chuẩn chiến đấu mà Misaque đặt ra cho điều tra viên lại cao đến vậy, toàn diện đến vậy.\nChẳng lẽ trọng tâm của điều tra viên không phải là hai chữ \"điều tra\", không phải là trí tuệ, logic chặt chẽ và một chút vận may vừa đủ sao?\nMỗi lần bị Ramona kéo dậy từ chăn ở ký túc xá, đứng trên sân tập trống rỗng đối mặt với những đợt tấn công liên tiếp, bạn lại đặc biệt nhớ đến những bài học logic châm biếm của giáo sư Đóa. Ngay cả những bài tập dồn dập và những bài kiểm tra khiến bạn đau đầu cũng nhẹ nhàng hơn nhiều so với nỗi đau bị đánh đập và ngã trong huấn luyện chiến đấu.\nLần thứ 19, bạn bị thanh kiếm chặn tất cả lối đi ép mất thăng bằng, ngã ngồi xuống đất, cảm giác như toàn thân sắp gãy vụn.\nThở hổn hển, bạn chán nản lau mồ hôi trên trán, nhất quyết không chịu đứng dậy nữa.\nRamona không có biểu hiện bất ngờ nào, cô ấy vung một đường kiếm đẹp mắt rồi thu kiếm lại, gót giày vang lên từng tiếng khi tiến về phía bạn. Bạn nhắm mắt lại, quyết tâm chịu đựng mọi lời chỉ trích và phê bình.\nĐáng ngạc nhiên là không có bất kỳ cú đánh hay lời mắng chửi nào đến, ba giây sau bạn mở mắt, chỉ thấy một gương mặt tươi cười nhẹ nhàng ở gần.\nRamona hơi cúi người, một bàn tay được bao bởi găng tay trắng chìa ra phía bạn.\n\"Thực ra bạn đã rất cố gắng rồi, tôi biết. Nhưng những gì chúng ta phải đối mặt luôn là nỗi sợ hãi và nguy hiểm không thể biết trước, ngay cả tôi cũng sẽ có những khoảnh khắc bất ngờ không thể lường trước.\"\n\"Thì cứ coi như để tôi yên tâm một chút, làm lại lần nữa nhé, đồng đội.\""
   },
   CollectionHall_127128_Title = {
     Text = "Huấn luyện đồng đội"
@@ -1905,25 +1935,25 @@ local Text_CollectionHall = readonly({
     Text = "Nỗi đau ẩn dấu"
   },
   CollectionHall_127135_Desc = {
-    Text = "Cô ấy không bao giờ mơ. \n\n Học trò điêu khắc trẻ tuổi tin tưởng vào lý trí và trật tự tuyệt đối, giống như những tác phẩm lạnh lẽo của cô. \n Ngay từ lần đầu tiên nhìn thấy nó, cô đã bị mê hoặc. \n Mềm mại, tinh khiết — đó là nguyên liệu màu sắc hoàn hảo. \n Cô bận rộn dưới ánh trăng, mang chất nhầy đen từ nghĩa địa về xưởng. \n\n Một tuần sau, bức điêu khắc mang tên 《@2》 được trưng bày tại triển lãm. \n Đêm hôm đó, cô nghe thấy tiếng sóng biển từ xa. \n Đó là lần đầu tiên cô mơ. \n Dưới ánh sáng buổi sáng yên tĩnh, cung điện dưới đáy biển phủ đầy bụi đang say giấc. \n Cô đi qua những rạn san hô trắng, hít thở trong không khí tràn ngập sự cô đơn và lãng quên. \n\n Khi tỉnh dậy, ngón tay cô đang co quắp, chuyển sang màu đen, cuối cùng đã mọc ra san hô trắng. \n Cô ngửi đi ngửi lại, cảm nhận những tiếng thì thầm từ cổ xưa, của vô số sinh vật. \n Đó là hóa thạch thật sự mềm mại. \n Cô cười một cách thần kinh — thì ra đây là mơ. \n Cô tự nhốt mình trong xưởng, bắt đầu sáng tạo quên mình. \n Đúc khuôn, nặn đất, tô màu… \n Hỗn loạn, có trật tự. Vô cơ, hữu cơ. \n\n Cô sẽ mãi mãi mơ."
+    Text = "Cô ấy không bao giờ mơ. \n\n Học trò điêu khắc trẻ tuổi tin tưởng vào lý trí và trật tự tuyệt đối, giống như những tác phẩm lạnh lẽo của cô. \n Ngay từ lần đầu tiên nhìn thấy nó, cô đã bị mê hoặc. \n Mềm mại, tinh khiết — đó là nguyên liệu màu sắc hoàn hảo. \n Cô bận rộn dưới ánh trăng, mang chất nhầy đen từ nghĩa địa về xưởng. \n\n Một tuần sau, bức điêu khắc mang tên \"@2\" được trưng bày tại triển lãm. \n Đêm hôm đó, cô nghe thấy tiếng sóng biển từ xa. \n Đó là lần đầu tiên cô mơ. \n Dưới ánh sáng buổi sáng yên tĩnh, cung điện dưới đáy biển phủ đầy bụi đang say giấc. \n Cô đi qua những rạn san hô trắng, hít thở trong không khí tràn ngập sự cô đơn và lãng quên. \n\n Khi tỉnh dậy, ngón tay cô đang co quắp, chuyển sang màu đen, cuối cùng đã mọc ra san hô trắng. \n Cô ngửi đi ngửi lại, cảm nhận những tiếng thì thầm từ cổ xưa, của vô số sinh vật. \n Đó là hóa thạch thật sự mềm mại. \n Cô cười một cách thần kinh — thì ra đây là mơ. \n Cô tự nhốt mình trong xưởng, bắt đầu sáng tạo quên mình. \n Đúc khuôn, nặn đất, tô màu… \n Hỗn loạn, có trật tự. Vô cơ, hữu cơ. \n\n Cô sẽ mãi mãi mơ."
   },
   CollectionHall_127135_Title = {
     Text = "Cái chết của thiếu nữ san hô"
   },
   CollectionHall_127136_Desc = {
-    Text = "Mẹ. mẹ. \nMuphí đã mất hầu hết ký ức liên quan đến người đó từ lâu. \nCó người nói rằng, người mẹ sắp chết đã bảo vệ cô, máu làm nghẹt cổ họng cô. \nSau đó mọi người xông lên, thô lỗ tách họ ra. \nChính vào khoảnh khắc đó, Muphí nhìn thấy khuôn mặt của mẹ. Đó là một khuôn mặt điên rồ nhưng rất đẹp. \nKể từ khi có thể nhớ, cô đã có một \"mẹ\" mới. \nÔn hòa, cẩn trọng, bà ấy sẽ đáp ứng mọi yêu cầu vô lý của Muphí, nhưng vẫn giữ khoảng cách vừa đủ. \nKhi Muphí nghĩ rằng mối quan hệ của họ sẽ tiếp tục như vậy, giống như biểu cảm của Miriam không bao giờ thay đổi, cô bị nâng lên ngai vàng đen tối, trong giấc mơ thấy quả \"trứng\" phát sáng. \nNó lấp lánh trong đêm tối, giống như đôi mắt, lại giống như ngôi sao. Tiếng hát hư ảo vang vọng xung quanh đền thánh: \n<Italic:từ @1 của con gái mình, thần minh của @1 đến @1...> \nCô được giao một sứ mệnh vĩ đại có liên quan và không liên quan đến cô: trở thành người mẹ giúp thần minh tái sinh. \nThật kỳ lạ. Cô vẫn chưa hiểu rõ thế nào là mẹ, thế nào là con gái, nhưng lại phải bắt đầu học cách làm một \"mẹ\". \nMuphí nhớ lại khuôn mặt đẹp đẽ nhưng điên rồ kia, nhớ lại vị ngọt đắng trên đầu lưỡi. \nNgười phụ nữ đẹp đẽ đó, chắc chắn không muốn tôi rơi xuống mộ phần như thế này, phải không?"
+    Text = "Mẹ. Mẹ.\nMuphí từ lâu đã đánh mất phần lớn ký ức liên quan đến mẹ.\nCó người nói, người mẹ cận kề cái chết đã che chở cho cô, máu tươi sặc vào cổ họng cô.\nSau đó mọi người xông lên, thô bạo tách rời hai mẹ con.\nNgay tại khoảnh khắc ấy, Muphí đã nhìn thấy dung mạo của mẹ. Gương mặt đó thần sắc điên cuồng, nhưng lại vô cùng xinh đẹp.\nSau khi biết nhớ sự việc, cô có một người \"mẹ\" mới.\nÔn hòa, thận trọng, bà đáp ứng mọi yêu cầu vô lý của Muphí, nhưng luôn giữ một khoảng cách không gần không xa.\nKhi Muphí tưởng rằng mối quan hệ của họ sẽ mãi mãi như thế, cũng giống như biểu cảm không bao giờ thay đổi của Miriam, thì cô được nâng lên thật cao trên ngai vàng đen kịt, và nhìn thấy \"trứng\" tỏa ra lân quang trong giấc mộng.\nNó lấp lánh trong đêm tối, như đôi mắt, lại như những vì sao. Tiếng hát phiêu diêu vang vọng xung quanh thánh sở:\n<Italic:Từ trong @1 của con gái ngài, thần linh @1 giáng lâm @1…>\nCô được trao cho một sứ mệnh vĩ đại vừa liên quan lại vừa chẳng liên quan đến mình: Trở thành người mẹ khiến thần minh tái sinh.\nThật kỳ lạ làm sao. Cô còn chưa hiểu rõ thế nào là mẹ, thế nào là con gái, vậy mà đã phải bắt đầu học cách làm một người \"mẹ\".\nMuphí nhớ lại gương mặt xinh đẹp mà điên cuồng kia, nhớ lại hương vị vừa ngọt ngào vừa đắng ngắt nơi đầu lưỡi.\nNgười xinh đẹp ấy, hẳn là không hy vọng mình rơi xuống nấm mồ như thế này đâu, phải không?"
   },
   CollectionHall_127136_Title = {
     Text = "Chào đời bí mật"
   },
   CollectionHall_127137_Desc = {
-    Text = "Về nguồn gốc chính xác của Vanda, người dân làng Cambrian có nhiều lời đồn thổi. \n\nCó người nói rằng, họ đã tận mắt nhìn thấy Vanda ngồi trên một tảng đá khổng lồ rơi xuống bờ hồ. \nCó người nói rằng, cô ấy là nữ Pharaoh đến từ Lemvah, ông ta từng thấy những gai nhọn y hệt trên xác ướp. \nCòn có người nói rằng, cô ấy là nữ công tước đến từ vùng Flan, sau khi liên tục khiến bốn người chồng qua đời, cô đã kế thừa một khối tài sản khổng lồ. \n...\n\nNhững lời đồn thổi như gió bay đi, người dân làng tiếp tục cày cấy, dệt vải, xay bột. \nTrong những năm tháng khó khăn, thuế nặng nề như lưỡi dao treo trên đầu, chặt đứt mọi nhánh cây và ước mơ. \nChỉ là... mỗi khi đi ngang qua khu vực hồ nơi nữ hoàng nghỉ ngơi, âm nhạc từ trong rừng rậm dễ dàng cuốn hút trái tim mọi người. \nĐó là giai điệu không nên xuất hiện ở đây. \nNó quá vui vẻ, quá lười biếng, đến mức trở nên tà ác, giống như tiếng thì thầm của quỷ dữ. \n\n \"Hãy đến đây, hãy buông bỏ tất cả.\"\n \"Vị vua từ bi ngồi giữa hồ, Người đang chờ đợi sự phục vụ của những kẻ mù mắt...\"\n\nVì vậy, vào một đêm không gió, người dân mệt mỏi đặt xuống dụng cụ nông nghiệp, quyết định thỏa mãn sự tò mò trốn chạy. \nÔng ta vòng qua rừng cây, qua cây cầu nhỏ, hai bên đường hoa nở rộ, ông ta thậm chí không liếc nhìn. \nÔng ta nhìn thấy hồ nước màu xanh. \nNó nối liền với bầu trời sao thấp, bên bờ là một tòa lâu đài cổ kính. \n\nNữ hoàng đội mão gai ngồi giữa hồ, kiên nhẫn chờ đợi những tín đồ đến hành hương. \nCô ấy giơ tay ra, tận hưởng những nụ hôn và sự tôn sùng từ loài người. \nMây đen tan đi, trăng sáng lên. \nNữ hoàng đâm gai nhọn vào lưng ông ta. \nChất chích điện lan dọc theo mạch máu, ông ta quỳ gối, bị chặt bỏ tứ chi, bị moi mắt. \n\nTừ đó, trọng lực nặng nề từ mặt đất không thể giữ ông ta lại nữa, tất cả thơ ca và ước mơ của ông ta chỉ còn gắn bó với nữ hoàng. \nÔng ta cuối cùng đã đón nhận số phận của mình."
+    Text = "Về lai lịch chính xác của Vanda, dân làng Cambrian mỗi người một ý.\n\nCó người nói, họ tận mắt thấy Vanda ngồi trên một tảng đá khổng lồ rơi xuống bên hồ.\nCó người nói, nàng là nữ pharaoh đến từ Lemvahi, người ấy từng thấy chính chiếc gai sống lưng y hệt trên thân xác ướp.\nLại có người nói, nàng là nữ công tước đến từ Cao nguyên Franco, sau khi liên tiếp khắc chết bốn đời chồng, đã thừa kế khối tài sản kếch xù.\n……\n\nLời đồn tan đi như gió, dân làng tiếp tục cày cấy, dệt vải, xay bột.\nTrong những năm tháng cơ cực ấy, thuế má nặng nề là lưỡi dao treo lơ lửng trên đầu, chặt đứt mọi nhánh rẽ và ý nghĩ lệch lạc.\nChỉ là... mỗi khi đi ngang qua vùng hồ nơi nữ vương ngự, tiếng nhạc vọng ra từ giữa rừng cây vẫn dễ dàng níu lấy lòng người.\nĐó là giai điệu không nên xuất hiện ở nơi này.\nNó quá vui tươi, quá lười nhác, đến mức trở nên tà ác, tựa như lời thì thầm của quỷ dữ.\n\n\"Đến đây đi, hãy buông bỏ tất cả.\"\n\"Đấng từ bi ngự giữa hồ, Ngài lặng lẽ chờ đợi sự phụng sự của những kẻ tôi tớ mù lòa……\"\n\nThế rồi, vào một đêm không gió, người dân kiệt sức đặt nông cụ xuống, quyết định chiều theo tính tò mò đang lén lút trỗi dậy.\nAnh ta vòng qua rừng, băng qua cầu nhỏ, hai bên đường hoa nở rộ, anh ta chẳng thèm liếc lấy một cái.\nAnh ta nhìn thấy mặt hồ xanh biếc.\nNó nối liền với bầu trời sao rủ thấp, bên bờ sừng sững một tòa thành cổ.\n\nNữ vương đầu đội gai nhọn ngự giữa hồ, kiên nhẫn chờ đợi những thần dân đến hành hương.\nNàng đưa tay ra, đón nhận nụ hôn và sự tôn thờ từ phàm nhân.\nMây đen tan đi, trăng sáng mọc lên.\nNữ vương đâm chiếc gai sống lưng vào xương sống anh ta.\nThứ chất lỏng tê liệt lan theo mạch máu, anh ta quỵ xuống đất, bị chặt đứt tứ chi, bị móc mất đôi mắt.\n\nĐến lúc này, lực hút nặng nề từ mặt đất không còn níu giữ được anh ta nữa, mọi thi ca và giấc mộng của anh ta đều chỉ còn gắn bó với vị nữ vương ấy.\nCuối cùng, anh ta đã đón nhận số phận của chính mình."
   },
   CollectionHall_127137_Title = {
     Text = "Sắc lệch nữ hoàng"
   },
   CollectionHall_127138_Desc = {
-    Text = "\"Người khổ hạnh suốt ngày, cầu nguyện rằng món quà này có thể làm ấm lòng linh hồn bạn, mong rằng tình yêu thương của Đức Cha sẽ xoa dịu nỗi đau trong lòng bạn, mang đến những giấc mơ ngọt ngào.\"\nĐêm bạc tuyết sắp kết thúc, ngọn nến leo lắt. Sau một thời gian dài đặt xuống tảng đá nặng nề, Salvador cởi bỏ bộ áo dài trang trọng, thay vào đó là bộ trang phục đỏ ấm áp. Để chuẩn bị cho lễ hội mùa đông ngày mai, anh đã đặc biệt đến cửa hàng nhỏ của Dafidel để chuẩn bị một bất ngờ cho các học sinh của missa. \n \"Đây là món quà cuối cùng...\"\nSalvador ngồi tĩnh lặng trên chiếc ghế cũ ở góc trường, vô thức lún sâu vào giấc mơ vì mệt mỏi. \nĐó là một giấc mơ ngọt ngào. Hộp quà dưới chân không biết vì lý do gì mà mở ra một cách lặng lẽ - bốn con người gừng đột nhiên nhảy ra, đôi mắt sáng lấp lánh được điểm bằng đường, hương quế và đinh hương xoay tròn trong không khí lạnh lẽo. \nHương thơm đánh thức ký ức bị chôn vùi, anh cảm thấy như trở về hành lang nhà thờ thời thơ ấu, những viên đường caramel tan chảy truyền tải tín hiệu ngọt ngào trên đầu lưỡi. Những phước lành bị nhiễm đớn đau và dịch bệnh, đang dần hồi phục cùng với điệu valse ngọt ngào này. \n...\nCùng lúc đó, bốn bóng hình lén lút từ từ tiến gần đến Salvador đang say giấc. \n \"Chủ nhân... chủ nhân có coi chúng ta là những đứa trẻ hư không...\"\n \"Hú hú - Orietta quá tò mò! Mở ra đi nào ~ một, hai... wow, nhiều người gừng quá!\"\n \"Cậu, cậu... đã nói tên rồi, lỡ như... họ sẽ ghét chúng ta...!\"\n \"Hì hì, chúng tôi không có ý định đánh cắp đâu! Đều là do Brown làm hết!\"\nSalvador nghe thấy những con người gừng nhỏ nói chuyện rôm rả, cảm nhận một con người gừng nhảy lên đầu gối, hơi thở quế thoảng qua mu bàn tay đầy nếp nhăn của mình. \nKhông, không phải những con người gừng trong giấc mơ, mà là những đứa trẻ nghịch ngợm trong thực tế. Salvador có thể tưởng tượng được nụ cười hạnh phúc trên khuôn mặt của bọn trẻ khi mở hộp quà một cách lén lút. Để có được khoảnh khắc đẹp đẽ, hạnh phúc và bình yên này, anh sẵn sàng chịu đựng mọi nỗi đau. \n \"Ôi... bộ râu của tôi, có phải đang bị rối với tóc không?\"\nSalvador giả vờ vẫn ngủ say, để bọn trẻ tiếp tục \"hành động bí mật\" vui vẻ này."
+    Text = "\"Hỡi người suốt ngày khổ hạnh, nguyện món quà này sưởi ấm tâm hồn bạn, nguyện tình yêu thương của Cha Thượng Đế xoa dịu nỗi đau trong lòng bạn, mang đến cho bạn những giấc mơ ngọt ngào.\"\nĐêm sương bạc sắp tàn, ngọn nến le lói. Lâu lắm rồi mới được gác lại tấm phiến đá nặng nề, Salvador cởi bỏ chiếc áo choàng trang nghiêm u tịch, khoác lên mình bộ trang phục nhung đỏ ấm áp. Vì lễ Đông Truyệt ngày mai, ông đặc biệt ghé qua cửa hàng nhỏ của Đào Đen Đá, chuẩn bị những bất ngờ cho các học trò của Misaque.\n\"Đây là món quà cuối cùng rồi…\"\nSalvador ngồi lặng trên chiếc ghế cũ ở góc sân trường, vì mệt mỏi mà vô thức chìm vào giấc mộng.\nĐó là một giấc mơ ngọt ngào. Chiếc hộp quà dưới chân không hiểu sao khẽ mở ra — bốn chiếc bánh gừng hình người bỗng nhảy vọt ra ngoài, đôi mắt điểm đường icing lấp lánh rực rỡ, hương quế và đinh hương xoay vòng trong làn không khí lạnh giá.\nMùi hương đánh thức ký ức đã bị phong kín từ lâu, ông như trở về hành lang nhà thờ thuở ấu thơ, kẹo toffee tan chảy truyền đi tín hiệu ngọt ngào trên đầu lưỡi. Những lời chúc phúc bị nỗi đau và dịch bệnh nhuốm màu, đang dần hồi sinh theo điệu valse ngọt ngào ấy.\n……\nCùng lúc đó, bốn bóng dáng lén lút đang khẽ khàng tiến lại gần Salvador đang chìm trong giấc ngủ.\n\"Chủ nhân… Chủ nhân có coi chúng ta là những đứa trẻ hư không…\"\n\"Hù hù — Ô Ryta tò mò quá! Mở ra đi nào~ Một cái, hai cái… Ồ, nhiều bánh gừng hình người quá!\"\n\"Bạn, bạn… đã nói tên ra rồi, lỡ như… họ sẽ ghét chúng ta mất…!\"\n\"Hí hí, chúng ta không có ý định lấy trộm đâu nhé! Tất cả là do brun làm đấy!\"\nSalvador nghe thấy những chiếc bánh gừng nhỏ líu lo trò chuyện, cảm nhận một chiếc bánh gừng nhảy lên đầu gối, hơi thở thơm quế phả qua mu bàn tay nhăn nheo của ông.\nKhông, không phải bánh gừng trong mơ, mà là những đứa trẻ tinh nghịch trong thực tại. Salvador có thể hình dung ra nụ cười hạnh phúc rạng rỡ trên khuôn mặt các em khi lén mở hộp quà. Vì khoảnh khắc tươi đẹp, hạnh phúc và bình yên này, ông sẵn lòng gánh chịu tất cả mọi khổ đau.\n\"Ồ… bộ râu của ta, đây là đang buộc râu với tóc lại với nhau sao?\"\nSalvador giả vờ vẫn còn say ngủ, để các em tiếp tục \"chiến dịch bí mật\" vui vẻ này."
   },
   CollectionHall_127138_Title = {
     Text = "Sự thú vị trong hộp"
@@ -1947,7 +1977,7 @@ local Text_CollectionHall = readonly({
     Text = "Từ bi dưỡng dục"
   },
   CollectionHall_127142_Desc = {
-    Text = "Khi cô mở mắt trong nhà hoa, ngọn lửa đã bao trùm cả khu vườn, tiến đến trước mặt cô. \nCánh cửa nhà hoa bị khóa từ bên ngoài, không khí ngập tràn mùi rượu và dầu. Cô gọi tên Collette lớn tiếng, cho đến khi giọng nói bị khói làm khản đặc, đáp lại cô chỉ có tiếng gió của ngọn lửa. \nCô cảm thấy may mắn. May thay Collette ra ngoài, nếu không với ngọn lửa lớn như vậy, cô ấy cũng sẽ gặp nguy hiểm. \nCô cảm thấy buồn. Trong khoảnh khắc cuối cùng của cuộc đời, cô không thể gặp người bạn thân yêu lần cuối. Khi Collette trở về, nhìn thấy khu vườn bị thiêu rụi và bản thân cô, chắc chắn cô ấy sẽ rất buồn? \nCô cảm thấy tiếc nuối. Cuộc sống của họ đang trở nên tốt đẹp hơn, nhưng ngọn lửa này sẽ kết thúc mọi thứ. \nCháy. Ngôi nhà đang cháy. Bầu trời đang cháy. Lá cây đang cháy. Hoa đang cháy. Những cảnh tượng từng diễn ra trong khu vườn hiện lên trước mắt cô: cô đưa cô ấy đến khu vườn, cô đưa cho cô ấy một bông hồng, cô làm việc suốt cả ngày để mang đến cho cô ấy những chiếc bánh mì mềm mại. Họ chơi đùa, đuổi bắt, nằm dưới ánh nắng bình yên, mơ ước về ngày họ sẽ sống trong phòng của quý bà. \nCháy. Quá khứ đang cháy. Tương lai đang cháy. Khu vườn mang theo tất cả câu chuyện và tình cảm, đang cháy điên rồ. \nNước mắt chảy xuống khuôn mặt cô, dưới sức nóng của ngọn lửa, nhanh chóng biến mất. \nCô cảm thấy đẹp. Trong thơ ca, nỗi đau và sự tiếc nuối là đẹp. Cô tìm kiếm khắp nơi, tìm thấy giấy và bút đã bị ngọn lửa xâm chiếm gần hết. \nLòng biết ơn, tình yêu, sự lưu luyến, lời chúc phúc, vẻ đẹp. Cô muốn để lại tất cả những điều tốt đẹp nhất này cho Collette. \n \"... gửi Collette. Ôrla, trong ngọn lửa.\"\nTại cuối trang thơ, cô để lại dấu ký cuối cùng. \nỞ cách đó trăm mét, trên con đường đối diện khu vườn, Collette dường như cảm nhận được điều gì đó. Cô ngẩng đầu lên, ánh sáng của ngọn lửa chiếu rọi lên khuôn mặt cô. \nNước mắt chảy xuống khuôn mặt cô, dưới sức nóng của ngọn lửa, nhanh chóng biến mất."
+    Text = "Khi cô mở mắt ra trong nhà kính trồng hoa, ngọn lửa lớn đã quét qua cả khu vườn, ập đến trước mặt cô.\nỔ khóa nhà hoa đã bị khóa từ bên ngoài, trong không khí nồng nặc mùi cồn và dầu mỡ. Cô lớn tiếng gọi tên Colette, cho đến khi giọng khàn đặc vì sặc khói, đáp lại cô cũng chỉ có tiếng gầm rít của ngọn lửa.\nCô cảm thấy may mắn. May mà Colette đã ra ngoài, nếu không trong ngọn lửa lớn nhường này, cô ấy cũng sẽ gặp nguy hiểm.\nCô cảm thấy buồn bã. Vào khoảnh khắc cuối cùng của cuộc đời, cô đã không thể gặp mặt người bạn tri kỷ lần cuối. Khi Colette trở về, nhìn thấy khu vườn bị thiêu rụi và bản thân mình, chắc hẳn sẽ đau lòng lắm nhỉ?\nCô cảm thấy nuối tiếc. Cuộc sống của họ đang dần tốt lên, nhưng ngọn lửa này sẽ đặt dấu chấm hết cho họ.\nCháy. Ngôi nhà đang cháy. Bầu trời đang cháy. Lá cây đang cháy. Cánh hoa đang cháy. Từng khung cảnh trải qua trong khu vườn diễn ra, luân chuyển trước mắt cô: cô dẫn cô ấy đến khu vườn, cô đưa cho cô ấy bông hồng, cô dùng một ngày lao động để mang về cho cô ấy ổ bánh mì mềm mại. Họ vui đùa, đuổi bắt, nằm dưới ánh nắng yên bình, mơ tưởng về một ngày được dọn vào căn phòng của phu nhân Bá tước.\nCháy. Quá khứ đang cháy. Tương lai đang cháy. Khu vườn mang theo tất cả câu chuyện, tất cả tình cảm, điên cuồng bốc cháy.\nNước mắt lăn dài trên má cô, dưới sự thiêu đốt của ngọn lửa, nhanh chóng biến mất không dấu vết.\nCô cảm thấy đẹp đẽ. Trong thi ca, đau đớn và nuối tiếc là một vẻ đẹp. Cô tìm kiếm khắp nơi, tìm được giấy và bút sắp bị ngọn lửa thiêu rụi hoàn toàn.\nBiết ơn, quyến luyến, lưu luyến, chúc phúc, tươi đẹp. Cô muốn để lại tất cả những gì tốt đẹp nhất cho Colette.\n\"…Gửi Colette. Ôrla, giữa biển lửa.\"\nỞ phần cuối của trang thơ, cô để lại chữ ký cuối cùng.\nCách đó trăm mét, trên con đường đối diện khu vườn, Colette dường như cảm nhận được điều gì đó. Cô ngẩng đầu lên, ánh lửa dữ dội phản chiếu lên gương mặt cô.\nNước mắt lăn dài trên má cô, dưới sự thiêu đốt của ngọn lửa, nhanh chóng biến mất không dấu vết."
   },
   CollectionHall_127142_Title = {
     Text = "Hồi kết của bài thơ"
@@ -2077,7 +2107,7 @@ local Text_CollectionHall = readonly({
     Text = "Giữa tâm bão"
   },
   CollectionHall_127164_Desc = {
-    Text = "Khi anh hùng cuối cùng kết thúc cuộc hành trình vĩ đại của mình, mọi người khép lại trang cuối của cuốn sách tranh và chìm vào giấc ngủ say nồng. \n\nĐêm dài sắp đến, câu chuyện của Hiro mới chỉ bắt đầu. \n\nCô ấy dọc theo bờ biển dài đi về phía bắc, vượt qua suối, leo qua núi cao, cho đến tận cùng của vùng đất băng giá. \nĐã nhiều năm trôi qua kể từ cuộc kháng chiến gây chấn động thế giới đó, nơi Hiro đi qua, gió hòa mưa thuận, mọi việc đều suôn sẻ, giữa nô lệ và chủ nhân duy trì một sự cân bằng tinh tế, sự nổi loạn dữ dội trở nên vụng về và buồn cười. \nCô ấy bị nghi ngờ, bị chế nhạo, và cuối cùng bị lãng quên. \nNhưng cô ấy không bao giờ biện minh. \n\nChiến binh Hiro đến và đi không dấu vết, cô chôn sâu hạt giống tự do trong lòng đất giữa biển. Năm năm, mười năm, một trăm năm… \nSẽ có một ngày, chúng sẽ phá vỡ mặt đất và phát triển mạnh mẽ. \n\nKhông ai biết nơi chôn cất cuối cùng của sát thủ Sparta này, người ta nói rằng bạn thân cũ của cô, Ibanimonda, đã thu thập thi thể của cô. \nNhiều năm sau, khi bạn đi qua một sườn đồi cỏ nở đầy hoa nhài, có thể bạn sẽ thấy một ngôi mộ nhỏ, trên đó viết rằng: \n\nDưới lớp cỏ này chôn một chiến binh, hoặc nói rằng \ncô ấy từng là một chiến binh \ncô là con gái của Pericles già, cũng là niềm tự hào của đảo Tilos \nNhà thơ Flacus ca ngợi cô vì sự dũng cảm trong chiến đấu \nNgười Sparta tóc đen biết rõ thành tích của cô"
+    Text = "Khi người anh hùng rốt cuộc đã kết thúc hành trình vĩ đại của mình, người ta khép lại trang cuối cùng của cuốn sách tranh, chìm vào giấc ngủ say.\n\nĐêm dài sắp tới, câu chuyện thuộc về Hiro mới chỉ vừa bắt đầu.\n\nNàng men theo đường bờ biển dài dằng dặc đi mãi về phương bắc, lội qua suối nước, trèo qua núi cao, cho đến tận cùng của vùng đất cực hàn.\nĐã nhiều năm trôi qua kể từ cuộc phản kháng làm chấn động thế gian năm đó, nơi Hiro đi qua mưa thuận gió hòa, vạn sự hanh thông, giữa nô lệ và chủ nhân duy trì một sự cân bằng mong manh, cuộc phản kháng dữ dội bỗng chốc trở nên ngượng ngập và buồn cười.\nNàng bị nghi ngờ, bị chế giễu, và cuối cùng bị lãng quên.\nNhưng nàng chưa từng biện bạch.\n\nChiến binh Hiro thoắt ẩn thoắt hiện, nàng vùi sâu hạt giống tự do vào tận sâu trong Biển giữa lục địa. Năm năm, mười năm, một trăm năm…\nSẽ có một ngày, chúng phá đất trồi lên, sinh trưởng mạnh mẽ.\n\nKhông ai biết nơi chôn cất cuối cùng của kẻ sát thủ Sparta này, nghe nói người bạn thân năm xưa Epaminondas đã thu nhặt thi hài nàng.\nNhiều năm sau, khi bạn đi ngang qua một sườn cỏ xanh nở rộ hoa nhài, có lẽ sẽ trông thấy một tấm bia mộ nhỏ, trên đó khắc:\n\nDưới mảnh đất cỏ này chôn cất một chiến binh, hay nói đúng hơn\nNàng từng là một chiến binh\nNàng là con gái của Pericles Già, cũng là niềm tự hào của đảo Delos\nNhà thơ Flaccus ca ngợi nàng chiến đấu dũng mãnh vô song\nNhững người Sparta tóc đen càng thấu hiểu rõ hơn chiến công của nàng"
   },
   CollectionHall_127164_Title = {
     Text = "Phá gỡ xiềng xích"
@@ -2089,7 +2119,7 @@ local Text_CollectionHall = readonly({
     Text = "Lõi tan vỡ"
   },
   CollectionHall_127166_Desc = {
-    Text = "「Chúng ta dùng đồng và sắt phàm tục, đo lường quỹ đạo của những vì sao, nhưng vực thẳm vô tận có thuật toán riêng của mình, không thể định liệu trước.」\nTrên con tàu đang từ từ chìm, Copperchant đọc bài thơ \"Khúc Hải Dẫn Tưởng nhớ Thủy Thủ」.\nCô đã biết vận mệnh của mình, cũng đã chọn vận mệnh của mình, vậy nên đối diện cái chết, cô không sợ hãi, chỉ có sự bình yên—bình yên mà cháy, bình yên mà hoàn thành lần cuối dẫn đường.\nNhưng ánh sáng từ đám cháy quá rực rỡ, cô không thể thấy đường phía trước, không thể phát ra âm thanh hay vẫy cờ. Dưới sự dẫn đường không đầy đủ như vậy, liệu tàu có thể đi đúng hướng?\nCô không biết và vì vậy sinh ra nỗi sợ hãi và lo âu.\nLúc này,\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\" đã đưa ra hướng dẫn:「Người điều hướng trẻ tuổi ơi, ngươi cuối cùng sẽ bị ôm trong lòng nước mặn, biến thành ngọn lửa lân tinh dẫn đường.」\nNgọn lửa lân tinh dẫn đường? Copperchant im lặng. Quả thực cô đã nghe kể về câu chuyện lửa Thánh Elmo lan truyền giữa các thủy thủ, nhưng cơ thể phàm tục làm sao có thể biến thành ngọn lửa thánh chiếu sáng thế gian?\nNhưng dù hy vọng mỏng manh, Copperchant vẫn không ngừng cầu nguyện trong lòng: cầu nguyện mình có thể thực hiện nhiệm vụ, hoàn thành công việc hướng dẫn cuối cùng.\nNgoại trừ Copperchant tự mình, không ai có thể nghe thấy lời cầu nguyện này, nhưng như vậy đã đủ rồi—\nTrong bóng tối, chính lõi bạc đã dùng chất nhầy phân rã là dưỡng liệu, bùng phát ánh sáng mạnh mẽ, thực hiện lòng ước nguyện cuối cùng của cô.\n「Sổ Đen Triều Thần sẽ ghi lại tên ngươi, khiến sóng giận dữ gào thét cho ngươi vang lên khúc nhạc an hòa vĩnh cửu.」\nCuối cùng, như bài thơ\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\" đã nói, cô chết trên biển.\nNhưng cô đã vượt qua bài thơ\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ」.\nĐó là sự ngạo mạn và khuyên bảo của người điều hướng nhân loại khi đối diện với biển cả, mà giờ đây, cô đã trở thành lửa Thánh Elmo, dẫn đường con tàu vĩnh viễn."
+    Text = "\"Chúng ta dùng đồng và sắt phàm tục, đo lường quỹ đạo của những vì sao, nhưng vực thẳm vô tận có thuật toán riêng của mình, không thể định liệu trước.\"\nTrên con tàu đang từ từ chìm, Copperchant đọc bài thơ \"Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\".\nCô đã biết vận mệnh của mình, cũng đã chọn vận mệnh của mình, vậy nên đối diện cái chết, cô không sợ hãi, chỉ có sự bình yên—bình yên mà cháy, bình yên mà hoàn thành lần cuối dẫn đường.\nNhưng ánh sáng từ đám cháy quá rực rỡ, cô không thể thấy đường phía trước, không thể phát ra âm thanh hay vẫy cờ. Dưới sự dẫn đường không đầy đủ như vậy, liệu tàu có thể đi đúng hướng?\nCô không biết và vì vậy sinh ra nỗi sợ hãi và lo âu.\nLúc này,\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\" đã đưa ra hướng dẫn:\"Người điều hướng trẻ tuổi ơi, ngươi cuối cùng sẽ bị ôm trong lòng nước mặn, biến thành ngọn lửa lân tinh dẫn đường.\"\nNgọn lửa lân tinh dẫn đường? Copperchant im lặng. Quả thực cô đã nghe kể về câu chuyện lửa Thánh Elmo lan truyền giữa các thủy thủ, nhưng cơ thể phàm tục làm sao có thể biến thành ngọn lửa thánh chiếu sáng thế gian?\nNhưng dù hy vọng mỏng manh, Copperchant vẫn không ngừng cầu nguyện trong lòng: cầu nguyện mình có thể thực hiện nhiệm vụ, hoàn thành công việc hướng dẫn cuối cùng.\nNgoại trừ Copperchant tự mình, không ai có thể nghe thấy lời cầu nguyện này, nhưng như vậy đã đủ rồi—\nTrong bóng tối, chính lõi bạc đã dùng chất nhầy phân rã là dưỡng liệu, bùng phát ánh sáng mạnh mẽ, thực hiện lòng ước nguyện cuối cùng của cô.\n\"Sổ Đen Triều Thần sẽ ghi lại tên ngươi, khiến sóng giận dữ gào thét cho ngươi vang lên khúc nhạc an hòa vĩnh cửu.\"\nCuối cùng, như bài thơ\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\" đã nói, cô chết trên biển.\nNhưng cô đã vượt qua bài thơ\" Khúc Hải Dẫn Tưởng nhớ Thủy Thủ\".\nĐó là sự ngạo mạn và khuyên bảo của người điều hướng nhân loại khi đối diện với biển cả, mà giờ đây, cô đã trở thành lửa Thánh Elmo, dẫn đường con tàu vĩnh viễn."
   },
   CollectionHall_127166_Title = {
     Text = "Thánh hỏa dẫn lối"
@@ -2101,7 +2131,7 @@ local Text_CollectionHall = readonly({
     Text = "Khúc ru thôn phệ"
   },
   CollectionHall_127168_Desc = {
-    Text = "Anh ta nhìn thấy ngọn tháp nhà thờ tan chảy như một cây nến, nhỏ giọt xuống đôi cánh trắng của vị linh mục. Những thánh tích trên kính màu thối rữa với tốc độ cực nhanh thành bộ xương, rồi ngay lập tức lùi lại trở thành trẻ sơ sinh. Những hình dạng hình học nhọn và tròn mềm được đọc ra từ miệng tín đồ, chất đầy cả hội trường.\nAnh ta nhìn thấy không gian nhà ga lặp đi lặp lại gập lại thành không gian phi Euclid, sân ga ở xa gần như trong tầm tay, cửa soát vé ở gần lại trở nên xa vời. Đồng hồ trong sảnh quay ngược chiều kim đồng hồ, đám đông như xương khô bị những đường dây vô hình kéo lùi lại, khói tím dày đặc như hoa violet bay từ đám mây vào ống khói của chiếc tàu.\nAnh ta nhìn thấy \"Không\" trong rừng trở thành thực thể, cây cối, đá, dây leo chỉ là những đường viền trong suốt do \"Không\" vẽ ra. Lông thiên nga là những mảnh màu mosaic liên tục thay đổi, nơi chúng bơi qua, mặt hồ đông cứng thành kính màu trong suốt. Dưới ghế dài của cặp tình nhân, bóng râm màu cam rực rỡ đang cố gắng gặm nhấm mắt cá chân của chủ nhân.\nAnh ta nhìn thấy những nốt nhạc của nhà hát opera như những giọt mưa rơi xuống khán giả, anh ta nhìn thấy nghĩa trang nhẹ nhàng gợn sóng, giống như một cái bìu của quái vật khổng lồ đang thở... \nAnh ta thấy nhiều, rất nhiều. Anh ta đã kể lại những gì anh ta nhìn thấy cho mẹ, thầy, bạn bè của mình, anh ta đã vẽ những gì anh ta nhìn thấy lên bức tranh. Anh ta muốn mang thế giới mà mình thấy đến trước mặt mọi người, nhưng những người xung quanh anh ấy ngày càng ít lại, một thế giới ngày càng xa rời anh ta.\nNhưng tại sao lại như vậy? Anh ta chỉ ghi lại những điều mà mình đã thấy. Pikman không thể hiểu nổi điều đó.\nPikman buồn khổ đứng trước gương. Anh ta thấy một con xác sống gặm nhấm cái miệng đầy răng nhọn vào anh ta.\n \"Không có gì quan trọng hơn việc nhìn thấy sự thật. Điên loạn, hỗn loạn, tham lam... có muốn xem không, Pikman?\"\nPikman nhận ra cười với anh ta, bước vào tấm gương đó.\nAnh ta chỉ muốn tận mắt chứng kiến điều thực sự điên cuồng nhất, và trung thành vẽ nó lên vải của mình.\nAnh ta không phải là con người, cũng không phải là xác sống.\nAnh ta chỉ là họa sĩ hiện thực Pikman."
+    Text = "Anh nhìn thấy ngọn tháp chuông nhà thờ tan chảy như sáp nến, nhỏ giọt lên đôi cánh trắng muốt của vị linh mục. Hình tượng thánh đồ trên kính màu thối rữa thành xương sọ với tốc độ cực nhanh, rồi lại đảo ngược thành hài nhi trong chớp mắt. Những hình khối hình học sắc nhọn và mềm mại được tụng niệm ra từ miệng các tín đồ, chất đầy toàn bộ đại sảnh.\nAnh nhìn thấy không gian nhà ga liên tục gập lại thành không gian phi Euclid, sân ga đằng xa lại gần ngay trước mắt, cửa soát vé gần bên lại xa xôi không thể với tới. Đồng hồ đại sảnh xoay ngược chiều kim đồng hồ, dòng người như những bộ xương khô như bị những sợi tơ vô hình giật dây đi lùi, làn khói nồng đậm như sắc hoa violet từ tầng mây trôi vào ống khói xe lửa.\nAnh nhìn thấy sự \"trống rỗng\" trong rừng rậm ngưng tụ thành thực thể, cây cối, nham thạch, dây leo chỉ là những đường viền bán trong suốt do ranh giới của sự \"trống rỗng\" phác họa nên. Lông vũ của thiên nga là những mảng màu mosaic không ngừng biến đổi, nơi chúng bơi qua, nước hồ đông cứng thành kính màu bán trong suốt. Dưới chiếc ghế dài nơi đôi tình nhân nép vào nhau, cái bóng màu cam rực rỡ đang cố gặm nhấm mắt cá chân của chủ nhân.\nAnh nhìn thấy những nốt nhạc trong nhà hát opera rơi như mưa xuống hàng ghế khán giả, anh nhìn thấy nghĩa địa khẽ nhấp nhô, giống như bề mặt da đang thở của một con cự quái…\nAnh đã nhìn thấy rất nhiều, rất nhiều. Anh kể những gì mình thấy cho mẹ, thầy giáo, bạn bè, anh vẽ những gì mình thấy vào trong tranh. Anh muốn mang thế giới trong mắt mình đến trước mặt mọi người, nhưng người bên cạnh anh ngày một ít đi, một thế giới ngày càng rời xa anh.\nNhưng tại sao lại như vậy chứ? Anh chỉ ghi chép lại những thứ mình nhìn thấy mà thôi. Pickman nghĩ mãi mà không sao hiểu nổi.\nPickman đau buồn đứng trước gương. Anh nhìn thấy một con ghoul đang nhe hàm răng nhọn hoắt cười với anh.\n\"Không có gì quan trọng hơn việc chứng kiến sự thật. Điên cuồng, hỗn độn, tham lam… Có muốn đi xem không, Pickman?\"\nPickman đã tỏ tường mỉm cười với nó, bước vào tấm gương đó.\nAnh chỉ muốn tận mắt chứng kiến sự thật điên cuồng tột cùng kia, trung thực khắc họa chúng lên khung vải của mình.\nAnh không phải con người, cũng chẳng phải ghoul.\nAnh chỉ là Họa sĩ Pickman của chủ nghĩa hiện thực."
   },
   CollectionHall_127168_Title = {
     Text = "Bất thường của Chủ nghĩa Hiện thực"
@@ -2423,7 +2453,7 @@ local Text_CollectionHall = readonly({
     Text = "Hoàn thành Kết Nối Đa Chiều \"Hạt Giống Tình Yêu Bị Lãng Quên\""
   },
   CollectionHall_142156_Title = {
-    Text = "忘却の彼方"
+    Text = "忘却の彼方(Bài Ca Quên Lãng-いとうかなこ Ver.)"
   },
   CollectionHall_142157_Desc = {
     Text = "Ký ức nháy mắt chồng chất, kết cục thật giả không rõ ràng.\nNhưng điều đó có thực sự quan trọng không?\nDù sao, không phải mọi câu chuyện đều bắt đầu bằng tình yêu, nhưng tất cả đều sẽ kết thúc bằng cái chết."
@@ -2514,7 +2544,7 @@ local Text_CollectionHall = readonly({
     Text = "Hồi chuông báo tử đã vang lên, kẻ phản bội dâng lên màn trình diễn điên rồ nhất.\nVô số sợi chỉ, sẽ dệt nên kết cục như thế nào—\ndo bạn quyết định."
   },
   CollectionHall_143468_LockTip = {
-    Text = "Hoàn thành điều tra hành động·khó khăn Bài sao 5-11 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   CollectionHall_143468_Title = {
     Text = "Cùng dệt nên hồi kết"
@@ -2523,7 +2553,7 @@ local Text_CollectionHall = readonly({
     Text = "Mau lại đây nào, mau lại đây nào, mọi người đều đang chờ bạn.\nBước qua hành lang dài dằng dặc, bước lên sân khấu vĩnh cửu.\nBạn chính là toàn bộ vở kịch, nhân vật chính duy nhất đấy."
   },
   CollectionHall_143469_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143469_Title = {
     Text = "Xoắn ốc vô tận"
@@ -2532,7 +2562,7 @@ local Text_CollectionHall = readonly({
     Text = "Họ cùng nhau ca hát, họ mỗi người một nhiệm vụ.\nNhưng tất cả đều là cô ấy.\nĐây là vở độc diễn không bao giờ kết thúc buổi diễn thuộc về cô ấy."
   },
   CollectionHall_143470_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143470_Title = {
     Text = "Chương trình độc diễn"
@@ -2541,7 +2571,7 @@ local Text_CollectionHall = readonly({
     Text = "Act I: Kéo sợi\nAct II: Cân đo\nAct III: Phán quyết\nCứ thế lặp đi lặp lại, cứ thế lặp đi lặp lại......"
   },
   CollectionHall_143471_LockTip = {
-    Text = "Hoàn thành điều tra hành động·khó khăn Bài sao 5-11 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   CollectionHall_143471_Title = {
     Text = "Ba màn kịch"
@@ -2550,7 +2580,7 @@ local Text_CollectionHall = readonly({
     Text = "Chẳng qua là một chàng thanh niên Cuồng nhiệt, đã nổ súng tại một góc phố bình thường.\nÍt nhất là vào lúc đó, Mọi người đều nghĩ vậy."
   },
   CollectionHall_143472_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143472_Title = {
     Text = "Tự của lửa chiến"
@@ -2559,7 +2589,7 @@ local Text_CollectionHall = readonly({
     Text = "Kẽo kẹt, kẽo kẹt.\nSố phận ơi, bánh xe của ngươi quay mãi không ngừng.\nNghèo khó lẫn quyền lực đều bị ngươi Tan chảy như băng.\nNgươi che giấu bản thân, lại ẩn giấu diện mạo,\nnhưng cũng chiếu sáng về phía ta......"
   },
   CollectionHall_143473_LockTip = {
-    Text = "Hoàn thành điều tra hành động·khó khăn Bài sao 5-11 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   CollectionHall_143473_Title = {
     Text = "Số phận ơi, ngươi thật tàn nhẫn"
@@ -2568,7 +2598,7 @@ local Text_CollectionHall = readonly({
     Text = "Tạm biệt nhé, trong giai điệu cuối cùng.\nTạm biệt nhé, dưới ánh mắt dõi theo của số phận.\nNhân vật chính của câu chuyện, sẽ bước lên hành trình mới."
   },
   CollectionHall_143474_LockTip = {
-    Text = "Hoàn thành điều tra hành động·khó khăn Bài sao 5-11 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   CollectionHall_143474_Title = {
     Text = "Và tôi vẫn đang hát"
@@ -2577,7 +2607,7 @@ local Text_CollectionHall = readonly({
     Text = "Người thân yêu ơi, hãy để chúng ta mượn hơi men, cùng nhau khiêu vũ thêm một điệu nữa nào."
   },
   CollectionHall_143475_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143475_Title = {
     Text = "Dạ hội mê say nhẹ"
@@ -2586,7 +2616,7 @@ local Text_CollectionHall = readonly({
     Text = "Khán giả rơi lệ vì chia ly, cũng rơi lệ vì Gặp lại.\nCòn những tội nhân ở trung tâm sân khấu, cũng nên dành cho nhau những tràng pháo tay."
   },
   CollectionHall_143476_LockTip = {
-    Text = "Hoàn thành điều tra hành động·khó khăn Bài sao 5-11 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   CollectionHall_143476_Title = {
     Text = "Tù nhân đang cúi chào"
@@ -2595,7 +2625,7 @@ local Text_CollectionHall = readonly({
     Text = "Người đời thích quy kết một cuộc chiến tranh vào Một tiếng súng.\nNhưng số phận sẽ chế nhạo, đó là sự tự lừa dối của toàn nhân loại."
   },
   CollectionHall_143477_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143477_Title = {
     Text = "Khi bướm Vỗ cánh"
@@ -2604,7 +2634,7 @@ local Text_CollectionHall = readonly({
     Text = "Một vở diễn không có hậu truyện là chưa hoàn chỉnh.\nThay đổi đôi chút lời thoại, điều chỉnh phông cảnh, luân phiên diễn viên — mỗi lần trở lại, đều là một màn hoàn toàn mới."
   },
   CollectionHall_143478_LockTip = {
-    Text = "Hoàn thành điều tra hành động·khó khăn Bài sao 5-11 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   CollectionHall_143478_Title = {
     Text = "Biến tấu trở lại"
@@ -2613,7 +2643,7 @@ local Text_CollectionHall = readonly({
     Text = "Ngòi bút phi trên trang giấy trắng, đuổi theo từng con chữ, mà những con chữ ấy dẫn đến kết cục đã được định sẵn từ trước.\nTất cả, đều xảy ra trước khi bạn lật mở từng trang sách."
   },
   CollectionHall_143479_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143479_Title = {
     Text = "Điều sẽ định, điều đã định"
@@ -2622,14 +2652,14 @@ local Text_CollectionHall = readonly({
     Text = "Một chút bitters đắng, 20ml vermouth ngọt, một ít rượu sherry, thêm đầy đá rồi khuấy đều — đây là một ly khai vị thượng hạng, cũng là một vở kịch đã diễn năm trăm lần."
   },
   CollectionHall_143480_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143480_Title = {Text = "Adonis"},
   CollectionHall_143481_Desc = {
     Text = "Bạn coi số phận như một tên hề, thì sẽ không bị số phận nô dịch.\nHãy đón chào Ngài bằng tiếng cười không ngừng nghỉ, hãy cùng nhau gọi tên Ngài —\nHạnh phúc."
   },
   CollectionHall_143481_LockTip = {
-    Text = "Hoàn thành điều tra hành động·khó khăn Bài sao 5-11 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   CollectionHall_143481_Title = {
     Text = "Kẻ hề giá lâm"
@@ -2638,7 +2668,7 @@ local Text_CollectionHall = readonly({
     Text = "\"Tôi ghét bạn, ghét bạn tự làm kén nhốt mình, ghét bạn bất lực, ghét bạn từ bỏ chính mình.\"\n\"......Nhưng mối hận này cũng đang thiêu đốt chính tôi, vì, tôi cũng yêu bạn.\""
   },
   CollectionHall_143482_LockTip = {
-    Text = "Hoàn thành điều tra hành động·khó khăn Bài sao 5-11 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\" ở độ khó khó khăn"
   },
   CollectionHall_143482_Title = {
     Text = "Bi ca của hồn ma báo thù"
@@ -2647,7 +2677,7 @@ local Text_CollectionHall = readonly({
     Text = "Thế giới ban cho bạn vô số ngã rẽ để lựa chọn, nhưng tất cả đều hội tụ tại một điểm — mang tên hủy diệt, mang tên tận cùng."
   },
   CollectionHall_143483_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143483_Title = {
     Text = "Bản sao của thế giới"
@@ -2656,7 +2686,7 @@ local Text_CollectionHall = readonly({
     Text = "Màn lên màn xuống, vở diễn thay đổi, cô ấy vẫn ở trong nhà hát — cô ấy là tác giả, khán giả, cũng là diễn viên.\nHỡi người chủ nhân của số phận, bạn thật tàn nhẫn, mãi mãi im lặng, vậy mà sao lại rơi lệ?"
   },
   CollectionHall_143484_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143484_Title = {
     Text = "Vở kịch dệt nên bởi số phận"
@@ -2665,7 +2695,7 @@ local Text_CollectionHall = readonly({
     Text = "Nếu như hủy diệt rốt cuộc không thể tránh khỏi, liệu xé toạc tấm lưới số phận có thể mang đến sự cứu chuộc thực sự?\nKhông ai có thể trả lời, không vị thần nào có thể trả lời.\nNhưng ít nhất, những khổ đau vô tận cũng sẽ cùng nhau tiêu tan."
   },
   CollectionHall_143485_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143485_Title = {
     Text = "Màn trình diễn phạm thượng"
@@ -2674,7 +2704,7 @@ local Text_CollectionHall = readonly({
     Text = "Những gương mặt bước đi giữa thế gian, vô cùng thật, tưởng chừng tự do, chẳng qua là những vật cố định trên sân khấu.\nMọi cử chỉ hành động, đều bị sợi chỉ của số phận dẫn dắt."
   },
   CollectionHall_143486_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143486_Title = {
     Text = "Sợi chỉ của chúng sinh"
@@ -2683,7 +2713,7 @@ local Text_CollectionHall = readonly({
     Text = "Sau khi tỉnh giấc, tất cả sẽ biến mất, bị quên lãng hoàn toàn — điền trang, vườn hoa, bài ca, tranh vẽ......\nĐó là một mùa xuân không tồn tại."
   },
   CollectionHall_143487_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143487_Title = {
     Text = "Ảo mộng dệt mùa xuân"
@@ -2692,7 +2722,7 @@ local Text_CollectionHall = readonly({
     Text = "Tiếng dây đàn Tuần khởi, Maid cất tiếng ngân.\nNgười đứng sau màn bước ra sân khấu, cô ấy cúi chào bạn, mời bạn chứng kiến quỹ đạo số phận đã định."
   },
   CollectionHall_143488_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143488_Title = {
     Text = "Vén véu của cô ấy"
@@ -2701,7 +2731,7 @@ local Text_CollectionHall = readonly({
     Text = "Đây là điệu múa ứng tấu chỉ có thể biểu diễn một lần trong đời.\nNhưng không sao, nó sẽ may mắn được trở thành bản mẫu, đóng khung mãi mãi."
   },
   CollectionHall_143489_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143489_Title = {
     Text = "Vũ kịch: \"Cái chết của Thiên Nga\""
@@ -2710,7 +2740,7 @@ local Text_CollectionHall = readonly({
     Text = "Màn nhung kéo lên, những nhân vật kỳ quặc lần lượt xuất hiện.\nHọ cất tiếng hát, các cô ấy múa, trước khi số phận ập đến, kiên trì đưa vở diễn lên sân khấu, dù kết cục đã được viết sẵn từ lâu."
   },
   CollectionHall_143490_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143490_Title = {
     Text = "Song ca khi màn mở"
@@ -2719,7 +2749,7 @@ local Text_CollectionHall = readonly({
     Text = "Để mọi thứ đi đúng quỹ đạo, luôn có những thứ phải bị loại bỏ, bị ruồng bỏ.\nNhững tồn tại không được chọn, tất cả rơi xuống vực thẳm tối tăm, tiếng than khóc và Chửi rủa của chúng, cuối cùng chẳng ai nghe thấy."
   },
   CollectionHall_143491_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143491_Title = {
     Text = "\"Tôi\" bị bỏ rơi"
@@ -2728,7 +2758,7 @@ local Text_CollectionHall = readonly({
     Text = "Chết đi như thế này, thật đẹp. Cô ấy nghĩ."
   },
   CollectionHall_143492_LockTip = {
-    Text = "Hoàn thành điều tra hành động Bài sao 5-16 để mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 5 \"Kịch Trường Dệt Mệnh\""
   },
   CollectionHall_143492_Title = {
     Text = "Sự bù đắp tuyệt mỹ"
@@ -2820,7 +2850,7 @@ local Text_CollectionHall = readonly({
     Text = "Trò Chơi Của Leviathan: Cuộc Tranh Đoạt Tàn Sát"
   },
   CollectionHall_145460_Desc = {
-    Text = "Từ ngày ra đời, Ngài đã chìm vào cơn đói vĩnh cửu.\nXương tàn của các ngôi sao vỡ vụn giữa kẽ răng Ngài, tàn tích của các nền văn minh thối rữa trong bụng Ngài. Cơn đói của Ngài là một lời nguyền cổ xưa hơn cả thời gian. Ngài lần lượt nuốt chửng sức mạnh, sai khiến nô lệ diễn trò chơi quyền lực và dục vọng, thế nhưng Ngài chưa bao giờ hiểu rõ ý nghĩa tồn tại của mình là gì.\nCho đến khi người chiến binh mang tên Rotan xuất hiện trước mặt Ngài.\n「Leviathan.」\nNgài không còn nhớ lần cuối cùng nghe thấy tên mình là khi nào. Những vị vua quỳ phục không dám thốt ra nó, những tế sư điên loạn chỉ có thể thay thế bằng những bài thánh ca.\nVậy mà nàng dễ dàng gọi tên Ngài, như thể gọi tên một đối thủ đã chờ đợi từ lâu.\n「Đã đến lúc ngươi ra tay rồi!」\nNgài đã tồn tại mười hai nghìn năm, trong suốt khoảng vĩnh hằng dài đằng đẵng ấy, các hành tinh chỉ là thức ăn, chúng sinh chỉ là kiến cỏ, vô số kẻ mạnh chẳng qua chỉ là trò tiêu khiển nhất thời. Không có gì khiến Ngài cảm thấy no đủ, cũng không có gì khiến Ngài cảm thấy sợ hãi, cho đến ngày hôm nay.\nNgười phàm này, chiến binh này, giơ cao thanh kiếm khổng lồ, lao về phía Ngài như một cơn bão.\nKiếm khổng lồ xé toạc vảy giáp. Bên tai Ngài, vang lên tiếng gầm rú của chính mình khi sinh ra giữa hỗn mang. Lửa giận của Ngài phá hủy các thiên thể, cơn đói của Ngài nuốt chửng tinh vân.\nKiếm khổng lồ chặt đứt vuốt sắc. Ngài hồi tưởng lại, vị「thần minh」mặc bạch sa kia đã đến trước mặt Ngài, tách rời sức mạnh và ý chí của Ngài.\nKhoảnh khắc kiếm khổng lồ đâm xuyên trái tim, Leviathan bật cười.\nMười hai nghìn năm, ý chí đã mất kia, cuối cùng đã trở lại trước mặt Ngài, chặt Ngài ra từng mảnh, chinh phục Ngài, nuốt chửng Ngài. Nàng sẽ dẫn dắt Ngài, bước qua từng vùng lãnh thổ, tiến về biển sao xa hơn, chinh phục từng sự tồn tại hùng mạnh.\nVào ngày đó, con thú hỗn mang cổ xưa được tái sinh. Khoảnh khắc trở về bên nàng, Ngài hoàn toàn hiểu rõ, Ngài và nàng, được sinh ra từ sức mạnh thuần túy, triệt để.\nSức mạnh bản thân, chính là toàn bộ ý nghĩa."
+    Text = "Từ ngày ra đời, Ngài đã chìm vào cơn đói vĩnh cửu.\nXương tàn của các ngôi sao vỡ vụn giữa kẽ răng Ngài, tàn tích của các nền văn minh thối rữa trong bụng Ngài. Cơn đói của Ngài là một lời nguyền cổ xưa hơn cả thời gian. Ngài lần lượt nuốt chửng sức mạnh, sai khiến nô lệ diễn trò chơi quyền lực và dục vọng, thế nhưng Ngài chưa bao giờ hiểu rõ ý nghĩa tồn tại của mình là gì.\nCho đến khi người chiến binh mang tên Rotan xuất hiện trước mặt Ngài.\n\"Leviathan.\"\nNgài không còn nhớ lần cuối cùng nghe thấy tên mình là khi nào. Những vị vua quỳ phục không dám thốt ra nó, những tế sư điên loạn chỉ có thể thay thế bằng những bài thánh ca.\nVậy mà nàng dễ dàng gọi tên Ngài, như thể gọi tên một đối thủ đã chờ đợi từ lâu.\n\"Đã đến lúc ngươi ra tay rồi!\"\nNgài đã tồn tại mười hai nghìn năm, trong suốt khoảng vĩnh hằng dài đằng đẵng ấy, các hành tinh chỉ là thức ăn, chúng sinh chỉ là kiến cỏ, vô số kẻ mạnh chẳng qua chỉ là trò tiêu khiển nhất thời. Không có gì khiến Ngài cảm thấy no đủ, cũng không có gì khiến Ngài cảm thấy sợ hãi, cho đến ngày hôm nay.\nNgười phàm này, chiến binh này, giơ cao thanh kiếm khổng lồ, lao về phía Ngài như một cơn bão.\nKiếm khổng lồ xé toạc vảy giáp. Bên tai Ngài, vang lên tiếng gầm rú của chính mình khi sinh ra giữa hỗn mang. Lửa giận của Ngài phá hủy các thiên thể, cơn đói của Ngài nuốt chửng tinh vân.\nKiếm khổng lồ chặt đứt vuốt sắc. Ngài hồi tưởng lại, vị\"thần minh\"mặc bạch sa kia đã đến trước mặt Ngài, tách rời sức mạnh và ý chí của Ngài.\nKhoảnh khắc kiếm khổng lồ đâm xuyên trái tim, Leviathan bật cười.\nMười hai nghìn năm, ý chí đã mất kia, cuối cùng đã trở lại trước mặt Ngài, chặt Ngài ra từng mảnh, chinh phục Ngài, nuốt chửng Ngài. Nàng sẽ dẫn dắt Ngài, bước qua từng vùng lãnh thổ, tiến về biển sao xa hơn, chinh phục từng sự tồn tại hùng mạnh.\nVào ngày đó, con thú hỗn mang cổ xưa được tái sinh. Khoảnh khắc trở về bên nàng, Ngài hoàn toàn hiểu rõ, Ngài và nàng, được sinh ra từ sức mạnh thuần túy, triệt để.\nSức mạnh bản thân, chính là toàn bộ ý nghĩa."
   },
   CollectionHall_145460_Title = {
     Text = "Hoàng Hôn Của Ngư Thần"
@@ -2836,12 +2866,6 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_146412_Title = {
     Text = "Cho Đến Khi Kình Thiên Vẫn Lạc"
-  },
-  CollectionHall_146867_LockTip = {
-    Text = "Cần hoàn thành bất kỳ cấp độ nào trong sự kiện giới hạn thời gian \"Văn bản Tạm Thời\""
-  },
-  CollectionHall_146867_Title = {
-    Text = "Văn bản tạm thời"
   },
   CollectionHall_147491_LockTip = {
     Text = "Cần hoàn thành bất kỳ cấp độ nào trong sự kiện giới hạn thời gian \"Văn bản Tạm Thời\""
@@ -2943,20 +2967,29 @@ local Text_CollectionHall = readonly({
   CollectionHall_148163_Title = {
     Text = "Đại Tiệc Trên Núi Tuyết"
   },
+  CollectionHall_148958_LockTip = {
+    Text = "Cần vượt qua bất kỳ ải nào của sự kiện hạn giờ \"Vinh Quang Lụi Tàn: Hành Trình Tìm Kiếm Chén Thánh\""
+  },
+  CollectionHall_148958_Title = {
+    Text = "Vinh Quang Lụi Tàn: Hành Trình Tìm Kiếm Chén Thánh"
+  },
   CollectionHall_149045_Desc = {
-    Text = "\"Hãy đội vòng hoa lên, đây là lễ trao huân chương của ngươi rồi, chàng hiệp sĩ nhỏ thân mến của ta.\"\nKhi hoa cúc trắng nở rộ khắp đồng nội, những người lính lười biếng thường mượn danh nghĩa hộ vệ để kéo chàng thiếu niên lang thang nơi đây.\nMón trang sức kết từ loài hoa phổ biến nhất ở Công quốc Aquitaine, được nhẹ nhàng đặt lên mái tóc vàng.\n\"Thưa ngài, có lẽ… chúng ta nên luyện tập rồi chứ?\"\nChàng thiếu niên nói vậy, nhưng vẫn ngoan ngoãn đội thẳng chiếc vòng hoa trắng tinh.\nLoài thực vật nhỏ bé này, luôn tắm mình trong ánh sáng, ở vương quốc của chàng thiếu niên, cũng là biểu tượng của hy vọng.\nKhi mở mắt ra lần nữa, những hình ảnh tươi sáng ấy đã không còn tồn tại.\nChiến mã đang hí vang, kẻ thù khinh thường ùa vào, giữa muôn vàn binh mã, chàng chỉ có một mình.\nRồi, tiếng ồn ào chói tai đột ngột im bặt——\nLàn sóng đen tràn vào linh hồn chàng.\nTiếp theo vang lên là tiếng xé toạc của giáo dài xuyên qua da thịt, tiếng máu chảy ào ạt, tiếng rên la của kẻ thù.\nSự khinh miệt trên những khuôn mặt ấy tan biến không còn, thay vào đó là nỗi sợ hãi và sự rút lui bao trùm tứ phía.\nCòn chàng thiếu niên chỉ máy móc giơ tay lên, đâm xuyên, rút ra, rồi lại giơ lên.\nCho đến khi người lính cuối cùng ngã xuống.\nKhói bụi che khuất vô số khuôn mặt, tàn tích của kẻ chinh phạt và người bị chinh phạt chồng chất trên mặt đất, không còn phân biệt được nữa.\nBóng tối quấn lấy lưng chàng, cười nhạo: \"Tiếp tục đi. Hạ giáo xuống, thêm một lần nữa.\"\n\"Giữa kẻ bảo vệ và kẻ hủy diệt, vốn chỉ cách nhau một ranh giới mong manh. Giờ đây, ngươi đã đưa ra lựa chọn của mình.\"\nBóng tối che phủ bầu trời, máu thấm đẫm đất đai.\nChàng nhìn về phía đồng nội xa xa — chỉ một đêm ngắn ngủi, nơi ấy đã mãi mãi mất đi màu sắc của ngày xưa.\nGió thổi tung vạt áo của chàng thiếu niên, cũng lướt qua mảnh đất cỏ may mắn còn sót lại.\nTrong đêm tối im lặng, ở góc khuất mà ngay cả ác quỷ cũng không hay biết, một vệt trắng tinh khôi khó nhận ra vẫn còn đọng lại trong đáy mắt chàng.\nĐó là bông hoa cúc trắng cuối cùng của vương quốc này, lặng lẽ sinh trưởng ở nơi không ai để ý.\nDù đã nhuốm màu đỏ thắm, thân hoa cong gãy, nhưng vẫn chưa ngã xuống."
+    Text = "\"Đội vòng hoa cho ngay ngắn nào, đây chính là lễ thụ phong của em đấy, hiệp sĩ nhỏ thân yêu.\"\nKhi cúc họa mi nở rộ khắp cánh đồng, luôn có những người lính lười biếng mượn danh nghĩa hộ tống để kéo thiếu niên đi dạo chơi nơi đây.\nMón trang sức đan từ loài hoa phổ biến nhất Công Quốc Aequidan được nhẹ nhàng đặt lên mái tóc vàng óng.\n\"Các hạ, có lẽ... chúng ta nên đi luyện tập rồi?\"\nThiếu niên tuy nói vậy, nhưng vẫn ngoan ngoãn chỉnh lại chiếc vòng hoa trắng muốt cho ngay ngắn.\nLoài thực vật nhỏ bé này luôn đắm mình trong ánh sáng, tại vương quốc của thiếu niên, nó cũng là biểu tượng của hy vọng.\nKhi mở mắt ra lần nữa, những khung cảnh rực rỡ tươi đẹp ấy đã chẳng còn.\nChiến mã hí vang, quân thù khinh khỉnh ùa lên, giữa muôn trùng binh mã, cậu chỉ trơ trọi một mình.\nRồi sau đó, những tiếng ồn ào chói tai bỗng nhiên im bặt——\nThủy triều đen ngòm tràn vào linh hồn cậu.\nVang lên tiếp theo là tiếng trường thương xé toạc da thịt, tiếng máu tươi tuôn trào, tiếng quân thù gào thét thảm thiết.\nVẻ khinh miệt trên những gương mặt ấy biến mất không còn tăm tích, thay vào đó là sự sợ hãi và lùi bước ngập tràn.\nCòn thiếu niên chỉ máy móc vung tay, đâm xuyên, rút ra, rồi lại nâng lên.\nCho đến khi tên binh lính cuối cùng ngã xuống.\nKhói bụi che lấp vô số gương mặt, tàn tích của kẻ đi xâm lược lẫn kẻ bị xâm lược chất đống trên mặt đất, chẳng còn phân biệt được ai với ai.\nBóng đen quấn lấy sống lưng cậu, cười nhạo: \"Tiếp tục đi chứ. Hạ mũi thương xuống, thêm một lần nữa.\"\n\"Giữa người bảo hộ và kẻ hủy diệt, vốn dĩ chỉ cách nhau một ranh giới mong manh. Giờ đây, ngươi đã đưa ra lựa chọn rồi.\"\nBóng tối bao trùm bầu trời, máu tươi thấm đẫm đất mẹ.\nCậu nhìn về vùng đồng hoang xa xăm——chỉ sau một đêm ngắn ngủi, nơi ấy đã vĩnh viễn mất đi sắc màu ngày trước.\nGió thổi tung vạt áo thiếu niên, cũng lướt qua bãi cỏ may mắn còn sót lại.\nTrong màn đêm tĩnh lặng, tại góc khuất mà quỷ dữ cũng chẳng hay biết, một vệt trắng thuần khiết khó nhận ra vẫn đọng lại nơi đáy mắt cậu.\nĐó là đóa cúc họa mi cuối cùng của vương quốc này, vẫn âm thầm sinh trưởng ở nơi chẳng ai màng tới.\nDẫu vương sắc đỏ thắm, cuống hoa gãy gập, nhưng vẫn kiên cường không chịu ngã quỵ."
   },
   CollectionHall_149045_Title = {
-    Text = "Và Hoa Cúc Vẫn Nở Hoa"
+    Text = "Kỵ Sĩ Hướng Dương"
+  },
+  CollectionHall_149758_Title = {
+    Text = "Năm Ngày Năm Đêm"
   },
   CollectionHall_149759_Desc = {
     Text = "<Title:Giới thiệu>\nOrci rốt cuộc cũng thừa nhận rằng, với tuổi tác và sức mạnh của mình, chàng vẫn chưa đủ tư cách trở thành một kỵ sĩ hộ quốc.\nTrong thế giới này, chàng đã không nhận được lời ủng hộ then chốt ấy.\nVì vậy, dưới sự khuyên nhủ của công chúa, chàng trở về lãnh địa của cha, sống như một thiếu gia quý tộc bình thường.\n\nKhi lửa chiến tranh ập đến, Orci — người không thể từ bỏ danh phận kỵ sĩ — vội vã quay về hoàng cung, nhưng đã quá muộn.\nCông chúa đã tự hủy hoại bản thân theo cách tàn khốc nhất; những đồng liêu quen thuộc không ai sống sót — họ vẫn kiên thủ trận địa đến phút cuối cùng.\nKhi quân địch xông vào cung điện đã hoang tàn, định vơ vét sạch sẽ nơi này, chàng không thể kìm nén cơn thịnh nộ và nỗi bi thương, chọn cách phó thác thân xác cho thứ sức mạnh bóng tối đầy cám dỗ kia.\nKẻ thù chưa kịp chỉnh đốn đội hình, đã bị chàng tiêu diệt toàn bộ, nhưng sau khi trả thù xong, người thiếu niên chẳng cảm thấy chút giải thoát nào.\n\nBóng tối đen kịt chiếm lĩnh thân xác chàng, nhuộm đen linh hồn chàng, trong những ngày tháng mê muội ấy, chàng đã phạm phải vô số lỗi lầm.\n\n— Giết chóc, phá hoại, làm mọi điều trái với lời thề......cho đến khi một tia nắng đánh thức chàng khỏi vùng hư vô vô tận.\n\nCó lẽ, bắt đầu hối hận từ bây giờ vẫn chưa muộn.\nChàng vẫn còn cơ hội cầm lại giáo và khiên, chiến đấu để bảo vệ đức hạnh."
   },
   CollectionHall_149759_LockTip = {
-    Text = "Mở khóa sau khi Hoán tỉnh \"Phụ Thệ·Orci\""
+    Text = "Mở khóa sau khi thức tỉnh \"Ogier: Tử Thệ\""
   },
   CollectionHall_149759_Title = {
-    Text = "Bội Thệ·Orci"
+    Text = "Ogier: Tử Thệ"
   },
   CollectionHall_149927_LockTip = {
     Text = "Hoàn thành điều tra hành động Bài sao 6-1 để mở khóa"
@@ -2970,6 +3003,314 @@ local Text_CollectionHall = readonly({
   CollectionHall_149928_Title = {
     Text = "Đêm Tuyết Bão"
   },
+  CollectionHall_150428_Desc = {
+    Text = "Vivian không thuộc về tộc người này, nàng đã biết điều đó từ rất sớm. Đầu óc họ xoay chuyển quá chậm, lo lắng quá nhiều, nàng có lẽ có thể xử lý những mối quan hệ rối rắm này, nhưng những thứ đó là... tầm thường nhất, tầm thường nhất, tầm thường nhất.\nThỉnh thoảng, trong đầu nàng lại nảy ra những ý tưởng kỳ diệu: thế giới là một chiếc nồi nấu khổng lồ, còn mọi thứ khác đều là nguyên liệu để nấu thuốc ma. Chúng sẽ chưng cất ra danh dự, đông kết thành lịch sử, hòa trộn thành tình yêu, cho đến cuối cùng, trải qua thời gian dài đằng đẵng, ủ nên vị đắng vĩnh hằng.\nNếu không thì vì sao mọi điều vui vẻ đều có hại, còn muốn nhận được phần thưởng tốt đẹp thì thường phải trải qua gian khổ khó tưởng tượng?\nTrên đời chỉ có giấc ngủ ngọt ngào đáng tin cậy là phần thưởng dễ đạt được nhất đối với mọi sinh vật.\nVì vậy khi thần điện chọn nàng, nàng chẳng hề ngạc nhiên.\nNàng vốn không muốn tiếp xúc với con người đến thế, nên tất nhiên sẽ dùng năng lực của Ngài để tạo ra quả đắng.\nThuốc linh dược hoặc thuốc độc, chọn một bên, rồi một lần trong đời, ngươi có thể chọn bên còn lại.\n\"Đây là cơ hội chỉ có một lần trong đời đấy nhé.\"\n\"Tiên Tri\" ẩn trong bóng tối phát ra tiếng cười khúc khích.\n——Nàng chọn thuốc linh dược.\n\"Tiên Tri\" bị buộc phải chia sẻ sức mạnh với nàng nhảy phốc vào lòng nàng, tức đến kêu oang oang.\n\"Ngươi lừa ta! Đồ tiểu lừa đảo lòng dạ không thẳng thắn! Với cái tính âm trầm sau lưng của ngươi, lẽ ra ngươi phải không do dự chọn thuốc độc, cả đời đi trên con đường khám phá điều cấm kỵ ngày càng xa, trở thành một phù thủy đáng sợ khiến người người khiếp vía, rồi tình cờ gặp được sự cứu rỗi của linh hồn, cảm động sâu sắc, cuối cùng dùng cơ hội duy nhất trong đời để ủ thuốc linh dược cứu người.\"\n\"Rồi ta sẽ nói cho ngươi biết, cơ hội này là giả, khiến ngươi và Ngài đều chết trong tuyệt vọng, rõ ràng phải là như vậy mới đúng!\"\n\"Vậy thực ra dù ta chọn bên nào, cũng chỉ có thể ủ thuốc độc?\"\n\"Đương nhiên không phải, đây là một bản khế ước thật sự, ngay cả ta cũng không thể phá vỡ.\"\n\"Vậy... thực ra ta cũng không có cơ hội ủ thuốc độc một lần nào sao?\"\n\"Tiên Tri\" không nói gì. Ồ, Ngài vẫn có cơ hội: một người cả đời ủ thuốc linh dược, khi cuối cùng quyết định kết tinh một phần vị đắng.\nĐó chắc chắn sẽ là một lọ thuốc độc tuyệt vời."
+  },
+  CollectionHall_150428_Title = {
+    Text = "Câu Đố Của Tiên Tri"
+  },
+  CollectionHall_150831_Desc = {
+    Text = "<Title:Giới thiệu>\nNaraka, trong tiếng Phạn có nghĩa là \"địa ngục\". Điềm tĩnh và đáng tin cậy, sức chân phi thường, vốn là một người dẫn đường Sherpa đáng tin tưởng.\nSứ giả của ác ma đã mượn đôi chân của anh để chinh phục đỉnh cao tột cùng của nhân loại, thực hiện được kỳ tích mà người thường cả đời khó chạm tới.\nSo với ác ma hỗn loạn hay thần linh trên thiên đình, anh xuất thân thấp kém, thân phận nhỏ bé, yếu ớt chẳng đáng thương, vì vậy chưa ai từng nghe thấy ước nguyện của chính anh.\nDù trong một thế giới không có ác ma cũng vậy."
+  },
+  CollectionHall_150831_LockTip = {
+    Text = "Hoàn thành điều tra hành động Bài sao chương 6 \"Đại Tiệc Trên Núi Tuyết\" để mở khóa"
+  },
+  CollectionHall_150831_Title = {Text = "Naraka"},
+  CollectionHall_150832_Desc = {
+    Text = "<Title:Giới thiệu>\nMột nhà khảo cổ học bình thường, đã theo người chồng leo núi chinh phục vô số đỉnh hiểm trở, tính cách dịu dàng và ân cần, tựa như một tách sô-cô-la nóng trong đêm đông, sưởi ấm tâm can và đôi bàn tay của biết bao lữ khách.\nSau khi người chồng mất tích trong hành trình chinh phục đỉnh Everest, bà đã trải qua nhiều ngày tháng mê mờ, cuối cùng kiên quyết lên đường tìm kiếm hài cốt của người thương.\nBà hiểu lịch sử, hiểu lòng dũng cảm, hiểu tình yêu, hiểu đạo lý biết dừng đúng lúc. Điểm cuối cuộc đời bà, do chính bà lựa chọn.\nBà đã vượt qua cả thần linh."
+  },
+  CollectionHall_150832_LockTip = {
+    Text = "Hoàn thành điều tra hành động Bài sao chương 6 \"Đại Tiệc Trên Núi Tuyết\" để mở khóa"
+  },
+  CollectionHall_150832_Title = {Text = "Evelyn"},
+  CollectionHall_151261_Desc = {
+    Text = "Hỡi người đang chìm sâu trong giấc ngủ tăm tối, xin hãy lắng nghe lời triệu thỉnh của ta.\n\nThế giới ngươi từng sinh sống đã bị bóng tối mang tên lãng quên xâm chiếm, dấu vết ngươi từng tồn tại đang bị sự hỗn độn vô thanh nuốt chửng và xóa nhòa.\n\nDù là trong quá khứ xa xăm, thuở hồng hoang khi lục địa còn chưa sinh ra, hay thời khắc cận kề ngay trước mắt, trong suốt hơn ba trăm năm sau trận Đại Hồng Thủy, làn sóng ngầm đen tối không nơi nào không tới, không nơi nào không tràn qua. Linh hồn ngươi bị làn triều đen gột rửa, để lại những giọt chất lỏng màu bạc lấp lánh.\n\nĐó là ánh sáng dẫn lối phía trước.\n\nChúng ta cầu nguyện sự thức tỉnh của ngươi, cầu nguyện mối liên kết giữa ngươi và những người tiên phong, cầu nguyện ánh huy hoàng nơi linh hồn ngươi đúc thành nền móng cho tiến trình văn minh, vượt qua bóng tối để đạt tới bất hủ.\n\nNguyện chìa khóa bạc dẫn đường cho chúng ta."
+  },
+  CollectionHall_151261_Title = {
+    Text = "Từ tối đến tối"
+  },
+  CollectionHall_151907_LockTip = {
+    Text = "Cần hoàn thành một màn chơi bất kỳ của hoạt động giới hạn thời gian \"Và Rồi Chẳng Còn Ai: Đêm Của Sát Nhân\""
+  },
+  CollectionHall_151907_Title = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  CollectionHall_151959_LockTip = {
+    Text = "Vượt qua bất kỳ ải nào trong Lặn Ý Thức \"Năm Ngày Năm Đêm\" để mở khóa"
+  },
+  CollectionHall_151959_Title = {
+    Text = "Kỳ Lộ Vong Dương"
+  },
+  CollectionHall_152145_Desc = {
+    Text = "Thỏ là sinh vật hung dữ. Dưới vẻ ngoài đáng yêu ẩn giấu một tính khí dữ dội.\nĐáng tiếc, rất ít người hiểu rõ điều này trước khi tiếp xúc cự ly gần."
+  },
+  CollectionHall_152145_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\" ở độ khó khó khăn"
+  },
+  CollectionHall_152145_Title = {Text = "Hang Thỏ"},
+  CollectionHall_152146_Desc = {
+    Text = "Suỵt. Đừng làm kinh động đến nó.\nMột khoảng thời gian ngắn ngủi và chật hẹp này là thứ duy nhất chúng ta có thể nắm giữ trong đêm dài đằng đẵng này."
+  },
+  CollectionHall_152146_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152146_Title = {
+    Text = "Dạ Thoại"
+  },
+  CollectionHall_152147_Desc = {
+    Text = "Vũ trụ đâu chỉ ngàn năm vạn năm, Sao hoang đâu chỉ ngàn dặm vạn dặm.\nHai cô gái thuộc về hai thế giới, cách nhau qua mặt hồ tựa như vầng trăng sáng, cất tiếng đối hát từ phương xa."
+  },
+  CollectionHall_152147_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152147_Title = {
+    Text = "Khúc Song Ca Vũ Trụ"
+  },
+  CollectionHall_152148_Desc = {
+    Text = "Lòng tin là một lời nguyền rủa, bạn vĩnh viễn không biết bàn tay chủ động đưa ra kia sẽ đón nhận một cái bắt tay thân thiện hay là mũi dao đầy cảnh giác."
+  },
+  CollectionHall_152148_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152148_Title = {
+    Text = "Lời nguyền tin tưởng"
+  },
+  CollectionHall_152149_Desc = {
+    Text = "Dao cầm trong tay ban cho bạn năng lực giành lấy tự do;\nMật thoa trên môi là cách để bạn một mình sống tiếp.\nBất kể đang ở giai đoạn nào của cuộc đời, đừng quên lời dặn dò của \"tiền bối\"."
+  },
+  CollectionHall_152149_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\" ở độ khó khó khăn"
+  },
+  CollectionHall_152149_Title = {
+    Text = "Dao và mật"
+  },
+  CollectionHall_152150_Desc = {
+    Text = "Sự viên mãn nơi trần gian, chưa bao giờ nằm ở trên đỉnh ngàn ngọn núi, mà là ở bên khung cửa sổ nhỏ, gia đình sum vầy."
+  },
+  CollectionHall_152150_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152150_Title = {
+    Text = "Nhân Gian Viên Mãn"
+  },
+  CollectionHall_152151_Desc = {
+    Text = "Lá cờ cầu nguyện tung bay cuồn cuộn trong bão tuyết, tâm nguyện của lữ khách hòa cùng làn khói xanh nhè nhẹ bốc lên từ cành dâu đang cháy, bay vút lên đỉnh núi tuyết.\nNguyện xin nữ thần núi tuyết bao dung cho tất cả những kẻ báng bổ."
+  },
+  CollectionHall_152151_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152151_Title = {
+    Text = "Kinh Phan Vấn Vương"
+  },
+  CollectionHall_152152_Desc = {
+    Text = "Hỡi người sinh ra từ nguyên tội, xin đừng bước qua dòng sông ấy.\nLần theo cội nguồn, lội ngược dòng nước, tất cả chúng ta đều sinh ra nơi cùng một mảnh đất thanh tịnh không tội lỗi."
+  },
+  CollectionHall_152152_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152152_Title = {
+    Text = "Lông Vũ Vô Tội"
+  },
+  CollectionHall_152153_Desc = {
+    Text = "Đến đây nào, hỡi lữ khách cô độc.\nNơi đỉnh ngàn ngọn núi tuyết kia, có một nữ thần có thể hiện thực hóa mọi điều ước, dùng lòng từ ái của mình vỗ về nỗi âu lo cùng khát vọng của mọi vị khách phương xa.\nĐừng do dự, hỡi lữ khách lặng thầm.\nNếu một giấc mộng lớn cuối cùng cũng sẽ tan biến, vậy hãy để chúng ta cùng hóa thân thành cơn mưa bạc tưới mát thế gian này."
+  },
+  CollectionHall_152153_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152153_Title = {
+    Text = "Đỉnh Ngàn Núi Tuyết"
+  },
+  CollectionHall_152154_Desc = {
+    Text = "Lời nói dối và lời nói dối có gì khác nhau? Chú sâu nhỏ bé không thể phân biệt được.\nDẫu sao, trong ngôi nhà giá lạnh cắt da cắt thịt, nơi chiếc lò sưởi luôn bị nước dột từ trần nhà dập tắt ấy, chưa từng có ai dạy cho cô những quy tắc ngầm của ngôn từ."
+  },
+  CollectionHall_152154_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152154_Title = {
+    Text = "Quy Tắc Ngầm"
+  },
+  CollectionHall_152155_Desc = {
+    Text = "Tiểu tiên nữ nhảy nhót bước lên tâm điểm chú ý của mọi khán giả: Muốn hiện thực hóa mọi ước nguyện thì hãy đi theo tiên nữ nhé!"
+  },
+  CollectionHall_152155_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152155_Title = {
+    Text = "Tuyên Ngôn Tiên Nữ"
+  },
+  CollectionHall_152156_Desc = {
+    Text = "Cơn bão tuyết ập đến bất ngờ, báo hiệu sự cự tuyệt của ngọn núi.\nKhi ngọn núi thổ lộ tiếng lòng, xin hãy kính sợ thiên nhiên, nếu không, nó sẽ phô diễn uy lực của mình."
+  },
+  CollectionHall_152156_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152156_Title = {
+    Text = "Lời Từ Chối Của Núi"
+  },
+  CollectionHall_152157_Desc = {
+    Text = "Rào rào — rào rào —\nThật là âm thanh êm tai biết bao!\nNó cứ thế rào rào trút xuống lòng đất tăm tối, cũng trút vào đáy lòng của mọi người."
+  },
+  CollectionHall_152157_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152157_Title = {Text = "Mưa Vàng"},
+  CollectionHall_152158_Desc = {
+    Text = "Trăng non treo cao, thời khắc định mệnh sắp giáng lâm.\nMổ xẻ thể xác của Ngài, để tâm phế hóa thành hồng thủy, nhấn chìm thế giới đang lung lay sắp đổ này."
+  },
+  CollectionHall_152158_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\" ở độ khó khó khăn"
+  },
+  CollectionHall_152158_Title = {
+    Text = "Trăng non treo cao"
+  },
+  CollectionHall_152159_Desc = {
+    Text = "Lời của kẻ dụ dỗ nói ra là thật hay giả? Tốt nhất đừng truy cứu.\nNếu bạn chấp niệm vào việc phân định rõ ràng, tức là bạn đã bước vào cạm bẫy của ả."
+  },
+  CollectionHall_152159_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152159_Title = {
+    Text = "Khi Giả Hóa Thật"
+  },
+  CollectionHall_152160_Desc = {
+    Text = "Khi lời dối trá vỡ tan biến mất, mộng cảnh hóa thành khói bụi…\nThì tàn tro vương vãi kia chính là minh chứng duy nhất cho sự tồn tại của chúng ta."
+  },
+  CollectionHall_152160_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\" ở độ khó khó khăn"
+  },
+  CollectionHall_152160_Title = {
+    Text = "Tàn tro của lời nói dối"
+  },
+  CollectionHall_152161_Desc = {
+    Text = "Rốt cuộc vì sao con người lại hướng về cuộc leo núi vô ích? Trên đỉnh núi nhọn hoắt trống không kia, rốt cuộc có thứ gì đang quyến rũ những người leo núi lớp này đến lớp khác nối tiếp nhau?\nCó lẽ, chỉ vào khoảnh khắc đặt chân lên đỉnh cao nhất, đáp án mới được hé lộ."
+  },
+  CollectionHall_152161_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152161_Title = {
+    Text = "Thời Khắc Chạm Đỉnh"
+  },
+  CollectionHall_152162_Desc = {
+    Text = "Bảy lần lễ bái, ba lần tuyên thệ.\nKể từ hôm nay, linh hồn ngươi thuộc về núi non, nhịp tim của ngươi cùng chung tần số rung động với núi non.\nNgươi không thể có bất cứ thứ gì thuộc về riêng mình nữa.\nDù chỉ là một ý nghĩ."
+  },
+  CollectionHall_152162_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\" ở độ khó khó khăn"
+  },
+  CollectionHall_152162_Title = {
+    Text = "Thất Bái Lễ"
+  },
+  CollectionHall_152163_Desc = {
+    Text = "Gió ơi, xin người đừng mang đến tiếng gọi của người yêu dấu. Đó là sự cám dỗ không thể kháng cự, sự kiếm tìm không thể kìm nén, đó là cạm bẫy không cách nào trốn tránh.\nGió ơi, xin người đừng mang đi giọng nói của người yêu dấu. Xin hãy để nó lại văng vẳng bên tai tôi, dẫu chỉ từng giây từng phút, dẫu chỉ trong chớp mắt. Tôi nguyện vĩnh viễn ngụ cư tại nơi này."
+  },
+  CollectionHall_152163_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\""
+  },
+  CollectionHall_152163_Title = {
+    Text = "Tiếng Gió Vấn Vương"
+  },
+  CollectionHall_152164_Desc = {
+    Text = "Mã số I-1021, con số thuộc về người đã khuất.\nTại thư viện Misaque, vào thời khắc lật mở một trang lịch sử mới, dùng bút lông viết xuống những dòng ghi chép, cũng là lúc có những cái tên đang lặng lẽ trôi đi trong những ghi chép cũ kỹ."
+  },
+  CollectionHall_152164_LockTip = {
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 6 \"Đại Tiệc Trên Núi Tuyết\" ở độ khó khó khăn"
+  },
+  CollectionHall_152164_Title = {
+    Text = "Số hiệu I-1021"
+  },
+  CollectionHall_152782_LockTip = {
+    Text = "Cần hoàn thành bất kỳ cấp độ nào trong sự kiện giới hạn thời gian \"Văn bản Tạm Thời\""
+  },
+  CollectionHall_152782_Title = {
+    Text = "Văn bản tạm thời"
+  },
+  CollectionHall_152977_Desc = {
+    Text = "Màn mưa và bóng đêm cùng bao bọc thành Lentiennam, một thám tử cấp thấp đến nỗi ai cũng có thể thấy đã gõ cửa căn phòng này. Anh được lệnh đến điều tra nghi phạm, nhưng chỉ trong chớp mắt, đã ngồi sẵn bên bàn.\nÁnh đèn vàng vọt hắt lên tường, để lại bóng côn trùng với xúc tu run rẩy.\n\"Bác sĩ, ông biết không? Thực ra tôi chẳng hề muốn thi hành nhiệm vụ này... Nhưng tôi vẫn đến, vì chính bản thân tôi, không phải vì cái đám chết tiệt kia... Đúng, chắc chắn là vậy!\"\nBụi phốt pho rơi xuống, lấp lánh dưới ánh sáng, như mảnh vụn của linh hồn, lại giống vụn bánh quy thấm đầy đường.\n\"Thằng súc sinh cấp trên của tôi nói việc lần này đơn giản, lần nào nó cũng nói vậy. Lần trước nó nói thế, cộng sự của tôi chết; lần trước nữa nó nói thế, tôi gãy hai cái xương sườn!\"\nBướm nhẹ nhàng lượn lờ, lúc lên lúc xuống nhảy múa, vì nó khao khát được tâm sự, khao khát được giải phóng, khao khát được giải thoát.\n\"Haha, tôi đã thẩm vấn biết bao nghi phạm tự xưng có nỗi khổ riêng, họ oán trách tôi, gầm thét, cầu xin được khoan dung, nhưng ai biết được nỗi đau của tôi? Bác sĩ, tôi biết ông thần thông quảng đại, xin ông, hãy lắng nghe tôi thêm chút nữa đi——\"\nBốp. Khi nó bay lên đỉnh cao nhất, lại bị lưỡi dao vô hình đâm rách cánh, hóa thành vĩnh hằng. Vào khoảnh khắc đẹp đẽ như thế, nó trở thành tác phẩm nghệ thuật quý hiếm nhất nơi này, mang tên \"Nỗi Khổ Của Ai Đó\", chẳng nhà sưu tầm nào muốn bỏ qua nó.\nClementine chỉ mỉm cười lắng nghe. Bệnh nhân đang tuôn trào không hề hay biết, những suy nghĩ bị chôn sâu trong lòng hắn, hoặc vốn chưa từng nảy sinh, đều đã bị vắt kiệt sạch sẽ.\nCũng như hắn không biết, vẻ mặt méo mó và tiếng gào sụp đổ lúc này đang bị đông cứng lại, để người trước mặt lặp đi lặp lại thưởng thức, nhấm nháp.\n……\n\"Thật là khoảng thời gian vui vẻ, nếu đồng nghiệp của anh cũng có nỗi khổ tương tự, cũng có thể bảo họ đến tìm tôi nhé.\"\nNgày hôm đó, trong phòng khám tâm lý của Clementine thêm một con bướm tiêu bản mới, đặc biệt, nhưng nó sẽ không phải con cuối cùng. Tủ trưng bày được chạm khắc tinh xảo vẫn còn nhiều chỗ trống, có thể lấp đầy thêm nữa, thêm nữa——\nKẻ săn mồi ngồi bên bàn, đôi mắt thỏa mãn hơi híp lại. Nàng muốn thưởng thức nỗi đau này thật lâu. Không cần nàng cố ý dụ dỗ, con người vẫn tự mình đem những cảm xúc ngọt như mật đưa đến trước mặt nàng, thậm chí quên hẳn mục đích ban đầu khi đến đây.\nMưa vẫn rơi, che lấp biết bao âm thanh khác thường, nhưng tiếng côn trùng phá kén vang lên giòn giã, tiếng vo ve gọi hỗn mang vẫn đúng hẹn vang lên, đan xen trên bầu trời cả thành phố, thành bản giao hưởng thuộc riêng nàng và đồng tộc của nàng. Mỗi tiêu bản đều là một khúc ca ngâm nga nỗi đau."
+  },
+  CollectionHall_152977_Title = {
+    Text = "Phòng Khám Của Imago"
+  },
+  CollectionHall_153697_Desc = {
+    Text = "Nhìn kìa, hiệp sĩ cưỡi lửa mà đến.\nChàng sẽ cứu ngươi khỏi vực sâu, dẫn ngươi đến bờ bên kia nơi liệt dương không bao giờ lặn.\nCông chúa của ta."
+  },
+  CollectionHall_153697_LockTip = {
+    Text = "Hoàn thành Tiềm Du Ý Thức \"Năm Ngày Năm Đêm\""
+  },
+  CollectionHall_153697_Title = {
+    Text = "Đến từ ngọn lửa"
+  },
+  CollectionHall_153698_Desc = {
+    Text = "Cùng đi tìm chén Thánh nhé. Cùng đi tìm Đảo Táo nhé.\nDù đi đến đâu, hiệp sĩ cũng sẽ bảo vệ công chúa của mình, đúng không?"
+  },
+  CollectionHall_153698_LockTip = {
+    Text = "Hoàn thành Tiềm Du Ý Thức \"Năm Ngày Năm Đêm\""
+  },
+  CollectionHall_153698_Title = {
+    Text = "Lời hẹn ước trên Đảo Táo"
+  },
+  CollectionHall_153699_Desc = {
+    Text = "Tia nắng đầu tiên. Chồi non vừa nhú. Giọt sương trên cành.\nThanh kiếm bằng cành khô của Công Chúa Phù Thủy tựa trên vai anh, phong tặng cho cuộc đời còn dang dở của anh.\nNgày hôm nay, anh thề nguyện với bình minh."
+  },
+  CollectionHall_153699_LockTip = {
+    Text = "Hoàn thành Tiềm Du Ý Thức \"Năm Ngày Năm Đêm\""
+  },
+  CollectionHall_153699_Title = {
+    Text = "Lời thề gửi bình minh"
+  },
+  CollectionHall_153700_Desc = {
+    Text = "Chuyện đã qua, ví như hôm qua đã chết.\nCông chúa mà chàng từng thề bảo vệ đã tan biến khỏi thế gian, ý nghĩa tồn tại của hiệp sĩ không còn chịu nổi chất vấn.\nTrừ phi, có một vị công chúa khác từ trời giáng xuống... đến từ trong lửa."
+  },
+  CollectionHall_153700_LockTip = {
+    Text = "Hoàn thành Tiềm Du Ý Thức \"Năm Ngày Năm Đêm\""
+  },
+  CollectionHall_153700_Title = {
+    Text = "Lời thề cũ"
+  },
+  CollectionHall_153701_Desc = {
+    Text = "Tuyên thệ tại đây, lập giao ước tại đây——\nChàng sẽ vượt qua tận cùng, canh giữ muôn đời. Trên Đảo Táo mới mẻ, nơi mặt trời mọc."
+  },
+  CollectionHall_153701_LockTip = {
+    Text = "Hoàn thành Tiềm Du Ý Thức \"Năm Ngày Năm Đêm\""
+  },
+  CollectionHall_153701_Title = {
+    Text = "Nơi mặt trời mọc"
+  },
+  CollectionHall_153702_Desc = {
+    Text = "Hồng thủy phá vỡ đê đập, nhấn chìm Đảo Táo vốn cách biệt với thế gian, lẽ ra mãi mãi hưởng yên bình.\nNhưng đừng rơi vào tuyệt vọng. Bởi không có gì có thể phá vỡ quyết tâm tiến về ngày mai của các tinh linh."
+  },
+  CollectionHall_153702_LockTip = {
+    Text = "Hoàn thành Tiềm Du Ý Thức \"Năm Ngày Năm Đêm\" độ khó Khó"
+  },
+  CollectionHall_153702_Title = {
+    Text = "Tiến về ngày mai"
+  },
+  CollectionHall_153910_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  CollectionHall_153910_Title = {
+    Text = "Văn bản tạm thời"
+  },
+  CollectionHall_153911_LockTip = {
+    Text = "Cần hoàn thành bất kỳ cấp độ nào trong sự kiện giới hạn thời gian \"Văn bản Tạm Thời\""
+  },
+  CollectionHall_153911_Title = {
+    Text = "Văn bản tạm thời"
+  },
+  CollectionHall_153967_Title = {
+    Text = "Nhật Ký của Công Chúa"
+  },
+  CollectionHall_153970_Desc = {
+    Text = "<Title:Giới thiệu>\nTrưởng nữ của người cai trị công quốc, lớn lên trong sự cưng chiều của cả triều đình.\nSau khi bị coi là lời nguyền, nàng được dâng lên thần điện Vô Hoàn, nhưng không những không chết, mà còn từ \"Tiên Tri\", chủ nhân của thần điện, học được năng lực luyện thuốc.\nNàng nghiên cứu quy tắc trò chơi bàn, nghiên cứu công thức ma dược, mặc cho thời gian trôi qua từng ngày trong dòng chảy ngầm cuộn trào.\nVivian không để tâm đến những thay đổi tinh tế xung quanh, quan hệ thân tình của nàng vốn đã nhạt nhòa. Chỉ cần tất cả mọi người vẫn còn tồn tại ở một nơi nào đó trên thế giới này, vẫn bình an sống, nàng dường như không cần phải thay đổi điều gì.\nChỉ cần họ vẫn còn ở một nơi nào đó trên thế giới này, bình an sống sót.\nNhưng, giả sử, nếu, mảnh ký ức ấm áp màu cam ấy vào một khoảnh khắc nào đó bị bọn cướp tham lam, bệnh dịch vô tình hoặc vó sắt tàn nhẫn phá hủy đến mức không còn gì...\nNàng cũng không ngại hiến dâng tất cả của mình, để đổi lấy một dòng nước đen vĩnh hằng, khiến mọi thiện và ác đều cùng nhau diệt vong."
+  },
+  CollectionHall_153970_LockTip = {
+    Text = "Mở khóa sau khi Hoán tỉnh \"Vivian\""
+  },
+  CollectionHall_153970_Title = {Text = "Vivian"},
+  CollectionHall_154226_LockTip = {
+    Text = "Hoàn thành bất kỳ Màn chơi nào trong duy thức tiềm hành \"Nhật Ký của Công Chúa\" để mở khóa"
+  },
+  CollectionHall_154226_Title = {
+    Text = "Tuyển tập liên lạc Essex"
+  },
   CollectionHall_48609_LockTip = {
     Text = "Có thể mở khóa tại Hành Động Điều Tra 1-8"
   },
@@ -2977,13 +3318,13 @@ local Text_CollectionHall = readonly({
     Text = "chìa khóa rỉ sét"
   },
   CollectionHall_48611_Desc = {
-    Text = "<Title:Chiều Vật Chất>\nChiều tồn tại của vật chất, thế giới thực mà con người sinh hoạt hàng ngày. \nTrong chiều vật chất, không gian được thể hiện bằng ba chiều, thời gian tuyến tính, vật chất có thể cảm nhận, cảm xúc và tinh thần trừu tượng không thể nhìn thấy. \nMọi thứ đều tự nhiên như vậy, dường như những điều không thể hiểu được chưa bao giờ tồn tại. \n\n<Title:Chiều Tinh Thần>\nChiều của tinh thần, còn được gọi là 「chiều ảo mộng」. \nTrong chiều tinh thần, cảm xúc, ký ức, chấp niệm, v.v., đều có thể hình thành các cá thể khác nhau. \nNgoài tinh thần của cá thể trong chiều vật chất, nơi đây còn cư trú các loài sinh vật của chiều tinh thần. Loại sinh vật này khó có thể quan sát bằng mắt thường, chỉ có thể cảm nhận thông qua các thiết bị đặc biệt hoặc thám thính trong các thâm cảnh."
+    Text = "<Title:Chiều Vật Chất>\nChiều tồn tại của vật chất, thế giới thực mà con người sinh hoạt hàng ngày. \nTrong chiều vật chất, không gian được thể hiện bằng ba chiều, thời gian tuyến tính, vật chất có thể cảm nhận, cảm xúc và tinh thần trừu tượng không thể nhìn thấy. \nMọi thứ đều tự nhiên như vậy, dường như những điều không thể hiểu được chưa bao giờ tồn tại. \n\n<Title:Chiều Tinh Thần>\nChiều của tinh thần, còn được gọi là \"chiều ảo mộng\". \nTrong chiều tinh thần, cảm xúc, ký ức, chấp niệm, v.v., đều có thể hình thành các cá thể khác nhau. \nNgoài tinh thần của cá thể trong chiều vật chất, nơi đây còn cư trú các loài sinh vật của chiều tinh thần. Loại sinh vật này khó có thể quan sát bằng mắt thường, chỉ có thể cảm nhận thông qua các thiết bị đặc biệt hoặc thám thính trong các thâm cảnh."
   },
   CollectionHall_48611_Title = {
     Text = "Chiều không gian"
   },
   CollectionHall_48612_Desc = {
-    Text = "<Title:Định nghĩa và đặc tính>\nHiện tượng ăn mòn đặc biệt của một chất.\nNgoại trừ một số cá nhân, hầu hết con người không thể quan sát hiện tượng này bằng mắt thường.\nKhi hiện tượng tiến triển, sự tồn tại của người bị ăn mòn sẽ bị xóa bỏ. Dấu vết sống, ghi chép viết, thậm chí cả ký ức liên quan đều biến mất.\nHọ sẽ bị cả thế giới lãng quên.\n\n<Title:Sự lây lan của hiện tượng ăn mòn>\nKhông có thông tin về đường lây truyền.\nHiện tượng ăn mòn xuất hiện và biến mất một cách ngẫu nhiên, không thể dự đoán hay tìm thấy dấu vết. Hiện nay, chỉ có thể đạt được hiệu quả lây lan thông qua các phương pháp cụ thể như nghi lễ đặc biệt, di vật, v.v.\n\n<Title:Các can thiệp vào hiện tượng ăn mòn>\nChỉ có thể can thiệp và chữa trị thông qua bạc tâm và sản phẩm lõi bạc.\nHầu hết các đối tượng dễ bị ăn mòn xâm nhập, có thể can thiệp bằng sản phẩm lõi bạc trước khi bị ăn mòn hoàn toàn.\nMột số ít cá nhân có khả năng kháng lại hiện tượng ăn mòn, nhưng tinh thần của họ sẽ bị tổn thương không thể phục hồi, không thể sửa chữa bằng sản phẩm lõi bạc, hiện chưa tìm thấy phương pháp can thiệp hiệu quả."
+    Text = "<Title:Định nghĩa và đặc tính>\nMột hiện tượng vật chất phân rã và hòa tan đặc thù.\nNgoại trừ một số ít cá thể, đại đa số nhân loại không thể quan sát hiện tượng ăn mòn bằng mắt thường.\nCùng với sự phát triển của sự ăn mòn, bản thân sự tồn tại của người bị ăn mòn sẽ bị xóa bỏ. Dấu vết cuộc sống, ghi chép bằng văn bản, thậm chí cả ký ức liên quan đến họ đều biến mất hoàn toàn.\nHọ sẽ bị cả thế giới lãng quên.\n\n<Title:Sự lây lan của ăn mòn>\nKhông có con đường lây truyền nào có thể kiểm chứng.\nSự xuất hiện và biến mất của ăn mòn dường như hoàn toàn ngẫu nhiên, không thể dự đoán cũng chẳng có dấu vết để lần theo. Hiện tại chỉ có thể thông qua các phương pháp và thủ đoạn đặc thù, chẳng hạn như nghi thức đặc biệt, di vật, v.v., để đạt được hiệu quả khuếch tán ăn mòn.\n\n<Title:Can thiệp ăn mòn>\nChỉ có thể tiến hành can thiệp điều trị thông qua bạc tâm và các chế phẩm từ bạc tâm.\nĐa phần cá thể dễ bị ăn mòn xâm hại hơn, có thể can thiệp thông qua các chế phẩm từ bạc tâm trước khi hoàn toàn tiêu biến.\nSố cực ít cá thể có tính kháng nhất định với ăn mòn, nhưng tinh thần của họ sẽ chịu tổn thương không thể hồi phục, không thể dùng chế phẩm từ bạc tâm để chữa trị, hiện vẫn chưa tìm ra thủ đoạn can thiệp hữu hiệu."
   },
   CollectionHall_48612_Title = {
     Text = "rỗng rỗng"
@@ -3462,13 +3803,13 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_49752_Title = {Text = "Bạc"},
   CollectionHall_49753_Desc = {
-    Text = "<Title:Tổng quan>\nTất cả công nghệ sử dụng Ngân Tâm đều được gọi chung là Công nghệ Ngân Tâm.\nĐại đa số người trên thế giới không biết đến sự tồn tại của Ngân Tâm, chỉ có Đại học Misagar nắm giữ Công nghệ Ngân Tâm, đồng thời thiết lập chuyên ngành Nghiên cứu và Ứng dụng Ngân Tâm, liên tục nghiên cứu và phát triển Ngân Tâm.\nTheo《Hiệp định Mysteria》, Đại học Misagar sẽ cung cấp Công nghệ Ngân Tâm cho Hội đồng Thẩm tra Hiệp định Mysteria, nhằm cùng nhau chống lại Dung Thực và đối phó với khủng hoảng.\n\n<Title:Thể Thức Tỉnh?>\nTrong công nghệ Thể Thức Tỉnh của Đại học Misagar, việc tạo hình Thể Thức Tỉnh cần được thực hiện xoay quanh Ngân Tâm.\nMặc dù việc tạo hình Thể Thức Tỉnh không được ghi chép trong《Sổ tay Hướng dẫn Kỹ thuật Ngân Tâm》, nhưng không ít Thể Thức Tỉnh tự trào như vậy:\n「Này, chúng tôi cũng là một dạng Công nghệ Ngân Tâm chứ nhỉ?」\n\n<Title:Thiết bị Quan sát Dung Thực>\nCó nhiều kiểu dáng như kính mắt, mặt nạ, v.v. Được chế tạo bằng Ngân Tâm, cho phép người đeo quan sát được Mật Cảnh, nhìn thấy Dung Thực.\n\n<Title:Thiết bị Liên lạc Đại học Misagar>\nKiểu dáng phổ biến nhất là trâm cài ngực hình huy hiệu trường. Lõi của nó là Ngân Tâm đã qua xử lý đặc biệt, thiết bị liên lạc không chỉ có thể kết nối với nhau, mà còn đạt được liên lạc siêu viễn cự với bên trong khuôn viên Misagar. Tín hiệu ổn định, <Italic:trong điều kiện bình thường> không bị ảnh hưởng bởi các hiện tượng tự nhiên.\n\n<Title:Chứng nhận Ra vào Misagar>\nChứng nhận đặc biệt chứa Ngân Tâm bên trong, chỉ người sở hữu chứng nhận mới có thể tránh bị lạc trong màn sương chắn của Đại học Misagar.\nNhững người không có chứng nhận sẽ chỉ rơi vào tình trạng rối loạn tri giác vô tận trong khu rừng bên ngoài đại học, chờ đợi điều tra viên trực ban đến trục xuất."
+    Text = "<Title:Tổng quan>\nTất cả công nghệ sử dụng Ngân Tâm đều được gọi chung là Công nghệ Ngân Tâm.\nĐại đa số người trên thế giới không biết đến sự tồn tại của Ngân Tâm, chỉ có Đại học Misagar nắm giữ Công nghệ Ngân Tâm, đồng thời thiết lập chuyên ngành Nghiên cứu và Ứng dụng Ngân Tâm, liên tục nghiên cứu và phát triển Ngân Tâm.\nTheo\"Hiệp định Mysteria\", Đại học Misagar sẽ cung cấp Công nghệ Ngân Tâm cho Hội đồng Thẩm tra Hiệp định Mysteria, nhằm cùng nhau chống lại Dung Thực và đối phó với khủng hoảng.\n\n<Title:Thể Thức Tỉnh?>\nTrong công nghệ Thể Thức Tỉnh của Đại học Misagar, việc tạo hình Thể Thức Tỉnh cần được thực hiện xoay quanh Ngân Tâm.\nMặc dù việc tạo hình Thể Thức Tỉnh không được ghi chép trong\"Sổ tay Hướng dẫn Kỹ thuật Ngân Tâm\", nhưng không ít Thể Thức Tỉnh tự trào như vậy:\n\"Này, chúng tôi cũng là một dạng Công nghệ Ngân Tâm chứ nhỉ?\"\n\n<Title:Thiết bị Quan sát Dung Thực>\nCó nhiều kiểu dáng như kính mắt, mặt nạ, v.v. Được chế tạo bằng Ngân Tâm, cho phép người đeo quan sát được Mật Cảnh, nhìn thấy Dung Thực.\n\n<Title:Thiết bị Liên lạc Đại học Misagar>\nKiểu dáng phổ biến nhất là trâm cài ngực hình huy hiệu trường. Lõi của nó là Ngân Tâm đã qua xử lý đặc biệt, thiết bị liên lạc không chỉ có thể kết nối với nhau, mà còn đạt được liên lạc siêu viễn cự với bên trong khuôn viên Misagar. Tín hiệu ổn định, <Italic:trong điều kiện bình thường> không bị ảnh hưởng bởi các hiện tượng tự nhiên.\n\n<Title:Chứng nhận Ra vào Misagar>\nChứng nhận đặc biệt chứa Ngân Tâm bên trong, chỉ người sở hữu chứng nhận mới có thể tránh bị lạc trong màn sương chắn của Đại học Misagar.\nNhững người không có chứng nhận sẽ chỉ rơi vào tình trạng rối loạn tri giác vô tận trong khu rừng bên ngoài đại học, chờ đợi điều tra viên trực ban đến trục xuất."
   },
   CollectionHall_49753_Title = {
     Text = "Công nghệ mảnh bạc"
   },
   CollectionHall_49754_Desc = {
-    Text = "<Title:Nguyên lý>\nHoặc được thức tỉnh từ bạc tâm, hoặc bị cải tạo trong thí nghiệm, hoặc sinh ra từ một sự cố…\nHọ vừa cổ xưa lại vừa mới mẻ. Cổ xưa, vì từ hàng chục thế kỷ trước, trên giấy cỏ, các phù thủy đã ghi chép bí mật về những bước chân của thân thể được đánh thức trên thế gian. \nHọ mới mẻ, vì chúng ta chưa hiểu hoàn toàn bản chất của thân thể được đánh thức nhưng đã phải cùng họ bước lên con đường cứu lấy thế giới. \nNgoài việc trao cho họ niềm tin, hãy nhớ kỹ: đừng bao giờ mất cảnh giác. \n\n<Title:Đặc tính>\nThân thể được đánh thức có nhân cách đầy đủ và giữ lại 「ký ức」 「trước khi sinh」, nhưng do năng lực đặc biệt mà họ sở hữu, từng bị coi là vũ khí hình người. \nĐể duy trì sự ổn định của xã hội phàm tục, sự tồn tại của thân thể được đánh thức ở các quốc gia đều là bí mật tối cao. \nHiện tại, 《Hiệp định》chỉ công nhận những thân thể được đánh thức bởi Đại học Misaque, bất kỳ thân thể nào không được đánh thức bởi Đại học Misaque đều bị coi là vi phạm 《Hiệp định》và cần được cơ quan chức năng ghi nhận và kiểm soát. \n\n<Title:Giới vực>\nKhả năng của các thân thể được đánh thức khác nhau, nhưng các nhà nghiên cứu luôn tìm thấy sự tương đồng giữa các khả năng này. \nDựa trên những điểm tương đồng đó, Đại học Misaque đã phân chia thành nhiều giới vực cho thân thể được đánh thức. \nCác thân thể trong cùng một giới vực có thể phối hợp tốt hơn với nhau, trong khi giữa các giới vực khác nhau có thể xảy ra sự bài xích nhất định, chỉ riêng hỗn loạn giới vực là không có hiện tượng này. \nNguyên nhân của sự bài xích giữa các giới vực vẫn chưa rõ ràng, theo phân tích của giáo sư Đóa thuộc khoa Thức tỉnh của Đại học Misaque, có thể liên quan đến sự ảnh hưởng của một số thực thể không thể biết đối với kích thước tinh thần, nhưng hiện tại vẫn chưa có bằng chứng nào chứng minh giả thuyết này."
+    Text = "<Title:Nguyên lý>\nHoặc được thức tỉnh từ bạc tâm, hoặc bị cải tạo trong thí nghiệm, hoặc sinh ra từ một sự cố…\nHọ vừa cổ xưa lại vừa mới mẻ. Cổ xưa, vì từ hàng chục thế kỷ trước, trên giấy cỏ, các phù thủy đã ghi chép bí mật về những bước chân của thân thể được đánh thức trên thế gian. \nHọ mới mẻ, vì chúng ta chưa hiểu hoàn toàn bản chất của thân thể được đánh thức nhưng đã phải cùng họ bước lên con đường cứu lấy thế giới. \nNgoài việc trao cho họ niềm tin, hãy nhớ kỹ: đừng bao giờ mất cảnh giác. \n\n<Title:Đặc tính>\nThân thể được đánh thức có nhân cách đầy đủ và giữ lại \"ký ức\" \"trước khi sinh\", nhưng do năng lực đặc biệt mà họ sở hữu, từng bị coi là vũ khí hình người. \nĐể duy trì sự ổn định của xã hội phàm tục, sự tồn tại của thân thể được đánh thức ở các quốc gia đều là bí mật tối cao. \nHiện tại, \"Hiệp định\"chỉ công nhận những thân thể được đánh thức bởi Đại học Misaque, bất kỳ thân thể nào không được đánh thức bởi Đại học Misaque đều bị coi là vi phạm \"Hiệp định\"và cần được cơ quan chức năng ghi nhận và kiểm soát. \n\n<Title:Giới vực>\nKhả năng của các thân thể được đánh thức khác nhau, nhưng các nhà nghiên cứu luôn tìm thấy sự tương đồng giữa các khả năng này. \nDựa trên những điểm tương đồng đó, Đại học Misaque đã phân chia thành nhiều giới vực cho thân thể được đánh thức. \nCác thân thể trong cùng một giới vực có thể phối hợp tốt hơn với nhau, trong khi giữa các giới vực khác nhau có thể xảy ra sự bài xích nhất định, chỉ riêng hỗn loạn giới vực là không có hiện tượng này. \nNguyên nhân của sự bài xích giữa các giới vực vẫn chưa rõ ràng, theo phân tích của giáo sư Đóa thuộc khoa Thức tỉnh của Đại học Misaque, có thể liên quan đến sự ảnh hưởng của một số thực thể không thể biết đối với kích thước tinh thần, nhưng hiện tại vẫn chưa có bằng chứng nào chứng minh giả thuyết này."
   },
   CollectionHall_49754_Title = {
     Text = "Thân thể được đánh thức nhận thức nền tảng"
@@ -3513,7 +3854,7 @@ local Text_CollectionHall = readonly({
     Text = "Hội Giáo đèn lồng"
   },
   CollectionHall_49760_Desc = {
-    Text = "<Title:Chỉ số Nos>\nMột giá trị lượng hóa sự ổn định của các phân mảnh tinh thần trong bạc tâm.\nThân thể được đánh thức có chỉ số Nos cao, sự ổn định của phân mảnh tinh thần sẽ mạnh hơn, mức độ điên cuồng thấp hơn, ít có khả năng mất kiểm soát hơn và nếu mất kiểm soát, thương vong gây ra cũng sẽ ít hơn.\nChỉ số Nos của các thân thể được đánh thức khác nhau, một số do tình trạng cá nhân đặc biệt, có thể xuất hiện hiện tượng dao động chỉ số Nos hoặc không thể đo lường chính xác.\n\n<Title:Mất kiểm soát của thân thể được đánh thức>\nLàm lõi, bạc tâm mang lại cho các thân thể được đánh thức sức mạnh không nên tồn tại trên thế gian, nhưng cũng gieo hạt giống điên rồ cho họ.\nKhi được tạo hình, hầu hết các thân thể được đánh thức đều ở trong tình trạng khó kiểm soát, nếu không có sự liên kết kịp thời của các điều tra viên, họ sẽ gây ra những hậu quả không thể tưởng tượng được cho thế giới. Vì vậy, liên kết không chỉ là 「bộ khuếch đại」, mà còn là 「ổn định」 không thể thiếu.\nTheo hồ sơ lưu trữ của Đại học Misaque, hiện nay chỉ có Đóa·@2 duy trì được lý trí ngay từ giai đoạn đầu khi trở thành thân thể được đánh thức.\nNgoài ra, 「Đối tượng bên trong cửa」 Tà Vy và Người Giữ Gìn thế hệ đầu Alistair cùng duy trì sự ổn định của Ngân Hạt khổng lồ dưới Khe Rã Nứt L-01, vì vậy tại Đại học Misaque, các thân thể được đánh thức có thể duy trì lý trí lâu dài. Ngay cả khi bị ngắt liên kết, họ cũng sẽ không mất kiểm soát.\n\n<Title:Cái chết của thân thể được đánh thức>\nThân thể được đánh thức về mặt chức năng thân thể mạnh hơn con người rất nhiều, nhưng trước các mối đe dọa từ dị biến thể, thảm họa, thậm chí rã nứt và bản thân rỗng rỗng, họ vẫn có thể bị thương, thân thể có thể bị phá hủy.\nCác nhà nghiên cứu tin rằng, sau khi thân thể của thân thể được đánh thức bị phá hủy, ý thức trong bạc tâm của họ sẽ trở về kích thước tinh thần, chờ đợi để được tái đánh thức.\nViệc bạc tâm bị hỏng hóc có thể có nghĩa là cái chết thực sự.\n\n<Title:Tái đánh thức lần hai>\nSau khi tái đánh thức lần hai, ngoại hình, tính cách, sở thích và khả năng của thân thể được đánh thức thường không thay đổi, ký ức cũng được giữ lại. Nhưng một số thân thể được đánh thức cho rằng đó là hai cá thể độc lập với bản thân hiện tại, Đại học Misaque có thái độ thận trọng đối với những ý kiến này."
+    Text = "<Title:Chỉ số Nos>\nMột giá trị lượng hóa sự ổn định của các phân mảnh tinh thần trong bạc tâm.\nThân thể được đánh thức có chỉ số Nos cao, sự ổn định của phân mảnh tinh thần sẽ mạnh hơn, mức độ điên cuồng thấp hơn, ít có khả năng mất kiểm soát hơn và nếu mất kiểm soát, thương vong gây ra cũng sẽ ít hơn.\nChỉ số Nos của các thân thể được đánh thức khác nhau, một số do tình trạng cá nhân đặc biệt, có thể xuất hiện hiện tượng dao động chỉ số Nos hoặc không thể đo lường chính xác.\n\n<Title:Mất kiểm soát của thân thể được đánh thức>\nLàm lõi, bạc tâm mang lại cho các thân thể được đánh thức sức mạnh không nên tồn tại trên thế gian, nhưng cũng gieo hạt giống điên rồ cho họ.\nKhi được tạo hình, hầu hết các thân thể được đánh thức đều ở trong tình trạng khó kiểm soát, nếu không có sự liên kết kịp thời của các điều tra viên, họ sẽ gây ra những hậu quả không thể tưởng tượng được cho thế giới. Vì vậy, liên kết không chỉ là \"bộ khuếch đại\", mà còn là \"ổn định\" không thể thiếu.\nTheo hồ sơ lưu trữ của Đại học Misaque, hiện nay chỉ có Đóa·@2 duy trì được lý trí ngay từ giai đoạn đầu khi trở thành thân thể được đánh thức.\nNgoài ra, \"Đối tượng bên trong cửa\" Tà Vy và Người Giữ Gìn thế hệ đầu Alistair cùng duy trì sự ổn định của Ngân Hạt khổng lồ dưới Khe Rã Nứt L-01, vì vậy tại Đại học Misaque, các thân thể được đánh thức có thể duy trì lý trí lâu dài. Ngay cả khi bị ngắt liên kết, họ cũng sẽ không mất kiểm soát.\n\n<Title:Cái chết của thân thể được đánh thức>\nThân thể được đánh thức về mặt chức năng thân thể mạnh hơn con người rất nhiều, nhưng trước các mối đe dọa từ dị biến thể, thảm họa, thậm chí rã nứt và bản thân rỗng rỗng, họ vẫn có thể bị thương, thân thể có thể bị phá hủy.\nCác nhà nghiên cứu tin rằng, sau khi thân thể của thân thể được đánh thức bị phá hủy, ý thức trong bạc tâm của họ sẽ trở về kích thước tinh thần, chờ đợi để được tái đánh thức.\nViệc bạc tâm bị hỏng hóc có thể có nghĩa là cái chết thực sự.\n\n<Title:Tái đánh thức lần hai>\nSau khi tái đánh thức lần hai, ngoại hình, tính cách, sở thích và khả năng của thân thể được đánh thức thường không thay đổi, ký ức cũng được giữ lại. Nhưng một số thân thể được đánh thức cho rằng đó là hai cá thể độc lập với bản thân hiện tại, Đại học Misaque có thái độ thận trọng đối với những ý kiến này."
   },
   CollectionHall_49760_Title = {
     Text = "Thức tỉnh thân thể nâng cao nhận thức"
@@ -3546,13 +3887,13 @@ local Text_CollectionHall = readonly({
     Text = "Hiệp hội Điêu khắc gia"
   },
   CollectionHall_49765_Desc = {
-    Text = "<Title:Khái quát>\nNhững chuyên viên được Đại học Misaque tuyển chọn và đào tạo thông qua quy trình đặc biệt, sở hữu sức mạnh tinh thần lớn, có thể chịu đựng sự tiêu thụ do liên kết với thân thể được đánh thức mang lại và đưa ra các lệnh tinh thần cho nó.\nHọ đối mặt trực tiếp với rỗng rỗng, chiến đấu vì sự tồn tại của nhân loại, nhưng không ai biết đến họ. Những điều tra viên chết vì rỗng rỗng thậm chí không thể để lại tên và hồ sơ đầy đủ.\nTên của họ không ai biết, nhưng hy vọng rằng công trạng của họ sẽ mãi mãi được ghi nhớ.\n\n<Title:Lọc chọn>\nDựa trên lý thuyết cơ bản trong 《Cấu trúc tinh thần của điều tra viên và tiềm năng của họ》, Misaque đã quan sát cường độ cảm ứng tinh thần giữa cá nhân và chìa khóa bạc để lọc chọn những cá nhân có sức mạnh tinh thần lớn, sau đó tiến hành đào tạo.\n\n<Title:Đào tạo>\nSau khi qua vòng lọc, điều tra viên phải tham gia lớp dự bị trong một năm để đào tạo.\nNội dung đào tạo bao gồm lý thuyết cơ bản về rỗng rỗng, giới thiệu về Công nghệ Bạc Tâm, lý thuyết về thân thể được đánh thức và các khóa học cơ bản khác, cũng như huấn luyện liên quan đến chiến đấu như thể lực cơ bản, đường dẫn cơ thể thức tỉnh, chỉ huy thân thể được đánh thức, v.v.\n\n<Title:Lễ trao chìa khóa>\nSau một năm học tập và vượt qua kỳ thi, điều tra viên sẽ tham gia lễ trao chìa khóa được tổ chức vào ngày kỷ niệm trường.\nTrong buổi lễ, các điều tra viên đọc lời thề và khắc tên mình lên bia mộ.\nTiếp theo, mỗi điều tra viên sẽ được trao một chìa khóa bạc có số hiệu độc nhất, bắt đầu bằng chữ cái 「I」.\nTừ đó, họ sẽ từ biệt cuộc sống bình thường trước đây. Khi họ qua đời, tấm bia đá này, mang tên của họ, sẽ là bằng chứng cho sự tồn tại của họ.\n\n<Title:Nghỉ hưu>\nNếu điều tra viên vì nhiều lý do không thể thực hiện nhiệm vụ ngoại vi, Misaque sẽ tôn trọng quyết định của họ và chuyển họ sang làm việc ở các bộ phận an toàn hơn như bộ phận hậu cần, hỗ trợ thông tin, v.v.\nDù vậy, những điều tra viên đã nghỉ hưu vẫn thường xuyên phải chịu đựng sự tra tấn về thể chất và tinh thần.\nĐối với những người đã nhìn thấy một góc nhỏ của sự thật thế giới, sống yên ổn phần đời còn lại chỉ là một ước mơ xa xỉ."
+    Text = "<Title:Khái quát>\nNhững chuyên viên được Đại học Misaque tuyển chọn và đào tạo thông qua quy trình đặc biệt, sở hữu sức mạnh tinh thần lớn, có thể chịu đựng sự tiêu thụ do liên kết với thân thể được đánh thức mang lại và đưa ra các lệnh tinh thần cho nó.\nHọ đối mặt trực tiếp với rỗng rỗng, chiến đấu vì sự tồn tại của nhân loại, nhưng không ai biết đến họ. Những điều tra viên chết vì rỗng rỗng thậm chí không thể để lại tên và hồ sơ đầy đủ.\nTên của họ không ai biết, nhưng hy vọng rằng công trạng của họ sẽ mãi mãi được ghi nhớ.\n\n<Title:Lọc chọn>\nDựa trên lý thuyết cơ bản trong \"Cấu trúc tinh thần của điều tra viên và tiềm năng của họ\", Misaque đã quan sát cường độ cảm ứng tinh thần giữa cá nhân và chìa khóa bạc để lọc chọn những cá nhân có sức mạnh tinh thần lớn, sau đó tiến hành đào tạo.\n\n<Title:Đào tạo>\nSau khi qua vòng lọc, điều tra viên phải tham gia lớp dự bị trong một năm để đào tạo.\nNội dung đào tạo bao gồm lý thuyết cơ bản về rỗng rỗng, giới thiệu về Công nghệ Bạc Tâm, lý thuyết về thân thể được đánh thức và các khóa học cơ bản khác, cũng như huấn luyện liên quan đến chiến đấu như thể lực cơ bản, đường dẫn cơ thể thức tỉnh, chỉ huy thân thể được đánh thức, v.v.\n\n<Title:Lễ trao chìa khóa>\nSau một năm học tập và vượt qua kỳ thi, điều tra viên sẽ tham gia lễ trao chìa khóa được tổ chức vào ngày kỷ niệm trường.\nTrong buổi lễ, các điều tra viên đọc lời thề và khắc tên mình lên bia mộ.\nTiếp theo, mỗi điều tra viên sẽ được trao một chìa khóa bạc có số hiệu độc nhất, bắt đầu bằng chữ cái \"I\".\nTừ đó, họ sẽ từ biệt cuộc sống bình thường trước đây. Khi họ qua đời, tấm bia đá này, mang tên của họ, sẽ là bằng chứng cho sự tồn tại của họ.\n\n<Title:Nghỉ hưu>\nNếu điều tra viên vì nhiều lý do không thể thực hiện nhiệm vụ ngoại vi, Misaque sẽ tôn trọng quyết định của họ và chuyển họ sang làm việc ở các bộ phận an toàn hơn như bộ phận hậu cần, hỗ trợ thông tin, v.v.\nDù vậy, những điều tra viên đã nghỉ hưu vẫn thường xuyên phải chịu đựng sự tra tấn về thể chất và tinh thần.\nĐối với những người đã nhìn thấy một góc nhỏ của sự thật thế giới, sống yên ổn phần đời còn lại chỉ là một ước mơ xa xỉ."
   },
   CollectionHall_49765_Title = {
     Text = "Điều tra viên"
   },
   CollectionHall_49766_Desc = {
-    Text = "<Title:Khái quát>\nĐiều tra viên đặc biệt, sở hữu tinh thần mạnh mẽ hơn so với điều tra viên bình thường.\nCó quyền hạn cao hơn điều tra viên, do đó có thể tiếp xúc với những bí mật sâu xa hơn. Nhiệm vụ họ nhận thường là phức tạp và khó khăn nhất.\nTrong cuộc chiến kéo dài với rỗng rỗng, họ đứng trước mặt tất cả con người.\n\n<Title:Lọc chọn>\nThông thường, Misaque sẽ chọn ra những cá nhân đặc biệt trong quá trình sàng lọc điều tra viên.\nKhi phát hiện cá nhân có phản ứng mạnh mẽ với chìa khóa bạc, nhân viên sàng lọc sẽ dựa trên mô tả và mục lục trong 「Cấu tạo tinh thần và tiềm năng của Người giữ bí mật」 cùng với một thời gian quan sát nhất định, cuối cùng đánh giá xem cá nhân đó có thể được đào tạo thành Người giữ bí mật hay không.\n\n<Title:Đào tạo>\nBên cạnh các khóa học lý thuyết cơ bản và huấn luyện chiến đấu, Người giữ bí mật còn sẽ tham gia vào các buổi tập huấn sức mạnh tinh thần bổ sung.\nHọ sẽ tiếp xúc sớm hơn với thân thể được đánh thức và thực hiện các nhiệm vụ ngoại vi để rèn luyện khả năng của mình.\n\n<Title:Lễ thức Chìa khóa>\nSau khi vượt qua kỳ thi, Người giữ bí mật sẽ tham gia lễ thức Chìa khóa cùng với các điều tra viên bình thường, nhận lấy chìa khóa bạc riêng của mình.\nKhác với điều tra viên, số hiệu chìa khóa bạc của Người giữ bí mật bắt đầu bằng 「K」.\nTừ đây, chìa khóa bạc sẽ trở thành dấu hiệu nhận dạng của Người giữ bí mật và mang lại sự hỗ trợ mạnh mẽ cho các nhiệm vụ ngoại vi sau này.\n\n<Title:Người giữ bí mật và Thân thể Được Đánh Thức>\nNgười giữ bí mật có thể sử dụng sức mạnh của thân thể được đánh thức để đối kháng với rỗng rỗng. Do đó, khả năng chỉ huy thân thể được đánh thức trong chiến đấu là rất quan trọng.\nHọ sẽ được huấn luyện nghiêm ngặt về chỉ huy chiến đấu trong giai đoạn dự bị, và sau lễ thức Chìa khóa, cần phải cùng với thân thể được đánh thức của mình thực hiện một nhiệm vụ ngoại vi dưới sự giám sát của giáo viên, để đảm bảo có khả năng độc lập thực hiện các nhiệm vụ ngoại vi trong tương lai.\n\n<Title:Nghỉ hưu>\nNếu Người giữ bí mật vì nhiều lý do không thể thực hiện nhiệm vụ ngoại vi, Misaque sẽ tôn trọng quyết định của họ và chuyển họ sang làm việc tại các bộ phận an toàn hơn như Bộ Hậu cần, Bộ Hỗ trợ Thông tin, v.v.\nNgười giữ bí mật có thể nghỉ hưu bằng cách trả lại chìa khóa, phong tồn hồ sơ và ký kết thỏa thuận bảo mật, nhưng cho đến nay rất ít người làm như vậy."
+    Text = "<Title:Khái quát>\nĐiều tra viên đặc biệt, sở hữu tinh thần mạnh mẽ hơn so với điều tra viên bình thường.\nCó quyền hạn cao hơn điều tra viên, do đó có thể tiếp xúc với những bí mật sâu xa hơn. Nhiệm vụ họ nhận thường là phức tạp và khó khăn nhất.\nTrong cuộc chiến kéo dài với rỗng rỗng, họ đứng trước mặt tất cả con người.\n\n<Title:Lọc chọn>\nThông thường, Misaque sẽ chọn ra những cá nhân đặc biệt trong quá trình sàng lọc điều tra viên.\nKhi phát hiện cá nhân có phản ứng mạnh mẽ với chìa khóa bạc, nhân viên sàng lọc sẽ dựa trên mô tả và mục lục trong \"Cấu tạo tinh thần và tiềm năng của Người giữ bí mật\" cùng với một thời gian quan sát nhất định, cuối cùng đánh giá xem cá nhân đó có thể được đào tạo thành Người giữ bí mật hay không.\n\n<Title:Đào tạo>\nBên cạnh các khóa học lý thuyết cơ bản và huấn luyện chiến đấu, Người giữ bí mật còn sẽ tham gia vào các buổi tập huấn sức mạnh tinh thần bổ sung.\nHọ sẽ tiếp xúc sớm hơn với thân thể được đánh thức và thực hiện các nhiệm vụ ngoại vi để rèn luyện khả năng của mình.\n\n<Title:Lễ thức Chìa khóa>\nSau khi vượt qua kỳ thi, Người giữ bí mật sẽ tham gia lễ thức Chìa khóa cùng với các điều tra viên bình thường, nhận lấy chìa khóa bạc riêng của mình.\nKhác với điều tra viên, số hiệu chìa khóa bạc của Người giữ bí mật bắt đầu bằng \"K\".\nTừ đây, chìa khóa bạc sẽ trở thành dấu hiệu nhận dạng của Người giữ bí mật và mang lại sự hỗ trợ mạnh mẽ cho các nhiệm vụ ngoại vi sau này.\n\n<Title:Người giữ bí mật và Thân thể Được Đánh Thức>\nNgười giữ bí mật có thể sử dụng sức mạnh của thân thể được đánh thức để đối kháng với rỗng rỗng. Do đó, khả năng chỉ huy thân thể được đánh thức trong chiến đấu là rất quan trọng.\nHọ sẽ được huấn luyện nghiêm ngặt về chỉ huy chiến đấu trong giai đoạn dự bị, và sau lễ thức Chìa khóa, cần phải cùng với thân thể được đánh thức của mình thực hiện một nhiệm vụ ngoại vi dưới sự giám sát của giáo viên, để đảm bảo có khả năng độc lập thực hiện các nhiệm vụ ngoại vi trong tương lai.\n\n<Title:Nghỉ hưu>\nNếu Người giữ bí mật vì nhiều lý do không thể thực hiện nhiệm vụ ngoại vi, Misaque sẽ tôn trọng quyết định của họ và chuyển họ sang làm việc tại các bộ phận an toàn hơn như Bộ Hậu cần, Bộ Hỗ trợ Thông tin, v.v.\nNgười giữ bí mật có thể nghỉ hưu bằng cách trả lại chìa khóa, phong tồn hồ sơ và ký kết thỏa thuận bảo mật, nhưng cho đến nay rất ít người làm như vậy."
   },
   CollectionHall_49766_Title = {
     Text = "Người Giữ Gìn"
@@ -5245,7 +5586,7 @@ local Text_CollectionHall = readonly({
     Text = "Có thể mở khóa trong Hoạt động điều tra"
   },
   CollectionHall_51592_Title = {
-    Text = "<WhiteQuality:「tôn kính tự do」>"
+    Text = "<WhiteQuality:\"tôn kính tự do\">"
   },
   CollectionHall_51593_Desc = {
     Text = "Nó truyền đạt vô số bí mật nói ra một cách chủ động hoặc bị động."
@@ -5464,7 +5805,7 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_57601_Title = {Text = "Saya"},
   CollectionHall_57602_Desc = {
-    Text = "<Title:Giới thiệu>\nTrong những truyền thuyết cổ xưa, thế giới tồn tại hai con quái thú khổng lồ, mỗi con chiếm giữ một nơi sâu thẳm dưới đáy nước và phía đông Vườn Địa Đàng. \nHai con quái thú này chỉ có thể gặp nhau khi thời gian đến tận cùng, họ sẽ được dâng làm lễ vật cho Mẹ Sinh Mệnh Tiamat, để đổi lấy sự luân hồi của sức sống. \n\nLơ-tan chính là con 「thú」ẩn sau truyền thuyết. \nCô ấy là sản phẩm tự nhiên của hành tinh, khác với truyền thuyết, cô ấy vừa là hố sâu dưới đáy nước, vừa là linh hồn của Vườn Địa Đàng. \nCô ấy là sức mạnh hỗn loạn thuần khiết, là linh hồn tự do không bị trói buộc, là trật tự chưa được định nghĩa. \nPhá hủy và quy tắc là quyền năng mà thế giới ban cho cô ấy, hai bản năng hoàn toàn đối lập va chạm trong cơ thể Lơ-tan, để cân bằng sức mạnh đủ để xé nát cô ấy, cô ấy cần dùng chiến đấu để giải phóng dục vọng phá hủy. \nLơ-tan được hành tinh giao phó trách nhiệm bảo vệ lịch sử. 「Công việc」của cô ấy là tuân theo ý chí của hành tinh, quét sạch, trừng phạt những người ảnh hưởng đến vận mệnh của hành tinh, nhưng những người như vậy chỉ xuất hiện sau hàng nghìn năm. \nTrong vô tận, chờ đợi sứ mệnh giáng xuống, Lơ-tan khao khát sự xuất hiện của một đối thủ. \n\nVì vậy, cô ấy từng hướng ánh mắt về vị vua trẻ tuổi kia, thậm chí còn triệu hồi tai ương từ trên trời rơi xuống. \nTuy nhiên, mọi thứ đều không làm tổn hại đến ý chí chiến đấu mãnh liệt của cô ấy, chúng chỉ càng trở nên mạnh mẽ hơn khi cô ấy thức tỉnh."
+    Text = "<Title:Giới thiệu>\nTrong những truyền thuyết cổ xưa, thế giới tồn tại hai con quái thú khổng lồ, mỗi con chiếm giữ một nơi sâu thẳm dưới đáy nước và phía đông Vườn Địa Đàng. \nHai con quái thú này chỉ có thể gặp nhau khi thời gian đến tận cùng, họ sẽ được dâng làm lễ vật cho Mẹ Sinh Mệnh Tiamat, để đổi lấy sự luân hồi của sức sống. \n\nLơ-tan chính là con \"thú\"ẩn sau truyền thuyết. \nCô ấy là sản phẩm tự nhiên của hành tinh, khác với truyền thuyết, cô ấy vừa là hố sâu dưới đáy nước, vừa là linh hồn của Vườn Địa Đàng. \nCô ấy là sức mạnh hỗn loạn thuần khiết, là linh hồn tự do không bị trói buộc, là trật tự chưa được định nghĩa. \nPhá hủy và quy tắc là quyền năng mà thế giới ban cho cô ấy, hai bản năng hoàn toàn đối lập va chạm trong cơ thể Lơ-tan, để cân bằng sức mạnh đủ để xé nát cô ấy, cô ấy cần dùng chiến đấu để giải phóng dục vọng phá hủy. \nLơ-tan được hành tinh giao phó trách nhiệm bảo vệ lịch sử. \"Công việc\"của cô ấy là tuân theo ý chí của hành tinh, quét sạch, trừng phạt những người ảnh hưởng đến vận mệnh của hành tinh, nhưng những người như vậy chỉ xuất hiện sau hàng nghìn năm. \nTrong vô tận, chờ đợi sứ mệnh giáng xuống, Lơ-tan khao khát sự xuất hiện của một đối thủ. \n\nVì vậy, cô ấy từng hướng ánh mắt về vị vua trẻ tuổi kia, thậm chí còn triệu hồi tai ương từ trên trời rơi xuống. \nTuy nhiên, mọi thứ đều không làm tổn hại đến ý chí chiến đấu mãnh liệt của cô ấy, chúng chỉ càng trở nên mạnh mẽ hơn khi cô ấy thức tỉnh."
   },
   CollectionHall_57602_LockTip = {
     Text = "Được mở khóa sau khi thức tỉnh \"lơ-tan\""
@@ -5485,14 +5826,14 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_57604_Title = {Text = "Wanda"},
   CollectionHall_57605_Desc = {
-    Text = "<Title:Giới thiệu>\nChị gái sinh đôi yêu quý của Tinkert.\nNgay từ khi mới nở đã thể hiện \"thiên phú\" khác biệt, vì năng lực không thể kiểm soát, Pheinert chỉ có thể mãi cuộn mình trong \"tã lót\" mà không thể lớn lên.\nBị coi là cá thể sẽ mang đến bất hạnh cho tộc loài, vì vậy đã bị trục xuất khỏi không gian sinh sống ban đầu cùng với Tinkert.\n\nEm gái dựa vào sự bố thí của tầng lớp thượng lưu để đổi lấy dưỡng chất cần thiết cho cuộc sống, cô dành phần lớn vật tư để nuôi dưỡng Pheinert.\nSau một thảm họa nào đó, kiếm được duy nhất một tấm \"vé\", đã dỗ dành Pheinert lên chuyến hành trình rời khỏi hành tinh hoang vu.\nVào khoảnh khắc cất cánh, Pheinert đã thực hiện cuộc phản kháng đầu tiên, và cũng là lần cuối cùng:\nCô lấy việc rời khỏi tã lót, hấp thụ năng lượng sinh mệnh của tất cả mọi người làm điều kiện, ép buộc Tinkert phải rời đi…\nVì bản thân là \"có khiếm khuyết\", nên vô cùng tự ti.\n\nTừng một thời từ chối ăn uống, mong muốn bản thân sớm chết đói, để tránh trở thành gánh nặng cho Tinkert.\nLâu dần, hình thành thói quen xấu là kén ăn.\n\nThích những góc tối tăm. Thông thường phải đến những nơi như tầng hầm mới có thể tìm thấy Pheinert."
+    Text = "<Title:Giới thiệu>\nChị gái sinh đôi dấu yêu của tinkerer.\nNgay từ khi mới ấp nở đã bộc lộ \"thiên phú\" khác biệt, do năng lực mất khống chế của mình, Phiệt chỉ có thể mãi mãi cuộn mình trong \"tã lót\" mà không thể lớn lên.\nBị coi là cá thể sẽ mang lại bất hạnh cho tộc loại, vì vậy cùng với tinkerer bị trục xuất khỏi không gian sinh sống ban đầu.\n\nCô em gái dựa vào sự bố thí của giai cấp thượng lưu để đổi lấy dưỡng chất cần thiết cho cuộc sống, cô dành phần lớn vật tư để nuôi dưỡng Phiệt.\nSau khi một thảm họa xảy ra, cô đã kiếm được tấm \"vé máy bay\" duy nhất, dỗ dành Phiệt bước lên chuyến hành trình rời khỏi hành tinh hoang vu.\nVào thời khắc cất cánh, Phiệt đã thực hiện phản kháng đầu tiên và cũng là cuối cùng:\nCô lấy việc rời khỏi tã lót, hấp thụ năng lượng sinh mệnh của mọi người làm cái giá, uy hiếp tinkerer rời đi…\nVì bản thân \"khiếm khuyết\", nên vô cùng tự ti.\n\nTừng có một thời gian từ chối ăn uống, hy vọng mình chết đói sớm hơn để tránh trở thành gánh nặng của tinkerer.\nLâu dần, cô hình thành thói quen xấu là kén ăn.\n\nThích những góc tối tăm. Thường phải đến những nơi như tầng hầm mới có thể tìm thấy Phiệt."
   },
   CollectionHall_57605_LockTip = {
     Text = "Sẽ được mở khóa sau khi thức tỉnh \"Phiệt\""
   },
   CollectionHall_57605_Title = {Text = "Faint"},
   CollectionHall_57606_Desc = {
-    Text = "<Title:Giới thiệu>\nKatie Gura là một cô mồ côi được sinh ra ở vùng sa mạc, khi còn là một thiếu nữ, cô đã nhận nuôi nhiều trẻ em cùng hoàn cảnh đau thương như cô.\nĐể dẫn dắt những đứa trẻ này trong cuộc sống khó khăn trên thế giới, cô đã tạo dựng một lớp vỏ bề ngoài giả tạo để chống lại những tổn thương ác ý.\nNhiều người nhìn vào cô coi như một biểu tượng của sự tàn nhẫn và điên cuồng.\nDù ở bất kỳ cuộc xung đột nào, cô cũng sẽ với sự nhiệt huyết điên cuồng và những phương thức tàn nhẫn nhất để đáp lại những kẻ dám đứng trước họng súng của cô.\nTheo thời gian trôi qua, ngay cả những đứa trẻ còn đang bập bẹ cũng đã biết rằng, trên biển cát vô tận, có một tử thần màu hổ phách đang hiện hữu.\nTrong một cuộc đối đầu với N, cô không ngoài dự đoán đã thua trận đấu đó, và cũng mất đi tất cả.\nNhưng ngay cả N cũng không biết rằng, cô đã bị một vị nào đó trong các vì sao để ý.\nSau khi trải qua cái chết định mệnh, cô đã thừa kế sức mạnh của Ngài đó và sứ mệnh mà Ngài đã định ra cho mình.\nCơ thể của cô chứa đựng sự tồn tại trong các vì sao, cô đã có thể trở thành một phần trong số họ.\nNếu thời khắc cuối cùng không thể ngăn cản, Ngài sẽ ném bỏ tất cả, trở về cực thiên, trở thành bến cảng đầu tiên và cũng là cuối cùng."
+    Text = "<Title:Giới thiệu>\nKatie Gula là một đứa trẻ mồ côi sinh ra ở vùng sa mạc, khi còn là thiếu nữ, cô đã thu nhận nhiều đứa trẻ địa phương cũng có số phận bi thảm tương tự.\nĐể dẫn dắt những đứa trẻ này vùng vẫy sinh tồn trên thế giới, cô đã dày công tạo dựng một lớp vỏ bọc giả tạo để chống lại sự xâm hại của ác ý.\nTrong mắt nhiều người, cô chính là hiện thân của sự tàn nhẫn và điên cuồng.\nBất kể là cuộc xung đột nào, cô đều dùng sự nhiệt huyết điên cuồng nhất và thủ đoạn tàn nhẫn nhất để đáp trả những kẻ địch dám đứng trước họng súng của cô.\nTheo thời gian trôi qua, ngay cả những đứa trẻ bi bô tập nói tại địa phương cũng biết rằng trên biển cát vô tận, có một vị tử thần màu hổ phách tồn tại.\nTrong một cuộc chạm trán với N, cô đã thua trò chơi đó đúng như dự đoán, và cũng vì thế mà mất đi tất cả.\nNhưng ngay cả N cũng không biết, cô từ lâu đã nhận được sự dõi theo của một đấng trong Quần Tinh.\nSau khi trải qua cái chết đã được định đoạt, cô kế thừa sức mạnh của Ngài đúng như hẹn ước, cũng như sứ mệnh mà Ngài đã đặt ra cho mình.\nTrong cơ thể cô ẩn chứa sự tồn tại trong Quần Tinh, cô vốn dĩ đã có thể trở thành một thành viên trong số Họ.\nNếu thời khắc cuối cùng đó đến là điều định mệnh không thể ngăn cản, Ngài sẽ vứt bỏ tất cả, trở về với cõi cực thiên, trở thành bến đỗ đầu tiên và cũng là cuối cùng."
   },
   CollectionHall_57606_LockTip = {
     Text = "Thực hiện vượt ải kẻ lang thang \"Ngày cực thịnh không tàn\" mở khóa sau"
@@ -5590,7 +5931,7 @@ local Text_CollectionHall = readonly({
     Text = "Người lạ"
   },
   CollectionHall_57621_Desc = {
-    Text = "<Title:Giới thiệu>\nĐiều tra viên kỳ cựu của Misaque, được những Người Giữ Gìn tôn trọng gọi là 「đàn anh」.\nTừng sợ ra ngoài vì một số lý do không thể nói rõ, vừa học tại trường vừa kiêm nhiệm công việc tình báo.\nSau khi người bạn thân qua đời, đã thay đổi phong cách sống trước đây và chuyển sang tiền tuyến, để tưởng nhớ bạn, anh ấy quyết định tiếp tục công việc mà người bạn đã từng làm.\nLuôn mang theo bên mình một chiếc chìa khóa bạc bị vỡ, khó khăn duy trì những ký ức đang dần phai nhạt."
+    Text = "<Title:Giới thiệu>\nĐiều tra viên kỳ cựu của Misaque, được những Người Giữ Gìn tôn trọng gọi là \"đàn anh\".\nTừng sợ ra ngoài vì một số lý do không thể nói rõ, vừa học tại trường vừa kiêm nhiệm công việc tình báo.\nSau khi người bạn thân qua đời, đã thay đổi phong cách sống trước đây và chuyển sang tiền tuyến, để tưởng nhớ bạn, anh ấy quyết định tiếp tục công việc mà người bạn đã từng làm.\nLuôn mang theo bên mình một chiếc chìa khóa bạc bị vỡ, khó khăn duy trì những ký ức đang dần phai nhạt."
   },
   CollectionHall_57621_LockTip = {
     Text = "Hoàn thành phần mở đầu để mở khóa"
@@ -5794,7 +6135,7 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_57650_Title = {Text = "Leigh"},
   CollectionHall_57651_Desc = {
-    Text = "<Title:Giới thiệu>\nCông nhân dệt may đến từ khu đông Lentiennam.\nBị nhiễm \"rỗng rỗng\", cô bị Hiệp hội Điêu khắc gia bắt cóc và biến thành bình tượng nến.\n「24」vừa là mã thí nghiệm, vừa là số lượng nhân cách ban đầu được chẩn đoán.\nKhi tác giả đang ghi lại nội dung này, số lượng nhân cách của cô vẫn không ngừng tăng lên.\nCho thời gian trôi qua, vương quốc của những 「24」chắc chắn sẽ trở nên phồn thịnh và hùng vĩ."
+    Text = "<Title:Giới thiệu>\nCông nhân dệt may đến từ khu đông Lentiennam.\nBị nhiễm \"rỗng rỗng\", cô bị Hiệp hội Điêu khắc gia bắt cóc và biến thành bình tượng nến.\n\"24\"vừa là mã thí nghiệm, vừa là số lượng nhân cách ban đầu được chẩn đoán.\nKhi tác giả đang ghi lại nội dung này, số lượng nhân cách của cô vẫn không ngừng tăng lên.\nCho thời gian trôi qua, vương quốc của những \"24\"chắc chắn sẽ trở nên phồn thịnh và hùng vĩ."
   },
   CollectionHall_57651_LockTip = {
     Text = "Mở khóa sau khi hoàn thành Đặc vụ ghi chép \"Sự bình yên bị chia cắt\""
@@ -6116,7 +6457,7 @@ local Text_CollectionHall = readonly({
     Text = "Những người tiên phong mở đường, những người kế thừa tiếp tục tìm kiếm. Ánh sáng của đồng hồ bạc tâm không bao giờ phai nhạt, sự khám phá của người Misaque cũng sẽ không dừng lại."
   },
   CollectionHall_71015_Title = {
-    Text = "Đường tìm kiếm truyền thống"
+    Text = "Con đường truy cầu di sản"
   },
   CollectionHall_71016_Desc = {
     Text = "Trước khi những ngày cuối cùng đến gần, tại Lentiennam chưa bị lãng quên, hãy mở màn chương đầu tiên mang tên \"Khắc ghi\"."
@@ -6128,7 +6469,7 @@ local Text_CollectionHall = readonly({
     Text = "Nước đen dính đặc xâm nhập và làm mờ nhận thức hiện thực, dòng chảy thời gian cuộn trôi, nơi câu chuyện chảy qua, ký ức và sự tồn tại hóa thành hư vô."
   },
   CollectionHall_71017_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71017_Title = {
     Text = "Vùng đất bị đại thủy triều đen nuốt chửng"
@@ -6137,7 +6478,7 @@ local Text_CollectionHall = readonly({
     Text = "Bí mật và chân lý rải rác như sao trên trời, truyền cảm hứng cho học sinh Misaque khám phá từng bước một."
   },
   CollectionHall_71018_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71018_Title = {
     Text = "Hành trình thám hiểm xa xôi"
@@ -6146,7 +6487,7 @@ local Text_CollectionHall = readonly({
     Text = "Dũng giả thắng khi gặp nhau trên đường hẹp."
   },
   CollectionHall_71019_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71019_Title = {
     Text = "Gặp nhau trên đường hẹp"
@@ -6155,7 +6496,7 @@ local Text_CollectionHall = readonly({
     Text = "Là Người Giữ Gìn trăm năm có một của Misaque, nhiệm vụ của bạn không phải là dạy học cho trẻ em ở khu Đông trên phố."
   },
   CollectionHall_71020_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71020_Title = {
     Text = "Xung đột đường phố"
@@ -6164,7 +6505,7 @@ local Text_CollectionHall = readonly({
     Text = "Những điều tra viên của Misaque không phải là những người duy nhất bị mắc kẹt trong làn sương mù dày đặc."
   },
   CollectionHall_71021_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 1-15 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\""
   },
   CollectionHall_71021_Title = {
     Text = "Chuyến đi trong sương mù và bóng tối giam cầm"
@@ -6173,7 +6514,7 @@ local Text_CollectionHall = readonly({
     Text = "Sa vào xung đột, sa vào điên cuồng. Hãy để linh hồn bồn chồn trút ra những tiếng kêu bi thảm cuồng nhiệt."
   },
   CollectionHall_71022_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71022_Title = {
     Text = "Cuồng Bạo Phi Thân"
@@ -6182,7 +6523,7 @@ local Text_CollectionHall = readonly({
     Text = "Tiến gần, tiến gần, tiến gần."
   },
   CollectionHall_71023_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71023_Title = {
     Text = "Ép buộc đe dọa"
@@ -6191,7 +6532,7 @@ local Text_CollectionHall = readonly({
     Text = "Đây là sự phát tiết, là sự giải phóng, là tiếng gầm chiến đấu hung bạo, là con thú dữ bị giam hãm trong cơn điên loạn."
   },
   CollectionHall_71024_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71024_Title = {
     Text = "Tấn công cuồng nộ"
@@ -6200,7 +6541,7 @@ local Text_CollectionHall = readonly({
     Text = "Hãy kiên trì thêm một phút trong hoàn cảnh khó khăn, giây tiếp theo sẽ là chiến thắng của bạn."
   },
   CollectionHall_71025_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71025_Title = {
     Text = "Ý chí bền bỉ"
@@ -6209,7 +6550,7 @@ local Text_CollectionHall = readonly({
     Text = "Sương mù ở Lentiennam đặc quánh và quanh năm không tan."
   },
   CollectionHall_71026_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71026_Title = {
     Text = "Trận chiến sương đêm"
@@ -6224,16 +6565,16 @@ local Text_CollectionHall = readonly({
     Text = "Quy tắc của bảo tàng sáp có ba điều: thứ nhất, không được chạm vào bình tượng nến; thứ hai, không được mở màn che trên bình tượng nến; thứ ba, không được để máu rơi vào bảo tàng sáp. Đừng bao giờ vi phạm chúng nhé."
   },
   CollectionHall_71028_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71028_Title = {
-    Text = "Bảo tàng Bình tượng nến của Kinh dị"
+    Text = "Nhà tượng sáp ma quái"
   },
   CollectionHall_71029_Desc = {
     Text = "Trong đêm mộng ảo, sự tồn tại từ vạn cổ thức tỉnh, hơi thở của Ngài lan tỏa, một luồng khí nhẹ cũng đủ để chấn động mặt đất."
   },
   CollectionHall_71029_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71029_Title = {
     Text = "Đêm huyền ảo của sự vĩnh cửu tăm tối"
@@ -6242,7 +6583,7 @@ local Text_CollectionHall = readonly({
     Text = "Khi bốn bề dần tối tăm, lý trí lặng lẽ làm mờ ánh sáng, ngọn nến hy vọng lay động sắp tắt, tôi lang thang trong cô đơn và bối rối."
   },
   CollectionHall_71030_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71030_Title = {
     Text = "Phòng tối u ám"
@@ -6251,7 +6592,7 @@ local Text_CollectionHall = readonly({
     Text = "Đồ vật ẩn náu trong bóng tối, với ánh nhìn lấp lánh màu ngọc lục bảo."
   },
   CollectionHall_71031_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71031_Title = {
     Text = "Phục kích bóng ma"
@@ -6260,7 +6601,7 @@ local Text_CollectionHall = readonly({
     Text = "Giữ bình tĩnh, giữ cảnh giác, giữ suy nghĩ."
   },
   CollectionHall_71032_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71032_Title = {
     Text = "Lạnh lùng suy xét kỹ lưỡng"
@@ -6269,7 +6610,7 @@ local Text_CollectionHall = readonly({
     Text = "Thép là xương sống của công nghiệp, hơi nước là hơi thở của khoa học công nghệ. Hơi nước không bao giờ cạn kiệt và cháy bỏng trong phổi của thời đại."
   },
   CollectionHall_71033_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71033_Title = {
     Text = "Không gian hơi nước"
@@ -6278,7 +6619,7 @@ local Text_CollectionHall = readonly({
     Text = "Trong đêm vốn vô cùng tĩnh lặng, lắng nghe tiếng gầm của thép."
   },
   CollectionHall_71034_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71034_Title = {
     Text = "Sắt thép rung động"
@@ -6287,7 +6628,7 @@ local Text_CollectionHall = readonly({
     Text = "Dòng sao chảy, đêm rộng vô tận. Vũ trụ bao la vọng âm, dòng ảo cuồn cuộn."
   },
   CollectionHall_71035_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71035_Title = {
     Text = "Hào dạ tinh hà"
@@ -6296,7 +6637,7 @@ local Text_CollectionHall = readonly({
     Text = "Sao Tử Diệu đang tỏa sáng ngay trên đầu bạn."
   },
   CollectionHall_71036_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71036_Title = {
     Text = "Điềm gở"
@@ -6305,7 +6646,7 @@ local Text_CollectionHall = readonly({
     Text = "Trước khi khởi hành, các học giả đã gửi gắm tương lai xa xôi vào trong Điện Chìa Khóa. Sự giác ngộ thuần khiết, đón lấy đợt sóng tử thần."
   },
   CollectionHall_71037_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71037_Title = {
     Text = "Lòng quyết tâm hy sinh"
@@ -6314,7 +6655,7 @@ local Text_CollectionHall = readonly({
     Text = "Búp bê nắm tay nhau. Cùng nhau nhảy múa, họ là bạn tốt."
   },
   CollectionHall_71038_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 1-15 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\""
   },
   CollectionHall_71038_Title = {
     Text = "Vũ điệu của búp bê"
@@ -6323,7 +6664,7 @@ local Text_CollectionHall = readonly({
     Text = "Cô ấy rất thích mở cửa sổ trên tháp chuông, cùng với bạn bè ngắm nhìn ánh trăng dịu nhẹ và trong trẻo."
   },
   CollectionHall_71039_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 1-15 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\""
   },
   CollectionHall_71039_Title = {
     Text = "Mặt trăng trong làn sương mỏng"
@@ -6332,7 +6673,7 @@ local Text_CollectionHall = readonly({
     Text = "Ông Charlie có một con mèo vằn mà ông yêu quý vô cùng."
   },
   CollectionHall_71040_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 1-15 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\""
   },
   CollectionHall_71040_Title = {
     Text = "Chú Charlie và con mèo vằn dễ thương của chú"
@@ -6341,7 +6682,7 @@ local Text_CollectionHall = readonly({
     Text = "Trốn thoát khỏi bàn mổ, trốn thoát khỏi nhà thương nghèo có thể không? Trốn thoát khỏi sương mù dày đặc, lại trốn thoát khỏi khu đông nghèo khó có thể không? Những đứa trẻ không có đường để trốn."
   },
   CollectionHall_71041_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 1-8 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\" ở độ khó Khó khăn"
   },
   CollectionHall_71041_Title = {
     Text = "Sự trốn chạy đầy ngây thơ"
@@ -6350,7 +6691,7 @@ local Text_CollectionHall = readonly({
     Text = "Sương ngày càng dày đặc. Ôi, sương mù ngột ngạt đến khó thở."
   },
   CollectionHall_71042_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 1-15 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\""
   },
   CollectionHall_71042_Title = {
     Text = "Sương mù dày đặc"
@@ -6359,7 +6700,7 @@ local Text_CollectionHall = readonly({
     Text = "Từ đó trở đi, đôi mắt của cô chỉ có thể nhìn lên bầu trời, tâm sự của cô chỉ có thể chia sẻ với mặt trăng."
   },
   CollectionHall_71043_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 1-15 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\""
   },
   CollectionHall_71043_Title = {
     Text = "Nỗi lòng của Ai Jī Sī"
@@ -6368,7 +6709,7 @@ local Text_CollectionHall = readonly({
     Text = "Vào nửa đêm tại viện tế bần, trong màn sương mù đột ngột dày đặc, những bóng đen rình rập mở đôi mắt màu đỏ tươi."
   },
   CollectionHall_71044_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 1-15 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\""
   },
   CollectionHall_71044_Title = {
     Text = "Khoảnh khắc sương mù"
@@ -6377,7 +6718,7 @@ local Text_CollectionHall = readonly({
     Text = "Giấy vẽ hình con bướm màu vàng, mép giấy nhăn nheo được người ta với sự chăm sóc ép phẳng và gấp gọn, thậm chí còn mang theo hương thơm ngọt ngào của kẹo."
   },
   CollectionHall_71045_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 1-8 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\" ở độ khó Khó khăn"
   },
   CollectionHall_71045_Title = {
     Text = "Giấy kẹo nhẹ nhàng rơi xuống"
@@ -6386,7 +6727,7 @@ local Text_CollectionHall = readonly({
     Text = "Chim kỳ quặc và nặng nề phá tung mái nhà chuông, rơi xuống đất trước khi bay về phía mặt trời xa xôi."
   },
   CollectionHall_71046_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 1-8 mở khóa"
+    Text = "Hoàn thành chương 1 của điều tra hành động \"Bí mật khu Đông\" ở độ khó Khó khăn"
   },
   CollectionHall_71046_Title = {
     Text = "Chim trên tháp chuông"
@@ -6395,7 +6736,7 @@ local Text_CollectionHall = readonly({
     Text = "Chúng cuồng vũ, chúng ca hát, chúng khát thịt máu, và đã sống lại."
   },
   CollectionHall_71047_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 2-11 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\" ở độ khó Khó khăn"
   },
   CollectionHall_71047_Title = {
     Text = "Biến dạng và tan chảy"
@@ -6404,7 +6745,7 @@ local Text_CollectionHall = readonly({
     Text = "Quyết tâm lớn đựng trong thân thể nhỏ bé. Chạy về phía trước đi, mang theo tự do và hy vọng của cô ấy."
   },
   CollectionHall_71048_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 2-11 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\" ở độ khó Khó khăn"
   },
   CollectionHall_71048_Title = {
     Text = "Courage của chuột"
@@ -6413,7 +6754,7 @@ local Text_CollectionHall = readonly({
     Text = "Chúng có làn da mịn màng, mắt linh hoạt và nụ cười tươi. Chào mừng, chào mừng bạn mới."
   },
   CollectionHall_71049_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71049_Title = {
     Text = "Đêm tại bình tượng nến"
@@ -6422,7 +6763,7 @@ local Text_CollectionHall = readonly({
     Text = "Việc tượng nến di chuyển thỉnh thoảng là hiện tượng bình thường trong bảo tàng. Nếu nghe thấy tiếng bước chân, hãy quay đầu lại ngay. Nếu cảm thấy có người đứng sát sau lưng, tuyệt đối đừng quay đầu lại."
   },
   CollectionHall_71050_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71050_Title = {
     Text = "Khuôn mặt cứng đờ"
@@ -6431,7 +6772,7 @@ local Text_CollectionHall = readonly({
     Text = "Ngọn nến lách tách, roi da rít lên, chào mừng bạn đến với bữa tiệc của Pandia, hãy theo nhịp trống của trò chơi và đón nhận những phần thưởng ngọt ngào."
   },
   CollectionHall_71051_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71051_Title = {
     Text = "Trò chơi ngọt ngào"
@@ -6440,7 +6781,7 @@ local Text_CollectionHall = readonly({
     Text = "Đừng cử động, để tôi vẽ cho bạn nụ cười đẹp nhất."
   },
   CollectionHall_71052_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71052_Title = {
     Text = "Nghệ nhân tạo tượng"
@@ -6449,14 +6790,14 @@ local Text_CollectionHall = readonly({
     Text = "Gian hàng trống rỗng, chúng đang mong chờ sự xuất hiện của bạn."
   },
   CollectionHall_71053_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 2-11 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\" ở độ khó Khó khăn"
   },
   CollectionHall_71053_Title = {Text = "Khi rót"},
   CollectionHall_71054_Desc = {
     Text = "Họ từng là người hầu, dân thường, thậm chí quý tộc. Quá khứ họ không quen biết nhau, nhưng giờ đây họ nắm tay nhau, cùng nhau diễn xuất hài kịch vui vẻ."
   },
   CollectionHall_71054_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71054_Title = {
     Text = "Đóng vai theo tình huống"
@@ -6465,7 +6806,7 @@ local Text_CollectionHall = readonly({
     Text = "Từ trong bình tượng nến bước ra một cô gái xinh đẹp, một cô gái đầy sợ hãi, một cô gái nhút nhát và một cô gái điên rồ. Xin đừng hiểu lầm, họ đều là cùng một người."
   },
   CollectionHall_71055_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71055_Title = {Text = "Cô 24"},
   CollectionHall_71056_Desc = {
@@ -6481,7 +6822,7 @@ local Text_CollectionHall = readonly({
     Text = "Cuộc đột kích của Ngài nhanh như lửa dữ, lưỡi kiếm của Ngài sắc bén không thể cản phá."
   },
   CollectionHall_71057_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71057_Title = {
     Text = "Tấn công tốc độ"
@@ -6580,7 +6921,7 @@ local Text_CollectionHall = readonly({
     Text = "Bố cục giữa dòng chảy mệnh lệnh, giành chiến thắng trong khoảnh khắc quyết định."
   },
   CollectionHall_71068_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71068_Title = {
     Text = "Giờ đấu trí"
@@ -6589,7 +6930,7 @@ local Text_CollectionHall = readonly({
     Text = "Dòng điện từ từ bên ngoài, làm nhiễu loạn suy nghĩ của pha hiện tại."
   },
   CollectionHall_71069_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71069_Title = {
     Text = "Dòng từ trường pha"
@@ -6598,7 +6939,7 @@ local Text_CollectionHall = readonly({
     Text = "Hàng hóa dồi dào, hy vọng quý khách sẽ chọn."
   },
   CollectionHall_71070_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71070_Title = {
     Text = "Một khoảnh khắc thư thái"
@@ -6607,7 +6948,7 @@ local Text_CollectionHall = readonly({
     Text = "Hố đen không đáy há miệng sắc bén, trong khoảnh khắc một ánh nhìn chăm chú, đã nuốt chửng lý trí của những kẻ tìm kiếm."
   },
   CollectionHall_71071_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71071_Title = {
     Text = "Nỗi sợ hãi sâu sắc"
@@ -6616,7 +6957,7 @@ local Text_CollectionHall = readonly({
     Text = "Đây là thế giới không có ánh sáng được xây dựng bằng những đường thẳng đứng, những người thám hiểm kiên trì dùng các dụng cụ chính xác đẩy nước tối đen, nhìn vào hình bóng mờ ảo trong cánh cửa."
   },
   CollectionHall_71072_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71072_Title = {
     Text = "Bóng tối mờ ảo"
@@ -6625,7 +6966,7 @@ local Text_CollectionHall = readonly({
     Text = "Giấc mơ thái cổ run rẩy, co giật, và sụp đổ vì ý chí chiến đấu của người đến thăm."
   },
   CollectionHall_71073_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71073_Title = {
     Text = "Ảo mộng sụp đổ"
@@ -6634,7 +6975,7 @@ local Text_CollectionHall = readonly({
     Text = "Giấc mơ là phương tiện của thực tại, giấc mơ dài của Ngài là đường dẫn Misaque tìm hiểu bí mật của thế giới. \nTừ đó lẻn vào giấc mơ ảo do nghi lễ tạo ra, khám phá những bí ẩn trong giấc mơ sâu thẳm."
   },
   CollectionHall_71074_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71074_Title = {
     Text = "Đột nhập vào giấc mộng sâu"
@@ -6643,7 +6984,7 @@ local Text_CollectionHall = readonly({
     Text = "Đèn pha của điều tra viên Misaque không thể xuyên qua khói bụi của vùng rỗng rỗng, nhưng con đường khám phá và thu thập sẽ không dừng lại ở đây. \n Đó là tia hy vọng cuối cùng của nhân loại, kể từ khi hiện tượng rỗng rỗng xuất hiện."
   },
   CollectionHall_71075_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71075_Title = {
     Text = "Tro tàn và khói bụi"
@@ -6652,7 +6993,7 @@ local Text_CollectionHall = readonly({
     Text = "Những nỗ lực bền bỉ của con người, lưu chuyển giữa dụng cụ ren chính xác và ngọn đèn cồn cháy đều."
   },
   CollectionHall_71076_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71076_Title = {
     Text = "Đường khám phá"
@@ -6670,7 +7011,7 @@ local Text_CollectionHall = readonly({
     Text = "Trong ánh bình minh mờ ảo, ngôi sao mới lóe sáng, mừng chiến thắng quý giá vừa đạt được."
   },
   CollectionHall_71078_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 2-16 mở khóa"
+    Text = "Hoàn thành chương 2 của điều tra hành động \"Nhân danh những pho tượng sáp\""
   },
   CollectionHall_71078_Title = {
     Text = "Sao mới dần lên"
@@ -6793,7 +7134,7 @@ local Text_CollectionHall = readonly({
     Text = "Trở lại vực thẳm"
   },
   CollectionHall_71092_Desc = {
-    Text = "Cô ấy chưa bao giờ giỏi nói ra những cảm xúc này."
+    Text = "Cô ấy chưa bao giờ giỏi việc nói ra những tình cảm này."
   },
   CollectionHall_71092_LockTip = {
     Text = "Hoàn thành duy thức tiềm hành \"một bước xa\""
@@ -6899,7 +7240,7 @@ local Text_CollectionHall = readonly({
     Text = "Chúng ta đã cởi mũ, dành sự tiếc thương sâu sắc và tôn trọng đến những người đã khuất, dũng cảm, vĩ đại và cả những người nhỏ bé, những người bạn của chúng ta."
   },
   CollectionHall_89341_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 2-18"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   CollectionHall_89341_Title = {
     Text = "Lặng im tưởng niệm"
@@ -6908,7 +7249,7 @@ local Text_CollectionHall = readonly({
     Text = "Kiên nhẫn, thận trọng, đừng để ánh sáng đa sắc làm mờ mắt."
   },
   CollectionHall_89342_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 5-15 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   CollectionHall_89342_Title = {
     Text = "Bức màn ánh sáng kỳ lạ"
@@ -6926,7 +7267,7 @@ local Text_CollectionHall = readonly({
     Text = "Đĩa hát vinyl kéo căng vào cổ họng dính, phát ra những tiếng rên rỉ không cam lòng."
   },
   CollectionHall_89344_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 1-14"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\""
   },
   CollectionHall_89344_Title = {
     Text = "Đĩa nhạc bi thảm"
@@ -6944,7 +7285,7 @@ local Text_CollectionHall = readonly({
     Text = "Xích xóa bỏ con quái vật đã bị phá vỡ, thợ săn không thể bị giết, không thể trốn thoát, đã đến."
   },
   CollectionHall_89346_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 4-16 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\""
   },
   CollectionHall_89346_Title = {
     Text = "Xé rách chiều không gian mà đến"
@@ -6962,7 +7303,7 @@ local Text_CollectionHall = readonly({
     Text = "Xinh đẹp! Phú quý! Tổ quốc lý tưởng Lemuria!  \nMạnh mẽ! Kiên cường! Thần vương bảo vệ Lemuria!  \nVĩ đại! Vĩ đại! Quốc gia vĩnh cửu Lemuria!"
   },
   CollectionHall_89348_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 5-10 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\" ở độ khó Khó khăn"
   },
   CollectionHall_89348_Title = {
     Text = "Vương quốc vĩnh hằng"
@@ -6971,7 +7312,7 @@ local Text_CollectionHall = readonly({
     Text = "Bỏ rơi và phản bội là cơm bữa của kẻ quyền cao chức trọng, đừng để lưng mình lộ ra với họ, tránh trở thành ánh sáng và nhiệt cuối cùng."
   },
   CollectionHall_89349_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 3-10 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\" ở độ khó Khó khăn"
   },
   CollectionHall_89349_Title = {
     Text = "Kẻ bị bỏ rơi"
@@ -6989,7 +7330,7 @@ local Text_CollectionHall = readonly({
     Text = "Bạn nghe thấy ai đó đang nhẹ nhàng thì thầm bên tai, âm thanh thì thào từ môi và răng như tiếng sột soạt.\nBạn lắng nghe kỹ, cố gắng phân biệt những từ vựng mơ hồ, cho đến khi âm thanh sột soạt tương tự vang lên trong hộp sọ bên trong màng nhĩ, bạn mới nhận ra, đó là âm thanh của hàng triệu cánh của côn trùng đang đồng loạt rung động — xào xạc, xào xạc, về nhà, về nhà."
   },
   CollectionHall_89351_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 2-18"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   CollectionHall_89351_Title = {
     Text = "Triệu triệu tiếng côn trùng kêu"
@@ -6998,7 +7339,7 @@ local Text_CollectionHall = readonly({
     Text = "Trong những khoảnh khắc quyết định của cuộc đời, dường như luôn có những hạt mưa bụi bặm đi cùng.\nChào tạm biệt những hồi ức trong cơn mưa bụi đó, hãy giữ chặt những rượu đắng đã được chưng cất kỹ càng, nắm chặt chìa khóa bạc trong tay, bắt đầu hành trình mới.\nMong rằng chìa khóa bạc dẫn dắt chúng ta."
   },
   CollectionHall_89352_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn Chương Sao 1-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\" ở độ khó khó khăn"
   },
   CollectionHall_89352_Title = {
     Text = "Tạm biệt Feifei"
@@ -7025,7 +7366,7 @@ local Text_CollectionHall = readonly({
     Text = "Khi không biết phải trả lời thế nào, chỉ cần làm dễ thương là được, hehe~"
   },
   CollectionHall_89355_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89355_Title = {Text = "Hê hê~"},
   CollectionHall_89356_Desc = {
@@ -7041,7 +7382,7 @@ local Text_CollectionHall = readonly({
     Text = "Bông hoa trắng tinh khiết nở rộ trong vực thẳm, chắn ngang trước mặt mọi người.\n \"Dù là vậy, bà ấy cũng là mẹ duy nhất của tôi.\"\n \"Trả mẹ tôi —— lại cho tôi!\""
   },
   CollectionHall_89357_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 4-12 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\" ở độ khó Khó khăn"
   },
   CollectionHall_89357_Title = {
     Text = "Sự nở rộ bi thảm"
@@ -7059,7 +7400,7 @@ local Text_CollectionHall = readonly({
     Text = "Cô gái mặc áo mỏng đi trên tuyết, khao khát một vòng tay ấm áp."
   },
   CollectionHall_89359_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89359_Title = {
     Text = "Cô gái trong tuyết"
@@ -7068,7 +7409,7 @@ local Text_CollectionHall = readonly({
     Text = "Cư dân nhiệt tình hòa mình cùng khách mời."
   },
   CollectionHall_89360_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89360_Title = {
     Text = "\"Người dân hiếu khách\""
@@ -7077,7 +7418,7 @@ local Text_CollectionHall = readonly({
     Text = "Trời đã ban cho chúng ta Tôn mẫu quý giá, để đưa chúng ta đến vương quốc của Ngài.\nTôn vinh \"Chúa của chúng tôi\"!"
   },
   CollectionHall_89361_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 5-15 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   CollectionHall_89361_Title = {
     Text = "Mẫu Thần Tôn"
@@ -7104,7 +7445,7 @@ local Text_CollectionHall = readonly({
     Text = "Một chiếc thuyền ra khơi, sẽ đưa mọi người đến đâu nhỉ? \nNữ thần thuần khiết, đang ngồi trên cột buồm cao hát. \nTham lam, cuồng vọng, đấu tranh và phản bội, nàng không hề để tâm, nàng không hát về sự lật đổ của số phận, nàng chỉ hát về sự trở về của vị thuyền trưởng già"
   },
   CollectionHall_89364_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 5-15 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   CollectionHall_89364_Title = {
     Text = "Tàu ma ở cảng sâu"
@@ -7113,7 +7454,7 @@ local Text_CollectionHall = readonly({
     Text = "Cứu tôi với… ai cũng được… cứu tôi với…"
   },
   CollectionHall_89365_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 3-10 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\" ở độ khó Khó khăn"
   },
   CollectionHall_89365_Title = {
     Text = "Đứa trẻ không nhà"
@@ -7131,7 +7472,7 @@ local Text_CollectionHall = readonly({
     Text = "Thủy triều dâng lên, tiếng rít vang vọng, những kỷ niệm đau đớn ùa về, xé nát tinh thần cô gái. Nước mắt đen chảy từ khóe mắt, là tiếng kêu cứu im lặng của cô."
   },
   CollectionHall_89367_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 3-10 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\" ở độ khó Khó khăn"
   },
   CollectionHall_89367_Title = {
     Text = "Ký ức đau khổ"
@@ -7140,7 +7481,7 @@ local Text_CollectionHall = readonly({
     Text = "Dù cô ấy viết thế nào, cũng chỉ có thể để lại những vết tích màu đen trong nhật ký."
   },
   CollectionHall_89368_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 4-16 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\""
   },
   CollectionHall_89368_Title = {
     Text = "Xô chưa rơi"
@@ -7149,7 +7490,7 @@ local Text_CollectionHall = readonly({
     Text = "Ánh trăng đổ xuống từ bầu trời đêm, những con sóng thì thầm những lời vĩnh cửu, những chiếc thuyền vĩ đại lốm đốm từ từ tiến lên.\nBạn đứng trên boong tàu mù sương, tự mình dệt nên một khúc nhạc đêm sâu sắc."
   },
   CollectionHall_89369_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 5-15 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   CollectionHall_89369_Title = {
     Text = "Hải trình xa"
@@ -7158,7 +7499,7 @@ local Text_CollectionHall = readonly({
     Text = "Đó là những bia mộ sống, mỗi vỏ trứng đều khắc ghi bia mộ của họ.\nHọ đầy hy vọng, kính cẩn bước vào ngôi mộ kề bên."
   },
   CollectionHall_89370_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 2-18"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   CollectionHall_89370_Title = {
     Text = "Bia mộ dính"
@@ -7167,7 +7508,7 @@ local Text_CollectionHall = readonly({
     Text = "Hương thơm nhẹ nhàng, hàng hóa phong phú, nhưng có mấy ai có thể trả giá cho cái giá của Bà Nước Tiên?"
   },
   CollectionHall_89371_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89371_Title = {
     Text = "Nhà nhỏ của nàng tiên nước"
@@ -7176,7 +7517,7 @@ local Text_CollectionHall = readonly({
     Text = "Đôi tay ấm áp nhẹ nhàng vuốt ve đầu cô gái, xoa dịu trái tim bất an đó."
   },
   CollectionHall_89372_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89372_Title = {
     Text = "Đừng lo lắng, có tôi ở đây"
@@ -7185,7 +7526,7 @@ local Text_CollectionHall = readonly({
     Text = "Thời gian đang gào thét, thời gian đang gầm thét, thời gian đang truy đuổi những kẻ ba lần trở thành con mồi. Đừng cố gắng chạy trốn, vì kết quả đã được định sẵn."
   },
   CollectionHall_89373_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 4-12 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\" ở độ khó Khó khăn"
   },
   CollectionHall_89373_Title = {
     Text = "Quái vật của nhân quả"
@@ -7203,7 +7544,7 @@ local Text_CollectionHall = readonly({
     Text = "Khi quan điểm và ý chí va chạm, con người thường chỉ tin tưởng vào quy tắc của riêng mình.\nĐối với hầu hết mọi người, điều mà họ tin tưởng chính là công lý duy nhất."
   },
   CollectionHall_89375_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 4-16 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\""
   },
   CollectionHall_89375_Title = {
     Text = "Justice đối lập"
@@ -7212,7 +7553,7 @@ local Text_CollectionHall = readonly({
     Text = "Gặp nhau quá sớm, sự thật đến quá muộn, linh hồn bị xé nát bởi thực tại khắc nghiệt, đang dần hồi phục trong đôi tay non nớt.\nHai người đuổi theo nhau qua gió tuyết, cuối cùng cùng nhau khóc trong khe hẹp vượt thời gian."
   },
   CollectionHall_89376_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 4-16 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\""
   },
   CollectionHall_89376_Title = {
     Text = "Cuộc gặp gỡ không ngờ"
@@ -7221,7 +7562,7 @@ local Text_CollectionHall = readonly({
     Text = "Với tư cách là một quý cô, đương nhiên phải giữ gìn vẻ ngoài thanh lịch mọi lúc mọi nơi! \nĐương nhiên, ý tôi là, bất cứ việc gì quý cô làm, việc đó đều là thanh lịch!"
   },
   CollectionHall_89377_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 5-15 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   CollectionHall_89377_Title = {
     Text = "Quý cô của vực biển"
@@ -7230,7 +7571,7 @@ local Text_CollectionHall = readonly({
     Text = "Ngọn lửa ấm áp chào đón mọi vị khách. Nhưng xin lưu ý, đêm có chó dữ, hãy đừng ra ngoài."
   },
   CollectionHall_89378_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89378_Title = {
     Text = "Thị trấn trong đêm tuyết"
@@ -7239,7 +7580,7 @@ local Text_CollectionHall = readonly({
     Text = "Sau cánh cửa mà cả thời gian cũng bị giam giữ, là sự lựa chọn cuối cùng của một người mẹ để bảo vệ cô con gái yêu quý của mình. \n \"Tôi yêu bạn, Lily.\""
   },
   CollectionHall_89379_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 4-12 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\" ở độ khó Khó khăn"
   },
   CollectionHall_89379_Title = {
     Text = "Cái ngục vĩnh hằng"
@@ -7248,7 +7589,7 @@ local Text_CollectionHall = readonly({
     Text = "Săn đuổi, chạy trốn, tình mẫu tử đông cứng, ôm nhau qua sinh tử."
   },
   CollectionHall_89380_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 4-16 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\""
   },
   CollectionHall_89380_Title = {
     Text = "Viện điên cuồng xoắn"
@@ -7266,7 +7607,7 @@ local Text_CollectionHall = readonly({
     Text = "Lúc đó, mẹ lật từng trang sách, kể cho đứa trẻ những câu chuyện cổ tích.\nNhiệt độ buổi chiều chảy qua thời gian, từ từ lan tỏa trong không gian hẹp này."
   },
   CollectionHall_89382_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 4-16 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\""
   },
   CollectionHall_89382_Title = {
     Text = "Câu chuyện buổi chiều"
@@ -7275,7 +7616,7 @@ local Text_CollectionHall = readonly({
     Text = "Làm sao để lừa dối bản thân, để tưởng tượng rằng sự sống vẫn tiếp tục trong những tàn tro đã tắt.\nCô ấy chìm trong chiếc kén đen tối và chất lỏng nhớt màu đỏ, ngắm nhìn bầu trời xa xăm trong giấc mơ.\n \"Thật lạnh lẽo, nhưng sự ấm áp trước đây của tôi đâu rồi?\""
   },
   CollectionHall_89383_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 2-18"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   CollectionHall_89383_Title = {
     Text = "Hư cấu của tro tàn"
@@ -7284,7 +7625,7 @@ local Text_CollectionHall = readonly({
     Text = "Hãy hát lên, hãy hát lên!\nHãy để những cơ khí tan chảy vang lên khắp vũ trụ, ca ngợi sự kết thúc được gọi là bóng tối vĩnh cửu!"
   },
   CollectionHall_89384_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn Chương Sao 1-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\" ở độ khó khó khăn"
   },
   CollectionHall_89384_Title = {
     Text = "Hòa ca diệt vong"
@@ -7293,7 +7634,7 @@ local Text_CollectionHall = readonly({
     Text = "Máu thịt bay bổng, lưỡi dao múa loạn, quái vật hát vang bằng những ngôn ngữ không thể hiểu nổi. Trong bộ não điên cuồng chỉ còn lại một suy nghĩ - nắm bắt cô ấy, bằng mọi giá, nắm bắt cô ấy."
   },
   CollectionHall_89385_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·khó khăn 3-10 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\" ở độ khó Khó khăn"
   },
   CollectionHall_89385_Title = {
     Text = "Ám ảnh điên cuồng"
@@ -7329,7 +7670,7 @@ local Text_CollectionHall = readonly({
     Text = "Bạn đã hứa với tôi, các bạn đã hứa với tôi.\nNếu tôi không thể cứu Lemuria, vậy thì cùng nhau, để đi chôn cùng nó!"
   },
   CollectionHall_89389_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 5-10 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\" ở độ khó Khó khăn"
   },
   CollectionHall_89389_Title = {
     Text = "Các cuộc phán xét cuồng ghen"
@@ -7347,7 +7688,7 @@ local Text_CollectionHall = readonly({
     Text = "Nốt nhạc sụp đổ đang nhảy múa, thực tại sụp đổ đang ồn ào.\n Ngay cả các xúc tu của giấc mơ cũng không dám đặt chân đến nơi này."
   },
   CollectionHall_89391_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 1-14"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\""
   },
   CollectionHall_89391_Title = {
     Text = "Biến tấu sụp đổ"
@@ -7356,7 +7697,7 @@ local Text_CollectionHall = readonly({
     Text = "Quý cô của vực biển quyết tâm thực hiện ý chí của mình, hướng đến tự do không thể chạm tới."
   },
   CollectionHall_89392_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 5-10 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\" ở độ khó Khó khăn"
   },
   CollectionHall_89392_Title = {
     Text = "Quyết tâm vượt biển"
@@ -7365,7 +7706,7 @@ local Text_CollectionHall = readonly({
     Text = "Tôi sẽ đưa bạn trở lại, trở về gặp \"chủ nhân\", chỉ có vậy..."
   },
   CollectionHall_89393_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89393_Title = {
     Text = "Máu thịt đồng nguyên"
@@ -7374,7 +7715,7 @@ local Text_CollectionHall = readonly({
     Text = "Kẻ bạn đang chiến đấu là vô số linh hồn đồng tâm nhất trí. Họ chống lại bạn, họ mời gọi bạn, hãy buông bỏ cái tôi vô nghĩa, để cho cái não ngu dốt của bạn tham gia vào tập thể không bao giờ cô đơn."
   },
   CollectionHall_89394_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn Chương Sao 2-12 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\" ở độ khó khó khăn"
   },
   CollectionHall_89394_Title = {
     Text = "Ý chí tập trung"
@@ -7392,7 +7733,7 @@ local Text_CollectionHall = readonly({
     Text = "Nắm tay tôi, nhận lấy bông hoa mãi mãi không phai tàn trong ký ức.\nĐừng quay đầu lại tiến về phía trước, vì cuối cùng chúng ta chắc chắn sẽ đến, cánh cửa sáng ánh bạc đó."
   },
   CollectionHall_89396_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 2-18"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   CollectionHall_89396_Title = {
     Text = "Tôi hướng tâm mình đế"
@@ -7401,7 +7742,7 @@ local Text_CollectionHall = readonly({
     Text = "Sản phẩm ở đây không phải là hàng hóa công nghiệp thông thường."
   },
   CollectionHall_89397_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 1-14"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\""
   },
   CollectionHall_89397_Title = {
     Text = "Chế tạo tủy não"
@@ -7410,7 +7751,7 @@ local Text_CollectionHall = readonly({
     Text = "Ngày tận thế đen tối ở chân trời xa như lỗ hổng trên bầu trời.\nĐó là biểu tượng từ miền đất chưa được tiết lộ."
   },
   CollectionHall_89398_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 1-14"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\""
   },
   CollectionHall_89398_Title = {
     Text = "Tượng hình mặt trời đen"
@@ -7419,7 +7760,7 @@ local Text_CollectionHall = readonly({
     Text = "Khói xám bao trùm mặt trời đen, bụi bậm tràn vào miệng mũi.\nĐừng mở miệng thở——hi vọng đã được chôn vùi trước đó."
   },
   CollectionHall_89399_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 1-14"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\""
   },
   CollectionHall_89399_Title = {
     Text = "Khói bụi nghẹt thở"
@@ -7428,7 +7769,7 @@ local Text_CollectionHall = readonly({
     Text = "Mở não bộ của bạn, cùng cộng hưởng với hàng triệu chiếc não.\nCâu trả lời có thể ẩn giấu bên trong đó."
   },
   CollectionHall_89400_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn Chương Sao 1-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\" ở độ khó khó khăn"
   },
   CollectionHall_89400_Title = {
     Text = "Siêu âm hộp sọ"
@@ -7437,7 +7778,7 @@ local Text_CollectionHall = readonly({
     Text = "Mùa đông, phù thủy, trẻ em, một cơn tuyết không bao giờ ngừng lại."
   },
   CollectionHall_89401_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89401_Title = {
     Text = "Thị trấn ngân dài ánh tuyết"
@@ -7446,7 +7787,7 @@ local Text_CollectionHall = readonly({
     Text = "Những lời mật mã kỳ dị vang vọng trong không khí, chất lỏng đen nuốt chửng lễ vật, sự tồn tại cổ xưa đang mong đợi sự trở lại của thần thánh."
   },
   CollectionHall_89402_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 4-16 mở khóa"
+    Text = "Hoàn thành chương 4 của điều tra hành động \"Nơi im lặng sâu thẳm\""
   },
   CollectionHall_89402_Title = {
     Text = "Bàn thờ cực Bắc"
@@ -7464,7 +7805,7 @@ local Text_CollectionHall = readonly({
     Text = "Tàu hỏa đột ngột dừng lại, cặp song sinh lần theo dấu vết huyết thống mà đến."
   },
   CollectionHall_89404_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89404_Title = {
     Text = "Phanh gấp"
@@ -7473,7 +7814,7 @@ local Text_CollectionHall = readonly({
     Text = "Oản, tôi đã theo lời tiên tri chờ đợi hàng vạn năm, nhưng tương lai tại sao vẫn xa vời? \nTôi lẽ ra nên tiếp tục cầu nguyện, nhưng xin tha lỗi cho tôi, tôi không thể chờ đợi thêm nữa."
   },
   CollectionHall_89405_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 5-15 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   CollectionHall_89405_Title = {
     Text = "Triệu triệu lời nguyện cầu"
@@ -7482,7 +7823,7 @@ local Text_CollectionHall = readonly({
     Text = "Tên trộm hèn hạ đã đánh cắp sức mạnh của nhà vua, cố gắng cản trở nghi thức vĩ đại.\nĐồ giả mạo vô lễ, phải trả giá bằng cái chết!"
   },
   CollectionHall_89406_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn 5-10 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\" ở độ khó Khó khăn"
   },
   CollectionHall_89406_Title = {
     Text = "Lời thề của người phạm tội"
@@ -7491,7 +7832,7 @@ local Text_CollectionHall = readonly({
     Text = "Trong làn sương dày đặc không thấy ánh mặt trời, tôi sẽ một mình tiến đến con đường chưa biết.  \nTôi nhặt bụi, máu và lửa từ sương mù, xoa dịu những giọt nước mắt cô đơn, mông lung và uất ức.  \nTôi sẽ không còn sợ hãi, chỉ vì mặt trời vĩnh cửu đã cao chót vót trong lòng tôi."
   },
   CollectionHall_89407_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 2-18"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   CollectionHall_89407_Title = {
     Text = "Tôi sẽ đi đế"
@@ -7500,7 +7841,7 @@ local Text_CollectionHall = readonly({
     Text = "Trẻ em đều đã nghe: đừng nhìn thẳng vào mặt trời bằng mắt trần.\nNgay cả vào lúc này, Ngài đã sa ngã."
   },
   CollectionHall_89408_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 1-14"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 1 \"Trở lại thành phố sương mù\""
   },
   CollectionHall_89408_Title = {
     Text = "Thế giới mặt trời đen hồi sinh"
@@ -7509,7 +7850,7 @@ local Text_CollectionHall = readonly({
     Text = "Chào mừng đến với bệnh viện điều trị tâm thần của bác sĩ Clementine, xin hãy theo chỉ dẫn của bác sĩ, giải phóng mọi nỗi đau trong tâm hồn bạn, tiến tới sự hồi phục cuối cùng."
   },
   CollectionHall_89409_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 2-18"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   CollectionHall_89409_Title = {
     Text = "Giấc mơ của tổ ong ảo diệu"
@@ -7527,14 +7868,14 @@ local Text_CollectionHall = readonly({
     Text = "Bạn chìm xuống vực thẳm, từ túi của bạn, cô ấy phát ra tin nhắn cuối cùng. Vì vậy, trong bóng tối vô tận, bạn thấy một tia sáng."
   },
   CollectionHall_89411_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn Chương Sao 2-12 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\" ở độ khó khó khăn"
   },
   CollectionHall_89411_Title = {Text = "Phá kén"},
   CollectionHall_89412_Desc = {
     Text = "Người từng đứng trước mặt bạn, nay đã ở sau lưng bạn.\nBạn luôn tin rằng, sau khi mình hết sức chạy, đang chờ đợi ở tận cùng của thời không, chắc chắn là đôi tay quen thuộc và ấm áp đó."
   },
   CollectionHall_89412_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn Chương Sao 2-12 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\" ở độ khó khó khăn"
   },
   CollectionHall_89412_Title = {
     Text = "Sự lựa chọn không đổi"
@@ -7543,7 +7884,7 @@ local Text_CollectionHall = readonly({
     Text = "Dù bị tấn công trong tàu điện ngầm thật không may, nhưng như một chương trình phụ thỏa mãn sự tò mò của cô gái, thì thật vừa đủ."
   },
   CollectionHall_89413_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 3-14 mở khóa"
+    Text = "Hoàn thành chương 3 của điều tra hành động \"Cẩn thận chó dữ\""
   },
   CollectionHall_89413_Title = {
     Text = "Cuộc phiêu lưu trong đường hầm"
@@ -7561,7 +7902,7 @@ local Text_CollectionHall = readonly({
     Text = "Không cần lời nói, khi bạn đến đây, bạn sẽ nhận được sự giúp đỡ chân thành nhất.\nNgười dẫn đường mỉm cười đã đưa tay ra với bạn, cô ấy sẽ dẫn bạn vào sâu tha hồ tâm linh mà chính bạn cũng chưa từng thấy rõ."
   },
   CollectionHall_89415_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra, mở khóa Chương sao 2-18"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 2 \"Lột xác\""
   },
   CollectionHall_89415_Title = {
     Text = "Rừng tâm linh"
@@ -7597,7 +7938,7 @@ local Text_CollectionHall = readonly({
     Text = "Thủy triều ảo diệu được dệt thành rèm màn dưới sự kéo của các thiên thể, những sinh vật kỳ quái bước tới trên sóng."
   },
   CollectionHall_89419_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 5-15 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   CollectionHall_89419_Title = {
     Text = "Thủy triều ảo diệu dâng trào"
@@ -7606,7 +7947,7 @@ local Text_CollectionHall = readonly({
     Text = "Vương quyền tối cao, vương quyền vô biên, vua ngồi trên vinh quang, cô đơn nhìn xuống vương quốc của mình."
   },
   CollectionHall_89420_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 5-15 mở khóa"
+    Text = "Hoàn thành chương 5 của điều tra hành động \"Mắt bão\""
   },
   CollectionHall_89420_Title = {
     Text = "Ngủ yên trong Vực thẳm của Vương"
@@ -7737,7 +8078,7 @@ local Text_CollectionHall = readonly({
     Text = "Bên kia chân trời·Trên"
   },
   CollectionHall_90416_Desc = {
-    Text = "<Title:Tóm tắt>\nNhà thờ ánh sáng đền thờ đã nuôi dưỡng một loạt thí nghiệm để phục vụ nghi lễ hạ thần, may mắn sinh ra như cặp song sinh nên thoát khỏi số phận bị vứt bỏ vào đống rác.\nCùng với em trai Polydeuces, từ nhỏ đã được tôn sùng là Thánh Tử, nhận quy luật nghiêm ngặt, cả ngày được rót vào nghe thần học về người mang đèn, thông tin duy nhất về thế giới bên ngoài là một cuốn bản thảo tay dày công tôn kính cung cấp bởi tín đồ.\nThuở niên thiếu, sau khi em trai bị nhà thờ thực hiện nghi lễ cải tạo tàn ác, hai anh em quyết định trốn thoát tìm kiếm tự do nhưng nhanh chóng bị bắt lại.\nAnh bị ngâm dưới nước tan chảy của \"Hồ tội lỗi\" để chữa lành vết thương bằng \"Phương pháp tội lỗi\", trải qua sự tra tấn dai dẳng.\nCuối cùng vì thế bị Juliette và những người khác lãng quên, bao gồm cả Polydeuces, quan hệ với em trai trở nên căng thẳng.\nTừ đó, anh nằm im, tỏ ra tuân thủ nhà thờ trên bề mặt, nhưng không bao giờ từ bỏ quyết tâm trốn thoát cùng em trai một lần nữa, luôn chờ đợi cơ hội giành lại tự do."
+    Text = "<Title:Giới thiệu>\nMột trong chuỗi vật thí nghiệm do Giáo hội Đèn cầm tay bồi dưỡng vì Lễ triệu hồi thần linh, nhờ may mắn được sinh ra dưới tư cách là cặp song sinh mà thoát khỏi số phận bị vứt bỏ vào bãi rác.\nTừ nhỏ đã cùng em trai Pollux được tôn xưng là Con Thánh, chịu sự kỷ luật nghiêm ngặt, suốt ngày bị nhồi nhét thần học về Người mang đèn, thông tin duy nhất từng tiếp xúc về thế giới bên ngoài là một cuốn bản thảo chép tay tinh xảo và dày cộp do tín đồ cung phụng.\nThời niên thiếu, sau khi em trai bị giáo hội thi hành nghi thức cải tạo tàn nhẫn, hai người quyết định cùng nhau trốn chạy để tìm kiếm tự do, nhưng nhanh chóng bị bắt trở lại.\nCậu bị ngâm trong hồ nước ăn mòn mang tên \"Ao Tội\", dùng \"Therapy của Tội lỗi\" để chữa lành vết thương, trải qua sự dày vò đằng đẵng.\nCuối cùng, vì chuyện này mà cậu bị mọi người ngoại trừ Yu Li-ét lãng quên, bao gồm cả Pollux, mối quan hệ với em trai cũng trở nên lạnh nhạt cứng nhắc.\nTừ đó cậu nằm gai nếm mật, bề ngoài giả vờ phục tùng giáo hội, nhưng nội tâm chưa từng từ bỏ chấp niệm lại dẫn em trai trốn chạy, vẫn luôn chờ đợi cơ hội giành lại tự do."
   },
   CollectionHall_90416_LockTip = {
     Text = "Mở khóa sau khi thức tỉnh \"Castor\""
@@ -7915,7 +8256,7 @@ local Text_CollectionHall = readonly({
     Text = "Trở về với cô ấy"
   },
   CollectionHall_95454_Desc = {
-    Text = "Đó là sự trống rỗng và vết nứt từ linh hồn chỉ có những câu chuyện cổ tích trong sáng nhất mới có thể lấp đầy.\nRồi sẽ có một ngày, cô ấy sẽ từ biệt nỗi đau, trở về với những câu chuyện cổ tích tràn đầy niềm vui ở [「Nhà」]."
+    Text = "Đó là sự trống rỗng và vết nứt từ linh hồn chỉ có những câu chuyện cổ tích trong sáng nhất mới có thể lấp đầy.\nRồi sẽ có một ngày, cô ấy sẽ từ biệt nỗi đau, trở về với những câu chuyện cổ tích tràn đầy niềm vui ở [\"Nhà\"]."
   },
   CollectionHall_95454_LockTip = {
     Text = "Hoàn thành duy thức tiềm hành \"Như mọi thứ vẫn thường\""
@@ -8000,7 +8341,7 @@ local Text_CollectionHall = readonly({
     Text = "Kẻ báng bổ dấy lên cơn sóng biển xanh, vị vua yếu đuối đối diện với sóng khổng lồ cả ngàn mét. \nTóc của hắn bay trong gió, xương và máu của hắn chính là tuyên ngôn trang nghiêm của hắn, trong nụ cười khinh thường, hắn cũng dâng hiến bản thân cho cái chết và mặt trăng. \nVà như vậy toàn bộ biển cả đóng băng tại khoảnh khắc này, những tảng băng lơ lửng ngừng lại dưới ánh trăng tròn, mọi thứ trở về sự tĩnh lặng, mọi thứ sự bình yên quay trở lại vương quốc của hắn."
   },
   CollectionHall_98636_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn Chương 3-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\" ở độ khó khó khăn"
   },
   CollectionHall_98636_Title = {
     Text = "Lễ hội trăng tròn"
@@ -8009,7 +8350,7 @@ local Text_CollectionHall = readonly({
     Text = "Nấu chín người chết, là một nghệ thuật trang trọng.  \nÔng ấy dùng dao và xẻng để hỏi những di chúc chưa hoàn tất, ông ấy dùng nước và lửa để đáp ứng những nguyện vọng cuối cùng.  \nMỗi một ký ức khó chịu, đau đớn, chua chát, đều sẽ trở thành tác phẩm sáng chói và thơm ngát, để mọi người thưởng thức và gìn giữ."
   },
   CollectionHall_98637_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra Chương 3-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\""
   },
   CollectionHall_98637_Title = {
     Text = "Chủ nhân của bàn ăn"
@@ -8018,7 +8359,7 @@ local Text_CollectionHall = readonly({
     Text = "Trẻ khóc lóc, kêu la, rất ngang ngược.\nNgài chính là trung tâm của vũ trụ, Ngài chính là tất cả quy luật ở đây.\nNgài muốn tất cả ánh nhìn đều hướng đến, bao quanh, phục tùng và tôn kính Ngài."
   },
   CollectionHall_98638_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 6-10 mở khóa"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\" ở độ khó Khó khăn"
   },
   CollectionHall_98638_Title = {
     Text = "Truyền thuyết thần thánh tới"
@@ -8027,7 +8368,7 @@ local Text_CollectionHall = readonly({
     Text = "Khi anh ta thu dọn mỗi phần cái chết, không phải chỉ đơn thuần vung lưỡi hái với sự vô tình. \nCũng từng có đôi tay ấm áp, cũng từng có tâm hồn nhạy cảm.\nKhi anh ta nếm trải nỗi buồn của linh hồn, anh sẽ cùng lúc rơi lệ.\nKhi anh ta trải nghiệm thù hận sâu sắc, anh sẽ thay thế nó bằng sự phán xét.\nTrên danh nghĩa của chúa tể của cái chết, anh hứa hẹn: tất cả những kẻ xúc phạm cái chết sẽ biến mất giữa màn sương lạnh."
   },
   CollectionHall_98639_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra Chương 3-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\""
   },
   CollectionHall_98639_Title = {
     Text = "Ánh mắt của thần chết"
@@ -8036,7 +8377,7 @@ local Text_CollectionHall = readonly({
     Text = "Hương vị ngọt ngào của máu và thịt cùng với độ giòn của gân là ký ức quen thuộc và sâu sắc nhất của anh ta.\nAnh ta đã sớm nhận ra, thành phố mồ chôn này tồn tại cho đến hôm nay không phải nhờ vào sức mạnh của kẻ sống, mà là nhờ vào sự hy sinh của kẻ đã chết.\nMột chút đỏ thẫm lại nuốt xuống cổ họng, anh ta nhắm mắt lại, chăm chú thưởng thức từng hương vị khác nhau, ghi nhớ hương vị của từng linh hồn, vì vậy bạn bè và dân chúng của anh ta đều mãi sống trong thân thể của anh ta.\nHọ đã hứa sẽ mãi mãi đoàn tụ."
   },
   CollectionHall_98640_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn Chương 3-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\" ở độ khó khó khăn"
   },
   CollectionHall_98640_Title = {
     Text = "Hợp đồng máu"
@@ -8045,7 +8386,7 @@ local Text_CollectionHall = readonly({
     Text = "Con dao hiến tế dưới ánh trăng lấp lánh ánh sáng quyến rũ.\nCô đã chứng minh ý chí tự do mà cô khao khát bằng một cái chết quyết liệt."
   },
   CollectionHall_98641_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 6-15 mở khóa"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\""
   },
   CollectionHall_98641_Title = {
     Text = "Ánh trăng lạnh lẽo"
@@ -8063,7 +8404,7 @@ local Text_CollectionHall = readonly({
     Text = "Kẹt, kẹt.\nThần mở miệng, vui vẻ tiếp nhận tất cả lòng sùng kính của tín đồ và cả tín đồ chính nó."
   },
   CollectionHall_98643_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 6-15 mở khóa"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\""
   },
   CollectionHall_98643_Title = {
     Text = "Bữa ăn đầu tiên"
@@ -8081,7 +8422,7 @@ local Text_CollectionHall = readonly({
     Text = "Vào khoảnh khắc quay lưng rời đi, Elton như trở lại thành cậu thanh niên vừa ra khơi, bầu trời xanh hòa quyện với đại dương bao la, thế giới rộng đủ để chứa đựng mọi hoài bão và giấc mơ.\nĐiều khác biệt là, lần này anh đã rõ ràng thấy hình dáng của giấc mơ trở thành hiện thực, và có một con đường dẫn về nơi tràn ngập chim trắng, thiên đường mộng mơ."
   },
   CollectionHall_98645_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·độ khó 6-10 mở khóa"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\" ở độ khó Khó khăn"
   },
   CollectionHall_98645_Title = {
     Text = "Vùng đất của những chú chim trắng"
@@ -8090,7 +8431,7 @@ local Text_CollectionHall = readonly({
     Text = "Thời gian đã đến, ánh trăng bạc cao tỏa sáng.\nNâng ngón chân cứng đờ lên, tối nay chúng ta sẽ mừng tiệc.\nCô ấy đã đi đến hành trình cuối cùng, và chúng tôi sẽ tiễn đưa cô bằng dạ dày của mình.\nMột miếng cho bạn, một miếng cho tôi, từ giờ ai cũng sẽ không quên."
   },
   CollectionHall_98646_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra Chương 3-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\""
   },
   CollectionHall_98646_Title = {
     Text = "Điệu nhảy an giấc"
@@ -8099,7 +8440,7 @@ local Text_CollectionHall = readonly({
     Text = "Nếu phép màu có hình dạng, nó sẽ như đôi tay hợp nhất của cô ấy.\nNếu thần thánh có hình dáng, nó sẽ như khuôn mặt bình yên của cô ấy."
   },
   CollectionHall_98647_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 6-15 mở khóa"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\""
   },
   CollectionHall_98647_Title = {
     Text = "Nữ thần trắng pure"
@@ -8108,7 +8449,7 @@ local Text_CollectionHall = readonly({
     Text = "Hãy tổ chức một buổi lễ, bạn của tôi ♪\nXương cốt dưới ánh trăng khẽ khẽ nở rộ, một người yêu dấu được đưa lên đĩa tiệc ♪\nTất cả khách mời đã đến! Hát nào, nhảy nào ♪\nChúng tôi không bao giờ cầu nguyện cho linh hồn, chúng tôi không bao giờ thương tiếc cho xác chết ♪\nCô ấy đã giao ký ức cho tôi, cô ấy đã giao nước mắt cho tôi ♪\nHãy để chúng ta nuốt linh hồn và thịt thối của cô ấy ♪\nTrong bữa tiệc của cái chết, chúng ta sẽ đoàn tụ một lần nữa ♪"
   },
   CollectionHall_98648_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra Chương 3-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\""
   },
   CollectionHall_98648_Title = {
     Text = "Bài hát của xác sống"
@@ -8126,14 +8467,14 @@ local Text_CollectionHall = readonly({
     Text = "Anh nhớ cô ấy. \nCô gái trong cơn bão mà đã được anh ôm chặt trong vòng tay, cuối cùng bị chính tay anh gửi đến vực thẳm—để đổi lấy giấc mơ mà con chim trắng bay lượn ấy, cùng với lương tâm của mình. \nAnh hy vọng giấc mơ đẹp trong suốt cuộc đời đã trở thành hiện thực, và bây giờ, đến lúc phải dùng phần đời còn lại để trả giá cho tất cả tội lỗi đen tối."
   },
   CollectionHall_98650_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 6-15 mở khóa"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\""
   },
   CollectionHall_98650_Title = {Text = "Trả nợ"},
   CollectionHall_98651_Desc = {
     Text = "Chia ly và cái chết là những điều không thể tránh khỏi trong thế gian này.\nRa khỏi vô số sự hy sinh và cái chết, hướng tới một con đường mờ mịt, một nỗi buồn nhè nhẹ bao quanh trái tim bạn. Tuy nhiên, sau khi chứng kiến những người sống trong cái chết, và thấy những vị vua đã đưa đến cái chết một kết thúc nhẹ nhàng, bạn không còn sợ hãi những kết thúc chưa biết.\nMột bông hoa lưu niệm màu tím rơi lên vai bạn, gửi lời tạm biệt từ xa.\nBạn biết rằng, dù sao đi nữa, con đường về của bạn không cô đơn."
   },
   CollectionHall_98651_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra·Khó khăn Chương 3-10 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\" ở độ khó khó khăn"
   },
   CollectionHall_98651_Title = {
     Text = "Lễ tiễn biệt của lưu niệm"
@@ -8142,7 +8483,7 @@ local Text_CollectionHall = readonly({
     Text = "\"Nhân danh những người bạn của các bạn, vua, và chủ nhân của vùng đất an bình này, tôi mời các bạn - hãy tỉnh thức! Trở về quê hương mà các bạn yêu thích! Đuổi đi những kẻ đã quấy rối sự bình yên của chúng ta mãi mãi!\""
   },
   CollectionHall_98652_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra Chương 3-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\""
   },
   CollectionHall_98652_Title = {
     Text = "Cơn thịnh nộ của muôn linh hồn"
@@ -8151,7 +8492,7 @@ local Text_CollectionHall = readonly({
     Text = "Nàng và Ngài, không thể đồng tồn, vì vậy một con dao cứa vào hai trái tim, đó là sự đền bù của nàng dành cho thần."
   },
   CollectionHall_98653_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 6-15 mở khóa"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\""
   },
   CollectionHall_98653_Title = {
     Text = "Ngày sinh của thần thánh"
@@ -8160,7 +8501,7 @@ local Text_CollectionHall = readonly({
     Text = "Cậu không bao giờ nghĩ rằng cuộc trò chuyện với một vị vua lại bắt đầu bằng một điệu nhảy chung.\nSự xâm lược mạnh mẽ, sự thăm dò lẩn quẩn, tấn công và phòng thủ, đối đầu và nhượng bộ, các bạn đã giao chiến một cách bí mật trong những chiếc váy xoay tròn.\nMột thương lượng thanh lịch kết thúc trong cái chào tạm biệt cuối cùng, sợi tóc của vua bay bay, cậu thấy đôi mắt mờ ảo ấy rực rỡ với nụ cười vui vẻ.\nHả? Chẳng lẽ vừa rồi mình bị anh ta dẫn dắt?"
   },
   CollectionHall_98654_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra Chương 3-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\""
   },
   CollectionHall_98654_Title = {
     Text = "Ngoại giao tango"
@@ -8169,7 +8510,7 @@ local Text_CollectionHall = readonly({
     Text = "Bạn đã thấy món ăn đáng sợ và phạm thượng nhất, nhưng đó là cuộc hội ngộ dịu dàng nhất trong cuộc đời của họ."
   },
   CollectionHall_98655_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra Chương 3-11 mở khóa"
+    Text = "Hoàn thành điều tra hành động Phần 2, Chương 3 \"Sự no nê\""
   },
   CollectionHall_98655_Title = {
     Text = "Nơi an nghỉ của những bộ xương"
@@ -8178,7 +8519,7 @@ local Text_CollectionHall = readonly({
     Text = "Các vì sao chỉ đơn giản là quay vòng trong quỹ đạo của chúng, trong khi sự sống trong bụi bặm đã trải qua nhiều lần sa ngã."
   },
   CollectionHall_98656_LockTip = {
-    Text = "Hoàn thành hoạt động điều tra 6-15 mở khóa"
+    Text = "Hoàn thành chương 6 của điều tra hành động \"Ngôi sao xoắn\""
   },
   CollectionHall_98656_Title = {
     Text = "Sao đảo ngược"
@@ -8193,7 +8534,7 @@ local Text_CollectionHall = readonly({
     Text = "Tham vọng của người khổng lồ"
   },
   CollectionHall_99651_Desc = {
-    Text = "<Bold:Cá Tuyết Bạc 24>\nMỗi lần đi qua nhà hàng cá chiên đó, tôi không thể không muốn hét lên. \nTại sao những con cá tuyết bạc bị thương luôn là nạn nhân? Chúng tôi thậm chí không phải là cá tuyết thật! \nThịt chắc, hương vị thơm ngon có phải là lỗi của chúng tôi không? \n\n<Bold:Mèo 24>\nHúp húp... Meo, meo meo (tán thành)! \n\n<Bold:Cá Tuyết Bạc 24>\nTại Vương quốc Leo, mỗi phút có một con cá tuyết bạc chết một cách thảm thương, trở thành món ăn của con người. \nĐúng vậy, trong khoảng thời gian chúng ta nói chuyện, đã có 10 con cá tuyết bạc anh dũng hy sinh. \nĐúng 10 con! Cha Thượng Đế, Ngài có nghe thấy tiếng kêu thảm thiết của chúng không? \n\n<Bold:Mèo 24>\nƯm... Meo? Meo meo meo, meo meo (ở đâu)? \n\n<Bold:Cá Tuyết Bạc 24>\nChỉ là một phép ẩn dụ thôi, ngốc ạ. Dù bạn có hơi ngốc nghếch, nhưng bạn có một trái tim vàng, có thể vượt qua bản năng thú tính và sự thiển cận của mèo. \nNghe này, tôi có một kế hoạch, cần bạn cùng tôi thực hiện... \n\n—— Trích từ《Sự cố nổ nhà hàng cá John Đại》·Tóm tắt hồ sơ: Lời khai B-03. Do bệnh viện tâm thần Bethlehem thời kỳ đó quá tải, nghi phạm đã bị từ chối tiếp nhận, và sau 23 ngày giam giữ tại tháp Lentiennam được thả ra."
+    Text = "<Bold:Cá Tuyết Bạc 24>\nMỗi lần đi qua nhà hàng cá chiên đó, tôi không thể không muốn hét lên. \nTại sao những con cá tuyết bạc bị thương luôn là nạn nhân? Chúng tôi thậm chí không phải là cá tuyết thật! \nThịt chắc, hương vị thơm ngon có phải là lỗi của chúng tôi không? \n\n<Bold:Mèo 24>\nHúp húp... Meo, meo meo (tán thành)! \n\n<Bold:Cá Tuyết Bạc 24>\nTại Vương quốc Leo, mỗi phút có một con cá tuyết bạc chết một cách thảm thương, trở thành món ăn của con người. \nĐúng vậy, trong khoảng thời gian chúng ta nói chuyện, đã có 10 con cá tuyết bạc anh dũng hy sinh. \nĐúng 10 con! Cha Thượng Đế, Ngài có nghe thấy tiếng kêu thảm thiết của chúng không? \n\n<Bold:Mèo 24>\nƯm... Meo? Meo meo meo, meo meo (ở đâu)? \n\n<Bold:Cá Tuyết Bạc 24>\nChỉ là một phép ẩn dụ thôi, ngốc ạ. Dù bạn có hơi ngốc nghếch, nhưng bạn có một trái tim vàng, có thể vượt qua bản năng thú tính và sự thiển cận của mèo. \nNghe này, tôi có một kế hoạch, cần bạn cùng tôi thực hiện... \n\n—— Trích từ\"Sự cố nổ nhà hàng cá John Đại\"·Tóm tắt hồ sơ: Lời khai B-03. Do bệnh viện tâm thần Bethlehem thời kỳ đó quá tải, nghi phạm đã bị từ chối tiếp nhận, và sau 23 ngày giam giữ tại tháp Lentiennam được thả ra."
   },
   CollectionHall_99651_Title = {
     Text = "Định mệnh của Bạc Khô"

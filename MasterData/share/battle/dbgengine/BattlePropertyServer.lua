@@ -65,8 +65,7 @@ function BattlePropertyServer:GetBasicKeeperEnergy()
   local costPer = self.properties[BP.keeper_energy_cost_per] or 0
   local max = self.properties[BP.max_keeper_energy] or 0
   local cur = max * (1 + costPer / 100)
-  do return math.floor end
-  return math.floor, cur + 0.5
+  return math.floor(cur + 0.5)
 end
 
 function BattlePropertyServer:GetMaxKeeperEnergy()
@@ -74,8 +73,7 @@ function BattlePropertyServer:GetMaxKeeperEnergy()
   local costPer = self.properties[BP.keeper_energy_cost_per] or 0
   local max = self.properties[BP.max_keeper_energy] or 0
   local cur = max * (1 + maxPer / 100) * (1 + costPer / 100)
-  do return math.floor end
-  return math.floor, cur + 0.5
+  return math.floor(cur + 0.5)
 end
 
 function BattlePropertyServer:GetMaxUltiEnergy()
@@ -84,16 +82,14 @@ function BattlePropertyServer:GetMaxUltiEnergy()
   local max = self.properties[BP.ulti_energy_max] or 0
   local costFlat = self.properties[BP.ulti_energy_cost_flat] or 0
   local cur = (max * (1 + costPer / 100) + costFlat) * (1 + maxPer / 100)
-  do return math.floor end
-  return math.floor, cur + 0.5
+  return math.floor(cur + 0.5)
 end
 
 function BattlePropertyServer:GetMaxBlock()
   local maxPer = self.properties[BP.block_max_per] or 0
   local max = self.properties[BP.max_hp] or 0
   local cur = max * (1 + maxPer / 100)
-  do return math.floor end
-  return math.floor, cur + 0.5
+  return math.floor(cur + 0.5)
 end
 
 function BattlePropertyServer:GetProperty(propertyName)
@@ -143,10 +139,34 @@ function BattlePropertyServer:SetProperty(propertyName, value, extraData)
   local preValue = self.properties[propertyName] or 0
   local changedValue = value - preValue
   if 0 ~= changedValue then
-    do return self.ChangeProperty, self, propertyName, changedValue end
-    return self.ChangeProperty, self, propertyName, changedValue, extraData
+    return self:ChangeProperty(propertyName, changedValue, extraData)
   end
   return self.properties[propertyName]
+end
+
+function BattlePropertyServer:SetPropertySilent(propertyName, value, extraData)
+  extraData = extraData or {}
+  local preValue = self.properties[propertyName] or 0
+  local minValue = PropertyMin[propertyName]
+  if minValue and value < minValue then
+    value = minValue
+  end
+  local propertyMaxFunc = self:GetPropertyMaxFunc(propertyName)
+  if propertyMaxFunc then
+    local maxValue = propertyMaxFunc(self)
+    if value > maxValue then
+      value = maxValue
+    end
+  end
+  local changedValue = value - preValue
+  if 0 == changedValue then
+    return preValue
+  end
+  self.properties[propertyName] = value
+  local reason = extraData.reason or bc.PropertyChangeReason.AttrSet
+  self.battleEngine.recordMgr:OnPropertyChanged(self.owner.uid, propertyName, changedValue, value, reason, extraData)
+  self.battleEngine:InfoS("SetPropertySilent {uid} {propertyName} {preValue} -> {value}", self.owner.uid, propertyName, preValue, value)
+  return value
 end
 
 function BattlePropertyServer:ChangeProperty(propertyName, value, extraData)

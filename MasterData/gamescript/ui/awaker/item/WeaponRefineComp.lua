@@ -23,8 +23,7 @@ function WeaponRefineComp:OnBind(binder)
   local model = self.model
   local itemModel = binder:createModel(CommonIconItemModel)
   binder:BindToText(self.ui.Text_Weapon_Name, function()
-    do return model.GetWeaponName end
-    return model.GetWeaponName, model
+    return model:GetWeaponName()
   end)
   binder:BindToVisible(self.ui.RootBtns, function()
     return self.model:GetWeaponlevel() < self.refineStageMaxLevel
@@ -72,8 +71,7 @@ function WeaponRefineComp:OnBind(binder)
     local num = model:GetAwakerWeaponModel().curSelectItemNum
     _UpdateRefineLevelAndDesc(num)
   end, function()
-    do return model.GetWeaponlevel end
-    return model.GetWeaponlevel, model
+    return model:GetWeaponlevel()
   end)
   binder:BindToRaw(function(_, num)
     _UpdateRefineLevelAndDesc(num)
@@ -105,12 +103,10 @@ function WeaponRefineComp:OnBind(binder)
     self.ui.Btn_Refine:SetActive(not isMax)
     self.ui.RootCost:SetActive(not isMax)
   end, function()
-    do return model.IsLevelMax end
-    return model.IsLevelMax, model
+    return model:IsLevelMax()
   end)
   binder:BindToText(self.ui.Text_Coin_Count, function()
-    do return model.GetMonenyDesc end
-    return model.GetMonenyDesc, model
+    return model:GetMonenyDesc()
   end)
   binder:SetActive(self.ui.Image_Coin_Icon, self.model:IsCostMoney())
   binder:BindZ1Button(self.ui.Btn_Refine, function()
@@ -230,8 +226,7 @@ function WeaponRefineComp:_BindMtrlListView(binder, itemModel)
     local bagItemData = ItemDataUtils.GetItemByUid(value.uid)
     
     local function IsSelected()
-      do return awakerWeaponModel.GetSelectedChangeWeaponByUid, awakerWeaponModel end
-      return awakerWeaponModel.GetSelectedChangeWeaponByUid, awakerWeaponModel, value.uid
+      return awakerWeaponModel:GetSelectedChangeWeaponByUid(value.uid)
     end
     
     local function OnClick(tid, uid)

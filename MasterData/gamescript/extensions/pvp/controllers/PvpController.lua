@@ -64,7 +64,7 @@ end
 
 function PvpController:OpenPvpSettlePanels()
   local isWin = PvPSettleDataUtils.GetWin()
-  local url = isWin and Urls.WorldStageBattleWinTip or Urls.WorldStageBattleFailTip
+  local url = isWin and Urls.PvpBattleWinTip or Urls.PvpBattleFailTip
   if UIManager.Instance:GetWindow(url) then
     return
   end

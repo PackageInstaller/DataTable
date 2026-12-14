@@ -121,6 +121,7 @@ function WorldRecoveryManager:OnHandleRecoverWorldData(data)
     return
   end
   WorldStageManager.Instance:OnRecoveryStage(data.copiesTid, data)
+  self.recoverData = data
   if data.curEvent then
     self.curEventData = table.deepclone(data.curEvent)
     Logger.Debug("OnHandleRecoverWorldData: curEvent=%s", table.tostring(data.curEvent))

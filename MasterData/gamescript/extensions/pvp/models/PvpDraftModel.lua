@@ -84,18 +84,15 @@ function PvpDraftModel:GetDraftRelicTid()
 end
 
 function PvpDraftModel:GetDraftStartAnimationTime()
-  do return DT.GetConstant end
-  return DT.GetConstant, "RotationModeAnimationTime"
+  return DT.GetConstant("RotationModeAnimationTime")
 end
 
 function PvpDraftModel:GetDraftRotationPickTime()
-  do return DT.GetConstant end
-  return DT.GetConstant, "RotationModeDecisionTime"
+  return DT.GetConstant("RotationModeDecisionTime")
 end
 
 function PvpDraftModel:GetDraftChangePositionTime()
-  do return DT.GetConstant end
-  return DT.GetConstant, "RotationModeChangePositionTime"
+  return DT.GetConstant("RotationModeChangePositionTime")
 end
 
 function PvpDraftModel:GetDraftPhaseBeginTime()

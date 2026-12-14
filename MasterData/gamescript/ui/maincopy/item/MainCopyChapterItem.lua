@@ -46,8 +46,7 @@ function MainCopyChapterItem:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Level_Name, function()
     local stageId = self.stageData.stageID
-    do return StageCfgUtils.GetStageName, stageId end
-    return StageCfgUtils.GetStageName, stageId, self.ui.Text_Level_Name
+    return StageCfgUtils.GetStageName(stageId, self.ui.Text_Level_Name)
   end)
   local isStoryReivewMode = StoryReviewModel.Instance:IsReviewingStory()
   if self.ui.Star_1 then
@@ -121,8 +120,7 @@ function MainCopyChapterItem:_OnBindLockGroup(binder)
   binder:BindToText(self.ui.Text_Open, function()
     local isUnlocked, lockReason = CopyDataUtils.CheckStageIsUnlocked(self.stageData.stageID)
     if not isUnlocked then
-      do return LT.Text end
-      return LT.Text, lockReason
+      return LT.Text(lockReason)
     end
   end)
 end

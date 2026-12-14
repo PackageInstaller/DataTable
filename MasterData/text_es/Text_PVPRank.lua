@@ -15,23 +15,23 @@ local Text_PVPRank = readonly({
   PVPRank_21853_Name = {Text = "Leyenda IV"},
   PVPRank_21854_Name = {Text = "Leyenda V"},
   PVPRank_21855_Name = {
-    Text = "Principiante III"
+    Text = "Nivel inicial III"
   },
   PVPRank_21856_Name = {
-    Text = "Nivel Principiante II"
+    Text = "Nivel inicial II"
   },
   PVPRank_21857_Name = {
-    Text = "Principiante I"
+    Text = "Nivel inicial I"
   },
   PVPRank_21858_Name = {Text = "Avanzado I"},
   PVPRank_21859_Name = {
-    Text = "Principiante VI"
+    Text = "Nivel inicial VI"
   },
   PVPRank_21860_Name = {
-    Text = "Principiante V"
+    Text = "Nivel inicial V"
   },
   PVPRank_21861_Name = {
-    Text = "Principiante IV"
+    Text = "Nivel inicial IV"
   },
   PVPRank_21862_Name = {
     Text = "Avanzado III"
@@ -40,8 +40,10 @@ local Text_PVPRank = readonly({
     Text = "Avanzado II"
   },
   PVPRank_21864_Name = {Text = "Jefe I"},
-  PVPRank_21865_Name = {Text = "Senior VI"},
-  PVPRank_21866_Name = {Text = "Senior I"},
+  PVPRank_21865_Name = {
+    Text = "Veterano VI"
+  },
+  PVPRank_21866_Name = {Text = "Veterano I"},
   PVPRank_21867_Name = {
     Text = "Avanzado VI"
   },
@@ -49,10 +51,16 @@ local Text_PVPRank = readonly({
   PVPRank_21869_Name = {
     Text = "Avanzado IV"
   },
-  PVPRank_21870_Name = {Text = "Senior V"},
-  PVPRank_21871_Name = {Text = "Senior IV"},
-  PVPRank_21872_Name = {Text = "Senior III"},
-  PVPRank_21873_Name = {Text = "Senior II"},
+  PVPRank_21870_Name = {Text = "Veterano V"},
+  PVPRank_21871_Name = {
+    Text = "Veterano IV"
+  },
+  PVPRank_21872_Name = {
+    Text = "Veterano III"
+  },
+  PVPRank_21873_Name = {
+    Text = "Veterano II"
+  },
   PVPRank_21874_Name = {Text = "Leyenda VI"}
 })
 return Text_PVPRank

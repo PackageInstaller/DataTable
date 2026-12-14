@@ -16,12 +16,10 @@ function SocialRelationVisiterPanel:_OnBindFollowNum()
   self.ui.Group_Tips:SetActive(false)
   self.ui.Btn_Click_Fans:SetActive(false)
   binder:BindToText(self.ui.Text_Concern, function()
-    do return LT.Text end
-    return LT.Text, "SocialSystemVisitor"
+    return LT.Text("SocialSystemVisitor")
   end)
   binder:BindToText(self.ui.Text_Num, function()
-    do return LT.Text end
-    return LT.Text, model.followNum
+    return LT.Text(model.followNum)
   end)
   binder:SetText(self.ui.Text_NoTask, LT.Text("SocialSystemVisitorEmptyStatusTitle"))
   binder:SetText(self.ui.Text_Time, LT.Text("SocialSystemVisitorEmptyStatusDesc"))

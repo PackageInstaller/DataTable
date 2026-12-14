@@ -106,12 +106,10 @@ function MainCopyChapterPanel:OnBindTopGroup(binder, model)
     return model:GetNextStageGroup(model.stageGroupId) ~= nil
   end)
   binder:BindToText(self.ui.Text_Gamecopy_Name, function()
-    do return model.GetStageGroupName, model end
-    return model.GetStageGroupName, model, model.stageGroupId
+    return model:GetStageGroupName(model.stageGroupId)
   end)
   binder:BindToText(self.ui.Text_Gamecopy_NameNum, function()
-    do return model.GetStageGroupChapter, model end
-    return model.GetStageGroupChapter, model, model.stageGroupId
+    return model:GetStageGroupChapter(model.stageGroupId)
   end)
   binder:BindTimer(0.1, -1, System.fn(self, self.CheckIsBossBg))
 end
@@ -150,8 +148,7 @@ end
 
 function MainCopyChapterPanel:OnBindCenterCircularListGroup(binder, model)
   binder:BindNormalListView(self.ui.ScrollView_Level_List_Dbg, function()
-    do return model.GetPanelStageList, model end
-    return model.GetPanelStageList, model, model.stageGroupId
+    return model:GetPanelStageList(model.stageGroupId)
   end, function()
     return "UI_Chaper_Item_Level"
   end, function(itemBinder, item, index)
@@ -178,8 +175,7 @@ function MainCopyChapterPanel:OnBindCenterCircularListGroup(binder, model)
       end
     end
   end, function()
-    do return MainCopyDataUtils.GetStageList end
-    return MainCopyDataUtils.GetStageList, model.stageGroupId
+    return MainCopyDataUtils.GetStageList(model.stageGroupId)
   end)
   binder:BindToVisible(self.ui.bg_Easy, function()
     return not model.hardMode == CommonDefine.Difficulty.Normal
@@ -238,8 +234,7 @@ function MainCopyChapterPanel:OnBindResonanceInfo(binder)
   binder:BindToRaw(function(cbinder, resonanceGroupId)
     binder:BindComponent(ResonanceGroupComp(resonanceGroupId, ui.Btn_Progress, ui.Text_Progress_Cur, ui.Text_Progress_Limit, ui.RedDot, nil, self))
   end, function()
-    do return ResonanceDataUtils.GetReonanceGroupIdByStageGroupId end
-    return ResonanceDataUtils.GetReonanceGroupIdByStageGroupId, self.model.stageGroupId
+    return ResonanceDataUtils.GetReonanceGroupIdByStageGroupId(self.model.stageGroupId)
   end)
 end
 

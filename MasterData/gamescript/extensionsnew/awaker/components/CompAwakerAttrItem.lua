@@ -78,16 +78,14 @@ function CompAwakerAttrItem:_GetTextName()
   if not tid or 0 == tid then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, DT.ActorAttrType[tid].Text
+  return LT.Text(DT.ActorAttrType[tid].Text)
 end
 
 function CompAwakerAttrItem:_GetTextCount()
   if self._isPreview then
     local attrName = DT.ActorAttrType[self._clientAttr.tid].Name
     local val = AwakerDataUtils.GetAwakerBaseAttrValueByAwakerData(self._awakerTid, self._previewLevel, attrName, self._awakerData)
-    do return LT.Textf, "MaxLvPreview_Txt" end
-    return LT.Textf, "MaxLvPreview_Txt", val, self._awakerData, nil, nil, nil
+    return LT.Textf("MaxLvPreview_Txt", val)
   end
   if self._showAttr then
     return self._showAttr.textCount or ""
@@ -142,8 +140,7 @@ end
 
 function CompAwakerAttrItem:_GetAttrValue()
   if self._getAttrValue then
-    do return end
-    return self._getAttrValue
+    return self._getAttrValue()
   else
     return self._clientAttr and self._clientAttr.count or 0
   end

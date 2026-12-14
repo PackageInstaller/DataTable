@@ -1,6 +1,7 @@
 local ItemAwardType = CommonDefine.ItemAwardType
 local TYPEOF_UIAnimationController = typeof(CS.Z1Client.UIAnimationController)
 local TYPEOF_TMP_Text = typeof(CS.TMPro.TMP_Text)
+local TYPEOF_RepeatButton = typeof(CS.RepeatButton)
 local CompPublicIconItemType2, Super = NewViewComponent("CompPublicIconItemType2")
 local itemAwardTypeDescMap = CommonDefine.ItemAwardType2TagMap()
 local TabTextOverflowThreshold = 145
@@ -18,6 +19,9 @@ function CompPublicIconItemType2:ctor(uiNode, view, data)
   self.itemAwardType = data.itemAwardType
   self.icon = data.icon
   self.extraDesc = data.extraDesc
+  if self.itemTid == CommonDefine.CurrencyType.FreePayMoney then
+    self.extraDesc = LT.Text("GiveAwayItem")
+  end
   self.clickFunc = data.clickFunc
   self.subSelectFunc = data.subSelectFunc
   self.redFunc = data.redFunc
@@ -59,7 +63,7 @@ function CompPublicIconItemType2:OnEnterComponent()
   self:SetActive(self.ui.Group_VX_Streamer, self.isShowRing)
   if self.ui.Image_AwakerFavor_Max then
     local awakerTid = self:_GetAwakerTid()
-    local showFavor = nil ~= awakerTid and FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, AwakerDataUtils.GetAwakerData(awakerTid)) or false
+    local showFavor = nil ~= awakerTid and FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, AwakerDataUtils.GetAwakerData(awakerTid), false) or false
     self:SetActive(self.ui.Image_AwakerFavor_Max, showFavor)
   end
   self:SetActive(self.ui.Group_Get, self.isGot)
@@ -203,8 +207,7 @@ function CompPublicIconItemType2:_GetAwakerTid()
     return self.awakerId
   end
   if self:_IsAwakerImage() then
-    do return ItemDataUtils.GetAwakerTidByItemTid end
-    return ItemDataUtils.GetAwakerTidByItemTid, self.itemTid
+    return ItemDataUtils.GetAwakerTidByItemTid(self.itemTid)
   end
   return nil
 end
@@ -237,8 +240,7 @@ function CompPublicIconItemType2:_GetQualityVisible()
   if self.isHideQuality then
     return false
   end
-  do return self._GetConfig end
-  return self._GetConfig, self
+  return self:_GetConfig()
 end
 
 function CompPublicIconItemType2:_GetIconCommonImage()
@@ -246,12 +248,10 @@ function CompPublicIconItemType2:_GetIconCommonImage()
     return self.icon
   end
   if self.relicTid then
-    do return RelicDataUtils.GetRelicIcon end
-    return RelicDataUtils.GetRelicIcon, self.relicTid
+    return RelicDataUtils.GetRelicIcon(self.relicTid)
   end
   if self.itemTid then
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, self.itemTid
+    return ItemDataUtils.GetItemIcon(self.itemTid)
   end
   return nil
 end
@@ -264,8 +264,7 @@ function CompPublicIconItemType2:_GetImageQualityImage()
     config = RelicDataUtils.GetRelicConfig(self.relicTid)
   end
   if config then
-    do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-    return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+    return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
   end
   return ""
 end
@@ -279,15 +278,12 @@ function CompPublicIconItemType2:_GetIconRoleImage()
   end
   if self.awakerId then
     if self.curSkin then
-      do return AwakerDataUtils.GetLittleIcon, self.awakerId, true end
-      return AwakerDataUtils.GetLittleIcon, self.awakerId, true, self.curSkin
+      return AwakerDataUtils.GetLittleIcon(self.awakerId, true, self.curSkin)
     end
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, self.awakerId, true, self.curSkin
+    return AwakerDataUtils.GetLittleIcon(self.awakerId)
   end
   if self.itemTid then
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, self.itemTid, true, self.curSkin
+    return ItemDataUtils.GetItemIcon(self.itemTid)
   end
   return nil
 end
@@ -300,15 +296,10 @@ function CompPublicIconItemType2:_GetExtraDescTextVisible()
 end
 
 function CompPublicIconItemType2:_GetExtraDescText()
-  if self.itemTid == CommonDefine.CurrencyType.FreePayMoney then
-    do return LT.Text end
-    return LT.Text, "GiveAwayItem"
-  end
   if self.extraDesc then
     return self.extraDesc
   end
-  do return AwakerDataUtils.GetSpecialSkillOriginDescByAwaker end
-  return AwakerDataUtils.GetSpecialSkillOriginDescByAwaker, self.extraOrigin
+  return AwakerDataUtils.GetSpecialSkillOriginDescByAwaker(self.extraOrigin)
 end
 
 function CompPublicIconItemType2:_CheckTabTextOverflow(text)
@@ -358,8 +349,7 @@ function CompPublicIconItemType2:_GetExtraOriginAwakerIcon()
   if not self:_OnExtraOriginVisible() then
     return nil
   end
-  do return AwakerDataUtils.GetCircleHeadIcon end
-  return AwakerDataUtils.GetCircleHeadIcon, self.extraOrigin
+  return AwakerDataUtils.GetCircleHeadIcon(self.extraOrigin)
 end
 
 function CompPublicIconItemType2:_OnExtraOriginVisible()
@@ -370,8 +360,7 @@ function CompPublicIconItemType2:_OnExtraDescVisible()
   if self.extraDesc then
     return self.extraDesc ~= ""
   end
-  do return self._OnExtraOriginVisible end
-  return self._OnExtraOriginVisible, self
+  return self:_OnExtraOriginVisible()
 end
 
 function CompPublicIconItemType2:_GetGroupFirstVisible()
@@ -398,11 +387,16 @@ function CompPublicIconItemType2:_GetAwardTypeDesc()
     return ""
   end
   local topLabelStr = itemAwardTypeDescMap[self.itemAwardType]
-  do return LT.Text end
-  return LT.Text, topLabelStr
+  return LT.Text(topLabelStr)
 end
 
 function CompPublicIconItemType2:OnExitComponent()
+  if not IsNil(self.ui.Btn_Click) and self.ui.Btn_Click:GetComponent(TYPEOF_RepeatButton) then
+    self:RemoveShortPressButtonListener(self.ui.Btn_Click)
+  end
+  if not IsNil(self.ui.Btn_Sub_Subtract) and self.ui.Btn_Sub_Subtract:GetComponent(TYPEOF_RepeatButton) then
+    self:RemoveShortPressButtonListener(self.ui.Btn_Sub_Subtract)
+  end
   Super.OnExitComponent(self)
 end
 

@@ -9,7 +9,7 @@ local Text_MonsterConfig = readonly({
     Text = "저주의 치어"
   },
   MonsterConfig_117856_Desc = {
-    Text = "제의의 영향으로 기형적 변이를 일으킨, 오염된 혈맥을 이어받은 치어."
+    Text = "제의의 영향으로 기형적 변이를 일으킨, 오염된 혈맥을 이어받은 어군."
   },
   MonsterConfig_117856_MonsterName = {
     Text = "오혈의 치어"
@@ -21,25 +21,25 @@ local Text_MonsterConfig = readonly({
     Text = "부패의 치어"
   },
   MonsterConfig_117858_Desc = {
-    Text = "부궤의 치어들이 모여 형성된, 악취가 나고 부패한 물고기 떼."
+    Text = "부궤의 치어가 함께 모여 형성된, 악취가 나고 부패한 물고기 떼."
   },
   MonsterConfig_117858_MonsterName = {
     Text = "부패의 어군"
   },
   MonsterConfig_117859_Desc = {
-    Text = "예혈의 치어들이 모여 형성된, 오염되고 모독적인 물고기 떼."
+    Text = "예혈의 치어가 함께 모여 형성된, 오염되고 모독적인 물고기 떼."
   },
   MonsterConfig_117859_MonsterName = {
     Text = "오혈의 어군"
   },
   MonsterConfig_117860_Desc = {
-    Text = "악주의 치어들이 모여, 재앙을 퍼뜨리는 물고기 떼를 형성한다."
+    Text = "악주의 치어가 함께 모여 형성된, 재앙을 퍼뜨리는 물고기 떼."
   },
   MonsterConfig_117860_MonsterName = {
     Text = "저주의 어군"
   },
   MonsterConfig_118019_Desc = {
-    Text = "제등교회의 평범한 교인으로, 신앙으로 인해 고향을 떠나 이곳에 왔다."
+    Text = "등불교회의 평범한 교인으로, 신앙의 사유로 고향을 떠나 이곳에 왔다."
   },
   MonsterConfig_118019_MonsterName = {
     Text = "등불 신도"
@@ -51,35 +51,35 @@ local Text_MonsterConfig = readonly({
     Text = "「제물」"
   },
   MonsterConfig_118021_Desc = {
-    Text = "「주제」가 창조한 기형의 존재로, 실타래력이 약하며 어디서든 볼 수 있다."
+    Text = "「주제사장」이 만들어낸 기형적 존재로, 실력이 약하고 어디서나 볼 수 있다."
   },
-  MonsterConfig_118021_MonsterName = {Text = "전도자"},
+  MonsterConfig_118021_MonsterName = {Text = "전도사"},
   MonsterConfig_118022_Desc = {
-    Text = "「제등이 영원히 밝기를……」"
+    Text = "「등불이 영원히 밝기를……」"
   },
   MonsterConfig_118022_MonsterName = {
     Text = "「등불 존자」"
   },
   MonsterConfig_118023_Desc = {
-    Text = "「주제」가 창조한 기형의 존재로, 절대적인 충성심으로 인해 「주제」에게 부림을 받는다."
+    Text = "「주제사장」이 창조한 기형의 존재로, 절대적인 충성심으로 인해 「주제사장」의 부림을 받는다."
   },
   MonsterConfig_118023_MonsterName = {
-    Text = "신에게 선택받은 자"
+    Text = "신이 택한 자"
   },
   MonsterConfig_118024_Desc = {
-    Text = "「주제」가 창조한 기형의 존재로, 실타래력이 강대하며 「주제」의 깊은 신뢰를 받는다."
+    Text = "「주제사장」이 만들어낸 기형적 존재로, 실력이 강하고 「주제사장」의 깊은 신임을 받는다."
   },
   MonsterConfig_118024_MonsterName = {
     Text = "「축성 사제」"
   },
   MonsterConfig_118025_Desc = {
-    Text = "「신모」의 뜻에 더 가까워지기 위해 스스로의 형태를 바꾼 하인으로, 「신모」를 위해 모든 것을 바칠 각오가 되어 있다."
+    Text = "「신어머니」의 뜻에 더 가까워지기 위해 스스로 형태를 바꾼 하인으로, 「신어머니」를 위해 모든 것을 바칠 각오가 되어 있다."
   },
   MonsterConfig_118025_MonsterName = {
     Text = "측근 집사"
   },
   MonsterConfig_118026_Desc = {
-    Text = "「신모」의 뜻에 더 가까워지기 위해 스스로의 형태를 바꾼 하인으로, 「신모」의 유령이 전달되고 실타래행되도록 하는 것이 그의 직책이다."
+    Text = "「신어머니」의 뜻에 더 가까워지기 위해 스스로 형태를 바꾼 하인으로, 「신어머니」의 명령이 전달되고 집행되도록 돕는 역할을 하고 있다."
   },
   MonsterConfig_118026_MonsterName = {
     Text = "「섭정 신관」"
@@ -97,7 +97,7 @@ local Text_MonsterConfig = readonly({
     Text = "「낙원의 장막」"
   },
   MonsterConfig_118029_Desc = {
-    Text = "「나는 제물로 바쳐진 첫 번째 모체도 아니고, 마지막도 아니다……하지만, 나는 살고 싶다!」"
+    Text = "「나는 제물로 바쳐진 첫 번째 모체같은 게 아니고, 마지막도 아니란 말이야……하지만, 나는 살고 싶어!」"
   },
   MonsterConfig_118029_MonsterName = {
     Text = "「심해의 숙녀」"
@@ -115,7 +115,7 @@ local Text_MonsterConfig = readonly({
     Text = "「바다의 사도」"
   },
   MonsterConfig_118032_Desc = {
-    Text = "한때 나약하고 순진했던 「그녀」는 이미 죽었다. 지금의 그녀는 존귀한 「신모」이자, 거역할 수 없는 「천후」이다."
+    Text = "한때 나약하고 순진했던 「그녀」는 이미 죽었다. 지금의 그녀는 존귀한 「신어머니」이자, 거역할 수 없는 「천후」이다."
   },
   MonsterConfig_118032_MonsterName = {
     Text = "「바다의 신모」"
@@ -127,25 +127,25 @@ local Text_MonsterConfig = readonly({
     Text = "「제물」"
   },
   MonsterConfig_118644_Desc = {
-    Text = "악주의 치어들이 모여, 재앙을 퍼뜨리는 물고기 떼를 형성한다."
+    Text = "악주의 치어가 함께 모여 형성된, 재앙을 퍼뜨리는 물고기 떼."
   },
   MonsterConfig_118644_MonsterName = {
     Text = "저주의 어군"
   },
   MonsterConfig_118645_Desc = {
-    Text = "부궤의 치어들이 모여 형성된, 악취가 나고 부패한 물고기 떼."
+    Text = "부궤의 치어가 함께 모여 형성된, 악취가 나고 부패한 물고기 떼."
   },
   MonsterConfig_118645_MonsterName = {
     Text = "부패의 어군"
   },
   MonsterConfig_118646_Desc = {
-    Text = "예혈의 치어들이 모여 형성된, 오염되고 모독적인 물고기 떼."
+    Text = "예혈의 치어가 함께 모여 형성된, 오염되고 모독적인 물고기 떼."
   },
   MonsterConfig_118646_MonsterName = {
     Text = "오혈의 어군"
   },
   MonsterConfig_118647_Desc = {
-    Text = "가련한 실타래패작. 허약한 육체는 「신사」의 힘을 감당하기에 역부족이다."
+    Text = "가련한 실패작. 그것의 허약한 껍데기는 「신사」의 힘을 담기에 부족하다."
   },
   MonsterConfig_118647_MonsterName = {
     Text = "「신관?」"
@@ -157,13 +157,13 @@ local Text_MonsterConfig = readonly({
     Text = "「거검의 그림자」"
   },
   MonsterConfig_119069_Desc = {
-    Text = "지금이야말로 심해 혈맥의 힘을 드러낼 때다. 그는 골리아 님에게 자신의 실타래력을 보여줄 것이다."
+    Text = "지금이야말로 심해 혈맥의 힘을 드러낼 순간이다. 그는 골리아 님에게 자신의 실력을 보여줄 것이다."
   },
   MonsterConfig_119069_MonsterName = {
     Text = "「심연의 그림자」"
   },
   MonsterConfig_119849_Desc = {
-    Text = "지금이야말로 심해 혈맥의 힘을 드러낼 때다. 그는 골리아 님에게 자신의 실타래력을 보여줄 것이다."
+    Text = "지금이야말로 심해 혈맥의 힘을 드러낼 순간이다. 그는 골리아 님에게 자신의 실력을 보여줄 것이다."
   },
   MonsterConfig_119849_MonsterName = {
     Text = "「심연의 주민」"
@@ -289,7 +289,7 @@ local Text_MonsterConfig = readonly({
     Text = "「군성 균열·슬픔의 시선」"
   },
   MonsterConfig_121723_Desc = {
-    Text = "무질서와 광기야말로 우주의 진실타래이다. 이제 그 진실타래이 당신 앞에 다가왔다."
+    Text = "무질서와 광기야말로 우주의 진실이다. 이제 그 진실이 당신 앞에 다가왔다."
   },
   MonsterConfig_121723_MonsterName = {
     Text = "「군성 균열·광기의 시선」"
@@ -349,7 +349,7 @@ local Text_MonsterConfig = readonly({
     Text = "「군성 균열·기만의 시선」"
   },
   MonsterConfig_122784_Desc = {
-    Text = "무질서와 광기야말로 우주의 진실타래이다. 이제 그 진실타래이 당신 앞에 다가왔다."
+    Text = "무질서와 광기야말로 우주의 진실이다. 이제 그 진실이 당신 앞에 다가왔다."
   },
   MonsterConfig_122784_MonsterName = {
     Text = "「군성 균열·광기의 시선」"
@@ -439,15 +439,15 @@ local Text_MonsterConfig = readonly({
     Text = "연옥의 거미"
   },
   MonsterConfig_128017_Desc = {
-    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실타래을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
+    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
   },
   MonsterConfig_128017_MonsterName = {Text = "냉주"},
   MonsterConfig_128018_Desc = {
-    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실타래을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
+    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
   },
   MonsterConfig_128018_MonsterName = {Text = "냉주"},
   MonsterConfig_128019_Desc = {
-    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실타래을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
+    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
   },
   MonsterConfig_128019_MonsterName = {Text = "냉주"},
   MonsterConfig_128045_Desc = {
@@ -457,7 +457,7 @@ local Text_MonsterConfig = readonly({
     Text = "냉거미 시녀"
   },
   MonsterConfig_128047_Desc = {
-    Text = "시녀 중 운명을 '측량'할 권한을 부여받은 개체. 그녀는 모든 운명의 무게를 재고, 운명의 조종자에게 실타래타래의 어긋남을 보고한다. 그 이후에 벌어질 일에 대해서는, 그녀는 결코 관심을 두지 않는다."
+    Text = "시녀 중 운명을 「측량」할 권한을 부여받은 개체. 그녀는 모든 운명의 무게를 재고, 운명의 조종자에게 실선의 어긋남을 보고한다. 그 이후에 벌어질 일에 대해서는, 그녀는 결코 관심을 두지 않는다."
   },
   MonsterConfig_128047_MonsterName = {Text = "측량사"},
   MonsterConfig_128223_Desc = {
@@ -477,7 +477,7 @@ local Text_MonsterConfig = readonly({
     Text = "길 잃은 자"
   },
   MonsterConfig_129602_Desc = {
-    Text = "대량의 부서진 운명이 한데 모여 서로 물어뜯고 삼키며, 원래 모습을 알아볼 수 없는 폭풍으로 뒤엉켰다. 모든 실타래은 유일한 올바른 운명이 되려 하지만, 모든 실타래은 실타래패할 운명이다."
+    Text = "대량의 부서진 운명이 한데 모여 서로 물어뜯고 삼키며, 원래 모습을 알아볼 수 없는 폭풍으로 뒤엉켰다. 모든 실선은 유일한 올바른 운명이 되려 하지만, 모든 실선은 실패할 운명이다."
   },
   MonsterConfig_129602_MonsterName = {
     Text = "탐선 집군"
@@ -501,7 +501,7 @@ local Text_MonsterConfig = readonly({
     Text = "「지혜로운 자」"
   },
   MonsterConfig_129779_Desc = {
-    Text = "한때 나약하고 순진했던 「그녀」는 이미 죽었다. 지금의 그녀는 존귀한 「신모」이자, 거역할 수 없는 「천후」이다."
+    Text = "한때 나약하고 순진했던 「그녀」는 이미 죽었다. 지금의 그녀는 존귀한 「신어머니」이자, 거역할 수 없는 「천후」이다."
   },
   MonsterConfig_129779_MonsterName = {
     Text = "「바다의 신모」"
@@ -576,7 +576,7 @@ local Text_MonsterConfig = readonly({
     Text = "「번식의 숨결」"
   },
   MonsterConfig_129792_Desc = {
-    Text = "바람처럼 빠른 깨어남체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
+    Text = "바람처럼 빠른 각성체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
   },
   MonsterConfig_129792_MonsterName = {
     Text = "「사슬을 끊는 자」"
@@ -594,7 +594,7 @@ local Text_MonsterConfig = readonly({
     Text = "「공상의 칼날」"
   },
   MonsterConfig_129795_Desc = {
-    Text = "내가 이 세계의 진실타래을 보여주겠어..."
+    Text = "내가 이 세계의 진실을 보여주겠어..."
   },
   MonsterConfig_129795_MonsterName = {
     Text = "「화가」"
@@ -606,7 +606,7 @@ local Text_MonsterConfig = readonly({
     Text = "「진흙 속의 꽃」"
   },
   MonsterConfig_129797_Desc = {
-    Text = "「나는 제물로 바쳐진 첫 번째 모체도 아니고, 마지막도 아니다……하지만, 나는 살고 싶다!」"
+    Text = "「나는 제물로 바쳐진 첫 번째 모체같은 게 아니고, 마지막도 아니란 말이야……하지만, 나는 살고 싶어!」"
   },
   MonsterConfig_129797_MonsterName = {
     Text = "「심해의 숙녀」"
@@ -618,7 +618,7 @@ local Text_MonsterConfig = readonly({
     Text = "「최면 곤충」"
   },
   MonsterConfig_129799_Desc = {
-    Text = "안돼! 내《론디니움 범죄실타래록》이 어디로 갔지?! 경찰서에서 어렵게 빌려온 건데——사서들의 통곡 속에서, 대마술사 카시아는 지식의 바다에서 새로운 \"감정\"들을 흡수하고 있다."
+    Text = "안돼! 내《론디니움 범죄실록》이 어디로 갔지?! 경찰서에서 어렵게 빌려온 건데——사서들의 통곡 속에서, 대마술사 카시아는 지식의 바다에서 새로운 \"감정\"들을 흡수하고 있다."
   },
   MonsterConfig_129799_MonsterName = {
     Text = "「마술사」"
@@ -636,11 +636,11 @@ local Text_MonsterConfig = readonly({
     Text = "\"배신의 그물\" 네프레야"
   },
   MonsterConfig_131179_Desc = {
-    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실타래을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
+    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
   },
   MonsterConfig_131179_MonsterName = {Text = "냉주"},
   MonsterConfig_131180_Desc = {
-    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실타래을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
+    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
   },
   MonsterConfig_131180_MonsterName = {Text = "냉주"},
   MonsterConfig_131181_Desc = {
@@ -656,7 +656,7 @@ local Text_MonsterConfig = readonly({
     Text = "연옥의 거미"
   },
   MonsterConfig_131183_Desc = {
-    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실타래을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
+    Text = "인간으로 변환된 아라크네 시녀의 거미 형태. 그것들은 운명의 실을 지고 아라크네를 위해 그 무한한 거미줄을 엮는다."
   },
   MonsterConfig_131183_MonsterName = {Text = "냉주"},
   MonsterConfig_131184_Desc = {
@@ -678,22 +678,22 @@ local Text_MonsterConfig = readonly({
     Text = "냉주 무리"
   },
   MonsterConfig_131421_Desc = {
-    Text = "냉주의 자태를 흉내 내며 걷지만, 매달릴 실타래은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "연옥 거미 떼"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "냉주의 군집, 운명의 그물을 이루는 분자. 수많은 거미 몸체가 응집하여 이루는 것은 바로 운명 그 자체이다."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "냉주 무리"
   },
+  MonsterConfig_131422_Desc = {
+    Text = "냉거미의 자태를 흉내 내며 걷지만, 매달릴 실선은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
+  },
+  MonsterConfig_131422_MonsterName = {
+    Text = "연옥 거미 떼"
+  },
   MonsterConfig_131423_Desc = {
-    Text = "냉주의 자태를 흉내 내며 걷지만, 매달릴 실타래은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
+    Text = "냉주의 군집, 운명의 그물을 이루는 분자. 수많은 거미 몸체가 응집하여 이루는 것은 바로 운명 그 자체이다."
   },
   MonsterConfig_131423_MonsterName = {
-    Text = "연옥 거미 떼"
+    Text = "냉주 무리"
   },
   MonsterConfig_131424_Desc = {
     Text = "냉주의 군집, 운명의 그물을 이루는 분자. 수많은 거미 몸체가 응집하여 이루는 것은 바로 운명 그 자체이다."
@@ -702,13 +702,13 @@ local Text_MonsterConfig = readonly({
     Text = "냉주 무리"
   },
   MonsterConfig_131425_Desc = {
-    Text = "냉주의 군집, 운명의 그물을 이루는 분자. 수많은 거미 몸체가 응집하여 이루는 것은 바로 운명 그 자체이다."
+    Text = "냉거미의 자태를 흉내 내며 걷지만, 매달릴 실선은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "냉주 무리"
+    Text = "연옥 거미 떼"
   },
   MonsterConfig_131426_Desc = {
-    Text = "냉주의 자태를 흉내 내며 걷지만, 매달릴 실타래은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
+    Text = "냉거미의 자태를 흉내 내며 걷지만, 매달릴 실선은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
   },
   MonsterConfig_131426_MonsterName = {
     Text = "연옥 거미 떼"
@@ -720,37 +720,37 @@ local Text_MonsterConfig = readonly({
     Text = "냉주 무리"
   },
   MonsterConfig_131428_Desc = {
-    Text = "냉주의 자태를 흉내 내며 걷지만, 매달릴 실타래은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
+    Text = "냉거미의 자태를 흉내 내며 걷지만, 매달릴 실선은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
   },
   MonsterConfig_131428_MonsterName = {
     Text = "연옥 거미 떼"
   },
   MonsterConfig_131429_Desc = {
-    Text = "냉주의 자태를 흉내 내며 걷지만, 매달릴 실타래은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "연옥 거미 떼"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "냉주의 군집, 운명의 그물을 이루는 분자. 수많은 거미 몸체가 응집하여 이루는 것은 바로 운명 그 자체이다."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "냉주 무리"
   },
+  MonsterConfig_131430_Desc = {
+    Text = "냉거미의 자태를 흉내 내며 걷지만, 매달릴 실선은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "연옥 거미 떼"
+  },
   MonsterConfig_131431_Desc = {
-    Text = "냉주의 자태를 흉내 내며 걷지만, 매달릴 실타래은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
+    Text = "냉거미의 자태를 흉내 내며 걷지만, 매달릴 실선은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
   },
   MonsterConfig_131431_MonsterName = {
     Text = "연옥 거미 떼"
   },
   MonsterConfig_131440_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131440_MonsterName = {
     Text = "전사 모체"
   },
   MonsterConfig_131441_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131441_MonsterName = {
     Text = "쇄상 모체"
@@ -762,7 +762,7 @@ local Text_MonsterConfig = readonly({
     Text = "「목숨을 얽매는 자」"
   },
   MonsterConfig_131443_Desc = {
-    Text = "연옥의 꿈속에서, 버림받은 운명들은 자신의 실타래을 보았다. 그것들은 울부짖으며, 그 가느다란 실타래을 따라 자신들이 온 곳을 향해 꿈틀거린다. 사랑하는 운명의 어머니여…… 저희의 부름이 들리시나이까?"
+    Text = "심연의 꿈속에서, 버림받은 운명들은 자신의 실선을 보았다. 그것들은 울부짖으며, 그 가느다란 실선을 따라 자신들이 온 곳을 향해 꿈틀거린다. 사랑하는 운명의 어머니여…… 저희의 부름이 들리시나이까?"
   },
   MonsterConfig_131443_MonsterName = {
     Text = "「운명의 잔조」"
@@ -774,13 +774,13 @@ local Text_MonsterConfig = readonly({
     Text = "무두개 데미언"
   },
   MonsterConfig_131445_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131445_MonsterName = {
     Text = "전사 모체"
   },
   MonsterConfig_131446_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131446_MonsterName = {
     Text = "쇄상 모체"
@@ -792,49 +792,49 @@ local Text_MonsterConfig = readonly({
     Text = "「장막을 짜는 자」"
   },
   MonsterConfig_131448_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131448_MonsterName = {
     Text = "전사 모체"
   },
   MonsterConfig_131449_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131449_MonsterName = {
     Text = "쇄상 모체"
   },
   MonsterConfig_131629_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131629_MonsterName = {
     Text = "전사 모체"
   },
   MonsterConfig_131630_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131630_MonsterName = {
     Text = "쇄상 모체"
   },
   MonsterConfig_131631_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131631_MonsterName = {
     Text = "전사 모체"
   },
   MonsterConfig_131632_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131632_MonsterName = {
     Text = "쇄상 모체"
   },
   MonsterConfig_131633_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131633_MonsterName = {
     Text = "쇄상 모체"
   },
   MonsterConfig_131634_Desc = {
-    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실타래선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
+    Text = "냉거미 군체의 핵, 자신을 앵커로 삼아 주변에 흩어진 차원 여진을 흡수하며 새로운 냉거미 개체를 생산한다. 아라크네는 가끔 완전한 운명의 실선을 그것에게 하사하곤 하는데——이는 한 마리 냉거미가 닿을 수 있는 최고의 은총이다."
   },
   MonsterConfig_131634_MonsterName = {
     Text = "전사 모체"
@@ -846,7 +846,7 @@ local Text_MonsterConfig = readonly({
     Text = "「문의 열쇠」"
   },
   MonsterConfig_131839_Desc = {
-    Text = "냉주의 자태를 흉내 내며 걷지만, 매달릴 실타래은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
+    Text = "냉거미의 자태를 흉내 내며 걷지만, 매달릴 실선은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
   },
   MonsterConfig_131839_MonsterName = {
     Text = "연옥 거미 떼"
@@ -858,7 +858,7 @@ local Text_MonsterConfig = readonly({
     Text = "냉주 무리"
   },
   MonsterConfig_131841_Desc = {
-    Text = "냉주의 자태를 흉내 내며 걷지만, 매달릴 실타래은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
+    Text = "냉거미의 자태를 흉내 내며 걷지만, 매달릴 실선은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
   },
   MonsterConfig_131841_MonsterName = {
     Text = "연옥 거미 떼"
@@ -870,7 +870,7 @@ local Text_MonsterConfig = readonly({
     Text = "냉주 무리"
   },
   MonsterConfig_131843_Desc = {
-    Text = "냉주의 자태를 흉내 내며 걷지만, 매달릴 실타래은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
+    Text = "냉거미의 자태를 흉내 내며 걷지만, 매달릴 실선은 없다. 주인 없는 하인들은 이미 삭제된 미래를 섬기고 있다."
   },
   MonsterConfig_131843_MonsterName = {
     Text = "연옥 거미 떼"
@@ -888,7 +888,7 @@ local Text_MonsterConfig = readonly({
     Text = "「장막을 짜는 자」"
   },
   MonsterConfig_131884_Desc = {
-    Text = "시녀 중 운명을 '측량'할 권한을 부여받은 개체. 그녀는 모든 운명의 무게를 재고, 운명의 조종자에게 실타래타래의 어긋남을 보고한다. 그 이후에 벌어질 일에 대해서는, 그녀는 결코 관심을 두지 않는다."
+    Text = "시녀 중 운명을 「측량」할 권한을 부여받은 개체. 그녀는 모든 운명의 무게를 재고, 운명의 조종자에게 실선의 어긋남을 보고한다. 그 이후에 벌어질 일에 대해서는, 그녀는 결코 관심을 두지 않는다."
   },
   MonsterConfig_131884_MonsterName = {Text = "측량사"},
   MonsterConfig_131885_Desc = {
@@ -926,7 +926,7 @@ local Text_MonsterConfig = readonly({
     Text = "「헬렌」"
   },
   MonsterConfig_13952_Desc = {
-    Text = "바람처럼 빠른 깨어남체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
+    Text = "바람처럼 빠른 각성체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
   },
   MonsterConfig_13952_MonsterName = {
     Text = "「사슬을 끊는 자」"
@@ -1178,7 +1178,7 @@ local Text_MonsterConfig = readonly({
     Text = "복합형 융식체"
   },
   MonsterConfig_13999_Desc = {
-    Text = "충실타래한 하인, 지극한 효자, 독실타래한 신도. 충성을 나타내는 말이라면 무엇이든 그들을 표현하는 데 쓸 수 있다."
+    Text = "충실한 하인, 지극한 효자, 독실한 신도. 충성을 나타내는 말이라면 무엇이든 그들을 표현하는 데 쓸 수 있다."
   },
   MonsterConfig_13999_MonsterName = {Text = "도해자"},
   MonsterConfig_14000_Desc = {
@@ -1216,7 +1216,7 @@ local Text_MonsterConfig = readonly({
     Text = "「울보 조▼」"
   },
   MonsterConfig_14007_Desc = {
-    Text = "실타래체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
+    Text = "실체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
   },
   MonsterConfig_14007_MonsterName = {Text = "등불"},
   MonsterConfig_14008_Desc = {
@@ -1274,7 +1274,7 @@ local Text_MonsterConfig = readonly({
     Text = "무구의 공허"
   },
   MonsterConfig_14017_Desc = {
-    Text = "여정이 지루해진 로탄은 광적인 전투욕에 빠졌다. 깨어남 후 불굴의 전의를 조심하세요. 매 턴마다 '허약'과 '취약'을 여러 스택 제거할 수 있다."
+    Text = "여정이 지루해진 로탄은 광적인 전투욕에 빠졌다. 각성 후 불굴의 전의를 조심하세요. 매 턴마다 '허약'과 '취약'을 여러 스택 제거할 수 있다."
   },
   MonsterConfig_14017_MonsterName = {
     Text = "「고래의 도약」"
@@ -1330,7 +1330,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_14026_MonsterName = {Text = "선언자"},
   MonsterConfig_14027_Desc = {
-    Text = "바람처럼 빠른 깨어남체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
+    Text = "바람처럼 빠른 각성체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
   },
   MonsterConfig_14027_MonsterName = {Text = "히로"},
   MonsterConfig_14028_Desc = {
@@ -1391,7 +1391,7 @@ local Text_MonsterConfig = readonly({
     Text = "유행을 선도하는 밀랍상 습작. 융식에 대한 끝없는 상상력과 탐구심을 담아 제작했다."
   },
   MonsterConfig_14038_MonsterName = {
-    Text = "실타래험 작품Ⅱ"
+    Text = "실험 작품Ⅱ"
   },
   MonsterConfig_14039_Desc = {
     Text = "그녀는 한때 외로이 떠도는 낙화였지만, 지금은 라이 정신병원의 거주자이자 방벽입니다."
@@ -1483,9 +1483,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_14056_Desc = {
     Text = "늘 허리를 굽히는 과묵한 신사. 필요할 때에만 파트너에게 칭찬의 말을 건넨다."
   },
-  MonsterConfig_14056_MonsterName = {
-    Text = "실타래크햇"
-  },
+  MonsterConfig_14056_MonsterName = {Text = "실크햇"},
   MonsterConfig_140572_Desc = {
     Text = "확고한 지지자, 이것이 그녀가 묘사할 수 있는 이미지의 전부다."
   },
@@ -1517,7 +1515,7 @@ local Text_MonsterConfig = readonly({
     Text = "선원의 애통"
   },
   MonsterConfig_14059_Desc = {
-    Text = "실타래체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
+    Text = "실체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
   },
   MonsterConfig_14059_MonsterName = {Text = "등불"},
   MonsterConfig_14060_Desc = {
@@ -1638,7 +1636,7 @@ local Text_MonsterConfig = readonly({
     Text = "유행을 선도하는 밀랍상 습작. 융식에 대한 끝없는 상상력과 탐구심을 담아 제작했다."
   },
   MonsterConfig_14079_MonsterName = {
-    Text = "실타래험 작품Ⅰ"
+    Text = "실험 작품Ⅰ"
   },
   MonsterConfig_14080_Desc = {
     Text = "단순한 밀랍상 습작. 불가사의한 모양으로 뒤틀렸지만, 그들은 전혀 불평하지 않는다."
@@ -1647,7 +1645,7 @@ local Text_MonsterConfig = readonly({
     Text = "단순한 습작 II"
   },
   MonsterConfig_14081_Desc = {
-    Text = "영원한 왕국의 신도이자 신왕의 가장 충실타래한 종."
+    Text = "영원한 왕국의 신도이자 신왕의 가장 충실한 종."
   },
   MonsterConfig_14081_MonsterName = {Text = "찬송자"},
   MonsterConfig_14082_Desc = {
@@ -1703,13 +1701,13 @@ local Text_MonsterConfig = readonly({
     Text = "「먼바다의 추억」"
   },
   MonsterConfig_14091_Desc = {
-    Text = "변형자들은 유구하고 영원한 이 육체를 택했다. 그들의 기생 공격에 주의하라."
+    Text = "변형자들은 유구하고 변함없는 이 육신을 선택했다. 녀석들의 기생 공격을 주의하라."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "바다의 존재"
   },
   MonsterConfig_14092_Desc = {
-    Text = "변형자들은 유연하고 단단한 이 육체를 택했다. 그들의 기생 공격에 주의하라."
+    Text = "변형자들은 유연하고 견고한 이 육신을 선택했다. 녀석들의 기생 공격을 주의하라."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "바다의 존재"
@@ -1823,7 +1821,7 @@ local Text_MonsterConfig = readonly({
     Text = "광기에 빠진 들개"
   },
   MonsterConfig_14111_Desc = {
-    Text = "실타래체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
+    Text = "실체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
   },
   MonsterConfig_14111_MonsterName = {Text = "등불"},
   MonsterConfig_14112_Desc = {
@@ -2032,8 +2030,92 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "하티 사냥떼"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "「거대 식충」"
+  MonsterConfig_150109_Desc = {
+    Text = "그것은 소망이다. 그것은 폭식이다. 그것은 탐욕이다.\n그것은 산이다."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "「산의 기생충」"
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "그릇 침식괴물"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "그릇 침식괴물"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "식물 침식괴물B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "식물 침식괴물A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "식물 침식괴물 정예"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "식물 침식괴물 보스"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "식물 침식괴물A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "식물 침식괴물B"
+  },
+  MonsterConfig_153213_MonsterName = {
+    Text = "네프레아"
+  },
+  MonsterConfig_153987_MonsterName = {
+    Text = "임시 자리표시 텍스트"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "임시 자리표시 텍스트"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "임시 자리표시 텍스트"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "임시 텍스트"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "임시 자리표시 텍스트"
   },
   MonsterConfig_20789_Desc = {
     Text = "융식액에 잠식당한 미사그 학생, 모습이 처참하다."
@@ -2066,7 +2148,7 @@ local Text_MonsterConfig = readonly({
     Text = "「진홍」"
   },
   MonsterConfig_21380_Desc = {
-    Text = "깨어남체의 전투 능력을 테스트하기 위해 미사그에서 사용하는 생체 모방 개체로, 순수하고 융식 오염이 없다."
+    Text = "각성체의 전투 능력을 테스트하기 위해 미사그에서 사용하는 생체 모방 개체로, 순수하고 융식 오염이 없다."
   },
   MonsterConfig_21380_MonsterName = {
     Text = "「생체용해액-이중」"
@@ -2076,7 +2158,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_22037_MonsterName = {Text = "릴리"},
   MonsterConfig_22057_Desc = {
-    Text = "바람처럼 빠른 깨어남체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
+    Text = "바람처럼 빠른 각성체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
   },
   MonsterConfig_22057_MonsterName = {Text = "히로"},
   MonsterConfig_22159_Desc = {
@@ -2140,13 +2222,13 @@ local Text_MonsterConfig = readonly({
     Text = "「히스테리 환자」"
   },
   MonsterConfig_22336_Desc = {
-    Text = "자발적으로 떠난 히스테리 환자. 이미 현실타래과 기억을 구분하지 못한다."
+    Text = "자발적으로 떠난 히스테리 환자. 이미 현실과 기억을 구분하지 못한다."
   },
   MonsterConfig_22336_MonsterName = {
     Text = "환각을 보는 자"
   },
   MonsterConfig_22337_Desc = {
-    Text = "사랑하는 이에게 버림받은 히스테리 환자. 이미 현실타래과 기억을 구분하지 못한다."
+    Text = "사랑하는 이에게 버림받은 히스테리 환자. 이미 현실과 기억을 구분하지 못한다."
   },
   MonsterConfig_22337_MonsterName = {
     Text = "버려진 자"
@@ -2170,13 +2252,13 @@ local Text_MonsterConfig = readonly({
     Text = "「머리를 수집하는 마녀」"
   },
   MonsterConfig_23773_Desc = {
-    Text = "안돼! 내《론디니움 범죄실타래록》이 어디로 갔지?! 경찰서에서 어렵게 빌려온 건데——사서들의 통곡 속에서, 대마술사 카시아는 지식의 바다에서 새로운 \"감정\"들을 흡수하고 있다."
+    Text = "안돼! 내《론디니움 범죄실록》이 어디로 갔지?! 경찰서에서 어렵게 빌려온 건데——사서들의 통곡 속에서, 대마술사 카시아는 지식의 바다에서 새로운 \"감정\"들을 흡수하고 있다."
   },
   MonsterConfig_23773_MonsterName = {
     Text = "「마술사」"
   },
   MonsterConfig_23774_Desc = {
-    Text = "위대한 마술사 후디니의 화려한 등장! 포스터의 소개에 따르면, 그녀의 공연 도중 41명이 실타래종되었다."
+    Text = "위대한 마술사 후디니의 화려한 등장! 포스터의 소개에 따르면, 그녀의 공연 도중 41명이 실종되었다."
   },
   MonsterConfig_23774_MonsterName = {
     Text = "「위대한 마술사 후디니」"
@@ -2232,7 +2314,7 @@ local Text_MonsterConfig = readonly({
     Text = "소렐의 가장 가까운 시녀. 각종 미백 비법에 푹 빠져있다."
   },
   MonsterConfig_24743_MonsterName = {
-    Text = "「상현달의 시녀」"
+    Text = "「차오르는 달의 시녀」"
   },
   MonsterConfig_25133_Desc = {
     Text = "융식액에 잠식당한 미사그 학생, 모습이 처참하다."
@@ -2295,7 +2377,7 @@ local Text_MonsterConfig = readonly({
     Text = "「조석」"
   },
   MonsterConfig_35132_Desc = {
-    Text = "그는 깊은 잠 속에서 조용히 기다린다. 온 세상의 복종을 기다리며, 현실타래의 경배를 기다린다."
+    Text = "그는 깊은 잠 속에서 조용히 기다린다. 온 세상의 복종을 기다리며, 현실의 경배를 기다린다."
   },
   MonsterConfig_35132_MonsterName = {
     Text = "「신성한 태아」"
@@ -2313,13 +2395,13 @@ local Text_MonsterConfig = readonly({
     Text = "「셀레파이스의 환영」"
   },
   MonsterConfig_35580_Desc = {
-    Text = "그 모습은 크게 변했지만, 어렴풋한 익숙함이 남아 있다. 여러 번 눈길을 주고받은 뒤에서야 당신은 이 괴물이 「재앙」을 피하지 못한 도해자 보조 사제라는 사실타래을 깨달았다."
+    Text = "그 모습은 크게 변했지만, 어렴풋한 익숙함이 남아 있다. 여러 번 눈길을 주고받은 뒤에서야 당신은 이 괴물이 「재앙」을 피하지 못한 도해자 보조 사제라는 사실을 깨달았다."
   },
   MonsterConfig_35580_MonsterName = {
     Text = "「양육자」"
   },
   MonsterConfig_35581_Desc = {
-    Text = "바다 속으로 잠수하여 심해를 건너기 전, 페인 거리가 광장으로 이어지는 좁은 길이었다는 사실타래을 떠올렸다."
+    Text = "바다 속으로 잠수하여 심해를 건너기 전, 페인 거리가 광장으로 이어지는 좁은 길이었다는 사실을 떠올렸다."
   },
   MonsterConfig_35581_MonsterName = {
     Text = "「페인」"
@@ -2421,7 +2503,7 @@ local Text_MonsterConfig = readonly({
     Text = "「조종당한 자」"
   },
   MonsterConfig_36658_Desc = {
-    Text = "그녀는 “재앙”의 침식과 정신 차원의 오염에 끝내 굴복했다. 한때 고귀하고 강력했던 깨어남체는 완전히 광기에 물들었다."
+    Text = "그녀는 “재앙”의 침식과 정신 차원의 오염에 끝내 굴복했다. 한때 고귀하고 강력했던 각성체는 완전히 광기에 물들었다."
   },
   MonsterConfig_36658_MonsterName = {
     Text = "「바다의 @2」"
@@ -2565,13 +2647,13 @@ local Text_MonsterConfig = readonly({
     Text = "아란 전사"
   },
   MonsterConfig_49238_Desc = {
-    Text = "실타래체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
+    Text = "실체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
   },
   MonsterConfig_49238_MonsterName = {
     Text = "아란 등불"
   },
   MonsterConfig_49239_Desc = {
-    Text = "실타래체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
+    Text = "실체화된 등불 교회의 상징. 그 영지의 근원을 추궁하지 말라."
   },
   MonsterConfig_49239_MonsterName = {
     Text = "아란 등불"
@@ -2661,11 +2743,9 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_51385_Desc = {
     Text = "조각가 협회의 개조 산물. 세뇌를 받아 신념에 차 있고, 전투가 길어질수록 더 강해진다."
   },
-  MonsterConfig_51385_MonsterName = {
-    Text = "깨어남자"
-  },
+  MonsterConfig_51385_MonsterName = {Text = "각성자"},
   MonsterConfig_51698_Desc = {
-    Text = "그녀는 “재앙”의 침식과 정신 차원의 오염에 끝내 굴복했다. 한때 고귀하고 강력했던 깨어남체는 완전히 광기에 물들었다."
+    Text = "그녀는 “재앙”의 침식과 정신 차원의 오염에 끝내 굴복했다. 한때 고귀하고 강력했던 각성체는 완전히 광기에 물들었다."
   },
   MonsterConfig_51698_MonsterName = {
     Text = "「바다의 사도」"
@@ -2691,9 +2771,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_53764_Desc = {
     Text = "늘 허리를 굽히는 과묵한 신사. 필요할 때에만 파트너에게 칭찬의 말을 건넨다."
   },
-  MonsterConfig_53764_MonsterName = {
-    Text = "실타래크햇"
-  },
+  MonsterConfig_53764_MonsterName = {Text = "실크햇"},
   MonsterConfig_53768_Desc = {
     Text = "아란인은 비정상적인 번식 능력을 가지고 있지만, 아란의 전사는 여전히 누군가의 아들이자 누군가의 아버지다."
   },
@@ -2741,7 +2819,7 @@ local Text_MonsterConfig = readonly({
     Text = "시 속 인물"
   },
   MonsterConfig_56170_Desc = {
-    Text = "“친애하는 백작 부인, 나의 옛 소망. 이제 당신은 저의 충실타래한 호위가 되었군요. 부디 저 대신 그녀에게 시 한 편을 바쳐주세요.”"
+    Text = "“친애하는 백작 부인, 나의 옛 소망. 이제 당신은 저의 충실한 호위가 되었군요. 부디 저 대신 그녀에게 시 한 편을 바쳐주세요.”"
   },
   MonsterConfig_56170_MonsterName = {
     Text = "백작 부인"
@@ -2801,7 +2879,7 @@ local Text_MonsterConfig = readonly({
     Text = "탐사 고양이"
   },
   MonsterConfig_59745_Desc = {
-    Text = "심사회의 실타래험 산물로, 지금까지 일곱 명의 훈련사에게 상해를 입혔다."
+    Text = "심사회의 실험 산물로, 지금까지 일곱 명의 훈련사에게 상해를 입혔다."
   },
   MonsterConfig_59745_MonsterName = {
     Text = "전투 고양이"
@@ -2892,7 +2970,7 @@ local Text_MonsterConfig = readonly({
     Text = "「@2주자」"
   },
   MonsterConfig_60097_Desc = {
-    Text = "그는 유리에트의 빛을 위해 기꺼이 그림자 속에 엎드렸다. 유리에트의 충실타래한 개가 된 것은 그의 인생에서 가장 숭고한 영광이었다."
+    Text = "그는 유리에트의 빛을 위해 기꺼이 그림자 속에 엎드렸다. 유리에트의 충실한 개가 된 것은 그의 인생에서 가장 숭고한 영광이었다."
   },
   MonsterConfig_60097_MonsterName = {
     Text = "그림자 충견"
@@ -2932,7 +3010,7 @@ local Text_MonsterConfig = readonly({
     Text = "「모방-피에 목마른 환자」"
   },
   MonsterConfig_60495_Desc = {
-    Text = "바람처럼 빠른 깨어남체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
+    Text = "바람처럼 빠른 각성체 암살자, 스스로를 히로라 칭한다. 그녀와 릴리 사이에는 어떤 미묘한 관계가 있는 듯하다..."
   },
   MonsterConfig_60495_MonsterName = {
     Text = "「모방-사슬을 끊는 자」"
@@ -3052,7 +3130,7 @@ local Text_MonsterConfig = readonly({
     Text = "「지혜로운 자」"
   },
   MonsterConfig_67100_Desc = {
-    Text = "그녀는 문을 넘었고, 마침내 우주의 눈먼 혼돈의 진실타래을 보았다. 어리석은 자여, 몸을 굽혀 파멸을 맞이하는 것만이 존재할 수 있는 유일한 미래다."
+    Text = "그녀는 문을 넘었고, 마침내 우주의 눈먼 혼돈의 진실을 보았다. 어리석은 자여, 몸을 굽혀 파멸을 맞이하는 것만이 존재할 수 있는 유일한 미래다."
   },
   MonsterConfig_67100_MonsterName = {
     Text = "「부패한 뇌」"
@@ -3122,7 +3200,7 @@ local Text_MonsterConfig = readonly({
     Text = "「원초적 모독의 시선」"
   },
   MonsterConfig_67707_Desc = {
-    Text = "무질서와 광기야말로 우주의 진실타래이다. 이제 그 진실타래이 당신 앞에 다가왔다."
+    Text = "무질서와 광기야말로 우주의 진실이다. 이제 그 진실이 당신 앞에 다가왔다."
   },
   MonsterConfig_67707_MonsterName = {
     Text = "「원초적 광기의 시선」"
@@ -3152,13 +3230,13 @@ local Text_MonsterConfig = readonly({
     Text = "「원초적 참혹의 시선」"
   },
   MonsterConfig_68700_Desc = {
-    Text = "직시하라, 태초부터 이어져 온 어리석음의 진실타래을..."
+    Text = "직시하라, 태초부터 이어져 온 어리석음의 진실을..."
   },
   MonsterConfig_68700_MonsterName = {
     Text = "「백치의 신의 눈」"
   },
   MonsterConfig_68701_Desc = {
-    Text = "직시하라, 태초부터 이어져 온 어리석음의 진실타래을..."
+    Text = "직시하라, 태초부터 이어져 온 어리석음의 진실을..."
   },
   MonsterConfig_68701_MonsterName = {
     Text = "「백치의 신의 눈」"
@@ -3190,9 +3268,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_72141_Desc = {
     Text = "말세가 도래했고, 남은 영혼들은 서로 부르짖는다: 나와 연락하자."
   },
-  MonsterConfig_72141_MonsterName = {
-    Text = "실타래종자"
-  },
+  MonsterConfig_72141_MonsterName = {Text = "실종자"},
   MonsterConfig_72142_Desc = {
     Text = "재에서 태어났으며, 융식으로 인해 영성의 대부분이 사라졌다."
   },
@@ -3316,13 +3392,13 @@ local Text_MonsterConfig = readonly({
     Text = "최초 변이체"
   },
   MonsterConfig_80576_Desc = {
-    Text = "실타래험체에게는 부모가 없지만, 여전히 '아버지' 역할을 맡아줄 누군가를 간절히 원하고 있다. 설령 그가 자격이 없더라도."
+    Text = "실험체에게는 부모가 없지만, 여전히 '아버지' 역할을 맡아줄 누군가를 간절히 원하고 있다. 설령 그가 자격이 없더라도."
   },
   MonsterConfig_80576_MonsterName = {
     Text = "잔혹한 「아버지」"
   },
   MonsterConfig_80577_Desc = {
-    Text = "실타래험체에게는 부모가 없지만, 여전히 '어머니' 역할을 맡아줄 누군가를 간절히 원하고 있다. 설령 그녀가 자격이 없더라도."
+    Text = "실험체에게는 부모가 없지만, 여전히 '어머니' 역할을 맡아줄 누군가를 간절히 원하고 있다. 설령 그녀가 자격이 없더라도."
   },
   MonsterConfig_80577_MonsterName = {
     Text = "침묵하는 「어머니」"
@@ -3376,7 +3452,7 @@ local Text_MonsterConfig = readonly({
     Text = "밀랍 @2고양이"
   },
   MonsterConfig_81279_Desc = {
-    Text = "당신의 기억에서 추출된 덧없는 환영. 당신은 그것이 진실타래이 아님을 알고 있다."
+    Text = "당신의 기억에서 추출된 덧없는 환영. 당신은 그것이 진실이 아님을 알고 있다."
   },
   MonsterConfig_81279_MonsterName = {
     Text = "「지혜로운 자」"
@@ -3556,7 +3632,7 @@ local Text_MonsterConfig = readonly({
   },
   MonsterConfig_96656_MonsterName = {Text = "추종자"},
   MonsterConfig_96657_Desc = {
-    Text = "“친애하는 백작 부인, 나의 옛 소망. 이제 당신은 저의 충실타래한 호위가 되었군요. 부디 저 대신 그녀에게 시 한 편을 바쳐주세요.”"
+    Text = "“친애하는 백작 부인, 나의 옛 소망. 이제 당신은 저의 충실한 호위가 되었군요. 부디 저 대신 그녀에게 시 한 편을 바쳐주세요.”"
   },
   MonsterConfig_96657_MonsterName = {
     Text = "백작 부인"
@@ -3598,7 +3674,7 @@ local Text_MonsterConfig = readonly({
     Text = "미궁의 거미"
   },
   MonsterConfig_99114_Desc = {
-    Text = "내가 이 세계의 진실타래을 보여주겠어..."
+    Text = "내가 이 세계의 진실을 보여주겠어..."
   },
   MonsterConfig_99114_MonsterName = {
     Text = "「화가」"

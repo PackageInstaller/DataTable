@@ -97,8 +97,7 @@ function AVProVideoPlayer:GetLength()
   if 0 ~= self.length then
     return self.length
   end
-  do return self.mediaPlayer.Info.GetDuration end
-  return self.mediaPlayer.Info.GetDuration, self.mediaPlayer.Info
+  return self.mediaPlayer.Info:GetDuration()
 end
 
 function AVProVideoPlayer:SetPlaybackSpeed(speed)
@@ -192,8 +191,7 @@ function AVProVideoPlayer:GetCurrentTime()
   if string.isempty(self.mediaPath) then
     return 0
   end
-  do return self.mediaPlayer.Control.GetCurrentTime end
-  return self.mediaPlayer.Control.GetCurrentTime, self.mediaPlayer.Control
+  return self.mediaPlayer.Control:GetCurrentTime()
 end
 
 function AVProVideoPlayer:GetTexture(idx)
@@ -201,8 +199,7 @@ function AVProVideoPlayer:GetTexture(idx)
     return
   end
   idx = idx or 0
-  do return self.mediaPlayer.TextureProducer.GetTexture, self.mediaPlayer.TextureProducer end
-  return self.mediaPlayer.TextureProducer.GetTexture, self.mediaPlayer.TextureProducer, idx
+  return self.mediaPlayer.TextureProducer:GetTexture(idx)
 end
 
 function AVProVideoPlayer:RequiresVerticalFlip()
@@ -212,8 +209,7 @@ function AVProVideoPlayer:RequiresVerticalFlip()
   if not self.mediaPlayer.TextureProducer then
     return false
   end
-  do return self.mediaPlayer.TextureProducer.RequiresVerticalFlip end
-  return self.mediaPlayer.TextureProducer.RequiresVerticalFlip, self.mediaPlayer.TextureProducer
+  return self.mediaPlayer.TextureProducer:RequiresVerticalFlip()
 end
 
 function AVProVideoPlayer:UseGammaMaterial()
@@ -241,13 +237,11 @@ function AVProVideoPlayer:GetYpCbCrTransform()
   if not self.mediaPlayer.TextureProducer then
     return Matrix4x4_Identity
   end
-  do return self.mediaPlayer.TextureProducer.GetYpCbCrTransform end
-  return self.mediaPlayer.TextureProducer.GetYpCbCrTransform, self.mediaPlayer.TextureProducer
+  return self.mediaPlayer.TextureProducer:GetYpCbCrTransform()
 end
 
 function AVProVideoPlayer:GetYpCbCrTexture()
-  do return self.GetTexture, self end
-  return self.GetTexture, self, 1
+  return self:GetTexture(1)
 end
 
 function AVProVideoPlayer:OnApplicationPause()

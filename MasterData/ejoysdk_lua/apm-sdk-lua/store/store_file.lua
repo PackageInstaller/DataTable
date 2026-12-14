@@ -23,8 +23,7 @@ local function cvt_to_time_unix_nano(timeMill)
   if nano_time_counter >= 1.0E7 then
     nano_time_counter = 1
   end
-  do return string.format, "%s%06d", (tostring(timeMill)) end
-  return string.format, "%s%06d", tostring(timeMill), nano_time_counter
+  return string.format("%s%06d", tostring(timeMill), nano_time_counter)
 end
 
 local function save_to_file(dtype, data, attr, prefix)

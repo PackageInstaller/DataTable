@@ -99,8 +99,7 @@ function CopyStageDetailView:_InitTableView()
     end
     return #self.monsterList
   end, function(view, index)
-    do return self._MonsterCellAtIndex, self, view end
-    return self._MonsterCellAtIndex, self, view, index
+    return self:_MonsterCellAtIndex(view, index)
   end)
   self.battleRewardView = self:CreateTableview(self.ui.ScrollView_Article, function()
     if not self.battleRewardList then
@@ -108,8 +107,7 @@ function CopyStageDetailView:_InitTableView()
     end
     return #self.battleRewardList
   end, function(view, index)
-    do return self._RewardCellAtIndex, self, view, index end
-    return self._RewardCellAtIndex, self, view, index, self.battleRewardList
+    return self:_RewardCellAtIndex(view, index, self.battleRewardList)
   end)
   self.plotRewardView = self:CreateTableview(self.ui.ScrollView_Reward, function()
     if not self.plotRewardList then
@@ -117,8 +115,7 @@ function CopyStageDetailView:_InitTableView()
     end
     return #self.plotRewardList
   end, function(view, index)
-    do return self._RewardCellAtIndex, self, view, index end
-    return self._RewardCellAtIndex, self, view, index, self.plotRewardList
+    return self:_RewardCellAtIndex(view, index, self.plotRewardList)
   end)
 end
 
@@ -315,8 +312,7 @@ function CopyStageDetailView:_IsShowPrice()
   if 0 ~= self.costItemTid then
     return true
   end
-  do return self._IsShowUnlock end
-  return self._IsShowUnlock, self
+  return self:_IsShowUnlock()
 end
 
 function CopyStageDetailView:_IsShowUnlock()

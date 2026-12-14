@@ -61,8 +61,7 @@ local function createCommonStageModelViews(data)
     for i = 1, #self.stageDataList do
       local stageData = self:GetStageDataByIndex(i)
       local stageId = stageData.stageID
-      local stageCfg = self:GetStageCfg(stageId)
-      if 1 == stageCfg.DailyChallengeMadnessDifficulty or data:ImageMaskVisible(i) then
+      if CopyDataUtils.IsMadnessStage(stageId) or data:ImageMaskVisible(i) then
         break
       end
       index = index + 1
@@ -96,8 +95,7 @@ local function createCommonStageModelViews(data)
   end
   
   function views:GetInitCreationEmptyTips()
-    do return LT.Text end
-    return LT.Text, "StageRelicEmpty"
+    return LT.Text("StageRelicEmpty")
   end
   
   function views:GetStageCfg(stageId)
@@ -155,18 +153,15 @@ local function createCommonStageModelViews(data)
   
   function views:GetStageName(stageId)
     local cfg = DT.Stage[stageId]
-    do return LT.Text end
-    return LT.Text, cfg.Name
+    return LT.Text(cfg.Name)
   end
   
   function views:GetSelectedStageCfg()
-    do return self.GetStageCfg, self end
-    return self.GetStageCfg, self, self.selectedStageId
+    return self:GetStageCfg(self.selectedStageId)
   end
   
   function views:GetSelectedStageName()
-    do return self.GetStageName, self end
-    return self.GetStageName, self, self.selectedStageId
+    return self:GetStageName(self.selectedStageId)
   end
   
   function views:GetSelectedStageDesc()
@@ -258,8 +253,7 @@ local function createCommonStageModelViews(data)
   end
   
   function views:GetSelectedMonsterList()
-    do return CopyDataUtils.GetStageMonsterWithAffixList, self.selectedStageId end
-    return CopyDataUtils.GetStageMonsterWithAffixList, self.selectedStageId, true
+    return CopyDataUtils.GetStageMonsterWithAffixList(self.selectedStageId, true)
   end
   
   function views:GetSelectedCost()
@@ -289,36 +283,30 @@ local function createCommonStageModelViews(data)
     if StageCfgUtils.GetExtraCostItemTid(self.selectedStageId) then
       itemId = StageCfgUtils.GetExtraCostItemTid(self.selectedStageId)
     end
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, itemId
+    return ItemDataUtils.GetItemIcon(itemId)
   end
   
   function views:GetTicketHaveItemNum()
     local itemTid = self:GetCostItemTid()
     if itemTid == CommonDefine.CurrencyType.Energy then
-      do return end
-      return PlayerDataUtils.GetEnergy, nil
+      return PlayerDataUtils.GetEnergy()
     end
-    do return ItemDataUtils.GetItemNum end
-    return ItemDataUtils.GetItemNum, itemTid
+    return ItemDataUtils.GetItemNum(itemTid)
   end
   
   function views:GetCostItemTid()
     if StageCfgUtils.GetExtraCostItemTid(self.selectedStageId) then
-      do return StageCfgUtils.GetExtraCostItemTid end
-      return StageCfgUtils.GetExtraCostItemTid, self.selectedStageId
+      return StageCfgUtils.GetExtraCostItemTid(self.selectedStageId)
     end
     return CommonDefine.CurrencyType.Energy
   end
   
   function views:GetIsDoubleFight()
-    do return CopyDataUtils.IsDoubleFight end
-    return CopyDataUtils.IsDoubleFight, self.selectedStageId
+    return CopyDataUtils.IsDoubleFight(self.selectedStageId)
   end
   
   function views:GetIsShowSweep()
-    do return CopyDataUtils.IsCanSweepInCfg, self.selectedStageId end
-    return CopyDataUtils.IsCanSweepInCfg, self.selectedStageId, self.stageGroupId
+    return CopyDataUtils.IsCanSweepInCfg(self.selectedStageId, self.stageGroupId)
   end
   
   function views:GetIsCanSweep(activityTid)
@@ -336,8 +324,7 @@ local function createCommonStageModelViews(data)
   end
   
   function views:GetCurStar()
-    do return self.GetStar, self end
-    return self.GetStar, self, self.selectedStageId
+    return self:GetStar(self.selectedStageId)
   end
   
   function views:GetIsPassed(stageId)
@@ -417,24 +404,19 @@ local function createCommonStageModelViews(data)
     if showLevelLimit then
       if not self:LevelReach(stageId) then
         local limitLv = stageCfg.PlayerLevel
-        do return LT.Textf, "WeeklyBoss_LvLimit" end
-        return LT.Textf, "WeeklyBoss_LvLimit", limitLv
+        return LT.Textf("WeeklyBoss_LvLimit", limitLv)
       else
-        do return self.RecommendLvCall, self end
-        return self.RecommendLvCall, self, stageCfg.StageLevel, limitLv
+        return self:RecommendLvCall(stageCfg.StageLevel)
       end
     elseif stageData.unlocked then
-      do return self.RecommendLvCall, self end
-      return self.RecommendLvCall, self, stageCfg.StageLevel, limitLv
+      return self:RecommendLvCall(stageCfg.StageLevel)
     else
-      do return self.GetStageUnlockTips, self end
-      return self.GetStageUnlockTips, self, index, limitLv
+      return self:GetStageUnlockTips(index)
     end
   end
   
   function views:RecommendLvCall(lv)
-    do return string.format, "%s%s", (LT.Text("Copy_Recommend_Level")) end
-    return string.format, "%s%s", LT.Text("Copy_Recommend_Level"), lv
+    return string.format("%s%s", LT.Text("Copy_Recommend_Level"), lv)
   end
   
   function views:ImageMaskVisible(index)
@@ -452,13 +434,11 @@ local function createCommonStageModelViews(data)
   end
   
   function views:GetWeekBossRefreshTimeDesc()
-    do return end
-    return DungeonUtils.GetWeekBossRefreshTimeDesc
+    return DungeonUtils.GetWeekBossRefreshTimeDesc()
   end
   
   function views:GetRewardNumLeft()
-    do return end
-    return CopyDataUtils.GetWeekBossRewardCnt
+    return CopyDataUtils.GetWeekBossRewardCnt()
   end
   
   function views:IsHaveMap(stageId)
@@ -552,8 +532,7 @@ local function onSetup(binder, model)
   end
   binder:BindToRaw(function(_, _)
   end, function()
-    do return model.GetTalentGroup end
-    return model.GetTalentGroup, model
+    return model:GetTalentGroup()
   end)
 end
 

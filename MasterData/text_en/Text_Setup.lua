@@ -14,11 +14,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "Change Login Background"
   },
-  Setup_148459_SetupDesc = {
-    Text = "Upon reaching Affinity Level 20, this Awakener will display a special card appearance in Investigation and Traphase battles."
+  Setup_150843_SetupTitle = {
+    Text = "Default Cursor"
   },
-  Setup_148459_SetupTitle = {
-    Text = "\"Scintilla\" Effect"
+  Setup_152418_SetupTitle = {
+    Text = "\"D-Effect Zone\" Not Challenged"
+  },
+  Setup_152419_SetupTitle = {
+    Text = "\"Gifts from Mythag\" Event Updated"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "\"Traphase - All Pick\" Season Tasks Incomplete"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "\"Phantasmal Dive\" Season Tasks Incomplete"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "\"Hectic Skybound Rail\" Season Tasks Incomplete"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "\"Traphase - Draft Pick\" Season Tasks Incomplete"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "Monthly Exchange Store Refresh"
   },
   Setup_18433_SetupTitle = {Text = "Game Text"},
   Setup_18434_SetupTitle = {
@@ -179,7 +197,7 @@ local Text_Setup = readonly({
   Setup_94405_SetupTitle = {
     Text = "Previous Card"
   },
-  Setup_94406_SetupTitle = {Text = "Next Card"},
+  Setup_94406_SetupTitle = {Text = "next card"},
   Setup_94566_SetupTitle = {
     Text = "Battle Dynamic Background"
   }

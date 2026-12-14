@@ -27,12 +27,10 @@ function RelicBattleSceneItemComponent:OnBind(binder)
   binder:SetImage(self.ui.Image_Icon, relicConfig.Icon)
   binder:SetImage(self.ui.Image_Icon_Grey, relicConfig.Icon)
   self.binder:BindToVisible(self.ui.Image_Purify, function()
-    do return RelicCfgUtils.GetRelicBgImage end
-    return RelicCfgUtils.GetRelicBgImage, self.relic.tid
+    return RelicCfgUtils.GetRelicBgImage(self.relic.tid)
   end)
   self.binder:BindToImage(self.ui.Image_Purify, function()
-    do return RelicCfgUtils.GetRelicBgImage end
-    return RelicCfgUtils.GetRelicBgImage, self.relic.tid
+    return RelicCfgUtils.GetRelicBgImage(self.relic.tid)
   end)
   binder:SetActive(self.ui.Btn_Click, true)
   binder:BindButtonClick(self.ui.Btn_Click, System.fn(self, self.OpenRelicDetailPanel))
@@ -83,8 +81,7 @@ function RelicBattleSceneItemComponent:_BindLightState()
     if not layerStateId then
       return false
     end
-    do return self.GetIsLight end
-    return self.GetIsLight, self
+    return self:GetIsLight()
   end)
 end
 
@@ -102,8 +99,7 @@ function RelicBattleSceneItemComponent:_BindGreyState()
   self.binder:BindToRaw(function(_, isGrey)
     self:_SetGreyState(isGrey)
   end, function()
-    do return self.GetIsGrey end
-    return self.GetIsGrey, self
+    return self:GetIsGrey()
   end)
 end
 
@@ -143,8 +139,7 @@ function RelicBattleSceneItemComponent:GetBattleState(stateId)
   if not self._isInBattle or not bg.battleDataCenter then
     return nil
   end
-  do return bg.battleDataCenter.GetPlayerStateById, bg.battleDataCenter end
-  return bg.battleDataCenter.GetPlayerStateById, bg.battleDataCenter, stateId
+  return bg.battleDataCenter:GetPlayerStateById(stateId)
 end
 
 function RelicBattleSceneItemComponent:SetEmptyState()

@@ -5,14 +5,25 @@ function RedDotStageNewTreeWork:ctor(args)
   self.stageTid = args.stageTid
 end
 
+local function IsMainCopyDifficultyFeatureUnlocked(stageTid)
+  local stageCfg = DT.Stage[stageTid]
+  local difficulty = stageCfg and CopyDataUtils.GetMainCopyDifficultyByGroupId(stageCfg.BelongGroup)
+  if nil == difficulty then
+    return true
+  end
+  return CopyMainModel.Instance:CheckMainChapterDifficultyModeUnlocked(difficulty)
+end
+
 function RedDotStageNewTreeWork:Execute()
   if not CopyDataUtils.CheckStageIsUnlocked(self.stageTid) then
     return false
   end
-  do return self.GetServerRedStatus, self, RedPointDataUtils.RedType.NewStageUnlock end
-  return self.GetServerRedStatus, self, RedPointDataUtils.RedType.NewStageUnlock, {
+  if not IsMainCopyDifficultyFeatureUnlocked(self.stageTid) then
+    return false
+  end
+  return self:GetServerRedStatus(RedPointDataUtils.RedType.NewStageUnlock, {
     self.stageTid
-  }, self.stageTid
+  })
 end
 
 return RedDotStageNewTreeWork

@@ -34,8 +34,7 @@ function UISimpleGameObject:InitGetter()
   local getter = {
     __index = function(_, key)
       if rawget(self, key) then
-        do return rawget, self end
-        return rawget, self, key
+        return rawget(self, key)
       end
       if preMt.__index[key] then
         return preMt.__index[key]
@@ -50,8 +49,7 @@ function UISimpleGameObject:InitGetter()
         local realValue = self.gameObject[key]
         if type(realValue) == "function" then
           cacheFuncs[key] = function(_, ...)
-            do return realValue, self.gameObject, ... end
-            return realValue, self.gameObject, ...
+            return realValue(self.gameObject, ...)
           end
           return cacheFuncs[key]
         end

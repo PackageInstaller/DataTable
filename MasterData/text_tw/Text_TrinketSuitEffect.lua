@@ -19,7 +19,7 @@ local Text_TrinketSuitEffect = readonly({
   },
   TrinketSuitEffect_18337_Name = {Text = "海歸線"},
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: 隊伍唯一>：戰鬥開始時，獲得等同於裝備者攻擊力 12% 的力量。若當前界域為深海，效果改為“每回合開始時，有 (50+0.25*隊伍界域精通)%的機會獲得 1 層觸腕集結，超過 100% 時可獲得多層，機率在首領戰中翻倍。"
+    Text = "<TeamUnique: 隊伍唯一>：戰鬥開始時，裝備者獲得等同於自身攻擊力 12% 的力量。若當前界域為「深海」，效果改為每回合開始時，有（50 + 隊伍界域精通 × 0.25）% 的機率獲得 1 層觸腕集結，超過 100% 時可獲得多層，機率在首領戰中翻倍。"
   },
   TrinketSuitEffect_18338_Name = {Text = "詛咒兔"},
   TrinketSuitEffect_18338_SuitEffectDesc_2 = {
@@ -29,7 +29,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "銀鑰充能等級 +7.2"
   },
   TrinketSuitEffect_18339_SuitEffectDesc_2 = {
-    Text = "<TeamUnique: 隊伍唯一>：裝備者的基礎狂氣提升 20 點、裝備者指令卡的暴擊率、暴擊傷害、護盾、回復生命提升 20%。"
+    Text = "<TeamUnique: 隊伍唯一>：裝備者的基礎狂氣提升 20 點，裝備者指令卡的暴擊率、暴擊傷害、護盾、回復生命提升 20%。"
   },
   TrinketSuitEffect_18340_Name = {
     Text = "有機形態"

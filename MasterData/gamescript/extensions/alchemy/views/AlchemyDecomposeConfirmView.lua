@@ -32,8 +32,7 @@ function AlchemyDecomposeConfirmView:_InitDecomposeListView()
     end
     return #self.showItemDataGroup
   end, function(view, index)
-    do return self._DecomposeItemCellAtIndex, self, view end
-    return self._DecomposeItemCellAtIndex, self, view, index
+    return self:_DecomposeItemCellAtIndex(view, index)
   end)
   
   function self.decomposeListView.reloadFinishCallback()
@@ -178,8 +177,7 @@ end
 
 function AlchemyDecomposeConfirmView:_CheckCanDecompose()
   if self:_CheckContainImportantItem() then
-    do return self._CheckVerification end
-    return self._CheckVerification, self
+    return self:_CheckVerification()
   end
   return true
 end
@@ -238,8 +236,7 @@ function AlchemyDecomposeConfirmView:_GetTips()
 end
 
 function AlchemyDecomposeConfirmView:_GetDecomposeItemType(itemData)
-  do return ItemDataUtils.GetItemType end
-  return ItemDataUtils.GetItemType, itemData.tid
+  return ItemDataUtils.GetItemType(itemData.tid)
 end
 
 return AlchemyDecomposeConfirmView

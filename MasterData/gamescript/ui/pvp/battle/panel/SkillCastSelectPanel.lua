@@ -227,8 +227,7 @@ end
 function SkillCastSelectPanel:_SkillCastCardIsConfuse()
   local card = self:_GetCastCard()
   if card then
-    do return card.IsConfuse end
-    return card.IsConfuse, card, nil, nil, nil, nil, nil
+    return card:IsConfuse()
   end
   if bg.isPVP and bg.ultiSkillAwakerTid then
     local skillConfigId = self.data and self.data.skillConfigId
@@ -255,8 +254,7 @@ function SkillCastSelectPanel:_GetRawNameForCastPanel()
   if bg.ultiSkillAwakerTid and SkillDataUtils.CheckIsUltiSkill(skillConfigId) then
     local castRoleUid = self.data.castRoleUid
     local castRole = bg.battleDataCenter:GetRoleDataModel(castRoleUid)
-    do return AwakerDataUtils.GetUltiSkillName, bg.ultiSkillAwakerTid end
-    return AwakerDataUtils.GetUltiSkillName, bg.ultiSkillAwakerTid, castRole, nil, nil, nil, nil, nil
+    return AwakerDataUtils.GetUltiSkillName(bg.ultiSkillAwakerTid, castRole)
   end
   local card = self:_GetCastCard()
   if card then
@@ -265,19 +263,16 @@ function SkillCastSelectPanel:_GetRawNameForCastPanel()
     if table.contains(cardType, "Card_KeeperSkill") and not ItemDataUtils.IsPlayerHasKeeperSkill(skillId) then
       local skillConfig = DT.Skill[skillId]
       if skillConfig then
-        do return LT.Text end
-        return LT.Text, skillConfig.UnknownName, nil, nil, nil, nil
+        return LT.Text(skillConfig.UnknownName)
       end
     end
     local _, potencyLevel = BattleSkillUtils.GetBreakAndPotencyLevel(card.awaker)
     local breakSkillLevel = BattleSkillUtils.GetBreakSkillLevel(card.awaker)
-    do return BattleSkillUtils.GetSkillName, card.configData, breakSkillLevel end
-    return BattleSkillUtils.GetSkillName, card.configData, breakSkillLevel, potencyLevel
+    return BattleSkillUtils.GetSkillName(card.configData, breakSkillLevel, potencyLevel)
   end
   local castRoleUid = self.data.castRoleUid
   local castRole = bg.battleScene:GetRoleByUid(castRoleUid)
-  do return BattleSkillUtils.GetSkillName, DT.Skill[skillConfigId], 0, 0 end
-  return BattleSkillUtils.GetSkillName, DT.Skill[skillConfigId], 0, 0, {awaker = castRole}, breakSkillLevel, potencyLevel
+  return BattleSkillUtils.GetSkillName(DT.Skill[skillConfigId], 0, 0, {awaker = castRole})
 end
 
 function SkillCastSelectPanel:_GetRawDescForCastPanel()
@@ -288,15 +283,13 @@ function SkillCastSelectPanel:_GetRawDescForCastPanel()
   if bg.ultiSkillAwakerTid and SkillDataUtils.CheckIsUltiSkill(skillConfigId) then
     local castRoleUid = self.data.castRoleUid
     local castRole = bg.battleScene:GetRoleByUid(castRoleUid)
-    do return bg.battleDataCenter.GetUltiSkillDesc, bg.battleDataCenter, bg.ultiSkillAwakerTid end
-    return bg.battleDataCenter.GetUltiSkillDesc, bg.battleDataCenter, bg.ultiSkillAwakerTid, castRole
+    return bg.battleDataCenter:GetUltiSkillDesc(bg.ultiSkillAwakerTid, castRole)
   end
   local card = self:_GetCastCard()
   if not card then
     return ""
   end
-  do return card.GetCardDescription end
-  return card.GetCardDescription, card, bg.battleDataCenter, bg.ultiSkillAwakerTid, castRole
+  return card:GetCardDescription()
 end
 
 function SkillCastSelectPanel:_ApplyCastPanelCardDescText(rawDesc)
@@ -337,8 +330,7 @@ function SkillCastSelectPanel:_BindCastPanelCardName()
       end
       self.binder:SetText(self.ui.Text_Card_Name, showName, nil, nil, {OpenConfuseText = isConfuse})
     end, function()
-      do return self._SkillCastCardIsConfuse end
-      return self._SkillCastCardIsConfuse, self
+      return self:_SkillCastCardIsConfuse()
     end)
   end, System.fn(self, self._GetRawNameForCastPanel))
 end
@@ -351,8 +343,7 @@ function SkillCastSelectPanel:_BindCastPanelCardDesc()
     cbinder:BindToRaw(function()
       self:_ApplyCastPanelCardDescText(desc)
     end, function()
-      do return self._SkillCastCardIsConfuse end
-      return self._SkillCastCardIsConfuse, self
+      return self:_SkillCastCardIsConfuse()
     end)
   end, System.fn(self, self._GetRawDescForCastPanel))
 end
@@ -416,8 +407,7 @@ function SkillCastSelectPanel:ShowCastMate()
 end
 
 function SkillCastSelectPanel:GetMateCamp()
-  do return bg.battleDataCenter.GetRoleCamp, bg.battleDataCenter end
-  return bg.battleDataCenter.GetRoleCamp, bg.battleDataCenter, self.data.castRoleUid
+  return bg.battleDataCenter:GetRoleCamp(self.data.castRoleUid)
 end
 
 function SkillCastSelectPanel:GetEnemyCamp()

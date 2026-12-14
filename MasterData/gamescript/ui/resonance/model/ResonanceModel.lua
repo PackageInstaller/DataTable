@@ -9,8 +9,7 @@ local function createResonanceModelState(resonanceGroupId)
   }
   
   function state.resonancesList()
-    do return ResonanceDataUtils.GetResonanceConfigByGroupId end
-    return ResonanceDataUtils.GetResonanceConfigByGroupId, resonanceGroupId
+    return ResonanceDataUtils.GetResonanceConfigByGroupId(resonanceGroupId)
   end
   
   function state.resonanceGroupId()
@@ -91,8 +90,7 @@ local function createResonanceModelViews(data)
     if not lvCfg then
       return ""
     end
-    do return string.format, "Lv.%d   %s", level, LT.Text(lvCfg.Desc) end
-    return string.format, "Lv.%d   %s", level, LT.Text(lvCfg.Desc)
+    return string.format("Lv.%d   %s", level, LT.Text(lvCfg.Desc))
   end
   
   function views:GetResonanceLevelDescColor(tId, level)
@@ -109,13 +107,11 @@ local function createResonanceModelViews(data)
   end
   
   function views:GetResonanceName(tId)
-    do return ResonanceDataUtils.GetResonanceName end
-    return ResonanceDataUtils.GetResonanceName, tId
+    return ResonanceDataUtils.GetResonanceName(tId)
   end
   
   function views:CheckResonanceMaxLevel(tId)
-    do return ResonanceDataUtils.IsResonanceArriveMaxLevel end
-    return ResonanceDataUtils.IsResonanceArriveMaxLevel, tId
+    return ResonanceDataUtils.IsResonanceArriveMaxLevel(tId)
   end
   
   function views:CheckResonanceUpgradeButtonState(tId)
@@ -144,21 +140,17 @@ local function createResonanceModelViews(data)
       return "<color=#ffffff>" .. LT.Text("ResonanceArriveMaxLevelText") .. "</color>"
     end
     if 0 == ResonanceDataUtils.GetResonanceLevel(tId) then
-      do return LT.Text end
-      return LT.Text, "ResonanceActiveText", "</color>"
+      return LT.Text("ResonanceActiveText")
     end
-    do return LT.Text end
-    return LT.Text, "ResonanceUpgradeText", "</color>"
+    return LT.Text("ResonanceUpgradeText")
   end
   
   function views:CheckResonanceUpgradeMaterialEnough(tId)
-    do return ResonanceDataUtils.IsResonanceUpgradeMaterialEnough end
-    return ResonanceDataUtils.IsResonanceUpgradeMaterialEnough, tId
+    return ResonanceDataUtils.IsResonanceUpgradeMaterialEnough(tId)
   end
   
   function views:GetResonanceGroupTotalLevel(resonanceGroupId)
-    do return ResonanceDataUtils.GetResonanceGroupTotalLevel end
-    return ResonanceDataUtils.GetResonanceGroupTotalLevel, resonanceGroupId
+    return ResonanceDataUtils.GetResonanceGroupTotalLevel(resonanceGroupId)
   end
   
   function views:GetResonanceStory(tId)
@@ -167,8 +159,7 @@ local function createResonanceModelViews(data)
     if not lvCfg then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, lvCfg.Story
+    return LT.Text(lvCfg.Story)
   end
   
   return views

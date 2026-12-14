@@ -117,8 +117,7 @@ function M.get_env()
     return l_env
   end
   local EI = require("ejoysdk_lua.ejoysdk_init")
-  do return end
-  return EI.env
+  return EI.env()
 end
 
 function M.set_url_base(url_base)
@@ -262,18 +261,15 @@ local function get_local_config(namespace, product_code)
 end
 
 function M.get_configs(product_code)
-  do return UTIL.deepcopy, get_local_configs_with_product(product_code) end
-  return UTIL.deepcopy, get_local_configs_with_product(product_code)
+  return UTIL.deepcopy(get_local_configs_with_product(product_code))
 end
 
 function M.get_config(namespace, product_code)
-  do return UTIL.deepcopy, get_local_config(namespace, product_code) end
-  return UTIL.deepcopy, get_local_config(namespace, product_code)
+  return UTIL.deepcopy(get_local_config(namespace, product_code))
 end
 
 function M.get_global_config(namespace)
-  do return M.get_config, namespace end
-  return M.get_config, namespace, M.global_pcode
+  return M.get_config(namespace, M.global_pcode)
 end
 
 function M.set_ex_info(namespace, np_ex_info)
@@ -283,13 +279,11 @@ function M.set_ex_info(namespace, np_ex_info)
 end
 
 function M.get_ex_info(namespace)
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, cache_ex_infos[namespace]
+  return UTIL.deepcopy(cache_ex_infos[namespace])
 end
 
 function M.get_ex_infos()
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, cache_ex_infos
+  return UTIL.deepcopy(cache_ex_infos)
 end
 
 local random_time_in_mills = 0
@@ -437,16 +431,14 @@ function M.role_info()
   if not role_info then
     role_info = {}
   end
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, role_info
+  return UTIL.deepcopy(role_info)
 end
 
 function M.acc_info()
   if not acc_info then
     acc_info = {}
   end
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, acc_info
+  return UTIL.deepcopy(acc_info)
 end
 
 function M.env_info()
@@ -503,8 +495,7 @@ function M.env_info()
       env_info.devInfo[UIM.PKG_INFO_KEY.KEY_CLOUD_GAME_RUN_MODE] = pkg_info[UIM.PKG_INFO_KEY.KEY_CLOUD_GAME_RUN_MODE]
     end
   end
-  do return UTIL.deepcopy end
-  return UTIL.deepcopy, env_info, require("ejoysdk_lua.user_info_manager"), env_info.devInfo, UIM.PKG_INFO_KEY.KEY_CLOUD_GAME_RUN_MODE, pkg_info[UIM.PKG_INFO_KEY.KEY_CLOUD_GAME_RUN_MODE], nil, nil, env_info.gmInfo
+  return UTIL.deepcopy(env_info)
 end
 
 function M.reset_env_info()
@@ -886,8 +877,7 @@ local function gangplank_exit_handler()
 end
 
 function M.get_config_for_unittest()
-  do return end
-  return get_local_configs_with_product, nil
+  return get_local_configs_with_product()
 end
 
 function M.update_config_for_unittest(_ns_config)

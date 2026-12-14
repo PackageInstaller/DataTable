@@ -12,13 +12,11 @@ function TutorialMainView:ctor(tidGroup)
   self._flushRewardAfterBagUpdate = false
   self._tabGroup = {}
   self._itemTableView = nil
-  self._cellTemplate = nil
   self._scrollContent = nil
   self._tmpTextMat = nil
 end
 
 function TutorialMainView:OnBuildView()
-  self._cellTemplate = UIUtils.ReplaceCircularListWithTable(self.ui.ScrollView_Toturial_Item)
   self:_BuildItemTableView()
   self:_BuildTabGroup()
 end
@@ -52,7 +50,6 @@ function TutorialMainView:OnExitView()
   if TaskModel.Instance:GetCurTaskPage() == cd.TaskPage.Tutorial then
     self:ReqTutorialFinishReadCb()
   end
-  UIUtils.DestroyRuntimeTableComponent(self.ui.ScrollView_Toturial_Item)
   self._itemTableView = nil
   Super.OnExitView(self)
 end
@@ -94,18 +91,13 @@ function TutorialMainView:_InitBevelKeyword()
 end
 
 function TutorialMainView:_BuildItemTableView()
-  if IsNil(self._cellTemplate) then
-    Logger.Error("TutorialMainView missing CircularScrollView itemGameObject")
-    return
-  end
-  local cellRT = self._cellTemplate:GetComponent(typeof(CS.UnityEngine.RectTransform))
-  local width = cellRT and cellRT.sizeDelta.x or 560
-  local height = cellRT and cellRT.sizeDelta.y or 120
+  local cellTrans = self.ui.UI_Course_Panel_Item.transform
+  local width = cellTrans.sizeDelta.x
+  local height = cellTrans.sizeDelta.y
   self._itemTableView = self:CreateTableview(self.ui.ScrollView_Toturial_Item, function()
     return #TutorialMainModel.Instance:GetCurShowItemGroup()
   end, function(view, index)
-    do return self._OnItemCellAtIndex, self, view end
-    return self._OnItemCellAtIndex, self, view, index
+    return self:_OnItemCellAtIndex(view, index)
   end, function()
     return width, height
   end)
@@ -114,8 +106,7 @@ end
 function TutorialMainView:_OnItemCellAtIndex(view, index)
   local itemGroup = TutorialMainModel.Instance:GetCurShowItemGroup()
   local tutorialData = itemGroup[index]
-  local cell = view:DequeueCell()
-  cell = cell or view:AddChild(self._cellTemplate)
+  local cell = self:DequeueCell(view, self.ui.UI_Course_Panel_Item)
   if tutorialData then
     local tid = tutorialData.tid
     self:AddViewComponentOnce(cell.gameObject, TutorialMainScrollItem, {

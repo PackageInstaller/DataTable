@@ -39,7 +39,7 @@ local Turntable = readonly({
     CnID = "转盘@墨菲万圣节时装抽取",
     BaseSortID = 2,
     Cost = {
-      97992,
+      154122,
       0,
       1,
       2,

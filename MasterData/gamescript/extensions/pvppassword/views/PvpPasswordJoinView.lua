@@ -48,8 +48,7 @@ function PvpPasswordJoinView:SetCodeFromClipbord()
 end
 
 function PvpPasswordJoinView:GetPassword()
-  do return self.GetInputText, self end
-  return self.GetInputText, self, self.ui.Input_Password
+  return self:GetInputText(self.ui.Input_Password)
 end
 
 function PvpPasswordJoinView:_OnBtnCancel()

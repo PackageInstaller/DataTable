@@ -22,8 +22,7 @@ function CollectionHallCfgUtils.GetCollectionRelicCfg(collectionTid)
     return nil
   end
   local relicTid = cfg.UnlockCondPara and cfg.UnlockCondPara[1]
-  do return RelicCfgUtils.GetCfg end
-  return RelicCfgUtils.GetCfg, relicTid
+  return RelicCfgUtils.GetCfg(relicTid)
 end
 
 function CollectionHallCfgUtils.GetCollectionItemCfg(collectionTid)
@@ -34,8 +33,7 @@ function CollectionHallCfgUtils.GetCollectionItemCfg(collectionTid)
     return nil
   end
   local itemTid = cfg.UnlockCondPara and cfg.UnlockCondPara[1]
-  do return ItemCfgUtils.GetCfg end
-  return ItemCfgUtils.GetCfg, itemTid, trinketFeatureTid
+  return ItemCfgUtils.GetCfg(itemTid)
 end
 
 function CollectionHallCfgUtils.GetCollectionHistoryTitle(collectionTid)
@@ -56,8 +54,7 @@ end
 
 function CollectionHallCfgUtils.GetContentList(collectionTid)
   local desc = CollectionHallCfgUtils.GetCfgField("Desc", collectionTid)
-  do return StrUtils.SplitTitleAndContent, LT.Text(desc) end
-  return StrUtils.SplitTitleAndContent, LT.Text(desc)
+  return StrUtils.SplitTitleAndContent(LT.Text(desc))
 end
 
 function CollectionHallCfgUtils.ResetMainBgMusic()

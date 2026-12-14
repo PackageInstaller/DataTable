@@ -98,6 +98,7 @@ function BEBeforeUseCard:__CostEnergy(card, data)
       consumeCost = card:ResolveVariableConsumeCost(energy)
     end
     realCost = player:ConsumeEnergy(consumeCost, data, castRoleUid)
+    data.castValue = realCost
     card.realCost = realCost
     card:AddConsumeEnergyStats(realCost)
   end

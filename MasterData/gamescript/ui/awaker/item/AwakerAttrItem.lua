@@ -9,6 +9,7 @@ function AwakerAttrItem:ctor(res, data)
   self.specialShowText = data.specialShowText
   self.showAttr = data.showAttr
   self.useOriginDemical = data.useOriginDemical
+  self.showRecAttr = data.showRecAttr
   self.getAttrValue = data.getAttrValue
   if data.level then
     self.level = data.level
@@ -21,8 +22,7 @@ end
 
 function AwakerAttrItem:_GetAttrValue()
   if self.getAttrValue then
-    do return end
-    return self.getAttrValue
+    return self.getAttrValue()
   else
     return self.clientAttr and self.clientAttr.count or 0
   end
@@ -45,15 +45,13 @@ function AwakerAttrItem:OnBind(binder)
     if not tid or 0 == tid then
       return ""
     end
-    do return LT.Text end
-    return LT.Text, DT.ActorAttrType[tid].Text
+    return LT.Text(DT.ActorAttrType[tid].Text)
   end)
   binder:BindToText(self.ui.Text_Count, function()
     if self.isPreview then
       local attrName = DT.ActorAttrType[self.clientAttr.tid].Name
       local val = AwakerDataUtils.GetAwakerBaseAttrValueByAwakerData(self.awakerTid, self.previewLevel, attrName, self.awakerData)
-      do return LT.Textf, "MaxLvPreview_Txt" end
-      return LT.Textf, "MaxLvPreview_Txt", val, self.awakerData, nil, nil, nil
+      return LT.Textf("MaxLvPreview_Txt", val)
     end
     if self.showAttr then
       return self.showAttr.textCount or ""
@@ -119,6 +117,11 @@ function AwakerAttrItem:OnBind(binder)
     end
     return DT.ActorAttrType[tid].Icon
   end)
+  if self.ui.Image_Rec_Attr then
+    binder:BindToVisible(self.ui.Image_Rec_Attr, function()
+      return self.showRecAttr == true
+    end)
+  end
   if self.ui.Group_Icon then
     binder:BindToVisible(self.ui.Group_Icon, System.fn(self, self._GroupTipVisibleFunc))
   end

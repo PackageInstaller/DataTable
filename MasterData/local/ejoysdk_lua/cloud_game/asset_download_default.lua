@@ -33,8 +33,7 @@ end
 
 function M._get_file_content(file)
   local file_path = download_utils.download_folder .. file
-  do return download_utils.get_file_content end
-  return download_utils.get_file_content, file_path
+  return download_utils.get_file_content(file_path)
 end
 
 function M.get_current_download_url()

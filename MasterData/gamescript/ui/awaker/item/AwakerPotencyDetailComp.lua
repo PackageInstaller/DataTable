@@ -24,8 +24,7 @@ function AwakerPotencyDetailComp:OnBind(binder)
     local awakerTid = self.model.selectAwakerId
     self.model:ReqActivePotency(awakerTid, OnSuccess)
   end, System.fn(self, self._GetBtnActiveState), function()
-    do return LT.Text end
-    return LT.Text, "AwakerPotencyBtnText"
+    return LT.Text("AwakerPotencyBtnText")
   end, nil, nil, nil)
   binder:BindToVisible(self.ui.Group_Unique, function()
     return true
@@ -74,12 +73,10 @@ function AwakerPotencyDetailComp:OnBind(binder)
   end, nil, nil, true)
   binder:BindToText(self.ui.Text_Warning_CN, function()
     if not AwakerDataUtils.HasOwnedAwaker(self.model.selectAwakerId) then
-      do return LT.Text end
-      return LT.Text, "AwakerNotObtained"
+      return LT.Text("AwakerNotObtained")
     end
     if self.model.potencyActiveState == AwakerPotencyState.Locked then
-      do return LT.Text end
-      return LT.Text, "NeedToActivateTheFrontPotency"
+      return LT.Text("NeedToActivateTheFrontPotency")
     end
     return ""
   end)
@@ -246,8 +243,7 @@ end
 function AwakerPotencyDetailComp:_GetCurPotencyIndex()
   local curActivePotencyIndex = self.model.curActivePotencyIndex
   local startIndex = AwakerDataUtils.GetAwakerAttrPotencyStartIndex(self.model.selectAwakerId) - 1
-  do return math.max, startIndex end
-  return math.max, startIndex, curActivePotencyIndex
+  return math.max(startIndex, curActivePotencyIndex)
 end
 
 function AwakerPotencyDetailComp:_RefreshPotencyExtraAttr()
@@ -356,8 +352,7 @@ function AwakerPotencyDetailComp:_GetPotencyTypeName()
   if 0 == self.model.selectPotency then
     return
   end
-  do return self.model.GetPotencyTypeName, self.model end
-  return self.model.GetPotencyTypeName, self.model, self.model.selectPotency
+  return self.model:GetPotencyTypeName(self.model.selectPotency)
 end
 
 function AwakerPotencyDetailComp:_ShowCostItem()

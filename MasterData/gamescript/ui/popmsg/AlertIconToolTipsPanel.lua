@@ -24,28 +24,22 @@ function AlertIconToolTipsPanel:OnBind(binder)
   binder:SetActive(self.ui.Text_Level, false)
   binder:SetActive(self.ui.DescView, false)
   binder:BindToText(self.ui.Text_Count, function()
-    do return model.GetOwnText end
-    return model.GetOwnText, model
+    return model:GetOwnText()
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return model.GetTitle end
-    return model.GetTitle, model
+    return model:GetTitle()
   end)
   binder:BindToText(self.ui.Text_Desc_1, function()
-    do return model.GetDesc end
-    return model.GetDesc, model
+    return model:GetDesc()
   end)
   binder:BindToText(self.ui.Text_Desc, function()
-    do return model.GetDesc end
-    return model.GetDesc, model
+    return model:GetDesc()
   end)
   binder:BindToImage(self.ui.Icon_Article, function()
-    do return model.GetIcon end
-    return model.GetIcon, model
+    return model:GetIcon()
   end)
   binder:BindToImage(self.ui.Icon_Article_2, function()
-    do return model.GetIcon end
-    return model.GetIcon, model
+    return model:GetIcon()
   end)
   binder:BindToVisible(self.ui.Group_Article, function()
     return not self.isSchoolEffectTip
@@ -134,8 +128,7 @@ function AlertIconToolTipsPanel:GetRootPosition()
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(self.rootGameObject.transform.position, CS.UnityEngine.GameObject.Find("UIRoot"):GetComponent(typeof(RectTransform)), CameraManager:GetUICamera())
   local rootSize = self.rootGameObject:GetComponent(typeof(RectTransform)).sizeDelta
   local Pivot = self.rootGameObject.transform.pivot
-  do return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x end
-  return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y, (1 - Pivot.y) * rootSize.y, rootSize.y
+  return CS.UnityEngine.Vector2(localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y)
 end
 
 function AlertIconToolTipsPanel:_AdjustByWorldPosition()

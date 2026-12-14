@@ -5,8 +5,7 @@ function RedDotMainStageGroupDifficultyEntryWork:ctor(args)
 end
 
 function RedDotMainStageGroupDifficultyEntryWork:Execute()
-  do return Super.Execute end
-  return Super.Execute, self
+  return Super.Execute(self)
 end
 
 return RedDotMainStageGroupDifficultyEntryWork

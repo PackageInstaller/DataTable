@@ -9,8 +9,7 @@ function RedDotSubplotStageGroupEntryWork:Execute()
   if not SubplotRedUtils.CheckGroupRedValid(self.stageGroupTid) then
     return false
   end
-  do return Super.Execute end
-  return Super.Execute, self
+  return Super.Execute(self)
 end
 
 return RedDotSubplotStageGroupEntryWork

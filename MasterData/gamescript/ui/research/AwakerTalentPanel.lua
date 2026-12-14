@@ -18,8 +18,7 @@ end
 function AwakerTalentPanel:BindActiveNum()
   local binder = self.binder
   binder:BindToText(self.ui.Text_Num, function()
-    do return self.model.GetActiveNumStr end
-    return self.model.GetActiveNumStr, self.model
+    return self.model:GetActiveNumStr()
   end)
 end
 
@@ -68,8 +67,7 @@ function AwakerTalentPanel:BindScrollView()
 end
 
 function AwakerTalentPanel:_GetEffectList()
-  do return self.model.GetCurList end
-  return self.model.GetCurList, self.model
+  return self.model:GetCurList()
 end
 
 function AwakerTalentPanel:_OnEffectListItemUpdate(itemBinder, gameObj, index)

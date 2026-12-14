@@ -4,7 +4,7 @@ local readonly = System.readonly
 local Text_CollectionHall = readonly({
   CollectionHall_100308_Title = {Text = "Paradeis"},
   CollectionHall_100309_Title = {
-    Text = "Lienzo espantoso"
+    Text = "Pintura de aberración"
   },
   CollectionHall_100310_Title = {
     Text = "Día polar eterno"
@@ -17,16 +17,16 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_100442_Title = {Text = "Pickman"},
   CollectionHall_100458_Desc = {
-    Text = "Deja tus preocupaciones de lado por ahora y deja que lafatiga se disipe rápidamente. \n Tomemos un breve descanso junto a la cálida hoguera."
+    Text = "Dejemos las preocupaciones a un lado por un momento y alejemos la fatiga rápidamente. \n Vamos a descansar un poco junto a la cálida fogata."
   },
   CollectionHall_100458_LockTip = {
     Text = "Completar el errante \"El día inmortal\""
   },
   CollectionHall_100458_Title = {
-    Text = "Respiro junto al fuego"
+    Text = "Descanso junto a la fogata"
   },
   CollectionHall_100459_Desc = {
-    Text = "Quema, quema, deja que todo lo que te pertenece se queme por completo. \n Entonces en esa llama interminable, ¡comienza tu funeral con el mundo!"
+    Text = "¡Quema, quema, quema todo lo que te pertenece!\n¡Y luego, en ese fuego eterno, da inicio a tu funeral y al del mundo!"
   },
   CollectionHall_100459_LockTip = {
     Text = "Completar el errante \"El día inmortal\""
@@ -35,61 +35,61 @@ local Text_CollectionHall = readonly({
     Text = "Funeral en llamas"
   },
   CollectionHall_100460_Desc = {
-    Text = "\"Lo he dicho antes, no importa los medios, traeré a todos a casa.\"\n\"Quemaré todo lo que me pertenece, y luego...\n\"Con este infierno de las estrellas, quemaré este mundo falso, sucio y caótico hasta cenizas!\"\n\"¡Lo declaro en nombre de Kathigu-Ra!\"\n\"¡La aurora vendrá!\""
+    Text = "\"Lo he dicho, de una forma u otra, llevaré a todos a casa.\"\n\"Quemaré todo lo que me pertenece y luego...\"\n\"¡Con este fuego infernal proveniente de las estrellas, reduciré a cenizas este mundo falso, impuro y caótico!\"\n\"¡Lo declaro en nombre de Ketigura!\"\n\"¡El amanecer se acerca!\""
   },
   CollectionHall_100460_LockTip = {
     Text = "Completar el errante \"El día inmortal\""
   },
   CollectionHall_100460_Title = {
-    Text = "El amanecer que quema todo"
+    Text = "Amanecer que quema todo"
   },
   CollectionHall_100461_Desc = {
-    Text = "La locura de la muerte gira como un caleidoscopio, el dulce olor metálico que surge de la enfermedad y los cadáveres es el mejor incienso. Levantas tus copas desde lejos, separados por innumerables almas que se dirigen a su perdición—si la muerte está destinada, dejemos que apresurémonos alegremente a este baile, y juntos, con el último latido de la danza, zambullámonos en las puertas del Infierno."
+    Text = "La locura de la muerte gira como un caleidoscopio, el hedor dulce de la enfermedad y los cadáveres es el mejor incienso. Ustedes levantan sus copas a través de innumerables personas que se dirigen a la muerte. — Si la muerte es inevitable, entonces vayamos con alegría a este baile, y al último compás de nuestros pasos, caigamos juntos en la puerta del infierno."
   },
   CollectionHall_100461_LockTip = {
-    Text = "Completa \"Banquete Ardiente\" en dificultad Difícil en La Errante"
+    Text = "Pasar Inmersión en la conciencia \"Banquete ardiente\": Dificultad"
   },
   CollectionHall_100461_Title = {
-    Text = "Vino, flores y muerte gloriosa"
+    Text = "Vino tinto, flores y muerte gloriosa"
   },
   CollectionHall_100462_Desc = {
-    Text = "Hace mucho, mucho tiempo, ella fue la soberana dictatorial del universo, y todo lo que veía pertenecía a sus súbditos.\nMucho, mucho tiempo después, todo lo que podía ver en sus ojos era polvo infinito, y desde entonces, todo lo que gobernaba era desolación y soledad."
+    Text = "Hace mucho, mucho tiempo, ella era la emperatriz dictadora del universo, todo lo que veía pertenecía a su dominio. \nMucho, mucho después, en sus ojos solo podía ver un polvo sin fin, y desde entonces, lo que gobernaba solo era desolación y soledad."
   },
   CollectionHall_100462_LockTip = {
-    Text = "Completa \"Banquete Ardiente\" en La Errante"
+    Text = "Pasar Inmersión en la conciencia \"Banquete ardiente\""
   },
   CollectionHall_100462_Title = {
     Text = "Reina de la desolación"
   },
   CollectionHall_100463_Desc = {
-    Text = "Ella es desenfrenada, violenta y caprichosa, pero también es benévola, erudita y llena de sabiduría. \n Ella es la tirana de la depravación y la protectora de los corderos; te concede amor y también te concede muerte. Todos los seres vivos en esta tierra deben arrastrarse a sus pies, llamando respetuosamente su nombre. \n Sumérgete en el baile de la Reina, y luego con ella, hundirte en la eterna llama negra."
+    Text = "Ella es salvaje, violenta, caprichosa, pero también es compasiva, erudita y llena de sabiduría. \n Es una tirana depravada, pero también la protectora del cordero; te otorga amor y también la muerte. Todas las criaturas de esta tierra deben postrarse a sus pies, llamando su nombre con respeto. \n Déjate llevar en el baile de la reina y luego, junto a ella, sumérgete en las eternas llamas negras."
   },
   CollectionHall_100463_LockTip = {
-    Text = "Completa \"Banquete Ardiente\" en La Errante"
+    Text = "Pasar Inmersión en la conciencia \"Banquete ardiente\""
   },
   CollectionHall_100463_Title = {
-    Text = "Un brindis por la muerte"
+    Text = "Banquete de muerte"
   },
   CollectionHall_100464_Desc = {
-    Text = "Si solo puedes hacer una última cosa antes de morir, entonces baila.\nBebe el dulce vino, traga la deliciosa carne asada y gira libremente en el festín de la música.\nDeja que el último reflejo de este mundo en tus ojos aún brille con una luz dorada embriagadora."
+    Text = "Si solo pudieras hacer una última cosa antes de morir, entonces baila. \n Bebe el dulce vino, traga la deliciosa carne asada, y gira con alegría al ritmo de la música festiva. \n Que el último reflejo de este mundo brille con un deslumbrante oro embriagador."
   },
   CollectionHall_100464_LockTip = {
-    Text = "Completa \"Banquete Ardiente\" en dificultad Difícil en La Errante"
+    Text = "Pasar Inmersión en la conciencia \"Banquete ardiente\": Dificultad"
   },
   CollectionHall_100464_Title = {
     Text = "Máscara de la plaga"
   },
   CollectionHall_100465_Desc = {
-    Text = "Ella siempre ve el glorioso pasado en el lago.\nLos recuerdos desgastados son como falsos sueños; en el sueño, ella se sienta en medio de ruinas infinitas, presenciando cómo todo lo que le pertenece se desvanece como fantasmas.\nCuando incluso ese sueño sea olvidado, el flautista vendrá a través de la niebla, guiándola hacia el camino de regreso para los que se han ido."
+    Text = "Ella siempre ve los espléndidos días pasados en el lago.\nLos recuerdos erosionados son como sueños falsos, en los que ella se sienta en medio de ruinas infinitas, atestiguando cómo todo lo que le pertenece se desvanece como un espejismo.\nCuando incluso ese sueño esté a punto de ser olvidado, el mensajero que toca la flauta atraviesa la niebla y la guía hacia el camino de regreso de los que han partido."
   },
   CollectionHall_100465_LockTip = {
-    Text = "Completa \"Banquete Ardiente\" en La Errante"
+    Text = "Pasar Inmersión en la conciencia \"Banquete ardiente\""
   },
   CollectionHall_100465_Title = {
     Text = "Reflejo en el lago"
   },
   CollectionHall_100466_Desc = {
-    Text = "La existencia eterna entre las estrellas abre sus ojos una vez más, lanzando su poder inmortal sobre este planeta turbio, sucio y, sin embargo, increíblemente azul, \n tal como lo hizo cuando el sol brilló hace cuatro mil millones de años."
+    Text = "La existencia que nunca se apaga entre las estrellas vuelve a abrir los ojos, proyectando su poder inmortal sobre este planeta turbio, sucio pero increíblemente azul, \n igual que cuando el sol, que cubría el cielo, llegó hace cuatro mil millones de años."
   },
   CollectionHall_100466_LockTip = {
     Text = "Completar el errante \"El día inmortal\""
@@ -126,7 +126,7 @@ local Text_CollectionHall = readonly({
     Text = "Ella se desvanece más allá de la memoria y el pasado, cruza el lodazal de la muerte y la vida, reuniéndose en silencio contigo."
   },
   CollectionHall_117958_LockTip = {
-    Text = "Desbloquear al completar la investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_117958_Title = {
     Text = "Reencuentro en el ataúd"
@@ -135,7 +135,7 @@ local Text_CollectionHall = readonly({
     Text = "La poesía, las emociones, los recuerdos, la moral... todo es un estorbo. Este concepto, los poetas nunca lo entienden."
   },
   CollectionHall_117959_LockTip = {
-    Text = "Completa el registro especial \"Hábito de la Rosa\" en dificultad Difícil"
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\" en dificultad difícil"
   },
   CollectionHall_117959_Title = {
     Text = "Cité Festival"
@@ -162,7 +162,7 @@ local Text_CollectionHall = readonly({
     Text = "Cada vez que escribe un versículo, florece un pétalo, piensa. \n Riega las frases con su vida, cuando el último salmo esté terminado, podrán regresar al jardín del pasado."
   },
   CollectionHall_117962_LockTip = {
-    Text = "Completa el registro especial \"Hábito de la Rosa\" en dificultad Difícil"
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\" en dificultad difícil"
   },
   CollectionHall_117962_Title = {
     Text = "El último salmo"
@@ -178,7 +178,7 @@ local Text_CollectionHall = readonly({
     Text = "Canta en voz alta, baila, mientras la miel y la leche se entrelazan junto al fuego.\nEl final se acerca, con pies que suben, brazos entrelazados y cuellos inclinados para un beso—¡procrea! ¡Procrea! Bajo la sombra del árbol madre, eventualmente habrá descendencia que recibirá favor!"
   },
   CollectionHall_117964_LockTip = {
-    Text = "Desbloquear al completar Investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_117964_Title = {
     Text = "¡Reproducción, reproducción!"
@@ -187,7 +187,7 @@ local Text_CollectionHall = readonly({
     Text = "Véncenos, mátanos. Luego, sálvanos."
   },
   CollectionHall_117965_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Difícil 8-10"
+    Text = "Completar Nivel de Dificultad 8-10"
   },
   CollectionHall_117965_Title = {
     Text = "El destino se acerca"
@@ -196,7 +196,7 @@ local Text_CollectionHall = readonly({
     Text = "Un brazo de una señorita está enhebrado a través de una cuerda elástica, y otra señorita que ha muerto dos veces, juntas, fabricaron un espectro falso."
   },
   CollectionHall_117966_LockTip = {
-    Text = "Completa el registro especial \"¡Feliz Caza!\""
+    Text = "Completa \"¡Feliz Caza!\" en el Registro de Despliegue"
   },
   CollectionHall_117966_Title = {
     Text = "¡Te atrapé"
@@ -205,7 +205,7 @@ local Text_CollectionHall = readonly({
     Text = "El cuerpo de la reina fue atacado por la disolución, y el pueblo de Aram deambula por la arena amarilla. \nEl tiempo es testificado a través de las rendijas por los que han partido, testificando que el destino no pudo hacer nada contra Aram durante cientos de años."
   },
   CollectionHall_117967_LockTip = {
-    Text = "Desbloquear Operación de investigación · Dificultad 7-12"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»: Dificultad"
   },
   CollectionHall_117967_Title = {
     Text = "Testimonio de un siglo"
@@ -214,7 +214,7 @@ local Text_CollectionHall = readonly({
     Text = "Esa existencia innombrable, incontrolable, tonta y ciega. \n Ha emergido, está medio despierta, ha revelado su aterradora y colosal intimidación."
   },
   CollectionHall_117969_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Dificultad 8-10"
+    Text = "Completar Nivel de Dificultad 8-10"
   },
   CollectionHall_117969_Title = {
     Text = "Autoridad contra dioses"
@@ -223,7 +223,7 @@ local Text_CollectionHall = readonly({
     Text = "Silencio, avanza. La obertura ya ha sido tocada. \n Te acompañaré hacia el capítulo final, destinado, supremo y más hermoso."
   },
   CollectionHall_117970_LockTip = {
-    Text = "Desbloquear al completar la Operación de investigación 8-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 8 «Sinfonía final»"
   },
   CollectionHall_117970_Title = {Text = "Gran Orden"},
   CollectionHall_117971_Desc = {
@@ -236,13 +236,13 @@ local Text_CollectionHall = readonly({
     Text = "Prohibido ceder"
   },
   CollectionHall_117972_Desc = {
-    Text = "Las flores en plena floración de Cité te han extendido una invitación, invitándote a entrar en este sueño junto con ellas."
+    Text = "Las flores de Cité te envían una invitación, invitándote a entrar en este sueño con ellas"
   },
   CollectionHall_117972_LockTip = {
-    Text = "Completa el registro especial \"El Hábitat de la Rosa\""
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\""
   },
   CollectionHall_117972_Title = {
-    Text = "Mundo de poesía"
+    Text = "Mundo poético"
   },
   CollectionHall_117973_Desc = {
     Text = "El equipo \"Código de caballería\" tiene 1/4 de caballerosidad y 3/4 de locura de batalla."
@@ -257,25 +257,25 @@ local Text_CollectionHall = readonly({
     Text = "La antigua reina, la reina olvidada, aún espera en la infinita soledad. \nEsperando que su sangre y su linaje sean llevados hacia un nuevo mundo después de la aniquilación."
   },
   CollectionHall_117974_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_117974_Title = {
     Text = "Mutación Núcleo de Fertilidad"
   },
   CollectionHall_117975_Desc = {
-    Text = "El jardín es un rompecabezas, y la rosa es su respuesta."
+    Text = "El jardín es un rompecabezas, la rosa es su respuesta"
   },
   CollectionHall_117975_LockTip = {
-    Text = "Completa el registro especial \"El Hábitat de la Rosa\""
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\""
   },
   CollectionHall_117975_Title = {
-    Text = "Un ramo para la primavera"
+    Text = "Ramo para la primavera"
   },
   CollectionHall_117976_Desc = {
     Text = "La luz del sol se filtra a través del cristal del invernadero y cae sobre la cara de Horla. Ella atraviesa la luz del sol y se acerca a Horla, que está medio dormida. \nCada vez que la despierta, esconde la rosa detrás de su espalda."
   },
   CollectionHall_117976_LockTip = {
-    Text = "Completa el registro especial \"El Hábitat de la Rosa\""
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\""
   },
   CollectionHall_117976_Title = {
     Text = "Amanecer en el invernadero"
@@ -284,7 +284,7 @@ local Text_CollectionHall = readonly({
     Text = "Ella escribió las historias del jardín en páginas de poema.\nElla arrojó las historias del jardín a la hoguera."
   },
   CollectionHall_117977_LockTip = {
-    Text = "Completa el registro especial \"El Hábitat de la Rosa\""
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\""
   },
   CollectionHall_117977_Title = {
     Text = "Ceniza de Página de poema"
@@ -293,7 +293,7 @@ local Text_CollectionHall = readonly({
     Text = "Sin pobreza, hambre, enfermedad o traición. Esa es la Cité, donde solo hay flores y poesía, es un paraíso que les pertenece solo a ellas."
   },
   CollectionHall_117978_LockTip = {
-    Text = "Completa el registro especial \"El Hábitat de la Rosa\""
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\""
   },
   CollectionHall_117978_Title = {
     Text = "Tierra de Fantasía"
@@ -309,7 +309,7 @@ local Text_CollectionHall = readonly({
     Text = "¡El hidromiel se ha llenado, los distinguidos invitados han llegado, por favor traigan nuevas semillas para Lemvahi y disfruten de la pasión empapada en deseo!"
   },
   CollectionHall_117980_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_117980_Title = {
     Text = "Momento de pasión"
@@ -318,7 +318,7 @@ local Text_CollectionHall = readonly({
     Text = "Tiempo, existencia, olvido, destino.\nTodos los sueños oscuros, la realidad vacía, se fusionan en la corriente por igual, desapareciendo sin dejar rastro, avanzando sin cesar, hacia el mar."
   },
   CollectionHall_117981_LockTip = {
-    Text = "Completar Operación de investigación · Dificultad 7-12 Desbloqueado"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»: Dificultad"
   },
   CollectionHall_117981_Title = {
     Text = "Regreso al mar"
@@ -327,7 +327,7 @@ local Text_CollectionHall = readonly({
     Text = "Ella pisa las ondas negras en la arena, te guía, te atrapa, trayendo diversas cosas de la desolación hacia ti.\nLa luna de esta noche oculta un hermoso secreto oscuro; ella responde a tus dudas en danza y te deja con más acertijos a través de un baile."
   },
   CollectionHall_117982_LockTip = {
-    Text = "Desbloquear al completar Investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_117982_Title = {
     Text = "Danza del mar de arenas plateadas"
@@ -336,7 +336,7 @@ local Text_CollectionHall = readonly({
     Text = "Indulga al rebelde, víctima de Sus caprichos malvados, que también comparte Sus malos hábitos."
   },
   CollectionHall_117983_LockTip = {
-    Text = "Completa el registro especial \"¡Feliz Caza!\""
+    Text = "Completa \"¡Feliz Caza!\" en el Registro de Despliegue"
   },
   CollectionHall_117983_Title = {
     Text = "Copiar malos hábitos"
@@ -345,7 +345,7 @@ local Text_CollectionHall = readonly({
     Text = "El mal augurio y la melodía se entrelazan en la llegada, él es tanto enemigo como amigo, es esquivo."
   },
   CollectionHall_117984_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación 8-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 8 «Sinfonía final»"
   },
   CollectionHall_117984_Title = {
     Text = "La obertura del destino"
@@ -354,7 +354,7 @@ local Text_CollectionHall = readonly({
     Text = "Captura cada nota, cae en el ritmo correcto.\nTen cuidado, presta atención, enfréntate al exigente director; los errores pueden llevarte a una perdición irreversible."
   },
   CollectionHall_117985_LockTip = {
-    Text = "Completar Operación de investigación 8-14 desbloqueado"
+    Text = "Pasar Capítulo Olvidado, capítulo 8 «Sinfonía final»"
   },
   CollectionHall_117985_Title = {
     Text = "Sigue el ritmo"
@@ -365,7 +365,7 @@ Intercambia una rosa por un poema.
  En los corazones desolados de las personas, las rosas habitan en un rojo intenso.]]
   },
   CollectionHall_117986_LockTip = {
-    Text = "Completa el registro especial \"Hábito de la Rosa\" en dificultad Difícil"
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\" en dificultad difícil"
   },
   CollectionHall_117986_Title = {
     Text = "Rosa, oh rosa"
@@ -383,7 +383,7 @@ Intercambia una rosa por un poema.
     Text = "No eres bueno en la música ni disfrutas resolver acertijos.\nPero él te teje con calma y gracia en la sinfonía, lanzando sus acertijos de manera misteriosa y grosera."
   },
   CollectionHall_117988_LockTip = {
-    Text = "Completar la Operación de investigación 8-14 para desbloquear"
+    Text = "Pasar Capítulo Olvidado, capítulo 8 «Sinfonía final»"
   },
   CollectionHall_117988_Title = {
     Text = "El acertijo del director de orquesta"
@@ -392,21 +392,21 @@ Intercambia una rosa por un poema.
     Text = "Pobre, arrogante y desinformado lobo. \n Él y otros huéspedes fueron arrojados a la sala de descanso, en una breve y pacífica partida de apuestas. \n Al perder su habitual buena suerte, perdió más de diez mil Leonian Florins."
   },
   CollectionHall_117989_LockTip = {
-    Text = "Completa el registro especial \"¡Feliz Caza!\""
+    Text = "Completa \"¡Feliz Caza!\" en el Registro de Despliegue"
   },
   CollectionHall_117989_Title = {Text = "Carta mala"},
   CollectionHall_117990_Desc = {
     Text = "El mismo sombrero de copa, la misma rosa, la misma risa. \n El telón ya se ha levantado, el público ya está en su lugar, vamos, vamos, a buscar, ¿quién es el asesino que ha caído de la niebla negra?"
   },
   CollectionHall_117990_LockTip = {
-    Text = "Completa el registro especial \"¡Feliz Caza!\""
+    Text = "Completa \"¡Feliz Caza!\" en el Registro de Despliegue"
   },
   CollectionHall_117990_Title = {Text = "Pequeño N"},
   CollectionHall_117991_Desc = {
     Text = "Los buenos días siempre comienzan con pesadillas y terminan en el cementerio.\nOh, así es la vida, dulce vida."
   },
   CollectionHall_117991_LockTip = {
-    Text = "Completa el registro especial \"¡Feliz Caza!\" en dificultad Difícil"
+    Text = "Completa \"¡Feliz Caza!\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_117991_Title = {
     Text = "Oh, la vida"
@@ -415,7 +415,7 @@ Intercambia una rosa por un poema.
     Text = "Toma mi mano. \n Cuando nuestros dedos se toquen, te daré una primavera."
   },
   CollectionHall_117992_LockTip = {
-    Text = "Completa el registro especial \"El Hábitat de la Rosa\""
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\""
   },
   CollectionHall_117992_Title = {
     Text = "Primavera de dos personas"
@@ -433,7 +433,7 @@ Intercambia una rosa por un poema.
     Text = "La ruleta que salió de la tumba, persiguiendo incansablemente el pasado en una noche nevada. \n Juega una vez más, y otra, la piel del lobo y la buena suerte traerán un soleado lunes."
   },
   CollectionHall_117994_LockTip = {
-    Text = "Completa el registro especial \"¡Feliz Caza!\""
+    Text = "Completa \"¡Feliz Caza!\" en el Registro de Despliegue"
   },
   CollectionHall_117994_Title = {
     Text = "Lunes de lobo"
@@ -442,7 +442,7 @@ Intercambia una rosa por un poema.
     Text = "Los hijos de Aran han recorrido el gran desierto, nacen aquí, crecen aquí, están destinados a prosperar aquí y a desaparecer aquí."
   },
   CollectionHall_117995_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_117995_Title = {
     Text = "El Camino de la Abundancia"
@@ -451,7 +451,7 @@ Intercambia una rosa por un poema.
     Text = "Buen niño, querido bebé, el Río Sagrado calmará tus gemidos por la muerte prematura, el Río Sagrado sostendrá tu alma que ha transcurrido."
   },
   CollectionHall_117996_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_117996_Title = {
     Text = "Devuelto al Río Sagrado"
@@ -460,7 +460,7 @@ Intercambia una rosa por un poema.
     Text = "Los restos del jardín y las cenizas de los recuerdos caen sobre esta pequeña tierra. Flotan en los tristes recuerdos y se desvanecen en el fervor de la ambición."
   },
   CollectionHall_117997_LockTip = {
-    Text = "Completa el registro especial \"Hábito de la Rosa\" en dificultad Difícil"
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\" en dificultad difícil"
   },
   CollectionHall_117997_Title = {
     Text = "Jardín de recuerdos"
@@ -496,14 +496,14 @@ Intercambia una rosa por un poema.
     Text = "Ellos abrazan líneas de sangre, hermanos, amantes y amigos cercanos; se ofrecen a disolverse en una oscura y dulce resurrección.\nSus huesos regresan al Árbol Madre, su carne fluye hacia el Río Sagrado."
   },
   CollectionHall_118001_LockTip = {
-    Text = "Completar Operación de investigación · Dificultad 7-12 Desbloqueado"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»: Dificultad"
   },
   CollectionHall_118001_Title = {Text = "Madre"},
   CollectionHall_118002_Desc = {
     Text = "El sol ardiente está a punto de morir, el viento envuelve la arena y la apaga. \n El sol hundido ha caído, descendiendo hacia la unión del cielo y la arena."
   },
   CollectionHall_118002_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_118002_Title = {
     Text = "Cayendo hacia la arena amarilla"
@@ -512,7 +512,7 @@ Intercambia una rosa por un poema.
     Text = "¿Por qué un gran fuego puede quemar todos los juramentos?\n¿Por qué el mundo de la poesía también está lleno de sufrimiento?"
   },
   CollectionHall_118003_LockTip = {
-    Text = "Completa el registro especial \"El Hábitat de la Rosa\""
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\""
   },
   CollectionHall_118003_Title = {
     Text = "Retórica opuesta"
@@ -521,7 +521,7 @@ Intercambia una rosa por un poema.
     Text = "El camino de los orígenes, construido con vida, grita hacia él, resistiendo la poderosa fuerza que no puede ser desobedecida. ¡Devuelve la sangre a Aram, devuelve la abundancia a Aram!"
   },
   CollectionHall_118004_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_118004_Title = {
     Text = "Muro de tormenta"
@@ -539,7 +539,7 @@ Intercambia una rosa por un poema.
     Text = "El frío extremo, los trucos, la fuerte nevada, nada puede interrumpir el olfato de la bestia."
   },
   CollectionHall_118006_LockTip = {
-    Text = "Completa el registro especial \"¡Feliz Caza!\""
+    Text = "Completa \"¡Feliz Caza!\" en el Registro de Despliegue"
   },
   CollectionHall_118006_Title = {Text = "Olfato"},
   CollectionHall_118007_Desc = {
@@ -557,7 +557,7 @@ No, no, no, no, no, no, no. El all-in no es para ganar.
  El punto del all-in es el all-in, el all-in es solo por el all-in.]]
   },
   CollectionHall_118008_LockTip = {
-    Text = "Completa el registro especial \"¡Feliz Caza!\" en dificultad Difícil"
+    Text = "Completa \"¡Feliz Caza!\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_118008_Title = {
     Text = "El póker del gran detective"
@@ -566,7 +566,7 @@ No, no, no, no, no, no, no. El all-in no es para ganar.
     Text = "Se acerca, la deidad muerta, el último suspiro, una historia legendaria pero poco conocida, una despedida que se congela y se describe con ligereza."
   },
   CollectionHall_118009_LockTip = {
-    Text = "Completar Operación de investigación · Dificultad 7-12 Desbloqueado"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»: Dificultad"
   },
   CollectionHall_118009_Title = {
     Text = "Toque de difuntos del Pionero"
@@ -575,7 +575,7 @@ No, no, no, no, no, no, no. El all-in no es para ganar.
     Text = "Lo que descendió de sus labios fue ya sea un oráculo divino o un decreto real, ya sea gracia celestial o egoísmo. \n El espíritu del árbol resonó con la marioneta, prometiéndole una soledad eterna en la vacuidad."
   },
   CollectionHall_118010_LockTip = {
-    Text = "Completar Operación de investigación · Dificultad 7-12 Desbloqueado"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»: Dificultad"
   },
   CollectionHall_118010_Title = {
     Text = "Oráculo Silencioso"
@@ -584,7 +584,7 @@ No, no, no, no, no, no, no. El all-in no es para ganar.
     Text = "He olvidado Su forma, he olvidado Su nombre. \n Pero dejaré de lado mi egoísmo, estoy dispuesto a convertirme en una hormiga de plata, esperando Su regreso, esperando Su resurgimiento. \n Esperando a que ella me abrace, esperando a que ella niegue ese suspiro."
   },
   CollectionHall_118011_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Dificultad 7-12"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»: Dificultad"
   },
   CollectionHall_118011_Title = {
     Text = "Para los fallecidos"
@@ -593,7 +593,7 @@ No, no, no, no, no, no, no. El all-in no es para ganar.
     Text = "En el césped del jardín, ellas miran hacia arriba a las nubes que cambian con el viento.\nColette, mira, esas dos nubes que persiguen son la Señora Mariposa y el Señor Oruga bailando."
   },
   CollectionHall_118012_LockTip = {
-    Text = "Completa el registro especial \"El Hábitat de la Rosa\""
+    Text = "Completa el registro de la tarea especial \"Morada de la Rosa\""
   },
   CollectionHall_118012_Title = {
     Text = "Como nubes de colores persiguiéndose"
@@ -605,7 +605,7 @@ Ella se acerca a su destino, entrelazando sus respiraciones, inseparables como s
 Se inclina, alzando su cuello.]]
   },
   CollectionHall_118013_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_118013_Title = {
     Text = "Ella ofrece su cuello"
@@ -614,14 +614,14 @@ Se inclina, alzando su cuello.]]
     Text = "Cierra los ojos, deja que el beso caiga en tus dedos. \n Porque ella está tan enamorada de ti, porque el largo viaje podría cansarte, pero no te hará dudar."
   },
   CollectionHall_118014_LockTip = {
-    Text = "Desbloquear al completar Investigación 7-19"
+    Text = "Pasar Capítulo Olvidado, capítulo 7 «Río del Deseo»"
   },
   CollectionHall_118014_Title = {Text = "ojo"},
   CollectionHall_118015_Desc = {
     Text = "Las personas a menudo caen en un estado de estupor y silencio al atardecer, debido al sol que se va y a los buenos momentos que aún no se han consumido por completo."
   },
   CollectionHall_118015_LockTip = {
-    Text = "Completar Operación de investigación 8-14 desbloqueado"
+    Text = "Pasar Capítulo Olvidado, capítulo 8 «Sinfonía final»"
   },
   CollectionHall_118015_Title = {
     Text = "Crepúsculo"
@@ -630,25 +630,34 @@ Se inclina, alzando su cuello.]]
     Text = "Se puede desbloquear en el capítulo 6-6"
   },
   CollectionHall_118558_Title = {
-    Text = "La vida encuentra su salida"
+    Text = "La vida encuentra su camino"
   },
   CollectionHall_118559_LockTip = {
     Text = "Se puede desbloquear en el capítulo 3-7"
   },
   CollectionHall_118559_Title = {
-    Text = "Comunicación de realidad virtual"
+    Text = "Comunicación ilusoria"
+  },
+  CollectionHall_118561_Desc = {
+    Text = "Puede que pasen muchos siglos más antes de que alguien averigüe por qué una historia ambientada en un bosque de medianoche bajo una luna de sangre —con Brujas y Videntes— todavía necesita celebrar elecciones para elegir a un alguacil."
+  },
+  CollectionHall_118561_LockTip = {
+    Text = "Se desbloquea en: evento \"Y no quedó ninguno\""
+  },
+  CollectionHall_118561_Title = {
+    Text = "<OrangeQuality:Placa de policía>"
   },
   CollectionHall_118563_LockTip = {
     Text = "Se puede desbloquear en el capítulo 4-10"
   },
   CollectionHall_118563_Title = {
-    Text = "Ratón en la pared"
+    Text = "Rata en la pared"
   },
   CollectionHall_118565_LockTip = {
     Text = "Se puede desbloquear en el capítulo 5-7"
   },
   CollectionHall_118565_Title = {
-    Text = "Fichas afortunadas"
+    Text = "Fichas de la suerte"
   },
   CollectionHall_118566_Desc = {
     Text = "El contenido registrado incluye setenta números primos de Mason."
@@ -672,7 +681,7 @@ Se inclina, alzando su cuello.]]
     Text = "Se puede desbloquear en el capítulo 6-3"
   },
   CollectionHall_118568_Title = {
-    Text = "Campanilla vibrante"
+    Text = "Campana de viento de tono bajo"
   },
   CollectionHall_118570_Desc = {
     Text = "La rueda gira eternamente."
@@ -696,7 +705,7 @@ Se inclina, alzando su cuello.]]
     Text = "Se puede desbloquear en Inmersión fantasmal"
   },
   CollectionHall_118573_Title = {
-    Text = "<OrangeQuality:Péndulo Crono>"
+    Text = "<OrangeQuality: Péndulo crono>"
   },
   CollectionHall_118574_LockTip = {
     Text = "Se puede desbloquear en el capítulo 4-13"
@@ -718,7 +727,7 @@ Se inclina, alzando su cuello.]]
     Text = "Se puede desbloquear en la operación de investigación"
   },
   CollectionHall_118578_Title = {
-    Text = "<OrangeQuality:Lámpara del Alma de Pesadilla>"
+    Text = "<OrangeQuality:Lámpara de pesadilla>"
   },
   CollectionHall_118580_Desc = {
     Text = "Incitación al nacimiento del Hijo Pálido. \nCuidado, ¡están a punto de llegar."
@@ -736,7 +745,7 @@ Se inclina, alzando su cuello.]]
     Text = "Se puede desbloquear en la Operación de investigación"
   },
   CollectionHall_118583_Title = {
-    Text = "<RedQuality: Caro del Inmortal>"
+    Text = "<RedQuality:Carne de inmortal>"
   },
   CollectionHall_118584_Desc = {
     Text = "Hoy en día, esta pluma ya no puede elevarse en el cielo."
@@ -765,12 +774,19 @@ Se inclina, alzando su cuello.]]
   CollectionHall_118586_Title = {
     Text = "<OrangeQuality:Imagen Dimensional>"
   },
+  CollectionHall_118589_Desc = {
+    Text = "Un símbolo de caballería, bañado en oro y otorgado por el rey.\nSin embargo, como simple escudero, solo se le concedió un par de espuelas de plata. En cuanto a la promesa dorada... esa esperanza fue cercenada hace mucho tiempo."
+  },
+  CollectionHall_118589_LockTip = {
+    Text = "Se desbloquea en el evento \"Si la gloria se desvanece\""
+  },
+  CollectionHall_118589_Title = {
+    Text = "<OrangeQuality:Espuela ceremonial>"
+  },
   CollectionHall_118592_LockTip = {
     Text = "Se puede desbloquear en el capítulo 7-11"
   },
-  CollectionHall_118592_Title = {
-    Text = "Más allá de la ayuda"
-  },
+  CollectionHall_118592_Title = {Text = "Impotente"},
   CollectionHall_118595_Desc = {
     Text = "Ecos que se entrelazan en la niebla de otro mundo, llevando a la distorsión, la locura y la realidad innegable."
   },
@@ -811,13 +827,13 @@ Se inclina, alzando su cuello.]]
     Text = "Se puede desbloquear en el registro especial \"El color de la sangre\" – \"Our Faults\""
   },
   CollectionHall_118600_Title = {
-    Text = "Pantano futuro"
+    Text = "Futuro pantanoso"
   },
   CollectionHall_118602_LockTip = {
     Text = "Próximamente"
   },
   CollectionHall_118602_Title = {
-    Text = "Juegos del alma"
+    Text = "Juego del Alma"
   },
   CollectionHall_118603_Desc = {
     Text = "\"Ven, escúchame.\"\n\"Déjame transformar tus recuerdos y sueños.\"\n\"En un postre increíblemente delicioso.\""
@@ -872,7 +888,7 @@ Se inclina, alzando su cuello.]]
     Text = "No trae el frío.\nSimplemente le recuerda a la tierra que el invierno nunca se fue."
   },
   CollectionHall_118610_LockTip = {
-    Text = "Desbloqueable en Investigació"
+    Text = "Se puede desbloquear en la Operación de investigación"
   },
   CollectionHall_118610_Title = {
     Text = "<OrangeQuality:Globo de Cristal>"
@@ -890,13 +906,13 @@ Se inclina, alzando su cuello.]]
     Text = "Se puede desbloquear en el capítulo 3-12"
   },
   CollectionHall_118612_Title = {
-    Text = "A mi más querido"
+    Text = "Para mi querido"
   },
   CollectionHall_118613_LockTip = {
     Text = "Se puede desbloquear en el capítulo 7-4"
   },
   CollectionHall_118613_Title = {
-    Text = "Hippocampus"
+    Text = "Caballito de mar"
   },
   CollectionHall_118615_Desc = {
     Text = "Ellas ya no luchan por amor."
@@ -936,7 +952,7 @@ Se inclina, alzando su cuello.]]
     Text = "Se puede desbloquear en el capítulo 4-5"
   },
   CollectionHall_118622_Title = {
-    Text = "Más allá de la pared"
+    Text = "Fuera de la pared"
   },
   CollectionHall_118623_Desc = {
     Text = "Mira bien tu corazón, no tomes una decisión equivocada."
@@ -973,13 +989,13 @@ Se inclina, alzando su cuello.]]
     Text = "Se puede desbloquear en el capítulo 6-11"
   },
   CollectionHall_118629_Title = {
-    Text = "Registro inocente"
+    Text = "Registro de inocencia"
   },
   CollectionHall_118630_LockTip = {
     Text = "Se puede desbloquear en el Capítulo de las Estrellas 3-5"
   },
   CollectionHall_118630_Title = {
-    Text = "La herida del pensamiento"
+    Text = "Úlcera mental"
   },
   CollectionHall_118631_Desc = {
     Text = "La señora Mosk dijo con firmeza que eso es una reliquia. \n\"¡Malvado, muérdele!\""
@@ -1041,7 +1057,7 @@ Se inclina, alzando su cuello.]]
     Text = "Desbloqueado al despertar a\"Delirio: Falso Engendro\""
   },
   CollectionHall_121341_Title = {
-    Text = "Murphy: fauxborn"
+    Text = "Dama de las profundidades del Origen"
   },
   CollectionHall_121381_Desc = {
     Text = "Intercambiaste mil bellotas por una historia de otro mundo. \n Una historia sobre héroes y demonios, sobre vigilancia y persistencia. \n Una historia de impotencia y renuencia, viejos amigos y nuevos amigos. \n Una historia que una vez llegó."
@@ -1074,7 +1090,7 @@ Se inclina, alzando su cuello.]]
     Text = "Ellas te rodean, te adoran, te acompañan.\nZarparon hacia el Dios Creador."
   },
   CollectionHall_121384_LockTip = {
-    Text = "Completar la Operación de investigación 9-11 Desbloqueado"
+    Text = "Pasar Capítulo Olvidado: Llamada Final 9-11"
   },
   CollectionHall_121384_Title = {
     Text = "Levanta velas hacia el Dios Creador"
@@ -1092,7 +1108,7 @@ Se inclina, alzando su cuello.]]
     Text = "Desde el inicio del absurdo y caótico sueño, Él estaba destinado a enfrentar su destino. \n Pero ha experimentado demasiado y ha definido demasiado. \n Él ha decidido observar su origen, esa deidad suprema, con la máxima razón que la humanidad puede mantener."
   },
   CollectionHall_121386_LockTip = {
-    Text = "Desbloquear al completar la Operación de investigación 9-11"
+    Text = "Pasar Capítulo Olvidado: Llamada Final 9-11"
   },
   CollectionHall_121386_Title = {
     Text = "Guerra del Destino Primordial"
@@ -1101,11 +1117,9 @@ Se inclina, alzando su cuello.]]
     Text = "Obtener, perder, cortar, sacrificio. \n El héroe pagó el precio total, el poder de proteger los tesoros es su recompensa."
   },
   CollectionHall_121387_LockTip = {
-    Text = "Completar la Operación de investigación 9-13 desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
-  CollectionHall_121387_Title = {
-    Text = "Ojo sin Pupilo"
-  },
+  CollectionHall_121387_Title = {Text = "Ojo ciego"},
   CollectionHall_121388_Desc = {
     Text = "Él se impuso la corona, y se impuso las cadenas. \n Esa era una cálida ilusión efímera, esa era la gloria pasada destinada a la destrucción."
   },
@@ -1128,7 +1142,7 @@ Se inclina, alzando su cuello.]]
     Text = "Una leyenda completa no puede faltar en convertir enemigos en amigos."
   },
   CollectionHall_121390_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Dificultad · 9-10"
+    Text = "Pasar los primeros 10 niveles de Capítulo Olvidado: Llamada Final en Dificultad"
   },
   CollectionHall_121390_Title = {
     Text = "enemigo, amigo"
@@ -1137,13 +1151,13 @@ Se inclina, alzando su cuello.]]
     Text = "De ahora en adelante, te alzas como Guardián entre la multitud de estudiantes y eruditos de Misaq."
   },
   CollectionHall_121391_LockTip = {
-    Text = "Completar Operación de investigación · Dificultad 9-11 Desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\" en dificultad difícil"
   },
   CollectionHall_121392_Desc = {
     Text = "Podemos ser momentos fugaces en la eternidad, granos de arena en el torrente.\nSin embargo, el mundo eterno es nuestra preciosa eternidad, porque no importa cuán caótico y loco se vuelva el mundo—\nla dignidad humana se establecerá sobre el brillo de la razón."
   },
   CollectionHall_121392_LockTip = {
-    Text = "Desbloquear al completar la Operación de investigación 9-11"
+    Text = "Pasar Capítulo Olvidado: Llamada Final 9-11"
   },
   CollectionHall_121392_Title = {
     Text = "Canto de la eternidad"
@@ -1188,7 +1202,7 @@ Se inclina, alzando su cuello.]]
     Text = "Llama mi nombre, antes del amanecer olvidado."
   },
   CollectionHall_121397_LockTip = {
-    Text = "Completar Operación de investigación · Dificultad 9-11 Desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\" en dificultad difícil"
   },
   CollectionHall_121397_Title = {
     Text = "Venido del olvido@2"
@@ -1215,7 +1229,7 @@ Se inclina, alzando su cuello.]]
     Text = "Aléjate del maestro, enfréntate al maestro, desafía al maestro.\nTu historia es desconocida, pero tu memoria perdurará a través del tiempo."
   },
   CollectionHall_121400_LockTip = {
-    Text = "Completar la Operación de investigación 9-13 desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
   CollectionHall_121400_Title = {
     Text = "Señor de la locura creadora"
@@ -1224,7 +1238,7 @@ Se inclina, alzando su cuello.]]
     Text = "Nada tiene sentido ahora, por lo tanto, puedes estar aquí. \n Todo lo que fue en el pasado es el significado que tú definiste, por eso estás aquí."
   },
   CollectionHall_121401_LockTip = {
-    Text = "Completar la Operación de investigación 9-13 desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
   CollectionHall_121401_Title = {
     Text = "Existencialismo"
@@ -1233,7 +1247,7 @@ Se inclina, alzando su cuello.]]
     Text = "El sendero hacia Ellos, el sendero alejado de Ellos. \n Todo está a punto de separarse, todo está a punto de terminar, todo está a punto de comenzar. \n La sombra ante la puerta ha comenzado una larga espera, esperando que la Llave de Plata guíe tu camino de regreso."
   },
   CollectionHall_121402_LockTip = {
-    Text = "Completar la Operación de investigación 9-13 desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
   CollectionHall_121402_Title = {
     Text = "Sendero hacia Ellos"
@@ -1242,7 +1256,7 @@ Se inclina, alzando su cuello.]]
     Text = "Sus líneas de posibilidades, separándose, convergiendo, colapsando.\nHasta que llegue el único salvador, hasta que finalmente entren en el único final."
   },
   CollectionHall_121403_LockTip = {
-    Text = "Completar Operación de investigación · Dificultad 9-10 Desbloqueado"
+    Text = "Pasar los primeros 11 niveles de Capítulo Olvidado: Llamada Final en Dificultad"
   },
   CollectionHall_121403_Title = {
     Text = "El único final"
@@ -1253,7 +1267,9 @@ Se inclina, alzando su cuello.]]
   CollectionHall_121404_LockTip = {
     Text = "Completar el errante \"Día de la coronación\""
   },
-  CollectionHall_121404_Title = {Text = "Coronació"},
+  CollectionHall_121404_Title = {
+    Text = "Coronación"
+  },
   CollectionHall_121405_Desc = {
     Text = "En esta fisura espacio-temporal rota, alguna vez se encontraba la legendaria Posada de Wanxiang. \n Una vez conectaba diferentes universos a través de portales, parpadeando con la vasta luz estelar, dando la bienvenida a cada Maestro de cartas. \n Y tú eres la prueba de que todo esto existió."
   },
@@ -1267,7 +1283,7 @@ Se inclina, alzando su cuello.]]
     Text = "El maestro te mira, y tú atravesaste los ojos del maestro."
   },
   CollectionHall_121406_LockTip = {
-    Text = "Completar la operación de investigación 9-13 desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
   CollectionHall_121406_Title = {
     Text = "Concentración del fin"
@@ -1276,7 +1292,7 @@ Se inclina, alzando su cuello.]]
     Text = "Guerrero, vengador, esclavo, amo, mercader.\n¿Misma postura? ¿Postura diferente? ¿Misma postura."
   },
   CollectionHall_121407_LockTip = {
-    Text = "Desbloquear al completar la Operación de investigación 9-11"
+    Text = "Pasar Capítulo Olvidado: Llamada Final 9-11"
   },
   CollectionHall_121407_Title = {
     Text = "Canción de batalla de multiplicidad"
@@ -1285,7 +1301,7 @@ Se inclina, alzando su cuello.]]
     Text = "Sabes que no estás luchando por algo grandioso.\nPara escaparte de las clases, para las tareas, para los postres, para los amigos, para la estufa, para perder el tiempo.\nEres solo una persona común, dispuesta a morir por un día cualquiera."
   },
   CollectionHall_121408_LockTip = {
-    Text = "Completar la operación de investigación · Dificultad 9-11 Desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\" en dificultad difícil"
   },
   CollectionHall_121408_Title = {
     Text = "Para los que van a su muerte regularmente"
@@ -1294,7 +1310,7 @@ Se inclina, alzando su cuello.]]
     Text = "Los animales, todos los animales superiores, inevitablemente están controlados por el comportamiento social. \nSin embargo, ella se dirige a la muerte, deseando deconstruir la verdad. \nUna genio loca y sin igual, preferiría provocar la destrucción con sus propias manos, otorgando a todos la salvación de consumir el veneno llamado esperanza."
   },
   CollectionHall_121409_LockTip = {
-    Text = "Completar la Operación de investigación 9-13 Desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
   CollectionHall_121409_Title = {
     Text = "Deconstrucción del comportamiento comunitario"
@@ -1312,7 +1328,7 @@ Se inclina, alzando su cuello.]]
     Text = "Se despiden con la expectativa de un reencuentro.\nPorque este es un ser querido, y esta es la muerte de un ser querido que no está predeterminada."
   },
   CollectionHall_121411_LockTip = {
-    Text = "Completar la Operación de investigación 9-11 Desbloqueado"
+    Text = "Pasar Capítulo Olvidado: Llamada Final 9-11"
   },
   CollectionHall_121411_Title = {
     Text = "La muerte de un ser querido"
@@ -1323,7 +1339,7 @@ Descansa un poco, respira.
  Incluso si el tema que enfrentas es el fin del mundo, no todos tienen la oportunidad de enfrentarse a tres mentores tan importantes al mismo tiempo.]]
   },
   CollectionHall_121412_LockTip = {
-    Text = "Completar la Operación de investigación 9-13 Desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
   CollectionHall_121412_Title = {Text = "Interludio"},
   CollectionHall_121413_Desc = {
@@ -1339,7 +1355,7 @@ Descansa un poco, respira.
     Text = "Locura, preludio de la destrucción, esta es la lógica subyacente del mundo ordenado.\n¿Él destruirá? ¿El mundo se destruirá?\nNadie lo sabe.\nPero ante el dios creador, la locura está nutriendo su nuevo nacimiento junto con el mundo."
   },
   CollectionHall_121414_LockTip = {
-    Text = "Completar la Operación de investigación 9-11 Desbloqueado"
+    Text = "Pasar Capítulo Olvidado: Llamada Final 9-11"
   },
   CollectionHall_121414_Title = {
     Text = "Locura de Fuga"
@@ -1348,7 +1364,7 @@ Descansa un poco, respira.
     Text = "¿Cuál es la cosa más irracional del mundo?\nNo tiene propósito, no está relacionada con el rencor, no puede distinguir entre el bien y el mal.\nSolo desea convertir todo lo que nace en sueños en polvo al despertar."
   },
   CollectionHall_121415_LockTip = {
-    Text = "Completar Operación de investigación 9-13 Desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
   CollectionHall_121415_Title = {
     Text = "polvo de carne"
@@ -1357,7 +1373,7 @@ Descansa un poco, respira.
     Text = "Como ese fragmento único, convertirse en un dios es muy sencillo.\nEntonces, ¿cuál es el precio?"
   },
   CollectionHall_121416_LockTip = {
-    Text = "Completar la Operación de investigación 9-13 desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
   CollectionHall_121416_Title = {
     Text = "Convertirse en un dios"
@@ -1366,7 +1382,7 @@ Descansa un poco, respira.
     Text = "A lo largo de la larga civilización humana, hemos construido muchas cosas. \n Sobre la materia, sobre el espíritu, sobre la existencia, el amor, el humo de la guerra y los conflictos. \n Pero eso es solo un ruido insignificante en el sueño del Creador, y una colección de ficciones que se han dejado de lado."
   },
   CollectionHall_121417_LockTip = {
-    Text = "Completar Operación de investigación 9-13 Desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\""
   },
   CollectionHall_121417_Title = {
     Text = "Colección de ficción"
@@ -1375,7 +1391,7 @@ Descansa un poco, respira.
     Text = "El guardián del secreto más cobarde en la historia de Misaq murió en una felicidad tremenda."
   },
   CollectionHall_121418_LockTip = {
-    Text = "Completar Operación de investigación · Dificultad 9-11 Desbloqueado"
+    Text = "Pasar el Capítulo Olvidado: Llamada Final \"El final de un largo sueño\" en dificultad difícil"
   },
   CollectionHall_121418_Title = {
     Text = "El héroe decidido a huir"
@@ -1405,14 +1421,14 @@ Descansa un poco, respira.
     Text = "Tienes la posibilidad de encontrar un segundo rostro de muchas existencias, incluso si es un infante que no debería existir o uno nacido de una deidad defectuosa."
   },
   CollectionHall_124124_LockTip = {
-    Text = "Desbloquear al completar Operación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124124_Title = {Text = "Lado Dos"},
   CollectionHall_124125_Desc = {
     Text = "Oh... así que hay un final aún peor."
   },
   CollectionHall_124125_LockTip = {
-    Text = "Desbloquear al completar Operación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124125_Title = {
     Text = "La muerte de ella, él y lo"
@@ -1421,21 +1437,21 @@ Descansa un poco, respira.
     Text = "¿Cómo describirías a un compañero que se va cuando es demasiado radiante?\nNo describas su esplendor; describe sus brazos y el aroma a cedro que sientes en él."
   },
   CollectionHall_124126_LockTip = {
-    Text = "Desbloquear al completar la Operación de investigación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124126_Title = {Text = "Cedro"},
   CollectionHall_124127_Desc = {
     Text = "Al final del viaje, sabes quién te está esperando. \n Pero aún no has escapado; caes del cielo de nuevo."
   },
   CollectionHall_124127_LockTip = {
-    Text = "Desbloquear al completar Operación de Investigación · Difícil · Capítulo de las Estrellas 4-10"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso\" en dificultad"
   },
   CollectionHall_124127_Title = {Text = "Caer"},
   CollectionHall_124128_Desc = {
     Text = "Los niños no pertenecen a la madre; Él ha decidido que todos deben quedarse aquí. \nPermanecer en su dulce paraíso eterno."
   },
   CollectionHall_124128_LockTip = {
-    Text = "Desbloquear al completar Operación de Investigación · Dificultad · Capítulo de las Estrellas 4-10"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso\" en dificultad"
   },
   CollectionHall_124128_Title = {
     Text = "Paraíso Dulce"
@@ -1444,7 +1460,7 @@ Descansa un poco, respira.
     Text = "No tuviste tiempo para salvarla; ella no escapó. \n Fue devorada, dejada indefensa y aislada, y se ató un falso cordón umbilical."
   },
   CollectionHall_124129_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124129_Title = {
     Text = "falso cordón umbilical"
@@ -1453,7 +1469,7 @@ Descansa un poco, respira.
     Text = "3.14159@2, 3.141592@3, 3.14159265@4...\nUn círculo interminable en la nieve, un pi cruel y que nunca termina."
   },
   CollectionHall_124130_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Dificultad · Capítulo de las Estrellas 4-10"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso\" en dificultad"
   },
   CollectionHall_124130_Title = {
     Text = "\"3.14159@4\""
@@ -1462,7 +1478,7 @@ Descansa un poco, respira.
     Text = "Llegas tarde otra vez, no te quedes, date prisa, aún más rápido. \n Corre hacia el próximo desenlace."
   },
   CollectionHall_124131_LockTip = {
-    Text = "Desbloquear al completar la Operación de investigación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124131_Title = {
     Text = "Un cierto final"
@@ -1471,7 +1487,7 @@ Descansa un poco, respira.
     Text = "Abrázame, mi querido bebé, mi... padre, mi destino."
   },
   CollectionHall_124132_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Difícil · Cápítulo de las Estrellas 4-10"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso\" en dificultad"
   },
   CollectionHall_124132_Title = {
     Text = "En el oscuro útero de su hija"
@@ -1480,7 +1496,7 @@ Descansa un poco, respira.
     Text = "El cielo está a punto de aclararse, digamos adiós a ayer.\nAdiós al dolor, la absurdidad y la confusión de ayer,\ny demos la bienvenida a un mañana más brillante, cada uno por su camino."
   },
   CollectionHall_124133_LockTip = {
-    Text = "Desbloquear al completar Operación de Investigación · Difícil · Capítulo de las Estrellas 4-10"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso\" en dificultad"
   },
   CollectionHall_124133_Title = {
     Text = "Despedida al amanecer"
@@ -1489,7 +1505,7 @@ Descansa un poco, respira.
     Text = "Ella ha levantado un pequeño escudo entre ella y la realidad, entre ella y la ilusión. \n Un escudo hecho de harina, huevos, limón, miel, azúcar, levadura en polvo y mantequilla."
   },
   CollectionHall_124134_LockTip = {
-    Text = "Desbloquear al completar la Operación de investigación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124134_Title = {
     Text = "Escudo de masa"
@@ -1498,7 +1514,7 @@ Descansa un poco, respira.
     Text = "El mundo es como siempre, los niños dependen de sus madres, y los niños también mienten a sus madres."
   },
   CollectionHall_124135_LockTip = {
-    Text = "Desbloquear al completar Operación: Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124135_Title = {
     Text = "Armonía de los mentirosos"
@@ -1507,7 +1523,7 @@ Descansa un poco, respira.
     Text = "El séptimo día del nacimiento de Dios. \n Oh, Dios, oh, Dios... \n Solo son errores absurdos y mentiras falsas."
   },
   CollectionHall_124136_LockTip = {
-    Text = "Desbloquear al completar Operación de Investigación · Difícil · Capítulo Estelar 4-10"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso\" en dificultad"
   },
   CollectionHall_124136_Title = {
     Text = "Dios de la Putrefacción"
@@ -1516,7 +1532,7 @@ Descansa un poco, respira.
     Text = "Duerme, duerme, hijo del mar, deja que la oscura luz de la luna brille sobre tu sombrío manto, y que los sueños de milenios se hundan en la ilusión eterna."
   },
   CollectionHall_124137_LockTip = {
-    Text = "Desbloquear al completar la Operación de investigación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124137_Title = {
     Text = "Luz de luna negra"
@@ -1525,7 +1541,7 @@ Descansa un poco, respira.
     Text = "¡Escapemos! Dos peces saltan al agua. \n Temporalmente dejan todo de lado, tratando de ocultarse del mundo y acompañarse mutuamente en el exilio."
   },
   CollectionHall_124138_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124138_Title = {
     Text = "Exilio Secreto"
@@ -1534,7 +1550,7 @@ Descansa un poco, respira.
     Text = "Un padre da a luz a una hija, y la hija gestará al padre.\nIlusión, inversión, el destino cíclico en el que ha caído."
   },
   CollectionHall_124139_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124139_Title = {
     Text = "Embarazo de delirio invertido"
@@ -1543,7 +1559,7 @@ Descansa un poco, respira.
     Text = "¿Qué podría ser más aterrador que la muerte y el dolor?\nEsta no es una pregunta difícil de responder para ti."
   },
   CollectionHall_124140_LockTip = {
-    Text = "Desbloquear al completar Operación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124140_Title = {
     Text = "Volver al origen"
@@ -1552,14 +1568,14 @@ Descansa un poco, respira.
     Text = "Ella y ella tienen su piedad, él y él tienen su rebelión y lealtad. \n Ella teje una gran mentira, y él, él, ella y ella juegan junto a ella. \n En casa, todos forman un dulce e inseparable hogar."
   },
   CollectionHall_124141_LockTip = {
-    Text = "Desbloquear al completar Operación Capítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124141_Title = {Text = "casa"},
   CollectionHall_124142_Desc = {
     Text = "Llamemos al nombre del Reino Divino que se eleva del mar—Lemuria, Lemuria."
   },
   CollectionHall_124142_LockTip = {
-    Text = "Desbloquear al completar Operación Cápítulo de las Estrellas 4-16"
+    Text = "Pasar el Capítulo 4 del Capítulo de las Estrellas \"Paraíso.\""
   },
   CollectionHall_124142_Title = {
     Text = "Reino del Mar"
@@ -1577,7 +1593,7 @@ Descansa un poco, respira.
     Text = "Huesos del Hambre Inmortal"
   },
   CollectionHall_124397_Desc = {
-    Text = "Años después, frente al marinero que se arrodillaba en oración, el Delirio·Murphy recordaría aquel lejano tarde en que su \"madre\" le contó la historia del pulpo de anillos azules. \n La reliquia en el frasco era suave y deslumbrante, un extraño azul profundo flotaba en el agua, atrayendo a su pequeña figura a acercarse sin poder evitarlo. \n Mientras que Miryam acariciaba su cabeza, con una fuerza que no admitía rechazo, la obligaba a mirar hacia la esquina oscura de la cabina del barco—el cuerpo de un marinero yacía caído en el suelo, mostrando una palidez vacía tras haber sido drenado por la toxina. \n \"Recuerda, lo más tranquilo y a la vez mortal en el océano, a menudo es lo más hermoso.\" \n La fría luz del frasco iluminaba su lado compasivo, el Delirio·Murphy solo sentía un miedo envuelto en belleza. \n\n Los años transcurrieron en silencio, siguiendo el ritmo de las estrellas, el Delirio·Murphy, como siempre, era caprichosa, pero también aprendió a guardar silencio y observar. \n \"Lemuria, Lemuria...\" \n Hasta que sobre el altar, su rostro siempre sereno y amable comenzó a ser teñido de locura, se dio cuenta de que nunca había conocido realmente a Miryam. Esa mano que acariciaba su cabeza, la mano suave de su madre, también podía aplicar el castigo más severo a los enemigos del Reino Divino. \n En ese momento, el miedo almacenado en lo más profundo de su memoria resurgió de repente, finalmente solidificándose en una fría comprensión—su bondad no era más que un disfraz de succión, y la belleza que se manifestaba en su suave exterior era la toxina que cortaba la garganta al ver sangre. \n\n Hasta el día de hoy, el dios del vacío finalmente coronó al Delirio·Murphy. Ella miraba hacia abajo a los marineros que se arrastraban, encontrándose con el atisbo de un absurdo deseo en la mirada de Miryam, como si viera de nuevo a esa pequeña que temblaba al contemplar a las hermosas criaturas frente al frasco de vidrio."
+    Text = "Muchos años después, frente a los marineros postrados en oración, Murphy: Falso Engendro recordaría aquella lejana tarde en que \"Madre\" le contó la historia del pulpo de anillos azules.\n\nLa reliquia en el frasco era suave y deslumbrante, con un extraño y etéreo azul flotando en el agua, atrayendo a su joven ser a acercarse involuntariamente.\n\nMientras tanto, Miryam acariciaba su cabeza, obligándola con una fuerza innegable a mirar hacia el rincón oscuro de la cabina—allí yacía el cuerpo sin vida de un marinero, desplomado en el suelo, presentando una palidez vacía como si hubiera sido drenado de toda toxina.\n\n\"Recuerda, lo más tranquilo y mortífero del océano es a menudo lo más hermoso.\"\n\nLa fría luz reflejada en el frasco de cristal iluminaba su compasiva silueta, y Murphy: Falso Engendro sintió un miedo envuelto en belleza.\n\n\nEl tiempo pasó en silencio al ritmo de las estrellas, y Murphy: Falso Engendro seguía siendo tan caprichosa como siempre, pero aprendió a guardar silencio y observar.\n\n\"Lemuria, Lemuria...\"\n\nHasta que, sobre el altar, aquel rostro usualmente sereno y gentil se fue tiñendo gradualmente de locura, y finalmente comprendió que nunca había conocido verdaderamente a Miryam.\n\nLa mano que acariciaba su cabeza, su gentil madre, también podía infligir el castigo más severo a los enemigos del Reino Divino.\n\nEn ese momento, el miedo sellado en lo profundo de su memoria surgió con fuerza, cristalizándose finalmente en una fría revelación—\nsu bondad era meramente un disfraz del tentáculo, y el hermoso anillo azul transformado desde un exterior gentil era la toxina misma capaz de sellar el destino de uno con sangre.\n\n\nHasta el día de hoy, la deidad fugaz coronó a Murphy: Falso Engendro.\n\nElla miró hacia abajo a los marineros que se arrastraban, encontrando el destello de absurda esperanza en la mirada de Miryam, como si una vez más viera a la pequeña y temblorosa versión de sí misma que había contemplado a la hermosa criatura frente al frasco de cristal."
   },
   CollectionHall_124397_Title = {
     Text = "Toxina del anillo azul"
@@ -1606,6 +1622,12 @@ Descansa un poco, respira.
   CollectionHall_124407_Title = {
     Text = "Rueda del destino"
   },
+  CollectionHall_124409_Desc = {
+    Text = "A Zvil nunca le había caído bien Vivian. Odiaba todo de su hermana mayor: desde su nombre aburrido hasta que hubiera tenido el descaro de nacer unos años antes que ella, por no hablar de su personalidad hipócrita, absolutamente detestable.\n\nZvil no entendía cómo le había tocado una hermana así. De vez en cuando, después de una sesión especialmente agotadora de socialización, oía a Vivian murmurar y refunfuñar al otro lado de la puerta de su dormitorio. Pero la mayor parte del tiempo, Vivian era muy, muy amable y gentil con todo el mundo. Con todo el mundo menos con Zvil.\n\n—Zvil, mi querida hermanita.\n\nVivian la sacó del hueco del árbol con una sola mano. Zvil se revolvió como una araña saltarina que había tomado unas cuantas malas decisiones en la vida y agitaba todas sus patas en señal de protesta. Roja de humillación y rabia, se retorció y chilló.\n\n—¡No volveré a esas lecciones aburridas! ¡Ni una palabra más! De todas formas, tú eres la mayor y la más lista. Yo acabaré en algún feudo diminuto, viviendo en un hueco de árbol destartalado y pasando toda la vida comiendo, jugando en el barro y durmiendo. ¿Por qué no empezar ahora?\n\n—No puedes montar una rabieta solo porque a tu edad no has aprendido tanto como yo a la mía. Y desde luego no puedes robarme la ambición de mi vida.\n\nLos ojos de Zvil se abrieron de par en par.\n\n—Esconderme en un hueco de árbol es MI plan. A ti te fascinan los decretos fiscales y las leyes desde que tenías cuatro años. ¿Cuánto de tu asignación para ropa te gastas a escondidas en la gente común cada año? De verdad que los quieres. Yo de verdad que no los soporto.\n\n—Y no creas que voy a tener favoritos. Si mis hermanos quieren esa corona ridículamente pesada... todos tendrán que tragarse la misma cantidad de libros y sufrir la misma miseria.\n\n—Pero haré todo lo que pueda. Os enseñaré todo lo que sé. Os protegeré y os ayudaré hasta el día en que Madre y Padre necesiten que uno de vosotros ocupe el trono y el mejor de vosotros esté listo para hacerlo.\n\n—Y cuando llegue ese día, correré a mi hueco del árbol, más feliz que nunca, sin detenerme ni un segundo, y no volveré a salir. Dejaréis todo lo que necesito en la entrada con regularidad y luego os alejaréis tanto como podáis.\n\n...\n\nMuchos años después, lejos de su tierra natal, Zvil y su gente construyeron un pequeño país nuevo que no aparece en ningún libro.\n\nA veces, en las tardes de otoño, se quedaba mirando un hueco en un árbol y se perdía en sus pensamientos.\n\nSiempre sentía que había olvidado algo. Y claro que sí. Aquel poder negro había hecho que todos olvidaran ese país y a todos los que se habían quedado en aquel palacio.\n\nHabía olvidado a una princesa llamada Vivian.\n\nVivian era la peor princesa del mundo. Era lista, elegante y amable.\n\nVivian era la mejor princesa del mundo. Era grosera, perezosa y hacía lo que le daba la gana.\n\nVivian se redujo a sí misma hasta convertirse en una olla de sopa."
+  },
+  CollectionHall_124409_Title = {
+    Text = "Ella y su agujero en el árbol"
+  },
   CollectionHall_124410_Desc = {
     Text = "¡Devora, devora, devora, devora...!\nPensamientos encantadores.\n¡Destruye, destruye, destruye, destruye...!\nMurmullos del mar.\n¡Destruir! ¡Destruir! ¡¡Destruir!! ¡¡¡Destruir!!!!\nLocura incontrolable.\n\"Mosk tiene mucha hambre.\"\nLa niña traga trozos de carne que gotean sangre, pero no importa cuánto coma, no puede aliviar el vacío en su estómago.\n\"Mosk tiene mucha sed.\"\nLa niña traga agua de mar que huele a podredumbre, pero no importa cuánto beba, no puede aliviar la sequedad en su garganta.\n\"Mosk tiene mucho sueño.\"\nLa niña golpea a su yo adormecido, pero no importa cuánto duerma, no puede suprimir la fatiga de su mente.\nPorque solo la pura destrucción puede satisfacer a aquel que reside dentro de ella.\n\"Pero, Mosk, ¡no!\"\nSin embargo, la niña rechazó el llamado del destino, el acero especial se convirtió en una prisión que no puede quitarse.\nElla se forjó a sí misma en una prisión inquebrantable, utilizando su propia restricción para encarcelar la locura que viene del Aequor.\n\"Mosk, ¡está atrapado, malvado!\"\nDesde entonces, tras la aparición de AF 1■■, el vórtice que devoró a innumerables seres, Morscus, en AF 31■, cayó en completo silencio.\n\n\n\n\n"
   },
@@ -1629,6 +1651,12 @@ Descansa un poco, respira.
   },
   CollectionHall_124415_Title = {
     Text = "Verdad dulce y apacible"
+  },
+  CollectionHall_124418_Desc = {
+    Text = "Texto temporal"
+  },
+  CollectionHall_124418_Title = {
+    Text = "Texto temporal"
   },
   CollectionHall_124844_Desc = {
     Text = "<Title:Introducción>\nLa chica misteriosa de Temulán. Según su descripción, originalmente era una estudiante a punto de ingresar a la universidad local, pero se convirtió en la vanguardia del Grupo de investigación de la niebla debido a un \"encuentro romántico destinado\".\nDurante el \"evento de catástrofe de niebla\" de la Asamblea del Amanecer Estrellado, Mouchette fue convocada a este mundo por accidente, y luego, a través de un ritual de sangre y plata, fue testificada y transformada de humana a Despertado, poniendo fin al \"evento de catástrofe de niebla\".\nElla, que se encuentra en un mundo que no le pertenece, sigue buscando una manera de regresar, pero al mismo tiempo, está llena de interés por el futuro de este mundo, deseando testificar \"el final del mundo\"."
@@ -1692,7 +1720,7 @@ Descansa un poco, respira.
     Text = "nuevo nacido del hablante de niebla"
   },
   CollectionHall_126475_Desc = {
-    Text = "En un mundo cruel, el alma de una persona puede arder fácilmente hasta quedar consumida. \n Así que buscamos en los demás y en el mundo, la familia, el amor, la amistad, la nostalgia... \n Esa emoción que no se puede tocar se convierte en una fuerza invisible, una vida que continúa, permitiendo a las personas arder un poco más en este mundo, un poco más..."
+    Text = "En un mundo cruel, una sola alma puede consumirse en cenizas en un instante.\nPor eso buscamos ayuda en los demás: en la familia, el amor y los recuerdos.\nEstos lazos se convierten en una fuerza silenciosa que nos mantiene en marcha, permitiéndonos arder un poco más en este mundo."
   },
   CollectionHall_126475_LockTip = {
     Text = "Completar Conexión Multidimensional\"Bautismo de Plata y Sangre\""
@@ -1792,7 +1820,7 @@ Descansa un poco, respira.
     Text = "Bestia Celestial"
   },
   CollectionHall_127120_Desc = {
-    Text = "Fue designado caballero por el duque cuando solo había sido testigo de siete estaciones en el mundo. \n\n Una broma del duque para entretener a un niño fue tomada en serio por todos. \n Los caballeros entrenaban sus habilidades de tiro con arco, las damas enseñaban sus modales, y la princesa confiaba y dependía de este pequeño caballero. \n\n Paseando por las tierras altas de Aquidan y el cañón, el joven caballero sostenía el caballo de la princesa. La princesa yacía sin fuerzas sobre el lomo del caballo, la oscuridad invisible estaba devorando su cuerpo. \n\n \"Princesa, no podemos seguir adelante.\" \n Al atravesar este cañón y cruzar este río, dejarían la tierra que los había nutrido. \n La guerra se propagaba en el exterior, el enemigo observaba codiciosamente las tierras fértiles desde la orilla opuesta. \n Gracias a la barrera natural, esta pequeña tierra podía sobrevivir, manteniendo la dignidad del \"país\". \n En este lado del cañón, fueron testigos de la destrucción y el sufrimiento del otro lado. \n Las súplicas y el dolor de los inocentes cayeron en el río, convirtiéndose en parte del poema de los vencedores. \n\n Ningún gran reino podrá evitar ser arrastrado por la historia. \n\n El enemigo cortó sus manos infantiles, ya no podía levantar la lanza y el escudo. \n El enemigo aplastó sus frágiles rodillas, dejándolo solo mirar cómo la caballería de hierro abría las puertas del palacio. \n El caballero luchó mordiendo la pata del caballo enemigo, pero no pudo detener la barbarie del enemigo. \n\n Entonces, por primera vez, vio la \"plaga negra\" de la que hablaba la princesa. \n\n Un torrente de líquido negro salió por la puerta del palacio, cubriendo las piernas de los caballeros de hierro, pero nadie se detuvo. \n La imponente \"plaga negra\" entró por su boca y nariz, ahogándolo en sus pulmones, pero aún no quería caer aquí. \n Luego, esa voz tan familiar resonó directamente en su mente. \n \"Ya has hecho lo suficiente... mi caballero más leal.\" \n\n Al final, solo quedó un vacío en su vista."
+    Text = "Cuando el Duque lo nombró caballero, el muchacho solo había presenciado siete ciclos de las cuatro estaciones.\n\nAunque el gesto del Duque nació de una burla caprichosa, la corte se tomó el juramento muy a pecho. Los caballeros veteranos perfeccionaron sus habilidades en el tiro con arco a caballo, los sirvientes lo instruyeron en los matices de la etiqueta y la Princesa—por encima de todos los demás—depositó su absoluta confianza en su joven protector.\n\nMientras paseaban por las salvajes tierras altas de Aequidan hacia el profundo desfiladero, el joven caballero conducía el caballo de la Princesa por las riendas. Ella yacía débil sobre la silla, con una oscuridad oculta devorando lentamente su cuerpo desde dentro.\n\n\"Princesa, no podemos avanzar más\", susurró él.\n\nCruzar el desfiladero y el río más allá significaba abandonar la mismísima tierra que los había visto nacer. Fuera de sus fronteras, la guerra rugía; el enemigo observaba sus fértiles tierras con una mirada hambrienta y rapaz. Solo el gran abismo había preservado su paz, permitiendo a este pequeño fragmento del mundo mantener la dignidad de una \"nación\".\n\nDesde la seguridad de los acantilados, habían contemplado la caída de aquellos al otro lado del agua. Las súplicas de los inocentes se ahogaban en el río, destinadas únicamente a convertirse en la trágica métrica de la poesía de los vencedores.\n\nPero por muy grande que sea una nación, ninguna puede escapar realmente a las corrientes de la historia.\n\nEl enemigo acabó llegando. Le amputaron las tiernas manos al caballero, asegurándose de que nunca más pudiera alzar lanza o escudo. Le destrozaron las frágiles rodillas, obligándolo a presenciar con impotente agonía cómo la caballería echaba abajo las puertas del palacio. Aun así, el caballero forcejeó, mordiendo las patas de los corceles enemigos en un esfuerzo desesperado e inútil por detener sus atrocidades.\n\nEntonces, por primera vez, vio la \"peste negra\" de la que la Princesa le había advertido.\n\nUn torrente de líquido oscuro brotó de las puertas del palacio. Cubrió las grebas de la caballería, pero los invasores no vacilaron. La \"peste negra\" subió, llenando la boca y la nariz del caballero y asfixiando sus pulmones, pero él luchó contra el impulso de sucumbir.\n\nEntonces, una voz familiar—suave y conocida—resonó en los confines de su mente: \"Has hecho suficiente... mi caballero más leal\".\n\nAl final, solo quedó un vasto y silencioso vacío."
   },
   CollectionHall_127120_Title = {
     Text = "Corazón de Caballero"
@@ -1888,7 +1916,7 @@ Descansa un poco, respira.
     Text = "La Dama Coral Caída"
   },
   CollectionHall_127136_Desc = {
-    Text = "madre. madre.\nMurphy ya había perdido la mayor parte de los recuerdos relacionados con ello.\nAlguien dijo que su madre, al borde de la muerte, la protegía, y la sangre le ahogaba en la garganta.\nLuego la gente se lanzó hacia adelante, separándolas bruscamente.\nEn ese instante, Murphy vio el rostro de su madre. Esa cara, con una expresión de frenesi, era muy hermosa.\nDespués de que comenzó a recordar, tuvo una nueva \"madre\".\nAmable y cautelosa, ella satisfacía todas las demandas irracionales de Murphy, pero mantenía una distancia justa.\nCuando Murphy pensaba que su relación seguiría así, como si la expresión de Miryam nunca cambiara, fue elevada a un oscuro trono y vio en su sueño el \"huevo\" que emitía un resplandor fosforescente.\nBrillaba en la oscuridad de la noche, como ojos, y como estrellas. Una canción etérea rodeaba el santuario:\n<Italic:Desde la @1 de su hija, @1 el dios desciende @1...>\nSe le asignó una gran misión que estaba relacionada con ella, pero a la vez no: convertirse en la madre que resucitaría a los dioses.\nQué extraño. Aún no entendía qué era ser madre, qué era ser hija, pero debía empezar a aprender a ser una \"madre\".\nMurphy recordó esa hermosa y frenética cara, recordó el sabor dulce y amargo en su lengua.\nEsa hermosa persona, ¿no deseaba que yo cayera así hacia la tumba?"
+    Text = "Madre. Madre.\nMurphy ha perdido la mayoría de los recuerdos relacionados con ella.\nSe dice que su madre agonizante la protegió, con la sangre ahogándola en la garganta.\nLuego la gente se abalanzó, separándolas bruscamente.\nEn ese momento, Murphy vio el rostro de su madre. Ese rostro estaba desesperado, pero era muy hermoso.\nDespués de que empezara a recordar, tuvo una nueva \"madre\".\nAmable y cautelosa, cumplía todas las exigencias irracionales de Murphy mientras mantenía una distancia que no era ni demasiado lejana ni demasiado cercana.\nJusto cuando Murphy pensaba que su relación continuaría así para siempre, como la inmutable expresión de Miryam, fue alzada en lo alto sobre el oscuro Trono y vio el \"Huevo\" brillante en sus sueños.\nResplandecía en la noche oscura, como un ojo o una estrella. Cantos etéreos rodeaban el santuario:\n<Italic:Desde el @1 de su hija, el Dios desciende @1...>\nSe le encomendó una gran misión, a la vez ligada y ajena a ella: convertirse en la madre que devuelva la vida al Dios.\nQué extraño. Todavía no comprende qué es una madre, qué es una hija, y aun así debe comenzar a aprender a ser una \"madre\".\nMurphy recordó aquel rostro desesperado y hermoso, y el sabor dulce pero amargo en su lengua.\nEsa hermosa persona no quiere que caiga en la tumba de esta manera, ¿verdad?"
   },
   CollectionHall_127136_Title = {
     Text = "Nacimiento Secreto"
@@ -1924,7 +1952,7 @@ Descansa un poco, respira.
     Text = "Amparo Misericordioso"
   },
   CollectionHall_127142_Desc = {
-    Text = "Cuando ella abrió los ojos en el invernadero, el gran fuego ya había arrasado todo el jardín, llegando hasta ella. \n La puerta del invernadero estaba cerrada con llave desde afuera, y el aire estaba impregnado de un fuerte olor a alcohol y grasa. Ella llamó a Colette a gritos, hasta que su voz se volvió ronca por el humo, y solo le respondieron los aullidos de las llamas. \n Se sintió aliviada. Menos mal que Colette había salido, de lo contrario, con un fuego tan grande, también estaría en peligro. \n Se sintió triste. En el último momento de su vida, no pudo ver a su amigo por última vez. Cuando Colette regresara y viera el jardín quemado y a ella, seguramente se sentiría muy triste, ¿verdad? \n Se sintió decepcionada. Sus vidas estaban mejorando, pero este fuego pondría un punto final a todo. \n Quemar. La casa está ardiendo. El cielo está ardiendo. Las hojas están ardiendo. Los pétalos están ardiendo. Las escenas que el jardín había vivido se representaban y fluían ante ella: la había traído al jardín, le había pasado una rosa, le había traído pan suave tras un día de trabajo. Se habían divertido, corrido y yacido bajo la tranquila luz del sol, soñando con el día en que se mudaran a la habitación de la condesa. \n Quemar. El pasado está ardiendo. El futuro está ardiendo. El jardín, con todas sus historias y emociones, arde locamente. \n Las lágrimas resbalaron por su rostro y, bajo el calor de las llamas, pronto desaparecieron. \n Se sintió hermosa. En la poesía, el dolor y la decepción son hermosos. Buscó a su alrededor y encontró el papel y el bolígrafo consumidos por las llamas. \n Gratitud, apego, tristeza, bendición, belleza. Ella quería dejar todo lo más hermoso para Colette. \n \"... Para Colette. Aurla, desde el fuego.\" \n Al final del poema, dejó su última firma. \n A cien metros de distancia, en la carretera opuesta al jardín, Colette parecía haber sentido algo. Levantó la cabeza, la intensa luz del fuego iluminaba su rostro. \n Las lágrimas resbalaron por su rostro y, bajo el calor de las llamas, pronto desaparecieron."
+    Text = "Cuando abrió los ojos en el invernadero, el fuego ya había devorado todo el jardín y se cernía justo ante ella.\nLa puerta del invernadero estaba cerrada por fuera, y un fuerte olor a alcohol y grasa impregnaba el aire. Llamó a gritos a Colette hasta que su voz quedó ronca por el humo, y todo lo que le respondió fue el rugido de las llamas.\nSintió alivio. Afortunadamente, Colette había salido; de lo contrario, con un incendio de tal magnitud, ella también estaría en peligro.\nSintió tristeza. En sus últimos momentos de vida, no pudo ver a su mejor amiga por última vez. Cuando Colette regresara y viera el jardín calcinado y a ella misma, de seguro se pondría muy triste, ¿verdad?\nSintió pesar. Sus vidas acababan de mejorar, pero este fuego les pondría fin.\nArdiendo. La casa arde. El cielo arde. Las hojas arden. Los pétalos arden. Las escenas vividas en el jardín desfilan y fluyen ante ella: la trajo al jardín, le entregó una rosa, le llevó pan tierno tras una jornada de fatiga. Jugueteaban, se perseguían, se tumbaban bajo la plácida luz del sol, soñando con el día en que se mudarían a la habitación de la condesa.\nArdiendo. El pasado arde. El futuro arde. El jardín, con todas sus historias y emociones, arde con fiereza.\nLas lágrimas resbalaban por su rostro, desapareciendo rápidamente bajo las abrasadoras llamas.\nSintió belleza. En la poesía, el dolor y el pesar son hermosos. Buscó a su alrededor y encontró el papel y la pluma que casi habían sido consumidos por completo por las llamas.\nGratitud, afecto, renuencia, bendición, belleza. Quería dejarle todo esto, lo más hermoso, a Colette.\n\"...Para Colette. De Horla, entre el fuego\".\nAl final del poema, estampó su última firma.\nA cien metros de distancia, en el camino frente al jardín, Colette pareció intuir algo. Levantó la mirada, con las feroces llamas reflejándose en su rostro.\nLas lágrimas resbalaban por su rostro, desapareciendo rápidamente bajo las abrasadoras llamas."
   },
   CollectionHall_127142_Title = {
     Text = "El Último Verso"
@@ -2052,7 +2080,7 @@ Descansa un poco, respira.
     Text = "En el Corazón de la Tormenta"
   },
   CollectionHall_127164_Desc = {
-    Text = "Cuando el héroe finalmente concluye su gran viaje, la gente cierra la última página del libro ilustrado y se sumerge en un profundo sueño. \n\n La larga noche se avecina, la historia de Helot apenas comienza. \n\n Ella avanza hacia el norte a lo largo de la extensa costa, cruzando arroyos y escalando montañas, hasta el extremo de la tierra helada. \n Han pasado muchos años desde aquella revuelta que sorprendió al mundo, donde Helot ha ido, el clima es benigno y todo marcha bien; entre esclavos y amos se mantiene un delicado equilibrio, la violenta resistencia parece incómoda y ridícula. \n Ella fue cuestionada, ridiculizada y finalmente olvidada. \n Pero nunca se defendió. \n\n La guerrera Helot va y viene sin dejar rastro, enterrando profundamente las semillas de la libertad en el corazón del mar interior. Cinco años, diez años, cien años... \n Algún día, ellas romperán la tierra y crecerán fuertes. \n\n Nadie sabe el lugar de descanso final de esta asesina espartana; se dice que su antigua amiga Ibaminonda recogió su cuerpo. \n Años después, cuando pases por una ladera cubierta de hierba y florecientes jazmines, quizás veas una pequeña tumba con la inscripción: \n\n Aquí yace enterrada una guerrera, o mejor dicho \n ella fue una guerrera \n hija de Pericles el Viejo y orgullo de la isla de Tilo \n el poeta Flacus la alabó por su valentía en combate \n los espartanos de cabello negro conocen bien sus hazañas"
+    Text = "Cuando el héroe concluye al fin su gran viaje, y la gente cierra la última página del libro de ilustraciones y se queda dormida.\n\nAl caer la larga noche, comienza la historia de Helot.\n\nViaja hacia el norte a lo largo de la extensa costa, cruzando arroyos y escalando montañas, hasta alcanzar el confín de la tierra gélida.\nHan pasado años desde la sobrecogedora rebelión, donde Helot llevó paz y prosperidad a dondequiera que fue. Se mantuvo un delicado equilibrio entre esclavos y amos, haciendo que la rebelión violenta pareciera torpe y ridícula.\nFue cuestionada, ridiculizada y, con el tiempo, olvidada.\nPero ella nunca se defendió.\n\nLa guerrera Helot iba y venía como el viento, plantando las semillas de la libertad en el corazón del Mar interior. Cinco años, diez años, cien años...\nAlgún día brotarán de la tierra y florecerán.\n\nNadie sabe dónde fue sepultada esta asesina de espartanos, aunque se dice que su viejo amigo Epaminondas cuidó de sus restos.\nAños más tarde, si pasas junto a un montículo de hierba cubierto de jazmines, podrías ver una pequeña lápida que reza:\n\nBajo esta hierba yace una guerrera, o más bien,\nAlguna vez fue una guerrera.\nEs la hija del viejo Pericles y el orgullo de Tilos.\nEl poeta Thracius alabó su destreza en combate.\nY los espartanos de cabello oscuro conocían mejor sus hazañas."
   },
   CollectionHall_127164_Title = {
     Text = "Rompiendo Cadenas"
@@ -2076,7 +2104,7 @@ Descansa un poco, respira.
     Text = "Canción de Cuna"
   },
   CollectionHall_127168_Desc = {
-    Text = "Él vio cómo los campanarios de la iglesia se derretían como velas, goteando sobre las blancas alas del sacerdote. Las imágenes de los santos en las vidrieras se descomponían a una velocidad increíble en esqueletos, y en un instante retrocedían para convertirse en bebés. Geometrías agudas y redondeadas eran recitadas desde las bocas de los creyentes, llenando todo el salón. \n Él vio cómo el espacio de la estación de tren se plegaba repetidamente en un espacio no euclidiano, donde el andén lejano estaba al alcance de la mano, y la entrada de los billetes era inalcanzable. El reloj del salón giraba en sentido antihorario, y la multitud, como huesos secos, retrocedía como si estuviera sostenida por líneas invisibles, mientras un denso humo violeta se deslizaba desde las nubes hacia el humo del tren. \n Él vio cómo el \"vacío\" en el bosque se materializaba, los árboles, las rocas y las enredaderas eran solo contornos semitransparentes delineados por los límites del \"vacío\". Las plumas de los cisnes eran mosaicos de colores en constante cambio; donde pasaban, el agua del lago se solidificaba en vidrio de colores semitransparentes. Debajo del banco donde una pareja se abrazaba, una sombra de un vibrante color naranja intentaba devorar los tobillos de su dueño. \n Él vio cómo las notas en la sala de ópera caían sobre el público como gotas de lluvia, vio cómo el cementerio se elevaba levemente, como la piel de un monstruo respirando... \n Él vio mucho, mucho. Contó a su madre, a sus maestros, a sus amigos lo que había visto; plasmó lo que vio en su pintura. Quería llevar al mundo que veía ante los demás, pero las personas a su alrededor se volvían cada vez menos, y un mundo se alejaba de él. \n Pero, ¿por qué era esto? Él solo había registrado lo que había visto. Pickman no podía entenderlo. \n Triste, Pickman se paró frente al espejo. Vio a un ghoul sonriendo con su boca llena de afilados dientes. \n \"No hay nada más importante que ver la realidad. Locura, caos, avaricia... ¿quieres verlo, Pickman?\" \n Pickman, iluminado, le sonrió mientras cruzaba el espejo. \n Solo quería presenciar la realidad más extrema de la locura y plasmarla fielmente en su lienzo. \n No era humano, ni un ghoul. \n Solo era el pintor realista, Pickman."
+    Text = "Vio la aguja de la iglesia derretirse como una vela, goteando sobre las alas de color blanco puro del sacerdote.\nLos santos de las vidrieras se pudrieron hasta convertirse en esqueletos a gran velocidad, y luego retrocedieron instantáneamente hasta ser infantes.\nFormas geométricas afiladas y suaves eran recitadas por las bocas de los fieles, llenando toda la nave.\n\nVio el espacio de la estación de tren plegarse repetidamente en un espacio no euclidiano: el andén lejano estaba al alcance de la mano, mientras que la taquilla cercana se encontraba imposiblemente lejos.\nEl reloj del vestíbulo giraba en sentido antihorario, y la multitud esquelética caminaba hacia atrás, tirada por hilos invisibles, mientras un denso humo violeta descendía de las nubes hacia la boca del tren.\n\nVio cobrar forma al \"vacío\" del bosque; los árboles, rocas y enredaderas apenas delineaban el contorno translúcido trazado por el \"vacío\".\nLas plumas del cisne cambiaban constantemente de colores como un mosaico y, por donde nadaban, el agua del lago se solidificaba en vidrieras translúcidas.\nBajo el banco donde se acurrucaban las parejas, una vívida sombra de color amarillo anaranjado intentaba roer el tobillo de su dueño.\n\nVio las notas de la sala de ópera caer sobre el público como gotas de lluvia, y vio el cementerio elevarse y descender suavemente, como la piel de una gigantesca bestia que respira...\n\nVio mucho, muchísimo. Contó lo que vio a su madre, maestros y amigos, y plasmó lo que vio en sus obras de arte.\nQuería presentar ante la gente el mundo que veía, pero las personas a su alrededor eran cada vez menos, y un mundo se alejaba más de él.\n\n¿Pero por qué ocurre esto? Él solo registraba lo que veía.\nPickman no podía entenderlo.\n\nUn triste Pickman se detuvo ante el espejo.\nVio a un necrófago sonreírle con mandíbulas afiladas y repletas de dientes.\n\n\"No hay nada más importante que presenciar lo real. La locura, el caos, la codicia...\n¿Quieres ver, Pickman?\".\n\nEl iluminado Pickman le sonrió y entró en el espejo.\n\nSolo quería presenciar con sus propios ojos la locura más extrema de la realidad y plasmarla fielmente en su lienzo.\n\nNo es ni humano ni necrófago.\n\nSolo es Pickman, el pintor realista."
   },
   CollectionHall_127168_Title = {
     Text = "Paradoja del Realismo"
@@ -2220,7 +2248,7 @@ Descansa un poco, respira.
   CollectionHall_131670_LockTip = {
     Text = "Completar la Inmersión en la conciencia\"Charla nocturna bajo el abanico\""
   },
-  CollectionHall_131670_Title = {Text = "Ah"},
+  CollectionHall_131670_Title = {Text = "¡Ah!"},
   CollectionHall_131671_Desc = {
     Text = "La mayoría de las cosas buenas no son duraderas, son tristes y dolorosas, y al final son aburridas."
   },
@@ -2278,7 +2306,7 @@ Descansa un poco, respira.
     Text = "¡Saludos, pasajeros!\n¡El Festival de Oración por el Año se acerca! En esta alegre temporada de reencuentros y nuevos comienzos, toda nuestra tripulación extiende los más sinceros deseos a todos ustedes, viajeros cansados que emprenden el largo camino a casa:\n\n¡Les deseamos un feliz Festival de Oración por el Año, alegres reuniones familiares, un viaje veloz y lo mejor de todo! <(￣︶￣)↗[GO!]"
   },
   CollectionHall_133770_LockTip = {
-    Text = "Completa el Registro de la Fuerza Especial \"El tren hacia el Festival de la Oración por la Prosperidad\""
+    Text = "Pasar el Registro de la Fuerza Especial \"El tren hacia el Festival de la Oración por la Prosperidad\""
   },
   CollectionHall_133770_Title = {
     Text = "Ajetreado · Ferrocarril Celestial"
@@ -2287,7 +2315,7 @@ Descansa un poco, respira.
     Text = "Atención pasajeros, lamentamos informarles que debido al estado de ánimo del conductor, este expreso realizará una parada no programada aquí. Anunciaremos la hora exacta de salida por el sistema de megafonía una vez que la matanza mutua haya concluido.\nDurante esta parada, el aire acondicionado, la iluminación y los baños permanecerán completamente operativos. Por favor, utilícelos según su criterio en función de sus necesidades de matanza, para evitar no estar en peligro.\nAl fin y al cabo, ¡el único deber del expreso de la alegría es traer risas a todos nuestros pasajeros! ~(￣▽￣~)(~￣▽￣)~"
   },
   CollectionHall_133771_LockTip = {
-    Text = "Completa el Registro de la Fuerza Especial \"El tren hacia el Festival de la Oración por la Prosperidad\""
+    Text = "Pasar el Registro de la Fuerza Especial \"El tren hacia el Festival de la Oración por la Prosperidad\""
   },
   CollectionHall_133771_Title = {
     Text = "¡Parada de Emergencia!"
@@ -2296,7 +2324,7 @@ Descansa un poco, respira.
     Text = "Atención, por favor: La próxima estación es el Reino de Panlong. Se recomienda encarecidamente a los pasajeros que desembarquen en Panlong que repasen sus técnicas vocales para <Italic:Qué hermosa flor de jazmín>.\nPorque... bueno, de todas formas nunca vas a bajarte de este tren~ φ(≧ω≦*)♪"
   },
   CollectionHall_133772_LockTip = {
-    Text = "Completa el Registro de la Fuerza Especial \"El tren hacia el Festival de la Oración por la Prosperidad\""
+    Text = "Pasar el Registro de la Fuerza Especial \"El tren hacia el Festival de la Oración por la Prosperidad\""
   },
   CollectionHall_133772_Title = {
     Text = "<Italic:Qué hermosa flor de jazmín>"
@@ -2394,7 +2422,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "Pasar Conexión multidimensional \"Semillas olvidadas de amor\""
   },
   CollectionHall_142156_Title = {
-    Text = "忘却の彼方"
+    Text = "忘却の彼方(Canción del Olvido-いとうかなこ Ver.)"
   },
   CollectionHall_142157_Desc = {
     Text = "Los recuerdos parpadean y se superponen, y la veracidad del desenlace permanece incierta.\nPero, ¿acaso importa realmente?\nAl fin y al cabo, no todas las historias comienzan con amor, pero todas terminarán con la muerte."
@@ -2437,7 +2465,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "Pasar Conexión multidimensional \"Semillas olvidadas de amor\""
   },
   CollectionHall_142161_Title = {
-    Text = "Pecado Original"
+    Text = "Pecado original"
   },
   CollectionHall_142162_Desc = {
     Text = "Existe una planta llamada diente de león que deja que sus semillas viajen con el viento.\nLas esponjosas semillas vagan con la brisa, alejándose mucho, muy lejos de su tierra natal.\nSola en el mundo, ¿cuándo decidirá cuál es su destino?\nEse momento llega cuando, en el desierto, hay una única persona que ama a esa planta."
@@ -2489,7 +2517,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "Las campanas fúnebres ya han resonado, y el traidor presenta la actuación más Loca.\nInfinitos hilos, ¿qué clase de final tejerán?—\nTú decides."
   },
   CollectionHall_143468_LockTip = {
-    Text = "Completa la Operación de investigación·Dificultad Capítulo de las Estrellas 5-11 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-11: Dificultad"
   },
   CollectionHall_143468_Title = {
     Text = "Tejiendo el desenlace juntos"
@@ -2498,7 +2526,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "Ven rápido, ven rápido, Todos te están esperando.\nRecorre el largo corredor, sube al escenario eterno.\nTú eres toda la obra, el único protagonista."
   },
   CollectionHall_143469_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143469_Title = {
     Text = "Espiral sin fin"
@@ -2507,14 +2535,14 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "Cantan juntos, cada uno cumple su función.\nPero todos son Ella.\nEste es su monólogo que jamás cae el telón."
   },
   CollectionHall_143470_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143470_Title = {Text = "Monodrama"},
   CollectionHall_143471_Desc = {
     Text = "Act I: Hilar\nAct II: Medir\nAct III: Cortar\nAsí una y otra vez, así una y otra vez......"
   },
   CollectionHall_143471_LockTip = {
-    Text = "Completa la Operación de investigación·Dificultad Capítulo de las Estrellas 5-11 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-11: Dificultad"
   },
   CollectionHall_143471_Title = {
     Text = "Obra en tres actos"
@@ -2523,7 +2551,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "No era más que un joven lleno de Fervor que disparó en una esquina cualquiera.\nAl menos en aquel momento, Todos lo pensaban así."
   },
   CollectionHall_143472_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143472_Title = {
     Text = "[Prólogo] del fuego de la guerra"
@@ -2532,7 +2560,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "Crujido, crujido.\nOh destino, tu ruleta gira sin cesar.\nLa pobreza y el poder son Fusión por ti como hielo.\nTú te ocultas y escondes tu rostro,\npero también brillas ante mí......"
   },
   CollectionHall_143473_LockTip = {
-    Text = "Completa la Operación de investigación·Dificultad Capítulo de las Estrellas 5-11 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-11: Dificultad"
   },
   CollectionHall_143473_Title = {
     Text = "Oh destino, qué cruel eres"
@@ -2541,7 +2569,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "Adiós, en la melodía final.\nAdiós, bajo la mirada del destino.\nEl protagonista de la historia emprenderá un nuevo viaje."
   },
   CollectionHall_143474_LockTip = {
-    Text = "Completa la Operación de investigación·Dificultad Capítulo de las Estrellas 5-11 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-11: Dificultad"
   },
   CollectionHall_143474_Title = {
     Text = "Y yo sigo cantando"
@@ -2550,7 +2578,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "Querida, dejemos que el vino nos lleve y bailemos juntos una canción más."
   },
   CollectionHall_143475_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143475_Title = {
     Text = "Baile Semiembriagado"
@@ -2559,7 +2587,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "El Público llora por la despedida, y también llora por el Reencuentro.\nY las prisioneras en el centro del escenario también deben ofrecerse aplausos entre ellas."
   },
   CollectionHall_143476_LockTip = {
-    Text = "Completa la Operación de investigación·Dificultad Capítulo de las Estrellas 5-11 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-11: Dificultad"
   },
   CollectionHall_143476_Title = {
     Text = "El Prisionero hace su reverencia final"
@@ -2568,7 +2596,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "A la gente le gusta atribuir una guerra al grito de un arma.\nPero el destino se ríe con desdén: eso es el autoengaño de toda la humanidad."
   },
   CollectionHall_143477_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143477_Title = {
     Text = "Cuando la Mariposa bate sus alas"
@@ -2577,7 +2605,7 @@ Por lo tanto, esto no puede considerarse un pecado.]]
     Text = "Una actuación sin epílogo está incompleta.\nCambiar ligeramente los diálogos, ajustar la escenografía, rotar a los actores — cada bis es un acto completamente nuevo."
   },
   CollectionHall_143478_LockTip = {
-    Text = "Completa la Operación de investigación·Dificultad Capítulo de las Estrellas 5-11 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-11: Dificultad"
   },
   CollectionHall_143478_Title = {
     Text = "Variación del bis"
@@ -2588,7 +2616,7 @@ La punta de la pluma corre sobre el papel en blanco, persiguiendo las palabras, 
 Todo sucede antes de que abras cada libro.]]
   },
   CollectionHall_143479_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143479_Title = {
     Text = "Lo que ha de ser, lo que ya es"
@@ -2597,14 +2625,14 @@ Todo sucede antes de que abras cada libro.]]
     Text = "Un poco de amargo, 20 ml de vermut dulce, algo de jerez, rellena con hielo y remueve — es un excelente aperitivo, y también una obra representada quinientas veces."
   },
   CollectionHall_143480_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143480_Title = {Text = "Adonis"},
   CollectionHall_143481_Desc = {
     Text = "Si tratas al destino como a un payaso, el destino no podrá esclavizarte.\nRecíbelo con una carcajada que nunca cesa, invoquemos juntos Su nombre —\nAlegría."
   },
   CollectionHall_143481_LockTip = {
-    Text = "Completa la Operación de investigación·Dificultad Capítulo de las Estrellas 5-11 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-11: Dificultad"
   },
   CollectionHall_143481_Title = {
     Text = "La llegada del bufón"
@@ -2613,7 +2641,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "\"Te odio, odio que te hayas encerrado en tu Capullo, odio que seas impotente, odio que te hayas abandonado a ti mismo.\"\n\"......Pero ese odio también me consume a mí, porque, también te amo.\""
   },
   CollectionHall_143482_LockTip = {
-    Text = "Completa la Operación de investigación·Dificultad Capítulo de las Estrellas 5-11 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-11: Dificultad"
   },
   CollectionHall_143482_Title = {
     Text = "El lamento del espíritu vengativo"
@@ -2622,7 +2650,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "El mundo te ofrece infinitos caminos a elegir, pero todos confluyen en un mismo punto — llamado Destrucción, llamado fin."
   },
   CollectionHall_143483_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143483_Title = {
     Text = "Copia del mundo"
@@ -2631,7 +2659,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "El telón sube y baja, las obras se suceden, y ella sigue en el teatro — es dramaturga, Público y también actriz.\nOh, dueña del destino, eres tan cruel, eternamente silenciosa, ¿y por qué entonces derramas lágrimas?"
   },
   CollectionHall_143484_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143484_Title = {
     Text = "La obra del destino entretejido"
@@ -2640,7 +2668,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "Si la Destrucción es al final inevitable, ¿acaso desgarrar la red del destino traerá la verdadera Redención?\nNadie puede responder, ningún dios puede responder.\nPero al menos, el sufrimiento infinito también perecerá junto a ella."
   },
   CollectionHall_143485_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143485_Title = {
     Text = "Actuación sacrílega"
@@ -2649,7 +2677,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "Esos rostros que caminan por el mundo, tan reales e increíblemente libres en apariencia, no son más que elementos fijos del escenario.\nCada movimiento, cada gesto, es guiado por los hilos del destino."
   },
   CollectionHall_143486_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143486_Title = {
     Text = "Los hilos de todos los seres"
@@ -2658,7 +2686,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "Tras despertar del Sueño, todo desaparecerá, completamente olvidado — la mansión, el jardín de flores, las canciones, las pinturas......\nEsa era una Primavera que no existía."
   },
   CollectionHall_143487_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143487_Title = {
     Text = "El sueño que hila la Primavera"
@@ -2667,7 +2695,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "Las cuerdas comienzan a sonar suavemente, la Doncella entona su canto.\nQuien estaba tras el telón llega al frente del escenario, te hace una reverencia e invita a testificar el curso del destino ya establecido."
   },
   CollectionHall_143488_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143488_Title = {
     Text = "Descorre su Velo"
@@ -2676,7 +2704,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "Esta es una danza improvisada que solo puede interpretarse una vez en la vida.\nPero no importa, tendrá el privilegio de convertirse en Taxidermia, congelada para siempre."
   },
   CollectionHall_143489_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143489_Title = {
     Text = "Ballet: \"La muerte del cisne\""
@@ -2685,7 +2713,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "El telón se abre y los absurdos personajes desfilan uno tras otro.\nEllos cantan, ellas danzan, y antes de que el destino caiga, presentan con obstinación la obra en el escenario, aunque el final ya estuviera escrito."
   },
   CollectionHall_143490_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143490_Title = {
     Text = "Dúo al alzarse el telón"
@@ -2694,7 +2722,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "Para que todo siga su curso, siempre hay algo que debe ser eliminado, descartado.\nLas existencias no elegidas caen todas en el abismo de la oscuridad, y sus lamentos y maldiciones jamás son escuchados por nadie."
   },
   CollectionHall_143491_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143491_Title = {
     Text = "El \"Yo\" abandonado"
@@ -2703,7 +2731,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "Morir así es verdaderamente hermoso. Ella pensó."
   },
   CollectionHall_143492_LockTip = {
-    Text = "Completa la Operación de investigación Capítulo de las Estrellas 5-16 para desbloquear"
+    Text = "Completa Capítulo de las Estrellas 5-16"
   },
   CollectionHall_143492_Title = {
     Text = "La más bella de las compensaciones"
@@ -2722,7 +2750,7 @@ Todo sucede antes de que abras cada libro.]]
     Text = "Se te prometió una utopía inalcanzable, donde residen todas las queridas almas antiguas de tu memoria."
   },
   CollectionHall_144448_LockTip = {
-    Text = "Completa la Inmersión en la conciencia \"Ebwynnos Evermore\""
+    Text = "Pasar la Inmersión en la conciencia \"Ebwynnos Evermore\""
   },
   CollectionHall_144448_Title = {
     Text = "Almas Antiguas"
@@ -2733,7 +2761,7 @@ Los vivos buscaban desesperadamente un cenotafio ante el que llorar.
 Los muertos simplemente murieron.]]
   },
   CollectionHall_144449_LockTip = {
-    Text = "Completa la Inmersión en la conciencia \"Ebwynnos Evermore\""
+    Text = "Pasar la Inmersión en la conciencia \"Ebwynnos Evermore\""
   },
   CollectionHall_144449_Title = {
     Text = "Cicatrices del Cenotafio"
@@ -2742,7 +2770,7 @@ Los muertos simplemente murieron.]]
     Text = "El sol se ha deslizado bajo la marea, el último hilo de luz velado tras él.\nEl alba y el ocaso intercambiarán sus lugares en el próximo instante, y él mantendrá todas las cosas aquí tal como están."
   },
   CollectionHall_144450_LockTip = {
-    Text = "Completa la Inmersión en la conciencia \"Ebwynnos Evermore\" en dificultad Dificultad"
+    Text = "Pasar la Inmersión en la conciencia \"Ebwynnos Evermore\" en dificultad difícil"
   },
   CollectionHall_144450_Title = {
     Text = "El Sol que se Hunde"
@@ -2751,7 +2779,7 @@ Los muertos simplemente murieron.]]
     Text = "La luna ríe, la luna susurra.\nDestino, oh destino, dice la luna: el destino está a punto de caer."
   },
   CollectionHall_144451_LockTip = {
-    Text = "Completa la Inmersión en la conciencia \"Ebwynnos Evermore\""
+    Text = "Pasar la Inmersión en la conciencia \"Ebwynnos Evermore\""
   },
   CollectionHall_144451_Title = {
     Text = "La Luna que Cae"
@@ -2760,14 +2788,14 @@ Los muertos simplemente murieron.]]
     Text = "Sin darse cuenta, hizo que la gente le dejara algo.\nSin darse cuenta, él también dejó algo atrás, igual que ellos."
   },
   CollectionHall_144452_LockTip = {
-    Text = "Completa la Inmersión en la conciencia \"Ebwynnos Evermore\""
+    Text = "Pasar la Inmersión en la conciencia \"Ebwynnos Evermore\""
   },
   CollectionHall_144452_Title = {Text = "Su Eros"},
   CollectionHall_144453_Desc = {
     Text = "Para el banco de peces, abandonar el mar es no conocer más que la asfixia."
   },
   CollectionHall_144453_LockTip = {
-    Text = "Completa la Inmersión en la conciencia \"Ebwynnos Evermore\" en dificultad Dificultad"
+    Text = "Pasar la Inmersión en la conciencia \"Ebwynnos Evermore\" en dificultad difícil"
   },
   CollectionHall_144453_Title = {
     Text = "Atrapado en el Mar"
@@ -2776,7 +2804,7 @@ Los muertos simplemente murieron.]]
     Text = "Necio, superficial, vanidoso, solitario: el frágil déspota ha forjado un reino propio.\nLas cáscaras inmutables no respiran verdad alguna; pues nada puede reconstruir, desde el barranco, un corazón demasiado temeroso del cambio, que se hizo añicos antes de tiempo."
   },
   CollectionHall_144454_LockTip = {
-    Text = "Completa la Inmersión en la conciencia \"Ebwynnos Evermore\""
+    Text = "Pasar la Inmersión en la conciencia \"Ebwynnos Evermore\""
   },
   CollectionHall_144454_Title = {
     Text = "El Triunfo Interminable"
@@ -2785,7 +2813,7 @@ Los muertos simplemente murieron.]]
     Text = "Que este fugaz baile se vuelva eterno en el río del tiempo.\nCuando llegue la noche del próximo Festival de Oración por el Año, nos reuniremos bajo la luz de la luna.\n*<Italic:Padre e hija... qué conmovedor>. (ノへ￣、)"
   },
   CollectionHall_144476_LockTip = {
-    Text = "Completa el Registro de la Fuerza Especial \"El tren hacia el Festival de la Oración por la Prosperidad\""
+    Text = "Pasar el Registro de la Fuerza Especial \"El tren hacia el Festival de la Oración por la Prosperidad\""
   },
   CollectionHall_144476_Title = {
     Text = "Fuegos artificiales del Festival de Oración por el Año"
@@ -2803,7 +2831,7 @@ Los muertos simplemente murieron.]]
     Text = "Ruina Celestial"
   },
   CollectionHall_146400_Desc = {
-    Text = "Incapaz de sofocar la furia primigenia del Cetus Astral, la antigua deidad separó su espíritu de su carne. Así, su voluntad cayó sobre la tierra yerma, encarnándose como una guerrera llamada Lotan: Cetarconte.\nBelicosa por naturaleza, consideraba la búsqueda de la fuerza suprema como su único instinto y honor. Entró en la prueba del Cetus Astral y forjó un pacto con Él. Luego, en el cénit de su poder, derribó a su propio maestro con su mandoble, reclamando para sí el poder del coloso devorador de estrellas.\nAfilados huesos de ballena atravesaron su carne; una oscura armadura ósea envolvió su forma. Esos ojos que antaño albergaban el cosmos ahora no reflejan más que un frío escrutinio hacia sus enemigos.\nNo encuentra placer en la destrucción, ni se digna a participar en matanzas sin sentido. No anhela nada más que rivales más emocionantes y una fuerza cada vez mayor.\nLa guerrera más pura caza las sombras de los poderosos a través del cosmos estrellado, hasta que todos caigan bajo su hoja y cada camino haya sido recorrido hasta su fin."
+    Text = "<Title:Introducción>\nIncapaz de sofocar la furia primigenia del Cetus Astral, la antigua deidad separó su espíritu de su carne. Así, su voluntad cayó sobre la tierra yerma, encarnándose como una guerrera llamada Lotan: Cetarconte.\nBelicosa por naturaleza, consideraba la búsqueda de la fuerza suprema como su único instinto y honor. Entró en la prueba del Cetus Astral y forjó un pacto con Él. Luego, en el cénit de su poder, derribó a su propio maestro con su mandoble, reclamando para sí el poder del coloso devorador de estrellas.\nAfilados huesos de ballena atravesaron su carne; una oscura armadura ósea envolvió su forma. Esos ojos que antaño albergaban el cosmos ahora no reflejan más que un frío escrutinio hacia sus enemigos.\nNo encuentra placer en la destrucción, ni se digna a participar en matanzas sin sentido. No anhela nada más que rivales más emocionantes y una fuerza cada vez mayor.\nLa guerrera más pura caza las sombras de los poderosos a través del cosmos estrellado, hasta que todos caigan bajo su hoja y cada camino haya sido recorrido hasta su fin."
   },
   CollectionHall_146400_LockTip = {
     Text = "Pasar Inmersión en la conciencia: \"Hasta que Caiga el Cetus\""
@@ -2813,12 +2841,6 @@ Los muertos simplemente murieron.]]
   },
   CollectionHall_146412_Title = {
     Text = "Hasta que Caiga el Cetus"
-  },
-  CollectionHall_146867_LockTip = {
-    Text = "Debes completar cualquier fase del evento temporal \"Texto temporal\""
-  },
-  CollectionHall_146867_Title = {
-    Text = "Texto temporal"
   },
   CollectionHall_147491_LockTip = {
     Text = "Debes completar cualquier fase del evento temporal \"Texto temporal\""
@@ -2836,7 +2858,7 @@ Los muertos simplemente murieron.]]
     Text = "Una cuerda atará su lengua, un cordel pasará por su nariz y un anzuelo atravesará su mandíbula. \nY así cae el orgulloso rey, y así cae también el cielo."
   },
   CollectionHall_147986_LockTip = {
-    Text = "Completar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
+    Text = "Pasar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
   },
   CollectionHall_147986_Title = {
     Text = "El Canto Moribundo del Leviatán"
@@ -2845,7 +2867,7 @@ Los muertos simplemente murieron.]]
     Text = "Sobre el páramo desolado, acechan bestias de mirada feroz. \nCada una aguarda el momento de hundir sus colmillos en la garganta y despedazar a la otra."
   },
   CollectionHall_147987_LockTip = {
-    Text = "Completar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
+    Text = "Pasar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
   },
   CollectionHall_147987_Title = {
     Text = "Colmillos al Descubierto"
@@ -2854,7 +2876,7 @@ Los muertos simplemente murieron.]]
     Text = "Guarda tu tediosa corona; jamás le dediqué una segunda mirada. ¡Desenvaina tu hoja —el mundo enloquece por la sangre! \n¡Por esto, y solo por esto— \n¡Mata! ¡Devora! ¡Perece!"
   },
   CollectionHall_147988_LockTip = {
-    Text = "Completar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
+    Text = "Pasar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
   },
   CollectionHall_147988_Title = {
     Text = "Frenesí Asesino de Estrellas"
@@ -2863,7 +2885,7 @@ Los muertos simplemente murieron.]]
     Text = "Cuando aún era la más humilde de las sirvientas, fui testigo de una campaña de crueldad absoluta.\nAquella legendaria maestra —el poder forjó su propia carne y huesos, su sangre hirviente se convirtió en una llama inmortal, y esa luz de fuego a su vez encendió sus ojos—\nGuarda este recuerdo por mí, hijo mío... Al final, triunfó, y conquistó el mar de estrellas."
   },
   CollectionHall_147989_LockTip = {
-    Text = "Completar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
+    Text = "Pasar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
   },
   CollectionHall_147989_Title = {
     Text = "La Conquista Nunca Descansa"
@@ -2872,7 +2894,7 @@ Los muertos simplemente murieron.]]
     Text = "Panem et circenses —las masas no se regocijan con nada más.\nEllo observa, pero no le importa.\nElla lo vive, pero no le importa."
   },
   CollectionHall_147990_LockTip = {
-    Text = "Completar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
+    Text = "Pasar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
   },
   CollectionHall_147990_Title = {
     Text = "Apariciones del Deseo"
@@ -2881,7 +2903,7 @@ Los muertos simplemente murieron.]]
     Text = "Los muertos caen tras los moribundos, y los fuertes se arrodillan ante los más fuertes. Sobre la fría e implacable hoja, solo permanece la silueta erguida."
   },
   CollectionHall_147991_LockTip = {
-    Text = "Completar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
+    Text = "Pasar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
   },
   CollectionHall_147991_Title = {
     Text = "Cruzando el Carmesí"
@@ -2890,7 +2912,7 @@ Los muertos simplemente murieron.]]
     Text = "En el camino hacia la victoria, siempre hay métodos que distan de ser gloriosos."
   },
   CollectionHall_147992_LockTip = {
-    Text = "Completar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
+    Text = "Pasar la Inmersión en la conciencia \"Hasta que Caiga el Cetus\""
   },
   CollectionHall_147992_Title = {
     Text = "Serpiente Susurrante"
@@ -2906,7 +2928,7 @@ Los muertos simplemente murieron.]]
     Text = "Sincronización de Almas"
   },
   CollectionHall_148140_Desc = {
-    Text = "En una noche de nieve y viento que helaba los huesos, una niña descalza ofreció su alma al Gusano Blanco.\nSi algo tan barato podía comprar la felicidad que otros anhelaban en vano durante toda su vida, no tenía nada por lo que dudar.\nDesde entonces vagó por el desolado mundo como una sombra blanca: tejiendo templos con mentiras, forjando bendiciones con dulces, intercambiándolos por las ofrendas que la mantenían con vida.\nElla y el Gusano formaban la mejor de las parejas.\nHasta que llegó una palabra desde la cima de la montaña, proclamando a todos un lugar sagrado capaz de conceder cualquier deseo.\nSe encendió la cerilla.\nCon ella, derretiría toda la montaña nevada."
+    Text = "<Title:Introducción>\nEn una noche de nieve y viento que helaba los huesos, una niña descalza ofreció su alma al Gusano Blanco.\nSi algo tan barato podía comprar la felicidad que otros anhelaban en vano durante toda su vida, no tenía nada por lo que dudar.\nDesde entonces vagó por el desolado mundo como una sombra blanca: tejiendo templos con mentiras, forjando bendiciones con dulces, intercambiándolos por las ofrendas que la mantenían con vida.\nElla y el Gusano formaban la mejor de las parejas.\nHasta que llegó una palabra desde la cima de la montaña, proclamando a todos un lugar sagrado capaz de conceder cualquier deseo.\nSe encendió la cerilla.\nCon ella, derretiría toda la montaña nevada."
   },
   CollectionHall_148140_LockTip = {
     Text = "Pasar Arco 2 Cap.6 \"Cuando la Montaña Festeja\""
@@ -2918,14 +2940,23 @@ Los muertos simplemente murieron.]]
   CollectionHall_148163_Title = {
     Text = "Cuando la Montaña Festeja"
   },
+  CollectionHall_148958_LockTip = {
+    Text = "Pasar evento: \"Si la gloria se desvanece: En busca del Grial\""
+  },
+  CollectionHall_148958_Title = {
+    Text = "Si la gloria se desvanece: En busca del Grial"
+  },
   CollectionHall_149045_Desc = {
     Text = "\"Ponte bien la corona de flores, este es tu rito de investidura, querido pequeño caballero.\"\nCuando las margaritas florecían por toda la pradera, siempre había soldados perezosos que, bajo el pretexto de hacer guardia, arrastraban al joven a vagar por allí.\nEl adorno trenzado con las flores más comunes del Ducado de Aquitania fue posado suavemente sobre su cabellera dorada.\n\"Señor, quizás… ¿deberíamos entrenar?\"\nAsí habló el joven, aunque obedientemente se colocó bien la inmaculada corona de flores.\nEsa pequeña planta, siempre bañada en luz, era también símbolo de esperanza en el reino del joven.\nCuando volvió a abrir los ojos, aquellas imágenes luminosas ya no existían.\nLos caballos de guerra relinchaban, los enemigos avanzaban en masa con desdén, y en medio de miles de soldados, él estaba completamente solo.\nLuego, el estridente clamor cesó de golpe—\nUna marea negra se derramó en su alma.\nLe siguieron el desgarrador sonido de una lanza atravesando carne, el fluir de la sangre, los lamentos de los enemigos.\nEl desprecio en aquellos rostros se desvaneció por completo, reemplazado por un miedo y una retirada que lo inundaban todo.\nY el joven solo levantaba el brazo mecánicamente, atravesaba, extraía, volvía a alzar.\nHasta que cayó el último soldado.\nEl polvo ocultó innumerables rostros; los restos del conquistador y los conquistados se amontonaban en el suelo, sin distinción alguna.\nLa sombra se enroscó en su espalda y se burló: \"Continúa. Baja tu lanza, una vez más.\"\n\"Entre el guardián y el destructor, siempre hubo apenas una línea. Ahora, ya has hecho tu elección.\"\nLa oscuridad cubrió el cielo, la sangre empapó la tierra.\nMiró hacia la campiña lejana — en tan solo una corta noche, aquel lugar había perdido para siempre sus colores de antaño.\nEl viento agitó el borde de la ropa del joven y también rozó aquel prado que milagrosamente había sobrevivido.\nEn el silencio de la noche, en un rincón que ni los demonios conocían, un tenue blanco puro permanecía aún en el fondo de sus ojos.\nEra la última margarita de ese reino, creciendo en silencio en un lugar donde nadie se fijaba.\nAunque manchada de rojo y con el tallo doblado, aún no había caído."
   },
   CollectionHall_149045_Title = {
-    Text = "Origen: Ogier"
+    Text = "Siempre hacia el Sol"
+  },
+  CollectionHall_149758_Title = {
+    Text = "Cinco días de relatos"
   },
   CollectionHall_149759_Desc = {
-    Text = "<Title:Introducción>"
+    Text = "<Title:Introducción>\nAl final, Ogier admitió que su edad y fuerza aún no bastaban para ser un caballero protector del reino.\nEn este mundo, no recibió ese apoyo crucial.\nAsí, aconsejado por la princesa, regresó a las tierras de su padre y vivió como un joven noble ordinario.\n\nCuando las llamas de la guerra se desataron, Ogier, incapaz de renunciar a su condición de caballero, regresó apresuradamente al palacio, pero ya era demasiado tarde.\nLa princesa se destruyó a sí misma de la forma más cruel; ninguno de sus conocidos camaradas sobrevivió —habían defendido su posición hasta el último momento.\nCuando el ejército enemigo irrumpió en el ruinoso palacio con la intención de saquearlo por completo, incapaz de contener la ira y el dolor, decidió entregar su cuerpo al seductor poder de la oscuridad.\nEl enemigo no tuvo tiempo de reorganizar sus filas y todos perecieron a sus manos, pero tras la venganza, el joven no sintió el menor consuelo.\n\nUna sombra oscura se apoderó de su cuerpo y corrompió su alma; durante aquellos días de confusión y letargo, cometió innumerables errores.\n\n—Matar, destruir, hacer todo aquello que quebrantara sus juramentos... hasta que un rayo de sol lo despertó del vacío infinito.\n\nQuizás aún no sea tarde para arrepentirse.\nTodavía tiene la oportunidad de empuñar de nuevo la lanza y el escudo, y luchar para proteger la virtud."
   },
   CollectionHall_149759_LockTip = {
     Text = "Desbloquea tras Despertar \"Juramento Roto·Ogier\""
@@ -2945,6 +2976,320 @@ Los muertos simplemente murieron.]]
   CollectionHall_149928_Title = {
     Text = "Una Noche Nevada"
   },
+  CollectionHall_150428_Desc = {
+    Text = "Vivian no pertenecía a ese mundo, y lo sabía desde pequeña. La gente pensaba demasiado despacio y se preocupaba por demasiadas cosas. Probablemente podría haberse apañado con todo aquel embrollo de quién era pariente de quién y quién había dejado de hablarse con quién esa semana, pero esas eran las cosas MENOS, MENOS importantes del mundo.\n\nDe vez en cuando, una idea extraña le burbujeaba en la cabeza. El mundo era un enorme caldero y todo lo demás eran ingredientes para una poción. Si lo destilabas, obtenías honor. Si lo congelabas, obtenías historia. Si lo removías bien, obtenías amor. Y al final de todo, después de muchísimo tiempo, lo que habías preparado era una eternidad de amargura.\n\n¿Por qué, si no, todo lo que se disfruta te hace daño y toda recompensa que valga la pena exige más sufrimiento del que cualquiera podría imaginar?\n\nLo único dulce y fiable del mundo era dormir, el salario mínimo más fácil que podía ganarse cualquier ser vivo.\n\nAsí que, cuando el antiguo templo sagrado de Aequidan la eligió, no se sorprendió lo más mínimo.\n\nLe disgustaba tanto tratar con la gente que, naturalmente, se esperaba que usara el poder de la Vidente para cocinar desgracias.\n\nElixir o veneno. Elige un bando. Luego, una vez en la vida, podrás elegir el otro.\n\n—Es una oferta única en la vida, ya sabes.\n\nLa Vidente soltó una risita gorgoteante desde las sombras.\n\nEligió el elixir.\n\nLa Vidente, obligada ahora a compartir su poder con ella, saltó a sus brazos, croando de furia.\n\n—¡Me has engañado! ¡Pequeña estafadora hipócrita! Con ese lado sombrío que llevas dentro, ¡deberías haber elegido veneno sin pensarlo dos veces! Se suponía que pasarías toda la vida adentrándote cada vez más en senderos prohibidos, que te convertirías en una bruja cuyo nombre haría huir a la gente y que, entonces, te toparías con la única persona capaz de redimir tu alma, te conmoverías profundamente y, por fin, usarías tu oportunidad única en la vida para preparar un elixir y salvarla.\n\n—Y entonces te diría que la oportunidad era falsa y los dos morirían desesperados. ¡Así se suponía que iba a salir todo!\n\n—Entonces, eligiera el bando que eligiera, ¿solo habría podido preparar veneno?\n\n—Claro que no. Este contrato es legítimo. Ni siquiera yo puedo romperlo.\n\n—Entonces... ¿eso significa que tampoco tengo una oportunidad para preparar veneno?\n\nLa Vidente no dijo nada. Bueno, la oportunidad seguía ahí. Cuando alguien que había pasado toda la vida preparando elixires decidiera destilar una sola gota de amargura...\n\nAh, sería un veneno magnífico, sin duda."
+  },
+  CollectionHall_150428_Title = {
+    Text = "El enigma de la vidente"
+  },
+  CollectionHall_150831_Desc = {
+    Text = "<Title:Introducción>\nNaraka—un nombre derivado de la palabra sánscrita que significa \"Infierno.\"\nTranquilo, confiable y dotado de una resistencia extraordinaria, fue en su momento un guía Sherpa de profunda confianza.\nFue gracias a sus pasos que cierto Proxy alcanzó la cima absoluta del mundo humano, logrando una hazaña legendaria muy por encima del alcance de los mortales ordinarios.\nComparado con los demonios caóticos o los dioses de los cielos más altos, su origen es humilde, su existencia minúscula y su debilidad insignificante. Por ello, nadie ha escuchado jamás sus deseos más profundos—ni siquiera en un mundo donde los demonios no existen."
+  },
+  CollectionHall_150831_LockTip = {
+    Text = "Pasar Arco 2 Cap.6 \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_150831_Title = {Text = "Naraka"},
+  CollectionHall_150832_Desc = {
+    Text = "<Title:Introducción>\nUna arqueóloga ordinaria que en su día escaló innumerables cimas peligrosas junto a su esposo montañero. Gentil y considerada, su calidez era como una taza de chocolate caliente en una noche de invierno, reconfortando los corazones y las manos de incontables viajeros exhaustos.\nTras la desaparición de su esposo durante su búsqueda por conquistar la cima del Everest, soportó incontables días y noches vacíos, perdida en la bruma del dolor. Sin embargo, finalmente encontró la determinación para emprender un último viaje y recuperar los restos de su amado.\nElla comprende la historia, comprende el valor, comprende el amor y comprende la sabiduría de saber cuándo detenerse. El destino final de su vida es una elección que toma por sí misma.\nEn esto, ha superado a los dioses."
+  },
+  CollectionHall_150832_LockTip = {
+    Text = "Pasar Arco 2 Cap.6 \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_150832_Title = {Text = "Evelyn"},
+  CollectionHall_151261_Desc = {
+    Text = "Oh, tú que duermes en la oscuridad, escucha mi llamada.\nEl mundo que una vez conociste está asediado por una oscuridad llamada Olvido. El caos silencioso está devorando todo rastro de tu existencia.\nDesde el pasado lejano, antes de que naciera la tierra, hasta este preciso instante,\na lo largo de más de tres siglos transcurridos desde el Gran Diluvio, la marea negra ha llegado a todas partes sin perdonar nada.\nBaña tu alma, dejando brillantes gotas de plata.\nEllas son la luz que guía el camino.\nRezamos por tu despertar, por tu vínculo con aquellos que lideran el camino.\nRezamos para que el resplandor de tu alma se convierta en la roca fundamental de la civilización: unos cimientos que perduren más allá de la oscuridad, hasta la inmortalidad.\nQue la Llave de Plata nos guíe."
+  },
+  CollectionHall_151261_Title = {
+    Text = "De la oscuridad a la oscuridad"
+  },
+  CollectionHall_151907_LockTip = {
+    Text = "Pasar el evento: \"Y no quedó ninguno: Noche de misterio y asesinato\""
+  },
+  CollectionHall_151907_Title = {
+    Text = "Noche de misterio y asesinato"
+  },
+  CollectionHall_151959_LockTip = {
+    Text = "Pasar cualquier fase en Inmersión en la conciencia: El Pentamerón"
+  },
+  CollectionHall_151959_Title = {
+    Text = "Oveja descarriada"
+  },
+  CollectionHall_152145_Desc = {
+    Text = [[
+Los conejos son criaturas feroces. Bajo su tierna apariencia se oculta un temperamento violento.
+Por desgracia, muy pocos lo saben antes de tener un contacto cercano.]]
+  },
+  CollectionHall_152145_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\" en dificultad Dificultad"
+  },
+  CollectionHall_152145_Title = {
+    Text = "La madriguera del conejo"
+  },
+  CollectionHall_152146_Desc = {
+    Text = "Shh. No lo perturbes.\nEste breve y estrecho instante es lo único a lo que podemos aferrarnos en esta noche interminable."
+  },
+  CollectionHall_152146_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152146_Title = {
+    Text = "Charla nocturna"
+  },
+  CollectionHall_152147_Desc = {
+    Text = "El universo abarca mucho más que milenios; la Estrella Infausta se extiende mucho más allá de miles de leguas.\nSeparadas por la superficie de un lago tan brillante como la luna, las dos versiones de ella en dos mundos cantan a dúo desde la distancia."
+  },
+  CollectionHall_152147_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152147_Title = {
+    Text = "Dúo cósmico"
+  },
+  CollectionHall_152148_Desc = {
+    Text = "La confianza es una maldición; nunca sabes si esa mano tendida recibirá un apretón amistoso o el filo receloso de una hoja."
+  },
+  CollectionHall_152148_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152148_Title = {
+    Text = "Maldición de la confianza"
+  },
+  CollectionHall_152149_Desc = {
+    Text = "Tener la hoja en la mano te otorga la capacidad de alcanzar la libertad;\nuntarte miel en los labios es tu manera de sobrevivir en soledad.\nSin importar en qué etapa de la vida te encuentres, no olvides el consejo del \"veterano\"."
+  },
+  CollectionHall_152149_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\" en dificultad Dificultad"
+  },
+  CollectionHall_152149_Title = {
+    Text = "Cuchillo y miel"
+  },
+  CollectionHall_152150_Desc = {
+    Text = "La plenitud del mundo terrenal nunca se halla en la cima de mil picos, sino tras una pequeña ventana, en la reunión del hogar."
+  },
+  CollectionHall_152150_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152150_Title = {
+    Text = "Plenitud terrenal"
+  },
+  CollectionHall_152151_Desc = {
+    Text = "Las banderas de oración ondean en la ventisca; los deseos de los viajeros ascienden a la cima de la montaña nevada junto al humo tenue que despiden las ramas de morera al arder.\nQue la Diosa de la Montaña Nevada perdone a todos los blasfemos."
+  },
+  CollectionHall_152151_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152151_Title = {
+    Text = "Banderas de oración ondeantes"
+  },
+  CollectionHall_152152_Desc = {
+    Text = "Oh, tú que naciste del pecado original, no cruces ese río.\nRemontando el origen, contra la corriente, todos nacimos en la misma tierra sin pecado."
+  },
+  CollectionHall_152152_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152152_Title = {
+    Text = "Pluma de la inocencia"
+  },
+  CollectionHall_152153_Desc = {
+    Text = "Ven, viajero solitario.\nEn la cima de los mil picos de la región nevada, hay una diosa capaz de conceder todos los deseos, que alivia con su benevolencia la angustia y el anhelo de todos los visitantes.\nNo vaciles, viajero silencioso.\nSi un gran sueño ha de desvanecerse al fin, convirtámonos juntos en esa lluvia plateada que empapa el mundo."
+  },
+  CollectionHall_152153_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152153_Title = {
+    Text = "Corona de las Cumbres Nevadas"
+  },
+  CollectionHall_152154_Desc = {
+    Text = "¿Qué diferencia hay entre una mentira y otra? La pequeña oruga no logra distinguirlo.\nAl fin y al cabo, en aquel hogar gélido donde la chimenea siempre se apagaba por las goteras del techo, nadie le enseñó jamás las reglas tácitas del lenguaje."
+  },
+  CollectionHall_152154_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152154_Title = {
+    Text = "Reglas no escritas"
+  },
+  CollectionHall_152155_Desc = {
+    Text = "La pequeña hada se coloca dando saltitos en el centro de todas las miradas: \"¡Si queréis que todos vuestros deseos se hagan realidad, seguid al hada!\"."
+  },
+  CollectionHall_152155_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152155_Title = {
+    Text = "Manifiesto del hada"
+  },
+  CollectionHall_152156_Desc = {
+    Text = "Una ventisca repentina anuncia el rechazo de la montaña.\nCuando la montaña exprese lo que alberga en su corazón, reverencia a la naturaleza; de lo contrario, mostrará todo su poder."
+  },
+  CollectionHall_152156_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152156_Title = {
+    Text = "El rechazo de la montaña"
+  },
+  CollectionHall_152157_Desc = {
+    Text = "¡Plash— plash—!\n¡Qué sonido tan melodioso!\nCae así, rumoroso, hacia el oscuro subsuelo, y también en lo más profundo del corazón de todos."
+  },
+  CollectionHall_152157_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152157_Title = {
+    Text = "Lluvia de oro"
+  },
+  CollectionHall_152158_Desc = {
+    Text = "La luna nueva pende en lo alto; el momento fatídico está a punto de llegar.\nDesgarra Su cuerpo mortal, deja que Su corazón y pulmones se conviertan en un torrente que inunde este mundo tambaleante."
+  },
+  CollectionHall_152158_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\" en dificultad Dificultad"
+  },
+  CollectionHall_152158_Title = {
+    Text = "Luna creciente en lo alto"
+  },
+  CollectionHall_152159_Desc = {
+    Text = "¿Son verdaderas o falsas las palabras de la embaucadora? Es mejor no averiguarlo.\nSi te empeñas en discernirlas, habrás caído en su trampa."
+  },
+  CollectionHall_152159_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152159_Title = {
+    Text = "Cuando lo falso es verdad"
+  },
+  CollectionHall_152160_Desc = {
+    Text = "Cuando las mentiras se quiebren y disipen, y el sueño se convierta en ceniza y polvo…\nesas ascuas que caen serán la única prueba de que alguna vez existimos."
+  },
+  CollectionHall_152160_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\" en dificultad Dificultad"
+  },
+  CollectionHall_152160_Title = {
+    Text = "Cenizas de una mentira"
+  },
+  CollectionHall_152161_Desc = {
+    Text = "¿Por qué anhelan los seres humanos una escalada tan vana? En esa cumbre donde nada existe, ¿qué es lo que seduce a los escaladores para lanzarse uno tras otro?\nQuizá solo se revelará en el instante en que alcancen la cima."
+  },
+  CollectionHall_152161_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152161_Title = {
+    Text = "Momento cumbre"
+  },
+  CollectionHall_152162_Desc = {
+    Text = "Siete oraciones, tres juramentos.\nA partir de hoy, tu alma pertenecerá a la montaña y los latidos de tu corazón resonarán al mismo compás que ella.\nYa no podrás poseer nada que sea tuyo.\nNi siquiera un pensamiento."
+  },
+  CollectionHall_152162_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\" en dificultad Dificultad"
+  },
+  CollectionHall_152162_Title = {
+    Text = "Rito Séptuple"
+  },
+  CollectionHall_152163_Desc = {
+    Text = "¡Oh, viento! No traigas la llamada de mi amado. Es una tentación irresistible, una búsqueda incontrolable, una trampa ineludible.\n¡Oh, viento! No te lleves la voz de mi amado. Deja que vuelva a resonar junto a mis oídos, aunque sea por unos segundos, aunque sea solo un instante. Aquí desearía morar por toda la eternidad."
+  },
+  CollectionHall_152163_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\""
+  },
+  CollectionHall_152163_Title = {
+    Text = "Susurros persistentes del viento"
+  },
+  CollectionHall_152164_Desc = {
+    Text = "El código I-1021, un número perteneciente a los difuntos.\nEn la Biblioteca de Misaq, cada vez que se pasa a una nueva página de la historia y se escribe una nota con pluma, algunos nombres se desvanecen en silencio entre los viejos registros."
+  },
+  CollectionHall_152164_LockTip = {
+    Text = "Completa la parte 2, capítulo 6 de la Operación de investigación: \"Cuando la Montaña Festeja\" en dificultad Dificultad"
+  },
+  CollectionHall_152164_Title = {
+    Text = "Número I–1021"
+  },
+  CollectionHall_152782_LockTip = {
+    Text = "Debes completar cualquier fase del evento temporal \"Texto temporal\""
+  },
+  CollectionHall_152782_Title = {
+    Text = "Texto temporal"
+  },
+  CollectionHall_152977_Desc = {
+    Text = "La lluvia y la noche envolvían la ciudad de Lentinién. Un detective perfectamente corriente, del peldaño más bajo de la escalera, llamó a la puerta de aquella habitación. Lo habían enviado a investigar a un sospechoso, pero en un abrir y cerrar de ojos, ya estaba sentado a la mesa.\n\nLa tenue lámpara amarilla proyectaba en la pared la sombra de un insecto, con las antenas temblorosas.\n\n«Sabe, Médico tratante, ni siquiera quería aceptar este encargo... pero vine de todos modos. Por mí, no por nadie más. ¡Malditos sean todos...! ¡Sí, eso debe de ser!»\n\nUn polvo centelleante descendía a través de la luz de la lámpara, como migajas de un alma o de una galleta empapada en demasiado azúcar.\n\n«¡Mi jefe me dijo que este trabajo sería fácil... ese cerdo! Siempre dice lo mismo. La última vez que lo dijo, murió mi compañero. ¡Y la vez anterior me rompí dos costillas!»\n\nLa mariposa revoloteaba, bailando de un lado a otro, porque anhelaba confesar, desahogarse, ser libre.\n\n«¡Ja! He interrogado a tantos sospechosos que juraban tener sus motivos. Se quejaban conmigo, me gritaban, me suplicaban que los comprendiera, pero ¿quién comprende mi sufrimiento? Médico tratante, sé que puede hacer milagros. Por favor, escúcheme un poco más...»\n\n<Italic:¡Crac!> Justo cuando la mariposa alcanzó el punto más alto de su vuelo, una hoja invisible le atravesó las alas y la hizo eterna, congelándola en su momento más hermoso. Titulada <Italic:El sufrimiento de cierto hombre>, era una obra de arte excepcional que ningún coleccionista dejaría pasar.\n\nClementine se limitó a sonreír y escuchar. El paciente, que seguía hablando sin dar señales de querer parar, no tenía ni idea de que le estaban exprimiendo hasta la última gota todos los pensamientos enterrados en lo más hondo de su corazón, junto con unos cuantos que jamás había tenido.\n\nTampoco sabía que, en ese mismo instante, su rostro desencajado y su espantoso alarido quedaban congelados en el tiempo para que la persona sentada frente a él pudiera admirarlos y saborearlos una y otra vez.\n\n...\n\n«Qué sesión tan encantadora. Si alguno de sus colegas tiene problemas parecidos, no dude en enviármelo.»\n\nAquel día, la consulta de psicología de Clementine adquirió un nuevo y muy especial ejemplar de mariposa. No sería el último. La vitrina, elaborada con tanto cariño, todavía tenía mucho espacio: para más, y más, y más...\n\nLa cazadora estaba sentada a la mesa, con los ojos entrecerrados y satisfecha. Se proponía saborear aquel dolor en particular durante mucho, mucho tiempo. Nunca tenía que atraer a nadie. La gente siempre le entregaba en persona sus sentimientos dulces como la miel y, muy a menudo, olvidaba por qué había venido en primer lugar.\n\nLa lluvia seguía cayendo, ocultando un sinfín de sonidos que no deberían estar ahí. Pero el nítido crujido de un insecto al salir de su capullo y el zumbido que llamaba al caos siempre llegaban puntuales, entretejiéndose muy por encima de la ciudad en una sinfonía que solo pertenecía a ella y a los suyos. Cada ejemplar era una canción sobre el sufrimiento."
+  },
+  CollectionHall_152977_Title = {
+    Text = "La clínica de Imago"
+  },
+  CollectionHall_153697_Desc = {
+    Text = "Mira: el caballero avanza entre las llamas. \nTe salvará del abismo; te guiará hasta aquella costa lejana donde el sol ardiente nunca se pone. \nMi princesa."
+  },
+  CollectionHall_153697_LockTip = {
+    Text = "Completa la Inmersión en la conciencia \"El Pentamerón\""
+  },
+  CollectionHall_153697_Title = {
+    Text = "Desde las llamas"
+  },
+  CollectionHall_153698_Desc = {
+    Text = "Busquemos juntos el Santo Grial. Busquemos juntos la Isla de la Manzana. \nAdondequiera que vayamos, el caballero siempre protegerá a su princesa, ¿verdad?"
+  },
+  CollectionHall_153698_LockTip = {
+    Text = "Completa la Inmersión en la conciencia \"El Pentamerón\""
+  },
+  CollectionHall_153698_Title = {
+    Text = "La promesa de la Isla de la Manzana"
+  },
+  CollectionHall_153699_Desc = {
+    Text = "El primer rayo de sol. Un tierno brote nuevo. Rocío sobre las ramas. La Princesa bruja apoya su espada —una rama marchita— sobre su hombro y lo nombra caballero, consagrando una vida aún inconclusa. Este día, jura su lealtad al alba."
+  },
+  CollectionHall_153699_LockTip = {
+    Text = "Completa la Inmersión en la conciencia \"El Pentamerón\""
+  },
+  CollectionHall_153699_Title = {
+    Text = "Juramento al alba"
+  },
+  CollectionHall_153700_Desc = {
+    Text = "Todo lo pasado murió con el ayer. La princesa a la que una vez juró proteger ha desaparecido de este mundo. ¿Qué sentido tiene ya ser caballero? A menos que... otra princesa caiga de los cielos... entre las llamas."
+  },
+  CollectionHall_153700_LockTip = {
+    Text = "Completa la Inmersión en la conciencia \"El Pentamerón\""
+  },
+  CollectionHall_153700_Title = {
+    Text = "Antiguo juramento"
+  },
+  CollectionHall_153701_Desc = {
+    Text = "Aquí jura su lealtad y aquí hace su promesa:\nViajará más allá del fin y velará por toda la eternidad. En una nueva Isla de la Manzana, donde sale el sol."
+  },
+  CollectionHall_153701_LockTip = {
+    Text = "Completa la Inmersión en la conciencia \"El Pentamerón\""
+  },
+  CollectionHall_153701_Title = {
+    Text = "Donde sale el Sol"
+  },
+  CollectionHall_153702_Desc = {
+    Text = "Las aguas desbordadas rompen la presa y ahogan la isla oculta de paz eterna. Pero no desesperes. Nada puede apagar la determinación de las hadas de avanzar hacia el mañana."
+  },
+  CollectionHall_153702_LockTip = {
+    Text = "Completa la Inmersión en la conciencia \"El Pentamerón\": Dificultad"
+  },
+  CollectionHall_153702_Title = {
+    Text = "Hacia el mañana"
+  },
+  CollectionHall_153910_Desc = {
+    Text = "Texto temporal"
+  },
+  CollectionHall_153910_Title = {
+    Text = "Texto temporal"
+  },
+  CollectionHall_153911_LockTip = {
+    Text = "Debes completar cualquier fase del evento temporal \"Texto temporal\""
+  },
+  CollectionHall_153911_Title = {
+    Text = "Texto temporal"
+  },
+  CollectionHall_153967_Title = {
+    Text = "Los diarios de una princesa"
+  },
+  CollectionHall_153970_Desc = {
+    Text = "<Title:Introducción>\nVivian era la hija mayor del Gran duque de Aequidan y creció rodeada del afecto indulgente de toda la corte.\nTachada de bruja maldita y confinada en el templo del que nadie regresa, Vivian fue condenada a servir como sacerdotisa principal. En lugar de caer en el olvido, aprendió del Vidente el arte de preparar pociones.\nEstudia las reglas de los juegos de mesa y analiza recetas de pociones, dejando que los días pasen mientras oscuras corrientes se arremolinan bajo la superficie.\nVivian no presta atención a los sutiles cambios que la rodean. Nunca tuvo una relación estrecha con su familia. Mientras todos sigan existiendo en algún lugar de este mundo, vivos y a salvo, no parece haber razón para que ella cambie nada.\nMientras todos sigan vivos y a salvo en algún lugar de este mundo.\nPero supongamos, solo supongamos, que algún día unos bandidos codiciosos, una plaga despiadada o las botas de hierro de un ejército cruel destrozaran aquella cálida memoria teñida de naranja...\nEntonces no le importaría renunciar a todo lo que tiene a cambio de una marea negra eterna que ahogara por igual el bien y el mal."
+  },
+  CollectionHall_153970_LockTip = {
+    Text = "Despertar a \"Vivian\""
+  },
+  CollectionHall_153970_Title = {Text = "Vivian"},
+  CollectionHall_154226_LockTip = {
+    Text = "Pasa cualquier nivel de Inmersión en la conciencia: \"Los diarios de una princesa\" para desbloquear"
+  },
+  CollectionHall_154226_Title = {
+    Text = "Correspondencia de Essex"
+  },
   CollectionHall_48609_LockTip = {
     Text = "Se puede desbloquear en: Capítulo 1-8"
   },
@@ -2952,11 +3297,11 @@ Los muertos simplemente murieron.]]
     Text = "Llave oxidada"
   },
   CollectionHall_48611_Desc = {
-    Text = "<Title:Dimensión de la Materia>\nLa dimensión en la que existe la materia, el \"mundo real\" de la vida diaria humana.\nEn la Dimensión de la Materia, el espacio es tridimensional, el tiempo es lineal, la materia es tangible, mientras que las emociones y el espíritu son abstractos e invisibles.\nTodo parece tan natural, como si las cosas incomprensibles nunca hubieran existido.\n\n<Title:Dimensión del Espíritu>\nLa dimensión donde reside el espíritu, también llamada la \"Dimensión de los Sueños.\"\nEn la Dimensión del Espíritu, las emociones, recuerdos y obsesiones pueden formar entidades distintas.\nAdemás de los espíritus de individuos de la Dimensión de la Materia, varias entidades de la Dimensión del Espíritu también residen aquí. Estos seres son difíciles de observar a simple vista y solo pueden ser detectados con instrumentos especiales o explorando los Dominios."
+    Text = "<Title:dimensión material>\nDimensión de la existencia material, el \"mundo real\" donde vive la humanidad en su vida cotidiana.\nEn la dimensión material, el espacio se presenta en tres dimensiones, el tiempo es lineal, la materia es perceptible y las emociones y el espíritu son abstractos e invisibles.\nTodo es tan natural, como si esas cosas incomprensibles nunca hubieran existido.\n\n<Title:dimensión espiritual>\nDimensión donde reside el espíritu, también conocida como \"dimensión de los sueños\".\nEn la dimensión espiritual, las emociones, memorias, obsesiones, etc., pueden formar diferentes individuos.\nAdemás del espíritu del individuo en la dimensión material, aquí también habitan diversas criaturas de la dimensión espiritual. Estas criaturas son difíciles de observar a simple vista y solo pueden ser percibidas con instrumentos especiales o mediante un vistazo en el dominio"
   },
   CollectionHall_48611_Title = {Text = "Dimensión"},
   CollectionHall_48612_Desc = {
-    Text = "<Title:Definición y Características>\nUn fenómeno donde una sustancia sufre una disolución especial.\nLa mayoría de los humanos, excepto por unos pocos individuos, no pueden observar el D-fenómeno a simple vista.\nA medida que avanza la disolución, la existencia de aquellos afectados será borrada, incluidos los rastros de vida, los registros escritos y las memorias relacionadas.\nSerán olvidados por el mundo.\n\n<Title:Diseminación>\nLa ruta de transmisión es desconocida.\nLa aparición y desaparición de la disolución parece aleatoria e impredecible. Solo puede propagarse a través de métodos específicos como rituales especiales o reliquias.\n\n<Title:Intervención>\nSolo los Espíritus y sus productos pueden intervenir y proporcionar sanación.\nLa mayoría son altamente susceptibles a la disolución y pueden ser intervenidos con productos de Plata antes de la desintegración completa.\nAlgunos individuos exhiben resistencia pero sufren daños mentales irreversibles, que no pueden ser restaurados ni siquiera con productos de Plata. Los métodos de intervención efectivos siguen sin ser descubiertos."
+    Text = "<Title:Definición y características>\nUn fenómeno en el que una sustancia sufre una Disolución especial. \nLa mayoría de los humanos, a excepción de unos pocos individuos, no pueden observar el Fenómeno D a simple vista. \nA medida que la Disolución progresa, la existencia de los afectados se borrará, incluidos los rastros de vida, los registros escritos y los recuerdos relacionados. \nSerán olvidados por el mundo.\n\n<Title:Transmisión>\nLa vía de transmisión es desconocida. \nLa aparición y desaparición de la Disolución parecen aleatorias e impredecibles. Solo puede propagarse a través de métodos específicos, como rituales especiales o reliquias.\n\n<Title:Intervención>\nSolo el Núcleo de plata y sus productos pueden intervenir y proporcionar sanación. \nLa mayoría de los individuos afectados son sumamente susceptibles a la Disolución y se puede intervenir en ellos con productos de Núcleo de plata antes de su desintegración completa. \nUnos pocos individuos presentan resistencia, pero sufren daños mentales irreversibles que no pueden restaurarse ni siquiera con productos de Núcleo de plata. Los métodos de intervención efectivos para estos casos siguen sin descubrirse."
   },
   CollectionHall_48612_Title = {
     Text = "Disolución"
@@ -2966,19 +3311,21 @@ Los muertos simplemente murieron.]]
     Text = "<Title:Fecha de fundación>\nA.F.187; su predecesora, la Academia Misag, fue fundada en el A.F.90.\n\n<Title:Fundadores>\nWard Phillips, Khlarcus, Tawil.\n\n<Title:Descripción general>\nUna universidad especializada dedicada a combatir la Fusión. \nEs una entidad independiente de cualquier gobierno nacional, que se niega a participar en luchas políticas o a pertenecer a facción alguna. \nEl total de su profesorado, alumnado y personal apenas supera el millar de personas. Ofrece cursos estándar de economía, humanidades y ciencias, junto con cursos especiales para Investigadores, Gardianes del secreto y Cuerpos Despertados. \nEl campus principal se encuentra en el Reino de Leo. Envía equipos de investigación, junto con Investigadores y Gardianes del secreto, para abordar Fenómenos–D en todo el mundo. \nEs una institución única que valora tanto la teoría como la práctica, imponiendo severas consecuencias por reprobar cursos."
   },
   CollectionHall_48616_LockTip = {
-    Text = "Se desbloquea tras completar el Prólogo"
+    Text = "Completa el prólogo para desbloquear"
   },
   CollectionHall_48616_Title = {
     Text = "Universidad de mitag"
   },
   CollectionHall_48618_Title = {Text = "Prólogo"},
   CollectionHall_48619_Desc = {
-    Text = "<Title:Founding Date>\nA.F.186\n\n<Title:Founder>\nPaíses signatarios del \"Acuerdo Mythia\"\n\n<Title:Overview>\nUna organización global compuesta por humanos ordinarios.\nEstablecida con financiación de varios gobiernos nacionales, opera de manera independiente y sirve como el administrador oficial y primer respondedor ante fenómenos D.\nLa mayoría de los miembros son individuos ordinarios sin antecedentes en misticismo o habilidades sobrenaturales, con la misión principal y único objetivo de combatir la Disolución.\nSe han establecido numerosas oficinas en varios países, cada una responsable de diferentes regiones.\nSolemne y rígido son las primeras impresiones de todos sobre la organización, con sus uniformes de blanco excesivamente blanqueados tan rígidos como su postura."
+    Text = "<Title:Fecha de Fundación>\nA.F.186\n\n<Title:Fundador>\nPaíses firmantes del \"Acuerdo de Mistidia\"\n\n<Title:Resumen>\nOrganización global compuesta por humanos comunes.\nFinanciada por los gobiernos de diferentes países, existen de manera independiente del gobierno y son los gestores oficiales y primeros respondedores de las disoluciones.\nSus miembros son en su mayoría personas comunes sin antecedentes de misticismo o habilidades sobrenaturales, con el primer deber y único objetivo de combatir las disoluciones.\nTienen múltiples oficinas en diferentes países del mundo, cada una responsable de distintas áreas.\nLa primera impresión de todos hacia ellos es de seriedad y rigidez, sus uniformes blancos excesivamente lavados son tan rectos como sus espaldas"
   },
   CollectionHall_48619_LockTip = {
-    Text = "Desbloquear después de completar Investigación Operación Capítulo 2 \"En Nombre de la Escultura de Cera\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 2 \"en nombre de la escultura de cera\""
   },
-  CollectionHall_48619_Title = {Text = "Mtc"},
+  CollectionHall_48619_Title = {
+    Text = "Comité del tratado de mystia"
+  },
   CollectionHall_48622_LockTip = {
     Text = "Se puede desbloquear en: capítulo 1-2"
   },
@@ -2989,16 +3336,16 @@ Los muertos simplemente murieron.]]
     Text = "Universidad de mitag"
   },
   CollectionHall_48624_LockTip = {
-    Text = "Se desbloquea tras completar el Prólogo"
+    Text = "Completa el prólogo para desbloquear"
   },
   CollectionHall_48624_Title = {
     Text = "Núcleo de plata"
   },
   CollectionHall_48625_LockTip = {
-    Text = "Desbloqueado tras completar \"El Errante: Un Paso Atrás: Lágrima de Lluvia\""
+    Text = "Desbloquear completando el errante \"Un paso más cerca: lágrimas como lluvia\""
   },
   CollectionHall_48625_Title = {
-    Text = "La sombra persistente de la vida"
+    Text = "Sombra de vida"
   },
   CollectionHall_48628_Desc = {
     Text = "La maquinaria es absolutamente pura"
@@ -3031,17 +3378,17 @@ Los muertos simplemente murieron.]]
     Text = "<WhiteQuality:Caracol amarillo>"
   },
   CollectionHall_48635_Desc = {
-    Text = "<Title:Profile>\nDecana interina de Mythag.\nAprendiz de Crowley McKinnon, un junior directo de Herbert.\nUna de las testigos del asesinato de su mentor por parte de Herbert, ha gestionado los asuntos de la academia desde la muerte del mentor.\nUna fanática absoluta de la eficiencia, nunca llega tarde y mantiene su cabello corto para ahorrar tiempo en el arreglo.\nHuyó de su tierra natal devastada por la guerra, Elche, hacia Leo.\nSu dedo índice derecho no puede doblarse correctamente, supuestamente debido a un trato brutal en un campo de concentración."
+    Text = "<Title:Resumen>\nDirectora interina de Missaga.\nDiscípula de Crowley McKinnon, compañera directa de Herbert.\nTestigo del asesinato de su maestro por Herbert, ha manejado los asuntos de la academia desde la muerte del mentor.\nAbsoluta defensora de la eficiencia, nunca llega tarde, y lleva el pelo corto para ahorrar tiempo en peinarse.\nHuyó de su patria, Elk, a Leo debido a la guerra.\nEl dedo índice de su mano derecha no se dobla correctamente, supuestamente una prueba de su maltrato en un campo de concentración"
   },
   CollectionHall_48635_LockTip = {
-    Text = "Se desbloquea tras completar el Prólogo"
+    Text = "Completa el prólogo para desbloquear"
   },
   CollectionHall_48635_Title = {Text = "Czort"},
   CollectionHall_48636_Desc = {
-    Text = "<Title:Introducción>\nUno de los tres fundadores, junto a Ward Phillips y Kralarques, estableció el predecedor de la Universidad de Mitag—el Colegio Mitag.\nElla es la primera \"Despertadora\" y la fuente de la tecnología de Despertadores.\nGuardando el Pozo Negro durante muchos años, muy pocas personas han visto su rostro, convirtiéndola en uno de los más altos secretos de la Universidad de Mitag.\n\"Shh... no indagues tu @2.\""
+    Text = "<Title:Introducción>\nUno de los tres fundadores, junto a Ward Phillips y Kellarques, estableció la predecesora de la Universidad de Mitag: el Colegio de Mitag.\nEs el primer \"despertador\" y la existencia que proporciona la tecnología de los despertadores.\nVigila el charca negra durante mucho tiempo, y hay muy pocas personas que han visto su rostro, uno de los secretos más grandes de la Universidad de Mitag.\n\"Shhh... no intentes evaluar tu @2.\""
   },
   CollectionHall_48636_LockTip = {
-    Text = "Se desbloquea tras completar el Prólogo"
+    Text = "Completa el prólogo para desbloquear"
   },
   CollectionHall_48636_Title = {Text = "Tawil"},
   CollectionHall_48941_LockTip = {
@@ -3361,25 +3708,25 @@ Los muertos simplemente murieron.]]
     Text = "Nacimiento de un alma"
   },
   CollectionHall_49082_Title = {
-    Text = "Londinium Exteriores"
+    Text = "Exterior de Lentinién"
   },
   CollectionHall_49084_Title = {
-    Text = "\"02 legado de cera\""
+    Text = "02 En nombre de la cera"
   },
   CollectionHall_49104_LockTip = {
-    Text = "Limpiar la Operación 6-1: Investigación para desbloquear"
+    Text = "Desbloquear después de superar la operación de investigación 6-1"
   },
   CollectionHall_49104_Title = {
     Text = "Estrellas retorcidas"
   },
   CollectionHall_49105_LockTip = {
-    Text = "Desbloqueado tras completar la Operación Especial \"Color de Sangre: Remordimiento\""
+    Text = "Desbloquea \"Color de Sangre: Arrepentimiento\" al completar Registro de Despacho"
   },
   CollectionHall_49105_Title = {
-    Text = "Pastor del alma"
+    Text = "Pastor de Almas"
   },
   CollectionHall_49740_LockTip = {
-    Text = "Limpiar la Operación 7-0 para desbloquear"
+    Text = "Desbloquear capítulo 7-0 de la operación de investigación"
   },
   CollectionHall_49740_Title = {
     Text = "Madre de mil descendientes"
@@ -3391,25 +3738,25 @@ Los muertos simplemente murieron.]]
     Text = "D-hiperplasia"
   },
   CollectionHall_49748_Desc = {
-    Text = "<Title:Definición y Características>\nUn D-marca masivo con un diámetro que supera los 5 metros que puede seguir expandiéndose.\nLas D-grietas se clasifican en tipos C, B, A, S, SS y SSS según su tamaño.\nCon el tiempo, continuarán expandiéndose, causando no solo una disolución regular, sino también fenómenos naturales anormales como tsunamis y huracanes.\n\n<Title:Métodos de Respuesta>\nLas llaves de plata refinadas de Platas pueden suprimir o incluso \"cerrar\" las D-grietas hasta cierto punto.\nLos Guardianes amplifican sus espíritus utilizando llaves de plata, resonando con la dimensión espiritual para formar una barrera de alta dimensión sobre la D-grieta, \"cerrándola\" temporalmente."
+    Text = "<Title:Definición y características>  \nUna enorme marca de disolución con un diámetro superior a 5 metros y potencial de expansión.  \nSe puede clasificar en grietas de tipo C, B, A, S, SS, SSS según el tamaño de la grieta de disolución.  \nCon el tiempo, seguirá expandiéndose, además de la propagación convencional de la disolución, también ocasionará fenómenos naturales anómalos, como tsunamis, huracanes, etc.  \n\n<Title:Métodos de respuesta>  \nLas llaves de plata fabricadas a partir de núcleos de plata pueden suprimir e incluso \"cerrar\" las grietas hasta cierto punto.  \nLos guardianes amplifican su espíritu a través de la llave de plata, resonando con la dimensión espiritual, formando una barrera de alta dimensión sobre la grieta de disolución para \"cerrarla\" temporalmente"
   },
   CollectionHall_49748_Title = {Text = "D-grieta"},
   CollectionHall_49749_Desc = {
-    Text = "El núcleo de la D-grieta suele ser también el principal enemigo con el que los Guardianes deben lidiar durante las misiones de campo.\nPuede propagar D-fenómeno, influenciando D-fenómeno cercano según sus características y causando rasgos regionales."
+    Text = "El núcleo de la grieta de disolución, que suele ser el principal enemigo que el guardián necesita resolver durante las misiones en el exterior.\nEl fenómeno de disolución expansible afectará a los fenómenos de disolución cercanos según sus características, dándoles un carácter regional"
   },
-  CollectionHall_49749_Title = {Text = "Cataclismo"},
+  CollectionHall_49749_Title = {Text = "Clados"},
   CollectionHall_49750_Desc = {
-    Text = "<Title:Definición y Características>\nEl D-fenómeno provoca transformación, disolución y muerte en los individuos.\nAfecta a entidades orgánicas como humanos, animales y plantas, así como a materiales inorgánicos como minerales y metales. Los individuos cerca de las D-grietas son más susceptibles a los efectos del D-fenómeno.\nHasta ahora, no se ha encontrado ninguna sustancia que sea inmune al D-fenómeno.\n\n<Title:Fases>\nEtapa Temprana: Una D-marca negra en forma de triángulo invertido aparece en la superficie del cuerpo, acompañada de la extrusión de D-baba.\nEtapa Media: La D-marca se expande, con una extrusión continua de D-baba. Ocurre daño mental, y puede desarrollarse D-hiperplasia.\nEtapa Tardía: La D-marca se expande rápidamente y la extrusión de D-baba se acelera. La mayoría de los individuos pierden por completo su cordura en esta etapa.\nEtapa Final: El cuerpo colapsa, resultando en la muerte fisiológica. La corrupción mental continúa hasta que el individuo está completamente corrompido y desaparece por completo, sin posibilidad de despertar.\n\n<Title:Casos Especiales>\nCasos de Cuerpo: Habilidades físicas y sentidos mejorados. Algunos individuos desarrollan habilidades especiales como vuelo, control mental u otros efectos causados por D-hiperplasia y Clados.\nCasos de Espíritu: Impacto mental mínimo, conservando la cordura básica. Algunos individuos se comportan normalmente, similar a aquellos no afectados por el D-fenómeno."
+    Text = "<Title:Definición y características>  \nEl fenómeno en el que la disolución provoca mutaciones, desintegración y muerte en individuos.  \nPuede ocurrir en humanos, organismos vegetales y animales, así como en minerales y metales. La probabilidad de que los individuos cerca de una grieta de disolución sufran la erosión de la disolución es mayor.  \nActualmente, no se ha encontrado ninguna sustancia que sea inmune al fenómeno de disolución.  \n\n<Title:Características por períodos>  \nInicial: Marca de disolución negra en forma de triángulo invertido aparece en la superficie del cuerpo, acompañada por la disolución.  \nMedio: La marca de disolución se expande, continúa la disolución y el espíritu del individuo se ve afectado. Puede producirse la aparición de organismos hiperplásicos.  \nFinal: La marca de disolución se expande rápidamente, la velocidad de disolución aumenta. La mayoría de los individuos en esta fase perderán completamente la razón.  \nÚltima fase: El cuerpo del individuo colapsa, causando la muerte fisiológica, pero el espíritu aún será erosionado. Cuando el espíritu haya sido casi completamente erosionado, el individuo desaparecerá por completo, perdiendo toda posibilidad de despertar.  \n\n<Title:Casos especiales>  \nCasos especiales de tipo corporal: Los individuos disueltos presentan fenómenos de aumento en el cuerpo y los sentidos. Algunos individuos son influenciados por organismos hiperplásicos y desastres, adquiriendo habilidades especiales como volar, influir en el espíritu y controlar pensamientos.  \nCasos especiales espirituales: Los individuos disueltos tienen un menor impacto de disolución en su espíritu, manteniendo una razón básica. Un número reducido de individuos se comporta normalmente, indistinguibles de aquellos que no han sido disueltos"
   },
   CollectionHall_49750_Title = {
-    Text = "Erosión de disolución"
+    Text = "Erosión Corrosiva"
   },
   CollectionHall_49751_Desc = {
-    Text = "<Title:Definición y Características>\nLos individuos pierden sus cuerpos debido a la disolución, transformándose en d-slime y d-dust.\nDespués de la disolución, su existencia será borrada del mundo.\n\n<Title:Características de Etapa>\nEtapa Temprana: Aquellos que no están familiarizados con los individuos afectados olvidarán su existencia.\nEtapa Media: La memoria de los individuos afectados en posesión de conocidos se debilita, y los registros escritos comienzan a mostrar d-marcas, volviéndose borrosos.\nEtapa Tarde: La memoria de los individuos afectados en posesión de conocidos disminuye aún más hasta que los olvidan por completo, dejando solo una impresión vaga.\n\n<Title:Borrado de Existencia>\nEn la etapa final, la existencia de los individuos afectados, incluyendo todos los rastros, será completamente borrada.\nNada puede probar que alguna vez existieron, al igual que la mayoría de las personas."
+    Text = "<Title:Definición y características>  \nEl fenómeno en el cual un individuo pierde su cuerpo debido a la disolución, convirtiéndose en disolución y polvo de disolución.  \nEl individuo disuelto será borrado de la existencia en este mundo.  \n\n<Title:Características por períodos>  \nInicial: Las personas que no están familiarizadas con el individuo disuelto olvidarán su existencia.  \nMedio: Las personas que están familiarizadas con el individuo disuelto comenzarán a perder recuerdos de él, y los registros escritos relacionados comenzarán a mostrar marcas de disolución, volviéndose borrosos.  \nFinal: Las personas que están familiarizadas con el individuo disuelto seguirán perdiendo recuerdos, dejando solo una impresión vaga, hasta olvidar completamente a ese individuo.  \n\n<Title:Eliminación de la existencia>  \nCuando la disolución alcanza su momento final, la existencia del individuo disuelto, incluyendo sus huellas, será borrada por completo.  \nNo hay nada que pueda probar que alguna vez existieron en el mundo, al igual que la mayoría de las personas"
   },
   CollectionHall_49751_Title = {Text = "Disolver"},
   CollectionHall_49752_Desc = {
-    Text = "La plata puede ser el punto final de disolución: es una sustancia similar a la plata que se forma probabilísticamente cuando la vida es erosionada por la disolución. No solo contiene una gran energía física, sino que también establece una conexión con la Dimensión Espiritual. En ciertos casos, esta conexión puede incluso interferir con la \"Dimensión Espiritual\". La plata es uno de los elementos clave en la lucha de la humanidad contra la disolución. Sin embargo, debido a la naturaleza única de su formación, la plata no solo es escasa en cantidad, sino también extremadamente valiosa."
+    Text = "El núcleo de plata podría ser el fin de la disolución: es una sustancia similar a la plata que se desprende después de ser erosionada por la vida. No solo contiene una inmensa energía física, sino que también puede establecer cierta conexión con la dimensión espiritual. En ciertas circunstancias, esta conexión puede incluso interferir con la \"dimensión espiritual\". El núcleo de plata es una de las claves de la humanidad en la lucha contra la disolución. Pero debido a la singularidad de su formación, no solo son escasos, sino que su valor también es extremadamente precioso"
   },
   CollectionHall_49752_Title = {
     Text = "Núcleo de plata"
@@ -3418,163 +3765,163 @@ Los muertos simplemente murieron.]]
     Text = "<Title:Descripción general>\nTodas las tecnologías que utilizan Plata se denominan colectivamente Tecnología de núcleo de plata.\nLa gran mayoría de las personas en el mundo desconocen la existencia de la Plata; solo la Universidad de Misag posee conocimiento sobre la Tecnología de núcleo de plata y ofrece una especialización en investigación y aplicaciones de chips de plata, investigando y desarrollando continuamente la Plata.\nSegún el Tratado Mystia, la Universidad de Misag proporcionará Tecnología de núcleo de plata al Comité de revisión para resistir conjuntamente la Fusión y responder a las crisis.\n\n<Title:¿Qué es un Cuerpo Despertado?>\nEn la tecnología de Cuerpos Despertados de la Universidad de Misag, la creación de Cuerpos Despertados gira en torno a la Plata.\nAunque la creación de Cuerpos Despertados no está documentada en las Notas de Tecnología de núcleo de plata, muchos Cuerpos Despertados bromean con autodesprecio:\n\"¡Oye, ¿acaso no somos una especie de Tecnología de núcleo de plata?\"\n\n<Title:Dispositivo de Observación de Fusión>\nDisponible en varios estilos como gafas y máscaras. Fabricado con Plata, permite al portador observar dominios y ver la Fusión.\n\n<Title:Comunicador de la Universidad de Misag>\nEl estilo más común es una insignia con la forma del emblema de la universidad. Su núcleo es un chip de plata especialmente tratado, y el Comunicador no solo puede conectarse entre sí, sino también lograr comunicación a ultralarga distancia dentro del campus de Misag. La señal es estable y <Italic:por lo general>\nno se ve interferida por fenómenos naturales.\n\n<Title:Credencial de acceso de Misag>\nUna credencial especial que contiene Plata; solo quienes posean la credencial pueden evitar perderse en la barrera de niebla de la Universidad de Misag.\nQuienes no tengan credencial se encontrarán atrapados en interminables trastornos perceptivos en los bosques que rodean la universidad, a la espera de ser expulsados por los Investigadores de guardia."
   },
   CollectionHall_49753_Title = {
-    Text = "Tecnología de plata"
+    Text = "Tecnología de ficha de plata"
   },
   CollectionHall_49754_Desc = {
-    Text = "<Title:Principio>\nDespertados de la Plata, transformados a través de la experimentación, o nacidos de un accidente...\nSon antiguos pero nuevos. Antiguos, porque los magos registraron secretamente la presencia del Despertador en el mundo en textos de papiro hace muchos siglos.\nSon nuevos, ya que aún no hemos entendido completamente la naturaleza de los Despertadores mientras comenzamos un viaje para salvar el mundo junto a ellos.\nAparte de confiar en ellos, recuerda: No dejes bajar la guardia.\n\n<Title:Características>\nLos Despertadores poseen personalidades completas y retienen sus recuerdos de su \"vida anterior\", pero debido a sus habilidades únicas, han sido tratados como armas humanoides.\nPara mantener la estabilidad social, la existencia de los Despertadores es altamente clasificada en varios países.\nActualmente, solo los Despertadores despertados por la Universidad Mythag son reconocidos por el \"Pacto\". Cualquier Despertador que no haya sido despertado por la Universidad Mythag es considerado una violación del \"Pacto\" y requiere documentación oficial y contención.\n\n<Title:Reino>\nLos Despertadores exhiben habilidades variadas, pero los investigadores consistentemente encuentran ciertas similitudes entre diferentes habilidades.\nBasándose en estas similitudes, la Universidad Mythag ha categorizado artificialmente varios reinos de Despertadores.\nLos Despertadores dentro del mismo reino pueden cooperar mejor entre sí, mientras que puede haber cierto grado de exclusión mutua entre diferentes reinos; solo el reino del Caos no exhibe este fenómeno.\nLa razón de la exclusión entre reinos sigue siendo incierta. Según la profesora Muñeca del Departamento Despertado de la Universidad Mythag, puede estar relacionada con la influencia de ciertas entidades incognoscibles en la dimensión espiritual, aunque actualmente no hay evidencia que respalde esta hipótesis."
+    Text = "<Title:Principio>\nPueden ser despertados del núcleo de plata, modificados por experimentos, o nacer de un accidente...\nSon antiguos y nuevos. Antiguos, porque los magos ya habían registrado en papiro, hace muchos siglos, el caminar de los despertadores en el mundo de forma secreta.\nSon nuevos, porque aún no hemos comprendido completamente la esencia de los despertadores, y nos embarcaremos en el camino de salvar al mundo con ellos.\nAdemás de confiar en ellos, recuerda: no estés desprotegido.\n\n<Title:Características>\nLos despertadores tienen una personalidad completa y retienen sus recuerdos de \"su vida anterior\", pero debido a sus habilidades especiales, en ocasiones son tratados como armas humanoides.\nPara mantener la estabilidad de la sociedad secular, la existencia de los despertadores es un secreto altamente confidencial en todos los países.\nActualmente, \"el Acuerdo\" solo reconoce a los despertadores despertados por la universidad de mitag, cualquier despertador no despertado por la universidad de mitag se considera como una existencia que viola el \"Acuerdo\", y debe ser registrado y confinado por oficiales.\n\n<Title:Reino>\nLos despertadores poseen diversas habilidades, pero los investigadores siempre pueden encontrar ciertas similitudes entre las diferentes habilidades.\nBasándose en estas similitudes, la universidad de mitag ha clasificado artificialmente a varios reinos de despertadores.\nLos despertadores del mismo reino pueden cooperar mejor entre sí, y puede haber cierta repulsión entre diferentes reinos, siendo el reino del caos el único que no presenta este fenómeno.\nLa razón de la repulsión entre reinos es desconocida, según el profesor Dór de la universidad de mitag, podría estar relacionada con la influencia de algunas existencias incognoscibles sobre la dimensión espiritual, pero actualmente no hay pruebas que respalden su hipótesis"
   },
   CollectionHall_49754_Title = {
-    Text = "Base cognitiva del despertador"
+    Text = "Base cognitiva del Despertado"
   },
   CollectionHall_49755_Desc = {
-    Text = "<Title:Overview>\nUn objeto en forma de llave hecho exclusivamente de Plata. Tiene la capacidad de enfocar y amplificar el espíritu del usuario, asistiendo en la conexión y afectación con la dimensión espiritual.\nLa llave de plata es un símbolo de identidad para los investigadores de Mitag y los Guardianes, cada uno con un número de serie único. La llave de plata de un investigador ordinario comienza con 'I', mientras que la de un Guardián comienza con 'K'.\nSi un investigador no puede continuar participando en operaciones de campo por alguna razón, la facultad de Mitag recuperará la llave de plata que posee y la reasignará a otro investigador en el futuro.\nDesafortunadamente, los registros muestran que en un siglo, menos de diez llaves de plata capaces de funcionar normalmente fueron recuperadas. La mayoría de las llaves de plata fueron destruidas junto con la muerte de sus propietarios.\n\n<Title:Manufacturing and Acquisition>\n■■ Documento Confidencial No. ■■■\nLa formación de la llave ■ de plata requiere procesamiento en el Pozo Negro por ■■■■■.\nUna vez formado ■■■, se graba y se le otorga al usuario correspondiente durante la Ceremonia de la Tumba de la Llave."
+    Text = "<Title:Resumen>\nLlave en forma de objeto cuya única materia prima es la plata. Tiene la capacidad de enfocar y amplificar la mente del usuario, ayudando a conectar e influir en dimensiones espirituales.\nLa llave de plata es un símbolo de identidad tanto para los investigadores de Mitag como para los guardianes, cada llave de plata tiene un número único. Las llaves de plata de los investigadores comunes comienzan con I, mientras que las de los guardianes comienzan con K.\nSi un investigador no puede continuar con las operaciones de campo, la universidad de Mitag recuperará su llave de plata y la asignará a otro investigador en el futuro.\nLamentablemente, los registros de recuperación muestran que en un siglo se han recuperado menos de diez llaves que puedan operar normalmente. La gran mayoría de las llaves se destruyeron junto con el fallecimiento de sus dueños.\n\n<Title:Producción y obtención>\n■■Documentos confidenciales número■■■\nLa modelación de la llave■ necesita llevarse a cabo en la charca negra por ■■■■■.\nUna vez que ■■■ se haya modelado, se le asignará un número y se grabará. En la ceremonia de la llave, se le otorgará al usuario correspondiente"
   },
   CollectionHall_49755_Title = {
     Text = "Llave de plata"
   },
   CollectionHall_49756_Desc = {
-    Text = "<Title:Overview>\nDominio, un área única formada por la intersección del mundo real y la dimensión espiritual.\nEl Sr. Phillips de la Universidad Mythag una vez comentó en sus escritos: Todas las anomalías en el mundo, si no surgen de la mente humana, nacen del Dominio.\nAquí, la vida y la muerte, la realidad y la ilusión se entrelazan. Rechaza la verdad, oculta la verdad.\n\n<Title:Definition and Characteristics>\nEl Dominio es el espacio más cercano a la dimensión espiritual que los humanos pueden entrar físicamente, sin embargo, las personas saben muy poco sobre él, al igual que su escaso entendimiento de la Disolución.\nLo que es cierto, sin embargo, es que la Disolución y el Dominio siempre aparecen juntos: cuanto más grave es el D-fenómeno, mayor es la cobertura dimensional del Dominio.\n\n<Title:Entities in the Domain>\nComo una intersección frágil, el Dominio es altamente susceptible a la influencia.\nLas entidades especiales que aparecen en el Dominio, como Ilusiones, D-marcas y Niebla, se consideran proyecciones de emociones y pensamientos. Aprovechando este mecanismo de proyección único, la Universidad Mythag ha podido proyectar algunas Intersecciones en el Dominio para estabilizar los espíritus de los Investigadores y reparar las heridas de los Despertadores.\nSin embargo, entidades del mundo real como el suelo y los edificios suelen estar intactos en el Dominio. (No te preocupes, las carreteras en el Dominio son <Italic:mayoritariamente> seguras.)"
+    Text = "<Title:Resumen>\nEl dominio es una zona especial construida por el mundo real y la dimensión espiritual.\nEl señor Phillips de la universidad de Mitag escribió en sus notas: \"Todo lo anómalo en el mundo, si no proviene del corazón humano, nace del dominio\".\nAquí se entrelazan la vida y la muerte, la realidad y la ilusión, rechaza la verdad y oculta la verdad.\n\n<Title:Definición y características>\nEl dominio es el espacio más cercano a la dimensión espiritual al que los humanos pueden acceder físicamente, pero se sabe poco sobre él, así como sobre la disolución.\nLo que es seguro es que la disolución y el dominio siempre aparecen simultáneamente: cuanto más grave es el fenómeno de disolución, mayor es el área cubierta por la dimensión del dominio.\n\n<Title:Cosas en el dominio>\nComo una zona de intersección frágil, el dominio es fácilmente influenciado.\nLas entidades especiales que aparecen en el dominio, como ilusiones, marcas de disolución y niebla, se consideran proyecciones de emociones y pensamientos. Gracias a este mecanismo de proyección especial, Mitag puede proyectar parte de los puntos de contacto en el dominio para estabilizar la mente de los investigadores y cerrar las heridas de los cuerpos despertadores.\nSin embargo, los objetos que realmente existen, como el suelo y los edificios, suelen no ser afectados en el dominio. (No se preocupen, las carreteras en el dominio son seguras <Italic:la mayor parte del tiempo>.)"
   },
   CollectionHall_49756_Title = {Text = "Dominio"},
   CollectionHall_49757_Desc = {
-    Text = "<Title:Fecha de Fundación>\nAntes de la Gran Inundación\n\n<Title:Fondo>\nDesconocido\n\n<Title:Resumen>\nLa fe más extendida en el continente de Pan-Laurasia.\nPosee un gran número de seguidores y opera a gran escala. Se llevan a cabo rituales de celebración en varios lugares durante momentos específicos del año, siendo los más prominentes la Noche de Escarcha de Plata y el Festival de Cruce del Invierno.\nLos clérigos dentro de la organización se refieren a sí mismos como \"agentes del Dios Padre,\" encargados de llevar a cabo la voluntad del Padre para aliviar el sufrimiento del mundo.\nCreen que después de la muerte, uno puede regresar al abrazo del Dios Padre, habitando eternamente en la dicha sin límites, libre del sufrimiento terrenal.\nCon tales enseñanzas universales, se ha convertido naturalmente en una religión popular."
+    Text = "<Title:Fecha de fundación>\nAntes del Pleistoceno\n\n<Title:Fundador>\nDesconocido\n\n<Title:Descripción>\nLa fe más extendida en el continente de Laurasia.\nCon muchos seguidores y gran escala, celebran ceremonias anuales, siendo las más comunes la Noche de Escarcha Plateada y el Festival del Invierno.\nLos clérigos se llaman a sí mismos \"Agentes del Padre\", ejecutando su voluntad para eliminar el sufrimiento del mundo.\nCreen que después de la muerte, las almas regresan al abrazo del Padre, viviendo eternamente en la tierra de la dicha, libres del sufrimiento terrenal.\nCon una doctrina tan universal, es una religión muy popular"
   },
   CollectionHall_49757_LockTip = {
-    Text = "Desbloqueado tras completar la Operación Especial \"Color de Sangre: Remordimiento\""
+    Text = "Desbloquea \"Color de Sangre: Arrepentimiento\" al completar Registro de Despacho"
   },
   CollectionHall_49757_Title = {
     Text = "Santuario de Vida"
   },
   CollectionHall_49758_Desc = {
-    Text = "<Title:Fecha de Fundación>\nPre-Holoceno\n\n<Title:Fundiadora>\nMiryam\n\n<Title:Resumen>\nUna organización antigua que se origina del Viejo Continente.\nLos miembros generalmente exhiben cuerpos superiores similares a los de un pez y cuerpos inferiores humanos, activos principalmente en océanos y regiones costeras, nunca aventurándose tierra adentro.\nSe dice que atraviesan los mares para seguir el camino del Rey y para hacer realidad el reino del Rey.\nTodos los sacrificios son por el reino perdido de Lemuria y su dormido Rey."
+    Text = "<Title:Fecha de fundación>\nAntes del Pleistoceno\n\n<Title:Fundador>\nMiriam\n\n<Title:Descripción>\nUna antigua organización del Viejo Continente.\nSus miembros tienen características de pez en la parte superior del cuerpo y humanas en la inferior, y operan principalmente en el mar y las costas, sin adentrarse en tierra firme.\nSe dice que se lanzaron al mar para seguir los pasos del rey, y regresaron para traer su reino.\nTodos los sacrificios son por el reino perdido de Lemuria y su rey dormido"
   },
   CollectionHall_49758_LockTip = {
-    Text = "Desbloquear después de completar Operación Capítulo 5 \"Ojo de Tormenta\""
+    Text = "Desbloquear capítulo 5 de la operación de investigación \"Ojo de tormenta\""
   },
   CollectionHall_49758_Title = {
     Text = "Marchador de mares"
   },
   CollectionHall_49759_Desc = {
-    Text = "<Title:Fecha de Fundación>\nEl Período Cataclísmico\n\n<Title:Fundador>\nDesconocido\n\n<Title:Descripción General>\nUna organización religiosa secreta.\nConsideran la Disolución como un regalo divino y la Plata como el cuerpo de Dios, creyendo que la Disolución purifica los pecados y conduce al Refugio Inocente.\nAunque son numerosos, sus movimientos están ocultos; dondequiera que ocurra la Disolución, se pueden detectar ligeramente sus rastros.\nSe dice que se originaron de una antigua y prestigiosa familia, cuya desaparición colectiva sigue siendo un enigma histórico debatido."
+    Text = "<Title:Fecha de fundación>\nDurante la catástrofe de sedimentación\n\n<Title:Fundador>\nDesconocido\n\n<Title:Resumen>\nUna organización religiosa secreta.\nConsideran la disolución como un regalo de los dioses y ven al núcleo de plata como el cuerpo divino, creyendo que la disolución puede purificar el pecado y llevar a las personas a la tierra pura de inocencia.\nTienen un gran número de miembros, pero sus movimientos son ocultos, y donde hay disolución, siempre se puede vislumbrar su presencia.\nSe dice que provienen de una antigua y prominente familia, cuya desaparición colectiva sigue siendo un tema de debate entre historiadores"
   },
   CollectionHall_49759_LockTip = {
-    Text = "Desbloquea después de completar el Capítulo 4 de la Operación \"En Silencio\""
+    Text = "Desbloquear capítulo 4 de la operación de investigación \"En el silencio\""
   },
   CollectionHall_49759_Title = {
     Text = "Iglesia de la Lanterna"
   },
   CollectionHall_49760_Desc = {
-    Text = "<Title:Índice gnóstico>\nUn valor numérico que cuantifica la estabilidad de los fragmentos de espíritu dentro de la Plata.\nLos Despertadores con índices gnósticos altos poseen una mayor estabilidad de los fragmentos de espíritu, niveles más bajos de locura y son menos propensos a perder el control. En caso de pérdida de control, las posibles víctimas también serían menos.\nDiferentes Despertadores exhiben índices gnósticos variados; algunos pueden experimentar fluctuaciones en su índice gnóstico o incluso enfrentar dificultades en la medición precisa debido a circunstancias individuales únicas.\n\n<Title:Pérdida de Control del Despertador>\nComo núcleo, la Plata otorga a los Despertadores poderes que no deberían existir en el mundo, pero también siembra las semillas de la locura dentro de ellos.\nLos Despertadores a menudo son moldeados en medio de una locura incontrolable, y sin enlaces oportunos de los investigadores, su pérdida de control podría llevar a una destrucción inimaginable del mundo. Así, el enlace sirve no solo como un \"amplificador\" sino también como un \"estabilizador\" indispensable.\nSegún los registros de archivo de la Universidad de Mythag, actualmente, solo Doll·@2 ha mantenido la racionalidad durante la etapa inicial de convertirse en un Despertador.\nAdemás, \"la Cosa Dentro de la Puerta\" Tawil y el primer Guardián Alistair han mantenido la estabilidad de la gigantesca Plata bajo el L-01 D-Rift, permitiendo que los Despertadores dentro de la Universidad de Mythag mantengan su racionalidad por un largo tiempo. Incluso si el enlace se corta, no perderán el control.\n\n<Title:Muerte del Despertador>\nLos Despertadores superan a los humanos en funciones corporales, sin embargo, aún pueden ser dañados y tener sus cuerpos destruidos cuando enfrentan amenazas de aberrantes, desastres o incluso D-Rifts y la disolución misma.\nLos investigadores creen que cuando el cuerpo de un Despertador es destruido, la conciencia dentro de la Plata regresará a la dimensión espiritual, esperando un segundo despertar.\nEl daño a la Plata puede significar una verdadera \"muerte\". \n\n<Title:Segundo Despertar>\nDespués de un segundo despertar, la apariencia, personalidad, preferencias y habilidades de un Despertador generalmente permanecen sin cambios, y los recuerdos también se preservan. Sin embargo, algunos Despertadores pueden percibir sus antiguos yo como dos individuos separados, y la Universidad de Mythag adopta una postura reservada sobre estas opiniones."
+    Text = "<Title:Índice Gnóstico>\nUn valor que cuantifica la estabilidad de los fragmentos mentales dentro de la plata.\nUn Despertador con un alto Índice Gnóstico tiene una mayor estabilidad de fragmentos mentales, menor grado de locura y es menos propenso a perder el control; las posibles bajas resultantes del descontrol también serán menores.\nDiferentes Despertadores tienen diferentes Índices Gnósticos, y algunos pueden experimentar fluctuaciones o incluso imposibilidad de medición debido a situaciones individuales especiales.\n\n<Title:Pérdida de Control del Despertador>\nComo núcleo, la plata otorga a los Despertadores un poder que no debería existir en este mundo, pero también siembra la semilla de la locura en ellos.\nLa mayoría de los Despertadores son moldeados durante períodos de locura incontrolable; sin la conexión oportuna de un investigador, su descontrol podría causar daños inimaginables al mundo. Por lo tanto, la conexión es no solo un \"Amplificador\", sino también un \"Estabilizador\" indispensable.\nSegún los registros de la Universidad de Mitag, actualmente solo Doll @2 ha mantenido su cordura en las primeras etapas de convertirse en Despertador.\nAdemás, \"El Objeto de Dentro de la Puerta\", Tawil, y el primer Guardián, Alistair, han mantenido la estabilidad del enorme núcleo de plata bajo la grieta de disolución L-01, lo que ha permitido a los Despertadores mantener una larga cordura. Incluso si la conexión se rompe, no se perderán el control.\n\n<Title:Muerte del Despertador>\nLos Despertadores, aunque en función corporal superan a los humanos, aún sufrirán daños frente a las amenazas de entidades mutantes, catástrofes, e incluso de fracturas de disolución y disolución misma, lo que puede llevar a la destrucción de sus cuerpos.\nLos investigadores creen que una vez que el cuerpo del Despertador sea destruido, la conciencia dentro de la plata regresará a la dimensión espiritual, esperando ser despertada nuevamente.\nLa destrucción de la plata puede significar la verdadera \"Muerte\".\n\n<Title:Segundo Despertar>\nDespués del segundo despertar, la apariencia, personalidad, gustos y habilidades del Despertador generalmente no cambiarán, y la memoria se conservará. Sin embargo, algunos Despertadores pueden sentir que son dos entidades independientes del actual, y la Universidad de Mitag adopta una postura reservada respecto a estas voces"
   },
   CollectionHall_49760_Title = {
-    Text = "Avance cognitivo del despertador"
+    Text = "Avance cognitivo del Despertado"
   },
   CollectionHall_49761_Desc = {
-    Text = "<Title:Resumen>\nCiertos Despertadores exhiben un alto grado de consistencia en habilidades y anomalías físicas. Por lo tanto, los investigadores especulan que alguna entidad desconocida puede haber influido en los espíritus de los Despertadores durante el proceso de despertar (algunos creen que se trata de contaminación), dotándolos de un inmenso Poder.\nActualmente, los investigadores se refieren al Poder que ha afectado la existencia de los Despertadores como \"Génesis\". \n\n<Title:Despertador de Génesis>\nLos Despertadores de Génesis son \"otro yo\" de los Despertadores homónimos.\nComparten rasgos similares pero poseen experiencias de vida completamente diferentes; sus personalidades, pasatiempos, actuaciones e incluso Poderes tienen más características de \"Génesis\". \nLos registros sobre los Despertadores de Génesis son muy limitados, y Mitag sabe poco sobre las causas de este fenómeno. Algunos investigadores especulan y desarrollan la teoría de la existencia de \"mundos paralelos\" basada en la aparición de los Despertadores de Génesis, aunque esta teoría aún no ha sido publicada ni investigada más a fondo."
+    Text = "<Title:Resumen>\nCiertos despertadores han mostrado una alta consistencia en capacidades y mutaciones de forma. Por ello, los investigadores especulan que durante el proceso de despertar, algunas entidades desconocidas(algunos creen que es contaminación) afectaron la psique de estos despertadores y les otorgaron poderosas habilidades.\nActualmente, los investigadores denominan a este poder que afectó la existencia de los despertadores como \"génesis\". \n\n<Title:Despertador de Génesis>\nEl despertador de génesis es \"otro yo\" del despertador del mismo nombre.\nTienen características similares, pero pueden tener experiencias de vida, personalidad, intereses y habilidades completamente diferentes, mostrando más rasgos de \"génesis\".\nLos registros sobre el despertador de génesis son muy limitados, y la universidad de Mitag sabe poco sobre las causas de este fenómeno. Un investigador, a raíz de la aparición del despertador de génesis, ha teorizado y desarrollado la teoría de la existencia de \"universos paralelos\", aunque esta teoría aún no ha sido publicada ni investigada más a fondo"
   },
   CollectionHall_49761_Title = {Text = "Génesis"},
   CollectionHall_49762_Desc = {
-    Text = "<Title:Core>\nEl núcleo del Despertador es la Plata. Incluso si el Cuerpo está completamente desensamblado, mientras la Plata permanezca, el Despertador puede ser reactivado.\n\n<Title:Body>\nEl Cuerpo del Despertador puede estar hecho de varios materiales. Los componentes específicos y la estructura están relacionados con las preferencias y características del propio Despertador.\nEl Cuerpo del Despertador no es proporcionado por adelantado por el personal de la Universidad de Mitag, sino que se forma a partir de la energía espiritual en la Plata durante la ceremonia de despertar. Por lo tanto, en la ceremonia de despertar, además de la Plata y la llave de plata necesarias, se deben preparar grandes cantidades de materiales para que el Despertador sintetice su Cuerpo. Los materiales comunes se pueden encontrar en el Apéndice 3.\nAdemás, la Universidad de Mitag cuenta con departamentos especializados e investigadores responsables de mantener y reparar el Cuerpo del Despertador."
+    Text = "<Title:Núcleo>\nEl núcleo del cuerpo despertador es la plata. Incluso si el cuerpo está completamente descompuesto, mientras la plata permanezca, se puede volver a despertar a dicho cuerpo.\n\n<Title:Cuerpo>\nEl cuerpo del cuerpo despertador puede estar formado por diversos materiales, cuya composición específica y estructura están relacionadas con las preferencias y características del propio cuerpo despertador.\nEl cuerpo del cuerpo despertador no es proporcionado previamente por el personal de la universidad de Mitag, sino que se forma durante el ritual de despertar a partir de la energía espiritual de la plata. Por lo tanto, en el ritual de despertar, además de la plata y la llave de plata necesarias, se requieren muchos materiales para la síntesis del cuerpo. Los materiales comunes se detallan en el apéndice número 3.\nAdemás, la universidad de Mitag cuenta con departamentos y personal especializado encargados de mantener los daños en los cuerpos despertadores"
   },
   CollectionHall_49762_Title = {
-    Text = "Composición del despertador"
+    Text = "Composición del Despertado"
   },
   CollectionHall_49763_Desc = {
-    Text = "<Title:Daily Life>\nLos Despertadores disfrutan de los mismos derechos que el personal dentro de la Universidad de Mitag. Tienen el derecho de usar las instalaciones del campus y recibir recompensas por investigaciones.\nCuando los investigadores asociados no tienen tareas en el campo, los Despertadores pueden moverse libremente por el campus. La mayoría de los Despertadores eligen seguir sus pasatiempos y hábitos pasados para encontrar cosas que desean hacer; algunos pueden elegir entrar a las aulas para aprender sobre la era actual o socializar con Investigadores.\nExcepto en unos pocos casos especiales, los Despertadores generalmente no necesitan comer ni dormir. Sin embargo, si los Despertadores desean realizar estas actividades, no causará efectos negativos.\n\n<Title:Combat>\nPara equilibrar el gasto energético entre el comando de combate y el mantenimiento de Enlaces, la Universidad de Mitag desarrolló un dispositivo especial llamado \"Transferencia de Gnosis.\" \nLa \"Transferencia de Gnosis\" integrada en la maleta de campo puede transferir las Habilidades de los Despertadores a forma de carta, permitiendo así el comando de los Despertadores."
+    Text = "<Title:Diario>\nLos cuerpos despertadores en la universidad de Mitag disfrutan de los mismos derechos que los miembros del personal. Tienen derecho a utilizar las instalaciones del campus y recibir recompensas por la investigación.\nCuando los investigadores compañeros no tienen tareas de campo, los cuerpos despertadores pueden moverse libremente dentro del campus. La mayoría de los cuerpos despertadores seguirán sus pasatiempos y hábitos de vida pasados, buscando actividades que deseen hacer; algunos elegirán asistir a clases para conocer esta era o hacer amigos con investigadores.\nExcepto en casos especiales, los cuerpos despertadores, en principio, no necesitan comer ni dormir. Sin embargo, si desean hacerlo, no causará ningún efecto.\n\n<Title:Operaciones>\nPara equilibrar la carga de energía entre el comando de las operaciones y mantener el enlace, la universidad de Mitag ha desarrollado un dispositivo especial llamado \"transferencia de gnosis\".\nIncorporado en la maleta de campo, la \"transferencia de gnosis\" puede transferir la capacidad de los cuerpos despertadores a una forma de carta, permitiendo así el mando sobre los cuerpos despertadores"
   },
   CollectionHall_49763_Title = {
-    Text = "Comportamiento del despertador"
+    Text = "Comportamiento del Despertado"
   },
   CollectionHall_49764_Desc = {
-    Text = "<Title:Fecha de Fundación>\nA.F.306\n\n<Title:Fondo>\nHerbert Rosenthal\n\n<Title:Resumen>\nUna organización de investigación privada radical.\nIntenta la evolución humana fusionando humanos con entidades de disolución para sobrevivir a las clades.\nCompuesta por alrededor de 20 radicales que consideran a los inocentes como sujetos experimentales, empleando métodos brutales.\nFundada por Herbert Rosenthal, el notorio traidor de la Universidad de Mythag, colaborando estrechamente con la Iglesia de la Luz del Templo.\nSu símbolo es un escoplo plano de escultor, supuestamente en honor al rey chipriota que se enamoró de una estatua."
+    Text = "<Title:Fecha de fundación>\nA.F.306\n\n<Title:Fundador>\nHerbert Rosenthal\n\n<Title:Resumen>\nUna organización de investigación científica radical.\nIntenta lograr la evolución al fusionar a los humanos con productos de disolución, buscando sobrevivir en un mundo de calamidades.\nCompuesta por más de 20 radicales, que ven a los inocentes como material de experimento, sus métodos son extremadamente crueles.\nEl fundador es el infame traidor de la universidad de mitag, Herbert Rosenthal, que tiene una estrecha relación de cooperación con la iglesia de la luz del templo.\nEl emblema de la organización es una cincel de cabeza plana utilizada para esculpir, que supuestamente rinde homenaje a un rey chipriota enamorado de las estatuas"
   },
   CollectionHall_49764_LockTip = {
-    Text = "Desbloquear después de completar Operación Capítulo 3 \"Cuidado con los Perros\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 3 \"cuidado con los perros\""
   },
   CollectionHall_49764_Title = {
     Text = "Asociación de escultores"
   },
   CollectionHall_49765_Desc = {
-    Text = "<Title:Overview>\nLos profesionales seleccionados y entrenados a través de procesos especiales en la Universidad Mythag poseen un poderoso poder espiritual, lo que les permite soportar el agotamiento causado por la conexión con Despertadores y emitirles órdenes espirituales.\nEnfrentan la Disolución directamente, luchando por la supervivencia de la humanidad, pero permanecen en el anonimato. Los investigadores que mueren por Disolución no dejan atrás ni sus nombres ni archivos completos.\nSus nombres pueden ser desconocidos, pero que sus contribuciones perduren para siempre.\n\n<Title:Selection>\nBasado en la base teórica de \"La Composición Psicológica y Potencial de los Investigadores\", Mythag selecciona individuos con fuerte poder espiritual observando la intensidad de la Resonancia espiritual entre los individuos y las Llaves de Plata para su entrenamiento.\n\n<Title:Training>\nDespués de la selección, los Investigadores deben primero ingresar a una clase preparatoria para un año de entrenamiento.\nEl contenido del entrenamiento incluye teoría básica de Disolución, introducción a la Tecnología de Chip de Plata, teorías de Despertadores y cursos fundamentales, así como entrenamiento relacionado con el combate en habilidades físicas básicas, Conexión con Despertadores y Comando de Despertadores.\n\n<Title:Key Tomb Ceremony>\nDespués de un año de estudios y pasar las evaluaciones, los Investigadores participarán en la Ceremonia de la Tumba de Llaves que se lleva a cabo en el aniversario de la escuela.\nDurante la ceremonia, los Investigadores recitan juramentos y tienen sus nombres grabados en una lápida.\nSubsecuentemente, cada Investigador recibirá una Llave de Plata con un número único, todas comenzando con la letra \"I.\" \nA partir de este momento, despedirse de su pasado como individuos ordinarios. Después de morir, esta piedra con su nombre se convertirá en prueba de su existencia.\n\n<Title:Resignation>\nSi un Investigador no puede realizar una misión al aire libre por diversas razones, Mythag respetará su decisión y los transferirá a departamentos más seguros como logística o apoyo de información.\nAun así, estos Investigadores renunciados a menudo sufren tormentos mentales y físicos.\nPara aquellos que han vislumbrado un verdadero rincón del mundo, vivir el resto de sus años es una fantasía de lujo."
+    Text = "<Title:Resumen>\nProfesionales selecciones y cultivados por la universidad de Mitag a través de procesos especiales, poseen un poderoso poder espiritual, capaz de resistir el agotamiento que provoca el enlace de los despertadores y dictarles órdenes espirituales.\nEnfrentan la disolución, luchando por la supervivencia de la humanidad, aunque nadie lo sepa. Los investigadores que mueren a causa de la disolución ni siquiera dejan nombres ni registros completos.\nSus nombres son desconocidos, pero esperemos que sus logros perduren.\n\n<Title:Selección>\nBasándose en la teoría de «Composición Espiritual del Investigador y su Potencial», Mitag selecciona individuos con fuerte resonancia espiritual con la llave de plata mediante observaciones, para su posterior cultivo.\n\n<Title:Cultivo>\nDespués de la selección, los investigadores deben ingresar a un curso preparatorio para recibir entrenamiento durante un año.\nEl contenido del entrenamiento incluye teoría básica sobre la disolución, introducción a la tecnología de plata, y teoría del despertador, así como entrenamiento relacionado con capacidades físicas básicas, enlaces de despertadores y comandos de despertadores.\n\n<Title:Ceremonia de la Llave>\nDespués de un año de estudios y superar una evaluación, los investigadores participarán de manera uniforme en la ceremonia de la llave, que se lleva a cabo el día del aniversario de la universidad.\nDurante la ceremonia, los investigadores leerán un juramento y grabarán sus nombres en una lápida. \nLuego, cada investigador recibirá una llave de plata con un número único, que comenzará con la letra «I». A partir de ese momento, se despedirán de su antiguo yo como personas comunes. Tras su muerte, esta lápida que lleva sus nombres se convertirá en un testimonio de su existencia.\n\n<Title:Desvinculación>\nSi un investigador no puede realizar tareas externas por diversas razones, Mitag respetará esa decisión y lo transferirá a departamentos más seguros, como logística o soporte de información.\nAun así, aquellos investigadores desvinculados a menudo sufren de tormentos físicos y mentales.\nPara quienes han vislumbrado un rincón de la auténtica realidad del mundo, llevar el resto de su vida es un lujoso sueño"
   },
   CollectionHall_49765_Title = {
     Text = "Investigador"
   },
   CollectionHall_49766_Desc = {
-    Text = "<Title:Resumen>\nIndividuos especiales entre los investigadores, que poseen espíritus más fuertes que los investigadores ordinarios.\nTienen una autoridad superior a la de los investigadores, lo que les otorga acceso a secretos más profundos. Las tareas que emprenden son a menudo las más complejas y arduas.\nEn esta prolongada guerra contra la disolución, están en la vanguardia de la humanidad.\n\n<Title:Selección>\nNormalmente, individuos especiales seleccionados por los mitágos durante el proceso de selección de investigadores.\nCuando un individuo reacciona de manera especialmente fuerte a la llave de plata, los seleccionadores evaluarán si ese individuo puede ser entrenado como guardián, basándose en las descripciones y entradas en la \"Composición y Potencial del Espíritu del Guardián\", complementado por un período de observación.\n\n<Title:Entrenamiento>\nAdemás de los cursos teóricos básicos y el entrenamiento de combate, los guardianes pasan por un entrenamiento adicional de poder espiritual.\nInteractúan con Despertadores y ejecutan tareas de campo antes que otros investigadores para afinar sus habilidades.\n\n<Title:Ceremonia de la Tumba de la Llave>\nDespués de la evaluación, los guardianes participan en la Ceremonia de la Tumba de la Llave junto a investigadores regulares para adquirir su propia llave de plata.\nA diferencia de los investigadores, el número de llaves de plata de los guardianes comienza con \"K\".\nA partir de entonces, la llave de plata se convierte en un marcador de la identidad de los guardianes y proporciona un apoyo significativo para futuras tareas de campo.\n\n<Title:Guardianes y Despertadores>\nLos guardianes pueden usar el poder de los Despertadores para combatir la disolución. Por lo tanto, la capacidad de comandar Despertadores en la batalla es particularmente crucial.\nReciben un entrenamiento riguroso de mando en la fase preparatoria, y después de la Ceremonia de la Tumba de la Llave, deben participar en una tarea de campo dirigida por un supervisor con su Despertador asignado para asegurarse de que pueden ejecutar de manera independiente futuras tareas de campo.\n\n<Title:Jubilación>\nSi un guardián no puede realizar tareas de campo por cualquier motivo, los mitágos respetan su decisión y los transfieren a departamentos más seguros como logística o soporte de información.\nLos guardianes pueden jubilarse devolviendo su llave, sellando sus archivos y firmando acuerdos de confidencialidad, pero hasta ahora, muy pocos lo han hecho."
+    Text = "<Title:Resumen>\nIndividuos especiales entre los investigadores, con una fuerza mental superior.\nTienen más permisos que los investigadores, accediendo a secretos más profundos y asumiendo las misiones más complejas y difíciles.\nEn esta larga guerra contra la corrosión, están al frente de la humanidad.\n\n<Title:Selección>\nGeneralmente seleccionados durante la evaluación de investigadores en Missaga.\nCuando se detecta una fuerte reacción a la Llave de Plata, se observa al individuo según la teoría de \"Composición mental y potencial de los Guardianes del Secreto\" para determinar si puede ser entrenado como Guardián del Secreto.\n\n<Title:Entrenamiento>\nAdemás de los cursos teóricos y entrenamiento de combate, los Guardianes del Secreto reciben entrenamiento adicional de fuerza mental.\nAcceden antes a los Despertados y realizan misiones de campo para mejorar sus habilidades.\n\n<Title:Ceremonia de la Tumba de Llaves>\nDespués de pasar los exámenes, los Guardianes del Secreto participan en la Ceremonia de la Tumba de Llaves con los investigadores y reciben su Llave de Plata.\nA diferencia de los investigadores, la Llave de Plata de los Guardianes del Secreto comienza con \"K\".\nDesde entonces, la Llave de Plata identifica a los Guardianes del Secreto y les ayuda en futuras misiones de campo.\n\n<Title:Guardianes del Secreto y Despertados>\nLos Guardianes del Secreto usan el poder de los Despertados para luchar contra la corrosión, por lo que la capacidad de comandar a los Despertados es crucial.\nReciben entrenamiento de comando durante la fase preparatoria y, después de la Ceremonia de la Tumba de Llaves, realizan una misión de campo supervisada para asegurar su capacidad de operar independientemente.\n\n<Title:Retiro>\nSi un Guardián del Secreto no puede realizar tareas de campo, Missaga lo respeta y lo transfiere a departamentos más seguros como logística o apoyo de información.\nPueden retirarse devolviendo la llave, sellando sus archivos y firmando un acuerdo de confidencialidad, aunque pocos lo han hecho"
   },
   CollectionHall_49766_Title = {Text = "Guardián"},
   CollectionHall_49767_Desc = {
-    Text = "<Title:Enlace del Despertador>\nDurante el proceso de modelado, los Despertadores están expuestos a una contaminación desconocida, lo que los hace muy susceptibles a la locura. Como resultado, los Investigadores deben establecer Enlaces con Espíritus para estabilizar sus mentes. Sin embargo, para la mayoría de los Investigadores, formar un Enlace con Despertadores requiere el poder de una Llave de Plata.\nUna Llave de Plata potencia el Espíritu del portador, permitiéndole mantener Enlaces a largo plazo con Despertadores, comandarlos en combate y proporcionar asistencia de Poder Espiritual. Además, los portadores también pueden ofrecer cierto apoyo a los Despertadores a través de la Llave de Plata.\nEn teoría, cuanto más intensa sea la Intensidad del Espíritu del portador, más Despertadores pueden enlazar. Sin embargo, hasta ahora, solo una persona ha podido soportar la tensión mental de enlazar con múltiples Despertadores.\n\n<Title:ceremonia de Despertar>\nLa ceremonia de Despertar llevada a cabo con una Llave de Plata es un curso obligatorio para cada Investigador.\nDurante la ceremonia de Despertar, la Llave de Plata amplifica la percepción del usuario sobre la Plata objetivo, ayudando en la mejora del modelado del Núcleo, resultando en un Despertador con Habilidades especiales.\n\n<Title:Rastreo y Localización de Espíritus>\nCuando se separa de un Despertador, el portador puede usar una Llave de Plata para localizar aproximadamente Espíritus que coincidan con las características del Despertador a través del \"Rastreo Espiritual\".\nSin embargo, esto no garantiza que cada Espíritu localizado sea un aliado. Por lo tanto, mantente tranquilo al realizar el \"Rastreo Espiritual\".\n\n<Title:Cierre de Rift>\nLos portadores pueden usar Llaves de Plata para cerrar Rifts de Disolución. Para más detalles, consulta Métodos de Respuesta del Rift de Disolución."
+    Text = "<Title:Enlace del despertador>  \nLos despertadores son susceptibles a la contaminación desconocida durante su formación, lo que los hace propensos a caer en la locura, y por ello necesitan que los investigadores establezcan un vínculo espiritual para estabilizar su mente. Para la mayoría de los investigadores, el enlace con los despertadores requiere el poder de la llave de plata.  \nLa llave de plata puede aumentar el espíritu del portador, permitiendo un vínculo prolongado con el despertador, dirigiendo al despertador en combate y proporcionando asistencia de poder espiritual al portador. Además, el portador puede ofrecer cierta ayuda al despertador a través de la llave de plata.  \nTeóricamente, cuanto mayor sea la fuerza espiritual del portador, más despertadores podrá enlazar. Sin embargo, hasta ahora, solo una persona ha soportado la carga espiritual de enlazar con múltiples despertadores.  \n\n<Title:Ceremonia de despertar>  \nLa ceremonia de despertar dirigida con la llave de plata es un curso obligatorio para cada investigador.  \nEn la ceremonia de despertar, la llave de plata puede amplificar la percepción del usuario hacia el núcleo de plata objetivo, ayudando a fortalecer la formación del núcleo de plata, haciéndolo finalmente un despertador con habilidades especiales.  \n\n<Title:Rastro y localización espiritual>  \nCuando se pierde el vínculo con un despertador, el portador puede utilizar la llave de plata para localizar aproximadamente el espíritu que cumpla con las características del despertador a través del \"rastro espiritual\".  \nPero esto no significa que cada espíritu encontrado sea tu amigo, así que mantén la calma cuando realices el \"rastro espiritual\".  \n\n<Title:Cierre de grietas>  \nEl portador puede usar la llave de plata para cerrar las grietas de disolución. Ver \"Grietas de disolución - Métodos de respuesta\""
   },
   CollectionHall_49767_Title = {
-    Text = "Aplicación de llave de plata"
+    Text = "Aplicación de la llave de plata"
   },
   CollectionHall_49768_Desc = {
-    Text = "<Title:Overview>\nCada Guardián posee habilidades especiales únicas.\nSegún los archivos de Mitag, las habilidades conocidas de los Guardianes incluyen la lectura de la memoria, el intercambio de emociones y la percepción psicológica, entre otras.\n\n<Title:Primer Guardián de la Generación>\nEl primer Guardián de la generación es Alistair Owens.\nPara la mayoría de las personas, él es apenas una sombra fugaz en las grietas de la historia, conocido solo por unos pocos selectos que son conscientes de que aún reside en las profundidades de Mitag.\nSe dice que no puede caminar erguido, y que esto fue un \"sacrificio necesario\" hecho por Mitag.\nLa herramienta más rentable de Mitag—su estómago—ya ha sido completamente removida, eliminando la necesidad de comida y reduciendo significativamente los gastos en comidas.\n\n<Title:Nuevo Guardián>\nLas habilidades del nuevo Guardián son sin duda las más únicas.\nPueden desencadenar insights a través de un cierto objeto, emoción o memoria, estimulando la Llave de Plata para desatar nuevos poderes—esto ha casi volteado la comprensión de los académicos y historiadores profesionales.\nTodos saben que este Guardián está destinado a agitar una nueva ola de turbulencia.\nLa pregunta es, ¿a dónde los llevará esta tormenta?"
+    Text = "<Title:Resumen>\nCada Guardián del Secreto tiene habilidades especiales únicas.\nSegún los archivos de Missaga, las habilidades conocidas de los Guardianes del Secreto incluyen lectura de memoria, compartición de emociones y percepción psicológica.\n\n<Title:Primer Guardián del Secreto>\nEl primer Guardián del Secreto es Alistair Owens.\nPara la mayoría, es solo una sombra en la historia, pero unos pocos saben que aún vigila en las profundidades de Missaga.\nNo puede caminar erguido, se dice que es un \"sacrificio necesario\" por Missaga.\nLa herramienta más rentable de Missaga: su estómago fue completamente removido, no necesita comer ni beber, ahorrando una gran cantidad en costos de alimentos.\n\n<Title:Nuevo Guardián del Secreto>\nEl nuevo Guardián del Secreto tiene habilidades únicas.\nPuede desencadenar percepciones a través de objetos, emociones o recuerdos, estimulando la Llave de Plata para liberar nuevos poderes, lo que casi ha revolucionado el conocimiento de académicos y historiadores.\nTodos saben que este Guardián del Secreto desatará una nueva tormenta.\nLa pregunta es, ¿hacia dónde los llevará esta tormenta?"
   },
   CollectionHall_49768_Title = {
-    Text = "Guardia y habilidad especiales"
+    Text = "Guardián y habilidades especiales"
   },
   CollectionHall_49964_Title = {
-    Text = "\"01 enigma del distrito este\""
+    Text = "01 Secreto oriental"
   },
   CollectionHall_49965_Title = {
-    Text = "\"06 estrellas retorcidas\""
+    Text = "06 estrellas retorcidas"
   },
   CollectionHall_49967_Title = {
-    Text = "\"04 donde reina el silencio\""
+    Text = "04 En el silencio"
   },
   CollectionHall_49991_Title = {
-    Text = "\"03 cuidado con los sabuesos\""
+    Text = "03 Cuidado con los perros"
   },
   CollectionHall_50001_Title = {
     Text = "05 ojo de tormenta"
   },
   CollectionHall_50159_Title = {
-    Text = "Muelle y barco de carga"
+    Text = "Muelle y carguero"
   },
   CollectionHall_50161_Title = {Text = "Elworth"},
-  CollectionHall_50178_Title = {Text = "Remouahe"},
-  CollectionHall_50182_Title = {Text = "Desierto"},
-  CollectionHall_50190_Title = {
-    Text = "Casa de trabajo"
-  },
-  CollectionHall_50202_Title = {Text = "Espejismo"},
+  CollectionHall_50178_Title = {Text = "Lemwashi"},
+  CollectionHall_50182_Title = {Text = "Salvaje"},
+  CollectionHall_50190_Title = {Text = "Asilo"},
+  CollectionHall_50202_Title = {Text = "Ilusión"},
   CollectionHall_50211_Title = {
-    Text = "Interior de Londinium"
+    Text = "Interior de Lentinién"
   },
   CollectionHall_50265_Title = {
     Text = "Museo de cera"
   },
   CollectionHall_50271_Title = {
-    Text = "Ciudad de centeno"
+    Text = "Pueblo de Lai"
   },
   CollectionHall_51019_Desc = {
-    Text = "<Title:Fecha de Fundación>\nAntes de la Gran Inundación\n\n<Title:Fondo>\nDesconocido\n\n<Title:Resumen>\nUn pueblo nómada que se fragmentó del Imperio Asirio.\nOcultos en medio de las severas tormentas del desierto de Lemwash, viven de una manera muy primitiva, comunicándose raramente con forasteros. El pueblo Aram adora al \"Árbol Madre de la Abundancia,\" dependiendo de sus extraordinarias habilidades reproductivas junto con el agua del río sagrado para mantener su población.\nDespués del \"Incidente Lemwash,\" el pueblo Aram desapareció sin dejar rastro, sin más noticias."
+    Text = "<Title:Fecha de fundación>\nAntes de la sedimentación\n\n<Title:Fundador>\nDesconocido\n\n<Title:Resumen>\nUn pueblo nómada que surgió de la fragmentación del imperio asirio.\nEscondidos en las tormentas severas del desierto de Lemwaishi, viven de manera primitiva y raramente se comunican con el exterior. Los aram creen en el \"árbol madre\" y dependen de su excepcional capacidad de reproducción junto con el agua del río sagrado para mantener su población.\nDespués de la \"Operación Lemwaishi\", el pueblo aram desapareció sin dejar rastro"
   },
   CollectionHall_51019_LockTip = {
-    Text = "Desbloquea después de completar el Capítulo 7 de la Operación \"Río de Deseo\""
+    Text = "Desbloquear capítulo 7 de la operación de investigación \"Río del deseo\""
   },
-  CollectionHall_51019_Title = {Text = "Aramitas"},
+  CollectionHall_51019_Title = {
+    Text = "Tribu de Arlan"
+  },
   CollectionHall_51038_Title = {
-    Text = "\"07 flujo del deseo\""
+    Text = "07 Río del deseo"
   },
   CollectionHall_51373_Title = {
     Text = "Objeto impredecible"
   },
   CollectionHall_51374_Desc = {
-    Text = "<Title:Perfil>\nProfesor en la Universidad de Mythag, activista social y noble.\nUna vez fue un playboy de alto nivel involucrado en crímenes inofensivos, famoso tanto en el inframundo como en la sociedad.\nSobrevivió a una masacre familiar a manos de cultistas. Desde entonces, solo él sabe lo que realmente ocurrió.\nPadre adoptivo de Ramona, pero permanece en silencio sobre sus orígenes.\nFracasó en todas las asignaturas en su juventud, pero más tarde se convirtió en profesor en la Universidad de Mythag.\nConocido por su estilo de vida extravagante, sin embargo, nunca han surgido rumores románticos sobre él.\nEn esencia, un hombre lleno de contradicciones."
+    Text = "<Title:Introducción>\nProfesor de la universidad Mitag, activista social, noble.\nFue un playboy derrochador que cometió algunos crímenes menores y tuvo fama tanto en el lado negro como en el blanco.\nMás tarde, su familia fue aniquilada por cultistas, convirtiéndose en el único sobreviviente. Solo él puede aclarar lo que ocurrió después.\nAunque es el padre adoptivo de Ramona, guarda silencio sobre el origen de ella.\nEn su juventud, no aprobó ninguna materia, pero se convirtió en profesor de Mitag.\nEs un hombre libertino, pero nunca tuvo rumores con ninguna mujer o hombre.\nEn resumen, es un tipo lleno de contradicciones"
   },
   CollectionHall_51374_LockTip = {
-    Text = "Se desbloquea tras completar el Prólogo"
+    Text = "Completa el prólogo para desbloquear"
   },
   CollectionHall_51374_Title = {Text = "Dexter"},
   CollectionHall_51375_Desc = {
-    Text = "<Title:Introducción>\nLa hija adoptiva de Dexter y la socia investigadora más confiable del personaje principal.\nHabiendo crecido mezclándose en varios departamentos de la academia, posee una comprensión considerable del D-fenómeno, los Despertadores y otros conocimientos relacionados.\n\nA una edad temprana, Ramona una vez anheló a sus \"padres biológicos\". Sin embargo, gracias al cuidado y amor de Dexter y sus maestros, hace mucho tiempo que considera la academia su verdadero hogar.\n\nCalma, racional y apropiadamente amable, no exhibe rastro de \"extrañeza\" — entre la ecléctica multitud de Mythag, su \"normalidad\" resalta distintivamente.\nAunque a menudo lleva una expresión fría, quienes la conocen bien entienden que es simplemente la fatiga de ser una \"genio.\""
+    Text = "<Title:Introducción>\nHija adoptiva de Dexter, la socia de investigación más confiable del protagonista.\nDesde pequeña se ha movido por las aulas de la academia, adquiriendo un considerable entendimiento sobre fenómenos de disolución, despertadores y otros conocimientos.\n\nA pesar de que en su niñez también anhelaba a sus \"padres biológicos\", bajo el cuidado y cariño de Dexter y sus maestros, ya considera la academia como su verdadero hogar.\n\nSu calma, racionalidad y bondad equilibrada hacen que no posea ninguna característica \"extraña\"; en comparación con los otros extraños de Mitag, su \"normalidad\" se destaca.\nAunque siempre tiene un rostro serio, quienes la conocen saben que es solo el cansancio de ser una \"genio\""
   },
   CollectionHall_51375_LockTip = {
-    Text = "Desbloquea después de despertar \"Ramona\""
+    Text = "Desbloqueado al despertar a \"Ramona\""
   },
   CollectionHall_51375_Title = {Text = "Ramona"},
   CollectionHall_51386_LockTip = {
@@ -3629,25 +3976,23 @@ Los muertos simplemente murieron.]]
     Text = "Se puede desbloquear en el capítulo 4-10"
   },
   CollectionHall_51395_Title = {
-    Text = "Sombra incomprensible"
+    Text = "Sombra desconocida"
   },
   CollectionHall_51396_LockTip = {
     Text = "Se puede desbloquear en el capítulo 7-18"
   },
   CollectionHall_51396_Title = {
-    Text = "Inobservado"
+    Text = "Cosa no presenciable"
   },
   CollectionHall_51397_LockTip = {
     Text = "Desbloquear en: capítulo 1-10"
   },
-  CollectionHall_51397_Title = {
-    Text = "Sin lugar a donde huir"
-  },
+  CollectionHall_51397_Title = {Text = "Sin escape"},
   CollectionHall_51398_LockTip = {
     Text = "Se puede desbloquear en: capítulo 1-11"
   },
   CollectionHall_51398_Title = {
-    Text = "Estímulo agudo"
+    Text = "Estimulación aguda"
   },
   CollectionHall_51399_LockTip = {
     Text = "Se puede desbloquear en: Capítulo 7-1"
@@ -3669,12 +4014,12 @@ Los muertos simplemente murieron.]]
     Text = "Se puede desbloquear en: capítulo 1-13"
   },
   CollectionHall_51402_Title = {
-    Text = "Himno de Acción de Gracias"
+    Text = "Himno de gratitud"
   },
   CollectionHall_51403_LockTip = {
     Text = "Desbloquear en: capítulo 1-9"
   },
-  CollectionHall_51403_Title = {Text = "Era Pasada"},
+  CollectionHall_51403_Title = {Text = "Pasado"},
   CollectionHall_51404_LockTip = {
     Text = "Se puede desbloquear en: capítulo 6-1"
   },
@@ -3688,12 +4033,12 @@ Los muertos simplemente murieron.]]
   CollectionHall_51406_LockTip = {
     Text = "Se puede desbloquear en: Capítulo 1-8"
   },
-  CollectionHall_51406_Title = {Text = "Mirón"},
+  CollectionHall_51406_Title = {Text = "Espiar"},
   CollectionHall_51407_LockTip = {
     Text = "Se puede desbloquear en: capítulo 4-2"
   },
   CollectionHall_51407_Title = {
-    Text = "Deseo de expresión"
+    Text = "Deseo de expresión desbordante"
   },
   CollectionHall_51408_LockTip = {
     Text = "Desbloquear en: capítulo 1-9"
@@ -3777,7 +4122,7 @@ Los muertos simplemente murieron.]]
     Text = "Se puede desbloquear en: capítulo 1-13"
   },
   CollectionHall_51422_Title = {
-    Text = "Límites del ego"
+    Text = "Límite del yo"
   },
   CollectionHall_51423_LockTip = {
     Text = "Se puede desbloquear en el Capítulo de las Estrellas 4-11"
@@ -3789,30 +4134,30 @@ Los muertos simplemente murieron.]]
     Text = "Se puede desbloquear en: capítulo 5-11"
   },
   CollectionHall_51424_Title = {
-    Text = "Libertad de conciencia"
+    Text = "Conciencia libre"
   },
   CollectionHall_51425_LockTip = {
     Text = "Desbloquear en: capítulo 1-10"
   },
   CollectionHall_51425_Title = {
-    Text = "Dissipación del sufrimiento"
+    Text = "Eliminación del sufrimiento"
   },
   CollectionHall_51426_LockTip = {
     Text = "Desbloquear en: Capítulo 3-9"
   },
   CollectionHall_51426_Title = {
-    Text = "Lamento de desafío"
+    Text = "El aullido de la desesperación"
   },
   CollectionHall_51427_LockTip = {
     Text = "Desbloquear en: Capítulo 1-5"
   },
   CollectionHall_51427_Title = {
-    Text = "Un rincón encantador"
+    Text = "Rincón adorable"
   },
   CollectionHall_51428_LockTip = {
     Text = "Se puede desbloquear en: capítulo 3-2"
   },
-  CollectionHall_51428_Title = {Text = "Pulso"},
+  CollectionHall_51428_Title = {Text = "Agitar"},
   CollectionHall_51429_LockTip = {
     Text = "Se puede desbloquear en: capítulo 6-2"
   },
@@ -3829,7 +4174,7 @@ Los muertos simplemente murieron.]]
     Text = "Se puede desbloquear en: capítulo 1-13"
   },
   CollectionHall_51431_Title = {
-    Text = "Ojo de behemoth"
+    Text = "Ojo del coloso"
   },
   CollectionHall_51432_LockTip = {
     Text = "Se puede desbloquear en el registro especial \"El color de la sangre\" – \"Our Faults\""
@@ -3869,13 +4214,13 @@ Los muertos simplemente murieron.]]
     Text = "Se puede desbloquear en: Capítulo 2-8"
   },
   CollectionHall_51438_Title = {
-    Text = "\"prisionero\""
+    Text = "\"Prisionero\""
   },
   CollectionHall_51439_LockTip = {
     Text = "Se puede desbloquear en: Capítulo 2-8"
   },
   CollectionHall_51439_Title = {
-    Text = "\"profundidades de la cueva\""
+    Text = "\"Profundidades de la cueva\""
   },
   CollectionHall_51440_LockTip = {
     Text = "Se puede desbloquear en: Capítulo de las Estrellas 3-1"
@@ -3963,7 +4308,7 @@ Los muertos simplemente murieron.]]
     Text = "Desbloquear en: capítulo 1-7"
   },
   CollectionHall_51454_Title = {
-    Text = "Llamada de plata"
+    Text = "Llamada plateada"
   },
   CollectionHall_51455_Desc = {
     Text = [[
@@ -4010,7 +4355,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Desbloqueable en la Operación de investigación"
   },
   CollectionHall_51460_Title = {
-    Text = "<WhiteQuality:Plano de Escape>"
+    Text = "<WhiteQuality:Plano de escape>"
   },
   CollectionHall_51461_Desc = {
     Text = "La memoria se congela en el tiempo pasado, enterrada en el fondo negro"
@@ -4172,7 +4517,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Desbloqueable en la Operación de investigación"
   },
   CollectionHall_51479_Title = {
-    Text = "<WhiteQuality:Analgésicos>"
+    Text = "<WhiteQuality:Analgésico>"
   },
   CollectionHall_51480_Desc = {
     Text = "Huesos exhibidos en la galería privada de un coleccionista.\nEl coleccionista estaba fascinado por su hermoso brillo, lo admiraba día y noche, hasta que murió y se convirtió en uno de ellos"
@@ -4190,7 +4535,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Desbloqueado en la operación de investigación"
   },
   CollectionHall_51481_Title = {
-    Text = "<WhiteQuality: Bolsa de Mano de Dama>"
+    Text = "<WhiteQuality:Bolso de dama>"
   },
   CollectionHall_51482_Desc = {
     Text = "No lo comas a menos que sea necesario"
@@ -4199,7 +4544,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Se puede desbloquear en la Operación de investigación"
   },
   CollectionHall_51482_Title = {
-    Text = "<WhiteQuality:Comida de Emergencia>"
+    Text = "<WhiteQuality:Comida de emergencia>"
   },
   CollectionHall_51483_Desc = {
     Text = "Luz oscilante, esperanza débil"
@@ -4397,7 +4742,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Desbloqueado en la Operación de investigación"
   },
   CollectionHall_51504_Title = {
-    Text = "<WhiteQuality:Ojo Prostético Refinado>"
+    Text = "<WhiteQuality:Ojo artificial>"
   },
   CollectionHall_51505_Desc = {
     Text = "Una vez fue una ofrenda"
@@ -4523,7 +4868,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Desbloqueado en la operación de investigación"
   },
   CollectionHall_51518_Title = {
-    Text = "<WhiteQuality:Antigua Ancla de Barco>"
+    Text = "<WhiteQuality:Ancla vieja>"
   },
   CollectionHall_51519_Desc = {
     Text = "Dos \"corazones\" juntos"
@@ -4634,7 +4979,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<WhiteQuality:Rito de primavera>"
   },
   CollectionHall_51531_Desc = {
-    Text = "¡Bienvenido al Circo de Maravillas de la Srta. Casiah! Ten cuidado, no toques los objetos mágicos. Si te muerden, podría ser malo.\nLa última vez que probó sangre, el resultado fue terrible.\n\nEl sombrero de copa guiñó como si estuviera listo para aparecer."
+    Text = "¡Bienvenido al circo de hadas de la señorita casiah! Tenga cuidado de no tocar los objetos mágicos. Si accidentalmente es mordido, será un desastre. \n Después de todo, la última vez que probó la sangre, las consecuencias fueron aterradoras. \n\n El sombrero de copa parpadeó, como si fuera a salir de su capullo en cualquier momento"
   },
   CollectionHall_51531_LockTip = {
     Text = "Desbloqueable en la Operación de investigación"
@@ -4721,7 +5066,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Se puede desbloquear en la operación de investigación"
   },
   CollectionHall_51540_Title = {
-    Text = "<RedQuality:Visión Inversa>"
+    Text = "<RedQuality:Observación inversa>"
   },
   CollectionHall_51541_Desc = {
     Text = "Una madre cariñosa, remendando las heridas del corazón"
@@ -4739,7 +5084,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Se puede desbloquear en la Operación de investigación"
   },
   CollectionHall_51542_Title = {
-    Text = "<OrangeQuality:Medalla de la Cámara de Comercio>"
+    Text = "<OrangeQuality:Medalla del gremio>"
   },
   CollectionHall_51543_Desc = {
     Text = "Alguien se quedó para siempre en ese verano"
@@ -4748,7 +5093,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Se puede desbloquear en la operación de investigación"
   },
   CollectionHall_51543_Title = {
-    Text = "<OrangeQuality: Bellos Recuerdos>"
+    Text = "<OrangeQuality:Recuerdos Felices>"
   },
   CollectionHall_51544_Desc = {
     Text = "Solo te guiará por el camino equivocado"
@@ -4820,7 +5165,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Se puede desbloquear en la operación de investigación"
   },
   CollectionHall_51551_Title = {
-    Text = "<OrangeQuality:La Belleza de la Pérdida>"
+    Text = "<OrangeQuality:Belleza perdida>"
   },
   CollectionHall_51552_Desc = {
     Text = "Debería ser solo un patrón de ágata común. Probablemente"
@@ -4946,7 +5291,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Desbloqueado en la operación de investigación"
   },
   CollectionHall_51565_Title = {
-    Text = "<OrangeQuality:Máquina Diferencial de Plata>"
+    Text = "<OrangeQuality:Diferencial Plateado>"
   },
   CollectionHall_51566_Desc = {
     Text = "El gemelo es un regalo de la antigüedad, una fábula dejada para el futuro"
@@ -5180,7 +5525,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Desbloqueado en la operación de investigación"
   },
   CollectionHall_51592_Title = {
-    Text = "<WhiteQuality:\"Homenaje a la Libertad\">"
+    Text = "<WhiteQuality:\"Por la Libertad\">"
   },
   CollectionHall_51593_Desc = {
     Text = "Ha transmitido innumerables secretos, ya sean voluntarios o forzados"
@@ -5315,13 +5660,13 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Sangre y arena"
   },
   CollectionHall_56259_Title = {
-    Text = "La caída de un gigante"
+    Text = "La caída del gigante"
   },
   CollectionHall_56260_Title = {
     Text = "Descendiente Pálido"
   },
   CollectionHall_56267_Title = {
-    Text = "El deseo de un caballero"
+    Text = "Deseo del caballero"
   },
   CollectionHall_56269_Title = {
     Text = "El color de la sangre"
@@ -5330,10 +5675,10 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Escultura como una canción"
   },
   CollectionHall_56276_Title = {
-    Text = "Núcleo torcido"
+    Text = "Núcleo Distorsionado"
   },
   CollectionHall_56279_Title = {
-    Text = "Eadem omnia"
+    Text = "Todo sigue como siempre"
   },
   CollectionHall_56285_Title = {
     Text = "Fisión Tranquila"
@@ -5342,7 +5687,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Sombra de la ciudad lluviosa"
   },
   CollectionHall_56290_Title = {
-    Text = "Un paso más cerca"
+    Text = "Un paso de distancia"
   },
   CollectionHall_56294_Title = {
     Text = "La magia de la historia"
@@ -5357,54 +5702,54 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Fiesta Ardiente"
   },
   CollectionHall_56359_LockTip = {
-    Text = "Desbloqueado tras completar la Operación Especial \"La Rosa Reside: Hogar\""
+    Text = "Desbloquea \"Refugio de Rosas: Hogar\" al completar Registro de Despacho"
   },
   CollectionHall_56359_Title = {
-    Text = "Un ramo para la primavera"
+    Text = "Ramo para la primavera"
   },
   CollectionHall_56369_Title = {
-    Text = "Mundo de poesía"
+    Text = "Mundo poético"
   },
   CollectionHall_57597_Desc = {
-    Text = "<Title:Introduction>\nEl actual obispo del distrito de Londinium y un Despertador despertado accidentalmente por el obispo anterior.\nUn devoto creyente en el Padre del Génesis, sigue las enseñanzas del Padre a lo largo de su vida, tratando todas las cosas en el mundo con bondad y compasión. Disfruta de una gran reputación entre las masas y es incluso llamado el \"Santo de Londinium\" por algunos seguidores.\nIrónicamente, fue este mismo amor y compasión por todas las cosas lo que le costó su vida humana.\nDurante su vida, también intentó curar la Disolución, sacrificando su Caro a la Tableta de Vida para aliviar el sufrimiento y prolongar las vidas de los \"pacientes\" dentro de la parroquia. Después de su muerte, la tableta desapareció—hasta que fue despertado nuevamente como un Despertador.\nSus ojos, cubiertos por tiras y vendajes, pueden ver la luz de las Almas. Al encontrar al Guardián, lo reconoció inmediatamente como el Mensajero Pálido predicho en la profecía del Padre, capaz de salvar a un mundo al borde de la oscuridad."
+    Text = "<Title:Introducción>\nActual obispo del distrito de Londinium, también despertador involuntario por un antiguo obispo.\nDevoto del Dios Padre Creativo, vive según las enseñanzas del Padre, mostrando amor y tolerancia hacia todas las cosas, gozando de una alta reputación entre los pueblos, e incluso algunos fieles lo llaman \"el santo de Londinium\".\nIrónicamente, este amor y compasión por todas las criaturas le costaron la vida cuando era humano.\nEn vida, también intentó curar la disolución, incluso sacrificando su carne para aliviar el sufrimiento de los \"pacientes\" en su diócesis, prolongando así sus vidas. Tras su muerte, la tableta desapareció sin dejar rastro, hasta que se despertó nuevamente como un despertador.\nSus ojos, ocultos tras vendas y vendas, pueden ver la luz del alma, así que cuando encontró al guardián, supo: el guardián era el pálido mensajero de la profecía del Dios Padre, capaz de salvar este mundo que se precipitaba hacia la oscuridad"
   },
   CollectionHall_57597_LockTip = {
-    Text = "Completa el registro de operación especial \"Color de Sangre\" para desbloquear"
+    Text = "Desbloquea \"Color de Sangre\" al completar Registro de Despacho"
   },
   CollectionHall_57597_Title = {Text = "Salvador"},
   CollectionHall_57598_Desc = {
-    Text = "<Title:Introducción>\nEl más joven soberano de la civilización prehistórica de Lemuria.\nUn prodigio desde su nacimiento, duerme más de 20 horas al día y permanece perpetuamente somnoliento cuando está despierto.\nDe vez en cuando, siente las inclinaciones de los dioses y sueña con fragmentos a través del tiempo, ganando respeto, miedo y, en última instancia, el trono.\nSin embargo, el joven rey es indiferente. Evita pasivamente las visiones divinas y las profecías.\n\nAl final, prevé la inevitable condena de Lemuria pero no sabe cómo alterarla, eligiendo el silencio en su lugar.\nEn el día en que la calamidad golpea, la desesperación envuelve al pueblo. Para cumplir con las esperanzas de sus súbditos, fabrica una profecía falsa.\nUna profecía sobre el rey inmortal y su regreso al mundo.\nEn última instancia, el viejo mundo es sumergido por inundaciones. A medida que el tiempo avanza, nuevos humanos florecen en la tierra, y los eventos prehistóricos se desvanecen en el olvido.\nNunca anticipó que su profecía descuidada sería interpretada sin fin.\nAl final, subestima el poder de la fe."
+    Text = "<Title:Introducción>\nEl más joven príncipe de la civilización prehistórica, Lemuria.\nDesde niño mostró un talento excepcional, durmiendo más de veinte horas al día, mostrando siempre somnolencia cuando estaba despierto.\nOcasionalmente puede sentir las preferencias de los dioses, soñando con fragmentos de varios tiempos y espacios, por lo que es adorado, temido y reverenciado como rey.\nEl joven rey no se preocupa. Simplemente evade pasivamente las revelaciones y profecías divinas.\n\nFinalmente previó el destino de la destrucción de Lemuria, pero no sabía cómo cambiarlo, y solo pudo mantenerse en silencio.\nHasta el día en que llegó la catástrofe, cuando la gente cayó en desesperación. Para responder a las expectativas de sus súbditos, fabricó una profecía falsa.\nAcerca de un rey inmortal y su retorno al mundo.\nAl final, el viejo mundo fue inundado. Con la nueva humanidad surgiendo nuevamente en la tierra, la historia prehistórica fue olvidada.\nQuizá tampoco él anticipó que su profecía, sin querer, sería interpretada continuamente.\nSubestimó el poder de la fe"
   },
   CollectionHall_57598_LockTip = {
-    Text = "Desbloquea después de despertar \"Tulu\""
+    Text = "Desbloqueado al despertar a \"Tulu\""
   },
   CollectionHall_57598_Title = {Text = "Tulu"},
   CollectionHall_57599_Desc = {
-    Text = "<Title:Introducción>\nUn mensajero alíen de la tribu Aran, que se llama a sí misma buscadora de sueños, llegó a Lemvashi.\nLiderando a su pueblo a vagar fuera del Muro de la Tormenta, en busca de una manera de revivir el Árbol Sagrado—el árbol madre.\nAfiliada a la Iglesia del Templo de la Luz. Nadie conoce sus verdaderas intenciones detrás de esa eterna sonrisa compasiva; quizás una pista se revelará a medida que avanza su viaje."
+    Text = "<Title:Introducción>\nEmbajadora extranjera del pueblo Yalan, que dice haber llegado a Lemwahai por la revelación de sueños.\nLiderando a su equipo, ha vagado durante mucho tiempo fuera del muro de tormenta, buscando la posibilidad de revivir el árbol sagrado del pueblo Yalan: el árbol madre.\nEn realidad, está bajo la jurisdicción de la iglesia de la luz del templo. Nadie conoce las verdaderas motivaciones que se esconden tras su sonrisa de compasión eterna. Quizás a medida que continúe el viaje, se pueda vislumbrar algo"
   },
   CollectionHall_57599_LockTip = {
-    Text = "Desbloquea después de completar el Capítulo 7 de la Operación \"Río de Deseo\""
+    Text = "Desbloquear capítulo 7 de la operación de investigación \"Río del deseo\""
   },
   CollectionHall_57599_Title = {Text = "Juliette"},
   CollectionHall_57600_Desc = {
-    Text = "Viviendo en la civilización prehistórica de Lemuria, toda su familia eran devotos practicantes espirituales.\nCultivó diligentemente su espíritu desde la infancia, y al crecer, cumplió su sueño al ingresar al Templo de la capital como sacerdote.\nAnhelaba un milagro, experiencias etéreas, pero nunca llegaron.\nCuando Tulu ascendió al trono, ella se convirtió en la Gran Sacerdotisa que servía a su lado.\nLa primera vez que vio al nuevo rey, sintió un mareo y una alegría abrumadores; comprendió al instante: él era la encarnación de lo divino que tanto había anhelado.\nSí. El sentido de su existencia era servir a este joven rey.\nIncluso cuando la inundación sumergió el continente y la civilización de Lemuria bajo el mar, ella nunca vaciló en esta creencia."
+    Text = "<Title:Introducción>\nViviendo en la civilización prehistórica de Lemuria, toda su familia eran devotos practicantes espirituales.\nCultivó diligentemente su espíritu desde la infancia, y al crecer, cumplió su sueño al ingresar al Templo de la capital como sacerdote.\nAnhelaba un milagro, experiencias etéreas, pero nunca llegaron.\nCuando Tulu ascendió al trono, ella se convirtió en la Gran Sacerdotisa que servía a su lado.\nLa primera vez que vio al nuevo rey, sintió un mareo y una alegría abrumadores; comprendió al instante: él era la encarnación de lo divino que tanto había anhelado.\nSí. El sentido de su existencia era servir a este joven rey.\nIncluso cuando la inundación sumergió el continente y la civilización de Lemuria bajo el mar, ella nunca vaciló en esta creencia."
   },
   CollectionHall_57600_LockTip = {
-    Text = "Completa \"Profanación\" en el paisaje onírico para desbloquear"
+    Text = "Desbloquear completando el paisaje onírico \"Profanación\""
   },
   CollectionHall_57600_Title = {Text = "Miryam"},
   CollectionHall_57601_Desc = {
-    Text = "Esparcir semillas a través de las fronteras entre dimensiones—y luego, por amor, renunciar al mismo imperativo reproductivo para el que su especie fue creada.\n\nSaya llegó a este universo por accidente, despertada de un Núcleo de plata descubierto por Tinct, un viajero entre las estrellas. Perdida y buscando, permaneció en un planeta desolado—hasta que encontró al Guardián de los Misaq. A través de la exploración y la conversación profunda, dos seres completamente diferentes llegaron a la misma respuesta sobre lo que significa el amor.\n\nLos recuerdos pueden difuminarse. Los recuerdos pueden desvanecerse. Pero el vínculo que una vez formó con quienes importan la encontrará de nuevo. En un mundo saturado de olvido, ella se aferra a su aflicción—esa que llama amor."
+    Text = "<Title:Introducción>\nEsparcir semillas a través de las fronteras entre dimensiones—y luego, por amor, renunciar al mismo imperativo reproductivo para el que su especie fue creada.\n\nSaya llegó a este universo por accidente, despertada de un Núcleo de plata descubierto por Tinct, un viajero entre las estrellas. Perdida y buscando, permaneció en un planeta desolado—hasta que encontró al Guardián de los Misaq. A través de la exploración y la conversación profunda, dos seres completamente diferentes llegaron a la misma respuesta sobre lo que significa el amor.\n\nLos recuerdos pueden difuminarse. Los recuerdos pueden desvanecerse. Pero el vínculo que una vez formó con quienes importan la encontrará de nuevo. En un mundo saturado de olvido, ella se aferra a su aflicción—esa que llama amor."
   },
   CollectionHall_57601_LockTip = {
     Text = "Se desbloquea tras despertar a \"Saya\""
   },
   CollectionHall_57601_Title = {Text = "Saya"},
   CollectionHall_57602_Desc = {
-    Text = "<Title:Introducción>\nEn la antigua leyenda, existen dos colosales bestias, que habitan en las profundidades del <Abyss> y al este de Edén.\nEstas dos bestias solo pueden encontrarse cuando el tiempo llegue a su fin, y serán ofrecidas como sacrificios a la Madre de la Vida, Tiamat, a cambio del ciclo de <Life>.\n\n<Lotan> es la \"bestia\" oculta tras la leyenda.\nElla es un producto natural del <Planet>; a diferencia de la leyenda, es tanto el agua del <Abyss> como el alma de Edén.\nElla encarna el poder puro del <Chaos>, un espíritu libre indomable y un orden indefinido.\nLa destrucción y el dominio son los poderes que le han sido otorgados por el mundo; dos instintos diametralmente opuestos chocan dentro de ella. Para equilibrar su poder, lo suficientemente fuerte como para desgarrarla, necesita liberar su <Desire> destructivo a través de la <Battle>.\n<Lotan> ha sido encomendada con el deber de guardar la historia por el <Planet>. Su \"trabajo\" es alinearse con la voluntad del <Planet>, limpiar y erradicar a aquellos que afectan el destino del <Planet>, pero tales personas aparecen solo una vez cada milenio.\nEn la interminable monotonía, esperando que su misión llegue, <Lotan> anhela la aparición de un oponente digno.\n\nCon este fin, una vez dirigió su mirada hacia ese joven príncipe, incluso invitando a la calamidad sobre sí misma.\nSin embargo, nada pudo disminuir su creciente espíritu de lucha; solo se intensificó con su despertar."
+    Text = "<Title:Introducción>\nEn antiguas leyendas, existen dos bestias gigantes, que se encuentran en el fondo del abismo y al este de Edén.\nEstas dos bestias solo se encuentran cuando el tiempo llega a su fin; serán ofrecidas como sacrificios a la madre de la vida, Tiamat, a cambio del ciclo de la vida.\n\nLotan es la \"bestia\" oculta tras la leyenda.\nEs un producto natural del planeta; a diferencia de la leyenda, es tanto el agua del abismo como el alma de Edén.\nEs una pura fuerza de caos, un espíritu libre y descontrolado, un orden indefinido.\nLa destrucción y la regla son los poderes que el mundo le ha otorgado, y estos dos instintos opuestos colisionan en su interior. Para equilibrar un poder capaz de desgarrarla, necesita liberar su deseo destructivo a través de la batalla.\nLotan fue confiada con la tarea de proteger la historia por el planeta. Su \"trabajo\" es seguir la voluntad del planeta, limpiando y poniendo fin a las influencias que afectan el destino del planeta, aunque tales personas son extremadamente raras. \nEn una espera interminable y aburrida por la misión, Lotan anhela que un oponente aparezca.\n\nPara ello, ha mirado hacia ese joven príncipe, incluso provocando su caída.\nSin embargo, nada deteriora su ardiente deseo de lucha; estos solo se vuelven más intensos con su resurgimiento"
   },
   CollectionHall_57602_LockTip = {
-    Text = "Desbloquear tras despertar \"Lotan\""
+    Text = "Desbloqueado después de despertar a \"Lotan\""
   },
   CollectionHall_57602_Title = {Text = "Lotan"},
   CollectionHall_57603_Desc = {
@@ -5415,28 +5760,28 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
   },
   CollectionHall_57603_Title = {Text = "Dulcinea"},
   CollectionHall_57604_Desc = {
-    Text = "<Title:Profile>\nUna vez fue un lord de una gran mansión.\nSe rumorea que cayó con un enorme meteorito en el Cañón Cambriano después de la disolución y destrucción de su mundo natal.\nExperto en manejo de ganado, adquisición de tierras y gestión de inversiones de riesgo.\nSiempre acompañado por un séquito de no-muertos.\nUno sirve como reposapiés, dos comobufones, y cuatro como conductores.\nIncluso el Papa se sentiría humillado por tal espectáculo."
+    Text = "<Title:Resumen>\nAntiguo señor de una finca.\nSe dice que, tras la destrucción de su planeta natal por la corrosión, cayó en el Valle de Cambrian en un enorme meteorito.\nExperto en gestión de ganado, adquisición de tierras e inversiones de riesgo.\nSiempre va acompañado de una multitud de sirvientes no muertos.\nUno como escabel, dos bardos para entretener, y cuatro cocheros...\nIncluso el Papa se avergonzaría de su modesta comitiva"
   },
   CollectionHall_57604_LockTip = {
-    Text = "Completa \"Banquete Ardiente\" en El Errante para desbloquear"
+    Text = "Desbloquear completando el errante \"Banquete ardiendo\""
   },
   CollectionHall_57604_Title = {Text = "Wanda"},
   CollectionHall_57605_Desc = {
-    Text = "La hermana de Tinct, nacida con un \"Talento\" peligroso que detuvo su crecimiento dentro del vientre que compartían.\nExiliada siendo una bebé por traer desgracia, sobrevivió solo gracias a los sacrificios de Tinct, quien recolectaba recursos de la clase alta y entregaba la mayor parte para el cuidado de Faint.\nCuando llegó el Desastre, Tinct consiguió su \"boleto\" de escape, pero en el momento de la partida, Faint protagonizó su primera rebelión:\nElla emergió del vientre, amenazando con drenar la energía vital de Todos a menos que Tinct tomara la salvación destinada a ella.\nAcosada por el autodesprecio debido a su naturaleza \"defectuosa\", se esconde en sótanos y rincones oscuros.\nIncluso su alimentación selectiva proviene de intentos infantiles de matarse de hambre: una carga menos para Tinct."
+    Text = "<Title:Introducción>\nLa hermana de Tinct, nacida con un peligroso \"Talento\" que atrofió su crecimiento dentro del vientre que compartían.\nExiliada de pequeña por traer la desgracia, sobrevivió únicamente gracias a los sacrificios de Tinct, quien rebuscaba recursos de la clase alta mientras destinaba la mayor parte al cuidado de Faint.\nCuando sobrevino el desastre, Tinct consiguió su \"billete\" de huida, pero en el momento de partir, Faint protagonizó su primera rebelión:\nSalió del vientre amenazando con drenar la energía vital de todos a menos que Tinct aceptara la salvación destinada a ella.\nAcosada por el autodesprecio debido a su naturaleza \"defectuosa\", se esconde en sótanos y rincones oscuros.\nIncluso su melindrería con la comida se debe a sus intentos de niñez de dejarse morir de hambre para ser una carga menos para Tinct."
   },
   CollectionHall_57605_LockTip = {
-    Text = "Desbloqueado después de despertar \"Desmayo\""
+    Text = "Desbloqueado después de despertar a \"Desmayo\""
   },
   CollectionHall_57605_Title = {Text = "Faint"},
   CollectionHall_57606_Desc = {
-    Text = "<Title:Resumen>\nKatygra es una huérfana nacida en una región desértica. Cuando aún era una joven, ya había acogido a muchos otros niños desafortunados de la zona.\nPara guiar a estos niños y ayudarlos a sobrevivir en el mundo, creó cuidadosamente una falsa fachada para protegerse del daño malintencionado.\nA los ojos de muchas personas, ella es la encarnación de la crueldad y la locura.\nEn cada conflicto, responde a sus enemigos con la más desenfrenada pasión y los métodos más crueles.\nCon el tiempo, incluso los niños pequeños de la zona saben que en el inmenso mar de arena existe una diosa de la muerte de color ámbar.\nEn un enfrentamiento contra N, perdió inevitablemente aquel juego, y con ello, lo perdió todo.\nPero ni siquiera N sabe que ella ya había sido observada por una entidad entre las estrellas.\nTras enfrentar su destino y morir, heredó tal como se lo prometió su poder y la misión que le fue asignada.\nDentro de ella reside una presencia estelar, y desde hace mucho tiempo podría haberse convertido en una de Ellas.\nSi el momento final es inevitable, Ella abandonará todo y regresará al cielo supremo, convirtiéndose en el puerto inicial y definitivo."
+    Text = "<Title:Introducción>\nKatie Gula es una huérfana nacida en una región desértica. Cuando aún era una doncella, ya había acogido a muchos niños locales que compartían destinos igualmente trágicos.\nPara liderar a estos niños en su lucha por la supervivencia, forjó meticulosamente una fachada para protegerlos de daños maliciosos.\nPara muchos, ella es la encarnación de la crueldad y la locura.\nEn cualquier conflicto, responde a quienes se atreven a plantarse ante su arma con la pasión más frenética y los medios más crueles.\nCon el tiempo, hasta los infantes balbuceantes de la región supieron que sobre el interminable mar de arena existe una segadora de color ámbar.\nEn un enfrentamiento con N, como era de esperar, perdió esa partida y, con ello, lo perdió todo.\nPero ni siquiera N sabía que llevaba mucho tiempo bajo la atenta mirada de un Primigenio de entre las estrellas.\nTras experimentar su muerte predestinada, heredó debidamente Su poder, así como la misión que Él le había encomendado.\nEn su interior reside un ser de entre las Estrellas; desde hace mucho tiempo ha sido capaz de convertirse en uno de Ellos.\nCuando ese momento final llegue de manera inevitable, lo dejará todo atrás y regresará una vez más a lo más alto de los cielos, convirtiéndose en el primer y último santuario."
   },
   CollectionHall_57606_LockTip = {
     Text = "Desbloquear completando el errante \"Día eterno\""
   },
   CollectionHall_57606_Title = {Text = "Katie Gula"},
   CollectionHall_57607_Desc = {
-    Text = "<Title:Resumen>\nFusión·muñeca fue originalmente el orgullo de Missaga e incluso de la ciencia humana. Durante su larga lucha contra la corrosión, ella comprendió que mientras la corrosión deshacía el cuerpo, también revelaba el camino hacia la verdad.\nAl entrar accidentalmente en contacto con una antigua losa de piedra inscrita con misteriosas palabras, decidió emprender este camino oscuro y sin límites, renunciando a cambiar su cuerpo de muñeca para prolongar su vida y permitiendo que la corrosión侵蚀ara su tanque cerebral.\nFinalmente logró su deseo, descubriendo la esencia de la corrosión, pero también se dirigió irremediablemente hacia la destrucción y la nada.\nCuando aquella fe y racionalidad que habían guiado a todos como una luz brillante desaparecieron, Fusión·muñeca comenzó a actuar destructivamente lejos de las miradas de profesores y estudiantes, \"ayudando\" a causar varios incidentes mortales antes de ser descubierta por Missaga, quien entonces aplicó el nivel más alto de vigilancia y represión sobre ella.\nPero detrás de la muñeca desmoronada, el alma del genio parece seguir resonando remotamente con lugares aún más profundos y oscuros detrás del mundo.\n\n."
+    Text = "<Title:Resumen>\nDoll: Infierno fue originalmente el orgullo de Misaq e incluso de la ciencia humana. Durante su larga lucha contra la corrosión, ella comprendió que mientras el Phenómeno de erosión deshacía el cuerpo, también revelaba el camino hacia la verdad.\nAl entrar accidentalmente en contacto con una antigua tablilla inscrita con misteriosas palabras, decidió emprender este camino oscuro y sin límites, renunciando a cambiar su cuerpo de muñeca para prolongar su vida y permitiendo que la corrosión erosionara su tanque cerebral.\nFinalmente logró su deseo, descubriendo la esencia de la corrosión, pero también se dirigió irremediablemente hacia la destrucción y la nada.\nCuando aquella fe y racionalidad que habían guiado a todos como una luz brillante desaparecieron, Doll: Infierno comenzó a actuar destructivamente lejos de las miradas de profesores y estudiantes, \"ayudando\" a causar varios incidentes mortales antes de ser descubierta por Misaq, quien entonces aplicó el nivel más alto de vigilancia y represión sobre ella.\nPero detrás de la muñeca desmoronada, el alma del genio parece seguir resonando remotamente con lugares aún más profundos y oscuros detrás del mundo."
   },
   CollectionHall_57607_LockTip = {
     Text = "Desbloqueado tras despertar al\"Fusión·muñeca\""
@@ -5445,71 +5790,71 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Doll: Infierno"
   },
   CollectionHall_57608_Desc = {
-    Text = "<Title:Introducción>\nNacida de orígenes humildes, una cantautora codiciada debido a su belleza, apenas sobreviviendo entre la alta sociedad.\n\nDurante la calamidad, aseguró el único \"boleto\" para escapar a través de una mezcla de compasión y favores.\n\nTodos asumieron que este lugar le pertenecía, sin embargo, ella secretamente se decidió a ayudar a su hermana Desmayo a embarcarse en el barco.\n\nSin embargo, en el último momento, su hermana utilizó su poder para amenazarla, atándola a su asiento y enviándola lejos de la estrella estéril.\n\n\nDespués de despertar inesperadamente, Tintura es atormentada por una culpa infinita, creyendo que su hermana no ha perecido o ha sido revivida de alguna forma como ella misma.\n\nDesde entonces, no ha escatimado esfuerzos en buscar la ubicación de su hermana, sin importar el costo."
+    Text = "<Title:Introducción>\nProcedente de una familia humilde, una cantante que tuvo cierta popularidad por su belleza, apenas se las arregló para mezclarse entre la alta sociedad.\n\nDurante la calamidad, gracias a cierta compasión y favores, obtuvo su única \"billete de salida\".\n\nTodos asumían que este privilegio le pertenecía, pero en secreto ella decidió llevar a su hermana, Fein't, a bordo.\n\nSin embargo, en el último momento, su hermana, al salir de su cuna, la amenazó usando su poder, atándola a su asiento y la llevó lejos del planeta desolado.\n\n\nTras ser despertada accidentalmente, Tintura fue consumida por un profundo remordimiento. Creía que su hermana no había muerto, o que de alguna forma había renacido como ella.\n\nDesde entonces, buscó incansablemente el paradero de su hermana, dispuesta a hacer lo que fuera necesario"
   },
   CollectionHall_57608_LockTip = {
-    Text = "Desbloquea después de despertar \"Tintura\""
+    Text = "Desbloqueado tras despertar a\"tintura\""
   },
   CollectionHall_57608_Title = {Text = "Tinct"},
   CollectionHall_57609_Desc = {
-    Text = "<Title:Introducción>\nUna genio académica conocida como \"El Cerebro de Mitag\", una de las consultoras externas de Mitag.\nEntró a Mitag a la edad de 14 años y presidió las mejoras en el dispositivo de soporte vital de Alistair.\nMientras estaba fuera un día, contrajo disolución y falleció con calma después de escribir un procedimiento de despertar detallado de ochenta páginas.\nDespués de su muerte, sus compañeros siguieron las instrucciones, colocando su Plata en el dispositivo de despertar, creando el \"Despertador de Muñecas\".\nAl despertar, se vistió con calma, entró al laboratorio con calma y continuó la investigación que había dejado atrás con calma.\n¡Ah! Así es como es el mundo de una genio: monótono y mundano."
+    Text = "<Title:Introducción>\nLa genial académica conocida como \"el cerebro de Mitag\", una de las asesoras externas de Mitag.\nIngresó a Mitag a los 14 años, y presidió las mejoras del dispositivo bioquímico de Alistair.\nDurante una salida, contrajo disolución; después de escribir un documento de 80 páginas sobre los pasos de despertar, falleció en calma.\nDespués de su muerte, sus compañeros siguieron las instrucciones, lanzando su núcleo de plata en el dispositivo de despertar, creando el \"despertador Doll\".\nAl ser despertada, se levantó, se vestió, entró al laboratorio y continuó la investigación que había dejado pendiente con total calma. \n¡Ah! Así es el mundo de los genios, aburrido y monótono"
   },
   CollectionHall_57609_LockTip = {
-    Text = "Desbloquea tras despertar a \"Muñeca\""
+    Text = "Desbloqueado tras despertar a\"muñeca\""
   },
   CollectionHall_57609_Title = {Text = "Doll"},
   CollectionHall_57610_Desc = {
-    Text = "<Title:Introducción>\nUn espíritu alienígena de un planeta disuelto, poseyendo el cuerpo de una chica que falleció recientemente para escapar del destino que les ocurrió a sus padres.\nSin embargo, pronto aparecieron síntomas de corrosión en este cuerpo humano, atrapando su espíritu dentro y evitando una mayor fuga.\nAbrumada por el miedo a la corrosión, contactó a la Universidad Mythag, solicitando ser transformada en un Despertador, ofreciendo el conocimiento y la tecnología de su raza como compensación.\nComo Despertador, realiza investigaciones sobre mecánica, electricidad y el espíritu en la universidad. Debido a su intenso miedo a la corrosión, evita estudiarla e incluso teme a la oscuridad debido a traumas psicológicos, incapaz de dormir, viviendo cada día en sensibilidad y nerviosismo."
+    Text = "<Title:Introducción>\nEntidad espiritual de una raza extraterrestre que escapó de un planeta consumido por la disolución, ocupando el cuerpo de una joven recién fallecida, evitando así el mismo destino que sus padres.\nLa buena fortuna no duró, y tras la aparición de síntomas de disolución en su cuerpo humano, su espíritu también fue fijado en el interior, incapaz de escapar nuevamente.\nSumida en el miedo a la infección por disolución y en un colapso mental, contactó activamente a Mitag, solicitando ser convertida en un despertador y ofreciendo el conocimiento de su raza como recompensa.\nConvertida en despertador, realizó investigaciones relacionadas con mecánica, electricidad y espiritualidad en la academia, pero debido a su intenso miedo a la disolución no pudo estudiar este fenómeno, e incluso por el trauma psicológico, le temía a la oscuridad y no podía dormir, viviendo cada día en un estado de sensibilidad y nerviosismo"
   },
   CollectionHall_57610_LockTip = {
-    Text = "Desbloquea después de despertar \"Bígaro\""
+    Text = "Desbloqueado tras despertar a\"bígaro\""
   },
   CollectionHall_57610_Title = {Text = "Winkle"},
   CollectionHall_57611_Desc = {
-    Text = "<Title:Introduction>\nUn cuerpo espiritual del plano mental, que una vez flotó solo en un vasto y vacío océano gris, siguió a viajeros espirituales ocasionales hacia la Tierra, experimentando sus deseos y coleccionando sus cabezas en el océano, absorbiendo su sabiduría y emociones.\nDespertada hace más de 1.600 años, poseyó al Despertador y le cortó la cabeza. Debido a su naturaleza de absorber poder espiritual, continuó recolectando cabezas en exceso por diversión, mucho más allá de lo necesario. Hasta que conoció al verdadero Guardian de la Tienda, quien la sometió y formó un contrato de intercambio. Luego, sirvió como asistente del Guardian de la Tienda hasta el final de la vida del Guardian.\nHabiendo formado una verdadera amistad con el Guardian de la Tienda, el monstruo llegó a comprender su verdadero deseo. Cortó la cabeza del Guardian, heredando su apariencia y tienda. A partir de entonces, dejó de cazar cabezas al azar y comenzó a intercambiar tareas ocultas por cabezas mientras aliviaba su soledad a través de interacciones con los clientes.\nSu deseo actual es proteger la tienda y la ciudad apreciadas por el Guardian de la Tienda."
+    Text = "<Title:Introducción>\nUn cuerpo espiritual nacido en el plano espiritual, originalmente flotaba solo en un vasto y vacío océano gris, siguiendo a viajeros espirituales ocasionales a la Tierra para experimentar diferentes deseos, y cortando sus cabezas para recolectarlas en el océano, absorbiendo su sabiduría y emociones.\nDespertado hace más de mil seiscientos años, poseyó al despertador y le cortó la cabeza; debido a su habilidad para absorber poder espiritual, aún mantiene su existencia recolectando cabezas y para su recreación cazó muchas más de las necesarias. Hasta que se encontró con un verdadero propietario, fue sometido y acordó un intercambio, convirtiéndose en asistente y siguiendo al propietario hasta su muerte.\nEl monstruo que había forjado una verdadera amistad con el propietario entendió su verdadero anhelo, cortó la cabeza del propietario, y heredó su apariencia y tienda. Desde entonces, dejó de cazar cabezas al azar y optó por resolver encargos de ocultismo a cambio de cabezas mediante un intercambio en la tienda, y al comunicarse con los clientes aliviaba la soledad de la pérdida del propietario.\nSu deseo actual es proteger la tienda y la ciudad amada por el propietario"
   },
   CollectionHall_57611_LockTip = {
-    Text = "Completa el registro de operación especial \"Sombras de la Ciudad de Lluvia\" para desbloquear"
+    Text = "Desbloquea \"Sombra de la Lluvia\" al completar Registro de Despacho"
   },
   CollectionHall_57611_Title = {Text = "Daffodil"},
   CollectionHall_57612_Desc = {
-    Text = "<Title:Introducción>\nEn la vida, ella era una maga que viajaba por el mundo.\nCreciendo en un circo, su vida estaba llena de muchos \"marginados\": ladrones, fugitivos, niños abandonados, personas con discapacidades y aquellos con deformidades...\nCasiah también era un \"marginado\": no podía percibir emociones, ni podía generarlas espontáneamente.\nUn genio absoluto de la actuación, siempre recibía aplausos del público.\nIncluso más tarde, cuando se encontró con @2 y se convirtió en víctima de herejía, seguía realizando magia como lo hacía en vida, invitando al público a un \"país de maravillas mágico\".\nCuriosamente, cada miembro de la audiencia sentía que \"faltaba algo\" después del espectáculo de magia, lo que conducía a una vida cada vez más monótona.\nEstaban confundidos, insensibles e incluso suicidas.\n¿Y qué pasa con nuestra dama maga? Se oculta tras el telón, deleitándose alegremente con las dulces \"recompensas\" que ha ganado.\nLas elaboradas actuaciones eran costosas; ella simplemente aseguraba un desarrollo sostenible."
+    Text = "<Title:Introducción>\nEn vida, fue un mago que recorría el mundo.\nCreció en un circo, rodeada de \"excepcionales\", ladrones, fugitivos, huérfanos, discapacitados, deformes...\nCasiah también es una \"excepcional\": no puede sentir emociones ni generarlas de manera espontánea.\nEs una genuina prodigio del espectáculo, siempre ganando ovaciones del público.\nIncluso después de convertirse en una víctima de los herejes, continúa actuando como antes, invitando a la audiencia a un \"mundo mágico\".\nCuriosamente, cada espectador, al finalizar el espectáculo, sentía que \"faltaba algo\", y la vida se volvía aún más monótona.\nSe sentían confundidos, embotados, e incluso se suicidaron.\n¿Y nuestra señorita mago? Se escondía detrás del telón, disfrutando de su dulce \"recompensa\" cosechada.\nEl espectáculo magnífico costaba mucho, lo hacía solo por desarrollo sostenible"
   },
   CollectionHall_57612_LockTip = {
-    Text = "Desbloquea tras despertar a \"Casiah\""
+    Text = "Desbloqueado tras despertar a\"casiah\""
   },
   CollectionHall_57612_Title = {Text = "Casiah"},
   CollectionHall_57613_Desc = {
     Text = "<Title:Resumen>\nUn individuo misterioso que cruzó accidentalmente la barrera entre líneas de mundo, y también es otra posibilidad de Ramona.\nDurante \"ese evento\", para proteger la seguridad del Guardián, tuvo que permitir que la fuerza del Despertado controlara su cuerpo.\n\nTras finalizar el evento, @2 no desapareció por completo de Ramona.\nLa conciencia de @2 permaneció dentro de su cuerpo, ocupando gradualmente el espacio de su propia conciencia.\nPor ello, ella se encuentra en una lucha y agonía interminable.\n\nComo no quiere preocupar a los demás, finge que todo está bien,\ny cuida meticulosamente su cabello y su vida diaria.\nOcasionalmente su conciencia se pierde, mostrando un estado de vacío,\ne incluso habla con un tono diferente.\nNo debes preocuparte por eso. Aunque provenga de otro lugar, todo lo que hace es por la paz del Guardián y de este mundo.\n\n."
   },
   CollectionHall_57613_LockTip = {
-    Text = "Completa \"Un Paso Más Cerca\" en El Errante para desbloquear"
+    Text = "Desbloquear completando el errante \"Un paso más cerca\""
   },
   CollectionHall_57613_Title = {
     Text = "Ramona: Bucle"
   },
   CollectionHall_57614_Desc = {
-    Text = "<Title:Introducción>\nElla nació en la tierra de la poesía y las rosas, un espíritu de poesía.\nEl espíritu vaga a través de sueños tejidos por palabras, alegrándose con cada rayo del sol en flor y llorando por cada flor marchita.\nElla reflexiona, llora, anhela la compañía de otro alma.\n\nMás tarde, en un patio en flor, un joven jardinero colocó una rosa frente a ella.\nCon una sonrisa tímida, aceptó suavemente la flor.\n\"Finalmente, ya no estoy sola.\"\nEsto es lo que ella creyó firmemente en ese momento."
+    Text = "<Title:Resumen>\nNacida en la tierra de poesía y rosas, es un espíritu de la poesía.\nEl espíritu se deleita en sueños tejidos por palabras, alegrándose con cada rayo de sol y llorando con cada flor marchita.\nMedita, se entristece y anhela la compañía de otra alma.\n\nLuego, en un jardín floreciente, un joven jardinero le ofreció una rosa.\nElla sonrió tímidamente y aceptó la flor.\n\"Finalmente no estoy sola.\"\nEn ese momento, lo creyó firmemente"
   },
   CollectionHall_57614_LockTip = {
-    Text = "Completa el registro de operación especial \"Morada de la Rosa\" para desbloquear"
+    Text = "Desbloquea \"Refugio de Rosas\" al completar Registro de Despacho"
   },
   CollectionHall_57614_Title = {Text = "Horla"},
   CollectionHall_57615_Desc = {
-    Text = "<Title:Sinopsis>\nLa única reina del pueblo Aran desde tiempos antiguos.\nDe niña, fue criada como la mensajera del árbol para entregar los mandatos del rey. Después de su primera rebelión, fue arrojada al río sagrado como sacrificio, pero despertó con la voluntad del árbol.\nSu sangre se fusionó con la savia del árbol, y sus venas se entrelazaron con sus raíces. Se convirtió en una con el Árbol Madre, y el Árbol Madre se convirtió en uno con ella.\nSin embargo, el poder de la disolución manchó la línea de sangre Aran. Ella usó su cuerpo voluntariamente para proteger al Árbol Madre de la corrupción, esperando preservar un resplandor de esperanza para la supervivencia del pueblo Aran.\nHoy, con el pueblo Aran perdido en los anales de la historia, solo el colosal pero colapsado Árbol Madre permanece como testigo de su historia."
+    Text = "<Title:Introducción>\nLa única reina de la raza Aran desde tiempos antiguos.\nDe niña, fue considerada la mensajera del árbol, transmitiendo los mandatos al rey. Después de su primera rebelión, fue vista como sacrificio y arrojada al río sagrado de los Aran, pero despertó la voluntad del árbol.\nSu carne se fusionó con la leche del árbol, y su linaje fluye en las raíces del árbol. Ella es el árbol madre, y el árbol madre es ella.\nSin embargo, el poder de disolución contaminó el linaje de los Aran; ella voluntariamente usó su cuerpo para soportar la contaminación del árbol madre, buscando una chispa de vida para su pueblo.\nHoy, mientras el pueblo Aran ha desaparecido en el largo río de la historia, solo el árbol madre, que creció y luego colapsó, atestigua la historia relacionada con ella"
   },
   CollectionHall_57615_LockTip = {
-    Text = "Desbloquea después de despertar \"Thais\""
+    Text = "Desbloqueado tras despertar a\"thais\""
   },
   CollectionHall_57615_Title = {Text = "Thais"},
   CollectionHall_57616_Title = {
     Text = "Entre las estrellas"
   },
   CollectionHall_57617_Desc = {
-    Text = "<Title:Perfil>\nProfesor de psicología en la Universidad de Mythag, responsable de la asesoría psicológica de los investigadores.\nGentil y amable, ampliamente querido por profesores y estudiantes, aunque temido por algunos miembros de Mythag.\nSin mencionar esos misteriosos tés rojos—nadie la ha visto nunca sin una sonrisa, y eso por sí solo es lo suficientemente inquietante."
+    Text = "<Title:Introducción>\nEl profesor de psicología de la universidad Mitag, encargado de la asesoría psicológica para los investigadores.\nEs amable y querido por alumnos y profesores, aunque algunos miembros de Mitag le temen mucho.\nSin mencionar el té rojo de ingrediente desconocido — nadie ha visto su rostro sin una sonrisa, lo cual es suficiente para poner los pelos de punta"
   },
   CollectionHall_57617_LockTip = {
-    Text = "Se desbloquea tras completar el Prólogo"
+    Text = "Completa el prólogo para desbloquear"
   },
   CollectionHall_57617_Title = {Text = "Silvia"},
   CollectionHall_57618_Title = {Text = "Tonto"},
@@ -5519,368 +5864,370 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
   },
   CollectionHall_57620_Title = {Text = "Extranjero"},
   CollectionHall_57621_Desc = {
-    Text = "<Title:Introducción>\nUna investigadora senior de Mitag, reverenciada como \"Senpai\" por los Guardianes.\nDebido a ciertas razones indecibles, una vez tuvo miedo de salir, estudiando en el campus mientras también servía como miembro del grupo de inteligencia.\nDespués de la muerte de su amigo, cambió su enfoque anterior y fue a la primera línea para \"hacer lo que él solía hacer\" en tributo a su amigo fallecido.\nLlevando una llave de plata rota, lucha por preservar esos recuerdos cada vez más desvanecidos."
+    Text = "<Title:Resumen>\nInvestigador veterano de Missaga, respetado como \"senpai\" por los Guardianes del Secreto.\nSolía temer salir por razones inexplicables, combinando sus estudios con el trabajo en el grupo de inteligencia.\nTras la muerte de un amigo, cambió su enfoque y se unió al frente para honrar su memoria.\nLleva una llave de plata rota, aferrándose a recuerdos que se desvanecen"
   },
   CollectionHall_57621_LockTip = {
-    Text = "Se desbloquea tras completar el Prólogo"
+    Text = "Completa el prólogo para desbloquear"
   },
   CollectionHall_57621_Title = {Text = "William"},
   CollectionHall_57622_Desc = {
-    Text = "<Title:Introducción>\nEl jardinero de la Cité y amigo de la infancia de Horla.\nDurante los momentos más desesperados de Horla, Colette le trajo una alegría inolvidable con un jardín.\nCuando el talento de Horla comenzó a florecer, Colette le quitó su riqueza, fama y vida en un incendio.\nColaboró con Herbert para crear un mundo poético usando los poemas de Horla. Quizás en memoria, quizás para control. Nadie lo sabe.\nColette siempre afirmaba que en esos hermosos versos, solo comprendía el deseo.\nLe trajo dolor. Le dio orgullo."
+    Text = "<Title:Introducción>\nEl jardinero de Cité, amigo de la infancia de Horla.\nEn el momento más vulnerable de Horla, Colete le trajo momentos de alegría inolvidables con un jardín.\nCuando el talento de Horla empezó a florecer, Colete le quitó su riqueza, fama y vida con un gran incendio.\nJunto a Herbert, creó el mundo poético a partir de la colección de poemas de Horla. Quizás en recuerdo, quizás en control. Nadie lo sabe.\nColete siempre afirmó que lo único que entendía en esos hermosos versos era el deseo.\nSufrió por ello. Se sintió orgullosa de ello"
   },
   CollectionHall_57622_LockTip = {
-    Text = "Completa el registro de operación especial \"Morada de la Rosa\" para desbloquear"
+    Text = "Desbloquea \"Refugio de Rosas\" al completar Registro de Despacho"
   },
   CollectionHall_57622_Title = {Text = "Colette"},
   CollectionHall_57623_Desc = {
-    Text = "<Title:Introducción>\nMiryam se encontró con dos Deborahs: una era una sacerdotisa de Lemuria, y la otra era una sirvienta de la familia Ohn. Ambas eran sus queridas amigas.\nSeparadas por miles de años, estas dos personas diferentes compartían el mismo nombre, la misma apariencia y la misma bondad. Esta rara coincidencia era un augurio divino para Miryam.\nElla presenció sus destinos: una se ahogó junto con Lemuria, mientras que la otra fue sacrificada por sus propias manos.\nEn la gran narrativa del Reino Divino, las historias de Deborah son solo dos breves y trágicas notas al pie."
+    Text = "<Title:Introducción>\nMiria había encontrado a dos Deboras: una es la sacerdotisa de Lemuria, la otra es sirviente de la familia Aurn. Una fue su mejor amiga, la otra también fue su mejor amiga.\nA más de diez mil años de distancia, en dos eras diferentes, con el mismo nombre, la misma apariencia y la misma bondad. Es una rara coincidencia y un presagio sagrado para Miria.\nMiria fue testigo del destino de las dos Deborah: una se hundió con Lemuria en el océano y la otra fue sacrificada por sus propias manos, desollándose viva.\nEn esta grandiosa narrativa sobre el reino de Dios, la historia de Deborah es solo dos breves y rojas anotaciones"
   },
   CollectionHall_57623_LockTip = {
-    Text = "Completa \"Profanación\" en el paisaje onírico para desbloquear"
+    Text = "Desbloquear completando el paisaje onírico \"Profanación\""
   },
   CollectionHall_57623_Title = {Text = "Deborah"},
   CollectionHall_57624_Desc = {
-    Text = "<Title:Introducción>\nEl mejor corredor de información de la Universidad Mythag, miembro de la sociedad de misterio de la escuela.\nInigualable en habilidades de recopilación y minería de información, conocida en todo Londinium.\nOriginaria de la República Aglow, problemas familiares la llevaron a Londinium, y logró inscribirse en la Universidad Mythag utilizando los secretos que poseía.\nNo te dejes engañar por su sonrisa alegre: su comprensión de Mythag es mucho más profunda de lo que la mayoría de la gente se da cuenta."
+    Text = "<Title:Introducción>\nEl primer intermediario de información de la universidad Mitag, miembro de la asociación de inferencias.\nPosee habilidades incomparables de recolección y excavación de información, y es algo conocido en toda Londinium.\nOriginalmente de la República de Aglo, llegó a Londinium debido a cambios familiares y logró ingresar a la universidad gracias a secretos de Mitag que posee.\nNo te dejes engañar por su sonrisa franca; su conocimiento de Mitag es mucho más profundo de lo que la gente común cree"
   },
   CollectionHall_57624_LockTip = {
-    Text = "Desbloquear después de completar Operación Capítulo 1 \"Secreto del Este\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 1 \"secreto oriental\""
   },
   CollectionHall_57624_Title = {Text = "Hannah"},
   CollectionHall_57625_Desc = {
-    Text = "<Title:Introducción>\nUna ex investigadora de la Fundación Verde y directora del Hospital Lai.\nTras la muerte de su esposo e hija, buscó incansablemente una forma de resucitar a su hija.\nDurante esta ardua búsqueda, olvidó el rostro de su hija y el amor y la calidez que una vez la impulsaron hacia adelante.\nSolo el dolor permanecía en su memoria."
+    Text = "<Title:Introducción>\nEx-investigadora de la Fundación Green, directora del Sanatorio Rai.\nDespués de la muerte de su esposo e hija, ha estado buscando un método para revivir a su hija.\nEn el largo proceso de búsqueda, olvidó la apariencia de su hija y también olvidó el amor y la calidez que la sostenían mientras avanzaba con dificultad.\nSolo recuerda el dolor en sí."
   },
   CollectionHall_57625_LockTip = {
-    Text = "Desbloquea después de completar el Capítulo 4 de la Operación \"En Silencio\""
+    Text = "Desbloquear capítulo 4 de la operación de investigación \"En el silencio\""
   },
   CollectionHall_57625_Title = {Text = "Francis"},
   CollectionHall_57626_Desc = {
     Text = "<Title:Resumen>\nCapitán del Sona-Nyl.\nSu tierra natal desapareció debido a la erosión, olvidada por todos excepto por él. Por eso la gente lo llamaba loco.\nEl pequeño pueblo costero, sus seres queridos, sus hermanos... todos eran parte del pasado que el loco desesperadamente intentaba recuperar.\nHizo un trato con Miriam: transportaría las mercancías que ella necesitaba, y a cambio, ella lo ayudaría a despertar un recuerdo dormido desde hace mucho tiempo.\nAsí, vio a la joven rodeada por la brisa fresca y las aves blancas.\n\n\"Mi nombre es Celeste. Mientras tú aún me necesites, yo estaré aquí.\"\nElla era la huella de su tierra perdida, el cuento de hadas que escuchó de ancianos en su niñez.\n\nResulta que aquel pasado que tanto añoraba, realmente existió.\n\n."
   },
   CollectionHall_57626_LockTip = {
-    Text = "Desbloquear después de completar Operación Capítulo 6 \"Estrellas Torcidas\""
+    Text = "Desbloquear capítulo 6 de la operación de investigación \"Estrellas retorcidas\""
   },
   CollectionHall_57626_Title = {Text = "Elton"},
   CollectionHall_57627_Desc = {
     Text = "<Title:Descripción>\nUna administradora del Santuario del Gran Santo Padre Dios, encargada de asistir al obispo y al clero en la gestión diaria del santuario.\nTras la muerte de su padre, su hermana, una mujer muy capaz, tomó las riendas de la familia y se convirtió en una comerciante bastante conocida. Todo parecía ir bien y sin contratiempos... hasta que llegó la trampa cuidadosamente planeada.\nDe la noche a la mañana, las tres mujeres quedaron sin nada. Pero eso no importaba, el obispo de Lendiniun le tendió una mano, y mientras tuviera a su familia a su lado, no le temía a ninguna dificultad.\nPero luego su hermana murió.\nSu madre, abatida por el dolor, falleció poco después.\nMientras tanto, el desvergonzado impostor que ocupaba su casa familiar celebraba fiestas y reuniones artísticas, deleitándose en placeres.\nConfusión, ira, incredulidad... una multitud de emociones se agolpaban en su pecho, transformándose en un odio que amenazaba con reducirla a cenizas. Pero no debería sentirse así, le había dicho el obispo: los que se aferran al pasado nunca podrán avanzar, solo el perdón puede liberarlos.\nElla no podía hacerlo.\n\"No te fuerces a tolerarlo\", le susurró con dulzura aquella mujer que se presentó como la Dama de la Lámpara, \"perdonar es consentir. Los justos deben ser reconocidos como buenos, y los malvados... los malvados deben recibir el castigo que merecen.\"\nEntonces tomó el espejo que le ofrecía y comenzó el ritual del juicio."
   },
   CollectionHall_57627_LockTip = {
-    Text = "Completa el registro de operación especial \"Color de Sangre\" para desbloquear"
+    Text = "Desbloquea \"Color de Sangre\" al completar Registro de Despacho"
   },
-  CollectionHall_57627_Title = {Text = "Sophia"},
+  CollectionHall_57627_Title = {Text = "Sofía"},
   CollectionHall_57628_Desc = {
-    Text = "Un esclavo de origen desconocido, que una vez sucedió a Goliath como líder de la tribu.\nA los 8 años, mató a su amo y se escondió dentro de un barril de madera, llegando a la deriva hasta la isla de los Filisteos.\nLleva un linaje bajo: débil, vulgar y ambicioso.\nFue decapitado al mes de tomar el poder, y su reinado ocupa el puesto 13 en duración comparado con otros líderes.\nSer líder de los Filisteos no es un puesto que cualquiera pueda ocupar hasta la jubilación."
+    Text = "<Title:Introducción>\nUn esclavo de origen desconocido, que una vez sucedió a Goliath como líder de la tribu.\nA los 8 años, mató a su amo y se escondió dentro de un barril de madera, llegando a la deriva hasta la isla de los Filisteos.\nLleva un linaje bajo: débil, vulgar y ambicioso.\nFue decapitado al mes de tomar el poder, y su reinado ocupa el puesto 13 en duración comparado con otros líderes.\nSer líder de los Filisteos no es un puesto que cualquiera pueda ocupar hasta la jubilación."
   },
   CollectionHall_57628_LockTip = {
-    Text = "Completa \"La Caída de los Gigantes\" en el Errante para desbloquear."
+    Text = "Desbloquear completando el errante \"Caída de los gigantes\""
   },
-  CollectionHall_57628_Title = {Text = "Iglenn"},
+  CollectionHall_57628_Title = {Text = "Glen"},
   CollectionHall_57629_Desc = {
-    Text = "<Title:Introducción>\n\n\nElla sirvió una vez como un puente para el Reino Eterno, gestionando el acceso del reino al mundo exterior y guiando a los súbditos perdidos de regreso a casa.\nCuando el reino cayó en un profundo sueño y descendió más en el torbellino, Faros perdió su conexión con su tierra natal.\nNo pudo contactar con la capital ni encontrar algún rastro en el vasto océano.\n\nComo un faro que no podía iluminar el camino a casa, esto era profundamente irónico.\n\nCon el tiempo, gradualmente enloqueció y se volvió incapacitada, causando numerosos desastres marinos hasta que fue derrotada por un héroe antiguo.\n\nInvestigaciones posteriores incluso sugirieron que la locura de Faros podría haber llevado al hundimiento de Oceania.\nTodo sigue siendo conjetura. Incluso hoy, su pasado sigue siendo un misterio."
+    Text = "<Title:Resumen>\n\n\nElla fue una estación de enlace del Reino Eterno, controlando la entrada y salida del reino, guiando a los ciudadanos perdidos de vuelta a casa.\nCuando el reino cayó en un sueño profundo, hundiéndose en el vórtice del mar, Faros perdió la conexión con su hogar.\nNo pudo contactar con la capital ni encontrar rastro alguno en el vasto océano.\n\nComo faro marítimo, no pudo iluminar el camino de regreso, una ironía cruel.\n\nCon el tiempo, en su soledad, enloqueció y causó desastres marítimos, hasta ser derrotada por un héroe antiguo.\n\nInvestigaciones posteriores sugieren que su locura pudo haber causado la desaparición de Oceanía.\nTodo es especulación. Su pasado sigue siendo un misterio"
   },
   CollectionHall_57629_LockTip = {
-    Text = "Desbloquea tras despertar a \"Faros\""
+    Text = "Desbloqueado tras despertar a\"faros\""
   },
   CollectionHall_57629_Title = {Text = "Faros"},
   CollectionHall_57630_Desc = {
-    Text = "<Title:Introducción>\nEl hijo de un noble menor de un ducado, a pesar de su nobleza de nacimiento, tenía un futuro predecible y aburrido debido a la falta de logros de su padre.\nDurante un banquete de Navidad, acompañó a su padre a conocer al duque. Su cuidado por la enferma princesa llamó la atención del duque y, en broma, el duque lo nombró aprendiz de caballero. Así comenzó su formación formal con los caballeros.\nCuando estalló la guerra, el débil ejército del ducado no pudo repeler a las fuerzas invasoras. En medio del caos y la destrucción, Ogier fue el último \"caballero\" en pie para proteger a la princesa.\nSe mantuvo firme, sosteniendo una lanza que era demasiado alta para él, siempre guardando la puerta de la princesa."
+    Text = "<Title:Resumen>\nHijo de una familia noble menor de un ducado. Aunque de noble cuna, su padre no logró mucho, y su futuro parecía monótono.\nEn una cena de Navidad, cuidó de una princesa enferma, ganándose la atención del duque y convirtiéndose en caballero en entrenamiento.\nCuando la guerra llegó, el ejército débil del ducado no pudo detener la invasión. En medio de la muerte, Ogier fue el último \"caballero\" en proteger a la princesa.\nCon una lanza demasiado grande para él, siempre se mantuvo frente a la puerta de la princesa"
   },
   CollectionHall_57630_LockTip = {
-    Text = "Completa \"Deseo del Caballero\" en El Errante para desbloquear"
+    Text = "Desbloquear completando el errante \"Deseo del caballero\""
   },
   CollectionHall_57630_Title = {Text = "Ogier"},
   CollectionHall_57631_Desc = {
     Text = "<Title:Introducción>\nUn talento danzante que danza entre las llamas.\nDurante siglos, su familia ha existido como bailarines de corte. Por lo tanto, incluso con los cambios en el reino y el cierre de la escuela, nunca perdió su alma de danza elegante y hermosa.\nA la edad de dieciocho años, se unió a la compañía de ballet local y rápidamente se convirtió en la prima ballerina indiscutible.\n\nSin embargo, tras el éxito de su primera actuación, el gerente de la compañía la envió a la habitación de un rico comerciante bajo el pretexto de una \"presentación\".\nResulta que el ballet ya no era puro; la elegancia se había convertido en capital para que las chicas elevaran su valor.\nAsí que se escapó, fue capturada, y luego continuó escapando... Finalmente, su \"orgullo\" molestó a poderosos destacados.\nEllos torturaron a Liz físicamente y mentalmente; ella debía girar y saltar sin parar, hasta que sus dedos de los pies se rompieran y su sangre negra goteara por el suelo.\n\nFinalmente, en una actuación ordinaria, cuando la danza llegó a su clímax, el fuego se levantó desde la planta de sus pies.\nElla quemará toda injusticia y maldad"
   },
   CollectionHall_57631_LockTip = {
-    Text = "Desbloquea después de despertar \"Liz\""
+    Text = "Desbloqueado al despertar a \"Liz\""
   },
   CollectionHall_57631_Title = {Text = "Liz"},
   CollectionHall_57632_Desc = {
-    Text = "<Title:Introducción>\nEsclavizada, adoptada, abandonada... Esta historia refleja la de Helot en otro mundo, pero la misma sangre finalmente nutrió ramas torcidas de otro tipo.\nEl verdadero Infierno comenzó en prisión. Se dio cuenta con horror de que aquellos que debieron compartir su odio hacia los amos esclavistas ahora dirigían una maldad aún mayor hacia ella.\nCada día, soportó tormentos y dolores interminables, los \"regalos\" del destino aplastando por completo su espíritu.\nSu odio, originalmente reservado para los amos esclavistas, se expandió para abarcar a todos, y a su vez, fue odiada por todos, perdiendo su lugar en el mundo.\nCuando finalmente usó Disolución para escapar, solo quedó Locura. Con una ira sin límites, desató su nuevo poder sin dudar.\nEsa noche, lluvia roja cayó sobre la ciudad. Ella se encontraba en medio del río carmesí, riendo salvajemente."
+    Text = "<Title:Introducción>\nEsclavizada, adoptada, abandonada... la historia hasta aquí no es diferente a la de Helot en otra línea de tiempo, pero la misma sangre finalmente nutrió ramas marchitas diferentes.\nHasta que cayó en la prisión, comenzó el verdadero infierno. Se dio cuenta con terror de que sus compatriotas, que deberían compartir el odio hacia los amos, también la odiaban, y el rencor era incluso más intenso.\nDía tras día, cayó en una tortura y sufrimiento interminables, y el don del destino la destruyó mentalmente, cobrando intereses además del capital.\nEl odio que debería haber estado dirigido hacia los amos se convirtió en odio hacia todos, y ella también fue odiada por todos, perdiendo su lugar de existencia.\nHasta que utilizó la disolución para escapar de prisión, en su corazón solo quedaba locura; aferrándose a ese poder repentino, anhelaba liberar su interminable rabia.\nEsa noche, la ciudad entera fue bañada por una lluvia de sangre roja; ella se encontraba en el río rojo, riendo aún más libremente hacia el cielo"
   },
   CollectionHall_57632_LockTip = {
-    Text = "Desbloquear después de despertar a \"Helot: Catena\""
+    Text = "Desbloqueado después de despertar a \"Helot-catena\""
   },
   CollectionHall_57632_Title = {
     Text = "Helot: Catena"
   },
   CollectionHall_57633_Desc = {
-    Text = "<Title:Overview>\nFundador y presidente de Los Escultores.\nSufrió de inflamación espinal de niño, y solo pudo estudiar por su cuenta en casa, dándose cuenta de las limitaciones del cuerpo humano.\nMás tarde estudió en Mitag, encontró su dirección de investigación con la ayuda de un mentor, y curó su enfermedad en el camino.\nSiempre sonríe amablemente, pero es indiferente a las emociones humanas.\nDescuida su apariencia; su cabello y su escritorio están igualmente desordenados.\nGuarda una carpeta con todos los documentos publicados de Crowley en el cajón de su escritorio, un raro acto de orden en Herbert."
+    Text = "<Title:Introducción>\nFundador y presidente de la asociación de escultores.\nEn su infancia padeció de mielitis espinal, y solo pudo estudiar en casa, dándose cuenta desde entonces de las limitaciones del cuerpo humano.\nAl crecer, entró al mitag para estudiar, encontrando la dirección de su investigación con la ayuda de su mentor, y además curó su enfermedad.\nSiempre tiene una sonrisa cálida, pero en realidad es indiferente a las emociones humanas.\nDescuida su imagen, con el cabello y el escritorio desordenados.\nEn el cajón de su escritorio hay una carpeta donde se han recopilado ordenadamente los artículos que Crowley ha publicado a lo largo de los años — la acción más organizada de Herbert"
   },
   CollectionHall_57633_LockTip = {
-    Text = "Desbloquear después de completar Operación Capítulo 1 \"Secreto del Este\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 1 \"secreto oriental\""
   },
   CollectionHall_57633_Title = {Text = "Herbert"},
   CollectionHall_57634_Desc = {
-    Text = "<Title:Introducción>\nEl líder más valiente a ojos de los Perishtitas a lo largo de la historia. \nAlto y fuerte, en pocos años tras ascender al poder, llevó a los Perishtitas a barrer las tribus circundantes, manteniéndose invicto hasta el día de hoy. \nEn medio de alabanzas y flores, su reputación se disparó, sin embargo, ignoró las advertencias de su tribu y cometió el grave pecado de subestimar al enemigo. \nUn pequeño error causó que los Perishtitas cayeran en el caos. Así, aceptó voluntariamente el castigo, huyendo con su único seguidor hacia el mar. \nEl resentimiento y la negativa... Este momento de vergüenza será recordado para siempre, y preferiría ofrecer su frágil cuello a la \"Bruja,\" con la esperanza de recuperar todo lo que le pertenece. \nYa ha emprendido un camino sangriento de venganza."
+    Text = "<Title:Introducción>\nEn la mente de los filisteos, el líder más valiente de todos los tiempos.\nDe estatura alta y robusta, en pocos años al mando, llevó a los filisteos a conquistar todas las grandes tribus circundantes, sin haber sufrido derrota alguna hasta la fecha.\nEn medio de elogios y flores, su fama se extendió, ignoro las advertencias de su pueblo y cometió el grave error de subestimar al enemigo.\nUn pequeño error provocó que los filisteos fueran derrotados en desbandada. Entonces él aceptó el castigo, vagó por el mar con su único seguidor.\nFrustración, descontento... este momento de deshonor será recordado, él prefiere ofrecer su cuello frágil a la \"bruja\", con la esperanza de recuperar todo lo que le pertenece.\nYa ha comenzado su camino de venganza sangrienta"
   },
   CollectionHall_57634_LockTip = {
-    Text = "Completa \"La Caída de los Gigantes\" en el Errante para desbloquear."
+    Text = "Desbloquear completando el errante \"Caída de los gigantes\""
   },
   CollectionHall_57634_Title = {Text = "Goliath"},
   CollectionHall_57635_Desc = {
-    Text = "<Title:Introducción>\nOriginalmente una esclava humilde, su inteligencia juvenil y belleza parecían sellar su trágico destino.\nSin embargo, un giro repentino de la fortuna la vio reemplazar a la hija fallecida de la pareja gobernante como su obediente hija adoptiva, y nadie la consideró esclava nunca más.\nDejó su hogar a una edad tan temprana que años de compañerismo la llevaron a ver a la dulce dama como su verdadera madre. Pero cuando, sin querer, ayudó a su antiguo pueblo, la pareja gobernante la abandonó debido a su profundo odio hacia las alianzas de esclavos.\nEl destino cruelmente reveló su rostro inmutable, y de la noche a la mañana, se convirtió en prisionera, alimentando el odio y pasando toda su adolescencia en cautiverio.\nCuando la Disolución estalló en la prisión, descubrió que el líquido negro podía corroer grilletes. Así fue como la vengadora finalmente escapó de su celda, intercambiando la cabeza del gobernador por la completa liberación de los Tilos.\nPasó el resto de su vida cazando a antiguos propietarios de esclavos hasta que se convirtió en una lápida anónima grabada con alabanzas."
+    Text = "<Title:Resumen>\nOriginalmente una esclava, su inteligencia y belleza parecían condenarla a un destino trágico.\nSin embargo, la suerte la convirtió en la hija adoptiva de un gobernador, reemplazando a su hija fallecida.\nDejó su hogar muy joven y consideraba a la esposa del gobernador como su verdadera madre, hasta que ayudó a un antiguo esclavo y fue abandonada por el gobernador.\nEl destino mostró su verdadera cara, y pasó su juventud en prisión, fermentando odio.\nCuando la infección estalló en la prisión, descubrió que el líquido negro podía corroer las cadenas, y se liberó para vengarse, logrando la liberación de los Tilos con la cabeza del gobernador.\nPasó el resto de su vida cazando a antiguos amos, hasta convertirse en una tumba sin nombre con inscripciones de alabanzas"
   },
   CollectionHall_57635_LockTip = {
-    Text = "Desbloquea después de despertar \"Helot\""
+    Text = "Desbloqueado tras despertar a\"helot\""
   },
   CollectionHall_57635_Title = {Text = "Helot"},
   CollectionHall_57636_Title = {
     Text = "Residentes de las Tinieblas"
   },
   CollectionHall_57637_Desc = {
-    Text = "<Title:Introducción>\nA diferencia de las mujeres de su época que principalmente servían como medicinas en el campo de batalla, ella fue una valiente guerrera en su vida y se enorgullecía inmensamente de ello.\nElla creía firmemente que su patria era sagrada, y que su conquista de otras tierras traería un futuro más brillante al mundo.\nEn una feroz batalla, sufrió heridas graves mientras salvaba a un nuevo recluta. Aunque sobrevivió por poco, quedó con una discapacidad que afectó su movilidad. Para continuar sirviendo a su patria, decidió no abandonar el ejército, sino que dio un paso atrás del frente para convertirse en instructora de nuevos reclutas.\n\nA medida que pasaba el tiempo, esos arrogantes nuevos reclutas se mostraron insatisfechos con tener una instructora \"discapacitada\", y comenzaron a circular rumores sobre ella dentro de las filas.\nCuando se dio cuenta de esto, intentó ofrecer consejos al mismo recluta que había salvado—que ahora era un mayor. Sin embargo, ese soldado se burló de su pierna herida al igual que los demás.\nHumillada más allá de lo soportable, dejó el ejército con ira.\nMás allá de los confines del ejército y el campo de batalla, finalmente vio el panorama más amplio: la \"heroína de guerra\" fue abandonada por su propio pueblo, y su \"liberación\" que una vez enorgulleció había traído solo colonización y sufrimiento a los residentes locales.\nSu corazón estaba en caos, y después, se dedicó por completo a la verdadera liberación, impulsada por un fuerte sentido de justicia y culpa para hacer lo que era verdaderamente \"correcto.\" \nTristemente, la infección en su pierna herida nunca sanó, y sucumbió al dolor antes de completar su redención.\nDespués de ser Despertada nuevamente, recordó la bondad de Thais y trabajó incansablemente para ayudar a la tribu Aralan a sobrevivir."
+    Text = "<Title:Introducción>\nA diferencia de las mujeres de su época que aparecían en el campo de batalla como personal médico, ella fue una valiente guerrera en vida y se enorgullecía de ello.\nCreía firmemente que la patria era sagrada, y que la conquista de otras tierras por parte de su país traería un futuro mejor al mundo.\nDurante una intensa batalla, resultó gravemente herida mientras intentaba salvar a un nuevo recluta. Aunque logró sobrevivir, quedó con secuelas que le dificultaban moverse. Para seguir sirviendo a su patria, no dejó el ejército, sino que se retiró de las fuerzas de vanguardia y se convirtió en instructora de nuevos reclutas.\n\nCon el paso del tiempo, los nuevos reclutas arrogantes comenzaron a murmurar descontentos por tener una instructora \"discapacitada\".\nCuando ella se dio cuenta de esto, intentó hablar con el nuevo recluta que había salvado, quien ahora era un teniente coronel. Sin embargo, él se burlo de su pierna herida, al igual que los demás.\nEsta humillación la llevó a abandonar el ejército llena de ira.\nFuera del ejército y del campo de batalla, finalmente vio el panorama completo: \"un héroe de guerra\" traicionado por sus compatriotas, y el \"liberación\" de la que estaba tan orgullosa solo había traído colonización y sufrimiento a los residentes locales.\nSu mundo interior se volvió del revés, y después de eso, se dedicó por completo a la verdadera liberación, guiada por un fuerte sentido de justicia y culpa para hacer lo que era realmente \"correcto\".\nLamentablemente, la úlcera en su pierna nunca sanó, y murió de dolor antes de completar su redención.\nAl ser despertada una vez más, recordaba la gracia de Thais y siempre se esforzaba por ayudar a la tribu Yalan a perdurar"
   },
   CollectionHall_57637_LockTip = {
-    Text = "Desbloquea tras despertar a \"Alva\""
+    Text = "Desbloqueado después de despertar a \"Alva\""
   },
   CollectionHall_57637_Title = {Text = "Alva"},
   CollectionHall_57638_Desc = {
     Text = "<Title:Resumen>\nAntes fue un golem romano, gladiador estrella y el último guerrero único.\nNació para cumplir la voluntad loca del emperador Calígula y eliminó a todos sus rivales políticos: tío, hermano, hermana...\nEl joven emperador se arrodilló ante la montaña de cadáveres familiares, levantó los brazos al cielo y lloró y rió a la vez.\nUvhash se sintió confundido: el golem puede llorar y reír, pero no puede reír a carcajadas mientras llueven sus lágrimas.\nMás tarde, el emperador cruel fue ejecutado. Antes de su ejecución, abrazó a Uvhash.\nPero no dijo nada.\nEl arma sin amo vagó constantemente hasta encontrar a su próximo amo.\nTodavía se siente confundido acerca de la humanidad.\n\n."
   },
   CollectionHall_57638_LockTip = {
-    Text = "Completa \"Sangre y Arena\" en El Errante para desbloquear"
+    Text = "Desbloquear completando el errante \"Sangre y arena\""
   },
   CollectionHall_57638_Title = {Text = "Uvhash"},
   CollectionHall_57639_Desc = {
-    Text = "<Title:Introducción>\nElogiada como la \"joya de la corona de Londinium\", cada palabra y acción de ella está bajo el foco de atención.\nUna vez firmó un contrato con la deidad más malévola y renació a través de su propia \"muerte\".\nLas especulaciones sobre su identidad corren desenfrenadas entre la gente.\nUna socialité, amante, comerciante, política, una reina que lidera la moda...\nSu verdadero rostro ha estado borroso durante mucho tiempo.\n¿O tal vez esta naturaleza cambiante es su verdadera esencia?"
+    Text = "<Title:Introducción>\nConocida como \"la joya más brillante de Londinium\", cada palabra y acción está bajo el ojo del público.\nFirmó un contrato con la deidad más malévola, y renació a través de su propia \"muerte\".\nSobre su identidad, la gente tiene opiniones encontradas.\nDama, amante, comerciante, político, y reina de la moda...\nSu verdadera apariencia ya se ha desdibujado.\n¿O tal vez, esa naturaleza cambiante es su verdadera forma?"
   },
   CollectionHall_57639_LockTip = {
-    Text = "Completa el registro de operación especial \"Oda a la Rosa\" para desbloquear"
+    Text = "Desbloquea \"Alabanza de Rosas\" al completar Registro de Despacho"
   },
   CollectionHall_57639_Title = {Text = "Sorel"},
   CollectionHall_57640_Desc = {
-    Text = "<Title:Introducción>\nUna vez fue la hija de un antiguo noble romano, su padre gestionaba una escuela de entrenamiento de gladiadores.\nDependiendo de los poderosos esclavos gladiadores que la rodeaban, causó estragos en Cápua, sintiéndose invulnerable.\nIrónicamente, finalmente tuvo que implorar al esclavo que más odiaba que la matara.\nAún más irónico, después de convertirse en Despertadora, desafortunadamente se encuentra una vez más con ese \"esclavo\" en el campus.\nNo hace falta decir que su reunión no será un momento cálido o tierno."
+    Text = "<Title:Resumen>\nAntigua noble romana, hija de un entrenador de gladiadores.\nCon el respaldo de poderosos gladiadores esclavos, dominaba Capua.\nIrónicamente, tuvo que pedirle a su esclavo más odiado que la matara.\nMás irónico aún, como entidad despertada, se reencontró con ese \"esclavo\" en la academia.\nNo se puede esperar una reunión amistosa"
   },
   CollectionHall_57640_LockTip = {
-    Text = "Completa \"Descendencia Pálida\" en El Errante para desbloquear"
+    Text = "Desbloquear completando el errante \"Descendencia pálida\""
   },
   CollectionHall_57640_Title = {Text = "Agrippa"},
   CollectionHall_57641_Desc = {
-    Text = "<Title:Profile>\nUna santa de barco moldeada por las ingenuas tradiciones de los marineros, pero en verdad una niña vendida por su familia empobrecida, atada al mástil a diario para su protección.\nSu vida, carente de libertad y elección, la dejó sin emociones, sin sentido de sí misma, encontrando consuelo solo en el barco que conocía tan bien.\nSu existencia impotente estaba cargada con las esperanzadoras oraciones de otros; prohibida de hablar con la tripulación, se acostumbró a soñar despierta, solo los deseos más fuertes o las aves marinas cercanas captaban su atención.\nAl final, cuando el barco protegido sufrió grandes pérdidas debido a la disolución, los marineros enfurecidos la sentenciaron a muerte por ahogamiento."
+    Text = "<Title:Resumen>\nLa doncella del barco, moldeada por las tradiciones ignorantes de los marineros, en realidad es una hija vendida por una familia pobre, atada al mástil día tras día para proteger la navegación.\nUna vida sin libertad ni elección la dejó sin alegría ni tristeza, casi sin identidad, solo el barco es su refugio familiar.\nUna vida impotente cargada de esperanzas, prohibida de hablar con la tripulación, se acostumbró a soñar despierta, solo las aves marinas junto al mástil captan su atención.\nFinalmente, cuando el barco que protegía sufrió una corrosión mortal, fue ejecutada por ahogamiento por la furia de la gente"
   },
   CollectionHall_57641_LockTip = {
-    Text = "Desbloquea tras despertar a \"Celeste\""
+    Text = "Desbloqueado tras despertar a\"celeste\""
   },
   CollectionHall_57641_Title = {Text = "Celeste"},
   CollectionHall_57642_Desc = {
-    Text = "<Title:Introducción>\nUna escultora de la Cité.\nSe dice que nació en una familia prestigiosa y se rebeló contra ellos en busca del arte, viajando sola a la Cité para estudiar bajo el renombrado escultor Auguste.\nDotada de un talento que induce a la desesperación, no dejó rastro en la historia del arte.\nDespués de convertirse en Despertadora, adquirió una nueva comprensión de la escultura y el tallado, convirtiéndose en una de las \"Artistas Locas\" más conocidas.\nVe a los Guardianes como una nueva fuente de Inspiración, siempre mirándolos con una peculiar ternura.\nOh, esa es una mirada inmaculada, una que examina materiales queridos."
+    Text = "<Title:Introducción>\nUn escultor de la cité.\nSe dice que proviene de una familia prominente, pero en busca de arte rompió lazos con su familia y se mudó solo a la cité, donde estudió con el famoso maestro escultor Auguste.\nPosee un talento desesperante, pero nunca dejó rastro en la historia del arte.\nTras convertirse en despertador, adquirió una nueva comprensión de la escultura y la talla, convirtiéndose en ese tipo de \"artista loco\" conocido por todos.\nConsidera al guardián como su nueva fuente de inspiración, sus miradas hacia el guardián siempre llevan una curiosa dulzura.\nOh, esa mirada pura y sin impurezas, observando el material amado"
   },
   CollectionHall_57642_LockTip = {
-    Text = "Completa \"Esculpir como una Canción\" en El Errante para desbloquear"
+    Text = "Desbloquear completando el errante \"Tallado como una canción\""
   },
   CollectionHall_57642_Title = {Text = "Sanga"},
   CollectionHall_57643_Desc = {
-    Text = "<Title:Introducción>\nUna vez fue una doncella de la antigua dinastía aqueménida.\nNo elegida para servir a los invitados en el banquete centenario, ahogó a su compañera en el lago y tomó su lugar.\nAl final, fue transformada en un monstruo verde y feo durante el banquete.\nCon una mente ágil y un físico esbelto, podía equilibrar diez platos mientras se abría camino entre la multitud.\nSu definición de comida deliciosa está severamente desconectada de la cultura culinaria contemporánea.\nOcasionalmente, sospecha que fue castigada por asesinato al convertirse en un monstruo.\nPero nunca aprende su lección y pronto finge que nada ocurrió.\nDespués de todo, la única lección que los Erivanians pueden aprender de la historia es:\nLos Erivanians nunca aprenden su lección."
+    Text = "<Title:Introducción>\nUna vez fue una sirvienta de la antigua dinastía aqueménida.\nAl no ser seleccionada para servir a los invitados en el banquete centenario, ahogó a su compañera en el lago y la reemplazó.\nFinalmente, en el banquete, se convirtió en un monstruo verde y feo.\nPosee una mente y un cuerpo ágiles, capaz de llevar diez platos a la vez mientras se mueve entre la multitud.\nSu definición de la comida está gravemente desconectada de la cultura alimentaria contemporánea.\nA veces se pregunta si fue castigada por haber matado y convertirse en un monstruo.\nPero nunca aprenderá la lección y pronto hará como si nada hubiera sucedido.\nDespués de todo, la única lección que los erivanos pueden aprender de la historia es:\nque los erivanos nunca aprenden lecciones."
   },
   CollectionHall_57643_LockTip = {
-    Text = "Desbloquea después de despertar \"Karen\""
+    Text = "Desbloqueado después de despertar a \"Karen\""
   },
   CollectionHall_57643_Title = {Text = "Karen"},
   CollectionHall_57644_Desc = {
-    Text = "<Title:Introducción>\nUna guardia de prisión en @2 que se deleita en torturar a los reclusos.\nSus superiores prometieron transferirla de vuelta a Londinium en tres años, pero fue olvidada debido al empeoramiento del D-fenómeno y los cambios geológicos.\nSin desanimarse, la chica continuó su vigilancia, esperando su llamado.\nSe convirtió en el último ser vivo en la isla después de que muriera el último prisionero.\n¿Una guardia sin prisioneros—sigue siendo guardia?\nSe negó a reflexionar sobre esto, aún esperando el día de su llamada."
+    Text = "<Title:Introducción>\nGuardia del penal ubicado en @2, disfruta torturando a los prisioneros.\nSu superior le había prometido que tres años después la trasladarían de regreso a Londinium, pero debido a la agravación de la disolución y cambios en el tejido de la tierra, fue olvidada en esta lejana tierra.\nLa joven no se desanimó. Persistió en las ruinas, esperando el día en que la llamaran de regreso.\nHasta que el último prisionero falleció, se convirtió en el único ser vivo en la isla.\nSin prisioneros en el penal, ¿en qué se diferencia de un prisionero?\nLa joven se negó a pensar en eso. Continuó esperando el día en que la llamaran de regreso"
   },
   CollectionHall_57644_LockTip = {
-    Text = "Desbloquea después de despertar \"Pandia\""
+    Text = "Desbloqueado al despertar a \"Pandia\""
   },
   CollectionHall_57644_Title = {Text = "Pandia"},
   CollectionHall_57645_Title = {
     Text = "Superar los tiempos antiguos"
   },
   CollectionHall_57646_Desc = {
-    Text = "<Title:Introducción>\nLa \"mascota\" alimentada por Francis.\nOriginalmente una chica vivaz llamada \"Lisa,\" transformada en una forma híbrida distorsionada humano-animal por Los escultores, luego adoptada por Lily y viviendo temporalmente en un asilo.\nAunque perdió su apariencia humana y la capacidad de hablar, Kum retiene parte de la inteligencia de Lisa y puede transmitir sus intenciones a través de simples movimientos corporales.\nElla tomó su propia decisión."
+    Text = "<Title:Introducción>\nLa \"mascota\" que alimenta Francis.\nOriginalmente una vivaz chica llamada \"Lisa\", fue transformada en una forma distorsionada de unión humano-bestia por los escultores y luego adoptada por Lily, viviendo temporalmente en un manicomio.\nA pesar de haber perdido su apariencia humana y la capacidad de hablar, Kum aún conserva parte de la mente de Lisa y puede comunicar su intención a través de simples gestos corporales.\nElla tomó su decisión"
   },
   CollectionHall_57646_LockTip = {
-    Text = "Desbloquea después de completar el Capítulo 4 de la Operación \"En Silencio\""
+    Text = "Desbloquear capítulo 4 de la operación de investigación \"En el silencio\""
   },
   CollectionHall_57646_Title = {Text = "Kum"},
   CollectionHall_57647_Desc = {
-    Text = "<Title:Introducción>\nUn enigmático farmacéutico que actualmente es el asesor científico de Los Escultores.\nSe rumorea que su madre, una mujer rural, fue elegida para llevar al hijo del gran dios serpiente.\nHereda el albinismo y una disposición gentil de su madre, siendo el único amigo de confianza de Herbert.\nUn entusiasta apasionado de la anatomía, los hidrocarburos aromáticos y el aroma de la belladona ardiente.\nAutor de numerosas obras, su magnum opus es la biblia de la toxicología, *La Farmacopea*.\nLa exposición prolongada a diversas toxinas ha vuelto incluso su aliento letal. Mantén tu distancia—ese es mi único consejo."
+    Text = "<Title:Introducción>\nUn farmacéutico de origen desconocido, actualmente es asesor científico de los escultores.\nSe dice que su madre era una campesina de campo, elegida para llevar en su vientre la progenie del gran dios serpiente.\nHereda la albinismo de su madre y su carácter afable, siendo el único amigo de Herbert en quien confía.\nApasionado por la anatomía, los hidrocarburos y el aroma del quemado de la belladona.\nEs autor prolífico, su obra más destacada es el \"Tratado de toxología\", conocido como la Biblia de la toxicología.\nSumergido durante mucho tiempo en venenos, incluso el aire que exhala contiene toxinas mortales. Mantén distancia de él—ese es el único consejo del autor"
   },
   CollectionHall_57647_LockTip = {
-    Text = "Desbloquear después de completar Investigación Operación Capítulo 2 \"En Nombre de la Escultura de Cera\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 2 \"en nombre de la escultura de cera\""
   },
   CollectionHall_57647_Title = {Text = "Albino"},
   CollectionHall_57648_Desc = {
-    Text = "<Title:Introducción>\nEstudiante de Ward Phillips y el primer Guardián de Mythag.\nResidiendo en áreas secretas subterráneas durante años, conocido solo por unas pocas personas muy seleccionadas.\nPosee una poderosa fuerza espiritual excepcional, sosteniendo la vida a través de un método secreto especial para garantizar la seguridad de Mythag.\nAnticipando el papel crucial del Guardián en futuros cambios, hizo una excepción para permitir que el Guardián se contactara con él en cualquier momento.\nCultivando y observando."
+    Text = "<Title:Introducción>\nEstudiante de Howard Phillips, el primer guardián de Mitag.\nViviendo en una zona secreta subterránea, su existencia es conocida por muy pocos.\nPosee un poder espiritual excepcional, y durante años ha mantenido su vida a través de un método especial, asegurando así la seguridad de Mitag.\nSintiéndose clave en los cambios futuros, excepcionalmente permitió que el guardián pudiera contactarla en cualquier momento.\nEs tanto una formación como una observación"
   },
   CollectionHall_57648_LockTip = {
-    Text = "Desbloquear después de completar Investigación Operación Capítulo 2 \"En Nombre de la Escultura de Cera\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 2 \"en nombre de la escultura de cera\""
   },
   CollectionHall_57648_Title = {Text = "Alistair"},
   CollectionHall_57649_Desc = {
-    Text = "<Title:Overview>\nUn humano con un rastro de sangre de Marinero, de la antigua familia Orton. La familia sufrió una mutación donde algunos miembros se transforman en monstruos grotescos al alcanzar la adultez, muriendo finalmente en agonía. Su padre, incapaz de soportar la mutación, se suicidó poco después de su nacimiento.\nCreció bajo el desprecio de su madre y el acoso de sus compañeros, desarrollando una personalidad oscura y reclusa.\nA los dieciséis años, descubrió las notas de su tío, que mencionaban vagamente la noble línea de sangre de la familia. Esto le dio una sensación de triunfo mental mientras comenzaba a fantasear con obtener poderes extraordinarios, considerando el acoso como pruebas destinadas a un elegido, y anticipando el día en que sus verdugos se arrastrarían ante él.\nAl alcanzar la adultez, se ocultó en una cueva para abrazar la transformación, pero terminó atrapado en una forma mitad humano, mitad pez. Fue expulsado por los gritos de su madre, incapaz de regresar a casa.\nFinalmente, saltó al mar en busca de su linaje, pero se ahogó debido a branquias poco desarrolladas."
+    Text = "<Title:Introducción>\nUn humano con la escasa sangre de marinero, oriundo de la antigua familia Aón. La familia sufrió un percance, y algunos de sus miembros comienzan a convertirse en monstruos de aspecto horrible al llegar a la adultez, muriendo al final en dolor, y el padre se suicidó tras no poder soportar la enfermedad después de su nacimiento.\nCreció bajo el desprecio de su madre y el acoso de sus compañeros, y su carácter se volvió oscuro y solitario.\nA los dieciséis años, al ver mencionadas veladamente las nobles raíces familiares en el manuscrito legado por su tio, consiguió una victoria espiritual, fantaseando todo el día con que algún día obtendría un poder trascendental, tomando el acoso de quienes le rodeaban como una prueba que todo elegido por el destino debe enfrentar, esperando que luego se comportaran con sumisión.\nAl alcanzar la adultez se refugió en una cueva para recibir una transformación, pero se detuvo en un estado de medio humano medio pez, siendo echado de casa por los gritos de su madre.\nFinalmente, se zambulló en el mar en un intento de buscar su gente, pero ahogándose debido a que sus branquias no estaban completamente desarrolladas"
   },
   CollectionHall_57649_LockTip = {
-    Text = "Desbloquea tras despertar a \"Caecus\""
+    Text = "Desbloqueado tras despertar a\"caecus\""
   },
   CollectionHall_57649_Title = {Text = "Caecus"},
   CollectionHall_57650_Desc = {
-    Text = "<Title:Introducción>\nDe la familia Cavendish más antigua del reino, una vez la joya de la corona de sus padres, pero lamentablemente infectada por Disolución.\nEncerrada bajo tierra durante tres años, su sed de sangre se profundizó día a día.\nSu hermano luego contrató a personas para buscar en el Distrito Este a transeúntes solitarios y prostitutas, proveyéndolos como \"comida\" para su hermana cada día.\nPor un tiempo, el miedo se propagó por toda la ciudad, lo que llevó a una masiva operación policial que finalmente capturó a los hermanos.\nAsí, el impactante \"Evento Vampiro\" que sacudió Londinium llegó a su fin."
+    Text = "<Title:Introducción>\nProveniente de la más antigua familia Cavendish del reino, fue la joya de sus padres, pero desafortunadamente contrajo disolución.\nEncerrado en el subsuelo durante tres años, su deseo de sangre creció cada vez más.\nSu hermano ordenó buscar vagabundos y prostitutas solitarios de la zona oriental para servir como \"comida\" para su hermana cada día.\nLa ciudad entró en pánico, la policía movilizó a todos sus recursos y finalmente capturó a la pareja de hermanos.\nAsí, el \"incidente de los vampiros\" que conmocionó Londinium llegó a su fin"
   },
   CollectionHall_57650_LockTip = {
-    Text = "Desbloquear tras despertar \"Leigh\""
+    Text = "Desbloqueado después de despertar a \"Leigh\""
   },
   CollectionHall_57650_Title = {Text = "Leigh"},
   CollectionHall_57651_Desc = {
-    Text = "<Title:Introducción>\nUn trabajador textil del Distrito Este de Londinium.\nCapturado por la Asociación de Escultores debido a una infección de disolución y convertido en una escultura de cera.\n\"24\" es tanto el número de experimento como el conteo de sus personalidades diagnosticadas por primera vez.\nEn el momento en que el autor registra esto, su conteo de personalidades continúa en aumento.\nDado tiempo, el reino formado por los \"24\" seguramente prosperará y será magnífico."
+    Text = "<Title:Introducción>\nUna trabajadora textil de la zona oriental de Londinium.\nSecuestrada por los escultores y convertida en escultura de cera tras contraer disolución.\n\"24\" es tanto el número del experimento como la cantidad de personalidades que se le diagnosticaron por primera vez.\nEn el momento en que el autor lo registra, la cantidad de sus personalidades sigue aumentando.\nCon el tiempo, el reino formado por los \"24\" será próspero y espectacular"
   },
   CollectionHall_57651_LockTip = {
-    Text = "Completa el registro de operación especial \"Fisión Pacífica\" para desbloquear"
+    Text = "Desbloquea \"Fisión Tranquila\" al completar Registro de Despacho"
   },
   CollectionHall_57651_Title = {Text = "\"24\""},
   CollectionHall_57652_Desc = {
-    Text = "<Title:Sinopsis>\nInfectada con Disolución junto a su padre, soportó tratamientos obedientemente en medio del sufrimiento de su familia.\nSu madre, alterada por la pérdida de su esposo e hija, tropezó con un ritual de la Iglesia Luz del Templo durante una exploración de Elworth y, accidentalmente, Despertó a Lily. Este Despertar anormal convirtió a Lily en una muñeca sin vida, moviéndose solo por orden.\nDebido a la Disolución, su madre olvidó la apariencia de Lily y experimentó incansablemente con ella, esperando revivir a su verdadera hija.\nEventualmente, Lily siguió al Guardián hacia Mitag, llamando al Guardián su madre y volviéndose muy dependiente de ella."
+    Text = "<Title:Introducción>\nDurante su vida, infectada junto a su padre por la disolución, soportó pacientemente el tratamiento en el sufrimiento de su familia.\nTras perder simultáneamente a su esposo e hija, su madre cambió de carácter, y durante la exploración de Elworth, accidentalmente interrumpió un ritual de la iglesia de la lámpara, despertando a Lily. Debido al extraño despertar, Lily se convirtió en una muñeca inerte, moviéndose solo al recibir órdenes.\nLa madre, olvidando el aspecto de Lily por la disolución, vio en ella un monstruo y continuó experimentando para intentar revivir a su verdadera hija.\nFinalmente, siguió al guardián hacia Mitag, llamándolo madre y dependiente de él"
   },
   CollectionHall_57652_LockTip = {
-    Text = "Completa el registro de operación especial \"Magia de la Historia\" para desbloquear"
+    Text = "Desbloquea \"Magia de Cuentos\" al completar Registro de Despacho"
   },
   CollectionHall_57652_Title = {Text = "Lily"},
   CollectionHall_57653_Desc = {
-    Text = "La muñeca de cera de Rogers.\nIgual que esos niños ruidosos en el carruaje, es un niño mimado.\nTodo en lo que se apoya son sus ojos verde grisáceos—lo único que el «Señor Cera» le dejó a Rogers.\nUna vez se encontró con una fuerza irresistible en el Dominio artificial de 「24」 y fue aplastado hasta convertirse en un trozo plano de Jorge, logrando provocar la ira de Rogers."
+    Text = "<Title:Introducción>\nLa muñeca de cera de Rogers.\nIgual que esos niños ruidosos en el carruaje, es un niño mimado.\nTodo en lo que se apoya son sus ojos verde grisáceos—lo único que el «Señor Cera» le dejó a Rogers.\nUna vez se encontró con una fuerza irresistible en el Dominio artificial de \"24\" y fue aplastado hasta convertirse en un trozo plano de Jorge, logrando provocar la ira de Rogers."
   },
   CollectionHall_57653_LockTip = {
-    Text = "Desbloquear después de completar Investigación Operación Capítulo 2 \"En Nombre de la Escultura de Cera\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 2 \"en nombre de la escultura de cera\""
   },
   CollectionHall_57653_Title = {Text = "George"},
   CollectionHall_57654_Desc = {
-    Text = "Una huérfana del Taller de Lilian y la compañera más cercana de Jenkin.\nFue una vez sujeto de experimentos humanos de la Asociación de Escultores y fue testigo de la Muerte ámbar de otros huérfanos; siente una inmensa culpa por haber sobrevivido y guardado silencio.\nFinalmente, saltó desde la torre del reloj y se liberó para siempre del sufrimiento.\nSiempre lleva un osito de peluche en sus brazos, al que llamó\"Bobo\".\nAma los regalos, las falditas y los caramelos dorados.\nTeme a la oscuridad y solo se atreve a dormir abrazando a \"Bobo\". Si pudieras cantarle una canción de cuna, la niña te estará eternamente agradecida y te amará.\nTal como Jenkin hizo por ella."
+    Text = "<Title:Introducción>\nUna huérfana del Taller de Lilian y la compañera más cercana de Jenkin.\nFue una vez sujeto de experimentos humanos de la Asociación de Escultores y fue testigo de la Muerte ámbar de otros huérfanos; siente una inmensa culpa por haber sobrevivido y guardado silencio.\nFinalmente, saltó desde la torre del reloj y se liberó para siempre del sufrimiento.\nSiempre lleva un osito de peluche en sus brazos, al que llamó\"Bobo\".\nAma los regalos, las falditas y los caramelos dorados.\nTeme a la oscuridad y solo se atreve a dormir abrazando a \"Bobo\". Si pudieras cantarle una canción de cuna, la niña te estará eternamente agradecida y te amará.\nTal como Jenkin hizo por ella."
   },
   CollectionHall_57654_LockTip = {
-    Text = "Desbloquea tras despertar a \"Aigis\""
+    Text = "Desbloqueado después de despertar a \"Aigis\""
   },
   CollectionHall_57654_Title = {Text = "Aigis"},
   CollectionHall_57716_Desc = {
-    Text = "Originalmente una investigadora obsesionada con crear autómatas, recibió una unidad de energía basada en Plata de parte de Daffodil.\nDebido a que su amiga investigadora codiciaba la unidad de energía, discutieron repetidamente, lo que finalmente provocó una explosión en el laboratorio durante una lucha furiosa. Despertó aterrorizada dentro del cuerpo del autómata, dándose cuenta con horror: dentro del autómata sin vida, junto a ella, existía otra consciencia.\nNadie sabe qué creencia la impulsó a salvar a su amiga de las ruinas en llamas, o qué creencia la llevó a las afueras. Esta genio mecánica desconocida desapareció del mundo, dejando solo un informe de noticias sobre la explosión, piezas esparcidas por el suelo y una Plata sobreviviente.\n¿Qué clase de ser ha Despertado de ella?"
+    Text = "<Title:Introducción>\nOriginalmente una investigadora obsesionada con crear autómatas, recibió una unidad de energía basada en Plata de parte de Daffodil.\nDebido a que su amiga investigadora codiciaba la unidad de energía, discutieron repetidamente, lo que finalmente provocó una explosión en el laboratorio durante una lucha furiosa. Despertó aterrorizada dentro del cuerpo del autómata, dándose cuenta con horror: dentro del autómata sin vida, junto a ella, existía otra consciencia.\nNadie sabe qué creencia la impulsó a salvar a su amiga de las ruinas en llamas, o qué creencia la llevó a las afueras. Esta genio mecánica desconocida desapareció del mundo, dejando solo un informe de noticias sobre la explosión, piezas esparcidas por el suelo y una Plata sobreviviente.\n¿Qué clase de ser ha Despertado de ella?"
   },
   CollectionHall_57716_LockTip = {
-    Text = "Completa \"Núcleo Torcido\" en el vagar para desbloquear"
+    Text = "Desbloquear completando el errante \"Núcleo distorsionado\""
   },
   CollectionHall_57716_Title = {Text = "Erica"},
   CollectionHall_57717_Desc = {
-    Text = "<Title:Introducción>\nEl emisario y ejecutor de @2 a menudo toma forma humana para caminar entre el mundo.\nUn demonio puro—sin futuro, sin creencias, sin ideales.\nUsando el deseo como cebo y el caos como sustento, se deleita en engañar y tentar a los humanos.\nUn maestro en manipular reglas, aquellos que firman contratos con él lo pierden todo al final.\nIncluso los abogados más astutos no pueden ganar ni un centímetro de él.\nOcasionalmente, aparece con la apariencia de un niño, pero esto no hace que nadie baje la guardia.\nDespués de todo, su verdadero terror está muy por encima de las apariencias."
+    Text = "<Title:Resumen>\n@2 es el emisario y ejecutor, a menudo toma forma humana.\nUn demonio puro: sin futuro, sin fe, sin ideales.\nUsa el deseo como cebo, se alimenta del caos, disfruta engañando y tentando a los humanos.\nExperto en manipular reglas, quienes firman contratos con él pierden todo.\nNi el abogado más astuto puede obtener ventaja de él.\nA veces se disfraza de niño, pero esto no reduce la cautela hacia él.\nDespués de todo, su terror no reside en su apariencia"
   },
   CollectionHall_57717_LockTip = {
-    Text = "Completa el registro de operación especial \"Oda a la Rosa\" para desbloquear"
+    Text = "Desbloquea \"Alabanza de Rosas\" al completar Registro de Despacho"
   },
   CollectionHall_57717_Title = {Text = "\"N\""},
   CollectionHall_57718_Desc = {
-    Text = "<Title:Introducción>\nUna psiquiatra especializada en epilepsia, histeria e insomnio relacionado con la ansiedad.\nHábil en el uso de la hipnosis para guiar a los pacientes a revelar sus pensamientos internos.\nSe dice que todos sus pacientes encontraron su final de diversas maneras \"artísticas\", pero ella siempre lograba cambiar su identidad y reabrir su clínica antes de que llegara la policía.\nMuchas celebridades visitaron alguna vez su clínica, describiéndola como \"la mujer que guarda la mitad de los secretos de la ciudad de Londinium\".\nRogers fue un cliente de larga duración—¿quizás su inusual pasión artística también esté conectada con esta médico?"
+    Text = "<Title:Resumen>\nPsiquiatra especializada en epilepsia, histeria y trastornos de ansiedad e insomnio.\nExperta en usar la hipnosis para que los pacientes revelen sus secretos.\nSe dice que sus pacientes terminan suicidándose de maneras \"artísticas\", pero siempre cambia de identidad antes de que la policía llegue, reabriendo su consulta.\nMuchos personajes influyentes han visitado su clínica, describiéndola como \"la mujer que conoce la mitad de los secretos de Lentinién\".\nRogers fue uno de sus clientes habituales; tal vez su pasión artística anormal también esté relacionada con esta doctora"
   },
   CollectionHall_57718_LockTip = {
-    Text = "Desbloquear después de completar Operación Capítulo 1 \"Secreto del Este\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 1 \"secreto oriental\""
   },
   CollectionHall_57718_Title = {Text = "Clementine"},
   CollectionHall_57719_Desc = {
-    Text = "<Title:Introducción>\nUn destacado escultor de cera y el actual director del Museo de Cera de Rogers.\nDe niño, fue marginado debido a su tartamudeo y se le mofaban con la frase \"tan pobre que lo único que le quedaba era dinero\".\nCon un padre de alto rango, una madre mentalmente inestable y un impactante caso de secuestro a nivel nacional...\nBajo el peso de estos trágicos factores, Rogers vivió a la altura de las peores expectativas de todos, superando incluso a su madre para convertirse en el loco más infame de Scarborough.\nUn miembro muy popular entre las mujeres de la Asociación de Escultores, es un caballero extremadamente sereno—salvo cuando se menciona el tema del arte."
+    Text = "<Title:Introducción>\nUn escultor de cera que busca la excelencia, actual director del museo de cera de Rogers.\nDe niño, sufría de tartamudez y fue excluido, siendo objeto de burlas de \"tan pobre que solo le queda el dinero\".\nCon un padre en una posición elevada, una madre enloquecida, y un secuestro que conmocionó al país...\nBajo la influencia de estas desgracias, Rogers superó las expectativas y se convirtió en el loco más destacado de Scarborough.\nMiembro más popular entre las mujeres en la asociación de escultores, un caballero emocionalmente estable — Siempre que no se hable de arte"
   },
   CollectionHall_57719_LockTip = {
-    Text = "Desbloquear después de completar Investigación Operación Capítulo 2 \"En Nombre de la Escultura de Cera\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 2 \"en nombre de la escultura de cera\""
   },
   CollectionHall_57719_Title = {Text = "Rogers"},
   CollectionHall_57720_Desc = {
-    Text = "<Title:Synopsis>\nSu madre era una mecánica excepcional, renombrada por su habilidad y precios razonables.\nCuando ella tenía ocho años, su padre se fue al mar y nunca regresó. Ella y su madre dependían la una de la otra, administrando un taller de reparaciones mientras utilizaban piezas de repuesto para construir una moto unicyclo, esperando montarla juntas y cumplir el sueño juvenil de su madre.\nA los trece años, su madre falleció debido a una enfermedad. Para obtener más piezas para la motocicleta, aceptó una asignación de alto sueldo en un barco.\nDurante el viaje de regreso, el barco se atrapó en un enorme remolino durante una tormenta. Ella le dio su único traje de buceo a un amigo y aferró el colgante de nautilus de su madre mientras perecía en las aguas repletas de disolución, dejando solo escombros y una Plata a la deriva con la corriente."
+    Text = "<Title:Resumen>\nSu madre era una mecánica destacada y popular.\nA los ocho años, su padre se perdió en el mar, y ella y su madre manejaban un taller, soñando con construir una moto de una rueda para aventuras.\nA los trece, su madre murió, y ella tomó trabajos en barcos para conseguir piezas.\nEn una tormenta, dio su traje de buceo a un amigo y murió con el colgante de Nautilus de su madre, dejando solo restos y un núcleo de plata flotando en la corriente"
   },
   CollectionHall_57720_LockTip = {
-    Text = "Desbloquear tras despertar \"Nautila\""
+    Text = "Desbloqueado después de despertar a \"Nautila\""
   },
   CollectionHall_57720_Title = {Text = "Nautila"},
   CollectionHall_58148_Desc = {
-    Text = "Una pequeña princesa criada por la Gran Sacerdotisa del océano, venerada como su \"niña Santa\".\nCriada en lujo y mimos desde la infancia, es una verdadera dama. La pequeña sombrilla en su mano no solo protege su delicada piel, sino que también mantiene a raya todas las impurezas y cosas ominosas.\nAunque en el fondo sabe que ella misma es producto de algún \"mal augurio\": su nacimiento desafió las leyes naturales, destinada a convertirse en la \"madre\" y dar a luz al hijo profetizado.\nPasteles interminables, los vestidos más elegantes a la moda, incontables sirvientes girando a su alrededor... Se mueve por este mundo de abundantes comodidades materiales, encerrando bajo llave su miedo e inquietud interior.\nEste intento finalmente fracasa, pues un corazón libre no acepta compromiso alguno."
+    Text = "<Title:Introducción>\nUna pequeña princesa criada por la Gran Sacerdotisa del océano, venerada como su \"niña Santa\".\nCriada en lujo y mimos desde la infancia, es una verdadera dama. La pequeña sombrilla en su mano no solo protege su delicada piel, sino que también mantiene a raya todas las impurezas y cosas ominosas.\nAunque en el fondo sabe que ella misma es producto de algún \"mal augurio\": su nacimiento desafió las leyes naturales, destinada a convertirse en la \"madre\" y dar a luz al hijo profetizado.\nPasteles interminables, los vestidos más elegantes a la moda, incontables sirvientes girando a su alrededor... Se mueve por este mundo de abundantes comodidades materiales, encerrando bajo llave su miedo e inquietud interior.\nEste intento finalmente fracasa, pues un corazón libre no acepta compromiso alguno."
   },
   CollectionHall_58148_LockTip = {
-    Text = "Desbloquea después de despertar \"Murphy\""
+    Text = "Desbloqueado al despertar a \"Murphy\""
   },
   CollectionHall_58148_Title = {Text = "Murphy"},
   CollectionHall_59454_Desc = {
-    Text = "<Title:Introducción>\nUna chica de un pueblo pesquero costero, sus padres son marineros. Creció con su abuela, creyendo en los cuentos de hadas de su abuela—que son descendientes de Atlantis, y si hace muchos amigos, ellos la ayudarán a regresar a su hogar submarino.\nDespués de la muerte de su abuela, un propietario de acuario la contrató como guía, permitiéndole experimentar una infancia colorida.\nCuando los peces infectados por Disolución contaminaron el acuario, declaró quiebra. Desempleada, llevó a su medusa favorita de regreso a su pueblo aislado, pero pronto la Disolución se propagó a ella y a todo el pueblo.\nDespués de ser Despertada, su memoria se volvió confusa. Ella cree firmemente que es una \"gente del mar\" y sin descanso invita a amigos a visitar su hogar submarino."
+    Text = "<Title:Resumen>\nNiña de un pueblo pesquero costero, sus padres eran marineros y vivía con su abuela, creyendo en los cuentos de hadas que ella contaba sobre ser descendientes de Atlántida. Si crecía bien y hacía amigos, estos la ayudarían a regresar a su hogar bajo el mar.\nTras la muerte de su abuela, un dueño de acuario la contrató como guía, permitiéndole tener una infancia colorida.\nCuando los peces corroídos contaminaron el acuario, este quebró. Desempleada, llevó su medusa favorita a su pueblo, pero pronto la corrosión la alcanzó a ella y al pueblo.\nDespertada, con recuerdos confusos, cree ser una \"persona del mar\" e invita a sus amigos a visitar su hogar"
   },
   CollectionHall_59454_LockTip = {
-    Text = "Completa \"Todo como Siempre\" en El Errante para desbloquear"
+    Text = "Desbloquear completando el errante \"Todo como de costumbre\""
   },
   CollectionHall_59454_Title = {Text = "Aurita"},
   CollectionHall_59455_Desc = {
     Text = "<Title:Resumen>\nEl hombre al que se le atribuye la \"suerte absoluta\".\nGracias a este talento, era natural que se convirtiera en un jugador.\nPero también es un detective bastante bueno.\nY no solo eso, también es un hombre pobre, porque siempre gasta rápidamente el dinero que ganó.\nContradictorio y complejo. Esa es nuestra valoración completa sobre este hombre.\nLa diosa de la fortuna lo favorece, la misteriosa \"N\" lo favorece, e incluso el dueño más tacaño de la taberna le ofrece algunos descuentos.\nTodo el mundo lo favorece, pero él nunca se detiene por eso, sino que inicia un nuevo juego de aventura.\nÉl solo ama lo desconocido."
   },
   CollectionHall_59455_LockTip = {
-    Text = "Completa el registro de operación especial \"¡Feliz Caza!\" para desbloquear"
+    Text = "Desbloquea \"¡Buena Caza!\" al completar Registro de Despacho"
   },
   CollectionHall_59455_Title = {Text = "Ryker"},
   CollectionHall_59456_Desc = {
-    Text = "<Title:Introducción>\nNacida en una familia noble en declive, padeció de asma severa desde su nacimiento, pero siempre recibió mucho amor y cuidado de sus padres.\nDebido a la tortura de la enfermedad, rara vez salía de casa y a menudo contemplaba el final de su vida. Para elevar su ánimo, sus padres la llevaron en un raro viaje, pero ella contrajo inesperadamente Disolución.\nAl regresar a casa, sus padres, sintiéndose culpables, la enviaron a un sanatorio mientras ellos se iban al mar a ganar dinero para sus gastos médicos, viajando al mismo tiempo por el mundo en busca de una cura.\nCon el embate de la Disolución, su deseo de muerte creció más fuerte; sin embargo, abrumada por la culpa de causar angustia a sus padres, Continuamente Resistió su anhelo de muerte y liberación, tratando de no hacer que sus padres se entristecieran más.\nAl recibir la noticia de que sus padres se habían ahogado en un naufragio mientras iban a visitarla, ella, sin ningún apego al mundo, dejó silenciosamente el sanatorio por la noche, caminando paso a paso hacia las profundidades del océano.\nEn el momento en que el agua sumergió su cabeza, el líquido negro que goteaba de sus marcas de disolución triangulares se lavó, y su cuerpo, que había sufrido tanto, encontró una liberación indescriptible—esta fue la primera y única vez que pudo respirar libremente."
+    Text = "<Title:Introducción>\nNacida en una familia noble en declive, aunque sufre de asma severo desde nacimiento, siempre ha recibido suficiente amor de sus padres.\nDebido a su dolencia, no podía salir de casa y a menudo tenía pensamientos suicidas. Para mejorar su estado de ánimo, sus padres la llevaron una vez en un viaje, pero accidentalmente contrajo disolución.\nA su regreso, con gran sentimiento de culpa, sus padres la enviaron a un hospital, mientras buscaban ganar dinero en el mar para cubrir los gastos médicos y viajaban por el mundo en busca de un tratamiento.\nCon la invasión de la disolución, su deseo de morir se intensificó, pero sentía culpa por ser una carga para sus padres, y, para no herirlos más, aguantaba su anhelo de muerte y liberación.\nAl recibir la noticia de que sus padres se ahogaron en un accidente de barco mientras venían a visitarla, perdió todo apego al mundo y, en la noche, abandonó silenciosamente el hospital, dando pasos hacia lo profundo del mar.\nEn el momento en que el agua cubrió su cabeza, la oscura sustancia que goteaba de las marcas de la disolución se dispersó, y su cuerpo enfermo durante tanto tiempo encontró una liberación indescriptible—esta fue la primera y única vez que pudo respirar con facilidad"
   },
   CollectionHall_59456_LockTip = {
-    Text = "Desbloquea después de despertar \"Nymphaea\""
+    Text = "Desbloqueado tras despertar a\"nymphaea\""
   },
   CollectionHall_59456_Title = {Text = "Nymphaea"},
   CollectionHall_61045_LockTip = {
-    Text = "Limpiar la Operación 8-1 para desbloquear"
+    Text = "Desbloquear capítulo 8-1 de la operación de investigación"
   },
   CollectionHall_61045_Title = {
-    Text = "La menor: sinfonía final"
+    Text = "A menor: sinfonía final"
   },
   CollectionHall_62183_Title = {
     Text = "08 sinfonía final"
   },
   CollectionHall_62184_Desc = {
-    Text = "<Title:Introducción>\nEl renombrado director y músico. A pesar de su apariencia juvenil, sus actuaciones de sinfonía han recorrido el mundo, siempre agotando las entradas.\nComo un genio altamente aclamado en la música clásica, la información personal de Hameln sigue siendo desconocida, llamando la atención del Comité. A través de una prolongada investigación, descubrieron que los lugares de actuación de Hameln se superponían significativamente con las actividades de la Iglesia Luz del Templo.\nAntes de que pudieran descubrir la verdad, llegó a ellos—durante la invasión de Mythag por parte de la Iglesia Luz del Templo, Hameln desempeñó un papel fundamental.\nSolo entonces la gente se dio cuenta de que el verdadero escenario de este prodigio musical siempre había estado más allá del teatro."
+    Text = "<Title:Introducción>\nRenombrado director de orquesta y músico aclamado mundialmente. Aunque parece joven, sus presentaciones de sinfonía han recorrido el mundo, atrayendo multitudes en cada espectáculo.\nComo el más destacado genio del mundo de la música clásica, no se sabe nada de la vida privada de Hameln, lo que ha despertado la atención del comité. Durante una larga investigación, descubrieron que los lugares donde Hameln se presenta coinciden en gran medida con las actividades de la iglesia de la luz del templo.\nAntes de que encontraran la verdad, la verdad los encontró a ellos: en el incidente de invasión de Mitag por parte de la iglesia de la luz del templo, Hameln desempeñó un papel crucial.\nEn ese momento, la gente entendió que el verdadero escenario de este genio director estaba siempre fuera del teatro"
   },
   CollectionHall_62184_LockTip = {
-    Text = "Desbloquear después de completar la Operación Capítulo 8 \"Sinfonía Final\""
+    Text = "Desbloquear capítulo 8 de la operación de investigación \"Sinfonía final\""
   },
   CollectionHall_62184_Title = {Text = "Hameln"},
   CollectionHall_65503_Title = {
-    Text = "Retornante de Elworth"
+    Text = "Los regresantes de Elworth"
   },
   CollectionHall_65509_Desc = {
-    Text = "<Title:Introducción>\nUn pequeño gánster del Distrito Este y la hermana de \"24\". \nElla tiene tres habilidades únicas: robo menor, discutir y huir cuando las cosas se complican.\nNadie obtiene ni el más mínimo beneficio de ella.\nOh, y tiene un pequeño ratón llamado \"Marrón\" que a menudo la acompaña.\nMarrón es maduro y estable, formando un buen complemento a la personalidad de Jenkin.\nAsí, aunque hay incidentes frecuentes en el Este de Londinium de personas hambrientas cocinando ratones, Jenkin nunca ha entretenido tales pensamientos."
+    Text = "<Title:Resumen>\nUna pandillera del Este y hermana de \"24\".\nTiene tres habilidades: robar, pelear y huir.\nNadie saca provecho de ella.\nAh, y tiene un ratón llamado \"Brown\" que siempre la acompaña.\nBrown es maduro y serio, complementando bien a Jenkins.\nPor eso, aunque en el Este de Lentinion a menudo cocinan ratones, Jenkins nunca pensó en hacerlo"
   },
   CollectionHall_65509_LockTip = {
-    Text = "Desbloquear después de completar Investigación Operación Capítulo 2 \"En Nombre de la Escultura de Cera\""
+    Text = "Desbloquear después de superar la operación de investigación capítulo 2 \"en nombre de la escultura de cera\""
   },
   CollectionHall_65509_Title = {Text = "Jenkin"},
-  CollectionHall_65602_Title = {Text = "Feliz caza"},
+  CollectionHall_65602_Title = {
+    Text = "¡Buena caza!"
+  },
   CollectionHall_67375_Title = {
     Text = "09 final de un sueño largo"
   },
   CollectionHall_70283_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_70283_Title = {
     Text = "De Olvido  <▼>"
   },
   CollectionHall_70542_LockTip = {
-    Text = "Necesitas limpiar cualquier etapa del evento de carácter por tiempo limitado \"El Rey Dios Despierta: La Mirada de Aequor\""
+    Text = "Debes completar cualquier fase del evento de personaje por tiempo limitado \"Renacer del Rey Divino: Mirada del Mar Profundo\""
   },
   CollectionHall_70542_Title = {
-    Text = "Resurrección del Rey Dios: Mirada Aequor"
+    Text = "Renacer del Rey Divino: Mirada del Mar Profundo"
   },
   CollectionHall_70543_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Ola del Deseo: Deseo Caótico\""
+    Text = "Necesitas completar cualquier fase del evento de personaje limitado por tiempo \"Ola de deseo: Deseo caótico\""
   },
   CollectionHall_70543_Title = {
-    Text = "Ola del Deseo: Deseo Caótico"
+    Text = "Ola de deseo: Deseo caótico"
   },
   CollectionHall_70544_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Pastor de Almas: Camino de la Iglesia\""
+    Text = "Necesitas completar cualquier nivel del evento de personaje por tiempo limitado \"Pastor de Almas: Camino del Santuario\""
   },
   CollectionHall_70544_Title = {
-    Text = "El Pastor de Almas: El Camino de la Iglesia"
+    Text = "Pastor de Almas: Camino del Santuario"
   },
   CollectionHall_70545_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Banquete Ardiente: Ciudad en el Lago\""
+    Text = "Necesitas completar cualquier fase del evento de personaje por tiempo limitado \"Banquete ardiendo: Ciudad en el lago\""
   },
   CollectionHall_70545_Title = {
-    Text = "El Banquete Ardiente: La Ciudad en el Lago"
+    Text = "Banquete ardiente: Ciudad en el lago"
   },
   CollectionHall_70546_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Alineación de las Estrellas: Vientre Oscuro\""
+    Text = "Necesitas completar cualquier fase del evento de personaje por tiempo limitado \"Alineación de las estrellas: Útero Oscuro\""
   },
   CollectionHall_70546_Title = {
-    Text = "La alineación de las estrellas: Vientre Oscuro"
+    Text = "Alineación de las estrellas: Útero Oscuro"
   },
   CollectionHall_70547_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Puerta Universal: Prueba Final\""
+    Text = "Debes completar cualquier nivel del evento de personaje temporal \"Puerta de fenómenos: Prueba final\""
   },
   CollectionHall_70547_Title = {
     Text = "Puerta de fenómenos: Prueba final"
@@ -5892,22 +6239,22 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Sanación múltiple: Codificación de Memoria"
   },
   CollectionHall_70549_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Cuando se derrite la montaña nevada: La ambición de la bestia\""
+    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Cuando la montaña de nieve se derrita: Ambición de la bestia\""
   },
   CollectionHall_70549_Title = {
-    Text = "Cuando la Montaña de Nieve Se Derrite: La Ambición de la Bestia"
+    Text = "Cuando la montaña de nieve se derrita: Ambición de la bestia"
   },
   CollectionHall_70550_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Sinfonía无形: Sonido de Estruendo\""
+    Text = "Clear Event: \"Invisible Symphony: Roaring Machines\""
   },
   CollectionHall_70550_Title = {
-    Text = "Sinfonía Invisible: El Sonido del Trueno"
+    Text = "Sinfonía invisible: Sonido de Estruendo"
   },
   CollectionHall_70551_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Con el libro de rosas: Recuerdos de rosas\""
+    Text = "Necesitas completar cualquier fase del evento de personaje por tiempo limitado \"Con el libro de rosas: Recuerdos de la rosa\""
   },
   CollectionHall_70551_Title = {
-    Text = "Con el Libro de la Rosa: Recuerdos de la Rosa"
+    Text = "Con el libro de rosas: Recuerdos de la rosa"
   },
   CollectionHall_70552_LockTip = {
     Text = "Necesitas completar cualquier fase del evento de personaje limitado en el tiempo \"Sacrificio abismal: El nacimiento del Reino de Dios\""
@@ -5916,59 +6263,59 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Sacrificio abismal: El nacimiento del Reino de Dios"
   },
   CollectionHall_70553_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"La Magia de las Historias: Misterio del Guion\""
+    Text = "Necesitas completar cualquier fase del evento de personaje temporal \"La magia de la historia: Misterio de los guiones\""
   },
   CollectionHall_70553_Title = {
     Text = "La magia de la historia: Misterio de los guiones"
   },
   CollectionHall_70554_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Manual del Detective: Cuentos a la Luz de la Luna\""
+    Text = "Necesitas completar cualquier fase del evento de personaje por tiempo limitado \"Manual del detective: Cuentos bajo la luna\""
   },
   CollectionHall_70554_Title = {
-    Text = "Manual del Detective: Cuentos Bajo la Luz de la Luna"
+    Text = "Manual del detective: Cuentos bajo la luna"
   },
   CollectionHall_70555_LockTip = {
-    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Antes de que la Primavera Marchite: Cuentos del Jardín\""
+    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Antes de que la primavera se marchite: Recuerdos del jardín\""
   },
   CollectionHall_70555_Title = {
-    Text = "Antes de que la Primavera Se Marchite: Recuerdos del Jardí"
+    Text = "Antes de que la primavera se marchite: Recuerdos del jardín"
   },
   CollectionHall_70839_Desc = {
     Text = "<Title:Resumen>\nAduladora, vulgar y falsa. La directora del orfanato Lillian parece una actriz torpe interpretando el papel de una humilde mendiga en el escenario de fama y fortuna de Lentinium.\nElla corre de un lado a otro, suplicando torpemente ante los famosos para obtener unas monedas que le permitan mantener el orfanato a flote con gran dificultad. Guarda para sí misma las burlas y los insultos, y canta dulcemente para arrullar a los niños del orfanato.\nLondinium los ha abandonado, pero el orfanato Lilian no lo ha hecho. Sarah está preparada para hacer todo lo posible por proteger a estos niños y ayudarles a sobrevivir bajo la niebla y el frío viento de Londinium.\nPero su humilde ideal fracasó. Ella y los niños murieron víctimas de una conspiración por parte de la Asociación de Escultores. Para la Asociación de Escultores, ella y los niños que tanto amaba no eran más que granos de arena insignificantes dentro de un edificio majestuoso, carentes de valor y, aún más, de belleza. Sus vidas no importaban, y sus muertes ni siquiera valían la pena mencionarlas.\nElla lo dio todo. La llama se apagó rápidamente, y solo quedó el viento de Londinium, frío como siempre."
   },
   CollectionHall_70839_LockTip = {
-    Text = "Desbloquear al completar el primer capítulo"
+    Text = "Completa el capítulo 1 para desbloquear"
   },
   CollectionHall_70839_Title = {Text = "Sarah"},
   CollectionHall_70884_Desc = {
     Text = "<Title:A.F.185>\nLos representantes de diversos países firmaron el «Tratado de Mystia» en la Federación Constante, decidiendo cooperar conjuntamente para resistir la catástrofe y suprimir la fissura de fusión. Al mismo tiempo, los países llegaron a un consenso sobre las políticas de confidencialidad para ocultar la existencia de la catástrofe y encubrir el fenómeno de disolución.\nEste tratado establece que la Academia mantendrá su independencia, no será propiedad de ningún país, tendrá el derecho de establecer sucursales en cada país, comunicarse directamente con los líderes de cada país y obtener información relacionada con la catástrofe y la disolución.\nLa Universidad de Misag se convierte oficialmente en una organización transnacional completamente neutral.\n\n<Title:A.F.186>\nLas personas que participaron en la revisión y firma del tratado establecieron un comité de revisión permanente en Mystia, que cuenta con su propio equipo de acción para asegurar la implementación del tratado. Se estableció una reunión en una sala secreta, y se definió la estructura organizativa básica.\n\n<Title:A.F.187>\nLa Academia Misag fue renombrada oficialmente como Universidad de Misag.\nDurante el tiempo siguiente, el fenómeno de disolución ocurrió con mayor frecuencia y en mayor escala. La Universidad de Misag se situó en la primera línea, convirtiéndose en el pilar central de la humanidad en su lucha contra la disolución."
   },
   CollectionHall_70884_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_70885_Desc = {
     Text = "<Title:A.F.75>\nAlistair previó la aparición de una enorme grieta en el Reino de Leo, y Ward lideró a los investigadores para hacer frente a la situación. Muchos investigadores sacrificaron sus vidas en este incidente.\n\n<Title:A.F.77>\nLa grieta no se puede cerrar, pero ha comenzado a estabilizarse gradualmente. Con la cooperación y el apoyo del gobierno, Ward construyó una base de \"Visión de la Verdad\" sobre la enorme grieta.\nLa grieta enorme fue oficialmente numerada como L-01, también conocida como \"charca negra\".\n\n<Title:A.F.88>\nLa \"charca negra\" sufrió una mutación repentina y comenzó a expandirse, en ese momento la \"Visión de la Verdad\" en las áreas circundantes sufrió grandes pérdidas, y Ward también resultó herido durante la respuesta.\nDebido a que la charca negra no se podía cerrar, Tawil se sumergió en ella para mantener la estabilidad temporal de la charca.\n\n<Title:A.F.90>\nSe expandió la base de \"Visión de la Verdad\", se fundó la Academia Misag, y Ward fue nombrado el primer director.\nDesde entonces, las personas comenzaron a formar sistemáticamente investigadores con suficiente poder mental para resistir mejor la creciente crisis de disolución.\n\n<Title:A.F.92>\nLas heridas que Ward sufrió durante el incidente de la charca negra empeoraron y finalmente le causaron la muerte.\nLos restos de Ward fueron enterrados en la academia, y su tumba tiene la forma de una llave, dando inicio a la tradición de la gran tumba de llaves.\nEl núcleo de plata que se extrajo tras su muerte fue utilizado por Alistair para hacer la llave de plata, asignándole el número K-0001, y desde entonces Alistair se convirtió en el primer Guardián, activo en el mundo exterior.\nEse mismo año, Khlarcus, quien fue a investigar en Lemvahi en busca de un tratamiento para Ward, desapareció y desde entonces se desconoce su paradero."
   },
   CollectionHall_70885_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_70886_Desc = {
     Text = "<Title:A.F.306>\nHerbert recibió fondos de la Fundación Green y, con la ayuda de la Iglesia de la Linterna, estableció la Asociación de Escultores.\nEse mismo año, Doll ingresó a la Universidad de Misag. Como un académico genio, Doll, al unirse, participó directamente en la investigación realizada por estudiantes de posgrado y doctorado, y en los días siguientes impulsó enormemente el desarrollo de la tecnología de núcleo de plata de Misag.\n\n<Title:A.F.307>\nHerbert y la Iglesia de la Linterna atacaron Misag, intentando recuperar a la \"Santa\" que había sido sustituida años atrás.\n\n<Title:A.F.309>\nWilliam, un sobreviviente de un incidente de disolución, se unió a Misag bajo la recomendación del investigador Fengol.\n\n<Title:A.F.310>\nEl Comité de Revisión de la Universidad de Misag arrestó a la mayoría de los miembros de la Asociación de Escultores antes de que pudieran crecer más. Herbert y varios miembros clave escaparon y se fueron a la clandestinidad. Después, Herbert se acercó a Rogers para iniciar una colaboración.\nEse mismo año, Salvador asumió el cargo de obispo del Gran Santuario, y Czort se convirtió en decano interino.\n\n<Title:A.F.313>\nBajo las órdenes de Herbert, Rogers donó dinero al Asilo de Lily, convirtiéndose en el único patrocinador del asilo.\n\n<Title:A.F.314>\nOcurrió la gran explosión de Akut.\nBajo el envío de Alistair, William y Ramona fueron a Akut, donde encontraron a @3, que había perdido toda su memoria en las ruinas tras la explosión, y lo llevaron de regreso a Misag para un entrenamiento especial."
   },
   CollectionHall_70886_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_70887_Desc = {
     Text = "<Title:A.F.263>\nFrancis nace.\n\n<Title:A.F.289>\nTras perder a su hija, Francis se une a una expedición científica con destino a Elworth.\nEse mismo año, toda la expedición desaparece.\n\n<Title:A.F.290>\nRogers nace.\nEse mismo año, tras invocar accidentalmente a Lily en Elworth, Francis llega a Rai y, con la ayuda de la fundación, establece un hospital psiquiátrico y crea un espacio-tiempo estancado.\n\n<Title:A.F.292>\nDoll nace.\n\n<Title:A.F.297>\nHerbert ingresa en Mitag como estudiante nuevo, con 17 años.\n\n<Title:A.F.298>\nLa iglesia de la luz del templo realiza un ritual de invocación empleando a los santos gemelos. Dexter se cuela en el ritual y roba a Ramona, quien estaba a punto de ser usada como cuerpo divino, deteniendo así el ritual de la iglesia.\nEl ritual se declara fallido. Ramona se convierte en la hija adoptiva de Dexter.\n\n<Title:A.F.300>\nRogers es secuestrado por la \"figura de cera\". Más tarde, la \"figura de cera\" muere y Rogers es rescatado.\nEse mismo año, Salvador es despertado por el obispo de la gran catedral en aquel momento y sirve como sacerdote auxiliar en la zona de la gran catedral.\n\n<Title:A.F.304>\nHolt ingresa en Mitag como estudiante nuevo.\n\n<Title:A.F.305>\nHerbert, estudiante del sistema de despertares de la Universidad Mitag, viola las normas creando un cuerpo experimental. Tras ser descubierto, Herbert mata a su mentor, Crowley, y huye, con 25 años de edad."
   },
   CollectionHall_70887_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_70888_Desc = {
     Text = "<Title:B.F. ???>\nUna gran cantidad de desastres estalló globalmente, la catástrofe que arrasó el mundo destruyó vastas extensiones de tierra. Terremotos, inundaciones, desórdenes magnéticos, anomalías climáticas, uno tras otro; ciudades y asentamientos se hundieron bajo el agua, mientras que rocas antes enterradas en el fondo marino se elevaron formando nuevas montañas. La civilización humana sufrió graves daños.\n\n<Title:A.F. 0>\nLas antiguas tierras quedaron sumergidas por el mar, nuevas tierras emergieron a la superficie.\nEn este mundo completamente transformado, las personas abandonaron los antiguos calendarios y, llevando consigo los restos de la civilización, reconstruyeron con dificultad, ingresando en una nueva era: la era del Diluvio."
   },
   CollectionHall_70888_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_70888_Title = {
     Text = "B.F.¿¿¿???—A.F.0"
@@ -5977,19 +6324,19 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<Title:A.F.55>\nKhlarcus, a través de su investigación y otros métodos, se acercó proactivamente al Conclave de la Llave de Plata y logró unirse a él, con la esperanza de utilizar el poder del conclave para ayudar a la humanidad a reconstruirse.\nEse mismo año, Khlarcus notó las acciones de Ward y Tawil, comenzando a seguir sus movimientos.\n\n<Title:A.F.58>\nKhlarcus creó una llave de plata desechable, convirtiéndose en el nuevo líder del conclave: el Llave Maestro, y comenzó a utilizar el conclave para difundir conocimientos en secreto, ayudando a la humanidad a reconstruirse.\nEse mismo año, Khlarcus contactó a Ward y Tawil, prometiendo proporcionar a Ward cierta ayuda financiera y de personal.\n\n<Title:A.F.62>\nAlistair Owens nació en un hogar de un médico rural común en las afueras de Londinium.\n\n<Title:A.F.64>\nTras completar la investigación, Khlarcus reconoció las aspiraciones de Ward y, frente a la resistencia de Ward a ser restringido por las reglas del conclave, ambas partes establecieron una relación de cooperación equitativa bajo la sugerencia y el testimonio de Tawil.\nDespués de obtener ayuda financiera y de personal del conclave, la investigación de Ward avanzó, confirmando las características de la disolución, la relación entre la disolución y los mutantes, y resumió preliminarmente las características de las diferentes etapas de la Erosión de fusión.\n\n<Title:A.F.65>\nKhlarcus, Ward, Tawil, junto con varios miembros del conclave, formaron el primer equipo de investigadores dedicado a rastrear la disolución y detener la expansión de la disolución, y lo nombraron \"Visión de la Verdad.\"\n\n<Title:A.F.70>\nWard resumió nuevamente las características y patrones de la disolución y la Erosión de fusión, registrando por primera vez las características regionales de la disolución, y escribió \"Primer Estudio sobre la Disolución y sus Patrones,\" para que los nuevos miembros del equipo de investigación lo revisaran.\n\n<Title:A.F.72>\nWard rescató a Alistair de una familia que había sido destruida por la disolución, tomándolo como su estudiante.\nEse mismo año, la escala de \"Visión de la Verdad\" de Ward y sus seguidores comenzó a expandirse, llamando la atención de las autoridades."
   },
   CollectionHall_70889_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_70890_Desc = {
     Text = "<Title:A.F.30>\nWard Philips nació en una familia adinerada en la antigua ciudad de Shalom, en la parte oriental de la República de Agro.\n\n<Title:A.F.38>\nKhlarcus nació. Poco después de su nacimiento, sus padres fallecieron y se quedó con su hermana, luchando por sobrevivir.\n\n<Title:A.F.48>\nDesde pequeño, Ward mostró un talento en química y física, y a los 18 años ingresó en la Facultad de Química de la Universidad Estatal de Moswetuset, convirtiéndose en estudiante del famoso químico Nathaniel Milton.\n\n<Title:A.F.50>\nEl abuelo de Ward, el sacerdote Roger Phillips, falleció, y luego su padre desapareció. Ward investigó en la casa familiar y siguió los pasos de su padre hasta el Reino de Leo, donde descubrió el secreto familiar oculto durante años: una fórmula misteriosa obtenida a partir de los paganos (Conclave de la Llave de Plata) durante la caza de brujas.\nLa antigua fórmula estaba registrada en un rollo de pergamino, de la cual varias partes estaban dañadas. Ward, tras años de experimentos, logró completarla a duras penas.\n\n<Title:A.F.53>\nBasándose en la fórmula completada, Ward logró crear la primera llave de plata. Debido a un defecto en la fórmula, esta llave se destruyó tras un uso, no pudiendo ser utilizada de nuevo.\nSin embargo, gracias a esta llave de plata desechable, Ward se encontró con el Executor del Cuerpo de Sabiduría, Tawil, quien le informó que el mundo estaba a punto de enfrentar \"la calamidad oscura\".\nDecidido a detener la calamidad, Ward llegó a un acuerdo con Tawil, enlazándose con él para obtener el método de creación del Despertado y la fórmula completa de la llave de plata.\nEn el tiempo siguiente, Ward viajó por todas partes, investigando la Disolución y las grietas, y les dio nombre, intentando encontrar un método para resistir la Disolución."
   },
   CollectionHall_70890_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_70891_Desc = {
     Text = "Tras un año de estudios y entrenamiento en el programa preliminar, @3 fue oficialmente investido como Guardián del Secreto y comenzó a liderar a los Despertados y otras fuerzas del campus en la investigación de eventos relacionados con la disolución.\nEse mismo año, la Iglesia de la Lámpara, en alianza con espíritus internos de la escuela, volvió a invadir Mitag, causando disturbios en la Piscina Negra, abriendo la Puerta Extrema y atrayendo la atención de la Voluntad Suprema.\nCuando Kadath estaba a punto de ser consumido por la disolución, @3 absorbió la autoridad de los tres cuerpos fundamentales y se enfrentó a la mirada de la Voluntad Suprema desde el interior de la puerta.\nFinalmente, la Voluntad Suprema volvió a dormir y Kadath fue salvado.\n@3 falleció en el cumplimiento de su deber.\nDebido a que todos los registros relacionados quedarán disueltos y no podrán ser conservados, Mitag decidió hacer una excepción sellando la llave de plata que utilizó en vida y guardándola en el museo histórico de la escuela, como homenaje a sus logros.\nNadie conocerá su nombre, pero el número K-0617 permanecerá para siempre.\n\n."
   },
   CollectionHall_70891_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_71007_Desc = {
     Text = "La marea de la conciencia espiritual trae ecos de la antigüedad, y el alma alojada en el núcleo de plata refleja la proyección de una voluntad superior."
@@ -5998,43 +6345,43 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Oleada de la Conciencia"
   },
   CollectionHall_71008_Desc = {
-    Text = "El pionero pereció aquí, sin embargo, el Investigador avanza, pues el camino de la supervivencia no conoce fin."
+    Text = "El pionero falleció aquí, el investigador continúa su arduo viaje, el camino de la supervivencia nunca tiene fin."
   },
   CollectionHall_71008_Title = {
     Text = "El viaje continúa entre el polvo"
   },
   CollectionHall_71009_Desc = {
-    Text = "El mensajero con seis alas de plata desciende al Pozo Negro a través de la Puerta de la Existencia, trayendo guía primordial y el mensaje de la verdad."
+    Text = "El mensajero de las seis alas plateadas cruza la puerta de la existencia y desciende sobre la charca negra, trayendo la orientación primigenia y el mensaje de la verdad."
   },
   CollectionHall_71009_Title = {
     Text = "Cruza la puerta y llega"
   },
   CollectionHall_71010_Desc = {
-    Text = "Invasores de otro mundo, esparciendo muerte y sombra en el mundo despierto con el triángulo invertido."
+    Text = "Invasor del más allá, con un triángulo invertido, siembra la muerte y la oscuridad en el mundo despierto."
   },
   CollectionHall_71010_Title = {
     Text = "Sonata de la Crisis"
   },
   CollectionHall_71011_Desc = {
-    Text = "El pasado y el futuro de los estudiantes y profesores de Mitag están enterrados aquí."
+    Text = "Aquí descansan el pasado y el futuro de los estudiantes y profesores de Missaga."
   },
   CollectionHall_71011_Title = {
     Text = "Lluvia sobre la Tumba de Llaves"
   },
   CollectionHall_71012_Desc = {
-    Text = "El principio de supervivencia, la esperanza de supervivencia, radica en un destello de la Llave de Plata.\nEn este momento, el heredero inscribe una tableta de piedra, y el buscador hace un voto aquí."
+    Text = "La razón de la supervivencia y la esperanza de la supervivencia residen en el destello de la Llave de Plata. \nEn este momento, el Heredero graba su inscripción, y el Buscador pronuncia su juramento aquí."
   },
   CollectionHall_71012_Title = {
     Text = "Esperanza de continuidad"
   },
   CollectionHall_71013_Desc = {
-    Text = "En cuanto a la Investigación sobre la Plata, Despertando espíritus de lugares altos.\nEsa es la última esperanza de la humanidad después de la Llegada de la Disolución."
+    Text = "La investigación sobre el núcleo de plata despierta la conciencia espiritual proveniente de entidades superiores.\nEsa es la última esperanza de la humanidad desde la llegada de la disolución."
   },
   CollectionHall_71013_Title = {
     Text = "Espíritu de Despertar"
   },
   CollectionHall_71014_Desc = {
-    Text = "Los pasos de la noche persiguen al explorador— esa sombra se alarga en el reino débilmente iluminado."
+    Text = "El paso de la noche persigue al explorador: la sombra se alarga aún más en el ámbito de luz tenue y difusa."
   },
   CollectionHall_71014_Title = {
     Text = "Víspera del olvido"
@@ -6046,14 +6393,14 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Herencia del Camino de Búsqueda"
   },
   CollectionHall_71016_Desc = {
-    Text = "Antes de que se acerquen los días finales, revela el prólogo llamado Inscripción en el recordado Londinium."
+    Text = "Antes de que lleguen los últimos días, en Lentiniun que aún no ha sido olvidado, descubre el prólogo llamado Grabado."
   },
   CollectionHall_71016_Title = {Text = "Del Olvido"},
   CollectionHall_71017_Desc = {
     Text = "El agua negra y viscosa erosiona la percepción de la realidad, la marea del tiempo avanza inexorablemente, y donde fluye la historia, la memoria y la existencia se convierten en la nada."
   },
   CollectionHall_71017_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71017_Title = {
     Text = "Dominio de la Marea Negra Devoradora"
@@ -6062,25 +6409,25 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Lo oculto y la verdad están esparcidos como estrellas, llamando a los estudiantes de Mitag a explorar paso a paso."
   },
   CollectionHall_71018_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71018_Title = {
     Text = "Viaje de exploración y reconocimiento"
   },
   CollectionHall_71019_Desc = {
-    Text = "Donde las almas valientes se encuentran en caminos estrechos, los valientes prevalecen."
+    Text = "En un camino estrecho, el valiente vence."
   },
   CollectionHall_71019_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71019_Title = {
     Text = "Encuentro inesperado en el camino estrecho"
   },
   CollectionHall_71020_Desc = {
-    Text = "Como un Guardián de Mythag que aparece una vez cada siglo, tu misión no es proporcionar educación preescolar a los niños del Distrito Este en las calles."
+    Text = "Como guardián del secreto de Missaga, un guardián de un siglo, tu tarea no es hacer educación preescolar para los niños del este del pueblo."
   },
   CollectionHall_71020_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71020_Title = {
     Text = "Conflicto callejero"
@@ -6089,16 +6436,16 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Atrapados en la niebla densa, no solo estaban los investigadores de Missaga."
   },
   CollectionHall_71021_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 1-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»"
   },
   CollectionHall_71021_Title = {
     Text = "Viaje a través de la niebla nocturna"
   },
   CollectionHall_71022_Desc = {
-    Text = "Atrapado en el conflicto, atrapado en la locura. Deja que el alma inquieta derrame su ferviente lamento."
+    Text = "Envuélvete en el conflicto, sumérgete en la locura. Deja que el alma inquieta desborde un grito ferviente y desesperado."
   },
   CollectionHall_71022_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71022_Title = {
     Text = "Locura de deseo apresurado"
@@ -6107,34 +6454,34 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Acércate, acércate, acércate."
   },
   CollectionHall_71023_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71023_Title = {
     Text = "Amenaza opresiva"
   },
   CollectionHall_71024_Desc = {
-    Text = "Esto es desahogo, liberación, un grito de batalla feroz, una bestia de locura atrapada en el caos."
+    Text = "Esta es una purga, una liberación, un grito de guerra violento, una bestia enloquecida atrapada."
   },
   CollectionHall_71024_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71024_Title = {
     Text = "Asalto Rabioso"
   },
   CollectionHall_71025_Desc = {
-    Text = "Aguanta un minuto más en la adversidad; el siguiente segundo será tu triunfo."
+    Text = "Aguanta un minuto más en la adversidad, y en el próximo segundo será tu victoria."
   },
   CollectionHall_71025_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71025_Title = {
     Text = "Voluntad inquebrantable"
   },
   CollectionHall_71026_Desc = {
-    Text = "La neblina de Londinium es densa y pesada, persistiendo todo el año."
+    Text = "La niebla de Lentinium es espesa y densa, y nunca se disipa."
   },
   CollectionHall_71026_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71026_Title = {
     Text = "Batalla en la noche de niebla"
@@ -6149,106 +6496,106 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Las reglas del museo de cera son tres: primero, no tocar las figuras de cera; segundo, no destapar las figuras de cera; tercero, no derramar sangre en el museo de cera. Bajo ningún concepto debes violar estas reglas."
   },
   CollectionHall_71028_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71028_Title = {
     Text = "Museo de Cera Terrorífico"
   },
   CollectionHall_71029_Desc = {
-    Text = "En la noche onírica, una existencia de tiempos antiguos despierta. Su aliento rebosa, y incluso una ligera exhalación es suficiente para sacudir la tierra."
+    Text = "En la noche soñadora, un ser antiguo despierta. Su respiración fluye y un ligero suspiro es suficiente para conmover la tierra."
   },
   CollectionHall_71029_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71029_Title = {
     Text = "Noche Ilusoria Eterna"
   },
   CollectionHall_71030_Desc = {
-    Text = "Cuando los alrededores gradualmente se oscurecen y la razón se desvanece silenciosamente con la luz, la vela de la esperanza titila y disminuye. Vago solo en confusión."
+    Text = "Cuando a mi alrededor todo se vuelve oscuro y sombrío, la razón desaparece silenciosamente de la luz, la vela de la esperanza titila casi extinguiéndose, y yo deambulo confundido en la soledad."
   },
   CollectionHall_71030_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71030_Title = {
     Text = "Cámara oscura y profunda"
   },
   CollectionHall_71031_Desc = {
-    Text = "En las sombras se esconde algo, su ojo fantasmagóricamente verde parpadea."
+    Text = "Lo que se esconde en las sombras, brilla con ojos verdosos."
   },
   CollectionHall_71031_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71031_Title = {
     Text = "Emboscada de sombras"
   },
   CollectionHall_71032_Desc = {
-    Text = "Mantén la calma, mantente vigilante, mantente reflexivo."
+    Text = "Mantén la calma, mantén la alerta, sigue pensando."
   },
   CollectionHall_71032_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71032_Title = {
     Text = "Pensar con calma"
   },
   CollectionHall_71033_Desc = {
-    Text = "El acero es el esqueleto de la industria, y el vapor es el aliento de la tecnología. El vapor inagotable arde dentro de los pulmones de la era."
+    Text = "El acero es el hueso de la industria, el vapor es la respiración de la tecnología. El vapor inagotable arde en los pulmones de la época."
   },
   CollectionHall_71033_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71033_Title = {
     Text = "Espacio de vapor"
   },
   CollectionHall_71034_Desc = {
-    Text = "En una noche que debería haber sido silenciosa, escucha el rugido del acero."
+    Text = "En una noche que debería ser silenciosa, escucha el rugido del acero."
   },
   CollectionHall_71034_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71034_Title = {
     Text = "Agitación de acero"
   },
   CollectionHall_71035_Desc = {
-    Text = "El río estrellado fluye, la vasta noche es ilimitada. Los ecos del gran mar, las corrientes fantasmales se agitan."
+    Text = "Río de estrellas fluye, noche infinita. Eco del océano, corriente ilusoria se precipita."
   },
   CollectionHall_71035_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71035_Title = {
     Text = "Río de estrellas y noche infinita"
   },
   CollectionHall_71036_Desc = {
-    Text = "La Estrella de la Muerte ahora brilla sobre tu cabeza."
+    Text = "La estrella que presagia la muerte ya brilla sobre tu cabeza."
   },
   CollectionHall_71036_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71036_Title = {
     Text = "Presagio de locura"
   },
   CollectionHall_71037_Desc = {
-    Text = "Antes de salir, los estudiantes habían enterrado un futuro distante en la Tumba de la Llave. Con clara resolución, enfrentaron las crecientes mareas de la muerte."
+    Text = "Antes de partir, los estudiantes ya habían enterrado un futuro distante en la tumba de la llave. Con una clara comprensión, enfrentaron la ola de muerte."
   },
   CollectionHall_71037_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71037_Title = {
     Text = "Determinación sacrificial"
   },
   CollectionHall_71038_Desc = {
-    Text = "Las muñecas se toman de las manos. Bailan juntas y son buenas amigas."
+    Text = "Las muñecas se toman de las manos. Bailan juntas, son buenas amigas."
   },
   CollectionHall_71038_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 1-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»"
   },
   CollectionHall_71038_Title = {
     Text = "Baile de la muñeca"
   },
   CollectionHall_71039_Desc = {
-    Text = "A ella le gusta abrir la claraboya de la torre del reloj y mirar hacia la suave y brillante luna con sus compañeros."
+    Text = "A ella le encantaba abrir la claraboya de la torre del reloj y contemplar junto con sus compañeros la luna suave y brillante."
   },
   CollectionHall_71039_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 1-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»"
   },
   CollectionHall_71039_Title = {
     Text = "Luna en la niebla"
@@ -6257,142 +6604,142 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "El viejo Charlie tiene un gato atigrado que ama mucho"
   },
   CollectionHall_71040_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 1-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»"
   },
   CollectionHall_71040_Title = {
     Text = "El viejo Charlie y su gato atigrado"
   },
   CollectionHall_71041_Desc = {
-    Text = "¿Puedes escapar de la mesa de operaciones, escapar del taller? ¿Escapar de la niebla espesa y escapar del empobrecido East End? Los niños no tienen a dónde huir."
+    Text = "¿Puedes escapar de la mesa de operaciones, del asilo? ¿Puedes escapar de la niebla densa y de la pobreza del este? Los niños no tienen escape."
   },
   CollectionHall_71041_LockTip = {
-    Text = "Completar \"Operación de investigación\" · Difícil 1-8 para desbloquear"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»: Dificultad"
   },
   CollectionHall_71041_Title = {
     Text = "Huida ingenua"
   },
   CollectionHall_71042_Desc = {
-    Text = "La niebla se está volviendo más espesa. Ah, la niebla sofocante."
+    Text = "La niebla se vuelve más densa. ¡Ah, esta niebla asfixiante!"
   },
   CollectionHall_71042_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 1-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»"
   },
   CollectionHall_71042_Title = {
     Text = "Niebla espesa"
   },
   CollectionHall_71043_Desc = {
-    Text = "Desde entonces, sus ojos solo han podido contemplar el cielo, y sus pensamientos solo se han compartido con la luna."
+    Text = "Desde entonces, sus ojos solo pueden mirar al cielo, y sus preocupaciones solo pueden confiarse a la luna."
   },
   CollectionHall_71043_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 1-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»"
   },
   CollectionHall_71043_Title = {
     Text = "Las preocupaciones de Aigis"
   },
   CollectionHall_71044_Desc = {
-    Text = "Medianoche en el asilo, en medio de la repentina densa niebla, los guardianes abren sus ojos carmesí."
+    Text = "Medianoche en el hospicio, en la densa niebla repentina, los acechadores abren sus ojos carmesíes."
   },
   CollectionHall_71044_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 1-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»"
   },
   CollectionHall_71044_Title = {
     Text = "Momento de niebla"
   },
   CollectionHall_71045_Desc = {
-    Text = "Una mariposa dorada está dibujada en el papel, con sus bordes arrugados cuidadosamente aplanados. Incluso lleva un toque de dulzura a caramelo."
+    Text = "En el papel hay una mariposa dorada, los bordes arrugados están cuidadosamente alisados, y huele a caramelo"
   },
   CollectionHall_71045_LockTip = {
-    Text = "Completar \"Operación de Investigación\" · Difícil 1-8 para desbloquear"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»: Dificultad"
   },
   CollectionHall_71045_Title = {
     Text = "Papel de caramelo que cae"
   },
   CollectionHall_71046_Desc = {
-    Text = "El extraño pájaro hinchado extiende sus alas en la cima del tejado del reloj antes de caer al suelo en su intento de alcanzar el sol inalcanzable."
+    Text = "El ave voladora, grotesca y voluminosa, abrió el techo del campanario y cayó al suelo antes de poder volar hacia el sol inalcanzable."
   },
   CollectionHall_71046_LockTip = {
-    Text = "Desbloquear al completar \"Operación de Investigación\" · Difícil 1-8"
+    Text = "Pasar Capítulo Olvidado, capítulo 1 «Secretos del Este»: Dificultad"
   },
   CollectionHall_71046_Title = {
     Text = "Ave del campanario"
   },
   CollectionHall_71047_Desc = {
-    Text = "Bailan desenfrenadamente, cantan en voz alta, anhelan a Caro, ya han sido resucitados."
+    Text = "Ellos bailan frenéticamente, cantan a voz en cuello, anhelan devorar carne y sangre, ya han resucitado."
   },
   CollectionHall_71047_LockTip = {
-    Text = "Completar \"Operación de investigación\" · Difícil 2-11 para desbloquear"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»: Dificultad"
   },
   CollectionHall_71047_Title = {
     Text = "Distorsión de fusión"
   },
   CollectionHall_71048_Desc = {
-    Text = "Una gran determinación embalada en un pequeño cuerpo. Corre hacia adelante, llevando su libertad y esperanza."
+    Text = "Una gran determinación entra en un pequeño cuerpo. Corre hacia adelante, con su libertad y esperanza."
   },
   CollectionHall_71048_LockTip = {
-    Text = "Completar \"Operación de investigación\" · Difícil 2-11 para desbloquear"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»: Dificultad"
   },
   CollectionHall_71048_Title = {
     Text = "Valor de las ratas"
   },
   CollectionHall_71049_Desc = {
-    Text = "Tienen piel delicada, ojos ágiles y sonrisas radiantes. Bienvenidos, bienvenidos, nuevos amigos."
+    Text = "Su piel es suave, sus ojos son expresivos y su sonrisa es radiante. ¡Bienvenido, nuevo amigo!"
   },
   CollectionHall_71049_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71049_Title = {
     Text = "Noche en el museo de cera"
   },
   CollectionHall_71050_Desc = {
-    Text = "El desplazamiento ocasional de esculturas de cera es un fenómeno normal en el museo. Si escuchas pasos, por favor, da la vuelta rápidamente; si sientes que alguien presiona contra tu espalda, no te des la vuelta en absoluto."
+    Text = "El desplazamiento ocasional de las figuras de cera es un fenómeno normal dentro del museo. Si escuchas pasos, por favor vuelve la cabeza a tiempo; si sientes que alguien ya está pegado a tu espalda, bajo ningún concepto debes girarte."
   },
   CollectionHall_71050_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71050_Title = {
     Text = "Rostro congelado"
   },
   CollectionHall_71051_Desc = {
-    Text = "La luz de las velas parpadea, los látigos crujen. Bienvenido a la fiesta de Pandia. Por favor, sigue el ritmo del juego y abraza las dulces recompensas."
+    Text = "La llama crepita, el látigo chasquea, ¡bienvenido a la fiesta de Pandia! Sigue el ritmo del juego y recibe la dulce recompensa."
   },
   CollectionHall_71051_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71051_Title = {
     Text = "Juego Dulce"
   },
   CollectionHall_71052_Desc = {
-    Text = "¡No te muevas! Déjame dibujar la sonrisa más hermosa en ti."
+    Text = "No te muevas, déjame dibujarte la sonrisa más hermosa."
   },
   CollectionHall_71052_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71052_Title = {
     Text = "Escultor de estatuas"
   },
   CollectionHall_71053_Desc = {
-    Text = "El puesto está vacío, esperando por ti."
+    Text = "El stand está vacío, te están esperando."
   },
   CollectionHall_71053_LockTip = {
-    Text = "Completar \"Operación de Investigación\" · Difícil 2-11 para desbloquear"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»: Dificultad"
   },
   CollectionHall_71053_Title = {
     Text = "En el momento de la colada"
   },
   CollectionHall_71054_Desc = {
-    Text = "Eran una vez sirvientes, plebeyos e incluso nobles. En el pasado, eran extraños, pero ahora caminan de la mano, actuando juntos en la alegre comedia."
+    Text = "Fueron sirvientes, ciudadanos comunes e incluso nobles. En el pasado no se conocían, pero ahora caminan juntos tomados de la mano, interpretando una comedia feliz."
   },
   CollectionHall_71054_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71054_Title = {
     Text = "Representación de roles"
   },
   CollectionHall_71055_Desc = {
-    Text = "Emergiendo de la Escultura de Cera había una dama hermosa, una dama temerosa, una dama tímida y una dama loca. No me malinterpretes—todas son la misma dama."
+    Text = "Una hermosa señorita, una señorita aterrorizada, una señorita cobarde y una señorita enloquecida salen de la figura de cera. No te equivoques, todas son la misma señorita."
   },
   CollectionHall_71055_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71055_Title = {
     Text = "Señorita 24"
@@ -6401,16 +6748,16 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Ese paso es un abismo que ella jamás podrá atravesar."
   },
   CollectionHall_71056_LockTip = {
-    Text = "Completa \"Un Paso Lejos\" en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Un paso de distancia\""
   },
   CollectionHall_71056_Title = {
-    Text = "Un paso más cerca"
+    Text = "Un paso de distancia"
   },
   CollectionHall_71057_Desc = {
-    Text = "Sus incursiones son tan rápidas como el fuego salvaje, y sus blades son indudablemente afilados."
+    Text = "Su emboscada es rápida como el fuego, su hoja es imparable."
   },
   CollectionHall_71057_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71057_Title = {
     Text = "Ataque rápido"
@@ -6419,34 +6766,34 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Ven al jardín por la noche, shh, es una cita secreta entre la rosa y tú."
   },
   CollectionHall_71058_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\""
+    Text = "Completa \"Oda a la Rosa\" en el Registro de Despliegue"
   },
   CollectionHall_71058_Title = {
     Text = "secreto de la rosa"
   },
   CollectionHall_71059_Desc = {
-    Text = "Este es el clímax de la actuación, una humilde fantasía.\nDeja que la orquesta vuele, incluso si esta noche debo marchitarme.\nCanta hasta el acto final."
+    Text = "Este es el clímax de la obra, este es el delirio de lo insignificante.\n¡Que la orquesta suene con intensidad, aunque yo me marchite esta noche!\nCanta hasta el último momento."
   },
   CollectionHall_71059_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\" en dificultad Difícil"
+    Text = "Completa \"Oda a la Rosa\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_71059_Title = {
     Text = "Rapsodia del final"
   },
   CollectionHall_71060_Desc = {
-    Text = "La mirada del Padre era como la luz de una vela, brillando intensamente sobre ella, permitiéndole engañarse al pensar que era lo suficientemente cálida.\nHasta que esa llama finalmente se extinguió, se dio cuenta de que no era más que un feo trozo de cera, y el calor de esa mirada ya había desaparecido en recuerdos lejanos."
+    Text = "La mirada del padre era como una vela que la observaba brillantemente; ella se engañaba a sí misma creyendo que era suficientemente cálida.\nHasta que la llama finalmente se apagó, y solo entonces vio que no era más que un feo trozo de cera, y que la calidez de aquella mirada había desaparecido fríamente en los recuerdos lejanos."
   },
   CollectionHall_71060_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\""
+    Text = "Completa \"Oda a la Rosa\" en el Registro de Despliegue"
   },
   CollectionHall_71060_Title = {
     Text = "Mirada en enfriamiento"
   },
   CollectionHall_71061_Desc = {
-    Text = "La intención de matar sigue como una sombra, y la muerte se cierne sobre nosotros.\nDate prisa y escapa mientras aún tienes una oportunidad."
+    Text = "La intención de matar los sigue como una sombra, la muerte pende sobre sus cabezas. \nHuyan rápido, si aún tienen oportunidad."
   },
   CollectionHall_71061_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\""
+    Text = "Completa \"Oda a la Rosa\" en el Registro de Despliegue"
   },
   CollectionHall_71061_Title = {
     Text = "Danza de la destrucción"
@@ -6455,131 +6802,131 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "<Yellow:Caída del telón, el adiós más espléndido.>"
   },
   CollectionHall_71062_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\""
+    Text = "Completa \"Oda a la Rosa\" en el Registro de Despliegue"
   },
   CollectionHall_71062_Title = {
     Text = "Pétalos caen suavemente"
   },
   CollectionHall_71063_Desc = {
-    Text = "Un invitado no deseado, siguiendo tu sombra."
+    Text = "Un invitado no solicitado, siguiendo tu sombra."
   },
   CollectionHall_71063_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\""
+    Text = "Completa \"Oda a la Rosa\" en el Registro de Despliegue"
   },
   CollectionHall_71063_Title = {
     Text = "Caminata de almas"
   },
   CollectionHall_71064_Desc = {
-    Text = "Hay un par de ojos mirándote a través de la cortina de cuentas."
+    Text = "Unos ojos te observan fijamente desde detrás de un velo de cuentas."
   },
   CollectionHall_71064_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\""
+    Text = "Completa \"Oda a la Rosa\" en el Registro de Despliegue"
   },
   CollectionHall_71064_Title = {
     Text = "Levantar la cortina de perlas"
   },
   CollectionHall_71065_Desc = {
-    Text = "Esa figura es solitaria, esa canción es desolada.\nEn esta noche tranquila y desierta."
+    Text = "Esa figura está sola, su canto es solitario.\nEn esta noche tranquila y desierta."
   },
   CollectionHall_71065_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\""
+    Text = "Completa \"Oda a la Rosa\" en el Registro de Despliegue"
   },
   CollectionHall_71065_Title = {
     Text = "Prólogo de la rosa"
   },
   CollectionHall_71066_Desc = {
-    Text = "Esta historia oculta está llena de corrientes turbulentas, inauditas para cualquiera.\nA partir de este día, que nunca olvidemos el uno al otro."
+    Text = "Esta historia oculta es intensa y desconocida para todos. \nOjalá que, desde ahora en adelante, tú y yo nunca la olvidemos."
   },
   CollectionHall_71066_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\" en dificultad Difícil"
+    Text = "Completa \"Oda a la Rosa\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_71066_Title = {
     Text = "Voz interior"
   },
   CollectionHall_71067_Desc = {
-    Text = "¡Mira, y canta alabanzas! \nEste magnífico oro y rojo llena la pupila."
+    Text = "¡Mira con atención, celebra! \nEste rojo dorado magnífico llena por completo tus pupilas."
   },
   CollectionHall_71067_LockTip = {
-    Text = "Completa el registro especial \"Oda a la Rosa\" en dificultad Difícil"
+    Text = "Completa \"Oda a la Rosa\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_71067_Title = {
     Text = "Himno a la Rosa"
   },
   CollectionHall_71068_Desc = {
-    Text = "Distribuido en medio del flujo de órdenes, logrando la victoria en las decisiones fugaces de la batalla."
+    Text = "Ubicado entre el flujo de instrucciones, logra la victoria en un instante decisivo."
   },
   CollectionHall_71068_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71068_Title = {
     Text = "Momento del destino"
   },
   CollectionHall_71069_Desc = {
-    Text = "Las corrientes magnéticas del exterior interfieren con los pensamientos de la fase actual."
+    Text = "Corriente magnética proveniente del exterior que interfiere los pensamientos de la fase actual."
   },
   CollectionHall_71069_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71069_Title = {
     Text = "Corriente magnética de fase"
   },
   CollectionHall_71070_Desc = {
-    Text = "El suministro es abundante y esperamos tus selecciones."
+    Text = "Abastecimiento abundante, esperamos su compra."
   },
   CollectionHall_71070_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71070_Title = {Text = "Siesta"},
   CollectionHall_71071_Desc = {
-    Text = "El abismo sin fondo abre su fauces, tragando la cordura del buscador en un abrir y cerrar de ojos."
+    Text = "El abismo negro sin fondo se abre con una herida, devorando repentinamente la cordura del buscador en una sola mirada."
   },
   CollectionHall_71071_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71071_Title = {
     Text = "Miedo al Abismo Corrosivo"
   },
   CollectionHall_71072_Desc = {
-    Text = "Este es un mundo sin luz construido de líneas verticales, donde exploradores tenaces usan instrumentos de precisión para separar las aguas de negrura intensa, mirando hacia las sombras detrás de la Puerta."
+    Text = "Este es un mundo oscuro construido por líneas verticales, donde exploradores decididos utilizan instrumentos precisos para apartar las aguas negras y observar las sombras vacías detrás de la puerta."
   },
   CollectionHall_71072_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71072_Title = {
     Text = "Sombra ilusoria sin luz"
   },
   CollectionHall_71073_Desc = {
-    Text = "El antiguo Sueño tembló, se estremeció y colapsó debido a la intención de lucha de los visitantes."
+    Text = "El Sueño Antiguo tiembla, se estremece y se derrumba ante la voluntad de combate del visitante."
   },
   CollectionHall_71073_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71073_Title = {
     Text = "Colapso del Sueño Ilusorio"
   },
   CollectionHall_71074_Desc = {
-    Text = "Los sueños son los vasos de la realidad, y su largo sueño es el paso para que Mythag vislumbre los secretos del mundo.\nSumérgete en el fantasma construido por el ritual y explora los misterios del profundo sueño."
+    Text = "El sueño es el vehículo de la realidad, y Su largo sueño es el Pasaje por el que Missaga descubre los secretos del mundo.\nSumérgete así en el sueño ilusorio construido por el ritual y explora los secretos ocultos en lo profundo del sueño."
   },
   CollectionHall_71074_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71074_Title = {
     Text = "Inmersión en el sueño profundo"
   },
   CollectionHall_71075_Desc = {
-    Text = "El foco del Investigador Mitag no puede penetrar el polvo de las ruinas de la Disolución, pero el camino de exploración y recolección no cesará.\nEsa es la última esperanza de la humanidad desde la llegada de la Disolución."
+    Text = "Los reflectores de los investigadores de Mitag no pueden atravesar el polvo de la Fosa de la Corrosión, pero el camino de exploración y recolección no se detendrá aquí.\nEsa es la última esperanza de la humanidad desde que llegó la corrosión."
   },
   CollectionHall_71075_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71075_Title = {
     Text = "Cenizas y polvo de las ruinas"
   },
   CollectionHall_71076_Desc = {
-    Text = "Las pequeñas luchas de la humanidad fluyen entre micrómetros de precisión y lámparas de alcohol que arden constantemente."
+    Text = "La resistencia humana fluye entre el tornillo micrométrico preciso y la llama estable del mechero de alcohol."
   },
   CollectionHall_71076_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71076_Title = {
     Text = "Camino de búsqueda"
@@ -6588,157 +6935,157 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Que tengas un buen sueño sin necesidad de despertar."
   },
   CollectionHall_71077_LockTip = {
-    Text = "Completa el registro especial \"Magia de Historias\""
+    Text = "Completa \"Magia de la Historia\" en el Registro de Despliegue"
   },
   CollectionHall_71077_Title = {
     Text = "Cuento de hadas inconcluso"
   },
   CollectionHall_71078_Desc = {
-    Text = "En la recién despertada estrella del incierto amanecer, celebrando la victoria ganada con esfuerzo."
+    Text = "La nueva estrella que despierta en el cielo sin amanecer celebra la victoria arduamente conseguida."
   },
   CollectionHall_71078_LockTip = {
-    Text = "Desbloquea la Operación de Investigación 2-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 2 «En nombre de las estatuas de cera»"
   },
   CollectionHall_71078_Title = {
     Text = "Estrellas emergentes"
   },
   CollectionHall_71079_Desc = {
-    Text = "¡Gira, salta, y deja que la audiencia vea tu esfuerzo y sudor!"
+    Text = "Fouetté, salta, ¡deja que el público vea tu esfuerzo sudoroso!"
   },
   CollectionHall_71079_LockTip = {
-    Text = "Completa el registro especial \"Magia de las Historias\" en dificultad Difícil"
+    Text = "Completa \"Magia de la Historia\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_71079_Title = {
     Text = "Duelo de baile"
   },
   CollectionHall_71080_Desc = {
-    Text = "Las nubes oscuras eventualmente serán ahuyentadas por el amanecer que atraviesa la noche; en los lomos de los peces llega un mañana esperanzador.\nLa hermosa historia continúa desde aquí."
+    Text = "Las nubes oscuras finalmente serán disipadas por la luz del amanecer que ilumina la noche, y en la espalda de un pez llega un mañana lleno de esperanza. \n Una hermosa historia continúa desde aquí."
   },
   CollectionHall_71080_LockTip = {
-    Text = "Completa el registro especial \"Magia de las Historias\" en dificultad Difícil"
+    Text = "Completa \"Magia de la Historia\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_71080_Title = {
     Text = "La luz celestial cae"
   },
   CollectionHall_71081_Desc = {
-    Text = "El mundo de fantasía mágica abre lentamente la Puerta."
+    Text = "El maravilloso mundo de fantasía abrió lentamente sus puertas."
   },
   CollectionHall_71081_LockTip = {
-    Text = "Completa el registro especial \"Magia de Historias\""
+    Text = "Completa \"Magia de la Historia\" en el Registro de Despliegue"
   },
   CollectionHall_71081_Title = {
     Text = "Inicio del Sueño Hermoso"
   },
   CollectionHall_71082_Desc = {
-    Text = "Los héroes de la historia entran en la escena. ¡Prepárense para enfrentar la justicia, villanos!"
+    Text = "Los héroes protagonistas de la historia entraron en el set con pasos majestuosos, ¡prepárense para ser castigados, villanos!"
   },
   CollectionHall_71082_LockTip = {
-    Text = "Completa el registro especial \"Magia de Historias\""
+    Text = "Completa \"Magia de la Historia\" en el Registro de Despliegue"
   },
   CollectionHall_71082_Title = {
     Text = "Héroe en escena"
   },
   CollectionHall_71083_Desc = {
-    Text = "Una bella historia inevitablemente encuentra algunos accidentes cómicos."
+    Text = "Una historia hermosa siempre viene con algunos accidentes ridículos."
   },
   CollectionHall_71083_LockTip = {
-    Text = "Completa el registro especial \"Magia de Historias\""
+    Text = "Completa \"Magia de la Historia\" en el Registro de Despliegue"
   },
   CollectionHall_71083_Title = {
     Text = "¡Maldición! Algo no está bien"
   },
   CollectionHall_71084_Desc = {
-    Text = "Actores, por favor tomen sus posiciones, relájense y no parpadeen. El espectáculo está a punto de comenzar."
+    Text = "Actores, tomen sus posiciones, relájense, no parpadeen, el espectáculo comenzará enseguida."
   },
   CollectionHall_71084_LockTip = {
-    Text = "Completa el registro especial \"Magia de Historias\""
+    Text = "Completa \"Magia de la Historia\" en el Registro de Despliegue"
   },
   CollectionHall_71084_Title = {
     Text = "3, 2, 1, ¡comienza!"
   },
   CollectionHall_71085_Desc = {
-    Text = "¿Una buena idea o una mala?"
+    Text = "¿Buena idea o mala idea?"
   },
   CollectionHall_71085_LockTip = {
-    Text = "Completa el registro especial \"Magia de Historias\""
+    Text = "Completa \"Magia de la Historia\" en el Registro de Despliegue"
   },
   CollectionHall_71085_Title = {
     Text = "El zapatero se reúne"
   },
   CollectionHall_71086_Desc = {
-    Text = "Apresúrate, apresúrate, apresúrate, pon tu listita de ideas a trabajar y busca una solución"
+    Text = "¡Rápido, rápido! Usa tu ingenio para pensar en una solución"
   },
   CollectionHall_71086_LockTip = {
-    Text = "Completa el registro especial \"Magia de Historias\""
+    Text = "Completa \"Magia de la Historia\" en el Registro de Despliegue"
   },
   CollectionHall_71086_Title = {
     Text = "Desconcertado"
   },
   CollectionHall_71087_Desc = {
-    Text = "Avancen, avancen. Todo está organizado en el guion."
+    Text = "Adelante, adelante, todo está tal como se planeó en el guion."
   },
   CollectionHall_71087_LockTip = {
-    Text = "Completa el registro especial \"Magia de las Historias\" en dificultad Difícil"
+    Text = "Completa \"Magia de la Historia\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_71087_Title = {
     Text = "Operación especial"
   },
   CollectionHall_71088_Desc = {
-    Text = "El comienzo de un sueño siempre ocurre en el mismo lugar."
+    Text = "El sueño siempre comienza en el mismo lugar."
   },
   CollectionHall_71088_LockTip = {
-    Text = "Completa \"Un Paso Lejos\" en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Un paso de distancia\""
   },
   CollectionHall_71088_Title = {
     Text = "Sueño de Bucle"
   },
   CollectionHall_71089_Desc = {
-    Text = "¿Cuántos bucles han pasado? Ella perdió la cuenta hace tiempo. Bueno, digamos que es la milésima vez."
+    Text = "¿Cuántas veces se ha repetido el ciclo? Ella ya no puede recordarlo con claridad. Entonces, supongamos que es la milésima vez."
   },
   CollectionHall_71089_LockTip = {
-    Text = "Completa \"Un Paso Lejos\" en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Un paso de distancia\""
   },
   CollectionHall_71089_Title = {
     Text = "La milésima despedida"
   },
   CollectionHall_71090_Desc = {
-    Text = "La luz del sol se derrama, una suave brisa susurra. Pacíficos y desapurados, las tardes de Mitag pasan día a día."
+    Text = "El sol fluye y la brisa susurra suavemente. Tranquila y relajada, así transcurre la tarde cotidiana en Missaga."
   },
   CollectionHall_71090_LockTip = {
-    Text = "Completa \"Un Paso Lejos\" en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Un paso de distancia\""
   },
   CollectionHall_71090_Title = {
     Text = "Vista del campus"
   },
   CollectionHall_71091_Desc = {
-    Text = "Este es su puerto, pero no puede ser su hogar. Para salvar ese mundo, finalmente dará un paso hacia su propio abismo."
+    Text = "Aquí es su refugio, pero difícilmente será su destino. Para salvar ese mundo, finalmente emprenderá su propio viaje al abismo."
   },
   CollectionHall_71091_LockTip = {
-    Text = "Completa \"Un Paso Lejos\" en dificultad Difícil en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Un paso de distancia\": Dificultad"
   },
   CollectionHall_71091_Title = {
     Text = "Volver al abismo"
   },
   CollectionHall_71092_Desc = {
-    Text = "Ella nunca ha sido buena expresando estos sentimientos."
+    Text = "Nunca se le ha dado bien expresar estos sentimientos."
   },
   CollectionHall_71092_LockTip = {
-    Text = "Completa \"Un Paso Lejos\" en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Un paso de distancia\""
   },
   CollectionHall_71092_Title = {
     Text = "Agua quieta corre profunda"
   },
   CollectionHall_71093_Desc = {
-    Text = "Si las manecillas del reloj nunca pudieran superponerse, ¿podría quedarme para siempre?"
+    Text = "Si la aguja nunca vuelve a alinearse, ¿tampoco yo podré irme nunca?"
   },
   CollectionHall_71093_LockTip = {
-    Text = "Completa \"Un Paso Lejos\" en dificultad Difícil en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Un paso de distancia\": Dificultad"
   },
   CollectionHall_71093_Title = {
     Text = "Fin no alcanzado"
   },
   CollectionHall_72087_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_72087_Title = {
     Text = "Cuando las estrellas están en lo cierto"
@@ -6748,7 +7095,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Día de la Coronación"
   },
   CollectionHall_74773_Title = {
-    Text = "Usa Cat Code: Enjambre de Gatos"
+    Text = "Ussa y el ritmo felino: Baile desenfrenado de gatos"
   },
   CollectionHall_74775_LockTip = {
     Text = "Necesitas completar cualquier fase del evento de personaje por tiempo limitado «Medio paso de distancia: Puerta de la ilusión»"
@@ -6760,26 +7107,26 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Batalla Final: Sombra Primordial"
   },
   CollectionHall_76206_LockTip = {
-    Text = "Limpiar la Operación 9-13: Investigación para desbloquear"
+    Text = "Desbloquear al superar la operación de investigación 9-13"
   },
   CollectionHall_76206_Title = {
-    Text = "Sueño en un frasco"
+    Text = "Sueño del cerebro en un frasco"
   },
   CollectionHall_77667_LockTip = {
-    Text = "Se requiere completar cualquier etapa del Evento de Personaje de Tiempo Limitado \"Sombra de la Ciudad de Lluvia: Tienda de la Bruja\""
+    Text = "Necesitas superar cualquier fase del evento de personaje por tiempo limitado \"Sombra de la lluvia: Tienda de la bruja\""
   },
   CollectionHall_77667_Title = {
     Text = "Sombra de la ciudad lluviosa"
   },
   CollectionHall_78803_LockTip = {
-    Text = "Necesito completar cualquier nivel del evento por tiempo limitado \"Reversión de Fase: Ronda Inversa\""
+    Text = "Necesitas completar cualquier etapa del evento por tiempo limitado \"Inversión de fase: Razonamiento inverso\""
   },
   CollectionHall_78803_Title = {Text = "Mi turno"},
   CollectionHall_80175_LockTip = {
-    Text = "Necesitas completar cualquier nivel del evento de personaje cronometrado \"Enterrado en las Profundidades de la Memoria: Curando el Miedo.\""
+    Text = "Necesitas completar cualquier etapa del evento de personaje por tiempo limitado \"Enterrado bajo la memoria: Curación del miedo\""
   },
   CollectionHall_80175_Title = {
-    Text = "Enterrado bajo recuerdos: Sanación del miedo"
+    Text = "Enterrado bajo la memoria: Sanación del miedo"
   },
   CollectionHall_81177_LockTip = {
     Text = "Desbloquear al completar la Operación de investigación Cápítulo Estelar 2-18"
@@ -6794,218 +7141,220 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "Vigilar el viaje del alma"
   },
   CollectionHall_81508_Title = {
-    Text = "Regresar a la gran niebla"
+    Text = "Regreso a la ciudad de niebla"
   },
   CollectionHall_81514_Title = {
     Text = "Metamorfosis"
   },
   CollectionHall_84274_LockTip = {
-    Text = "Necesita completar cualquier nivel de la actividad de personaje cronometrada \"Balanceándose en la Lluvia: Laberinto del Mar Profundo\""
+    Text = "Necesitas completar cualquier fase del evento de personaje limitado por tiempo \"En la tormenta: Misterio del Mar Profundo\""
   },
   CollectionHall_84274_Title = {
-    Text = "Bailando en la Lluvia: Perdido en el Mar Profundo"
+    Text = "Bajo la lluvia torrencial: Navegación en las profundidades"
   },
   CollectionHall_84328_LockTip = {
     Text = "Completar El errante \"Última navegación\" para desbloquear la primera etapa"
   },
   CollectionHall_84328_Title = {
-    Text = "Delirio del marinero"
+    Text = "Delirio Náutico"
   },
   CollectionHall_84341_Title = {
     Text = "Última guía"
   },
   CollectionHall_84377_LockTip = {
-    Text = "Necesitas completar el evento de tiempo limitado \"Limpiar el Extraño Viaje: Asignación de Polvo\" con la herramienta de limpieza alcanzando 1000 tareas"
+    Text = "Se debe completar la tarea de alcanzar 1000 herramientas de limpieza en el evento por tiempo limitado \"Viaje de limpieza: Subsidio de limpieza\""
   },
   CollectionHall_84377_Title = {
     Text = "Viaje de eliminación"
   },
   CollectionHall_89341_Desc = {
-    Text = "Nos quitamos los sombreros para dar las más profundas condolencias y respeto a los que han partido, a los valientes, a los grandes y a los humildes, nuestros amigos."
+    Text = "Nos quitamos el sombrero ante aquellos que se han ido, los valientes, los grandes y los pequeños, nuestros amigos, para expresarles nuestra más profunda tristeza y respeto."
   },
   CollectionHall_89341_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 2-18"
+    Text = "Completa Capítulo de las Estrellas 2-18"
   },
   CollectionHall_89341_Title = {Text = "Lamento"},
   CollectionHall_89342_Desc = {
-    Text = "Paciencia, precaución, no dejes que las luces deslumbrantes te ciegues."
+    Text = "Paciencia, precaución, no dejes que la luz deslumbrante te ciegue."
   },
   CollectionHall_89342_LockTip = {
-    Text = "Desbloquear Investigación Operación 5-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»"
   },
   CollectionHall_89342_Title = {
     Text = "Telón de Sombra Misteriosa"
   },
   CollectionHall_89343_Desc = {
-    Text = "El vínculo en lo profundo del alma llama.\nEl caballero llega como fue convocado, viniendo al lado del señor."
+    Text = [[
+El enlace desde lo profundo del alma emite una llamada. 
+El caballero acude a la cita y llega al lado de su amo.]]
   },
   CollectionHall_89343_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\""
+    Text = "Completa \"Color de la Sangre\" en el Registro de Despliegue"
   },
   CollectionHall_89343_Title = {
     Text = "Llamada desde la lejanía"
   },
   CollectionHall_89344_Desc = {
-    Text = "El registro rasga su garganta pegajosa, sacando gritos reacios."
+    Text = "El disco de vinilo desgarraba la garganta pegajosa, arrancando un lamento de protesta."
   },
   CollectionHall_89344_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 1-14"
+    Text = "Completa Capítulo de las Estrellas 1-14"
   },
   CollectionHall_89344_Title = {
     Text = "Disco de Vinilo del Lamento"
   },
   CollectionHall_89345_Desc = {
-    Text = "Ella eligió morir como humana, y las cenizas de ese grupo de Almas eventualmente descansarán dentro de este ataúd con forma humana."
+    Text = "Ella eligió morir como humana, y las cenizas de su alma finalmente descansan en este ataúd humanoide."
   },
   CollectionHall_89345_LockTip = {
-    Text = "Completa \"Núcleo Retorcido\" en dificultad Difícil en El Errante"
+    Text = "Completar el errante \"Núcleo retorcido\" dificultad difícil"
   },
   CollectionHall_89345_Title = {
     Text = "Cenizas del Alma"
   },
   CollectionHall_89346_Desc = {
-    Text = "Las cadenas que atan a los monstruos han sido destrozadas, y el cazador que no puede ser asesinado ni escapar ha llegado."
+    Text = "Las cadenas que sujetaban al monstruo han sido destruidas. El cazador que no puede ser derrotado ni huir, ha llegado."
   },
   CollectionHall_89346_LockTip = {
-    Text = "Desbloquear Investigación Operación 4-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»"
   },
   CollectionHall_89346_Title = {
-    Text = "Rasgando a través de dimensiones"
+    Text = "Llegado de la dimensión desgarrada"
   },
   CollectionHall_89347_Desc = {
     Text = "Las personas se matan entre sí apresuradas, con la ilusión de que así podrán purificar sus pecados y ser las primeras en pisar el puro y sin mancha Reino de Dios."
   },
   CollectionHall_89347_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\""
+    Text = "Completa \"Color de la Sangre\" en el Registro de Despliegue"
   },
   CollectionHall_89347_Title = {Text = "Delirio"},
   CollectionHall_89348_Desc = {
-    Text = "¡Hermoso! ¡Abundante! ¡La patria ideal, Lemuria!\n¡Poderoso! ¡Resistente! ¡Bajo la protección del Rey Divino, Lemuria!\n¡Genial! ¡Genial! ¡El país eterno, Lemuria!"
+    Text = "¡Hermosa! ¡Fértil! ¡La tierra ideal de Lemuria! \n ¡Fuerte! ¡Tenaz! ¡El rey divino protege a Lemuria! \n ¡Gloriosa! ¡Gloriosa! ¡La nación eterna de Lemuria! \n\n!"
   },
   CollectionHall_89348_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Difícil 5-10"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»: Dificultad"
   },
   CollectionHall_89348_Title = {
     Text = "Tierra Real Eterna"
   },
   CollectionHall_89349_Desc = {
-    Text = "El abandono y la traición son comunes entre los de alta jerarquía; no expongas tu espalda a ellos para evitar convertirte en la última luz y calor."
+    Text = "Abandonar y traicionar es algo cotidiano para los poderosos. No les muestres la espalda y evita convertirte en su última luz y calor."
   },
   CollectionHall_89349_LockTip = {
-    Text = "Completar \"Operación de investigación\" · Difícil 3-10 Desbloqueado"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»: Dificultad"
   },
   CollectionHall_89349_Title = {Text = "Abandonado"},
   CollectionHall_89350_Desc = {
-    Text = "Su Alma está detrás de ti, y tú solo eres la única pared en este momento, mientras la impotencia del destino te captura firmemente; no puedes cambiar ese final.\nEl final donde ella es sumergida por la marea negra."
+    Text = "Su alma está detrás de ti. Tú solo eres la única muralla en este momento, pero la sensación de impotencia del destino te atrapa firmemente. No puedes cambiar ese final.\nEse final en el que ella es engullida por las aguas oscuras."
   },
   CollectionHall_89350_LockTip = {
-    Text = "Completa \"Núcleo Torcido\" en el vagar"
+    Text = "Clear Psyche Deepdive \"Twisted Core\""
   },
   CollectionHall_89350_Title = {
     Text = "Rescate en soledad"
   },
   CollectionHall_89351_Desc = {
-    Text = "Oíste a alguien susurrar suavemente en tu oído, los susurros sonando entre labios y dientes.\nPrestaste atención, intentando discernir esas vagas palabras, hasta que el mismo sonido susurrante resonó en tu cráneo, y te diste cuenta de que era el sonido de innumerables alas de insectos resonando juntas—susurro, susurrando, ve a casa, ve a casa."
+    Text = "Escuchas a alguien susurrando suavemente en tu oído, un murmullo que suena como un susurro entre labios y dientes. \nPrestas atención, intentando distinguir las palabras borrosas, hasta que el mismo sonido suena dentro de tu cráneo, detrás de tus oídos. Entonces comprendes: es el sonido de millones de alas de insectos resonando juntas en una densa vibración — ¡plap, plaplá, a casa, a casa!"
   },
   CollectionHall_89351_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 2-18"
+    Text = "Completa Capítulo de las Estrellas 2-18"
   },
   CollectionHall_89351_Title = {
     Text = "Murmullo de insectos infinitos"
   },
   CollectionHall_89352_Desc = {
-    Text = "En los momentos cruciales de la vida, siempre parece que hay una fina llovizna acompañando. \nDespedirse de esos recuerdos en medio de la fina lluvia, enterrando el vino amargo en tu corazón, sostén la Llave de plata en tu mano y comienza un nuevo viaje. \nQue la Llave de plata nos guíe."
+    Text = "Parece que los momentos cruciales de la vida siempre vienen acompañados por una lluvia suave. \nDespídete de esos recuerdos bajo la lluvia, guarda en lo profundo de tu corazón el amargo vino que han producido, aferra la llave plateada en tus manos y emprende un nuevo viaje. \nQue la Llave de Plata nos guíe."
   },
   CollectionHall_89352_LockTip = {
-    Text = "Completar Operación de Investigación · Difícil Historia Estelar 1-10 para desbloquear"
+    Text = "Pasar el Capítulo 1 del Capítulo de las Estrellas \"Regreso a la ciudad neblinosa\" en dificultad difícil"
   },
   CollectionHall_89352_Title = {
     Text = "Adiós, Feifei"
   },
   CollectionHall_89353_Desc = {
-    Text = "El cálido sol de primavera, el palacio de ensueño, los vestidos que giran, el baile lleno de risas, y la hermosa y gentil princesa.  \nEstos son todo lo que los caballeros desean proteger."
+    Text = "La cálida luz solar de primavera, el palacio soñador, el vestido de gala girando, el baile lleno de risas y la princesa hermosa y gentil. \nEstas son todas las cosas que el caballero desea proteger."
   },
   CollectionHall_89353_LockTip = {
-    Text = "Completa \"Deseo del Caballero\" en The Wandering"
+    Text = "Clear Psyche Deepdive \"A Knight's Wish\""
   },
   CollectionHall_89353_Title = {
     Text = "Fiesta de primavera en el palacio"
   },
   CollectionHall_89354_Desc = {
-    Text = "Sangre, matanza, cambio... enterrada bajo la interminable arena amarilla se encuentra una historia cruel y común dentro del río del tiempo."
+    Text = "Sangre, matanza, cambio... oculto bajo la interminable arena amarilla, es la historia cruel y común en el río del tiempo."
   },
   CollectionHall_89354_LockTip = {
-    Text = "Completa \"Descendencia Pálida\" en dificultad Difícil en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Descendiente Pálido\": Dificultad"
   },
   CollectionHall_89354_Title = {
     Text = "Bajo la arena amarilla"
   },
   CollectionHall_89355_Desc = {
-    Text = "Cuando no sepas cómo responder, simplemente actúa lindo, ah hey~"
+    Text = "Cuando no sepas cómo responder, solo tienes que hacer una carita linda, ¡jeje~"
   },
   CollectionHall_89355_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89355_Title = {Text = "¡Eh!"},
   CollectionHall_89356_Desc = {
-    Text = "La retirada estratégica puede ser vergonzosa, pero es útil."
+    Text = "Una retirada estratégica es vergonzosa, pero efectiva."
   },
   CollectionHall_89356_LockTip = {
-    Text = "Completa \"Descendencia Pálida\" en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Descendiente Pálido\""
   },
   CollectionHall_89356_Title = {
     Text = "Huida del laberinto"
   },
   CollectionHall_89357_Desc = {
-    Text = "La flor blanca pura que florece en el Abismo se mantiene firme frente a todos.\n\"Aun así, ella sigue siendo mi única madre.\"\n\"¡Devuélveme a mi madre!\""
+    Text = "La flor blanca que florece en el abismo se planta firmemente frente a todos. \n \"Aunque sea así, ella es mi única madre.\" \n \"¡Devuélveme a mi madre!\""
   },
   CollectionHall_89357_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación · Difícil 4-12"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»: Dificultad"
   },
   CollectionHall_89357_Title = {
-    Text = "Flor agridulce"
+    Text = "Florece con tristeza desgarradora"
   },
   CollectionHall_89358_Desc = {
     Text = "Antes de convertirse en una fría máquina, también tuvo un alma humana."
   },
   CollectionHall_89358_LockTip = {
-    Text = "Completa \"Núcleo Torcido\" en el vagar"
+    Text = "Clear Psyche Deepdive \"Twisted Core\""
   },
   CollectionHall_89358_Title = {
     Text = "Corazón mecánico"
   },
   CollectionHall_89359_Desc = {
-    Text = "La niña, vestida con una sola prenda, caminó sobre la nieve, anhelando un abrazo cálido."
+    Text = "La chica camina sobre la nieve con ropa ligera, anhelando un abrazo cálido."
   },
   CollectionHall_89359_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89359_Title = {
     Text = "Chica en la nieve"
   },
   CollectionHall_89360_Desc = {
-    Text = "Los residentes son cálidos y entusiastas, mezclándose con los invitados."
+    Text = "Los residentes muestran gran entusiasmo y se integran perfectamente con los invitados."
   },
   CollectionHall_89360_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89360_Title = {
     Text = "<Yellow:Residente> de tipo <Yellow:anfitrión>"
   },
   CollectionHall_89361_Desc = {
-    Text = "El cielo ha otorgado a la estimada Diosa la tarea de llevarnos a Su reino. \n¡Alabado sea \"Nuestro Señor\"!"
+    Text = "El cielo ha otorgado a la honorable Madre Divina, para que nos lleve a Su Reino. \n ¡Alaben a nuestro \"Señor\"!"
   },
   CollectionHall_89361_LockTip = {
-    Text = "Desbloquear Investigación Operación 5-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»"
   },
   CollectionHall_89361_Title = {
     Text = "Madre Divina glorificada"
   },
   CollectionHall_89362_Desc = {
-    Text = "Los perros leales y valientes formularán sus propios horarios de entrenamiento, y todo lo que se necesita para aliviar toda tristeza y fatiga es una mirada de aliento de tu parte."
+    Text = "El perro leal y valiente se encargará de planificar su propio entrenamiento, y para aliviar toda tristeza y fatiga, solo necesitas una mirada alentadora."
   },
   CollectionHall_89362_LockTip = {
-    Text = "Completa \"Deseo del Caballero\" en The Wandering"
+    Text = "Clear Psyche Deepdive \"A Knight's Wish\""
   },
   CollectionHall_89362_Title = {
     Text = "Entrenamiento de cachorros"
@@ -7014,7 +7363,7 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "El joven caballero, cuya estatura aún no alcanza la de una lanza, es digno de cada palabra del juramento que hizo ante la princesa."
   },
   CollectionHall_89363_LockTip = {
-    Text = "Completa \"Deseo del Caballero\" en The Wandering"
+    Text = "Clear Psyche Deepdive \"A Knight's Wish\""
   },
   CollectionHall_89363_Title = {
     Text = "Gloria merecida"
@@ -7023,16 +7372,16 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "¿A dónde llevará este barco en su largo viaje?  \nLa diosa pura y blanca canta sentada en lo alto del mástil.  \nCodicia, locura, lucha y traición, ella lo ignora todo.  \nNo canta sobre el destino cambiante, solo canta  \nel regreso del viejo capitán"
   },
   CollectionHall_89364_LockTip = {
-    Text = "Desbloquear Investigación Operación 5-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»"
   },
   CollectionHall_89364_Title = {
     Text = "Barco fantasma de Shen Gang"
   },
   CollectionHall_89365_Desc = {
-    Text = "Ayúdame... cualquiera... por favor sálvame..."
+    Text = "¡Ayúdame...! ¡Cualquiera...! ¡Ayúdame...!"
   },
   CollectionHall_89365_LockTip = {
-    Text = "Completar \"Operación de investigación\" · Difícil 3-10 para desbloquear"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»: Dificultad"
   },
   CollectionHall_89365_Title = {
     Text = "Niño sin hogar"
@@ -7041,261 +7390,259 @@ Aunque separada del torso, sus huellas se han extendido por los mares]]
     Text = "¡Gran Padre, que tu luz ilumine el mundo."
   },
   CollectionHall_89366_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\""
+    Text = "Completa \"Color de la Sangre\" en el Registro de Despliegue"
   },
   CollectionHall_89366_Title = {
     Text = "Santo Pálido"
   },
   CollectionHall_89367_Desc = {
-    Text = "Las mareas suben, los gritos resuenan, los recuerdos dolorosos surgen, desgarrando el espíritu de la chica. Las lágrimas negras que fluyen de sus ojos son sus silenciosos gritos de ayuda."
+    Text = "La marea sube, el chillido resuena, los recuerdos dolorosos afloran y destrozan el espíritu de la chica. Las lágrimas negras que caen de sus ojos son su grito de auxilio silencioso."
   },
   CollectionHall_89367_LockTip = {
-    Text = "Desbloquear al completar \"Operación de Investigación\" · Difícil 3-10"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»: Dificultad"
   },
   CollectionHall_89367_Title = {
     Text = "Recuerdos dolorosos"
   },
   CollectionHall_89368_Desc = {
-    Text = "No importa cuánto escribiera, solo podía dejar restos negros en el diario."
+    Text = "No importa cómo escriba, solo deja marcas negras e incompletas en el diario."
   },
   CollectionHall_89368_LockTip = {
-    Text = "Desbloquear Investigación Operación 4-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»"
   },
   CollectionHall_89368_Title = {
     Text = "Nieve no caída"
   },
   CollectionHall_89369_Desc = {
-    Text = [[
-La luz de la luna se derrama en el cielo nocturno, las olas susurran susurros eternos, y la gigantesca rueda moteada avanza lentamente.  
-Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
+    Text = "La luz de la luna se derrama por el cielo nocturno, las olas susurran con un murmullo eterno, el enorme barco avanza lentamente. \nTe encuentras de pie sobre la cubierta envuelta en una neblina ligera, tejiendo en soledad una oscura melodía nocturna."
   },
   CollectionHall_89369_LockTip = {
-    Text = "Desbloquear Investigación Operación 5-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»"
   },
   CollectionHall_89369_Title = {
     Text = "Navegación"
   },
   CollectionHall_89370_Desc = {
-    Text = "Esos son cementerios vivos, cada cápsula de huevo grabada con su epitafio.\nEllos caminaron hacia la tumba adyacente con esperanza y reverencia."
+    Text = "Esos son monumentos vivientes, en cada ooteca está grabada su epitafio. \nCon esperanza y respeto, entraron en las tumbas contiguas."
   },
   CollectionHall_89370_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 2-18"
+    Text = "Completa Capítulo de las Estrellas 2-18"
   },
   CollectionHall_89370_Title = {
     Text = "Lápida pegajosa"
   },
   CollectionHall_89371_Desc = {
-    Text = "Fragancia elegante, un sinfín de bienes, pero ¿cuántos pueden permitirse el precio establecido por la Señora Narciso?"
+    Text = "Un aroma suave y fresco, mercancías exquisitas y variadas... pero ¿cuántas personas pueden pagar el precio que exige la Señora Narciso?"
   },
   CollectionHall_89371_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89371_Title = {
     Text = "Cabaña de Narciso"
   },
   CollectionHall_89372_Desc = {
-    Text = "Manos cálidas acarician suavemente la cabeza de la niña, calmando su inquieto corazón."
+    Text = "Unas manos cálidas acariciaron suavemente la cabeza de la niña, calmándo su corazón inquieto."
   },
   CollectionHall_89372_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89372_Title = {
     Text = "No te preocupes, estoy contigo"
   },
   CollectionHall_89373_Desc = {
-    Text = "El tiempo está aullando, el tiempo está rugiendo, el tiempo está persiguiendo a aquellos que han fallado tres veces. No trates de huir, pues el desenlace ya está predeterminado."
+    Text = "El tiempo ruge, el tiempo aúlla, el tiempo persigue a aquel que ha sido presa tres veces. No intentes huir, porque el resultado ya está decidido."
   },
   CollectionHall_89373_LockTip = {
-    Text = "Desbloquear al completar \"Operación\" 4-12 · Difícil"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»: Dificultad"
   },
   CollectionHall_89373_Title = {
     Text = "Monstruo de causalidad"
   },
   CollectionHall_89374_Desc = {
-    Text = "El juicio no se detendrá; el juicio debe ser ejecutado.\nLos monstruos nacen del espejo, con su propia carne y sangre como mecha, propagando el fuego de la purificación por todo el mundo."
+    Text = "El juicio no se detiene, el juicio debe ejecutarse. \n El monstruo nace del espejo, usa su propia carne y sangre como mecha, extendiendo el fuego de purificación por todo el mundo."
   },
   CollectionHall_89374_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\" en dificultad Difícil"
+    Text = "Completa \"Color de la Sangre\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_89374_Title = {
     Text = "Luz de carne"
   },
   CollectionHall_89375_Desc = {
-    Text = "Cuando las posiciones y voluntades colisionan, los humanos a menudo solo creen en sus propios principios.\nPara la mayoría de la gente, lo que creen es la única justicia."
+    Text = "Cuando chocan las posturas y las voluntades, los humanos suelen aferrarse solo a sus propios principios.\nPara la mayoría, lo que creen es la única justicia existente."
   },
   CollectionHall_89375_LockTip = {
-    Text = "Desbloquear Investigación Operación 4-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»"
   },
   CollectionHall_89375_Title = {
     Text = "Justicia contraria"
   },
   CollectionHall_89376_Desc = {
-    Text = "La reunión llegó demasiado temprano, la verdad llegó demasiado tarde, el alma destrozada por la cruel realidad se está sanando gradualmente en sus pequeñas manos. \nLos dos persiguiéndose a través del viento y la nieve finalmente se abrazan y lloran en la hendidura que trasciende el tiempo."
+    Text = "El encuentro llegó demasiado pronto, y la verdad demasiado tarde. El corazón desgarrado por la cruda realidad se está sanando poco a poco entre las pequeñas manos. \nLos dos que se persiguieron mutuamente a través de la nieve y el viento finalmente se abrazan entre lágrimas, atravesando la estrecha grieta que trasciende el tiempo."
   },
   CollectionHall_89376_LockTip = {
-    Text = "Desbloquear Investigación Operación 4-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»"
   },
   CollectionHall_89376_Title = {
     Text = "Reencuentro inesperado"
   },
   CollectionHall_89377_Desc = {
-    Text = "Como dama, ¡uno siempre debe mantener la elegancia! \nPor supuesto, quiero decir, ¡lo que sea que haga una dama es elegante!"
+    Text = "¡Como dama, por supuesto que debo mantener la elegancia en todo momento!\nPor supuesto, quiero decir que ¡lo que una dama hace, eso es elegante!\n"
   },
   CollectionHall_89377_LockTip = {
-    Text = "Desbloquear Investigación Operación 5-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»"
   },
   CollectionHall_89377_Title = {
     Text = "Dama del Mar Profundo"
   },
   CollectionHall_89378_Desc = {
-    Text = "La cálida hoguera da la bienvenida a cada huésped. Pero ten cuidado, la noche tiene perros feroces; no salgas afuera."
+    Text = "La cálida chimenea da la bienvenida a cada invitado. Pero ten cuidado, por la noche hay perros peligrosos, no salgas."
   },
   CollectionHall_89378_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89378_Title = {
     Text = "Pueblo en la noche de nieve"
   },
   CollectionHall_89379_Desc = {
-    Text = "Detrás de esta puerta, que puede incluso aprisionar el tiempo, está la elección final de una madre para proteger a su amada hija. \n\"Te amo, Lily.\""
+    Text = "Detrás de esta gran puerta que incluso puede atrapar el tiempo, una madre hizo su última elección para proteger a su querida hija.\n\"Te quiero, Lily.\""
   },
   CollectionHall_89379_LockTip = {
-    Text = "Completar \"Operación de investigación\" · Difícil 4-12 para desbloquear"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»: Dificultad"
   },
   CollectionHall_89379_Title = {
-    Text = "Prisión eterna"
+    Text = "Jaula Eterna"
   },
   CollectionHall_89380_Desc = {
     Text = "Caza, huida, amor maternal congelado, un abrazo que trasciende la vida y la muerte."
   },
   CollectionHall_89380_LockTip = {
-    Text = "Desbloquear Investigación Operación 4-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»"
   },
   CollectionHall_89380_Title = {
     Text = "Manicomio Distorsionado"
   },
   CollectionHall_89381_Desc = {
-    Text = "Señor todopoderoso, por favor, otórgame el castigo que merezco."
+    Text = "Oh, Señor todopoderoso, por favor, concédeme el castigo que merezco."
   },
   CollectionHall_89381_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\""
+    Text = "Completa \"Color de la Sangre\" en el Registro de Despliegue"
   },
   CollectionHall_89381_Title = {
     Text = "Santo ciego"
   },
   CollectionHall_89382_Desc = {
-    Text = "En ese momento, madre pasó las páginas, contando cuentos de hadas a su hijo.\nEl calor de la tarde fluía a través de este espacio estrecho a lo largo del tiempo."
+    Text = "Entonces, la madre hojeaba libros y le narraba cuentos de hadas al niño. \n La cálida luz de la tarde trascendía el tiempo, fluyendo suavemente a través de este estrecho espacio-temporal."
   },
   CollectionHall_89382_LockTip = {
-    Text = "Desbloquear Investigación Operación 4-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»"
   },
   CollectionHall_89382_Title = {
-    Text = "Cuento de la Tarde"
+    Text = "Cuento de sombras"
   },
   CollectionHall_89383_Desc = {
-    Text = "¿Cómo puedo engañarme a mí mismo para fantasear que la vida aún continúa entre las brasas apagadas? \nElla duerme dentro de un oscuro capullo y un viscoso rojo, mirando el distante cielo estrellado en un sueño.\n\"Eso es demasiado frío, pero ¿dónde está el calor que una vez tuve?\""
+    Text = "¿Cómo puedo engañarme para imaginar que la vida continúa entre las brasas apagadas?\nElla duerme en el capullo negro y el rojo denso, contemplando las estrellas lejanas en su sueño.\n\"Hace demasiado frío, pero ¿dónde estaba mi calor antes?\""
   },
   CollectionHall_89383_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 2-18"
+    Text = "Completa Capítulo de las Estrellas 2-18"
   },
   CollectionHall_89383_Title = {
     Text = "Delirio de Cenizas"
   },
   CollectionHall_89384_Desc = {
-    Text = "¡Canta en voz alta, canta en voz alta!\n¡Deja que la maquinaria derretida resuene por todo el universo, alabando el fin llamado Oscuridad Eterna!"
+    Text = "¡Canta, canta!\n¡Que la sonata mecánica de la fusión resuene en el universo, alabando el fin llamado oscuridad eterna!"
   },
   CollectionHall_89384_LockTip = {
-    Text = "Completar \"Operación de Investigación\" · Difícil \"Historia Estelar\" 1-10 para desbloquear"
+    Text = "Pasar el Capítulo 1 del Capítulo de las Estrellas \"Regreso a la ciudad neblinosa\" en dificultad difícil"
   },
   CollectionHall_89384_Title = {
     Text = "Cantata del Final de Fusión"
   },
   CollectionHall_89385_Desc = {
-    Text = "Sangre y carne vuelan, hojas afiladas danzan salvajemente, monstruos cantan fuertemente en palabras incomprensibles. El único pensamiento que queda en el cerebro enloquecido es—captúrala, a cualquier precio, captúrala."
+    Text = "Carne y vísceras vuelan, las hojas danzan desenfrenadamente, el monstruo canta en una lengua incomprensible. En medio del caos cerebral solo queda un pensamiento: ¡atraparla, a cualquier costo, atraparla!"
   },
   CollectionHall_89385_LockTip = {
-    Text = "Completar \"Operación de investigación\" · Difícil 3-10 para desbloquear"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»: Dificultad"
   },
   CollectionHall_89385_Title = {
     Text = "Locura de la fijación"
   },
   CollectionHall_89386_Desc = {
-    Text = "Mira, la Luna Carmesí ha salido, y todos los pecadores serán purificados."
+    Text = "¡Mira! La luna carmesí ya ha ascendido. Todos los pecadores serán purificados."
   },
   CollectionHall_89386_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\""
+    Text = "Completa \"Color de la Sangre\" en el Registro de Despliegue"
   },
   CollectionHall_89386_Title = {
     Text = "Luna de Sangre"
   },
   CollectionHall_89387_Desc = {
-    Text = "Padre misericordioso, quemaré mi carne ósea, incineraré mi alma, para servir de leña para \"la llama pálida\". \nPor favor, coloca todo el sufrimiento sobre mí, para que esos niños perdidos puedan continuar su camino."
+    Text = "Padre misericordioso, quemaré mis huesos y mi sangre, reduciré mi alma a cenizas, para servir como leña para encender la \"llama pálida\". \n Que todos los sufrimientos recaigan sobre mí, para que aquellos niños perdidos puedan continuar su camino adelante."
   },
   CollectionHall_89387_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\" en dificultad Difícil"
+    Text = "Completa \"Color de la Sangre\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_89387_Title = {
     Text = "Gracia Divina"
   },
   CollectionHall_89388_Desc = {
-    Text = "La Linterna expulsará todo mal.\nDebes arrepentirte devotamente, derramar cada gota de sangre, para limpiar los pecados y ascender al cielo."
+    Text = "La Linterna expulsará todo pecado. \nDebes arrepentirte con devoción, derramar toda tu sangre para que el pecado salga y puedas ascender al cielo."
   },
   CollectionHall_89388_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\""
+    Text = "Completa \"Color de la Sangre\" en el Registro de Despliegue"
   },
   CollectionHall_89388_Title = {
     Text = "Que la linterna brille siempre"
   },
   CollectionHall_89389_Desc = {
-    Text = "Me prometiste, todos me prometieron. \nSi no puedo salvar a Lemuria, ¡entonces vayamos juntos y seamos enterrados con ella!"
+    Text = "Me prometiste, ustedes me prometieron.\nSi no puedo salvar Lemuria, entonces juntos, ¡enterrémonos con ella!"
   },
   CollectionHall_89389_LockTip = {
-    Text = "Desbloquear al completar Operación de Investigación · Difícil 5-10"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»: Dificultad"
   },
   CollectionHall_89389_Title = {
     Text = "Juicio de delirio"
   },
   CollectionHall_89390_Desc = {
-    Text = "Un verdadero caballero, si no puede traer la victoria, debería morir frente al protector."
+    Text = "Un verdadero caballero, si no puede traer la victoria, debe morir en batalla protegiendo a quienes debe defender."
   },
   CollectionHall_89390_LockTip = {
-    Text = "Completa \"Deseo del Caballero\" en dificultad Difícil en El Errante"
+    Text = "Completar el errante \"El deseo del caballero\" dificultad difícil"
   },
   CollectionHall_89390_Title = {
     Text = "Sin arrepentimiento"
   },
   CollectionHall_89391_Desc = {
-    Text = "Las notas que colapsan bailan, y la realidad desmoronada ruge.\nNi siquiera los tentáculos del sueño alcanzan este lugar."
+    Text = "Las notas destruidas danzan, la realidad colapsada retumba. \nNi siquiera los tentáculos del sueño llegan a este lugar."
   },
   CollectionHall_89391_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 1-14"
+    Text = "Completa Capítulo de las Estrellas 1-14"
   },
   CollectionHall_89391_Title = {
     Text = "Variación de Destrucción"
   },
   CollectionHall_89392_Desc = {
-    Text = "La dama del Abismo está decidida a llevar a cabo su voluntad y perseguir la libertad inalcanzable."
+    Text = "La dama del océano profundo ha decidido seguir su voluntad y dirigirse hacia una libertad inalcanzable."
   },
   CollectionHall_89392_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Difícil 5-10"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»: Dificultad"
   },
   CollectionHall_89392_Title = {
     Text = "Determinación bajo la marea"
   },
   CollectionHall_89393_Desc = {
-    Text = "Te llevaré de regreso, de regreso para conocer al \"maestro,\" solo así..."
+    Text = "Te llevaré de vuelta, de vuelta a ver al \"amo\", solo así..."
   },
   CollectionHall_89393_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89393_Title = {
     Text = "Origen común de la carne"
   },
   CollectionHall_89394_Desc = {
-    Text = "Lo que estás enfrentando son innumerables almas afines. Ellos te resisten, te invitan, suelta tu yo sin sentido, y deja que tu cerebro ignorante se una al colectivo nunca solitario."
+    Text = "Lo que combates es una multitud de almas con un solo corazón y una sola mente. Te rechazan y te invitan, abandona tu inútil ego, deja que tu mente ignorante se una a este colectivo que nunca conocerá la soledad."
   },
   CollectionHall_89394_LockTip = {
-    Text = "Completar \"Operación de Investigación\" · Difícil \"Historia Estelar\" 2-12 para desbloquear"
+    Text = "Pasar el Capítulo 2 del Capítulo de las Estrellas \"Metamorfosis\" en dificultad difícil"
   },
   CollectionHall_89394_Title = {
     Text = "Voluntad de enjambre"
@@ -7304,52 +7651,54 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Niño, ¿me harías un favor?"
   },
   CollectionHall_89395_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\""
+    Text = "Completa \"Color de la Sangre\" en el Registro de Despliegue"
   },
   CollectionHall_89395_Title = {
     Text = "Bondad desinteresada"
   },
   CollectionHall_89396_Desc = {
-    Text = "Toma mi mano, y lleva esa flor eternamente vívida de la memoria.\nNo mires atrás, porque seguramente llegaremos a esa brillante Puerta plateada."
+    Text = "Agarra mi mano, recibe la flor que nunca se marchita en la memoria.  \nNo mires hacia atrás y avanza, porque al final llegaremos definitivamente a la puerta que brilla con luz plateada."
   },
   CollectionHall_89396_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 2-18"
+    Text = "Completa Capítulo de las Estrellas 2-18"
   },
   CollectionHall_89396_Title = {
     Text = "Hacia donde mi corazón se dirige"
   },
   CollectionHall_89397_Desc = {
-    Text = "Lo que se produce aquí no son productos industriales ordinarios."
+    Text = "Aquí no se fabrican productos industriales comunes."
   },
   CollectionHall_89397_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 1-14"
+    Text = "Completa Capítulo de las Estrellas 1-14"
   },
   CollectionHall_89397_Title = {
     Text = "Médula fabricación"
   },
   CollectionHall_89398_Desc = {
-    Text = "El día del juicio negro en el cielo lejano se asemeja a un agujero en los cielos.\nEse es un tótem de las tierras no reveladas."
+    Text = "El apocalipsis negro del cielo lejano es como un agujero en la bóveda celeste. \nEs un tótem proveniente de tierras aún no reveladas."
   },
   CollectionHall_89398_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 1-14"
+    Text = "Completa Capítulo de las Estrellas 1-14"
   },
   CollectionHall_89398_Title = {
     Text = "Sol Negro Totém"
   },
   CollectionHall_89399_Desc = {
-    Text = "Una niebla gris envuelve el sol negro, el polvo llena la boca y la nariz.\nNo respires por la boca—la esperanza ha sido enterrada antes de esto."
+    Text = [[
+La niebla gris envuelve el sol negro, y el polvo llena tu boca y nariz. 
+No respires por la boca: la esperanza ya fue enterrada mucho antes de este momento.]]
   },
   CollectionHall_89399_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 1-14"
+    Text = "Completa Capítulo de las Estrellas 1-14"
   },
   CollectionHall_89399_Title = {
     Text = "Polvo asfixiante"
   },
   CollectionHall_89400_Desc = {
-    Text = "Abre tu cavidad craneal y resuena con los innumerables cráneos.\nLa respuesta puede estar oculta dentro."
+    Text = "Abre tu cavidad craneal y resuena con los miles de cerebros en tanques. \nLa respuesta podría estar oculta en algún lugar."
   },
   CollectionHall_89400_LockTip = {
-    Text = "Completar Operación de Investigación · Difícil Historia Estelar 1-10 para desbloquear"
+    Text = "Pasar el Capítulo 1 del Capítulo de las Estrellas \"Regreso a la ciudad neblinosa\" en dificultad difícil"
   },
   CollectionHall_89400_Title = {
     Text = "Resonancia de la cavidad craneal"
@@ -7358,68 +7707,68 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Invierno, bruja, niños, una nieve que nunca cesa."
   },
   CollectionHall_89401_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89401_Title = {
     Text = "Ciudad de la Sombra Devoradora bajo la Nieve"
   },
   CollectionHall_89402_Desc = {
-    Text = "Susurros extraños reverberan en el aire, mientras el limo negro devora las ofrendas, esperando el regreso del Dios de tiempos antiguos."
+    Text = "Un murmullo extraño resonó en el aire, el líquido negro devoró la ofrenda, y la antigua presencia espera el Regreso del dios."
   },
   CollectionHall_89402_LockTip = {
-    Text = "Desbloquear Investigación Operación 4-16"
+    Text = "Pasar Capítulo Olvidado, capítulo 4 «En el Silencio»"
   },
   CollectionHall_89402_Title = {
     Text = "Altar Polar"
   },
   CollectionHall_89403_Desc = {
-    Text = "La luz disipó la oscuridad, brillando igualmente sobre cada niño.\nEra pálida y débil, pero increíblemente cálida, llena de poder.\nQue esta tenue luz borre tu sufrimiento y calme tu corazón, mi niño."
+    Text = "La luz disipa la oscuridad, brillando por igual sobre cada niño.\nEs pálida, débil, pero extremadamente cálida y llena de fuerza.\nQue esta luz tenue pueda aliviar tu sufrimiento y calmar tu corazón, mi niño."
   },
   CollectionHall_89403_LockTip = {
-    Text = "Completa el registro especial \"Color de Sangre\" en dificultad Difícil"
+    Text = "Completa \"Color de la Sangre\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_89403_Title = {
     Text = "Llama pálida sanadora"
   },
   CollectionHall_89404_Desc = {
-    Text = "El tren se detuvo de repente, y los gemelos llegaron siguiendo el olor de la línea de sangre."
+    Text = "El tren se detuvo bruscamente, y los gemelos llegaron siguiendo el rastro de la sangre."
   },
   CollectionHall_89404_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89404_Title = {
     Text = "frenazo brusco"
   },
   CollectionHall_89405_Desc = {
-    Text = "O Rey, he seguido la profecía y esperado diez mil años, ¿por qué el futuro sigue tan lejos?\nDebo continuar orando, pero perdóname, ya no puedo esperar."
+    Text = "¡Oh Rey! He esperado siguiendo la profecía durante diez mil años, pero ¿por qué el futuro sigue siendo inalcanzable?\nDebería seguir rezando, pero perdóname, ya no puedo esperar más.\n\n."
   },
   CollectionHall_89405_LockTip = {
-    Text = "Desbloquear Investigación Operación 5-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»"
   },
   CollectionHall_89405_Title = {
     Text = "Oración de mil millones"
   },
   CollectionHall_89406_Desc = {
-    Text = "El bajo ladrón robó el poder del rey, intentando obstruir el gran ritual.\n¡El irrespetuoso falso debe pagar con la muerte!"
+    Text = "¡El vil ladrón ha robado el poder del rey e intenta obstaculizar el gran ritual! \n ¡Impía falsificación, debes pagar con tu vida!"
   },
   CollectionHall_89406_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Difícil 5-10"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»: Dificultad"
   },
   CollectionHall_89406_Title = {
     Text = "Juramento de blasfemia"
   },
   CollectionHall_89407_Desc = {
-    Text = "En esa densa niebla, donde el sol no es visible, caminaré solo hacia lo desconocido que tengo adelante.\nReuniré polvo, sangre y fuego de esa niebla, calmando esas lágrimas solitarias, confundidas y tristes.\nYa no temeré, pues el sol eterno ha estado elevado en mi corazón."
+    Text = "En la densa niebla donde no puede verse el sol, caminaré solo hacia lo desconocido. \nSaco del polvo, la sangre y el fuego del interior de la niebla, calmando esas lágrimas solitarias, confusas y afligidas. \nYa no temeré, pues el sol eterno ya brilla intensamente en mi corazón."
   },
   CollectionHall_89407_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 2-18"
+    Text = "Completa Capítulo de las Estrellas 2-18"
   },
   CollectionHall_89407_Title = {Text = "Iré hasta"},
   CollectionHall_89408_Desc = {
     Text = "A todos los niños se les ha dicho: no mires directamente al sol con tus ojos humanos.\nIncluso en este momento, Él ya ha caído."
   },
   CollectionHall_89408_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 1-14"
+    Text = "Completa Capítulo de las Estrellas 1-14"
   },
   CollectionHall_89408_Title = {
     Text = "Renacer del Día del Sol Negro"
@@ -7428,61 +7777,61 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Bienvenido al sanatorio neurológico privado de la doctora Clementine. Sigue las indicaciones de la doctora, libera todo el dolor de tu mente y avanza hacia la curación definitiva."
   },
   CollectionHall_89409_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 2-18"
+    Text = "Completa Capítulo de las Estrellas 2-18"
   },
   CollectionHall_89409_Title = {
     Text = "Sueño de la colonia alucinógena"
   },
   CollectionHall_89410_Desc = {
-    Text = "La gloria del pasado ya ha pasado, dejando solo las ruinas en la memoria."
+    Text = "El esplendor del pasado ha desaparecido, quedando solo escombros en los recuerdos."
   },
   CollectionHall_89410_LockTip = {
-    Text = "Completa \"Descendencia Pálida\" en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Descendiente Pálido\""
   },
   CollectionHall_89410_Title = {
     Text = "Resplandor del pasado"
   },
   CollectionHall_89411_Desc = {
-    Text = "Te hundiste en el Abismo, y de tu bolsillo salió su último mensaje. Así, en la interminable oscuridad, vislumbraste un momento de luz."
+    Text = "Caes al abismo y desde tu bolsillo vuela su último mensaje. Así, en la oscuridad infinita, logras ver un breve destello de luz."
   },
   CollectionHall_89411_LockTip = {
-    Text = "Completar \"Operación de investigación\" · Difícil Historia Estelar 2-12 para desbloquear"
+    Text = "Pasar el Capítulo 2 del Capítulo de las Estrellas \"Metamorfosis\" en dificultad difícil"
   },
   CollectionHall_89411_Title = {
     Text = "Crisálida Break"
   },
   CollectionHall_89412_Desc = {
-    Text = "Lo que estaba una vez delante de ti ahora está detrás de ti. \nSiempre has creído que después de correr con todas tus fuerzas, esperando al final de ese tiempo y espacio, sin duda estarán esas manos familiares y cálidas."
+    Text = "Antes estaba frente a ti, ahora está detrás de ti.\nSiempre has creído que, tras correr con todas tus fuerzas, al final del tiempo y el espacio, te esperará esa mano familiar y cálida."
   },
   CollectionHall_89412_LockTip = {
-    Text = "Completar \"Operación de Investigación\" · Difícil Historia Estelar 2-12 para desbloquear"
+    Text = "Pasar el Capítulo 2 del Capítulo de las Estrellas \"Metamorfosis\" en dificultad difícil"
   },
   CollectionHall_89412_Title = {
     Text = "Decisión inmutable"
   },
   CollectionHall_89413_Desc = {
-    Text = "Aunque el ataque en el metro es desafortunado, es justo adecuado como un espectáculo posterior para satisfacer la curiosidad de la chica."
+    Text = "Ser atacados en el metro fue desafortunado, pero como entretenimiento adicional para satisfacer la curiosidad de la niña, fue perfecto."
   },
   CollectionHall_89413_LockTip = {
-    Text = "Desbloquear Investigación Operación 3-14"
+    Text = "Pasar Capítulo Olvidado, capítulo 3 «Cuidado con los perros peligrosos»"
   },
   CollectionHall_89413_Title = {
     Text = "Aventura en el Túnel"
   },
   CollectionHall_89414_Desc = {
-    Text = "Los héroes y la princesa corren bajo el cielo nocturno, la grava bajo sus pies cuenta la alegría de la vida. Ese corazón, sellado durante mil años, comienza a latir lentamente con el paso de una estrella fugaz."
+    Text = "El héroe y la princesa corren bajo el manto de la noche, mientras la arena bajo sus pies susurra la alegría de la vida. Ese corazón sellado durante mil años también comienza a latir lentamente al paso de los meteoros."
   },
   CollectionHall_89414_LockTip = {
-    Text = "Completa \"Descendencia Pálida\" en dificultad Difícil en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Descendiente Pálido\": Dificultad"
   },
   CollectionHall_89414_Title = {
     Text = "La estrella fugaz de ambos"
   },
   CollectionHall_89415_Desc = {
-    Text = "No hay necesidad de palabras, cuando vengas aquí, recibirás la ayuda más sincera. \nLa guía sonriente ha extendido su mano hacia ti; ella te llevará a lo profundo del bosque de tu alma que nunca has visto claramente."
+    Text = "No necesitas palabras, cuando llegues aquí, recibirás la ayuda más sincera. \n La guía sonriente ya te ha extendido su mano, ella te guiará hacia lo más profundo del Bosque Mental, un lugar que ni tú mismo has logrado ver claramente."
   },
   CollectionHall_89415_LockTip = {
-    Text = "Desbloquear Investigación Operación Capítulo Estrella 2-18"
+    Text = "Completa Capítulo de las Estrellas 2-18"
   },
   CollectionHall_89415_Title = {
     Text = "Bosque de la Mente"
@@ -7491,68 +7840,68 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Cuando el primer rayo de sol matutino del valle iluminó el laberinto, la princesa que había dormido mil años con mil pies y mil hijos recibió a su último fiel seguidor."
   },
   CollectionHall_89416_LockTip = {
-    Text = "Completa \"Descendencia Pálida\" en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Descendiente Pálido\""
   },
   CollectionHall_89416_Title = {
     Text = "Amanecer en Cambrian"
   },
   CollectionHall_89417_Desc = {
-    Text = "El proceso de pensamiento de un genio siempre es algo sinuoso, intrincado y diferente, pero eso es precisamente lo que la hace adorable, ¿no es así?"
+    Text = "El circuito cerebral de un genio siempre tiene algunos recovecos, es curvado y diferente al de los demás, pero precisamente ahí radica su ternura, ¿no es así?"
   },
   CollectionHall_89417_LockTip = {
-    Text = "Completa \"Núcleo Torcido\" en el vagar"
+    Text = "Clear Psyche Deepdive \"Twisted Core\""
   },
   CollectionHall_89417_Title = {
     Text = "Los problemas de un genio"
   },
   CollectionHall_89418_Desc = {
-    Text = "Ven a jugar un juego conmigo, no te preocupes, no es tan peligroso, solo para pasar el aburrido tiempo."
+    Text = "Ven a jugar un juego conmigo. Tranquilo, no es tan peligroso, solo es para matar este tiempo aburrido."
   },
   CollectionHall_89418_LockTip = {
-    Text = "Completa \"Descendencia Pálida\" en El Errante"
+    Text = "Pasar Inmersión en la conciencia \"Descendiente Pálido\""
   },
   CollectionHall_89418_Title = {
     Text = "juego de adivinanzas"
   },
   CollectionHall_89419_Desc = {
-    Text = "La marea fantasmal, tejida en una cortina bajo la atracción celestial, es pisoteada por los seres extraños que caminan sobre las olas."
+    Text = "La marea de luz ilusoria se teje en un telón bajo la atracción de los cuerpos celestes, y las criaturas engañosas que caminan sobre el mar llegan surcando las olas."
   },
   CollectionHall_89419_LockTip = {
-    Text = "Desbloquear Investigación Operación 5-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»"
   },
   CollectionHall_89419_Title = {
     Text = "Marea Ilusoria"
   },
   CollectionHall_89420_Desc = {
-    Text = "El rey es supremo, la autoridad del rey es ilimitada, el rey se sienta majestuoso en su esplendor, solitario mirando su reino."
+    Text = "El rey es supremo, su autoridad es ilimitada. Sentado remotamente en la gloria, contempla solitariamente su reino."
   },
   CollectionHall_89420_LockTip = {
-    Text = "Desbloquear Investigación Operación 5-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 5 «Ojo de tormenta»"
   },
   CollectionHall_89420_Title = {
     Text = "Rey durmiente del abismo"
   },
   CollectionHall_89706_Desc = {
-    Text = "<Title:简介>\nHuérfana, de origen desconocido, desde que tiene memoria fue adoptada por la tripulación y vivió a bordo de un barco.\nDebido a esta experiencia, desde niña Kepsante ha sentido un profundo anhelo y curiosidad por el océano.\nCuando creció, naturalmente eligió una profesión relacionada con el mar y los barcos: navegante.\nDesde entonces, la joven apasionada del océano ha estado eternamente vagando sobre las aguas, guiando la dirección de los barcos bajo el resplandor de las estrellas.\nElla \"nació\" en el mar, en el barco.\nY tampoco teme \"morir\" en el mar, en el barco.\nAsí es como vive."
+    Text = "<Title:Resumen>\nHuérfana, de origen desconocido, desde que tiene memoria fue adoptada por un tripulante y vivió a bordo de un barco.\nDebido a esta experiencia, desde niña Corposant ha sentido un profundo anhelo y curiosidad por el océano.\nCuando creció, naturalmente eligió una profesión relacionada con el mar y los barcos: navegante.\nDesde entonces, la joven apasionada del océano ha estado eternamente vagando sobre las aguas, guiando la dirección de los barcos bajo el resplandor de las estrellas.\nElla \"nació\" en el mar, en el barco.\nY tampoco teme \"morir\" en el mar, en el barco.\nAsí es como vive."
   },
   CollectionHall_89706_LockTip = {
     Text = "Desbloqueado tras despertar a\"Cuphantes\""
   },
   CollectionHall_89706_Title = {Text = "Corposant"},
   CollectionHall_89968_Desc = {
-    Text = "Sangre, odio, locura y dolor; el campo de batalla nunca carece de estos. Cuando apuestas tu vida en la mesa de póker del monstruo, deberías pensar en qué tipo de vórtice carmesí causará."
+    Text = "Matanza, odio, locura y dolor, el campo de batalla nunca carece de ellos. Cuando apuestas tu vida en la mesa de monstruos, debes esperar que se desate un remolino carmesí."
   },
   CollectionHall_89968_LockTip = {
-    Text = "Completa \"Sangre y Arena\" en La Errante"
+    Text = "Clear Psyche Deepdive \"Blood and Sand\""
   },
   CollectionHall_89968_Title = {
     Text = "Remolino Escarlata"
   },
   CollectionHall_89969_Desc = {
-    Text = "Según la leyenda, el navegante se transformará en un destello azul y blanco sobre el mástil después de la muerte, continuando para guiar el viaje del barco.\nCuando ella encendió su vida en la cima del mástil, ¿vio el camino de la esperanza regresar?"
+    Text = "Según la leyenda, después de la muerte del navegante, este se transforma en una luz azul-blanca en lo alto del mástil, continuando con su labor de guiar al barco. \n ¿Cuando ella encendió su vida en la cima del mástil, llegó a ver aquel camino de regreso lleno de esperanza?"
   },
   CollectionHall_89969_LockTip = {
-    Text = "Completa la vagabundeo de conciencia \"La Última Navegación\""
+    Text = "Pasar la Inmersión en la conciencia \"Última guía\""
   },
   CollectionHall_89969_Title = {
     Text = "Fuego de San Elmo"
@@ -7561,52 +7910,52 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Ella nació con un destino lleno de odio, violencia y luchas interminables. \n Cuando abandonó todas las ilusiones suaves y cálidas y eligió tomar cuchillos y armas, la canción triunfal del destino ya había comenzado a sonar para ella. \n Estaba destinada a convertirse en una guerrera, lavando su odio con la sangre de sus enemigos, y luego vivir una vida que quizás no sea gloriosa, pero sí valiente y sin remordimientos."
   },
   CollectionHall_89970_LockTip = {
-    Text = "Completa el registro especial \"Regresador de Elworth\""
+    Text = "Completar el registro de la tarea especial \"El regreso de Elworth\""
   },
   CollectionHall_89970_Title = {
     Text = "Sangre para limpiar agravios"
   },
   CollectionHall_89971_Desc = {
-    Text = "Debajo del sol poniente de color rojo sangre yace arena amarilla empapada en sangre.\nEl guerrero más fuerte se encuentra en el campo de batalla a punto de hundirse en la noche, recordando las llamas doradas y la gloria de antaño.\nIncontables buitres gritando se elevan, bloqueando los últimos rayos de luz del sol. En la gran expedición oriental, el desierto está lleno de no-muertos, acompañándolo en su entierro."
+    Text = "Bajo el atardecer carmesí, la arena amarilla está empapada de sangre.\nEl guerrero más poderoso se yergue en el campo de batalla a punto de sumirse en la oscuridad, recordando las llamas doradas y la gloria de días pasados.\nIncontables buitres chillando alzan el vuelo, bloqueando los últimos rayos del sol. Bajo la gran cruzada oriental, el desierto está repleto de almas muertas, enterradas junto con él."
   },
   CollectionHall_89971_LockTip = {
-    Text = "Completa \"Sangre y Arena\" en dificultad Difícil en El Errante"
+    Text = "Completar el errante \"Sangre y arena\" dificultad difícil"
   },
   CollectionHall_89971_Title = {
     Text = "Sol rojo bañado en sangre"
   },
   CollectionHall_89972_Desc = {
-    Text = "Si este mundo ha caído en la oscuridad, entonces seré la última antorcha.\nSi ya no hay justicia entre la multitud, entonces hablaré por los más débiles."
+    Text = "Si este mundo ya ha caído en la oscuridad, entonces seré la última antorcha. \n Si entre la multitud ya no queda justicia, entonces hablaré por los más débiles."
   },
   CollectionHall_89972_LockTip = {
-    Text = "Completa la vagabundeo de conciencia \"La Última Navegación\""
+    Text = "Pasar la Inmersión en la conciencia \"Última guía\""
   },
   CollectionHall_89972_Title = {
     Text = "Llama de la Noche Larga"
   },
   CollectionHall_89973_Desc = {
-    Text = "Esa fue su batalla destinada, el campo de batalla al que debe llegar.\nElla desechó toda debilidad, vacilación y miedo para abrazar el pasado.\nNo tiene arrepentimientos, pues ha comprendido el verdadero significado de luchar en esta vida.\nNo está sola; la espada en su mano refleja el feroz rostro de otro yo."
+    Text = "Esa es su batalla predestinada, ese es el campo de batalla al que debe dirigirse. \n Ha dejado atrás toda cobardía, duda y temor junto con su pasado. \n No se arrepiente, pues ha comprendido el verdadero significado de la lucha en esta vida. \n No está sola, en la hoja de su espada se refleja el rostro desenfrenado de otra ella misma."
   },
   CollectionHall_89973_LockTip = {
-    Text = "Completa el registro especial \"Regresador de Elworth\" en dificultad Difícil"
+    Text = "Completar el registro de la tarea especial \"El regreso de Elworth\" dificultad difícil"
   },
   CollectionHall_89973_Title = {
     Text = "Preguntar a las montañas"
   },
   CollectionHall_89974_Desc = {
-    Text = "Hey ho, hey ho, levanta el ancla, izar las velas, desata la última cuerda.\nNuestro navegante ha subido al palo, y la bandera colorida ondea alto.\n¡Set de vela, set de vela, en la dirección que ella apunta, zarparemos!"
+    Text = "¡Eh oh, eh oh, levanta el ancla, izad las velas, soltad la última cuerda. \n Nuestro navegante ya ha subido al mástil, la bandera colorida ya está izada. \n ¡Zarpamos, zarpa, en la dirección que ella señaló, estamos a punto de zarpar!"
   },
   CollectionHall_89974_LockTip = {
-    Text = "Completa la vagabundeo de conciencia \"La Última Navegación\""
+    Text = "Pasar la Inmersión en la conciencia \"Última guía\""
   },
   CollectionHall_89974_Title = {
-    Text = "Diario del navegante"
+    Text = "Guía - Notas"
   },
   CollectionHall_89975_Desc = {
-    Text = "Cada vez que ella zarpa, está preparada con la última voluntad.\nLa canción que ha sido transmitida a través de generaciones actúa como una canción de cuna en un sueño, abrazando suavemente su alma.\nLas brillantes banderas ondean al viento; su carne puede desmoronarse, pudrirse o hundirse en el profundo mar, pero su alma seguramente se mantendrá sobre su barco, enviando luz eterna hacia las estrellas y el mar."
+    Text = "Ella siempre está preparada con su última carta de despedida cada vez que zarpa.  \nLa canción transmitida de generación en generación, como una nana soñada, abraza suavemente su alma.  \nLa bandera ondea en el viento, su cuerpo puede descomponerse, pudrirse y hundirse en el Mar Profundo, pero su alma permanecerá en su barco, emitiendo una luz eterna hacia las estrellas y el océano."
   },
   CollectionHall_89975_LockTip = {
-    Text = "Completa la vagabundeo de conciencia \"La Última Navegación\""
+    Text = "Pasar la Inmersión en la conciencia \"Última guía\""
   },
   CollectionHall_89975_Title = {
     Text = "Lamento del Navegante"
@@ -7615,7 +7964,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "En el desierto de Kusi, la tormenta de arena es una invitada constante; la arena que vuela por los aires entra en la boca y la nariz de los vivos, y también cubre los cuerpos sin nombre de los muertos. \n Solo las bestias sedientas de carne y sangre husmean atentamente en el viento, buscando el aroma dulce de un festín."
   },
   CollectionHall_89976_LockTip = {
-    Text = "Completa \"Sangre y Arena\" en La Errante"
+    Text = "Clear Psyche Deepdive \"Blood and Sand\""
   },
   CollectionHall_89976_Title = {
     Text = "Arena y bestias"
@@ -7624,16 +7973,16 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "El sol en el desierto no es como en otros lugares; es pálido, deslumbrante y cruel, jamás muestra un lado cálido. La bestia no puede imaginar la primavera que describes, así que por favor, ve tú por ella y contempla ese sol verdadero del que hablas."
   },
   CollectionHall_89977_LockTip = {
-    Text = "Completa \"Sangre y Arena\" en La Errante"
+    Text = "Clear Psyche Deepdive \"Blood and Sand\""
   },
   CollectionHall_89977_Title = {
     Text = "Sangre y arena sin retorno"
   },
   CollectionHall_89978_Desc = {
-    Text = "La nieve interminable cae, danzando en el aire, cubriendo el cabello de los guerreros con escarcha.\nEn este momento, los recuerdos de su vida fluyen; ella camina desde las sutiles profundidades de los corazones humanos, dirigiéndose hacia las montañas imponentes.\nTraición, abandono y protección, todo el dolor y la ira son meramente una serie de batallas. Con las personas, con las montañas, y consigo misma.\nElla mira a su líder, a los nuevos compañeros, desconocidos pero familiares, revelando una sonrisa incómoda.\nUn día puede que triunfe, o puede caer para siempre en el campo de batalla, pero incluso en el momento de ascender al cielo o descender al infierno, no dejará caer la espada en su mano.\nPara evitar perderlo todo de nuevo, esta vez elige levantar la espada de protección antes de buscar venganza, dirigiéndose sola a su campo de batalla."
+    Text = "La nieve cae sin fin, copiosa y densa, cubriendo el cabello de la guerrera con una capa blanca. \n En este momento fluyen los recuerdos de toda su vida; ella ha atravesado los rincones más profundos del corazón humano y se dirige hacia las majestuosas montañas. \n Traición, abandono y protección, todo dolor y furia no son más que una batalla tras otra. Contra los hombres, contra las montañas, contra sí misma. \n Ella mira a su guía, mira a sus nuevos compañeros desconocidos pero familiares, y muestra una sonrisa poco hábil. \n Algún día podrá regresar triunfante, o tal vez caerá para siempre en el campo de batalla, pero incluso en el instante en que ascienda al cielo o descienda al infierno, no soltará la hoja que sostiene en su mano. \n Para no perder todo esto nunca más, esta vez ella elige alzar una espada llamada protección, y dirigirse sola hacia su campo de batalla."
   },
   CollectionHall_89978_LockTip = {
-    Text = "Completa el registro especial \"Regresador de Elworth\""
+    Text = "Completar el registro de la tarea especial \"El regreso de Elworth\""
   },
   CollectionHall_89978_Title = {
     Text = "Para un mañana sin nuevas pérdidas"
@@ -7660,10 +8009,10 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Más allá del cielo · Parte 1"
   },
   CollectionHall_90416_Desc = {
-    Text = "<Title:Breve introducción>\nUno de una serie de experimentos criados por la iglesia de la luz del templo para el ritual de invocación divina, tuvo la suerte de nacer como gemelo, lo que le evitó ser abandonado en un vertedero.\nDesde pequeños, él y su hermano gemelo, Pólux, fueron venerados como hijos sagrados y sometidos a una estricta disciplina, recibiendo constantemente enseñanzas teológicas sobre los portadores de la luz. El único contacto que tuvo con información externa fue un hermoso y grueso manuscrito ofrecido por un fiel seguidor.\nDurante su adolescencia, tras someter a su hermano a una cruel ceremonia de transformación por parte de la iglesia, ambos decidieron escapar juntos en busca de libertad, pero pronto fueron capturados nuevamente.\nÉl fue sumergido en una piscina de disolución llamada \"el charco del pecado\", donde fue sometido al \"tratamiento del pecado\" para sanar sus heridas, sufriendo largos tormentos.\nComo resultado, fue olvidado por todos excepto por Eliette, incluido Pólux, y la relación con su hermano se volvió tensa.\nDesde entonces, permaneció oculto, fingiendo obediencia hacia la iglesia, pero en su interior nunca abandonó la obsesión de escapar nuevamente con su hermano, esperando siempre una oportunidad para recuperar su libertad.\n\n."
+    Text = "<Title:Introducción>\nUno de una serie de experimentos cultivados por el Santuario de los Portadores de Luz, que por suerte sobrevivió a ser arrojado al vertedero de desechos por haber nacido gemelo.\nCriado junto a su hermano menor Pollux como Hijo Santo desde la infancia, fue sometido a una estricta disciplina y adoctrinado constantemente en la teología del Portador de Luz. Su único contacto con el mundo exterior fue un pesado y bellamente elaborado manuscrito ofrecido por un creyente.\nEn su juventud, después de que su hermano fuera sometido a un cruel ritual de transformación a manos del Santuario, ambos decidieron escapar juntos en busca de la libertad, pero fueron recapturados rápidamente.\nFue sumergido en la poza de Disolución conocida como la \"Poza del Pecado\", donde se utilizó el Rito de Supresión del Pecado para curar sus heridas, soportando un tormento prolongado.\nAl final, fue olvidado por todos excepto por Juliette —incluido Pollux—, y la relación con su hermano se volvió distante.\nDesde entonces, ha permanecido en letargo, fingiendo externamente obediencia al Santuario mientras jamás renuncia a su obsesión de volver a escapar con su hermano, esperando con paciencia otra oportunidad para recobrar la libertad."
   },
   CollectionHall_90416_LockTip = {
-    Text = "Desbloquear tras despertar a \"Castor\""
+    Text = "Desbloqueado tras despertar a\"Castor\""
   },
   CollectionHall_90416_Title = {Text = "Castor"},
   CollectionHall_94552_LockTip = {
@@ -7673,42 +8022,42 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Gran conquista: Caza sagrada"
   },
   CollectionHall_94553_Desc = {
-    Text = "La iglesia de la luz del templo cultivó como experimento a un par de gemelos artificiales para el ritual de invocación divina. Justo cuando fue declarado un fracaso y estaba a punto de ser cruelmente abandonado, nació al separarse de la carne de su hermano. \n Aquella dependencia desesperada por sobrevivir no fue un privilegio, sino que transformó la tragedia breve de ambos en una tragedia aún más larga. \n Quizás debido al misterio de la gemelidad, su piel y carácter eran completamente opuestos a los de su hermano. Siendo el más activo e ingenioso de los gemelos, siempre realizaba actos rebeldes contrarios a la disciplina, como un chico travieso en una familia común—hasta que fue seleccionado para ser cultivado como recipiente divino y comenzó a someterse periódicamente a rituales de \"transformación sagrada\" dolorosos y sangrientos. \n Incapaz de soportar un destino desesperado por el dolor, tras suplicar y planear durante años junto a su hermano, finalmente lograron escapar superando numerosos peligros. \n Sin embargo, no pudieron disfrutar por mucho tiempo de su huida, pues fueron capturados nuevamente por los perseguidores de la iglesia. Úrsula ordenó que le arrancaran sus alas de libertad y lo sometió a un lavado de cerebro extremo, logrando que finalmente olvidara por completo a su hermano y comenzara a disfrutar de su rol como hijo sagrado, recibiendo la adoración de todos. \n Hasta que, tras una segunda huida, la muerte de su hermano y el efecto del ritual de invocación divina le devolvieron la memoria, encendiendo su \"corazón sagrado\" con odio y furia, y tomando como nueva dirección en su vida combatir contra la iglesia de la luz del templo."
+    Text = "<Title:Introducción>\nLa iglesia de la luz del templo cultivó como experimento a un par de gemelos artificiales para el ritual de invocación divina. Justo cuando fue declarado un fracaso y estaba a punto de ser cruelmente abandonado, nació al separarse de la carne de su hermano. \n Aquella dependencia desesperada por sobrevivir no fue un privilegio, sino que transformó la tragedia breve de ambos en una tragedia aún más larga. \n Quizás debido al misterio de la gemelidad, su piel y carácter eran completamente opuestos a los de su hermano. Siendo el más activo e ingenioso de los gemelos, siempre realizaba actos rebeldes contrarios a la disciplina, como un chico travieso en una familia común—hasta que fue seleccionado para ser cultivado como recipiente divino y comenzó a someterse periódicamente a rituales de \"transformación sagrada\" dolorosos y sangrientos. \n Incapaz de soportar un destino desesperado por el dolor, tras suplicar y planear durante años junto a su hermano, finalmente lograron escapar superando numerosos peligros. \n Sin embargo, no pudieron disfrutar por mucho tiempo de su huida, pues fueron capturados nuevamente por los perseguidores de la iglesia. Úrsula ordenó que le arrancaran sus alas de libertad y lo sometió a un lavado de cerebro extremo, logrando que finalmente olvidara por completo a su hermano y comenzara a disfrutar de su rol como hijo sagrado, recibiendo la adoración de todos. \n Hasta que, tras una segunda huida, la muerte de su hermano y el efecto del ritual de invocación divina le devolvieron la memoria, encendiendo su \"corazón sagrado\" con odio y furia, y tomando como nueva dirección en su vida combatir contra la iglesia de la luz del templo."
   },
   CollectionHall_94553_LockTip = {
-    Text = "Limpia el Paisaje onírico \"Más Allá del Horizonte: Inferior\" para desbloquear"
+    Text = "Completar el paisaje onírico \"Más allá del horizonte (Parte 2)\" para desbloquear"
   },
   CollectionHall_94553_Title = {Text = "Pollux"},
   CollectionHall_95436_Desc = {
-    Text = "Vuela, vuela, los pájaros usan sus alas para luchar contra la pesada gravedad, constantemente elevándose, elevándose, atravesando corrientes de aire turbulentas y remolinos, dirigiéndose hacia lugares más altos.\nSin embargo, él no sabe que un hilo invisible ha sido atado a sus pies; quizás nunca se ha convertido verdaderamente en un pájaro; incluso si vuela, es meramente una pobre cometa.\nAhora, la cuerda de la cometa se ha apretado."
+    Text = "Vuela, vuela, el pájaro utiliza sus alas para resistir la pesada gravedad, ascendiendo una y otra vez, atravesando corrientes turbulentas y remolinos, volando hacia alturas cada vez mayores.\nSin embargo, él no sabe que una cuerda invisible siempre ha estado atada a su pie, quizás nunca llegó a ser realmente un pájaro, y aunque vuela, no es más que una miserable cometa.\nAhora, la cuerda de la cometa se tensa."
   },
   CollectionHall_95436_LockTip = {
-    Text = "Completa el Paisaje onírico \"Más allá del Horizonte: Superior\""
+    Text = "Completar \"Paisaje onírico: Más allá del horizonte (Parte 1)\""
   },
   CollectionHall_95436_Title = {Text = "cometa"},
   CollectionHall_95437_Desc = {
     Text = "Viste esa cara, esa cara tierna, tranquila y hermosa.\nPronto se disolvió en tu memoria, pero siempre recordarás el color suave de la luz del amanecer tras la larga lluvia nocturna."
   },
   CollectionHall_95437_LockTip = {
-    Text = "Completa el registro especial \"Sombra de la Ciudad Lluviosa\""
+    Text = "Completa \"Sombra Fantasmal de la Ciudad Lluviosa\" en el Registro de Despliegue"
   },
   CollectionHall_95437_Title = {
-    Text = "En las profundidades de la niebla de lluvia"
+    Text = "Profundidades tras la cortina de lluvia"
   },
   CollectionHall_95438_Desc = {
-    Text = "Sé un gato, un gato despreocupado, solo quedándote con aquellos que amas, acurrucándote junto a ella todos los días para tomar el sol.\nEste es su hermoso pequeño sueño en el fondo, pero la belleza siempre sigue siendo una cosa tan frágil y delicada."
+    Text = "Ser un gato, un gato sin preocupaciones, quedarse solo con la persona amada y acurrucarse a su lado cada día tomando el sol. \nEste era el pequeño y hermoso sueño en el fondo de su corazón, pero los bellos sueños siempre han sido algo frágil y quebradizo."
   },
   CollectionHall_95438_LockTip = {
-    Text = "Completa el registro especial \"Fisión Tranquila\""
+    Text = "Completar el registro de la tarea especial \"La fisión tranquila\""
   },
   CollectionHall_95438_Title = {
     Text = "Deseo del gato"
   },
   CollectionHall_95439_Desc = {
-    Text = "Incluso si el mundo se convierte en cenizas, incluso si todo se disuelve en D-baba, las inocentes medusas pueden sumergirse eternamente en sus propios sueños.\nAhí, todo es como era. Solo risas. Solo alegría."
+    Text = "Aunque el mundo se convierta en cenizas, aunque todo esté cubierto por la pasta de la corrosión, las medusas inocentes pueden sumergirse eternamente en sus propios sueños ilusorios. \nAllí, todo permanece como al principio. Solo risas. Solo felicidad."
   },
   CollectionHall_95439_LockTip = {
-    Text = "Completa \"Todo como de costumbre\" en dificultad Difícil en El Errante"
+    Text = "Completar el errante \"Todo sigue igual\" dificultad difícil"
   },
   CollectionHall_95439_Title = {
     Text = "Hundirse en la desbordante floración del Caos"
@@ -7717,59 +8066,59 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Lentinium rara vez nieva en invierno; cada nevada desata la emoción y alegría de los niños. \n Despiertas de un sueño largo y suave y extiendes tu mano fuera de la ventana. Un copo de nieve cae en tu palma y se derrite gustosamente entre el calor. \n Los copos de nieve caen suavemente; tras un breve viaje por el cielo, regresan a la tierra, al río subterráneo, a casa y al ciclo de todas las gotas de agua. \n En la primera gran nevada de este año, otra ella también ha regresado a su hogar. \n Buenas noches, nieve; buenas noches, \"24\"."
   },
   CollectionHall_95440_LockTip = {
-    Text = "Completa el registro especial \"Fisión Tranquila\""
+    Text = "Completar el registro de la tarea especial \"La fisión tranquila\""
   },
   CollectionHall_95440_Title = {
     Text = "Buenas noches, nieve"
   },
   CollectionHall_95441_Desc = {
-    Text = "Las ramas de coral blanco se extienden hacia afuera, creciendo palacios de un blanco puro.\nEn las columnas distorsionadas, peces coloridos nadan libremente.\nEl cuerpo se hunde, el alma vaga.\nTú pierdes la respiración voluntariamente, hundiéndote junto a ella, perdido en un sueño blanco.\nEse es el milagro del mar, ese es el cálido azul de la patria."
+    Text = "El coral blanco se extiende en ramas, creciendo un palacio de puro blanco.  \nEntre los pilares deformes, peces multicolores nadan libremente.  \nEl cuerpo se hunde, el alma vaga.  \nAceptas voluntariamente perder el aliento, hundiéndote, sumergiéndote, perdido en un sueño blanco.  \nEse es el milagro del mar, ese es el hogar azul cálido."
   },
   CollectionHall_95441_LockTip = {
-    Text = "Completa \"Esculpir una Canción\" en el vagar"
+    Text = "Clear Psyche Deepdive \"Melodic Sculpting\""
   },
   CollectionHall_95441_Title = {
     Text = "Palacio Puro"
   },
   CollectionHall_95442_Desc = {
-    Text = "¡Ding ding——El pequeño tren parte!\nDéjame llevar a mis amigos al reino eterno de cuentos de hadas alegres sin dolor."
+    Text = "¡Pip-pip! ¡El trenecito parte! \n Déjame llevar a mis amigos al reino feliz de cuentos de hadas donde nunca existirá el dolor."
   },
   CollectionHall_95442_LockTip = {
-    Text = "Completa \"Todo Como Siempre\" en la errancia"
+    Text = "Pasar Inmersión en la conciencia \"Todo sigue como siempre\""
   },
   CollectionHall_95442_Title = {
     Text = "Sueño inocente"
   },
   CollectionHall_95443_Desc = {
-    Text = "¿Es ella la asesina? Parece una amante perdida desde hace mucho tiempo.\nLluvia, hojas muertas y un rastro de una fragancia floral soñadora; inspiras profundamente, tratando de captar un atisbo de sangre de esos olores húmedos como evidencia de su culpabilidad. Sin embargo, no olfateaste nada.\nElla nunca tuvo la intención de explicar, en medio de la neblina, te sumergiste en su sueño gris."
+    Text = "¿Es ella la asesina? Parece más bien tu amante tras una larga separación.\nLluvia, hojas secas y un aroma embriagador a flores. Inhalas profundamente, intentando captar un rastro de sangre entre los olores húmedos que te rodean, algo que confirme su culpabilidad. Pero no hueles nada.\nElla tampoco ha intentado explicarse. En medio de una niebla densa, caes en su sueño gris."
   },
   CollectionHall_95443_LockTip = {
-    Text = "Completa el registro especial \"Sombra de la Ciudad Lluviosa\""
+    Text = "Completa \"Sombra Fantasmal de la Ciudad Lluviosa\" en el Registro de Despliegue"
   },
   CollectionHall_95443_Title = {Text = "sospechoso"},
   CollectionHall_95444_Desc = {
-    Text = "Esa misma sed también la ha experimentado ella.\nIngenua, salvaje y solitaria.\nTuvo suerte; ha terminado su larga vagancia, ganando recuerdos cálidos para saborear toda una vida.\nAhora toma la mano de un espíritu afín, enviando a esta alma errante a un sueño tranquilo."
+    Text = "Ella también experimentó esa misma sed y hambre. \nInocente, salvaje y solitaria. \nEs afortunada, ha terminado su largo vagabundeo y posee recuerdos cálidos para saborear toda la vida. \nAhora toma la mano de su semejante y envía este alma desorientada hacia un sueño tranquilo."
   },
   CollectionHall_95444_LockTip = {
-    Text = "Completa el registro especial \"Sombra de la Ciudad Lluviosa\" en dificultad Difícil"
+    Text = "Completa \"Sombra Fantasmal de la Ciudad Lluviosa\" en dificultad difícil en el Registro de Despliegue"
   },
   CollectionHall_95444_Title = {
     Text = "Sueño de la bestia"
   },
   CollectionHall_95445_Desc = {
-    Text = "Desde mi daga, acuchillándome el corazón.\nFrente al destino despiadado y a la vida amarga, soy tan pequeño, débil e impotente.\n¿Por qué debería ser yo? ¿Estoy haciéndolo bien como yo mismo?\nDe mis cuestionamientos, tampoco puedo responder."
+    Text = "Del cuchillo afilado que se clava en mi propio corazón.\nFrente a un destino despiadado y una vida amarga, soy tan pequeño, débil e impotente.\n¿Con qué derecho soy yo? ¿He sido yo mismo correctamente?\nNi yo mismo puedo responder a esta pregunta."
   },
   CollectionHall_95445_LockTip = {
-    Text = "Completa el registro especial \"Fisión Tranquila\""
+    Text = "Completar el registro de la tarea especial \"La fisión tranquila\""
   },
   CollectionHall_95445_Title = {
     Text = "Pregúntame"
   },
   CollectionHall_95446_Desc = {
-    Text = "¿Eh? ¿Parece que eres diferente de hace un momento? \n¿Es que tus ojos son más brillantes? ¿O es que tu comportamiento es más animado? ¿O es que el dueño de esta mediocre envoltura ya ha cambiado su alma?"
+    Text = "¿Eh? ¿Pareces diferente a hace un momento? ¿Tu mirada es más brillante? ¿Tu porte es más animado? ¿O acaso el dueño de este alma ya ha cambiado dentro de esta envoltura mediocre?\n"
   },
   CollectionHall_95446_LockTip = {
-    Text = "Completa \"Esculpir una Canción\" en el vagar"
+    Text = "Clear Psyche Deepdive \"Melodic Sculpting\""
   },
   CollectionHall_95446_Title = {
     Text = "Transferencia del Alma"
@@ -7778,16 +8127,16 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Pase lo que pase, ya sea nieve, lluvia, sol o nublado, el río sigue fluyendo tranquilamente hoy."
   },
   CollectionHall_95447_LockTip = {
-    Text = "Completa el registro especial \"Fisión Tranquila\""
+    Text = "Completar el registro de la tarea especial \"La fisión tranquila\""
   },
   CollectionHall_95447_Title = {
     Text = "Río tranquilo"
   },
   CollectionHall_95448_Desc = {
-    Text = "La marea sube, las cabezas gritan.\nParejas de ojos te miran, rostros te maldicen.\nQuieren ahogarte, quieren devorarte.\nCierras los ojos temerosamente, y cuando los abres de nuevo, te das cuenta de que están justo a tu lado."
+    Text = "La marea avanza rugiente, los cráneos chillan. \nUnos ojos te miran fijamente, unas bocas te acusan furiosamente. \nQuieren ahogarte, quieren devorarte. \nCierras los ojos aterrorizado y, al abrirlos, descubres que están a tu lado."
   },
   CollectionHall_95448_LockTip = {
-    Text = "Completa el registro especial \"Sombra de la Ciudad Lluviosa\""
+    Text = "Completa \"Sombra Fantasmal de la Ciudad Lluviosa\" en el Registro de Despliegue"
   },
   CollectionHall_95448_Title = {
     Text = "Mar de cabezas"
@@ -7796,7 +8145,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Ella te prometió que definitivamente te llevaría de vuelta a casa junto con ella. \n—Volver, con una actitud eterna, al hogar tranquilo, milagroso y hermoso."
   },
   CollectionHall_95449_LockTip = {
-    Text = "Completa \"Esculpir una Canción\" en el vagar"
+    Text = "Clear Psyche Deepdive \"Melodic Sculpting\""
   },
   CollectionHall_95449_Title = {
     Text = "Arte de petrificación"
@@ -7805,34 +8154,34 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Aquel ilustre huésped, mirando con esperanza la figura de Cástor, susurró bajo la luz de la luna la profecía del destino: \"Él saldrá adelante, luchará con desesperación en medio de la tormenta. Lo que lo haga elevarse, también lo hará caer\"."
   },
   CollectionHall_95450_LockTip = {
-    Text = "Completa el Paisaje onírico \"Más allá del Horizonte: Superior\""
+    Text = "Completar \"Paisaje onírico: Más allá del horizonte (Parte 1)\""
   },
   CollectionHall_95450_Title = {
     Text = "En el vendaval"
   },
   CollectionHall_95451_Desc = {
-    Text = "Nacida en belleza, muriendo en belleza.\nElla es una genio, una mujer loca, un diablo; ella es la despiadada verduga, y también tu tierna familia.\nCon amor ferviente, te convierte en una obra maestra perfecta.\nElla te abraza, toma tu mano fría. Ella te llevará de regreso a la patria del arte con ella"
+    Text = "Nacido en la belleza, muerto en la belleza.\nElla es genio, loca, demonio, es la verduga fría, también tu querida familia.\nCon su amor ardiente, te convierte en una obra perfecta.\nTe abraza, toma tu mano fría. Ella te llevará a regresar juntos al hogar del arte."
   },
   CollectionHall_95451_LockTip = {
-    Text = "Completa \"Esculpiendo una Canción\" en dificultad Difícil en El Errante"
+    Text = "Completar el errante \"Como una canción esculpida\" dificultad difícil"
   },
   CollectionHall_95451_Title = {
     Text = "Muerte de la belleza"
   },
   CollectionHall_95452_Desc = {
-    Text = "El océano escuchó mi llamado, trayéndote así a mi lado.\nDesde entonces, hemos hablado, jugado y alegrado libremente, destinados a convertirnos en los mejores amigos del mundo.\nEn esta ciudad llena de disolución y silencio mortal."
+    Text = "El mar escuchó mi llamado y por eso te envió a mi lado. \nDesde ahora, podremos hablar, jugar y divertirnos a nuestro gusto, destinados a ser los mejores amigos del mundo. \nEn esta ciudad muerta llena de corrosión."
   },
   CollectionHall_95452_LockTip = {
-    Text = "Completa \"Todo Como Siempre\" en la errancia"
+    Text = "Pasar Inmersión en la conciencia \"Todo sigue como siempre\""
   },
   CollectionHall_95452_Title = {
     Text = "Sé mi amigo"
   },
   CollectionHall_95453_Desc = {
-    Text = "Regresa, todas las versiones valientes, cobardes, inteligentes, tontas, fuertes y débiles de mí.\nDeja que todos los corazones alegres, tristes, enojados, doloridos y cansados se derritan.\nEstamos juntos.\nEllos están juntos para siempre."
+    Text = "¡Regresa, todas mis versiones valientes, cobardes, inteligentes, tontas, fuertes y débiles! \nQue todos los corazones felices, tristes, enojados, doloridos y cansados se derritan. \nEstamos juntos. \nEllas siempre estarán juntas."
   },
   CollectionHall_95453_LockTip = {
-    Text = "Completa el registro especial \"Fisión Tranquila\" en dificultad Difícil"
+    Text = "Completar el registro de la tarea especial \"La fisión tranquila\" dificultad difícil"
   },
   CollectionHall_95453_Title = {
     Text = "Vuelve a ella"
@@ -7841,25 +8190,25 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Este vacío y las grietas provenientes del alma solo pueden ser llenados por el cuento de hadas más puro.\nAlgún día, ella dirá adiós al dolor y regresará al \"hogar\" lleno de alegría del cuento de hadas."
   },
   CollectionHall_95454_LockTip = {
-    Text = "Completa \"Todo Como Siempre\" en la errancia"
+    Text = "Pasar Inmersión en la conciencia \"Todo sigue como siempre\""
   },
   CollectionHall_95454_Title = {
     Text = "Cuento de terror inocente"
   },
   CollectionHall_95455_Desc = {
-    Text = "Esos callejones oscuros y estrechos, acechando con la oscuridad, siempre llevan muchos momentos de puntos de inflexión del destino. Reuniones, peleas, separaciones, incluso violencia, acoso y asesinato.\nAfortunadamente, la historia de hoy no incluyó las escenas sangrientas de la parte final, pero ¿quién puede decir que lo que precedió no llevó a una verdadera tragedia?"
+    Text = "Aquellos oscuros, profundos y estrechos callejones siempre albergan muchos momentos de cambio en el destino. Reencuentros, discusiones, rupturas, e incluso violencia, acoso y asesinato. \nAfortunadamente, la historia de hoy no llegó a la sangrienta segunda parte, pero ¿quién puede decir que lo provocado por la primera no fue una tragedia real?"
   },
   CollectionHall_95455_LockTip = {
-    Text = "Completa el Paisaje onírico \"Más allá del Horizonte: Superior\""
+    Text = "Completar \"Paisaje onírico: Más allá del horizonte (Parte 1)\""
   },
   CollectionHall_95455_Title = {
     Text = "callejón oscuro"
   },
   CollectionHall_95469_LockTip = {
-    Text = "Reclama la recompensa del Día 1 en el Evento por Tiempo Limitado \"Verano Eterno bajo el Sol Negro: Celebración de Verano toda la Noche\""
+    Text = "Recoge la recompensa del día 1 en el evento por tiempo limitado \"Verano Eterno del Sol Negro: Celebración del verano\""
   },
   CollectionHall_95469_Title = {
-    Text = "Verano bajo el sol negro"
+    Text = "El verano eterno bajo la luz del Sol Negro"
   },
   CollectionHall_95981_LockTip = {
     Text = "Necesitas completar cualquier etapa del evento por tiempo limitado \"La estética de los no muertos: Banquete de almas\""
@@ -7868,22 +8217,20 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "La estética de los no muertos: Festín Espiritual"
   },
   CollectionHall_95982_LockTip = {
-    Text = "Clear Operation Star Chapter 3-11 to unlock"
+    Text = "Desbloquear al completar la Operación de Investigación - Historia Estelar 3-11"
   },
   CollectionHall_95982_Title = {
     Text = "La primera cena"
   },
-  CollectionHall_96314_Title = {
-    Text = "Gala osario"
-  },
+  CollectionHall_96314_Title = {Text = "Banquete"},
   CollectionHall_96321_Title = {
     Text = "Ciudad de los Esqueletos"
   },
   CollectionHall_96790_LockTip = {
-    Text = "Desbloquear al completar la Investigación Operación Capítulo 3-1 de Estrella"
+    Text = "Desbloquear al completar la operación de investigación \"Crónica Estelar\" 3-1"
   },
   CollectionHall_96790_Title = {
-    Text = "El banquete del rey"
+    Text = "Banquete nocturno en la residencia real"
   },
   CollectionHall_97150_LockTip = {
     Text = "Necesitas completar cualquier fase del evento por tiempo limitado \"Lado oscuro del lienzo: Papiro de otro mundo\""
@@ -7907,7 +8254,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Debes completar cualquier fase del evento temporal \"Texto temporal\""
   },
   CollectionHall_97736_Title = {
-    Text = "Texto temporal"
+    Text = "Ritual de sacrificio del nacimiento divino: Siete días de creación"
   },
   CollectionHall_97896_LockTip = {
     Text = "Necesitas completar cualquier fase del evento por tiempo limitado \"Si todo es normal: Nuevas cosas bajo el sol\""
@@ -7925,7 +8272,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "El profanador levanta un tsunami azul oscuro, y el frágil rey se enfrenta solo a la ola de mil metros.\nSu cabello ondea en el viento, sus huesos y su sangre son su solemne proclama, y con una sonrisa despectiva, también se ofrece a la muerte y a la luna.\nEntonces, en ese instante, todo el mar se congela, los glaciares invertidos quedan inmóviles bajo la luna llena, y todo vuelve al silencio, toda calma regresa a su reino.\n\n."
   },
   CollectionHall_98636_LockTip = {
-    Text = "Desbloquear al completar Operación de Investigación · Difícil · Capítulo Estelar 3-10"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas \"Satisfacción\" en dificultad difícil"
   },
   CollectionHall_98636_Title = {
     Text = "Ritual de la Luna Llena"
@@ -7934,7 +8281,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Cocinar a los muertos es un arte solemne. \nÉl utiliza cuchillos y paletas para indagar sobre palabras no terminadas, y agua y fuego para satisfacer los últimos deseos. \nCada recuerdo incómodo, doloroso y amargo se transformará en una obra brillante y fragante, lista para ser saboreada y atesorada por las personas."
   },
   CollectionHall_98637_LockTip = {
-    Text = "Desbloquear al completar Operación - Crónica Estelar 3-11"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas «Satisfacción»"
   },
   CollectionHall_98637_Title = {
     Text = "El amo de la mesa"
@@ -7943,7 +8290,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "El niño llora, grita y es irracional.\nÉl es el centro del universo, Él es todo lo que hay aquí.\nÉl quiere que todo lo que está a la vista gire en torno a Él, se someta y le rinda homenaje."
   },
   CollectionHall_98638_LockTip = {
-    Text = "Desbloquear al completar Operación de investigación · Dificultad 6-10"
+    Text = "Pasar Capítulo Olvidado, capítulo 6 «Estrellas retorcidas»: Dificultad"
   },
   CollectionHall_98638_Title = {
     Text = "Nacimiento divino"
@@ -7952,7 +8299,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Él no es quien mece la guadaña sin piedad al recoger cada muerte. \nTambién tuvo manos cálidas, también tuvo un alma sensible. \nCuando saborea la tristeza de un alma, llora junto con ella. \nCuando degusta el odio profundo, impone el juicio en su lugar. \nJura por el nombre del Señor de los Huesos Sepultados: todo aquel que profane la muerte se disipará en la niebla fría."
   },
   CollectionHall_98639_LockTip = {
-    Text = "Desbloquear al completar Operación: Crónica Estelar 3-11"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas «Satisfacción»"
   },
   CollectionHall_98639_Title = {
     Text = "Mirada de la Muerte"
@@ -7961,7 +8308,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "El sabor dulce y metálico de la carne y la sensación de los tendones rompiéndose son su recuerdo más familiar y más inolvidable. \n Él ya comprendió hace tiempo que la razón por la cual esta Ciudad de los Huesos ha logrado perdurar hasta hoy no proviene de la fuerza de los vivos, sino del sacrificio de los muertos. \n Otra oleada de rojo intenso es tragada por su garganta, cierra los ojos y saborea cuidadosamente cada matiz del aroma, grabando para siempre el sabor de cada alma, y así sus seres queridos y sus súbditos viven eternamente en su cuerpo. \n Hicieron un pacto de estar siempre juntos."
   },
   CollectionHall_98640_LockTip = {
-    Text = "Desbloquear al completar Operación de Investigación · Difícil 3-10 del Capítulo Estelar"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas \"Satisfacción\" en dificultad difícil"
   },
   CollectionHall_98640_Title = {
     Text = "Contrato carmesí"
@@ -7970,7 +8317,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "El cuchillo ceremonial bajo la luz de la luna parpadea con un brillo seductor. \n Ella demostró su libre albedrío soñado con una muerte decidida."
   },
   CollectionHall_98641_LockTip = {
-    Text = "Desbloquear al completar la investigación 6-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 6 «Estrellas retorcidas»"
   },
   CollectionHall_98641_Title = {
     Text = "Luz de luna fría"
@@ -7979,7 +8326,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Él enseñó a su tribu a luchar, a matar, a sobrevivir, pero nunca les enseñó cómo escapar cuando enfrentan a un enemigo mucho más fuerte.\nPor eso él tampoco huirá.\nSolo es una cabeza, ¡tómala!\nÉl ya lo ve: aquel ambicioso que persigue el poder con todas sus fuerzas, morirá en el camino de su búsqueda, un destino y final predeterminado."
   },
   CollectionHall_98642_LockTip = {
-    Text = "Completa \"Caído de Gigantes\" en El Errante"
+    Text = "Pasar la Inmersión en la conciencia \"La Caída del Gigante\""
   },
   CollectionHall_98642_Title = {
     Text = "No temo a la muerte"
@@ -7988,7 +8335,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "¡Ka-chac, ka-chac!\nLa deidad abrió la boca y aceptó con gusto toda la piedad de los creyentes, así como a los creyentes mismos."
   },
   CollectionHall_98643_LockTip = {
-    Text = "Desbloquear al completar la investigación 6-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 6 «Estrellas retorcidas»"
   },
   CollectionHall_98643_Title = {
     Text = "Primera comida"
@@ -7997,7 +8344,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Los antiguos miembros de su tribu se abalanzaron sobre él, intentando asfixiar al líder derrotado y exiliado. Pero el líder más valiente en la historia de los filisteos, el gigante de voluntad indomable, respondió con matanzas. \nEn medio de infinitos gritos de agonía, la gran espada sedienta de sangre interpretaba su estilo de combate—arbitrario, arrogante, brutal y salvaje, con cada hueso roto y cada cadáver mutilado. \nNo hay piedad para los enemigos. \nEllos solo son los escalones necesarios para que él regrese a la cima del poder."
   },
   CollectionHall_98644_LockTip = {
-    Text = "Completa \"Caído de Gigantes\" en El Errante"
+    Text = "Pasar la Inmersión en la conciencia \"La Caída del Gigante\""
   },
   CollectionHall_98644_Title = {
     Text = "Matanza necesaria"
@@ -8006,7 +8353,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "En el momento en que se dio la vuelta para irse, Elton se transformó de nuevo en el joven que recién había salido al mar, con el cielo azul conectado al vasto océano, un mundo lo suficientemente grande como para albergar todas las ambiciones y sueños. \n Lo diferente esta vez es que ya había visto claramente cómo se realizaba el sueño y poseía un camino de regreso hacia ese hogar lleno de aves blancas y sueños."
   },
   CollectionHall_98645_LockTip = {
-    Text = "Desbloquear al completar Operación de Investigación · Dificultad 6-10"
+    Text = "Pasar Capítulo Olvidado, capítulo 6 «Estrellas retorcidas»: Dificultad"
   },
   CollectionHall_98645_Title = {
     Text = "Tierra de aves blancas"
@@ -8015,7 +8362,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "El tiempo ha llegado, la luna plateada está alta. \nRápido, levanta tus pies rígidos, esta noche celebraremos este momento de banquete. \nElla ha llegado a su último viaje, y nosotros la enterramos con nuestros estómagos. \nUn bocado para ti, un bocado para mí, desde ahora nadie lo olvidará."
   },
   CollectionHall_98646_LockTip = {
-    Text = "Desbloquear al completar Operación: Crónica Estelar 3-11"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas «Satisfacción»"
   },
   CollectionHall_98646_Title = {
     Text = "Réquiem de Baile"
@@ -8024,14 +8371,14 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Si los milagros tuvieran una forma, deberían ser como sus manos juntas. \n Si los dioses tuvieran una apariencia, deberían parecerse a su rostro sereno."
   },
   CollectionHall_98647_LockTip = {
-    Text = "Desbloquear al completar Investigación 6-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 6 «Estrellas retorcidas»"
   },
   CollectionHall_98647_Title = {Text = "Diosa Pura"},
   CollectionHall_98648_Desc = {
-    Text = "Celebra, amigo mío♪\nLos huesos bajo la luz de la luna florecen en silencio♪ Un ser querido se sirve en una bandeja♪\n¡Todos los invitados han llegado! Canten, bailen♪\nNunca oramos por los muertos♪ Nunca lloramos por los cadáveres♪\nElla me transmitió los recuerdos♪ Me confió sus lágrimas♪\nDejemos que traguemos su alma y carne en descomposición♪\nEn el banquete de la muerte, nos reunimos una vez más♪"
+    Text = "¡Celebra, amigo mío! ♪\nLos huesos bajo la luz de la luna florecen en silencio, ¡un ser querido es servido en el plato! ♪\n¡Todos los invitados han llegado! Canten, bailen ♪\nNunca rezamos por los fallecidos, nunca lloramos por los cadáveres ♪\nElla me entregó su memoria, ella me entregó sus lágrimas ♪\nIngresemos su alma y su carne podrida ♪\nEn el banquete de la muerte, nos reuniremos nuevamente ♪"
   },
   CollectionHall_98648_LockTip = {
-    Text = "Desbloquear al completar Operación: Crónica Estelar 3-11"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas «Satisfacción»"
   },
   CollectionHall_98648_Title = {
     Text = "Canción del Ghoul"
@@ -8040,7 +8387,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Los hombres lo temen y lo adoran por su poder, lo odian y desprecian por su crueldad, y lo ridiculizan y lo destierran por su fracaso.\nPero el ruido de los débiles no tiene significado alguno, la mirada del gigante solo se detiene en los fuertes.\nEn el océano desolado del exilio, apostará su propia vida en un viaje en busca del poder absoluto."
   },
   CollectionHall_98649_LockTip = {
-    Text = "Completa \"Caído de Gigantes\" en El Errante"
+    Text = "Pasar la Inmersión en la conciencia \"La Caída del Gigante\""
   },
   CollectionHall_98649_Title = {
     Text = "Empieza un nuevo viaje"
@@ -8049,14 +8396,14 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Él recuerda a ella.\n Esa niña que fue abrazada con fuerza en su manto durante la tormenta, finalmente fue enviada por sus propias manos al abismo—para intercambiar su conciencia por el sueño del ave blanca que vuela.\n El bello sueño por el que ha orado toda su vida ya se ha cumplido, y ahora, es el momento de usar el resto de su vida para compensar todos los oscuros pecados."
   },
   CollectionHall_98650_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación 6-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 6 «Estrellas retorcidas»"
   },
   CollectionHall_98650_Title = {Text = "Compensar"},
   CollectionHall_98651_Desc = {
     Text = "La despedida y la muerte son realidades inevitables en este mundo. \nTras separarte de innumerables sacrificios y muertes, avanzas hacia un futuro incierto, y una tristeza ligera envuelve tu corazón. Sin embargo, tras haber visto a personas viviendo dentro de la muerte, tras haber visto al rey que otorga un final amable a la muerte, ya no temes al desenlace desconocido. \nUna flor púrpura de \"no me olvides\" cae suavemente sobre tu hombro, enviándote sus saludos desde la distancia en su nombre. \nSabes que, sin importar qué, tu camino de regreso no está solo."
   },
   CollectionHall_98651_LockTip = {
-    Text = "Desbloquear al completar \"Operación de Investigación\" · Difícil · Cápítulo Estelar 3-10"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas \"Satisfacción\" en dificultad difícil"
   },
   CollectionHall_98651_Title = {
     Text = "Despídete sin olvidarme"
@@ -8065,7 +8412,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "«¡En nombre de vuestros amigos, vuestro rey y el amo de esta tierra de descanso, os invito a vosotros: despertad! ¡Regresad a vuestra tierra añorada! ¡Expulsad para siempre a aquellos que perturban la paz de nuestros seres queridos!»"
   },
   CollectionHall_98652_LockTip = {
-    Text = "Desbloquear al completar Operación \"Crónica Estelar\" 3-11"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas «Satisfacción»"
   },
   CollectionHall_98652_Title = {
     Text = "Ira de los mil espíritus"
@@ -8074,7 +8421,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Ella y Él no pueden coexistir, y así una daga atraviesa dos corazones, esa es su ofrenda al Dios."
   },
   CollectionHall_98653_LockTip = {
-    Text = "Desbloquear al completar la operación de investigación 6-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 6 «Estrellas retorcidas»"
   },
   CollectionHall_98653_Title = {
     Text = "Día del nacimiento del dios"
@@ -8083,7 +8430,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Nunca imaginaste que una conversación con un rey comenzaría con un baile conjunto. \n Una invasión dominante, una exploración vacilante, ataque y defensa, enfrentamiento y ceder, ustedes se enfrentan en secreto entre los giros de sus ropas. \n Una transacción termina elegantemente con la última reverencia, el cabello del rey cae suavemente, ves en sus ojos nublados un destello de alegría. \n ¿Eh? ¿Acaso hace un momento te dejaste guiar por él?\n\n?"
   },
   CollectionHall_98654_LockTip = {
-    Text = "Desbloquear al completar Operación: Crónica Estelar 3-11"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas «Satisfacción»"
   },
   CollectionHall_98654_Title = {
     Text = "Diplomacia del Tango"
@@ -8092,7 +8439,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Has presenciado el banquete más terrible y profano, pero también el reencuentro más tierno de sus vidas."
   },
   CollectionHall_98655_LockTip = {
-    Text = "Desbloquear al completar Operación - Crónica Estelar 3-11"
+    Text = "Pasar el Capítulo 3 del Capítulo de las Estrellas «Satisfacción»"
   },
   CollectionHall_98655_Title = {
     Text = "Lugar de descanso eterno de los huesos"
@@ -8101,7 +8448,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Las estrellas solo giran como de costumbre en su órbita, mientras que la vida en el polvo ha caído en la ruina varias veces."
   },
   CollectionHall_98656_LockTip = {
-    Text = "Desbloquear al completar Investigación 6-15"
+    Text = "Pasar Capítulo Olvidado, capítulo 6 «Estrellas retorcidas»"
   },
   CollectionHall_98656_Title = {
     Text = "Las estrellas invertidas"
@@ -8110,7 +8457,7 @@ Te encuentras en la cubierta brumosa, tejiendo obscuros nocturnos en soledad.]]
     Text = "Ante una bruja que puede matar instantáneamente, los débiles sienten miedo, la adoran, se someten y suplican su protección.\nÉl no.\nHa visto este poder, lo desea intensamente y lo obtendrá sin importar qué costo deba pagar.\nEntonces, volverá a levantarse y una vez más hará que su nombre sea cantado en cada rincón de las tierras filisteas."
   },
   CollectionHall_98657_LockTip = {
-    Text = "Completa \"Caído de Gigantes\" en dificultad Difícil en El Errante"
+    Text = "Completar el errante \"La caída de los gigantes\" dificultad difícil"
   },
   CollectionHall_98657_Title = {
     Text = "Ambición del gigante"

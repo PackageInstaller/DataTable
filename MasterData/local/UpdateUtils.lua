@@ -117,8 +117,7 @@ function UpdateUtil.ReadJsonCache(fileName)
   if not text or "" == text then
     return
   end
-  do return JSON.decode end
-  return JSON.decode, text
+  return JSON.decode(text)
 end
 
 function string:split(delimiter)
@@ -126,8 +125,7 @@ function string:split(delimiter)
   assert("" ~= delimiter, "empty separator")
   local pos, arr = 0, {}
   for st, sp in function()
-    do return string.find, self, delimiter, pos end
-    return string.find, self, delimiter, pos, true
+    return string.find(self, delimiter, pos, true)
   end, nil, nil, nil do
     table.insert(arr, string.sub(self, pos, st - 1))
     pos = sp + 1

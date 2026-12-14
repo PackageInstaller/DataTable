@@ -1,8 +1,7 @@
 local DispatchEntry = NewClass("DispatchEntry")
 
 function DispatchEntry._PoolCreateFunc()
-  do return end
-  return DispatchEntry, nil
+  return DispatchEntry()
 end
 
 function DispatchEntry._PoolDisposeFunc(entryObj)

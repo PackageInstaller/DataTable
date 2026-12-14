@@ -12,8 +12,7 @@ function RespawnPanel:OnBind(binder)
     self:UpdateAudio(data)
   end)
   binder:BindToText(self.ui.Text4, function()
-    do return LT.Text end
-    return LT.Text, "Revive_Tips"
+    return LT.Text("Revive_Tips")
   end)
 end
 

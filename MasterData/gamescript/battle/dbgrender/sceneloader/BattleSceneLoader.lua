@@ -208,11 +208,7 @@ function BattleSceneLoader:CheckAllDone()
 end
 
 function BattleSceneLoader:PlayWorldStageMainPanelClosedAnim()
-  local window = UIManager.Instance:GetWindow(Urls.WorldStageMainPanel)
-  if window and window.ui and window.ui.uiNode then
-    local animCtrl = window.ui.uiNode:GetComponent(typeof(CS.Z1Client.UIAnimationController))
-    animCtrl:PlayState("UI_Dbgcopy_Panel_Main_New_Close")
-  end
+  WorldStageMainController.Instance:PlayWorldStageMainPanelCloseAnim()
 end
 
 function BattleSceneLoader:Clear()
@@ -263,6 +259,9 @@ end
 function BattleSceneLoader:_CheckLoadingStatus()
   if bg.isPVP and PvPSettleDataUtils.GetSettleData() then
     self:_StopSafeTimer()
+    WaitingView.Instance:Hide(self, WaitingView.Flag_BattleSceneLoading)
+    WaitingView.Instance:Hide(self._shaderWarmupKey, WaitingView.Flag_WarmUpShaders)
+    self:_ClearLoader()
     PvpController.Instance:OpenPvpSettlePanels()
     return
   end

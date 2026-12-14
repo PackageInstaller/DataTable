@@ -21,12 +21,10 @@ function DBGTeamBuildAwakerPanel:OnBind(binder)
     return 0 == tid
   end)
   binder:BindToText(self.ui.Text_Tips1, function()
-    do return LT.Text end
-    return LT.Text, "Formation_SelectRole_Recommend_String1"
+    return LT.Text("Formation_SelectRole_Recommend_String1")
   end)
   binder:BindToText(self.ui.Text_Tips2, function()
-    do return LT.Text end
-    return LT.Text, "Formation_SelectRole_Recommend_String2"
+    return LT.Text("Formation_SelectRole_Recommend_String2")
   end)
   binder:BindToVisible(self.ui.Group_Awaker, function()
     local tid = self.model:GetCurBuildingAwakerTeam(self.model.curAwakerSlot, true)
@@ -65,8 +63,7 @@ function DBGTeamBuildAwakerPanel:OnBind(binder)
   end, function()
     local tid = self.model:GetCurBuildingAwakerTeam(self.model.curAwakerSlot, true)
     if tid and 0 ~= tid then
-      do return AwakerDataUtils.GetAwakerResNum, tid end
-      return AwakerDataUtils.GetAwakerResNum, tid, false
+      return AwakerDataUtils.GetAwakerResNum(tid, false)
     end
   end)
   self:OnBindSchool(binder)
@@ -110,13 +107,14 @@ function DBGTeamBuildAwakerPanel:_BindAwakerFavor(binder)
       return false
     end
     local awakerData
+    local isAssistAwaker = false
     if self.model.curAwakerSlot == CommonDefine.TeamAssign.MaxBattleNum then
       awakerData = self.model:GetAssistAwaker()
+      isAssistAwaker = nil ~= awakerData
     else
       awakerData = self.model:GetAwakerDataByCfgId(tid)
     end
-    do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, tid end
-    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, tid, awakerData
+    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(tid, awakerData, isAssistAwaker)
   end)
 end
 

@@ -47,8 +47,7 @@ function UICircularScaler:_CalRadius()
   local pointOnCiucleX, pointOnCiucleY = _GetLocalPos(self.pointOnCircleGo.transform, nil, nil, nil)
   local xx = (posCenterX - pointOnCiucleX) * (posCenterX - pointOnCiucleX)
   local yy = (posCenterY - pointOnCiucleY) * (posCenterY - pointOnCiucleY)
-  do return math.sqrt end
-  return math.sqrt, xx + yy
+  return math.sqrt(xx + yy)
 end
 
 function UICircularScaler:LateUpdate()

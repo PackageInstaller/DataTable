@@ -7,7 +7,6 @@ local function createCommonItemDetailTipsModelState(uid)
   state.itemDataMap = nil
   state.chosenUid = uid or 0
   state.isPreview = false
-  state.showWeaponHave = false
   state.chosenTid = 0
   
   function state.chosenItemData()
@@ -15,8 +14,7 @@ local function createCommonItemDetailTipsModelState(uid)
     if not chosenUid or 0 == chosenUid then
       return nil
     end
-    do return state.GetDataByUid, state end
-    return state.GetDataByUid, state, chosenUid
+    return state:GetDataByUid(chosenUid)
   end
   
   function state.itemType()
@@ -59,16 +57,14 @@ local function createCommonItemDetailTipsModelViews(data)
     if data.itemDataMap then
       return data.itemDataMap[uid]
     end
-    do return ItemDataUtils.GetItemByUid end
-    return ItemDataUtils.GetItemByUid, uid
+    return ItemDataUtils.GetItemByUid(uid)
   end
   
   function views:GetItemName()
     if not data.chosenItemData then
       return ""
     end
-    do return ItemDataUtils.GetItemName end
-    return ItemDataUtils.GetItemName, data.chosenItemData.tid
+    return ItemDataUtils.GetItemName(data.chosenItemData.tid)
   end
   
   function views:GetItemTitleQualityFrame()
@@ -79,8 +75,7 @@ local function createCommonItemDetailTipsModelViews(data)
     if not data.isPreview then
       boundCheckUid = data.chosenItemData.uid
     end
-    do return ItemDataUtils.GetTitleQualityFramePath, data.chosenItemData.tid end
-    return ItemDataUtils.GetTitleQualityFramePath, data.chosenItemData.tid, boundCheckUid
+    return ItemDataUtils.GetTitleQualityFramePath(data.chosenItemData.tid, boundCheckUid)
   end
   
   function views:GetItemBgQualityFrame()
@@ -91,16 +86,14 @@ local function createCommonItemDetailTipsModelViews(data)
     if not data.isPreview then
       boundCheckUid = data.chosenItemData.uid
     end
-    do return ItemDataUtils.GetBgQualityFramePath, data.chosenItemData.tid end
-    return ItemDataUtils.GetBgQualityFramePath, data.chosenItemData.tid, boundCheckUid
+    return ItemDataUtils.GetBgQualityFramePath(data.chosenItemData.tid, boundCheckUid)
   end
   
   function views:GetItemIcon()
     if not data.chosenItemData then
       return ""
     end
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, data.chosenItemData.tid
+    return ItemDataUtils.GetIcon(data.chosenItemData.tid)
   end
   
   function views:GetItemGets()
@@ -180,28 +173,24 @@ local function createCommonItemDetailTipsModelViews(data)
       if config then
         local payMoneyNum = ItemDataUtils.GetItemNum(CommonDefine.CurrencyType.PayMoney, true)
         local freePayMoneyNum = ItemDataUtils.GetItemNum(CommonDefine.CurrencyType.FreePayMoney, true)
-        do return LT.Textf, config.Desc, payMoneyNum end
-        return LT.Textf, config.Desc, payMoneyNum, freePayMoneyNum
+        return LT.Textf(config.Desc, payMoneyNum, freePayMoneyNum)
       end
     end
-    do return ItemDataUtils.GetItemDesc end
-    return ItemDataUtils.GetItemDesc, tid, ItemDataUtils.GetItemNum(CommonDefine.CurrencyType.FreePayMoney, true), LT.Textf, config.Desc, payMoneyNum, freePayMoneyNum
+    return ItemDataUtils.GetItemDesc(tid)
   end
   
   function views:GetItemSubTypeName()
     if not data.chosenItemData then
       return ""
     end
-    do return ItemDataUtils.GetItemSubTypeName end
-    return ItemDataUtils.GetItemSubTypeName, data.chosenItemData.tid
+    return ItemDataUtils.GetItemSubTypeName(data.chosenItemData.tid)
   end
   
   function views:GetBackTrackItemExpiredTime()
     if data.chosenItemData then
       local cfg = DT.Item[data.chosenItemData.tid]
       if cfg.SubType == CommonDefine.ItemSubType.BackTrack then
-        do return end
-        return BackTrackDataUtils.GetEndTime, CommonDefine.ItemSubType.BackTrack
+        return BackTrackDataUtils.GetEndTime()
       end
     end
     return nil
@@ -228,8 +217,7 @@ local function createCommonItemDetailTipsModelViews(data)
     end
     local tid = data.chosenItemData.tid
     if data.itemType == ItemType.Weapon then
-      do return ItemDataUtils.GetWeaponAttrName end
-      return ItemDataUtils.GetWeaponAttrName, tid
+      return ItemDataUtils.GetWeaponAttrName(tid)
     elseif data.itemType == ItemType.Trinket then
       local attr = self:GetMainAttr()
       return attr and attr.name or ""
@@ -243,8 +231,7 @@ local function createCommonItemDetailTipsModelViews(data)
     end
     local tid = data.chosenItemData.tid
     if data.itemType == ItemType.Weapon then
-      do return ItemDataUtils.GetWeaponAttrValue end
-      return ItemDataUtils.GetWeaponAttrValue, tid, nil, nil
+      return ItemDataUtils.GetWeaponAttrValue(tid)
     elseif data.itemType == ItemType.Trinket then
       local attr = self:GetMainAttr()
       local attrValue = attr and attr.count or ""
@@ -260,8 +247,7 @@ local function createCommonItemDetailTipsModelViews(data)
     if not data.chosenItemData then
       return ""
     end
-    do return ItemDataUtils.GetItemStory end
-    return ItemDataUtils.GetItemStory, data.chosenItemData.tid
+    return ItemDataUtils.GetItemStory(data.chosenItemData.tid)
   end
   
   function views:GetItemLevel()
@@ -338,10 +324,6 @@ local function createCommonItemDetailTipsModelActions(data)
   
   function actions:SetIsPreview(isPreview)
     data.isPreview = isPreview
-  end
-  
-  function actions:SetShowWeaponHave(showWeaponHave)
-    data.showWeaponHave = true == showWeaponHave
   end
   
   function actions:SetBanLock(banLock)

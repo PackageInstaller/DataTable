@@ -91,6 +91,9 @@ end
 
 function DataResponseMgr:OnRespawn(data)
   WorldStageManager.Instance:UpdateStageRespawnedNum(data.respawnedNum, data.isRespawn, data.lives)
+  if WorldStageMainModel.Instance then
+    WorldStageMainModel.Instance:OnRespawn()
+  end
 end
 
 function DataResponseMgr:OnSyncSummonPools(data)
@@ -112,6 +115,9 @@ function DataResponseMgr:OnSyncCurrency(data)
       WorldstageDMoneyDataUtils.SetExclusiveGold(currency.value)
     end
   end
+  if WorldStageMainModel.Instance then
+    WorldStageMainModel.Instance:OnCurrencyChanged()
+  end
 end
 
 function DataResponseMgr:OnSyncSchoolTower(data)
@@ -132,15 +138,7 @@ function DataResponseMgr:OnSyncRechargeData(data)
 end
 
 function DataResponseMgr:OnSyncCard(data)
-  for _, card in pairs(data) do
-    if card.type == "add" then
-      CardDataUtils.AddCard(card)
-    elseif card.type == "remove" then
-      CardDataUtils.RemoveCard(card.uid)
-    elseif card.type == "update" then
-      CardDataUtils.UpdateCard(card.uid, card)
-    end
-  end
+  CardDataUtils.OnSyncCard(data)
 end
 
 function DataResponseMgr:OnSyncRelic(data)
@@ -150,16 +148,7 @@ function DataResponseMgr:OnSyncRelic(data)
   for _, value in ipairs(data) do
     local relicData = value.relicData
     if relicData.tid == DT.GetConstant("RelicKey") then
-      do
-        local stageData = WorldStageManager.Instance:GetCurStageData()
-        if not stageData.specialItemBag then
-          stageData.specialItemBag = {}
-        end
-        table.insert(stageData.specialItemBag, {
-          tid = relicData.tid,
-          uid = relicData.uid
-        })
-      end
+      RelicDataUtils.AddRelicKey(relicData)
     elseif value.type == "add" then
       tableInsert(relics, relicData.uid)
       RelicDataUtils.AddRelic(relicData, true)
@@ -420,6 +409,9 @@ function DataResponseMgr:OnSyncPlayerAttrs(data)
   end
   CopyAwakerDataUtils.UpdateAwakerAttrs(data)
   WorldStageManager.Instance:UpdatePlayerAttrs(data)
+  if WorldStageMainModel.Instance then
+    WorldStageMainModel.Instance:OnPlayerAttrsChanged()
+  end
 end
 
 function DataResponseMgr:OnSyncUpdateArgs(data)

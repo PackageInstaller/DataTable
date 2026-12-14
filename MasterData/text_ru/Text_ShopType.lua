@@ -27,8 +27,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Жертвенный Алтарь Арены"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Рюкзак странствующего торговца"
+  },
+  ShopType_152467_ShopName = {
     Text = "временный текст"
+  },
+  ShopType_153909_ShopName = {
+    Text = "Жертвенный Алтарь Арены"
   },
   ShopType_18651_ShopName = {
     Text = "Обмен жемчужин слияния"

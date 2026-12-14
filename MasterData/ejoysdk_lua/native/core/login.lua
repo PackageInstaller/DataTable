@@ -74,8 +74,7 @@ function M.open_user_center(params)
   params = params or {}
   local vendor_name = params.vendor
   gangplank.open_user_center(vendor_name)
-  do return LUTIL.notify_resp end
-  return LUTIL.notify_resp, true
+  return LUTIL.notify_resp(true)
 end
 
 function M.open_custom_service(params, cb)
@@ -120,14 +119,12 @@ function M.user_info()
   if gangplank_user_info and USER.user_info() and USER.user_info().token and string.len(USER.user_info().token) then
     gangplank_user_info.usercenter_token = USER.user_info().token
   end
-  do return LUTIL.notify_resp, true, "" end
-  return LUTIL.notify_resp, true, "", gangplank_user_info or {}
+  return LUTIL.notify_resp(true, "", gangplank_user_info or {})
 end
 
 function M.sdk_info()
   local INIT = require("ejoysdk_lua.native.core.init")
-  do return LUTIL.notify_resp, true, "", INIT.get_opts() end
-  return LUTIL.notify_resp, true, "", INIT.get_opts()
+  return LUTIL.notify_resp(true, "", INIT.get_opts())
 end
 
 M.show_agreement = EAM.show_agreement

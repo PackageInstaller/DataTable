@@ -39,8 +39,7 @@ function AwakerFullAttrPanel:OnBind(binder)
   end)
   local euipedAwaker = self:CloneAwakerAddEquipsAttr()
   binder:BindToCircularListView(self.ui.ScrollView_Prop, function()
-    do return end
-    return self.attrList, nil
+    return self.attrList()
   end, function(childBinder, obj, index)
     local data = self.attrList()[index]
     local itemData = {

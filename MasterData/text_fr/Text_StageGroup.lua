@@ -64,7 +64,7 @@ local Text_StageGroup = readonly({
   },
   StageGroup_118157_Name = {Text = "Paradis"},
   StageGroup_118157_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_118158_Desc = {
     Text = "Le Parades, le paradis maritime de l'Église des Marcheurs des mers, navigue sur l'immensité des océans. Tant que vous formulez un vœu ici, le bonheur que vous désirez sera sans fin."
@@ -110,10 +110,10 @@ local Text_StageGroup = readonly({
     Text = "Plongée fantomale"
   },
   StageGroup_122187_Desc = {
-    Text = "Mon enfant, la douleur et la tristesse sont comme un brouillard, obscurcissant tes yeux. \n Mais ne t'inquiète pas, si tu souhaites te sauver, le divin t'aidera et te purgera. \n Même si c'est avec de l'argent et du sang."
+    Text = "Mon enfant, la douleur et la tristesse comme un brouillard, cachent tes yeux. \n Mais n'aie pas de souci, si tu désires te sauver, Dieu viendra à ton aide, te baptisant. \n Même avec de l'argent et du sang."
   },
   StageGroup_122187_Name = {
-    Text = "Baptême d'argent et de sang"
+    Text = "Le baptême de l'argent et du sang"
   },
   StageGroup_122187_TypeText = {
     Text = "Connexion multidimensionnelle"
@@ -159,81 +159,79 @@ local Text_StageGroup = readonly({
     Text = "Perdu de soi"
   },
   StageGroup_123114_Desc = {
-    Text = "Mon enfant, la douleur et la tristesse sont comme un brouillard, obscurcissant tes yeux. \n Mais ne t'inquiète pas, si tu souhaites te sauver, le divin t'aidera et te purgera. \n Même si c'est avec de l'argent et du sang."
+    Text = "Mon enfant, la douleur et la tristesse comme un brouillard, cachent tes yeux. \n Mais n'aie pas de souci, si tu désires te sauver, Dieu viendra à ton aide, te baptisant. \n Même avec de l'argent et du sang."
   },
   StageGroup_123114_Name = {
-    Text = "Baptême d'argent et de sang"
+    Text = "Le baptême de l'argent et du sang"
   },
   StageGroup_123114_TypeText = {
     Text = "Connexion multidimensionnelle"
   },
   StageGroup_123115_Desc = {
-    Text = "Mon enfant, la douleur et la tristesse sont comme un brouillard, obscurcissant tes yeux. \n Mais ne t'inquiète pas, si tu souhaites te sauver, le divin t'aidera et te purgera. \n Même si c'est avec de l'argent et du sang."
+    Text = "Mon enfant, la douleur et la tristesse comme un brouillard, cachent tes yeux. \n Mais n'aie pas de souci, si tu désires te sauver, Dieu viendra à ton aide, te baptisant. \n Même avec de l'argent et du sang."
   },
   StageGroup_123115_Name = {
-    Text = "Baptême d'argent et de sang"
+    Text = "Le baptême de l'argent et du sang"
   },
   StageGroup_123115_TypeText = {
     Text = "Connexion multidimensionnelle"
   },
   StageGroup_125334_Name = {
-    Text = "Ascension des corps"
+    Text = "Dissolution de Cadavre"
   },
   StageGroup_125334_TypeText = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
   StageGroup_125335_Name = {
     Text = "Mort injuste"
   },
   StageGroup_125335_TypeText = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
-  StageGroup_125336_Name = {Text = "Aspiratio"},
+  StageGroup_125336_Name = {Text = "Suce"},
   StageGroup_125336_TypeText = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
   StageGroup_125337_Name = {
-    Text = "Suivre l'odeur"
+    Text = "Suivre le parfum"
   },
   StageGroup_125337_TypeText = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
   StageGroup_125338_Desc = {
-    Text = "Alors que les lumières s'allument, les environs sont désolés. \n Regarde, regarde dans ces beaux yeux. \n Puis obéis docilement, rampe docilement, fais un pas dans cette brume nocturne persistante."
+    Text = "Les lumières brillent, tout est silencieux autour. \n Regarde, regarde ces beaux yeux. \n Puis obéis docilement, rampe docilement, entre docilement dans ce brouillard nocturne envoûtant."
   },
   StageGroup_125338_Name = {
-    Text = "Murmures derrière le ventilateur"
+    Text = "Conversations nocturnes sous l'éventail"
   },
   StageGroup_125338_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_125339_Name = {
-    Text = "Ombre derrière"
+    Text = "Ombre derrière la fenêtre"
   },
   StageGroup_125339_TypeText = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
   StageGroup_125340_Name = {
-    Text = "Ordre de la Grâce enflée"
+    Text = "Foule encombrante"
   },
   StageGroup_125340_TypeText = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
   StageGroup_125341_Name = {
-    Text = "Lié par la rancœur"
+    Text = "Amour et haine se nourrissent l'un l'autre"
   },
   StageGroup_125341_TypeText = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
-  StageGroup_125342_Name = {Text = "Euphoria"},
+  StageGroup_125342_Name = {Text = "Extase"},
   StageGroup_125342_TypeText = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
-  StageGroup_125343_Name = {
-    Text = "Filet de soie"
-  },
+  StageGroup_125343_Name = {Text = "Tisser"},
   StageGroup_125343_TypeText = {
-    Text = "Matriarche d'Obsidienne"
+    Text = "Xuan Nü sans forme"
   },
   StageGroup_125684_Desc = {
     Text = "Craquement — craquement — la Déesse du Destin tourne Son rouet.\nCraquement — craquement — les Fils du destin convergent entre ses mains.\nLes marionnettes défilent en ligne, pénétrant dans la Grande Toile.\nElles dansent. Elles chantent. Craquement — craquement —\nElles meurent avec la Grande Toile, en silence et sans laisser de trace."
@@ -251,7 +249,7 @@ local Text_StageGroup = readonly({
     Text = "Théâtre du Destin"
   },
   StageGroup_125685_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_126265_Name = {
     Text = "Veuillez ne pas spoiler"
@@ -259,7 +257,7 @@ local Text_StageGroup = readonly({
   StageGroup_126265_TypeText = {
     Text = "Scène de la marionnette"
   },
-  StageGroup_126267_Name = {Text = "Admission"},
+  StageGroup_126267_Name = {Text = "Entrée"},
   StageGroup_126267_TypeText = {
     Text = "Scène de la marionnette"
   },
@@ -294,7 +292,7 @@ local Text_StageGroup = readonly({
   StageGroup_129506_TypeText = {
     Text = "Enregistrement de la task force"
   },
-  StageGroup_130164_Name = {Text = "Foyer"},
+  StageGroup_130164_Name = {Text = "Maison"},
   StageGroup_130164_TypeText = {
     Text = "Notes de la Chambre Noire"
   },
@@ -506,9 +504,7 @@ local Text_StageGroup = readonly({
   StageGroup_141791_TypeText = {
     Text = "Trésors d'Umapati"
   },
-  StageGroup_141792_Name = {
-    Text = "Regard du miroir"
-  },
+  StageGroup_141792_Name = {Text = "Miroir"},
   StageGroup_141792_TypeText = {
     Text = "Trésors d'Umapati"
   },
@@ -516,7 +512,7 @@ local Text_StageGroup = readonly({
   StageGroup_141793_TypeText = {
     Text = "Trésors d'Umapati"
   },
-  StageGroup_141794_Name = {Text = "Feather"},
+  StageGroup_141794_Name = {Text = "Plume"},
   StageGroup_141794_TypeText = {
     Text = "Trésors d'Umapati"
   },
@@ -645,7 +641,7 @@ local Text_StageGroup = readonly({
     Text = "Quand la Montagne Festoie"
   },
   StageGroup_146256_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_146257_Desc = {
     Text = "Les montagnes se dressent aux confins du monde.\nSur les étendues de Neige et de glace éternellement gelées, une antique Faim s'éveille d'un long Sommeil.\nLa montagne ouvre grand ses mâchoires béantes, laissant éclater un rire grave et moqueur.\nPatientez — le pèlerin du Vœu est déjà sur le Chemin du festin."
@@ -655,87 +651,6 @@ local Text_StageGroup = readonly({
   },
   StageGroup_146257_TypeText = {
     Text = "Investigation"
-  },
-  StageGroup_146787_Desc = {
-    Text = "Les générations passées ne sont plus dans les mémoires, et les générations à venir ne le seront pas davantage pour ceux qui viendront après.\nS'accrocher à ce qui est perdu, c'est vouloir saisir le vent, c'est pourquoi j'abhorre la vie."
-  },
-  StageGroup_146787_Name = {
-    Text = "Cinq Jours de Récits"
-  },
-  StageGroup_146787_TypeText = {
-    Text = "Plongée dans l'inconscient"
-  },
-  StageGroup_146788_Name = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146788_TypeText = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146789_Name = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146789_TypeText = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146790_Name = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146790_TypeText = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146791_Name = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146791_TypeText = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146792_Desc = {
-    Text = "Les générations passées ne sont plus dans les mémoires, et les générations à venir ne le seront pas davantage pour ceux qui viendront après.\nS'accrocher à ce qui est perdu, c'est vouloir saisir le vent, c'est pourquoi j'abhorre la vie."
-  },
-  StageGroup_146792_Name = {
-    Text = "Cinq Jours de Récits"
-  },
-  StageGroup_146792_TypeText = {
-    Text = "Plongée dans l'inconscient"
-  },
-  StageGroup_146793_Name = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146793_TypeText = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146794_Name = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146794_TypeText = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146795_Desc = {
-    Text = "Les générations passées ne sont plus dans les mémoires, et les générations à venir ne le seront pas davantage pour ceux qui viendront après.\nS'accrocher à ce qui est perdu, c'est vouloir saisir le vent, c'est pourquoi j'abhorre la vie."
-  },
-  StageGroup_146795_Name = {
-    Text = "Cinq Jours de Récits"
-  },
-  StageGroup_146795_TypeText = {
-    Text = "Plongée dans l'inconscient"
-  },
-  StageGroup_146796_Name = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146796_TypeText = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146797_Name = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146797_TypeText = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146798_Name = {
-    Text = "Texte temporaire"
-  },
-  StageGroup_146798_TypeText = {
-    Text = "Texte temporaire"
   },
   StageGroup_147362_Name = {
     Text = "Texte temporaire"
@@ -812,6 +727,192 @@ local Text_StageGroup = readonly({
   StageGroup_147780_TypeText = {
     Text = "Train de plaisir rapide"
   },
+  StageGroup_148848_Name = {
+    Text = "Le Siège périlleux"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "Quête du Graal"
+  },
+  StageGroup_148849_Name = {
+    Text = "Pèlerinage de la rancœur"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "Quête du Graal"
+  },
+  StageGroup_148850_Name = {
+    Text = "Le Chevalier sans forme"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "Quête du Graal"
+  },
+  StageGroup_148851_Desc = {
+    Text = "Les générations passées ne sont plus dans les mémoires, et les générations à venir ne le seront pas davantage pour ceux qui viendront après.\nS'accrocher à ce qui est perdu, c'est vouloir saisir le vent, c'est pourquoi j'abhorre la vie."
+  },
+  StageGroup_148851_Name = {
+    Text = "Cinq Jours de Récits"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "Plongée dans l'inconscient"
+  },
+  StageGroup_148852_Name = {
+    Text = "L'orée des terres désolées"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "Quête du Graal"
+  },
+  StageGroup_148853_Name = {
+    Text = "La promesse non tenue"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "Quête du Graal"
+  },
+  StageGroup_148854_Name = {
+    Text = "L'ultime éclat"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "Quête du Graal"
+  },
+  StageGroup_148855_Desc = {
+    Text = "Les générations passées ne sont plus dans les mémoires, et les générations à venir ne le seront pas davantage pour ceux qui viendront après.\nS'accrocher à ce qui est perdu, c'est vouloir saisir le vent, c'est pourquoi j'abhorre la vie."
+  },
+  StageGroup_148855_Name = {
+    Text = "Cinq Jours de Récits"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "Plongée dans l'inconscient"
+  },
+  StageGroup_148856_Name = {
+    Text = "Ossements de guerre"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "Quête du Graal"
+  },
+  StageGroup_148857_Desc = {
+    Text = "Les générations passées ne sont plus dans les mémoires, et les générations à venir ne le seront pas davantage pour ceux qui viendront après.\nS'accrocher à ce qui est perdu, c'est vouloir saisir le vent, c'est pourquoi j'abhorre la vie."
+  },
+  StageGroup_148857_Name = {
+    Text = "Cinq Jours de Récits"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "Plongée dans l'inconscient"
+  },
+  StageGroup_148858_Name = {
+    Text = "La Tour sombre"
+  },
+  StageGroup_148858_TypeText = {
+    Text = "Quête du Graal"
+  },
+  StageGroup_148859_Name = {
+    Text = "L'attrait de l'ombre"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "Quête du Graal"
+  },
+  StageGroup_151447_Desc = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_151447_Name = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_151447_TypeText = {
+    Text = "Difficulté de l'enquête"
+  },
+  StageGroup_151448_Desc = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_151448_Name = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_151448_TypeText = {
+    Text = "Investigation"
+  },
+  StageGroup_151834_Name = {
+    Text = "L’aube est venue"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "Soirée meurtre et mystère"
+  },
+  StageGroup_151835_Name = {
+    Text = "La Sorcière"
+  },
+  StageGroup_151835_TypeText = {
+    Text = "Soirée meurtre et mystère"
+  },
+  StageGroup_151836_Name = {
+    Text = "Le Chasseur"
+  },
+  StageGroup_151836_TypeText = {
+    Text = "Soirée meurtre et mystère"
+  },
+  StageGroup_151837_Desc = {
+    Text = "Nous connaissons déjà tous la fin de cette histoire. Racontons-la à nouveau depuis le début.\nIl y a bien, bien longtemps, un petit coucou ouvrit les yeux dans un nid de moineaux."
+  },
+  StageGroup_151837_Name = {
+    Text = "Les journaux intimes d’une princesse"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "Plongée dans l'inconscient"
+  },
+  StageGroup_151838_Name = {Text = "Les Tueurs"},
+  StageGroup_151838_TypeText = {
+    Text = "Soirée meurtre et mystère"
+  },
+  StageGroup_151839_Name = {Text = "Divination"},
+  StageGroup_151839_TypeText = {
+    Text = "Soirée meurtre et mystère"
+  },
+  StageGroup_151840_Name = {Text = "Garde"},
+  StageGroup_151840_TypeText = {
+    Text = "Soirée meurtre et mystère"
+  },
+  StageGroup_151841_Name = {
+    Text = "La nuit tombe, les yeux fermés"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "Soirée meurtre et mystère"
+  },
+  StageGroup_152734_Name = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_152734_TypeText = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_152735_Name = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_152735_TypeText = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153806_Name = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153806_TypeText = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153807_Name = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153807_TypeText = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153808_Name = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153808_TypeText = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153809_Name = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153809_TypeText = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153810_Name = {
+    Text = "Texte temporaire"
+  },
+  StageGroup_153810_TypeText = {
+    Text = "Texte temporaire"
+  },
   StageGroup_15868_Desc = {
     Text = "L'idole s'effondrant observe son peuple;\nElle les voit survivre, procréer, s'entretuer... puis enfin, l'oublier.\nL'idole effondrée se languit de son peuple..."
   },
@@ -822,7 +923,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15869_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15869_Name = {
     Text = "Voyage Hyperspatial"
@@ -831,7 +932,7 @@ local Text_StageGroup = readonly({
     Text = "Voyage Hyperspatial"
   },
   StageGroup_15870_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15870_Name = {
     Text = "Voyage Hyperspatial"
@@ -840,7 +941,7 @@ local Text_StageGroup = readonly({
     Text = "Voyage Hyperspatial"
   },
   StageGroup_15871_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15871_Name = {
     Text = "Voyage Hyperspatial"
@@ -849,7 +950,7 @@ local Text_StageGroup = readonly({
     Text = "Voyage Hyperspatial"
   },
   StageGroup_15872_Desc = {
-    Text = "Ils sont comme des sorciers insaisissables, dérivant dans les fissures du temps et de l'espace.\nPas de haine, pas de peur, pas de pitié."
+    Text = "Ils sont comme des magiciens insaisissables, errant dans les interstices du temps et de l'espace.\nSans haine, sans peur, sans pitié"
   },
   StageGroup_15872_Name = {
     Text = "Résidu dimensionnel"
@@ -861,7 +962,7 @@ local Text_StageGroup = readonly({
     Text = "Résidu dimensionnel"
   },
   StageGroup_15873_Desc = {
-    Text = "Londinium est connue pour sa brillante civilisation industrielle et le brouillard gris plomb qui enveloppe la ville.\nLe brouillard est omniprésent, plus comme un inconvénient incident et sans signification pour les passants."
+    Text = "Lentini est réputée pour sa resplendissante civilisation industrielle et le brouillard de plomb qui enveloppe la ville.\nLe brouillard est omniprésent — pour les passants, ce n'est guère plus qu'un désagrément fortuit et sans importance."
   },
   StageGroup_15873_Name = {
     Text = "Cité de la Brume Étrange"
@@ -873,7 +974,7 @@ local Text_StageGroup = readonly({
     Text = "Cité de la Brume Étrange"
   },
   StageGroup_15874_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15874_Name = {
     Text = "Domaine du Chaos"
@@ -882,7 +983,7 @@ local Text_StageGroup = readonly({
     Text = "Domaine du Chaos"
   },
   StageGroup_15875_Desc = {
-    Text = "Chaque nuit pluvieuse est accompagnée d'un sentiment de meurtre.\nCette fois-ci, vous vous dirigez vers la ville de Reny, au nord de la ville de Lai, pour mener une enquête sur une étrange affaire seul..."
+    Text = "Chaque nuit pluvieuse est accompagnée de meurtre. \nCette fois, tu te rendras seul à Reny, au nord de Laï, pour enquêter sur une affaire étrange"
   },
   StageGroup_15875_Name = {
     Text = "Ombre de la ville pluvieuse"
@@ -909,7 +1010,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15878_Desc = {
-    Text = "\nSe tortillant et s'écoulant... Le renflement primordial glisse hors des fissures des entraves.\nC'est le prix qu'elle paie pour \"la liberté\"."
+    Text = "Rampant, coulant... les bulles de protoplasme s'échappent des fissures des chaînes.\nC'est le prix qu'elle paie pour la «liberté»"
   },
   StageGroup_15878_Name = {
     Text = "Chaîne de ténèbres"
@@ -948,10 +1049,10 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15882_Desc = {
-    Text = "Contrairement au stéréotype de \"l'hystérie\", ceci est un monde immobile et silencieux."
+    Text = "Contrairement au stéréotype de «l'hystérie», c'est un monde silencieux et immobile"
   },
   StageGroup_15882_Name = {
-    Text = "Où le silence règne"
+    Text = "Dans le silence"
   },
   StageGroup_15882_TypeText = {
     Text = "Investigation"
@@ -966,7 +1067,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15884_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15884_Name = {
     Text = "Voyage Hyperspatial"
@@ -993,7 +1094,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15887_Desc = {
-    Text = "Offrez la réalité forgée à partir de Caro, un Abysse insatiable."
+    Text = "Offrez la réalité forgée de chair, c'est un abîme insatiable"
   },
   StageGroup_15887_Name = {
     Text = "Résidu organique"
@@ -1005,10 +1106,10 @@ local Text_StageGroup = readonly({
     Text = "Résidu organique"
   },
   StageGroup_15888_Desc = {
-    Text = "Selon les dossiers officiels, plus de 3 000 personnes ont participé à la @1ère Croisade Sainte.\nLes objectifs des saints variaient : certains cherchaient un moyen de subsistance, d'autres cherchaient à se venger,\net d'autres cherchaient le massacre."
+    Text = "Selon les archives officielles, plus de trois mille personnes ont participé à la @1ère Croisade Sacrée.\nLes motivations des saints variaient : certains pour survivre, d'autres pour se venger.\nEt certains pour tuer"
   },
   StageGroup_15888_Name = {
-    Text = "Sang et sable"
+    Text = "Sang et Sable"
   },
   StageGroup_15888_TypeText = {
     Text = "Plongée dans l'inconscient"
@@ -1023,7 +1124,7 @@ local Text_StageGroup = readonly({
     Text = "Investigation"
   },
   StageGroup_15890_Desc = {
-    Text = "Les étoiles tombent dans l'Aequor, scintillant de souhaits que personne ne peut déchiffrer."
+    Text = "Les étoiles tombent dans les profondeurs de la mer, scintillant avec des souhaits que personne ne peut déchiffrer"
   },
   StageGroup_15890_Name = {
     Text = "Étoiles tordues"
@@ -1032,7 +1133,7 @@ local Text_StageGroup = readonly({
     Text = "Investigation"
   },
   StageGroup_15891_Desc = {
-    Text = "Ici se trouvent les ruines d'une ancienne ville.\nElle sommeille tout comme son maître."
+    Text = "Ici repose les ruines d'une ancienne ville.\nElle est aussi somnolente que son maître"
   },
   StageGroup_15891_Name = {
     Text = "Ruines de Ponape"
@@ -1044,7 +1145,7 @@ local Text_StageGroup = readonly({
     Text = "Ruines de Ponape"
   },
   StageGroup_15892_Desc = {
-    Text = "Ils étaient à l'origine un mélange inconscient de tristesse, de déformation et de naïveté,\nmais étaient déguisés en enfants joyeux, adultes et animaux de compagnie.\nN'ayant jamais goûté au bonheur, ils sont devenus les pires acteurs."
+    Text = "Ils étaient à l'origine un ensemble inconscient de tristesse, de distorsion et d'ignorance,\nmais déguisés en enfants, adultes et animaux de compagnie heureux.\nN'ayant jamais goûté au bonheur, ils sont devenus les pires acteurs"
   },
   StageGroup_15892_Name = {
     Text = "Le secret des cires"
@@ -1056,7 +1157,7 @@ local Text_StageGroup = readonly({
     Text = "Le secret des cires"
   },
   StageGroup_15893_Desc = {
-    Text = "Son royaume est la coquille de l'univers, et Ses désirs sont illimités."
+    Text = "Son royaume est la coquille de l'univers, ses désirs sont sans fin"
   },
   StageGroup_15893_Name = {
     Text = "Repaire des vers"
@@ -1068,7 +1169,7 @@ local Text_StageGroup = readonly({
     Text = "Repaire des vers"
   },
   StageGroup_15894_Desc = {
-    Text = "Chaque nuit pluvieuse est accompagnée d'un sentiment de meurtre.\nCette fois-ci, vous vous dirigez vers la ville de Reny, au nord de la ville de Lai, pour mener une enquête sur une étrange affaire seul..."
+    Text = "Chaque nuit pluvieuse est accompagnée de meurtre. \nCette fois, tu te rendras seul à Reny, au nord de Laï, pour enquêter sur une affaire étrange"
   },
   StageGroup_15894_Name = {
     Text = "Ombre de la ville pluvieuse"
@@ -1077,25 +1178,25 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_15895_Desc = {
-    Text = "Un musée de cire qui offre une entrée gratuite.\nIl n'ouvre ses portes sombres et béantes qu'à minuit, accueillant ceux qui ont de mauvaises intentions..."
+    Text = "Un musée de cire à visiter gratuitement.\nIl n'ouvre sa grande porte noire qu'à minuit, pour accueillir les visiteurs peu bienveillants"
   },
   StageGroup_15895_Name = {
-    Text = "Héritage cireux"
+    Text = "Au nom de la Statue de Cire"
   },
   StageGroup_15895_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_15896_Desc = {
-    Text = "L'ancien Londinium est enveloppé de brouillard, et l'obscurité rôde là où les lampadaires faiblissent."
+    Text = "La vieille ville de Lentini est enveloppée de brume nocturne, dans les coins que les lampadaires jaunâtres ne peuvent éclairer, l'obscurité attend son heure"
   },
   StageGroup_15896_Name = {
-    Text = "Secret de l'Est (Incomplet)"
+    Text = "Secret est (inachevé)"
   },
   StageGroup_15896_TypeText = {
     Text = "Enquête folle"
   },
   StageGroup_15897_Desc = {
-    Text = "Elle porte la relique sainte, guide les fidèles avec la doctrine, et répand la foi avec des crocs venimeux.\nSes prières ne cessent jamais, ses appels ne se terminent jamais."
+    Text = "Elle accepte le Saint Corps, enseigne les fidèles avec la doctrine, et répand la foi avec des crocs empoisonnés.\nSes prières sont sans fin, ses appels incessants"
   },
   StageGroup_15897_Name = {
     Text = "Poigne pieuse"
@@ -1107,52 +1208,52 @@ local Text_StageGroup = readonly({
     Text = "Poigne pieuse"
   },
   StageGroup_15898_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15898_Name = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_15898_TypeText = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_15899_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15899_Name = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_15899_TypeText = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_15900_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15900_Name = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_15900_TypeText = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_15901_Desc = {
-    Text = "Un musée de cire qui offre une entrée gratuite.\nIl n'ouvre ses portes sombres et béantes qu'à minuit, accueillant ceux qui ont de mauvaises intentions..."
+    Text = "Un musée de cire à visiter gratuitement.\nIl n'ouvre sa grande porte noire qu'à minuit, pour accueillir les visiteurs peu bienveillants"
   },
   StageGroup_15901_Name = {
-    Text = "Héritage cireux"
+    Text = "Au nom de la Statue de Cire"
   },
   StageGroup_15901_TypeText = {
     Text = "Investigation"
   },
   StageGroup_15902_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15902_Name = {
-    Text = "Chaos sans lumière"
+    Text = "Royaume sombre du chaos I"
   },
   StageGroup_15902_TypeText = {
     Text = "Royaume sans lumière"
   },
   StageGroup_15903_Desc = {
-    Text = "L'horizon courbé caché au plus profond de l'univers.\nIl peut te mener d'une obscurité à une autre."
+    Text = "L'horizon courbé caché dans l'univers.\nIl peut vous emmener d'une obscurité à une autre"
   },
   StageGroup_15903_Name = {
     Text = "Gorge de Schwarzschild"
@@ -1164,7 +1265,7 @@ local Text_StageGroup = readonly({
     Text = "Gorge de Schwarzschild"
   },
   StageGroup_15904_Desc = {
-    Text = "Une pile de matière brute et non digérée. Les gens l'appellent excrément ou Chaos.\nLe monde est né de l'excrément."
+    Text = "Un tas de matière brute et non digérée. Les gens l'appellent excréments, ou chaos.\nLe monde est né des excréments"
   },
   StageGroup_15904_Name = {
     Text = "Essaim chaotique"
@@ -1176,25 +1277,25 @@ local Text_StageGroup = readonly({
     Text = "Essaim chaotique"
   },
   StageGroup_15905_Desc = {
-    Text = "Bateau étrange, fille étrange, ennemis étranges. À la dérive sur la mer, ce qui attend les Enquêteurs est une lutte contre le destin..."
+    Text = "Navires étranges, jeunes filles étranges, ennemis étranges. Flottant sur la mer, les enquêteurs affrontent leur destin"
   },
   StageGroup_15905_Name = {
     Text = "Œil de la tempête"
   },
   StageGroup_15905_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_15906_Desc = {
-    Text = "Bienvenue dans la ville accueillante de Rai—où les aboiements des chiens lors des nuits d'hiver font que chaque visiteur se sente chez lui."
+    Text = "Bienvenue dans la chaleureuse ville de Rai - les aboiements nocturnes vous feront sentir chez vous"
   },
   StageGroup_15906_Name = {
-    Text = "Méfiez-vous des chiens"
+    Text = "Attention aux chiens"
   },
   StageGroup_15906_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_15907_Desc = {
-    Text = "Bateau étrange, fille étrange, ennemis étranges. À la dérive sur la mer, ce qui attend les Enquêteurs est une lutte contre le destin..."
+    Text = "Navires étranges, jeunes filles étranges, ennemis étranges. Flottant sur la mer, les enquêteurs affrontent leur destin"
   },
   StageGroup_15907_Name = {
     Text = "Œil de la tempête"
@@ -1203,7 +1304,7 @@ local Text_StageGroup = readonly({
     Text = "Investigation"
   },
   StageGroup_15908_Desc = {
-    Text = "Le Sonanil était autrefois basé à Londinium, immergé au milieu du flux intense de navires.\nAprès avoir perdu le contact lors d'une tempête, il a complètement disparu du monde ordinaire, ne laissant derrière que des fragments de légende."
+    Text = "Le Sona Neil avait pour port d'attache Lentini, perdu parmi les navires de passage.\nAprès avoir disparu dans la tempête, il a complètement disparu de la vue du monde, ne laissant que des légendes"
   },
   StageGroup_15908_Name = {
     Text = "Bateau des Mers Sombres"
@@ -1215,7 +1316,7 @@ local Text_StageGroup = readonly({
     Text = "Bateau des Mers Sombres"
   },
   StageGroup_15909_Desc = {
-    Text = "Il chasse sans relâche ceux qui enfreignent les règles.  \nQuant à ce qui constitue des \"règles\", et ce qui constitue \"une infraction\" ?  \nLe chien de chasse ne pense jamais—cela ne ferait que freiner sa vitesse d'attaque."
+    Text = "Il poursuit sans relâche ceux qui dépassent les règles.\n Quant à ce qui constitue les « règles » et ce qui est « transgressé » ?\n Les chiens de chasse ne réfléchissent jamais — cela freinerait leur vitesse d'assaut"
   },
   StageGroup_15909_Name = {
     Text = "Ombre hors des limites"
@@ -1227,7 +1328,7 @@ local Text_StageGroup = readonly({
     Text = "Ombre hors des limites"
   },
   StageGroup_15910_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15910_Name = {
     Text = "Domaine du Chaos"
@@ -1236,7 +1337,7 @@ local Text_StageGroup = readonly({
     Text = "Domaine du Chaos"
   },
   StageGroup_15911_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15911_Name = {
     Text = "Domaine du Chaos"
@@ -1245,7 +1346,7 @@ local Text_StageGroup = readonly({
     Text = "Domaine du Chaos"
   },
   StageGroup_15912_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15912_Name = {
     Text = "Domaine du Chaos"
@@ -1254,25 +1355,25 @@ local Text_StageGroup = readonly({
     Text = "Domaine du Chaos"
   },
   StageGroup_15913_Desc = {
-    Text = "Bienvenue dans la ville accueillante de Rai—où les aboiements des chiens lors des nuits d'hiver font que chaque visiteur se sente chez lui."
+    Text = "Bienvenue dans la chaleureuse ville de Rai - les aboiements nocturnes vous feront sentir chez vous"
   },
   StageGroup_15913_Name = {
-    Text = "Attention aux chiens (inachevé)"
+    Text = "Attention aux chiens (non terminé)"
   },
   StageGroup_15913_TypeText = {
     Text = "Enquête folle"
   },
   StageGroup_15914_Desc = {
-    Text = "Des statues mystérieuses errent et tremblent dans l'obscurité.\nElles dansent sur des rythmes anciens, guidées par des mélodies de flûte lointaines."
+    Text = "Des statues d'origine inconnue errent et tremblent dans l'obscurité.\nElles dansent au rythme ancien, suivant le son d'une flûte lointaine"
   },
   StageGroup_15914_Name = {
-    Text = "Chaos Royaume Sombre II"
+    Text = "Royaume sombre du chaos II"
   },
   StageGroup_15914_TypeText = {
     Text = "Royaume sans lumière"
   },
   StageGroup_15915_Desc = {
-    Text = "Ils gardent silencieusement les secrets de l'océan, avec des âmes aussi profondes que le cosmos."
+    Text = "Elles gardent en silence les secrets de l'océan, aussi profonds que l'univers"
   },
   StageGroup_15915_Name = {
     Text = "Résidu des Abysses"
@@ -1284,79 +1385,77 @@ local Text_StageGroup = readonly({
     Text = "Résidu des Abysses"
   },
   StageGroup_15916_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15916_Name = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_15916_TypeText = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_15917_Desc = {
-    Text = "L'ancien Londinium est enveloppé de brouillard, et l'obscurité rôde là où les lampadaires faiblissent."
+    Text = "La vieille ville de Lentini est enveloppée de brume nocturne, dans les coins que les lampadaires jaunâtres ne peuvent éclairer, l'obscurité attend son heure"
   },
-  StageGroup_15917_Name = {
-    Text = "Énigme du district est"
-  },
+  StageGroup_15917_Name = {Text = "Secret est"},
   StageGroup_15917_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_15918_Desc = {
-    Text = "Un musée de cire qui offre une entrée gratuite.\nIl n'ouvre ses portes sombres et béantes qu'à minuit, accueillant ceux qui ont de mauvaises intentions..."
+    Text = "Un musée de cire à visiter gratuitement.\nIl n'ouvre sa grande porte noire qu'à minuit, pour accueillir les visiteurs peu bienveillants"
   },
   StageGroup_15918_Name = {
-    Text = "Au Nom de la Sculpture en Cire (Incomplète)"
+    Text = "Au nom de la Statue de Cire (inachevé)"
   },
   StageGroup_15918_TypeText = {
     Text = "Enquête folle"
   },
   StageGroup_15919_Desc = {
-    Text = "Bateau étrange, fille étrange, ennemis étranges. À la dérive sur la mer, ce qui attend les Enquêteurs est une lutte contre le destin..."
+    Text = "Navires étranges, jeunes filles étranges, ennemis étranges. Flottant sur la mer, les enquêteurs affrontent leur destin"
   },
   StageGroup_15919_Name = {
-    Text = "Œil de Tempête (Non terminé)"
+    Text = "Œil de la tempête (inachevé)"
   },
   StageGroup_15919_TypeText = {
     Text = "Enquête folle"
   },
   StageGroup_15920_Desc = {
-    Text = "Les étoiles tombent dans l'Aequor, scintillant de souhaits que personne ne peut déchiffrer."
+    Text = "Les étoiles tombent dans les profondeurs de la mer, scintillant avec des souhaits que personne ne peut déchiffrer"
   },
   StageGroup_15920_Name = {
-    Text = "Étoiles tordues (Inachevées)"
+    Text = "Les étoiles tordues (inachevé)"
   },
   StageGroup_15920_TypeText = {
     Text = "Enquête folle"
   },
   StageGroup_15921_Desc = {
-    Text = "Contrairement au stéréotype de \"l'hystérie\", ceci est un monde immobile et silencieux."
+    Text = "Contrairement au stéréotype de «l'hystérie», c'est un monde silencieux et immobile"
   },
   StageGroup_15921_Name = {
-    Text = "Où le silence règne"
+    Text = "Dans le silence"
   },
   StageGroup_15921_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_15922_Desc = {
-    Text = "Bienvenue dans la ville accueillante de Rai—où les aboiements des chiens lors des nuits d'hiver font que chaque visiteur se sente chez lui."
+    Text = "Bienvenue dans la chaleureuse ville de Rai - les aboiements nocturnes vous feront sentir chez vous"
   },
   StageGroup_15922_Name = {
-    Text = "Méfiez-vous des chiens"
+    Text = "Attention aux chiens"
   },
   StageGroup_15922_TypeText = {
     Text = "Investigation"
   },
   StageGroup_15923_Desc = {
-    Text = "Selon les dossiers officiels, plus de 3 000 personnes ont participé à la @1ère Croisade Sainte.\nLes objectifs des saints variaient : certains cherchaient un moyen de subsistance, d'autres cherchaient à se venger,\net d'autres cherchaient le massacre."
+    Text = "Selon les archives officielles, plus de trois mille personnes ont participé à la @1ère Croisade Sacrée.\nLes motivations des saints variaient : certains pour survivre, d'autres pour se venger.\nEt certains pour tuer"
   },
   StageGroup_15923_Name = {
-    Text = "Sang et sable"
+    Text = "Sang et Sable"
   },
   StageGroup_15923_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_15924_Desc = {
-    Text = "Elworth est situé au pôle de Kadath, recouvert de glace et de neige perpétuelles.\nSous la coque épaisse et dure de glace, le léger pouls de la vie peut être vaguement détecté."
+    Text = ": Elworth est situé au pôle de Kadath, toujours couvert de glace et de neige éternelles, \ndans la coque épaisse et dure, la pulsation de la vie est à peine perceptible"
   },
   StageGroup_15924_Name = {
     Text = "Montagnes du Désordre"
@@ -1368,31 +1467,29 @@ local Text_StageGroup = readonly({
     Text = "Montagnes du Désordre"
   },
   StageGroup_15925_Desc = {
-    Text = "Contrairement au stéréotype de \"l'hystérie\", ceci est un monde immobile et silencieux."
+    Text = "Contrairement au stéréotype de «l'hystérie», c'est un monde silencieux et immobile"
   },
   StageGroup_15925_Name = {
-    Text = "Dans le Silence (Incomplet)"
+    Text = "Dans le silence (Inachevé)"
   },
   StageGroup_15925_TypeText = {
     Text = "Enquête folle"
   },
   StageGroup_15926_Name = {
-    Text = "Essai d'Éveilleur"
+    Text = "Niveau d'essai de personnage"
   },
   StageGroup_15926_TypeText = {
     Text = "niveau d'événement"
   },
   StageGroup_15927_Desc = {
-    Text = "L'ancien Londinium est enveloppé de brouillard, et l'obscurité rôde là où les lampadaires faiblissent."
+    Text = "La vieille ville de Lentini est enveloppée de brume nocturne, dans les coins que les lampadaires jaunâtres ne peuvent éclairer, l'obscurité attend son heure"
   },
-  StageGroup_15927_Name = {
-    Text = "Énigme du district est"
-  },
+  StageGroup_15927_Name = {Text = "Secret est"},
   StageGroup_15927_TypeText = {
     Text = "Investigation"
   },
   StageGroup_15928_Desc = {
-    Text = "L'enfant non béni chante des hymnes dans la mer.\nChut... Reste silencieux. Ne dérange pas Son sommeil."
+    Text = "L'enfant non béni chante des hymnes dans la mer.\nChut... restez silencieux, ne perturbez pas son sommeil"
   },
   StageGroup_15928_Name = {
     Text = "Chant de l'Enfant Divin"
@@ -1404,34 +1501,34 @@ local Text_StageGroup = readonly({
     Text = "Chant de l'Enfant Divin"
   },
   StageGroup_15929_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15929_Name = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_15929_TypeText = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_15930_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15930_Name = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_15930_TypeText = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_15931_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15931_Name = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_15931_TypeText = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_15932_Desc = {
-    Text = "La Mer du Nord du Royaume de Leo a un milieu d'été doux et calme.\nSon hiver apparaît serein et élégant, mais sous les nuages tranquilles et beaux se cachent souvent des tempêtes mortelles."
+    Text = "La mer du Nord du royaume de Léo a un été doux et calme. \nSon hiver semble également paisible et élégant, mais sous le calme majestueux des nuages, des tempêtes fatales se cachent souvent"
   },
   StageGroup_15932_Name = {
     Text = "Mer de Tempête"
@@ -1443,7 +1540,7 @@ local Text_StageGroup = readonly({
     Text = "Mer de Tempête"
   },
   StageGroup_15933_Desc = {
-    Text = "Les niveaux, niveaux de compétences et forces des Reliques de tous les Réveilleurs sont ajustés au Niveau 1.\nChoisissez librement des combinaisons de Résonance pour les étapes; plus la combinaison a une note d'étoile élevée, plus les récompenses obtenues lors du déblayage sont grandes."
+    Text = "Tous les éveillés, niveaux de compétences et intensité de création sont ajustés au niveau 1.\nChoisissez librement les combinaisons de résonance de niveau, plus le niveau de résonance est élevé, plus les récompenses sont importantes"
   },
   StageGroup_15933_Name = {
     Text = "Plongée fantomale"
@@ -1470,7 +1567,7 @@ local Text_StageGroup = readonly({
     Text = "Investigation"
   },
   StageGroup_15936_Desc = {
-    Text = "Ils existaient bien avant la naissance des étoiles.\nIls sont à la fois Illusion et tout."
+    Text = "Bien avant la naissance des étoiles, elles existaient ici.\nElles sont à la fois illusion et tout"
   },
   StageGroup_15936_Name = {
     Text = "Résidu trouble"
@@ -1509,13 +1606,13 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15940_Desc = {
-    Text = "Le premier pas pour devenir un pharmacologue génial."
+    Text = ": Premier pas pour devenir un pharmacologue de génie"
   },
   StageGroup_15940_Name = {
     Text = "Préparation et affinage"
   },
   StageGroup_15940_StageGroupRewardDescription = {
-    Text = "<Black: Élixir de Gnose>"
+    Text = "<Black: Élixir de gnose>"
   },
   StageGroup_15940_TypeText = {
     Text = "Préparation et affinage"
@@ -1530,7 +1627,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15942_Desc = {
-    Text = "La ville Rai se trouve au nord-est de Londinium, cachée parmi les montagnes sans fin.\nDes villageois silencieux, des yeux toujours vigilants... attention, rien ici n'est ordinaire."
+    Text = "La ville de Lai se trouve au nord-est de Lentini, cachée dans les montagnes.\nDes villageois silencieux, des regards omniprésents... Attention, tout ici est étrange"
   },
   StageGroup_15942_Name = {
     Text = "Ville Étrange"
@@ -1551,16 +1648,16 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15944_Desc = {
-    Text = "Espace réservé, uniquement à des fins de test"
+    Text = "Place-holder, test"
   },
   StageGroup_15944_Name = {
-    Text = "Arènes de test"
+    Text = "Groupe de niveaux de test"
   },
   StageGroup_15944_TypeText = {
     Text = "Investigation"
   },
   StageGroup_15945_Desc = {
-    Text = "Il s'appuie contre le lit avec une posture soumise, ses yeux de bouton ternes fixant le vide.\nLe petit corps porte toutes les larmes de son propriétaire mais ne peut offrir aucun mot réconfortant."
+    Text = "Il se blottit docilement au bord du lit, ses yeux en boutons ternes fixant le vide.\nSon petit corps porte toutes les larmes de son maître, mais ne peut le consoler"
   },
   StageGroup_15945_Name = {
     Text = "Larmes de poupée"
@@ -1572,16 +1669,16 @@ local Text_StageGroup = readonly({
     Text = "Larmes de poupée"
   },
   StageGroup_15946_Desc = {
-    Text = "Les étoiles tombent dans l'Aequor, scintillant de souhaits que personne ne peut déchiffrer."
+    Text = "Les étoiles tombent dans les profondeurs de la mer, scintillant avec des souhaits que personne ne peut déchiffrer"
   },
   StageGroup_15946_Name = {
     Text = "Étoiles tordues"
   },
   StageGroup_15946_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_15947_Desc = {
-    Text = "Chaque nuit pluvieuse est accompagnée d'un sentiment de meurtre.\nCette fois-ci, vous vous dirigez vers la ville de Reny, au nord de la ville de Lai, pour mener une enquête sur une étrange affaire seul..."
+    Text = "Chaque nuit pluvieuse est accompagnée de meurtre. \nCette fois, tu te rendras seul à Reny, au nord de Laï, pour enquêter sur une affaire étrange"
   },
   StageGroup_15947_Name = {
     Text = "Ombre de la ville pluvieuse"
@@ -1617,7 +1714,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15951_Desc = {
-    Text = "La vie, qu'elle soit liée aux secrets ou non, tourne autour des Coupons de Rose Dorée.\nDans les ruines de la Dissolution où les gens ordinaires ne peuvent pas vivre, il pourrait y avoir des trésors de valeur immense."
+    Text = "La vie, qu'elle soit liée ou non aux secrets, ne peut se passer des roses dorées.  \nDans les ruines toxicologiques inaccessibles aux gens ordinaires, il se peut qu'il y ait des trésors d'une valeur inestimable"
   },
   StageGroup_15951_Name = {
     Text = "Recherche de coupons d'or"
@@ -1683,7 +1780,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_15958_Desc = {
-    Text = "Le musée de cire Rogers est situé profondément sur Southwark Street, près d'un affluent de la Tamise.\nIl est discret, mais attire de nombreux amateurs d'art avant-gardiste."
+    Text = "Le musée de la cire de Rogers est situé au fond de Southwark Street, près d'un affluent de la Tamise. \nIl est discret, mais attire de nombreux amateurs d'art avant-gardiste"
   },
   StageGroup_15958_Name = {
     Text = "Musée Hanté"
@@ -1695,25 +1792,25 @@ local Text_StageGroup = readonly({
     Text = "Musée Hanté"
   },
   StageGroup_15959_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_15959_Name = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_15959_TypeText = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_15960_Desc = {
-    Text = "Selon les dossiers officiels, plus de 3 000 personnes ont participé à la @1ère Croisade Sainte.\nLes objectifs des saints variaient : certains cherchaient un moyen de subsistance, d'autres cherchaient à se venger,\net d'autres cherchaient le massacre."
+    Text = "Selon les archives officielles, plus de trois mille personnes ont participé à la @1ère Croisade Sacrée.\nLes motivations des saints variaient : certains pour survivre, d'autres pour se venger.\nEt certains pour tuer"
   },
   StageGroup_15960_Name = {
-    Text = "Sang et sable"
+    Text = "Sang et Sable"
   },
   StageGroup_15960_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20222_Desc = {
-    Text = "La servante Camille a été présentée à Mère Sanga à l'âge de cinq ans. \nSanga, aussi belle et distante qu'une sculpture, a souri à Camille au soleil. \nÀ partir de ce jour, Camille a formulé un vœu : être ensemble pour toujours."
+    Text = "La servante Camille a été conduite devant Mademoiselle Sanga à l'âge de cinq ans.\n Sanga était d'une beauté sculpturale, à la fois proche et distante. Elle souriait à Camille à la lumière du soleil.\n Depuis ce jour, Camille a formulé un souhait : nous serons toujours ensemble"
   },
   StageGroup_20222_Name = {
     Text = "Taille comme une chanson"
@@ -1722,7 +1819,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20223_Desc = {
-    Text = "La servante Camille a été présentée à Mère Sanga à l'âge de cinq ans. \nSanga, aussi belle et distante qu'une sculpture, a souri à Camille au soleil. \nÀ partir de ce jour, Camille a formulé un vœu : être ensemble pour toujours."
+    Text = "La servante Camille a été conduite devant Mademoiselle Sanga à l'âge de cinq ans.\n Sanga était d'une beauté sculpturale, à la fois proche et distante. Elle souriait à Camille à la lumière du soleil.\n Depuis ce jour, Camille a formulé un souhait : nous serons toujours ensemble"
   },
   StageGroup_20223_Name = {
     Text = "Taille comme une chanson"
@@ -1731,7 +1828,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20224_Desc = {
-    Text = "La servante Camille a été présentée à Mère Sanga à l'âge de cinq ans. \nSanga, aussi belle et distante qu'une sculpture, a souri à Camille au soleil. \nÀ partir de ce jour, Camille a formulé un vœu : être ensemble pour toujours."
+    Text = "La servante Camille a été conduite devant Mademoiselle Sanga à l'âge de cinq ans.\n Sanga était d'une beauté sculpturale, à la fois proche et distante. Elle souriait à Camille à la lumière du soleil.\n Depuis ce jour, Camille a formulé un souhait : nous serons toujours ensemble"
   },
   StageGroup_20224_Name = {
     Text = "Taille comme une chanson"
@@ -1743,13 +1840,13 @@ local Text_StageGroup = readonly({
     Text = "(Texte temporaire)"
   },
   StageGroup_20305_Name = {
-    Text = "Bataille de simulation"
+    Text = "Combat simulé"
   },
   StageGroup_20305_TypeText = {
-    Text = "Bataille de simulation"
+    Text = "Combat simulé"
   },
   StageGroup_20446_Desc = {
-    Text = "On dit qu'il n'y a qu'une seule porte dans les profondeurs de Londinium.\nElle mène au domaine du Seigneur Pâle..."
+    Text = "On dit qu'il y a une porte unique sous Lentiniens.\n Elle mène au Seigneur Pâle"
   },
   StageGroup_20446_Name = {
     Text = "Rejetons Pâles"
@@ -1758,34 +1855,34 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20447_Desc = {
-    Text = "Elle est une poupée restaurée par l'Université Mythag.\n Son squelette est en métal, son cœur est en Argent. Sa structure est si complexe qu'aucun autre ne peut être fabriqué même avec des plans.\n Avant de devenir une machine froide, elle avait un cœur humain."
+    Text = "Elle était une poupée restaurée par l'université de Mythag.\nSon squelette était en métal, son cœur en argent, sa structure était incroyablement délicate, même face aux dessins, il était presque impossible d'en construire un autre. \nAvant de devenir une machine glacée, elle avait un cœur humain"
   },
   StageGroup_20447_Name = {
-    Text = "Cœur tordu"
+    Text = "Noyau tordu"
   },
   StageGroup_20447_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20448_Desc = {
-    Text = "Elle est une poupée restaurée par l'Université Mythag.\n Son squelette est en métal, son cœur est en Argent. Sa structure est si complexe qu'aucun autre ne peut être fabriqué même avec des plans.\n Avant de devenir une machine froide, elle avait un cœur humain."
+    Text = "Elle était une poupée restaurée par l'université de Mythag.\nSon squelette était en métal, son cœur en argent, sa structure était incroyablement délicate, même face aux dessins, il était presque impossible d'en construire un autre. \nAvant de devenir une machine glacée, elle avait un cœur humain"
   },
   StageGroup_20448_Name = {
-    Text = "Cœur tordu"
+    Text = "Noyau tordu"
   },
   StageGroup_20448_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20449_Desc = {
-    Text = "La résonance de l'esprit et du cœur te permet d'entrer dans leurs souvenirs et rêves.\nRessentir l'amour et la douleur, être témoin de la gloire et de la chaleur. Ce n'est qu'alors que tu comprendras l'ampleur des émotions."
+    Text = "La résonance de l'âme et du cœur te permet d'entrer dans leurs souvenirs, dans leurs rêves.\nVis l'amour et la douleur, sois témoin de la grandeur et de la tendresse. Ainsi, tu comprendras l'ampleur des émotions"
   },
   StageGroup_20449_Name = {
-    Text = "\"Le souhait d'un chevalier\""
+    Text = "Souhait du Chevalier"
   },
   StageGroup_20449_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20450_Desc = {
-    Text = "On dit qu'il n'y a qu'une seule porte dans les profondeurs de Londinium.\nElle mène au domaine du Seigneur Pâle..."
+    Text = "On dit qu'il y a une porte unique sous Lentiniens.\n Elle mène au Seigneur Pâle"
   },
   StageGroup_20450_Name = {
     Text = "Rejetons Pâles"
@@ -1794,25 +1891,25 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20451_Desc = {
-    Text = "Elle est une poupée restaurée par l'Université Mythag.\n Son squelette est en métal, son cœur est en Argent. Sa structure est si complexe qu'aucun autre ne peut être fabriqué même avec des plans.\n Avant de devenir une machine froide, elle avait un cœur humain."
+    Text = "Elle était une poupée restaurée par l'université de Mythag.\nSon squelette était en métal, son cœur en argent, sa structure était incroyablement délicate, même face aux dessins, il était presque impossible d'en construire un autre. \nAvant de devenir une machine glacée, elle avait un cœur humain"
   },
   StageGroup_20451_Name = {
-    Text = "Cœur tordu"
+    Text = "Noyau tordu"
   },
   StageGroup_20451_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20452_Desc = {
-    Text = "La résonance de l'esprit et du cœur te permet d'entrer dans leurs souvenirs et rêves.\nRessentir l'amour et la douleur, être témoin de la gloire et de la chaleur. Ce n'est qu'alors que tu comprendras l'ampleur des émotions."
+    Text = "La résonance de l'âme et du cœur te permet d'entrer dans leurs souvenirs, dans leurs rêves.\nVis l'amour et la douleur, sois témoin de la grandeur et de la tendresse. Ainsi, tu comprendras l'ampleur des émotions"
   },
   StageGroup_20452_Name = {
-    Text = "\"Le souhait d'un chevalier\""
+    Text = "Souhait du Chevalier"
   },
   StageGroup_20452_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20453_Desc = {
-    Text = "On dit qu'il n'y a qu'une seule porte dans les profondeurs de Londinium.\nElle mène au domaine du Seigneur Pâle..."
+    Text = "On dit qu'il y a une porte unique sous Lentiniens.\n Elle mène au Seigneur Pâle"
   },
   StageGroup_20453_Name = {
     Text = "Rejetons Pâles"
@@ -1821,16 +1918,16 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_20454_Desc = {
-    Text = "La résonance de l'esprit et du cœur te permet d'entrer dans leurs souvenirs et rêves.\nRessentir l'amour et la douleur, être témoin de la gloire et de la chaleur. Ce n'est qu'alors que tu comprendras l'ampleur des émotions."
+    Text = "La résonance de l'âme et du cœur te permet d'entrer dans leurs souvenirs, dans leurs rêves.\nVis l'amour et la douleur, sois témoin de la grandeur et de la tendresse. Ainsi, tu comprendras l'ampleur des émotions"
   },
   StageGroup_20454_Name = {
-    Text = "\"Le souhait d'un chevalier\""
+    Text = "Souhait du Chevalier"
   },
   StageGroup_20454_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_23621_Desc = {
-    Text = "Un appareil photo magique, un rouleau de film enchanté et un groupe de petits compagnons qui peinent à reconnaître des lettres... Cette mission \"Expérience\" promet d'être loin d'être facile."
+    Text = "Une caméra magique, une bobine de film magique, une bande de petits malins qui ne reconnaissent même pas les lettres... Cette «expérience» est destinée à être semée d'embûches"
   },
   StageGroup_23621_Name = {
     Text = "La magie de l'histoire"
@@ -1839,7 +1936,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_23622_Desc = {
-    Text = "Un appareil photo magique, un rouleau de film enchanté et un groupe de petits compagnons qui peinent à reconnaître des lettres... Cette mission \"Expérience\" promet d'être loin d'être facile."
+    Text = "Une caméra magique, une bobine de film magique, une bande de petits malins qui ne reconnaissent même pas les lettres... Cette «expérience» est destinée à être semée d'embûches"
   },
   StageGroup_23622_Name = {
     Text = "La magie de l'histoire"
@@ -1848,7 +1945,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_23623_Desc = {
-    Text = "Un appareil photo magique, un rouleau de film enchanté et un groupe de petits compagnons qui peinent à reconnaître des lettres... Cette mission \"Expérience\" promet d'être loin d'être facile."
+    Text = "Une caméra magique, une bobine de film magique, une bande de petits malins qui ne reconnaissent même pas les lettres... Cette «expérience» est destinée à être semée d'embûches"
   },
   StageGroup_23623_Name = {
     Text = "La magie de l'histoire"
@@ -1857,25 +1954,25 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_23663_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_23663_Name = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_23663_TypeText = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   StageGroup_23664_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_23664_Name = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_23664_TypeText = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   StageGroup_23665_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_23665_Name = {
     Text = "Voyage Hyperspatial"
@@ -1884,7 +1981,7 @@ local Text_StageGroup = readonly({
     Text = "Voyage Hyperspatial"
   },
   StageGroup_23666_Desc = {
-    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement rangés dans les idoles.\nC'est une réunion tant attendue."
+    Text = "Ils se tordent et fusionnent dans l'obscurité, puis sont soigneusement conservés dans des statues.\nC'est une réunion préméditée"
   },
   StageGroup_23666_Name = {
     Text = "Domaine du Chaos"
@@ -1922,21 +2019,27 @@ local Text_StageGroup = readonly({
   StageGroup_24552_Desc = {
     Text = "Vous faites un pas en avant et traversez vers un autre espace–temps."
   },
-  StageGroup_24552_Name = {Text = "À un pas"},
+  StageGroup_24552_Name = {
+    Text = "Un pas de distance"
+  },
   StageGroup_24552_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_24553_Desc = {
     Text = "Vous faites un pas en avant et traversez vers un autre espace–temps."
   },
-  StageGroup_24553_Name = {Text = "À un pas"},
+  StageGroup_24553_Name = {
+    Text = "Un pas de distance"
+  },
   StageGroup_24553_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_24554_Desc = {
     Text = "Vous faites un pas en avant et traversez vers un autre espace–temps."
   },
-  StageGroup_24554_Name = {Text = "À un pas"},
+  StageGroup_24554_Name = {
+    Text = "Un pas de distance"
+  },
   StageGroup_24554_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
@@ -2007,28 +2110,28 @@ local Text_StageGroup = readonly({
     Text = "Zone de Désastre Régionale"
   },
   StageGroup_35544_Desc = {
-    Text = "C'est un jour ordinaire dans la vie d'Aurita, aussi ordinaire que chaque jour qu'elle a passé seule depuis la catastrophe."
+    Text = "C'est une journée ordinaire pour Aurita, aussi ordinaire que chacune de ses journées passées seule après la catastrophe"
   },
   StageGroup_35544_Name = {
-    Text = "Eadem omnia"
+    Text = "Tout va comme d'habitude"
   },
   StageGroup_35544_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_35545_Desc = {
-    Text = "C'est un jour ordinaire dans la vie d'Aurita, aussi ordinaire que chaque jour qu'elle a passé seule depuis la catastrophe."
+    Text = "C'est une journée ordinaire pour Aurita, aussi ordinaire que chacune de ses journées passées seule après la catastrophe"
   },
   StageGroup_35545_Name = {
-    Text = "Eadem omnia"
+    Text = "Tout va comme d'habitude"
   },
   StageGroup_35545_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_35546_Desc = {
-    Text = "C'est un jour ordinaire dans la vie d'Aurita, aussi ordinaire que chaque jour qu'elle a passé seule depuis la catastrophe."
+    Text = "C'est une journée ordinaire pour Aurita, aussi ordinaire que chacune de ses journées passées seule après la catastrophe"
   },
   StageGroup_35546_Name = {
-    Text = "Eadem omnia"
+    Text = "Tout va comme d'habitude"
   },
   StageGroup_35546_TypeText = {
     Text = "Plongée dans l'inconscient"
@@ -2064,7 +2167,7 @@ local Text_StageGroup = readonly({
     Text = "Zone de Désastre Régionale"
   },
   StageGroup_36625_Desc = {
-    Text = "Ceci est une histoire d'un moine et d'une reine.\nIls viennent de temps et d'espaces différents, mais finiront finalement par converger."
+    Text = "C'est l'histoire d'un moine et d'une reine.\nIls viennent de différents temps et espaces, mais finissent par se retrouver"
   },
   StageGroup_36625_Name = {
     Text = "Fête Brûlante"
@@ -2073,7 +2176,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_36626_Desc = {
-    Text = "Ceci est une histoire d'un moine et d'une reine.\nIls viennent de temps et d'espaces différents, mais finiront finalement par converger."
+    Text = "C'est l'histoire d'un moine et d'une reine.\nIls viennent de différents temps et espaces, mais finissent par se retrouver"
   },
   StageGroup_36626_Name = {
     Text = "Fête Brûlante"
@@ -2082,7 +2185,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_36627_Desc = {
-    Text = "Ceci est une histoire d'un moine et d'une reine.\nIls viennent de temps et d'espaces différents, mais finiront finalement par converger."
+    Text = "C'est l'histoire d'un moine et d'une reine.\nIls viennent de différents temps et espaces, mais finissent par se retrouver"
   },
   StageGroup_36627_Name = {
     Text = "Fête Brûlante"
@@ -2094,32 +2197,24 @@ local Text_StageGroup = readonly({
   StageGroup_38806_TypeText = {
     Text = "Ville du lac"
   },
-  StageGroup_38807_Name = {
-    Text = "Floraison de Freesia"
-  },
+  StageGroup_38807_Name = {Text = "Freesia"},
   StageGroup_38807_TypeText = {
     Text = "Ville du lac"
   },
-  StageGroup_38808_Name = {
-    Text = "Ville dorée"
-  },
+  StageGroup_38808_Name = {Text = "Cité d'or"},
   StageGroup_38808_TypeText = {
     Text = "Ville du lac"
   },
-  StageGroup_38809_Name = {
-    Text = "Puits profond"
-  },
+  StageGroup_38809_Name = {Text = "Puits"},
   StageGroup_38809_TypeText = {
     Text = "Ville du lac"
   },
-  StageGroup_38810_Name = {
-    Text = "Vérité cachée"
-  },
+  StageGroup_38810_Name = {Text = "Réalité"},
   StageGroup_38810_TypeText = {
     Text = "Ville du lac"
   },
   StageGroup_38811_Name = {
-    Text = "Mémoire fugace"
+    Text = "Un souvenir"
   },
   StageGroup_38811_TypeText = {
     Text = "Ville du lac"
@@ -2159,28 +2254,28 @@ local Text_StageGroup = readonly({
     Text = "Zone de Désastre Régionale"
   },
   StageGroup_43515_Desc = {
-    Text = "L'océan sans fin, le soleil brûlant, le héros philistin exilé, et son seul compagnon.\nC'est une histoire sur \"La Chute\"."
+    Text = "Océan infini, soleil brûlant, héros philistin exilé et son unique compagnon.\nC'est une histoire de « chute »"
   },
   StageGroup_43515_Name = {
-    Text = "La chute d'un géant"
+    Text = "La Chute du Géant"
   },
   StageGroup_43515_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_43516_Desc = {
-    Text = "L'océan sans fin, le soleil brûlant, le héros philistin exilé, et son seul compagnon.\nC'est une histoire sur \"La Chute\"."
+    Text = "Océan infini, soleil brûlant, héros philistin exilé et son unique compagnon.\nC'est une histoire de « chute »"
   },
   StageGroup_43516_Name = {
-    Text = "La chute d'un géant"
+    Text = "La Chute du Géant"
   },
   StageGroup_43516_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_43517_Desc = {
-    Text = "L'océan sans fin, le soleil brûlant, le héros philistin exilé, et son seul compagnon.\nC'est une histoire sur \"La Chute\"."
+    Text = "Océan infini, soleil brûlant, héros philistin exilé et son unique compagnon.\nC'est une histoire de « chute »"
   },
   StageGroup_43517_Name = {
-    Text = "La chute d'un géant"
+    Text = "La Chute du Géant"
   },
   StageGroup_43517_TypeText = {
     Text = "Plongée dans l'inconscient"
@@ -2219,27 +2314,19 @@ local Text_StageGroup = readonly({
   StageGroup_44274_TypeText = {
     Text = "Chemin du Sanctuaire"
   },
-  StageGroup_44275_Name = {
-    Text = "Emprise de la paranoïa"
-  },
+  StageGroup_44275_Name = {Text = "Paranoïa"},
   StageGroup_44275_TypeText = {
     Text = "Chemin du Sanctuaire"
   },
-  StageGroup_44276_Name = {
-    Text = "Reproche silencieux"
-  },
+  StageGroup_44276_Name = {Text = "Accusation"},
   StageGroup_44276_TypeText = {
     Text = "Chemin du Sanctuaire"
   },
-  StageGroup_44277_Name = {
-    Text = "Lutte intérieure"
-  },
+  StageGroup_44277_Name = {Text = "Conflit"},
   StageGroup_44277_TypeText = {
     Text = "Chemin du Sanctuaire"
   },
-  StageGroup_44278_Name = {
-    Text = "Prière inaudible"
-  },
+  StageGroup_44278_Name = {Text = "Réclamer"},
   StageGroup_44278_TypeText = {
     Text = "Chemin du Sanctuaire"
   },
@@ -2304,7 +2391,7 @@ local Text_StageGroup = readonly({
     Text = "Zone de Désastre Régionale"
   },
   StageGroup_44564_Desc = {
-    Text = "Aveuglés par l'obscurité et la douleur, ils se perdent, tâtonnant en vain, cherchant une sortie sur le mauvais chemin."
+    Text = "Les yeux aveuglés par l'obscurité et la douleur perdent leur chemin, cherchant en vain une issue sur une mauvaise route"
   },
   StageGroup_44564_Name = {
     Text = "La couleur du sang"
@@ -2313,7 +2400,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_44565_Desc = {
-    Text = "Aveuglés par l'obscurité et la douleur, ils se perdent, tâtonnant en vain, cherchant une sortie sur le mauvais chemin."
+    Text = "Les yeux aveuglés par l'obscurité et la douleur perdent leur chemin, cherchant en vain une issue sur une mauvaise route"
   },
   StageGroup_44565_Name = {
     Text = "La couleur du sang"
@@ -2322,7 +2409,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_44566_Desc = {
-    Text = "Aveuglés par l'obscurité et la douleur, ils se perdent, tâtonnant en vain, cherchant une sortie sur le mauvais chemin."
+    Text = "Les yeux aveuglés par l'obscurité et la douleur perdent leur chemin, cherchant en vain une issue sur une mauvaise route"
   },
   StageGroup_44566_Name = {
     Text = "La couleur du sang"
@@ -2331,7 +2418,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_46183_Desc = {
-    Text = "Le maçon sans problèmes est encore une fois tombé dans des ennuis.\nAttendez, confirmons d'abord lequel des \"Mason\" a eu des problèmes ?"
+    Text = ": Mason, qui ne cause jamais de problèmes, en a encore causé un.\nAttends, vérifions d'abord, lequel des «Mason» a causé des problèmes ?"
   },
   StageGroup_46183_Name = {
     Text = "Fission Calme"
@@ -2340,7 +2427,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_46184_Desc = {
-    Text = "Le maçon sans problèmes est encore une fois tombé dans des ennuis.\nAttendez, confirmons d'abord lequel des \"Mason\" a eu des problèmes ?"
+    Text = ": Mason, qui ne cause jamais de problèmes, en a encore causé un.\nAttends, vérifions d'abord, lequel des «Mason» a causé des problèmes ?"
   },
   StageGroup_46184_Name = {
     Text = "Fission Calme"
@@ -2349,7 +2436,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_46185_Desc = {
-    Text = "Le maçon sans problèmes est encore une fois tombé dans des ennuis.\nAttendez, confirmons d'abord lequel des \"Mason\" a eu des problèmes ?"
+    Text = ": Mason, qui ne cause jamais de problèmes, en a encore causé un.\nAttends, vérifions d'abord, lequel des «Mason» a causé des problèmes ?"
   },
   StageGroup_46185_Name = {
     Text = "Fission Calme"
@@ -2357,33 +2444,29 @@ local Text_StageGroup = readonly({
   StageGroup_46185_TypeText = {
     Text = "Enregistrement de la task force"
   },
-  StageGroup_46610_Name = {
-    Text = "Appel de l'amygdale"
-  },
+  StageGroup_46610_Name = {Text = "Amygdale"},
   StageGroup_46610_TypeText = {
     Text = "Code de mémoire"
   },
   StageGroup_46611_Name = {
-    Text = "Psyché des rampants"
+    Text = "Cerveau reptilien"
   },
   StageGroup_46611_TypeText = {
     Text = "Code de mémoire"
   },
   StageGroup_46612_Name = {
-    Text = "Souvenir fané"
+    Text = "Mémoire inconsciente"
   },
   StageGroup_46612_TypeText = {
     Text = "Code de mémoire"
   },
   StageGroup_46613_Name = {
-    Text = "Courbe de la mémoire"
+    Text = "Courbe de l'oubli"
   },
   StageGroup_46613_TypeText = {
     Text = "Code de mémoire"
   },
-  StageGroup_46614_Name = {
-    Text = "Regard du miroir"
-  },
+  StageGroup_46614_Name = {Text = "Miroir"},
   StageGroup_46614_TypeText = {
     Text = "Code de mémoire"
   },
@@ -2418,7 +2501,7 @@ local Text_StageGroup = readonly({
     Text = "Zone de Désastre Régionale"
   },
   StageGroup_48737_Name = {
-    Text = "Procès d'éveiller permanent"
+    Text = "Niveau d'essai des personnages permanents"
   },
   StageGroup_48737_TypeText = {
     Text = "Démo permanente"
@@ -2430,34 +2513,34 @@ local Text_StageGroup = readonly({
     Text = "Fureur de procréation"
   },
   StageGroup_48868_Desc = {
-    Text = "Remouahe, une nation désertique au centre de Kadath. Nourrie par la \"Sainte Rivière\", la civilisation Aran grandit et s'efface secrètement..."
+    Text = "Lemwashi, le pays des sables au centre de Kadath. Nourrie par la «Rivière Sacrée», la civilisation Aran se développe et disparaît en secret"
   },
   StageGroup_48868_Name = {
-    Text = "Flux du désir"
+    Text = "Rivière du désir"
   },
   StageGroup_48868_TypeText = {
     Text = "Enquête folle"
   },
   StageGroup_48869_Desc = {
-    Text = "Remouahe, une nation désertique au centre de Kadath. Nourrie par la \"Sainte Rivière\", la civilisation Aran grandit et s'efface secrètement..."
+    Text = "Lemwashi, le pays des sables au centre de Kadath. Nourrie par la «Rivière Sacrée», la civilisation Aran se développe et disparaît en secret"
   },
   StageGroup_48869_Name = {
-    Text = "Flux du désir"
+    Text = "Rivière du désir"
   },
   StageGroup_48869_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_48870_Desc = {
-    Text = "Remouahe, une nation désertique au centre de Kadath. Nourrie par la \"Sainte Rivière\", la civilisation Aran grandit et s'efface secrètement..."
+    Text = "Lemwashi, le pays des sables au centre de Kadath. Nourrie par la «Rivière Sacrée», la civilisation Aran se développe et disparaît en secret"
   },
   StageGroup_48870_Name = {
-    Text = "Flux du désir"
+    Text = "Rivière du désir"
   },
   StageGroup_48870_TypeText = {
     Text = "Investigation"
   },
   StageGroup_49168_Desc = {
-    Text = "En A.F. 225, le mur de tempête est né dans le désert de Lemvah, formant une barrière naturelle autour de la source de la Sainte Rivière"
+    Text = "A.F. 225, le mur de tempête est né dans le désert de Remouahe, formant une barrière naturelle entourant la source de la rivière sacrée"
   },
   StageGroup_49168_Name = {
     Text = "Mur des sables désolés"
@@ -2469,7 +2552,7 @@ local Text_StageGroup = readonly({
     Text = "Mur des sables désolés"
   },
   StageGroup_49169_Desc = {
-    Text = "Le phantasme de l'Arbre Mère s'effondre dans des flammes argentées, mais sa lignée se réveillera dans les racines."
+    Text = "L'illusion de l'arbre-mère s'effondre dans les flammes argentées, mais son sang finira par renaître dans les racines"
   },
   StageGroup_49169_Name = {
     Text = "Restes du désert de sable"
@@ -2481,91 +2564,87 @@ local Text_StageGroup = readonly({
     Text = "Restes du désert de sable"
   },
   StageGroup_49370_Desc = {
-    Text = "Thais Événement Étape 10"
+    Text = "Niveau d'événement Thais 10"
   },
-  StageGroup_49370_Name = {
-    Text = "Étincelle de l'ovule"
-  },
+  StageGroup_49370_Name = {Text = "Ovule"},
   StageGroup_49370_TypeText = {
     Text = "Désir chaotique"
   },
   StageGroup_49371_Desc = {
-    Text = "Thais Événement Étape 9"
+    Text = "Niveau d'événement Thais 9"
   },
   StageGroup_49371_Name = {
-    Text = "Renouvellement de la floraiso"
+    Text = "Fleur de régénération"
   },
   StageGroup_49371_TypeText = {
     Text = "Désir chaotique"
   },
   StageGroup_49372_Desc = {
-    Text = "Thais Événement Étape 8"
+    Text = "Niveau d'événement Thais 8"
   },
   StageGroup_49372_Name = {
-    Text = "Anneaux de croissance"
+    Text = "Cernes annuels"
   },
   StageGroup_49372_TypeText = {
     Text = "Désir chaotique"
   },
   StageGroup_49373_Desc = {
-    Text = "Thais Événement Étape 3"
+    Text = "Niveau d'événement Thais 3"
   },
   StageGroup_49373_Name = {
-    Text = "Danse du pollen"
+    Text = "Pollinisation"
   },
   StageGroup_49373_TypeText = {
     Text = "Désir chaotique"
   },
   StageGroup_49374_Desc = {
-    Text = "Thais Événement Étape 2"
+    Text = "Niveau d'événement Thais 2"
   },
   StageGroup_49374_Name = {
-    Text = "Éclat du nectar"
+    Text = "Glande à miel"
   },
   StageGroup_49374_TypeText = {
     Text = "Désir chaotique"
   },
   StageGroup_49375_Desc = {
-    Text = "Thais Événement Étape 1"
+    Text = "Niveau d'événement Thais 1"
   },
-  StageGroup_49375_Name = {
-    Text = "Étreinte de Calyx"
-  },
+  StageGroup_49375_Name = {Text = "Sépale"},
   StageGroup_49375_TypeText = {
     Text = "Désir chaotique"
   },
   StageGroup_49376_Desc = {
-    Text = "Thais Événement Étape 7"
+    Text = "Niveau d'événement Thais 7"
   },
   StageGroup_49376_Name = {
-    Text = "Espoir en germe"
+    Text = "Bourgeonnement"
   },
   StageGroup_49376_TypeText = {
     Text = "Désir chaotique"
   },
   StageGroup_49377_Desc = {
-    Text = "Thais Événement Étape 6"
+    Text = "Niveau d'événement Thais 6"
   },
   StageGroup_49377_Name = {
-    Text = "Débuts de la racine"
+    Text = "Jeune racine"
   },
   StageGroup_49377_TypeText = {
     Text = "Désir chaotique"
   },
   StageGroup_49378_Desc = {
-    Text = "Thais Événement Étape 5"
+    Text = "Niveau d'événement Thais 5"
   },
   StageGroup_49378_Name = {
-    Text = "Récolte déchue"
+    Text = "Fruit tombé"
   },
   StageGroup_49378_TypeText = {
     Text = "Désir chaotique"
   },
   StageGroup_49379_Desc = {
-    Text = "Thais Événement Étape 4"
+    Text = "Niveau d'événement Thais 4"
   },
   StageGroup_49379_Name = {
-    Text = "Rendement de la graine"
+    Text = "Reproduction multipare"
   },
   StageGroup_49379_TypeText = {
     Text = "Désir chaotique"
@@ -2661,31 +2740,31 @@ local Text_StageGroup = readonly({
     Text = "Zone de Désastre Régionale"
   },
   StageGroup_51128_Name = {
-    Text = "Instant silencieux"
+    Text = "Moment de silence"
   },
   StageGroup_51128_TypeText = {
     Text = "Énigmes scénaristiques"
   },
   StageGroup_51129_Name = {
-    Text = "Farce masquée"
+    Text = "Comédie masquée"
   },
   StageGroup_51129_TypeText = {
     Text = "Énigmes scénaristiques"
   },
   StageGroup_51130_Name = {
-    Text = "Théorème d'Arc"
+    Text = "Théorie de l'arc"
   },
   StageGroup_51130_TypeText = {
     Text = "Énigmes scénaristiques"
   },
   StageGroup_51131_Name = {
-    Text = "<Drama's apex>"
+    Text = "Pyramide des œuvres"
   },
   StageGroup_51131_TypeText = {
     Text = "Énigmes scénaristiques"
   },
   StageGroup_51132_Name = {
-    Text = "Unités classiques"
+    Text = "Règle des trois unités"
   },
   StageGroup_51132_TypeText = {
     Text = "Énigmes scénaristiques"
@@ -2701,19 +2780,19 @@ local Text_StageGroup = readonly({
     Text = "Énigmes scénaristiques"
   },
   StageGroup_51135_Name = {
-    Text = "Effet de distanciation"
+    Text = "Effet d'étrangeté"
   },
   StageGroup_51135_TypeText = {
     Text = "Énigmes scénaristiques"
   },
   StageGroup_51136_Name = {
-    Text = "Le quatrième mur"
+    Text = "La quatrième paroi du théâtre"
   },
   StageGroup_51136_TypeText = {
     Text = "Énigmes scénaristiques"
   },
   StageGroup_51755_Desc = {
-    Text = "Un océan périt, et elle enterra le cadavre de la mer. \nAu-dessus du reflet d'Aequor, le Rêve du roi se dissipe, et le royaume du divin tombe dans la Décomposition. \nElle se vit marchant des rêves anciens vers les ruines du futur. \nElle interrogea l'Abysse, mais il resta silencieux. \nElle offrit un tribut, uniquement pour que son propre écho réponde."
+    Text = "Un océan est mort, elle a enterré le cadavre de la mer.\nDans le reflet des abysses, le rêve du roi s'est dissipé, le royaume des dieux est en ruine.\nElle voit, venant des rêves anciens, marchant vers les ruines du futur effondré.\nElle interroge l'abîme, l'abîme reste silencieux.\nElle sacrifie à l'abîme, seule elle-même lui répond"
   },
   StageGroup_51755_Name = {
     Text = "Profanation"
@@ -2721,9 +2800,7 @@ local Text_StageGroup = readonly({
   StageGroup_51755_TypeText = {
     Text = "Monde des Rêves Étranges"
   },
-  StageGroup_52041_Name = {
-    Text = "Cœur dévoué"
-  },
+  StageGroup_52041_Name = {Text = "Foi"},
   StageGroup_52041_TypeText = {
     Text = "Cérémonie des Profondeurs"
   },
@@ -2731,21 +2808,15 @@ local Text_StageGroup = readonly({
   StageGroup_52042_TypeText = {
     Text = "Cérémonie des Profondeurs"
   },
-  StageGroup_52043_Name = {
-    Text = "Interrogation éternelle"
-  },
+  StageGroup_52043_Name = {Text = "Doute"},
   StageGroup_52043_TypeText = {
     Text = "Cérémonie des Profondeurs"
   },
-  StageGroup_52044_Name = {
-    Text = "Témoin silencieux"
-  },
+  StageGroup_52044_Name = {Text = "Témoigner"},
   StageGroup_52044_TypeText = {
     Text = "Cérémonie des Profondeurs"
   },
-  StageGroup_52045_Name = {
-    Text = "Tremblement"
-  },
+  StageGroup_52045_Name = {Text = "Secouer"},
   StageGroup_52045_TypeText = {
     Text = "Cérémonie des Profondeurs"
   },
@@ -3083,53 +3154,49 @@ local Text_StageGroup = readonly({
   StageGroup_53830_TypeText = {
     Text = "Souvenirs de la rose"
   },
-  StageGroup_53831_Name = {Text = "Le visage"},
+  StageGroup_53831_Name = {Text = "Visage"},
   StageGroup_53831_TypeText = {
     Text = "Souvenirs de la rose"
   },
-  StageGroup_53832_Name = {Text = "Le regard"},
+  StageGroup_53832_Name = {Text = "Regard"},
   StageGroup_53832_TypeText = {
     Text = "Souvenirs de la rose"
   },
   StageGroup_53833_Name = {
-    Text = "Profondeurs du chaudron"
+    Text = "Poisson sous la marmite"
   },
   StageGroup_53833_TypeText = {
     Text = "Souvenirs de la rose"
   },
   StageGroup_53834_Name = {
-    Text = "Jeu de marionnette"
+    Text = "Jeu de Marionnettes"
   },
   StageGroup_53834_TypeText = {
     Text = "Souvenirs de la rose"
   },
   StageGroup_53835_Name = {
-    Text = "Père-longue-jambe"
+    Text = "Papa Longues Jambes"
   },
   StageGroup_53835_TypeText = {
     Text = "Souvenirs de la rose"
   },
-  StageGroup_53836_Name = {
-    Text = "\"Un cadeau\""
-  },
+  StageGroup_53836_Name = {Text = "Cadeau"},
   StageGroup_53836_TypeText = {
     Text = "Souvenirs de la rose"
   },
   StageGroup_53837_Name = {
-    Text = "Script inachevé"
+    Text = "Scénario inachevé"
   },
   StageGroup_53837_TypeText = {
     Text = "Souvenirs de la rose"
   },
   StageGroup_53838_Name = {
-    Text = "Recoin de Rose"
+    Text = "Cap de la rose"
   },
   StageGroup_53838_TypeText = {
     Text = "Souvenirs de la rose"
   },
-  StageGroup_55076_Name = {
-    Text = "Voile de l'obscurité"
-  },
+  StageGroup_55076_Name = {Text = "Linceul"},
   StageGroup_55076_TypeText = {
     Text = "Uterus Sombre"
   },
@@ -3140,7 +3207,7 @@ local Text_StageGroup = readonly({
     Text = "Uterus Sombre"
   },
   StageGroup_55078_Name = {
-    Text = "Sacrifice de l'Agneau"
+    Text = "Massacre des agneaux"
   },
   StageGroup_55078_TypeText = {
     Text = "Uterus Sombre"
@@ -3152,75 +3219,73 @@ local Text_StageGroup = readonly({
     Text = "Uterus Sombre"
   },
   StageGroup_55080_Name = {
-    Text = "Fracture du temps"
+    Text = "Faille spatio-temporelle"
   },
   StageGroup_55080_TypeText = {
     Text = "Uterus Sombre"
   },
-  StageGroup_55081_Name = {
-    Text = "Lame de l'exécuteur"
-  },
+  StageGroup_55081_Name = {Text = "Exécuteur"},
   StageGroup_55081_TypeText = {
     Text = "Uterus Sombre"
   },
-  StageGroup_55082_Name = {Text = "Sa venue"},
+  StageGroup_55082_Name = {
+    Text = "Son arrivée"
+  },
   StageGroup_55082_TypeText = {
     Text = "Uterus Sombre"
   },
   StageGroup_55083_Name = {
-    Text = "Fardeau de la branche"
+    Text = "Branche en bec"
   },
   StageGroup_55083_TypeText = {
     Text = "Légende de la nuit lunaire"
   },
-  StageGroup_55084_Name = {
-    Text = "Vérité de l'alibi"
-  },
+  StageGroup_55084_Name = {Text = "Alibi"},
   StageGroup_55084_TypeText = {
     Text = "Légende de la nuit lunaire"
   },
   StageGroup_55085_Name = {
-    Text = "Chambre perdue"
+    Text = "Mystère de la chambre secrète"
   },
   StageGroup_55085_TypeText = {
     Text = "Légende de la nuit lunaire"
   },
   StageGroup_55086_Name = {
-    Text = "Personne chanceuse"
+    Text = "Chanceux médiocre"
   },
   StageGroup_55086_TypeText = {
     Text = "Légende de la nuit lunaire"
   },
   StageGroup_55087_Name = {
-    Text = "Énigme sans tête"
+    Text = "Cadavre sans tête"
   },
   StageGroup_55087_TypeText = {
     Text = "Légende de la nuit lunaire"
   },
   StageGroup_55088_Name = {
-    Text = "Allié du détective"
+    Text = "Ami du détective"
   },
   StageGroup_55088_TypeText = {
     Text = "Légende de la nuit lunaire"
   },
   StageGroup_55089_Name = {
-    Text = "Invité non désiré"
+    Text = "Invité indésirable"
   },
   StageGroup_55089_TypeText = {
     Text = "Légende de la nuit lunaire"
   },
   StageGroup_55090_Name = {
-    Text = "Ruse inversée"
+    Text = "Ruse renversante"
   },
   StageGroup_55090_TypeText = {
     Text = "Légende de la nuit lunaire"
   },
-  StageGroup_55091_Name = {Text = "Épilogue"},
+  StageGroup_55091_Name = {Text = "Postface"},
   StageGroup_55091_TypeText = {
     Text = "Légende de la nuit lunaire"
   },
   StageGroup_55115_Name = {
-    Text = "Première floraison"
+    Text = "Première rose"
   },
   StageGroup_55115_TypeText = {
     Text = "Jardin d'antan"
@@ -3232,25 +3297,23 @@ local Text_StageGroup = readonly({
     Text = "Jardin d'antan"
   },
   StageGroup_55117_Name = {
-    Text = "Mains entrelacées"
+    Text = "Main dans la main"
   },
   StageGroup_55117_TypeText = {
     Text = "Jardin d'antan"
   },
-  StageGroup_55118_Name = {
-    Text = "Restes cendreux"
-  },
+  StageGroup_55118_Name = {Text = "Cendres"},
   StageGroup_55118_TypeText = {
     Text = "Jardin d'antan"
   },
   StageGroup_55119_Name = {
-    Text = "Vers enflammés"
+    Text = "Poèmes en fleurs"
   },
   StageGroup_55119_TypeText = {
     Text = "Jardin d'antan"
   },
   StageGroup_55453_Desc = {
-    Text = "Tous les mots se transforment en cendres, toutes les pétales tombent dans la boue.\nEn respirant les restes du jardin, laissez-moi vous offrir un autre poème.\nDans les cœurs désolés des gens, des roses demeurent dans des teintes cramoisies."
+    Text = "Tous les mots se sont transformés en cendres, tous les pétales sont tombés en boue.\nRespirant les dernières flammes du jardin, laissez-moi vous offrir un dernier poème.\nDans les cœurs désertés des gens, la rose réside en rouge"
   },
   StageGroup_55453_Name = {
     Text = "Demeure de la Rose"
@@ -3259,7 +3322,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_55454_Desc = {
-    Text = "Tous les mots se transforment en cendres, toutes les pétales tombent dans la boue.\nEn respirant les restes du jardin, laissez-moi vous offrir un autre poème.\nDans les cœurs désolés des gens, des roses demeurent dans des teintes cramoisies."
+    Text = "Tous les mots se sont transformés en cendres, tous les pétales sont tombés en boue.\nRespirant les dernières flammes du jardin, laissez-moi vous offrir un dernier poème.\nDans les cœurs désertés des gens, la rose réside en rouge"
   },
   StageGroup_55454_Name = {
     Text = "Demeure de la Rose"
@@ -3268,7 +3331,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_55455_Desc = {
-    Text = "Tous les mots se transforment en cendres, toutes les pétales tombent dans la boue.\nEn respirant les restes du jardin, laissez-moi vous offrir un autre poème.\nDans les cœurs désolés des gens, des roses demeurent dans des teintes cramoisies."
+    Text = "Tous les mots se sont transformés en cendres, tous les pétales sont tombés en boue.\nRespirant les dernières flammes du jardin, laissez-moi vous offrir un dernier poème.\nDans les cœurs désertés des gens, la rose réside en rouge"
   },
   StageGroup_55455_Name = {
     Text = "Demeure de la Rose"
@@ -3277,25 +3340,23 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_55792_Name = {
-    Text = "Terrain brisé"
+    Text = "Défrichage"
   },
   StageGroup_55792_TypeText = {
     Text = "Ambition de la Bête"
   },
   StageGroup_55793_Name = {
-    Text = "Vue de la montagne"
+    Text = "Voir la montagne"
   },
   StageGroup_55793_TypeText = {
     Text = "Ambition de la Bête"
   },
-  StageGroup_55794_Name = {
-    Text = "Rage de la bête"
-  },
+  StageGroup_55794_Name = {Text = "Bêtes"},
   StageGroup_55794_TypeText = {
     Text = "Ambition de la Bête"
   },
   StageGroup_55795_Name = {
-    Text = "Oblivion froid"
+    Text = "Nuit froide"
   },
   StageGroup_55795_TypeText = {
     Text = "Ambition de la Bête"
@@ -3305,7 +3366,7 @@ local Text_StageGroup = readonly({
     Text = "Ambition de la Bête"
   },
   StageGroup_56440_Desc = {
-    Text = "Le Gardien a pénétré sans le vouloir dans un jeu mis en place par \"Lui\".\nUne lune rouge, un manoir ancien, une tempête de neige, et des participants avec des motifs cachés...\nUne bataille d'esprits et de volontés commence maintenant."
+    Text = "Le Gardien du Secret est tombé par hasard dans le piège tendu par «Lui».\nLune Rouge, manoir ancien, tempête de neige et participants aux intentions cachées...\nLe duel entre cœur et esprit commence maintenant"
   },
   StageGroup_56440_Name = {
     Text = "Bonne chasse !"
@@ -3314,7 +3375,7 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_56441_Desc = {
-    Text = "Le Gardien a pénétré sans le vouloir dans un jeu mis en place par \"Lui\".\nUne lune rouge, un manoir ancien, une tempête de neige, et des participants avec des motifs cachés...\nUne bataille d'esprits et de volontés commence maintenant."
+    Text = "Le Gardien du Secret est tombé par hasard dans le piège tendu par «Lui».\nLune Rouge, manoir ancien, tempête de neige et participants aux intentions cachées...\nLe duel entre cœur et esprit commence maintenant"
   },
   StageGroup_56441_Name = {
     Text = "Bonne chasse !"
@@ -3323,25 +3384,25 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_56443_Desc = {
-    Text = "La lourde neige ensevelit le souffle silencieux des montagnes et les destins que chaque revenant poursuivait.\nDans le froid perpétuel d'Elworth, une guerrière leva son épée.\nElle combattrait pour le premier printemps de sa vie."
+    Text = "La grande neige ensevelit le souffle serein des montagnes et le destin que chacun des retournes poursuit.\nDans le froid constant d'Elworth, le guerrier lève son épée.\nElle se battra pour son premier printemps dans la vie"
   },
   StageGroup_56443_Name = {
-    Text = "Elworth's returnee"
+    Text = "Le Retour de Elvworth"
   },
   StageGroup_56443_TypeText = {
     Text = "Enregistrement de la task force"
   },
   StageGroup_56445_Desc = {
-    Text = "La lourde neige ensevelit le souffle silencieux des montagnes et les destins que chaque revenant poursuivait.\nDans le froid perpétuel d'Elworth, une guerrière leva son épée.\nElle combattrait pour le premier printemps de sa vie."
+    Text = "La grande neige ensevelit le souffle serein des montagnes et le destin que chacun des retournes poursuit.\nDans le froid constant d'Elworth, le guerrier lève son épée.\nElle se battra pour son premier printemps dans la vie"
   },
   StageGroup_56445_Name = {
-    Text = "Elworth's returnee"
+    Text = "Le Retour de Elvworth"
   },
   StageGroup_56445_TypeText = {
     Text = "Enregistrement de la task force"
   },
   StageGroup_56446_Desc = {
-    Text = "Le Gardien a pénétré sans le vouloir dans un jeu mis en place par \"Lui\".\nUne lune rouge, un manoir ancien, une tempête de neige, et des participants avec des motifs cachés...\nUne bataille d'esprits et de volontés commence maintenant."
+    Text = "Le Gardien du Secret est tombé par hasard dans le piège tendu par «Lui».\nLune Rouge, manoir ancien, tempête de neige et participants aux intentions cachées...\nLe duel entre cœur et esprit commence maintenant"
   },
   StageGroup_56446_Name = {
     Text = "Bonne chasse !"
@@ -3350,24 +3411,24 @@ local Text_StageGroup = readonly({
     Text = "Enregistrement de la task force"
   },
   StageGroup_56447_Desc = {
-    Text = "La lourde neige ensevelit le souffle silencieux des montagnes et les destins que chaque revenant poursuivait.\nDans le froid perpétuel d'Elworth, une guerrière leva son épée.\nElle combattrait pour le premier printemps de sa vie."
+    Text = "La grande neige ensevelit le souffle serein des montagnes et le destin que chacun des retournes poursuit.\nDans le froid constant d'Elworth, le guerrier lève son épée.\nElle se battra pour son premier printemps dans la vie"
   },
   StageGroup_56447_Name = {
-    Text = "Elworth's returnee"
+    Text = "Le Retour de Elvworth"
   },
   StageGroup_56447_TypeText = {
     Text = "Enregistrement de la task force"
   },
   StageGroup_56449_Name = {
-    Text = "Porte des mondes"
+    Text = "Portes des mondes"
   },
   StageGroup_56449_TypeText = {Text = "Test final"},
   StageGroup_56450_Name = {
-    Text = "Porte de l'unité"
+    Text = "Porte d'unification"
   },
   StageGroup_56450_TypeText = {Text = "Test final"},
   StageGroup_56451_Name = {
-    Text = "Porte de la connaissance"
+    Text = "Porte de connaissance et d'action"
   },
   StageGroup_56451_TypeText = {Text = "Test final"},
   StageGroup_56452_Name = {
@@ -3375,21 +3436,21 @@ local Text_StageGroup = readonly({
   },
   StageGroup_56452_TypeText = {Text = "Test final"},
   StageGroup_56453_Name = {
-    Text = "Porte des vérités et des mensonges"
+    Text = "C'est la porte du bien et du mal"
   },
   StageGroup_56453_TypeText = {Text = "Test final"},
   StageGroup_56454_Name = {
-    Text = "Porte de l'essence"
+    Text = "La porte de la nature"
   },
   StageGroup_56454_TypeText = {Text = "Test final"},
   StageGroup_56455_Name = {Text = "Partir"},
   StageGroup_56455_TypeText = {Text = "Test final"},
   StageGroup_56456_Name = {
-    Text = "Derrière la porte"
+    Text = "Dans la porte"
   },
   StageGroup_56456_TypeText = {Text = "Test final"},
   StageGroup_56457_Name = {
-    Text = "Portail ultime"
+    Text = "Porte ultime"
   },
   StageGroup_56457_TypeText = {Text = "Test final"},
   StageGroup_56458_Name = {
@@ -3443,7 +3504,7 @@ local Text_StageGroup = readonly({
     Text = "Porte du néant"
   },
   StageGroup_56467_Name = {
-    Text = "Grand design"
+    Text = "Orchestration"
   },
   StageGroup_56467_TypeText = {
     Text = "Son tonnant"
@@ -3466,45 +3527,37 @@ local Text_StageGroup = readonly({
   StageGroup_56471_TypeText = {
     Text = "Son tonnant"
   },
-  StageGroup_56472_Name = {Text = "Allegro"},
+  StageGroup_56472_Name = {Text = "Rapide"},
   StageGroup_56472_TypeText = {
     Text = "Son tonnant"
   },
-  StageGroup_56473_Name = {Text = "Adagio"},
+  StageGroup_56473_Name = {Text = ": Adagio"},
   StageGroup_56473_TypeText = {
     Text = "Son tonnant"
   },
   StageGroup_56474_Name = {
-    Text = "Appel du rideau"
+    Text = "Chute du rideau"
   },
   StageGroup_56474_TypeText = {
     Text = "Son tonnant"
   },
-  StageGroup_56475_Name = {Text = "Echoes"},
+  StageGroup_56475_Name = {Text = "Écho"},
   StageGroup_56475_TypeText = {
     Text = "Son tonnant"
   },
-  StageGroup_58099_Name = {
-    Text = "Lutte intérieure"
-  },
+  StageGroup_58099_Name = {Text = "Conflit"},
   StageGroup_58099_TypeText = {
     Text = "Chemin du Sanctuaire"
   },
-  StageGroup_58100_Name = {
-    Text = "Reproche silencieux"
-  },
+  StageGroup_58100_Name = {Text = "Accusation"},
   StageGroup_58100_TypeText = {
     Text = "Chemin du Sanctuaire"
   },
-  StageGroup_58101_Name = {
-    Text = "Prière inaudible"
-  },
+  StageGroup_58101_Name = {Text = "Réclamer"},
   StageGroup_58101_TypeText = {
     Text = "Chemin du Sanctuaire"
   },
-  StageGroup_58102_Name = {
-    Text = "Emprise de la paranoïa"
-  },
+  StageGroup_58102_Name = {Text = "Paranoïa"},
   StageGroup_58102_TypeText = {
     Text = "Chemin du Sanctuaire"
   },
@@ -3516,27 +3569,19 @@ local Text_StageGroup = readonly({
   StageGroup_58303_TypeText = {
     Text = "Ville du lac"
   },
-  StageGroup_58304_Name = {
-    Text = "Ville dorée"
-  },
+  StageGroup_58304_Name = {Text = "Cité d'or"},
   StageGroup_58304_TypeText = {
     Text = "Ville du lac"
   },
-  StageGroup_58305_Name = {
-    Text = "Floraison de Freesia"
-  },
+  StageGroup_58305_Name = {Text = "Freesia"},
   StageGroup_58305_TypeText = {
     Text = "Ville du lac"
   },
-  StageGroup_58306_Name = {
-    Text = "Vérité cachée"
-  },
+  StageGroup_58306_Name = {Text = "Réalité"},
   StageGroup_58306_TypeText = {
     Text = "Ville du lac"
   },
-  StageGroup_58307_Name = {
-    Text = "Puits profond"
-  },
+  StageGroup_58307_Name = {Text = "Puits"},
   StageGroup_58307_TypeText = {
     Text = "Ville du lac"
   },
@@ -3545,62 +3590,50 @@ local Text_StageGroup = readonly({
     Text = "Ville du lac"
   },
   StageGroup_58309_Name = {
-    Text = "Mémoire fugace"
+    Text = "Un souvenir"
   },
   StageGroup_58309_TypeText = {
     Text = "Ville du lac"
   },
-  StageGroup_58310_Name = {
-    Text = "Appel de l'amygdale"
-  },
+  StageGroup_58310_Name = {Text = "Amygdale"},
   StageGroup_58310_TypeText = {
     Text = "Code de mémoire"
   },
   StageGroup_58311_Name = {
-    Text = "Psyché des rampants"
+    Text = "Cerveau reptilien"
   },
   StageGroup_58311_TypeText = {
     Text = "Code de mémoire"
   },
   StageGroup_58312_Name = {
-    Text = "Souvenir fané"
+    Text = "Mémoire inconsciente"
   },
   StageGroup_58312_TypeText = {
     Text = "Code de mémoire"
   },
   StageGroup_58313_Name = {
-    Text = "Courbe de la mémoire"
+    Text = "Courbe de l'oubli"
   },
   StageGroup_58313_TypeText = {
     Text = "Code de mémoire"
   },
-  StageGroup_58314_Name = {
-    Text = "Regard du miroir"
-  },
+  StageGroup_58314_Name = {Text = "Miroir"},
   StageGroup_58314_TypeText = {
     Text = "Code de mémoire"
   },
-  StageGroup_58315_Name = {
-    Text = "Interrogation éternelle"
-  },
+  StageGroup_58315_Name = {Text = "Doute"},
   StageGroup_58315_TypeText = {
     Text = "Cérémonie des Profondeurs"
   },
-  StageGroup_58316_Name = {
-    Text = "Témoin silencieux"
-  },
+  StageGroup_58316_Name = {Text = "Témoigner"},
   StageGroup_58316_TypeText = {
     Text = "Cérémonie des Profondeurs"
   },
-  StageGroup_58317_Name = {
-    Text = "Tremblement"
-  },
+  StageGroup_58317_Name = {Text = "Secouer"},
   StageGroup_58317_TypeText = {
     Text = "Cérémonie des Profondeurs"
   },
-  StageGroup_58318_Name = {
-    Text = "Cœur dévoué"
-  },
+  StageGroup_58318_Name = {Text = "Foi"},
   StageGroup_58318_TypeText = {
     Text = "Cérémonie des Profondeurs"
   },
@@ -3609,7 +3642,7 @@ local Text_StageGroup = readonly({
     Text = "Cérémonie des Profondeurs"
   },
   StageGroup_58897_Desc = {
-    Text = "Caché sous Mythag se trouve la première et aussi la dernière catastrophe du monde."
+    Text = ": Sous l’Université de Missaga dort la première et la dernière apocalypse de ce monde"
   },
   StageGroup_58897_Name = {
     Text = "Fissure primordiale"
@@ -3621,16 +3654,16 @@ local Text_StageGroup = readonly({
     Text = "Fissure primordiale"
   },
   StageGroup_58900_Desc = {
-    Text = "Entrez. Asseyez-vous. Attendez. Désirez.\nLe bâton se lève légèrement. Es-tu prêt à entendre les secrets les plus profonds de l'univers ?"
+    Text = "Entrée. Assis. Attente. Désir.\nLa baguette se lève doucement. Prêt à écouter les secrets les plus profonds de l'univers ?"
   },
   StageGroup_58900_Name = {
-    Text = "Dernière Symphonie"
+    Text = "Symphonie finale"
   },
   StageGroup_58900_TypeText = {
     Text = "Investigation"
   },
   StageGroup_58901_Desc = {
-    Text = "L'eau noire danse frénétiquement, saluant son maître original et unique."
+    Text = "L'eau noire de la piscine danse frénétiquement, accueillant son premier et unique maître"
   },
   StageGroup_58901_Name = {
     Text = "Marée du Bassin Noir"
@@ -3642,88 +3675,88 @@ local Text_StageGroup = readonly({
     Text = "Marée du Bassin Noir"
   },
   StageGroup_58904_Desc = {
-    Text = "Entrez. Asseyez-vous. Attendez. Désirez.\nLe bâton se lève légèrement. Es-tu prêt à entendre les secrets les plus profonds de l'univers ?"
+    Text = "Entrée. Assis. Attente. Désir.\nLa baguette se lève doucement. Prêt à écouter les secrets les plus profonds de l'univers ?"
   },
   StageGroup_58904_Name = {
-    Text = "Dernière Symphonie"
+    Text = "Symphonie finale"
   },
   StageGroup_58904_TypeText = {
     Text = "Enquête folle"
   },
   StageGroup_58906_Desc = {
-    Text = "Entrez. Asseyez-vous. Attendez. Désirez.\nLe bâton se lève légèrement. Es-tu prêt à entendre les secrets les plus profonds de l'univers ?"
+    Text = "Entrée. Assis. Attente. Désir.\nLa baguette se lève doucement. Prêt à écouter les secrets les plus profonds de l'univers ?"
   },
   StageGroup_58906_Name = {
-    Text = "Dernière Symphonie"
+    Text = "Symphonie finale"
   },
   StageGroup_58906_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_66376_Name = {
-    Text = "Hôpital de charité : vision de lamentation"
+    Text = "Hôpital des pauvres·Regard triste"
   },
   StageGroup_66376_TypeText = {
     Text = "Combat Originel"
   },
   StageGroup_66377_Name = {
-    Text = "Rai : Le Regard Pénétrant"
+    Text = "Lai, regard perçant"
   },
   StageGroup_66377_TypeText = {
     Text = "Combat Originel"
   },
   StageGroup_66378_Name = {
-    Text = "Musée de Cire·La Vision de la Peur"
+    Text = "Musée de la cire·La vue de la peur"
   },
   StageGroup_66378_TypeText = {
     Text = "Combat Originel"
   },
   StageGroup_66379_Name = {
-    Text = "Brilpert : La Vision de l'Hérésie"
+    Text = "Briellepeur, la vision du mal"
   },
   StageGroup_66379_TypeText = {
     Text = "Combat Originel"
   },
   StageGroup_66380_Name = {
-    Text = "Sanatorium : La Vision de l'Énigme"
+    Text = "Hôpital · Regard énigmatique"
   },
   StageGroup_66380_TypeText = {
     Text = "Combat Originel"
   },
   StageGroup_67127_Name = {
-    Text = "Lemvahai : La Vision de la Naissance"
+    Text = "Lemwashy - Vision de la Naissance"
   },
   StageGroup_67127_TypeText = {
     Text = "Combat Originel"
   },
   StageGroup_67128_Name = {
-    Text = "Sonanir : La Vision de la folie"
+    Text = "Sonaire · Regard de folie"
   },
   StageGroup_67128_TypeText = {
     Text = "Combat Originel"
   },
   StageGroup_67785_Desc = {
-    Text = "Elle avait fait un long rêve.\nElle a rêvé de dieux et d'étoiles, de poussière évoluant en civilisation et de civilisation revenant à la poussière.\nElle a rêvé de haine et d'amour, de plaisir et de peur.\nElle s'est réveillée en sursaut. Tout dans le rêve n'avait jamais existé."
+    Text = "Il a fait un long rêve.\nIl a rêvé de dieux et d'étoiles, de poussière transformant la civilisation, la civilisation redevenant poussière.\nIl a rêvé de haine et d'amour, de joie et de peur.\nIl s'est réveillé de son rêve. Tout dans le rêve n'a jamais existé"
   },
   StageGroup_67785_Name = {
-    Text = "La fin d'un long rêve"
+    Text = "Lorsque le long rêve prend fin"
   },
   StageGroup_67785_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_67786_Desc = {
-    Text = "Elle avait fait un long rêve.\nElle a rêvé de dieux et d'étoiles, de poussière évoluant en civilisation et de civilisation revenant à la poussière.\nElle a rêvé de haine et d'amour, de plaisir et de peur.\nElle s'est réveillée en sursaut. Tout dans le rêve n'avait jamais existé."
+    Text = "Il a fait un long rêve.\nIl a rêvé de dieux et d'étoiles, de poussière transformant la civilisation, la civilisation redevenant poussière.\nIl a rêvé de haine et d'amour, de joie et de peur.\nIl s'est réveillé de son rêve. Tout dans le rêve n'a jamais existé"
   },
   StageGroup_67786_Name = {
-    Text = "La fin d'un long rêve"
+    Text = "Lorsque le long rêve prend fin"
   },
   StageGroup_67786_TypeText = {
     Text = "Investigation"
   },
   StageGroup_67787_Desc = {
-    Text = "Elle avait fait un long rêve.\nElle a rêvé de dieux et d'étoiles, de poussière évoluant en civilisation et de civilisation revenant à la poussière.\nElle a rêvé de haine et d'amour, de plaisir et de peur.\nElle s'est réveillée en sursaut. Tout dans le rêve n'avait jamais existé."
+    Text = "Il a fait un long rêve.\nIl a rêvé de dieux et d'étoiles, de poussière transformant la civilisation, la civilisation redevenant poussière.\nIl a rêvé de haine et d'amour, de joie et de peur.\nIl s'est réveillé de son rêve. Tout dans le rêve n'a jamais existé"
   },
   StageGroup_67787_Name = {
-    Text = "La fin d'un long rêve"
+    Text = "Lorsque le long rêve prend fin"
   },
   StageGroup_67787_TypeText = {
     Text = "Enquête folle"
@@ -4081,22 +4114,20 @@ local Text_StageGroup = readonly({
     Text = "La vieille cité en ruine ensevelie sous le brouillard gris  \nTraversant les étoiles sans lumière, se réunir dans la dimension endommagée avec les fragments de la volonté suprême"
   },
   StageGroup_70939_Name = {
-    Text = "Retour à la grande fumée"
+    Text = "Retour dans la ville brumeuse"
   },
   StageGroup_70939_TypeText = {
     Text = "Investigation"
   },
   StageGroup_70940_Desc = {
-    Text = "Célébrons, mon ami♪\nLes os sous le clair de lune fleurissent tranquillement♪ Un bien-aimé est servi sur un plateau♪\nTous les invités sont arrivés ! Chantez, dansez♪\nNous ne prions jamais pour les morts♪ Nous ne pleurons jamais pour les cadavres♪\nElle a transmis les souvenirs à moi♪ Elle m'a confié ses larmes♪\nAvalons son âme et sa chair en décomposition♪\nDans la fête de la mort, nous nous réunissons à nouveau♪"
+    Text = "Réjouissez-vous, mes amis ♪\nLes ossements sous la lumière lunaire fleurissent discrètement, un être cher est servi sur un plateau ♪\nTous les invités sont arrivés ! Chantez, dansez ♪\nNous ne prions jamais pour les âmes défuntes, nous ne faisons jamais le deuil des cadavres ♪\nElle m'a confié ses mémoires, elle m'a confié ses larmes ♪\nMangeons ensemble son âme et sa chair pourrie ♪\nDans le festin de la mort, nous nous retrouverons ♪"
   },
-  StageGroup_70940_Name = {
-    Text = "Gala ossuaire"
-  },
+  StageGroup_70940_Name = {Text = "Friandise"},
   StageGroup_70940_TypeText = {
     Text = "Investigation"
   },
   StageGroup_71850_Desc = {
-    Text = "Gloire, révérence, pouvoir infini - la position du trône est suprême.\nPour accéder au trône, il suffit d'être choisi par le divin.\nAlors, quel prix tout cela exigera-t-il ?"
+    Text = "Gloire, admiration, pouvoir infini, la position du roi est suprême. \n Pour accéder au trône, il suffit d'être choisi par les dieux. \n Alors, quel en sera le prix ?"
   },
   StageGroup_71850_Name = {
     Text = "Jour du couronnement"
@@ -4105,13 +4136,11 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_72073_Desc = {
-    Text = "Célébrons, mon ami♪\nLes os sous le clair de lune fleurissent tranquillement♪ Un bien-aimé est servi sur un plateau♪\nTous les invités sont arrivés ! Chantez, dansez♪\nNous ne prions jamais pour les morts♪ Nous ne pleurons jamais pour les cadavres♪\nElle a transmis les souvenirs à moi♪ Elle m'a confié ses larmes♪\nAvalons son âme et sa chair en décomposition♪\nDans la fête de la mort, nous nous réunissons à nouveau♪"
+    Text = "Réjouissez-vous, mes amis ♪\nLes ossements sous la lumière lunaire fleurissent discrètement, un être cher est servi sur un plateau ♪\nTous les invités sont arrivés ! Chantez, dansez ♪\nNous ne prions jamais pour les âmes défuntes, nous ne faisons jamais le deuil des cadavres ♪\nElle m'a confié ses mémoires, elle m'a confié ses larmes ♪\nMangeons ensemble son âme et sa chair pourrie ♪\nDans le festin de la mort, nous nous retrouverons ♪"
   },
-  StageGroup_72073_Name = {
-    Text = "Gala ossuaire"
-  },
+  StageGroup_72073_Name = {Text = "Friandise"},
   StageGroup_72073_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_72074_Desc = {
     Text = "Asile construit à partir du subconscient collectif \n Ici, la dissolution du corps n'est pas la fin, la mort de l'esprit est le véritable aboutissement. \n Ô toi qui franchis le seuil, garde la raison : l'humanité est la seule arme dont tu disposes pour traverser le labyrinthe de ton esprit."
@@ -4120,19 +4149,19 @@ local Text_StageGroup = readonly({
     Text = "Métamorphose"
   },
   StageGroup_72074_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_72075_Desc = {
     Text = "La vieille cité en ruine, ensevelie sous le brouillard gris, \n franchit les étoiles sans lumière et se réunit, dans la dimension endommagée, avec les fragments de la volonté suprême"
   },
   StageGroup_72075_Name = {
-    Text = "Retour à la grande fumée"
+    Text = "Retour dans la ville brumeuse"
   },
   StageGroup_72075_TypeText = {
-    Text = "Difficulté d'investigation"
+    Text = "Difficulté de l'enquête"
   },
   StageGroup_74236_Desc = {
-    Text = "Lors de la nuit du ciel enflammé, non seulement son art a pris une nouvelle vie."
+    Text = "La nuit où les flammes ont embrasé le ciel, ce n'est pas seulement son art qui a trouvé un nouveau souffle."
   },
   StageGroup_74236_Name = {
     Text = "Passion retournée en poussière"
@@ -4141,14 +4170,16 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_74237_Desc = {
-    Text = "Lors de la nuit du ciel enflammé, non seulement son art a pris une nouvelle vie."
+    Text = "La nuit où les flammes ont embrasé le ciel, ce n'est pas seulement son art qui a trouvé un nouveau souffle."
   },
-  StageGroup_74237_Name = {Text = "译文"},
+  StageGroup_74237_Name = {
+    Text = "Passion retournée en poussière"
+  },
   StageGroup_74237_TypeText = {
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_74238_Desc = {
-    Text = "Lors de la nuit du ciel enflammé, non seulement son art a pris une nouvelle vie."
+    Text = "La nuit où les flammes ont embrasé le ciel, ce n'est pas seulement son art qui a trouvé un nouveau souffle."
   },
   StageGroup_74238_Name = {
     Text = "Passion retournée à la poussière"
@@ -4157,7 +4188,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée dans l'inconscient"
   },
   StageGroup_74338_Desc = {
-    Text = "Traphase accueille une présence mystérieuse, une fille avec des cornes jumelles initie un pari avec tout le monde.\nCollectez des glands et défaites des ennemis puissants, tout cela pour inverser l'espace une fois de plus.\nQuand la lumière argentée traversant le ciel brise le soleil ardent illuminant tout, la fille finit par réaliser.\nCe qu'elle n'a jamais pu laisser aller tout au long est l'obsession du passé.\nLes chaînes sont brisées, l'obsession est levée, et alors que le voyage touche à sa fin, la fille offre ses plus sincères bénédictions à ses amis."
+    Text = "Le Traphase accueille une présence mystérieuse : une jeune fille à la tête ornée de deux cornes qui relève tous les défis. \n Récolter des glands, vaincre des ennemis redoutables, tout cela dans le but de renverser à nouveau l'espace. \n Lorsque l'éclair argenté déchirant le ciel vient briser le soleil éclatant qui éclaire les Dix Mille Phénomènes, la jeune fille comprend soudain. \n Elle réalise alors que ce qu'elle n'arrivait pas à lâcher, c'était l'attachement du passé. \n Les chaînes sont brisées, l'attachement s'est dissipé, la jeune fille met fin à son périple et offre à ses amis ses vœux les plus sincères."
   },
   StageGroup_74338_Name = {
     Text = "Tour inverse"
@@ -4382,7 +4413,7 @@ local Text_StageGroup = readonly({
     Text = "Plongée Fantasmagorique"
   },
   StageGroup_75729_Name = {
-    Text = "Énigme sans tête"
+    Text = "Cadavre sans tête"
   },
   StageGroup_75729_TypeText = {
     Text = "Boutique de la Sorcière"
@@ -4692,13 +4723,13 @@ local Text_StageGroup = readonly({
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
   StageGroup_79569_Name = {
-    Text = "Papillon de bûcher"
+    Text = "Papillon ardent"
   },
   StageGroup_79569_TypeText = {
     Text = "Guérison de la peur"
   },
   StageGroup_79570_Name = {
-    Text = "Renaissance"
+    Text = "Nouveau-né"
   },
   StageGroup_79570_TypeText = {
     Text = "Guérison de la peur"
@@ -5291,7 +5322,7 @@ local Text_StageGroup = readonly({
     Text = "Marée altérée"
   },
   StageGroup_81765_Name = {
-    Text = "Regard de l’icône sacrée"
+    Text = "Le regard de l'image sainte"
   },
   StageGroup_81765_TypeText = {
     Text = "Marée altérée"
@@ -5326,163 +5357,163 @@ local Text_StageGroup = readonly({
   StageGroup_81770_TypeText = {
     Text = "Marée altérée"
   },
-  StageGroup_83339_Name = {Text = "Vague 3"},
+  StageGroup_83339_Name = {Text = "Zone 3"},
   StageGroup_83339_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83340_Name = {Text = "Vague 2"},
+  StageGroup_83340_Name = {Text = "Zone 2"},
   StageGroup_83340_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83341_Name = {Text = "Vague 1"},
+  StageGroup_83341_Name = {Text = "Zone 1"},
   StageGroup_83341_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83342_Name = {Text = "Vague 5"},
+  StageGroup_83342_Name = {Text = "Zone 5"},
   StageGroup_83342_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83343_Name = {Text = "Vague 4"},
+  StageGroup_83343_Name = {Text = "Zone 4"},
   StageGroup_83343_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83344_Name = {Text = "Vague 2"},
+  StageGroup_83344_Name = {Text = "Zone 2"},
   StageGroup_83344_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83345_Name = {Text = "Vague 3"},
+  StageGroup_83345_Name = {Text = "Zone 3"},
   StageGroup_83345_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83346_Name = {Text = "Vague 1"},
+  StageGroup_83346_Name = {Text = "Zone 1"},
   StageGroup_83346_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83347_Name = {Text = "Vague 4"},
+  StageGroup_83347_Name = {Text = "Zone 4"},
   StageGroup_83347_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83348_Name = {Text = "Vague 5"},
+  StageGroup_83348_Name = {Text = "Zone 5"},
   StageGroup_83348_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83349_Name = {Text = "Vague 4"},
+  StageGroup_83349_Name = {Text = "Zone 4"},
   StageGroup_83349_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83350_Name = {Text = "Vague 5"},
+  StageGroup_83350_Name = {Text = "Zone 5"},
   StageGroup_83350_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83351_Name = {Text = "Vague 2"},
+  StageGroup_83351_Name = {Text = "Zone 2"},
   StageGroup_83351_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83352_Name = {Text = "Vague 3"},
+  StageGroup_83352_Name = {Text = "Zone 3"},
   StageGroup_83352_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83353_Name = {Text = "Vague 1"},
+  StageGroup_83353_Name = {Text = "Zone 1"},
   StageGroup_83353_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83354_Name = {Text = "Vague 5"},
+  StageGroup_83354_Name = {Text = "Zone 5"},
   StageGroup_83354_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83355_Name = {Text = "Vague 4"},
+  StageGroup_83355_Name = {Text = "Zone 4"},
   StageGroup_83355_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83356_Name = {Text = "Vague 1"},
+  StageGroup_83356_Name = {Text = "Zone 1"},
   StageGroup_83356_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83357_Name = {Text = "Vague 3"},
+  StageGroup_83357_Name = {Text = "Zone 3"},
   StageGroup_83357_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83358_Name = {Text = "Vague 2"},
+  StageGroup_83358_Name = {Text = "Zone 2"},
   StageGroup_83358_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83359_Name = {Text = "Vague 4"},
+  StageGroup_83359_Name = {Text = "Zone 4"},
   StageGroup_83359_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83360_Name = {Text = "Vague 5"},
+  StageGroup_83360_Name = {Text = "Zone 5"},
   StageGroup_83360_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83361_Name = {Text = "Vague 1"},
+  StageGroup_83361_Name = {Text = "Zone 1"},
   StageGroup_83361_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83362_Name = {Text = "Vague 2"},
+  StageGroup_83362_Name = {Text = "Zone 2"},
   StageGroup_83362_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83363_Name = {Text = "Vague 3"},
+  StageGroup_83363_Name = {Text = "Zone 3"},
   StageGroup_83363_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83364_Name = {Text = "Vague 4"},
+  StageGroup_83364_Name = {Text = "Zone 4"},
   StageGroup_83364_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83365_Name = {Text = "Vague 5"},
+  StageGroup_83365_Name = {Text = "Zone 5"},
   StageGroup_83365_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83366_Name = {Text = "Vague 2"},
+  StageGroup_83366_Name = {Text = "Zone 2"},
   StageGroup_83366_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83367_Name = {Text = "Vague 3"},
+  StageGroup_83367_Name = {Text = "Zone 3"},
   StageGroup_83367_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83368_Name = {Text = "Vague 1"},
+  StageGroup_83368_Name = {Text = "Zone 1"},
   StageGroup_83368_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83369_Name = {Text = "Vague 5"},
+  StageGroup_83369_Name = {Text = "Zone 5"},
   StageGroup_83369_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83370_Name = {Text = "Vague 4"},
+  StageGroup_83370_Name = {Text = "Zone 4"},
   StageGroup_83370_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83371_Name = {Text = "Vague 1"},
+  StageGroup_83371_Name = {Text = "Zone 1"},
   StageGroup_83371_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83372_Name = {Text = "Vague 3"},
+  StageGroup_83372_Name = {Text = "Zone 3"},
   StageGroup_83372_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83373_Name = {Text = "Vague 2"},
+  StageGroup_83373_Name = {Text = "Zone 2"},
   StageGroup_83373_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83374_Name = {Text = "Vague 4"},
+  StageGroup_83374_Name = {Text = "Zone 4"},
   StageGroup_83374_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83375_Name = {Text = "Vague 5"},
+  StageGroup_83375_Name = {Text = "Zone 5"},
   StageGroup_83375_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83376_Name = {Text = "Vague 1"},
+  StageGroup_83376_Name = {Text = "Zone 1"},
   StageGroup_83376_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83377_Name = {Text = "Vague 2"},
+  StageGroup_83377_Name = {Text = "Zone 2"},
   StageGroup_83377_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83378_Name = {Text = "Vague 3"},
+  StageGroup_83378_Name = {Text = "Zone 3"},
   StageGroup_83378_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
@@ -5566,443 +5597,443 @@ local Text_StageGroup = readonly({
   StageGroup_83398_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83399_Name = {Text = "Vague 5"},
+  StageGroup_83399_Name = {Text = "Zone 5"},
   StageGroup_83399_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83400_Name = {Text = "Vague 4"},
+  StageGroup_83400_Name = {Text = "Zone 4"},
   StageGroup_83400_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83401_Name = {Text = "Vague 1"},
+  StageGroup_83401_Name = {Text = "Zone 1"},
   StageGroup_83401_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83402_Name = {Text = "Vague 3"},
+  StageGroup_83402_Name = {Text = "Zone 3"},
   StageGroup_83402_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83403_Name = {Text = "Vague 2"},
+  StageGroup_83403_Name = {Text = "Zone 2"},
   StageGroup_83403_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83404_Name = {Text = "Vague 4"},
+  StageGroup_83404_Name = {Text = "Zone 4"},
   StageGroup_83404_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83405_Name = {Text = "Vague 5"},
+  StageGroup_83405_Name = {Text = "Zone 5"},
   StageGroup_83405_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83406_Name = {Text = "Vague 1"},
+  StageGroup_83406_Name = {Text = "Zone 1"},
   StageGroup_83406_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83407_Name = {Text = "Vague 2"},
+  StageGroup_83407_Name = {Text = "Zone 2"},
   StageGroup_83407_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83408_Name = {Text = "Vague 3"},
+  StageGroup_83408_Name = {Text = "Zone 3"},
   StageGroup_83408_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83409_Name = {Text = "Vague 3"},
+  StageGroup_83409_Name = {Text = "Zone 3"},
   StageGroup_83409_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83410_Name = {Text = "Vague 2"},
+  StageGroup_83410_Name = {Text = "Zone 2"},
   StageGroup_83410_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83411_Name = {Text = "Vague 1"},
+  StageGroup_83411_Name = {Text = "Zone 1"},
   StageGroup_83411_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83412_Name = {Text = "Vague 5"},
+  StageGroup_83412_Name = {Text = "Zone 5"},
   StageGroup_83412_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83413_Name = {Text = "Vague 4"},
+  StageGroup_83413_Name = {Text = "Zone 4"},
   StageGroup_83413_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83414_Name = {Text = "Vague 2"},
+  StageGroup_83414_Name = {Text = "Zone 2"},
   StageGroup_83414_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83415_Name = {Text = "Vague 3"},
+  StageGroup_83415_Name = {Text = "Zone 3"},
   StageGroup_83415_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83416_Name = {Text = "Vague 1"},
+  StageGroup_83416_Name = {Text = "Zone 1"},
   StageGroup_83416_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83417_Name = {Text = "Vague 4"},
+  StageGroup_83417_Name = {Text = "Zone 4"},
   StageGroup_83417_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83418_Name = {Text = "Vague 5"},
+  StageGroup_83418_Name = {Text = "Zone 5"},
   StageGroup_83418_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83419_Name = {Text = "Vague 5"},
+  StageGroup_83419_Name = {Text = "Zone 5"},
   StageGroup_83419_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83420_Name = {Text = "Vague 4"},
+  StageGroup_83420_Name = {Text = "Zone 4"},
   StageGroup_83420_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83421_Name = {Text = "Vague 3"},
+  StageGroup_83421_Name = {Text = "Zone 3"},
   StageGroup_83421_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83422_Name = {Text = "Vague 2"},
+  StageGroup_83422_Name = {Text = "Zone 2"},
   StageGroup_83422_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83423_Name = {Text = "Vague 1"},
+  StageGroup_83423_Name = {Text = "Zone 1"},
   StageGroup_83423_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83424_Name = {Text = "Vague 1"},
+  StageGroup_83424_Name = {Text = "Zone 1"},
   StageGroup_83424_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83425_Name = {Text = "Vague 3"},
+  StageGroup_83425_Name = {Text = "Zone 3"},
   StageGroup_83425_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83426_Name = {Text = "Vague 2"},
+  StageGroup_83426_Name = {Text = "Zone 2"},
   StageGroup_83426_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83427_Name = {Text = "Vague 5"},
+  StageGroup_83427_Name = {Text = "Zone 5"},
   StageGroup_83427_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83428_Name = {Text = "Vague 4"},
+  StageGroup_83428_Name = {Text = "Zone 4"},
   StageGroup_83428_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83429_Name = {Text = "Vague 1"},
+  StageGroup_83429_Name = {Text = "Zone 1"},
   StageGroup_83429_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83430_Name = {Text = "Vague 2"},
+  StageGroup_83430_Name = {Text = "Zone 2"},
   StageGroup_83430_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83431_Name = {Text = "Vague 3"},
+  StageGroup_83431_Name = {Text = "Zone 3"},
   StageGroup_83431_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83432_Name = {Text = "Vague 4"},
+  StageGroup_83432_Name = {Text = "Zone 4"},
   StageGroup_83432_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83433_Name = {Text = "Vague 5"},
+  StageGroup_83433_Name = {Text = "Zone 5"},
   StageGroup_83433_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83434_Name = {Text = "Vague 5"},
+  StageGroup_83434_Name = {Text = "Zone 5"},
   StageGroup_83434_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83435_Name = {Text = "Vague 4"},
+  StageGroup_83435_Name = {Text = "Zone 4"},
   StageGroup_83435_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83436_Name = {Text = "Vague 3"},
+  StageGroup_83436_Name = {Text = "Zone 3"},
   StageGroup_83436_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83437_Name = {Text = "Vague 2"},
+  StageGroup_83437_Name = {Text = "Zone 2"},
   StageGroup_83437_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83438_Name = {Text = "Vague 1"},
+  StageGroup_83438_Name = {Text = "Zone 1"},
   StageGroup_83438_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83439_Name = {Text = "Vague 4"},
+  StageGroup_83439_Name = {Text = "Zone 4"},
   StageGroup_83439_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83440_Name = {Text = "Vague 5"},
+  StageGroup_83440_Name = {Text = "Zone 5"},
   StageGroup_83440_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83441_Name = {Text = "Vague 2"},
+  StageGroup_83441_Name = {Text = "Zone 2"},
   StageGroup_83441_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83442_Name = {Text = "Vague 3"},
+  StageGroup_83442_Name = {Text = "Zone 3"},
   StageGroup_83442_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83443_Name = {Text = "Vague 5"},
+  StageGroup_83443_Name = {Text = "Zone 5"},
   StageGroup_83443_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83444_Name = {Text = "Vague 1"},
+  StageGroup_83444_Name = {Text = "Zone 1"},
   StageGroup_83444_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83445_Name = {Text = "Vague 4"},
+  StageGroup_83445_Name = {Text = "Zone 4"},
   StageGroup_83445_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83446_Name = {Text = "Vague 5"},
+  StageGroup_83446_Name = {Text = "Zone 5"},
   StageGroup_83446_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83447_Name = {Text = "Vague 2"},
+  StageGroup_83447_Name = {Text = "Zone 2"},
   StageGroup_83447_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83448_Name = {Text = "Vague 3"},
+  StageGroup_83448_Name = {Text = "Zone 3"},
   StageGroup_83448_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83449_Name = {Text = "Vague 1"},
+  StageGroup_83449_Name = {Text = "Zone 1"},
   StageGroup_83449_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83450_Name = {Text = "Vague 1"},
+  StageGroup_83450_Name = {Text = "Zone 1"},
   StageGroup_83450_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83451_Name = {Text = "Vague 3"},
+  StageGroup_83451_Name = {Text = "Zone 3"},
   StageGroup_83451_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83452_Name = {Text = "Vague 2"},
+  StageGroup_83452_Name = {Text = "Zone 2"},
   StageGroup_83452_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83453_Name = {Text = "Vague 5"},
+  StageGroup_83453_Name = {Text = "Zone 5"},
   StageGroup_83453_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83454_Name = {Text = "Vague 4"},
+  StageGroup_83454_Name = {Text = "Zone 4"},
   StageGroup_83454_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83455_Name = {Text = "Vague 1"},
+  StageGroup_83455_Name = {Text = "Zone 1"},
   StageGroup_83455_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83456_Name = {Text = "Vague 2"},
+  StageGroup_83456_Name = {Text = "Zone 2"},
   StageGroup_83456_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83457_Name = {Text = "Vague 3"},
+  StageGroup_83457_Name = {Text = "Zone 3"},
   StageGroup_83457_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83458_Name = {Text = "Vague 4"},
+  StageGroup_83458_Name = {Text = "Zone 4"},
   StageGroup_83458_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83459_Name = {Text = "Vague 5"},
+  StageGroup_83459_Name = {Text = "Zone 5"},
   StageGroup_83459_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83460_Name = {Text = "Vague 5"},
+  StageGroup_83460_Name = {Text = "Zone 5"},
   StageGroup_83460_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83461_Name = {Text = "Vague 4"},
+  StageGroup_83461_Name = {Text = "Zone 4"},
   StageGroup_83461_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83462_Name = {Text = "Vague 3"},
+  StageGroup_83462_Name = {Text = "Zone 3"},
   StageGroup_83462_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83463_Name = {Text = "Vague 2"},
+  StageGroup_83463_Name = {Text = "Zone 2"},
   StageGroup_83463_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83464_Name = {Text = "Vague 1"},
+  StageGroup_83464_Name = {Text = "Zone 1"},
   StageGroup_83464_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83465_Name = {Text = "Vague 5"},
+  StageGroup_83465_Name = {Text = "Zone 5"},
   StageGroup_83465_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83466_Name = {Text = "Vague 4"},
+  StageGroup_83466_Name = {Text = "Zone 4"},
   StageGroup_83466_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83467_Name = {Text = "Vague 3"},
+  StageGroup_83467_Name = {Text = "Zone 3"},
   StageGroup_83467_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83468_Name = {Text = "Vague 2"},
+  StageGroup_83468_Name = {Text = "Zone 2"},
   StageGroup_83468_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83469_Name = {Text = "Vague 1"},
+  StageGroup_83469_Name = {Text = "Zone 1"},
   StageGroup_83469_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83470_Name = {Text = "Vague 3"},
+  StageGroup_83470_Name = {Text = "Zone 3"},
   StageGroup_83470_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83471_Name = {Text = "Vague 2"},
+  StageGroup_83471_Name = {Text = "Zone 2"},
   StageGroup_83471_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83472_Name = {Text = "Vague 5"},
+  StageGroup_83472_Name = {Text = "Zone 5"},
   StageGroup_83472_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83473_Name = {Text = "Vague 4"},
+  StageGroup_83473_Name = {Text = "Zone 4"},
   StageGroup_83473_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83474_Name = {Text = "Vague 1"},
+  StageGroup_83474_Name = {Text = "Zone 1"},
   StageGroup_83474_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83475_Name = {Text = "Vague 2"},
+  StageGroup_83475_Name = {Text = "Zone 2"},
   StageGroup_83475_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83476_Name = {Text = "Vague 3"},
+  StageGroup_83476_Name = {Text = "Zone 3"},
   StageGroup_83476_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83477_Name = {Text = "Vague 4"},
+  StageGroup_83477_Name = {Text = "Zone 4"},
   StageGroup_83477_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83478_Name = {Text = "Vague 5"},
+  StageGroup_83478_Name = {Text = "Zone 5"},
   StageGroup_83478_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83479_Name = {Text = "Vague 1"},
+  StageGroup_83479_Name = {Text = "Zone 1"},
   StageGroup_83479_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83480_Name = {Text = "Vague 4"},
+  StageGroup_83480_Name = {Text = "Zone 4"},
   StageGroup_83480_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83481_Name = {Text = "Vague 5"},
+  StageGroup_83481_Name = {Text = "Zone 5"},
   StageGroup_83481_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83482_Name = {Text = "Vague 2"},
+  StageGroup_83482_Name = {Text = "Zone 2"},
   StageGroup_83482_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83483_Name = {Text = "Vague 3"},
+  StageGroup_83483_Name = {Text = "Zone 3"},
   StageGroup_83483_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83484_Name = {Text = "Vague 1"},
+  StageGroup_83484_Name = {Text = "Zone 1"},
   StageGroup_83484_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83485_Name = {Text = "Vague 1"},
+  StageGroup_83485_Name = {Text = "Zone 1"},
   StageGroup_83485_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83486_Name = {Text = "Vague 4"},
+  StageGroup_83486_Name = {Text = "Zone 4"},
   StageGroup_83486_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83487_Name = {Text = "Vague 3"},
+  StageGroup_83487_Name = {Text = "Zone 3"},
   StageGroup_83487_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83488_Name = {Text = "Vague 2"},
+  StageGroup_83488_Name = {Text = "Zone 2"},
   StageGroup_83488_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83489_Name = {Text = "Vague 3"},
+  StageGroup_83489_Name = {Text = "Zone 3"},
   StageGroup_83489_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83490_Name = {Text = "Vague 2"},
+  StageGroup_83490_Name = {Text = "Zone 2"},
   StageGroup_83490_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83491_Name = {Text = "Vague 1"},
+  StageGroup_83491_Name = {Text = "Zone 1"},
   StageGroup_83491_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83492_Name = {Text = "Vague 5"},
+  StageGroup_83492_Name = {Text = "Zone 5"},
   StageGroup_83492_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83493_Name = {Text = "Vague 4"},
+  StageGroup_83493_Name = {Text = "Zone 4"},
   StageGroup_83493_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83494_Name = {Text = "Vague 2"},
+  StageGroup_83494_Name = {Text = "Zone 2"},
   StageGroup_83494_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83495_Name = {Text = "Vague 3"},
+  StageGroup_83495_Name = {Text = "Zone 3"},
   StageGroup_83495_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83496_Name = {Text = "Vague 1"},
+  StageGroup_83496_Name = {Text = "Zone 1"},
   StageGroup_83496_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83497_Name = {Text = "Vague 4"},
+  StageGroup_83497_Name = {Text = "Zone 4"},
   StageGroup_83497_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83498_Name = {Text = "Vague 5"},
+  StageGroup_83498_Name = {Text = "Zone 5"},
   StageGroup_83498_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83499_Name = {Text = "Vague 5"},
+  StageGroup_83499_Name = {Text = "Zone 5"},
   StageGroup_83499_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83500_Name = {Text = "Vague 4"},
+  StageGroup_83500_Name = {Text = "Zone 4"},
   StageGroup_83500_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83501_Name = {Text = "Vague 1"},
+  StageGroup_83501_Name = {Text = "Zone 1"},
   StageGroup_83501_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83502_Name = {Text = "Vague 3"},
+  StageGroup_83502_Name = {Text = "Zone 3"},
   StageGroup_83502_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83503_Name = {Text = "Vague 2"},
+  StageGroup_83503_Name = {Text = "Zone 2"},
   StageGroup_83503_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83504_Name = {Text = "Vague 4"},
+  StageGroup_83504_Name = {Text = "Zone 4"},
   StageGroup_83504_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83505_Name = {Text = "Vague 5"},
+  StageGroup_83505_Name = {Text = "Zone 5"},
   StageGroup_83505_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83506_Name = {Text = "Vague 1"},
+  StageGroup_83506_Name = {Text = "Zone 1"},
   StageGroup_83506_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83507_Name = {Text = "Vague 2"},
+  StageGroup_83507_Name = {Text = "Zone 2"},
   StageGroup_83507_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
-  StageGroup_83508_Name = {Text = "Vague 3"},
+  StageGroup_83508_Name = {Text = "Zone 3"},
   StageGroup_83508_TypeText = {
     Text = "Composition de l'équipe - Zone de Désastre Régionale"
   },
@@ -6221,7 +6252,7 @@ local Text_StageGroup = readonly({
     Text = "Des lignes frénétiques, une composition chaotique, des couleurs hideuses, des images folles...\nDans le tableau ou en dehors ? Réel ou illusoire ? Personne ne veut vraiment connaître la réponse.\nCe que les animaux désirent, c'est simplement une fête."
   },
   StageGroup_96834_Name = {
-    Text = "Toile ghastly"
+    Text = "Tableau de l'aberration"
   },
   StageGroup_96834_TypeText = {
     Text = "Plongée dans l'inconscient"
@@ -6239,46 +6270,46 @@ local Text_StageGroup = readonly({
     Text = "Texte temporaire"
   },
   StageGroup_97664_Name = {
-    Text = "Texte temporaire"
+    Text = "Premier jour"
   },
   StageGroup_97664_TypeText = {
-    Text = "Texte temporaire"
+    Text = "Sept jours de création"
   },
   StageGroup_97665_Name = {
-    Text = "Texte temporaire"
+    Text = "Troisième jour"
   },
   StageGroup_97665_TypeText = {
-    Text = "Texte temporaire"
+    Text = "Sept jours de création"
   },
   StageGroup_97666_Name = {
-    Text = "Texte temporaire"
+    Text = "Septième jour"
   },
   StageGroup_97666_TypeText = {
-    Text = "Texte temporaire"
+    Text = "Sept jours de création"
   },
   StageGroup_97667_Name = {
-    Text = "Texte temporaire"
+    Text = "Sixième jour"
   },
   StageGroup_97667_TypeText = {
-    Text = "Texte temporaire"
+    Text = "Sept jours de création"
   },
   StageGroup_97668_Name = {
-    Text = "Texte temporaire"
+    Text = "Quatrième jour"
   },
   StageGroup_97668_TypeText = {
-    Text = "Texte temporaire"
+    Text = "Sept jours de création"
   },
   StageGroup_97669_Name = {
     Text = ": Le jour suivant"
   },
   StageGroup_97669_TypeText = {
-    Text = "Texte temporaire"
+    Text = "Sept jours de création"
   },
   StageGroup_97670_Name = {
-    Text = "Texte temporaire"
+    Text = "Cinquième jour"
   },
   StageGroup_97670_TypeText = {
-    Text = "Texte temporaire"
+    Text = "Sept jours de création"
   },
   StageGroup_97846_Name = {
     Text = "Jardin poétique"
@@ -6341,7 +6372,7 @@ local Text_StageGroup = readonly({
     Text = "Sang de douleur mêlé"
   },
   StageGroup_98880_Name = {
-    Text = "Ailes jumelles"
+    Text = "Ailes des jumeaux"
   },
   StageGroup_98880_TypeText = {
     Text = "Sang de douleur mêlé"

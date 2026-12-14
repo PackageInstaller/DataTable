@@ -30,8 +30,7 @@ function M.launch_alipay(order_id, payInfo, cb)
 end
 
 function M.is_support_weixin_app_pay()
-  do return end
-  return ejoypayH5.is_support_weixin_app_pay, nil
+  return ejoypayH5.is_support_weixin_app_pay()
 end
 
 function M.launch_wx_pay(order_id, payReq, cb)
@@ -39,18 +38,15 @@ function M.launch_wx_pay(order_id, payReq, cb)
 end
 
 function M.get_wx_appid()
-  do return end
-  return ejoypayH5.get_wx_appid, nil
+  return ejoypayH5.get_wx_appid()
 end
 
 function M.get_store_front_data()
-  do return end
-  return ejoypayIOS.get_store_front_data, nil
+  return ejoypayIOS.get_store_front_data()
 end
 
 function M.has_unfinished_transaction()
-  do return end
-  return ejoypayIOS.has_unfinished_transaction, nil
+  return ejoypayIOS.has_unfinished_transaction()
 end
 
 function M.show_loading_ios()

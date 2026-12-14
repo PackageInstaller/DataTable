@@ -169,6 +169,9 @@ function AwakerBasePanel:OnBind(binder)
       self.ui.Image_Gradient.transform.localScale = CS.UnityEngine.Vector3(0, 0, 0)
       self.imageGradientAnimController:PlayState("UI_Awaker_Panel_Main_Image_Gradient_Open")
     else
+      if self.imageGradientAnimController then
+        self.imageGradientAnimController:StopPlayableGraph()
+      end
       binder:SetActive(self.ui.Image_Gradient, false)
     end
   end, function()
@@ -433,8 +436,7 @@ function AwakerBasePanel:GetPageActionAnim(page, action)
   if action and pageItem and action then
     local pageActionFuncName = string.format("Get%sAnim", action)
     local getAnimAndCbFun = pageItem[pageActionFuncName]
-    do return getAnimAndCbFun end
-    return getAnimAndCbFun, pageItem
+    return getAnimAndCbFun(pageItem)
   end
 end
 
@@ -500,7 +502,7 @@ function AwakerBasePanel:ReleasePortraitTexture()
 end
 
 function AwakerBasePanel:IsJumpPage()
-  return self.model.jumpPage and (self.model.jumpPage == CommonDefine.AwakerPage.Detail or self.model.jumpPage == CommonDefine.AwakerPage.Skill or self.model.jumpPage == CommonDefine.AwakerPage.Trinket or self.model.jumpPage == CommonDefine.AwakerPage.Weapon)
+  return self.model.jumpPage and (self.model.jumpPage == CommonDefine.AwakerPage.Detail or self.model.jumpPage == CommonDefine.AwakerPage.Skill or self.model.jumpPage == CommonDefine.AwakerPage.Trinket or self.model.jumpPage == CommonDefine.AwakerPage.Weapon or self.model.jumpPage == CommonDefine.AwakerPage.TrinketBind)
 end
 
 function AwakerBasePanel:CanPlayAudio()
@@ -515,7 +517,13 @@ function AwakerBasePanel:ShowAwakerVoice(voiceId, boolNotPlaySound)
   end
   local voiceConfig = DT.Voice[voiceId]
   local soundEventName = AwakerDataUtils.GetAwakerVoiceSound(voiceId)
-  local duration = AudioManager.Instance:GetEventLength(soundEventName)
+  local duration = AudioManager.Instance:GetEventDuration(soundEventName)
+  if not duration or duration <= 0 then
+    duration = AudioManager.Instance:GetEventLength(soundEventName)
+  end
+  if not duration or duration <= 0 then
+    duration = 2
+  end
   self.model:SetCurAwakerVoice(voiceConfig.AwakerVoiceContent, soundEventName)
   self:ClearTimer()
   self.timer = self.binder:BindTimer(duration + 1, 0, nil, function()
@@ -544,11 +552,13 @@ function AwakerBasePanel:_AfterJumpToggleSet()
     self.MiniListComp.binder:SetZ1Toggle(self.MiniListComp.ui.Toggle_Trinket, true)
   elseif self.model.jumpPage == AwakerPage.Weapon then
     self.MiniListComp.binder:SetZ1Toggle(self.MiniListComp.ui.Toggle_Weapon, true)
+  elseif self.model.jumpPage == AwakerPage.TrinketBind then
+    self.MiniListComp.binder:SetZ1Toggle(self.MiniListComp.ui.Toggle_Trinket, true)
   end
 end
 
 function AwakerBasePanel:_NeedHideAwakerImage(page)
-  do return table.contains, {
+  return table.contains({
     AwakerPage.Skill,
     AwakerPage.SkillDetail,
     AwakerPage.Weapon,
@@ -558,18 +568,7 @@ function AwakerBasePanel:_NeedHideAwakerImage(page)
     AwakerPage.Trinket,
     AwakerPage.TrinketChange,
     AwakerPage.TrinketStrengthen
-  } end
-  return table.contains, {
-    AwakerPage.Skill,
-    AwakerPage.SkillDetail,
-    AwakerPage.Weapon,
-    AwakerPage.WeaponRefine,
-    AwakerPage.WeaponChange,
-    AwakerPage.WeaponEnhance,
-    AwakerPage.Trinket,
-    AwakerPage.TrinketChange,
-    AwakerPage.TrinketStrengthen
-  }, page, AwakerPage.SkillDetail, AwakerPage.Weapon, AwakerPage.WeaponRefine, AwakerPage.WeaponChange, AwakerPage.WeaponEnhance, AwakerPage.Trinket, AwakerPage.TrinketChange, AwakerPage.TrinketStrengthen
+  }, page)
 end
 
 function AwakerBasePanel:OnBindCloseBtn()
@@ -623,11 +622,9 @@ function AwakerBasePanel:OnBindCloseBtn()
   end, function()
     local page = self.model.page
     if page <= AwakerPage.List then
-      do return LT.Text end
-      return LT.Text, "AwakerSystemClose"
+      return LT.Text("AwakerSystemClose")
     else
-      do return LT.Text end
-      return LT.Text, "AwakerSystemBack"
+      return LT.Text("AwakerSystemBack")
     end
   end))
   UIManager.Instance:UpdateBackExpandFunc(backFunc)

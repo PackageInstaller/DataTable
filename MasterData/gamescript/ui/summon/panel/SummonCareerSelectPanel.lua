@@ -10,14 +10,12 @@ end
 
 function SummonCareerSelectPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Confirm, System.fn(self, self.OnClickConfirm), System.fn(self, self.OnConfirmBtnState), function()
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.OnClickClose), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalCancelButton"
+    return LT.Text("UniversalCancelButton")
   end)
   self:_OnBindCareerGroup(binder)
 end

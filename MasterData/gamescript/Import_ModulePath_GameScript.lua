@@ -71,21 +71,18 @@ end
 
 local function Instantiate(obj, parent)
   if not IsNil(obj) then
-    do return GameObject_Instantiate, obj end
-    return GameObject_Instantiate, obj, parent
+    return GameObject_Instantiate(obj, parent)
   end
 end
 
 local function AddComponentOnce(obj, compType)
   if compType and not IsNil(obj) then
-    do return _AddComponentOnce, obj end
-    return _AddComponentOnce, obj, compType
+    return _AddComponentOnce(obj, compType)
   end
 end
 
 local function NewViewComponent(name, super)
-  do return NewClass, name end
-  return NewClass, name, super or ViewComponent
+  return NewClass(name, super or ViewComponent)
 end
 
 local function LuaPandaPrint(info, value)

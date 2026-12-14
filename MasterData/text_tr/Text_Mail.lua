@@ -174,7 +174,7 @@ local Text_Mail = readonly({
   },
   Mail_122575_Sender = {Text = "Nergis"},
   Mail_123134_Desc = {
-    Text = "Sevgili Koruyucu:\n V2.4.0 güncellemesinde, \"Düş Diyarı\"ndaki \"Varolmayan Ülkede Görüşürüz\" ve \"Görüşürüz, Varolmayan Ülke\" görevlerinin 3 yıldız ödüllerinin alınmasında bir sorun yaşanmıştır. Önceki araştırma ve görev tamamlama kayıtlarınıza dayanarak, alamadığınız ödüller için tek seferlik bir tazminat gönderilecektir. Lütfen gelen kutunuzu kontrol edin."
+    Text = "Sevgili Koruyucu:\n V2.4.0 güncellemesinde, \"Düş Diyarı\"ndaki \"Varolmayan Ülkede Görüşürüz\" ve \"Hoşça Kal, Varolmayan Ülke\" meydan okumalarından 3 yıldızlı ödüllerin alınmasıyla ilgili bir sorun yaşandı. Önceki inceleme ve meydan okuma tamamlama kayıtlarınıza dayanarak, alamadığınız ödüller için tek seferlik bir telafi sağlayacağız. Lütfen gelen kutunuzu kontrol edin."
   },
   Mail_123134_Name = {
     Text = "V2.4.0 Düş Diyarı Ödülü Yeniden Dağıtımı"
@@ -226,7 +226,7 @@ local Text_Mail = readonly({
     Text = "Sevgili Koruyucu:\n\nBiliyor muydunuz? Birkaç gün önce gizemli bir hanımefendi aniden Mythag'ı ziyaret etti. Daha önce hiç görmediğim, göz kamaştırıcı siyah, vücuda oturan bir elbise giyiyordu—Jenkin ve Mason'a sordum, onlar da bu kadar güzel bir elbise görmemişlerdi.\nNasıl tarif edebilirim ki? Elbise sanki en güzel uzun saçlardan dokunmuş gibiydi; yumuşak, hafif ve zarif, yüzeyinde su gibi akışkan, eşsiz bir parıltı vardı...\nMerakımı görünce Jenkin cesurca gizemli hanımefendiye elbiseyi sordu ve o gülümseyerek elbisenin malzemesinin Doğu'dan gelen ipek olduğunu, \"ipekböceği\" adı verilen bir larvanın ürettiği ipliklerden dokunduğunu ve tarzının \"qipao\" olarak adlandırıldığını söyledi... Ardından Aigis'e büyük bir top hediye etti—aynı \"ipek\"ten \"bir top\" olduğunu söyledi...\n\"İpek\" çok değerli olduğu için, hanımefendinin verdiği kalıbı takip ederek her arkadaşıma birer \"hebao\" diktim. Bu yılki doğum günü partisinde herkes için daha fazla \"hebao\" yapacağım... Koruyucu, vaktiniz varsa bize katılmak ister misiniz?\nEğer çok meşgulseniz, hebao'yu yurdunuza Brown aracılığıyla göndereceğim.\n\nAigis"
   },
   Mail_123548_Name = {
-    Text = "Gizemli Leydi"
+    Text = "Gizemli Leydi..."
   },
   Mail_123548_Sender = {Text = "Aigis"},
   Mail_123549_Desc = {
@@ -243,15 +243,6 @@ local Text_Mail = readonly({
     Text = "BİRİNİN ÖLMESİNİ Mİ İSTİYORSUN?"
   },
   Mail_123644_Sender = {Text = "Helot"},
-  Mail_124059_Desc = {
-    Text = "Sevgili Koruyucu:\n\"Uçurum Kurbanı·Tekrar\" etkinliği sona erdi. Kalan \"Adak Sunucunun Gözyaşları\", \"Adak Sunucunun Kanı\" ve \"Adak Sunucunun İliği\", her bir parça için \"Gül Senedi* 40\" oranıyla dönüştürülecek. Lütfen ödüllerini kontrol etmeyi unutma."
-  },
-  Mail_124059_Name = {
-    Text = "Uçurum Kurbanı Parası Dönüştürüldü"
-  },
-  Mail_124059_Sender = {
-    Text = "Mythag Üniversitesi Komitesi"
-  },
   Mail_124290_Desc = {
     Text = "Koruyucu:\n\nBildiğin gibi, neşe aslında benim için oldukça yabancı bir duygu.\nÇoğu zaman sıradan dünyanın, suyun yüzeyindeki bir uğultu olduğunu hissediyorum ve ben daha ona uyum sağlayamadan, solmam çoktan başlamış oluyor.\nBu bazen bende bir özlem uyandırıyor, ama çoğu zaman beni şaşkın ve boğulmuş hissettiriyor. Yine de bugün gibi günlerde, annemi ve babamı üzmemek için var gücümle dayanıyorum... kurtuluş günü gelene kadar, Derin Deniz beni kucaklayıncaya kadar.\nYalnızca suyun derinliklerinin gerçek yuvam olduğunu düşünüyordum. Ancak Koruyucu, senin ve Mythag'ların varlığı sayesinde, benim gibi sıradan dünyada kendini yersiz hisseden biri bile belirli bir gerçek sıcaklığı deneyimlemeye başlayabiliyor. Tıpkı güneşin, suda süzülen bir Nilüfer'in yapraklarını ve taç yapraklarını öpmesi gibi.\nKarmaşık olsa da, bu düşünceleri kâğıda dökmenin ve sana göndermenin gerekli olduğunu hissediyorum; lütfen ara sıra ortaya çıkan bu kaprislerimi bağışla.\nSadece şunu bilmeni istiyorum: ıssızlığın çok erken gömdüğü sularda bana getirdiğin kaldırma kuvveti ne kadar değerli.\nHer zaman neşeli ve huzurlu olman dileğiyle.\n\nNymphaea"
   },
@@ -265,7 +256,7 @@ local Text_Mail = readonly({
   Mail_124291_Name = {Text = "Ressam..."},
   Mail_124291_Sender = {Text = "\"Murphy\""},
   Mail_124292_Desc = {
-    Text = "Koruyucu,\n\nSylvia bana, yakın ilişkilerime zaman zaman ihtiyaçlarımı açıklamanın beni sürekli takip eden korkuyu hafifletmeye yardımcı olduğunu söyledi. İşe yarayıp yaramadığından emin değilim ama bugünün iyi bir zaman olduğuna şüphe yok. \nBir dileğimi yerine getirir misin? Bugün laboratuvardaki tüm malzemeleri sana verebilirim. \nHayır, bir torba kahve çekirdeği değil. \nO korkunç karanlık neredeyse tüm yakın ilişkilerimi elimden almış ve bir gölge gibi peşimi bırakmamış olsa da, sen onun üstesinden geldin. \nMythag'da güvenle yaşamamızı sağladın, ya da en azından şimdiye kadar Mythag'da güvenle yaşadık. \nBu sağlıksız kafein bağımlılığından kurtulmanın zamanı geldi, Koruyucu. Bu akşam biraz vakit ayırabilir misin? \nEğer yanımda olursan, belki ışığın daha az olduğu bir yerde kısa bir şekerleme yapma cesaretini toplayabilirim, sadece kısa bir süreliğine bile olsa. \n\nHuzurla uykuya dalmanın nasıl bir his olduğunu hatırlamayı özleyen Winkle"
+    Text = "Koruyucu,\n\nSylvia bana, yakın ilişkilerde ihtiyaçlarımı ara sıra dile getirmenin peşimi hiç bırakmayan korkuyu hafifletmeye yardımcı olduğunu söyledi. İşe yarar mı bilmiyorum ama bugünün iyi bir zaman olduğuna şüphe yok.\nBana bir dilek bahşeder misin? Bugün sana laboratuvardaki tüm malzemeleri verebilirim.\nHayır, bir torba kahve çekirdeği değil.\nO dehşet verici karanlık neredeyse tüm yakınlarımı elimden almış ve peşimi bir gölge gibi bırakmıyor olsa da sen bunun üstesinden geldin.\nBizim Mythag'de güvenle yaşamamızı sağladın ya da en azından şu ana kadar Mythag'de güvenle yaşadık.\nBu sağlıksız kafein bağımlılığından kurtulmanın vakti geldi Koruyucu. Bu akşam biraz vakit ayırabilir misin?\nYanımda olursan belki ışığın daha az olduğu bir yerde, kısa bir süreliğine de olsa biraz kestirme cesaretini toplayabilirim.\n\nHuzur içinde uykuya dalmanın nasıl bir his olduğunu hatırlamayı arzulayan Winkle"
   },
   Mail_124292_Name = {Text = "Dilek..."},
   Mail_124292_Sender = {Text = "Winkle"},
@@ -273,7 +264,7 @@ local Text_Mail = readonly({
     Text = "{Male=Mr.,Female=Miss} Koruyucu,\n\nBu sabah bir rüyayla uyandım. Rüyadaki her şeyi dikkatle hatırlamaya çalıştım: sıcak güneş ışığı altında esen hafif rüzgâr, tüm toprağı kaplayan güller ve laleler, neşeli insanlarla uyum içinde şarkı söyleyen binlerce gümüş martı... Kendimi böylesine mutlu bir sahnede bulalı çok uzun zaman olmuştu. Sanırım çocukluk malikanesinde, Colette'in Çiçek Evi'nde ya da Cité'deki bir parkta olmalıydım... Ama arkamı döndüğümde, Mythag'ın o güzel Gotik binalarını ve seni gördüm, {Male=Mr.,Female=Miss} Koruyucu. Çiçeklerle güneş ışığının arasında duruyordun, bu şiirin en güzel dizesi olmuştun.\nCité'yi derinden seviyorum, {Male=Mr.,Female=Miss} Koruyucu. Ama o an, buradaki her şeye alışmaya ve hayran olmaya başladığımı aniden fark ettim; bu dünyada ruhumu Cité'den bile daha fazla büyüleyen bir yer nihayet var.\nBir doğum günü, bir dönemin sonunu ve bir diğerinin başlangıcını simgeler. Yeni bir yılın başladığı bu günde, acaba Mythag'ın arka bahçesinde, açan güneş ışığı ve güllerin arasında, benimle birlikte rüzgârı dinlemeye istekli, ruhumu ve rüyalarımı ele geçiren o kişi olacak mı?\nHorla"
   },
   Mail_124293_Name = {
-    Text = "Çiçekler ve Şiirin Rüyası"
+    Text = "Çiçekler ve Şiirin Rüyası..."
   },
   Mail_124293_Sender = {Text = "Horla"},
   Mail_124294_Desc = {
@@ -333,7 +324,9 @@ local Text_Mail = readonly({
   Mail_124302_Desc = {
     Text = "Sevgili Koruyucu:\n\nMythag'a katıldığım günden beri sayısız kural beni esir aldı. Hizmetkârları mekânda gezintiye çıkarmak yasak, kampüs meydanında öğrencilerin suratına basmak yasak, konferans salonunda âlem yapmak yasak...\nMythag'ın o sinir bozucu safkan kuralcıları beni kısıtladı; bu, bir Isarawu Kraliçesi'nin yaşaması gereken hayat değil. Hakkım olan her şeyin tadını çıkarmayı hak ediyorum: sarhoş edici şaraplar, yumuşak sırtlar ve sevgili hizmetkârlarım... Doğduğum bu günde, özgürce keyfime bakabilmem gerekirken, bu düşünceler doğal olarak aklıma geliyor.\nGece ilerliyor ve önemsiz meseleler için sabrım tükendi. Seni gece yarısı bir göreve göndermeyeceğim, kendi başına tahmin etmeni de istemeyeceğim. Yanımda kalmanı istiyorum.\nŞimdi malikâneme gel, tereddüt etme ve tüm gereksiz kıyafetlerini ve unvanlarını bırak.\nBu gece ve bundan sonraki her gece, bana aitsin.\n\nBunu ilk kalıcı görevin olarak düşünebilirsin.\n\nWanda"
   },
-  Mail_124302_Name = {Text = "Kurallar"},
+  Mail_124302_Name = {
+    Text = "Kurallar..."
+  },
   Mail_124302_Sender = {Text = "Wanda"},
   Mail_124303_Desc = {
     Text = "Koruyucu,\n\nTinktur bana, kişisel konserinden elde edeceği gelirle yıldızlararası bir yolculuk planladığını ve beni de yanında götürmek istediğini söyledi. Ama... eğer onunla gidersem, benimle ilgilenmekten kesinlikle dikkati dağılacaktır. Benim yüzümden onun mutluluğunun gölgelenmesini istemiyorum.\nHayatındaki ışığı çok seviyor, bu evrendeki sayısız renk ve akan yıldız nehirleri onu büyülüyor. Eğer beni yanında götürürse, muhtemelen özgürce şarkı söyleyemeyecek ya da istediği gibi etrafı seyredemeyecek...\nBu yüzden... lütfen onu ikna etmeme yardım eder misin? Lütfen tek başına seyahat etmesine, farklı gezegenlerde konserler vermesine ve özlediği tüm manzaraları kucaklamasına izin ver... Ya da bu yolculukta benim yerimi alabilir misin? Sonuçta hem Tinktur hem de ben sana çok minnettarız ve iyiliğini karşılığını vermek istiyoruz... Eğer istersen...\nSadece lütfen, bunun benim isteğim olduğunu ona söyleme. Onun özgürlük yolculuğunda bir yük olmak istemiyorum.\n\nFaint"
@@ -364,7 +357,7 @@ local Text_Mail = readonly({
   },
   Mail_124306_Sender = {Text = "Caecus"},
   Mail_124307_Desc = {
-    Text = "Koruyucu,\n\nDikkatlice dinle, bu gece ne olursa olsun, benimle birlikte <Italic:şu pastaneye> gelmelisin.\nKılık değiştirmek için kıyafetler sana gönderildi, o yüzden kesinlikle, kesinlikle kimsenin bizi tanımasına izin verme!\nO dükkânın sınırlı sayıda tatlıları satışa çıkıyor ve nereden çıktığı belirsiz o aşağılık versiyonum bir sürü insanı rüşvetle satın almış olmalı, nerede olduğumuzu öğrenmelerine izin veremeyiz.\nBeni satın almaktan alıkoymak için Londinium'daki her pastaneden tüm sınırlı sayıdaki ürünleri ayırtmış olsa da, şey... hehe.\nBen çoktan <Italic:şu pastanenin> şefiyle gizlice anlaşıp en iyisini menüden çıkarttırdım.\nHmph, bugün o herifin bazı şeylerin sadece parayla elde edilemeyeceğini anlamasını sağlayacağım.\nO zaman sessizce arka kapıdan süzüleceğiz, üç kilitli demir kutuyu açacağız ve sınırlı sayıdakilerin en iyisini alacağız.\nÖdüle gelince, sana <Del:bir parça> vereceğim, pastanın yarısını!\nBu gece saat on birde, odada seni bekliyor olacağım, mutlaka, kesinlikle gelmelisin! Anladın mı?!\nGizli kalmalı, yoksa haber sızar da o nerede olduğumuzu öğrenirse, her şey mahvolur!\n\nMurphy"
+    Text = "Batı-AcemiKoruyucu Koruyucu,\nAslında böyle duygusal şeyler yazmayı planlamıyordum, ama Aigis bir anma önemi olduğunu söyleyip durdu ve bu mektubu sana yazmam için ısrar etti.\nAigis'in hatırına isteksizce birkaç şey söyleyeyim. Şey, buraya geleli bir yıl oldu. Genel olarak okulun barınma ve yemek imkânlarından memnunum, ama yurttaki çarşaflar gerçekten çok kaygan, uyumaya alışmakta zorlanıyorum. Sence de sadece kaba pamuklu çarşaflar rahat uyumak için uygun değil mi?\nKusur bulmam gerekirse, yemekhanenin mutfağı fazla sağlıklı. Yedikten sonra doymuş hissetsem de, ağzımda her zaman bir tat eksikliği hissediyorum, sokak yemekleriyle kıyaslanamaz bile!\nBu yüzden bu yılki doğum günü partisi için o şefleri rahatsız etmeyi planlamıyorum. Bırakın bu gurme, herkesi Doğu Bölgesi'nin gizemli sokaklarına götürsün ve Brown ile benim şiddetle tavsiye ettiğimiz küçük tezgâhları tatmaya çıkaralım. Sokak lezzetleri tarafından anında büyüleneceğinizi garanti ederim!\nTabii ki bugünkü tüm masrafları Batı Bölgesi'nin Adamı karşılayacak. Umut sakıncası yoktur?\n\nArkadaşların,\nJenkin ve Brown"
   },
   Mail_124307_Name = {
     Text = "Pasta Kapma Savaşı..."
@@ -455,7 +448,7 @@ local Text_Mail = readonly({
   Mail_124771_Desc = {
     Text = "Mythag'ın yavrusu:\n\nBu yıl da o tekrarlayan günlük rutinlerin içine hapsolmuşsun—başını belaya sokmak, dünyayı kurtarmak, arkadaşlıklar kurmak, yeni bilgiler öğrenmek ve normallik yanılsamasını uydurmaya devam etmek.\nMeğer beynini bedeninden çıkarıp zekânı bir boyuttan diğerine ayırsan bile, bu senin saçma sapan eğlenceli koşuşturmalarını ve telaşını hiç etkilemezmiş.\nGerçekten çok yoğun ve gürültülü, sevgili küçük yavru.\nO gerçeklere inanmıyorsun; onların acılarını uzatmakta, yok oluş sürecini biraz daha sündürmekte ısrar ediyorsun. Amacın ne? Gerçekten aptal numarası mı yapıyorsun, yoksa insanlar hakikaten bu kadar aptal olabilir mi? Beyninin korteks katmanlarını gerçekten de incelemiş olmama rağmen, bunlar benim için hâlâ bir muamma.\nTebrikler, beni gerçekten sarstın; gerçekten şüphe duymaya başlıyorum—eğer seni gözlemlemek bana bu denli büyük bir neşe veriyorsa, her şey yine de anlamsız sayılabilir mi?\nTıpkı senin ustası olduğun o anlamsız şeyler gibi, anlamsızca dua et, duanın kime olduğu fark etmez.\nDua ediyorum ki beni her zaman hapsedebilesin, küçük yavru, böylece hem sen hem de ben bu anlamsız dünyada biraz neşe bulabilelim.\n\n\"Doll\""
   },
-  Mail_124771_Name = {Text = "Dua Et"},
+  Mail_124771_Name = {Text = "Dua Et..."},
   Mail_124771_Sender = {
     Text = "Doll: Cehennem"
   },
@@ -526,7 +519,7 @@ local Text_Mail = readonly({
     Text = "Hannah Peaslee"
   },
   Mail_124794_Desc = {
-    Text = "Soluk Haberci:\n\nGümüş Ayaz Arifesi yaklaşırken, öncelikle size en içten dileklerimi sunmama izin verin.\n\nLillian Yetimhanesi'ndeki çocukları son ziyaret ettiğimde, bazıları gizlice bana 'Noel Baba gerçekten var mı?' diye sordu.\nNeden böyle düşündüklerini merak ettim; doğru hatırlıyorsam, geçen yıl her çocuk 'Noel Baba'dan bir hediye almıştı. Meğer çocuklar bana şunu söylemiş—'O yakışıklı adamın hediyeleri Başbakıcı Diana'ya verdiğini gördüm, hiç Noel Baba'ya benzemiyordu!'\nGörünüşe göre Lord Dexter, hediyeleri teslim ederken çocuklar tarafından fark edilmiş ve bu küçük şüpheler ortaya çıkmış.\n\nBu nedenle, bu yılki Gümüş Ayaz Arifesi için çok geleneksel iki Noel Baba kıyafeti hazırladım. Sizi, Soluk Haberci, benimle birlikte Noel Baba rolünü oynamaya ve bu çocuklara hediye dağıtmaya davet etmek istiyorum.\nEminim bazı çocuklar gece gözlerini aralayıp kırmızı cüppeli ve şapkalı halimizi görecek, sonra Noel Baba Günü'nde heyecanla herkese anlatacaklar—'Noel Baba'yı gördüm!'\n\nSizin için de özel bir hediye hazırladım. Umarım beğenirsiniz.\nMutlu Gündönümü.\n\nSalvador"
+    Text = "Solgun Haberci:\n\nGümüş Ayaz Arifesi yaklaşırken öncelikle en içten dileklerimi sunmama izin ver.\n\nLillian's Workhouse'taki çocukları son ziyaretimde, bazıları gizlice bana sordu: 'Noel Baba gerçekten var mı?'\nNeden böyle düşündüklerini merak ettim; doğru hatırlıyorsam geçen yıl her çocuk 'Noel Baba'dan bir hediye almıştı. Meğer çocuklar bana şunu söyledi: 'O yakışıklı adamın hediyeleri Matron Diana'ya verdiğini gördüm, hiç de Noel Baba'ya benzemiyordu!'\nGörünüşe göre Lord Dexter hediyeleri teslim ederken çocuklar tarafından fark edilmiş ve bu ufak şüphelere yol açmış.\n\nBu yüzden bu yılki Gümüş Ayaz Arifesi için oldukça geleneksel iki Noel Baba kostümü hazırladım. Solgun Haberci, seni benimle birlikte Noel Baba rolünü oynamaya ve bu çocuklara hediyeler dağıtmaya davet etmek istiyorum.\nBazı çocukların gece göz ucuyla bakacağına, kırmızı cübbeler ve şapkalar içindeki görüntümüzü hatırlayacağına ve ardından Noel Baba Günü'nde heyecanla herkese 'Noel Baba'yı gördüm!' diye anlatacağına eminim.\n\nSenin için de özel bir hediye hazırladım. Umarım beğenirsin.\nMutlu Gündönümleri.\n\nSalvador"
   },
   Mail_124794_Name = {
     Text = "Gündönümü Habercisi"
@@ -574,7 +567,7 @@ local Text_Mail = readonly({
   },
   Mail_126935_Sender = {Text = "Golyat"},
   Mail_126936_Desc = {
-    Text = "Sevgili Koruyucu,\n\nSelamlar.\nMythag'ın öğretim üyelerine ve öğrencilerine daha iyi hizmet verebilmek adına Erica birkaç gün önce kendi bakımını ve bir sistem yükseltmesini gerçekleştirdi. Bu yükseltmenin değerlendiricisi olarak özel olarak siz seçildiniz. Bu değerlendirme yüz yüze gerçekleştirilecek olup Erica otomatonuna yeni kurulan LY-S-761 No'lu Duygusal Modülün işlevselliğini değerlendirmeniz gerekmektedir. Testin yaklaşık 90 dakika sürmesi beklenmektedir; lütfen program çakışmalarını önlemek için buna göre plan yapınız.\n\nDeğerlendirme Görevleri:\n1. Erica ile \"Doğum Günü\" konusunda en az 15 dakika sürecek açık uçlu, derinlemesine bir sohbet gerçekleştirerek duygusal kavrayışının kapsamını ve derinliğini değerlendirin.\n2. Erica ile simüle edilmiş bir \"Hediye Verme\" senaryosunda etkileşime geçerek duygusal tanıma ve empatik tepkilerinin doğruluğunu, esnekliğini ve rahatlık düzeyini değerlendirin.\n3. Oturumun ikinci yarısında, Erica'nın daha önce paylaştığı kişisel ayrıntılardan (örneğin doğum günlerine karşı tutumu veya algısı) kasıtlı olarak bahsederek uzun süreli etkileşimli bellek ve çağrışım yeteneklerinin normal çalışıp çalışmadığını test edin.\n\nYukarıdakilerin tamamlanmasının ardından değerlendirmeyi sonlandırmak için lütfen \"Erica, doğum günün kutlu olsun\" deyin. Otomaton bunun üzerine otomatik olarak veri yükleme moduna geçecektir.\nKatılımınız için teşekkür ederiz. Tamamlandığında Erica size özel küçük bir hediye sunacaktır. Lütfen Erica'nın yükseltmesini desteklemeye devam edin; en sadık asistanınız Erica her zaman yanınızda olacaktır.\n\nErica"
+    Text = "Sevgili Koruyucu,\n\nSelamlar.\nMythag'ın öğretim üyelerine ve öğrencilerine daha iyi hizmet verebilmek için Erica birkaç gün önce kendi kendine bakım ve sistem yükseltmesi geçirdi. Bu yükseltmenin değerlendiricisi olarak özel olarak seçildiniz. Bu değerlendirme yüz yüze yapılacak ve yeni takılan LY-S-761 No'lu Duygusal Modülün, otomat Erica içindeki işlevselliğini değerlendirmenizi gerektirecek. Testin 90 dakika sürmesi bekleniyor; program çakışmalarını önlemek için buna göre plan yapmanız rica olunur.\n\nDeğerlendirme Görevleri:\n1. Duygusal anlayışının genişliğini ve derinliğini değerlendirmek amacıyla, \"Doğum günü\" konusu hakkında Erica ile en az 15 dakika boyunca açık uçlu ve derinlemesine bir sohbete girin.\n2. Duygusal tanıma ve empatik tepkilerinin doğruluğunu, esnekliğini ve rahatlık düzeyini değerlendirmek için, simüle edilmiş bir \"Hediye Verme\" senaryosunda Erica ile etkileşime girin.\n3. Oturumun ikinci yarısında, uzun vadeli etkileşimli belleğinin ve çağrışım yeteneklerinin normal işleyip işlemediğini test etmek için, Erica'nın daha önce paylaştığı kişisel ayrıntılara (ör. doğum günlerine yönelik tutumu ya da algısı) bilerek değinin.\n\nYukarıdaki görevler tamamlandığında, değerlendirmeyi sonlandırmak için lütfen \"Erica, doğum günün kutlu olsun\" deyin. Otomat ardından otomatik olarak veri yükleme moduna geçecektir.\nKatılımınız için teşekkür ederiz. Tamamlandığında Erica size özel küçük bir hediye sunacaktır. Lütfen Erica'nın yükseltmesini desteklemeye devam edin; en sadık yardımcınız Erica her zaman yanınızda olacak.\n\nErica"
   },
   Mail_126936_Name = {
     Text = "Doğum Günü Yükseltme Değerlendirmesi"
@@ -588,7 +581,7 @@ local Text_Mail = readonly({
   },
   Mail_126937_Sender = {Text = "Lotan"},
   Mail_126938_Desc = {
-    Text = "En sevgili, en kıymetli Efendim,\n\nDuydunuz mu? Belediye başkanının konağında bu gece inanılmaz görkemli bir balo düzenleniyormuş! Şehirdeki her hanımefendi ve beyefendi davetiye almak için can atıyor.\nTabii ki bir hizmetçi olarak Karen tam olarak davetli listesinde değil. Ama siz, Mythag'ın Koruyucusu—sevgili, canım Efendim—dünyadaki tüm güzel şeyleri hak ediyorsunuz, bu balo da dahil!\nBen de sizin adınıza daveti kabul ettim! Ayrıca bir at arabası ayarladım ve tüm detaylarla ilgilendim. Tek yapmanız gereken benimle birlikte belediye başkanının konağına gelmek~\nEn güzel elbisemi ve en parlak mücevherlerimi takacağım—herkes dünyanın en yetenekli (ve göz kamaştırıcı!) hizmetçisinin gerçekten ne kadar muhteşem olduğunu görecek! Sizinle gurur duymanızı sağlayacağım!\nAh... siz bunu okuduğunuzda, ben çoktan kapınızın önünde bekliyor olmalıyım. At arabası burada, yeni kıyafetlerinizi ve aksesuarlarınızı getiren hizmetkârlar hazır—ama küçücük bir sorun var... ödeme henüz yapılmadı...\nAma en nazik, en tatlı efendim böyle önemsiz meselelerden rahatsız olmaz, değil mi? Belediye başkanı bizi bekliyor~\n\nEn tatlı, en zeki hizmetçiniz,\nKaren"
+    Text = "En kıymetli, en sevgili Efendim,\n\nDuydun mu? Belediye başkanının malikanesinde bu gece son derece şatafatlı bir balo düzenleniyor! Kasabadaki her beyefendi ve hanımefendi bir davetiye kapmak için can atıyor.\nElbette, bir hizmetçi olarak Karen pek davetli listesinde sayılmaz. Ama sen, Mythag'ın Koruyucusu—benim biricik, canım Efendim—bu balo da dahil olmak üzere dünyadaki tüm güzel şeyleri hak ediyorsun!\nBu yüzden senin adına daveti çoktan kabul ettim bile! Ayrıca bir fayton ayarladım ve tüm ayrıntılarla ilgilendim. Tek yapman gereken benimle birlikte belediye başkanının mülküne teşrif etmek~\nEn güzel elbisemi ve en ışıltılı mücevherlerimi takacağım—dünyanın en harika hizmetçisinin ne kadar becerikli (ve göz kamaştırıcı!) olduğunu herkes görecek! Senin gurur kaynağın olacağım!\nAh... bunu okuduğunda kapının önünde bekliyor olmalıyım. Fayton geldi, yeni kıyafetini ve aksesuarlarını getiren hizmetkarlar hazır—ama küçücük bir sorun var... ödeme henüz yapılmadı...\nFakat benim en nazik, en tatlı efendim böylesi önemsiz meseleleri dert etmez, değil mi? Belediye başkanı bizi bekliyor~\n\nEn sevimli, en neşeli hizmetçin,\nKaren"
   },
   Mail_126938_Name = {
     Text = "Büyük Balo"
@@ -602,14 +595,14 @@ local Text_Mail = readonly({
   },
   Mail_126940_Sender = {Text = "Aurita"},
   Mail_126941_Desc = {
-    Text = "Koruyucu,\n\nBugün erken saatlerde benimle kıyı boyunca yürüdüğün için teşekkür ederim. Sahile çarpan dalgalar, parlak yıldızlı gökyüzü—bana huzur verdiler ve bana çok, çok eski zamanlardan... bazı şeyleri hatırlattılar.\nO zamanlar, mürettebatın benimle konuşması yasaktı, bu yüzden çoğu zaman yalnızca sürekli değişen denize ve tepemde daireler çizen martılara bakabilirdim. Denizciler o kuşların uçuşunu izlerken, farkında olmadan bana doğru dileklerde bulunurlardı.\nBazen kuş olup evlerine, sevdiklerinin yanına uçmayı dilerlerdi; bazen yolculuğun çabuk bitmesi için dua ederlerdi ki yüklerini zenginlikle takas edebilsinler; bazen romantik hayaller kurarlardı ya da efsanelerdeki bir siren ya da deniz kızıyla karşılaşmayı hayal ederlerdi...\nAma dilekler ne kadar farklı olursa olsun, gece yarısına doğru hepsi aynı hale gelirdi: huzurlu bir uyku arzusu. O anlarda, dualarına karşılık verirdim—rüzgârı yumuşatır, dalgaları sakinleştirirdim.\nBu yüzden, Koruyucu, eğer uyumakta zorlanıyorsan, lütfen şafak vakti sahilde yalnız başına dolaşma. Bunun yerine gel beni bul.\nYüklerini paylaşmak, işe yaramak istiyorum. Ve şu anda, sana huzurlu bir uyku bahşetmek benim yapabileceğim bir şey.\nBu aynı zamanda... bu özel günde benim ettiğim \"dilek\".\n\nCeleste"
+    Text = "Koruyucu,\n\nBugün erken saatlerde benimle kıyıda yürüdüğün için teşekkür ederim. Kıyıya vuran dalgalar, ışıl ışıl yıldızlı gökyüzü... Bana huzur verdiler ve bana... çok, çok uzun zaman öncesine ait şeyleri hatırlattılar.\nO zamanlar mürettebatın benimle konuşması yasaktı, bu yüzden çoğu zaman sadece durmaksızın değişen denizi ve tepemde dönen deniz kuşlarını izleyebiliyordum. Denizciler uçuşan o kuşları izlerken farkında olmadan bana doğru dilekler dilerlerdi.\nBazen kuş olup eve, sevdiklerinin yanına uçmayı dilerlerdi; bazen yükü zenginliğe dönüştürebilmek için seferin bir an önce bitmesi için dua ederlerdi; bazen de romantizmin veya efsanelerdeki bir denizkızının ya da sirenin hayalini kurarlardı...\nFakat dilekler ne kadar çeşitli olursa olsun, gece yarısına gelindiğinde hepsi aynı olurdu: huzurlu bir uyku arzusu. O zamanlar dualarına karşılık verir, rüzgârı yatıştırır, dalgaları sakinleştirirdim.\nBu yüzden Koruyucu, uyumakta zorlanırsan şafak vakti kıyıda tek başına dolaşma lütfen. Onun yerine gelip beni bul.\nYükünü paylaşmak, bir işe yaramak istiyorum. Ve şu anda yapabileceğim şey sana huzurlu bir uyku bahşetmek.\nBu aynı zamanda... bu özel günde tuttuğum \"dilek\".\n\nCeleste"
   },
   Mail_126941_Name = {
     Text = "Sana Huzurlu Uykular Diliyorum"
   },
   Mail_126941_Sender = {Text = "Celeste"},
   Mail_126942_Desc = {
-    Text = "Mythag Üniversitesi Koruyucusu'na, bilge ve lütufkâr lorduma,\n\nSelamlar!\nBunu yazmadan önce uzun süre tereddüt ettim, ancak dürüstlük her şövalyenin sahip çıkması gereken bir erdemdir. Yeminli şövalyeniz olarak, size hiçbir şey gizlemeden tam bir sadakat sunmalıyım—bu yüzden size gerçeği söylemeliyim.\nDoğum günümde, lordum, alçakgönüllülükle odama gelip bana bir uyku masalı okumanızı rica ediyorum.\nLütfen izin verin... size yaklaşayım ve anlattığınız o rüya gibi güzel hikayelerin arasında uykuya dalayım.\nAçıkçası, bu çocukluk hayallerimden biriydi. Ancak şövalye eğitimi tembelliğe izin vermez ve böyle şeyler için uygun yaşı çoktan geçtim, bu yüzden bu arzuyu derinlere gömdüm ve hiç dile getirmedim. Ama siz... lordum, siz farklısınız. Sizden hiçbir şey saklamak istemiyorum.\nLordum, eğer bunu uygunsuz bulursanız, lütfen açıkça söyleyin. Böyle haddimi aşan bir talepten bir daha asla söz etmeyeceğim ve bunun yerine eğitimimde çabalarımı iki katına çıkaracağım.\nCevabınızı bekliyorum.\n\nOgier"
+    Text = "Mythag Üniversitesi'nin Koruyucusu, bilge ve merhametli efendim,\n\nSelamlar!\nBunu yazmadan önce uzun süre tereddüt ettim fakat dürüstlük her şövalyenin koruması gereken bir erdemdir. Yeminli şövalyeniz olarak hiçbir şeyi saklamadan size tam bir sadakat sunmalıyım, bu yüzden size gerçeği söylemeliyim.\nDoğum günümde efendim, odama gelip bana bir uyku masalı okumanızı alçakgönüllülükle rica ediyorum.\nLütfen izin verin... Size sokulayım ve anlattığınız o rüya gibi, güzel masalların arasında uykuya dalayım.\nDürüst olmak gerekirse bu, çocukluk dileklerimden biriydi. Ancak şövalyelik eğitimi aylaklığa izin vermez ve ben bu tür şeyler için gereken yaşı çoktan geçtim; bu yüzden bu arzuyu içimin derinliklerine gömdüm ve bundan hiç bahsetmedim. Ama siz... efendim, siz farklısınız. Sizden hiçbir şey gizlemek istemiyorum.\nEfendim, bunu uygunsuz bulursanız lütfen bana açıkça söyleyin. Böylesine haddi aşan bir talebi bir daha asla dile getirmeyecek ve bunun yerine eğitimimdeki çabalarımı iki katına çıkaracağım.\nCevabınızı bekliyorum.\n\nOgier"
   },
   Mail_126942_Name = {
     Text = "Bir Şövalyenin Dileği"
@@ -626,11 +619,11 @@ local Text_Mail = readonly({
     Text = "Koruyucu,\n\nBirkaç gün önce bir meteor yağmurunda dilek tutmak istediğinden bahsetmiştin, bu yüzden özellikle bu yolculuğu ayarladım. Davetimi kabul ettiğin için teşekkür ederim. Anlaştığımız gibi, zamanında kıyıda seni bekliyor olacağım.\nİçin rahat olsun—bu kısa bir yolculuk. Yakın suları baştan sona araştırdım ve seni meteorların düştüğü yere güvenle götüreceğim. Bir göktaşını almanда sana yardımcı olacağım.\nBöylece düşmüş bir yıldıza kendi ellerinle dokunabilir ve bu kadar yakından dileklerini tutabilirsin. Bu kadar yakındaki bir yıldız kalbinin arzusunu mutlaka duyar ve onu gerçekleştirir! Dilek tutman için sana rehberlik etmek, şimdiye kadar yaptığım en özel şeylerden biri. Büyük bir onur duyuyorum.\nBu özel günde bana yeni bir \"seyrüsefer görevi\" verdiğin için tekrar teşekkür ederim. Lütfen zamanında gelmeyi unutma—seni bekliyor olacağım.\n\nCorposant"
   },
   Mail_126944_Name = {
-    Text = "Erişim Dahilindeki Bir Dilek"
+    Text = "Erişimdeki Bir Dilek"
   },
   Mail_126944_Sender = {Text = "Corposant"},
   Mail_129637_Desc = {
-    Text = "Selamlar.\n\nÇan kulesinin arkasındaki çiçek tarhlarının önünden kaç kez geçtiğimi hatırlayamıyorum, ama bir keresinde içerideki gül bahçesini fark ettim.\n\nO günden beri bu yolda pek çok kez yürüdüm—Kara Havuz'un huzursuzlukla kabardığı anlarda, ölüm ve yüzleşme saatlerinde ve zamanın gelgitlerinin döndüğü dönemlerde. Ama güller hep orada duruyordu; her zamanki gibi soğuk ve sessiz.\n\nBu manzara bana ait olmayan bir anıyı uyandırdı: Ramona'nın bir zamanlar sana vermek istediği bir gül buketi. Bu yüzden hafif bir huzur hissettim.\n\nBoyutlarla ayrılmış olsak da, her zaman inandım ki ne zorluklarla karşılaşırsan karşılaş, sen ve o \"Ramona\" her zaman sakin ve korkusuz kalacak, çıkmazı aşmanın bir yolunu bulacaksınız.\n\nNe de olsa, dünya ne kadar değişirse değişsin, güller her zaman kendi zamanlarında açar.\n\n\"Ramona\""
+    Text = "Selamlar.\n\nSaat kulesinin arkasındaki çiçek tarhlarının yanından kaç kez geçtiğimi hatırlamıyorum ama bir keresinde oradaki gül bahçesini fark etmiştim.\n\nO günden bu yana bu yoldan defalarca geçtim; Kara Havuz'un tedirginlikle kabardığı anlardan, ölüm ve yüzleşme saatlerinden ve zamansal gelgitlerin dönüşünden geçtim. Yine de güller her zamanki gibi soğuk ve sessizce orada duruyordu.\n\nBu manzara bana ait olmayan bir anıyı uyandırdı: Ramona'nın bir zamanlar sana vermek istediği bir buket gül. Bu yüzden içimde hafif bir huzur hissettim.\n\nBoyutlarla ayrılmış olsak da ne tür zorluklarla karşılaşırsan karşılaş, senin ve o \"Ramona\"nın her zaman sakin ve korkusuz kalarak bu çıkmazı aşmanın bir yolunu bulacağınıza her zaman inandım.\n\nNe de olsa dünya nasıl değişirse değişsin, güller her zaman kendi vakitlerinde açar.\n\n\"Ramona\""
   },
   Mail_129637_Name = {
     Text = "Gül Bahçesi..."
@@ -780,14 +773,14 @@ local Text_Mail = readonly({
   Mail_134067_Name = {
     Text = "Bir Gezinti…"
   },
-  Mail_134067_Sender = {Text = "Shaye"},
+  Mail_134067_Sender = {Text = "Saya"},
   Mail_134068_Desc = {
-    Text = "Koruyucu:\n\nBugünün özel bir gün olduğunu hissediyorum. Ama anılarımın hatları hâlâ çok bulanık.\nSadece \"Saya\" adı beni zar zor bu yere bağlıyor.\n\nBu his yalnızlık değil, hüzün de değil—o kadar canlı bir şey değil.\nBu hisse bir isim vermem gerekseydi… muhtemelen \"boşluk\" olurdu.\nHiçbir şey yok, sonsuzca berrak ve şeffaf, dingin anlar.\n\nBir gün, rüzgârla taşınan karahindiba tohumları\nbu dünyanın her köşesine bembeyaz ve sessizce süzülseydi…\nBelki o zaman, sonunda bu dünyanın \"özel\" olduğunu hissedebilirdim.\n\nO zaman, Londinium'u dolduran gri sis, gün batımında yanan kızıl bulutlar ve senin okul meydanından hep başını kaldırıp baktığın gökyüzü—hepsi karahindibalarla örtülür, bembeyaza dönerdi. Bana ait bir renge dönerdi.\n\nYani… eğer bana bir şey vereceksen,\nbir hediye olması gerekmez—sadece bir \"anı\" yeterli olur.\n\nBen, karahindibaların açtığı bu bembeyaz dünyada,\no anın gelmesini sessizce bekliyorum.\n\nBir gün Mythag Meydanı'ndan tekrar gökyüzüne baktığında,\nlütfen görüş alanının kenarından süzülen o beyaz tüyün\nseninle bir zamanlar konuşan benim görüntümle, sadece biraz, örtüşmesine izin ver.\n\nSaya"
+    Text = "Bugün sanki özel bir günmüş gibi hissediyorum. Fakat anılarımın hatları hâlâ çok silik.\nBeni buraya yalnızca \"Saya\" ismi zar zor bağlıyor.\n\nBu his ne yalnızlık ne de hüzün—o kadar canlı bir şey değil. Bir isim vermem gerekirse... muhtemelen \"boşluk\" olurdu.\nHiçbir şey yok. Sonsuz bir berraklık ve şeffaflık. Zamanın huzur dolu akışı.\n\nEğer bir gün rüzgârın taşıdığı karahindiba tohumları bu dünyanın her köşesine bembeyaz ve sessizce süzülürse... o zaman belki de bu dünyanın \"özel\" olduğunu sonunda hissedebilirim.\n\nLondinium'u kaplayan gri sis, gün batımında yanan alev kırmızısı bulutlar, okul meydanından her zaman başını kaldırıp baktığın o gökyüzü... hepsi karahindibalarla kaplanıp bembeyaz kesilse. Bana ait bir renge bürünse.\n\nBu yüzden... bana bir şey verecek olursan, bunun bir hediye olmasına gerek yok. Yalnızca bir \"anı\" bile yeterli olur.\n\nBen, karahindibaların açtığı bu bembeyaz dünyada, öylece, sessizce o anın gelişini bekliyorum.\n\nBir gün meydandan gökyüzüne tekrar baktığında,\nlütfen bakışının kenarından süzülen o beyaz tüy yumağının, seninle bir zamanlar konuşmuş olan suretimle azıcık da olsa örtüşmesine izin ver."
   },
   Mail_134068_Name = {
     Text = "Bir Karahindiba'nın Sözü…"
   },
-  Mail_134068_Sender = {Text = "Shaye"},
+  Mail_134068_Sender = {Text = "Saya"},
   Mail_139809_Desc = {
     Text = "Sevgili Koruyucu:\n        [Unutuş'un Şafağından Önce] oyunumuza gösterdiğiniz destek ve ilgi için teşekkür ederiz. Mythag Üniversitesi'nde Koruyuculara daha iyi bir oyun deneyimi sunabilmek adına, aşağıdaki deneyim anketi formunu doldurmanızı içtenlikle rica ediyoruz. İşbirliğinize olan minnettarlığımızın bir göstergesi olarak, anketi tamamlamanız karşılığında Gümüş × 200 ödülü hazırladık. Bu ödül, anketi tamamladıktan sonra talep edilebilir. Anketin son tarihi 16 Mayıs saat 9:00'dır. Lütfen zamanında doldurmayı unutmayın.\n        <SurveyLink:[Doldurmak için buraya tıklayın]>\n        Her Koruyucu'nun önerilerini titizlikle değerlendireceğiz; geri bildirimleriniz Mythag Üniversitesi'nin her geçen gün daha da iyileşmesine katkı sağlayacaktır!\n        —Gümüş Anahtar yolunuzu aydınlatsın."
   },
@@ -938,7 +931,7 @@ local Text_Mail = readonly({
     Text = "Sevgili \"Dayın\""
   },
   Mail_143935_Desc = {
-    Text = "Sayın Koruyucu:\n\"Önerilen Çeviri\" etkinliği sona erdi. Kalan \"Önerilen Çeviri\", \"Önerilen Çeviri\" ve \"Önerilen Çeviri\" öğeleriniz 1 öğe = \"Altın Gül\" × 40 oranında dönüştürülmüştür. Lütfen kontrol edip toplamayı unutmayın."
+    Text = "Sevgili Koruyucu:\n\"Geçici Metin\" etkinliği Sona Erdi. Koruyucunun elinde bulunan kalan \"Geçici Metin\" eşyaları, eşya başına 40 Altın Gül oranında dönüştürüldü. Lütfen postalarınızı kontrol etmeyi unutmayın."
   },
   Mail_143935_Name = {
     Text = "Geçici Metin Geri Dönüşümü"
@@ -962,24 +955,6 @@ local Text_Mail = readonly({
     Text = "Sahil Özel Kabukları Geri Kazanımı"
   },
   Mail_145468_Sender = {
-    Text = "Mythag Üniversitesi Komitesi"
-  },
-  Mail_146401_Desc = {
-    Text = "Takvimler sıkıcı bir icattır. Hiçbir gün diğerinden farklı değildir; bugün de dahil.\nSenin takvimine göre bugün, doğduğum gün. Her ne kadar \"doğmak\" benim için pek doğru bir kelime olmasa da. Ben kaostan koparılmış bir kıymıktım, sayısız savaşta dövülüp bilenmiş bir bıçak. Beni hiçbir ana rahmi yaratmadı; benimle kılıç çaprazlayan her rakip tarafından şekillendirildim. Ve sen—\nsen onların en önemlisisin.\nSenin türün bu tür günlere değer verir. Ziyafetler, hediyeler, iyi dilekler—bunların hiçbirine ihtiyacım yok.\nSadece bir savaşa ihtiyacım var.\nSon günlerde olağanüstü şeyler başardın. Ama gösterdiklerinin limitinin çok uzağında olduğunu biliyorum.\nBugün alacakaranlıkta, eğitim alanında. Silahını getir; ben bekliyorum olacağım. Kazanmayı ya da kaybetmeyi, yaşamayı ya da ölmeyi unut. Kılıçlarımızın çekinmesiz çarpışması, istediğim tek hediyedir.\nBana @4'ın bir parçasının gerçekte neler yapabileceğini göster.\nBeni şaşırtacağını düşünüyorum, \"rakibim.\""
-  },
-  Mail_146401_Name = {
-    Text = "Tek Beklentim"
-  },
-  Mail_146401_Sender = {
-    Text = "Lotan: Cetarchon"
-  },
-  Mail_146873_Desc = {
-    Text = "Sayın Koruyucu:\n\"Önerilen Çeviri\" etkinliği sona erdi. Kalan \"Önerilen Çeviri\", \"Önerilen Çeviri\" ve \"Önerilen Çeviri\" öğeleriniz 1 öğe = \"Altın Gül\" × 40 oranında dönüştürülmüştür. Lütfen kontrol edip toplamayı unutmayın."
-  },
-  Mail_146873_Name = {
-    Text = "Geçici Metin Geri Dönüşümü"
-  },
-  Mail_146873_Sender = {
     Text = "Mythag Üniversitesi Komitesi"
   },
   Mail_147081_Desc = {
@@ -1097,8 +1072,17 @@ local Text_Mail = readonly({
     Text = "☆☆☆Süper Avantaj Postası☆☆☆"
   },
   Mail_148515_Sender = {Text = "Caraboo"},
+  Mail_148959_Desc = {
+    Text = "Sevgili Koruyucu:\n\"Should Glory Fade\" etkinliği sona erdi. Kalan Kadim Madalyalar, adet başına \"Altın Gül\" × 40 oranında dönüştürüldü. Lütfen ödüllerinizi kontrol etmeyi unutmayın."
+  },
+  Mail_148959_Name = {
+    Text = "Kadim Madalya Dönüşümü"
+  },
+  Mail_148959_Sender = {
+    Text = "Mythag Üniversitesi Komitesi"
+  },
   Mail_149949_Desc = {
-    Text = "Bu mektup, yaşayanların ve ölülerin diyarlarında on bin kez dolaştı. SİLMEYİN!\n\nYedinci ayın on beşinci gecesi, hayalet kapısı ardına kadar açılır, soğuk rüzgar yükselir ve başıboş ruhlar eve döner.\nBen, kadim Panlong İmparatorluğu'nun Hu Şehri'nden ███ — Yizhi Yè, kâğıt put ve ölülere yakılan adak kâğıtları katlayan Zhizha ustası, hizmetinizdeyim!\n\nZhongyuan Hayalet Festivali'nin buyruğuyla, ruh çağırma tılsım yazısını taşıyarak, bu gece sizi lanetliyorum. Bu kelimelere gözlerini diken her kim olursa olsun: ruhunuz deftere kaydedilecek, adınız çoktan kütüğe yazılmış bulunmaktadır.\n\nEğer gece yarısına döndüğünde, Zi Saati gelmeden önce yaşayanlar dünyasından elli ruha iletilmezse, kesinlikle —\n\n...belgeleriniz kaydedilmeden bir an önce bozulacak...\n...boba çayınızda sonsuza dek üç inci eksik olacak...\n...Gümüş Çekirdek İletişimciniz sonsuza dek %1 pilde takılı kalacak — ne kadar şarj ederseniz edin, hiçbir zaman dolmayacak...\n\nUslu bir çocuk olun ve söyleneni yapın: lanet kendiliğinden çözülecek, tılsım kendiliğinden küle dönecek, hiçbir intikam ruhu peşinizi bırakmayacak ve hayat lambanız sonsuza dek yanmaya devam edecek.\n\nHEMEN ŞİMDİ İLETİN!!"
+    Text = "Bu mektup, yaşayanların ve ölülerin diyarlarında on bin kez dolaştı. SİLMEYİN!\n\nYedinci ayın on beşinci gecesi, hayalet kapısı ardına kadar açılır, soğuk rüzgar yükselir ve başıboş ruhlar eve döner.\nBen, kadim Panlong İmparatorluğu'nun Hu Şehri'nden ███ — Yizhi Yè, Zhizha ustası, ölüler için kağıt suretleri katlayan ve adaklarını yakan bir zanaatkâr, emrinizdeyim!\n\nZhongyuan Hayalet Festivali'nin fermanıyla, ruh çağırma tılsım yazısını taşıyarak, bu gece size bu laneti bırakıyorum. Bu kelimelere gözlerini diken her kim olursa olsun: ruhunuz kayıt defterine işlenecek, adınız çoktan deftere mürekkeple yazılmış durumda.\n\nVe eğer Zi Saati'nden, gecenin yarısına dönüşmeden önce, yaşayanlar dünyasından elli ruha iletilmezse, kesinlikle —\n\n...belgeleriniz kaydedilmeden bir an önce bozulacak...\n...boba çayınızda sonsuza dek üç inci eksik olacak...\n...Gümüş Çekirdek İletişimciniz ebediyen %1 pilde takılı kalacak — ne kadar şarj ederseniz edin, hiçbir zaman dolmayacak...\n\nUslu bir çocuk ol ve söyleneni yap: lanetin kendisi çözülecek, tılsım kendiliğinden küle dönecek, hiçbir intikam ruhu peşine takılmayacak ve hayat lamban yanmaya devam edecek.\n\nİLET!! HEMEN!!!"
   },
   Mail_149949_Name = {
     Text = "BU MEKTUBU SİL VE SEN DE..."
@@ -1113,8 +1097,90 @@ local Text_Mail = readonly({
   Mail_149985_Sender = {
     Text = "Köken: Ogier"
   },
+  Mail_151333_Desc = {
+    Text = "Sevgili Koruyucu:\nLoş \"Büyük Balkabağı'nın Çağrısı: Tekrar\" etkinliği sona erdi. Kalan çekiliş eşyaları olan \"Ürkütücü Balkabağı Şekeri\", eşya başına \"Hediye Gümüş Asıl × 60\" oranında dönüştürülecek. Lütfen ödüllerinizi kontrol edin, Koruyucu."
+  },
+  Mail_151333_Name = {
+    Text = "Tuhaf Balkabağı Şekeri İyileşmesi"
+  },
+  Mail_151333_Sender = {
+    Text = "Mythag Üniversitesi Komitesi"
+  },
+  Mail_151486_Desc = {
+    Text = "Sevgili Koruyucu:\n\"Uçurum Kurbanı·Tekrar\" etkinliği sona erdi. Kalan \"Adak Sunucunun Gözyaşları\", \"Adak Sunucunun Kanı\" ve \"Adak Sunucunun İliği\", her bir parça için \"Gül Senedi* 40\" oranıyla dönüştürülecek. Lütfen ödüllerini kontrol etmeyi unutma."
+  },
+  Mail_151486_Name = {
+    Text = "Uçurum Kurbanı Parası Dönüştürüldü"
+  },
+  Mail_151486_Sender = {
+    Text = "Mythag Üniversitesi Komitesi"
+  },
+  Mail_151908_Desc = {
+    Text = "Sayın Koruyucu:\n\"Ve Sonra Hiçbiri Kalmadı\" etkinliği sona erdi. Koruyucunun elinde kalan \"Kara Kurbağa Kralı Jetonu\", \"Solgun Kurbağa Kralı Jetonu\" ve \"Kurbağa Güzeli Jetonu\", her bir jeton için \"Altın Gül\" × 40 oranında dönüştürülmüştür. Koruyucu lütfen teslim almayı unutmasın."
+  },
+  Mail_151908_Name = {
+    Text = "Kurbağa Jetonu Geri Kazanımı"
+  },
+  Mail_151908_Sender = {
+    Text = "Mythag Üniversitesi Komitesi"
+  },
+  Mail_152217_Desc = {
+    Text = "En sevgili Küçük Yasemin'im,\nDolunay yine çıkageldi. Memleketimde yılın başka hiçbir dolunayı buna benzemez.\nPanlong İmparatorluğu halkı, ayın bu gece en dolgun hâlinde olduğuna inanır. Ne kadar uzağa gitmiş olurlarsa olsunlar, ailelerine dönmek için o uzun yolculuğa çıkarlar.\nBir zamanlar gerçekten büyüleyici bir diyardı. Rüzgârı, yağmuru, göğün her bir alametini dinlerlerdi. Her şeyin bir ruhu olduğuna inanırlardı. Masallarında açan bir şakayık, ölümsüzleşmiş kadim bir resim, on binlerce yıl yaşamış bir yılan; yerle gök arasındaki uçsuz bucaksız mesafeleri aşıp gelir ve onlara aşk sözcükleri fısıldardı.\nPanlong halkı, sevdiklerinin hiçbir yerde bulunamayacağını asla kabullenmezdi. Yukarıda gökleri, aşağıda yeraltı dünyasını ararlardı; ölümsüzlüğün veya yeniden doğuşun peşine düşerlerdi; kelebeklere, bir çift mandarin ördeğine ya da birbirinin kucağına doğru yavaşça büyüyen ağaçlara dönüşürlerdi—sonsuza dek birlikte kalabilmek için her şeyi yaparlardı.\nGeçmişte böylesi bir özlemi hiç anlayamazdım—<Italic:Ay ne kadar da parlak... oysa en dolgun hâlindeyken bile küçülmek zorunda.>\nAyın en güzel yanı, en dolgun hâlindeyken zaten küçülmenin eşiğinde olmasıdır. Ayrılık olmasaydı kavuşmanın sevinci de olmazdı. Birlikte geçirilen o kısacık anları bu kadar tatlı kılan şey, ayrılığın o uzun acısıdır.\nYeni âşıklar ya da eskiler—insanların hepsi eninde sonunda can sıkıcı derecede birbirine benziyor.\nAcı olmasaydı aşkı değerli kılan ne olurdu ki?\nYine de şu an dilediğim şey... <Italic:Ay ne kadar da parlak... tıpkı geçen yıl bu zamanlar parıldadığı gibi.>\nÂşıklar, aile, en kıymetli dostlar—Panlong İmparatorluğu'nda sevdiklerimizden hayattan hayata, sonsuza dek asla ayrılmamakta ısrar ederiz. Biz sadece böyleyiz işte.\nİşte bu yüzden sana bu dileği yazmak için kalemi elime aldım. Tam olarak ne dilediğime gelince...\nHee...\nKüçük Yasemin, sen her zaman hepsinin en zekisiydin. Satır aralarını okuyabilirsin, değil mi?\nAma tasalanma. Doğu'nun sayısız tanrısını ve Buda'sını ya da Batı'da her ne kurtarıcınız varsa onu rahatsız etmeye gerek yok. Bu hayatta ve gelecek her hayatta Küçük Yasemin'imle asla ayrılmamamızı bizzat kendim sağlayacağım.\nNot:\nBu yabancı diyarlardaki hamur işlerinin tadı hep biraz tuhaf. Bu gece Rüyasız Diyar'da Küçük Yasemin'ime biraz daha... ilginç ikramlar getireceğim.\n\"Qian Shan\""
+  },
+  Mail_152217_Name = {
+    Text = "Bu Güzel Bayram Vesilesiyle"
+  },
+  Mail_152217_Sender = {
+    Text = "\"Qian Shan\""
+  },
+  Mail_152221_Desc = {
+    Text = "Şeker şeker şeker şeker şeker!\nBlup~ Bugün Azizler Günü! Şekerler! Aurita'ya ver!\nŞeker vermezsen şamata kopar~ Blup blup~\nÇabuk çabuk, bütün tatlıları Aurita'ya ver~\nYoksa Aurita durmadan yanında baloncuk çıkarır: Blup blup blup blup—\nLütfen lütfen lütfen lütfeeeen~"
+  },
+  Mail_152221_Name = {
+    Text = "Şeker vermezsen... şey..."
+  },
+  Mail_152221_Sender = {Text = "Aurita"},
+  Mail_152222_Desc = {
+    Text = "Bugün Gündönümü Geçidi.\nBiliyorum, bu günde siz ölümlüler hep ailelerinizle bir araya toplanır, ocağı yakar, sıcak çorbayı ve tatlıları paylaşırsınız.\nNe kadar da iç ısıtan bir manzara! Neredeyse duygulanacaktım...\nNe yazık ki önceki kocalarımın hepsi talihsizce can verdiğinden, böylesi bir sıcaklığı tatmak benim için biraz meşakkatli.\nBu nedenle, sana resmi bir Davetiye çıkarıyor ve Gündönümü Geçidi'ni benimle birlikte geçirmek üzere seni kaleme çağırıyorum.\nBenim davetime icabet ettiğin için diğer arkadaşlarını ihmal edeceğini düşünüyorsan... Sakın telaşlanma! Çoktan Ramona, William ve diğerlerini de buraya \"davet ettirdim\"; şu an ziyafet salonuna gayet güzel yerleştirildiler bile.\nKendilerinin bundan memnun olup olmadığına gelince... Hah, önemsiz bir ayrıntı, kurcalamaya değmez.\nŞarap ısıtıldı, leziz yemekler hazır; ziyafetin başlamasına kırk beş dakika kaldı.\nKırk dört dakika.\nGeç kalmak pek kaba bir davranış olur."
+  },
+  Mail_152222_Name = {
+    Text = "Gizemli Bir Davetiye..."
+  },
+  Mail_152222_Sender = {Text = "Wanda"},
+  Mail_152323_Desc = {
+    Text = "Takvimler can sıkıcı bir icat. Hiçbir günün diğerinden farkı yok—bugün de dahil.\nSenin takvimine göre bugün doğduğum gün. Gerçi benim için \"doğmak\" pek doğru bir kelime sayılmaz. Ben kaostan koparılmış bir parçayım, sayısız savaşta dövülmüş ve bilenmiş bir kılıcım. Beni hiçbir rahim var etmedi; kılıç tokuşturduğum her rakip beni şekillendirdi. Ve sen—\nsen onların içinde en hayati olanısın.\nSenin türün böyle günlere değer verir. Ziyafetler, hediyeler, iyi dilekler—hiçbirine ihtiyacım yok.\nBenim yalnızca bir savaşa ihtiyacım var.\nGeçtiğimiz günlerde kayda değer işler başardın. Fakat sergilediklerinin sınırından çok uzak olduğunu biliyorum.\nBugün alacakaranlıkta, talim alanına gel. Silahını da getir; bekliyor olacağım. Kazanmayı ya da kaybetmeyi, yaşamayı ya da ölmeyi unut. Kılıçlarımızın sakınmasızca çarpışması, arzuladığım tek hediye.\nBana bir @4 parçasının gerçekte nelere kadir olduğunu göster.\nBeni şaşırtacağını düşünüyorum, \"rakibim\"."
+  },
+  Mail_152323_Name = {
+    Text = "Tek Beklentim"
+  },
+  Mail_152323_Sender = {Text = "Vivian"},
+  Mail_152324_Desc = {
+    Text = "Koruyucu:\n\nÇok ama çok uzun zaman önce, her yıl bu günde düklüğün dört bir yanında kutlamalar yapılır, prensesin bayramı neşeyle kutlanırdı. Henüz bir çocukken, upuzun bir festival arabasının tepesinde oturur, tebaanın tezahüratlarını dinlerdim. O sözler bana duyulan coşkulu bir sevgi ve abartılı övgülerle doluydu; pek çoğu henüz küçük bir çocuk olan bana hiç uymuyordu.\nO zamanlar bunlardan yorulurdum bile; bu abartılı iltifatları karşılamaktan, tüm düklüğün bir prensesten beklentilerini yerine getirmeye çalışmaktan tükenmiştim.\nŞimdi düşününce, o zamanlar ne kadar da kibirliymişim; bu sebepsiz sevginin benden asla ayrılamayacak doğal bir hak olduğunu sanıyordum.\nTa ki Cadı Prenses'in Lanet söylentileri tüm düklüğe yayılana kadar... Sevgi yerini Korku'ya, övgüler ise lanetlere bıraktı; ardından savaş ve ölüm düklüğü yakıp kül etti.\nİşte o zaman anladım ki bunlar doğuştan hak ettiğim şeyler değilmiş; insanların henüz tükenmemiş iyi niyetinden kaynaklanıyormuş.\nBu yüzden Mythag'deki herkesin hafızamdaki o anları taklit ederek benim için hazırladığı doğum günü seremonisi de bu iyi niyetin bir göstergesi olsa gerek.\nEğer mümkünse, bu iyi niyet yürüyüşüne sizin de katılmanızı dilerim. Çünkü böyle bir anlık Haz ile dolup taşan vakitler, bir kez kaçırıldı mı bir daha geri gelmez.\n\nVivian"
+  },
+  Mail_152324_Name = {
+    Text = "Geçit Töreni…"
+  },
+  Mail_152324_Sender = {Text = "Vivian"},
+  Mail_153045_Desc = {
+    Text = "Sevgili Koruyucu:\n\"Tuvalin Karanlık Yüzü: Tekrar\" etkinliği sona erdi. Kalan \"Hakikat Boyası\", \"Rüya Boyası\" ve \"Delilik Boyası\", eşya başına \"Altın Gül* 40\" oranında dönüştürülecektir. Lütfen ödüllerinizi kontrol etmeyi unutmayın."
+  },
+  Mail_153045_Name = {
+    Text = "Boya Geri Kazanımı"
+  },
+  Mail_153045_Sender = {
+    Text = "Mythag Üniversitesi Komitesi"
+  },
+  Mail_153913_Desc = {
+    Text = "Sevgili Koruyucu:\n\"Geçici Metin\" etkinliği Sona Erdi. Koruyucunun elinde bulunan kalan \"Geçici Metin\" eşyaları, eşya başına 40 Altın Gül oranında dönüştürüldü. Lütfen postalarınızı kontrol etmeyi unutmayın."
+  },
+  Mail_153913_Name = {
+    Text = "Geçici Metin Geri Dönüşümü"
+  },
+  Mail_153913_Sender = {
+    Text = "Mythag Üniversitesi Komitesi"
+  },
   Mail_18019_Desc = {
-    Text = "Sayın Koruyucu,\nSistem, mevcut hesapta bir iade işlemi tespit etmiştir. Yapım ekibi, {s1} tarihinde iade siparişinize karşılık gelen sanal para birimini hesabınızdan düşmüştür. Kesinti sonrasında bakiye negatif bir değer gösteriyorsa, normal kullanım için bakiyenin pozitif bir tutara geri getirilmesi gerekmektedir.\nHerhangi bir sorunuz varsa lütfen müşteri hizmetleriyle iletişime geçin."
+    Text = "Sevgili Koruyucu,\nSistem mevcut hesapta bir iade işlemi tespit etti. Yapım ekibi {s1} tarihindeki iade siparişinize karşılık gelen sanal para birimini kesti. Kesinti sonrasında bakiye eksi bir değer gösterirse, normal kullanıma devam etmeden önce pozitif bir miktara geri getirilmelidir.\nHerhangi bir sorunuz varsa lütfen müşteri hizmetleriyle iletişime geçin."
   },
   Mail_18019_Name = {
     Text = "İade İşleme Bildirimi"
@@ -1240,7 +1306,7 @@ local Text_Mail = readonly({
   },
   Mail_21460_Sender = {Text = "Nergis"},
   Mail_21461_Desc = {
-    Text = "Ailemden alındığımda, üvey annem... Vali'nin karısı, doğum bilgilerimin yazılı olduğu çömlek parçasını paramparça etti ve bir Tireli olarak geçmişimi yok etti. Doğal olarak, gerçek doğum günümden bahsetmeye artık değmez.\nRye'da ayrıldıktan sonra düşündüm... Esaretten kaçıp intikamıma başladığım geceyi \"doğum günüm\" olarak kabul etsem, ne dersin?\nBir yaş daha büyümeyi anmaya artık gerek olmasa da, zamanın akışını hatırlatmak için fena bir fikir değil gibi görünüyor."
+    Text = "Ailemden koparıldığımda, evlatlık annem... Valinin karısı, doğum bilgilerimin kazındığı çömlek parçasını paramparça ederek bir Tyrian olarak geçmişimi yerle bir etti. Haliyle, gerçek doğum günüm artık anılmaya değer değil.\nÇavdar'da yollarımızı ayırdıktan sonra düşündüm de... Tutsaklıktan kaçtığım ve intikamıma başladığım geceyi \"doğum günüm\" saysam ne dersin?\nArtık bir yaş daha büyümeyi kutlamaya gerek kalmasa da zamanın akışını hatırlatması açısından fena görünmüyor."
   },
   Mail_21461_Name = {
     Text = "Doğuş Günü"
@@ -1436,7 +1502,7 @@ local Text_Mail = readonly({
   },
   Mail_24878_Sender = {Text = "Zambak"},
   Mail_25147_Desc = {
-    Text = "Sevgili Koruyucu,\n       V1.1.0 güncellemesinde, Hayali Dalış haftalık puan ödülleri yeni \"Haftalık Deneme\" ile değiştirilmiştir. Adaleti sağlamak için, \"Hayali Dalış\"ı açmış olup tüm haftalık puan ödüllerini almamış ve 15 Ocak 05:00 öncesinde giriş yapmış olanlara, alınmamış haftalık puan ödülleriyle tazminat vereceğiz. Lütfen kontrol edin."
+    Text = "Sevgili Koruyucu,\nV1.1.0 güncellemesinde, Hayali Dalış haftalık puan ödülleri yeni \"Haftalık Deneme\" ile değiştirilmiştir. Hakkaniyeti sağlamak adına, \"Hayali Dalış\" kilidini açmış ancak tüm haftalık puan ödüllerini talep etmemiş ve 15 Ocak saat 05:00'ten önce giriş yapmış olanlara, talep edilmemiş haftalık puan ödülleri telafi olarak verilecektir. Lütfen kontrol edin."
   },
   Mail_25147_Name = {
     Text = "V1.1.0 Hayali Dalış Haftalık Puan Ödülü Telafisi"
@@ -1445,7 +1511,7 @@ local Text_Mail = readonly({
     Text = "Mythag İşleri Ofisi"
   },
   Mail_25148_Desc = {
-    Text = "Sevgili Koruyucu,\n       V1.1.0 güncellemesinde, Traphase (beta) için olan \"Haftalık Ödül\" kaldırılmış ve yerine, Hayali Dalış'ın \"Haftalık Deneme\"siyle aynı ilerleme ve ödülleri paylaşan \"Haftalık Deneme\" getirilmiştir. Adalet gereği, \"Traphase (beta)\"yı zaten açmış olup bu haftanın \"Haftalık Ödül\"ünü tamamlamamış veya almamış ve 15 Ocak 05:00 (UTC+8) öncesinde oyuna giriş yapmış Koruyuculara 1.000 D-Mücevher ile tazminat vereceğiz. Lütfen ödüllerinizi kontrol edin."
+    Text = "Sevgili Koruyucu,\nV1.1.0 güncellemesinde Traphase (beta) için \"Haftalık Ödül\" kaldırılmış ve yerine Hayali Dalış'ın \"Haftalık Deneme\"si ile aynı ilerlemeyi ve ödülleri paylaşan \"Haftalık Deneme\" getirilmiştir. Hakkaniyet gereği, \"Traphase (beta)\" kilidini açmış ancak bu haftanın \"Haftalık Ödül\"ünü tamamlamamış veya talep etmemiş olup 15 Ocak saat 05:00'ten (UTC+8) önce oyuna giriş yapan Koruyuculara 1.000 D-Mücevher telafi ödülü verilecektir. Lütfen ödüllerinizi kontrol edin."
   },
   Mail_25148_Name = {
     Text = "Sürüm 1.1.0 Traphase Haftalık Ödül Telafisi"
@@ -1557,7 +1623,7 @@ local Text_Mail = readonly({
     Text = "Mythag İşleri Ofisi"
   },
   Mail_36865_Desc = {
-    Text = "Sevgili Koruyucu,\n       V1.2.4 güncellemesinde, \"Hayali Dalış\" Haftalık Deneme ödüllerini ayarladık ve artık ödüller arasında \"D-Mücevher\", \"Taklit Kristali\" ve \"Rose Scrip\" yer almayacak. Adaleti korumak için, güncellemeden önce \"Hayali Dalış\"ı açmış olup bu haftaki deneme ödüllerini tam olarak almamış Koruyuculara, orijinal alınmamış \"D-Mücevher\", \"Taklit Kristali\" ve \"Rose Scrip\" ile tazminat vereceğiz. Bu tazminat, 11 Mart 05:00 öncesinde giriş yapanlar için geçerli olacaktır. Lütfen ödüllerinizi kontrol edin."
+    Text = "Sevgili Koruyucu,\nV1.2.4 güncellemesinde, \"Hayali Dalış\" Haftalık Deneme ödüllerinde ayarlamaya gidilmiştir ve artık ödül olarak \"D-Mücevher\", \"Mimetik Kristal\" ve \"Altın Gül\" verilmeyecektir. Hakkaniyeti korumak adına, güncellemeden önce \"Hayali Dalış\" kilidini açmış ancak bu haftanın deneme ödüllerini tamamen almamış Koruyuculara, başlangıçtaki talep edilmemiş \"D-Mücevher\", \"Mimetik Kristal\" ve \"Altın Gül\" telafi olarak verilecektir. Bu telafi, 11 Mart saat 05:00'ten önce giriş yapanlar için geçerli olacaktır. Lütfen ödüllerinizi kontrol edin."
   },
   Mail_36865_Name = {
     Text = "V1.2.4 Haftalık Deneme Ödülü Ayarlama Telafisi"
@@ -1566,7 +1632,7 @@ local Text_Mail = readonly({
     Text = "Mythag İşleri Ofisi"
   },
   Mail_36866_Desc = {
-    Text = "Sevgili Muhafız,\n       V1.2.4 güncellemesinde, “Psyche Deepdive” aşamaları “Kan ve Kum”, “Bükülmüş Çekirdek” ve “Şövalyenin Dileği”nin Normal modda tamamlanmasıyla yeni Çete’ler açılır: “Kükreyen Kan ve Kum”, “Gelgeç Ebediyet” ve “Son Yemin”. Güncellemeden önce bu bölümleri Normal modda tamamlamış olan Muhafızlara, karşılık gelen Çete’ler telafi olarak verilecektir. Lütfen ödüllerinizi kontrol edin."
+    Text = "Sevgili Koruyucu,\nV1.2.4 güncellemesinde, \"Gezinti\" aşamaları \"Kan ve Kum\", \"Bükülmüş Çekirdek\" ve \"Şövalyenin Dileği\"ni Normal modda tamamlamak yeni Müfrezelerin kilidini açar: \"Kükreyen Kan ve Kum\", \"Kısa Süren Sonsuzluk\" ve \"Son Yemin\". Güncellemeden önce bu bölümleri Normal modda tamamlamış olan Koruyuculara ilgili Müfrezeler telafi olarak verilecektir. Lütfen ödüllerinizi kontrol edin."
   },
   Mail_36866_Name = {
     Text = "Sürüm 1.2.4 Psyche Derin Dalış Çetesi Yeniden Dağıtımı"
@@ -1593,7 +1659,7 @@ local Text_Mail = readonly({
     Text = "Mythag Üniversitesi Komitesi"
   },
   Mail_39293_Desc = {
-    Text = "Sevgili Muhafız,\n       V1.2.7 güncellemesinde, “Psyche Deepdive” aşamaları “Şarkı Gibi Yontma”, “Solgun Torun” ve “Bir Adım Uzakta”nın Normal modda tamamlanmasıyla yeni Çete’ler açılır: “Kemik Eritici Kucaklayış”, “Göl Kıyısı Bakışı” ve “Geçmişe Bakış Kapısı”. Güncellemeden önce bu bölümleri Normal modda tamamlamış olan Muhafızlara, karşılık gelen Çete’ler telafi olarak verilecektir. Lütfen ödüllerinizi kontrol edin."
+    Text = "Sevgili Koruyucu,\nV1.2.7 güncellemesinde, Gezinti aşamaları \"Melodik Yontu\", \"Solgun Torun\" ve \"Bir Adım Kaldı\"yı Normal modda tamamlamak yeni Müfrezelerin kilidini açar: \"Kemik Eritici Kucaklayış\", \"Göl Kıyısı Bakışı\" ve \"Geçmişe Bakış Kapısı\". Güncellemeden önce bu bölümleri Normal modda tamamlamış olan Koruyuculara ilgili Müfrezeler telafi olarak verilecektir. Lütfen ödüllerinizi kontrol edin."
   },
   Mail_39293_Name = {
     Text = "Sürüm 1.2.7 Psyche Derin Dalış Çetesi Yeniden Dağıtımı"
@@ -1652,7 +1718,7 @@ local Text_Mail = readonly({
     Text = "Mythag Üniversitesi Komitesi"
   },
   Mail_44831_Desc = {
-    Text = "Sevgili Muhafız,\n       V1.3.0 güncellemesinde, Özel Görev Kayıtları \"Yağmur Kasabasının Hayaleti\", \"Güle Övgü\" ve \"Hikâyelerin Büyüsü\" nün Normal modda tamamlanmasıyla yeni Çete’ler açılır: \"Gri Sisin Ardındaki Gerçek\", \"Güllerin Zaferi\" ve \"Yaz Ortası Düşü\". Güncellemeden önce bu bölümleri Normal modda tamamlamış olan Muhafızlara, karşılık gelen Çete’ler telafi olarak verilecektir. Lütfen ödüllerinizi kontrol edin."
+    Text = "Sevgili Koruyucu,\nV1.3.0 güncellemesinde, Özel Harekat aşamaları \"Yağmurlu Kasabanın Hayaleti\", \"Güle Haraç\" ve \"Hikayelerin Büyüsü\"nü Normal modda tamamlamak yeni Müfrezelerin kilidini açar: \"Gri Sisin Ardındaki Gerçek\", \"Gülün Zaferi\" ve \"Yaz Ortası Düşü\". Güncellemeden önce bu bölümleri Normal modda tamamlamış olan Koruyuculara ilgili Müfrezeler telafi olarak verilecektir. Lütfen ödüllerinizi kontrol edin."
   },
   Mail_44831_Name = {
     Text = "V1.3.0 Özel Görev Kayıtları Müfrezesi Yeniden Dağıtımı"
@@ -1677,7 +1743,7 @@ local Text_Mail = readonly({
   },
   Mail_44837_Sender = {Text = "Salvador"},
   Mail_44843_Desc = {
-    Text = "Sevgili Muhafız,\n  V1.3.0 güncellemesinde, “Hayali Dalış” ve “Traphase (beta)”da iki kat Muhafız TP’si sağlayan “Temel Konular” ayrıcalığını kaldırdık. Özür olarak, mevcut “Temel Konular”ı satın almış olanlara, bu dönemin Müfredatı sona erene dek günlük 240 Muhafız TP’si telafisi sağlayacağız. Lütfen ödüllerinizi kontrol edin."
+    Text = "Sevgili Koruyucu,\n V1.3.0 güncellemesinde, \"Hayali Dalış\" ve \"Traphase (beta)\" modlarında çift Koruyucu Deneyimi kazandıran \"Premium Konular\" ayrıcalığını kaldırdık. Özür olarak, mevcut \"Premium Konular\"ı satın almış olanlara bu dönemin Ders Kaydı sonuna kadar günlük 240 Koruyucu Deneyimi tazminatı sağlayacağız. Lütfen ödüllerinizi kontrol edin."
   },
   Mail_44843_Name = {
     Text = "V1.3.0 Üst Düzey Konu Ödülleri Yeniden Dağıtımı"
@@ -2126,7 +2192,7 @@ local Text_Mail = readonly({
     Text = "Helot: catena"
   },
   Mail_68909_Desc = {
-    Text = "Koruyucu,\n\nBelki daha önce sana suyu ne kadar sevdiğimi söylemişimdir; gürültülü insan dünyasıyla kıyaslandığında, su altı dünyası çok dingin ve huzurlu hissettiriyor.\nDeniz yosunları ve mercanlar arasında süzüldüm, hatta balık sürüleriyle sohbet ettim. Yüzeyden derinlere indikçe renkler koyulaşıyor. Akıntılarla hafifçe sallanırken gökyüzüne baktığında, süzülen ışık huzmelerinin oluşturduğu rüya gibi bir mozaik beliriyor— kalbimde en güzel manzara bu.\nBiliyor muydun? Bazı deniz canlıları insanların yüzlerini hatırlayabiliyor. Geri döndüğünde, bu \"arkadaşlar\" heyecanla yanına yüzüp seni selamlamaya geliyor— tıpkı tanıdığım o zeki küçük ahtapot ya da o nazik sarı balık gibi.\nBu doğum günümde kendimi yine su altı dünyasını özlerken buldum. Benimle birlikte dalışa katılmak ister misin acaba. Bu huzurlu yeri ve harika arkadaşlarımı seninle paylaşmayı gerçekten çok istiyorum.\n\nNymphaea"
+    Text = "Koruyucu,\n\nSuyu ne kadar sevdiğimi sana daha önce söylemiş olabilirim; gürültülü insan dünyasıyla kıyaslandığında su altı diyarı öyle dingin ve huzurlu hissettiriyor ki.\nYosunların ve mercanların arasında süzüldüm, hatta balık sürüleriyle sohbet ettim. Yüzeyden derinlere indikçe renkler koyulaşıyor. Akıntılarla nazikçe sallanıp gökyüzüne doğru baktığımda, benek benek süzülen ışık rüya gibi bir mozaik oluşturuyor; kalbimdeki en güzel manzara bu.\nBiliyor muydun? Bazı deniz canlıları insanların yüzlerini hatırlayabilir. Geri döndüğünde bu \"dostlar\" seni selamlamak için hevesle yanına yüzer; tıpkı tanıdığım o akıllı küçük ahtapot ya da o uysal sarı balık gibi.\nBu doğum günümde su altı dünyasını yine özlüyorum. Benimle birlikte bir dalışa katılmak ister misin acaba? Bu huzurlu yeri ve harika dostlarımı seninle paylaşmayı gerçekten çok isterim.\n\nNymphaea"
   },
   Mail_68909_Name = {
     Text = "Sualtı Dünyası..."
@@ -2184,7 +2250,7 @@ local Text_Mail = readonly({
     Text = "Doll: Cehennem"
   },
   Mail_68917_Desc = {
-    Text = "Koruyucu,\n\nSon zamanlarda Londinium'un üst tabakası arasında kendi tasarım eskizlerini çizip özel mücevher sipariş etme modası başladı.\nSanat uzmanı olduğunu iddia eden bu kişiler, taşlarının büyüklüğüyle övündükten sonra şimdi de tasarım eskizlerinin inceliğini kıyaslamaya başladılar—ünlü ressamları gizlice tuttukları gerçeğinin, kulaklarının dibinde çan çalmak kadar aşikâr olduğunun farkında bile değiller.\nBu moda sayesinde benim doğum günü hediye listem de epeyce gösterişli mücevher ve taşla zenginleşti. Aralarında henüz uygun bir yüzük montürü bulunmayan güzel bir güvercin kanı yakutu da var.\nO sıkıcı yaşlı adamlara başvurmak yerine, neden şövalyemden bana hediye olarak içten bir tasarım çizmesini istemeyeyim ki? Ne dersin?\nÇalışmanı sabırsızlıkla bekliyorum; zevkinin mükemmel olduğuna eminim.\n\nSorel"
+    Text = "Koruyucu,\n\nSon zamanlarda Londinium'un üst tabakası arasında kendi tasarım eskizlerini hazırlayıp özel mücevherler sipariş etme modası baş gösterdi.\nKendini sanat uzmanı ilan eden bu kişiler, değerli taşlarının büyüklüğüyle övündükten sonra şimdi de tasarım eskizlerinin inceliğini karşılaştırmaya başladılar; gizlice ünlü ressamlar tuttuklarının, yanı başlarında çan çalmak kadar bariz olduğunun farkında bile değiller.\nBu akım sayesinde doğum günü hediyesi listem de bir hayli gösterişli mücevher ve değerli taşla zenginleşti. Bunların arasında, şu an için uyumlu bir yüzük yuvası olmayan kaliteli bir güvercin kanı yakut da var.\nO can sıkıcı yaşlı adamların peşine düşmektense, şövalyemden bana hediye olarak içten bir tasarım çizmesini istemek neden olmasın? Ne dersin?\nÇalışmanı dört gözle bekliyorum; zevkinin mükemmel olduğuna inancım tam.\n\nSorel"
   },
   Mail_68917_Name = {
     Text = "Mücevher Tasarlamak..."
@@ -2231,7 +2297,7 @@ local Text_Mail = readonly({
   Mail_68923_Name = {Text = "Komut..."},
   Mail_68923_Sender = {Text = "Wanda"},
   Mail_68924_Desc = {
-    Text = "<Del:Batı-Acemi><Del:Koruyucu> Koruyucu,\nAslında böyle duygusal şeyler yazmayı planlamıyordum, ama Aigis bir anma önemi olduğunu söyleyip durdu ve bu mektubu sana yazmam için ısrar etti.\nAigis'in hatırına isteksizce birkaç şey söyleyeyim. Şey, buraya geleli bir yıl oldu. Genel olarak okulun barınma ve yemek imkânlarından memnunum, ama yurttaki çarşaflar gerçekten çok kaygan, uyumaya alışmakta zorlanıyorum. Sence de sadece kaba pamuklu çarşaflar rahat uyumak için uygun değil mi?\nKusur bulmam gerekirse, yemekhanenin mutfağı fazla sağlıklı. Yedikten sonra doymuş hissetsem de, ağzımda her zaman bir tat eksikliği hissediyorum, sokak yemekleriyle kıyaslanamaz bile!\nBu yüzden bu yılki doğum günü partisi için o şefleri rahatsız etmeyi planlamıyorum. Bırakın bu gurme, herkesi Doğu Bölgesi'nin gizemli sokaklarına götürsün ve Brown ile benim şiddetle tavsiye ettiğimiz küçük tezgâhları tatmaya çıkaralım. Sokak lezzetleri tarafından anında büyüleneceğinizi garanti ederim!\nTabii ki bugünkü tüm masrafları Batı Bölgesi'nin Adamı karşılayacak. Umut sakıncası yoktur?\n\nArkadaşların,\nJenkin ve Brown"
+    Text = "<Del:Batı-Acemi>Koruyucu,\nAslında böyle duygusal şeyler yazmayı planlamıyordum, ama Aigis bir anma önemi olduğunu söyleyip durdu ve bu mektubu sana yazmam için ısrar etti.\nAigis'in hatırına isteksizce birkaç şey söyleyeyim. Şey, buraya geleli bir yıl oldu. Genel olarak okulun barınma ve yemek imkânlarından memnunum, ama yurttaki çarşaflar gerçekten çok kaygan, uyumaya alışmakta zorlanıyorum. Sence de sadece kaba pamuklu çarşaflar rahat uyumak için uygun değil mi?\nKusur bulmam gerekirse, yemekhanenin mutfağı fazla sağlıklı. Yedikten sonra doymuş hissetsem de, ağzımda her zaman bir tat eksikliği hissediyorum, sokak yemekleriyle kıyaslanamaz bile!\nBu yüzden bu yılki doğum günü partisi için o şefleri rahatsız etmeyi planlamıyorum. Bırakın bu gurme, herkesi Doğu Bölgesi'nin gizemli sokaklarına götürsün ve Brown ile benim şiddetle tavsiye ettiğimiz küçük tezgâhları tatmaya çıkaralım. Sokak lezzetleri tarafından anında büyüleneceğinizi garanti ederim!\nTabii ki bugünkü tüm masrafları Batı Bölgesi'nin Adamı karşılayacak. Umut sakıncası yoktur?\n\nArkadaşların,\nJenkin ve Brown"
   },
   Mail_68924_Name = {
     Text = "Sokak Lezzetleri..."
@@ -2292,7 +2358,7 @@ local Text_Mail = readonly({
   },
   Mail_68932_Sender = {Text = "Sanga"},
   Mail_68933_Desc = {
-    Text = "Bu mektup sizi iyi bulur umuduyla.\n\nUzun uzun düşündükten sonra, bu Unutuş dünyasında bu mektubu yazıyorum. Uzun zamandır doğum günümü neredeyse unutmuştum; böyle bir dünyada kutlamanın doğal olarak hiçbir anlamı yok.\nAma sizinle tanıştığımdan beri giderek daha açgözlü oldum. Gün geçtikçe, bir zamanlar katlandığım yalnızlık bile dayanılmaz hale geldi.\nBöyle zamanlarda, kalbimde tuhaf bir duygu beliriyor—o dünyadaki \"ben\"e karşı bir kıskançlık hissi, belki de fark edilmez bir haset iziyle. Görüyorsunuz, akılcılığıyla övünen benim gibi biri bile böylesine aşağılık düşünceler besleyebiliyor; bu da insanın adalet ve akılcılık anlayışının sınırları olduğunu kanıtlıyor.\nBana ne tür bir davet sunacağınızı biliyorum, ama zaman ve mekân adına gereksiz rahatsızlıklardan olabildiğince kaçınılmalı. Sizin dünyanıza gelmemem gerekiyor, gelmeyeceğim de.\nBunu yazarken evrene bakıyorum, Tünel'in açıldığı yere. Eğer tesadüfen siz de yukarı bakıyorsanız, aynı yıldızlı gökyüzüne baktığımız söylenebilir.\nUmarım bu mektup benim yerime, zamanı ve mekânı aşarak, avucunuza süzülerek, gözlerinizden ve dudaklarınızdan geçerek sizinle buluşabilir, size yaslanabilir.\nBu Mektup Kâğıdını kucakladığınızda, dünyanın bu tarafından sizi kucakladığımı hayal edeceğim.\n\nSaygılarımla, \ndiğer \"Ramona\""
+    Text = "Bu mektubun seni iyi bulmasını dilerim.\n\nUzun uzun düşündükten sonra, bu mektubu bu Unutuş dünyasında yazıyorum. Uzun bir süredir doğum günümü neredeyse unutmuştum; böyle bir dünyada kutlama yapmak doğal olarak anlamsız.\nFakat seninle tanıştığımdan beri gitgide daha açgözlü oldum. Günden güne, bir zamanlar katlandığım o yalnızlık bile çekilmez hale geldi.\nBöyle anlarda kalbimde tuhaf bir duygu beliriyor; o dünyadaki \"ben\"e karşı bir nebze gıpta, belki de fark edilmeyecek kadar ufak bir kıskançlık kırıntısı. Görüyorsun ya, rasyonelliğiyle övünen benim gibi biri bile böylesine aşağılık düşünceler besleyebiliyor; bu da insani hakkaniyetin ve rasyonelliğin sınırları olduğunu kanıtlıyor.\nBana nasıl bir davette bulunacağını biliyorum ama zaman ve mekân hatırına, gereksiz karışıklıklardan mümkün olduğunca kaçınılmalı. Senin dünyana gelmemeliyim ve gelmeyeceğim de.\nBunları yazarken evrene, Tünel'in açıldığı yere bakıyorum. Eğer tesadüfen sen de yukarı bakıyorsan, aynı yıldızlı gökyüzüne baktığımız söylenebilir.\nUmarım bu mektup benim yerimi alıp zamanı ve mekânı aşarak avucuna süzülür, gözlerinden ve dudaklarından geçerek sana ulaşır, sana sokulur.\nSen bu mektup kâğıdını kucakladığında, ben de dünyanın bu tarafından sana sarıldığımı hayal edeceğim.\n\nSaygılarımla,\ndiğer \"Ramona\""
   },
   Mail_68933_Name = {
     Text = "Birlikte Uzaklara Bakmak..."
@@ -2532,7 +2598,7 @@ local Text_Mail = readonly({
     Text = "Sayın Koruyucu:\n        \"Unutuşun Şafağından Önce\" oyununa gösterdiğiniz destek ve ilgi için teşekkür ederiz. Koruyucuların Mythag Üniversitesi'nde daha iyi bir oyun deneyimi yaşaması için aşağıdaki deneyim araştırma anketini doldurmanızı rica ediyoruz. İşbirliğinize teşekkür olarak \"Gümüş\" × 200 hazırladık; anketi tamamladığınızda ödülünüzü alabilirsiniz. Anket son tarihi 9 Kasım 09:00'dır, lütfen zamanında doldurmayı unutmayın.\n        <SurveyLink:[Doldurmak için tıklayın]>\n        Her Koruyucunun önerilerini dikkatle dinleyeceğiz; geri bildirimleriniz Mythag Üniversitesi'ni daha da iyi yapacaktır!\n        —Gümüş Anahtar yolunu aydınlatsın."
   },
   Mail_89903_Name = {
-    Text = "Sürüm Deneyimi Anketi V2.6.2"
+    Text = "Sürüm Deneyimi Araştırma Anketi V2.6.2"
   },
   Mail_89903_Sender = {
     Text = "Mythag İşleri Ofisi"

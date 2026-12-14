@@ -24,7 +24,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Prologu Tamamla"
   },
   FeatureUnlock_120493_FeatureName = {
-    Text = "\"Soruşturma\" Yıldız Bölümü 4. Bölüm"
+    Text = "Ana Hikâye: Yıldız Bölümü 4. Bölüm"
   },
   FeatureUnlock_120493_LockTip = {
     Text = "Açmak için Yıldız Bölümü Bölüm 3: Normal Tamamla"
@@ -36,10 +36,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Ana Hikâye: Yıldız Bölümü 4. Bölüm: Zor"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "Yıldız Bölümü 3. Bölüm: Zor ve 4. Bölüm: Normal’i tamamlayarak kilidini aç"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Ana Hikâye Yıldız Bölümü: Paradise Zor Modu kilidi açıldı>"
+    Text = "Açmak için Yıldız Bölümü Bölüm 3: Normal Tamamla"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "Henüz alınabilir değil"
@@ -72,7 +69,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Arachne Etkinliği"
   },
   FeatureUnlock_126363_FeatureName = {
-    Text = "\"Soruşturma\" Yıldız Bölümü 5. Bölüm"
+    Text = "Yıldız Bölümü Böl. 5"
   },
   FeatureUnlock_126363_LockTip = {
     Text = "Yıldız Bölümü Böl. 4: Normal'i tamamla"
@@ -84,10 +81,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Yıldız Bölümü Böl. 5: Zor"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "Yıldız Bölümü Böl. 4: Zor ve Böl. 5: Normal'i tamamla"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasyon \"Kaderli Tiyatro\": Zor Açıldı>"
+    Text = "Yıldız Bölümü Böl. 4: Normal'i tamamla"
   },
   FeatureUnlock_128099_FeatureName = {
     Text = "Atari Salonu"
@@ -181,22 +175,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Operasyon\" Yıldız Hükümranlığı Bölüm 6 ·Zor"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "\"Operasyon\" Yıldız Hükümranlığı Bölüm 5 · Zor ve Bölüm 6·Normal Sonra tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Operasyon \"Dağ Ziyafet Kurduğunda\"·Zor zorluk açıldı>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "\"Beş Günlük Masallar\"·Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "Henüz alınabilir değil"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:Ana Hikâye 1-2 tamamlandıktan sonra açılır: Normal>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "Köken Ogier Etkinliği"
+    Text = "\"Operasyon\" Yıldız Hükümranlığı Bölüm 5·Normal Sonra tamamlandıktan sonra açılır"
   },
   FeatureUnlock_147392_LockTip = {
     Text = "<Posse:Ana Hikâye 1-2 tamamlandıktan sonra açılır: Normal>"
@@ -230,6 +209,48 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Pakt Füzyonu Açıldı>\n\n<FeatureUnlockDesc:Mythag, antik metinlerden paktları ruh çekirdeklerine işlemek için bir füzyon formülü çözdü; bu formül paktların güçlendirme etkilerini büyük ölçüde artırabilir. Bir deneyin.\nPaktı bir Uyandırıcı ile füzyon yaparak birincil niteliklere ek bonuslar kazanın.>"
+  },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "Yemin Bozan · Ogier Etkinliği"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "\"Beş Günlük Masallar\"·Normal tamamlandıktan sonra açılır"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:Ana Hikâye 1-2 tamamlandıktan sonra açılır: Normal>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "Henüz alınabilir değil"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "\"Operasyon\" Yıldızlar Arkı 7. Bölüm"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "Astral Reign Bölüm 9: Normal'i Temizle"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:Operasyon \"Yıldızların Hizalandığı An·Geçici Metin\" açıldı>\n\n<FeatureUnlockDesc:Geçici Metin>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "\"Operasyon\" Yıldızlar Arkı 7. Bölüm · Zor"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "Astral Reign Bölüm 9: Normal'i Temizle"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "Vivian Etkinliği"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:Ana Hikâye 1-2 tamamlandıktan sonra açılır: Normal>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "Taisui Etkinliği"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:Ana Hikâye 1-2 tamamlandıktan sonra açılır: Normal>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "Tulu: Tanrı Kral Etkinliği"
   },
   FeatureUnlock_16955_FeatureName = {
     Text = "Malzeme Sentezi"
@@ -317,7 +338,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Ana Hikâye Bölüm 4: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_16970_FeatureName = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   FeatureUnlock_16970_LockTip = {
     Text = "Ana Hikâye 2-4: Normal tamamlandıktan sonra açılır"
@@ -506,10 +527,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Soruşturma Bölüm 4: Zor"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "Ana Hikâye Bölüm 3: Zor ve Bölüm 4: Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Soruşturma \"Sessizliğin Hüküm Sürdüğü Yerde\": Zor Açıldı>"
+    Text = "Ana Hikâye Bölüm 3: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "Schwarzschild Boğazı"
@@ -535,7 +553,9 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17007_LockTip = {
     Text = "Ana Hikâye 1-13: Normal tamamlandıktan sonra açılır"
   },
-  FeatureUnlock_17008_FeatureName = {Text = "Müfredat"},
+  FeatureUnlock_17008_FeatureName = {
+    Text = "Ders Kaydı"
+  },
   FeatureUnlock_17008_LockTip = {
     Text = "Ana Hikâye 1-11: Normal tamamlandıktan sonra açılır"
   },
@@ -580,7 +600,9 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17015_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Uyandırma Töreni Açıldı>\n\n<FeatureUnlockDesc:\"Saf Çekirdek\" ve \"Lümen Çekirdeği\" kullanarak Uyandırıcılar ve Kader Çarkları elde edin.\nAyrıca Mitag Dükkanı'nda nadir malzemeler için \"Radix Tortusu\" verir.>"
   },
-  FeatureUnlock_17016_FeatureName = {Text = "Simya"},
+  FeatureUnlock_17016_FeatureName = {
+    Text = "Dökümhane"
+  },
   FeatureUnlock_17016_LockTip = {
     Text = "Prologu Tamamla"
   },
@@ -628,10 +650,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Soruşturma Bölüm 2: Zor"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "\"Soruşturma\" 1-8: Zor tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Soruşturma \"Balmumu Mirası\": Zor Açıldı>"
+    Text = "Ana Hikâye 1. Bölüm: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "Koruyucu Seviye 35'e ulaş"
@@ -678,7 +697,7 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17035_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Çözünme Harabeleri: Yetenek Malzemeleri Açıldı>\n\n<FeatureUnlockDesc:Çağların ötesindeki şuura dal...\nUyanışçı Yetenek Yükseltme malzemeleri elde etmek için Diyar özelliklerinden yararlan.>"
   },
-  FeatureUnlock_17036_FeatureName = {Text = "Etkinlik"},
+  FeatureUnlock_17036_FeatureName = {Text = "Ödüller"},
   FeatureUnlock_17036_LockTip = {
     Text = "Ana Hikâye 1-2: Normal tamamlandıktan sonra açılır"
   },
@@ -695,10 +714,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Soruşturma Bölüm 5: Zor"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "Ana Hikâye Bölüm 4: Zor ve Bölüm 5: Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Soruşturma \"Fırtınanın Gözü\": Zor Kilidi Açıldı>"
+    Text = "Ana Hikâye Bölüm 4: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "Kutsal Ceninin İlahisi"
@@ -736,13 +752,10 @@ local Text_FeatureUnlock = readonly({
     Text = "Soruşturma Bölüm 3: Zor"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "\"Soruşturma\" 3-5: Normal ve Bölüm 2: Zor tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Soruşturma \"Köpeklere Dikkat\": Zor Açıldı>"
+    Text = "Ana Hikâye 2. Bölüm: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_17045_FeatureName = {
-    Text = "Çark Sökme"
+    Text = "Tekerlek Sökümü"
   },
   FeatureUnlock_17045_LockTip = {
     Text = "Prologu Tamamla"
@@ -790,11 +803,11 @@ local Text_FeatureUnlock = readonly({
     Text = "Traphase Borsası"
   },
   FeatureUnlock_17053_LockTip = {
-    Text = "\"Soruşturma Operasyonu\" 3-2 · Normal tamamlandıktan sonra açılır"
+    Text = "Ana Hikâye 3-2: Normal'i Temizle"
   },
   FeatureUnlock_17054_FeatureName = {Text = "Traphase"},
   FeatureUnlock_17054_LockTip = {
-    Text = "\"Soruşturma Operasyonu\" 3-2 · Normal tamamlandıktan sonra açılır"
+    Text = "Ana Hikâye 3-2: Normal'i Temizle"
   },
   FeatureUnlock_17054_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Traphase Alınabilir>\n\n<FeatureUnlockDesc:Gümüş fazlar etkileştiğinde, tek bir galip belirir.\nBonus oynanış özelliği: mekaniği mevsimsel olarak değişebilir.\nKaynak yatırımlarını dikkatle değerlendir.>"
@@ -877,9 +890,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17068_FeatureName = {
     Text = "Soruşturma Bölüm 1: Zor"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "Ana Hikâye 3-5: Normal tamamlandıktan sonra açılır"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "Soruşturma: Zor Mod"
   },
@@ -893,10 +903,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Soruşturma Bölüm 6: Zor"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "Ana Hikâye Bölüm 5: Zor ve Bölüm 6: Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Soruşturma \"Çarpık Yıldızlar\": Zor Açıldı>"
+    Text = "Ana Hikâye Bölüm 5: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "Karanlık Denizin Gemisi"
@@ -923,7 +930,7 @@ local Text_FeatureUnlock = readonly({
     Text = "İkinci bir Kader Çarkı kuşanmak için Koruyucu Seviyesi 15’e ulaş."
   },
   FeatureUnlock_17074_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:İkinci Kader Çarkı Kilidi Açıldı>\n\n<FeatureUnlockDesc>Uyanış sahiplerine ikinci bir Kader Çarkı kuşan.\nHer Uyanış sahibi için en fazla bir SSR nadirlikte Çark.\nStratejik kombinasyonlar yetenekleri güçlendirir.</FeatureUnlockDesc>"
+    Text = "<FeatureUnlockTitle:İkinci Kader Çarkı Kilidi Açıldı>\n\n<FeatureUnlockDesc:Uyanış sahiplerine ikinci bir Kader Çarkı kuşan.\nHer Uyanış sahibi için en fazla bir SSR nadirlikte Çark.\nStratejik kombinasyonlar yetenekleri güçlendirir.>"
   },
   FeatureUnlock_17075_FeatureName = {Text = "Görev"},
   FeatureUnlock_17075_LockTip = {
@@ -1073,7 +1080,7 @@ local Text_FeatureUnlock = readonly({
     Text = "<Posse:Ana Hikâye 1-2 tamamlandıktan sonra açılır: Normal>"
   },
   FeatureUnlock_38850_FeatureName = {
-    Text = "Wanda'nın Hazine Mahzeni"
+    Text = "Wanda'nın Hazine Sandığı"
   },
   FeatureUnlock_38850_LockTip = {
     Text = "Ana Hikâye 1-10: Normal tamamlandıktan sonra açılır"
@@ -1155,10 +1162,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Soruşturma Bölüm 7: Zor"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "Ana Hikâye Bölüm 6: Zor ve Bölüm 7: Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Soruşturma \"Arzu Akıntısı\": Zor Açıldı>"
+    Text = "Ana Hikâye Bölüm 6: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "Soruşturma Bölüm 7: Delilik"
@@ -1205,7 +1209,7 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_49301_LockTip = {
     Text = "Henüz İlgili Koleksiyon Yok"
   },
-  FeatureUnlock_49302_FeatureName = {Text = "Görüntü"},
+  FeatureUnlock_49302_FeatureName = {Text = "Medya"},
   FeatureUnlock_49302_LockTip = {
     Text = "Henüz İlgili Koleksiyon Yok"
   },
@@ -1215,7 +1219,9 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_49303_LockTip = {
     Text = "Henüz İlgili Koleksiyon Yok"
   },
-  FeatureUnlock_49304_FeatureName = {Text = "Karakter"},
+  FeatureUnlock_49304_FeatureName = {
+    Text = "Karakterler"
+  },
   FeatureUnlock_49304_LockTip = {
     Text = "Henüz İlgili Koleksiyon Yok"
   },
@@ -1399,19 +1405,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Soruşturma Son Perde: Zor"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "Ana Hikâye Bölüm 8: Zor ve Bölüm 9: Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Soruşturma \"Uzun Rüyanın Sonu\": Zor Açıldı>"
+    Text = "Ana Hikâye Bölüm 8: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "Soruşturma Bölüm 8: Zor"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "Ana Hikâye Bölüm 7: Zor ve Bölüm 8: Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Ana Hikâye “Son Senfoni”: Zor Mod Açıldı>"
+    Text = "Ana Hikâye Bölüm 7: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "Soruşturma Bölüm 8: Delilik"
@@ -1455,9 +1455,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_68887_FeatureName = {
     Text = "Clementine Etkinliği"
   },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "Köken Tulu Etkinliği"
-  },
   FeatureUnlock_68889_FeatureName = {
     Text = "Tulu Etkinliği"
   },
@@ -1476,7 +1473,7 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_68894_FeatureName = {
     Text = "Onyxia'nın İni Etkinliği"
   },
-  FeatureUnlock_70556_FeatureName = {Text = "Etkinlik"},
+  FeatureUnlock_70556_FeatureName = {Text = "Ödüller"},
   FeatureUnlock_70556_LockTip = {
     Text = "Henüz İlgili Koleksiyon Yok"
   },
@@ -1502,10 +1499,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Yıldız Bölümü Bölüm 1: Zor"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "Yıldız Bölümü Bölüm 1: Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Soruşturma \"Sisli Şehre Dönüş\": Zor Açıldı>"
+    Text = "Ana Hikâye Bölüm 9: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "Murphy Etkinlik Yeniden Gösterimi"
@@ -1562,10 +1556,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Yıldız Bölümü Bölüm 2: Zor"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "Yıldız Bölümü Bölüm 1: Zor ve Bölüm 2: Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Ana Hikâye \"Başkalaşım\": Zor Mod Kilidi Açıldı>"
+    Text = "Yıldız Bölümü Bölüm 1: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "Yıldız Bölümü Bölüm 2"
@@ -1619,10 +1610,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Ana Hikâye Yıldız Bölümü: Bölüm 3: Zor"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "Yıldız Bölümü Bölüm 2: Zor ve Bölüm 3: Normal tamamlandıktan sonra açılır"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Soruşturma \"Kemiklik Şöleni\": Zor Açıldı>"
+    Text = "Yıldız Bölümü Bölüm 3: Normal tamamlandıktan sonra açılır"
   },
   FeatureUnlock_91238_LockTip = {
     Text = "<Posse:Ana Hikâye 1-2 tamamlandıktan sonra açılır: Normal>"

@@ -20,29 +20,25 @@ function Entity:GetComponent(T)
   if not exist then
     return nil
   end
-  do return System.cast, exist end
-  return System.cast, exist, T
+  return System.cast(exist, T)
 end
 
 function Entity.OnGetComponent(v, T)
-  do return T.isDerivedFrom, T, v:GetType() end
-  return T.isDerivedFrom, T, v:GetType()
+  return T:isDerivedFrom(v:GetType())
 end
 
 function Entity:GetComponent1(T)
   if self:CheckDestroied() then
     return nil
   end
-  do return self._components.Find, self._components, Entity.OnGetComponent, T end
-  return self._components.Find, self._components, Entity.OnGetComponent, T, System.Type
+  return self._components:Find(Entity.OnGetComponent, T, System.Type)
 end
 
 function Entity:GetComponents(T)
   if self:CheckDestroied() then
     return nil
   end
-  do return self._components.Finds, self._components, Entity.OnGetComponent, T end
-  return self._components.Finds, self._components, Entity.OnGetComponent, T, System.Type
+  return self._components:Finds(Entity.OnGetComponent, T, System.Type)
 end
 
 function Entity:GetOrAddComponent(T, ...)

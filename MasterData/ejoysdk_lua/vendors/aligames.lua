@@ -290,8 +290,7 @@ end
 function M.login_fail(status, last_login_params, fail_cb)
   local vendor = get_login_vendor()
   if vendor and vendor.login_fail then
-    do return vendor.login_fail, status, last_login_params end
-    return vendor.login_fail, status, last_login_params, fail_cb
+    return vendor.login_fail(status, last_login_params, fail_cb)
   else
     E.LOG.debug(TAG, "vendor not implementation login_fail function")
   end
@@ -320,8 +319,7 @@ function M.is_sandbox_user()
 end
 
 function M.merge_info(info, pinfo)
-  do return M.merge_helper, info end
-  return M.merge_helper, info, pinfo
+  return M.merge_helper(info, pinfo)
 end
 
 function M.simple_token()
@@ -1098,8 +1096,7 @@ function M.custom_service(params, close_cb)
 end
 
 function M.is_for_lingxi()
-  do return end
-  return ACF.is_for_lingxi, nil
+  return ACF.is_for_lingxi()
 end
 
 function M.get_lingxi_brand()

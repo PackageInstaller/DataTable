@@ -27,8 +27,7 @@ function M:prefixed(key, prefix)
 end
 
 function M:un_prefixed(key, prefix)
-  do return string.sub, key end
-  return string.sub, key, #prefix - #key, #key
+  return string.sub(key, #prefix - #key)
 end
 
 function M:context_as_string(span_context)

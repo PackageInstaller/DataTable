@@ -88,20 +88,17 @@ end
 
 function WorldRequest:OnEventHandle(param)
   Logger.Info("%sOnEventHandle: param=%s", self.__name, table.tostring(param, "", ""))
-  do return NetworkMgr.Instance.GearEvent.OnEventHandle, NetworkMgr.Instance.GearEvent end
-  return NetworkMgr.Instance.GearEvent.OnEventHandle, NetworkMgr.Instance.GearEvent, param, table.tostring(param, "", "")
+  return NetworkMgr.Instance.GearEvent:OnEventHandle(param)
 end
 
 function WorldRequest:PutRune(uid, runeTid)
   Logger.Info("WorldRequest:PutRune: ", self.__name, uid, runeTid)
-  do return NetworkMgr.Instance.WorldCards.PutRune, NetworkMgr.Instance.WorldCards, uid end
-  return NetworkMgr.Instance.WorldCards.PutRune, NetworkMgr.Instance.WorldCards, uid, runeTid, runeTid
+  return NetworkMgr.Instance.WorldCards:PutRune(uid, runeTid)
 end
 
 function WorldRequest:OnGiveupNode(evUid)
   Logger.Info("%sOnGiveupNode: evUid=%s", self.__name, evUid)
-  do return NetworkMgr.Instance.GearEvent.OnGiveupNode, NetworkMgr.Instance.GearEvent end
-  return NetworkMgr.Instance.GearEvent.OnGiveupNode, NetworkMgr.Instance.GearEvent, evUid, evUid
+  return NetworkMgr.Instance.GearEvent:OnGiveupNode(evUid)
 end
 
 function WorldRequest:OnSyncRoleAttr(data)
@@ -167,8 +164,7 @@ function WorldRequest:OnChooseGameRelics(relicTids)
 end
 
 function WorldRequest:OnMove(x, y)
-  do return NetworkMgr.Instance.Map.OnMove, NetworkMgr.Instance.Map, x end
-  return NetworkMgr.Instance.Map.OnMove, NetworkMgr.Instance.Map, x, y
+  return NetworkMgr.Instance.Map:OnMove(x, y)
 end
 
 function WorldRequest:GetWorldResonanceGroup()
@@ -179,69 +175,58 @@ end
 
 function WorldRequest:OnGearChoose(uid, index)
   Logger.Info("OnStageEventChoose param=" .. uid, index)
-  do return NetworkMgr.Instance.GearMgr.OnChoose, NetworkMgr.Instance.GearMgr, uid end
-  return NetworkMgr.Instance.GearMgr.OnChoose, NetworkMgr.Instance.GearMgr, uid, index
+  return NetworkMgr.Instance.GearMgr:OnChoose(uid, index)
 end
 
 function WorldRequest:OnTrigger(uid, extraParams)
   Logger.Info("WorldRequest.OnTrigger", uid, table.tostring(extraParams), debug.traceback())
-  do return NetworkMgr.Instance.GearMgr.OnTrigger, NetworkMgr.Instance.GearMgr, uid end
-  return NetworkMgr.Instance.GearMgr.OnTrigger, NetworkMgr.Instance.GearMgr, uid, extraParams, debug.traceback()
+  return NetworkMgr.Instance.GearMgr:OnTrigger(uid, extraParams)
 end
 
 function WorldRequest:OnGearHandle(...)
   Logger.Info("WorldRequest:OnGearHandle", table.tostring({
     ...
   }))
-  do return NetworkMgr.Instance.GearMgr.OnHandle, NetworkMgr.Instance.GearMgr, ... end
-  return NetworkMgr.Instance.GearMgr.OnHandle, NetworkMgr.Instance.GearMgr, ...
+  return NetworkMgr.Instance.GearMgr:OnHandle(...)
 end
 
 function WorldRequest:OnGearGainBattlePrize(param)
   Logger.Info("OnGearGainBattlePrize", table.tostring(param))
-  do return NetworkMgr.Instance.GearMgr.OnGainBattlePrize, NetworkMgr.Instance.GearMgr end
-  return NetworkMgr.Instance.GearMgr.OnGainBattlePrize, NetworkMgr.Instance.GearMgr, param, table.tostring(param)
+  return NetworkMgr.Instance.GearMgr:OnGainBattlePrize(param)
 end
 
 function WorldRequest:OnGearShopRefresh(params)
   Logger.Info("OnGearShopRefresh: params=%s", table.tostring(params))
-  do return NetworkMgr.Instance.GearMgr.OnShopRefresh, NetworkMgr.Instance.GearMgr end
-  return NetworkMgr.Instance.GearMgr.OnShopRefresh, NetworkMgr.Instance.GearMgr, params, table.tostring(params)
+  return NetworkMgr.Instance.GearMgr:OnShopRefresh(params)
 end
 
 function WorldRequest:OnShopCustomCmd()
   Logger.Info("OnShopCustomCmd")
-  do return NetworkMgr.Instance.GearMgr.OnShopCustomCmd end
-  return NetworkMgr.Instance.GearMgr.OnShopCustomCmd, NetworkMgr.Instance.GearMgr
+  return NetworkMgr.Instance.GearMgr:OnShopCustomCmd()
 end
 
 function WorldRequest:OnEnhanceRelic(params)
   Logger.Info("OnEnhanceRelic: params=%s", table.tostring(params))
-  do return NetworkMgr.Instance.GearMgr.OnEnhanceRelic, NetworkMgr.Instance.GearMgr end
-  return NetworkMgr.Instance.GearMgr.OnEnhanceRelic, NetworkMgr.Instance.GearMgr, params, table.tostring(params)
+  return NetworkMgr.Instance.GearMgr:OnEnhanceRelic(params)
 end
 
 function WorldRequest:OnCmdChooseTarget(cmdUid, uids)
-  do return NetworkMgr.Instance.CmdMgr.OnCmdChooseTarget, NetworkMgr.Instance.CmdMgr, cmdUid end
-  return NetworkMgr.Instance.CmdMgr.OnCmdChooseTarget, NetworkMgr.Instance.CmdMgr, cmdUid, uids
+  return NetworkMgr.Instance.CmdMgr:OnCmdChooseTarget(cmdUid, uids)
 end
 
 function WorldRequest:OnPlotEnd()
   Logger.Info("%s OnPlotEnd", self.__name)
-  do return NetworkMgr.Instance.Map.OnPlotEnd end
-  return NetworkMgr.Instance.Map.OnPlotEnd, NetworkMgr.Instance.Map, self.__name
+  return NetworkMgr.Instance.Map:OnPlotEnd()
 end
 
 function WorldRequest:OnGearClose(uid)
   Logger.Info("%s OnGearClose", self.__name)
-  do return NetworkMgr.Instance.GearMgr.OnClose, NetworkMgr.Instance.GearMgr end
-  return NetworkMgr.Instance.GearMgr.OnClose, NetworkMgr.Instance.GearMgr, uid
+  return NetworkMgr.Instance.GearMgr:OnClose(uid)
 end
 
 function WorldRequest:OnRevive(chooseRet)
   Logger.Proto("%s OnRevive: chooseRet=%s", self.__name, chooseRet)
-  do return NetworkMgr.Instance.WorldRoles.OnRevive end
-  return NetworkMgr.Instance.WorldRoles.OnRevive, chooseRet, self.__name, chooseRet
+  return NetworkMgr.Instance.WorldRoles.OnRevive(chooseRet)
 end
 
 function WorldRequest:OnReceiveCommand(msgId, msgData)
@@ -252,8 +237,7 @@ end
 
 function WorldRequest:StartBattle(boolVal)
   Logger.Info("Battle ,请求: msg:StartBattle:%s", boolVal)
-  do return NetworkMgr.Instance.Battle.StartBattle, NetworkMgr.Instance.Battle end
-  return NetworkMgr.Instance.Battle.StartBattle, NetworkMgr.Instance.Battle, boolVal
+  return NetworkMgr.Instance.Battle:StartBattle(boolVal)
 end
 
 function WorldRequest:AfterInitBattleRender()

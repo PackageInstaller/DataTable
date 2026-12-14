@@ -124,9 +124,7 @@ local Text_AvgRole = readonly({
   AvgRole_1059_RoleName = {
     Text = "울고 있는 밀랍상"
   },
-  AvgRole_1060_RoleName = {
-    Text = "세실타래리"
-  },
+  AvgRole_1060_RoleName = {Text = "세실리"},
   AvgRole_1060_Tittle = {
     Text = "등산대원"
   },
@@ -702,12 +700,14 @@ local Text_AvgRole = readonly({
   },
   AvgRole_1243_RoleName = {Text = "병사들"},
   AvgRole_1244_RoleName = {
-    Text = "혈쇄·히로"
+    Text = "「히로」"
   },
   AvgRole_1244_Sign = {
     Text = "날 귀찮게 하지 마."
   },
-  AvgRole_1245_RoleName = {Text = "라모나"},
+  AvgRole_1245_RoleName = {
+    Text = "“라모나”"
+  },
   AvgRole_1245_Sign = {
     Text = "당신과 만나는 것을 기다릴게요."
   },
@@ -1352,7 +1352,7 @@ local Text_AvgRole = readonly({
     Text = "아래층의 손님"
   },
   AvgRole_1587_RoleName = {
-    Text = "개인실타래의 손님"
+    Text = "개인실의 손님"
   },
   AvgRole_1588_RoleName = {
     Text = "극장 직원"
@@ -1370,9 +1370,7 @@ local Text_AvgRole = readonly({
   AvgRole_1592_RoleName = {
     Text = "신비한 남자"
   },
-  AvgRole_1593_RoleName = {
-    Text = "실타래비아"
-  },
+  AvgRole_1593_RoleName = {Text = "실비아"},
   AvgRole_1593_Tittle = {
     Text = "미사그 심리상담사"
   },
@@ -1819,13 +1817,13 @@ local Text_AvgRole = readonly({
     Text = "레무리아 여성"
   },
   AvgRole_1777_RoleName = {
-    Text = "실타래루엣 - 여성 1"
+    Text = "실루엣 - 여성 1"
   },
   AvgRole_1778_RoleName = {
-    Text = "실타래루엣 - 남성 1"
+    Text = "실루엣 - 남성 1"
   },
   AvgRole_1779_RoleName = {
-    Text = "실타래루엣 - 남성 2"
+    Text = "실루엣 - 남성 2"
   },
   AvgRole_1780_RoleName = {
     Text = "침착한 경호원"
@@ -2143,7 +2141,7 @@ local Text_AvgRole = readonly({
     Text = "카스토르"
   },
   AvgRole_1920_Sign = {
-    Text = "어리석은 질문이 많은데, 실타래례하지만 양해 바랍니다."
+    Text = "어리석은 질문이 많은데, 실례하지만 양해 바랍니다."
   },
   AvgRole_1921_RoleName = {
     Text = "소년의 아버지"
@@ -2198,7 +2196,7 @@ local Text_AvgRole = readonly({
     Text = "일등석 승객"
   },
   AvgRole_1942_RoleName = {
-    Text = "3등급 객실타래 승객"
+    Text = "3등급 객실 승객"
   },
   AvgRole_1943_RoleName = {
     Text = "건강한 승객"
@@ -2367,10 +2365,10 @@ local Text_AvgRole = readonly({
     Text = "리사의 그림자"
   },
   AvgRole_2016_RoleName = {
-    Text = "돼지 인간 실타래루엣"
+    Text = "돼지 인간 실루엣"
   },
   AvgRole_2017_RoleName = {
-    Text = "픽맨 실타래루엣"
+    Text = "픽맨 실루엣"
   },
   AvgRole_2018_RoleName = {
     Text = "겁많은 시민"
@@ -2481,7 +2479,9 @@ local Text_AvgRole = readonly({
   AvgRole_2067_RoleName = {Text = "신병"},
   AvgRole_2068_RoleName = {Text = "폴룩스"},
   AvgRole_2069_RoleName = {Text = "폴룩스"},
-  AvgRole_2100_RoleName = {Text = "머피"},
+  AvgRole_2100_RoleName = {
+    Text = "「머피」"
+  },
   AvgRole_2100_Sign = {
     Text = "모든 한정판을 어떻게 다 구매하나요?"
   },
@@ -2957,7 +2957,7 @@ local Text_AvgRole = readonly({
     Text = "허름한 양복을 입은 남자"
   },
   AvgRole_2399_RoleName = {
-    Text = "신랄한 목동"
+    Text = "매몰찬 목자"
   },
   AvgRole_2400_RoleName = {
     Text = "먼 곳에서 들려오는 노랫소리"
@@ -2967,13 +2967,13 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2402_RoleName = {Text = "나라카"},
   AvgRole_2403_RoleName = {
-    Text = "멀리서 들려오는 호출"
+    Text = "멀리서 들려오는 부르짖음"
   },
   AvgRole_2404_RoleName = {
-    Text = "바람 속의 호출"
+    Text = "바람의 부르짖음"
   },
   AvgRole_2405_RoleName = {
-    Text = "율리에트의 노래의 목소리"
+    Text = "율리에트의 목소리"
   },
   AvgRole_2406_RoleName = {
     Text = "산의 벌레"
@@ -2999,7 +2999,7 @@ local Text_AvgRole = readonly({
     Text = "외치는 소리"
   },
   AvgRole_2417_RoleName = {
-    Text = "안내인처럼 보이는 남자"
+    Text = "가이드처럼 보이는 남자"
   },
   AvgRole_2418_RoleName = {
     Text = "호수 바닥의 소리"
@@ -3007,59 +3007,134 @@ local Text_AvgRole = readonly({
   AvgRole_2419_RoleName = {
     Text = "카스토르"
   },
-  AvgRole_2420_RoleName = {Text = "오지에"},
-  AvgRole_2421_RoleName = {Text = "???"},
-  AvgRole_2422_RoleName = {
-    Text = "위선적인 사제"
+  AvgRole_2420_RoleName = {
+    Text = "「오지에」"
+  },
+  AvgRole_2420_Sign = {
+    Text = "임무 배정이 있다면 바로 연락해 주십시오."
+  },
+  AvgRole_2421_RoleName = {
+    Text = "「오지에」"
+  },
+  AvgRole_2421_Tittle = {
+    Text = "당신의 기사"
+  },
+  AvgRole_2422_RoleName = {Text = "???"},
+  AvgRole_2422_Tittle = {
+    Text = "당신의 기사"
   },
   AvgRole_2423_RoleName = {
-    Text = "무지한 마을 주민"
+    Text = "위선적인 목사"
   },
   AvgRole_2424_RoleName = {
-    Text = "무지한 마을 주민"
+    Text = "어리석은 마을 주민"
   },
   AvgRole_2425_RoleName = {
-    Text = "선량한 수녀"
+    Text = "어리석은 마을 주민"
   },
   AvgRole_2426_RoleName = {
-    Text = "광기 어린 장원 주인"
+    Text = "어리석은 마을 주민"
   },
   AvgRole_2427_RoleName = {
-    Text = "순찰하는 경비병"
+    Text = "자비로운 수녀"
   },
   AvgRole_2428_RoleName = {
-    Text = "묘지의 사무원"
+    Text = "미치광이 영주"
   },
   AvgRole_2429_RoleName = {
-    Text = "빈사의 경비병"
+    Text = "순찰하는 경비병"
   },
   AvgRole_2430_RoleName = {
-    Text = "중병에 걸린 영주"
+    Text = "묘지 관리인"
   },
   AvgRole_2431_RoleName = {
-    Text = "순박한 소녀"
+    Text = "죽어가는 경비병"
   },
   AvgRole_2432_RoleName = {
-    Text = "과묵한 외과 이발사"
+    Text = "병든 영주"
   },
   AvgRole_2433_RoleName = {
-    Text = "당황한 마을 주민"
+    Text = "순박한 소녀"
   },
   AvgRole_2434_RoleName = {
-    Text = "공포에 질린 마을 주민"
+    Text = "말없는 외과 이발사"
   },
   AvgRole_2435_RoleName = {
-    Text = "서약을 저버린·오지에"
+    Text = "당황한 마을 주민"
   },
   AvgRole_2436_RoleName = {
-    Text = "무지한 마을 주민"
+    Text = "겁에 질린 마을 주민"
   },
   AvgRole_2437_RoleName = {
-    Text = "공포에 질린 대장장이"
+    Text = "겁에 질린 대장장이"
   },
   AvgRole_2438_RoleName = {Text = "몬스터"},
   AvgRole_2439_RoleName = {Text = "몬스터"},
   AvgRole_2440_RoleName = {Text = "몬스터"},
+  AvgRole_2441_RoleName = {
+    Text = "나른한 목소리"
+  },
+  AvgRole_2442_RoleName = {
+    Text = "신랄한 목소리"
+  },
+  AvgRole_2442_Tittle = {Text = "선지자"},
+  AvgRole_2443_RoleName = {
+    Text = "심사회 구성원"
+  },
+  AvgRole_2444_RoleName = {Text = "@1대공"},
+  AvgRole_2445_RoleName = {
+    Text = "겁먹은 아이"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "시름에 잠긴 남자"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "분노한 여자"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "수군거리는 사람들"
+  },
+  AvgRole_2449_RoleName = {
+    Text = "즈비에르"
+  },
+  AvgRole_2450_RoleName = {Text = "세뮤"},
+  AvgRole_2451_RoleName = {
+    Text = "즈비에르와 세뮤"
+  },
+  AvgRole_2452_RoleName = {Text = "시녀들"},
+  AvgRole_2453_RoleName = {Text = "???"},
+  AvgRole_2454_RoleName = {Text = "???"},
+  AvgRole_2455_RoleName = {Text = "???"},
+  AvgRole_2456_RoleName = {Text = "???"},
+  AvgRole_2457_RoleName = {
+    Text = "상냥한 여성 목소리"
+  },
+  AvgRole_2458_RoleName = {
+    Text = "@2공작부인"
+  },
+  AvgRole_2459_RoleName = {Text = "???"},
+  AvgRole_2460_RoleName = {Text = "척후병"},
+  AvgRole_2461_RoleName = {Text = "사관"},
+  AvgRole_2462_RoleName = {
+    Text = "보글보글"
+  },
+  AvgRole_2462_Tittle = {
+    Text = "평범한 활모자"
+  },
+  AvgRole_2463_Tittle = {Text = "선지자"},
+  AvgRole_2464_RoleName = {Text = "비비안"},
+  AvgRole_2465_RoleName = {Text = "비비안"},
+  AvgRole_2466_RoleName = {Text = "???"},
+  AvgRole_2466_Sign = {
+    Text = "당신의 기사"
+  },
+  AvgRole_2467_RoleName = {
+    Text = "걱정 많은 할머니"
+  },
+  AvgRole_2468_RoleName = {Text = "비비안"},
+  AvgRole_2468_Sign = {
+    Text = "잠듦 중, 방해 금지."
+  },
   AvgRole_7777001_RoleName = {Text = "머피"},
   AvgRole_8001_RoleName = {Text = "???"},
   AvgRole_8002_RoleName = {

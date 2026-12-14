@@ -33,7 +33,6 @@ function UIComDungeonsDivingTitle:InitByRankId()
   self:SetActive(self.ui.TitleView, false)
   self:SetActive(self.ui.Text_Title, true)
   self.ui.TitleView.transform.sizeDelta = CS.UnityEngine.Vector2(self.data.width or DEFAULT_WIDTH, self.ui.TitleView.transform.sizeDelta.y)
-  self:SetActive(self.ui.Image_Frame, "-" ~= titleText)
   self:SetText(self.ui.Text_Title, titleText)
   local width = StrUtils.SetPreferredWidth(self.ui.Text_Title)
   if width > (self.data.width or DEFAULT_WIDTH) then
@@ -59,7 +58,6 @@ function UIComDungeonsDivingTitle:InitByTitleData()
   self:SetActive(self.ui.TitleView, false)
   self:SetActive(self.ui.Text_Title, true)
   self.ui.TitleView.transform.sizeDelta = CS.UnityEngine.Vector2(self.data.width or DEFAULT_WIDTH, self.ui.TitleView.transform.sizeDelta.y)
-  self:SetActive(self.ui.Image_Frame, "-" ~= titleText)
   self:SetText(self.ui.Text_Title, titleText)
   local width = StrUtils.SetPreferredWidth(self.ui.Text_Title)
   if width > (self.data.width or DEFAULT_WIDTH) then
@@ -86,7 +84,6 @@ function UIComDungeonsDivingTitle:BindByRankId(binder, uiNode, data)
   if "" == titleText then
     titleText = "-"
   end
-  binder:SetActive(titleUI.Image_Frame, "-" ~= titleText)
   binder:SetText(titleUI.Text_Title, titleText)
   local width = StrUtils.SetPreferredWidth(titleUI.Text_Title)
   if width > (data.width or DEFAULT_WIDTH) then
@@ -113,7 +110,6 @@ function UIComDungeonsDivingTitle.BindByTitleData(binder, uiNode, data)
   if "" == titleText then
     titleText = "-"
   end
-  binder:SetActive(titleUI.Image_Frame, "-" ~= titleText)
   binder:SetText(titleUI.Text_Title, titleText)
   local width = StrUtils.SetPreferredWidth(titleUI.Text_Title)
   if width > (data.width or DEFAULT_WIDTH) then

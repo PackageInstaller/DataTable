@@ -61,8 +61,7 @@ return function(Reactive)
       rawset(self, C_DIRTY, false)
     end
     track(self, GET, "value")
-    do return rawget, self end
-    return rawget, self, C_VALUE, "value", false, rawget(self, HOOK)
+    return rawget(self, C_VALUE)
   end
   
   local function ComputedSetter(self, value, instance)
@@ -75,8 +74,7 @@ return function(Reactive)
   
   local function ComputedIndex(self, key)
     assert("value" == key, "only access computed getter with \"value\" key")
-    do return ComputedGetter end
-    return ComputedGetter, self, "only access computed getter with \"value\" key"
+    return ComputedGetter(self)
   end
   
   local function ComputedNewIndex(self, key, newValue)

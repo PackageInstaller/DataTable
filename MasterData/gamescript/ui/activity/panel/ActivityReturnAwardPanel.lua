@@ -66,8 +66,7 @@ function ActivityReturnAwardPanel:_OnBindAwardList(binder)
     local award = self.awardList[index]
     
     local function _HasGotAward()
-      do return self._HasGotReturnPrize end
-      return self._HasGotReturnPrize, self
+      return self:_HasGotReturnPrize()
     end
     
     local itemData = {

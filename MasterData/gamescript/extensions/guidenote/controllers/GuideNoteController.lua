@@ -19,10 +19,20 @@ function GuideNoteController:ReqOnOpenGuideNote(forceReq)
   end)
 end
 
-function GuideNoteController:ReqOnPrepareAwakerStrengthStageData(stageGroupIdList)
+function GuideNoteController:ReqOnPrepareAwakerStrengthStageData(stageGroupIdList, callback)
   if not stageGroupIdList or 0 == #stageGroupIdList then
-    return
+    return false
   end
+  local needRequestList = CopyDataUtils.CollectGuideNoteNeedRequestStageGroupIds(stageGroupIdList)
+  if not needRequestList or 0 == #needRequestList then
+    return false
+  end
+  CopyDataUtils.ReqCopyDataList(needRequestList, callback)
+  return true
+end
+
+function GuideNoteController:ReqOnPrepareResExplorationStageData()
+  local stageGroupIdList = PermResDataUtils.CollectMainCopyProgressStageGroupIds()
   local needRequestList = CopyDataUtils.CollectGuideNoteNeedRequestStageGroupIds(stageGroupIdList)
   if not needRequestList or 0 == #needRequestList then
     return
@@ -33,6 +43,11 @@ end
 function GuideNoteController:ReqOnGetGuideNoteReward(levelType, level)
   ProtoManager.Instance:ReqServer("GameRequest", "OnGetGuideNoteReward", function()
   end, nil, levelType, level)
+end
+
+function GuideNoteController:ReqOnClaimAll(levelType)
+  ProtoManager.Instance:ReqServer("GameRequest", "OnClaimAllGuideNote", function()
+  end, nil, levelType)
 end
 
 return GuideNoteController

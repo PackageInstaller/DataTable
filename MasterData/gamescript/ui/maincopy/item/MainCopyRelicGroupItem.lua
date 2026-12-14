@@ -66,16 +66,14 @@ function MainCopyRelicGroupItem:_GetRelicGroupName()
   if not self.model then
     return ""
   end
-  do return self.model.GetRelicGroupName, self.model end
-  return self.model.GetRelicGroupName, self.model, self.groupTid
+  return self.model:GetRelicGroupName(self.groupTid)
 end
 
 function MainCopyRelicGroupItem:_GetRelicList()
   if not self.model then
     return {}
   end
-  do return self.model.GetRelicListByGroup, self.model end
-  return self.model.GetRelicListByGroup, self.model, self.groupTid
+  return self.model:GetRelicListByGroup(self.groupTid)
 end
 
 function MainCopyRelicGroupItem:GetItemSize()

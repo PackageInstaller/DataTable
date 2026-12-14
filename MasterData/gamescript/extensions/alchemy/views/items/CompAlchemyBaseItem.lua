@@ -84,16 +84,14 @@ end
 
 function CompAlchemyBaseItem:_GetTextNumber()
   if self.numFunc then
-    do return end
-    return self.numFunc, nil, nil, nil, nil, nil, nil
+    return self.numFunc()
   end
   local config = DT.Item[self.tid]
   if self.itemType == CommonDefine.ItemType.Weapon then
     return ""
   end
   if self.itemType == CommonDefine.ItemType.Trinket then
-    do return self.GetTrinketLevel end
-    return self.GetTrinketLevel, self, nil, nil, nil, nil
+    return self:GetTrinketLevel()
   end
   if self.alchemyItemType == AlchemyDefine.AlchemyItemType.Formula then
     return config.Name
@@ -104,25 +102,20 @@ function CompAlchemyBaseItem:_GetTextNumber()
       return ""
     end
     if haveNum < self.num then
-      do return LT.Textf, "<color=#FA3A50>{s1}</color>/{s2}", haveNum end
-      return LT.Textf, "<color=#FA3A50>{s1}</color>/{s2}", haveNum, self.num
+      return LT.Textf("<color=#FA3A50>{s1}</color>/{s2}", haveNum, self.num)
     end
-    do return LT.Textf, "{s1}/{s2}", haveNum end
-    return LT.Textf, "{s1}/{s2}", haveNum, self.num
+    return LT.Textf("{s1}/{s2}", haveNum, self.num)
   elseif self.alchemyItemType == AlchemyDefine.AlchemyItemType.DecompositeConvertItem then
-    do return LT.Text end
-    return LT.Text, self.num, LT.Textf, "{s1}/{s2}", haveNum, self.num
+    return LT.Text(self.num)
   elseif self.alchemyItemType == AlchemyDefine.AlchemyItemType.RecastTrinketItem then
-    do return self.GetTrinketLevel end
-    return self.GetTrinketLevel, self, LT.Textf, "{s1}/{s2}", haveNum, self.num
+    return self:GetTrinketLevel()
   end
   return self.num or ""
 end
 
 function CompAlchemyBaseItem:_GetImageSelectActive()
   if self.selectFunc then
-    do return end
-    return self.selectFunc
+    return self.selectFunc()
   end
   return false
 end

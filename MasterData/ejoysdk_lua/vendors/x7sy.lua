@@ -50,8 +50,7 @@ end
 
 local function get_notify_url()
   local ejoy_pay = require("ejoysdk_lua.vendors.ejoy_pay")
-  do return end
-  return ejoy_pay.get_notify_url
+  return ejoy_pay.get_notify_url()
 end
 
 local function show_alert_and_callback_fail_to_game(current_gp_order_id, channel_pay_params, code, body, pay_part)
@@ -268,8 +267,7 @@ function M.logout()
 end
 
 function M.merge_info(info, pinfo)
-  do return M.merge_helper, info end
-  return M.merge_helper, info, pinfo
+  return M.merge_helper(info, pinfo)
 end
 
 function M.simple_token()

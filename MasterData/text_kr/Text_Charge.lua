@@ -71,6 +71,15 @@ local Text_Charge = readonly({
   Charge_140509_Name = {
     Text = "3배 복주머니 방어형 HK"
   },
+  Charge_153709_Name = {
+    Text = "특별 승인 약제"
+  },
+  Charge_153710_Name = {
+    Text = "형체 없는 자의 증표"
+  },
+  Charge_153711_Name = {
+    Text = "장미 금권"
+  },
   Charge_18362_Name = {
     Text = "월상 관측"
   },

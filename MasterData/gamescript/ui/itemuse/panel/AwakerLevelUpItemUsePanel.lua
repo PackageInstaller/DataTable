@@ -61,19 +61,16 @@ function AwakerLevelUpItemUsePanel:OnBind(binder)
     end, nil)
     childBinder:BindToText(self.ui.Text_Hoist, function()
       if model.toLevel > awakerData.level then
-        do return string.format, "<Blue:%s>" end
-        return string.format, "<Blue:%s>", "Lv." .. model.toLevel, model.toLevel
+        return string.format("<Blue:%s>", "Lv." .. model.toLevel)
       else
-        do return string.format, "<WhiteQuality:%s>" end
-        return string.format, "<WhiteQuality:%s>", "Lv." .. awakerData.level, awakerData.level
+        return string.format("<WhiteQuality:%s>", "Lv." .. awakerData.level)
       end
     end, nil)
     childBinder:BindToVisible(self.ui.Image_Level_Up, function()
       return awakerData.level < model.toLevel
     end)
     childBinder:BindToText(self.ui.Text_Name, function()
-      do return awakerModel.GetAwakerName, awakerModel end
-      return awakerModel.GetAwakerName, awakerModel, awakerTid
+      return awakerModel:GetAwakerName(awakerTid)
     end, nil)
     local awakerLevelUpModel = childBinder:createModel(AwakerLevelUpModel, awakerModel)
     awakerLevelUpModel:SetTargetLevel(model.toLevel)
@@ -167,16 +164,14 @@ function AwakerLevelUpItemUsePanel:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Shop_Confirm_Buy_Btn_Sure"
+    return LT.Text("Shop_Confirm_Buy_Btn_Sure")
   end, nil, nil, nil)
   binder:BindZ1Button(self.ui.Btn_Cancel, function()
     self:Close()
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Shop_Confirm_Buy_Btn_Back"
+    return LT.Text("Shop_Confirm_Buy_Btn_Back")
   end, nil, nil, nil)
   binder:BindButtonClick(self.ui.Btn_Mask, System.fn(self, self.Close))
 end

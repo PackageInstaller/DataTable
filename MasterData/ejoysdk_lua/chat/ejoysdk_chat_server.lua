@@ -87,8 +87,7 @@ function M.get_server()
 end
 
 function M.get_conn_status()
-  do return end
-  return SESSION_MGR.get_status, nil
+  return SESSION_MGR.get_status()
 end
 
 function M.get_curr_socket_server()
@@ -274,8 +273,7 @@ function M.set_heartbeat_options(_options)
 end
 
 function M.get_heartbeat_options()
-  do return end
-  return SESSION_MGR.get_heartbeat_options, nil
+  return SESSION_MGR.get_heartbeat_options()
 end
 
 function M.reset_global_data()

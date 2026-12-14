@@ -266,8 +266,7 @@ function M.new_eventer(ingester_url, labels, limit, burst, dt)
   dt = dt or Global.DataCgrEnum.APM_EVENT_STATS
   M.init()
   JSONUtil.init()
-  do return eventer.new, ingester_url, labels, limit, burst end
-  return eventer.new, ingester_url, labels, limit, burst, dt
+  return eventer.new(ingester_url, labels, limit, burst, dt)
 end
 
 function M.report_event()

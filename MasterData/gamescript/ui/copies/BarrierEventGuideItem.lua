@@ -17,11 +17,9 @@ function BarrierEventGuideItem:OnBind(binder)
   self.arrowTrans = self.ui.Rotation_Arrow.transform
   binder:BindToImage(self.ui.Image_Course_Guide_Icon, function()
     if self.showDis.value then
-      do return DT.GetConstant end
-      return DT.GetConstant, "School_Score_Lead_Close"
+      return DT.GetConstant("School_Score_Lead_Close")
     end
-    do return DT.GetConstant end
-    return DT.GetConstant, "School_Score_Lead_Far"
+    return DT.GetConstant("School_Score_Lead_Far")
   end)
   binder:BindToVisible(self.ui.Image_Course_Distance_Bg, function()
     return self.showDis.value

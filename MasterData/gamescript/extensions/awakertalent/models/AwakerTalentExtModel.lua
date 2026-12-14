@@ -154,13 +154,11 @@ end
 function AwakerTalentExtModel:GetTalentDescByIndex(index, level, argsColor)
   local talentId = self:GetTalentIdByIndex(index)
   level = level or self:GetTalentLevelByIndex(index)
-  do return SkillUtils.GetAwakerTalentDesc, talentId, level end
-  return SkillUtils.GetAwakerTalentDesc, talentId, level, argsColor
+  return SkillUtils.GetAwakerTalentDesc(talentId, level, argsColor)
 end
 
 function AwakerTalentExtModel:GetTalentDescById(id, lv)
-  do return SkillUtils.GetAwakerTalentDesc, id end
-  return SkillUtils.GetAwakerTalentDesc, id, lv
+  return SkillUtils.GetAwakerTalentDesc(id, lv)
 end
 
 function AwakerTalentExtModel:GetTalentLevelByIndex(index)
@@ -295,8 +293,7 @@ end
 
 function AwakerTalentExtModel:IsUnlockedByIndex(index)
   local talentTid = self:GetTalentIdByIndex(index)
-  do return self.IsUnlocked, self end
-  return self.IsUnlocked, self, talentTid
+  return self:IsUnlocked(talentTid)
 end
 
 function AwakerTalentExtModel:IsHaveUnlockTask(talentTid)

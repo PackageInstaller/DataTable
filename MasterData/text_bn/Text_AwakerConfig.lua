@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_AwakerConfig = readonly({
   AwakerConfig_125346_Age = {
-    Text = "১ জুন"
+    Text = "1 জুন"
   },
   AwakerConfig_125346_AwakerIntroduction = {
     Text = "একজন সুশোভিত ও মোহময় পূর্বদেশীয় 「দেবী」। সে যখন পাখা নামিয়ে আনে, তার প্রাণঘাতী মোহে সব সত্তা মুগ্ধ হয়ে পড়ে।\n\nকামনা থেকে জন্ম নেওয়া সুখ হাড়ের গভীরে ঢুকে থাকা বিষের মতো লেগে থাকে, তার দান করা উন্মত্ততার শপথের ভেতর নশ্বরদের স্বেচ্ছায় দ্রবীভূত হয়ে নীরবতায় বিলীন হতে প্রলুব্ধ করে।\nএই স্তরে, তুমি লেভেল 50, স্কিল লেভেল 5 এবং Enlighten Level 3-এ শু ও রামোনাকে মোতায়েন করবে। টার্নের শুরুতে হাতে নাও 1টি 「উন্নত অন্তর্দৃষ্টি」 ও 1টি 「এম্ব্রিও」; সব শত্রুর ওপর প্রয়োগ করো 「Spellbound」-এর 1 স্তর।"
@@ -22,9 +22,7 @@ local Text_AwakerConfig = readonly({
     Text = "এই ভয়াবহ সৌন্দর্যের দিকে দৃষ্টি তোলো। সে <Italic:\"ভালোবাসে\"> তোমাকে... আর সে তোমার <Italic:\"সঙ্গ দেবে\">—চিরকাল, অনন্তকাল।"
   },
   AwakerConfig_125346_Title = {Text = "সু"},
-  AwakerConfig_125346_VoiceActor = {
-    Text = "তানাকা রিয়ে"
-  },
+  AwakerConfig_125346_VoiceActor = {Text = "Tanaka Rie"},
   AwakerConfig_125346_Weight = {
     Text = "?+105 পাউন্ড"
   },
@@ -40,7 +38,7 @@ local Text_AwakerConfig = readonly({
     Text = "সুদূর নক্ষত্রমণ্ডলীর প্রতিবন্ধকতা অতিক্রম করে, শুধুমাত্র ভালোবাসাই একমাত্র ও চিরন্তন প্রতিপাদ্য।"
   },
   AwakerConfig_130226_Name = {
-    Text = "শায়ে"
+    Text = "সায়া"
   },
   AwakerConfig_130226_Painter = {
     Text = "বারাবারা"
@@ -49,33 +47,14 @@ local Text_AwakerConfig = readonly({
     Text = "যখন সব ড্যান্ডেলিয়ন উড়ে যাবে, ভালোবাসার নামে, আমরা আবার মিলিত হব।"
   },
   AwakerConfig_130226_Title = {
-    Text = "শায়ে"
+    Text = "সায়া"
   },
   AwakerConfig_130226_VoiceActor = {
-    Text = "কাওয়ামুরা মিডোরি"
+    Text = "Kawamura Midori"
   },
   AwakerConfig_130226_Weight = {Text = "?"},
-  AwakerConfig_130384_Age = {Text = "?"},
-  AwakerConfig_130384_Gender = {
-    Text = "নারী"
-  },
-  AwakerConfig_130384_Gi = {Text = "?"},
-  AwakerConfig_130384_Height = {Text = "?"},
-  AwakerConfig_130384_Name = {
-    Text = "ৎসাথোগুয়া"
-  },
-  AwakerConfig_130384_Painter = {
-    Text = "বারাবারা"
-  },
-  AwakerConfig_130384_Title = {
-    Text = "ৎসাথোগুয়া"
-  },
-  AwakerConfig_130384_VoiceActor = {
-    Text = "মারুনা"
-  },
-  AwakerConfig_130384_Weight = {Text = "?"},
   AwakerConfig_130901_Age = {
-    Text = "১৩ জুলাই"
+    Text = "13 জুলাই"
   },
   AwakerConfig_130901_AwakerIntroduction = {
     Text = "এক উচ্ছল মেয়ে, যার অন্তরে বন্ধুত্বের জন্য তীব্র আকাঙ্ক্ষা। সঙ্গীদের <color=#FFFFFF>এক্সাল্ট</color> তাকে অনুপ্রাণিত করলে, সে <color=#FFFFFF>পিছু ধাওয়া</color> হিসেবে সমন্বিত আক্রমণ <color=#FFFFFF>মুক্ত করো</color>।\nতার বিশাল কামান, তার সরু দেহের তুলনায় ভয়াবহভাবে বেমানান, ক্ষুধার্ত জন্তুর মতো শক্তি গিলে খায়। যখন তার বাঁধন খুলে দেওয়া হয়, সেই কামান থেকে জন্ম নেওয়া ঘূর্ণাবর্ত মুহূর্তেই চারপাশের সবকিছু সমতল করে দেয়।\n\nএই স্টেজে, ভোর্তিচে, রামোনা এবং ওজিয়ে লেভেল 50, স্কিল লেভেল 5 এবং আত্মজাগরণ 3 অবস্থায় যুদ্ধে যোগ দেবে। প্রতি টার্নের শুরুতে, সব জাগরণকারী 50 অ্যালিমাস পাবে, 3টি কার্ড ড্র করবে, এবং 3টি অ্যারিথমেটিকা অর্জন করবে।"
@@ -99,7 +78,7 @@ local Text_AwakerConfig = readonly({
     Text = "ভর্টিচে"
   },
   AwakerConfig_130901_VoiceActor = {
-    Text = "মাৎসুমোতো নানামি"
+    Text = "Matsumoto Nanami"
   },
   AwakerConfig_130901_Weight = {
     Text = "অ্যানথ্রোপোমেট্রি প্রযোজ্য নয়"
@@ -122,9 +101,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132340_Title = {
     Text = "নিষিদ্ধ পরীক্ষামূলক সত্তা"
   },
-  AwakerConfig_132340_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_132340_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132340_Weight = {Text = "?"},
   AwakerConfig_132374_Age = {Text = "?"},
   AwakerConfig_132374_Gender = {
@@ -144,9 +121,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132374_Title = {
     Text = "নিষিদ্ধ পরীক্ষামূলক সত্তা"
   },
-  AwakerConfig_132374_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_132374_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132374_Weight = {Text = "?"},
   AwakerConfig_132375_Age = {Text = "?"},
   AwakerConfig_132375_Gender = {
@@ -166,9 +141,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132375_Title = {
     Text = "নিষিদ্ধ পরীক্ষামূলক সত্তা"
   },
-  AwakerConfig_132375_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_132375_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132375_Weight = {Text = "?"},
   AwakerConfig_132376_Age = {Text = "?"},
   AwakerConfig_132376_Gender = {
@@ -188,9 +161,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132376_Title = {
     Text = "নিষিদ্ধ পরীক্ষামূলক সত্তা"
   },
-  AwakerConfig_132376_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_132376_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132376_Weight = {Text = "?"},
   AwakerConfig_141302_Age = {
     Text = "আগস্ট 27"
@@ -217,7 +188,7 @@ local Text_AwakerConfig = readonly({
     Text = "পন্টোস"
   },
   AwakerConfig_141302_VoiceActor = {
-    Text = "সুওয়াবে জুনিচি"
+    Text = "Suwabe Junichi"
   },
   AwakerConfig_141302_Weight = {
     Text = "পরিমাপ করা সম্ভব নয়"
@@ -237,9 +208,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_143941_Title = {
     Text = "তাইসুই"
   },
-  AwakerConfig_143941_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_143941_VoiceActor = {Text = "Maruna"},
   AwakerConfig_143941_Weight = {Text = "?"},
   AwakerConfig_145363_Age = {
     Text = "21শে মার্চ"
@@ -266,7 +235,7 @@ local Text_AwakerConfig = readonly({
     Text = "ক্ষয়·রোটান"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "মিয়াজোনো মিউমি"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_147397_Age = {
     Text = "7ই মার্চ"
@@ -287,11 +256,89 @@ local Text_AwakerConfig = readonly({
     Text = "মুশিং·টিংকেট"
   },
   AwakerConfig_147397_VoiceActor = {
-    Text = "ওকামোতো মিকা"
+    Text = "Okamoto Mika"
   },
   AwakerConfig_147397_Weight = {
     Text = "110 পাউন্ড"
   },
+  AwakerConfig_148578_Age = {
+    Text = "5ই মে"
+  },
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·একসময় ক্রোধ নিয়ে মৃত্যুবরণ করা নাইট, এখনও তার দেহে অনিয়ন্ত্রিত কালো কাদা উথলে ওঠে, নতুন করে খুঁজে পাওয়া রক্ষার যোগ্য কিছুর জন্য সে লড়াই করে।\n·「অন্ধকার স্রোত」 ক্রমাগত জমার সাথে সাথে ক্ষতি ক্রমশ বাড়তে থাকে, নিজের উপর বোঝাও ভারী হয়; সংকটের মুহূর্তে 「অন্ধকার স্রোত」 সম্পূর্ণরূপে রক্ষার শক্তিতে রূপান্তরিত হয়।\n·এই স্তরে, স্তর 50, দক্ষতা স্তর 5, আত্মজাগরণ 3 সহ শপথভঙ্গকারী·ওজিয়ারকে নিয়ে যুদ্ধে নামা হবে, রাউন্ড শুরুতে 3টি কার্ড তোলা হবে, 3 পয়েন্ট অ্যারিথমেটিকা অর্জিত হবে, সমস্ত জাগরণকারী 20 অ্যালিমাস অর্জন করবে।"
+  },
+  AwakerConfig_148578_Gender = {
+    Text = "পুরুষ"
+  },
+  AwakerConfig_148578_Introduction = {
+    Text = "সেই প্রলোভনভরা ফিসফিস শুনবেন না, তিনি আপনাকে সরাসরি নরকে টেনে নিয়ে যাবেন। পথ ইতিমধ্যেই চোখের সামনে বিভক্ত হয়ে গেছে, হত্যাকাণ্ডের দিকে যাবেন নাকি রক্ষার দিকে, উত্তর আপনার মনেই রয়েছে।"
+  },
+  AwakerConfig_148578_Name = {
+    Text = "শপথভঙ্গ·ওজিয়ার"
+  },
+  AwakerConfig_148578_Painter = {
+    Text = "বারাবারা"
+  },
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "নাইট আবারও অপরাজেয় ছায়ার বিরুদ্ধে ঢাল ও বল্লম তুলে ধরল, সে নিজের জন্য অর্জন করবে গৌরব, নয়তো বরণ করবে মৃত্যু。"
+  },
+  AwakerConfig_148578_Title = {
+    Text = "শপথভঙ্গ·ওজিয়ার"
+  },
+  AwakerConfig_148578_VoiceActor = {Text = "Otowa Rina"},
+  AwakerConfig_151844_Age = {
+    Text = "২২ ফেব্রুয়ারি"
+  },
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "·অলস অথচ বিদুষী ডাইনিটি নানা গুণসম্পন্ন ওষুধ তৈরি করে সতীর্থদের সহায়তা করতে বা শত্রুপক্ষকে বিঘ্নিত করতে পারে, তবে প্রতিটি পদক্ষেপের পরই সে অল্প সময়ের জন্য ঘুমিয়ে পড়ে।\n·তার প্রিয়জন হুমকি বা আক্রমণের শিকার হলে, সাধারণত উদাসীন এই ডাইনি ভয়ংকর শক্তির বিস্ফোরণ ঘটায়। কোনো শত্রুই তার ক্রোধের আঘাত অক্ষত অবস্থায় সহ্য করতে পারে না।\n·এই পর্যায়ে 50 স্তর, দক্ষতার স্তর 5 এবং আত্মজাগরণ 3-সহ ভিভিয়ান ও লোটানকে নিয়ে যুদ্ধে নামবে। যুদ্ধ শুরু হলে 300 শক্তি পাবে, প্রতি পালায় অতিরিক্ত 2টি কার্ড তুলবে এবং 2 অ্যারিথমেটিকা পাবে।"
+  },
+  AwakerConfig_151844_Gender = {
+    Text = "নারী"
+  },
+  AwakerConfig_151844_Introduction = {
+    Text = "কখনোই ডাইনির ঘুমে ব্যাঘাত ঘটিও না, সে তোমার ওপর দুর্দমনীয় ক্রোধ বর্ষণ করবে।"
+  },
+  AwakerConfig_151844_Name = {
+    Text = "ভিভিয়ান"
+  },
+  AwakerConfig_151844_Painter = {
+    Text = "বারাবারা"
+  },
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "কেউ বাঁচবে না—এমন মহাবিপর্যয় আসছে？ আচ্ছা、আচ্ছা，আগে ওকে আরেকটু ঘুমোতে দিই…"
+  },
+  AwakerConfig_151844_Title = {
+    Text = "ভিভিয়ান"
+  },
+  AwakerConfig_151844_VoiceActor = {
+    Text = "Yuduki Kazuka"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "আপনার কি ভদ্রতা বলে কিছু নেই？"
+  },
+  AwakerConfig_153811_Age = {Text = "?"},
+  AwakerConfig_153811_Gender = {
+    Text = "পুরুষ"
+  },
+  AwakerConfig_153811_Gi = {Text = "?"},
+  AwakerConfig_153811_Height = {Text = "?"},
+  AwakerConfig_153811_Introduction = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  AwakerConfig_153811_Name = {
+    Text = "তুলু: দেবরাজ"
+  },
+  AwakerConfig_153811_Painter = {
+    Text = "বারাবারা"
+  },
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  AwakerConfig_153811_Title = {
+    Text = "তুলু: দেবরাজ"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "Maruna"},
+  AwakerConfig_153811_Weight = {Text = "?"},
   AwakerConfig_15560_Age = {
     Text = "28শে অক্টোবর"
   },
@@ -320,7 +367,7 @@ local Text_AwakerConfig = readonly({
     Text = "প্যান্ডিয়া"
   },
   AwakerConfig_15560_VoiceActor = {
-    Text = "তাচিবানা ইউকি"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15560_Weight = {
     Text = "86 পাউন্ড"
@@ -349,9 +396,7 @@ local Text_AwakerConfig = readonly({
     Text = "তার ঘূর্ণায়মান পয়েন্ট জুতোর ডগায়, স্বপ্নলোক আর ঘৃণা নীলাভ শিখায় নৃত্য করে।"
   },
   AwakerConfig_15562_Title = {Text = "লিজ"},
-  AwakerConfig_15562_VoiceActor = {
-    Text = "আওইকে ইউকা"
-  },
+  AwakerConfig_15562_VoiceActor = {Text = "Aoike Yuka"},
   AwakerConfig_15562_Weight = {Text = "?"},
   AwakerConfig_15563_Age = {
     Text = "20শে আগস্ট"
@@ -381,7 +426,7 @@ local Text_AwakerConfig = readonly({
     Text = "তুলু"
   },
   AwakerConfig_15563_VoiceActor = {
-    Text = "মিয়াজোনো মিউমি"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15563_Weight = {
     Text = "70.5 পাউন্ড"
@@ -415,7 +460,7 @@ local Text_AwakerConfig = readonly({
     Text = "গোলিয়াথ"
   },
   AwakerConfig_15564_VoiceActor = {
-    Text = "কিনোশিতা আকিৎসুগু"
+    Text = "Kinoshita Akitsugu"
   },
   AwakerConfig_15564_Weight = {Text = "?"},
   AwakerConfig_15565_Age = {
@@ -480,7 +525,7 @@ local Text_AwakerConfig = readonly({
     Text = "সেলেস্ট"
   },
   AwakerConfig_15566_VoiceActor = {
-    Text = "ফুজিসাকি মোমোকো"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15566_Weight = {Text = "?"},
   AwakerConfig_15567_Age = {
@@ -541,7 +586,7 @@ local Text_AwakerConfig = readonly({
     Text = "রামোনা: টাইমওর্ন"
   },
   AwakerConfig_15568_VoiceActor = {
-    Text = "ইয়ামামোতো আই"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15568_Weight = {
     Text = "102 পাউন্ড"
@@ -571,7 +616,7 @@ local Text_AwakerConfig = readonly({
     Text = "লোতান"
   },
   AwakerConfig_15569_VoiceActor = {
-    Text = "মিয়াজোনো মিউমি"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15569_Weight = {Text = "25 টন"},
   AwakerConfig_15570_Age = {
@@ -595,7 +640,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15570_Title = {Text = "ডল"},
   AwakerConfig_15570_VoiceActor = {
-    Text = "উওতানি কায়ো"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15570_Weight = {
     Text = "90 পাউন্ড"
@@ -628,7 +673,7 @@ local Text_AwakerConfig = readonly({
     Text = "কারেন"
   },
   AwakerConfig_15571_VoiceActor = {
-    Text = "নিনোমিয়া ইউকিনো"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15571_Weight = {
     Text = "99 পাউন্ড"
@@ -660,9 +705,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15572_Title = {
     Text = "ক্যাসিয়া"
   },
-  AwakerConfig_15572_VoiceActor = {
-    Text = "নানাও রিন"
-  },
+  AwakerConfig_15572_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15572_Weight = {
     Text = "99 পাউন্ড"
   },
@@ -685,13 +728,13 @@ local Text_AwakerConfig = readonly({
     Text = "বারাবারা"
   },
   AwakerConfig_15573_SummonSlogan = {
-    Text = "\"হুম? জেলিফিশ? জেলি?\""
+    Text = "「হুম? জেলিফিশ? জেলি?」"
   },
   AwakerConfig_15573_Title = {
     Text = "অরিটা"
   },
   AwakerConfig_15573_VoiceActor = {
-    Text = "তামুরা ইউকারি"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15573_Weight = {
     Text = "45 পাউন্ড"
@@ -724,7 +767,7 @@ local Text_AwakerConfig = readonly({
     Text = "টিঙ্কট"
   },
   AwakerConfig_15574_VoiceActor = {
-    Text = "ওকামোতো মিকা"
+    Text = "Okamoto Mika"
   },
   AwakerConfig_15574_Weight = {
     Text = "110 পাউন্ড"
@@ -757,7 +800,7 @@ local Text_AwakerConfig = readonly({
     Text = "ফারোস"
   },
   AwakerConfig_15575_VoiceActor = {
-    Text = "ফুজিসাকি মোমোকো"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15575_Weight = {Text = "?"},
   AwakerConfig_15576_Age = {
@@ -788,7 +831,7 @@ local Text_AwakerConfig = readonly({
     Text = "মার্ফি"
   },
   AwakerConfig_15576_VoiceActor = {
-    Text = "ওউচি আকানে"
+    Text = "Ouchi Akane"
   },
   AwakerConfig_15576_Weight = {
     Text = "92.5 পাউন্ড"
@@ -797,7 +840,7 @@ local Text_AwakerConfig = readonly({
     Text = "7ই মার্চ"
   },
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "·উন্মাদ বিস্ফোরণ আমাদের পক্ষকে স্থায়ী মৃত্যু প্রতিরোধ প্রদান করতে পারে।\n·মৃত্যু প্রতিরোধ ট্রিগার হওয়ার পর প্রতিরক্ষা ক্ষমতা এবং পুনরুদ্ধার ক্ষমতা উভয়ই বৃদ্ধি পাবে।\n·আত্মিক জ্ঞান জাগরণ এবং কমান্ড কার্ড উভয়ই প্রচুর পাল্টা আক্রমণ এবং শত্রুর <PowerIconKeywords:শক্তি> হ্রাস করতে পারে, একাধিক শত্রু এবং একাধিক আঘাতের বিরুদ্ধে সুবিধাজনক।\n·এই স্তরে, লেভেল 50, স্কিল লেভেল 5, আত্মা জাগরণ 3 এর ফিন্ট নিয়ে যুদ্ধ করুন, প্রতি রাউন্ডে 30 <EmbryoFusionIconKeywords:ভ্রূণ সংমিশ্রণ>, 10 পয়েন্ট উন্মাদ অর্জন করুন, শত্রু প্রথম দুই রাউন্ডে শক্তিবৃদ্ধি পাবে।"
+    Text = "· এক্সাল্ট আমাদের পক্ষকে স্থায়ী মৃত্যু প্রতিরোধ প্রদান করতে পারে।\n· মৃত্যু প্রতিরোধ সক্রিয় হওয়ার পর প্রতিরক্ষা ক্ষমতা এবং নিরাময় ক্ষমতা উভয়ই বৃদ্ধি পাবে।\n· জাগরণ এবং কমান্ড কার্ড উভয়ই প্রচুর পাল্টা আঘাত অর্জন করতে পারে এবং শত্রুর <PowerIconKeywords:শক্তি> হ্রাস করতে পারে, যা একাধিক শত্রু ও একাধিক আক্রমণের মুখোমুখি হওয়ার সময় সুবিধা দেয়।\n· এই স্তরে, স্তর 50, দক্ষতা স্তর 5, আত্মজাগরণ 3-এর ফেইন্টকে নিয়ে যুদ্ধে নামা হবে, প্রতি রাউন্ডে 30 <EmbryoFusionIconKeywords:ভ্রূণ সংমিশ্রণ>, 10 পয়েন্ট অ্যালিমাস পাওয়া যাবে এবং শত্রু প্রথম দুই রাউন্ডে শক্তিবৃদ্ধি লাভ করবে।"
   },
   AwakerConfig_15577_Characteristic = {
     Text = "মৃত্যু প্রতিরোধ    শক্তি ছিনিয়ে নেওয়া"
@@ -844,9 +887,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15578_Title = {
     Text = "জেনকিন"
   },
-  AwakerConfig_15578_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_15578_VoiceActor = {Text = "Maruna"},
   AwakerConfig_15578_Weight = {
     Text = "67 পাউন্ড"
   },
@@ -877,9 +918,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15579_Title = {
     Text = "উইঙ্কল"
   },
-  AwakerConfig_15579_VoiceActor = {
-    Text = "নানাও রিন"
-  },
+  AwakerConfig_15579_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15579_Weight = {
     Text = "123 পাউন্ড"
   },
@@ -910,9 +949,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15580_Title = {
     Text = "নিম্ফিয়া"
   },
-  AwakerConfig_15580_VoiceActor = {
-    Text = "শোউজি আয়ু"
-  },
+  AwakerConfig_15580_VoiceActor = {Text = "Shoji Ayu"},
   AwakerConfig_15580_Weight = {
     Text = "90 পাউন্ড"
   },
@@ -943,9 +980,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15581_Title = {
     Text = "লিলি"
   },
-  AwakerConfig_15581_VoiceActor = {
-    Text = "মোরি এরিকা"
-  },
+  AwakerConfig_15581_VoiceActor = {Text = "Mori Erika"},
   AwakerConfig_15581_Weight = {
     Text = "340 পাউন্ড"
   },
@@ -953,7 +988,7 @@ local Text_AwakerConfig = readonly({
     Text = "2রা জুলাই"
   },
   AwakerConfig_15582_AwakerIntroduction = {
-    Text = "কমান্ড কার্ডগুলোর নিজস্ব অনন্য আচার প্রভাব আছে, যা 「স্যাক্রামেন্ট」 রূপান্তর করে সেগুলোকে শক্তিশালী করে।\nএক্সাল্ট ব্যবহার করলে শুধু আরও 「স্যাক্রামেন্ট」ই মেলে না, আপনার শুঁড় ভঙ্গি অনুযায়ী ভিন্ন ভিন্ন প্রভাবও সৃষ্টি হয়।\nতিনটি রাউজ ক্ষমতা ধারাবাহিকভাবে সক্রিয় হয়, প্রতিটি আলাদা প্রভাব দেয়, এবং শেষ পর্যন্ত শক্তিশালী বাফ কার্ড 「দেবরাজ্যের মায়া」-র অবিরাম প্রাপ্তি নিশ্চিত করে।\nএই পর্যায়ে, মিরিয়াম এবং অরিটা (লেভেল 50, দক্ষতা লেভেল 5, আলোকপ্রাপ্তি স্তর 3) মোতায়েন রয়েছে। হাতের কার্ড সর্বোচ্চ সীমা +2। মিরিয়াম 35 আলিয়েমাস নিয়ে শুরু করে এবং প্রতি টার্নে 20 আলিয়েমাস অর্জন করে।"
+    Text = "কমান্ড কার্ডগুলোর নিজস্ব অনন্য <O07CardKeyWord:আচার> প্রভাব আছে, যা <O07CardKeyWord2:「স্যাক্রামেন্ট」> রূপান্তর করে সেগুলোকে শক্তিশালী করে।\nএক্সাল্ট ব্যবহার করলে শুধু আরও <O07CardKeyWord2:「স্যাক্রামেন্ট」>ই মেলে না, আপনার শুঁড় ভঙ্গি অনুযায়ী ভিন্ন ভিন্ন প্রভাবও সৃষ্টি হয়।\nতিনটি রাউজ ক্ষমতা ধারাবাহিকভাবে সক্রিয় হয়, প্রতিটি আলাদা প্রভাব দেয়, এবং শেষ পর্যন্ত শক্তিশালী বাফ কার্ড 「দেবরাজ্যের মায়া」-র অবিরাম প্রাপ্তি নিশ্চিত করে।\nএই পর্যায়ে, মিরিয়াম এবং অরিটা (লেভেল 50, দক্ষতা লেভেল 5, আলোকপ্রাপ্তি স্তর 3) মোতায়েন রয়েছে। হাতের কার্ড সর্বোচ্চ সীমা +2। মিরিয়াম 35 আলিয়েমাস নিয়ে শুরু করে এবং প্রতি টার্নে 20 আলিয়েমাস অর্জন করে।"
   },
   AwakerConfig_15582_Characteristic = {
     Text = "শুঁড় তৈরি    উন্মাদনা সহায়তা"
@@ -977,7 +1012,7 @@ local Text_AwakerConfig = readonly({
     Text = "মিরিয়াম"
   },
   AwakerConfig_15582_VoiceActor = {
-    Text = "কিতাজাকি হিতোমি"
+    Text = "Kitazaki Hitomi"
   },
   AwakerConfig_15582_Weight = {
     Text = "110 পাউন্ড"
@@ -1010,7 +1045,7 @@ local Text_AwakerConfig = readonly({
     Text = "হর্লা"
   },
   AwakerConfig_15583_VoiceActor = {
-    Text = "তাচিবানা ইউকি"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15583_Weight = {
     Text = "89 পাউন্ড"
@@ -1043,7 +1078,7 @@ local Text_AwakerConfig = readonly({
     Text = "সোরেল"
   },
   AwakerConfig_15584_VoiceActor = {
-    Text = "তামুরা ইউকারি"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15584_Weight = {
     Text = "130 পাউন্ড"
@@ -1075,9 +1110,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15585_Title = {
     Text = "ওজিয়ার"
   },
-  AwakerConfig_15585_VoiceActor = {
-    Text = "ওতোওয়া রিকানাদে"
-  },
+  AwakerConfig_15585_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15585_Weight = {
     Text = "66 পাউন্ড"
   },
@@ -1085,7 +1118,7 @@ local Text_AwakerConfig = readonly({
     Text = "2রা নভেম্বর"
   },
   AwakerConfig_15586_AwakerIntroduction = {
-    Text = "ওয়ান্ডার শক্তিশালী কাউন্টার সক্ষমতা রয়েছে, আর তার লিপ সক্রিয় করে এমন অনন্য প্রভাবও আছে。\nকার্ড ব্যবহার করে 「স্বপ্নটোপ「 সঞ্চয় করো, তারপর তা নমনীয়ভাবে ব্যয় করে তার সক্ষমতাগুলোকে শক্তিশালী করো। কাউন্টার স্তূপ করে শত্রুদের দুর্বল করো এবং ক্ষতি বাড়াও。\nএই পর্যায়ে, 「ওয়ান্ডা「 (লেভেল 50, স্কিল লেভেল 5, আলোকপ্রাপ্তি স্তর 3) মোতায়েন থাকবে।"
+    Text = "ওয়ান্ডার শক্তিশালী <RetaliateIconKeywords:কাউন্টার> সক্ষমতা রয়েছে, আর তার লিপ সক্রিয় করে এমন অনন্য প্রভাবও আছে。\nকার্ড ব্যবহার করে 「স্বপ্নটোপ「 সঞ্চয় করো, তারপর তা নমনীয়ভাবে ব্যয় করে তার সক্ষমতাগুলোকে শক্তিশালী করো। <RetaliateIconKeywords:কাউন্টার> স্তূপ করে শত্রুদের দুর্বল করো এবং ক্ষতি বাড়াও。\nএই পর্যায়ে, 「ওয়ান্ডা「 (লেভেল 50, স্কিল লেভেল 5, আলোকপ্রাপ্তি স্তর 3) মোতায়েন থাকবে।"
   },
   AwakerConfig_15586_Characteristic = {
     Text = "উচ্চ পাল্টা আক্রমণ    লাফ সক্রিয়করণ"
@@ -1109,7 +1142,7 @@ local Text_AwakerConfig = readonly({
     Text = "ওয়ান্ডা"
   },
   AwakerConfig_15586_VoiceActor = {
-    Text = "হোন্দা মারিকো"
+    Text = "Honda Mariko"
   },
   AwakerConfig_15586_Weight = {
     Text = "121 পাউন্ড"
@@ -1178,7 +1211,7 @@ local Text_AwakerConfig = readonly({
     Text = "আলভা"
   },
   AwakerConfig_15588_VoiceActor = {
-    Text = "নিনোমিয়া ইউকিনো"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15588_Weight = {
     Text = "143 পাউন্ড"
@@ -1211,7 +1244,7 @@ local Text_AwakerConfig = readonly({
     Text = "মার্ফি: ফক্সবর্ন"
   },
   AwakerConfig_15589_VoiceActor = {
-    Text = "নোতো মামিকো"
+    Text = "Noto Mamiko"
   },
   AwakerConfig_15589_Weight = {
     Text = "92.5 পাউন্ড"
@@ -1244,7 +1277,7 @@ local Text_AwakerConfig = readonly({
     Text = "ড্যাফোডিল"
   },
   AwakerConfig_15590_VoiceActor = {
-    Text = "কোশিমিজু আমি"
+    Text = "Koshimizu Ami"
   },
   AwakerConfig_15590_Weight = {
     Text = "132 পাউন্ড"
@@ -1274,7 +1307,7 @@ local Text_AwakerConfig = readonly({
     Text = "আইগিস"
   },
   AwakerConfig_15591_VoiceActor = {
-    Text = "ইয়ামামোতো আয়ানো"
+    Text = "Yamamoto Ayano"
   },
   AwakerConfig_15591_Weight = {
     Text = "70 পাউন্ড"
@@ -1306,9 +1339,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15592_Title = {
     Text = "সাঙ্গা"
   },
-  AwakerConfig_15592_VoiceActor = {
-    Text = "ওতোওয়া রিকানাদে"
-  },
+  AwakerConfig_15592_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15592_Weight = {
     Text = "176 পাউন্ড"
   },
@@ -1339,9 +1370,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15593_Title = {
     Text = "জেনকিন"
   },
-  AwakerConfig_15593_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_15593_VoiceActor = {Text = "Maruna"},
   AwakerConfig_15593_Weight = {
     Text = "67 পাউন্ড"
   },
@@ -1373,7 +1402,7 @@ local Text_AwakerConfig = readonly({
     Text = "কেকাস"
   },
   AwakerConfig_15594_VoiceActor = {
-    Text = "হোশিনো কেইগো"
+    Text = "Hoshino Keigo"
   },
   AwakerConfig_15594_Weight = {
     Text = "114.6 পাউন্ড"
@@ -1403,7 +1432,7 @@ local Text_AwakerConfig = readonly({
     Text = "রামোনা"
   },
   AwakerConfig_15595_VoiceActor = {
-    Text = "ইয়ামামোতো আই"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15595_Weight = {
     Text = "102 পাউন্ড"
@@ -1412,7 +1441,7 @@ local Text_AwakerConfig = readonly({
     Text = "19শে এপ্রিল"
   },
   AwakerConfig_15596_AwakerIntroduction = {
-    Text = "থাইসের অনন্য সক্ষমতা হলো কার্ড অনুলিপি করা, আর অনুলিপিকৃত কার্ডগুলোর অ্যারিথমেটিকা ব্যয় কমে যায়。\nরাউজ হলে, পবিত্রতার উত্তরাধিকারী লাভ করো। ক্যারো চরিত্রের এক্সাল্ট দ্বারা এটি গ্রাসিত হলে, গ্রাস প্রভাব দুইবার সক্রিয় হয়। পসি মুক্ত করো যখন, 「এমব্রিও「‑কে পবিত্রতার উত্তরাধিকারীতে রূপান্তর করো。\nএই পর্যায়ে, তুমি জাগরণকারী 「থাইস「 এবং 「「রামোনা」「 (লেভেল 50, স্কিল লেভেল 5, আলোকপ্রাপ্তি স্তর 3)‑কে, টিনি উইশ পসির সঙ্গে মোতায়েন করবে।"
+    Text = "থাইসের অনন্য সক্ষমতা হলো কার্ড অনুলিপি করা, যা <DerivativeCardKeywords_10:পবিত্র সন্তান> এবং <DerivativeCardKeywords_2:বিশুদ্ধ হৃদয়> অন্তর্ভুক্ত করে, আর অনুলিপিকৃত কার্ডগুলোর অ্যারিথমেটিকা ব্যয় কমে যায়。\nরাউজ হলে, পবিত্রতার উত্তরাধিকারী লাভ করো। ক্যারো চরিত্রের এক্সাল্ট দ্বারা এটি গ্রাসিত হলে, গ্রাস প্রভাব দুইবার সক্রিয় হয়। পসি মুক্ত করো যখন, 「এমব্রিও「‑কে পবিত্রতার উত্তরাধিকারীতে রূপান্তর করো。\nএই পর্যায়ে, তুমি জাগরণকারী 「থাইস「 এবং 「「রামোনা」「 (লেভেল 50, স্কিল লেভেল 5, আলোকপ্রাপ্তি স্তর 3)‑কে, টিনি উইশ পসির সঙ্গে মোতায়েন করবে।"
   },
   AwakerConfig_15596_Characteristic = {
     Text = "কার্ড অনুলিপি    উন্মাদনা সরবরাহ"
@@ -1436,7 +1465,7 @@ local Text_AwakerConfig = readonly({
     Text = "থাইস"
   },
   AwakerConfig_15596_VoiceActor = {
-    Text = "ইয়ামামোতো আই"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15596_Weight = {
     Text = "149 পাউন্ড"
@@ -1465,7 +1494,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15597_Title = {Text = "লি"},
   AwakerConfig_15597_VoiceActor = {
-    Text = "কোসাকা হোনাৎসু"
+    Text = "Kosaka Honoka"
   },
   AwakerConfig_15597_Weight = {
     Text = "91 পাউন্ড"
@@ -1498,7 +1527,7 @@ local Text_AwakerConfig = readonly({
     Text = "উভহাশ"
   },
   AwakerConfig_15598_VoiceActor = {
-    Text = "মোরিতা এনোন"
+    Text = "Morita Kaito"
   },
   AwakerConfig_15598_Weight = {
     Text = "190 পাউন্ড"
@@ -1531,7 +1560,7 @@ local Text_AwakerConfig = readonly({
     Text = "সালভাদোর"
   },
   AwakerConfig_15599_VoiceActor = {
-    Text = "কুসুনোকি তাইতেন"
+    Text = "Kusunoki Taiten"
   },
   AwakerConfig_15599_Weight = {
     Text = "165 পাউন্ড"
@@ -1565,7 +1594,7 @@ local Text_AwakerConfig = readonly({
     Text = "অ্যাগ্রিপা"
   },
   AwakerConfig_15600_VoiceActor = {
-    Text = "ইশিকাওয়া আসুনা"
+    Text = "Ishikawa Anna"
   },
   AwakerConfig_15600_Weight = {
     Text = "90 পাউন্ড"
@@ -1585,14 +1614,12 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15601_Introduction = {
     Text = "বিভিন্ন রূপে ভিন্ন ভিন্ন জগতে নিজেকে মানিয়ে নেয়, এক শিকারির মতো আচরণ করে যে ক্রমাগত 「বিষণ্ণ」 ও 「উন্মত্ত」 ব্যক্তিত্বের মধ্যে দোল খায়।"
   },
-  AwakerConfig_15601_Name = {Text = "\"২৪\""},
   AwakerConfig_15601_Painter = {
     Text = "বারাবারা"
   },
   AwakerConfig_15601_SummonSlogan = {
     Text = "হিস্টিরিয়া, সাইকোসিস, নিউরাসথেনিয়া, মৃগীরোগ... সংক্ষেপে, সে এক উন্মাদ নারী।"
   },
-  AwakerConfig_15601_Title = {Text = "\"২৪\""},
   AwakerConfig_15601_VoiceActor = {
     Text = "ইতো সাৎসুকি"
   },
@@ -1625,7 +1652,7 @@ local Text_AwakerConfig = readonly({
     Text = "মেল্টডাউন·ডল"
   },
   AwakerConfig_15602_VoiceActor = {
-    Text = "উওতানি কায়ো"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15602_Weight = {
     Text = "89.9 পাউন্ড"
@@ -1655,9 +1682,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15603_Title = {
     Text = "এরিকা"
   },
-  AwakerConfig_15603_VoiceActor = {
-    Text = "মিউরা কোকি"
-  },
+  AwakerConfig_15603_VoiceActor = {Text = "Miura Saki"},
   AwakerConfig_15603_Weight = {
     Text = "183 পাউন্ড"
   },
@@ -1685,13 +1710,13 @@ local Text_AwakerConfig = readonly({
     Text = "বারাবারা"
   },
   AwakerConfig_15604_SummonSlogan = {
-    Text = "\"শেষবারের মতো আরেকটা জুয়া কেমন হয়? এবার, আমাদের ভবিষ্যৎটাই বাজি রাখি।\""
+    Text = "「শেষবারের মতো আরেকটা জুয়া কেমন হয়? এবার, আমাদের ভবিষ্যৎটাই বাজি রাখি।」"
   },
   AwakerConfig_15604_Title = {
     Text = "রাইকার"
   },
   AwakerConfig_15604_VoiceActor = {
-    Text = "হাই চুং-উ সেই"
+    Text = "Takanaka Yusei"
   },
   AwakerConfig_15604_Weight = {
     Text = "102 পাউন্ড"
@@ -1724,7 +1749,7 @@ local Text_AwakerConfig = readonly({
     Text = "তাবিল"
   },
   AwakerConfig_54116_VoiceActor = {
-    Text = "ইয়ামামোতো আই"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_54116_Weight = {Text = "???"},
   AwakerConfig_54117_Age = {
@@ -1752,7 +1777,7 @@ local Text_AwakerConfig = readonly({
     Text = "হামেল্ন"
   },
   AwakerConfig_54117_VoiceActor = {
-    Text = "নোমিয়া কাজুনোরি"
+    Text = "Nomiya Kazunori"
   },
   AwakerConfig_54117_Weight = {
     Text = "121 পাউন্ড"
@@ -1764,17 +1789,15 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77911_Gi = {Text = "?"},
   AwakerConfig_77911_Height = {Text = "?"},
   AwakerConfig_77911_Name = {
-    Text = "শকুন"
+    Text = "ভালচার"
   },
   AwakerConfig_77911_Painter = {
     Text = "বারাবারা"
   },
   AwakerConfig_77911_Title = {
-    Text = "শকুন"
+    Text = "ভালচার"
   },
-  AwakerConfig_77911_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_77911_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77911_Weight = {Text = "?"},
   AwakerConfig_77913_Age = {
     Text = "30 আগস্ট"
@@ -1800,9 +1823,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77913_Title = {
     Text = "কাথিগু-রা"
   },
-  AwakerConfig_77913_VoiceActor = {
-    Text = "ইউকো তোবা"
-  },
+  AwakerConfig_77913_VoiceActor = {Text = "Toba Yuko"},
   AwakerConfig_77913_Weight = {
     Text = "135 পাউন্ড"
   },
@@ -1821,9 +1842,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77914_Title = {
     Text = "র‍্যান্টেগোস"
   },
-  AwakerConfig_77914_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_77914_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77914_Weight = {Text = "?"},
   AwakerConfig_77917_Age = {
     Text = "20শে জুন"
@@ -1850,7 +1869,7 @@ local Text_AwakerConfig = readonly({
     Text = "পলাক্স"
   },
   AwakerConfig_77917_VoiceActor = {
-    Text = "মিতসুআকি আইজাওয়া"
+    Text = "Aizawa Mitsuaki"
   },
   AwakerConfig_77917_Weight = {
     Text = "141 পাউন্ড"
@@ -1868,7 +1887,7 @@ local Text_AwakerConfig = readonly({
     Text = "ভাগ্যের বুনকর, সে সুতো দিয়ে ভাগ্য বুনে চরকার নিচে শান্তি রক্ষা করে, এবং ছেদনের শক্তি দিয়ে অশুদ্ধতা কেটে ফেলে।"
   },
   AwakerConfig_77918_Name = {
-    Text = "অ্যারাকনি"
+    Text = "আরাকনি"
   },
   AwakerConfig_77918_Painter = {
     Text = "বারাবারা"
@@ -1877,10 +1896,10 @@ local Text_AwakerConfig = readonly({
     Text = "অসংখ্য সুতো আরাকনের চরকায় একত্রিত হয়। সে পুতুলদের জন্য পূর্বনির্ধারিত ভাগ্য বোনে, আর নিজের জন্য বোনে এক চিরন্তন কারাগার।"
   },
   AwakerConfig_77918_Title = {
-    Text = "অ্যারাকনি"
+    Text = "আরাকনি"
   },
   AwakerConfig_77918_VoiceActor = {
-    Text = "ওওনিশি সাওরি"
+    Text = "Onishi Saori"
   },
   AwakerConfig_77918_Weight = {
     Text = "135 পাউন্ড"
@@ -1898,7 +1917,7 @@ local Text_AwakerConfig = readonly({
     Text = "পরীর দেওয়া উপহারের মূল্য আগে থেকেই গোপনে নির্ধারিত ছিল, ফ্যাকাশে দেহ অগণিত লোভী অতৃপ্ত আত্মাকে গ্রাস করেছে।"
   },
   AwakerConfig_77921_Name = {
-    Text = "কারাবু"
+    Text = "কারাব"
   },
   AwakerConfig_77921_Painter = {
     Text = "বারাবারা"
@@ -1907,10 +1926,10 @@ local Text_AwakerConfig = readonly({
     Text = "পরী আশীর্বাদ করুক, উৎসর্গ স্বাগত! হে দাতা, কোন মূল্যমানের কিছু নেবেন?"
   },
   AwakerConfig_77921_Title = {
-    Text = "কারাবু"
+    Text = "কারাব"
   },
   AwakerConfig_77921_VoiceActor = {
-    Text = "কুগিমিয়া রিয়ে"
+    Text = "Kugimiya Rie"
   },
   AwakerConfig_77922_Age = {
     Text = "3রা অক্টোবর"
@@ -1936,9 +1955,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77922_Title = {
     Text = "করপোস্যান্ট"
   },
-  AwakerConfig_77922_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_77922_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77922_Weight = {
     Text = "145 পাউন্ড"
   },
@@ -1970,7 +1987,7 @@ local Text_AwakerConfig = readonly({
     Text = "ক্যাস্টর"
   },
   AwakerConfig_77923_VoiceActor = {
-    Text = "কাতো শিনইয়া"
+    Text = "Kato Shinya"
   },
   AwakerConfig_77923_Weight = {
     Text = "205 পাউন্ড"
@@ -1982,17 +1999,15 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77924_Gi = {Text = "?"},
   AwakerConfig_77924_Height = {Text = "?"},
   AwakerConfig_77924_Name = {
-    Text = "শান্টাক"
+    Text = "শান্টাক পাখি"
   },
   AwakerConfig_77924_Painter = {
     Text = "বারাবারা"
   },
   AwakerConfig_77924_Title = {
-    Text = "শান্টাক"
+    Text = "শান্টাক পাখি"
   },
-  AwakerConfig_77924_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_77924_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77924_Weight = {Text = "?"},
   AwakerConfig_77925_Age = {
     Text = "16ই আগস্ট"
@@ -2069,9 +2084,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77927_Title = {
     Text = "কালো ফারাও"
   },
-  AwakerConfig_77927_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_77927_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77927_Weight = {Text = "?"},
   AwakerConfig_77928_Age = {Text = "?"},
   AwakerConfig_77928_Gender = {
@@ -2080,37 +2093,16 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77928_Gi = {Text = "?"},
   AwakerConfig_77928_Height = {Text = "?"},
   AwakerConfig_77928_Name = {
-    Text = "আফোরগোমন"
+    Text = "আফোর্গোমন"
   },
   AwakerConfig_77928_Painter = {
     Text = "বারাবারা"
   },
   AwakerConfig_77928_Title = {
-    Text = "আফোরগোমন"
+    Text = "আফোর্গোমন"
   },
-  AwakerConfig_77928_VoiceActor = {
-    Text = "মারুনা"
-  },
+  AwakerConfig_77928_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77928_Weight = {Text = "?"},
-  AwakerConfig_78754_Age = {Text = "?"},
-  AwakerConfig_78754_Gender = {
-    Text = "নারী"
-  },
-  AwakerConfig_78754_Gi = {Text = "?"},
-  AwakerConfig_78754_Height = {Text = "?"},
-  AwakerConfig_78754_Name = {
-    Text = "অরিজিন স্লিপিং লর্ড"
-  },
-  AwakerConfig_78754_Painter = {
-    Text = "বারাবারা"
-  },
-  AwakerConfig_78754_Title = {
-    Text = "অরিজিন স্লিপিং লর্ড"
-  },
-  AwakerConfig_78754_VoiceActor = {
-    Text = "মারুনা"
-  },
-  AwakerConfig_78754_Weight = {Text = "?"},
   AwakerConfig_78840_Age = {Text = "?"},
   AwakerConfig_78840_Characteristic = {
     Text = "কার্ড অনুসন্ধান করুন    বহু-আঘাতের ক্ষতি"
@@ -2130,7 +2122,7 @@ local Text_AwakerConfig = readonly({
     Text = "মিথাগ স্কুল বিড়াল"
   },
   AwakerConfig_78840_VoiceActor = {
-    Text = "ইয়ামামোতো আই"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78840_Weight = {Text = "?"},
   AwakerConfig_78841_Age = {Text = "?"},
@@ -2152,7 +2144,7 @@ local Text_AwakerConfig = readonly({
     Text = "মিথাগ স্কুল বিড়াল"
   },
   AwakerConfig_78841_VoiceActor = {
-    Text = "ইয়ামামোতো আই"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78841_Weight = {Text = "?"},
   AwakerConfig_94450_Age = {
@@ -2183,34 +2175,10 @@ local Text_AwakerConfig = readonly({
     Text = "মুশেট"
   },
   AwakerConfig_94450_VoiceActor = {
-    Text = "হাসেগাওয়া ইকুমি"
+    Text = "Hasegawa Ikumi"
   },
   AwakerConfig_94450_Weight = {
     Text = "99 পাউন্ড"
-  },
-  AwakerConfig_94451_Age = {
-    Text = "5ই মে"
-  },
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·একসময় ক্রোধ নিয়ে মৃত্যুবরণ করা নাইট, এখনও তার দেহে অনিয়ন্ত্রিত কালো কাদা উথলে ওঠে, নতুন করে খুঁজে পাওয়া রক্ষার যোগ্য কিছুর জন্য সে লড়াই করে।\n·「অন্ধকার স্রোত」 ক্রমাগত জমার সাথে সাথে ক্ষতি ক্রমশ বাড়তে থাকে, নিজের উপর বোঝাও ভারী হয়; সংকটের মুহূর্তে 「অন্ধকার স্রোত」 সম্পূর্ণরূপে রক্ষার শক্তিতে রূপান্তরিত হয়।\n·এই স্তরে, স্তর 50, দক্ষতা স্তর 5, আত্মজাগরণ 3 সহ শপথভঙ্গকারী·ওজিয়ারকে নিয়ে যুদ্ধে নামা হবে, রাউন্ড শুরুতে 3টি কার্ড তোলা হবে, 3 পয়েন্ট অ্যারিথমেটিকা অর্জিত হবে, সমস্ত জাগরণকারী 20 অ্যালিমাস অর্জন করবে।"
-  },
-  AwakerConfig_94451_Gender = {
-    Text = "পুরুষ"
-  },
-  AwakerConfig_94451_Introduction = {
-    Text = "যে নাইট সব হারিয়েছিল, যখন সমস্ত পাপের বোঝা বহন করা হলো, সে আবার রক্ষার শপথ নিল।"
-  },
-  AwakerConfig_94451_Name = {
-    Text = "শপথভঙ্গ·ওজিয়ার"
-  },
-  AwakerConfig_94451_Painter = {
-    Text = "বারাবারা"
-  },
-  AwakerConfig_94451_Title = {
-    Text = "জেনেসিস: ওজিয়ার"
-  },
-  AwakerConfig_94451_VoiceActor = {
-    Text = "মারুনা"
   },
   AwakerConfig_95786_Age = {
     Text = "20শে নভেম্বর"
@@ -2237,7 +2205,7 @@ local Text_AwakerConfig = readonly({
     Text = "ডোরেসেইন"
   },
   AwakerConfig_95786_VoiceActor = {
-    Text = "তাকেহিতো কোয়াসু"
+    Text = "Koyasu Takehito"
   }
 })
 return Text_AwakerConfig

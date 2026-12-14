@@ -136,6 +136,10 @@ function ActivityMainPanel:_OnChangeActivityShow(_, activityTid, prevActivityTid
     activityTid = self.model.trialTidList[1]
   end
   if activityTid == self.model.trialTidList[1] and self.compMap[activityTid] then
+    local oldComp = self.compMap[activityTid]
+    if oldComp and oldComp.StopConfigLoopVideo then
+      oldComp:StopConfigLoopVideo()
+    end
     self.compMap[activityTid] = nil
   end
   local comp = self.compMap[activityTid]
@@ -302,8 +306,7 @@ function ActivityMainPanel:_UpdateTabItem(childBinder, go, index)
   end
   
   local function _OnFinished()
-    do return ActivityTrialUIUtils.GetActivityHasFinish end
-    return ActivityTrialUIUtils.GetActivityHasFinish, activityTid
+    return ActivityTrialUIUtils.GetActivityHasFinish(activityTid)
   end
   
   local activityTabUI = childBinder:BindComponent(ActivityTabListItem(go, activityTid, _OnTabClick, _OnSelectTab, self.currActivityTid, _OnFinished, self.model))

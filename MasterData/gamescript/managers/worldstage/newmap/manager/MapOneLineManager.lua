@@ -1,24 +1,22 @@
 local MapOneLineManager, Super = System.NewClass("MapOneLineManager", MapNetEventManager)
 MapOneLineManager.BeforeEnterUid = nil
 MapOneLineManager.PrintInterval = 15
+MapOneLineManager.PendingTriggerTimeout = 5
 local BlockTriggerUrls = {
   Urls.AlertConfirm2Panel,
-  Urls.WorldStageRelicSelectPanel,
-  Urls.WorldStageRelicThreeSelectPanel,
-  Urls.WorldStageRelicShowPanel,
-  Urls.WorldStageSelectSingleCardPanel,
-  Urls.WorldStageCardSelectPanel,
-  Urls.WorldStageBattleRewardPanel,
-  Urls.WorldStageCardFlyPanel,
+  Urls.WorldStageRelicSelectView,
+  Urls.WorldStageRelicThreeSelectView,
+  Urls.WorldStageRelicShowView,
+  Urls.WorldStageSelectSingleCardView,
+  Urls.WorldStageCardSelectView,
+  Urls.WorldStageBattleRewardView,
+  Urls.WorldStageCardFlyView,
   Urls.CardFeatureInfoPanel,
-  Urls.WorldStageNewShopPanel,
+  Urls.WorldStageNewShopView,
   Urls.CopySpecialShopView,
-  Urls.WorldStageAwakerSelectPanel,
-  Urls.DbgMainCopyAwakerSelectionPanel,
-  Urls.WorldStageCurseCardPanel,
-  Urls.WorldStageRemoveCardConfirm,
-  Urls.WorldStageShopCardPanel,
-  Urls.WorldStageShopConfirmPanel
+  Urls.WorldStageCopyAwakerSelectionView,
+  Urls.WorldStageShopCardView,
+  Urls.WorldStageShopConfirmView
 }
 
 function MapOneLineManager:ctor()
@@ -30,6 +28,9 @@ function MapOneLineManager:ctor()
   self._markTriggeredUidDict = {}
   self.deleteUids = {}
   self._isNeedTrigger = false
+  self._pauseTriggerForGmJump = false
+  self._pendingTriggerUid = nil
+  self._pendingTriggerTimer = nil
   self._lastPrintTime = 0
   print("[MapOneLineManager] ctor - 管理器创建")
 end
@@ -87,7 +88,7 @@ function MapOneLineManager:_PrintState(prefix)
     end
   end
   local finishedNamesStr = #finishedNames > 0 and table.concat(finishedNames, ",") or "none"
-  print(string.format("%s State - curGear:%s, needTrigger:%s, gears:%d/%d finished, triggerDatas:%d, isRecovering:%s", prefix, curUidName or "nil", self._isNeedTrigger and "true" or "false", finishedCount, gearCount, triggerDataCount, self.isRecovering and "true" or "false"))
+  print(string.format("%s State - curGear:%s, needTrigger:%s, pending:%s, gears:%d/%d finished, triggerDatas:%d, isRecovering:%s", prefix, curUidName or "nil", self._isNeedTrigger and "true" or "false", tostring(self._pendingTriggerUid), finishedCount, gearCount, triggerDataCount, self.isRecovering and "true" or "false"))
   print(string.format("%s NextNode: [%s], FinishedNodes: [%s]", prefix, nextGearName, finishedNamesStr))
 end
 
@@ -133,7 +134,7 @@ function MapOneLineManager:OnTick()
     self:_TryPrintDebug("[MapOneLineManager]Process trigger data")
     return
   end
-  if UIManager.Instance:GetWindow(Urls.WorldStageEventPanel) then
+  if UIManager.Instance:GetWindow(Urls.WorldStageEventView) then
     self:_TryPrintDebug("[MapOneLineManager]Stop by event panel open")
     return
   end
@@ -154,6 +155,7 @@ function MapOneLineManager:StopTick()
     self.binder:StopTimer(self._tickTimer)
     self._tickTimer = nil
   end
+  self:_StopPendingTriggerTimer()
 end
 
 function MapOneLineManager:OnWorldReadyExit()
@@ -266,11 +268,108 @@ function MapOneLineManager:GetNeedTrigger()
   return self._isNeedTrigger
 end
 
+function MapOneLineManager.GetRunningInstance()
+  local stageComp = WorldStageManager.Instance and WorldStageManager.Instance:GetCurStageComp()
+  if not (stageComp and stageComp.map and stageComp.IsOneLineMap) or not stageComp:IsOneLineMap() then
+    return nil
+  end
+  return stageComp.map:GetComponent(MapOneLineManager)
+end
+
+function MapOneLineManager.HandleGmJumpNotice(targetX)
+  local mgr = MapOneLineManager.GetRunningInstance()
+  if mgr then
+    mgr:ApplyGmJumpToX(targetX)
+  end
+end
+
+function MapOneLineManager.ResumeAfterGmJumpFailed()
+  local mgr = MapOneLineManager.GetRunningInstance()
+  if not mgr then
+    return
+  end
+  mgr:SetPauseTriggerForGmJump(false)
+  mgr:SetNeedTrigger(true)
+end
+
+function MapOneLineManager:ApplyGmJumpToX(targetX)
+  targetX = tonumber(targetX)
+  if not (self.gears and targetX) or targetX <= 0 then
+    return
+  end
+  print(string.format("[MapOneLineManager] ApplyGmJumpToX - targetX:%s", targetX))
+  self:SetPauseTriggerForGmJump(false)
+  self:_CloseJumpOverlayUIs()
+  self:_DiscardPendingCmdData()
+  self:_FinishGearsBeforeX(targetX)
+  for _, gear in ipairs(self.gears) do
+    if tonumber(gear.x) == targetX then
+      self.curUid = gear.uid
+      break
+    end
+  end
+  self:SetNeedTrigger(false)
+  self:_PrintState("[MapOneLineManager] ApplyGmJumpToX")
+end
+
+function MapOneLineManager:_FinishGearsBeforeX(targetX)
+  targetX = tonumber(targetX)
+  local skippedOver = false
+  if not self.gears or not targetX then
+    return skippedOver
+  end
+  local targetIndex
+  for i, gear in ipairs(self.gears) do
+    if tonumber(gear.x) == targetX then
+      targetIndex = i
+      break
+    end
+  end
+  if not targetIndex then
+    return skippedOver
+  end
+  for i = 1, targetIndex - 1 do
+    local gear = self.gears[i]
+    if not gear.isFinished and gear.state ~= cd.GearState.Finished then
+      if i < targetIndex - 1 then
+        skippedOver = true
+      end
+      gear.isFinished = true
+      gear.state = cd.GearState.Finished
+      print(string.format("[MapOneLineManager] _FinishGearsBeforeX - 标记完成 uid:%s x:%s", gear.uid, gear.x))
+    end
+  end
+  for svrData in pairs(table.clone(self._TriggerDatas)) do
+    local gear = self:GetGearInfo(svrData.uid)
+    if gear and tonumber(gear.x) and targetX > tonumber(gear.x) then
+      self._TriggerDatas[svrData] = nil
+    end
+  end
+  return skippedOver
+end
+
+function MapOneLineManager:_CloseJumpOverlayUIs()
+  UIManager.Instance:ClearSceneOpenUIQueue(cd.SceneType.Copies)
+  for _, url in ipairs(BlockTriggerUrls) do
+    UIManager.Instance:CloseByUrl(url)
+  end
+  UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
+end
+
+function MapOneLineManager:_DiscardPendingCmdData()
+  local stageComp = WorldStageManager.Instance and WorldStageManager.Instance:GetCurStageComp()
+  local cmdDataComp = stageComp and stageComp.cmdDataComp
+  if cmdDataComp and cmdDataComp.DiscardPendingCmdData then
+    cmdDataComp:DiscardPendingCmdData()
+  end
+end
+
 function MapOneLineManager:OnShow()
 end
 
 function MapOneLineManager:OnMapEnterFinished()
   print("[MapOneLineManager] OnMapEnterFinished - 地图进入完成")
+  self:SetPauseTriggerForGmJump(false)
   self:_RemoveGearDelete(self.protoCacheData)
   if self.protoCacheData and table.next(self.protoCacheData) then
     print("[MapOneLineManager] OnMapEnterFinished - 处理缓存协议数据")
@@ -288,15 +387,34 @@ function MapOneLineManager:_RemoveGearDelete(protoCacheData)
   end
 end
 
+function MapOneLineManager:SetPauseTriggerForGmJump(pause)
+  self._pauseTriggerForGmJump = pause and true or false
+  if pause then
+    self:SetNeedTrigger(false)
+  end
+end
+
 function MapOneLineManager:TriggerNextGear()
+  if self._pauseTriggerForGmJump then
+    print("[MapOneLineManager] TriggerNextGear - GM跳转前暂停，等待当前节点领奖完成")
+    return
+  end
   print("[MapOneLineManager] TriggerNextGear - 开始查找下一个未完成的节点")
   local found = false
   local gearCount = self.gears and #self.gears or 0
   for i, gear in ipairs(self.gears) do
     if not gear.isFinished and gear.state ~= cd.GearState.Finished then
+      if self:_ShouldWaitForGear(gear) then
+        local gearName = self:GetGearNameByUid(gear.uid)
+        print(string.format("[MapOneLineManager] TriggerNextGear - 等待已在进行的节点 [%d/%d] %s, uid:%s, state:%s, pending:%s", i, gearCount, gearName, gear.uid, gear.state, tostring(self._pendingTriggerUid)))
+        self:SetNeedTrigger(true)
+        return
+      end
       self.curUid = gear.uid
       local gearName = self:GetGearNameByUid(gear.uid)
       print(string.format("[MapOneLineManager] TriggerNextGear - 找到节点 [%d/%d] %s, uid:%s, type:%s, tid:%s, state:%s", i, gearCount, gearName, gear.uid, gear.type, gear.tid, gear.state))
+      self:SetNeedTrigger(false)
+      self:_SetPendingTriggerUid(gear.uid)
       self:ReqTrigger(gear.uid)
       found = true
       break
@@ -305,6 +423,91 @@ function MapOneLineManager:TriggerNextGear()
   if not found then
     print("[MapOneLineManager] TriggerNextGear - 未找到未完成的节点，所有节点已完成")
   end
+end
+
+function MapOneLineManager:_ShouldWaitForGear(gear)
+  if not gear then
+    return false
+  end
+  if self._pendingTriggerUid == gear.uid then
+    return true
+  end
+  if self._markTriggeredUidDict[gear.uid] then
+    return true
+  end
+  for svrData in pairs(self._TriggerDatas) do
+    if svrData.uid == gear.uid then
+      return true
+    end
+  end
+  return false
+end
+
+function MapOneLineManager:_RemoveTriggerDatasByUid(uid)
+  if not uid then
+    return 0
+  end
+  local removed = 0
+  for svrData in pairs(table.clone(self._TriggerDatas)) do
+    if svrData.uid == uid then
+      self._TriggerDatas[svrData] = nil
+      removed = removed + 1
+    end
+  end
+  return removed
+end
+
+function MapOneLineManager:_GetMaxQueuedTriggerVersion(uid)
+  local maxVersion = 0
+  if not uid then
+    return maxVersion
+  end
+  for svrData in pairs(self._TriggerDatas) do
+    if svrData.uid == uid then
+      local version = svrData.triggerVersion or 0
+      if maxVersion < version then
+        maxVersion = version
+      end
+    end
+  end
+  return maxVersion
+end
+
+function MapOneLineManager:_StopPendingTriggerTimer()
+  if self._pendingTriggerTimer and self.binder then
+    self.binder:StopTimer(self._pendingTriggerTimer)
+  end
+  self._pendingTriggerTimer = nil
+end
+
+function MapOneLineManager:_SetPendingTriggerUid(uid)
+  self:_StopPendingTriggerTimer()
+  self._pendingTriggerUid = uid
+  if not uid or not self.binder then
+    return
+  end
+  local timeout = MapOneLineManager.PendingTriggerTimeout
+  self._pendingTriggerTimer = self.binder:BindTimer(timeout, 0, nil, function()
+    self._pendingTriggerTimer = nil
+    if self._pendingTriggerUid ~= uid then
+      return
+    end
+    print(string.format("[MapOneLineManager] pending timeout uid:%s after %.1fs, allow retry", tostring(uid), timeout))
+    self._pendingTriggerUid = nil
+    self:SetNeedTrigger(true)
+  end)
+end
+
+function MapOneLineManager:_ClearPendingTriggerUid(uid)
+  if nil == uid or self._pendingTriggerUid == uid then
+    self:_StopPendingTriggerTimer()
+    self._pendingTriggerUid = nil
+  end
+end
+
+function MapOneLineManager:_OnEnterBattleSkipped(reason)
+  print(string.format("[MapOneLineManager] EnterBattle skipped - %s, curUid:%s", reason or "unknown", tostring(self.curUid)))
+  self:SetNeedTrigger(true)
 end
 
 function MapOneLineManager:OnChaosRelic(data)
@@ -330,7 +533,7 @@ function MapOneLineManager:OnChaosRelic(data)
     relics = relics,
     titleStr = LT.Textf("ChaosSchool_RelicTips")
   }
-  UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicThreeSelectPanel, userData)
+  UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicThreeSelectView, userData)
 end
 
 function MapOneLineManager:IsHaveCmdData()
@@ -354,12 +557,33 @@ function MapOneLineManager:OnGearTrigger(svrData)
   print(string.format("[MapOneLineManager] OnGearTrigger - 收到节点触发数据 uid:%s triggerVersion:%s data:%s", svrData.uid, tostring(svrData.triggerVersion), table.tostring(svrData.data)))
   if self:IsHaveSameShop(svrData.uid) then
     print(string.format("[MapOneLineManager] OnGearTrigger - 跳过，已有相同商店 uid:%s", svrData.uid))
+    self:_ClearPendingTriggerUid(svrData.uid)
+    self:SetNeedTrigger(true)
     return
   end
   if self._markTriggeredUidDict[svrData.uid] then
     print(string.format("[MapOneLineManager] OnGearTrigger - 跳过，已标记触发 uid:%s", svrData.uid))
+    self:_ClearPendingTriggerUid(svrData.uid)
+    self:SetNeedTrigger(true)
     return
   end
+  local triggerVersion = svrData.triggerVersion
+  if triggerVersion and triggerVersion > 0 then
+    local lastVersion = self._triggerVersionByUid[svrData.uid] or 0
+    local queuedVersion = self:_GetMaxQueuedTriggerVersion(svrData.uid)
+    local keepMinVersion = math.max(lastVersion, queuedVersion)
+    if triggerVersion <= keepMinVersion then
+      print(string.format("[MapOneLineManager] OnGearTrigger - 丢弃低/同version uid:%s version:%s <= %s", svrData.uid, tostring(triggerVersion), tostring(keepMinVersion)))
+      self:_ClearPendingTriggerUid(svrData.uid)
+      self:SetNeedTrigger(true)
+      return
+    end
+    local removed = self:_RemoveTriggerDatasByUid(svrData.uid)
+    if removed > 0 then
+      print(string.format("[MapOneLineManager] OnGearTrigger - 覆盖同uid旧触发 uid:%s removed:%d version:%s", svrData.uid, removed, tostring(triggerVersion)))
+    end
+  end
+  self:_ClearPendingTriggerUid(svrData.uid)
   local gear = self:GetGearInfo(svrData.uid)
   if gear then
     gear.state = cd.GearState.Running
@@ -394,9 +618,14 @@ function MapOneLineManager:_DoGearTrigger(svrData)
   self.curUid = svrData.uid
   print(string.format("[MapOneLineManager] _DoGearTrigger - 节点类型:%s, battleTid:%s, eventId:%s", gearType, data.battleTid or "nil", data.eventId or "nil"))
   if data.battleTid then
-    print(string.format("[MapOneLineManager] _DoGearTrigger - 进入战斗 battleTid:%s", data.battleTid))
     data.triggerVersion = svrData.triggerVersion
-    self:EnterBattle(data)
+    if nil ~= data.prize then
+      print(string.format("[MapOneLineManager] _DoGearTrigger - 存在prize，走结算不进战 battleTid:%s uid:%s", tostring(data.battleTid), tostring(svrData.uid)))
+      CopyDataUtils.HandleGearBattleResult(data, cd.SceneType.Copies)
+    else
+      print(string.format("[MapOneLineManager] _DoGearTrigger - 进入战斗 battleTid:%s", data.battleTid))
+      self:EnterBattle(data)
+    end
   elseif data.option then
     if 0 ~= data.eventId then
       print(string.format("[MapOneLineManager] _DoGearTrigger - 打开事件面板 eventId:%s", data.eventId))
@@ -467,7 +696,7 @@ function MapOneLineManager:OpenShop(svrData)
   ShopDataUtils.OnShopData(svrData.data)
   local nodeTypeCfg = self:GetNodeTypeConfig(uid)
   local shopName = nodeTypeCfg and nodeTypeCfg.Name or ""
-  UIManager.Instance:Show(Urls.WorldStageNewShopPanel, uid, function()
+  UIManager.Instance:Show(Urls.WorldStageNewShopView, uid, function()
     print(string.format("[MapOneLineManager] OpenShop - 商店关闭回调 uid:%s", uid))
     self:ReqGearItemHandle(uid, {closeWindow = true}, function()
       self:ReqCloseGear(uid, function()
@@ -532,12 +761,16 @@ function MapOneLineManager:ReqTrigger(uid)
   local gear = self:GetGearInfo(uid)
   if not gear then
     Logger.Error("找不到节点", uid)
+    self:_ClearPendingTriggerUid(uid)
+    self:SetNeedTrigger(true)
     return
   end
   ProtoManager.Instance:ReqServer("WorldRequest", "OnTrigger", function()
     print(string.format("[MapOneLineManager] ReqTrigger - 请求成功返回 %s %s, uid:%s", indexStr, gearName, uid))
   end, function(errorData, code)
     print(string.format("[MapOneLineManager] ReqTrigger - 请求失败 %s %s, uid:%s, error:%s, code:%s", indexStr, gearName, uid, table.tostring(errorData), code))
+    self:_ClearPendingTriggerUid(uid)
+    self:SetNeedTrigger(true)
   end, uid, {})
 end
 
@@ -585,7 +818,7 @@ function MapOneLineManager:ReqChoose(uid, index, eventId, callBack)
     Logger.Info("[NewMap] OnGearChooose Return", isClose, data.isCancel)
     print(string.format("[MapOneLineManager] ReqChoose - 选择返回 uid:%s, index:%s, isClose:%s, isCancel:%s", uid, index, isClose and "true" or "false", data.isCancel and "true" or "false"))
     if isClose then
-      UIManager.Instance:CloseByUrl(Urls.WorldStageEventPanel)
+      UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
       self._isCancel = data.isCancel
       if self.__name ~= "GearItemMonster" then
         self:AfterTrigger()
@@ -604,7 +837,7 @@ function MapOneLineManager:ReqChoose(uid, index, eventId, callBack)
     end
     if errorTimes > 5 then
       print("[MapOneLineManager] ReqChoose - 错误次数过多，关闭面板并触发下一个节点")
-      UIManager.Instance:CloseByUrl(Urls.WorldStageEventPanel)
+      UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
       self:TriggerNextGear()
     end
   end, uid, index)
@@ -696,14 +929,14 @@ function MapOneLineManager:OpenEventPanel(userData)
   end
   
   self.isEventPanelOpen = true
-  local eventPanelComp = UIManager.Instance:GetWindow(Urls.WorldStageEventPanel)
+  local eventPanelComp = UIManager.Instance:GetWindow(Urls.WorldStageEventView)
   if eventPanelComp then
     print("[MapOneLineManager] OpenEventPanel - 刷新已有事件面板")
     eventPanelComp:SetCallFunc(callBack)
     eventPanelComp:RefreshDataByEventData(userData)
   else
     print("[MapOneLineManager] OpenEventPanel - 打开新事件面板")
-    UIManager.Instance:OpenCopySceneUI(Urls.WorldStageEventPanel, userData, nil, callBack)
+    UIManager.Instance:OpenCopySceneUI(Urls.WorldStageEventView, userData, nil, callBack)
     self:AudioPlay()
   end
 end
@@ -733,17 +966,24 @@ end
 
 function MapOneLineManager:EnterBattle(battleData)
   print(string.format("[MapOneLineManager] EnterBattle - 进入战斗 battleTid:%s, isRecovering:%s, curUid:%s, triggerVersion:%s", battleData.battleTid, self.isRecovering and "true" or "false", self.curUid, tostring(battleData.triggerVersion)))
+  if battleData.prize ~= nil then
+    print(string.format("[MapOneLineManager] EnterBattle - 存在prize，走结算不进战 battleTid:%s, curUid:%s", tostring(battleData.battleTid), tostring(self.curUid)))
+    CopyDataUtils.HandleGearBattleResult(battleData, cd.SceneType.Copies)
+    self:_OnEnterBattleSkipped("prize")
+    return
+  end
   local uid = self.curUid
   local incomingVersion = battleData.triggerVersion
   if uid and incomingVersion and incomingVersion > 0 then
     local lastVersion = self._triggerVersionByUid[uid] or 0
     if incomingVersion <= lastVersion then
       print(string.format("[MapOneLineManager] EnterBattle - 跳过重复战斗 uid:%s version:%s <= %s", uid, tostring(incomingVersion), tostring(lastVersion)))
+      self:_OnEnterBattleSkipped("low_version")
       return
     end
     self._triggerVersionByUid[uid] = incomingVersion
   end
-  UIManager.Instance:CloseByUrl(Urls.WorldStageEventPanel)
+  UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
   BattleManager.Instance:EnterBattle(battleData, self.isRecovering)
 end
 
@@ -764,6 +1004,7 @@ function MapOneLineManager:OnGearBattleFinish(result)
       return
     end
     local beforeCount = self:_GetTriggerDataCount()
+    self:_ClearDuplicateBattleTrigger(self.curUid)
     local afterCount = self:_GetTriggerDataCount()
     if beforeCount ~= afterCount then
       print(string.format("[MapOneLineManager] OnGearBattleFinish - 清除重复触发，队列数量 %d -> %d", beforeCount, afterCount))
@@ -795,6 +1036,7 @@ function MapOneLineManager:OnGearDelete(data)
     end
     self.deleteUids[uid] = true
     self._triggerVersionByUid[uid] = nil
+    self:_ClearPendingTriggerUid(uid)
     local gearInfo = self:GetGearInfo(uid)
     if gearInfo then
       gearInfo.isFinished = true
@@ -815,7 +1057,7 @@ function MapOneLineManager:OnGearDelete(data)
     print("[MapOneLineManager] OnGearDelete - 所有节点都已删除过，忽略")
     return
   end
-  UIManager.Instance:CloseByUrl(Urls.WorldStageEventPanel)
+  UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
   self:SetNeedTrigger(true)
   self:_PrintState("[MapOneLineManager] OnGearDelete")
   self:DoTickImmediate()
@@ -827,6 +1069,8 @@ end
 
 function MapOneLineManager:OnDestroy()
   print("[MapOneLineManager] OnDestroy - 管理器销毁")
+  self:_StopPendingTriggerTimer()
+  self._pendingTriggerUid = nil
   self:_PrintState("[MapOneLineManager] OnDestroy")
   Super.OnDestroy(self)
   ResLoadMgr.UnloadAssetByTarget(self)

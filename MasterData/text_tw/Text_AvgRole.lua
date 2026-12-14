@@ -478,9 +478,6 @@ local Text_AvgRole = readonly({
     Text = "斯巴達貴族"
   },
   AvgRole_1243_RoleName = {Text = "士兵們"},
-  AvgRole_1244_RoleName = {
-    Text = "血鏈·希洛"
-  },
   AvgRole_1244_Sign = {Text = "別煩我"},
   AvgRole_1245_Sign = {
     Text = "等待與你相見。"
@@ -1899,7 +1896,7 @@ local Text_AvgRole = readonly({
   AvgRole_2244_RoleName = {Text = "莫絲"},
   AvgRole_2245_RoleName = {Text = "莫絲"},
   AvgRole_2245_Sign = {
-    Text = "朋友、聯絡、開心！"
+    Text = "朋友，聯絡，開心！"
   },
   AvgRole_2247_RoleName = {Text = "莫絲"},
   AvgRole_2248_RoleName = {Text = "諾締拉"},
@@ -2128,42 +2125,95 @@ local Text_AvgRole = readonly({
   AvgRole_2419_RoleName = {
     Text = "卡斯托爾"
   },
-  AvgRole_2420_RoleName = {Text = "奧吉爾"},
-  AvgRole_2422_RoleName = {
+  AvgRole_2420_RoleName = {
+    Text = "「奧吉爾」"
+  },
+  AvgRole_2420_Sign = {
+    Text = "如有任務安排，請直接聯絡。"
+  },
+  AvgRole_2421_RoleName = {
+    Text = "「奧吉爾」"
+  },
+  AvgRole_2421_Tittle = {
+    Text = "你的騎士"
+  },
+  AvgRole_2422_Tittle = {
+    Text = "你的騎士"
+  },
+  AvgRole_2423_RoleName = {
     Text = "偽善的牧師"
   },
-  AvgRole_2426_RoleName = {
+  AvgRole_2428_RoleName = {
     Text = "瘋癲的莊園主"
   },
-  AvgRole_2427_RoleName = {
+  AvgRole_2429_RoleName = {
     Text = "巡邏的衛兵"
   },
-  AvgRole_2428_RoleName = {
+  AvgRole_2430_RoleName = {
     Text = "墓園的司事"
   },
-  AvgRole_2429_RoleName = {
+  AvgRole_2431_RoleName = {
     Text = "瀕死的衛兵"
   },
-  AvgRole_2430_RoleName = {
+  AvgRole_2432_RoleName = {
     Text = "重病的領主"
   },
-  AvgRole_2431_RoleName = {
+  AvgRole_2433_RoleName = {
     Text = "淳樸的少女"
   },
-  AvgRole_2432_RoleName = {
+  AvgRole_2434_RoleName = {
     Text = "寡言的外科理髮師"
   },
-  AvgRole_2433_RoleName = {
+  AvgRole_2435_RoleName = {
     Text = "慌張的村民"
   },
-  AvgRole_2434_RoleName = {
+  AvgRole_2436_RoleName = {
     Text = "驚恐的村民"
-  },
-  AvgRole_2435_RoleName = {
-    Text = "負誓·奧吉爾"
   },
   AvgRole_2437_RoleName = {
     Text = "驚恐的鐵匠"
+  },
+  AvgRole_2441_RoleName = {
+    Text = "懶散的聲音"
+  },
+  AvgRole_2442_RoleName = {
+    Text = "刻薄的聲音"
+  },
+  AvgRole_2443_RoleName = {
+    Text = "審查會成員"
+  },
+  AvgRole_2445_RoleName = {
+    Text = "膽怯的孩童"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "憂愁的男人"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "憤怒的女人"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "竊竊私語的人們"
+  },
+  AvgRole_2449_RoleName = {Text = "茲維爾"},
+  AvgRole_2450_RoleName = {Text = "塞繆"},
+  AvgRole_2451_RoleName = {
+    Text = "茲維爾和塞繆"
+  },
+  AvgRole_2452_RoleName = {Text = "侍女們"},
+  AvgRole_2457_RoleName = {
+    Text = "溫柔的女聲"
+  },
+  AvgRole_2462_RoleName = {
+    Text = "咕嚕咕嚕"
+  },
+  AvgRole_2466_Sign = {
+    Text = "你的騎士"
+  },
+  AvgRole_2467_RoleName = {
+    Text = "憂慮的祖母"
+  },
+  AvgRole_2468_Sign = {
+    Text = "入睡，勿擾。"
   },
   AvgRole_8002_RoleName = {
     Text = "伊格娜蒂絲"

@@ -24,6 +24,7 @@ function BattleRenderEventHandler:RegisterEvents()
   eventMgr:RegisterEvent(BattleRenderEvent.ChangeKeeperSkill, self.OnChangeKeeperSkill, self)
   eventMgr:RegisterEvent(BattleRenderEvent.SwitchOceanModel, self.OnSetOceanModel, self)
   eventMgr:RegisterEvent(BattleRenderEvent.RunTimeline, self.OnRunTimeline, self)
+  eventMgr:RegisterEvent(BattleRenderEvent.TargetMarkTimeline, self.OnTargetMarkTimeline, self)
   eventMgr:RegisterEvent(BattleRenderEvent.UpdateMonsterDamage, self.OnUpdateMonsterDamage, self)
   eventMgr:RegisterEvent(BattleRenderEvent.BloodRecoverTimesChange, self.OnUpdateBloodRecoverTimes, self)
   eventMgr:RegisterEvent(BattleRenderEvent.CommandResult, self.OnCommandResult, self)
@@ -34,6 +35,7 @@ function BattleRenderEventHandler:RegisterEvents()
   eventMgr:RegisterEvent(BattleRenderEvent.UpdateStats, self.OnUpdateStats, self)
   eventMgr:RegisterEvent(BattleRenderEvent.ChangeDiePerform, self.OnChangeDiePerform, self)
   eventMgr:RegisterEvent(BattleRenderEvent.SyncLives, self.OnSyncLives, self)
+  eventMgr:RegisterEvent(BattleRenderEvent.SyncFreeRewind, self.OnSyncFreeRewind, self)
   if BattleRenderEvent.LockedEnemyChanged then
     eventMgr:RegisterEvent(BattleRenderEvent.LockedEnemyChanged, self.OnLockedEnemyChanged, self)
   end
@@ -173,7 +175,7 @@ function BattleRenderEventHandler:OnRunTimeline(data)
       local awakerList = role.awakerList or {}
       for j = 1, #awakerList do
         local awaker = awakerList[j]
-        awaker:PlayAssignTimeline(timelinePath, function()
+        awaker:PlayAssignTimeline(timelinePath, 1, function()
           awaker:Change2Idle_WhenNotDie()
         end)
       end
@@ -181,6 +183,15 @@ function BattleRenderEventHandler:OnRunTimeline(data)
   else
     Logger.Error("OnRunTimeline failed: runType error ", data.runType)
   end
+end
+
+function BattleRenderEventHandler:OnTargetMarkTimeline(data)
+  local awaker = bg.battleScene:GetAwakerByUid(data.awakerUid)
+  if not awaker then
+    Logger.Error("OnTargetMarkTimeline failed: awaker not found ", data.awakerUid)
+    return
+  end
+  awaker:PlayTargetMarkTimeline(data.skillId, data.switchIdle, data.idleName)
 end
 
 function BattleRenderEventHandler:OnUpdateMonsterDamage(data)
@@ -258,6 +269,12 @@ end
 function BattleRenderEventHandler:OnSyncLives(data)
   if self.battleRender then
     self.battleRender.lives = data.lives
+  end
+end
+
+function BattleRenderEventHandler:OnSyncFreeRewind(data)
+  if self.battleRender then
+    self.battleRender.freeRewindLeftTimes = data.freeRewindLeftTimes
   end
 end
 

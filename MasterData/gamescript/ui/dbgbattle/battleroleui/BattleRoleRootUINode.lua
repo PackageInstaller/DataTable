@@ -51,8 +51,7 @@ function BattleRoleRootUINode:OnBind(binder)
       binder:SetCanvasGroup(self.bloodUI.ui.uiNode, 1)
     end
   end, function()
-    do return self.roleData.GetProperty, self.roleData end
-    return self.roleData.GetProperty, self.roleData, bc.RoleProperty.hp
+    return self.roleData:GetProperty(bc.RoleProperty.hp)
   end)
 end
 
@@ -112,11 +111,11 @@ function BattleRoleRootUINode:CreateUINode()
       floatGo.transform:SetParent(uiRoot.transform)
       floatGo.transform:SetAsFirstSibling()
       UIRootMgr.SetLayerRecursively(floatGo, "UI")
-      self.floatingTextRoot = floatGo.transform
       self.binder:onDestroy(function()
         CS.UnityEngine.GameObject.Destroy(floatGo)
       end)
     end
+    self.floatingTextRoot = floatGo.transform
     local statusUIFlow = floatGo:GetComponent(typeof(CS.Z1Client.StatusUIFollow))
     if not self.bodyGo then
       local go = CS.UnityEngine.GameObject("BodyPos")
@@ -151,6 +150,19 @@ function BattleRoleRootUINode:RefreshBodyPos()
     local bodyPos = self.battleRole:GetBodyPos()
     self.bodyGo.transform.position = bodyPos
   end
+end
+
+function BattleRoleRootUINode:RebindFloatingTextPos()
+  if not (self.bodyGo and self.floatingTextRoot) or IsNil(self.floatingTextRoot) then
+    return
+  end
+  self:RefreshBodyPos()
+  local statusUIFlow = self.floatingTextRoot:GetComponent(typeof(CS.Z1Client.StatusUIFollow))
+  if not statusUIFlow then
+    return
+  end
+  statusUIFlow:Follow(self.bodyGo.transform, Vector3.zero, bg.mainCamera, bg.uiCamera)
+  statusUIFlow:StartFollowing()
 end
 
 function BattleRoleRootUINode:UpdateRootHpAndRootIntentionPosition()
@@ -249,8 +261,7 @@ function BattleRoleRootUINode:OnBindBase(binder)
     end
     self:UniqueDealBoss(phaseIndex or 1)
   end, function()
-    do return self.roleData.GetBossPhaseIndex end
-    return self.roleData.GetBossPhaseIndex, self.roleData
+    return self.roleData:GetBossPhaseIndex()
   end)
 end
 

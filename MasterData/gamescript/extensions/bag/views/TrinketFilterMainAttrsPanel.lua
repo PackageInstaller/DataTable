@@ -1,15 +1,14 @@
 local TrinketFilterMainAttrsPanel, Super = System.NewClass("TrinketFilterMainAttrsPanel", TrinketFilterAttrsPanel)
 local TrinketFilterState = CommonDefine.TrinketFilterState
 
-function TrinketFilterMainAttrsPanel:ctor(filterMainAttrs, callabck)
-  Super.ctor(self)
+function TrinketFilterMainAttrsPanel:ctor(filterMainAttrs, callabck, awakerTid)
+  Super.ctor(self, awakerTid)
   self.selectAttrsId = table.clone(filterMainAttrs)
   self.callabck = callabck
 end
 
 function TrinketFilterMainAttrsPanel:_GetTitle()
-  do return LT.Text end
-  return LT.Text, "SelectTrinketMainAttr"
+  return LT.Text("SelectTrinketMainAttr")
 end
 
 function TrinketFilterMainAttrsPanel:_FillCellToggles(uiRes, attrId)

@@ -8,14 +8,12 @@ end
 
 function UICompTrinketDetailTipsItem:_GetItemData()
   if self.itemTid and 0 ~= self.itemTid then
-    do return ItemDataUtils.GetItemByTid end
-    return ItemDataUtils.GetItemByTid, self.itemTid
+    return ItemDataUtils.GetItemByTid(self.itemTid)
   end
   if not self.itemUid or 0 == self.itemUid then
     return nil
   end
-  do return ItemDataUtils.GetItemByUid end
-  return ItemDataUtils.GetItemByUid, self.itemUid
+  return ItemDataUtils.GetItemByUid(self.itemUid)
 end
 
 function UICompTrinketDetailTipsItem:OnEnterComponent()

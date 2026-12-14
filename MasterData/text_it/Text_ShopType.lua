@@ -29,8 +29,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Altare dell'Arena"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Sacco del mercante ambulante"
+  },
+  ShopType_152467_ShopName = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  ShopType_153909_ShopName = {
+    Text = "Altare dell'Arena"
   },
   ShopType_18651_ShopName = {Text = "D-Gemma"},
   ShopType_18652_ShopName = {
@@ -44,22 +50,22 @@ local Text_ShopType = readonly({
     Text = "Estrazione Primordiale"
   },
   ShopType_18656_ShopName = {
-    Text = "Confezione Regalo Selezionata"
+    Text = "Cofanetti regalo selezionati"
   },
   ShopType_18657_ShopName = {
     Text = "Cofanetto del Curriculum"
   },
   ShopType_18658_ShopName = {
-    Text = "Veglia lunare"
+    Text = "Veglia della Luna"
   },
   ShopType_18659_ShopName = {Text = "Buono Rosa"},
   ShopType_20591_ShopName = {Text = "Senza luce"},
   ShopType_20592_ShopName = {Text = "Distintivi"},
   ShopType_34757_ShopName = {
-    Text = "Emporio dei codici arcani"
+    Text = "Negozio di copioni magici"
   },
   ShopType_38813_ShopName = {
-    Text = "Camera del Tesoro di Wanda"
+    Text = "Lo scrigno dei tesori di Wanda"
   },
   ShopType_46615_ShopName = {
     Text = "Analisi della Personalità α"
@@ -71,7 +77,7 @@ local Text_ShopType = readonly({
     Text = "Analisi della Personalità β"
   },
   ShopType_51137_ShopName = {
-    Text = "Emporio dei codici arcani"
+    Text = "Negozio di copioni magici"
   },
   ShopType_53731_ShopName = {
     Text = "Negozio del Rientro"

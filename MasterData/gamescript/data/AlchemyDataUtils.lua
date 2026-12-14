@@ -180,8 +180,7 @@ end
 
 function AlchemyDataUtils.PreParseDecompositeConversion()
   if table.next(DataCenter.alchemyData.decomposeCfgPreParseGroup) then
-    do return table.clone end
-    return table.clone, DataCenter.alchemyData.decomposeCfgPreParseGroup, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return table.clone(DataCenter.alchemyData.decomposeCfgPreParseGroup)
   end
   local rstMap = {}
   local decompositeCheckCfgGroup = {}

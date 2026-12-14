@@ -9,7 +9,7 @@ function GearItemShop:EnterShop(data, gearItemType)
   ShopDataUtils.OnShopData(data)
   local nodeTypeCfg = self:GetNodeTypeConfig()
   local shopName = nodeTypeCfg.Name
-  UIManager.Instance:Show(Urls.WorldStageNewShopPanel, self:GetUid(), function()
+  UIManager.Instance:Show(Urls.WorldStageNewShopView, self:GetUid(), function()
     self:AfterTrigger()
     self:ReqGearItemHandle(self:GetUid(), {closeWindow = true})
   end, gearItemType, shopName)

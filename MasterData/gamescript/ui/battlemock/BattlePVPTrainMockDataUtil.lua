@@ -5,12 +5,10 @@ function BattlePVPTrainMockDataUtil.CalcInitProperty(awakerConfig, propertyName)
     return
   end
   if "hp" == propertyName or "max_hp" == propertyName then
-    do return math.ceil end
-    return math.ceil, awakerConfig.PVPHP
+    return math.ceil(awakerConfig.PVPHP)
   end
   if awakerConfig[propertyName] then
-    do return math.ceil end
-    return math.ceil, awakerConfig[propertyName]
+    return math.ceil(awakerConfig[propertyName])
   end
 end
 

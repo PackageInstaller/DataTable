@@ -17,19 +17,16 @@ end
 local function can_open_instagram()
   E.LOG.debug(TAG, "can_open_instagram, os:" .. tostring(E.Sysinfo.os()))
   if E.Sysinfo.os() == "android" then
-    do return E.Sysinfo.is_app_install end
-    return E.Sysinfo.is_app_install, android_package_name, "can_open_instagram, os:" .. tostring(E.Sysinfo.os()), tostring(E.Sysinfo.os()), E.Sysinfo.os()
+    return E.Sysinfo.is_app_install(android_package_name)
   elseif E.Sysinfo.os() == "ios" then
-    do return E.Sysinfo.can_open_url end
-    return E.Sysinfo.can_open_url, "instagram://", "can_open_instagram, os:" .. tostring(E.Sysinfo.os()), tostring(E.Sysinfo.os()), E.Sysinfo.os()
+    return E.Sysinfo.can_open_url("instagram://")
   else
     return false
   end
 end
 
 function M.is_share_support()
-  do return end
-  return can_open_instagram, nil
+  return can_open_instagram()
 end
 
 function M.share(param, _chunk_data, cb)

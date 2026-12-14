@@ -2,8 +2,7 @@ local GenderDataUtils = {}
 
 function GenderDataUtils.GetGenderCfgByRoleData()
   local key = DataCenter.playerData.DRole.gender
-  do return GenderDataUtils.GetGenderCfgByKey end
-  return GenderDataUtils.GetGenderCfgByKey, key
+  return GenderDataUtils.GetGenderCfgByKey(key)
 end
 
 function GenderDataUtils.GetGenderCfgByKey(Key)
@@ -38,8 +37,7 @@ function GenderDataUtils.GetMainHeadRes(gender)
   if PlayerDataUtils.IsInAprileFool() then
     local replacementTid = PlayerDataUtils.GetAprileFoolReplaceItem()
     if replacementTid and ItemDataUtils.IsAvatarItem(replacementTid) then
-      do return ItemDataUtils.GetAvatarIcon end
-      return ItemDataUtils.GetAvatarIcon, replacementTid, nil
+      return ItemDataUtils.GetAvatarIcon(replacementTid)
     end
   end
   local defaultGender = table.next(CommonDefine.GenderName)

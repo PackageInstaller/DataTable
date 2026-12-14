@@ -13,7 +13,7 @@ local Text_ItemGets = readonly({
     Text = "Pollux - Niveau d'essai"
   },
   ItemGets_117089_Desc = {
-    Text = "<Investigation> Chapitre 7"
+    Text = "«Opération d'enquête» Chapitre 7"
   },
   ItemGets_117090_Desc = {
     Text = "«Enregistrement de la task force» Demeure de la Rose"
@@ -25,7 +25,7 @@ local Text_ItemGets = readonly({
     Text = "«Plongée dans l'inconscient» Jour du couronnement"
   },
   ItemGets_117093_Desc = {
-    Text = "<Investigation> Chapitre 9"
+    Text = "«Opération d'enquête» Chapitre 9"
   },
   ItemGets_117094_Desc = {
     Text = "«Monde des Rêves Étranges» Conquête de la cuisine"
@@ -46,7 +46,7 @@ local Text_ItemGets = readonly({
     Text = "« Enregistrement de la task force » Fission Calme"
   },
   ItemGets_117100_Desc = {
-    Text = "<Investigation> Chapitre 5"
+    Text = "«Opération d'enquête» Chapitre 5"
   },
   ItemGets_117101_Desc = {
     Text = "«Plongée dans l'inconscient» La Chute du Géant"
@@ -118,7 +118,7 @@ local Text_ItemGets = readonly({
     Text = "«Monde des Rêves Étranges» Profanation"
   },
   ItemGets_117124_Desc = {
-    Text = "<Investigation> Chapitre 2"
+    Text = "«Opération d'enquête» Chapitre 2"
   },
   ItemGets_117125_Desc = {
     Text = "«Enregistrement de la task force» Éloge de la Rose"
@@ -199,10 +199,10 @@ local Text_ItemGets = readonly({
     Text = "«Mission d'enquête» - Chapitre des Étoiles IV"
   },
   ItemGets_120498_Desc = {
-    Text = "\"Connexion multidimensionnelle\" Le Baptême d'argent et de sang"
+    Text = "«Connexion multidimensionnelle» Le baptême de l'argent et du sang"
   },
   ItemGets_120499_Desc = {
-    Text = "Connexion multidimensionnelle claire - Le baptême d'argent et de sang"
+    Text = "Terminer multi-connexion - Le baptême de l'argent et du sang"
   },
   ItemGets_120992_Desc = {
     Text = "Terminer le dossier spécial - Cantique des Étoiles"
@@ -219,74 +219,72 @@ local Text_ItemGets = readonly({
   ItemGets_123347_Desc = {
     Text = "Essai de Ryker"
   },
-  ItemGets_125369_Desc = {
-    Text = "Épreuve de Xu"
-  },
+  ItemGets_125369_Desc = {Text = "Xu"},
   ItemGets_125874_Desc = {
-    Text = "«24» Épreuve du Chaos"
+    Text = "«24» Chaos essai"
   },
   ItemGets_125877_Desc = {
-    Text = "Première complétion de l'histoire principale - Chapitre 5 du règne astral"
+    Text = "Première réussite de la quête principale - Chapitre des Étoiles 5"
   },
   ItemGets_126367_Desc = {
-    Text = "Règne astral : Normal 5-6"
+    Text = "Chapitre des Étoiles ordinaire 5-6"
   },
   ItemGets_126368_Desc = {
-    Text = "Règne astral : Normal 5-1"
+    Text = "Chapitre des Étoiles ordinaire 5-1"
   },
   ItemGets_126369_Desc = {
-    Text = "Règne astral : Normal 5-9"
+    Text = "Chapitre des Étoiles ordinaire 5-9"
   },
   ItemGets_126370_Desc = {
-    Text = "\"Investigation\" Règne astral Chapitre 5"
+    Text = "«Mission d'enquête» Chapitre des Étoiles cinquième chapitre"
   },
   ItemGets_126371_Desc = {
-    Text = "Règne astral : Normal 5-2"
+    Text = "Chapitre des Étoiles ordinaire 5-2"
   },
   ItemGets_126372_Desc = {
-    Text = "Règne astral : Normal 5-12"
+    Text = "Chapitre des Étoiles ordinaire 5-12"
   },
   ItemGets_126373_Desc = {
-    Text = "Règne astral : Normal 5-14"
+    Text = "Chapitre des Étoiles ordinaire 5-14"
   },
   ItemGets_126374_Desc = {
-    Text = "Règne astral : Normal 5-8"
+    Text = "Chapitre des Étoiles ordinaire 5-8"
   },
   ItemGets_126375_Desc = {
-    Text = "Règne astral : Normal 5-15"
+    Text = "Chapitre des Étoiles ordinaire 5-15"
   },
   ItemGets_126376_Desc = {
-    Text = "Règne astral : Normal 5-16"
+    Text = "Chapitre des Étoiles ordinaire 5-16"
   },
   ItemGets_126377_Desc = {
-    Text = "Règne astral : Normal 5-3"
+    Text = "Chapitre des Étoiles ordinaire 5-3"
   },
   ItemGets_126378_Desc = {
-    Text = "Règne astral : Normal 5-5"
+    Text = "Chapitre des Étoiles ordinaire 5-5"
   },
   ItemGets_126379_Desc = {
-    Text = "Règne astral : Normal 5-11"
+    Text = "Chapitre des Étoiles ordinaire 5-11"
   },
   ItemGets_126380_Desc = {
-    Text = "Règne astral : Normal 5-13"
+    Text = "Chapitre des Étoiles ordinaire 5-13"
   },
   ItemGets_126381_Desc = {
-    Text = "Règne astral: Normal 5-10"
+    Text = "Chapitre des Étoiles ordinaire 5-10"
   },
   ItemGets_126382_Desc = {
-    Text = "Première complétion en mode difficile - Règne astral Chapitre 5"
+    Text = "Ligne principale Difficulté Première fois - Chapitre des Étoiles 5"
   },
   ItemGets_126383_Desc = {
-    Text = "Règne astral: Normal 5-7"
+    Text = "Chapitre des Étoiles ordinaire 5-7"
   },
   ItemGets_126384_Desc = {
-    Text = "Règne astral : Normal 5-4"
+    Text = "Chapitre des Étoiles ordinaire 5-4"
   },
   ItemGets_127177_Desc = {
-    Text = "\"Murmures cachés derrière le ventilateur\" de \"Psyche Deepdive\""
+    Text = "«Plongée dans l'inconscient» Conversations nocturnes sous l'éventail"
   },
   ItemGets_127178_Desc = {
-    Text = "Effacer Psyche Deepdive - Murmures derrière le ventilateur"
+    Text = "Terminer Plongée dans l'inconscient - Conversations nocturnes sous l'éventail"
   },
   ItemGets_128102_Desc = {
     Text = "Train de plaisir rapide"
@@ -378,9 +376,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "Chapitre des Étoiles ordinaire 6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "Terminer la plongée dans l'inconscient - Texte temporaire"
-  },
   ItemGets_147550_Desc = {
     Text = "Terminer la plongée dans l'inconscient - Texte temporaire"
   },
@@ -390,131 +385,194 @@ local Text_ItemGets = readonly({
   ItemGets_147803_Desc = {
     Text = "Désassembler «Fragment de Rétroaction d'Âme»"
   },
+  ItemGets_148891_Desc = {
+    Text = "Terminer la Plongée de conscience – Le Pentaméron"
+  },
+  ItemGets_151451_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "Première réussite de la quête principale – Chapitre des Étoiles, chapitre 7"
+  },
+  ItemGets_151459_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "Chapitre des Étoiles ordinaire 7–1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "Terminer la plongée de conscience – Les journaux intimes d’une princesse"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Lier le compte Discord"
+  },
   ItemGets_17853_Desc = {
     Text = "Recherche de coupons d'or"
   },
   ItemGets_17854_Desc = {
-    Text = "Histoire principale normale 5-14"
+    Text = "Principal normal 5-14"
   },
   ItemGets_17855_Desc = {
-    Text = "Première réussite de l'histoire principale"
+    Text = "Première complétion du niveau principal"
   },
   ItemGets_17856_Desc = {
     Text = "Essaim chaotique"
   },
   ItemGets_17857_Desc = {
-    Text = "Histoire principale Évaluation des étoiles - Chapitre 6"
+    Text = "Évaluation par étoiles du principal - Chapitre 6"
   },
   ItemGets_17858_Desc = {
-    Text = "Roue de Destinée de l'Éveilleur"
+    Text = "Roulette de destin du corps éveillé"
   },
   ItemGets_17859_Desc = {
     Text = "Synthèse de matériaux"
   },
   ItemGets_17860_Desc = {
-    Text = "Pacte de Réveil"
+    Text = "Pacte du réveilleur"
   },
   ItemGets_17861_Desc = {
-    Text = "Histoire principale Évaluation des étoiles - Chapitre 1"
+    Text = "Évaluation par étoiles du principal - Chapitre 1"
   },
   ItemGets_17862_Desc = {
-    Text = "Quête principale Normal 2-1"
+    Text = "Principal normal 2-1"
   },
   ItemGets_17863_Desc = {
-    Text = "Histoire Principale Normale 2-2"
+    Text = "Principal normal 2-2"
   },
   ItemGets_17864_Desc = {
-    Text = "Quête principale Normal 2-3"
+    Text = "Principal normal 2-3"
   },
   ItemGets_17865_Desc = {
-    Text = "Quête principale Normal 2-4"
+    Text = "Principal normal 2-4"
   },
   ItemGets_17866_Desc = {
-    Text = "Réalisations de l'histoire principale"
+    Text = "Succès du niveau principal"
   },
   ItemGets_17867_Desc = {
-    Text = "Histoire Principale Normale 2-6"
+    Text = "Principal normal 2-6"
   },
   ItemGets_17868_Desc = {
-    Text = "Histoire Principale Normale 2-7"
+    Text = "Principal normal 2-7"
   },
   ItemGets_17869_Desc = {
-    Text = "Quête principale Normal 2-8"
+    Text = "Principal normal 2-8"
   },
   ItemGets_17870_Desc = {
-    Text = "Quête principale Normal 2-9"
+    Text = "Principal normal 2-9"
   },
   ItemGets_17871_Desc = {
-    Text = "Histoire Principale Normale 1-1"
+    Text = "Principal normal 1-1"
   },
   ItemGets_17872_Desc = {
-    Text = "Quête principale Normal 1-7"
+    Text = "Principal normal 1-7"
   },
   ItemGets_17873_Desc = {
-    Text = "Quête principale Normal 1-6"
+    Text = "Principal normal 1-6"
   },
   ItemGets_17874_Desc = {
-    Text = "Quête principale Normal 1-5"
+    Text = "Principal normal 1-5"
   },
   ItemGets_17875_Desc = {
-    Text = "Histoire Principale Normale 1-4"
+    Text = "Principal normal 1-4"
   },
   ItemGets_17876_Desc = {
     Text = "Synthèse de matériaux"
   },
   ItemGets_17877_Desc = {
-    Text = "Première réalisation de la quête principale - Chapitre 1"
+    Text = "Première complétion du niveau principal - Chapitre 1"
   },
   ItemGets_17879_Desc = {
     Text = "Échange de plongée profonde"
   },
   ItemGets_17880_Desc = {
-    Text = "Quête Principale Normale 6-8"
+    Text = "Campagne normale 6-8"
   },
   ItemGets_17881_Desc = {
-    Text = "Histoire principale normale 6-9"
+    Text = "Campagne normale 6-9"
   },
   ItemGets_17882_Desc = {
-    Text = "Histoire principale normale 6-4"
+    Text = "Campagne normale 6-4"
   },
   ItemGets_17883_Desc = {
-    Text = "Histoire principale normale 6-5"
+    Text = "Campagne normale 6-5"
   },
   ItemGets_17884_Desc = {
-    Text = "Histoire principale normale 6-6"
+    Text = "Campagne normale 6-6"
   },
   ItemGets_17885_Desc = {
-    Text = "Histoire principale normale 6-7"
+    Text = "Campagne normale 6-7"
   },
   ItemGets_17886_Desc = {
-    Text = "Histoire principale normale 6-1"
+    Text = "Campagne normale 6-1"
   },
   ItemGets_17887_Desc = {
-    Text = "Histoire principale normale 6-2"
+    Text = "Campagne normale 6-2"
   },
   ItemGets_17888_Desc = {
-    Text = "Quête Principale Normale 6-3"
+    Text = "Campagne normale 6-3"
   },
   ItemGets_17889_Desc = {
     Text = "Démontage de la roulette du destin"
   },
   ItemGets_17890_Desc = {
-    Text = "Première réalisation de la quête principale - Chapitre 4"
+    Text = "Première complétion du niveau principal - Chapitre 4"
   },
   ItemGets_17891_Desc = {
     Text = "Synthèse de matériaux"
   },
   ItemGets_17892_Desc = {
-    Text = "Évaluation étoilée de l'histoire principale"
+    Text = "Évaluation par étoiles du principal"
   },
   ItemGets_17893_Desc = {
-    Text = "Première réalisation de la quête principale - Chapitre 6"
+    Text = "Première complétion du niveau principal - Chapitre 6"
   },
   ItemGets_17894_Desc = {
     Text = "Larmes de poupée"
   },
   ItemGets_17895_Desc = {
-    Text = "Histoire principale Évaluation des étoiles - Chapitre 2"
+    Text = "Évaluation par étoiles du principal - Chapitre 2"
   },
   ItemGets_17896_Desc = {
     Text = "Repaire des vers"
@@ -529,49 +587,49 @@ local Text_ItemGets = readonly({
     Text = "Sédimentation échangée"
   },
   ItemGets_17900_Desc = {
-    Text = "Quête principale Difficile 3-10"
+    Text = "Principal difficile 3-10"
   },
   ItemGets_17901_Desc = {
-    Text = "Quête Principale Normale 5-13"
+    Text = "Principal normal 5-13"
   },
   ItemGets_17902_Desc = {
-    Text = "Histoire principale normale 5-12"
+    Text = "Principal normal 5-12"
   },
   ItemGets_17903_Desc = {
-    Text = "Quête Principale Normale 5-11"
+    Text = "Principal normal 5-11"
   },
   ItemGets_17904_Desc = {
-    Text = "Histoire principale normale 5-10"
+    Text = "Principal normal 5-10"
   },
   ItemGets_17905_Desc = {
-    Text = "Histoire principale normale 4-10"
+    Text = "Principal normal 4-10"
   },
   ItemGets_17906_Desc = {
-    Text = "Quête Principale Normale 4-11"
+    Text = "Principal normal 4-11"
   },
   ItemGets_17907_Desc = {
-    Text = "Histoire principale normale 4-12"
+    Text = "Principal normal 4-12"
   },
   ItemGets_17908_Desc = {
-    Text = "Histoire principale normale 4-13"
+    Text = "Principal normal 4-13"
   },
   ItemGets_17909_Desc = {
-    Text = "Histoire principale normale 4-14"
+    Text = "Principal normal 4-14"
   },
   ItemGets_17910_Desc = {
-    Text = "Quête Principale Normale 4-15"
+    Text = "Principal normal 4-15"
   },
   ItemGets_17911_Desc = {
-    Text = "Quête Principale Normale 4-16"
+    Text = "Principal normal 4-16"
   },
   ItemGets_17912_Desc = {
-    Text = "Histoire principale normale 6-12"
+    Text = "Campagne normale 6-12"
   },
   ItemGets_17913_Desc = {
-    Text = "Histoire principale normale 6-10"
+    Text = "Campagne normale 6-10"
   },
   ItemGets_17914_Desc = {
-    Text = "Histoire principale normale 6-11"
+    Text = "Campagne normale 6-11"
   },
   ItemGets_17915_Desc = {
     Text = "Synthèse de matériaux"
@@ -580,55 +638,55 @@ local Text_ItemGets = readonly({
     Text = "Le secret des cires"
   },
   ItemGets_17917_Desc = {
-    Text = "Histoire principale normale 4-2"
+    Text = "Principal normal 4-2"
   },
   ItemGets_17918_Desc = {
-    Text = "Histoire principale normale 4-3"
+    Text = "Principal normal 4-3"
   },
   ItemGets_17919_Desc = {
-    Text = "Histoire principale normale 4-1"
+    Text = "Principal normal 4-1"
   },
   ItemGets_17920_Desc = {
-    Text = "Quête Principale Normale 4-6"
+    Text = "Principal normal 4-6"
   },
   ItemGets_17921_Desc = {
     Text = "Résidu dimensionnel"
   },
   ItemGets_17922_Desc = {
-    Text = "Histoire principale normale 4-4"
+    Text = "Principal normal 4-4"
   },
   ItemGets_17923_Desc = {
-    Text = "Histoire principale normale 4-5"
+    Text = "Principal normal 4-5"
   },
   ItemGets_17924_Desc = {
-    Text = "Histoire Principale Difficile 4-12"
+    Text = "Principal difficile 4-12"
   },
   ItemGets_17925_Desc = {
-    Text = "Histoire principale normale 4-8"
+    Text = "Principal normal 4-8"
   },
   ItemGets_17926_Desc = {
-    Text = "Histoire principale normale 4-9"
+    Text = "Principal normal 4-9"
   },
   ItemGets_17927_Desc = {
     Text = "Préparation et affinage"
   },
   ItemGets_17928_Desc = {
-    Text = "Quête principale Normal 1-13"
+    Text = "Principal normal 1-13"
   },
   ItemGets_17929_Desc = {
-    Text = "Histoire Principale Normale 1-12"
+    Text = "Principal normal 1-12"
   },
   ItemGets_17930_Desc = {
-    Text = "Quête principale Normal 1-11"
+    Text = "Principal normal 1-11"
   },
   ItemGets_17931_Desc = {
-    Text = "Quête principale Normal 1-10"
+    Text = "Principal normal 1-10"
   },
   ItemGets_17932_Desc = {
     Text = "Synthèse de matériaux"
   },
   ItemGets_17933_Desc = {
-    Text = "Histoire Principale Normale 1-14"
+    Text = "Principal normal 1-14"
   },
   ItemGets_17935_Desc = {
     Text = "Synthèse de matériaux"
@@ -636,9 +694,11 @@ local Text_ItemGets = readonly({
   ItemGets_17936_Desc = {
     Text = "Journal : Rapports de mission"
   },
-  ItemGets_17937_Desc = {Text = "Curriculum"},
+  ItemGets_17937_Desc = {
+    Text = "Registre des sujets"
+  },
   ItemGets_17938_Desc = {
-    Text = "Évaluation étoilée de l'histoire principale - Chapitre 3"
+    Text = "Évaluation par étoiles du principal - Chapitre 3"
   },
   ItemGets_17939_Desc = {
     Text = "Synthèse de matériaux"
@@ -662,67 +722,67 @@ local Text_ItemGets = readonly({
     Text = "Amélioration du corps éveillé"
   },
   ItemGets_17947_Desc = {
-    Text = "Quête principale Difficile 1-8"
+    Text = "Principal difficile 1-8"
   },
   ItemGets_17948_Desc = {
-    Text = "Quête Principale Normale 3-9"
+    Text = "Principal normal 3-9"
   },
   ItemGets_17949_Desc = {
-    Text = "Histoire principale normale 3-8"
+    Text = "Principal normal 3-8"
   },
   ItemGets_17950_Desc = {
-    Text = "Quête Principale Normale 3-5"
+    Text = "Principal normal 3-5"
   },
   ItemGets_17951_Desc = {
-    Text = "Quête Principale Normale 3-4"
+    Text = "Principal normal 3-4"
   },
   ItemGets_17952_Desc = {
-    Text = "Histoire Principale Normale 3-7"
+    Text = "Principal normal 3-7"
   },
   ItemGets_17953_Desc = {
-    Text = "Quête Principale Normale 3-6"
+    Text = "Principal normal 3-6"
   },
   ItemGets_17954_Desc = {
-    Text = "Histoire principale normale 3-1"
+    Text = "Principal normal 3-1"
   },
   ItemGets_17955_Desc = {
-    Text = "Quête Principale Normale 3-3"
+    Text = "Principal normal 3-3"
   },
   ItemGets_17956_Desc = {
-    Text = "Quête Principale Normale 3-2"
+    Text = "Principal normal 3-2"
   },
   ItemGets_17957_Desc = {
-    Text = "Amélioration de Compétence d'Éveilleur"
+    Text = "Compétence du réveilleur mise à niveau"
   },
   ItemGets_17958_Desc = {
-    Text = "Première Réussite de la Quête Principale - Chapitre 5"
+    Text = "Première complétion du niveau principal - Chapitre 5"
   },
   ItemGets_17959_Desc = {
     Text = "Synthèse de matériaux"
   },
   ItemGets_17960_Desc = {
-    Text = "Quête principale Normal 2-5"
+    Text = "Principal normal 2-5"
   },
   ItemGets_17961_Desc = {
-    Text = "Histoire principale normale 4-7"
+    Text = "Principal normal 4-7"
   },
   ItemGets_17962_Desc = {
-    Text = "Évaluation étoilée de l'histoire principale - Chapitre 5"
+    Text = "Évaluation par étoiles du principal - Chapitre 5"
   },
   ItemGets_17963_Desc = {
-    Text = "Quête Principale Normale 3-11"
+    Text = "Principal normal 3-11"
   },
   ItemGets_17964_Desc = {
-    Text = "Quête Principale Normale 3-10"
+    Text = "Principal normal 3-10"
   },
   ItemGets_17965_Desc = {
-    Text = "Histoire Principale Normale 3-13"
+    Text = "Principal normal 3-13"
   },
   ItemGets_17966_Desc = {
-    Text = "Histoire Principale Normale 3-12"
+    Text = "Principal normal 3-12"
   },
   ItemGets_17968_Desc = {
-    Text = "Quête Principale Normale 3-14"
+    Text = "Principal normal 3-14"
   },
   ItemGets_17969_Desc = {
     Text = "Extraction de liquide source"
@@ -752,49 +812,49 @@ local Text_ItemGets = readonly({
     Text = "Poigne pieuse"
   },
   ItemGets_17978_Desc = {
-    Text = "Quête principale Normal 1-9"
+    Text = "Principal normal 1-9"
   },
   ItemGets_17979_Desc = {
-    Text = "Première réalisation de la quête principale - Chapitre 2"
+    Text = "Première complétion du niveau principal - Chapitre 2"
   },
   ItemGets_17980_Desc = {
-    Text = "Histoire Principale Normale 1-8"
+    Text = "Principal normal 1-8"
   },
   ItemGets_17981_Desc = {
-    Text = "Histoire principale normale 2-12"
+    Text = "Principal normal 2-12"
   },
   ItemGets_17982_Desc = {
-    Text = "Histoire Principale Normale 2-13"
+    Text = "Principal normal 2-13"
   },
   ItemGets_17983_Desc = {
-    Text = "Récompenses d'Assignatio"
+    Text = "Récompenses de mission"
   },
   ItemGets_17984_Desc = {
-    Text = "Quête principale Normal 2-11"
+    Text = "Principal normal 2-11"
   },
   ItemGets_17985_Desc = {
-    Text = "Histoire Principale Normale 2-16"
+    Text = "Principal normal 2-16"
   },
   ItemGets_17986_Desc = {
-    Text = "Histoire Principale Normale 2-10"
+    Text = "Principal normal 2-10"
   },
   ItemGets_17987_Desc = {
-    Text = "Histoire Principale Normale 2-14"
+    Text = "Principal normal 2-14"
   },
   ItemGets_17988_Desc = {
-    Text = "Évaluation en Étoiles de Quête Principale - Chapitre 4"
+    Text = "Évaluation par étoiles du principal - Chapitre 4"
   },
   ItemGets_17989_Desc = {
     Text = "Synthèse de matériaux"
   },
   ItemGets_17990_Desc = {
-    Text = "Première réalisation de la quête principale - Chapitre 3"
+    Text = "Première complétion du niveau principal - Chapitre 3"
   },
   ItemGets_17991_Desc = {
     Text = "Synthèse de matériaux"
   },
   ItemGets_17992_Desc = {
-    Text = "Quête principale Normal 1-3"
+    Text = "Principal normal 1-3"
   },
   ItemGets_17993_Desc = {
     Text = "Synthèse de matériaux"
@@ -806,10 +866,10 @@ local Text_ItemGets = readonly({
     Text = "Dissolution du pacte secret"
   },
   ItemGets_17996_Desc = {
-    Text = "Quête principale Normal 1-2"
+    Text = "Principal normal 1-2"
   },
   ItemGets_17997_Desc = {
-    Text = "Histoire Principale Normale 2-15"
+    Text = "Principal normal 2-15"
   },
   ItemGets_17998_Desc = {
     Text = "Ruines de Ponape"
@@ -828,40 +888,40 @@ local Text_ItemGets = readonly({
     Text = "Synthèse de matériaux"
   },
   ItemGets_18004_Desc = {
-    Text = "Histoire principale normale 5-7"
+    Text = "Campagne normale 5-7"
   },
   ItemGets_18005_Desc = {
-    Text = "Histoire principale normale 5-6"
+    Text = "Campagne normale 5-6"
   },
   ItemGets_18006_Desc = {
-    Text = "Histoire principale normale 5-5"
+    Text = "Campagne normale 5-5"
   },
   ItemGets_18007_Desc = {
-    Text = "Histoire principale normale 5-4"
+    Text = "Campagne normale 5-4"
   },
   ItemGets_18008_Desc = {
-    Text = "Quête Principale Normale 5-3"
+    Text = "Principal normal 5-3"
   },
   ItemGets_18009_Desc = {
-    Text = "Histoire principale normale 5-2"
+    Text = "Principal normal 5-2"
   },
   ItemGets_18010_Desc = {
-    Text = "Histoire principale normale 5-1"
+    Text = "Principal normal 5-1"
   },
   ItemGets_18011_Desc = {
     Text = "Ombre hors des limites"
   },
   ItemGets_18012_Desc = {
-    Text = "Histoire principale normale 5-9"
+    Text = "Campagne normale 5-9"
   },
   ItemGets_18013_Desc = {
-    Text = "Histoire principale normale 5-8"
+    Text = "Campagne normale 5-8"
   },
   ItemGets_18014_Desc = {
     Text = "Synthèse de matériaux"
   },
   ItemGets_18016_Desc = {
-    Text = "Histoire Principale Difficile 2-11"
+    Text = "Principal difficile 2-11"
   },
   ItemGets_18017_Desc = {
     Text = "Résidu organique"
@@ -870,37 +930,37 @@ local Text_ItemGets = readonly({
     Text = "Résidu des Abysses"
   },
   ItemGets_19950_Desc = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   ItemGets_19951_Desc = {
     Text = "Domaine du Chaos"
   },
   ItemGets_19952_Desc = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   ItemGets_19953_Desc = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   ItemGets_19954_Desc = {
     Text = "Domaine du Chaos"
   },
   ItemGets_19955_Desc = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   ItemGets_19956_Desc = {
     Text = "Domaine du Chaos"
   },
   ItemGets_19957_Desc = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   ItemGets_19958_Desc = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   ItemGets_19959_Desc = {
     Text = "Domaine du Chaos"
   },
   ItemGets_19960_Desc = {
-    Text = "Marais Caro"
+    Text = "Marais de Chair et de Sang"
   },
   ItemGets_19961_Desc = {
     Text = "Voyage Hyperspatial"
@@ -912,7 +972,7 @@ local Text_ItemGets = readonly({
     Text = "Voyage Hyperspatial"
   },
   ItemGets_19964_Desc = {
-    Text = "Aequor héritage"
+    Text = "Héritage des mers"
   },
   ItemGets_19965_Desc = {
     Text = "Voyage Hyperspatial"
@@ -940,7 +1000,7 @@ local Text_ItemGets = readonly({
     Text = "Exercices quotidiens"
   },
   ItemGets_21708_Desc = {
-    Text = "Niveaux de 3 Étoiles de l'Histoire Principale"
+    Text = "Niveau principal trois étoiles"
   },
   ItemGets_21724_Desc = {
     Text = "Investigation"
@@ -971,13 +1031,13 @@ local Text_ItemGets = readonly({
     Text = "Première complétion du niveau principal difficile - Chapitre 3"
   },
   ItemGets_25257_Desc = {
-    Text = "Zone d'effet D"
+    Text = "Zone de fusion"
   },
   ItemGets_35498_Desc = {
-    Text = "Fragment de Réveil SSR Débordement"
+    Text = "Fragments excédentaires d'éveil SSR"
   },
   ItemGets_35499_Desc = {
-    Text = "Démonter une Roue de Destinée SSR"
+    Text = "Démonter une RDD SSR"
   },
   ItemGets_36121_Desc = {
     Text = "Première complétion du niveau principal - Chapitre 6"
@@ -998,7 +1058,7 @@ local Text_ItemGets = readonly({
     Text = "Entraînement hebdomadaire"
   },
   ItemGets_48940_Desc = {
-    Text = "Première Réussite de l'Histoire Principale - Chapitre 7"
+    Text = "Première complétion du niveau principal - Chapitre 7"
   },
   ItemGets_49172_Desc = {
     Text = "Première complétion du niveau principal difficile - Chapitre 7"
@@ -1013,118 +1073,118 @@ local Text_ItemGets = readonly({
     Text = "Échange de matériaux"
   },
   ItemGets_51649_Desc = {
-    Text = "Histoire principale normale 7-19"
+    Text = "Campagne normale 7-19"
   },
   ItemGets_51650_Desc = {
-    Text = "Histoire principale normale 7-18"
+    Text = "Campagne normale 7-18"
   },
   ItemGets_51651_Desc = {
-    Text = "Histoire principale normale 7-15"
+    Text = "Campagne normale 7-15"
   },
   ItemGets_51652_Desc = {
-    Text = "Histoire principale normale 7-14"
+    Text = "Campagne normale 7-14"
   },
   ItemGets_51653_Desc = {
-    Text = "Histoire principale normale 7-17"
+    Text = "Campagne normale 7-17"
   },
   ItemGets_51654_Desc = {
-    Text = "Histoire principale normale 7-16"
+    Text = "Campagne normale 7-16"
   },
   ItemGets_51655_Desc = {
-    Text = "Quête Principale Normale 7-11"
+    Text = "Campagne normale 7-11"
   },
   ItemGets_51656_Desc = {
-    Text = "Histoire principale normale 7-10"
+    Text = "Campagne normale 7-10"
   },
   ItemGets_51657_Desc = {
-    Text = "Histoire principale normale 7-13"
+    Text = "Campagne normale 7-13"
   },
   ItemGets_51658_Desc = {
-    Text = "Histoire principale normale 7-12"
+    Text = "Campagne normale 7-12"
   },
   ItemGets_51660_Desc = {
-    Text = "Histoire principale normale 6-14"
+    Text = "Campagne normale 6-14"
   },
   ItemGets_51661_Desc = {
-    Text = "Histoire principale normale 6-15"
+    Text = "Campagne normale 6-15"
   },
   ItemGets_51662_Desc = {
-    Text = "Histoire principale normale 6-13"
+    Text = "Campagne normale 6-13"
   },
   ItemGets_51663_Desc = {
-    Text = "Quête Principale Normale 7-9"
+    Text = "Campagne normale 7-9"
   },
   ItemGets_51664_Desc = {
-    Text = "Histoire principale Normale 7-8"
+    Text = "Campagne normale 7-8"
   },
   ItemGets_51665_Desc = {
-    Text = "Histoire principale normale 7-1"
+    Text = "Campagne normale 7-1"
   },
   ItemGets_51666_Desc = {
-    Text = "Histoire principale normale 7-3"
+    Text = "Campagne normale 7-3"
   },
   ItemGets_51667_Desc = {
-    Text = "Histoire principale normale 7-2"
+    Text = "Campagne normale 7-2"
   },
   ItemGets_51668_Desc = {
-    Text = "Histoire principale normale 7-5"
+    Text = "Campagne normale 7-5"
   },
   ItemGets_51669_Desc = {
-    Text = "Histoire principale Normale 7-4"
+    Text = "Campagne normale 7-4"
   },
   ItemGets_51670_Desc = {
-    Text = "Quête Principale Normale 7-7"
+    Text = "Campagne normale 7-7"
   },
   ItemGets_51671_Desc = {
-    Text = "Histoire principale Normale 7-6"
+    Text = "Campagne normale 7-6"
   },
   ItemGets_51672_Desc = {
-    Text = "Compléter Le Vagabond-Souhait du Chevalier"
+    Text = "Terminer le vagabond - Le vœu du chevalier"
   },
   ItemGets_51673_Desc = {
-    Text = "Enregistrement de tâche de nettoyage - Hommage à la Rose"
+    Text = "Terminer le dossier spécial - Louange des Roses"
   },
   ItemGets_51674_Desc = {
-    Text = "Complète Le Vagabond - Sang et Sable"
+    Text = "Terminer le vagabond - Sang et sable"
   },
   ItemGets_51675_Desc = {
-    Text = "Dossier de mission - La couleur du sang"
+    Text = "Terminer le dossier spécial - Couleur du Sang"
   },
   ItemGets_51676_Desc = {
-    Text = "Complète Le Vagabond - À Un Pas"
+    Text = "Terminer le vagabond - Un pas loin"
   },
   ItemGets_51677_Desc = {
-    Text = "Complète Le Vagabond - Noyau Tordu"
+    Text = "Terminer le vagabond - Cœur tordu"
   },
   ItemGets_51678_Desc = {
-    Text = "Complète Le Vagabond - Sculpté Comme une Chanson"
+    Text = "Terminer le vagabond - Un chant sculpté"
   },
   ItemGets_51679_Desc = {
-    Text = "Dossier de complétion de la mission - Fission tranquille"
+    Text = "Terminer le dossier opération spécial - Fission paisible"
   },
   ItemGets_51680_Desc = {
-    Text = "Complète Le Vagabond : Chute du Géant"
+    Text = "Terminer le vagabond - La chute des géants"
   },
   ItemGets_51681_Desc = {
-    Text = "Complète Le Vagabond - Tout comme d’habitude"
+    Text = "Terminer le vagabond - Comme d'habitude"
   },
   ItemGets_51682_Desc = {
-    Text = "Journal de tâches spéciales - Ombres de la ville de la pluie"
+    Text = "Terminer le dossier spécial - Ombre de la Ville Pluvieuse"
   },
   ItemGets_51683_Desc = {
-    Text = "Complète Le Vagabond - Descendant Pâle"
+    Text = "Terminer le vagabond - Descendants pâles"
   },
   ItemGets_51684_Desc = {
-    Text = "Registre de complétion de mission - La magie du récit"
+    Text = "Terminer le dossier spécial - Magie de l'Histoire"
   },
   ItemGets_51685_Desc = {
-    Text = "Complète Le Vagabond - Le Festin Brûlant"
+    Text = "Terminer le vagabond - Festin enflammé"
   },
   ItemGets_51704_Desc = {
-    Text = "Histoire principale normale 7-0"
+    Text = "Campagne normale 7-0"
   },
   ItemGets_52064_Desc = {
-    Text = "Complète le Paysage de rêve - Désacralisatio"
+    Text = "Terminer le paysage de rêve - Sacrilège"
   },
   ItemGets_54068_Desc = {
     Text = "Essai de l'éveillé"
@@ -1133,112 +1193,112 @@ local Text_ItemGets = readonly({
     Text = "Anciens élèves"
   },
   ItemGets_56211_Desc = {
-    Text = "Enregistrement d'achèvement de tâche - Demeure de Rose"
+    Text = "Terminer le dossier spécial - Demeure des Roses"
   },
   ItemGets_58023_Desc = {
-    Text = "Compléter le Dossier Spécial : Joyeuse Chasse !"
+    Text = "Terminer le dossier spécial - Bonne Chasse !"
   },
   ItemGets_58024_Desc = {
-    Text = "Registre de complétion de mission - Le Retourné d'Elworth"
+    Text = "Terminer le dossier spécial - Retour d'Elworth"
   },
   ItemGets_59085_Desc = {
-    Text = "Première réussite de l'histoire principale - Chapitre 8"
+    Text = "Première complétion du niveau principal - Chapitre 8"
   },
   ItemGets_59086_Desc = {
-    Text = "Histoire principale normale 8-8"
+    Text = "Campagne normale 8-8"
   },
   ItemGets_59087_Desc = {
-    Text = "Histoire principale normale 8-9"
+    Text = "Campagne normale 8-9"
   },
   ItemGets_59088_Desc = {
-    Text = "Histoire principale normale 8-6"
+    Text = "Campagne normale 8-6"
   },
   ItemGets_59089_Desc = {
-    Text = "Histoire principale normale 8-7"
+    Text = "Campagne normale 8-7"
   },
   ItemGets_59090_Desc = {
-    Text = "Histoire principale normale 8-4"
+    Text = "Campagne normale 8-4"
   },
   ItemGets_59091_Desc = {
-    Text = "Histoire principale normale 8-5"
+    Text = "Campagne normale 8-5"
   },
   ItemGets_59092_Desc = {
-    Text = "Histoire principale normale 8-2"
+    Text = "Campagne normale 8-2"
   },
   ItemGets_59093_Desc = {
-    Text = "Histoire principale normale 8-3"
+    Text = "Campagne normale 8-3"
   },
   ItemGets_59094_Desc = {
-    Text = "Histoire principale normale 8-1"
+    Text = "Campagne normale 8-1"
   },
   ItemGets_59095_Desc = {
     Text = "Première complétion du niveau principal - Chapitre 8"
   },
   ItemGets_59096_Desc = {
-    Text = "Histoire principale normale 8-10"
+    Text = "Campagne normale 8-10"
   },
   ItemGets_59097_Desc = {
     Text = "Synthèse de matériaux"
   },
   ItemGets_59098_Desc = {
-    Text = "Histoire principale normale 8-12"
+    Text = "Campagne normale 8-12"
   },
   ItemGets_59099_Desc = {
-    Text = "Histoire principale normale 8-13"
+    Text = "Campagne normale 8-13"
   },
   ItemGets_59100_Desc = {
     Text = "Marée du Bassin Noir"
   },
   ItemGets_59101_Desc = {
-    Text = "Histoire principale normale 8-11"
+    Text = "Campagne normale 8-11"
   },
   ItemGets_62349_Desc = {
-    Text = "Quête Principale Normale 8-14"
+    Text = "Campagne normale 8-14"
   },
   ItemGets_66023_Desc = {
-    Text = "Histoire principale normale 9-3"
+    Text = "Campagne normale 9-3"
   },
   ItemGets_66024_Desc = {
-    Text = "Histoire principale normale 9-2"
+    Text = "Campagne normale 9-2"
   },
   ItemGets_66025_Desc = {
-    Text = "Histoire principale normale 9-1"
+    Text = "Campagne normale 9-1"
   },
   ItemGets_66026_Desc = {
-    Text = "Histoire principale normale 9-5"
+    Text = "Campagne normale 9-5"
   },
   ItemGets_66027_Desc = {
-    Text = "Histoire principale normale 9-4"
+    Text = "Campagne normale 9-4"
   },
   ItemGets_67104_Desc = {
-    Text = "Première réalisation de la quête principale - Chapitre final"
+    Text = "Fin de chapitre principal - Dernier acte"
   },
   ItemGets_67401_Desc = {
     Text = "Première complétion du niveau principal - Dernier acte"
   },
   ItemGets_68284_Desc = {
-    Text = "Quête principale normale 9-13"
+    Text = "Linéaire Normal 9-13"
   },
   ItemGets_68285_Desc = {
-    Text = "Quête principale normale 9-12"
+    Text = "Linéaire Normal 9-12"
   },
   ItemGets_68286_Desc = {
-    Text = "Quête principale normale 9-11"
+    Text = "Linéaire Normal 9-11"
   },
   ItemGets_68287_Desc = {
-    Text = "Quête principale normale 9-10"
+    Text = "Linéaire Normal 9-10"
   },
   ItemGets_68288_Desc = {
-    Text = "Quête principale normale 9-7"
+    Text = "Linéaire Normal 9-7"
   },
   ItemGets_68289_Desc = {
-    Text = "Quête principale normale 9-6"
+    Text = "Linéaire Normal 9-6"
   },
   ItemGets_68290_Desc = {
-    Text = "Quête principale normale 9-9"
+    Text = "Linéaire Normal 9-9"
   },
   ItemGets_68291_Desc = {
-    Text = "Quête principale normale 9-8"
+    Text = "Linéaire Normal 9-8"
   },
   ItemGets_71857_Desc = {
     Text = "Terminer le vagabond - Jour du couronnement"

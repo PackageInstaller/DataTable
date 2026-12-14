@@ -74,11 +74,9 @@ local function call(async, action, params, cb)
       _floater.call(action, params, cb)
     end
   elseif "android" == os then
-    do return E.sync_call, OPERATOR end
-    return E.sync_call, OPERATOR, params, action, params, cb
+    return E.sync_call(OPERATOR, params)
   elseif "ios" == os or "windows" == os then
-    do return E.sync_call, OPERATOR, -1, JSON.encode(params) end
-    return E.sync_call, OPERATOR, -1, JSON.encode(params)
+    return E.sync_call(OPERATOR, -1, JSON.encode(params))
   end
 end
 
@@ -144,8 +142,7 @@ end
 
 local function adjustToPoint(x, y, width, height)
   if true == adjust_size then
-    do return adjustSize, true, x, y, width end
-    return adjustSize, true, x, y, width, height
+    return adjustSize(true, x, y, width, height)
   else
     return x, y, width, height
   end
@@ -153,8 +150,7 @@ end
 
 local function adjustToPixel(x, y, width, height)
   if true == adjust_size then
-    do return adjustSize, false, x, y, width end
-    return adjustSize, false, x, y, width, height
+    return adjustSize(false, x, y, width, height)
   else
     return x, y, width, height
   end
@@ -178,13 +174,12 @@ local function adjustToWindow(x, y, width, height)
   height = height or 0
   local screen_width, screen_height = get_screen_size()
   if screen_width > 0 and screen_height > 0 then
-    do return adjustToRelative, {width = screen_width, height = screen_height} end
-    return adjustToRelative, {width = screen_width, height = screen_height}, {
+    return adjustToRelative({width = screen_width, height = screen_height}, {
       x = x,
       y = y,
       width = width,
       height = height
-    }, nil
+    })
   end
   return x, y, width, height
 end
@@ -221,8 +216,7 @@ function Floater.async_call(action, params, cb)
 end
 
 function Floater.sync_call(action, params)
-  do return call, false, action end
-  return call, false, action, params
+  return call(false, action, params)
 end
 
 function Floater.create(url, frame, params, cb)

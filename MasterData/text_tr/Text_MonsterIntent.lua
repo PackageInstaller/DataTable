@@ -118,7 +118,7 @@ local Text_MonsterIntent = readonly({
   ["MonsterIntent_怪物意图重攻击_TipId"] = {
     Text = "Müttefiklere {s1} Hasar verir."
   },
-  ["MonsterIntent_怪物意图防御_Name"] = {Text = "Savunma"},
+  ["MonsterIntent_怪物意图防御_Name"] = {Text = "DEF"},
   ["MonsterIntent_怪物意图防御_TipId"] = {
     Text = "Düşman Karakter Kalkanı kazanacak."
   },

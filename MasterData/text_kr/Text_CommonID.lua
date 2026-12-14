@@ -59,10 +59,10 @@ local Text_CommonID = readonly({
     Text = "속성 향상"
   },
   CommonID_AwakerDied_Desc = {
-    Text = "깨어남체 사망"
+    Text = "각성체 사망"
   },
   CommonID_AwakerMonster_Desc = {
-    Text = "깨어남체 보스"
+    Text = "각성체 보스"
   },
   CommonID_BN_Desc = {
     Text = "벵골어 (alpha)"
@@ -90,7 +90,7 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_AttachPost_Desc = {Text = "추격"},
   CommonID_Card_Awake_Desc = {
-    Text = "영지 깨어남"
+    Text = "영지 각성"
   },
   CommonID_Card_Curse_Desc = {
     Text = "증상 카드"
@@ -104,6 +104,9 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Fraud_Desc = {Text = "사기"},
   CommonID_Card_Imagery_Desc = {Text = "이미지"},
+  CommonID_Card_Inscription_Desc = {
+    Text = "명문 카드"
+  },
   CommonID_Card_KeeperSkill_Desc = {
     Text = "은열쇠 카드"
   },
@@ -112,6 +115,9 @@ local Text_CommonID = readonly({
   },
   CommonID_Card_Skill_Desc = {
     Text = "스킬 카드"
+  },
+  CommonID_Card_StarSign_Desc = {
+    Text = "별자리 카드"
   },
   CommonID_Card_State_Desc = {
     Text = "상태 카드"
@@ -178,7 +184,6 @@ local Text_CommonID = readonly({
   CommonID_DropdownList_Desc = {
     Text = "드롭다운 목록"
   },
-  CommonID_EN_Desc = {Text = "영어"},
   CommonID_ES_Desc = {
     Text = "스페인어 (alpha)"
   },
@@ -283,7 +288,7 @@ local Text_CommonID = readonly({
     Text = "홈 보상 증가"
   },
   CommonID_HaveAwaker_Desc = {
-    Text = "미션 완료 조건: 목록에 있는 임의의 깨어남체 보유하기"
+    Text = "미션 완료 조건: 목록에 있는 임의의 각성체 보유하기"
   },
   CommonID_HeadType_1_Desc = {
     Text = "은열쇠의 이름으로"
@@ -434,6 +439,7 @@ local Text_CommonID = readonly({
   CommonID_MessagePush_Desc = {
     Text = "메시지 알림"
   },
+  CommonID_Message_Desc = {Text = "메시지"},
   CommonID_Middle_Desc = {Text = "중간"},
   CommonID_Modify_Desc = {
     Text = "터치하여 수정"
@@ -452,11 +458,11 @@ local Text_CommonID = readonly({
   },
   CommonID_Mute_Desc = {Text = "무음"},
   CommonID_NotAwakerMonster_Desc = {
-    Text = "비깨어남체 보스"
+    Text = "비각성체 보스"
   },
   CommonID_Open_Desc = {Text = "열기"},
   CommonID_OperationImpossible_Desc = {
-    Text = "플레이어가 다양한 원인(행동력 부족, 자신의 턴이 아님, 봉인 또는 석화 등)으로 인해, 조작에 실타래패했습니다(카드 사용, 광기 폭발)."
+    Text = "플레이어가 다양한 원인(행동력 부족, 자신의 턴이 아님, 봉인 또는 석화 등)으로 인해, 조작에 실패했습니다(카드 사용, 광기 폭발)."
   },
   CommonID_OperationStop_Desc = {
     Text = "아군의 턴 동안 고민한 시간이 최대치에 도달했습니다(상수표 참조)"
@@ -496,7 +502,7 @@ local Text_CommonID = readonly({
     Text = "교환코드 입력"
   },
   CommonID_ReletedAwakerInEnemies_Desc = {
-    Text = "상대 진영의 깨어남체와 아군 진영의 깨어남체 간의 상호작용 대화"
+    Text = "상대 진영의 각성체와 아군 진영의 각성체 간의 상호작용 대화"
   },
   CommonID_Relic_Desc = {Text = "유물"},
   CommonID_Repair_Desc = {
@@ -532,6 +538,9 @@ local Text_CommonID = readonly({
   },
   CommonID_StageDropAdd_Desc = {
     Text = "비경 보상 증가"
+  },
+  CommonID_StageGroupAllClear_Desc = {
+    Text = "임무 완료 조건: 지정된 장의 특정 범위 내 단계를 클리어, 지정된 단계가 없으면 단계 그룹 전체를 클리어한 것을 의미함\n매개변수1: 단계 그룹 ID\n매개변수2: 단계.Sequence"
   },
   CommonID_Switch_Desc = {Text = "교체"},
   CommonID_System_Desc = {Text = "시스템"},
@@ -587,7 +596,7 @@ local Text_CommonID = readonly({
   CommonID_WindowNotFocusVoice_Desc = {
     Text = "창 비활성화 시 사운드"
   },
-  CommonID_Window_Desc = {Text = "창"},
+  CommonID_Window_Desc = {Text = "창모드"},
   CommonID_YellowGlow_Desc = {
     Text = "노란 빛 효과"
   }

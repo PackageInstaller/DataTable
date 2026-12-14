@@ -9,8 +9,7 @@ function RedDotStageGroupAllDiffWork:_IsFreeToUnlock(stageGroupTid)
   if not CopyDataUtils.IsStageGroupNeedUnlockItem(stageGroupTid) then
     return true
   end
-  do return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance end
-  return ActivityManager.Instance.HasOpeningSubplotActivity, ActivityManager.Instance, stageGroupTid
+  return ActivityManager.Instance:HasOpeningSubplotActivity(stageGroupTid)
 end
 
 function RedDotStageGroupAllDiffWork:_IsSubplotDataEmpty(stageGroupTid)

@@ -19,8 +19,28 @@ function CardRelayout:Enter()
 end
 
 function CardRelayout:Exit()
+  self:ClearTwSequence(false)
+  self:SnapToHandLayout()
   CardBaseAnimState.Exit(self)
-  self:ResetTwSequence()
+end
+
+function CardRelayout:SnapToHandLayout()
+  if IsNil(self.cardItem.rootRectTransform) then
+    return
+  end
+  local pos, angle = self:GetCardPosAndAngle()
+  if pos then
+    self:SetPos(pos)
+  end
+  if angle then
+    self:SetRotate(angle)
+  end
+  self:SetScale(0.8)
+  self:SetAlpha(1)
+  local handIndex = self:GetHandIndex()
+  if handIndex then
+    self.cardItem.rootRectTransform:SetSiblingIndex(handIndex - 1)
+  end
 end
 
 return CardRelayout

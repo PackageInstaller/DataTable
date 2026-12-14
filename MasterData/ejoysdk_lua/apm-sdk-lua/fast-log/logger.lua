@@ -90,8 +90,7 @@ local function format_time(timestamp)
     last_time_str = f
     last_time = sec
   end
-  do return sformat, "%s.%03d", f end
-  return sformat, "%s.%03d", f, ms
+  return sformat("%s.%03d", f, ms)
 end
 
 function logger:log(level, line, ts, msg, extra_labels)
@@ -227,8 +226,7 @@ end
 function M.new_logger(ingester_url, labels, limit, burst)
   M.init()
   JSONUtil.init()
-  do return logger.new, ingester_url, labels, limit end
-  return logger.new, ingester_url, labels, limit, burst
+  return logger.new(ingester_url, labels, limit, burst)
 end
 
 function M.report_log()

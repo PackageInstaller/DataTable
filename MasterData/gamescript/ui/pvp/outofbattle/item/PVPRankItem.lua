@@ -86,12 +86,12 @@ function PVPRankItem:OnBind(binder)
       end
     else
       local gameplayType
-      if self.rankType == RankDefine.RankType.PVP or self.rankType == RankDefine.RankType.SeasonRoPvpPrebuilt then
+      if self.rankType == RankDefine.RankType.PVP or self.rankType == RankDefine.RankType.SeasonRoPvpPrebuilt or self.rankType == RankDefine.RankType.FriendSeasonRoPvpPrebuilt or self.rankType == RankDefine.RankType.FriendPVP then
         gameplayType = CommonDefine.SeasonGameplayType.PvpPreBuilt
-      elseif self.rankType == RankDefine.RankType.DraftPVP or self.rankType == RankDefine.RankType.SeasonRoPvpDraft then
+      elseif self.rankType == RankDefine.RankType.DraftPVP or self.rankType == RankDefine.RankType.SeasonRoPvpDraft or self.rankType == RankDefine.RankType.FriendSeasonRoPvpDraft or self.rankType == RankDefine.RankType.FriendDraftPVP then
         gameplayType = CommonDefine.SeasonGameplayType.PvpDraft
       end
-      local playersNum = RankModel.Instance:GetRankLengthData(self.rankType, self.seasonTid) or 0
+      local playersNum = RankModel.Instance:GetRankParticipantCnt(self.rankType, self.seasonTid) or 0
       local rankRow = gameplayType and rewardRankIndex > 0 and SeasonRotationModel.Instance:GetSeasonRankRewardRowByRewardIndex(self.seasonTid, gameplayType, rewardRankIndex, playersNum)
       if rankRow then
         self.ui.Image_New:SetActive(true)

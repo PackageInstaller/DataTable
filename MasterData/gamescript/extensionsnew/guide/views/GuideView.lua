@@ -139,8 +139,7 @@ function GuideView:GetGuidePos(guideGameObjName, guidePos)
     return
   end
   if string.find(guidePos, ",", 0, true) then
-    do return self.GetGuideScreenPos, self end
-    return self.GetGuideScreenPos, self, guidePos, 0, true, nil, nil, nil
+    return self:GetGuideScreenPos(guidePos)
   end
   if guideGameObjName then
     local rect = self:GetGameObjRect(guideGameObjName)
@@ -182,8 +181,7 @@ function GuideView:GetGameObjRect(guideGameObjName)
     end
     return rect
   end
-  do return GuideUtils.GetRectCommon end
-  return GuideUtils.GetRectCommon, guideGameObjName, "GuideUtils.lua没有定义[%s]函数,或者函数没有返回rect", rectFuncName
+  return GuideUtils.GetRectCommon(guideGameObjName)
 end
 
 function GuideView:GetGuideScreenPos(guidePos)

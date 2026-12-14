@@ -63,8 +63,7 @@ function PvpPasswordModel:GetRoomLeftTime()
     return 0
   end
   local endTime = self._pvpRoomData.endTime
-  do return math.max, 0 end
-  return math.max, 0, endTime - TimeUtils.GetServerTime()
+  return math.max(0, endTime - TimeUtils.GetServerTime())
 end
 
 function PvpPasswordModel:IsRoomClosed()

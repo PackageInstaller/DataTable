@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:上位エコー>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "使用した時、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力量>を減少させる。"
+    Text = "発射後、すべての敵の一時的な<ExhaustionIconKeywords:筋力>を[Arg1]失わせる。"
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:衰弱>"
@@ -150,7 +150,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:倦怠>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "使用した時、すべての敵から[Arg1]点の一時的な<PowerIconKeywords:力量>を減少させる。"
+    Text = "発射後、すべての敵の一時的な<ExhaustionIconKeywords:筋力>を[Arg1]失わせる。"
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:上位衰弱>"

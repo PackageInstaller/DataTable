@@ -1,7 +1,5 @@
 local ItemExpiredView, Super = NewClass("ItemExpiredView", BaseView)
 ItemExpiredView.uiResCls = UI_Awaker_Popup_Expired_TipResource
-local T_ScrollRect = typeof(CS.UnityEngine.UI.ScrollRect)
-local T_HorizontalLayoutGroup = typeof(CS.UnityEngine.UI.HorizontalLayoutGroup)
 local T_RectTransform = typeof(CS.UnityEngine.RectTransform)
 
 function ItemExpiredView:ctor(itemList)
@@ -80,17 +78,14 @@ function ItemExpiredView:_BuildOnlyExpireListView()
   self._onlyExpireTableView = self:CreateTableview(self.ui.ScrollView_OnlyExpire, function()
     return #(ItemExpiredModel.Instance:GetItemList() or {})
   end, function(view, idx)
-    do return self._OnOnlyExpireCellAtIndex, self, view end
-    return self._OnOnlyExpireCellAtIndex, self, view, idx
+    return self:_OnOnlyExpireCellAtIndex(view, idx)
   end, function(view, idx)
-    do return self._GetItemCellSize end
-    return self._GetItemCellSize, self
+    return self:_GetItemCellSize()
   end)
-  local content = self.ui.ScrollView_OnlyExpire:GetComponent(T_ScrollRect).content
-  local groupCom = content:GetComponent(T_HorizontalLayoutGroup)
-  if groupCom then
-    groupCom.enabled = true
-    groupCom.childAlignment = CS.UnityEngine.TextAnchor.MiddleCenter
+  
+  function self._onlyExpireTableView.reloadFinishCallback()
+    self._onlyExpireTableView.reloadFinishCallback = nil
+    self:_CenterRewardTableViewIfNeeded()
   end
 end
 
@@ -104,11 +99,9 @@ function ItemExpiredView:_BuildExpire2ListView()
   self._expireTableView = self:CreateTableview(self.ui.ScrollView_Expired2, function()
     return #(ItemExpiredModel.Instance:GetItemList() or {})
   end, function(view, idx)
-    do return self._OnExpire2CellAtIndex, self, view end
-    return self._OnExpire2CellAtIndex, self, view, idx
+    return self:_OnExpire2CellAtIndex(view, idx)
   end, function(view, idx)
-    do return self._GetItemCellSize end
-    return self._GetItemCellSize, self
+    return self:_GetItemCellSize()
   end)
 end
 
@@ -122,11 +115,9 @@ function ItemExpiredView:_BuildConvertListView()
   self._convertTableView = self:CreateTableview(self.ui.ScrollView_Convert, function()
     return #(ItemExpiredModel.Instance:GetConvertItemList() or {})
   end, function(view, idx)
-    do return self._OnConvertCellAtIndex, self, view end
-    return self._OnConvertCellAtIndex, self, view, idx
+    return self:_OnConvertCellAtIndex(view, idx)
   end, function(view, idx)
-    do return self._GetItemCellSize end
-    return self._GetItemCellSize, self
+    return self:_GetItemCellSize()
   end)
 end
 
@@ -143,6 +134,10 @@ function ItemExpiredView:_OnOnlyExpireCellAtIndex(view, idx)
   cell = cell or view:AddChild(self.ui.UI_Common_Item_WuPin_Type1)
   self:_BindItemIcon(cell.gameObject, data, true)
   return cell
+end
+
+function ItemExpiredView:_CenterRewardTableViewIfNeeded()
+  self:CenterTableviewContentIfNeeded(self.ui.ScrollView_OnlyExpire, self._onlyExpireTableView, #(ItemExpiredModel.Instance:GetItemList() or {}), self.ui.UI_Common_Item_WuPin_Type1.transform.sizeDelta.x)
 end
 
 function ItemExpiredView:_OnExpire2CellAtIndex(view, idx)

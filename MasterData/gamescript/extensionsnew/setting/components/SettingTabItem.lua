@@ -18,8 +18,7 @@ function SettingTabItem:OnEnterComponent()
   self:SetZ1Toggle(self.ui.uiNode, self._isSelected, true)
   local tabContentGroupMap = self._tabContentGroupMap
   self:AddViewComponentOnce(self.ui.Com_RedDot, UICompRedDot, CommonDefine.RedDotType.Dot, function()
-    do return SettingManager.Instance.EnableRedByTab, SettingManager.Instance end
-    return SettingManager.Instance.EnableRedByTab, SettingManager.Instance, tabContentGroupMap
+    return SettingManager.Instance:EnableRedByTab(tabContentGroupMap)
   end)
 end
 

@@ -31,8 +31,7 @@ end
 
 function UIViewComponentsMgr:AddViewComponentOnce(gameObject, viewComponentCls, ...)
   self:RemoveViewComponentOnce(gameObject, viewComponentCls)
-  do return self.AddViewComponent, self, gameObject, viewComponentCls, ... end
-  return self.AddViewComponent, self, gameObject, viewComponentCls, ...
+  return self:AddViewComponent(gameObject, viewComponentCls, ...)
 end
 
 function UIViewComponentsMgr:RemoveViewComponentOnce(gameObject, viewComponentCls)

@@ -6,7 +6,7 @@ local Text_Shop = readonly({
     Text = "Concluir a operação de investigação Capítulo 4 das Estrelas desbloqueado"
   },
   Shop_126405_UnlockText = {
-    Text = "Concluir o Capítulo 5 do Reinado Astral para desbloquear"
+    Text = "Concluir a operação de investigação Capítulo das Estrelas 5 desbloqueado"
   },
   Shop_146564_UnlockText = {
     Text = "Desbloqueado ao Concluir o Capítulo 6 da Operação de investigação Capítulo das Estrelas"

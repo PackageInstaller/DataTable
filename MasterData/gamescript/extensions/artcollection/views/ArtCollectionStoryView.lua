@@ -26,16 +26,14 @@ function ArtCollectionStoryView:_GetFeature()
 end
 
 function ArtCollectionStoryView:_GetKey()
-  do return end
-  return PlayerDataUtils.GetFeatureMainTypeKey
+  return PlayerDataUtils.GetFeatureMainTypeKey()
 end
 
 function ArtCollectionStoryView:UpdateCollectRate()
   self:AddViewComponentOnce(self.ui.Image_Mail, CollectionRewardCom, self:_GetRewardType(), function()
     local featureType = self:_GetFeature()
     local subFeature = CommonDefine.WorldStorySubFeature
-    do return ArtCollectionController.Instance.GetCollectPageUnlockCount, ArtCollectionController.Instance, featureType end
-    return ArtCollectionController.Instance.GetCollectPageUnlockCount, ArtCollectionController.Instance, featureType, subFeature
+    return ArtCollectionController.Instance:GetCollectPageUnlockCount(featureType, subFeature)
   end)
 end
 
@@ -119,8 +117,7 @@ function ArtCollectionStoryView:InitRedComp(btnCfg)
     if not unlock then
       return false
     end
-    do return RedPointDataUtils.IsShowCollectionFeature, (self:_GetFeature()) end
-    return RedPointDataUtils.IsShowCollectionFeature, self:_GetFeature(), btnCfg.featureId
+    return RedPointDataUtils.IsShowCollectionFeature(self:_GetFeature(), btnCfg.featureId)
   end)
 end
 

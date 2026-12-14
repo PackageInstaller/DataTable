@@ -67,6 +67,13 @@ function RpcMgr:GosconReconnect(cb)
   Logger.Info("RpcMgr.GosconReconnect", self.network, cb)
   if self.network and self.network.v_conn then
     self:EnableNetworkUpdate(false)
+    for _, pendingCb in pairs(self.request_cb) do
+      if pendingCb[1] then
+        TimerManager.Instance:StopTimer(pendingCb[1])
+      end
+    end
+    self.request_cb = {}
+    self.network.v_request_session = {}
     local success, err = self.network.v_conn:reconnect(cb)
     Logger.Info("GosconReconnect.network:reconnect:", success, err)
     if not success then
@@ -189,8 +196,7 @@ end
 
 function RpcMgr:is_connect()
   if self.network and self.network.v_conn then
-    do return self.network.v_conn.is_connect end
-    return self.network.v_conn.is_connect, self.network.v_conn
+    return self.network.v_conn:is_connect()
   end
 end
 
@@ -398,13 +404,11 @@ function RpcMgr:CallBattleRpc(func, args, callback, obj, ...)
 end
 
 function RpcMgr:CreateRpcClient(module, ...)
-  do return require("Foundation.Network.RpcClient"), module, ... end
-  return require("Foundation.Network.RpcClient"), module, ...
+  return require("Foundation.Network.RpcClient")(module, ...)
 end
 
 function RpcMgr:CreateRpcBattle(module, ...)
-  do return require("Foundation.Network.RpcBattle"), module, ... end
-  return require("Foundation.Network.RpcBattle"), module, ...
+  return require("Foundation.Network.RpcBattle")(module, ...)
 end
 
 local Lz4 = require("lz4")
@@ -414,8 +418,7 @@ function RpcMgr:UnpackParma(param)
   if self.isLz4 then
     tmp = Lz4.decompress(tmp)
   end
-  do return msg_unpack end
-  return msg_unpack, tmp
+  return msg_unpack(tmp)
 end
 
 function RpcMgr:RpcResponse(response, session)
@@ -488,8 +491,7 @@ function RpcMgr:UnRegisterNotify(cmd, cb)
 end
 
 function RpcMgr:GetLocalAddress()
-  do return self.network.get_local_address end
-  return self.network.get_local_address, self.network
+  return self.network:get_local_address()
 end
 
 function RpcMgr:SetRpcRequestReconnectCb(cb)

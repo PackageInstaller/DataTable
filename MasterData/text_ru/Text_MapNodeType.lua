@@ -41,6 +41,12 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "Верхний мираж"
   },
+  MapNodeType_151501_Desc = {
+    Text = "Серебряный ключ привёл тебя сюда, вступи в Резонанс с тем, что здесь находится."
+  },
+  MapNodeType_151501_Name = {
+    Text = "Верхний мираж"
+  },
   MapNodeType_18391_Desc = {
     Text = "Опасность или ещё возможность, зависит от вашего выбора."
   },

@@ -40,8 +40,7 @@ function MainCopyMonsterItem:OnBind(binder)
     if not CopyDataUtils.HasMonsterTypeName(monsterTid) then
       return ""
     end
-    do return CopyDataUtils.GetMonsterTypeName end
-    return CopyDataUtils.GetMonsterTypeName, monsterTid
+    return CopyDataUtils.GetMonsterTypeName(monsterTid)
   end)
   binder:BindToImage(self.ui.Image_Monster, function()
     local monsterTid = self.monsterTid.value
@@ -53,8 +52,7 @@ function MainCopyMonsterItem:OnBind(binder)
   end)
   binder:BindToVisible(self.ui.Image_Boss, function()
     local monsterTid = self.monsterTid.value
-    do return CopyDataUtils.HasMonsterTypeName end
-    return CopyDataUtils.HasMonsterTypeName, monsterTid
+    return CopyDataUtils.HasMonsterTypeName(monsterTid)
   end)
 end
 

@@ -3,211 +3,211 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_LoadingTips = readonly({
   LoadingTips_17465_LoadingTips = {
-    Text = "\nTaux d'affinité : Le degré de synchronisation mentale entre l'Enquêteur, le Gardien et leur Éveilleur partenaire.\nPlus le Taux d'affinité est élevé, plus la compréhension est profonde, plus la relation est proche et plus la confiance entre eux est forte."
+    Text = "L'affinité est le degré de synchronisation spirituelle entre l'enquêteur, le gardien et le réveilleur partenaire.\nPlus l'affinité est élevée, plus l'enquêteur et le gardien comprennent profondément le réveilleur, leur relation est plus intime et leur confiance est plus solide"
   },
   LoadingTips_17466_LoadingTips = {
-    Text = "Dans le Domaine, les émotions, les pensées, les idées et les obsessions peuvent se manifester sous forme de projections observables. Ces projections sont généralement des objets intangibles, des illusions trompeuses créées par la dimension spirituelle pour tromper les sens des individus dans la dimension réelle."
+    Text = "Dans le domaine secret, les émotions, pensées, idées, obsessions peuvent avoir des projections observables. Ces projections sont généralement des illusions, une tromperie des sens par la dimension spirituelle sur la dimension réelle"
   },
   LoadingTips_17467_LoadingTips = {
-    Text = "Le transfert de gnose est un dispositif spécial installé dans les valises des Enquêteurs et des Gardiens, permettant le transfert de la conscience dans des Cartes de haute dimension : Cartes de Commandement, visibles uniquement à travers l'équipement d'observation de Dissolution."
+    Text = "Le transfert de gnose est un appareil spécial intégré dans la valise des enquêteurs et des gardiens, capable de retransférer la conscience en cartes de haute dimension vues uniquement à travers l'équipement de dissolution : carte de commandement"
   },
   LoadingTips_17468_LoadingTips = {
-    Text = "Une fois qu'un D-Rift se forme, il ne peut pas rétrécir ou être annulé.\nLes moyens ordinaires ne peuvent pas affecter un D-Rift, mais une Clé Argent peut le supprimer ou même le \"fermer\" dans une certaine mesure."
+    Text = "Une fois qu'une fissure de dissolution est formée, elle ne peut être rétrécie ni arrêtée.\nLes méthodes ordinaires n'ont aucun effet sur la fissure de dissolution, mais une clé en argent peut, dans une certaine mesure, la réprimer ou même la « fermer »"
   },
   LoadingTips_17469_LoadingTips = {
-    Text = "La plupart des individus affectés par la Dissolution éprouvent des troubles mentaux, tels que la paranoïa, le TOC et la manie, ainsi que des pertes de mémoire."
+    Text = "La plupart des individus corrodés voient leur pensée perturbée, avec des symptômes de paranoïa, d'obsession, d'excitation, et une perte de mémoire"
   },
   LoadingTips_17470_LoadingTips = {
-    Text = "La corrosion de Dissolution peut se produire sur les êtres organiques, y compris les humains, les animaux et les plantes, ainsi que sur des substances inorganiques telles que minéraux et métaux. \nAucun matériau n'a été trouvé pour être immunisé contre le D-phénomène."
+    Text = "La dissolution peut affecter tous les organismes vivants, y compris les humains, les animaux, les plantes, et elle peut apparaître sur des objets inorganiques tels que des minéraux et des métaux.\nAucune substance n'a encore été découverte pouvant immuniser contre le phénomène de dissolution"
   },
   LoadingTips_17471_LoadingTips = {
-    Text = "La plupart des humains ne peuvent pas observer le D-phénomène à l'œil nu."
+    Text = "La majorité des humains ne peuvent pas observer le d-phénomène à l'œil nu"
   },
   LoadingTips_17472_LoadingTips = {
-    Text = "Les corps Dissolus peuvent généralement être classés en fonction des différentes aberrations. Les types les plus courants sont les corps Dissolus coopératifs, les corps Dissolus d'interférence et les corps Dissolus composites."
+    Text = "En fonction des mutations, les corps dissous peuvent être classés en différentes catégories. Les plus courants sont le corps dissous collaboratif, le corps dissous interactif et le corps dissous composite"
   },
   LoadingTips_17473_LoadingTips = {
-    Text = "Les manifestations de D-phénomène sur les matériaux apparaissent sous forme de petits trous triangulaires inversés, simples ou multiples. \nCes trous varient en taille d'environ 3 mm à 1 cm, avec des D-marques qui s'étendent au fur et à mesure de la dissolution."
+    Text = "Quand le phénomène de dissolution apparaît sur la matière, il se manifeste par un ou plusieurs petits trous en forme de triangle inversé.\nCes trous mesurent entre 3 mm et 1 cm, et au fur et à mesure de l'évolution de la dissolution, la marque de dissolution s'élargit progressivement"
   },
   LoadingTips_17474_LoadingTips = {
-    Text = "La Dissolution est un phénomène unique de désintégration et de dissolution matérielle, avec des caractéristiques régionales."
+    Text = "L'érosion est un phénomène de dissolution et de décomposition des matières, avec des caractéristiques régionales"
   },
   LoadingTips_17475_LoadingTips = {
-    Text = "À un certain stade du développement du D-phénomène, il y a une certaine probabilité que des excroissances émergent des D-marques. \nCelles-ci pourraient être des membres supplémentaires, des tentacules ou peut-être des rouages et des pièces métalliques..."
+    Text = "Une fois que le phénomène de dissolution atteint un certain stade, il y a une probabilité qu'il génère des excroissances à partir de la marque de dissolution.\nCes excroissances peuvent être des membres supplémentaires, des tentacules, ou même des engrenages, des métaux"
   },
   LoadingTips_17476_LoadingTips = {
-    Text = "D-boue est hydrophobe, imperméable et difficile à dissoudre dans l'eau, avec une viscosité modérée et une certaine élasticité.\nIl y a des centaines d'années, des humains imprudents ont tenté de l'utiliser comme matériau industriel et artistique."
+    Text = "La boue de dissolution est hydrophobe, imperméable et difficilement soluble dans l'eau, avec une viscosité moyenne et une certaine extensibilité.\nDes centaines d'années auparavant, des humains imprudents ont tenté de l'utiliser comme matière première pour l'industrie et l'art"
   },
   LoadingTips_17477_LoadingTips = {
-    Text = "\"Bienvenue dans la Grange — où nous avons le plus de classeurs et le moins de funérailles.\" \nLes Archives et le Bureau des Dossiers de la CMT sont surnommés de manière humoristique \"la Grange\" par le Comité en raison de leur similarité phonétique."
+    Text = "«Bienvenue à la Grange—là où il y a le plus de dossiers et le moins de funérailles.»\nLe Bureau des Archives et des Enregistrements du CMT est surnommé «la Grange» par les membres du Comité de Censure en raison de son homophonie"
   },
   LoadingTips_17478_LoadingTips = {
-    Text = "Les membres des sculpteurs se réfèrent souvent à eux-mêmes comme \"Pygmalion\", et leur logo organisationnel est également un ciseau."
+    Text = "Les membres de l'association des sculpteurs se désignent parfois comme « Pygmalion », et leur symbole est un ciseau"
   },
   LoadingTips_17479_LoadingTips = {
-    Text = "La dissolution est inconnue des mundanes, mais dans certaines sociétés secrètes, les gens croient fermement qu'il ne s'agit pas d'une calamité, mais plutôt d'une bénédiction de Dieu."
+    Text = "La dissolution n'est pas reconnue par le monde, mais dans certaines sociétés secrètes, les gens croient fermement que la dissolution n'est pas un désastre, mais une bénédiction divine"
   },
   LoadingTips_17480_LoadingTips = {
-    Text = "\nUne massive D-marque d'un diamètre dépassant 5 mètres et avec un potentiel d'expansion supplémentaire est connue sous le nom de D-faille. \nLe noyau de la faille est appelé \"Clades\"."
+    Text = "Une énorme marque de dissolution de plus de 5 mètres de diamètre, avec un potentiel d'expansion, est appelée une faille de dissolution.\nLe noyau de la faille est appelé « calamité »"
   },
   LoadingTips_17481_LoadingTips = {
-    Text = "La Gnose d'urgence impacte directement l'esprit de l'Éveilleur, libérant son potentiel et restaurant instantanément son état. Le seul inconvénient en est son coût élevé."
+    Text = "La capacité d'urgence agit directement sur l'esprit de l'éveillé, stimulant son potentiel et rétablissant instantanément son état. Le seul inconvénient est son coût élevé"
   },
   LoadingTips_17482_LoadingTips = {
-    Text = "Les missions sur le terrain sont très imprévisibles et sont jonchées de facteurs incontrôlables forts.\nPour y remédier, l'Université Mythag fournit au personnel de terrain des dispositifs d'urgence pour maximiser leur sécurité."
+    Text = "Les missions de terrain changent rapidement, avec un fort degré d'imprévisibilité.\nPour cette raison, l'université de Mythag a fourni à son personnel de terrain certains dispositifs d'urgence pour assurer au mieux leur sécurité"
   },
   LoadingTips_17483_LoadingTips = {
-    Text = "Les enquêteurs et les gardiens ne traitent généralement pas des événements ordinaires du monde réel mais plutôt d'événements spéciaux impliquant la dissolution, les corps dissous et des connexions significatives à la Dimension Esprit."
+    Text = "Les enquêteurs et les gardiens n'étudient généralement pas des événements ordinaires, mais des incidents spéciaux en lien avec la dissolution, le corps dissous, et d'autres qui ont de fortes connexions avec la dimension spirituelle"
   },
   LoadingTips_17484_LoadingTips = {
-    Text = "Dans les zones avec le D-phénomène, les projections de la Dimension spirituelle sont plus claires et les Domaines plus faciles à observer, bien qu'ils soient plus volatils et dangereux."
+    Text = "Dans les zones où le phénomène de dissolution se produit, les projections de la dimension spirituelle deviennent plus claires, et le domaine est plus facile à observer, mais aussi plus changeant et dangereux"
   },
   LoadingTips_17485_LoadingTips = {
-    Text = "Les Éveilleurs sont grossièrement divisés en quatre Royaumes : Aequor, Caro, Ultra et Chaos, en fonction de leurs traits."
+    Text = "Selon leurs caractéristiques, les éveillés sont classés en quatre domaines : Abyssal, Chair, Transdimensionnel et Chaos"
   },
   LoadingTips_17486_LoadingTips = {
-    Text = "Après le Rituel de la Clé Mound, les Enquêteurs et les Gardiens doivent compléter une tâche de terrain supervisée avec leurs Réveilleurs partenaires pour s'assurer qu'ils possèdent la capacité d'effectuer de manière indépendante de futures tâches de terrain."
+    Text = "Après le rituel, les enquêteurs et les gardiens doivent effectuer une mission supervisée pour prouver leur capacité à travailler seuls"
   },
   LoadingTips_17487_LoadingTips = {
-    Text = "Le Comité Mystia (abrégé en CMT) est une organisation secrète composée d'êtres humains ordinaires, établie conjointement par les gouvernements mais existant indépendamment d'eux. \nC'est le premier découvreur et le premier intervenant face au D-phénomène, \net aussi la première ligne de défense pour les humains ordinaires contre la Dissolution."
+    Text = "Le comité du traité mystia (CMT) est une organisation secrète constituée d'humains ordinaires, établie conjointement par les gouvernements des pays mais indépendante de ceux-ci.\nC'est le premier découvreur du d-phénomène, ainsi que le premier intervenant,\net la première ligne de défense des humains ordinaires contre la dissolution"
   },
   LoadingTips_17488_LoadingTips = {
-    Text = "Différents Réveilleurs dans le même Royaume peuvent mieux coopérer, tandis qu'il peut y avoir une certaine répulsion entre différents Royaumes. \nSeul le Royaume du Chaos n'exhibe pas ce phénomène."
+    Text = "Les éveillés du même domaine peuvent mieux coopérer, mais il peut y avoir une certaine répulsion entre différents domaines.\nSeul le domaine du chaos n'a pas ce phénomène"
   },
   LoadingTips_17489_LoadingTips = {
-    Text = "Les argents existent généralement en deux formes dans le monde réel : l'argent primaire et les argents rhomboédriques."
+    Text = "Les cœurs d'argent existent généralement sous deux formes dans le monde réel : le liquide source de cœur d'argent et le cœur d'argent en prisme hexagonal"
   },
   LoadingTips_17490_LoadingTips = {
-    Text = "L'index gnostique mesure la stabilité des Fragments d'Esprit dans l'Argent.\nLes Éveilleurs avec des indices plus élevés sont moins susceptibles de perdre le contrôle, et s'ils le font, ils causeront moins de victimes."
+    Text = "L'index gnostique mesure la stabilité des fragments spirituels dans l'argent. \nPlus l'éveillé a un indice élevé, moins il y a de risques de perdre le contrôle, et moins il y aura de pertes possibles en cas de perte de contrôle"
   },
   LoadingTips_17491_LoadingTips = {
-    Text = "La création d'une Clé d'Argent implique une série de processus complexes, culminant avec la gravure d'un numéro unique.\nLes Clés d'Argent sont strictement interdites d'échange ou de don, et seront récupérées par Mythag lorsqu'elles ne seront plus possédées."
+    Text = "La création d'une clé en argent nécessite des étapes complexes, avec un numéro unique gravé à la fin.\nLa clé en argent ne peut être ni vendue ni donnée, et sera récupérée par Missaga si sans propriétaire"
   },
   LoadingTips_17492_LoadingTips = {
-    Text = "Les livres tabous sont verrouillés sur l'étagère la plus haute de la bibliothèque et ne peuvent être accessibles que par du personnel autorisé."
+    Text = "Les écrits interdits sont verrouillés au sommet de l'étagère de la bibliothèque, seuls ceux ayant l'autorisation peuvent y accéder"
   },
   LoadingTips_17493_LoadingTips = {
-    Text = "L'Université Mythag fournira un soutien de la Technologie de Puce Argent à la Comité du Traité Mystia selon les clauses pertinentes du Traité Mystia pour résister ensemble à la dissolution et faire face à la crise"
+    Text = "Conformément aux dispositions du Traité de Mystia, l'Université de Mythag fournira un soutien en technologie de copeaux d'argent au Comité du traité de Mystia pour résister à la dissolution et faire face à la crise"
   },
   LoadingTips_17494_LoadingTips = {
-    Text = "Chaque individu produit des quantités différentes d'Argent lors de sa dissolution.\nLes individus avec un pouvoir spirituel plus fort produisent plus d'Argent lorsqu'ils sont dissous, tandis que ceux avec un pouvoir spirituel plus faible en produisent moins."
+    Text = "Chaque individu dissous produit une quantité différente de noyau d'argent. \nPlus la force mentale est grande, plus le noyau d'argent produit est important après dissolution, et vice versa"
   },
   LoadingTips_17495_LoadingTips = {
-    Text = "Les articles représentatifs de la Technologie Silver Chip comprennent l'Équipement d'Observation de Dissolution, le Communicateur de l'Université Mythag, et la Clé d'Argent.\nLe plus unique et précieux d'entre eux est la Clé d'Argent."
+    Text = "Les objets représentatifs de la technologie de cœur d'argent incluent : l'équipement d'observation de dissolution, le communicateur de l'université de Mythag, la clé en argent, etc.\nParmi ceux-ci, le plus spécial et le plus précieux est la clé en argent"
   },
   LoadingTips_17496_LoadingTips = {
-    Text = "Lors de la Cérémonie de Réveil, les Enquêteurs et les Gardiens utilisent des Clés Argentées pour renforcer la connexion entre l'Argent et la Dimension de l'Esprit.\nGrâce à cette connexion, les Enquêteurs et les Gardiens peuvent capturer les Fragments d'Esprit errants dans la Dimension de l'Esprit et les ancrer au sein de l'Argent."
+    Text = "Lors de la cérémonie de réveil, les enquêteurs et les gardiens utilisent la clé en argent pour renforcer le lien entre le cœur d'argent et la dimension spirituelle.  \nGrâce à ce lien, les enquêteurs et les gardiens peuvent saisir les fragments d'esprit errants dans la dimension spirituelle et les fixer dans le cœur d'argent"
   },
   LoadingTips_17497_LoadingTips = {
-    Text = "Les Éveilleurs sont créés de force lorsque l'Argent capture et fixe des Fragments d'Esprit de la Dimension Spirituelle. Ces fragments sont influencés par la Dimension Spirituelle, ainsi tous les Éveilleurs entrent naturellement dans un État de Folie lors de leur réveil. Cet état persiste jusqu'à ce qu'un Enquêteur ou un Gardien établisse un Lien avec eux."
+    Text = "Le réveilleur est obtenu par la saisie violente de fragments d'esprit depuis la dimension spirituelle à l'aide d'un noyau argent. Les fragments d'esprit sont ainsi influencés par la dimension spirituelle. Par conséquent, tous les réveilleurs sont naturellement dans un état de folie jusqu'à ce qu'un enquêteur ou un gardien établisse un lien avec eux"
   },
   LoadingTips_17498_LoadingTips = {
-    Text = "Mythag University, établie le 16 octobre 187 Hongji, est un établissement d'enseignement supérieur dédié à la recherche et à la lutte contre la Dissolution."
+    Text = "L'université de Mythag, fondée le 16 octobre de l'an 187, est une prestigieuse institution consacrée à l'étude de la dissolution et à la lutte contre celle-ci"
   },
   LoadingTips_17499_LoadingTips = {
-    Text = "Le prédécesseur de Mythag University, Mythag College, a été fondé le 16 octobre de l'an 90 de l'ère Hongji par Wald Phillips et deux autres fondateurs."
+    Text = "L'ancienne université de Mythag, le collège de Mythag, a été fondée le 16 octobre de l'année 90 de l'ère d'Hongji, par Ward Phillips et deux autres fondateurs"
   },
   LoadingTips_17500_LoadingTips = {
-    Text = "Les enquêteurs et les gardiens avec une Clé Argent peuvent traverser le Brouillard de la Cour de Récréation et entrer sur le campus avec des Éveilleurs liés."
+    Text = "Les enquêteurs et les gardiens portant une clé en argent peuvent traverser sans encombre le brouillard de la cour d'école et entrer dans le campus avec leurs réveilleurs déjà liés"
   },
   LoadingTips_17501_LoadingTips = {
-    Text = "Il y a 315 ans, une catastrophe massive a frappé le globe.\nCette année a été marquée comme le début d'une nouvelle ère—l'Époque des Inondations."
+    Text = "Il y a 315 ans, une grande catastrophe a balayé le monde.\nLes gens ont pris cette année comme point de départ d'une nouvelle ère - l'ère du Déluge"
   },
   LoadingTips_17502_LoadingTips = {
-    Text = "\"Que la Clé d'Argent guide ton chemin.\"\nUne bénédiction commune parmi les membres de l'Université Mythag, incarnant leur esprit indomptable."
+    Text = "«Que la clé en argent guide notre chemin.»\nUne salutation courante parmi les membres de l'université de Mythag, contenant la foi indéfectible des Mythag"
   },
   LoadingTips_17503_LoadingTips = {
-    Text = "\"Jure de percer l'obscurité avec la lame.\"\nUn serment commun des membres du Comité du Traité Mystia, reflétant leur détermination sans faille à combattre la Dissolution."
+    Text = "«Je jure de percer les ténèbres avec ma lame.»\nC'est le vœu habituel des membres du comité du traité mystia, exprimant la détermination des membres à lutter contre la dissolution"
   },
   LoadingTips_17504_LoadingTips = {
-    Text = "Ces talents spéciaux qui possèdent plus de capacités et peuvent lier plus d'Éveilleurs que les enquêteurs ordinaires se voient accorder le titre de Gardien.\nJusqu'à présent, seuls quelques-uns dans le monde portent le nom de Gardien."
+    Text = "Ces talents spéciaux qui possèdent plus de capacités que de simples enquêteurs et qui peuvent lier plus de réveilleurs se voient attribuer le titre de gardien.\nÀ ce jour, très peu ont pu marcher sous le nom de gardien"
   },
   LoadingTips_17505_LoadingTips = {
-    Text = "En général, un Enquêteur ne peut se lier qu'à un seul Réveiller à la fois. Cependant, des exceptions existent."
+    Text = "En général, un enquêteur ne peut lier qu'un seul réveilleur à la fois. Cependant, des cas exceptionnels ne peuvent être exclus"
   },
   LoadingTips_17506_LoadingTips = {
-    Text = "Quand il n'y a pas de missions sur le terrain, les Enquêteurs, Gardiens et leurs Réveilleurs se reposent à l'Université Mythag.\nIls assistent à des cours, passent des examens et complètent de longues missions extrascolaires."
+    Text = "Lorsqu'il n'y a pas de mission sur le terrain, les enquêteurs et les gardiens, avec leur partenaire réveilleur, se reposent à l'université de mythag. \n Ils doivent tous assister à des cours, passer des examens et accomplir des devoirs interminables"
   },
   LoadingTips_17507_LoadingTips = {
-    Text = "Tous les Réveilleurs doivent se conformer aux règlements du Traité de Mystia et s'enregistrer après leur éveil"
+    Text = "Tous les éveillés doivent se conformer aux règlements de l'Accord de Mystia et s'enregistrer après l'éveil"
   },
   LoadingTips_17508_LoadingTips = {
-    Text = "En termes stricts, les Réveilleurs sont également une forme de Technologie des Pépites Argentées."
+    Text = "Strictement parlant, le réveilleur est aussi une sorte de technologie de copeaux d'argent"
   },
   LoadingTips_36756_LoadingTips = {
     Text = "Selon le type de fissure, une fissure peut avoir un ou plusieurs cœurs appelés « Fléau »."
   },
   LoadingTips_36757_LoadingTips = {
-    Text = "Mythag a développé, affiné et personnalisé une série de processus de filtrage basés sur la théorie de la \"Composition et du Potentiel Mental de l'Enquêteur\" afin de découvrir des Enquêteurs potentiels sans alerter le grand public."
+    Text = "Missaga a développé et perfectionné une série de processus de sélection basés sur la théorie de la «composition mentale et du potentiel des enquêteurs» pour découvrir des enquêteurs potentiels sans alarmer le public"
   },
   LoadingTips_36758_LoadingTips = {
-    Text = "L'esprit de chacun est différent, et les capacités uniques de chaque Gardien varient également. \nLes capacités actuellement connues incluent : Mémoire partagée, émotions partagées, et perception de l'humeur, parmi d'autres."
+    Text = "Chacun a un esprit différent, chaque Gardien du Secret a des capacités spéciales différentes. \nLes capacités connues incluent : partage de mémoire, partage d'émotions, perception des sentiments, etc"
   },
   LoadingTips_36759_LoadingTips = {
-    Text = "Il y a 315 ans, une grande inondation a balayé le monde. L'ordre s'est effondré, les villes se sont écroulées, et des montagnes sous la mer se sont soudainement élevées, formant de nouvelles terres."
+    Text = "Il y a 315 ans, un déluge a ravagé le monde. L'ordre s'est effondré, les villes se sont effondrées, et les montagnes sous-marines ont soudainement émergé, formant de nouvelles terres"
   },
   LoadingTips_36760_LoadingTips = {
-    Text = "Leo Fang, la monnaie commune du Royaume de Leo. Les monnaies auxiliaires telles que Mane et Pensh sont également en circulation. 1 Leo Fang équivaut à 10 Mane, et 1 Mane équivaut à 10 Pensh."
+    Text = "Leuro, monnaie générale du royaume de Léo. Il y a encore des pièces auxiliaires en circulation, principalement des grains et des morceaux. 1 Leuro équivaut à 10 grains, et 1 grain équivaut à 10 morceaux"
   },
   LoadingTips_36761_LoadingTips = {
-    Text = "Un espace spécial temporairement isolé à l'aide d'instruments et d'Argent, non affecté par d'autres esprits ou la dimension réelle, est appelé un Domaine Artificiel."
+    Text = "Un espace spécial temporairement isolé grâce à des instruments et un noyau d'argent, non influencé par d'autres esprits ou dimensions, est appelé Domaine Artificiel (Artificial Domain)"
   },
   LoadingTips_36762_LoadingTips = {
-    Text = "À travers l'ascenseur, vous pouvez atteindre l'espace souterrain de Mythag.\nEn plus de la plus grande Fissure L-01 \"Black Pool\" à Londinium, il existe diverses zones restreintes nécessitant un certain niveau de sécurité pour y entrer."
+    Text = "En passant par l'ascenseur, on peut atteindre l'espace souterrain de Mythag.\nEn plus de la plus grande fissure L-01 de Londinium, la «piscine noire», il y a également diverses zones restreintes, dont l'accès nécessite un certain niveau de sécurité"
   },
   LoadingTips_36763_LoadingTips = {
-    Text = "En raison de la connexion entre la clé en argent et la dimension spirituelle, la clé peut réagir à proximité d'individus ayant des états spirituels anormaux"
+    Text = "En raison d'un certain lien entre la clé en argent et la dimension spirituelle, elle peut réagir de manière spéciale à proximité d'individus souffrant d'anomalies spirituelles"
   },
   LoadingTips_36764_LoadingTips = {
-    Text = "Les Pactes sont des runes mystérieuses enregistrées sur des matériaux avec de l'Argent en utilisant des méthodes spéciales.\nDifférents pactes fournissent différentes aides, et la même série de pactes peut offrir plus d'assistance."
+    Text = "Le pacte secret est un ensemble de runes mystérieuses enregistrées sur des matériaux avec un noyau d'argent par des méthodes spéciales.\nDifférents pactes secrets offrent différents soutiens, et une série de pactes secrets peut offrir encore plus de soutien"
   },
   LoadingTips_36765_LoadingTips = {
-    Text = "D-boue est une mélasse noire qui s'infiltre des D-marques.\nTout comme le D-phénomène lui-même, sans instruments spéciaux, les gens ordinaires ne peuvent pas l'observer directement."
+    Text = "La boue de dissolution est un liquide noir visqueux qui déborde de la marque de dissolution.\nTout comme le phénomène de dissolution lui-même, sans instrumentation spéciale, un humain ordinaire ne peut pas l'observer directement"
   },
   LoadingTips_36766_LoadingTips = {
-    Text = "Certaines corps dissous se transforment en une poudre noire, connue sous le nom de D-poussière, à la mort."
+    Text = "Une certaine poudre noire créée après la mort de certains corps dissous, connue sous le nom de poussière dissoute"
   },
   LoadingTips_36767_LoadingTips = {
-    Text = "Le Royaume de Leo est situé à l'est de l'Océan Atlanta, bordant la Fédération Constante et l'Union Evergreen.\nLe royaume est petit en taille mais puissant, étant l'un des premiers à achèvement de reconstruction après le déluge."
+    Text = "Le royaume de Léo est situé sur le côté est de l'océan Atlanta, à la frontière de la fédération constante et de l'union éternelle. \nLa superficie du royaume n'est pas grande, mais sa puissance nationale est forte, c'est l'un des premiers pays à avoir terminé sa reconstruction après l'inondation"
   },
   LoadingTips_36768_LoadingTips = {
-    Text = "La République Aglo est située sur le côté occidental de l'Océan Atlanta, entourée par la mer et possédant de vastes zones intérieures.\nLa République Aglo est très développée dans l'industrie et la finance, son centre financier, Fletcher, étant un lieu animé que beaucoup rêvent de visiter."
+    Text = "La république d'Aglo se trouve sur le côté ouest de l'océan Atlanta, entourée de mers, avec un vaste hinterland.\nL'industrie et la finance de la république d'Aglo sont très développées, et sa ville centrale financière, Fletcher, est un lieu prospère que de nombreuses personnes aspirent à visiter"
   },
   LoadingTips_36769_LoadingTips = {
-    Text = "Dans le Domaine, les émotions, les pensées, les idées et les obsessions peuvent se manifester sous forme de projections observables.\nCes projections sont généralement intangibles ou se dissipent au contact, des illusions de la Dimension Spirituelle qui trompent les sens des individus dans la dimension physique."
+    Text = "Dans le domaine secret, les émotions, pensées, idées, obsessions peuvent avoir des projections observables.\nCes projections sont généralement intangibles, se dissipant au toucher, une tromperie des sens par la dimension spirituelle sur la dimension réelle"
   },
   LoadingTips_36770_LoadingTips = {
-    Text = "La Fédération Constante est située sur le continent de Laurasie orientale, une fédération formée par plusieurs petits pays. Dans la fédération, l'art est une quête commune pour tous."
+    Text = "La fédération constante est située sur la laurasia est, c'est une fédération composée de plusieurs petits pays. Au sein de la fédération, l'art est la quête commune de tous"
   },
   LoadingTips_36771_LoadingTips = {
-    Text = "Certaines projections spéciales peuvent être capturées par le **Transfert de Gnose** et attachées à des cartes de commande, offrant aux **Réveilleurs** des bonus. Ces projections sont appelées **Oraison**."
+    Text = "Certaines projections spéciales peuvent être captées par le transfert de gnose et être attachées aux cartes de commandement, offrant des bénéfices aux réveilleurs. Ces projections sont appelées oraisons (Orison)"
   },
   LoadingTips_36772_LoadingTips = {
-    Text = "D'après la taille des D-Rifts, ils peuvent être classés en six catégories : C, B, A, S, SS et SSS."
+    Text = "Selon la taille des d-faille, les fentes de dissolution peuvent être approximativement classées en 6 catégories : C, B, A, S, SS, SSS"
   },
   LoadingTips_36773_LoadingTips = {
-    Text = "Les Sculpteurs, une organisation extrême obsédée par des expériences humaines peccamineuses, a été fondée par Robert Rosenthal, un traître de Mythag."
+    Text = "L'association des sculpteurs, un groupe extrême obsédé par les expériences humaines immorales, a été fondée par le traître Robert Rosenthal de Mythag"
   },
   LoadingTips_36774_LoadingTips = {
-    Text = "Le Marin est une ancienne organisation religieuse dirigée par Miryam.\nIls travaillent avec acharnement, tout cela dans le but de réveiller leur unique Dieu-Roi."
+    Text = "Les marins, un ancien ordre religieux dirigé par Miryam.\nIls s'acharnent à diriger leurs efforts pour ressusciter leur unique roi des dieux"
   },
   LoadingTips_36775_LoadingTips = {
-    Text = "Différentes zones du Domaine produisent différents objets lors de l'Investigation. Même des objets apparemment identiques peuvent posséder des essences très différentes."
+    Text = "Les éléments que l'on peut collecter lors d'une enquête dans les différents domaines ne sont pas les mêmes, même les éléments apparemment similaires peuvent avoir des natures très différentes"
   },
   LoadingTips_36776_LoadingTips = {
-    Text = "Un Domaine est une dimension spéciale entre la dimension spirituelle et la dimension physique, et est l'espace le plus proche que les humains peuvent physiquement entrer dans la dimension spirituelle."
+    Text = "Le domaine est une dimension spéciale entre la dimension spirituelle et la dimension réelle, l'espace le plus proche de la dimension spirituelle que les humains puissent atteindre physiquement"
   },
   LoadingTips_36777_LoadingTips = {
-    Text = "Mythag University est une partie absolument neutre. Toutes les questions, grandes ou petites, sont décidées conjointement par le principal et l'équipe de gestion par consultation, sans aucune contrainte organisationnelle."
+    Text = "L'université de Mythag est un tiers absolument neutre, toutes les affaires de l'école sont décidées en commun par le président et les membres de la direction, sans être liés à aucune organisation"
   },
   LoadingTips_36778_LoadingTips = {
-    Text = "Les D-Rifts n'ont pas besoin de compter sur des objets physiques pour exister ; ils peuvent apparaître dans le ciel, l'océan et d'autres lieux."
+    Text = "La fissure de dissolution n'a pas besoin de s'appuyer sur des objets matériels, le ciel, la mer et autres peuvent également être des lieux où la fissure de dissolution peut apparaître"
   },
   LoadingTips_36779_LoadingTips = {
-    Text = "L'Église de la lumière du temple, un culte secret et maléfique, semble avoir de profonds liens avec les Sculpteurs et les Marins."
+    Text = "L'église de la lumière du temple, une organisation religieuse secrète et maléfique. Il semble avoir des liens profonds avec les sculpteurs et les marins"
   },
   LoadingTips_36780_LoadingTips = {
-    Text = "Le Comité du Traité Mystia est une organisation extrêmement vaste.\nEn dehors du Royaume de Leo, elle a des branches dans la République Aglo, la Fédération Constante, et même l'Empire Remouahe."
+    Text = "Le comité du traité mystia est une très grande organisation.\nEn plus du royaume de Léo, il a des branches dans la république d'aglo, la fédération constante et même dans l'empire de lemwasie"
   }
 })
 return Text_LoadingTips

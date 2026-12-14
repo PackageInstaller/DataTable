@@ -224,8 +224,7 @@ local function createBagModelState()
   end
   
   function state.filterSuits()
-    do return end
-    return _filterSuits, nil
+    return _filterSuits()
   end
   
   local suits = _filterSuits()
@@ -335,15 +334,13 @@ local function createBagModelViews(data)
   function views:GetItemTypeNameCn()
     local itemType = data.currShowType
     local typeNameCn = string.format("Bag%sTitle", itemType)
-    do return LT.Text end
-    return LT.Text, typeNameCn
+    return LT.Text(typeNameCn)
   end
   
   function views:GetItemTypeNameEn()
     local itemType = data.currShowType
     local typeNameEn = string.format("Bag%sEnTitle", itemType)
-    do return LT.Text end
-    return LT.Text, typeNameEn
+    return LT.Text(typeNameEn)
   end
   
   function views:GetEmptyTips()
@@ -353,8 +350,7 @@ local function createBagModelViews(data)
   end
   
   function views:GetWeaponSortTypeName()
-    do return AwakerTrinketDataUtils.GetWeaponSortTypeName end
-    return AwakerTrinketDataUtils.GetWeaponSortTypeName, data.weaponSortType
+    return AwakerTrinketDataUtils.GetWeaponSortTypeName(data.weaponSortType)
   end
   
   function views:GetWeaponSortOrderName()
@@ -362,13 +358,11 @@ local function createBagModelViews(data)
     if data.weaponSortOrder == CommonDefine.SortOrder.Descend then
       key = "ActorString_Sort_Descend"
     end
-    do return LT.Text end
-    return LT.Text, key
+    return LT.Text(key)
   end
   
   function views:GetTrinketSortTypeName()
-    do return AwakerTrinketDataUtils.GetSortTypeName end
-    return AwakerTrinketDataUtils.GetSortTypeName, data.trinketSortType
+    return AwakerTrinketDataUtils.GetSortTypeName(data.trinketSortType)
   end
   
   function views:GetTrinketSortOrderName()
@@ -376,30 +370,25 @@ local function createBagModelViews(data)
     if data.trinketSortOrder == CommonDefine.SortOrder.Descend then
       key = "ActorString_Sort_Descend"
     end
-    do return LT.Text end
-    return LT.Text, key
+    return LT.Text(key)
   end
   
   function views:GetEmptySourceTips()
     local currShowType = data.currShowType
     local sourceTips = string.format("Bag%sEmptyDesc", currShowType)
-    do return LT.Text end
-    return LT.Text, sourceTips
+    return LT.Text(sourceTips)
   end
   
   function views:GetSuitName(suitId)
-    do return AwakerTrinketDataUtils.GetSuitName end
-    return AwakerTrinketDataUtils.GetSuitName, suitId
+    return AwakerTrinketDataUtils.GetSuitName(suitId)
   end
   
   function views:GetSuitIcon(suitId)
-    do return AwakerTrinketDataUtils.GetSuitIcon end
-    return AwakerTrinketDataUtils.GetSuitIcon, suitId
+    return AwakerTrinketDataUtils.GetSuitIcon(suitId)
   end
   
   function views:GetSuitItemNum(suitId)
-    do return AwakerTrinketDataUtils.GetSuitItemNum end
-    return AwakerTrinketDataUtils.GetSuitItemNum, suitId
+    return AwakerTrinketDataUtils.GetSuitItemNum(suitId)
   end
   
   function views:IsSuitFilter(suitId)

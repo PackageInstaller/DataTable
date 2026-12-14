@@ -34,8 +34,7 @@ local function dump(records)
     local s = string.format("[%d] %s name:%s file:[%s]%s:%d count:%d total:%fs ave:%fs percent:%.4g%%", i, v.point, v.name, v.flag, v.source, v.line, v.count, v.all_cost, v.ave_cost, v.percent * 100)
     ret[#ret + 1] = s
   end
-  do return table.concat, ret end
-  return table.concat, ret, "\n", ipairs(records)
+  return table.concat(ret, "\n")
 end
 
 local function file_exists(path)

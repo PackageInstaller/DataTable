@@ -68,8 +68,7 @@ function AwakerMiniListComp:OnBind(binder)
     local awakerTid = self.model.selectAwakerId
     local breakthroughRedData = AwakerRedUtils.GetBreakthroughRedData(awakerTid)
     if breakthroughRedData and 1 == breakthroughRedData.red then
-      do return RedPointDataUtils.ShowRedPointState end
-      return RedPointDataUtils.ShowRedPointState, breakthroughRedData, nil, nil
+      return RedPointDataUtils.ShowRedPointState(breakthroughRedData)
     end
     local state = RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.AwakerBreakthrough, {awakerTid})
     if state then
@@ -116,8 +115,7 @@ function AwakerMiniListComp:OnBind(binder)
   binder:SetZ1Toggle(self.ui.Toggle_Potency, false)
   binder:BindComponent(AwakerMiniListToggleItem(self.ui.Toggle_Potency, function()
     local awakerTid = self.model.selectAwakerId
-    do return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.AwakerPotency end
-    return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.AwakerPotency, {awakerTid}, awakerTid
+    return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.AwakerPotency, {awakerTid})
   end))
   binder:BindToZ1Toggle(self.ui.Toggle_Potency, nil, function(isOn)
     if not IsPageCorrect() then
@@ -161,8 +159,7 @@ function AwakerMiniListComp:OnBind(binder)
       return self.model.page == AwakerPage.TrinketBind
     end)
     binder:BindToVisible(self.ui.Toggle_Trinket, function()
-      do return self.model.IsOpenTrinketBind end
-      return self.model.IsOpenTrinketBind, self.model
+      return self.model:IsOpenTrinketBind()
     end)
   end
   binder:SetZ1Toggle(self.ui.Toggle_Story, false)
@@ -201,8 +198,7 @@ function AwakerMiniListComp:OnBind(binder)
   self:SetCameraPerspective()
   
   local function BacktrackToggleVisibleFunc()
-    do return self.model.IsOpenBacktrack end
-    return self.model.IsOpenBacktrack, self.model
+    return self.model:IsOpenBacktrack()
   end
   
   if self.model.page == AwakerPage.BackTrack then

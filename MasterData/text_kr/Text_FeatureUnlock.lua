@@ -30,16 +30,13 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 성신편 제3장·보통 완료 시 해제"
   },
   FeatureUnlock_120493_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 ‘별이 제 자리를 찾을 때·놀이공원’이 해제되었습니다.\n\n<FeatureUnlockDesc:윌리엄의 소식을 추적하던 중 바다에서 몇 달간 떠돌다가, 당신은 잡기 힘든 기묘한 폭풍에 휘말리게 됩니다…>"
+    Text = "<FeatureUnlockTitle:조사 작전 「별이 교차하는 순간·낙원」이 해제되었습니다.>\n\n<FeatureUnlockDesc:윌리엄의 소식을 추적하던 중 바다에서 몇 달간 떠돌다, 당신은 잡기 힘든 기묘한 폭풍에 휘말리게 된다…>"
   },
   FeatureUnlock_120494_FeatureName = {
     Text = "「조사 작전」 성신편 제4장 · 어려움"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "「조사 작전」 성신편 제3장·어려움 및 제4장·보통 완료 시 해제"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 「낙원」 · 어려움 난이도가 해제되었습니다.>"
+    Text = "「조사 작전」 성신편 제3장·보통 완료 시 해제"
   },
   FeatureUnlock_120989_LockTip = {Text = "미개방"},
   FeatureUnlock_120990_LockTip = {
@@ -80,10 +77,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 성신편 제5장 · 어려움"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "「조사 작전」 성신편 제4장·어려움 및 제5장·보통 완료 시 해제"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 「직명 극장」 · 어려움 난이도가 해제되었습니다.>"
+    Text = "「조사 작전」 성신편 제4장·보통 완료 시 해제"
   },
   FeatureUnlock_128099_FeatureName = {
     Text = "메모리 에코"
@@ -113,13 +107,13 @@ local Text_FeatureUnlock = readonly({
     Text = "모스 이벤트"
   },
   FeatureUnlock_133714_FeatureName = {
-    Text = "비경 교실타래"
+    Text = "비경 교실"
   },
   FeatureUnlock_133714_LockTip = {
     Text = "「조사 작전」 1-11·보통 완료 시 해제"
   },
   FeatureUnlock_133714_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:비경 교실타래이 해제되었습니다.>\n\n<FeatureUnlockDesc:조사원이 항상 예리한 상태를 유지할 수 있도록, 미사그가 정해준 일상 기초 훈련 내용입니다.>"
+    Text = "<FeatureUnlockTitle:비경 교실이 해제되었습니다.>\n\n<FeatureUnlockDesc:조사원이 항상 예리한 상태를 유지할 수 있도록, 미사그가 정해준 일상 기초 훈련 내용입니다.>"
   },
   FeatureUnlock_134019_FeatureName = {
     Text = "주간 시련"
@@ -163,32 +157,19 @@ local Text_FeatureUnlock = readonly({
     Text = "<Posse:「조사 작전 활동」1-2·일반 완료 후 해금>"
   },
   FeatureUnlock_146356_FeatureName = {
-    Text = "「조사 작전」별의 시대 제6장"
+    Text = "「조사 작전」 성신편 제6장"
   },
   FeatureUnlock_146356_LockTip = {
-    Text = "「조사 작전」별의 시대 제5장·일반 완료 후 해금"
+    Text = "「조사 작전」 성신편 제5장·보통 완료 시 해제"
   },
   FeatureUnlock_146356_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 「별이 제자리를 찾는 순간·산의 연회」가 개시되었습니다>\n\n<FeatureUnlockDesc:덜컹거리는 자동차를 타고, 수호자는 해발 4000미터의 종북 대륙에 도착했습니다. 구름과 안개가 감도는 설산의 정상, 어떤 신비로운 의식이 등반자의 도래를 기다리고 있었으니……>"
+    Text = "<FeatureUnlockTitle:조사 작전 「별이 교차하는 순간·산연」이 해제되었습니다.>\n\n<FeatureUnlockDesc:덜컹거리는 자동차를 타고, 수호자는 해발 4000m의 최북단 대륙에 도달했다. 구름과 안개가 감도는 설산의 정상, 어떤 신비로운 의식이 등반자의 도래를 기다리고 있었으니……>"
   },
   FeatureUnlock_146357_FeatureName = {
     Text = "「조사 작전」별의 시대 제6장 ·어려움"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "「조사 작전」별의 시대 제5장 · 어려움 및 제6장·일반 완료 후 해금"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전「산의 연회」·어려움 난이도가 개방되었습니다>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "「오일담」·일반 완료 후 해금"
-  },
-  FeatureUnlock_147084_LockTip = {Text = "미개방"},
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:「조사 작전 활동」1-2·일반 완료 후 해금>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "본원 오지에 활동"
+    Text = "「조사 작전」 성신편 제5장·보통 완료 시 해제"
   },
   FeatureUnlock_147392_LockTip = {
     Text = "<Posse:「조사 작전 활동」1-2·일반 완료 후 해금>"
@@ -221,6 +202,46 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:밀계 결합이 개시되었습니다>\n\n<FeatureUnlockDesc:미사그는 고전 문헌에서 밀계를 영핵에 새기는 결합 술식을 해독해냈으며, 밀계의 증폭 효과를 대폭 향상시킬 수 있습니다. 한번 시도해 보세요.\n밀계와 각성체를 결합하여 주 속성 추가 보너스를 획득합니다.>"
   },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "서약·오지에 이벤트"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "「오일담」·일반 완료 후 해금"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:「조사 작전 활동」1-2·일반 완료 후 해금>"
+  },
+  FeatureUnlock_148883_LockTip = {Text = "미개방"},
+  FeatureUnlock_151449_FeatureName = {
+    Text = "「조사 작전」 성신편 제7장"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "「조사 작전」 성신편 제6장·보통 완료 후 해금"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:조사 작전 「성신 정위의 순간·임시 텍스트」 오픈>\n\n<FeatureUnlockDesc:임시 텍스트>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "「조사 작전」 성신편 제7장 ·어려움"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "「조사 작전」 성신편 제6장·보통 완료 후 해금"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "비비안 이벤트"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:「조사 작전 활동」1-2·일반 완료 후 해금>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "태세 이벤트"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:「조사 작전 활동」1-2·일반 완료 후 해금>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "신왕·툴루 이벤트"
+  },
   FeatureUnlock_16955_FeatureName = {
     Text = "소재 합성"
   },
@@ -243,7 +264,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 제1장·보통 완료 시 해제"
   },
   FeatureUnlock_16958_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 「밀랍인형의 이름으로」가 해제되었습니다.>\n\n<FeatureUnlockDesc:젠킨이 제공한 단서를 따라, 여러분은 사우스워크 거리 44번지로 가서 밀랍 인형 뒤에 숨겨진 진실타래을 찾기로 결정했습니다…>"
+    Text = "<FeatureUnlockTitle:조사 작전 「밀랍인형의 이름으로」가 해제되었습니다.>\n\n<FeatureUnlockDesc:젠킨이 제공한 단서를 따라, 여러분은 사우스워크 거리 44번지로 가서 밀랍 인형 뒤에 숨겨진 진실을 찾기로 결정했습니다…>"
   },
   FeatureUnlock_16959_FeatureName = {
     Text = "「조사 작전」 제3장"
@@ -252,7 +273,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 제2장·보통 완료 시 해제"
   },
   FeatureUnlock_16959_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 「맹견 주의」가 해제되었습니다.>\n\n<FeatureUnlockDesc:지옥의 견 ‘케르베로스’에 대한 소문을 추적하기 위해 미사그의 조사원들이 론티니엔 외곽의 작은 마을 라이로 와서 실타래종 사건 뒤에 숨겨진 비밀을 탐색합니다…>"
+    Text = "<FeatureUnlockTitle:조사 작전 「맹견 주의」가 해제되었습니다.>\n\n<FeatureUnlockDesc:지옥의 견 ‘케르베로스’에 대한 소문을 추적하기 위해 미사그의 조사원들이 론티니엔 외곽의 작은 마을 라이로 와서 실종 사건 뒤에 숨겨진 비밀을 탐색합니다…>"
   },
   FeatureUnlock_16960_FeatureName = {
     Text = "광기의 마을"
@@ -285,7 +306,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」  제3장·보통 완료 시 해제"
   },
   FeatureUnlock_16965_FeatureName = {
-    Text = "비밀 계약 분해"
+    Text = "비밀계약 분해"
   },
   FeatureUnlock_16965_LockTip = {
     Text = "조사 등급 25 달성 시 해제"
@@ -313,7 +334,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 2-4·보통 완료 시 해제"
   },
   FeatureUnlock_16970_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: 무광의 계역이 해제되었습니다. >\n\n<FeatureUnlockDesc: 칠흑 같은 시야에서 진실타래을 찾아내세요.\n수호자는 다른 경계역의 파티을 파견하여 도전하고 보상을 획득할 수 있습니다.>"
+    Text = "<FeatureUnlockTitle: 무광의 계역이 해제되었습니다. >\n\n<FeatureUnlockDesc: 칠흑 같은 시야에서 진실을 찾아내세요.\n수호자는 다른 경계역의 파티을 파견하여 도전하고 보상을 획득할 수 있습니다.>"
   },
   FeatureUnlock_16971_FeatureName = {
     Text = "「조사 작전」 제5장 · 광란"
@@ -373,7 +394,7 @@ local Text_FeatureUnlock = readonly({
     Text = "조사 등급 35 달성 시 해제"
   },
   FeatureUnlock_16980_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:비밀 계약 강화 기능이 해제되었습니다.>\n\n<FeatureUnlockDesc:비밀 계약은 결코 진실타래한 모습으로 나타나지 않으며, 그것이 형성되는 날까지 인내심을 가져야 합니다.\n수호자는 비밀 계약 강화 화면에서 비밀 계약을 업그레이드하여 비밀 계약의 주 속성을 향상시킬 수 있습니다.>"
+    Text = "<FeatureUnlockTitle:비밀 계약 강화 기능이 해제되었습니다.>\n\n<FeatureUnlockDesc:비밀 계약은 결코 진실한 모습으로 나타나지 않으며, 그것이 형성되는 날까지 인내심을 가져야 합니다.\n수호자는 비밀 계약 강화 화면에서 비밀 계약을 업그레이드하여 비밀 계약의 주 속성을 향상시킬 수 있습니다.>"
   },
   FeatureUnlock_16981_FeatureName = {
     Text = "영역 숙련"
@@ -494,13 +515,10 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 제4장 · 어려움"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "「조사 작전」 제3장·어려움 및 제4장·보통 완료 시 해제"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 ‘침묵 속에서’ 어려움 난이도가 해제되었습니다.>"
+    Text = "완료: 「조사 작전 작전」 제3장·보통 후 해금"
   },
   FeatureUnlock_17004_FeatureName = {
-    Text = "슈바르츠실타래트의 길목"
+    Text = "슈바르츠실트의 길목"
   },
   FeatureUnlock_17004_LockTip = {
     Text = "조사 등급 20 달성 시 해제"
@@ -558,21 +576,19 @@ local Text_FeatureUnlock = readonly({
     Text = "프롤로그 완료 시 해제"
   },
   FeatureUnlock_17014_FeatureName = {
-    Text = "비밀 계약 재각인"
+    Text = "비밀계약 재각인"
   },
   FeatureUnlock_17014_LockTip = {
     Text = "기대해 주세요."
   },
-  FeatureUnlock_17015_FeatureName = {Text = "깨어남"},
+  FeatureUnlock_17015_FeatureName = {Text = "각성"},
   FeatureUnlock_17015_LockTip = {
     Text = "프롤로그 완료 시 해제"
   },
   FeatureUnlock_17015_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:깨어남 의식이 해제되었습니다.>\n\n<FeatureUnlockDesc:「무구의 은핵」과 「광휘의 은핵」을 사용하여 깨어남체와 명륜을 얻을 수 있습니다.\n깨어남 의식을 통해 「근원 침전물」도 얻을 수 있으며, 해당 아이템을 미사그 상점에서 희귀 재료로 교환할 수 있습니다.>"
+    Text = "<FeatureUnlockTitle:각성 의식이 해제되었습니다.>\n\n<FeatureUnlockDesc:「무구의 은핵」과 「광휘의 은핵」을 사용하여 각성체와 명륜을 얻을 수 있습니다.\n각성 의식을 통해 「근원 침전물」도 얻을 수 있으며, 해당 아이템을 미사그 상점에서 희귀 재료로 교환할 수 있습니다.>"
   },
-  FeatureUnlock_17016_FeatureName = {
-    Text = "제련실타래"
-  },
+  FeatureUnlock_17016_FeatureName = {Text = "제련실"},
   FeatureUnlock_17016_LockTip = {
     Text = "프롤로그 완료 시 해제"
   },
@@ -586,7 +602,7 @@ local Text_FeatureUnlock = readonly({
     Text = "<FeatureUnlockTitle: 융식의 폐허: 승급 소재가 해제되었습니다.>\n\n<FeatureUnlockDesc: 융식의 폐허에서 각 계역의 잔여 이미지를 드러내며, 산산조각 나기 전에 그것들을 문서에 기록하세요.>"
   },
   FeatureUnlock_17018_FeatureName = {
-    Text = "영혼 깨어남"
+    Text = "영혼 각성"
   },
   FeatureUnlock_17019_LockTip = {Text = "미개방"},
   FeatureUnlock_17020_FeatureName = {
@@ -618,10 +634,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 제2장 · 어려움"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "「조사 작전」 3-5·어려움 완료 시 해제"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 「밀랍인형의 이름으로」· 어려움 난이도가 해제되었습니다.>"
+    Text = "완료 후 해금: 「조사 작전 작전」 제1장·보통"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "조사 등급 35 달성 시 해제"
@@ -664,7 +677,7 @@ local Text_FeatureUnlock = readonly({
     Text = "조사 등급 20 달성 시 해제"
   },
   FeatureUnlock_17035_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:융식의 폐허·스킬 재료가 해제되었습니다.>\n\n<FeatureUnlockDesc:평범한 시험에 싫증이 났다면, 이번에는 만고를 초월한 의식의 깊은 곳으로 잠수하게 됩니다…\n계역의 특성을 활용하여 깨어남체 스킬 업그레이드에 필요한 재료를 쉽게 얻을 수 있습니다.>"
+    Text = "<FeatureUnlockTitle:융식의 폐허·스킬 재료가 해제되었습니다.>\n\n<FeatureUnlockDesc:평범한 시험에 싫증이 났다면, 이번에는 만고를 초월한 의식의 깊은 곳으로 잠수하게 됩니다…\n계역의 특성을 활용하여 각성체 스킬 업그레이드에 필요한 재료를 쉽게 얻을 수 있습니다.>"
   },
   FeatureUnlock_17036_FeatureName = {Text = "이벤트"},
   FeatureUnlock_17036_LockTip = {
@@ -683,10 +696,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 제5장 · 어려움"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "「조사 작전」 제4장·어려움 및 제5장·보통 완료 시 해제"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 ‘태풍의 눈’, 어려움 난이도가 해제되었습니다.>"
+    Text = "「조사 작전 작전」 제4장·보통 완료 후 해금"
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "태아의 성가"
@@ -694,9 +704,7 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17039_LockTip = {
     Text = "「조사 작전」  제6장·보통 완료 시 해제"
   },
-  FeatureUnlock_17040_FeatureName = {
-    Text = "다이어리"
-  },
+  FeatureUnlock_17040_FeatureName = {Text = "안내서"},
   FeatureUnlock_17040_LockTip = {
     Text = "「조사 작전」 1-5·보통 완료 시 해제"
   },
@@ -707,7 +715,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 1-2·보통 완료 시 해제"
   },
   FeatureUnlock_17041_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:융식의 폐허: 금권 수사/포션 제련이 해제되었습니다.>\n\n<FeatureUnlockDesc: 융식의 잔해 속에서 유물들을 수색하여 미사그 교무실타래에서 장미 금권으로 교환하거나 영지 약제를 연마할 수 있습니다.>"
+    Text = "<FeatureUnlockTitle:융식의 폐허: 금권 수사/포션 제련이 해제되었습니다.>\n\n<FeatureUnlockDesc: 융식의 잔해 속에서 유물들을 수색하여 미사그 교무실에서 장미 금권으로 교환하거나 영지 약제를 연마할 수 있습니다.>"
   },
   FeatureUnlock_17042_FeatureName = {Text = "결사"},
   FeatureUnlock_17042_LockTip = {
@@ -726,10 +734,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」제3장 · 어려움"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "「조사 작전」 3-5·보통 및 제2장·어려움 완료 시 해제"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 ‘개 조심’ 어려움 난이도가 해제되었습니다.>"
+    Text = "「조사 작전 작전」 제2장·보통 완료 후 해금"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "명륜 분해"
@@ -867,9 +872,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17068_FeatureName = {
     Text = "「조사 작전」 제1장 · 어려움"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "「조사 작전」 3-5·보통 완료 시 해제"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "「조사 작전」 · 어려움"
   },
@@ -883,10 +885,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 제6장 · 어려움"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "「조사 작전」 제5장·어려움 및 제6장·보통 완료 시 해제"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 ‘어긋난 별들’, 어려움 난이도가 해제되었습니다.>"
+    Text = "완료 후 해금: 「조사 작전 작전」 제5장 보통"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "어두운 바다의 배"
@@ -913,14 +912,14 @@ local Text_FeatureUnlock = readonly({
     Text = "조사 등급 15 달성 시 두 번째 명륜을 장착할 수 있습니다."
   },
   FeatureUnlock_17074_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:제2 명륜이 해제되었습니다.>\n\n<FeatureUnlockDesc:수호자는 명륜 화면에서 깨어남체에 두 번째 명륜을 장착할 수 있습니다.\n하나의 깨어남체는 최대 1개의 SSR급 명륜만 장착할 수 있습니다.\n합리적으로 조합하면 깨어남체의 능력을 크게 향상시킬 수 있습니다.>"
+    Text = "<FeatureUnlockTitle:제2 명륜이 해제되었습니다.>\n\n<FeatureUnlockDesc:수호자는 명륜 화면에서 각성체에 두 번째 명륜을 장착할 수 있습니다.\n하나의 각성체는 최대 1개의 SSR급 명륜만 장착할 수 있습니다.\n합리적으로 조합하면 각성체의 능력을 크게 향상시킬 수 있습니다.>"
   },
   FeatureUnlock_17075_FeatureName = {Text = "파견"},
   FeatureUnlock_17075_LockTip = {
     Text = "「조사 작전」 1-8·보통 완료 시 해제"
   },
   FeatureUnlock_17075_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:파견 미션이 해제되었습니다.>\n\n<FeatureUnlockDesc:조사와 수업 사이에 끼어 있는 작은 임무입니다.\n파견된 깨어남체가 임무를 수행하여 은심과 다양한 재료를 얻을 수 있습니다.>"
+    Text = "<FeatureUnlockTitle:파견 미션이 해제되었습니다.>\n\n<FeatureUnlockDesc:조사와 수업 사이에 끼어 있는 작은 임무입니다.\n파견된 각성체가 임무를 수행하여 은심과 다양한 재료를 얻을 수 있습니다.>"
   },
   FeatureUnlock_20225_LockTip = {
     Text = "‘조각상의 죽음’·보통 완료 시 해제"
@@ -972,7 +971,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 3-10·보통 완료 시 해제"
   },
   FeatureUnlock_21452_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:초월적 존재 켜짐>\n\n<FeatureUnlockDesc:그들은 모든 규칙과 인과를 무시하는 금기의 존재입니다.\n메노핀을 소모하여 도전하면 더 희귀한 깨어남체 스킬 업그레이드 재료를 획득할 수 있습니다.>"
+    Text = "<FeatureUnlockTitle:초월적 존재 켜짐>\n\n<FeatureUnlockDesc:그들은 모든 규칙과 인과를 무시하는 금기의 존재입니다.\n메노핀을 소모하여 도전하면 더 희귀한 각성체 스킬 업그레이드 재료를 획득할 수 있습니다.>"
   },
   FeatureUnlock_23667_FeatureName = {
     Text = "초차원 여정·회전 간격"
@@ -1127,10 +1126,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 제7장 · 어려움"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "「조사 작전」 제6장·어려움 및 제7장·보통 완료 시 해제"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 ‘욕망의 강’ 어려움 난이도가 해제되었습니다.>"
+    Text = "「조사 작전 작전」 제6장 보통 완료 후 해금"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "「조사 작전」 제7장 · 광란"
@@ -1154,7 +1150,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」  제7장·보통 완료 시 해제"
   },
   FeatureUnlock_49205_FeatureName = {
-    Text = "깨어남체 체험"
+    Text = "각성체 체험"
   },
   FeatureUnlock_49205_LockTip = {
     Text = "프롤로그 완료 시 해제"
@@ -1192,7 +1188,7 @@ local Text_FeatureUnlock = readonly({
     Text = "현재 관련 컬렉션이 없습니다"
   },
   FeatureUnlock_49305_FeatureName = {
-    Text = "비밀 계약"
+    Text = "비밀계약"
   },
   FeatureUnlock_49305_LockTip = {
     Text = "현재 관련 컬렉션이 없습니다"
@@ -1237,7 +1233,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 7-3·보통 완료 시 해제"
   },
   FeatureUnlock_49567_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:번식 광란이 해제되었습니다.>\n\n<FeatureUnlockDesc:신비한 힘의 영향으로, 깨어남체들이 「번식 광란」 상태에 빠졌습니다… 수호자 여러분, 조심하세요!>"
+    Text = "<FeatureUnlockTitle:번식 광란이 해제되었습니다.>\n\n<FeatureUnlockDesc:신비한 힘의 영향으로, 각성체들이 「번식 광란」 상태에 빠졌습니다… 수호자 여러분, 조심하세요!>"
   },
   FeatureUnlock_50092_FeatureName = {
     Text = "욕망의 파도"
@@ -1345,7 +1341,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 제7장·보통 완료 시 해제"
   },
   FeatureUnlock_58907_UnlockDesc = {
-    Text = "<FeatureUnlockTitle조사 작전 「최후의 교향곡」이 해제되었습니다.>\n\n<FeatureUnlockDesc:입장. 착석. 기다림. 갈망. \n지휘봉이 가볍게 치켜올려진다. 이 우주의 가장 깊은 비밀을 들을 준비는 됐나?>"
+    Text = "<FeatureUnlockTitle:조사 작전 「최후의 교향곡」이 해제되었습니다.>\n\n<FeatureUnlockDesc:입장. 착석. 기다림. 갈망. \n지휘봉이 가볍게 치켜올려진다. 이 우주의 가장 깊은 비밀을 들을 준비는 됐나?>"
   },
   FeatureUnlock_58908_FeatureName = {
     Text = "「조사 작전」 최종장"
@@ -1360,19 +1356,13 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 최종장·어려움"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "「조사 작전」 제8장·어려움 및 제9장·보통 완료 시 해제"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 「기나긴 꿈의 끝」·어려움 난이도가 해제되었습니다.>"
+    Text = "완료 후 해금 「조사 작전 작전」 제8장·보통"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "「조사 작전」 제8장 · 어려움"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "「조사 작전」 제7장·어려움 및 제8장·보통 완료 시 해제"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사‘ 종말의 교향곡”, 어려움 난이도가 해제되었습니다.>"
+    Text = "「조사 작전 작전」 제7장·보통 완료 후 해금"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "「조사 작전」 제8장 · 광란"
@@ -1416,9 +1406,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_68887_FeatureName = {
     Text = "클레멘타인 이벤트"
   },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "본원 툴루 이벤트"
-  },
   FeatureUnlock_68889_FeatureName = {
     Text = "툴루 이벤트"
   },
@@ -1451,7 +1438,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 제9장·보통 완료 시 해제"
   },
   FeatureUnlock_72031_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 ‘별이 제 자리를 찾을 때·도시로의 귀환’이 해제되었습니다.>\n\n<FeatureUnlockDesc:숨결 사이에 먼지가 일렁이고, 쇠약해진 태양은 꿰뚫기 어렵다.>"
+    Text = "<FeatureUnlockTitle:조사 작전 「별이 교차하는 순간·안개 도시로의 귀환」이 해제되었습니다.>\n\n<FeatureUnlockDesc:숨결 사이에 먼지가 일렁이고, 쇠약해진 태양은 꿰뚫기 어렵다.>"
   },
   FeatureUnlock_72035_FeatureName = {
     Text = "망각편 스토리 완료"
@@ -1463,10 +1450,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 성신편 제1장 · 어려움"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "「조사 작전」  성신편 제1장·보통 완료 시 해제"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 ‘도시로의 귀환’· 어려움 난이도가 해제되었습니다.>"
+    Text = "「조사 작전」 제9장·보통 완료 시 해제"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "머피 복각 이벤트"
@@ -1509,7 +1493,7 @@ local Text_FeatureUnlock = readonly({
     Text = "본원 히로 이벤트"
   },
   FeatureUnlock_79686_FeatureName = {
-    Text = "깨어남체 패션"
+    Text = "각성체 패션"
   },
   FeatureUnlock_79686_LockTip = {
     Text = "프롤로그 완료 시 해제"
@@ -1521,10 +1505,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 성신편 제2장 · 어려움"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "「조사 작전」 성신편 제1장·어려움 및 제2장·보통 완료 시 해제"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 「변화」 · 어려움 난이도가 해제되었습니다.>"
+    Text = "완료 후 해금: 「조사 작전 작전」 별빛 이야기 제1장·보통"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "「조사 작전」 성신편 제2장"
@@ -1533,7 +1514,7 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 성신편 제1장·보통 완료 시 해제"
   },
   FeatureUnlock_80318_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 ‘별이 제 자리를 찾을 때·변화’가 해제되었습니다.>\n\n<FeatureUnlockDesc:익숙한 금발의 그림자를 따라 수호자는 미지의 요양원에 도착했다. 여기에는 수많은 부서진 비밀과 영혼이 숨어 있다.>"
+    Text = "<FeatureUnlockTitle:조사 작전 「별이 교차하는 순간·탈피」가 해제되었습니다.>\n\n<FeatureUnlockDesc:익숙한 금발의 그림자를 따라 수호자는 미지의 요양원에 도착했다. 여기에는 수많은 부서진 비밀과 영혼이 숨어 있다.>"
   },
   FeatureUnlock_83813_LockTip = {
     Text = "「조사 작전」 1-2·보통 완료 시 해제"
@@ -1572,16 +1553,13 @@ local Text_FeatureUnlock = readonly({
     Text = "「조사 작전」 성신편 제2장·보통 완료 시 해제"
   },
   FeatureUnlock_91202_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 ‘별이 제 자리를 찾을 때·포식’이 해제되었습니다.>\n\n<FeatureUnlockDesc:묘원의 안개를 뚫고, 웅장한 왕궁이 너의 앞에 강림한다.\n구울의 왕이 너의 참석을 기다리며, 그의 연회에 초대하고 있다.>"
+    Text = "<FeatureUnlockTitle:조사 작전 「별이 교차하는 순간·유골의 연회」가 해제되었습니다.>\n\n<FeatureUnlockDesc:묘원의 안개를 뚫고, 웅장한 왕궁이 너의 앞에 강림한다.\n구울의 왕이 너의 참석을 기다리며, 그의 연회에 초대하고 있다.>"
   },
   FeatureUnlock_91203_FeatureName = {
     Text = "「조사 작전」 성신편 제3장 · 어려움"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "「조사 작전」 성신편 제2장·어려움 및 제3장·보통 완료 시 해제"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:조사 작전 「포식」 · 어려움 난이도가 해제되었습니다.>"
+    Text = "「조사 작전」 성신편 제2장·보통 완료 시 해제"
   },
   FeatureUnlock_91238_LockTip = {
     Text = "<Posse: 「조사 작전」 1-2·보통 완료 시 해제>"

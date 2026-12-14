@@ -22,8 +22,7 @@ function CopyRelicStrenthPreviewItem:OnEnterComponent()
 end
 
 function CopyRelicStrenthPreviewItem:GetRelicDesc()
-  do return RelicDataUtils.GetRelicDesc, self.relicTid, nil, WorldStageManager.Instance:GetCurStageId() end
-  return RelicDataUtils.GetRelicDesc, self.relicTid, nil, WorldStageManager.Instance:GetCurStageId()
+  return RelicDataUtils.GetRelicDesc(self.relicTid, nil, WorldStageManager.Instance:GetCurStageId())
 end
 
 return CopyRelicStrenthPreviewItem

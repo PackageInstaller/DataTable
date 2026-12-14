@@ -1,4 +1,7 @@
 local T_Text = typeof(CS.UnityEngine.UI.Text)
+local T_RectTransform = typeof(CS.UnityEngine.RectTransform)
+local T_Image = typeof(CS.UnityEngine.UI.Image)
+local T_Button = typeof(CS.UnityEngine.UI.Button)
 local GmView, Super = NewClass("GmView", BaseView)
 GmView.uiResCls = GmPanelResource
 
@@ -27,6 +30,7 @@ function GmView:OnBuildView()
   self:_BuildMainTableView()
   self:_BuildSubTableView()
   self:_BuildContentTableView()
+  self:_InitSearchClearBtn()
 end
 
 function GmView:RegisterEvents()
@@ -81,8 +85,7 @@ function GmView:_BuildMainTableView()
   self._mainTableView = self:CreateTableview(self.ui.TopView, function()
     return #GmModel.Instance:GetMainBtnData()
   end, function(view, idx)
-    do return self._OnMainCellAtIndex, self, view, template end
-    return self._OnMainCellAtIndex, self, view, template, idx
+    return self:_OnMainCellAtIndex(view, template, idx)
   end, function()
     return width, height
   end)
@@ -114,8 +117,7 @@ function GmView:_BuildSubTableView()
   self._subTableView = self:CreateTableview(self.ui.LeftView, function()
     return #GmModel.Instance:GetSubBtnData()
   end, function(view, idx)
-    do return self._OnSubCellAtIndex, self, view, template end
-    return self._OnSubCellAtIndex, self, view, template, idx
+    return self:_OnSubCellAtIndex(view, template, idx)
   end, function()
     return width, height
   end)
@@ -147,8 +149,7 @@ function GmView:_BuildContentTableView()
   self._contentTableView = self:CreateTableview(self.ui.ScrollView_GmList, function()
     return #self._displayGmObjs
   end, function(view, idx)
-    do return self._OnContentCellAtIndex, self, view end
-    return self._OnContentCellAtIndex, self, view, idx
+    return self:_OnContentCellAtIndex(view, idx)
   end, function()
     return width, height
   end)
@@ -202,6 +203,76 @@ function GmView:_OnClickSubType(idx)
   if self._subTableView then
     self._subTableView:ReloadData()
   end
+end
+
+function GmView:_InitSearchClearBtn()
+  local searchGo = self.ui.SearchInputField
+  if not searchGo then
+    return
+  end
+  local searchTrans = searchGo.transform
+  local existBtn = searchTrans:Find("Btn_ClearSearch")
+  if existBtn then
+    local existRect = existBtn:GetComponent(T_RectTransform)
+    if existRect then
+      existRect.sizeDelta = CS.UnityEngine.Vector2(48, 48)
+    end
+    local existText = existBtn:Find("Text")
+    if existText then
+      local existUiText = existText:GetComponent(T_Text)
+      if existUiText then
+        existUiText.fontSize = 40
+      end
+    end
+    self:AddButtonClickListener(existBtn.gameObject, System.fn(self, self._OnClickClearSearch))
+    return
+  end
+  for i = 0, searchTrans.childCount - 1 do
+    local childRect = searchTrans:GetChild(i):GetComponent(T_RectTransform)
+    if childRect then
+      childRect.offsetMax = CS.UnityEngine.Vector2(-48, childRect.offsetMax.y)
+    end
+  end
+  local btnGo = CS.UnityEngine.GameObject("Btn_ClearSearch")
+  btnGo.layer = searchGo.layer
+  btnGo.transform:SetParent(searchTrans, false)
+  local img = btnGo:AddComponent(T_Image)
+  img.color = CS.UnityEngine.Color(1, 1, 1, 0)
+  img.raycastTarget = true
+  btnGo:AddComponent(T_Button)
+  local btnRect = btnGo:GetComponent(T_RectTransform)
+  btnRect.anchorMin = CS.UnityEngine.Vector2(1, 0.5)
+  btnRect.anchorMax = CS.UnityEngine.Vector2(1, 0.5)
+  btnRect.pivot = CS.UnityEngine.Vector2(1, 0.5)
+  btnRect.anchoredPosition = CS.UnityEngine.Vector2(-2, 0)
+  btnRect.sizeDelta = CS.UnityEngine.Vector2(48, 48)
+  local textGo = CS.UnityEngine.GameObject("Text")
+  textGo.layer = searchGo.layer
+  textGo.transform:SetParent(btnGo.transform, false)
+  local uiText = textGo:AddComponent(T_Text)
+  uiText.text = "×"
+  uiText.alignment = CS.UnityEngine.TextAnchor.MiddleCenter
+  uiText.color = CS.UnityEngine.Color(0.25, 0.25, 0.25, 1)
+  uiText.fontSize = 40
+  uiText.raycastTarget = false
+  local placeholder = searchTrans:Find("Text_C_Placeholder")
+  if placeholder then
+    local placeholderText = placeholder:GetComponent(T_Text)
+    if placeholderText and placeholderText.font then
+      uiText.font = placeholderText.font
+    end
+  end
+  local textRect = textGo:GetComponent(T_RectTransform)
+  textRect.anchorMin = CS.UnityEngine.Vector2.zero
+  textRect.anchorMax = CS.UnityEngine.Vector2.one
+  textRect.offsetMin = CS.UnityEngine.Vector2.zero
+  textRect.offsetMax = CS.UnityEngine.Vector2.zero
+  self:AddButtonClickListener(btnGo, System.fn(self, self._OnClickClearSearch))
+end
+
+function GmView:_OnClickClearSearch()
+  self:SetInputText(self.ui.SearchInputField, "")
+  self:_DoSearch()
 end
 
 function GmView:_DoSearch()
@@ -262,8 +333,7 @@ function GmView:_BuildNetInfoText()
   end
   local resolution = DT.CommonID[commonId].Desc
   local textLevel = string.format("帧率上限 %s 当前分辨率 %s", LT.Text(fpsLimit), LT.Text(resolution))
-  do return string.format, "%s %s 网络:%sms ", strTime, textLevel end
-  return string.format, "%s %s 网络:%sms ", strTime, textLevel, DataCenter.playerData.netDelayTime
+  return string.format("%s %s 网络:%sms ", strTime, textLevel, DataCenter.playerData.netDelayTime)
 end
 
 function GmView:_OnClickBtnExit()

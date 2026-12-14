@@ -65,78 +65,64 @@ M.Permission = M.Permission
 M.Sysinfo = M.Sysinfo
 
 local function file_delegate()
-  do return require end
-  return require, "ejoysdk_lua.libs.file"
+  return require("ejoysdk_lua.libs.file")
 end
 
 local function path_delegate()
-  do return require end
-  return require, "ejoysdk_lua.libs.path"
+  return require("ejoysdk_lua.libs.path")
 end
 
 local function ejoy_http_delegate()
-  do return require end
-  return require, "ejoysdk_lua.ejoysdk_http"
+  return require("ejoysdk_lua.ejoysdk_http")
 end
 
 local Path = {}
 M.Path = Path
 
 function Path.join(base_path, ...)
-  do return path_delegate().join, base_path, ... end
-  return path_delegate().join, base_path, ...
+  return path_delegate().join(base_path, ...)
 end
 
 function Path.uniform_sep(path)
-  do return path_delegate().uniform_sep end
-  return path_delegate().uniform_sep, path
+  return path_delegate().uniform_sep(path)
 end
 
 function Path.trim_end_separator(path)
-  do return path_delegate().trim_end_separator end
-  return path_delegate().trim_end_separator, path
+  return path_delegate().trim_end_separator(path)
 end
 
 function Path.trim_separators(path)
-  do return path_delegate().trim_separators end
-  return path_delegate().trim_separators, path
+  return path_delegate().trim_separators(path)
 end
 
 function Path.trim_begin_separator(path)
-  do return path_delegate().trim_begin_separator end
-  return path_delegate().trim_begin_separator, path
+  return path_delegate().trim_begin_separator(path)
 end
 
 function Path.get_ext_file_dir()
-  do return end
-  return path_delegate().get_ext_file_dir, nil
+  return path_delegate().get_ext_file_dir()
 end
 
 function Path.parent_dir(path)
-  do return path_delegate().parent_dir end
-  return path_delegate().parent_dir, path
+  return path_delegate().parent_dir(path)
 end
 
 function Path.ensure_parent_dir(path)
-  do return path_delegate().ensure_parent_dir end
-  return path_delegate().ensure_parent_dir, path
+  return path_delegate().ensure_parent_dir(path)
 end
 
 function Path.ensure_dir(dir)
-  do return path_delegate().ensure_dir end
-  return path_delegate().ensure_dir, dir
+  return path_delegate().ensure_dir(dir)
 end
 
 local File = M.File
 
 function File.rename(src, dst, opts)
-  do return file_delegate().rename, src, dst end
-  return file_delegate().rename, src, dst, opts
+  return file_delegate().rename(src, dst, opts)
 end
 
 function File.rename_fullpath(src_full_path, dst_full_path)
-  do return file_delegate().rename_fullpath, src_full_path end
-  return file_delegate().rename_fullpath, src_full_path, dst_full_path
+  return file_delegate().rename_fullpath(src_full_path, dst_full_path)
 end
 
 function File.batch_rename(map, cb, opts)
@@ -144,13 +130,11 @@ function File.batch_rename(map, cb, opts)
 end
 
 function File.copy(src, dst, opts)
-  do return file_delegate().copy, src, dst end
-  return file_delegate().copy, src, dst, opts
+  return file_delegate().copy(src, dst, opts)
 end
 
 function File.copy_fullpath(src, dst, opts)
-  do return file_delegate().copy_fullpath, src, dst end
-  return file_delegate().copy_fullpath, src, dst, opts
+  return file_delegate().copy_fullpath(src, dst, opts)
 end
 
 function File.batch_copy(map, cb, opts)
@@ -158,18 +142,15 @@ function File.batch_copy(map, cb, opts)
 end
 
 function File.remove(path)
-  do return file_delegate().remove end
-  return file_delegate().remove, path
+  return file_delegate().remove(path)
 end
 
 function M.remove_full_path(path)
-  do return File.remove_fullpath end
-  return File.remove_fullpath, path
+  return File.remove_fullpath(path)
 end
 
 function File.remove_fullpath(path)
-  do return file_delegate().remove_fullpath end
-  return file_delegate().remove_fullpath, path
+  return file_delegate().remove_fullpath(path)
 end
 
 function File.batch_remove(list, cb, opts)
@@ -177,28 +158,23 @@ function File.batch_remove(list, cb, opts)
 end
 
 function File.exists(path, is_full_path)
-  do return file_delegate().exists, path end
-  return file_delegate().exists, path, is_full_path
+  return file_delegate().exists(path, is_full_path)
 end
 
 function File.exists_fullpath(path)
-  do return file_delegate().exists_fullpath end
-  return file_delegate().exists_fullpath, path
+  return file_delegate().exists_fullpath(path)
 end
 
 function File.make_dirs(path)
-  do return file_delegate().make_dirs end
-  return file_delegate().make_dirs, path
+  return file_delegate().make_dirs(path)
 end
 
 function File.md5(file_path, is_full_path)
-  do return file_delegate().md5, file_path end
-  return file_delegate().md5, file_path, is_full_path
+  return file_delegate().md5(file_path, is_full_path)
 end
 
 function File.md5_fullpath(file_path)
-  do return file_delegate().md5_fullpath end
-  return file_delegate().md5_fullpath, file_path
+  return file_delegate().md5_fullpath(file_path)
 end
 
 function File.batch_md5(file_list, cb, is_full_path, base_path)
@@ -210,13 +186,11 @@ function File.batch_info(file_list, cb, opts)
 end
 
 function File.is_directory(file_path, is_full_path)
-  do return file_delegate().is_directory, file_path end
-  return file_delegate().is_directory, file_path, is_full_path
+  return file_delegate().is_directory(file_path, is_full_path)
 end
 
 function File.is_directory_fullpath(file_path)
-  do return file_delegate().is_directory_fullpath end
-  return file_delegate().is_directory_fullpath, file_path
+  return file_delegate().is_directory_fullpath(file_path)
 end
 
 function File.list_directory(dir_path, recursive, is_full_path, cb)
@@ -300,8 +274,7 @@ end
 
 local function trim_start(str, start)
   if type(str) == "string" and type(start) == "string" and #str >= #start and start_with(str, start) then
-    do return str.sub, str end
-    return str.sub, str, #start + 1
+    return str:sub(#start + 1)
   end
   return str
 end
@@ -350,65 +323,53 @@ end
 
 HTTP.Header = {
   New = function(headers)
-    do return ejoy_http_delegate().Header.New end
-    return ejoy_http_delegate().Header.New, headers
+    return ejoy_http_delegate().Header.New(headers)
   end
 }
 
 function HTTP.check_and_update_headers(headers)
-  do return ejoy_http_delegate().check_and_update_headers end
-  return ejoy_http_delegate().check_and_update_headers, headers
+  return ejoy_http_delegate().check_and_update_headers(headers)
 end
 
 function HTTP.escape(str)
-  do return Uri.escape end
-  return Uri.escape, str
+  return Uri.escape(str)
 end
 
 function HTTP.urlencode(query)
-  do return Uri.encode_query_with_array_separate end
-  return Uri.encode_query_with_array_separate, query
+  return Uri.encode_query_with_array_separate(query)
 end
 
 function HTTP.urlencode2(query)
-  do return Uri.encode_query_with_array_concat end
-  return Uri.encode_query_with_array_concat, query
+  return Uri.encode_query_with_array_concat(query)
 end
 
 function HTTP.encode_uri(uri)
-  do return Uri.encode_uri end
-  return Uri.encode_uri, uri
+  return Uri.encode_uri(uri)
 end
 
 function HTTP.decode_uri(uri)
-  do return Uri.decode_uri end
-  return Uri.decode_uri, uri
+  return Uri.decode_uri(uri)
 end
 
 function HTTP.parse_query(str, sep)
-  do return Uri.parse_query, str end
-  return Uri.parse_query, str, sep
+  return Uri.parse_query(str, sep)
 end
 
 function HTTP.parse(url)
-  do return Uri.parse end
-  return Uri.parse, url
+  return Uri.parse(url)
 end
 
 function HTTP.url_query(url, query)
-  do return Uri.url_query, url end
-  return Uri.url_query, url, query
+  return Uri.url_query(url, query)
 end
 
 function HTTP.uri_join(...)
-  do return Uri.uri_join, ... end
-  return Uri.uri_join, ...
+  return Uri.uri_join(...)
 end
 
 HTTP.FormData = {
   New = function()
-    do return end
-    return ejoy_http_delegate().FormData.New, nil
+    return ejoy_http_delegate().FormData.New()
   end
 }
 HTTP.CT_URLENCODED = ECC.HTTP_CONTENT_TYPE.CT_URLENCODED
@@ -416,13 +377,11 @@ HTTP.CT_JSON = ECC.HTTP_CONTENT_TYPE.CT_JSON
 HTTP.CT_FORMDATA = ECC.HTTP_CONTENT_TYPE.CT_FORMDATA
 
 function HTTP.smart_content(body, content_type)
-  do return ejoy_http_delegate().body_tostring, body end
-  return ejoy_http_delegate().body_tostring, body, content_type
+  return ejoy_http_delegate().body_tostring(body, content_type)
 end
 
 function HTTP.opentracing_enable()
-  do return end
-  return ejoy_http_delegate().opentracing_enable, nil
+  return ejoy_http_delegate().opentracing_enable()
 end
 
 M.has_apus_vendor = HTTP.opentracing_enable
@@ -445,8 +404,7 @@ end
 
 HTTP.NativeBuildFormData = {
   New = function()
-    do return end
-    return ejoy_http_delegate().NativeBuildFormData.New, nil
+    return ejoy_http_delegate().NativeBuildFormData.New()
   end
 }
 M.NATIVE_SUPPORT_FUNCTION_NAMES = ECC.NATIVE_SUPPORT_FUNCTION_NAMES
@@ -464,14 +422,12 @@ M.Utils.trim_chars = trim_chars
 M.Utils.table_size = table_size
 
 function M.Sysinfo.os()
-  do return end
-  return _ejoysdk.os, nil
+  return _ejoysdk.os()
 end
 
 function M.Sysinfo.bin_version()
   if _ejoysdk.bin_version then
-    do return end
-    return _ejoysdk.bin_version, nil
+    return _ejoysdk.bin_version()
   else
     return "1.0.0"
   end
@@ -489,8 +445,7 @@ function M.Sysinfo.language_and_script()
   else
     lang_and_script = lang
   end
-  do return lang_and_script.lower end
-  return lang_and_script.lower, lang_and_script, script
+  return lang_and_script:lower()
 end
 
 local LazyKeyStore = Class:Inherit("LazyKeyStore")
@@ -547,13 +502,11 @@ function SPKeyStore:_init(name, key)
 end
 
 function SPKeyStore:set(value, async_apply)
-  do return self.keystore.set, self.name, self.key, value end
-  return self.keystore.set, self.name, self.key, value, async_apply
+  return self.keystore.set(self.name, self.key, value, async_apply)
 end
 
 function SPKeyStore:get()
-  do return self.keystore.get, self.name end
-  return self.keystore.get, self.name, self.key
+  return self.keystore.get(self.name, self.key)
 end
 
 function SPKeyStore:delete()
@@ -573,13 +526,11 @@ M.SPKeyStore = SPKeyStore
 
 function M.get_env_info()
   local ejoysdk_stat = require("ejoysdk_lua.ejoysdk_stat")
-  do return end
-  return ejoysdk_stat.env_info
+  return ejoysdk_stat.env_info()
 end
 
 function M.get_pkg_info()
-  do return end
-  return UIM.get_pkg_info, nil
+  return UIM.get_pkg_info()
 end
 
 function M.async_get_pkg_info(cb)
@@ -772,8 +723,7 @@ function M.get_display_sdk_infos()
     local uni = require("ejoysdk_lua.vendors.unisdk")
     display_sdk_infos = uni.get_sdk_infos() or {}
   end
-  do return E_UTILS.deepcopy end
-  return E_UTILS.deepcopy, display_sdk_infos
+  return E_UTILS.deepcopy(display_sdk_infos)
 end
 
 local time_diff = 0
@@ -816,14 +766,12 @@ function M.time_ms()
   if _ejoysdk.os() == "windows" then
     local active_time_clock = os.clock()
     if active_time_clock > 0 and sync_clock > 0 then
-      do return math.floor end
-      return math.floor, sync_server_ms + (active_time_clock - sync_clock) * 1000, (active_time_clock - sync_clock) * 1000
+      return math.floor(sync_server_ms + (active_time_clock - sync_clock) * 1000)
     else
       return 0
     end
   end
-  do return math.floor end
-  return math.floor, sync_server_ms + M.system_clock() - sync_clock, sync_clock, (active_time_clock - sync_clock) * 1000
+  return math.floor(sync_server_ms + M.system_clock() - sync_clock)
 end
 
 function M.time_ms_server_or_local()
@@ -840,8 +788,7 @@ end
 
 function M.system_ms()
   if _ejoysdk.system_ms then
-    do return math.floor, _ejoysdk.system_ms() end
-    return math.floor, _ejoysdk.system_ms()
+    return math.floor(_ejoysdk.system_ms())
   else
     return os.time() * 1000
   end
@@ -917,8 +864,7 @@ end
 
 function M.open_app(package_name)
   M.log("open_app received:" .. tostring(package_name))
-  do return M.Sysinfo.open_app end
-  return M.Sysinfo.open_app, package_name, tostring(package_name), package_name
+  return M.Sysinfo.open_app(package_name)
 end
 
 function M.Permission.permission_default_description(permission_list)
@@ -956,16 +902,14 @@ function M.Permission.get_default_desc()
     local default_lang = "zh-hans"
     local langKey = M.CONFIG.get_config("lang"):lower() or ""
     local succ, desc_consts = pcall(function()
-      do return require end
-      return require, "ejoysdk_lua.consts.permissions." .. langKey, langKey
+      return require("ejoysdk_lua.consts.permissions." .. langKey)
     end)
     if not succ or not desc_consts then
       local area_lang = require("ejoysdk_lua.lang.area_default_lang")
       local publish_area = M.CONFIG.get_config(M.CONFIG.KEY.PUBLISH_AREA) or ""
       local area_lang_key = area_lang[publish_area] or ""
       succ, desc_consts = pcall(function()
-        do return require end
-        return require, "ejoysdk_lua.consts.permissions." .. area_lang_key, area_lang_key
+        return require("ejoysdk_lua.consts.permissions." .. area_lang_key)
       end)
     end
     desc_consts = succ and desc_consts or require("ejoysdk_lua.consts.permissions." .. default_lang)
@@ -1564,8 +1508,7 @@ end
 
 function M.cross_vm_require(module_name)
   local _ejoy_vm_module_mgr = require("ejoysdk_lua.ejoy_vm_channel")
-  do return _ejoy_vm_module_mgr.cross_vm_require end
-  return _ejoy_vm_module_mgr.cross_vm_require, module_name
+  return _ejoy_vm_module_mgr.cross_vm_require(module_name)
 end
 
 function M.is_game_ui_invisible()

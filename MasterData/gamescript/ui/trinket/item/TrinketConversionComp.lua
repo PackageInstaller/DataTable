@@ -41,8 +41,7 @@ function TrinketConversionComp:OnBind(binder)
       self:FristOpenAnim()
     end
   end, function()
-    do return self.strengthenModel.GetStrengthedType end
-    return self.strengthenModel.GetStrengthedType, self.strengthenModel
+    return self.strengthenModel:GetStrengthedType()
   end)
   binder:BindToRaw(function(_, attrs)
     if self.strengthenModel:GetStrengthedType() ~= CommonDefine.TrinketStrengthenTap.Conversion then
@@ -67,8 +66,7 @@ function TrinketConversionComp:OnBind(binder)
       AudioManager.Instance:PostSoundEvent("Play_Anim_Covenant_Roll_Normal")
     end
   end, function()
-    do return self.strengthenModel.GetSubConversionAttrsResult end
-    return self.strengthenModel.GetSubConversionAttrsResult, self.strengthenModel
+    return self.strengthenModel:GetSubConversionAttrsResult()
   end)
   binder:BindToVisible(self.ui.Btn_Exchange, function()
     local _, exchangeUnlock = PlayerDataUtils.IsFeatureUnlock(CommonDefine.FeatureId.Exchange, 0)
@@ -130,8 +128,7 @@ function TrinketConversionComp:BindAutoConversion(binder)
       binder:SetToggle(self.ui.Toggle_AutoRefinement, false)
     end
   end, function()
-    do return self.strengthenModel.GetStrengthedType end
-    return self.strengthenModel.GetStrengthedType, self.strengthenModel
+    return self.strengthenModel:GetStrengthedType()
   end)
   binder:BindToToggleIsOn(self.ui.Toggle_AutoRefinement, function()
     return self.isAutoRefinementOn.value
@@ -156,8 +153,7 @@ function TrinketConversionComp:BindAutoConversion(binder)
     return not self.isAutoTranscribing.value
   end)
   binder:BindToText(self.ui.Text_AutoRefinementTip, function()
-    do return LT.Textf, "TrinketAutoRefineProgress" end
-    return LT.Textf, "TrinketAutoRefineProgress", self.autoTranscribeCount.value
+    return LT.Textf("TrinketAutoRefineProgress", self.autoTranscribeCount.value)
   end)
 end
 
@@ -198,20 +194,17 @@ function TrinketConversionComp:BindTrinketInfo(binder)
   binder:BindToRaw(function(_, isHasData)
     self.isHasConversionData.value = isHasData
   end, function()
-    do return self.strengthenModel.IsExistedSubConversionAttrs end
-    return self.strengthenModel.IsExistedSubConversionAttrs, self.strengthenModel
+    return self.strengthenModel:IsExistedSubConversionAttrs()
   end)
   binder:BindToImage(self.ui.Image_Icon, function()
-    do return self.strengthenModel.GetTrinketIcon end
-    return self.strengthenModel.GetTrinketIcon, self.strengthenModel
+    return self.strengthenModel:GetTrinketIcon()
   end)
   local iconLightComp = UICompTrinketIconMat(self.ui.Image_Icon, {binder = binder})
   binder:BindToRaw(function(_, hasBound, _)
     local partIndex = AwakerTrinketDataUtils.GetTrinketLightPartIndex(self.strengthenModel.trinketTid)
     iconLightComp:EnableLight(true == hasBound, partIndex)
   end, function()
-    do return AwakerTrinketDataUtils.IsTrinketBoundForLight end
-    return AwakerTrinketDataUtils.IsTrinketBoundForLight, self.strengthenModel.trinketUid
+    return AwakerTrinketDataUtils.IsTrinketBoundForLight(self.strengthenModel.trinketUid)
   end)
   self._iconLightComp = iconLightComp
   local position = AwakerTrinketDataUtils.GetConversionTrinketIconPosTable(self.strengthenModel.trinketTid)
@@ -293,8 +286,7 @@ function TrinketConversionComp:BindToggleAutoSupple(binder)
   end
   self.binder:SetText(self.ui.Text_Toggle, LT.Textf("TrinketConversionLockOneOption", supplyItemName))
   self.binder:BindToToggleIsOn(self.ui.Toggle_Screening, function()
-    do return self.strengthenModel.IsAutoSupply end
-    return self.strengthenModel.IsAutoSupply, self.strengthenModel
+    return self.strengthenModel:IsAutoSupply()
   end)
   self.binder:BindToToggleValueChange(self.ui.Toggle_Screening, function(isOn)
     if isOn and self.ui.Toggle_Screening.activeInHierarchy then
@@ -309,8 +301,7 @@ function TrinketConversionComp:BindToggleAutoSupple(binder)
     self.binder:SetActive(self.ui.Toggle_Screening, isShow and not self.isAutoTranscribing.value)
     self.binder:SetToggle(self.ui.Toggle_Screening, self.strengthenModel:IsAutoSupply())
   end, function()
-    do return self.strengthenModel.IsShowAutoSupply end
-    return self.strengthenModel.IsShowAutoSupply, self.strengthenModel
+    return self.strengthenModel:IsShowAutoSupply()
   end)
   self.binder:BindToVisible(self.ui.Toggle_Screening, function()
     return self.strengthenModel:IsShowAutoSupply() and not self.isAutoTranscribing.value
@@ -323,8 +314,7 @@ function TrinketConversionComp:BindMaterialsCost(binder)
   local function GetItemNumStr(matData)
     local ownedNum = ItemDataUtils.GetItemNum(matData.tid)
     if ownedNum < matData.num then
-      do return string.format, "<color=%s>%d</color>/%d", DT.ColorConfig.Red.Light, ownedNum end
-      return string.format, "<color=%s>%d</color>/%d", DT.ColorConfig.Red.Light, ownedNum, matData.num
+      return string.format("<color=%s>%d</color>/%d", DT.ColorConfig.Red.Light, ownedNum, matData.num)
     end
     return ownedNum .. "/" .. matData.num
   end
@@ -395,12 +385,10 @@ function TrinketConversionComp:BindMaterialsCost(binder)
     childBinder:BindToRaw(function()
       RefreshItems()
     end, function()
-      do return self.strengthenModel.IsAutoSupply end
-      return self.strengthenModel.IsAutoSupply, self.strengthenModel
+      return self.strengthenModel:IsAutoSupply()
     end)
   end, function()
-    do return self.strengthenModel.GetCurTrinketRefineLockNum end
-    return self.strengthenModel.GetCurTrinketRefineLockNum, self.strengthenModel
+    return self.strengthenModel:GetCurTrinketRefineLockNum()
   end)
 end
 
@@ -572,8 +560,7 @@ function TrinketConversionComp:_GetAutoTranscriptionCostStr(maxTimes)
   for _, mat in ipairs(self:_GetAutoTranscriptionOriginalMatCost(maxTimes)) do
     table.insert(parts, ItemNumUtils.GetStr(mat.tid, mat.num))
   end
-  do return table.concat, parts end
-  return table.concat, parts, " ", ipairs(self:_GetAutoTranscriptionOriginalMatCost(maxTimes))
+  return table.concat(parts, " ")
 end
 
 function TrinketConversionComp:_SendAutoTranscription(maxTimes)

@@ -57,13 +57,11 @@ local function encode_key(k)
   k = tostring(k)
   local kt = ktt[k]
   if kt then
-    do return compat_string.pack, "B", bitutil.bor(128, kt) end
-    return compat_string.pack, "B", bitutil.bor(128, kt)
+    return compat_string.pack("B", bitutil.bor(128, kt))
   else
     local lenk = #k
     assert(lenk < 127, "key length larger than 127: " .. k)
-    do return compat_string.pack, ">s1" end
-    return compat_string.pack, ">s1", k, k
+    return compat_string.pack(">s1", k)
   end
 end
 
@@ -71,16 +69,13 @@ local function encode_value(v)
   v = tostring(v)
   local vt = vtt[v]
   if vt then
-    do return compat_string.pack, "B", bitutil.bor(128, vt) end
-    return compat_string.pack, "B", bitutil.bor(128, vt)
+    return compat_string.pack("B", bitutil.bor(128, vt))
   else
     local lenv = #v
     if lenv < 64 then
-      do return compat_string.pack, ">s1" end
-      return compat_string.pack, ">s1", v, bitutil.bor(128, vt)
+      return compat_string.pack(">s1", v)
     elseif lenv < 16384 then
-      do return compat_string.pack, string.format(">BBc%s", lenv), bitutil.bor(64, bitutil.rshift(lenv, 8)), (bitutil.band(lenv, 255)) end
-      return compat_string.pack, string.format(">BBc%s", lenv), bitutil.bor(64, bitutil.rshift(lenv, 8)), bitutil.band(lenv, 255), v, 255, bitutil.rshift(lenv, 8)
+      return compat_string.pack(string.format(">BBc%s", lenv), bitutil.bor(64, bitutil.rshift(lenv, 8)), bitutil.band(lenv, 255), v)
     else
       error(string.format("Not supported string length, %s", v))
     end
@@ -93,8 +88,7 @@ function M.encode_header(header)
     table.insert(packlist, encode_key(k))
     table.insert(packlist, encode_value(v))
   end
-  do return table.concat end
-  return table.concat, packlist, pairs(header)
+  return table.concat(packlist)
 end
 
 local function decode_key(chunk, pos)

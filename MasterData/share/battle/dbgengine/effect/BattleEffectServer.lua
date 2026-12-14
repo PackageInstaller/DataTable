@@ -117,8 +117,7 @@ function BattleEffectServer:CheckCondition()
   if not self.cmdCfg or not self.cmdCfg.Cond then
     return true
   end
-  do return self.cmdServer.CheckCondition, self.cmdServer end
-  return self.cmdServer.CheckCondition, self.cmdServer, self.cmdCfg.Cond, self.cmdServer.cmdId, reason
+  return self.cmdServer:CheckCondition(self.cmdCfg.Cond)
 end
 
 function BattleEffectServer:TryDoEffect()
@@ -163,8 +162,7 @@ function BattleEffectServer:OnSelectTargets(msgData)
     effectMgr:Resume()
     self:GenTargetsBySelect(cardUids)
     self:GenParams()
-    do return self.XpcallDoEffect end
-    return self.XpcallDoEffect, self, cardUids, ipairs(cardList or {})
+    return self:XpcallDoEffect()
   end
   if yieldData.targetSelectType == bc.TargetSelectType.KeeperSkillDrop then
     local packIndexList = msgData.packIndexList
@@ -183,8 +181,7 @@ function BattleEffectServer:OnSelectTargets(msgData)
     effectMgr:Resume()
     self:GenTargetsBySelect(keeperSkillUids)
     self:GenParams()
-    do return self.XpcallDoEffect end
-    return self.XpcallDoEffect, self, keeperSkillUids, ipairs(keeperSkillList or {})
+    return self:XpcallDoEffect()
   end
   local selectTargets = {}
   for _, targetUid in ipairs(yieldData.targetUids or {}) do
@@ -219,8 +216,7 @@ function BattleEffectServer:OnSelectTargets(msgData)
   effectMgr:Resume()
   self:GenTargetsBySelect(uids)
   self:GenParams()
-  do return self.XpcallDoEffect end
-  return self.XpcallDoEffect, self, uids, self.battleEngine.roleMgr:GetPlayer(bc.BattleCamp.Camp1), player.OnSelectKeeperSkills, player, sourceId, selectIds, self.battleEngine, "选择目标不匹配!!!"
+  return self:XpcallDoEffect()
 end
 
 function BattleEffectServer:GenTargetsBySelect(uids)
@@ -319,8 +315,7 @@ function BattleEffectServer:RemoveFromParentEffect()
   end
   local parentEffect = self.battleEngine.effectMgr:GetEffectByUid(parentEffectUid)
   if parentEffect then
-    do return parentEffect.SubEffectEnd end
-    return parentEffect.SubEffectEnd, parentEffect
+    return parentEffect:SubEffectEnd()
   end
 end
 
@@ -332,8 +327,7 @@ function BattleEffectServer:EffectEnd()
   self.isDeleted = true
   self.battleEngine.effectMgr:EffectEnd(self.uid)
   self.battleEngine:AddPassTime(self:GetConfigAfterDelay())
-  do return self.RemoveFromParentEffect end
-  return self.RemoveFromParentEffect, self, self:GetConfigAfterDelay()
+  return self:RemoveFromParentEffect()
 end
 
 function BattleEffectServer:AddRunningSubEffect(subEffect)
@@ -342,25 +336,21 @@ end
 
 function BattleEffectServer:AfterEffect()
   if self.battleEngine:IsBattleFinish() then
-    do return self.EffectEnd end
-    return self.EffectEnd, self, nil
+    return self:EffectEnd()
   end
   if self:GetEffectConfig("isFromCmd") and self.cmdServer then
     self.cmdServer:SetLastEffect(self.uid)
   end
   if self:CheckSubEffectEmpty() then
-    do return self.RunNextMultiEffect end
-    return self.RunNextMultiEffect, self, self.uid
+    return self:RunNextMultiEffect()
   else
-    do return self.RunSubEffect end
-    return self.RunSubEffect, self, self.uid
+    return self:RunSubEffect()
   end
 end
 
 function BattleEffectServer:RunNextMultiEffect()
   if not self.leftEffectTimes or self.leftEffectTimes <= 0 then
-    do return self.EffectEnd end
-    return self.EffectEnd, self, nil, nil
+    return self:EffectEnd()
   end
   local targetType = self.cmdCfg and self.cmdCfg.Target
   if string.find(targetType or "", "Random") then
@@ -370,21 +360,17 @@ function BattleEffectServer:RunNextMultiEffect()
     if string.find(self.effectType, "Damage") or self.effectType == "BETentacleAttack" then
       self:PlayEffectSfx()
     end
-    do return self.AfterEffect end
-    return self.AfterEffect, self, "Damage"
+    return self:AfterEffect()
   else
-    do return self.EffectEnd end
-    return self.EffectEnd, self, "Damage"
+    return self:EffectEnd()
   end
 end
 
 function BattleEffectServer:SubEffectEnd()
   if self.battleEngine:IsBattleFinish() then
-    do return self.EffectEnd end
-    return self.EffectEnd, self
+    return self:EffectEnd()
   end
-  do return self.AfterEffect end
-  return self.AfterEffect, self
+  return self:AfterEffect()
 end
 
 function BattleEffectServer:CheckSubEffectEmpty()
@@ -401,13 +387,11 @@ function BattleEffectServer:RunSubEffect()
     for _, subEffect in ipairs(self.subEffectList or {}) do
       subEffect.isDeleted = true
     end
-    do return self.EffectEnd end
-    return self.EffectEnd, self, ipairs(self.subEffectList or {})
+    return self:EffectEnd()
   end
   local subEffect = table.remove(self.subEffectList, 1)
   if not subEffect then
-    do return self.EffectEnd end
-    return self.EffectEnd, self, ipairs(self.subEffectList or {})
+    return self:EffectEnd()
   end
   local DT = self.battleEngine.battleDT
   if subEffect.effectConfig.cmdIndex then
@@ -424,11 +408,9 @@ function BattleEffectServer:RunSubEffect()
     return
   end
   if ret then
-    do return subEffect.XpcallDoEffect end
-    return subEffect.XpcallDoEffect, subEffect, "RunSubEffect yield {subEffectUid} {effectType}", subEffect.uid, subEffectType
+    return subEffect:XpcallDoEffect()
   else
-    do return subEffect.EffectEnd end
-    return subEffect.EffectEnd, subEffect, "RunSubEffect yield {subEffectUid} {effectType}", subEffect.uid, subEffectType
+    return subEffect:EffectEnd()
   end
 end
 
@@ -448,11 +430,9 @@ function BattleEffectServer:XpcallDoEffect()
     return
   end
   if ret and result then
-    do return self.AfterEffect end
-    return self.AfterEffect, self
+    return self:AfterEffect()
   else
-    do return self.EffectEnd end
-    return self.EffectEnd, self
+    return self:EffectEnd()
   end
 end
 
@@ -476,8 +456,7 @@ end
 
 function BattleEffectServer:DoMultiEffect()
   local ret, result = xpcall(function()
-    do return self.__DoMultiEffect end
-    return self.__DoMultiEffect, self
+    return self:__DoMultiEffect()
   end, function(error)
     local cmdId = self.cmdServer and self.cmdServer.cmdId or "nil"
     self.battleEngine:Error("效果 %s 指令 %s 运行错误 error: %s", self.effectConfig.effectType, cmdId, error)
@@ -522,8 +501,7 @@ function BattleEffectServer:CalFinalVal(val)
     local fina_per = self:GetDimensionFixPer()
     val = val * (1 + fina_per / 100)
   end
-  do return math.ceil end
-  return math.ceil, val
+  return math.ceil(val)
 end
 
 function BattleEffectServer:GetDimensionFixPer()
@@ -581,8 +559,7 @@ function BattleEffectServer:IsTriggerBST()
     end
   end
   if cmdServer then
-    do return cmdServer.IsTriggerBST end
-    return cmdServer.IsTriggerBST, cmdServer, card:GetCardCmdServer(), card
+    return cmdServer:IsTriggerBST()
   end
   return true
 end

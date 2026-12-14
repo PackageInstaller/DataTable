@@ -55,7 +55,7 @@ local Text_Event = readonly({
     Text = "Sự kiện ngẫu nhiên 2"
   },
   Event_117279_ChoiceDesc1 = {
-    Text = "[Bạn từng khao khát ngây thơ]Đặt 3 thẻ「(Skill.Arg1)」vào bộ bài."
+    Text = "[Bạn từng khao khát ngây thơ]Đặt 3 thẻ\"(Skill.Arg1)\"vào bộ bài."
   },
   Event_117279_Desc = {
     Text = "\nSương mù mỏng lên cao ngang mặt biển, bao trùm mọi thứ trong một lớp mờ ảo.\nVượt qua ranh giới giữa sinh và tử, vượt qua khoảng cách trong và ngoài Cửa, vượt qua những kỷ niệm đã phai màu, bạn thấy hình bóng của một quý cô đang che ô ngược sáng.\nThời gian bên cô đã qua, cũng như sắc màu mảnh mai nhưng tươi tắn của tuổi trẻ cô ấy.\nChờ đợi mặt trời giả lừa dối mọc lên, sương mù tan biến không hình, hình bóng của cô trong giấc mơ cũng rung rinh biến thành những bọt mơ màng, gửi đến bạn lời tạm biệt không tiếng nói."
@@ -64,7 +64,7 @@ local Text_Event = readonly({
     Text = "Hình bóng Muphí"
   },
   Event_117280_ChoiceDesc1 = {
-    Text = "[Bạn từng khao khát sự ngây thơ]Chọn 2 thẻ bài để gán dấu 「Vực sâu hồi âm」."
+    Text = "[Bạn từng khao khát sự ngây thơ]Chọn 2 thẻ bài để gán dấu \"Vực sâu hồi âm\"."
   },
   Event_117280_Desc = {
     Text = "\nSương mù mỏng lên cao ngang mặt biển, bao trùm mọi thứ trong một lớp mờ ảo.\nVượt qua ranh giới giữa sinh và tử, vượt qua khoảng cách trong và ngoài Cửa, vượt qua những kỷ niệm đã phai màu, bạn thấy hình bóng của một quý cô đang che ô ngược sáng.\nThời gian bên cô đã qua, cũng như sắc màu mảnh mai nhưng tươi tắn của tuổi trẻ cô ấy.\nChờ đợi mặt trời giả lừa dối mọc lên, sương mù tan biến không hình, hình bóng của cô trong giấc mơ cũng rung rinh biến thành những bọt mơ màng, gửi đến bạn lời tạm biệt không tiếng nói."
@@ -110,7 +110,7 @@ local Text_Event = readonly({
     Text = "Kính vạn hoa tư duy"
   },
   Event_118417_ChoiceDesc1 = {
-    Text = "[Tham gia ván cược]Nhiễm 「(Skill.Arg1)」, bước vào ván cược"
+    Text = "[Tham gia ván cược]Nhiễm \"(Skill.Arg1)\", bước vào ván cược"
   },
   Event_118417_ChoiceDesc2 = {
     Text = "[thôi đi] nhận được 25 dấu đen"
@@ -172,13 +172,13 @@ local Text_Event = readonly({
     Text = "Linh hồn bay lượn như bướm"
   },
   Event_118423_ChoiceDesc1 = {
-    Text = "[Cắt đứt dây thừng]làm nhiễm「(Skill.Arg1)」，nhận di vật bị nguyền rủa「(RelicConfig.Arg2)」"
+    Text = "[Cắt đứt dây thừng]làm nhiễm\"(Skill.Arg1)\"，nhận di vật bị nguyền rủa\"(RelicConfig.Arg2)\""
   },
   Event_118423_ChoiceDesc2 = {
-    Text = "[Cởi trói cho hắn]nhiễm hai lần「(Skill.Arg1)」，nhận di vật bạc「(RelicConfig.Arg2)」và「(RelicConfig.Arg3)」"
+    Text = "[Cởi trói cho hắn]nhiễm hai lần\"(Skill.Arg1)\"，nhận di vật bạc\"(RelicConfig.Arg2)\"và\"(RelicConfig.Arg3)\""
   },
   Event_118423_ChoiceDesc3 = {
-    Text = "[Giúp hắn giải thoát]nhận di vật bạc「(RelicConfig.Arg1)」"
+    Text = "[Giúp hắn giải thoát]nhận di vật bạc\"(RelicConfig.Arg1)\""
   },
   Event_118423_Desc = {
     Text = "\"Có người nói, dục vọng vô tận là động lực thúc đẩy con người tiến về phía trước.\"\n \"Nhưng khi dục vọng ấy mạnh mẽ đến mức không thể phớt lờ, không thể chặt đứt, ta chỉ cảm thấy dục vọng từ chính bản thân đã hóa thành lồng giam giữ ta.\"\nTừ bóng tối vọng ra giọng nói yếu ớt, bạn không thấy được gương mặt đối phương, chỉ thấy đôi tay bị trói buộc.\n \"Những dục vọng này lấy nỗi sợ hãi, sự hèn nhát, hy vọng, đau khổ của ta làm thức ăn, rồi ngược lại gia tăng dục vọng của ta.\"\nGiọng nói yếu ớt ấy, phát ra lời cầu xin cuối cùng.\n \"Ta nguyện dâng hiến tất cả! Người tốt bụng ơi, hãy cứu ta... hoặc ban cho ta sự giải thoát...\""
@@ -239,7 +239,7 @@ local Text_Event = readonly({
     Text = "[Hồi tưởng quá khứ]nhận được chọn 1 trong 3 đá khắc cao cấp"
   },
   Event_118430_ChoiceDesc2 = {
-    Text = "[Dòm ngó tương lai]nhận được vật tạo vàng「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」"
+    Text = "[Dòm ngó tương lai]nhận được vật tạo vàng\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\""
   },
   Event_118430_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -747,7 +747,7 @@ local Text_Event = readonly({
     Text = "[Xua đuổi] Chọn 1 trong 3 thẻ lệnh nhận được Khắc ấn: \"(EnchantConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_125698_ChoiceDesc2 = {
-    Text = "[Lắng nghe]Nhận tạo vật Bạc「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」"
+    Text = "[Lắng nghe]Nhận tạo vật Bạc\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\""
   },
   Event_125698_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 25 dấu đen"
@@ -860,7 +860,7 @@ local Text_Event = readonly({
     Text = "[Xua đuổi] 1 thẻ lệnh ngẫu nhiên nhận Khắc ấn: \"(EnchantConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_125709_ChoiceDesc2 = {
-    Text = "[Lắng nghe]Chọn 1 trong 3 lá bài chỉ lệnh để nhận khắc ấn:「(EnchantConfig.Arg1)」"
+    Text = "[Lắng nghe]Chọn 1 trong 3 lá bài chỉ lệnh để nhận khắc ấn:\"(EnchantConfig.Arg1)\""
   },
   Event_125709_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 25 dấu đen"
@@ -929,10 +929,10 @@ local Text_Event = readonly({
     Text = "Khóa Số Mệnh"
   },
   Event_125716_ChoiceDesc1 = {
-    Text = "[Suy nghĩ phá cục]Nhận Di vật Bạc「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」"
+    Text = "[Suy nghĩ phá cục]Nhận Di vật Bạc\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\""
   },
   Event_125716_ChoiceDesc2 = {
-    Text = "[Thuận theo tự nhiên]Nhận Di vật Vàng「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」,「(Skill.Arg3)」"
+    Text = "[Thuận theo tự nhiên]Nhận Di vật Vàng\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\",\"(Skill.Arg3)\""
   },
   Event_125716_ChoiceDesc3 = {
     Text = "[lên mặt nước] nhận được 25 dấu đen"
@@ -951,7 +951,7 @@ local Text_Event = readonly({
     Text = "Quãng đời còn lại của bướm"
   },
   Event_125718_ChoiceDesc1 = {
-    Text = "[Nhai]Ngẫu nhiên thức tỉnh 1 Thể Hoán Tỉnh, nhiễm「(Skill.Arg1)」"
+    Text = "[Nhai]Ngẫu nhiên thức tỉnh 1 Thể Hoán Tỉnh, nhiễm\"(Skill.Arg1)\""
   },
   Event_125718_ChoiceDesc2 = {
     Text = "[Từ chối]nhận 3 chọn 1 Lời cầu nguyện"
@@ -1018,7 +1018,7 @@ local Text_Event = readonly({
     Text = "[Phớt lờ]Xóa 1 lá bài chỉ lệnh, nhận 25 Ấn Đen"
   },
   Event_125725_ChoiceDesc2 = {
-    Text = "[Đọc]Sao chép một lá bài trong bộ bài, nhiễm「(Skill.Arg1)」"
+    Text = "[Đọc]Sao chép một lá bài trong bộ bài, nhiễm\"(Skill.Arg1)\""
   },
   Event_125725_Desc = {
     Text = "Tạch tạch tạch, tạch tạch tạch……\nGóc quán bar trống không một bóng người, máy điện báo kêu lách tách trong trẻo, như một bản piano du dương."
@@ -1083,7 +1083,7 @@ local Text_Event = readonly({
     Text = "Canh Bạc Đường Phố"
   },
   Event_125733_ChoiceDesc1 = {
-    Text = "[Tham gia cuồng hoan]Nhiễm「(Skill.Arg1)」, nhận Di vật nguyền rủa -「(RelicConfig.Arg2)」"
+    Text = "[Tham gia cuồng hoan]Nhiễm\"(Skill.Arg1)\", nhận Di vật nguyền rủa -\"(RelicConfig.Arg2)\""
   },
   Event_125733_ChoiceDesc2 = {
     Text = "[Ngăn chặn tấu nhạc]Chọn tiêu hủy 1 Di vật, nhận 1 phần thưởng"
@@ -1225,10 +1225,10 @@ local Text_Event = readonly({
     Text = "Chúc ngủ ngon, ngài Edgar"
   },
   Event_125749_ChoiceDesc1 = {
-    Text = "[Sức mạnh thủ hộ]Nhận Di vật Bạc「(RelicConfig.Arg1)」"
+    Text = "[Sức mạnh thủ hộ]Nhận Di vật Bạc\"(RelicConfig.Arg1)\""
   },
   Event_125749_ChoiceDesc2 = {
-    Text = "[Tự do trốn thoát]Ngẫu nhiên 1 lá bài nhận được khắc ấn:「(EnchantConfig.Arg1)」"
+    Text = "[Tự do trốn thoát]Ngẫu nhiên 1 lá bài nhận được khắc ấn:\"(EnchantConfig.Arg1)\""
   },
   Event_125749_ChoiceDesc3 = {
     Text = "[Từ chối trả lời]Nhận 50 Hắc Ấn"
@@ -1307,7 +1307,7 @@ local Text_Event = readonly({
     Text = "[Ổn định Lưới Vận Mệnh]Nhận ấn khắc cao cấp chọn 1 trong 3"
   },
   Event_125758_ChoiceDesc2 = {
-    Text = "[Bất chấp nguy hiểm]Nhận tạo vật hoàng kim「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」"
+    Text = "[Bất chấp nguy hiểm]Nhận tạo vật hoàng kim\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\""
   },
   Event_125758_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -1319,10 +1319,10 @@ local Text_Event = readonly({
     Text = "Lưới Vận Mệnh hạ màn"
   },
   Event_125759_ChoiceDesc1 = {
-    Text = "[Không hiểu nổi]Nhận tạo vật bạc「(RelicConfig.Arg1)」"
+    Text = "[Không hiểu nổi]Nhận tạo vật bạc\"(RelicConfig.Arg1)\""
   },
   Event_125759_ChoiceDesc2 = {
-    Text = "[Đồng cảm sâu sắc]Nhận tạo vật hoàng kim「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」"
+    Text = "[Đồng cảm sâu sắc]Nhận tạo vật hoàng kim\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\""
   },
   Event_125759_Desc = {
     Text = "Tiếng khóc xé lòng vang lên từ sân khấu, ánh đèn duy nhất chiếu xuống bóng hình cô độc.\nHắn đang dâng hiến cho ngươi màn diễn chân thành nhất — mổ xẻ nội tạng của mình, phơi bày trước mọi khán giả.\nĐiều gì khiến nhân vật này đau khổ đến vậy?"
@@ -1474,7 +1474,7 @@ local Text_Event = readonly({
     Text = "[Chấp nhận]Nhận tạo vật bạc chọn 1 trong 3"
   },
   Event_125775_ChoiceDesc2 = {
-    Text = "[Chạy trốn]Nhận tạo vật bạc「(RelicConfig.Arg1)」「(RelicConfig.Arg2)」, nhiễm hai lần「(Skill.Arg3)」"
+    Text = "[Chạy trốn]Nhận tạo vật bạc\"(RelicConfig.Arg1)\"\"(RelicConfig.Arg2)\", nhiễm hai lần\"(Skill.Arg3)\""
   },
   Event_125775_Desc = {
     Text = "Lộp cộp, lộp cộp… gót giày va chạm với sàn gỗ, phát ra tiếng giòn vui tai.\nHai con rối mặc đồng phục học sinh đang nhảy múa trên sân khấu. Bỗng nhiên, chúng dừng bước, quay lại chìa tay về phía ngươi."
@@ -1528,10 +1528,10 @@ local Text_Event = readonly({
     Text = "Kết cục của vở kịch"
   },
   Event_125781_ChoiceDesc1 = {
-    Text = "[Vuốt ve]50% xác suất nhận 125 Hắc Ấn, 50% xác suất nhiễm「(Skill.Arg2)」"
+    Text = "[Vuốt ve]50% xác suất nhận 125 Hắc Ấn, 50% xác suất nhiễm\"(Skill.Arg2)\""
   },
   Event_125781_ChoiceDesc2 = {
-    Text = "[Giải thích]75% xác suất nhận 100 Hắc Ấn, 25% xác suất nhiễm「(Skill.Arg2)」"
+    Text = "[Giải thích]75% xác suất nhận 100 Hắc Ấn, 25% xác suất nhiễm\"(Skill.Arg2)\""
   },
   Event_125781_ChoiceDesc3 = {
     Text = "[Phá giải]Nhận 50 Hắc Ấn"
@@ -1543,10 +1543,10 @@ local Text_Event = readonly({
     Text = "Huyễn Hóa Dịch Hình"
   },
   Event_125782_ChoiceDesc1 = {
-    Text = "[Ôm lấy quá khứ]Nhận tạo vật hoàng kim「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」"
+    Text = "[Ôm lấy quá khứ]Nhận tạo vật hoàng kim\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\""
   },
   Event_125782_ChoiceDesc2 = {
-    Text = "[Đón nhận tương lai]Nhận tạo vật hoàng kim chọn 1 trong 3, nhiễm「(Skill.Arg1)」"
+    Text = "[Đón nhận tương lai]Nhận tạo vật hoàng kim chọn 1 trong 3, nhiễm\"(Skill.Arg1)\""
   },
   Event_125782_ChoiceDesc3 = {
     Text = "[rời đi] nhận được bạc tạo vật [(RelicConfig.Arg1)]"
@@ -1558,7 +1558,7 @@ local Text_Event = readonly({
     Text = "Quá Khứ, Tương Lai"
   },
   Event_125855_ChoiceDesc1 = {
-    Text = "[Cảm nhận]Chọn 1 tạo vật biến đổi thành tạo vật hoàng kim「(RelicConfig.Arg1)」"
+    Text = "[Cảm nhận]Chọn 1 tạo vật biến đổi thành tạo vật hoàng kim\"(RelicConfig.Arg1)\""
   },
   Event_125855_ChoiceDesc2 = {
     Text = "[Ánh nhìn] Nhận được vật phẩm bạc \"(RelicConfig.Arg1)\" và bị nhiễm \"(Skill.Arg2)\""
@@ -1597,7 +1597,7 @@ local Text_Event = readonly({
     Text = "[Cảm xúc]Hồi phục Arg1 điểm sinh mệnh"
   },
   Event_125859_ChoiceDesc2 = {
-    Text = "[Lý trí]1 thẻ chỉ lệnh ngẫu nhiên nhận ấn khắc:「(EnchantConfig.Arg1)」"
+    Text = "[Lý trí]1 thẻ chỉ lệnh ngẫu nhiên nhận ấn khắc:\"(EnchantConfig.Arg1)\""
   },
   Event_125859_ChoiceDesc3 = {
     Text = "[Từ chối lựa chọn]nhận 25 Ấn ký đen"
@@ -1626,7 +1626,7 @@ local Text_Event = readonly({
     Text = "[Tình bạn]Nhận 50 Hắc Ấn"
   },
   Event_125862_ChoiceDesc2 = {
-    Text = "[Giúp đỡ]Nhận 75 Hắc Ấn, nhiễm「(Skill.Arg2)」"
+    Text = "[Giúp đỡ]Nhận 75 Hắc Ấn, nhiễm\"(Skill.Arg2)\""
   },
   Event_125862_Desc = {
     Text = "Con hẻm sau quán bar, ngươi lại gặp những con mèo đen ấy.\n \"Ta đã nghe nói rồi. Những chất nhầy đen hóa thành hình dạng của chúng ta, gây cho ngươi không ít phiền phức.\"\n \"Để bồi thường, hãy nói cho ta biết, ngươi muốn gì?\"\nMèo đen quấn quanh chân ngươi hai vòng, ngẩng đầu nhìn ngươi."
@@ -1686,14 +1686,14 @@ local Text_Event = readonly({
   },
   Event_125869_ChoiceDesc1 = {Text = "[đi]"},
   Event_125869_Desc = {
-    Text = "\"Giờ thì, ngươi đã sở hữu nó rồi.\"\nMèo đen cọ vào ống chân ngươi, rồi nhanh chóng biến mất.\nTại nơi chúng biến mất, một món quà đang chờ đợi ngươi."
+    Text = "\"Bây giờ, ngươi đã sở hữu nó rồi.\"\nCon mèo đen cọ cọ vào bắp chân bạn, rồi nhanh chóng biến mất.\nTại nơi nó biến mất, một món quà đang chờ đợi bạn."
   },
   Event_125869_Name = {
     Text = "Quà Gặp Mặt"
   },
   Event_125870_ChoiceDesc1 = {Text = "[đi]"},
   Event_125870_Desc = {
-    Text = "\"Giờ thì, ngươi đã sở hữu nó rồi.\"\nMèo đen cọ vào ống chân ngươi, rồi nhanh chóng biến mất.\nTại nơi chúng biến mất, một món quà đang chờ đợi ngươi."
+    Text = "\"Bây giờ, ngươi đã sở hữu nó rồi.\"\nCon mèo đen cọ cọ vào bắp chân bạn, rồi nhanh chóng biến mất.\nTại nơi nó biến mất, một món quà đang chờ đợi bạn."
   },
   Event_125870_Name = {
     Text = "Quà Gặp Mặt"
@@ -1929,7 +1929,7 @@ local Text_Event = readonly({
     Text = "Bài sao Chương 1@"
   },
   Event_129200_ChoiceDesc1 = {
-    Text = "[Mở phong bì]nhận di vật vàng「(RelicConfig.Arg1)」，nhiễm「(Skill.Arg2)」"
+    Text = "[Mở phong bì]nhận di vật vàng\"(RelicConfig.Arg1)\"，nhiễm\"(Skill.Arg2)\""
   },
   Event_129200_ChoiceDesc2 = {
     Text = "[Đọc sách] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: [(EnchantConfig.Arg1)] hai lần"
@@ -1977,7 +1977,7 @@ local Text_Event = readonly({
     Text = "Quên lãng Chương 6@"
   },
   Event_129205_ChoiceDesc1 = {
-    Text = "[Bỏ qua cho cô ấy]nhận được vật bị nguyền rủa 「(RelicConfig.Arg1)」, nhiễm 「(Skill.Arg2)」"
+    Text = "[Bỏ qua cho cô ấy]nhận được vật bị nguyền rủa \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_129205_ChoiceDesc2 = {
     Text = "[Giúp cô ấy] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: [(EnchantConfig.Arg1)] hai lần"
@@ -2016,7 +2016,7 @@ local Text_Event = readonly({
     Text = "[Chạm vào não] 1 thẻ lệnh ngẫu nhiên nhận Khắc ấn: [(EnchantConfig.Arg1)] hai lần"
   },
   Event_129208_ChoiceDesc2 = {
-    Text = "[Chạm vào tim] tăng tối đa máu Arg1 điểm，nhiễm「(Skill.Arg2)」"
+    Text = "[Chạm vào tim] tăng tối đa máu Arg1 điểm，nhiễm\"(Skill.Arg2)\""
   },
   Event_129208_Desc = {
     Text = "Bạn bước vào căn phòng xám không có ai thầm thì, một chiếc cân hiện lên mờ ảo trong làn sương đen. \nBên trái là một bộ não tĩnh lặng như hồ, những rãnh bạc trắng lấp lánh ánh sáng mờ; bên phải là một trái tim đỏ rực, tỏa ra hơi nóng. \nĐột nhiên, bạn ngửi thấy một mùi hương, cơn khát khao không ngừng phình to, lý trí bị sự tối tăm vô biên của nó ép chặt. \nBạn đưa tay ra."
@@ -2046,7 +2046,7 @@ local Text_Event = readonly({
     Text = "Bóng tối của những ngày xưa"
   },
   Event_129211_ChoiceDesc1 = {
-    Text = "[Cho ăn họ]nhận di vật bạc「(RelicConfig.Arg1)」，chọn nhiễm 1 lần triệu chứng"
+    Text = "[Cho ăn họ]nhận di vật bạc\"(RelicConfig.Arg1)\"，chọn nhiễm 1 lần triệu chứng"
   },
   Event_129211_ChoiceDesc2 = {
     Text = "[Không quan tâm] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: \"(EnchantConfig.Arg1)\" hai lần, Lây Nhiễm \"(Skill.Arg2)\" hai lần"
@@ -2151,7 +2151,7 @@ local Text_Event = readonly({
     Text = "[Phớt lờ tiếng chuông] Nhận đá khắc cao cấp 3 chọn 1 hai lần"
   },
   Event_129220_ChoiceDesc2 = {
-    Text = "[Cầm ống nghe] nhận được di vật vàng「(RelicConfig.Arg1)」，nhiễm「(Skill.Arg2)」"
+    Text = "[Cầm ống nghe] nhận được di vật vàng\"(RelicConfig.Arg1)\"，nhiễm\"(Skill.Arg2)\""
   },
   Event_129220_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -2172,7 +2172,7 @@ local Text_Event = readonly({
     Text = "[rời đi] nhận được 25 dấu đen"
   },
   Event_129221_Desc = {
-    Text = "Máy đánh chữ đột ngột phun ra mực, dấu chấm than trên đó nhiều đến mức chói mắt. \n「Đóa, cô còn ổn không??? Người giữ bí mật đã biến mất, và cô cũng vậy! Xin vui lòng báo tin nếu cô vẫn an toàn! Nếu tiếp tục đợi, chắc chắn tóc của William sẽ rụng sạch"
+    Text = "Máy đánh chữ đột ngột phun ra mực, dấu chấm than trên đó nhiều đến mức chói mắt. \n\"Đóa, cô còn ổn không??? Người giữ bí mật đã biến mất, và cô cũng vậy! Xin vui lòng báo tin nếu cô vẫn an toàn! Nếu tiếp tục đợi, chắc chắn tóc của William sẽ rụng sạch"
   },
   Event_129221_Name = {
     Text = "Giao tiếp khẩn cấp"
@@ -2275,7 +2275,7 @@ local Text_Event = readonly({
     Text = "[Cắt lòng bàn tay] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: \"(EnchantConfig.Arg1)\" hai lần, Lây Nhiễm \"(Skill.Arg2)\" hai lần"
   },
   Event_129234_ChoiceDesc2 = {
-    Text = "[Chấp nhận sự phát triển] nhận được tàn tích bạc「(RelicConfig.Arg1)」，nhiễm「(Skill.Arg2)」"
+    Text = "[Chấp nhận sự phát triển] nhận được tàn tích bạc\"(RelicConfig.Arg1)\"，nhiễm\"(Skill.Arg2)\""
   },
   Event_129234_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 25 dấu đen"
@@ -2485,7 +2485,7 @@ local Text_Event = readonly({
     Text = "[Chọn từ chối]xóa 1 thẻ lệnh，nhận Ấn ký đen Arg1"
   },
   Event_129255_ChoiceDesc2 = {
-    Text = "[Chọn tuân theo]sao chép 1 thẻ lệnh，nhiễm「(Skill.Arg1)」"
+    Text = "[Chọn tuân theo]sao chép 1 thẻ lệnh，nhiễm\"(Skill.Arg1)\""
   },
   Event_129255_ChoiceDesc3 = {
     Text = "[Chọn ôm ấp] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: [(EnchantConfig.Arg1)] hai lần"
@@ -2548,7 +2548,7 @@ local Text_Event = readonly({
     Text = "[Ôn lại quá khứ] Nhận đá khắc cao cấp 3 chọn 1, lặp lại 2 lần"
   },
   Event_129261_ChoiceDesc2 = {
-    Text = "[Dòm ngó tương lai]nhận được vật tạo vàng「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」"
+    Text = "[Dòm ngó tương lai]nhận được vật tạo vàng\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\""
   },
   Event_129261_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -2657,7 +2657,7 @@ local Text_Event = readonly({
     Text = "[đánh bỏ nó] nhận được 50 dấu đen"
   },
   Event_129272_Desc = {
-    Text = "Một tờ giấy vàng ố rơi ra từ chiếc áo choàng của đám tín đồ cầm đèn. \n Trên giấy có rất nhiều văn bản kỳ lạ được viết, có cái giống như ký hiệu hình tượng, có cái thì kỳ quái vươn lên, có cái chữ còn chồng chéo lên nhau, chỉ có một ít chữ có thể nhận ra một cách khó khăn. \n Tiêu đề là《@2 Sự ra đời của Con Thánh》"
+    Text = "Một tờ giấy vàng ố rơi ra từ chiếc áo choàng của đám tín đồ cầm đèn. \n Trên giấy có rất nhiều văn bản kỳ lạ được viết, có cái giống như ký hiệu hình tượng, có cái thì kỳ quái vươn lên, có cái chữ còn chồng chéo lên nhau, chỉ có một ít chữ có thể nhận ra một cách khó khăn. \n Tiêu đề là\"@2 Sự ra đời của Con Thánh\""
   },
   Event_129272_Name = {
     Text = "Lệnh bí mật·dưới"
@@ -2771,7 +2771,7 @@ local Text_Event = readonly({
     Text = "Xương phai màu"
   },
   Event_130337_ChoiceDesc1 = {
-    Text = "[Nhập Tọa]Đặt「Con Rối Dây」vào bộ bài."
+    Text = "[Nhập Tọa]Đặt\"Con Rối Dây\"vào bộ bài."
   },
   Event_130337_Desc = {
     Text = "Khi đôi chân bạn bước lên bậc thềm nhà hát, ánh mắt không thể rời khỏi sân khấu này nữa.\nSợi tơ vận mệnh dẫn dắt vô số câu chuyện luân chuyển nơi đây — bụi trần của quá khứ, ánh sáng và bóng tối của hiện tại, sương mù của tương lai, tất cả đều cuộn trào không ngừng trước sân khấu.\nBạn quên mất mình đến từ đâu, muốn đi về đâu, dấu ấn về\"bản ngã\" tan biến trong bóng tối của bức màn. Lúc này, bạn là khán giả lặng im dưới hàng ghế, cũng là kép hát cháy bỏng trên sân khấu.\nToàn bộ ý nghĩa tồn tại của bạn, sụp đổ thành hai vết khắc: Ngắm nhìn, và Hiến diễn."
@@ -3029,7 +3029,7 @@ local Text_Event = readonly({
   },
   Event_142073_ChoiceDesc1 = {Text = "[đi]"},
   Event_142073_Desc = {
-    Text = "Người phục vụ nhấc bát xúc xắc lên, chỉ vài giây ngắn ngủi, không khí Dường như đều Stasis lại. Khoảnh khắc đáp án được hé lộ, bạn nghe thấy tiếng歡呼 và tiếng than khóc hòa lẫn vào nhau. May mắn đã không Phước lành cho bạn, những viên xúc xắc nằm yên lặng trên bàn đã đưa ra câu trả lời ngược lại với bạn. Bạn lần cuối nhìn quanh một lượt, nhìn những tay cờ bạc điên rồ đó. Đã đến lúc rời đi."
+    Text = "Người phục vụ nhấc bát xúc xắc lên, chỉ vài giây ngắn ngủi, không khí dường như đều ngưng đọng lại. Khoảnh khắc đáp án được hé lộ, bạn nghe thấy tiếng reo hò và tiếng than khóc hòa lẫn vào nhau. May mắn đã không mỉm cười với bạn, những viên xúc xắc nằm yên lặng trên bàn đã đưa ra câu trả lời ngược lại với bạn. Bạn lần cuối nhìn quanh một lượt, nhìn những tay cờ bạc điên rồ đó. Đã đến lúc rời đi."
   },
   Event_142073_Name = {
     Text = "Sòng Bạc Ồn Ào"
@@ -3119,14 +3119,14 @@ local Text_Event = readonly({
   },
   Event_142118_ChoiceDesc2 = {Text = "[đi]"},
   Event_142118_Desc = {
-    Text = "Thương nhân đón lấy vật phẩm Bạn đưa, soi đi soi lại dưới ánh trăng, Đôi Mắt gần như trợn tròn. Bạn chờ rất lâu, anh ta mới nở nụ cười, móc từ trong túi ra một chiếc hộp sắt han gỉ. \"Hãy mở ra xem thử nào, đây là hộp mù thịnh hành nhất hiện nay đấy.\"\nBạn mở nó ra, nhưng Phát hiện Bên trong Chỉ có một ít Dấu Ấn Đen không mấy ưng ý. Thương nhân xoa xoa tay, ánh mắt đầy áy náy tỏ ý có thể thử thêm một lần nữa."
+    Text = "Thương nhân nhận lấy món đồ bạn đưa qua, soi đi ngắm lại dưới ánh trăng, mắt suýt chút nữa lồi cả ra. Bạn đợi một hồi lâu, gã mới nhếch khóe miệng, móc từ trong túi ra một chiếc hộp sắt rỉ sét. \"Tới mở thử xem, đây là hộp mù thịnh hành nhất lúc này đấy.\"\nBạn mở nó ra, nhưng lại phát hiện bên trong chỉ có một vài vệt đen chẳng mấy vừa ý. Thương nhân xoa xoa tay, ánh mắt đầy vẻ áy náy nói rằng bạn có thể thử lại lần nữa."
   },
   Event_142118_Name = {
     Text = "Thương nhân Rách Rưới"
   },
   Event_142119_ChoiceDesc1 = {Text = "[đi]"},
   Event_142119_Desc = {
-    Text = "Thương nhân đón lấy vật phẩm Bạn đưa, soi đi soi lại dưới ánh trăng, Đôi Mắt gần như trợn tròn. Bạn chờ rất lâu, anh ta mới nở nụ cười, móc từ trong túi ra một chiếc hộp sắt han gỉ. \"Hãy mở ra xem thử nào, đây là hộp mù thịnh hành nhất hiện nay đấy.\"\nBạn mở nó ra, Bên trong có một thứ gì đó nằm yên."
+    Text = "Thương nhân nhận lấy món đồ bạn đưa qua, soi đi ngắm lại dưới ánh trăng, mắt suýt chút nữa lồi cả ra. Bạn đợi một hồi lâu, gã mới nhếch khóe miệng, móc từ trong túi ra một chiếc hộp sắt rỉ sét. \"Tới mở thử xem, đây là hộp mù thịnh hành nhất lúc này đấy.\"\nBạn mở nó ra, bên trong có một món đồ nằm ở đó."
   },
   Event_142119_Name = {
     Text = "Thương nhân Rách Rưới"
@@ -3444,7 +3444,7 @@ local Text_Event = readonly({
     Text = "Sự Chìm Đắm Dịu Dàng"
   },
   Event_146267_ChoiceDesc1 = {
-    Text = "[rời đi] nhận được bạc tạo vật [(RelicConfig.Arg1)]"
+    Text = "[rời đi] nhận được sáng tạo \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_146267_Desc = {
     Text = "\"Trả lại cho ta, trả lại cho ta, đó là sức mạnh của ta!\"\nNúi khóc than, núi rên rỉ.\nNúi không thể chịu đựng được, tất cả những gì nó từng có đều bị tước đoạt sạch sành sanh."
@@ -3807,7 +3807,7 @@ local Text_Event = readonly({
     Text = "Phản Xạ Pavlov"
   },
   Event_146312_ChoiceDesc1 = {
-    Text = "[rời đi] bị nhiễm [(Skill.Arg1)], nhận được 50 dấu đen"
+    Text = "[rời đi] nhận được sáng tạo \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_146312_Desc = {
     Text = "\"Đói quá, đói quá.\"\nNúi khóc than, núi rên rỉ.\nNúi không thể chịu đựng được, bụng nó trống rỗng."
@@ -3968,7 +3968,7 @@ local Text_Event = readonly({
     Text = "Kế Trong Kế"
   },
   Event_146330_ChoiceDesc1 = {
-    Text = "[Nhai]Ngẫu nhiên thức tỉnh 1 Thể Hoán Tỉnh, nhiễm「(Skill.Arg1)」"
+    Text = "[Nhai]Ngẫu nhiên thức tỉnh 1 Thể Hoán Tỉnh, nhiễm\"(Skill.Arg1)\""
   },
   Event_146330_ChoiceDesc2 = {
     Text = "[Từ chối]nhận 3 chọn 1 Lời cầu nguyện"
@@ -4007,7 +4007,7 @@ local Text_Event = readonly({
   },
   Event_146335_ChoiceDesc1 = {Text = "[đi]"},
   Event_146335_Desc = {
-    Text = "Nó cúi người về phía bạn, đầu mũi gần chạm trán bạn, đắm chìm trong cảm xúc sâu sắc, như đang ngửi một miếng mật ngọt.\nNhững cảm xúc cuộn trào bất an bị liếm sạch bóng.\nNó kêu lên thỏa mãn rồi lùi lại, trong đáy mắt ánh lên thứ ánh sáng yêu kiều.\nLồng ngực bạn trống rỗng một mảng, nhưng lại kỳ lạ thay… nhẹ nhõm hơn nhiều."
+    Text = "Nó cúi xuống gần bạn, chóp mũi gần như chạm vào trán bạn, nét mặt nó say sưa như đang ngửi một miếng mật ngọt.\nNhững cảm xúc cuộn trào bất an đã bị liếm láp sạch sẽ.\nNó ngâm nga hài lòng rồi lùi lại, đáy mắt dâng lên tia sáng ma mị.\nLồng ngực bạn như trống rỗng một góc, nhưng lại kỳ dị thay… nhẹ nhõm đi rất nhiều."
   },
   Event_146335_Name = {
     Text = "Kẻ Tham Thực"
@@ -4068,7 +4068,7 @@ local Text_Event = readonly({
     Text = "Sự Công Bằng Phi Lý"
   },
   Event_146342_ChoiceDesc1 = {
-    Text = "[rời đi] bị nhiễm [(Skill.Arg1)], nhận được 50 dấu đen"
+    Text = "[rời đi] nhận được sáng tạo \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_146342_Desc = {
     Text = "\"Ta chưa thể chết!\"\nNúi khóc than, núi rên rỉ.\nNúi không thể chịu đựng được, vì lòng tham mà nó đã đánh mất mọi khả năng của ngày mai."
@@ -4091,6 +4091,1291 @@ local Text_Event = readonly({
   },
   Event_148532_Name = {
     Text = "Ảo Ảnh Phía Trên"
+  },
+  Event_151112_ChoiceDesc1 = {
+    Text = "[Chấp nhận]Nhận tạo vật bạc chọn 1 trong 3"
+  },
+  Event_151112_ChoiceDesc2 = {
+    Text = "[Chạy trốn]Nhận tạo vật bạc\"(RelicConfig.Arg1)\"\"(RelicConfig.Arg2)\", nhiễm hai lần\"(Skill.Arg3)\""
+  },
+  Event_151112_Desc = {
+    Text = "Lộp cộp, lộp cộp… gót giày va chạm với sàn gỗ, phát ra tiếng giòn vui tai.\nHai con rối mặc đồng phục học sinh đang nhảy múa trên sân khấu. Bỗng nhiên, chúng dừng bước, quay lại chìa tay về phía ngươi."
+  },
+  Event_151112_Name = {
+    Text = "Vũ Điệu Ba Người"
+  },
+  Event_151113_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151113_Desc = {
+    Text = "Khi bút vừa chạm, bức thư trong thâm cảnh bốc cháy, tro tàn rơi nhẹ xuống lòng bàn tay, \nkhi nhận ra, dường như có điều gì đó đã biến mất cùng với bức thư."
+  },
+  Event_151113_Name = {
+    Text = "Lời tâm sự một chiều"
+  },
+  Event_151114_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151114_Desc = {
+    Text = "Sức mạnh thô bạo không thể phá giải số mệnh, nhưng có lẽ trí tuệ thì có thể?\nNgươi quan sát kỹ tấm lưới này, cố gắng nhìn thấu một vài quỹ đạo của số mệnh từ trong đó…"
+  },
+  Event_151114_Name = {
+    Text = "Lưới Trói Mệnh"
+  },
+  Event_151115_ChoiceDesc1 = {
+    Text = "[Núi Sợ Đói Khát]"
+  },
+  Event_151115_ChoiceDesc2 = {
+    Text = "[Núi Sợ Mất Mát]"
+  },
+  Event_151115_ChoiceDesc3 = {
+    Text = "[Núi Sợ Cái Chết]"
+  },
+  Event_151115_Desc = {
+    Text = "Bạn bước đi trên thân hình của ngọn núi.\nSự rung chuyển của núi đã bộc lộ bí mật của nó.\nLòng tham của núi, quyết định nỗi sợ hãi của núi."
+  },
+  Event_151115_Name = {
+    Text = "Bí Mật Của Núi"
+  },
+  Event_151116_ChoiceDesc1 = {
+    Text = "[Cho chuột ăn] nhận được bạc sáng tạo[(RelicConfig.Arg1)], chọn nhiễm 1 lần triệu chứng"
+  },
+  Event_151116_ChoiceDesc2 = {
+    Text = "[Xua đuổi chuột] chọn 1 thẻ lệnh từ 3 thẻ lệnh để nhận khắc ấn: \"(EnchantConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151116_ChoiceDesc3 = {
+    Text = "[Phớt lờ chuột] nhận được 25 dấu đen"
+  },
+  Event_151116_Desc = {
+    Text = "Mọi thứ trên con tàu này, đều đang luân hồi.\nNhững sinh vật nhỏ bé đáng ghét phủ đầy lông bẩn thỉu sống nhờ trên tàu tự nhiên cũng không thể tránh khỏi số phận này.\nTrong vô số lần luân hồi, chúng ăn tất cả những gì nhìn thấy, nhưng vẫn không thể thỏa mãn.\n \"Đói... quá...\"\nBầy chuột phát ra tiếng kêu the thé bệnh hoạn và chói tai.\nNhững lần luân hồi liên tiếp khiến chúng đói đến không chịu nổi, chúng phải ăn gì đó.\nNgay lập tức, ngay bây giờ!"
+  },
+  Event_151116_Name = {
+    Text = "Bầy chuột đói"
+  },
+  Event_151117_ChoiceDesc1 = {
+    Text = "[ôm đau đớn] nhận được bạc tạo vật \"(RelicConfig.Arg1)\", bị ảnh hưởng bởi \"(Skill.Arg2)\""
+  },
+  Event_151117_ChoiceDesc2 = {
+    Text = "[Từ chối đau đớn] nhận được vật tạo vàng \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\" và \"(Skill.Arg3)\""
+  },
+  Event_151117_ChoiceDesc3 = {
+    Text = "[bỏ qua đau đớn] nhận được 25 dấu đen"
+  },
+  Event_151117_Desc = {
+    Text = "Đau đớn như hòn đá, cắm rễ trong tâm trí. Nỗi đau lan rộng như dây leo, quấn chặt từng centimet thần kinh, làm méo mó ý thức của bạn."
+  },
+  Event_151117_Name = {
+    Text = "Đau đớn thể xác"
+  },
+  Event_151118_ChoiceDesc1 = {
+    Text = "[Người nhận: ∞]Nhiễm\"(Skill.Arg1)\""
+  },
+  Event_151118_ChoiceDesc2 = {
+    Text = "[Người nhận: Bản thân]Xóa 1 thẻ"
+  },
+  Event_151118_ChoiceDesc3 = {
+    Text = "[Người nhận: Giáo viên]Nhận 25 Ấn ký đen"
+  },
+  Event_151118_Desc = {
+    Text = "Ngài đã cho người hành giả thâm cảnh một cơ hội: một cơ hội kết nối với điều không biết. \nVài tờ giấy rách nát, một chiếc máy đánh chữ đang tỏa ra mùi mực, và một người nhận không biết, một chiều. \nÝ chí có thể quyết định thông điệp của bạn sẽ được truyền đi đâu…"
+  },
+  Event_151118_Name = {
+    Text = "Lời tâm sự một chiều"
+  },
+  Event_151119_ChoiceDesc1 = {
+    Text = "[Rời] nhận được vật phẩm bạc \"(RelicConfig.Arg1)\", lây nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151119_Desc = {
+    Text = "\"xảo quyệt... và là một câu trả lời chính xác.\"\nChủ nhân của giọng nói tỏ ra rất hứng thú với câu trả lời, một vật thể màu bạc bị hất lên từ mặt nước.\n \"Hãy nhớ, mọi thứ đều có cái giá của nó.\""
+  },
+  Event_151119_Name = {
+    Text = "Giọng ngoài thế giới"
+  },
+  Event_151120_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151120_Desc = {
+    Text = "Phình to, co lại, chực chờ bùng nổ."
+  },
+  Event_151120_Name = {
+    Text = "Âm thanh của sao và mặt trăng"
+  },
+  Event_151121_ChoiceDesc1 = {
+    Text = "[Thụp xuống xoắn ốc] Nhìn về cuối xoắn ốc"
+  },
+  Event_151121_ChoiceDesc2 = {
+    Text = "[rút lui] nhận được 25 dấu đen"
+  },
+  Event_151121_Desc = {
+    Text = "Cửa sổ bên hông đã không còn nhìn thấy mặt biển. \n Kính phản chiếu khuôn mặt nhợt nhạt của bạn, và trong đồng tử của bạn, \"bạn\" cũng đang nhìn chằm chằm vào cửa sổ bên hông. \n Thực tại và thâm cảnh chồng lên nhau, đan xen, cuối cùng biến dạng thành xoắn ốc đa tầng phức tạp."
+  },
+  Event_151121_Name = {
+    Text = "Vực thẳm xoắn ốc"
+  },
+  Event_151122_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151122_Desc = {
+    Text = "Bạn liên tục vuốt ve những bàn tay bồn chồn, cố gắng làm cho chúng bình tĩnh lại. \n Không lâu sau, thế giới của bạn hoàn toàn yên tĩnh. \n Tình yêu luôn được đền đáp."
+  },
+  Event_151122_Name = {
+    Text = "Đầm lầy Tối"
+  },
+  Event_151123_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151123_Desc = {
+    Text = "\"Nhàm chán.\" Giọng nữ ngáp một cái lười biếng.\n \"Mang theo sức mạnh của ngươi, đến câu lạc bộ tham gia đấu võ đi.\""
+  },
+  Event_151123_Name = {
+    Text = "Khóa Số Mệnh"
+  },
+  Event_151124_ChoiceDesc1 = {
+    Text = "[Rời đi] nhận được 25 dấu đen, bị nhiễm [(Skill.Arg1)]"
+  },
+  Event_151124_Desc = {
+    Text = "\"Các người loài người không còn câu trả lời nào khác sao?\"\nChủ nhân của giọng nói phát ra tiếng gầm thấp đầy bực bội, cả không gian rung động theo. \n \"Tham lam và ngớ ngẩn... Đây chính là lý do tôi chán ghét các người.\""
+  },
+  Event_151124_Name = {
+    Text = "Giọng ngoài thế giới"
+  },
+  Event_151125_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151125_Desc = {
+    Text = "Bạn chìm vào chất lỏng nhầy nhụa. \nDù bạn cố gắng vùng vẫy, nhưng chỉ càng lún sâu hơn. \nBạn không thể thoát khỏi vùng bùn lầy này một mình."
+  },
+  Event_151125_Name = {
+    Text = "Chìm vào hố sâu"
+  },
+  Event_151126_ChoiceDesc1 = {
+    Text = "[Phóng Nhiệm Chỉ Châm] nhận được vật tạo vàng \"(RelicConfig.Arg1)\", lây nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151126_ChoiceDesc2 = {
+    Text = "[ấn giữ con trỏ] nhận được vật tạo vàng \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151126_ChoiceDesc3 = {
+    Text = "[rời đi] nhận được 50 dấu đen"
+  },
+  Event_151126_Desc = {
+    Text = "Kẹp, kẹp, kẹ——\nSố phận kim chỉ từ từ di chuyển, tiếng kim loại va chạm lạnh lùng chuyển động, hướng tới điều mà bạn tuyệt đối không muốn chứng kiến."
+  },
+  Event_151126_Name = {
+    Text = "Ngoài đầu kim"
+  },
+  Event_151127_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151127_Desc = {
+    Text = "Bạn chú ý đến một bàn tay khác biệt. Nó mịn màng, trắng trẻo, từ đầu đến cuối đều thể hiện sự bình tĩnh. \n Quan trọng hơn là — bạn nhận ra, đó chính là bàn tay của bạn. \n Bạn nhẹ nhàng nắm lấy nó. \n Bàn tay đó cũng nắm lấy tay bạn. Bạn cảm thấy cái lạnh thấu xương và hư vô, sau đó đầm lầy biến mất."
+  },
+  Event_151127_Name = {
+    Text = "Đầm lầy Tối"
+  },
+  Event_151128_ChoiceDesc1 = {
+    Text = "[Thảo luận với cô ấy]Xóa 1 lá bài chỉ lệnh, nhận được Arg1 hắc ấn"
+  },
+  Event_151128_ChoiceDesc2 = {
+    Text = "[Im lặng không nói]"
+  },
+  Event_151128_Desc = {
+    Text = "\"Kết cục bi tráng thật chân thực biết bao, nhưng hiện thực của chúng ta đã bi thảm đến vậy, ngay cả trong câu chuyện, chúng ta cũng không thể cho cô ấy một kết cục tốt đẹp sao…\"\nNhà soạn kịch nhắm mắt trầm tư. Cô ấy không hài lòng với kết cục này."
+  },
+  Event_151128_Name = {
+    Text = "Kết cục của vở kịch"
+  },
+  Event_151129_ChoiceDesc1 = {
+    Text = "[rời đi] nhận được sáng tạo \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151129_Desc = {
+    Text = "Máy móc bị tháo dỡ, sự thật bị phơi bày. \nCuộc đời náo nhiệt tan biến không còn dấu vết, để lại cho bạn sự thỏa mãn khi sự thật được sáng tỏ."
+  },
+  Event_151129_Name = {Text = "Bói Bài"},
+  Event_151130_ChoiceDesc1 = {
+    Text = "[Ném vào lửa] xóa 1 thẻ"
+  },
+  Event_151130_ChoiceDesc2 = {
+    Text = "[Thử nghiệm giải mã]Nhận\"(RelicConfig.Arg1)\"，lây nhiễm\"(Skill.Arg2)\""
+  },
+  Event_151130_Desc = {
+    Text = "Ý thức của bạn nổi lên và chìm xuống trong sương mù vô tận, lướt qua vô số hình ảnh tinh thần của người sống và người chết. \n Trong giấc mơ, máy đánh chữ kỳ diệu phun ra một đoạn câu thơ xa lạ. Đó lại là câu chuyện của ai? \n Nó được khắc ấn trên tờ giấy không rõ nguồn gốc, những chữ viết biến dạng như thể được viết bởi một người say tỉnh dậy. \n Bạn bị thúc đẩy bởi một cơn sóng không thể diễn tả trong giấc mơ, cầm lấy tờ giấy đó, mực nhảy múa giữa ánh sáng và bóng tối của lửa."
+  },
+  Event_151130_Name = {
+    Text = "Khải thị của giấc mơ"
+  },
+  Event_151131_ChoiceDesc1 = {
+    Text = "[Nhìn lại] Nhận được vật tạo vàng \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151131_ChoiceDesc2 = {
+    Text = "[Tear Curtain] Chọn 1 trong 3 thẻ lệnh để nhận khắcăng: [(EnchantConfig.Arg1)]"
+  },
+  Event_151131_Desc = {
+    Text = "Màn che mở ra vô số con mắt khổng lồ méo mó. \nẨn sau những con ngươi, một quái vật toát lên cơn đói khát bất thường, đang rục rịch chuẩn bị hành động."
+  },
+  Event_151131_Name = {
+    Text = "Mắt Ma Thuật"
+  },
+  Event_151132_ChoiceDesc1 = {
+    Text = "[Sức mạnh thủ hộ]Nhận Di vật Bạc\"(RelicConfig.Arg1)\""
+  },
+  Event_151132_ChoiceDesc2 = {
+    Text = "[Tự do trốn thoát]Ngẫu nhiên 1 lá bài nhận được khắc ấn:\"(EnchantConfig.Arg1)\""
+  },
+  Event_151132_ChoiceDesc3 = {
+    Text = "[Từ chối trả lời]Nhận 50 Hắc Ấn"
+  },
+  Event_151132_Desc = {
+    Text = "Rượu của Mặt Nạ Nửa Đêm bò vào đầu ngươi, trói buộc ngươi như xiềng xích. Dọc theo sợi xích lạnh lẽo, giọng nói của một phụ nữ trẻ vang vọng trong tâm trí ngươi.\n \"Hãy nói ta nghe, người thân mến. Số mệnh mà ngươi mong muốn, rốt cuộc là gì?\""
+  },
+  Event_151132_Name = {
+    Text = "Khóa Số Mệnh"
+  },
+  Event_151133_ChoiceDesc1 = {
+    Text = "[Tìm lối khác] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: [(EnchantConfig.Arg1)]"
+  },
+  Event_151133_ChoiceDesc2 = {
+    Text = "[Để mặc chúng tồn tại]Ngẫu nhiên 3 thẻ lệnh nhận Lời cầu nguyện:\"(EnchantConfig.Arg1)\"，lây nhiễm\"(Skill.Arg2)\""
+  },
+  Event_151133_Desc = {
+    Text = "\"Để thúc đẩy linh hồn, bạn cần dẫn dắt người chết đến tận cùng.\"\nCùng với lời nói của Dullesain, bạn như có một sự ngộ ra.\nĐó không phải là kiến thức, cũng không phải là ký ức—cái đó giống như một trọng lượng, từ hốc mắt của bạn xâm nhập vào, như một cơn lũ tràn vào não bộ của bạn.\nCảm xúc của bạn dường như không còn thuộc về nơi đây và lúc này, nó lui lại, mở ra một khe hở mà vũ trụ lơ là.\nTất cả những gì bạn có thể cảm nhận, dừng lại ở đó, như đã đi đến tận cùng của một con đường."
+  },
+  Event_151133_Name = {
+    Text = "Đỉnh điểm linh hồn"
+  },
+  Event_151134_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151134_Desc = {
+    Text = "Điều kỳ lạ là, mặc dù đó là ngôn ngữ chưa học, nhưng bạn dường như hiểu được ý nghĩa của nó.\nBài thơ đầy nỗi nhớ nhung về người thân, nỗi nhớ này vượt qua sự sống và cái chết, được truyền đạt trong giấc mơ của bạn.\nBạn mơ hồ nhận ra các ký tự ở cuối bài thơ——\nđó là \"Selene\"."
+  },
+  Event_151134_Name = {
+    Text = "Khải thị của giấc mơ"
+  },
+  Event_151135_ChoiceDesc1 = {
+    Text = "[Ánh sáng chú ý] Chọn 1 trong 3 thẻ lệnh để nhận khắcăng: \"(EnchantConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151135_ChoiceDesc2 = {
+    Text = "[chạm vào ngực] chọn 1 thân thể được đánh thức để thức tỉnh, bị ảnh hưởng bởi [(Skill.Arg1)]"
+  },
+  Event_151135_ChoiceDesc3 = {
+    Text = "[tiếp tục chạy] nhận được 25 dấu đen"
+  },
+  Event_151135_Desc = {
+    Text = "Bạn cảm thấy mơ hồ trong lòng, chỉ có thể chạy hết sức mà không có thời gian để suy nghĩ nhiều. \n Đột nhiên, bạn cảm thấy ngực mình trống rỗng. \n Bạn cúi đầu nhìn xuống, nơi trái tim vốn có xuất hiện một đốm sáng hình chiếc chìa khóa. \n Đốm sáng đó ngày càng rực rỡ, dần dần lan tỏa ra toàn thân bạn. \n Bạn thấy mình biến thành một ngôi sao. \n Bạn bỗng nhận ra, có lẽ đây chính là sứ mệnh mà bạn luôn theo đuổi."
+  },
+  Event_151135_Name = {Text = "Nhìn lén"},
+  Event_151136_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151136_Desc = {
+    Text = "\"Người giữ bí mật, nếu không thể tiếp tục kiên trì, đừng chịu đựng đau khổ một mình.\"\nBạn sẽ không trốn tránh cơn đau, vì chúng là một phần của sức sống phù du.\nBạn sẽ không lẩn tránh bóng tối của đêm, vì bạn không sợ bị tiêu thụ bởi sự tối tăm trong đó."
+  },
+  Event_151136_Name = {
+    Text = "Đau đớn thể xác"
+  },
+  Event_151137_ChoiceDesc1 = {
+    Text = "[rời đi] nhận được sáng tạo \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151137_Desc = {
+    Text = "\"Trả lại cho ta, trả lại cho ta, đó là sức mạnh của ta!\"\nNúi khóc than, núi rên rỉ.\nNúi không thể chịu đựng được, tất cả những gì nó từng có đều bị tước đoạt sạch sành sanh."
+  },
+  Event_151137_Name = {
+    Text = "Bí Mật Của Núi"
+  },
+  Event_151138_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151138_Desc = {
+    Text = "\"Nhát gan.\" Giọng nữ không hề che giấu sự chế giễu trong tiếng cười của cô ta.\n \"Đi đi, đi càng xa càng tốt.\""
+  },
+  Event_151138_Name = {
+    Text = "Khóa Số Mệnh"
+  },
+  Event_151139_ChoiceDesc1 = {
+    Text = "[Ngẩng đầu] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: \"(EnchantConfig.Arg1)\", lây nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151139_ChoiceDesc2 = {
+    Text = "[rời đi] nhận được 25 dấu đen"
+  },
+  Event_151139_Desc = {
+    Text = "Tiếng ồn ào tạm thời biến mất. Đám đông trên phố chìm vào im lặng, ngẩng đầu nhìn lên bầu trời."
+  },
+  Event_151139_Name = {
+    Text = "Ngước Nhìn"
+  },
+  Event_151140_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151140_Desc = {
+    Text = "Sự tò mò thúc đẩy bạn, đưa tầm nhìn vào hồ hiện ảnh. \nNhững hình ảnh ngâm trong dung dịch thuốc đỏ thẫm, và kẻ tội đồ đầy vết bẩn đen sì kia, bỗng nhiên có khuôn mặt giống hệt bạn."
+  },
+  Event_151140_Name = {
+    Text = "Quên lãng"
+  },
+  Event_151141_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151141_Desc = {
+    Text = "Có lẽ những gì nàng nói không sai, đó chính là ngươi, là suy nghĩ kín đáo và bẩn thỉu nhất trong sâu thẳm nội tâm ngươi.\nAi cũng ích kỷ, ngươi chưa bao giờ cao thượng như người khác nghĩ.\nNgươi nếm trải nỗi đau đớn đê hèn ấy. Ngươi biết quá khứ đã qua, và sự cứu chuộc của ngươi đang ở phía trước."
+  },
+  Event_151141_Name = {
+    Text = "Khổ Đau Lan Tràn"
+  },
+  Event_151142_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151142_Desc = {
+    Text = "Gặp gỡ, rời đi, đi ngang qua nhau."
+  },
+  Event_151142_Name = {
+    Text = "Âm thanh của sao và mặt trăng"
+  },
+  Event_151143_ChoiceDesc1 = {
+    Text = "[Lắng nghe mặt trăng] nhiễm [(Skill.Arg1)]"
+  },
+  Event_151143_ChoiceDesc2 = {
+    Text = "[Lắng nghe sao lùn] nhiễm [(Skill.Arg1)]"
+  },
+  Event_151143_ChoiceDesc3 = {
+    Text = "[Lắng nghe sao băng] mất 25 dấu đen"
+  },
+  Event_151143_Desc = {
+    Text = "Nồng nhiệt, sáng lạn, không bao giờ kết thúc."
+  },
+  Event_151143_Name = {
+    Text = "Âm thanh của sao và mặt trăng"
+  },
+  Event_151144_ChoiceDesc1 = {
+    Text = "[tiếp tục rơi] bị nhiễm [(Skill.Arg1)], có tiếp tục không"
+  },
+  Event_151144_ChoiceDesc2 = {
+    Text = "[rút lui] nhận được 25 dấu đen"
+  },
+  Event_151144_Desc = {
+    Text = "\"bạn\" mời gọi bạn. \nTrong lòng xoắn ốc, \"bạn\" từ quá khứ và tương lai gửi tặng bạn những \"món quà\" từ các chiều không gian khác nhau."
+  },
+  Event_151144_Name = {
+    Text = "Vực thẳm xoắn ốc"
+  },
+  Event_151145_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151145_Desc = {
+    Text = "Bạn bao bọc ý thức của mình lại, từ đó ngăn chặn được sự cám dỗ không biết. \nBạn mất tích ở tận cùng của linh hồn, chỉ nhìn thấy chính mình. \nQuả nhiên, là người sống, bạn không thể có được khả năng của xác sống."
+  },
+  Event_151145_Name = {
+    Text = "Đỉnh điểm linh hồn"
+  },
+  Event_151146_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151146_Desc = {
+    Text = "Giấy thư tan biến trong khoảnh khắc ở thâm cảnh, bạn nghe thấy sự quan tâm ấm áp nhưng đầy mệt mỏi. \n \"Trong tình huống này mà còn nghĩ đến tôi, đó là vinh dự của tôi với tư cách là một người thầy. \nTuy nhiên, lần cuối cùng tôi bước vào thâm cảnh... đã quá xa xưa. Giờ đây, tôi chỉ có thể hỗ trợ bạn đến vậy thôi...\""
+  },
+  Event_151146_Name = {
+    Text = "Lời tâm sự một chiều"
+  },
+  Event_151147_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151147_Desc = {
+    Text = "\"Thật tiếc, sự cẩn trọng của bạn đã khiến bạn bỏ lỡ cơ hội duy nhất để biết sự thật.\"\nNó thở dài, âm thầm tan ra."
+  },
+  Event_151147_Name = {
+    Text = "Ký ức sâu sắc"
+  },
+  Event_151148_ChoiceDesc1 = {
+    Text = "[là gương nghi lễ Memphis]"
+  },
+  Event_151148_ChoiceDesc2 = {
+    Text = "[là la bàn định hướng]"
+  },
+  Event_151148_ChoiceDesc3 = {
+    Text = "[Tôi không làm rơi đồ]"
+  },
+  Event_151148_Desc = {
+    Text = "\"Người tiên phong vượt qua các chiều.\"\n\nTiếng nói già nua vang lên bên tai, như đến từ thời cổ đại, như đã đi qua muôn đời.\n\nTrong sự căng thẳng tột độ, bạn nghe thấy tiếng nói ấy hỏi một câu quen thuộc.\n\n \"Cái tròn tròn mà bạn làm rơi, thứ có thể giúp bạn rút bài khi bắt đầu lượt là gì vậy?\""
+  },
+  Event_151148_Name = {
+    Text = "Giọng ngoài thế giới"
+  },
+  Event_151149_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151149_Desc = {
+    Text = "Ngươi nhìn quanh những ánh mắt ấy, vẫy tay chào chúng.\nChẳng bao lâu nữa, ngươi sẽ ban tặng cho chúng cao trào của câu chuyện."
+  },
+  Event_151149_Name = {
+    Text = "Khán Giả"
+  },
+  Event_151150_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151150_Desc = {
+    Text = "Ngươi quay lưng lại, cố quên đi những đôi mắt phía sau. Nhưng ngươi phát hiện cơ thể mình dường như không thể điều khiển như bình thường.\nNgươi biết, những ánh mắt dõi theo ấy, ngươi mãi mãi không thể trốn thoát."
+  },
+  Event_151150_Name = {
+    Text = "Khán Giả"
+  },
+  Event_151151_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151151_Desc = {
+    Text = "Màn sáng bạc lướt qua trước mắt, một cơn gió ngột ngạt cuốn đi tất cả âm thanh."
+  },
+  Event_151151_Name = {
+    Text = "Niệm Vô Vọng"
+  },
+  Event_151152_ChoiceDesc1 = {
+    Text = "[Cắt đứt dây thừng]làm nhiễm\"(Skill.Arg1)\"，nhận di vật bị nguyền rủa\"(RelicConfig.Arg2)\""
+  },
+  Event_151152_ChoiceDesc2 = {
+    Text = "[Cởi trói cho hắn]nhiễm hai lần\"(Skill.Arg1)\"，nhận di vật bạc\"(RelicConfig.Arg2)\"và\"(RelicConfig.Arg3)\""
+  },
+  Event_151152_ChoiceDesc3 = {
+    Text = "[Giúp hắn giải thoát]nhận di vật bạc\"(RelicConfig.Arg1)\""
+  },
+  Event_151152_Desc = {
+    Text = "\"Có người nói, dục vọng vô tận là động lực thúc đẩy con người tiến về phía trước.\"\n \"Nhưng khi dục vọng ấy mạnh mẽ đến mức không thể phớt lờ, không thể chặt đứt, ta chỉ cảm thấy dục vọng từ chính bản thân đã hóa thành lồng giam giữ ta.\"\nTừ bóng tối vọng ra giọng nói yếu ớt, bạn không thấy được gương mặt đối phương, chỉ thấy đôi tay bị trói buộc.\n \"Những dục vọng này lấy nỗi sợ hãi, sự hèn nhát, hy vọng, đau khổ của ta làm thức ăn, rồi ngược lại gia tăng dục vọng của ta.\"\nGiọng nói yếu ớt ấy, phát ra lời cầu xin cuối cùng.\n \"Ta nguyện dâng hiến tất cả! Người tốt bụng ơi, hãy cứu ta... hoặc ban cho ta sự giải thoát...\""
+  },
+  Event_151152_Name = {
+    Text = "Dục vọng trói buộc"
+  },
+  Event_151153_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151153_Desc = {
+    Text = "Trong khoảnh khắc, giấy thư tan biến tại thâm cảnh, bạn nghe thấy một tiếng thở dài lạnh lùng. \n \"Giá mà khi thi không đạt điểm, bạn cũng chủ động cầu cứu sự giúp đỡ như vậy thì tốt biết bao.\""
+  },
+  Event_151153_Name = {
+    Text = "Lời tâm sự một chiều"
+  },
+  Event_151154_ChoiceDesc1 = {
+    Text = "[Theo nỗi buồn ra đi] sao chép thẻ bài, nếu sao chép thẻ triệu chứng, nhận được 75 dấu đen"
+  },
+  Event_151154_ChoiceDesc2 = {
+    Text = "[Ra đi cùng cơn giận dữ] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: [(EnchantConfig.Arg1)]"
+  },
+  Event_151154_Desc = {
+    Text = "Dung dịch phun ra từ con ngươi, lạnh buốt và mạnh mẽ cuốn đi một phần linh hồn."
+  },
+  Event_151154_Name = {
+    Text = "Nước mắt của Bờ Biển Bóng Ma"
+  },
+  Event_151155_ChoiceDesc1 = {
+    Text = "[Người nhận: Phòng giáo vụ]Nhận di vật bạc\"(RelicConfig.Arg1)\""
+  },
+  Event_151155_ChoiceDesc2 = {
+    Text = "[Người nhận: Đối tác]Nhận di vật bạc\"(RelicConfig.Arg1)\""
+  },
+  Event_151155_Desc = {
+    Text = "Ngay khi viết xuống tên người nhận, giấy viết thư bốc lên làn khói dày đặc. Một bàn tay vô hình xuyên qua không gian, mạnh mẽ giật lấy tờ giấy viết thư từ tay bạn—\n kèm theo một âm thanh giống như tiếng nhai, cơ thể bạn bỗng trở nên nặng nề. \n Nhưng di vật trong tay lại cho bạn biết, chuyến đi này cũng không phải hoàn toàn không có thu hoạch."
+  },
+  Event_151155_Name = {
+    Text = "Lời tâm sự một chiều"
+  },
+  Event_151156_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151156_Desc = {
+    Text = "Vào khoảnh khắc đối phương phát động tấn công, bạn lập tức phản công. \n Bạn thông minh phân biệt được bộ mặt thật của họ, đó chính là một bầy quái vật trưng ra nanh sắc. \n Bạn đã may mắn giành chiến thắng. \n Bây giờ hãy cố gắng chạy trốn, tuyệt đối đừng để họ bắt được."
+  },
+  Event_151156_Name = {
+    Text = "Chìm vào hố sâu"
+  },
+  Event_151157_ChoiceDesc1 = {
+    Text = "[rời đi] nhận được sáng tạo \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151157_Desc = {
+    Text = "\"Đói quá, đói quá.\"\nNúi khóc than, núi rên rỉ.\nNúi không thể chịu đựng được, bụng nó trống rỗng."
+  },
+  Event_151157_Name = {
+    Text = "Bí Mật Của Núi"
+  },
+  Event_151158_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151158_Desc = {
+    Text = "Ngươi cố gắng đến gần nó, chăm chú lắng nghe.\nCon bướm vỗ cánh, rời khỏi lòng bàn tay ngươi.\nNgươi chẳng nghe thấy gì cả."
+  },
+  Event_151158_Name = {
+    Text = "Giấc nghỉ của bướm"
+  },
+  Event_151159_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151159_Desc = {
+    Text = "Ngụy biện không bao giờ có thể lay động ngươi, ngươi biết rõ mình đang bước trên con đường nào, biết đích đến của mình ở đâu.\nGai góc tan biến trong cơ thể ngươi. Ngươi bước lên con đường, như mọi ngày."
+  },
+  Event_151159_Name = {
+    Text = "Khổ Đau Lan Tràn"
+  },
+  Event_151160_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151160_Desc = {
+    Text = "Ngươi chỉnh tư thế, đứng trước máy ảnh. Nghiêm chỉnh, tò mò, nhập tâm, như một khán giả thực thụ.\nỤc——\nMáy ảnh bấm nút chụp, chất nhầy đen bùng nổ từ thân máy, bắn tung tóe khắp sân khấu.\nGiữa xác máy ảnh, cuộn phim trống không."
+  },
+  Event_151160_Name = {
+    Text = "Bức ảnh lưu niệm từ khán đài"
+  },
+  Event_151161_ChoiceDesc1 = {
+    Text = "[bổ sung] xóa một thẻ lệnh, nhận được sáng tạo:[(RelicConfig.Arg1)]"
+  },
+  Event_151161_ChoiceDesc2 = {
+    Text = "[Vuốt ve] xóa một thẻ tấn công/phòng thủ, nhận khắcăng: [(EnchantConfig.Arg1)]"
+  },
+  Event_151161_ChoiceDesc3 = {
+    Text = "[sự ghét] nhận được 25 dấu đen"
+  },
+  Event_151161_Desc = {
+    Text = "\"Bạn có thích thân thể tàn tật của tôi không? Nếu được, bạn có thể giúp tôi ghép lại thân thể không?\"\nChỉ còn nửa thân trên, đôi môi của tượng thạch cao khẽ động, giọng nói yếu ớt như làn lụa mỏng chạm vào tai, từ đôi môi lẽ ra cứng ngắt và lạnh lẽo của cô ấy tuôn trào."
+  },
+  Event_151161_Name = {
+    Text = "Lắp ráp tàn dư"
+  },
+  Event_151162_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151162_Desc = {
+    Text = "Bạn đọc những trang giấy loang lổ và rách nát, những câu từ đứt đoạn tuôn ra từ miệng bạn, \"Tiên tổ\", \"Thánh tử\", \"Cái chết vĩnh cửu\", \"Ký ức dài lâu\", các danh từ này ào ạt xâm chiếm tâm trí, kích thích những dây thần kinh đã trở nên nhạy cảm và yếu đuối vì ác mộng."
+  },
+  Event_151162_Name = {
+    Text = "Mật lệnh·Thượng"
+  },
+  Event_151163_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151163_Desc = {
+    Text = "Không khí trong phế nang dần biến mất, bạn thử thở dưới nước.\nHành vi ngốc nghếch làm sao, nhưng bạn đã thành công.\nPhế nang của bạn lại căng tràn, bạn có thể hít thở sảng khoái.\nNhưng thứ mà bạn không ngừng hít vào rốt cuộc là gì?"
+  },
+  Event_151163_Name = {
+    Text = "Chìm vào hố sâu"
+  },
+  Event_151164_ChoiceDesc1 = {
+    Text = "[tránh ánh mắt] ngẫu nhiên thức tỉnh 1 thân thể được đánh thức"
+  },
+  Event_151164_ChoiceDesc2 = {
+    Text = "[Trực diện ánh mắt] Chọn 1 thân thể được đánh thức và giảm 2 điểm tiêu thụ sức tính toán của thẻ thức tỉnh. Nhiễm [(Skill.Arg1)]"
+  },
+  Event_151164_ChoiceDesc3 = {
+    Text = "[rời đi] nhận được 50 dấu đen"
+  },
+  Event_151164_Desc = {
+    Text = "Khi bước lên sân khấu, ngươi nghe thấy tiếng xì xào. Ngươi quay đầu lại, mười nghìn đôi mắt khán giả lơ lửng xung quanh sân khấu, đang dõi nhìn ngươi.\nĐến đi! Chúng nói. Vở kịch tuyệt vời, chẳng lẽ dừng lại ở đây sao?\nNhảy đi! Chúng nói. Hãy mang đến cao trào của vũ khúc này cho chúng ta!"
+  },
+  Event_151164_Name = {
+    Text = "Khán Giả"
+  },
+  Event_151165_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151165_Desc = {
+    Text = "Tròng mắt nhợt nhạt trên cơ thể tàn khuyết kia chậm rãi đảo quanh, chăm chú nhìn theo bóng lưng rời đi của bạn, nở một nụ cười ảm đạm."
+  },
+  Event_151165_Name = {
+    Text = "Lắp ráp tàn dư"
+  },
+  Event_151166_ChoiceDesc1 = {
+    Text = "[Nhặt bức ảnh] Loại bỏ tối đa 3 thẻ triệu chứng"
+  },
+  Event_151166_ChoiceDesc2 = {
+    Text = "[Quan sát nó] có thể nhận được 25 dấu đen"
+  },
+  Event_151166_Desc = {
+    Text = "\"Vì vậy, bạn đã ghi lại tất cả mọi thứ một cách chính xác.\"\n \"Đúng vậy, cuộn phim chính là sự thật.\"\n Cuộc trò chuyện đột ngột dừng lại, vô số ánh mắt vô hình đồng loạt hướng về phía bạn, dường như đang chờ đợi phán quyết cuối cùng của bạn."
+  },
+  Event_151166_Name = {
+    Text = "Quên lãng"
+  },
+  Event_151167_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151167_Desc = {
+    Text = "Một ký ức vượt quá nhận thức được cấy vào não bạn, trực tiếp đánh bại lý trí của bạn. \n Trong những hình ảnh như đang tua nhanh, bạn chỉ nhớ một cảnh: ngôi đền hình tam giác \n đó là thành tựu vĩ đại mà @2Insectoid xây dựng vì sự ngu ngốc vĩ đại của @4."
+  },
+  Event_151167_Name = {
+    Text = "Ký ức sâu sắc"
+  },
+  Event_151168_ChoiceDesc1 = {
+    Text = "[Đọc] Chọn 1 thẻ lệnh từ 3 thẻ để nhận khắc ấn: [(EnchantConfig.Arg1)]"
+  },
+  Event_151168_ChoiceDesc2 = {
+    Text = "[Thu nhập vali xách tay] nhiễm \"(Skill.Arg1)\", nhận được tạo vật: \"(RelicConfig.Arg2)\""
+  },
+  Event_151168_Desc = {
+    Text = "Một tờ giấy vàng ố rơi ra từ chiếc áo choàng của đám tín đồ cầm đèn. \n Trên giấy có rất nhiều văn bản kỳ lạ được viết bằng những hình thù đặc biệt, có cái giống như ký hiệu hình tượng, có cái thì kỳ quái vươn lên, có cái chữ còn chồng chéo lên nhau, chỉ có một ít chữ có thể nhận ra một cách khó khăn."
+  },
+  Event_151168_Name = {
+    Text = "Mật lệnh·Thượng"
+  },
+  Event_151169_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151169_Desc = {
+    Text = "Đó là một bức điện báo gửi đến Uyên Ngục.\n \"Đừng vội vàng, những đứa con của ta. Cánh cửa ngục tù sắp mở ra, tự do của các ngươi sắp đến rồi.\""
+  },
+  Event_151169_Name = {
+    Text = "Điện báo chiều không gian"
+  },
+  Event_151170_ChoiceDesc1 = {
+    Text = "[tiếp tục rơi] bị nhiễm [(Skill.Arg1)], có tiếp tục không"
+  },
+  Event_151170_ChoiceDesc2 = {
+    Text = "[rút lui] nhận được 25 dấu đen"
+  },
+  Event_151170_Desc = {
+    Text = "\"bạn\" mời gọi bạn. \nTrong lòng xoắn ốc, \"bạn\" từ quá khứ và tương lai gửi tặng bạn những \"món quà\" từ các chiều không gian khác nhau."
+  },
+  Event_151170_Name = {
+    Text = "Vực thẳm xoắn ốc"
+  },
+  Event_151171_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151171_Desc = {
+    Text = "\"Thì ra là vậy, ta hiểu rồi, chị…\"\n\"Nhà soạn kịch từ trước đến nay không thể viết lại kết cục của nhân vật. Số phận bi thảm ấy đã được định sẵn từ lâu, dù là chị, cũng chưa bao giờ có thể thay đổi…\"\nTiếng nấc nghẹn buồn bã biến mất. Máy đánh chữ của nhà soạn kịch hóa thành từng con bướm, tan vào nhà hát số phận trống vắng, không còn thấy dấu vết."
+  },
+  Event_151171_Name = {
+    Text = "Kết cục của vở kịch"
+  },
+  Event_151172_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151172_Desc = {
+    Text = "Bạn toàn tâm toàn ý xé rách màn che. \n Con mắt khổng lồ dưới tay bạn biến thành một mảnh vải rách mất đi chiều sâu."
+  },
+  Event_151172_Name = {
+    Text = "Mắt Ma Thuật"
+  },
+  Event_151173_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151173_Desc = {
+    Text = "\"Người không có nghi vấn gì về số mệnh, thì làm sao mong đợi câu trả lời từ số mệnh đây?\""
+  },
+  Event_151173_Name = {
+    Text = "Khóa Số Mệnh"
+  },
+  Event_151174_ChoiceDesc1 = {
+    Text = "[bỏ qua nó] nhận được chọn 1 trong 3 khắcăng"
+  },
+  Event_151174_ChoiceDesc2 = {
+    Text = "[Chạm vào nó] 1 thẻ lệnh ngẫu nhiên nhận Khắc ấn: \"(EnchantConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151174_Desc = {
+    Text = "Một thứ kỳ lạ giống như bào tử đã thu hút sự chú ý của bạn.\nNó giống như một con sứa mỏng manh được tạo thành từ máu thịt, cũng giống như sợi thần kinh lưu trữ tín hiệu trong sâu thẳm của não.\n\"Hãy đến chạm vào tôi.\" Nó không tiếng động cám dỗ bạn, \"Tôi sẽ, cho bạn thấy một ký ức tàn nhẫn.\""
+  },
+  Event_151174_Name = {
+    Text = "Ký ức sâu sắc"
+  },
+  Event_151175_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151175_Desc = {
+    Text = "Bạn nhìn vào đôi tay của mình, toàn thân mình, trong lòng tràn đầy hy vọng và quyết tâm. \n Nếu tất cả những điều này đều là sắp đặt của số phận, bạn đã sẵn sàng đối mặt với mọi thứ. \n Nếu trong khoảnh khắc cuối cùng có thật một cánh cửa dẫn đến thiên đường hoặc địa ngục, thì chính bạn sẽ mở cánh cửa đó cho thế giới."
+  },
+  Event_151175_Name = {Text = "Nhìn lén"},
+  Event_151176_ChoiceDesc1 = {
+    Text = "[Quan sát và chờ đợi] cố gắng sống sót"
+  },
+  Event_151176_ChoiceDesc2 = {
+    Text = "[Vung vũ khí] thử thoát"
+  },
+  Event_151176_ChoiceDesc3 = {
+    Text = "[nắm chặt một tay] nhận được 25 dấu đen"
+  },
+  Event_151176_Desc = {
+    Text = "Mặt đất dưới chân bạn đột nhiên xuất hiện một vùng đầm lầy đen, vô số bàn tay từ trong đó trồi lên. \n Chúng có đủ loại màu da, chất liệu và kết cấu, màu xanh công công, có vảy, có mắt, như thể đến từ vô số chiều không gian và đang cố gắng kéo người xui xẻo tiếp theo vào gia đình lớn của chúng. \n Bạn quyết định——"
+  },
+  Event_151176_Name = {
+    Text = "Đầm lầy Tối"
+  },
+  Event_151177_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151177_Desc = {
+    Text = "Mọi thứ diễn ra như thường lệ, sự hủy diệt đến đúng hẹn, trong đống tro tàn chưa cháy hết chôn vùi những vật quý giá, tỏa sáng rực rỡ trong bóng tối."
+  },
+  Event_151177_Name = {
+    Text = "Ngoài đầu kim"
+  },
+  Event_151178_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151178_Desc = {
+    Text = "Diễn viên vô danh, vũ điệu nguy hiểm. Đúng vậy, chạy trốn luôn là lựa chọn an toàn nhất.\nNgươi quay người chạy, vén tấm màn nhà hát, rồi, ngươi đứng trên sân khấu. Con rối nắm lấy tay ngươi, nhảy lên điệu múa hoan hỉ.\nSân khấu vận mệnh, chưa bao giờ có sự lựa chọn."
+  },
+  Event_151178_Name = {
+    Text = "Vũ Điệu Ba Người"
+  },
+  Event_151179_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151179_Desc = {
+    Text = "Máy móc bị tháo dỡ, sự thật bị phơi bày. \nCuộc đời náo nhiệt tan biến không còn dấu vết, để lại cho bạn sự thỏa mãn khi sự thật được sáng tỏ."
+  },
+  Event_151179_Name = {
+    Text = "Ô Di Vật"
+  },
+  Event_151180_ChoiceDesc1 = {
+    Text = "[Chụp ảnh]Chọn 1 trong 3 lá bài chỉ lệnh để nhận khắc ấn: \"(EnchantConfig.Arg1)\""
+  },
+  Event_151180_Desc = {
+    Text = "Đối diện ống kính, ngươi có chút hoang mang. Có lẽ tư thế này chụp sẽ đẹp hơn? Hay là tư thế kia?\nNgươi vẫn đang do dự, nhưng ngươi nhận ra, máy ảnh đã rất mất kiên nhẫn rồi."
+  },
+  Event_151180_Name = {
+    Text = "Bức ảnh lưu niệm từ khán đài"
+  },
+  Event_151181_ChoiceDesc1 = {
+    Text = "[Kháng cự tà niệm] nhận được bạc tạo vật \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151181_ChoiceDesc2 = {
+    Text = "[ôm lấy niệm ác] nhận được sáng tạo bạc \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151181_ChoiceDesc3 = {
+    Text = "[Rời đi tỉnh táo] nhận được 25 dấu đen"
+  },
+  Event_151181_Desc = {
+    Text = "Ác niệm trở thành lưỡi dao sắc, lại như những chiếc răng nhọn. \n Chúng cắn xé lý trí đang dần yếu đi trong thâm cảnh, tiêu thụ ý chí còn sót lại, giống như những hành vi ác độc mà thực tại đã áp đặt lên bạn vậy…"
+  },
+  Event_151181_Name = {
+    Text = "Niệm Vô Vọng"
+  },
+  Event_151182_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151182_Desc = {
+    Text = "Vặn vẹo, trườn, bò… bạn dùng mọi cách để thoát khỏi những cánh tay khó chịu này. \nCuối cùng, bạn đã thoát ra ngoài, nhưng phải trả giá bằng một bộ đồng phục mới tinh, hai chiếc xương sườn và hàng trăm sợi tóc."
+  },
+  Event_151182_Name = {
+    Text = "Đầm lầy Tối"
+  },
+  Event_151183_ChoiceDesc1 = {
+    Text = "[Vùng vẫy]Lấy ngẫu nhiên 3 lá bài chỉ lệnh từ bộ bài, chọn 1 lá để xóa, nhận 75 Hắc Ấn"
+  },
+  Event_151183_ChoiceDesc2 = {
+    Text = "[Suy ngẫm]Lấy ngẫu nhiên 3 lá bài chỉ lệnh từ bộ bài, chọn 1 lá để thêm bản sao gốc vào bộ bài, nhận 25 Hắc Ấn"
+  },
+  Event_151183_ChoiceDesc3 = {
+    Text = "[Nghỉ ngơi]Nhận 50 Hắc Ấn"
+  },
+  Event_151183_Desc = {
+    Text = "Một cảm giác quen thuộc ập đến, khác biệt là cảm giác dính nhớp đó, bản năng bất lực kháng cự đó, lần này mãnh liệt hơn, chí mạng hơn.\nBướm đêm rơi vào mạng nhện, và ngươi cũng đã bước lên sân khấu."
+  },
+  Event_151183_Name = {
+    Text = "Lưới Trói Mệnh"
+  },
+  Event_151184_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151184_Desc = {
+    Text = "Bạn hoảng hốt, phát ra tiếng la thét chói tai. \nDường như bị giọng nói của bạn thu hút, bàn tay vốn đang lo lắng bất an của nó do dự một chút. \nBạn nắm lấy cơ hội này và lập tức chạy trốn."
+  },
+  Event_151184_Name = {
+    Text = "Đầm lầy Tối"
+  },
+  Event_151185_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151185_Desc = {
+    Text = "Bạn để linh hồn ra đi.\nTại ranh giới của \"bản thể\", bạn như nghe thấy tiếng thì thầm của những người đã khuất.\nNhưng khi bạn lắng nghe kỹ, mọi thứ đều biến mất."
+  },
+  Event_151185_Name = {
+    Text = "Đỉnh điểm linh hồn"
+  },
+  Event_151186_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151186_Desc = {
+    Text = "Bạn chú ý đến một bàn tay khác biệt. Nó mịn màng, trắng trẻo, từ đầu đến cuối đều thể hiện sự bình tĩnh. \n Quan trọng hơn là — bạn nhận ra, đó chính là bàn tay của bạn. \n Bạn quyết định ngay lập tức, mạnh mẽ bẻ gãy nó. \n Tiếng thét chói tai vang lên bên tai, và đầm lầy cuối cùng cũng biến mất."
+  },
+  Event_151186_Name = {
+    Text = "Đầm lầy Tối"
+  },
+  Event_151187_ChoiceDesc1 = {
+    Text = "[Cảm nhận]Chọn 1 tạo vật biến đổi thành tạo vật hoàng kim\"(RelicConfig.Arg1)\""
+  },
+  Event_151187_ChoiceDesc2 = {
+    Text = "[Ánh nhìn] Nhận được vật phẩm bạc \"(RelicConfig.Arg1)\" và bị nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151187_ChoiceDesc3 = {
+    Text = "[bỏ qua] nhận được 25 dấu đen"
+  },
+  Event_151187_Desc = {
+    Text = "Trên đường phố Cassalim, ánh sáng rực rỡ từ một cửa hàng pha lê đã thu hút ngươi. Ngươi đến trước cửa tiệm, nhặt lên một viên pha lê hình lõi bạc."
+  },
+  Event_151187_Name = {
+    Text = "Bí Mật Của Pha Lê"
+  },
+  Event_151188_ChoiceDesc1 = {
+    Text = "[Xua đuổi] 1 thẻ lệnh ngẫu nhiên nhận Khắc ấn: \"(EnchantConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151188_ChoiceDesc2 = {
+    Text = "[Lắng nghe]Chọn 1 trong 3 lá bài chỉ lệnh để nhận khắc ấn:\"(EnchantConfig.Arg1)\""
+  },
+  Event_151188_ChoiceDesc3 = {
+    Text = "[rời đi] nhận được 25 dấu đen"
+  },
+  Event_151188_Desc = {
+    Text = "Một con bướm nhẹ nhàng đậu trên tay ngươi. Hoa văn tuyệt đẹp như đôi mắt, lặng lẽ nhìn ngươi.\nCó lẽ, nó muốn nói với ngươi điều gì đó?"
+  },
+  Event_151188_Name = {
+    Text = "Giấc nghỉ của bướm"
+  },
+  Event_151189_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151189_Desc = {
+    Text = "\"Đừng ngẩng đầu. Rời khỏi đây.\"\nNgươi nghe thấy tiếng nói của vận mệnh. Ngươi vô cùng khao khát nhìn lên bầu trời, nhưng ngươi biết, nàng nói đúng."
+  },
+  Event_151189_Name = {
+    Text = "Ngước Nhìn"
+  },
+  Event_151190_ChoiceDesc1 = {
+    Text = "[rời đi] nhận được sáng tạo \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151190_Desc = {
+    Text = "Sự tò mò thúc đẩy bạn, đưa tầm nhìn vào hồ hiện ảnh. \nNhững hình ảnh ngâm trong dung dịch thuốc đỏ thẫm, và kẻ tội đồ đầy vết bẩn đen sì kia, bỗng nhiên có khuôn mặt giống hệt bạn."
+  },
+  Event_151190_Name = {Text = "Bói Bài"},
+  Event_151191_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151191_Desc = {
+    Text = "Ngươi không bao giờ chấp nhận số mệnh. Ngươi không bao giờ chấp nhận giam cầm.\nNgươi ra sức vùng vẫy, sau khi hiến tế một phần chi thể của bướm đêm, cuối cùng ngươi cũng thoát được…"
+  },
+  Event_151191_Name = {
+    Text = "Lưới Trói Mệnh"
+  },
+  Event_151192_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151192_Desc = {
+    Text = "\"Ngươi tưởng ta chưa từng thử cắt đứt chúng sao?Không, khi ngươi chống lại dục vọng, chúng chỉ trở nên mãnh liệt hơn mà thôi！\"\nCảm nhận những sợi dây hóa thân từ dục vọng ngày càng siết chặt, thậm chí cứa sâu vào da thịt, giọng nói ấy phát ra tiếng gào tuyệt vọng.\n \"Ta mãi mãi không thoát khỏi chúng được... mãi mãi！\""
+  },
+  Event_151192_Name = {
+    Text = "Dục vọng trói buộc"
+  },
+  Event_151193_ChoiceDesc1 = {
+    Text = "[Lắng nghe Mặt Trời] nhận được sáng tạo [(RelicConfig.Arg1)]"
+  },
+  Event_151193_ChoiceDesc2 = {
+    Text = "[rời đi] nhận được 25 dấu đen"
+  },
+  Event_151193_Desc = {
+    Text = "Trong sự giao thoa giữa thực tại và ảo tưởng, các thiên thể quay quanh theo quỹ đạo đã định mãi mãi. \nVô số lần lướt qua nhau, tạo ra những bản nhạc kỳ quái và xảo trá…"
+  },
+  Event_151193_Name = {
+    Text = "Âm thanh của sao và mặt trăng"
+  },
+  Event_151194_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151194_Desc = {
+    Text = "Chứng cứ quan trọng, nên bảo quản cẩn thận, giao cho khoa Lịch sử nghiên cứu và phân tích."
+  },
+  Event_151194_Name = {
+    Text = "Mật lệnh·Thượng"
+  },
+  Event_151195_ChoiceDesc1 = {
+    Text = "[tiếp tục rơi] nhận được vật phẩm bạc [(RelicConfig.Arg1)], có tiếp tục rơi không"
+  },
+  Event_151195_ChoiceDesc2 = {
+    Text = "[rút lui] nhận được 25 dấu đen"
+  },
+  Event_151195_Desc = {
+    Text = "\"bạn\" mời gọi bạn. \nTrong lòng xoắn ốc, \"bạn\" từ quá khứ và tương lai gửi tặng bạn những \"món quà\" từ các chiều không gian khác nhau."
+  },
+  Event_151195_Name = {
+    Text = "Vực thẳm xoắn ốc"
+  },
+  Event_151196_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151196_Desc = {
+    Text = "Biến đổi, lạnh lùng, gần mà xa."
+  },
+  Event_151196_Name = {
+    Text = "Âm thanh của sao và mặt trăng"
+  },
+  Event_151197_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151197_Desc = {
+    Text = "Bạn sẽ không dễ dàng mắc bẫy, quay lưng một cách dứt khoát và rời khỏi đây."
+  },
+  Event_151197_Name = {
+    Text = "Grieta reptante"
+  },
+  Event_151198_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151198_Desc = {
+    Text = "Bạn chặn ngón kim, miếng bạc lấp lánh cắt vào lòng bàn tay mềm mại, sự hủy diệt chưa đến, nhưng bóng tối dưới chân bạn đã bị màn đêm đen như mực nuốt chửng."
+  },
+  Event_151198_Name = {
+    Text = "Ngoài đầu kim"
+  },
+  Event_151199_ChoiceDesc1 = {Text = "[rút lui]"},
+  Event_151199_Desc = {
+    Text = "Đây chỉ là thâm cảnh. \n Điều bạn muốn bảo vệ, điều bạn muốn trốn chạy, là hiện thực duy nhất."
+  },
+  Event_151199_Name = {
+    Text = "Vực thẳm xoắn ốc"
+  },
+  Event_151200_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151200_Desc = {
+    Text = "Lưỡi lửa quấn quanh vết mực, để lại một mảng máu me. \n Vào khoảnh khắc đó, bạn rơi xuống ranh giới giữa giấc mơ và thực tại. Bạn thấy mình biến thành một cô gái nhỏ, nắm tay Doresain và cùng nhau múa. \n Khi bạn tỉnh dậy và nhìn về phía Doresain lần nữa, nỗi buồn nặng nề tràn ngập tâm trí bạn."
+  },
+  Event_151200_Name = {
+    Text = "Khải thị của giấc mơ"
+  },
+  Event_151201_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151201_Desc = {
+    Text = "Sự tò mò thúc đẩy bạn, đưa tầm nhìn vào hồ hiện ảnh. \nNhững hình ảnh ngâm trong dung dịch thuốc đỏ thẫm, và kẻ tội đồ đầy vết bẩn đen sì kia, bỗng nhiên có khuôn mặt giống hệt bạn."
+  },
+  Event_151201_Name = {
+    Text = "Cầm Đồ"
+  },
+  Event_151202_ChoiceDesc1 = {
+    Text = "[Đánh bại từng cái] ngẫu nhiên một vật sáng tạo bằng bạc nâng cấp thành vật sáng tạo bằng vàng [(RelicConfig.Arg1)]"
+  },
+  Event_151202_ChoiceDesc2 = {
+    Text = "[bao vây hai người] nhận được bạc tạo vật \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151202_ChoiceDesc3 = {
+    Text = "[nghe lén cuộc trò chuyện] nhận được 25 dấu đen"
+  },
+  Event_151202_Desc = {
+    Text = "Hai người Aram chăm sóc cổng nhà máy.\nMột trong số họ lượn lờ không làm gì, trò chuyện với người còn lại.\n \"Có người nói, Lady Juliette lại đang kiểm kê đội ngũ cố gắng vượt qua Bức tường bão.\"\n \"Tôi thực sự không muốn bị chọn đâu.\""
+  },
+  Event_151202_Name = {
+    Text = "Người giữ cửa nhàn rỗi"
+  },
+  Event_151202_Tips1 = {
+    Text = "Chưa sở hữu bạc sáng tạo"
+  },
+  Event_151203_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151203_Desc = {
+    Text = "Máy móc bị tháo dỡ, sự thật bị phơi bày. \nCuộc đời náo nhiệt tan biến không còn dấu vết, để lại cho bạn sự thỏa mãn khi sự thật được sáng tỏ."
+  },
+  Event_151203_Name = {
+    Text = "Quên lãng"
+  },
+  Event_151204_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151204_Desc = {
+    Text = "Ngón tay của bạn chạm vào bức tượng, thỉnh thoảng cảm nhận được những vết lõm mềm mại bất ngờ, bạn luôn nghĩ rằng đó là ảo giác."
+  },
+  Event_151204_Name = {
+    Text = "Lắp ráp tàn dư"
+  },
+  Event_151205_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151205_Desc = {
+    Text = "Bạn đủ can đảm để nhìn lại. \nCon mắt khổng lồ trên màn sáo bỗng nhiên méo mó thành một nụ cười gớm ghiếc, sự kháng cự của bạn dần lung lay và sụp đổ."
+  },
+  Event_151205_Name = {
+    Text = "Mắt Ma Thuật"
+  },
+  Event_151206_ChoiceDesc1 = {
+    Text = "[Cắt đứt một tay] từ 3 thẻ lệnh chọn 1 để nhận khắcăng: [(EnchantConfig.Arg1)]"
+  },
+  Event_151206_ChoiceDesc2 = {
+    Text = "[Xoa dịu chúng] từ 3 thẻ lệnh chọn 1 để nhận khắcăng: [(EnchantConfig.Arg1)]"
+  },
+  Event_151206_Desc = {
+    Text = "Bạn vung lưỡi dao sắc trong tay, chém chúng từng cái một. \n Đủ loại máu bắn vào người bạn, vào mặt bạn, vào tóc bạn, nhưng bạn hoàn toàn không hay biết. \n Vô số bàn tay cùng phát ra tiếng kêu đau đớn, và đầm lầy biến mất. \n Cho đến một tuần sau, bạn mới không nghe thấy những tiếng khóc đó trong cơn ác mộng."
+  },
+  Event_151206_Name = {
+    Text = "Đầm lầy Tối"
+  },
+  Event_151207_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151207_Desc = {
+    Text = "Bạn không có thời gian để cảm thán, bạn chỉ muốn nhanh chóng cứu vãn tất cả những gì đang sụp đổ. \n Nếu bạn trở thành ngôi sao, thì hãy để bạn hóa thành sao băng. \n Chỉ cần có thể chiếu sáng bầu trời đêm, dù cuối cùng sẽ rơi xuống."
+  },
+  Event_151207_Name = {Text = "Nhìn lén"},
+  Event_151208_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151208_Desc = {
+    Text = "Dù chiếm ưu thế về số lượng, nhưng lũ chuột bẩn thỉu lại có gan nhỏ hơn cả thân hình chúng.\nChúng bị thái độ mạnh mẽ của bạn đe dọa, tán loạn bỏ chạy."
+  },
+  Event_151208_Name = {
+    Text = "Bầy chuột đói"
+  },
+  Event_151209_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151209_Desc = {
+    Text = "Bạn biết rằng bạn phải tiếp tục tiến lên, dù là loạng choạng, dù là ngã xuống."
+  },
+  Event_151209_Name = {
+    Text = "Đau đớn thể xác"
+  },
+  Event_151210_ChoiceDesc1 = {
+    Text = "[Tiếp tục rơi] Ngẫu nhiên 1 thẻ lệnh nhận được khắcăng: [(EnchantConfig.Arg1)], Bạn có muốn tiếp tục rơi không"
+  },
+  Event_151210_ChoiceDesc2 = {
+    Text = "[rút lui] nhận được 25 dấu đen"
+  },
+  Event_151210_Desc = {
+    Text = "\"bạn\" mời gọi bạn. \nTrong lòng xoắn ốc, \"bạn\" từ quá khứ và tương lai gửi tặng bạn những \"món quà\" từ các chiều không gian khác nhau."
+  },
+  Event_151210_Name = {
+    Text = "Vực thẳm xoắn ốc"
+  },
+  Event_151211_ChoiceDesc1 = {
+    Text = "[Nhặt bức ảnh] Giới hạn sáng tạo -1, nhận vật tạo vàng \"(RelicConfig.Arg1)\""
+  },
+  Event_151211_ChoiceDesc2 = {
+    Text = "[Quan sát nó] Giới hạn sáng tạo -2, nhận vật tạo vàng \"(RelicConfig.Arg1)\", nhận bạc tạo vật \"(RelicConfig.Arg2)\""
+  },
+  Event_151211_Desc = {
+    Text = "\"Vì vậy, bạn đã ghi lại tất cả mọi thứ một cách chính xác.\"\n \"Đúng vậy, cuộn phim chính là sự thật.\"\n Cuộc trò chuyện đột ngột dừng lại, vô số ánh mắt vô hình đồng loạt hướng về phía bạn, dường như đang chờ đợi phán quyết cuối cùng của bạn."
+  },
+  Event_151211_Name = {
+    Text = "Cầm Đồ"
+  },
+  Event_151212_ChoiceDesc1 = {
+    Text = "[đi khỏi] nhiễm [(Skill.Arg1)]"
+  },
+  Event_151212_ChoiceDesc2 = {
+    Text = "[đi khỏi] nhiễm [(Skill.Arg1)]"
+  },
+  Event_151212_ChoiceDesc3 = {
+    Text = "[đi khỏi] nhiễm [(Skill.Arg1)]"
+  },
+  Event_151212_Desc = {
+    Text = "\"Không! Chúng tao không cần những thứ này! Chúng tao muốn thứ... ngon hơn.\"\n \"Đó chính là... thịt và máu của ngươi!\"\nBầy chuột phát ra tiếng kêu chói tai, ùa về phía bạn.\nCó vẻ lòng tốt tràn lan, đôi khi lại gây ra rắc rối."
+  },
+  Event_151212_Name = {
+    Text = "Bầy chuột đói"
+  },
+  Event_151213_ChoiceDesc1 = {
+    Text = "[Chịu đựng đau đớn]Tăng Arg1 điểm sinh mệnh tối đa"
+  },
+  Event_151213_ChoiceDesc2 = {
+    Text = "[Phản bác nỗi đau] 1 thẻ lệnh ngẫu nhiên nhận Khắc ấn: \"(EnchantConfig.Arg1)\", nhiễm 1 thẻ \"(Skill.Arg2)\""
+  },
+  Event_151213_Desc = {
+    Text = "\"Ngươi chưa bao giờ quan tâm đến cái chết của Liz. Ngươi chưa bao giờ quan tâm đến bất kỳ ai.\"\n \"Thứ ngươi quan tâm chỉ có bản thân mình... Tất cả mọi người bên cạnh ngươi, đều chỉ là công cụ để ngươi đạt được tự do và bình yên.\"\n \"Chẳng phải sao... Người Giữ Bí Mật?\"\nLời thì thầm của Người Dẫn Chương vang lên bên tai ngươi. Tim ngươi thắt lại, co rút, nỗi đau dữ dội theo lời nàng lan tràn khắp cơ thể ngươi..."
+  },
+  Event_151213_Name = {
+    Text = "Khổ Đau Lan Tràn"
+  },
+  Event_151214_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151214_Desc = {
+    Text = "Các người chia thành hai đội, bạn và Ramona đi bên trái, Lắc đi bên phải, tấn công từ hai phía. \nBạn giơ tay ra hiệu, Ramona và Lắc đồng loạt ra tay, hai lính canh Aran ngã xuống trong im lặng."
+  },
+  Event_151214_Name = {
+    Text = "Người giữ cửa nhàn rỗi"
+  },
+  Event_151215_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151215_Desc = {
+    Text = "Mọi sự phản kháng và dò xét số mệnh đều là vô ích. Ngươi lặng lẽ nhắm mắt, mặc cho số mệnh đưa ngươi đến nơi ngươi sẽ đến."
+  },
+  Event_151215_Name = {
+    Text = "Lưới Trói Mệnh"
+  },
+  Event_151216_ChoiceDesc1 = {
+    Text = "[Chụp ảnh]Chọn 1 trong 3 lá bài chỉ lệnh để nhận khắc ấn: \"(EnchantConfig.Arg1)\""
+  },
+  Event_151216_ChoiceDesc2 = {
+    Text = "[Đổi lại lần nữa]Nhiễm \"(Skill.Arg1)\", thay đổi khắc ấn nhận được ở lựa chọn 1, còn có thể sử dụng một lần"
+  },
+  Event_151216_Desc = {
+    Text = "Đối diện ống kính, ngươi có chút hoang mang. Có lẽ tư thế này chụp sẽ đẹp hơn? Hay là tư thế kia?"
+  },
+  Event_151216_Name = {
+    Text = "Bức ảnh lưu niệm từ khán đài"
+  },
+  Event_151217_ChoiceDesc1 = {
+    Text = "[Phớt lờ]Xóa 1 lá bài chỉ lệnh, nhận 25 Ấn Đen"
+  },
+  Event_151217_ChoiceDesc2 = {
+    Text = "[Đọc]Sao chép một lá bài trong bộ bài, nhiễm\"(Skill.Arg1)\""
+  },
+  Event_151217_Desc = {
+    Text = "Tạch tạch tạch, tạch tạch tạch……\nGóc quán bar trống không một bóng người, máy điện báo kêu lách tách trong trẻo, như một bản piano du dương."
+  },
+  Event_151217_Name = {
+    Text = "Điện báo chiều không gian"
+  },
+  Event_151218_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151218_Desc = {
+    Text = "Đối mặt với sự xua đuổi của ngươi, con bướm không hề lay động.\nNó kiên trì đuổi theo lòng bàn tay ngươi, cho đến lần cuối cùng ngươi vung tay, nó mới chịu rời đi.\nNgươi có chút hối hận. Có lẽ, ngươi nên lắng nghe lời nó?"
+  },
+  Event_151218_Name = {
+    Text = "Giấc nghỉ của bướm"
+  },
+  Event_151219_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151219_Desc = {
+    Text = "\"Bạn không thể trốn thoát, không ai có thể kháng cự sự xấu xa nội tại.\"\nÁc niệm xé rách dây thần kinh, cố gắng kéo bạn vào hố sâu. Nhưng cơn đau chỉ khiến tinh thần bạn cảm thấy tỉnh táo chưa từng có. \nÁc niệm không thể chiếm hữu bạn, bạn sẽ mãi là chính mình."
+  },
+  Event_151219_Name = {
+    Text = "Niệm Vô Vọng"
+  },
+  Event_151220_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151220_Desc = {
+    Text = "\"Tại sao không?\"\nChỉ cần ôm lấy những suy nghĩ kinh khủng đó, mọi vấn đề sẽ được giải quyết, thế giới sẽ không còn tồn tại nghịch lý mang tên \"đạo đức\"."
+  },
+  Event_151220_Name = {
+    Text = "Niệm Vô Vọng"
+  },
+  Event_151221_ChoiceDesc1 = {
+    Text = "[Bỏ qua] Nhiễm [(Skill.Arg1)]"
+  },
+  Event_151221_ChoiceDesc2 = {
+    Text = "[quay lưng rời đi] ngẫu nhiên thức tỉnh một thân thể được đánh thức"
+  },
+  Event_151221_Desc = {
+    Text = "Số mệnh tàn nhẫn đang bò dưới chân người hành giả, con đường như gương sáng bóng, phía sau vang lên tiếng vỡ vụn nhẹ nhàng. \n Rốt cuộc ai đã dẫm nát số mệnh dưới chân? Là ảo tưởng, là cạm bẫy, hay chỉ đơn giản là Delirium, là lời nói dối… \n Trước mắt bạn, một vết nứt chậm rãi bò ra. \n <Italic:như thể nó sẽ chìm đắm vì thức tỉnh linh tri thức.>"
+  },
+  Event_151221_Name = {
+    Text = "Grieta reptante"
+  },
+  Event_151222_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151222_Desc = {
+    Text = "Khoảnh khắc bạn chạm vào sợi dây dục vọng, một cơn đau nhói trào dâng từ sâu thẳm linh hồn.\nNỗi sợ hãi, sự hèn nhát, hy vọng, đau khổ của bạn tất cả đều tuôn trào từ trong cơ thể, hóa thành những sợi dây đẫm máu, trói chặt đôi tay bạn.\nLúc này, bạn nghe thấy giọng nói ấy cất lên tiếng hoan hô đầy ác ý.\n \"Người tốt bụng, ngươi sẽ được đền đáp... tất nhiên, còn có cả lời nguyền.\""
+  },
+  Event_151222_Name = {
+    Text = "Dục vọng trói buộc"
+  },
+  Event_151223_ChoiceDesc1 = {
+    Text = "[Thảo luận với cô ấy]Xóa 1 lá bài chỉ lệnh, nhận được Arg1 hắc ấn"
+  },
+  Event_151223_ChoiceDesc2 = {
+    Text = "[Im lặng không nói]"
+  },
+  Event_151223_Desc = {
+    Text = "\"Đây thật sự là một vở kịch đáng buồn… Cô gái đáng thương ấy, bị chính người mà cô ấy luyến tiếc ruồng bỏ sao, chị?\"\nTrong giọng nói quen thuộc ấy, ngươi không nghe thấy bất kỳ sự điên cuồng hay thù hận nào. Giọng nói ấy trong trẻo, bi thương, như dòng suối dịu dàng trong rừng.\n\"Người ca hát ấy, một chiếc lá khô bất lực trôi dạt, chỉ có thể mặc cho số phận vùi dập… Thật đáng thương biết bao…\"\n\"Chị nói xem, nếu ta là người cầm bút… ta nên viết cho cô ấy một kết cục như thế nào đây?\""
+  },
+  Event_151223_Name = {
+    Text = "Kết cục của vở kịch"
+  },
+  Event_151224_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151224_Desc = {
+    Text = "Ngươi ghé sát lại, chăm chú nhìn vào nó.\nMột tia sáng nhỏ lấp lánh trong mắt ngươi, nó muốn nói với ngươi điều gì đó…"
+  },
+  Event_151224_Name = {
+    Text = "Bí Mật Của Pha Lê"
+  },
+  Event_151225_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151225_Desc = {
+    Text = "Theo chỉ dẫn của bạn, Lắc đã dùng một con xúc xắc đánh ngất tên lính canh A Lan đang im lặng, sau đó lặng lẽ tiến gần đến tên khác vẫn đang nói không ngừng. \n \"Này, anh bạn, nếu như vị đại nhân gì đó Yu Li-ét là kẻ lừa đảo, anh nghĩ phải làm sao?\"\n \"Tôi cũng không biết phải làm sao.\"\nLắc vui vẻ cười hở răng, tên lính canh run rẩy toàn thân, vừa định la lên thì bị Lắc bịt kín miệng và mũi."
+  },
+  Event_151225_Name = {
+    Text = "Người giữ cửa nhàn rỗi"
+  },
+  Event_151226_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151226_Desc = {
+    Text = "Sự tò mò bị thổi bùng. Ngươi đến giữa đám đông, ngẩng đầu lên như họ.\nỞ đó chẳng có gì cả, nhưng không hiểu sao, ngươi không muốn hạ ánh mắt xuống. Ngươi muốn cứ nhìn như vậy, mãi nhìn…"
+  },
+  Event_151226_Name = {
+    Text = "Ngước Nhìn"
+  },
+  Event_151227_ChoiceDesc1 = {
+    Text = "[Chụp ảnh]Chọn 1 trong 3 lá bài chỉ lệnh để nhận khắc ấn: \"(EnchantConfig.Arg1)\""
+  },
+  Event_151227_ChoiceDesc2 = {
+    Text = "[Đổi tư thế]Nhiễm \"(Skill.Arg1)\", thay đổi khắc ấn nhận được ở lựa chọn 1, có thể sử dụng hai lần"
+  },
+  Event_151227_Desc = {
+    Text = "Một chiếc máy ảnh đứng cô đơn trên sân khấu, ống kính đen thẫm nhìn về phía ngươi, như đôi mắt kép huyền bí được tạo ra bởi vị thần cơ khí.\n\"Nhà hát này đã rất lâu không có khán giả rồi... Chào mừng! Chào mừng! Hãy chụp một tấm ảnh nào! Hoàn toàn miễn phí!\"\nChiếc máy ảnh hào hứng hét lên. Trên sân khấu không ai quan tâm này, nó là nhân vật chính duy nhất."
+  },
+  Event_151227_Name = {
+    Text = "Bức ảnh lưu niệm từ khán đài"
+  },
+  Event_151228_ChoiceDesc1 = {
+    Text = "[Nhặt bức ảnh] Chọn 1 vật tạo vàng đổi thành bạc tạo vật ngẫu nhiên và khiến Giới hạn sáng tạo +2"
+  },
+  Event_151228_ChoiceDesc2 = {
+    Text = "[Quan sát nó] có thể nhận được 25 dấu đen"
+  },
+  Event_151228_Desc = {
+    Text = "\"Vì vậy, bạn đã ghi lại tất cả mọi thứ một cách chính xác.\"\n \"Đúng vậy, cuộn phim chính là sự thật.\"\n Cuộc trò chuyện đột ngột dừng lại, vô số ánh mắt vô hình đồng loạt hướng về phía bạn, dường như đang chờ đợi phán quyết cuối cùng của bạn."
+  },
+  Event_151228_Name = {
+    Text = "Ô Di Vật"
+  },
+  Event_151229_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151229_Desc = {
+    Text = "Một phần sự tức giận đang sôi sục, nhưng nước mắt vẫn không ngừng chảy về thời quá khứ không rõ."
+  },
+  Event_151229_Name = {
+    Text = "Nước mắt của Bờ Biển Bóng Ma"
+  },
+  Event_151230_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151230_Desc = {
+    Text = "\"Này, anh bạn, nếu như bà đại nhân Yu Li-ét là kẻ lừa đảo, anh nói phải làm sao?\"\n \"Đừng nói bậy, từ khi Yu Li-ét đến, mọi thứ đều được sắp xếp gọn gàng. Nếu bà ấy là kẻ lừa đảo, tại sao lại giúp người Aran nhiều như vậy?\"\nTrong lúc họ tán gẫu, Lắc lặng lẽ chọn vị trí mai phục, hai viên xúc xắc bay ra, đánh ngã cả hai người."
+  },
+  Event_151230_Name = {
+    Text = "Người giữ cửa nhàn rỗi"
+  },
+  Event_151231_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151231_Desc = {
+    Text = "Diễn viên vô danh, vũ điệu nguy hiểm… thì đã sao? Chẳng có gì tệ hơn chính vận mệnh.\nNgươi chìa tay ra, bước lên sân khấu. Con rối nắm lấy tay ngươi, nhảy lên điệu múa hoan hỉ.\nNgươi nghe thấy tiếng vỗ tay."
+  },
+  Event_151231_Name = {
+    Text = "Vũ Điệu Ba Người"
+  },
+  Event_151232_ChoiceDesc1 = {
+    Text = "[di chuyển từ từ] chọn 1 thẻ lệnh từ 3 thẻ để nhận khắcăng: [(EnchantConfig.Arg1)]"
+  },
+  Event_151232_ChoiceDesc2 = {
+    Text = "[Nằm sấp] Chọn 1 thẻ lệnh từ 3 thẻ lệnh để nhận khắcăng: [(EnchantConfig.Arg1)]"
+  },
+  Event_151232_Desc = {
+    Text = "\"Gặp phải đầm lầy, tuyệt đối không được giãy dụa.\"\nBạn ghi nhớ quy tắc sinh tồn này, đứng im như những tượng trên đảo Phục Sinh.\nNăm phút, mười phút, một giờ... bùn đen cuối cùng cũng mất kiên nhẫn, biến mất khỏi chân bạn."
+  },
+  Event_151232_Name = {
+    Text = "Đầm lầy Tối"
+  },
+  Event_151233_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151233_Desc = {
+    Text = "Bạn cúi đầu chọn lọc những mảnh vữa, ghép từng mảnh của cô ấy lại một cách cẩn thận, phần thân thể của cô ấy dần dần thành hình trong bàn tay bạn."
+  },
+  Event_151233_Name = {
+    Text = "Lắp ráp tàn dư"
+  },
+  Event_151234_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151234_Desc = {
+    Text = "Bạn ép bản thân tập trung vào khủng hoảng trước mắt, kiên quyết yêu cầu bản thân bỏ qua hoàn toàn những đau đớn."
+  },
+  Event_151234_Name = {
+    Text = "Đau đớn thể xác"
+  },
+  Event_151235_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151235_Desc = {
+    Text = "Một phần nỗi buồn đang bốc hơi, nhưng nước mắt vẫn không ngừng chảy về Kỳ Quyết Vãng Thế."
+  },
+  Event_151235_Name = {
+    Text = "Nước mắt của Bờ Biển Bóng Ma"
+  },
+  Event_151236_ChoiceDesc1 = {
+    Text = "[Rời đi] Khi số lượng thân thể được đánh thức ít hơn 3, nhận được bạc sáng tạo [(RelicConfig.Arg1)]"
+  },
+  Event_151236_ChoiceDesc2 = {
+    Text = "[Rời đi] Khi số lượng Thể thức tỉnh đã thức tỉnh có ít nhất 3, nhận vật tạo vàng \"(RelicConfig.Arg1)\""
+  },
+  Event_151236_Desc = {
+    Text = "Bạn không để ý đến vết tích này, bước đi về phía trước. \n<Italic:thức tỉnh linh tri thức nặng nề biết bao>, vết tích ngày càng mở rộng, ngày càng uốn lượn theo bước chân của bạn, dường như bất cứ lúc nào cũng có thể từ khe nứt vươn ra một bàn tay, kéo bạn vào sâu thẳm."
+  },
+  Event_151236_Name = {
+    Text = "Grieta reptante"
+  },
+  Event_151237_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151237_Desc = {
+    Text = "Đầu ngón tay bạn chạm vào cảm giác quen thuộc của chiếc chìa khóa bạc, đó là trung tâm của mọi ánh sáng. \n Đây là sự tinh túy của sinh lực bạn, là hiện thân của số phận bạn. \n Những trải nghiệm trong quá khứ vụt qua trước mắt. \n Sự lựa chọn của bạn đã được gắn chặt với sự lựa chọn của thế giới này. \n Số phận của bạn đã gắn liền với rất nhiều người."
+  },
+  Event_151237_Name = {Text = "Nhìn lén"},
+  Event_151238_ChoiceDesc1 = {
+    Text = "[rời đi] nhận được 25 dấu đen"
+  },
+  Event_151238_Desc = {
+    Text = "Sự lạnh lùng của bạn khiến chủ nhân của giọng nói cảm thấy rất tiếc nuối, mặt nước uể oải tạo ra vài gợn sóng, rồi không còn dấu vết gì khác."
+  },
+  Event_151238_Name = {
+    Text = "Giọng ngoài thế giới"
+  },
+  Event_151239_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151239_Desc = {
+    Text = "Âm thanh và chữ viết ấy như bầy ong xâm nhập vào tâm trí ngươi. Ngươi nín thở tập trung, gạt bỏ những tạp niệm vô dụng ra khỏi đầu.\nPhớt lờ khó hơn đọc rất nhiều rất nhiều, nhưng ngươi đã làm được."
+  },
+  Event_151239_Name = {
+    Text = "Điện báo chiều không gian"
+  },
+  Event_151240_ChoiceDesc1 = {
+    Text = "[hô hấp] nhận được sáng tạo bạc \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151240_ChoiceDesc2 = {
+    Text = "[Phản công] nhận được vật tạo vàng \"(RelicConfig.Arg1)\", bị ảnh hưởng bởi \"(Skill.Arg2)\", \"(Skill.Arg3)\""
+  },
+  Event_151240_ChoiceDesc3 = {
+    Text = "[struggle] nhận được 25 dấu đen"
+  },
+  Event_151240_Desc = {
+    Text = "Tiếng bước chân dồn dập vang lên, một nhóm điệp viên của hội nghị thẩm tra chặn đường bạn. \n \"Xin vui lòng hợp tác với cuộc điều tra của chúng tôi.\" \n Giọng nói lạnh lùng ẩn chứa ác ý. \n Bịch một tiếng, mặt nước yên tĩnh bị phá vỡ, họ ném bạn vào trong cái hồ sâu."
+  },
+  Event_151240_Name = {
+    Text = "Chìm vào hố sâu"
+  },
+  Event_151241_ChoiceDesc1 = {
+    Text = "[rời đi] nhận được sáng tạo \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
+  },
+  Event_151241_Desc = {
+    Text = "\"Ta chưa thể chết!\"\nNúi khóc than, núi rên rỉ.\nNúi không thể chịu đựng được, vì lòng tham mà nó đã đánh mất mọi khả năng của ngày mai."
+  },
+  Event_151241_Name = {
+    Text = "Bí Mật Của Núi"
+  },
+  Event_151242_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151242_Desc = {
+    Text = "Dưới động tác dứt khoát, đôi tay ấy buông thõng bất lực.\nNhưng bạn không bỏ lỡ tiếng thở dài cuối cùng của đối phương.\nHắn cuối cùng cũng thực sự giải thoát khỏi dục vọng vô tận của chính mình."
+  },
+  Event_151242_Name = {
+    Text = "Dục vọng trói buộc"
+  },
+  Event_151243_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151243_Desc = {
+    Text = "Ngươi nhắm mắt lại, cẩn thận cảm nhận nó.\nMột tia sáng nhỏ lấp lánh trong ý thức ngươi, nó muốn nói với ngươi điều gì đó…"
+  },
+  Event_151243_Name = {
+    Text = "Bí Mật Của Pha Lê"
+  },
+  Event_151244_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151244_Desc = {
+    Text = "Sự tò mò thúc đẩy bạn, đưa tầm nhìn vào hồ hiện ảnh. \nNhững hình ảnh ngâm trong dung dịch thuốc đỏ thẫm, và kẻ tội đồ đầy vết bẩn đen sì kia, bỗng nhiên có khuôn mặt giống hệt bạn."
+  },
+  Event_151244_Name = {
+    Text = "Ô Di Vật"
+  },
+  Event_151245_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151245_Desc = {
+    Text = "Khoảnh khắc bức thư tan biến trong mật cảnh, bạn nghe thấy tiếng kêu gấp gáp.\n\"Người giữ bí mật, nếu có bất kỳ chỗ nào không thoải mái, xin nhất định hãy cho tôi biết.\nLà cộng sự, tôi sẽ dốc hết sức giúp đỡ bạn.\""
+  },
+  Event_151245_Name = {
+    Text = "Lời tâm sự một chiều"
+  },
+  Event_151246_ChoiceDesc1 = {
+    Text = "[Thảo luận với cô ấy]Xóa 1 lá bài chỉ lệnh, nhận được Arg1 hắc ấn"
+  },
+  Event_151246_ChoiceDesc2 = {
+    Text = "[Im lặng không nói]"
+  },
+  Event_151246_Desc = {
+    Text = "\"Kết cục vui vẻ cố nhiên tốt đẹp, nhưng niềm vui giả tạo ấy, mãi mãi không thể chạm đến trái tim khán giả…\"\nNhà soạn kịch nhắm mắt trầm tư. Cô ấy không hài lòng với kết cục này."
+  },
+  Event_151246_Name = {
+    Text = "Kết cục của vở kịch"
+  },
+  Event_151247_ChoiceDesc1 = {
+    Text = "[Nhặt bức ảnh]"
+  },
+  Event_151247_ChoiceDesc2 = {
+    Text = "[Quan sát nó]"
+  },
+  Event_151247_Desc = {
+    Text = "\"Vì vậy, bạn đã ghi lại tất cả mọi thứ một cách chính xác.\"\n \"Đúng vậy, cuộn phim chính là sự thật.\"\n Cuộc trò chuyện đột ngột dừng lại, vô số ánh mắt vô hình đồng loạt hướng về phía bạn, dường như đang chờ đợi phán quyết cuối cùng của bạn."
+  },
+  Event_151247_Name = {Text = "Bói Bài"},
+  Event_151248_ChoiceDesc1 = {Text = "[đi]"},
+  Event_151248_Desc = {
+    Text = "Máy móc bị tháo dỡ, sự thật bị phơi bày. \nCuộc đời náo nhiệt tan biến không còn dấu vết, để lại cho bạn sự thỏa mãn khi sự thật được sáng tỏ."
+  },
+  Event_151248_Name = {
+    Text = "Cầm Đồ"
+  },
+  Event_151499_ChoiceDesc1 = {
+    Text = "[Nhận Phép Màu] Sau khi chiến đấu bắt đầu, tạo 1 lá \"Quả Vạn Hóa\" ngẫu nhiên đặt vào bộ bài."
+  },
+  Event_151499_Desc = {
+    Text = "Mô tả sự kiện văn bản tạm thời"
+  },
+  Event_151499_Name = {
+    Text = "Văn bản tạm thời"
   },
   Event_20778_ChoiceDesc1 = {
     Text = "[Giao cho cô ấy] tất cả thân thể được đánh thức hồi phục Arg1 điên cuồng"
@@ -4321,7 +5606,7 @@ local Text_Event = readonly({
   },
   Event_22187_ChoiceDesc1 = {Text = "[đi]"},
   Event_22187_Desc = {
-    Text = "Bức màn ánh sáng bạc lóe lên trước mắt, một cơn gió u trầm cuốn đi mọi âm thanh."
+    Text = "Màn sáng bạc lướt qua trước mắt, một cơn gió ngột ngạt cuốn đi tất cả âm thanh."
   },
   Event_22187_Name = {
     Text = "Niệm Vô Vọng"
@@ -4398,7 +5683,7 @@ local Text_Event = readonly({
   },
   Event_22295_ChoiceDesc1 = {Text = "[đi]"},
   Event_22295_Desc = {
-    Text = "Tấm thư biến mất trong khoảnh khắc ở thâm cảnh, bạn nghe thấy tiếng kêu hoảng hốt. \n \"Người giữ bí mật, nếu có bất kỳ sự khó chịu nào, hãy nhất định cho tôi biết.\nLàm đối tác, tôi sẽ không tiếc công sức giúp đỡ bạn.\""
+    Text = "Khoảnh khắc bức thư tan biến trong mật cảnh, bạn nghe thấy tiếng kêu gấp gáp.\n\"Người giữ bí mật, nếu có bất kỳ chỗ nào không thoải mái, xin nhất định hãy cho tôi biết.\nLà cộng sự, tôi sẽ dốc hết sức giúp đỡ bạn.\""
   },
   Event_22295_Name = {
     Text = "Lời tâm sự một chiều"
@@ -4763,7 +6048,7 @@ local Text_Event = readonly({
   },
   Event_35908_ChoiceDesc1 = {Text = "[đi]"},
   Event_35908_Desc = {
-    Text = "Khi ý thức tập trung và nội tâm yên tĩnh, những ảo ảnh hỗn loạn bắt đầu từ từ tan biến, cuối cùng như thủy triều rút đi. \n Cuối cùng, tiếng ồn trong não cũng biến mất không còn dấu vết — chỉ là, bạn sẽ bỏ lỡ bao nhiêu? Không thể biết được."
+    Text = "Cùng với sự tập trung của ý thức và sự bình tĩnh trong nội tâm, những ảo ảnh hỗn loạn bắt đầu từ từ tan biến, cuối cùng rút đi như thủy triều.\nRốt cuộc, tiếng ồn trong não bộ cũng biến mất không tăm tích — chỉ là, bạn sẽ bỏ lỡ bao nhiêu? Không thể nào biết được."
   },
   Event_35908_Name = {
     Text = "Cảnh báo tương lai"
@@ -5541,7 +6826,7 @@ local Text_Event = readonly({
     Text = "[tránh bóng tối] nhận được vật sáng tạo vàng ngẫu nhiên"
   },
   Event_44187_Desc = {
-    Text = "Linh hồn trước mắt bạn tối tăm và ô uế — ánh sáng và bóng tối tồn tại đồng thời trong nó. Chúng tranh giành sự thống trị, linh hồn thì rơi vào mê mang. \n「Tôi rất đồng cảm với họ, những người đáng thương đã mất tất cả, nhưng thế giới này không phải vốn dĩ như vậy sao? \n「Có người được, có người mất. \n「Chẳng lẽ để người khác hạnh phúc, tôi phải từ bỏ niềm vui của mình sao"
+    Text = "Linh hồn trước mắt bạn tối tăm và ô uế — ánh sáng và bóng tối tồn tại đồng thời trong nó. Chúng tranh giành sự thống trị, linh hồn thì rơi vào mê mang. \n\"Tôi rất đồng cảm với họ, những người đáng thương đã mất tất cả, nhưng thế giới này không phải vốn dĩ như vậy sao? \n\"Có người được, có người mất. \n\"Chẳng lẽ để người khác hạnh phúc, tôi phải từ bỏ niềm vui của mình sao"
   },
   Event_44187_Name = {
     Text = "Tối tăm nội tâm"
@@ -5768,10 +7053,10 @@ local Text_Event = readonly({
     Text = "Lời chúc phúc của Giám mục"
   },
   Event_46144_ChoiceDesc1 = {
-    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải 「(Skill.Arg1)」"
+    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải \"(Skill.Arg1)\""
   },
   Event_46144_Desc = {
-    Text = "Hình dáng mờ ảo dần dần rõ ràng, đó không phải là thân thể bị ăn mòn, cũng không phải là thảm họa, mà là Clementine không có cánh, vẻ mặt bình thường. \n「Thật trùng hợp, bạn cũng đến ngắm trăng sao?」Cô ấy cười nói, nhưng bạn cảm thấy một cơn chóng mặt, 「Đêm sương mù dày đặc, vẫn cần phải cẩn thận hơn đấy.」\n「Những tiểu quỷ ở đây, không mấy khi ngoan ngoãn đâu.」"
+    Text = "Hình dáng mờ ảo dần dần rõ ràng, đó không phải là thân thể bị ăn mòn, cũng không phải là thảm họa, mà là Clementine không có cánh, vẻ mặt bình thường. \n\"Thật trùng hợp, bạn cũng đến ngắm trăng sao?\"Cô ấy cười nói, nhưng bạn cảm thấy một cơn chóng mặt, \"Đêm sương mù dày đặc, vẫn cần phải cẩn thận hơn đấy.\"\n\"Những tiểu quỷ ở đây, không mấy khi ngoan ngoãn đâu.\""
   },
   Event_46144_Name = {
     Text = "Hình bóng trong sương mù"
@@ -5814,7 +7099,7 @@ local Text_Event = readonly({
     Text = "[đi khỏi] nhiễm [(Skill.Arg1)]"
   },
   Event_47311_Desc = {
-    Text = "Cậu bé là một nô lệ hèn mọn. \n Chủ nhân đối xử với cậu như cha con ruột, nhưng lại bị đâm chết trên giường. \n 「Tôi yêu ngài, cha ạ. Tôi chỉ không muốn làm nô lệ nữa.」 \n Sau đó, cậu bé đứng trước mộ cha, nhớ lại lời của vị linh mục: \n <Small:Đừng rời bỏ quê hương đã sinh ra và nuôi dưỡng bạn. \n Khi đó, đôi tay bạn sẽ dính đầy máu, bạn sẽ chết trong sự mất hết danh dự. \n Chó hoang, kền kền và cá biển đều ghét bỏ bạn.> \n Cậu bé tên Igrun cuối cùng vẫn rời đi. \n Anh ta sẽ viết nên câu chuyện tai tiếng của mình."
+    Text = "Cậu bé là một nô lệ hèn mọn. \n Chủ nhân đối xử với cậu như cha con ruột, nhưng lại bị đâm chết trên giường. \n \"Tôi yêu ngài, cha ạ. Tôi chỉ không muốn làm nô lệ nữa.\" \n Sau đó, cậu bé đứng trước mộ cha, nhớ lại lời của vị linh mục: \n <Small:Đừng rời bỏ quê hương đã sinh ra và nuôi dưỡng bạn. \n Khi đó, đôi tay bạn sẽ dính đầy máu, bạn sẽ chết trong sự mất hết danh dự. \n Chó hoang, kền kền và cá biển đều ghét bỏ bạn.> \n Cậu bé tên Igrun cuối cùng vẫn rời đi. \n Anh ta sẽ viết nên câu chuyện tai tiếng của mình."
   },
   Event_47311_Name = {
     Text = "Chàng trai trong thùng gỗ"
@@ -5871,7 +7156,7 @@ local Text_Event = readonly({
     Text = "[Ký ức mờ nhạt] Chuyển tất cả khắcăng Hợp Tấu trong bộ bài thành khắcăng Hợp Tấu Nâng Cao"
   },
   Event_47464_Desc = {
-    Text = "Cô ấy lang thang trên bãi biển của biển ý thức. \n Váy của sóng biển liếm chân cô, mang những ký ức rải rác về bờ. \n Chúng có cái lấp lánh, có cái mờ nhạt, và có cái có mùi như mùa mưa của Lentiennam. \n Bạn chọn nhặt mảnh ký ức nào? Cô ấy lang thang trên bãi biển của biển ý thức."
+    Text = "Cô ấy lang thang trên bãi cát của biển ý thức.\nTà váy của sóng biển liếm láp đôi bàn chân, mang những mảnh ký ức vương vãi dạt vào bờ.\nChúng có mảnh lấp lánh, có mảnh ảm đạm, và có mảnh ngửi thấy mùi như mùa mưa ở Lentiennam.\nBạn chọn nhặt lấy mảnh ký ức nào?"
   },
   Event_47464_Name = {
     Text = "\"sự hợp nhất chủ thể\""
@@ -6246,7 +7531,7 @@ local Text_Event = readonly({
     Text = "Người bất tử"
   },
   Event_49915_ChoiceDesc1 = {
-    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải 「(Skill.Arg1)」"
+    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải \"(Skill.Arg1)\""
   },
   Event_49915_Desc = {
     Text = "Bạn vẫy tay với cô ấy. \n \"Cậu đang làm gì vậy?\" Ramona nhìn bạn đầy nghi hoặc. \n \"Ở đó...\"\n Chưa kịp nói xong, người phụ nữ ở xa đã biến mất. \n Phải chăng là ảo giác?"
@@ -6323,7 +7608,7 @@ local Text_Event = readonly({
     Text = "[rời đi] chọn 1 thẻ lệnh từ 3 thẻ lệnh để nhận khắcăng: [(EnchantConfig.Arg1)]"
   },
   Event_49923_Desc = {
-    Text = "「Và, vị “mắt không có tròng treo ngược” kia, không biết tại sao, lại có một sức hút mãnh liệt từ tận đáy lòng…」\n「Ồ, đang nói về tôi à?」\n「Mednight đang ca ngợi khả năng kể câu chuyện của bạn đấy.」\n\nĐêm đó, bên đống lửa trại âm thầm cháy, cô ấy rót thêm rượu cho bạn."
+    Text = "\"Và, vị “mắt không có tròng treo ngược” kia, không biết tại sao, lại có một sức hút mãnh liệt từ tận đáy lòng…\"\n\"Ồ, đang nói về tôi à?\"\n\"Mednight đang ca ngợi khả năng kể câu chuyện của bạn đấy.\"\n\nĐêm đó, bên đống lửa trại âm thầm cháy, cô ấy rót thêm rượu cho bạn."
   },
   Event_49923_Name = {
     Text = "Người bị ăn mòn"
@@ -7224,7 +8509,7 @@ local Text_Event = readonly({
     Text = "Lễ nhập học"
   },
   Event_59527_ChoiceDesc1 = {
-    Text = "Chọn một thẻ bài để lĩnh hội khắc ấn \"Lý Trí Thức\".\"Lý Trí Thức\":Sau khi đánh ra, rút 2 lá bài, tiêu hao sức tính toán của chúng giảm đi bằng sức tính toán thực tế tiêu hao của thẻ khắc ấn, mỗi trận chỉ có hiệu lực 1 lần."
+    Text = "Chọn một thẻ bài để lĩnh hội lý trí của khắcăng."
   },
   Event_59527_Desc = {
     Text = "Dấu hiệu tượng trưng cho trí tuệ được khắcăng trên giấy tờ của bạn. \nNhững suy nghĩ của Tà Vy hòa nhập vào tâm trí bạn. Giữa vô vàn khả năng, bạn đang bước đi trên con đường đúng đắn duy nhất."
@@ -7894,7 +9179,7 @@ local Text_Event = readonly({
   },
   Event_59635_ChoiceDesc1 = {Text = "[đi]"},
   Event_59635_Desc = {
-    Text = "Không khí trong phế nang dần biến mất, bạn cố gắng thở dưới nước. \n Thật là hành động ngu ngốc, nhưng bạn đã thành công. \n Phế nang của bạn lại đầy ắp, bạn có thể thở ra một cách thoải mái. \n Nhưng bạn đang hít vào cái gì đây?"
+    Text = "Không khí trong phế nang dần biến mất, bạn thử thở dưới nước.\nHành vi ngốc nghếch làm sao, nhưng bạn đã thành công.\nPhế nang của bạn lại căng tràn, bạn có thể hít thở sảng khoái.\nNhưng thứ mà bạn không ngừng hít vào rốt cuộc là gì?"
   },
   Event_59635_Name = {
     Text = "Chìm vào hố sâu"
@@ -8122,7 +9407,7 @@ local Text_Event = readonly({
     Text = "Sự tham lam về kiến thức"
   },
   Event_61064_ChoiceDesc1 = {
-    Text = "[Tìm kiếm]nhận được vật bị nguyền rủa 「(RelicConfig.Arg1)」, nhiễm 「(Skill.Arg2)」"
+    Text = "[Tìm kiếm]nhận được vật bị nguyền rủa \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_61064_ChoiceDesc2 = {
     Text = "[Nhắm Mắt] 1 thẻ lệnh ngẫu nhiên nhận được Khắc ấn: [(EnchantConfig.Arg1)]"
@@ -8607,7 +9892,7 @@ local Text_Event = readonly({
     Text = "Đi về phía bắc"
   },
   Event_6844_ChoiceDesc1 = {
-    Text = "[tiến sâu vào hành lang】 bị lây nhiễm 「(Skill.Arg1)」, có muốn tiếp tục tiến lên không"
+    Text = "[tiến sâu vào hành lang】 bị lây nhiễm \"(Skill.Arg1)\", có muốn tiếp tục tiến lên không"
   },
   Event_6844_ChoiceDesc2 = {
     Text = "[đi ngược hướng] nhận được 25 dấu đen"
@@ -8631,7 +9916,7 @@ local Text_Event = readonly({
     Text = "Hành lang yên tĩnh"
   },
   Event_6846_ChoiceDesc1 = {
-    Text = "[tiến sâu vào hành lang】 bị lây nhiễm 「(Skill.Arg1)」, có muốn tiếp tục tiến lên không"
+    Text = "[tiến sâu vào hành lang】 bị lây nhiễm \"(Skill.Arg1)\", có muốn tiếp tục tiến lên không"
   },
   Event_6846_ChoiceDesc2 = {
     Text = "[đi ngược hướng] nhận được 25 dấu đen"
@@ -9353,10 +10638,10 @@ local Text_Event = readonly({
     Text = "đường hầm đơn hàng"
   },
   Event_6927_ChoiceDesc1 = {
-    Text = "[Nhiễm「(Skill.Arg1)」, nhận di vật:(「(RelicConfig.Arg2)」]"
+    Text = "[Nhiễm \"(Skill.Arg1)\", nhận Di vật: \"(RelicConfig.Arg2)\"]"
   },
   Event_6927_ChoiceDesc2 = {
-    Text = "[Chọn 1 thẻ từ 3 thẻ lệnh để nhận được dấu ấn:「(EnchantConfig.Arg1)」]"
+    Text = "[Chọn 1 thẻ từ 3 thẻ lệnh để nhận được dấu ấn:\"(EnchantConfig.Arg1)\"]"
   },
   Event_6927_Desc = {
     Text = "Sự kiện 203 (đang phát triển), chưa phải hiệu ứng cuối cùng"
@@ -9399,13 +10684,13 @@ local Text_Event = readonly({
     Text = "Giao tiếp khẩn cấp"
   },
   Event_6931_ChoiceDesc1 = {
-    Text = "[Ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:「(EnchantConfig.Arg1)」]"
+    Text = "[Ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:\"(EnchantConfig.Arg1)\"]"
   },
   Event_6931_ChoiceDesc2 = {
-    Text = "[Ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:「(EnchantConfig.Arg1)」]"
+    Text = "[Ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:\"(EnchantConfig.Arg1)\"]"
   },
   Event_6931_ChoiceDesc3 = {
-    Text = "[Ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:「(EnchantConfig.Arg1)」]"
+    Text = "[Ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:\"(EnchantConfig.Arg1)\"]"
   },
   Event_6931_Desc = {
     Text = "Sự kiện 205 (đang phát triển), chưa phải hiệu ứng cuối cùng"
@@ -9414,10 +10699,10 @@ local Text_Event = readonly({
     Text = "Sự kiện 205 (đang trong quá trình phát triển)"
   },
   Event_6932_ChoiceDesc1 = {
-    Text = "[Nhận di vật:(「(RelicConfig.Arg1)」]"
+    Text = "[Nhận di vật:(\"(RelicConfig.Arg1)\"]"
   },
   Event_6932_ChoiceDesc2 = {
-    Text = "[Nhận di vật:(「(RelicConfig.Arg1)」]"
+    Text = "[Nhận di vật:(\"(RelicConfig.Arg1)\"]"
   },
   Event_6932_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -9838,7 +11123,7 @@ local Text_Event = readonly({
   },
   Event_6980_ChoiceDesc1 = {Text = "[đi]"},
   Event_6980_Desc = {
-    Text = "「Bạn là 『mẹ』 của Lily, nhưng chỉ sử dụng cô ấy như một công cụ cho nghiên cứu và chiến đấu,」 bạn đáp lại, 「trẻ nhỏ có thể vâng lời mẹ, nhưng bạn không thực sự là 『mẹ』 của Lily.」"
+    Text = "\"Bạn là 'mẹ' của Lily, nhưng chỉ sử dụng cô ấy như một công cụ cho nghiên cứu và chiến đấu,\" bạn đáp lại, \"trẻ nhỏ có thể vâng lời mẹ, nhưng bạn không thực sự là 'mẹ' của Lily.\""
   },
   Event_6980_Name = {
     Text = "Lựa chọn của cô ấy"
@@ -10356,10 +11641,10 @@ local Text_Event = readonly({
     Text = "Hình bóng trong sương mù"
   },
   Event_7029_ChoiceDesc1 = {
-    Text = "[Người nhận: Phòng giáo vụ]Nhận di vật bạc「(RelicConfig.Arg1)」"
+    Text = "[Người nhận: Phòng giáo vụ]Nhận di vật bạc\"(RelicConfig.Arg1)\""
   },
   Event_7029_ChoiceDesc2 = {
-    Text = "[Người nhận: Đối tác]Nhận di vật bạc「(RelicConfig.Arg1)」"
+    Text = "[Người nhận: Đối tác]Nhận di vật bạc\"(RelicConfig.Arg1)\""
   },
   Event_7029_Desc = {
     Text = "Ngay khi viết xuống tên người nhận, giấy viết thư bốc lên làn khói dày đặc. Một bàn tay vô hình xuyên qua không gian, mạnh mẽ giật lấy tờ giấy viết thư từ tay bạn—\n kèm theo một âm thanh giống như tiếng nhai, cơ thể bạn bỗng trở nên nặng nề. \n Nhưng di vật trong tay lại cho bạn biết, chuyến đi này cũng không phải hoàn toàn không có thu hoạch."
@@ -10513,7 +11798,7 @@ local Text_Event = readonly({
     Text = "Đăng ký cơ quan"
   },
   Event_7047_ChoiceDesc1 = {
-    Text = "[Chọn「Nhận phúc lành」]Mất tất cả dấu đen. Nhận được 1 sáng tạo vàng."
+    Text = "[Chọn\"Nhận phúc lành\"]Mất tất cả dấu đen. Nhận được 1 sáng tạo vàng."
   },
   Event_7047_Desc = {
     Text = "Một cục bùn đen xuất hiện trước mặt bạn, run rẩy đưa ra một bản văn kiện. \n \"Hiện tại tôi không tiện xuất diện... nhưng bạn có thể tìm hiểu về dịch vụ tùy chỉnh của chúng tôi...\"\n Giọng nữ từ trong lồng ngực bùn đen vang lên, hơi hoảng loạn, dường như đang trốn tránh gì đó. \n \"Phúc lành của Tiên nữ sẽ có hiệu lực dựa trên cấp độ hội viên, đảm bảo công bằng cho mọi người.\"\n \"Ký, mau ký!\""
@@ -10525,7 +11810,7 @@ local Text_Event = readonly({
     Text = "[Dỏng tai lắng nghe] nhận được bạc tạo vật \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_7048_ChoiceDesc2 = {
-    Text = "[tiến lên kiểm tra]tất cả các thân thể được đánh thức hồi 50 điên cuồng, nhiễm 「(Skill.Arg1)」"
+    Text = "[tiến lên kiểm tra]tất cả các thân thể được đánh thức hồi 50 điên cuồng, nhiễm \"(Skill.Arg1)\""
   },
   Event_7048_ChoiceDesc3 = {
     Text = "[trực tiếp rời đi] nhận được một trong ba lựa chọn khắcăng"
@@ -10643,10 +11928,10 @@ local Text_Event = readonly({
     Text = "Chứng minh sự tồn tại"
   },
   Event_7062_ChoiceDesc1 = {
-    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải 「(Skill.Arg1)」"
+    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải \"(Skill.Arg1)\""
   },
   Event_7062_Desc = {
-    Text = "Hình dáng mờ ảo dần dần rõ ràng, đó không phải là thân thể bị ăn mòn, cũng không phải là thảm họa, mà là Clementine không có cánh, vẻ mặt bình thường. \n「Thật trùng hợp, bạn cũng đến ngắm trăng sao?」Cô ấy cười nói, nhưng bạn cảm thấy một cơn chóng mặt, 「Đêm sương mù dày đặc, vẫn cần phải cẩn thận hơn đấy.」\n「Những tiểu quỷ ở đây, không mấy khi ngoan ngoãn đâu.」"
+    Text = "Hình dáng mờ ảo dần dần rõ ràng, đó không phải là thân thể bị ăn mòn, cũng không phải là thảm họa, mà là Clementine không có cánh, vẻ mặt bình thường. \n\"Thật trùng hợp, bạn cũng đến ngắm trăng sao?\"Cô ấy cười nói, nhưng bạn cảm thấy một cơn chóng mặt, \"Đêm sương mù dày đặc, vẫn cần phải cẩn thận hơn đấy.\"\n\"Những tiểu quỷ ở đây, không mấy khi ngoan ngoãn đâu.\""
   },
   Event_7062_Name = {
     Text = "Hình bóng trong sương mù"
@@ -10680,7 +11965,7 @@ local Text_Event = readonly({
     Text = "[Họ đang tìm kiếm một vật phẩm] sao chép một lá bài từ bộ bài, nhiễm [(Skill.Arg1)]"
   },
   Event_7065_Desc = {
-    Text = "Tại sao đám tín đồ cầm đèn lại đột nhiên xuất hiện ở Làng Lai? Có quá nhiều bí ẩn ở đây. \n Chó địa ngục Cerberus, giám đốc bệnh viện tâm thần Làng Lai Francis, Hiệp hội Điêu khắc gia, Hội Giáo đèn lồng… \n Chắc chắn có một nguồn gốc nào đó đã tập hợp họ lại ở cái thị trấn không đông đúc này. \n Máy đánh chữ đột nhiên tự động phun mực, như thể đang dẫn bạn đến việc nhập vào điều gì đó."
+    Text = "Vì sao đám tín đồ cầm đèn lại đột nhiên xuất hiện ở Làng Lai? Bí ẩn ở nơi này quá nhiều.\nChó địa ngục Cerberus, Viện trưởng Viện Tâm thần Lai Phrăng-xi, Hiệp hội Nhà điêu khắc, Giáo hội Đèn cầm tay…\nNhất định có một nguồn cơn nào đó đã tập hợp họ lại ở thị trấn vốn chẳng đông đúc người này.\nMáy đánh chữ bỗng tự động phun mực ra, như đang dẫn dụ bạn tiến lại nhập vào thứ gì đó."
   },
   Event_7065_Name = {
     Text = "Phương pháp nhập bí ẩn"
@@ -11125,7 +12410,7 @@ local Text_Event = readonly({
   },
   Event_7111_ChoiceDesc1 = {Text = "[đi]"},
   Event_7111_Desc = {
-    Text = "Cuộc cờ bạc này là một trò lừa đảo lớn! \n Bạn đứng bật dậy, nhưng cảm thấy một cơn chóng mặt. \n Các viên xúc xắc phát ra tiếng vo ve ồn ào, những âm thanh đầy mê hoặc không ngừng vang vọng trong đầu bạn: \n 「Chỉ một lần… lần cuối cùng…」"
+    Text = "Cuộc cờ bạc này là một trò lừa đảo lớn! \n Bạn đứng bật dậy, nhưng cảm thấy một cơn chóng mặt. \n Các viên xúc xắc phát ra tiếng vo ve ồn ào, những âm thanh đầy mê hoặc không ngừng vang vọng trong đầu bạn: \n \"Chỉ một lần… lần cuối cùng…\""
   },
   Event_7111_Name = {
     Text = "Cuộc cờ bạc vô tận"
@@ -11140,7 +12425,7 @@ local Text_Event = readonly({
     Text = "[đặt lại vào ngăn kéo] nhận 25 dấu đen"
   },
   Event_7112_Desc = {
-    Text = "Trong ngăn kéo thứ hai bên phải bàn làm việc, một viên bạc tâm đã được tạo hình cô đơn nằm đó. Khi bạn nhẹ nhàng chạm vào, bạn nghe thấy tiếng rít của cơn bão, hòa quyện với âm thanh vỡ vụn của những hạt tuyết, cùng với tiếng sáo rên rỉ……"
+    Text = "Trong ngăn kéo thứ hai bên tay phải bàn làm việc, có một khối bạc tâm đã thành hình nằm trơ trọi. Khi khẽ chạm vào nó, bạn nghe thấy tiếng gầm rít của bão táp, hòa lẫn tiếng vụn vỡ của những hạt tuyết cọ xát, xen lẫn tiếng sáo ai oán nghẹn ngào…"
   },
   Event_7112_Name = {
     Text = "bạc tâm cô đơn"
@@ -11351,7 +12636,7 @@ local Text_Event = readonly({
   },
   Event_7134_ChoiceDesc1 = {Text = "[đi]"},
   Event_7134_Desc = {
-    Text = "Thân thể tàn khuyết với đôi đồng tử trắng bệch từ từ chuyển động, nhìn theo bóng dáng bạn rời đi, và nở một nụ cười thảm đạm."
+    Text = "Tròng mắt nhợt nhạt trên cơ thể tàn khuyết kia chậm rãi đảo quanh, chăm chú nhìn theo bóng lưng rời đi của bạn, nở một nụ cười ảm đạm."
   },
   Event_7134_Name = {
     Text = "Lắp ráp tàn dư"
@@ -11438,10 +12723,10 @@ local Text_Event = readonly({
     Text = "Sống bị giam cầm"
   },
   Event_7144_ChoiceDesc1 = {
-    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải 「(Skill.Arg1)」"
+    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải \"(Skill.Arg1)\""
   },
   Event_7144_Desc = {
-    Text = "Gương mặt của cô gái trầm tĩnh như ánh trăng đêm nay, cô không đáp lại bạn, nhưng đã giơ cao chiếc la bàn trong tay—— cô đang run rẩy, việc giơ cao chiếc la bàn nhỏ bé dường như đã dùng hết sức sống của cô."
+    Text = "Gương mặt thiếu nữ trầm tĩnh như ánh trăng đêm nay, cô không đáp lại bạn, mà giơ cao chiếc la bàn trong tay — cô đang run rẩy, nâng chiếc la bàn nhỏ bé dường như đã vắt kiệt sinh mệnh của cô."
   },
   Event_7144_Name = {
     Text = "Gái mặc váy trắng"
@@ -11512,7 +12797,7 @@ local Text_Event = readonly({
     Text = "Đối tượng truy đuổi"
   },
   Event_7152_ChoiceDesc1 = {
-    Text = "[cẩn thận xem xét]sẽ nâng cấp 1 bạc sáng tạo thành sáng tạo vàng「(RelicConfig.Arg1)」"
+    Text = "[cẩn thận xem xét]sẽ nâng cấp 1 bạc sáng tạo thành sáng tạo vàng\"(RelicConfig.Arg1)\""
   },
   Event_7152_ChoiceDesc2 = {
     Text = "[Cố gắng lắng nghe] nhận được vật tạo vàng \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\" và \"(Skill.Arg3)\""
@@ -11663,7 +12948,7 @@ local Text_Event = readonly({
     Text = "Điều không nên tồn tại"
   },
   Event_7165_ChoiceDesc1 = {
-    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải 「(Skill.Arg1)」"
+    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải \"(Skill.Arg1)\""
   },
   Event_7165_Desc = {
     Text = "Bạn bắt đầu cảm thấy mệt mỏi. \nÝ thức dẫn dắt bạn, vượt qua ao hồ, vượt qua núi cao, \nbay ra ngoài ánh sáng mặt trời, bay tới những năm ánh sáng xa xôi, \ntới nơi khởi nguồn duy nhất của vũ trụ... cái nôi của sự sống."
@@ -11781,7 +13066,7 @@ local Text_Event = readonly({
     Text = "Bóng của Điều tra viên"
   },
   Event_7177_ChoiceDesc1 = {
-    Text = "[nhiễm phải 「(Skill.Arg1)」, nhận được bạc tạo vật 「(RelicConfig.Arg2)」]"
+    Text = "[nhiễm phải \"(Skill.Arg1)\", nhận được bạc tạo vật \"(RelicConfig.Arg2)\"]"
   },
   Event_7177_ChoiceDesc2 = {
     Text = "[rời đi] nhận được 25 dấu đen"
@@ -11829,7 +13114,7 @@ local Text_Event = readonly({
     Text = "Luật của Logan"
   },
   Event_7181_ChoiceDesc1 = {
-    Text = "[nhiễm phải 「(Skill.Arg1)」, nhận được bạc tạo vật 「(RelicConfig.Arg2)」]"
+    Text = "[nhiễm phải \"(Skill.Arg1)\", nhận được bạc tạo vật \"(RelicConfig.Arg2)\"]"
   },
   Event_7181_ChoiceDesc2 = {
     Text = "[rời đi] nhận được 25 dấu đen"
@@ -11841,7 +13126,7 @@ local Text_Event = readonly({
     Text = "Sự kiện 304 (đang phát triển)"
   },
   Event_7182_ChoiceDesc1 = {
-    Text = "[nhiễm phải 「(Skill.Arg1)」, nhận được bạc tạo vật 「(RelicConfig.Arg2)」]"
+    Text = "[nhiễm phải \"(Skill.Arg1)\", nhận được bạc tạo vật \"(RelicConfig.Arg2)\"]"
   },
   Event_7182_ChoiceDesc2 = {
     Text = "[rời đi] nhận được 25 dấu đen"
@@ -12112,10 +13397,10 @@ local Text_Event = readonly({
     Text = "Giọng ngoài thế giới"
   },
   Event_7211_ChoiceDesc1 = {
-    Text = "[Chọn 1 thẻ để nhận dấu ấn:「(EnchantConfig.Arg1)」]Thử nghiệm dấu ấn"
+    Text = "[Chọn 1 thẻ để nhận dấu ấn:\"(EnchantConfig.Arg1)\"]Thử nghiệm dấu ấn"
   },
   Event_7211_ChoiceDesc2 = {
-    Text = "[Chọn 1 thẻ để nhận dấu ấn:「(EnchantConfig.Arg1)」]Thử nghiệm gói rơi"
+    Text = "[Chọn 1 thẻ để nhận dấu ấn:\"(EnchantConfig.Arg1)\"]Thử nghiệm gói rơi"
   },
   Event_7211_Desc = {
     Text = "Kiểm tra khắcăng chỉ định"
@@ -12227,7 +13512,7 @@ local Text_Event = readonly({
   },
   Event_7226_ChoiceDesc1 = {Text = "[đi]"},
   Event_7226_Desc = {
-    Text = "「Tất nhiên, tôi đã tận mắt chứng kiến sự tiêu vong.」 bạn trả lời. \nĐúng vậy, đó chỉ là cái chết bạo lực của một con chuột, một trái tim bị mục nát, và lễ tang của một bó hoa diên vĩ 「và」 một đêm tối."
+    Text = "\"Tất nhiên, tôi đã tận mắt chứng kiến sự tiêu vong.\" bạn trả lời. \nĐúng vậy, đó chỉ là cái chết bạo lực của một con chuột, một trái tim bị mục nát, và lễ tang của một bó hoa diên vĩ \"và\" một đêm tối."
   },
   Event_7226_Name = {
     Text = "Thần quốc bị lãng quên"
@@ -12249,7 +13534,7 @@ local Text_Event = readonly({
     Text = "[đánh bỏ nó] nhận được 50 dấu đen"
   },
   Event_7228_Desc = {
-    Text = "Một tờ giấy vàng ố rơi ra từ chiếc áo choàng của đám tín đồ cầm đèn. \n Trên giấy có rất nhiều văn bản kỳ lạ được viết, có cái giống như ký hiệu hình tượng, có cái thì kỳ quái vươn lên, có cái chữ còn chồng chéo lên nhau, chỉ có một ít chữ có thể nhận ra một cách khó khăn. \n Tiêu đề là《@2 Sự ra đời của Con Thánh》"
+    Text = "Một tờ giấy vàng ố rơi ra từ chiếc áo choàng của đám tín đồ cầm đèn. \n Trên giấy có rất nhiều văn bản kỳ lạ được viết, có cái giống như ký hiệu hình tượng, có cái thì kỳ quái vươn lên, có cái chữ còn chồng chéo lên nhau, chỉ có một ít chữ có thể nhận ra một cách khó khăn. \n Tiêu đề là\"@2 Sự ra đời của Con Thánh\""
   },
   Event_7228_Name = {
     Text = "Lệnh bí mật·dưới"
@@ -12972,7 +14257,7 @@ local Text_Event = readonly({
     Text = "Người sử dụng chìa khóa bạc"
   },
   Event_7306_ChoiceDesc1 = {
-    Text = "[bị nhiễm 「(Skill.Arg1)」, nhận được vật tạo vàng 「(RelicConfig.Arg2)」]"
+    Text = "[bị nhiễm \"(Skill.Arg1)\", nhận được vật tạo vàng \"(RelicConfig.Arg2)\"]"
   },
   Event_7306_ChoiceDesc2 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -13027,7 +14312,7 @@ local Text_Event = readonly({
     Text = "Giọng ngoài thế giới"
   },
   Event_7311_ChoiceDesc1 = {
-    Text = "[bị nhiễm 「(Skill.Arg1)」, nhận được vật tạo vàng 「(RelicConfig.Arg2)」]"
+    Text = "[bị nhiễm \"(Skill.Arg1)\", nhận được vật tạo vàng \"(RelicConfig.Arg2)\"]"
   },
   Event_7311_ChoiceDesc2 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -13352,7 +14637,7 @@ local Text_Event = readonly({
     Text = "Sống bị giam cầm"
   },
   Event_7349_ChoiceDesc1 = {
-    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải 「(Skill.Arg1)」"
+    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải \"(Skill.Arg1)\""
   },
   Event_7349_Desc = {
     Text = "Cô ấy đáng lẽ phải rơi nước mắt, không ai xứng đáng hơn cô ấy để khóc. \nNhưng tại sao cô ấy không khóc mà chỉ đứng ngoài cuộc? Giống như những người đang quỳ lạy kia không liên quan đến cô ấy…"
@@ -13601,7 +14886,7 @@ local Text_Event = readonly({
   },
   Event_7378_Name = {Text = "Góc nâng"},
   Event_7379_ChoiceDesc1 = {
-    Text = "[bị nhiễm 「(Skill.Arg1)」, nhận được vật tạo vàng 「(RelicConfig.Arg2)」]"
+    Text = "[bị nhiễm \"(Skill.Arg1)\", nhận được vật tạo vàng \"(RelicConfig.Arg2)\"]"
   },
   Event_7379_ChoiceDesc2 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -13868,7 +15153,7 @@ local Text_Event = readonly({
     Text = "Galeri chân dung"
   },
   Event_7404_ChoiceDesc1 = {
-    Text = "[Bỏ qua cho cô ấy]nhận được vật bị nguyền rủa 「(RelicConfig.Arg1)」, nhiễm 「(Skill.Arg2)」"
+    Text = "[Bỏ qua cho cô ấy]nhận được vật bị nguyền rủa \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_7404_ChoiceDesc2 = {
     Text = "[Giúp đỡ cô ấy] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: [(EnchantConfig.Arg1)]"
@@ -13923,7 +15208,7 @@ local Text_Event = readonly({
   },
   Event_7408_ChoiceDesc1 = {Text = "[đi]"},
   Event_7408_Desc = {
-    Text = "「Tôi không quen biết đứa trẻ đó, nhưng tôi có một giả thuyết về Francis. Tôi nghĩ rằng, cảm xúc chi phối cô ấy, giúp cô ấy có được lực lượng『thấy』, là sự hối tiếc mãnh liệt. Không biết cô ấy sẽ đưa ra những lựa chọn như thế nào vì sự hối tiếc này…」"
+    Text = "\"Tôi không quen biết đứa trẻ đó, nhưng tôi có một giả thuyết về Francis. Tôi nghĩ rằng, cảm xúc chi phối cô ấy, giúp cô ấy có được lực lượng'thấy', là sự hối tiếc mãnh liệt. Không biết cô ấy sẽ đưa ra những lựa chọn như thế nào vì sự hối tiếc này…\""
   },
   Event_7408_Name = {
     Text = "Thời gian gợi ý"
@@ -13932,7 +15217,7 @@ local Text_Event = readonly({
     Text = "[rút giấy ra] xóa 1 thẻ bài"
   },
   Event_7409_ChoiceDesc2 = {
-    Text = "[Bây giờ không phải là lúc]Nhận「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」"
+    Text = "[Bây giờ không phải là lúc]Nhận\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\""
   },
   Event_7409_Desc = {
     Text = "Chiếc máy đánh chữ di động trong vali bất ngờ tự hoạt động, in ra nửa trang chữ viết xiên vẹo. \n \"Bạn đã thấy Ngài rồi, Ngài đang ở bên cạnh bạn, những bóng tối bị ô nhiễm bởi sự điên rồ, cuồng nhiệt...đừng nhìn thẳng vào đường nét của Ngài.\""
@@ -14175,7 +15460,7 @@ local Text_Event = readonly({
     Text = "Lời cầu nguyện của organ"
   },
   Event_74166_ChoiceDesc1 = {
-    Text = "[chống đỡ quái vật]chọn 1 sáng tạo biến thành vật tạo vàng「(RelicConfig.Arg1)」"
+    Text = "[chống đỡ quái vật]chọn 1 sáng tạo biến thành vật tạo vàng\"(RelicConfig.Arg1)\""
   },
   Event_74166_ChoiceDesc2 = {
     Text = "[Nhặt lên ngôi sao] nhận được sáng tạo bạc \"(RelicConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
@@ -14212,7 +15497,7 @@ local Text_Event = readonly({
     Text = "[giữ khoảng cách] nhận được 25 dấu đen"
   },
   Event_74169_ChoiceDesc2 = {
-    Text = "[Thể hiện lòng thương xót]nhận được bạc tạo vật「(RelicConfig.Arg1)」, nhiễm「(Skill.Arg2)」"
+    Text = "[Thể hiện lòng thương xót]nhận được bạc tạo vật\"(RelicConfig.Arg1)\", nhiễm\"(Skill.Arg2)\""
   },
   Event_74169_Desc = {
     Text = "Họ đổ xô đến từ dưới chân bạn. \nQua những khuôn mặt mờ ảo trong đau khổ, bạn nhìn thấy bóng mình bị kéo dãn. \nBạn thực sự có đặc quyền để phán xét họ sao?"
@@ -14347,13 +15632,13 @@ local Text_Event = readonly({
     Text = "Ánh nhìn cuối cùng"
   },
   Event_7418_ChoiceDesc1 = {
-    Text = "[ có nhiệm vụ sáng tạo 1, nhận được vật sáng tạo vàng 「(RelicConfig.Arg1)」 ]"
+    Text = "[ có nhiệm vụ sáng tạo 1, nhận được vật sáng tạo vàng \"(RelicConfig.Arg1)\" ]"
   },
   Event_7418_ChoiceDesc2 = {
-    Text = "[có nhiệm vụ sáng tạo 2, nhận được vật tạo vàng 「(RelicConfig.Arg1)」]"
+    Text = "[có nhiệm vụ sáng tạo 2, nhận được vật tạo vàng \"(RelicConfig.Arg1)\"]"
   },
   Event_7418_ChoiceDesc3 = {
-    Text = "[Ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:「(EnchantConfig.Arg1)」]"
+    Text = "[Ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:\"(EnchantConfig.Arg1)\"]"
   },
   Event_7418_Desc = {
     Text = "Sự kiện 254 (đang phát triển), đây không phải là hiệu ứng cuối cùng"
@@ -14362,13 +15647,13 @@ local Text_Event = readonly({
     Text = "Sự kiện 254 (đang trong giai đoạn phát triển)"
   },
   Event_7419_ChoiceDesc1 = {
-    Text = "[Nộp dấu ấn đặc biệt 1, ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:「(EnchantConfig.Arg1)」]"
+    Text = "[Nộp dấu ấn đặc biệt 1, ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:\"(EnchantConfig.Arg1)\"]"
   },
   Event_7419_ChoiceDesc2 = {
-    Text = "[Nộp dấu ấn đặc biệt 2, ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:「(EnchantConfig.Arg1)」]"
+    Text = "[Nộp dấu ấn đặc biệt 2, ngẫu nhiên 1 thẻ lệnh nhận dấu ấn:\"(EnchantConfig.Arg1)\"]"
   },
   Event_7419_ChoiceDesc3 = {
-    Text = "[Nhiễm 「(Skill.Arg1)」và 「(Skill.Arg2)」, nhận được vật tạo vàng 「(RelicConfig.Arg3)」]"
+    Text = "[Nhiễm \"(Skill.Arg1)\"và \"(Skill.Arg2)\", nhận được vật tạo vàng \"(RelicConfig.Arg3)\"]"
   },
   Event_7419_Desc = {
     Text = "Sự kiện 255 (đang phát triển), chưa phải là phiên bản hoàn chỉnh"
@@ -15102,7 +16387,7 @@ local Text_Event = readonly({
     Text = "Đầm lầy Tối"
   },
   Event_7486_ChoiceDesc1 = {
-    Text = "[struggle] nhiễm \"(Skill.Arg1)\", nhận bạc sáng tạo \"(RelicConfig.Arg2)\"]"
+    Text = "[Vùng vẫy] Nhiễm \"(Skill.Arg1)\", nhận bạc tạo vật \"(RelicConfig.Arg2)\""
   },
   Event_7486_ChoiceDesc2 = {
     Text = "[Bỏ qua] nhiễm \"(Skill.Arg1)\", nhận được bạc sáng tạo \"(RelicConfig.Arg2)\""
@@ -15213,7 +16498,7 @@ local Text_Event = readonly({
   },
   Event_7495_Name = {Text = "Sâu lún"},
   Event_7496_ChoiceDesc1 = {
-    Text = "[Người nhận: ∞]Nhiễm「(Skill.Arg1)」"
+    Text = "[Người nhận: ∞]Nhiễm\"(Skill.Arg1)\""
   },
   Event_7496_ChoiceDesc2 = {
     Text = "[Người nhận: Bản thân]Xóa 1 thẻ"
@@ -15249,7 +16534,7 @@ local Text_Event = readonly({
     Text = "[rời đi] nhận được 25 dấu đen"
   },
   Event_7498_Desc = {
-    Text = "Máy đánh chữ đột ngột phun ra mực, dấu chấm than trên đó nhiều đến mức chói mắt. \n「Đóa, cô còn ổn không??? Người giữ bí mật đã biến mất, và cô cũng vậy! Xin vui lòng báo tin nếu cô vẫn an toàn! Nếu tiếp tục đợi, chắc chắn tóc của William sẽ rụng sạch"
+    Text = "Máy đánh chữ đột ngột phun ra mực, dấu chấm than trên đó nhiều đến mức chói mắt. \n\"Đóa, cô còn ổn không??? Người giữ bí mật đã biến mất, và cô cũng vậy! Xin vui lòng báo tin nếu cô vẫn an toàn! Nếu tiếp tục đợi, chắc chắn tóc của William sẽ rụng sạch"
   },
   Event_7498_Name = {
     Text = "Giao tiếp khẩn cấp"
@@ -15749,7 +17034,7 @@ local Text_Event = readonly({
     Text = "[Rời đi] Khi số lượng thân thể được đánh thức ít hơn 3, nhận được bạc sáng tạo [(RelicConfig.Arg1)]"
   },
   Event_7549_ChoiceDesc2 = {
-    Text = "[Khi rời đi] Khi có ít nhất 3 thân thể đã thức tỉnh, nhận được vật tạo vàng [(RelicConfig.Arg1)]"
+    Text = "[Rời đi] Khi số lượng Thể thức tỉnh đã thức tỉnh có ít nhất 3, nhận vật tạo vàng \"(RelicConfig.Arg1)\""
   },
   Event_7549_Desc = {
     Text = "Bạn không để ý đến vết tích này, bước đi về phía trước. \n<Italic:thức tỉnh linh tri thức nặng nề biết bao>, vết tích ngày càng mở rộng, ngày càng uốn lượn theo bước chân của bạn, dường như bất cứ lúc nào cũng có thể từ khe nứt vươn ra một bàn tay, kéo bạn vào sâu thẳm."
@@ -15880,7 +17165,7 @@ local Text_Event = readonly({
     Text = "[đã nghe nói]"
   },
   Event_7563_Desc = {
-    Text = "「Bạn học sinh này, có thể dành chút thời gian của bạn cho tôi được không? \n Tôi hy vọng có thể làm phiền các bạn vài phút để giới thiệu về những truyền thuyết dân gian địa phương. \n Các bạn đã nghe nói về một sinh vật tên là『Khuyển Thần Địa Ngục』chưa?」"
+    Text = "\"Bạn học sinh này, có thể dành chút thời gian của bạn cho tôi được không? \n Tôi hy vọng có thể làm phiền các bạn vài phút để giới thiệu về những truyền thuyết dân gian địa phương. \n Các bạn đã nghe nói về một sinh vật tên là'Khuyển Thần Địa Ngục'chưa?\""
   },
   Event_7563_Name = {
     Text = "Bạn đồng hành kỳ quặc Ⅰ"
@@ -16193,7 +17478,7 @@ local Text_Event = readonly({
     Text = "[châm chọc nó] nhiễm [(Skill.Arg1)], lại ngẫu nhiên khắc ấn"
   },
   Event_7600_Desc = {
-    Text = "Jenkins nói: Johnny! Cậu thật sự khác xưa... khác hoàn toàn về mọi mặt.\nCậu nói: cậu đúng là một bộ não vừa siêng năng vừa đầy khát vọng.\nBộ não ngọ nguậy một chút, rõ ràng là rất vui mừng.\nBộ não nói: Nào! Vì các cậu đã công nhận thành tựu hiện tại của tôi, tôi sẽ truyền đạt cho các cậu toàn bộ kiến thức cả đời của tôi..."
+    Text = "Jenkin nói: Johnny! Cậu thực sự… khác xa ngày xưa đấy, dù nhìn từ bất kỳ khía cạnh nào.\nBạn nói: Cậu quả là một bộ não vừa chăm chỉ lại vừa có hoài bão.\nBộ não vặn vẹo ngọ nguậy mấy cái, rõ ràng là rất vui vẻ.\nBộ não nói: Tới đi! Đã các người công nhận thành tựu hiện tại của ta như vậy, thì ta sẽ truyền thụ cho các người toàn bộ sở học cả đời của ta…"
   },
   Event_7600_Name = {
     Text = "Não triết học"
@@ -16214,7 +17499,7 @@ local Text_Event = readonly({
     Text = "khẩu vị kém"
   },
   Event_7602_ChoiceDesc1 = {
-    Text = "[ có sáng tạo đặc biệt, nhận được vật tạo vàng 「(RelicConfig.Arg1)」 ]"
+    Text = "[ có sáng tạo đặc biệt, nhận được vật tạo vàng \"(RelicConfig.Arg1)\" ]"
   },
   Event_7602_ChoiceDesc2 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -16510,7 +17795,7 @@ local Text_Event = readonly({
     Text = "Bạn chọn con đường, kéo Tiểu William chạy nhanh như gió.\nMay thay, lựa chọn của bạn là đúng.\nNhững sự ô nhiễm tinh thần, những Clementine giống hệt nhau, cuối cùng đã bị bạn bỏ lại.\nTất nhiên, bạn đã trả giá một số điều."
   },
   Event_80463_Name = {
-    Text = "「Những “Clemantine”」"
+    Text = "\"Những “Clemantine”\""
   },
   Event_80464_ChoiceDesc1 = {Text = "[đi]"},
   Event_80464_Desc = {
@@ -16526,7 +17811,7 @@ local Text_Event = readonly({
     Text = "Bạn chọn con đường, kéo Tiểu William chạy nhanh như gió.\nMay thay, lựa chọn của bạn là đúng.\nNhững sự ô nhiễm tinh thần, những Clementine giống hệt nhau, cuối cùng đã bị bạn bỏ lại.\nTất nhiên, bạn đã trả giá một số điều."
   },
   Event_80465_Name = {
-    Text = "「Những “Clemantine”」"
+    Text = "\"Những “Clemantine”\""
   },
   Event_80466_ChoiceDesc1 = {Text = "[đi]"},
   Event_80466_Desc = {
@@ -16554,7 +17839,7 @@ local Text_Event = readonly({
     Text = "Gọi trong giấc mơ"
   },
   Event_80469_ChoiceDesc1 = {
-    Text = "[Bắt đầu「Công việc」]xóa 1 thẻ lệnh, nhận Ấn ký đen Arg1"
+    Text = "[Bắt đầu\"Công việc\"]xóa 1 thẻ lệnh, nhận Ấn ký đen Arg1"
   },
   Event_80469_ChoiceDesc2 = {Text = "[Lùi xa]"},
   Event_80469_Desc = {
@@ -16625,7 +17910,7 @@ local Text_Event = readonly({
     Text = "Âm hồn đang đấu tranh"
   },
   Event_80476_ChoiceDesc1 = {
-    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải 「(Skill.Arg1)」"
+    Text = "[rời đi] nhận được 3 chọn 1 vật phẩm bạc, nhiễm phải \"(Skill.Arg1)\""
   },
   Event_80476_Desc = {
     Text = "\"A a a a——\"\nBạn mở miệng, hô lớn, tiếng nói như chẳng phải là hét, mà như đang kêu gào.\nNhững vẩy côn trùng đã bị kéo ra lại mọc trở lại, và lý trí sụp đổ, không bao giờ trở lại."
@@ -16643,7 +17928,7 @@ local Text_Event = readonly({
     Text = "Thử nghiệm đặc biệt"
   },
   Event_80478_ChoiceDesc1 = {
-    Text = "[Bắt đầu「Công việc」]xóa 1 thẻ lệnh, nhận Ấn ký đen Arg1"
+    Text = "[Bắt đầu\"Công việc\"]xóa 1 thẻ lệnh, nhận Ấn ký đen Arg1"
   },
   Event_80478_ChoiceDesc2 = {Text = "[Lùi xa]"},
   Event_80478_Desc = {
@@ -16662,10 +17947,10 @@ local Text_Event = readonly({
     Text = "Bóng dáng quen thuộc theo sát sau lưng bạn, không chỉ một hai, mà là hàng chục hàng trăm.\n Hành lang chật chội không thể chứa được nhiều \"Klémentin\" như vậy, cho nên, có \"Klémentin\" bị đẩy ngã xuống đất, có \"Klémentin\" bị giẫm nát.\n Nhưng họ đồng loạt gọi bạn, lặp lại câu nói khiến bạn rơi vào ô nhiễm tinh thần.\n \"Tại sao phải chạy trốn? Tôi chỉ muốn tư vấn tâm lý cho bạn thôi.\" \n Còn bạn, chạy điên cuồng trong hành lang của viện dưỡng lão, đối mặt với ngã rẽ của lựa chọn."
   },
   Event_80479_Name = {
-    Text = "「Những “Clemantine”」"
+    Text = "\"Những “Clemantine”\""
   },
   Event_80480_ChoiceDesc1 = {
-    Text = "[Bắt đầu「Công việc」]xóa 1 thẻ lệnh, nhận Ấn ký đen Arg1"
+    Text = "[Bắt đầu\"Công việc\"]xóa 1 thẻ lệnh, nhận Ấn ký đen Arg1"
   },
   Event_80480_ChoiceDesc2 = {Text = "[Lùi xa]"},
   Event_80480_Desc = {
@@ -16704,7 +17989,7 @@ local Text_Event = readonly({
     Text = "[Xua đuổi bướm] 1 thẻ lệnh ngẫu nhiên nhận Khắc ấn: \"(EnchantConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_80597_ChoiceDesc2 = {
-    Text = "[Lắng nghe ước nguyện]chọn 1 trong 3 thẻ lệnh nhận Lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Lắng nghe ước nguyện]chọn 1 trong 3 thẻ lệnh nhận Lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_80597_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 25 dấu đen"
@@ -16723,10 +18008,10 @@ local Text_Event = readonly({
     Text = "Giá của nhân loại"
   },
   Event_80612_ChoiceDesc1 = {
-    Text = "[Cho ăn họ]nhận di vật bạc「(RelicConfig.Arg1)」，chọn nhiễm 1 lần triệu chứng"
+    Text = "[Cho ăn họ]nhận di vật bạc\"(RelicConfig.Arg1)\"，chọn nhiễm 1 lần triệu chứng"
   },
   Event_80612_ChoiceDesc2 = {
-    Text = "[Không để ý]Chọn 1 trong 3 thẻ lệnh để nhận lời cầu nguyện:「(EnchantConfig.Arg1)」, lây nhiễm「(Skill.Arg2)」"
+    Text = "[Không để ý]Chọn 1 trong 3 thẻ lệnh để nhận lời cầu nguyện:\"(EnchantConfig.Arg1)\", lây nhiễm\"(Skill.Arg2)\""
   },
   Event_80612_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 25 dấu đen"
@@ -16742,7 +18027,7 @@ local Text_Event = readonly({
     Text = "\nÂm thanh cười nhẹ nhàng vang lên trong bóng tối.\n \"Tôi đang chờ bạn, đến gặp tôi.\"\n \"Con sâu can đảm.\""
   },
   Event_80613_Name = {
-    Text = "「Sự nhìn trộm của “cô ấy”」"
+    Text = "\"Sự nhìn trộm của “cô ấy”\""
   },
   Event_80614_ChoiceDesc1 = {Text = "[đi]"},
   Event_80614_Desc = {
@@ -16761,7 +18046,7 @@ local Text_Event = readonly({
     Text = "Sự xua đuổi của bạn đã có hiệu quả. Một số thân thể không thấy rõ hình dạng đang vặn vẹo trốn thoát, phần lớn vẫn ở lại.\nHọ không còn cười đùa, không còn ngân nga, mà lại khóc nức nở.\nTiếng khóc trẻ con vang lên bên tai bạn, chỉ lặp đi lặp lại một câu.\n\"Đánh chết quái vật!\""
   },
   Event_80616_Name = {
-    Text = "「Thời thơ ấu của “anh ấy”」"
+    Text = "\"Thời thơ ấu của “anh ấy”\""
   },
   Event_80617_ChoiceDesc1 = {
     Text = "[đi khỏi] nhiễm [(Skill.Arg1)]"
@@ -16790,7 +18075,7 @@ local Text_Event = readonly({
     Text = "Lời quát mắng của bạn hoàn toàn vô tác dụng, ngược lại còn khiến họ càng thêm cuồng nhiệt vui sướng. \n Tiếng cười nói và ngân nga càng lúc càng cao, hát một bài đồng dao khác \n \"William nhỏ, ở lâu đài cổ, chuột ăn người, chạy trong tường. \n Khi đến lúc hiến tế, mọi người đều bị gặm nát.\""
   },
   Event_80619_Name = {
-    Text = "「Thời thơ ấu của “anh ấy”」"
+    Text = "\"Thời thơ ấu của “anh ấy”\""
   },
   Event_80620_ChoiceDesc1 = {
     Text = "[tránh ánh mắt] ngẫu nhiên thức tỉnh 1 thân thể được đánh thức"
@@ -16805,7 +18090,7 @@ local Text_Event = readonly({
     Text = "Mọi thứ trong viện dưỡng lão đều nằm dưới sự kiểm soát và quan sát của cô ấy. Tất nhiên, bạn cũng vậy.\nNhưng cô ấy sẵn sàng mở một mắt và nhắm một mắt cho bạn.\nDù gì, trò chơi phải có qua lại thì mới thú vị."
   },
   Event_80620_Name = {
-    Text = "「Sự nhìn trộm của “cô ấy”」"
+    Text = "\"Sự nhìn trộm của “cô ấy”\""
   },
   Event_80621_ChoiceDesc1 = {Text = "[đi]"},
   Event_80621_Desc = {
@@ -16827,10 +18112,10 @@ local Text_Event = readonly({
   },
   Event_80623_Name = {Text = "Nigel Mann"},
   Event_80624_ChoiceDesc1 = {
-    Text = "[Tấn công mèo đen]50% xác suất nhận 125 Ấn ký đen, 50% xác suất nhiễm「(Skill.Arg2)」"
+    Text = "[Tấn công mèo đen]50% xác suất nhận 125 Ấn ký đen, 50% xác suất nhiễm\"(Skill.Arg2)\""
   },
   Event_80624_ChoiceDesc2 = {
-    Text = "[Học tiếng mèo]75% xác suất nhận 100 Ấn ký đen, 25% xác suất nhiễm「(Skill.Arg2)」"
+    Text = "[Học tiếng mèo]75% xác suất nhận 100 Ấn ký đen, 25% xác suất nhiễm\"(Skill.Arg2)\""
   },
   Event_80624_ChoiceDesc3 = {
     Text = "[Thử vuốt mèo]nhận 50 Ấn ký đen"
@@ -16868,7 +18153,7 @@ local Text_Event = readonly({
     Text = "Cứu chuộc Tối"
   },
   Event_80629_ChoiceDesc1 = {
-    Text = "[Cầu nguyện]ngẫu nhiên đánh thức 1 người đánh thức，nhiễm「(Skill.Arg1)」"
+    Text = "[Cầu nguyện]ngẫu nhiên đánh thức 1 người đánh thức，nhiễm\"(Skill.Arg1)\""
   },
   Event_80629_ChoiceDesc2 = {
     Text = "[Từ chối]nhận 3 chọn 1 Lời cầu nguyện"
@@ -16880,7 +18165,7 @@ local Text_Event = readonly({
     Text = "Cứu chuộc Tối"
   },
   Event_80630_ChoiceDesc1 = {
-    Text = "[Mở phong bì]nhận di vật vàng「(RelicConfig.Arg1)」，nhiễm「(Skill.Arg2)」"
+    Text = "[Mở phong bì]nhận di vật vàng\"(RelicConfig.Arg1)\"，nhiễm\"(Skill.Arg2)\""
   },
   Event_80630_ChoiceDesc2 = {
     Text = "[Đọc] Chọn 1 thẻ lệnh từ 3 thẻ để nhận khắc ấn: [(EnchantConfig.Arg1)]"
@@ -16904,14 +18189,14 @@ local Text_Event = readonly({
     Text = "\nÂm thanh cười nhẹ nhàng vang lên trong bóng tối.\n \"Tôi đang chờ bạn, đến gặp tôi.\"\n \"Con sâu đáng yêu.\""
   },
   Event_80632_Name = {
-    Text = "「Sự nhìn trộm của “cô ấy”」"
+    Text = "\"Sự nhìn trộm của “cô ấy”\""
   },
   Event_80633_ChoiceDesc1 = {Text = "[đi]"},
   Event_80633_Desc = {
     Text = "Dưới sự tấn công của bạn, những hình ảnh xoắn vặn kỳ dị cuối cùng cũng đã trốn thoát。\nXung quanh yên tĩnh, chỉ còn nhịp đập của trái tim bạn đang khóc không thành tiếng。\nThì ra, đây chính là thời thơ ấu của 'ngài'."
   },
   Event_80633_Name = {
-    Text = "「Thời thơ ấu của “anh ấy”」"
+    Text = "\"Thời thơ ấu của “anh ấy”\""
   },
   Event_80635_ChoiceDesc1 = {Text = "[đi]"},
   Event_80635_Desc = {
@@ -16931,10 +18216,10 @@ local Text_Event = readonly({
     Text = "[Chọn từ chối]xóa 1 thẻ lệnh，nhận Ấn ký đen Arg1"
   },
   Event_80637_ChoiceDesc2 = {
-    Text = "[Chọn tuân theo]sao chép 1 thẻ lệnh，nhiễm「(Skill.Arg1)」"
+    Text = "[Chọn tuân theo]sao chép 1 thẻ lệnh，nhiễm\"(Skill.Arg1)\""
   },
   Event_80637_ChoiceDesc3 = {
-    Text = "[Chọn ôm]chọn 1 trong 3 thẻ lệnh nhận Lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Chọn ôm]chọn 1 trong 3 thẻ lệnh nhận Lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_80637_Desc = {
     Text = "\"Tôi là một con chim trong lồng, bị giam trong một cái sân đầy những căn phòng.\"\nBóng dáng mờ nhạt lang thang trong bóng tối, đó là sự níu kéo từ những người đã khuất.\n \"Họ nói, đó là bệnh viện tâm thần, nhưng tôi biết, đó là một cái lồng đặc biệt của con người, giam giữ những con chim tự do không chịu tuân theo quy tắc xã hội.\"\n \"Nhưng nếu chim không thể bay, thì có thể gọi nó là chim không?\"\nNhững nỗi ám ảnh kéo đến gần bạn, cầu xin sự cứu rỗi.\n \"Xin hãy gãy cánh tôi, tôi đã chán ngấy việc bay.\""
@@ -16944,7 +18229,7 @@ local Text_Event = readonly({
   },
   Event_80638_ChoiceDesc1 = {Text = "[đi]"},
   Event_80638_Desc = {
-    Text = "\"...\"\n \"...\"\n \"......\"\nBóng tối đột ngột rung lên, tan biến vào cơ thể bạn.\n \"Bạn bè, hãy tiến lên, để bảo vệ những điều quý giá nhất của mình.\"\n \"Dù chúng ta đã qua đời, nhưng vẫn sẵn lòng vì bạn mơ ước, gửi tặng lời chúc cuối cùng.\""
+    Text = "\"…\"\n\"……\"\n\"………\"\nBóng đen bỗng rung lên, tan vào cơ thể bạn.\n\"Người bạn, hãy tiến lên đi, để bảo vệ điều quý giá nhất của bản thân.\"\n\"Tuy chúng tôi đã khuất, nhưng vẫn nguyện dâng lên lời chúc phúc cuối cùng cho ước mơ của bạn.\""
   },
   Event_80638_Name = {
     Text = "Người rỗng"
@@ -16953,7 +18238,7 @@ local Text_Event = readonly({
     Text = "[Chọn cảm tính]khôi phục Arg1 điểm cuộc sống"
   },
   Event_80639_ChoiceDesc2 = {
-    Text = "[Duy trì lý trí]ngẫu nhiên 1 thẻ lệnh nhận Lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Duy trì lý trí]ngẫu nhiên 1 thẻ lệnh nhận Lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_80639_ChoiceDesc3 = {
     Text = "[Từ chối lựa chọn]nhận 25 Ấn ký đen"
@@ -16965,22 +18250,22 @@ local Text_Event = readonly({
     Text = "Giá của nhân loại"
   },
   Event_80641_ChoiceDesc1 = {
-    Text = "[La mắng「Họ」]làm nhiễm「(Skill.Arg1)」，nhận di vật bị nguyền rủa「(RelicConfig.Arg2)」"
+    Text = "[La mắng\"Họ\"]làm nhiễm\"(Skill.Arg1)\"，nhận di vật bị nguyền rủa\"(RelicConfig.Arg2)\""
   },
   Event_80641_ChoiceDesc2 = {
     Text = "\"Đuổi họ\" nhiễm hai lần \"(Skill.Arg1)\"，nhận di vật bạc \"(RelicConfig.Arg2)\" và\"(RelicConfig.Arg3)\""
   },
   Event_80641_ChoiceDesc3 = {
-    Text = "[Tấn công「Họ」]nhận di vật bạc「(RelicConfig.Arg1)」"
+    Text = "[Tấn công\"Họ\"]nhận di vật bạc\"(RelicConfig.Arg1)\""
   },
   Event_80641_Desc = {
     Text = "\"William nhỏ, là quái thai, ngủ trong mộ, không ai yêu. Đừng có giao lưu với hắn, cẩn thận bị hắn âm thầm hại.\"\nHình dáng không rõ ràng xoắn lại, nhưng âm thanh lại như tiếng trẻ con.\nHọ cười nói, ngâm nga, với ánh mắt khinh miệt và nhiệt tình nhìn bạn.\nMang theo ác ý."
   },
   Event_80641_Name = {
-    Text = "「Thời thơ ấu của “anh ấy”」"
+    Text = "\"Thời thơ ấu của “anh ấy”\""
   },
   Event_90571_ChoiceDesc1 = {
-    Text = "[Thưởng thức nó]Đặt 1 thẻ「Tối đặc biệt Hiến tế」vào bộ bài."
+    Text = "[Thưởng thức nó]Đặt 1 thẻ\"Tối đặc biệt Hiến tế\"vào bộ bài."
   },
   Event_90571_Desc = {
     Text = "Bàn tiệc lộng lẫy, sàn nhảy nhộn nhịp, dụng cụ ăn uống tinh xảo, thi thể nồng nàn…\nÔi, tôi biết bạn đã nóng lòng lắm rồi, nhưng hãy chờ thêm một chút, vị khách yêu quý. \nLy đồ uống được chủ tiệc pha chế đặc biệt này là món quà chỉ dành riêng cho những vị khách quý. \nHãy cầm lấy nó. Nhấp môi thưởng thức. Trong dư vị của nó, hãy tận hưởng trọn vẹn niềm vui này!"
@@ -17017,7 +18302,7 @@ local Text_Event = readonly({
     Text = "Chân dung bốc cháy"
   },
   Event_91464_ChoiceDesc1 = {
-    Text = "[Lắng nghe] nhận được 30 ấn ký đen, nhiễm「(Skill.Arg2)」，tiếp tục chọn"
+    Text = "[Lắng nghe] nhận được 30 ấn ký đen, nhiễm\"(Skill.Arg2)\"，tiếp tục chọn"
   },
   Event_91464_ChoiceDesc2 = {
     Text = "[bỏ qua] rời đi"
@@ -17036,7 +18321,7 @@ local Text_Event = readonly({
     Text = "Vương quốc Lưu đày"
   },
   Event_91466_ChoiceDesc1 = {
-    Text = "[Lắng nghe] nhận được 25 ấn ký đen, nhiễm「(Skill.Arg2)」，tiếp tục chọn"
+    Text = "[Lắng nghe] nhận được 25 ấn ký đen, nhiễm\"(Skill.Arg2)\"，tiếp tục chọn"
   },
   Event_91466_ChoiceDesc2 = {
     Text = "[bỏ qua] rời đi"
@@ -17051,7 +18336,7 @@ local Text_Event = readonly({
     Text = "[Rạch lòng bàn tay] Chọn 1 trong 3 thẻ lệnh nhận được Khắc ấn: \"(EnchantConfig.Arg1)\", nhiễm \"(Skill.Arg2)\""
   },
   Event_91467_ChoiceDesc2 = {
-    Text = "[Chấp nhận sự phát triển] nhận được tàn tích bạc「(RelicConfig.Arg1)」，nhiễm「(Skill.Arg2)」"
+    Text = "[Chấp nhận sự phát triển] nhận được tàn tích bạc\"(RelicConfig.Arg1)\"，nhiễm\"(Skill.Arg2)\""
   },
   Event_91467_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 25 dấu đen"
@@ -17102,7 +18387,7 @@ local Text_Event = readonly({
     Text = "[Ngừng ghi chép] xóa 2 thẻ"
   },
   Event_91472_ChoiceDesc2 = {
-    Text = "[Tiếp tục viết] nhận được di vật bị nguyền rủa「(RelicConfig.Arg1)」，nhiễm「(Skill.Arg2)」"
+    Text = "[Tiếp tục viết] nhận được di vật bị nguyền rủa\"(RelicConfig.Arg1)\"，nhiễm\"(Skill.Arg2)\""
   },
   Event_91472_ChoiceDesc3 = {
     Text = "[Rời đi] Nhận được Arg1 dấu đen"
@@ -17159,7 +18444,7 @@ local Text_Event = readonly({
     Text = "[Ném vào lửa] xóa 1 thẻ"
   },
   Event_91479_ChoiceDesc2 = {
-    Text = "[Thử nghiệm giải mã]Nhận「(RelicConfig.Arg1)」，lây nhiễm「(Skill.Arg2)」"
+    Text = "[Thử nghiệm giải mã]Nhận\"(RelicConfig.Arg1)\"，lây nhiễm\"(Skill.Arg2)\""
   },
   Event_91479_Desc = {
     Text = "Ý thức của bạn nổi lên và chìm xuống trong sương mù vô tận, lướt qua vô số hình ảnh tinh thần của người sống và người chết. \n Trong giấc mơ, máy đánh chữ kỳ diệu phun ra một đoạn câu thơ xa lạ. Đó lại là câu chuyện của ai? \n Nó được khắc ấn trên tờ giấy không rõ nguồn gốc, những chữ viết biến dạng như thể được viết bởi một người say tỉnh dậy. \n Bạn bị thúc đẩy bởi một cơn sóng không thể diễn tả trong giấc mơ, cầm lấy tờ giấy đó, mực nhảy múa giữa ánh sáng và bóng tối của lửa."
@@ -17168,13 +18453,13 @@ local Text_Event = readonly({
     Text = "Khải thị của giấc mơ"
   },
   Event_91480_ChoiceDesc1 = {
-    Text = "[Tham gia]Lây nhiễm「(Skill.Arg1)」，ngẫu nhiên 1 thẻ nhận Lời cầu nguyện:「(EnchantConfig.Arg2)」"
+    Text = "[Tham gia]Lây nhiễm\"(Skill.Arg1)\"，ngẫu nhiên 1 thẻ nhận Lời cầu nguyện:\"(EnchantConfig.Arg2)\""
   },
   Event_91480_ChoiceDesc2 = {
-    Text = "[Đuổi đi] nhiễm「(Skill.Arg1)」，ngẫu nhiên 1 thẻ nhận được lời cầu nguyện:「(EnchantConfig.Arg2)」"
+    Text = "[Đuổi đi] nhiễm\"(Skill.Arg1)\"，ngẫu nhiên 1 thẻ nhận được lời cầu nguyện:\"(EnchantConfig.Arg2)\""
   },
   Event_91480_ChoiceDesc3 = {
-    Text = "[Xem nhẹ] chọn 1 trong 3 thẻ lệnh nhận được lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Xem nhẹ] chọn 1 trong 3 thẻ lệnh nhận được lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_91480_Desc = {
     Text = "Bạn nghe thấy tiếng kèn xương mờ ảo từ xa vọng lại. \n Đám chuột theo tiếng gọi từ bùn đen hiện diện, gặm nhấm xác chết vô danh nằm trên đáy sông khô cạn. \n Chúng tạo thành một vòng tròn, tâm điểm là xác chết đã trống rỗng, và chu vi là một vương quốc mới với sự quên lãng làm luật lệ. \n Còn bạn, đang đứng ở cửa ra vào của vương quốc này."
@@ -17183,10 +18468,10 @@ local Text_Event = readonly({
     Text = "Vương quốc Lưu đày"
   },
   Event_91481_ChoiceDesc1 = {
-    Text = "[Ngẩng đầu nhìn] nhận được tàn tích bạc「(RelicConfig.Arg1)」"
+    Text = "[Ngẩng đầu nhìn] nhận được tàn tích bạc\"(RelicConfig.Arg1)\""
   },
   Event_91481_ChoiceDesc2 = {
-    Text = "[Cúi đầu rời đi]Nhận 75 Ấn ký đen, lây nhiễm「(Skill.Arg2)」"
+    Text = "[Cúi đầu rời đi]Nhận 75 Ấn ký đen, lây nhiễm\"(Skill.Arg2)\""
   },
   Event_91481_Desc = {
     Text = "Đàn quạ quay cuồng trên bầu trời, như một cái cưa lưỡng lự, liên tục cắt xuyên qua xương sống của bầu trời.\nChúng bay thấp quanh bạn, như thể đã thấy trước cái chết của bạn, kiên nhẫn chờ đợi bữa tiệc bắt đầu."
@@ -17202,7 +18487,7 @@ local Text_Event = readonly({
     Text = "Bóng bướm trùng trùng"
   },
   Event_91483_ChoiceDesc1 = {
-    Text = "[Quan sát lại] chọn 1 trong 3 thẻ lệnh nhận được lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Quan sát lại] chọn 1 trong 3 thẻ lệnh nhận được lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_91483_Desc = {
     Text = "Bữa tối từng rõ ràng đã trở thành một buổi tiệc máu thịt mơ hồ, bạn hồi tưởng về những nguyên liệu trên bếp, mùi hôi thối kích thích mũi. \nNỗi sợ như siết chặt trái tim bạn, bạn buộc phải đưa ra sự lựa chọn."
@@ -17214,7 +18499,7 @@ local Text_Event = readonly({
     Text = "[Xem thường tiếng chuông] nhận được lời cầu nguyện nâng cao 3 chọn 1"
   },
   Event_91484_ChoiceDesc2 = {
-    Text = "[Cầm ống nghe] nhận được di vật vàng「(RelicConfig.Arg1)」，nhiễm「(Skill.Arg2)」"
+    Text = "[Cầm ống nghe] nhận được di vật vàng\"(RelicConfig.Arg1)\"，nhiễm\"(Skill.Arg2)\""
   },
   Event_91484_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -17247,10 +18532,10 @@ local Text_Event = readonly({
     Text = "Lời thú tội thầm lặng"
   },
   Event_91488_ChoiceDesc1 = {
-    Text = "[Quan sát lại] chọn 1 trong 3 thẻ lệnh nhận được lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Quan sát lại] chọn 1 trong 3 thẻ lệnh nhận được lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_91488_ChoiceDesc2 = {
-    Text = "[Từ bỏ kháng cự] nhiễm「(Skill.Arg1)」，đổi lời cầu nguyện nhận được trong tùy chọn 1, có thể sử dụng thêm một lần"
+    Text = "[Từ bỏ kháng cự] nhiễm\"(Skill.Arg1)\"，đổi lời cầu nguyện nhận được trong tùy chọn 1, có thể sử dụng thêm một lần"
   },
   Event_91488_Desc = {
     Text = "Bạn quyết đoán quay đi, nhưng những hình ảnh đó lại như bóng ma hiện lên trong mắt bạn…… \nĐó là một điệu nhảy đôi buồn rầu."
@@ -17259,10 +18544,10 @@ local Text_Event = readonly({
     Text = "Bóng của quá khứ"
   },
   Event_91489_ChoiceDesc1 = {
-    Text = "[Thưởng thức]Chọn 1 trong 3 thẻ lệnh để nhận Lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Thưởng thức]Chọn 1 trong 3 thẻ lệnh để nhận Lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_91489_ChoiceDesc2 = {
-    Text = "[Từ chối]Lây nhiễm「(Skill.Arg1)」，làm lại Lời cầu nguyện, tối đa 2 lần"
+    Text = "[Từ chối]Lây nhiễm\"(Skill.Arg1)\"，làm lại Lời cầu nguyện, tối đa 2 lần"
   },
   Event_91489_Desc = {
     Text = "Đó là món ăn mà Dullesain đã chuẩn bị tỉ mỉ cho các bạn vì đã điều tra vất vả.\nKhông thêm gia vị nhưng không có mùi hôi, như Dullesain nói, đây là nguyên liệu tốt nhất.\nBữa tiệc được chuẩn bị cho bạn, trong khi bộ não im lặng trong đĩa.\n \"Có muốn nếm thử không?\""
@@ -17271,7 +18556,7 @@ local Text_Event = readonly({
     Text = "Thưởng thức các món ngon"
   },
   Event_91490_ChoiceDesc1 = {
-    Text = "[Lắng nghe] nhận được 40 ấn ký đen, nhiễm「(Skill.Arg2)」，tiếp tục chọn"
+    Text = "[Lắng nghe] nhận được 40 ấn ký đen, nhiễm\"(Skill.Arg2)\"，tiếp tục chọn"
   },
   Event_91490_ChoiceDesc2 = {
     Text = "[Bỏ qua] nhận được 25 dấu đen, rời đi"
@@ -17318,10 +18603,10 @@ local Text_Event = readonly({
     Text = "Vương quốc Lưu đày"
   },
   Event_91496_ChoiceDesc1 = {
-    Text = "[Thưởng thức]Chọn 1 trong 3 thẻ lệnh để nhận Lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Thưởng thức]Chọn 1 trong 3 thẻ lệnh để nhận Lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_91496_ChoiceDesc2 = {
-    Text = "[Từ chối]Lây nhiễm「(Skill.Arg1)」，ngẫu nhiên nhận lại Lời cầu nguyện"
+    Text = "[Từ chối]Lây nhiễm\"(Skill.Arg1)\"，ngẫu nhiên nhận lại Lời cầu nguyện"
   },
   Event_91496_Desc = {
     Text = "Đỗ Lê Sa Yên một cách duyên dáng cắt cho bạn một miếng \"não\".\nHương vị ngọt ngào này……\nKết cấu mềm mại và mịn màng này……\nBạn rất muốn thử thêm một miếng nữa."
@@ -17330,10 +18615,10 @@ local Text_Event = readonly({
     Text = "Thưởng thức các món ngon"
   },
   Event_91497_ChoiceDesc1 = {
-    Text = "[Tôi đang mơ] nhận được tàn tích bạc「(RelicConfig.Arg1)」"
+    Text = "[Tôi đang mơ] nhận được tàn tích bạc\"(RelicConfig.Arg1)\""
   },
   Event_91497_ChoiceDesc2 = {
-    Text = "[Điều này không bình thường] nhận được di vật vàng「(RelicConfig.Arg1)」，nhiễm「(Skill.Arg2)」"
+    Text = "[Điều này không bình thường] nhận được di vật vàng\"(RelicConfig.Arg1)\"，nhiễm\"(Skill.Arg2)\""
   },
   Event_91497_Desc = {
     Text = "Bia mộ bóng loáng phản chiếu một đôi mắt đang từ từ biến dạng. \nNhư thể đang mang trong mình một hình ảnh mà mắt thường không thể miêu tả, một đoạn ký ức không thuộc về bạn, nhưng đã ăn sâu vào những nếp gấp dưới đáy mắt bạn. \nBạn cố gắng nhắm mắt, dùng đầu ngón tay lau đi, nhưng đôi mắt đó không còn thuộc về bạn nữa, nó bắt đầu phản chiếu những cảnh tượng như trong Kaleidoskop."
@@ -17342,10 +18627,10 @@ local Text_Event = readonly({
     Text = "Gần như bình thường"
   },
   Event_91498_ChoiceDesc1 = {
-    Text = "[Tiếp tục quan sát] chọn 1 trong 3 thẻ lệnh nhận được lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Tiếp tục quan sát] chọn 1 trong 3 thẻ lệnh nhận được lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_91498_ChoiceDesc2 = {
-    Text = "[Quay đi] nhiễm「(Skill.Arg1)」，đổi lời cầu nguyện nhận được trong tùy chọn 1, có thể sử dụng hai lần"
+    Text = "[Quay đi] nhiễm\"(Skill.Arg1)\"，đổi lời cầu nguyện nhận được trong tùy chọn 1, có thể sử dụng hai lần"
   },
   Event_91498_Desc = {
     Text = "Trong góc ẩm ướt của lâu đài, bạn phát hiện ra cuộn phim đó. \n Hình ảnh như những ảo ảnh chìm trong dòng sông thời gian, đông đặc trong khoảnh khắc chậm chạp, thỉnh thoảng phình ra thành những vật thể khó diễn tả, thỉnh thoảng sụp đổ thành những điểm sáng nhấp nháy. \n Bạn chìm đắm trong đó, một cơn chóng mặt nhắc nhở bạn về sự trôi qua của thời gian."
@@ -17354,10 +18639,10 @@ local Text_Event = readonly({
     Text = "Bóng của quá khứ"
   },
   Event_91499_ChoiceDesc1 = {
-    Text = "[Nhìn lên các vì sao]Nhận di vật vàng「(RelicConfig.Arg1)」，lây nhiễm「(Skill.Arg2)」"
+    Text = "[Nhìn lên các vì sao]Nhận di vật vàng\"(RelicConfig.Arg1)\"，lây nhiễm\"(Skill.Arg2)\""
   },
   Event_91499_ChoiceDesc2 = {
-    Text = "[Nhắm mắt] ngẫu nhiên thức tỉnh 2 người đánh thức，nhiễm hai lần「(Skill.Arg1)」"
+    Text = "[Nhắm mắt] ngẫu nhiên thức tỉnh 2 người đánh thức，nhiễm hai lần\"(Skill.Arg1)\""
   },
   Event_91499_ChoiceDesc3 = {
     Text = "[rời đi] nhận được 50 dấu đen"
@@ -17369,7 +18654,7 @@ local Text_Event = readonly({
     Text = "Đêm của các ngôi sao"
   },
   Event_91500_ChoiceDesc1 = {
-    Text = "[Lắng nghe] nhận được 20 ấn ký đen, nhiễm「(Skill.Arg2)」"
+    Text = "[Lắng nghe] nhận được 20 ấn ký đen, nhiễm\"(Skill.Arg2)\""
   },
   Event_91500_ChoiceDesc2 = {
     Text = "[bỏ qua] rời đi"
@@ -17381,7 +18666,7 @@ local Text_Event = readonly({
     Text = "Lời thú tội thầm lặng"
   },
   Event_91501_ChoiceDesc1 = {
-    Text = "[Khởi động khóa] nhận được di vật bị nguyền rủa「(RelicConfig.Arg1)」，nhiễm「(Skill.Arg2)」"
+    Text = "[Khởi động khóa] nhận được di vật bị nguyền rủa\"(RelicConfig.Arg1)\"，nhiễm\"(Skill.Arg2)\""
   },
   Event_91501_ChoiceDesc2 = {
     Text = "[Bịt kín ổ khóa] 1 thẻ bài ngẫu nhiên nhận được Khắc ấn: [(EnchantConfig.Arg1)]"
@@ -17421,7 +18706,7 @@ local Text_Event = readonly({
     Text = "Ký sinh thượng lưu"
   },
   Event_91506_ChoiceDesc1 = {
-    Text = "[Lắng nghe] nhận được 35 ấn ký đen, nhiễm「(Skill.Arg2)」，tiếp tục chọn"
+    Text = "[Lắng nghe] nhận được 35 ấn ký đen, nhiễm\"(Skill.Arg2)\"，tiếp tục chọn"
   },
   Event_91506_ChoiceDesc2 = {
     Text = "[bỏ qua] rời đi"
@@ -17440,7 +18725,7 @@ local Text_Event = readonly({
     Text = "Đêm của các ngôi sao"
   },
   Event_91508_ChoiceDesc1 = {
-    Text = "[Thưởng thức]Chọn 1 trong 3 thẻ lệnh để nhận Lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Thưởng thức]Chọn 1 trong 3 thẻ lệnh để nhận Lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_91508_Desc = {
     Text = "Hóa ra đó là phô mai.  \nBạn vừa cảm thấy may mắn, nhưng cũng có chút tiếc nuối."
@@ -17449,10 +18734,10 @@ local Text_Event = readonly({
     Text = "Thưởng thức các món ngon"
   },
   Event_91509_ChoiceDesc1 = {
-    Text = "[Thổi lửa] nhiễm「(Skill.Arg1)」，nhận được tàn tích bạc「(RelicConfig.Arg2)」"
+    Text = "[Thắp lửa] Nhiễm \"(Skill.Arg1)\", nhận bạc tạo vật \"(RelicConfig.Arg2)\""
   },
   Event_91509_ChoiceDesc2 = {
-    Text = "[Chờ đợi] nhiễm「(Skill.Arg1)」，nhận được tàn tích bạc「(RelicConfig.Arg2)」"
+    Text = "[Chờ đợi] nhiễm\"(Skill.Arg1)\"，nhận được tàn tích bạc\"(RelicConfig.Arg2)\""
   },
   Event_91509_ChoiceDesc3 = {
     Text = "[Lưu trữ]Nhận 25 Ấn ký đen"
@@ -17464,10 +18749,10 @@ local Text_Event = readonly({
     Text = "Núi lửa ngủ"
   },
   Event_91510_ChoiceDesc1 = {
-    Text = "[Chạm vào não] ngẫu nhiên 1 thẻ lệnh nhận được lời cầu nguyện:「(EnchantConfig.Arg1)」"
+    Text = "[Chạm vào não] ngẫu nhiên 1 thẻ lệnh nhận được lời cầu nguyện:\"(EnchantConfig.Arg1)\""
   },
   Event_91510_ChoiceDesc2 = {
-    Text = "[Chạm vào tim] tăng tối đa máu Arg1 điểm，nhiễm「(Skill.Arg2)」"
+    Text = "[Chạm vào tim] tăng tối đa máu Arg1 điểm，nhiễm\"(Skill.Arg2)\""
   },
   Event_91510_Desc = {
     Text = "Bạn bước vào căn phòng xám không có ai thầm thì, một chiếc cân hiện lên mờ ảo trong làn sương đen. \nBên trái là một bộ não tĩnh lặng như hồ, những rãnh bạc trắng lấp lánh ánh sáng mờ; bên phải là một trái tim đỏ rực, tỏa ra hơi nóng. \nĐột nhiên, bạn ngửi thấy một mùi hương, cơn khát khao không ngừng phình to, lý trí bị sự tối tăm vô biên của nó ép chặt. \nBạn đưa tay ra."
@@ -17486,7 +18771,7 @@ local Text_Event = readonly({
     Text = "[Tìm lối khác] Chọn 1 trong 3 thẻ lệnh để nhận Khắc ấn: [(EnchantConfig.Arg1)]"
   },
   Event_91660_ChoiceDesc2 = {
-    Text = "[Để mặc chúng tồn tại]Ngẫu nhiên 3 thẻ lệnh nhận Lời cầu nguyện:「(EnchantConfig.Arg1)」，lây nhiễm「(Skill.Arg2)」"
+    Text = "[Để mặc chúng tồn tại]Ngẫu nhiên 3 thẻ lệnh nhận Lời cầu nguyện:\"(EnchantConfig.Arg1)\"，lây nhiễm\"(Skill.Arg2)\""
   },
   Event_91660_Desc = {
     Text = "\"Để thúc đẩy linh hồn, bạn cần dẫn dắt người chết đến tận cùng.\"\nCùng với lời nói của Dullesain, bạn như có một sự ngộ ra.\nĐó không phải là kiến thức, cũng không phải là ký ức—cái đó giống như một trọng lượng, từ hốc mắt của bạn xâm nhập vào, như một cơn lũ tràn vào não bộ của bạn.\nCảm xúc của bạn dường như không còn thuộc về nơi đây và lúc này, nó lui lại, mở ra một khe hở mà vũ trụ lơ là.\nTất cả những gì bạn có thể cảm nhận, dừng lại ở đó, như đã đi đến tận cùng của một con đường."

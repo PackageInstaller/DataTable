@@ -118,8 +118,7 @@ end
 
 function CopyStageDetailController:GetOriCostInfo(stageId)
   if not self.withoutOpenItem and not self:HasUseUnlockItem(stageId) then
-    do return CopyStageDetailModel.Instance.GetOpenItem, CopyStageDetailModel.Instance end
-    return CopyStageDetailModel.Instance.GetOpenItem, CopyStageDetailModel.Instance, stageId
+    return CopyStageDetailModel.Instance:GetOpenItem(stageId)
   end
   if not CopyStageDetailModel.Instance:IsEnergyEnough(stageId) then
     return CommonDefine.CurrencyType.Energy, 0

@@ -2,8 +2,7 @@ local QualitySortValueTable = CommonDefine.QualitySortValueTable
 local TalentDataUtils = {}
 
 function TalentDataUtils.GetALLTalents()
-  do return TalentDataUtils.GetTalentsByParams, nil, nil end
-  return TalentDataUtils.GetTalentsByParams, nil, nil, nil
+  return TalentDataUtils.GetTalentsByParams(nil, nil, nil)
 end
 
 function TalentDataUtils.GetTalentsByParams(skillEffectType, funcModule, awakerId)
@@ -56,14 +55,12 @@ end
 
 function TalentDataUtils.GetSpecialSkillTitle(tid)
   local config = TalentDataUtils.GetSpecialSkillConfig(tid)
-  do return LT.Text end
-  return LT.Text, config.Name
+  return LT.Text(config.Name)
 end
 
 function TalentDataUtils.GetSpecialSkillDesc(tid)
   local config = TalentDataUtils.GetSpecialSkillConfig(tid)
-  do return LT.Text end
-  return LT.Text, config.Desc
+  return LT.Text(config.Desc)
 end
 
 function TalentDataUtils.GetSpecialSkillOwnerName(tid)
@@ -77,8 +74,7 @@ function TalentDataUtils.GetSpecialSkillAwakerIcon(tid)
   local talentConfig = TalentDataUtils.GetSpecialSkillConfig(tid)
   local awakerConfigId = talentConfig.AwakerID and talentConfig.AwakerID[1]
   if awakerConfigId then
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, awakerConfigId
+    return AwakerDataUtils.GetLittleIcon(awakerConfigId)
   end
 end
 
@@ -86,8 +82,7 @@ function TalentDataUtils.GetSpecialSkillOwnerQualityFrame(tid)
   local talentConfig = TalentDataUtils.GetSpecialSkillConfig(tid)
   local awakerConfigId = talentConfig.AwakerID and talentConfig.AwakerID[1]
   local awakerConfig = DT.AwakerConfig[awakerConfigId]
-  do return ItemDataUtils.GetQualityFramePathByQuality end
-  return ItemDataUtils.GetQualityFramePathByQuality, awakerConfig.Quality
+  return ItemDataUtils.GetQualityFramePathByQuality(awakerConfig.Quality)
 end
 
 function TalentDataUtils.UpdateTalentDatas(data)
@@ -164,13 +159,11 @@ function TalentDataUtils.TalentResearchItemShowRed()
   if not unlock then
     return false
   end
-  do return end
-  return TalentDataUtils.HasCanUnlockTalent
+  return TalentDataUtils.HasCanUnlockTalent()
 end
 
 function TalentDataUtils.HasCanUnlockTalent()
-  do return TalentDataUtils.HasCanUnlockTalentBySchool end
-  return TalentDataUtils.HasCanUnlockTalentBySchool, 0
+  return TalentDataUtils.HasCanUnlockTalentBySchool(0)
 end
 
 function TalentDataUtils.HasCanUnlockTalentBySchool(schoolId)
@@ -187,8 +180,7 @@ function TalentDataUtils.GetResouceReduceResult(originValue, effectType, funcMod
       end
     end
     if #effectTids > 0 then
-      do return TalentDataUtils.ResouceReduceCalc, originValue end
-      return TalentDataUtils.ResouceReduceCalc, originValue, effectTids, pairs(effectDataList)
+      return TalentDataUtils.ResouceReduceCalc(originValue, effectTids)
     end
   end
   return originValue
@@ -256,16 +248,14 @@ function TalentDataUtils.CalReduceCoin_WhenLvUp(coinCost)
   local funcModule = "AwakerLevelUp"
   local resuceExp = TalentDataUtils.GetResouceReduceResult(coinCost, effectType, funcModule)
   if resuceExp then
-    do return math.floor end
-    return math.floor, resuceExp, funcModule
+    return math.floor(resuceExp)
   end
   return coinCost
 end
 
 function TalentDataUtils.GetDisplayTalentLvDesc(talents)
   local talentLvs = TalentDataUtils.GetDisplayTalentLvList(talents)
-  do return table.concat, talentLvs end
-  return table.concat, talentLvs, "/"
+  return table.concat(talentLvs, "/")
 end
 
 function TalentDataUtils.GetDisplayTalentLvList(talents)
@@ -290,8 +280,7 @@ function TalentDataUtils.GetDisplayTalentLvList(talents)
 end
 
 function TalentDataUtils.GetDisplayTalentLv(talents)
-  do return table.unpack, TalentDataUtils.GetDisplayTalentLvList(talents) end
-  return table.unpack, TalentDataUtils.GetDisplayTalentLvList(talents)
+  return table.unpack(TalentDataUtils.GetDisplayTalentLvList(talents))
 end
 
 function TalentDataUtils.IsAttrTalent(talentTid)
@@ -304,8 +293,7 @@ function TalentDataUtils.IsAttrTalent(talentTid)
   if not talentName then
     return false
   end
-  do return string.contains, talentName end
-  return string.contains, talentName, attrTalentName
+  return string.contains(talentName, attrTalentName)
 end
 
 return TalentDataUtils

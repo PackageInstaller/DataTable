@@ -19,8 +19,7 @@ function MainLimitGiftBtnComp:OnBind(binder)
         self.binder:SetActive(self.ui.Group_Count, not isHaveReward)
       end
     end, function()
-      do return self.IsHaveReward, self end
-      return self.IsHaveReward, self, giftList
+      return self:IsHaveReward(giftList)
     end)
     self:TickNextMiniEndTimeActivity(cbinder, giftList)
   end, function()

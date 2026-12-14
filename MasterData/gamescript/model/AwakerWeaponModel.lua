@@ -25,8 +25,7 @@ local function createAwakerModelState(awakerModel, primaryWeaponSlotModel, secon
   function state.weaponConfig()
     if state.awakerModel:HasOwnedAwaker(state.awakerTid) then
       local awaker = state.awakerModel:GetAwakerData(state.awakerTid)
-      do return AwakerDataUtils.GetWeaponConfig, awaker end
-      return AwakerDataUtils.GetWeaponConfig, awaker, state.currSelectedWeaponSlotType
+      return AwakerDataUtils.GetWeaponConfig(awaker, state.currSelectedWeaponSlotType)
     end
   end
   
@@ -105,8 +104,7 @@ local function createAwakerModelState(awakerModel, primaryWeaponSlotModel, secon
   end
   
   function state.sortTypeList()
-    do return end
-    return AwakerTrinketDataUtils.GetWeaponSortDataTable, nil
+    return AwakerTrinketDataUtils.GetWeaponSortDataTable()
   end
   
   state.selectedCostItemGroup = {}
@@ -206,8 +204,7 @@ local function createAwakerModelViews(data)
   end
   
   function views:GetSelectedChangeWeapon()
-    do return ItemDataUtils.GetItemByUid end
-    return ItemDataUtils.GetItemByUid, self.selectedChangeWeaponUid
+    return ItemDataUtils.GetItemByUid(self.selectedChangeWeaponUid)
   end
   
   function views:GetRightWeaponUid()
@@ -219,8 +216,7 @@ local function createAwakerModelViews(data)
   end
   
   function views:GetWeaponSortTypeName(sortType)
-    do return AwakerTrinketDataUtils.GetWeaponSortTypeName end
-    return AwakerTrinketDataUtils.GetWeaponSortTypeName, sortType
+    return AwakerTrinketDataUtils.GetWeaponSortTypeName(sortType)
   end
   
   function views:IsContrastVisible()
@@ -248,8 +244,7 @@ local function createAwakerModelViews(data)
     if order == CommonDefine.SortOrder.Descend then
       key = "ActorString_Sort_Descend"
     end
-    do return LT.Text end
-    return LT.Text, key
+    return LT.Text(key)
   end
   
   function views:GetDropdownData(itemClickCallback, onOrderTypeClick)
@@ -280,8 +275,7 @@ local function createAwakerModelViews(data)
     if not AwakerDataUtils.IsAwakerShow(awakerId) then
       awakerId = AwakerDataUtils.GetChangerForm(awakerId)
     end
-    do return AwakerDataUtils.GetLittleIcon end
-    return AwakerDataUtils.GetLittleIcon, self.weapon.awaker
+    return AwakerDataUtils.GetLittleIcon(self.weapon.awaker)
   end
   
   function views:GetSelectedChangeWeaponByUid(uid)

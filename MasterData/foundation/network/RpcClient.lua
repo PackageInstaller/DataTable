@@ -10,6 +10,10 @@ function RpcClient:ctor(moduleName, cb)
 end
 
 local function rpcCallback(thread, ...)
+  if coroutine.status(thread) ~= "suspended" then
+    Logger.Warn("rpcCallback: coroutine is not suspended, status=%s, skip resume", coroutine.status(thread))
+    return
+  end
   local ret, err = coresume(thread, ...)
   if not ret then
     Logger.Error([[

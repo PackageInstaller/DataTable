@@ -54,8 +54,7 @@ return function(Reactive)
   
   local function ObserverGetter(self)
     track(self, GET, "value")
-    do return rawget, self end
-    return rawget, self, V_VALUE, "value"
+    return rawget(self, V_VALUE)
   end
   
   local function ObserverSetter(self, newValue)
@@ -91,8 +90,7 @@ return function(Reactive)
   
   local function ObserverIndex(self, key)
     assert("value" == key, "only access Ref getter with \"value\" key")
-    do return ObserverGetter end
-    return ObserverGetter, self, "only access Ref getter with \"value\" key"
+    return ObserverGetter(self)
   end
   
   local function ObserverNewIndex(self, key, newValue)
@@ -146,23 +144,19 @@ return function(Reactive)
   end
   
   local function ref(value)
-    do return createRef, value, false end
-    return createRef, value, false, false
+    return createRef(value, false, false)
   end
   
   local function shallowRef(value)
-    do return createRef, value, false end
-    return createRef, value, false, true
+    return createRef(value, false, true)
   end
   
   local function readonlyShallowRef(value)
-    do return createRef, value, true end
-    return createRef, value, true, true
+    return createRef(value, true, true)
   end
   
   local function readonlyRef(value)
-    do return createRef, value end
-    return createRef, value, true
+    return createRef(value, true)
   end
   
   local function triggerRef(ref)

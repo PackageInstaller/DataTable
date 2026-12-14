@@ -61,8 +61,7 @@ local data = {
 }
 
 function M.get_current_download_strategy()
-  do return end
-  return DST.current_strategy, nil
+  return DST.current_strategy()
 end
 
 local function show_error_retry_ui(err_code, err_msg, retry_fun)
@@ -638,8 +637,7 @@ function M.update_download_strategy(strategy, user_confirmed)
 end
 
 function M.is_user_confirmed_download_strategy()
-  do return end
-  return DST.is_user_confirmed_strategy, nil
+  return DST.is_user_confirmed_strategy()
 end
 
 function M.current_download_state()
@@ -667,8 +665,7 @@ function M.register_download_state_changed(state_change_listener)
 end
 
 function M.get_init_res_downloading_size()
-  do return end
-  return cloud_download_manager.get_init_res_downloading_size, nil
+  return cloud_download_manager.get_init_res_downloading_size()
 end
 
 function M.prepare_game_res_config(cb)

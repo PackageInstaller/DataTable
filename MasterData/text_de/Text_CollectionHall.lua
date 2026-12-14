@@ -4,7 +4,7 @@ local readonly = System.readonly
 local Text_CollectionHall = readonly({
   CollectionHall_100308_Title = {Text = "Paradeis"},
   CollectionHall_100309_Title = {
-    Text = "Gespenstischer Leichnam"
+    Text = "Verzerrte Weltzeichnung"
   },
   CollectionHall_100310_Title = {
     Text = "Unvergänglicher Polartag"
@@ -17,85 +17,83 @@ local Text_CollectionHall = readonly({
   },
   CollectionHall_100442_Title = {Text = "Pickman"},
   CollectionHall_100458_Desc = {
-    Text = "Lass deine Sorgen vorerst beiseite und lass die Müdigkeit schnell verschwinden. \n Lass uns eine kurze Pause am warmen Lagerfeuer einlegen."
+    Text = "Lass die Sorgen für eine Weile los und lass die Müdigkeit schnell verschwinden. \n Lass uns am warmen Lagerfeuer ein wenig ausruhen."
   },
   CollectionHall_100458_LockTip = {
     Text = "Abschluss des Wanderns „Unvergänglicher Polartag““"
   },
   CollectionHall_100458_Title = {
-    Text = "Feuerstelle Ruhepause"
+    Text = "Lagerfeuerwärme"
   },
   CollectionHall_100459_Desc = {
-    Text = "Verbrenne, verbrenne, lass alles, was dir gehört, vollständig verbrennen. \nDann beginne mit dieser endlosen Flamme dein Begräbnis mit der Welt!"
+    Text = "Brenne, brenne, alles, was dir gehört, verbrenne vollständig. \n Und dann beginne in diesem endlosen Feuer dein und die Beerdigung der Welt!"
   },
   CollectionHall_100459_LockTip = {
     Text = "Abschluss des Wanderns „Unvergänglicher Polartag““"
   },
   CollectionHall_100459_Title = {
-    Text = "Beerdigung in Flammen"
+    Text = "Beerdigung im Feuer"
   },
   CollectionHall_100460_Desc = {
-    Text = "\"Ich habe es schon gesagt, egal welche Mittel, ich werde alle nach Hause bringen.\"\n\"Ich werde alles, was mir gehört, verbrennen, und dann...\n\"Mit diesem Inferno von den Sternen werde ich diese falsche, schmutzige, chaotische Welt zu Asche verbrennen!\"\n\"Ich erkläre es im Namen von Kathigu-Ra!\"\n\"Der Morgen wird kommen!\""
+    Text = "„Ich habe gesagt, dass ich euch alle auf die eine oder andere Weise nach Hause bringen werde.“\n„Ich werde alles, was mir gehört, verbrennen und dann...\n“Mit diesem Feuer aus den Sternen werde ich diese falsche, schmutzige und chaotische Welt vollständig verbrennen!„\n“Ich verkünde im Namen Kätigulas!„\n“Der Himmel wird dämmern!„"
   },
   CollectionHall_100460_LockTip = {
     Text = "Abschluss des Wanderns „Unvergänglicher Polartag““"
   },
   CollectionHall_100460_Title = {
-    Text = "Die Dämmerung, die alles verbrennt"
+    Text = "Morgengrauen des alles Verbrennens"
   },
   CollectionHall_100461_Desc = {
-    Text = "Der Wahnsinn des Todes wirbelt wie ein Kaleidoskop, der süße metallische Geruch, der aus Krankheit und Leichnamen aufsteigt, ist der feinste Weihrauch. Du hebst deine Becher aus der Ferne, getrennt durch unzählige Seelen, die ihrem Untergang entgegenstreben – wenn der Tod bestimmt ist, lasst uns fröhlich zu diesem Ball eilen und gemeinsam mit dem letzten Schlag des Tanzes in die Tore der Hölle stürzen."
+    Text = "Der wahnsinnige Tod dreht sich wie ein Kaleidoskop, der süßliche Duft von Krankheit und Leichnamen ist das beste Weihrauch, ihr erhebt eure Gläser in der Ferne, getrennt durch unzählige Menschen, die dem Tod entgegengehen – wenn der Tod vorherbestimmt ist, lasst uns fröhlich zu diesem Ball eilen und im letzten Schlag der Tanzschritte gemeinsam in das Tor zur Hölle fallen."
   },
   CollectionHall_100461_LockTip = {
-    Text = "Schließe \"Brennendes Bankett\" auf Hart-Schwierigkeitsgrad in Der Wandering ab"
+    Text = "Clear Psyche Deepdive \"Feast of Flames\": Hard"
   },
   CollectionHall_100461_Title = {
-    Text = "Wein, Blumen und glorreicher Tod"
+    Text = "Rotwein, Blumen und prächtiger Tod"
   },
   CollectionHall_100462_Desc = {
-    Text = "Vor langer, langer Zeit war sie die diktatorische Herrscherin des Universums, und alles, was sie sah, gehörte ihren Untertanen.\n Lange, lange Zeit später konnte sie in ihren Augen nur grenzenlosen Staub sehen, und von da an regierte sie nur noch über Verlassenheit und Einsamkeit."
+    Text = "Vor langer, langer Zeit war sie die diktatorische Herrscherin im Universum, alles, was sie sah, gehörte ihr. \n Lange, lange danach konnte sie nur noch endlose Staubwolken sehen, und von da an blieb ihr nur noch Ödnis und Einsamkeit."
   },
   CollectionHall_100462_LockTip = {
-    Text = "Schließe \"Brennendes Bankett\" in Der Wandering ab"
+    Text = "Clear Psyche Deepdive \"Feast of Flames\""
   },
   CollectionHall_100462_Title = {
     Text = "Königin der Verwüstung"
   },
   CollectionHall_100463_Desc = {
-    Text = "Sie ist wild, gewalttätig und launisch, doch sie ist auch gütig, gelehrt und voller Weisheit. \n Sie ist die Tyrannin der Ausschweifung und die Beschützerin der Lämmer; sie gewährt dir Liebe und gewährt dir auch den Tod. Alle Lebewesen in diesem Land müssen zu ihren Füßen kriechen und respektvoll ihren Namen rufen. \n Genieße den Ball der Königin und sinke dann zusammen mit ihr in die ewige schwarze Flamme."
+    Text = "Sie ist wild, gewalttätig und launisch, gleichzeitig ist sie auch gütig, gebildet und voller Weisheit. \n Sie ist der ausschweifende Tyrann und der Beschützer des Lammes, sie schenkt dir Liebe und auch den Tod. Alle Geschöpfe dieses Landes müssen sich vor ihren Füßen niederwerfen und ihren Namen ehrfürchtig rufen. \n Lass dich auf dem Ball der Königin berauschen und tauche dann mit ihr in die ewigen schwarzen Flammen ein."
   },
   CollectionHall_100463_LockTip = {
-    Text = "Schließe \"Brennendes Bankett\" in Der Wandering ab"
+    Text = "Clear Psyche Deepdive \"Feast of Flames\""
   },
   CollectionHall_100463_Title = {
-    Text = "Ein Toast auf den Tod"
+    Text = "Festmahl zum Sterben"
   },
   CollectionHall_100464_Desc = {
-    Text = "Wenn du nur eine letzte Sache tun kannst, bevor du stirbst, dann tanze.\nTrinke den süßen Wein, schlucke das köstliche geröstete Fleisch und wirbele frei im Fest der Musik.\nLass das letzte Licht dieser Welt in deinen Augen noch mit betörendem goldenem Glanz schimmern."
+    Text = "Wenn du vor dem Tod nur eine letzte Sache tun kannst, dann tanze. \n Trink den süßen Wein, schling das köstliche Fleisch hinunter und wirbel im berauschenden Klang der Musik. \n Lass die letzte Reflexion dieser Welt in deinen Augen weiterhin im berauschenden Gold glänzen."
   },
   CollectionHall_100464_LockTip = {
-    Text = "Schließe \"Brennendes Bankett\" auf Hart-Schwierigkeitsgrad in Der Wandering ab"
+    Text = "Clear Psyche Deepdive \"Feast of Flames\": Hard"
   },
-  CollectionHall_100464_Title = {
-    Text = "Maskerade mit Pest"
-  },
+  CollectionHall_100464_Title = {Text = "Pestmaske"},
   CollectionHall_100465_Desc = {
-    Text = "Sie sieht immer die glorreiche Vergangenheit im See.\nVerwitterte Erinnerungen sind wie falsche Träume; im Traum sitzt sie inmitten grenzenloser Ruinen und sieht zu, wie alles, was ihr gehört, wie Phantome verblasst.\nWenn selbst dieser Traum vergessen sein wird, wird der Flötist durch den Nebel kommen und sie auf den Weg zurück für die Verstorbenen führen."
+    Text = "Sie sieht immer den Glanz der alten Tage im See. \n Verblasste Erinnerungen sind wie falsche Träume, in denen sie inmitten unendlicher Ruinen sitzt und sieht, wie alles, was ihr gehört, wie ein Schatten verschwimmt. \n Wenn selbst dieser Traum vergessen wird, kommt der Flötenspieler durch den Nebel und führt sie auf den Weg der Verstorbenen zurück."
   },
   CollectionHall_100465_LockTip = {
-    Text = "Schließe \"Brennendes Bankett\" in Der Wandering ab"
+    Text = "Clear Psyche Deepdive \"Feast of Flames\""
   },
   CollectionHall_100465_Title = {
-    Text = "Reflexion im See"
+    Text = "Spiegelbild im See"
   },
   CollectionHall_100466_Desc = {
-    Text = "Die ewige Existenz unter den Sternen öffnet erneut ihre Augen und entfaltet ihre unsterbliche Kraft über diesen trüben, schmutzigen, aber unglaublich blauen Planeten, \n so wie sie es tat, als die Sonne vor vier Milliarden Jahren herab brannte."
+    Text = "Das nie erlöschende Wesen zwischen den Sternen öffnete erneut seine Augen und projizierte die unsterbliche Kraft auf diesen trüben, schmutzigen, aber unermüdlich blauen Planeten, \n genau wie vor vier Milliarden Jahren, als die die Sonne die Welt bedeckte."
   },
   CollectionHall_100466_LockTip = {
     Text = "Abschluss des Wanderns „Unvergänglicher Polartag““"
   },
   CollectionHall_100466_Title = {
-    Text = "Vier Milliarden Jahre Wiedersehen"
+    Text = "Wiedersehen nach vier Milliarden Jahren"
   },
   CollectionHall_116205_Title = {
     Text = "Auf Wiedersehen, Nimmerland"
@@ -113,7 +111,7 @@ local Text_CollectionHall = readonly({
     Text = "Jenseits des Horizonts·unter"
   },
   CollectionHall_117621_LockTip = {
-    Text = "Schließe jeden Abschnitt in Psyche Deepdive: \"Jenseits der Himmel: Teil II\" ab"
+    Text = "Durchspielen des Bewusstseinsdrifts „Jenseits des Horizonts·unter\" freischalten"
   },
   CollectionHall_117621_Title = {Text = "Reinigen"},
   CollectionHall_117957_LockTip = {
@@ -126,7 +124,7 @@ local Text_CollectionHall = readonly({
     Text = "Sie schwebte jenseits von Erinnerungen und Vergangenem, durchquerte den Schlamm von Tod und Leben und traf sich still mit dir wieder."
   },
   CollectionHall_117958_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_117958_Title = {
     Text = "Wiedersehen im Sarg"
@@ -135,7 +133,7 @@ local Text_CollectionHall = readonly({
     Text = "Gedichte, Emotionen, Erinnerungen, Moral... all das ist Ballast. Dieses Prinzip verstehen die Dichter niemals."
   },
   CollectionHall_117959_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Lebensraum der Rose\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz \"(Schwierig)"
   },
   CollectionHall_117959_Title = {
     Text = "Cité Festivität"
@@ -162,7 +160,7 @@ local Text_CollectionHall = readonly({
     Text = "Jedes Mal, wenn sie eine Strophe schreibt, wird ein Blütenblatt wachsen, denkt sie. \n Sie bewässert die Sätze mit ihrem Leben, und wenn der letzte Psalm vollendet ist, können sie in den Garten zurückkehren, der einmal war."
   },
   CollectionHall_117962_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Lebensraum der Rose\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz \"(Schwierig)"
   },
   CollectionHall_117962_Title = {
     Text = "Letzter Psalm"
@@ -180,7 +178,7 @@ local Text_CollectionHall = readonly({
     Text = "Erhebt eure Stimmen, tanzt, wenn Honig und Milch am Feuer verschmelzen. \n Das Ende rückt näher, mit Füßen klettern, mit Armen umschlingen, mit Hälsen küssen — Fortpflanzung! Fortpflanzung! Unter dem Schatten des Mutterbaums wird es schließlich Nachkommen geben, die Gnade empfangen!"
   },
   CollectionHall_117964_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_117964_Title = {
     Text = "Vermehrt euch, vermehrt euch!"
@@ -189,7 +187,7 @@ local Text_CollectionHall = readonly({
     Text = "Besiege uns, töte uns. Dann rette uns."
   },
   CollectionHall_117965_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungsaktion · Schwierig 8-10"
+    Text = "Schließe Level 8-10 auf Schwierig ab"
   },
   CollectionHall_117965_Title = {
     Text = "Das Schicksal naht"
@@ -198,14 +196,14 @@ local Text_CollectionHall = readonly({
     Text = "Eine Fräulein hat ihre Arme mit einem elastischen Seil verbunden, und ein Fräulein hat zusammen mit einem anderen Fräulein, das zweimal gestorben ist, einen falschen Geist erschaffen."
   },
   CollectionHall_117966_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Frohes Jagen!\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Viel Spaß bei der Jagd!\""
   },
   CollectionHall_117966_Title = {Text = "Gefangen"},
   CollectionHall_117967_Desc = {
     Text = "Der Körper der Königin wurde von der Erosion angegriffen, die Untertanen Arams fliehen im Sandsturm. \n Die Zeit wird durch die Ritzen von den Verstorbenen bezeugt, die das Schicksal bezeugen, das Aram über Hunderte von Jahren nicht beeinflussen konnte."
   },
   CollectionHall_117967_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz·Schwierig 7-12"
+    Text = "Schließe Level 7-12 auf Schwierig ab"
   },
   CollectionHall_117967_Title = {
     Text = "Jahrhundertzeugnis"
@@ -214,7 +212,7 @@ local Text_CollectionHall = readonly({
     Text = "Dieses unbeschreibliche, unbeugsame, törichte und blinde Wesen. \n Es ist aufgestiegen, es ist halb wach, es zeigt den furchterregenden und gewaltigen Druck."
   },
   CollectionHall_117969_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz · Schwierig 8-10 zur Freischaltung"
+    Text = "Schließe Level 8-10 auf Schwierig ab"
   },
   CollectionHall_117969_Title = {
     Text = "Antigöttliche Autorität"
@@ -223,7 +221,7 @@ local Text_CollectionHall = readonly({
     Text = "Schweige und gehe voran. Die Ouvertüre hat bereits begonnen. \n Ich werde dich zum vorherbestimmten, höchsten und schönsten Schlusskapitel begleiten."
   },
   CollectionHall_117970_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 8-14"
+    Text = "Schließe Level 8-14 ab"
   },
   CollectionHall_117970_Title = {
     Text = "Großartige Gesetze"
@@ -238,10 +236,10 @@ local Text_CollectionHall = readonly({
     Text = "Höflichkeit verbieten"
   },
   CollectionHall_117972_Desc = {
-    Text = "Die blühenden Blumen von Cité haben dir eine Einladung ausgesprochen, dich gemeinsam mit ihnen in diesen Traum zu begeben."
+    Text = "Die Blumenpracht von Cité lädt Sie ein, mit ihnen in diesen Traum einzutreten"
   },
   CollectionHall_117972_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Lebensraum der Rose\""
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz\""
   },
   CollectionHall_117972_Title = {
     Text = "Welt der Poesie"
@@ -259,25 +257,25 @@ local Text_CollectionHall = readonly({
     Text = "Die alte Königin, die vergessene Königin, wartet immer noch in unendlicher Einsamkeit. \n Sie wartet auf ihr Blut und ihren Samen, die in die neue Welt nach der Vernichtung gebracht werden."
   },
   CollectionHall_117974_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_117974_Title = {
     Text = "Mutation des fruchtbaren Samens"
   },
   CollectionHall_117975_Desc = {
-    Text = "Der Garten ist ein Rätsel, und die Rose ist ihre Antwort."
+    Text = "Der Garten ist ein Rätsel, die Rose ist ihre Antwort"
   },
   CollectionHall_117975_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Lebensraum der Rose\""
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz\""
   },
   CollectionHall_117975_Title = {
-    Text = "Ein Blumenstrauß für den Frühling"
+    Text = "Blumenstrauß für den Frühling"
   },
   CollectionHall_117976_Desc = {
     Text = "Die Sonne scheint durch das Glas des Gewächshauses auf das Gesicht von Horla. Sie tritt durch das Sonnenlicht vor die schläfrige Horla. \n Jedes Mal, wenn sie sie weckt, verbirgt sie die Rose hinter ihrem Rücken."
   },
   CollectionHall_117976_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Lebensraum der Rose\""
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz\""
   },
   CollectionHall_117976_Title = {
     Text = "Blütenhaus Morgenlicht"
@@ -288,7 +286,7 @@ Sie schrieb die Geschichte des Gartens auf das Dichtblatt.
 Sie warf die Geschichte des Gartens ins Feuer.]]
   },
   CollectionHall_117977_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Lebensraum der Rose\""
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz\""
   },
   CollectionHall_117977_Title = {
     Text = "Dichtblatt der Glut"
@@ -297,7 +295,7 @@ Sie warf die Geschichte des Gartens ins Feuer.]]
     Text = "Keine Armut, Hunger, Krankheit oder Verrat. Das ist das Cité, das nur aus Blumen und Gedichten besteht, das ist das Paradies, das nur ihnen gehört."
   },
   CollectionHall_117978_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Lebensraum der Rose\""
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz\""
   },
   CollectionHall_117978_Title = {
     Text = "Fantasia-Land"
@@ -315,7 +313,7 @@ Sie warf die Geschichte des Gartens ins Feuer.]]
     Text = "Der Honigwein ist bereits eingeschenkt, die geehrten Gäste sind angekommen, bringt neue Samen für Lemvah und genießt die Leidenschaft, die von Begierde durchtränkt ist!"
   },
   CollectionHall_117980_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_117980_Title = {
     Text = "Leidenschaftliche Zeiten"
@@ -324,7 +322,7 @@ Sie warf die Geschichte des Gartens ins Feuer.]]
     Text = "Zeit, Leben, Nichtigkeit, Schicksal.\nAlle undurchsichtigen Träume, die leere Realität, fließen gleichmäßig in den Strom, verschwinden ohne Spur, schreiten unaufhaltsam voran, ins Meer hinein."
   },
   CollectionHall_117981_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz · Schwierig 7-12"
+    Text = "Schließe Level 7-12 auf Schwierig ab"
   },
   CollectionHall_117981_Title = {
     Text = "Zuflucht zum Meer"
@@ -333,7 +331,7 @@ Sie warf die Geschichte des Gartens ins Feuer.]]
     Text = "Sie trat schwarze Wellen in den Sand, sie zog dich an, hielt dich fest und übermittelte dir allerlei aus der Einöde. \n Der Mond heute Nacht verbirgt ein prächtiges, rätselhaftes Geheimnis. Sie beantwortet deine Fragen im Tanz und hinterlässt dir mit ihrem Tanz noch mehr Rätsel."
   },
   CollectionHall_117982_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_117982_Title = {
     Text = "Tanz des Silbernen Sandmeeres"
@@ -342,7 +340,7 @@ Sie warf die Geschichte des Gartens ins Feuer.]]
     Text = "Gib den Rebellierenden eine Verwöhnung, das Opfer Seines schlechten Geschmacks, das auch Seine schlechten Angewohnheiten teilt."
   },
   CollectionHall_117983_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Frohes Jagen!\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Viel Spaß bei der Jagd!\""
   },
   CollectionHall_117983_Title = {
     Text = "Schlechte Gewohnheiten kopieren"
@@ -351,7 +349,7 @@ Sie warf die Geschichte des Gartens ins Feuer.]]
     Text = "Omen und Musik verweben sich im Erscheinen, er ist sowohl Feind als auch Freund, er ist rätselhaft."
   },
   CollectionHall_117984_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 8-14"
+    Text = "Schließe Level 8-14 ab"
   },
   CollectionHall_117984_Title = {
     Text = "Vorspiel des Schicksals"
@@ -360,7 +358,7 @@ Sie warf die Geschichte des Gartens ins Feuer.]]
     Text = "Fange jeden Ton ein und treffe den richtigen Rhythmus.\nSei vorsichtig, achte darauf, dass du vor dem anspruchsvollen Dirigenten keinen Fehler machst, sonst gerätst du in eine ausweglose Lage."
   },
   CollectionHall_117985_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 8-14"
+    Text = "Schließe Level 8-14 ab"
   },
   CollectionHall_117985_Title = {
     Text = "Takt treffen"
@@ -371,7 +369,7 @@ Lass uns eine Rose gegen ein Gedicht tauschen.
 In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
   },
   CollectionHall_117986_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Lebensraum der Rose\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz \"(Schwierig)"
   },
   CollectionHall_117986_Title = {
     Text = "Rose, oh Rose"
@@ -389,7 +387,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Du bist weder musikalisch begabt noch magst du Rätsel. \n Doch er webt dich ruhig und elegant in die Symphonie ein und wirft dir geheimnisvoll und unhöflich sein Rätsel zu."
   },
   CollectionHall_117988_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 8-14"
+    Text = "Schließe Level 8-14 ab"
   },
   CollectionHall_117988_Title = {
     Text = "Das Rätsel des Dirigenten"
@@ -398,7 +396,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Armer, überheblicher Wolf, der nicht weiß, wie hoch der Himmel ist. \n Er wurde zusammen mit anderen Gästen in die Ruhezone geworfen, während einer kurzen Phase des friedlichen Spiels. \n Nachdem er sein gewohntes Glück verloren hatte, verlor er über zehntausend Leonian Florin."
   },
   CollectionHall_117989_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Frohes Jagen!\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Viel Spaß bei der Jagd!\""
   },
   CollectionHall_117989_Title = {
     Text = "Schlechte Karte"
@@ -407,14 +405,14 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Der gleiche Zylinder, die gleiche Rose, das gleiche Lachen. \n Der Vorhang ist bereits geöffnet, das Publikum ist bereit, also komm, komm, lass uns herausfinden, welcher Täter aus dem schwarzen Nebel gefallen ist?"
   },
   CollectionHall_117990_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Frohes Jagen!\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Viel Spaß bei der Jagd!\""
   },
   CollectionHall_117990_Title = {Text = "Kleines N"},
   CollectionHall_117991_Desc = {
     Text = "Ein guter Alltag beginnt immer mit einem Albtraum und endet auf dem Friedhof.\nOh, so ist das Leben, das süße Leben."
   },
   CollectionHall_117991_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Frohes Jagen!\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Viel Spaß beim Jagen!\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_117991_Title = {
     Text = "Oh, das Leben"
@@ -423,7 +421,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Halte meine Hand. \n Als sich unsere Finger berührten, werde ich dir einen Frühling schenken."
   },
   CollectionHall_117992_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Lebensraum der Rose\""
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz\""
   },
   CollectionHall_117992_Title = {
     Text = "Frühling zu zweit"
@@ -441,7 +439,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Der Roulette-Tisch, der aus dem Sarg gekrochen ist, die Vergangenheit, die in der schneebedeckten Nacht nicht aufgibt. \n Ein Spiel, noch ein Spiel, das Fell des Wolfes und das Glück werden einen sonnigen Montag in der nächsten Woche bringen."
   },
   CollectionHall_117994_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Frohes Jagen!\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Viel Spaß bei der Jagd!\""
   },
   CollectionHall_117994_Title = {
     Text = "Wolf nächsten Montag"
@@ -450,7 +448,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Die Aran-Völker durchstreifen die Wüste, sie sind hier geboren, sie sind hier aufgewachsen, sie sind dazu bestimmt, hier zu gedeihen und hier zu verschwinden."
   },
   CollectionHall_117995_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_117995_Title = {
     Text = "Der letzte Weg des Überflusses"
@@ -459,7 +457,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Braves Kind, liebes Baby, der Heilige Fluss wird dein früh verstorbenes Jammern beruhigen, der Heilige Fluss wird deine verstrichene Seele wiegen."
   },
   CollectionHall_117996_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_117996_Title = {
     Text = "Rückgabe an den heiligen Fluss"
@@ -468,7 +466,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Die Reste des Gartens und die Asche der Vergangenheit fallen auf dieses kleine Stück Land. Sie wehen in traurigen Erinnerungen durch die Luft und vergehen im Wahnsinn der Ambitionen."
   },
   CollectionHall_117997_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Lebensraum der Rose\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz \"(Schwierig)"
   },
   CollectionHall_117997_Title = {
     Text = "Garten der Erinnerungen"
@@ -504,14 +502,14 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Sie umarmen Blut, Geschwister, Geliebte, Freunde; sie opfern sich selbst und schmelzen in eine süße, dunkle Wiedergeburt. \n Ihre Knochen kehren zum Mutterbaum zurück, ihr Fleisch fließt in den Heiligen Fluss."
   },
   CollectionHall_118001_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz · Schwierig 7-12"
+    Text = "Schließe Level 7-12 auf Schwierig ab"
   },
   CollectionHall_118001_Title = {Text = "Mutter"},
   CollectionHall_118002_Desc = {
     Text = "Die sengende Sonne stirbt bald, der Wind trägt den Sand und löscht sie aus.\nDie sinkende Sonne ist gefallen, gefallen an die Grenze zwischen Himmel und Sand."
   },
   CollectionHall_118002_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_118002_Title = {
     Text = "Stürzen in den Sand"
@@ -520,7 +518,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Warum kann ein großes Feuer alle Eide verbrennen?\nWarum ist auch die Welt der Poesie voller Leid?"
   },
   CollectionHall_118003_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Lebensraum der Rose\""
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz\""
   },
   CollectionHall_118003_Title = {
     Text = "Gegensätzliche Rhetorik"
@@ -529,9 +527,9 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Der Weg der Rückkehr, mit Leben errichtet, brülle ihm entgegen und widerstehe der unwiderstehlichen Macht. Gib das Blut an Aram zurück, gib den Überfluss an Aram zurück!"
   },
   CollectionHall_118004_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
-  CollectionHall_118004_Title = {Text = "Sturmwand"},
+  CollectionHall_118004_Title = {Text = "Sturmmauer"},
   CollectionHall_118005_Desc = {
     Text = "Das ist die Realität, das ist der Wahnsinn, das ist die Dunkelheit, das ist der Traum. \n Wahnsinnige und Genies murmeln abwechselnd, leiser, noch leiser – schau nicht weg von deinen Augen."
   },
@@ -545,7 +543,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Extreme Kälte, Tricks, großer Schnee, all das stört den Geruchssinn des Biestes nicht."
   },
   CollectionHall_118006_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Frohes Jagen!\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Viel Spaß bei der Jagd!\""
   },
   CollectionHall_118006_Title = {
     Text = "Geruchssinn"
@@ -563,7 +561,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Nein, nein, nein, nein, nein, nein, nein, All-In ist nicht zum Gewinnen. \n Der Punkt beim All-In ist das All-In, All-In ist nur für das All-In."
   },
   CollectionHall_118008_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Frohes Jagen!\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Viel Spaß beim Jagen!\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_118008_Title = {
     Text = "All-In des Meisterdetektivs"
@@ -572,7 +570,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Nahe, der Gott des Todes, der letzte Atemzug, die Legende, die jedoch unbekannt bleibt, ein erstickter und leicht angedeuteter Abschied."
   },
   CollectionHall_118009_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz · Schwierig 7-12 freigeschaltet"
+    Text = "Schließe Level 7-12 auf Schwierig ab"
   },
   CollectionHall_118009_Title = {
     Text = "Totenglocke der Vorreiter"
@@ -581,7 +579,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Was von ihrem Mund herabkommt, ist ein Orakel oder ein königlicher Befehl, eine göttliche Gnade oder ein persönliches Interesse. \n Der Baumgeist resoniert mit der Marionette und verspricht ihr eine ewige Einsamkeit der Leere."
   },
   CollectionHall_118010_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz · Schwierig 7-12"
+    Text = "Schließe Level 7-12 auf Schwierig ab"
   },
   CollectionHall_118010_Title = {
     Text = "Stilles Orakel"
@@ -590,7 +588,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Ich habe seine Gestalt vergessen, ich habe seinen Namen vergessen. \n Doch ich werde meine eigenen Wünsche ablegen, ich möchte mich in eine silberne Ameise verwandeln, bis er zurückkehrt, bis er wiederkommt. \n Bis sie mich in ihre Arme schließt, bis sie diesen Seufzer leugnet."
   },
   CollectionHall_118011_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz · Schwierig 7-12"
+    Text = "Schließe Level 7-12 auf Schwierig ab"
   },
   CollectionHall_118011_Title = {
     Text = "Für die Verstorbenen"
@@ -599,7 +597,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Auf der Wiese im Garten schauen sie nach oben und beobachten, wie die Wolken sich mit dem Wind verändern. \n Kolette, sieh mal, die beiden jagenden Wolken, das sind die tanzende Schmetterlingsdame und der Herr Raupe."
   },
   CollectionHall_118012_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Lebensraum der Rose\""
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz\""
   },
   CollectionHall_118012_Title = {
     Text = "Wie die bunten Wolken einander verfolgen"
@@ -608,7 +606,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Niemand erinnert sich an ihre Vergangenheit, niemand kennt ihr Flüstern. \n Sie nähert sich dem auserwählten Menschen, ihre Atemzüge verweben sich, Schatten und Licht sind untrennbar. \n Sie senkt den Kopf und streckt den Hals."
   },
   CollectionHall_118013_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_118013_Title = {
     Text = "Sie ist bereit, sich zu opfern"
@@ -617,27 +615,36 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Bitte schließe die Augen und lass den Kuss auf deinen Fingern landen. \n Weil sie so in dich verliebt ist, wird die lange Reise dich zwar ermüden, aber nicht zögern lassen."
   },
   CollectionHall_118014_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 7-19"
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   CollectionHall_118014_Title = {Text = "Auge"},
   CollectionHall_118015_Desc = {
     Text = "Menschen neigen dazu, in der Dämmerung in Benommenheit und Stille zu verfallen, wegen der verbliebenen Sonne und der noch nicht völlig verbrauchten schönen Zeit."
   },
   CollectionHall_118015_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 8-14"
+    Text = "Schließe Level 8-14 ab"
   },
   CollectionHall_118015_Title = {Text = "Dämmerung"},
   CollectionHall_118558_LockTip = {
     Text = "Kann in der Ermittlungseinsatz Kapitel 6-6 freigeschaltet werden"
   },
   CollectionHall_118558_Title = {
-    Text = "Leben findet seinen Ausgang"
+    Text = "Das Leben findet seinen Weg"
   },
   CollectionHall_118559_LockTip = {
     Text = "Kann in Ermittlungseinsatz Kapitel 3-7 freigeschaltet werden"
   },
   CollectionHall_118559_Title = {
-    Text = "Virtuelle Realität Kommunikation"
+    Text = "Kommunikation zwischen Realität und Illusion"
+  },
+  CollectionHall_118561_Desc = {
+    Text = "Es wird wohl noch viele Jahrhunderte dauern, bis jemand herausfindet, warum eine Geschichte, die in einem mitternächtlichen Wald unter einem Blutmond spielt – mit Hexen und Sehern –, überhaupt noch einen Sheriff wählen muss."
+  },
+  CollectionHall_118561_LockTip = {
+    Text = "Freigeschaltet in: Event „Und dann gab's keines mehr“"
+  },
+  CollectionHall_118561_Title = {
+    Text = "<OrangeQuality:Polizeimarke>"
   },
   CollectionHall_118563_LockTip = {
     Text = "Kann im Ermittlungseinsatz Kapitel 4-10 freigeschaltet werden"
@@ -649,7 +656,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Kann in Ermittlungseinsatz Kapitel 5-7 freigeschaltet werden"
   },
   CollectionHall_118565_Title = {
-    Text = "Glückliche Chips"
+    Text = "Glückschip"
   },
   CollectionHall_118566_Desc = {
     Text = "Die aufgezeichneten Inhalte enthalten siebzig Mason-Primzahlen."
@@ -673,7 +680,7 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Kann in Ermittlungseinsatz Kapitel 6-3 freigeschaltet werden"
   },
   CollectionHall_118568_Title = {
-    Text = "Surrendes Windspiel"
+    Text = "Tiefenwindspiel"
   },
   CollectionHall_118570_Desc = {
     Text = "Für immer dreht sich das Rad."
@@ -697,12 +704,12 @@ In den verlassenen Herzen der Menschen wohnt die Rose blutrot.]]
     Text = "Kann im Traumtauchen freigeschaltet werden"
   },
   CollectionHall_118573_Title = {
-    Text = "<OrangeQuality:Chrono Pendulum>"
+    Text = "<OrangeQuality:Chrono-Pendel>"
   },
   CollectionHall_118574_LockTip = {
     Text = "Kann im Ermittlungseinsatz Kapitel 4-13 freigeschaltet werden"
   },
-  CollectionHall_118574_Title = {Text = "Bösewicht"},
+  CollectionHall_118574_Title = {Text = "Schurke"},
   CollectionHall_118577_Desc = {
     Text = "Selbst wenn die Erfahrung trüb ist, wird die rettende Laterne im Tod wieder leuchten."
   },
@@ -739,7 +746,7 @@ Vorsicht, sie kommen gleich.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_118583_Title = {
-    Text = "<RedQuality: Caro des Unsterblichen>"
+    Text = "<RedQuality:Fleisch des Unsterblichen>"
   },
   CollectionHall_118584_Desc = {
     Text = "Heute kann diese Feder nicht mehr hoch am Himmel fliegen."
@@ -768,20 +775,27 @@ Vorsicht, sie kommen gleich.]]
   CollectionHall_118586_Title = {
     Text = "<OrangeQuality:Dimensionsbild>"
   },
+  CollectionHall_118589_Desc = {
+    Text = "Ein Symbol des Rittertums, mit Gold vergoldet und vom König verliehen.\nDoch als bloßer Knappe wurde ihm nur ein Paar silberner Sporen gewährt. Was das vergoldete Versprechen angeht ... diese Hoffnung wurde vor langer Zeit zunichtegemacht."
+  },
+  CollectionHall_118589_LockTip = {
+    Text = "Freigeschaltet im Event „Sollte der Ruhm verblassen“"
+  },
+  CollectionHall_118589_Title = {
+    Text = "<OrangeQuality:Zeremonieller Sporn>"
+  },
   CollectionHall_118592_LockTip = {
     Text = "Kann im Ermittlungseinsatz Kapitel 7-11 freigeschaltet werden"
   },
-  CollectionHall_118592_Title = {
-    Text = "Jenseits der Hilfe"
-  },
+  CollectionHall_118592_Title = {Text = "Hilflos"},
   CollectionHall_118595_Desc = {
-    Text = "Echos, die im Nebel einer anderen Welt vermischen, führen zu Verzerrung, Wahnsinn und unbestreitbarer Realität."
+    Text = "Echos, die im Nebel einer anderen Welt vermischt sind, führen zu Verzerrung, Wahnsinn und unbestreitbarer Realität."
   },
   CollectionHall_118595_LockTip = {
-    Text = "Freigeschaltet in: Event „Ritus des Nebelreichs“"
+    Text = "Kann im Ereignis „Opfer des Nebelreichs\" freigeschaltet werden"
   },
   CollectionHall_118595_Title = {
-    Text = "<OrangeQuality:Echos aus dem Jenseits>"
+    Text = "<OrangeQuality:Echo der anderen Welt>"
   },
   CollectionHall_118596_Desc = {
     Text = "Ding Ling, Ding Ling, das Kind weint;\nDing Ling, Ding Ling, das Kind schreit.\nDing Ling, Ding Ling, das Kind jammert;\nDing Ling, Ding Ling, es hat Hunger, du weißt es"
@@ -818,7 +832,7 @@ Vorsicht, sie kommen gleich.]]
   },
   CollectionHall_118602_LockTip = {Text = "Demnächst"},
   CollectionHall_118602_Title = {
-    Text = "Seelenspiele"
+    Text = "Seelenspiel"
   },
   CollectionHall_118603_Desc = {
     Text = "“Komm, hör mir zu.“\n“Lass mich deine Erinnerungen und Träume.“\n“zu einem unglaublich köstlichen Dessert herstellen.“"
@@ -850,7 +864,9 @@ Vorsicht, sie kommen gleich.]]
   CollectionHall_118606_LockTip = {
     Text = "Kann im Sternekapitel Kapitel 4-11 freigeschaltet werden"
   },
-  CollectionHall_118606_Title = {Text = "Flüstern"},
+  CollectionHall_118606_Title = {
+    Text = "Geheimsprache"
+  },
   CollectionHall_118607_Desc = {
     Text = "Der blitzende Donner wird den Weg weisen."
   },
@@ -861,7 +877,9 @@ Vorsicht, sie kommen gleich.]]
     Text = "<OrangeQuality:Erasmus' Anleitung>"
   },
   CollectionHall_118609_Desc = {
-    Text = "Ein schlanker Stock, doch mächtiger als ein Brecheisen.\nEr leitet Noten, er leitet Seelen, er leitet Schicksal."
+    Text = [[
+Der feine Taktstock hat mehr Kraft als ein Brecheisen.
+Dirigiert Noten, Seelen, Schicksale]]
   },
   CollectionHall_118609_LockTip = {
     Text = "Kann im Ereignis “unsichtbare Symphonie“ freigeschaltet werden"
@@ -891,22 +909,22 @@ Vorsicht, sie kommen gleich.]]
     Text = "Kann in dem Ermittlungseinsatz Kapitel 3-12 freigeschaltet werden"
   },
   CollectionHall_118612_Title = {
-    Text = "An meinen Liebsten"
+    Text = "An meinen Liebling"
   },
   CollectionHall_118613_LockTip = {
     Text = "Kann in Ermittlungseinsatz Kapitel 7-4 freigeschaltet werden"
   },
   CollectionHall_118613_Title = {
-    Text = "Hippocampus"
+    Text = "Seepferdchen"
   },
   CollectionHall_118615_Desc = {
-    Text = "Sie kämpfen nicht mehr für die Liebe."
+    Text = "Sie kämpfen nicht mehr um die Liebe."
   },
   CollectionHall_118615_LockTip = {
-    Text = "Freigeschaltet in: Ereignis \"Huangpu-Flüstern\""
+    Text = "Kann im Ereignis „Nachrichten aus Haicheng\" freigeschaltet werden"
   },
   CollectionHall_118615_Title = {
-    Text = "<OrangeQuality:Die Eitelkeit der Konkubinen>"
+    Text = "<OrangeQuality:Die Haltung der Tante>"
   },
   CollectionHall_118616_LockTip = {
     Text = "Kann im Einsatzprotokoll „Ruhige Spaltung\" – „Grand Slam Contract\" freigeschaltet werden"
@@ -918,7 +936,7 @@ Vorsicht, sie kommen gleich.]]
     Text = "Kann im Bewusstseinsdrift „Brennende Gruppenfest\" – „Night of Death, Mead and Song\" freigeschaltet werden"
   },
   CollectionHall_118617_Title = {
-    Text = "Spiel des Glücks"
+    Text = "Glücksspiel"
   },
   CollectionHall_118620_Desc = {
     Text = "Süß und kostbar... oder doch nicht?"
@@ -933,13 +951,13 @@ Vorsicht, sie kommen gleich.]]
     Text = "Kann im Ermittlungseinsatz Kapitel 6-14 freigeschaltet werden"
   },
   CollectionHall_118621_Title = {
-    Text = "Synchronität"
+    Text = "Gleiche Frequenz"
   },
   CollectionHall_118622_LockTip = {
     Text = "Kann im Ermittlungseinsatz Kapitel 4-5 freigeschaltet werden"
   },
   CollectionHall_118622_Title = {
-    Text = "Jenseits der Mauer"
+    Text = "Außerhalb der Wand"
   },
   CollectionHall_118623_Desc = {
     Text = "Sieh dir dein Herz genau an und triff keine falsche Wahl."
@@ -976,13 +994,13 @@ Vorsicht, sie kommen gleich.]]
     Text = "Kann im Ermittlungseinsatz Kapitel 6-11 freigeschaltet werden"
   },
   CollectionHall_118629_Title = {
-    Text = "Unschuldiger Eintrag"
+    Text = "Unschuldiger Bericht"
   },
   CollectionHall_118630_LockTip = {
     Text = "Kann im Sternekapitel Kapitel 3-5 freigeschaltet werden"
   },
   CollectionHall_118630_Title = {
-    Text = "Die Wunde des Denkens"
+    Text = "Gedankengeschwür"
   },
   CollectionHall_118631_Desc = {
     Text = "Frau Mosk sagte streng, das ist das Relikt. \n„Bösewicht, beiß ihn!\""
@@ -1042,7 +1060,7 @@ Vorsicht, sie kommen gleich.]]
     Text = "Nach Erweckung von “Wahn·Murphy“ freigeschaltet"
   },
   CollectionHall_121341_Title = {
-    Text = "Murphy: Fauxgeboren"
+    Text = "Dame der Tiefe des Ursprungs"
   },
   CollectionHall_121381_Desc = {
     Text = "Du hast eine tausend Eicheln gegen eine Geschichte aus einer anderen Welt eingetauscht. \n Eine Geschichte über Helden und Dämonen, Wachsamkeit und Durchhaltevermögen. \n Eine Geschichte über Unvermögen und Wehmut, alte Freunde und neue Freunde. \n Eine Geschichte, die einmal hier war."
@@ -1075,7 +1093,7 @@ Vorsicht, sie kommen gleich.]]
     Text = "Sie umgeben dich, sie bewundern dich, sie begleiten dich. \n Sie setzen die Segel zum Schöpfergott."
   },
   CollectionHall_121384_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-11 freischalten"
+    Text = "Abgeschlossen Vergessenes Kapitel Finale 9-11 freischalten"
   },
   CollectionHall_121384_Title = {
     Text = "Setze Segel zum Schöpfergott"
@@ -1093,7 +1111,7 @@ Vorsicht, sie kommen gleich.]]
     Text = "Im Anfang des absurden und chaotischen Traums war Er dazu bestimmt, seinem Schicksal gegenüberzutreten. \n Doch Er hat bereits zu viel erlebt und zu viel definiert. \n Er hat mit der größtmöglichen Vernunft, die die Menschheit bewahren kann, beschlossen, auf seinen Ursprung zu blicken, das höchste Wesen."
   },
   CollectionHall_121386_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-11 zur Freischaltung"
+    Text = "Abgeschlossen Vergessenes Kapitel Finale 9-11 freischalten"
   },
   CollectionHall_121386_Title = {
     Text = "Ursprünglicher Kampf des Schicksals"
@@ -1102,10 +1120,10 @@ Vorsicht, sie kommen gleich.]]
     Text = "Erhalten, verlieren, durchtrennen, Opfergabe. \n Der Held hat den gesamten Preis bezahlt, das Recht, die Schätze zu beschützen, ist seine Belohnung."
   },
   CollectionHall_121387_LockTip = {
-    Text = "Abgeschlossen Ermittlungsoperation 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121387_Title = {
-    Text = "Schülerloses Auge"
+    Text = "Blinder Blick"
   },
   CollectionHall_121388_Desc = {
     Text = "Er setzte sich die Krone auf, er legte sich die Fesseln an. \n Das ist die flüchtige, illusorische Wärme, das ist der zum Untergang bestimmte Glanz der vergangenen Tage."
@@ -1129,7 +1147,7 @@ Vorsicht, sie kommen gleich.]]
     Text = "Eine vollständige Legende kann nicht ohne die Verwandlung von Feinden in Freunde auskommen."
   },
   CollectionHall_121390_LockTip = {
-    Text = "Abgeschlossen Ermittlungsaktion · Schwierig 9-10 entsperrt"
+    Text = "Abgeschlossen Vergessenes Kapitel Finale erste 10 Level: Schwierig entsperrt"
   },
   CollectionHall_121390_Title = {
     Text = "Feind, Freund"
@@ -1138,13 +1156,13 @@ Vorsicht, sie kommen gleich.]]
     Text = "Von nun an wirst du als Hüter des Geheimnisses mit den vielen Schülern und Lehrern von Missaga zusammen sein"
   },
   CollectionHall_121391_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz·Schwierig 9-11 zur Freischaltung"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“: Schwierig"
   },
   CollectionHall_121392_Desc = {
     Text = "Wir sind vielleicht ein flüchtiger Moment in der Ewigkeit, ein Kieselstein im wilden Strom. \n Doch die gewöhnliche Welt ist unser kostbares Ewiges, denn egal wie verrückt und chaotisch die Welt auch sein mag – \n die Würde des Menschen wird auf dem Glanz der Vernunft gegründet."
   },
   CollectionHall_121392_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-11 zur Freischaltung"
+    Text = "Abgeschlossen Vergessenes Kapitel Finale 9-11 freischalten"
   },
   CollectionHall_121392_Title = {
     Text = "Loblied der Ewigkeit"
@@ -1189,7 +1207,7 @@ Vorsicht, sie kommen gleich.]]
     Text = "Rufe meinen Namen, bevor die vergessene Dämmerung kommt."
   },
   CollectionHall_121397_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz·Schwierig 9-11 zur Freischaltung"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“: Schwierig"
   },
   CollectionHall_121397_Title = {
     Text = "aus dem Vergessen@2"
@@ -1216,7 +1234,7 @@ Vorsicht, sie kommen gleich.]]
     Text = "Löse dich von dem Herrn, stelle dich dem Herrn, widerspreche dem Herrn.\nDeine Geschichte ist unbekannt, dein Gedächtnis wird ewig bestehen."
   },
   CollectionHall_121400_LockTip = {
-    Text = "Abgeschlossen Ermittlungsoperation 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121400_Title = {
     Text = "Herr der uralten törichten Schöpfung"
@@ -1227,7 +1245,7 @@ Nichts hat mehr Bedeutung, deshalb stehst du hier.
  Alles, was einmal war, ist die gesamte Bedeutung, die du definiert hast, also stehst du hier.]]
   },
   CollectionHall_121401_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121401_Title = {
     Text = "Existenzialismus"
@@ -1236,7 +1254,7 @@ Nichts hat mehr Bedeutung, deshalb stehst du hier.
     Text = "Der Weg zu ihnen, der Weg von ihnen weg. \n Alles wird sich bald trennen, alles wird bald enden, alles wird bald beginnen. \n Die Gestalt vor der Tür beginnt nun das lange Warten, auf dass der Silberschlüssel dich auf deinem Rückweg leitet."
   },
   CollectionHall_121402_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121402_Title = {
     Text = "Der Pfad zu ihnen"
@@ -1245,7 +1263,7 @@ Nichts hat mehr Bedeutung, deshalb stehst du hier.
     Text = "Ihre Möglichkeiten verlaufen in Linien, Trennung, Zusammenziehung, Zerfall. \n Bis der einzige Erlöser kommt, bis wir schließlich in das einzige Ende eintreten."
   },
   CollectionHall_121403_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz·Schwierig 9-10 wurde entsperrt"
+    Text = "Abgeschlossen Vergessenes Kapitel Finale erste 11 Level: Schwierig entsperrt"
   },
   CollectionHall_121403_Title = {
     Text = "Das einzige Ende"
@@ -1256,7 +1274,9 @@ Nichts hat mehr Bedeutung, deshalb stehst du hier.
   CollectionHall_121404_LockTip = {
     Text = "Abgeschlossen das Wandern „Tag der Krönung“"
   },
-  CollectionHall_121404_Title = {Text = "Krönung"},
+  CollectionHall_121404_Title = {
+    Text = "Die Krönung"
+  },
   CollectionHall_121405_Desc = {
     Text = "In dieser zerbrochenen Raum-Zeit-Riss stand einst das legendäre Wankard-Gasthaus. \n Es verband einst verschiedene Universen durch Portale, funkelte einst mit dem Glanz unzähliger Sterne und begrüßte einst jeden Kartenspielmeister. \n Und du bist der Beweis für all diese Existenz."
   },
@@ -1270,14 +1290,14 @@ Nichts hat mehr Bedeutung, deshalb stehst du hier.
     Text = "Der Herr sah dich an, du durchbrachst die Augen des Herrn."
   },
   CollectionHall_121406_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121406_Title = {Text = "Endreise"},
   CollectionHall_121407_Desc = {
     Text = "Krieger, Rächer, Sklave, Herr, Händler. \n Gleiche Position? Unterschiedliche Positionen? Gleiche Position."
   },
   CollectionHall_121407_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-11 zur Freischaltung"
+    Text = "Abgeschlossen Vergessenes Kapitel Finale 9-11 freischalten"
   },
   CollectionHall_121407_Title = {
     Text = "Vielfältiges Kriegslied"
@@ -1286,7 +1306,7 @@ Nichts hat mehr Bedeutung, deshalb stehst du hier.
     Text = "Du weißt, dass du nicht für etwas Großes kämpfst.\nUm dem Unterricht zu entkommen, um Hausaufgaben, um Desserts, um Freunde, um den Kamin, um die Zeit totzuschlagen.\nDu bist nur ein gewöhnlicher Mensch, der für die alltäglichen Dinge stirbt."
   },
   CollectionHall_121408_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz·Schwierig 9-11 zur Freischaltung"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“: Schwierig"
   },
   CollectionHall_121408_Title = {
     Text = "Für die, die im Alltag sterben"
@@ -1295,7 +1315,7 @@ Nichts hat mehr Bedeutung, deshalb stehst du hier.
     Text = "Tiere, alle höheren Tiere, sind unweigerlich von sozialen Verhaltensweisen kontrolliert. \n Doch sie selbst stürzt sich in den Tod, um die Wahrheit nach ihrem Wunsch zu dekonstruieren. \n Ein wahnsinniger, einzigartiger Genius, sie zieht lieber selbst die Zerstörung herbei und schenkt allen das Entkommen aus dem Gift namens Hoffnung."
   },
   CollectionHall_121409_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121409_Title = {
     Text = "Dekonstruktion von Gemeinschaftsverhalten"
@@ -1313,7 +1333,7 @@ Nichts hat mehr Bedeutung, deshalb stehst du hier.
     Text = "Sie verabschieden sich mit der Erwartung des Wiedersehens.\nDenn es ist ein sehr geschätzter Mensch, denn es ist der Tod eines sehr geschätzten Menschen, der nicht vorherbestimmt ist."
   },
   CollectionHall_121411_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-11 zur Freischaltung"
+    Text = "Abgeschlossen Vergessenes Kapitel Finale 9-11 freischalten"
   },
   CollectionHall_121411_Title = {
     Text = "Der Tod eines Kostbaren"
@@ -1324,7 +1344,7 @@ Mach eine Pause und atme durch.
  Selbst wenn das Thema das Ende der Welt ist, hat nicht jeder die Gelegenheit, gleichzeitig drei so bedeutende Mentoren zu begegnen.]]
   },
   CollectionHall_121412_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121412_Title = {
     Text = "Zwischenspiel"
@@ -1342,7 +1362,7 @@ Mach eine Pause und atme durch.
     Text = "Wahnsinn, die Vorboten der Zerstörung, das ist die grundlegende Logik einer geordneten Welt. \n Wird Er zerstören, wird die Welt zerstört werden? \n Niemand weiß es. \n Doch vor dem Schöpfergott nährt der Wahnsinn Sein und die Wiedergeburt der Welt."
   },
   CollectionHall_121414_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-11 freischalten"
+    Text = "Abgeschlossen Vergessenes Kapitel Finale 9-11 freischalten"
   },
   CollectionHall_121414_Title = {
     Text = "Wahnsinnsfuge"
@@ -1351,7 +1371,7 @@ Mach eine Pause und atme durch.
     Text = "Was ist das Unvernünftigste auf der Welt? \n Er hat kein Ziel, keine Feindschaften, unterscheidet nicht zwischen Gut und Böse. \n Er möchte einfach alles, was in seinem Traum entstanden ist, zu Staub zermahlen, wenn er aufwacht."
   },
   CollectionHall_121415_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121415_Title = {
     Text = "Zerkleinertes Pulver"
@@ -1362,7 +1382,7 @@ Als dieses einzigartige Fragment ist es einfach, ein Gott zu werden.
  Was ist also der Preis?]]
   },
   CollectionHall_121416_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121416_Title = {
     Text = "Gott werden"
@@ -1371,7 +1391,7 @@ Als dieses einzigartige Fragment ist es einfach, ein Gott zu werden.
     Text = "In der langen Geschichte der menschlichen Zivilisation haben wir viele Dinge erschaffen. \n Über Materie, über Geist, über Existenz, Liebe, Rauch und Konflikte. \n Doch das ist nur das unbedeutende Geräusch im Traum des Schöpfers und eine vernachlässigte Fiktion."
   },
   CollectionHall_121417_LockTip = {
-    Text = "Abgeschlossen Ermittlungsoperation 9-13 freigeschaltet"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   CollectionHall_121417_Title = {
     Text = "Fiktionale Sammlung"
@@ -1380,7 +1400,7 @@ Als dieses einzigartige Fragment ist es einfach, ein Gott zu werden.
     Text = "Der feigste Schutzherr von Misaq ist in riesigem Glück gestorben."
   },
   CollectionHall_121418_LockTip = {
-    Text = "Abgeschlossen Ermittlungseinsatz·Schwierig 9-11 zur Freischaltung"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“: Schwierig"
   },
   CollectionHall_121418_Title = {
     Text = "Der entschlossene Held zur Flucht"
@@ -1398,49 +1418,51 @@ Als dieses einzigartige Fragment ist es einfach, ein Gott zu werden.
     Text = "Göttliche Geburt - Sieben Tage"
   },
   CollectionHall_122565_LockTip = {
-    Text = "Schließe einen beliebigen Abschnitt des zeitbegrenzten Events „Im Nebel verborgene Sakramente: Das verlorene Selbst“ ab"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Events „Opfer des Nebelreichs: Verlorenes Selbst\" abschließen"
   },
   CollectionHall_122565_Title = {
-    Text = "Mistverhülltes Sakrament: Das verlorene Selbst"
+    Text = "Opfer des Nebelreichs: Verlorenes Selbst"
   },
   CollectionHall_123756_Title = {
-    Text = "Taufe von Silber und Blut"
+    Text = "Die Taufe von Silber und Blut"
   },
   CollectionHall_124124_Desc = {
     Text = "Du hast die Möglichkeit, einer zweiten Facette vieler Existenzen zu begegnen, selbst wenn es sich um ein Wesen handelt, das nicht existieren sollte, oder um eines, das aus einem fehlerhaften Gott geboren wurde."
   },
   CollectionHall_124124_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
-  CollectionHall_124124_Title = {Text = "Seite Zwei"},
+  CollectionHall_124124_Title = {
+    Text = "Zweite Seite"
+  },
   CollectionHall_124125_Desc = {
     Text = "Oh... es gibt also ein noch schlimmeres Ende."
   },
   CollectionHall_124125_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   CollectionHall_124125_Title = {
-    Text = "Der Tod von Sie, Er und Ihm"
+    Text = "Ihr Tod, Er und Ihm"
   },
   CollectionHall_124126_Desc = {
-    Text = "Wie würdest du einen Begleiter beschreiben, der geht, wenn er zu strahlend ist? \n Beschreibe nicht ihr Glanz; beschreibe ihre Arme und den Duft von Zeder, den du an ihnen riechst."
+    Text = "Wie würdest du einen Begleiter beschreiben, der in einem strahlenden Moment Abschied nimmt? \n Beschreibe nicht sein Strahlen, beschreibe seinen Arm, beschreibe den Duft von Zeder, den du an ihm riechst."
   },
   CollectionHall_124126_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
-  CollectionHall_124126_Title = {Text = "Cedar"},
+  CollectionHall_124126_Title = {Text = "Zeder"},
   CollectionHall_124127_Desc = {
     Text = "Am Ende der Reise weißt du, wer auf dich wartet. \n Aber du bist noch nicht entkommen; du fällst wieder vom Himmel."
   },
   CollectionHall_124127_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation: Schwierigkeit Stern Kapitel 4-10"
+    Text = "Schließe Sternekapitel 4-10 ab: Schwierig"
   },
   CollectionHall_124127_Title = {Text = "Sturz"},
   CollectionHall_124128_Desc = {
-    Text = "Kinder gehören nicht zur Mutter; sie haben beschlossen, dass jeder hier bleiben muss. \n Bleibt in ihrem ewig süßen Paradies."
+    Text = "Kinder gehören nicht zur Mutter; er hat beschlossen, dass alle hier bleiben müssen. \nBleibt in seinem ewig süßen Paradies."
   },
   CollectionHall_124128_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation: Schwierigkeit Stern Kapitel 4-10"
+    Text = "Schließe Sternekapitel 4-10 ab: Schwierig"
   },
   CollectionHall_124128_Title = {
     Text = "Süßes Paradies"
@@ -1449,7 +1471,7 @@ Als dieses einzigartige Fragment ist es einfach, ein Gott zu werden.
     Text = "Du hattest keine Zeit, sie zu retten; sie ist nicht entkommen. \n Sie wurde verschlungen, hilflos und isoliert zurückgelassen, und sie band sich eine falsche Nabelschnur um."
   },
   CollectionHall_124129_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   CollectionHall_124129_Title = {
     Text = "Falsche Nabelschnur"
@@ -1460,34 +1482,34 @@ Als dieses einzigartige Fragment ist es einfach, ein Gott zu werden.
 Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
   },
   CollectionHall_124130_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation: Schwierigkeit Stern Kapitel 4-10"
+    Text = "Schließe Sternekapitel 4-10 ab: Schwierig"
   },
   CollectionHall_124130_Title = {
     Text = "„3.14159@4\""
   },
   CollectionHall_124131_Desc = {
-    Text = "Du bist schon wieder zu spät. Zögere nicht, beeil dich, noch schneller. \n Eile zum nächsten Ergebnis."
+    Text = "Du bist wieder etwas zu spät gekommen, bleib nicht stehen, schneller, noch schneller. \n Eile zum nächsten Ende."
   },
   CollectionHall_124131_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   CollectionHall_124131_Title = {
     Text = "Ein gewisses Ende"
   },
   CollectionHall_124132_Desc = {
-    Text = "Umarme mich, mein liebes Baby, mein... Vater, mein Schicksal."
+    Text = "Umarme mich, mein Schatz, mein... Vater, mein Schicksal."
   },
   CollectionHall_124132_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation: Schwierigkeit Stern Kapitel 4-10"
+    Text = "Schließe Sternekapitel 4-10 ab: Schwierig"
   },
   CollectionHall_124132_Title = {
     Text = "In ihrem dunklen Uterus"
   },
   CollectionHall_124133_Desc = {
-    Text = "Der Himmel wird gleich aufhellen, lassen Sie uns von gestern Abschied nehmen.\nAuf Wiedersehen dem Schmerz, der Absurdität und der Verwirrung von gestern,\nund willkommen in einem helleren Morgen, jeder geht seinen eigenen Weg."
+    Text = "Der Himmel wird gleich aufhellen, lassen Sie uns von gestern Abschied nehmen. \n Auf Wiedersehen dem Schmerz, der Absurdität und der Verwirrung von gestern, \n und willkommen in einem helleren, getrennten Morgen."
   },
   CollectionHall_124133_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation: Schwierigkeit Stern Kapitel 4-10"
+    Text = "Schließe Sternekapitel 4-10 ab: Schwierig"
   },
   CollectionHall_124133_Title = {
     Text = "Abschied bei Dämmerung"
@@ -1496,43 +1518,43 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Sie hat ein kleines Schild zwischen sich und der Realität, zwischen sich und der Illusion erhoben. \n Ein Schild, gebacken aus Mehl, Eiern, Zitrone, Honig, Zucker, Backpulver und Butter."
   },
   CollectionHall_124134_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   CollectionHall_124134_Title = {
     Text = "Teig-Schild"
   },
   CollectionHall_124135_Desc = {
-    Text = "Die Welt ist wie gewohnt, mit Kindern, die von ihren Müttern abhängig sind, und Kinder, die auch ihren Müttern lügen."
+    Text = "Die Welt ist wie gewohnt, Kinder sind von ihren Müttern abhängig, und Kinder lügen auch ihre Mütter an."
   },
   CollectionHall_124135_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   CollectionHall_124135_Title = {
-    Text = "Die Harmonie der Lügner"
+    Text = "Die Lügner und die Saiten"
   },
   CollectionHall_124136_Desc = {
     Text = "Tag sieben nach der Geburt Gottes.\nOh, Gott, oh, Gott...\nNur absurde Fehler und falsche Lügen."
   },
   CollectionHall_124136_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation: Schwierigkeit Stern Kapitel 4-10"
+    Text = "Schließe Sternekapitel 4-10 ab: Schwierig"
   },
   CollectionHall_124136_Title = {
-    Text = "Fauler Gott"
+    Text = "Verfallsgott"
   },
   CollectionHall_124137_Desc = {
-    Text = "Schlaf, schlaf, Kind des Meeres, lass das dunkle Mondlicht auf deine schattenhaften Wickeln scheinen, und lass die Träume von Jahrtausenden in die ewige Illusion sinken."
+    Text = "Schlaf, schlaf, Kind des Meeres, lass das pechschwarze Mondlicht auf deine dunklen Wickeln scheinen, und lass die Träume von Jahrtausenden in die ewige Illusion sinken."
   },
   CollectionHall_124137_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   CollectionHall_124137_Title = {
     Text = "Schwarzes Mondlicht"
   },
   CollectionHall_124138_Desc = {
-    Text = "Lass uns entkommen. Zwei Fische springen ins Wasser. \n Sie legen vorübergehend alles beiseite, versuchen, sich vor der Welt zu verstecken und einander ins Exil zu begleiten."
+    Text = "Lass uns entkommen, zwei Fische springen ins Wasser. \n Sie legen vorübergehend alles beiseite, versuchen, sich vor der Welt zu verstecken und einander ins Exil zu begleiten."
   },
   CollectionHall_124138_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   CollectionHall_124138_Title = {
     Text = "Geheime Verbannung"
@@ -1541,36 +1563,38 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Ein Vater bringt eine Tochter zur Welt, und die Tochter trägt den Vater. \n Illusion, Inversion, das zyklische Schicksal, in das sie gefallen ist."
   },
   CollectionHall_124139_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   CollectionHall_124139_Title = {
-    Text = "Schwangerschaft von Pervase Lügen"
+    Text = "Illusionäre Umkehrschwangerschaft"
   },
   CollectionHall_124140_Desc = {
-    Text = "Was könnte erschreckender sein als der Tod und der Schmerz? \n Das ist keine schwierige Frage für dich zu beantworten."
+    Text = "Was könnte erschreckender sein als der Tod und der Schmerz?\nDas ist keine schwierige Frage für dich zu beantworten."
   },
   CollectionHall_124140_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   CollectionHall_124140_Title = {
-    Text = "Zurück zur Quelle"
+    Text = "Zurück zum Ursprung"
   },
   CollectionHall_124141_Desc = {
-    Text = "Sie und sie teilen ihre Hingabe, während er und er ihre Rebellion und Loyalität haben. \n Sie webt eine große Lüge, und er, ihm, sie und sie spielen mit ihr mit. \n Zuhause bildet jeder eine süße und untrennbare Familie."
+    Text = "Sie und sie haben ihre Hingabe, während er und er ihre Rebellion und Loyalität haben. \n Sie webt eine große Lüge, und er, ihm, sie und sie spielen mit ihr mit. \n Zuhause bildet jeder eine süße und untrennbare Familie."
   },
   CollectionHall_124141_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
-  CollectionHall_124141_Title = {Text = "Zuhause"},
+  CollectionHall_124141_Title = {Text = "Haus"},
   CollectionHall_124142_Desc = {
     Text = "Lasst uns den Namen des Göttlichen Reiches anrufen, das aus dem Meer aufsteigt – Lemuria, Lemuria."
   },
   CollectionHall_124142_LockTip = {
-    Text = "Freigeschaltet Untersuchung Operation Stern Kapitel 4-16"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
-  CollectionHall_124142_Title = {Text = "Lemuria"},
+  CollectionHall_124142_Title = {
+    Text = "Meeresreich"
+  },
   CollectionHall_124224_LockTip = {
-    Text = "Schaltet nach Abschluss einer beliebigen Stufe der multidimensionalen Verbindung „Die Taufe von Silber und Blut“ frei"
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\" schaltet ein beliebiges Level frei"
   },
   CollectionHall_124224_Title = {
     Text = "Mouchettes Aufzeichnung der Jenseitsuntersuchung"
@@ -1582,7 +1606,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Unsterbliche Hungerknochen"
   },
   CollectionHall_124397_Desc = {
-    Text = "Viele Jahre später, angesichts der sich niederwerfenden Seefahrer, wird Wahn·Murphy an den fernen Nachmittag zurückdenken, als “Mutter“ ihr die Geschichte des blauen Ringtauchers erzählte. \n Das Wesen im Glas war weich und schimmernd, das seltsame Dunkelblau schwebte im Wasser und verlockte das kleine Mädchen, sich unwillkürlich zu nähern. \n Währenddessen streichelte Miryam ihren Kopf und zwang sie mit einer unwiderstehlichen Kraft, in die dunkle Ecke der Kajüte zu schauen - dort lag der leblos an den Boden gefallene Körper eines Seefahrers, blass und leer, als wäre er von Toxinen vollständig ausgesogen worden. \n “Denke daran, dass das, was im Ozean am stillsten und zugleich am tödlichsten ist, oft das Schönste von allen ist.“ \n Das kalte Licht des Glasbehälters beleuchtete ihr mitfühlendes Profil, Wahn·Murphy fühlte nur eine Art von Angst, die in Schönheit gehüllt war. \n\n Die Zeit verging still und leise im Rhythmus der Sterne, Wahn·Murphy war wie immer verwöhnt, hatte aber auch gelernt, zu schweigen und zu beobachten. \n “Lemuria, Lemuria...“ \n Bis schließlich, auf dem Altar, das Gesicht, das stets ruhig und sanft war, allmählich von Wahnsinn durchdrungen wurde, wurde ihr klar, dass sie Miryam niemals wirklich gekannt hatte. Die Hand, die sanft über ihren Kopf strich, die Hand der Mutter, konnte auch die härteste Bestrafung gegen die Feinde des Göttlichen Reiches aussprechen. \n In diesem Moment erwachte die in den tiefsten Erinnerungen versiegelte Angst plötzlich wieder, erstarrte schließlich zu einem kalten Bewusstsein - ihre Barmherzigkeit war nichts weiter als ein verkleideter Tentakel, und die Schönheit, die sich in der sanften Hülle verwandelte, war das Toxin selbst, das den Blutfluss schnitt. \n\n Bis heute wurde die Nichtigkeit des Gottes Wahn·Murphy gekrönt. Sie blickte auf die sich niederbeugenden Seefahrer herab, begegnete in Miryams Blick dem Hauch von nicht erloschener, fast absurden Hoffnung, als würde sie erneut das kleine, verängstigte Ich sehen, das vor dem Glasbehälter stand und das schöne Wesen anstarrte."
+    Text = "Viele Jahre später, angesichts der sich niederwerfenden betenden Seefahrer, würde sich Murphy: Wahngeboren an jenen fernen Nachmittag erinnern, als „Mutter\" ihr die Geschichte des Blaugeringelten Kraken erzählte.\n\nDas Relikt im Glas war weich und schillernd, mit seltsamem, ätherischem Blau, das im Wasser schwebte und ihr junges Selbst unwillkürlich dazu verleitete, näher zu kommen.\n\nUnterdessen streichelte Miryam ihren Kopf und zwang sie mit unwiderstehlicher Kraft, in die dunkle Ecke der Kabine zu blicken – dort lag der leblose Körper eines Seefahrers, auf dem Boden zusammengesunken, eine fahle Leere zeigend, als wäre ihm alles Gift entzogen worden.\n\n„Merke dir, das Ruhigste und Tödlichste im Ozean ist oft das Schönste.\"\n\nDas kalte Licht, das vom Glasgefäß reflektiert wurde, beleuchtete ihre mitfühlende Silhouette, und Murphy: Wahngeboren empfand eine in Schönheit gehüllte Furcht.\n\n\nDie Zeit verging still im Rhythmus der Sterne, und Murphy: Wahngeboren blieb so eigensinnig wie eh und je, doch sie lernte zu schweigen und zu beobachten.\n\n„Lemuria, Lemuria...\"\n\nBis auf dem Altar jenes gewöhnlich ruhige und sanfte Gesicht allmählich von Wahnsinn gezeichnet wurde, erkannte sie schließlich, dass sie Miryam nie wirklich gekannt hatte.\n\nDie Hand, die ihren Kopf streichelte, ihre sanfte Mutter, konnte auch die härteste Strafe über die Feinde des Göttlichen Reichs verhängen.\n\nIn diesem Moment brach die tief in ihrer Erinnerung versiegelte Furcht hervor und kristallisierte sich schließlich zu einer kalten Erkenntnis –\nihre Güte war lediglich eine Tarnung des Tentakels, und der schöne blaue Ring, der sich aus einem sanften Äußeren verwandelte, war genau jenes Gift, das mit Blut das Schicksal besiegeln konnte.\n\n\nBis heute krönte die flüchtige Gottheit Murphy: Wahngeboren.\n\nSie blickte hinab auf die kriechenden Seefahrer und begegnete dem Schimmer absurder Hoffnung in Miryams Blick, als sähe sie erneut das kleine, zitternde Selbst, das einst vor dem Glasgefäß die schöne Kreatur angestarrt hatte."
   },
   CollectionHall_124397_Title = {
     Text = "Blauer-Ring-Gift"
@@ -1594,21 +1618,27 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Vergangene Tage wie ein Schatten"
   },
   CollectionHall_124404_Desc = {
-    Text = "Es war das zweite Jahr, seit mein Vater und ich nach Shencheng gezogen waren, und Evelyns Schreie in ihren Briefen beschäftigten mich. Ich hatte beschlossen, mich von ihr zu trennen. Dies war ein Land, geschmückt mit Seide und Ebenholz, wo alle Plünderer das Chaos seines Schlummers spürten. Der Wert von Papiergeld konnte gegen ein gleiches Gewicht Gold eingetauscht werden; das Beherrschen dieser Handelsrouten konnte immense Reichtümer zu minimalen Kosten bringen. \n Doch Evelyn, vielleicht aufgrund ihrer obskuren und schwer fassbaren Abstammung, die zu ihrer Neurose führte, glaubte fest an die sogenannten Botschaften unserer Vorfahren. Im Osten gab es die finsteren Gottheiten, die von ihren Nachkommen verehrt wurden, ähnlich wie bestimmte Fische im tiefen Meer, die verlockende Köder auswarfen, um ihre Beute in ein langsames, unmerkliches Festmahl zu locken. \n Sie irrte sich; es gab keinen Hauch von Salzigkeit des Meeres in Shencheng. \n Nur Schichten von berauschend duftenden, aber angst einflößenden Magnolien. \n Die Magnolien, die sowohl meinen Vater als auch mich gefangen hielten. \n In dem Moment, als ich sie sah, die Frau namens „Xu“, die in meinem Blickfeld erschien, wusste ich, dass ich dieses alte Land niemals wieder verlassen könnte. \n Sie war verführerisch, sie war besitzergreifend, sie ließ einen @3 wollen \n Sie ließ einen wollen, wollen, wollen, wollen, wollen \n zerreißen, schneiden, hacken, für immer, für immer, für immer, für immer, für immer... @2@3@2!! \n Ah, warum bin ich hier? Was soll ich mitnehmen? Wer bin ich...? \n Es spielte keine Rolle mehr; sie hatte mich eingeladen, und ich saß am Tisch in diesem großen Herrenhaus. \n Mein Vater, der längst den Verstand verloren hatte wie ich, trug ein gehorsames Lächeln. Der Tisch war mit einer Vielzahl von Gerichten gedeckt, mit metallischen Abdeckungen, die fehl am Platz schienen. \n Xu saß im Licht der untergehenden Sonne, der Heiligenschein um sie bildete einen sanften goldenen Rand. Langsam senkte sie diesen schwarzen Fächer. \n Wie Evelyn, wie meine Kindheitsfreundin, wie eine verschwommene Romanze... wie meine Mutter. \n Es war ein Gesicht, so schön und anmutig wie eine vergoldete Statue in einem Tempel. \n Ich hörte kein Saugen, noch roch ich den fischigen Duft, der von meinem Vater kam; ich konnte nur obsessiv auf dieses Gesicht und die Besitzerin dieses Gesichts starren, die eine zarte weiße Hand ausstreckte, um das Tablett zu enthüllen und das geeignete Fleisch herauszupicken. Sie hob es mit zwei schlanken Essstäbchen. \n Sie rief mich, und das geröstete Tierfett tropfte auf meine Lippen. \n „Junger Herr, Sie sollten etwas essen.“ \n\n Gehorsam und benommen öffnete ich meinen Mund. \n Die Magnolienblüten waren aufgeblüht und hingen sanft zu mir herab. \n — „Die Memoiren des Namenlosen“"
+    Text = "Es war das zweite Jahr, in dem ich mit meinem Vater in die Häfenstadt zog. Evelyns Weinen in den Briefen machte mich unruhig, ich hatte beschlossen, mich von ihr zu trennen. Dies war ein wohlhabendes Land, geschmückt mit Seide und Ebenholz, alle Aasfresser witterten das Chaos, das es im Schlaf hatte, der Nennwert von Banknoten konnte gegen das gleiche Gewicht an Gold eingetauscht werden, und wer die Handelsrouten beherrschte, konnte mit minimalen Kosten unermesslichen Reichtum bewegen. \n Doch Evelyn, vielleicht aufgrund ihrer schwer fassbaren und seltsamen Abstammung, war überzeugt von den Botschaften der Ahnen, dass es im Osten einen abergläubischen Gott gab, an den ihre Seitenlinie glaubte, wie eine Art Fisch im tiefen Meer, der köstliche Köder herabließ, um die Beute in ein kaum wahrnehmbares langsames Fressen zu führen. \n Sie hatte Unrecht, die Häfenstadt hatte keinen Hauch von salzigem Meer. \n Nur die üppige, betörende, aber auch furchterregende Magnolie. \n Die Magnolie, in die sowohl mein Vater als auch ich fielen. \n Als ich sie sah, die Gestalt der Frau namens „Xu \", die im ersten Moment in meinem Blickfeld erschien, war es für mich unmöglich, jemals von diesem alten Land zu entkommen. \n Sie zog einen an, sie ließ einen besitzen, sie ließ einen @3\n sie ließ einen einen einen einen einen einen wollen wollen wollen wollen wollen \n zerschneiden, aufschlitzen, zerhacken für immer für immer für immer für immer für immer... @2@3@2!! \n Ah, warum bin ich hierher gekommen? Was will ich mitnehmen? Wer bin ich... \n Es ist nicht mehr wichtig, sie hat mich eingeladen, ich saß am Tisch in diesem großen Haus. \n Mein Vater, der bereits genauso verrückt war wie ich, trug ein gehorsames Lächeln, die Tafel war mit einer Vielzahl von Beilagen gedeckt, und die metallisch abgedeckten Teller wirkten fehl am Platz. \n Xu saß im Gegenlicht, das Sonnenlicht umrahmte sie mit einem samtigen goldenen Rand, langsam ließ sie den schwarzen Fächer sinken. \n Wie Evelyn, wie meine Spielkameradin aus Kindertagen, wie eine verschwommene Affäre... wie meine Mutter. \n Es war ein Gesicht, so schön und majestätisch wie eine vergoldete Gottheit in einem Tempel. \n Ich hörte kein Saugen, und ich roch nicht den fanghaften Geruch, der von meinem Vater ausging, ich starrte nur fasziniert auf dieses Gesicht und auf die Besitzerin dieses Gesichts, die eine schneeweiße Hand ausstreckte, um den Teller zu öffnen und das passende Fleisch herauszunehmen. Sie hob es mit zwei dünnen Holzstäbchen an. \n Sie rief mich, das geröstete tierische Fett tropfte an meinen Lippen. \n „Kleiner Herr, du solltest etwas essen.\"\n\n Ich öffnete gehorsam und stumpf meinen Mund. \n Die Magnolie war bereits aufgeblüht, sie hing sanft zu mir herab. \n —— „Die Aufzeichnungen des Unbekannten \" \n"
   },
   CollectionHall_124404_Title = {
-    Text = "Magnolienverlockung"
+    Text = "Magnolienköder"
   },
   CollectionHall_124405_Desc = {
     Text = "“Mit Vernunft als Licht kann man den Nebel des Lebens vertreiben.“\n Einst hatte Mouchette so etwas gehört. \n Vielleicht war es ein Techniker von Thoreau, der bei der Justierung der Nebellichter diesen Gedanken äußerte? Oder vielleicht ein Scherz eines Passanten in der Filingen-Restaurant? \n Mouchette hat es bereits vergessen, was sie sich jedoch klar ins Gedächtnis rufen kann, ist das gewohnte soziale Lächeln auf ihrem Gesicht, und die Ironie, die hinter diesem Lächeln verborgen war. \n “Licht? Ha, was für ein altertümlicher Kram, heutzutage benutzen die Leute Taschenlampen.“ \n Sie wusste, dass es sich nur um eine Metapher handelte, sie schätzte es nur nicht, es zu verstehen. \n Denn eines Tages wird sie sterben. Und nach dem Tod gibt es keine Vernunft, keinen Nebel mehr – sie wird sich vollständig von dieser Welt befreien. \n Das ist eine logische und unvermeidliche Schlussfolgerung. Was sie tun muss, ist lediglich den Prozess vor dem Eintreten dieses “Unvermeidlichen“ zu genießen. \n Aber niemand hat ihr je gesagt, dass auch das “Unvermeidliche“ auf “Überraschungen“ stoßen kann. \n Ähnliche Nebel, ähnliche Dilemmata, aber hier gibt es kein Nebellicht, kein Ermittlungsteam, nichts Vertrautes. Ihre Axt kann die Monster der Welt zerschlagen, aber sie kann die Einsamkeit und Verwirrung, die sich in Nebel verwandeln, nicht durchtrennen. \n Kann sie zurückkehren? Wird sie zurückkehren? Wann kann sie endlich zurückkehren...\n Eine Frage nach der anderen taucht in ihrem Inneren auf, wie unsichtbares tiefes Wasser, das langsam ihre Seele verschlingt. In diesem Moment ist der einzige, alles umfassende Gedanke in ihrem Herzen – \n Vernunft bewahren. \n Nicht verrückt werden! Nicht verrückt werden! Nicht verrückt werden! \n Egal, ob es sich um den Nebel der Welt, den Nebel dieser Welt oder den Nebel in ihrem Inneren handelt. \n Um zurückzukehren, erneut."
   },
   CollectionHall_124405_Title = {
-    Text = "Licht des Verstandes"
+    Text = "Vernunftslaterne"
   },
   CollectionHall_124407_Desc = {
     Text = "Am Tag ihres siebten Geburtstags legte ihr Vater ein Spinnrad namens „Moirai\" auf ihre Knie. Dieser Name gehörte den drei Schicksalsgöttinnen, die längst niemand mehr verehrte, doch das Spinnrad selbst war glatt und neu, die Kupferachse schimmerte metallisch, kalt und schwer. \n Von diesem Zeitpunkt an ergriff Arachne das Schicksalsrad, nicht aus freiem Willen, sondern weil die unbedachten Worte, die einst ausgesprochen wurden, sich stets später bewahrheiteten, und sie konnte dieser vorbestimmten Verantwortung nicht entkommen. \n Seitdem webte sie Tag für Tag, sah die Fäden des Schicksals sich lautlos am präzisen Spinnrad drehen, webte das Zittern des ersten Kusses, das Wiehern der Kriegspferde, das erste Jammern eines Babys und die groben Kratzer auf dem Grabstein. \n Seitdem wählte sie aus den tausenden verflochtenen Fäden die „besseren\" Wege aus, ließ die dunkle Pest vorzeitig zurückweichen, ließ die Geschichte den Krieg umgehen und ließ die Zivilisation aus den Ruinen wieder auferstehen... Gleichzeitig webte sie auch die Fäden, die zu Wahnsinn, Verrat oder ewiger Dunkelheit führten, nur um das Schicksalsnetz aufrechtzuerhalten, das Raum und Zeit umspannt. \n „Was ist das Bessere?\" \n Das schweigende Spinnrad wird nicht antworten, sondern einfach weiter drehen. Gut, schlecht, neu geboren oder die Todesnachricht, erscheinen abwechselnd auf demselben Faden. Damals wusste die junge Arachne noch nicht, was ihr Schicksal war, doch sie sah bereits am Ende unzähliger Fäden das Ende der Welt. \n „Wenn die Welt dem Schicksal der Zerstörung nicht entkommen kann...\" \n „Nein, ich liebe diese Welt.\" \n Arachne starrte auf das Spinnrad und ließ die unausgesprochenen Gedanken los. \n „Und mein Schicksal?\" \n murmelte sie, während nur das leere Echo zwischen den Wänden umherwanderte. \n ... \n Unzählige Zivilisationen sind im Schicksalsnetz aufgestiegen und wieder gefallen, Pyramiden schlafen im Sand, Raumschiffe durchqueren die Sternenmeere, Sprachen wechseln wie die Jahreszeiten, die Namen der Götter werden in vergessene Wörterbücher geschrieben... und sie saß weiterhin dort, drehte das Spinnrad in ihrer Hand und beobachtete, wie die Menschheit immer wieder den Zyklus von Hoffnung und Zerstörung durchlebte. \n Bis eines Tages ein leiser Ruf die ewige Gefangenschaft und die uralte Stille überwand. \n „Schwester...\" \n Endlich wandte sie ihren Blick vom Weltuntergang ab und schloss die Augen, um Nefraea zu betrachten, das andere Ich in ihrem Körper – in den Augen, so rein wie die eines Neugeborenen, war kein Urteil, keine Angst, nur vollkommener Vertrauen, wie ein noch unbeschriebenes Blatt Papier. \n In diesem Moment erkannte Arachne endlich, dass Liebe und Verantwortung, Hass und Zerstörung, vor dem Schicksal keinen Unterschied machen. So webte sie die Erinnerungen, die sie mit eigenen Händen abgeschnitten und verworfen hatte, die Schmerzen, die hätten eintreten sollen, aber niemals kamen, die Bedauern und Verluste, zu einem Faden, als das schwerste und zugleich sanfteste Geschenk, das sie Nefraea um das Handgelenk band. \n „Lass uns hier weggehen, Nefraea.\" Arachne lächelte, „Du bist frei.\" \n Arachne musste ihr Schicksal nicht mehr klar erkennen. Denn in dem Moment, als sie mit sieben Jahren das Spinnrad ergriff, hatte sie bereits den Weg in die Zukunft gewählt. Und das Schicksalsrad wird still weiter drehen, während es den Kampf, in den sie sich stürzen wird, ewig ohne Vorhang beobachten wird."
   },
   CollectionHall_124407_Title = {Text = "Glücksrad"},
+  CollectionHall_124409_Desc = {
+    Text = "Zvil mochte Vivian nie. Sie hasste alles an ihrer großen Schwester, angefangen bei ihrem langweiligen Namen über die Tatsache, dass sie es gewagt hatte, ein paar Jahre früher geboren zu werden, bis hin zu ihrer völlig abscheulichen, falschen Persönlichkeit.\n\nZvil konnte nicht verstehen, wie sie ausgerechnet an so eine Schwester geraten war. Ab und zu hörte Zvil Vivian nach einer besonders zermürbenden Runde gesellschaftlicher Verpflichtungen hinter ihrer Schlafzimmertür murmeln und schimpfen. Doch meistens war Vivian so unendlich freundlich und sanft zu allen. Allen außer Zvil.\n\n„Zvil, mein liebes kleines Schwesterchen.“\n\nVivian zog sie mit einer Hand aus der Baumhöhle. Zvil strampelte wie eine springende Spinne, die sich ein paar schlechte Lebensentscheidungen geleistet hatte und aus Protest mit allen Beinen wedelte. Mit rotem Gesicht vor Demütigung und Wut wand sie sich und kreischte.\n\n„Ich gehe nie wieder zu diesem langweiligen Unterricht! Kein einziges Wort mehr! Du bist sowieso die Älteste und die Klügste. Am Ende lande ich in irgendeinem winzigen Lehen, in einer schäbigen Baumhöhle, und verbringe mein ganzes Leben damit, zu essen, im Dreck zu spielen und zu schlafen. Warum also nicht schon jetzt damit anfangen?“\n\n„Du kannst keinen Wutanfall bekommen, nur weil du in deinem Alter noch nicht so viel gelernt hast, wie ich in meinem. Und du kannst mir ganz sicher nicht meinen Lebenstraum stehlen.“\n\nZvils Augen wurden ganz groß.\n\n„Sich in einer Baumhöhle zu verstecken ist MEIN Plan. Du bist seit deinem vierten Lebensjahr von Steuerdekreten und Gesetzen fasziniert. Wie viel von deinem Kleidergeld gibst du jedes Jahr heimlich an das einfache Volk? Du liebst sie wirklich. Ich kann sie wirklich nicht ausstehen.“\n\n„Und glaub nicht, ich würde jemanden bevorzugen. Wenn meine Geschwister diese lächerlich schwere Krone wollen... dann wird jeder von euch genauso viele Bücher durchkauen und genauso viel Elend erleiden müssen.“\n\n„Aber ich werde alles tun, was ich kann. Ich werde dir alles beibringen, was ich weiß. Ich werde euch beschützen und euch helfen, bis zu dem Tag, an dem Mutter und Vater einen von euch auf dem Thron brauchen und der Beste von euch bereit dafür ist.“\n\n„Und wenn dieser Tag kommt, werde ich fröhlich wie nichts in meine Baumhöhle stürmen, ohne auch nur eine Sekunde innezuhalten, und ich werde nie wieder herauskommen. Ihr werdet alles, was ich brauche, regelmäßig am Eingang abstellen und dann so weit wie möglich verschwinden.“\n\n...\n\nViele Jahre später, fern von ihrer Heimat, bauten Zvil und ihr Volk ein kleines neues Land, das in keinem Buch auftaucht.\n\nManchmal, an Herbstnachmittagen, starrte sie auf eine Baumhöhle und versank in Gedanken.\n\nSie hatte stets das Gefühl, etwas vergessen zu haben. Natürlich hatte sie das. Jene schwarze Macht hatte alle dieses Land und alle, die im Palast zurückgeblieben waren, vergessen lassen.\n\nSie hatte eine Prinzessin namens Vivian vergessen.\n\nVivian war die schlechteste Prinzessin der Welt. Sie war klug, elegant und liebenswürdig.\n\nVivian war die beste Prinzessin der Welt. Sie war unhöflich, faul und tat, was ihr gefiel.\n\nVivian kochte sich selbst zu einer Suppe ein."
+  },
+  CollectionHall_124409_Title = {
+    Text = "Sie und ihr Baumloch"
+  },
   CollectionHall_124410_Desc = {
     Text = "Verschlinge, verschlinge, verschlinge, verschlinge...\nVerwirrung des Traumes.\nZertrümmern, zertrümmern, zertrümmern, zertrümmern...\nDas Gemurmel des Meeres.\nZerstören! Zerstören!! Zerstören!!! Zerstören!!!!\nUnkontrollierbarer Wahnsinn.\n„Mosk hat großen Hunger.\"\nDas Mädchen verschlang blutige Fleischstücke, doch egal wie viel sie aß, der Hunger in ihrem Bauch konnte nicht gestillt werden.\n„Mosk hat großen Durst.\"\nDas Mädchen schluckte das stinkende Meerwasser hinunter, doch egal wie viel sie trank, die Trockenheit in ihrem Hals konnte nicht gelindert werden.\n„Mosk ist sehr müde.\"\nDas Mädchen schlug auf ihr taubes, waches Ich ein, doch egal wie lange sie schlief, die Erschöpfung ihrer Gedanken konnte nicht unterdrückt werden.\nDenn nur die pure Zerstörung kann das Wesen in ihr befriedigen.\n„Aber, Mosk, nein!\"\nDoch das Mädchen wies den Ruf des Schicksals zurück, der maßgeschneiderte Stahl wurde zu ihrem unentbehrlichen Gefängnis.\nSie formte sich selbst zu einem unzerstörbaren Gefängnis, das mit ihrem eigenen Namen gebunden war, und sperrte den Wahnsinn aus dem Aequor ein.\n„Mosk, ist eingesperrt, böse!\"\nSo verstummte der gewaltige Wirbelsturm Morskus, der unzählige Lebensformen verschlungen hatte, vollständig im AF 31■, nachdem er im AF 1■■ erschienen war.\n\n\n\n\n"
   },
@@ -1633,18 +1663,24 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
   CollectionHall_124415_Title = {
     Text = "Schöne Wahrheit"
   },
+  CollectionHall_124418_Desc = {
+    Text = "Temporärer Text"
+  },
+  CollectionHall_124418_Title = {
+    Text = "Temporärer Text"
+  },
   CollectionHall_124844_Desc = {
-    Text = "<Title:Einführung>\nEin mysteriöses Mädchen aus Temurahn. Laut ihrer Beschreibung war sie ursprünglich eine angehende Studentin an einer örtlichen Universität, die aufgrund einer „schicksalhaften romantischen Begegnung“ zur Vorhut der A.U.G.E. wurde.\nWährend des „Nebelkatastrophen“-Ereignisses der Sekte des Astralen Morgens wurde Mouchette unerwartet in diese Welt beschworen und unterzog sich durch ein Ritual aus Silber und Blut einer Taufe, die sie von einem Menschen in einen Erwachten verwandelte und letztendlich die „Nebelkatastrophe“ beendete.\nIn einer Welt, die nicht zu ihr gehört, sucht sie weiterhin einen Weg zurück, ist aber gleichzeitig auch voller Interesse an der Zukunft dieser Welt und sehnt sich danach, das „Ende der Welt“ zu erleben"
+    Text = "<Title:Einführung>\nEin mysteriöses Mädchen aus Timur. Laut ihren Angaben war sie ursprünglich eine angehende Studentin an der örtlichen Universität, die durch eine „schicksalhafte romantische Begegnung\" zur Vorhut des Ermittlungsteams im Nebelreich wurde.\nWährend des „Nebelkatastrophenereignisses\" der Sternen-Dämmerung wurde Mouchette unerwartet in diese Welt beschworen, und durch ein Ritual aus Silber und Blut wurde sie getauft, verwandelte sich von einem Menschen in einen Erwecker und beendete das „Nebelkatastrophenereignis\".\nIn einer Welt, die nicht ihre eigene ist, sucht sie weiterhin nach einem Weg zurück, gleichzeitig ist sie jedoch auch von der Zukunft dieser Welt fasziniert und sehnt sich danach, das „Ende der Welt\" zu bezeugen."
   },
   CollectionHall_124844_LockTip = {
-    Text = "Freischalten nach dem Erwachen \"Mouchette\""
+    Text = "Nach dem Erwecken von „Mouchette\" freigeschaltet"
   },
   CollectionHall_124844_Title = {Text = "Mouchette"},
   CollectionHall_125443_LockTip = {
-    Text = "Ereignis abschließen: \"Huangpu-Flüstern: Obsidian-Matriarchin\" in jeder Phase"
+    Text = "Einen beliebigen Abschnitt der zeitbegrenzten Aktion „Nachrichten aus Haicheng: Xuan-Nü ohne Form\" abschließen"
   },
   CollectionHall_125443_Title = {
-    Text = "Huangpu Flüstern: Obsidian-Matriarchin"
+    Text = "Nachrichten aus Haicheng: Xuan-Nü ohne Form"
   },
   CollectionHall_126315_LockTip = {
     Text = "Schließe ein beliebiges Level in „Selbstfesselung des Webers: Bühne der Puppe\" ab"
@@ -1659,79 +1695,79 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Murphys Phantom"
   },
   CollectionHall_126471_Desc = {
-    Text = "Mouchette hatte sich längst an die Existenz des Nebels gewöhnt.\nEgal wie lästig oder gefährlich der Nebel war, sie schaffte es immer, sicher daraus herauszukommen.\nDieses Mal würde es nicht anders sein.\nSie würde schließlich aus dem Nebel der Neuen Welt auftauchen und in ihre eigene Dimension zurückkehren.\nEgal welchen Preis sie dafür zahlen musste."
+    Text = "Mouchette war schon lange an die Existenz des Nebels gewöhnt. \n Egal wie hartnäckig der Nebel war, wie gefährlich er auch sein mochte, sie konnte immer sicher daraus hervortreten. \n Dieses Mal wird es nicht anders sein. \n Sie wird aus dem Nebel der neuen Welt herauskommen und in ihre eigene Dimension zurückkehren. \n Egal, welche Kosten sie dafür zu zahlen hat."
   },
   CollectionHall_126471_LockTip = {
-    Text = "Komplette multidimensionale Verbindung \"Die Taufe von Silber und Blut\""
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\""
   },
   CollectionHall_126471_Title = {
     Text = "Lüfte den Nebel der neuen Welt"
   },
   CollectionHall_126472_Desc = {
-    Text = "Der Nebel wird schließlich verschwinden. \n Zu diesem Zeitpunkt werden die Schreie, die im Dunst widerhallen, verblassen, und die Blutspuren, die auf dem Altar fließen, werden gereinigt. \n Die verlorenen Seelen werden befreit und finden den richtigen Weg—\n zu den strahlenden Sternen oder bleiben auf der verborgenen Wahrheit der Erde."
+    Text = "Der Nebel wird irgendwann verfliegen. \n Zu diesem Zeitpunkt werden die Schreie, die im Nebel hallen, verstummen, und die Blutspuren auf dem Altar werden gereinigt. \n Die verlorenen Seelen werden erlöst und finden den richtigen Weg – \n zu den strahlenden Sternen oder auf die wahre Erde."
   },
   CollectionHall_126472_LockTip = {
-    Text = "Komplette multidimensionale Verbindung \"Die Taufe von Silber und Blut\""
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\""
   },
   CollectionHall_126472_Title = {
     Text = "Wenn der Nebel sich lichtet"
   },
   CollectionHall_126473_Desc = {
-    Text = "Das Universum gebiert die Welt, und die Welt gebiert das Leben. Die Leben verschiedener Welten bringen unterschiedliche Regeln und Konzepte hervor. \n Wenn sie aufeinandertreffen, kämpfen nicht nur zwei Körper, zwei Willen oder zwei Leben. \n Es ist die Kollision zweier ewig paralleler, aber plötzlich sich kreuzender Universen."
+    Text = "Das Universum gebar die Welt, die Welt gebar das Leben. Und das Leben in verschiedenen Welten gebar unterschiedliche Regeln und Ideen. \n Wenn sie aufeinandertreffen, sind es niemals nur zwei Körper, zwei Willen, zwei Leben, die kämpfen. \n Es ist die Kollision zweier Universen, die ewig parallel und plötzlich aufeinandertreffen."
   },
   CollectionHall_126473_LockTip = {
-    Text = "Komplette multidimensionale Verbindung \"Die Taufe von Silber und Blut\""
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\""
   },
   CollectionHall_126473_Title = {
-    Text = "Glaubenskonflikt"
+    Text = "Glaubenskonkurrenz"
   },
   CollectionHall_126474_Desc = {
-    Text = "Nachdem die Aufgabe abgeschlossen ist, werde ich mich von meinem früheren Ich verabschieden. \n Abschied von den vertrauten doch unerreichbaren Erinnerungen, Abschied von Temurahn und von meinem menschlichen Ich. \n Ich werde diese neblige Welt vermissen. \n Von nun an werde ich in dieser Welt überleben, in der der Nebel sich gelichtet hat, dieser faszinierenden Welt des Schreckens mit einer neuen Identität."
+    Text = "Nach dem Ende der Aufgabe werde ich mich von meinem früheren Ich verabschieden. \n Abschied von den vertrauten, aber unerreichbaren Erinnerungen, von Timur und von meinem menschlichen Ich. \n Ich werde die neblige Welt vermissen. \n Danach werde ich mit einer neuen Identität in dieser Welt leben, in der der Nebel sich lichtet, in dieser faszinierenden Horrorwelt."
   },
   CollectionHall_126474_LockTip = {
-    Text = "Komplette Multiversenverbindung \"Taufe von Silber und Blut\" Hart"
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\" im harten Schwierigkeitsgrad"
   },
   CollectionHall_126474_Title = {
-    Text = "Wiedergeburt des Nebelsprechers"
+    Text = "Neugeboren des Nebelsprechers"
   },
   CollectionHall_126475_Desc = {
-    Text = "In dieser grausamen Welt kann die Seele eines Menschen leicht zu Asche verbrannt werden. \n Daher suchen wir andere und die Welt nach familiärer Liebe, romantischer Liebe, Freundschaft und Heimweh... \n Diese immateriellen Gefühle verwandeln sich in eine unsichtbare Kraft, die das Leben verlängert und es den Menschen ermöglicht, ein wenig länger in dieser Welt zu brennen, ein wenig länger..."
+    Text = "In einer grausamen Welt kann eine einzelne Seele im Nu zu Asche verbrennen.\nDeshalb suchen wir Hilfe bei anderen: bei der Familie, der Liebe und der Erinnerung.\nDiese Bande werden zu einer stillen Kraft, die uns weitermachen lässt – damit wir auf dieser Welt noch ein wenig länger brennen können."
   },
   CollectionHall_126475_LockTip = {
-    Text = "Komplette multidimensionale Verbindung \"Die Taufe von Silber und Blut\""
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\""
   },
   CollectionHall_126475_Title = {
     Text = "Die grausame Weisheit des Überlebens"
   },
   CollectionHall_126476_Desc = {
-    Text = "Die alten Sterne haben die Geburt, das Wachstum und den Wohlstand der Welt bezeugt, und sie werden auch das Ende der Welt bezeugen.\nOh, diejenigen, die nach dem Überleben streben, der einzige Weg zu leben ist nicht unter unseren Füßen, nicht auf der verräterischen Erde, sondern über uns, im Reich, wo die ewigen Sterne leuchten."
+    Text = "Die ewigen Sterne haben die Geburt, das Wachstum und den Wohlstand der Welt bezeugt, und sie werden auch das Ende der Welt bezeugen. \n Ihr, die ihr nach dem Leben dürstet, der einzige Weg zu überleben liegt nicht unter unseren Füßen, nicht auf dem Boden, der uns verraten hat, sondern über uns, an dem Ort, wo die ewigen Sterne leuchten."
   },
   CollectionHall_126476_LockTip = {
-    Text = "Komplette multidimensionale Verbindung \"Die Taufe von Silber und Blut\""
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\""
   },
   CollectionHall_126476_Title = {
     Text = "Land der leuchtenden Sterne"
   },
   CollectionHall_126477_Desc = {
-    Text = "Die Welt zu retten ist nicht ihr Stil, und das ist auch nicht ihre Welt.\nAber sie hörte die Stimme des Hüters und sah das immense Opfer, das der Hüter brachte, um die Welt zu retten.\nDie Welt, die durch das Leben von jemandem geschützt wird, sollte nicht zerstört werden.\nZumindest in diesem Moment sollte sie es nicht persönlich zerstören."
+    Text = "Die Welt zu retten, ist nicht ihr Stil, und dies ist auch nicht ihre Welt. \n Aber sie hörte die Stimme des Hüters und sah die großen Opfer, die der Hüter gebracht hatte, um die Welt zu retten. \n Die Welt, die mit dem Leben anderer bewahrt wird, sollte nicht zerstört werden. \n Zumindest in diesem Moment sollte sie nicht selbst zerstört werden."
   },
   CollectionHall_126477_LockTip = {
-    Text = "Komplette Multiversenverbindung \"Taufe von Silber und Blut\" Hart"
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\" im harten Schwierigkeitsgrad"
   },
   CollectionHall_126477_Title = {
-    Text = "Entscheidungen, die nicht verstanden werden können"
+    Text = "Unverständliche Entscheidung"
   },
   CollectionHall_126906_LockTip = {
-    Text = "Löschen Sie Psyche Deepdive: Entsperre jeden Kontrollpunkt von \"Flüstern hinter dem Ventilator\""
+    Text = "Durchspielen des Bewusstseinsdrifts „Nachtgespräch unter dem Fächer\" freischalten"
   },
   CollectionHall_126906_Title = {
-    Text = "Das Wiegenlied des Nacht-Schreis"
+    Text = "Nachtweinen Sammlung"
   },
   CollectionHall_126989_Desc = {
-    Text = "<Title:Einführung>\nIhre wahren Ursprünge sind nicht verifizierbar, die frühesten vagen Aufzeichnungen über diese alte \"Göttin\" reichen tausende Jahre zurück. \nWenn jeder Mensch sie ansieht, sieht er ein anderes Gesicht; sie besitzt die Fähigkeit, unwissentlich ihre Erinnerungen zu verunreinigen und ihr Bild subtil in ihre Erinnerungen zu integrieren, was letztendlich dazu führt, dass sie sie als die einzige bedeutende Person wahrnehmen. \nIm Gegensatz zu den meisten anderen Erwachten hat sie fast keine menschlichen Emotionen oder Perspektiven. \nSie ist ein Gedanke, eine wilde Fantasie, ein Hauch von Nebel – sie wird als Xu, als Liu, Li, Qian, Zhang wahrgenommen; sie ist aus Freude geboren und verfolgt die Freude, die aus einem endlosen Chaos entsteht. \nDoch sie ist nicht völlig unverständlich, da diejenigen, die von ihr ausgewählt werden und ihr die größte Freude bereiten, die Möglichkeit haben könnten, den Namen zu erblicken, der sie wirklich definiert, einen Namen, der sich nicht wie andere Titel verschieben und verändern wird. \n\"Die Obsidian-Matriarchin der tausend Fächer.\""
+    Text = "<Title:Einführung>\nIhre wahre Herkunft ist nicht mehr zu ermitteln, die frühesten, mehrdeutigen Aufzeichnungen über diese alte „Gottheit\" lassen sich bis vor mehrere Tausend Jahre zurückverfolgen.\nWenn jeder sie ansieht, sieht er ein anderes Gesicht. Tatsächlich hat sie die Fähigkeit, unbewusst die Erinnerungen anderer zu verschmutzen, und kann ihr eigenes Bild schleichend in das Gedächtnis des anderen einfügen, sodass der andere sie schließlich als die einzige wichtige Person erkennt.\nIm Gegensatz zu den meisten anderen Erweckern hat sie fast keine menschlichen Gefühle oder Perspektiven.\nSie ist ein Gedanke, ein Wahn, ein Hauch von Nebel – sie wird als Xu, als Liu, Li, Qian, Zhang wahrgenommen. Sie ist in Freude geboren und strebt nach der Freude, die aus unaufhörlichem Chaos stammt.\nAber sie ist nicht völlig unverständlich, die Individuen, die von ihr ausgewählt werden und ihr das größte Vergnügen bereiten, haben die Möglichkeit, einen Blick auf den Namen zu werfen, der sie wirklich definiert und sich nicht wie andere Bezeichnungen wandelt.\n„Tausendfächige Xuan-Nu\"."
   },
   CollectionHall_126989_LockTip = {
-    Text = "Freischalten nach dem Erwachen \"Xu\""
+    Text = "Freigeschaltet nach Erweckung „Xu\""
   },
   CollectionHall_126989_Title = {Text = "Xu"},
   CollectionHall_127110_Desc = {
@@ -1793,7 +1829,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Himmlisches Biest"
   },
   CollectionHall_127120_Desc = {
-    Text = "Als er vom Herzog zum Ritter ernannt wurde, hatte er in der Welt nur sieben Jahreszeiten erlebt. \n\n Der Herzog machte einen Scherz, um das Kind zu necken, doch alle nahmen ihn ernst. \n Die Ritter trainierten seine Schießkünste, die Hofdame lehrte ihn die Etikette, und die Prinzessin vertraute und stützte sich auf diesen kleinen Ritter. \n\n Auf den weiten Hochflächen zwischen Aquidan und den Schluchten führte der junge Ritter das Pferd der Prinzessin. Die Prinzessin lag kraftlos auf dem Pferderücken, und die unsichtbare Dunkelheit verschlang ihren Körper. \n\n “Prinzessin, wir können nicht weitergehen.“ \n Wenn wir diese Schlucht überqueren und diesen Fluss überqueren, werden wir den Boden verlassen, der uns ernährt hat. \n Der Krieg breitet sich in der Außenwelt aus, die Feinde lauern am anderen Ufer auf das fruchtbare Land. \n Durch die natürliche Barriere konnte das kleine Stück Land mühsam überleben und die Würde des “Staates“ wahren. \n Am Ende der Schlucht wurden sie Zeugen des Untergangs und des Leidens auf der anderen Seite. \n Die Bitten und das Leid der Unschuldigen fielen in den Fluss und wurden Teil des Liedes der Sieger. \n\n Egal wie groß das Reich ist, es wird unaufhaltsam in die Geschichte hineingezogen. \n\n Die Feinde schnitten ihm die zarten Hände ab, er konnte keine Lanze und kein Schild mehr heben. \n Die Feinde zertrampelten seine zerbrechlichen Knie, sodass er nur zusehen konnte, wie die Reiter die Tore des Palastes niedertrampelten. \n Der Ritter kämpfte verzweifelt und biss in das Bein des feindlichen Kriegspferdes, konnte jedoch die Gewalttaten der Gegner nicht aufhalten. \n\n Dann sah er zum ersten Mal die “schwarze Pest“, von der die Prinzessin sprach. \n\n Eine Flut aus schwarzer Flüssigkeit strömte aus den Toren des Palastes, über die Beine der Reiter, doch niemand hielt an. \n Die tosende “schwarze Pest“ drang in Mund und Nase ein, erstickte seine Lungen, doch er wollte immer noch nicht hier fallen. \n Und dann ertönte die ihm so vertraute Stimme direkt in seinem Kopf. \n “Du hast schon genug getan... mein treuester Ritter.“ \n\n Schließlich blieb nur noch leere Sicht vor ihm."
+    Text = "Als der Herzog ihn zum Ritter schlug, hatte der Junge erst sieben Zyklen der vier Jahreszeiten miterlebt.\n\nObwohl die Geste des Herzogs nur einer launischen Neckerei entsprang, nahm der Hof den Eid ernst. Die erfahrenen Ritter feilten an seinen Fähigkeiten im berittenen Bogenschießen, die Bediensteten drillten ihn in den Feinheiten der Etikette, und die Prinzessin schenkte ihrem jungen Beschützer – vor allen anderen – ihr uneingeschränktes Vertrauen.\n\nAls sie durch das wilde Hochland von Aequidan und in die tiefe Schlucht ritten, führte der junge Ritter das Pferd der Prinzessin an den Zügeln. Sie lag geschwächt über dem Sattel, während eine verborgene Dunkelheit ihren Körper langsam von innen heraus verschlang.\n\n„Prinzessin, wir können nicht weitergehen“, flüsterte er.\n\nDie Schlucht und den dahinter liegenden Fluss zu überqueren, bedeutete, eben jenen Boden aufzugeben, der sie genährt hatte. Jenseits ihrer Grenzen tobte der Krieg; der Feind blickte mit hungrigem, lauerndem Blick auf ihre fruchtbaren Ländereien. Nur die große Kluft hatte ihren Frieden bewahrt und diesem kleinen Bruchstück der Welt ermöglicht, die Würde einer „Nation“ aufrechtzuerhalten.\n\nVon der Sicherheit der Klippen aus hatten sie den Untergang jener jenseits des Wassers mitangesehen. Das Flehen der Unschuldigen ertrank im Fluss, dazu bestimmt, lediglich das tragische Versmaß in den Gedichten der Sieger zu werden.\n\nDoch ganz gleich, wie groß eine Nation auch sein mag, niemand kann den Strömungen der Geschichte wahrhaftig entkommen.\n\nSchließlich kam der Feind. Sie trennten die zarten Hände des Ritters ab, damit er nie wieder Speer oder Schild erheben konnte. Sie zertrümmerten seine zerbrechlichen Knie und zwangen ihn, in hilfloser Qual mitanzusehen, wie die Kavallerie die Palasttore durchbrach. Selbst da noch kämpfte der Ritter und biss in die Beine der feindlichen Schlachtrosse – ein verzweifelter und vergeblicher Versuch, ihre Gräueltaten aufzuhalten.\n\nDann sah er zum ersten Mal die „schwarze Pest“, vor der die Prinzessin gewarnt hatte.\n\nEine Flut dunkler Flüssigkeit quoll aus den Palasttoren hervor. Sie schwappte über die Beinschienen der Kavallerie, doch die Invasoren wankten nicht. Die „schwarze Pest“ stieg empor, füllte Mund und Nase des Ritters und schnürte ihm die Lunge zu, doch er wehrte sich dagegen, ihr zu erliegen.\n\nDa hallte eine vertraute Stimme – sanft und wohlbekannt – in den Kammern seines Geistes wider: „Du hast genug getan ... mein treuester Ritter.“\n\nAm Ende blieb nur eine weite, lautlose Leere zurück."
   },
   CollectionHall_127120_Title = {
     Text = "Ein Ritterschwur"
@@ -1862,7 +1898,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "“Bereust du es?“\nDer alte Gott, der aus den gläsernen Lampen erwacht ist, schnüffelt an ihr, schwebt nebulös über ihrer Schulter, öffnet das Fenster und lässt den nächtlichen Wind mit einem Hauch von zartem Duft herein. \n“Wenn ich meine Stirn runzle, wird das Signalfeuer auf den unendlichen Stadtmauern entzündet. Wenn ich lächle, werden die Ströme auf allen Seiten kostbare Schätze und exotische Tiere herbeischaffen, Honigtrank und makabre Delikatessen. Ich bin der wertvollste Schatz des ganzen Reiches, warum sollte ich bereuen?“\nSie errötet leicht durch den leichten Rausch, kichert und sinkt in den hohen Betten mit Seide und Pelzen, schläfrig. \n......\n“Bereust du es?“\nDer alte Gott, der an einem Räucherstäbchen haftet, spricht mit ihm, der kaum sichtbare Rauch fließt die Treppen hinunter und umreißt die Blütenknospe, die sich entfaltet hat. \n“Sie kämpfen verzweifelt, ich muss nur die Früchte ihrer Arbeit genießen, je höher ich klettere, desto härter falle ich. Wer könnte da wie ich alles haben, ich habe alles, warum sollte ich bereuen?“\nEr füllt sich mit einem weiteren Krug Wein, greift nach einem weichen Zweig und spielt mit den fröhlich zwitschernden Insekten im Käfig. \n......\n“Bereust du es?“\nDer alte Gott, der aus dem Brunnen kriecht, lacht ihr ins Ohr, der umhüllende Nebel streift ihr Haar und lässt eine vollblühende Magnolie vom Ast fallen. \n“Ich habe Liebe, Bindungen, warmen Brei, wenn die Sonne untergeht und ich nach Hause komme, und auch Wein, um das Zusammensein zu feiern, wie könnte ich da bereuen, ich bereue natürlich nicht.“\nSie nimmt die Blume und legt sie an ihr Schläfe, das warme Licht der Kerzen tanzt mit ihrem Rocksaum, ihr Blick klebt sehnsüchtig am Fenster, auf den Heimkehrer, auf den sie wartet. \n......\n“Bereust du es?“\nDer verworrene Rock und die Haarnadeln sind voller schmutziger Flecken vom Palasttor, die Wachen, die gestern noch so freundlich Geschenke brachten, scheinen ihr Weinen und Bitten nicht zu hören, zwei kalte Schwertspitzen kreuzen sich und versperren ihren letzten Fluchtweg. \nDer Nebel seufzt sanft, dann blüht eine rote Pflaumenblüte im Schnee auf, die von der nächsten Schneefall vollständig begraben wird. \n......\n“Bereust du es?“\nDie Perlen des Südmeeres, die aus der Sandelholzschatulle strömen, zerbrechen auf den grünen Ziegeln, das klingende Geräusch der kostbaren Dinge, die zu Boden fallen, ist sogar angenehmer als die Melodien, die früher erklangen. \nSeine wertvollsten, täglich zur Betrachtung ausgehängten Gemälde und Kalligraphien fallen vor die Tür, die meisterhaft geschaffenen Tintenstriche der Landschaft werden von der Klinge durchbohrt, genau wie das Land, das von den Kriegen, die er nicht sieht, verwüstet wird. \nDer Nebel schlingt sich spöttisch um ihn, dann bricht ein Feuer aus, und die geschnitzten Balken und bemalten Säulen werden zu den Überresten der vergangenen Dynastie. \n......\n“Bereust du es?“\nDer Besitzer des Namens, der dir auf der Zunge liegt, ist nie zurückgekehrt, die Knochen am Flussufer in der Ferne, das schöne Antlitz auf dem Kissen. \nEr wurde ein Ehemann einer Prinzessin, ein Schüler des Kaisers? Er verweilte zehn Jahre lang in den Blumen und kehrte nicht zurück? Er wurde im Bauch der Flüchtlinge begraben und wurde zur Nahrungsreserve nach der Katastrophe? \nDer Nebel singt zweideutig, gibt ihr aber nicht die Antwort, nach der sie sehnlichst fragt. \n\nDer wertvollste Schatz zur Blütezeit der Dynastie wird der wertvollste Beigabe zur Zeit des Sturzes der Dynastie. \nDas verwöhnte Kind in der Blütezeit der Familie wird zum idealen Verlierer in der Zeit des Untergangs der Familie. \nUnd die letzte Geschichte, es gibt einfach zu viele auf der Welt."
   },
   CollectionHall_127131_Title = {
-    Text = "Eitle Bedauern"
+    Text = "Verärgertes Stirnrunzeln"
   },
   CollectionHall_127132_Desc = {
     Text = "Düstere Wolken hängen über Lentiniën und blockieren das Mondlicht. Der Mitternachtsgong hat bereits geschlagen, die hohen Schornsteine stoßen weiterhin heiße schwarze Rauch- und Wasserdämpfe aus. Die Schneeflocken nehmen den Staub aus der Luft auf und sind, bevor sie den Boden erreichen, bereits in trübes Grau getaucht. Sie fallen taumelnd auf die Straßenlaternen und schmelzen fast im Augenblick durch die Wärme des Lichtes, tropfen auf das vorbeigehende Mädchen. \n Das Mädchen trägt ein braunes Kleid, die zu großen Ärmel sind schlampig hochgekrempelt und zeigen zwei dünne, knochige Arme. Sie läuft mühsam, zieht ab und zu ihren Ärmel hoch und versucht, die Frau, die vor ihr geht, einzuholen. \n Die Frau schaut zur Seite und wirft dem Mädchen einen Blick zu, schnalzt mit der Zunge: “Beeil dich, denk nicht, dass du nicht gehen musst, nur weil du langsam bist.“ \n “Ja, ja, Mama,“ sagt das Mädchen hastig, während sie neben der Frau läuft und nach Luft schnappen muss, “es tut mir leid, Mama.“ \n “Nenn mich nicht Mama!“ Die Frau packt das Mädchen am Arm und zieht sie, damit sie schneller läuft, “bluttrinkender Abschaum, wenn du nicht wärst, wäre ich nicht in diesem dreckigen Ort gelandet.“ \n “Es tut mir leid...“ \n “Halt den Mund, nutzloses Ding.“ Die Fingernägel der Frau graben sich in den Arm des Mädchens und hinterlassen eine Reihe tiefer Eindrücke, “Ich sage dir, ab jetzt ist die Werkstatt dein Zuhause, und denk nicht daran, mich zu suchen. Ich will dich nicht einmal sehen, selbst wenn ich sterbe, hast du das gehört?“ \n “Ich... ich habe es verstanden.“ Das Mädchen senkt den Kopf, die Tränen, die gefallen sind, werden von ihren Schuhen zertrampelt und verschwinden zusammen mit dem schmutzigen Schneewasser auf dem Steinpflaster. In der Ferne ertönt das Signalhorn der Fabrik, eine wilde Katze huscht durch die Gasse, das leise Geräusch geht im Schritt der beiden Frauen unter. Sie biegen um die Ecke, gehen vorbei an einem Hinterhof, in dem Wäsche zum Trocknen hängt und der nach Feuchtigkeit riecht, und halten schließlich vor einem Gebäude mit einem metallenen Tor an. \n “Warte hier,“ sagt die Stimme der Frau sehr ruhig, sogar mit einem Hauch von Gefühllosigkeit, “wenn es hell wird, kommen die Leute drinnen heraus. Sie werden dich aufnehmen. \n Komm nicht mit, sonst siehst du, ob ich dich tot schlage.“ \n Die Frau dreht sich um und geht weg, ihre ebenso dünne und etwas gebeugte Gestalt verschwindet schnell in der Dunkelheit. Das Mädchen hält hilflos ihre Hände zusammen, schaut in die Richtung, in die die Frau gegangen ist, und wischt sich mit dem Ärmel die Tränen vom Gesicht. \n Das schwache Licht hinter ihr erscheint, verlängert das eiserne Tor und ihren Schatten, eine Hand fällt auf die Schulter des Mädchens und erschreckt sie. \n “Armes Kind, warum bist du alleine hier?“ fragt eine junge Frau, die in einem klosterähnlichen Gewand gekleidet ist, “Komm, Schwester Sara bringt dich hinein. Bald wird dir nicht mehr kalt sein.“"
@@ -1889,7 +1925,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Frau Corals Tod"
   },
   CollectionHall_127136_Desc = {
-    Text = "Mutter. Mutter. \n Murphy hatte bereits den Großteil ihrer Erinnerungen daran verloren. \n Es wird gesagt, dass die sterbende Mutter sie beschützte, während das Blut ihr in die Kehle drang. \n Dann stürmten die Menschen vor und trennten sie grob voneinander. \n In diesem Moment sah Murphy das Gesicht ihrer Mutter. Dieses Gesicht war von Wahnsinn geprägt, doch es war sehr schön. \n Seit sie sich erinnern kann, hatte sie eine neue “Mutter“. \n Sanft und vorsichtig erfüllte sie alle Murphys unvernünftigen Wünsche, hielt aber stets einen gewissen Abstand. \n Als Murphy dachte, ihre Beziehung würde immer so bleiben, so wie Miryams Gesichtsausdruck sich niemals ändern würde, wurde sie hochgehoben auf den tiefschwarzen Thron und sah im Traum das “Ei“, das phosphoreszierendes Licht ausstrahlte. \n Es leuchtete in der Dunkelheit, wie ein Auge, und wie Sterne. Ein ätherischer Gesang umhüllte den Schrein: \n <Italic: Aus der Tochter seiner @1, der Gottheit @1, die zu @1 herabsteigt...>\n Sie wurde mit einer großartigen Mission betraut, die sowohl mit ihr zu tun hatte als auch nicht: die Mutter zu werden, die das Göttliche wieder zum Leben erweckt. \n Seltsam, nicht wahr? Sie verstand noch nicht, was eine Mutter, was eine Tochter war, und musste nun lernen, eine “Mutter“ zu sein. \n Murphy erinnerte sich an das wahnsinnige, schöne Gesicht und an den süß-bitteren Geschmack auf ihrer Zunge. \n Diese schöne Person wollte nicht, dass ich so ins Grab falle, oder?"
+    Text = "Mutter. Mutter.\nMurphy hat die meisten Erinnerungen an sie verloren.\nMan sagt, ihre sterbende Mutter habe sie beschützt, während ihr das Blut in der Kehle erstickte.\nDann stürmten Menschen heran und trennten sie unsanft voneinander.\nIn jenem Moment sah Murphy das Gesicht ihrer Mutter. Dieses Gesicht war verzweifelt und doch wunderschön.\nNachdem ihre Erinnerungen einsetzten, hatte sie eine neue „Mutter“.\nSanftmütig und vorsichtig erfüllte sie all Murphys unvernünftige Forderungen und wahrte dabei eine Distanz, die weder zu weit noch zu nah war.\nGerade als Murphy dachte, ihre Beziehung würde für immer so weitergehen, wie Miryams unveränderlicher Gesichtsausdruck, wurde sie hoch auf den dunklen Thron gehoben und sah in ihren Träumen das leuchtende „Ei“.\nEs funkelte in der finsteren Nacht wie ein Auge oder ein Stern. Ätherische Gesänge umgaben das Heiligtum:\n<Italic:Aus dem @1 ihrer Tochter steigt der @1 Gott herab @1...>\nIhr wurde eine große Mission zuteil, die sowohl mit ihr zu tun hatte als auch nicht: die Mutter zu werden, die den Gott wieder zum Leben erweckt.\nWie seltsam. Sie versteht noch immer nicht, was eine Mutter ist, was eine Tochter ist, und doch muss sie lernen, eine „Mutter“ zu sein.\nMurphy erinnerte sich an jenes verzweifelte, schöne Gesicht und an den bittersüßen Geschmack auf ihrer Zunge.\nDiese wunderschöne Person möchte doch nicht, dass ich einfach so ins Grab sinke, oder?"
   },
   CollectionHall_127136_Title = {
     Text = "Verborgene Geburt"
@@ -1925,7 +1961,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Barmherzige Pflege"
   },
   CollectionHall_127142_Desc = {
-    Text = "Als sie die Augen im Gewächshaus öffnete, hatte das Feuer bereits den gesamten Garten erfasst und war zu ihr gekommen. \n Die Tür des Gewächshauses war von außen abgeschlossen, und die Luft war durchdrungen von starkem Geruch nach Alkohol und Fett. Sie rief laut nach Kolette, bis ihre Stimme vom Rauch heiser wurde, und das einzige, was sie als Antwort erhielt, war das Heulen der Flammen. \n Sie fühlte sich erleichtert. Glücklicherweise war Kolette hinausgegangen, sonst wäre sie bei so einem großen Feuer in Gefahr gewesen. \n Sie fühlte sich traurig. In den letzten Momenten ihres Lebens konnte sie sich nicht von ihrer besten Freundin verabschieden. Wenn Kolette zurückkommt und den verbrannten Garten und sich selbst sieht, wird sie bestimmt sehr traurig sein, oder? \n Sie fühlte sich bedauernd. Ihr Leben hatte sich gerade gebessert, doch diese Flammen würden einen Schlussstrich darunter ziehen. \n Brennen. Das Haus brennt. Der Himmel brennt. Die Blätter brennen. Die Blütenblätter brennen. Die Szenen, die der Garten durchlebt hatte, spielten sich vor ihr ab und wechselten: Sie brachte sie in den Garten, sie reichte ihr eine Rose, sie brachte ihr mit einem Tag Arbeit weiches Brot. Sie tollten herum, jagten sich, lagen in der ruhigen Sonne und träumten von dem Tag, an dem sie in das Zimmer der Gräfin einziehen würden. \n Brennen. Die Vergangenheit brennt. Die Zukunft brennt. Der Garten brennt mit all seinen Geschichten und Gefühlen verrückt. \n Tränen rollten über ihr Gesicht und verschwanden schnell unter der Hitze der Flammen. \n Sie fühlte die Schönheit. In der Poesie sind Schmerz und Bedauern schön. Sie suchte umher und fand Papier und Stift, die von den Flammen fast vollständig zerstört waren. \n Dankbarkeit, Zuneigung, Bedauern, Segen, Schönheit. Sie wollte all das, das Schönste, Kolette hinterlassen. \n “...An Kolette. Horla, im Feuer.“ \n Am Ende des Gedichts hinterließ sie ihre letzte Unterschrift. \n Hundert Meter entfernt, auf der Straße gegenüber dem Garten, schien Kolette etwas zu spüren. Sie hob den Kopf, und das heftige Feuerlicht erhellte ihr Gesicht. \n Tränen rollten über ihr Gesicht und verschwanden schnell unter der Hitze der Flammen."
+    Text = "Als sie die Augen im Gewächshaus aufschlug, hatte das Feuer bereits den gesamten Garten erfasst und loderte direkt vor ihr.\nDie Tür des Gewächshauses war von außen verriegelt, und der beißende Geruch von Alkohol und Schmiere lag in der Luft. Sie rief laut nach Kolettes Namen, bis ihre Stimme vom Rauch heiser war, doch alles, was ihr antwortete, war das Brüllen der Flammen.\nSie empfand Erleichterung. Glücklicherweise war Kolette ausgegangen; andernfalls wäre sie bei einem so gewaltigen Feuer ebenfalls in Gefahr gewesen.\nSie empfand Trauer. In ihren letzten Lebensminuten konnte sie ihre beste Freundin kein letztes Mal sehen. Wenn Kolette zurückkehrte und den verbrannten Garten und sie erblickte, wäre sie gewiss untröstlich, nicht wahr?\nSie empfand Bedauern. Ihr Leben hatte gerade erst begonnen, besser zu werden, doch dieses Feuer würde ihm ein Ende setzen.\nEs brennt. Das Haus brennt. Der Himmel brennt. Die Blätter brennen. Die Blütenblätter brennen. Die Szenen, die sie im Garten erlebt hatte, zogen vor ihren Augen vorüber: Sie brachte sie in den Garten, sie überreichte ihr eine Rose, sie brachte ihr nach den Mühen des Tages weiches Brot. Sie scherzten, jagten einander, lagen im friedlichen Sonnenlicht und träumten von dem Tag, an dem sie in die Gemächer der Gräfin ziehen würden.\nEs brennt. Die Vergangenheit brennt. Die Zukunft brennt. Der Garten mit all seinen Geschichten und Gefühlen brennt lichterloh.\nTränen rannen über ihr Gesicht und verflüchtigten sich rasch unter den sengenden Flammen.\nSie empfand Schönheit. In der Dichtkunst sind Schmerz und Bedauern wunderschön. Sie suchte um sich herum und fand Papier und Feder, die von den Flammen fast vollständig verschlungen worden waren.\nDankbarkeit, Zuneigung, Wehmut, Segen, Schönheit. Sie wollte Kolette all dies Wunderschöne hinterlassen.\n„... Für Kolette. Horla, im Feuer.“\nAm Ende des Gedichts hinterließ sie ihre letzte Unterschrift.\nHundert Meter entfernt, auf der Straße gegenüber dem Garten, schien Kolette etwas zu spüren. Sie blickte auf, das wilde Flackern der Flammen spiegelte sich auf ihrem Gesicht wider.\nTränen rannen über ihr Gesicht und verflüchtigten sich rasch unter den sengenden Flammen."
   },
   CollectionHall_127142_Title = {
     Text = "Der letzte Vers"
@@ -2053,7 +2089,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Inmitten des Regensturms"
   },
   CollectionHall_127164_Desc = {
-    Text = "Als der Held endlich seine große Reise beendet, schlagen die Menschen die letzte Seite des Bilderbuchs zu und schlafen tief und fest. \n\nDie lange Nacht naht, und die Geschichte von Helot beginnt gerade erst. \n\nSie wandert entlang der langen Küstenlinie nach Norden, überquert Bäche und erklimmt hohe Berge, bis zum Ende des extrem kalten Landes. \nJahre sind vergangen, seit der schockierenden Rebellion, und wo immer Helot hinkommt, herrschen milde Winde und Regen, alles ist günstig, und zwischen Sklaven und Herren besteht ein fragiles Gleichgewicht, während der gewaltsame Widerstand peinlich und lächerlich erscheint. \nSie wird in Frage gestellt, verspottet und schließlich vergessen. \nAber sie rechtfertigt sich nie. \n\nDie Kriegerin Helot kommt und geht spurlos, sie vergräbt die Samen der Freiheit tief im Inneren des Landes zwischen den Meeren. Fünf Jahre, zehn Jahre, hundert Jahre... \nEines Tages werden sie die Erde durchbrechen und prächtig wachsen. \n\nNiemand weiß, wo die letzte Ruhestätte dieser Mörderin der Spartaner liegt, es wird gesagt, dass ihre frühere Freundin Ibaminonda ihren Leichnam beigesetzt hat. \nJahre später, wenn du an einem grasbewachsenen Hang vorbeigehst, der mit Jasminblüten blüht, könntest du einen kleinen Grabstein sehen, auf dem steht: \n\nUnter diesem Gras liegt eine Kriegerin begraben, oder besser gesagt \nsie war einst eine Kriegerin \nSie ist die Tochter des alten Perikles und der Stolz der Insel Tilos \nDer Dichter Flaccus lobte sie für ihren unübertroffenen Mut im Kampf \nDie schwarzhaarige Spartanerin kennt ihre Taten besser"
+    Text = "Wenn der Held schließlich seine große Reise beendet und die Menschen die letzte Seite des Bilderbuchs schließen und einschlafen.\n\nWenn die lange Nacht hereinbricht, beginnt Helots Geschichte.\n\nSie zieht die endlose Küstenlinie entlang nach Norden, überquert Bäche und erklimmt Berge, bis sie den Rand des eisigen Landes erreicht.\nJahre sind vergangen seit der erschütternden Rebellion, bei der Helot Frieden und Wohlstand brachte, wohin sie auch ging. Zwischen Sklaven und Herren herrschte ein empfindliches Gleichgewicht, das gewaltsame Rebellionen ungelenk und lächerlich erscheinen ließ.\nSie wurde hinterfragt, verspottet und schließlich vergessen.\nDoch sie verteidigte sich nie.\n\nDie Kriegerin Helot kam und ging wie der Wind und säte die Saat der Freiheit im Herzen des Zwischenmeers. Fünf Jahre, zehn Jahre, hundert Jahre ...\nEines Tages werden sie die Erde durchbrechen und erblühen.\n\nNiemand weiß, wo diese Spartaner-Schlächterin ihre letzte Ruhe fand, obwohl man sagt, ihr alter Freund Epaminondas habe sich um ihre sterblichen Überreste gekümmert.\nJahre später, wenn du an einem jasminbedeckten Grashügel vorbeikommst, siehst du vielleicht einen kleinen Grabstein mit der Inschrift:\n\nUnter diesem Grase liegt eine Kriegerin, oder vielmehr,\nSie war einst eine Kriegerin.\nSie ist die Tochter des alten Perikles und der Stolz von Tilos.\nDichter Thracius pries ihre Kampfkraft.\nUnd die dunkelhaarigen Spartaner kannten ihre Taten noch besser."
   },
   CollectionHall_127164_Title = {
     Text = "Fesseln losgekettet"
@@ -2077,7 +2113,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Verschlungenes Wiegenlied"
   },
   CollectionHall_127168_Desc = {
-    Text = "Er sah, wie der Kirchturm wie eine Kerze schmolz und auf die weißen Flügel des Priesters tropfte. Die Heiligenbilder auf dem bunten Glas verwandelten sich in rasender Geschwindigkeit in Skelette und zurück in Neugeborene. Scharfe und sanfte Geometrien wurden aus den Mündern der Gläubigen rezitiert und füllten den gesamten Saal. \n Er sah, wie der Raum des Bahnhofs sich wiederholt in einen nicht-euklidischen Raum faltete, der entfernte Bahnsteig schien in greifbarer Nähe, während der nahe Ticketstand unerreichbar war. Die Uhr im Saal drehte sich gegen den Uhrzeigersinn, und die skelettartigen Menschenmengen schienen von unsichtbaren Linien zurückgezogen zu werden, während dichte, violette Rauchwolken aus den Schornsteinen der Züge in den Himmel zogen. \n Er sah, wie das “Leere“ im Wald greifbar wurde, die Bäume, Felsen und Ranken nur die durch das “Leere“ gezogenen, halbtransparenten Konturen waren. Die Schwäne hatten sich in ständig wechselnde Mosaikfarbblöcke verwandelt, und wo sie schwammen, gefror das Wasser in halbtransparentes, buntes Glas. Unter der Bank, auf der sich die Liebenden anlehnten, versuchte ein leuchtend orangefarbenener Schatten, die Knöchel seines Besitzers zu beißen. \n Er sah, wie die Noten im Opernhaus wie Regentropfen auf die Zuschauer niederprasselten, und er sah den Friedhof leicht auf und ab wogen, wie die Haut eines riesigen, atmenden Ungeheuers... \n Er sah viele, viele Dinge. Er erzählte seiner Mutter, seinem Lehrer und seinen Freunden von dem, was er gesehen hatte, und er malte es auf die Leinwand. Er wollte die Welt, die er sah, den Menschen vorzeigen, doch die Menschen um ihn herum wurden immer weniger, und eine Welt entfernte sich immer weiter von ihm. \n Aber warum war das so? Er hatte doch nur das aufgeschrieben, was er gesehen hatte. Pickman konnte es sich einfach nicht erklären. \n Traurig stand Pickman vor dem Spiegel. Er sah einen Ghoul, der ihm mit seinem mit spitzen Zähnen gefüllten Maul grinste. \n “Nichts ist wichtiger, als die Realität zu sehen. Wahnsinn, Chaos, Gier... Möchtest du es sehen, Pickman?“ \n Der erleuchtete Pickman lächelte ihn an und trat in den Spiegel ein. \n Er wollte nur die extremste Form der wahnsinnigen Realität mit eigenen Augen sehen und sie treu auf seine Leinwand bringen. \n Er war kein Mensch und kein Ghoul. \n Er war nur der realistische Maler Pickman."
+    Text = "Er sah die Kirchturmspitze wie eine Kerze schmelzen und auf die reinweißen Flügel des Priesters hinabtröpfeln. Die Heiligen im Buntglas verwesten rasend schnell zu Skeletten und bildeten sich dann augenblicklich zu Säuglingen zurück. Scharfe und weiche geometrische Formen wurden aus den Mündern der Gläubigen rezitiert und erfüllten die gesamte Halle.\nEr sah, wie sich der Raum des Bahnhofs wiederholt in einen nichteuklidischen Raum faltete, der ferne Bahnsteig zum Greifen nah, während die nahe Bahnsteigsperre unerreichbar weit entfernt war. Die Uhr in der Halle drehte sich gegen den Uhrzeigersinn, und die knöcherne Menge ging rückwärts, von unsichtbaren Fäden gezogen, während dichter violetter Rauch aus den Wolken in das Maul des Zuges waberte.\nEr sah, wie das „Nichts“ im Wald Gestalt annahm, wobei Bäume, Felsen und Ranken lediglich die durchscheinenden Konturen nachzeichneten, die das „Nichts“ vorgab. Das Gefieder des Schwans wechselte unablässig die Mosaikfarben, und dort, wo er schwamm, erstarrte das Seewasser zu durchscheinendem Buntglas. Unter der Bank, auf der sich Liebespaare aneinander schmiegten, versuchte ein leuchtend orangegelber Schatten am Knöchel seines Besitzers zu nagen.\nEr sah die Noten des Opernsaals wie Regentropfen auf das Publikum niedergehen, und er sah den Friedhof sanft auf- und abwogen, wie die Haut einer atmenden riesigen Bestie ...\nEr sah so viel, unendlich viel. Er erzählte seiner Mutter, seinen Lehrern und Freunden davon und bannte das Gesehene in seine Kunstwerke. Er wollte die Welt, die er sah, den Menschen vor Augen führen, doch die Zahl der Menschen um ihn herum schrumpfte, und eine Welt rückte immer weiter von ihm ab.\nDoch warum nur? Er hielt doch lediglich fest, was er sah. Pickman konnte es nicht begreifen.\nTraurig stand Pickman vor dem Spiegel. Er sah einen Ghul, der ihn mit scharfen, zähnestrotzenden Kiefern angrinste.\n„Es gibt nichts Wichtigeres, als das Wahre zu bezeugen. Wahnsinn, Chaos, Gier ... Willst du sehen, Pickman?“\nDer erleuchtete Pickman lächelte ihn an und trat in den Spiegel.\nEr wollte nur den extremsten Wahnsinn der Realität mit eigenen Augen bezeugen und ihn getreu auf seiner Leinwand festhalten.\nEr ist weder Mensch noch Ghul.\nEr ist einfach nur der realistische Maler Pickman."
   },
   CollectionHall_127168_Title = {
     Text = "Realismusparadoxon"
@@ -2095,10 +2131,10 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Countdown-Moment"
   },
   CollectionHall_127237_Title = {
-    Text = "Huangpu Flüstern"
+    Text = "Nachrichten aus Haicheng"
   },
   CollectionHall_127239_Title = {
-    Text = "Panlong-Reich"
+    Text = "Steinernen Drachenreich"
   },
   CollectionHall_129601_Desc = {
     Text = "<Title:Einführung>\nSie lebt auf einer abgelegenen Insel, ist fröhlich und wild. \nAufgrund ihres lebhaften Charakters und ihrer angeborenen übernatürlichen Stärke fällt es vielen schwer, sich an ihre übermäßig herzliche Nähe zu gewöhnen, wenn sie sie zum ersten Mal treffen. Aber nach einer Weile merkt man, dass sie einfach nur versucht, ihren Freunden so gut wie möglich zu helfen. \nObwohl ihre Art zu helfen manchmal unkonventionell ist, hat sie in den meisten Fällen den Bedürftigen tatsächlich geholfen, oder? \nIm Zustand der Aufhebung kann sie ihre Fähigkeiten nicht kontrollieren, was dazu führt, dass das Labor häufig explodiert. \nWegen fehlender notwendiger Bildung benötigt Mosk manchmal eine Weile, um sich verständlich zu machen. Natürlich muss sie nicht lange erklären, denn ihr außergewöhnliches Gespür kann dieses Problem gut lösen. \nSie ist sehr eng mit Nautila und Schutzherr verbunden. Laut ihr haben die drei eine Vereinbarung für gemeinsame Abenteuer getroffen, aber Nautila hat keinerlei Erinnerung daran, und der Schutzherr spricht nicht über diese Erfahrung. \nManchmal sieht man an Mosks Seite einen Otter mit einem Misaq-Hut, den Mosk “Kohleball II“ nennt. Jedes Mal, wenn das passiert, verschwinden plötzlich einige Aufgaben, die eigentlich erledigt werden sollten."
@@ -2165,7 +2201,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Lass mich nachdenken, was ich heute für eine Geschichte erzählen soll...\nAh, ich weiß, die Geschichte für die kleinen Damen und Herren sollte sein~ Sprich nicht über dein Gewissen um Mitternacht, die gekränkten Seelen kommen um drei Uhr auf die Dachbalken."
   },
   CollectionHall_131664_LockTip = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131664_Title = {
     Text = "Kein Traumland Zhi Yi"
@@ -2174,7 +2210,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Wenn ihr nachts einen Fuchsgeist seht, solltet ihr das Gesicht bedecken und die Ohren zuhalten, respektvoll Abstand halten."
   },
   CollectionHall_131665_LockTip = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131665_Title = {
     Text = "Fuchsdämon-Gespräch"
@@ -2183,7 +2219,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Die Geschichte geht weiter, der kopflose Herr, der wie eine Fliege erscheint, weiß nicht, ob er tot ist, also bleibt ihm nichts anderes übrig, als ... sich vor Fengdu zu verbeugen und den Berg Luo zu besuchen."
   },
   CollectionHall_131666_LockTip = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131666_Title = {
     Text = "Besuch des Luo-Berges"
@@ -2192,7 +2228,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Die gute Zeit naht, der Sarg wird geöffnet——Live-Action-Stunt."
   },
   CollectionHall_131667_LockTip = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131667_Title = {
     Text = "Seelenrückkehr"
@@ -2201,16 +2237,16 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Alt und seltsam, seltsam und alt, die tote Frau kriecht aus dem Boden um Mitternacht, der treulose Sohn wird im Topf gekocht.\nDie formlosen Göttin will die Leidenden retten, das Gesicht abziehen und das Herz aufschneiden, um die Knochen des Geliebten zu nehmen, um sie vor meinem höchsten Herrn zu opfern."
   },
   CollectionHall_131668_LockTip = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131668_Title = {
-    Text = "Obsidian-Matriarchin"
+    Text = "Xuan-Nü ohne Form"
   },
   CollectionHall_131669_Desc = {
     Text = "Höchstens schneidest du sie, sie tötet dich, und ihr geht gemeinsam als unsterbliches Paar in die Hölle. \n Ruh dich aus, mach dir keine Sorgen."
   },
   CollectionHall_131669_LockTip = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131669_Title = {
     Text = "Perlennebel"
@@ -2219,14 +2255,14 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Gefällt dir diese Gutenachtgeschichte, meine kleine Jasminblüte?"
   },
   CollectionHall_131670_LockTip = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
-  CollectionHall_131670_Title = {Text = "Ah"},
+  CollectionHall_131670_Title = {Text = "Ja"},
   CollectionHall_131671_Desc = {
     Text = "Die meisten schönen Dinge sind nicht von Dauer, trübe und leidvoll, bis zur äußersten Langeweile."
   },
   CollectionHall_131671_LockTip = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131671_Title = {
     Text = "Glasseufzer"
@@ -2235,7 +2271,7 @@ Ein endloser Kreis im Schnee, ein grausames, nie endendes Pi.]]
     Text = "Sie Er sie sie sie Er Er Er Er sie sie Mutter Mutter schöne Augen Mutter Mutter Mutter Mutter Mutter Mutter sie Er Er sie sie sie sie@4@3@4"
   },
   CollectionHall_131672_LockTip = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   CollectionHall_131672_Title = {
     Text = "Sie@2 Augen@1"
@@ -2281,7 +2317,7 @@ Er ist eine dunkle Flut, die selbst Licht nicht durchdringen kann.]]
     Text = "Willkommen, Fahrgäste!\nDas Jahreswechsel Fest naht! In dieser freudvollen Jahreszeit der Wiedersehen und Neuanfänge übermittelt unsere gesamte Besatzung die herzlichsten Wünsche an alle müden Reisenden auf dem langen Weg nach Hause:\n\nWir wünschen euch ein frohes Jahreswechsel Fest, fröhliche Familientreffen, eine schnelle Fahrt und das Allerbeste! <(￣︶￣)↗[GO!]"
   },
   CollectionHall_133770_LockTip = {
-    Text = "Abschluss des Sondereinsatzprotokolls „Der Zug zum Qisui-Festival\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   CollectionHall_133770_Title = {
     Text = "Geschäftig · Himmelsschiene"
@@ -2290,14 +2326,14 @@ Er ist eine dunkle Flut, die selbst Licht nicht durchdringen kann.]]
     Text = "Achtung, liebe Fahrgäste, wir bedauern Ihnen mitteilen zu müssen, dass dieser Expresszug aufgrund der Stimmung des Schaffners hier einen außerplanmäßigen Halt einlegen wird. Die genaue Abfahrtszeit wird über die Lautsprecheranlage bekanntgegeben, sobald das gegenseitige Abschlachten beendet ist.\nWährend dieses Aufenthalts bleiben Klimaanlage, Beleuchtung und Toiletten vollständig in Betrieb. Bitte nutzen Sie diese nach eigenem Ermessen entsprechend Ihrem Schlachtbedarf, um zu vermeiden, dass Sie sich nicht in Gefahr befinden.\nSchließlich ist es die einzige Pflicht des fröhlichen Expresszuges, allen unseren Fahrgästen Freude zu bringen! ~(￣▽￣~)(~￣▽￣)~"
   },
   CollectionHall_133771_LockTip = {
-    Text = "Abschluss des Sondereinsatzprotokolls „Der Zug zum Qisui-Festival\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   CollectionHall_133771_Title = {Text = "Notbremse!"},
   CollectionHall_133772_Desc = {
     Text = "Achtung bitte: Der nächste Halt ist das Drachenland. Reisenden, die im Drachenland aussteigen möchten, wird dringend empfohlen, ihre Gesangstechniken für <Italic:Was für eine wunderschöne Jasminsblüte> aufzufrischen.\nDenn... nun ja, ihr steigt sowieso nie aus diesem Zug aus~ φ(≧ω≦*)♪"
   },
   CollectionHall_133772_LockTip = {
-    Text = "Abschluss des Sondereinsatzprotokolls „Der Zug zum Qisui-Festival\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   CollectionHall_133772_Title = {
     Text = "<Italic:Was für eine wunderschöne Jasminblüte>"
@@ -2393,7 +2429,7 @@ Er ist eine dunkle Flut, die selbst Licht nicht durchdringen kann.]]
     Text = "Multiversen-Link „vergessene Liebe Samen\" Abgeschlossen"
   },
   CollectionHall_142156_Title = {
-    Text = "忘却の彼方"
+    Text = "忘却の彼方(Lied der Vergessenheit-いとうかなこ Ver.)"
   },
   CollectionHall_142157_Desc = {
     Text = "Erinnerungen blitzen auf und überlagern sich, das Ende bleibt ungewiss zwischen Wahrheit und Lüge.\nDoch ist das wirklich von Bedeutung?\nSchließlich beginnen nicht alle Geschichten mit Liebe — aber alle enden mit dem Tod."
@@ -2436,7 +2472,7 @@ Doch die Regenzeit kehrt nicht wieder.]]
   CollectionHall_142161_LockTip = {
     Text = "Multiversen-Link „vergessene Liebe Samen\" Abgeschlossen"
   },
-  CollectionHall_142161_Title = {Text = "Ursünde"},
+  CollectionHall_142161_Title = {Text = "Erbsünde"},
   CollectionHall_142162_Desc = {
     Text = "Es gibt eine Pflanze namens Pusteblume, die ihre Samen im Wind davontragen lässt.\nDie flauschigen Samen wandern mit dem Wind, weit fort von ihrer Heimat.\nGanz allein — wann wird sie wohl ihr Ziel bestimmen?\nDann nämlich, wenn in der Wüste ein einziger Mensch diese Pusteblume liebt."
   },
@@ -2487,7 +2523,7 @@ Doch die Regenzeit kehrt nicht wieder.]]
     Text = "Die Totenglocke hat bereits geläutet, und die Verräter bringen die wahnwitzigste Vorstellung dar.\nUnzählige Fäden — welches Ende werden sie weben?\nDu entscheidest."
   },
   CollectionHall_143468_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz·Schwierig Sternekapitel 5-11 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   CollectionHall_143468_Title = {
     Text = "Das Ende gemeinsam weben"
@@ -2496,7 +2532,7 @@ Doch die Regenzeit kehrt nicht wieder.]]
     Text = "Komm schnell, komm schnell, Alle warten auf Dich.\nSchreite durch den langen Korridor, betritt die ewige Bühne.\nDu bist doch der einzige Hauptdarsteller des gesamten Stücks."
   },
   CollectionHall_143469_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143469_Title = {
     Text = "Endlose Spirale"
@@ -2505,7 +2541,7 @@ Doch die Regenzeit kehrt nicht wieder.]]
     Text = "Sie singen gemeinsam, jeder erfüllt seine Aufgabe.\nDoch sie alle sind Sie.\nDies ist ihr niemals fallender Vorhang — ein Monolog, der ihr allein gehört."
   },
   CollectionHall_143470_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143470_Title = {
     Text = "Einzelstück"
@@ -2514,14 +2550,14 @@ Doch die Regenzeit kehrt nicht wieder.]]
     Text = "Act I: Spinnen\nAct II: Abwägen\nAct III: Urteilen\nSo immer wieder, so immer wieder......"
   },
   CollectionHall_143471_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz·Schwierig Sternekapitel 5-11 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   CollectionHall_143471_Title = {Text = "Drei Akte"},
   CollectionHall_143472_Desc = {
     Text = "Es war nur ein fanatischer junger Mann, der an einer gewöhnlichen Straßenecke einen Schuss abfeuerte.\nZumindest dachten Alle damals so."
   },
   CollectionHall_143472_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143472_Title = {
     Text = "[Prolog] des Kriegsfeuers"
@@ -2530,7 +2566,7 @@ Doch die Regenzeit kehrt nicht wieder.]]
     Text = "Knarren, knarren.\nO Schicksal, Dein Rad dreht sich ohne Rast.\nArmut und Macht lässt Du wie Eis Schmelzen.\nDu verhüllst Dich und verbirgst Dein Antlitz,\ndoch leuchtest Du mir entgegen......"
   },
   CollectionHall_143473_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz·Schwierig Sternekapitel 5-11 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   CollectionHall_143473_Title = {
     Text = "O Schicksal, wie grausam bist Du"
@@ -2542,7 +2578,7 @@ Leb wohl, unter dem Blick des Schicksals.
 Der Held der Geschichte wird eine neue Reise antreten.]]
   },
   CollectionHall_143474_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz·Schwierig Sternekapitel 5-11 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   CollectionHall_143474_Title = {
     Text = "Und ich singe noch immer"
@@ -2551,7 +2587,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Mein Schatz, lass uns im Rausch des Weines noch einen Tanz miteinander wagen."
   },
   CollectionHall_143475_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143475_Title = {
     Text = "Angetrunkener Ball"
@@ -2560,7 +2596,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Das Publikum weint beim Abschied, weint auch beim Wiedersehen.\nUnd die Gefangenen im Mittelpunkt der Bühne sollten auch einander Applaus schenken."
   },
   CollectionHall_143476_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz·Schwierig Sternekapitel 5-11 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   CollectionHall_143476_Title = {
     Text = "Der Gefangener verbeugt sich zum Abgang"
@@ -2569,7 +2605,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Die Menschen neigen dazu, einen Krieg auf Der Aufschrei einer Waffe zurückzuführen.\nDoch das Schicksal lacht darüber — das ist die Selbsttäuschung der gesamten Menschheit."
   },
   CollectionHall_143477_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143477_Title = {
     Text = "Wenn der Schmetterling seine Flügel hebt"
@@ -2578,7 +2614,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Eine Vorstellung ohne Nachspiel ist unvollständig.\nEin paar Zeilen geändert, das Bühnenbild angepasst, die Darsteller ausgetauscht — jede Zugabe ist ein neuer Akt."
   },
   CollectionHall_143478_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz·Schwierig Sternekapitel 5-11 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   CollectionHall_143478_Title = {
     Text = "Zugabe-Variation"
@@ -2587,7 +2623,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Die Federspitze eilt über das weiße Papier, jagt den Worten nach, und die Worte führen zum längst festgelegten Ende.\nAlles geschah, bevor Du jedes Buch aufschlugst."
   },
   CollectionHall_143479_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143479_Title = {
     Text = "Was bestimmt werden wird, was bereits bestimmt ist"
@@ -2596,14 +2632,14 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Ein Schuss Bitterstoff, 20 ml süßer Wermut, etwas Sherry, mit Eis aufgefüllt und gerührt — das ist ein vorzüglicher Aperitif und zugleich ein Stück, das fünfhundert Mal aufgeführt wurde."
   },
   CollectionHall_143480_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143480_Title = {Text = "Adonis"},
   CollectionHall_143481_Desc = {
     Text = "Wer das Schicksal als Hanswurst betrachtet, wird nicht von ihm versklavt.\nEmpfange Es mit nie endendem Gelächter, und lasst uns gemeinsam seinen Namen rufen —\nFreude."
   },
   CollectionHall_143481_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz·Schwierig Sternekapitel 5-11 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   CollectionHall_143481_Title = {
     Text = "Der Hofnarr erscheint"
@@ -2612,7 +2648,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "„Ich hasse Dich, hasse Dich dafür, dass Du Dich in Deinem eigenen Kokon gefangen hast, hasse Dich für Deine Hilflosigkeit, hasse Dich dafür, dass Du Dich selbst aufgegeben hast.“\n„... Doch dieser Hass verbrennt auch mich, denn ich liebe Dich auch.“"
   },
   CollectionHall_143482_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz·Schwierig Sternekapitel 5-11 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   CollectionHall_143482_Title = {
     Text = "Die Elegie des Rachegeistes"
@@ -2621,7 +2657,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Die Welt bietet dir unzählige Abzweigungen, doch sie alle führen zum selben Punkt zusammen — genannt Zerstörung, genannt Ende."
   },
   CollectionHall_143483_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143483_Title = {
     Text = "Weltduplikat"
@@ -2630,7 +2666,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Der Vorhang hebt und senkt sich, die Stücke wechseln, doch sie bleibt im Theater — sie ist die Dramatikerin, das Publikum und zugleich die Schauspielerin.\nO Herrin des Schicksals, du bist so grausam, ewig schweigend — und doch, warum vergießt du Tränen?"
   },
   CollectionHall_143484_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143484_Title = {
     Text = "Das schicksalhaft verwobene Spiel"
@@ -2639,7 +2675,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Wenn die Zerstörung letztlich unvermeidlich ist — kann man dann erst wahre Erlösung erlangen, indem man das Netz des Schicksals zerreißt?\nNiemand kann es beantworten, kein Gott vermag es zu beantworten.\nDoch zumindest wird auch das grenzenlose Leid gemeinsam vergehen."
   },
   CollectionHall_143485_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143485_Title = {
     Text = "Gotteslästerliche Vorstellung"
@@ -2648,7 +2684,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Jene Gesichter, die durch die Welt wandeln, so ungemein wahr und scheinbar frei — sie sind nichts weiter als feste Requisiten auf einer Bühne.\nJede Bewegung, jede Geste wird von den Fäden des Schicksals gelenkt."
   },
   CollectionHall_143486_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143486_Title = {
     Text = "Der Faden aller Wesen"
@@ -2657,7 +2693,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Nach dem Erwachen wird alles verschwinden, vollständig der Vergessenheit anheimfallen — das Anwesen, der Blumengarten, die Lieder, die Gemälde......\nDas war ein Frühling, der niemals existiert hat."
   },
   CollectionHall_143487_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143487_Title = {
     Text = "Der Traumweben des Frühlings"
@@ -2666,7 +2702,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Die Streicher setzen sanft ein, die Zofe singt.\nDie Person hinter den Kulissen tritt ins Rampenlicht, verbeugt sich vor dir und lädt dich ein, Zeuge dieser vorherbestimmten Schicksalsbahn zu werden."
   },
   CollectionHall_143488_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143488_Title = {
     Text = "Ihren Schleier lüften"
@@ -2675,7 +2711,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Dies ist ein Improvisationstanz, der nur einmal im Leben aufgeführt werden kann.\nDoch das macht nichts — er wird das Glück haben, als Präparation zu dienen und für immer festgehalten zu werden."
   },
   CollectionHall_143489_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143489_Title = {
     Text = "Tanzstück: „Der Tod des Schwans\""
@@ -2684,7 +2720,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Der Vorhang öffnet sich, absurde Figuren betreten nacheinander die Bühne.\nSie singen, sie tanzen, und bevor das Schicksal hereinbricht, bringen sie beharrlich ihr Stück auf die Bühne — auch wenn das Ende längst geschrieben ist."
   },
   CollectionHall_143490_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143490_Title = {
     Text = "Duett zum Vorhangaufzug"
@@ -2693,7 +2729,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Damit alles auf dem richtigen Weg bleibt, muss stets etwas ausgesondert, verworfen werden.\nDie nicht auserwählten Existenzen stürzen allesamt in den pechschwarzen Abgrund — ihr Jammern und Schimpfen wird am Ende von niemandem gehört."
   },
   CollectionHall_143491_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143491_Title = {
     Text = "Das verlassene „Ich\""
@@ -2702,7 +2738,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "So zu sterben ist wirklich schön. Das dachte Sie."
   },
   CollectionHall_143492_LockTip = {
-    Text = "Schließe den Ermittlungseinsatz Sternekapitel 5-16 ab, um freizuschalten"
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   CollectionHall_143492_Title = {
     Text = "Die schönste Sühne"
@@ -2721,7 +2757,7 @@ Der Held der Geschichte wird eine neue Reise antreten.]]
     Text = "Dir wurde eine unerreichbare Utopie versprochen, in der all die lieben alten Seelen aus deiner Erinnerung wohnen."
   },
   CollectionHall_144448_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Ebwynnos Evermore\" ab"
+    Text = "Bewusstseinsdrift „Ebwynnos Immerdar“ abgeschlossen"
   },
   CollectionHall_144448_Title = {
     Text = "Alte Seelen"
@@ -2732,7 +2768,7 @@ Die Lebenden suchten verzweifelt nach einem Kenotaph, um zu trauern.
 Die Toten starben einfach.]]
   },
   CollectionHall_144449_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Ebwynnos Evermore\" ab"
+    Text = "Bewusstseinsdrift „Ebwynnos Immerdar“ abgeschlossen"
   },
   CollectionHall_144449_Title = {
     Text = "Narben des Kenotaphs"
@@ -2741,7 +2777,7 @@ Die Toten starben einfach.]]
     Text = "Die Sonne ist unter die Flut gesunken, der letzte Lichtfaden hinter ihm verschleiert.\nDämmerung und Morgenröte werden im nächsten Atemzug die Plätze tauschen, und er wird alle Dinge hier so bewahren, wie sie sind."
   },
   CollectionHall_144450_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Ebwynnos Evermore\" auf Schwierig ab"
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\": Hard"
   },
   CollectionHall_144450_Title = {
     Text = "Die sinkende Sonne"
@@ -2750,7 +2786,7 @@ Die Toten starben einfach.]]
     Text = "Der Mond kichert, der Mond flüstert.\nSchicksal, oh Schicksal, sagt der Mond – das Schicksal ist im Begriff zu fallen."
   },
   CollectionHall_144451_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Ebwynnos Evermore\" ab"
+    Text = "Bewusstseinsdrift „Ebwynnos Immerdar“ abgeschlossen"
   },
   CollectionHall_144451_Title = {
     Text = "Der fallende Mond"
@@ -2759,14 +2795,14 @@ Die Toten starben einfach.]]
     Text = "Unwissentlich hatte er Menschen dazu gebracht, etwas bei ihm zu lassen.\nUnwissentlich ließ er selbst etwas zurück, genau wie sie."
   },
   CollectionHall_144452_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Ebwynnos Evermore\" ab"
+    Text = "Bewusstseinsdrift „Ebwynnos Immerdar“ abgeschlossen"
   },
   CollectionHall_144452_Title = {Text = "Ihr Eros"},
   CollectionHall_144453_Desc = {
     Text = "Für den Schwarm bedeutet es, das Meer zu verlassen, nichts als Erstickung zu kennen."
   },
   CollectionHall_144453_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Ebwynnos Evermore\" auf Schwierig ab"
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\": Hard"
   },
   CollectionHall_144453_Title = {
     Text = "Gefangen im Meer"
@@ -2775,7 +2811,7 @@ Die Toten starben einfach.]]
     Text = "Töricht, oberflächlich, eitel, einsam – der brüchige Despot hat sich ein eigenes Königreich geschmiedet.\nUnveränderliche Hüllen atmen keine Wahrheit; denn nichts kann aus der Schlucht ein Herz zusammenfügen, das zu sehr den Wandel fürchtete – und so vor seiner Zeit zerbrach."
   },
   CollectionHall_144454_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Ebwynnos Evermore\" ab"
+    Text = "Bewusstseinsdrift „Ebwynnos Immerdar“ abgeschlossen"
   },
   CollectionHall_144454_Title = {
     Text = "Der endlose Triumph"
@@ -2784,7 +2820,7 @@ Die Toten starben einfach.]]
     Text = "Möge dieser flüchtige Tanz im Strom der Zeit ewig werden.\nIn der Nacht des nächsten Jahreswechsel Fests werden wir uns im Mondlicht wiedersehen.\n*<Italic:Vater und Tochter... wie rührend>. (ノへ￣、)"
   },
   CollectionHall_144476_LockTip = {
-    Text = "Abschluss des Sondereinsatzprotokolls „Der Zug zum Qisui-Festival\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   CollectionHall_144476_Title = {
     Text = "Jahreswechsel Fest Feuerwerk"
@@ -2802,7 +2838,7 @@ Die Toten starben einfach.]]
     Text = "Himmlischer Untergang"
   },
   CollectionHall_146400_Desc = {
-    Text = "Unfähig, die urzeitliche Wut des Astralen Cetus zu bändigen, trennte die alte Gottheit Ihren Geist von Ihrem Fleisch. So fiel Ihr Wille auf das karge Land und inkarnierte als eine Kriegerin namens Lotan: Cetarchon.\nVon kriegerischer Natur betrachtete sie das Streben nach ultimativer Stärke als ihren einzigen Instinkt und ihre einzige Ehre. Sie trat in die Prüfung des Astralen Cetus ein und schloss einen Pakt mit Ihm. Dann, auf dem Höhepunkt ihrer Macht, streckte sie ihren eigenen Meister mit ihrem Großschwert nieder und machte die Kraft des sternverschlingenden Ungeheuers zu ihrer eigenen.\nScharfe Walknochen durchbohrten ihr Fleisch; dunkle Knochenpanzer umhüllten ihre Gestalt. Jene Augen, die einst den Kosmos in sich trugen, spiegeln nun nichts als kalte Prüfung ihrer Feinde wider.\nSie empfindet keine Freude an der Zerstörung, noch lässt sie sich dazu herab, an sinnlosem Gemetzel teilzunehmen. Sie begehrt nichts als noch aufregendere Gegner und immer größere Stärke.\nDie reinste Kriegerin jagt die Schatten der Mächtigen durch den Sternenkosmos – bis sie alle unter ihrer Klinge fallen und jeder Weg bis zu seinem äußersten Ende beschritten wurde."
+    Text = "<Title:Einführung>\nUnfähig, die urzeitliche Wut des Astralen Cetus zu bändigen, trennte die alte Gottheit Ihren Geist von Ihrem Fleisch. So fiel Ihr Wille auf das karge Land und inkarnierte als eine Kriegerin namens Lotan: Cetarchon.\nVon kriegerischer Natur betrachtete sie das Streben nach ultimativer Stärke als ihren einzigen Instinkt und ihre einzige Ehre. Sie trat in die Prüfung des Astralen Cetus ein und schloss einen Pakt mit Ihm. Dann, auf dem Höhepunkt ihrer Macht, streckte sie ihren eigenen Meister mit ihrem Großschwert nieder und machte die Kraft des sternverschlingenden Ungeheuers zu ihrer eigenen.\nScharfe Walknochen durchbohrten ihr Fleisch; dunkle Knochenpanzer umhüllten ihre Gestalt. Jene Augen, die einst den Kosmos in sich trugen, spiegeln nun nichts als kalte Prüfung ihrer Feinde wider.\nSie empfindet keine Freude an der Zerstörung, noch lässt sie sich dazu herab, an sinnlosem Gemetzel teilzunehmen. Sie begehrt nichts als noch aufregendere Gegner und immer größere Stärke.\nDie reinste Kriegerin jagt die Schatten der Mächtigen durch den Sternenkosmos – bis sie alle unter ihrer Klinge fallen und jeder Weg bis zu seinem äußersten Ende beschritten wurde."
   },
   CollectionHall_146400_LockTip = {
     Text = "Bewusstseinsdrift abgeschlossen: „Bis der Cetus fällt\""
@@ -2812,12 +2848,6 @@ Die Toten starben einfach.]]
   },
   CollectionHall_146412_Title = {
     Text = "Bis der Cetus fällt"
-  },
-  CollectionHall_146867_LockTip = {
-    Text = "Abschluss eines beliebigen Levels der zeitbegrenzten Aktion „Vorübergehender Text\""
-  },
-  CollectionHall_146867_Title = {
-    Text = "Temporärer Text"
   },
   CollectionHall_147491_LockTip = {
     Text = "Abschluss eines beliebigen Levels der zeitbegrenzten Aktion „Vorübergehender Text\""
@@ -2835,7 +2865,7 @@ Die Toten starben einfach.]]
     Text = "Ein Seil soll seine Zunge binden, eine Schnur soll durch seine Nase gezogen werden, und ein Haken soll seinen Kiefer durchbohren.\nUnd so fällt der stolze König, und so fällt auch der Himmel."
   },
   CollectionHall_147986_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Bis der Cetus fällt\" ab"
+    Text = "Bewusstseinsdrift „Bis der Cetus fällt“ abgeschlossen"
   },
   CollectionHall_147986_Title = {
     Text = "Leviathans Sterbelied"
@@ -2844,7 +2874,7 @@ Die Toten starben einfach.]]
     Text = "Auf der trostlosen Einöde streifen glühende Bestien umher.\nJede wartet auf den Moment, ihre Reißzähne tief in die Kehle zu schlagen und die andere in Stücke zu reißen."
   },
   CollectionHall_147987_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Bis der Cetus fällt\" ab"
+    Text = "Bewusstseinsdrift „Bis der Cetus fällt“ abgeschlossen"
   },
   CollectionHall_147987_Title = {
     Text = "Entblößte Reißzähne"
@@ -2853,7 +2883,7 @@ Die Toten starben einfach.]]
     Text = "Leg deine langweilige Krone ab; ich habe ihr keinen zweiten Blick gegönnt. Zieh deine Klinge – die Welt ist wahnsinnig nach Blut!\nDafür, und nur dafür –\nErschlage! Verschlinge! Vergeh!"
   },
   CollectionHall_147988_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Bis der Cetus fällt\" ab"
+    Text = "Bewusstseinsdrift „Bis der Cetus fällt“ abgeschlossen"
   },
   CollectionHall_147988_Title = {
     Text = "Sternenerschlagende Raserei"
@@ -2862,7 +2892,7 @@ Die Toten starben einfach.]]
     Text = "Als ich noch der niedrigste aller Diener war, wurde ich einst Zeuge eines Feldzugs von schonungsloser Grausamkeit.\nJene legendäre Meisterin – Macht hatte ihr Fleisch und ihre Knochen geformt, ihr brodelndes Blut wurde zu einer unsterblichen Flamme, und dieses Feuerlicht entzündete wiederum ihre Augen –\nBewahre diese Erinnerung für mich, mein Kind ... Am Ende triumphierte sie und eroberte das Sternenmeer."
   },
   CollectionHall_147989_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Bis der Cetus fällt\" ab"
+    Text = "Bewusstseinsdrift „Bis der Cetus fällt“ abgeschlossen"
   },
   CollectionHall_147989_Title = {
     Text = "Eroberung kennt keine Ruhe"
@@ -2871,7 +2901,7 @@ Die Toten starben einfach.]]
     Text = "Panem et circenses – die Massen freuen sich über nichts anderes.\nEs beobachtet, doch es kümmert sich nicht.\nSie lebt es, doch sie kümmert sich nicht."
   },
   CollectionHall_147990_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Bis der Cetus fällt\" ab"
+    Text = "Bewusstseinsdrift „Bis der Cetus fällt“ abgeschlossen"
   },
   CollectionHall_147990_Title = {
     Text = "Erscheinungen der Begierde"
@@ -2880,7 +2910,7 @@ Die Toten starben einfach.]]
     Text = "Die Toten stürzen hinter den Sterbenden her, und die Starken knien vor den Stärkeren. Auf der kalten, erbarmungslosen Klinge bleibt nur die stehende Silhouette zurück."
   },
   CollectionHall_147991_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Bis der Cetus fällt\" ab"
+    Text = "Bewusstseinsdrift „Bis der Cetus fällt“ abgeschlossen"
   },
   CollectionHall_147991_Title = {
     Text = "Durch Blutrot waten"
@@ -2889,7 +2919,7 @@ Die Toten starben einfach.]]
     Text = "Auf dem Weg zum Sieg gibt es stets Methoden, die weniger ruhmreich sind."
   },
   CollectionHall_147992_LockTip = {
-    Text = "Schließe die Bewusstseinsdrift „Bis der Cetus fällt\" ab"
+    Text = "Bewusstseinsdrift „Bis der Cetus fällt“ abgeschlossen"
   },
   CollectionHall_147992_Title = {
     Text = "Flüsternde Schlange"
@@ -2905,7 +2935,7 @@ Die Toten starben einfach.]]
     Text = "Seelensynchronisation"
   },
   CollectionHall_148140_Desc = {
-    Text = "In einer schneebedeckten Nacht mit knochenmarkdurchdringendem Wind bot ein barfüßiges Mädchen dem Weißen Wurm seine Seele an.\nWenn etwas so Billiges das Glück erkaufen konnte, nach dem andere ihr Leben lang vergeblich strebten, gab es nichts, worüber sie hätte zögern müssen.\nVon da an trieb sie wie ein weißer Schatten durch die trostlose Welt – webte Tempel aus Lügen, schmiedete Segen aus Süßigkeiten und tauschte sie gegen die Opfergaben ein, die sie am Leben erhielten.\nSie und der Wurm bildeten das vollkommenste aller Paare.\nBis eine Botschaft vom Gipfel des Berges herabkam und aller Welt eine heilige Stätte verkündete, die jeden Wunsch erfüllen könne.\nDas Streichholz wurde entzündet.\nDamit würde sie den ganzen schneebedeckten Berg zum Schmelzen bringen."
+    Text = "<Title:Einführung>\nIn einer schneebedeckten Nacht mit knochenmarkdurchdringendem Wind bot ein barfüßiges Mädchen dem Weißen Wurm seine Seele an.\nWenn etwas so Billiges das Glück erkaufen konnte, nach dem andere ihr Leben lang vergeblich strebten, gab es nichts, worüber sie hätte zögern müssen.\nVon da an trieb sie wie ein weißer Schatten durch die trostlose Welt – webte Tempel aus Lügen, schmiedete Segen aus Süßigkeiten und tauschte sie gegen die Opfergaben ein, die sie am Leben erhielten.\nSie und der Wurm bildeten das vollkommenste aller Paare.\nBis eine Botschaft vom Gipfel des Berges herabkam und aller Welt eine heilige Stätte verkündete, die jeden Wunsch erfüllen könne.\nDas Streichholz wurde entzündet.\nDamit würde sie den ganzen schneebedeckten Berg zum Schmelzen bringen."
   },
   CollectionHall_148140_LockTip = {
     Text = "Abgeschlossen: Bogen 2, Kap. 6 „Wenn der Berg speist\""
@@ -2917,14 +2947,23 @@ Die Toten starben einfach.]]
   CollectionHall_148163_Title = {
     Text = "Wenn der Berg speist"
   },
+  CollectionHall_148958_LockTip = {
+    Text = "Event abgeschlossen: „Sollte der Ruhm verblassen: Suche nach dem Gral“"
+  },
+  CollectionHall_148958_Title = {
+    Text = "Sollte der Ruhm verblassen: Suche nach dem Gral"
+  },
   CollectionHall_149045_Desc = {
     Text = "„Setz den Kranz auf – das ist deine Ordensverleihung, mein lieber kleiner Ritter.“\nWenn Gänseblümchen die Felder bedeckten, gab es stets träge Soldaten, die unter dem Deckmantel der Wache den Jungen mit sich durch die Gegend zogen.\nEin Schmuck aus den gewöhnlichsten Blumen des Herzogtums Aquitanien, sanft auf das goldene Haar gelegt.\n„Herr, vielleicht… sollten wir trainieren?“\nSo sprach der Junge, doch fügsam richtete er den weißen Kranz auf seinem Kopf.\nDiese zarte Pflanze, stets im Licht gebadet, war im Reich des Jungen auch ein Symbol der Hoffnung.\nAls er die Augen wieder öffnete, existierten jene strahlenden Bilder nicht mehr.\nDas Schlachtross wieherte, die Feinde stürmten verächtlich heran, und inmitten von tausend Kriegern stand er allein.\nDann verstummte der ohrenbetäubende Lärm jäh —\nEine schwarze Flut ergoss sich in seine Seele.\nDarauf folgte das Reißen von Lanzen durch Fleisch, das Rauschen von Blut, das Heulen der Feinde.\nDie Verachtung auf jenen Gesichtern war verschwunden, ersetzt durch allumfassende Furcht und Rückzug.\nDoch der Junge hob mechanisch die Hand, stieß zu, zog zurück, hob erneut.\nBis der letzte Soldat fiel.\nStaub und Rauch verschluckten unzählige Gesichter, die Überreste von Eroberern und Eroberten häuften sich auf dem Boden, ununterscheidbar.\nEin Schatten kroch auf seinen Rücken und höhnte: „Weiter so. Lass deine Lanze fallen, noch einmal mehr.“\n„Zwischen Beschützer und Zerstörer liegt von jeher nur ein schmaler Grat. Nun hast du deine Wahl getroffen.“\nDunkelheit verhüllte den Himmel, Blut tränkte die Erde.\nEr blickte in die Ferne auf das offene Land — nur eine kurze Nacht, und es hatte für immer seine einstige Farbe verloren.\nDer Wind hob den Saum seiner Kleidung und strich über das Stück Wiese, das wie durch ein Wunder erhalten geblieben war.\nIn der stillen Nacht, in einem Winkel, den selbst Dämonen nicht kannten, blieb ein kaum wahrnehmbares Reinweiß in seinen Augen.\nEs war das letzte Gänseblümchen dieses Reiches, still wachsend an einem Ort, den niemand beachtete.\nObwohl es von Rot befleckt war und sein Stiel sich bog, stand es noch immer aufrecht."
   },
   CollectionHall_149045_Title = {
-    Text = "Ursprung: Ogier"
+    Text = "Immer der Sonne entgegen"
+  },
+  CollectionHall_149758_Title = {
+    Text = "Fünf-Tage-Gespräche"
   },
   CollectionHall_149759_Desc = {
-    Text = "<Title:Einführung>"
+    Text = "<Title:Einführung>\nOgier gab letztlich zu, dass sein Alter und seine Kräfte noch nicht ausreichten, um ein Ritter zum Schutz des Landes zu werden.\nIn dieser Welt erhielt er jene entscheidende Unterstützung nicht.\nSo kehrte er auf Anraten der Prinzessin auf das Anwesen seines Vaters zurück und lebte wie ein gewöhnlicher junger Edelmann.\n\nAls der Krieg ausbrach, eilte Ogier, der seine Identität als Ritter noch immer nicht ablegen konnte, zum Palast zurück, doch es war bereits zu spät.\nDie Prinzessin wählte die grausamste Art der Selbstzerstörung; keiner seiner vertrauten Gefährten überlebte – bis zum letzten Moment hielten sie die Stellung.\nAls die feindlichen Truppen in den bereits verfallenen Palast eindrangen, um ihn vollends zu plündern, konnte er Wut und Trauer nicht länger beherrschen und überließ seinen Körper der verlockenden dunklen Macht.\nDie Feinde kamen nicht mehr dazu, ihre Formation neu zu ordnen, und fielen alle durch seine Hand, doch nach der Vergeltung verspürte der Junge nicht die geringste Befreiung.\n\nEin pechschwarzer Schatten besetzte seinen Körper und befleckte seine Seele, und in jenen trüben Tagen beging er viele Fehler.\n\n— Töten, Zerstören und alles tun, was seinen Eiden widersprach ... bis ein Sonnenstrahl ihn aus dem grenzenlosen Nichts erweckte.\n\nVielleicht ist es noch nicht zu spät, um zu bereuen.\nEr hat noch immer die Gelegenheit, erneut Lanze und Schild zu ergreifen und für den Schutz der Tugenden zu kämpfen."
   },
   CollectionHall_149759_LockTip = {
     Text = "Freischaltbar nach Erweckung von „Eidbruch·Ogier“"
@@ -2944,6 +2983,314 @@ Die Toten starben einfach.]]
   CollectionHall_149928_Title = {
     Text = "Eine verschneite Nacht"
   },
+  CollectionHall_150428_Desc = {
+    Text = "Vivian gehörte nicht zu diesen Leuten, und das wusste sie schon seit ihrer Kindheit. Ihre Gedanken liefen zu langsam, und sie machten sich über viel zu viele Dinge Sorgen. Das ganze verworrene Geflecht aus Verwandtschaften und wer diese Woche wem nicht mehr spricht, hätte sie wahrscheinlich problemlos durchschaut, aber das waren die unwichtigsten, UNWICHTIGSTEN Dinge der Welt.\n\nAb und zu stieg ihr ein seltsamer Gedanke durch den Kopf. Die Welt war ein riesiger Kessel, und alles andere waren Zutaten für einen Trank. Destilliert man sie, erhielt man Ehre. Gefriert man sie, erhielt man Geschichte. Rührt man kräftig um, erhielt man Liebe. Und ganz am Ende, nach sehr langer Zeit, war das, was man gebraut hatte, eine Ewigkeit der Bitterkeit.\n\nWarum sonst sollte alles Angenehme schlecht für einen sein und jede lohnenswerte Belohnung mehr Leid verlangen, als sich jemand vorstellen kann?\n\nDas einzig süße, verlässliche Ding auf der Welt war der Schlaf, der einfachste Mindestlohn, den ein lebendes Wesen verdienen konnte.\n\nAls sie also vom uralten heiligen Tempel Aequidans auserwählt wurde, war sie nicht im Geringsten überrascht.\n\nSie mochte den Umgang mit Menschen so sehr nicht, dass man natürlich von ihr erwartete, die Macht des Sehers zu nutzen, um Elend zu brauen.\n\nElixier oder Gift. Wähl eine Seite. Danach darfst du einmal in deinem Leben die andere wählen.\n\n„Es ist ein Angebot, das man nur einmal im Leben bekommt, weißt du.“\n\nDer Seher kicherte gurgelnd aus dem Schatten.\n\nSie wählte das Elixier.\n\nDer Seher, nun gezwungen, Seine Macht mit ihr zu teilen, sprang ihr in die Arme und krächzte vor Wut.\n\n„Du hast mich reingelegt! Du falsches kleines Miststück! Mit dieser düsteren Ader, die du so gut versteckst, hättest du ohne zu zögern Gift wählen sollen! Du solltest dein ganzes Leben damit verbringen, immer weiter auf verbotenen Pfaden zu wandeln, eine Hexe zu werden, deren Name die Leute in die Flucht schlägt, dann auf den einen Menschen zu stoßen, der deine Seele erlösen könnte, tief berührt zu werden und schließlich deine einmalige Chance zu nutzen, ein Elixier zu brauen und sie zu retten.“\n\n„Und dann hätte ich dir gesagt, die Chance sei nur vorgetäuscht, und ihr wärt beide in Verzweiflung gestorben. So sollte es laufen!“\n\n„Egal, welche Seite ich gewählt hätte, ich hätte immer nur Gift brauen können?“\n\n„Natürlich nicht. Dies ist ein echter Vertrag. Nicht einmal ich kann ihn brechen.“\n\n„Dann... heißt das, dass ich auch keine einzige Chance habe, Gift zu brauen?“\n\nDer Seher schwieg. Nun, die Chance war trotzdem da. Wenn jemand, der sein ganzes Leben lang Elixiere gebraut hatte, endlich beschloss, einen einzigen Tropfen Bitterkeit zu destillieren...\n\nAh, es würde ganz sicher ein prächtiges Gift werden."
+  },
+  CollectionHall_150428_Title = {
+    Text = "Das Rätsel der Seherin"
+  },
+  CollectionHall_150831_Desc = {
+    Text = "<Title:Einführung>\nNaraka – ein Name, der vom Sanskrit-Wort für „Hölle“ abgeleitet ist.\nRuhig, verlässlich und mit außergewöhnlicher Ausdauer gesegnet, war er einst ein zutiefst vertrauenswürdiger Sherpa-Führer.\nDurch seine Schritte erklomm ein gewisser Proxy den absoluten Gipfel der menschlichen Welt und vollbrachte damit eine legendäre Leistung, die weit jenseits der Reichweite gewöhnlicher Sterblicher liegt.\nVerglichen mit den chaotischen Dämonen oder den Göttern der hohen Himmel ist seine Herkunft bescheiden, seine Existenz winzig und seine Schwäche vernachlässigbar. Daher hat niemand jemals seinen tiefsten Wunsch gehört – nicht einmal in einer Welt, in der es keine Dämonen gibt."
+  },
+  CollectionHall_150831_LockTip = {
+    Text = "Abgeschlossen: Bogen 2, Kap. 6 „Wenn der Berg speist\""
+  },
+  CollectionHall_150831_Title = {Text = "Naraka"},
+  CollectionHall_150832_Desc = {
+    Text = "<Title:Einführung>\nEine gewöhnliche Archäologin, die einst unzählige gefährliche Gipfel an der Seite ihres bergsteigerischen Ehemannes erklomm. Sanft und rücksichtsvoll, war ihre Wärme wie eine Tasse heißer Schokolade in einer Winternacht, die die Herzen und Hände unzähliger erschöpfter Reisender tröstete.\nNachdem ihr Mann während seines Versuchs, den Mount Everest zu besteigen, verschwunden war, ertrug sie unzählige leere Tage und Nächte, verloren in einem Schleier der Trauer. Doch letztendlich fand sie die Entschlossenheit, eine letzte Reise anzutreten, um die sterblichen Überreste ihres Geliebten zu bergen.\nSie versteht Geschichte, sie versteht Mut, sie versteht Liebe, und sie versteht die Weisheit, zu wissen, wann man innehalten sollte. Das letzte Ziel ihres Lebens ist eine Entscheidung, die sie für sich selbst trifft.\nDarin hat sie die Götter übertroffen."
+  },
+  CollectionHall_150832_LockTip = {
+    Text = "Abgeschlossen: Bogen 2, Kap. 6 „Wenn der Berg speist\""
+  },
+  CollectionHall_150832_Title = {Text = "Evelyn"},
+  CollectionHall_151261_Desc = {
+    Text = "O du, der du im Dunkeln schläfst, erhöre meinen Ruf.\nDie Welt, die du einst kanntest, wird von einer Finsternis namens Vergessenheit belagert. Stilles Chaos verschlingt jede Spur deiner Existenz.\nVon der fernen Vergangenheit, ehe das Land geboren wurde, bis zu eben diesem Moment –\nin den mehr als drei Jahrhunderten seit der Großen Flut hat die schwarze Flut alles erreicht und nichts verschont.\nSie umspült deine Seele und hinterlässt leuchtende Tropfen aus Silberkern.\nSie sind das Licht, das den Weg weist.\nWir beten für dein Erwachen, für dein Band mit jenen, die den Weg weisen.\nWir beten, dass der Glanz deiner Seele zum Fundament der Zivilisation werden möge – ein Fundament, das über die Dunkelheit hinaus bis in die Unsterblichkeit fortbesteht.\nMöge der Silberne Schlüssel uns leiten."
+  },
+  CollectionHall_151261_Title = {
+    Text = "Dunkler als Dunkelheit"
+  },
+  CollectionHall_151907_LockTip = {
+    Text = "Event abschließen: „Und dann gab's keines mehr: Krimiabend“"
+  },
+  CollectionHall_151907_Title = {Text = "Krimiabend"},
+  CollectionHall_151959_LockTip = {
+    Text = "Beliebige Phase in Bewusstseinsdrift: Das Pentameron abgeschlossen"
+  },
+  CollectionHall_151959_Title = {
+    Text = "Verirrtes Schaf"
+  },
+  CollectionHall_152145_Desc = {
+    Text = "Kaninchen sind wilde Kreaturen. Hinter ihrer niedlichen Erscheinung verbirgt sich ein ungestümes Temperament.\nLeider wird sich dessen kaum jemand bewusst, bevor man ihnen aus nächster Nähe begegnet."
+  },
+  CollectionHall_152145_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ auf dem Schwierigkeitsgrad „Schwierig“ ab"
+  },
+  CollectionHall_152145_Title = {
+    Text = "Kaninchenbau"
+  },
+  CollectionHall_152146_Desc = {
+    Text = "Pst. Schreck es nicht auf.\nDiese schmale, flüchtige Spanne der Zeit ist das Einzige, woran wir uns in dieser langen Nacht festhalten können."
+  },
+  CollectionHall_152146_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152146_Title = {
+    Text = "Nächtliches Gespräch"
+  },
+  CollectionHall_152147_Desc = {
+    Text = "Das Universum währt weit mehr als tausend oder zehntausend Jahre, der Verlassene Stern erstreckt sich über weit mehr als tausende und abertausende Meilen.\nZwei Gestalten ihrer selbst aus zwei Welten singen einander über die mondgleiche Wasserfläche hinweg aus der Ferne zu."
+  },
+  CollectionHall_152147_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152147_Title = {
+    Text = "Kosmisches Duett"
+  },
+  CollectionHall_152148_Desc = {
+    Text = "Vertrauen ist ein Fluch. Man weiß nie, ob die ausgestreckte Hand von einem freundlichen Händedruck oder einer wachsamen Klinge empfangen wird."
+  },
+  CollectionHall_152148_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152148_Title = {
+    Text = "Fluch des Vertrauens"
+  },
+  CollectionHall_152149_Desc = {
+    Text = "Ein Messer in der Hand schenkt dir die Fähigkeit, Freiheit zu erlangen;\nHonig auf den Lippen ist dein Mittel, um allein zu überleben.\nEgal, in welcher Phase des Lebens du dich befindest: Vergiss niemals die Ermahnung der „Vorgänger\"."
+  },
+  CollectionHall_152149_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ auf dem Schwierigkeitsgrad „Schwierig“ ab"
+  },
+  CollectionHall_152149_Title = {
+    Text = "Klinge und Honig"
+  },
+  CollectionHall_152150_Desc = {
+    Text = "Vollkommenes Glück auf Erden liegt niemals auf den Gipfeln tausender Berge, sondern hinter einem kleinen Fenster, in der trauten Eintracht der Familie."
+  },
+  CollectionHall_152150_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152150_Title = {
+    Text = "Irdische Vollendung"
+  },
+  CollectionHall_152151_Desc = {
+    Text = "Gebetsfahnen flattern im Schneesturm. Begleitet von feinen Rauchfäden brennender Maulbeerzweige steigen die Wünsche der Reisenden zum Gipfel des Schneeberges empor.\nMöge die Göttin des Schneeberges allen Frevlern vergeben."
+  },
+  CollectionHall_152151_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152151_Title = {
+    Text = "Wehende Gebetsfahnen"
+  },
+  CollectionHall_152152_Desc = {
+    Text = "Ihr, die ihr in Erbsünde geboren seid, überquert jenen Fluss nicht.\nFolgt man den Spuren zurück, stromaufwärts gegen die Strömung, so wurden wir alle in demselben sündenlosen Paradies geboren."
+  },
+  CollectionHall_152152_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152152_Title = {
+    Text = "Feder der Unschuld"
+  },
+  CollectionHall_152153_Desc = {
+    Text = "Komm, einsamer Reisender.\nAuf dem Gipfel der tausend schneebedeckten Berge weilt eine Göttin, die alle Wünsche erfüllen kann und mit ihrer Güte die Unruhe und Sehnsucht aller Besucher tröstet.\nZögere nicht, stiller Reisender.\nWenn ein großer Traum letztlich verwehen muss, dann lasst uns gemeinsam zu jenem Silberregen werden, der die Welt tränkt."
+  },
+  CollectionHall_152153_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152153_Title = {
+    Text = "Krone der schneebedeckten Gipfel"
+  },
+  CollectionHall_152154_Desc = {
+    Text = "Welcher Unterschied besteht schon zwischen einer Lüge und einer anderen? Der kleine Wurm kann es nicht unterscheiden.\nSchließlich hat ihr in jenem eiskalten Zuhause, wo das Feuer im Kamin stets vom tropfenden Wasser der Decke gelöscht wurde, nie jemand die unausgesprochenen Regeln der Sprache beigebracht."
+  },
+  CollectionHall_152154_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152154_Title = {
+    Text = "Ungeschriebene Regeln"
+  },
+  CollectionHall_152155_Desc = {
+    Text = "Die kleine Fee hüpfte in den Mittelpunkt aller Blicke: Wer sich all seine Wünsche erfüllen will, folgt einfach der Fee!"
+  },
+  CollectionHall_152155_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152155_Title = {
+    Text = "Feenmanifest"
+  },
+  CollectionHall_152156_Desc = {
+    Text = "Ein plötzlicher Schneesturm kündet von der Ablehnung des Berges.\nWenn der Berg sein Innerstes offenbart, habe Ehrfurcht vor der Natur; andernfalls wird sie ihre Macht demonstrieren."
+  },
+  CollectionHall_152156_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152156_Title = {
+    Text = "Die Zurückweisung des Berges"
+  },
+  CollectionHall_152157_Desc = {
+    Text = "Plätschern — Plätschern —\nWas für ein wohlklingender Laut!\nSo prasselt es plätschernd hinab in die pechschwarzen Tiefen der Erde und mitten in die Herzen aller Menschen."
+  },
+  CollectionHall_152157_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152157_Title = {Text = "Goldregen"},
+  CollectionHall_152158_Desc = {
+    Text = "Die Neumondsichel steht hoch am Himmel, die vorherbestimmte Stunde bricht bald an.\nSchneide Seine Hülle auf und lass Herz und Lunge zur Flut werden, die diese wankende Welt ertränkt."
+  },
+  CollectionHall_152158_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ auf dem Schwierigkeitsgrad „Schwierig“ ab"
+  },
+  CollectionHall_152158_Title = {
+    Text = "Hochstehende Mondsichel"
+  },
+  CollectionHall_152159_Desc = {
+    Text = "Sind die Worte der Verführerin wahr oder falsch? Es ist besser, dem nicht nachzugehen.\nWenn du darauf beharrst, es ergründen zu wollen, tappst du geradewegs in ihre Falle."
+  },
+  CollectionHall_152159_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152159_Title = {
+    Text = "Wenn Schein zu Sein wird"
+  },
+  CollectionHall_152160_Desc = {
+    Text = "Wenn Lügen zerbrechen und verwehen, wenn Träume sich in Rauch auflösen …\nDann ist die herabrieselnde Asche der einzige Beweis dafür, dass wir jemals existiert haben."
+  },
+  CollectionHall_152160_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ auf dem Schwierigkeitsgrad „Schwierig“ ab"
+  },
+  CollectionHall_152160_Title = {
+    Text = "Glut der Lügen"
+  },
+  CollectionHall_152161_Desc = {
+    Text = "Warum nur sehnen sich die Menschen nach solch vergeblichem Aufstieg? Was auf jenen kahlen, leeren Gipfeln lockt die Kletterer scharenweise in die Höhe?\nVielleicht wird sich dies erst in dem Moment enthüllen, in dem man den Gipfel betritt."
+  },
+  CollectionHall_152161_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152161_Title = {
+    Text = "Gipfelsturm"
+  },
+  CollectionHall_152162_Desc = {
+    Text = "Siebenfache Anbetung, dreifacher Schwur.\nVon diesem Tag an gehört deine Seele dem Berg, dein Herzschlag schlägt im selben Takt wie der Berg.\nNichts darf dir mehr selbst gehören.\nNicht einmal ein einziger Gedanke."
+  },
+  CollectionHall_152162_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ auf dem Schwierigkeitsgrad „Schwierig“ ab"
+  },
+  CollectionHall_152162_Title = {
+    Text = "Siebenfacher Ritus"
+  },
+  CollectionHall_152163_Desc = {
+    Text = "O Wind, bring mir nicht den Ruf der Geliebten. Er ist eine unwiderstehliche Verlockung, ein unbezähmbares Streben, eine Falle, der man nicht entfliehen kann.\nO Wind, trag die Stimme der Geliebten nicht fort. Lass sie erneut an mein Ohr dringen, sei es auch nur für eine Sekunde, sei es nur ein Wimpernschlag. Ich will hier für immer verweilen."
+  },
+  CollectionHall_152163_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
+  },
+  CollectionHall_152163_Title = {
+    Text = "Umschmeichelnder Wind"
+  },
+  CollectionHall_152164_Desc = {
+    Text = "Nummer I-1021, eine Zahl, die den Toten gehört.\nIn der Misaq-Bibliothek schwinden in alten Aufzeichnungen still und leise Namen dahin, während eine neue Seite der Geschichte aufgeschlagen und mit dem Federkiel Notizen niedergeschrieben werden."
+  },
+  CollectionHall_152164_LockTip = {
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ auf dem Schwierigkeitsgrad „Schwierig“ ab"
+  },
+  CollectionHall_152164_Title = {
+    Text = "Nummer I–1021"
+  },
+  CollectionHall_152782_LockTip = {
+    Text = "Abschluss eines beliebigen Levels der zeitbegrenzten Aktion „Vorübergehender Text\""
+  },
+  CollectionHall_152782_Title = {
+    Text = "Temporärer Text"
+  },
+  CollectionHall_152977_Desc = {
+    Text = "Regen und Nacht hatten sich um die Stadt Lentini gelegt. Ein völlig gewöhnlicher Detektiv von der untersten Sprosse der Leiter klopfte an die Tür dieses Zimmers. Er war losgeschickt worden, um einen Verdächtigen zu verhören, doch im nächsten Augenblick saß er schon am Tisch.\n\nDie trübe gelbe Lampe warf den Schatten eines Insekts an die Wand, dessen Fühler zitterten.\n\n„Weißt du, Arzt, ich wollte diesen Auftrag nicht einmal annehmen ... aber ich bin trotzdem gekommen. Für mich selbst, nicht für irgendjemanden sonst, verdammt sollen sie alle sein ... Ja, genau das muss es sein!“\n\nGlitzernder Staub rieselte durch den Lampenschein herab wie Krümel einer Seele oder wie Krümel eines Kekses, der in viel zu viel Zucker getunkt worden war.\n\n„Mein Boss hat mir gesagt, dieser Auftrag wäre einfach – dieses Schwein! Das sagt er immer. Als er das letztes Mal gesagt hat, ist mein Partner gestorben. Davor hat er gesagt, und ich habe mir zwei Rippen gebrochen!“\n\nDer Schmetterling flatterte auf und ab, tanzte, denn er sehnte sich danach, zu gestehen, loszulassen, frei zu sein.\n\n„Ha! Ich habe so viele Verdächtige verhört, die schworen, sie hätten ihre Gründe. Sie haben sich bei mir beschwert, mich angeschrien, mich angefleht, sie zu verstehen, aber wer versteht mein Leid? Arzt, ich weiß, dass du Wunder wirken kannst. Bitte, hör mir nur noch ein wenig länger zu ...“\n\n<Italic:Knack.> Gerade als der Schmetterling den höchsten Punkt seines Fluges erreichte, durchbohrte eine unsichtbare Klinge seine Flügel und machte ihn unsterblich, eingefroren in seinem schönsten Augenblick. Unter dem Titel <Italic:Das Leid eines gewissen Mannes> war es ein seltenes Kunstwerk, das sich kein Sammler entgehen lassen würde.\n\nClementine lächelte nur und hörte zu. Der Patient redete immer noch und machte keine Anstalten aufzuhören. Er ahnte nicht, dass jeder Gedanke, der tief in seinem Herzen vergraben lag, zusammen mit einigen, die er nie wirklich gehabt hatte, bis auf den letzten Tropfen aus ihm herausgepresst wurde.\n\nEbenso wenig wusste er, dass sein verzerrtes Gesicht und sein schreckliches Heulen genau in diesem Moment eingefroren wurden, damit die Person ihm gegenüber sie immer wieder bewundern und auskosten konnte.\n\n...\n\n„Was für eine entzückende Sitzung. Falls jemand aus deinem Kollegenkreis ähnliche Sorgen hat, schick ihn ruhig zu mir.“\n\nAn diesem Tag bekam Clementines psychologische Praxis ein neues und ganz besonderes Schmetterlingsexemplar. Es sollte nicht das letzte sein. In dem liebevoll angefertigten Schaukasten war noch reichlich Platz, genug für weitere, und weitere, und weitere ...\n\nDie Jägerin saß am Tisch, die Augen halb geschlossen und zufrieden. Sie hatte vor, diesen besonderen Schmerz noch eine ganze Weile auszukosten. Sie musste niemanden je in eine Falle locken. Die Menschen brachten ihr ihre honigsüßen Gefühle stets persönlich dar und vergaßen oft, warum sie überhaupt gekommen waren.\n\nDer Regen fiel weiter und übertönte eine Vielzahl von Geräuschen, die nicht hätten zu hören sein sollen. Doch das helle Knacken eines Insekts, das aus seinem Kokon schlüpfte, und das Summen, das das Chaos herbeirief, erklangen stets pünktlich und woben sich hoch über der Stadt zu einer Symphonie, die nur ihr und ihresgleichen gehörte. Jedes Exemplar war ein Lied über das Leid."
+  },
+  CollectionHall_152977_Title = {
+    Text = "Imagos Klinik"
+  },
+  CollectionHall_153697_Desc = {
+    Text = "Sieh nur – der Ritter schreitet durch die Flammen.\nEr wird dich aus dem Abgrund retten; er wird dich an jenes ferne Ufer führen, wo die brennende Sonne niemals untergeht.\nMeine Prinzessin."
+  },
+  CollectionHall_153697_LockTip = {
+    Text = "Schließe die Bewusstseinsdrift „Das Pentameron“ ab"
+  },
+  CollectionHall_153697_Title = {
+    Text = "Aus den Flammen"
+  },
+  CollectionHall_153698_Desc = {
+    Text = "Lass uns gemeinsam den Heiligen Gral suchen. Lass uns gemeinsam die Apfelinsel suchen.\nWohin wir auch gehen, der Ritter wird seine Prinzessin immer beschützen, nicht wahr?"
+  },
+  CollectionHall_153698_LockTip = {
+    Text = "Schließe die Bewusstseinsdrift „Das Pentameron“ ab"
+  },
+  CollectionHall_153698_Title = {
+    Text = "Das Versprechen der Apfelinsel"
+  },
+  CollectionHall_153699_Desc = {
+    Text = "Der erste Sonnenstrahl. Ein zarter neuer Trieb. Tau auf den Zweigen. Die Hexenprinzessin legt ihr Schwert – einen verdorrten Ast – auf seine Schulter und erhebt ein noch unvollendetes Leben zum Ritter. An diesem Tag schwört er seinen Eid dem Morgengrauen."
+  },
+  CollectionHall_153699_LockTip = {
+    Text = "Schließe die Bewusstseinsdrift „Das Pentameron“ ab"
+  },
+  CollectionHall_153699_Title = {
+    Text = "Schwur an die Morgendämmerung"
+  },
+  CollectionHall_153700_Desc = {
+    Text = "Alles Vergangene ist mit dem gestrigen Tag gestorben. Die Prinzessin, die er einst zu beschützen schwor, ist aus dieser Welt verblasst. Welchen Sinn hat es noch, ein Ritter zu sein? Es sei denn – eine andere Prinzessin fällt vom Himmel... aus den Flammen."
+  },
+  CollectionHall_153700_LockTip = {
+    Text = "Schließe die Bewusstseinsdrift „Das Pentameron“ ab"
+  },
+  CollectionHall_153700_Title = {
+    Text = "Alter Schwur"
+  },
+  CollectionHall_153701_Desc = {
+    Text = "Hier schwört er seinen Eid, und hier legt er sein Gelübde ab –\nEr soll über das Ende hinaus reisen und in alle Ewigkeit wachen. Auf einer neuen Apfelinsel, dort, wo die Sonne aufgeht."
+  },
+  CollectionHall_153701_LockTip = {
+    Text = "Schließe die Bewusstseinsdrift „Das Pentameron“ ab"
+  },
+  CollectionHall_153701_Title = {
+    Text = "Wo die Sonne aufgeht"
+  },
+  CollectionHall_153702_Desc = {
+    Text = "Flutwasser bricht den Damm und ertränkt die verborgene Insel des ewigen Friedens. Doch verfalle nicht in Verzweiflung. Denn nichts kann den Entschluss der Feen fortspülen, dem kommenden Morgen entgegenzuschreiten."
+  },
+  CollectionHall_153702_LockTip = {
+    Text = "Schließe die Bewusstseinsdrift „Das Pentameron“: Schwierig ab"
+  },
+  CollectionHall_153702_Title = {
+    Text = "Dem Morgen entgegen"
+  },
+  CollectionHall_153910_Desc = {
+    Text = "Temporärer Text"
+  },
+  CollectionHall_153910_Title = {
+    Text = "Temporärer Text"
+  },
+  CollectionHall_153911_LockTip = {
+    Text = "Abschluss eines beliebigen Levels der zeitbegrenzten Aktion „Vorübergehender Text\""
+  },
+  CollectionHall_153911_Title = {
+    Text = "Temporärer Text"
+  },
+  CollectionHall_153967_Title = {
+    Text = "Die Tagebücher einer Prinzessin"
+  },
+  CollectionHall_153970_Desc = {
+    Text = "<Title:Einführung>\nVivian war die älteste Tochter des Großherzogs von Aequidan, aufgewachsen unter der hingebungsvollen Zuneigung des gesamten Hofes.\nAls verfluchte Hexe gebrandmarkt und in den Tempel verbannt, aus dem niemand zurückkehrt, wurde Vivian dazu verurteilt, dort als leitende Priesterin zu dienen. Anstatt in Vergessenheit zu geraten, lernte sie beim Seher die Kunst des Trankbrauens.\nSie studiert die Regeln von Brettspielen und vertieft sich in Trankrezepte, lässt die Tage verstreichen, während dunkle Strömungen unter der Oberfläche wirbeln.\nVivian achtet nicht auf die subtilen Veränderungen um sie herum. Sie stand ihrer Familie schon von Anfang an nie nahe. Solange alle irgendwo in dieser Welt noch existieren, lebendig und in Sicherheit, scheint es keinen Grund zu geben, etwas zu ändern.\nSolange sie alle irgendwo auf dieser Welt noch lebendig und in Sicherheit sind.\nAber angenommen, nur angenommen, jene warme, orangefarben getönte Erinnerung würde eines Tages von gierigen Banditen, unbarmherziger Seuche oder den eisernen Stiefeln einer grausamen Armee zerschlagen...\nDann würde sie nichts dagegen haben, alles aufzugeben, was sie besitzt, im Austausch gegen eine ewige schwarze Flut, die Gut und Böse gleichermaßen ertränkt."
+  },
+  CollectionHall_153970_LockTip = {
+    Text = "Erwecke „Vivian“"
+  },
+  CollectionHall_153970_Title = {Text = "Vivian"},
+  CollectionHall_154226_LockTip = {
+    Text = "Schließe eine beliebige Etappe in Bewusstseinsdrift ab: „Die Tagebücher einer Prinzessin“"
+  },
+  CollectionHall_154226_Title = {
+    Text = "Essex-Korrespondenz"
+  },
   CollectionHall_48609_LockTip = {
     Text = "Kann in Kapitel 1-8 freigeschaltet werden"
   },
@@ -2951,11 +3298,11 @@ Die Toten starben einfach.]]
     Text = "Rostiger Schlüssel"
   },
   CollectionHall_48611_Desc = {
-    Text = "<Title:Dimension der Materie>\nDie Dimension, in der Materie existiert, die \"reale Welt\" des menschlichen Alltags.\nIn der Materie-Dimension ist der Raum dreidimensional, die Zeit linear, Materie ist greifbar, während Emotionen und Geist abstrakt und unsichtbar sind.\nAlles scheint so natürlich, als ob unbegreifliche Dinge nie existiert hätten.\n\n<Title:Geist-Dimension>\nDie Dimension, in der der Geist verweilt, auch als \"Traum-Dimension\" bezeichnet.\nIn der Geist-Dimension können Emotionen, Erinnerungen und Obsessionen distincte Wesenheiten bilden.\nNeben den Geistern von Individuen aus der Materie-Dimension wohnen hier auch verschiedene Wesenheiten der Geist-Dimension. Diese Wesen sind mit bloßem Auge schwer zu beobachten und können nur mit speziellen Instrumenten oder durch die Erkundung von Bereichen erkannt werden."
+    Text = "<Title:Materielle Dimension>\nDie Dimension, in der materielle Existenz stattfindet, die „Realitätswelt\", in der das tägliche Leben der Menschen stattfindet.\nIn der materiellen Dimension präsentiert sich der Raum dreidimensional, die Zeit ist linear, Materie ist greifbar, und Emotionen sowie Geist sind abstrakt und unsichtbar.\nAlles scheint so natürlich, als würden die unverständlichen Dinge nie existiert haben.\n\n<Title:Geistdimension>\nDie Dimension, in der der Geist existiert, auch bekannt als „Traumdimension\".\nIn der Geistdimension können Emotionen, Erinnerungen, Obsessionen usw. verschiedene Individuen formen.\nNeben dem Geist der Individuen in der materiellen Dimension beherbergt dieser Ort auch verschiedene Lebewesen der Geistdimension. Diese Lebewesen sind schwer mit bloßem Auge zu beobachten und können nur mit speziellen Instrumenten wahrgenommen oder in den Bereichen erhascht werden"
   },
   CollectionHall_48611_Title = {Text = "Dimension"},
   CollectionHall_48612_Desc = {
-    Text = "<Title:Definition and Features>\nEin Phänomen, bei dem eine Substanz eine spezielle Auflösung durchläuft.\nDie meisten Menschen, mit Ausnahme einiger weniger Individuen, können das D-Phänomen mit bloßem Auge nicht beobachten.\nMit dem Fortschreiten der Auflösung wird die Existenz der Betroffenen ausgelöscht, einschließlich Lebensspuren, schriftlichen Aufzeichnungen und verwandten Erinnerungen.\nSie werden von der Welt vergessen.\n\n<Title:Dissemination>\nDer Übertragungsweg ist unbekannt.\nDas Erscheinen und Verschwinden der Auflösung scheint zufällig und unvorhersehbar zu sein. Sie kann nur durch spezifische Methoden wie spezielle Rituale oder Relikte verbreitet werden.\n\n<Title:Intervention>\nNur Silber und ihre Produkte können intervenieren und Heilung bieten.\nDie meisten sind sehr anfällig für Auflösung und können mit Silberprodukten interveniert werden, bevor eine vollständige Zersetzung eintritt.\nEinige Individuen zeigen Widerstand, erleiden jedoch irreversible psychische Schäden, die selbst mit Silberprodukten nicht wiederhergestellt werden können. Effektive Interventionsmethoden sind bisher unentdeckt."
+    Text = "<Title:Definition und Merkmale>\nEin Phänomen, bei dem eine Substanz eine besondere Auflösung erfährt.\nDie meisten Menschen, mit Ausnahme weniger Individuen, können das D-Phänomen nicht mit bloßem Auge wahrnehmen.\nMit fortschreitender Auflösung wird die Existenz der Betroffenen ausgelöscht, einschließlich ihrer Lebensspuren, schriftlichen Aufzeichnungen und zugehörigen Erinnerungen.\nSie werden von der Welt vergessen werden.\n\n<Title:Übertragung>\nDer Übertragungsweg ist unbekannt.\nDas Auftreten und Verschwinden der Auflösung scheint zufällig und unvorhersehbar zu sein. Sie kann sich nur durch bestimmte Methoden wie spezielle Rituale oder Relikte verbreiten.\n\n<Title:Intervention>\nNur Silberkern und seine Produkte können intervenieren und Heilung bringen.\nDie meisten betroffenen Personen sind äußerst anfällig für die Auflösung; vor ihrem vollständigen Zerfall kann mit Silberkern-Produkten interveniert werden.\nEinige wenige Personen zeigen Resistenz, erleiden jedoch irreversible geistige Schäden, die selbst mit Silberkern-Produkten nicht behoben werden können. Wirksame Interventionsmethoden für diese Fälle sind bislang unentdeckt geblieben."
   },
   CollectionHall_48612_Title = {Text = "Auflösung"},
   CollectionHall_48614_Title = {Text = "Tür"},
@@ -2963,19 +3310,21 @@ Die Toten starben einfach.]]
     Text = "<Title:Gründungsdatum>\nN.F.187; ihre Vorgängerin, die Misa-Akademie, wurde im Jahr N.F.90 gegründet.\n\n<Title:Gründer>\nWard Phillips, Khlarcus, Tawil.\n\n<Title:Überblick>\nEine spezialisierte Universität, die sich der Bekämpfung der Auflösung widmet. \nSie ist eine unabhängige Einrichtung, die keiner nationalen Regierung untersteht und es ablehnt, sich an politischen Machtkämpfen zu beteiligen oder einer Fraktion anzugehören. \nIhr gesamtes Lehrpersonal, die Studierenden und Mitarbeiter umfassen knapp über tausend Personen. Sie bietet Standardkurse in Wirtschaft, Geisteswissenschaften und Naturwissenschaften an, ergänzt durch Spezialkurse für Ermittler, Schutzherren und Erwecker. \nDer Hauptcampus befindet sich im Königreich Leo. Sie entsendet Forschungsteams zusammen mit Ermittlern und Schutzherren, um weltweit A-Phänomene zu untersuchen. \nSie ist eine einzigartige Institution, die Theorie und Praxis gleichermaßen schätzt und strenge Konsequenzen für das Nichtbestehen von Kursen verhängt."
   },
   CollectionHall_48616_LockTip = {
-    Text = "Wird nach dem Abschluss des Prologs freigeschaltet"
+    Text = "Freischaltung nach Abschluss des Prologs"
   },
   CollectionHall_48616_Title = {
     Text = "Mythag Universität"
   },
   CollectionHall_48618_Title = {Text = "Prolog"},
   CollectionHall_48619_Desc = {
-    Text = "<Title:Gründungsdatum>\nA.F.186\n\n<Title:Gründer>\nUnterzeichnende Länder des \"Mythia-Abkommens\"\n\n<Title:Übersicht>\nEine globale Organisation, bestehend aus gewöhnlichen Menschen.\nGegründet mit Mitteln verschiedener Nationalregierungen, operiert sie unabhängig und fungiert als offizieller Manager und Ersthelfer für D-Phänomene.\nDie meisten Mitglieder sind gewöhnliche Individuen ohne mystischen Hintergrund oder übernatürliche Fähigkeiten, mit der primären Mission und dem alleinigen Ziel, die Auflösung zu bekämpfen.\nZahlreiche Büros wurden in verschiedenen Ländern eingerichtet, von denen jedes für unterschiedliche Regionen verantwortlich ist.\nErnste und strenge Eindrücke hinterlässt die Organisation bei den meisten, mit ihren übermäßig gebleichten weißen Uniformen, die ebenso steif sind wie ihre Haltung."
+    Text = "<Title:Gründungsdatum>\nA. F. 186\n\n<Title:Gründer>\nUnterzeichner des „Mysdigia-Abkommens \"\n\n<Title:Übersicht>\nEine globale Organisation, bestehend aus gewöhnlichen Menschen.\nFinanziert von den Regierungen verschiedener Länder, unabhängig von der Regierung, ist sie der offizielle Verwalter und erste Antwortgeber auf das D-Phänomen.\nDie Mitglieder sind überwiegend gewöhnliche Menschen ohne mystische Hintergründe oder übernatürliche Fähigkeiten, deren oberstes und einziges Ziel der Kampf gegen die Auflösung ist.\nSie haben mehrere Büros in verschiedenen Ländern, die jeweils für unterschiedliche Regionen zuständig sind.\nSeriosität und Strenge sind der erste Eindruck, den jeder von ihr hat, und die übermäßig gewaschenen weißen Uniformen sind so straff wie ihre Rücken"
   },
   CollectionHall_48619_LockTip = {
-    Text = "Unlock nach Abschluss von Ermittlung Operation Kapitel 2 \"Im Namen der Wachs-Skulptur\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 2 „Im Namen der Wachsskulptur\""
   },
-  CollectionHall_48619_Title = {Text = "Mtc"},
+  CollectionHall_48619_Title = {
+    Text = "Mystia-Vertragsausschuss"
+  },
   CollectionHall_48622_LockTip = {
     Text = "Kann in Kapitel 1-2 freigeschaltet werden"
   },
@@ -2986,23 +3335,23 @@ Die Toten starben einfach.]]
     Text = "Mythag Universität"
   },
   CollectionHall_48624_LockTip = {
-    Text = "Wird nach dem Abschluss des Prologs freigeschaltet"
+    Text = "Freischaltung nach Abschluss des Prologs"
   },
   CollectionHall_48624_Title = {Text = "Silberkern"},
   CollectionHall_48625_LockTip = {
-    Text = "Nach dem Abschluss des Wanderns \"Einen Schritt entfernt: Träne des Regens\" freigeschaltet"
+    Text = "Durchspielen des Wanderns „Ein Schritt davon entfernt: Tränen des Regens\" freischalten"
   },
   CollectionHall_48625_Title = {
-    Text = "Lebens verweilender Schatten"
+    Text = "Schatten des Lebens"
   },
   CollectionHall_48628_Desc = {
-    Text = "Awoo, awoo!\nDer einsame Wolf, der eine Maske trägt, stößt ein Gebrüll aus und stürzt vorwärts."
+    Text = "Maschinen sind absolut rein"
   },
   CollectionHall_48628_Title = {
     Text = "Steppenwolf"
   },
   CollectionHall_48629_Desc = {
-    Text = "Jeder wird den flauschigen weißen Hasen lieben, einschließlich der lieben Alice."
+    Text = "Jeder mag weiße Plüschhasen"
   },
   CollectionHall_48629_Title = {
     Text = "Fluchkaninchen"
@@ -3026,17 +3375,17 @@ Die Toten starben einfach.]]
     Text = "<WhiteQuality:Gelbe Schnecke>"
   },
   CollectionHall_48635_Desc = {
-    Text = "<Title:Profile>\nInterimsdekan von Mythag.\nAusgebildet unter Crowley McKinnon, einem direkten Junior von Herbert.\nEiner der Zeugen von Herberts Mord an ihrem Mentor, hat sie seit dem Tod des Mentors die Geschäfte der Akademie geleitet.\nEine absolute Effizienzwahnsinnige, sie ist nie zu spät und hält ihr Haar kurz, um Zeit beim Frisieren zu sparen.\nKam aus ihrem kriegszerrissenen Heimatland Elche nach Leo geflohen.\nIhr rechter Zeigefinger kann sich nicht richtig biegen, angeblich aufgrund brutaler Behandlung in einem Konzentrationslager."
+    Text = "<Title:Einführung>\nDer stellvertretende Direktor von Misage.\nEine Schülerin von Crowley MacKinnon und direkte Juniorin von Herbert.\nEine der Zeugen von Herberts Mord an seinem Lehrer und hat seitdem die Angelegenheiten der Akademie übernommen.\nEine absolute Effizienzfanatikerin, immer pünktlich, schneidet ihr Haar kurz, um Zeit beim Kämmen zu sparen.\nFlüchtete wegen des Krieges aus ihrem Heimatland Elk nach Leo.\nIhr rechter Zeigefinger ist nicht vollständig beweglich, angeblich ein Beweis für grausame Behandlung im Konzentrationslager"
   },
   CollectionHall_48635_LockTip = {
-    Text = "Wird nach dem Abschluss des Prologs freigeschaltet"
+    Text = "Freischaltung nach Abschluss des Prologs"
   },
   CollectionHall_48635_Title = {Text = "Czort"},
   CollectionHall_48636_Desc = {
-    Text = "<Title:Einführung>\nEiner der drei Gründer, neben Ward Phillips und Kralarques, gründete die Vorgängerin der Mythag-Universität—das Mythag-College.\nSie ist die erste \"Erweckerin\" und die Quelle der Erweckertechnologie.\nSie bewacht den Schwarzen Pool seit vielen Jahren, sehr wenige Menschen haben ihr Gesicht gesehen, was sie zu einem der höchsten Geheimnisse der Mythag-Universität macht.\n\"Shh... frag nicht nach deinem @2.\""
+    Text = "<Title:Einführung>\nEiner der drei Gründer, zusammen mit Ward Phillips und Kleralchish, der Vorgänger der Mythag Universität - der Mythag Hochschule.\nSie ist der erste „Erwecker\" und die Existenz, die die Technologie für Erwecker bereitstellt.\nSie wacht seit Jahren über die schwarze Pfütze, und nur wenige haben ihr Gesicht gesehen, es ist eines der höchsten Geheimnisse der Mythag Universität.\n„Pssst... Frage nicht nach deinem @2.\""
   },
   CollectionHall_48636_LockTip = {
-    Text = "Wird nach dem Abschluss des Prologs freigeschaltet"
+    Text = "Freischaltung nach Abschluss des Prologs"
   },
   CollectionHall_48636_Title = {Text = "Tawil"},
   CollectionHall_48941_LockTip = {
@@ -3076,13 +3425,13 @@ Frag nicht nach der Herkunft]]
   },
   CollectionHall_48948_Title = {Text = "Gier"},
   CollectionHall_48949_Desc = {
-    Text = "Homonculus oben, der dir ein reines und makelloses Gefäß anbietet."
+    Text = "Genießt das Fest, mit Gesang"
   },
   CollectionHall_48949_Title = {
     Text = "Mädchenpuppe"
   },
   CollectionHall_48950_Desc = {
-    Text = "Die tödliche Süße breitet sich in deinen Nasenlöchern aus.\nSei vorsichtig—klebriger Tod naht."
+    Text = "Das ist ein flüchtiger Blick auf die ewige Reinheit"
   },
   CollectionHall_48950_Title = {
     Text = "süße Schnecke"
@@ -3140,29 +3489,25 @@ Frag nicht nach der Herkunft]]
     Text = "Ring der 36 Räume"
   },
   CollectionHall_48977_Desc = {
-    Text = [[
-Ich verachte dein Grab.
-Denn du hast einen seltenen Frieden im Tod gefunden.]]
+    Text = "Notwendig, zufällig. Begrenzt, unbegrenzt"
   },
   CollectionHall_48977_Title = {
     Text = "Flüstern des Begräbnisplatzes"
   },
   CollectionHall_48978_Desc = {
-    Text = [[
-Ein Blick, geworfen aus der Ewigkeit innerhalb der Offenbarung.
-Rein, unbefleckt und wahr.]]
+    Text = "Vermehrt euch, vermehrt euch. Lasst die Seelen, die das Blut des Mutterbaums tragen, die Welt durchdringen"
   },
   CollectionHall_48978_Title = {
     Text = "Unbefleckte Apokalypse"
   },
   CollectionHall_48979_Desc = {
-    Text = "Die Nabelschnur verbindet sich mit der Mutter und bietet dem Fötus eine unendliche Zukunft zum Entziehen."
+    Text = "Kehre zurück, die einst wiederkehrende verlorene Stadt"
   },
   CollectionHall_48979_Title = {
     Text = "Lebensentzug"
   },
   CollectionHall_48980_Desc = {
-    Text = "Kehre zurück, o verlorene Stadt, die bestimmt ist, wieder zu erscheinen.\nKehre zurück, @3!"
+    Text = "Wissenschaft ist Spektralanalyse, Kunst ist Photosynthese"
   },
   CollectionHall_48980_Title = {
     Text = "Rückkehrlinie"
@@ -3174,7 +3519,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Organische Form"
   },
   CollectionHall_48982_Desc = {
-    Text = "Er wurde im Frühling des Jahres 18@2 begraben. \n Die Grabsteine stehen wie ein stilles Lied."
+    Text = "Drehen und vergessen – das ist ihr ganzes Leben"
   },
   CollectionHall_48982_Title = {Text = "Aprilhymne"},
   CollectionHall_48983_Desc = {
@@ -3303,30 +3648,28 @@ Rein, unbefleckt und wahr.]]
     Text = "A.F. 314, an einem tiefen Winterabend, hallte der Explosionsschall durch die Akute-Wälder. \n Die Erde bebte, der Wald leuchtete wie am Tag. Begleitet von den Aufschreien des Lebens und dem Weinen der Natur wurde das Dorf dem Erdboden gleichgemacht. \n Laut dem Erweckungssystem-Studenten Dexter, der an der “Untersuchung der Akuten Katastrophe“ beteiligt war, funkelten in der feurigen Nacht schwarz und silber."
   },
   CollectionHall_49018_Title = {Text = "Sonnenfall"},
-  CollectionHall_49025_Desc = {
-    Text = "Dunkles Blutopfer, mögen die Zwillinge dein Fleisch segnen."
-  },
+  CollectionHall_49025_Desc = {Text = "Nebelweihe"},
   CollectionHall_49025_Title = {
     Text = "Verzerrte Zwillinge·schwarz"
   },
   CollectionHall_49026_Desc = {
-    Text = "Nebelweihe, möge die Zwillinge deine Seele beschützen."
+    Text = "Ich verachte dein Grab"
   },
   CollectionHall_49026_Title = {
     Text = "Verzerrte Zwillinge·Weiß"
   },
   CollectionHall_49027_Desc = {
-    Text = "Genießt das Fest, umgeben von Gesang, feiert die Zerstörung der Heimat."
+    Text = "Der erste Golem-Schöpfer der Legende, nährte Golems mit Blut"
   },
   CollectionHall_49027_Title = {Text = "Ferne Fest"},
   CollectionHall_49028_Desc = {
-    Text = "Der sagenumwobene ursprüngliche Schöpfer der Puppen nährte sie mit Blut."
+    Text = "Der erste Golem-Schöpfer der Legende, tötete Golems mit bloßen Händen"
   },
   CollectionHall_49028_Title = {
     Text = "Scharlachrotes Pochen"
   },
   CollectionHall_49029_Desc = {
-    Text = "Maschinen sind absolut rein, und das Göttliche ist überlegen. \n Was gekommen ist, ist kein Faden, sondern die große Ariadne."
+    Text = "Pssst... Das Geheimnis liegt in den weichen Polstern verborgen"
   },
   CollectionHall_49029_Title = {
     Text = "Maschinengott herabsteigen"
@@ -3338,7 +3681,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Wiederentwicklung"
   },
   CollectionHall_49031_Desc = {
-    Text = "Der legendäre erste Schöpfer der Automatons, der sie mit bloßen Händen tötete."
+    Text = "Schwebend in den Rissen der ringförmigen Zeit"
   },
   CollectionHall_49031_Title = {
     Text = "Scharlachrote Umarmung"
@@ -3350,25 +3693,25 @@ Rein, unbefleckt und wahr.]]
     Text = "Seele geboren"
   },
   CollectionHall_49082_Title = {
-    Text = "Londinium Außenräume"
+    Text = "Außenbereich von Lentini"
   },
   CollectionHall_49084_Title = {
-    Text = "02 wachsene Vermächtnis"
+    Text = "02 Im Namen der Wachsfigur"
   },
   CollectionHall_49104_LockTip = {
-    Text = "Clear Operation 6-1: Ermittlung zur Freischaltung"
+    Text = "Kapitel 6-1 der Ermittlungsoperation freischalten"
   },
   CollectionHall_49104_Title = {
     Text = "Verzerrte Sterne"
   },
   CollectionHall_49105_LockTip = {
-    Text = "Nach dem Abschluss der Sonderoperation \"Farbe des Blutes: Reue\" freigeschaltet"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Farbe des Blutes: Reue\" freigeschaltet"
   },
   CollectionHall_49105_Title = {
-    Text = "Seelenhirte"
+    Text = "Hirte der Seelen"
   },
   CollectionHall_49740_LockTip = {
-    Text = "Clear Operation 7-0 zur Freischaltung"
+    Text = "Kapitel 7-0 der Ermittlungsoperation freigeschaltet"
   },
   CollectionHall_49740_Title = {
     Text = "Mutter von Tausenden Nachkommen"
@@ -3380,186 +3723,184 @@ Rein, unbefleckt und wahr.]]
     Text = "D-Hyperplasie"
   },
   CollectionHall_49748_Desc = {
-    Text = "<Title:Definition und Eigenschaften>\nEin massiver D-Riss mit einem Durchmesser von über 5 Metern, der weiterhin expandieren kann.\nD-Risse werden anhand ihrer Größe in die Typen C, B, A, S, SS und SSS klassifiziert.\nIm Laufe der Zeit werden sie weiter expandieren und nicht nur eine reguläre Auflösungsbreite verursachen, sondern auch abnormale Naturphänomene wie Tsunamis und Hurrikane hervorrufen.\n\n<Title:Reaktionsmethoden>\nSilberschlüssel, die aus Silber raffiniert wurden, können D-Risse bis zu einem gewissen Grad unterdrücken oder sogar \"schließen\".\nHüter verstärken ihren Geist mithilfe von Silberschlüsseln, die mit der Geisterdimension resonieren, um ein hochdimensionales Barrieresystem über den D-Riss zu bilden und ihn vorübergehend \"zu schließen\"."
+    Text = "<Title:Definition und Eigenschaften>\nEin massiver D-Riss mit einem Durchmesser von über 5 Metern, der weiterhin an Größe gewinnen kann.\nJe nach Größe des D-Risses kann er in die Klassen C, B, A, S, SS und SSS unterteilt werden.\nMit der Zeit wird er weiterhin wachsen und neben der regulären Ausbreitung der Auflösung auch abnorme Naturphänomene wie Tsunamis, Hurrikane usw. hervorrufen.\n\n<Title:Umgangsweise>\nDer aus Silberkern gefertigte Silberschlüssel kann den Riss bis zu einem gewissen Grad unterdrücken oder sogar „schließen\". Die Hüter erhöhen ihren Geist durch den Silberschlüssel, um Resonanz mit der Geisterdimension zu erzeugen und eine hochdimensionale Barriere über dem D-Riss zu bilden, um ihn vorübergehend „zu schließen\""
   },
   CollectionHall_49748_Title = {Text = "D-Riss"},
   CollectionHall_49749_Desc = {
-    Text = "Der Kern des D-Risses ist in der Regel auch der Hauptfeind, mit dem Hüter während der Feldmissionen umgehen müssen. \nEr kann das D-Phänomen verbreiten und beeinflusst nahe D-Phänomene basierend auf seinen Eigenschaften und verursacht regionale Merkmale."
+    Text = "Der Kern des Auflösungsrisses ist normalerweise der Hauptfeind, den der Hüter während seiner Außenmissionen bekämpfen muss. \nDie sich ausbreitende Auflösung kann, abhängig von ihren Eigenschaften, das nahegelegene Auflösung-Phänomen beeinflussen und ihm regionale Merkmale verleihen"
   },
   CollectionHall_49749_Title = {
-    Text = "Kataklysmus"
+    Text = "Katastrophen"
   },
   CollectionHall_49750_Desc = {
-    Text = "<Title:Definition and Characteristics>\nDas D-Phänomen verursacht Transformation, Auflösung und Tod bei Individuen.\nEs betrifft organische Entitäten wie Menschen, Tiere und Pflanzen sowie anorganische Materialien wie Mineralien und Metalle. Individuen in der Nähe von D-Rissen sind anfälliger für die Auswirkungen des D-Phänomens.\nBislang wurde kein Stoff gefunden, der immun gegen das D-Phänomen ist.\n\n<Title:Phases>\nFrühe Phase: Ein umgedrehtes dreieckiges schwarzes D-Mark erscheint auf der Körperoberfläche, begleitet von der Extrusion von D-Schleim.\nMittlere Phase: Das D-Mark dehnt sich aus, während D-Schleim kontinuierlich extrudiert wird. Psychische Schäden treten auf, und D-Hyperplasie kann sich entwickeln.\nSpäte Phase: Das D-Mark expandiert schnell, und die Extrusion von D-Schleim beschleunigt sich. Die meisten Individuen verlieren in dieser Phase vollständig ihren Verstand.\nEndgültige Phase: Der Körper bricht zusammen, was zu physiologischem Tod führt. Die mentale Korruption setzt sich fort, bis das Individuum vollständig korruptiert und vollständig verschwindet, ohne Möglichkeit des Erwachens.\n\n<Title:Special Cases>\nKörperfälle: Verbesserte körperliche Fähigkeiten und Sinne. Einige Individuen entwickeln besondere Fähigkeiten wie Fliegen, Gedankenkontrolle oder andere Effekte, die durch D-Hyperplasie und Katastrophen verursacht werden.\nGeistfälle: Minimale mentale Auswirkungen, Grundsanität bleibt erhalten. Einige Individuen verhalten sich normal, ähnlich wie diejenigen, die nicht vom D-Phänomen betroffen sind."
+    Text = "<Title:Definition und Eigenschaften>\nDas Auflösungsphänomen führt zu Mutationen, Auflösung und Tod von Individuen.\nEs kann bei organischen Lebewesen wie Menschen, Pflanzen und Tieren sowie bei anorganischen Substanzen wie Mineralien und Metallen auftreten. Die Wahrscheinlichkeit, dass Individuen in der Nähe von Auflösungsrissen von Schäden betroffen sind, ist höher.\nBisher wurden keine Substanzen entdeckt, die immun gegen das Auflösungsphänomen sind.\n\n<Title:Merkmale der verschiedenen Phasen>\nFrühphase: Auf der Körperoberfläche erscheinen schwarze, umgekehrte dreieckige Auflösungsspuren, begleitet von der Ausscheidung von D-Schleim.\nMittelphase: Die Auflösungsspuren erweitern sich, D-Schleim wird kontinuierlich ausgeschieden, und das Individuum erleidet geistige Schäden. Es kann zu Hyperplasien kommen.\nSpätphase: Die Auflösungsspuren breiten sich schnell aus, und die Ausscheidung von D-Schleim beschleunigt sich. Die meisten Individuen verlieren in dieser Phase vollständig ihren Verstand.\nEndphase: Der Körper des Individuums zerfällt, was physiologisch zum Tod führt, jedoch bleibt der Geist weiterhin betroffen. Wenn der Geist vollständig erodiert ist, verschwindet das Individuum vollständig und verliert somit jede Möglichkeit des Erwachens.\n\n<Title:Besondere Fälle>\nKörperliche besondere Fälle: Betroffene Individuen zeigen eine Verstärkung ihres Körpers und ihrer Sinne. Außerdem können sie aufgrund von Hyperplasie, Katastrophen und anderen Faktoren besondere Fähigkeiten wie Fliegen, geistigen Einfluss und Gedankensteuerung haben.\nGeistige besondere Fälle: Betroffene Individuen sind weniger vom Geist der Auflösung betroffen und behalten einen Grundverstand. Einige Individuen verhalten sich normal und unterscheiden sich nicht von nicht betroffenen Individuen"
   },
   CollectionHall_49750_Title = {
-    Text = "Auflösungs-Erosion"
+    Text = "Schmelzbefall"
   },
   CollectionHall_49751_Desc = {
-    Text = "<Title:Definition and Features>\nIndividuen verlieren ihre Körper aufgrund von Auflösung und verwandeln sich in d-schleim und d-staub.\nNach der Auflösung wird ihre Existenz aus der Welt gelöscht.\n\n<Title:Stage Characteristics>\nFrühes Stadium: Personen, die mit den betroffenen Individuen nicht vertraut sind, werden deren Existenz vergessen.\nMittleres Stadium: Die Erinnerung an die betroffenen Individuen, die von Bekannten gehalten wird, schwächt sich ab, und schriftliche Aufzeichnungen beginnen, d-Marken zu zeigen, wodurch sie verschwommen werden.\nSpätes Stadium: Die Erinnerung an die betroffenen Individuen, die von Bekannten gehalten wird, vermindert sich weiter, bis sie sie vollständig vergessen, und nur ein vages Eindruck bleibt zurück.\n\n<Title:Existence Erasure>\nIm letzten Stadium wird die Existenz der betroffenen Individuen, einschließlich aller Spuren, vollständig ausgelöscht.\nNichts kann beweisen, dass sie je existiert haben, wie die meisten Menschen."
+    Text = "<Title:Definition und Eigenschaften>\nDas Phänomen, bei dem Individuen durch die Auflösung ihren Körper verlieren und in D-Schleim sowie d-Staub verwandelt werden.\nDie aufgelösten Individuen werden von der Welt selbst gelöscht.\n\n<Title:Epochenmerkmale>\nFrühe Phase: Personen, die mit dem betroffenen Individuum nicht vertraut sind, werden dessen Existenz vergessen.\nMittlere Phase: Personen, die mit dem betroffenen Individuum vertraut sind, beginnen, ihre Erinnerung zu verlieren, und schriftliche Aufzeichnungen zeigen Anzeichen der Auflösung, werden verschwommen.\nSpäte Phase: Personen, die mit dem betroffenen Individuum vertraut sind, verlieren weiter die Erinnerung, sodass nur ein verschwommenes Bild zurückbleibt, bis das Individuum vollständig vergessen ist.\n\n<Title:Existenzielle Auslöschung>\nWenn sich die Auflösung bis zu ihrem endgültigen Moment entwickelt, wird die Existenz des betroffenen Individuums, einschließlich aller Spuren seiner Existenz, vollständig ausgelöscht.\nEs gibt kein Zeugnis dafür, dass sie einmal existiert haben, genauso wie die meisten Menschen"
   },
-  CollectionHall_49751_Title = {Text = "Löse auf"},
+  CollectionHall_49751_Title = {Text = "Auflösen"},
   CollectionHall_49752_Desc = {
-    Text = "Silber könnte das Endziel der Auflösung sein: es ist eine silberähnliche Substanz, die probabilistisch entsteht, wenn das Leben durch Auflösung erodiert wird. Es enthält nicht nur immense physische Energie, sondern stellt auch eine Verbindung zur Geist-Dimension her. In bestimmten Fällen kann diese Verbindung sogar mit der \"Geist-Dimension\" interferieren. Silber ist eines der Schlüsselelemente im Kampf der Menschheit gegen die Auflösung. Aufgrund der einzigartigen Natur seiner Entstehung ist Silber jedoch nicht nur selten, sondern auch äußerst wertvoll."
+    Text = "Silberkerne könnten das Ende der Auflösung sein: Sie sind silberähnliche Substanzen, die nach der Erosion des Lebens durch die Auflösung mit hoher Wahrscheinlichkeit entstehen. Sie enthalten nicht nur immense physische Energie, sondern können auch eine gewisse Verbindung zur Geisterdimension herstellen. In bestimmten Fällen kann diese Verbindung sogar die „Geisterdimension\" stören. Silberkerne sind eines der Schlüsselmittel, mit denen die Menschheit gegen die Auflösung kämpft. Doch aufgrund ihrer speziellen Entstehungsweise sind Silberkerne nicht nur selten, sondern auch von unermesslichem Wert"
   },
   CollectionHall_49752_Title = {Text = "Silberkern"},
   CollectionHall_49753_Desc = {
     Text = "<Title:Überblick>\nAlle Technologien, die Silberkern nutzen, werden zusammenfassend als Silberkern Technologie bezeichnet.\nDie überwiegende Mehrheit der Menschen auf der Welt weiß nichts von der Existenz des Silberkerns; nur die Misaq Universität verfügt über Kenntnisse der Silberkern Technologie und bietet einen Studiengang in der Erforschung und Anwendung von Silberchips an, wobei der Silberkern kontinuierlich erforscht und weiterentwickelt wird.\nGemäß dem Mystia–Vertrag stellt die Misaq Universität der Prüfungskommission Silberkern Technologie zur Verfügung, um gemeinsam der Auflösung zu widerstehen und auf Krisen zu reagieren.\n\n<Title:Was ist ein Erweckter Körper?>\nIn der Erweckungstechnologie der Misaq Universität dreht sich die Erschaffung von Erweckten Körpern um den Silberkern.\nObwohl die Erschaffung von Erweckten Körpern nicht in den Notizen zur Silberkern Technologie dokumentiert ist, scherzen viele Erweckte Körper selbstironisch:\n„Hey, sind wir nicht auch eine Art Silberkern Technologie?\"\n\n<Title:Auflösungs–Beobachtungsgerät>\nKann abgeholt werden in verschiedenen Ausführungen wie Brillen und Masken. Aus Silberkern gefertigt, ermöglicht es dem Träger, Domänen zu beobachten und die Auflösung zu sehen.\n\n<Title:Kommunikator der Misaq Universität>\nDie gängigste Ausführung ist ein Abzeichen in Form des Schulemblems. Sein Kern ist ein speziell behandelter Silberchip, und der Kommunikator kann nicht nur untereinander verbunden werden, sondern auch eine Ultralangstreckenkommunikation innerhalb des Misaq–Campus ermöglichen. Das Signal ist stabil und <Italic:im Allgemeinen>\nwird es nicht durch Naturphänomene gestört.\n\n<Title:Misaq–Zugangsausweis>\nEin spezieller Ausweis, der Silberkern enthält; nur wer diesen Ausweis besitzt, kann vermeiden, sich in der Nebelbarriere der Misaq Universität zu verirren.\nWer keinen Ausweis besitzt, wird in den Wäldern vor der Universität in endlosen Wahrnehmungsstörungen gefangen sein und darauf warten, von den diensthabenden Ermittlern hinausgeführt zu werden."
   },
   CollectionHall_49753_Title = {
-    Text = "Silbertechnologie"
+    Text = "Silberchiptechnologie"
   },
   CollectionHall_49754_Desc = {
-    Text = "<Title:Prinzip>\nErwacht aus Silber, durch Experimente transformiert oder aus einem Unglück geboren...\nSie sind uralt und doch neu. Uralte, weil Zauberer vor vielen Jahrhunderten heimlich die Präsenz des Erwachenden in der Welt auf Papyrusrollen aufgezeichnet haben.\nSie sind neu, da wir die Natur der Erwachenden noch nicht vollständig verstehen, während wir uns auf eine Reise begeben, um die Welt gemeinsam mit ihnen zu retten.\nNeben dem Vertrauen in sie, denke daran: Lass deine Wache nicht sinken.\n\n<Title:Eigenschaften>\nErwachende besitzen vollständige Persönlichkeiten und behalten ihre Erinnerungen aus ihrem \"vorherigen Leben\", aber aufgrund ihrer einzigartigen Fähigkeiten wurden sie als humanoide Waffen behandelt.\nUm die gesellschaftliche Stabilität aufrechtzuerhalten, ist die Existenz der Erwachenden in verschiedenen Ländern stark geheim gehalten.\nDerzeit werden nur solche Erwachenden, die von der Mythag-Universität erweckt wurden, vom \"Pakt\" anerkannt. Alle Erwachenden, die nicht von der Mythag-Universität erweckt wurden, gelten als Verstöße gegen den \"Pakt\" und erfordern offizielle Dokumentation und Eindämmung.\n\n<Title:Reich>\nErwachte zeigen unterschiedliche Fähigkeiten, aber Forscher finden beständig bestimmte Ähnlichkeiten zwischen verschiedenen Fähigkeiten.\nBasierend auf diesen Ähnlichkeiten hat die Mythag-Universität mehrere Bereiche der Erwachen künstlich kategorisiert.\nErwachte innerhalb desselben Bereichs können besser miteinander kooperieren, während es möglicherweise einen gewissen Grad an gegenseitiger Ausschließung zwischen verschiedenen Bereichen gibt; nur der Chaosbereich zeigt dieses Phänomen nicht.\nDer Grund für die inter-reale Ausschließung bleibt unklar. Laut Professor Puppe von der Erwachten Abteilung der Mythag-Universität könnte es mit dem Einfluss bestimmter unerkennbarer Wesen auf die spirituelle Dimension zusammenhängen, obwohl derzeit keine Beweise diese Hypothese stützen."
+    Text = "<Title:Prinzip>\nEntweder aus dem Silberkern erweckt, durch Experimente modifiziert oder aus einem Unfall geboren...\nSie sind alt und neu zugleich. Alt, weil die Zauberer bereits vor mehreren Jahrhunderten in Papyrusrollen heimlich die Erlebnisse der Erweckten aufzeichneten.\nSie sind neu, weil wir die Essenz der Erweckten noch nicht vollständig verstanden haben und mit ihnen den Weg zur Rettung der Welt beschreiten müssen.\nNeben dem Vertrauen in sie, denken Sie daran: Seien Sie nicht völlig ungeschützt.\n\n<Title:Eigenschaften>\nDie Erweckten haben eine vollständige Persönlichkeit und bewahren ihre Erinnerungen aus „lebenden„ Zeiten, doch aufgrund ihrer besonderen Fähigkeiten wurden sie eine Zeit lang als menschenähnliche Waffen behandelt.\nUm die Stabilität der weltlichen Gesellschaft zu gewährleisten, ist die Existenz der Erweckten in allen Ländern ein gut gehütetes Geheimnis.\nDerzeit erkennen die „Abkommen„ nur die von der Mythag Universität erweckten Erweckten an, während nicht von der Mythag Universität erweckte Erweckte als Verstöße gegen die „Abkommen„ gelten und offizieller Dokumentation sowie Unterbringung bedürfen.\n\n<Title:Reich>\nDie Fähigkeiten der Erweckten sind unterschiedlich, aber die Forscher können immer eine gewisse Ähnlichkeit zwischen den verschiedenen Fähigkeiten finden.\nBasierend auf diesen Ähnlichkeiten hat die Mythag Universität mehrere Reichs für die Erweckten definiert.\nErweckte innerhalb desselben Reichs können besser miteinander zusammenarbeiten, während es zwischen verschiedenen Reichen möglicherweise eine gewisse Abneigung gibt, nur das Chaos-Reich kennt diese Phänomene nicht.\nDer Grund für die Ausschluss zwischen den Reichen ist ungewiss, einige der Professoren des Erweckungsprogramms an der Mythag Universität, wie Doll, vermuten, dass es mit dem Einfluss bestimmter unkennbare Existenzen auf die Geisterdimension zusammenhängt, dennoch gibt es bislang keinen Beweis für diese Theorie"
   },
   CollectionHall_49754_Title = {
-    Text = "Kognitive Basis des Erwachenden"
+    Text = "Erwachte Basiswissen"
   },
   CollectionHall_49755_Desc = {
-    Text = "<Title:Overview>\nEin schlüsselartiger Gegenstand, der ausschließlich aus Silber hergestellt wird. Er hat die Fähigkeit, den Geist des Benutzers zu fokussieren und zu verstärken, was das Verbinden mit und das Beeinflussen der Geisterdimension unterstützt.\nDer silberne Schlüssel ist ein Symbol der Identität für Mythag-Ermittler und Hüter, jeder mit einer einzigartigen Seriennummer. Die Seriennummer des silbernen Schlüssels eines gewöhnlichen Ermittlers beginnt mit 'I', während die eines Hüters mit 'K' beginnt.\nWenn ein Ermittler aus irgendeinem Grund nicht mehr an Feldoperationen teilnehmen kann, wird die Mythag-Fakultät den silbernen Schlüssel, den er besitzt, zurückfordern und ihn in Zukunft einem anderen Ermittler zuweisen.\nLeider zeigen Aufzeichnungen, dass in einem Jahrhundert weniger als zehn silberne Schlüssel, die normal funktionieren konnten, zurückgefordert wurden. Die meisten silbernen Schlüssel wurden zusammen mit dem Tod ihrer Besitzer zerstört.\n\n<Title:Manufacturing and Acquisition>\n■■ Vertrauliches Dokument Nr. ■■■\nDie Herstellung des silbernen ■ Schlüssels erfordert eine Verarbeitung im Schwarzen Pool durch ■■■■■.\nSobald ■■■ gebildet ist, wird es eingraviert und dem entsprechenden Benutzer während der Schlüsselgruft-Zeremonie übergeben."
+    Text = "<Title:Übersicht>\nEin Schlüsselobjekt, das ausschließlich aus Silberkern besteht. Es hat die Fähigkeit, die geistige Kapazität des Benutzers zu fokussieren und zu verstärken sowie eine Verbindung und Einfluss auf die Geist Dimension zu ermöglichen.\nDer Silberschlüssel ist ein Symbol für die Identität der Mythag-Ermittler und der Hüter, wobei jeder Silberschlüssel eine einzigartige Nummer hat. Die Silberschlüssel gewöhnlicher Ermittler beginnen mit I, während die der Hüter mit K beginnen.\nWenn ein Ermittler aufgrund bestimmter Umstände nicht in der Lage ist, Außendienstaufgaben fortzusetzen, wird die Mythag Universität den Silberschlüssel zurückziehen, der ihm zugeteilt wurde, und in Zukunft anderen Ermittlern zur Verfügung stellen.\nEs ist jedoch bedauerlich, dass aus den Rückholberichten hervorgeht, dass in einem Jahrhundert weniger als zehn voll funktionsfähige Silberschlüssel zurückgeführt wurden. Der Großteil der Silberschlüssel wurde zusammen mit dem Tod ihres Besitzers zerstört.\n\n<Title:Herstellung und Erwerb>\n■■Geheime Dokumenten Nr. ■■■■\nDie Formgebung des Silberschlüssels muss in der schwarzen Pfütze durch ■■■■■ erfolgen.\nNach der Formgebung wird eine nummerierte Gravur vorgenommen, und im Schlüsselgrabungsritus wird er dem jeweiligen Benutzer zugewiesen"
   },
   CollectionHall_49755_Title = {
     Text = "Silberschlüssel"
   },
   CollectionHall_49756_Desc = {
-    Text = "<Title:Überblick>\nDer Bereich, ein einzigartiger Ort, der durch die Schnittstelle der realen Welt und der Geisterdimension gebildet wird.\nHerr Phillips von der Mythag Universität bemerkte einmal in seinen Schriften: Alle Anomalien in der Welt, sofern sie nicht aus dem menschlichen Geist entstehen, werden aus dem Bereich geboren.\nHier verschmelzen Leben und Tod, Realität und Illusion. Es weist die Wahrheit zurück, es verbirgt die Wahrheit.\n\n<Title:Definition und Eigenschaften>\nDer Bereich ist der dem Geisterdimension am nächsten liegende Raum, den Menschen physisch betreten können, jedoch wissen die Menschen sehr wenig darüber, ähnlich wie ihr spärliches Verständnis der Auflösung.\nWas jedoch sicher ist, ist, dass Auflösung und der Bereich immer gemeinsam erscheinen: Je schwerwiegender das D-Phänomen, desto größer ist die dimensionale Abdeckung des Bereichs.\n\n<Title:Entitäten im Bereich>\nAls eine fragile Verbindung ist der Bereich sehr anfällig für Einflüsse.\nBesondere Entitäten, die im Bereich erscheinen, wie Illusionen, D-Markierungen und Nebel, werden als Projektionen von Emotionen und Gedanken betrachtet. Durch diese einzigartige Projektionsmechanik war die Mythag Universität in der Lage, einige Verbindungen im Bereich zu projizieren, um die Geister der Ermittler zu stabilisieren und die Wunden der Erwachten zu heilen.\nEchte Entitäten der realen Welt, wie Boden und Gebäude, sind jedoch im Bereich normalerweise unbeeinflusst. (Keine Sorge, die Straßen im Bereich sind <Italic:meistens> sicher.)"
+    Text = "<Title:Übersicht>\nDer Bereich, ein spezieller Raum, der aus der realen Welt und der Geisterdimension gemeinsam gebildet wird.\nHerr Phillips von der Mythag Universität schrieb in seinen Aufzeichnungen: Alle Anomalien in der Welt stammen entweder aus dem menschlichen Herzen oder sind aus dem Bereich geboren.\nHier verweben sich Leben und Tod, Realität und Illusion; es stößt die Wahrheit ab und verbirgt sie.\n\n<Title:Definition und Eigenschaften>\nDer Bereich ist der Raum, den Menschen körperlich am nächsten zur Geisterdimension betreten können, doch weiß man immer noch sehr wenig darüber, genau wie man auch nur wenig über die Auflösung weiß.\nEines ist jedoch sicher: Auflösung und Bereich treten immer gleichzeitig auf: je schwerer das Auflösungsphänomen, desto größer ist die Ausdehnung der Bereichsdimension.\n\n<Title:Dinge im Bereich>\nAls zerbrechliche Grenzregion ist der Bereich sehr anfällig für Einflüsse.\nDie besonderen Existenzformen, die im Bereich auftauchen, wie Illusionen, D-Marken und Nebel, werden als Projektionen von Emotionen und Gedanken betrachtet. Durch diesen speziellen Projektionsmechanismus konnte Mythag einen Teil der Verbindungspunkte im Bereich projizieren, um den Geist der Ermittler zu stabilisieren und die Wunden der Erwecker zu schließen.\nAllerdings sind Dinge, die in der Realität existieren, wie Böden, Gebäude usw., im Bereich in der Regel nicht betroffen. (Keine Sorge, die Straßen im Bereich sind <Italic: größtenteils> sicher.)"
   },
   CollectionHall_49756_Title = {Text = "Bereich"},
   CollectionHall_49757_Desc = {
-    Text = "<Title:Gründungsdatum>\nVor der Großen Flut\n\n<Title:Gründer>\nUnbekannt\n\n<Title:Übersicht>\nDer am weitesten verbreitete Glauben auf dem gesamten Pan-Laurasia-Kontinent.\nEr verfügt über eine große Anzahl von Anhängern und agiert in großem Maßstab. Feierliche Rituale finden an verschiedenen Orten zu bestimmten Jahreszeiten statt, wobei die prominentesten die Silberfröste-Nacht und das Winterübergangsfest sind.\nDie Geistlichen innerhalb der Organisation bezeichnen sich selbst als \"Agenten des Vater Gottes\", die den Willen des Vaters ausführen, um das Leid der Welt zu lindern.\nSie glauben, dass man nach dem Tod in die Arme des Vater Gottes zurückkehren kann, ewig in grenzenlosem Glück wohnen kann, frei von irdischem Leiden.\nMit solchen universellen Lehren hat es sich auf natürliche Weise zu einer beliebten Religion entwickelt."
+    Text = "<Title:Gründungsdatum>\nVor der Holozän\n\n<Title:Gründer>\nUnbekannt\n\n<Title:Übersicht>\nDie weitverbreitetste Religion auf dem Pangaea-Kontinent.\nViele Gläubige, große Ausmaße. Jährlich finden zu bestimmten Zeiten Feierlichkeiten statt, am bekanntesten sind die Silberfrostnacht und das Winterübergangsfest.\nDie Geistlichen der Organisation nennen sich „Stellvertreter des Vatergottes\", die den Willen des Vatergottes ausführen und das Leid der Welt lindern.\nGlauben, dass die Toten in den Schoß des Vatergottes zurückkehren und in ewiger Glückseligkeit verweilen, frei von weltlichem Leid.\nMit solch universellen Lehren ist es selbstverständlich eine beliebte Religion"
   },
   CollectionHall_49757_LockTip = {
-    Text = "Nach dem Abschluss der Sonderoperation \"Farbe des Blutes: Reue\" freigeschaltet"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Farbe des Blutes: Reue\" freigeschaltet"
   },
   CollectionHall_49757_Title = {
     Text = "Lebenskirche"
   },
   CollectionHall_49758_Desc = {
-    Text = "<Title:Gründungsdatum>\nVor-Holozän\n\n<Title:Gründer>\nMiryam\n\n<Title:Übersicht>\nEine alte Organisation, die vom Alten Kontinent stammt.\nDie Mitglieder zeigen typischerweise fischähnliche Oberkörper und menschliche Unterkörper, sind hauptsächlich in Ozeanen und Küstenregionen aktiv und wagen sich niemals ins Inland.\nEs wird gesagt, dass sie die Meere durchqueren, um dem Weg des Königs zu folgen und das Reich des Königs herbeizuführen.\nAlle Opfer sind für das verlorene Königreich Lemuria und seinen schlafenden König bestimmt."
+    Text = "<Title:Gründungsdatum>\nVor den Massenansammlungen\n\n<Title:Gründer>\nMiryam\n\n<Title:Übersicht>\nEine alte Organisation aus dem alten Kontinent.\nDie Mitglieder zeigen häufig Merkmale mit einem Oberkörper wie ein Fisch und einem Unterkörper wie ein Mensch, sie sind hauptsächlich im Ozean und an den Küsten aktiv und haben nie das Land betreten.\nEs wird gesagt, dass sie über das Meer gehen, um die Fußstapfen des Königs zu verfolgen. Sie kommen über das Meer, um das Königreich des Königs zu bringen.\nAlle Opfer sind für dieses verlorene Königreich – Lemuria und seinen schläfrigen König"
   },
   CollectionHall_49758_LockTip = {
-    Text = "Unlock nach Abschluss von Operation Kapitel 5 \"Sturmauge\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 5 „Sturm Auge\""
   },
   CollectionHall_49758_Title = {Text = "Seefahrer"},
   CollectionHall_49759_Desc = {
-    Text = "<Title:Gründungsdatum>\nDie katastrophale Periode\n\n<Title:Gründer>\nUnbekannt\n\n<Title:Überblick>\nEine geheimnisvolle religiöse Organisation.\nSie betrachten die Auflösung als ein göttliches Geschenk und das Silber als den Leib Gottes und glauben, dass die Auflösung Sünden reinigt und zum Unschuldigenzufluchtsort führt.\nObwohl zahlreich, sind ihre Bewegungen verborgen; wo immer Auflösung auftritt, können schwache Spuren von ihnen erkannt werden.\nEs wird gesagt, dass sie von einer alten und angesehenen Familie stammen, deren kollektives Verschwinden ein umstrittenes geschichtliches Rätsel bleibt."
+    Text = "<Title:Gründungsdatum>\nWährend der katastrophalen Überschwemmung\n\n<Title:Gründer>\nUnbekannt\n\n<Title:Übersicht>\nEine geheime religiöse Organisation.\nSie betrachtet das D-Phänomen als Geschenk Gottes, den Silberkern als Körper Gottes, glaubt, dass die Auflösung das Böse reinigen und die Menschen ins reinen und unschuldigen Land führen kann.\nDie Mitgliederzahl ist hoch, aber ihre Bewegungen sind versteckt, wo immer es D-Phänomen gibt, kann man immer ihre Schatten erahnen.\nEs wird gesagt, dass sie von einer alten, angesehenen Familie abstammen, deren Mitglieder aus unbekannten Gründen kollektiv verschwunden sind, was bis heute das Hauptthema der Historiker ist"
   },
   CollectionHall_49759_LockTip = {
-    Text = "Verfügbar nach Abschluss des Kapitels 4 der Operation \"In Stille\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 4 „An der stillen Stelle\""
   },
   CollectionHall_49759_Title = {
     Text = "Laternenorden"
   },
   CollectionHall_49760_Desc = {
-    Text = "<Title:Gnostischer Index>\nEin numerischer Wert, der die Stabilität von Geistfragmenten innerhalb des Silbers quantifiziert.\nErwecker mit hohen gnostischen Indizes besitzen eine stärkere Stabilität der Geistfragmente, niedrigere Wahrscheinlichkeiten für Wahnsinn und sind weniger anfällig für den Verlust der Kontrolle. Im Falle eines Kontrollverlustes wären auch die potenziellen Opfer geringer.\nVerschiedene Erwecker zeigen unterschiedliche gnostische Indizes; einige können Schwankungen in ihrem gnostischen Index erleben oder sogar Schwierigkeiten bei der genauen Messung aufgrund einzigartiger individueller Umstände haben.\n\n<Title:Kontrollverlust des Erweckers>\nAls Kern gewährt das Silber den Erweckern Kräfte, die in der Welt nicht existieren sollten, pflanzt jedoch auch die Samen des Wahnsinns in ihnen.\nErwecker werden oft inmitten unkontrollierbaren Wahnsinns geformt, und ohne rechtzeitige Verbindungen von Forschern könnte ihr Verlust der Kontrolle zu unvorstellbarer Zerstörung der Welt führen. Daher dient das Verlinken nicht nur als \"Verstärker\", sondern auch als unverzichtbarer \"Stabilisator\". \nLaut Archivaufzeichnungen der Mythag-Universität hat derzeit nur die Puppe·@2 während der frühen Phase des Erwachens ihre Rationalität bewahrt.\nDarüber hinaus haben \"das Ding in der Tür\" Tawil und der erste Hüter Alistair die Stabilität des riesigen Silbers unter dem L-01 D-Riss aufrechterhalten, sodass die Erwecker innerhalb der Mythag-Universität ihre Rationalität lange Zeit bewahren können. Selbst wenn die Verbindung unterbrochen wird, werden sie die Kontrolle nicht verlieren.\n\n<Title:Der Tod des Erweckers>\nErwecker übertreffen Menschen in ihren körperlichen Funktionen, können jedoch immer noch verletzt werden und ihre Körper zerstört werden, wenn sie Bedrohungen durch Abnormitäten, Katastrophen oder sogar D-Risse und die Auflösung selbst ausgesetzt sind.\nForscher glauben, dass, wenn der Körper eines Erweckers zerstört wird, das Bewusstsein innerhalb des Silbers in die Geisterdimension zurückkehrt, um auf eine zweite Erweckung zu warten.\nSchäden am Silber könnten wahres \"Sterben\" bedeuten.\n\n<Title:Zweite Erweckung>\nNach einer zweiten Erweckung bleibt das Aussehen, die Persönlichkeit, die Vorlieben und die Fähigkeiten eines Erweckers generell unverändert, und auch die Erinnerungen werden bewahrt. Einige Erwecker könnten jedoch ihr früheres Ich als zwei separate Individuen wahrnehmen, und die Mythag-Universität nimmt zu diesen Meinungen eine reservierte Haltung ein."
+    Text = "<Title:gnostischer Index>\nEine quantitative Zahl für die Stabilität von Geistfragmenten im Silberkern.\nEin Wecker mit hohem gnostischem Index hat eine starke Stabilität der Geistfragmente, geringeren Wahnsinnsgrad und ist weniger anfällig für Kontrollverlust; nach einem Kontrollverlust könnten die daraus resultierenden Verluste ebenfalls geringer sein.\nDie gnostischen Indizes unterschiedlicher Wecker sind verschieden; einige Wecker haben aufgrund individueller Besonderheiten Schwankungen im gnostischen Index oder sind gar nicht genau zu bestimmen.\n\n<Title:Kontrollverlust des Weckers>\nAls Kern bietet der Silberkern den Weckern Kräfte, die in dieser Welt nicht existieren sollten, und sät auch den Wahnsinns-Samen in ihnen.\nDie meisten Wecker sind beim Formen in einem Zustand des unkontrollierbaren Wahnsinns; ohne eine rechtzeitige Verbindung des Ermittlers wird ihr Kontrollverlust unvorstellbare Zerstörung in der Welt verursachen. Daher ist die Verbindung nicht nur ein „Verstärker\", sondern auch ein unverzichtbarer „Stabilisator\". \nLaut den Akten der Mythag Universität hat nur der Puppe @2 zu Beginn der Weckerkreation rational bleiben können.\nDarüber hinaus haben „die Dinge innerhalb der Tore\", Tawil und der erste Hüter Alistair, gemeinsam die Stabilität des riesigen Silberkerns unter der Zerfallspalte L-01 aufrecht erhalten, so können die Wecker an der Mythag Universität für lange Zeit rational bleiben. Selbst wenn die Verbindung unterbrochen wird, haben sie keinen Kontrollverlust.\n\n<Title:Tod des Weckers>\nDie Wecker sind physisch weit überlegen an Menschen, aber angesichts der Bedrohung durch Abnormitäten, Katastrophen und sogar Zerfallspalten sowie den Zerfall selbst, können sie dennoch Schaden erleiden, und ihr Körper könnte zerstört werden.\nDie Forscher glauben, dass das Bewusstsein im Silberkern des Weckers nach der Zerstörung des Körpers in die Geisterdimension zurückkehrt und darauf wartet, erneut geweckt zu werden.\nDie Zerstörung des Silberkerns könnte möglicherweise „den Tod\" bedeuten.\n\n<Title:Erneute Weckung>\nNach der erneuten Weckung ändern sich im Allgemeinen das Aussehen, die Persönlichkeit, die Vorlieben und die Fähigkeiten des Weckers nicht, und Erinnerungen werden ebenfalls bewahrt. Einige Wecker empfinden jedoch, dass sie zwei unabhängige Individuen sind, und die Mythag Universität hat zu diesen Ansichten eine zurückhaltende Haltung"
   },
   CollectionHall_49760_Title = {
-    Text = "Kognitive Fortschritte des Erwachenden"
+    Text = "Erwachte Fortgeschrittenes Wissen"
   },
   CollectionHall_49761_Desc = {
-    Text = "<Title:Überblick>\nBestimmte Erwecker zeigen ein hohes Maß an Konsistenz in Fähigkeiten und physischen Anomalien. Forscher spekulieren daher, dass eine unbekannte Entität möglicherweise die Geister der Erwecker während des Erwachungsprozesses beeinflusst hat (einige glauben es sei Verschmutzung) und ihnen enorme Macht verliehen hat.\nDerzeit beziehen sich Forscher auf die Macht, die das Dasein der Erwecker beeinflusst hat, als \"Genesis\".\n\n<Title:Genesis-Erwecker>\nGenesis-Erwecker sind das \"andere Ich\" der namensgebenden Erwecker.\nSie teilen ähnliche Eigenschaften, haben jedoch ganz andere Lebenserfahrungen; ihre Persönlichkeiten, Hobbys, Leistungen und sogar Mächte zeigen mehr Merkmale von \"Genesis\".\nDie Aufzeichnungen über Genesis-Erwecker sind sehr begrenzt, und Mythag weiß wenig über die Ursachen dieses Phänomens. Einige Forscher spekulieren und entwickeln die Theorie der Existenz von \"parallelwelten\" basierend auf dem Auftreten von Genesis-Erweckern, obwohl diese Theorie noch nicht veröffentlicht oder weiter erforscht wurde."
+    Text = "<Title:Übersicht>\nEinige Erwecker zeigen in ihren Fähigkeiten und morphologischen Abweichungen eine hohe Übereinstimmung. Forscher schließen daraus, dass während des Erweckungsprozesses einige unbekannte Existenzen(einige glauben, es sei eine Kontamination) den Geist dieser Erwecker beeinflusst und ihnen immense Kraft verliehen haben.\nDerzeit bezeichnen die Forscher diese Kraft, die die Existenz der Erwecker beeinflusst, als „Genesis \".\n\n<Title:Genesis-Erwecker>\nGenesis-Erwecker sind „eine andere Version\" des gleichnamigen Erweckers.\nSie besitzen ähnliche Eigenschaften, haben jedoch möglicherweise völlig unterschiedliche Lebenserfahrungen und zeigen in Charakter, Vorlieben und Fähigkeiten mehr Merkmale der „Genesis \".\nAufzeichnungen über Genesis-Erwecker sind äußerst begrenzt, und die Mythag weiß wenig über die Ursachen solcher Phänomene. Ein Forscher hat aufgrund des Erscheinens von Genesis-Erweckern eine Theorie über die Existenz „paralleler Welten\" entwickelt, die jedoch bislang nicht veröffentlicht oder weiter erforscht wurde"
   },
   CollectionHall_49761_Title = {Text = "Genesis"},
   CollectionHall_49762_Desc = {
-    Text = "<Title:Core>\nDer Kern des Erwachers ist das Silber. Selbst wenn der Körper vollständig zerlegt ist, kann der Erwacher wiedererweckt werden, solange das Silber erhalten bleibt.\n\n<Title:Body>\nDer Körper des Erwachers kann aus verschiedenen Materialien bestehen. Die spezifischen Komponenten und die Struktur hängen von den Vorlieben und Eigenschaften des Erwachers selbst ab.\nDer Körper des Erwachers wird nicht im Voraus von den Mitarbeitern der Mythag Universität bereitgestellt, sondern entsteht aus der spirituellen Energie im Silber während der Erweckungszeremonie. Daher müssen bei der Erweckungszeremonie neben dem notwendigen Silber und Silberschlüssel eine große Menge an Materialien vorbereitet werden, damit der Erwacher seinen Körper synthetisieren kann. Häufige Materialien sind im Anhang 3 zu finden.\nZusätzlich gibt es an der Mythag Universität spezialisierte Abteilungen und Forscher, die für die Wartung und Reparatur des Körpers des Erwachers zuständig sind."
+    Text = "<Title:Kerntyp>\nDer Kern der Wachkörper ist der Silberkern. Selbst wenn der Körper vollständig zerfallen ist, kann der Wachkörper wiedererweckt werden, solange der Silberkern noch existiert.\n\n<Title:Körper>\nDie Körper der Wachkörper können aus verschiedenen Materialien bestehen, wobei die spezifischen Materialien und Strukturen mit den Vorlieben und Merkmalen des Wachkörpers verbunden sind.\nDie Körper der Wachkörper werden nicht von den Mitarbeitern der Mythag Universität im Voraus zur Verfügung gestellt, sondern entstehen bei den Erweckungszeremonien durch das Schmelzen der geistigen Energie im Silberkern. Daher müssen bei den Erweckungszeremonien, abgesehen von den erforderlichen Silberkernen und Silberschlüsseln, auch zahlreiche Materialien vorbereitet werden, damit die Wachkörper ihren Körper synthetisieren können. Häufige Materialien sind im Anhang 3 aufgeführt.\nDarüber hinaus gibt es an der Mythag Universität spezialisierte Abteilungen und Forscher, die für die Instandhaltung von Körperverletzungen bei Wachkörpern zuständig sind"
   },
   CollectionHall_49762_Title = {
-    Text = "Komposition des Erwachenden"
+    Text = "Erwachte Struktur"
   },
   CollectionHall_49763_Desc = {
-    Text = "<Title:Daily Life>\nErwacher genießen die gleichen Rechte wie das Personal innerhalb der Mythag Universität. Sie haben das Recht, die Einrichtungen des Campus zu nutzen und Ermittlungspreise zu erhalten.\nWenn Partnerermittler keine Außeneinsätze haben, können sich Erwacher frei auf dem Campus bewegen. Die meisten Erwacher wählen es, ihren früheren Hobbys und Gewohnheiten nachzugehen, um Dinge zu finden, die sie tun möchten; einige entscheiden sich möglicherweise, in Klassenräume zu gehen, um etwas über die aktuelle Ära zu lernen oder sich mit Ermittlern zu unterhalten.\nAußer in wenigen Sonderfällen müssen Erwacher im Allgemeinen nicht essen oder schlafen. Wenn sie jedoch diese Aktivitäten wünschen, wird dies keine negativen Auswirkungen haben.\n\n<Title:Combat>\nUm den Energieverbrauch zwischen Kampfkommando und dem Aufrechterhalten von Verknüpfungen auszugleichen, entwickelte die Mythag Universität ein spezielles Gerät namens \"Gnosis-Übertragung.\" \nDie in den Feldkoffer eingebaute \"Gnosis-Übertragung\" kann die Fähigkeiten der Erwacher in Kartenform übertragen, um so das Kommando über die Erwacher zu ermöglichen."
+    Text = "<Title:Alltag>\nWachkörper genießen an der Mythag Universität die gleichen Rechte wie Angestellte. Sie haben das Recht, auf die Einrichtungen der Universität zuzugreifen und Ermittlungsbelohnungen zu erhalten.\nWenn die Partner-Ermittler keine Außendienstaufträge haben, können die Wachkörper sich frei auf dem Campus bewegen. Die meisten Wachkörper folgen ihren früheren Vorlieben und Gewohnheiten und finden Aktivitäten, die sie interessieren; einige Wachkörper entscheiden sich auch, in den Unterricht zu gehen, um diese Ära zu verstehen, oder sich mit den Ermittlern anzufreunden.\nAbgesehen von einigen besonderen Fällen benötigen Wachkörper grundsätzlich keine Nahrung und Schlaf. Wenn sie jedoch bereit sind, diese Dinge zu tun, hat das keinerlei negative Auswirkungen.\n\n<Title:Kriegführung>\nUm den Energieverbrauch zwischen der Kampfleitung und der Aufrechterhaltung der Verbindung auszubalancieren, hat die Mythag Universität ein spezielles Gerät namens „Gnosis Transfer\" entwickelt.\nDer im Außendienst-Handgepäck integrierte „Gnosis Transfer\" kann die Fähigkeiten von Wachkörpern in Form von Karten übertragen, um die Befehle an die Wachkörper zu erleichtern"
   },
   CollectionHall_49763_Title = {
-    Text = "Verhalten des Erwachenden"
+    Text = "Erwachte Verhalten"
   },
   CollectionHall_49764_Desc = {
-    Text = "<Title:Gründungsdatum>\nA.F.306\n\n<Title:Gründer>\nHerbert Rosenthal\n\n<Title:Übersicht>\nEine radikale private Forschungsorganisation.\nVersuche der menschlichen Evolution durch die Verschmelzung von Menschen mit Auflösungswesen, um in den Clans zu überleben.\nBestehend aus etwa 20 Radikalen, die Unschuldige als Versuchssubjekte betrachten und brutale Methoden anwenden.\nGegründet von Herbert Rosenthal, dem berüchtigten Verräter der Mythag-Universität, der eng mit der Temple Light Church zusammenarbeitete.\nIhr Symbol ist ein flacher Meißel eines Bildhauers, der angeblich den zypriotischen König ehrt, der sich in eine Statue verliebte."
+    Text = "<Title:Gründungsdatum>\nA.F.306\n\n<Title:Gründer>\nHerbert Rosenthal\n\n<Title:Übersicht>\nEine radikale zivile Forschungsorganisation.\nSie versucht, die Evolution zu erreichen, indem sie Menschen mit den Produkten der Auflösung verbindet, um in einer von Katastrophen geplagten Welt zu überleben.\nSie besteht aus mehr als 20 Radikalen, die Unschuldige als Versuchsmaterial betrachten und äußerst grausame Methoden anwenden.\nDer Gründer ist der berüchtigte Verräter Herbert Rosenthal von der Mythag Universität, der enge Zusammenarbeit mit der Tempellicht-Kirche pflegt.\nDas Symbol der Organisation ist ein Flachmeißel, der zum Schnitzen verwendet wird, angeblich um dem saarländischen König zu gedenken, der sich in Statuen verliebte"
   },
   CollectionHall_49764_LockTip = {
-    Text = "Unlock nach Abschluss von Operation Kapitel 3 \"Achtung vor Hunden\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 3 „Vorsicht vor Hunden\""
   },
   CollectionHall_49764_Title = {
     Text = "Bildhauer-Gilde"
   },
   CollectionHall_49765_Desc = {
-    Text = "<Title:Überblick>\nFachleute, die durch spezielle Prozesse an der Mythag-Universität ausgewählt und ausgebildet wurden, besitzen mächtige Geisterkräfte, die es ihnen ermöglichen, die Erschöpfung, die mit der Verknüpfung zu Erwachenden verbunden ist, zu ertragen und spirituelle Befehle an sie zu erteilen.\nSie stehen der Auflösung direkt gegenüber, kämpfen für das Überleben der Menschheit, bleiben jedoch unbekannt. Ermittler, die durch die Auflösung sterben, hinterlassen nicht einmal ihre Namen oder vollständige Akten.\nIhre Namen mögen unbekannt sein, aber mögen ihre Beiträge für immer bestehen bleiben.\n\n<Title:Auswahl>\nBasierend auf der theoretischen Grundlage „Die psychologische Zusammensetzung und das Potenzial von Ermittlern“ wählt Mythag Personen mit starken Geisterkräften aus, indem die Intensität der spirituellen Resonanz zwischen Individuen und Silber-Schlüsseln beobachtet wird.\n\n<Title:Training>\nNach der Auswahl müssen die Ermittler zunächst für ein Jahr in eine Vorbereitungsklasse eintreten.\nDer Trainingsinhalt umfasst die Grundtheorie der Auflösung, eine Einführung in die Silber-Chip-Technologie, Theorien über Erwachende und Grundlagenkurse sowie kampfbezogene Schulungen in grundlegenden körperlichen Fähigkeiten, der Verknüpfung mit Erwachenden und dem Kommandieren von Erwachenden.\n\n<Title:Schlüsselgrabzeremonie>\nNach einem Jahr Studium und bestandenen Prüfungen nehmen die Ermittler an der Schlüsselgrabzeremonie teil, die am Jahrestag der Schule stattfindet.\nWährend der Zeremonie sprechen die Ermittler Eide und lassen ihre Namen auf einem Grabstein einmeißeln.\nAnschließend erhält jeder Ermittler einen Silber-Schlüssel mit einer einzigartigen Nummer, die alle mit dem Buchstaben „I“ beginnen.\nVon diesem Moment an werden sie sich von ihrer Vergangenheit als gewöhnliche Individuen verabschieden. Nach ihrem Tod wird dieser Stein mit ihrem Namen der Beweis ihrer Existenz sein.\n\n<Title:Rücktritt>\nWenn ein Ermittler aus verschiedenen Gründen keine Außenmission durchführen kann, wird Mythag ihre Entscheidung respektieren und sie in sicherere Abteilungen wie Logistik oder Informationsunterstützung versetzen.\nTrotzdem leiden diese zurückgetretenen Ermittler oft unter mentalen und physischen Qualen.\nFür diejenigen, die einen wahren Blick auf eine Ecke der Welt erhascht haben, ist es ein luxuriöser Traum, die verbleibenden Jahre zu leben."
+    Text = "<Title:Übersicht>\nProfessionelle Personen, die nach speziellen Verfahren an der Mythag Universität ausgewählt und ausgebildet wurden, verfügen über immense Geisterkraft, die es ihnen ermöglicht, den Verbrauch durch die Verbindung der Erwecker zu ertragen und ihnen geistige Anweisungen zu erteilen.\nSie stellen sich der Auflösung entgegen und kämpfen für das Überleben der Menschheit, doch sind sie unbekannt. Ermittler, die durch die Auflösung ums Leben kommen, können nicht einmal ihren Namen oder ihre Akte vollständig hinterlassen.\nIhre Namen sind unbekannt, doch möge ihr Verdienst weiterleben.\n\n<Title:Auswahl>\nBasierend auf den theoretischen Grundlagen zu „Geistiger Bestand von Ermittlern und deren Potenzial„ wählt die Mythag durch Beobachtung der Intensität der Geisterresonanz zwischen dem Individuum und dem Silberschlüssel Personen mit starker Geisterkraft aus und bildet sie aus.\n\n<Title:Ausbildung>\nNach der Auswahl müssen die Ermittler zunächst ein einjähriges Vorstudium absolvieren.\nDie Ausbildung beinhaltet Grundlagen der Auflösung, Einführung in die Silberchiptechnologie, Theorien zu den Erweckern und andere Grundkurse sowie Grundfitness, Erwecker-Verbindungen und Erwecker-Kommandowissen.\n\n<Title:Schlüsselgräber-Zeremonie>\nNach einem Jahr des Lernens und der bestandenen Prüfungen nehmen die Ermittler an einer Zeremonie teil, die am Jahrestag der Universität stattfindet.\nBei der Zeremonie sprechen die Ermittler ihr Gelöbnis und ritzen ihren Namen auf einen Grabstein.\nAnschließend erhält jeder Ermittler einen Silberchip mit einer einzigartigen Nummer, deren Anfangsbuchstabe stets „I„ ist.\nVon nun an verabschieden sie sich von ihrem früheren Leben als normale Menschen. Nach ihrem Tod wird dieser Stein, der ihre Namen trägt, einen Beweis für ihre Existenz darstellen.\n\n<Title:Rücktritt>\nSollte ein Ermittler aus verschiedenen Gründen nicht in der Lage sein, Außendienstaufgaben auszuführen, respektiert die Mythag dies und versetzt ihn in sicherere Abteilungen wie Logistik oder Informationssupport.\nDennoch leiden diese ausgeschiedenen Ermittler oft körperlich und geistig. Für jene, die einen Blick auf einen Teil der wahren Welt erhaschen konnten, ist ein ruhiges Verweilen im Alter eine luxuriöse Illusion"
   },
   CollectionHall_49765_Title = {Text = "Ermittler"},
   CollectionHall_49766_Desc = {
-    Text = "<Title:Überblick>\nBesondere Individuen unter den Ermittlern, die stärkere Geister als gewöhnliche Ermittler besitzen.\nSie haben eine höhere Autorität als Ermittler und erhalten Zugang zu tieferen Geheimnissen. Die Aufgaben, die sie übernehmen, sind oft die komplexesten und schwierigsten.\nIn diesem langen Krieg gegen die Auflösung stehen sie an der Spitze der Menschheit.\n\n<Title:Auswahl>\nTypischerweise werden besondere Individuen von Mythags während des Auswahlprozesses der Ermittler ausgewählt.\nWenn ein Individuum besonders stark auf den silbernen Schlüssel reagiert, werden die Auswahlkommissionen beurteilen, ob dieses Individuum als Hüter ausgebildet werden kann, basierend auf den Beschreibungen und Einträgen im \"Geistzusammensetzung und Potenzial des Hüters\", ergänzt durch eine Beobachtungsphase.\n\n<Title:Ausbildung>\nNeben grundlegenden Theoriekursen und Kampfausbildung durchlaufen die Hüter zusätzlich ein Training der Geisterkraft.\nSie arbeiten mit den Erwachenden zusammen und führen Feldaufgaben früher als andere Ermittler durch, um ihre Fähigkeiten zu verfeinern.\n\n<Title:Schlüsselgrabzeremonie>\nNach der Bewertung nehmen die Hüter an der Schlüsselgrabzeremonie zusammen mit regulären Ermittlern teil, um ihren eigenen silbernen Schlüssel zu erwerben.\nIm Gegensatz zu den Ermittlern beginnen die Nummern der silbernen Schlüssel der Hüter mit \"K\".\nVon diesem Zeitpunkt an wird der silberne Schlüssel zu einem Zeichen der Identität der Hüter und bietet bedeutende Unterstützung für zukünftige Feldaufgaben.\n\n<Title:Hüter und Erwachende>\nHüter können die Kräfte der Erwachenden nutzen, um gegen die Auflösung zu kämpfen. Daher ist die Fähigkeit, Erwachende im Kampf zu kommandieren, besonders wichtig.\nSie durchlaufen in der Vorbereitungsphase ein rigoroses Kommando-Training und müssen nach der Schlüsselgrabzeremonie an einer vom Vorgesetzten geleiteten Feldaufgabe mit ihrem zugewiesenen Erwachten teilnehmen, um sicherzustellen, dass sie zukünftige Feldaufgaben unabhängig ausführen können.\n\n<Title:Ruhestand>\nWenn ein Hüter aus irgendeinem Grund nicht in der Lage ist, Feldaufgaben auszuführen, respektieren die Mythags seine Entscheidung und versetzen ihn in sicherere Abteilungen wie Logistik oder Informationsunterstützung.\nHüter können in den Ruhestand treten, indem sie ihren Schlüssel zurückgeben, ihre Akten versiegeln und Vertraulichkeitsvereinbarungen unterzeichnen, aber bisher haben nur sehr wenige dies getan."
+    Text = "<Title:Übersicht>\nSpezielle Individuen unter den Ermittlern, die über stärkere mentale Kräfte verfügen.\nSie haben höhere Befugnisse und Zugang zu tieferem Wissen. Sie übernehmen oft die komplexesten und schwierigsten Aufgaben.\nIm langen Krieg gegen die Korrosion stehen sie an vorderster Front der Menschheit.\n\n<Title:Auswahl>\nNormalerweise werden sie bei der Auswahl der Ermittler von Missaga entdeckt.\nWenn ein Individuum besonders stark auf den Silberschlüssel reagiert, wird es nach den Beschreibungen und Kriterien in „Mentale Struktur und Potenzial der Geheimnisträger„ und einer gewissen Beobachtungszeit als Geheimnisträger ausgewählt.\n\n<Title:Ausbildung>\nNeben den grundlegenden Theoriekursen und Kampfausbildungen erhalten Geheimnisträger zusätzliches mentales Training.\nSie kommen früher mit den Erwachenden in Kontakt und führen Außeneinsätze durch, um ihre Fähigkeiten zu schärfen.\n\n<Title:Schlüsselgrab-Zeremonie>\nNach bestandener Prüfung nehmen die Geheimnisträger zusammen mit den Ermittlern an der Schlüsselgrab-Zeremonie teil und erhalten ihren eigenen Silberschlüssel.\nIm Gegensatz zu den Ermittlern beginnt die Nummer des Silberschlüssels der Geheimnisträger mit „K„.\nDer Silberschlüssel wird zum Identifikationsmerkmal der Geheimnisträger und unterstützt sie bei zukünftigen Außeneinsätzen.\n\n<Title:Geheimnisträger und Erwachende>\nGeheimnisträger nutzen die Kraft der Erwachenden im Kampf gegen die Korrosion. Daher ist die Fähigkeit, die Erwachenden zu führen, besonders wichtig.\nBereits in der Vorbereitungsphase erhalten sie strenge Ausbildung in der Führung und müssen nach der Schlüsselgrab-Zeremonie unter Aufsicht eines Lehrers einen Außeneinsatz mit ihrem Erwachenden durchführen, um ihre Fähigkeit zur eigenständigen Durchführung von Außeneinsätzen zu gewährleisten.\n\n<Title:Rücktritt>\nWenn Geheimnisträger aus verschiedenen Gründen keine Außeneinsätze mehr durchführen können, respektiert Missaga dies und versetzt sie in sicherere Abteilungen wie Logistik oder Informationsunterstützung.\nGeheimnisträger können durch Rückgabe des Schlüssels, Archivierung ihrer Akten und Unterzeichnung einer Geheimhaltungsvereinbarung zurücktreten, aber bisher haben dies nur wenige getan"
   },
   CollectionHall_49766_Title = {Text = "Schutzherr"},
   CollectionHall_49767_Desc = {
-    Text = "<Title:Erwecker-Verknüpfung>\nWährend des Formungsprozesses sind Erwecker unbekannter Verschmutzung ausgesetzt, was sie sehr anfällig für Wahnsinn macht. Daher müssen Ermittler Geisterverknüpfungen herstellen, um ihren Geist zu stabilisieren. Für die Mehrheit der Ermittler erfordert das Formen einer Verknüpfung mit Erweckern jedoch die Macht eines Silberschlüssels.\nEin Silberschlüssel erhöht den Geist des Besitzers, sodass er langfristige Verknüpfungen mit Erweckern aufrechterhalten, sie im Kampf befehligen und Unterstützung mit Geistkraft bieten kann. Darüber hinaus können die Besitzer auch bestimmte Unterstützung für Erwecker durch den Silberschlüssel anbieten.\nTheoretisch gilt: Je stärker die Geistintensität des Besitzers, desto mehr Erwecker kann er verknüpfen. Bisher war jedoch nur eine Person in der Lage, den mentalen Druck einer Verknüpfung mit mehreren Erweckern zu ertragen.\n\n<Title:Erweckungszeremonie>\nDie durch einen Silberschlüssel durchgeführte Erweckungszeremonie ist ein verpflichtender Kurs für jeden Ermittler.\nWährend der Erweckungszeremonie verstärkt der Silberschlüssel die Wahrnehmung des Benutzers für das Ziel-Silber, unterstützt die Verbesserung der Formung des Kerns und führt letztendlich zu einem Erwecker mit besonderen Fähigkeiten.\n\n<Title:Geistverfolgung und Lokalisierung>\nWenn er von einem Erwecker getrennt ist, kann der Besitzer einen Silberschlüssel verwenden, um durch \"Geistverfolgung\" grob Geister zu lokalisieren, die den Eigenschaften des Erweckers entsprechen.\nDas garantiert jedoch nicht, dass jeder lokalisierte Geist ein Verbündeter ist. Daher bleiben Sie ruhig, wenn Sie die \"Geistverfolgung\" durchführen.\n\n<Title:Rissschließung>\nBesitzer können Silberschlüssel verwenden, um Auflösungsrisse zu schließen. Für weitere Details siehe Auflösungsriss - Reaktionsmethoden."
+    Text = "<Title:Erwecker-Verbindung>\nDie Erwecker erleben während des Formungsprozesses unbekannte Kontamination, was sie leicht in den Wahnsinn treiben kann. Daher müssen die Ermittler eine Geisterverbindung eingehen, um den Geist zu stabilisieren. Für die meisten Ermittler erfordert die Verbindung mit den Erweckern die Kraft des Silberschlüssels.\nDer Silberschlüssel kann die geistige Stärke des Inhabers erhöhen, sodass dieser über einen längeren Zeitraum mit den Erweckern verbunden bleibt, diese im Kampf anleiten und geistige Unterstützung bieten kann. Zudem kann der Inhaber den Erweckern durch den Silberschlüssel eine gewisse Hilfe leisten.\nTheoretisch gilt: Je größer die geistige Stärke des Inhabers ist, desto mehr Erwecker kann er verbinden. Bisher gibt es jedoch nur eine Person, die die geistige Belastung durch die Verbindung mit mehreren Erweckern ertragen kann.\n\n<Title:Erweckungszeremonie>\nDie von einem Silberschlüssel geleitete Erweckungszeremonie ist eine Pflichtveranstaltung für jeden Ermittler.\nIn der Erweckungszeremonie kann der Silberschlüssel die Wahrnehmung des Benutzers gegenüber dem Ziel-Silberkern verstärken und helfen, die Formung des Silberkerns zu intensivieren, sodass er schließlich zu einem Erwecker mit besonderen Fähigkeiten wird.\n\n<Title:Geisterverfolgung und Standortbestimmung>\nWenn der Inhaber von den Erweckern getrennt wird, kann er den Silberschlüssel verwenden, um durch „Geisterverfolgung\" den Geist, der zu den Merkmalen der Erwecker passt, grob zu lokalisieren.\nAber das bedeutet nicht, dass jeder gefundene Geist ein Freund ist, daher sollte man während der „Geisterverfolgung\" unbedingt ruhig bleiben.\n\n<Title:Schließung des Risses>\nDer Inhaber kann den D-Riss mit dem Silberschlüssel schließen. Siehe D-Riss - Umgangsweise"
   },
   CollectionHall_49767_Title = {
-    Text = "Anwendung des Silberschlüssels"
+    Text = "Silberschlüssel Anwendung"
   },
   CollectionHall_49768_Desc = {
-    Text = "<Title:Überblick>\nJeder Hüter besitzt einzigartige Spezialfähigkeiten.\nLaut den Archiven von Mythag umfassen die bekannten Fähigkeiten der Hüter das Erinnerungslesen, das Teilen von Emotionen und die psychologische Wahrnehmung, unter anderem.\n\n<Title:Erster Generation Hüter>\nDer erste Generation Hüter ist Alistair Owens.\nFür die meisten Menschen ist er nur ein flüchtiger Schatten in den Ritzen der Geschichte, bekannt nur einer ausgewählten Gruppe, die sich dessen bewusst ist, dass er noch in den Tiefen von Mythag wohnt.\nEs wird gesagt, dass er nicht aufrecht gehen kann, was ein „notwendiges Opfer“ für Mythag war.\nDas kosteneffektivste Werkzeug von Mythag—sein Magen—wurde bereits vollständig entfernt, wodurch die Notwendigkeit für Nahrung eliminiert und die Essensausgaben erheblich gesenkt wurden.\n\n<Title:Neuer Hüter>\nDie Fähigkeiten des neuen Hüters sind zweifellos die einzigartigsten.\nSie können durch einen bestimmten Gegenstand, eine Emotion oder eine Erinnerung Einblicke auslösen, die den Silber Schlüssel stimulieren, um neue Kräfte freizusetzen—dies hat fast das Verständnis von Fachwissenschaftlern und Historikern auf den Kopf gestellt.\nJeder weiß, dass dieser Hüter dazu bestimmt ist, eine neue Welle der Turbulenzen auszulösen.\nDie Frage ist, wohin wird dieser Sturm sie führen?"
+    Text = "<Title:Übersicht>\nJeder Geheimnishüter hat einzigartige Fähigkeiten.\nLaut den Missaga-Archiven sind derzeit bekannte Fähigkeiten der Geheimnishüter Gedächtnislesen, Emotionsteilung und psychische Wahrnehmung.\n\n<Title:Erster Geheimnishüter>\nDer erste Geheimnishüter war Alistair Owens.\nFür die meisten ist er nur ein Schatten in den Ritzen der Geschichte, nur wenige wissen, dass er immer noch im Untergrund von Missaga wacht.\nEr kann nicht aufrecht gehen, angeblich ein „notwendiges Opfer\" für Missaga.\nMissagas kosteneffizientestes Werkzeug – sein Magen wurde vollständig entfernt, er braucht weder Essen noch Trinken, was eine Menge Verpflegungskosten spart.\n\n<Title:Neuer Geheimnishüter>\nDer neue Geheimnishüter hat zweifellos die einzigartigsten Fähigkeiten.\nEr kann durch ein Objekt, eine Emotion oder eine Erinnerung Erkenntnisse auslösen und den Silbernen Schlüssel zu neuen Kräften anregen – das hat das Wissen von Fachleuten und Historikern fast umgeworfen.\nJeder weiß, dass dieser Geheimnishüter eine neue Welle auslösen wird.\nDie Frage ist, wohin wird diese Welle sie führen?"
   },
   CollectionHall_49768_Title = {
-    Text = "Spezialwächter und Fähigkeit"
+    Text = "Spezialwächter und Fähigkeiten"
   },
   CollectionHall_49964_Title = {
-    Text = "01 Rätsel des östlichen Bezirks"
+    Text = "01 Ost-Geheimnis"
   },
   CollectionHall_49965_Title = {
-    Text = "06 verdrehte Sterne"
+    Text = "06 verzerrte Sterne"
   },
   CollectionHall_49967_Title = {
-    Text = "04 wo die Stille herrscht"
+    Text = "04 In der Stille"
   },
   CollectionHall_49991_Title = {
     Text = "03 Vorsicht vor Hunden"
   },
   CollectionHall_50001_Title = {
-    Text = "05 Auge des Sturms"
+    Text = "05 Sturm Auge"
   },
   CollectionHall_50159_Title = {
-    Text = "Dock und Frachtschiff"
+    Text = "Kai und Frachtschiff"
   },
   CollectionHall_50161_Title = {Text = "Elworth"},
-  CollectionHall_50178_Title = {Text = "Remouahe"},
-  CollectionHall_50182_Title = {Text = "Wilderness"},
-  CollectionHall_50190_Title = {
-    Text = "Arbeitsstätte"
-  },
-  CollectionHall_50202_Title = {Text = "Mirage"},
+  CollectionHall_50178_Title = {Text = "Lemwashi"},
+  CollectionHall_50182_Title = {Text = "Wildnis"},
+  CollectionHall_50190_Title = {Text = "Waisenhaus"},
+  CollectionHall_50202_Title = {Text = "Illusion"},
   CollectionHall_50211_Title = {
-    Text = "Londinium Innenraum"
+    Text = "Innenraum von Lentini"
   },
   CollectionHall_50265_Title = {
     Text = "Wachsfigurenkabinett"
   },
-  CollectionHall_50271_Title = {
-    Text = "Roggenstadt"
-  },
+  CollectionHall_50271_Title = {Text = "Stadt Lai"},
   CollectionHall_51019_Desc = {
-    Text = "<Title:Gründungsdatum>\nVor der Großen Flut\n\n<Title:Gründer>\nUnbekannt\n\n<Title:Übersicht>\nEin nomadisches Volk, das sich vom Assyrischen Reich abgespalten hat.\nVersteckt inmitten der heftigen Stürme der Lemwash-Wüste leben sie auf sehr primitive Weise und kommunizieren selten mit Außenstehenden. Das Aram-Volk verehrt den \"Mutterbaum des Überflusses\" und verlässt sich auf dessen außergewöhnliche Fortpflanzungsfähigkeiten sowie das heilige Flusswasser, um ihre Bevölkerungszahl aufrechtzuerhalten.\nNach dem \"Lemwash-Zwischenfall\" verschwand das Aram-Volk spurlos, ohne weitere Nachrichten."
+    Text = "<Title:Gründungsdatum>\nVor den Massenansammlungen\n\n<Title:Gründer>\nUnbekannt\n\n<Title:Übersicht>\nEin nomadisches Volk, das aus dem Zerfall des Assyrischen Reiches hervorgegangen ist.\nVerborgen in den heftigen Stürmen der Lemuwashi-Wüste leben sie äußerst primitiv und haben kaum Kontakt zur Außenwelt. Die Aram glauben an den „Mutterbaum\" und erhalten ihre Bevölkerungsgröße durch die außergewöhnlichen Fortpflanzungsfähigkeiten des Mutterbaums und des heiligen Flusswassers.\nNach der „Lemuwashi-Operation\" verschwand der Aram-Stamm, ohne jegliches Lebenszeichen"
   },
   CollectionHall_51019_LockTip = {
-    Text = "Verfügbar nach Abschluss des Kapitels 7 der Operation \"Fluss des Verlangens\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 7 „Fluss der Begierde\""
   },
-  CollectionHall_51019_Title = {Text = "Aramiten"},
+  CollectionHall_51019_Title = {
+    Text = "Arlan-Stamm"
+  },
   CollectionHall_51038_Title = {
-    Text = "07 Fluss des Wunsches"
+    Text = "07 Fluss der Begierde"
   },
   CollectionHall_51373_Title = {
     Text = "Unvorhersehbares"
   },
   CollectionHall_51374_Desc = {
-    Text = "<Title:Profil>\nProfessor an der Mythag Universität, sozialer Aktivist und Adliger.\nEinst ein wohlhabender Playboy, der an harmlosen Verbrechen beteiligt war, berühmt sowohl im Untergrund als auch in der Gesellschaft.\nÜberlebte ein Familienschlachten durch Kultisten. Seitdem weiß nur er, was wirklich geschehen ist.\nPflegevater von Ramona, spricht jedoch nicht über ihre Herkunft.\nVersagte in seiner Jugend in allen Fächern, wurde später Professor an der Mythag Universität.\nBekannt für seinen extravaganten Lebensstil, doch romantische Gerüchte über ihn sind nie aufgetaucht.\nIm Wesentlichen ein Mann voller Widersprüche."
+    Text = "<Title:Einführung>\nProfessor an der Mythag Universität, Sozialaktivist, Adliger.\nEhemals ein verschwenderischer Playboy, beging er einige harmlose Verbrechen und genoss in beiden Welten, der guten und der schlechten, Bekanntheit.\nSpäter wurde seine Familie von einem Kult ausgelöscht, und er wurde der einzige Überlebende. Was danach geschah, kann nur er selbst erklären.\nObwohl er Ramonas Adoptivvater ist, schweigt er über Rams Herkunft.\nAls er jung war, hatte er in jedem Fach versagt, aber er wurde Professor an der Mythag Universität.\nEr ist ein Freigeist, der jedoch nie mit irgendwelchen Frauen oder Männern in einen Skandal verwickelt war.\nInsgesamt ist er ein Widerspruch in sich"
   },
   CollectionHall_51374_LockTip = {
-    Text = "Wird nach dem Abschluss des Prologs freigeschaltet"
+    Text = "Freischaltung nach Abschluss des Prologs"
   },
   CollectionHall_51374_Title = {Text = "Dexter"},
   CollectionHall_51375_Desc = {
-    Text = "<Title:Introduction>\nDexters Adoptivtochter und der vertrauenswürdigste Ermittlungsbegleiter des Hauptcharakters.\nNachdem sie in verschiedenen Abteilungen der Akademie aufgewachsen ist, verfügt sie über ein erhebliches Verständnis des D-Phänomens, der Erwachter und anderer verwandter Kenntnisse.\n\nIn jungen Jahren sehnte sich Ramona einmal nach ihren \"biologischen Eltern.\" Doch dank der Fürsorge und Liebe von Dexter und ihren Lehrern betrachtet sie die Akademie längst als ihr wahres Zuhause.\n\nRuhig, rational und angemessen freundlich, zeigt sie keinerlei Anzeichen von \"Seltsamkeit\" — unter den exzentrischen Menschen von Mythag sticht ihre \"Normalität\" deutlich hervor.\nObwohl sie oft einen kalten Ausdruck trägt, verstehen diejenigen, die sie gut kennen, dass es sich lediglich um die Ermüdung eines \"Genies\" handelt"
+    Text = "<Title:Einführung>\nAdoptivtochter von Dexter, die vertrauteste Ermittlungsbegleiterin der Hauptfigur.\nHat schon in jungen Jahren in verschiedenen Fachbereichen der Akademie viel Zeit verbracht und besitzt ein beträchtliches Wissen über das D-Phänomen, Erwecker und andere Themen.\n\nIm Kindesalter hatte Ramona einst eine Sehnsucht nach ihren „leiblichen Eltern \", aber unter der Fürsorge und Zuwendung von Dexter und den Lehrern hat sie die Akademie längst als ihr wahres Zuhause angenommen.\n\nIhre Ruhe, Rationalität und angemessene Güte machen sie völlig „normal\"– im Gegensatz zu der Gruppe von Sonderlingen in Mythag sticht ihre „Normalität \" hervor.\nObwohl sie oft einen ernsten Gesichtsausdruck trägt, wissen die, die sie kennen, dass dies nur die Ermüdung des „Genies\" ist"
   },
   CollectionHall_51375_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Ramona\" frei"
+    Text = "Nach dem Erwecken von „Ramona\" freigeschaltet"
   },
   CollectionHall_51375_Title = {Text = "Ramona"},
   CollectionHall_51386_LockTip = {
@@ -3593,7 +3934,7 @@ Rein, unbefleckt und wahr.]]
   },
   CollectionHall_51391_Title = {Text = "Illusion"},
   CollectionHall_51392_LockTip = {
-    Text = "Silber auf der Erkundungskarte freischalten"
+    Text = "Silberkern kann auf der Erkundungskarte erhalten werden, um freigeschaltet zu werden"
   },
   CollectionHall_51392_Title = {
     Text = "Ausgangspunkt"
@@ -3612,19 +3953,19 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz Kapitel 4-10 freigeschaltet werden"
   },
   CollectionHall_51395_Title = {
-    Text = "Unbegreiflicher Schatte"
+    Text = "Unbekannter Schatten"
   },
   CollectionHall_51396_LockTip = {
     Text = "Kann in Ermittlungseinsatz Kapitel 7-18 freigeschaltet werden"
   },
   CollectionHall_51396_Title = {
-    Text = "Unzeugbares"
+    Text = "Unbezeugbares"
   },
   CollectionHall_51397_LockTip = {
     Text = "Kann in Kapitel 1–10 freigeschaltet werden"
   },
   CollectionHall_51397_Title = {
-    Text = "Nirgendwohin zu rennen"
+    Text = "Kein Entkommen"
   },
   CollectionHall_51398_LockTip = {
     Text = "Kann in Kapitel 1–11 freigeschaltet werden"
@@ -3654,13 +3995,13 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann in Kapitel 1–13 freigeschaltet werden"
   },
   CollectionHall_51402_Title = {
-    Text = "Danksagungshymne"
+    Text = "Dankeshymne"
   },
   CollectionHall_51403_LockTip = {
     Text = "Kann in Kapitel 1–9 freigeschaltet werden"
   },
   CollectionHall_51403_Title = {
-    Text = "Vergangene Ära"
+    Text = "Vergangenheit"
   },
   CollectionHall_51404_LockTip = {
     Text = "Kann in Kapitel 6-1 freigeschaltet werden"
@@ -3677,18 +4018,18 @@ Rein, unbefleckt und wahr.]]
   CollectionHall_51406_LockTip = {
     Text = "Kann in Kapitel 1-8 freigeschaltet werden"
   },
-  CollectionHall_51406_Title = {Text = "Spanner"},
+  CollectionHall_51406_Title = {Text = "Spähen"},
   CollectionHall_51407_LockTip = {
     Text = "Kann in Kapitel 4–2 freigeschaltet werden"
   },
   CollectionHall_51407_Title = {
-    Text = "Verlangen nach Ausdruck"
+    Text = "Drang, sich auszudrücken"
   },
   CollectionHall_51408_LockTip = {
     Text = "Kann in Kapitel 1–9 freigeschaltet werden"
   },
   CollectionHall_51408_Title = {
-    Text = "Nutzlose Informationen"
+    Text = "Unbrauchbare Information"
   },
   CollectionHall_51409_LockTip = {
     Text = "Kann in Kapitel 8-3 freigeschaltet werden"
@@ -3709,7 +4050,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Die Verheißung des Agenten"
   },
   CollectionHall_51412_LockTip = {
-    Text = "Freigeschaltet in: Ereignis \"Fest der Flammen\""
+    Text = "Kann im Ereignis „Brennende Gruppenfest\" freigeschaltet werden"
   },
   CollectionHall_51412_Title = {
     Text = "Geheime Befehle"
@@ -3763,47 +4104,47 @@ Rein, unbefleckt und wahr.]]
   CollectionHall_51421_LockTip = {
     Text = "Kann in Kapitel 2-1 freigeschaltet werden"
   },
-  CollectionHall_51421_Title = {Text = "Finale"},
+  CollectionHall_51421_Title = {Text = "Spähen"},
   CollectionHall_51422_LockTip = {
     Text = "Kann in Kapitel 1–13 freigeschaltet werden"
   },
   CollectionHall_51422_Title = {
-    Text = "Grenzen des Egos"
+    Text = "Selbstgrenze"
   },
   CollectionHall_51423_LockTip = {
     Text = "Kann im Sternekapitel Kapitel 4-11 freigeschaltet werden"
   },
   CollectionHall_51423_Title = {
-    Text = "Aus der stellarischen Welt"
+    Text = "Aus der Sternenwelt"
   },
   CollectionHall_51424_LockTip = {
     Text = "Kann in Kapitel 5–11 freigeschaltet werden"
   },
   CollectionHall_51424_Title = {
-    Text = "Freiheit des Bewusstseins"
+    Text = "Freies Bewusstsein"
   },
   CollectionHall_51425_LockTip = {
     Text = "Kann in Kapitel 1–10 freigeschaltet werden"
   },
   CollectionHall_51425_Title = {
-    Text = "Leidensverblassung"
+    Text = "Leid auflösen"
   },
   CollectionHall_51426_LockTip = {
     Text = "Kann in Kapitel 3-9 freigeschaltet werden"
   },
   CollectionHall_51426_Title = {
-    Text = "Schrei der Herausforderung"
+    Text = "Der Schrei des Unwillens"
   },
   CollectionHall_51427_LockTip = {
     Text = "Kann in Kapitel 1-5 freigeschaltet werden"
   },
   CollectionHall_51427_Title = {
-    Text = "Ecke voller Schönheit"
+    Text = "Niedliche Ecke"
   },
   CollectionHall_51428_LockTip = {
     Text = "Kann in Kapitel 3–2 freigeschaltet werden"
   },
-  CollectionHall_51428_Title = {Text = "Puls"},
+  CollectionHall_51428_Title = {Text = "Anstacheln"},
   CollectionHall_51429_LockTip = {
     Text = "Kann in Kapitel 6–2 freigeschaltet werden"
   },
@@ -3820,7 +4161,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann in Kapitel 1–13 freigeschaltet werden"
   },
   CollectionHall_51431_Title = {
-    Text = "Auge des Behemoths"
+    Text = "Auge des Kolosses"
   },
   CollectionHall_51432_LockTip = {
     Text = "Kann im Einsatzprotokoll „Blutfarbe\" – „Our Faults\" freigeschaltet werden"
@@ -3860,13 +4201,13 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann in Kapitel 2-8 freigeschaltet werden"
   },
   CollectionHall_51438_Title = {
-    Text = "\"prisoner\" -> \"Gefangener\""
+    Text = "„Gefangener\""
   },
   CollectionHall_51439_LockTip = {
     Text = "Kann in Kapitel 2-8 freigeschaltet werden"
   },
   CollectionHall_51439_Title = {
-    Text = "\"depths of the cave\"  -> \"Tiefen der Höhle\""
+    Text = "„Tief in der Höhle\""
   },
   CollectionHall_51440_LockTip = {
     Text = "Kann in Sternekapitel Kapitel 3-1 freigeschaltet werden"
@@ -3905,25 +4246,25 @@ Rein, unbefleckt und wahr.]]
     Text = "Gerechtigkeit"
   },
   CollectionHall_51446_LockTip = {
-    Text = "Freigeschaltet in: Ereignis \"Abgrund Opfer\""
+    Text = "Kann im Ereignis „Opfer des Abgrunds\" freigeschaltet werden"
   },
   CollectionHall_51446_Title = {
     Text = "Tremor der Erde"
   },
   CollectionHall_51447_LockTip = {
-    Text = "Freigeschaltet in: Ereignis \"Abgrund Opfer\""
+    Text = "Kann im Ereignis „Opfer des Abgrunds\" freigeschaltet werden"
   },
   CollectionHall_51447_Title = {
     Text = "Das Brüllen des Ozeans"
   },
   CollectionHall_51448_LockTip = {
-    Text = "Freigeschaltet in: Ereignis \"Abgrund Opfer\""
+    Text = "Kann im Ereignis „Opfer des Abgrunds\" freigeschaltet werden"
   },
   CollectionHall_51448_Title = {
     Text = "Pestinvasion"
   },
   CollectionHall_51449_LockTip = {
-    Text = "Freigeschaltet in: Ereignis \"Abgrund Opfer\""
+    Text = "Kann im Ereignis „Opfer des Abgrunds\" freigeschaltet werden"
   },
   CollectionHall_51449_Title = {
     Text = "Begrüße, Göttliches Reich"
@@ -3955,7 +4296,9 @@ Rein, unbefleckt und wahr.]]
   CollectionHall_51454_LockTip = {
     Text = "Kann in Kapitel 1–7 freigeschaltet werden"
   },
-  CollectionHall_51454_Title = {Text = "Silberruf"},
+  CollectionHall_51454_Title = {
+    Text = "Silberner Ruf"
+  },
   CollectionHall_51455_Desc = {
     Text = "Ein heiliger Teil.\nTrotz der Trennung vom Körper sind seine Spuren überall"
   },
@@ -4161,7 +4504,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_51479_Title = {
-    Text = "<WhiteQuality:Schmerzmittel>"
+    Text = "<WhiteQuality:Schmerztabletten>"
   },
   CollectionHall_51480_Desc = {
     Text = "Die Knochen, in der privaten Sammlung eines Sammlers ausgestellt.\nDer Sammler war besessen von dem schönen Leuchten, bewunderte es Tag und Nacht und verdorrte schließlich, wurde schließlich zu seinem Gleichgesinnten"
@@ -4179,7 +4522,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_51481_Title = {
-    Text = "<WhiteQuality: Damenhandtasche>"
+    Text = "<WhiteQuality:Damentasche>"
   },
   CollectionHall_51482_Desc = {
     Text = "Nur im Notfall, besser nicht essen"
@@ -4386,7 +4729,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_51504_Title = {
-    Text = "<WhiteQuality:Verfeinertes Prothesenauge>"
+    Text = "<WhiteQuality:Künstliches Auge>"
   },
   CollectionHall_51505_Desc = {
     Text = "Einst geopferte Gegenstände"
@@ -4512,7 +4855,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_51518_Title = {
-    Text = "<WhiteQuality:Alter Schiffsanker>"
+    Text = "<WhiteQuality:Alter Anker>"
   },
   CollectionHall_51519_Desc = {
     Text = "Zwei eng verbundene „Herzen“"
@@ -4623,7 +4966,7 @@ Rein, unbefleckt und wahr.]]
     Text = "<WhiteQuality:Frühlingsopfer>"
   },
   CollectionHall_51531_Desc = {
-    Text = "Willkommen im Wunderland-Zirkus von Fräulein Casiah! Sei vorsichtig, berühre die magischen Gegenstände nicht. Wenn du gebissen wirst, könnte es schlimm ausgehen.\nDas letzte Mal, als es Blut schmeckte, war das Ergebnis schrecklich.\n\nDer Zylinder zwinkerte, als wäre er bereit, hervorzutreten."
+    Text = "Willkommen im Wunderlandzirkus von Miss Casiah! Sei vorsichtig und berühre die magischen Gegenstände nicht unbedacht. Wenn du nicht aufpasst und gebissen wirst, wird das unangenehm.\nImmerhin, die letzte Blutprobe hat schreckliche Folgen gehabt.\n\nDer Zylinder zwinkerte, als ob er jederzeit aus seinem Kokon schlüpfen würde"
   },
   CollectionHall_51531_LockTip = {
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
@@ -4710,7 +5053,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_51540_Title = {
-    Text = "<RedQuality:Umgekehrte Sicht>"
+    Text = "<RedQuality:Umgekehrte Betrachtung>"
   },
   CollectionHall_51541_Desc = {
     Text = "Eine liebevolle Mutter, die die Wunden des Herzens näht"
@@ -4728,7 +5071,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_51542_Title = {
-    Text = "<OrangeQuality:Industriekammerehrenmedaille>"
+    Text = "<OrangeQuality:Gildenmedaille>"
   },
   CollectionHall_51543_Desc = {
     Text = "Jemand blieb für immer in jenem Sommer"
@@ -4743,7 +5086,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Deine Führung führt nur in die Irre"
   },
   CollectionHall_51544_LockTip = {
-    Text = "Freigeschaltet in: Ereignis \"Fleischliche Wünsche\""
+    Text = "Kann im Ereignis „Fleischliche Begierden\" freigeschaltet werden"
   },
   CollectionHall_51544_Title = {
     Text = "<OrangeQuality:Sextant>"
@@ -4809,7 +5152,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_51551_Title = {
-    Text = "<OrangeQuality:Die Schönheit des Verlusts>"
+    Text = "<OrangeQuality:Verlorene Schönheit>"
   },
   CollectionHall_51552_Desc = {
     Text = "Es sollte nur eine normale Achatmusterung sein. Wahrscheinlich"
@@ -4935,7 +5278,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_51565_Title = {
-    Text = "<OrangeQuality:Silbernes Differenzialmotor>"
+    Text = "<OrangeQuality:Silberne Differenzmaschine>"
   },
   CollectionHall_51566_Desc = {
     Text = "Zwillinge sind ein Geschenk der alten Zeit, ein Gleichnis für die Zukunft"
@@ -5169,7 +5512,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Kann im Ermittlungseinsatz freigeschaltet werden"
   },
   CollectionHall_51592_Title = {
-    Text = "<WhiteQuality:\"Huldigung an die Freiheit\">"
+    Text = "<WhiteQuality:„Freiheit ehren“>"
   },
   CollectionHall_51593_Desc = {
     Text = "Es hat unzählige freiwillige oder unfreiwillige Geheimnisse weitergegeben"
@@ -5304,23 +5647,23 @@ Rein, unbefleckt und wahr.]]
     Text = "Blut und Sand"
   },
   CollectionHall_56259_Title = {
-    Text = "Der Fall eines Riesen"
+    Text = "Der Fall des Riesen"
   },
   CollectionHall_56260_Title = {
     Text = "Blasser Nachkomme"
   },
   CollectionHall_56267_Title = {
-    Text = "Ein Ritterwunsch"
+    Text = "Ritterwunsch"
   },
   CollectionHall_56269_Title = {Text = "Blutfarbe"},
   CollectionHall_56270_Title = {
     Text = "Wie eine Melodie geschnitzt"
   },
   CollectionHall_56276_Title = {
-    Text = "Verdrehter Kern"
+    Text = "Verzerrter Kern"
   },
   CollectionHall_56279_Title = {
-    Text = "Eadem omnia"
+    Text = "Alles wie immer"
   },
   CollectionHall_56285_Title = {
     Text = "Ruhige Spaltung"
@@ -5342,40 +5685,40 @@ Rein, unbefleckt und wahr.]]
     Text = "Brennende Gruppenfest"
   },
   CollectionHall_56359_LockTip = {
-    Text = "Nach dem Abschluss der Sonderoperation \"Rose residiert: Zuhause\" freigeschaltet"
+    Text = "Durchspielen der Sonderoperation „Erdreich der Rose: Zuhause\" freigeschaltet"
   },
   CollectionHall_56359_Title = {
-    Text = "Ein Blumenstrauß für den Frühling"
+    Text = "Blumenstrauß für den Frühling"
   },
   CollectionHall_56369_Title = {
     Text = "Welt der Poesie"
   },
   CollectionHall_57597_Desc = {
-    Text = "<Title:Einführung>\nDer derzeitige Bischof des Londinium-Distrikts und ein Erwachter, der unbeabsichtigt vom vorherigen Bischof erweckt wurde.\nEin gläubiger Anhänger des Vaters der Genesis, der die Lehren des Vaters sein Leben lang befolgt und alle Dinge der Welt mit Freundlichkeit und Mitgefühl behandelt. Er genießt einen hohen Ruf unter dem Volk und wird von einigen Anhängern sogar als der \"Heilige von Londinium\" bezeichnet.\nIronischerweise war es gerade diese Liebe und Mitgefühl für alle Dinge, die ihn sein menschliches Leben kostete.\nZu seinen Lebzeiten versuchte er auch, die Auflösung zu heilen, indem er sein Caro für die Lebens-Tafel opferte, um das Leiden zu lindern und die Leben der \"Patienten\" innerhalb der Gemeinde zu verlängern. Nach seinem Tod verschwand die Tafel – bis er wieder als Erwachter erweckt wurde.\nSeine Augen, die von Bändern und Verbänden bedeckt sind, können das Licht der Seelen sehen. Bei der Begegnung mit dem Hüter erkannte er ihn sofort als den bleichen Boten, der in der Prophezeiung des Vaters vorhergesagt wurde, fähig, eine Welt am Rande der Dunkelheit zu retten."
+    Text = "<Title:Einführung>\nDer aktuelle Bischof der Region Lentinien und ein Erweckter, der von seinem Vorgänger versehentlich erweckt wurde.\nEin frommer Anhänger des Schöpfergottes, lebte er nach dessen Lehren und war für seine Güte bekannt, einige nannten ihn „der Heilige von Lentinien“.\nIronischerweise kostete ihn seine Liebe und Barmherzigkeit zu allen Dingen das Leben.\nEr versuchte, die Verschmelzung zu heilen, opferte seinem Stein der Lebenskraft sein Fleisch für die „Patienten“ seiner Diözese. Nach seinem Tod verschwanden die Tafeln - bis zu seiner Wiedererweckung.\nMit verbundenen Augen, die Seelen erblicken können, sah er den Wächter der Geheimnisse und erkannte ihn als den vom Gott prophezeiten Erlöser, der die Welt vor der Dunkelheit retten kann"
   },
   CollectionHall_57597_LockTip = {
-    Text = "Vollständig den speziellen Operationsbericht \"Farbe des Blutes\" um freizuschalte"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Farbe des Blutes\" freigeschaltet"
   },
   CollectionHall_57597_Title = {Text = "Salvador"},
   CollectionHall_57598_Desc = {
-    Text = "<Title:Einführung>\nDer jüngste Herrscher der prähistorischen Lemuria-Zivilisation.\nEin Wunderkind von Geburt an, schläft er über 20 Stunden täglich und bleibt beim Wachsein ständig schläfrig.\nGelegentlich spürt er die Neigungen der Götter und träumt von Fragmenten durch die Zeit, was ihm Ehrfurcht, Angst und letztendlich den Thron einbringt.\nDoch der junge König ist gleichgültig. Er weicht passiv göttlichen Visionen und Prophezeiungen aus.\n\nAm Ende sieht er das unvermeidliche Schicksal von Lemuria voraus, weiß jedoch nicht, wie er es ändern kann, und wählt stattdessen die Stille.\nAm Tag, an dem das Unheil zuschlägt, ergreift die Verzweiflung die Menschen. Um den Hoffnungen seiner Untertanen gerecht zu werden, erfindet er eine falsche Prophezeiung.\nEine Prophezeiung über den unsterblichen König und seine Rückkehr in die Welt.\nLetztendlich wird die alte Welt von Überschwemmungen verschlungen. Während die Zeit vergeht, gedeihen neue Menschen im Land, und prähistorische Ereignisse verschwinden in der Vergessenheit.\nEr hatte niemals damit gerechnet, dass seine sorglose Prophezeiung endlos interpretiert werden würde.\nAm Ende unterschätzt er die Kraft des Glaubens."
+    Text = "<Title:Einführung>\nDer jüngste König des prähistorischen Reiches Lemuria.\nVon klein auf außergewöhnlich begabt, schläft er täglich mehr als zwanzig Stunden und ist auch im wachen Zustand immer müde.\nGelegentlich kann er die Vorlieben und Abneigungen der Götter spüren und träumt von Fragmenten verschiedener Zeiten und Orte, weshalb er verehrt, gefürchtet und als König respektiert wird.\nDer junge König kümmert sich nicht darum. Er entzieht sich passiv den Offenbarungen und Prophezeiungen der Götter.\n\nSchließlich sah er das Schicksal von Lemuria, das in Zerstörung enden würde, erkannte jedoch nicht, wie er es ändern sollte, und schwieg. \nBis zum Tag, an dem die Katastrophe eintrat und die Menschen in Verzweiflung versanken. Um den Erwartungen seiner Untertanen zu entsprechen, erfand er eine falsche Prophezeiung.\nEine über den unsterblichen König und seine Rückkehr auf die Erde.\nAm Ende wurde die alte Welt von einer Flut überflutet. Neue Menschen säten wieder auf dem Land, und die alten Begebenheiten wurden von niemandem mehr gekannt.\nWahrscheinlich hatte er auch nicht mit erahnt, dass seine gedankenlose Prophezeiung immer wieder neu interpretiert werden würde.\nEr hat letztendlich die Kraft des Glaubens unterschätzt"
   },
   CollectionHall_57598_LockTip = {
-    Text = "Nach dem Erwecken von \"Tulu\" freigeschaltet"
+    Text = "Nach dem Erwecken von „Tulu\" freigeschaltet"
   },
   CollectionHall_57598_Title = {Text = "Tulu"},
   CollectionHall_57599_Desc = {
-    Text = "<Title:Einführung>\nEine ausländische Botschafterin des Aran-Stammes, die sich als Träumerin bezeichnet, ist in Lemvashi angekommen.\nSie führt ihr Volk dazu, außerhalb des Sturmwalls umherzuirren, auf der Suche nach einem Weg, den Heiligen Baum – den Mutterbaum – zum Leben zu erwecken.\nSie ist mit der Tempellicht-Kirche verbunden. Niemand kennt ihre wahren Motive hinter diesem ewigen mitfühlenden Lächeln; vielleicht wird ein Hinweis enthüllt, während ihre Reise fortschreitet."
+    Text = "<Title:Einführung>\nDie Botschafterin der Arian in der Fremde, selbsternannt als die, die die Träume führt, kam nach Lemwash.\nSie führt die Arian-Truppe, die lange draußen an der Sturmwand umherstreift, auf der Suche nach Möglichkeiten, den heiligen Baum der Arian - den Mutterbaum - zu erwecken.\nSie gehört faktisch der Tempellicht-Kirche an. Niemand kennt bisher die wirklichen Motive, die hinter ihrem ewigen mitleidigen Lächeln verborgen sind; vielleicht könnte man sie erblicken, wenn die Reise fortgesetzt wird"
   },
   CollectionHall_57599_LockTip = {
-    Text = "Verfügbar nach Abschluss des Kapitels 7 der Operation \"Fluss des Verlangens\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 7 „Fluss der Begierde\""
   },
   CollectionHall_57599_Title = {Text = "Juliette"},
   CollectionHall_57600_Desc = {
-    Text = "Sie lebte in der prähistorischen Zivilisation von Lemuria, und ihre gesamte Familie bestand aus hingebungsvollen spirituellen Praktizierenden.\nVon Kindheit an kultivierte sie gewissenhaft ihren Geist, und als sie erwachsen war, erfüllte sie sich ihren Traum, indem sie als Priesterin in den Tempel der Hauptstadt eintrat.\nSie sehnte sich nach einem Wunder, nach ätherischen Erfahrungen, doch sie kamen nie.\nAls Tulu den Thron bestieg, wurde sie die Hauptopfer an seiner Seite.\nAls sie den neuen König zum ersten Mal erblickte, überkam sie überwältigender Schwindel und Freude; sie verstand sofort — er war die Verkörperung des Göttlichen, nach dem sie sich gesehnt hatte.\nJa. Der Sinn ihrer Existenz war es, diesem jungen König zu dienen.\nSelbst als die Flut den Kontinent verschlang und Lemurias Zivilisation unter dem Meer begrub, wankte sie niemals in diesem Glauben."
+    Text = "<Title:Einführung>\nSie lebte in der prähistorischen Zivilisation von Lemuria, und ihre gesamte Familie bestand aus hingebungsvollen spirituellen Praktizierenden.\nVon Kindheit an kultivierte sie gewissenhaft ihren Geist, und als sie erwachsen war, erfüllte sie sich ihren Traum, indem sie als Priesterin in den Tempel der Hauptstadt eintrat.\nSie sehnte sich nach einem Wunder, nach ätherischen Erfahrungen, doch sie kamen nie.\nAls Tulu den Thron bestieg, wurde sie die Hauptopfer an seiner Seite.\nAls sie den neuen König zum ersten Mal erblickte, überkam sie überwältigender Schwindel und Freude; sie verstand sofort — er war die Verkörperung des Göttlichen, nach dem sie sich gesehnt hatte.\nJa. Der Sinn ihrer Existenz war es, diesem jungen König zu dienen.\nSelbst als die Flut den Kontinent verschlang und Lemurias Zivilisation unter dem Meer begrub, wankte sie niemals in diesem Glauben."
   },
   CollectionHall_57600_LockTip = {
-    Text = "Schließe \"Entweihung\" im Traumraum ab, um freizuschalten"
+    Text = "Durchspielen der Traumlandschaft „Entweihung\" freischalten"
   },
   CollectionHall_57600_Title = {Text = "Miryam"},
   CollectionHall_57601_Desc = {
@@ -5386,10 +5729,10 @@ Rein, unbefleckt und wahr.]]
   },
   CollectionHall_57601_Title = {Text = "Shaye"},
   CollectionHall_57602_Desc = {
-    Text = "<Title:Einführung>\nIn der alten Legende existieren zwei kolossale Bestien, die in den Tiefen des <Abyss> und im Osten von Eden wohnen.\nDiese beiden Bestien können sich nur treffen, wenn die Zeit zu Ende geht, und sie werden als Opfer für die Mutter des Lebens, Tiamat, im Austausch für den Zyklus des <Life> dargebracht.\n\n<Lotan> ist das \"Tier\", das hinter der Legende verborgen ist.\nSie ist ein natürliches Produkt des <Planet>; im Gegensatz zur Legende ist sie sowohl das Wasser des <Abyss> als auch die Seele von Eden.\nSie verkörpert pure <Chaos>-Kraft, einen ungezähmten freien Geist und eine undefinierte Ordnung.\nZerstörung und Herrschaft sind die Kräfte, die ihr von der Welt verliehen wurden; zwei diametral entgegengesetzte Instinkt kämpfen in ihr. Um ihre Kraft, die stark genug ist, um sie zu zerreißen, ins Gleichgewicht zu bringen, muss sie ihr zerstörerisches <Desire> im <Battle> entfesseln.\n<Lotan> wurde vom <Planet> mit der Aufgabe betraut, die Geschichte zu bewachen. Ihre \"Aufgabe\" ist es, sich mit dem Willen des <Planet> in Einklang zu bringen, all jene zu beseitigen und zu vernichten, die das Schicksal des <Planet> beeinflussen, doch solche Menschen erscheinen nur einmal in Jahrtausenden.\nIn endloser Monotonie, wartend auf ihre Mission, sehnt sich <Lotan> nach dem Auftauchen eines würdigen Gegners.\n\nZu diesem Zweck hat sie einst ihren Blick auf jenen jungen Prinzen gerichtet, sogar das Unheil auf sich eingeladen.\nDoch nichts konnte ihren aufsteigenden Kampfgeist mindern; er verstärkte sich nur mit ihrem Erwachen."
+    Text = "<Title:Einführung>\nIn alten Legenden existieren zwei Ungeheuer, die in den tiefen Abgründen des Wassers und im Osten des Edens hausen.\nDiese beiden Ungeheuer können sich nur am Ende der Zeit begegnen, sie werden als Opfer für die Mutter des Lebens, Tiamat, dargebracht, um den Kreislauf des Lebens zu erlangen.\n\nLotan ist das „Ungeheuer„, das hinter diesen Legenden verborgen ist.\nSie ist ein Naturprodukt des Planeten und, anders als die Legenden besagen, sowohl das Wasser des Abgrunds als auch die Seele des Edens.\nSie ist pure chaotische Kraft, ein ungebundener freier Geist, eine nicht definierte Ordnung.\nZerstörung und Regel sind die Mächte, die die Welt ihr anvertraut hat, und diese beiden entgegengesetzten Instinkte prallen in Lotan auf. Um die Kräfte, die sie zerreißen könnten, ins Gleichgewicht zu bringen, muss sie den Zerstörungsdrang im Kampf freisetzen.\nLotan wurde mit der Aufgabe betraut, die Geschichte zu bewahren. Ihre „Arbeit„ besteht darin, dem Willen des Planeten zu folgen und die Menschen zu eliminieren, die das Schicksal des Planeten beeinflussen. Doch solche Menschen sind nur einmal in tausend Jahren zu finden.\nIn der unendlichen Langeweile des Wartens auf ihre Mission sehnt sich Lotan nach dem Erscheinen eines Gegners.\n\nIn dieser Hinsicht richtete sie ihren Blick auf den jungen Kindes-König und brachte selbst den verunglückten Unheil herauf.\nDennoch mindert nichts ihren heftigen Kampfgeist; dieser wird bei ihrer Wiedererweckung nur noch stärker"
   },
   CollectionHall_57602_LockTip = {
-    Text = "Unlock nach Erwachen von \"Lotan\""
+    Text = "Wach auf „Lotan\" nach der Entsperrung"
   },
   CollectionHall_57602_Title = {Text = "Lotan"},
   CollectionHall_57603_Desc = {
@@ -5400,21 +5743,21 @@ Rein, unbefleckt und wahr.]]
   },
   CollectionHall_57603_Title = {Text = "Dursayn"},
   CollectionHall_57604_Desc = {
-    Text = "<Title:Profile>\nEinst ein Herr eines großen Anwesens.\nEs wird gemunkelt, dass er mit einem riesigen Meteor in das Cambrian Canyon gefallen ist, nachdem die Heimatwelt aufgelöst und zerstört wurde.\nExperte in Viehzuchtmanagement, Landerwerb und Risikoinvestitionsmanagement.\nStets von einer Entourage der Un lebenden verfolgt.\nEiner dient als Fußbank, zwei als Hofnarren und vier als Fahrer.\nSogar der Papst würde sich durch solch eine Darbietung gedemütigt fühlen."
+    Text = "<Title:Einführung>\nWar ein Gutsherr.\nNach der Zerstörung seines Heimplaneten durch Korrosion stürzte er in das Cambrian-Tal.\nExperte in Viehzucht, Landkauf und Risikomanagement.\nJede seiner Reisen wird von einer riesigen Gruppe untoter Diener begleitet:\nEiner dient als Trittleiter, zwei als singende Unterhalter, und vier als Kutscher.\nDer Papst würde sich für seine bescheidene Entourage schämen"
   },
   CollectionHall_57604_LockTip = {
-    Text = "Vollständig \"Brennendes Festmahl\" im Wandernden, um freizuschalten"
+    Text = "Durchführung des Bewusstseinswanderns „Brennendes Festmahl\" freigeschaltet"
   },
   CollectionHall_57604_Title = {Text = "Wanda"},
   CollectionHall_57605_Desc = {
-    Text = "<Title:Einführung>\nTincts geliebte Zwillingsschwester.\nSie zeigte bereits zu Beginn des Brütens ein außergewöhnliches „Talent“, und aufgrund ihrer unkontrollierbaren Fähigkeiten kann Faint nur für immer in der „Wickel“ zusammengerollt bleiben und nicht wachsen.\nSie wird als das Individuum angesehen, das Unglück für ihr Volk bringen könnte, und wurde daher zusammen mit Tinct aus ihrem ursprünglichen Lebensraum verbannt.\n\nDie Schwester erhält die notwendigen Nährstoffe durch Almosen der Oberschicht, wobei sie den Großteil der Ressourcen verwendet, um Faint zu versorgen.\nNach einem bestimmten Unglück verdiente sie das einzige „Ticket“ und überredete Faint, die Reise vom verwüsteten Planeten anzutreten.\nBeim Abflug leistete Faint ihren ersten und letzten Widerstand: \nSie drohte Tinct, die „Wickel“ zu verlassen und die Lebensenergie aller zu absorbieren, um sie zum Verlassen zu zwingen…\nDa sie „defekt“ ist, hat sie ein starkes Minderwertigkeitsgefühl.\n\nSie weigerte sich eine Zeit lang zu essen, in der Hoffnung, bald zu verhungern, um Tinct nicht zur Last zu fallen.\nIm Laufe der Zeit entwickelte sie die schlechte Angewohnheit, wählerisch zu sein.\n\nSie mag dunkle Ecken. Normalerweise muss man in den Keller oder ähnliche Orte gehen, um Faint zu finden."
+    Text = "<Title:Einführung>\nTincts Schwester, geboren mit einem gefährlichen „Talent“, das ihr Wachstum im gemeinsamen Mutterleib hemmte.\nAls Säugling verbannt, weil sie Unglück brachte, überlebte sie nur durch Tincts Opfer – er beschaffte Ressourcen von der Oberschicht und gab das meiste für Faints Pflege hin.\nAls das Unheil hereinbrach, sicherte sich Tinct ihr „Fluchtticket“ – doch beim Aufbruch probte Faint ihre erste Rebellion:\nSie trat aus dem Leib hervor und drohte, die Lebensenergie von allen auszusaugen, falls Tinct nicht die für sie bestimmte Rettung annähme.\nGeplagt von Selbsthass über ihr „fehlerhaftes“ Wesen, versteckt sie sich in Kellern und finsteren Ecken.\nSelbst ihr wählerisches Essverhalten rührt von kindlichen Versuchen her, sich selbst verhungern zu lassen – eine Last weniger, die Tinct ertragen musste."
   },
   CollectionHall_57605_LockTip = {
-    Text = "Freigeschaltet nach dem Erwachen von \"Ohnmacht\""
+    Text = "Erwecke „Ohnmacht\" zur Freischaltung"
   },
   CollectionHall_57605_Title = {Text = "Faint"},
   CollectionHall_57606_Desc = {
-    Text = "<Title:Kurzbeschreibung>\nKittygura ist ein Waisenkind, das in einer Wüste geboren wurde. Schon als junges Mädchen nahm sie viele andere Kinder auf, die in der Gegend ein ebenso tragisches Schicksal erlitten.\nUm diese Kinder in der Welt am Leben zu erhalten, erschuf sie sorgfältig eine falsche Schale, mit der sie vor feindseligen Angriffen geschützt waren.\nFür viele Menschen verkörperte sie Grausamkeit und Wahnsinn.\nIn jedem Konflikt antwortete sie mit der wildesten Leidenschaft und den grausamsten Mitteln auf jeden Feind, der es wagte, sich ihr in den Weg zu stellen.\nMit der Zeit wussten sogar die Kleinkinder in der Gegend, dass es in der endlosen Sandwüste eine bernsteinfarbene Todbringerin gab.\nIn einem Kampf mit N verlor sie, wie zu erwarten war, in diesem Spiel und verlor dadurch alles.\nDoch selbst N wusste nicht, dass sie bereits von einem Wesen aus den Sternen beobachtet worden war.\nNach ihrem vorherbestimmten Tod erhielt sie wie versprochen Seine Kraft und die Mission, die Er ihr anvertraut hatte.\nIn ihrem Körper verbarg sich ein Wesen aus den Sternen, und sie hätte schon lange zu Ihresgleichen gehören können.\nFalls der unaufhaltsam bevorstehende Moment des Endes kommt, wird Er alles andere aufgeben, um in den höchsten Himmel zurückzukehren und so der ursprüngliche sowie letzte Hafen zu werden."
+    Text = "<Title:Einführung>\nKatyusha ist eine Waise, die in einer Wüstenregion geboren wurde. Als sie noch ein junges Mädchen war, hatte sie bereits viele einheimische Kinder aufgenommen, die ein ähnlich tragisches Schicksal teilten.\nUm diese Kinder in ihrem Überlebenskampf anzuführen, legte sie sich sorgfältig eine falsche Fassade zu, um sie vor bösartigem Unheil zu schützen.\nFür viele ist sie die Verkörperung von Grausamkeit und Wahnsinn.\nIn jedem Konflikt begegnet sie jenen, die es wagen, vor ihre Waffe zu treten, mit rasendster Leidenschaft und den grausamsten Mitteln.\nMit der Zeit wussten selbst die brabbelnden Säuglinge der Region, dass auf dem endlosen Sandmeer eine bernsteinfarbene Schnitterin existiert.\nIn einer Konfrontation mit N verlor sie wenig überraschend jenes Spiel und verlor damit alles.\nDoch selbst N wusste nicht, dass sie schon lange von einem Großen Alten von den Sternen beobachtet worden war.\nNachdem sie ihren vorherbestimmten Tod erlitten hatte, erbte sie pflichtgemäß Seine Macht sowie die Mission, die Er ihr auferlegt hatte.\nIn ihr wohnt ein Wesen aus den Sternen; sie ist schon lange fähig, eine der Ihren zu werden.\nWenn dieser letzte Moment unausweichlich naht, wird sie alles hinter sich lassen und ein weiteres Mal in die höchsten Himmel zurückkehren, um die erste und letzte Zuflucht zu werden."
   },
   CollectionHall_57606_LockTip = {
     Text = "Durchspielen des Bewusstseinswanderns „Unvergänglicher Polartag“ freischalten"
@@ -5430,71 +5773,71 @@ Rein, unbefleckt und wahr.]]
     Text = "Doll: Inferno"
   },
   CollectionHall_57608_Desc = {
-    Text = "<Title:Einführung>\nGeboren aus bescheidenen Verhältnissen, war sie aufgrund ihrer Schönheit eine begehrte Sängerin, die kaum unter den oberen Klassen überlebte.\n\nWährend der Katastrophe sicherte sie sich mit einer Mischung aus Mitgefühl und Gunst das einzige „Ticket“ zur Flucht.\n\nAlle gingen davon aus, dass dieser Platz ihr gehörte, doch heimlich beschloss sie, ihrer Schwester Ohnmacht zu helfen, an Bord des Schiffes zu kommen.\n\nIm letzten Moment drohte jedoch ihre Schwester mit ihrer Macht, band sie an den Platz und schickte sie von dem öden Stern weg.\n\n\nNach einer unerwarteten Erwachen wird Tinktur von endlosem Schuldgefühl geplagt, da sie glaubt, dass ihre Schwester nicht gestorben ist oder in irgendeiner Form wie sie selbst wiederbelebt wurde.\n\nSeitdem hat sie keine Mühe gescheut, um nach dem Aufenthaltsort ihrer Schwester zu suchen, ungeachtet der Kosten."
+    Text = "<Title:Einführung>\nEine Sängerin aus bescheidenen Verhältnissen, die aufgrund ihrer Schönheit sehr geschätzt wird und sich mühselig in der oberen Gesellschaft behauptet.\n\nAls die Katastrophe eintrat, erhielt sie dank einiger Mitleidsbekundungen und Gefälligkeiten das einzige „Ticket\" zur Flucht.\n\nAlle gingen davon aus, dass dieser Platz ihr selbst zustünde, doch heimlich fasste sie den Entschluss, ihre Schwester Feynte in Sicherheit zu bringen.\n\nIn der letzten Sekunde zwang ihre Schwester sie jedoch unter Drohung ihrer Kräfte, sie an ihren Platz zu fesseln und sie vom verletzten Stern weg zu bringen.\n\n\nNach dem unerwarteten Erwachen umhüllt ein endloses Gefühl der Schuld Tinktur. Sie ist überzeugt, dass ihre Schwester nicht tot ist oder in irgendeiner Form wie sie selbst wiederbelebt wurde.\n\nSeitdem sucht sie mit aller Kraft nach dem Verbleib ihrer Schwester und scheut keine Kosten"
   },
   CollectionHall_57608_LockTip = {
-    Text = "Nach dem Erwecken von \"Tinct\" freigeschaltet"
+    Text = "Erwecke „Tinktur\" zur Freischaltung"
   },
   CollectionHall_57608_Title = {Text = "Tinct"},
   CollectionHall_57609_Desc = {
-    Text = "<Title:Introduction>\nEin genialer Gelehrter, bekannt als \"Das Gehirn von Mythag\", einer der externen Berater von Mythag.\nTritte mit 14 Jahren in Mythag ein und überwachte die Verbesserungen an Alistairs lebenserhaltendem Gerät.\nEines Tages erkrankte sie an Auflösung und verstarb ruhig, nachdem sie ein achtzigseitiges detailliertes Erwachungsverfahren verfasst hatte.\nNach ihrem Tod folgten ihre Gefährten den Anweisungen, indem sie ihr Silber in das Erwachungsgerät legten und den \"Puppenwecker\" erschufen.\nNach dem Erwachen zog sie sich ruhig an, ging ruhig in den Forschungsraum und setzte ruhig die Forschung fort, die sie hinterlassen hatte.\nAh! So sieht die Welt eines Genies aus: eintönig und gewöhnlich."
+    Text = "<Title:Einführung>\nEin als „Gehirn von Mythag\" bezeichnetes Genie, einer der Berater von Mythag im Außendienst.\nMit 14 Jahren trat er in Mythag ein und leitete die Verbesserung von Alistairs Lebensgerät.\nWährend einer Ausfahrt erkrankte er an Auflösung, schrieb eine Beschreibung der Erwecker-Schritte mit erstaunlichen 80 Seiten und verstarb in Frieden.\nNach seinem Tod warfen die Gefährten gemäß der Anleitung seinen Silberkern in das Erweckungsgerät und erschufen den „Puppenerwecker\". \nNach der Erweckung erhob sie sich ruhig, kleidete sich an, ging ruhig ins Forschungslabor und setzte die hinterlassenen Forschungen fort.\nAch! So eintönig und fad ist die Welt des Genies"
   },
   CollectionHall_57609_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Doll\" frei"
+    Text = "Erwecke „Puppe\" zur Freischaltung"
   },
   CollectionHall_57609_Title = {Text = "Doll"},
   CollectionHall_57610_Desc = {
-    Text = "<Title:Introduction>\nEin außerirdischer Geist von einem aufgelösten Planeten, der den Körper eines kürzlich verstorbenen Mädchens besitzt, um dem Schicksal zu entkommen, das ihren Eltern widerfahren ist.\nJedoch traten bald Korrosionssymptome in diesem menschlichen Körper auf, die ihren Geist darin fesselten und eine weitere Flucht verhinderten.\nÜberwältigt von der Angst vor Korrosion kontaktierte sie die Mythag-Universität und bat darum, in einen Erwachten verwandelt zu werden, dabei bot sie das Wissen und die Technologie ihres Volkes als Entschädigung an.\nAls Erwachte forscht sie an der Universität über Mechanik, Elektrizität und den Geist. Aufgrund ihrer intensiven Angst vor Korrosion vermeidet sie es, darüber zu studieren, und fürchtet aufgrund psychologischer Traumata sogar die Dunkelheit, kann nicht schlafen und lebt jeden Tag in Sensibilität und Nervosität."
+    Text = "<Title:Einführung>\nEin geistiges Wesen einer übersehenen Alienrasse, das vor einem von Auflösung verschlungenen Planeten geflohen ist, besetzt den Körper eines gerade verstorbenen Mädchens, um dem Schicksal zu entkommen, das auch ihre Eltern ereilte.\nDie Freude währt jedoch nicht lange; als die Symptome der Auflösung im menschlichen Körper auftreten, wird auch ihr geistiges Wesen von der Auflösung in ihrem Inneren gefangen und kann nicht erneut entkommen.\nIn der Angst vor der Ausbreitung der Auflösung bricht sie psychisch zusammen und kontaktiert aktiv Mythag, um zu verlangen, dass sie zu einem Erwecker gemacht wird, und verspricht im Gegenzug, das Wissen und die Technologie ihrer Rasse anzubieten.\nNach der Ernennung zum Erwecker forscht sie an der Hochschule in Maschinenbau, Elektrotechnik und psychologischen Themen, aber wegen ihrer starken Angst vor der Auflösung kann sie nicht an der Auflösungsforschung teilnehmen, zudem hat sie aufgrund ihrer psychischen Schatten Angst vor Dunkelheit, kann keinen Schlaf finden und lebt jeden Tag in Empfindlichkeit und Nervosität"
   },
   CollectionHall_57610_LockTip = {
-    Text = "Nach dem Erwecken von \"Winkle\" freigeschaltet"
+    Text = "Erwecke „Zwinkern\" zur Freischaltung"
   },
   CollectionHall_57610_Title = {Text = "Winkle"},
   CollectionHall_57611_Desc = {
-    Text = "<Title:Introduction>\nEin Geistkörper aus der mentalen Ebene, der einst allein in einem weiten und leeren grauen Ozean schwebte, folgte gelegentlichen geistigen Reisenden zur Erde, erlebte ihre Wünsche und sammelte ihre Köpfe im Ozean, absorbierte deren Weisheit und Emotionen.\nVor über 1.600 Jahren erwacht, besaß sie den Awakener und trennte ihren Kopf ab. Aufgrund ihrer Natur, spirituelle Kraft zu absorbieren, sammelte sie weiterhin exzessiv Köpfe zu ihrem Amüsement, weit über das Notwendige hinaus. Bis sie dem wahren Ladenbesitzer begegnete, der sie zähmte und einen Austauschvertrag mit ihr abschloss. Daraufhin diente sie als Assistentin des Ladenbesitzers bis zu dessen Lebensende.\nNachdem sie eine wahre Freundschaft mit dem Ladenbesitzer geschlossen hatte, kam das Wesen zu verstehen, was ihr wahrer Wunsch war. Sie trennte dem Ladenbesitzer den Kopf ab, ererbte ihr Aussehen und den Laden. Von da an hörte sie auf, willkürlich Köpfe zu jagen, und begann damit, okkulte Aufgaben gegen Köpfe einzutauschen, während sie ihre Einsamkeit durch Interaktionen mit den Kunden linderte.\nIhr aktueller Wunsch ist es, den Laden und die Stadt zu schützen, die vom Ladenbesitzer geschätzt wurden."
+    Text = "<Title:Einführung>\nEin Geistwesen, geboren in der Geisterdimension, schwebte ursprünglich einsam im weiten, leeren grauen Ozean, folgte gelegentlichen geistigen Reisenden zur Erde, erlebte verschiedene Wünsche und sammelte ihre Köpfe, um deren Weisheit und Emotionen zu absorbieren.\nBereits vor über 1600 Jahren erweckt und über ihre Erweckerin enthauptet, muss sie aufgrund ihrer Eigenschaft, Geisterkraft zu konsumieren, weiterhin Köpfe sammeln, um zu existieren, und zur Ablenkung tötete sie weit über die benötigte Menge an Köpfen. Erst als sie dem echten Besitzer begegnete, wurde sie besiegt und es fand ein Austausch statt, durch den sie den Besitzer bis zu ihrem Lebensende begleitete.\nDas Monster, das jetzt eine wahre Freundschaft mit dem Besitzer aufgebaut hat, erkannte seinen wahren Durst, enthauptete den Besitzer und erbte ihr Aussehen sowie den Laden. Fortan jagte sie nicht mehr willkürlich Köpfe, sondern löste mysteriöse Aufträge zum Austausch von Köpfen durch ihren Laden, um ihre Einsamkeit nach dem Verlust des Besitzers zu lindern.\nIhr gegenwärtiger Wunsch ist es, den Laden und die geliebte Stadt des Besitzers zu beschützen"
   },
   CollectionHall_57611_LockTip = {
-    Text = "Vollständig den speziellen Operationsbericht \"Regenstadt Schatten\" um freizuschalte"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Schatten der Regenstadt\" freigeschaltet"
   },
   CollectionHall_57611_Title = {Text = "Daffodil"},
   CollectionHall_57612_Desc = {
-    Text = "<Title:Introduction>\nIm Leben war sie eine Magierin, die die Welt bereiste.\nAufgewachsen im Zirkus war ihr Leben voller \"Außenseiter\": Diebe, Flüchtlinge, verlassene Kinder, Menschen mit Behinderungen und solche mit Missbildungen...\nCasiah war ebenfalls ein \"Außenseiter\": Sie konnte Emotionen nicht wahrnehmen, noch konnte sie sie spontan erzeugen.\nEin absoluter Aufführungsgenie, sie erntete immer Applaus vom Publikum.\nSelbst später, als sie @2 begegnete und ein Opfer von Ketzerei wurde, führte sie immer noch ihre Magie auf, so wie sie es im Leben tat, und lud das Publikum in ein \"Wunderland der Magie\" ein.\nInteressanterweise fühlte sich nach der Zaubershow jedes Publikummitglied, als ob \"etwas fehlte\", was zu einem zunehmend langweiligen Leben führte.\nSie waren verwirrt, taub und sogar suizidal.\nUnd was ist mit unserer Magierin? Sie versteckt sich hinter dem Vorhang und schwelgt fröhlich in den süßen \"Belohnungen\", die sie verdient hat.\nDie prachtvollen Aufführungen waren kostspielig; sie sorgte lediglich für eine nachhaltige Entwicklung."
+    Text = "<Title:Einführung>\nVor ihrem Tod war sie eine Zauberin, die die Welt bereiste.\nAufgewachsen im Zirkus, umgeben von vielen „Abweichungen\" – Diebe, Flüchtlinge, Verlassene, Behinderte, Missgestaltete...\nCasiah ist ebenfalls eine „Abweichung\": Sie kann keine Emotionen wahrnehmen oder spontan empfinden.\nSie ist eine wahre Talentperformerin, die es stets schafft, das Publikum zu begeistern.\nSelbst nachdem sie später als Ketzer zu einer leidenden Seele wurde, führte sie ihr Zauberkunststück weiterhin auf und lud das Publikum ein, in ihre „traumhafte, wunderbare Welt\" einzutauchen.\nSeltsamerweise fühlte jeder Zuschauer nach der Zaubershow, dass „etwas fehlte\" und das Leben verlor zunehmend an Reiz.\nSie waren verwirrt, taub und sogar suicidartig.\nUnd unsere Dame der Magie? Sie versteckte sich hinter dem Vorhang und genoß erfreut ihre süße „Belohnung\".\nDie prachtvolle Vorstellung war teuer, sie tat alles nur für die nachhaltige Entwicklung"
   },
   CollectionHall_57612_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Casiah\" frei"
+    Text = "Erwecke „Casiah\" zur Freischaltung"
   },
   CollectionHall_57612_Title = {Text = "Casiah"},
   CollectionHall_57613_Desc = {
     Text = "<Title:Überblick>\nEin mysteriöses Individuum, das zufällig die Barriere zwischen Weltenlinien überschritten hat, und gleichzeitig eine andere Möglichkeit Ramonas darstellt.\nBei „jener Ereignis“ musste sie, um den Hüter des Geheimnisses zu schützen, die Kraft des Erwachten ihren Körper übernehmen lassen.\n\nNach dem Ereignis blieben die Auswirkungen von @2 auf Ramona bestehen.\n@2s Bewusstsein blieb in ihrem Körper und drängte allmählich den Raum ihres eigenen Bewusstseins zurück.\nDeshalb geriet sie in einen endlosen Kampf und litt Qualen.\n\nDa sie andere nicht beunruhigen wollte, spielte sie nach außen hin stets diejenige, der es gut geht,\nund kümmerte sich sorgfältig um ihr Haar und ihren Alltag.\nManchmal verlor ihr Bewusstsein sich selbst und sie wirkte abwesend,\noder sprach sogar mit einer anderen Stimme.\nDafür gibt es jedoch keinen Grund zur Sorge. Auch wenn wir aus unterschiedlichen Quellen kommen, dient alles, was getan wird, dem Schutz des Hüters und dem Frieden dieser Welt."
   },
   CollectionHall_57613_LockTip = {
-    Text = "Vollständig \"Einen Schritt entfernt\" im Wandernden, um freizuschalten"
+    Text = "Durchspielen des Wanderns „Ein Schritt davon entfernt\" freischalten"
   },
   CollectionHall_57613_Title = {
     Text = "Ramona: Zeitverwittert"
   },
   CollectionHall_57614_Desc = {
-    Text = "<Title:Introduction>\nSie wurde im Land der Poesie und Rosen geboren, ein Geist der Poesie.\nDer Geist umherwandert durch Träume, die mit Worten gewebt sind, erfreut sich an jedem Strahl des Sonnenlichts und weint um jede verwelkte Blume.\nSie reflektiert, sie trauert, sie sehnt sich nach der Gesellschaft einer anderen Seele.\n\nSpäter, in einem blühenden Innenhof, legte ein junger Gärtner ihr eine Rose vor.\nMit einem schüchternen Lächeln nahm sie die Blume sanft an.\n\"Endlich bin ich nicht mehr allein.\"\nDas ist es, was sie in diesem Moment fest glaubte."
+    Text = "<Title:Einführung>\nSie ist im Land der Poesie und Rosen geboren, ein Wesen der Poesie.\nSie wandelt in Träumen aus Worten, erfreut sich an jedem Sonnenstrahl und weint über jede verwelkte Blume.\nSie seufzt, ist traurig und sehnt sich nach der Gesellschaft einer anderen Seele.\n\nSpäter, im Garten voller Blumen, legte ein junger Gärtner ihr eine Rose vor.\nDa lächelte sie schüchtern und nahm die Blume sanft.\n„Endlich nicht mehr allein,\" dachte sie damals voller Zuversicht"
   },
   CollectionHall_57614_LockTip = {
-    Text = "Vollständig den speziellen Operationsbericht \"Wohnstätte der Rose\" um freizuschalte"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Rosenresidenz\" freigeschaltet"
   },
   CollectionHall_57614_Title = {Text = "Horla"},
   CollectionHall_57615_Desc = {
-    Text = "<Title:Synopsis>\nDie einzige Königin des Aran-Volkes aus der Antike.\nAls Kind wurde sie als Botin des Baumes erzogen, um die Befehle des Königs zu übermitteln. Nach ihrer ersten Rebellion wurde sie als Opfer in den heiligen Fluss geworfen, aber sie erwachte mit dem Willen des Baumes.\nIhr Blut verschmolz mit dem Saft des Baumes, und ihre Adern verwoben sich mit seinen Wurzeln. Sie wurde eins mit dem Mutterbaum, und der Mutterbaum wurde eins mit ihr.\nJedoch machte die Macht der Auflösung die Aran-Dynastie unrein. Sie nutzte bereitwillig ihren Körper, um den Mutterbaum vor der Korruption zu schützen, in der Hoffnung, einen Funken Hoffnung für das Überleben des Aran-Volkes zu bewahren.\nHeute, mit dem Aran-Volk, das in den Annalen der Geschichte verloren ist, steht nur der hohe, aber zusammengebrochene Mutterbaum als Zeuge ihrer Geschichte."
+    Text = "<Title:Einführung>\nDie einzige Königin des Aran-Stammes, die aus der Antike kam.\nIn ihrer Kindheit wurde sie als Bote des Baumes angesehen, um Befehle des Königs zu übermitteln. Nach ihrem ersten Widerspruch wurde sie als Opfer in den heiligen Fluss des Aran-Stammes geworfen, aber sie erweckte den Willen des Baumes.\nIhr Blut und Fleisch vermischten sich mit der Milch des Baumes, die Wurzeln des Baumes flossen mit ihrem Blut. Sie ist der Mutterbaum, und der Mutterbaum ist sie.\nDoch die Macht der Auflösung kontaminierte das Blut des Aran-Stammes, sie setzte ihren eigenen Körper ein, um den Baum vor der Kontamination zu bewahren und strebte nach einer Chance für den Stamm.\nIn der heutigen Zeit, in der der Aran-Stamm in den Strömungen der Geschichte ausgelöscht wurde, ist nur der Mutterbaum, der sich erhob und in sich zusammenbrach, Zeuge ihrer Geschichte"
   },
   CollectionHall_57615_LockTip = {
-    Text = "Nach dem Erwecken von \"Thais\" freigeschaltet"
+    Text = "Erwecke „Thais\" zur Freischaltung"
   },
   CollectionHall_57615_Title = {Text = "Thais"},
   CollectionHall_57616_Title = {
     Text = "zwischen den Sternen"
   },
   CollectionHall_57617_Desc = {
-    Text = "<Title:Profil>\nPsychologielehrer an der Mythag Universität, verantwortlich für die psychologische Beratung der Ermittler.\nSanft und freundlich, von Lehrern und Schülern weit geliebt, jedoch von einigen Mitgliedern von Mythag gefürchtet.\nGanz zu schweigen von den geheimnisvollen roten Tees – niemand hat sie jemals ohne ein Lächeln gesehen, und das alleine ist schon genug unheimlich."
+    Text = "<Title:Einführung>\nPsychologielehrer an der Mythag Universität, verantwortlich für die psychologischen Beratungen der Ermittler.\nSanft und freundlich, bei Lehrern und Schülern beliebt, doch einige Mitglieder von Mythag fürchten sie sehr.\nUnd das ganz zu schweigen von dem ungewissen roten Tee—niemand hat sie jemals ohne Lächeln gesehen, allein dies ist schon genug, um schaudern zu lassen"
   },
   CollectionHall_57617_LockTip = {
-    Text = "Wird nach dem Abschluss des Prologs freigeschaltet"
+    Text = "Freischaltung nach Abschluss des Prologs"
   },
   CollectionHall_57617_Title = {Text = "Sylvia"},
   CollectionHall_57618_Title = {Text = "Narren"},
@@ -5504,370 +5847,370 @@ Rein, unbefleckt und wahr.]]
   },
   CollectionHall_57620_Title = {Text = "Fremder"},
   CollectionHall_57621_Desc = {
-    Text = "<Title:Einführung>\nEine leitende Ermittlerin von Mythag, die von den Hütern als \"Senpai\" verehrt wird.\nAufgrund bestimmter unaussprechlicher Gründe hatte sie einst Angst, hinauszugehen, studierte auf dem Campus und war zugleich Mitglied der geheimen Gruppe.\nNach dem Tod ihrer Freundin änderte sie ihren bisherigen Ansatz und ging an die Front, um \"das zu tun, was er einst tat\", als Hommage an ihre verstorbene Freundin.\nMit einem zerbrochenen silbernen Schlüssel kämpft sie darum, jene immer mehr verblassenden Erinnerungen zu bewahren."
+    Text = "<Title:Einführung>\nErfahrener Ermittler von Missaga, von den Geheimpflegern respektvoll „Senior\" genannt.\nZuvor aus unerklärlichen Gründen ängstlich vor dem Verlassen des Hauses, arbeitete er als Informationsmitarbeiter.\nNach dem Tod eines Freundes änderte er seinen Ansatz und ging an die Front, um „das zu tun, was er getan hätte\".\nTrägt immer einen zerbrochenen Silberschlüssel mit sich, um die verblassenden Erinnerungen zu bewahren"
   },
   CollectionHall_57621_LockTip = {
-    Text = "Wird nach dem Abschluss des Prologs freigeschaltet"
+    Text = "Freischaltung nach Abschluss des Prologs"
   },
   CollectionHall_57621_Title = {Text = "William"},
   CollectionHall_57622_Desc = {
-    Text = "<Title:Einführung>\nDer Gärtner der Cité und Kindheitsfreund von Horla.\nIn Horlas hilflosesten Zeiten brachte Colette ihr unvergessliche Freude mit einem Garten.\nAls Horlas Talent begann zu blühen, nahm Colette ihr Vermögen, Ruhm und Leben in einem Feuer.\nSie arbeitete mit Herbert zusammen, um die poetische Welt mit Horlas Gedichten zu schaffen. Vielleicht aus Erinnerung, vielleicht zur Kontrolle. Niemand weiß es.\nColette behauptete immer, dass sie in diesen schönen Versen nur das Verlangen verstand.\nEs brachte ihr Schmerz. Es machte sie stolz."
+    Text = "<Title:Einführung>\nDer Florist von Cité, ein Kindheitsfreund von Horla.\nIn Horlas hilflosester Zeit schenkte Colette ihr unvergesslichste glückliche Stunden mit einem Garten.\nAls Horlas Talente Wurzeln schlugen, raubte Colette ihr durch ein großes Feuer Reichtum, Ruhm und Leben.\nSie arbeitete mit Herbert zusammen und erschuf mit Horlas Gedichten eine Welt voller Poesie. Vielleicht aus Erinnerungen oder um Kontrolle zu gewinnen. Niemand weiß es. \nColette hat stets behauptet, dass sie in diesen schönen Versen nur das Verlangen verstanden hat.\nDarüber litt sie. Darüber war sie stolz"
   },
   CollectionHall_57622_LockTip = {
-    Text = "Vollständig den speziellen Operationsbericht \"Wohnstätte der Rose\" um freizuschalte"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Rosenresidenz\" freigeschaltet"
   },
   CollectionHall_57622_Title = {Text = "Colette"},
   CollectionHall_57623_Desc = {
-    Text = "<Title:Einführung>\nMiryam begegnete zwei Deborahs: eine war eine Priesterin aus Lemuria und die andere war ein Dienstmädchen aus der Familie Ohn. Beide waren ihre lieben Freunde.\nGetrennt durch tausende von Jahren teilten diese zwei unterschiedlichen Individuen denselben Namen, dasselbe Erscheinungsbild und dieselbe Güte. Diese seltene Fügung war ein göttliches Omen für Miryam.\nSie war Zeugin ihrer Schicksale: die eine ertrank zusammen mit Lemuria, während die andere von ihren eigenen Händen geopfert wurde.\nIn der großen Erzählung des Göttlichen Reichs sind Deborahs Geschichten nur zwei kurze und tragische Fußnoten."
+    Text = "<Title:Einführung>\nMiryam begegnete einst zwei Deborahs: Eine war Priesterin von Lemuria, die andere war Dienerin der Familie Aorn. Eine war ihre enge Freundin, die andere ebenfalls ihre enge Freundin.\nIn zwei verschiedenen Epochen, zehntausende Jahre voneinander entfernt, zwei verschiedene Menschen, derselbe Name, dasselbe Aussehen, dieselbe Güte. Dies ist eine rare Fügung, für Miryam ist es auch ein heiliges Omen.\nMiryam war Zeugin des Schicksals beider Deborahs: Eine sank mit Lemuria in die Tiefen des Meeres, die andere wurde von ihr selbst auf das Altar geschickt und starb durch einen Schnitt in den Bauch.\nIn dieser großartigen Erzählung über Gottes Reich ist die Geschichte Deborahs nur ein kurzer, blutiger Nachsatz"
   },
   CollectionHall_57623_LockTip = {
-    Text = "Schließe \"Entweihung\" im Traumraum ab, um freizuschalten"
+    Text = "Durchspielen der Traumlandschaft „Entweihung\" freischalten"
   },
   CollectionHall_57623_Title = {Text = "Deborah"},
   CollectionHall_57624_Desc = {
-    Text = "<Title:Introduction>\nMythag Universität's oberster Informationsvermittler, Mitglied der geheimen Gesellschaft der Schule.\nUnübertroffen in der Fähigkeit, Informationen zu sammeln und auszuwerten, weithin bekannt in Londinium.\nUrsprünglich aus der Aglow Republik, brachten familiäre Probleme sie nach Londinium, und sie wurde erfolgreich an der Mythag Universität im Einklang mit den Geheimnissen, die sie besaß, eingeschrieben.\nLass dich nicht von ihrem fröhlichen Lächeln täuschen—ihr Verständnis von Mythag ist weitaus tiefer, als die meisten Menschen erkennen."
+    Text = "<Title:Einführung>\nErster Informationsbroker der Mythag Universität, Mitglied der Schulrat- und Aufklärungsgesellschaft.\nBesitzt eine unübertroffene Fähigkeit zur Informationssammlung und -analyse, und ist innerhalb von Londinium ein wenig bekannt.\nUrsprünglich aus der Aglo-Republik, kam sie aufgrund familiärer Umstände nach Londinium und konnte durch die Geheimnisse von Mythag erfolgreich immatrikuliert werden.\nLass dich nicht von ihrem fröhlichen Lächeln täuschen – ihr Wissen über Mythag ist weit tiefgehender, als die meisten Menschen glauben"
   },
   CollectionHall_57624_LockTip = {
-    Text = "Unlock nach Abschluss von Operation Kapitel 1 \"Ost Geheimnis\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 1 „Ost-Geheimnis\""
   },
   CollectionHall_57624_Title = {Text = "Hannah"},
   CollectionHall_57625_Desc = {
-    Text = "<Title:Einführung>\nEine ehemalige Forscherin der Grünen Stiftung und Direktorin des Lai-Krankenhauses.\nNach dem Tod ihres Mannes und ihrer Tochter suchte sie unermüdlich einen Weg, ihre Tochter wiederzubeleben.\nWährend dieser beschwerlichen Suche vergaß sie das Gesicht ihrer Tochter und die Liebe und Wärme, die sie einst vorantrieb.\nNur Schmerz blieb in ihrer Erinnerung."
+    Text = "<Title:Einführung>\nEhemalige Forscherin der Grün Stiftung und Direktorin des Lai-Krankenhauses.\nNach dem Tod ihres Mannes und ihrer Tochter suchte sie verzweifelt nach einem Weg, ihre Tochter wiederzubeleben.\nIm langen Prozess der Suche vergaß sie das Aussehen ihrer Tochter und auch die Liebe und Wärme, die sie einst dazu angetrieben hatten, voranzukommen.\nSie erinnert sich nur noch an das Leiden selbst"
   },
   CollectionHall_57625_LockTip = {
-    Text = "Verfügbar nach Abschluss des Kapitels 4 der Operation \"In Stille\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 4 „An der stillen Stelle\""
   },
   CollectionHall_57625_Title = {Text = "Francis"},
   CollectionHall_57626_Desc = {
     Text = "<Title:Einleitung>\nKapitän des Schiffes Sona-Nyl.\nSein Heimatdorf verschwand in der Erinnerung der Menschen durch Erosion, doch er erinnert sich an alles. Deshalb nennen ihn die Leute einen Verrückten.\nDie kleine Küstenstadt, seine Familie, seine Geschwister... all das sind die Erinnerungen, die der Verrückte unbedingt wiederfinden möchte.\nEr schloss einen Pakt mit Miryam: Er transportiert die Waren, die sie benötigt. Im Gegenzug wird sie ihm helfen, eine lange vergessene Erinnerung zu wecken.\nSo sah er das von sanftem Wind und weißen Vögeln umgebene Mädchen.\n\n„Mein Name ist Celeste. Solange du mich noch brauchst, werde ich hier sein.“\nSie ist die Spur der einstigen Heimat, das Märchen aus seiner Kindheit, das er einst von alten Leuten hörte.\n\nTatsächlich waren diese sehnsüchtig vermissten Erinnerungen einst wirklich real."
   },
   CollectionHall_57626_LockTip = {
-    Text = "Unlock nach Abschluss von Operation Kapitel 6 \"Verdrehte Sterne\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 6 „verzerrte Sterne\""
   },
   CollectionHall_57626_Title = {Text = "Elton"},
   CollectionHall_57627_Desc = {
     Text = "<Title:Biografie>\nAngestellte der Großen Heiligen Kirche des All-Vaters, verantwortlich dafür, dem Bischof und anderen Klerikern bei der Aufrechterhaltung des täglichen Kirchenbetriebs zu assistieren.\nNach dem Tod ihres Vaters übernahm ihre tüchtige Schwester die Familienangelegenheiten und wurde zu einer recht bekannten Geschäftsfrau. Alles schien wunderbar und glatt zu laufen – bis zu dem sorgfältig geplanten Betrug.\nÜber Nacht verloren Mutter und Töchter alles. Doch das spielte keine Rolle, denn der Bischof von Londinium reichte ihr die helfende Hand. Solange sie ihre Familie hatte, fürchtete sie keine Schwierigkeit.\nDoch dann starb ihre Schwester.\nIhre Mutter war untröstlich und starb schließlich am Kummer.\nZu dieser Zeit veranstaltete jener schamlose Betrüger, der ihr Familienerbe usurpierte, kunstvolle Salons und amüsierte sich prächtig.\nVerwirrung, Wut, Ungläubigkeit... Unzählige Emotionen drängten sich in ihrer Brust zusammen und verwandelten sich in Hass, der sie zu Asche zerreiben wollte. Doch so durfte sie nicht sein. Der Bischof hatte gesagt, wer sich von der Vergangenheit gefangen führen lasse, könne niemals vorwärtsgehen. Nur durch Vergebung finde man Erlösung.\nSie konnte es nicht.\n“Zwinge dich nicht zur Duldsamkeit“, flüsterte ihr die Frau, die sich selbst Die Laterne nannte, verführerisch ins Ohr. “Verzeihen bedeutet nur, Unrecht zu dulden. Die Gerechten verdienen Anerkennung, die Bösen – die Bösen verdienen ihre verdiente Strafe.“\nSo nahm sie den Spiegel von ihr entgegen und begann das Ritual des Gerichts."
   },
   CollectionHall_57627_LockTip = {
-    Text = "Vollständig den speziellen Operationsbericht \"Farbe des Blutes\" um freizuschalte"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Farbe des Blutes\" freigeschaltet"
   },
   CollectionHall_57627_Title = {Text = "Sophia"},
   CollectionHall_57628_Desc = {
-    Text = "Ein Sklave unbekannter Herkunft, der einst Goliath als Anführer des Stammes nachfolgte.\nIm Alter von 8 Jahren tötete er seinen Herrn und versteckte sich in einem Holzfass, das ihn bis zur Insel der Phillistinen trieb.\nEr trägt eine niedere Blutlinie — schwach, vulgär und ehrgeizig.\nEr wurde innerhalb eines Monats nach seiner Machtübernahme enthauptet, wobei seine Herrschaft im Vergleich zu anderen Anführern den 13. Platz in Bezug auf die Dauer einnimmt.\nPhillistinischer Anführer zu sein ist keine Position, die jeder bis zur Pensionierung bekleiden kann."
+    Text = "<Title:Einführung>\nEin Sklave unbekannter Herkunft, der einst Goliath als Anführer des Stammes nachfolgte.\nIm Alter von 8 Jahren tötete er seinen Herrn und versteckte sich in einem Holzfass, das ihn bis zur Insel der Phillistinen trieb.\nEr trägt eine niedere Blutlinie — schwach, vulgär und ehrgeizig.\nEr wurde innerhalb eines Monats nach seiner Machtübernahme enthauptet, wobei seine Herrschaft im Vergleich zu anderen Anführern den 13. Platz in Bezug auf die Dauer einnimmt.\nPhillistinischer Anführer zu sein ist keine Position, die jeder bis zur Pensionierung bekleiden kann."
   },
   CollectionHall_57628_LockTip = {
-    Text = "Vollständig \"Der Fall der Riesen\" im Wandernden, um freizuschalten."
+    Text = "Durchführung des Bewusstseinswanderns „Sturz der Titanen\" freigeschaltet"
   },
-  CollectionHall_57628_Title = {Text = "Igle"},
+  CollectionHall_57628_Title = {Text = "Mit Glen"},
   CollectionHall_57629_Desc = {
-    Text = "<Title:Einführung>\n\n\nSie diente einst als Verbindung zur Ewigen Königreich, verwaltete den Zugang des Königreichs zur Außenwelt und führte verlorene Untertanen nach Hause.\nAls das Königreich in einen Schlummer fiel und tiefer in den Strudel hinabtauchte, verlor Faros den Kontakt zu ihrem Heimatland.\nSie war nicht in der Lage, die Hauptstadt zu kontaktieren oder irgendeine Spur im weiten Ozean zu finden.\n\nAls ein Leuchtturm, der den Weg nach Hause nicht erleuchten konnte, war dies zutiefst ironisch.\n\nIm Laufe der Zeit wurde sie allmählich wahnsinnig und unfähig, was zahlreiche maritime Katastrophen zur Folge hatte, bis sie von einem uralten Helden besiegt wurde.\n\nSpätere Forschungen deuteten sogar darauf hin, dass Faros' Wahnsinn zum Untergang von Ozeanien geführt haben könnte.\nAlles bleibt Spekulation. Selbst heute bleibt ihre Vergangenheit ein Geheimnis."
+    Text = "<Title:Einführung>\n\n\nEinst war sie die Zwischenstation des ewigen Reiches und hielt die Eingänge des Königreichs zur Außenwelt fest, verantwortlich dafür, verlorene Untertanen nach Hause zu geleiten.\nAls das Königreich in den Schlaf fiel und unaufhörlich in die Tiefe des Meerewirbelns stürzte, wurde Faros von ihrer Heimat abgekoppelt.\nSie konnte keinen Kontakt zur Hauptstadt herstellen und fand auch in den weiten Ozeanen keine Spur.\n\nAls Leuchtturm auf dem Meer, der den Heimweg nicht erleuchten kann, ist dies ein bittere Ironie.\n\nIm langen, einsamen Zeitverlauf wurde sie zunehmend verrückt und unfähig, was zu mehreren maritimen Katastrophen in der Geschichte führte, bis sie schließlich von einem bestimmten alten Helden besiegt wurde.\n\nIn späteren Forschungen glauben sogar einige Gelehrte, dass Faro's Wahnsinn zum Untergang von Osnabrück führte.\nAlles bleibt nur Spekulation. Bis heute ist die Vergangenheit dieser glühenden Gläubigerin ein Rätsel"
   },
   CollectionHall_57629_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Faros\" frei"
+    Text = "Erwecke „Faros\" zur Freischaltung"
   },
   CollectionHall_57629_Title = {Text = "Faros"},
   CollectionHall_57630_Desc = {
-    Text = "<Title:Introduction>\nDer Sohn eines minderjährigen Adligen aus einem Herzogtum hatte trotz seiner adligen Herkunft eine vorhersehbare und langweilige Zukunft aufgrund der Mangel an Erfolgen seines Vaters.\nWährend eines Weihnachtsbanketts begleitete er seinen Vater, um den Herzog zu treffen. Seine Fürsorge für die kranke Prinzessin erregte die Aufmerksamkeit des Herzogs, und im Scherz machte ihn der Herzog zu einem Ritteranwärter. So begann seine formale Ausbildung bei den Rittern.\nAls der Krieg ausbrach, war die schwache Armee des Herzogtums nicht in der Lage, die eindringenden Truppen zurückzuschlagen. Inmitten des Chaos und der Zerstörung war Ogier der letzte \"Ritter\", der standhaft die Prinzessin beschützte.\nEr stand fest, das ihm zu große Lanze haltend, und bewachte stets die Tür der Prinzessin."
+    Text = "<Title:Einführung>\nSohn eines kleinen Adligen aus einem Herzogtum, aber sein Vater hatte keinen Erfolg, sodass seine Zukunft unspektakulär schien.\nBei einem Weihnachtsbankett wurde er jedoch vom Herzog durch seine Pflege der kranken Prinzessin bemerkt und wurde als Scherz des Herzogs ein Ritteranwärter.\nAls der Krieg ausbrach, konnte die schwache Armee des Herzogtums die Invasion nicht stoppen. Inmitten vieler Toter war Ogier der letzte „Ritter“, der die Prinzessin beschützte.\nEr stand mit einer zu großen Lanze immer vor der Tür der Prinzessin"
   },
   CollectionHall_57630_LockTip = {
-    Text = "Vollständig \"Wunsch des Ritters\" in Der Wanderer zur Freischaltung"
+    Text = "Durchführung des Bewusstseinswanderns „Wunsch des Ritters\" freigeschaltet"
   },
   CollectionHall_57630_Title = {Text = "Ogier"},
   CollectionHall_57631_Desc = {
     Text = "<Title:Einführung>\nEin begnadeter Tänzer, der im Feuer tanzt.\nSeit Jahrhunderten ist ihre Familie als Hof-Tänzer tätig. Auch wenn sich das Königreich verändert hat und die Schule nicht mehr existiert, hat sie nie ihre edle und bezaubernde Seele des Tanzes verloren.\nMit achtzehn Jahren trat sie dem lokalen Ballett bei und wurde schnell zur unangefochtenen Primaballerina.\n\nJedoch nach ihrer ersten erfolgreichen Aufführung schickte der Troupenmanager sie unter dem Vorwand einer „Einführung\" in das Zimmer eines reichen Kaufmanns.\nBallett hatte längst seine Reinheit verloren, und seine Anmut wurde zum Kapital, um den Wert der Mädchen zu steigern.\nAlso floh sie, wurde zurückgebracht und floh wieder... schließlich brachte ihre „Arroganz\" die einflussreichen Persönlichkeiten gegen sie auf.\nSie folterten Liz psychisch und körperlich, sie musste ununterbrochen tanzen, selbst wenn die Zehen bluteten und der Dreck den Boden bedeckte.\n\nSchließlich, während einer normalen Aufführung, als der Tanz seinen Höhepunkt erreichte, entflammte Feuer von ihren Füßen auf.\nSie würde alles Unrecht und jede Sünde niederbrennen."
   },
   CollectionHall_57631_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Liz\" frei"
+    Text = "Nach dem Erwecken von „Liz\" freigeschaltet"
   },
   CollectionHall_57631_Title = {Text = "Liz"},
   CollectionHall_57632_Desc = {
-    Text = "<Title:Introduction>\nVersklavt, adoptiert, verlassen... Diese Geschichte spiegelt die von Helot in einer anderen Welt wider, doch das gleiche Blut nährte schließlich verdrehte Äste einer anderen Art.\nDie wahre Hölle begann im Gefängnis. Sie erkannte entsetzt, dass diejenigen, die ihren Hass auf die Sklavenhalter teilen sollten, nun noch größere Feindseligkeit ihr entgegenbrachten.\nJeden Tag erduldete sie endloses Leid und Schmerz, die \"Geschenke\" des Schicksals zerbrachen ihren Geist vollständig.\nIhr Hass, ursprünglich nur für die Sklavenhalter reserviert, erweiterte sich auf jeden, und ihrerseits wurde sie von allen gehasst, wodurch sie ihren Platz in der Welt verlor.\nAls sie schließlich die Auflösung nutzte, um zu entkommen, blieb nur der Wahnsinn. Mit grenzenloser Wut entlud sie ihre neu gewonnene Macht ohne Zögern.\nJene Nacht regnete es rotes Regen über die Stadt. Sie stand mitten im purpurroten Fluss und lachte wild."
+    Text = "<Title:Einführung>\nSklavisiert, adoptiert, verlassen... die Geschichte hier ist nicht viel anders als die von Helot aus einer anderen Weltlinie, aber das selbe Blut hat schließlich unterschiedliche zerbrochene Zweige genährt.\nEs war erst nach dem Verlies, als die wahre Hölle begann. Sie stellte erschreckend fest, dass die Verwandten, die eigentlich die Sklavenhalter hassen sollten, ebenso gegen sie hassen, und diese Bosheit war sogar noch größer.\nTag für Tag fiel sie in endlose Qual und Schmerz, das Geschenk des Schicksals brach ihren Geist mit Zinsen.\nIhr ursprünglich gegen die Sklavenhalter gerichteter Hass verwandelte sich in einen Hass gegen alle, ebenso wurde sie von allen gehasst und verlor ihren Platz im Dasein.\nErst als sie durch die Auflösung aus dem Gefängnis entkam, war in ihrem Herzen nur noch Wahnsinn übrig, sie hielt die plötzlich erhaltene Macht in der Hand und konnte es kaum erwarten, ihren endlosen Zorn freizusetzen.\nIn jener Nacht fiel roter Blutregen auf die ganze Stadt, sie stand im roten Fluss und lachte hemmungslos nach oben"
   },
   CollectionHall_57632_LockTip = {
-    Text = "Freischaltung nach dem Erwachen von \"Helot: Catena\""
+    Text = "Wach auf „Helot-Katena\" nach der Entsperrung"
   },
   CollectionHall_57632_Title = {
     Text = "Helot: Kette"
   },
   CollectionHall_57633_Desc = {
-    Text = "<Title:Overview>\nGründer und Präsident der Bildhauer.\nLitt als Kind an Wirbelsäulenentzündung und konnte nur zu Hause selbststudieren, was die Begrenzungen des menschlichen Körpers offenbarte.\nSpäter studierte er an Mythag, fand mit Hilfe eines Mentors seine Forschungsrichtung und heilte dabei seine Krankheit.\nEr lächelt immer warm, ist aber gefühllos gegenüber menschlichen Emotionen.\nVernachlässigt sein Aussehen; sein Haar und sein Schreibtisch sind ebenso unordentlich.\nEr bewahrt eine Mappe mit allen veröffentlichten Arbeiten von Crowley in seiner Schreibtischschublade auf – eine seltene Handlung von Herberts Ordentlichkeit."
+    Text = "<Title:Einführung>\nGründer und Präsident der Bildhauer. \nWuchs mit einer Rückenmarkserkrankung auf und konnte nur Zuhause selbst lernen, von da an erkannte er die Grenzen des menschlichen Körpers.\nWuchs auf, um Mythag zu studieren, fand mit Hilfe seines Mentors seine Forschungsrichtung und heilte nebenbei seine Krankheit.\nTrägt immer ein sanftes Lächeln, ist jedoch tatsächlich gleichgültig gegenüber menschlichen Emotionen.\nVernachlässigt sein äußeres Erscheinungsbild, seine Haare sind so durcheinander wie sein Schreibtisch.\nIn einer Schublade des Schreibtisches befindet sich ein Ordner, der ordentlich die Aufsätze von Crowley über die Jahre aufbewahrt – das ist das ordentlichste, was Herbert je gemacht hat"
   },
   CollectionHall_57633_LockTip = {
-    Text = "Unlock nach Abschluss von Operation Kapitel 1 \"Ost Geheimnis\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 1 „Ost-Geheimnis\""
   },
   CollectionHall_57633_Title = {Text = "Herbert"},
   CollectionHall_57634_Desc = {
-    Text = "<Title:Introduction>\nDer tapferste Anführer in den Augen der Perishiten zu allen Zeiten. \nGroß und stark, führte er innerhalb weniger Jahre nach seiner Machtergreifung die Perishiten dazu, die umliegenden Stämme zu durchdringen, und bleibt bis heute unbesiegt. \nMitten in Lob und Blumen stieg sein Ruf, doch ignorierte er die Warnungen seines Stammes und beging die schwere Sünde, den Feind zu unterschätzen. \nEin kleiner Fehler führte dazu, dass die Perishiten in Chaos kollabierten. So nahm er freiwillig die Strafe an und floh mit seinem einzigen Anhänger zum Meer. \nGroll und Unwilligkeit... Dieser Moment der Schande wird für immer in Erinnerung bleiben, und er würde lieber seinen zerbrechlichen Hals der \"Hexe\" anbieten, in der Hoffnung, alles, was ihm gehört, zurückzuerlangen. \nEr hat bereits einen blutigen Pfad der Rache eingeschlagen."
+    Text = "<Title:Einführung>\nDer mutigsten Führer der Perishit in ihrer Geschichte.\nGroß und kräftig, führte er in den wenigen Jahren seiner Herrschaft die Perishit dazu, alle benachbarten Stämme zu besiegen, ohne jemals zu verlieren.\nInmitten von Lob und Blumen, wurde sein Ruf berühmt, ignorierte den Rat seiner Stammesangehörigen und beging die schwere Sünde der Überlegung.\nEin kleiner Fehler führte zur Flucht der Perishit in die Schande. Daher war er bereit, bestraft zu werden, und floh mit seinem einzigen Anhänger aufs Meer.\nGereiztheit, Unzufriedenheit... Dieser beschämende Moment wird immer in Erinnerung bleiben, und er ist bereit, seinen schwachen Hals der „Hexe\" zu opfern, um alles zurückzugewinnen, was ihm gehört.\nEr hat den blutigen Pfad der Rache bereits beschritten"
   },
   CollectionHall_57634_LockTip = {
-    Text = "Vollständig \"Der Fall der Riesen\" im Wandernden, um freizuschalten."
+    Text = "Durchführung des Bewusstseinswanderns „Sturz der Titanen\" freigeschaltet"
   },
   CollectionHall_57634_Title = {Text = "Goliath"},
   CollectionHall_57635_Desc = {
-    Text = "<Title:Introduction>\nUrsprünglich eine niedere Sklavin, schien ihre jugendliche Intelligenz und Schönheit ihr tragisches Schicksal zu besiegeln.\nDoch eine plötzliche Wendung des Schicksals ließ sie die verstorbene Tochter des regierenden Paares als deren gehorsames adoptiertes Kind ersetzen, und niemand betrachtete sie mehr als Sklavin.\nSie verließ ihr Zuhause in so jungem Alter, dass die Jahre der Gemeinschaft sie dazu führten, die sanfte Dame als ihre wahre Mutter zu sehen. Aber als sie unfreiwillig ihrem ehemaligen Volk half, verwiesen sie sie aufgrund ihres tief verwurzelten Hasses auf Sklavenallianzen.\nDas Schicksal enthüllte grausam sein unveränderliches Gesicht, und über Nacht wurde sie zur Gefangenen, nährend voller Hass und verbrachte ihre gesamte Jugend in Gefangenschaft.\nAls die Auflösung im Gefängnis ausbrach, entdeckte sie, dass die schwarze Flüssigkeit Fesseln ätzen konnte. So entkam die Rächerin schließlich aus ihrer Zelle und tauschte den Kopf des Gouverneurs gegen die vollständige Befreiung von Tilos.\nSie verbrachte den Rest ihres Lebens damit, ehemalige Sklavenhalter zu verfolgen, bis sie zu einem namenlosen Grabstein wurde, der mit Lob gefüllt war."
+    Text = "<Title:Übersicht>\nGeboren als Sklavin, schienen ihre Intelligenz und Schönheit ihr tragisches Schicksal zu besiegeln.\nDoch plötzliches Glück machte sie zur adoptieren Tochter eines hohen Beamtenpaares, niemand sah sie mehr als Sklavin.\nSie verließ zu jung ihr Zuhause und betrachtete die sanfte Frau als Mutter, bis sie einem ehemaligen Stammesmitglied half und sofort von ihren anti-Sklaven-Hertern verstoßen wurde.\nDas grausame Schicksal offenbarte sich, und sie wurde zur Gefangenen, verbrachte ihre Jugend in Hass.\nAls die Erosion im Gefängnis ausbrach, bemerkte sie, dass die schwarze Flüssigkeit die Ketten auflöste. Die Rachegöttin brach aus und kehrte mit dem Kopf des Herrschers als Symbol der Befreiung zurück.\nDen Rest ihres Lebens jagte sie ehemalige Sklavenhalter, bis sie als unbenanntes Grab mit einem Lobeslied verging"
   },
   CollectionHall_57635_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Helot\" frei"
+    Text = "Erwecke „Helot\" zur Freischaltung"
   },
   CollectionHall_57635_Title = {Text = "Helot"},
   CollectionHall_57636_Title = {
     Text = "Dunkelwesen"
   },
   CollectionHall_57637_Desc = {
-    Text = "<Title:Introduction>\nIm Gegensatz zu den Frauen ihrer Zeit, die hauptsächlich als Sanitäterinnen auf dem Schlachtfeld dienten, war sie zu Lebzeiten eine tapfere Kriegerin und war darüber äußerst stolz.\nSie war fest davon überzeugt, dass ihr Heimatland heilig war und die Eroberung anderer Länder eine bessere Zukunft für die Welt bringen würde.\nIn einer erbitterten Schlacht zog sie sich schwere Verletzungen zu, während sie einen neuen Rekruten rettete. Obwohl sie nur knapp überlebte, blieb sie mit einer Behinderung zurück, die ihre Mobilität beeinträchtigte. Um weiterhin ihrem Heimatland zu dienen, entschied sie sich, die Armee nicht zu verlassen, sondern trat von der Front zurück, um als Ausbilderin für neue Rekruten zu fungieren.\n\nMit der Zeit wurden die arroganten neuen Rekruten unzufrieden damit, eine \"behinderte\" Ausbilderin zu haben, und Gerüchte über sie begannen, sich innerhalb der Reihen zu verbreiten.\nAls sie davon erfuhr, versuchte sie, dem Rekruten, den sie gerettet hatte – der jetzt ein Major war – Ratschläge zu geben. Doch dieser Soldat verspottete ihr verletztes Bein, genau wie die anderen.\nÜber die Maßen gedemütigt, verließ sie wütend die Armee.\nJenseits der Grenzen der Armee und des Schlachtfelds sah sie endlich das große Ganze: die \"Kriegsheldin\" wurde von ihrem eigenen Volk verlassen, und ihre einst stolze \"Befreiung\" hatte nur Kolonisierung und Leid für die einheimische Bevölkerung gebracht.\nIhr Herz war in Aufruhr, und danach widmete sie sich ganz der wahren Befreiung, getrieben von einem starken Sinn für Gerechtigkeit und dem Schuldgefühl, das zu tun, was wirklich \"richtig\" war.\nLeider heilte die Infektion in ihrem verletzten Bein nie, und sie erlag der Schmerzen, bevor sie ihre Erlösung vollenden konnte.\nNachdem sie erneut erwacht war, erinnerte sie sich an Thais' Freundlichkeit und arbeitete unermüdlich daran, dem Aralan-Stamm beim Überleben zu helfen."
+    Text = "<Title:Einführung>\nIm Gegensatz zu den Frauen ihrer Zeit, die oft als medizinische Helfer auf dem Schlachtfeld erschienen, war sie zu Lebzeiten eine tapfere Kriegerin und stolz darauf.\nSie war überzeugt, dass das Heimatland heilig ist und die Eroberung anderer Länder der Welt eine bessere Zukunft bringen wird.\nIn einem heftigen Kampf wurde sie schwer verwundet, als sie einen neuen Rekruten retten wollte. Obwohl sie knapp überlebte, hinterließ sie dauerhafte Schäden und konnte sich nur schwer bewegen. Um weiterhin ihrem Heimatland zu dienen, verließ sie nicht die Armee, sondern trat aus der Vorhut ab und wurde Ausbilderin für Rekruten.\n\nMit der Zeit waren die arroganten Rekruten unzufrieden mit der Tatsache, dass ihre Ausbilderin eine „Behinderte“ war, und es gab allmählich Gerüchte über sie in der Armee.\nAls sie dies bemerkte, versuchte sie, den neuen Rekruten, den sie gerettet hatte, um Rat zu fragen - er war nun Major geworden. Doch der Soldat verspottete sie wie andere auch für ihr verletztes Bein.\nDiese Demütigung führte dazu, dass sie zornig die Armee verließ.\nAußerhalb der Armee und des Schlachtfeldes sah sie endlich das Gesamtbild der Welt: Der „Kriegsheld“ wurde von den eigenen Leuten verlassen, und ihre einst stolze „Befreiung“ brachte den einheimischen Bewohnern nur Kolonialisierung und Leid.\nIhr Inneres war aufgewühlt, und nach diesem Erlebnis widmete sie sich voll und ganz der wahren Befreiung, geleitet von starkem Gerechtigkeitssinn und Schuldgefühlen, um wirklich „das Richtige“ zu tun.\nLeider heilte die Wunde ihres Beins niemals, und sie starb qualvoll, noch bevor sie ihren Sühneweg vollenden konnte.\nNach ihrer Wiedererweckung zeigte sie ihre Dankbarkeit für Thais und bemühte sich stets, das Überleben des Arian-Stammes zu unterstützen"
   },
   CollectionHall_57637_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Alva\" frei"
+    Text = "Erwecke „Alva\" zur Freischaltung"
   },
   CollectionHall_57637_Title = {Text = "Alva"},
   CollectionHall_57638_Desc = {
     Text = "<Title:Einleitung>\nWar einst ein antiker römischer Golem, Star-Gladiator, der letzte und einzige Krieger.\nEr wurde erschaffen, um den Wahnsinn des Kaisers Caligula zu verwirklichen, und tötete alle politischen Gegner: Onkel, Bruder, Schwester...\nDer junge Kaiser kniete vor dem Berg der Leichen seiner Familie nieder, hob die Arme und weinte und lachte zugleich.\nUvhash war verwirrt: Der Golem konnte weinen, lachen, aber nicht gleichzeitig lachen und in Tränen ausbrechen.\nSpäter wurde der grausame Kaiser hingerichtet. Vor seiner Hinrichtung umarmte er Uvhash.\nDoch er sagte nichts.\nDie Waffe ohne Herrn wanderte seither umher, bis sie einen neuen Herrn fand.\nUnd immer noch fühlt er sich von den Menschen verwirrt."
   },
   CollectionHall_57638_LockTip = {
-    Text = "Vollständig \"Blut und Sand\" im Wandernden, um freizuschalten"
+    Text = "Durchführung des Bewusstseinswanderns „Blut und Sand\" freigeschaltet"
   },
   CollectionHall_57638_Title = {Text = "Uvhash"},
   CollectionHall_57639_Desc = {
-    Text = "<Title:Einführung>\nGelobt als der \"Kronjuwel Londiniums\", stehen jedes Wort und jede Handlung von ihr im Rampenlicht.\nEinmal unterschrieb sie einen Vertrag mit der bösartigsten Gottheit und wurde durch ihren eigenen \"Tod\" wiedergeboren.\nSpekulationen über ihre Identität wüten unter den Menschen.\nEine Gesellschaftsdame, Geliebte, Händlerin, Politikerin, eine Königin, die die Mode führt...\nIhr wahres Antlitz ist längst verschwommen.\nOder ist diese sich ständig verändernde Natur vielleicht ihr wahres Wesen?"
+    Text = "<Title:Einführung>\nAls „Kronjuwel von Londinium \" gepriesen, steht jedes ihrer Worte und Taten im Rampenlicht.\nSie schloss einen Vertrag mit dem bösen Gott und erlangte durch ihren eigenen „Tod\" neues Leben.\nÜber ihre Identität gibt es viele verschiedene Ansichten. \nDiva, Geliebte, Geschäftsfrau, Politikerin, Königin der Mode...\nIhr wahres Gesicht ist längst verschwommen.\nOder vielleicht ist gerade die ständige Wandlung ihr wahres Wesen?"
   },
   CollectionHall_57639_LockTip = {
-    Text = "Vollständig den speziellen Operationsbericht \"Hymne an die Rose\" um freizuschalte"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Rosenhymne\" freigeschaltet"
   },
   CollectionHall_57639_Title = {Text = "Sorel"},
   CollectionHall_57640_Desc = {
-    Text = "<Title:Einführung>\nEinst die Tochter eines alten römischen Adligen, betrieb ihr Vater eine Gladiatorenschule.\nVerlassend auf die mächtigen Gladiatoren-Sklaven um sie herum, richtete sie Unheil in Capua an und fühlte sich unverwundbar.\nIronischerweise musste sie letztendlich den Sklaven, den sie am meisten hasste, bitten, sie zu töten.\nNoch ironischer ist, dass sie nach ihrem Erwachen leider jenen \"Sklaven\" erneut auf dem Campus begegnet.\nEs versteht sich von selbst, dass ihre Wiedervereinigung kein warmherziger oder zärtlicher Moment sein wird."
+    Text = "<Title:Einführung>\nEhemals eine römische Adelsdame, deren Vater ein Gladiatorentraining führte.\nMit ihren mächtigen Gladiatorensklaven terrorisierte sie Capua.\nIronischerweise musste sie am Ende fliehen und bat den Sklaven, den sie am meisten hasste, sie zu töten.\nNoch ironischer ist, dass sie als Erweckte auf dem Campus wieder auf diesen „Sklaven\" traf.\nEs ist leicht vorstellbar, dass es zwischen ihnen keine warmen Begegnungen mehr geben würde"
   },
   CollectionHall_57640_LockTip = {
-    Text = "Vollständig \"Blasse Nachkommenschaft\" im Wandernden, um freizuschalten"
+    Text = "Durchführung des Bewusstseinswanderns „Blasse Nachkommen\" freigeschaltet"
   },
   CollectionHall_57640_Title = {Text = "Agrippa"},
   CollectionHall_57641_Desc = {
-    Text = "<Title:Profile>\nEin durch die naive Tradition der Seefahrer geprägter Heiliger des Schiffs, in Wahrheit jedoch ein Mädchen, das von ihrer verarmten Familie verkauft wurde und täglich zum Mast gebunden ist, um sie zu schützen.\nIhr Leben, frei von Freiheit und Wahl, ließ sie gefühllos, ohne Selbstbewusstsein, Trost fand sie nur in dem Schiff, das sie so gut kannte.\nIhr machtloses Dasein war schwer von den hoffnungsvollen Gebeten anderer belastet; ihr verboten, mit der Besatzung zu sprechen, gewöhnte sie sich daran, zu träumen, nur die stärksten Wünsche oder nahegelegene Seemöwen erregten ihre Aufmerksamkeit.\nAm Ende, als das geschützte Schiff schwere Verluste durch die Auflösung erlitt, verurteilten die wütenden Matrosen sie zum Ertrinken."
+    Text = "<Title:Einführung>\nEine Heilige der Seeschifffahrt, geformt unter den ignoranten Traditionen der Seeleute, tatsächlich aber nur eine vom armen Elternhaus verkaufte Tochter, die täglich an den Mast gefesselt wird, um die Reisen zu segnen.\nEin Leben ohne Freiheit und Wahlmöglichkeiten hat sie emotional abgestumpft, sie hat kaum eine Persönlichkeit und sieht das Schiff als ihr vertrautes Zuhause.\nObwohl sie ein erbärmliches Leben führt, trägt sie die Hoffnungen und Gebete der Menschen. Dadurch, dass ihr das Sprechen mit der Besatzung verboten ist, hat sie sich daran gewöhnt, in Gedanken zu versinken, und nur die stärksten Wünsche und die Möwen um den Mast herum ziehen ihre Aufmerksamkeit auf sich.\nLetztendlich wurde das von ihr gesegnete Schiff in einem verheerenden Sturm zerstört, und sie wurde von den wütenden Überlebenden ertränkt"
   },
   CollectionHall_57641_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Celeste\" frei"
+    Text = "Erwecke „Celeste\" zur Freischaltung"
   },
   CollectionHall_57641_Title = {Text = "Celeste"},
   CollectionHall_57642_Desc = {
-    Text = "<Title:Einführung>\nEin Bildhauer aus der Cité.\nEs wird gesagt, dass sie in eine angesehene Familie geboren wurde und sich gegen sie auflehnte, um Kunst zu verfolgen, und allein in die Cité reiste, um unter dem renommierten Bildhauer Auguste zu lernen.\nMit einem talentierten Gesicht, das Verzweiflung ins Bewusstsein ruft, hinterließ sie jedoch keine Spur in der Kunstgeschichte.\nNach ihrem Erwachen erlangte sie ein neues Verständnis für Skulptur und Bildhauerei und wurde zu einer der bekanntesten \"Verrückten Künstler\".\nSie betrachtet Hüter als eine neue Inspirationsquelle und sieht sie immer mit einer seltsamen Zärtlichkeit an.\nOh, das ist ein unbefleckter Blick, der geliebte Materialien genau untersucht."
+    Text = "<Title:Einführung>\nEin Bildhauer aus der Cité.\nEs wird gesagt, dass er aus einem angesehenen Haus stammt, sich jedoch wegen seiner Leidenschaft für die Kunst mit seiner Familie zerstritt, solo nach Cité reiste und einen berühmten Bildhauer, August, zum Lehrer nahm.\nEr hatte eine hoffnungslose Begabung, hinterließ jedoch nie einen Schriftzug in der Kunstgeschichte.\nNach seiner Erweckung gewann er ein neues Verständnis für Skulptur und Schnitzerei und wurde zu der bekannten Art von „verrücktem Künstler\". \nEr sieht in den Hütern eine neue Inspirationsquelle, und sein Blick auf sie ist stets von einem seltsamen, sanften Ton durchzogen.\nOh, das ist ein unverfälschter Blick, der sein geliebtes Material betrachtet"
   },
   CollectionHall_57642_LockTip = {
-    Text = "Vollständig \"Skulptur wie ein Lied\" im Wandernden, um freizuschalten"
+    Text = "Durchspielen des Wanderns „Wie ein gesungenes Kunstwerk\" freischalten"
   },
   CollectionHall_57642_Title = {Text = "Sanga"},
   CollectionHall_57643_Desc = {
-    Text = "<Title:Introduction>\nEinst eine Zofe der antiken Achaemenidischen Dynastie.\nNicht gewählt, um Gäste beim Jahrhundertbankett zu bedienen, ertränkte sie ihre Begleiterin im See und nahm ihren Platz ein.\nAm Ende wurde sie während des Banketts in ein hässliches grünes Ungeheuer verwandelt.\nMit einem gewandten Geist und Körper konnte sie zehn Teller balancieren, während sie durch die Menge schlüpfte.\nIhre Definition von leckerem Essen ist stark von der zeitgenössischen Kochkultur abgekopfelt.\nGelegentlich hat sie den Verdacht, dass sie für Mord bestraft wurde, indem sie in ein Ungeheuer verwandelt wurde.\nAber sie lernt nie ihre Lektion und tut bald so, als wäre nichts geschehen.\nImmerhin ist die einzige Lektion, die Erivanier aus der Geschichte lernen können:\nErivanier lernen niemals ihre Lektion."
+    Text = "<Title:Einführung>\nWar eine Dienerin des alten achämenidischen Reiches.\nErtränkte eine Gefährtin im See, um ihren Platz beim hundertjährigen Bankett einzunehmen.\nWurde dort in ein hässliches grünes Monster verwandelt.\nGeschickt und flink, trug sie gleichzeitig zehn Teller durch die Menge.\nIhr Verständnis von Essen ist völlig veraltet.\nZweifelt manchmal daran, dass sie wegen Mordes bestraft und verwandelt wurde.\nAber sie lernt nie, macht immer weiter, als wäre nichts passiert.\nDenn das Einzige, was die Elymais aus der Geschichte gelernt haben, ist:\nDie Elymais lernen nie aus der Geschichte"
   },
   CollectionHall_57643_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Karen\" frei"
+    Text = "Erwecke „Karen\" zur Freischaltung"
   },
   CollectionHall_57643_Title = {Text = "Karen"},
   CollectionHall_57644_Desc = {
-    Text = "<Title:Einführung>\nEin Gefängniswärter bei @2, der Freude daran hat, Insassen zu foltern.\nIhre Vorgesetzten versprachen, sie in drei Jahren nach Londinium zu versetzen, aber sie wurde aufgrund des sich verschlechternden D-Phänomens und geologischen Veränderungen vergessen.\nUnbeeindruckt setzte das Mädchen ihre Wache fort und wartete auf ihre Rückberufung.\nSie wurde das letzte lebende Wesen auf der Insel, nachdem der letzte Insasse gestorben war.\nEin Wärter ohne Insassen—ist sie noch ein Wärter?\nSie weigerte sich, darüber nachzudenken, und wartete weiterhin auf den Tag ihrer Rückberufung."
+    Text = "<Title:Einführung>\nDie Gefängnisbeamtin in @2, die Freude daran hat, Gefangene zu quälen.\nDer Vorgesetzte hatte ihr versprochen, sie würde in drei Jahren nach Londinium zurückversetzt, jedoch aufgrund der Verschlechterung des Auflösungsphänomens und der Veränderung des Erdkrusts wurde sie in diesem abgelegenen Land vergessen.\nDas Mädchen gab jedoch nicht auf. Sie hält in den Ruinen aus und wartet auf den Tag, an dem sie zurückgerufen wird.\nBis zum Tod des letzten Gefangenen war sie das einzige lebende Wesen auf der Insel.\nEine Gefängnisbeamtin ohne Gefangene – was ist der Unterschied zu einem Gefangenen?\nDas Mädchen weigert sich zu denken. Sie wartet weiterhin auf den Tag, an dem sie zurückgerufen wird"
   },
   CollectionHall_57644_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Pandia\" frei"
+    Text = "Nach dem Erwecken von „Pandia\" freigeschaltet"
   },
   CollectionHall_57644_Title = {Text = "Pandia"},
   CollectionHall_57645_Title = {
     Text = "Übertrifft die Urzeiten"
   },
   CollectionHall_57646_Desc = {
-    Text = "<Title:Einführung>\nDas \"Haustier\", das von Francis gefüttert wird.\nUrsprünglich ein lebhaftes Mädchen namens \"Lisa\", wurde von Die Bildhauer in eine verzerrte menschlich-tierische Hybridform verwandelt, später von Lily adoptiert und vorübergehend in einer Anstalt untergebracht.\nObwohl sie ihr menschliches Aussehen und die Fähigkeit zu sprechen verloren hat, behält Kum einen Teil von Lisas Intellekt und kann ihre Absichten durch einfache Körperbewegungen übermitteln.\nSie traf ihre eigene Entscheidung."
+    Text = "<Title:Einführung>\nFrancis' „Haustier\". \nF ürmer war ein lebhaftes Mädchen namens „Lisa\", das durch die Umwandlung der Bildhauervereinigung in eine verzerrte Form eines Mensch-Tier-Hybriden verändert wurde und später von Lily aufgenommen und vorübergehend in der Psychiatrie untergebracht wurde.\nTrotz des Verlustes ihres menschlichen Aussehens und der Fähigkeit zu sprechen, behält Kum einen Teil von Lisas Verstand und kann ihre Absichten durch einfache Körperbewegungen übermitteln.\nSie hat ihre eigene Wahl getroffen"
   },
   CollectionHall_57646_LockTip = {
-    Text = "Verfügbar nach Abschluss des Kapitels 4 der Operation \"In Stille\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 4 „An der stillen Stelle\""
   },
   CollectionHall_57646_Title = {Text = "Kum"},
   CollectionHall_57647_Desc = {
-    Text = "<Title:Introduction>\nEin rätselhafter Apotheker, der derzeit als wissenschaftlicher Berater der Bildhauer fungiert.\nEs wird gemunkelt, dass seine Mutter, eine ländliche Frau, ausgewählt wurde, um das Kind des großen Schlangengottes zu gebären.\nEr hat von seiner Mutter Albinismus und eine sanfte Natur geerbt und ist Herberts einziger vertrauensvoller Freund.\nEin leidenschaftlicher Enthusiast der Anatomie, aromatischen Kohlenwasserstoffen und dem Geruch von brennender Tollkirsche.\nDer Autor zahlreicher Werke, sein Hauptwerk ist die Toxikologie-Bibel, *Die Pharmakopöe*.\nLängere Exposition gegenüber verschiedenen Giften hat selbst seinen Atem tödlich gemacht. Halten Sie Abstand – das ist mein einziger Rat."
+    Text = "<Title:Einführung>\nEin unbekannter Apotheker, derzeit wissenschaftlicher Berater der Bildhauer.\nEs wird gesagt, dass seine Mutter eine Landwirtin aus dem Dorf war, die auserwählt wurde, den Nachkommen des großen Schlangengottes zu empfangen.\nEr erbte die Albinismus seiner Mutter und ihre sanfte Natur, und ist der einzige Freund, dem Herbert vertraut.\nEr hat eine Leidenschaft für Anatomie, aromatische Kohlenwasserstoffe und den geruch von brennenden Tollkirschen.\nEr hat viele Schriften verfasst, darunter das als das „Buch der Arzneimittel\" berühmte Werk, das als heilige Schrift der Toxikologie gilt.\nNachdem er lange Zeit in verschiedenen Giftstoffen eingeweicht wurde, enthält selbst die Luft, die er ausatmet, hochgiftige Stoffe. Halte Abstand von ihm — das ist der einzige Rat des Autors"
   },
   CollectionHall_57647_LockTip = {
-    Text = "Unlock nach Abschluss von Ermittlung Operation Kapitel 2 \"Im Namen der Wachs-Skulptur\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 2 „Im Namen der Wachsskulptur\""
   },
   CollectionHall_57647_Title = {Text = "Albino"},
   CollectionHall_57648_Desc = {
-    Text = "<Title:Einführung>\nSchüler von Ward Phillips und der erste Hüter von Mythag.\nLebt seit Jahren in unterirdischen geheimen Bereichen, bekannt nur einer sehr kleinen Anzahl von Personen.\nBesitzt außergewöhnlich starke geistige Kräfte, erhält das Leben durch eine spezielle geheime Methode aufrecht, um die Sicherheit von Mythag zu gewährleisten.\nAntizipiert die entscheidende Rolle des Hüters in zukünftigen Veränderungen und machte eine Ausnahme, um dem Hüter zu erlauben, ihn jederzeit zu kontaktieren.\nSowohl kultivierend als auch beobachtend."
+    Text = "<Title:Einführung>\nSchülerin von Ward Phillips und erster Hüter von Mythag.\nLebt seit Jahren im geheimen unterirdischen Bereich, nur sehr wenige Menschen wissen von ihrer Existenz.\nIhre geistigen Kräfte sind überragend, und seit vielen Jahren erhält sie ihr Leben durch spezielle Rituale, um die Sicherheit von Mythag zu gewährleisten.\nSie ahnt, dass der Hüter für die zukünftigen Veränderungen von großer Bedeutung sein wird, und erlaubt es ihm, jederzeit Kontakt mit ihr aufzunehmen.\nEs ist sowohl eine Ausbildung als auch eine Beobachtung"
   },
   CollectionHall_57648_LockTip = {
-    Text = "Unlock nach Abschluss von Ermittlung Operation Kapitel 2 \"Im Namen der Wachs-Skulptur\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 2 „Im Namen der Wachsskulptur\""
   },
   CollectionHall_57648_Title = {Text = "Alistair"},
   CollectionHall_57649_Desc = {
-    Text = "<Title:Überblick>\nEin Mensch mit einem Hauch von Seefahrerblut, aus der alten Orton-Familie. Die Familie erlitt eine Mutation, bei der einige Mitglieder sich bei Erreichen des Erwachsenenalters in groteske Monster verwandelten und schließlich in Qualen starben. Sein Vater, der die Mutation nicht ertragen konnte, beging kurz nach seiner Geburt Selbstmord.\nEr wuchs unter der Verachtung seiner Mutter und dem Mobbing seiner Altersgenossen auf, was zu einer dunklen und zurückgezogenen Persönlichkeit führte.\nMit sechzehn entdeckte er die Aufzeichnungen seines Onkels, die vage die edle Blutlinie der Familie erwähnten. Dies gab ihm ein Gefühl des mentalen Triumphes, als er begann, von außergewöhnlichen Kräften zu fantasieren, das Mobbing als Prüfungen für einen Auserwählten betrachtend, und er erwartete den Tag, an dem seine Peiniger vor ihm kriechen würden.\nBei Erreichen des Erwachsenenalters versteckte er sich in einer Höhle, um die Verwandlung zu umarmen, blieb jedoch in einer halb menschlichen, halb fischartigen Form stecken. Er wurde von den Schreien seiner Mutter fortgetrieben und konnte nicht nach Hause zurückkehren.\nSchließlich sprang er ins Meer auf der Suche nach seinen Verwandten, ertrank jedoch aufgrund unterentwickelter Kiemen."
+    Text = "<Title:Einführung>\nEin Mensch mit einem schwachen Blutstrom des Seefahrers, stammt aus der alten Familie Ohn. Diese Familie erfuhr ein Unglück; einige Mitglieder werden nach Erreichen des Erwachsenenalters allmählich zu hässlichen Monstern und sterben schließlich qualvoll, und der Vater beging Selbstmord, weil er das Leiden nicht ertragen konnte, nachdem er geboren wurde.\nEr wuchs unter der Abneigung seiner Mutter und den Mobbing seiner Altersgenossen auf, was zu einer düsteren und zurückgezogenen Persönlichkeit führte.\nMit sechzehn Jahren entdeckte er in den hinterlassenen Manuskripten seines Onkels vage Hinweise auf das edle Blut seiner Familie und erlebte von da an einen geistigen Sieg, träumte Tag und Nacht davon, eines Tages übernatürliche Kräfte zu erlangen, was ihn dazu brachte, die Bullys um ihn als Prüfungen des auserwählten Kindes zu betrachten, und erwartete, dass sie ihm eines Tages mit Flehen zu Hilfe kommen würden.\nIn seinem Erwachsenenalter zog er sich in eine Höhle zurück, um die Wandlung zu erleben, blieb jedoch halb Mensch, halb Fisch und wurde von seiner Mutter weggeschrien, sodass er nicht nach Hause konnte.\nEr sprang schließlich ins Meer, um nach seiner Familie zu suchen, ertrank jedoch aufgrund seiner noch unvollständig entwickelten Kiemen"
   },
   CollectionHall_57649_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Caecus\" frei"
+    Text = "Erwecke „Caecus\" zur Freischaltung"
   },
   CollectionHall_57649_Title = {Text = "Caecus"},
   CollectionHall_57650_Desc = {
-    Text = "<Title:Introduction>\nVon der ältesten Familie Cavendish im Königreich, einst der Kronjuwel ihrer Eltern, aber leider von der Auflösung befallen.\nDrei Jahre lang im Untergrund eingesperrt, vertiefte sich ihr Durst nach Blut täglich.\nIhr Bruder stellte dann Leute ein, um den Ostbezirk nach einsamen Umherirrenden und Straßenläufern zu durchsuchen und ihnen jeden Tag als \"Nahrung\" für seine Schwester zu geben.\nEine Zeit lang breitete sich Angst in der Stadt aus, was zu einer umfangreichen Polizeioperation führte, die schließlich die Geschwister gefasst hatte.\nDamit kam das schockierende \"Vampir-Ereignis\", das Londinium erschütterte, zu einem Ende."
+    Text = "<Title:Einführung>\nStammend aus der ältesten Familie, der Cavendish, war sie einst das Lieblingskind ihrer Eltern, doch leider erkrankte sie an Auflösung.\nDrei Jahre im Untergrund eingesperrt, wuchs das Verlangen nach Blut.\nIhr Bruder ließ daraufhin Männer suchen, um obdachlose Wanderer und Stricharbeiter aus dem Osten zu beschaffen, als „Nahrung\" für seine Schwester. \nDie Stadt war in Aufruhr, und die Polizei setzte alles in Bewegung, um die Geschwister schließlich festzunehmen.\nDamit neigte sich der schockierende „Vampirvorfall\" in Londinium dem Ende zu"
   },
   CollectionHall_57650_LockTip = {
-    Text = "Unlock nach Erwachen von \"Leigh\""
+    Text = "Wach auf „Leigh\" nach der Entsperrung"
   },
   CollectionHall_57650_Title = {Text = "Leigh"},
   CollectionHall_57651_Desc = {
-    Text = "<Title:Einführung>\nEine Textilarbeiterin aus dem östlichen Bezirk von Londinium.\nVon der Bildhauervereinigung gefangen genommen aufgrund einer Auflösungsinfektion und in eine Wachsfigur verwandelt.\n\"24\" ist sowohl die Experimentnummer als auch die Anzahl ihrer Persönlichkeiten, die zum ersten Mal diagnostiziert wurde.\nIm Moment, in dem der Autor dies aufzeichnet, steigt ihre Persönlichkeitszahl weiter an.\nMit der Zeit wird das Königreich, das durch die \"24\"s gebildet wird, sicherlich gedeihen und prächtig sein."
+    Text = "<Title:Einführung>\nEine Textilarbeiterin aus dem Osten von Londinium.\nSie wurde von der Bildhauervereinigung entführt und in eine Wachsskulptur verwandelt, nachdem sie an Auflösung erkrankte.\n„24\" ist nicht nur die Versuchsnummer, sondern auch die Zahl der Persönlichkeiten, mit denen sie erstmals diagnostiziert wurde.\nZum Zeitpunkt der Aufzeichnung nahm die Anzahl ihrer Persönlichkeiten weiter zu.\nMit der Zeit wird das Königreich, bestehend aus den „24\", sicher blühen und spektakulär sein"
   },
   CollectionHall_57651_LockTip = {
-    Text = "Vollständig den speziellen Operationsbericht \"Friedliche Spaltung\" um freizuschalte"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Stille Spaltung\" freigeschaltet"
   },
   CollectionHall_57651_Title = {Text = "“24“"},
   CollectionHall_57652_Desc = {
-    Text = "<Title:Synopsis>\nInfiziert mit Auflösung zusammen mit ihrem Vater, erduldete sie die Behandlungen gehorsam inmitten des Leidens ihrer Familie.\nIhre Mutter, verändert durch den Verlust ihres Mannes und ihrer Tochter, stolperte während einer Elworth-Exploration in ein Ritual der Tempel-Licht-Kirche und weckte versehentlich Lily.\nDiese abnormale Erweckung verwandelte Lily in eine leblos wirkende Puppe, die sich nur auf Kommando bewegte.\nAufgrund der Auflösung vergaß ihre Mutter Lilys Aussehen und experimentierte unermüdlich an ihr, in der Hoffnung, ihre wahre Tochter wiederzubeleben.\nSchließlich folgte Lily dem Hüter nach Mythag, nannte den Hüter ihre Mutter und wurde sehr abhängig von ihr."
+    Text = "<Title:Einführung>\nIn ihrem Leben krankte sie zusammen mit ihrem Vater an Auflösung und ertrug das Leiden der Familie, während sie behandelt wurde.\nIhre Mutter, die gleichzeitig ihren Ehemann und ihre Tochter verloren hatte, wurde durch das Missgeschick der Erkundung in Elworth zu einer anderen Person und weckte bei dem Zeremonie des Tempellichts zufällig Lily. Aufgrund der abnormalen Erweckung wurde Lily zu einer steifen Puppe, die alleen auf Befehle reagierte.\nDie Mutter, die Lily wegen der Auflösung vergessen hatte, betrachtete die erwachte Lily als ein Monster und führte endlose Experimente durch, in der Hoffnung, ihre wirkliche Tochter wiederzubeleben.\nSchließlich folgte sie den Hütern zum Mythag und nannte sie Mutter, sehr abhängig von den Hütern"
   },
   CollectionHall_57652_LockTip = {
-    Text = "Vollständig den Sonderoperation Bericht \"Magie der Geschichte\" abschließen, um freizuschalten"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Magie der Geschichte\" freigeschaltet"
   },
   CollectionHall_57652_Title = {Text = "Lily"},
   CollectionHall_57653_Desc = {
-    Text = "Rogers' Wachspuppe.\nGenau wie die lärmenden Kinder in der Kutsche ist er ein verwöhntes Balg.\nAlles, worauf er sich verlässt, sind seine graugrünen Augen – das Einzige, was „Wachsfigur Herr\" Rogers hinterlassen hat.\nEinst begegnete er einer unwiderstehlichen Kraft im künstlichen Labyrinth von 「24」 und wurde zu einem flachen Stück Georg zerquetscht, was Rogers' Zorn erfolgreich entfachte."
+    Text = "<Title:Einführung>\nRogers' Wachspuppe.\nGenau wie die lärmenden Kinder in der Kutsche ist er ein verwöhntes Balg.\nAlles, worauf er sich verlässt, sind seine graugrünen Augen – das Einzige, was „Wachsfigur Herr\" Rogers hinterlassen hat.\nEinst begegnete er einer unwiderstehlichen Kraft im künstlichen Labyrinth von „24“ und wurde zu einem flachen Stück Georg zerquetscht, was Rogers' Zorn erfolgreich entfachte."
   },
   CollectionHall_57653_LockTip = {
-    Text = "Unlock nach Abschluss von Ermittlung Operation Kapitel 2 \"Im Namen der Wachs-Skulptur\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 2 „Im Namen der Wachsskulptur\""
   },
   CollectionHall_57653_Title = {Text = "George"},
   CollectionHall_57654_Desc = {
-    Text = "Ein Waisenkind aus Lilians Werkhaus und Jenkins engste Gefährtin.\nEinst ein menschliches Versuchsobjekt der Bildhauervereinigung, das den Amberfarbenen Tod anderer Waisen miterlebte, empfindet sie immense Schuldgefühle wegen ihres Überlebens und ihres Schweigens.\nLetztendlich sprang sie vom Uhrturm und befreite sich endlich von ihrem Leid.\nSie hält stets einen Teddybären in den Armen, den sie „Bobo\" nannte.\nSie liebt Geschenke, kleine Röcke und goldene Bonbons.\nSie fürchtet die Dunkelheit und wagt es nur zu schlafen, wenn sie „Bobo\" festhält. Wenn du ihr ein Schlaflied singen könntest, wird das Mädchen dir ewig dankbar sein und dich lieben.\nGenau wie Jenkin es einst für sie tat."
+    Text = "<Title:Einführung>\nEin Waisenkind aus Lilians Werkhaus und Jenkins engste Gefährtin.\nEinst ein menschliches Versuchsobjekt der Bildhauervereinigung, das den Amberfarbenen Tod anderer Waisen miterlebte, empfindet sie immense Schuldgefühle wegen ihres Überlebens und ihres Schweigens.\nLetztendlich sprang sie vom Uhrturm und befreite sich endlich von ihrem Leid.\nSie hält stets einen Teddybären in den Armen, den sie „Bobo\" nannte.\nSie liebt Geschenke, kleine Röcke und goldene Bonbons.\nSie fürchtet die Dunkelheit und wagt es nur zu schlafen, wenn sie „Bobo\" festhält. Wenn du ihr ein Schlaflied singen könntest, wird das Mädchen dir ewig dankbar sein und dich lieben.\nGenau wie Jenkin es einst für sie tat."
   },
   CollectionHall_57654_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Aigis\" frei"
+    Text = "Nach dem Erwecken von „Aigis\" freigeschaltet"
   },
   CollectionHall_57654_Title = {Text = "Aigis"},
   CollectionHall_57716_Desc = {
-    Text = "Ursprünglich eine Forscherin, die davon besessen war, Automaten zu erschaffen, erhielt sie von Daffodil eine auf Silberkernen basierende Energieeinheit.\nAufgrund der Begierde einer befreundeten Forscherin nach der Energieeinheit gerieten sie wiederholt in Streit, was schließlich während eines erbitterten Kampfes zu einer Laborexplosion führte. Sie erwachte voller Entsetzen im Körper des Automaten und erkannte mit Schrecken: Im Inneren des leblosen Automaten existierte neben ihr noch ein weiteres Bewusstsein.\nNiemand weiß, welche Überzeugung sie dazu trieb, ihre Freundin aus den brennenden Trümmern zu retten, oder welche Überzeugung sie an den Stadtrand führte. Dieses unbekannte mechanische Genie verschwand aus der Welt und hinterließ nur einen Nachrichtenbericht über die Explosion, verstreute Teile auf dem Boden und einen einzigen überlebenden Silberkern.\nWas für ein Wesen wurde daraus Erweckt?"
+    Text = "<Title:Einführung>\nUrsprünglich eine Forscherin, die davon besessen war, Automaten zu erschaffen, erhielt sie von Daffodil eine auf Silberkernen basierende Energieeinheit.\nAufgrund der Begierde einer befreundeten Forscherin nach der Energieeinheit gerieten sie wiederholt in Streit, was schließlich während eines erbitterten Kampfes zu einer Laborexplosion führte. Sie erwachte voller Entsetzen im Körper des Automaten und erkannte mit Schrecken: Im Inneren des leblosen Automaten existierte neben ihr noch ein weiteres Bewusstsein.\nNiemand weiß, welche Überzeugung sie dazu trieb, ihre Freundin aus den brennenden Trümmern zu retten, oder welche Überzeugung sie an den Stadtrand führte. Dieses unbekannte mechanische Genie verschwand aus der Welt und hinterließ nur einen Nachrichtenbericht über die Explosion, verstreute Teile auf dem Boden und einen einzigen überlebenden Silberkern.\nWas für ein Wesen wurde daraus Erweckt?"
   },
   CollectionHall_57716_LockTip = {
-    Text = "Vollständig \"Verdrehter Kern\" im Wandern, um freizuschalten"
+    Text = "Durchführung des Bewusstseinswanderns „Verdrehter Kern\" freigeschaltet"
   },
   CollectionHall_57716_Title = {Text = "Erica"},
   CollectionHall_57717_Desc = {
-    Text = "<Title:Einführung>\nDer Gesandte und Vollstrecker von @2 nimmt oft menschliche Gestalt an, um unter den Menschen zu wandeln.\nEin reiner Dämon - ohne Zukunft, ohne Glauben, ohne Ideale.\nEr verwendet Begierde als Köder und Chaos als Nahrung und erfreut sich daran, Menschen zu täuschen und zu verleiten.\nAls Meister im Manipulieren von Regeln verlieren diejenigen, die Verträge mit ihm unterschreiben, am Ende alles.\nSogar die schärfsten Anwälte können ihm kein Stück abtrotzen.\nGelegentlich erscheint er in der Gestalt eines Kindes, aber das lässt niemanden seiner Wache abspringen.\nSchließlich liegt sein wahres Grauen weit über den äußeren Erscheinungen."
+    Text = "<Title:Einführung>\n@2's Bote und Stellvertreter, häufig wandelnd in menschlicher Gestalt.\nEin reiner Dämon – ohne Zukunft, ohne Glauben, ohne Ideale.\nVerführt von Verlangen, ernährt von Chaos, liebt es, die Menschen zu täuschen und zu verführen.\nMeisterhaft im Spielen mit Regeln, diejenigen, die Verträge mit ihm abschließen, verlieren alles.\nSelbst die scharfsinnigsten Anwälte können von ihm keinen Vorteil erlangen.\nGelegentlich nimmt er die Gestalt eines Kindes an, doch dies vermindert nicht die Wachsamkeit der Menschen gegenüber ihm.\nImmerhin liegt sein Schrecken weit über dem äußeren Erscheinungsbild"
   },
   CollectionHall_57717_LockTip = {
-    Text = "Vollständig den speziellen Operationsbericht \"Hymne an die Rose\" um freizuschalte"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Rosenhymne\" freigeschaltet"
   },
   CollectionHall_57717_Title = {Text = "“ N “"},
   CollectionHall_57718_Desc = {
-    Text = "<Title:Einführung>\nEine Psychiaterin, die auf Epilepsie, Hysterie und angstbedingte Schlaflosigkeit spezialisiert ist.\nFähig, Hypnose zu nutzen, um Patienten dazu zu bringen, ihre inneren Gedanken zu enthüllen.\nMan sagt, dass all ihre Patienten auf verschiedene \"künstlerische\" Weisen ums Leben kamen, doch sie schaffte es immer, ihre Identität zu ändern und ihre Klinik wieder zu öffnen, bevor die Polizei eintraf.\nViele Prominente besuchten einst ihre Klinik und beschrieben sie als \"die Frau, die die Hälfte der Geheimnisse von Londinium City hütet\".\nRogers war ein langjähriger Klient von ihr – vielleicht hängt seine ungewöhnliche künstlerische Leidenschaft auch mit dieser Ärztin zusammen?"
+    Text = "<Title:Einführung>\nPsychiaterin, spezialisiert auf Epilepsie, Hysterie und Angststörungen.\nMeisterin der Hypnose, um Patienten zur Offenbarung ihrer Gefühle zu bringen.\nEs wird gemunkelt, dass ihre Patienten auf „künstlerische\" Weise Selbstmord begingen, aber sie konnte immer ihre Identität ändern und neu anfangen, bevor die Polizei kam.\nViele Prominente besuchten ihre Praxis, sie wurde als „die Frau, die die Geheimnisse von halb Lentinen kennt\" beschrieben.\nRogers war einer ihrer langjährigen Kunden – vielleicht war seine ungewöhnliche künstlerische Leidenschaft auch mit dieser Ärztin verbunden?"
   },
   CollectionHall_57718_LockTip = {
-    Text = "Unlock nach Abschluss von Operation Kapitel 1 \"Ost Geheimnis\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 1 „Ost-Geheimnis\""
   },
   CollectionHall_57718_Title = {Text = "Clementine"},
   CollectionHall_57719_Desc = {
-    Text = "<Title:Introduction>\nEin herausragender Wachsbildhauer und der derzeitige Direktor des Rogers Wachs- und Figurenmuseums.\nAls Kind wurde er aufgrund seines Stotterns ausgegrenzt und mit dem Satz verspottet: \"So arm, dass er nur noch Geld hatte\".\nMit einem hochrangigen Vater, einer psychisch instabilen Mutter und einem schockierenden landesweiten Entführungsfall...\nUnter dem Druck dieser tragischen Faktoren lebte Rogers den schlimmsten Erwartungen aller gerecht und übertraf sogar seine Mutter, um der berüchtigsten Wahnsinnige in Scarborough zu werden.\nEin äußerst beliebtes Mitglied unter Frauen in der Vereinigung der Bildhauer, ist er ein äußerst gefasster Gentleman - es sei denn, das Thema Kunst kommt zur Sprache."
+    Text = "<Title:Einführung>\nEin angesehener Wachsfigurenkünstler, der derzeitige Direktor des Rogers Wachsfigurenkabinetts.\nIn seiner Kindheit von Stottern gequält, wurde er gehänselt mit den Worten „so arm, dass nur noch Geld übrig ist \". \nEin hochgestellter Vater, eine geisteskranke Mutter, und dazu der schockierende Entführungsfall, der das ganze Land bewegte...\nDurch die Vielzahl leidvoller Umstände übertraf Rogers schließlich die Erwartungen und wurde der bekannteste Wahnsinnige von Scarborough.\nDas beliebteste Mitglied der Bildhauervereinigung bei den Damen, ein äußerst ausgeglichener Gent—sofern das Thema nicht die Kunst betrifft"
   },
   CollectionHall_57719_LockTip = {
-    Text = "Unlock nach Abschluss von Ermittlung Operation Kapitel 2 \"Im Namen der Wachs-Skulptur\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 2 „Im Namen der Wachsskulptur\""
   },
   CollectionHall_57719_Title = {Text = "Rogers"},
   CollectionHall_57720_Desc = {
-    Text = "<Title:Zusammenfassung>\nIhre Mutter war eine außergewöhnliche Mechanikerin, bekannt für ihr Geschick und ihre fairen Preise.\nAls sie acht war, ging ihr Vater zur See und kam nie zurück. Sie und ihre Mutter waren aufeinander angewiesen und führten eine Reparaturwerkstatt, während sie mit Ersatzteilen ein Einrad-Motorrad bauten, in der Hoffnung, es zusammen zu fahren und den Jugendtraum ihrer Mutter zu erfüllen.\nMit dreizehn starb ihre Mutter an einer Krankheit. Um mehr Teile für das Motorrad zu bekommen, nahm sie einen gut bezahlten Schiffsauftrag an.\nAuf der Rückfahrt geriet das Schiff in einen riesigen Strudel während eines Sturms. Sie gab ihren einzigen Taucheranzug einem Freund und hielt den Nautilus-Anhänger ihrer Mutter fest, während sie in den aufgelösten Gewässern ums Leben kam, und ließ nur Trümmer und ein Silberstück zurück, das mit der Strömung trieb."
+    Text = "<Title:Überblick>\nIhre Mutter war eine geschätzte Mechanikerin.\nAls sie acht war, ging ihr Vater zur See und kehrte nie zurück. Ab dann führten sie und ihre Mutter die Werkstatt allein und bauten eine Einrad-Motorrad mit gesammelten Teilen, träumten von gemeinsamen Abenteuern.\nMit dreizehn starb ihre Mutter, um weitere Teile zu bekommen, nahm sie einen lukrativen Reparaturauftrag auf einem Schiff an.\nBei der Rückkehr wurde das Schiff von einem Sturm in einen Strudel gezogen, sie gab den einzigen Tauchanzug einem Freund und starb mit dem Ammoniten-Amulett ihrer Mutter in der korrodierten Strömung. Nur Trümmer und ein Silberkern blieben, die durch die Strömung trieben"
   },
   CollectionHall_57720_LockTip = {
-    Text = "Unlock nach Erwachen von \"Nautila\""
+    Text = "Wach auf „Nautila\" nach der Entsperrung"
   },
   CollectionHall_57720_Title = {Text = "Nautila"},
   CollectionHall_58148_Desc = {
-    Text = "Eine kleine Prinzessin, aufgezogen von der Hohepriesterin des Ozeans, verehrt als ihr „Heiliges Mädchen\".\nAufgewachsen in verwöhntem Luxus seit ihrer Kindheit, ist sie eine wahre Dame. Der kleine Sonnenschirm in ihrer Hand schützt nicht nur ihre zarte Haut, sondern hält auch alle Unreinheiten und unheilbringenden Dinge fern.\nAuch wenn sie tief in ihrem Inneren weiß, dass sie selbst das Produkt eines „bösen Omens\" ist — ihre Geburt widersetzte sich den Naturgesetzen, bestimmt dazu, die „Mutter\" zu werden und das prophezeite Kind zur Welt zu bringen.\nEndlose Gebäckstücke, die neuesten modischen Kleider, unzählige Diener, die sich um sie drehen... Sie bewegt sich durch diese Welt des überreichlichen materiellen Komforts und verschließt ihre innere Angst und Unruhe.\nDieser Versuch scheitert letztlich, denn ein freies Herz akzeptiert keinen Kompromiss."
+    Text = "<Title:Einführung>\nEine kleine Prinzessin, aufgezogen von der Hohepriesterin des Ozeans, verehrt als ihr „Heiliges Mädchen\".\nAufgewachsen in verwöhntem Luxus seit ihrer Kindheit, ist sie eine wahre Dame. Der kleine Sonnenschirm in ihrer Hand schützt nicht nur ihre zarte Haut, sondern hält auch alle Unreinheiten und unheilbringenden Dinge fern.\nAuch wenn sie tief in ihrem Inneren weiß, dass sie selbst das Produkt eines „bösen Omens\" ist — ihre Geburt widersetzte sich den Naturgesetzen, bestimmt dazu, die „Mutter\" zu werden und das prophezeite Kind zur Welt zu bringen.\nEndlose Gebäckstücke, die neuesten modischen Kleider, unzählige Diener, die sich um sie drehen... Sie bewegt sich durch diese Welt des überreichlichen materiellen Komforts und verschließt ihre innere Angst und Unruhe.\nDieser Versuch scheitert letztlich, denn ein freies Herz akzeptiert keinen Kompromiss."
   },
   CollectionHall_58148_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Murphy\" frei"
+    Text = "Nach dem Erwecken von „Murphy\" freigeschaltet"
   },
   CollectionHall_58148_Title = {Text = "Murphy"},
   CollectionHall_59454_Desc = {
-    Text = "<Title:Introduction>\nEin Mädchen aus einem Küstendorf, ihre Eltern sind Seefahrer. Sie wuchs bei ihrer Großmutter auf und glaubte an die Märchen ihrer Großmutter – dass sie Nachkommen von Atlantis sind und wenn sie viele Freunde findet, werden diese ihr helfen, in ihre Unterwasserheimat zurückzukehren.\nNach dem Tod ihrer Großmutter stellte ein Aquarienbesitzer sie als Führerin ein, was ihr eine bunte Kindheit ermöglichte.\nAls Fische, die an Auflösung erkrankt waren, das Aquarium kontaminierten, meldete es Insolvenz an. Arbeitslos nahm sie ihre Lieblingsqualle mit in ihr abgelegenes Dorf, aber bald breitete sich die Auflösung auf sie und das gesamte Dorf aus.\nNach ihrem Erwachen wurde ihr Gedächtnis verwirrt. Sie ist fest davon überzeugt, dass sie \"Seefolk\" ist und lädt unermüdlich Freunde ein, ihre Unterwasserheimat zu besuchen."
+    Text = "<Title:Einführung>\nEin kleines Mädchen aus einem Küstendorf, dessen Eltern Hochseefischer sind, lebt allein mit ihrer Großmutter und glaubt naiv an die Märchen, die ihre Großmutter erzählt — dass sie Nachfahren von Atlantis sind. Wenn sie brav aufwächst und viele Freunde findet, werden ihr diese helfen, in ihre Heimat im Meer zurückzukehren.\nNach dem Tod ihrer Großmutter stellte der Besitzer eines Aquariums die lebhafte und fröhliche Tochter als Erzählerin ein, was ihr einen bunten Kindheitsverlauf ermöglichte.\nNachdem die gefallenen Fische das gesamte Aquarium kontaminiert hatten, wurde das Aquarium bankrott, und die arbeitslose Tochter nahm ihre Lieblingsqualle mit, um sie in ihr abgelegenes Dorf zurückzubringen. Doch bald wurde die Auflösung auch sie und das gesamte Dorf angreifen...\nNach ihrer Wachwerdung ist das Gedächtnis etwas durcheinander, sie ist fest davon überzeugt, dass sie das „Unterwasser-Mensch“ ist und unermüdlich ihre Freunde einlädt, ihre Heimat zu besuchen"
   },
   CollectionHall_59454_LockTip = {
-    Text = "Vollständig \"Alles wie gewohnt\" im Wandernden, um freizuschalten"
+    Text = "Durchführung des Bewusstseinswanderns „Alles wie gewohnt\" freigeschaltet"
   },
   CollectionHall_59454_Title = {Text = "Aurita"},
   CollectionHall_59455_Desc = {
     Text = "<Title:Einleitung>\nDer Mann, der als der „absolut glücklichste Mensch“ gilt.\nMit einem solchen Talent war es nur logisch, dass er ein Spieler wurde.\nDoch gleichzeitig war er auch ein ziemlich guter Detektiv.\nUnd dennoch war er arm wie eine Kirchenmaus, denn er verschwendete seine Gewinne schneller, als er sie gewann.\nWidersprüchlich, kompliziert – das ist alles, was wir über diesen Mann sagen können.\nDie Göttin des Schicksals bevorzugt ihn, die mysteriöse Person „N“ bevorzugt ihn, sogar der geizigste Wirt gewährt ihm Rabatt.\nAlle bevorzugen ihn, doch er hielt niemals inne, sondern begann stattdessen ein neues Abenteuer.\nEr bevorzugt nur das Unbekannte."
   },
   CollectionHall_59455_LockTip = {
-    Text = "Vollständig den speziellen Operationsbericht \"Fröhliche Jagd!\" um freizuschalte"
+    Text = "Abschluss von Spezialeinsatzprotokoll „Fröhliche Jagd!\" freigeschaltet"
   },
   CollectionHall_59455_Title = {Text = "Ryker"},
   CollectionHall_59456_Desc = {
-    Text = "<Title:Einführung>\nGeboren in eine sinkende Adelsfamilie, litt sie seit ihrer Geburt an schwerem Asthma, wurde jedoch stets mit viel Liebe und Fürsorge von ihren Eltern umgeben.\nAufgrund der Qualen ihrer Krankheit verließ sie selten das Haus und dachte oft darüber nach, ihr Leben zu beenden. Um ihre Stimmung zu heben, unternahmen ihre Eltern einen seltenen Ausflug, doch sie zog sich unvorhergesehen die Auflösung zu.\nNach ihrer Rückkehr nach Hause schickten ihre Eltern, die sich schuldig fühlten, sie in ein Sanatorium, während sie zur See fuhren, um Geld für ihre Behandlungskosten zu verdienen, wobei sie gleichzeitig die Welt bereisten, um nach einer Heilung zu suchen.\nMit dem Ansturm der Auflösung wuchs ihr Wunsch nach dem Tod; jedoch, belastet von dem Gefühl, ihren Eltern Kummer zu bereiten, ertrug sie ständig ihr Verlangen nach dem Tod und der Befreiung, in dem Versuch, ihre Eltern nicht noch trauriger zu machen.\nAls sie die Nachricht erhielt, dass ihre Eltern bei einem Schiffsunglück ertrunken waren, während sie auf dem Weg waren, sie zu besuchen, verließ sie, ohne jegliche Bindung zur Welt, heimlich nachts das Sanatorium und ging Schritt für Schritt in die Tiefen des Ozeans.\nIn dem Moment, als das Wasser ihren Kopf untertauchte, wurde die schwarze Flüssigkeit, die von ihren dreieckigen Auflösungsmarken tropfte, weggespült, und ihr lang leidender Körper fand eine unbeschreibliche Befreiung – das war das erste und einzige Mal, dass sie frei atmen konnte."
+    Text = "<Title:Einführung>\nGeboren in eine verarmte Adelsfamilie, litt sie von klein auf an schwerem Asthma, wurde jedoch von ihren Eltern stets geliebt.\n Aufgrund der Schmerzen war sie gezwungen, das Haus nicht zu verlassen, wodurch oft Selbstmordgedanken aufkamen. Um ihre Laune zu verbessern, nahmen ihre Eltern sie selten auf eine weite Reise mit, was jedoch dazu führte, dass sie sich mit der Auflösung ansteckte.\nNach ihrer Rückkehr schickten ihre Eltern sie voller Schuld in ein Sanatorium, während sie zur See fuhren, um Geld für die Behandlung zu verdienen, und die Welt bereisten, um Heilungsmethoden zu finden.\nMit der anhaltenden Auflösung wurde ihr Wunsch zu sterben immer stärker, aber sie fühlte sich schuldig, ihren Eltern zur Last zu fallen, und hielt dergestalt ihre Sehnsucht nach dem Tod und der Erlösung zurück, um ihnen keinen größeren Kummer zu bereiten.\nNachdem sie die Nachricht erhielt, dass ihre Eltern auf dem Weg zu ihr bei einem Schiffsunglück ertranken, ließ sie in der Nacht, als sie sich von der Welt losgemacht hatte, das Sanatorium heimlich hinter sich und ging Schritt für Schritt in die Tiefe des Meeres.\nIn dem Moment, als das Wasser ihren Kopf überflutete, wurde die schwarze Flüssigkeit, die vom dreieckigen Zerfallszeichen tropfte, weggerissen, und ihr seit langem krankhaftes Wesen erlebte eine unbeschreibliche Erlösung - das war das erste Mal, und auch das einzige Mal, dass sie frei atmen konnte"
   },
   CollectionHall_59456_LockTip = {
-    Text = "Schalte nach dem Erwachen von \"Nymphaea\" frei"
+    Text = "Erwecke „Nymphaea\" zur Freischaltung"
   },
   CollectionHall_59456_Title = {Text = "Nymphaea"},
   CollectionHall_61045_LockTip = {
-    Text = "Clear Operation 8-1 zur Freischaltung"
+    Text = "Kapitel 8-1 der Ermittlungsoperation freigeschaltet"
   },
   CollectionHall_61045_Title = {
     Text = "A-Moll: finale Symphonie"
   },
   CollectionHall_62183_Title = {
-    Text = "08 letzte Symphonie"
+    Text = "08 finale Symphonie"
   },
   CollectionHall_62184_Desc = {
-    Text = "<Title:Einführung>\nWeltbekannter Dirigent und Musiker. Trotz seines jugendlichen Aussehens haben seine Symphonieaufführungen weltweit Tourneen gemacht und waren stets ausverkauft.\nAls hochgelobtes Genie der klassischen Musik bleibt Hamelns persönliche Information unbekannt, was die Aufmerksamkeit des Ausschusses auf sich zieht. Durch eine längere Untersuchung entdeckten sie, dass Hamelns Aufführungsstätten erheblich mit den Aktivitäten der Lichtkirche des Tempels überlappten.\nBevor sie die Wahrheit aufdecken konnten, wurde es ihnen klar—während der Invasion der Lichtkirche des Tempels von Mythag spielte Hameln eine entscheidende Rolle.\nErst dann wurde den Menschen klar, dass die Bühne dieses musikalischen Wunderkindes schon immer jenseits des Theaters lag."
+    Text = "<Title:Einführung>\nWeltbekannter Dirigent und Musiker. Obwohl er auf den ersten Blick jung aussieht, sind seine dirigierten Symphoniekonzerte bereits um die Welt gereist und ziehen bei jedem Auftritt Menschenmengen an.\nAls das bekannteste Genie der klassischen Musik sind keine persönlichen Informationen über Hameln bekannt, was das Interesse des Ausschusses weckte. Bei einer langen Untersuchung fanden sie heraus, dass Hamelns Aufführungsorte eine hohe Übereinstimmung mit den Aktionen der Tempellicht-Kirche aufweisen.\nBevor sie die Wahrheit fanden, suchte die Wahrheit sie aktiv auf - bei dem Übergriff der Tempellicht-Kirche auf Mythag spielte Hameln eine äußerst wichtige Rolle.\nZu diesem Zeitpunkt begriffen die Menschen, dass die wahre Bühne dieses genialen Dirigenten, niemals im Theater war"
   },
   CollectionHall_62184_LockTip = {
-    Text = "Nach dem Abschluss des Kapitels 8 „Finale Symphonie“ freischalte"
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 8 „finale Symphonie\""
   },
   CollectionHall_62184_Title = {Text = "Hameln"},
   CollectionHall_65503_Title = {
-    Text = "Elworths Rückkehrer"
+    Text = "Die Rückkehrer von Elworth"
   },
   CollectionHall_65509_Desc = {
-    Text = "<Title:Einführung>\nEin kleiner Auftragskiller aus dem östlichen Bezirk und die Schwester von \"24.\" \nSie hat drei einzigartige Fähigkeiten: Kleptomanie, Streiten und Wegrennen, wenn die Dinge schiefgehen.\nNiemand erhält auch nur den geringsten Vorteil von ihr.\nOh, und sie hat eine kleine Maus namens \"Braun\", die sie oft begleitet.\nBraun ist reif und ausgeglichen und ergänzt Jenkin's Persönlichkeit gut.\nSo hat Jenkin, obwohl es in Ost-Londinium häufig Vorfälle gibt, bei denen hungernde Menschen Mäuse kochen, niemals solche Gedanken gehegt."
+    Text = "<Title:Überblick>\nEin kleines Gaunerlein aus der Oststadt und zugleich die Schwester von „24\".\nBeherrscht drei Fähigkeiten: stehlen, streiten und bei Gefahr entkommen.\nNiemand kann von ihr profitieren.\nOh, und sie hat immer eine kleine Maus namens „Brown\" bei sich.\nBrown ist reif und besonnen, ein perfekter Ergänzung zu Jenkins Persönlichkeit.\nObwohl Mäuse in der Oststadt oft gekocht werden, hat Jenkins dies nie in Erwägung gezogen"
   },
   CollectionHall_65509_LockTip = {
-    Text = "Unlock nach Abschluss von Ermittlung Operation Kapitel 2 \"Im Namen der Wachs-Skulptur\""
+    Text = "Freigeschaltet nach Durchspielen der Ermittlung Operation Kapitel 2 „Im Namen der Wachsskulptur\""
   },
   CollectionHall_65509_Title = {Text = "Jenkin"},
   CollectionHall_65602_Title = {
-    Text = "Frohes Jagen"
+    Text = "Viel Jagdglück"
   },
   CollectionHall_67375_Title = {
-    Text = "09 das Ende eines langen Traums"
+    Text = "09 Wenn der lange Traum endet"
   },
   CollectionHall_70283_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_70283_Title = {
     Text = "Von Vergessen  <▼>"
   },
   CollectionHall_70542_LockTip = {
-    Text = "Du musst jede Phase des zeitlich begrenzten Charakterereignisses \"Der Gottkönig erwacht: Aequors Blick\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Götterkönig-Erweckung: Tiefsee-Anstarrung\" abschließen"
   },
   CollectionHall_70542_Title = {
-    Text = "Gott König Wiedergeburt: Aequor Blick"
+    Text = "Erweckung des Götterkönigs: Blick der Tiefsee"
   },
   CollectionHall_70543_LockTip = {
-    Text = "Du musst jede Stufe des zeitlich begrenzten Charakterereignisses \"Verlangen Welle: Chaotisches Verlangen\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Verlangenswelle: Chaotisches Verlangen\" abschließen"
   },
   CollectionHall_70543_Title = {
-    Text = "Verlangen Welle: Chaotisches Verlangen"
+    Text = "Verlangenswelle: Chaotisches Verlangen"
   },
   CollectionHall_70544_LockTip = {
-    Text = "Du musst jede Stufe des zeitlich begrenzten Charakterereignisses \"Hirten der Seelen: Weg der Kirche\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Hirte der Seelen: Weg des Sanktuariums\" abschließen"
   },
   CollectionHall_70544_Title = {
-    Text = "Der Hüter der Seelen: Der Weg der Kirche"
+    Text = "Hirte der Seelen: Weg zum Sanktuarium"
   },
   CollectionHall_70545_LockTip = {
-    Text = "Du musst jede Stufe des zeitlich begrenzten Charakterereignisses \"Brennendes Festmahl: Stadt im See\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Brennendes Festmahl: Stadt im See\" abschließen"
   },
   CollectionHall_70545_Title = {
-    Text = "Das Brennende Fest: Die Stadt am See"
+    Text = "Brennendes Festmahl: Stadt im See"
   },
   CollectionHall_70546_LockTip = {
-    Text = "Du musst jede Stufe des zeitlich begrenzten Charakterereignisses \"Ausrichtung der Sterne: Dunkler Bauch\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Sterne in der richtigen Position: Dunkler Uterus\" abschließen"
   },
   CollectionHall_70546_Title = {
-    Text = "Die Ausrichtung der Sterne: Dunkler Mutterleib"
+    Text = "Sterne in der richtigen Position: Dunkler Uterus"
   },
   CollectionHall_70547_LockTip = {
-    Text = "Sie müssen jede Etappe des zeitlich begrenzten Charakter-Events \"Universelle Tür: Letzte Prüfung\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Tor der Phänomene: Letzter Test\" abschließen"
   },
   CollectionHall_70547_Title = {
     Text = "Tor der Phänomene: Letzter Test"
@@ -5879,22 +6222,22 @@ Rein, unbefleckt und wahr.]]
     Text = "Mehrfachheilung: Erinnerungscodierung"
   },
   CollectionHall_70549_LockTip = {
-    Text = "Sie müssen jede Etappe des zeitlich begrenzten Charakter-Events \"Wenn der Schneeberg schmilzt: Die Ambitionen des Biests\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Schneeberg zur Schmelzzeit: Tierischer Ehrgeiz\" abschließen"
   },
   CollectionHall_70549_Title = {
-    Text = "Wenn der Schneeberg schmilzt: Der Wunsch der Bestie"
+    Text = "Wenn der Schneeberg schmilzt: Bestienambition"
   },
   CollectionHall_70550_LockTip = {
     Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses “Unsichtbare Symphonie: Donnernder Klang“ abschließen"
   },
   CollectionHall_70550_Title = {
-    Text = "Unsichtbare Symphonie: Der Klang des Donners"
+    Text = "Unsichtbare Symphonie: Donnernder Klang"
   },
   CollectionHall_70551_LockTip = {
-    Text = "Sie müssen jede Etappe des zeitlich begrenzten Charakter-Events \"Mit dem Rosenbuch: Rosen Erinnerungen\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Mit der Rosenbuch: Erinnerungen an die Rose\" abschließen"
   },
   CollectionHall_70551_Title = {
-    Text = "Mit dem Rosenbuch: Erinnerungen an die Rose"
+    Text = "Mit der Rosenbuch: Erinnerungen der Rose"
   },
   CollectionHall_70552_LockTip = {
     Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Opfer des Abgrunds: Die Geburt des Göttlichen Reiches“ abschließen"
@@ -5903,35 +6246,35 @@ Rein, unbefleckt und wahr.]]
     Text = "Opfer des Abgrunds: Die Geburt des Göttlichen Reiches"
   },
   CollectionHall_70553_LockTip = {
-    Text = "Du musst jede Stufe des zeitlich begrenzten Charakterereignisses \"Die Magie der Geschichten: Skript Geheimnis\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Magie der Geschichte: Mythos des Drehbuchs\" abschließen"
   },
   CollectionHall_70553_Title = {
     Text = "Die Magie der Geschichte: Schriftmysterium"
   },
   CollectionHall_70554_LockTip = {
-    Text = "Du musst jede Stufe des zeitlich begrenzten Charakterereignisses \"Detektiv Handbuch: Mondschein Geschichten\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Handbuch des berühmten Detektivs: Mondnächtliche Legenden\" abschließen"
   },
   CollectionHall_70554_Title = {
-    Text = "Detektivhandbuch: Mondschein Geschichten"
+    Text = "Handbuch des Meisterdetektivs: Mondnächtliche Legenden"
   },
   CollectionHall_70555_LockTip = {
-    Text = "Du musst jede Stufe des zeitlich begrenzten Charakterereignisses \"Bevor der Frühling verwelkt: Garten Geschichten\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Vor dem Verblühen im Frühling: Gartenerinnerungen\" abschließen"
   },
   CollectionHall_70555_Title = {
-    Text = "Bevor der Frühling verwelkt: Erinnerungen an den Garte"
+    Text = "Bevor der Frühling verwelkt: Gartengeschichten"
   },
   CollectionHall_70839_Desc = {
     Text = "<Title:Einleitung>\nSchmeichlerisch, geldgierig, heuchlerisch. Die Leiterin des Lillyan-Waisenhauses wirkt wie eine ungeschickte Schauspielerin, die in Lentiniens Ruhm und Reichtum die Rolle eines demütigen Bettlers spielt.\nSie läuft überall hin, bettelt mit unbeholfenen Komplimenten um ein paar Münzen bei den Wohlhabenden und hält so das Waisenhaus mühsam am Laufen. Sie schluckt Spott und Schimpfen hinunter und wiegt die Kinder mit sanften Liedern in den Schlaf.\nLentiniens hat sie aufgegeben, doch das Lillyan-Waisenhaus nicht. Sarah ist bereit, alles zu tun, um diese Kinder zu beschützen und ihnen zu helfen, in den Nebeln und kalten Winden Lentiniens zu überleben.\nDoch ihr bescheidenes Ideal scheitert. Sie und die Kinder sterben aufgrund eines Komplotts der Bildhauer-Gesellschaft. Für die Bildhauer-Gesellschaft sind sie und die geliebten Kinder nichts weiter als unbedeutender Sand im Bau einer großartigen Halle – ohne Wert, ohne ästhetischen Reiz. Ihr Leben ist gleichgültig, ihr Tod kaum erwähnenswert.\nSie verbraucht alles, was sie hatte. Das Feuer erlischt rasch, zurück bleibt nur der eisige Wind Lentiniens."
   },
   CollectionHall_70839_LockTip = {
-    Text = "Unlock durch Abschluss des ersten Kapitels"
+    Text = "Kapitel 1 abgeschlossen, freigeschaltet"
   },
   CollectionHall_70839_Title = {Text = "Sarah"},
   CollectionHall_70884_Desc = {
     Text = "<Title:A.F.185>\nDie Vertreter der verschiedenen Länder unterzeichneten in der Konstantinischen Konföderation den «Mystia-Vertrag», um gemeinsam zusammenzuarbeiten, Katastrophen zu widerstehen und den Fusionsriss zu unterdrücken. Gleichzeitig einigten sich die Länder auf die Geheimhaltungsrichtlinien zur Existenz der Katastrophen und zur Vertuschung des Fusionseffekts.\nIn diesem Vertrag wurde beschlossen, dass die Akademie unabhängig bleibt und keinem Land gehört, dass die Länder das Recht haben, Zweigstellen zu gründen, direkt mit den Führern der Länder zu kommunizieren und Informationen über Katastrophen und den Fusionsprozess zu erhalten.\nMisaq wird offiziell zu einer vollständig neutralen multinationalen Organisation.\n\n<Title:A.F.186>\nDie Personen, die an der Überarbeitung und Unterzeichnung des Vertrags beteiligt waren, gründeten in Mystia eine ständige Prüfungskommission, die über eigene Einsatzteams verfügt, um die Umsetzung des Vertrags zu gewährleisten. Ein geheimes Treffen wurde einberufen, um die Organisationsstruktur grundlegend festzulegen.\n\n<Title:A.F.187>\nDie Misaq-Akademie wurde offiziell in Misaq Universität umbenannt.\nIn der folgenden Zeit traten die Fusionseffekte immer häufiger und in größerem Umfang auf. Die Misaq Universität steht an vorderster Front und wird zur Stütze der Menschheit im Kampf gegen die Auflösung."
   },
   CollectionHall_70884_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_70884_Title = {
     Text = "A.F.185–187"
@@ -5940,7 +6283,7 @@ Rein, unbefleckt und wahr.]]
     Text = "<Title:A.F.75>\nAlistair sah das Auftreten eines großen Risses im Königreich Leo voraus, und Ward führte die Ermittler zur Bekämpfung. Viele Ermittler kamen bei diesem Vorfall ums Leben.\n\n<Title:A.F.77>\nDer Riss kann nicht geschlossen werden, stabilisiert sich jedoch allmählich. Mit der Zusammenarbeit und Unterstützung der Regierung baute Ward eine Station des “Blicks der Wahrheit“ über dem großen Riss.\nDer große Riss erhielt die offizielle Nummer L-01, auch bekannt als “schwarze Pfütze“.\n\n<Title:A.F.88>\nDie “schwarze Pfütze“ erlebte eine plötzliche Mutation und breitete sich aus, während die “Blick der Wahrheit“-Station in der Umgebung bereits schwer geschädigt war und Ward bei den Bemühungen verletzt wurde.\nDa die schwarze Pfütze nicht geschlossen werden konnte, versank Tawil darin, um persönlich zu wachen und die vorübergehende Stabilität der schwarzen Pfütze aufrechtzuerhalten.\n\n<Title:A.F.90>\nDie Station des “Blicks der Wahrheit“ wurde erweitert, und die Misa-Akademie wurde gegründet, wobei Ward der erste Direktor wurde.\nVon da an begannen die Menschen systematisch, Ermittler mit ausreichender geistiger Kraft auszubilden, um besser gegen die sich verschärfende Auflösungskrise gewappnet zu sein.\n\n<Title:A.F.92>\nDie Verletzungen, die Ward bei den Ereignissen rund um die schwarze Pfütze erlitten hatte, verschlechterten sich weiter, und er starb daran.\nWards Überreste wurden innerhalb der Akademie beigesetzt, und sein Grabstein hatte die Form eines Schlüssels, was die Tradition des großen Schlüsselgrabes einführte.\nDer nach seinem Tod ausgepresste Silberkern wurde von Alistair persönlich zu einem Silberschlüssel verarbeitet und erhielt die Nummer K-0001. Von da an wurde Alistair der erste Schutzherr und war aktiv in der Außenwelt.\nIm selben Jahr verschwand Khlarcus, der zur Untersuchung von Heilmethoden für Ward nach Lemvah reiste, und ist seitdem verschollen."
   },
   CollectionHall_70885_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_70885_Title = {
     Text = "A.F.75–92"
@@ -5949,7 +6292,7 @@ Rein, unbefleckt und wahr.]]
     Text = "<Title:A.F.306>\nHerbert erhielt Gelder von der Green Foundation und gründete mit Hilfe des Laternenordens die Bildhauer-Gilde.\nIm selben Jahr trat Doll an der Misaq Universität ein. Als genialer Wissenschaftler nahm Doll sofort an den Forschungen der Doktoranden und Postgraduierte teil und trieb in den folgenden Tagen die Entwicklung der Silberkern Technologie an der Misaq erheblich voran.\n\n<Title:A.F.307>\nHerbert und der Laternenorden griffen die Misaq an, in dem Versuch, die einst vom Laternenorden vertauschte “Heilige“ zurückzuholen.\n\n<Title:A.F.309>\nEin Überlebender eines Auflösungsereignisses, Wilhelm, trat auf Empfehlung des Ermittlers Fengol der Misaq Universität bei.\n\n<Title:A.F.310>\nDie Misaq Universität und die Prüfungskommission nahmen die meisten Mitglieder der Bildhauer-Gilde fest, bevor diese weiter wachsen konnte. Herbert und mehrere Kernmitglieder entkamen und gingen in den Untergrund. Danach wandte sich Herbert an Rogers, um eine Zusammenarbeit zu beginnen.\nIm selben Jahr wurde Salvador zum Bischof der Großen Kirche ernannt, während Czort als aktierender Dekan fungierte.\n\n<Title:A.F.313>\nAuf Anweisung von Herbert spendete Rogers Geld an das Armenseele und wurde der einzige Unterstützer des Asyls.\n\n<Title:A.F.314>\nDie große Explosion in Akute ereignete sich.\nUnter dem Kommando von Alistair machten sich Wilhelm und Ramona auf den Weg nach Akute, um im nach der Explosion zurückgebliebenen Ruinen @3 zu finden, der sein gesamtes Gedächtnis verloren hatte, und ihn zurück zur Misaq zu bringen, um eine spezielle Ausbildung zu erhalten."
   },
   CollectionHall_70886_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_70886_Title = {
     Text = "A.F.306–314"
@@ -5958,13 +6301,13 @@ Rein, unbefleckt und wahr.]]
     Text = "<Title:A.F.263>\nFrancis wird geboren.\n\n<Title:A.F.289>\nNachdem sie ihre Tochter verloren hat, tritt Francis einer Forschungsexpedition bei und reist nach Elworth.\nIm selben Jahr wird die gesamte Expeditionsmannschaft ausgelöscht.\n\n<Title:A.F.290>\nRogers wird geboren.\nIm selben Jahr, nachdem sie versehentlich Lily im Elworth beschworen hat, kommt Francis nach Laie und gründet mit Unterstützung der Stiftung eine Psychiatrie und erschafft einen stagnierenden Zeitraum.\n\n<Title:A.F.292>\nDore wird geboren.\n\n<Title:A.F.297>\nHerbert beginnt im Alter von 17 Jahren sein Studium an der Misag-Universität.\n\n<Title:A.F.298>\nDie Tempellicht-Kirche führt mit den Zwillingsheiligen einen Göttlichkeitsritual durch. Dexter schleust sich in das Ritual ein und entführt heimlich Ramona, den als Göttin geborenen Körper, bevor sie getötet werden kann, und verhindert so das Ritual der Tempellicht-Kirche.\nDas Ritual wird als gescheitert erklärt. Ramona wird Dexters Adoptivtochter.\n\n<Title:A.F.300>\nRogers wird von der „Wachspuppe“ entführt. Später stirbt die Wachspuppe und Rogers wird gerettet.\nIm selben Jahr wird Salvador vom damaligen Bischof des Sanktuariums geweckt und als Unterstützungspfarrer im Sanktuarium eingesetzt.\n\n<Title:A.F.304>\nHolt beginnt sein Studium an der Misag-Universität.\n\n<Title:A.F.305>\nHerbert, ein Student des Wachstums-Systems an der Misag-Universität, verstößt gegen die Vorschriften und erschafft ein Experimentobjekt. Nachdem sein Vergehen aufgedeckt wird, tötet Herbert seinen Mentor Crowley und flieht. Er ist zu diesem Zeitpunkt 25 Jahre alt."
   },
   CollectionHall_70887_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_70888_Desc = {
     Text = "<Title:B.F. ???>\nAuf der ganzen Welt brachen zahlreiche Katastrophen aus. Eine globale Katastrophe zerstörte große Landflächen. Erdbeben, Überschwemmungen, Magnetfeldstörungen, klimatische Anomalien – eine nach der anderen – ließen Städte und Siedlungen im Wasser versinken, während feste Felsen, die einst tief unter dem Meer lagen, zu neuen Bergen wurden. Die menschliche Zivilisation erlitt schwere Schläge.\n\n<Title:A.F.0>\nDas alte Land wurde von den Meeresfluten bedeckt, neues Land tauchte aus dem Wasser auf.\nIn dieser vollkommen veränderten Welt warfen die Menschen den alten Kalender beiseite und begannen unter großen Schwierigkeiten mit dem Wiederaufbau, indem sie die Überreste der Zivilisation mit sich trugen. So trat die Menschheit in eine völlig neue Ära ein: die Flutzeit."
   },
   CollectionHall_70888_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_70888_Title = {
     Text = "B.F.???—A.F.0"
@@ -5973,19 +6316,19 @@ Rein, unbefleckt und wahr.]]
     Text = "<Title:A.F.55>\nKhlarcus fand durch seine Ermittlungen und andere Wege aktiv den Silberner Schlüssel-Geheimtreffen und trat erfolgreich bei, in der Hoffnung, die Kraft des Geheimtreffens zu nutzen, um der Menschheit beim Wiederaufbau zu helfen.\nIm selben Jahr bemerkte Khlarcus die Aktivitäten von Ward und Tawil und begann, deren Bewegungen zu beobachten.\n\n<Title:A.F.58>\nKhlarcus stellte einen einmaligen Silberschlüssel her und wurde der neue Anführer des Geheimtreffens: der Schlüsselmeister, und begann, das Wissen heimlich durch das Geheimtreffen zu verbreiten, um der Menschheit beim Wiederaufbau zu helfen.\nIm selben Jahr trat Khlarcus mit Ward und Tawil in Kontakt und versprach, Ward finanzielle und personelle Unterstützung zu gewähren.\n\n<Title:A.F.62>\nAlistair Owens wurde in einem gewöhnlichen Landarzthaus in den Vororten von Lentiniën geboren.\n\n<Title:A.F.64>\nNachdem Khlarcus die Ermittlungen abgeschlossen hatte, erkannte er Wards Bestrebungen an und, angesichts von Wards Widerstand gegen die Regeln des Geheimtreffens, wurde unter dem Vorschlag und Zeugnis von Tawil eine gleichberechtigte Zusammenarbeit vereinbart.\nNach Erhalt finanzieller und personeller Unterstützung vom Geheimtreffen machte Wards Forschung weitere Fortschritte, bestätigte die Merkmale der Auflösung, die Beziehung zwischen der Auflösung und den Mutanten und fasste die unterschiedlichen Phasenmerkmale der Fusionseerosion vorläufig zusammen.\n\n<Title:A.F.65>\nKhlarcus, Ward, Tawil und mehrere Mitglieder des Geheimtreffens bildeten gemeinsam das erste Ermittlerteam mit dem Ziel, die Auflösung zu verfolgen und deren Ausbreitung zu stoppen, und benannten es „Blick der Wahrheit„.\n\n<Title:A.F.70>\nWard fasste erneut die Merkmale und Gesetze der Auflösung und der Fusionseerosion zusammen, dokumentierte erstmals die regionalen Merkmale der Auflösung und verfasste „Erste Überlegungen zur Auflösung und ihren Gesetzen„, damit neue Mitglieder des Ermittlerteams darauf zugreifen konnten.\n\n<Title:A.F.72>\nWard rettete Alistair in einer Familie, die durch die Auflösung zerstört wurde, und nahm ihn als Schüler auf.\nIm selben Jahr wuchs die Größe von Wards und seiner Untergebenen „Blick der Wahrheit„ allmählich und erregte die Aufmerksamkeit der Behörden."
   },
   CollectionHall_70889_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_70890_Desc = {
     Text = "<Title:A.F.30>\nWard Philips wurde in einer wohlhabenden Familie in der alten Stadt Shalom im Osten der Agro-Republik geboren.\n\n<Title:A.F.38>\nKhlarcus wurde geboren. Kurz nach seiner Geburt starben seine Eltern, und er lebte mit seiner Schwester zusammen, kämpfte ums Überleben.\n\n<Title:A.F.48>\nWard zeigte schon früh ein Talent für chemische Physik und trat mit 18 Jahren in die Chemiefakultät der Staatsuniversität Moswetuset ein, wo er Schüler des berühmten Chemikers Nathaniel Milton wurde.\n\n<Title:A.F.50>\nWards Großvater, der alte Priester Roger Phillips, starb, und anschließend verschwand sein Vater. Ward untersuchte das Familienhaus und folgte dem Weg seines Vaters ins Königreich Leo, wo er das seit Jahren verborgene Geheimnis seiner Familie entdeckte – eine geheimnisvolle Formel, die während der Hexenjagd von den Heiden (Silberner Schlüssel-Geheimtreffen) erlangt wurde.\nDie alte Formel ist auf einem Pergament aufgezeichnet, von dem viele Teile beschädigt sind. Ward gelang es, sie nach vielen Jahren Experimentieren mühsam zu vervollständigen.\n\n<Title:A.F.53>\nBasierend auf der vervollständigten Formel stellte Ward erfolgreich den ersten Silberschlüssel her. Aufgrund eines Fehlers in der Formel wurde dieser Silberschlüssel nach einmaliger Benutzung zerstört und konnte nicht erneut verwendet werden.\nWie dem auch sei, mit diesem einmaligen Silberschlüssel traf Ward den Executor der Intelligenzpartikel, Tawil, und erfuhr von ihr, dass die Welt kurz vor der “schwarzen Katastrophe“ steht.\nEntschlossen, die Katastrophe zu verhindern, kam Ward mit Tawil überein, verband sich mit ihr und erlangte die Herstellungsmethoden für Erwecker sowie die vollständige Silberschlüssel-Formel.\nIn der folgenden Zeit reiste Ward umher, erforschte die Auflösung und Risse und benannte sie, in dem Versuch, einen Weg zu finden, um sich gegen die Auflösung zu wappnen."
   },
   CollectionHall_70890_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_70891_Desc = {
     Text = "Nach einem Jahr Vorbereitung und Training wurde @3 offiziell zum Hüter ernannt und begann, die Erwachten sowie andere schulinterne Kräfte bei der Untersuchung von Ereignissen im Zusammenhang mit der Auflösung anzuführen.\nIm selben Jahr drang die Laterne-Kirche erneut gemeinsam mit schulinternen Verrätern in die Mythag Universität ein, löste Unruhen im Schwarzen Pool aus, öffnete das Tor zur Endgültigkeit und erregte so die Aufmerksamkeit des obersten Willens.\nAls Kadath kurz vor der Auflösung stand, nahm @3 die Autorität der drei Partikel auf, trat durch das Tor und maß sich dort mit dem Blick des obersten Willens.\nAm Ende schlief der oberste Wille erneut ein und Kadath wurde gerettet.\n@3 opferte sich.\nDa alle damit verbundenen Aufzeichnungen von der Auflösung erfasst und somit unwiderruflich verloren gehen würden, beschloss die Mythag Universität ausnahmsweise, den Silberschlüssel, den @3 zu Lebzeiten benutzt hatte, zu versiegeln und in der Schulgeschichtshalle aufzubewahren, um so an seine Verdienste zu erinnern.\nNiemand kennt %hisorher% wahren Namen, doch die Nummer K-0617 wird für immer bestehen bleiben."
   },
   CollectionHall_70891_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_71007_Desc = {
     Text = "Die Flut der Bewusstheit bringt uralte Echos mit sich, und die im Silberkern wohnenden Seelen spiegeln die Projektionen des hochdimensionalen Willens wider."
@@ -5994,41 +6337,41 @@ Rein, unbefleckt und wahr.]]
     Text = "Flutwelle des Wissens"
   },
   CollectionHall_71008_Desc = {
-    Text = "Der Pionier starb hier, doch der Ermittler macht weiter, denn der Weg des Überlebens kennt kein Ende."
+    Text = "Die Pioniere sind hier gefallen, der Ermittler bleibt staubbedeckt – der Pfad der Erhaltung hat kein Ende."
   },
   CollectionHall_71008_Title = {
     Text = "Weitere Staubreise"
   },
   CollectionHall_71009_Desc = {
-    Text = "Der Bote mit sechs silbernen Flügeln steigt durch die Tür der Existenz zum Schwarzen Pool hinab und bringt urzeitliche Führung und die Botschaft der Wahrheit."
+    Text = "Der Bote mit den silbernen Sechsflügeln tritt durch das Tor der Existenz und erscheint am Schwarzen Pool, um die ursprüngliche Weisung und die Botschaft der Wahrheit zu überbringen."
   },
   CollectionHall_71009_Title = {
     Text = "Komm durch die Tür"
   },
   CollectionHall_71010_Desc = {
-    Text = "Eindringlinge aus einer anderen Welt, die Tod und Schatten in der Wachwelt mit dem umgekehrten Dreieck verbreiten."
+    Text = "Ein Eindringling aus einer anderen Welt, der mit einem umgekehrten Dreieck in der wachen Welt Tod und Schatten verbreitet."
   },
   CollectionHall_71010_Title = {
     Text = "Krisensuite"
   },
   CollectionHall_71011_Desc = {
-    Text = "Die Vergangenheit und Zukunft von Mythags Schülern und Lehrern sind hier begraben."
+    Text = "Die Vergangenheit und Zukunft der Lehrkräfte und Studenten der Mythag Universität ist hier beigesetzt."
   },
   CollectionHall_71011_Title = {
     Text = "Regen auf dem Schlüsselgrab"
   },
   CollectionHall_71012_Desc = {
-    Text = "Das Prinzip des Überlebens, die Hoffnung auf Überleben, liegt in einem Augenblick des Silber-Schlüssels.\nIn diesem Moment graviert der Erbe eine Steintafel, und der Suchende macht hier einen Schwur."
+    Text = "Das Prinzip der Fortexistenz, die Hoffnung der Fortexistenz ruht in einem Schimmer des Silberschlüssels. \nDer Erbe verewigt in diesem Moment seine Inschrift, der Suchende spricht hier seinen Schwur aus."
   },
   CollectionHall_71012_Title = {
     Text = "Hoffnung des Fortbestehens"
   },
   CollectionHall_71013_Desc = {
-    Text = "Bezüglich der Forschung über Silber, das Erwachen von Geistern aus höheren Orten.\nDas ist die letzte Hoffnung der Menschheit nach der Ankunft der Auflösung."
+    Text = "Forschungen zum Silberkern erwecken die Weisheit aus höheren Sphären. \nSeit der Ära der ätzenden Flut ist dies die letzte Hoffnung der Menschheit."
   },
   CollectionHall_71013_Title = {Text = "Wachgeist"},
   CollectionHall_71014_Desc = {
-    Text = "Die Schritte der Nacht verfolgen den Erforscher – jener Schatten streckt sich länger im schwach beleuchteten Reich."
+    Text = "Die Schritte der Nacht verfolgen den Forscher – der Schatten wird im schwachen Licht länger gezogen."
   },
   CollectionHall_71014_Title = {
     Text = "Vergessene Vorabend"
@@ -6040,7 +6383,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Weg der Erbe-Suche"
   },
   CollectionHall_71016_Desc = {
-    Text = "Bevor die letzten Tage nahen, enthülle den Prolog mit dem Namen Inschrift im noch erinnerte Londinium."
+    Text = "Vor der Annäherung der letzten Tage, in dem noch nicht vergessenen Lentiniën, enthülle die Eröffnung mit dem Namen Eingravieren."
   },
   CollectionHall_71016_Title = {
     Text = "Vom Vergessen"
@@ -6049,7 +6392,7 @@ Rein, unbefleckt und wahr.]]
     Text = "Zähe schwarze Flüssigkeit frisst die reale Wahrnehmung auf, die Zeit strömt dahin, wo die Geschichte fließt, vergehen Speicher und Existenz im Nichts."
   },
   CollectionHall_71017_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71017_Title = {
     Text = "Schwarze Flut des Eindringens"
@@ -6058,25 +6401,25 @@ Rein, unbefleckt und wahr.]]
     Text = "Geheimnisse und Wahrheiten sind weit verbreitet und rufen die Studenten der Mythag Universität dazu auf, Schritt für Schritt nach ihnen zu suchen."
   },
   CollectionHall_71018_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71018_Title = {
     Text = "Fernreise zur Erkundung"
   },
   CollectionHall_71019_Desc = {
-    Text = "Wo mutige Seelen auf engen Pfaden aufeinandertreffen, setzen sich die Tapferen durch."
+    Text = "Auf engem Pfad siegt der Mutige."
   },
   CollectionHall_71019_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71019_Title = {
     Text = "Schurke auf schmalem Pfad"
   },
   CollectionHall_71020_Desc = {
-    Text = "Als ein einmal-in-einem-Jahrhundert Hüter von Mythag besteht deine Mission nicht darin, Vorschulerziehung für die Kinder des Ostbezirks auf der Straße zu bieten."
+    Text = "Als einmaliger Geheimnisträger von Missaga ist deine Aufgabe nicht, im Stadtteil Ost die Vorschulbildung für Kinder zu übernehmen."
   },
   CollectionHall_71020_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71020_Title = {
     Text = "Straßenkampf"
@@ -6085,52 +6428,52 @@ Rein, unbefleckt und wahr.]]
     Text = "Nicht nur die Ermittler von Missaga sind in dem dichten Nebel gefangen."
   },
   CollectionHall_71021_LockTip = {
-    Text = "Entsperre Ermittlung Operation 1-15"
+    Text = "Schließe Level 1-15 ab"
   },
   CollectionHall_71021_Title = {
     Text = "Nebelnacht-Kerkerreise"
   },
   CollectionHall_71022_Desc = {
-    Text = "In Konflikten gefangen, im Wahnsinn gefangen. Lass die ruhelose Seele ihren leidenschaftlichen Schrei ausschütten."
+    Text = "In Konflikt geraten, in Wahnsinn verfallen. Lass die ruhelose Seele einen heißen Schrei der Verzweiflung ausstoßen."
   },
   CollectionHall_71022_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71022_Title = {
     Text = "Wahnsinn und Begierde"
   },
   CollectionHall_71023_Desc = {
-    Text = "Näher kommen, näher kommen, näher kommen."
+    Text = "Näher, näher, näher."
   },
   CollectionHall_71023_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71023_Title = {
     Text = "Druck ausüben und bedrohen"
   },
   CollectionHall_71024_Desc = {
-    Text = "Dies ist Dämpfen, Befreiung, ein eindringlicher Kriegsschrei, ein Wahnsinnsmonster, gefangen im Chaos."
+    Text = "Dies ist eine Entladung, eine Befreiung, ein wilder Kriegsruf, ein gefangenes Tier im Wahnsinn."
   },
   CollectionHall_71024_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71024_Title = {
     Text = "Rasender Überfall"
   },
   CollectionHall_71025_Desc = {
-    Text = "Halte dich in der Widrigkeit noch eine Minute auf; die nächste Sekunde wird dein Triumph sein."
+    Text = "Halte in schwierigen Zeiten eine Minute länger durch, der nächste Moment ist dein Sieg."
   },
   CollectionHall_71025_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71025_Title = {
     Text = "Standhafter Kampfgeist"
   },
   CollectionHall_71026_Desc = {
-    Text = "Der Nebel von Londinium ist dicht und schwer und verweilt das ganze Jahr über."
+    Text = "Der Nebel in Lentinium ist tief, dicht und niemals weichend."
   },
   CollectionHall_71026_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71026_Title = {
     Text = "Nebelnacht-Schlacht"
@@ -6145,100 +6488,100 @@ Rein, unbefleckt und wahr.]]
     Text = "Im Wachsfigurenkabinett gibt es drei Regeln: Erstens, die Wachsfiguren nicht berühren; zweitens, die Abdeckungen der Wachsfiguren nicht entfernen; drittens, kein Blut im Wachsfigurenkabinett vergießen. Unter keinen Umständen dürft ihr diese Regeln brechen."
   },
   CollectionHall_71028_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71028_Title = {
     Text = "Wachsfigurenkabinett der Schrecken"
   },
   CollectionHall_71029_Desc = {
-    Text = "In der traumhaften Nacht erwacht ein Wesen aus uralter Zeit. Sein Atem überfließt, und selbst ein leichter Ausstoß ist genug, um die Erde zu erschüttern."
+    Text = "In der traumhaften Nacht erwacht ein Wesen aus uralter Zeit. Sein Atem strömt hervor – ein Hauch aus der Nase genügt, um die Erde zu erschüttern."
   },
   CollectionHall_71029_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71029_Title = {
     Text = "Ewige Phantasma-Nacht"
   },
   CollectionHall_71030_Desc = {
-    Text = "Wenn die Umgebung allmählich dunkler wird und die Vernunft leise mit dem Licht schwindet, flackert und vergeht die Kerze der Hoffnung. Ich wandere allein in Verwirrung."
+    Text = "Als die Umgebung zunehmend düster und schwach wurde, verschwand das Licht der Vernunft, die Kerze der Hoffnung flackerte und drohte zu erlöschen, irrte ich allein und verwirrt umher."
   },
   CollectionHall_71030_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71030_Title = {
     Text = "Dunkle Kammer"
   },
   CollectionHall_71031_Desc = {
-    Text = "Im Schatten lauert etwas, sein geisterhaft grünes Auge blitzt auf."
+    Text = "Etwas Verborgenes im Schatten schimmert mit dunkelgrünen Augen."
   },
   CollectionHall_71031_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71031_Title = {
     Text = "Schattenhinterhalt"
   },
   CollectionHall_71032_Desc = {
-    Text = "Bleib ruhig, bleib wachsam, bleib nachdenklich."
+    Text = "Bleib ruhig, bleib wachsam und bleib nachdenklich."
   },
   CollectionHall_71032_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71032_Title = {
     Text = "Ruhig nachdenken"
   },
   CollectionHall_71033_Desc = {
-    Text = "Stahl ist das Skelett der Industrie, und Dampf ist der Atem der Technologie. Der unerschöpfliche Dampf brennt in den Lungen der Ära."
+    Text = "Stahl ist das Gerüst der Industrie, Dampf ist der Atem der Technologie. Unerschöpflicher Dampf brennt in den Lungen der Zeit."
   },
   CollectionHall_71033_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71033_Title = {Text = "Dampfraum"},
   CollectionHall_71034_Desc = {
-    Text = "In einer Nacht, die still hätte sein sollen, höre das Dröhnen des Stahls."
+    Text = "In einer Nacht, die still sein sollte, lausche dem Brüllen des Stahls."
   },
   CollectionHall_71034_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71034_Title = {
     Text = "Stahlkörper-Unruhe"
   },
   CollectionHall_71035_Desc = {
-    Text = "Der sternenklare Fluss fließt, die weite Nacht ist grenzenlos. Die Echos des großen Meeres, die phantastischen Strömungen surgen."
+    Text = "Der Sternenfluss fließt, die endlose Nacht ist weit. Der Klang des Ozeans hallt wider, die Illusionsströme strömen."
   },
   CollectionHall_71035_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71035_Title = {
     Text = "Sternenmeer der endlosen Nacht"
   },
   CollectionHall_71036_Desc = {
-    Text = "Der Stern des Todes leuchtet jetzt über deinem Kopf."
+    Text = "Der Omenstern des Todes leuchtet bereits über deinem Kopf."
   },
   CollectionHall_71036_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71036_Title = {
     Text = "Wahnsinnsvorzeichen"
   },
   CollectionHall_71037_Desc = {
-    Text = "Bevor sie aufbrachen, hatten die Schüler eine ferne Zukunft im Schlüsselgrab begraben. Mit klarer Entschlossenheit stellten sie sich den aufbrandenden Tide des Todes."
+    Text = "Bevor die Reise begann, hatten die Studenten ihre ferne Zukunft bereits im Schlüsselgrab bestattet. Mit klarem Bewusstsein empfingen sie die Welle des Todes."
   },
   CollectionHall_71037_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71037_Title = {Text = "Hingabe"},
   CollectionHall_71038_Desc = {
-    Text = "Puppen halten Händchen mit Puppen. Sie tanzen zusammen und sind gute Freunde."
+    Text = "Puppe und Puppe halten Händchen. Sie tanzen zusammen – sie sind die besten Freunde."
   },
   CollectionHall_71038_LockTip = {
-    Text = "Entsperre Ermittlung Operation 1-15"
+    Text = "Schließe Level 1-15 ab"
   },
   CollectionHall_71038_Title = {Text = "Puppentanz"},
   CollectionHall_71039_Desc = {
-    Text = "Sie liebt es, den Oberlicht des Uhrturms zu öffnen und mit ihren Gefährten auf den sanften, hellen Mond zu schauen."
+    Text = "Sie mochte es sehr, das Dachfenster des Glockenturms zu öffnen und mit ihren Freunden den sanften, hellen Mond anzuschauen."
   },
   CollectionHall_71039_LockTip = {
-    Text = "Entsperre Ermittlung Operation 1-15"
+    Text = "Schließe Level 1-15 ab"
   },
   CollectionHall_71039_Title = {
     Text = "Mond im Nebel"
@@ -6247,138 +6590,138 @@ Rein, unbefleckt und wahr.]]
     Text = "Alter Charlie hatte eine getigerte Katze, die er sehr liebte"
   },
   CollectionHall_71040_LockTip = {
-    Text = "Entsperre Ermittlung Operation 1-15"
+    Text = "Schließe Level 1-15 ab"
   },
   CollectionHall_71040_Title = {
     Text = "Alter Charlie und seine getigerte Katze"
   },
   CollectionHall_71041_Desc = {
-    Text = "Kannst du vom Operationstisch entkommen, dem Arbeitsheim entkommen? Entfliehen dem dichten Nebel und dem verarmten East End? Die Kinder haben keinen Ort, an den sie fliehen können."
+    Text = "Kannst du dem Operationstisch entkommen, kannst du dann auch dem Waisenhaus entkommen? Dem Nebel entkommen und der armen Gegend im Osten entfliehen? Die Kinder haben keinen Ausweg."
   },
   CollectionHall_71041_LockTip = {
-    Text = "Ermittlungsoperation 1-8 · Hart nach Abschluss freigeschaltet"
+    Text = "Vergessenes Kapitel, Kapitel 1 „Ostviertel Geheimnis“: Schwierig abgeschlossen"
   },
   CollectionHall_71041_Title = {
     Text = "Naive Flucht"
   },
   CollectionHall_71042_Desc = {
-    Text = "Der Nebel wird dichter. Ah, der erstickende Nebel."
+    Text = "Der Nebel wird immer dichter. Ah, erstickender Nebel."
   },
   CollectionHall_71042_LockTip = {
-    Text = "Entsperre Ermittlung Operation 1-15"
+    Text = "Schließe Level 1-15 ab"
   },
   CollectionHall_71042_Title = {
     Text = "Dichter Nebel"
   },
   CollectionHall_71043_Desc = {
-    Text = "Seitdem kann sie nur noch zum Himmel blicken, und ihre Gedanken teilt sie nur mit dem Mond."
+    Text = "Seitdem konnte sie nur noch zum Himmel blicken, und ihre Sorgen konnte sie nur noch dem Mond anvertrauen."
   },
   CollectionHall_71043_LockTip = {
-    Text = "Entsperre Ermittlung Operation 1-15"
+    Text = "Schließe Level 1-15 ab"
   },
   CollectionHall_71043_Title = {
     Text = "Aigis' Herzenssorgen"
   },
   CollectionHall_71044_Desc = {
-    Text = "Mitternacht im Waisenhaus, mitten im plötzlichen dichten Nebel, öffnen die Wachen ihre scharlachroten Augen."
+    Text = "Mitternacht in der Armenanstalt. In dem plötzlich aufkommenden dichten Nebel öffnen die Beobachter ihre blutroten Augen."
   },
   CollectionHall_71044_LockTip = {
-    Text = "Entsperre Ermittlung Operation 1-15"
+    Text = "Schließe Level 1-15 ab"
   },
   CollectionHall_71044_Title = {
     Text = "Nebelstunde"
   },
   CollectionHall_71045_Desc = {
-    Text = "Ein goldener Schmetterling ist auf das Papier gezeichnet, mit seinen zerknitterten Rändern sorgfältig flach gedrückt. Er trägt sogar einen Hauch von Zuckersüße."
+    Text = "Auf dem Papier ist ein goldener Schmetterling gezeichnet, die Faltenränder sind sorgfältig geglättet und es duftet nach Süßigkeiten"
   },
   CollectionHall_71045_LockTip = {
-    Text = "Ermittlungsoperation 1-8 · Hart nach Abschluss freigeschaltet"
+    Text = "Vergessenes Kapitel, Kapitel 1 „Ostviertel Geheimnis“: Schwierig abgeschlossen"
   },
   CollectionHall_71045_Title = {
     Text = "Bonbonpapier, das herabfällt"
   },
   CollectionHall_71046_Desc = {
-    Text = "Der aufgeblähte, seltsame Vogel breitet seine Flügel auf dem Dach des Uhrturms aus, bevor er zu Boden fällt, während er versucht, die unerreichbare Sonne zu erreichen."
+    Text = "Ein aufgedunsener grotesker Vogel sprengt das Dach des Glockenturms und stürzt zu Boden, bevor er die unerreichbare Sonne erreichen kann."
   },
   CollectionHall_71046_LockTip = {
-    Text = "Ermittlungsoperation 1-8 · Hart nach Abschluss freigeschaltet"
+    Text = "Vergessenes Kapitel, Kapitel 1 „Ostviertel Geheimnis“: Schwierig abgeschlossen"
   },
   CollectionHall_71046_Title = {Text = "Nachtvogel"},
   CollectionHall_71047_Desc = {
-    Text = "Sie tanzen wild, sie singen laut, sie hungern nach Caro, sie sind bereits auferstanden."
+    Text = "Sie tanzen wild, sie singen laut, sie hungern nach Blut und Fleisch – sie sind wieder auferstanden."
   },
   CollectionHall_71047_LockTip = {
-    Text = "Durch Abschließen der Ermittlungsmission freischalten · Schwierigkeitsgrad 2-11"
+    Text = "Vergessenes Kapitel, Kapitel 2 „Im Namen der Wachsfiguren“: Schwierig abgeschlossen"
   },
   CollectionHall_71047_Title = {
     Text = "Verzerrte Schmelze"
   },
   CollectionHall_71048_Desc = {
-    Text = "Eine große Entschlossenheit steckt in einem kleinen Körper. Lauf vorwärts, Freiheit und Hoffnung tragend."
+    Text = "Ein großer Entschluss in einem kleinen Körper. Laufe vorwärts, mit ihrer Freiheit und Hoffnung."
   },
   CollectionHall_71048_LockTip = {
-    Text = "Durch Abschließen der Ermittlungsmission freischalten · Schwierigkeitsstufe 2-11"
+    Text = "Vergessenes Kapitel, Kapitel 2 „Im Namen der Wachsfiguren“: Schwierig abgeschlossen"
   },
   CollectionHall_71048_Title = {
     Text = "Der Mut der Ratten"
   },
   CollectionHall_71049_Desc = {
-    Text = "Sie haben zarte Haut, agile Augen und strahlende Lächeln. Willkommen, willkommen, neue Freunde."
+    Text = "Ihre Haut ist zart, ihre Augen sind lebendig und ihr Lächeln strahlend. Willkommen, willkommen neue Freunde."
   },
   CollectionHall_71049_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71049_Title = {
     Text = "Wachsfigurenkabinett-Nacht"
   },
   CollectionHall_71050_Desc = {
-    Text = "Die gelegentliche Verlagerung von Wachsfiguren ist ein normales Phänomen im Museum. Wenn du Schritte hörst, drehe dich bitte um; wenn du fühlst, dass jemand gegen deinen Rücken drückt, drehe dich auf keinen Fall um."
+    Text = "Ein gelegentliches Verlagern der Wachsfiguren ist ein normales Phänomen innerhalb des Museums. Falls ihr Schritte hört, dreht euch bitte rechtzeitig um; falls ihr das Gefühl habt, jemand steht bereits direkt hinter euch, dreht euch auf keinen Fall um."
   },
   CollectionHall_71050_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71050_Title = {
     Text = "Erstarrtes Gesicht"
   },
   CollectionHall_71051_Desc = {
-    Text = "Das Kerzenlicht flackert, die Peitschen knallen. Willkommen zur Party von Pandia. Bitte folge dem Rhythmus des Spiels und umarme die süßen Belohnungen."
+    Text = "Das Knistern der Kerzen, das Klatschen der Peitsche – willkommen bei Pandias Party. Folgt dem Rhythmus des Spiels und empfangt süße Belohnungen."
   },
   CollectionHall_71051_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71051_Title = {
     Text = "Süßes Spiel"
   },
   CollectionHall_71052_Desc = {
-    Text = "Beweg dich nicht! Lass mich das schönste Lächeln auf dich zeichnen."
+    Text = "Beweg dich nicht, lass mich dir das schönste Lächeln aufmalen."
   },
   CollectionHall_71052_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71052_Title = {Text = "Bildhauer"},
   CollectionHall_71053_Desc = {
-    Text = "Der Stand ist leer und wartet auf dich."
+    Text = "Der Ausstellungsstand ist leer, sie warten auf dich."
   },
   CollectionHall_71053_LockTip = {
-    Text = "Nach Abschluss der Ermittlungsaktion freischalten · Schwierigkeitsgrad 2-11"
+    Text = "Vergessenes Kapitel, Kapitel 2 „Im Namen der Wachsfiguren“: Schwierig abgeschlossen"
   },
   CollectionHall_71053_Title = {
     Text = "Beim Gießen"
   },
   CollectionHall_71054_Desc = {
-    Text = "Sie waren einst Diener, Bürgerliche und sogar Adelige. In der Vergangenheit waren sie Fremde, aber jetzt gehen sie Hand in Hand und führen gemeinsam die fröhliche Komödie auf."
+    Text = "Sie waren einst Diener, einfache Bürger und sogar Adlige. Früher kannten sie sich nicht, doch jetzt halten sie einander an den Händen und spielen gemeinsam eine glückliche Komödie."
   },
   CollectionHall_71054_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71054_Title = {
     Text = "Szenenspiel"
   },
   CollectionHall_71055_Desc = {
-    Text = "Aus der Wachskulptur krochen eine schöne Dame, eine furchterregende Dame, eine schüchterne Dame und eine verrückte Dame. Verstehe mich nicht falsch – sie sind alle die gleiche Dame."
+    Text = "Aus der Wachsfigur kriecht eine schöne Dame, eine furchtsame Dame, eine ängstliche Dame, eine wahnsinnige Dame. Versteht mich nicht falsch – sie sind alle dieselbe Dame."
   },
   CollectionHall_71055_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71055_Title = {
     Text = "Fräulein 24"
@@ -6387,16 +6730,16 @@ Rein, unbefleckt und wahr.]]
     Text = "Ein Schritt, eine unüberwindbare Kluft, die sie niemals überschreiten kann."
   },
   CollectionHall_71056_LockTip = {
-    Text = "Vollständig \"Einen Schritt entfernt\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71056_Title = {
     Text = "Einen Schritt entfernt"
   },
   CollectionHall_71057_Desc = {
-    Text = "Seine Überfälle sind so schnell wie das wilde Feuer, und seine Klingen sind unbestreitbar scharf."
+    Text = "Sein Überfall kommt so schnell wie ein heftiges Feuer, seine Klinge ist unüberwindlich scharf."
   },
   CollectionHall_71057_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71057_Title = {
     Text = "Schneller Angriff"
@@ -6405,34 +6748,34 @@ Rein, unbefleckt und wahr.]]
     Text = "Komm in den Garten der Nacht, pssst, es ist ein geheimes Treffen zwischen dir und der Rose."
   },
   CollectionHall_71058_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Ode an die Rose\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Rosenhymne\""
   },
   CollectionHall_71058_Title = {
     Text = "Das Geheimnis der Rose"
   },
   CollectionHall_71059_Desc = {
-    Text = "Das ist der Höhepunkt der Aufführung, eine bescheidene Fantasie.\nLass das Orchester aufsteigen, selbst wenn ich tonight verwelken sollte.\nSinge bis zum letzten Akt."
+    Text = "Dies ist der Höhepunkt des Stücks, dies ist die kühne Fantasie des Kleinen. \nLasst das Orchester kraftvoll erklingen, auch wenn ich noch in dieser Nacht vergehen werde. \nSingt bis zum allerletzten Moment."
   },
   CollectionHall_71059_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Ode an die Rose\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Lob der Rose\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_71059_Title = {
     Text = "Ende der Rhapsodie"
   },
   CollectionHall_71060_Desc = {
-    Text = "Vaters Blick war wie Kerzenlicht, das einst hell auf sie schien und sie täuschen ließ zu denken, es sei warm genug.\nBis die Flamme schließlich erlosch, erkannte sie, dass es nichts weiter als ein hässlicher Klotz Wachs war, und die Wärme dieses Blicks längst in fernen Erinnerungen verblasst war."
+    Text = "Der Blick des Vaters war wie eine Kerze, die einst hell auf sie schien – so täuschte sie sich selbst und glaubte, er sei warm genug. \nErst als das Feuer endgültig erlosch, erkannte sie, dass es nur ein hässlicher Wachsklumpen war, und die Wärme seines Blicks bereits seit langer Zeit in fernen Erinnerungen abgekühlt war."
   },
   CollectionHall_71060_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Ode an die Rose\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Rosenhymne\""
   },
   CollectionHall_71060_Title = {
     Text = "Abkühlender Blick"
   },
   CollectionHall_71061_Desc = {
-    Text = "Tötungsabsicht folgt wie ein Schatten, und der Tod schwebt über dir.\nEile und entkomme, solange du noch die Chance hast."
+    Text = "Der Mordgedanke folgt uns wie ein Schatten, der Tod schwebt über unseren Köpfen. \nLauf schnell weg, solange du noch die Chance hast."
   },
   CollectionHall_71061_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Ode an die Rose\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Rosenhymne\""
   },
   CollectionHall_71061_Title = {
     Text = "Tanz des Todes"
@@ -6441,131 +6784,131 @@ Rein, unbefleckt und wahr.]]
     Text = "Wirbelnd und flatternd, für den prächtigsten Abschied."
   },
   CollectionHall_71062_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Ode an die Rose\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Rosenhymne\""
   },
   CollectionHall_71062_Title = {
     Text = "Blütenblätter schweben herab"
   },
   CollectionHall_71063_Desc = {
-    Text = "Ein ungeladener Gast, der in deinem Schatten schleicht."
+    Text = "Ein ungeladener Gast folgt dir auf den Fersen."
   },
   CollectionHall_71063_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Ode an die Rose\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Rosenhymne\""
   },
   CollectionHall_71063_Title = {
     Text = "Geisteranhängsel"
   },
   CollectionHall_71064_Desc = {
-    Text = "Es gibt ein Paar Augen, die dich durch den Perlenvorhang anstarren."
+    Text = "Ein Paar Augen, das dich durch einen Vorhang aus Perlen hindurch beobachtet."
   },
   CollectionHall_71064_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Ode an die Rose\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Rosenhymne\""
   },
   CollectionHall_71064_Title = {
     Text = "Perlenvorhang zur Seite schieben"
   },
   CollectionHall_71065_Desc = {
     Text = [[
-Diese Gestalt ist einsam, dieses Lied ist trostlos.
-In dieser ruhigen und verlassenen Nacht.]]
+Die Gestalt ist einsam, die Melodie ist klagend. 
+An diesem stillen, menschenleeren Abend.]]
   },
   CollectionHall_71065_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Ode an die Rose\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Rosenhymne\""
   },
   CollectionHall_71065_Title = {
     Text = "Vorspiel der Rose"
   },
   CollectionHall_71066_Desc = {
-    Text = "Diese verborgene Geschichte ist voller turbulenter Strömungen, die von niemandem gehört werden.\nVon diesem Tag an, möge uns niemals einander vergessen."
+    Text = "Diese verborgene Geschichte brodelt heimlich unter der Oberfläche, niemand hat davon gehört. \nMögen wir von nun an niemals vergessen."
   },
   CollectionHall_71066_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Ode an die Rose\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Lob der Rose\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_71066_Title = {Text = "Herzschlag"},
   CollectionHall_71067_Desc = {
-    Text = "Sieh, und singe Loblieder. \nDieses prächtige Gold und Rot füllt die Pupille."
+    Text = "Bewundere es, preise es. \n Dieses prächtige Gold-Rot füllt deine Pupillen aus."
   },
   CollectionHall_71067_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Ode an die Rose\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Lob der Rose\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_71067_Title = {Text = "Rosenhymne"},
   CollectionHall_71068_Desc = {
-    Text = "Inmitten des Flusses von Befehlen ausgebreitet, den Sieg in den flüchtigen Entscheidungen der Schlacht erringend."
+    Text = "Zwischen Befehlsübertragung und -ausführung positioniert, den Sieg in der Entscheidungspartie im Nu errungen."
   },
   CollectionHall_71068_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71068_Title = {
     Text = "Moment der Entscheidung"
   },
   CollectionHall_71069_Desc = {
-    Text = "Magnetische Ströme von außen stören die Gedanken der aktuellen Phase."
+    Text = "Magnetfluss von außen stört die Gedanken der aktuellen Phase."
   },
   CollectionHall_71069_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71069_Title = {
     Text = "Phasenmagnetstrom"
   },
   CollectionHall_71070_Desc = {
-    Text = "Die Vorräte sind reichlich, und wir freuen uns auf deine Auswahl."
+    Text = "Ausreichend Liefermenge, wir freuen uns auf Ihren Einkauf."
   },
   CollectionHall_71070_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71070_Title = {
     Text = "Eine Pause nehmen"
   },
   CollectionHall_71071_Desc = {
-    Text = "Der bodenlose Abgrund reißt sein Maul auf und schluckt den Verstand des Suchenden im Handumdrehen."
+    Text = "Der bodenlose schwarze Abgrund reißt einen Schlund auf und verschlingt mit einem Blick den Verstand des Suchenden."
   },
   CollectionHall_71071_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71071_Title = {
     Text = "Angst der Erosion"
   },
   CollectionHall_71072_Desc = {
-    Text = "Das ist eine lichtlose Welt, die aus vertikalen Linien besteht, wo hartnäckige Entdecker präzise Instrumente nutzen, um die pechschwarzen Gewässer zu durchdringen und in die Schatten hinter der Tür zu blicken."
+    Text = "Hier ist eine Welt aus vertikalen Linien, eine Welt ohne Licht. Der beharrliche Forscher stößt mit präzisem Instrument das pechschwarze Wasser beiseite, um einen Blick auf die trügerischen Schatten hinter der Tür zu erhaschen."
   },
   CollectionHall_71072_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71072_Title = {
     Text = "Dunkles Nichts"
   },
   CollectionHall_71073_Desc = {
-    Text = "Der alte Traum zitterte, bebte und brach wegen der Kampfabsicht der Besucher zusammen."
+    Text = "Das uralte Traum zitterte, bebte und brach wegen der Kampflust des Besuchers zusammen."
   },
   CollectionHall_71073_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71073_Title = {
     Text = "Kollabierender Traum"
   },
   CollectionHall_71074_Desc = {
-    Text = "Träume sind die Gefäße der Realität, und sein langer Traum ist der Durchgang für Mythag, um einen Blick auf die Geheimnisse der Welt zu werfen.\nTauche ein in das Phantasma, das durch das Ritual geschaffen wurde, und erkunde die Mysterien des tiefen Traums."
+    Text = "Träume sind die Träger der Realität. Sein langer Traum ist der Passage, durch den Mythag die verborgenen Geheimnisse der Welt erfährt. \n Tauche ein in den durch das Ritual geschaffenen Traum und erforsche die tiefsten Schichten des Traumes."
   },
   CollectionHall_71074_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71074_Title = {
     Text = "Eintauchen in den Tieftraum"
   },
   CollectionHall_71075_Desc = {
-    Text = "Das Spotlight des Mythag-Ermittlers kann den Staub der Ruinen der Auflösung nicht durchdringen, aber der Weg der Erkundung und Sammlung wird nicht aufhören.\nDas ist die letzte Hoffnung der Menschheit seit dem Eintreffen der Auflösung."
+    Text = "Die Scheinwerfer der Mythag-Ermittler können den Staub des Erosionsabgrunds nicht durchdringen, doch der Pfad der Erkundung und Sammlung wird hier nicht enden. \nSeit der Ära der Erosion ist dies die letzte Hoffnung der Menschheit."
   },
   CollectionHall_71075_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71075_Title = {
     Text = "Aschestaub der Ruinen"
   },
   CollectionHall_71076_Desc = {
-    Text = "Die kleinen Kämpfe der Menschheit fließen zwischen präzisen Mikrometern und stetig brennenden Alkohollampen."
+    Text = "Der kleine Widerstand der Menschheit fließt zwischen präzisen Schraubmessgeräten und gleichmäßig brennenden Spirituslampen."
   },
   CollectionHall_71076_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71076_Title = {
     Text = "Weg der Suche"
@@ -6574,155 +6917,155 @@ In dieser ruhigen und verlassenen Nacht.]]
     Text = "Träume einen schönen Traum, aus dem du nicht aufwachen musst."
   },
   CollectionHall_71077_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Magie der Geschichten\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Magie der Geschichte\""
   },
   CollectionHall_71077_Title = {
     Text = "Unvollendetes Märchen"
   },
   CollectionHall_71078_Desc = {
-    Text = "In dem neu erweckten Stern der ungewissen Dämmerung feiert den hart erkämpften Sieg."
+    Text = "Ein neuer Stern erwacht am dunklen Morgenhimmel und feiert den schwer erkämpften Sieg."
   },
   CollectionHall_71078_LockTip = {
-    Text = "Entsperre Ermittlung Operation 2-16"
+    Text = "Schließe Level 2-16 ab"
   },
   CollectionHall_71078_Title = {
     Text = "Neuer Stern erwacht"
   },
   CollectionHall_71079_Desc = {
-    Text = "Drehe dich, springe und lass das Publikum deine harte Arbeit und deinen Schweiß sehen!"
+    Text = "Drehe dich, springe und zeige dem Publikum deinen harten Schweiß!"
   },
   CollectionHall_71079_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Magie der Geschichten\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Magie der Geschichte\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_71079_Title = {
     Text = "Duell des Tanzes"
   },
   CollectionHall_71080_Desc = {
-    Text = "Die dunklen Wolken werden schließlich vom Morgen vertrieben, der die Nacht durchdringt; auf den Rücken der Fische kommt ein hoffnungsvolles Morgen.\nDie schöne Geschichte geht von hier weiter."
+    Text = "Die dunklen Wolken werden von der Morgendämmerung vertrieben, die selbst die dunkelste Nacht erhellt, und auf dem Rücken der Fische wird ein hoffnungsvoller Morgen herbeigetragen. \n Die schöne Geschichte setzt hier fort.\n\n."
   },
   CollectionHall_71080_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Magie der Geschichten\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Magie der Geschichte\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_71080_Title = {
     Text = "Himmelslicht regnet herab"
   },
   CollectionHall_71081_Desc = {
-    Text = "Die magische Fantasiewelt öffnet langsam die Tür."
+    Text = "Die Tür zu einer fantastischen Traumwelt öffnete sich langsam."
   },
   CollectionHall_71081_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Magie der Geschichten\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Magie der Geschichte\""
   },
   CollectionHall_71081_Title = {
     Text = "Der schöne Traum beginnt"
   },
   CollectionHall_71082_Desc = {
-    Text = "Die Helden der Geschichte schreiten in das Set. Bereitet euch darauf vor, der Gerechtigkeit zu begegnen, Bösewichte!"
+    Text = "Die heldenhaften Protagonisten der Geschichte betreten mit mächtigen Schritten das Filmset – bereitet euch auf die Strafe vor, Bösewichte!"
   },
   CollectionHall_71082_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Magie der Geschichten\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Magie der Geschichte\""
   },
   CollectionHall_71082_Title = {
     Text = "Held betritt die Bühne"
   },
   CollectionHall_71083_Desc = {
-    Text = "Eine schöne Geschichte begegnet unvermeidlich einigen komischen Unfällen."
+    Text = "Schöne Geschichten kommen selten ohne lächerliche Zwischenfälle aus."
   },
   CollectionHall_71083_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Magie der Geschichten\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Magie der Geschichte\""
   },
   CollectionHall_71083_Title = {
     Text = "Mist! Schlimme Sache"
   },
   CollectionHall_71084_Desc = {
-    Text = "Schauspieler, bitte nehmt eure Positionen ein, entspannt euch und blinzelt nicht. Die Show steht kurz vor dem Beginn."
+    Text = "Schauspieler, nehmt eure Plätze ein, entspannt euch, blinzelt nicht – das Spektakel beginnt gleich."
   },
   CollectionHall_71084_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Magie der Geschichten\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Magie der Geschichte\""
   },
   CollectionHall_71084_Title = {
     Text = "3, 2, 1, Start"
   },
   CollectionHall_71085_Desc = {
-    Text = "Eine gute Idee oder eine schlechte?"
+    Text = "Gute Idee oder schlechte Idee?"
   },
   CollectionHall_71085_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Magie der Geschichten\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Magie der Geschichte\""
   },
   CollectionHall_71085_Title = {
     Text = "Schusterkonferenz"
   },
   CollectionHall_71086_Desc = {
-    Text = "Beeile dich, beeile dich, beeile dich, bring deinen cleveren kleinen Kopf zum Arbeiten und finde eine Lösung!"
+    Text = "Schnell, benutze dein kluges Gehirn und finde eine Lösung!"
   },
   CollectionHall_71086_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Magie der Geschichten\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Magie der Geschichte\""
   },
   CollectionHall_71086_Title = {Text = "Hektik"},
   CollectionHall_71087_Desc = {
-    Text = "Vorwärts, vorwärts. Alles ist im Skript organisiert."
+    Text = "Vorwärts, vorwärts, alles ist Teil des Drehbuchs."
   },
   CollectionHall_71087_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Magie der Geschichten\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Magie der Geschichte\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_71087_Title = {
-    Text = "Sonderoperation"
+    Text = "Spezialaktion"
   },
   CollectionHall_71088_Desc = {
-    Text = "Der Anfang eines Traums findet immer am selben Ort statt."
+    Text = "Der Anfang des Traums beginnt immer an demselben Ort."
   },
   CollectionHall_71088_LockTip = {
-    Text = "Vollständig \"Einen Schritt entfernt\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71088_Title = {
     Text = "Traum der Schleife"
   },
   CollectionHall_71089_Desc = {
-    Text = "Wie viele Schleifen sind vergangen? Sie hat längst den Überblick verloren. Nun denn, sagen wir einfach, es ist das tausendste Mal."
+    Text = "Wie oft ist dies bereits eine Schleife? Sie hatte es schon lange vergessen. Nun gut, dann nehmen wir eben an, es sei das tausendste Mal."
   },
   CollectionHall_71089_LockTip = {
-    Text = "Vollständig \"Einen Schritt entfernt\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71089_Title = {
     Text = "<Yellow:tausendster Abschied>"
   },
   CollectionHall_71090_Desc = {
-    Text = "Sonnenlicht strömt herab, eine sanfte Brise flüstert. Friedlich und gemütlich, vergehen die Nachmittage von Mythag Tag für Tag."
+    Text = "Die Sonne fließt sanft, der Wind flüstert leise. Stille und Gelassenheit prägen den Alltag in Missaga – Tag für Tag, am Nachmittag."
   },
   CollectionHall_71090_LockTip = {
-    Text = "Vollständig \"Einen Schritt entfernt\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71090_Title = {
     Text = "Campus-Ansicht"
   },
   CollectionHall_71091_Desc = {
-    Text = "Das ist ihr Hafen, aber es kann nicht ihr Zuhause sein. Um diese Welt zu retten, wird sie letztendlich in ihren eigenen Abgrund treten."
+    Text = "Hier ist ihr Hafen, doch kaum ihr Ziel. Um jene Welt zu retten, wird sie schließlich ihren eigenen Abgrund betreten."
   },
   CollectionHall_71091_LockTip = {
-    Text = "Vollständig \"Einen Schritt entfernt\" in harter Schwierigkeit in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"One Step Away\": Hard"
   },
   CollectionHall_71091_Title = {
     Text = "Wieder in den Abgrund eintauchen"
   },
   CollectionHall_71092_Desc = {
-    Text = "Sie war nie gut darin, diese Gefühle auszudrücken."
+    Text = "Sie war noch nie gut darin, diese Gefühle auszudrücken."
   },
   CollectionHall_71092_LockTip = {
-    Text = "Vollständig \"Einen Schritt entfernt\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   CollectionHall_71092_Title = {
     Text = "Stille Gewässer haben tiefe Strömungen"
   },
   CollectionHall_71093_Desc = {
-    Text = "Wenn sich die Uhrzeiger nie überschneiden könnten, könnte ich dann für immer bleiben?"
+    Text = "Wenn die Zeiger niemals wieder zusammenkommen würden, müsste ich dann auch niemals weggehen?"
   },
   CollectionHall_71093_LockTip = {
-    Text = "Vollständig \"Einen Schritt entfernt\" in harter Schwierigkeit in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"One Step Away\": Hard"
   },
   CollectionHall_71093_Title = {
     Text = "Unvollständiges Ziel"
   },
   CollectionHall_72087_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_72087_Title = {
     Text = "Wenn die Sterne richtig stehen"
@@ -6732,7 +7075,7 @@ In dieser ruhigen und verlassenen Nacht.]]
     Text = "Tag der Krönung"
   },
   CollectionHall_74773_Title = {
-    Text = "Usa Kat CODE: Schwarm von Katze"
+    Text = "Ussakatzenregel: Das Chaos des Katzentanzes"
   },
   CollectionHall_74775_LockTip = {
     Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses “Ein halber Schritt entfernt: Tor der Nichtigkeit“ abschließen"
@@ -6744,28 +7087,28 @@ In dieser ruhigen und verlassenen Nacht.]]
     Text = "Entscheidung: Urschatten"
   },
   CollectionHall_76206_LockTip = {
-    Text = "Clear Operation 9-13: Ermittlung zur Freischaltung"
+    Text = "Kapitel 9-13 der Ermittlungsoperation wurde freigeschaltet"
   },
   CollectionHall_76206_Title = {
-    Text = "Traum in einem Behälter"
+    Text = "Gehirn im Glas"
   },
   CollectionHall_77667_LockTip = {
-    Text = "Es erfordert, irgendeine Stufe des zeitlich limitierten Charakterereignisses \"Schatten der Regenstadt: Hexenladen\" abzuschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Regenstadt-Schatten: Hexenladen\" abschließen"
   },
   CollectionHall_77667_Title = {
     Text = "Regenstadt Schatten"
   },
   CollectionHall_78803_LockTip = {
-    Text = "Muss irgendeine Stufe des zeitlich begrenzten Events \"Phasenumkehr: Umgekehrte Runde\" abschließen"
+    Text = "Einen beliebigen Abschnitt der zeitbegrenzten Aktion „Phasenumkehr: Runde umkehren\" abschließen"
   },
   CollectionHall_78803_Title = {
     Text = "Ich bin dran"
   },
   CollectionHall_80175_LockTip = {
-    Text = "Du musst jede Stufe des zeitlich begrenzten Charakterevents „Begraben in den Tiefen der Erinnerung: Heilen von Angst“ abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Vergraben unter dem Speicher: Angstheilung\" abschließen"
   },
   CollectionHall_80175_Title = {
-    Text = "Begraben unter Erinnerungen: Angstheilung"
+    Text = "Vergraben unter dem Speicher: Angst-Heilung"
   },
   CollectionHall_81177_LockTip = {
     Text = "Kapitel 2-18 der Ermittlungsoperation „Sternenkapitel“ wurde entsperrt"
@@ -6780,222 +7123,220 @@ In dieser ruhigen und verlassenen Nacht.]]
     Text = "Blick in die Seelenreise"
   },
   CollectionHall_81508_Title = {
-    Text = "Rückkehr in den großen Rauch"
+    Text = "Wiederkehr zur Nebelstadt"
   },
   CollectionHall_81514_Title = {
     Text = "Verwandlung"
   },
   CollectionHall_84274_LockTip = {
-    Text = "Muss irgendeine Stufe der zeitlich begrenzten Charakteraktivität \"Wanken im Regen: Tiefsee-Labyrinth\" abschließen"
+    Text = "Einen beliebigen Abschnitt des zeitbegrenzten Charakterereignisses „Im Regen schwankend: Irrfahrt durch die Tiefen\" abschließen"
   },
   CollectionHall_84274_Title = {
-    Text = "Im Regen wanken: Verloren in der tiefen See"
+    Text = "Im Regen schwankend: Tiefsee-Irrfahrt"
   },
   CollectionHall_84328_LockTip = {
-    Text = "Löschen Sie Psyche Deepdive: Schalte jeden Kontrollpunkt von \"Endgültige Steuerung\" frei"
+    Text = "Durchgang des Bewusstseins-Tauchgangs „Letzte Navigation\": Erster Abschnitt freigeschaltet"
   },
   CollectionHall_84328_Title = {
-    Text = "Seefahrerwahn"
+    Text = "Seefahrtsdelirium"
   },
   CollectionHall_84341_Title = {
     Text = "Letzte Navigation"
   },
   CollectionHall_84377_LockTip = {
-    Text = "Muss das zeitlich begrenzte Ereignis \"Die seltsame Reise bereinigen: Staubzuteilung\" abschließen, wobei das Reinigungswerkzeug 1000 Aufgaben erreicht"
+    Text = "Um am zeitlich begrenzten Event „Reinigungsreise: Staubentfernungszulage\" teilzunehmen, muss die Anzahl der Reinigungswerkzeuge 1000 erreichen."
   },
   CollectionHall_84377_Title = {
     Text = "Aufräum-Expedition"
   },
   CollectionHall_89341_Desc = {
-    Text = "Wir ziehen unsere Hüte ab, um den tiefsten Beileid und Respekt für die Verstorbenen, die Tapferen, die Großen und die Demütigen, unsere Freunde, zu zeigen."
+    Text = "Wir ziehen unsere Hüte vor denjenigen, die gegangen sind – den Tapferen, den Großen und den Kleinen – unseren Freunden gegenüber und drücken unser tiefstes Mitgefühl und unsere Achtung aus."
   },
   CollectionHall_89341_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 2-18"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   CollectionHall_89341_Title = {Text = "Trauer"},
   CollectionHall_89342_Desc = {
-    Text = "Geduld, Vorsicht, lass dich von den blendenden Lichtern nicht blenden."
+    Text = "Geduld, Vorsicht – lass dich nicht von dem farbenfrohen Licht blenden."
   },
   CollectionHall_89342_LockTip = {
-    Text = "Unlock Ermittlung Operation 5-15"
+    Text = "Schließe Level 5-15 ab"
   },
   CollectionHall_89342_Title = {
     Text = "Unergründlicher Lichtvorhang"
   },
   CollectionHall_89343_Desc = {
     Text = [[
-Die Verbindung tief in der Seele ruft.
-Der Ritter kommt auf Befehl, an die Seite des Lords.]]
+Die Verbindung aus den Tiefen der Seele ruft. 
+ Der Ritter kommt dem Ruf nach und erscheint an der Seite seines Herrn.]]
   },
   CollectionHall_89343_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Farbe des Blutes\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Farbe des Blutes\""
   },
   CollectionHall_89343_Title = {
     Text = "Ruf aus der Ferne"
   },
   CollectionHall_89344_Desc = {
-    Text = "Die Aufzeichnung reißt an ihrem klebrigen Hals und zieht unwillige Schreie hervor."
+    Text = "Die Schallplatte reißt an der zähen Kehle und entfesselt einen unwilligen Schmerzensschrei."
   },
   CollectionHall_89344_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 1-14"
+    Text = "Schließe Sternekapitel 1-14 ab"
   },
   CollectionHall_89344_Title = {
     Text = "Trauer-Schallplatte"
   },
   CollectionHall_89345_Desc = {
-    Text = "Sie wählte es, als Mensch zu sterben, und die Asche dieses Pakets von Seelen wird schließlich in diesem menschlichen Sarg ruhen."
+    Text = "Sie entschied sich, als Mensch zu sterben, und die Asche ihrer Seele fand schließlich ihre Ruhe in diesem menschenförmigen Sarg."
   },
   CollectionHall_89345_LockTip = {
-    Text = "Vollständig \"Verdrehter Kern\" im harten Schwierigkeitsgrad im Wandernden"
+    Text = "Abschluss des Wanderns „Der verzerrte Kern\" auf hartem Schwierigkeitsgrad"
   },
   CollectionHall_89345_Title = {
     Text = "Seelenasche"
   },
   CollectionHall_89346_Desc = {
-    Text = "Die Fesseln, die die Monster banden, sind zerbrochen, und der Jäger, der nicht getötet oder entkommen kann, ist gekommen."
+    Text = "Die Fesseln, die das Monster gefesselt haben, wurden zerstört. Der Jäger, der weder getötet noch entkommen kann, ist gekommen."
   },
   CollectionHall_89346_LockTip = {
-    Text = "Unlock Ermittlung Operation 4-16"
+    Text = "Schließe Level 4-16 ab"
   },
   CollectionHall_89346_Title = {
-    Text = "Durch Dimensionen reißen"
+    Text = "Zerreißende Dimension"
   },
   CollectionHall_89347_Desc = {
     Text = "Die Menschen drängeln sich, um zu töten, in der Hoffnung, auf diese Weise ihre Sünden zu reinigen und als Erste das reine und makellose Göttliche Reich zu betreten."
   },
   CollectionHall_89347_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Farbe des Blutes\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Farbe des Blutes\""
   },
-  CollectionHall_89347_Title = {
-    Text = "Wahnvorstellung"
-  },
+  CollectionHall_89347_Title = {Text = "Wahn"},
   CollectionHall_89348_Desc = {
-    Text = "Schön! Reichhaltig! Das ideale Heimatland Lemuria!\nMächtig! Widerstandsfähig! Unter dem Schutz des Göttlichen Königs, Lemuria!\nGroßartig! Großartig! Das ewige Land, Lemuria!"
+    Text = "Schön! Fruchtbar! Das ideale Land Lemuria! \n Mächtig! Standhaft! Der göttliche König beschützt Lemuria! \n Groß! Groß! Das ewige Reich Lemuria!"
   },
   CollectionHall_89348_LockTip = {
-    Text = "Freigeschaltet nach Abschluss der Ermittlungsoperation · hart 5-10"
+    Text = "Vergessenes Kapitel, Kapitel 5 „Sturm Auge“: Schwierig abgeschlossen"
   },
   CollectionHall_89348_Title = {
     Text = "Ewiges Königreich"
   },
   CollectionHall_89349_Desc = {
-    Text = "Verlust und Verrat sind unter den Hochrangigen üblich, stelle deinen Rücken nicht ihnen aus, um nicht das letzte Licht und die letzte Wärme zu werden."
+    Text = "Verrat und Verlassenwerden sind alltäglich für die Mächtigen. Zeige ihnen niemals deinen Rücken, um nicht ihr letztes Licht und ihre letzte Wärme zu werden."
   },
   CollectionHall_89349_LockTip = {
-    Text = "Ermittlungsoperation · hart 3-10 nach Abschluss freigeschaltet"
+    Text = "Vergessenes Kapitel, Kapitel 3 „Vorsicht vor bösen Hunden“: Schwierig abgeschlossen"
   },
   CollectionHall_89349_Title = {Text = "Verlassene"},
   CollectionHall_89350_Desc = {
-    Text = "Ihre Seele ist hinter dir, und du allein bist in diesem Moment die einzige Wand, während die Ohnmacht des Schicksals dich festhält; du kannst dieses Ende nicht ändern.\nDas Ende, bei dem sie von der schwarzen Flut überflutet wird."
+    Text = "Ihre Seele ist hinter dir, du bist in diesem Moment die einzige Mauer, und das Gefühl der Hilflosigkeit des Schicksals umschließt dich fest, du kannst jenes Ende nicht verändern. \n Jenes Ende, bei dem sie von schwarzen Fluten verschlungen wird."
   },
   CollectionHall_89350_LockTip = {
-    Text = "Vollständig \"Verdrehter Kern\" im Wandern"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Verzerrter Kern“"
   },
   CollectionHall_89350_Title = {
     Text = "Einsame Rettung"
   },
   CollectionHall_89351_Desc = {
-    Text = "Du hast gehört, wie jemand sanft in dein Ohr flüstert, das Flüstern raschelt zwischen Lippen und Zähnen. \nDu hast aufmerksam zugehört, versucht, die vagen Worte zu erkennen, bis das gleiche Rascheln in deinem Schädel widerhallte, und du realisiert hast, dass es der Klang unzähliger Insektenflügel war, die gemeinsam schwirrten—rascheln, rascheln, nach Hause gehen, nach Hause gehen."
+    Text = "Du hörst, wie jemand immer wieder sanft an dein Ohr flüstert, ein leises Rascheln in den Lauten zwischen Lippen und Zähnen. \nDu lauschst aufmerksam, versuchst, die undeutlichen Worte zu verstehen, bis dasselbe Rascheln auch innerhalb deines Schädels, hinter deinem Trommelfell, erklingt. Erst dann begreifst du, dass es der dicht aufeinanderfolgende Resonanzschwall von unzähligen Insektenflügeln ist – rauschend, rauschend, nach Hause, nach Hause."
   },
   CollectionHall_89351_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 2-18"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   CollectionHall_89351_Title = {
     Text = "Unzählige, unendliche Insektenstimmen"
   },
   CollectionHall_89352_Desc = {
-    Text = "In den entscheidenden Momenten des Lebens scheint es immer, als wäre ein feiner Nieselregen dabei.\nVerabschiede dich von diesen Erinnerungen im feinen Regen, begrabe den bitteren Wein tief in deinem Herzen, halte den Silberschlüssel in deiner Hand und beginne eine neue Reise.\nMöge der Silberschlüssel uns leiten."
+    Text = "Die entscheidenden Momente deines Lebens werden offenbar stets von feinem Regen begleitet.\nNimm Abschied von den Erinnerungen der nassen Tage, verberge den bitteren Wein in deinem Herzen, halte den Silberschlüssel fest in deiner Hand und beginne eine neue Reise.\nMöge der Silberschlüssel uns den Weg weisen."
   },
   CollectionHall_89352_LockTip = {
-    Text = "Umfrageaktion abgeschlossen · Schwierigkeitsgrad: Sternenkapitel 1-10 freigeschaltet"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 1 „Wiederkehr in die Nebelstadt“ im Schwierigkeitsgrad „Schwierig“"
   },
   CollectionHall_89352_Title = {
     Text = "Auf Wiedersehen, Feifei"
   },
   CollectionHall_89353_Desc = {
-    Text = "Die warme Frühlingssonne, das traumhafte Schloss, die wirbelnden Kleider, der von Lachen erfüllte Ball und die schöne und sanfte Prinzessin.  \nDas sind alles Dinge, die die Ritter beschützen wollen."
+    Text = "Die warme Frühlingssonne, der märchenhafte Palast, die wirbelnden Abendkleider, der lachende Ball und die schöne, sanfte Prinzessin. \nDas ist alles, was ein Ritter beschützen möchte."
   },
   CollectionHall_89353_LockTip = {
-    Text = "Vervollständige \"Wunsch des Ritters\" in The Wandering"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Wunsch des Ritters“"
   },
   CollectionHall_89353_Title = {
     Text = "Hof-Frühlingstafel"
   },
   CollectionHall_89354_Desc = {
-    Text = "Blut, Gemetzel, Wandel... begraben unter dem endlosen gelben Sand ist eine grausame und gemeinsame Geschichte innerhalb des Flusses der Zeit."
+    Text = "Blut, Mord und Wandel... Verborgen unter unendlichem gelben Sand, ist es die grausame und alltägliche Geschichte des Zeitflusses."
   },
   CollectionHall_89354_LockTip = {
-    Text = "Vollständig \"Blasse Nachkommenschaft\" im harten Schwierigkeitsgrad im Wandernden"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\": Hard"
   },
   CollectionHall_89354_Title = {
     Text = "Unter dem gelben Sand"
   },
   CollectionHall_89355_Desc = {
-    Text = "Wenn du nicht sicher bist, wie du antworten sollst, tu einfach niedlich, ah hey~"
+    Text = "Wenn du nicht weißt, wie du antworten sollst, ist es am besten, einfach niedlich zu sein, hehe~"
   },
   CollectionHall_89355_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89355_Title = {Text = "Ah~ Hey~"},
   CollectionHall_89356_Desc = {
-    Text = "Strategischer Rückzug mag beschämend sein, ist aber nützlich."
+    Text = "Ein strategischer Rückzug ist schändlich, aber nützlich."
   },
   CollectionHall_89356_LockTip = {
-    Text = "Vollständig \"Blasse Nachkommen\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\""
   },
   CollectionHall_89356_Title = {
     Text = "Labyrinth-Flucht"
   },
   CollectionHall_89357_Desc = {
-    Text = "Die reinweiße Blume, die im Abgrund blüht, steht fest vor allen.\n\"Dennoch ist sie immer noch meine einzige Mutter.\"\n\"Bring mir meine Mutter zurück!\""
+    Text = "Die weiße Blüte, die im Abgrund erblühte, stand fest vor allen anderen. \n„Sie war doch auch meine einzige Mutter.“ \n„Gib mir meine Mutter zurück – sie gehört doch mir!“"
   },
   CollectionHall_89357_LockTip = {
-    Text = "Freigeschaltet nach Abschluss der Ermittlungsoperation 4-12 · hart"
+    Text = "Vergessenes Kapitel, Kapitel 4 „In der Stille“: Schwierig abgeschlossen"
   },
   CollectionHall_89357_Title = {
-    Text = "Bitter-süßer Blüten"
+    Text = "Traurige Blüte"
   },
   CollectionHall_89358_Desc = {
     Text = "Bevor sie zu einer kalten Maschine wurde, hatte sie eine lebendige Seele."
   },
   CollectionHall_89358_LockTip = {
-    Text = "Vollständig \"Verdrehter Kern\" im Wandern"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Verzerrter Kern“"
   },
   CollectionHall_89358_Title = {
     Text = "Mechanisches Herz"
   },
   CollectionHall_89359_Desc = {
-    Text = "Das Mädchen, gekleidet in ein einziges Gewand, ging über den Schnee und sehnte sich nach einer warmen Umarmung."
+    Text = "Das Mädchen trägt dünne Kleidung und geht über den Schnee, es sehnt sich nach einer warmen Umarmung."
   },
   CollectionHall_89359_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89359_Title = {
     Text = "Mädchen im Schnee"
   },
   CollectionHall_89360_Desc = {
-    Text = "Die Bewohner sind warmherzig und enthusiastisch und mischen sich unter die Gäste."
+    Text = "Die Bewohner sind begeistert und integrieren sich nahtlos unter die Gäste."
   },
   CollectionHall_89360_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89360_Title = {
     Text = "Gastfreundliche Bewohner"
   },
   CollectionHall_89361_Desc = {
-    Text = "Der Himmel hat die verehrte Göttin gesandt, um uns in Ihr Reich zu bringen. \nLob unserem \"Herrn\"!"
+    Text = "Der Himmel hat die edle Göttin gesandt, um uns in sein Reich zu führen. \nHoch soll „mein Herr\"gelobt werden!"
   },
   CollectionHall_89361_LockTip = {
-    Text = "Unlock Ermittlung Operation 5-15"
+    Text = "Schließe Level 5-15 ab"
   },
   CollectionHall_89361_Title = {
     Text = "Ehrwürdige Göttermutter"
   },
   CollectionHall_89362_Desc = {
-    Text = "Treue und mutige Hunde werden ihre eigenen Trainingspläne formulieren, und alles was nötig ist, um allen Kummer und Müdigkeit zu lindern, ist ein aufmunternder Blick von dir."
+    Text = "Ein treuer und tapferer Hund erstellt seinen eigenen Trainingsplan. Um alle Traurigkeit und Müdigkeit zu lindern, braucht er nur einen ermutigenden Blick von dir."
   },
   CollectionHall_89362_LockTip = {
-    Text = "Vervollständige \"Wunsch des Ritters\" in The Wandering"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Wunsch des Ritters“"
   },
   CollectionHall_89362_Title = {
     Text = "Welpentraining"
@@ -7004,7 +7345,7 @@ Der Ritter kommt auf Befehl, an die Seite des Lords.]]
     Text = "Der junge Ritter, dessen Körpergröße noch nicht einmal die Länge eines Speers erreichte, hielt jedes seiner Worte ein, die er der Prinzessin bei seinem Schwur gegeben hatte."
   },
   CollectionHall_89363_LockTip = {
-    Text = "Vervollständige \"Wunsch des Ritters\" in The Wandering"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Wunsch des Ritters“"
   },
   CollectionHall_89363_Title = {
     Text = "Unverdiente Ehre"
@@ -7013,16 +7354,16 @@ Der Ritter kommt auf Befehl, an die Seite des Lords.]]
     Text = "Ein Schiff auf langer Fahrt, wohin führt es die Menschen? \nDie reine Göttin sitzt hoch oben auf dem Mast und singt. \nGier, Torheit, Kampf und Verrat – sie sieht es und bleibt ungerührt. Sie singt nicht vom Schicksal, das sich wendet, sie singt nur von der Heimkehr des alten Kapitäns."
   },
   CollectionHall_89364_LockTip = {
-    Text = "Unlock Ermittlung Operation 5-15"
+    Text = "Schließe Level 5-15 ab"
   },
   CollectionHall_89364_Title = {
     Text = "Schiff der Geister von Shenhai"
   },
   CollectionHall_89365_Desc = {
-    Text = "Hilf mir... jemand... bitte rette mich..."
+    Text = "Rette mich... egal wer... rette mich..."
   },
   CollectionHall_89365_LockTip = {
-    Text = "Abgeschlossen „Ermittlungsaktion“ 3-10·hart zur Freischaltung"
+    Text = "Vergessenes Kapitel, Kapitel 3 „Vorsicht vor bösen Hunden“: Schwierig abgeschlossen"
   },
   CollectionHall_89365_Title = {
     Text = "Obdachloses Kind"
@@ -7031,261 +7372,259 @@ Der Ritter kommt auf Befehl, an die Seite des Lords.]]
     Text = "Großer Vater, möge dein Licht die Welt erleuchten."
   },
   CollectionHall_89366_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Farbe des Blutes\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Farbe des Blutes\""
   },
   CollectionHall_89366_Title = {
     Text = "Der bleiche Heilige"
   },
   CollectionHall_89367_Desc = {
-    Text = "Die Gezeiten steigen, Schreie hallen wider, schmerzhafte Erinnerungen steigen auf und zerreißen den Geist des Mädchens. Die schwarzen Tränen, die aus ihren Augen fließen, sind ihre stillen Hilferufe."
+    Text = "Die Flut steigt auf, ein markerschütternder Schrei hallt wider, schmerzhafte Erinnerungen steigen in ihr auf und zerreissen den Geist des Mädchens. Die schwarzen Tränen, die ihr aus den Augenwinkeln laufen, sind ihr stummer Hilferuf."
   },
   CollectionHall_89367_LockTip = {
-    Text = "Ermittlungsoperation · hart 3-10 nach Abschluss freigeschaltet"
+    Text = "Vergessenes Kapitel, Kapitel 3 „Vorsicht vor bösen Hunden“: Schwierig abgeschlossen"
   },
   CollectionHall_89367_Title = {
     Text = "Schmerzhafte Erinnerungen"
   },
   CollectionHall_89368_Desc = {
-    Text = "Egal wie sie schrieb, sie konnte nur schwarze Rückstände im Tagebuch hinterlassen."
+    Text = "Egal, wie sie schreibt, bleibt im Tagebuch nur eine schwarze Lücke zurück."
   },
   CollectionHall_89368_LockTip = {
-    Text = "Unlock Ermittlung Operation 4-16"
+    Text = "Schließe Level 4-16 ab"
   },
   CollectionHall_89368_Title = {
-    Text = "Ungefallener Schnee"
+    Text = "Schnee, der noch nicht gefallen ist"
   },
   CollectionHall_89369_Desc = {
-    Text = "Mondlicht strömt in den Nachthimmel, die Wellen flüstern ewige Flüstern, und das gefleckte Riesenrad bewegt sich langsam vorwärts.  \nDu stehst auf dem nebligen Deck und webst ganz allein obskure Nocturnes."
+    Text = "Das Mondlicht ergießt sich über den Nachthimmel, die Wellen murmeln ewige Worte, und das riesige Schiff bewegt sich langsam vorwärts.\nDu stehst auf dem von leichtem Nebel umhüllten Deck und webst alleine das geheimnisvolle Nachtlied."
   },
   CollectionHall_89369_LockTip = {
-    Text = "Unlock Ermittlung Operation 5-15"
+    Text = "Schließe Level 5-15 ab"
   },
   CollectionHall_89369_Title = {
     Text = "Auf hohe See hinaussegeln"
   },
   CollectionHall_89370_Desc = {
-    Text = "Das sind lebendige Grabsteine, jede Eierschale mit ihren Inschriften gemeißelt. \nSie gingen mit Hoffnung und Ehrfurcht in das benachbarte Grab."
+    Text = "Es sind lebendige Grabsteine, auf jedem Eikokon ist ihre Inschrift eingraviert. \n Voll Hoffnung und Ehrfurcht betreten sie die eng beieinander stehenden Gräber."
   },
   CollectionHall_89370_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 2-18"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   CollectionHall_89370_Title = {
     Text = "Schleimiger Grabstein"
   },
   CollectionHall_89371_Desc = {
-    Text = "Eleganter Duft, eine Vielzahl von Waren, aber wie viele können den Preis zahlen, den Lady Narzisse festgelegt hat?"
+    Text = "Ein zarter, blumiger Duft, eine Fülle an Waren – doch wie viele können den Preis bezahlen, den Madame Narcisse verlangt?"
   },
   CollectionHall_89371_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89371_Title = {
     Text = "Narzissen-Häuschen"
   },
   CollectionHall_89372_Desc = {
-    Text = "Warme Hände streicheln sanft den Kopf des Mädchens und beruhigen ihr unruhiges Herz."
+    Text = "Die warmen Hände streicheln sanft den Kopf des Mädchens und beruhigen ihr aufgewühltes Herz."
   },
   CollectionHall_89372_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89372_Title = {
     Text = "Keine Sorge, ich bin bei dir"
   },
   CollectionHall_89373_Desc = {
-    Text = "Die Zeit heult, die Zeit brüllt, die Zeit verfolgt diejenigen, die dreimal gescheitert sind. Versucht nicht zu rennen, denn das Ergebnis ist bereits vorbestimmt."
+    Text = "Die Zeit brüllt, die Zeit tobt, die Zeit jagt jenen, der zum dritten Mal zur Beute wurde. Versuche nicht zu fliehen – das Ergebnis ist bereits vorbestimmt."
   },
   CollectionHall_89373_LockTip = {
-    Text = "Freigeschaltet nach Abschluss der Ermittlungsoperation 4-12 · hart"
+    Text = "Vergessenes Kapitel, Kapitel 4 „In der Stille“: Schwierig abgeschlossen"
   },
   CollectionHall_89373_Title = {
-    Text = "Monster von Ursache und Wirkung"
+    Text = "Kausalitätsmonster"
   },
   CollectionHall_89374_Desc = {
-    Text = "Das Urteil wird nicht aufhören; das Urteil muss vollstreckt werden.\nMonster werden aus dem Spiegel geboren, mit ihrem eigenen Fleisch und Blut als Docht und verbreiten das Feuer der Reinigung in der ganzen Welt."
+    Text = "Das Urteil wird nicht aufhören, das Urteil muss vollstreckt werden.\nMonster entstehen aus dem Spiegel, opfern ihr eigenes Fleisch und Blut als Docht und verbreiten das Feuer der Reinigung in der ganzen Welt."
   },
   CollectionHall_89374_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Farbe des Blutes\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Farbe des Blutes\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_89374_Title = {
     Text = "Fleischlicht"
   },
   CollectionHall_89375_Desc = {
-    Text = "Wenn Positionen und Willen kollidieren, glauben Menschen oft nur an ihre eigenen Prinzipien.\nFür die meisten Menschen ist das, woran sie glauben, die einzige Gerechtigkeit."
+    Text = "Wenn Positionen und Willen aufeinanderprallen, glauben Menschen oft nur an ihre eigenen Prinzipien. \nFür die meisten Menschen ist das, an was sie glauben, die einzige Gerechtigkeit."
   },
   CollectionHall_89375_LockTip = {
-    Text = "Unlock Ermittlung Operation 4-16"
+    Text = "Schließe Level 4-16 ab"
   },
   CollectionHall_89375_Title = {
-    Text = "Gegnerische Gerechtigkeit"
+    Text = "Gegensätzliche Gerechtigkeit"
   },
   CollectionHall_89376_Desc = {
-    Text = "Das Treffen kam zu früh, die Wahrheit kam zu spät, die zerbrochene Seele, die von der harten Realität zerrissen wurde, heilt allmählich in ihren kleinen Händen. \nDie beiden, die durch Wind und Schnee einander verfolgen, umarmen sich schließlich und weinen in der Kerbe, die die Zeit überwindet."
+    Text = "Die Begegnung kam zu früh, die Wahrheit zu spät. Die von der grausamen Realität zerrissene Seele heilt langsam in den zarten Händen. \n Die beiden, die sich durch Sturm und Schnee verfolgt hatten, umarmten sich schließlich unter Tränen in der engen Lücke jenseits der Zeit."
   },
   CollectionHall_89376_LockTip = {
-    Text = "Unlock Ermittlung Operation 4-16"
+    Text = "Schließe Level 4-16 ab"
   },
   CollectionHall_89376_Title = {
-    Text = "Eine unerwartete Wiedervereinigung"
+    Text = "Unerwartetes Wiedersehen"
   },
   CollectionHall_89377_Desc = {
-    Text = "Als Dame muss man immer Eleganz bewahren! \nNatürlich meine ich, dass alles, was eine Dame tut, elegant ist!"
+    Text = "Als Dame muss man natürlich stets elegant bleiben!\nNatürlich meine ich damit, dass alles, was eine Dame tut, elegant ist!"
   },
   CollectionHall_89377_LockTip = {
-    Text = "Unlock Ermittlung Operation 5-15"
+    Text = "Schließe Level 5-15 ab"
   },
   CollectionHall_89377_Title = {
     Text = "Tiefseedame"
   },
   CollectionHall_89378_Desc = {
-    Text = "Der warme Herd heißt jeden Gast willkommen. Aber sei vorsichtig, die Nacht hat wilde Hunde; geh nicht nach draußen."
+    Text = "Ein warmes Feuer im Kamin begrüßt jeden Gast. Doch Vorsicht, nachts sind böse Hunde unterwegs – bleiben Sie daher lieber drinnen."
   },
   CollectionHall_89378_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89378_Title = {
     Text = "Schneestadt-Nacht"
   },
   CollectionHall_89379_Desc = {
-    Text = "Hinter dieser Tür, die sogar die Zeit einsperren kann, liegt die letzte Wahl einer Mutter, um ihre geliebte Tochter zu beschützen. \n\"Ich liebe dich, Lily.\""
+    Text = "Hinter dieser Tür, die sogar die Zeit gefangen hält, steht eine Mutter, die ihre geliebte Tochter beschützen will, und ihre letzte Entscheidung. \n „Ich liebe dich, Lily.“"
   },
   CollectionHall_89379_LockTip = {
-    Text = "Freigeschaltet nach Abschluss der Ermittlungsoperation 4-12 · hart"
+    Text = "Vergessenes Kapitel, Kapitel 4 „In der Stille“: Schwierig abgeschlossen"
   },
   CollectionHall_89379_Title = {
-    Text = "Ewiges Gefängnis"
+    Text = "Ewiger Käfig"
   },
   CollectionHall_89380_Desc = {
     Text = "Jagd, Flucht, erstarrte mütterliche Liebe, eine Umarmung, die Leben und Tod überdauert."
   },
   CollectionHall_89380_LockTip = {
-    Text = "Unlock Ermittlung Operation 4-16"
+    Text = "Schließe Level 4-16 ab"
   },
   CollectionHall_89380_Title = {
     Text = "Verzerrte Irrenanstalt"
   },
   CollectionHall_89381_Desc = {
-    Text = "Allmächtiger Herr, gewähre mir bitte die Bestrafung, die ich verdiene."
+    Text = "Allmächtiger Herr, bitte verhänge die Strafe über mich, die ich verdient habe."
   },
   CollectionHall_89381_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Farbe des Blutes\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Farbe des Blutes\""
   },
   CollectionHall_89381_Title = {
     Text = "Blinder Heiliger"
   },
   CollectionHall_89382_Desc = {
-    Text = "Zu dieser Zeit blätterte die Mutter die Seiten um und erzählte ihrem Kind Märchen.\nDie nachmittägliche Wärme floss durch diesen engen Raum über die Zeit hinweg."
+    Text = "Damals blätterte die Mutter die Seiten um und erzählte dem Kind ein Märchen. \n Die Wärme des Nachmittags durchquerte die Zeit und floss sanft durch diesen engen Moment."
   },
   CollectionHall_89382_LockTip = {
-    Text = "Unlock Ermittlung Operation 4-16"
+    Text = "Schließe Level 4-16 ab"
   },
   CollectionHall_89382_Title = {
     Text = "Nachmittagsmärchen"
   },
   CollectionHall_89383_Desc = {
-    Text = "Wie kann ich mich selbst täuschen und fantisieren, dass das Leben immer noch weitergeht, mitten in den erloschenen Glutstücken? \nSie schläft in einem dunklen Kokon und einem viskosen Rot, schaut in einem Traum zum fernen sternenübersäten Himmel.\n„Das ist zu kalt, aber wo ist die Wärme, die ich einmal hatte?“"
+    Text = "Wie kann man sich selbst belügen, um in der erloschenen Glut zu erträumen, dass das Leben weitergeht?\nSie schlummert in der schwarzen Puppe und dem zähen Rot, blickt im Traum zu den fernen Sternen empor.\n„Es ist zu kalt, aber wo ist meine einstige Wärme geblieben?“"
   },
   CollectionHall_89383_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 2-18"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   CollectionHall_89383_Title = {
     Text = "Wahnsinn der Asche"
   },
   CollectionHall_89384_Desc = {
-    Text = [[
-Sing loudly, sing loudly!
-Lass die geschmolzene Mechanik im gesamten Universum erklingen, die das Ende namens Ewige Dunkelheit lobt!]]
+    Text = "Sing, sing! \n Lass die Schmelzmaschinen-Sonate den Kosmos erfüllen und das Ende, die ewige Dunkelheit, preisen!"
   },
   CollectionHall_89384_LockTip = {
-    Text = "Schwierige Untersuchungsmission abgeschlossen – Sternenkapitel 1-10 freigeschaltet"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 1 „Wiederkehr in die Nebelstadt“ im Schwierigkeitsgrad „Schwierig“"
   },
   CollectionHall_89384_Title = {
     Text = "Schmelzen·Endes Hymne"
   },
   CollectionHall_89385_Desc = {
-    Text = "Blut und Fleisch fliegen, scharfe Klingen tanzen wild, Monster singen laut in unverständlichen Worten. Der einzige Gedanke, der im wütenden Gehirn bleibt, ist—fang sie, um jeden Preis, fang sie."
+    Text = "Fleisch wirbelt durch die Luft, Klingen tanzen wild, das Monster singt in unverständlicher Sprache laut vor sich hin. In dem tobenden Gehirn bleibt nur ein einziger Gedanke – packe sie, um jeden Preis, packe sie."
   },
   CollectionHall_89385_LockTip = {
-    Text = "Abgeschlossen „Ermittlungsoperation“ · hart 3-10 zur Freischaltung"
+    Text = "Vergessenes Kapitel, Kapitel 3 „Vorsicht vor bösen Hunden“: Schwierig abgeschlossen"
   },
   CollectionHall_89385_Title = {
     Text = "Wahnsinnige Besessenheit"
   },
   CollectionHall_89386_Desc = {
-    Text = "Sieh, der blutrote Mond ist aufgegangen, und alle Sünder werden gereinigt."
+    Text = "Schau, der scharlachrote Mond ist bereits aufgestiegen, alle Sünder werden gereinigt."
   },
   CollectionHall_89386_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Farbe des Blutes\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Farbe des Blutes\""
   },
   CollectionHall_89386_Title = {Text = "Blutmond"},
   CollectionHall_89387_Desc = {
-    Text = "Barmherziger Vater, ich werde mein Knochenfleisch verbrennen, meine Seele einäschern, um als Feuerholz für die \"blasse Flamme\" zu dienen.\nBitte lege all das Leiden auf mich, damit diese verlorenen Kinder ihren Weg weitergehen können."
+    Text = "Gnädiger Vater, ich werde mein Knochenmark verbrennen und meine Seele vernichten, um sie als Brennstoff für das „weiße Feuer\" zu opfern. \nMöge all das Leid auf mich kommen, damit jene irrenden Kinder ihren Weg fortsetzen können."
   },
   CollectionHall_89387_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Farbe des Blutes\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Farbe des Blutes\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_89387_Title = {
     Text = "Gnadenwunsch"
   },
   CollectionHall_89388_Desc = {
-    Text = "Die Laterne wird allen Bösen vertreiben.\nDu musst aufrichtig Buße tun, jeden Tropfen Blut vergießen, um die Sünden zu reinigen und in den Himmel aufzusteigen."
+    Text = "Die Laterne wird alle Sünden vertreiben. \nDu musst inbrünstig bereuen und dein Blut vergießen, erst dann können die Sünden aus dir fließen und du wirst in den Himmel aufsteigen."
   },
   CollectionHall_89388_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Farbe des Blutes\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Farbe des Blutes\""
   },
   CollectionHall_89388_Title = {
     Text = "Möge die Lampe ewig leuchten"
   },
   CollectionHall_89389_Desc = {
     Text = [[
-Du hast mir versprochen, ihr habt mir allen versprochen. 
-Wenn ich Lemuria nicht retten kann, dann lasst uns zusammen gehen und mit ihr begraben werden!]]
+Sie haben es mir versprochen, ihr habt es mir versprochen. 
+Wenn ich Lemuria nicht retten kann, dann lasst uns gemeinsam mit ihm untergehen!]]
   },
   CollectionHall_89389_LockTip = {
-    Text = "Freigeschaltet nach Abschluss der Ermittlungsoperation · hart 5-10"
+    Text = "Vergessenes Kapitel, Kapitel 5 „Sturm Auge“: Schwierig abgeschlossen"
   },
   CollectionHall_89389_Title = {
     Text = "Urteil des Wahns"
   },
   CollectionHall_89390_Desc = {
-    Text = "Ein wahrer Ritter sollte, wenn er den Sieg nicht bringen kann, vor dem Beschützer sterben."
+    Text = "Ein wahrer Ritter sollte, wenn er keinen Sieg erringen kann, vor den Menschen, die er beschützt, im Kampf fallen."
   },
   CollectionHall_89390_LockTip = {
-    Text = "Vollständig \"Wunsch des Ritters\" in harter Schwierigkeit in Der Wanderer"
+    Text = "Abgeschlossen das Wandern „Wunsch des Ritters\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_89390_Title = {
     Text = "Unbezahlte Rückenansicht"
   },
   CollectionHall_89391_Desc = {
-    Text = "Die kollabierenden Noten tanzen und die zerfliessende Realität brüllt.\nNicht einmal die Tentakel des Traums erreichen diesen Ort."
+    Text = "Die zerstörten Noten tanzen, die zusammenbrechende Realität tobt. \nNicht einmal die Tentakel der Träume erreichen diesen Ort."
   },
   CollectionHall_89391_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 1-14"
+    Text = "Schließe Sternekapitel 1-14 ab"
   },
   CollectionHall_89391_Title = {
     Text = "Zusammenbruch-Variation"
   },
   CollectionHall_89392_Desc = {
-    Text = "Die Dame des Abgrunds ist entschlossen, ihren Willen durchzusetzen und die unerreichbare Freiheit zu verfolgen."
+    Text = "Die Tiefseedame entschloss sich, ihren eigenen Willen durchzusetzen und der fernen, unerreichbaren Freiheit entgegenzugehen."
   },
   CollectionHall_89392_LockTip = {
-    Text = "Freigeschaltet nach Abschluss der Ermittlungsoperation · hart 5-10"
+    Text = "Vergessenes Kapitel, Kapitel 5 „Sturm Auge“: Schwierig abgeschlossen"
   },
   CollectionHall_89392_Title = {
     Text = "Untersee der Entschlossenheit"
   },
   CollectionHall_89393_Desc = {
-    Text = "Ich werde dich zurückbringen, zurück um den „Meister“ zu treffen, nur so..."
+    Text = "Ich werde dich zurückbringen, zu deinem Herrn, nur so..."
   },
   CollectionHall_89393_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89393_Title = {
     Text = "Blut und Fleisch vereint"
   },
   CollectionHall_89394_Desc = {
-    Text = "Wogegen du kämpfst, sind unzählige verwandte Seelen. Sie widerstehen dir, sie laden dich ein, lass dein sinnloses Selbst los und lass dein unwissendes Gehirn dem niemals einsamen Kollektiv beitreten."
+    Text = "Du kämpfst gegen unzählige Seelen, die ein Herz und eine Seele sind. Sie lehnen dich ab, sie laden dich ein: Lass deinen sinnlosen Stolz fallen und tritt mit deinem ignoranten Verstand dem niemals einsamen Kollektiv bei."
   },
   CollectionHall_89394_LockTip = {
-    Text = "Abschluss der Ermittlungsaktion · Schwierig: Sternenkapitel 2-12 wird freigeschaltet"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 2 „Metamorphose“ im Schwierigkeitsgrad „Schwierig“"
   },
   CollectionHall_89394_Title = {
     Text = "Schwarmwille"
@@ -7294,52 +7633,54 @@ Wenn ich Lemuria nicht retten kann, dann lasst uns zusammen gehen und mit ihr be
     Text = "Kind, würdest du mir einen Gefallen tun?"
   },
   CollectionHall_89395_LockTip = {
-    Text = "Schließen Sie den speziellen Bericht \"Farbe des Blutes\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Farbe des Blutes\""
   },
   CollectionHall_89395_Title = {
     Text = "Uneigennützige Güte"
   },
   CollectionHall_89396_Desc = {
-    Text = "Halte meine Hand und nimm jene ewig lebendige Blume aus der Erinnerung.\nSchau nicht zurück, denn wir werden sicher zu dieser strahlenden silbernen Tür gelangen."
+    Text = "Fass meine Hand, nimm die Blume aus dem Speicher, die niemals verblassen wird. \nGeh vorwärts, ohne zurückzublicken, denn wir werden sicher am Ende ankommen – vor dem glänzenden silbernen Tor."
   },
   CollectionHall_89396_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 2-18"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   CollectionHall_89396_Title = {
     Text = "Wohin mein Herz mich führt"
   },
   CollectionHall_89397_Desc = {
-    Text = "Was hier produziert wird, sind keine gewöhnlichen Industriewaren."
+    Text = "Hier werden keine gewöhnlichen Industrieprodukte hergestellt."
   },
   CollectionHall_89397_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 1-14"
+    Text = "Schließe Sternekapitel 1-14 ab"
   },
   CollectionHall_89397_Title = {
     Text = "Gehirnmark-Produktion"
   },
   CollectionHall_89398_Desc = {
-    Text = "Die schwarze Apokalypse am fernen Himmel ähnelt einem Loch im Himmel.\nDas ist ein Totem aus den unerforschten Ländereien."
+    Text = [[
+Die schwarze Apokalypse am fernen Himmel gleicht einem Loch in der Himmelskuppel. 
+ Es ist ein Totem aus einem unerschlossenen Land.]]
   },
   CollectionHall_89398_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 1-14"
+    Text = "Schließe Sternekapitel 1-14 ab"
   },
   CollectionHall_89398_Title = {
     Text = "Schwarze Sonne-Totem"
   },
   CollectionHall_89399_Desc = {
-    Text = "Grauer Nebel umhüllt die schwarze Sonne, Staub füllt Mund und Nase.\nAtme nicht durch den Mund—Hoffnung wurde davor begraben."
+    Text = "Ein grauer Nebel umhüllt die schwarze Sonne, Staub füllt Mund und Nase. \n Atme nicht durch den Mund – die Hoffnung wurde bereits begraben."
   },
   CollectionHall_89399_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 1-14"
+    Text = "Schließe Sternekapitel 1-14 ab"
   },
   CollectionHall_89399_Title = {
     Text = "Erstickender Staub"
   },
   CollectionHall_89400_Desc = {
-    Text = "Öffne deine Schädelhöhle und resonniere mit den unzähligen Schädeln.\nDie Antwort könnte verborgen sein."
+    Text = "Öffne deinen Schädel und lass dich mit den zehntausend Gehirnbehältern resonieren. \nDie Antwort könnte dort verborgen sein."
   },
   CollectionHall_89400_LockTip = {
-    Text = "Die Erkundungsmission · Schwierig: Sternenkapitel 1-10 entsperren"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 1 „Wiederkehr in die Nebelstadt“ im Schwierigkeitsgrad „Schwierig“"
   },
   CollectionHall_89400_Title = {
     Text = "Schädelhöhle Resonanz"
@@ -7348,59 +7689,61 @@ Wenn ich Lemuria nicht retten kann, dann lasst uns zusammen gehen und mit ihr be
     Text = "Winter, Hexe, Kinder, ein Schnee, der niemals endet."
   },
   CollectionHall_89401_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89401_Title = {
     Text = "Schneestadt der verschlingenden Schatten"
   },
   CollectionHall_89402_Desc = {
-    Text = "Seltsame Flüstern hallen in der Luft wider, während schwarzer Schleim die Opfer verschlingt und auf die Rückkehr des Gottes aus alten Zeiten wartet."
+    Text = "Unheimliche Flüsterworte hallen durch die Luft, schwarze Flüssigkeit verschlingt das Opfer, und das uralte Wesen erwartet die Rückkehr der Götter."
   },
   CollectionHall_89402_LockTip = {
-    Text = "Unlock Ermittlung Operation 4-16"
+    Text = "Schließe Level 4-16 ab"
   },
-  CollectionHall_89402_Title = {Text = "Polaraltar"},
+  CollectionHall_89402_Title = {
+    Text = "Polarer Altar"
+  },
   CollectionHall_89403_Desc = {
-    Text = "Das Licht vertrieb die Dunkelheit und schien gleichmäßig auf jedes Kind.\nEs war blass und schwach, doch unglaublich warm, gefüllt mit Macht.\nMöge dieses schwache Licht dein Leiden tilgen und dein Herz beruhigen, mein Kind."
+    Text = "Das Licht vertrieb die Dunkelheit und leuchtete jedem Kind gleichermaßen. \nEs war blass, schwach, doch unendlich warm und voller Kraft. \nMöge dieses schwache Licht deine Leiden nehmen und deinen Geist beruhigen, mein Kind."
   },
   CollectionHall_89403_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Farbe des Blutes\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Farbe des Blutes\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_89403_Title = {
     Text = "Weiße Flamme der Erlösung"
   },
   CollectionHall_89404_Desc = {
-    Text = "Der Zug hielt plötzlich an, und die Zwillinge kamen dem Geruch des Blutlinien nach."
+    Text = "Der Zug hielt abrupt an, die Zwillinge folgten der Spur des Blutes."
   },
   CollectionHall_89404_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89404_Title = {
     Text = "plötzliches Bremsen"
   },
   CollectionHall_89405_Desc = {
-    Text = "O König, ich habe der Prophezeiung gefolgt und zehntausend Jahre gewartet, doch warum ist die Zukunft immer noch so fern?\nIch sollte weiter beten, aber vergib mir, ich kann nicht länger warten."
+    Text = "König, ich habe der Prophezeiung folgend bereits tausend Jahre gewartet, doch warum ist die Zukunft immer noch so unerreichbar weit entfernt?\nEigentlich sollte ich weiter beten, aber verzeih mir, ich kann nicht länger warten."
   },
   CollectionHall_89405_LockTip = {
-    Text = "Unlock Ermittlung Operation 5-15"
+    Text = "Schließe Level 5-15 ab"
   },
   CollectionHall_89405_Title = {
     Text = "Milliarden Gebete"
   },
   CollectionHall_89406_Desc = {
-    Text = "Der niederträchtige Dieb stahl die Macht des Königs und versuchte, das große Ritual zu behindern.\nDer respektlose Betrüger muss mit dem Tod bezahlen!"
+    Text = "Der niedrige Dieb hat die Kraft des Königs gestohlen und versucht, das große Ritual zu behindern. \nEhrloses Fälschungswesen, du musst mit dem Tod dafür büßen!"
   },
   CollectionHall_89406_LockTip = {
-    Text = "Freigeschaltet nach Abschluss der Ermittlungsoperation · hart 5-10"
+    Text = "Vergessenes Kapitel, Kapitel 5 „Sturm Auge“: Schwierig abgeschlossen"
   },
   CollectionHall_89406_Title = {
     Text = "Blasphemischer Schwur"
   },
   CollectionHall_89407_Desc = {
-    Text = "In diesem dichten Nebel, wo die Sonne nicht sichtbar ist, werde ich allein in das Unbekannte vor mir schreiten. \nIch werde Staub, Blut und Feuer aus diesem Nebel sammeln und die einsamen, verwirrten und traurigen Tränen beruhigen. \nIch werde mich nicht mehr fürchten, denn die ewige Sonne hängt längst hoch in meinem Herzen."
+    Text = "In dem dichten Nebel, der das Licht verdeckt, werde ich allein den unbekannten Pfad betreten. \nIch ziehe Staub, Blut und Flamme aus dem Nebel und besänftige die einsamen, ratlosen und traurigen Tränen. \nIch werde keine Angst mehr haben, denn die ewige Sonne schwebt bereits hoch über meinem Herzen."
   },
   CollectionHall_89407_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 2-18"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   CollectionHall_89407_Title = {
     Text = "Ich werde dorthin gehen"
@@ -7409,7 +7752,7 @@ Wenn ich Lemuria nicht retten kann, dann lasst uns zusammen gehen und mit ihr be
     Text = "Alle Kinder haben gehört: Schaut nicht mit bloßem Auge direkt in die Sonne.\nSelbst jetzt, da Er bereits gefallen ist."
   },
   CollectionHall_89408_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 1-14"
+    Text = "Schließe Sternekapitel 1-14 ab"
   },
   CollectionHall_89408_Title = {
     Text = "Wiedererweckung des Schwarzen Tages"
@@ -7418,104 +7761,106 @@ Wenn ich Lemuria nicht retten kann, dann lasst uns zusammen gehen und mit ihr be
     Text = "Willkommen in der privaten Neurologischen Klinik von Dr. Clementine. Folgen Sie den Anweisungen des Arztes, um all Ihre seelischen Schmerzen freizulassen und zur endgültigen Heilung zu gelangen."
   },
   CollectionHall_89409_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 2-18"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   CollectionHall_89409_Title = {
     Text = "Hypnotisches Insektoidennest-Traum"
   },
   CollectionHall_89410_Desc = {
-    Text = "Der vergangene Ruhm ist bereits vergangen und hinterlässt nur Ruinen in der Erinnerung."
+    Text = "Die einstige Pracht ist vorbei, nur noch Trümmer bleiben in Erinnerung."
   },
   CollectionHall_89410_LockTip = {
-    Text = "Vollständig \"Blasse Nachkommen\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\""
   },
   CollectionHall_89410_Title = {
     Text = "Vergangenes Licht"
   },
   CollectionHall_89411_Desc = {
-    Text = "Du sankst in den Abgrund, und aus deiner Tasche flog ihre letzte Nachricht. So erhaschtest du im endlosen Dunkel einen Moment des Lichts."
+    Text = "Du versinkst im Abgrund, und aus deiner Tasche fliegt ihre letzte Nachricht. So siehst du in der endlosen Dunkelheit einen Augenblick lang das Licht."
   },
   CollectionHall_89411_LockTip = {
-    Text = "Die Erkundungsmission „Schwierig“ ist abgeschlossen – Sternenkapitel 2-12 wird freigeschaltet"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 2 „Metamorphose“ im Schwierigkeitsgrad „Schwierig“"
   },
   CollectionHall_89411_Title = {
     Text = "Puppenbrechen"
   },
   CollectionHall_89412_Desc = {
-    Text = "Was einst vor dir war, ist nun hinter dir. \nDu hast immer geglaubt, dass du, nachdem du mit aller Kraft gerannt bist, am Ende dieser Zeit und des Raumes sicherlich diese vertrauten, warmen Hände treffen wirst."
+    Text = [[
+Was einst vor dir war, ist nun hinter dir. 
+Du glaubst immer, dass dich am Ende der Zeit, nachdem du mit aller Kraft gerannt bist, ganz bestimmt die vertraute, warme Hand erwartet.]]
   },
   CollectionHall_89412_LockTip = {
-    Text = "Die Erkundungsmission (Schwierig) ist abgeschlossen – Sternenkapitel 2-12 wurde freigeschaltet"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 2 „Metamorphose“ im Schwierigkeitsgrad „Schwierig“"
   },
   CollectionHall_89412_Title = {
     Text = "Unveränderliche Entscheidung"
   },
   CollectionHall_89413_Desc = {
-    Text = "Obwohl der Angriff auf die U-Bahn unglücklich ist, ist er genau richtig als Nachshow, um die Neugier des Mädchens zu befriedigen."
+    Text = "Ein Angriff in der U-Bahn ist zwar bedauerlich, aber als zusätzliche Attraktion, um die Neugier des Mädchens zu befriedigen, ist es dennoch genau richtig."
   },
   CollectionHall_89413_LockTip = {
-    Text = "Unlock Ermittlung Operation 3-14"
+    Text = "Schließe Level 3-14 ab"
   },
   CollectionHall_89413_Title = {
     Text = "Abenteuer im Tunnel"
   },
   CollectionHall_89414_Desc = {
-    Text = "Helden und die Prinzessin rennen unter dem Nachthimmel, der Kies unter ihren Füßen erzählt die Freude des Lebens. Dieses Herz, tausend Jahre versiegelt, beginnt langsam zu schlagen mit dem Durchgang eines Sterns."
+    Text = "Der Held und die Prinzessin rennen unter dem nächtlichen Himmel, die Kiesel unter ihren Füßen erzählen von der Freude des Lebens. Auch das seit tausend Jahren verschlossene Herz beginnt langsam zu schlagen, als der Meteor vorbeizieht."
   },
   CollectionHall_89414_LockTip = {
-    Text = "Vollständig \"Blasse Nachkommenschaft\" im harten Schwierigkeitsgrad im Wandernden"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\": Hard"
   },
   CollectionHall_89414_Title = {
     Text = "Zwei Meteore"
   },
   CollectionHall_89415_Desc = {
-    Text = "Keine Worte nötig, wenn du hierher kommst, wirst du die aufrichtigste Hilfe erhalten. \nDie lächelnde Führerin hat dir ihre Hand gereicht; sie wird dich in die Tiefen des Waldes deiner Seele führen, den du noch nie klar gesehen hast."
+    Text = "Keine Worte sind nötig – sobald du hier ankommst, wirst du die aufrichtigste Hilfe erhalten. \n Die lächelnde Wegweiserin hat dir bereits ihre Hand entgegengestreckt; sie wird dich in die tiefsten Wälder deines eigenen Herzens führen, in Bereiche, die du selbst noch nie klar erkannt hast."
   },
   CollectionHall_89415_LockTip = {
-    Text = "Unlock Ermittlung Operation Stern Kapitel 2-18"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   CollectionHall_89415_Title = {Text = "Seelenwald"},
   CollectionHall_89416_Desc = {
     Text = "Als der erste Morgenstrahl des Tals das Labyrinth durchdrang, erwachte die tausendfüßige, tausend Jahre lang schlafende Prinzessin zu ihrem letzten Gläubigen."
   },
   CollectionHall_89416_LockTip = {
-    Text = "Vollständig \"Blasse Nachkommen\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\""
   },
   CollectionHall_89416_Title = {
     Text = "Cambrian-Morgenröte"
   },
   CollectionHall_89417_Desc = {
-    Text = "Der Gedankengang eines Genies ist immer etwas gewunden, komplex und anders, aber genau das macht sie doch so reizend, oder?"
+    Text = "Die Denkwege eines Genies sind immer ein wenig gewunden, gekrümmt und anders – aber genau das ist ihre niedliche Seite, oder etwa nicht?"
   },
   CollectionHall_89417_LockTip = {
-    Text = "Vollständig \"Verdrehter Kern\" im Wandern"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Verzerrter Kern“"
   },
   CollectionHall_89417_Title = {
     Text = "Geniale Sorgen"
   },
   CollectionHall_89418_Desc = {
-    Text = "Komm spiel ein Spiel mit mir, mach dir keine Sorgen, es ist nicht so gefährlich, nur um die Langeweile zu vertreiben."
+    Text = "Komm, spiel mit mir ein Spiel. Mach dir keine Sorgen, es ist nicht so gefährlich – ich will nur die Zeit vertreiben, die so langweilig ist."
   },
   CollectionHall_89418_LockTip = {
-    Text = "Vollständig \"Blasse Nachkommen\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\""
   },
   CollectionHall_89418_Title = {
     Text = "Rätselspiel"
   },
   CollectionHall_89419_Desc = {
-    Text = "Die phantasmagorische Flut, gewoben zu einem Vorhang unter dem himmlischen Zug, wird von den unheimlichen Wesen, die auf den Wellen wandeln, getreten."
+    Text = "Phantasma-Gezeiten weben unter dem Einfluss der Himmelskörper zu einem Vorhang, und die tückischen Kreaturen des Meeres treten auf den Wellen heran."
   },
   CollectionHall_89419_LockTip = {
-    Text = "Unlock Ermittlung Operation 5-15"
+    Text = "Schließe Level 5-15 ab"
   },
   CollectionHall_89419_Title = {
     Text = "Phantasma-Gezeiten"
   },
   CollectionHall_89420_Desc = {
-    Text = "Der König ist erhaben, die Autorität des Königs ist grenzenlos, der König sitzt hochmütig in Pracht, einsam auf sein Reich herabblickend."
+    Text = "Der König ist der Höchste, seine Macht ist unermesslich, er thront fern im Licht und blickt einsam auf sein Reich hinab."
   },
   CollectionHall_89420_LockTip = {
-    Text = "Unlock Ermittlung Operation 5-15"
+    Text = "Schließe Level 5-15 ab"
   },
   CollectionHall_89420_Title = {
     Text = "Schläfer, der im Abgrund ruht"
@@ -7528,19 +7873,19 @@ Wenn ich Lemuria nicht retten kann, dann lasst uns zusammen gehen und mit ihr be
   },
   CollectionHall_89706_Title = {Text = "Corposant"},
   CollectionHall_89968_Desc = {
-    Text = "Schlachten, Hass, Wahnsinn und Schmerz; das Schlachtfeld mangelt nie daran. Wenn du dein Leben am Poker-Tisch des Monsters setzt, solltest du darüber nachdenken, welchen roten Wirbel es verursachen wird."
+    Text = "Mord, Hass, Wahnsinn und Schmerz – all das fehlt auf dem Schlachtfeld niemals. Wenn du dein Leben an den Spieltisch des Monsters setzt, solltest du bereits ahnen, welcher blutige Strudel entstehen wird."
   },
   CollectionHall_89968_LockTip = {
-    Text = "Schließe \"Blut und Sand\" in Der Wandering ab"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Blut und Sand“"
   },
   CollectionHall_89968_Title = {
     Text = "Scharlachroter Mahlstrom"
   },
   CollectionHall_89969_Desc = {
-    Text = "Laut Legende wird der Navigator nach dem Tod in einen blau-weißen Blitz über dem Mast verwandelt, um die Reise des Schiffs weiterhin zu leiten.\nAls sie ihr Leben ganz oben am Mast entflammte, sah sie da den Weg der Hoffnung zurückkehren?"
+    Text = "Laut der Legende verwandelt sich ein Navigator nach seinem Tod auf dem Mast in einen blau-weißen Lichtschimmer, der weiterhin die Schiffe führt. \nAls sie ihr Leben an der höchsten Stelle des Mastes entfachte, sah sie da den Pfad der hoffnungsvollen Rückkehr?"
   },
   CollectionHall_89969_LockTip = {
-    Text = "Schließe das Bewusstseinswandern \"Die letzte Navigation\" ab"
+    Text = "Abgeschlossen: Bewusstseinsdrift „Letzte Steuerung“"
   },
   CollectionHall_89969_Title = {
     Text = "Feuer des heiligen Elmo"
@@ -7549,64 +7894,61 @@ Wenn ich Lemuria nicht retten kann, dann lasst uns zusammen gehen und mit ihr be
     Text = "Sie wurde mit einem Schicksal geboren, das voller Hass, Gewalt und endloser Kämpfe ist. \nWenn sie alle sanften, warmen Illusionen aufgibt und sich entscheidet, Messer und Gewehr zu ergreifen, ertönt bereits der Triumphgesang des Schicksals für sie. \nSie war dazu bestimmt, eine Kriegerin zu werden, die ihren Hass mit dem Blut ihrer Feinde abwäscht, und danach ein Leben zu führen, das vielleicht nicht ehrenvoll ist, aber mutig und ohne Reue."
   },
   CollectionHall_89970_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Rückkehrer von Elworth\""
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Rückkehr des Elworth\""
   },
   CollectionHall_89970_Title = {
     Text = "Blut für Blut"
   },
   CollectionHall_89971_Desc = {
-    Text = "Unter der blutroten untergehenden Sonne liegt gelber Sand, durchtränkt mit Blut.\nDer stärkste Krieger steht auf dem Schlachtfeld, bereit in die Nacht zu sinken, und denkt an die goldenen Flammen und den Ruhm vergangener Tage zurück.\nZahlreiche schreiende Geier steigen auf und blockieren die letzten Sonnenstrahlen. In der großen östlichen Expedition ist die Wüste mit Untoten gefüllt, die ihn bei der Bestattung begleiten."
+    Text = "Unter der blutroten Abendsonne liegt der Wüstensand, durchtränkt von Blut. \n Der mächtigste Krieger steht auf dem Schlachtfeld, das bald in die Dunkelheit versinken wird, und erinnert sich an die goldenen Flammen und den Ruhm vergangener Tage. \n Unzählige kreischende Geier erheben sich in die Luft und verdecken das letzte Sonnenlicht. Unter der großen Ostexpedition sind die Wüsten voller Geister, die ihn gemeinsam begleiten."
   },
   CollectionHall_89971_LockTip = {
-    Text = "Vollständig \"Blut und Sand\" im harten Schwierigkeitsgrad im Wandernden"
+    Text = "Abschluss des Wanderns „Blut und Sand\" auf hartem Schwierigkeitsgrad"
   },
   CollectionHall_89971_Title = {
     Text = "Blutgetränktes Morgengrauen"
   },
   CollectionHall_89972_Desc = {
-    Text = "Wenn diese Welt in Dunkelheit gefallen ist, dann werde ich die letzte Fackel sein.\nWenn es in der Menge keine Gerechtigkeit mehr gibt, dann werde ich für die Schwächsten sprechen."
+    Text = "Wenn diese Welt bereits in Dunkelheit versunken ist, dann werde ich die letzte Fackel sein. \nWenn es unter den Menschen keine Gerechtigkeit mehr gibt, dann werde ich für die Schwächsten sprechen."
   },
   CollectionHall_89972_LockTip = {
-    Text = "Schließe das Bewusstseinswandern \"Die letzte Navigation\" ab"
+    Text = "Abgeschlossen: Bewusstseinsdrift „Letzte Steuerung“"
   },
   CollectionHall_89972_Title = {
     Text = "Fackel der endlosen Nacht"
   },
   CollectionHall_89973_Desc = {
-    Text = "Das war ihr bestimmter Kampf, das Schlachtfeld, das sie erreichen muss.\nSie hat allen Schwächen, Zweifeln und Ängsten abgeschworen, um die Vergangenheit zu umarmen.\nSie hat keine Reue, denn sie hat die wahre Bedeutung des Kämpfens in diesem Leben verstanden.\nSie ist nicht allein; die Klinge in ihrer Hand spiegelt das wütende Antlitz eines anderen Selbst wider."
+    Text = "Das ist der Kampf, den sie führen muss, das Schlachtfeld, auf das sie sich begeben muss. \nSie wirft alle Schwäche, alle Zögerlichkeit und Furcht der Vergangenheit hinter sich. \nSie bereut nichts, denn sie hat den wahren Sinn ihres Kampfes in diesem Leben erkannt. \nSie ist nicht allein – das Schwert in ihrer Hand spiegelt das wilde Antlitz einer anderen Version ihrer selbst wider."
   },
   CollectionHall_89973_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Rückkehrer von Elworth\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Rückkehr des Elworth\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_89973_Title = {
     Text = "Berge nachfragen"
   },
   CollectionHall_89974_Desc = {
-    Text = "Hey ho, hey ho, hebt den Anker, hisst die Segel, löst das letzte Seil.\nUnser Navigator hat den Mast erklommen und die bunte Flagge weht hoch.\nSetzt die Segel, setzt die Segel, in die Richtung, die sie weist, werden wir setzen die Segel!"
+    Text = "Hejo, hejo, hebt den Schiffanker, setzt die Segel und löst das letzte Tau. \nUnsere Navigatorin ist bereits auf den Mast geklettert, die auffälligen Flaggen wehen bereits hoch oben. \nLebt los, lebt los, in die Richtung, die sie uns weist, brechen wir endlich auf!"
   },
   CollectionHall_89974_LockTip = {
-    Text = "Schließe das Bewusstseinswandern \"Die letzte Navigation\" ab"
+    Text = "Abgeschlossen: Bewusstseinsdrift „Letzte Steuerung“"
   },
   CollectionHall_89974_Title = {
-    Text = "Tagebuch des Navigators"
+    Text = "Führer-Notizen"
   },
   CollectionHall_89975_Desc = {
-    Text = [[
-Jedes Mal, wenn sie in See sticht, ist sie mit dem neuesten Willen vorbereitet.
-Das Lied, das von Generation zu Generation weitergegeben wird, wirkt wie ein Wiegenlied in einem Traum, das sanft ihre Seele umarmt.
-Die hellen Fahnen wehen im Wind; ihr Fleisch mag zerfallen, faulen oder in die Tiefsee sinken, aber ihre Seele wird gewiss auf ihrem Schiff stehen und ewiges Licht in Richtung der Sterne und des Meeres senden.]]
+    Text = "Sie bereitet bei jeder Ausfahrt ihren neuesten Abschiedsbrief vor. \n Das von Generation zu Generation weitergegebene Lied erklingt wie ein Wiegenlied aus dem Traum und umarmt sanft ihre Seele. \n Die leuchtende Flagge weht im Wind; ihr Körper mag zerfallen, verrotten und in die Tiefsee sinken – ihre Seele wird auf ihrem Schiff stehen bleiben und für immer Licht zu den Sternen und in die Weiten des Meeres senden."
   },
   CollectionHall_89975_LockTip = {
-    Text = "Schließe das Bewusstseinswandern \"Die letzte Navigation\" ab"
+    Text = "Abgeschlossen: Bewusstseinsdrift „Letzte Steuerung“"
   },
   CollectionHall_89975_Title = {
-    Text = "Klage des Navigators"
+    Text = "Navigators Klagelied"
   },
   CollectionHall_89976_Desc = {
     Text = "In der Kusi-Wüste sind Wind und Sand ständige Begleiter. Der allgegenwärtige Sand dringt in die Münder und Nasen der Lebenden und begräbt die toten, namenlosen Leichen. Nur die blutgierigen Bestien schnuppern witternd in der Luft nach dem köstlichen Aroma ihres nächsten Mahls."
   },
   CollectionHall_89976_LockTip = {
-    Text = "Schließe \"Blut und Sand\" in Der Wandering ab"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Blut und Sand“"
   },
   CollectionHall_89976_Title = {
     Text = "Gelber Sand und Bestien"
@@ -7615,16 +7957,16 @@ Die hellen Fahnen wehen im Wind; ihr Fleisch mag zerfallen, faulen oder in die T
     Text = "Die Sonne in der Wüste ist anders als anderswo. Sie ist blass, grell und gnadenlos – niemals sanft. Das Tier kann sich nicht vorstellen, was du unter „Frühling“ verstehst. Dann sieh dir eben für ihn diese sogenannte „wahre Sonne“ an."
   },
   CollectionHall_89977_LockTip = {
-    Text = "Schließe \"Blut und Sand\" in Der Wandering ab"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Blut und Sand“"
   },
   CollectionHall_89977_Title = {
     Text = "Ohne Wiederkehr: Blut und Sand"
   },
   CollectionHall_89978_Desc = {
-    Text = "Endloser Schnee fällt herab, tanzt in der Luft und bedeckt das Haar der Krieger mit Frost.\nIn diesem Moment fließen die Erinnerungen ihres Lebens; sie geht aus den subtilen Tiefen menschlicher Herzen, auf die sich erhebenden Berge zu.\nVerrat, Verlassenheit und Schutz, all der Schmerz und die Wut sind nur eine Reihe von Kämpfen. Mit Menschen, mit Bergen und mit sich selbst.\nSie sieht zu ihrem Anführer, zu den unbekannten doch vertrauten neuen Gefährten und zeigt ein verlegenes Lächeln.\nEines Tages mag sie triumphieren, oder sie mag auf dem Schlachtfeld für immer fallen, aber selbst im Moment des Hinaufsteigens in den Himmel oder des Hinabsteigens in die Hölle wird sie das Schwert in ihrer Hand nicht loslassen.\nUm zu verhindern, alles erneut zu verlieren, wählt sie diesmal, das Schwert des Schutzes zu erheben, bevor sie Rache sucht, und allein zu ihrem Schlachtfeld zu gehen."
+    Text = "Der Schnee fällt endlos, rieselt herab und bedeckt das Haar der Kriegerin mit weißem Frost.  \nDie Erinnerungen ihres ganzen Lebens fließen in diesem Moment, sie geht durch die tiefsten Winkel der menschlichen Herzen, um schließlich in die mächtigen Berge zu gelangen.  \nVerrat, Verlassenwerden und Schutz – all das Leid und Zorn ist nichts anderes als eine Schlacht nach der anderen. Gegen Menschen, gegen Berge, gegen sich selbst.  \nSie blickt auf ihren Anführer, auf die fremden, doch vertraut wirkenden neuen Gefährten, und zeigt ein noch unbeholfenes Lächeln.  \nEines Tages mag sie als Siegerin heimkehren, oder vielleicht für immer auf dem Schlachtfeld bleiben – doch selbst im Moment, da sie in den Himmel aufsteigt oder in die Hölle stürzt, wird sie das Schwert in ihrer Hand nicht loslassen.  \nUm all das nie wieder zu verlieren, entscheidet sie sich diesmal, noch vor Rache zu suchen, das Schwert des Schutzes zu erheben und allein in ihre Schlacht zu ziehen."
   },
   CollectionHall_89978_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Rückkehrer von Elworth\""
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Rückkehr des Elworth\""
   },
   CollectionHall_89978_Title = {
     Text = "Um einen Morgen ohne weitere Verluste zu haben"
@@ -7642,7 +7984,7 @@ Die hellen Fahnen wehen im Wind; ihr Fleisch mag zerfallen, faulen oder in die T
     Text = "Spiegelbild-Gefangener: Himmelssturz"
   },
   CollectionHall_90245_LockTip = {
-    Text = "Schließe Traumlandschaft ab: Entsperre jeden Kontrollpunkt von \"Jenseits der Himmel: Teil I\""
+    Text = "Durchgang der Traumlandschaft „Jenseits des Horizonts, Teil 1\": Erster Abschnitt freigeschaltet"
   },
   CollectionHall_90245_Title = {
     Text = "Als der Vogel noch nicht gefallen war"
@@ -7651,10 +7993,10 @@ Die hellen Fahnen wehen im Wind; ihr Fleisch mag zerfallen, faulen oder in die T
     Text = "Jenseits des Horizonts·Teil 1"
   },
   CollectionHall_90416_Desc = {
-    Text = "<Title:Beschreibung>\nn$Eines der Experimente der Tempellicht-Kirche, das für das Göttliche Ritual erschaffen wurde. Dank seiner Geburt als Zwilling entging es dem Schicksal, auf dem Müllhaufen entsorgt zu werden.\nn$Schon in jungen Jahren wurde es gemeinsam mit seinem Bruder Pollux als Heiliger verehrt und unterzog sich einer strengen Erziehung. Die ganze Zeit über wurde ihm die Theologie der Lichtträger eingetrichtert. Die einzige Verbindung zur Außenwelt war ein kunstvoll gestaltetes, schweres Manuskript, das von einem Gläubigen gestiftet wurde.\nn$Als Jugendlicher beschlossen die beiden Brüder nach einer grausamen Initiationszeremonie der Kirche, bei der sein Bruder verändert wurde, gemeinsam zu fliehen und nach Freiheit zu suchen, wurden jedoch bald darauf wieder eingefangen.\nn$Er wurde in einen Auflösungsteich namens „Sündenteich“ getaucht und mit der „Sünden-Therapie“ behandelt, um seine Wunden zu heilen, und durchlitt eine lange Zeit der Qualen.\nn$Dadurch wurde er schließlich von allen außer Eliette vergessen – sogar von Pollux – und die Beziehung zu seinem Bruder ist seitdem angespannt geblieben.\nn$Seitdem gibt er nach außen hin der Kirche gegenüber den Gehorsamen, doch innerlich hat er niemals aufgegeben, seinen Bruder erneut zu befreien, und wartet stets auf die richtige Gelegenheit, um endlich wieder frei zu sein."
+    Text = "<Title:Einführung>\nEines von einer Reihe von Experimenten, die von der Kirche der Lichtträger gezüchtet wurden, und das glücklicherweise überlebte, auf den Müllhaufen geworfen zu werden, nachdem sie als Zwillinge geboren worden waren.\nSeit seiner Kindheit an der Seite seines jüngeren Bruders Pollux als Heiliger Sohn aufgezogen, wurde er strenger Disziplin unterworfen und unaufhörlich mit der Theologie des Lichtträgers indoktriniert. Der einzige Kontakt zur Außenwelt war ein wunderschön gearbeitetes, schweres Manuskript, das von einem Gläubigen dargebracht worden war.\nIn seiner Jugend, nachdem sein Bruder sich einem grausamen Transformationsritual durch die Kirche unterziehen musste, beschlossen die beiden, gemeinsam auf der Suche nach Freiheit zu fliehen, wurden jedoch rasch wieder eingefangen.\nEr wurde in das Auflösungsbecken getaucht, das als „Sündenteich“ bekannt war, wo der Ritus der Sündentilgung angewandt wurde, um seine Wunden zu heilen, wobei er langanhaltende Qualen erduldete.\nSchließlich wurde er von allen außer Juliette vergessen – einschließlich Pollux –, und die Beziehung zu seinem Bruder wurde zerrüttet.\nSeitdem verharrt er in einem Zustand des Schlummers, heuchelt der Kirche nach außen hin Gehorsam vor, während er seine Obsession, erneut mit seinem Bruder zu fliehen, niemals aufgegeben hat, und geduldig auf eine weitere Gelegenheit wartet, die Freiheit wiederzuerlangen."
   },
   CollectionHall_90416_LockTip = {
-    Text = "Nach dem Erwachen von \"Castor\" freischalte"
+    Text = "Nach dem Aufwecken von „Castor\" wird freigeschaltet"
   },
   CollectionHall_90416_Title = {Text = "Castor"},
   CollectionHall_94552_LockTip = {
@@ -7664,42 +8006,42 @@ Die hellen Fahnen wehen im Wind; ihr Fleisch mag zerfallen, faulen oder in die T
     Text = "Große Eroberung: Heilige Jagd"
   },
   CollectionHall_94553_Desc = {
-    Text = "Die künstlich erschaffenen Zwillingsobjekte der Tempellicht-Kirche, die für das Götterbeschwörungsritual gezüchtet wurden, wurden bei der als Fehlschlag eingestuft und standen kurz vor der grausamen Entsorgung, als sie aus dem Fleisch ihres Bruders geboren wurden. \n Eine solche verzweifelte Anhänglichkeit war kein Glück, sondern verwandelte das kurze Drama ihrer beider Schicksale in eine noch viel längere Tragödie. \n Vielleicht aufgrund des Geheimnisses der Zwillinge, unterschied sich seine Hautfarbe und sein Charakter vollkommen von denen seines Bruders. Als der lebhaftere und witzigere der beiden beging er stets frevelhafte Handlungen, die gegen die Disziplin verstießen, so wie ein frecher Jugendlicher in einer normalen Familie – bis er ausgewählt wurde, als Gefäß für die Gottheit heranzuwachsen und begann, regelmäßig an schmerzhaften und blutigen „heiligen Verwandlungs“-Zeremonien teilzunehmen. \n Unfähig, das unerträgliche Leiden und die hoffnungslose Zukunft zu ertragen, planten die beiden Brüder nach langen Bitten und Überlegungen über Jahre hinweg mithilfe einer Geheimsprache schließlich erfolgreich zu fliehen. \n Doch sie konnten sich nicht lange über ihren Erfolg freuen, wurden von den Verfolgern der Kirche wieder eingefangen, und Liet erteilte den Befehl, ihm seine freien Flügel zu entfernen. Danach wurde er einer extremen Gehirnwäsche unterzogen, bis er schließlich seinen Bruder vollkommen vergaß und begann, das Gefühl zu genießen, als Heiliger Sohn verehrt zu werden. \n Erst nach seiner zweiten Flucht und durch den Tod seines Bruders sowie der Wirkung des Götterbeschwörungs-Rituals erlangte er seine Erinnerungen zurück, sein „heiliges Herz“ wurde von Hass und Wut entfacht und er machte sich den Kampf gegen die Tempellicht-Kirche zum Ziel seines Lebens."
+    Text = "<Title:Einführung>\nDie künstlich erschaffenen Zwillingsobjekte der Tempellicht-Kirche, die für das Götterbeschwörungsritual gezüchtet wurden, wurden bei der als Fehlschlag eingestuft und standen kurz vor der grausamen Entsorgung, als sie aus dem Fleisch ihres Bruders geboren wurden. \n Eine solche verzweifelte Anhänglichkeit war kein Glück, sondern verwandelte das kurze Drama ihrer beider Schicksale in eine noch viel längere Tragödie. \n Vielleicht aufgrund des Geheimnisses der Zwillinge, unterschied sich seine Hautfarbe und sein Charakter vollkommen von denen seines Bruders. Als der lebhaftere und witzigere der beiden beging er stets frevelhafte Handlungen, die gegen die Disziplin verstießen, so wie ein frecher Jugendlicher in einer normalen Familie – bis er ausgewählt wurde, als Gefäß für die Gottheit heranzuwachsen und begann, regelmäßig an schmerzhaften und blutigen „heiligen Verwandlungs“-Zeremonien teilzunehmen. \n Unfähig, das unerträgliche Leiden und die hoffnungslose Zukunft zu ertragen, planten die beiden Brüder nach langen Bitten und Überlegungen über Jahre hinweg mithilfe einer Geheimsprache schließlich erfolgreich zu fliehen. \n Doch sie konnten sich nicht lange über ihren Erfolg freuen, wurden von den Verfolgern der Kirche wieder eingefangen, und Liet erteilte den Befehl, ihm seine freien Flügel zu entfernen. Danach wurde er einer extremen Gehirnwäsche unterzogen, bis er schließlich seinen Bruder vollkommen vergaß und begann, das Gefühl zu genießen, als Heiliger Sohn verehrt zu werden. \n Erst nach seiner zweiten Flucht und durch den Tod seines Bruders sowie der Wirkung des Götterbeschwörungs-Rituals erlangte er seine Erinnerungen zurück, sein „heiliges Herz“ wurde von Hass und Wut entfacht und er machte sich den Kampf gegen die Tempellicht-Kirche zum Ziel seines Lebens."
   },
   CollectionHall_94553_LockTip = {
-    Text = "Schalte die Traumlandschaft \"Jenseits des Horizonts: Untere\" frei, um zu entsperre"
+    Text = "Durchspielen der Traumlandschaft „Jenseits des Horizonts, Teil 2\" freischalten"
   },
   CollectionHall_94553_Title = {Text = "Pollux"},
   CollectionHall_95436_Desc = {
-    Text = "Flieg, flieg, die Vögel kämpfen mit ihren Flügeln gegen die schwere Schwerkraft, steigen ständig höher, höher, durchdringen turbulente Luftströme und Wirbel, auf dem Weg zu höheren Orten.\nDoch er weiß nicht, dass ein unsichtbarer Faden an seinen Füßen befestigt wurde; vielleicht ist er niemals wirklich ein Vogel geworden; selbst wenn er fliegt, ist er nur ein bemitleidenswerter Drache.\nNun hat sich die Drachenschnur gestrafft."
+    Text = "Flieg, flieg, der Vogel kämpfte mit seinen Flügeln gegen die schwere Schwerkraft, stieg immer höher, durchquerte eine Turbulenz nach der anderen, flog immer weiter nach oben. \nDoch er wusste nicht, dass an seinem Fuß stets ein unsichtbarer Faden befestigt war. Vielleicht war er niemals wirklich ein fliegender Vogel – selbst wenn er flog, war er nur ein armer Drachen. \nJetzt spannt sich der Drachenfaden."
   },
   CollectionHall_95436_LockTip = {
-    Text = "Vollständige die Traumlandschaft „Jenseits des Horizonts: Oben“"
+    Text = "Vollende „Jenseits des Horizonts, Teil 1\" in der Traumlandschaft"
   },
   CollectionHall_95436_Title = {Text = "Drachen"},
   CollectionHall_95437_Desc = {
     Text = "Du hast dieses Gesicht gesehen, dieses sanfte, ruhige, schöne Gesicht. Es verschwand bald in deiner Erinnerung, aber du wirst immer an die sanfte Farbe des Morgenlichts nach dem langen nächtlichen Regen denken."
   },
   CollectionHall_95437_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Schatten der Reganstadt\" abschließen"
+    Text = "Abschluss des Einsatzprotokolls „Schatten der Regenstadt\""
   },
   CollectionHall_95437_Title = {
-    Text = "In den Tiefen des Regennebels"
+    Text = "Tief im Regen"
   },
   CollectionHall_95438_Desc = {
-    Text = "Sei eine Katze, eine unbeschwerte Katze, die nur bei denjenigen bleibt, die du liebst, jeden Tag neben ihr zusammengekuschelt in der Sonne zu liegen.\nDas ist ihr wunderschöner kleiner Traum im Herzen, aber Schönheit bleibt immer so zerbrechlich und delikat."
+    Text = "Eine Katze sein, eine sorglose Katze sein, nur bei den Menschen bleiben, die sie liebt, und jeden Tag neben ihnen in der Sonne liegen. \n Dies ist ihr kleiner, wunderbarer Traum aus tiefstem Herzen – doch Träume sind ach stets so zerbrechlich und flüchtig."
   },
   CollectionHall_95438_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Ruhige Spaltung\""
+    Text = "Abschluss des Einsatzprotokolls „Stille Spaltung\""
   },
   CollectionHall_95438_Title = {
     Text = "Katzenwunsch"
   },
   CollectionHall_95439_Desc = {
-    Text = "Selbst wenn die Welt zu Asche wird, selbst wenn alles im D-Schleim aufgelöst wird, kann die unschuldige Qualle ewig in ihren eigenen Träumen schwelgen.\nDort ist alles wie es war. Nur Lachen. Nur Freude."
+    Text = "Selbst wenn die Welt zu Asche zerfällt, selbst wenn alles von der Korrosion durchtränkt wird, können die unschuldigen Quallen ewig in ihren Träumen verweilen.\nDort ist alles so, wie es war. Nur Lachen. Nur Freude."
   },
   CollectionHall_95439_LockTip = {
-    Text = "Vollständig \"Alles wie gewohnt\" auf harter Schwierigkeit in Der Wanderer"
+    Text = "Abschluss des Wanderns „Alles beim Alten\" auf hartem Schwierigkeitsgrad"
   },
   CollectionHall_95439_Title = {
     Text = "In den blühenden Abgrund des Chaos hinabgestiegen"
@@ -7708,63 +8050,59 @@ Die hellen Fahnen wehen im Wind; ihr Fleisch mag zerfallen, faulen oder in die T
     Text = "Der Winter in Lentiniën schneit nicht oft, und jeder Schneefall löst die begeisterte Freude der Kinder aus. \n Du wachst aus einem sanften langen Traum auf und streckst deine Hand hinaus zum Fenster. Eine Schneeflocke landet in deiner Handfläche und schmilzt bereitwillig in der Wärme. \n Die sanft fallenden Schneeflocken, nach einer kurzen Reise durch den Himmel, kehren zur Erde zurück, kehren zu den dunklen Flüssen zurück, kehren zu den Häusern und dem Kreislauf aller Wassertropfen zurück. \n In diesem Jahr, beim ersten großen Schneefall, kehrte wieder eine von ihnen nach Hause zurück. \n Gute Nacht, Schnee; Gute Nacht, „24\"."
   },
   CollectionHall_95440_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Ruhige Spaltung\""
+    Text = "Abschluss des Einsatzprotokolls „Stille Spaltung\""
   },
   CollectionHall_95440_Title = {
     Text = "Gute Nacht, Schnee"
   },
   CollectionHall_95441_Desc = {
-    Text = "Weiße Korallenäste strecken sich nach außen und wachsen zu reinen weißen Palästen.\nIn den verzerrten Säulen schwimmen bunte Fische frei.\nDer Körper sinkt, die Seele treibt.\nDu verlierst bereitwillig deinen Atem, versinkst zusammen mit ihr, verloren in einem weißen Traum.\nDas ist das Wunder des Meeres, das ist die warme, blaue Heimat."
+    Text = "Weiße Korallen breiten sich in Ästen aus und wachsen zu einem rein weißen Palast. \n In den deformierten Säulen schwimmen bunte Fische frei umher. \n Der Körper sinkt, die Seele schwebt. \n Du bist bereit, den Atem zu verlieren, zusammen mit ihr zu versinken, zu versinken, zu versinken in dem weißen Traum. \n Das ist das Wunder des Meeres, das ist die warme blaue Heimat."
   },
   CollectionHall_95441_LockTip = {
-    Text = "Vollständig \"Lied formen\" im Wandern"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Wie eine Melodie geschnitzt“"
   },
   CollectionHall_95441_Title = {
     Text = "Weißer Palast"
   },
   CollectionHall_95442_Desc = {
-    Text = "Ding ding——Der kleine Zug fährt ab!\nLass mich meine Freunde ins ewige Königreich der freudigen Märchen ohne Schmerz bringen."
+    Text = "Tuut tuut—Der Zug fährt ab!\nLass mich mit meinen Freunden in das fröhliche Märchenreich reisen, in dem es niemals Schmerzen gibt."
   },
   CollectionHall_95442_LockTip = {
-    Text = "Schließe \"Alles wie gewohnt\" im Wandern ab"
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\""
   },
   CollectionHall_95442_Title = {
     Text = "Törichte Kindheitsträume"
   },
   CollectionHall_95443_Desc = {
-    Text = "Ist sie die Mörderin? Sie sieht aus wie eine lang verlorene Geliebte.\nRegen, tote Blätter und ein Hauch von traumhaftem Blumenduft; du schnüffelst, versuchst, einen Hauch von Blut aus diesen feuchten Düften als Beweis für ihre Schuld zu erhaschen. Doch du riechst nichts.\nSie hatte nie die Absicht zu erklären, inmitten des Dunstes fielst du in ihren grauen Traum."
+    Text = "Ist sie die Mörderin? Sie wirkt eher wie deine lang verlorene Geliebte. \n Regenwasser, welkes Laub und ein berauschender Blumenduft – du bläst die Nüstern, versuchst, unter den feuchten Gerüchen eine Spur von Blut zu erschnüffeln, um den Beweis für ihre Schuld zu finden. Doch du riechst nichts. \n Sie versucht auch nicht, sich zu erklären. In einem verschwommenen Nebel stürzt du in ihren grauen Traum."
   },
   CollectionHall_95443_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Schatten der Reganstadt\" abschließen"
+    Text = "Abschluss des Einsatzprotokolls „Schatten der Regenstadt\""
   },
   CollectionHall_95443_Title = {
     Text = "Verdächtiger"
   },
   CollectionHall_95444_Desc = {
-    Text = "Diese gleiche Durst hat sie auch erfahren.\nNaiv, wild und einsam.\nSie hatte Glück; sie hat ihre lange Wanderschaft beendet und warme Erinnerungen gewonnen, die sie ein Leben lang genießen kann.\nJetzt nimmt sie die Hand eines verwandten Geistes und sendet diese wandernde Seele in einen ruhigen Schlaf."
+    Text = "Dasselbe Verlangen hatte sie bereits durchlebt. \nVerwirrt, wild und einsam. \nSie hatte Glück – sie hatte ihre lange Wanderung beendet und warme Erinnerungen erworben, die sie ein Leben lang durchkauen konnte. \nNun ergriff sie die Hand ihresgleichen und geleitete diesen irrenden Geist in einen friedvollen Traum."
   },
   CollectionHall_95444_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Schatten der Reganstadt\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Schattenspiele der Regensiedlung\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_95444_Title = {
     Text = "Traum der Bestie"
   },
   CollectionHall_95445_Desc = {
-    Text = [[
-Von meinem Dolch, gestochen in mein Herz.
-Im Angesicht grausamer Schicksals und bitterer Lebens, bin ich so klein, schwach und machtlos.
-Warum sollte ich ich sein? Mache ich es gut als ich selbst?
-Aus meinem Fragen kann ich auch keine Antwort finden.]]
+    Text = "Von meinem Dolch, der in mein Herz sticht.  \nAngesichts grausamer Schicksale und bitterer Lebensrealität bin ich so klein, schwach und machtlos.  \nWarum sollte ich ich sein? Habe ich gut genug als ich selbst gelebt?  \nDiese Fragen von mir selbst kann ich selbst nicht beantworten.\n\n."
   },
   CollectionHall_95445_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Ruhige Spaltung\""
+    Text = "Abschluss des Einsatzprotokolls „Stille Spaltung\""
   },
   CollectionHall_95445_Title = {Text = "Frag mich"},
   CollectionHall_95446_Desc = {
-    Text = "Huh? Du scheinst anders zu sein als vorhin? \nSind es deine Augen, die heller sind? Oder ist es deine Haltung, die lebhafter ist? Oder hat der Besitzer dieser mittelmäßigen Hülle bereits seine Seele verändert?"
+    Text = "Hmm? Du scheinst dich gerade verändert zu haben? \n Sind deine Augen lebendiger? Ist deine Haltung lebhafter? Oder hat sich innerhalb dieser durchschnittlichen Hülle bereits der Besitzer der Seele gewandelt?"
   },
   CollectionHall_95446_LockTip = {
-    Text = "Vollständig \"Lied formen\" im Wandern"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Wie eine Melodie geschnitzt“"
   },
   CollectionHall_95446_Title = {
     Text = "Seelentransfer"
@@ -7773,16 +8111,16 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Egal ob es schneit, regnet, sonnig oder bewölkt ist – das Wasser des heutigen Tages fließt dennoch ruhig weiter."
   },
   CollectionHall_95447_LockTip = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Ruhige Spaltung\""
+    Text = "Abschluss des Einsatzprotokolls „Stille Spaltung\""
   },
   CollectionHall_95447_Title = {
     Text = "Stiller Fluss"
   },
   CollectionHall_95448_Desc = {
-    Text = "Die Flut steigt, Köpfe schreien.\nPaare von Augen starren dich an, Gesichter verfluchen dich.\nSie wollen dich ertränken, sie wollen dich verschlingen.\nDu schließt erschrocken die Augen, und als du sie wieder öffnest, stellst du fest, dass sie direkt neben dir sind."
+    Text = "\nDie Flut tobt, die Köpfe schreien. \n Ein Paar Augen nach dem anderen starrt dich an, ein Mund nach dem anderen schreit dich an. \n Sie wollen dich überschwemmen, sie wollen dich verschlingen. \n Du schließt aus Angst die Augen, und als du sie wieder öffnest, stellst du fest, dass sie bereits neben dir sind."
   },
   CollectionHall_95448_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Schatten der Reganstadt\" abschließen"
+    Text = "Abschluss des Einsatzprotokolls „Schatten der Regenstadt\""
   },
   CollectionHall_95448_Title = {
     Text = "Schädelmeer"
@@ -7791,7 +8129,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Sie hat dir versprochen, dich auf jeden Fall mit nach Hause zu nehmen. \n – in ewiger Haltung, zurückzukehren in die stille, wunderbare und schöne Heimat."
   },
   CollectionHall_95449_LockTip = {
-    Text = "Vollständig \"Lied formen\" im Wandern"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Wie eine Melodie geschnitzt“"
   },
   CollectionHall_95449_Title = {
     Text = "Versteinerungskunst"
@@ -7800,32 +8138,32 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Der angesehene Gast hatte einst voller Hoffnung auf Castors Rücken geblickt und im Mondlicht leise die Prophezeiung des Schicksals gemurmelt: „Er wird hinausgehen, er wird sich im Sturm verzweifelt wehren. Was ihn hoch fliegen lässt, wird ihn auch abstürzen lassen.“"
   },
   CollectionHall_95450_LockTip = {
-    Text = "Vollständige die Traumlandschaft „Jenseits des Horizonts: Oben“"
+    Text = "Vollende „Jenseits des Horizonts, Teil 1\" in der Traumlandschaft"
   },
   CollectionHall_95450_Title = {Text = "Im Sturm"},
   CollectionHall_95451_Desc = {
-    Text = "In Schönheit geboren, in Schönheit sterbend. \nSie ist ein Genie, eine Wahnsinnige, ein Teufel; sie ist die gefühllose Henkerin und auch deine zarte Familie. \nMit brennender Liebe formt sie dich zu einem perfekten Meisterwerk. \nSie umarmt dich, nimmt deine kalte Hand. Sie wird dich mit zu der Heimat der Kunst nehmen"
+    Text = "Geschaffen von Schönheit, gestorben durch Schönheit. \nSie ist ein Genie, eine Verrückte, ein Teufel, sie ist die kaltblütige Henkerin und doch deine liebevolle Familie. \nMit ihrer leidenschaftlichen Liebe formt sie dich zu einem perfekten Werk. \nSie umarmt dich, ergreift deine kalte Hand. Sie wird dich mitnehmen, um gemeinsam mit ihr in die Heimat der Kunst zurückzukehren."
   },
   CollectionHall_95451_LockTip = {
-    Text = "Vollständig \"Eine Melodie formen\" in harter Schwierigkeit in Der Wanderer"
+    Text = "Abschluss des Wanderns „Die Melodie der Skulptur\" auf hartem Schwierigkeitsgrad"
   },
   CollectionHall_95451_Title = {
     Text = "Schöner Tod"
   },
   CollectionHall_95452_Desc = {
-    Text = "Der Ozean hörte meinen Ruf und brachte dich somit an meine Seite.\nVon da an haben wir frei gesprochen, gespielt und uns gefreut, bestimmt, die besten Freunde der Welt zu werden.\nIn dieser Stadt voller Auflösung und tödlicher Stille."
+    Text = "Das Meer hat meinen Ruf gehört und dich zu mir gesandt. \n Von nun an unterhalten wir uns, spielen und toben ausgelassen und werden bestimmt die besten Freunde der Welt. \n In dieser toten, von Auflösung geprägten Stadt."
   },
   CollectionHall_95452_LockTip = {
-    Text = "Schließe \"Alles wie gewohnt\" im Wandern ab"
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\""
   },
   CollectionHall_95452_Title = {
     Text = "Werde mein Freund"
   },
   CollectionHall_95453_Desc = {
-    Text = "Komm zurück, all die mutigen, feigen, klugen, törichten, starken und schwachen Versionen von mir.\nLass all die fröhlichen, traurigen, wütenden, schmerzhaften und müden Herzen schmelzen.\nWir sind zusammen.\nSie sind für immer zusammen."
+    Text = "Kehrt zurück, all ihr tapferen, ängstlichen, klugen, dummen, starken, schwachen Ichs. \nLasst all die fröhlichen, traurigen, wütenden, schmerzvollen, müden Herzen schmelzen. \nWir sind zusammen. \nSie sind für immer zusammen."
   },
   CollectionHall_95453_LockTip = {
-    Text = "Vollständig den Sonderbericht \"Ruhige Spaltung\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Stille der Spaltung\" in hartem Schwierigkeitsgrad"
   },
   CollectionHall_95453_Title = {
     Text = "Gehöre ihr"
@@ -7834,23 +8172,23 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Diese Leere und die Risse in der Seele können nur durch das reinste Märchen gefüllt werden. \nEines Tages wird sie dem Schmerz ade sagen und in ihre „Heimat“ im Märchen voller Freude zurückkehren."
   },
   CollectionHall_95454_LockTip = {
-    Text = "Schließe \"Alles wie gewohnt\" im Wandern ab"
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\""
   },
   CollectionHall_95454_Title = {
     Text = "Naives Schreckensmärchen"
   },
   CollectionHall_95455_Desc = {
-    Text = "Diese schattigen und engen Gassen, die von Dunkelheit durchzogen sind, tragen immer viele Momente von Wendepunkten im Schicksal. Wiedervereinigungen, Streitigkeiten, Trennungen, sogar Gewalt, Mobbing und Mord.\nGlücklicherweise beinhaltete die Geschichte von heute nicht die blutigen Szenen des späteren Teils, aber wer kann sagen, dass das, was ihm vorausging, nicht zu einer wahren Tragödie führte?"
+    Text = "Die dunklen, tiefen und engen Gassen sind stets Schauplätze vieler Wendepunkte des Schicksals: Wiedersehen, Streit, Zerwürfnis, bis hin zu Gewalt, Mobbing und Mord. \nZum Glück kommt es heute nicht zu den blutigen Szenen des zweiten Teils, aber wer kann sagen, dass die Folgen des Ersteren keine wirkliche Tragödie wären?"
   },
   CollectionHall_95455_LockTip = {
-    Text = "Vollständige die Traumlandschaft „Jenseits des Horizonts: Oben“"
+    Text = "Vollende „Jenseits des Horizonts, Teil 1\" in der Traumlandschaft"
   },
   CollectionHall_95455_Title = {Text = "Dunkelheit"},
   CollectionHall_95469_LockTip = {
-    Text = "Fordere Tag 1 Belohnung im zeitlich begrenzten Event \"Ewiger Sommer unter der Schwarzen Sonne: All-Nacht Sommerfeier\""
+    Text = "In der zeitlich begrenzten Aktion „Ewiger Sommer unter dem schwarzen Sonnenlicht: Sommerfest der Extreme\" am 1. Tag die Belohnung erhalten"
   },
   CollectionHall_95469_Title = {
-    Text = "Sommer unter der schwarzen Sonne"
+    Text = "Der ewige Sommer unter dem schwarzen Sonnenlicht"
   },
   CollectionHall_95981_LockTip = {
     Text = "Einen beliebigen Abschnitt der zeitbegrenzten Aktion „Nekromantische Ästhetik: Verzehrende Seelenmahlzeit“ abschließen"
@@ -7859,22 +8197,22 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Nekromantische Ästhetik: Seelenverzehrendes Mahl"
   },
   CollectionHall_95982_LockTip = {
-    Text = "Cleare Operation Sternkapitel 3-11, um freizuschalten"
+    Text = "Kapitel 3-11 der Ermittlungsoperation \"Sternenkapitel\" wurde entsperrt"
   },
   CollectionHall_95982_Title = {
     Text = "Das erste Abendessen"
   },
   CollectionHall_96314_Title = {
-    Text = "Beinhaus Gala"
+    Text = "Vollschmaus"
   },
   CollectionHall_96321_Title = {
     Text = "Skelettfriedhof"
   },
   CollectionHall_96790_LockTip = {
-    Text = "Freischaltung bei Abschluss der Ermittlung Operation Star Kapitel 3-1"
+    Text = "Kapitel 3-1 der Ermittlungsoperation „Sternenkapitel“ wurde entsperrt"
   },
   CollectionHall_96790_Title = {
-    Text = "Das Festmahl des Königs"
+    Text = "Königliches Anwesen – Abendbankett"
   },
   CollectionHall_97150_LockTip = {
     Text = "Einen beliebigen Abschnitt der zeitbegrenzten Aktion “Dunkle Seite der Leinwand: Fremde Bilder“ abschließen"
@@ -7889,16 +8227,16 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Tausend leuchtende Strahlen des Abstiegs: Verfolgungsjagd der Vernichtung"
   },
   CollectionHall_97208_LockTip = {
-    Text = "Löschen Sie Psyche Deepdive: Schalte jeden Kontrollpunkt von \"Gespenstische Leinwand\" frei"
+    Text = "Durchgang des Bewusstseins-Tauchgangs „Verzerrte Weltzeichnung\": Erster Abschnitt freigeschaltet"
   },
   CollectionHall_97208_Title = {
-    Text = "Echte Kunst"
+    Text = "Wahre Kunst"
   },
   CollectionHall_97736_LockTip = {
     Text = "Abschluss eines beliebigen Levels der zeitbegrenzten Aktion „Vorübergehender Text“"
   },
   CollectionHall_97736_Title = {
-    Text = "Riten der göttlichen Geburt: Woche der Theophanie"
+    Text = "Vorübergehender Text"
   },
   CollectionHall_97896_LockTip = {
     Text = "Einen beliebigen Abschnitt der zeitbegrenzten Aktion “Wenn alles wie gewohnt ist: Neue Dinge im Sonnenlicht“ abschließen"
@@ -7907,7 +8245,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Wenn alles wie gewohnt ist"
   },
   CollectionHall_98502_LockTip = {
-    Text = "Löschen Sie Psyche Deepdive: Schalte jeden Kontrollpunkt von \"Ewiges Brennen Vex\" frei"
+    Text = "Nach Abschluss des 1. Abschnitts des Bewusstseins-Tauchgangs „Unvergänglicher Mittag \" freischalten"
   },
   CollectionHall_98502_Title = {
     Text = "Ewige Jagd ohne Asche"
@@ -7916,7 +8254,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Der Frevler entfesselt eine tiefschwarze Tsunamiwelle, der fragile König stellt sich allein der kilometerhohen Flut.\nSeine Haare flattern im Wind, sein Knochen und Blut sind seine feierliche Proklamation, mit einem verächtlichen Lächeln opfert er sich selbst dem Tod und dem Mond.\nIn diesem Moment erstarrt die gesamte See, die umgestürzten Gletscher verharren reglos unter dem Vollmond, alles kehrt zur Ruhe zurück, alles findet wieder Frieden in seinem Reich."
   },
   CollectionHall_98636_LockTip = {
-    Text = "Kapitel 3-10 der Ermittlungsoperation (Schwer) – Sternenkapitel wurde entsperrt"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“ im Schwierigkeitsgrad „Schwierig“"
   },
   CollectionHall_98636_Title = {
     Text = "Vollmondopferritual"
@@ -7925,7 +8263,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Das Kochen der Toten ist eine feierliche Kunst. \nEr erforscht mit Messer und Schaufel die unvollendeten letzten Worte und erfüllt mit Wasser und Feuer die letzten Wünsche. \nJede unangenehme, schmerzhafte, bittere Erinnerung wird sich in ein glänzendes, duftendes Werk verwandeln, das zum Genießen und Bewahren bereitsteht."
   },
   CollectionHall_98637_LockTip = {
-    Text = "Kapitel 3-11 der Ermittlungsoperation \"Sternenkapitel\" wurde entsperrt"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“"
   },
   CollectionHall_98637_Title = {
     Text = "Der Tischherr"
@@ -7934,7 +8272,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Das Kind weint, schreit und ist unvernünftig. \n Er ist der Mittelpunkt des Universums, er ist alles, was hier ist. \n Alles, was die Augen sehen, soll sich um ihn versammeln, ihm gehorchen und ihm huldigen."
   },
   CollectionHall_98638_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz·Schwierig 6-10"
+    Text = "Freigeschaltet nach Abschluss von Level 6–10 (Schwierig)"
   },
   CollectionHall_98638_Title = {
     Text = "Göttlicher Abstieg"
@@ -7943,7 +8281,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Er nimmt jeden Tod nicht mitleidlos mit seiner Sichel auf. \nAuch er hatte einst warme Hände und ein sensibles Herz. \nWenn er den Kummer der Seele schmeckt, weint er mit ihr. \nWenn er den tiefen Hass erfährt, bringt er dafür das Urteil. \nIm Namen des Herrn der Gräber verspricht er: Alle, die den Tod entweihen, werden in kaltem Nebel vergehen."
   },
   CollectionHall_98639_LockTip = {
-    Text = "Kapitel 3-11 der Ermittlungsoperation „Sternenkapitel“ wurde freigeschaltet"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“"
   },
   CollectionHall_98639_Title = {
     Text = "Der tödliche Blick des Todes"
@@ -7952,7 +8290,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Der Geschmack von süßem Blut und das Gefühl reißender Sehnen sind die Erinnerung, die er am besten kennt und die ihn am meisten prägt. \nEr hat längst erkannt, dass die Begräbnisstadt bis heute fortbestehen konnte, nicht aufgrund der Kraft der Lebenden, sondern aufgrund des Opfers der Toten. \nEin weiterer Schwall tiefroten Blutes gleitet durch seine Kehle, er schließt die Augen und kostet sorgfältig jeden Hauch unterschiedlichen Aromas, verinnerlicht jeden Geschmack der Seelen – so finden seine Freunde und Untertanen ewiges Leben in seinem Körper. \nSie hatten versprochen, für immer vereint zu sein."
   },
   CollectionHall_98640_LockTip = {
-    Text = "Kapitel 3-10 der Ermittlungsoperation (Schwer) wurde als Sternenkapitel freigeschaltet"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“ im Schwierigkeitsgrad „Schwierig“"
   },
   CollectionHall_98640_Title = {
     Text = "Blutvertrag"
@@ -7961,7 +8299,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Das Opfermesser glänzt verführerisch im Mondlicht.\nMit einem entschlossenen Tod bewies sie ihren sehnlichsten Wunsch nach freiem Willen."
   },
   CollectionHall_98641_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 6-15"
+    Text = "Freigeschaltet nach Abschluss von Level 6–15"
   },
   CollectionHall_98641_Title = {
     Text = "Kaltmondlicht"
@@ -7970,7 +8308,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Er lehrte sein Volk, wie man kämpft, tötet und überlebt, aber niemals, wie man flieht, wenn man überlegenen Feinden gegenübersteht.\nDeshalb wird er selbst nicht fliehen.\nNur ein Kopf – nehmt ihn!\nEr hat es längst durchschaut: Ein machtgieriger Ehrgeizling, der nur nach Stärke strebt, stirbt auf seinem Weg der Jagd – das ist sein vorbestimmtes Schicksal."
   },
   CollectionHall_98642_LockTip = {
-    Text = "Vollständig \"Gefallene der Riesen\" in Der Wanderer"
+    Text = "Abgeschlossen: Bewusstseinsdrift „Der Fall des Riesen“"
   },
   CollectionHall_98642_Title = {
     Text = "Ich habe keine Angst vor dem Tod"
@@ -7979,7 +8317,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Knack, knack.\nDer Gott öffnete den Mund und nahm die gesamte Frommigkeit der Gläubigen sowie die Gläubigen selbst gerne entgegen."
   },
   CollectionHall_98643_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 6-15"
+    Text = "Freigeschaltet nach Abschluss von Level 6–15"
   },
   CollectionHall_98643_Title = {
     Text = "Erste Mahlzeit"
@@ -7988,7 +8326,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Einst stürmten seine Stammesbrüder heran, um ihren geschlagenen und verbannten Anführer zu töten. Doch der tapferste Anführer in der Geschichte der Philister, der unerschütterliche Riese, antwortete mit Mord. \nInmitten endloser Schmerzensschreie dürstete die riesige Klinge nach Blut und erklärte mit jedem weiteren verstümmelten Leichnam seinen Kampfstil – willkürlich, hochmütig, barbarisch, grausam. \nGegenüber Feinden gibt es kein Erbarmen. \nSie sind lediglich die notwendige Stufe, die ihn wieder zur höchsten Macht führt."
   },
   CollectionHall_98644_LockTip = {
-    Text = "Vollständig \"Gefallene der Riesen\" in Der Wanderer"
+    Text = "Abgeschlossen: Bewusstseinsdrift „Der Fall des Riesen“"
   },
   CollectionHall_98644_Title = {
     Text = "Notwendige Ausrottung"
@@ -7997,7 +8335,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "In dem Moment, als er sich umdrehte und ging, schien Elton wieder zu dem Jungen zu werden, der gerade zum ersten Mal zur See gefahren war, der blaue Himmel verband sich mit dem endlosen Meer, die Welt war groß genug, um all seine Ambitionen und schönen Träume zu fassen. \n Der Unterschied ist, dass er diesmal bereits klar gesehen hat, wie die Träume Wirklichkeit wurden, und einen Weg zurück zu dem traumhaften Ort voller weißer Vögel hat."
   },
   CollectionHall_98645_LockTip = {
-    Text = "Kapitel 6-10 der Ermittlungseinsatz (Schwierig) wurde entsperrt"
+    Text = "Freigeschaltet nach Abschluss von Level 6–10 (Schwierig)"
   },
   CollectionHall_98645_Title = {
     Text = "Heimat der weißen Vögel"
@@ -8006,7 +8344,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Die Zeit ist gekommen, der silberne Mond steht hoch am Himmel. \nStellt eure steifen Fußspitzen auf, diese Feststunde müssen wir in dieser Nacht feiern. \nSie hat ihre letzte Reise angetreten, und wir begraben sie mit unseren Herzen. \nEin Bissen für dich, ein Bissen für mich – von nun an wird sie niemand mehr vergessen."
   },
   CollectionHall_98646_LockTip = {
-    Text = "Ermittlungsoperation: Sternenkapitel 3-11 wurde freigeschaltet"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“"
   },
   CollectionHall_98646_Title = {
     Text = "Schlaflied des Tanzes"
@@ -8015,23 +8353,23 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Wenn Wunder eine Form hätten, sollten sie wie ihre gefalteten Hände aussehen.\nWenn Götter ein Aussehen hätten, sollten sie wie ihr friedliches Gesicht sein."
   },
   CollectionHall_98647_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 6-15"
+    Text = "Freigeschaltet nach Abschluss von Level 6–15"
   },
   CollectionHall_98647_Title = {
     Text = "Reine Göttin"
   },
   CollectionHall_98648_Desc = {
-    Text = "Feiere, mein Freund♪\nDie Knochen unter dem Mondlicht blühen leise♪ Ein Geliebter wird auf einem Tablett serviert♪\nAlle Gäste sind angekommen! Singe, tanze♪\nWir beten nie für die Toten♪ Wir trauern nie um die Leichname♪\nSie hat die Erinnerungen an mich weitergegeben♪ Sie hat mir ihre Tränen anvertraut♪\nLasst uns ihre Seele und verwesendes Fleisch schlucken♪\nAuf dem Fest des Todes vereinen wir uns erneut♪"
+    Text = "Feiert, meine Freunde ♪ \nIm Mondlicht blühen die Knochen leise auf, ein geliebter Mensch wird auf einen Teller serviert ♪ \nAlle Gäste sind bereits da! Singt und tanzt ♪ \nWir beten nie für die Toten, wir trauern nie um Leichen ♪ \nSie gab mir ihre Erinnerungen, sie gab mir ihre Tränen ♪ \nWir schlucken ihre Seele und ihr verfaultes Fleisch hinunter ♪ \nIm Festmahl des Todes finden wir zueinander zurück ♪"
   },
   CollectionHall_98648_LockTip = {
-    Text = "Kapitel 3-11 der Ermittlungsoperation \"Sternenkapitel\" wurde entsperrt"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“"
   },
   CollectionHall_98648_Title = {Text = "Ghul-Lied"},
   CollectionHall_98649_Desc = {
     Text = "Die Menschen fürchteten und verehrten ihn wegen seiner Stärke, hassten und verachteten ihn wegen seiner Grausamkeit und verspotteten und verbannten ihn wegen seiner Niederlage. \nDoch das Geschwätz der Schwachen ist bedeutungslos. Der Blick des Riesen gilt allein den Starken. \nAuf dem kargen Meer der Verbannung setzt er sein Leben als Einsatz ein und begibt sich auf die Suche nach der absoluten Kraft."
   },
   CollectionHall_98649_LockTip = {
-    Text = "Vollständig \"Gefallene der Riesen\" in Der Wanderer"
+    Text = "Abgeschlossen: Bewusstseinsdrift „Der Fall des Riesen“"
   },
   CollectionHall_98649_Title = {
     Text = "Aufbruch in eine neue Richtung"
@@ -8040,7 +8378,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Er erinnert sich an sie.\nDas Kind, das er während des Sturms fest in den Wickeln hielt, wurde schließlich von ihm selbst in den Abgrund geschickt - um es zusammen mit seinem Gewissen zu opfern, um den Traum des weißen Vogels zu erkaufen.\nDer schöne Traum, auf den er ein Leben lang gehofft hat, ist bereits wahr geworden, und nun ist es an der Zeit, die verbleibenden Jahre seines Lebens zu nutzen, um all seine dunklen Sünden zurückzuzahlen."
   },
   CollectionHall_98650_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 6-15"
+    Text = "Freigeschaltet nach Abschluss von Level 6–15"
   },
   CollectionHall_98650_Title = {
     Text = "Rückzahlung"
@@ -8049,7 +8387,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Trennung und Tod sind unausweichliche Bestandteile dieser Welt. \nBefreit von unzähligen Opfern und dem Tod, wanderst du einen verschwommenen, unsicheren Pfad entlang, und eine leichte Traurigkeit umschmeichelt dein Herz. Doch nachdem du die Menschen gesehen hast, die im Tod leben, und den König erblickt hast, der dem Tod ein sanftes Ende schenkt, fürchtest du das unbekannte Ende nicht mehr. \nEine violette Vergissmeinnicht blüht auf deiner Schulter und sendet dir aus der Ferne seinen Gruß. \nDu weißt: egal was geschieht, deine Heimkehr wird nicht einsam sein."
   },
   CollectionHall_98651_LockTip = {
-    Text = "Kapitel 3-10 der Ermittlungsoperation (Schwer) – Sternenkapitel wurde entsperrt"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“ im Schwierigkeitsgrad „Schwierig“"
   },
   CollectionHall_98651_Title = {
     Text = "Vergiss-mich-nicht-Abschied"
@@ -8058,7 +8396,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "“Im Namen eurer Freunde, eures Königs und des Herrn dieses Ruheortes lade ich euch ein – erwacht! Kehrt auf das Land eurer Sehnsucht zurück! Und jene, die die Ruhe unserer Lieben stören, sollen für immer vertrieben werden!“"
   },
   CollectionHall_98652_LockTip = {
-    Text = "Ermittlungsoperation: Sternenkapitel 3-11 wurde freigeschaltet"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“"
   },
   CollectionHall_98652_Title = {
     Text = "Zorn aller Geister"
@@ -8067,7 +8405,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Sie und Er konnten nicht coexistieren, also stach ein Dolch in zwei Herzen, das war ihr Opfer an die Gottheit."
   },
   CollectionHall_98653_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 6-15"
+    Text = "Freigeschaltet nach Abschluss von Level 6–15"
   },
   CollectionHall_98653_Title = {
     Text = "Tag der Geburt des Gottes"
@@ -8076,7 +8414,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Du hättest nie gedacht, dass ein Gespräch mit einem König mit einem gemeinsamen Tanz beginnen würde. \n Eine starke Invasion, zögernde Erkundung, Angriff und Verteidigung, Konfrontation und Zurückhaltung – im Wirbel eurer Kleiderschöße ringt ihr heimlich miteinander. \n Die geschickte Transaktion endet elegant mit dem letzten Abschiedsgruß. Die Haare des Königs fallen sanft herab, und in seinen von Nebel umschleierten Augen blitzt eine Spur von Vergnügen auf. \n Hm? Habe ich mich eben von ihm führen lassen, wie ein dressiertes Tier? \n"
   },
   CollectionHall_98654_LockTip = {
-    Text = "Kapitel 3-11 der Ermittlungsoperation „Sternenkapitel“ wurde entsperrt"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“"
   },
   CollectionHall_98654_Title = {
     Text = "Tango-Diplomatie"
@@ -8085,7 +8423,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Du hast das furchtbarste und gotteslästerliche Mahl gesehen, doch es war das zärtlichste Wiedersehen ihres Lebens."
   },
   CollectionHall_98655_LockTip = {
-    Text = "Kapitel 3-11 der Ermittlungsoperation \"Sternenkapitel\" wurde entsperrt"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“"
   },
   CollectionHall_98655_Title = {
     Text = "Knochenruhestätte"
@@ -8094,7 +8432,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Sterne bewegen sich nur wie gewohnt auf ihrer Bahn, während das Leben im Staub dadurch mehrfach gesunken ist."
   },
   CollectionHall_98656_LockTip = {
-    Text = "Freigeschaltet nach Abschluss von Ermittlungseinsatz 6-15"
+    Text = "Freigeschaltet nach Abschluss von Level 6–15"
   },
   CollectionHall_98656_Title = {
     Text = "Verzerrte Sterne"
@@ -8103,7 +8441,7 @@ Aus meinem Fragen kann ich auch keine Antwort finden.]]
     Text = "Gesicht an Gesicht mit der Hexe, die in einem Augenblick töten kann: Die Schwachen fürchten sie, verehren sie und folgen ihr, betend um Schutz. \nAber er nicht. \nEr sah diese Kraft, er sehnte sich nach dieser Kraft, und egal welchen Preis es kostet, er wird diese Kraft erhalten. \nDann wird er wieder aufsteigen und seinen Namen erneut in jedem Winkel der Länder der Philister verkünden."
   },
   CollectionHall_98657_LockTip = {
-    Text = "Vollständig \"Gefallene der Riesen\" in harter Schwierigkeit in Der Wanderer"
+    Text = "Abschluss des Wanderns „Der Fall der Riesen\" auf hartem Schwierigkeitsgrad"
   },
   CollectionHall_98657_Title = {
     Text = "Bestienambition"

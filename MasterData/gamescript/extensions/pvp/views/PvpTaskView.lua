@@ -145,8 +145,7 @@ function PvpTaskView:_GetTargetTaskSvrIdx()
 end
 
 function PvpTaskView:_GetParentTaskTidList()
-  do return DT.GetOriginalConstant end
-  return DT.GetOriginalConstant, "PVPRewardTask"
+  return DT.GetOriginalConstant("PVPRewardTask")
 end
 
 function PvpTaskView:_RefreshView()
@@ -206,8 +205,7 @@ function PvpTaskView:_FillParentTaskCell(cell, index)
 end
 
 function PvpTaskView:_GetParentTaskTitle(taskTid)
-  do return LT.Text, TaskCfgUtils.GetCfgField("Desc", taskTid) end
-  return LT.Text, TaskCfgUtils.GetCfgField("Desc", taskTid)
+  return LT.Text(TaskCfgUtils.GetCfgField("Desc", taskTid))
 end
 
 function PvpTaskView:_JumpToHeadTask()

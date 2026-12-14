@@ -220,8 +220,7 @@ function AIRLINE.open_login_webview(_ticket)
 end
 
 function AIRLINE.merge_info(info, pinfo)
-  do return AIRLINE.merge_helper, info end
-  return AIRLINE.merge_helper, info, pinfo
+  return AIRLINE.merge_helper(info, pinfo)
 end
 
 function AIRLINE.simple_token()
@@ -266,8 +265,7 @@ end
 
 function AIRLINE.get_api(api)
   local realapi = OFFICIAL_CONFIG.API[api]
-  do return HTTP.uri_join, OFFICIAL_CONFIG.url_base end
-  return HTTP.uri_join, OFFICIAL_CONFIG.url_base, realapi or api
+  return HTTP.uri_join(OFFICIAL_CONFIG.url_base, realapi or api)
 end
 
 AIRLINE:is_implemented({"ACCOUNT"})

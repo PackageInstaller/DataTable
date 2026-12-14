@@ -25,15 +25,13 @@ end
 
 local function _create_udp_data(msg_id, type, data)
   local msg_data = pack_msg_data.pack_data(pack_config.VERSION, msg_id, type, data)
-  do return pack_udp_data.pack_data, pack_config.VERSION, M.generate_udp_id(), type, pack_config.PKG_NAME end
-  return pack_udp_data.pack_data, pack_config.VERSION, M.generate_udp_id(), type, pack_config.PKG_NAME, msg_data
+  return pack_udp_data.pack_data(pack_config.VERSION, M.generate_udp_id(), type, pack_config.PKG_NAME, msg_data)
 end
 
 function M.create_heatbeat_pack()
   local data = "hi"
   local type = pack_config.TYPE.HEART_BEAT
-  do return _create_udp_data, M.generate_msg_id(), type end
-  return _create_udp_data, M.generate_msg_id(), type, data
+  return _create_udp_data(M.generate_msg_id(), type, data)
 end
 
 function M.create_userdata_pack(data, msg_id)
@@ -45,8 +43,7 @@ end
 function M.create_ack_pack(msg_id)
   local type = pack_config.TYPE.ACK
   local data = ""
-  do return _create_udp_data, msg_id, type end
-  return _create_udp_data, msg_id, type, data
+  return _create_udp_data(msg_id, type, data)
 end
 
 function M.parse_pack(receive_data)

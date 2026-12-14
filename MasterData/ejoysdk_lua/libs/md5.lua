@@ -7,19 +7,16 @@ local core = setmetatable({}, {
 function core.sumhexa(k)
   k = core.sum(k)
   return (string.gsub(k, ".", function(c)
-    do return string.format, "%02x", string.byte(c) end
-    return string.format, "%02x", string.byte(c)
+    return string.format("%02x", string.byte(c))
   end))
 end
 
 local function get_ipad(c)
-  do return string.char, BitUtil.bxor(c:byte(), 54) end
-  return string.char, BitUtil.bxor(c:byte(), 54)
+  return string.char(BitUtil.bxor(c:byte(), 54))
 end
 
 local function get_opad(c)
-  do return string.char, BitUtil.bxor(c:byte(), 92) end
-  return string.char, BitUtil.bxor(c:byte(), 92)
+  return string.char(BitUtil.bxor(c:byte(), 92))
 end
 
 function core.hmacmd5(data, key)
@@ -47,8 +44,7 @@ local meta = {
     local k = self:finish_md5()
     if k then
       return (string.gsub(k, ".", function(c)
-        do return string.format, "%02x", string.byte(c) end
-        return string.format, "%02x", string.byte(c)
+        return string.format("%02x", string.byte(c))
       end))
     end
     return ""

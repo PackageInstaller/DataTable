@@ -286,8 +286,7 @@ function MapItemTerrain:StopMonitedEffect()
 end
 
 function MapItemTerrain:GetMonitedEffect()
-  do return DT.GetConstant end
-  return DT.GetConstant, "MapNodeScanEffect"
+  return DT.GetConstant("MapNodeScanEffect")
 end
 
 function MapItemTerrain:PlayClickAnim()

@@ -17,11 +17,9 @@ function BonusCardModel:GetBonusShortTips(stageGroupTid, ...)
   end
   local textParams = table.pack(...)
   if table.next(textParams) ~= nil then
-    do return LT.Textf, key, ... end
-    return LT.Textf, key, ...
+    return LT.Textf(key, ...)
   end
-  do return LT.Text end
-  return LT.Text, key, ...
+  return LT.Text(key)
 end
 
 function BonusCardModel:GetBonusTipsViewContent(stageGroupTid)
@@ -45,8 +43,7 @@ function BonusCardModel:GetBonusRateByStageGroupTid(stageGroupTid, assistAwaker,
   if not list then
     return
   end
-  do return self.GetBonusRateByBonusTidList, self, list, assistAwaker end
-  return self.GetBonusRateByBonusTidList, self, list, assistAwaker, assistItems
+  return self:GetBonusRateByBonusTidList(list, assistAwaker, assistItems)
 end
 
 function BonusCardModel:GetBonusByStageGroupTid(stageGroupTid)
@@ -108,8 +105,7 @@ function BonusCardModel:GetAwakerRateByBonusTid(bonusTid, assistAwaker)
     local len = math.min((assistAwaker.potencyLevel or 0) + 1, #bonusCfg.AssistPotencyBonusRatio)
     assistAwakerRate = bonusCfg.AssistPotencyBonusRatio and bonusCfg.AssistPotencyBonusRatio[len] or 0
   end
-  do return math.max, awakerRate or 0 end
-  return math.max, awakerRate or 0, assistAwakerRate or 0
+  return math.max(awakerRate or 0, assistAwakerRate or 0)
 end
 
 function BonusCardModel:GetWeaponRateByBonusTid(bonusTid, assistAwaker, assistItems)
@@ -145,8 +141,7 @@ function BonusCardModel:GetWeaponRateByBonusTid(bonusTid, assistAwaker, assistIt
       end
     end
   end
-  do return math.max, weaponRate or 0 end
-  return math.max, weaponRate or 0, assistWeaponRate or 0, pairs(AwakerDataUtils.GetWeaponSlotData(assistAwaker))
+  return math.max(weaponRate or 0, assistWeaponRate or 0)
 end
 
 function BonusCardModel:GetActivityShopRateByBonusTid(bonusTid)

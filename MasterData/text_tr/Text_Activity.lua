@@ -15,7 +15,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n \"Merhemlerin Piskoposu\" etkinliği süresince Koruyucular, Salvador'u içeren sistem tarafından önceden ayarlanmış takım dizilişini kullanarak belirlenmiş aşamaları sınırsız sayıda deneyimleyebilir.\nEtkinlik aşamalarını deneyimlerken Takım Dizilişindeki Uyandırıcı değiştirilemez. \n<Title:Etkinlik Ödülleri>\n Aşama görevini ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödüllerini talep edebilirsiniz."
   },
   Activity_116469_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_116470_ActivityName = {
     Text = "Ebedi Gündüzün Son Gecesi"
@@ -27,7 +27,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Kutsama Ayini\" Alınabilir."
   },
   Activity_116470_ActivityTips = {
-    Text = "<Title:Etkinlik Genel Bakış>\n1. Etkinlik süresince, Gözetmenler, süreli oynanış \"Kaynaşan Acı Kan\" ve \"Başarı Ödülleri\" aracılığıyla etkinlik para birimleri \"Huzura Varış Adağı\", \"Tövbe Sunusu\" ve \"Sadakat Sunusu\" nu toplayabilir. \"Huzura Varış Adağı\", \"Tövbe Sunusu\" ve \"Sadakat Sunusu\", \"Kutsama Ayini\" içinde, etkinliğe özel SR Kader Çarkı \"Divus’un Çehresi\", Lümen Çekirdeği, Saf Çekirdek ve daha fazlasını satın almak için kullanılabilir. \n2. Etkinlik süresince, \"Düş Diyarı: Göklerin Ötesinde·Bölüm II\" ye Süreli ücretsiz erişim sunulacaktır. Etkinlik başarılarını tamamlamak, etkinliğe özel avatar \"Gümüş Anahtar Adına: Pollux\" u da kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 20 Ekim, 9:00 - 3 Kasım, 9:00(GMT+8) arasında tüm etkinlik oynanışlarına katılınabilir. \n2. 3 Kasım, 9:00 - 10 Kasım, 9:00(GMT+8) arasında yalnızca \"Kutsama Ayini\" ve Başarı Ödülleri’ne katılınabilir. \n\n<Title:Kaynaşan Acı Kan>\n1. \"Kaynaşan Acı Kan\" 7 aşamadan oluşur, her gün 1 aşama kendiliğinden açılır. \n2. Her meydan okuma 120 Menophin tüketir ve başarılı bir meydan okuma etkinlik para birimi kazandırır. \n3. Bir aşama tamamlandıktan sonra, o aşama için \"Yeniden Canlandır\" işlevi açılır. Lütfen dikkat: \"Yeniden Canlandır\" işlevini kullanmak Yakınlık kazandırmaz. \n4. Aşamaları daha kolay geçmek için Alumnis kullanabilirsiniz. \n\n<Title:Anı Girdabı>\n Etkinlik başladıktan sonra, her saat otomatik olarak 60 \"Huzura Varış Adağı\" alacaksınız; en fazla 25 saatlik birikim yapılabilir. \n\n<Title:Kutsama Ayini>\n1. \"Kutsama Ayini\" nin üç dükkânı vardır ve açılış zamanları şöyledir:\n \"Bedenin Arınması\": 20 Ekim 9:00’da açılır.\n \"Ruhun Tövbesi\": 21 Ekim 9:00’da açılır.\n \"Günahların Arındırılması\": 22 Ekim 9:00’da açılır. \n2. Her takas, 750 \"Huzura Varış Adağı\"/\"Tövbe Sunusu\"/\"Sadakat Sunusu\" tüketir ve stüdyodan rastgele beş eşya ödülü elde edilir. \n3. Her stüdyodaki eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlamalar, \"Özel Eşyalar\"ın kalan miktarını azami sınıra geri yükleyebilir; özel kurallar aşağıdaki gibidir: \n(1) İlk 2 sıfırlama için: Kalan \"Özel Eşyalar\" olmadığında, Gözetmen sıfırlamayı seçebilir; bu, \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın kalan miktarlarını azami sınıra geri yükler; ya da takasa devam edebilir. Kalan \"Sıradan Eşyalar\" kalmadığında, takasa devam etmek için mutlaka sıfırlama yapılmalıdır. \n(2) 3. sıfırlamadan itibaren: Yalnızca kalan \"Sıradan Eşyalar\" kalmadığında sıfırlama yapılabilir. Sıfırlama, \"Sıradan Eşyalar\"ın kalan miktarını azami sınıra geri yükler ve \"Özel Eşyalar\" artık sıfırlanmaz. \n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olan(dizilimde bulunmaları gerekmez) Gözetmenler, \"Kaynaşan Acı Kan\" görevlerinden \"Huzura Varış Adağı\", \"Tövbe Sunusu\" ve \"Sadakat Sunusu\" için ek düşüş bonusları elde edebilir. Özel bonuslar şöyledir:\nUyanan \"Pollux\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\nSSR Kader Çarkı \"Bükülmüş Şövalye Baladı\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\nSR Kader Çarkı \"Divus’un Çehresi\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50. \n2. Farklı Uyananların veya Kader Çarklarının \"etkinlik bonusları\" kümülatif olarak hesaplanır. \n3. Özellikle, Delilik Zorluğu’nun ilk tamamlama ödülleri \"etkinlik bonusları\" ndan etkilenmez. \n\n<Title:Düş Diyarı>\n1. Etkinlik süresince, \"Düş Diyarı: Göklerin Ötesinde·Bölüm II\"ücretsiz olarak açılabilir. \n2. Etkinlik sona erdikten sonra, \"Düş Diyarı: Göklerin Ötesinde·Bölüm II\" nin soruşturma ilerlemesi korunacaktır. Etkinlik sırasında tamamlanmamış soruşturma olaylarının etkinlik süresinde tamamlanması, etkinlik dönemiyle tutarlı soruşturma ödülleri kazandıracaktır. \"Düş Diyarı: Göklerin Ötesinde·Bölüm II\" etkinlik sırasında açılmadıysa, etkinlikten sonra da \"Gerçeklik Sınırı\"*7 tüketilerek açılabilir. \n3. Etkinlik sırasında olsun ya da olmasın, \"Düş Diyarı: Göklerin Ötesinde·Bölüm II\" nin tamamlanması \"Posse: Kanayan Kutsal Kalp\" kazandıracaktır."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular; süreli \"Paylaşılan Acı Kan\" oyun modu ve \"Başarım Ödülleri\" aracılığıyla etkinlik para birimleri olan \"Seyirci Adağı\", \"Tövbekâr Adak\" ve \"Adanmış Adak\" toplayabilirler. \"Seyirci Adağı\", \"Tövbekâr Adak\" ve \"Adanmış Adak\"; etkinliğe özel SR Kader Çarkı \"Tanrısal Çehre\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlasını içeren \"Kutsama Ayini\" mağazasından eşyalar satın almak için kullanılabilir.\n2. Etkinlik boyunca \"Düş Diyarı: Göklerin Ötesinde: Bölüm II\" sınırlı bir süre için ücretsiz erişilebilir olacaktır. Etkinlik başarımlarını tamamlamak ayrıca etkinliğe özel \"Gümüş Anahtarla: Pollux\" avatarını kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 20 Ekim saat 09:00 - 3 Kasım saat 09:00 (GMT+8) arasında tüm etkinlik oyun modlarına katılınabilir.\n2. 3 Kasım saat 09:00 - 10 Kasım saat 09:00 (GMT+8) arasında yalnızca \"Kutsama Ayini\" ve Başarım Ödüllerine katılınabilir.\n\n<Title:Paylaşılan Acı Kan>\n1. \"Paylaşılan Acı Kan\", her gün 1 aşaması otomatik olarak açılan 7 aşamadan oluşur.\n2. Her meydan okuma 120 Menofin harcar ve başarılı bir meydan okuma etkinlik para birimi kazandırır.\n3. Bir aşamayı tamamladıktan sonra o aşama için \"Yeniden Canlandırma\" işlevi açılacaktır. Lütfen unutmayın: \"Yeniden Canlandırma\" işlevini kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay tamamlamak için Mezunlar desteğini kullanabilirsiniz.\n\n<Title: Hafıza Girdabı>\n Etkinlik başladıktan sonra en fazla 25 saat birikebilecek şekilde saatte 60 \"Seyirci Adağı\" otomatik olarak kazanırsınız.\n\n<Title:Kutsama Ayini>\n1. \"Kutsama Ayini\"nin açılış zamanları şu şekilde olan üç mağazası vardır:\n\"Bedenin Arınması\": 20 Ekim saat 09:00'da açılır.\n\"Ruhun Nedameti\": 21 Ekim saat 09:00'da açılır.\n\"Günahların Bedeli\": 22 Ekim saat 09:00'da açılır.\n2. Her takas 750 \"Seyirci Adağı\"/\"Tövbekâr Adak\"/\"Adanmış Adak\" harcar ve atölyeden rastgele beş eşya ödülü kazandırır.\n3. Her bir atölyedeki eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlamalar \"Özel Eşyalar\"ın kalan miktarını maksimum sınıra geri getirebilir, özel kurallar şu şekildedir:\n(1) İlk 2 sıfırlama için: Kalan \"Özel Eşyalar\" tükendiğinde Koruyucu sıfırlamayı seçebilir; bu, kalan \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" miktarını maksimum sınıra geri getirir; ya da takas yapmaya devam edebilir. Kalan \"Sıradan Eşyalar\" kalmadığında, takasa devam etmek için mutlaka sıfırlama yapılmalıdır.\n(2) 3. sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\" kalmadığında yapılabilir. Sıfırlama, kalan \"Sıradan Eşyalar\" miktarını maksimum sınıra geri getirecek ve \"Özel Eşyalar\" artık sıfırlanmayacaktır.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyandırıcılar veya Kader Çarklarına sahip olan (kadroda bulunması gerekmez) Koruyucular, \"Paylaşılan Acı Kan\"daki görevlerden ek \"Seyirci Adağı\", \"Tövbekâr Adak\" ve \"Adanmış Adak\" düşürme bonusu kazanabilirler. Özel bonuslar şu şekildedir:\nUyandırıcı \"Pollux\": Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\nSSR Kader Çarkı \"Çarpık Şövalye Baladı\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\nSR Kader Çarkı \"Tanrısal Çehre\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n2. Farklı Uyandırıcıların veya Kader Çarklarının \"etkinlik bonusları\" birikimli olarak hesaplanacaktır.\n3. Özellikle, Delilik Zorluğu'nun ilk tamamlama meydan okuma ödülleri \"etkinlik bonuslarından\" etkilenmeyecektir.\n\n<Title:Düş Diyarı>\n1. Etkinlik boyunca \"Düş Diyarı: Göklerin Ötesinde: Bölüm II\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Düş Diyarı: Göklerin Ötesinde: Bölüm II\" keşif ilerlemesi korunacaktır. Etkinlik sırasında tamamlanmamış keşif olaylarını tamamlamak, etkinlik dönemiyle tutarlı keşif ödülleri kazandıracaktır. \"Düş Diyarı: Göklerin Ötesinde: Bölüm II\" etkinlik sırasında açılmadıysa, etkinlik sonrasında \"Gerçeklik Başlangıç Noktası\" *7 harcanarak yine de açılabilir.\n3. Etkinlik sırasında olup olmadığına bakılmaksızın \"Düş Diyarı: Göklerin Ötesinde: Bölüm II\"yi tamamlamak \"Müfreze: Kutsal Kanayan Kalp\" kazandıracaktır."
   },
   Activity_116470_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -39,7 +39,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik Kuralları:\n1. Koruyucular belirlenen arşiv görevlerini tamamladıktan sonra \"Yeni Yolculuğun Başlangıcı\" etkinliğinden ödülleri talep edebilir.\n2. \"Premium Arşivler\" açıldıktan sonra görev tamamlandığında ek ödüller talep edilebilir.\n3. Bu \"Premium Arşivler\"in satın alma süresi sınırlıdır ve son tarihten sonra satın alınamaz. Koruyucular 3 Kasım saat 09:00'dan önce bilinçli bir şekilde satın alma yapmalıdır.\n4. Lütfen dikkat: Bu etkinlik süresince açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucuların mantıklı harcama yapması tavsiye edilir."
   },
   Activity_116765_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_116818_ActivityName = {
     Text = "Kadere Karşı: II"
@@ -51,10 +51,10 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi."
   },
   Activity_116818_ActivityTips = {
-    Text = "<Title: Kadere Karşı: II>\n\"Kadere Karşı: II\" etkinliği, Kadim Vizyon ile doğrudan yüzleşilen, tekrar meydan okunamayan 7 aşamadan oluşur. İlk iki günde birer aşama açılır, üçüncü gün üç aşama açılır ve sonrasında her gün bir ek aşama açılır.\nİlgili Astral Kadim Vizyon'u her yenişinizde bir ödül alırsınız.\nHer Astral Kadim Vizyon türünün çok sayıda Avatarı vardır. Herhangi bir tür bir Koruyucu tarafından yenildiğinde, \"Kalan Sayısı\" 1 azalır. Kalan Sayısı sıfıra ulaştığında, o aşama kalıcı olarak kapanır.\nHer aşama farklı Kalıntılar sağlayarak size güçlü bonuslar verir.\nTüm aşamalar bir Yardım gerektirir. Takip ettiğiniz her Koruyucu, etkinlik boyunca size yalnızca bir kez yardım edebilir. Yardım kullanmak, nihai Afinite ödülünü temel ödülün %50'si kadar artırır.\nHer Uyandırıcı ve Kader Çarkı günde yalnızca bir kez konuşlandırılabilir.\nBu etkinliğe katılmak için Koruyucuların Operasyon 2-9'u tamamlamış olması gerekir.\n\n<Title: Seviye Telafisi>\n\"Kadere Karşı: II\" tüm Koruyucuların omuz omuza savaşabilmesini sağlamak için bir Seviye Telafisi sistemi içerir!\nTelafi kuralları şu şekildedir:\nOperasyon ekibinde, 60. seviyenin altındaki Uyandırıcı bedenleri meydan okuma için Seviye 60'a telafi edilecektir.\n5. seviyenin altındaki Uyandırıcı beceri seviyeleri meydan okuma için Seviye 5'e telafi edilecektir.\n6. seviyenin altındaki Uyandırıcı \"Delilik Alameti\" seviyeleri meydan okuma için Seviye 6'ya telafi edilecektir.\n5. seviyenin altındaki Uyandırıcı \"Ruh Dövme Yeteneği\" seviyeleri meydan okuma için Seviye 5'e telafi edilecektir.\nKoruyucu seviyeniz 60'ın altındaysa, meydan okuma için Seviye 60'a telafi edilecektir.\n\n<Title: Özel Operasyonlar>\n1. \"Özel Operasyonlar: Göksel Arya\" etkinliği, etkinlik süresince ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra, \"Özel Operasyonlar: Göksel Arya\" operasyon ilerlemeniz korunur. Tamamlanmamış operasyon etkinliklerini tamamlayarak etkinlik ödüllerini almaya devam edebilirsiniz. Etkinlik sırasında Özel Operasyonları açmadıysanız, önce \"Operasyon- Astral Hükümdarlık- Dördüncü Bölüm\"ü tamamlamanız ve \"Göksel Arya\"yı açmak için 7 \"Gerçeklik Başlangıç Noktası\" harcamanız gerekir.\n3. İster etkinlik sırasında ister sonrasında olsun, \"Özel Operasyonlar: Göksel Arya\"yı tamamlamak size \"Müfreze: Kavuşma Dileği\" ödülünü verecektir."
+    Text = "<Title: Kıyamete Karşı: II>\n\"Kıyamete Karşı: II\", doğrudan Kadim Görüş ile yüzleşilen ve tekrar meydan okunamayan 7 aşama içerir. İlk iki gün sırasıyla birer aşama, üçüncü gün üç aşama ve sonrasında her gün ek bir aşama açılır.\nİlgili Astral Kadim Görüş'ü her mağlup ettiğinde bir ödül alırsın.\nHer Astral Kadim Görüş türünün çok sayıda Avatarı vardır. Herhangi bir tür bir Koruyucu tarafından mağlup edildiğinde \"Kalan Sayı\" 1 azalır. Kalan Sayı sıfıra ulaştığında o aşama kalıcı olarak kapanır.\nHer aşama, sana güçlü bonuslar sağlayan farklı Kalıntılar sunar.\nTüm aşamalar bir Destek gerektirir. Takip ettiğin her Koruyucu etkinlik boyunca sana yalnızca bir kez destek olabilir. Destek kullanmak, nihai Afinite ödülünü temel ödülün %50'si kadar artırır.\nHer Uyandırıcı, WoD ve Müfreze her gün yalnızca bir kez konuşlandırılabilir.\nKoruyucuların bu etkinliğe katılabilmesi için Operasyon 2-9'u tamamlamış olması gerekir.\n\n<Title: Seviye Telafisi>\n\"Kıyamete Karşı: II\", tüm Koruyucuların yan yana savaşabilmesini sağlamak için bir Seviye Telafisi sistemi içerir!\nTelafi kuralları şu şekildedir:\nOperasyon takımında seviyesi 60'ın altında olan Uyandırıcı bedenleri, meydan okuma için Seviye 60'a telafi edilecektir.\n5'in altındaki Uyandırıcı beceri seviyeleri, meydan okuma için Seviye 5'e telafi edilecektir.\n6'nın altındaki Uyandırıcı \"Delilik Alameti\" seviyeleri, meydan okuma için Seviye 6'ya telafi edilecektir.\n5'in altındaki Uyandırıcı \"Ruh Dövme Yeteneği\" seviyeleri, meydan okuma için Seviye 5'e telafi edilecektir.\nKoruyucu seviyen 60'ın altındaysa meydan okuma için Seviye 60'a telafi edilecektir.\n\n<Title:Özel Harekat>\n1. \"Özel Harekat: Göksel Arya\" etkinliği, etkinlik süresince ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Özel Harekat: Göksel Arya\" operasyon ilerlemen korunur. Tamamlanmamış operasyon etkinliklerini tamamlayarak etkinlik ödüllerini kazanmaya devam edebilirsin. Etkinlik sırasında Özel Harekat'ı açmadıysan \"Göksel Arya\" kilidini açmak için önce \"Operasyon- Yıldız Hükümranlığı- Dördüncü Bölüm\"ü tamamlamalı ve 7 \"Gerçeklik Başlangıç Noktası\" harcamalısın.\n3. İster etkinlik sırasında ister sonrasında olsun, \"Özel Harekat: Göksel Arya\"yı tamamlamak sana \"Müfreze: Kavuşma Dileği\" kazandıracaktır."
   },
   Activity_116818_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+    Text = "Sınırlı Süreli Özel Etkinlik!"
   },
   Activity_117836_ActivityName = {
     Text = "Kırmızılı Madam"
@@ -92,6 +92,12 @@ local Text_Activity = readonly({
   Activity_119663_ActivityTips = {
     Text = "<Title:Etkinlik Kuralları>\n\"Bereket Nefesi\" etkinliği süresince, Koruyucular Thais içeren sistem tarafından hazırlanmış takımları kullanarak belirlenen bölümleri sınırsız sayıda deneyimleyebilir.\nEtkinlik bölümlerini oynarken, takım dizilişindeki Uyandırıcı üzerinde değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nBir bölüm meydan okumasını ilk kez başarıyla tamamladıktan sonra, etkinlik arayüzünden deneme ödüllerini talep edebilirsiniz."
   },
+  Activity_119664_ActivityName = {
+    Text = "Divus: Oniks Tüy"
+  },
+  Activity_119664_ActivityTips = {
+    Text = "<Title:Etkinlik Kuralları>\n\"Divus: Oniks Tüy\" etkinliği süresince Koruyucular, Castor'u içeren sistem tarafından önceden ayarlanmış takımı kullanarak belirlenmiş aşamaları sınırsız sayıda deneyimleyebilir.\nEtkinlik aşamalarında Takım Dizilişindeki Uyandırıcılar değiştirilemez.\n<Title:Etkinlik Ödülleri>\nBir aşama görevini ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödülü talep edilebilir."
+  },
   Activity_119693_ActivityName = {
     Text = "Gümüş Anahtar Adına"
   },
@@ -102,7 +108,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\nEtkinlik süresince, her Koruyucu Müfreze becerisini 200 kez kullandıktan sonra 8 sınırlı SSR Uyandırıcı arasından 1 Uyandırıcı seçebilir.\nListe şunları içerir: Doll: Cehennem, Clementine, Corposant, Castor, Doresain, Kathigu-Ra, Pickman ve Pollux.\nBir Koruyucu zaten sahip olduğu bir Uyandırıcıyı seçtiğinde, sonraki kopyalar (2. ile 16. arası) 1 Uyandırıcı Parçası ve 50 Kök Tortusu'na dönüştürülür.\n17. kopyadan itibaren, sınırlı SSR Uyandırıcı 2 Rafine Gnosis Parçası, 6 Gnosis Parçası ve 250 Kök Tortusu'na dönüştürülür."
   },
   Activity_119693_BannerText = {
-    Text = "Ücretsiz Sınırlı Uyandıran"
+    Text = "Ücretsiz Sınırlı Uyandırıcı"
   },
   Activity_119694_ActivityName = {
     Text = "Şafak Getiren'in Rehberliği"
@@ -111,7 +117,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n1. Koruyucular, belirlenen arşiv görevlerini tamamladıktan sonra \"Şafak Getiren'in Rehberliği\" bölümünden ödülleri talep edebilir.\n2. \"Premium Arşivler\" açıldıktan sonra, görev tamamlandığında ek ödüller talep edilebilir.\n3. Bu \"Premium Arşivler\" satın alımı süre sınırlıdır ve son tarihten sonra satın alınamaz. Koruyucuların 26 Ocak sabah 09:00'dan önce satın alma kararlarını dikkatli bir şekilde vermeleri gerekmektedir.\n4. Lütfen dikkat: Bu etkinlik sırasında açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucuların mantıklı harcama yapmaları tavsiye edilir."
   },
   Activity_119694_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_119857_ActivityName = {
     Text = "Uyuyan Hükümdar"
@@ -144,13 +150,13 @@ local Text_Activity = readonly({
     Text = "Etkinlik Sona Erdi. Şu anda yalnızca \"Mouchette'in Kulübesi\" Alınabilir."
   },
   Activity_122195_ActivityTips = {
-    Text = "<Title:Etkinlik Genel Bakış>\n1. Etkinlik süresince, Muhafızlar sınırlı süreli “Kayıp Benlik” ve “Başarı Ödülleri” oynanışları aracılığıyla etkinlik para birimleri olan \"Sis\" Görüşü, \"Sis\" Rüyası ve \"Sis\" Özü toplayabilir. \"Sis\" Görüşü, \"Sis\" Rüyası ve \"Sis\" Özü, Mouchette'in Kulübesi’nde etkinliğe özel SR Kader Çarkı “Zekânın Işığı”, Lümen Çekirdeği, Saf Çekirdek ve daha fazlasını içeren eşyaları satın almak için kullanılabilir. \n2. Etkinlik süresince, “Çok Boyutlu Bağlantı: Gümüş ve Kanın Vaftizi” geçici olarak ücretsiz açılacaktır. Etkinlik başarılarını tamamlamak, sana etkinliğe özel avatar “Gümüş Anahtar Adına: Mouchette”i de kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 29 Aralık, 9:00 - 12 Ocak, 9:00 (GMT+8), tüm etkinlik oynanışlarına erişilebilecektir. \n2. 12 Ocak, 9:00 - 19 Ocak, 9:00 (GMT+8), yalnızca “Mouchette'in Kulübesi” ve Başarı Ödülleri erişilebilir olacaktır. \n\n<Title:Kayıp Benlik>\n1. “Kayıp Benlik” 7 aşamadan oluşur ve her gün 1 aşama otomatik olarak açılır. \n2. Her meydan okuma 120 Menophin tüketecek, başarılı meydan okumalar etkinlik para birimi kazandıracaktır. \n3. Bir aşamayı temizledikten sonra, o aşama için “Yeniden Canlandır” özelliği açılır. Lütfen dikkat: “Yeniden Canlandır” özelliğini kullanmak Yakınlık kazandırmaz. \n4. Aşamaları daha kolay geçmek için Mezun Yardımı’nı kullanabilirsin. \n\n<Title:Mouchette'in Kulübesi>\nMouchette'in Kulübesi’nde aşağıdaki zamanlarda açılan üç dükkân vardır: \n “Malzeme Deposu”: 29 Aralık, 9:00’da açılır. \n “Rüya Odası”: 30 Aralık, 9:00’da açılır. \n “Öz Atölyesi”: 31 Aralık, 9:00’da açılır. \nDükkânlarda doğrudan satın almak üzere eşyaları seçebilirsin. \n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyananlar’a veya Kader Çarkları’na sahip olan (savaşa sokulmaları gerekmez) Muhafızlar, “Kayıp Benlik” sahne görevlerinde \"Sis\" Görüşü, \"Sis\" Rüyası ve \"Sis\" Özü için ek düşüş bonusları elde edebilir; özel bonuslar şöyledir: \n Uyanan “Mouchette”: Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50. \n SSR Kader Çarkı “Kıyamet Azgınlığı”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50. \n SR Kader Çarkı “Zekânın Işığı”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50. \n2. Farklı Uyananlar’ın veya Kader Çarkları’nın “Etkinlik Bonusları” kümülatif olarak hesaplanır. \n3. Özellikle, Delilik Zorluğu için ilk tamamlama meydan okuma ödülleri “Etkinlik Bonusları”ndan etkilenmeyecektir. \n\n<Title:Çok Boyutlu Bağlantı>\n1. Etkinlik süresince, “Çok Boyutlu Bağlantı: Gümüş ve Kanın Vaftizi” ücretsiz olarak açılabilir. \n2. Etkinlik sona erdikten sonra, “Çok Boyutlu Bağlantı: Gümüş ve Kanın Vaftizi” için Soruşturma ilerlemesi korunacaktır. Etkinlik süresince tamamlanmamış Soruşturma Olaylarını tamamlamak, etkinlik dönemindekiyle aynı Soruşturma ödüllerini kazandıracaktır. “Çok Boyutlu Bağlantı: Gümüş ve Kanın Vaftizi” etkinlik sırasında açılmamışsa, etkinlikten sonra da 3 adet “Gerçeklik Sınırı” harcayarak açılabilir. \n3. Etkinlik sırasında olsun ya da olmasın, “Çok Boyutlu Bağlantı: Gümüş ve Kanın Vaftizi”ni temizlemek “Çete: Sis Diyarından” ödülünü kazandıracaktır."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, süreli oynanış \"Kayıp Benlik\" ve \"Başarım Ödülleri\" üzerinden etkinlik para birimi \"Sisli Kabuk\", \"Sisli Rüya\" ve \"Sisli Öz\" toplayabilir. \"Sisli Kabuk\", \"Sisli Rüya\" ve \"Sisli Öz\", \"Mouchette'in Kulübesi\"nde etkinliğe özel SR Kader Çarkı \"Akıl Işığı\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlası dâhil olmak üzere eşyalar satın almak için kullanılabilir.\n2. Etkinlik boyunca \"Çoklu Evren Bağlantısı: Gümüş ve Kan Vaftizi\" geçici olarak ücretsiz açılacaktır. Etkinlik başarımlarını tamamlamak size ayrıca etkinliğe özel avatar \"Gümüş Anahtarla: Mouchette\" kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 29 Aralık 09:00 - 12 Ocak 09:00 (GMT+8) tarihleri arasında tüm etkinlik oynanışı erişilebilir olacaktır.\n2. 12 Ocak 09:00 - 19 Ocak 09:00 (GMT+8) tarihleri arasında yalnızca \"Mouchette'in Kulübesi\" ve Başarım Ödülleri mevcut olacaktır.\n\n<Title:Kayıp Benlik>\n1. \"Kayıp Benlik\", her gün 1 aşaması otomatik olarak açılan 7 aşamadan oluşur.\n2. Her mücadele 120 Menofin tüketir ve başarılı mücadeleler etkinlik para birimi kazandırır.\n3. Bir aşamayı tamamladıktan sonra o aşama için \"Yeniden Canlandırma\" özelliği açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" özelliğini kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay geçebilmek için Mezun Yardımı kullanabilirsiniz.\n\n<Title:Mouchette'in Kulübesi>\n\"Mouchette'in Kulübesi\"nde aşağıdaki saatlerde açılan üç dükkân bulunur:\n \"Malzeme Mahzeni\": 29 Aralık saat 09:00'da açılır.\n \"Rüya Odası\": 30 Aralık saat 09:00'da açılır.\n \"Öz Atölyesi\": 31 Aralık saat 09:00'da açılır.\nDükkânlardan doğrudan satın almak için eşyaları seçebilirsiniz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Kayıp Benlik\" aşama görevlerinde \"Sisli Kabuk\", \"Sisli Rüya\" ve \"Sisli Öz\" için ek düşürme bonusları kazanabilir; özel bonuslar şu şekildedir:\n \"Mouchette\" Uyandırıcısı: Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n SSR Kader Çarkı \"Kıyamet Kudurgası\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n SR Kader Çarkı \"Akıl Işığı\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n2. Farklı Uyandırıcıların veya Kader Çarklarının \"Etkinlik Bonusları\" birikimli olarak hesaplanır.\n3. Özellikle Delilik Zorluğu için ilk tamamlama mücadelesi ödülleri \"Etkinlik Bonusları\"ndan etkilenmez.\n\n<Title:Çoklu Evren Bağlantısı>\n1. Etkinlik boyunca \"Çoklu Evren Bağlantısı: Gümüş ve Kan Vaftizi\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Çoklu Evren Bağlantısı: Gümüş ve Kan Vaftizi\" için operasyon ilerlemesi korunacaktır. Etkinlik süresince tamamlanmamış operasyon olaylarını tamamlamak, yine etkinlik sırasındaki operasyon ödüllerini kazandıracaktır. \"Çoklu Evren Bağlantısı: Gümüş ve Kan Vaftizi\" etkinlik sırasında açılmadıysa, etkinlikten sonra 3 adet \"Gerçeklik Başlangıç Noktası\" tüketilerek açılabilir.\n3. Etkinlik sırasında olup olmadığına bakılmaksızın, \"Çoklu Evren Bağlantısı: Gümüş ve Kan Vaftizi\"ni tamamlamak \"Müfreze: Sis Diyarından\" kazandıracaktır."
   },
   Activity_122195_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_122196_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_122520_ActivityName = {
     Text = "Yağmur Kasabasının Hayaleti·Etkinlik Yeniden Gösterim"
@@ -162,13 +168,13 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Artık yalnızca \"Cadının Hazinesi\"ne katılabilirsin."
   },
   Activity_122520_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli \"Cadının Dükkânı\" oynanışı ve \"Başarı Ödülleri\" aracılığıyla etkinlik para birimi toplayabilir. Etkinlik para birimi, \"Cadının Hazinesi\"nde, etkinliğe özel SR Kader Çarkı \"Cadının Geniş Kenarlı Şapkası\", Felsefe Taşı, Saf Çekirdek, Lümen Çekirdeği ve daha fazlasını içeren eşya ödülleriyle takas edilebilir.\n2. Etkinlik süresince \"Özel Görev Kayıtları: Yağmurlu Kasabanın Gölgesi\" ücretsiz olarak erişime açılacak, ve etkinlik başarılarını tamamlamak size ayrıca \"Gümüş Anahtar Adına: \"Daffodil\"\" etkinliğe özel avatarını kazandıracaktır!\n\n<Title:Etkinlik Zamanı>\n1. 12 Ocak, 9:00 (GMT+8) - 26 Ocak, 9:00 (GMT+8) arasında tüm etkinlik içeriklerine katılım mümkündür.\n2. 26 Ocak, 9:00 (GMT+8) - 2 Şubat, 9:00 (GMT+8) arasında yalnızca \"Cadının Hazinesi\" ve \"Başarı Ödülleri\" erişime açık kalacak, diğer içerikler sona erecek ve katılım mümkün olmayacaktır.\n\n<Title: Cadının Dükkânı>\n1. \"Cadının Dükkânı\" 5 seviyeden oluşur; her 2 günde bir seviye otomatik olarak açılır.\n2. Her meydan okuma 120 Nöropeptid puanı tüketecek, ve başarılı meydan okumalar etkinlik para birimi kazandıracaktır.\n3. Bir seviye tamamlandıktan sonra, o seviye için \"Reenact\" özelliği açılır. Lütfen dikkat: \"Reenact\" özelliğini kullanmak senkronizasyon oranı kazandırmaz.\n4. Seviyeleri daha kolay geçmek için Mezun Yardımı’nı kullanabilirsiniz.\n\n<Title: Etkinlik Bonusu>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olan (savaşta bulunmaları gerekmez) Muhafızlar, \"Cadının Dükkânı\" görevinde \"Solgun Canavar Kafatası\", \"Gölge Canavar Kafatası\" ve \"Kızıl Canavar Kafatası\" ödülleri için ek düşüş bonusları alabilir; özel bonuslar şöyledir:\n Uyanan \"\"Daffodil\"\": Uyanış 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n SSR Çark \"Most Precious Collection\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n SR Çark \"Cadının Geniş Kenarlı Şapkası\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n2. Farklı Uyananlar veya Kader Çarklarının \"Etkinlik Bonusları\" kümülatif olarak hesaplanır.\n3. Özellikle, Çılgınlık Zorluğu meydan okumasının ilk tamamlama ödülleri \"Etkinlik Bonusları\"ndan etkilenmeyecektir.\n\n<Title: Cadının Hazinesi>\n1. Üç \"Cadının Hazinesi\" vardır ve açılış zamanları şöyledir:\n \"Kaygı Giderici Eşyalar\": 12 Ocak, 9:00 - 2 Şubat, 9:00.\n \"Görkemli Hazineler\": 14 Ocak, 9:00 - 2 Şubat, 9:00.\n \"Koleksiyonluk Nadirlikler\": 16 Ocak, 9:00 - 2 Şubat, 9:00.\n2. Her takas, 750 \"Solgun Canavar Kafatası\"/\"Gölge Canavar Kafatası\"/\"Kızıl Canavar Kafatası\" tüketerek hazineden rastgele beş eşya ödülü verir.\n3. Her hazinedeki eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlamalar sırasında, belirtilen eşya ödüllerinin kalan miktarı azami sınıra döndürülebilir; ayrıntılı kurallar şöyledir:\n(1) İlk iki sıfırlama için: Kalan \"Özel Eşyalar\" olmadığında, Muhafız sıfırlamayı seçebilir. Sıfırlama sonrasında hem \"Özel Eşyalar\"ın hem de \"Sıradan Eşyalar\"ın kalan miktarları azami sınıra döner; ya da Muhafız takasa devam etmeyi seçebilir ve \"Sıradan Eşyalar\" da tükendiğinde, takasa devam etmek için mutlaka sıfırlama yapılmalıdır.\n(2) Üçüncü sıfırlamadan itibaren: Yalnızca kalan \"Sıradan Eşyalar\" kalmadığında sıfırlama yapılabilir; bu işlem, \"Sıradan Eşyalar\"ın kalan miktarını azami sınıra döndürürken, \"Özel Eşyalar\" artık sıfırlanmayacaktır.\n\n<Title: Özel Görev Kayıtları>\n1. Etkinlik süresince \"Özel Görev Kayıtları: Yağmurlu Kasabanın Gölgesi\" ücretsiz olarak erişime açılacaktır.\n2. Etkinlik sona erdikten sonra, \"Özel Görev Kayıtları: Yağmurlu Kasabanın Gölgesi\" soruşturma ilerlemesi korunacaktır. Eğer \"Özel Görev Kayıtları: Yağmurlu Kasabanın Gölgesi\" etkinlik sırasında açılmadıysa, etkinlik sonrasında da \"Gerçeklik Başlangıç Noktası\" *7 harcanarak açılabilir.\n3. Etkinlik sırasında olsun ya da olmasın, \"Özel Görev Kayıtları: Yağmurlu Kasabanın Gölgesi\"nin tamamlanması \"Anahtar: Gri Sisin Gerçek Sureti\"ni verir."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, süreli oynanış \"Cadı Dükkânı\" ve \"Başarım Ödülleri\" üzerinden etkinlik para birimi toplayabilir. Etkinlik para birimi, \"Cadının Kasası\"nda etkinliğe özel SR Kader Çarkı \"Cadının Geniş Kenarlı Şapkası\", Felsefe Taşı, Saf Çekirdek, Işıltılı Çekirdek ve daha fazlası dâhil olmak üzere eşya ödülleriyle takas edilebilir.\n2. Etkinlik boyunca \"Özel Harekat: Renny Kasabasının Gölgesi\" ücretsiz olarak erişilebilir olacak ve etkinlik başarımlarını tamamlamak size ayrıca etkinliğe özel avatar \"Gümüş Anahtarla: Nergis\" kazandıracak!\n\n<Title:Etkinlik Süresi>\n1. 12 Ocak 09:00 - 26 Ocak 09:00 (GMT+8) tarihleri arasında tüm etkinlik içeriklerine katılım sağlanabilir.\n2. 26 Ocak 09:00 - 2 Şubat 09:00 (GMT+8) tarihleri arasında yalnızca \"Cadının Kasası\" ve \"Başarım Ödülleri\" erişilebilir kalacaktır; diğer içerikler ise sona ermiş olup bunlara katılım sağlanamaz.\n\n<Title: Cadı Dükkânı>\n1. \"Cadı Dükkânı\", her 2 günde bir seviyesi otomatik olarak açılan 5 seviyeden oluşur.\n2. Her mücadele 120 Nöropeptit puanı tüketir ve başarılı mücadeleler etkinlik para birimi kazandırır.\n3. Bir seviyeyi tamamladıktan sonra o seviye için \"Yeniden Canlandırma\" özelliği açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" özelliğini kullanmak senkronizasyon oranı kazandırmaz.\n4. Seviyeleri daha kolay geçebilmek için Mezun Yardımı kullanabilirsiniz.\n\n<Title: Etkinlik Bonusu>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Cadı Dükkânı\" görevindeki \"Soluk Canavar Kafatası\", \"Gölgeli Canavar Kafatası\" ve \"Kızıl Canavar Kafatası\" ödülleri için ek düşürme bonusları alabilir; özel bonuslar şu şekildedir:\n \"Nergis\" Uyandırıcısı: Uyandırma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n SSR Çark \"En Değerli Koleksiyon\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n SR Çark \"Cadının Geniş Kenarlı Şapkası\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n2. Farklı Uyandırıcıların veya Kader Çarklarının \"Etkinlik Bonusları\" birikimli olarak hesaplanır.\n3. Özellikle Çılgınlık Zorluğu mücadelesi için ilk tamamlama ödülleri \"Etkinlik Bonusları\"ndan etkilenmez.\n\n<Title: Cadının Kasası>\n1. Açılış saatleri aşağıdaki gibi olan üç \"Cadının Kasası\" bulunur:\n \"Endişe Gideren Mallar\": 12 Ocak 09:00 - 2 Şubat 09:00.\n \"Görkemli Hazineler\": 14 Ocak 09:00 - 2 Şubat 09:00.\n \"Koleksiyonluk Antikalar\": 16 Ocak 09:00 - 2 Şubat 09:00.\n2. Her takas, kasadan rastgele beş eşya ödülü kazandırmak üzere 750 \"Soluk Canavar Kafatası\"/\"Gölgeli Canavar Kafatası\"/\"Kızıl Canavar Kafatası\" tüketir.\n3. Her kasadan gelen eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ayrılır. Sıfırlamalar sırasında belirtilen eşya ödüllerinin kalan miktarı maksimum sınıra sıfırlanabilir; özel kurallar şu şekildedir:\n(1) İlk iki sıfırlama için: Kalan \"Özel Eşyalar\" tükendiğinde Koruyucu sıfırlamayı seçebilir. Sıfırlamadan sonra hem \"Özel Eşyalar\" hem de \"Sıradan Eşyalar\"ın kalan miktarları maksimum sınıra sıfırlanır; alternatif olarak Koruyucu takasa devam etmeyi seçebilir ve kalan \"Sıradan Eşyalar\" da bittiğinde, takasa devam etmek için sıfırlama yapılması gerekir.\n(2) Üçüncü sıfırlamadan itibaren: Sıfırlama yalnızca kalan \"Sıradan Eşyalar\" bittiğinde yapılabilir; bu işlem \"Sıradan Eşyalar\"ın kalan miktarını maksimum sınıra sıfırlarken \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title: Özel Harekat>\n1. Etkinlik boyunca \"Özel Harekat: Renny Kasabasının Gölgesi\" ücretsiz olarak sunulacaktır.\n2. Etkinlik bittikten sonra \"Özel Harekat: Renny Kasabasının Gölgesi\" için operasyon ilerlemesi korunacaktır. \"Özel Harekat: Renny Kasabasının Gölgesi\" etkinlik sırasında açılmadıysa, etkinlikten sonra 7 adet \"Gerçeklik Başlangıç Noktası\" tüketilerek açılabilir.\n3. Etkinlik sırasında olup olmadığına bakılmaksızın, \"Özel Harekat: Renny Kasabasının Gölgesi\"ni tamamlamak \"Anahtar: Gri Sisin Gerçek Sureti\" kazandıracaktır."
   },
   Activity_122520_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_122521_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_122803_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -216,16 +222,16 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n1. Koruyucular belirlenen arşiv görevlerini tamamladıktan sonra \"Gümüş Ayaz Arşivleri\" etkinliğinden ödülleri talep edebilir.\n2. \"Gümüş Ayaz Arşivleri\" 12 Ocak saat 15:00'te (GMT+8) sona erecektir.\n3. \"Premium Arşivler\" açıldıktan sonra görev tamamlandığında ek ödüller talep edilebilir.\n4. Lütfen dikkat: Bu etkinlik süresince açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucuların mantıklı harcama yapması tavsiye edilir."
   },
   Activity_123322_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_123323_ActivityName = {
-    Text = "Altın Keçi'nin Dansı"
+    Text = "Altın Keçinin Dansı"
   },
   Activity_123323_ActivityTips = {
     Text = "<Title:Etkinlik Kuralları>\n1. Koruyucular belirlenen arşiv görevlerini tamamladıktan sonra \"Altın Keçinin Dansı\" etkinliğinden ödülleri talep edebilir.\n2. \"Altın Keçinin Dansı\" 26 Ocak saat 09:00'da (GMT+8) sona erecektir.\n3. \"Premium Arşivler\" açıldıktan sonra görevleri tamamladığınızda ekstra ödüller talep edebilirsiniz.\n4. Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik süresince geçerlidir. Koruyucular bilinçli ve mantıklı tüketim yapmalıdır."
   },
   Activity_123323_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_124049_ActivityName = {
     Text = "Çürümüş Beyin"
@@ -239,23 +245,8 @@ local Text_Activity = readonly({
   Activity_124050_ActivityTips = {
     Text = "<Title:Etkinlik Kuralları>\n\"Denizin Havarisi\" etkinliği süresince Koruyucular, Miryam'ı içeren sistem tarafından belirlenen takımları kullanarak belirlenmiş bölümleri sınırsız deneyimleyebilir.\nEtkinlik bölümlerini deneyimlerken takım kadrosundaki Uyandırıcılarda değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nBölüm görevini ilk kez başarıyla tamamladıktan sonra oyuncular, etkinlik arayüzünden deneme ödüllerini talep edebilir."
   },
-  Activity_124051_ActivityName = {
-    Text = "Uçurum Kurbanı: Tekrar"
-  },
-  Activity_124051_ActivityPlot = {
-    Text = "Derin okyanusun yansısında, Kralı’nın düşü dağılır ve Tanrı Diyarı çürür.\nKadim düşlerden sıyrılıp, çöken bir geleceğin harabelerine adım atar.\nUçuruma soru sorar, ama Uçurum suskun kalır.\nUçuruma kurbanlar sunar, yalnızca kendi yankısını duyar."
-  },
-  Activity_124051_ActivityStageEndContent = {
-    Text = "Etkinlik sona erdi. Şu anda yalnızca \"Uçurumdan Gelen Yanıt\" kullanılabilir."
-  },
-  Activity_124051_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli \"Tanrı Diyarının Doğuşu\", \"Tanrı Kralın Fermanı\" ve \"Başarı Ödülleri\" oynanışları aracılığıyla etkinlik parası toplayabilir. Etkinlik parası, \"Uçurumun Yanıtı\"nda sunular için kullanılarak, sınırlı süreli SR Kader Çarkı \"Derin Denizin Çağrısı\", Eter Taşı, Saf Öz, Işıltılı Öz ve daha fazlası dâhil eşya ödülleri elde etmek için harcanabilir.\n2. Etkinlik süresince \"Düşdiyar: Kirlet\" ücretsiz olacaktır. Etkinlik başarılarını tamamlamak, sınırlı süreli avatar \"Gümüş Anahtar Adına: Miryam\"ı da kazandıracaktır!\n\n<Title:Etkinlik Zamanı>\n1. 9 Mart 9:00 - 23 Mart 9:00 (GMT+8) arasında tüm etkinlik içeriğine katılınabilir.\n2. 23 Mart 9:00 - 30 Mart 9:00 (GMT+8) arasında yalnızca \"Uçurumun Yanıtı\" ve \"Başarı Ödülleri\" kalacak, diğer içerikler sona erecek ve katılım mümkün olmayacaktır.\n\n<Title:Tanrı Diyarının Doğuşu>\n1. \"Tanrı Diyarının Doğuşu\" 5 aşamadan oluşur; her 2 günde bir 1 aşama otomatik olarak açılır.\n2. Her meydan okuma 120 Menofin tüketir ve başarılı meydan okumalar etkinlik parası kazandırır.\n3. Bir aşama temizlendikten sonra o aşama için \"Yeniden Canlandır\" özelliği açılır. Lütfen dikkat: \"Yeniden Canlandır\" özelliğini kullanmak Yakınlık kazandırmaz.\n4. Mezunlar Birliği desteğini ve \"Ritüel: Uçurum Sunusu\"nu kullanarak aşamaları daha kolay temizleyebilirsiniz.\n\n<Title:Adak Bonusu>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olan Muhafızlar (dizilimde olmaları gerekmez), \"Tanrı Diyarının Doğuşu\" aşama görev ödüllerinde (Yeniden Canlandır dâhil) \"Adak Sunucunun Gözyaşları\", \"Adak Sunucunun Kanı\" ve \"Adak Sunucunun İliği\" için ek düşüş bonusu kazanabilir. Bonuslar şöyledir:\nUyanan \"Miryam\": Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\nSSR Kader Çarkı \"Dindarın Gücü\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\nSR Kader Çarkı \"Derin Denizin Çağrısı\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n2. Farklı Uyananların veya Kader Çarklarının \"Adak Bonusu\" kümülatif olarak hesaplanır.\n3. Özellikle, Delilik Zorluğu için ilk tamamlama meydan okuma ödülü \"Adak Bonusu\"ndan etkilenmez.\n\n<Title:Rezonans: Uçurum Sunusu>\n1. Muhafızlar, etkinlik başarılarını tamamlayarak \"Bağlılık Kalbi\" elde edebilir.\n2. \"Bağlılık Kalbi\" tüketmek, \"Rezonans: Uçurum Sunusu\"nu etkinleştirerek şu bonusları sağlar:\n(1) Muhafızları \"Tanrı Diyarının Doğuşu\" etkinlik oynanışında güçlendirir, meydan okumaları kolaylaştırır.\n(2) \"Tanrı Diyarının Doğuşu\" meydan okumalarını tamamladıktan sonra elde edilen etkinlik parasını artırır.\n(3) \"Tanrı Kralın Fermanı\" etkinlik oynanışını etkinleştirir.\n\n<Title:Tanrı Kralın Fermanı>\n\"Adakla Sınav\" rezonansını etkinleştirdikten sonra, saatte otomatik olarak 60 \"Adak Sunucunun Gözyaşları\" alırsınız; en fazla 25 saatlik stok birikebilir.\n\n<Title:Uçurumun Yanıtı>\n1. \"Uçurumun Yanıtı\"nda üç sunak bulunur ve açılış zamanları şöyledir:\n\"Gözyaşı Sunağı\": 9 Mart 9:00 ~ 30 Mart 9:00.\n\"Kan Sunağı\": 11 Mart 9:00 ~ 30 Mart 9:00.\n\"Ruhlar Sunağı\": 13 Mart 9:00 ~ 30 Mart 9:00.\n2. Her sunu, 750 \"Adak Sunucunun Gözyaşları\"/\"Adak Sunucunun Kanı\"/\"Adak Sunucunun İliği\" tüketir ve sunaktan rastgele beş eşya ödülü verir.\n3. Her sunağın eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak sınıflandırılır. Sıfırlama sırasında, seçilen eşya ödüllerinin kalan miktarını azami sınıra geri yükleyebilirsiniz; özel kurallar şöyledir:\n(1) İlk 3 sıfırlama için: \"Özel Eşyalar\"ın kalan miktarı kalmadığında, Muhafızlar sıfırlamayı seçebilir; bu, \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın kalan miktarlarını azami sınıra geri yükler. Ayrıca sunu yapmaya devam etmeyi de seçebilirler. \"Sıradan Eşyalar\"ın da kalan miktarı kalmadığında, sunuya devam etmek için sıfırlama gereklidir.\n(2) 4. sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\"ın kalan miktarı kalmadığında yapılabilir; bu, \"Sıradan Eşyalar\"ın kalan miktarını azami sınıra geri yükler ve \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title:Düşdiyar>\n1. Etkinlik süresince \"Düşdiyar: Kirlet\" ücretsiz olacaktır.\n2. Etkinlik sona erdikten sonra \"Düşdiyar: Kirlet\" için soruşturma ilerlemesi korunur. \"Düşdiyar: Kirlet\" etkinlik sırasında açılmadıysa, etkinlik sonrasında da \"Gerçeklik Sınırı\" *7 harcanarak açılabilir.\n3. Etkinlik dönemi fark etmeksizin, \"Düşdiyar: Kirlet\"i temizlemek \"Çete: Gelgit Festivali\" kazandırır.\n\n<Title:Yeniden Yayın Telafisi>\n1. Daha önce \"Düşdiyar: Kirlet\"i açmış olan Muhafızlar, bu yeniden yayın etkinliğinde yeniden açtıklarında \"Adak Sunucunun Gözyaşları\" *700 telafisi alacaklardır.\n2. Daha önce sınırlı süreli avatar \"Gümüş Anahtar Adına: Miryam\"ı elde etmiş olan Muhafızlar için, tekrar elde edildiğinde otomatik olarak \"Biçimsiz Olanın Davetiyesi\" *1'e dönüştürülecektir.\n3. Daha önce rezonans etkinleştirme malzemesi \"Bağlılık Kalbi\"ni elde etmiş olan Muhafızlar için, her ekstra \"Bağlılık Kalbi\" otomatik olarak \"Gül Senedi\" *5000'e dönüştürülecektir.\n"
-  },
-  Activity_124051_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
-  },
   Activity_124052_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_124053_ActivityName = {
     Text = "Dikenlerin Kraliçesi"
@@ -263,36 +254,38 @@ local Text_Activity = readonly({
   Activity_124053_ActivityTips = {
     Text = "<Title:Etkinlik Kuralları>\n\"Dikenlerin Kraliçesi\" etkinliği süresince Koruyucular, Wanda'yı içeren sistem tarafından belirlenen takımları kullanarak belirlenmiş bölümleri sınırsız kez deneyimleyebilir.\nEtkinlik bölümlerini deneyimlerken takım kadrosundaki Uyandırıcılarda değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nBölüm meydan okumasını ilk kez başarıyla tamamladıktan sonra oyuncular, etkinlik arayüzünden deneme ödüllerini talep edebilir."
   },
-  Activity_124800_ActivityName = {Text = "Sıram"},
+  Activity_124800_ActivityName = {
+    Text = "Sıra Bende!"
+  },
   Activity_124801_ActivityName = {
-    Text = "Faz Tersine Çevirme"
+    Text = "Faz Terslenmesi"
   },
   Activity_124801_ActivityPlot = {
     Text = "Herkesin Kozmik Kartlar oynamasını istiyorum!\nBaşka bir zaman çizgisinden gelen bir ziyaretçi, yanlışlıkla Traphase uzamına adım attı ve burayı, eskiden olduğundan büsbütün farklı bir şeye dönüştürdü.\nBu uzamı bir kez daha geri çevirmek için, farklı zaman çizgilerinden gelen Koruyucular, aralarındaki en güçlünün kim olduğunu saptamalı ve bu ziyaretçiye meydan okumalı."
   },
   Activity_124801_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince, Muhafızlar \"Traphase\"e katılarak \"Başarı Ödülleri\"ndeki başarıları tamamlayabilir ve \"Sihirli Palamutlar\" kazanabilir.\n2. \"Sihirli Palamutlar\", \"Yuvarlak Harikalar\"da bol ödüller almak için kullanılabilir; bunların arasında etkinliğe özel avatar \"Sıram: Kozmik Kart\", etkinliğe özel 10 ifade, ayrıca \"Parçalanmış Düş Kalıntısı\", \"Yıldız Düş Kıvılcımı\" ve daha fazlası bulunur.\n3. Etkinlik süresince, \"Çok Boyutlu Bağ: Sıram\" ücretsiz olarak Alınabilir olacaktır!\n4. Etkinlik süresince, \"Çok Boyutlu Bağ: Sıram: Yabancı Diyardan Gelen Misafir\"i tamamlamış olan Muhafızların \"Traphase\" savaş arka planı geçici olarak \"Sıram: Zihin Manzarası\" ile değiştirilecektir.\n\n<Title: Başarı Ödülleri>\n1. \"Başarı Ödülleri\", \"Gizem Denemesi\", \"Onur Denemesi\" ve \"Eşik Denemesi\"ni içerir. Muhafızlar başarı hedeflerini tamamlayarak \"Sihirli Palamutlar\" alabilir.\n2. \"Gizem Denemesi\" başarılarında, her 3 düşman Uyanmış Takipçi yenildiğinde 10 \"Sihirli Palamut\" kazanılır, en fazla 50 kez. Her 6 Aliemus Patlaması serbest bırakıldığında 10 \"Sihirli Palamut\" kazanılır, en fazla 50 kez. Her 20 Kart oynandığında 10 \"Sihirli Palamut\" kazanılır, en fazla 50 kez.\n3. Temel Konular aracılığıyla geçici olarak açılan Uyanmışlar, Kader Çarkları ve Çeteler, zafer sayımlarına ve kart oynama sayımlarına normal şekilde dâhil edilir.\n\n<Title: Yuvarlak Harikalar>\n1. Muhafızlar, ilgili ödülleri almak için \"Sihirli Palamut\" biriktirebilir. 3.600 \"Sihirli Palamut\" biriktirmek tüm çekirdek ödüllerin, 6.000 \"Sihirli Palamut\" biriktirmek ise tüm ödüllerin kilidini açar!\n2. \"Sıram: Yabancı Diyardan Gelen Misafir\"i tamamlamak, 100–900 \"Sihirli Palamut\" biriktirme ödüllerinin; \"Sıram: Evreni Yeniden Şekillendiren An\"ı tamamlamak ise 1.000–6.000 \"Sihirli Palamut\" biriktirme ödüllerinin kilidini açar.\n\n<Title: Çok Boyutlu Bağ>\n1. Etkinlik süresince, \"Çok Boyutlu Bağ: Sıram\" ücretsiz olarak Alınabilir olacaktır.\n2. Etkinlik sona erdikten sonra, \"Çok Boyutlu Bağ: Sıram\"ın soruşturma ilerlemesi korunur. Eğer \"Çok Boyutlu Bağ: Sıram\" etkinlik sırasında açılmadıysa, etkinlik bittikten sonra da 3 adet \"Gerçeklik Sınırı\" harcanarak açılabilir.\n3. Etkinlik döneminde olsun ya da olmasın, \"Çok Boyutlu Bağ: Sıram\"ı tamamlamak \"Çete: Tavernanın Kapısı\" ödülünü verir.\n\n<Title:Etkinlik Süresi>\nBu etkinlik yalnızca 16 Mart 9:00’dan 30 Mart 9:00’a kadar (GMT+8) mevcuttur. Etkinlik, 30 Mart 9:00’dan (GMT+8) sonra sona erer. Muhafızlar, lütfen ödüllerinizi \"Yuvarlak Harikalar\"dan almayı unutmayın."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, \"Traphase\"e katılarak \"Başarım Ödülleri\"ndeki başarımları tamamlayabilir ve \"Sihirli Palamut\" alabilirler.\n2. \"Sihirli Palamutlar\", etkinliğe özel \"Sıra Bende: Kozmik Kart\" avatarı, 10 etkinliğe özel ifade ile \"Düş Kırığı\", \"Düş Kıvılcımı\" ve daha fazlasını içeren \"Tur Mucizeleri\"ndeki bol ödülleri almak için kullanılabilir.\n3. Etkinlik boyunca \"Boyutlararası Bağlantı: Sıram\" ücretsiz olarak sunulacaktır!\n4. Etkinlik boyunca \"Boyutlararası Bağlantı: Sıram: Yabancının Ziyareti\"ni temizleyen Koruyucuların \"Traphase\" savaş arka planı geçici olarak \"Sıram: Zihin Âlemi\" ile değiştirilecektir.\n\n<Title: Başarım Ödülleri>\n1. \"Başarım Ödülleri\"; \"Gizem Denemesi\", \"Onur Denemesi\" ve \"Eşik Denemesi\"ni içerir. Koruyucular başarım hedeflerini tamamlayarak \"Sihirli Palamut\" alabilirler.\n2. \"Gizem Denemesi\" başarımlarında yenilen her 3 düşman Uyandırıcı, 50 defaya kadar 10 \"Sihirli Palamut\" kazandırır. Gerçekleştirilen her 6 Taşkınlık, 50 defaya kadar 10 \"Sihirli Palamut\" kazandırır. Oynanan her 20 Kart, 50 defaya kadar 10 \"Sihirli Palamut\" kazandırır.\n3. Premium Konular aracılığıyla geçici olarak açılan Uyandırıcılar, Kader Çarkları ve Müfrezeler; zafer sayıları ve kart oynama sayılarına normal şekilde dâhil edilecektir.\n\n<Title: Tur Mucizeleri>\n1. Koruyucular \"Sihirli Palamut\" biriktirerek ilgili ödülleri alabilirler. 3.600 \"Sihirli Palamut\" biriktirmek tüm temel ödüllerin kilidini açar ve 6.000 \"Sihirli Palamut\" biriktirmek tüm ödüllerin kilidini açar!\n2. \"Sıram: Yabancının Ziyareti\"ni temizlemek 100–900 \"Sihirli Palamut\" biriktirme ödüllerinin kilidini açar ve \"Sıram: Yeniden Şekillenen Kozmos\"u temizlemek 1.000–6.000 \"Sihirli Palamut\" biriktirme ödüllerinin kilidini açar.\n\n<Title: Boyutlararası Bağlantı>\n1. Etkinlik boyunca \"Boyutlararası Bağlantı: Sıram\" ücretsiz olarak sunulacaktır.\n2. Etkinlik bittikten sonra \"Boyutlararası Bağlantı: Sıram\" operasyon ilerlemesi korunacaktır. \"Boyutlararası Bağlantı: Sıram\" etkinlik sırasında açılmadıysa etkinlik bittikten sonra da \"Gerçeklik Başlangıç Noktası\" *3 harcanarak kilidi açılabilir.\n3. Etkinlik döneminde olup olmadığına bakılmaksızın, \"Boyutlararası Bağlantı: Sıram\"ı temizlemek \"Müfreze: Tavernanın Açılışı\" kazandıracaktır.\n\n<Title:Etkinlik Süresi>\nBu etkinlik yalnızca 16 Mart saat 09:00'dan 30 Mart saat 09:00'a (GMT+8) kadar geçerlidir. Etkinlik 30 Mart saat 09:00'dan (GMT+8) sonra sona erer. Koruyucular, lütfen \"Tur Mucizeleri\"ndeki ödüllerinizi almayı unutmayın."
   },
   Activity_124801_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+    Text = "Sınırlı Süreli Özel Etkinlik!"
   },
   Activity_124801_UnlockConditionExplanation = {
-    Text = "\"Soruşturma Operasyonu\" 3-2 · Normal tamamlandıktan sonra açılır"
+    Text = "Ana Hikâye 3-2: Normal'i Temizle"
   },
   Activity_124834_ActivityName = {
     Text = "Siste Buluşma"
   },
   Activity_124834_ActivityPlot = {
-    Text = "Morimens × Mist Sequence\nÖzel Ortak Daveti\n\"Adım Mouchette, şu... şeyin müfettişi... Ah evet, artık A.U.G.E.'nin öncüsü değilim. Kendimi yeniden tanıtayım—Ben Mouchette, sadece tatlı, sevimli bir kızım.\""
+    Text = "Morimens × Sis Dizisi\nİş Birliği Özel Davet\n\"Adım Mouchette, soruşturmacı... Ah doğru, artık A.U.G.E.'nin öncüsü değilim. Kendimi yeniden tanıtayım—Ben Mouchette, tatlı, sevimli bir kızım.\""
   },
   Activity_124834_ActivityTips = {
     Text = "<Title:Etkinlik Kuralları>\n\"Siste Buluşma\" etkinliği süresince Solmuş Miras Böl. 1 \"Doğu Bölge Sırrı\"nı tamamlayarak yeni Sınırlı SSR Uyandırıcı \"Mouchette\"i ücretsiz olarak alın!\nAynı SSR Uyandırıcıyı 2. ile 16. kez elde ettiğinizde, her biri 1 ilgili Uyandırıcı Parçası ve 50 Kök Tortusu'na dönüştürülecektir; 17. kez ve sonrasında, sınırlı SSR Uyandırıcı 2 Rafine Gnosis Parçası, 6 Gnosis Parçası ve 250 Kök Tortusu'na dönüştürülecektir."
   },
   Activity_124834_BannerText = {
-    Text = "Ücretsiz Sınırlı Uyandıran"
+    Text = "Ücretsiz Sınırlı Uyandırıcı"
   },
   Activity_124981_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_124982_ActivityName = {
     Text = "Disosiyatif Hasta: Kaos"
@@ -355,7 +348,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Issız Sunu\" Alınabilir."
   },
   Activity_125364_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\nEtkinlik süresince, Muhafızlar sınırlı süreli oynanışlar olan \"Obsidian Matriarch\" ve \"Başarı Ödülleri\" aracılığıyla etkinlik parası \"Armut Şurubu Şekeri\" toplayabilir. \"Armut Şurubu Şekeri\", \"Issız Sunu\" içinde etkinliğe özel SR Kader Çarkı \"Magnolia'nın Cazibesi\", Lümen Çekirdeği, Saf Çekirdek, Eter Taşı Kırıntısı, Taklit Kristali ve daha fazlası ile takas edilebilir.\n\n<Title:Obsidian Matriarch>\n1. \"Obsidian Matriarch\", keşif olmadan doğrudan savaşılabilen 9 malzeme aşamasından oluşur ve her gün bir aşama açılır.\n2. Her meydan okuma 120 Menofin tüketir ve başarılı meydan okumalar yetiştirme malzemeleri ile etkinlik parasını kazandırır.\n3. Bir aşama temizlendikten sonra, o aşama için \"Yeniden Canlandır\" özelliği açılır. Lütfen dikkat: \"Yeniden Canlandır\" özelliğini kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay geçmek için Mezun Yardımı'nı kullanabilirsiniz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyanmışlara veya Kader Çarklarına sahip olan Muhafızlar (sahaya sürülmeleri gerekmez), \"Obsidian Matriarch\" aşama görevlerinde (Yeniden Canlandır dahil) \"Armut Şurubu Şekeri\" için ek düşüş bonusları elde edebilir. Özel bonuslar aşağıdaki gibidir:\n Uyanmış \"Xu\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n SSR Kader Çarkı \"Boş Pişmanlıklar\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n SR Kader Çarkı \"Magnolia'nın Cazibesi\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n2. Farklı Uyanmışların veya Kader Çarklarının \"Etkinlik Bonusları\" toplamalı şekilde hesaplanır.\n3. Özellikle, Delilik Zorluğu için ilk tamamlama meydan okuma ödülleri, yukarıda bahsedilen bonuslardan etkilenmez.\n\n<Title:Issız Sunu>\n1. Her bir \"Sunu\" 750 \"Armut Şurubu Şekeri\" tüketir ve \"Issız Sunu\" havuzundan rastgele beş eşya ödülü verir.\n2. \"Issız Sunu\"dan gelen eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlama sırasında, özel eşya ödüllerinin kalan miktarı limite kadar sıfırlanabilir; özel kurallar aşağıdaki gibidir:\n(1) İlk 5 sıfırlama için: Hiç \"Özel Eşya\" kalmadığında, Muhafızlar sıfırlamayı seçebilir; bu, \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın kalan miktarlarını limite sıfırlar; Muhafızlar takasa devam etmeyi de seçebilir ve \"Sıradan Eşyalar\" tükendiğinde, takasa devam edebilmek için sıfırlama yapılması zorunludur.\n(2) 6. sıfırlamadan itibaren: Yalnızca hiç \"Sıradan Eşya\" kalmadığında sıfırlama yapılabilir ve bu sıfırlama yalnızca \"Sıradan Eşyalar\"ın kalan miktarını limite sıfırlar; \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title:Psişe Derin Dalışı>\n1. Etkinlik süresince, \"Yelpazenin Ardındaki Fısıltılar\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra, \"Yelpazenin Ardındaki Fısıltılar\" için soruşturma ilerlemesi korunur. Etkinlik sırasında tamamlanmamış herhangi bir soruşturma olayını sonradan tamamlamak, etkinlik sırasındakiyle aynı soruşturma ödüllerini verir. Eğer \"Yelpazenin Ardındaki Fısıltılar\" etkinlik sırasında açılmadıysa, etkinlik bittikten sonra da \"Reality Verge\"*3 harcayarak açılabilir.\n3. İster etkinlik sırasında ister sonrasında olsun, \"Psişe Derin Dalışı: Yelpazenin Ardındaki Fısıltılar\"ı temizlemek size \"Çete: Konak Yankıları\"nı kazandırır.\n\n<Title:Etkinlik Süresi>\n1. 26 Ocak, 9:00 - 9 Şubat, 9:00 (GMT+8) arasında, etkinlik özetindeki tüm içeriklere katılım mümkündür.\n2. 9 Şubat, 9:00 - 16 Şubat, 9:00 (GMT+8) arasında yalnızca \"Issız Sunu\" ve \"Başarı Ödülleri\" kalır; diğer tüm içerikler sona erer ve katılıma kapalıdır.\n3. 16 Şubat, 9:00 (GMT+8) sonrasında, kullanılmamış tüm \"Armut Şurubu Şekeri\" 40 \"Rose Scrip\" oranıyla geri alınacaktır. Lütfen zamanında almak için gelen kutunuzu kontrol edin."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, süreli oynanış \"Obsidyen Hanımağa\" ve \"Başarım Ödülleri\" üzerinden etkinlik para birimi \"Armut Şurubu Şekeri\" toplayabilir. \"Armut Şurubu Şekeri\", \"Issız Sunu\"da etkinliğe özel SR Kader Çarkı \"Manolya'nın Cazibesi\", Işıltılı Çekirdek, Saf Çekirdek, Eterik Parça, Mimetik Kristal ve daha fazlası dâhil olmak üzere ödüllerle takas edilebilir.\n\n<Title:Obsidyen Hanımağa>\n1. \"Obsidyen Hanımağa\", keşif yapmadan doğrudan savaşılan ve her gün bir aşaması açılan 9 malzeme aşamasından oluşur.\n2. Her mücadele 120 Menofin tüketir ve başarılı mücadeleler geliştirme malzemeleri ile etkinlik para birimi kazandırır.\n3. Bir aşamayı tamamladıktan sonra o aşama için \"Yeniden Canlandırma\" özelliği açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" özelliğini kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay geçebilmek için Mezun Yardımı kullanabilirsiniz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Obsidyen Hanımağa\" aşama görevlerinde (Yeniden Canlandırma dâhil) \"Armut Şurubu Şekeri\" için ek düşürme bonusları kazanabilir. Özel bonuslar şu şekildedir:\n \"Xu\" Uyandırıcısı: Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n SSR Kader Çarkı \"Boş Pişmanlıklar\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n SR Kader Çarkı \"Manolya'nın Cazibesi\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n2. Farklı Uyandırıcıların veya Kader Çarklarının \"Etkinlik Bonusları\" toplanarak hesaplanır.\n3. Özellikle Delilik Zorluğu için ilk tamamlama mücadelesi ödülleri yukarıda belirtilen bonuslardan etkilenmez.\n\n<Title:Issız Sunu>\n1. Her \"Adak\", 750 \"Armut Şurubu Şekeri\" tüketir ve \"Issız Sunu\"dan rastgele beş eşya ödülü kazandırır.\n2. \"Issız Sunu\"dan gelen eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ayrılır. Sıfırlama yapılırken özel eşya ödüllerinin kalan miktarı sınıra sıfırlanabilir; özel kurallar şu şekildedir:\n(1) İlk 5 sıfırlama için: Kalan \"Özel Eşyalar\" bittiğinde Koruyucular sıfırlamayı seçebilir; bu işlem hem \"Özel Eşyalar\" hem de \"Sıradan Eşyalar\"ın kalan miktarını sınıra sıfırlar. Koruyucular takasa devam etmeyi de seçebilir ve kalan \"Sıradan Eşyalar\" bittiğinde takasa devam etmek için mutlaka sıfırlama yapılmalıdır.\n(2) 6. sıfırlamadan itibaren: Sıfırlama yalnızca kalan \"Sıradan Eşyalar\" tükendiğinde yapılabilir ve bu sıfırlama işlemi \"Sıradan Eşyalar\"ın kalan miktarını sınıra sıfırlarken \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title:Gezinti>\n1. Etkinlik boyunca \"Yelpazenin Ardındaki Fısıltılar\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Yelpazenin Ardındaki Fısıltılar\" için operasyon ilerlemesi korunur. Etkinlik sırasında tamamlanmamış herhangi bir soruşturma olayını tamamlamak, yine etkinlik sırasındaki operasyon ödüllerini kazandıracaktır. \"Yelpazenin Ardındaki Fısıltılar\" etkinlik sırasında açılmadıysa, etkinlik bittikten sonra 3 adet \"Gerçeklik Başlangıç Noktası\" tüketilerek açılabilir.\n3. Etkinlik sırasında olup olmadığına bakılmaksızın, \"Gezinti: Yelpazenin Ardındaki Fısıltılar\"ı tamamlamak size \"Müfreze: Malikâne Yankıları\"nı kazandırır.\n\n<Title:Etkinlik Süresi>\n1. 26 Ocak 09:00 - 9 Şubat 09:00 (GMT+8) tarihleri arasında etkinlik genel bakışındaki tüm içeriklere katılım sağlanabilir.\n2. 9 Şubat 09:00 - 16 Şubat 09:00 (GMT+8) tarihleri arasında yalnızca \"Issız Sunu\" ve \"Başarım Ödülleri\" kalır; diğer tüm içerikler sona erer ve bunlara katılım sağlanamaz.\n3. 16 Şubat 09:00'dan (GMT+8) sonra, takas edilmemiş tüm \"Armut Şurubu Şekeri\" 40 \"Altın Gül\" oranında geri alınacaktır. Lütfen bunları vaktinde almak için gelen kutunuzu kontrol edin."
   },
   Activity_125364_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -364,16 +357,16 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu II"
   },
   Activity_125366_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Xu\" şunları etkinleştirebilir:\n<BlueQuality:Kişilik Derinleşmesi +4, Aşırı Yüceltme Patlaması'nı Aç>."
+    Text = "Satın alındıktan sonra \"Xu\" aktive edebilir\n<BlueQuality:Ruh Dalgalanması +4, Aşırı Yüceltme Kilidi Açılır>"
   },
   Activity_125367_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_125368_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_125368_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Xu\" <BlueQuality:Aydınlanma 3>'ü etkinleştirebilir."
+    Text = "Satın alma sonrasında \"Xu\", <BlueQuality:Aydınlanma 3> özelliğini etkinleştirebilir"
   },
   Activity_126275_ActivityName = {
     Text = "Bağlı Dokumacı"
@@ -397,7 +390,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik Kuralları:\n1. Belirlenen görevleri tamamlayarak Kader Arşivleri'nde ödüller alın.\n2. Görevler gruplar halindedir ve etkinlik başladıktan sonra her gün bir grup açılır.\n3. Hac Arşivlerini açmak, görev tamamlama için ek ödüller sağlar.\n4. Not: Etkinleştirilen Premium Arşivler yalnızca bu Arşiv etkinliğinde geçerlidir."
   },
   Activity_126366_ActivityName = {
-    Text = "Yolculuk Anma Sunusu: Yıldız Bölümü V"
+    Text = "Yankılanan Hac: Astral Saltanat V"
   },
   Activity_126366_ActivityPlot = {
     Text = "Yanılsama Hafıza mühürlenip arşivlendi, geçmişe kaydedilen bir yolculuk. Anımsama anlarında, saygılı Haracınızı sunmayı unutmayın."
@@ -409,11 +402,7 @@ local Text_Activity = readonly({
     Text = "<Title:Panlong Monologları>\nBu Kayıtlar etkinliğiyle birlikte 8 hediye paketi gelir; ilk hediye paketi ücretsiz olarak alınabilir.\n“Panlong Monologları”nı satın aldıktan sonra, 2. hediye paketini hemen alabilir ve 3–8. paketleri belirli bekleme sürelerinin ardından açabilirsiniz.\nToplamda “Gümüş” *20.000, “Lümen Çekirdeği” *30, “Zaman Döngüsü Kopyası”, “Prototip Ufuk” ve daha fazlasını alabilirsiniz. 26 Ocak saat 09:00’dan önce satın alarak ayrıca “Yelpazesinin Ardında” özel avatarını ve “Biçimsiz Olanın Davetiyesi” *10 elde edin!\nBu saatten sonra yapılan satın alımlar bu süreli özel ödülleri içermeyecektir. Satın alma sonrasında, kayıt süresi Kalıcı hâle gelir ve yalnızca tüm hediye paketlerini aldıktan sonraki gün kapanır.\n“Panlong Monologları” sınırlı bir süre için Alınabilir; lütfen satın alma işleminizi 23 Şubat saat 09:00’dan önce tamamlayın."
   },
   Activity_126492_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
-  },
-  Activity_127173_ActivityName = {Text = "Ressam"},
-  Activity_127173_ActivityTips = {
-    Text = "<Title:Etkinlik Kuralları>\n \"Ressam\" etkinliği süresince Koruyucular, Pickman'i içeren sistem tarafından önceden ayarlanmış takım dizilişlerini kullanarak belirlenmiş aşamaları sınırsız sayıda deneyimleyebilir.\n Etkinlik aşamalarını deneyimlerken Takım Dizilişinizdeki Uyandırıcıları değiştiremezsiniz.\n<Title:Etkinlik Ödülleri>\n Aşama görevini ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödüllerini talep edebilirsiniz."
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_129488_ActivityName = {
     Text = "Çılgın Gökyüzü Rayı"
@@ -428,10 +417,10 @@ local Text_Activity = readonly({
     Text = "Yeni Oynanış Etkinliği Mevcut!"
   },
   Activity_129508_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_129509_ActivityName = {
-    Text = "Uğurlu Kırık Parçalar"
+    Text = "Uğurlu Parçalar"
   },
   Activity_129509_ActivityTips = {
     Text = "Etkinlik Kuralları:\n1. Her gün giriş yaptıktan sonra \"Uğurlu Parçalar\"dan günlük ödüllerinizi alın.\n2. Ödüller, toplam giriş sayınıza göre sırayla açılacak ve günlük giriş ödülleri saat 09:00'da (GMT+8) yenilenecektir."
@@ -452,7 +441,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n \"Merhemlerin Piskoposu\" etkinliği süresince Koruyucular, Salvador'u içeren sistem tarafından önceden ayarlanmış takım dizilişini kullanarak belirlenmiş aşamaları sınırsız sayıda deneyimleyebilir.\nEtkinlik aşamalarını deneyimlerken Takım Dizilişindeki Uyandırıcı değiştirilemez. \n<Title:Etkinlik Ödülleri>\n Aşama görevini ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödüllerini talep edebilirsiniz."
   },
   Activity_130174_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_130175_ActivityName = {
     Text = "Baş Aşağı Yeniden Doğuş"
@@ -475,41 +464,11 @@ local Text_Activity = readonly({
   Activity_130176_ActivityTips = {
     Text = "<Title:Etkinlik Kuralları>\n\"Çiçek Açan Agape\" etkinliği süresince Koruyucular, Saya'yı içeren sistem tarafından önceden ayarlanmış takım dizilişini kullanarak belirlenen Sahneleri sınırsız kez deneyimleyebilir.\nEtkinlik Sahnelerini deneyimlerken, Takım Dizilişindeki Uyandırıcılar değiştirilemez.\n<Title:Etkinlik Ödülleri>\nBir Sahne meydan okumasını ilk kez tamamladıktan sonra, deneme ödülleri etkinlik arayüzünden talep edilebilir."
   },
-  Activity_130376_ActivityName = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Activity_130376_ActivityTips = {
-    Text = "<Title:Etkinlik Kuralları>\n\"Köken: Egemenlik\" etkinliği süresince Koruyucular, Köken: Egemenlik'i içeren sistem tarafından önceden belirlenmiş ekipleri kullanarak belirlenen seviyeleri sınırsız sayıda deneyimleyebilir.\nEtkinlik seviyelerini deneyimlerken ekip kadrosundaki Uyandırıcılar üzerinde değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nSeviye meydan okumasını ilk kez tamamladıktan sonra etkinlik arayüzünde demo ödüllerini talep edebilirsiniz."
-  },
-  Activity_130403_ActivityName = {
-    Text = "Ruh Çekirdeği Hediye Kutusu II"
-  },
-  Activity_130403_ActivityPlot = {
-    Text = "Satın alımdan sonra \"Genesis Ogier\" etkinleştirebilir:\n<BlueQuality:Kişilik Derinleşmesi +4, Aşırı Yüceltme Patlaması Açılır>"
-  },
-  Activity_130404_ActivityName = {
-    Text = "Ruh Çekirdeği Hediye Kutusu II"
-  },
-  Activity_130404_ActivityPlot = {
-    Text = "Satın alındıktan sonra \"Tsathoggua\" aktive edebilir\n<BlueQuality:Ruhsal Dalgalanma +4, Aşırı Yüceltme Kilidi Açılır>"
-  },
-  Activity_130406_ActivityName = {
-    Text = "Ruh Çekirdeği Hediye Kutusu I"
-  },
-  Activity_130406_ActivityPlot = {
-    Text = "Satın alma sonrasında \"Tsathoggua\", <BlueQuality:Aydınlanma 3> özelliğini etkinleştirebilir"
-  },
-  Activity_130407_ActivityName = {
-    Text = "Ruh Çekirdeği Hediye Kutusu I"
-  },
-  Activity_130407_ActivityPlot = {
-    Text = "Satın alımdan sonra \"Genesis Ogier\" <BlueQuality:Aydınlanma 3>'ü etkinleştirebilir."
-  },
   Activity_130408_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_130408_ActivityPlot = {
-    Text = "Satın alımdan sonra \"Saya\" <BlueQuality:Aydınlanma 3>'ü etkinleştirebilir."
+    Text = "Satın alma sonrasında \"Saya\", <BlueQuality:Aydınlanma 3> özelliğini etkinleştirebilir"
   },
   Activity_130409_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -518,7 +477,7 @@ local Text_Activity = readonly({
     Text = "Satın alındıktan sonra \"Saya\" aktive edebilir\n<BlueQuality:Ruh Dalgalanması +4, Aşırı Yüceltme Kilidi Açılır>"
   },
   Activity_130921_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_130922_ActivityName = {
     Text = "Moskstraumen"
@@ -530,7 +489,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu II"
   },
   Activity_130923_ActivityPlot = {
-    Text = "Satın alımdan sonra \"Vortice\" etkinleştirebilir:\n<BlueQuality:Kişilik Derinleşmesi +4, Aşırı Yüceltme Patlaması Açılır>"
+    Text = "Satın alındıktan sonra \"Vortice\" aktive edebilir\n<BlueQuality:Ruh Dalgalanması +4, Aşırı Yüceltme Kilidi Açılır>"
   },
   Activity_130924_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
@@ -548,7 +507,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Vortice'nin Hazinesi\" alınabilir."
   },
   Activity_130925_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli “Vortice ve Deniz” oynanışı ve “Başarı” aracılığıyla “Birinci Deniz Kabuğu”, “İkinci Deniz Kabuğu” ve “Üçüncü Deniz Kabuğu” adlı etkinlik para birimlerini toplayabilir. “Birinci Deniz Kabuğu”, “İkinci Deniz Kabuğu” ve “Üçüncü Deniz Kabuğu”, “Vortice’nin Hazinesi”nde eşya satın almak için kullanılabilir; bunların arasında özel SR Kader Çarkı “Hapsedilmiş Delilik”, Lümen Çekirdeği, Saf Çekirdek ve daha fazlası bulunur.\n2. Etkinlik süresince “Zihin Dalgıçlığı: Artık Kıyı Yok” geçici olarak ücretsiz açılır. Etkinlik başarılarını tamamlayarak özel avatar “Gümüş Anahtar Adına: Vortice”yi de elde edebilirsiniz!\n\n<Title:Etkinlik Süresi>\n1. 9 Mart, 9:00 - 6 Nisan, 9:00 (GMT+8): Tüm etkinlik oynanışları açıktır.\n2. 6 Nisan, 9:00 - 13 Nisan, 9:00 (GMT+8): Yalnızca “Vortice’nin Hazinesi” ve Başarı Ödülleri açıktır.\n\n<Title:Vortice ve Deniz>\n1. “Vortice ve Deniz” 7 aşama içerir; her gün 1 aşama otomatik olarak açılır.\n2. Her meydan okuma 120 Menofin tüketir. Meydan okumayı başarıyla tamamlamak etkinlik para birimleri kazandırır.\n3. Bir aşama temizlendikten sonra, o aşama için “Yeniden Canlandır” işlevi açılır. Lütfen dikkat: “Yeniden Canlandır” işlevi kullanıldığında Yakınlık kazanılamaz.\n4. Aşamaları daha kolay geçmek için Mezun Desteği’ni kullanabilirsiniz.\n\n<Title: Vortice’nin Hazinesi>\n1. “Vortice’nin Hazinesi”nin üç dükkânı vardır; açılış zamanları şöyledir:\n“Birinci Hazine”: 23 Şubat 9:00’da açılır.\n“İkinci Hazine”: 24 Şubat 9:00’da açılır.\n“Üçüncü Hazine”: 25 Şubat 9:00’da açılır.\n2. Her takas, “Birinci Deniz Kabuğu”/“İkinci Deniz Kabuğu”/“Üçüncü Deniz Kabuğu”ndan 750 tüketerek “Vortice’nin Hazinesi”nden rastgele beş eşya ödülü elde eder.\n3. Her “Vortice’nin Hazinesi”ndeki eşya ödülleri iki türe ayrılır: “Özel Eşyalar” ve “Sıradan Eşyalar”. Sıfırlama sırasında, Özel Eşya ödüllerinin kalan miktarı sınırına kadar sıfırlanabilir. Özel kurallar şöyledir:\n(1) İlk 2 Sıfırlama: “Özel Eşyalar”ın kalan miktarı kalmadığında, Muhafızlar sıfırlama yapmayı seçebilir; bu, hem “Özel Eşyalar”ın hem de “Sıradan Eşyalar”ın kalan miktarını sınırına kadar sıfırlar; ya da takasa devam etmeyi seçebilirler. “Sıradan Eşyalar”ın da kalan miktarı kalmadığında, takasa devam etmek için mutlaka sıfırlama yapılmalıdır.\n(2) 3. Sıfırlamadan itibaren: Yalnızca “Sıradan Eşyalar”ın kalan miktarı kalmadığında sıfırlama yapılabilir. Sıfırlama, “Sıradan Eşyalar”ın kalan miktarını sınırına kadar geri yüklerken, “Özel Eşyalar” artık sıfırlanmaz.\n\n<Title:Etkinlik Bonusu>\n1. Belirli Uyanmışlara veya Kader Çarklarına sahip olan (sahaya yerleştirilmeleri gerekmez) Muhafızlar, “Vortice’nin Hazinesi” aşama görev ödüllerinde “Birinci Deniz Kabuğu”, “İkinci Deniz Kabuğu” ve “Üçüncü Deniz Kabuğu” için ek düşüş bonusları elde edebilir. Özel bonuslar şöyledir:\nUyanmış “Vortice”: Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\nSSR Kader Çarkı “Uzak Cennet”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\nSR Kader Çarkı “Hapsedilmiş Delilik”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyanmışlardan veya Kader Çarklarından gelen “Etkinlik Bonusu” istiflenerek hesaplanır.\n3. Özellikle, Delilik Zorluğu meydan okumalarının ilk-temizleme ödülleri “Etkinlik Bonusu”ndan etkilenmez.\n\n<Title:Zihin Dalgıçlığı>\n1. Etkinlik süresince “Zihin Dalgıçlığı: Artık Kıyı Yok” ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra “Zihin Dalgıçlığı: Artık Kıyı Yok”un soruşturma ilerlemesi korunur. Etkinlik sırasında tamamlanmamış Soruşturma Olaylarını tamamlamak, etkinlik sırasındakiyle aynı soruşturma ödüllerini kazandırmaya devam eder. “Zihin Dalgıçlığı: Artık Kıyı Yok” etkinlik sırasında açılmadıysa, etkinlik bittikten sonra da “Gerçeklik Sınırı” *3 tüketilerek açılabilir.\n3. Etkinlik döneminde olsun ya da olmasın, “Zihin Dalgıçlığı: Artık Kıyı Yok”u temizlemek “Çete: Boğulmuş Masumiyet” ödülünü verir."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, süreli oynanış \"Vortice ve Deniz\" ve \"Başarım\" üzerinden etkinlik para birimleri \"Deniz Kabuğu Bir\", \"Deniz Kabuğu İki\" ve \"Deniz Kabuğu Üç\" toplayabilir. \"Deniz Kabuğu Bir\", \"Deniz Kabuğu İki\" ve \"Deniz Kabuğu Üç\", \"Vortice'nin Hazinesi\"nde özel SR Kader Çarkı \"Hapsedilmiş Delilik\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlası dâhil olmak üzere eşyalar satın almak için kullanılabilir.\n2. Etkinlik boyunca \"Gezinti: Kıyı Artık Yok\" geçici olarak ücretsiz açılır. Etkinlik başarımlarını tamamlayarak özel avatar \"Gümüş Anahtarla: Vortice\" de kazanabilirsiniz!\n\n<Title:Etkinlik Süresi>\n1. 9 Mart 09:00 - 6 Nisan 09:00 (GMT+8): Tüm etkinlik oynanışı açıktır.\n2. 6 Nisan 09:00 - 13 Nisan 09:00 (GMT+8): Yalnızca \"Vortice'nin Hazinesi\" ve Başarım Ödülleri erişilebilir durumdadır.\n\n<Title:Vortice ve Deniz>\n1. \"Vortice ve Deniz\" her gün 1 aşaması otomatik olarak açılan 7 aşama içerir.\n2. Her mücadele 120 Menofin tüketir. Mücadeleyi başarıyla tamamlamak etkinlik para birimleri kazandırır.\n3. Bir aşamayı geçtikten sonra o aşama için \"Yeniden Canlandırma\" işlevi açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" işlevi kullanılırken Afinite kazanılamaz.\n4. Aşamaları daha kolay geçebilmek için Mezun Desteği kullanabilirsiniz.\n\n<Title: Vortice'nin Hazinesi>\n1. \"Vortice'nin Hazinesi\"nde açılış saatleri aşağıdaki gibi olan üç dükkân bulunur:\n\"Hazine Bir\": 9 Mart saat 09:00'da açılır.\n\"Hazine İki\": 10 Mart saat 09:00'da açılır.\n\"Hazine Üç\": 11 Mart saat 09:00'da açılır.\n2. Her takas, \"Vortice'nin Hazinesi\"nden rastgele beş eşya ödülü elde etmek için 750 \"Deniz Kabuğu Bir\"/\"Deniz Kabuğu İki\"/\"Deniz Kabuğu Üç\" tüketir.\n3. Her \"Vortice'nin Hazinesi\"ndeki eşya ödülleri iki türe ayrılır: \"Özel Eşyalar\" ve \"Sıradan Eşyalar\". Sıfırlama sırasında Özel Eşya ödüllerinin kalan miktarı sınıra sıfırlanabilir. Özel kurallar şu şekildedir:\n(1) İlk 2 Sıfırlama: \"Özel Eşyalar\" tükendiğinde Koruyucular sıfırlamayı seçebilir; bu işlem hem \"Özel Eşyalar\" hem de \"Sıradan Eşyalar\"ın kalan miktarını sınıra sıfırlar ya da takasa devam etmeyi seçebilirler. \"Sıradan Eşyalar\" da tükendiğinde, takasa devam etmek için sıfırlama yapılması gerekir.\n(2) 3. Sıfırlamadan İtibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\" tükendiğinde yapılabilir. Sıfırlama işlemi \"Sıradan Eşyalar\"ın kalan miktarını sınıra geri getirir, ancak \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title:Etkinlik Bonusu>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Vortice'nin Hazinesi\" aşama görevi ödüllerinde \"Deniz Kabuğu Bir\", \"Deniz Kabuğu İki\" ve \"Deniz Kabuğu Üç\" için ek düşürme bonusları kazanabilir. Özel bonuslar şu şekildedir:\n\"Vortice\" Uyandırıcısı: Aydınlanma 0/1/2/3 veya üzeri, %20/%30/%40/%50 bonus.\nSSR Kader Çarkı \"Uzak Cennet\": Yükseliş 0/1/2/3 veya üzeri, %20/%30/%40/%50 bonus.\nSR Kader Çarkı \"Hapsedilmiş Delilik\": Yükseliş 0/1/2/3 veya üzeri, %20/%30/%40/%50 bonus.\n2. Farklı Uyandırıcılar veya Kader Çarklarından gelen \"Etkinlik Bonusu\" birikimli olarak hesaplanır.\n3. Özellikle Delilik Zorluğu mücadelelerinin ilk tamamlama ödülleri \"Etkinlik Bonusu\"ndan etkilenmez.\n\n<Title:Gezinti>\n1. Etkinlik boyunca \"Gezinti: Kıyı Artık Yok\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Gezinti: Kıyı Artık Yok\" operasyon ilerlemesi korunur. Etkinlik süresince bitirilemeyen Soruşturma Olaylarını tamamlamak, yine etkinlik sırasındaki operasyon ödüllerini verir. \"Gezinti: Kıyı Artık Yok\" etkinlik sırasında açılmadıysa, etkinlik sona erdikten sonra 3 adet \"Gerçeklik Başlangıç Noktası\" tüketilerek açılabilir.\n3. Etkinlik döneminde olup olmadığına bakılmaksızın \"Gezinti: Kıyı Artık Yok\"u tamamlamak \"Müfreze: Boğulmuş Masumiyet\" kazandırır."
   },
   Activity_130925_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -563,7 +522,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Wanda'nın Hazine Sandığı\" kullanılabilir."
   },
   Activity_131090_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli “Alevlerin Şöleni” oynanışı ve “Başarı Ödülleri” aracılığıyla “Orijinal Kaval Kemiği”, “Tornoceras” ve “Sarmal Kalıntılar” adlı etkinlik para birimlerini toplayabilir. Etkinlik para birimleri, “Wanda’nın Hazine Mahzeni”nde eşya satın almak için kullanılabilir; bunların arasında özel SR Kader Çarkı “Isarawu'nun Bakışı”, Lümen Çekirdeği, Saf Çekirdek ve daha fazlası bulunur.\n2. Etkinlik süresince “Zihin Dalgıçlığı: Alevlerin Şöleni” geçici olarak ücretsiz açılır. Etkinlik başarılarını tamamlayarak özel avatar “Gümüş Anahtar Adına: Wanda”yı da elde edebilirsiniz!\n\n<Title:Etkinlik Süresi>\n1. 6 Nisan, 9:00 - 20 Nisan, 9:00 (GMT+8): Tüm etkinlik oynanışları açıktır.\n2. 20 Nisan, 9:00 - 27 Nisan, 9:00 (GMT+8): Yalnızca “Wanda’nın Hazine Mahzeni” ve Başarı Ödülleri açıktır.\n\n<Title:Göldeki Şehir>\n1. “Göldeki Şehir” 7 aşamadan oluşur; her gün 1 aşama otomatik olarak açılır.\n2. Her meydan okuma 120 Menofin tüketir. Meydan okumayı başarıyla tamamlamak etkinlik para birimleri kazandırır.\n3. Bir aşama temizlendikten sonra, o aşama için “Yeniden Canlandır” işlevi açılır. Lütfen dikkat: “Yeniden Canlandır” işlevi kullanıldığında Yakınlık kazanılamaz.\n4. Aşamaları daha kolay geçmek için Mezun Desteği ve “Rezonans: Gizli Vekâlet Emri”ni kullanabilirsiniz.\n\n<Title:Hazine Bonusu>\n1. Belirli Uyanmışlara veya Kader Çarklarına sahip olan (sahaya yerleştirilmeleri gerekmez) Muhafızlar, “Göldeki Şehir” aşama görev ödüllerinde etkinlik para birimleri için ek düşüş bonusları elde edebilir. Özel bonuslar şöyledir:\nUyanmış “Wanda”: Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\nSSR Kader Çarkı “Kraliçenin Fermanı”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\nSR Kader Çarkı “Isarawu'nun Bakışı”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyanmışlardan veya Kader Çarklarından gelen “Hazine Bonusu” istiflenerek hesaplanır.\n3. Özellikle, Delilik Zorluğu meydan okumalarının ilk-temizleme ödülleri “Hazine Bonusu”ndan etkilenmez.\n\n<Title:Rezonans: Gizli Vekâlet Emri>\n1. Muhafızlar, etkinlik başarılarını tamamlayarak “Hedonizm Kalbi” elde edebilir.\n2. “Hedonizm Kalbi” tüketerek “Rezonans: Gizli Vekâlet Emri”ni etkinleştirmek, Muhafızları “Göldeki Şehir”de daha güçlü kılar, meydan okumaları kolaylaştırır; ayrıca aşamaları temizlerken ek etkinlik para birimleri kazandırır.\n\n<Title:Zihin Dalgıçlığı>\n1. Etkinlik süresince “Alevlerin Şöleni” ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra “Alevlerin Şöleni”nin soruşturma ilerlemesi korunur. Etkinlik sırasında tamamlanmamış Soruşturma Olaylarını tamamlamak, etkinlik sırasındakiyle aynı soruşturma ödüllerini kazandırmaya devam eder. “Alevlerin Şöleni” etkinlik sırasında açılmadıysa, etkinlik bittikten sonra da “Gerçeklik Sınırı” *3 tüketilerek açılabilir.\n3. Etkinlik döneminde olsun ya da olmasın, “Alevlerin Şöleni”ni temizlemek “Çete: Çürüme Şöleni” ödülünü verir.\n\n<Title:Yeniden Yayın Telafisi>\n1. Daha önce “Zihin Dalgıçlığı: Alevlerin Şöleni”ni açmış olan Muhafızlar, bu yeniden yayın etkinliği sırasında tekrar açtıklarında “Orijinal Kaval Kemiği” *300 telafisi alacaktır.\n2. Daha önce özel avatar “Gümüş Anahtar Adına: Wanda”yı elde etmiş olan Muhafızların, onu yeniden elde ettiklerinde avatarları otomatik olarak 1 “Biçimsiz Olanın Davetiyesi”ne dönüştürülür.\n3. Daha önce Rezonans etkinleştirme malzemesi “Hedonizm Kalbi”ni elde etmiş olan Muhafızların, her fazla “Hedonizm Kalbi” otomatik olarak “Gül Senedi” *5000’e dönüştürülür.\n"
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular; süreli oyun modu \"Alevlerin Şöleni\" ve \"Başarım Ödülleri\" aracılığıyla etkinlik para birimleri olan \"Asıl Kaval Kemiği\", \"Tornoceras\" ve \"Sarmal Harabeler\" toplayabilirler. Etkinlik para birimleri, etkinliğe özel SR Kader Çarkı \"Isarawu'nun Bakışı\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlası da dâhil olmak üzere eşyaları \"Wanda'nın Hazine Sandığı\"ndan satın almak için kullanılabilir.\n2. Etkinlik sırasında \"Gezinti: Alevlerin Şöleni\" geçici olarak ücretsiz açılır. Etkinlik başarımlarını tamamlayarak özel \"Gümüş Anahtarla: Wanda\" avatarını da kazanabilirsiniz!\n\n<Title:Etkinlik Süresi>\n1. 23 Mart 09:00 - 20 Nisan 09:00 (GMT+8): Tüm etkinlik modları erişilebilirdir.\n2. 20 Nisan 09:00 - 27 Nisan 09:00 (GMT+8): Yalnızca \"Wanda'nın Hazine Sandığı\" ve Başarım Ödülleri erişilebilirdir.\n\n<Title:Göldeki Şehir>\n1. \"Göldeki Şehir\" 7 aşamadan oluşur ve her gün 1 aşamanın kilidi otomatik olarak açılır.\n2. Her meydan okuma 120 Menofin tüketir. Bir meydan okumayı başarıyla tamamlamak etkinlik para birimleri kazandırır.\n3. Bir aşamayı temizledikten sonra o aşama için \"Yeniden Canlandırma\" işlevinin kilidi açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" işlevi kullanılırken Afinite kazanılamaz.\n4. Aşamaları daha kolay temizlemenize yardımcı olması için Mezun Desteği ve \"Rezonans: Gizli Tarikat\" kullanabilirsiniz.\n\n<Title:Hazine Bonusu>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Göldeki Şehir\" aşama görevi ödüllerindeki etkinlik para birimleri için ek düşüş bonusları kazanabilir. Özel bonuslar şu şekildedir:\nUyandırıcı \"Wanda\": Aydınlanma 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSSR Kader Çarkı \"Kraliçenin Fermanı\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSR Kader Çarkı \"Isarawu'nun Bakışı\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyandırıcılardan veya Kader Çarklarından gelen \"Hazine Bonusu\" birikerek hesaplanır.\n3. Özellikle, Delilik Zorluğu meydan okumaları için ilk temizleme ödülleri \"Hazine Bonusu\"ndan etkilenmez.\n\n<Title:Rezonans: Gizli Tarikat>\n1. Koruyucular, etkinlik başarımlarını tamamlayarak \"Hedonizmin Kalbi\" elde edebilir.\n2. \"Rezonans: Gizli Tarikat\"ı etkinleştirmek için \"Hedonizmin Kalbi\" tüketmek, Koruyucuları \"Göldeki Şehir\" içinde daha güçlü kılarak meydan okumaları kolaylaştırabilir; ayrıca aşamaları temizlediklerinde Koruyuculara ek etkinlik para birimleri kazandırabilir.\n\n<Title:Gezinti>\n1. Etkinlik boyunca \"Alevlerin Şöleni\" ücretsiz olarak açılabilir.\n2. Etkinlik bittikten sonra \"Alevlerin Şöleni\" operasyon ilerlemesi korunacaktır. Etkinlik sırasında tamamlanmamış Soruşturma Olaylarını tamamlamak, yine etkinlik sırasındaki operasyon ödüllerini verecektir. \"Alevlerin Şöleni\" etkinlik sırasında açılmadıysa etkinlik bittikten sonra da \"Gerçeklik Başlangıç Noktası\" *3 tüketilerek kilidi açılabilir.\n3. Etkinlik döneminde olup olmadığına bakılmaksızın, \"Alevlerin Şöleni\"ni temizlemek \"Müfreze: Çürüme Şöleni\" kazandıracaktır.\n\n<Title:Tekrar Telafisi>\n1. Daha önce \"Gezinti: Alevlerin Şöleni\" kilidini açmış olan Koruyucular, bu tekrar etkinliği sırasında kilidini yeniden açtıklarında telafi olarak \"Asıl Kaval Kemiği\" *300 alacaktır.\n2. Daha önce özel \"Gümüş Anahtarla: Wanda\" avatarını edinmiş olan Koruyucular, bu avatarı tekrar edindiklerinde avatar otomatik olarak 1 \"Biçimsiz Olan'ın Daveti\"ne dönüştürülecektir.\n3. Daha önce Rezonans etkinleştirme materyali \"Hedonizmin Kalbi\"ni edinmiş olan Koruyucuların fazladan edindiği her \"Hedonizmin Kalbi\", otomatik olarak \"Altın Gül\" *5000'e dönüştürülecektir."
   },
   Activity_131090_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -578,7 +537,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Özeti>\n1. Belirlenen Arşiv görevlerini tamamladıktan sonra Koruyucular \"Şanslı Kazanan\" etkinliğinden ödülleri talep edebilir.\n2. \"Şanslı Kazanan\" 6 Nisan saat 9:00'da sona erecektir.\n3. Görevleri tamamladığınızda ekstra ödüller talep etmek için \"Premium Arşivler\"i açın.\n4. Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucular, lütfen bilinçli tüketim yapın."
   },
   Activity_131370_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_131849_ActivityName = {
     Text = "sonsuz hafıza"
@@ -587,7 +546,7 @@ local Text_Activity = readonly({
     Text = "<Title:sonsuz hafıza>\n\nBu Sınırlı Arşivler 8 hediye paketi içerir. İlk hediye paketi doğrudan ücretsiz olarak talep edilebilirken, 2–8 arası hediye paketleri talep edilebilmesi için \"sonsuz hafıza\"nın satın alınması gerekir.\n\n\"sonsuz hafıza\" satın alındıktan sonra, 2. hediye paketinin ödülleri hemen talep edilebilir; sonraki hediye paketleri talep edilebilmesi için belirli bir süre beklenmesi gerekir.\n\n\"sonsuz hafıza\"yı 30 Mayıs 9:00'dan önce satın almak ayrıca ek ödüller kazandıracaktır: özel avatar \"Afiyet Olsun\" ve \"Biçimsiz Olan'ın Daveti\" ×10! 30 Mayıs 9:00'dan sonra satın almak artık sınırlı süreli özel ödülleri kazandırmayacaktır.\n\nLütfen dikkat: \"sonsuz hafıza\" 29 Haziran 9:00'a kadar satın alınabilir olacaktır."
   },
   Activity_131849_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_132331_ActivityName = {
     Text = "Kırmızılı Madam"
@@ -596,7 +555,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n\"Kırmızılı Madam\" etkinliği süresince, Koruyucular \"Sorel\" içeren sistem tarafından hazırlanmış takım dizilişini kullanarak belirlenen Bölümleri sınırsız sayıda deneyimleyebilir.\nEtkinlik Bölümlerini deneyimlerken, takım dizilişindeki Uyandırıcılar üzerinde değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nBir Bölüm meydan okumasını ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödüllerini talep edebilirsiniz."
   },
   Activity_132332_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_132333_ActivityName = {
     Text = "Tanrı Kralın Dönüşü"
@@ -608,7 +567,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Farkındalık Uçurumu\" Alınabilir."
   },
   Activity_132333_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli oynanışlar \"Derin Deniz Bakışı\" ve \"Başarı Ödülleri\" aracılığıyla etkinlik para birimleri \"Yorgun Düşünceler\", \"Kederli Düşünceler\" ve \"Neşeli Düşünceler\" toplayabilirler. Etkinlik para birimleri, \"Uçurum Aydınlanması\"nda etkinliğe özel SR Kader Çarkı \"Mavi Taş Tahtı\", Lümen Çekirdeği, Saf Çekirdek, Eter Taşı Kırıntısı, Taklit Kristali ve daha fazlasını satın almak için kullanılabilir.\n2. Etkinlik süresince, etkinlik başarılarını tamamlamak ayrıca size etkinliğe özel avatar \"Gümüş Anahtar Adına: Tulu\", etkinliğe özel SR Kader Çarkı \"Mavi Taş Tahtı\", Gümüş ve büyük miktarda etkinlik para birimi kazandırır!\n\n<Title:Etkinlik Süresi>\n1. 6 Nisan, 9:00 – 4 Mayıs, 9:00 (GMT+8): Tüm etkinlik oynanışları Alınabilir.\n2. 4 Mayıs, 9:00 – 11 Mayıs, 9:00 (GMT+8): Yalnızca \"Uçurum Aydınlanması\" ve Başarı Ödülleri Alınabilir.\n\n<Title:Derin Deniz Bakışı>\n1. \"Derin Deniz Bakışı\" 5 aşamadan oluşur, her 2 günde bir aşama kendiliğinden açılır.\n2. Her meydan okuma denemesi Menophin × 120 tüketir. Meydan okumayı başarıyla tamamlamak etkinlik para birimleri kazandırır.\n3. Bir aşama temizlendikten sonra, o aşama için \"Yeniden Canlandır\" özelliği açılır. Lütfen dikkat: \"Yeniden Canlandır\" özelliği kullanıldığında Yakınlık kazanılamaz.\n4. Aşamaları daha kolay temizlemek için mezun Desteği kullanabilirsiniz.\n\n<Title:Teemmül Bonusu>\n1. Bir Muhafız belirli Uyananlara veya Kader Çarklarına sahipse (sahaya sürülmeleri gerekmez), \"Derin Deniz Bakışı\" aşama görev ödüllerindeki etkinlik para birimi düşüşleri ek düşüş bonusları alabilir. Belirli bonuslar aşağıdaki gibidir:\n·Uyanan \"Tulu\": Aydınlanma 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n·SSR Kader Çarkı \"Tanrı Kralın İlahisi\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n·SR Kader Çarkı \"Mavi Taş Tahtı\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyananlar veya Kader Çarklarından gelen \"Teemmül Bonusu\" istiflenerek hesaplanır.\n3. Özellikle, Delilik Zorluğu için ilk-temizleme meydan okuma ödülleri \"Teemmül Bonusu\"ndan etkilenmez.\n\n<Title: Uçurum Aydınlanması>\n1. \"Uçurum Aydınlanması\" yalnızca 6 Nisan, 9:00 – 11 Mayıs, 9:00 (GMT+8) tarihleri arasında Alınabilir.\n2. 11 Mayıs, 9:00 (GMT+8) sonrasında, kullanılmamış kalan \"Yorgun Düşünceler\", \"Kederli Düşünceler\" ve \"Neşeli Düşünceler\" her bir para birimi başına Gül Senedi × 40 oranında dönüştürülerek posta yoluyla gönderilecektir. Lütfen gelen kutunuzu kontrol etmeyi unutmayın.\n\n<Title:Ruh Derin Dalışı>\n1. Etkinlik süresince \"Ruh Derin Dalışı: Taç Giyme Günü\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra, \"Ruh Derin Dalışı: Taç Giyme Günü\"nün soruşturma ilerlemesi korunur. Etkinlik sırasında tamamlanmamış herhangi bir Soruşturma Olayını tamamlamak, etkinlik sırasındakiyle aynı soruşturma ödüllerini kazandırmaya devam eder. \"Ruh Derin Dalışı: Taç Giyme Günü\" etkinlik sırasında açılmadıysa, etkinlik sona erdikten sonra da Gerçeklik Sınırı × 3 harcanarak açılabilir.\n3. Etkinlik döneminde olsun ya da olmasın, \"Ruh Derin Dalışı: Taç Giyme Günü\"nü temizlemek size \"Takım: Yıldızların Kutsaması\" ödülünü verir.\n\n<Title:Yeniden Gösterim Telafisi>\n1. Daha önce \"Ruh Derin Dalışı: Taç Giyme Günü\"nü açmış olan Muhafızlar, bu yeniden gösterim etkinliği sırasında tekrar açtıklarında telafi olarak Yorgun Düşünceler × 300 alacaklardır.\n2. Daha önce etkinliğe özel avatar \"Gümüş Anahtar Adına: Tulu\"yu elde etmiş olan Muhafızlar, onu tekrar elde ettiklerinde otomatik olarak Biçimsiz Olanın Davetiyesi × 1’e dönüştürülecektir."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular; süreli oyun modu \"Derin Deniz Bakışı\" ve \"Başarım Ödülleri\" aracılığıyla etkinlik para birimleri olan \"Yorgun Düşünceler\", \"Hüzünlü Yansımalar\" ve \"Neşeli Düşünceler\" toplayabilirler. Etkinlik para birimleri, etkinliğe özel SR Kader Çarkı \"Mavi Taş Tahtı\", Işıltılı Çekirdek, Saf Çekirdek, Eterik Parça, Mimetik Kristal ve daha fazlası da dâhil olmak üzere eşyaları \"Uçurum Doğumlu Aydınlanma\"dan satın almak için kullanılabilir.\n2. Etkinlik sırasında etkinlik başarımlarını tamamlamak ayrıca etkinliğe özel \"Gümüş Anahtarla: Tulu\" avatarını, etkinliğe özel SR Kader Çarkı \"Mavi Taş Tahtı\"nı, Gümüş ve bol miktarda etkinlik para birimi kazandırabilir!\n\n<Title:Etkinlik Süresi>\n1. 6 Nisan 09:00 – 4 Mayıs 09:00 (GMT+8): Tüm etkinlik modları erişilebilirdir.\n2. 4 Mayıs 09:00 – 11 Mayıs 09:00 (GMT+8): Yalnızca \"Uçurum Doğumlu Aydınlanma\" ve Başarım Ödülleri erişilebilirdir.\n\n<Title:Derin Deniz Bakışı>\n1. \"Derin Deniz Bakışı\" 5 aşamadan oluşur ve her 2 günde bir 1 aşamanın kilidi otomatik olarak açılır.\n2. Her meydan okuma denemesi Menofin × 120 tüketir. Bir meydan okumayı başarıyla tamamlamak etkinlik para birimleri kazandırır.\n3. Bir aşamayı temizledikten sonra o aşama için \"Yeniden Canlandırma\" özelliğinin kilidi açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" özelliği kullanılırken Afinite kazanılamaz.\n4. Aşamaları daha kolay temizlemenize yardımcı olması için Mezun Desteği kullanabilirsiniz.\n\n<Title:Tefekkür Bonusu>\n1. Bir Koruyucu belirli Uyandırıcılara veya Kader Çarklarına sahipse (konuşlandırılmaları gerekmez), \"Derin Deniz Bakışı\" aşama görevi ödüllerindeki etkinlik para birimi düşüşleri ek düşüş bonusları alabilir. Özel bonuslar şu şekildedir:\n: Uyandırıcı \"Tulu\": Aydınlanma 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n: SSR Kader Çarkı \"Tanrı Kralın İlahisi\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n: SR Kader Çarkı \"Mavi Taş Tahtı\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyandırıcılardan veya Kader Çarklarından gelen \"Tefekkür Bonusu\" birikerek hesaplanır.\n3. Özellikle, Delilik Zorluğu için ilk temizleme meydan okuma ödülleri \"Tefekkür Bonusu\"ndan etkilenmez.\n\n<Title: Uçurum Doğumlu Aydınlanma>\n1. \"Uçurum Doğumlu Aydınlanma\" yalnızca 6 Nisan 09:00 – 11 Mayıs 09:00 (GMT+8) tarihleri arasında geçerlidir.\n2. 11 Mayıs 09:00'dan (GMT+8) sonra kullanılmayan tüm \"Yorgun Düşünceler\", \"Hüzünlü Yansımalar\" ve \"Neşeli Düşünceler\", para birimi başına Altın Gül × 40 oranında dönüştürülecek ve posta yoluyla gönderilecektir. Lütfen gelen kutunuzu kontrol etmeyi unutmayın.\n\n<Title:Gezinti>\n1. Etkinlik boyunca \"Gezinti: Taç Giyme Günü\" ücretsiz olarak açılabilir.\n2. Etkinlik bittikten sonra \"Gezinti: Taç Giyme Günü\" operasyon ilerlemesi korunacaktır. Etkinlik sırasında tamamlanmamış herhangi bir Soruşturma Olayını tamamlamak, yine etkinlik sırasındaki operasyon ödüllerini verecektir. \"Gezinti: Taç Giyme Günü\" etkinlik sırasında açılmadıysa etkinlik bittikten sonra da Gerçeklik Başlangıç Noktası × 3 tüketilerek kilidi açılabilir.\n3. Etkinlik döneminde olup olmadığına bakılmaksızın, \"Gezinti: Taç Giyme Günü\"nü temizlemek \"Müfreze: Yıldızların Kutsaması\" kazandıracaktır.\n\n<Title:Tekrar Telafisi>\n1. Daha önce \"Gezinti: Taç Giyme Günü\" kilidini açmış olan Koruyucular, bu tekrar etkinliği sırasında kilidini yeniden açtıklarında telafi olarak Yorgun Düşünceler × 300 alacaktır.\n2. Daha önce etkinliğe özel \"Gümüş Anahtarla: Tulu\" avatarını edinmiş olan Koruyucular, bu avatarı tekrar edindiklerinde avatar otomatik olarak Biçimsiz Olan'ın Daveti × 1'e dönüştürülecektir."
   },
   Activity_132333_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -632,7 +591,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik Kuralları:\n1. Belirlenen arşiv görevlerini tamamladıktan sonra Koruyucular \"Önerilen Çeviri\" etkinliğinden ödülleri talep edebilir.\n2. \"Premium Arşivler\" açıldıktan sonra görevleri tamamlamak ek ödüller kazandıracaktır.\n3. Bu etkinliğin \"Premium Arşivler\" satın alma süresi sınırlıdır. Son tarihten sonra artık satın alınamayacaktır. Lütfen 20 Mayıs saat 9:00'dan önce kendi takdirinize göre satın alın.\n6. Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Lütfen bilinçli harcama yapın."
   },
   Activity_132908_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_132934_ActivityName = {
     Text = "Sümbülteber ve Mür ile"
@@ -644,7 +603,7 @@ local Text_Activity = readonly({
     Text = "Kostümü ücretsiz al!"
   },
   Activity_133271_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_133272_ActivityName = {
     Text = "Büyük Fetih: Tekrar"
@@ -668,10 +627,10 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n1. Belirlenmiş Arşivler görevlerini tamamladıktan sonra Koruyucular, \"L'Heure du Thé\"de ödülleri talep edebilir.\n2. \"L'Heure du Thé\" 18 Mayıs 9:00'da sona erecektir.\n3. Görevleri tamamladığınızda ekstra ödüller talep etmek için \"Premium Arşivler\"i açın.\n4. Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucular, lütfen bilinçli tüketim yapın."
   },
   Activity_133301_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_134393_ActivityName = {
-    Text = "Yıldızlara Doğru"
+    Text = "Ex Stellaris"
   },
   Activity_134393_ActivityPlot = {
     Text = "Hatıra sınırlı SSR Kader Çarkı \"Ex Stellaris\"i talep etmek için her gün giriş yapın, toplamda 16 adet!"
@@ -680,7 +639,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n·Etkinlik süresince Koruyucular, \"Yıldızlara Doğru\" bölümünden her gün giriş yaparak hatıra sınırlı SSR Kader Çarkı \"Yıldızlara Doğru\"yu talep edebilir, toplamda 16 talep hakkı bulunmaktadır.\n·Ödüller, Koruyucunun toplam giriş sayısına göre sırayla açılacaktır. Günlük giriş ödülleri her gün 9:00'da (GMT+8) yenilenecektir."
   },
   Activity_134393_BannerText = {
-    Text = "Ücretsiz Sınırlı SSR YK"
+    Text = "Ücretsiz Sınırlı SSR Kader Çarkı"
   },
   Activity_138582_ActivityName = {
     Text = "Çiçek Sarayı"
@@ -689,7 +648,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n1. Belirtilen arşiv görevlerini tamamladıktan sonra Koruyucular, \"Çiçek Sarayı\"nda ödülleri talep edebilir.\n2. \"Çiçek Sarayı\" 15 Haziran 09:00'da sona erecektir.\n3. \"Premium Arşivler\"i açtıktan sonra, görevleri tamamladığınızda ek ödüller talep edilebilir.\n4. Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Lütfen kendi takdirinize göre akıllıca harcayın."
   },
   Activity_138582_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_139116_ActivityName = {
     Text = "Rüya Gibi Buluşma"
@@ -719,10 +678,19 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi."
   },
   Activity_139591_ActivityTips = {
-    Text = "<Title: Miyavlı Teşekkürler!>\nMiyavlı Teşekkürler! doğrudan meydan okunması gereken 7 benzersiz, tekrarlanamaz sahne içerir. Her gün bir yeni sahne açılır.\nHer meydan okumada ilgili \"Boyutsal Kara Kedi\"yi yenmek etkinlik ilerlemesine katkıda bulunur. Ödüller \"Kedi Yakalama Günlüğü\" üzerinden talep edilebilir.\nHer \"Boyutsal Kara Kedi\"nin çok sayıda kopyası vardır—etkinlik boyunca sınırsız sayıda meydan okuma denenebilir ve otomatik savaş desteklenir.\nHer sahne güçlü bonuslar sağlayan farklı Kalıntılar sunar.\nTüm sahneler bir Destek Koruyucu gerektirir. Etkinlik boyunca, karşılıklı takip edilen her Koruyucu size yalnızca bir kez destek sağlayabilir.\n\n\n<Title: Seviye Telafisi>\nMiyavlı Teşekkürler! tüm Koruyucuların yan yana savaşabilmesi için bir seviye telafi sistemi içerir!\nTelafi kuralları aşağıdaki gibidir:\nTakımınızdaki 60. seviyenin altındaki Uyandırıcılar, meydan okuma süresince 60. seviyeye telafi edilecektir.\nTakımınızdaki beceri seviyesi 5'in altındaki Uyandırıcılar, meydan okuma süresince beceri seviyesi 5'e telafi edilecektir.\nTakımınızdaki Delilik Alameti seviyesi 6'nın altındaki Uyandırıcılar, meydan okuma süresince seviye 6'ya telafi edilecektir.\nTakımınızdaki Ruh Dövme Yeteneği seviyesi 5'in altındaki Uyandırıcılar, meydan okuma süresince seviye 5'e telafi edilecektir.\n60. seviyenin altındaki Koruyucular, meydan okuma süresince 60. seviyeye telafi edilecektir.\n\n<Title: Kara Kedi Yakalama Günlüğü>\nEtkinlik süresince, ilgili \"Boyutsal Kara Kedi\"yi yenmek görev ilerlemesini biriktirir ve Koruyucuların \"Kedi Yakalama Günlüğü\" üzerinden ödül talep etmesini sağlar. Günlük iki bölüme ayrılmıştır: \"Kişisel Yakalama Günlüğü\" ve \"Kampüs Yakalama Günlüğü\". \"Kişisel Yakalama Günlüğü\" her Koruyucunun bireysel ilerlemesini takip eder. \"Kampüs Yakalama Günlüğü\" tüm Koruyucuların kampüs genelindeki toplam ilerlemesini takip eder.\n\n<Title: Yakalama Sıralamaları>\nEtkinlik süresince Koruyucular, \"Yakalama Sıralamaları\" altında \"Koruyucu Sıralaması\" ve \"Destek Sıralaması\"nı görüntüleyebilir.\n\n<Title: Etkinlik Süresi>\nKoruyucular, 15 Haziran saat 9:00'dan (GMT+8) önce etkinlik sayfasına erişebilir ve meydan okumaya katılabilir. Bu saatten sonra yeni Koruyucu kabul edilmeyecektir. Zaten katılmış olan Koruyucular, etkinlik henüz sona ermediyse katılmaya devam edebilir.\n\"Toplam Yakalama Sayısı\"na 15 Haziran saat 9:00'dan (GMT+8) önce ulaşılırsa, etkinlik 29 Haziran saat 9:00'da (GMT+8) sona erecektir. \"Toplam Yakalama Sayısı\"na o zamana kadar ulaşılmazsa, etkinlik \"Toplam Yakalama Sayısı\"na ulaşıldıktan 14 gün sonra sona erecektir."
+    Text = "<Title: Miyavlı Teşekkürler!>\nMiyavlı Teşekkürler! doğrudan meydan okunması gereken 7 benzersiz, tekrarlanamaz sahne içerir. Her gün bir yeni sahne açılır.\nHer meydan okumada ilgili \"Boyutsal Kara Kedi\"yi yenmek etkinlik ilerlemesine katkıda bulunur. Ödüller \"Kedi Yakalama Günlüğü\" üzerinden talep edilebilir.\nHer \"Boyutsal Kara Kedi\"nin çok sayıda kopyası vardır—etkinlik boyunca sınırsız sayıda meydan okuma denenebilir ve otomatik savaş desteklenir.\nHer sahne güçlü bonuslar sağlayan farklı Kalıntılar sunar.\nTüm sahneler bir Destek Koruyucu gerektirir. Etkinlik boyunca, karşılıklı takip edilen her Koruyucu size yalnızca bir kez destek sağlayabilir.\n\n\n<Title: Seviye Telafisi>\nMiyavlı Teşekkürler! tüm Koruyucuların yan yana savaşabilmesi için bir seviye telafi sistemi içerir!\nTelafi kuralları aşağıdaki gibidir:\nTakımınızdaki 60. seviyenin altındaki Uyandırıcılar, meydan okuma süresince 60. seviyeye telafi edilecektir.\nTakımınızdaki beceri seviyesi 5'in altındaki Uyandırıcılar, meydan okuma süresince beceri seviyesi 5'e telafi edilecektir.\nTakımınızdaki Delilik Alameti seviyesi 6'nın altındaki Uyandırıcılar, meydan okuma süresince seviye 6'ya telafi edilecektir.\nTakımınızdaki Ruh Dövme Yeteneği seviyesi 5'in altındaki Uyandırıcılar, meydan okuma süresince seviye 5'e telafi edilecektir.\n60. seviyenin altındaki Koruyucular, meydan okuma süresince 60. seviyeye telafi edilecektir.\n\n<Title:Kara Kedi Yakalama Günlüğü>\nEtkinlik süresince, ilgili \"Boyutsal Kara Kedi\"yi yenmek görev ilerlemesini biriktirir ve Koruyucuların \"Kedi Yakalama Günlüğü\" üzerinden ödül talep etmesini sağlar. Günlük iki bölüme ayrılmıştır: \"Kişisel Yakalama Günlüğü\" ve \"Kampüs Yakalama Günlüğü\". \"Kişisel Yakalama Günlüğü\" her Koruyucunun bireysel ilerlemesini takip eder. \"Kampüs Yakalama Günlüğü\" tüm Koruyucuların kampüs genelindeki toplam ilerlemesini takip eder.\n\n<Title:Yakalama Sıralamaları>\nEtkinlik süresince Koruyucular, \"Yakalama Sıralamaları\" altında \"Koruyucu Sıralaması\" ve \"Destek Sıralaması\"nı görüntüleyebilir.\n\n<Title:Etkinlik Süresi>\nKoruyucular, 15 Haziran saat 9:00'dan (GMT+8) önce etkinlik sayfasına erişebilir ve meydan okumaya katılabilir. Bu saatten sonra yeni Koruyucu kabul edilmeyecektir. Zaten katılmış olan Koruyucular, etkinlik henüz sona ermediyse katılmaya devam edebilir.\n\"Toplam Yakalama Sayısı\"na 15 Haziran saat 9:00'dan (GMT+8) önce ulaşılırsa, etkinlik 29 Haziran saat 9:00'da (GMT+8) sona erecektir. \"Toplam Yakalama Sayısı\"na o zamana kadar ulaşılmazsa, etkinlik \"Toplam Yakalama Sayısı\"na ulaşıldıktan 14 gün sonra sona erecektir."
   },
   Activity_139591_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+    Text = "Sınırlı Süreli Özel Etkinlik!"
+  },
+  Activity_139672_ActivityName = {
+    Text = "Büyük Balkabağı'nın Çağrısı: Tekrar"
+  },
+  Activity_139672_ActivityTips = {
+    Text = "<Title:Tanıtım>\nÜrkütücü mum ışıkları, coşkulu bir gece ziyafeti... Şeker peşindeki küçük cadı, hayaletlerin eşliğinde görkemli bir giriş yapıyor!\n\"Eller yukarı! Bütün karamellerinizi, çikolatalarınızı, sütlü şekerlerinizi, meyveli jelibonlarınızı istiyorum... Aslında, ne kadar şekeriniz varsa hepsini verin!\"\n\"Pamuk şekerin paketlemek için fazla dağınık olduğunu mu söylüyorsun? Of, ver şunu buraya! Hemen yiyeceğim.\"\n\n<Title:Etkinlik Kuralları>\n1. Etkinlik boyunca \"Ürkütücü Balkabağı Şekeri\" kullanarak Kostüm Çekilişi'ne katıl ve Murphy'nin 4 yıldızlı kostümü \"Şeker Kapkaççısı\"nı kazan!\n2. İlk çekiliş ücretsizdir! Her \"Ürkütücü Balkabağı Şekeri\" satın alımı için 60 adet \"Gümüş Özsu\" gerekir. 2. çekilişten 10. çekilişe kadar sırasıyla 1/2/2/3/5/5/5/5/5 adet \"Ürkütücü Balkabağı Şekeri\" gerekir.\n3. 5. çekilişten itibaren 4 yıldızlı Uyandırıcı Kostümü kazanma şansı vardır. Kostüm, 10 çekiliş içinde kesin olarak kazanılır.\n4. 4 yıldızlı \"Şeker Kapkaççısı\" kostümünü zaten kazanmış olan Koruyucular, \"Şeker Kapkaççısı\" yerine \"Ruh Geri Sarma Çekirdeği\" kazanacaktır.\n5. Etkinlik sona erdikten sonra kalan \"Ürkütücü Balkabağı Şekeri\" postayla toplanacak ve satın alındığı fiyattan Gümüş Özsu olarak iade edilecektir."
+  },
+  Activity_139672_BannerText = {
+    Text = "Süreli Kostüm Çekilişi Şimdi Alınabilir!"
   },
   Activity_139922_ActivityName = {
     Text = "Hipnotik Shaggai"
@@ -758,7 +726,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n\"Derinlerin Hanımefendisi\" etkinliği süresince Koruyucular, Murphy'yi içeren sistem tarafından önceden ayarlanmış takımı kullanarak belirlenmiş aşamaları sınırsız sayıda deneyimleyebilir.\nEtkinlik aşamalarında Takım Dizilişindeki Uyandırıcılar değiştirilemez.\n<Title:Etkinlik Ödülleri>\nBir aşama görevini ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödülü talep edilebilir."
   },
   Activity_140080_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_140081_ActivityName = {
     Text = "Yaşayan Alev"
@@ -776,7 +744,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi, şu anda yalnızca \"Gizli Kale\"ye katılabilirsiniz"
   },
   Activity_140082_ActivityTips = {
-    Text = "<Title:Etkinlik Tanıtımı>\n1, Etkinlik süresince, Koruyucular sınırlı süreli oynanış \"Kavrulmuşların Avı\", \"Sessiz Kamp Ateşi\" ve \"Başarı Ödülleri\" aracılığıyla etkinlik para birimi \"Zenginliğin\" Mührü\"\", \"Ölümün\" Mührü\"\", \"Savaşın\" Mührü\"\" toplayabilir; \"Zenginliğin\" Mührü\"\", \"Ölümün\" Mührü\"\", \"Savaşın\" Mührü\"\"\"Gizli Bir Üs\" mağazasında ürün satın almak için kullanılabilir; bu ürünler arasında etkinliğe özel SR Kader Çarkı \"Yaklaşan Güneş\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlası yer almaktadır.\n2, Etkinlik süresince, \"Sönmeyen Keder\" sınırlı süreliğine ücretsiz açılır; etkinlik başarımlarını tamamlayarak etkinliğe özel avatar \"Gümüş Anahtarla: Kathigu-Ra\" elde edebilirsiniz!\n\n<Title:Etkinlik Süresi>\n1,7 Eylül 9:00 - 5 Ekim 9:00(GMT+8), tüm etkinlik oynanışlarına katılabilirsiniz.\n2,5 Ekim 9:00 - 12 Ekim 9:00(GMT+8), yalnızca \"Gizli Bir Üs\" ve Başarı Ödülleri'ne katılabilirsiniz.\n\n<Title:Kavrulmuşların Avı>\n1,\"Kavrulmuşların Avı\" 7 sahne içerir; her 1 günde 1 sahne otomatik olarak açılır.\n2, Her meydan okuma \"Menofin\" × 120 tüketir; meydan okumayı başarıyla tamamlamak etkinlik para birimi kazandırır.\n3, Sahneyi temizledikten sonra o sahnenin \"Yeniden Canlandırma\"özelliği açılır. Lütfen dikkat: \"Yeniden Canlandırma\"özelliği kullanılırken Afinite kazanılamaz.\n4, Geçişi daha kolay tamamlamak için mezunlar derneği Destek'ini kullanabilirsiniz.\n\n<Title: Gizli Bir Üs>\n\"Gizli Bir Üs\"ün üç mağazası bulunmaktadır; açılış saatleri aşağıdaki gibidir:\n·\"Hazine Kasası\": 7 Eylül saat 9'da açılır.\n·\"Komisyon Odası\": 8 Eylül saat 9'da açılır.\n·\"Savaş Kampı\": 9 Eylül saat 9'da açılır.\nMağazada ürünleri seçerek doğrudan satın alabilirsiniz.\n\n<Title:Etkinlik Bonusu>\n1, Koruyucuların belirli Uyandırıcılara veya Kader Çarklarına sahip olması(sahaya sürülmesi gerekmez) \"Kavrulmuşların Avı\" sahne görevi ödüllerindeki \"Zenginliğin\" Mührü\"\", \"Ölümün\" Mührü\"\", \"Savaşın\" Mührü\"\" için ekstra düşme bonusu sağlar; ayrıntılı bonuslar aşağıdaki gibidir:\n·Uyandırıcı \"Kathigu-Ra\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n·SSR Kader Çarkı \"Kehribar Renkli Ölüm\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n·SR Kader Çarkı \"Yaklaşan Güneş\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n2, Farklı Uyandırıcı veya Kader Çarklarının \"Etkinlik Bonusu\" birikimli olarak hesaplanır.\n3,Özellikle, Delilik Zorluğu ilk geçiş meydan okuma ödülleri \"Etkinlik Bonusu\" ndan etkilenmez.\n\n<Title: Sessiz Kamp Ateşi>\n1, Her saat otomatik olarak 60 \"Zenginliğin\" Mührü\"\" kazanılır; en fazla 25 saat depolanabilir.\n\n<Title:Gezinti>\n1, Etkinlik süresince, \"Sönmeyen Keder\"ücretsiz olarak açılabilir.\n2, Etkinlik sona erdikten sonra, \"Sönmeyen Keder\" in soruşturma ilerlemesi korunur; etkinlik süresince tamamlanmayan Soruşturma Olaylarını tamamladıktan sonra da etkinlik süresindekiyle aynı soruşturma ödülleri alınabilir. Etkinlik süresince \"Sönmeyen Keder\" açılmadıysa, etkinlik sona erdikten sonra \"Gerçeklik Başlangıç Noktası\" ×3 harcayarak açılabilir.\n3, Etkinlik süresinde olsun ya da olmasın, \"Gezinti: Sönmeyen Keder\" i temizledikten sonra \"Müfreze: Ölümsüz Güneş\" elde edilebilir."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular; süreli oynanış modları \"Kavrulmuşların Avı\", \"Sessiz Kamp Ateşi\" ve Başarımlar aracılığıyla Zenginliğin \"Mührü\", Ölümün \"Mührü\" ve Savaşın \"Mührü\" etkinlik para birimlerini toplayabilir. Zenginliğin \"Mührü\", Ölümün \"Mührü\" ve Savaşın \"Mührü\"; \"Gizli Bir Üs\"te yer alan ve aralarında etkinliğe özel SR Kader Çarkı \"Yaklaşan Güneş\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlasının bulunduğu eşyaları satın almak için kullanılabilir.\n2. Etkinlik boyunca \"Sönmeyen Keder\" sınırlı bir süre için ücretsiz olarak açılacaktır. Etkinliğe özel \"Gümüş Anahtarla: Kathigu-Ra\" avatarını elde etmek için etkinlik başarımlarını tamamlayın!\n\n<Title:Etkinlik Süresi>\n1,7 Eylül 9:00 - 5 Ekim 9:00 (GMT+8) tarihleri arasında tüm etkinlik oynanışı açıktır.\n2,5 Ekim 9:00 - 12 Ekim 9:00 (GMT+8) tarihleri arasında yalnızca \"Gizli Bir Üs\" ve Başarım Ödülleri mevcuttur.\n\n<Title:Kavrulmuşların Avı>\n1. \"Kavrulmuşların Avı\" 7 aşama içerir ve her 1 günde 1 aşama otomatik olarak açılır.\n2. Her meydan okuma \"Menofin\" × 120 tüketir ve başarılı bir meydan okuma etkinlik para birimi kazandırır.\n3. Bir aşamayı tamamladıktan sonra o aşama için \"Yeniden Canlandırma\" özelliği açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" özelliği kullanılırken Afinite kazanılamaz.\n4. Aşamaları daha kolay tamamlamanıza yardımcı olması için Mezunlar Desteği kullanabilirsiniz.\n\n<Title: Gizli Bir Üs>\n\"Gizli Bir Üs\"te açılış saatleri aşağıda belirtilen üç dükkân bulunur:\n·\"Hazine Kasası\": 7 Eylül saat 9:00'da açılır.\n·\"Komisyon Odası\": 8 Eylül saat 9:00'da açılır.\n·\"Savaş Kampı\": 9 Eylül saat 9:00'da açılır.\nDoğrudan satın almak için dükkândaki eşyaları seçebilirsiniz.\n\n<Title:Etkinlik Bonusu>\n1. Bir Koruyucu belirli Uyandırıcılara veya Kader Çarklarına sahipse (konuşlandırılması gerekmez), \"Kavrulmuşların Avı\" aşama görevi ödüllerindeki Zenginliğin \"Mührü\", Ölümün \"Mührü\" ve Savaşın \"Mührü\" ek düşürme bonusları alabilir. Özel bonuslar şu şekildedir:\n·Uyandırıcı \"Kathigu-Ra\": Aydınlanma 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n·SSR Kader Çarkı \"Kehribar Renkli Ölüm\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n·SR Kader Çarkı \"Yaklaşan Güneş\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyandırıcılardan veya Kader Çarklarından gelen \"Etkinlik Bonusu\" birikimli olarak hesaplanır.\n3. Özellikle, Delilik Zorluğu ilk tamamlama meydan okuma ödülleri \"Etkinlik Bonusu\"ndan etkilenmeyecektir.\n\n<Title: Sessiz Kamp Ateşi>\n1,Saat başına otomatik olarak 60 Zenginliğin \"Mührü\" elde edilir; azami depolama süresi 25 saattir.\n\n<Title:Gezinti>\n1. Etkinlik boyunca \"Sönmeyen Keder\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Sönmeyen Keder\" operasyon ilerlemesi korunacaktır. Etkinlik sırasında bitirilmemiş olan operasyon olayları tamamlandıktan sonra, etkinlik sırasındakilerle tutarlı operasyon ödülleri yine de elde edilebilir. Etkinlik sırasında \"Sönmeyen Keder\" açılmadıysa, etkinlik sona erdikten sonra \"Gerçeklik Başlangıç Noktası\" × 3 tüketilerek yine de açılabilir.\n3. Etkinlik dönemi içinde olup olmadığına bakılmaksızın \"Gezinti: Sönmeyen Keder\"i tamamlamak \"Müfreze: Ölümsüz Güneş\" ödülü kazandıracaktır."
   },
   Activity_140082_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -788,7 +756,7 @@ local Text_Activity = readonly({
     Text = "<Title:Tanıtım>\n·Etkinlik süresince Koruyucu, \"Asli Özütleme\"de belirtilen miktarda Gümüş Asıl toplu olarak özütledikten sonra \"Tutku Akıntısı\"ndan ilgili ödülleri talep edebilir.\n·Lütfen \"Asli Özütleme\"de hediye edilen Gümüş Asıl miktarının, etkinlik kapsamındaki toplu Gümüş Asıl özütleme miktarına dahil edilmeyeceğini unutmayın."
   },
   Activity_140188_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+    Text = "Sınırlı Süreli Özel Etkinlik!"
   },
   Activity_140462_ActivityName = {
     Text = "Tüm Şeylerin Uvertürü"
@@ -847,12 +815,6 @@ local Text_Activity = readonly({
   Activity_141308_ActivityTips = {
     Text = "<Title:Etkinlik Kuralları>\n\"Yarık Kaynağı\" etkinliği açık olduğu süre boyunca, Koruyucular Pontos'u içeren sistem tarafından hazırlanmış takımları kullanarak belirtilen sahneleri sınırsız kez deneyimleyebilir.\nEtkinlik sahneleri deneyimlenirken Takım Dizilişindeki Uyandırıcılar ayarlanamaz.\n<Title:Etkinlik Ödülleri>\nSahne meydan okumasını ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödülleri alınabilir."
   },
-  Activity_141460_ActivityName = {
-    Text = "Divus: Oniks Tüy"
-  },
-  Activity_141460_ActivityTips = {
-    Text = "<Title:Etkinlik Kuralları>\n\"Divus: Oniks Tüy\" etkinliği süresince Koruyucular, Castor'u içeren sistem tarafından önceden ayarlanmış takımı kullanarak belirlenmiş aşamaları sınırsız sayıda deneyimleyebilir.\nEtkinlik aşamalarında Takım Dizilişindeki Uyandırıcılar değiştirilemez.\n<Title:Etkinlik Ödülleri>\nBir aşama görevini ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödülü talep edilebilir."
-  },
   Activity_141462_ActivityName = {
     Text = "Uyuyan Hükümdar"
   },
@@ -866,7 +828,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n\"Lady Qian Shan\" etkinliği süresince, Koruyucular Xu içeren sistem tarafından hazırlanmış takım dizilişlerini kullanarak belirlenen bölümleri sınırsız sayıda deneyimleyebilir.\nEtkinlik bölümlerini deneyimlerken, takım dizilişindeki Uyandırıcılar üzerinde değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nBölüm meydan okumasını ilk kez başarıyla tamamladıktan sonra, etkinlik arayüzünden deneme ödüllerini talep edebilirsiniz."
   },
   Activity_141466_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_141467_ActivityName = {
     Text = "Ayna Mahkûmu: Tekrar"
@@ -890,7 +852,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n1, Koruyucular belirtilen arşiv görevlerini tamamladıktan sonra \"Gizli Diyar Seyahati\" nden ödülleri alabilir.\n2,\"Gizli Diyar Seyahati\" 27 Temmuz 09:00'da sona erecektir.\n3,\"Premium Arşivler\" açıldıktan sonra, görevleri tamamlayarak ek ödüller alınabilir.\n4, Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucular harcamalarını dikkatli ve bilinçli şekilde yapmalıdır."
   },
   Activity_141509_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_141533_ActivityName = {
     Text = "Ebwynnos Evermore"
@@ -908,7 +870,7 @@ local Text_Activity = readonly({
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_141534_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_141535_ActivityName = {
     Text = "Kara Güneş Altında Yaz: Tekrar"
@@ -923,7 +885,7 @@ local Text_Activity = readonly({
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_141536_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_142866_ActivityName = {
     Text = "Lemurya Deipara'sı"
@@ -938,7 +900,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n\"Kafatası Avcısı Cadı\" etkinliği süresince, Koruyucular Nergis'i içeren sistem tarafından hazırlanmış takımları kullanarak belirlenen bölümleri sınırsız deneyimleyebilir.\nEtkinlik bölümlerini deneyimlerken, takım kadrosundaki Uyandırıcılarda değişiklik yapılmasına izin verilmez.\n<Title:Etkinlik Ödülleri>\nBölüm mücadelesini ilk kez başarıyla tamamladıktan sonra, oyuncular etkinlik arayüzünden deneme ödüllerini alabilir."
   },
   Activity_143933_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_144359_ActivityName = {
     Text = "Her Şeye Tanık"
@@ -947,7 +909,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinliğe Genel Bakış>\n1. Belirlenen Arşivler görevlerini tamamladıktan sonra, Koruyucular \"Her Şeye Tanık\"ta ödülleri talep edebilir.\n2. \"Her Şeye Tanık\" 24 Ağustos saat 09:00'da sona erecektir.\n3. Görevleri tamamladığınızda ekstra ödüller talep etmek için \"Premium Arşivler\"i açın.\n4. Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucular, lütfen makul şekilde tüketin."
   },
   Activity_144359_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_145382_ActivityName = {
     Text = "Balina Düşüşü"
@@ -977,13 +939,13 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Geçici Metin\" kullanılabilir."
   },
   Activity_145458_ActivityTips = {
-    Text = "<Title:Etkinliğe Genel Bakış>\nEtkinlik süresince, Koruyucular sınırlı süreli oyun modu \"Açgözlülük ve Kan Hırsı\" ve \"Başarımlar\" aracılığıyla etkinlik para birimi \"Kızıl Adak\" toplayabilir. \"Kızıl Adak\", \"Arena Sunağı\"nda ödüllerle değiştirilebilir; bu ödüller arasında özel SR Kader Çarkı \"Ölümsüz Açlık Kemiği\", Işıltılı Çekirdek, Saf Çekirdek, Eterik Parça, Mimetik Kristal ve daha fazlası yer almaktadır.\n\n<Title:Açgözlülük ve Kan Hırsı>\n1. \"Açgözlülük ve Kan Hırsı\" 5 aşamadan oluşur ve her 2 günde bir aşama otomatik olarak açılır.\n2. Her meydan okuma 120 Menofin tüketir. Bir meydan okumayı başarıyla tamamlamak, etkinlik para birimi \"Kızıl Adak\" ödülü verir.\n3. Bir aşamayı temizledikten sonra, o aşama için \"Yeniden Canlandırma\" işlevi açılır. Lütfen dikkat: \"Yeniden Canlandırma\" işlevi kullanılırken Afinite elde edilemez.\n4. Aşamaları daha kolay temizlemek için Mezun Desteği'nden yararlanabilirsiniz.\n\n<Title:Etkinlik Bonusu>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip Koruyucular (konuşlandırılmaları gerekmez), \"Açgözlülük ve Kan Hırsı\" aşama görevi ödüllerinde (Yeniden Canlandırma dahil) \"Kızıl Adak\" için ek düşürme bonusu kazanabilir. Belirli bonuslar aşağıdaki gibidir:\nUyandırıcı \"Lotan: Cetarchon\": Aydınlanma 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSSR Kader Çarkı \"Cetus Occasus\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSR Kader Çarkı \"Ölümsüz Açlık Kemiği\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyandırıcılardan veya Kader Çarklarından gelen \"Etkinlik Bonusları\" kümülatif olarak hesaplanır.\n3. Özellikle, Delilik Zorluğu meydan okumalarının ilk temizleme ödülleri yukarıdaki bonuslardan etkilenmez.\n\n<Title:Gezinti>\n1. Etkinlik süresince, \"Gezinti: Cetus Düşene Dek\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra, \"Gezinti: Cetus Düşene Dek\" soruşturma ilerlemesi korunacaktır. Etkinlik süresince tamamlanmamış Soruşturma Olaylarını tamamlamak, etkinlik dönemindekiyle aynı soruşturma ödüllerini vermeye devam edecektir. Etkinlik süresince \"Gezinti: Cetus Düşene Dek\" açılmadıysa, etkinlik bittikten sonra \"Gerçeklik Başlangıç Noktası\" ×3 harcayarak açılabilir.\n3. Etkinlik döneminde olsun ya da olmasın, \"Gezinti: Cetus Düşene Dek\"i temizlemek \"Müfreze: Cetus'u Yutan Fırtına\" ödülü verecektir.\n\n<Title:Etkinlik Süresi>\n1. 27 Temmuz, 09:00 - 24 Ağustos, 09:00 (GMT+8): Etkinliğe Genel Bakış'taki tüm içerikler kullanılabilir.\n2. 24 Ağustos, 09:00 - 31 Ağustos, 09:00 (GMT+8): Yalnızca \"Arena Sunağı\" ve \"Başarı Ödülleri\" kullanılabilir; diğer tüm içerikler sona ermiş ve artık erişilemez durumdadır.\n3. 31 Ağustos, 09:00 (GMT+8) sonrasında, değiştirilmemiş kalan \"Kızıl Adak\" birim başına 40 Altın Gül oranında dönüştürülecektir. Lütfen postanızı kontrol edin, Koruyucular."
+    Text = "<Title:Etkinliğe Genel Bakış>\nEtkinlik boyunca Koruyucular, sınırlı süreli \"Açgözlülük ve Kan Hırsı\" oyun modu ve \"Başarımlar\" aracılığıyla etkinlik para birimi olan \"Kızıl Kurban\"ı toplayabilir. \"Kızıl Kurban\", \"Arena Sunağı\"nda özel SR Kader Çarkı \"Ölümsüz Açlık Kemiği\", Işıltılı Çekirdek, Saf Çekirdek, Eterik Parça, Mimetik Kristal ve daha fazlasını içeren ödüllerle takas edilebilir.\n\n<Title:Açgözlülük ve Kan Hırsı>\n1. \"Açgözlülük ve Kan Hırsı\" 5 aşamadan oluşur ve her 2 günde bir 1 aşamanın kilidi otomatik olarak açılır.\n2. Her mücadele 120 Menofin tüketir. Bir mücadeleyi başarıyla tamamlamak etkinlik para birimi \"Kızıl Kurban\" kazandırır.\n3. Bir aşamayı tamamladıktan sonra o aşama için \"Yeniden Canlandırma\" işlevinin kilidi açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" işlevi kullanılırken Afinite kazanılamaz.\n4. Aşamaları daha kolay tamamlamanıza yardımcı olması için Mezunlar Desteği'ni kullanabilirsiniz.\n\n<Title:Etkinlik Bonusu>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Açgözlülük ve Kan Hırsı\" aşama görevi ödüllerinde (Yeniden Canlandırma dahil) \"Kızıl Kurban\" için ek düşürme bonusları kazanabilir. Belirli bonuslar şu şekildedir:\nUyandırıcı \"Lotan: Cetarchon\": Aydınlanma 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSSR Kader Çarkı \"Cetus Occasus\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nSR Kader Çarkı \"Ölümsüz Açlık Kemiği\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyandırıcılardan veya Kader Çarklarından gelen \"Etkinlik Bonusları\" kümülatif olarak hesaplanır.\n3. Özellikle, Delilik Zorluğu mücadelelerinin ilk tamamlama ödülleri yukarıdaki bonuslardan etkilenmez.\n\n<Title:Gezinti>\n1. Etkinlik boyunca \"Gezinti: Cetus Düşene Dek\" içeriğinin kilidi ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Gezinti: Cetus Düşene Dek\" operasyon ilerlemesi korunur. Etkinlik sırasında tamamlanmamış Soruşturma Olaylarını tamamlamak, yine etkinlik sırasındaki operasyon ödüllerini kazandıracaktır. \"Gezinti: Cetus Düşene Dek\" kilidi etkinlik sırasında açılmadıysa etkinlik bittikten sonra da \"Gerçeklik Başlangıç Noktası\" ×3 tüketilerek kilidi açılabilir.\n3. Etkinlik dönemi içinde olsun veya olmasın, \"Gezinti: Cetus Düşene Dek\" içeriğini tamamlamak \"Müfreze: Cetus'u Yutan Fırtına\" kazandıracaktır.\n\n<Title:Etkinlik Süresi>\n1. 27 Temmuz 09:00 - 24 Ağustos 09:00 (GMT+8): Etkinliğe Genel Bakış bölümündeki tüm içerikler mevcuttur.\n2. 24 Ağustos 09:00 - 31 Ağustos 09:00 (GMT+8): Yalnızca \"Arena Sunağı\" ve \"Başarım Ödülleri\" erişilebilir kalır; diğer tüm içerikler sona ermiştir ve bunlara artık erişilemez.\n3. 31 Ağustos 09:00 (GMT+8) sonrasında takas edilmemiş kalan tüm \"Kızıl Kurban\"lar, birim başına 40 Altın Gül oranında dönüştürülecektir. Lütfen postanızı kontrol edin, Koruyucular."
   },
   Activity_145458_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_145459_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_145465_ActivityName = {
     Text = "Hayat Her Zamanki Gibi Olsaydı: Tekrar"
@@ -1001,7 +963,7 @@ local Text_Activity = readonly({
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_145466_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_145717_ActivityName = {
     Text = "Yeni Ay ve Derin Kar"
@@ -1030,21 +992,6 @@ local Text_Activity = readonly({
   Activity_146541_ActivityTips = {
     Text = "Etkinlik Kuralları:\n1. Hyperborea Arşivleri'nde ödül almak için görevleri tamamlayın\n2. Hyperborea Arşivleri kalıcı olarak erişilebilir durumda kalır\n3. Görev tamamlandığında ekstra ödüller kazanmak için Premium Arşivler'i açın\nNot: Etkinleştirilen Premium Arşivler yalnızca bu Arşiv etkinliğinde geçerlidir."
   },
-  Activity_146799_ActivityName = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Activity_146799_ActivityPlot = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Activity_146799_ActivityStageEndContent = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Activity_146799_ActivityTips = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Activity_146799_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
-  },
   Activity_147423_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
@@ -1064,7 +1011,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n\"Köken: Egemenlik\" etkinliği süresince Koruyucular, Köken: Egemenlik'i içeren sistem tarafından önceden belirlenmiş ekipleri kullanarak belirlenen seviyeleri sınırsız sayıda deneyimleyebilir.\nEtkinlik seviyelerini deneyimlerken ekip kadrosundaki Uyandırıcılar üzerinde değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nSeviye meydan okumasını ilk kez tamamladıktan sonra etkinlik arayüzünde demo ödüllerini talep edebilirsiniz."
   },
   Activity_147426_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_148119_ActivityName = {
     Text = "Ders Dışı Zaman"
@@ -1073,13 +1020,200 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinliğe Genel Bakış>\n1. Belirlenen Arşiv görevlerini tamamladıktan sonra Koruyucular, \"Okul Sonrası Saatler\"de ödüllerini talep edebilir.\n2. \"Okul Sonrası Saatler\" 21 Eylül 09:00'da sona erecektir.\n3. Görevleri tamamladığınızda ekstra ödüller almak için \"Premium Arşivler\"i açın.\n4. Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucular, lütfen bilinçli bir şekilde tüketin."
   },
   Activity_148119_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
+  },
+  Activity_148887_ActivityName = {
+    Text = "Yan Görev Ücretsiz Açılış"
+  },
+  Activity_148888_ActivityName = {
+    Text = "Ruh Çekirdeği Hediye Kutusu II"
+  },
+  Activity_148888_ActivityPlot = {
+    Text = "Satın alındıktan sonra \"Yeminli·Ogier\" için etkinleştirilebilir:\n<BlueQuality:Kişilik Derinleşmesi +4, Aşırı Yüceltme kilidini açar>"
   },
   Activity_148889_ActivityName = {
-    Text = "Köken Ogier"
+    Text = "Yasgölgesi Şövalyesi"
   },
   Activity_148889_ActivityTips = {
-    Text = "<Title:Etkinlik Kuralları>\n·\"Köken Ogier\" etkinliği süresince Koruyucular, Köken Ogier içeren sistem tarafından önceden ayarlanmış takımları kullanarak belirlenmiş Aşamaları sınırsız sayıda deneyimleyebilir.\n·Etkinlik Aşamalarını deneyimlerken Takım Dizilişindeki Uyandırıcılarda değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\n·Bir Aşama görevini ilk kez tamamladığınızda, deneme ödülleri etkinlik sayfasından talep edilebilir."
+    Text = "<Title:Etkinlik Kuralları>\n\"Mournshadow Knight\" etkinliği boyunca Koruyucular, deneme aşamasını sınırsız kez deneyimlemek için \"Ogier: Oathbound\" içeren önceden ayarlanmış bir takımı kullanabilirler.\nDeneme aşaması sırasında takım dizilimi ayarlanamaz.\n<Title:Etkinlik Ödülleri>\nDeneme ilk kez tamamlandığında, etkinlik arayüzünden deneme ödülleri alınabilir."
+  },
+  Activity_148890_ActivityName = {
+    Text = "Ruh Çekirdeği Hediye Kutusu I"
+  },
+  Activity_148890_ActivityPlot = {
+    Text = "Satın alındıktan sonra \"Yeminli·Ogier\" için <BlueQuality:Aydınlanma 3> etkinleştirilebilir"
+  },
+  Activity_150852_ActivityName = {Text = "Ressam"},
+  Activity_150852_ActivityTips = {
+    Text = "<Title:Etkinlik Kuralları>\n \"Ressam\" etkinliği süresince Koruyucular, Pickman'i içeren sistem tarafından önceden ayarlanmış takım dizilişlerini kullanarak belirlenmiş aşamaları sınırsız sayıda deneyimleyebilir.\n Etkinlik aşamalarını deneyimlerken Takım Dizilişinizdeki Uyandırıcıları değiştiremezsiniz.\n<Title:Etkinlik Ödülleri>\n Aşama görevini ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödüllerini talep edebilirsiniz."
+  },
+  Activity_150860_ActivityName = {
+    Text = "Balçık Çiçeği"
+  },
+  Activity_150860_ActivityTips = {
+    Text = "<Title:Etkinlik Kuralları>\n\"Balçık Çiçeği\" etkinliği süresince Koruyucular, Lily'yi içeren sistem tarafından belirlenen takımları kullanarak belirlenmiş bölümleri sınırsız kez deneyimleyebilir.\nEtkinlik bölümlerini oynarken takım kadrosundaki Uyandırıcılarda değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nBölüm meydan okumasını ilk kez başarıyla tamamladıktan sonra oyuncular, etkinlik arayüzünden deneme ödüllerini talep edebilir."
+  },
+  Activity_151263_ActivityName = {
+    Text = "Karanlıkta Doğan"
+  },
+  Activity_151263_ActivityTips = {
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Koruyucular, belirlenen Arşivler görevlerini tamamladıktan sonra \"Born in Darkness\" üzerinden ödülleri alabilirler.\n2. \"Born in Darkness\", 19 Ekim saat 09:00'da sona erecektir.\n3. Görevleri tamamladığında ekstra ödüller almak için \"Premium Arşivler\" kilidini aç.\n4. Lütfen unutma: Bu etkinlikte kilidi açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucular, lütfen makul ölçüde harcama yapın."
+  },
+  Activity_151263_BannerText = {
+    Text = "Süre Sınırlı Özel Arşivler!"
+  },
+  Activity_151299_ActivityName = {
+    Text = "Sinsi Cadı Vakti"
+  },
+  Activity_151299_ActivityTips = {
+    Text = "<Title:Sneaky Witch O' Clock>\nBu Arşivler etkinliği 8 hediye paketiyle gelir; ilk hediye paketi ücretsiz olarak alınabilir.\n\"Sneaky Witch O' Clock\" satın alındıktan sonra 2. hediye paketini hemen alabilir ve belirli bekleme sürelerinin ardından 3-8 numaralı paketlerin kilidini açabilirsin.\nÖzel \"Do Not Knock\" avatarını ve \"Biçimsiz Olan'ın Daveti\" ×10'u ek olarak almak için 19 Ekim saat 09:00'dan önce satın al!\n\"Sneaky Witch O' Clock\" sınırlı bir süre için mevcuttur; lütfen satın alma işlemini 16 Kasım saat 09:00'dan önce tamamla. Satın alma işleminden sonra Arşivler etkinliğinin bitiş saati 23 Kasım saat 09:00'a kadar uzatılacak ve Koruyuculara ödülleri almak için daha fazla zaman tanınacaktır!"
+  },
+  Activity_151299_BannerText = {
+    Text = "Süre Sınırlı Özel Arşivler!"
+  },
+  Activity_151848_ActivityName = {
+    Text = "Kara Kurbağa Cadısı"
+  },
+  Activity_151848_ActivityTips = {
+    Text = "<Title:Etkinlik Kuralları>\n\"Kurbağa Cadısı\" etkinliği sırasında Koruyucular, Vivian'ı içeren hazır bir takımla deneme aşamasını sınırsız kez oynayabilir.\nDeneme aşaması sırasında takım dizilimi değiştirilemez.\n<Title:Etkinlik Ödülleri>\nDenemeyi ilk kez tamamladığında deneme ödüllerini etkinlik arayüzünden alabilirsin."
+  },
+  Activity_151849_ActivityName = {
+    Text = "Ve Sonra Hiçbiri Kalmadı"
+  },
+  Activity_151849_ActivityPlot = {
+    Text = "Şirin, küçük bir ağaç evde, insanlardan uzak yaşayan bir cadı kazanının içinde kestiriyor. Zihninin bu kaotik tiyatrosunda oldukça sıra dışı bir oyun sahneleniyor."
+  },
+  Activity_151849_ActivityStageEndContent = {
+    Text = "Etkinlik sona erdi. Şu anda yalnızca \"İksir Kazanı\" kullanılabilir."
+  },
+  Activity_151849_ActivityTips = {
+    Text = "<Title:Etkinlik Tanıtımı>\n1、Etkinlik süresince Koruyucular, sınırlı süreli oynanış \"Cinayet Gizemi Gecesi\" ve \"Başarımlar\" aracılığıyla etkinlik para birimleri olan \"Kara Kurbağa Kralı Jetonu\", \"Solgun Kurbağa Kralı Jetonu\" ve \"Kurbağa Güzeli Jetonu\"nu toplayabilir ve \"İksir Kazanı\"nda ürünleri takas edebilir; bunlar arasında etkinliğe özel SR Kader Çarkı \"O ve Ağaç Deliği\", Işıltılı Çekirdek, Saf Çekirdek vb. bulunur.\n2、Etkinlik süresince \"Gezinti: Bir Prensesin Günlükleri\" sınırlı süreyle ücretsiz olarak açılır; etkinlik başarımlarını tamamlayarak etkinliğe özel \"Gümüş Anahtarla: Vivian\" avatarını da kazanabilirsiniz!\n\n<Title:Etkinlik Zamanı>\n1、19 Ekim 09:00 - 16 Kasım 09:00 (GMT+8) arası tüm etkinlik oynanışlarına katılabilirsiniz.\n2、16 Kasım 09:00 - 23 Kasım 09:00 arası yalnızca \"İksir Kazanı\" ve Başarımlara katılabilirsiniz.\n\n<Title:Cinayet Gizemi Gecesi>\n1、\"Cinayet Gizemi Gecesi\" 7 Sahneden oluşur; her 1 günde otomatik olarak 1 Sahne açılır.\n2、Her denemede \"Menofin\" × 120 tüketilir; deneme başarılı olursa etkinlik para birimi kazanılır.\n3、Sahne Temizlendikten sonra, o Sahnenin \"Yeniden Canlandırma\" özelliği açılır. Dikkat: \"Yeniden Canlandırma\" kullanıldığında Afinite kazanılamaz.\n4、Mezunlar Destek'ini kullanarak Sahneleri daha kolay Temizleyebilirsiniz.\n\n<Title:İksir Kazanı>\n1、\"İksir Kazanı\"nda üç mağaza bulunur, açılış saatleri şöyledir:\n·\"Çifte Silah Düellosu\": 19 Ekim 09:00'da açılır.\n·\"Şehidin Kumarı\": 20 Ekim 09:00'da açılır.\n·\"Romantik İkili Dans\": 21 Ekim 09:00'da açılır.\n2、Her \"İksir Hazırla\" işleminde \"Kara Kurbağa Kralı Jetonu\" / \"Solgun Kurbağa Kralı Jetonu\" / \"Kurbağa Güzeli Jetonu\" × 750 tüketilir ve \"İksir Kazanı\"ndaki beş eşya rastgele ödül olarak verilir.\n3、Her \"İksir Kazanı\"nın eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olmak üzere ikiye ayrılır; yenilemede Özel Eşya ödüllerinin kalan miktarı üst sınıra sıfırlanabilir. Kurallar şöyledir:\n(1) İlk 2 yenileme: \"Özel Eşyalar\"ın kalan miktarı bittiğinde Koruyucu yenileme seçebilir; yenileme \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın kalan miktarlarını üst sınıra çıkarır. Ya da \"İksir Hazırla\"ya devam etmeyi seçebilir; \"Sıradan Eşyalar\" da bittiğinde, \"İksir Hazırla\"ya devam etmek için yenileme yapılmalıdır.\n(2) 3. yenilemeden itibaren: Yalnızca \"Sıradan Eşyalar\" bittiğinde yenileme yapılabilir; yenileme \"Sıradan Eşyalar\"ın kalan miktarını üst sınıra çıkarır, \"Özel Eşyalar\" artık yenilenmez.\n\n<Title:Etkinlik Bonusu>\n1、Belirli bir Uyandırıcı ya da Kader Çarkına sahip Koruyucular (kadroda bulunmaları gerekmez), \"Cinayet Gizemi Gecesi\" Sahne görev ödüllerindeki \"Kara Kurbağa Kralı Jetonu\", \"Solgun Kurbağa Kralı Jetonu\" ve \"Kurbağa Güzeli Jetonu\" için ek düşme bonusu alabilir; bonuslar şöyledir:\n·Uyandırıcı \"Vivian\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n·SSR Kader Çarkı \"Kahinin Bilmecesi\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n·SR Kader Çarkı \"O ve Ağaç Deliği\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n2、Farklı Uyandırıcı veya Kader Çarklarının \"Etkinlik Bonusu\"ları toplanarak hesaplanır.\n3、Özellikle Delilik Zorluğu'nun ilk temizleme ödülleri \"Etkinlik Bonusu\"ndan etkilenmez.\n\n<Title:Gezinti>\n1、Etkinlik süresince \"Bir Prensesin Günlükleri\" ücretsiz olarak açılabilir.\n2、Etkinlik bittikten sonra \"Bir Prensesin Günlükleri\"nin soruşturma ilerlemesi korunur; etkinlik sırasında tamamlanmayan Soruşturma Olaylarını sonradan tamamlayarak da etkinlik sırasındakiyle aynı soruşturma ödüllerini alabilirsiniz. Etkinlik sırasında \"Bir Prensesin Günlükleri\" açılmadıysa, etkinlik bittikten sonra da 3 adet \"Gerçeklik Başlangıç Noktası\" tüketerek kilidini açabilirsiniz.\n3、Etkinlik sırasında olsun ya da olmasın, \"Gezinti: Bir Prensesin Günlükleri\"ni Temizledikten sonra \"Müfreze: Gece Doğumlu Kötülük\" elde edilir."
+  },
+  Activity_151849_BannerText = {
+    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+  },
+  Activity_151850_ActivityName = {
+    Text = "Ruh Çekirdeği Hediye Kutusu I"
+  },
+  Activity_151850_ActivityPlot = {
+    Text = "Satın alındıktan sonra \"Vivian\", <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+  },
+  Activity_151851_ActivityName = {
+    Text = "Yan Görev Ücretsiz Açılış"
+  },
+  Activity_151852_ActivityName = {
+    Text = "Ruh Çekirdeği Hediye Kutusu II"
+  },
+  Activity_151852_ActivityPlot = {
+    Text = "Satın alındıktan sonra \"Vivian\",\n<BlueQuality:Psişe Dalgalanması +4, Aşırı Yüceltme Kilidini Aç> etkinleştirebilir"
+  },
+  Activity_152045_ActivityName = {
+    Text = "Görkem Solarsa"
+  },
+  Activity_152045_ActivityPlot = {
+    Text = "Çağlar boyunca sayısız şair, şövalyelere övgüler dizerek onların hikayelerini rüya gibi baladlara dönüştürdü.\nAncak bazıları, yolculuklarının daha en başında rüya görme hakkından tamamen mahrum bırakıldı."
+  },
+  Activity_152045_ActivityStageEndContent = {
+    Text = "Etkinlik sona erdi. Şu anda yalnızca \"Seyyar Satıcı Çantası\" mevcuttur."
+  },
+  Activity_152045_ActivityTips = {
+    Text = "<Title:Etkinlik Genel Bakışı>\nEtkinlik boyunca Koruyucular, sınırlı süreli oynanış \"Kâse Arayışı\" ve \"Başarımlar\" aracılığıyla etkinlik para birimi olan \"Kadim Madalya\" toplayabilirler. \"Kadim Madalya\"; etkinliğe özel SR Kader Çarkı \"Geçmişin Gölgesinde\", \"Saf Çekirdek\", \"Işıltılı Çekirdek\", \"Eterik Parça\", \"Mimetik Kristal\" ve daha fazlasını içeren cömert ödüllerle \"Seyyar Satıcı Çantası\"nda takas edilebilir.\nEtkinlik boyunca \"Başarımlar\"daki görevleri tamamlamak; etkinliğe özel avatar \"Gümüş Anahtarla: Ogier: Yeminli\", etkinliğe özel SR Kader Çarkı \"Geçmişin Gölgesinde\", Gümüş ve yüklü miktarda etkinlik para birimi \"Kadim Madalya\" kazandırır.\n\n<Title:Etkinlik Süresi>\n21 Eylül 09:00 - 19 Ekim 09:00 (GMT+8): Tüm etkinlik içeriği mevcuttur.\n19 Ekim 09:00 - 26 Ekim 09:00 (GMT+8): Yalnızca \"Seyyar Satıcı Çantası\" ve \"Başarımlar\" mevcut kalır; diğer tüm içerikler sona ermiştir ve artık erişilemez.\n\n<Title:Kâse Arayışı>\n\"Kâse Arayışı\", her gün 1 aşaması otomatik olarak açılan 9 aşama içerir.\nHer meydan okuma 120 Menofin tüketir. Farklı aşamalarda meydan okumak, etkinlik para birimi \"Kadim Madalya\"nın yanı sıra farklı materyal düşüşleri sağlar.\nBu etkinlikteki etkinlik aşamaları doğrudan savaş içeren materyal aşamalarıdır ve tamamlandıktan sonra Yeniden Canlandırılabilir! Her \"Yeniden Canlandırma\" 120 Menofin tüketir.\nLütfen unutmayın: \"Yeniden Canlandırma\" işlevi kullanılırken Afinite elde edilemez.\n\n<Title:Etkinlik Bonusu>\nBelirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Kâse Arayışı\" aşama görevi ödüllerinde (Yeniden Canlandırma dahil) \"Kadim Madalya\" için ek düşürme bonusları kazanabilirler. Özel bonuslar şu şekildedir: Uyandırıcı \"Ogier: Yeminli\": Aydınlanma 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50. SSR Kader Çarkı \"Daima Güneşe Doğru\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50. SR Kader Çarkı \"Geçmişin Gölgesinde\": Yükseliş 0/1/2/3 veya üzeri, bonus %20/%30/%40/%50.\nFarklı Uyandırıcılardan gelen \"Etkinlik Bonusları\" kümülatif olarak hesaplanır.\nÖzellikle, Delilik Zorluğu meydan okumalarının ilk tamamlama ödülleri \"Etkinlik Bonusu\"ndan etkilenmez.\n\n<Title:Seyyar Satıcı Çantası>\n\"Seyyar Satıcı Çantası\" yalnızca 21 Eylül 09:00 ile 26 Ekim 09:00 (GMT+8) tarihleri arasında geçerlidir.\n26 Ekim 09:00'dan (GMT+8) sonra takas edilmemiş kalan tüm \"Kadim Madalya\"lar birim başına 40 Altın Gül oranında dönüştürülecektir. Lütfen postanızı kontrol edin Koruyucular."
+  },
+  Activity_152045_BannerText = {
+    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+  },
+  Activity_152381_ActivityName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Activity_152381_ActivityTips = {
+    Text = "<Title: Geçici Metin>\n·Bu Sınırlı Arşivler 8 hediye paketi içerir. İlk paket doğrudan ücretsiz olarak alınabilir; 2-8. paketleri almak için \"Geçici Metin\" satın alınmalıdır.\n·\"Geçici Metin\" satın alındığında 2. paketin ödülü hemen alınabilir; sonraki paketleri almak için belirli bir süre beklemek gerekir.\n·30 Kasım 9:00'dan önce \"Geçici Metin\" satın alarak ek ödüller de kazanabilirsiniz: özel avatar \"Geçici Metin\" ve 10 \"Biçimsiz Olan'ın Daveti\"!\n·\"Geçici Metin\" satın alımı süreyle sınırlıdır; süre dolduktan sonra satın alınamaz. Koruyucular, lütfen 4 Ocak 9:00'dan önce satın almayı değerlendirin. Satın aldıktan sonra bu Sınırlı Arşivler'in bitiş tarihi 11 Ocak 9:00'a uzatılır, böylece tüm Koruyucular ödüllerini almak için daha fazla zamana sahip olur!"
+  },
+  Activity_152381_BannerText = {
+    Text = "Süre Sınırlı Özel Arşivler!"
+  },
+  Activity_152738_ActivityName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Activity_152738_ActivityTips = {
+    Text = "<Title:Etkinlik Kuralları>\n·\"Geçici Metin\" etkinliği açıkken Koruyucular, Tai Sui'yi içeren sistemin önceden ayarlanmış takımını kullanarak belirlenen Sahne'leri sınırsız kez deneyebilir.\n·Etkinlik Sahne'lerini denerken Takım Dizilişi'ndeki Uyandırıcılar değiştirilemez.\n<Title:Etkinlik Ödülleri>\n·Bir Sahne meydan okumasını ilk kez tamamladıktan sonra deneme ödüllerini etkinlik arayüzünden alabilirsiniz."
+  },
+  Activity_152813_ActivityName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Activity_152813_ActivityPlot = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Activity_152813_ActivityStageEndContent = {
+    Text = "Etkinlik sona erdi. Yalnızca \"Taisui Etkinlik Takas Mağazası\" hâlâ kullanılabilir."
+  },
+  Activity_152813_ActivityTips = {
+    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Koruyucular, sınırlı süreli \"Tai Sui Etkinlik Oynanışı\" ve \"Başarımlar\" aracılığıyla etkinlik para birimi olan \"Tai Sui Etkinlik Jetonu\" toplayabilir. \"Tai Sui Etkinlik Jetonu\", \"Tai Sui Etkinlik Değişim Mağazası\"nda etkinliğe özel SR Kader Çarkı \"Tai Sui SR Kader Çarkı\", \"Saf Çekirdek\", \"Işıltılı Çekirdek\", \"Eterik Parça\" ve \"Mimetik Kristal\" dâhil pek çok değerli ödülle takas edilebilir.\n2. Etkinlik süresince \"Başarımlar\" görevlerini tamamlayarak etkinliğe özel \"Gümüş Anahtarla: Tai Sui\" avatarı, etkinliğe özel SR Kader Çarkı \"Tai Sui SR Kader Çarkı\", Gümüş ve bol miktarda etkinlik para birimi olan \"Tai Sui Etkinlik Jetonu\" kazanabilirsiniz.\n\n<Title:Etkinlik Süresi>\n1. 25 Ocak 9:00 - 22 Şubat 9:00 (GMT+8): Etkinliğin tüm içeriklerine katılabilirsiniz.\n2. 22 Şubat 9:00 - 1 Mart 9:00 (GMT+8): Yalnızca \"Tai Sui Etkinlik Değişim Mağazası\" ve \"Başarımlar\" kullanılabilir; diğer içeriklerin süresi sona ermiştir ve bunlara katılım mümkün değildir.\n\n<Title: Geçici Metin>\n1. \"Tai Sui Etkinlik Sahnesi Giriş Adı\" 9 Sahne içerir ve her gün 1 Sahne otomatik olarak açılır.\n2. Her meydan okuma 120 \"Menofin\" harcar. Farklı Sahnelere meydan okuyarak farklı materyal ganimetleri kazanmanın yanı sıra etkinlik para birimi olan \"Tai Sui Etkinlik Jetonu\" da kazanabilirsiniz.\n3. Bu etkinlikteki Sahne'ler doğrudan savaş içeren materyal Sahne'leridir. Temizledikten sonra Yeniden Canlandırma yapılabilir! Her \"Yeniden Canlandırma\" 120 \"Menofin\" harcar.\n4. Lütfen dikkat: \"Yeniden Canlandırma\" işlevini kullanırken Afinite kazanılamaz.\n\n<Title: Etkinlik Bonusu>\n1. Koruyucular, belirli Uyandırıcılara veya Kader Çarklarına sahip olduklarında (takıma yerleştirmeleri gerekmez), \"Tai Sui Etkinlik Sahnesi Giriş Adı\" Sahne görev ödüllerindeki \"Tai Sui Etkinlik Jetonu\" için ek ganimet bonusu kazanabilir (Yeniden Canlandırma dâhil). Bonuslar şöyledir:\n·Uyandırıcı \"Tai Sui\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n·SSR Kader Çarkı \"Tai Sui Özel Silahı\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n·SR Kader Çarkı \"Tai Sui SR Kader Çarkı\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n2. Farklı Uyandırıcıların \"Etkinlik Bonusu\" eklenerek hesaplanır.\n3. Özel not: Delilik Zorluğu'ndaki ilk temizleme meydan okumasının ödülü, \"Etkinlik Bonusu\"ndan etkilenmez.\n\n<Title: Seyyar Satıcı Çantası>\n1. \"Tai Sui Etkinlik Değişim Mağazası\" yalnızca 25 Ocak 9:00 - 1 Mart 9:00 (GMT+8) tarihleri arasında açıktır.\n2. 1 Mart 9:00 (GMT+8) sonrasında takas edilmemiş \"Tai Sui Etkinlik Jetonu\" miktarı, her biri 40 \"Altın Gül\" karşılığında geri alınacaktır. Koruyucular, lütfen e-postalarınızı kontrol edin."
+  },
+  Activity_152813_BannerText = {
+    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+  },
+  Activity_152953_ActivityName = {
+    Text = "Ruh Anatomisti"
+  },
+  Activity_152953_ActivityTips = {
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Belirlenen Arşivler görevlerini tamamladıktan sonra Koruyucular, \"Ruh Anatomisti\"nde ödüllerini alabilir.\n2. \"Ruh Anatomisti\" 16 Kasım saat 09.00'da sona erecektir.\n3. Görevleri tamamlayarak ek ödüller almak için \"Premium Arşivler\"in kilidini aç.\n4. Lütfen unutma: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucular, lütfen harcamalarınızı dikkatli yapın."
+  },
+  Activity_152953_BannerText = {
+    Text = "Süre Sınırlı Özel Arşivler!"
+  },
+  Activity_153012_ActivityName = {
+    Text = "Tuvalin Karanlık Yüzü: Tekrar"
+  },
+  Activity_153012_ActivityPlot = {
+    Text = "Bir renk felaketi, bir biçim cinneti.\nNeredeyse tanıdık bir tuval, kan fırça darbeleriyle lekelenmiş,\nPalet bıçağının altında, tuvalin karanlık yüzünden titreyip fısıldayan ruhların bulunduğu.\nEn gerçek ve en kusursuz sanat, deliliğin peçesinin ardına gizlenmiştir,\nÇünkü ancak o kaotik maskeyi yırtarak, dünyanın ham, iç yüzüne göz atılabilir."
+  },
+  Activity_153012_ActivityStageEndContent = {
+    Text = "Etkinlik sona erdi. Şu anda yalnızca \"Pickman'ın Atölyesi\" alınabilir."
+  },
+  Activity_153012_ActivityTips = {
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik süresince Koruyucular, sınırlı süreli \"Tuhaf Eskiz\" oynanışı ve \"Başarım Ödülleri\" aracılığıyla \"Hakikat Boyası\", \"Rüya Boyası\" ve \"Delilik Boyası\" etkinlik para birimlerini toplayabilir. Bu para birimleri, etkinliğe özel SR Kader Çarkı \"Susamış Fırça\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlası dâhil olmak üzere \"Pickman'ın Atölyesi\"ndeki eşyaları satın almak için kullanılabilir.\n2. Etkinlik süresince \"Gezinti: Korkunç Tuval\" sınırlı süreliğine ücretsiz olarak açılır. Etkinlik başarımlarını tamamlayarak etkinliğe özel \"Gümüş Anahtarla: Pickman\" avatarını da kazanabilirsin!\n\n<Title:Etkinlik Süresi>\n1. 2 Kasım 09.00 - 30 Kasım 09.00 (GMT+8): Tüm etkinlik oynanışları katılıma açıktır.\n2. 30 Kasım 09.00 - 7 Aralık 09.00 (GMT+8): Yalnızca \"Pickman'ın Atölyesi\" ve Başarım Ödülleri'ne katılım mümkündür.\n\n<Title:Tuhaf Eskiz>\n1. \"Tuhaf Eskiz\" 7 seviyeden oluşur ve her gün otomatik olarak 1 seviye açılır.\n2. Her mücadele 120 Menofin harcar ve başarıyla tamamlanan mücadeleler etkinlik para birimi kazandırır.\n3. Bir seviyeyi tamamladıktan sonra o seviye için \"Yeniden Canlandırma\" işlevi açılır. Lütfen unutma: \"Yeniden Canlandırma\" işlevini kullanmak Afinite kazandırmaz.\n4. Seviyeleri daha kolay tamamlamak için Mezunların yardımından yararlanabilirsin.\n\n<Title:Pickman'ın Atölyesi>\n1. \"Pickman'ın Atölyesi\"nde açılış zamanları aşağıdaki gibi olan üç mağaza bulunur:\n \"Hakikat Stüdyosu\": 2 Kasım saat 09.00'da açılır.\n \"Rüyalar Stüdyosu\": 3 Kasım saat 09.00'da açılır.\n \"Delilik Stüdyosu\": 4 Kasım saat 09.00'da açılır.\n2. Her takasta 750 adet \"Hakikat Boyası\"/\"Rüya Boyası\"/\"Delilik Boyası\" harcanır ve ilgili stüdyodan rastgele beş eşya ödülü kazanılır.\n3. Her stüdyodaki eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlama sırasında özel eşya ödüllerinin kalan miktarı üst sınıra sıfırlanabilir. Kurallar şöyledir:\n(1) İlk iki sıfırlamada: Özel eşya kalmadığında Koruyucular sıfırlama yapmayı seçebilir; bu durumda hem \"Özel Eşyalar\"ın hem de \"Sıradan Eşyalar\"ın kalan miktarı üst sınıra sıfırlanır. Dilerlerse takasa devam etmeyi de seçebilirler. Sıradan eşya kalmadığında takasa devam etmek için sıfırlama yapılmalıdır.\n(2) Üçüncü sıfırlamadan itibaren: Sıfırlama yalnızca sıradan eşya kalmadığında yapılabilir ve sıradan eşyaların kalan miktarı üst sınıra sıfırlanır. Özel eşyalar artık sıfırlanmaz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (bunların takıma alınması gerekmez), \"Tuhaf Eskiz\" görev ödüllerinden daha fazla \"Hakikat Boyası\", \"Rüya Boyası\" ve \"Delilik Boyası\" kazanabilir. Bonuslar şöyledir:\n Uyandırıcı \"Pickman\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n SSR Kader Çarkı \"Paradoksal Gerçekçilik\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n SR Kader Çarkı \"Susamış Fırça\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyandırıcılardan veya Kader Çarklarından gelen \"Etkinlik Bonusları\" toplamsal olarak hesaplanır.\n3. Özellikle, Delilik Zorluğu'ndaki ilk tamamlama ödülleri \"Etkinlik Bonusları\"ndan etkilenmez.\n\n<Title:Gezinti>\n1. Etkinlik süresince \"Gezinti: Korkunç Tuval\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Gezinti: Korkunç Tuval\"in operasyon ilerlemesi korunur. Etkinlik sırasında tamamlanmamış Soruşturma Olayları tamamlansa da etkinlik süresindekiyle aynı operasyon ödülleri kazanılır. \"Gezinti: Korkunç Tuval\" etkinlik sırasında açılmadıysa, etkinlikten sonra 3 adet \"Gerçeklik Başlangıç Noktası\" harcanarak açılabilir.\n3. Etkinlik süresinde olsun ya da olmasın, \"Gezinti: Korkunç Tuval\" tamamlandığında \"Müfreze: Boşluk Tonları\" kazanabilirsin."
+  },
+  Activity_153012_BannerText = {
+    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+  },
+  Activity_153013_ActivityName = {
+    Text = "Yan Görev Ücretsiz Açılış"
+  },
+  Activity_153830_ActivityName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Activity_153830_ActivityTips = {
+    Text = "<Title:Etkinlik Kuralları>\n\"Köken: Egemenlik\" etkinliği süresince Koruyucular, Köken: Egemenlik'i içeren sistem tarafından önceden belirlenmiş ekipleri kullanarak belirlenen seviyeleri sınırsız sayıda deneyimleyebilir.\nEtkinlik seviyelerini deneyimlerken ekip kadrosundaki Uyandırıcılar üzerinde değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nSeviye meydan okumasını ilk kez tamamladıktan sonra etkinlik arayüzünde demo ödüllerini talep edebilirsiniz."
+  },
+  Activity_153831_ActivityName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Activity_153831_ActivityPlot = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  Activity_153831_ActivityStageEndContent = {
+    Text = "Etkinlik sona erdi. Şu anda yalnızca \"Geçici Metin\" kullanılabilir."
+  },
+  Activity_153831_ActivityTips = {
+    Text = "<Title:Etkinlik Özeti>\nGeçici Metin"
+  },
+  Activity_153831_BannerText = {
+    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+  },
+  Activity_153832_ActivityName = {
+    Text = "Ruh Çekirdeği Hediye Kutusu II"
+  },
+  Activity_153832_ActivityPlot = {
+    Text = "Satın aldıktan sonra \"Tulu: Tanrı Kral\", etkinleştirebilir\n<BlueQuality:Psişe Dalgası +4>; böylece Aşırı Taşkınlığın kilidi açılır."
+  },
+  Activity_153833_ActivityName = {
+    Text = "Ruh Çekirdeği Hediye Kutusu I"
+  },
+  Activity_153833_ActivityPlot = {
+    Text = "Satın aldıktan sonra \"Tulu: Tanrı Kral\", <BlueQuality:Aydınlanma 3>'ü etkinleştirebilir."
+  },
+  Activity_153980_ActivityName = {
+    Text = "Paket Tekrarı"
   },
   Activity_15788_ActivityName = {
     Text = "Simya Estetiği"
@@ -1124,7 +1258,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik Kuralları:\nKoruyucu belirlenen görevleri tamamladıktan sonra ödüller \"Yıldız Filizi\"nden talep edilebilir."
   },
   Activity_15818_ActivityName = {
-    Text = "Oymacı (Süresi Doldu)"
+    Text = "Oymacı (Süresi Dolmuş)"
   },
   Activity_15818_ActivityTips = {
     Text = "Etkinlik Kuralları:\nKoruyucu belirlenen görevleri tamamladıktan sonra ödüller \"Heykeltıraş\" bölümünden talep edilebilir."
@@ -1136,7 +1270,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik Kuralları:\n1. Koruyucular her gün giriş yaptıktan sonra \"Mythag'dan Hediyeler\" bölümünden günlük giriş ödüllerini talep edebilir.\n2. Ödüller, Koruyucunun toplam giriş günlerine göre sırayla açılacaktır. Günlük giriş ödülleri saat 09:00'da (GMT+8) yenilenecektir."
   },
   Activity_15825_ActivityName = {
-    Text = "İsimsiz Şiir (Süresi Doldu)"
+    Text = "İsimsiz Şiir (Süresi Dolmuş)"
   },
   Activity_15825_ActivityTips = {
     Text = "Etkinlik Kuralları:\nKoruyucu belirlenen görevleri tamamladıktan sonra ödüller \"İsimsiz Şiir\" bölümünden talep edilebilir."
@@ -1247,10 +1381,10 @@ local Text_Activity = readonly({
     Text = "<Title:Katılım Koşulları>\n\"Şövalyenin Dileği\" bilinç gezintisinin normal modunu tamamladıktan sonra katılım sağlanabilir.\n<Title:Soruşturma Etkinlikleri>\nEtkinlik süresince, \"Solgun Torun\" bölümünde her gün yeni bir soruşturma etkinliği başlatılacaktır. Koruyucular envanter harcamadan kilitleri açabilir ve soruşturma yapabilir; soruşturma etkinliklerini tamamlamak Saf Çekirdek, Soruşturma Rozeti ve Koruyucu Deneyimi gibi ödüller kazandıracaktır.\nEtkinlik sona erdikten sonra \"Solgun Torun\" soruşturma ilerlemesi korunacaktır. Koruyucular, bilinç gezintisinde D-Mücevher harcayarak kilitli soruşturmaların kilidini açabilir ve etkinlik süresince tamamlanmamış soruşturma etkinliklerini tamamlamak da etkinlik sırasındakilerle tutarlı soruşturma ödülleri verecektir.<Title:Sınırlı Süreli Ödüller>\nEtkinlik süresince sınırlı süreli ödüller mevcut olacaktır. Koruyucular, \"Solgun Torun\" normal modunu tamamladıktan ve soruşturma etkinliklerini bitirdikten sonra Karanlık Kilit ve Gümüş ödüllerini alabilir! Sınırlı süreli ödüller yalnızca etkinlik süresince geçerlidir ve etkinlik sona erdikten sonra tamamlanamaz veya talep edilemez."
   },
   Activity_23693_UnlockConditionExplanation = {
-    Text = "Kilidi açmak için \"Şövalyenin Dileği\" Gezintisini tamamlayın"
+    Text = "Kilidi açmak için \"Bir Şövalyenin Dileği\" Gezintisini temizleyin"
   },
   Activity_23723_ActivityName = {
-    Text = "Fırtına Yaklaşıyor"
+    Text = "Fırtına yaklaşıyor"
   },
   Activity_23723_ActivityTips = {
     Text = "Etkinlik Kuralları:\n1. Etkinlik süresince Operasyon Bölüm 5 geçici olarak kapatılmıştır. Müfreze \"Ebedi Saplantı\", Operasyon Bölüm 4'ü tamamlayarak geçici olarak elde edilebilir.\n2. Etkinlik sona erdikten sonra Operasyon Bölüm 5 yeniden açılacak ve Müfreze \"Ebedi Saplantı\" yine Operasyon Bölüm 5'i tamamlamayı gerektirecektir.\n3. Ayrıca, daha önce kazanılmış tüm Bölüm 5 Başarı Ödülleri, Aşama Başarıları, keşif ödülleri ve Tamamlama Ödülleri korunacaktır. Yeniden açıldığında (şu anda 27 Aralık olarak planlanmaktadır), ilgili tamamlanmış ilerleme mümkün olduğunca aktarılacaktır, bu yüzden tekrar yapmanıza gerek yoktur."
@@ -2000,13 +2134,13 @@ local Text_Activity = readonly({
     Text = "Bir Adım Ötede"
   },
   Activity_25011_ActivityPlot = {
-    Text = "Bir adım öne atar ve başka bir zaman ile mekâna geçersin."
+    Text = "Bir adım ileri atarsın ve başka bir zaman ve mekâna geçersin."
   },
   Activity_25011_ActivityTips = {
     Text = "<Title:Katılım Koşulları>\n\"Şövalyenin Dileği\" bilinç gezintisinin Normal modunu tamamlayarak katılım sağlanabilir.\n<Title:Soruşturma Etkinliği>\nEtkinlik süresince, \"Bir Adım Ötede\" bölümünden her gün yeni bir soruşturma etkinliği başlatılacaktır. Koruyucular envanter harcamadan kilitleri açabilir ve soruşturma yapabilir. Soruşturma etkinliğini tamamladıktan sonra Saf Çekirdek, Soruşturma Rozeti ve Koruyucu Deneyimi gibi ödüller elde edilebilir.\nEtkinlik sona erdikten sonra \"Bir Adım Ötede\" soruşturma ilerlemesi korunacaktır ve Koruyucular, bilinç gezintisinde D-Mücevher harcayarak tamamlanmamış soruşturmaların kilidini açabilir. Etkinlik süresince tamamlanmamış soruşturma etkinliklerini tamamlamak da etkinlik sırasındakilerle tutarlı ödüller verecektir.<Title:Sınırlı Süreli Ödüller>\nEtkinlik süresince sınırlı süreli ödüller mevcut olacaktır. Koruyucular, \"Bir Adım Ötede\" Normal modunu tamamladıktan ve soruşturma etkinliklerini bitirdikten sonra Şans Şekeri ve Gümüş elde edebilir! Sınırlı süreli ödüller yalnızca etkinlik süresince geçerlidir ve etkinlik sona erdikten sonra tamamlanamaz veya talep edilemez."
   },
   Activity_25011_UnlockConditionExplanation = {
-    Text = "Kilidi açmak için \"Şövalyenin Dileği\" Gezintisini tamamlayın"
+    Text = "Kilidi açmak için \"Bir Şövalyenin Dileği\" Gezintisini temizleyin"
   },
   Activity_25012_ActivityName = {
     Text = "Güle Övgü"
@@ -2030,7 +2164,7 @@ local Text_Activity = readonly({
     Text = "Hikâye Anlatımının Büyüsü"
   },
   Activity_34755_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\nEtkinlik süresince \"Kurgulanmış Gizem\" oyun modu süreli olarak erişime açılacak ve \"Özel Görev Kayıtları: Hikâyelerin Büyüsü\" ücretsiz olarak kilidi açılacaktır!\n\n<Title:Kurgulanmış Gizem>\n\"Kurgulanmış Gizem\" 9 zorluk seviyesinden oluşur; önerilen seviye aralığı 30 ila 70'tir. Daha yüksek zorluk seviyeleri, alt seviyeler tamamlandıktan sonra açılır.\nHer meydan okuma 60 Menofin tüketir ve her aşamayı tamamlamak size etkinlik para birimi \"Savrulan İlham\" kazandırır. Zorluk ne kadar yüksekse, kazanabileceğiniz \"Savrulan İlham\" da o kadar fazladır!\n\"Savrulan İlham\", \"Gizemli Kodex Eczanesi\"nde büyük miktarda Uyanan yetiştirme malzemesiyle takas edilebilir ve ayrıca gelecekte yeniden yayımlanabilecek veya kalıcı uyanışlara eklenebilecek etkinliğe özel SR Kader Çarkı \"35mm Sihir\" ile de takas edilebilir.\nHer meydan okuma sırasında, boss dışında düşmanlar, olaylar ve haritalar değişebilir ve seviyelerde daha fazla Kalıntı ortaya çıkabilir!\n\"Kurgulanmış Gizem\"de Mezun yardımı kullanabilirsiniz.\n\n<Title:Rezonans ve Başarımlar>\n\"Çıkarım Kalbi\" harcayıp \"Rezonans: Yönetmen Parolası\"nı etkinleştirerek Koruyucular, \"Kurgulanmış Gizem\"de daha da güçlenir ve meydan okumalar kolaylaşır.\nKoruyucular, Etkinlik Başarımlarını elde ederek \"Çıkarım Kalbi\" kazanabilir; ayrıca bu başarımlar aracılığıyla etkinliğe özel avatar \"Gümüş Anahtar Adına: Lily\"yi de alabilirler!\n\n<Title:Özel Görev Kayıtları>\nEtkinlik süresince \"Hikâyelerin Büyüsü\"nden yeni bir Soruşturma olayı her gün yayımlanacak ve Koruyucular, Soruşturmaların kilidini kaynak harcamadan açabilecektir; Soruşturma olayını tamamladıklarında Saf Çekirdek, Soruşturma Rozetleri ve Koruyucu EXP gibi ödüller elde ederler.\nEtkinlik sona erdikten sonra \"Hikâyelerin Büyüsü\"nün Soruşturma ilerlemesi korunur ve Koruyucular, tamamlanmamış Soruşturmaların kilidini açmak için D-Mücevheri kullanabilir. Etkinlik sırasında tamamlanmamış Soruşturmaları sonradan tamamlamak, etkinlik sırasındakiyle aynı ödülleri verir.\nEtkinlik süresince süreli Başarım ödülleri yayımlanacaktır. Koruyucular, \"Hikâyelerin Büyüsü\"nün normal modunu ve Soruşturma olaylarını tamamladıktan sonra Etkinlik Başarımlarında Gümüş ödüller alabilir! Başarım ödülleri yalnızca etkinlik süresince mevcuttur; etkinlik sona erdikten sonra tamamlanamaz veya talep edilemez."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca \"Senaryo Gizemi\" oynanışı sınırlı bir süre için erişilebilir olacak ve \"Özel Harekat Kaydı: Hikayelerin Büyüsü\" ücretsiz olarak açılacak!\n\n<Title:Senaryo Gizemi>\n\"Senaryo Gizemi\", 30 ila 70. seviyeler için önerilen 9 zorluk seviyesi içerir. Daha yüksek zorluk seviyeleri, daha düşük olanlar tamamlandıktan sonra açılır.\nHer meydan okuma Menofin *60 harcamayı gerektirir ve her aşamayı tamamlamak sana etkinlik para birimi olan \"Sürüklenen İlham\" kazandırır. Zorluk ne kadar yüksek olursa o kadar çok \"Sürüklenen İlham\" kazanabilirsin!\n\"Sürüklenen İlham\", \"Sihirli Senaryo Dükkânı\"nda yüklü miktarda Uyandırıcı geliştirme materyaliyle takas edilebilir ve ayrıca gelecekte yeniden yayınlanabilecek veya kalıcı uyandırmalara dahil edilebilecek etkinliğe özel SR Kader Çarkı \"35mm Sihir\" ile de takas edilebilir.\nHer meydan okuma sırasında elebaşı dışında düşmanlar, etkinlikler ve haritalar farklılık gösterebilir ve bölümlerde daha fazla Kalıntı ortaya çıkabilir!\n\"Senaryo Gizemi\"nde Mezunların yardımını kullanabilirsin.\n\n<Title:Rezonans ve Başarımlar>\nKoruyucular, \"Çıkarım Kalbi\" harcayarak ve \"Rezonans: Yönetmen Şifresi\"ni etkinleştirerek \"Senaryo Gizemi\"nde daha güçlü hâle gelebilir ve meydan okumaları kolaylaştırabilir.\nKoruyucular, Etkinlik başarılarını tamamlayarak \"Çıkarım Kalbi\" elde edebilir ve ayrıca bu başarımlar aracılığıyla etkinliğe özel \"Gümüş Anahtarla: Lily\" avatarını da alabilirler!\n\n<Title:Özel Harekat Kaydı>\nEtkinlik boyunca her gün \"Hikayelerin Büyüsü\"nden yeni bir Operasyon etkinliği yayınlanacak ve Koruyucular kaynak harcamadan Operasyonların kilidini açabilecek; Operasyon etkinliği tamamlandığında Saf Çekirdek, Soruşturma Rozetleri ve Koruyucu Deneyimi gibi ödüller elde edilecek.\nEtkinlik sona erdikten sonra \"Hikayelerin Büyüsü\"nün Operasyon ilerlemesi korunacak ve Koruyucular henüz tamamlanmamış Operasyonların kilidini açmak için D-Mücevher kullanabilecek. Etkinlik sırasında tamamlanmamış Operasyonları tamamlamak, yine etkinlik sırasındaki ödüllerin aynısını kazandıracaktır.\nEtkinlik boyunca sınırlı süreli Başarım ödülleri yayınlanacaktır. Koruyucular, \"Hikayelerin Büyüsü\"nün normal modunu ve Operasyon etkinliklerini tamamladıktan sonra Etkinlik Başarımlarında Gümüş ödülleri alabilirler! Başarım ödülleri yalnızca etkinlik boyunca mevcut olacaktır; etkinlik sona erdikten sonra tamamlanamaz veya talep edilemez.\n"
   },
   Activity_34764_ActivityName = {
     Text = "Çözünmüş Uçurum"
@@ -2249,7 +2383,7 @@ local Text_Activity = readonly({
     Text = "<Title:Katılım Koşulları>\n\"Şövalyenin Dileği\" bilinç gezintisinin Normal modunu tamamlayarak katılım sağlanabilir.\n<Title:Soruşturma Etkinliği>\nEtkinlik süresince, Koruyucular envanter harcamadan kilitleri açabilir ve soruşturma yapabilir. Soruşturma etkinliğini tamamladıktan sonra Saf Çekirdek, Soruşturma Rozeti ve Koruyucu Deneyimi gibi ödüller elde edilebilir.\nEtkinlik sona erdikten sonra \"Her Şey Her Zamanki Gibi\" soruşturma ilerlemesi korunacaktır. Koruyucular, bilinç gezintisinde D-Mücevher harcayarak tamamlanmamış soruşturmaların kilidini açabilir. Etkinlik süresince tamamlanmamış soruşturma etkinliklerini tamamlamak da etkinlik sırasındakilerle tutarlı ödüller verecektir.<Title:Sınırlı Süreli Ödüller>\nEtkinlik süresince sınırlı süreli ödüller mevcut olacaktır. Koruyucular, \"Her Şey Her Zamanki Gibi\" Normal modunu tamamladıktan ve \"Her Şey Her Zamanki Gibi\" soruşturma etkinliklerini bitirdikten sonra Abanoz Zincirler ve Gümüş elde edebilir! Sınırlı süreli ödüller yalnızca etkinlik süresince geçerlidir ve etkinlik sona erdikten sonra tamamlanamaz veya talep edilemez."
   },
   Activity_36841_UnlockConditionExplanation = {
-    Text = "Kilidi açmak için \"Şövalyenin Dileği\" Gezintisini tamamlayın"
+    Text = "Kilidi açmak için \"Bir Şövalyenin Dileği\" Gezintisini temizleyin"
   },
   Activity_36885_ActivityName = {
     Text = "Alevlerin Şöleni"
@@ -2270,7 +2404,7 @@ local Text_Activity = readonly({
     Text = "Okula Dönüş Girişi"
   },
   Activity_38717_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\nKoruyucular, her gün giriş yaptıktan sonra \"Okula Dönüş Raporu\"nda günlük giriş ödülünü talep edebilir.\nÖdüller, Koruyucuların toplam giriş sayısına göre sırayla açılacak ve günlük giriş ödülleri saat 09:00'da (GMT+8) yenilenecektir."
+    Text = "<Title:Etkinlik Genel Bakışı>\nKoruyucular, her gün giriş yaptıktan sonra \"Okula Dönüş Raporu\" üzerinden günlük giriş ödülünü alabilirler.\nÖdüller, Koruyucuların toplam giriş günlerine göre sırayla açılacaktır ve günlük giriş ödülleri saat 09:00'da (GMT+8) yenilenecektir."
   },
   Activity_38805_ActivityName = {
     Text = "Alevlerin Şöleni"
@@ -2279,7 +2413,7 @@ local Text_Activity = readonly({
     Text = "Göldeki Şehir Isarawu’nun, Wanda’nın memleketi olduğu söylenir.\nBu kez Rüya Kapısı’ndan geçecek ve saat dilleriyle dolu kadim kulelere varacaksın..."
   },
   Activity_38805_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\nEtkinlik süresince, \"Alevlerin Şöleni\" oynanışı sınırlı bir süre için alınabilir olacak ve \"Psişe Derin Dalışı: Alevlerin Şöleni\" ücretsiz olarak açılacak!\n\n<Title:Göldeki Şehir>\n\"Göldeki Şehir\" 7 aşamadan oluşur ve her 2 günde 1 aşama açılır! Her aşamadaki düşmanlar ve olaylar rastgele değişebilir.\nLütfen dikkat edin, aşama ödülü malzemelerinin türü, miktarı ve karışım oranı değişiklik gösterebilir. Daha erken açılan aşamalarda malzeme türleri daha basitken, daha geç açılan aşamalarda türler daha çeşitlidir ve toplam miktar daha fazladır. Lütfen stratejinizi buna göre belirleyin!\nHer aşama 7 zorluk seviyesi içerir; önerilen seviyeler 15~65 aralığındadır. Tüm zorluklar varsayılan olarak açıktır.\nHer deneme 120 Menofin tüketir. Daha yüksek zorluklar daha iyi ödüller sunar, bu yüzden size en uygun zorluk seviyesini seçin.\nAşamalarda elde edilen malzemeler, \"Wanda'nın Hazine Mahzeni\"nde büyük miktarda Uyanan yetiştirme malzemesi ve etkinliğe özel avatar \"Gümüş Anahtar Adına: Wanda\" ile takas edilebilir.\nAşamaları daha kolay geçmek için Alumnis yardımını ve \"Rezonans: Gizli Vekâlet Emri\"ni kullanabilirsiniz.\n\n<Title:Rezonans ve Başarılar>\n\"Hedonizm Kalbi\" harcayarak \"Rezonans: Gizli Vekâlet Emri\"ni etkinleştirmek, \"Göldeki Şehir\"de Gözetmen’i güçlendirir ve meydan okumaları kolaylaştırır; ayrıca aşamalar tamamlandığında ek etkinlik parası kazandırır.\nGözetmenler, \"Hedonizm Kalbi\"ni etkinlik başarılarını tamamlayarak veya \"Wanda'nın Hazine Mahzeni\"nde takas ederek elde edebilir.\n\n<Title:Psişe Derin Dalışı>\nEtkinlik süresince, \"Alevlerin Şöleni\" ücretsiz olarak açılabilir. Her gün, \"Alevlerin Şöleni\"nden yeni bir soruşturma olayı yayınlanacak ve bu olayları tamamlamak Saf Çekirdek, Soruşturma Rozeti ve Gözetmen DP’si gibi ödüller kazandıracaktır.\nEtkinlik sona erdikten sonra, \"Alevlerin Şöleni\"ndeki soruşturma ilerlemesi korunacaktır. Etkinlik sonrasında tamamlanmamış soruşturma olaylarını bitirmek, etkinlik sırasındakiyle aynı ödülleri kazandırmaya devam edecektir. \"Alevlerin Şöleni\" etkinlik sırasında açılmamışsa, etkinlikten sonra 3 \"Gerçeklik Sınırı\" harcanarak yine açılabilir.\nEtkinlik süresince, sınırlı süreli başarı ödülleri alınabilir olacaktır. \"Alevlerin Şöleni\"ndeki soruşturma olaylarını tamamlayan Gözetmenler, Etkinlik Başarıları’ndan Gümüş ödüller alabilir! Başarı ödülleri yalnızca etkinlik süresince alınabilir; etkinlik sonrasında tamamlanamaz veya talep edilemez.\n"
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik süresince \"Alevlerin Şöleni\" oynanışı sınırlı bir süre için açılacak ve \"Gezinti: Alevlerin Şöleni\"nin kilidi ücretsiz olarak açılacaktır!\n\n<Title:Göldeki Şehir>\n\"Göldeki Şehir\" 7 aşama içerir ve her 2 günde bir 1 aşama açılır! Her aşamadaki düşmanlar ve olaylar rastgele değişebilir.\nLütfen aşama ödül malzemelerinin türünün, miktarının ve karışım oranının değişebileceğini unutmayın. Daha erken açılan aşamalar daha basit malzeme türlerine sahipken, sonraki aşamalar daha çeşitli türlere ve daha büyük toplam miktarlara sahiptir. Lütfen stratejinizi buna göre belirleyin!\nHer aşama, önerilen seviyeleri 15~65 arasında değişen 7 zorluk seviyesi içerir. Tüm zorlukların kilidi varsayılan olarak açıktır.\nHer meydan okuma 120 Menofin harcar. Daha yüksek zorluklar daha iyi ödüller sunar, bu yüzden size en uygun zorluğu seçin.\nAşamalarda kazanılan malzemeler, \"Wanda'nın Hazine Sandığı\"nda yüksek miktarda Uyandırıcı geliştirme malzemesinin yanı sıra etkinliğe özel \"Gümüş Anahtarla: Wanda\" avatarı ile takas edilebilir.\nAşamaları daha kolay geçmenize yardımcı olması için Mezunlar yardımını ve \"Rezonans: Gizli Tarikat\"ı kullanabilirsiniz.\n\n<Title:Rezonans ve Başarımlar>\n\"Rezonans: Gizli Tarikat\"ı etkinleştirmek için \"Hedonizmin Kalbi\" tüketmek, Koruyucuyu \"Göldeki Şehir\"de daha güçlü kılabilir ve meydan okumaları kolaylaştırabilir; ayrıca aşamaları tamamlarken ek etkinlik para birimi sağlayabilir.\nKoruyucular etkinlik başarımlarını tamamlayarak \"Hedonizmin Kalbi\" elde edebilir veya bunları \"Wanda'nın Hazine Sandığı\"ndan takas edebilirler.\n\n<Title:Gezinti>\nEtkinlik boyunca \"Alevlerin Şöleni\" ücretsiz olarak açılabilir. Her gün \"Alevlerin Şöleni\"nden yeni bir operasyon etkinliği yayınlanacak ve bu etkinlikleri tamamlamak Saf Çekirdek, Soruşturma Rozeti ve Koruyucu Deneyimi gibi ödüller kazandıracaktır.\nEtkinlik sona erdikten sonra \"Alevlerin Şöleni\"ndeki operasyon ilerlemesi korunacaktır. Tamamlanmamış operasyon etkinliklerini etkinlik sonrasında tamamlamak yine etkinlik sırasındaki ödüllerin aynısını kazandıracaktır. \"Alevlerin Şöleni\" etkinlik sırasında açılmadıysa etkinlik sonrasında 3 \"Gerçeklik Başlangıç Noktası\" harcanarak kilidi yine de açılabilir.\nEtkinlik boyunca sınırlı süreli başarım ödülleri mevcut olacaktır. \"Alevlerin Şöleni\"ndeki operasyon etkinliklerini tamamlayan Koruyucular, Etkinlik Başarımlarından Gümüş ödüllerini talep edebilirler! Başarım ödülleri yalnızca etkinlik süresince geçerlidir, daha sonra tamamlanamaz veya talep edilemez.\n"
   },
   Activity_41378_ActivityName = {
     Text = "Önleyici Eğitim"
@@ -2357,7 +2491,7 @@ local Text_Activity = readonly({
     Text = "<Title:Katılım Koşulları>\n\"Şövalyenin Dileği\" Gezinti Normal modunu tamamlayarak katılabilirsiniz.\n<Title:Operasyon Etkinliği>\nEtkinlik süresince Koruyucular, envanter harcamadan kilidini açabilir ve operasyona başlayabilir. Operasyon etkinliğini tamamladıktan sonra Saf Çekirdek, Soruşturma Rozeti ve Koruyucu Deneyimi gibi ödüller kazanılabilir.\nEtkinlik sona erdikten sonra \"Devin Düşüşü\"nün kilit açma durumu ve operasyon ilerlemesi korunacaktır. Etkinlik süresince tamamlanmamış operasyon etkinliklerinin tamamlanması da etkinlik sırasındakiyle aynı ödülleri verecektir; etkinlik süresince kilidi açılmadıysa, etkinlik sona erdikten sonra Gerçeklik Başlangıç Noktası *3 harcayarak kilidi açılabilir.<Title:Sınırlı Süreli Ödüller>\nEtkinlik süresince sınırlı süreli ödüller mevcut olacaktır. Koruyucular, \"Devin Düşüşü\" Normal modunu geçtikten ve \"Devin Düşüşü\" operasyon etkinliklerini tamamladıktan sonra Boyut Kristali ve Gümüş ödülleri kazanabilir! Sınırlı süreli ödüller yalnızca etkinlik süresince geçerlidir ve etkinlik sona erdikten sonra tamamlanamaz veya talep edilemez."
   },
   Activity_45664_UnlockConditionExplanation = {
-    Text = "Kilidi açmak için \"Şövalyenin Dileği\" Gezintisini tamamlayın"
+    Text = "Kilidi açmak için \"Bir Şövalyenin Dileği\" Gezintisini temizleyin"
   },
   Activity_46167_ActivityName = {
     Text = "Disosiyatif Hasta: Kaos"
@@ -2432,7 +2566,7 @@ local Text_Activity = readonly({
     Text = "<Title:Genel Bakış>\nHevesli uyanıklığınız olmasaydı, Mythag sonsuza dek uzun gecenin içinde gömülü kalabilirdi. Şimdi sözümüzü tuttuk, zorlukları aştık ve yarı yıl dönümü anına ulaştık. Bunun için okul kedisi, başından beri süren yoldaşlığınıza bir teşekkür nişanesi olarak size özel bir hediye sunacak.\n\n<Title:Etkinlik Kuralları>\nEtkinlik süresince, her Koruyucu 8 sınırlı SSR Uyandırıcı arasından 1 Uyandırıcı seçebilir: Tulu, Nergis, Sorel, Lily, Murphy, Wanda, Salvador ve \"24\".\nBir Koruyucu zaten uyandırılmış bir Uyandırıcı seçtiğinde, ilgili Parça*1 ve Kök Tortusu*50'ye dönüştürülür; ilgili Uyandırıcının Aydınlanma seviyesi doluysa, Gnosis Parçası*1 ve Kök Tortusu*150'ye dönüştürülür."
   },
   Activity_48825_BannerText = {
-    Text = "Ücretsiz Sınırlı Uyandıran"
+    Text = "Ücretsiz Sınırlı Uyandırıcı"
   },
   Activity_48826_ActivityName = {
     Text = "Kutup Gecesi ve Şafak Vakti"
@@ -2444,7 +2578,7 @@ local Text_Activity = readonly({
     Text = "<Title:Giriş>\nBu, oyunculara adanmış bir şiirdir; idealler, inanç ve birlikte geçirilen zaman hakkında. Samimi kalp asla atmayı bırakmasın ve Gümüş Anahtar ileriye giden yolu aydınlatsın.\n\n<Title:Etkinlik Kuralları>\nEtkinlik süresince, Koruyucular \"Kutup Gecesi ve Şafak Vakti\" bölümünden her gün giriş yaparak anı niteliğindeki sınırlı SSR Kader Çarkı \"Kutup Gecesi ve Şafak Vakti\"ni alabilir, toplamda en fazla 16 talep hakkı vardır.\nÖdüller, Koruyucuların kümülatif günlük giriş sayısına göre sırayla açılır ve günlük giriş ödülleri sabah 09:00'da (GMT+8) yenilenir."
   },
   Activity_48826_BannerText = {
-    Text = "Ücretsiz Sınırlı SSR YK"
+    Text = "Ücretsiz Sınırlı SSR Kader Çarkı"
   },
   Activity_48827_ActivityName = {
     Text = "Şapkadaki Gümüş"
@@ -2522,7 +2656,7 @@ local Text_Activity = readonly({
     Text = "Hikâye büyüsü: hafif kopya"
   },
   Activity_51127_ActivityPlot = {
-    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca “eğlenin” diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, “eğlenmek” gerek, tamam mı."
+    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca \"eğlenin\" diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, \"eğlenmek\" gerek, tamam mı."
   },
   Activity_51127_ActivityStageEndContent = {
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Büyü Yazıtı Dükkanı\" kullanılabilir."
@@ -2556,7 +2690,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Uçurumdan Gelen Yanıt\" kullanılabilir."
   },
   Activity_52040_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Koruyucular, süreli oyunlar \"İlahi Âlemin Zuhuru\", \"Kralın Fermanı\" ve \"Başarı Ödülleri\" üzerinden etkinlik parası toplayabilir. Etkinlik parası, \"Uçurum Yankısı\"nda, etkinliğe özel SR Kader Çarkı \"Derinliğin Çağrısı\", Felsefe Taşı, Saf Çekirdek ve Lümen Çekirdeği dâhil eşya ödülleri elde etmek için kullanılabilir.\n2. \"Düş Diyarı: Hürmetsizlik\" etkinlik süresince serbestçe erişilebilir olacaktır.\n\n<Title:Etkinlik Süresi>\n1. 17 Haziran 9:00’dan 1 Temmuz 9:00’a kadar (GMT+8) tüm etkinlik içeriği alınabilir olacaktır.\n2. 1 Temmuz 9:00’dan 8 Temmuz 9:00’a kadar (GMT+8) yalnızca \"Uçurum Yankısı\" ve \"Başarı Ödülleri\" alınabilir olacak; diğer içeriklere erişilemeyecektir.\n\n<Title:İlahi Âlemin Zuhuru>\n1. \"İlahi Âlemin Zuhuru\" 5 aşamadan oluşur, her 2 günde bir aşama açılır.\n2. Her meydan okuma 120 Menofin’e mal olur ve başarılı meydan okumalar etkinlik parası \"Adak Sunucunun Gözyaşları\", \"Adak Sunucunun Kanı\" ve \"Adak Sunucunun İliği\" kazandırır. Çift ödül için 240 Menofin gereklidir; görev ödülleri ikiye katlanırken, Afinite ödülleri değişmeden kalır.\n3. %100 \"Başarı Ödülleri\"ne ulaştıktan sonra, temizlenmiş aşamalar için \"Yeniden Canlandır\" işlevini açarsınız. Her \"Yeniden Canlandırma\" 120 Menofin tüketir. Not: \"Yeniden Canlandırma\" ile Afinite kazanılmaz.\n4. Aşamaları temizlemeye yardımcı olmak için Mezun yardımı ve \"Rezonans: Uçurum Ayini\"ni kullanabilirsiniz.\n\n<Title:Sunu Bonusu>\n1. Koruyucuların sahip olduğu belirli Uyananlar veya Kader Çarkları (sahaya sürülmeleri gerekmez), \"İlahi Âlemin Zuhuru\"nda (yeniden canlandırma dâhil) \"Adak Sunucunun Gözyaşları\", \"Adak Sunucunun Kanı\" ve \"Adak Sunucunun İliği\"nin düşme oranını artırır. Bonuslar şöyledir:\nUyanan \"Miryam\": Aydınlanma 0/1/2/3+; Bonus %20/%30/%40/%50\nSSR Kader Çarkı \"Sadık Güç\": Güçlendirme 0/1/2/3+; Bonus %20/%30/%40/%50\nSR Kader Çarkı \"Derinliğin Çağrısı\": Güçlendirme 0/1/2/3+; Bonus %20/%30/%40/%50\n2. Farklı Uyananlar veya Kader Çarklarından gelen bonuslar üst üste eklenir.\n\n<Title:Rezonans: Uçurum Ayini>\n1. Koruyucular, etkinlik başarılarını tamamlayarak \"Sadık Kalp\" elde edebilir.\n2. \"Sadık Kalp\" kullanarak \"Rezonans: Uçurum Ayini\"ni etkinleştirmek şu bonusları sağlar:\n(1) \"İlahi Âlemin Zuhuru\"ndaki Koruyucuları Güçlendirme, meydan okumaları kolaylaştırır.\n(2) \"İlahi Âlemin Zuhuru\" meydan okumalarından elde edilen etkinlik parasını artırma.\n(3) \"Kralın Fermanı\" adlı etkinlik oyununu açma.\n\n<Title:Kralın Fermanı>\n\"Sunu Sınavı\" rezonansını etkinleştirmek, her saat 60 \"Adak Sunucunun Gözyaşları\" kazandırır ve en fazla 25 saate kadar birikir.\n\n<Title:Uçurum Yankısı>\n1. \"Uçurum Yankısı\" üç sunak içerir ve şu şekilde açılır:\n\"Gözyaşları Sunak\": 17 Haziran 9:00’da açılır.\n\"Kan Sunak\": 19 Haziran 9:00’da açılır.\n\"Ruhlar Sunak\": 21 Haziran 9:00’da açılır.\n2. Her sunu, 500 \"Adak Sunucunun Gözyaşları\"/\"Adak Sunucunun Kanı\"/\"Adak Sunucunun İliği\" tüketir ve sunaktan rastgele beş eşya ödülü verir.\n3. Her sunağın eşya ödülleri \"İlahi Âlemin Kutsamaları\" ve \"Sıradan Ödüller\" olarak sınıflandırılır. Sıfırlama, belirli eşya miktarlarını yenileyebilir:\n(1) İlk iki sıfırlama: \"İlahi Âlemin Kutsamaları\" tükendiğinde, Koruyucular sıfırlamayı seçebilir; bu, \"İlahi Âlemin Kutsamaları\" ve \"Sıradan Ödüller\"in miktarlarını yeniler; \"Sıradan Ödüller\" tükenene kadar sunulara devam edilebilir, sonrasında devam etmek için sıfırlama gerekir.\n(2) Üçüncü sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Ödüller\"i yeniler, \"İlahi Âlemin Kutsamaları\" yenilenmez.\n\n<Title:Düş Diyarı>\n1. \"Düş Diyarı\", tipik hikâye oynanışından çok metinsel temsile vurgu yapan yeni bir soruşturma türüdür.\n2. \"Düş Diyarı: Hürmetsizlik\"te, Miryam’ın ruhuyla bağ kurarak onun anılarını okuyacak, Lemurya’daki çocukluk mücadelelerine, inancının doğurduğu şaşkınlık ve çırpınışlarına ve bir kurtarıcı ve Yıkımcı’ya dönüşen yoluna tanıklık edeceksiniz...\n3. \"Düş Diyarı: Hürmetsizlik\" etkinlik süresince ücretsiz olacaktır. Her 2 günde bir yeni olaylar başlayacak ve burayı temizlemek, yalnızca etkinlik süresince alınabilen Gümüş ve etkinliğe özel SR Kader Çarkı \"Derinliğin Çağrısı\"nı Başarı Ödülleri içinde kazandıracaktır.\n4. Etkinlikten sonra, \"Düş Diyarı: Hürmetsizlik\" ilerlemesi korunacaktır. Etkinlik sırasında açılmadıysa, etkinlik sonrası 7 \"Gerçeklik Sınırı\" kullanılarak açılabilir.\n5. Etkinlik süresinden bağımsız olarak, \"Düş Diyarı: Hürmetsizlik\"i temizlemek bir \"Çete: Deniz Kurbanı\" kazandırır.\n\n\n\n"
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, sınırlı süreli oyun modları \"Tanrı'nın Diyarı Belirişi\", \"Hükümdarın Fermanı\" ve \"Başarım Ödülleri\" aracılığıyla etkinlik para birimi toplayabilirler. Etkinlik para birimi, etkinliğe özel SR Kader Çarkı \"Derin Denizin Çağrısı\", Felsefe Taşı, Saf Çekirdek ve Işıltılı Çekirdek gibi eşya ödüllerini elde etmek için \"Uçurum Karşılık Veriyor\"da kullanılabilir.\n2. \"Düş Diyarı: Saygısızlık\" etkinlik süresince ücretsiz olarak erişilebilir olacaktır.\n\n<Title:Etkinlik Süresi>\n1. 17 Haziran 09.00'dan 1 Temmuz 09.00'a (GMT+8) kadar tüm etkinlik içeriği mevcut olacaktır.\n2. 1 Temmuz 09.00'dan 8 Temmuz 09.00'a (GMT+8) kadar yalnızca \"Uçurum Karşılık Veriyor\" ve \"Başarım Ödülleri\" mevcut olacak; diğer içeriklere erişilemeyecektir.\n\n<Title:Tanrı'nın Diyarı Belirişi>\n1. \"Tanrı'nın Diyarı Belirişi\", her 2 günde bir 1 tanesi açılan 5 aşama içerir.\n2. Her meydan okuma 120 Menofin harcar ve başarılı meydan okumalar etkinlik para birimi olan \"Adak Sunucunun Gözyaşları\", \"Adak Sunucunun Kanı\" ve \"Adak Sunucunun İliği\" kazandırır. Çifte ödül için 240 Menofin gerekir; görev ödülleri ikiye katlanırken afinite ödülleri değişmeden kalır.\n3. %100 \"Başarım Ödülleri\"ne ulaştıktan sonra, temizlenen aşamalar için \"Yeniden Canlandırma\" işlevinin kilidini açarsınız. Her \"Yeniden Canlandırma\" 120 Menofin kullanır. Not: \"Yeniden Canlandırma\" yoluyla afinite kazanılmaz.\n4. Aşamaları temizlemeye yardımcı olması için Mezunlar yardımını ve \"Rezonans: Uçurum Seremonisi\"ni kullanabilirsiniz.\n\n<Title:Adak Bonusu>\n1. Koruyucuların sahip olduğu belirli Uyandırıcılar veya Kader Çarkları (konuşlandırılmaları gerekmez), \"Tanrı'nın Diyarı Belirişi\"nde (yeniden canlandırma dâhil) \"Adak Sunucunun Gözyaşları\", \"Adak Sunucunun Kanı\" ve \"Adak Sunucunun İliği\" düşürme oranını artırır. Bonuslar şunlardır:\nUyandırıcı \"Miryam\": Aydınlanma 0/1/2/3+; Bonus %20/%30/%40/%50\nSSR Kader Çarkı \"Dindarın Gücü\": Güçlendirme 0/1/2/3+; Bonus %20/%30/%40/%50\nSR Kader Çarkı \"Derin Denizin Çağrısı\": Güçlendirme 0/1/2/3+; Bonus %20/%30/%40/%50\n2. Farklı Uyandırıcılardan veya Kader Çarklarından gelen bonuslar üst üste eklenir.\n\n<Title:Rezonans: Uçurum Seremonisi>\n1. Koruyucular etkinlik başarımlarını tamamlayarak \"Dindar Kalp\" elde edebilirler.\n2. \"Rezonans: Uçurum Seremonisi\"ni etkinleştirmek için \"Dindar Kalp\" kullanmak aşağıdaki bonusları kazandırır:\n(1) Daha kolay meydan okumalar için \"Tanrı'nın Diyarı Belirişi\"nde Koruyucuları güçlendirir.\n(2) \"Tanrı'nın Diyarı Belirişi\" meydan okumalarından elde edilen etkinlik para birimini artırır.\n(3) Etkinlik oyunu \"Hükümdarın Fermanı\"nın kilidini açar.\n\n<Title:Hükümdarın Fermanı>\n\"Kurban Sınavı\" rezonansını etkinleştirmek, 25 saate kadar depolama ile her saat başı 60 \"Adak Sunucunun Gözyaşları\" kazandırır.\n\n<Title:Uçurum Karşılık Veriyor>\n1. \"Uçurum Karşılık Veriyor\", aşağıdaki gibi açılan üç sunağa sahiptir:\n\"Gözyaşı Sunağı\": 17 Haziran saat 09.00'da açılır.\n\"Kan Sunağı\": 19 Haziran saat 09.00'da açılır.\n\"Ruh Sunağı\": 21 Haziran saat 09.00'da açılır.\n2. Her adak 500 \"Adak Sunucunun Gözyaşları\"/\"Adak Sunucunun Kanı\"/\"Adak Sunucunun İliği\" tüketir ve sunaktan rastgele beş eşya ödülü verir.\n3. Her sunağın eşya ödülleri \"Tanrı'nın Diyarı Bereketleri\" ve \"Dünyevi Ödüller\" olarak kategorize edilir. Sıfırlama işlemi belirli eşya miktarlarını yenileyebilir:\n(1) İlk iki sıfırlama: \"Tanrı'nın Diyarı Bereketleri\" tükendiğinde, Koruyucular sıfırlamayı seçerek \"Tanrı'nın Diyarı Bereketleri\" ve \"Dünyevi Ödüller\" miktarlarını yenileyebilir; adak sunmaya devam etmek \"Dünyevi Ödüller\" tükenene kadar mümkündür, bu noktadan sonra adaklara devam etmek için sıfırlama gerekir.\n(2) Üçüncü sıfırlamadan itibaren: Sıfırlama ile yalnızca \"Dünyevi Ödüller\" yenilenir, \"Tanrı'nın Diyarı Bereketleri\" yenilenmez.\n\n<Title:Düş Diyarı>\n1. \"Düş Diyarı\", tipik hikâye akışı yerine metin odaklı anlatımı vurgulayan yeni bir operasyon türüdür.\n2. \"Düş Diyarı: Saygısızlık\"ta, Miryam'ın anılarını okumak için onun ruhuyla bağ kuracak; Lemurya'daki çocukluk mücadelelerine, inanç kaynaklı kafa karışıklıklarına ve iç çatışmalarına, bir kurtarıcı ve yok edici olma yolundaki adımlarına tanıklık edeceksiniz...\n3. \"Düş Diyarı: Saygısızlık\" etkinlik boyunca ücretsiz olacaktır. Her 2 günde bir yeni etkinlikler başlayacak ve bunu temizlemek, yalnızca etkinlik sırasında geçerli olmak üzere başarım ödüllerinde Gümüş ve etkinliğe özel SR Kader Çarkı \"Derin Denizin Çağrısı\" kazandıracaktır.\n4. Etkinlikten sonra \"Düş Diyarı: Saygısızlık\" ilerlemesi korunacaktır. Etkinlik sırasında kilidi açılmadıysa, etkinlik sonrasında 7 \"Gerçeklik Başlangıç Noktası\" kullanılarak kilidi açılabilir.\n5. Etkinlik dönemine bakılmaksızın \"Düş Diyarı: Saygısızlık\"ı temizlemek bir \"Müfreze: Deniz Kurbanı\" kazandırır.\n\n\n\n"
   },
   Activity_52040_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -2577,7 +2711,7 @@ local Text_Activity = readonly({
     Text = "Okula Dönüş Girişi"
   },
   Activity_53729_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\nKoruyucular, her gün giriş yaptıktan sonra \"Okula Dönüş Raporu\"nda günlük giriş ödülünü talep edebilir.\nÖdüller, Koruyucuların toplam giriş sayısına göre sırayla açılacak ve günlük giriş ödülleri saat 09:00'da (GMT+8) yenilenecektir."
+    Text = "<Title:Etkinlik Genel Bakışı>\nKoruyucular, her gün giriş yaptıktan sonra \"Okula Dönüş Raporu\" üzerinden günlük giriş ödülünü alabilirler.\nÖdüller, Koruyucuların toplam giriş günlerine göre sırayla açılacaktır ve günlük giriş ödülleri saat 09:00'da (GMT+8) yenilenecektir."
   },
   Activity_53829_ActivityName = {
     Text = "Güle Mektup"
@@ -2754,7 +2888,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Uçurumdan Gelen Yanıt\" kullanılabilir."
   },
   Activity_56428_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli modlar olan “İlahi Diyarın İnişi”, “Kralın Fermanı” ve “Başarı Ödülleri” aracılığıyla etkinlik para birimi toplayabilir. Etkinlik para birimi, “Derinlerin Yankısı”nda etkinlik sınırlı SR Kader Çarkı “Derinliğin Çağrısı”, Felsefe Taşı, Saf Çekirdek ve Lümen Çekirdeği de dâhil olmak üzere eşya ödülleri almak için kullanılabilir.\n2. Etkinlik süresince “Düş Diyarı: Desecra”ya erişim ücretsiz olacaktır. Etkinlik başarımlarını tamamlayarak etkinliğe özel avatar “Gümüş Anahtar Adına: Miryam”ı elde edebilirsiniz!\n\n<Title:Etkinlik Süresi>\n1. 4 Kasım 9:00 – 18 Kasım 9:00 (GMT+8) arasında, tüm etkinlik içeriklerine erişilebilir.\n2. 18 Kasım 9:00 – 25 Kasım 9:00 (GMT+8) arasında yalnızca “Derinlerin Yankısı” ve “Başarı Ödülleri” erişilebilir durumda kalır; diğer içerikler sona erer.\n\n<Title:İlahi Diyarın İnişi>\n1. “İlahi Diyarın İnişi” 5 aşamadan oluşur, her 2 günde bir aşama açılır.\n2. Her meydan okuma 120 Menophin tüketir; başarı, etkinlik para birimi kazandırır.\n3. Bir aşama temizlendiğinde o aşama için “Tekrar Oynat” işlevi açılır. Not: “Tekrar Oynat” kullanmak yakınlık kazandırmaz.\n4. Mezun yardımlarını ve “Rezonans: Derinlerin Ayini”ni kullanarak aşamaları daha kolay temizleyin.\n\n<Title:Adak Bonusları>\n1. Belirli Uyanmışlara veya Kader Çarklarına sahip olmak (savaşa sokmaya gerek yoktur), “İlahi Diyarın İnişi” aşamalarında (tekrar oynatmalar dâhil) “Adak Sunucunun Gözyaşları”, “Adak Sunucunun Kanı” ve “Adak Sunucunun İliği”nin fazladan düşmesini sağlar. Bonuslar şöyledir:\nUyanmış “Miryam”: Aydınlanma 0/1/2/3+, bonus %20/%30/%40/%50\nSSR Kader Çarkı “İnançlı Kudret”: Yığın seviyesi 0/1/2/3+, bonus %20/%30/%40/%50\nSR Kader Çarkı “Derinliğin Çağrısı”: Yığın seviyesi 0/1/2/3+, bonus %20/%30/%40/%50\n2. Farklı Uyanmışlardan veya Kader Çarklarından gelen bonuslar üst üste eklenir.\n3. Delilik Zorluğu için ilk tamamlama ödülleri Adak Bonuslarından etkilenmez.\n\n<Title:Rezonans: Derinlerin Ayini>\n1. Etkinlik başarımlarını tamamlayarak “Adanmışlık Kalbi” elde edin.\n2. “Adanmışlık Kalbi”ni kullanarak “Rezonans: Derinlerin Ayini”ni etkinleştirin; bu rezonans şunları sağlar:\n(1) “İlahi Diyarın İnişi”ndeki Muhafızları güçlendirerek meydan okumaları kolaylaştırmak.\n(2) “İlahi Diyarın İnişi” meydan okumalarından kazanılan etkinlik para birimini artırmak.\n(3) “Kralın Fermanı” adlı etkinlik modunu etkinleştirmek.\n\n<Title:Kralın Fermanı>\n“Adak Sınavı” Rezonansını etkinleştirdikten sonra, saatte otomatik olarak 60 “Adak Sunucunun Gözyaşları” alırsınız; en fazla 25 saatlik birikim yapılabilir.\n\n<Title:Derinlerin Yankısı>\n1. “Derinlerin Yankısı”nda üç sunak bulunur ve şu tarihlerde açılır:\n“Gözyaşı Sunakları”: 4 Kasım 9:00 – 25 Kasım 9:00.\n“Kan Sunakları”: 6 Kasım 9:00 – 25 Kasım 9:00.\n“Ruh Sunakları”: 8 Kasım 9:00 – 25 Kasım 9:00.\n2. Her adak, 1000 “Adak Sunucunun Gözyaşları”/“Kanı”/“İliği” tüketir ve rastgele beş eşya verir.\n3. Ödüller “Özel Eşyalar” ve “Sıradan Eşyalar” olarak ayrılır. Sıfırlama kuralları şöyledir:\n(1) İlk 2 sıfırlama: “Özel Eşyalar” tükendiğinde, Muhafızlar sıfırlamayı seçebilir veya adak sunmaya devam edebilir. “Sıradan Eşyalar” tükendiğinde, devam edebilmek için sıfırlama zorunludur.\n(2) 3. sıfırlamadan itibaren: Yalnızca “Sıradan Eşyalar” tükendiğinde sıfırlama yapılabilir; “Özel Eşyalar” bir daha sıfırlanmaz.\n\n<Title:Düş Diyarı>\n1. Etkinlik süresince “Düş Diyarı: Desecra” ücretsizdir.\n2. Etkinlik sonrasında “Düş Diyarı: Desecra” ilerlemesi korunur. Etkinlik sırasında açılmadıysa 7 “Gerçeklik Sınırı” kullanılarak kilidi açılabilir.\n3. “Düş Diyarı: Desecra”yı herhangi bir zamanda temizlemek “Çete: Gelgit Festivali” ödülünü verir.\n\n<Title:Yeniden Yayın Telafisi>\n1. Daha önce “Düş Diyarı: Desecra”yı açmış olan Muhafızlar, yeniden etkinleştirme telafisi olarak 700 “Adak Sunucunun Gözyaşları” alacaktır.\n2. Etkinlik avatarı “Gümüş Anahtar Adına: Miryam”a hâlihazırda sahip olan Muhafızlar, avatarı tekrar elde etmeleri hâlinde 2000 “Adak Sunucunun Gözyaşları” kazanacaktır.\n3. Önceki etkinliklerden kalan fazla “Adanmışlık Kalbi”, her biri 5000 “Gül Senedi”ne dönüştürülecektir."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik süresince Koruyucular, sınırlı süreli oynanış modları \"İlahi Yeniden Doğuş\", \"Hükümdarın Fermanı\" ve \"Başarım Ödülleri\" aracılığıyla etkinlik para birimi toplayabilirler. Etkinlik para birimi, sınırlı süreli SR Kader Çarkı \"Derin Denizin Çağrısı\", Felsefe Taşı, Saf Çekirdek, Ruhani Çekirdek ve daha fazlasını içeren eşya ödüllerini elde etmek üzere adak sunmak için \"Uçurum Karşılık Veriyor\"da kullanılabilir.\n2. Etkinlik boyunca \"Düş Diyarı: Saygısızlık\" ücretsiz olarak açık olacaktır. Etkinlik başarımlarını tamamlamak ayrıca sınırlı süreli \"Gümüş Anahtarla: Miryam\" avatarını kazandıracaktır!\n\n<Title:Etkinlik Zamanı>\n1. 4 Kasım 09.00 - 18 Kasım 09.00 (GMT+8) arasında tüm etkinlik içeriğine katılım sağlanabilir.\n2. 18 Kasım 09.00 - 25 Kasım 09.00 (GMT+8) arasında yalnızca \"Uçurum Karşılık Veriyor\" ve \"Başarım Ödülleri\" kalacak, diğer içerikler sona ermiş olacak ve bunlara katılım sağlanamayacaktır.\n\n<Title:İlahi Yeniden Doğuş>\n1. \"İlahi Yeniden Doğuş\", her 2 günde bir 1 aşaması otomatik olarak açılan 5 aşamadan oluşur.\n2. Her meydan okuma 120 Menofin harcayacak ve başarılı meydan okumalar etkinlik para birimi ödülü verecektir.\n3. Bir aşama temizlendikten sonra o aşama için \"Yeniden Canlandırma\" özelliği açılacaktır. Lütfen unutmayın: \"Yeniden Canlandırma\" özelliğini kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay temizlemenize yardımcı olması için Mezunlar desteğini ve \"Rezonans: Uçurum Adağı\"nı kullanabilirsiniz.\n\n<Title:Kurban Lütfu>\n1. Belirli Uyandırıcı veya Kader Çarklarına (kadroda olmaları gerekmez) sahip Koruyucular, \"İlahi Yeniden Doğuş\" aşama görevlerinin ödüllerinde (Yeniden Canlandırma dâhil) \"Adak Sunucunun Gözyaşları\", \"Adak Sunucunun Kanı\" ve \"Adak Sunucunun İliği\" için aşağıdaki bonuslarla ekstra düşürme bonusları kazanabilir:\nUyandırıcı \"Miryam\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\nSSR Kader Çarkı \"Dindarın Gücü\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\nSR Kader Çarkı \"Derin Denizin Çağrısı\": Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n2. Farklı Uyandırıcı veya Kader Çarklarının \"Kurban Lütfu\" kümülatif olarak hesaplanacaktır.\n3. Özellikle, Delilik Zorluğu için ilk tamamlama meydan okuma ödülü \"Kurban Lütfu\"ndan etkilenmeyecektir.\n\n<Title:Rezonans: Uçurum Adağı>\n1. Koruyucular, etkinlik başarımlarını tamamlayarak \"Dindar Kalp\" elde edebilirler.\n2. \"Dindar Kalp\" tüketmek \"Rezonans: Uçurum Adağı\"nı etkinleştirerek aşağıdaki bonusları sağlar:\n(1) Koruyucuları \"İlahi Yeniden Doğuş\" etkinlik modunda daha güçlü kılar ve meydan okumaları kolaylaştırır.\n(2) \"İlahi Yeniden Doğuş\" meydan okumalarını tamamladıktan sonra elde edilen etkinlik para birimini artırır.\n(3) Etkinlik oynanışı \"Hükümdarın Fermanı\"nı etkinleştirir.\n\n<Title:Hükümdarın Fermanı>\n\"Kurban Sınavı\" rezonansını etkinleştirdikten sonra, maksimum 25 saat depolanmak üzere saatte 60 \"Adak Sunucunun Gözyaşları\" otomatik olarak alacaksınız.\n\n<Title:Uçurum Karşılık Veriyor>\n1. \"Uçurum Karşılık Veriyor\"un aşağıdaki açılış saatlerine sahip üç sunağı vardır:\n\"Gözyaşı Sunağı\": 4 Kasım 09.00 ~ 25 Kasım 09.00.\n\"Kan Sunağı\": 6 Kasım 09.00 ~ 25 Kasım 09.00.\n\"Ruh Sunağı\": 8 Kasım 09.00 ~ 25 Kasım 09.00.\n2. Her adak sunma işlemi 1000 \"Adak Sunucunun Gözyaşları\"/\"Adak Sunucunun Kanı\"/\"Adak Sunucunun İliği\" tüketecek ve sunaktan rastgele beş eşya ödülü kazandıracaktır.\n3. Her sunaktan gelen eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak kategorize edilir. Sıfırlama yaparken, belirlenen eşya ödüllerinin kalan miktarını aşağıdaki özel kurallarla maksimum sınıra sıfırlayabilirsiniz:\n(1) İlk 2 sıfırlama için: \"Özel Eşyalar\" tükendiğinde Koruyucular sıfırlamayı seçebilir; bu işlem \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın kalan miktarlarını maksimum sınıra sıfırlar; adak sunmaya devam etmeyi de seçebilirler. \"Sıradan Eşyalar\" da tükendiğinde, adak sunmaya devam etmek için bir sıfırlama gerekir.\n(2) 3. sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\" tükendiğinde gerçekleştirilebilir; bu işlem \"Sıradan Eşyalar\"ın kalan miktarını maksimum sınıra sıfırlar ve \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title:Düş Diyarı>\n1. Etkinlik boyunca \"Düş Diyarı: Saygısızlık\" ücretsiz olarak açık olacaktır.\n2. Etkinlik sona erdikten sonra \"Düş Diyarı: Saygısızlık\" için operasyon ilerlemesi korunacaktır. \"Düş Diyarı: Saygısızlık\" etkinlik sırasında açılmadıysa, etkinlik sonrasında \"Gerçeklik Başlangıç Noktası\" *7 harcanarak yine de açılabilir.\n3. Etkinlik sırasında olup olmadığına bakılmaksızın \"Düş Diyarı: Saygısızlık\"ı temizlemek \"Müfreze: Gelgit Festivali\" kazandıracaktır.\n\n<Title:Tekrar Telafisi>\n1. Daha önce \"Düş Diyarı: Saygısızlık\"ın kilidini açmış olan Koruyucular, bu tekrar etkinliği sırasında kilidi yeniden açtıklarında \"Adak Sunucunun Gözyaşları\" *700 telafisi alacaklardır.\n2. Daha önce sınırlı süreli \"Gümüş Anahtarla: Miryam\" avatarını elde etmiş olan Koruyucuların avatarı tekrar elde edildiğinde otomatik olarak \"Adak Sunucunun Gözyaşları\" *2000'e dönüşecektir.\n3. Daha önce rezonans etkinleştirme malzemesi \"Dindar Kalp\"i elde etmiş olan Koruyucuların elindeki fazladan her bir \"Dindar Kalp\" otomatik olarak \"Altın Gül\" *5000'e dönüşecektir."
   },
   Activity_56428_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -2874,7 +3008,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Wanda'nın Hazine Sandığı\" kullanılabilir."
   },
   Activity_56436_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, süreli oynanış “Alevlerin Şöleni” ve “Başarı Ödülleri” aracılığıyla etkinlik para birimleri “İlkel Kaval Kemiği”, “Tornoceras” ve “Sarmal Kalıntılar”ı toplayabilir. Bu para birimleri, “Wanda’nın Hazine Mahzeni”nde etkinliğe özel SR Kader Çarkı “Isarawu'nun Bakışı”, Lümen Çekirdeği, Saf Çekirdek vb. eşyaları satın almak için kullanılabilir.\n2. Etkinlik süresince “Zihin Dalgınlığı: Alevlerin Şöleni”ne süreli ücretsiz erişim sağlanacak ve etkinlik başarılarını tamamlamak, etkinliğe özel avatar “Gümüş Anahtar Adına: Wanda”yı kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 23 Eylül 09:00’dan 7 Ekim 09:00’a kadar (GMT+8) tüm etkinlik oynanışları erişime açık olacaktır.\n2. 7 Ekim 09:00’dan 14 Ekim 09:00’a kadar (GMT+8) yalnızca “Wanda’nın Hazine Mahzeni” ve başarı ödüllerine erişilebilecektir.\n\n<Title:Göldeki Şehir>\n1. “Göldeki Şehir”de 7 safha vardır; her gün bir safha kendiliğinden açılır.\n2. Her meydan okuma 120 Menophin tüketir ve başarıyla tamamlanan meydan okumalar etkinlik para birimi kazandırır.\n3. Bir safha temizlendikten sonra o safhanın “Yeniden Canlandır” işlevi açılır. Not: “Yeniden Canlandır” kullanmak Yakınlık kazandırmaz.\n4. Safhaları daha kolay tamamlamak için Mezun desteğini ve “Rezonans: Gizli Vekâlet Emri”ni kullanabilirsiniz.\n\n<Title:Nadir Armağan>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olmak (savaşta bulunmaları gerekmez), “Göldeki Şehir” safhalarında ek etkinlik para birimi düşüşü sağlar; özel bonuslar şöyledir:\nUyanan “Wanda”: Aydınlanma seviyeleri 0/1/2/3+, bonuslar %20/%30/%40/%50.\nSSR Kader Çarkı “Kraliçenin Fermanı”: Yükseliş seviyeleri 0/1/2/3+, bonuslar %20/%30/%40/%50.\nSR Kader Çarkı “Isarawu'nun Bakışı”: Yükseliş seviyeleri 0/1/2/3+, bonuslar %20/%30/%40/%50.\n2. Farklı Uyananların veya Kader Çarklarının “Nadir Armağan”ları Hesaplama sırasında birikir.\n3. Dikkat: Delilik Zorluğu’ndaki ilk tamamlama ödülü, Nadir Armağanlardan etkilenmez.\n\n<Title:Rezonans: Gizli Vekâlet Emri>\n1. Muhafızlar, etkinlik başarılarını tamamlayarak “Hedonizm Kalbi” elde edebilir.\n2. “Hedonizm Kalbi” kullanmak, “Rezonans: Gizli Vekâlet Emri”ni etkinleştirir; bu da Muhafızları güçlendirir ve “Göldeki Şehir”de fazladan etkinlik para birimi kazandırır.\n\n<Title:Zihin Dalgınlığı>\n1. Etkinlik süresince “Alevlerin Şöleni” ücretsiz olarak açılacaktır.\n2. Etkinlik sonrasında “Alevlerin Şöleni”ndeki ilerleme korunur ve tamamlanmamış Soruşturma Olayları aynı ödülleri vermeye devam eder. “Alevlerin Şöleni” etkinlik sırasında açılmazsa, sonrasında 3 “Gerçeklik Sınırı” harcanarak erişilebilir.\n3. “Alevlerin Şöleni”ni tamamlamak, etkinlik döneminden bağımsız olarak “Çete: Çürüme Şöleni” kazandırır.\n\n<Title:Yeniden Yayın Telafisi>\n1. Daha önce “Zihin Dalgınlığı: Alevlerin Şöleni”ni açmış olan Muhafızlar, bu yeniden yayında tekrar açmaları hâlinde 300 “İlkel Kaval Kemiği” telafi alacaktır.\n2. Daha önce elde edilmiş etkinliğe özel avatar “Gümüş Anahtar Adına: Wanda”nın kopyaları, 2000 “İlkel Kaval Kemiği”ne dönüştürülür.\n3. Daha önce elde edilmiş etkinleştirme rezonans malzemesi “Hedonizm Kalbi”nin her fazlası, 5000 “Gül Senedi”ne dönüştürülür.\n"
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik süresince Koruyucular, sınırlı süreli oynanış modları \"Alevlerin Şöleni\" ve \"Başarım Ödülleri\" aracılığıyla \"İlkel Kaval Kemiği\", \"Tornoceras\" ve \"Sarmal Harabeler\" etkinlik para birimlerini toplayabilirler. Bu para birimleri, etkinliğe özel SR Kader Çarkı \"Isarawu'nun Bakışı\", Işıltılı Çekirdek, Saf Çekirdek vb. eşyaları satın almak için \"Wanda'nın Hazine Sandığı\"nda kullanılabilir.\n2. Etkinlik boyunca \"Gezinti: Alevlerin Şöleni\" sınırlı süreli ücretsiz erişime sahip olacak ve etkinlik başarımlarını tamamlamak etkinliğe özel \"Gümüş Anahtarla: Wanda\" avatarını kazandıracaktır!\n\n<Title:Etkinlik Zamanı>\n1. 23 Eylül saat 09.00'dan 7 Ekim saat 09.00'a (GMT+8) kadar tüm etkinlik oynanışları erişilebilirdir.\n2. 7 Ekim saat 09.00'dan 14 Ekim saat 09.00'a (GMT+8) kadar yalnızca \"Wanda'nın Hazine Sandığı\" ve başarım ödüllerine erişilebilir.\n\n<Title:Göldeki Şehir>\n1. \"Göldeki Şehir\"de her gün biri otomatik olarak açılan 7 aşama bulunur.\n2. Her meydan okuma 120 Menofin harcar ve başarılı meydan okumalar etkinlik para birimi kazandırır.\n3. Bir aşama temizlendikten sonra o aşama için \"Yeniden Canlandırma\" işlevi açılır. Not: \"Yeniden Canlandırma\"yı kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay tamamlamaya yardımcı olması için Mezunlar desteğini ve \"Rezonans: Gizli Tarikat\"ı kullanabilirsiniz.\n\n<Title:Kıymetli Bonus>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olmak (savaşta yer almaları gerekmez), \"Göldeki Şehir\" aşamalarında ek etkinlik para birimi düşüşü sağlar; belirli bonuslar şu şekildedir:\nUyandırıcı \"Wanda\": Aydınlanma seviyesi 0/1/2/3+, %20/%30/%40/%50 bonus.\nSSR Kader Çarkı \"Kraliçenin Fermanı\": Yükseliş seviyesi 0/1/2/3+, %20/%30/%40/%50 bonus.\nSR Kader Çarkı \"Isarawu'nun Bakışı\": Yükseliş seviyesi 0/1/2/3+, %20/%30/%40/%50 bonus.\n2. Farklı Uyandırıcıların veya Kader Çarklarının \"Kıymetli Bonusları\" hesaplamalarda üst üste eklenir.\n3. Not: Delilik Zorluğundaki ilk tamamlama ödülü Kıymetli Bonuslardan etkilenmez.\n\n<Title:Rezonans: Gizli Tarikat>\n1. Koruyucular etkinlik başarımlarını tamamlayarak \"Hedonizmin Kalbi\" kazanabilirler.\n2. \"Hedonizmin Kalbi\" kullanmak \"Rezonans: Gizli Tarikat\"ı etkinleştirerek Koruyucuları daha güçlü kılar ve \"Göldeki Şehir\"de fazladan etkinlik para birimi kazandırır.\n\n<Title:Gezinti>\n1. Etkinlik boyunca \"Alevlerin Şöleni\" kilidi ücretsiz olarak açılabilecektir.\n2. Etkinlik sonrasında \"Alevlerin Şöleni\"ndeki ilerleme korunur ve tamamlanmamış operasyon etkinlikleri yine aynı ödülleri sağlar. \"Alevlerin Şöleni\" etkinlik sırasında açılmadıysa daha sonra 3 \"Gerçeklik Başlangıç Noktası\" harcanarak erişilebilir.\n3. \"Alevlerin Şöleni\"nin tamamlanması, etkinlik dönemine bakılmaksızın \"Müfreze: Çürüme Şöleni\" kazandırır.\n\n<Title:Tekrar Telafisi>\n1. Daha önce \"Gezinti: Alevlerin Şöleni\" kilidini açmış olan Koruyucular, bu tekrar sırasında kilidi yeniden açarlarsa telafi olarak 300 \"İlkel Kaval Kemiği\" alacaklardır.\n2. Daha önce elde edilen etkinliğe özel \"Gümüş Anahtarla: Wanda\" avatarı için kopyalar 2000 \"İlkel Kaval Kemiği\"ne dönüşür.\n3. Daha önce elde edilen rezonans etkinleştirme malzemesi \"Hedonizmin Kalbi\" için her fazla kopya 5000 \"Altın Gül\"e dönüşür."
   },
   Activity_56436_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -3073,7 +3207,7 @@ local Text_Activity = readonly({
     Text = "<Title:Giriş>\nDünya ne kadar altüst olursa olsun, herkes orijinal, saf gümüş kalbini koruduğu sürece, hikâye kaçınılmaz olarak tekrar edecek ve ıssız topraklar üzerinde yeni hayat yeniden doğacaktır.\n\n<Title:Etkinlik Kuralları>\nEtkinlik süresince, Koruyucular her gün giriş yaparak sınırlı sayıda SSR Kader Çarkı \"Saf Gümüş Kalp\" talep edebilir, toplamda 16 talep hakkı vardır.\nÖdüller, Koruyucuların kümülatif girişlerine göre sırayla açılacak ve günlük giriş ödülleri sabah 9'da (GMT+8) yenilenecektir."
   },
   Activity_61370_BannerText = {
-    Text = "Ücretsiz Sınırlı SSR YK"
+    Text = "Ücretsiz Sınırlı SSR Kader Çarkı"
   },
   Activity_61371_ActivityName = {
     Text = "Altı Kanatlı Dualar"
@@ -3151,13 +3285,13 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61547_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Horla\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Horla\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61548_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61548_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Faros\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Faros\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61549_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3181,7 +3315,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61552_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Celeste\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Celeste\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61553_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
@@ -3193,7 +3327,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61554_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Faint\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Faint\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61555_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3211,7 +3345,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61557_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Salvador\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Salvador\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61558_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3223,7 +3357,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61559_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Thais\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Thais\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61560_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3241,19 +3375,19 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61562_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Lily\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Lily\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61563_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61563_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Sanga\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Sanga\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61564_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61564_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Nergis\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Nergis\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61565_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3265,13 +3399,13 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61566_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Karen\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Karen\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61567_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61567_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Alva\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Alva\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61568_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
@@ -3319,7 +3453,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61575_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Nymphaea\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Nymphaea\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61576_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3331,7 +3465,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61577_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Miryam\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Miryam\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61578_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3349,7 +3483,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61580_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Tinktur\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Tinktur\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61581_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3361,7 +3495,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61582_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Liz\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Liz\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61583_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3391,7 +3525,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61587_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Nautila\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Nautila\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61588_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3421,7 +3555,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61592_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Wanda\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Wanda\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61593_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3433,7 +3567,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61594_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Uvhash\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Uvhash\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61595_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3463,7 +3597,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61599_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Sorel\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Sorel\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61600_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3475,7 +3609,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61601_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"\"Helot\"\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Helot\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61602_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3505,7 +3639,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61606_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"\"Pandia\"\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Pandia\" <BlueQuality:Aydınlanma 3> aktifleştirebilir"
   },
   Activity_61607_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3517,7 +3651,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61608_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Jenkin\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Jenkin\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61609_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3529,7 +3663,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_61610_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Winkle\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Winkle\", <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_61611_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -3994,7 +4128,7 @@ local Text_Activity = readonly({
     Text = "<Title:Ortak Savaş: İlkel>\n \"Ortak Savaş: İlkel\", İlkel’in Vizyonu’nu doğrudan hedef alan, tekrar edilemeyen 7 bölümden oluşur. Etkinliğin ilk gününde ilk 3 bölüm açılacak, ardından her 3 günde bir yeni bir bölüm açılacaktır.\nİlkel’in ilgili Vizyonu’na her başarılı meydan okumanızda, buna karşılık gelen ödülü alırsınız.\nHer tür İlkel Vizyonu’nun birden fazla klonu vardır. Herhangi bir Koruyucu belirli bir tür İlkel Vizyonu’nu başarıyla alt ettiğinde, o türe ait \"Dünya Tortusu Sayısı\" 1 azalır. O türe ait tüm klonlar yok edildiğinde, ilgili bölüm kapanır ve bir daha meydan okunamaz.\nTüm bölümler \"Bölgesel D-Etkisi’nin D-Dalgası: Son\" dan etkilenir, ancak her bölüm size farklı \"Saf Çekirdek\" Kalıntıları sunar; bunlar size güçlü güçlendirmeler sağlar. Ayrıca her bölüm, Tawil’e savaşın başında 120 Aliemus veren ve Tawil’in verdiği tüm Hasar, Kalkan ve İyileştirme etkilerini %50 artıran bir \"Gnosis’in Gözü\" Kalıntısı da sağlar.\nTüm bölümlerde yardım seçmek zorunludur. Etkinlik boyunca, karşılıklı takipte olduğunuz her Koruyucu size yalnızca bir kez yardım sağlayabilir. Yardım kullanımı sayesinde, gerçek Afinite ödülü temel ödülün üzerine ek olarak %50 daha artar.\nKoruyucuların bu etkinliğe katılabilmek için en az Soruşturma Operasyonları 2-9’u tamamlamış olmaları gerekir.\n\n<Title:Soruşturma Operasyonu: Son Bölüm>\nHer bir İlkel Vizyonu’nun asıl gövdesi, hâlâ Soruşturma Operasyonları 9-5’ten 9-11’e kadar olan bölümlerde bizzat sizin tarafınızdan yenilmelidir. Bu özel bölümlerde başarılar yoktur, yıldız derecelendirmesi yoktur, \"Gnosis’in Gözü\" Kalıntısı veya yardım kullanılamaz ve zorlukları daha yüksektir.\n \"Ortak Savaş: İlkel\" etkinliği sona erdikten sonra, \"Soruşturma Operasyonu: Son Bölüm\"ün sonraki bölümleri açılacaktır. Diğer Koruyucularla birlikte çeşitli İlkel Vizyonu klonlarının hepsini topluca yok ettiğinizde, Soruşturma Operasyonları 9-5’ten 9-11’e kadar olan ilgili bölümleri önceden açabilirsiniz."
   },
   Activity_66375_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+    Text = "Sınırlı Süreli Özel Etkinlik!"
   },
   Activity_66908_ActivityName = {
     Text = "Bereket Nefesi"
@@ -4036,7 +4170,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Colette'in Çiçek Evi\" alınabilir."
   },
   Activity_67721_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli oynanışlar olan \"Bahçe Hatıraları\", \"Musa'nın Öpücüğü\" ve \"Başarı Ödülleri\" aracılığıyla üç tür \"Şiir\" toplayabilir. Bu Şiirler, \"Colette'in Çiçekçi Dükkânı\"nda etkinliğe özel SR Kader Çarkı \"Geçmişin Çiçekleri ve Şiirleri\", Saflaştırılmış Çekirdek, Lümen Çekirdeği, Eter Taşı Kırıntısı, Taklit Kristali ve daha fazlasını içeren eşya ödülleriyle takas edilebilir.\n2. Etkinlik süresince \"Özel Operasyonlar: Gülün Yurdu\" ücretsiz olarak erişime açık olacaktır.\n\n<Title:Etkinlik Süresi>\n1. 25 Ağustos 9:00 - 8 Eylül 9:00 (GMT+8) arasında tüm etkinlik içerikleri erişime açık olacaktır.\n2. 8 Eylül 9:00 - 15 Eylül 9:00 (GMT+8) arasında yalnızca \"Colette'in Çiçekçi Dükkânı\" ve \"Başarı Ödülleri\" erişilebilir olacaktır. Diğer tüm içeriklere artık ulaşılamaz.\n\n<Title: Bahçe Hatıraları>\n1. \"Bahçe Hatıraları\" 5 aşamadan oluşur; her 2 günde bir yeni bir aşama kendiliğinden açılır.\n2. Her meydan okuma 120 Menophin tüketir. Meydan okumayı başarıyla tamamlamak, etkinlik parası olan \"Hüzün Şiirleri\", \"Pişmanlık Şiirleri\" ve \"Sevinç Şiirleri\" kazandırır.\n3. Bir aşama tamamlandıktan sonra o aşamanın \"Yeniden Canlandır\" işlevi açılır. Lütfen dikkat: \"Yeniden Canlandır\" işlevini kullanmak Yakınlık kazandırmaz.\n4. Yardım için Alumnis kullanabilir ve aşamaları daha kolay geçmek için \"Rezonans: Bahçe Ağıdı\"nı etkinleştirebilirsiniz.\n\n<Title: Şiir Bonusları>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olmak (savaşa sokulmaları gerekmez), \"Bahçe Hatıraları\" aşama ödüllerinden (Yeniden Canlandır dâhil) \"Hüzün Şiirleri\", \"Pişmanlık Şiirleri\" ve \"Sevinç Şiirleri\" için ek düşüş bonusları sağlar. Bonuslar şöyledir:\n Uyanan \"Horla\": Aydınlanma 0/1/2/3+, Bonus %20/%30/%40/%50\n SSR Kader Çarkı \"Son Dize\": Yükseliş 0/1/2/3+, Bonus %20/%30/%40/%50\n SR Kader Çarkı \"Geçmişin Çiçekleri ve Şiirleri\": Yükseliş 0/1/2/3+, Bonus %20/%30/%40/%50\n2. Farklı Uyananlar veya Kader Çarklarından gelen Şiir Bonusları üst üste eklenir.\n3. Özel Not: Delilik Zorluğu’ndaki ilk kez tamamlama ödülleri Şiir Bonuslarından etkilenmez.\n\n<Title: Rezonans: Bahçe Ağıdı>\n1. Muhafızlar, etkinlik başarımlarını tamamlayarak \"Küllerin Kalbi\" elde edebilir.\n2. \"Küllerin Kalbi\"ni tüketerek \"Rezonans: Bahçe Ağıdı\"nı etkinleştirmek aşağıdaki bonusları sağlar:\n(1) Muhafızları \"Bahçe Hatıraları\" etkinlik oynanışında güçlendirir, meydan okumaları kolaylaştırır.\n(2) \"Bahçe Hatıraları\" meydan okumalarını tamamladıktan sonra elde edilen etkinlik parası miktarını artırır.\n(3) \"Musa'nın Öpücüğü\" etkinlik oynanışını açar.\n\n<Title: Musa'nın Öpücüğü>\n Rezonans \"Her Şey Filizlenir\" etkinleştirildikten sonra, saatte otomatik olarak 60 \"Hüzün Şiiri\" kazanılır; en fazla 25 saatlik birikim yapılabilir.\n Rezonans \"Çiçekler İçin Dize\" etkinleştirildikten sonra, \"Musa'nın Öpücüğü\" saatte fazladan 60 \"Pişmanlık Şiiri\" daha kazandırır.\n\n<Title: Colette'in Çiçekçi Dükkânı>\n1. \"Colette'in Çiçekçi Dükkânı\"nda üç bahçe bulunur; açılış zamanları şöyledir:\n Süseni Bahçesi: 25 Ağustos 9:00’da açılır.\n Çan Çiçeği Bahçesi: 27 Ağustos 9:00’da açılır.\n Gül Bahçesi: 29 Ağustos 9:00’da açılır.\n2. Her takas 750 \"Hüzün Şiiri\"/\"Pişmanlık Şiiri\"/\"Sevinç Şiiri\" tüketir ve bahçedeki beş eşyadan birini rastgele ödül olarak verir.\n3. Her bahçenin ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlama yapıldığında, kalan Özel Eşyaların sayısı yeniden azami seviyeye döndürülebilir. Ayrıntılı kurallar şöyledir:\n(1) İlk 2 Sıfırlama: Hiç \"Özel Eşya\" kalmadığında Muhafızlar sıfırlamayı seçebilir; bu, hem \"Özel Eşyalar\"ın hem de \"Sıradan Eşyalar\"ın sayısını azami seviyeye geri getirir; ya da takasa devam etmeyi seçebilirler. \"Sıradan Eşyalar\" da tükendiğinde, takasa devam etmek için sıfırlama zorunludur.\n(2) 3. Sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\" tükendiğinde yapılabilir. Sıfırlama, \"Sıradan Eşyalar\"ın kalan sayısını azami seviyeye döndürür, ancak \"Özel Eşyalar\" artık sıfırlanmaz.\n4. 15 Eylül 9:00’dan (GMT+8) sonra, takas edilmeden kalan tüm \"Şiirler\" sabit oranda otomatik olarak \"Gül Senedi*40\"a dönüştürülecektir. Lütfen oyun içi postanızı kontrol edin.\n\n<Title: Özel Operasyonlar>\n1. Etkinlik süresince \"Özel Operasyonlar: Gülün Yurdu\" ücretsiz olarak erişime açık olacaktır. Her 2 günde bir yeni görevler yayınlanacaktır. \"Özel Operasyonlar: Gülün Yurdu\"nu tamamlamak, Gümüş ve etkinliğe özel SR Kader Çarkı \"Geçmişin Çiçekleri ve Şiirleri\" gibi ödülleri Başarı Ödülleri üzerinden elde etmenizi sağlar. Başarı Ödülleri yalnızca etkinlik süresince mevcuttur; etkinlik sona erdikten sonra tamamlanamaz veya talep edilemez.\n2. Etkinlikten sonra \"Özel Operasyonlar: Gülün Yurdu\"nun soruşturma ilerlemesi korunur. Etkinlik sırasında \"Özel Operasyonlar: Gülün Yurdu\"nu açmadıysanız, etkinlik sonrasında 7 \"Gerçeklik Sınırı\" tüketerek yine de açabilirsiniz.\n3. İster etkinlik sırasında ister sonrasında olsun, \"Özel Operasyonlar: Gülün Yurdu\"nu tamamlamak her zaman \"Çete: Bahar’ın Sunusu\" ödülünü verir."
+    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli oynanışlar olan \"Bahçe Hatıraları\", \"Musa'nın Öpücüğü\" ve \"Başarı Ödülleri\" aracılığıyla üç tür \"Şiir\" toplayabilir. Bu Şiirler, \"Colette'in Çiçekçi Dükkânı\"nda etkinliğe özel SR Kader Çarkı \"Geçmişin Çiçekleri ve Şiirleri\", Saflaştırılmış Çekirdek, Lümen Çekirdeği, Eter Taşı Kırıntısı, Taklit Kristali ve daha fazlasını içeren eşya ödülleriyle takas edilebilir.\n2. Etkinlik süresince \"Özel Operasyonlar: Gülün Yurdu\" ücretsiz olarak erişime açık olacaktır.\n\n<Title:Etkinlik Süresi>\n1. 25 Ağustos 9:00 - 8 Eylül 9:00 (GMT+8) arasında tüm etkinlik içerikleri erişime açık olacaktır.\n2. 8 Eylül 9:00 - 15 Eylül 9:00 (GMT+8) arasında yalnızca \"Colette'in Çiçekçi Dükkânı\" ve \"Başarı Ödülleri\" erişilebilir olacaktır. Diğer tüm içeriklere artık ulaşılamaz.\n\n<Title: Bahçe Hatıraları>\n1. \"Bahçe Hatıraları\" 5 aşamadan oluşur; her 2 günde bir yeni bir aşama kendiliğinden açılır.\n2. Her meydan okuma 120 Menophin tüketir. Meydan okumayı başarıyla tamamlamak, etkinlik parası olan \"Hüzün Şiirleri\", \"Pişmanlık Şiirleri\" ve \"Sevinç Şiirleri\" kazandırır.\n3. Bir aşama tamamlandıktan sonra o aşamanın \"Yeniden Canlandır\" işlevi açılır. Lütfen dikkat: \"Yeniden Canlandır\" işlevini kullanmak Yakınlık kazandırmaz.\n4. Yardım için Alumnis kullanabilir ve aşamaları daha kolay geçmek için \"Rezonans: Bahçe Ağıdı\"nı etkinleştirebilirsiniz.\n\n<Title: Şiir Bonusları>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olmak (savaşa sokulmaları gerekmez), \"Bahçe Hatıraları\" aşama ödüllerinden (Yeniden Canlandır dâhil) \"Hüzün Şiirleri\", \"Pişmanlık Şiirleri\" ve \"Sevinç Şiirleri\" için ek düşüş bonusları sağlar. Bonuslar şöyledir:\n Uyanan \"Horla\": Aydınlanma 0/1/2/3+, Bonus %20/%30/%40/%50\n SSR Kader Çarkı \"Son Dize\": Yükseliş 0/1/2/3+, Bonus %20/%30/%40/%50\n SR Kader Çarkı \"Geçmişin Çiçekleri ve Şiirleri\": Yükseliş 0/1/2/3+, Bonus %20/%30/%40/%50\n2. Farklı Uyananlar veya Kader Çarklarından gelen Şiir Bonusları üst üste eklenir.\n3. Özel Not: Delilik Zorluğu’ndaki ilk kez tamamlama ödülleri Şiir Bonuslarından etkilenmez.\n\n<Title:Rezonans: Bahçe Ağıdı>\n1. Muhafızlar, etkinlik başarımlarını tamamlayarak \"Küllerin Kalbi\" elde edebilir.\n2. \"Küllerin Kalbi\"ni tüketerek \"Rezonans: Bahçe Ağıdı\"nı etkinleştirmek aşağıdaki bonusları sağlar:\n(1) Muhafızları \"Bahçe Hatıraları\" etkinlik oynanışında güçlendirir, meydan okumaları kolaylaştırır.\n(2) \"Bahçe Hatıraları\" meydan okumalarını tamamladıktan sonra elde edilen etkinlik parası miktarını artırır.\n(3) \"Musa'nın Öpücüğü\" etkinlik oynanışını açar.\n\n<Title: Musa'nın Öpücüğü>\n Rezonans \"Her Şey Filizlenir\" etkinleştirildikten sonra, saatte otomatik olarak 60 \"Hüzün Şiiri\" kazanılır; en fazla 25 saatlik birikim yapılabilir.\n Rezonans \"Çiçekler İçin Dize\" etkinleştirildikten sonra, \"Musa'nın Öpücüğü\" saatte fazladan 60 \"Pişmanlık Şiiri\" daha kazandırır.\n\n<Title: Colette'in Çiçekçi Dükkânı>\n1. \"Colette'in Çiçekçi Dükkânı\"nda üç bahçe bulunur; açılış zamanları şöyledir:\n Süseni Bahçesi: 25 Ağustos 9:00’da açılır.\n Çan Çiçeği Bahçesi: 27 Ağustos 9:00’da açılır.\n Gül Bahçesi: 29 Ağustos 9:00’da açılır.\n2. Her takas 750 \"Hüzün Şiiri\"/\"Pişmanlık Şiiri\"/\"Sevinç Şiiri\" tüketir ve bahçedeki beş eşyadan birini rastgele ödül olarak verir.\n3. Her bahçenin ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlama yapıldığında, kalan Özel Eşyaların sayısı yeniden azami seviyeye döndürülebilir. Ayrıntılı kurallar şöyledir:\n(1) İlk 2 Sıfırlama: Hiç \"Özel Eşya\" kalmadığında Muhafızlar sıfırlamayı seçebilir; bu, hem \"Özel Eşyalar\"ın hem de \"Sıradan Eşyalar\"ın sayısını azami seviyeye geri getirir; ya da takasa devam etmeyi seçebilirler. \"Sıradan Eşyalar\" da tükendiğinde, takasa devam etmek için sıfırlama zorunludur.\n(2) 3. Sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\" tükendiğinde yapılabilir. Sıfırlama, \"Sıradan Eşyalar\"ın kalan sayısını azami seviyeye döndürür, ancak \"Özel Eşyalar\" artık sıfırlanmaz.\n4. 15 Eylül 9:00’dan (GMT+8) sonra, takas edilmeden kalan tüm \"Şiirler\" sabit oranda otomatik olarak \"Gül Senedi*40\"a dönüştürülecektir. Lütfen oyun içi postanızı kontrol edin.\n\n<Title: Özel Operasyonlar>\n1. Etkinlik süresince \"Özel Operasyonlar: Gülün Yurdu\" ücretsiz olarak erişime açık olacaktır. Her 2 günde bir yeni görevler yayınlanacaktır. \"Özel Operasyonlar: Gülün Yurdu\"nu tamamlamak, Gümüş ve etkinliğe özel SR Kader Çarkı \"Geçmişin Çiçekleri ve Şiirleri\" gibi ödülleri Başarı Ödülleri üzerinden elde etmenizi sağlar. Başarı Ödülleri yalnızca etkinlik süresince mevcuttur; etkinlik sona erdikten sonra tamamlanamaz veya talep edilemez.\n2. Etkinlikten sonra \"Özel Operasyonlar: Gülün Yurdu\"nun soruşturma ilerlemesi korunur. Etkinlik sırasında \"Özel Operasyonlar: Gülün Yurdu\"nu açmadıysanız, etkinlik sonrasında 7 \"Gerçeklik Sınırı\" tüketerek yine de açabilirsiniz.\n3. İster etkinlik sırasında ister sonrasında olsun, \"Özel Operasyonlar: Gülün Yurdu\"nu tamamlamak her zaman \"Çete: Bahar’ın Sunusu\" ödülünü verir."
   },
   Activity_67721_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -4072,16 +4206,16 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Arzu Üremesi\" kullanılabilir."
   },
   Activity_67727_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli oynanış “Kaotik Arzu” ve “Başarı Ödülleri” aracılığıyla etkinlik para birimi “Ana Tohum”u toplayabilir. “Ana Tohum”, “Üreme Arzusu”nda etkinliğe özel SR Kader Çarkı “Veda Öpücüğü”, Lümen Çekirdeği, Saf Çekirdek, Eter Taşı Kırıntısı, Taklit Kristali vb. ödüllerle takas edilebilir.\n2. Etkinlik süresince, “Üreme Çılgınlığı”na katılım şartı “Soruşturma” 2-9 Normal’i tamamlama seviyesine düşürülmüştür. Uyananların Afinite şartı “Üreme Çılgınlığı Etkinliği”nin kilidini açmak için gerekli değildir. Ayrıca, gereken “Gerçeklik Sınırı” sayısı yalnızca 1’e indirilmiştir!\n3. Gizemli bir gücün gelişi, Uyananlarla daha derin bağlar kurmana yardım ediyor gibi. Etkinlik süresince, tüm yollarla kazanılan Afinite ikiye katlanır!\n\n<Title:Kaotik Arzu>\n1. “Kaotik Arzu”, keşif gerektirmeyen, yalnızca savaştan oluşan 10 malzeme aşaması içerir; her gün 1 aşama açılır.\n2. Bu malzeme aşamalarında, tüm Uyananları doğrudan Uyandıracak ve önceden ayarlanmış Kalıntılar elde edeceksin. Ayrıca 6 tur sonra bir kez Thais’ten yardım alacaksın.\n3. Her mücadele 120 Menofin tüketir ve başarılı mücadeleler yetiştirme malzemeleri ile etkinlik para birimi kazandırır.\n4. Bir aşama temizlendikten sonra, o aşama için “Yeniden Canlandır” işlevi açılır. Lütfen dikkat: “Yeniden Canlandır” işlevini kullanmak Afinite kazandırmaz.\n5. Aşamaları daha kolay temizlemek için Mezun desteğinden yararlanabilirsin.\n\n<Title:Açgözlülük Bonusu>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olan (savaşta bulunmaları gerekmez) Muhafızlar, “Kaotik Arzu” aşama ödüllerinde (Yeniden Canlandır dahil) “Ana Tohum” için ek düşüş artışı elde edebilir. Belirli artışlar şöyledir:\nUyanan “Thais”: Aydınlanma 0/1/2/3 ve üzeri, artış %20/%30/%40/%50\nSSR Kader Çarkı “Merhametli Beslenme”: Yükseliş 0/1/2/3 ve üzeri, artış %20/%30/%40/%50\nSR Kader Çarkı “Veda Öpücüğü”: Yükseliş 0/1/2/3 ve üzeri, artış %20/%30/%40/%50\n2. Farklı Uyananların veya Kader Çarklarının “Açgözlülük Bonusu” kümülatif olarak hesaplanır.\n3. Özellikle, Delilik Zorluğu’ndaki ilk mücadele ödülleri yukarıdaki bonustan etkilenmez.\n\n<Title:Üreme Arzusu>\n1. Her “Tohum Takası” 1000 “Ana Tohum” tüketir ve “Üreme Arzusu”ndan rastgele beş eşya ödülü elde edilir.\n3. “Üreme Arzusu”ndaki eşya ödülleri “Özel Eşyalar” ve “Normal Eşyalar” olarak ikiye ayrılır. Sıfırlama sonrasında, kalan Özel Eşya ödüllerinin sayısı sınıra kadar yenilenebilir; belirli kurallar şöyledir:\n(1) İlk 4 sıfırlama için: Hiç “Özel Eşya” kalmadığında, Muhafız sıfırlamayı seçebilir. Sıfırlama, kalan “Özel Eşyalar” ve “Normal Eşyalar”ın sayısını sınıra kadar yeniler. Takas etmeye devam etmeyi de seçebilirsin. “Normal Eşyalar” da kalmadığında, takasa devam etmek için sıfırlama zorunludur.\n(2) 5. sıfırlamadan itibaren: Sıfırlama yalnızca hiç “Normal Eşya” kalmadığında yapılabilir. Sıfırlama, kalan “Normal Eşyalar”ın sayısını sınıra kadar yenilerken, “Özel Eşyalar” artık sıfırlanmaz.\n\n<Title:Etkinlik Süresi>\n1. 16 Aralık 9:00 - 30 Aralık 9:00 (GMT+8) arasında, etkinlik özetindeki tüm içeriklere katılım sağlanabilir.\n2. 30 Aralık 9:00 - 6 Ocak 9:00 (GMT+8) arasında yalnızca “Üreme Arzusu” ve “Başarı Ödülleri” kalır; diğer tüm içerikler sona erer ve katılım sağlanamaz.\n3. 6 Ocak 9:00 (GMT+8) sonrasında, değiştirilmemiş kalan tüm “Ana Tohum”lar, tohum başına “Gül Senedi*40” dönüşüm oranıyla geri alınacaktır. Muhafızlar, lütfen postanızı kontrol edin."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, sınırlı süreli oynanış olan \"Kaotik Arzu\" ve \"Başarım Ödülleri\" aracılığıyla etkinlik para birimi \"Anne Tohumu\" toplayabilirler. \"Anne Tohumu\", \"Üreme Arzusu\"nda etkinliğe özel SR Kader Çarkı \"Veda Öpücüğü\", Işıltılı Çekirdek, Saf Çekirdek, Eterik Parça, Mimetik Kristal gibi ödüllerle takas edilebilir.\n2. Etkinlik boyunca \"Üreme Çılgınlığı\"na katılım gereksinimi \"Operasyon\" 2-9 Normali tamamlama olarak hafifletilmiştir. \"Üreme Çılgınlığı Etkinliği\"nin kilidini açmak için Uyandırıcıların Afinite şartı aranmaz. Ayrıca gereken \"Gerçeklik Başlangıç Noktası\" sayısı yalnızca 1'e düşürülmüştür!\n3. Gizemli bir gücün gelişi, Uyandırıcılarla daha derin bağlar kurmanıza yardımcı oluyor gibi görünüyor. Etkinlik boyunca her türlü yoldan kazanılan Afinite iki katına çıkar!\n\n<Title:Kaotik Arzu>\n1. \"Kaotik Arzu\", keşif gerektirmeyen, yalnızca savaş içeren ve her gün 1 tanesinin kilidi açılan 10 malzeme aşaması içerir.\n2. Bu malzeme aşamalarında tüm Uyandırıcıları doğrudan Uyandıracak ve önceden belirlenmiş Kalıntıları elde edeceksiniz. Ayrıca 6 turdan sonra bir kez Thais'ten yardım alacaksınız.\n3. Her meydan okuma 120 Menofin harcayacak ve başarılı meydan okumalar geliştirme malzemeleri ile etkinlik para birimi kazandıracaktır.\n4. Bir aşama temizlendikten sonra o aşama için \"Yeniden Canlandırma\" işlevi açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" işlevini kullanmak Afinite kazandırmaz.\n5. Aşamaları daha kolay temizlemenize yardımcı olması için Mezunlar desteğini kullanabilirsiniz.\n\n<Title:Açgözlülük Bonusu>\n1. Belirli Uyandırıcı veya Kader Çarklarına sahip olan Koruyucular (savaşta yer almaları gerekmez), \"Kaotik Arzu\" aşama ödüllerinde (Yeniden Canlandırma dâhil) \"Anne Tohumu\" için ek bir düşürme artışı alabilirler. Belirli artışlar şu şekildedir:\nUyandırıcı \"Thais\": Aydınlanma 0/1/2/3 ve üzeri, artış: %20/%30/%40/%50\nSSR Kader Çarkı \"Merhametli Beslenme\": Yükseliş 0/1/2/3 ve üzeri, artış: %20/%30/%40/%50\nSR Kader Çarkı \"Veda Öpücüğü\": Yükseliş 0/1/2/3 ve üzeri, artış: %20/%30/%40/%50\n2. Farklı Uyandırıcı veya Kader Çarklarından gelen \"Açgözlülük Bonusu\" kümülatif olarak hesaplanır.\n3. Özellikle, Delilik Zorluğundaki ilk meydan okuma ödülleri yukarıdaki bonustan etkilenmez.\n\n<Title:Üreme Arzusu>\n1. Her \"Tohum Takası\" 1000 \"Anne Tohumu\" tüketir ve \"Üreme Arzusu\"ndan rastgele beş eşya ödülü kazandırır.\n3. \"Üreme Arzusu\"ndaki eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlama yapıldığında Özel Eşya ödüllerinin kalan sayısı sınırına kadar sıfırlanabilir; belirli kurallar şunlardır:\n(1) İlk 4 sıfırlama için: Hiç \"Özel Eşyalar\" kalmadığında Koruyucu sıfırlamayı seçebilir. Sıfırlama, \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın kalan sayısını sınırına yenileyecektir. Takasa devam etmeyi de seçebilirsiniz. \"Sıradan Eşyalar\" da kalmadığında takasa devam etmek için sıfırlama gereklidir.\n(2) 5. sıfırlamadan itibaren: Sıfırlama yalnızca hiç \"Sıradan Eşyalar\" kalmadığında gerçekleşebilir. Sıfırlama, \"Sıradan Eşyalar\"ın kalan sayısını sınırına yenilerken \"Özel Eşyalar\" artık sıfırlanmayacaktır.\n\n<Title:Etkinlik Süresi>\n1. 16 Aralık 09.00 - 30 Aralık 09.00 (GMT+8) arasında, etkinliğe genel bakıştaki tüm içeriklere katılım sağlanabilir.\n2. 30 Aralık 09.00 - 6 Ocak 09.00 (GMT+8) arasında, yalnızca \"Üreme Arzusu\" ve \"Başarım Ödülleri\" kalır; diğer tüm içerikler sonlanır ve bunlara katılım sağlanamaz.\n3. 6 Ocak 09.00'dan (GMT+8) sonra, takas edilmemiş kalan tüm \"Anne Tohumu\", tohum başına \"Altın Gül*40\" dönüşüm oranıyla geri alınacaktır. Koruyucular, lütfen postanızı kontrol edin."
   },
   Activity_67727_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_67728_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_67729_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_67731_ActivityName = {
     Text = "Alevlerin Şöleni: Tekrar"
@@ -4093,7 +4227,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Wanda'nın Hazine Sandığı\" kullanılabilir."
   },
   Activity_67731_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, süreli oynanış “Alevlerin Şöleni” ve “Başarı Ödülleri” aracılığıyla etkinlik para birimleri “İlkel Kaval Kemiği”, “Tornoceras” ve “Sarmal Kalıntılar”ı toplayabilir. Bu para birimleri, “Wanda’nın Hazine Mahzeni”nde etkinliğe özel SR Kader Çarkı “Isarawu'nun Bakışı”, Lümen Çekirdeği, Saf Çekirdek vb. eşyaları satın almak için kullanılabilir.\n2. Etkinlik süresince “Zihin Dalgınlığı: Alevlerin Şöleni”ne süreli ücretsiz erişim sağlanacak ve etkinlik başarılarını tamamlamak, etkinliğe özel avatar “Gümüş Anahtar Adına: Wanda”yı kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 23 Eylül 09:00’dan 7 Ekim 09:00’a kadar (GMT+8) tüm etkinlik oynanışları erişime açık olacaktır.\n2. 7 Ekim 09:00’dan 14 Ekim 09:00’a kadar (GMT+8) yalnızca “Wanda’nın Hazine Mahzeni” ve başarı ödüllerine erişilebilecektir.\n\n<Title:Göldeki Şehir>\n1. “Göldeki Şehir”de 7 safha vardır; her gün bir safha kendiliğinden açılır.\n2. Her meydan okuma 120 Menophin tüketir ve başarıyla tamamlanan meydan okumalar etkinlik para birimi kazandırır.\n3. Bir safha temizlendikten sonra o safhanın “Yeniden Canlandır” işlevi açılır. Not: “Yeniden Canlandır” kullanmak Yakınlık kazandırmaz.\n4. Safhaları daha kolay tamamlamak için Mezun desteğini ve “Rezonans: Gizli Vekâlet Emri”ni kullanabilirsiniz.\n\n<Title:Nadir Armağan>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olmak (savaşta bulunmaları gerekmez), “Göldeki Şehir” safhalarında ek etkinlik para birimi düşüşü sağlar; özel bonuslar şöyledir:\nUyanan “Wanda”: Aydınlanma seviyeleri 0/1/2/3+, bonuslar %20/%30/%40/%50.\nSSR Kader Çarkı “Kraliçenin Fermanı”: Yükseliş seviyeleri 0/1/2/3+, bonuslar %20/%30/%40/%50.\nSR Kader Çarkı “Isarawu'nun Bakışı”: Yükseliş seviyeleri 0/1/2/3+, bonuslar %20/%30/%40/%50.\n2. Farklı Uyananların veya Kader Çarklarının “Nadir Armağan”ları Hesaplama sırasında birikir.\n3. Dikkat: Delilik Zorluğu’ndaki ilk tamamlama ödülü, Nadir Armağanlardan etkilenmez.\n\n<Title:Rezonans: Gizli Vekâlet Emri>\n1. Muhafızlar, etkinlik başarılarını tamamlayarak “Hedonizm Kalbi” elde edebilir.\n2. “Hedonizm Kalbi” kullanmak, “Rezonans: Gizli Vekâlet Emri”ni etkinleştirir; bu da Muhafızları güçlendirir ve “Göldeki Şehir”de fazladan etkinlik para birimi kazandırır.\n\n<Title:Zihin Dalgınlığı>\n1. Etkinlik süresince “Alevlerin Şöleni” ücretsiz olarak açılacaktır.\n2. Etkinlik sonrasında “Alevlerin Şöleni”ndeki ilerleme korunur ve tamamlanmamış Soruşturma Olayları aynı ödülleri vermeye devam eder. “Alevlerin Şöleni” etkinlik sırasında açılmazsa, sonrasında 3 “Gerçeklik Sınırı” harcanarak erişilebilir.\n3. “Alevlerin Şöleni”ni tamamlamak, etkinlik döneminden bağımsız olarak “Çete: Çürüme Şöleni” kazandırır.\n\n<Title:Yeniden Yayın Telafisi>\n1. Daha önce “Zihin Dalgınlığı: Alevlerin Şöleni”ni açmış olan Muhafızlar, bu yeniden yayında tekrar açmaları hâlinde 300 “İlkel Kaval Kemiği” telafi alacaktır.\n2. Daha önce elde edilmiş etkinliğe özel avatar “Gümüş Anahtar Adına: Wanda”nın kopyaları, 2000 “İlkel Kaval Kemiği”ne dönüştürülür.\n3. Daha önce elde edilmiş etkinleştirme rezonans malzemesi “Hedonizm Kalbi”nin her fazlası, 5000 “Gül Senedi”ne dönüştürülür.\n"
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik süresince Koruyucular, sınırlı süreli oynanış modları \"Alevlerin Şöleni\" ve \"Başarım Ödülleri\" aracılığıyla \"İlkel Kaval Kemiği\", \"Tornoceras\" ve \"Sarmal Harabeler\" etkinlik para birimlerini toplayabilirler. Bu para birimleri, etkinliğe özel SR Kader Çarkı \"Isarawu'nun Bakışı\", Işıltılı Çekirdek, Saf Çekirdek vb. eşyaları satın almak için \"Wanda'nın Hazine Sandığı\"nda kullanılabilir.\n2. Etkinlik boyunca \"Gezinti: Alevlerin Şöleni\" sınırlı süreli ücretsiz erişime sahip olacak ve etkinlik başarımlarını tamamlamak etkinliğe özel \"Gümüş Anahtarla: Wanda\" avatarını kazandıracaktır!\n\n<Title:Etkinlik Zamanı>\n1. 23 Eylül saat 09.00'dan 7 Ekim saat 09.00'a (GMT+8) kadar tüm etkinlik oynanışları erişilebilirdir.\n2. 7 Ekim saat 09.00'dan 14 Ekim saat 09.00'a (GMT+8) kadar yalnızca \"Wanda'nın Hazine Sandığı\" ve başarım ödüllerine erişilebilir.\n\n<Title:Göldeki Şehir>\n1. \"Göldeki Şehir\"de her gün biri otomatik olarak açılan 7 aşama bulunur.\n2. Her meydan okuma 120 Menofin harcar ve başarılı meydan okumalar etkinlik para birimi kazandırır.\n3. Bir aşama temizlendikten sonra o aşama için \"Yeniden Canlandırma\" işlevi açılır. Not: \"Yeniden Canlandırma\"yı kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay tamamlamaya yardımcı olması için Mezunlar desteğini ve \"Rezonans: Gizli Tarikat\"ı kullanabilirsiniz.\n\n<Title:Kıymetli Bonus>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olmak (savaşta yer almaları gerekmez), \"Göldeki Şehir\" aşamalarında ek etkinlik para birimi düşüşü sağlar; belirli bonuslar şu şekildedir:\nUyandırıcı \"Wanda\": Aydınlanma seviyesi 0/1/2/3+, %20/%30/%40/%50 bonus.\nSSR Kader Çarkı \"Kraliçenin Fermanı\": Yükseliş seviyesi 0/1/2/3+, %20/%30/%40/%50 bonus.\nSR Kader Çarkı \"Isarawu'nun Bakışı\": Yükseliş seviyesi 0/1/2/3+, %20/%30/%40/%50 bonus.\n2. Farklı Uyandırıcıların veya Kader Çarklarının \"Kıymetli Bonusları\" hesaplamalarda üst üste eklenir.\n3. Not: Delilik Zorluğundaki ilk tamamlama ödülü Kıymetli Bonuslardan etkilenmez.\n\n<Title:Rezonans: Gizli Tarikat>\n1. Koruyucular etkinlik başarımlarını tamamlayarak \"Hedonizmin Kalbi\" kazanabilirler.\n2. \"Hedonizmin Kalbi\" kullanmak \"Rezonans: Gizli Tarikat\"ı etkinleştirerek Koruyucuları daha güçlü kılar ve \"Göldeki Şehir\"de fazladan etkinlik para birimi kazandırır.\n\n<Title:Gezinti>\n1. Etkinlik boyunca \"Alevlerin Şöleni\" kilidi ücretsiz olarak açılabilecektir.\n2. Etkinlik sonrasında \"Alevlerin Şöleni\"ndeki ilerleme korunur ve tamamlanmamış operasyon etkinlikleri yine aynı ödülleri sağlar. \"Alevlerin Şöleni\" etkinlik sırasında açılmadıysa daha sonra 3 \"Gerçeklik Başlangıç Noktası\" harcanarak erişilebilir.\n3. \"Alevlerin Şöleni\"nin tamamlanması, etkinlik dönemine bakılmaksızın \"Müfreze: Çürüme Şöleni\" kazandırır.\n\n<Title:Tekrar Telafisi>\n1. Daha önce \"Gezinti: Alevlerin Şöleni\" kilidini açmış olan Koruyucular, bu tekrar sırasında kilidi yeniden açarlarsa telafi olarak 300 \"İlkel Kaval Kemiği\" alacaklardır.\n2. Daha önce elde edilen etkinliğe özel \"Gümüş Anahtarla: Wanda\" avatarı için kopyalar 2000 \"İlkel Kaval Kemiği\"ne dönüşür.\n3. Daha önce elde edilen rezonans etkinleştirme malzemesi \"Hedonizmin Kalbi\" için her fazla kopya 5000 \"Altın Gül\"e dönüşür."
   },
   Activity_67731_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -4123,7 +4257,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Uçurumdan Gelen Yanıt\" kullanılabilir."
   },
   Activity_67733_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince, Muhafızlar sınırlı süreli “Tanrı Diyarının Doğuşu”, “Tanrı Kralın Fermanı” ve “Başarı Ödülleri” oynanışları aracılığıyla etkinlik parası toplayabilir. Etkinlik parası, “Uçurumun Yanıtı”nda adak sunmak ve etkinliğe özel SR Kader Çarkı “Derin Denizin Çağrısı”, Eter Taşı, Saf Çekirdek, Işıyan Çekirdek ve daha fazlası gibi eşya ödülleri elde etmek için kullanılabilir.\n2. Etkinlik süresince “Dreamscape: Desecrate” ücretsiz olacaktır. Etkinlik başarılarını tamamlamak, etkinliğe özel avatar “Gümüş Anahtar Adına: Miryam”ı elde etmenizi de sağlar!\n\n<Title:Etkinlik Süresi>\n1. 28 Temmuz 9:00 - 18 Ağustos 9:00 (GMT+8), tüm etkinlik içerikleri erişime açık olacaktır.\n2. 18 Ağustos 9:00 - 25 Ağustos 9:00 (GMT+8), yalnızca “Uçurumun Yanıtı” ve “Başarı Ödülleri” erişime açık kalır. Diğer tüm içeriklere artık erişilemez.\n\n<Title:Tanrı Diyarının Doğuşu>\n1. “Tanrı Diyarının Doğuşu” 5 aşamadan oluşur; her 2 günde bir yeni bir aşama kendiliğinden açılır.\n2. Her meydan okuma 120 Menophin tüketir. Meydan okumayı başarıyla tamamlamak etkinlik parası kazandırır.\n3. Bir aşama temizlendiğinde, o aşamanın “Yeniden Canlandır” işlevi açılır. Lütfen dikkat: “Yeniden Canlandır” işlevi kullanıldığında Yakınlık kazanılmaz.\n4. Aşamaları daha kolay temizlemek için Mezun Yardımı ve “Rezonans: Gelgit Festivali”ni kullanabilirsiniz.\n\n<Title:Adak Bonusu>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olmak (savaşa sürülmeleri gerekmez), “Tanrı Diyarının Doğuşu” aşama ödüllerinden (Yeniden Canlandır dahil) elde edilen “Adak Sunucunun Gözyaşları”, “Adak Sunucunun Kanı” ve “Adak Sunucunun İliği” için ek düşüş oranı bonusları sağlar. Özel bonuslar şöyledir:\nUyanan “Miryam”: Aydınlanma 0/1/2/3+, bonus %20/%30/%40/%50\nSSR Kader Çarkı “Dindarın Gücü”: Yükseliş 0/1/2/3+, bonus %20/%30/%40/%50\nSR Kader Çarkı “Derin Denizin Çağrısı”: Yükseliş 0/1/2/3+, bonus %20/%30/%40/%50\n2. Farklı Uyananlar veya Kader Çarklarından gelen “Adak Bonusu” üst üste biner.\n3. Özel Not: Delilik Zorluğu’ndaki ilk kez ödülleri “Adak Bonusu”ndan etkilenmez.\n\n<Title:Rezonans: Gelgit Festivali>\n1. Muhafızlar, etkinlik başarılarını tamamlayarak “Bağlılık Kalbi” elde edebilir.\n2. “Bağlılık Kalbi” tüketerek “Rezonans: Gelgit Festivali”ni etkinleştirmek aşağıdaki bonusları sağlar:\n(1) “Tanrı Diyarının Doğuşu” etkinlik oynanışında Muhafızı güçlendirerek meydan okumaları kolaylaştırır.\n(2) “Tanrı Diyarının Doğuşu” meydan okumalarını tamamladıktan sonra elde edilen etkinlik parası miktarını artırır.\n(3) “King's Decree” etkinlik oynanışını açar.\n\n<Title:Adak Bonusu>\n“Rezonans: Kurban Sınavı” etkinleştirildikten sonra, her saat otomatik olarak 60 “Adak Sunucunun Gözyaşları” elde edilir; en fazla 25 saat birikebilir.\n\n<Title:Uçurumun Yanıtı>\n1. “Uçurumun Yanıtı”nda üç sunak bulunur; açılış zamanları şöyledir:\n“Crystal Tear Altar”: 28 Temmuz 9:00 ~ 25 Ağustos 9:00.\n“Crimson Altar of Blood”: 30 Temmuz 9:00 ~ 25 Ağustos 9:00.\n“Spirit Marrow Altar”: 1 Ağustos 9:00 ~ 25 Ağustos 9:00.\n2. Her adak, 1000 “Adak Sunucunun Gözyaşları”/“Adak Sunucunun Kanı”/“Adak Sunucunun İliği” tüketir ve sunaktan rastgele beş eşya ödülünden birini verir.\n3. Her sunağın eşya ödülleri “Özel Eşyalar” ve “Sıradan Eşyalar” olarak ayrılır. Sıfırlama, belirtilen eşya ödüllerinin kalan miktarını azami seviyesine geri yükler. Ayrıntılı kurallar şöyledir:\n(1) İlk 3 sıfırlama: “Özel Eşyalar”ın kalan miktarı kalmadığında, Muhafız sıfırlamayı seçebilir; bu, hem “Özel Eşyalar”ın hem de “Sıradan Eşyalar”ın kalan miktarlarını azami seviyeye geri yükler; ya da adak sunmaya devam edebilir. “Sıradan Eşyalar” da tükendiğinde, adak sunmaya devam etmek için sıfırlama zorunludur.\n(2) 4. sıfırlamadan itibaren: Sıfırlama yalnızca “Sıradan Eşyalar” tükendiğinde yapılabilir. Sıfırlama, “Sıradan Eşyalar”ın miktarını azami seviyeye geri yükler; ancak “Özel Eşyalar” artık sıfırlanmaz.\n\n<Title:Dreamscape>\n1. Etkinlik süresince “Dreamscape: Desecrate” ücretsiz olacaktır.\n2. Etkinlikten sonra, “Dreamscape: Desecrate”in soruşturma ilerlemesi korunur. “Dreamscape: Desecrate” etkinlik sırasında kilidi açılmamışsa, etkinlikten sonra 7 “Reality Verge” harcayarak yine de kilidi açılabilir.\n3. Etkinlik sırasında olsun olmasın, “Dreamscape: Desecrate”i tamamlamak “Posse: Festival of Tides” kazandırır.\n\n<Title:Yeniden Yayın Telafisi>\n1. Daha önce “Dreamscape: Desecrate”in kilidini açmış olan Muhafızlar, bu yeniden yayın etkinliğinde yeniden kilidini açtıklarında telafi olarak 700 “Adak Sunucunun Gözyaşları” alacaktır.\n2. Daha önce etkinliğe özel avatar “Gümüş Anahtar Adına: Miryam”ı elde etmiş olan Muhafızlar için, tekrar elde etmeler otomatik olarak 1 “Biçimsiz Olanın Davetiyesi”ne dönüştürülür.\n3. Daha önce rezonans etkinleştirme malzemesi “Bağlılık Kalbi”ni elde etmiş olan Muhafızlar için, her ek “Bağlılık Kalbi” otomatik olarak 5000 “Rose Scrip”e dönüştürülür."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik süresince Koruyucular; süreli \"İlahi Yeniden Doğuş\", \"Hükümdarın Fermanı\" ve \"Başarım Ödülleri\" oyun modları aracılığıyla etkinlik para birimi toplayabilirler. Etkinlik para birimi, süreli SR Kader Çarkı \"Derin Denizin Çağrısı\", Felsefe Taşı, Saf Çekirdek, Ruhani Çekirdek ve daha fazlasını içeren eşya ödüllerini almak üzere adaklar sunmak için \"Uçurum Karşılık Veriyor\"da kullanılabilir.\n2. Etkinlik boyunca \"Düş Diyarı: Saygısızlık\" ücretsiz olarak erişilebilir olacaktır. Etkinlik başarımlarını tamamlamak ayrıca süreli \"Gümüş Anahtarla: Miryam\" avatarını kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 28 Temmuz saat 09:00 - 18 Ağustos saat 09:00 (GMT+8) arasında tüm etkinlik içeriğine katılınabilir.\n2. 18 Ağustos saat 09:00 - 25 Ağustos saat 09:00 (GMT+8) arasında yalnızca \"Uçurum Karşılık Veriyor\" ve \"Başarım Ödülleri\" kalacaktır; diğer içerikler sona ermiş olacak ve bunlara katılınamayacaktır.\n\n<Title: İlahi Yeniden Doğuş>\n1. \"İlahi Yeniden Doğuş\", her 2 günde bir 1 aşaması otomatik olarak açılan 5 aşamadan oluşur.\n2. Her meydan okuma 120 Menofin harcar ve başarılı meydan okumalar etkinlik para birimi kazandırır.\n3. Bir aşamayı tamamladıktan sonra o aşama için \"Yeniden Canlandırma\" özelliği açılacaktır. Lütfen unutmayın: \"Yeniden Canlandırma\" özelliğini kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay tamamlamak için Mezunlar Derneği desteğini ve \"Rezonans: Uçurum Adağı\"nı kullanabilirsiniz.\n\n<Title: Adak Bereketi>\n1. Belirli Uyandırıcılar veya Kader Çarklarına sahip olan (kadroda bulunması gerekmez) Koruyucular, \"İlahi Yeniden Doğuş\" aşama görevlerinin (Yeniden Canlandırma dahil) ödüllerinde \"Adak Sunucunun Gözyaşları\", \"Adak Sunucunun Kanı\" ve \"Adak Sunucunun İliği\" için ek düşürme bonusları kazanabilir; bonuslar şu şekildedir:\nUyandırıcı \"Miryam\": Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\nSSR Kader Çarkı \"Dindarın Gücü\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\nSR Kader Çarkı \"Derin Denizin Çağrısı\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n2. Farklı Uyandırıcıların veya Kader Çarklarının \"Adak Bereketi\" birikimli olarak hesaplanacaktır.\n3. Özellikle, Delilik Zorluğu için ilk tamamlama meydan okuma ödülü \"Adak Bereketi\"nden etkilenmeyecektir.\n\n<Title:Rezonans: Uçurum Adağı>\n1. Koruyucular, etkinlik başarımlarını tamamlayarak \"Dindarlık Kalbi\" elde edebilirler.\n2. \"Dindarlık Kalbi\" harcamak \"Rezonans: Uçurum Adağı\"nı etkinleştirerek şu bonusları sağlar:\n(1) Koruyucuları \"İlahi Yeniden Doğuş\" etkinlik oyun modunda daha güçlü kılar ve meydan okumaları kolaylaştırır.\n(2) \"İlahi Yeniden Doğuş\" meydan okumalarını tamamladıktan sonra elde edilen etkinlik para birimini artırır.\n(3) \"Hükümdarın Fermanı\" etkinlik oyun modunu etkinleştirir.\n\n<Title: Hükümdarın Fermanı>\n\"Kurban Sınavı\" rezonansını etkinleştirdikten sonra, en fazla 25 saat birikebilecek şekilde saatte 60 \"Adak Sunucunun Gözyaşları\" otomatik olarak kazanırsınız.\n\n<Title: Uçurum Karşılık Veriyor>\n1. \"Uçurum Karşılık Veriyor\"un açılış zamanları şu şekilde olan üç sunağı vardır:\n\"Gözyaşları Sunağı\": 28 Temmuz saat 09:00 ~ 25 Ağustos saat 09:00.\n\"Kan Sunağı\": 30 Temmuz saat 09:00 ~ 25 Ağustos saat 09:00.\n\"Ruhlar Sunağı\": 1 Ağustos saat 09:00 ~ 25 Ağustos saat 09:00.\n2. Her adak sunumu 1000 \"Adak Sunucunun Gözyaşları\"/\"Adak Sunucunun Kanı\"/\"Adak Sunucunun İliği\" harcar ve sunaktan rastgele beş eşya ödülü kazandırır.\n3. Her bir sunaktaki eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak kategorize edilir. Sıfırlama yaparken belirlenen eşya ödüllerinin kalan miktarını maksimum sınıra sıfırlayabilirsiniz, özel kurallar şu şekildedir:\n(1) İlk 2 sıfırlama için: \"Özel Eşyalar\"ın kalan miktarı kalmadığında Koruyucular sıfırlamayı seçebilir; bu, \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın kalan miktarını maksimum sınıra sıfırlar; adak sunmaya devam etmeyi de seçebilirler. \"Sıradan Eşyalar\"ın da kalan miktarı kalmadığında, adak sunmaya devam etmek için sıfırlama yapılması gerekir.\n(2) 3. sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\"ın kalan miktarı kalmadığında yapılabilir; bu, \"Sıradan Eşyalar\"ın kalan miktarını maksimum sınıra sıfırlar ve \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title: Düş Diyarı>\n1. Etkinlik boyunca \"Düş Diyarı: Saygısızlık\" ücretsiz olarak erişilebilir olacaktır.\n2. Etkinlik sona erdikten sonra \"Düş Diyarı: Saygısızlık\" için keşif ilerlemesi korunacaktır. \"Düş Diyarı: Saygısızlık\" etkinlik sırasında açılmadıysa, etkinlik sonrasında \"Gerçeklik Başlangıç Noktası\" *7 harcanarak yine de açılabilir.\n3. Etkinlik sırasında olup olmadığına bakılmaksızın \"Düş Diyarı: Saygısızlık\"ı tamamlamak \"Müfreze: Gelgit Festivali\" kazandıracaktır.\n\n<Title:Tekrar Telafisi>\n1. Daha önce \"Düş Diyarı: Saygısızlık\"ı açmış olan Koruyucular, bu tekrar etkinliği sırasında yeniden açtıklarında \"Adak Sunucunun Gözyaşları\" *700 telafisi alacaklardır.\n2. Daha önce süreli \"Gümüş Anahtarla: Miryam\" avatarını elde etmiş olan Koruyucular, onu tekrar elde ettiklerinde avatar otomatik olarak \"Biçimsiz Olan'ın Daveti\" *1'e dönüşecektir.\n3. Daha önce rezonans etkinleştirme malzemesi olan \"Dindarlık Kalbi\"ni elde etmiş olan Koruyucular için fazladan her bir \"Dindarlık Kalbi\" otomatik olarak \"Altın Gül\" *5000'e dönüşecektir.\n"
   },
   Activity_67733_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -4153,28 +4287,28 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Arzu Üremesi\" kullanılabilir."
   },
   Activity_67735_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince, Muhafızlar sınırlı süreli oynanış “Kaotik Arzu” ve “Başarı Ödülleri” aracılığıyla etkinlik parası “Bereket Çekirdeği” toplayabilir. “Bereket Çekirdeği”, “Şehvet Tohumu” içinde, etkinliğe özel SR Kader Çarkı “Veda Öpücüğü”, Lümen Çekirdeği, Saf Çekirdek, Eter Taşı Kırıntısı ve Taklit Kristali dâhil olmak üzere çeşitli ödüllerle takas edilebilir. \n2. Etkinlik süresince, “Üreme Çılgınlığı”na katılım şartları, Ana Hikâye: 1-2: Normal’i geçecek şekilde gevşetilir ve “Üreme Çılgınlığı Etkinliği”nin kilidini açmak için Uyanan afinite şartı aranmaz. Ayrıca, gereken “Gerçeklik Eşiği” sayısı 1’e düşürülür! \n3. Gizemli bir güç, Uyananlarla daha derin bir bağ kurmana yardım ediyor gibi görünüyor; etkinlik boyunca tüm yollarla kazanılan afinite ikiye katlanır! \n\n<Title:Kaotik Arzu>\n1. “Kaotik Arzu”, keşif gerektirmeyen ve doğrudan çatışma içeren 10 malzeme aşamasından oluşur; her gün bir aşama açılır. \n2. Bu malzeme aşamalarında tüm Uyananlar uyandırılır ve önceden ayarlanmış Kalıntılarla donatılır. Ayrıca, 6 tur sonra bir kez Thais’ten yardım alırsın. \n3. Her deneme 120 Menophin tüketecek ve başarılı denemeler malzeme ile etkinlik parası kazandıracaktır. \n4. Bir aşamayı temizledikten sonra, o aşama için “Yeniden Canlandır” işlevinin kilidi açılır. Lütfen dikkat: “Yeniden Canlandır” işlevini kullanmak afinite kazandırmaz. \n5. Aşamaları daha kolay temizlemek için destek kullanabilirsin. \n\n<Title:Arzu Bonusu>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olan Muhafızlar (savaşa sokulmaları gerekmez), “Kaotik Arzu” aşama görev ödüllerinde (yeniden canlandırma dâhil) “Bereket Çekirdeği” için ek düşüş bonusları alabilir; belirli bonuslar şöyledir: \nUyanan “Thais”: Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50 \nSSR Kader Çarkı “Merhametli Beslenme”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50 \nSR Kader Çarkı “Veda Öpücüğü”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50 \n2. Farklı Uyananların veya Kader Çarklarının “Arzu Bonusu” toplamsal olarak hesaplanır. \n3. Özellikle, Delilik Zorluğu için ilk kez tamamlama ödülleri yukarıdaki bonuslardan etkilenmeyecektir. \n\n<Title:Şehvet Tohumu>\n1. Her “Çekirdek Takası”, 750 “Bereket Çekirdeği” tüketecek ve “Şehvet Tohumu”ndan rastgele beş eşya ödülü verecektir. \n3. “Şehvet Tohumu”ndaki eşya ödülleri “Özel Eşyalar” ve “Sıradan Eşyalar” olarak ikiye ayrılır. Sıfırlama yapıldığında, kalan özel eşya ödüllerinin miktarı üst sınıra kadar yenilenebilir; özel kurallar şöyledir: \n(1) İlk 4 sıfırlama için: Hiç “Özel Eşya” kalmadığında, Muhafızlar sıfırlamayı seçebilir; bu, kalan “Özel Eşyalar” ve “Sıradan Eşyalar”ın miktarını üst sınıra sıfırlar. Ayrıca takasa devam etmeyi de seçebilirler; “Sıradan Eşya” kalmadığında, takasa devam etmek için mutlaka bir sıfırlama yapılmalıdır. \n(2) 5. sıfırlama ve sonrasında: Yalnızca hiç “Sıradan Eşya” kalmadığında sıfırlama yapılabilir; bu, kalan “Sıradan Eşyalar”ın miktarını üst sınıra sıfırlar; “Özel Eşyalar” ise sıfırlanmaz. \n\n<Title:Etkinlik Süresi>\n1. 15 Aralık, 9:00 - 29 Aralık, 9:00 (GMT+8) arasında, etkinlik özetindeki tüm içeriklere katılınabilir. \n2. 29 Aralık, 9:00 - 5 Ocak, 9:00 (GMT+8) arasında yalnızca “Şehvet Tohumu” ve “Başarı Ödülleri” kalacak, diğer içeriklere artık katılım mümkün olmayacaktır. \n3. 5 Ocak, 9:00 (GMT+8) sonrasında, kullanılmamış tüm “Bereket Çekirdeği”ler, her takas için “Gül Senedi *40” oranından geri dönüştürülecektir; lütfen bildirimler için postalarınızı kontrol edin."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, süreli oynanış \"Kaotik Arzu\" ve \"Başarım Ödülleri\" üzerinden etkinlik para birimi \"Bolluk Tohumu\" toplayabilir. \"Bolluk Tohumu\", \"Şehvetin Dölü\"nde etkinliğe özel SR Kader Çarkı \"Veda Öpücüğü\", Işıltılı Çekirdek, Saf Çekirdek, Eterik Parça ve Mimetik Kristal gibi ödüllerle takas edilebilir.\n2. Etkinlik boyunca \"Üreme Çılgınlığı\"na katılım gereksinimleri Ana Hikâye: 1-2: Normal aşamasını geçme olarak esnetilmiştir ve \"Üreme Çılgınlığı Etkinliği\"ni açmak için Uyandırıcı afinite gereksinimi aranmaz. Ayrıca gereken \"Gerçeklik Başlangıç Noktası\" sayısı 1'e düşürülmüştür!\n3. Gizemli bir güç, Uyandırıcılarla daha derin bir bağ kurmanıza yardımcı oluyor gibi görünüyor; etkinlik boyunca her yoldan kazanılan afinite iki katına çıkar!\n\n<Title:Kaotik Arzu>\n1. \"Kaotik Arzu\", keşif gerektirmeyen ve doğrudan savaş içeren, her gün bir aşaması açılan 10 malzeme aşamasından oluşur.\n2. Bu malzeme aşamalarında tüm Uyandırıcılar uyarılmış olacak ve önceden ayarlanmış Kalıntılarla donatılacaktır. Ayrıca 6 turdan sonra Thais'ten bir kez yardım alacaksınız.\n3. Her mücadele 120 Menofin tüketir ve başarılı mücadeleler malzemeler ile etkinlik para birimi kazandırır.\n4. Bir aşamayı geçtikten sonra o aşama için \"Yeniden Canlandırma\" işlevi açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" işlevini kullanmak afinite kazandırmaz.\n5. Aşamaları daha kolay geçebilmek için destek kullanabilirsiniz.\n\n<Title:Arzu Bonusu>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Kaotik Arzu\" aşama görevi ödüllerinde (yeniden canlandırma dâhil) \"Bolluk Tohumu\" için ek düşürme bonusları alabilir; özel bonuslar şu şekildedir:\n\"Thais\" Uyandırıcısı: Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\nSSR Kader Çarkı \"Merhametli Beslenme\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\nSR Kader Çarkı \"Veda Öpücüğü\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n2. Farklı Uyandırıcıların veya Kader Çarklarının \"Hırs Bonusu\" toplanarak hesaplanır.\n3. Özellikle Delilik Zorluğu için ilk mücadele ödülleri yukarıdaki bonuslardan etkilenmez.\n\n<Title:Şehvetin Dölü>\n1. Her \"Tohum Takası\", 750 \"Bolluk Tohumu\" tüketir ve \"Şehvetin Dölü\"nden rastgele beş eşya ödülü kazandırır.\n3. \"Şehvetin Dölü\"nden gelen eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ayrılır. Sıfırlama üzerine özel eşya ödüllerinin kalan miktarı sınıra sıfırlanabilir; özel kurallar şu şekildedir:\n(1) İlk 4 sıfırlama için: Kalan \"Özel Eşyalar\" bittiğinde Koruyucular sıfırlamayı seçebilir; bu işlem hem \"Özel Eşyalar\" hem de \"Sıradan Eşyalar\"ın kalan miktarını sınıra sıfırlar. Ayrıca takasa devam etmeyi de seçebilirler; \"Sıradan Eşyalar\" kalmadığında, takasa devam etmek için mutlaka sıfırlama yapılmalıdır.\n(2) 5. sıfırlama ve sonrasında: Sıfırlama yalnızca kalan \"Sıradan Eşyalar\" bittiğinde yapılabilir; bu işlem \"Sıradan Eşyalar\"ın kalan miktarını sınıra sıfırlarken \"Özel Eşyalar\" sıfırlanmaz.\n\n<Title:Etkinlik Süresi>\n1. 15 Aralık 09:00 - 29 Aralık 09:00 (GMT+8) tarihleri arasında etkinlik genel bakışındaki tüm içeriklere katılım sağlanabilir.\n2. 29 Aralık 09:00 - 5 Ocak 09:00 (GMT+8) tarihleri arasında yalnızca \"Şehvetin Dölü\" ve \"Başarım Ödülleri\" kalır ve diğer içeriklere artık katılım sağlanamaz.\n3. 5 Ocak 09:00'dan (GMT+8) sonra takas edilmemiş tüm \"Bolluk Tohumu\", takas başına \"Altın Gül *40\" oranında geri dönüştürülecektir; bildirimler için lütfen postalarınızı kontrol edin."
   },
   Activity_67735_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_67736_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_67737_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_67738_ActivityName = {
     Text = "Afinite İki Katı Etkinliği"
   },
   Activity_67739_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_67741_ActivityName = {
     Text = "Hikâyelerin Büyüsü·Tekrar"
   },
   Activity_67741_ActivityPlot = {
-    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca “eğlenin” diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, “eğlenmek” gerek, tamam mı."
+    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca \"eğlenin\" diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, \"eğlenmek\" gerek, tamam mı."
   },
   Activity_67741_ActivityStageEndContent = {
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Büyü Yazıtı Dükkanı\" kullanılabilir."
@@ -4201,10 +4335,10 @@ local Text_Activity = readonly({
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_67743_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_67744_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_67744_ActivityPlot = {
     Text = "Bayanlar ve baylar.\nYumuşak gece perdesini araladı—en seçkin içkinizi hazırlayın.\nBu uzun bir hikâye. İzin verin, onu ağır ağır anlatalım."
@@ -4243,10 +4377,10 @@ local Text_Activity = readonly({
     Text = "Ana Hikâye 2-9: Normal tamamlandıktan sonra açılır"
   },
   Activity_67748_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_67749_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_68349_ActivityName = {
     Text = "Yıldızların Ötesinde: Sınırlı Ön Sipariş"
@@ -4265,21 +4399,6 @@ local Text_Activity = readonly({
   },
   Activity_68375_ActivityPlot = {
     Text = "Gümüş çip teknolojisi ile yeniden şekillendirilmiş, Bakış'ı size eşlik etmek için yeni formlar alıyor. Geçen yılın her anında, O sizinle birlikteydi."
-  },
-  Activity_68404_ActivityName = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Activity_68404_ActivityPlot = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Activity_68404_ActivityStageEndContent = {
-    Text = "Etkinlik sona erdi. Şu anda yalnızca \"Geçici Metin\" kullanılabilir."
-  },
-  Activity_68404_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\nGeçici Metin"
-  },
-  Activity_68404_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_68405_ActivityName = {
     Text = "Tanrı Kralın Dönüşü"
@@ -4306,7 +4425,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi, şu anda yalnızca \"Nöral Terapi Odası\"na katılabilirsiniz"
   },
   Activity_68406_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\nEtkinlik süresince Muhafızlar, sınırlı süreli \"Korku Tedavisi\" oynanışı ve \"Başarı Ödülleri\" aracılığıyla etkinlik parası toplayabilir. Etkinlik parası, \"Nöral Terapi Odası\"nda, etkinliğe özel SR Kader Çarkı \"Hipnotik Sarkaç\", Felsefe Taşı, Saf Çekirdek, Lümen Çekirdeği ve daha fazlasını içeren eşya ödülleriyle takas edilebilir.\n\n<Title:Etkinlik Süresi>\n1. 7 Nisan 9:00 - 21 Nisan 9:00 (GMT+8): Tüm etkinlik içeriklerine katılım mümkündür.\n2. 21 Nisan 9:00 - 28 Nisan 9:00 (GMT+8): Yalnızca \"Nöral Terapi Odası\" ve \"Başarı Ödülleri\" kalır, diğer tüm içerikler sona erer ve artık erişilemez.\n\n<Title:Korku Tedavisi>\n1. \"Korku Tedavisi\" 5 aşama içerir, her 2 günde bir 1 aşama otomatik olarak açılır.\n2. Her meydan okuma 120 Menofin tüketir ve meydan okumayı başarıyla tamamlamak etkinlik parası kazandırır.\n3. Bir aşama temizlendiğinde, o aşama için \"Yeniden Canlandır\" özelliği açılır. Not: \"Yeniden Canlandır\" özelliğini kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay temizlemek için Mezunlar Birliği desteğinden yararlanabilirsiniz.\n\n<Title:Etkinlik Bonusu>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olan Muhafızlar (savaşa sokulmaları gerekmez), \"Korku Tedavisi\" aşama görevlerinde (Yeniden Canlandır dâhil) \"Teşhis Raporu\" düşüşlerine ekstra bonus elde edebilir. Özel bonuslar şöyledir:\nUyanan \"\"Clementine\"\": Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\nSSR Kader Çarkı \"Örtülü Acı\": Yükseliş Rütbesi 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\nSR Kader Çarkı \"Hipnotik Sarkaç\": Yükseliş Rütbesi 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50\n2. Farklı Uyananlar veya Kader Çarklarından gelen \"Etkinlik Bonusu\" üst üste eklenerek hesaplanır.\n3. Özellikle, Delilik Zorluğu meydan okumalarındaki ilk tamamlama ödülü \"Etkinlik Bonusu\"ndan etkilenmez.\n\n<Title:Nöral Terapi Odası>\n1. Her \"Rapor Gönder\", 1.000 \"Teşhis Raporu\" tüketir ve \"Nöral Terapi Odası\"ndan rastgele beş eşya ödülü verir.\n2. \"Nöral Terapi Odası\"ndaki eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlama, kalan özel eşya ödülü miktarlarının üst sınıra kadar yenilenmesini sağlar. Ayrıntılı kurallar şöyledir:\n(1) İlk 5 sıfırlama: Hiç \"Özel Eşya\" kalmadığında, Muhafızlar sıfırlamayı seçerek kalan \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın miktarlarını üst sınıra döndürebilir; ayrıca takasa devam etmeyi de seçebilirler ve \"Sıradan Eşya\" miktarı da kalmadığında, takasa devam etmek için sıfırlama zorunlu hâle gelir.\n(2) 6. sıfırlamadan itibaren: Sıfırlama yalnızca hiç \"Sıradan Eşya\" kalmadığında yapılabilir; sıfırlama, kalan \"Sıradan Eşyalar\"ın miktarını üst sınıra döndürür, \"Özel Eşyalar\" ise artık sıfırlanmaz.\n3. 28 Nisan 9:00 (GMT+8) sonrasında, kullanılmamış kalan \"Teşhis Raporu\" her biri için \"Gül Senedi*40\" oranıyla geri alınacaktır. Muhafızlar, lütfen postanızı kontrol etmeyi unutmayın."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular; süreli \"Korkudan Kurtuluş\" oyun modu ve \"Başarım Ödülleri\" aracılığıyla etkinlik para birimi toplayabilirler. Etkinlik para birimi, etkinliğe özel SR Kader Çarkı \"Hipnotik Sarkaç\", Felsefe Taşı, Saf Çekirdek, Işıltılı Çekirdek ve daha fazlasını içeren eşya ödülleri için \"Nöral Terapi Odası\"nda takas edilebilir.\n\n<Title:Etkinlik Süresi>\n1. 7 Nisan saat 09:00'dan 21 Nisan saat 09:00'a (GMT+8) kadar tüm etkinlik içeriğine katılınabilir.\n2. 21 Nisan saat 09:00'dan 28 Nisan saat 09:00'a (GMT+8) kadar yalnızca \"Nöral Terapi Odası\" ve \"Başarım Ödülleri\" kalır, diğer tüm içerikler sona ermiştir ve artık erişilemez.\n\n<Title:Korkudan Kurtuluş>\n1. \"Korkudan Kurtuluş\", her 2 günde bir 1 aşaması otomatik olarak açılan 5 aşamadan oluşur.\n2. Her meydan okuma 120 Menofin harcar ve meydan okumayı başarmak etkinlik para birimi kazandırır.\n3. Bir aşamayı tamamladıktan sonra o aşama için \"Yeniden Canlandırma\" özelliği açılır. Not: \"Yeniden Canlandırma\" özelliğini kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay tamamlamanıza yardımcı olması için Mezunlar Derneği desteği kullanılabilir.\n\n<Title:Etkinlik Bonusu>\n1. Belirli Uyandırıcılar veya Kader Çarkına sahip olan Koruyucular (konuşlandırma gerekmez), \"Korkudan Kurtuluş\" aşama görevlerinde (Yeniden Canlandırma dahil) \"Teşhis Raporları\" için ek düşürme bonusları elde edebilirler. Özel bonuslar şu şekildedir:\nUyandırıcı \"Clementine\": Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\nSSR Kader Çarkı \"Örtülü Acı\": Yükseliş Kademesi 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\nSR Kader Çarkı \"Hipnotik Sarkaç\": Yükseliş Kademesi 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus\n2. Farklı Uyandırıcılar veya Kader Çarkı bonuslarından gelen \"Etkinlik Bonusu\" birikerek hesaplanır.\n3. Özel olarak, Delilik zorluğu meydan okuması için ilk tamamlama ödülü \"Etkinlik Bonusu\"ndan etkilenmeyecektir.\n\n<Title:Nöral Terapi Odası>\n1. Her \"Rapor Gönder\", 1.000 \"Teşhis Raporları\" harcar ve rastgele olarak \"Nöral Terapi Odası\"ndan beş eşya ödülü kazandırır.\n2. \"Nöral Terapi Odası\"ndaki eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlama yapmak, özel eşya ödüllerinin kalan miktarının üst sınıra sıfırlanmasını sağlar. Özel kurallar şunlardır:\n(1) İlk 5 sıfırlama: Hiç \"Özel Eşyalar\" miktarı kalmadığında Koruyucular sıfırlamayı seçebilir ve \"Özel Eşyalar\" ile \"Sıradan Eşyalar\"ın kalan miktarını sınıra sıfırlayabilir; ayrıca takasa devam etmeyi de seçebilirler ve hiç \"Sıradan Eşyalar\" miktarı kalmadığında takasa devam etmek için sıfırlama gereklidir.\n(2) 6. sıfırlamadan itibaren: Sıfırlamalar yalnızca hiç \"Sıradan Eşyalar\" miktarı kalmadığında gerçekleşebilir ve \"Sıradan Eşyalar\"ın kalan miktarını sınıra sıfırlar, \"Özel Eşyalar\" sıfırlanmaz.\n3. 28 Nisan saat 09:00'dan (GMT+8) sonra, kalan kullanılmamış \"Teşhis Raporları\" her biri için \"Altın Gül*40\" oranında geri alınacaktır. Koruyucular, lütfen postanızı kontrol etmeyi unutmayın."
   },
   Activity_68406_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -4351,7 +4470,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Artık yalnızca \"Cadının Hazinesi\"ne katılabilirsin."
   },
   Activity_68410_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, sınırlı süreli \"Cadının Dükkânı\" oynanışı ve \"Başarı Ödülleri\" aracılığıyla etkinlik parası toplayabilir. Etkinlik parası, \"Cadının Hazinesi\"nde etkinliğe özel SR Kader Çarkı \"Cadının Geniş Kenarlı Şapkası\", Felsefe Taşı, Saf Çekirdek ve Lümen Çekirdeği gibi eşya ödülleriyle takas edilebilir.\n2. Etkinlik süresince \"Özel Sevk Kaydı: Yağmurlu Kasaba Gölgesi\" ücretsiz olarak açık olacak ve etkinlik başarımlarını tamamlamak size etkinliğe özel avatar \"Gümüş Anahtar Adına: Nergis\"i de kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 24 Şubat 9:00’dan 10 Mart 9:00’a kadar (GMT+8) tüm etkinlik içeriklerine katılım mümkündür.\n2. 10 Mart 9:00’dan 17 Mart 9:00’a kadar (GMT+8) yalnızca \"Cadının Hazinesi\" ve \"Başarı Ödülleri\" erişilebilir; diğer içerikler sona ermiş olacak ve kullanılamayacaktır.\n\n<Title:Cadının Dükkânı>\n1. \"Cadının Dükkânı\" 5 seviyeden oluşur; her 2 günde bir 1 seviye kendiliğinden açılır.\n2. Her meydan okuma 120 Menophin tüketir ve başarılı meydan okumalar etkinlik parası kazandırır.\n3. Seviye temizlendikten sonra o seviyenin \"Yeniden Ziyaret\" işlevi açılır. Not: \"Yeniden Ziyaret\" işlevini kullanmak Yakınlık kazandırmaz.\n4. Seviyeleri daha kolay geçmek için Mezun yardımı kullanabilirsiniz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyananlara veya Kader Çarklarına sahip olan Muhafızlar (savaşa sokulmaları gerekmez), \"Cadının Dükkânı\" görev ödüllerinde (Yeniden Ziyaret dâhil) \"Solgun Canavar Kafatası\", \"Gölge Canavar Kafatası\" ve \"Kızıl Canavar Kafatası\" için ek düşüş bonusları kazanır. Özel bonuslar şöyledir:\nUyanan \"Nergis\": Aydınlanma 0/1/2/3 veya üzeri, bonus: %20/%30/%40/%50\nSSR Kader Çarkı \"En Kıymetli Koleksiyon\": Yığın Konumu 0/1/2/3 veya üzeri, bonus: %20/%30/%40/%50\nSR Kader Çarkı \"Cadının Geniş Kenarlı Şapkası\": Yığın Konumu 0/1/2/3 veya üzeri, bonus: %20/%30/%40/%50\n2. Farklı Uyananlar veya Kader Çarklarından gelen \"Etkinlik Bonusları\" kümülatif olarak hesaplanır.\n3. Özellikle, Delilik zorluğundaki meydan okumaların ilk kez tamamlama ödülleri \"Etkinlik Bonusları\"ndan etkilenmeyecektir.\n\n<Title:Cadının Hazinesi>\n1. Üç adet \"Cadının Hazinesi\" vardır ve açılış zamanları şöyledir:\n\"Tesellinin Keyfi\": 24 Şubat 9:00 ~ 17 Mart 9:00.\n\"Gösterişli Sırlar\": 26 Şubat 9:00 ~ 17 Mart 9:00.\n\"Kıymetli Emtia\": 28 Şubat 9:00 ~ 17 Mart 9:00.\n2. Her takas 750 \"Solgun Canavar Kafatası\"/\"Gölge Canavar Kafatası\"/\"Kızıl Canavar Kafatası\" tüketir ve hazineden rastgele beş eşya ödülü elde edilir.\n3. Her hazinenin eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ayrılır ve sıfırlama, belirtilen eşya ödüllerinin kalan miktarının sınırına kadar yeniden ayarlanmasına imkân tanır. Özel kurallar şunlardır:\n(1) İlk 2 sıfırlama için: \"Özel Eşyalar\"ın kalan miktarı tükendiğinde, Muhafızlar sıfırlamayı seçebilir; bu, \"Özel Eşyalar\"ın ve \"Sıradan Eşyalar\"ın kalan miktarını sınırına kadar geri yükler; ayrıca takasa devam etmeyi de seçebilirler. \"Sıradan Eşyalar\"ın da kalan miktarı tükendiğinde, takasa devam etmek için sıfırlama zorunludur.\n(2) 3. sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\"ın kalan miktarı tükendiğinde yapılabilir ve \"Sıradan Eşyalar\"ın kalan miktarını sınırına kadar geri yükler; \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title:Özel Sevk Kaydı>\n1. Etkinlik süresince \"Özel Sevk Kaydı: Yağmurlu Kasaba Gölgesi\" ücretsiz olarak açık olacaktır.\n2. Etkinlik sona erdikten sonra \"Özel Sevk Kaydı: Yağmurlu Kasaba Gölgesi\"nin soruşturma ilerlemesi korunur. Etkinlik sırasında açılmadıysa, etkinlik sonrasında \"Gerçeklik Sınırı\"*7 tüketerek yine de açılabilir.\n3. İster etkinlik sırasında ister sonrasında olsun, \"Özel Sevk Kaydı: Yağmurlu Kasaba Gölgesi\"ni temizlemek her zaman \"Çete: Sis’in Gerçek Sureti\" ödülünü verir."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, sınırlı süreli oynanış modları \"Cadı Dükkânı\" ve \"Başarım Ödülleri\" aracılığıyla etkinlik para birimi toplayabilirler. Etkinlik para birimi \"Cadı Hazinesi\"nde takas yapılarak etkinliğe özel SR Kader Çarkı \"Cadının Geniş Kenarlı Şapkası\", Felsefe Taşı, Saf Çekirdek ve Işıltılı Çekirdek gibi eşya ödüllerini elde etmek için kullanılabilir.\n2. Etkinlik boyunca \"Özel Sevk Kaydı: Renny Kasabası Gölgesi\" ücretsiz olarak açık olacak ve etkinlik başarımlarını tamamlamak size etkinliğe özel \"Gümüş Anahtarla: Nergis\" avatarını da kazandırabilir!\n\n<Title:Etkinlik Süresi>\n1. 24 Şubat saat 09.00'dan 10 Mart saat 09.00'a (GMT+8) kadar tüm etkinlik içeriklerine katılım sağlanabilir.\n2. 10 Mart saat 09.00'dan 17 Mart saat 09.00'a (GMT+8) kadar yalnızca \"Cadı Hazinesi\" ve \"Başarım Ödülleri\" erişilebilir kalır; diğer içerikler sona ermiştir ve erişilemez.\n\n<Title:Cadı Dükkânı>\n1. \"Cadı Dükkânı\" 5 bölümden oluşur ve her 2 günde bir 1 bölüm otomatik olarak açılır.\n2. Her meydan okuma 120 Menofin harcar ve başarılı meydan okumalar etkinlik para birimi kazandırır.\n3. Bir bölüm temizlendikten sonra o bölüm için \"Tekrar Ziyaret\" işlevi açılır. Not: \"Tekrar Ziyaret\" işlevini kullanmak Afinite kazandırmaz.\n4. Bölümleri daha kolay temizlemek için Mezunlar desteğini kullanabilirsiniz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyandırıcı veya Kader Çarklarına (konuşlandırılmış olmaları gerekmez) sahip olan Koruyucular, \"Cadı Dükkânı\" görev ödüllerindeki \"Soluk Canavar Kafatası\", \"Gölgeli Canavar Kafatası\" ve \"Kızıl Canavar Kafatası\" için ek düşürme bonusları (Tekrar Ziyaret dâhil) elde edebilirler. Belirli bonuslar şu şekildedir:\nUyandırıcı \"Nergis\": Aydınlanma 0/1/2/3 veya üzeri, bonus: %20/%30/%40/%50\nSSR Kader Çarkı \"Most Precious Collection\": İstif Kademesi 0/1/2/3 veya üzeri, bonus: %20/%30/%40/%50\nSR Kader Çarkı \"Cadının Geniş Kenarlı Şapkası\": İstif Kademesi 0/1/2/3 veya üzeri, bonus: %20/%30/%40/%50\n2. Farklı Uyandırıcı veya Kader Çarklarından gelen \"Etkinlik Bonusları\" kümülatif olarak hesaplanır.\n3. Özellikle, Delilik Zorluğundaki meydan okumaların ilk temizleme ödülleri \"Etkinlik Bonusları\"ndan etkilenmez.\n\n<Title:Cadı Hazinesi>\n1. Aşağıdaki saatlerde açılan üç \"Cadı Hazinesi\" bulunmaktadır:\n\"Solace's Delight\": 24 Şubat 09.00 ~ 17 Mart 09.00.\n\"Grandiose Secrets\": 26 Şubat 09.00 ~ 17 Mart 09.00.\n\"Treasured Wares\": 28 Şubat 09.00 ~ 17 Mart 09.00.\n2. Her takas 750 \"Soluk Canavar Kafatası\"/\"Gölgeli Canavar Kafatası\"/\"Kızıl Canavar Kafatası\" tüketir ve hazineden rastgele beş eşya ödülü kazandırır.\n3. Her hazinenin eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır; sıfırlama işlemi belirtilen eşya ödüllerinin kalan miktarının sınırına dönmesini sağlar. Belirli kurallar şunlardır:\n(1) İlk 2 sıfırlama için: \"Özel Eşyalar\" tükendikten sonra Koruyucular sıfırlamayı seçebilir; bu işlem \"Özel Eşyalar\" ve \"Sıradan Eşyalar\"ın kalan miktarını sınırına geri döndürür. Ayrıca takasa devam etmeyi de seçebilirler. \"Sıradan Eşyalar\" da tükendiğinde, takasa devam etmek için sıfırlama yapılması gerekir.\n(2) 3. sıfırlamadan itibaren: Sıfırlama yalnızca \"Sıradan Eşyalar\" tükendiğinde yapılabilir ve \"Sıradan Eşyalar\"ın kalan miktarını sınırına sıfırlar; \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title:Özel Sevk Kaydı>\n1. Etkinlik boyunca \"Özel Sevk Kaydı: Renny Kasabası Gölgesi\" ücretsiz olarak açık olacaktır.\n2. Etkinlik sona erdikten sonra \"Özel Sevk Kaydı: Renny Kasabası Gölgesi\" için operasyon ilerlemesi korunur. Etkinlik sırasında açılmamışsa, etkinlik sonrasında 7* \"Gerçeklik Başlangıç Noktası\" harcanarak kilidi yine de açılabilir.\n3. Etkinlik süresince olsun ya da olmasın, \"Özel Sevk Kaydı: Renny Kasabası Gölgesi\"ni temizlemek her zaman \"Müfreze: Sisin Gerçek Sureti\" kazandıracaktır."
   },
   Activity_68410_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -4381,10 +4500,10 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Özeti>\n\"Ozza Kedi Yasası\" adlı oynanış etkinliği sınırlı bir süre için Alınabilir! Etkinlik süresince, Koruyucular “Kaotik Kedi Dansı”nda kampüs kedilerini pataklayarak yüklü miktarda Gümüş ve Gül Senet Kuponu kazanabilir!\n\n<Title:Etkinlik Süresi>\n24 Ocak, 9:00 - 5 Şubat, 9:00 (GMT+8). Etkinlik süresince, her gün açılan “Kaotik Kedi Dansı” bölümlerine katılabilirsiniz. Tamamlanan bölümler yeniden oynanamaz.\n\n<Title:Kaotik Kedi Dansı>\n1. “Kaotik Kedi Dansı” 12 bölümden oluşur ve her gün farklı bölümler açılır. Tamamlanan bölümler yeniden oynanamaz.\n2. Her meydan okuma Menofin tüketmez ve bir bölümü tamamladığınızda Saf Çekirdekler, Gümüş ve Gül Senet Kuponları alırsınız.\n3. Bu bölümlerde Mezun yardımı kullanılamaz.\n4. Günün bölümlerinde her Uyanan yalnızca bir kez katılabilir.\n5. Her günün bölümleri, meydan okumalar için belirli diyarlar gerektirir:\n24 Ocak: Kaos Diyarı\n25 Ocak: Aequor Diyarı\n26 Ocak: Caro Diyarı\n27 Ocak: Ultra Diyar\n28 Ocak: Kısıtlama Yok\n29 Ocak: Kısıtlama Yok\n30 Ocak: Kaos Diyarı ve Aequor Diyarı\n31 Ocak: Caro Diyarı ve Ultra Diyar\n1 Şubat: Kaos Diyarı ve Caro Diyarı\n2 Şubat: Aequor Diyarı ve Ultra Diyar\n3 Şubat: Kaos Diyarı ve Ultra Diyar\n4 Şubat: Caro Diyarı ve Aequor Diyarı"
   },
   Activity_70438_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+    Text = "Sınırlı Süreli Özel Etkinlik!"
   },
   Activity_71095_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_71095_ActivityTips = {
     Text = "<Title:Katılım Koşulları>\n\" Soruşturma Operasyonu\" 2-9'u (Normal) tamamlayarak katılın.\n<Title:Soruşturma Olayı>\nEtkinlik süresince, \"Hikâyelerin Büyüsü\"nden her gün yeni bir soruşturma olayı başlatılacaktır. Koruyucular, envanter tüketmeden kilidini açıp soruşturma yürütebilir. Soruşturma olayını tamamladıktan sonra Saf Çekirdek, Soruşturma Rozeti ve Koruyucu Deneyimi gibi ödüller elde edilebilir.\nEtkinlik sona erdikten sonra, \"Hikâyelerin Büyüsü\"nün soruşturma ilerlemesi korunacaktır. Koruyucular, Özel Görev Kayıtları'nda D-Mücevher harcayarak tamamlanmamış soruşturmaların kilidini açabilir. Etkinlik süresince tamamlanmamış soruşturma olaylarını tamamlamak, etkinlik sırasında verilenlerle tutarlı ödüller kazandıracaktır.<Title:Sınırlı Süreli Ödüller>\nEtkinlik süresince sınırlı süreli ödüller alınabilir olacaktır. Koruyucular, \"Hikâyelerin Büyüsü\"nü (Normal mod) temizleyip soruşturma olaylarını tamamladıktan sonra Saf Çekirdek, Felsefe Taşı ve Gümüş elde edebilir! Sınırlı süreli ödüller yalnızca etkinlik süresince alınabilir, etkinlik sona erdikten sonra tamamlanamaz veya talep edilemez."
@@ -4453,7 +4572,7 @@ local Text_Activity = readonly({
     Text = "Hikâyelerin Büyüsü·Tekrar"
   },
   Activity_71102_ActivityPlot = {
-    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca “eğlenin” diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, “eğlenmek” gerek, tamam mı."
+    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca \"eğlenin\" diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, \"eğlenmek\" gerek, tamam mı."
   },
   Activity_71102_ActivityStageEndContent = {
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Büyü Yazıtı Dükkanı\" kullanılabilir."
@@ -4501,19 +4620,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n\"Derinlerin Hanımefendisi\" etkinliği süresince Koruyucular, Murphy'yi içeren sistem tarafından önceden ayarlanmış takımı kullanarak belirlenmiş aşamaları sınırsız sayıda deneyimleyebilir.\nEtkinlik aşamalarında Takım Dizilişindeki Uyandırıcılar değiştirilemez.\n<Title:Etkinlik Ödülleri>\nBir aşama görevini ilk kez tamamladıktan sonra, etkinlik arayüzünden deneme ödülü talep edilebilir."
   },
   Activity_71747_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
-  },
-  Activity_71956_ActivityName = {
-    Text = "Terfi Anma Hediyesi X"
-  },
-  Activity_71956_ActivityPlot = {
-    Text = "Yol uzun uzadıya uzanıyor, Çözünme'nin karanlığına bürünmüş.\nGümüş Anahtar'ın ışığı hepimize yol gösterecek."
-  },
-  Activity_71957_ActivityName = {
-    Text = "Terfi Anma Hediyesi IX"
-  },
-  Activity_71957_ActivityPlot = {
-    Text = "Yol uzun uzadıya uzanıyor, Çözünme'nin karanlığına bürünmüş.\nGümüş Anahtar'ın ışığı hepimize yol gösterecek."
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_71982_ActivityName = {
     Text = "Ruh Rezonansı Hediyesi"
@@ -4528,19 +4635,19 @@ local Text_Activity = readonly({
     Text = "Sessiz odada bir tıklama sesi yankılanıyor. İncelemek için ileri adım attığında, açık pencere \"Davetsiz Misafir\"in çoktan gittiğini ortaya koyuyor.\nSıcak güneş ışığı masadaki fazladan bir hediye kutusunun üzerine düşüyor, zarif el yazısı gümüş bir ışıltıyla parlıyor — Kader Seni Sonsuza Dek Kutsasın."
   },
   Activity_72101_ActivityName = {
-    Text = "Faz Tersine Çevirme"
+    Text = "Faz Terslenmesi"
   },
   Activity_72101_ActivityPlot = {
     Text = "Herkesin Kozmik Kartlar oynamasını istiyorum!\nBaşka bir zaman çizgisinden gelen bir ziyaretçi, yanlışlıkla Traphase uzamına adım attı ve burayı, eskiden olduğundan büsbütün farklı bir şeye dönüştürdü.\nBu uzamı bir kez daha geri çevirmek için, farklı zaman çizgilerinden gelen Koruyucular, aralarındaki en güçlünün kim olduğunu saptamalı ve bu ziyaretçiye meydan okumalı."
   },
   Activity_72101_ActivityTips = {
-    Text = "<Title:Etkinlik Genel Bakış>\n1. Etkinlik süresince Koruyucular, “Traphase”e katılarak “Başarı Ödülleri”ndeki başarıları tamamlayabilir ve “Sihirli Palamutlar” elde edebilir.\n2. “Sihirli Palamutlar”, “Ters Dönüş Şöleni”nde etkinliğe özel avatar “Ters Dönüş: Evrensel Kart”, 10 etkinliğe özel İfade ve “Paramparça Kalıntı Nüsha”, “Yıldızsal Kalıntı Nüsha” vb. dâhil olmak üzere zengin ödüllerle takas edilebilir.\n3. Etkinlik süresince “Çoklu-Bağ: Ters Dönüş” ücretsiz olarak açık olacaktır!\n4. Etkinlik süresince, “Çoklu-Bağ: Ters Dönüş: Başka Bir Dünyadan Ziyaretçiler”i tamamlamış olan Koruyucular için, “Traphase”in savaş arka planı geçici olarak “Ters Dönüş: Şuur Uzamı” ile değiştirilecektir.\n\n<Title:Başarı Ödülleri>\n1. “Başarı Ödülleri”; “Uyanan” zafer başarılarını, “Kader Çarkı” zafer başarılarını, “Çete” zafer başarılarını ve kart oynama başarılarını içerir; Koruyucular başarıları tamamlayarak “Sihirli Palamutlar” alabilir.\n2. “Traphase”te, farklı mesleklerden Uyananlar kullanın; her 25 kart oynadığınızda 30 “Sihirli Palamut” kazanırsınız. Her mesleğin “kart oynama” başarısı en fazla 80 kez tamamlanabilir.\n3. “Uyanan” başarıları: Her “Uyanan”, “Traphase”te 1/3/6/10 zafer elde ettiğinde 10 “Sihirli Palamut” kazanabilir.\n4. “Kader Çarkı” başarıları: Her “Kader Çarkı”, “Traphase”te 1/3/6 zafer elde ettiğinde 10 “Sihirli Palamut” kazanabilir.\n5. “Çete” başarıları: Her “Çete”, “Traphase”te 1/3/6 zafer elde ettiğinde 10 “Sihirli Palamut” kazanabilir.\n6. Çekirdek temalar tarafından geçici olarak kilidi açılan “Uyananlar”, “Kader Çarkları” ve “Çeteler” etkinlik süresince zafer ve kart oynama sayımlarını normal şekilde biriktirir; ancak ilgili ödüller yalnızca karşılık gelen “Uyanan”, “Kader Çarkı”, “Çete” elde edildikten sonra talep edilebilir.\n\n<Title:Ters Dönüş Şöleni>\n1. Koruyucular “Sihirli Palamut” biriktirerek karşılık gelen ödülleri alabilir; 2.500 “Sihirli Palamut” biriktirmek tüm çekirdek ödülleri, 5.000 “Sihirli Palamut” biriktirmek ise tüm ödülleri almanızı sağlar!\n2. “Ters Dönüş: Başka Bir Dünyadan Ziyaretçiler” tamamlandıktan sonra, 100–900 “Sihirli Palamut” biriktirme ödülleri açılır; “Ters Dönüş: Sonsuzluğun Tersine Dönüş Anı” tamamlandıktan sonra ise 1.000–5.000 “Sihirli Palamut” biriktirme ödülleri açılır.\n\n<Title:Çoklu-Bağ>\n1. Etkinlik süresince “Çoklu-Bağ: Ters Dönüş” ücretsiz olarak açık olacaktır.\n2. Etkinlik süresince “Ters Dönüş: Mutlak İrade”nin kilidini açmak için 1.000 “Sihirli Palamut” biriktirilmesi gerekir.\n3. Etkinlik sonrasında, “Çoklu-Bağ: Ters Dönüş”ün Soruşturma ilerlemesi Sakla nacaktır. “Çoklu-Bağ: Ters Dönüş” etkinlik sırasında kilidi açılmamışsa, etkinlik sonrasında da 3 adet “Gerçeklik Sınırı” harcayarak kilidi açılabilir.\n4. Etkinlik sırasında olsun ya da olmasın, “Çoklu-Bağ: Ters Dönüş”ü tamamlamak “Çete: Mevlevihane Kapısı” kazandırır.\n\n<Title:Etkinlik Süresi>\nBu etkinlik yalnızca 18 Mart 9:00’dan 1 Nisan 9:00’a kadar (GMT+8) açık olacaktır. 1 Nisan 9:00’dan (GMT+8) sonra etkinlik sona erecektir. Lütfen etkinlik bitmeden önce “Ters Dönüş Şöleni”ndeki ödüllerinizi almayı unutmayın!"
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, \"Traphase\"e katılarak \"Başarım Ödülleri\"ndeki başarımları tamamlayabilir ve \"Sihirli Palamut\" elde edebilirler.\n2. \"Sihirli Palamut\", \"Dönüş Şöleni\"nde etkinliğe özel \"Ters Dönüş: Evrensel Kart\" avatarı, etkinliğe özel 10 ifade ve \"Parçalanmış Kalıntı\", \"Yıldız Kalıntısı\" vb. dahil olmak üzere zengin ödüllerle takas edilebilir.\n3. Etkinlik boyunca \"Çoklu Bağlantı: Ters Dönüş\" ücretsiz olarak açık olacaktır!\n4. Etkinlik boyunca \"Çoklu Bağlantı: Ters Dönüş: Başka Bir Dünyadan Gelen Ziyaretçiler\"i tamamlamış olan Koruyucuların \"Traphase\" savaş arka planı geçici olarak \"Ters Dönüş: Bilinç Alanı\" ile değiştirilecektir.\n\n<Title:Başarım Ödülleri>\n1. \"Başarım Ödülleri\"; \"Uyandırıcı\" zafer başarımlarını, \"Kader Çarkı\" zafer başarımlarını, \"Müfreze\" zafer başarımlarını ve kart oynama başarımlarını içerir; Koruyucular, başarımları tamamlayarak \"Sihirli Palamut\" elde edebilirler.\n2. \"Traphase\"te farklı uzmanlıklardan Uyandırıcılar kullanın; oynanan her 25 kart, 30 \"Sihirli Palamut\" kazandıracaktır. Her uzmanlığın \"kart oyna\" başarımı 80 defaya kadar tamamlanabilir.\n3. \"Uyandırıcı\" başarımları: Her \"Uyandırıcı\", \"Traphase\"te 1/3/6/10 zafer tamamlandığında 10 \"Sihirli Palamut\" kazandırabilir.\n4. \"Kader Çarkı\" başarımları: Her \"Kader Çarkı\", \"Traphase\"te 1/3/6 zafer tamamlandığında 10 \"Sihirli Palamut\" kazandırabilir.\n5. \"Müfreze\" başarımları: Her \"Müfreze\", \"Traphase\"te 1/3/6 zafer tamamlandığında 10 \"Sihirli Palamut\" kazandırabilir.\n6. Çekirdek temalar tarafından geçici olarak açılan \"Uyandırıcılar\", \"Kader Çarkları\" ve \"Müfrezeler\", etkinlik sırasında zaferleri ve kart oynanışlarını normal şekilde sayacaktır ancak ilgili ödüller yalnızca ilgili \"Uyandırıcı\", \"Kader Çarkı\" veya \"Müfreze\" elde edildikten sonra talep edilebilir.\n\n<Title:Dönüş Şöleni>\n1. Koruyucular, ilgili ödülleri almak için \"Sihirli Palamut\" biriktirir; 2.500 \"Sihirli Palamut\" biriktirmek tüm çekirdek ödülleri sağlar ve 5.000 \"Sihirli Palamut\" biriktirmek tüm ödülleri talep etmenizi sağlar!\n2. \"Ters Dönüş: Başka Bir Dünyadan Gelen Ziyaretçiler\" tamamlandıktan sonra 100-900 \"Sihirli Palamut\" biriktirme ödülleri açılır ve \"Ters Dönüş: Sonsuzluğun Tersine Dönüş Anı\" tamamlandıktan sonra 1.000-5.000 \"Sihirli Palamut\" biriktirme ödülleri açılır.\n\n<Title:Çoklu Bağlantı>\n1. Etkinlik boyunca \"Çoklu Bağlantı: Ters Dönüş\" ücretsiz olarak açık olacaktır.\n2. Etkinlik boyunca \"Ters Dönüş: Mutlak İrade\" kilidini açmak 1.000 \"Sihirli Palamut\" biriktirmeyi gerektirir.\n3. Etkinlikten sonra \"Çoklu Bağlantı: Ters Dönüş\" keşif ilerlemesi korunacaktır. \"Çoklu Bağlantı: Ters Dönüş\" etkinlik sırasında açılmadıysa, etkinlik sonrasında \"Gerçeklik Başlangıç Noktası\" *3 harcanarak yine de açılabilir.\n4. Etkinlik sırasında olup olmadığına bakılmaksızın \"Çoklu Bağlantı: Ters Dönüş\"ü tamamlamak \"Müfreze: Meyhane Kapısı\" kazandırır.\n\n<Title:Etkinlik Süresi>\nBu etkinlik yalnızca 18 Mart saat 09:00 ile 1 Nisan saat 09:00 (GMT+8) arasında açık olacaktır. 1 Nisan saat 09:00'dan (GMT+8) sonra etkinlik sona erecektir. Lütfen etkinlik sona ermeden önce \"Dönüş Şöleni\"ndeki ödülleri talep etmeyi unutmayın!"
   },
   Activity_72101_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+    Text = "Sınırlı Süreli Özel Etkinlik!"
   },
   Activity_72101_UnlockConditionExplanation = {
-    Text = "\"Soruşturma Operasyonu\" 3-2 · Normal tamamlandıktan sonra açılır"
+    Text = "Ana Hikâye 3-2: Normal'i Temizle"
   },
   Activity_73680_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -4575,7 +4682,9 @@ local Text_Activity = readonly({
   Activity_74213_ActivityPlot = {
     Text = "Yanılsama Hafıza mühürlenip arşivlendi, geçmişe kaydedilen bir yolculuk. Anımsama anlarında, saygılı Haracınızı sunmayı unutmayın."
   },
-  Activity_74340_ActivityName = {Text = "Sıram"},
+  Activity_74340_ActivityName = {
+    Text = "Sıra Bende!"
+  },
   Activity_74364_ActivityName = {
     Text = "Dedektif El Kitabı: Tekrar"
   },
@@ -4680,7 +4789,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_78507_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Akbaba\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alındıktan sonra \"Vulture\" <BlueQuality:Aydınlanma 3> aktive edebilir"
   },
   Activity_78508_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
@@ -4704,13 +4813,13 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_78513_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Arachne\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alma sonrasında \"Arachne\", <BlueQuality:Aydınlanma 3> özelliğini etkinleştirebilir"
   },
   Activity_78514_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_78514_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Pickman\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alma sonrasında \"Pickman\", <BlueQuality:Aydınlanma 3> özelliğini etkinleştirebilir"
   },
   Activity_78515_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -4722,7 +4831,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_78516_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Clementine\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alma sonrasında \"Clementine\", <BlueQuality:Aydınlanma 3> özelliğini etkinleştirebilir"
   },
   Activity_78517_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu II"
@@ -4770,7 +4879,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_78526_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Kathigu-Ra\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alma sonrasında \"Kathigu-Ra\", <BlueQuality:Aydınlanma 3> özelliğini etkinleştirebilir"
   },
   Activity_78531_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
@@ -4788,7 +4897,7 @@ local Text_Activity = readonly({
     Text = "Ruh Çekirdeği Hediye Kutusu I"
   },
   Activity_78533_ActivityPlot = {
-    Text = "Satın alımdan sonra, \"Castor\" <BlueQuality:Aydınlanma 3> etkinleştirebilir"
+    Text = "Satın alma sonrasında \"Castor\", <BlueQuality:Aydınlanma 3> özelliğini etkinleştirebilir"
   },
   Activity_78534_ActivityName = {
     Text = "Ruh Çekirdeği Hediye Kutusu I"
@@ -4826,24 +4935,6 @@ local Text_Activity = readonly({
   Activity_78722_ActivityTips = {
     Text = "<Title:Karanlık Gelgit Böcek Şarkısı: Sınırlı Ön Sipariş>\nBu sınırlı ön sipariş etkinliği 8 paket içerir. İlk paket ücretsiz olarak talep edilebilirken, 2. ile 8. paketlerin alınabilmesi için \"Karanlık Gelgit Böcek Şarkısı: Sınırlı Ön Sipariş\" satın alınması gerekmektedir.\n\"Karanlık Gelgit Böcek Şarkısı: Sınırlı Ön Sipariş\" satın alındıktan sonra 2. paket ödülünü hemen talep edebilirsiniz; sonraki paketler belirli bir süre bekledikten sonra talep edilmelidir.\n\"Karanlık Gelgit Böcek Şarkısı: Sınırlı Ön Sipariş\" satın alma süresi sınırlıdır ve son tarihten sonra artık mevcut olmayacaktır. Lütfen Koruyucu olarak 7 Nisan saat 9:00'dan önce satın almayı unutmayın."
   },
-  Activity_78751_ActivityName = {
-    Text = "Ruh Çekirdeği Hediye Kutusu I"
-  },
-  Activity_78751_ActivityPlot = {
-    Text = "Satın alma sonrasında \"Tulu: Tanrı Kral\", <BlueQuality:Aydınlanma 3> özelliğini etkinleştirebilir"
-  },
-  Activity_78752_ActivityName = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Activity_78752_ActivityTips = {
-    Text = "<Title:Etkinlik Kuralları>\n\"Köken: Egemenlik\" etkinliği süresince Koruyucular, Köken: Egemenlik'i içeren sistem tarafından önceden belirlenmiş ekipleri kullanarak belirlenen seviyeleri sınırsız sayıda deneyimleyebilir.\nEtkinlik seviyelerini deneyimlerken ekip kadrosundaki Uyandırıcılar üzerinde değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nSeviye meydan okumasını ilk kez tamamladıktan sonra etkinlik arayüzünde demo ödüllerini talep edebilirsiniz."
-  },
-  Activity_78753_ActivityName = {
-    Text = "Ruh Çekirdeği Hediye Kutusu II"
-  },
-  Activity_78753_ActivityPlot = {
-    Text = "Satın alındıktan sonra \"Tulu: Tanrı Kral\" aktive edebilir\n<BlueQuality:Ruhsal Dalgalanma +4, Aşırı Yüceltme Kilidi Açılır>"
-  },
   Activity_78776_ActivityName = {
     Text = "Lemurya Deipara'sı"
   },
@@ -4863,7 +4954,7 @@ local Text_Activity = readonly({
     Text = "Satın alındıktan sonra \"Murphy: Sahte Doğumlu\" aktive edebilir\n<BlueQuality:Ruh Dalgalanması +4, Aşırı Yüceltme Kilidi Açılır>"
   },
   Activity_78790_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_78791_ActivityName = {
     Text = "Karlar Eridiğinde: Tekrar"
@@ -4938,7 +5029,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Koruyucular \"Temizlik İlerlemesi\"ne katılabilir ve \"Temizlik Araçları\" kazanabilir.\n2. Belirli miktarda \"Temizlik Araçları\" biriktirdikten sonra, \"Toz Temizleme Ödeneği\" bölümünden etkinliğe özel avatar \"Temizlik Ustası\", Gümüş, Saf Çekirdek ve Bilgelik Taşı Parçaları gibi zengin ödüller talep edebilirsiniz.\n\n<Title:Temizlik İlerlemesi>\n1. \"Temizlik İlerlemesi\" birden fazla farklı türde temizlik görevi içerir ve Koruyucular temizlik görevlerini tamamlayarak \"Temizlik Araçları\" kazanabilir. Her gün tüm temizlik görev türlerini tamamlamak için ekstra bir ödül de bulunmaktadır!\n2. Etkinlik süresince, her temizlik görevinin ilk başarılı tamamlanmasında gizli hikaye dizileri oynatılacaktır.\n3. \"Temizlik İlerlemesi\" etkinlik süresince her gün saat 9:00'da (GMT+8) sıfırlanacaktır.\n\n<Title:Toz Temizleme Ödeneği>\n1. Koruyucular \"Temizlik Araçları\" biriktirerek ilgili ödülleri talep edebilir. Her 1000 \"Temizlik Araçları\" biriktirildiğinde önemli envanter ödülleri talep edilebilir ve 10000 \"Temizlik Araçları\" biriktirmek, Temizlik Yolculuğu'na özel \"Temizlik Ustası\" avatarını kazandırır.\n\n<Title:Karen'ın Minnettarlığı>\nEtkinlik süresince, \"Karen'ın Minnettarlığı\" bölümünde giriş yaparak Karen'ın Koruyucular için hazırladığı hediyeleri alabilirsiniz!\n\n<Title:Etkinlik Süresi>\nBu etkinlik yalnızca 28 Nisan saat 9:00'dan 12 Mayıs saat 9:00'a kadar (GMT+8) açıktır. 12 Mayıs saat 9:00'dan (GMT+8) sonra etkinlik sona erecektir. Tüm Koruyucuların \"Toz Temizleme Ödeneği\" bölümündeki ödülleri talep etmeyi unutmaması rica olunur!"
   },
   Activity_81019_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+    Text = "Sınırlı Süreli Özel Etkinlik!"
   },
   Activity_81178_ActivityName = {
     Text = "Fırtınanın Altında Salınış"
@@ -4971,7 +5062,7 @@ local Text_Activity = readonly({
     Text = "<Title:Kasvetli Gelgit>\n\"Kasvetli Gelgit\" 7 aşamadan oluşur; ilk 3'ü etkinliğin ilk gününde açılır ve sonrasında her 3 günde 1 aşama daha kilit açar. Her aşama, kendine özgü cömert ödüller sunar!\nHer \"Kasvetli Gelgit\" türü, sayısız küme içerir. Herhangi bir Muhafız bir küme türüne başarıyla meydan okuduğunda, o türün küme sayısı 1 azalır. Bir türün tüm kümeleri yok edildiğinde, ilgili aşama kalıcı olarak kapanır.\nHer Muhafız, etkinlik süresince \"Kasvetli Gelgit\" kümelerini günde en fazla 20 kez püskürtebilir; sıfırlama etkinlik süresince her gün saat 9:00'da (GMT+8) gerçekleşir.\nHer aşama, güçlü güçlendirmeler sunan farklı Kalıntılar sağlar.\nTüm aşamalar için yardım seçilmelidir. Etkinlik boyunca, karşılıklı takipte olduğunuz Muhafızlar yalnızca bir kez yardım sağlayabilir.\nMuhafızların bu etkinliğe katılabilmesi için Soruşturma Operasyonu 2-9'u tamamlamış olmaları gerekir.\n\n<Title:Seviye Telafisi>\n\"Kutsal Diyarı Gözetleyen Gölge: Kasvetli Gelgit\", tüm Muhafızların istilaya birlikte direnmesine yardımcı olmak için bir seviye telafi sistemi içerir!\nTelafi kuralları şöyledir:\nSoruşturma ekibindeki seviyesi 60'ın altında olan herhangi bir Uyanan, bu meydan okuma süresince seviye 60'a telafi edilecektir.\nSoruşturma ekibindeki beceri seviyesi 5'in altında olan herhangi bir Uyanan, bu meydan okuma süresince beceri seviyesi 5'e telafi edilecektir.\nSoruşturma ekibindeki \"Delilik Alametleri\" seviyesi 6'nın altında olan herhangi bir Uyanan, bu meydan okuma süresince seviye 6'ya telafi edilecektir.\nSoruşturma ekibindeki \"Ruh Dövme Yeteneği\" seviyesi 5'in altında olan herhangi bir Uyanan, bu meydan okuma süresince seviye 5'e telafi edilecektir.\nMuhafızın seviyesi 60'ın altındaysa, bu meydan okuma süresince seviye 60'a telafi edilecektir.\n\n<Title:Süreli Görevler>\nEtkinlik süresince, Kasvetli Gelgit'i 30 kez püskürtmek süreli görevleri tamamlayacak ve size \"Sade Kostüm Kuponu (1. Aşama)\" *1 kazandıracaktır!\n26 Mayıs 9:00 - 9 Haziran 9:00 (GMT+8) tarihleri arasında, \"Sade Kostüm Kuponu (1. Aşama)\"yı \"Mağaza: Kostüm Siparişi\"nde kullanarak sade kostümlerle takas edebilirsiniz.\n\"Sade Kostüm Kuponu (1. Aşama)\"nı elde etmenin yolları hakkında daha fazla bilgiyi topluluk kanalları ve duyurular aracılığıyla öğrenin."
   },
   Activity_81771_BannerText = {
-    Text = "Süreli Etkinlik Şimdi Alınabilir!"
+    Text = "Sınırlı Süreli Özel Etkinlik!"
   },
   Activity_83305_ActivityName = {
     Text = "Çözünmüş Uçurum"
@@ -5079,13 +5170,13 @@ local Text_Activity = readonly({
     Text = "Özyinelemeli Arşivler"
   },
   Activity_84175_ActivityTips = {
-    Text = "Etkinlik Kuralları:\n1. Belirlenen görevleri tamamladıktan sonra Özyinelemeli Arşivler'den ödüllerinizi alın.\n2. Görevler gruplar halindedir ve etkinlik başladıktan sonra her gün bir grup açılır.\n3. Hac Arşivleri'ni açmak, görev tamamlama için ek ödüller sağlar.\n4. Not: Etkinleştirilen Hac Arşivleri yalnızca bu Arşiv etkinliğinde geçerlidir."
+    Text = "Etkinlik Kuralları:\n1. Belirlenen görevleri tamamlayarak Özyinelemeli Arşivler üzerinden ödülleri al.\n2. Görevler gruplandırılmıştır; etkinlik başladıktan sonra her gün bir grup açılır.\n3. Hac Arşivleri kilidini açmak, görev tamamlama karşılığında ek ödüller kazandırır.\n4. Not: Etkinleştirilen Hac Arşivleri yalnızca bu Arşivler etkinliğinde geçerlidir."
   },
   Activity_84176_ActivityName = {
     Text = "Ouroboros Kodeksi"
   },
   Activity_84176_ActivityTips = {
-    Text = "Etkinlik Kuralları:\n1. Belirlenen görevleri tamamladıktan sonra Ouroboros Kodeksi'nden ödüllerinizi alın.\n2. Görevler gruplar halindedir ve etkinlik başladıktan sonra her gün bir grup açılır.\n3. Premium Arşivler'i açmak, görev tamamlama için ek ödüller sağlar.\n4. Not: Etkinleştirilen Premium Arşivler yalnızca bu Arşiv etkinliğinde geçerlidir."
+    Text = "Etkinlik Kuralları:\n1. Belirlenen görevleri tamamlayarak Ouroboros Kodeksi üzerinden ödülleri al.\n2. Görevler gruplandırılmıştır; etkinlik başladıktan sonra her gün bir grup açılır.\n3. Premium Arşivler kilidini açmak, görev tamamlama karşılığında ek ödüller kazandırır.\n4. Not: Etkinleştirilen Premium Arşivler yalnızca bu Arşivler etkinliğinde geçerlidir."
   },
   Activity_89008_ActivityName = {
     Text = "Boyutlar Arası Rehberlik"
@@ -5109,10 +5200,10 @@ local Text_Activity = readonly({
     Text = "<Title:Genel Bakış>\nDünya çöküyor. Böyle bir dünyada umutsuzluk normaldir, acı normaldir. Buna alışmalıyım. Ama... kalbimde hâlâ fışkırmayı bekleyen uyuyan bir sıcaklık var.\n\n<Title:Etkinlik Kuralları>\nEtkinlik süresince, Koruyucular her gün giriş yaptıktan sonra \"Umut Yeniden Çiçek Açsın\" bölümünden sınırlı SSR Kader Çarkı \"Küller Arasından Yeniden Doğuş\" alabilir, toplamda 16 talep hakkı vardır.\nÖdüller, Koruyucuların kümülatif girişlerine göre sırayla açılacaktır. Günlük giriş ödülleri sabah 9'da (GMT+8) yenilenecektir."
   },
   Activity_89576_BannerText = {
-    Text = "Ücretsiz Sınırlı SSR YK"
+    Text = "Ücretsiz Sınırlı SSR Kader Çarkı"
   },
   Activity_89729_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_89730_ActivityName = {
     Text = "Yansımanın Tutsağı"
@@ -5157,16 +5248,7 @@ local Text_Activity = readonly({
     Text = "<Title:Birleşik Kaderler>\nBu Süreli Kayıtlar, 8 hediye paketi içerir. İlk hediye paketi doğrudan ücretsiz olarak alınabilirken, 2–8. hediye paketlerinin alınabilmesi için önce \"Birleşik Kaderler\"in satın alınması gerekir.\n\"Birleşik Kaderler\" satın alındıktan sonra, 2. hediye paketinin ödülleri hemen alınabilir; sonraki hediye paketlerinin alınabilmesi için belirli bir süre beklenmesi gerekir.\n20 Nisan saat 9:00'dan önce \"Birleşik Kaderler\"i satın almak, ayrıca şu ek ödülleri de kazandırır: özel avatar \"Moirae Weaver\" ve \"Biçimsiz Olanın Davetiyesi\" ×10! 20 Nisan saat 9:00'dan sonra yapılan satın alımlar, artık bu süreli özel ödülleri sağlamaz.\nSatın alma işleminin ardından, bu Süreli Kayıtlar'ın süresi kalıcı hale gelir ve tüm hediye paketleri alındıktan sonraki gün etkinlik kapanır.\n\"Birleşik Kaderler\" 18 Mayıs saat 9:00'a kadar satın alınabilir olacaktır."
   },
   Activity_90861_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
-  },
-  Activity_90862_ActivityName = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  Activity_90862_ActivityTips = {
-    Text = "<Title: Geçici Metin>\n· Bu süreli ön sipariş etkinliği 8 paket içerir; ilki ücretsiz olarak talep edilebilir, 2-8 arası paketler ise talep edilebilmesi için \"Geçici Metin\" satın alınmasını gerektirir.\n· \"Geçici Metin\" satın alındıktan sonra ikinci paket ödülü hemen talep edilebilir; sonraki paketler talep edilmeden önce belirli bir süre beklenmesini gerektirir.\n· \"Geçici Metin\" satın alımı süre sınırlıdır ve son tarihten sonra satın alınamaz. Koruyucular 7 Nisan saat 9:00'a kadar satın almayı değerlendirmelidir."
-  },
-  Activity_90862_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_90863_ActivityName = {
     Text = "Sayısız Dilek Sanatı"
@@ -5175,7 +5257,7 @@ local Text_Activity = readonly({
     Text = "<Title:Sayısız Dilek Sanatı>\nBu Arşivler etkinliği 8 hediye paketi içerir; ilk hediye paketi ücretsiz olarak talep edilebilir.\n\"Sayısız Dilek Sanatı\"nı satın aldıktan sonra, 2. hediye paketini hemen talep edebilir ve belirli bekleme sürelerinin ardından 3-8. paketleri açabilirsiniz.\n24 Ağustos saat 09:00'dan önce satın alarak özel avatar \"Hareket Halinde Hile\" ve \"Biçimsiz Olan'ın Daveti\" ×10'u ek olarak alın!\nBu süreden sonra yapılan satın alımlar bu sınırlı süreli özel ödülleri içermeyecektir. \"Sayısız Dilek Sanatı\" sınırlı süreli olarak mevcuttur; lütfen 21 Eylül saat 09:00'dan önce satın alımınızı tamamlayın. Satın alımın ardından, Arşivler etkinliğinin bitiş süresi 28 Eylül saat 09:00'a uzatılacak ve tüm Koruyuculara ödüllerini talep etmek için yeterli zaman tanınacaktır!"
   },
   Activity_90863_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_90864_ActivityName = {
     Text = "Kemik Ağıtı: Süreli Kayıtlar"
@@ -5190,7 +5272,7 @@ local Text_Activity = readonly({
     Text = "<Title:Uçurum Kıpırtısı: Süreli Kayıtlar>\nBu Süreli Kayıt, 8 hediye paketi içerir. İlk paket ücretsizdir.\n2’den 8’e kadar olan paketlerin alınabilmesi için “Uçurum Kıpırtısı: Süreli Kayıtlar”ın satın alınması gerekir.\nSatın alındıktan sonra 2. paketi hemen alabilirsiniz. Kalan paketler belirli bekleme sürelerinin ardından alınabilir.\nÖzel bir bonus olarak, 17 Kasım saat 09:00’dan önce satın alarak “Derin Denizin Ağıdı” avatarını ve 10 adet “Biçimsiz Olanın Davetiyesi” elde edebilirsiniz. Bu teklif sınırlıdır ve son tarihten sonra geçerli olmayacaktır.\nLütfen dikkat: “Uçurum Kıpırtısı: Süreli Kayıtlar”ın kendisi de yalnızca sınırlı bir süre için Alınabilir ve 15 Aralık saat 09:00’dan sonra artık satın alınamaz."
   },
   Activity_91026_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_91027_ActivityName = {
     Text = "Büyük Fetih"
@@ -5241,7 +5323,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n\"Denizin Havarisi\" etkinliği süresince Koruyucular, Miryam'ı içeren sistem tarafından belirlenen takımları kullanarak belirlenmiş bölümleri sınırsız deneyimleyebilir.\nEtkinlik bölümlerini deneyimlerken takım kadrosundaki Uyandırıcılarda değişiklik yapılamaz.\n<Title:Etkinlik Ödülleri>\nBölüm görevini ilk kez başarıyla tamamladıktan sonra oyuncular, etkinlik arayüzünden deneme ödüllerini talep edebilir."
   },
   Activity_94858_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_94859_ActivityName = {
     Text = "Yaz Arşivleri"
@@ -5250,7 +5332,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik Kuralları:\n1. \"Yaz Arşivleri\"nde ödülleri talep etmek için görevleri tamamlayın.\n2. \"Premium Arşivler\" açıldıktan sonra görevler tamamlandığında ek ödüller talep edilebilir.\n3. Bu \"Premium Arşivler\" satın alımı süre sınırlıdır; son tarihten sonra satın alınamaz. Koruyucular 6 Ekim saat 09:00'dan önce satın almayı değerlendirmelidir.\n4. Lütfen dikkat: Bu etkinlik süresince açılan \"Premium Arşivler\" yalnızca bu etkinlik süresince geçerlidir. Koruyucular akıllıca ve mantıklı harcama yapmalıdır."
   },
   Activity_94859_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_94860_ActivityName = {
     Text = "Kara Güneş Altında Sonsuz Yaz"
@@ -5265,7 +5347,7 @@ local Text_Activity = readonly({
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_95190_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_95191_ActivityName = {
     Text = "Yere İnen Bin Güneş"
@@ -5277,7 +5359,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi, şu anda yalnızca \"Gizli Kale\"ye katılabilirsiniz"
   },
   Activity_95191_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, süreli oynanışlar olan \"Kül Avı\", \"Huzurlu Şölen\" ve \"Başarı Ödülleri\" aracılığıyla etkinlik parası Zenginlik \"Mührü\", Ölümün\"Mührü\"ve Savaş \"Mührü\" toplayabilir. Bu paralar, etkinliğe özel SR Kader Çarkı \"Yaklaşan Güneş\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlasını içeren \"Gizli Bir Sığınak\"taki eşyaları satın almak için kullanılabilir.\n2. Etkinlik süresince \"Ölümsüz Gündönümü\" ücretsiz olarak erişime açılacak ve etkinlik başarımlarını tamamlamak, etkinliğe özel avatar \"Gümüş Anahtar Adına: Kathigu-Ra\"yı da kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 18 Ağustos 9:00 - 1 Eylül 9:00 (GMT+8), tüm etkinlik oynanışları erişime açık.\n2. 1 Eylül 9:00 - 8 Eylül 9:00 (GMT+8), yalnızca \"Gizli Bir Sığınak\" ve Başarı Ödülleri erişime açık.\n\n<Title:Kül Avı>\n1. \"Kül Avı\" 7 aşamadan oluşur; her gün 1 aşama otomatik olarak açılır.\n2. Her meydan okuma 120 Menophin tüketir ve başarıyla tamamlandığında etkinlik parası verir.\n3. Bir aşama temizlendiğinde, o aşamanın \"Yeniden Canlandır\" işlevi açılır. Lütfen dikkat: \"Yeniden Canlandır\" işlevini kullanırken Yakınlık kazanılmaz.\n4. Temizlemeyi kolaylaştırmak için Alumnis yardımını kullanabilirsiniz.\n\n<Title:Gizli Bir Sığınak>\n\"Gizli Bir Sığınak\"ta üç dükkân vardır ve açılış zamanları şöyledir:\nHazine Mahzeni: 18 Ağustos 9:00’da açılır.\nGörev Odası: 20 Ağustos 9:00’da açılır.\nSavaş Kampı: 22 Ağustos 9:00’da açılır.\nDükkânlardaki eşyaları seçip doğrudan satın alabilirsiniz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyanmışlara veya Kader Çarklarına sahip olmak (savaşa sokulmaları gerekmez), \"Kül Avı\" aşama ödüllerinde Zenginlik \"Mührü\", Ölümün\"Mührü\"ve Savaş \"Mührü\" için ek düşüş bonusu sağlar. Özel bonuslar şöyledir:\nUyanmış \"Kathigu-Ra\": Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\nSSR Kader Çarkı \"Kehribar Renkli Ölüm\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\nSR Kader Çarkı \"Yaklaşan Güneş\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n2. Farklı Uyanmışlar veya Kader Çarklarından gelen bonuslar birikir.\n3. Özel not: Delilik Zorluğu için ilk-temizleme ödülleri etkinlik bonuslarından etkilenmez.\n\n<Title:Huzurlu Şölen>\n1. Her saat otomatik olarak 60 adet Zenginlik \"Mührü\" kazanılır; en fazla 25 saatlik birikim yapılabilir.\n\n<Title:Ruh Dalgası Derin Dalışı>\n1. Etkinlik süresince \"Ölümsüz Gündönümü\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Ölümsüz Gündönümü\" soruşturma ilerlemesi korunur. Etkinlik sonrasında tamamlanmamış soruşturma olaylarını bitirmek, etkinlik sırasında olduğu gibi aynı soruşturma ödüllerini verir. \"Ölümsüz Gündönümü\" etkinlik sırasında açılmadıysa, etkinlikten sonra 3 Reality Verge harcanarak yine açılabilir.\n3. Etkinlik sırasında olsun ya da olmasın, \"Ruh Dalgası Derin Dalışı: Ölümsüz Gündönümü\"nü temizlemek \"Çete: Sönmeyen Güneş\" kazandırır."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik süresince Koruyucular; süreli \"Kavrulmuşların Avı\", \"Sessiz Kamp Ateşi\" ve \"Başarım Ödülleri\" oyun modları aracılığıyla etkinlik para birimleri olan Zenginliğin \"Mührü\", Ölümün \"Mührü\" ve Savaşın \"Mührü\" toplayabilirler. Bu para birimleri; etkinliğe özel SR Kader Çarkı \"Yaklaşan Güneş\", Luminous Core, Pure Core ve daha fazlasını içeren \"Gizli Bir Üs\"ten eşyalar satın almak için kullanılabilir.\n2. Etkinlik süresince \"Sönmeyen Keder\" ücretsiz olarak erişilebilir olacaktır ve etkinlik başarımlarını tamamlamak ayrıca etkinliğe özel \"Gümüş Anahtarla: Kathigu-Ra\" avatarını kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 18 Ağustos saat 09:00 - 1 Eylül saat 09:00 (GMT+8) arasında tüm etkinlik oyun modları mevcuttur.\n2. 1 Eylül saat 09:00 - 8 Eylül saat 09:00 (GMT+8) arasında yalnızca \"Gizli Bir Üs\" ve Başarım Ödülleri mevcuttur.\n\n<Title:Kavrulmuşların Avı>\n1. \"Kavrulmuşların Avı\", her gün 1 aşaması otomatik olarak açılan 7 aşamadan oluşur.\n2. Her meydan okuma 120 Menofin harcar ve başarılı tamamlama etkinlik para birimi kazandırır.\n3. Bir aşamayı tamamladıktan sonra o aşamanın \"Yeniden Canlandırma\" işlevi açılır. Lütfen unutmayın: \"Yeniden Canlandırma\" işlevini kullanırken Afinite kazanılmaz.\n4. Tamamlamayı kolaylaştırmak için Mezunlar desteğini kullanabilirsiniz.\n\n<Title:Gizli Bir Üs>\n\"Gizli Bir Üs\"te açılış zamanları şu şekilde olan üç mağaza bulunur:\nHazine Kasası: 18 Ağustos saat 09:00'da açılır.\nKomisyon Odası: 20 Ağustos saat 09:00'da açılır.\nSavaş Kampı: 22 Ağustos saat 09:00'da açılır.\nMağazalardan eşyaları seçip doğrudan satın alabilirsiniz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyandırıcıya veya Kader Çarkına sahip olmak (konuşlandırılması gerekmez), \"Kavrulmuşların Avı\" aşama ödüllerinde Zenginliğin \"Mührü\", Ölümün \"Mührü\" ve Savaşın \"Mührü\" için bonus düşürmeler sağlar. Özel bonuslar şu şekildedir:\nUyandırıcı \"Kathigu-Ra\": Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus sağlar.\nSSR Kader Çarkı \"Kehribar Renkli Ölüm\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus sağlar.\nSR Kader Çarkı \"Yaklaşan Güneş\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus sağlar.\n2. Farklı Uyandırıcı veya Kader Çarkından gelen bonuslar birikir.\n3. Özel not: Delilik zorluğu için ilk tamamlama ödülleri etkinlik bonuslarından etkilenmez.\n\n<Title:Sessiz Kamp Ateşi>\n1. En fazla 25 saat birikebilecek şekilde saatte 60 Zenginliğin \"Mührü\" otomatik olarak kazanırsınız.\n\n<Title:Gezinti>\n1. Etkinlik boyunca \"Sönmeyen Keder\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Sönmeyen Keder\" keşif ilerlemesi korunacaktır. Etkinlik sonrasında tamamlanmamış keşif olaylarını tamamlamak da etkinlik sırasındakiyle aynı keşif ödüllerini kazandıracaktır. \"Sönmeyen Keder\" etkinlik sırasında açılmadıysa, etkinlik sonrasında 3 Gerçeklik Başlangıç Noktası harcanarak yine de açılabilir.\n3. Etkinlik sırasında olup olmadığına bakılmaksızın \"Gezinti: Sönmeyen Keder\"i tamamlamak \"Müfreze: Ölümsüz Güneş\" kazandırır."
   },
   Activity_95191_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -5286,7 +5368,7 @@ local Text_Activity = readonly({
     Text = "Majestelerinin Lütfu"
   },
   Activity_95492_ActivityPlot = {
-    Text = "O, ölüm diyarını yöneten cömert, yumuşak huylu ve merhametli hükümdardır. Hoş Geldin, henüz ölmemiş yabancı; mis kokun onun lütfunu kazandı, lütfen bu ödülü kabul et, bu kalenin kapıları senin için daima açık kalacak."
+    Text = "O, ölüm diyarını yöneten cömert, nazik ve hayırsever hükümdardır. Hoş geldin, henüz ölmemiş yabancı, mis gibi kokunuz onun lütfunu kazandı, lütfen bu ödülü kabul edin, bu kalenin kapıları sizin için her zaman açık kalacaktır."
   },
   Activity_95492_ActivityTips = {
     Text = "<Title:Giriş>\n1. Etkinlik süresince Koruyucular, \"Majestelerinin Lütfu\" etkinliğinde günlük giriş ödülünü almak için her gün giriş yapabilir.\n2. Ödüller, Koruyucunun toplam giriş sayısına göre sırayla açılacak ve günlük giriş ödülü saat 09:00'da (GMT+8) yenilenecektir.\n"
@@ -5340,7 +5422,7 @@ local Text_Activity = readonly({
     Text = "<Title:Etkinlik Kuralları>\n1. Koruyucular belirlenen görevleri tamamladıktan sonra \"Kızıl Öz Odun\" etkinliğinden ödülleri talep edebilir.\n2. \"Kızıl Öz Odun\" 23 Mart saat 21:00'de (GMT+8) sona erecektir.\n3. \"Premium Arşivler\" açıldıktan sonra görevleri tamamladığınızda ek ödüller talep edilebilir.\n4. Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik için geçerlidir. Koruyucuların bilinçli tüketim yapması tavsiye edilir."
   },
   Activity_96617_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_96838_ActivityName = {
     Text = "Tuvalin Karanlık Yüzü"
@@ -5352,13 +5434,13 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi. Şu anda yalnızca \"Pickman'ın Atölyesi\" alınabilir."
   },
   Activity_96838_ActivityTips = {
-    Text = "<Title:Etkinlik Özeti>\n1. Etkinlik süresince Muhafızlar, süreli oynanış \"Tuhaf Eskiz\" ve \"Başarı Ödülleri\" aracılığıyla etkinlik paraları \"Gerçeğin Boyası\", \"Rüya Boyası\" ve \"Deliliğin Boyası\"nı toplayabilir. \"Gerçeğin Boyası\", \"Rüya Boyası\" ve \"Deliliğin Boyası\", etkinliğe özel SR Kader Çarkı \"Susamış Fırça\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlasını içeren \"Pickman'ın Atölyesi\"ndeki eşyaları satın almak için kullanılabilir.\n2. Etkinlik süresince \"Ruh Dalgası Derin Dalışı: Çarpık Dünya Tablosu\" süreli ücretsiz erişime açılacaktır. Etkinlik başarımlarını tamamlamak, etkinliğe özel avatar \"Gümüş Anahtar Adına: Pickman\"ı da kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 8 Eylül 9:00 - 22 Eylül 9:00 (GMT+8), tüm etkinlik oynanışlarına katılım mümkündür.\n2. 22 Eylül 9:00 - 29 Eylül 9:00 (GMT+8), yalnızca \"Pickman'ın Atölyesi\" ve Başarı Ödüllerine katılım mümkündür.\n\n<Title:Tuhaf Eskiz>\n1. \"Tuhaf Eskiz\" 7 seviyeden oluşur; her gün 1 seviye otomatik olarak açılır.\n2. Her meydan okuma 120 Menophin tüketir ve başarılı meydan okumalar etkinlik parası kazandırır.\n3. Bir seviye temizlendikten sonra, o seviye için \"Yeniden Canlandır\" işlevi açılır. Lütfen dikkat: \"Yeniden Canlandır\" işlevini kullanmak Yakınlık kazandırmaz.\n4. Seviyeleri daha kolay temizlemek için Alumnis yardımını kullanabilirsiniz.\n\n<Title:Pickman'ın Atölyesi>\n1. \"Pickman'ın Atölyesi\"nde aşağıdaki zamanlarda açılan üç dükkân bulunur:\n \"Gerçek Atölyesi\": 8 Eylül 9:00’da açılır.\n \"Rüya Atölyesi\": 10 Eylül 9:00’da açılır.\n \"Delilik Atölyesi\": 12 Eylül 9:00’da açılır.\n2. Her takas, 750 \"Gerçeğin Boyası\"/\"Rüya Boyası\"/\"Deliliğin Boyası\" tüketir ve atölyeden rastgele beş eşya ödülü verir.\n3. Her atölyedeki eşya ödülleri \"Özel Eşyalar\" ve \"Normal Eşyalar\" olarak ikiye ayrılır. Sıfırlamalar sırasında, kalan özel eşya ödüllerinin miktarı aşağıdaki kurallara göre maksimum sınıra sıfırlanabilir:\n(1) İlk iki sıfırlamada: Kalan özel eşya kalmadığında, Muhafızlar, hem \"Özel Eşyalar\" hem de \"Normal Eşyalar\"ın kalan miktarlarını maksimum sınıra döndürecek bir sıfırlama yapmayı seçebilir veya takasa devam edebilir. Kalan normal eşya kalmadığında, takasa devam edebilmek için mutlaka sıfırlama yapılmalıdır.\n(2) Üçüncü sıfırlamadan itibaren: Yalnızca kalan normal eşya kalmadığında sıfırlama yapılabilir; bu sıfırlama normal eşyaların kalan miktarlarını maksimum sınıra döndürür. Özel eşyalar artık sıfırlanmaz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyanmışlara veya Kader Çarklarına sahip olan Muhafızlar (savaşa sokulmaları gerekmez), \"Tuhaf Eskiz\" görev ödüllerinde \"Gerçeğin Boyası\", \"Rüya Boyası\" ve \"Deliliğin Boyası\" için ek düşüş bonusu alabilir. Özel bonuslar şöyledir:\n Uyanmış \"Pickman\": Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n SSR Kader Çarkı \"Gerçekçilik Paradoksu\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n SR Kader Çarkı \"Susamış Fırça\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n2. Farklı Uyanmışlar veya Kader Çarklarından gelen \"Etkinlik Bonusları\" toplanarak hesaplanır.\n3. Özellikle, Delilik Zorluğu için ilk meydan okuma ödülleri \"Etkinlik Bonusları\"ndan etkilenmez.\n\n<Title:Ruh Dalgası Derin Dalışı>\n1. Etkinlik süresince \"Ruh Dalgası Derin Dalışı: Çarpık Dünya Tablosu\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Ruh Dalgası Derin Dalışı: Çarpık Dünya Tablosu\"nun soruşturma ilerlemesi korunur. Etkinlik sırasında tamamlanmamış soruşturma olaylarını tamamlamak, etkinlik sırasındakiyle tutarlı soruşturma ödülleri kazandırmaya devam eder. \"Ruh Dalgası Derin Dalışı: Çarpık Dünya Tablosu\" etkinlik sırasında açılmadıysa, etkinlikten sonra 3 \"Reality Verge\" harcanarak yine açılabilir.\n3. Etkinlik sırasında olsun olmasın, \"Ruh Dalgası Derin Dalışı: Çarpık Dünya Tablosu\"nu temizledikten sonra \"Çete: Boşluk Tonları\"nı elde edebilirsiniz."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik süresince Koruyucular; süreli \"Tuhaf Çizim\" oyun modu ve \"Başarım Ödülleri\" aracılığıyla etkinlik para birimleri olan \"Hakikat Boyası\", \"Rüya Boyası\" ve \"Delilik Boyası\" toplayabilirler. \"Hakikat Boyası\", \"Rüya Boyası\" ve \"Delilik Boyası\"; etkinliğe özel SR Kader Çarkı \"Susamış Fırça\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlasını içeren \"Pickman'ın Atölyesi\"nden eşyalar satın almak için kullanılabilir.\n2. Etkinlik süresince \"Gezinti: Korkunç Tuval\" sınırlı bir süre için ücretsiz erişilebilir olacaktır. Etkinlik başarımlarını tamamlamak ayrıca etkinliğe özel \"Gümüş Anahtarla: Pickman\" avatarını kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 8 Eylül saat 09:00 - 22 Eylül saat 09:00 (GMT+8) arasında tüm etkinlik oyun modlarına katılınabilir.\n2. 22 Eylül saat 09:00 - 29 Eylül saat 09:00 (GMT+8) arasında yalnızca \"Pickman'ın Atölyesi\" ve Başarım Ödüllerine katılınabilir.\n\n<Title:Tuhaf Çizim>\n1. \"Tuhaf Çizim\", her gün 1 seviyesi otomatik olarak açılan 7 seviyeden oluşur.\n2. Her meydan okuma 120 Menofin harcar ve başarılı meydan okumalar etkinlik para birimi kazandırır.\n3. Bir seviyeyi tamamladıktan sonra o seviye için \"Yeniden Canlandırma\" işlevi açılacaktır. Lütfen unutmayın: \"Yeniden Canlandırma\" işlevini kullanmak Afinite kazandırmaz.\n4. Seviyeleri daha kolay tamamlamak için Mezunlar desteğini kullanabilirsiniz.\n\n<Title:Pickman'ın Atölyesi>\n1. \"Pickman'ın Atölyesi\"nin açılış zamanları şu şekilde olan üç mağazası vardır:\n \"Hakikat Stüdyosu\": 8 Eylül sabah 09:00'da açılır.\n \"Rüyalar Stüdyosu\": 10 Eylül sabah 09:00'da açılır.\n \"Delilik Stüdyosu\": 12 Eylül sabah 09:00'da açılır.\n2. Her takas 750 \"Hakikat Boyası\"/\"Rüya Boyası\"/\"Delilik Boyası\" harcar ve stüdyodan rastgele beş eşya ödülü kazandırır.\n3. Her stüdyodaki eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ikiye ayrılır. Sıfırlamalar sırasında özel eşya ödüllerinin kalan miktarı maksimum sınıra sıfırlanabilir, özel kurallar şu şekildedir:\n(1) İlk iki sıfırlama için: Özel eşyalar kalmadığında Koruyucular sıfırlamayı seçebilir; bu, hem \"Özel Eşyalar\" hem de \"Sıradan Eşyalar\"ın kalan miktarını maksimum sınıra sıfırlar; ayrıca takasa devam etmeyi de seçebilirler. Sıradan eşyalar kalmadığında, takasa devam etmek için mutlaka sıfırlama yapılmalıdır.\n(2) Üçüncü sıfırlamadan itibaren: Sıfırlama yalnızca sıradan eşyalar kalmadığında yapılabilir; bu, sıradan eşyaların kalan miktarını maksimum sınıra sıfırlar. Özel eşyalar artık sıfırlanmayacaktır.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyandırıcılar veya Kader Çarklarına sahip olan (konuşlandırılması gerekmez) Koruyucular, \"Tuhaf Çizim\" görev ödüllerinde \"Hakikat Boyası\", \"Rüya Boyası\" ve \"Delilik Boyası\" için ek düşürme bonusları alabilirler. Özel bonuslar şu şekildedir:\n Uyandırıcı \"Pickman\": Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n SSR Kader Çarkı \"Paradoksal Gerçekçilik\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n SR Kader Çarkı \"Susamış Fırça\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n2. Farklı Uyandırıcılar veya Kader Çarklarından gelen \"Etkinlik Bonusları\" toplanarak hesaplanır.\n3. Özellikle, Delilik Zorluğu için ilk meydan okuma ödülleri \"Etkinlik Bonuslarından\" etkilenmeyecektir.\n\n<Title:Gezinti>\n1. Etkinlik süresince \"Gezinti: Korkunç Tuval\" ücretsiz olarak açılabilir.\n2. Etkinlik sona erdikten sonra \"Gezinti: Korkunç Tuval\" keşif ilerlemesi korunacaktır. Etkinlik sırasında tamamlanmamış keşif olaylarını tamamlamak, etkinlik sırasındakilerle tutarlı keşif ödülleri vermeye devam edecektir. \"Gezinti: Korkunç Tuval\" etkinlik sırasında açılmadıysa, etkinlik sonrasında \"Gerçeklik Başlangıç Noktası\" *3 harcanarak yine de açılabilir.\n3. Etkinlik sırasında olup olmadığına bakılmaksızın \"Gezinti: Korkunç Tuval\"i tamamladıktan sonra \"Müfreze: Boşluk Tonları\" elde edebilirsiniz."
   },
   Activity_96838_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_96839_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_97190_ActivityName = {
     Text = "Necrovia Arşivleri"
@@ -5367,7 +5449,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik Kuralları:\n1. Necrovia Arşivleri'nde ödülleri talep etmek için görevleri tamamlayın\n2. Necrovia Arşivleri kalıcı olarak erişilebilir durumdadır\n3. Görev tamamlandığında ekstra ödüller kazanmak için Premium Arşivler'i açın\nNot: Etkinleştirilen Premium Arşivler yalnızca bu Arşivler etkinliğinde geçerlidir."
   },
   Activity_97190_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_97297_ActivityName = {
     Text = "Dikenlerin Kraliçesi"
@@ -5385,7 +5467,7 @@ local Text_Activity = readonly({
     Text = "Etkinlik sona erdi, şu anda yalnızca \"Yaratılışın Yedi Günü\" etkinliğine katılabilirsiniz"
   },
   Activity_97672_ActivityTips = {
-    Text = "<Title:Etkinlik Genel Bakış>\n1. Etkinlik süresince, Muhafızlar sınırlı süreli “Teofani Haftası” oynanışı ve “Başarı Ödülleri” aracılığıyla “Rahatlatıcı Tütsü”, “Kabus Kovucu Tütsü” ve “Düş Kapan Tütsüsü” adlı etkinlik paralarını toplayabilir. “Rahatlatıcı Tütsü”, “Kabus Kovucu Tütsü” ve “Düş Kapan Tütsüsü”, “Kutsal Yatak Odası”nda, etkinliğe özel SR Kader Çarkı “Mavi Halka Zehri”, Lümen Çekirdeği, Saf Çekirdek ve daha fazlasını satın almak için kullanılabilir.\n2. Etkinlik sırasında etkinlik başarılarını tamamlamak, etkinliğe özel avatar “Gümüş Anahtar Adına: Murphy: Sahte Doğumlu”yu da kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 24 Kasım 09:00’dan, 15 Aralık 09:00’a kadar (GMT+8), tüm etkinlik oynanışları Alınabilir olacaktır.\n2. 15 Aralık 09:00’dan, 22 Aralık 09:00’a kadar (GMT+8), yalnızca “Kutsal Yatak Odası” ve Başarı Ödülleri Alınabilir olacaktır.\n\n<Title:Teofani Haftası>\n1. “Teofani Haftası” 7 aşamadan oluşur; her gün bir aşama kendiliğinden açılır.\n2. Her meydan okuma 120 Menophin puanı tüketecek, başarılı meydan okumalar etkinlik parası kazandıracaktır.\n3. Bir aşama temizlendikten sonra, o aşama için “Yeniden Canlandır” özelliği açılır. Not: “Yeniden Canlandır” özelliğini kullanmak Yakınlık kazandırmaz.\n4. Aşamaları daha kolay temizlemek için Alumnis yardımı kullanabilirsiniz.\n\n<Title:Küfür Karnavalı>\nEtkinlik başladıktan sonra, her saat otomatik olarak 60 “Rahatlatıcı Tütsü” alacaksınız; en fazla 25 saatlik birikim depolanabilir.\n\n<Title:Kutsal Yatak Odası>\n1. “Kutsal Yatak Odası”nda açılış zamanları aşağıdaki gibi olan üç dükkân bulunur:\n“Tatlı Düş Yolculuğu”: 24 Kasım 09:00’da açılır.\n“Tanrı Doğuşunun Derin Rüyası”: 25 Kasım 09:00’da açılır.\n“Umutsuzluk Kabusu”: 26 Kasım 09:00’da açılır.\n2. Her adak, 750 “Rahatlatıcı Tütsü”/“Kabus Kovucu Tütsü”/“Düş Kapan Tütsüsü” tüketecek ve yatak odasından rastgele beş eşya ödülü bahşedecektir.\n3. Her yatak odasındaki eşya ödülleri “Özel Eşyalar” ve “Sıradan Eşyalar” olarak ayrılır. Sıfırlama sırasında, özel eşya ödüllerinin kalan miktarını sınıra kadar sıfırlayabilirsiniz. Ayrıntılı kurallar şöyledir:\n(1) İlk 2 sıfırlama için: Hiç “Özel Eşya” kalmadığında, Muhafızlar sıfırlamayı seçebilir; bu işlem hem “Özel Eşyalar”ın hem de “Sıradan Eşyalar”ın kalan miktarlarını sınıra döndürür. Adak sunmaya devam etmeyi de seçebilirler; ancak hiç “Sıradan Eşya” kalmadığında, adaklara devam edebilmek için sıfırlama zorunludur.\n(2) 3. sıfırlamadan itibaren: Sıfırlama yalnızca hiç “Sıradan Eşya” kalmadığında yapılabilir; bu işlem “Sıradan Eşyalar”ın kalan miktarlarını sınıra döndürür. “Özel Eşyalar” artık sıfırlanmaz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyananlara veya Kader Çarkları’na sahip olan (sahaya sürülmeleri gerekmez) Muhafızlar, “Teofani Haftası” aşama görev ödüllerinde “Rahatlatıcı Tütsü”, “Kabus Kovucu Tütsü” ve “Düş Kapan Tütsüsü” için ek düşüş bonusları elde edebilir. Ayrıntılı bonuslar şöyledir:\nUyanan “Murphy: Sahte Doğumlu”: Aydınlanma 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\nSSR Kader Çarkı “Karanlıktaki Huzur”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\nSR Kader Çarkı “Mavi Halka Zehri”: Yükseliş 0/1/2/3 ve üzeri, bonus %20/%30/%40/%50.\n2. Farklı Uyananların veya Kader Çarkları’nın “Etkinlik Bonusları” kümülatif olarak hesaplanır.\n3. Özellikle, Delilik Zorluğu için ilk tamamlama meydan okuma ödülleri “Etkinlik Bonusları”ndan etkilenmez."
+    Text = "<Title:Etkinliğe Genel Bakış>\n1. Etkinlik boyunca Koruyucular, süreli oynanış \"Teofani Haftası\" ve \"Başarım Ödülleri\" üzerinden etkinlik para birimi \"Yatıştırıcı Tütsü\", \"Sakinleştirici Tütsü\" ve \"Rüya Tütsüsü\" toplayabilir. \"Yatıştırıcı Tütsü\", \"Sakinleştirici Tütsü\" ve \"Rüya Tütsüsü\", \"Kutsal Yatak Odası\"nda etkinliğe özel SR Kader Çarkı \"Mavi Halkalı Toksin\", Işıltılı Çekirdek, Saf Çekirdek ve daha fazlası dâhil olmak üzere eşyalar satın almak için kullanılabilir.\n2. Etkinlik boyunca etkinlik başarımlarını tamamlamak ayrıca etkinliğe özel avatar \"Gümüş Anahtarla: Murphy: Sahte Doğumlu\" kazandıracaktır!\n\n<Title:Etkinlik Süresi>\n1. 24 Kasım 09:00 - 15 Aralık 09:00 (GMT+8) tarihleri arasında tüm etkinlik oynanışı erişilebilir durumdadır.\n2. 15 Aralık 09:00 - 22 Aralık 09:00 (GMT+8) tarihleri arasında yalnızca \"Kutsal Yatak Odası\" ve Başarım Ödülleri erişilebilir durumdadır.\n\n<Title:Teofani Haftası>\n1. \"Teofani Haftası\", her gün 1 aşaması otomatik olarak açılan 7 aşama içerir.\n2. Her mücadele 120 Menofin puanı tüketir ve başarılı mücadeleler etkinlik para birimi kazandırır.\n3. Bir aşamayı geçtikten sonra o aşama için \"Yeniden Canlandırma\" özelliği açılır. Not: \"Yeniden Canlandırma\" özelliğini kullanmak Afinite kazandırmaz.\n4. Aşamaları daha kolay geçebilmek için Mezun yardımından faydalanabilirsiniz.\n\n<Title:Murdar Karnaval>\n Etkinlik başladıktan sonra, en fazla 25 saatlik depolama sınırına kadar saat başı otomatik olarak 60 \"Yatıştırıcı Tütsü\" alırsınız.\n\n<Title:Kutsal Yatak Odası>\n1. \"Kutsal Yatak Odası\", açılış saatleri aşağıdaki gibi olan üç dükkâna sahiptir:\n\"Haz Rüyası\": 24 Kasım saat 09:00'da açılır.\n\"Tanrı Doğuşu Rüyası\": 25 Kasım saat 09:00'da açılır.\n\"Umutsuzluk Kabusu\": 26 Kasım saat 09:00'da açılır.\n2. Her sunu, yatak odasından rastgele beş eşya ödülü kazandırmak üzere 750 \"Yatıştırıcı Tütsü\"/\"Sakinleştirici Tütsü\"/\"Rüya Tütsüsü\" tüketir.\n3. Her yatak odasının eşya ödülleri \"Özel Eşyalar\" ve \"Sıradan Eşyalar\" olarak ayrılır. Sıfırlama sırasında özel eşya ödüllerinin kalan miktarını sınıra sıfırlayabilirsiniz. Özel kurallar şunlardır:\n(1) İlk 2 sıfırlama için: Kalan \"Özel Eşyalar\" bittiğinde Koruyucular sıfırlamayı seçebilir; bu işlem hem \"Özel Eşyalar\" hem de \"Sıradan Eşyalar\"ın kalan miktarını sınıra sıfırlar. Sunu yapmaya devam etmeyi de seçebilirler ancak \"Sıradan Eşyalar\" kalmadığında sunu yapmaya devam etmek için sıfırlama yapılması gerekir.\n(2) 3. sıfırlamadan itibaren: Sıfırlama yalnızca kalan \"Sıradan Eşyalar\" tükendiğinde yapılabilir; bu işlem \"Sıradan Eşyalar\"ın kalan miktarını sınıra sıfırlar. \"Özel Eşyalar\" artık sıfırlanmaz.\n\n<Title:Etkinlik Bonusları>\n1. Belirli Uyandırıcılara veya Kader Çarklarına sahip olan Koruyucular (konuşlandırılmaları gerekmez), \"Teofani Haftası\" aşama görevi ödüllerinde \"Yatıştırıcı Tütsü\", \"Sakinleştirici Tütsü\" ve \"Rüya Tütsüsü\" için ek düşürme bonusları kazanabilir. Özel bonuslar şu şekildedir:\n\"Murphy: Sahte Doğumlu\" Uyandırıcısı: Aydınlanma 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\nSSR Kader Çarkı \"Uteri Somnia\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\nSR Kader Çarkı \"Mavi Halkalı Toksin\": Yükseliş 0/1/2/3 ve üzeri, %20/%30/%40/%50 bonus.\n2. Farklı Uyandırıcıların veya Kader Çarklarının \"Etkinlik Bonusları\" birikimli olarak hesaplanır.\n3. Özellikle Delilik Zorluğu için ilk tamamlama mücadelesi ödülleri \"Etkinlik Bonusları\"ndan etkilenmez."
   },
   Activity_97672_BannerText = {
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
@@ -5406,7 +5488,7 @@ local Text_Activity = readonly({
     Text = "Süreli Etkinlik Şimdi Alınabilir!"
   },
   Activity_97854_ActivityName = {
-    Text = "Yan Görev Ücretsiz Kilit Açma"
+    Text = "Yan Görev Ücretsiz Açılış"
   },
   Activity_97950_ActivityName = {
     Text = "Tatil Arşivleri"
@@ -5418,13 +5500,13 @@ local Text_Activity = readonly({
     Text = "Etkinlik Kuralları:\n1. Koruyucu belirlenen arşiv görevlerini tamamladıktan sonra \"Tatil Arşivleri\"nden ödülleri talep edebilir.\n2. \"Premium Arşivler\" açıldıktan sonra görev tamamlandığında ek ödüller talep edilebilir.\n3. \"Premium Arşivler\" açıldıktan sonra \"Güneş Altında Yeni Şey\" aşamasının görev ödüllerinde (yeniden canlandırma dahil) \"Sahil Deniz Kabuğu\" için ek %100 düşüş elde edebilirsiniz.\n4. Özellikle, Delilik Zorluğundaki ilk geçiş meydan okuma ödülleri \"Etkinlik Bonusu\"ndan etkilenmeyecektir.\n5. Bu \"Premium Arşivler\" satın alımı süre sınırlıdır; son tarihten sonra satın alınamaz. Koruyucular 20 Ekim saat 09:00'dan önce satın almayı değerlendirmelidir.\n4. Lütfen dikkat: Bu etkinlikte açılan \"Premium Arşivler\" yalnızca bu etkinlik süresince geçerlidir."
   },
   Activity_97950_BannerText = {
-    Text = "Özel Arşivler Alınabilir!"
+    Text = "Süre Sınırlı Özel Arşivler!"
   },
   Activity_97995_ActivityName = {
     Text = "Büyük Balkabağı'nın Çağrısı"
   },
   Activity_97995_ActivityTips = {
-    Text = "<Title:Giriş>\nUğursuz mum ışıkları, şenlikli bir gece şöleni, hayaletlerle çevrili küçük cadı, şeker avına çıkarak görkemli bir giriş yapar!\n\"Eller yukarı! Bütün karamellerinizi, çikolatalarınızı, sütlü şekerlerinizi, meyveli yumuşak şekerlerinizi istiyorum... Aslında, elinizdeki son şeker tanesine kadar hepsini verin!\"\n\"Pamuk şekerin paketlemek için fazla dağınık olduğunu mu söylüyorsun? Off, ver şunu! Hemen şimdi yerim.\"\n\n<Title:Etkinlik Kuralları>\n1. Etkinlik süresince, Murphy’nin yepyeni 4 yıldızlı kıyafeti \"Şeker Soygunu\"nu elde etmek için \"Tuhaf Balkabağı Şekeri\" ile Kostüm Çekilişi’ne katılın!\n2. İlk çekiliş ücretsizdir! Her bir \"Tuhaf Balkabağı Şekeri\" satın alımı için \"Gümüş Çekirdek Özü\" ×60 gerekir ve 2. ila 10. çekilişler için sırasıyla 1/2/2/3/5/5/5/5/5 adet \"Tuhaf Balkabağı Şekeri\" gerekir.\n3. 5. çekilişten itibaren, 4 Yıldızlı Uyanan Kostümü elde etme şansı vardır. Kostüm, 10 çekiliş içinde garanti olarak düşer.\n4. Etkinlik sona erdikten sonra, kalan \"Tuhaf Balkabağı Şekeri\"ler posta yoluyla toplanacak ve Gümüş Çekirdek Özü cinsinden, orijinal fiyatından iade edilecektir."
+    Text = "<Title:Genel Bakış>\nÜrkütücü mum ışıkları, coşkulu bir gece ziyafeti... Şeker peşindeki küçük cadı, hayaletlerin eşliğinde görkemli bir giriş yapıyor!\n\"Eller yukarı! Bütün karamellerinizi, çikolatalarınızı, sütlü şekerlerinizi, meyveli jelibonlarınızı istiyorum... Aslında, ne kadar şekeriniz varsa hepsini verin!\"\n\"Pamuk şekerin paketlemek için fazla dağınık olduğunu mu söylüyorsun? Of, ver şunu buraya! Hemen yiyeceğim.\"\n\n<Title:Etkinlik Kuralları>\n1. Etkinlik boyunca \"Ürkütücü Balkabağı Şekeri\" kullanarak Kostüm Çekilişi'ne katıl ve Murphy'nin yepyeni 4 yıldızlı kostümü \"Şeker Kapkaççısı\"nı kazan!\n2. İlk çekiliş ücretsizdir! Her \"Ürkütücü Balkabağı Şekeri\" satın alımı için 60 adet \"Gümüş Özsu\" gerekir. 2. çekilişten 10. çekilişe kadar sırasıyla 1/2/2/3/5/5/5/5/5 adet \"Ürkütücü Balkabağı Şekeri\" gerekir.\n3. 5. çekilişten itibaren 4 yıldızlı Uyandırıcı Kostümü kazanma şansı vardır. Kostüm, 10 çekiliş içinde kesin olarak kazanılır.\n4. Etkinlik sona erdikten sonra kalan \"Ürkütücü Balkabağı Şekeri\" postayla toplanacak ve satın alındığı fiyattan Gümüş Özsu olarak iade edilecektir."
   },
   Activity_97995_BannerText = {
     Text = "Süreli Kostüm Çekilişi Şimdi Alınabilir!"
@@ -5451,7 +5533,7 @@ local Text_Activity = readonly({
     Text = "<Title:Giriş>\nBu sana adanmış bir şiir; idealler, inanç ve birlikte geçirdiğimiz zaman hakkında. Samimi kalp asla atmayı bırakmasın ve Gümüş Anahtar yolumuzu aydınlatsın.\n\n<Title:Etkinlik Kuralları>\nEtkinlik süresince Koruyucular, hatıra sınırlı SSR Kader Çarkı \"Tekrar Buluşacağız\"ı almak için her gün giriş yapabilir, toplamda 16 kopya alınabilir. \nÖdüller, Koruyucuların toplam giriş sayısına göre sırayla açılacak ve günlük giriş ödülleri saat 09:00'da (GMT+8) yenilenecektir."
   },
   Activity_99296_BannerText = {
-    Text = "Ücretsiz Sınırlı SSR YK"
+    Text = "Ücretsiz Sınırlı SSR Kader Çarkı"
   }
 })
 return Text_Activity

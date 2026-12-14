@@ -7,8 +7,7 @@ function PvPOtherSelectInitCardPanel:OnBind(binder)
 end
 
 function PvPOtherSelectInitCardPanel:GetBattlePanel()
-  do return UIManager.Instance.GetWindow, UIManager.Instance end
-  return UIManager.Instance.GetWindow, UIManager.Instance, Urls.PvPBattleOppsiteMainPanel
+  return UIManager.Instance:GetWindow(Urls.PvPBattleOppsiteMainPanel)
 end
 
 return PvPOtherSelectInitCardPanel

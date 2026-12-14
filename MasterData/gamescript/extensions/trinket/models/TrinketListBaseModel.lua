@@ -103,8 +103,7 @@ function TrinketListBaseModel:_SortCurFilterTrinkets()
 end
 
 function TrinketListBaseModel:_SortTrinkets(trinkets)
-  do return AwakerTrinketDataUtils.Sort, trinkets, self.trinketSortType, self.trinketSortOrder, false end
-  return AwakerTrinketDataUtils.Sort, trinkets, self.trinketSortType, self.trinketSortOrder, false, true
+  return AwakerTrinketDataUtils.Sort(trinkets, self.trinketSortType, self.trinketSortOrder, false, true)
 end
 
 function TrinketListBaseModel:_CalCurChoosenTrinketUid()

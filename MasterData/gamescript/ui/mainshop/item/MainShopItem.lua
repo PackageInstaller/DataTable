@@ -57,13 +57,11 @@ function MainShopItem:_OnBindHeadShow()
 end
 
 function MainShopItem:_IsPlayerAvatarOwned()
-  do return MainShopDataUtils.IsPlayerAvatarOwned end
-  return MainShopDataUtils.IsPlayerAvatarOwned, self.viewData and self.viewData.shopItemData
+  return MainShopDataUtils.IsPlayerAvatarOwned(self.viewData and self.viewData.shopItemData)
 end
 
 function MainShopItem:IsLock()
-  do return MainShopDataUtils.GetShopItemLockedReason end
-  return MainShopDataUtils.GetShopItemLockedReason, self.viewData.shopItemData.tid
+  return MainShopDataUtils.GetShopItemLockedReason(self.viewData.shopItemData.tid)
 end
 
 function MainShopItem:TimeColorBind()
@@ -88,8 +86,7 @@ function MainShopItem:ConditionUnLockBind()
       self.binder:SetText(self.ui.Text_Technology_Desc, str)
     end
   end, function()
-    do return self.IsLock end
-    return self.IsLock, self
+    return self:IsLock()
   end)
 end
 
@@ -150,8 +147,7 @@ function MainShopItem:_OnBindShopItemIcon()
     local tid = self.viewData.shopItemData.tid
     local shopItemCfg = DT.Shop[tid]
     local moneyTid = shopItemCfg.Price[1]
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, moneyTid
+    return ItemDataUtils.GetIcon(moneyTid)
   end, false)
   binder:BindToVisible(self.ui.Image_PlayerAvatar, function()
     local tid = self.viewData.shopItemData.itemList[1]
@@ -202,27 +198,23 @@ function MainShopItem:PriceBind()
     if MainShopDataUtils.IsShopSellOut(self.viewData.shopItemData) then
       return true
     end
-    do return self._IsPlayerAvatarOwned end
-    return self._IsPlayerAvatarOwned, self
+    return self:_IsPlayerAvatarOwned()
   end)
   binder:BindToText(self.ui.Text_Name, function()
-    do return ItemDataUtils.GetItemName end
-    return ItemDataUtils.GetItemName, itemData.itemList[1]
+    return ItemDataUtils.GetItemName(itemData.itemList[1])
   end)
   StrUtils.SetPreferedWidthFontSize(self.ui.Text_Name, 32, 260)
   local buyLimitNum = MainShopDataUtils.GetLimitNum(self.viewData.shopItemData)
   if buyLimitNum then
     binder:BindToText(self.ui.Text_Residue, function()
       local left = MainShopDataUtils.GetGoodRemaining(self.viewData.shopItemData)
-      do return LT.Textf, "Shop_Buy_Str_BuyLimit", (math.max(left, 0)) end
-      return LT.Textf, "Shop_Buy_Str_BuyLimit", math.max(left, 0), 0, 0
+      return LT.Textf("Shop_Buy_Str_BuyLimit", math.max(left, 0), 0)
     end)
   else
     self.ui.Group_Title:SetActive(false)
   end
   binder:BindToText(self.ui.Text_Quantity, function()
-    do return LT.Textf, ItemNumUtils.GetStr(self.viewData.shopItemData.num) end
-    return LT.Textf, ItemNumUtils.GetStr(self.viewData.shopItemData.num)
+    return LT.Textf(ItemNumUtils.GetStr(self.viewData.shopItemData.num))
   end)
   self.binder:BindToRaw(function(_, show, _)
     self.ui.Text_Quantity:SetActive(show)
@@ -232,15 +224,12 @@ function MainShopItem:PriceBind()
   end)
   binder:BindToText(self.ui.Text_Tips_Empty, function()
     if MainShopDataUtils.IsShopSellOut(self.viewData.shopItemData) then
-      do return LT.Text end
-      return LT.Text, "Event_Shop_String_5"
+      return LT.Text("Event_Shop_String_5")
     end
     if self:_IsPlayerAvatarOwned() then
-      do return LT.Text end
-      return LT.Text, "Owned"
+      return LT.Text("Owned")
     end
-    do return LT.Text end
-    return LT.Text, "Event_Shop_String_5"
+    return LT.Text("Event_Shop_String_5")
   end)
 end
 

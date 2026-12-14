@@ -86,8 +86,7 @@ function ActivityTaskListComp:_BindGroupTip(binder)
 end
 
 function ActivityTaskListComp:_GetBgImage()
-  do return ActivityDataUtils.GetBgImage end
-  return ActivityDataUtils.GetBgImage, self.activityTid
+  return ActivityDataUtils.GetBgImage(self.activityTid)
 end
 
 function ActivityTaskListComp:_GetTaskConfigOrderValueTable(activityTid)

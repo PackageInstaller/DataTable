@@ -147,22 +147,22 @@ local Text_SdkErrorCode = readonly({
     Text = "网络连接异常，请尝试重启游戏或检查网络"
   },
   SdkErrorCode_68158_Content = {
-    Text = "网络繁忙，请稍后重试"
+    Text = "网络繁忙，请稍候重试"
   },
   SdkErrorCode_68159_Content = {
     Text = "文件下载异常，请检查设备剩余空间"
   },
   SdkErrorCode_68170_Content = {
-    Text = "网络繁忙，请稍后重试"
+    Text = "网络繁忙，请稍候重试"
   },
   SdkErrorCode_68173_Content = {
-    Text = "网络繁忙，请稍后重试"
+    Text = "网络繁忙，请稍候重试"
   },
   SdkErrorCode_68174_Content = {
-    Text = "网络繁忙，请稍后重试"
+    Text = "网络繁忙，请稍候重试"
   },
   SdkErrorCode_68175_Content = {
-    Text = "网络繁忙，请稍后重试"
+    Text = "网络繁忙，请稍候重试"
   },
   SdkErrorCode_68176_Content = {
     Text = "没有网络连接，请检查网络"
@@ -207,7 +207,7 @@ local Text_SdkErrorCode = readonly({
     Text = "网络不佳，请检查网络并重试"
   },
   SdkErrorCode_68248_Content = {
-    Text = "网络繁忙，请稍后重试"
+    Text = "网络繁忙，请稍候重试"
   },
   SdkErrorCode_68250_Content = {
     Text = "文件下载异常，请检查设备剩余空间"

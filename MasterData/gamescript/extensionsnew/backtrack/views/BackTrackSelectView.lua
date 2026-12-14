@@ -198,8 +198,7 @@ function BackTrackSelectView:_BuildAwakerListView()
   self._awakerTableView = self:CreateTableview(self.ui.ScrollView_Awake, function()
     return self._currentList and #self._currentList or 0
   end, function(view, idx)
-    do return self._OnAwakerCellAtIndex, self, view, self._currentList end
-    return self._OnAwakerCellAtIndex, self, view, self._currentList, idx
+    return self:_OnAwakerCellAtIndex(view, self._currentList, idx)
   end, function()
     return cellW, cellH
   end)
@@ -226,12 +225,10 @@ function BackTrackSelectView:_OnAwakerCellAtIndex(view, list, idx)
       return awakerData.tid == BackTrackSelectModel.Instance:GetCurAwakerId()
     end,
     wrongBgFunc = function()
-      do return TaskDataUtils.AwakerInTask end
-      return TaskDataUtils.AwakerInTask, awakerData.tid
+      return TaskDataUtils.AwakerInTask(awakerData.tid)
     end,
     showPotencyInfoFunc = function()
-      do return AwakerDataUtils.HasOwnedAwaker end
-      return AwakerDataUtils.HasOwnedAwaker, awakerData.tid
+      return AwakerDataUtils.HasOwnedAwaker(awakerData.tid)
     end
   }
   self:AddViewComponentOnce(cell.gameObject, CompPublicAwakerListItem, itemData)
@@ -276,8 +273,7 @@ function BackTrackSelectView:_BuildWeaponListView()
   self._weaponTableView = self:CreateTableview(self.ui.ScrollView_Thing, function()
     return self._currentList and #self._currentList or 0
   end, function(view, idx)
-    do return self._OnWeaponCellAtIndex, self, view, self._currentList end
-    return self._OnWeaponCellAtIndex, self, view, self._currentList, idx
+    return self:_OnWeaponCellAtIndex(view, self._currentList, idx)
   end, function()
     return cellW, cellH
   end)

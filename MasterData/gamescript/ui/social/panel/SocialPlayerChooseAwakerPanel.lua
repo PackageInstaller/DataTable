@@ -123,16 +123,13 @@ function SocialPlayerChooseAwakerPanel:_BindSortComp(binder)
     return self.model.sortOrder
   end)
   binder:BindToText(self.ui.Text_Battle, function()
-    do return AwakerDataUtils.GetSortTypeTitle end
-    return AwakerDataUtils.GetSortTypeTitle, self.model.sortType
+    return AwakerDataUtils.GetSortTypeTitle(self.model.sortType)
   end)
   binder:BindToText(self.ui.Text_Sort, function()
     if self.model.sortOrder == CommonDefine.SortOrder.Descend then
-      do return LT.Text end
-      return LT.Text, "ActorString_Sort_Descend"
+      return LT.Text("ActorString_Sort_Descend")
     end
-    do return LT.Text end
-    return LT.Text, "ActorString_Sort_Ascend"
+    return LT.Text("ActorString_Sort_Ascend")
   end)
   binder:BindButtonClick(self.ui.Btn_Battle, System.fn(self, self._OnClickSortTypeBtn))
   binder:BindButtonClick(self.ui.Btn_Sort, System.fn(self, self._OnClickSortOrderBtn))
@@ -163,34 +160,28 @@ function SocialPlayerChooseAwakerPanel:_BindAwakerItem(binder, ui, data)
     return iconPath
   end)
   binder:BindToImage(ui.Image_Awaker, function()
-    do return AwakerDataUtils.GetAwakerBust, data.tid end
-    return AwakerDataUtils.GetAwakerBust, data.tid, data.curSkin
+    return AwakerDataUtils.GetAwakerBust(data.tid, data.curSkin)
   end)
   binder:BindToImage(ui.Image_D_Quality_Color, function()
-    do return AwakerDataUtils.GetAwakerQualityColor end
-    return AwakerDataUtils.GetAwakerQualityColor, data.tid
+    return AwakerDataUtils.GetAwakerQualityColor(data.tid)
   end)
   binder:BindToText(ui.Text_Level, function()
-    do return AwakerDataUtils.GetSortTypeTagContent, self.model.sortType, data end
-    return AwakerDataUtils.GetSortTypeTagContent, self.model.sortType, data, data.level
+    return AwakerDataUtils.GetSortTypeTagContent(self.model.sortType, data, data.level)
   end)
   binder:BindToVisible(ui.Image_Select, function()
     if not self.model.singleChoose then
       return false
     end
-    do return table.contains, self.model.chooseAwakers end
-    return table.contains, self.model.chooseAwakers, data.tid
+    return table.contains(self.model.chooseAwakers, data.tid)
   end)
   binder:BindToVisible(ui.Image_Select_Bg, function()
     if self.model.singleChoose then
       return false
     end
-    do return table.contains, self.model.chooseAwakers end
-    return table.contains, self.model.chooseAwakers, data.tid
+    return table.contains(self.model.chooseAwakers, data.tid)
   end)
   binder:BindToVisible(ui.Image_Collect, function()
-    do return AwakerDataUtils.GetAwakerCollectStateByTid end
-    return AwakerDataUtils.GetAwakerCollectStateByTid, data.tid
+    return AwakerDataUtils.GetAwakerCollectStateByTid(data.tid)
   end)
   local isNotOwnedAwaker = data.state ~= CommonDefine.AwakerState.Owned
   if data.state == nil then
@@ -261,8 +252,7 @@ function SocialPlayerChooseAwakerPanel:_BindAwakerFavor(binder, ui, data)
     return
   end
   binder:BindToVisible(ui.Image_AwakerFavor, function()
-    do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, data.tid end
-    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, data.tid, data
+    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(data.tid, data, true)
   end)
 end
 
@@ -282,8 +272,7 @@ function SocialPlayerChooseAwakerPanel:_BindPotencyShow(binder, ui, awakerData)
   end)
   binder:BindToVisible(ui.UI_Common_Item_Potency, function()
     local awakerTid = awakerData.tid
-    do return AwakerDataUtils.HasOwnedAwaker end
-    return AwakerDataUtils.HasOwnedAwaker, awakerTid
+    return AwakerDataUtils.HasOwnedAwaker(awakerTid)
   end)
 end
 
@@ -303,8 +292,7 @@ function SocialPlayerChooseAwakerPanel:_BindButtons(binder)
     if self.model.singleChoose and self.initData.sameChosenAsEmpty == true and self.model.chooseAwakers[1] == self.initData.chosenAwakers[1] then
       return self.initData.sameChosenConfirmText or "下场"
     end
-    do return LT.Text end
-    return LT.Text, "Formation_Fast_Sure_Btn"
+    return LT.Text("Formation_Fast_Sure_Btn")
   end)
 end
 

@@ -152,8 +152,7 @@ function CommentBaseMO:GetCardStarCount()
 end
 
 function CommentBaseMO:GetPlayerIcon()
-  do return ItemDataUtils.GetAvatarIcon end
-  return ItemDataUtils.GetAvatarIcon, self.playerIcon
+  return ItemDataUtils.GetAvatarIcon(self.playerIcon)
 end
 
 function CommentBaseMO:GetPlayerAvatarFrame()

@@ -3,22 +3,22 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_StageData = readonly({
   StageData_51626_Name = {
-    Text = "Contador Máximo"
+    Text = "Contra-ataque máximo"
   },
   StageData_51627_Name = {
-    Text = "Maior dano por turno"
+    Text = "Máximo de dano por turno"
   },
   StageData_51628_Name = {
     Text = "Número de ativações de Resistência à Morte"
   },
   StageData_51629_Name = {
-    Text = "Máximo de Veneno"
+    Text = "Envenenamento máximo"
   },
   StageData_51630_Name = {
-    Text = "Vida Restante Final"
+    Text = "Vida restante final"
   },
   StageData_51631_Name = {
-    Text = "Aritmética Máxima Exausto por turno"
+    Text = "Consumo máximo de aritmética em uma única rodada"
   },
   StageData_51632_Name = {
     Text = "Número de turnos na batalha final"
@@ -27,34 +27,34 @@ local Text_StageData = readonly({
     Text = "Usos da Entidade de Conhecimento de Emergência"
   },
   StageData_51634_Desc = {
-    Text = "Todos os tipos de carta serão contabilizados."
+    Text = "Todos os tipos de cartas serão contabilizados"
   },
   StageData_51634_Name = {
-    Text = "Total de Cartões Jogados"
+    Text = "Total de Cartas Jogadas"
   },
   StageData_51635_Desc = {
-    Text = "Todos os tipos de carta serão contabilizados."
+    Text = "Todos os tipos de cartas serão contabilizados"
   },
   StageData_51635_Name = {
-    Text = "Número máximo de cartas jogáveis por turno"
+    Text = "Máximo de cartas por turno"
   },
   StageData_51636_Name = {
-    Text = "Exaustão Total de Aritmética"
+    Text = "Custo total de computação"
   },
   StageData_59164_Desc = {
-    Text = "Número total de rodadas de batalha"
+    Text = "Total de turnos em todas as batalhas"
   },
   StageData_59164_Name = {
     Text = "Total de turnos"
   },
   StageData_59165_Desc = {
-    Text = "Valor máximo de dano por tentáculo para nosso lado em todas as batalhas"
+    Text = "O maior valor do dano de tentáculo individual em todas as batalhas"
   },
   StageData_59165_Name = {
-    Text = "Maior Dano de Tentáculo"
+    Text = "Dano de tentáculo máximo"
   },
   StageData_59166_Desc = {
-    Text = "Maior valor de Força do nosso lado em todas as batalhas"
+    Text = "O valor máximo de poder em todas as batalhas"
   },
   StageData_59166_Name = {
     Text = "Força máxima"

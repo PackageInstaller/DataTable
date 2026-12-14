@@ -696,22 +696,22 @@ local Text_MonsterConfig = readonly({
     Text = "ฝูงแมงมุมเย็น"
   },
   MonsterConfig_131421_Desc = {
-    Text = "พวกมันเลียนแบบท่าทางการเดินของแมงมุมเย็น แต่ไม่มีสายใยให้เกาะยึด บ่าวไร้นาย รับใช้อนาคตที่ถูกลบทิ้งไปแล้ว"
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "ฝูงแมงมุมนรกลึก"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "กลุ่มของแมงมุมเย็น อนุภาคแห่งใยชะตากรรม สิ่งที่ร่างแมงมุมจำนวนมากรวมตัวกันเป็นนั้น คือตัวชะตากรรมเอง"
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "ฝูงแมงมุมเย็น"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "พวกมันเลียนแบบท่าทางการเดินของแมงมุมเย็น แต่ไม่มีสายใยให้เกาะยึด บ่าวไร้นาย รับใช้อนาคตที่ถูกลบทิ้งไปแล้ว"
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "ฝูงแมงมุมนรกลึก"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "กลุ่มของแมงมุมเย็น อนุภาคแห่งใยชะตากรรม สิ่งที่ร่างแมงมุมจำนวนมากรวมตัวกันเป็นนั้น คือตัวชะตากรรมเอง"
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "ฝูงแมงมุมเย็น"
   },
   MonsterConfig_131424_Desc = {
     Text = "กลุ่มของแมงมุมเย็น อนุภาคแห่งใยชะตากรรม สิ่งที่ร่างแมงมุมจำนวนมากรวมตัวกันเป็นนั้น คือตัวชะตากรรมเอง"
@@ -720,10 +720,10 @@ local Text_MonsterConfig = readonly({
     Text = "ฝูงแมงมุมเย็น"
   },
   MonsterConfig_131425_Desc = {
-    Text = "กลุ่มของแมงมุมเย็น อนุภาคแห่งใยชะตากรรม สิ่งที่ร่างแมงมุมจำนวนมากรวมตัวกันเป็นนั้น คือตัวชะตากรรมเอง"
+    Text = "พวกมันเลียนแบบท่าทางการเดินของแมงมุมเย็น แต่ไม่มีสายใยให้เกาะยึด บ่าวไร้นาย รับใช้อนาคตที่ถูกลบทิ้งไปแล้ว"
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "ฝูงแมงมุมเย็น"
+    Text = "ฝูงแมงมุมนรกลึก"
   },
   MonsterConfig_131426_Desc = {
     Text = "พวกมันเลียนแบบท่าทางการเดินของแมงมุมเย็น แต่ไม่มีสายใยให้เกาะยึด บ่าวไร้นาย รับใช้อนาคตที่ถูกลบทิ้งไปแล้ว"
@@ -744,16 +744,16 @@ local Text_MonsterConfig = readonly({
     Text = "ฝูงแมงมุมนรกลึก"
   },
   MonsterConfig_131429_Desc = {
-    Text = "พวกมันเลียนแบบท่าทางการเดินของแมงมุมเย็น แต่ไม่มีสายใยให้เกาะยึด บ่าวไร้นาย รับใช้อนาคตที่ถูกลบทิ้งไปแล้ว"
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "ฝูงแมงมุมนรกลึก"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "กลุ่มของแมงมุมเย็น อนุภาคแห่งใยชะตากรรม สิ่งที่ร่างแมงมุมจำนวนมากรวมตัวกันเป็นนั้น คือตัวชะตากรรมเอง"
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "ฝูงแมงมุมเย็น"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "พวกมันเลียนแบบท่าทางการเดินของแมงมุมเย็น แต่ไม่มีสายใยให้เกาะยึด บ่าวไร้นาย รับใช้อนาคตที่ถูกลบทิ้งไปแล้ว"
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "ฝูงแมงมุมนรกลึก"
   },
   MonsterConfig_131431_Desc = {
     Text = "พวกมันเลียนแบบท่าทางการเดินของแมงมุมเย็น แต่ไม่มีสายใยให้เกาะยึด บ่าวไร้นาย รับใช้อนาคตที่ถูกลบทิ้งไปแล้ว"
@@ -1761,13 +1761,13 @@ local Text_MonsterConfig = readonly({
     Text = "「ความทรงจำแห่งท้องทะเล」"
   },
   MonsterConfig_14091_Desc = {
-    Text = "ผู้เปลี่ยนรูปเลือกใช้ร่างนี้ ทั้งเก่าแก่และคงอยู่ตลอดไป ระวังการโจมตีแบบอาศัยเกาะกินของพวกมันให้ดี。"
+    Text = "เหล่าผู้เปลี่ยนร่างเลือกกายเนื้อนี้ ทั้งเก่าแก่และยืนยง ระวังการโจมตีแบบปรสิตของพวกมัน."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "สิ่งมีชีวิตในทะเล"
   },
   MonsterConfig_14092_Desc = {
-    Text = "ผู้เปลี่ยนรูปเลือกใช้ร่างนี้ ทั้งคล่องแคล่วและแข็งแกร่ง ระวังการโจมตีแบบปรสิตของพวกมันให้ดี。"
+    Text = "เหล่าผู้เปลี่ยนร่างเลือกกายเนื้อนี้ ทั้งปราดเปรียวและทนทาน ระวังการโจมตีแบบปรสิตของพวกมัน."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "สิ่งมีชีวิตในทะเล"
@@ -2100,8 +2100,92 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "ฝูงล่าฮาติ"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "「หนอนยักษ์กลืนกิน」"
+  MonsterConfig_150109_Desc = {
+    Text = "พระองค์คือความปรารถนา. พระองค์คือความตะกละ. พระองค์คือความโลภ.\nพระองค์คือขุนเขา."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "「หนอนแห่งขุนเขา」"
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "อสูรกัดกร่อนภาชนะ"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "อสูรกัดกร่อนภาชนะ"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "อสูรกัดกร่อนพืช B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "อสูรกัดกร่อนพืช A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "อสูรกัดกร่อนพืชชั้นยอด"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "หัวหน้าอสูรกัดกร่อนพืช"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "อสูรกัดกร่อนพืช A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "อสูรกัดกร่อนพืช B"
+  },
+  MonsterConfig_153213_MonsterName = {
+    Text = "เนเฟรีย"
+  },
+  MonsterConfig_153987_MonsterName = {
+    Text = "ข้อความตัวแทนชั่วคราว"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "ข้อความตัวแทนชั่วคราว"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "ข้อความตัวแทนชั่วคราว"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "ข้อความชั่วคราว"
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "ข้อความตัวแทนชั่วคราว"
   },
   MonsterConfig_20789_Desc = {
     Text = "นักเรียนมิซากะที่ถูกการหลอมกร่อนโดยลาวาหลอมละลาย มีสภาพร่างกายที่น่าเวทนา。"

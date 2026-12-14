@@ -139,7 +139,7 @@ local Text_State = readonly({
     Text = "力の減少を受けた場合、現在の点数の50%が減少する。"
   },
   State_100619_Name = {
-    Text = "衰弱耐性"
+    Text = "衰弱抵抗"
   },
   State_100621_Desc = {
     Text = "1点ごとにプレイヤーの基礎ダメージが15%減少し、その後の航路を示す。"
@@ -160,10 +160,10 @@ local Text_State = readonly({
     Text = "失われた古都"
   },
   State_100644_Desc = {
-    Text = "ターゲットの力を恒久的に減少させ、同等の量の力を得る。"
+    Text = "対象の力を永久に減少させ、同量の力を獲得。"
   },
   State_100644_Name = {
-    Text = "<TouquKeywords: 永久盗む>"
+    Text = "<TouquKeywords: 盗む>"
   },
   State_100647_Desc = {
     Text = "すべてのダメージを無効化する。"
@@ -213,7 +213,7 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:命輪>：「スキル」前とターン終了時、<HPAndShieldMax:ライフとシールドが最も高い>敵に <Damage:[Damage:StateArg1]> スタックの<PVPCorrosionKeywords:罪印>を付与する。"
   },
   State_117212_Name = {
-    Text = "歪んだ騎士詩"
+    Text = "歪んだ騎士の詩"
   },
   State_117213_Desc = {
     Text = "<PVPWeaponKeywords:命輪>：「スキル」とターン終了時、狂気が最も高い敵に[StateArg1]の<PVPfengsuoKeywords:バーストロック>を与える。"
@@ -315,7 +315,7 @@ local Text_State = readonly({
     Text = "魚群が飛び跳ねる追加発動"
   },
   State_117883_Desc = {
-    Text = "5点に達すると、すべての覚醒体を即座に封印し、行動予測は「リモリアの栄光!+」に転換する。"
+    Text = "5点に達すると、即座にすべての覚醒体に1層<Exalt_Seal:狂気の封印>を付与し、行動予測を「レムリアの栄光！+」に変更する。"
   },
   State_117883_Name = {Text = "呼び声"},
   State_117885_Desc = {
@@ -535,7 +535,7 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:運命の札>：全体の味方の「攻撃」のダメージが[StateArg1]%増加する。"
   },
   State_119061_Name = {
-    Text = "理性の灯"
+    Text = "理性の灯火"
   },
   State_119063_Desc = {
     Text = "5点に達すると、行動予測は「リモリアの栄光！」に転換する。"
@@ -552,7 +552,7 @@ local Text_State = readonly({
     Text = "相互契約：リモリア"
   },
   State_119077_Desc = {
-    Text = "「呼び声」が5点に達すると、即座にすべての覚醒体を封印する。"
+    Text = "「呼びかけ」が5点に達すると、即座にすべての覚醒体に1層<Exalt_Seal:狂気の封印>を付与する。"
   },
   State_119077_Name = {
     Text = "ミリアム覚醒！"
@@ -653,9 +653,6 @@ local Text_State = readonly({
   State_119366_Desc = {
     Text = "放棄してから再び手に戻った"
   },
-  State_119366_Name = {
-    Text = "放棄してから再び手に戻った"
-  },
   State_119367_Name = {
     Text = "生命儀式カウント"
   },
@@ -742,7 +739,7 @@ local Text_State = readonly({
     Text = "聖像の呪い無効化：衰亡の哀しみ"
   },
   State_119749_Desc = {
-    Text = "プレイヤーのターン開始時、点数と同数の手札に1点の<SlowIconKeywords:遅延>を付与する。"
+    Text = "プレイヤーのターン開始時、「<Abyssallock:夢境の桎梏>」スタック数と同数の手札に1点の<SlowIconKeywords:遅延>を付与する。"
   },
   State_119749_Name = {
     Text = "夢の束縛"
@@ -778,7 +775,7 @@ local Text_State = readonly({
     Text = "聖像の呪い無効化：愚者の嘆き"
   },
   State_119757_Desc = {
-    Text = "プレイヤーのターン開始時、点数と同数の手札に1点の<SlowIconKeywords:遅延>を付与する。「楽園の帷」がアクティブダメージによって破壊されるたびに1点減少し、破壊した覚醒体を1ターン「完全封印」する。"
+    Text = "プレイヤーのターン開始時、「<Abyssallock:夢境の桎梏>」スタック数と同数の手札に1点の<SlowIconKeywords:遅延>を付与する。「楽園の帷」がアクティブダメージによって破壊されるたびに1点減少し、破壊した覚醒体を1ターン「完全封印」する。"
   },
   State_119757_Name = {
     Text = "夢の束縛"
@@ -996,13 +993,13 @@ local Text_State = readonly({
   State_121151_Name = {
     Text = "<SeastriderCurse:海踊人の呪い>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "全ての敵にマイナス<PVPWonderfulEffectKeywords:奇妙效果>を与え、効果が2回発動します"
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "2枚のカードを引き、2算力を得ます"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "全ての味方にプラス<PVPWonderfulEffectKeywords:奇妙效果>を与え、効果が2回発動します"
   },
   State_121213_Desc = {
@@ -1017,16 +1014,16 @@ local Text_State = readonly({
   State_121365_Desc = {
     Text = "追加で[Layer]%の触腕ダメージを受ける。"
   },
-  State_121377_Name = {
+  State_121377_Desc = {
     Text = "<RetainIconKeywords:保持>：ターン開始時に500キーエネルギーを獲得"
   },
-  State_121378_Name = {
+  State_121378_Desc = {
     Text = "<RetainIconKeywords:保持>：すべての覚醒体のライフ回復効果と獲得するシールドが40%増加"
   },
-  State_121380_Name = {
+  State_121380_Desc = {
     Text = "<RetainIconKeywords:保持>：すべての覚醒体が獲得する狂気が50%増加"
   },
-  State_121719_Name = {
+  State_121719_Desc = {
     Text = "<RippleKeywords:余波>：カードを1枚引き、[DescArg1]点の一時的な<PowerIconKeywords:力>を獲得"
   },
   State_121734_Desc = {
@@ -1072,7 +1069,7 @@ local Text_State = readonly({
     Text = "怪奇の奔流"
   },
   State_121797_Desc = {
-    Text = "与えるすべてのダメージ・回復・シールド効果を10％低下させる。上限2層、解除不可。痴醉を最後に付与した者が死亡すると、付与された者のすべての痴醉が解除される。"
+    Text = "与えるすべてのダメージ・回復・シールド効果を10％低下させる。上限2層、解除不可。<StatusApplier:>を撃破すると、付与された者のすべての痴醉が解除される。"
   },
   State_121797_Name = {
     Text = "<PVPLostSoulKeyWords:酔い痴れ>"
@@ -1090,7 +1087,7 @@ local Text_State = readonly({
   State_121850_Name = {
     Text = "ゴリアテ・支援"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:余波>：2枚のカードを引く"
   },
   State_121878_Name = {
@@ -1101,10 +1098,10 @@ local Text_State = readonly({
   },
   State_122428_Name = {Text = "未覚醒"},
   State_122431_Desc = {
-    Text = "ムシェットがブロックされなかったダメージを与えた時、2点の<Monster_Fervor:一時的な熱狂>を獲得する。"
+    Text = "ムシェットがブロックされなかったダメージを与えた時、2点の<Monster_Fervor:一時的な狂熱>を獲得する。"
   },
   State_122431_Name = {
-    Text = "霧境の遺脈"
+    Text = "霧境の血脈"
   },
   State_122441_Desc = {
     Text = "<PVPWeaponKeywords:運命の札>：装備時に3点の<PVPReciprocalKeywords:カウントダウン>を獲得。"
@@ -1142,7 +1139,7 @@ local Text_State = readonly({
   State_122654_Name = {
     Text = "毎ターン開始時と行動終了後、空のプレイヤーの山札のリセットを試みる。もし空でない場合はリセットしない。__「開発用」"
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:再会の願い>"
   },
   State_122707_Desc = {
@@ -1158,13 +1155,13 @@ local Text_State = readonly({
     Text = "「交換所」で初めて「刻印」を購入するか、「灰燼遺跡」で初めて割引商品を購入する時、<WeaponEffect_Num:[StateArg1]%>の確率で必要な黒章のコストが0になる。各探索で最大1回有効。"
   },
   State_123177_Desc = {
-    Text = "ターン開始時に解除する。10点に達した後にカードを使用すると即座に行動し、「一時的な熱狂」を除去し、行動予測を「人間爆破」に転換する。"
+    Text = "ターン開始時にクリアされる。10点に達した後、次にカードを使用した時、ムシェットは即座に行動し、「一時的な狂熱」を除去して、行動予測「人間爆破」に追加する。"
   },
   State_123177_Name = {
-    Text = "一時的な熱狂"
+    Text = "一時的な狂熱"
   },
   State_123178_Desc = {
-    Text = "<Guaiwusiwangdikang: 死亡抵抗>発動時のライフ回復効果が5倍になる。敵がカードを1枚使用するたびに、自身は1点<Monster_Fervor:一時的な熱狂>を獲得する。"
+    Text = "<Guaiwusiwangdikang: 死亡抵抗>のライフ回復効果が5倍に増加する。敵がカードを1枚使用するたび、自身が1点<Monster_Fervor:一時的な狂熱>を獲得する。"
   },
   State_123178_Name = {
     Text = "不機嫌な寝起き"
@@ -1198,7 +1195,7 @@ local Text_State = readonly({
     Text = "唯一装備：装備者の「狂気解放」と「追撃」が与える基礎ダメージが<WeaponEffect_Num:[StateArg1]%>増加する。このターン中に任意の覚醒体の「攻撃」を使用後、装備者の「攻撃」ダメージが装備者の攻撃力の<WeaponEffect_Num:[StateArg2]%>分一時的に増加する。この効果は1ターンにつき最大8回まで有効。"
   },
   State_123521_WeaponDesc = {
-    Text = "装備者の「狂気解放」と「追撃」が与える基礎ダメージが<WeaponEffect_Num:[StateArg1]%>増加する。このターン中に任意の覚醒体の「攻撃」を使用後、装備者の「攻撃」ダメージが装備者の攻撃力の<WeaponEffect_Num:[StateArg2]%>分一時的に増加する。この効果は1ターンにつき最大8回まで有効。"
+    Text = "装備者の「狂気解放」と「追撃」が与える基礎ダメージが<WeaponEffect_Num:[StateArg1]%>増加する。このターン中に任意の覚醒体の「攻撃」を使用後、装備者の「攻撃」ダメージが装備者の攻撃力の<WeaponEffect_Num:[DescArg2]%>分一時的に増加する。この効果は1ターンにつき最大8回まで有効。"
   },
   State_123810_Desc = {
     Text = "敵の行動予測を「行動不能」に置き換える。"
@@ -1222,13 +1219,13 @@ local Text_State = readonly({
     Text = "次のターン開始時、[Layer]点の行動力を獲得。"
   },
   State_124010_Name = {
-    Text = "遅延行動力"
+    Text = "遅延・行動力"
   },
   State_124024_Desc = {
-    Text = "このターンに「攻撃」を[Layer]枚使用すると、「ドラマティックな出会い」を[DescArg1]回発動する。"
+    Text = "このターンに「攻撃」を[Layer]枚使用すると、「運命的な出会い」を[DescArg1]回発動する。"
   },
   State_124024_Name = {
-    Text = "ドラマチックな出会い"
+    Text = "運命的な出会い"
   },
   State_124034_Desc = {
     Text = "すべての覚醒体の「攻撃」のダメージが[StateArg1]増加する。[Layer]ターン持続。"
@@ -1371,7 +1368,7 @@ local Text_State = readonly({
     Text = "リスニングテスト2"
   },
   State_124748_Desc = {
-    Text = "敵が<BurningKeywords:燃焼>の付与されたカードを使用した時、自身に1点の<MonsterExFlameKeywords:爆炎>を付与し、[DescArg1]点の<PowerIconKeywords:力>が一時的に減少する。"
+    Text = "敵が<BurningKeywords:燃焼>の付与されたカードを使用した時、自身に1点の<MonsterExFlameKeywords:爆炎>を付与し、[DescArg1]点の<ExhaustionIconKeywords:力>が一時的に減少する。"
   },
   State_124748_Name = {
     Text = "不滅の炎"
@@ -1456,7 +1453,7 @@ local Text_State = readonly({
   },
   State_124887_Name = {Text = "織る"},
   State_124888_Desc = {
-    Text = "カードを発射するたびに敵の手札にあるランダムな「スキル」に変化し、その行動力消費 -2。"
+    Text = "カードを使用するごとに、敵の手札のランダムな「スキル」に変化し、そのカードの行動力消費を1減少させる。"
   },
   State_124888_Name = {
     Text = "<CardKeyWord:予言>"
@@ -1467,7 +1464,7 @@ local Text_State = readonly({
   State_124890_Name = {
     Text = "永世に紡ぐ網"
   },
-  State_124892_Name = {
+  State_124892_Desc = {
     Text = "<CardKeyWord:予言>"
   },
   State_124916_Desc = {
@@ -1533,7 +1530,7 @@ local Text_State = readonly({
     Text = "四翼の芽生え"
   },
   State_125928_Desc = {
-    Text = "指令カードを使用した後、対応する覚醒体の狂気解放とすべての指令カードを2ターン封印する。"
+    Text = "指令カードを発射した後、対応する覚醒体の狂気解放とすべてのカードを2ターン封印する。"
   },
   State_125928_Name = {
     Text = "時を貫く翼"
@@ -1561,7 +1558,7 @@ local Text_State = readonly({
     Text = "引いた時、自身に1点の「虚弱」を付与する。使用後、すべての敵に1点の「虚弱」を付与する。売却不可。"
   },
   State_125937_Desc = {
-    Text = "指令カードを使用した後、対応する覚醒体の狂気解放とすべての指令カードを2ターン封印する。"
+    Text = "指令カードを発射した後、対応する覚醒体の狂気解放とすべてのカードを2ターン封印する。"
   },
   State_125937_Name = {
     Text = "時を貫く翼"
@@ -1686,7 +1683,7 @@ local Text_State = readonly({
     Text = "このターン、[Layer]枚の「傲慢の刃」が2回発動する。"
   },
   State_126677_Name = {
-    Text = "太古の鯨鳴"
+    Text = "悠久なる鯨の歌"
   },
   State_126678_WeaponDesc = {
     Text = "くじらとびのすべてのダメージ回数＋1。"
@@ -1976,10 +1973,10 @@ local Text_State = readonly({
     Text = "暴怒の繭"
   },
   State_128692_Desc = {
-    Text = "アクティブダメージまたは触腕ダメージを受けた時、同量の「古の残り火」を除去し、除去した量の300%のライフを失う。その他のダメージを受けた場合は半分を除去する。「古の残り火」の点数は毎ターンリセットされる。"
+    Text = "アクティブダメージまたは触腕ダメージを受けた後、同量の「旧日の燃えかす」を除去し、除去量の300%のライフを失う。その他のダメージを受けた場合は半分を除去する。「旧日の燃えかす」の点数は毎ターンリセットされる。「旧日の燃えかす」がすべて除去された後、50点の「堅固」を獲得する。"
   },
   State_128692_Name = {
-    Text = "<AshesPastKeyWord:古の残り火>"
+    Text = "<AshesPastKeyWord:旧日の燃えかす>"
   },
   State_128695_Name = {
     Text = "状態@錯乱の運命意図マーク"
@@ -2099,13 +2096,10 @@ local Text_State = readonly({
   State_130387_Name = {
     Text = "運命の葬儀"
   },
-  State_130388_Name = {
+  State_130388_Desc = {
     Text = "<RetainIconKeywords:保持>：[DescArg1]キーエネルギーを獲得"
   },
   State_130389_Desc = {
-    Text = "使用後、すべての覚醒体は[DescArg1]狂気を獲得"
-  },
-  State_130389_Name = {
     Text = "使用後、すべての覚醒体は[DescArg1]狂気を獲得"
   },
   State_130390_Desc = {
@@ -2428,7 +2422,7 @@ local Text_State = readonly({
   State_132669_Name = {
     Text = "命定超次元α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "「24」の指令カードの人格効果ボーナスが2倍になる。「24」が狂気解放を発動した後、このターンの人格効果の2倍ボーナスは無効になる。"
   },
   State_132891_Desc = {
@@ -2474,7 +2468,7 @@ local Text_State = readonly({
     Text = "<CutKeywords:運命の裁き>"
   },
   State_133395_Desc = {
-    Text = "次に使用する指令カード[Layer]枚は「次元転移」を発動する。"
+    Text = "次に発射する [Layer] 枚の指令カードは「次元シャトル」を発動する。"
   },
   State_133395_Name = {
     Text = "次元転移"
@@ -2508,12 +2502,6 @@ local Text_State = readonly({
   },
   State_133994_Name = {
     Text = "特異点プリズム"
-  },
-  State_133998_Desc = {
-    Text = "このカードが与えるダメージ、シールド、力の増減が[DescArg2]%増加し、触腕ダメージ、ライフ回復、毒、反撃の最終効果が [DescArg1]%増加する。ターン終了時または使用後に解除される。"
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:一時的な強化 [DescArg1]>"
   },
   State_133999_Desc = {
     Text = "1層ごとにこのカードが与えるダメージ、固定力と触腕ダメージ上昇、固定毒、固定カウンターの最終効果が2％上昇；固定シールド、固定ライフ回復、力減少の最終効果が1％上昇し、ターン終了時または発射後に除去される。"
@@ -2582,7 +2570,7 @@ local Text_State = readonly({
     Text = "装備者が与えるシールドが<WeaponEffect_Num:[StateArg1]%>増加する。装備者が「追撃」を発動時、+<WeaponEffect_Num:[StateArg2]%>の一時強化、毎ターン最大5回まで累積可能。「次元転移」の発動時、装備者は<WeaponEffect_Num:[StateArg3]>狂気を獲得。"
   },
   State_134237_Desc = {
-    Text = "アラクネが運命を紡いで引き出した糸筋、最大[DescArg1]層。狂気爆発で消費して「<DerivativeCardKeywords_144:無尽の糸筋>」追撃を発動できる。「織命」は次の戦闘に引き継がれる。"
+    Text = "アラクネが運命を紡ぎ出した糸。最大[DescArg1]点。狂気解放で消費し、追撃「<DerivativeCardKeywords_144:無限の糸>」を発動できる。「織命」は次の戦闘に引き継がれる。"
   },
   State_134237_Name = {Text = "織命"},
   State_134240_Desc = {
@@ -2616,7 +2604,7 @@ local Text_State = readonly({
     Text = "装備者が与えるシールドが<WeaponEffect_Num:[StateArg1]%>増加する。装備者が「追撃」を発動時、<WeaponEffect_Num:[StateArg2]%>の一時的な強化を増加し、毎ターン最大5回まで累積可能。"
   },
   State_134384_Desc = {
-    Text = "次に使用する指令カード[Layer]枚は「次元転移」を発動する。"
+    Text = "次に発射する [Layer] 枚の指令カードは「次元シャトル」を発動する。"
   },
   State_134384_Name = {
     Text = "次元転移"
@@ -2633,17 +2621,17 @@ local Text_State = readonly({
   State_134391_Name = {
     Text = "<SingularityKeywords3:次元転移>"
   },
-  State_135232_Name = {
-    Text = "<AwakerCard_24Lost:<SingularityKeywords:特異点跳躍>：本ターンの残り時間内に他の覚醒体がコマンドカードを出した後、1層の<SilkKeywords:織命>を消費して「<DerivativeCardKeywords_137:無尽の糸>」追撃を発動>"
+  State_135232_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:特異点跳躍>：本ターンの残り時間内に他の覚醒体がコマンドカードを出した後、1層の<SilkKeywords:織命>を消費して「<DerivativeCardKeywords_144:無尽の糸>」追撃を発動>"
   },
-  State_135233_Name = {
-    Text = "<SingularityKeywords:特異点跳躍>：本ターンの残り時間内に他の覚醒体がコマンドカードを出した後、1層の<SilkKeywords:織命>を消費して「<DerivativeCardKeywords_137:無尽の糸>」追撃を発動"
+  State_135233_Desc = {
+    Text = "<SingularityKeywords:特異点跳躍>：本ターンの残り時間内に他の覚醒体がコマンドカードを出した後、1層の<SilkKeywords:織命>を消費して「<DerivativeCardKeywords_144:無尽の糸>」追撃を発動"
   },
-  State_135919_Name = {
-    Text = "<AwakerCard_24Lost:<SingularityKeywords:特異点跳躍>：本ターンの残り時間内に他の覚醒体がコマンドカードを出した後、1層の<SilkKeywords:織命>を消費して「<DerivativeCardKeywords_137:無尽の糸>」追撃を発動>"
+  State_135919_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:特異点跳躍>：本ターンの残り時間内に他の覚醒体がコマンドカードを出した後、1層の<SilkKeywords:織命>を消費して「<DerivativeCardKeywords_144:無尽の糸>」追撃を発動>"
   },
-  State_135920_Name = {
-    Text = "<SingularityKeywords:特異点跳躍>：本ターンの残り時間内に他の覚醒体がコマンドカードを出した後、1層の<SilkKeywords:織命>を消費して「<DerivativeCardKeywords_137:無尽の糸>」追撃を発動"
+  State_135920_Desc = {
+    Text = "<SingularityKeywords:特異点跳躍>：本ターンの残り時間内に他の覚醒体がコマンドカードを出した後、1層の<SilkKeywords:織命>を消費して「<DerivativeCardKeywords_144:無尽の糸>」追撃を発動"
   },
   State_135921_Desc = {
     Text = "覚醒体が与えるダメージが25%増加する。"
@@ -2670,10 +2658,10 @@ local Text_State = readonly({
     Text = "<KaiHuajishu:羽種>"
   },
   State_139688_Desc = {
-    Text = "チームユニーク：行動力上限 +1、同種の効果は重複不可。装備者の基礎狂気が10点ごとに、与える固定<Corrosion:侵蝕>効果が <WeaponEffect_Num:[StateArg1]%> 上昇し、与える胎児融合が <WeaponEffect_Num:[Float:StateArg2]％> 上昇する。"
+    Text = "チームユニーク：行動力上限 +1、同種の効果は重複不可。装備者の基礎狂気が 10 点ごとに、与える固定<Corrosion:侵蝕>効果が <WeaponEffect_Num:[StateArg1]%> 上昇し、与える<EmbryoFusionIconKeywords:胎児融合>が <WeaponEffect_Num:[Float:StateArg2]％> 上昇する。"
   },
   State_139688_WeaponDesc = {
-    Text = "行動力上限 +1、同種の効果は重複不可。装備者の基礎狂気が10点ごとに、与える固定<Corrosion:侵蝕>効果が <WeaponEffect_Num:[StateArg1]%> 上昇し、与える胎児融合が <WeaponEffect_Num:[Float:StateArg2]％> 上昇する。"
+    Text = "行動力上限 +1、同種の効果は重複不可。装備者の基礎狂気が 10 点ごとに、与える固定<Corrosion:侵蝕>効果が <WeaponEffect_Num:[StateArg1]%> 上昇し、与える<EmbryoFusionIconKeywords:胎児融合>が <WeaponEffect_Num:[Float:StateArg2]％> 上昇する。"
   },
   State_139689_Desc = {
     Text = "チームユニーク：「猩紅炉」使用後、装備者は基礎狂気の<WeaponEffect_Num:[StateArg1]%>に相当する狂気を獲得する。3ターンクールダウン。"
@@ -2682,7 +2670,7 @@ local Text_State = readonly({
     Text = "「猩紅炉」使用後、装備者は基礎狂気の <WeaponEffect_Num:[StateArg1]%> に相当する狂気を獲得する。3ターンクールダウン。"
   },
   State_139977_Desc = {
-    Text = "このラウンドに「打撃」を使用した場合、「打撃」+ [DescArg1]％ ダメージ貫通；使用しなかった場合、ラウンド終了時 +[Layer] バリア。"
+    Text = "このターン中、「打撃」は対象の背後の敵にも半分のダメージを与える。「打撃」を発射しなかった場合、ターン終了時に +[Layer] バリアを獲得する。"
   },
   State_139977_Name = {Text = "星獣"},
   State_140063_Desc = {
@@ -2699,7 +2687,7 @@ local Text_State = readonly({
     Text = "1スタック毎に、この覚醒体の今ターン次の狂気解放が与えるダメージ、固定シールド、固定ライフ回復、固定力、力減少、触腕ダメージアップ、固定毒、固定反撃の最終効果が1％上昇する。"
   },
   State_140135_Name = {
-    Text = "<BreedingKeywords2:繁殖祭典>"
+    Text = "<BreedingKeywords1:繁殖祭典>"
   },
   State_140186_WeaponDesc = {
     Text = "くじらとびのすべてのダメージ回数＋1。"
@@ -2754,7 +2742,7 @@ local Text_State = readonly({
     Text = "プレイヤー認知失調所持カウント"
   },
   State_140650_Desc = {
-    Text = "毎ターン最初の3回「認知錯乱」付きの指令カードを使用すると、サヤは [Layer] ポイントの狂気を獲得する。"
+    Text = "毎ターン初めて「認知錯乱」を持つ指令カードを3回使用した後、沙耶は[Layer]狂気を獲得する。"
   },
   State_140650_Name = {
     Text = "認知改造"
@@ -2766,7 +2754,7 @@ local Text_State = readonly({
     Text = "待機エフェクト"
   },
   State_140653_Desc = {
-    Text = "このカードの行動力消費は10%の確率で-2、25%の確率で-1、30%の確率で変化なし、25%の確率で+1、10%の確率で+2となる。発射または破棄後にこのステータスを除去する"
+    Text = "このカードの行動力消費は10%の確率で-2、25%の確率で-1、30%の確率で変化なし、25%の確率で+1、10%の確率で+2となる。ｋのカードを使用または捨てると、この状態を解除。"
   },
   State_140653_Name = {
     Text = "<ExclamationPointColour:認知失調>"
@@ -2778,19 +2766,19 @@ local Text_State = readonly({
     Text = "待機エフェクト"
   },
   State_140655_Desc = {
-    Text = "このカードは融蝕に覆われてテキストを確認できず、行動力消費は10%の確率で-2、25%の確率で-1、30%の確率で変化なし、25%の確率で+1、10%の確率で+2となる。発射または破棄後にこのステータスを除去する。"
+    Text = "このカードの文字はすべて融蝕文字として表示される。カードの行動力消費は10%の確率で-2、25%の確率で-1、30%の確率で変化なし、25%の確率で+1、10%の確率で+2となる。このカードを使用または捨てると、この状態を解除。"
   },
   State_140655_Name = {
     Text = "<ErosionColorInkKeywords:認知錯乱>"
   },
   State_140656_Desc = {
-    Text = "このカードの行動力消費は10%の確率で-2、25%の確率で-1、30%の確率で変化なし、25%の確率で+1、10%の確率で+2となる。発射または破棄後にこのステータスを除去する"
+    Text = "このカードの行動力消費は10%の確率で-2、25%の確率で-1、30%の確率で変化なし、25%の確率で+1、10%の確率で+2となる。ｋのカードを使用または捨てると、この状態を解除。"
   },
   State_140656_Name = {
-    Text = "<ColorInkKeywords:認知的不協和>"
+    Text = "<ColorInkKeywords:認知失調>"
   },
   State_140657_Desc = {
-    Text = "このカードは融蝕に覆われてテキストを確認できず、行動力消費は10%の確率で-2、25%の確率で-1、30%の確率で変化なし、25%の確率で+1、10%の確率で+2となる。発射または破棄後にこのステータスを除去する。"
+    Text = "このカードの文字はすべて融蝕文字として表示される。カードの行動力消費は10%の確率で-2、25%の確率で-1、30%の確率で変化なし、25%の確率で+1、10%の確率で+2となる。このカードを使用または捨てると、この状態を解除。"
   },
   State_140657_Name = {
     Text = "<ExclamationPointColour:認知錯乱>"
@@ -2805,10 +2793,10 @@ local Text_State = readonly({
     Text = "待機エフェクト"
   },
   State_140662_Desc = {
-    Text = "毎ターン開始時、「認知錯乱」が付いていない指令カード2枚にランダムで「認知錯乱」を付与する。"
+    Text = "毎ターン開始時、「認知錯乱」を持たない指令カード2枚にランダムで「認知錯乱」を付与する。"
   },
   State_140662_Name = {
-    Text = "ライフフォーム再構成治療"
+    Text = "生命再構築治療"
   },
   State_140672_Desc = {
     Text = "今ターン終了まで、与えるダメージ・回復・シールドがそれぞれランダムで15%〜35%低下する。解除不可。"
@@ -2830,10 +2818,10 @@ local Text_State = readonly({
   },
   State_140724_Name = {Text = "摂食"},
   State_140726_Desc = {
-    Text = "このカードが与えるダメージ・力・触腕ダメージ・固定毒・固定反撃・シールド・ライフ回復・力減少の最終効果が[DescArg1]%低下する。"
+    Text = "このカードが与えるダメージ・力・触腕ダメージ・固定毒・固定反撃・シールド・ライフ回復・力減少の最終効果が[DescArg1]%減少する。"
   },
   State_140726_Name = {
-    Text = "<AdaptKeywords1:適応 [DescArg1]>"
+    Text = "<AdaptKeywords1:適応[DescArg1]>"
   },
   State_140727_Desc = {
     Text = "飢餓が5点に達した時、ターン終了後にすべての飢餓を消費し、行動予測を強攻撃に切り替えて[DescArg1]点の力を獲得する。"
@@ -2846,7 +2834,7 @@ local Text_State = readonly({
     Text = "貯食行動"
   },
   State_140730_Desc = {
-    Text = "指令カードを発射した後、所属する覚醒体の各所にあるカードに<AdaptKeywords:適応>を10層付与し、他の覚醒体のカードの<AdaptKeywords:適応>を5層除去する。<AdaptKeywords:適応>1層ごとにカードが与えるダメージ・力・触腕ダメージ・固定毒・固定反撃・シールド・ライフ回復・力減少の最終効果を1%減少させる。最大[DescArg1]層まで重複可能。"
+    Text = "指令カードを使用した後、そのカードの持ち主のあらゆる場所のカードに10点の<AdaptKeywords:適応>を付与し、他の覚醒体のカードからは5点<AdaptKeywords:適応>を除去する。<AdaptKeywords:適応>1点ごとに、カードが与えるダメージ・力・触腕ダメージ・固定毒・固定反撃・シールド・ライフ回復・力減少の最終効果が1%減少し、最大[DescArg1]点まで蓄積する。"
   },
   State_140730_Name = {Text = "擬態"},
   State_140838_Desc = {
@@ -2877,16 +2865,16 @@ local Text_State = readonly({
     Text = "夢遊の異界"
   },
   State_140873_Desc = {
-    Text = "1層ごとに、このカードが与えるダメージ・力・触腕ダメージ・固定毒・固定反撃・シールド・ライフ回復・力減少の最終効果を1%減少させる。最大[DescArg1]層。"
+    Text = "1点ごとに、このカードが与えるダメージ・力・触腕ダメージ・固定毒・固定反撃・シールド・ライフ回復・力減少の最終効果が5%低下する。最大[DescArg1]点。"
   },
   State_140873_Name = {
     Text = "<AdaptKeywords:適応>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "追加で [DescArg1] 回発動"
   },
   State_141468_Desc = {
-    Text = "飢餓が5層に達した時、ターン終了後にすべての飢餓を消費し、意図を強力攻撃に切り替えて力を獲得する。"
+    Text = "飢餓が5点に達した時、ターン終了後にすべての飢餓を消費し、行動予測を強攻撃に切り替えて力を獲得する。"
   },
   State_141468_Name = {
     Text = "<HungerKeywords:飢餓>"
@@ -2898,7 +2886,7 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:命輪>：装備時およびターン終了時、<PVPDiscoveryKeyWords:発見> [StateArg1] 枚の<PVPVoidKeywords:虚無>が付加された「スキル」を手札に加える。"
   },
   State_141950_Name = {
-    Text = "上への墜落"
+    Text = "上へ墜ちてゆく"
   },
   State_141988_Desc = {
     Text = "本カードが与えるダメージ、シールド、回復、付与する力、衰弱、触腕ダメージ、毒、反撃、運命裁断、固定毒、固定反撃、固定運命裁断の効果が [Layer]% アップする。"
@@ -3036,7 +3024,7 @@ local Text_State = readonly({
     Text = "このカードは命輪「上への墜落」によって生成された。"
   },
   State_142228_Name = {
-    Text = "上への墜落"
+    Text = "上へ墜ちてゆく"
   },
   State_142229_Desc = {
     Text = "チームユニーク：探索開始後、「夢遊仙境」を 1 枚デッキに加える。「夢遊仙境」：行動力を 2 点消費し、装備者に <WeaponEffect_Num:[StateArg1]> 点の狂気と 3 層の<Yishiganshe:「意識干渉」>を付与する。<RetainIconKeywords:保留>。<DepleteIconKeywords:消耗>。"
@@ -3089,18 +3077,6 @@ local Text_State = readonly({
   State_142954_Name = {
     Text = "行動力上限"
   },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:命輪>：未設定"
-  },
-  State_143002_Name = {
-    Text = "ツァトゥグァSR（仮テキスト）"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:命輪>：未設定"
-  },
-  State_143004_Name = {
-    Text = "サトグア専用武器(仮テキスト)"
-  },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:命輪>：未設定"
   },
@@ -3149,12 +3125,6 @@ local Text_State = readonly({
   State_143012_Name = {
     Text = "シャタク鳥SR（仮テキスト）"
   },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:命輪>：未設定"
-  },
-  State_143013_Name = {
-    Text = "本源オージルSR（仮テキスト）"
-  },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:命輪>：「狂気解放」前に現在ライフの 25% を失う；「狂気解放」後に全体の敵に [StateArg1] ダメージを与え、同量のライフを吸収する。"
   },
@@ -3173,23 +3143,11 @@ local Text_State = readonly({
   State_143017_Name = {
     Text = "ランティゴス専用武器（仮テキスト）"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:命輪>：未設定"
-  },
-  State_143018_Name = {
-    Text = "真貌・トゥルーSR(仮テキスト)"
-  },
   State_143019_Desc = {
-    Text = "<PVPWeaponKeywords:命輪>：「狂気解放」後、敵全体に [StateArg1] 層の<PVPBless:祝福>を付与する。"
+    Text = "<PVPWeaponKeywords:命輪>：「狂気解放」後、敵全体に[StateArg1]層の<PVPBless:祝福>を付与する。"
   },
   State_143019_Name = {
     Text = "穏やかな真実"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:命輪>：未設定"
-  },
-  State_143020_Name = {
-    Text = "起源オジール専用武器(仮テキスト)"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:命輪>：未設定"
@@ -3210,28 +3168,28 @@ local Text_State = readonly({
     Text = "悟り因果"
   },
   State_143331_Desc = {
-    Text = "次のターン終了前、<StatusApplier:>のダメージの半分を肩代わりする。このステータスはチームユニークで、紐付けられた双方のいずれかが死亡した際に効果が解除され、驱散できない。"
+    Text = "次のターン終了前、<StatusApplier:>の身代わりにダメージの半分のライフ損失を引き受ける。このステータスはチームユニーク。紐付けられたこのユニット、または<StatusApplier:>のいずれかが死亡した時にこの効果は解除され、解除不可。"
   },
   State_143331_Name = {
     Text = "ダメージ受け入れ"
   },
   State_143333_Desc = {
-    Text = "次のターン開始前、<StatusApplier:>がダメージの半分を肩代わりする。このステータスはチームユニークで、紐付けられた双方のいずれかが死亡した際に効果が解除され、驱散できない。"
+    Text = "次のターン開始前、<StatusApplier:>がその身代わりにダメージの半分のライフ損失を引き受ける。このステータスはチームユニーク。紐付けられたこのユニット、または<StatusApplier:>のいずれかが死亡した時にこの効果は解除され、解除不可。"
   },
   State_143333_Name = {
     Text = "ダメージ転移"
   },
   State_143336_Desc = {
-    Text = "「囚魘」に1回追加で発動を付与する。「囚魘」を発射する時、1層を消費する。上限は9層で、戦闘終了時に除去されない。"
+    Text = "「夜魘」を使用するときに1点消費し、追加で1回効果を発動させる。上限は9点で、戦闘終了時に解除されない。"
   },
   State_143336_Name = {
     Text = "<BattueKeywords:囲い猟>"
   },
   State_143340_Desc = {
-    Text = "「囚魘」に1回追加で発動を付与する。「囚魘」を発射する時、1層を消費する。上限は9層で、戦闘終了時に除去されない。"
+    Text = "「夜魘」を使用するときに1点消費し、追加で1回効果を発動させる。上限は9点で、戦闘終了時に解除されない。"
   },
   State_143340_Name = {
-    Text = "<BattueKeywords:囲い猟>"
+    Text = "<BattueKeywords1:囲い猟>"
   },
   State_143386_Desc = {
     Text = "<StatusApplier:>のダメージの半分を肩代わりする。驱散できない。"
@@ -3245,8 +3203,8 @@ local Text_State = readonly({
   State_143387_Name = {
     Text = "ダメージ転移"
   },
-  State_143406_Name = {
-    Text = "このカードは追加で [DescArg1] 回発動する"
+  State_143406_Desc = {
+    Text = "このカードは追加で[DescArg1]回発動する"
   },
   State_143408_Desc = {
     Text = "敵の覚醒体の攻撃を受けた時、攻撃者の [Layer] 狂気に変換する。"
@@ -3347,9 +3305,9 @@ local Text_State = readonly({
     Text = "プレイヤーシールド変換2"
   },
   State_143573_Desc = {
-    Text = "囚魘は「略奪の魘鬼」「惑乱の魘鬼」「狩殺の魘鬼」を含むポントスの強化カードで、全部で３種類ある。永続「囚魘」を生成する際に永続「囚魘」が6枚を超えた場合、ランダムな永続「囚魘」を行動力消費 +1 だが1回追加で発動する「双生の魘鬼」にアップグレードする。「双生の魘鬼」はデッキ内で2枚の「囚魘」として扱う。すべての「囚魘」がアップグレード済みの場合、<DestructionKeywords:破壊>を持つ「上位啓示」1枚を手札に加える。"
+    Text = "夜魘はポントスのバフカードで、「略奪の夜魘」「惑乱の夜魘」「狩殺の夜魘」の3種類がある。「夜魘」を獲得した際に「夜魘」が6枚を超える場合、ランダムな「夜魘」を「双生の夜魘」へアップグレードし、行動力消費+1、 追加で1回効果を発動する。「双生の夜魘」はデッキ内で「夜魘」2枚として扱う。すべての「夜魘」がアップグレードされている場合、<DestructionKeywords:消滅>が付与された「上位啓示」1枚を手札に追加する。"
   },
-  State_143573_Name = {Text = "囚魘"},
+  State_143573_Name = {Text = "夜魘"},
   State_143578_Desc = {
     Text = "本ターン中、アクティブダメージを受けるたびに、[Layer]枚の<PVPDerivativeCardKeywords_30:「猟魇」>を手札に加える。"
   },
@@ -3360,7 +3318,7 @@ local Text_State = readonly({
     Text = "このカードに<PrepareKeywords:準備> [StateArg1]が付与された。"
   },
   State_143595_Name = {
-    Text = "ブラックスワン"
+    Text = "黒鳥の舞"
   },
   State_143597_Desc = {
     Text = "チームユニーク：装備者が与える力減少効果が<WeaponEffect_Num:[StateArg1]%>アップ。「怒涛」姿態に切り替えた時、一時的なクリティカルダメージがアップし、アップ量は自身の基礎クリティカルダメージの<WeaponEffect_Num:[StateArg1]%>に等しく、3ターンクールダウン。"
@@ -3393,13 +3351,13 @@ local Text_State = readonly({
     Text = "霊魂同調"
   },
   State_144494_Desc = {
-    Text = "全部で7種類の効果があり、以下を含む：カードを8枚ドロー、行動力を6点獲得、キーエネルギーを獲得、すべての覚醒体が固定の狂気を獲得、力を獲得、すべての敵の力を一時的に低下、一時的なダメージ強化上昇。"
+    Text = "効果は以下の7種類：カードを8枚引く、6点の行動力を獲得、キーエネルギーを獲得、すべての覚醒体が固定狂気を獲得、力を獲得、すべての敵から力を一時的に減少、一時的なダメージ強化の増加。"
   },
   State_144494_Name = {
-    Text = "<Blessing:ギフト>"
+    Text = "<Blessing:贈り物>"
   },
   State_144508_Desc = {
-    Text = "「代償」は全部で3種類あり、「逃した好機」、「大仰な言葉」、「秘めた悪意」を含む。\n「逃した好機」：2ターン後に「贈り物」の効果を獲得する。\n「大仰な言葉」：「贈り物」の効果が50％減少する。\n「秘めた悪意」：自身にランダムで1種類の異なる効果を付与する：2ターン虚弱、2ターン脆弱、2ターン重傷、自身の最大ライフ値の1％に相当する毒、2スタックの虚無、手札のランダムな2枚のカードに1スタックの遅延を付与、2枚の一時的な症状カード（戦闘をまたいで引き継がない）を生成してドロー山の頂部に置く。"
+    Text = "「代償」には「逃した好機」、「大仰な言葉」、「秘めた悪意」の3種類がある。\n「逃した好機」：2ターン後に「贈り物」の効果を発動する。\n「大仰な言葉」：「贈り物」の効果が50％減少する。\n「秘めた悪意」：自身にランダムな効果を1つ付与する：2点の虚弱、2点の脆弱、2点の重傷、自身の最大ライフの1％分の毒、2点の虚無、手札のランダムなカード2枚に1点の遅延を付与、2枚の一時的な症状カード（戦闘をまたいで引き継がない）を山札の一番上に置く。"
   },
   State_144508_Name = {
     Text = "<BlessingNegativeEffect:代償>"
@@ -3411,10 +3369,10 @@ local Text_State = readonly({
     Text = "<WormGrowth:飽食>"
   },
   State_145229_Desc = {
-    Text = "あなたも祝福の一部ですよ〜。カラブの狂気解放で消費して増益を獲得できる。このステータスは最大5スタックまで蓄積できる。戦闘終了後も消去されない"
+    Text = "あなたも祝福の一部よ〜。カラブの狂気解放で消費してバフ効果を獲得する。上限は5点で、戦闘終了後に解除されない。"
   },
   State_145229_Name = {
-    Text = "<SacrificialMark:供物>"
+    Text = "<SacrificialMark:お供え>"
   },
   State_145436_Desc = {
     Text = "<PVPWeaponKeywords:命輪>：「打撃」ダメージアップ [DescArg1]% 、「打撃」のたびにダメージが追加で [StateArg2]% アップし、最大 [StateArg3]% まで上昇する。"
@@ -3450,7 +3408,7 @@ local Text_State = readonly({
     Text = "チームユニーク：探索開始後、1 枚の<Falltospace1[StateArg3]:「人間界への足跡」>をデッキに加える。「人間界への足跡」：行動力 0 を消費する。全ての敵に装備者の攻撃力 <WeaponEffect_Num:[StateArg1]%> および最大ライフ <WeaponEffect_Num:[Float:StateArg4]%> の固定<Corrosion:侵蝕>ダメージを与え、各所の他の覚醒体の指令カードに<ErosionColorInkKeywords:認知錯乱>を付与し、1 枚の<Falltospace2[StateArg3]:「上への墜落」>をドロー山にシャッフルする。<RetainIconKeywords:保留>。<DepleteIconKeywords:消耗>。"
   },
   State_145554_Name = {
-    Text = "上への墜落"
+    Text = "上へ墜ちてゆく"
   },
   State_145554_WeaponDesc = {
     Text = "探索開始後、1 枚の<Falltospace1[StateArg3]:「人間界への足跡」>をデッキに加える。「人間界への足跡」：行動力 0 を消費する。全ての敵に装備者の攻撃力 <WeaponEffect_Num:[StateArg1]%> および最大ライフ <WeaponEffect_Num:[Float:StateArg4]%> の固定<Corrosion:侵蝕>ダメージを与え、各所の他の覚醒体の指令カードに<ErosionColorInkKeywords:認知錯乱>を付与し、1 枚の<Falltospace2[StateArg3]:「上への墜落」>をドロー山にシャッフルする。<RetainIconKeywords:保留>。<DepleteIconKeywords:消耗>"
@@ -3473,25 +3431,24 @@ local Text_State = readonly({
   State_145619_Name = {Text = "重傷"},
   State_145620_Name = {Text = "虚無"},
   State_145621_Desc = {
-    Text = "「ギフト」効果が50％減少する。"
+    Text = "「贈り物」の効果が50％減少する。"
   },
   State_145621_Name = {
     Text = "<Bleesing_Exaggerate:大仰な言葉>"
   },
-  State_145622_Name = {Text = "鈍化"},
+  State_145622_Name = {Text = "遅延"},
   State_145623_Desc = {
-    Text = "自身にランダムで1種類の異なる効果を付与する：2ターン虚弱、2ターン脆弱、2ターン重傷、最大ライフ値の1％に相当する毒を付与、2スタックの虚無、手札のランダムな2枚のカードに1スタックの遅延を付与、2枚の一時的な症状カード（戦闘をまたいで引き継がない）を生成してドロー山の頂部に置く。"
+    Text = "自身にランダムな効果を1つ付与する：2点の虚弱、2点の脆弱、2点の重傷、最大ライフの1%分の毒を付与、2点の虚無、手札にあるランダムなカード2枚に1点の遅延を付与、2枚の一時的な症状カード（戦闘をまたいで引き継がない）を山札の一番上に置く。"
   },
   State_145623_Name = {
     Text = "<Bleesing_Negative:秘めた悪意>"
   },
   State_145625_Name = {
-    Text = "2枚の同じ一時的「症状カード」"
+    Text = "2枚の同じ一時的な「症状カード」"
   },
-  State_145626_Name = {Text = "抑圧"},
   State_145627_Name = {Text = "毒"},
   State_145628_Desc = {
-    Text = "2ターン後に「ギフト」効果を獲得する。"
+    Text = "2ターン後に「贈り物」の効果を発動する。"
   },
   State_145628_Name = {
     Text = "<Bleesing_Delay:逃した好機>"
@@ -3515,46 +3472,46 @@ local Text_State = readonly({
     Text = "残忍なる敬意"
   },
   State_145642_Desc = {
-    Text = "2 ターン後にすべての覚醒体が [StateArg1] 点の狂気を [Layer] 回獲得する。"
+    Text = "2ターン後にすべての覚醒体は[StateArg1]狂気を[Layer]回獲得する。"
   },
   State_145642_Name = {
-    Text = "遅延狂気"
+    Text = "遅延・狂気"
   },
   State_145644_Desc = {
-    Text = "2 ターン後に <Posse:[StateArg1]> 点のキーエネルギーを [Layer] 回獲得する。"
+    Text = "2ターン後に<Posse:[StateArg1]>キーエネルギーを[Layer]回獲得する。"
   },
   State_145644_Name = {
-    Text = "レイテンシ銀の鍵"
+    Text = "遅延・シルバーキー"
   },
   State_145645_Desc = {
-    Text = "2 ターン後にすべての敵の<ExhaustionIconKeywords:力>を一時的に [StateArg1] 点低下させる [Layer] 回"
+    Text = "2ターン後にすべての敵から[StateArg1]点の<ExhaustionIconKeywords:力>[Layer] 回一時的に減少させる 。"
   },
   State_145645_Name = {
-    Text = "遅延衰弱"
+    Text = "遅延・衰弱"
   },
   State_145646_Desc = {
-    Text = "2 ターン後に [StateArg1] 点の行動力を [Layer] 回獲得する。"
+    Text = "2ターン後に[StateArg1]点の行動力を[Layer]回獲得する。"
   },
   State_145646_Name = {
-    Text = "遅延行動力"
+    Text = "遅延・行動力"
   },
   State_145647_Desc = {
-    Text = "2 ターン後に [StateArg1] 点の<PowerIconKeywords:力>を [Layer] 回獲得する。"
+    Text = "2ターン後に[StateArg1]点の<PowerIconKeywords:力>を[Layer]回獲得する。"
   },
   State_145647_Name = {
-    Text = "レイテンシ力"
+    Text = "遅延・力"
   },
   State_145648_Desc = {
-    Text = "2 ターン後に [StateArg1] 枚ドローする [Layer] 回。"
+    Text = "2ターン後にカード[StateArg1]枚を[Layer]回引く。"
   },
   State_145648_Name = {
-    Text = "遅延ドロー"
+    Text = "遅延・ドロー"
   },
   State_145649_Desc = {
-    Text = "2 ターン後に一時的ダメージ強化 [StateArg1]% [Layer] 回。"
+    Text = "2ターン後に一時的なダメージ強化[StateArg1]%を[Layer]回獲得する。"
   },
   State_145649_Name = {
-    Text = "遅延一時的ダメージ強化"
+    Text = "遅延・一時的なダメージ強化"
   },
   State_145652_Desc = {
     Text = "このカードの行動力消費-[Layer]。"
@@ -3583,9 +3540,6 @@ local Text_State = readonly({
   State_145693_WeaponDesc = {
     Text = "捨て札フェイズ時、捨て札に行かず、手札に残る。"
   },
-  State_145694_Name = {
-    Text = "黒沼との共生"
-  },
   State_145698_Desc = {
     Text = "ロックされた<StatusApplier:>を優先して攻撃し、単体ターゲット選択時はロックされたターゲットのみ選択可能で、挑発と隠匿を無視する。"
   },
@@ -3595,16 +3549,16 @@ local Text_State = readonly({
   },
   State_145699_Name = {Text = "ロック"},
   State_145709_Desc = {
-    Text = "1スタックごとにカラブの体力の10%に等しい最大ライフが上昇し、「飽満」は最大50スタックまで蓄積できる。このステータスを得た時すでに上限に達している場合、超過した1スタックごとに同量の3倍のライフを回復する。非ボスバトル1戦につき最大10スタックの「飽満」を得られる。戦闘終了時に解除されない。"
+    Text = "1点ごとにカラブの体力の10%分最大ライフが増加し、最大50点まで蓄積可能。すでに上限に達している場合、1点超過するごとに点数の3倍のライフを回復する。ボス戦以外の戦闘1回につき最大10点の「飽食」を獲得可能。戦闘終了時に解除されない。"
   },
   State_145709_Name = {
-    Text = "<WormGrowth:飽食>"
+    Text = "<WormGrowth1:飽食>"
   },
   State_145710_Desc = {
-    Text = "あなたも祝福の一部ですよ〜。カラブの狂気解放で消費して増益を獲得できる。このステータスは最大5スタックまで蓄積できる。戦闘終了後も消去されない"
+    Text = "あなたも祝福の一部よ〜。カラブの狂気解放で消費してバフ効果を獲得する。上限は5点で、戦闘終了後に解除されない。"
   },
   State_145710_Name = {
-    Text = "<SacrificialMark:供物>"
+    Text = "<SacrificialMark1:お供え>"
   },
   State_145901_Desc = {
     Text = "味方\n1.<AllyPosAwaker1Name:> [DescArg1]\n2.<AllyPosAwaker2Name:> [DescArg2]\n3.<AllyPosAwaker3Name:> [DescArg3]\n4.<AllyPosAwaker4Name:> [DescArg4]"
@@ -3613,7 +3567,7 @@ local Text_State = readonly({
     Text = "回溯後のライフ変化"
   },
   State_146041_Desc = {
-    Text = "この覚醒体は俗世の喧騒から離れた感覚を覚える。\n·ターン終了まで一切の行動ができず、ダメージを99％軽減し、ターゲットに耐性がない場合は耐性を付与する。\n·効果終了時、全ての味方に <Damage:[Layer]> の純粋ダメージを与える。\n·付与時にターゲットが耐性を持っている場合、即座にたぶらかしを終了し、ターゲットへのダメージが2倍になる。"
+    Text = "この覚醒体は浮世の喧騒から離れたような感覚を覚えている。\n·ターン終了前は行動不能になり、被ダメージを99％軽減し、対象が耐性を持たない場合は耐性を獲得させる。\n·効果終了時、味方全体に <Damage:[Layer]> の純粋ダメージを与える。\n·付与時に対象が耐性を所持している場合、直ちにたぶらかしを終了し、対象へのダメージが2倍になる。"
   },
   State_146041_Name = {
     Text = "煙に巻く"
@@ -3690,7 +3644,7 @@ local Text_State = readonly({
   State_146155_Name = {Text = "祝福"},
   State_146155_WeaponDesc = {Text = "いいえ"},
   State_146202_Desc = {
-    Text = "この覚醒体に俗世の喧騒から離れた感覚を与える。\n·ターン終了まで一切の行動ができず、ダメージを99％軽減する。ターゲットに耐性がない場合、ターゲットに耐性を付与する。\n·効果終了時、全ての味方に同量スタック数の純粋ダメージを与える。\n·付与時にターゲットが耐性を持っている場合、たぶらかしを即座に終了し、ターゲットへのダメージを2倍にする。"
+    Text = "この覚醒体に浮世の喧騒から離れたような感覚を与える。\n·ターン終了前は行動不能になり、被ダメージを99％軽減し、対象が耐性を持たない場合は耐性を獲得させる。\n·効果終了時、味方全体に等しいスタック数の純粋ダメージを与える。\n·付与時に対象が耐性を所持している場合、直ちにたぶらかしを終了し、対象へのダメージが2倍になる。"
   },
   State_146202_Name = {
     Text = "<CardKeyWord:たらし込み>"
@@ -3830,13 +3784,13 @@ local Text_State = readonly({
     Text = "界外の音"
   },
   State_147584_Desc = {
-    Text = "次に発射する<DerivativeCardKeywords_152:「妖精の恵み」>の<Blessing:恵み>効果が50%上昇する"
+    Text = "次に使用する<DerivativeCardKeywords_152:「妖精の恩恵」>の<Blessing:恩恵>効果が50%増加する"
   },
   State_147737_Desc = {
-    Text = "<PVPWeaponKeywords:命輪>：装備時に [StateArg1] <MaxHPKeywords:最大ライフ>を獲得する。ターン開始時、全体の敵に <Damage:[Damage:StateArg2]> <PVPBleedingKeywords:出血>ダメージを与える、"
+    Text = "<PVPWeaponKeywords:命輪>：装備時に [StateArg1] <MaxHPKeywords:最大ライフ>を獲得。ターン開始時、敵全体に <Damage:[Damage:StateArg2]> の<PVPBleedingKeywords:出血>ダメージを与える。"
   },
   State_147737_Name = {
-    Text = "暗闇から暗闇へ"
+    Text = "闇より闇へ"
   },
   State_147764_Name = {
     Text = "ステータス@カラブ活動選択ミスカウント"
@@ -3854,10 +3808,10 @@ local Text_State = readonly({
     Text = "ピストルチョココイン"
   },
   State_147769_Desc = {
-    Text = "本戦闘中「飽食」は現在[Layer]スタック積み重なっている。"
+    Text = "この戦闘で累積した「飽食」は現在[Layer]点。"
   },
   State_147769_Name = {
-    Text = "スタック上限"
+    Text = "点数上限"
   },
   State_147772_Name = {
     Text = "ステータス@カラブ活動・一時的なシルバーキー上限追加"
@@ -3869,7 +3823,7 @@ local Text_State = readonly({
     Text = "ステータス@カラブ活動・一時的なシルバーキー上限追加_通常混沌"
   },
   State_147797_Desc = {
-    Text = "狂気、<PowerIconKeywords:力>、ライフ、キーエネルギー、行動力、ドローを得るか失う可能性がある。"
+    Text = "狂気、ライフ、キーエネルギー、行動力、ドローを獲得または失う可能性があり、<PowerIconKeywords:筋力>を獲得するか、<ExhaustionIconKeywords:筋力>が低下する可能性もある。"
   },
   State_147797_Name = {
     Text = "ピストルチョコチョコレート"
@@ -3880,23 +3834,23 @@ local Text_State = readonly({
   State_147800_Name = {
     Text = "ピストルチョコチョコレート"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "カードを[Layer]枚引く"
   },
-  State_147870_Name = {
+  State_147870_Desc = {
     Text = "すべての敵に[Layer]ターンの倦怠を付与する"
   },
-  State_147871_Name = {
+  State_147871_Desc = {
     Text = "[Energy:DescArg1]狂気を獲得する"
   },
-  State_147872_Name = {
+  State_147872_Desc = {
     Text = "すべての敵に[Layer]ターンの軟化を付与する"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "[Layer]点の行動力を獲得する"
   },
-  State_147874_Name = {
-    Text = "<Block:[Block:DescArg1]>点のシールドを獲得する"
+  State_147874_Desc = {
+    Text = "[Block:DescArg1]点のシールドを獲得する"
   },
   State_147962_Desc = {
     Text = "以降、プレイヤーが「<DerivativeCardKeywords_158:身代わり>」を発射する際、<MonsterSinMarkKeywords:罪印>スタック数の50%しか解除されず、さらに指令カード「聖子・白夜」を1枚発射するたびに1スタック<MonsterSinMarkKeywords:罪印>を獲得する。"
@@ -3920,7 +3874,7 @@ local Text_State = readonly({
     Text = "御子の新約"
   },
   State_147971_Desc = {
-    Text = "この覚醒体はまだ覚醒していない…倒れそうになるとライフを回復し1スタック<InvincibleUntilRoused:銀芯固化>を獲得する。覚醒後は<InvincibleUntilRoused:銀芯固化>を解除し、真の姿で戦闘を開始する。"
+    Text = "この覚醒体はまだ覚醒していない……撃倒される寸前にライフを回復し、<InvincibleUntilRoused:銀芯固化>を1スタック獲得する。覚醒を発動した後、ターン終了時に<InvincibleUntilRoused:銀芯固化>を解除し、真の姿で戦闘を開始する。"
   },
   State_147971_Name = {Text = "未覚醒"},
   State_147972_Desc = {
@@ -3945,7 +3899,7 @@ local Text_State = readonly({
     Text = "苦痛による贖罪"
   },
   State_148020_Desc = {
-    Text = "あらゆるダメージを免疫し、ライフを失わなくなる。覚醒後に除去される。"
+    Text = "あらゆるダメージを免疫し、ライフを失わない。覚醒を発動した後、ターン終了時に解除される。"
   },
   State_148020_Name = {
     Text = "銀芯固化"
@@ -3953,26 +3907,14 @@ local Text_State = readonly({
   State_148021_Name = {
     Text = "ステータス@モンスター汎用・復活覚醒前免疫除去識別"
   },
-  State_148073_Name = {
-    Text = "カードを1枚引く"
-  },
-  State_148074_Desc = {
-    Text = "捨て札フェイズ時、捨て札に行かず、手札に残る。"
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:保持>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "捨て札フェイズ時、捨て札に行かず、手札に残る。"
-  },
   State_148076_Name = {
     Text = "浄世の道・カード発射監視"
   },
   State_148116_Desc = {
-    Text = "1ターン後に[StateArg1]枚のカードを[Layer]回ドローする。"
+    Text = "1ターン後にカード[StateArg1]枚を[Layer]回引く。"
   },
   State_148116_Name = {
-    Text = "遅延ドロー1"
+    Text = "遅延・ドロー1"
   },
   State_148381_Desc = {
     Text = "ターン終了まで、自身が与えるダメージに 100%の<BleedingIconKeywords:出血>を付与する。"
@@ -3999,7 +3941,7 @@ local Text_State = readonly({
     Text = "呪縛の鎖"
   },
   State_148387_Desc = {
-    Text = "この覚醒体はまだ覚醒していない…倒れそうになるとライフを回復し1スタック<InvincibleUntilRoused:銀芯固化>を獲得する。覚醒後は<InvincibleUntilRoused:銀芯固化>を解除し、真の姿で戦闘を開始する。"
+    Text = "この覚醒体はまだ覚醒していない……撃倒される寸前にライフを回復し、<InvincibleUntilRoused:銀芯固化>を1スタック獲得する。覚醒を発動した後、ターン終了時に<InvincibleUntilRoused:銀芯固化>を解除し、真の姿で戦闘を開始する。"
   },
   State_148387_Name = {Text = "未覚醒"},
   State_148391_Desc = {
@@ -4027,39 +3969,41 @@ local Text_State = readonly({
     Text = "ソウルリーパー宣言–嗜血のチェインボール"
   },
   State_148421_Desc = {
-    Text = "1 ターン後にすべての敵の<ExhaustionIconKeywords:力>を一時的に [StateArg1] 点低下させる [Layer] 回"
+    Text = "1ターン後にすべての敵の<ExhaustionIconKeywords:力>を一時的に [StateArg1] 点低下させる [Layer] 回"
   },
   State_148421_Name = {
-    Text = "遅延衰弱1"
+    Text = "遅延・衰弱1"
   },
   State_148422_Desc = {
-    Text = "1ターン後に一時的ダメージ強化[StateArg1]%を[Layer]回得る。"
+    Text = "1ターン後に一時的なダメージ強化[StateArg1]%を[Layer]回獲得する。"
   },
   State_148422_Name = {
-    Text = "遅延一時的ダメージ強化1"
+    Text = "遅延・一時的なダメージ強化1"
   },
   State_148423_Desc = {
-    Text = "1 ターン後に <Posse:[StateArg1]> 点のキーエネルギーを [Layer] 回獲得する。"
+    Text = "1ターン後に<Posse:[StateArg1]>キーエネルギーを[Layer]回獲得する。"
   },
   State_148423_Name = {
-    Text = "遅延キーエネルギー1"
+    Text = "遅延・キーエネルギー1"
   },
   State_148426_Desc = {
-    Text = "1 ターン後に [StateArg1] 点の行動力を [Layer] 回獲得する。"
+    Text = "1ターン後に[StateArg1]点の行動力を[Layer]回獲得する。"
   },
   State_148426_Name = {
-    Text = "遅延行動力1"
+    Text = "遅延・行動力1"
   },
   State_148427_Desc = {
-    Text = "1 ターン後にすべての覚醒体が [StateArg1] 点の狂気を [Layer] 回獲得する。"
+    Text = "1ターン後にすべての覚醒体は[StateArg1]狂気を[Layer]回獲得する。"
   },
   State_148427_Name = {
-    Text = "遅延狂気1"
+    Text = "遅延・狂気1"
   },
   State_148428_Desc = {
-    Text = "1 ターン後に [StateArg1] 点の<PowerIconKeywords:力>を [Layer] 回獲得する。"
+    Text = "1ターン後に[StateArg1]点の<PowerIconKeywords:力>を[Layer]回獲得する。"
   },
-  State_148428_Name = {Text = "遅延力1"},
+  State_148428_Name = {
+    Text = "遅延・力1"
+  },
   State_148511_Desc = {
     Text = "チームユニーク：探索開始後、1枚の<Backupbody[StateArg3]:「霊魂同調」>をデッキに加える。「霊魂同調」：行動力消費0、発射後1点の行動力を獲得する。<RetainIconKeywords:保留>：装備者の体力 <WeaponEffect_Num:[StateArg1]%> 分の固定ライフ回復量と <WeaponEffect_Num:[StateArg2]> 点の固定狂気をこのカードに蓄積する。このカードが破壊されていない場合、一度の死亡を免疫し、蓄積されたすべてのライフ回復量と狂気を解放し、その後このカードを<DestructionKeywords:破壊>する。"
   },
@@ -4081,19 +4025,13 @@ local Text_State = readonly({
   State_148520_Name = {
     Text = "束縛されし怨念"
   },
-  State_148522_Desc = {
-    Text = "チームユニーク：装備者「狂気解放」が与えるシールドと力が<WeaponEffect_Num:[StateArg1]%>上昇する。"
-  },
-  State_148524_Desc = {
-    Text = "チームユニーク：装備者「狂気解放」が与えるシールドと力が<WeaponEffect_Num:[StateArg1]%>上昇する。装備者「防御」が与えるシールドが<WeaponEffect_Num:[StateArg2]%>上昇する。装備者が「防御」を発射した後、装備者の攻撃力の<WeaponEffect_Num:[StateArg3]%>に相当する力を獲得する。"
-  },
   State_148540_Desc = {
     Text = "レイテンシ[Layer] ：<AwakerName:[DescArg1]> の行動力が最も高い [StateArg1] 枚の指令カードの行動力消費が [StateArg2] 低下する。"
   },
   State_148540_Name = {
     Text = "予見の鏡 – レイテンシ[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "手札の選択した覚醒体カードの「遅延」効果を除去する"
   },
   State_148544_Desc = {
@@ -4114,7 +4052,7 @@ local Text_State = readonly({
   State_148548_Name = {
     Text = "倒影に収める"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "手札にあるすべての「準備」効果を発動する"
   },
   State_148553_Desc = {
@@ -4153,11 +4091,11 @@ local Text_State = readonly({
   State_148561_Name = {
     Text = "<ExclamationPointColour:歪んだ願い>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "選択した覚醒体が狂気を10ポイント獲得"
   },
   State_148563_Desc = {
-    Text = "レイテンシ[Layer] ：<AwakerName:[DescArg1]> の次の狂気解放で獲得するシールドとライフ回復が [StateArg1]％ 上昇する。"
+    Text = "遅延[Layer] ：<AwakerName:[DescArg1]> が次の狂気爆発で獲得する最終シールドとライフ回復が[StateArg1]％増加する。"
   },
   State_148563_Name = {
     Text = "公正の羽 – レイテンシ[Layer]"
@@ -4169,7 +4107,7 @@ local Text_State = readonly({
     Text = "運命の糸"
   },
   State_148569_Desc = {
-    Text = "<AwakerName:[DescArg1]> の次の狂気解放で獲得するシールドとライフ回復が [Layer]％ 上昇する。"
+    Text = "<AwakerName:[DescArg1]> が次の狂気爆発で獲得する最終シールドとライフ回復が[Layer]％増加する。"
   },
   State_148569_Name = {
     Text = "公正の羽"
@@ -4186,8 +4124,32 @@ local Text_State = readonly({
   State_148574_Name = {
     Text = "運命の糸 – レイテンシ[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "選択した覚醒体が狂気を20ポイント獲得"
+  },
+  State_148975_Desc = {
+    Text = "捨て札フェイズ時、捨て札に行かず、手札に残る。"
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:保持>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "捨て札フェイズ時、捨て札に行かず、手札に残る。"
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:命輪>：未設定"
+  },
+  State_148978_Name = {
+    Text = "負誓・オジールSR(仮テキスト)"
+  },
+  State_148980_Desc = {
+    Text = "カードを1枚引く"
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:命輪>：未設定"
+  },
+  State_148985_Name = {
+    Text = "負誓・オジール専用武器(仮テキスト)"
   },
   State_149089_Name = {
     Text = "ステータス@提灯犬小吞食狂気標識"
@@ -4197,10 +4159,10 @@ local Text_State = readonly({
   },
   State_149092_Name = {Text = "呑食"},
   State_149094_Desc = {
-    Text = "チームユニーク：装備者の狂気解放が与える基礎シールドが <WeaponEffect_Num:[StateArg1]%> 上昇する。装備者が<WeaknessIconKeywords:虚弱>を与える指令カードを発射した後、次の装備者の指令カードが与える基礎シールドを <WeaponEffect_Num:[StateArg1]%> 上昇させる。「猩紅炉」使用時に装備者の行動力消費が最も高いスキルカードを1枚ドローし、<EmbryoFusionIconKeywords:胎児融合> +<WeaponEffect_Num: [StateArg1]>、クールダウン3ターン。"
+    Text = "チームユニーク：装備者の狂気解放が与える基礎シールドが <WeaponEffect_Num:[StateArg1]%> 上昇する。装備者が<WeaknessIconKeywords:虚弱>を与える指令カードを発射した後、次の装備者の指令カードが与える基礎シールドが <WeaponEffect_Num:[StateArg1]%> 上昇する。「猩紅炉」を使用した時、装備者の行動力消費が最も高いスキルカードを 1 枚引き、<EmbryoFusionIconKeywords:胎児融合> +<WeaponEffect_Num: [StateArg1]>、3 ターンクールダウン。"
   },
   State_149094_WeaponDesc = {
-    Text = "装備者の狂気解放が与える基礎シールドが <WeaponEffect_Num:[StateArg1]%> 上昇する。装備者が<WeaknessIconKeywords:虚弱>を与える指令カードを発射した後、次の装備者の指令カードが与える基礎シールドを <WeaponEffect_Num:[StateArg1]%> 上昇させる。「猩紅炉」使用時に装備者の行動力消費が最も高いスキルカードを1枚ドローし、<EmbryoFusionIconKeywords:胎児融合> +<WeaponEffect_Num: [StateArg1]>、クールダウン3ターン。"
+    Text = "装備者の狂気解放が与える基礎シールドが <WeaponEffect_Num:[StateArg1]%> 上昇する。装備者が<WeaknessIconKeywords:虚弱>を与える指令カードを発射した後、次の装備者の指令カードが与える基礎シールドが <WeaponEffect_Num:[StateArg1]%> 上昇する。「猩紅炉」を使用した時、装備者の行動力消費が最も高いスキルカードを 1 枚引き、<EmbryoFusionIconKeywords:胎児融合> +<WeaponEffect_Num: [StateArg1]>、3 ターンクールダウン。"
   },
   State_149122_Desc = {
     Text = "死亡後、直ちにランダムな「ハティ猟群」または「スクール猟群」を1体召喚し、その「クラスター効果」を1スタック低下させる。"
@@ -4267,13 +4229,13 @@ local Text_State = readonly({
     Text = "最大ライフを[Layer]低下させる。戦闘終了後に半減する。"
   },
   State_149167_Name = {
-    Text = "<BoneHitKeywords:Scathe>"
+    Text = "<BlueKeyWord:Scathe>"
   },
   State_149169_Desc = {
-    Text = "1スタックごとにカラブの体力の15%に等しい最大ライフが上昇し、「飽満」は最大50スタックまで蓄積できる。このステータスを得た時すでに上限に達している場合、超過した1スタックごとに同量の3倍のライフを回復する。非ボスバトル1戦につき最大10スタックの「飽満」を得られる。戦闘終了時に解除されない。"
+    Text = "1点ごとにカラブの体力の15%分最大ライフが増加し、最大50点まで蓄積可能。すでに上限に達している場合、1点超過するごとに点数の3倍のライフを回復する。ボス戦以外の戦闘1回につき最大10点の「飽食」を獲得可能。戦闘終了時に解除されない。"
   },
   State_149169_Name = {
-    Text = "<WormGrowth:飽食>"
+    Text = "<WormGrowth2:飽食>"
   },
   State_149172_Desc = {
     Text = "チームユニーク：装備者が<WeaknessIconKeywords:虚弱>を与える指令カードを発射した後、次の装備者の指令カードが与える基礎シールドを <WeaponEffect_Num:[StateArg1]%> 上昇させる。"
@@ -4336,7 +4298,7 @@ local Text_State = readonly({
     Text = "固定ダメージキルトリガー値1テスト"
   },
   State_149196_Desc = {
-    Text = "テスト｜固定ダメージを受けた後、関連者1、ダメージ元：[Layer]"
+    Text = "テスト｜固定ダメージを受けた後、関連者1、ダメージの発生源:[Layer]"
   },
   State_149196_Name = {
     Text = "固定ダメージ関連者1テスト"
@@ -4412,7 +4374,7 @@ local Text_State = readonly({
     Text = "受ける狂気解放ダメージ+50%"
   },
   State_149265_Desc = {
-    Text = "死亡後すぐにランダムな「ウェンディゴ」を1体召喚し、その「クラスター効果」を1段階低下させる。"
+    Text = "死亡後すぐに「亡雪者集群」または「噬灯者集群」を1体召喚し、その「クラスター効果」を1段階低下させる。"
   },
   State_149265_Name = {
     Text = "クラスター効果"
@@ -4430,7 +4392,7 @@ local Text_State = readonly({
     Text = "暗影に没する"
   },
   State_149270_Desc = {
-    Text = "死亡後すぐにランダムな「ウェンディゴ」を1体召喚し、その「クラスター効果」を1段階低下させる。"
+    Text = "死亡後すぐに「噬灯者集群」または「亡雪者集群」を1体召喚し、その「クラスター効果」を1段階低下させる。"
   },
   State_149270_Name = {
     Text = "クラスター効果"
@@ -4439,7 +4401,7 @@ local Text_State = readonly({
     Text = "ステータス@提灯祈祷者遅延スタック数記録"
   },
   State_149391_Desc = {
-    Text = "この覚醒体はまだ覚醒していない…倒れそうになるとライフを回復し1スタック<InvincibleUntilRoused:銀芯固化>を獲得する。覚醒後は<InvincibleUntilRoused:銀芯固化>を解除し、真の姿で戦闘を開始する。"
+    Text = "この覚醒体はまだ覚醒していない……撃倒される寸前にライフを回復し、<InvincibleUntilRoused:銀芯固化>を1スタック獲得する。覚醒を発動した後、ターン終了時に<InvincibleUntilRoused:銀芯固化>を解除し、真の姿で戦闘を開始する。"
   },
   State_149391_Name = {Text = "未覚醒"},
   State_149398_Desc = {
@@ -4496,13 +4458,13 @@ local Text_State = readonly({
   },
   State_149576_Name = {Text = "飽食"},
   State_149618_Desc = {
-    Text = "2ターン後、以下の効果を発動する：\n[DescArg1]点の行動力を得る。 \n[DescArg2]点の力を得る。 \n[DescArg3]点のキーエネルギーを得る。 \n[DescArg5]点の狂気を得る。 \n[DescArg6]枚のカードをドローする。\n[DescArg7]点の一時的ダメージ強化を得る。\nすべての敵の力を一時的に[DescArg4]点低下させる。"
+    Text = "2ターン後に以下の効果を発動：\n[DescArg1]点の行動力を獲得。\n[DescArg2]点の力を獲得。\n[DescArg3]キーエネルギーを獲得。\n[DescArg5]固定狂気を得る。\nカードを[DescArg6]枚引く。\n[DescArg7]点の一時的ダメージ強化を獲得。\nすべての敵から[DescArg4]点の力を一時的に減少。"
   },
   State_149618_Name = {
     Text = "逃した好機2"
   },
   State_149619_Desc = {
-    Text = "1ターン後、以下の効果を発動する：\n[DescArg1]点の行動力を得る。 \n[DescArg2]点の力を得る。 \n[DescArg3]点のキーエネルギーを得る。 \n[DescArg5]点の狂気を得る。 \n[DescArg6]枚のカードをドローする。\n[DescArg7]点の一時的ダメージ強化を得る。\nすべての敵の力を一時的に[DescArg4]点低下させる。"
+    Text = "1ターン後に以下の効果を発動：\n[DescArg1]点の行動力を獲得。\n[DescArg2]点の力を獲得。\n[DescArg3]キーエネルギーを獲得。\n[DescArg5]固定狂気を得る。\nカードを[DescArg6]枚引く。\n[DescArg7]点の一時的ダメージ強化を獲得。\nすべての敵から[DescArg4]点の力を一時的に減少。"
   },
   State_149619_Name = {
     Text = "逃した好機1"
@@ -4581,7 +4543,7 @@ local Text_State = readonly({
     Text = "甘美な欺瞞"
   },
   State_149744_Desc = {
-    Text = "次の[Layer]枚発射した祝福は負面効果を発動しない"
+    Text = "次に使用するカラブの「祝福」[Layer]枚は「代償」の効果を受けない。"
   },
   State_149744_Name = {
     Text = "妖精の加護"
@@ -4602,32 +4564,17 @@ local Text_State = readonly({
   State_149782_Name = {
     Text = "万化の果実"
   },
-  State_149787_Desc = {
-    Text = "1スタックごとに、負誓·オジールの指令カードの最終ダメージが[DescArg2]%上昇し、ターン開始時のドロー数が-1され、クリティカルダメージが[DescArg3]%上昇する。上限[DescArg1]スタック、戦闘終了時に消去されない。"
-  },
-  State_149787_Name = {
-    Text = "<KuangNu:暗流>"
-  },
-  State_149788_Desc = {
-    Text = "負誓·オジールの「スキル」を発射する際、1スタックを消費して「防御」を1枚ドローし、次に発射するまでの間保留を獲得する。上限[DescArg1]スタック、戦闘終了時に消去されない。"
-  },
-  State_149788_Name = {
-    Text = "<ShuZui:自罪>"
-  },
   State_149789_Desc = {
-    Text = "1スタックごとに、負誓·オジールの指令カードの最終ダメージが33%上昇し、ターン開始時のドロー数が-1される。上限[DescArg1]スタック、戦闘終了時に消去されない。"
+    Text = "1層につき、負誓・オジールのコマンドカードの最終ダメージが33%上昇し、ターン開始時のドロー数-1、上限[DescArg1]層、戦闘終了時にクリアされない。"
   },
   State_149789_Name = {
-    Text = "<KuangNu:暗流>"
-  },
-  State_149790_Desc = {
-    Text = "1スタックごとに、負誓·オジールの指令カードの最終ダメージが[DescArg2]%上昇し、ターン開始時のドロー数が-1される。上限[DescArg1]スタック、戦闘終了時に消去されない。"
-  },
-  State_149790_Name = {
-    Text = "<KuangNu:暗流>"
+    Text = "<AnYong:暗流>"
   },
   State_149791_Desc = {
-    Text = "負誓·オジールの「スキル」を発射する際、1スタックを消費して「防御」を1枚ドローし、次に発射するまでの間保留を獲得する。上限[DescArg1]スタック、戦闘終了時に消去されない。"
+    Text = "負誓・オジールの「スキル」プレイ時、1層消費して負誓・オジールの「防御」を1枚ドローし、次回プレイするまで保留を獲得する。上限[DescArg1]層、戦闘終了時にクリアされない。"
+  },
+  State_149791_Name = {
+    Text = "<ZiZui:自責>"
   },
   State_149814_Desc = {
     Text = "一時的なダメージ強化 +[Layer]％。"
@@ -4645,50 +4592,74 @@ local Text_State = readonly({
   State_149892_Name = {
     Text = "甘美なる真相"
   },
+  State_149913_Desc = {
+    Text = "ターン終了前に<WeaknessIconKeywords:虚弱>・<VulnerabilityIconKeywords:易傷>ステータスを敵に反転させる。【深刻な損傷により、効果を発揮できない】"
+  },
   State_149913_Name = {
-    Text = "ステータス@マクロファージワームの宝物特効_ティンクト破損"
+    Text = "予見の鏡（破損）"
+  },
+  State_149914_Desc = {
+    Text = "霧シールドを0層持ち、ターン終了後に敵のキーエネルギーを0点除去する。【完全に損壊し、効果なし、修復不可】"
   },
   State_149914_Name = {
-    Text = "ステータス@マクロファージワーム宝物特効_ウィリアム破損"
+    Text = "悪魔の鍵（破損）"
+  },
+  State_149915_Desc = {
+    Text = "霧シールドを50層持ち、ターン終了後に敵のキーエネルギーを350点除去する。【「銀鍵の名において・再鋳」を解放した後、永久に破壊される】"
   },
   State_149915_Name = {
-    Text = "ステータス@マクロファージワーム宝物特効_ウィリアム"
+    Text = "悪魔の鍵"
+  },
+  State_149916_Desc = {
+    Text = "ターン開始時に最大ライフの0%の<CardKeyWord:フロストシールド>を得る。【深刻な損傷、効果なし】"
   },
   State_149916_Name = {
-    Text = "ステータス@マクロファージワーム宝物特効_カストル破損"
+    Text = "公正の羽（破損）"
+  },
+  State_149917_Desc = {
+    Text = "与えるダメージに0%の<BleedingIconKeywords:出血>を付加する。【深刻な損傷、効果なし】"
   },
   State_149917_Name = {
-    Text = "ステータス@マクロファージワームの宝物特効_ブラッドチェーンヘロット破損"
+    Text = "必滅の眼（破損）"
   },
-  State_149918_Name = {
-    Text = "ステータス@マクロファージワームのターン開始テスト"
+  State_149919_Desc = {
+    Text = "ターン終了前に<WeaknessIconKeywords:虚弱>・<VulnerabilityIconKeywords:易傷>ステータスを敵に反転させる。【敵の攻撃を1ターン完全にガードした後に破損】"
   },
   State_149919_Name = {
-    Text = "ステータス@マクロファージワームの宝物特効_ティンクト"
+    Text = "予見の鏡"
+  },
+  State_149920_Desc = {
+    Text = "各ターン、[DescArg1]層の<MonsterCutKeywords:運命裁断>を与える。【無底の創痕を得た後、破壊して無底の創痕を除去する】"
   },
   State_149920_Name = {
-    Text = "ステータス@マクロファージワームの宝物特効_アラクネ"
+    Text = "運命の糸"
+  },
+  State_149921_Desc = {
+    Text = "各ターン、[DescArg1]層の<MonsterCutKeywords:運命裁断>を与える。【深刻な損傷により、効果を発揮できない】"
   },
   State_149921_Name = {
-    Text = "ステータス@マクロファージワームの宝物特効_アラクネ破損"
+    Text = "運命の糸（破損）"
+  },
+  State_149922_Desc = {
+    Text = "ターン開始時に最大ライフの3%の<CardKeyWord:フロストシールド>を得る（[DescArg2]）。【<CardKeyWord:フロストシールド>を2回破壊した後に破損、残り[DescArg1]回】"
   },
   State_149922_Name = {
-    Text = "ステータス@マクロファージワーム宝物特効_カストル"
+    Text = "公正の羽"
+  },
+  State_149923_Desc = {
+    Text = "与えるダメージに35%の<BleedingIconKeywords:出血>を付加する。【狂気解放を5回解放した後に破損、残り[DescArg1]回】"
   },
   State_149923_Name = {
-    Text = "ステータス@マクロファージワームの宝物特効_ブラッドチェーンヘロット"
+    Text = "必滅の眼"
   },
   State_149930_Desc = {
-    Text = "1スタックごとに、負誓·オジールの指令カードの最終ダメージが50％上昇し、ターン開始時のドロー数が-1される。上限[DescArg1]スタック、戦闘終了時に消去されない。"
+    Text = "1層につき、負誓・オジールのコマンドカードの最終ダメージが50%上昇し、ターン開始時のドロー数-1、上限[DescArg1]層、戦闘終了時にクリアされない。"
   },
   State_149930_Name = {
-    Text = "<KuangNu2:暗流>"
+    Text = "<AnYong2:暗流>"
   },
   State_149931_Desc = {
-    Text = "全7種類の効果があり、以下を含む：力を得る、ドロー、行動力を得る、キーエネルギーを得る、一時的なダメージ強化上昇、すべての覚醒体が狂気を得る、すべての敵の力を一時的に減少させる。"
-  },
-  State_149931_Name = {
-    Text = "<Blessing:ギフト>"
+    Text = "<Blessing:贈り物>"
   },
   State_149933_Name = {
     Text = "ステータス@モンスターカラブ供物バブル"
@@ -4701,6 +4672,848 @@ local Text_State = readonly({
   },
   State_149939_Name = {
     Text = "呪縛の鎖"
+  },
+  State_150110_Desc = {
+    Text = "ガードされていないダメージを与えた時、5% を<IntoxicationIconKeywords:毒>に変換し、自身の最大ライフを 1% 上昇させる。ライフを失うたびに、最大で最大ライフの 5% までしか失わない（[DescArg1]）。"
+  },
+  State_150110_Name = {
+    Text = "誘惑の果実"
+  },
+  State_150116_Desc = {
+    Text = "ターン開始後に消去される。10スタックに達した後、次にカードを発射した直後に行動し、次のインテントに切り替える。"
+  },
+  State_150116_Name = {
+    Text = "一時的な狂熱"
+  },
+  State_150118_Desc = {
+    Text = "初期に一時的な狂熱を10層持つ。アクティブダメージを1回受けるたびに、一時的な狂熱を1層獲得する。"
+  },
+  State_150118_Name = {
+    Text = "激痛狂乱"
+  },
+  State_150121_Desc = {
+    Text = "初期に一時的な狂熱を10層持つ。アクティブダメージを1回受けるたびに、一時的な狂熱を1層獲得する。"
+  },
+  State_150121_Name = {
+    Text = "激痛狂乱"
+  },
+  State_150413_Desc = {
+    Text = "ターン開始後に消去される。10スタックに達した後、次にカードを発射した直後に行動し、次のインテントに切り替える。"
+  },
+  State_150413_Name = {
+    Text = "一時的な狂熱"
+  },
+  State_150441_Desc = {
+    Text = "行動不能。ターン終了時に1層を取り除く。"
+  },
+  State_150483_Name = {
+    Text = "ダメージ最高覚醒体"
+  },
+  State_150484_Name = {
+    Text = "ダメージ最高覚醒体"
+  },
+  State_150488_Desc = {
+    Text = "テスト表示"
+  },
+  State_150488_Name = {
+    Text = "ステータス@マクロファージワームの現在の宝物カウント"
+  },
+  State_150534_Desc = {
+    Text = "毎ターン最大ライフの 1% の古代の灰を獲得するが、敵は毎ターン最大ライフの 15% の<BoneHitKeywords:Scathe>を獲得する。"
+  },
+  State_150534_Name = {Text = "支離"},
+  State_150541_Name = {
+    Text = "七星連珠"
+  },
+  State_150543_Desc = {
+    Text = "行動不能。ターン終了時に1層を取り除く。"
+  },
+  State_150544_Desc = {
+    Text = "手札に同名カードが2枚ある場合、同名カードを合併してアップグレードする。"
+  },
+  State_150620_Name = {
+    Text = "予見の鏡"
+  },
+  State_150634_Desc = {
+    Text = "行動不能、残り [DescArg1] ターン。"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:発射後、敵は直ちに行動する>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour:毒>"
+  },
+  State_151504_Desc = {
+    Text = "テスト。プレイヤー属性、任意。\n<BlueKeyWord:test_gcrbf_target_flg>属性を変更。\n0=ターゲットを計算しない、1=前列の敵、2=後列の敵、3=ランダムな敵。"
+  },
+  State_151504_Name = {
+    Text = "テスト·ターゲットフラグ"
+  },
+  State_151505_Desc = {
+    Text = "テスト。プレイヤー属性、任意。\n<BlueKeyWord:test_gcrbf_caster_flg>属性を変更。\n0=デフォルト発動者、1/2/3/4=覚醒体配置順、5=プレイヤー。"
+  },
+  State_151505_Name = {
+    Text = "テスト·発動者フラグ"
+  },
+  State_151506_Desc = {
+    Text = "テスト。プレイヤー属性、必須。\n<BlueKeyWord:test_gcrbf_fm_flg>属性を変更。\n1=ダメージ、2=治療、3=シールド、4=狂気、5=毒、6=力、7=触傷、8=カウンター、9=裁断、10=衰弱、11=侵蝕。"
+  },
+  State_151506_Name = {
+    Text = "テスト·タイプ識別"
+  },
+  State_151523_Desc = {
+    Text = "このターン、ダメージを 1 回与えるごとに、ターゲットに [DescArg1]％ の<PowerIconKeywords:一時的な力>の<FixedDamage:純粋ダメージ>を 1 回与える。"
+  },
+  State_151523_Name = {
+    Text = "リモリア招集"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: ネクロポリスのオーラ>"
+  },
+  State_151540_Desc = {
+    Text = "毎ターン最初の指令カードの行動力消費-[Layer]。"
+  },
+  State_151540_Name = {
+    Text = "<School_4:運命劇場オーラ>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: ネクロポリスのオーラ>、<Unit7Resonance_Tips2: リモリアのオーラ>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips3: 運命劇場のオーラ>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: ネクロポリスのオーラ>、<Unit7Resonance_Tips3: 運命劇場のオーラ>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: ネクロポリスのオーラ>、<Unit7Resonance_Tips2: リモリアのオーラ>、<Unit7Resonance_Tips3: 運命劇場のオーラ>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips2: リモリアのオーラ>、<Unit7Resonance_Tips3: 運命劇場のオーラ>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "プレイ前にカードの計算力を変更"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips2: リモリアのオーラ>"
+  },
+  State_151550_Desc = {
+    Text = "各ターン、最初の指令カードの行動力消費-[DescArg1]。勢力を召集した後に消費する。"
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3: 運命劇場のオーラ>"
+  },
+  State_151551_Desc = {
+    Text = "ターン終了後、最もライフが高い敵にその最大ライフの[DescArg1]％のダメージを与え、勢力招集後に消費。"
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2: リモリアのオーラ>"
+  },
+  State_151552_Desc = {
+    Text = "ターン終了後、すべての覚醒体が狂気を[DescArg1]獲得し、勢力招集後に消費。"
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: ネクロポリスのオーラ>"
+  },
+  State_151569_Desc = {
+    Text = "テスト。インターフェース「計算式に従って結果を計算」の戻り値。"
+  },
+  State_151569_Name = {
+    Text = "テスト·計算式結果"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:命輪>：未設定"
+  },
+  State_151909_Name = {
+    Text = "預言者の難題"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:命輪>：未設定"
+  },
+  State_151910_Name = {
+    Text = "彼女と彼女の隠れ家"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips4: 神王のオーラ>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: ネクロポリスのオーラ>、<Unit7Resonance_Tips4: 神王のオーラ>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips2: リモリアのオーラ>、<Unit7Resonance_Tips4: 神王のオーラ>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: ネクロポリスのオーラ>、<Unit7Resonance_Tips2: リモリアのオーラ>、<Unit7Resonance_Tips4: 神王のオーラ>"
+  },
+  State_151926_Desc = {
+    Text = "ターン終了後、手札の準備付き指令カードすべての行動力消費-[DescArg1]。勢力を召集した後に消費する。"
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4: 神王のオーラ>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips3: 運命劇場のオーラ>、<Unit7Resonance_Tips4: 神王のオーラ>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips2: リモリアのオーラ>、<Unit7Resonance_Tips3: 運命劇場のオーラ>、<Unit7Resonance_Tips4: 神王のオーラ>"
+  },
+  State_151930_Desc = {
+    Text = "次の1回、任意の覚醒体の狂気解放は極限解放として扱う。すでに極限解放の場合、基礎狂気を100%返還し、発動後にそのすべての指令カードを引き、行動力消費を0にする。"
+  },
+  State_151930_Name = {
+    Text = "神王の証"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: ネクロポリスのオーラ>、<Unit7Resonance_Tips2: リモリアのオーラ>、<Unit7Resonance_Tips3: 運命劇場のオーラ>、<Unit7Resonance_Tips4: 神王のオーラ>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:保留>：<Unit7Resonance_Tips1: ネクロポリスのオーラ>、<Unit7Resonance_Tips3: 運命劇場のオーラ>、<Unit7Resonance_Tips4: 神王のオーラ>"
+  },
+  State_151948_Desc = {
+    Text = "追加で [DescArg1] 回発動"
+  },
+  State_151950_Desc = {
+    Text = "このターン、「スキル」によって既に [Layer] 回狂気を獲得した。"
+  },
+  State_151950_Name = {Text = "呟き"},
+  State_151995_Desc = {
+    Text = "次回キーオーダー発動後、最大ライフの10％を回復。"
+  },
+  State_151995_Name = {
+    Text = "クレメンタイン支援"
+  },
+  State_152002_Desc = {
+    Text = "1スタックにつき、その「指令カード」は[DescArg2]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複する。\n今回の探索中に累計5/10/15/20/25スタック獲得すると、<Chongzubiaoben:「虫族の標本」>を1枚生成し、デッキに恒久的に加える。（現在の累計獲得数：[DescArg3]スタック）"
+  },
+  State_152002_Name = {
+    Text = "聴診記録"
+  },
+  State_152003_Desc = {
+    Text = "このターンに能動ダメージまたは触腕ダメージを1回受けるごとに、次のターン開始時、装備者は「聴診記録」を1スタック獲得する。1スタックにつき、その「指令カード」は[DescArg1]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複し、ターン終了時に取り除かれる。"
+  },
+  State_152003_Name = {Text = "聴診"},
+  State_152004_Desc = {
+    Text = "1スタックにつき、その「指令カード」は[DescArg2]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複する。\n今回の探索中に累計5/10/15/20/25スタック獲得すると、<Chongzubiaoben:「虫族の標本」>を1枚生成し、デッキに恒久的に加える。（現在の累計獲得数：[DescArg3]スタック）"
+  },
+  State_152004_Name = {
+    Text = "聴診記録"
+  },
+  State_152006_Desc = {
+    Text = "このターンに能動ダメージまたは触腕ダメージを1回受けるごとに、次のターン開始時、装備者は「聴診記録」を1スタック獲得する。1スタックにつき、その「指令カード」は[DescArg1]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複し、ターン終了時に取り除かれる。"
+  },
+  State_152006_Name = {Text = "聴診"},
+  State_152007_Desc = {
+    Text = "このターンに能動ダメージまたは触腕ダメージを1回受けるごとに、次のターン開始時、装備者は「聴診記録」を1スタック獲得する。1スタックにつき、その「指令カード」は[DescArg1]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複し、ターン終了時に取り除かれる。"
+  },
+  State_152007_Name = {Text = "聴診"},
+  State_152008_Desc = {
+    Text = "1スタックにつき、その「指令カード」は[DescArg2]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複する。\n今回の探索中に累計5/10/15/20/25スタック獲得すると、<Chongzubiaoben:「虫族の標本」>を1枚生成し、デッキに恒久的に加える。（現在の累計獲得数：[DescArg3]スタック）"
+  },
+  State_152008_Name = {
+    Text = "聴診記録"
+  },
+  State_152009_Desc = {
+    Text = "1スタックにつき、その「指令カード」は[DescArg2]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複する。\n今回の探索中に累計5/10/15/20/25スタック獲得すると、<Chongzubiaoben:「虫族の標本」>を1枚生成し、デッキに恒久的に加える。（現在の累計獲得数：[DescArg3]スタック）"
+  },
+  State_152009_Name = {
+    Text = "聴診記録"
+  },
+  State_152010_Desc = {
+    Text = "このターンに能動ダメージまたは触腕ダメージを1回受けるごとに、次のターン開始時、装備者は「聴診記録」を1スタック獲得する。1スタックにつき、その「指令カード」は[DescArg1]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複し、ターン終了時に取り除かれる。"
+  },
+  State_152010_Name = {Text = "聴診"},
+  State_152011_Desc = {
+    Text = "このターンに能動ダメージまたは触腕ダメージを1回受けるごとに、次のターン開始時、装備者は「聴診記録」を1スタック獲得する。1スタックにつき、その「指令カード」は[DescArg1]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複し、ターン終了時に取り除かれる。"
+  },
+  State_152011_Name = {Text = "聴診"},
+  State_152012_Desc = {
+    Text = "このターンに能動ダメージまたは触腕ダメージを1回受けるごとに、次のターン開始時、装備者は「聴診記録」を1スタック獲得する。1スタックにつき、その「指令カード」は[DescArg1]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複し、ターン終了時に取り除かれる。"
+  },
+  State_152012_Name = {Text = "聴診"},
+  State_152013_Desc = {
+    Text = "1スタックにつき、所持者の「指令カード」は[DescArg2]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複する。\n今回の探索中に累計5/10/15/20/25スタック獲得すると、<Chongzubiaoben:「虫族の標本」>を1枚生成し、デッキに恒久的に加える。"
+  },
+  State_152013_Name = {
+    Text = "聴診記録"
+  },
+  State_152014_Desc = {
+    Text = "このターンに能動ダメージまたは触腕ダメージを1回受けるごとに、次のターン開始時、装備者は「聴診記録」を1スタック獲得する。1スタックにつき、その「指令カード」は[DescArg1]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複し、ターン終了時に取り除かれる。"
+  },
+  State_152014_Name = {Text = "聴診"},
+  State_152015_Desc = {
+    Text = "このターンに能動ダメージまたは触腕ダメージを1回受けるごとに、次のターン開始時、装備者は「聴診記録」を1スタック獲得する。1スタックにつき、その「指令カード」は[DescArg1]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複し、ターン終了時に取り除かれる。"
+  },
+  State_152015_Name = {Text = "聴診"},
+  State_152016_Desc = {
+    Text = "1スタックにつき、所持者の「指令カード」は[DescArg2]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複する。\n今回の探索中に累計5/10/15/20/25スタック獲得すると、<Chongzubiaoben:「虫族の標本」>を1枚生成し、デッキに恒久的に加える。"
+  },
+  State_152016_Name = {
+    Text = "聴診記録"
+  },
+  State_152017_Desc = {
+    Text = "1スタックにつき、所持者の「指令カード」は[DescArg2]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複する。\n今回の探索中に累計5/10/15/20/25スタック獲得すると、<Chongzubiaoben:「虫族の標本」>を1枚生成し、デッキに恒久的に加える。"
+  },
+  State_152017_Name = {
+    Text = "聴診記録"
+  },
+  State_152018_Desc = {
+    Text = "1スタックにつき、所持者の「指令カード」は[DescArg2]スタックの<PowerKeywords:強化>を持つものとして扱われる。最大5スタックまで重複する。\n今回の探索中に累計5/10/15/20/25スタック獲得すると、<Chongzubiaoben:「虫族の標本」>を1枚生成し、デッキに恒久的に加える。"
+  },
+  State_152018_Name = {
+    Text = "聴診記録"
+  },
+  State_152061_Desc = {
+    Text = "すべての覚醒体による力の上昇効果が [DescArg1]% 増加する。"
+  },
+  State_152061_Name = {Text = "疾走"},
+  State_152062_Desc = {
+    Text = "チームユニーク：装備者の「狂気解放」による基礎シールドと固定筋力が <WeaponEffect_Num:[StateArg1]%> 上昇。"
+  },
+  State_152064_Desc = {
+    Text = "1層につき、負誓・オジールのコマンドカードの最終ダメージが[DescArg2]%アップ、ターン開始時のドロー数-1、会心ダメージが[DescArg3]%アップ。上限[DescArg1]層、戦闘終了時にクリアされない。"
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:暗流>"
+  },
+  State_152067_Desc = {
+    Text = "「防御」のシールド +64%、さらに現在の永久パワーの 32% に等しい一時的な力を獲得する。"
+  },
+  State_152067_Name = {
+    Text = "栄光へと突き進む"
+  },
+  State_152068_Desc = {
+    Text = "負誓・オジールの「スキル」プレイ時、1層消費して負誓・オジールの「防御」を1枚ドローし、次回プレイするまで保留を獲得する。上限[DescArg1]層、戦闘終了時にクリアされない。"
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:自責>"
+  },
+  State_152071_Desc = {
+    Text = "チームユニーク：装備者の「狂気解放」による基礎シールドと固定筋力が <WeaponEffect_Num:[StateArg1]%> 上昇。装備者の「防御」による基礎シールドが<WeaponEffect_Num:[StateArg2]%>上昇。装備者が「防御」を発射後、装備者の攻撃力 <WeaponEffect_Num:[StateArg3]%> 分の筋力を獲得する。"
+  },
+  State_152072_Desc = {
+    Text = "1層につき、負誓・オジールのコマンドカードの最終ダメージが[DescArg2]%アップ、ターン開始時のドロー数-1。上限[DescArg1]層、戦闘終了時にクリアされない。"
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:暗流>"
+  },
+  State_152073_Desc = {
+    Text = "すべての覚醒体によるシールドとライフ回復効果が [DescArg1]% 減少し、ターン開始時にすべての覚醒体は [DescArg2] の狂気を獲得する。"
+  },
+  State_152073_Name = {Text = "突撃"},
+  State_152087_Desc = {
+    Text = "投入済み [DescArg1] 枚。<DerivativeCardKeywords_165:「魔法の薬」>の効果：調合レシピ「基礎打撃」「基礎防御」「スキル」の効果が [DescArg2]% 上昇する。"
+  },
+  State_152087_Name = {
+    Text = "レシピ：バフ"
+  },
+  State_152088_Desc = {
+    Text = "投入済み [DescArg2] 枚。<DerivativeCardKeywords_165:「魔法の薬」>の効果：[Power:DescArg1] 点の<PowerIconKeywords:パワー>を獲得する。"
+  },
+  State_152088_Name = {
+    Text = "レシピ：基礎打撃"
+  },
+  State_152089_Desc = {
+    Text = "投入済み [DescArg1] 枚。空寂を素材としているため、有用な結果は得られない。"
+  },
+  State_152089_Name = {
+    Text = "レシピ：症状"
+  },
+  State_152090_Desc = {
+    Text = "投入済み [DescArg1] 枚。<DerivativeCardKeywords_165:「魔法の薬」>の効果：[DescArg1] 枚の<DerivativeCardKeywords_115:「上位啓示」>を手札に加える。"
+  },
+  State_152090_Name = {
+    Text = "レシピ：スキル"
+  },
+  State_152091_Desc = {
+    Text = "投入済み [DescArg1] 枚。空寂を素材としているため、有用な結果は得られない。"
+  },
+  State_152091_Name = {
+    Text = "レシピ：ステータス"
+  },
+  State_152092_Desc = {
+    Text = "投入済み [DescArg2] 枚。<DerivativeCardKeywords_165:「魔法の薬」>の効果：<Block:[Block:DescArg1]> 点のシールドを獲得する。"
+  },
+  State_152092_Name = {
+    Text = "レシピ：基礎防御"
+  },
+  State_152101_Desc = {
+    Text = "このターン、「指令カード」は[Layer]スタックの<PowerKeywords:強化>を持つものとして扱われる。"
+  },
+  State_152101_Name = {
+    Text = "イマーゴの診療室"
+  },
+  State_152115_Desc = {
+    Text = "この効果は各ターン最大1回まで発動する。"
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:1ターンに1回のみ>"
+  },
+  State_152118_Desc = {
+    Text = "テスト。\nプレイヤーの test_expect_new_cost 属性値により、このカードを発射した後に現在の行動力をその値に変更する。上限値ルールの制限を受ける。<BlueKeyWord:ステータス@テスト_現在の行動力を設定_監視>と組み合わせて検収する必要がある。"
+  },
+  State_152118_Name = {
+    Text = "テスト·操作説明"
+  },
+  State_152119_Desc = {
+    Text = "テスト。\n<BlueKeyWord:行動力消費後>の監視が [Layer] 回トリガーされた。"
+  },
+  State_152119_Name = {
+    Text = "テスト·操作説明2"
+  },
+  State_152120_Desc = {
+    Text = "テスト。\n<BlueKeyWord:行動力獲得後>と<BlueKeyWord:行動力消費後>のイベントを監視。"
+  },
+  State_152120_Name = {
+    Text = "テスト·行動力監視"
+  },
+  State_152121_Desc = {
+    Text = "テスト。\n<BlueKeyWord:行動力獲得後>の監視が [Layer] 回トリガーされた。"
+  },
+  State_152121_Name = {
+    Text = "テスト·操作説明1"
+  },
+  State_152165_Desc = {
+    Text = "このカードによるダメージ、固定力と触腕ダメージ上昇、固定毒、固定カウンターの最終効果が [DescArg2]％上昇し、生成される固定シールド、固定ライフ回復、力減少の最終効果が [DescArg1]％上昇する。ターン終了時または発射後に除去される。"
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:一時的な強化 [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "投入済み [DescArg1] 枚。<DerivativeCardKeywords_165:「魔法の薬」>の効果：投入済みの<DerivativeCardKeywords_164:「大釜」>の霊知啓発を手札に加え、その行動力消費を 0 にする。"
+  },
+  State_152219_Name = {
+    Text = "レシピ：霊知啓発"
+  },
+  State_152225_Desc = {
+    Text = "テスト。\n現在のステータスが付与された後、ターン開始後、いずれも<BlueKeyWord:現在の行動力を設定>によって行動力が 7 になる。"
+  },
+  State_152225_Name = {
+    Text = "テスト·行動力設定"
+  },
+  State_152240_Desc = {
+    Text = "次の [Layer] 枚の「打撃」は1回追加で発動。"
+  },
+  State_152240_Name = {
+    Text = "黒潮重生"
+  },
+  State_152241_Desc = {
+    Text = "チームユニーク：探索開始後、<FallNight[StateArg2]:「黒夜に堕ちる」>を 1 枚生成して山札に加える。<SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152241_Name = {
+    Text = "闇より闇へ"
+  },
+  State_152241_WeaponDesc = {
+    Text = "探索開始後、<FallNight[StateArg2]:「黒夜に堕ちる」>を 1 枚生成して山札に加える。<SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "1 スタックにつき、すべての覚醒体による力の上昇効果が 4% 増加する。上限 8 スタック。"
+  },
+  State_152251_Name = {Text = "疾走"},
+  State_152252_Desc = {
+    Text = "1 スタックにつき、すべての覚醒体によるシールドとライフ回復効果が 4% 減少し、ターン開始時にすべての覚醒体は 4 の狂気を獲得する。上限 16 スタック。"
+  },
+  State_152252_Name = {Text = "突撃"},
+  State_152316_Desc = {
+    Text = "「基礎打撃」を3枚投入すると、<DerivativeCardKeywords_165:「魔法の薬」>が効果を獲得：ランダムな出撃中の覚醒体の、<DepleteIconKeywords:消費>が追加された「基礎打撃」を生成し、手札を満たす。発射後、1回追加で発動する。"
+  },
+  State_152316_Name = {
+    Text = "<Red:強化>"
+  },
+  State_152317_Desc = {
+    Text = "「基礎防御」を3枚投入すると、<DerivativeCardKeywords_165:「魔法の薬」>が効果を獲得：ランダムな出撃中の覚醒体の、<DepleteIconKeywords:消費>が追加された「基礎防御」を生成し、手札を満たす。発射後、1回追加で発動する。"
+  },
+  State_152317_Name = {
+    Text = "<Red:強化>"
+  },
+  State_152318_Desc = {
+    Text = "「スキル」を3枚投入すると、<DerivativeCardKeywords_165:「魔法の薬」>が効果を獲得：ランダムな出撃中の覚醒体の、<DepleteIconKeywords:消費>が追加された「スキル」を生成し、手札を満たす。発射後、1回追加で発動する。"
+  },
+  State_152318_Name = {
+    Text = "<Red:強化>"
+  },
+  State_152325_Desc = {
+    Text = "異なる覚醒体の「指令カード」を3枚投入する。さらに、「基礎打撃」「基礎防御」「スキル」のうち2種類以上を含むこと。<DerivativeCardKeywords_165:「魔法の薬」>が効果を獲得：投入したカードの覚醒体の次回の狂気解放は極限解放として扱われる。すでに極限解放の場合、基礎狂気を100%返還する。"
+  },
+  State_152325_Name = {
+    Text = "<Purple:親衛>"
+  },
+  State_152326_Desc = {
+    Text = "同じ覚醒体の「基礎打撃」「基礎防御」「スキル」を投入すると、<DerivativeCardKeywords_165:「魔法の薬」>が効果を獲得：その覚醒体は各ターン開始時に<Yellow:[DescArg1]>点の固定狂気を獲得する。"
+  },
+  State_152327_Desc = {
+    Text = "同じ非派生指令カードを 3 枚投入し、<DerivativeCardKeywords_165:「魔法の薬」>の効果：最終ダメージ +[DescArg1]%。付与するシールドとライフ回復 +[DescArg1]%。"
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:魔女のスープ>"
+  },
+  State_152328_Desc = {
+    Text = "<AwakerName:[DescArg1]>は各ターン開始時に<Yellow:[Layer]>点の固定狂気を獲得する。"
+  },
+  State_152330_Desc = {
+    Text = "このカードは能動的に使用できない。"
+  },
+  State_152330_Name = {
+    Text = "使用不可"
+  },
+  State_152330_WeaponDesc = {
+    Text = "カードは出せない。"
+  },
+  State_152342_Desc = {
+    Text = "星階は[DescArg1]、スタック数は星色を表す（赤1/青2/緑3）"
+  },
+  State_152343_Desc = {
+    Text = "星階は[DescArg1]、スタック数は星色を表す（赤1/青2/緑3）"
+  },
+  State_152344_Desc = {
+    Text = "星階は[DescArg1]、スタック数は星色を表す（赤1/青2/緑3）"
+  },
+  State_152347_Desc = {
+    Text = "<PowerIconKeywords:筋力>を[Power:DescArg1]獲得"
+  },
+  State_152359_Desc = {
+    Text = "意味のない空寂。特殊な効果はない。"
+  },
+  State_152360_Desc = {
+    Text = "<Block:[Block:DescArg1]> 点のシールドを獲得する"
+  },
+  State_152361_Desc = {
+    Text = "投入済みの<DerivativeCardKeywords_164:「大釜」>の霊知啓発を手札に加え、その行動力消費を 0 にする"
+  },
+  State_152362_Desc = {
+    Text = "<DerivativeCardKeywords_115:「上位啓示」>[DescArg1]枚を手札に加える"
+  },
+  State_152363_Desc = {
+    Text = "意味のない空寂。特殊な効果はない。"
+  },
+  State_152364_Desc = {
+    Text = "意味のない空寂。特殊な効果はない。"
+  },
+  State_152377_Desc = {
+    Text = "発射後、<DerivativeCardKeywords_164:「大釜」>を1枚生成して手札に加える"
+  },
+  State_152542_Desc = {
+    Text = "ヴィヴィアンが「上質な睡眠」の追加効果を発動した時、1スタック消費してその効果を無効化し、その行動で与える力、侵蝕、狂気が[DescArg1]％上昇する。ターン終了時に解除。"
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:沸き立つ怒り>"
+  },
+  State_152833_Desc = {
+    Text = "自身が死亡する前、収容が1スタックあるごとに味方全体へ [DescArg1] スタックの力を付与する。6ターン後、意図を「自爆」に切り替える。"
+  },
+  State_152833_Name = {Text = "呪い"},
+  State_152834_Desc = {
+    Text = "この指令カードは器皿融蝕怪に収容されており、器皿融蝕怪の死亡後に返却される。"
+  },
+  State_152834_Name = {
+    Text = "収容済み"
+  },
+  State_152835_Desc = {
+    Text = "カードに細工が施されている！発射後に[Layer]点のダメージを受け、<CardKeyWord:暗中破壊>のスタック数を半減させる。"
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord:陰の妨害>"
+  },
+  State_152836_Desc = {
+    Text = "[DescArg1]枚の指令カードを収容する。自身が死亡する前に収容した指令カードを返却する。収容したカードは「傾倒」と「呪い」を強化する。"
+  },
+  State_152836_Name = {Text = "収容"},
+  State_152858_Desc = {
+    Text = "収容したカードの枚数を記録する。自身が死亡する前に収容した指令カードを返却する。収容したカードは「傾倒」と「呪い」を強化する。"
+  },
+  State_152858_Name = {Text = "収容"},
+  State_152890_Desc = {
+    Text = "1スタックにつき、自身が与える最終ダメージ、ライフ回復、シールドが20％低下する。最大5スタック。ターン終了時にスタック数+1、指令カードを発射するとスタック数-1。5スタックに達すると纏着効果を解除し、狂気を50％除去する。同時に基礎狂気+50。"
+  },
+  State_152890_Name = {
+    Text = "<BoneHitKeywords:纏着>"
+  },
+  State_152892_Desc = {
+    Text = "覚醒体がカードを発射した時、1スタック消費してその覚醒体に纏着を2スタック付与する。"
+  },
+  State_152894_Desc = {
+    Text = "ターン終了後、粘性触手を1スタック獲得する。"
+  },
+  State_152894_Name = {
+    Text = "霊性吸着"
+  },
+  State_152895_Desc = {
+    Text = "基礎狂気が50上昇する。"
+  },
+  State_152895_Name = {
+    Text = "開花済み"
+  },
+  State_152896_Desc = {
+    Text = "1スタックにつき、覚醒体が与える最終ダメージ、ライフ回復、シールドが20％低下する。最大5スタック。ターン終了時にスタック数+1、指令カードを発射するとスタック数-1。5スタックに達すると纏着効果を解除し、狂気を50％除去する。同時に基礎狂気+50。"
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:纏着>"
+  },
+  State_152897_Desc = {
+    Text = "<WrathKeywords:沸き立つ怒り>を1スタック獲得する。\n投入した素材に応じて、異なる効果を獲得する：\n「流泉草」：カードを2枚引く。\n「算珠蘭」：行動力を2点獲得する。\n「狂咆果」：すべての覚醒体が固定狂気を10点獲得する。\n選択した素材は素材庫から取り除かれ、すべての素材が選択されるとリセットされる。"
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:素材>"
+  },
+  State_152898_Desc = {
+    Text = "ヴィヴィアンが「上質な睡眠」の追加効果を発動した時、1スタック消費してその効果を無効化し、その行動で与える力、侵蝕、狂気が[DescArg1]％上昇する。ターン終了時に解除。"
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:沸き立つ怒り>"
+  },
+  State_152904_Desc = {
+    Text = "「打撃」が1回追加で発動。<TurnUniqueKeywords:1ターンに1回のみ>：「打撃」を発射した時、「罪に染まった槍」を1枚引く。"
+  },
+  State_152904_Name = {
+    Text = "微かな光を胸に"
+  },
+  State_152906_Desc = {
+    Text = "ターン終了後、「纏着」状態の覚醒体が1体いるごとに、最大ライフが0.5％上昇する。"
+  },
+  State_152906_Name = {
+    Text = "夢蝕の繁茂"
+  },
+  State_152946_Desc = {
+    Text = "受けるアクティブダメージを [Layer]% 減少させる。アクティブダメージおよび触腕ダメージを受けた後、「共生母体」に [DescArg1]% のダメージを与える<FixedDamage:純粋ダメージ>を与える。死亡後、「共生母体」に [DescArg2] スタックの<ReinforcePVEKeywords:一時的堅固>を付与する。"
+  },
+  State_152948_Desc = {
+    Text = "戦闘開始時、他の味方に「共生」を付与する。受けるアクティブダメージと触腕ダメージを [Layer]% 減少させるが、他の「共生」ユニットに [DescArg1]% のダメージを与える<FixedDamage:純粋ダメージ>を受けさせる。場に他の「共生」味方が存在する場合、自身が与えるダメージが20%上昇する。"
+  },
+  State_152976_Name = {Text = "共生数"},
+  State_152980_Desc = {
+    Text = "意味のない空寂。特殊な効果はない。"
+  },
+  State_153000_Desc = {
+    Text = "戦闘開始時、他の味方に「共生」を付与する。受けるアクティブダメージと触腕ダメージを [Layer]% 減少させるが、他の「共生」ユニットに [DescArg1]% のダメージを与える<FixedDamage:純粋ダメージ>を受けさせる。場に他の「共生」味方が存在する場合、自身が与えるダメージが30%上昇する。"
+  },
+  State_153022_Desc = {
+    Text = "前列に空きがあれば、行動後に1スタック失い、「植物融蝕怪」を1体召喚する。"
+  },
+  State_153022_Name = {
+    Text = "相互契約：植物融蝕怪"
+  },
+  State_153068_Desc = {
+    Text = "星軌内の星象数は[DescArg1]"
+  },
+  State_153068_Name = {Text = "星軌"},
+  State_153069_Desc = {
+    Text = "星序は[DescArg1]（雑序1/順序2/同序3）"
+  },
+  State_153075_WeaponDesc = {
+    Text = "戦闘開始後、このカードは手札に固定される。"
+  },
+  State_153126_Desc = {
+    Text = "<AwakerName:[DescArg1]>: [DescArg2] スタック。\n<AwakerName:[DescArg3]>: [DescArg4] スタック。\n<AwakerName:[DescArg5]>: [DescArg6] スタック。\n<AwakerName:[DescArg7]>: [DescArg8] スタック。\n"
+  },
+  State_153126_Name = {Text = "纏着"},
+  State_153131_Desc = {
+    Text = "自身が与える最終ダメージ、ライフ回復、シールドが [DescArg1]％低下する。"
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:纏着 [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "全覚醒体の最終ダメージ +[DescArg1]%、付与するシールドとライフ回復 +[DescArg1]%。"
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:魔女のスープ>"
+  },
+  State_153175_Desc = {
+    Text = "ターン終了後、このステータスのスタック数が対象のライフ以上である場合、全ての<MonsterCutKeywords:運命裁断>を取り除き、対象を直接キルする。"
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:運命裁断>"
+  },
+  State_153200_Desc = {
+    Text = "受ける全てのダメージが50%上昇する。"
+  },
+  State_153200_Name = {
+    Text = "一時的廃棄"
+  },
+  State_153201_Desc = {
+    Text = "味方が他にいる場合、自身に50スタック数の<ReinforcePVEKeywords:堅固>を付与し、毎ターン終了時に敵に[DescArg1]スタックの<MonsterCutKeywords:運命裁断>を付与する。\n味方が他におらず、かつ<MutualAid4:相互契約：深淵のサーヴァント>がすべて消去された場合、<RetainIconKeywordsColour:千糸の繭>を永久に破壊する。"
+  },
+  State_153201_Name = {
+    Text = "運命劇場"
+  },
+  State_153202_Desc = {
+    Text = "毎ターン開始時、<AshesPastKeyWord:古代の灰>が [DescArg1] 増加し、<AshesPastKeyWord:古代の灰>が完全に取り除かれた後、敵の最大ライフを20%減少させる<MonsterCutKeywords:運命裁断>を与える。"
+  },
+  State_153202_Name = {
+    Text = "運命の灰燼"
+  },
+  State_153204_Name = {
+    Text = "ステータス@覚醒体ネフレア雑魚死亡監視"
+  },
+  State_153205_Desc = {
+    Text = "前列に空きがあれば、行動後に1スタック失い、「淵獄の蜘蛛」または「冷蜘蛛」を1体召喚する。"
+  },
+  State_153205_Name = {
+    Text = "相互契約：深淵のサーヴァント"
+  },
+  State_153208_Desc = {
+    Text = "ダメージを受けた時、またはライフを失った時、その量は最大ライフの [DescArg1]% を超えない。"
+  },
+  State_153208_Name = {
+    Text = "千糸の繭"
+  },
+  State_153220_Name = {
+    Text = "ステータス@覚醒体ネフレア雑魚マーカー"
+  },
+  State_153696_Desc = {
+    Text = "このターンに受ける能動ダメージと触腕ダメージが[DescArg1]％上昇する。"
+  },
+  State_153696_Name = {
+    Text = "神殿の契約"
+  },
+  State_153706_Desc = {
+    Text = "1スタックにつき、そのカードが与えるダメージ、固定の力と触腕ダメージ、固定毒、固定カウンターの最終効果が2%上昇し、固定シールド、固定ライフ回復、力減少の最終効果が1%上昇する。"
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:強化>"
+  },
+  State_153707_Desc = {
+    Text = "チームユニーク：探索開始後、「イマーゴの診療室」<Cuimian[StateArg2]:「イマーゴの診療室」>を1枚生成してデッキに加える。<Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "イマーゴの診療室"
+  },
+  State_153707_WeaponDesc = {
+    Text = "探索開始後、「イマーゴの診療室」<Cuimian[StateArg2]:「イマーゴの診療室」>を1枚生成してデッキに加える。<Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "ターン終了後、このステータスのスタック数が対象のライフ以上である場合、全ての<MonsterCutKeywords:運命裁断>を取り除き、対象を直接キルする。"
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:運命裁断>"
+  },
+  State_153712_Desc = {
+    Text = "<AwakerName:[DescArg1]>、<AwakerName:[DescArg2]>、<AwakerName:[DescArg3]>の次回の狂気解放は極限解放として扱われる。すでに極限解放の場合、基礎狂気を100%返還する。"
+  },
+  State_153712_Name = {
+    Text = "<Purple:親衛>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:命輪>：未設定"
+  },
+  State_153927_Name = {
+    Text = "神王・トゥルーSR（一時的テキスト）"
+  },
+  State_153930_Desc = {
+    Text = "神王・トゥルーに消費されると、強化を得られる。"
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:記憶の銘文>"
+  },
+  State_153991_Desc = {
+    Text = "効果発動後、この覚醒体はこのターン行動できない。"
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:上質な睡眠>"
+  },
+  State_153993_Desc = {
+    Text = "効果発動後、この覚醒体はこのターン行動できない。"
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:上質な睡眠>"
+  },
+  State_154016_Desc = {
+    Text = "チームユニーク：装備者が与える固定の<Corrosion:侵蝕>効果が<WeaponEffect_Num:[StateArg1]％>上昇し、狂気解放による固定ライフ回復が<WeaponEffect_Num:[StateArg2]％>上昇する。"
+  },
+  State_154016_WeaponDesc = {
+    Text = "装備者が与える固定の<Corrosion:侵蝕>効果が<WeaponEffect_Num:[StateArg1]％>上昇し、狂気解放による固定ライフ回復が<WeaponEffect_Num:[StateArg2]％>上昇する。"
+  },
+  State_154017_Desc = {
+    Text = "チームユニーク：装備者が与える固定の<Corrosion:侵蝕>効果が<WeaponEffect_Num:[StateArg1]％>上昇し、狂気解放による固定ライフ回復が<WeaponEffect_Num:[StateArg2]％>上昇する。装備者が狂気解放を使用後、現在の永久パワーの<WeaponEffect_Num:[StateArg3]％>に相当する一時的な力を獲得する。3ターンのクールダウン。"
+  },
+  State_154017_WeaponDesc = {
+    Text = "装備者が与える固定の<Corrosion:侵蝕>効果が<WeaponEffect_Num:[StateArg1]％>上昇し、狂気解放による固定ライフ回復が<WeaponEffect_Num:[StateArg2]％>上昇する。装備者が狂気解放を使用後、現在の永久パワーの<WeaponEffect_Num:[StateArg3]％>に相当する一時的な力を獲得する。3ターンのクールダウン。"
+  },
+  State_154024_Desc = {
+    Text = "1ターンに1回のみ：ヴィヴィアンが「打撃」または「防御」を発射した後、彼女の「スキル」を1枚引く。手札にない「スキル」を優先して引く。"
+  },
+  State_154024_Name = {
+    Text = "不浄の蛙神"
+  },
+  State_154040_Desc = {
+    Text = "狂気解放を発動できず、ターン終了時に1点を除去。"
+  },
+  State_154040_Name = {
+    Text = "<Seal1:狂気の封印>"
+  },
+  State_154061_Desc = {
+    Text = "星色は [DescArg1]（混色1/三色2/同色3）"
+  },
+  State_154072_Desc = {
+    Text = "本戦闘中、カードを山札から取り除く。"
+  },
+  State_154072_WeaponDesc = {
+    Text = "プレイ後、 カードは捨て札の山に入らず、 このバトルでは再び使用できません。"
+  },
+  State_154082_Desc = {
+    Text = "このターン、指令カードがダメージを与える時、100%の<CutKeywords:運命裁断>を付与する。指令カードを1枚発射するたびに、敵がこのターンに与えるアクティブダメージと触腕ダメージが2%減少する。"
+  },
+  State_154082_Name = {
+    Text = "運命劇場招集"
+  },
+  State_154083_Desc = {
+    Text = "与えるアクティブダメージと触腕ダメージが[DescArg1]%減少する。"
+  },
+  State_154083_Name = {
+    Text = "運命劇場招集"
+  },
+  State_154087_Desc = {
+    Text = "レイテンシ[Layer]：運命劇場の効果を1回追加で発動する。"
+  },
+  State_154087_Name = {
+    Text = "運命劇場 - レイテンシ[Layer]"
+  },
+  State_154097_Desc = {
+    Text = "次の1回、任意の覚醒体の狂気解放は極限解放として扱う。すでに極限解放の場合、基礎狂気を100%返還し、発動後にそのすべての指令カードを引き、行動力消費を0にする。"
+  },
+  State_154097_Name = {
+    Text = "神王の証"
+  },
+  State_154098_Desc = {
+    Text = "召集を選択した後、「シルバーキーの微光」を1枚手札に加える"
+  },
+  State_154099_Desc = {
+    Text = "消費後、すべての覚醒体が[DescArg1]狂気を獲得する"
+  },
+  State_154104_Desc = {
+    Text = "「魔法の薬の大釜」を調合するたびに、カウントダウンが+3される。各「魔法の薬の大釜」で調合できる回数は最大[DescArg1]回（[DescArg2]/[DescArg1]）。手札に「魔法の薬の大釜」がない場合、それを生成し、素材を1つ選んで魔法の薬の効果にする。ある場合、魔法の薬の効果が100％上昇する。"
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:調合>"
+  },
+  State_154114_Desc = {
+    Text = "テスト。神国降臨がすでに発動したものとして扱う。"
+  },
+  State_154114_Name = {
+    Text = "神国降臨マーカー1のテスト"
+  },
+  State_154115_Desc = {
+    Text = "テスト。プレイヤーの死亡を監視し、その後に神国降臨を発動する。"
+  },
+  State_154115_Name = {
+    Text = "神国降臨管理テスト"
+  },
+  State_154116_Desc = {
+    Text = "テスト。神国降臨の初期化メカニズム。"
+  },
+  State_154116_Name = {
+    Text = "神国降臨初期化テスト"
+  },
+  State_154124_Desc = {
+    Text = "テスト。神国降臨からすでに退出したものとして扱う。"
+  },
+  State_154124_Name = {
+    Text = "神国降臨マーカー2のテスト"
+  },
+  State_154164_Desc = {
+    Text = "<WrathKeywords1:沸き立つ怒り>を1スタック獲得し、すべての敵がこのターンに受ける能動ダメージまたは触腕ダメージが10％上昇する。\n投入した素材に応じて、異なる効果を獲得する：\n「流泉草」：カードを2枚引く。\n「算珠蘭」：行動力を2点獲得する。\n「狂咆果」：すべての覚醒体が固定狂気を10点獲得する。\n選択した素材は素材庫から取り除かれ、すべての素材が選択されるとリセットされる。"
+  },
+  State_154164_Name = {
+    Text = "<MatterKeywords:素材>"
   },
   State_19507_Desc = {
     Text = "次のターン開始まで受けるアクティブ攻撃ダメージと出血の層数が25％増加し、付与時に堅固と相殺される。"
@@ -4865,9 +5678,6 @@ local Text_State = readonly({
   },
   State_19555_Name = {Text = "鈍化"},
   State_19556_Desc = {
-    Text = "ターン終了時、このカードの行動力消費–[Layer]。"
-  },
-  State_19556_Name = {
     Text = "<PrepareKeywords:準備 [Layer] >"
   },
   State_19557_Desc = {
@@ -4880,7 +5690,7 @@ local Text_State = readonly({
   State_19560_Desc = {
     Text = "ターン終了まで狂気解放を使用できない。"
   },
-  State_19561_Name = {
+  State_19561_Desc = {
     Text = "、3回使用可能"
   },
   State_19990_Desc = {
@@ -4954,7 +5764,7 @@ local Text_State = readonly({
     Text = "バトル開始後、2つの狂気チャージをデッキに加える。"
   },
   State_20024_Desc = {
-    Text = "毎ターン「狂気解放」をリリースすると、[Arg1] ポイズンの「毒感染」カードを1枚獲得します。ターン終了時に手札に3枚の「毒感染」がある場合、中毒をトリガーする「毒発動」を1枚合成できます。"
+    Text = "狂気解放を発動するたび、[Arg1] 点の毒を付与できる「毒性汚染」を1枚獲得する。ターン終了時、手札に「毒性汚染」が 3 枚あるごとに、毒を発動させる「毒性発作」を1枚合成できる。"
   },
   State_20024_Name = {
     Text = "状態@遺物異化異種の喉舌"
@@ -4975,7 +5785,7 @@ local Text_State = readonly({
     Text = "状態@時の振り子・侵食"
   },
   State_20029_Desc = {
-    Text = "毎ターン「狂気解放」をリリースすると、[Arg1] ポイズンの「毒感染」カードを1枚獲得します。ターン終了時に手札に3枚の「毒感染」がある場合、中毒をトリガーする「毒発動」を1枚合成できます。"
+    Text = "狂気解放を発動するたび、[Arg1] 点の毒を付与できる「毒性汚染」を1枚獲得する。ターン終了時、手札に「毒性汚染」が 3 枚あるごとに、毒を発動させる「毒性発作」を1枚合成できる。"
   },
   State_20029_Name = {
     Text = "状態@遺物異化異種の喉舌"
@@ -5008,7 +5818,7 @@ local Text_State = readonly({
     Text = "デバフ状態の敵に与えるダメージが25%増加し、敵を倒すと倒した者が20狂気を獲得。"
   },
   State_20044_Desc = {
-    Text = "与える<WeaknessIconKeywords:虚弱>効果が10％上昇する。3ターンごとにすべての敵に<WeaknessIconKeywords:虚弱>を1層付与する。"
+    Text = "与える虚弱効果が10％上昇する。3ターンごとにすべての敵に虚弱を1層付与する。"
   },
   State_20045_Desc = {
     Text = "次のターン開始時、デッキから任意のカード3枚を手札に追加。"
@@ -5067,7 +5877,7 @@ local Text_State = readonly({
     Text = "切断と危害"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:運命の札>：「スキル」使用時およびターン終了時、自身は<Energy:[Energy:StateArg1]>狂気を獲得。"
+    Text = "<PVPWeaponKeywords:命輪>：「スキル」発動後、自身が <Energy:[Energy:StateArg1]> の狂気を獲得する。1ターンに最大5回まで発動可能（現在すでに [DescArg1] 回発動）。"
   },
   State_20608_Name = {Text = "呟き"},
   State_20609_Desc = {
@@ -5230,7 +6040,7 @@ local Text_State = readonly({
     Text = "腐朽の贈り物"
   },
   State_20640_Desc = {
-    Text = "<PVPWeaponKeywords:運命の札>：装備時およびターン開始時、すべての敵に<Damage:[Damage:StateArg1]>の<PVPBleedingKeywords:出血>ダメージを与える。対象の手札1枚につき、<PVPBleedingKeywords:出血>ダメージが+[StateArg2]。"
+    Text = "<PVPWeaponKeywords:命輪>：装備時およびターン開始時、敵全体に <Damage:[Damage:StateArg1]> の<PVPBleedingKeywords:出血>ダメージを与える。対象の手札1枚につき<PVPBleedingKeywords:出血>ダメージ +[StateArg2]。"
   },
   State_20640_Name = {
     Text = "血肉の宴"
@@ -5315,7 +6125,7 @@ local Text_State = readonly({
   },
   State_20655_Name = {Text = "寵愛"},
   State_20656_Desc = {
-    Text = "<PVPWeaponKeywords:運命の札>：「スキル」が与えるダメージ、治癒、シールドが[Arg1]%増加する。「スキル」使用後、<PVPProtectiveKeywords:バリア>がない場合、1点の<PVPProtectiveKeywords:バリア>を獲得。"
+    Text = "<PVPWeaponKeywords:運命の札>：「スキル」が与えるダメージ、治癒、シールドが[StateArg1]%増加する。「スキル」使用後、<PVPProtectiveKeywords:バリア>がない場合、1点のバリアを獲得。"
   },
   State_20656_Name = {
     Text = "詩の結び"
@@ -5589,10 +6399,10 @@ local Text_State = readonly({
   State_21671_Name = {
     Text = "範囲ダメージを与える__「開発用」"
   },
-  State_21688_Name = {
+  State_21688_Desc = {
     Text = "、1回使用可能"
   },
-  State_21689_Name = {
+  State_21689_Desc = {
     Text = "、2回使用可能"
   },
   State_21720_Desc = {
@@ -5818,10 +6628,10 @@ local Text_State = readonly({
   },
   State_23519_Name = {Text = "行動2b"},
   State_23520_Name = {Text = "行動2c"},
-  State_23521_Name = {
+  State_23521_Desc = {
     Text = "捨てる時に消費し、すべての覚醒体の[StateArg1]狂気を減少させ、5枚の「症状」をプレイヤー山札に入れる"
   },
-  State_23522_Name = {
+  State_23522_Desc = {
     Text = "捨てる時に消費し、すべての覚醒体の[StateArg1]狂気を減らす"
   },
   State_23524_Name = {Text = "行動3a"},
@@ -6017,7 +6827,7 @@ local Text_State = readonly({
     Text = "一時的にカードの行動力を変更"
   },
   State_2406_Desc = {
-    Text = "最後の 1 pt の計算力を消費したとき、2 pt の計算力を獲得する。各ターン最大 2 回まで発動可能。"
+    Text = "最後の1行動力を使い果たした時、行動力を2獲得する（各ターン最大2回まで発動）。"
   },
   State_2407_Name = {Text = "観測値"},
   State_2408_Name = {
@@ -6056,29 +6866,6 @@ local Text_State = readonly({
   },
   State_2412_WeaponDesc = {
     Text = "次のターンに与えるダメージが2倍になります。"
-  },
-  State_2413_Desc = {
-    Text = "攻撃と防御で狂気の獲得が[Layer]%減少。"
-  },
-  State_2413_Name = {Text = "虚無"},
-  State_2413_WeaponDesc = {
-    Text = "打撃と防御で取得する狂気[StateArg1]％。"
-  },
-  State_2415_Desc = {
-    Text = "前回合にダメージを受けた場合、ターン開始時に 1 ターンの免疫を得る。"
-  },
-  State_2415_Name = {Text = "適応"},
-  State_2415_WeaponDesc = {
-    Text = "前回合にダメージを受けた場合、ターン開始時に 1 ターンの免疫を得る。"
-  },
-  State_2416_Desc = {
-    Text = "召喚された敵のライフとダメージが2倍になります。"
-  },
-  State_2416_Name = {
-    Text = "「蝋人形の世界」"
-  },
-  State_2416_WeaponDesc = {
-    Text = "召喚されたモンスターのライフとダメージが2倍になります。"
   },
   State_24174_Desc = {
     Text = "その覚醒体はダメージによってライフが1未満になることはない。"
@@ -6119,7 +6906,7 @@ local Text_State = readonly({
   State_24211_Name = {
     Text = "神国の腕肢"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "このカードが手札にある場合、ターン終了時に150キーエネルギーを獲得"
   },
   State_24214_Desc = {
@@ -6134,10 +6921,10 @@ local Text_State = readonly({
   State_24215_Name = {
     Text = "神国の腕肢"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "自身の<VulnerabilityIconKeywords:易傷>、<WeaknessIconKeywords:虚弱>、<FragileIconKeywords:脆弱>を解除。"
   },
-  State_24220_Name = {
+  State_24220_Desc = {
     Text = "[DescArg1]点のシールドを獲得"
   },
   State_24222_Desc = {
@@ -6165,7 +6952,7 @@ local Text_State = readonly({
     Text = "神国の腕肢"
   },
   State_24227_Desc = {
-    Text = "・ターン終了後、前列の敵に[DescArg2]ダメージを与える。敵を撃破した場合、ダメージが[DescArg3]増加する(最大5回まで、現在[DescArg5]回）。\n・「キーオーダー」を発動後、このターンはすべての敵に攻撃する。ボス戦では「神国の腕肢」が与えるダメージが[DescArg4]増加する。"
+    Text = "·ターン終了後、前列の敵に [DescArg2] 点のダメージを与える。敵をキルした場合、このダメージが [DescArg3] 点上昇する。最大 5 回まで上昇可能（現在 [DescArg5] 回）。\n·シークレットキーパーがキーオーダーを使用後、このターンに発動する攻撃の対象が敵全体になる。ボスバトル中の場合、「神国の腕肢」によるダメージがさらに [DescArg4] 点上昇する。"
   },
   State_24227_Name = {
     Text = "神国の腕肢"
@@ -6221,15 +7008,6 @@ local Text_State = readonly({
   State_2429_WeaponDesc = {
     Text = "与えるすべてのダメージが[Layer]%減少。"
   },
-  State_2430_Desc = {
-    Text = "戦闘開始時、すべての味方が3点の【蝋質の鎧】を獲得。ターン終了時に、味方に[Arg1]点の出血を付与。"
-  },
-  State_2430_Name = {
-    Text = "「蝋の紳士」"
-  },
-  State_2430_WeaponDesc = {
-    Text = "バトル開始時、全体味方に 3 層の【ロウ質の鎧】効果を獲得。ターン終了時、味方チームに[Arg1]層の出血。"
-  },
   State_2431_Desc = {
     Text = "チーム唯一：装備者が与えるシールドとライフ回復が装備者の体質の<WeaponEffect_Num:[StateArg1]%>分増加し、装備者が与える反撃が<WeaponEffect_Num:[StateArg3]%>増加する。「防御」を出した時、装備者の防御力の<WeaponEffect_Num:[StateArg4]%>の<RetaliateIconKeywords:反撃>も獲得する。戦闘開始後、装備者の体質の<WeaponEffect_Num:[StateArg2]%>に相当する<PowerIconKeywords:力量>を獲得する。現在の界域が「深海」の場合、同量の触腕ダメージを追加獲得する。"
   },
@@ -6284,25 +7062,25 @@ local Text_State = readonly({
   State_2438_WeaponDesc = {
     Text = "ステータス@つくりもの銀白差分機カウント"
   },
-  State_2440_Name = {
+  State_2440_Desc = {
     Text = "カードを1枚引く"
   },
-  State_2441_Name = {
-    Text = "1 計算力を獲得"
+  State_2441_Desc = {
+    Text = "行動力を1獲得する"
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "すべての敵に1点の<VulnerabilityIconKeywords:易傷>を付与"
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "すべての敵に1点の<WeaknessIconKeywords:虚弱>を付与"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "<Energy:[DescArg1]>狂気を獲得"
   },
-  State_2445_Name = {
+  State_2445_Desc = {
     Text = "他の覚醒体は<Energy:[DescArg1]>狂気を獲得"
   },
-  State_2446_Name = {
+  State_2446_Desc = {
     Text = "<DerivativeCardKeywords_4:「啓示」>を1枚山札に追加"
   },
   State_2447_Desc = {
@@ -6317,23 +7095,8 @@ local Text_State = readonly({
   State_2448_Name = {
     Text = "<CardKeyWord:保持>"
   },
-  State_2449_Desc = {
-    Text = "実際のダメージを受けた後、[Layer]シールドを獲得。"
-  },
-  State_2449_Name = {
-    Text = "バッファー"
-  },
-  State_2449_WeaponDesc = {
-    Text = "実際のダメージを受けた後、[Layer]のシールドを獲得する。"
-  },
   State_2450_Desc = {
     Text = "「攻撃」は必ずクリティカルヒットし、クリティカルダメージが50%増加する。"
-  },
-  State_2451_Desc = {
-    Text = "ターン終了時、他の味方が[Layer]力を獲得。"
-  },
-  State_2451_Name = {
-    Text = "「暁の火」"
   },
   State_2452_Desc = {
     Text = "使用した後、[StateArg1]点の力を獲得する。"
@@ -6383,7 +7146,7 @@ local Text_State = readonly({
   State_2456_Name = {
     Text = "ステータス@青炎の舞者の霊気15"
   },
-  State_2457_Name = {
+  State_2457_Desc = {
     Text = "カードを1枚引く"
   },
   State_24584_Name = {
@@ -6430,7 +7193,7 @@ local Text_State = readonly({
     Text = "カードの行動力消費増加"
   },
   State_24654_Desc = {
-    Text = "ダフォダイルが敵を撃破した場合、チームのクリティカル率がこのステージ中、永続的に5%増加する。最大5回まで。(現在DescArg1]回)"
+    Text = "ダフォダイルが敵を撃破した場合、チームのクリティカル率がこのステージ中、永続的に5%増加する。最大5回まで。(現在[DescArg1]回)"
   },
   State_24654_Name = {
     Text = "貪婪な灰色の霧"
@@ -6512,13 +7275,6 @@ local Text_State = readonly({
   },
   State_24719_WeaponDesc = {
     Text = "次のターンの開始時に、前ターンで失ったライフと同じ量のシールドを獲得する。"
-  },
-  State_2471_Desc = {
-    Text = "ターン開始時、味方チームの警戒を1下げる。"
-  },
-  State_2471_Name = {Text = "腐蝕"},
-  State_2471_WeaponDesc = {
-    Text = "ターン開始時、味方チームの警戒が1減少します。"
   },
   State_24720_Desc = {
     Text = "未知の存在の力が昏き海の下にまだ潜んでいる。撃破される直前に完全に復活し、ライフを回復し、真の姿で戦闘を始める。"
@@ -6609,11 +7365,11 @@ local Text_State = readonly({
     Text = "ステータス@プロローグリセットデッキ0＿2＿3＿1"
   },
   State_2482_Desc = {
-    Text = "ライフが50%未満になると、同等のライフを持つ融食三角を1体召喚する"
+    Text = "ライフが50%を下回ると、等しいライフの融蝕トライアングルを1体召喚する"
   },
   State_2482_Name = {Text = "召喚"},
   State_2482_WeaponDesc = {
-    Text = "ライフが50%未満になると、同等のライフを持つ融食三角を1体召喚する"
+    Text = "ライフが50%を下回ると、等しいライフの融蝕トライアングルを1体召喚する"
   },
   State_2486_Desc = {
     Text = "ターン開始時、敵1体につき1点の行動力を獲得。アクティブダメージで敵を倒すと、他の敵に過剰ダメージに等しい出血を付与。"
@@ -6639,13 +7395,6 @@ local Text_State = readonly({
   },
   State_2491_Name = {
     Text = "一時的な硬化"
-  },
-  State_2492_Desc = {
-    Text = "各ターン、初めてのアクティブダメージを無効化する。"
-  },
-  State_2492_Name = {Text = "確固"},
-  State_2492_WeaponDesc = {
-    Text = "各ターン初めてのアクティブなダメージに免疫する。"
   },
   State_2493_Desc = {
     Text = "与えるアクティブダメージが[Layer]減少する。"
@@ -6710,9 +7459,6 @@ local Text_State = readonly({
   },
   State_2499_Name = {
     Text = "停滞の呪い"
-  },
-  State_2500_Desc = {
-    Text = "実際のダメージを与えるたびに、毒を付与する。__「開発用」"
   },
   State_2501_Desc = {
     Text = "チーム唯一：チームのライフ上限が10%増加する。装備者が与える回復とシールドが<WeaponEffect_Num:[StateArg3]%>増加する。装備者の「攻撃」を出した後、<WeaponEffect_Num:[StateArg1]%>の失ったライフを回復する。装備者の「防御」を出した後、<WeaponEffect_Num:[StateArg2]%>の現在ライフ分のシールドを獲得する。この効果は毎ターンそれぞれ最大1回発動する。"
@@ -6938,7 +7684,7 @@ local Text_State = readonly({
     Text = "空想利剣がシールドを付与したとき、[StateArg2] ポイントの一時警戒を獲得する。"
   },
   State_2537_Name = {
-    Text = "戦場の卓識"
+    Text = "戦地の知恵"
   },
   State_2537_WeaponDesc = {
     Text = "空想利剣がシールドを付与したとき、[StateArg2] ポイントの一時警戒を獲得する。"
@@ -7135,21 +7881,6 @@ local Text_State = readonly({
   State_2565_WeaponDesc = {
     Text = "装備者がダメージを与えたときに 20 点のシルバーキーエネルギーを獲得し、クリティカルダメージを与えた場合は 50 点のシルバーキーエネルギーを獲得する。毎ターン最大 3 回まで発動可能。"
   },
-  State_2566_Desc = {
-    Text = "1 ターン内に 3 回攻撃を受けた後、1 スタックの一時的<MadnessColour:発狂>を獲得する。"
-  },
-  State_2566_Name = {
-    Text = "「甘美な痛み」"
-  },
-  State_2567_Desc = {
-    Text = "すでに [Layer] 回ダメージを受けており、3 回に達した後「甘い悪鬼」は本ターン内に 1 スタックの<MadnessColour:発狂>を獲得する。"
-  },
-  State_2567_Name = {
-    Text = "「甘美な痛み」回数"
-  },
-  State_2567_WeaponDesc = {
-    Text = "[LAYER] 回ダメージを受け、3 回に達すると「甘い悪鬼」はこのターンで 1 層の狂気を獲得する。"
-  },
   State_2569_Desc = {
     Text = "界域推薦ボーナス効果が50%にアップし、ステージ開始時に界域精通が100増加。__「開発用」"
   },
@@ -7176,13 +7907,6 @@ local Text_State = readonly({
   },
   State_2572_Name = {
     Text = "<Rune_12:好血>"
-  },
-  State_2573_Desc = {
-    Text = "5 層の【導火線】を持つ。カードをプレイすると層数が 1 減少する。層数が 0 になったとき自爆し、攻撃力＊2.5 のダメージを与える。"
-  },
-  State_2573_Name = {Text = "爆弾"},
-  State_2573_WeaponDesc = {
-    Text = "5 層の【導火線】を持つ。カードをプレイすると層数が 1 減少する。層数が 0 になったとき自爆し、攻撃力＊2.5 のダメージを与える。"
   },
   State_2574_Desc = {
     Text = "クリティカルダメージ+50%。あるターンに攻撃を行わなかった場合、次のターンは必ずクリティカルになる。__「開発用」"
@@ -7224,13 +7948,13 @@ local Text_State = readonly({
     Text = "状態@試作レーザー砲狂気"
   },
   State_2583_Desc = {
-    Text = "毎回能動的なダメージを受けたときに味方チームにカウントを1つ追加する"
+    Text = "アクティブダメージを受けるたびに味方チームのカウントを1スタック増やす"
   },
   State_2583_Name = {
     Text = "状態@復讐の巨刃斬首一閃カウント"
   },
   State_2583_WeaponDesc = {
-    Text = "毎回能動的なダメージを受けたときに味方チームにカウントを1つ追加する"
+    Text = "アクティブダメージを受けるたびに味方チームのカウントを1スタック増やす"
   },
   State_2584_Desc = {
     Text = "デッキがリセットされるたびに、[Arg1] パワーを獲得する。"
@@ -7243,15 +7967,6 @@ local Text_State = readonly({
   },
   State_2586_WeaponDesc = {
     Text = "獲得したすべてのシールドが 25 ％ 低下げます。"
-  },
-  State_2587_Desc = {
-    Text = "傷口のダメージが倍増。実際のダメージを与えるたびに[Layer]点のシールドを獲得。"
-  },
-  State_2587_Name = {
-    Text = "「噛天の牙」"
-  },
-  State_2587_WeaponDesc = {
-    Text = "傷のダメージが倍になる。実際にダメージを受けるたびに、[Layer]点のシールドを獲得する。"
   },
   State_2588_Desc = {
     Text = "ターン終了後、[Layer] 点の<FixedDamage:純粋ダメージ>を受け、このステータスを除去する。ライフ回復時、回復量の2倍の出血スタック数を除去する。"
@@ -7286,15 +8001,6 @@ local Text_State = readonly({
   State_2593_Name = {
     Text = "ステータス@スカーレットの血と砂の賛美歌"
   },
-  State_2594_Desc = {
-    Text = "実際のダメージを与えるとシールドを獲得"
-  },
-  State_2594_Name = {
-    Text = "「噛天の牙」"
-  },
-  State_2594_WeaponDesc = {
-    Text = "実際のダメージを与えるとシールドを獲得"
-  },
   State_2595_Desc = {
     Text = "1回のダメージを与えるたび、[StateArg2]の一時的な力を獲得。"
   },
@@ -7315,15 +8021,6 @@ local Text_State = readonly({
   },
   State_2600_Name = {
     Text = "時霊振子「解析」__「開発用」"
-  },
-  State_2601_Desc = {
-    Text = "偶数ターンのダメージが50％減少し、ダメージが33％アップする。"
-  },
-  State_2601_Name = {
-    Text = "気まぐれ"
-  },
-  State_2601_WeaponDesc = {
-    Text = "偶数ターンのダメージが50％減少し、ダメージが33％アップする。"
   },
   State_2602_Desc = {
     Text = "ロックオンされた！このカードを使用すると、永遠の狂信者が [StateArg1]点の一時的な力を獲得し、このカードの「水底の印」は除去される。"
@@ -7442,7 +8139,7 @@ local Text_State = readonly({
   State_2626_Desc = {
     Text = "触腕の上限が1本減少。ターン終了時に追加ですべての触腕に1回攻撃させる。"
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "[StateArg1]キーエネルギーを獲得"
   },
   State_2627_WeaponDesc = {
@@ -7615,9 +8312,6 @@ local Text_State = readonly({
     Text = "次のターン開始時に逃げる！！！！！！"
   },
   State_2656_Name = {Text = "逃走"},
-  State_2660_Desc = {
-    Text = "戦闘開始時、力を獲得。が、受けるダメージが5増加する。__「開発用」"
-  },
   State_2661_Desc = {
     Text = "バトル開始時、すべての敵が [Arg1] ポイント分のパワーを失う。"
   },
@@ -7670,13 +8364,6 @@ local Text_State = readonly({
     Text = "この覚醒体はまだ未覚醒だ…撃破される直前に覚醒し、ライフを回復し、真の姿で戦闘を始める。"
   },
   State_2671_Name = {Text = "未覚醒"},
-  State_2672_Desc = {
-    Text = "毎ターン開始時、味方チームに【拘束】状態を付与する。"
-  },
-  State_2672_Name = {Text = "束縛"},
-  State_2672_WeaponDesc = {
-    Text = "毎ターン開始時、味方チームに【拘束】状態を付与する。"
-  },
   State_2674_Desc = {
     Text = "このターンのクリティカルレートが [Layer] ％上昇します。"
   },
@@ -7688,15 +8375,6 @@ local Text_State = readonly({
   },
   State_2676_WeaponDesc = {
     Text = "キーの解放後、装備者は15％の臨時クリティカルレートを獲得する。装備者の現在のクリティカルダメージが80％より大きい場合、さらに15％の追加の臨時クリティカルレートを獲得する。"
-  },
-  State_2677_Desc = {
-    Text = "毎ターン最初の3回、能動的な/タッチアームからのダメージが75%減少する。"
-  },
-  State_2677_Name = {
-    Text = "「不滅の残躯」"
-  },
-  State_2677_WeaponDesc = {
-    Text = "毎ターン最初の3回、能動的な/タッチアームからのダメージが75%減少する。"
   },
   State_2679_Name = {
     Text = "状態@第三章_共鳴7_マーク"
@@ -7805,10 +8483,10 @@ local Text_State = readonly({
   State_2696_WeaponDesc = {
     Text = "ステータス@序章狂気0＿1＿2発動"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "次のターン開始時に行動力+1"
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "次のターン開始時に行動力+2"
   },
   State_2701_Desc = {
@@ -7915,13 +8593,6 @@ local Text_State = readonly({
   State_2718_WeaponDesc = {
     Text = "ターン終了時、装備者は<WeaponEffect_Num:[StateArg1]>狂気を獲得し、装備者のキーチャージと同等のキーエネルギーを獲得する。"
   },
-  State_2720_Desc = {
-    Text = "実ダメージを与えると、狂気が最も高い覚醒体の狂気を10減少させる。"
-  },
-  State_2720_Name = {Text = "虚無"},
-  State_2720_WeaponDesc = {
-    Text = "実際のダメージを与えたとき、狂気が最も高い覚醒体の狂気を10減らす。"
-  },
   State_2721_Name = {
     Text = "状態@ステージ2_9戦闘5バブル1"
   },
@@ -7948,12 +8619,6 @@ local Text_State = readonly({
   },
   State_2726_Name = {
     Text = "<Rune_10_High:上位毒素>"
-  },
-  State_2727_Desc = {
-    Text = "死亡直前に、1のライフを回復し、この状態を解除。"
-  },
-  State_2727_WeaponDesc = {
-    Text = "瀕死状態のとき、1のライフを返信し、そのステータスを解除する。"
   },
   State_2728_Desc = {
     Text = "ターン開始時に他の味方が1体いるごとに1点の<ParcloseIconKeywords:バリア>を獲得。"
@@ -7985,7 +8650,7 @@ local Text_State = readonly({
   State_2732_WeaponDesc = {
     Text = "ステータス@序章狂気初期化0＿2＿3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "次のターン開始時にドロー枚数+1"
   },
   State_2735_Desc = {
@@ -8194,9 +8859,6 @@ local Text_State = readonly({
   State_2785_WeaponDesc = {
     Text = "装備者がカードを出した後、装備者は1ポイントの狂気を獲得する。戦闘開始時、<WeaponEffect_Num:[Power:DescArg1]>ポイントの<PowerIconKeywords:力量>を獲得する。現在の界域が「深海」の場合、<WeaponEffect_Num:[DescArg2]>ポイントの<CardKeyWord:触腕ダメージ>を追加獲得する。以降の各ターン開始後、<WeaponEffect_Num:[Power:DescArg3]>ポイントの<PowerIconKeywords:力量>を獲得する。現在の界域が「深海」の場合、<WeaponEffect_Num:[DescArg4]>ポイントの<CardKeyWord:触腕ダメージ>を追加獲得する。"
   },
-  State_2786_Name = {
-    Text = "遺物血染めの小石カウント"
-  },
   State_2787_Desc = {
     Text = "ライフを回復し、「虚無終結」を1枚捨て札に追加する。永続、消滅。"
   },
@@ -8232,15 +8894,6 @@ local Text_State = readonly({
   },
   State_2790_WeaponDesc = {
     Text = "ターン終了時に [StateArg1] 枚の手札を持ち越すことができます。"
-  },
-  State_2792_Desc = {
-    Text = "戦闘開始時、すべての味方に3点の【蝋質の鎧】を付与。ターン開始時、1枚の「痙攣」を味方の山札に追加する。"
-  },
-  State_2792_Name = {
-    Text = "「蝋の淑女」"
-  },
-  State_2792_WeaponDesc = {
-    Text = "バトル開始時、味方全員が 3 層の【ロウ質の鎧】を獲得する。ターン開始時、自分のチームのドロー山に「けいれん」を1枚追加する。"
   },
   State_2793_Desc = {
     Text = "ステータス@石の目死の淵での抵抗"
@@ -8301,12 +8954,6 @@ local Text_State = readonly({
   },
   State_2804_Name = {
     Text = "状態@試作レーザー砲クリティカルダメージ"
-  },
-  State_2805_Desc = {
-    Text = "ターン終了時、他の味方が力を獲得__「開発用」"
-  },
-  State_2805_Name = {
-    Text = "「暁の火」"
   },
   State_2807_Desc = {
     Text = "ターン開始時、このターン中に[Arg1]警戒を獲得する「日傘」を1枚手札に追加。カードを6枚使用すると、手札のすべての「日傘」の警戒が[Arg2]増加する。"
@@ -8376,10 +9023,10 @@ local Text_State = readonly({
     Text = "一時的な軟化無効化"
   },
   State_2823_Desc = {
-    Text = "チームユニーク：戦闘開始時に前列の敵に 2 層の<VulnerabilityIconKeywords:易傷>を付与する。ターン開始時、易傷状態の敵は装備者の攻撃力の <WeaponEffect_Num:[StateArg1]%> 分の一時的な<PowerIconKeywords:力>を失う。現在の界域が「血肉」の場合、装備者が「狂気解放」を発動した後、胚胎融合 +<WeaponEffect_Num:[Blood:StateArg2]>。"
+    Text = "チームユニーク：戦闘開始時に前列の敵に 2 層の<VulnerabilityIconKeywords:易傷>を付与する。ターン開始時、易傷状態の敵は装備者の攻撃力の <WeaponEffect_Num:[StateArg1]%> に等しい一時的な<PowerIconKeywords:力>を失う。現在の領域が「肉体」の場合、装備者が「狂気解放」を発動した後、<EmbryoFusionIconKeywords:胎児融合> +<WeaponEffect_Num:[Blood:StateArg2]>。"
   },
   State_2823_WeaponDesc = {
-    Text = "戦闘開始時、前列の敵に 2 層の<VulnerabilityIconKeywords:易傷>を付与する。ターン開始時、易傷状態の敵は <WeaponEffect_Num:[Power:DescArg1]> 点の一時的な<PowerIconKeywords:力>を失う。現在の界域が「血肉」の場合、装備者が「狂気解放」を発動した後、胚胎融合 +<WeaponEffect_Num:[Blood:StateArg2]>。"
+    Text = "戦闘開始時、前列の敵に 2 層の<VulnerabilityIconKeywords:易傷>を付与する。ターン開始時、易傷状態の敵は <WeaponEffect_Num:[Power:DescArg1]> 点の一時的な<PowerIconKeywords:力>を失う。現在の領域が「肉体」の場合、装備者が「狂気解放」を発動した後、<EmbryoFusionIconKeywords:胎児融合> +<WeaponEffect_Num:[Blood:StateArg2]>。"
   },
   State_2825_Desc = {
     Text = "敵超次元スロット上限"
@@ -8402,12 +9049,6 @@ local Text_State = readonly({
   State_2827_Name = {
     Text = "<CardKeyWord:アップグレード>"
   },
-  State_2829_Desc = {
-    Text = "実際のダメージを与えると、[Layer]力を獲得。"
-  },
-  State_2829_Name = {
-    Text = "「混乱人格」"
-  },
   State_2830_Desc = {
     Text = "パーティーに【深海】職の覚醒体が1名いるごとに、全隊の最大ライフ(未完了)、防御、攻撃が50%上昇"
   },
@@ -8427,7 +9068,7 @@ local Text_State = readonly({
     Text = "ターン開始時に1枚のカードを引く。あなたが1枚のカードを引くたびに、そのカードの計算力消費がランダムで変化する(0-4)。"
   },
   State_2835_Desc = {
-    Text = "<DevouredIconKeywords:捕食>を1回行うたびに、すべての敵から[Arg1]の一時的な力を奪う。"
+    Text = "捕食を1回行うたびに、すべての敵から[Arg1]の一時的な力を奪う。"
   },
   State_2836_Name = {
     Text = "状態@呪い盲従"
@@ -8492,13 +9133,6 @@ local Text_State = readonly({
   State_2853_Desc = {
     Text = "遺物安楽椅子カウント__「開発用」"
   },
-  State_2854_Desc = {
-    Text = "死後、覚醒体に狂気を提供しません。"
-  },
-  State_2854_Name = {Text = "利己的"},
-  State_2854_WeaponDesc = {
-    Text = "死亡後、覚醒体に狂気を提供しない。"
-  },
   State_2855_Desc = {
     Text = "打撃カードのダメージが[StateArg1]％増加。[Layer] ターン持続。"
   },
@@ -8532,7 +9166,7 @@ local Text_State = readonly({
   State_2860_WeaponDesc = {
     Text = "抽到时自身の最大ライフが10％減少する。使用後、すべての覚醒体のこのターンのクリティカルダメージが100％アップする。売却不可。"
   },
-  State_2861_Name = {
+  State_2861_Desc = {
     Text = "(残り:[Layer])"
   },
   State_2862_Desc = {
@@ -8560,20 +9194,20 @@ local Text_State = readonly({
     Text = "次のターンの開始時に、前ターンで失ったライフと同じ量のシールドを獲得する。"
   },
   State_2866_Desc = {
-    Text = "チームユニーク：手札上限 +2、ターン終了時に装備者の <WeaponEffect_Num:[StateArg1]%> キーチャージ分のキーエネルギーを獲得する。キーオーダーを発動するたびに、全覚醒体が <WeaponEffect_Num:[StateArg2]> 点の狂気を獲得し、現在の界域が「血肉」の場合、さらに胚胎融合 <WeaponEffect_Num:+[Blood:StateArg3]> 。"
+    Text = "チームユニーク：手札上限 +2、ターン終了時に装備者の <WeaponEffect_Num:[StateArg1]%> キーチャージに等しいキーエネルギーを獲得する。キーオーダーを発動するたびに、すべての覚醒体が <WeaponEffect_Num:[StateArg2]> 点の狂気を獲得し、現在の領域が「肉体」の場合、さらに<EmbryoFusionIconKeywords:胎児融合> <WeaponEffect_Num:+[Blood:StateArg3]> を発生させる。"
   },
   State_2866_WeaponDesc = {
-    Text = "手札上限 +2、ターン終了時に <WeaponEffect_Num:[DescArg1]> 点のキーエネルギーを獲得する。キーオーダーを発動するたびに、すべての覚醒体が <WeaponEffect_Num:[StateArg2]> 点の狂気を獲得し、現在の界域が「血肉」の場合、さらに胚胎融合 <WeaponEffect_Num:+[Blood:StateArg3]> となる。"
+    Text = "手札上限 +2、ターン終了時に <WeaponEffect_Num:[DescArg1]> 点のキーエネルギーを獲得する。キーオーダーを発動するたびに、すべての覚醒体が <WeaponEffect_Num:[StateArg2]> 点の狂気を獲得し、現在の領域が「肉体」の場合、さらに<EmbryoFusionIconKeywords:胎児融合> <WeaponEffect_Num:+[Blood:StateArg3]> を発生させる。"
   },
   State_2868_Desc = {
     Text = "ターン終了時に手札に残ったカード1枚につき、すべての覚醒体が狂気を2獲得。"
   },
   State_2871_Desc = {
-    Text = "ライフが50%([StateArg1])未満になると、同量のライフを持つ融蝕三角構造体を召喚する"
+    Text = "ライフが50%([StateArg1])未満の時、同量のライフを持つ融蝕三角を1体召喚する。"
   },
   State_2871_Name = {Text = "召喚"},
   State_2871_WeaponDesc = {
-    Text = "ライフが50％以下([StateArg1])になると、同量のライフを持つ融食三角を1体召喚する"
+    Text = "ライフが50%([StateArg1])未満の時、同量のライフを持つ融蝕三角を1体召喚する。"
   },
   State_2874_Desc = {
     Text = "覚醒体が首狩りに注視されているとき、そのカードを使用すると追加で2枚引ける。"
@@ -8596,12 +9230,6 @@ local Text_State = readonly({
   State_2877_Name = {
     Text = "出迎えの特権"
   },
-  State_2878_Desc = {
-    Text = "ダメージ回数が1増加、ただしダメージが25%減少。"
-  },
-  State_2878_WeaponDesc = {
-    Text = "ダメージ回数が1増加するが、ダメージは25%減少する。"
-  },
   State_2879_Name = {
     Text = "ナメクジプリン"
   },
@@ -8623,7 +9251,7 @@ local Text_State = readonly({
   State_2883_WeaponDesc = {
     Text = "装備者がアクティブダメージを与えた後、<WeaponEffect_Num:[StateArg1]%> の確率で装備者の指令カードを1枚ドローし、その行動力消費を1低下させる。この効果は1ターンに1回のみ発動する。"
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "与えるダメージが<PunctureDamagewords:刺突ダメージ>になる。手札にある行動力が最も高いカード1枚の行動力消費を1減少させる"
   },
   State_2885_Name = {
@@ -8644,15 +9272,8 @@ local Text_State = readonly({
   State_2888_WeaponDesc = {
     Text = "手札の胎児を消費し、強力な呑食効果を発動する。"
   },
-  State_2889_Name = {
+  State_2889_Desc = {
     Text = "覚醒体を1体選択し、<Energy:[DescArg1]>狂気を獲得させる"
-  },
-  State_2890_Desc = {
-    Text = "戦闘開始時に、味方に1回の抑圧を与える。"
-  },
-  State_2890_Name = {Text = "鎧砕き"},
-  State_2890_WeaponDesc = {
-    Text = "バトル開始時、味方チームに 1 層の脆弱を与える。"
   },
   State_2891_Name = {
     Text = "狂気開始時回復増加"
@@ -8721,12 +9342,6 @@ local Text_State = readonly({
   State_2905_WeaponDesc = {
     Text = "装備者の「狂気解放」が与えるシールドが<WeaponEffect_Num:[StateArg2]%>増加する。装備者が「狂気解放」を発動した後、[Power:DescArg1]の一時<PowerIconKeywords:力>を獲得する。味方チームが<FragileIconKeywords:脆弱>状態の場合、効果が2倍になる。"
   },
-  State_2906_Desc = {
-    Text = "実際にダメージを与えた後、味方チームから[Layer]点の力を一時的に減少させる。"
-  },
-  State_2906_Name = {
-    Text = "麻痺電撃"
-  },
   State_2909_Desc = {
     Text = "[Layer] ポイントの狂気を持っている。狂気が5以上の場合、意図が「歪んだ死体の狂宴」に変化し、狂気が減少すると元に戻る。"
   },
@@ -8769,13 +9384,6 @@ local Text_State = readonly({
   State_2913_WeaponDesc = {
     Text = "バトル開始時に自身を 3 ターンの脆弱状態にする。"
   },
-  State_2914_Desc = {
-    Text = "ライフが50%未満になると、行動予測は「同量のライフを持つ【融蝕三角構造体】を召喚する」に変化する。"
-  },
-  State_2914_Name = {Text = "分裂"},
-  State_2914_WeaponDesc = {
-    Text = "ライフが50%を下回った場合、意図が【融食三角形内】に同じライフを持つ召喚に変化する。"
-  },
   State_2915_Desc = {
     Text = "「恨みの連鎖」のダメージ回数が+[Layer]になります。"
   },
@@ -8788,15 +9396,6 @@ local Text_State = readonly({
   },
   State_2917_Name = {
     Text = "状態@幻夢のシルバーキー：演算__「開発用」"
-  },
-  State_2918_Desc = {
-    Text = "受けるダメージが99%減少。アクティブダメージを受けると1点解除し、ターン開始時に3回に回復。"
-  },
-  State_2918_Name = {
-    Text = "「不滅の残躯」"
-  },
-  State_2918_WeaponDesc = {
-    Text = "受けたダメージが99%減少。受動ダメージを受けた後、1層削除され、ターン開始時に3層に回復する。"
   },
   State_2919_Desc = {
     Text = "ステータス@翠火エメラルドイメージ前もって"
@@ -8832,10 +9431,10 @@ local Text_State = readonly({
     Text = "状態@呪い錯乱変化"
   },
   State_2929_Desc = {
-    Text = "チームユニーク：装備者がダメージを与えるたびに、<WeaponEffect_Num:[StateArg3]%> の確率で装備者が2%の一時的なクリティカルダメージを獲得する。装備者が狂気解放を発動した後、ランダムな敵に装備者の攻撃力の <WeaponEffect_Num:[StateArg1]%> に等しいアクティブダメージを3回与える。現在の界域が「血肉」の場合、装備者が胚胎を捕食するたびに、胚胎融合 +<WeaponEffect_Num:[Blood:StateArg2]> となる。"
+    Text = "チームユニーク：装備者がダメージを与えるたびに、<WeaponEffect_Num:[StateArg3]%> の確率で装備者が 2% の一時的なクリティカルダメージを獲得する。装備者が狂気解放を発動した後、ランダムな敵に装備者の攻撃力の <WeaponEffect_Num:[StateArg1]%> に等しいアクティブダメージを 3 回与える。現在の領域が「肉体」の場合、装備者が胎児を捕食するたびに<EmbryoFusionIconKeywords:胎児融合> +<WeaponEffect_Num:[Blood:StateArg2]> を発生させる。"
   },
   State_2929_WeaponDesc = {
-    Text = "装備者がダメージを与えるたびに、<WeaponEffect_Num:[StateArg3]%> の確率で装備者が2%の一時的なクリティカルダメージを獲得する。装備者が狂気解放を発動した後、ランダムな敵に [DescArg1] 点のアクティブダメージを3回与える。現在の界域が「血肉」の場合、装備者が胚胎を捕食するたびに、胚胎融合 +<WeaponEffect_Num:[Blood:StateArg2]> となる。"
+    Text = "装備者がダメージを与えるたびに、<WeaponEffect_Num:[StateArg3]%> の確率で装備者が 2% の一時的なクリティカルダメージを獲得する。装備者が狂気解放を発動した後、ランダムな敵に [DescArg1] 点のアクティブダメージを 3 回与える。現在の領域が「肉体」の場合、装備者が胎児を捕食するたびに<EmbryoFusionIconKeywords:胎児融合> +<WeaponEffect_Num:[Blood:StateArg2]> を発生させる。"
   },
   State_2930_Name = {
     Text = "状態@ジョージ@死亡時力を獲得。"
@@ -8885,15 +9484,6 @@ local Text_State = readonly({
   State_2942_Name = {
     Text = "戦場の救護"
   },
-  State_2946_Desc = {
-    Text = "狂乱の連撃で非常に高いシールドを獲得。"
-  },
-  State_2946_Name = {
-    Text = "「不動要塞」"
-  },
-  State_2946_WeaponDesc = {
-    Text = "狂気のコンボで非常に高いシールドを獲得。"
-  },
   State_2948_Desc = {
     Text = "プレイ前にカードの計算力を変更"
   },
@@ -8935,13 +9525,6 @@ local Text_State = readonly({
   },
   State_2956_WeaponDesc = {
     Text = "毎回ダメージを受けたとき、すべての覚醒体は [StateArg1] pt の狂気を得る。"
-  },
-  State_2957_Desc = {
-    Text = "死亡後、自身のライフの1/3の【融蝕三角構造体】を召喚する"
-  },
-  State_2957_Name = {Text = "融蝕"},
-  State_2957_WeaponDesc = {
-    Text = "死亡後、その場に自身のライフ値の1/3の【融食三角】を召喚する"
   },
   State_2960_Desc = {
     Text = "偶数ターンで、あなたの計算力が 0 の場合、2 計算力を獲得します。"
@@ -9164,7 +9747,7 @@ local Text_State = readonly({
     Text = "無用空状態"
   },
   State_3013_Desc = {
-    Text = "渇血患者が胚融合を高めたとき、[ StateArg1 ] 点のパワーを獲得する。"
+    Text = "渇血患者が胚融合を高めたとき、[StateArg1] 点のパワーを獲得する。"
   },
   State_3013_Name = {
     Text = "血を渇望する者"
@@ -9180,15 +9763,6 @@ local Text_State = readonly({
   },
   State_3015_WeaponDesc = {
     Text = "ステータス@ロウ質の鎧 味方 チーム"
-  },
-  State_3016_Desc = {
-    Text = "召喚されたモンスターのライフが倍増する。"
-  },
-  State_3016_Name = {
-    Text = "「横流の恥」"
-  },
-  State_3016_WeaponDesc = {
-    Text = "召喚されたモンスターのライフが2倍になる。"
   },
   State_3017_Name = {
     Text = "状態@呪い錯乱"
@@ -9207,13 +9781,6 @@ local Text_State = readonly({
   },
   State_3019_WeaponDesc = {
     Text = "10 のブラックスタンプを消費するごとに 1％ のライフを回復"
-  },
-  State_3020_Desc = {
-    Text = "前のターンにダメージを受けた場合、ターン開始時に1ターンの無効化を獲得。"
-  },
-  State_3020_Name = {Text = "適応"},
-  State_3020_WeaponDesc = {
-    Text = "前回合にダメージを受けた場合、ターン開始時に 1 ターンの免疫を得る。"
   },
   State_3021_Desc = {
     Text = "ターン開始時に行動力を1獲得。"
@@ -9293,27 +9860,11 @@ local Text_State = readonly({
   State_30369_Name = {
     Text = "手札の上限"
   },
-  State_3036_Desc = {
-    Text = "与える抑圧と倦怠効果が33%から50%に変わる。"
-  },
-  State_3036_Name = {
-    Text = "「寂滅の余波」"
-  },
-  State_3036_WeaponDesc = {
-    Text = "与えられる脆弱と弱り効果が 33% から 50% に変更されます。"
-  },
   State_3038_Desc = {
     Text = "チーム唯一：キーオーダーを発動した後、装備者が<WeaponEffect_Num:[StateArg1]>狂気を獲得する。"
   },
   State_3038_WeaponDesc = {
     Text = "キーオーダーを発動した後、装備者が<WeaponEffect_Num:[StateArg1]>狂気を獲得する。"
-  },
-  State_3040_Desc = {
-    Text = "各ターン開始時に味方チームに[Layer]回の【束縛】を付与する。"
-  },
-  State_3040_Name = {Text = "束縛"},
-  State_3040_WeaponDesc = {
-    Text = "毎ターンの開始時、味方チームに [Layer] 層の【拘束】を追加する。"
   },
   State_3041_Desc = {
     Text = "デッキに永久保存。"
@@ -9323,15 +9874,6 @@ local Text_State = readonly({
   },
   State_3042_Desc = {
     Text = "ダメージを与えるたびに、このターン中に[Arg1]力を獲得し、最大3回までスタックする。スタックが満たされると効果が倍増する。__「開発用」"
-  },
-  State_3043_Desc = {
-    Text = "偶数ターンの被ダメージ50%減、与ダメージ33%増。"
-  },
-  State_3043_Name = {
-    Text = "気まぐれ"
-  },
-  State_3043_WeaponDesc = {
-    Text = "偶数ターンのダメージが50％減少し、ダメージが33％アップする。"
   },
   State_3045_Desc = {
     Text = "リリース狂気解放後、対応する覚醒体は 20 狂気を獲得。"
@@ -9363,31 +9905,8 @@ local Text_State = readonly({
   State_3049_WeaponDesc = {
     Text = "ジョージの次の攻撃ダメージを1回増加させる。"
   },
-  State_3050_Desc = {
-    Text = "戦闘開始時、【痙攣】を1枚山札のランダムな位置に追加する。"
-  },
-  State_3050_Name = {Text = "恐怖"},
-  State_3050_WeaponDesc = {
-    Text = "バトル開始時、1 枚の【けいれん】をドロー山にシャッフルして加える。"
-  },
-  State_3051_Desc = {
-    Text = "ガードされなかったダメージを与えた時、「泣き叫ぶ」を1枚山札のランダムな位置に追加する。"
-  },
-  State_3051_Name = {
-    Text = "灼蝋の欲望"
-  },
-  State_3051_WeaponDesc = {
-    Text = "実際のダメージを与えたとき、1枚の泣き叫びをドロー山に混ぜる。"
-  },
   State_3054_Name = {
     Text = "状態@呪いショック"
-  },
-  State_3055_Desc = {
-    Text = "戦闘開始時に、味方に1点の抑圧を与える。"
-  },
-  State_3055_Name = {Text = "貫通"},
-  State_3055_WeaponDesc = {
-    Text = "バトル開始時、味方チームに 1 層の脆弱を与える。"
   },
   State_3056_Desc = {
     Text = "ターン終了時、1点の倦怠と軟化を除去。"
@@ -9407,16 +9926,6 @@ local Text_State = readonly({
   },
   State_3060_WeaponDesc = {
     Text = "次のターンの開始時に [Layer] 枚のカードを引く。"
-  },
-  State_3063_Desc = {
-    Text = "ダメージを与えるたびに、[Layer]点の毒を付与する。"
-  },
-  State_3064_Desc = {
-    Text = "カードを使用する前に、その点数に等しいダメージを受ける。ターン終了時に解除される。"
-  },
-  State_3064_Name = {Text = "束縛"},
-  State_3064_WeaponDesc = {
-    Text = "カードを出す前に同等の層数のダメージを受けます。ターン終了時に解除されます。"
   },
   State_3065_Name = {
     Text = "状態@遺物古の供物2"
@@ -9440,7 +9949,7 @@ local Text_State = readonly({
     Text = "チーム唯一：装備者の「打撃」は対象の敵から装備者の攻撃力の<WeaponEffect_Num:[StateArg1]％>に等しい一時的な<PowerIconKeywords:力>を減少させる。この効果は1ターンに最大3回発動する。"
   },
   State_3070_WeaponDesc = {
-    Text = "装備者の「打撃」は対象の敵の一時的な<PowerIconKeywords:力>を<WeaponEffect_Num:[Power:DescArg1]>点減少させる。この効果は1ターンに最大3回発動する。"
+    Text = "装備者の「打撃」は対象の敵の一時的な<ExhaustionIconKeywords:力>を<WeaponEffect_Num:[Power:DescArg1]>点減少させる。この効果は1ターンに最大3回発動する。"
   },
   State_3071_Desc = {
     Text = "チーム唯一：装備者の「防御」を出した後、装備者の攻撃力の<WeaponEffect_Num:[StateArg1]％>に等しい一時的な<PowerIconKeywords:力>を獲得する。"
@@ -9503,7 +10012,7 @@ local Text_State = readonly({
     Text = "<Rune_13_High:上位転送>"
   },
   State_3084_WeaponDesc = {
-    Text = "打出後消費，しかし [StateArg1] 枚の一時的原始コピーを超次元空間に投入する。"
+    Text = "発射後に消費されるが、一時的なオリジナルコピー [StateArg1] 枚を超次元空間に送る。"
   },
   State_3087_Desc = {
     Text = "攻撃カードのダメージが[Layer]%増加する。"
@@ -9523,7 +10032,7 @@ local Text_State = readonly({
   State_3088_WeaponDesc = {
     Text = "受けた能動的なダメージが[Layer]アップする。毎回ダメージを受けると融食傷口が広がり、ターン開始時に治癒する。"
   },
-  State_3092_Name = {
+  State_3092_Desc = {
     Text = "ボス戦の場合、すべての覚醒体は30狂気を獲得し、封印状態を解除する"
   },
   State_3093_Name = {
@@ -9583,18 +10092,6 @@ local Text_State = readonly({
   State_3108_WeaponDesc = {
     Text = "偶数ターン開始後、1点の計算力を獲得します。"
   },
-  State_3109_Name = {
-    Text = "ステータス@第四章共鳴@計算力減る1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "「天真的回礼」の計算力消費が1減少する"
-  },
-  State_3110_Name = {
-    Text = "ステータス@第四章共鳴@計算力減る1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "「天真的回礼」の計算力消費が1減少する"
-  },
   State_3111_Desc = {
     Text = "次のターン開始時に残りのシールドを2倍のライフに変換する。"
   },
@@ -9611,13 +10108,13 @@ local Text_State = readonly({
     Text = "装備者が与える毒の効果が<WeaponEffect_Num:[StateArg3]%>増加する。装備者が狂気爆発を発動した後、<WeaponEffect_Num:[Heal:DescArg1]>ポイントのライフを回復し、算力が1ポイント残るごとに<WeaponEffect_Num:[Heal:DescArg2]>ポイントのライフを追加回復する。"
   },
   State_3113_Desc = {
-    Text = "ステータス@序章狂気0＿1＿4"
+    Text = "状態@序章狂気0_1_4__「開発用」"
   },
   State_3113_Name = {
-    Text = "ステータス@序章狂気0＿1＿4"
+    Text = "状態@序章狂気0_1_4__「開発用」"
   },
   State_3113_WeaponDesc = {
-    Text = "ステータス@序章狂気0＿1＿4"
+    Text = "状態@序章狂気0_1_4__「開発用」"
   },
   State_3114_Desc = {
     Text = "ステータス@序章狂気0＿1＿2"
@@ -9656,7 +10153,7 @@ local Text_State = readonly({
     Text = "[防御]獲得 [Arg1] つのカウンター。"
   },
   State_3121_Desc = {
-    Text = "敵の行動予測が「攻撃」でない場合、能動的または触腕でダメージを与えた後、ダメージの半分に等しい層数の出血を付与する。"
+    Text = "敵の意図が攻撃ではない場合、敵にアクティブまたは触腕ダメージを与えた後、ダメージの半分に等しい出血を付与する。"
   },
   State_3123_Desc = {
     Text = "チーム唯一：装備者が与える<RetaliateIconKeywords:反撃>の効果が<WeaponEffect_Num:[StateArg3]%>増加する。攻撃を1回受けるごとに、装備者の攻撃力の<WeaponEffect_Num:[StateArg1]%>に相当する一時的な<PowerIconKeywords:力量>を獲得する。装備者が狂気爆発を使用した後、装備者の攻撃力の<WeaponEffect_Num:[StateArg2]%>に相当する<RetaliateIconKeywords:反撃>を獲得する。"
@@ -9714,17 +10211,13 @@ local Text_State = readonly({
     Text = "装備者が狂気解放を使用后、味方は装備者の防御力の 100% に基づいて<RetaliateIconKeywords:カウンター>を獲得する。さらに自身の現在の<RetaliateIconKeywords:カウンター>が 10% 向上する。"
   },
   State_3139_Desc = {
-    Text = "超次元ターンに入った後、自身の虚弱と脆弱状態を解除し、すべての敵に2ターンの<WeaknessIconKeywords:虚弱>と<VulnerabilityIconKeywords:易傷>を付与する。"
+    Text = "超次元ターンに入った後、自身の虚弱と脆弱状態を解除し、すべての敵に2ターンの虚弱と易傷を付与する。"
   },
   State_3140_Desc = {
     Text = "戦闘開始時、超次元空間が4枚になるまで「幻覚」を超次元空間に置く。"
   },
-  State_3143_Desc = {
-    Text = "実際にダメージを与えた時、味方チームから[Layer]点の力を一時的に減少させる。"
-  },
-  State_3143_Name = {Text = "麻痺"},
-  State_3144_Name = {
-    Text = "味方チームの「毒」と「出血」の点数が半減する。"
+  State_3144_Desc = {
+    Text = "味方チームの毒点数と出血スタック数が半減する。"
   },
   State_3145_Desc = {
     Text = "[Layer]ターンの間、カード使用不可。"
@@ -9750,12 +10243,6 @@ local Text_State = readonly({
   State_3149_WeaponDesc = {
     Text = "受けたすべてのダメージが 50 ％ 上昇する。"
   },
-  State_3150_Desc = {
-    Text = "1 ターン内に 3 回攻撃を受けた後、1 スタックの一時的<MadnessColour:発狂>を獲得する。"
-  },
-  State_3150_Name = {
-    Text = "「甘美な痛み」"
-  },
   State_3151_Desc = {
     Text = "拾取時永久獲得 [Arg1] 点パワー。"
   },
@@ -9767,16 +10254,6 @@ local Text_State = readonly({
   },
   State_3153_Name = {
     Text = "状態@呪い錯乱還元"
-  },
-  State_3154_Name = {
-    Text = "クリティカル率"
-  },
-  State_3155_Desc = {
-    Text = "各ターン、失ったライフの10%を回復する。"
-  },
-  State_3155_Name = {Text = "医療"},
-  State_3155_WeaponDesc = {
-    Text = "各ターン 10％ の失われたライフを回復する。"
   },
   State_3156_Desc = {
     Text = "各ターン、最初に受けるダメージが5倍になる。"
@@ -9810,7 +10287,7 @@ local Text_State = readonly({
   State_3165_Name = {
     Text = "ランナー霊感3"
   },
-  State_3166_Name = {
+  State_3166_Desc = {
     Text = "この戦闘が開始されました"
   },
   State_3168_Desc = {
@@ -9833,12 +10310,6 @@ local Text_State = readonly({
   },
   State_3171_Name = {
     Text = "状態@ステージ2_1戦闘3バブル1"
-  },
-  State_3172_Desc = {
-    Text = "ダメージを与えるたびに、一時的な[StateArg1]力を獲得し、最大[StateArg2]回までスタックする。回が満たされると効果が倍増する。__「開発用」"
-  },
-  State_3172_Name = {
-    Text = "遺物血染めの小石__「開発用」"
   },
   State_3174_Desc = {
     Text = "ライフ上限が30％減少する。"
@@ -9897,9 +10368,6 @@ local Text_State = readonly({
   },
   State_3180_Name = {
     Text = "状態@幻夢のシルバーキー：クリティカル治癒__「開発用」"
-  },
-  State_3181_Name = {
-    Text = "クリティカル率"
   },
   State_3183_Desc = {
     Text = "このターン内クリティカルダメージが [Layer] ％ 上昇。"
@@ -10030,7 +10498,7 @@ local Text_State = readonly({
     Text = "狂気解放を発動すると、カードを1枚引く。ライフが25%未満の場合、1枚引く。"
   },
   State_3223_Desc = {
-    Text = "与える虚弱効果が10％増加。3ターンごとにすべての敵に1回の虚弱を付与する。"
+    Text = "与える虚弱効果が10％上昇する。3ターンごとにすべての敵に虚弱を1層付与する。"
   },
   State_3224_Name = {
     Text = "遺物アルカナ記録行動力"
@@ -10084,12 +10552,6 @@ local Text_State = readonly({
   State_3232_WeaponDesc = {
     Text = "ステータス@モンスター超次元スロットのトリガー"
   },
-  State_3234_Desc = {
-    Text = "戦闘開始時、3の力を獲得。が、受けるダメージが5増加する。__「開発用」"
-  },
-  State_3235_Desc = {
-    Text = "戦闘開始時、[Layer]の力を獲得。が、受けるダメージが5増加する。"
-  },
   State_3236_Desc = {
     Text = "使用した後、他の覚醒体が[StateArg1]狂気を獲得する。"
   },
@@ -10117,7 +10579,7 @@ local Text_State = readonly({
   State_3239_WeaponDesc = {
     Text = "[Layer]点の攻撃力を上げる。"
   },
-  State_3242_Name = {
+  State_3242_Desc = {
     Text = "<DerivativeCardKeywords_4:「啓示」>を2枚山札に加える"
   },
   State_3243_Desc = {
@@ -10128,21 +10590,6 @@ local Text_State = readonly({
   },
   State_3243_WeaponDesc = {
     Text = "カードの行動力消費減少"
-  },
-  State_3244_Desc = {
-    Text = "召喚されたモンスターのライフが倍増する。"
-  },
-  State_3244_Name = {
-    Text = "「横流の恥」"
-  },
-  State_3244_WeaponDesc = {
-    Text = "召喚されたモンスターのライフが2倍になる。"
-  },
-  State_3245_Desc = {
-    Text = "戦闘開始時、味方チームのクリティカル率が30%減少し、クリティカルダメージが30%増加する。"
-  },
-  State_3245_WeaponDesc = {
-    Text = "バトル開始時、味方チームのクリティカルレートが30％低下し、クリティカルダメージが30％アップする。"
   },
   State_3246_Desc = {
     Text = "バトル開始時、普通敵人のライフが30％増加し、バトル勝利後に追加で25ブラックスタンプを提供します。"
@@ -10161,13 +10608,6 @@ local Text_State = readonly({
   },
   State_3247_WeaponDesc = {
     Text = "【狂気解放】すべての手札の計算力消費 -1。"
-  },
-  State_3249_Desc = {
-    Text = "他の味方が 1 スタックの<MadnessColour:発狂>を獲得し、自身の死亡後に解除される。"
-  },
-  State_3249_Name = {Text = "動揺"},
-  State_3249_WeaponDesc = {
-    Text = "他の味方が 1 層の狂気を獲得し、自身が死亡後に解除する。"
   },
   State_3250_Desc = {
     Text = "戦闘終了後も山札に残るが、使用または消費されると永久に除去される。"
@@ -10221,15 +10661,6 @@ local Text_State = readonly({
   State_3260_WeaponDesc = {
     Text = "超次元空間が上限に達したとき、追加の超次元ターンを獲得し、すべての超次元空間カードを手札に加える。"
   },
-  State_3261_Desc = {
-    Text = "召喚された敵のダメージが2倍になります。"
-  },
-  State_3261_Name = {
-    Text = "「蝋人形軍団」"
-  },
-  State_3261_WeaponDesc = {
-    Text = "その召喚したモンスターのダメージが2倍になります。"
-  },
   State_3262_Desc = {
     Text = "ステータス＠ワックスコーティング味方チーム"
   },
@@ -10242,7 +10673,7 @@ local Text_State = readonly({
   State_3263_Name = {
     Text = "状態@忘失の鸚鵡螺反撃"
   },
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "捨てる時にこのカードを除去する"
   },
   State_3266_Desc = {
@@ -10250,15 +10681,6 @@ local Text_State = readonly({
   },
   State_3266_Name = {
     Text = "状態@死せる夢の都強化跳躍"
-  },
-  State_3267_Desc = {
-    Text = "バトル開始時、5 層の【ロウ質の鎧】を獲得。"
-  },
-  State_3267_Name = {
-    Text = "「蝋の紳士」"
-  },
-  State_3267_WeaponDesc = {
-    Text = "バトル開始時、5 層の【ロウ質の鎧】を獲得。"
   },
   State_3268_Desc = {
     Text = "ターン開始時に1枚のカードを引く。あなたが1枚のカードを引くたびに、そのカードの計算力消費がランダムで変化する(0-4)。"
@@ -10294,13 +10716,13 @@ local Text_State = readonly({
     Text = "装備者のカードを出した後、<WeaponEffect_Num:[Block:DescArg1]>のシールドを獲得し、触腕1本ごとにシールドが<WeaponEffect_Num:[DescArg2]>増加する。この効果は1ターンに1回のみ発動する。"
   },
   State_3274_Desc = {
-    Text = "毎回能動的なダメージを受けたときに味方チームにカウントを1つ追加する"
+    Text = "アクティブダメージを受けるたびに味方チームのカウントを1スタック増やす"
   },
   State_3274_Name = {
     Text = "状態@復讐の巨刃斬首一閃味方チームカウント"
   },
   State_3274_WeaponDesc = {
-    Text = "毎回能動的なダメージを受けたときに味方チームにカウントを1つ追加する"
+    Text = "アクティブダメージを受けるたびに味方チームのカウントを1スタック増やす"
   },
   State_3277_Desc = {
     Text = "打出後所属覚醒体が[StateArg1]点の狂気を獲得。"
@@ -10363,10 +10785,6 @@ local Text_State = readonly({
     Text = "「ミリアム」だった異形は極度の偏執と絶望に陥った。彼女の最後の妄執を打ち砕き、この数千年にわたる狂気を終わらせる。"
   },
   State_3290_Name = {Text = "妄執"},
-  State_3291_Desc = {
-    Text = "実際のダメージを与えると、味方チームの一時的な力を3失う。__「開発用」"
-  },
-  State_3291_Name = {Text = "麻痺"},
   State_3292_Desc = {
     Text = "狂気解放をリリースする時、敵が 1 回ダメージを与えるたびに、[Arg1] 層のポイズンを追加"
   },
@@ -10430,7 +10848,7 @@ local Text_State = readonly({
   State_3305_Name = {
     Text = "<Rune_17:啓示>"
   },
-  State_3307_Name = {
+  State_3307_Desc = {
     Text = "(残り:[Layer])"
   },
   State_3308_Desc = {
@@ -10500,13 +10918,6 @@ local Text_State = readonly({
   },
   State_3325_Desc = {
     Text = "毎回デッキをリセットするときに、今ターン中に [Arg1] 点のパワーを得た「魚叉」2枚と、今ターン中に [Arg2] 点の警戒を得た「日傘」1枚を手札に加える。"
-  },
-  State_3326_Desc = {
-    Text = "各ターン初めてのアクティブなダメージに免疫する。"
-  },
-  State_3326_Name = {Text = "確固"},
-  State_3326_WeaponDesc = {
-    Text = "各ターン初めてのアクティブなダメージに免疫する。"
   },
   State_3327_Desc = {
     Text = "モンスターが死亡する前のライフ値。"
@@ -10773,12 +11184,6 @@ local Text_State = readonly({
   State_3379_WeaponDesc = {
     Text = "ライフが50％未満になると、チェインブレイカーが狂暴になる。"
   },
-  State_3380_Desc = {
-    Text = "戦闘開始時、【惑わし】を1枚山札のランダムな位置に追加する。"
-  },
-  State_3380_WeaponDesc = {
-    Text = "バトル開始時、1枚の【迷惑】をドロー山にシャッフルする。"
-  },
   State_3381_Name = {
     Text = "超次元職業初期化"
   },
@@ -10787,13 +11192,6 @@ local Text_State = readonly({
   },
   State_3383_Name = {
     Text = "超次元職業初期化"
-  },
-  State_3385_Desc = {
-    Text = "アクティブダメージと触腕ダメージを33%減らす。"
-  },
-  State_3385_Name = {Text = "鏡盾"},
-  State_3385_WeaponDesc = {
-    Text = "受けたアクティブなダメージと触手ダメージが33%減少します。"
   },
   State_3386_Desc = {
     Text = "装備者が与えるダメージ、シールド、治癒が、一時的に[StateArg1]%増加する。"
@@ -10821,9 +11219,9 @@ local Text_State = readonly({
     Text = "拾得時に[Arg1]力を獲得。「胚胎」が融合されるたびに、本ターン内に[Arg2]点の力を獲得。"
   },
   State_3393_Desc = {
-    Text = "ターン開始時に<EmbryoFusionIconKeywords:胚胎融合>+30％。あなたのすべての捕食効果が無限捕食に変わる。"
+    Text = "ターン開始時に胚胎融合+30％。あなたのすべての捕食効果が無限捕食に変わる。"
   },
-  State_3394_Name = {
+  State_3394_Desc = {
     Text = "<DerivativeCardKeywords_4:「啓示」>を1枚山札に加える"
   },
   State_3395_Desc = {
@@ -10833,7 +11231,7 @@ local Text_State = readonly({
     Text = "装備者の「打撃」の基礎ダメージが25%増加し、「防御」の基礎シールドが25%増加する。装備者の「打撃」を使用した時、 <WeaponEffect_Num:[Power:DescArg1]> ポイントの一時的な<PowerIconKeywords:力>を獲得し、装備者の「防御」を使用した時、<WeaponEffect_Num:[DescArg2]> ポイントの一時的な<AlertIconKeywords:警戒>を獲得する。現在の界域が「超次元」の場合、超次元ターン突入時に一時的な<PowerIconKeywords:力>と一時的な<AlertIconKeywords:警戒>を1回獲得する。"
   },
   State_3397_Desc = {
-    Text = "10枚目のカードを出すたびに、<TentacleInjurieIconKeywords:触腕ダメージ>が[Arg1]向上し、すべての触腕に1回攻撃させる。"
+    Text = "10枚目のカードを出すたびに、触腕ダメージが[Arg1]向上し、すべての触腕に1回攻撃させる。"
   },
   State_3400_Desc = {
     Text = "エリート敵とボス敵のライフ上限が20％減少しました。"
@@ -10854,25 +11252,25 @@ local Text_State = readonly({
     Text = "この覚醒体はまだ未覚醒だ…撃破される直前に覚醒し、ライフを回復し、真の姿で戦闘を始める。"
   },
   State_3403_Name = {Text = "未覚醒"},
-  State_3405_Name = {
-    Text = "すべての敵から[Power:StateArg1]点の<PowerIconKeywords:力>を一時的に減少させ、1ターンの間、獲得するシールドと<PowerIconKeywords:力>を50%減少させる"
+  State_3405_Desc = {
+    Text = "全ての敵の<ExhaustionIconKeywords:パワー>を一時的に [Exhaustion:StateArg1] ポイント低下させ、1ターン以内に獲得したシールドと<ExhaustionIconKeywords:パワー>を50％低下させる"
   },
-  State_3406_Name = {
-    Text = "[StateArg1]点の<PowerIconKeywords:力>を獲得"
+  State_3406_Desc = {
+    Text = "[Power:StateArg1] 点<PowerIconKeywords:力>を獲得"
   },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "山札からカードを1枚選択して手札に追加し、そのカードの行動力消費-1"
   },
-  State_3408_Name = {
+  State_3408_Desc = {
     Text = "<Posse:[DescArg1]>キーエネルギーを獲得。この戦闘中「首切りの一撃」と「千変万化」の基礎ダメージが10%増加する"
   },
-  State_3409_Name = {
+  State_3409_Desc = {
     Text = "覚醒体を1体選択し、<Energy:[DescArg1]>狂気を獲得させる"
   },
-  State_3410_Name = {
+  State_3410_Desc = {
     Text = "このカードのクリティカル率とクリティカルダメージが50%増加し、刺突ダメージを与える"
   },
-  State_3411_Name = {
+  State_3411_Desc = {
     Text = "1ターンの間、<FragileIconKeywords:脆弱>、<WeaknessIconKeywords:虚弱>、<VulnerabilityIconKeywords:易傷>を無効化する。<Block:[Block:StateArg1]>点のシールドを獲得"
   },
   State_3412_Desc = {
@@ -10894,26 +11292,19 @@ local Text_State = readonly({
     Text = "拾取時、3つの腐化刻印から1つを選択して獲得します。腐化刻印は普通の刻印よりも強力ですが、プレイ時にカードを消費します。"
   },
   State_3416_Desc = {
-    Text = "チームユニーク：戦闘開始後、装備者の防御力の <WeaponEffect_Num:[StateArg1]%> 分の反撃を獲得する。<DeathResistanceIconKeywords: デスレジスタンス>発動後、最大合計 2 層の「クレードル」を獲得する：全体の味方が与えるシールドとライフ回復が <WeaponEffect_Num:[StateArg2]%> 上昇し、ターン終了時に 1 層を除去する。現在の界域が「血肉」の場合、<DeathResistanceIconKeywords: デスレジスタンス>発動後に胚胎融合 <WeaponEffect_Num:+[Blood:StateArg3]> 。"
+    Text = "チームユニーク：戦闘開始後、装備者の防御の <WeaponEffect_Num:[StateArg1]%> に等しいカウンターを獲得する。<DeathResistanceIconKeywords:デスレジスタンス>を発動した後、最大合計 2 層の「クレードル」を獲得する：全体の味方が与えるシールドとライフ回復が <WeaponEffect_Num:[StateArg2]%> 上昇し、ターン終了時に 1 層を除去する。現在の領域が「肉体」の場合、<DeathResistanceIconKeywords:デスレジスタンス>を発動した後<EmbryoFusionIconKeywords:胎児融合> <WeaponEffect_Num:+[Blood:StateArg3]> 。"
   },
   State_3416_WeaponDesc = {
-    Text = "戦闘開始後、<WeaponEffect_Num:[Counterattack:DescArg1]> 層の反撃を獲得する。<DeathResistanceIconKeywords: デスレジスタンス>発動後、最大合計 2 層の「クレードル」を獲得する：全体の味方が与えるシールドとライフ回復が <WeaponEffect_Num:[StateArg2]%> 上昇し、ターン終了時に 1 層を除去する。現在の界域が「血肉」の場合、<DeathResistanceIconKeywords: デスレジスタンス>発動後に胚胎融合 <WeaponEffect_Num:+[Blood:StateArg3]> 。"
+    Text = "戦闘開始後、<WeaponEffect_Num:[Counterattack:DescArg1]> 層のカウンターを獲得する。<DeathResistanceIconKeywords:デスレジスタンス>を発動した後、最大合計 2 層の「クレードル」を獲得する：全体の味方が与えるシールドとライフ回復が <WeaponEffect_Num:[StateArg2]%> 上昇し、ターン終了時に 1 層を除去する。現在の領域が「肉体」の場合、<DeathResistanceIconKeywords:デスレジスタンス>を発動した後<EmbryoFusionIconKeywords:胎児融合> <WeaponEffect_Num:+[Blood:StateArg3]> 。"
   },
   State_3418_Desc = {
     Text = "ターン終了後、一時的な力喪失"
   },
   State_3418_Name = {
-    Text = "遅延衰弱"
+    Text = "遅延・衰弱"
   },
   State_3419_Desc = {
     Text = "拾得時に高度または呪いの刻印を持つ3枚のカードを表示し、1枚を選んでその対応する刻印を与える。"
-  },
-  State_3420_Desc = {
-    Text = "行動ごとに出血を引き起こし、治療で出血の層数を半分に減らすことができます。"
-  },
-  State_3420_Name = {Text = "血飛沫"},
-  State_3420_WeaponDesc = {
-    Text = "行動ごとに出血を引き起こし、治療で出血の層数を半分に減らすことができます。"
   },
   State_3421_Desc = {
     Text = "ターン開始時、このターン中に[Arg1]力を持つ「銛」を手札に追加。狂気解放後、手札にあるすべての「銛」の力が[Arg2]増加。"
@@ -10941,13 +11332,6 @@ local Text_State = readonly({
   },
   State_3425_WeaponDesc = {
     Text = "ライフが 50%([StateArg1]) 未満の場合、意図を「絶境サバイバル」に変更：脆弱、弱り、およびポイズンを除去し、味方チームに 99 層の弱りと脆弱状態を付与"
-  },
-  State_3429_Desc = {
-    Text = "每次行動に出血を追加、治療で出血効果を除去可能"
-  },
-  State_3429_Name = {Text = "重傷"},
-  State_3429_WeaponDesc = {
-    Text = "每次行動に出血を追加、治療で出血効果を除去可能"
   },
   State_3430_Desc = {
     Text = "狂気解放を解放後、[Arg1] 点のカウンターを獲得。このバトル内で6回目にトリガーされた場合、あなたのカウンターが2倍になる。"
@@ -11024,20 +11408,6 @@ local Text_State = readonly({
   State_3445_WeaponDesc = {
     Text = "[Layer]%の防御力を提升させる。"
   },
-  State_3446_Desc = {
-    Text = "5 層の【導火線】を持つ。カードをプレイすると層数が 1 減少する。層数が 0 になったとき自爆し、攻撃力＊2.5 のダメージを与える。"
-  },
-  State_3446_Name = {Text = "爆弾"},
-  State_3446_WeaponDesc = {
-    Text = "5 層の【導火線】を持つ。カードをプレイすると層数が 1 減少する。層数が 0 になったとき自爆し、攻撃力＊2.5 のダメージを与える。"
-  },
-  State_3447_Desc = {
-    Text = "【導火線】5回数を持つ。カードを使用すると回数が1減少。回数が0になると自爆し、攻撃力×2.5のダメージを与える。"
-  },
-  State_3447_Name = {Text = "爆弾"},
-  State_3447_WeaponDesc = {
-    Text = "5 層の【導火線】を持つ。カードをプレイすると層数が 1 減少する。層数が 0 になったとき自爆し、攻撃力＊2.5 のダメージを与える。"
-  },
   State_3448_Desc = {
     Text = "毎ターン終了時、すべてのタッチアームを活性化する"
   },
@@ -11064,15 +11434,6 @@ local Text_State = readonly({
   },
   State_3450_WeaponDesc = {
     Text = "受けるダメージが99％減少し、ダメージを受けるたびに1スタック減少する。"
-  },
-  State_3451_Desc = {
-    Text = "死亡時にすべての覚醒体が 10 狂気を得る。"
-  },
-  State_3451_Name = {
-    Text = "ミリウムの銀の鱗__「開発用」"
-  },
-  State_3451_WeaponDesc = {
-    Text = "死亡時にすべての覚醒体が 10 狂気を得る。"
   },
   State_3452_Desc = {
     Text = "カードを使用するたびに[StateArg1]ダメージを受け、1点を除去する。ターン終了時に残っている場合、1点につきライフが10%増加した「海中のもの」を1体孵化させる。"
@@ -11210,7 +11571,7 @@ local Text_State = readonly({
     Text = "[打撃]と[防御]計算力消費＋1。"
   },
   State_3476_Desc = {
-    Text = "ライフを失うたびに、<EmbryoFusionIconKeywords:胚胎融合>+10％。ライフが50％未満の時、効果が倍増。"
+    Text = "ライフを失うたびに、胚胎融合+10％。ライフが50％未満の時、効果が倍増。"
   },
   State_3477_Desc = {
     Text = "攻撃を受けると[Layer]％の最大ライフを回復する。最大ライフの15％を超えるダメージを受けると、「眩暈」となりこの状態は解除される。"
@@ -11248,19 +11609,6 @@ local Text_State = readonly({
   State_3482_Desc = {
     Text = "与えられる弱点効果が 25% 上昇。3 ターン毎にすべての敵に 1 層の弱点を追加する。"
   },
-  State_3483_Desc = {
-    Text = "每次行動に出血を追加、治療で出血効果を除去可能"
-  },
-  State_3483_Name = {Text = "重傷"},
-  State_3483_WeaponDesc = {
-    Text = "每次行動に出血を追加、治療で出血効果を除去可能"
-  },
-  State_3484_Desc = {
-    Text = "実際のダメージを与えると、力を獲得。__「開発用」"
-  },
-  State_3484_Name = {
-    Text = "「混乱人格」"
-  },
   State_3485_Desc = {
     Text = "ステータス＠提灯の儀式効果中"
   },
@@ -11289,19 +11637,6 @@ local Text_State = readonly({
     Text = "カード使用時に[StateArg1]ダメージを受け、1点を除去する。点数が0になった時、弱体化した「海中のもの」を1体孵化させる。ターン終了時に寄生状態が残っている場合、点数に応じてライフが増加した「海中のもの」を1体孵化させる。"
   },
   State_3490_Name = {Text = "再寄生"},
-  State_3492_Desc = {
-    Text = "偶数ターンごとに味方の力が[Layer]減少。"
-  },
-  State_3492_Name = {
-    Text = "力を抜く"
-  },
-  State_3495_Desc = {
-    Text = "行動するたびに[Layer]点の出血を付与する"
-  },
-  State_3495_Name = {Text = "重傷"},
-  State_3495_WeaponDesc = {
-    Text = "各行動で[Layer]出血を追加し、治療で出血効果を除去できる"
-  },
   State_34964_Desc = {
     Text = "ターン開始後、最大ライフの10%の<PainWord:忍耐>を獲得。"
   },
@@ -11444,15 +11779,6 @@ local Text_State = readonly({
   State_3524_WeaponDesc = {
     Text = "受けたダメージが [Layer] pt増加します。"
   },
-  State_3525_Desc = {
-    Text = "味方のチームが1枚のカードをプレイするたびに、それに2層の【拘束】を付与する。"
-  },
-  State_3525_Name = {
-    Text = "「東区特別オファー」"
-  },
-  State_3525_WeaponDesc = {
-    Text = "味方のチームが1枚のカードをプレイするたびに、それに2層の【拘束】を付与する。"
-  },
   State_35264_Desc = {
     Text = "このターン、カードを使用するたびに「奇術師」が1層の幻影を獲得。"
   },
@@ -11513,17 +11839,17 @@ local Text_State = readonly({
   State_3535_WeaponDesc = {
     Text = "カードの計算力消費が[Layer]増加。"
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "ボス戦で3回使用可能"
   },
   State_3537_Desc = {
-    Text = "\"天真的回礼\"を獲得した時、1回刻印を行うことができる"
+    Text = "「無邪気な贈り物」を獲得した時、刻印を1回行うことができる。"
   },
   State_3537_Name = {
     Text = "ステータス@章一_共鳴4"
   },
   State_3537_WeaponDesc = {
-    Text = "\"天真的回礼\"を獲得した時、1回刻印を行うことができる"
+    Text = "「無邪気な贈り物」を獲得した時、刻印を1回行うことができる。"
   },
   State_3538_Desc = {
     Text = "「天真的回礼」を使用して狂気を上昇させる"
@@ -11569,24 +11895,6 @@ local Text_State = readonly({
   },
   State_3545_WeaponDesc = {
     Text = "1 枚のカードを出すたびに [StateArg1]% のデスレジスタンスを獲得する。デスレジスタンスを獲得したとき、[StateArg2] のライフを回復する。"
-  },
-  State_3546_Desc = {
-    Text = "味方チームがカードを1枚使用するたびに【束縛】を[Layer]回付与する。"
-  },
-  State_3546_Name = {
-    Text = "「東区特別オファー」"
-  },
-  State_3546_WeaponDesc = {
-    Text = "味方のチームが 1 枚のカードをプレイするたびに、[Layer] 层の【拘束】を適用する。"
-  },
-  State_3547_Desc = {
-    Text = "味方のチームが 1 枚のカードをプレイするたびに、[Layer] 层の【拘束】を適用する。"
-  },
-  State_3547_Name = {
-    Text = "「東区特別オファー」"
-  },
-  State_3547_WeaponDesc = {
-    Text = "味方のチームが 1 枚のカードをプレイするたびに、[Layer] 层の【拘束】を適用する。"
   },
   State_3548_Desc = {
     Text = "抽到時に自身に弱り状態を1ターン与える。使用後、すべての敵に弱り状態を1ターン与える。売却不可。"
@@ -11655,10 +11963,6 @@ local Text_State = readonly({
   State_3561_Name = {
     Text = "状態@幻夢のシルバーキー：乱斬カウント"
   },
-  State_3562_Desc = {
-    Text = "死亡後、他の味方の力が[Layer]点増加する。"
-  },
-  State_3562_Name = {Text = "死語"},
   State_35635_Name = {
     Text = "状態@覚醒体カーシア念動力操作発動許可"
   },
@@ -11729,17 +12033,11 @@ local Text_State = readonly({
   State_3568_WeaponDesc = {
     Text = "ラモナがダメージを与えたとき、[StateArg1] の 計算力を獲得する。"
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "次のターン開始時にドロー枚数+2"
   },
   State_3571_Name = {
     Text = "一時的な倦怠無効化"
-  },
-  State_3572_Desc = {
-    Text = "召喚された敵のダメージが2倍になります。"
-  },
-  State_3572_WeaponDesc = {
-    Text = "その召喚したモンスターのダメージが2倍になります。"
   },
   State_3573_Desc = {
     Text = "各ターン初めて受けるダメージが5倍になる。"
@@ -11751,16 +12049,16 @@ local Text_State = readonly({
   State_3574_Desc = {
     Text = "同じ覚醒体のカードを連続で使用するたびに、その覚醒体が10狂気を獲得する。__「開発用」"
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "300キーエネルギーを獲得"
   },
-  State_35769_Name = {
-    Text = "1点の行動力を獲得"
+  State_35769_Desc = {
+    Text = "行動力を1獲得する"
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "自身の<IntoxicationIconKeywords:毒>、封印、<SlowIconKeywords:鈍化>の状態を解除"
   },
-  State_35771_Name = {
+  State_35771_Desc = {
     Text = "最大ライフの[DescArg1]%分(<Block:[DescArg2]>)のシールドを獲得。"
   },
   State_35772_Name = {
@@ -11785,7 +12083,7 @@ local Text_State = readonly({
     Text = "ステータス@深海の淑女の紅茶とケーキ"
   },
   State_3580_Desc = {
-    Text = "[Layer]ターンの間、触腕ダメージが<PunctureDamagewords:刺突ダメージ>になる。"
+    Text = "[Layer]ターンの間、触腕ダメージが刺突ダメージになる。"
   },
   State_3580_Name = {
     Text = "刺突触腕"
@@ -11871,9 +12169,6 @@ local Text_State = readonly({
   State_3593_WeaponDesc = {
     Text = "装備者が与える<IntoxicationIconKeywords:中毒>が<WeaponEffect_Num:[StateArg1]%>増加する。「打撃」で対象の敵に<WeaponEffect_Num:[Poison:DescArg1]>層の<IntoxicationIconKeywords:中毒>を与える。この効果は毎ターン最大3回まで発動。"
   },
-  State_3596_Name = {
-    Text = "残留するシルバーコア"
-  },
   State_35970_Desc = {
     Text = "死亡後、プレイヤーに1ターンの<VulnerabilityIconKeywords:軟化>を付与する。"
   },
@@ -11882,20 +12177,11 @@ local Text_State = readonly({
     Text = "登場時、最大ライフの50%に相当するシールドを獲得。"
   },
   State_35971_Name = {Text = "卵殻"},
-  State_3597_Name = {
-    Text = "残留するシルバーコア"
-  },
-  State_3598_Name = {
-    Text = "残留するシルバーコア"
-  },
   State_3599_Desc = {
     Text = "実際の行動力消費が4以上のカードを1枚使用すると、他の手札の行動力消費が1減る__「開発用」"
   },
   State_36006_Desc = {
     Text = "死後、その場に「睡夢の子」を生成する。"
-  },
-  State_3600_Name = {
-    Text = "残留するシルバーコア"
   },
   State_36013_Desc = {
     Text = "このステータスは<SacrificeKeyWord:献上>ともみなす。次のターン開始時に [Layer] 点の<SacrificeKeyWord:献上>を獲得。"
@@ -11922,7 +12208,7 @@ local Text_State = readonly({
   State_36024_Desc = {
     Text = "死亡後、もし他の味方が存在する場合、「睡夢の子」を生成する。"
   },
-  State_3603_Name = {
+  State_3603_Desc = {
     Text = "ボス戦中2回使用可能、かつ初回使用後に手札に戻る"
   },
   State_3604_Desc = {
@@ -11943,7 +12229,7 @@ local Text_State = readonly({
   State_3607_WeaponDesc = {
     Text = "霊知覚醒を発動後、覚醒体はこの戦闘中に特殊な能力アップを獲得できます。ただし、重複して発動された霊知覚醒は効果が累積しません。"
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "すべての味方が[StateArg1]狂気を獲得"
   },
   State_36092_Desc = {
@@ -11961,7 +12247,7 @@ local Text_State = readonly({
   State_36094_Name = {
     Text = "霊覚の宿主"
   },
-  State_3609_Name = {
+  State_3609_Desc = {
     Text = "ボス戦中2回使用可能、かつ初回使用後に手札に戻る。再ドローしたカードはこのターンの行動力消費が1減少する。"
   },
   State_36111_Desc = {
@@ -11994,8 +12280,8 @@ local Text_State = readonly({
   State_3612_WeaponDesc = {
     Text = "ステータス@序章モンスターパッシブ13"
   },
-  State_36136_Name = {
-    Text = "手札にある間、他のカードを1枚発射するたびに [StateArg1] 点の<FixedDamage:純粋ダメージ>を受ける。"
+  State_36136_Desc = {
+    Text = "手札にある時、他のカードを 1 枚発射するたびに [StateArg1] 点の<FixedDamage:純粋ダメージ>を受ける。"
   },
   State_3613_Desc = {
     Text = "ステータス@序章モンスターパッシブ10"
@@ -12039,10 +12325,10 @@ local Text_State = readonly({
   State_3616_WeaponDesc = {
     Text = "ステータス@序章モンスターパッシブ14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "ボス戦で[DescArg1]回使用可能"
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "(残り[Layer]回)"
   },
   State_3617_Desc = {
@@ -12054,17 +12340,8 @@ local Text_State = readonly({
   State_3617_WeaponDesc = {
     Text = "ステータス@序章モンスターパッシブ15"
   },
-  State_36182_Name = {
+  State_36182_Desc = {
     Text = "最大ライフの[DescArg1]%分(<Block:[DescArg2]>)のシールドを獲得し、同量のライフを回復する。シールドは失われたライフに応じて増加"
-  },
-  State_3618_Desc = {
-    Text = "実際のダメージを受けたときにシールドを獲得する。"
-  },
-  State_3618_Name = {
-    Text = "バッファー"
-  },
-  State_3618_WeaponDesc = {
-    Text = "実際のダメージを受けたときにシールドを獲得する。"
   },
   State_36196_Desc = {
     Text = "ロータンの「攻撃」のダメージが30%増加。"
@@ -12119,20 +12396,20 @@ local Text_State = readonly({
   State_3628_Name = {
     Text = "状態@使用後防御破壊"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "カードを2枚引く"
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "すべての敵に2層点の<VulnerabilityIconKeywords:易傷>を付与"
   },
   State_36315_Desc = {
     Text = "ターン終了時、[Layer]点の力を獲得。"
   },
   State_36315_Name = {Text = "恩寵"},
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "2点の行動力を獲得"
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "<Energy:[DescArg1]>狂気を獲得"
   },
   State_36332_Desc = {
@@ -12147,7 +12424,7 @@ local Text_State = readonly({
   State_36334_Name = {
     Text = "ルルイエの呼び声"
   },
-  State_3633_Name = {
+  State_3633_Desc = {
     Text = "すべての敵に2点の<WeaknessIconKeywords:虚弱>を付与"
   },
   State_36346_Desc = {
@@ -12156,10 +12433,10 @@ local Text_State = readonly({
   State_36346_Name = {
     Text = "誕生の種"
   },
-  State_3634_Name = {
+  State_3634_Desc = {
     Text = "<DerivativeCardKeywords_4:「啓示」>を2枚山札に追加"
   },
-  State_3635_Name = {
+  State_3635_Desc = {
     Text = "他の覚醒体は<Energy:[DescArg1]>狂気を獲得"
   },
   State_36360_Desc = {
@@ -12382,14 +12659,7 @@ local Text_State = readonly({
   State_3673_Name = {
     Text = "つくりものブラックスターバーンアッシュ"
   },
-  State_3674_Desc = {
-    Text = "ターン終了時、すべての覚醒体から10狂気を減少する。"
-  },
-  State_3674_Name = {Text = "寂滅"},
-  State_3674_WeaponDesc = {
-    Text = "ターン終了時、すべての覚醒体の狂気を 10 減少させる。"
-  },
-  State_3675_Name = {
+  State_3675_Desc = {
     Text = "捨て札の枚数+1枚のカードを引く"
   },
   State_3676_Desc = {
@@ -12432,22 +12702,13 @@ local Text_State = readonly({
     Text = "ダメージを 1 回与えるたびに、ターゲットに [Arg1] 層のポイズンを付与。本バトル内でトリガー回数が累計 25 回に達すると、即座に全敵にポイズンを発動。"
   },
   State_3681_Desc = {
-    Text = "ガードされていないダメージを与えた時、ランダムな2枚の「指令カード」に [DescArg1] 層の<BrokenCard:暗中破壊>を付与する。"
+    Text = "ブロックされていないダメージを与えた時、ランダムな「指令カード」2枚に [DescArg1] スタックの<BrokenCard:暗中破壊>を付与する。"
   },
   State_3681_Name = {
     Text = "ジェンキン覚醒！"
   },
   State_3681_WeaponDesc = {
     Text = "次のターンの開始時に、前ターンで失ったライフと同じ量のシールドを獲得する。"
-  },
-  State_3682_Desc = {
-    Text = "ライフが10%毎に減少すると、すべての覚醒体は10の狂気を獲得する。死亡後、触腕ダメージが加算される。"
-  },
-  State_3682_Name = {
-    Text = "埋もれたシルバーコア__「開発用」"
-  },
-  State_3682_WeaponDesc = {
-    Text = "ライフが10%毎に減少すると、すべての覚醒体は10の狂気を獲得する。死亡後、触腕ダメージが加算される。"
   },
   State_3683_Desc = {
     Text = "チーム唯一：装備者の指令カードによる回復量が<WeaponEffect_Num:[StateArg2]%>増加する。装備者が「狂気爆発」を発動する前に、他の覚醒体が<WeaponEffect_Num:[StateArg1]>ポイントの狂気を獲得する。味方チームが<VulnerabilityIconKeywords:被ダメージ増加>ステータスの場合、効果が2倍になる。"
@@ -12463,13 +12724,6 @@ local Text_State = readonly({
   },
   State_3684_WeaponDesc = {
     Text = "1 ダメージを受けるごとに 1 層減少。層が 0 になると、防御モードに切り替わります。"
-  },
-  State_3685_Desc = {
-    Text = "引いたときに 1 計算力を失い、1 枚のカードを引く。"
-  },
-  State_3685_Name = {Text = "惑わし"},
-  State_3685_WeaponDesc = {
-    Text = "引いたときに 1 計算力を失い、1 枚のカードを引く。"
   },
   State_3686_Desc = {
     Text = "引いたときに 1 計算力を失い、1 枚のカードを引く。"
@@ -12528,9 +12782,6 @@ local Text_State = readonly({
   State_3698_Name = {
     Text = "<Rune_13:転送>"
   },
-  State_3699_Name = {
-    Text = "残留するシルバーコア"
-  },
   State_3700_Desc = {
     Text = "[Layer]％の攻撃力を上昇させる。"
   },
@@ -12582,13 +12833,6 @@ local Text_State = readonly({
   State_3709_WeaponDesc = {
     Text = "奇数のターン終了時、残りの計算力が 1 につき、次のターン開始時に 1 枚ドローする。"
   },
-  State_3711_Desc = {
-    Text = "行動するたびに[Layer]出血を引き起こす"
-  },
-  State_3711_Name = {Text = "血飛沫"},
-  State_3711_WeaponDesc = {
-    Text = "各行動で [Layer] の出血を引き起こし、治療で出血の層数を半分に減らすことができます。"
-  },
   State_3712_Desc = {
     Text = "カードを使用した後に消費し、指令カードが3倍のダメージと防御を発生させる。1ターン持続。"
   },
@@ -12625,15 +12869,6 @@ local Text_State = readonly({
   State_3721_Name = {Text = "消費"},
   State_3721_WeaponDesc = {
     Text = "プレイ後、 カードは捨て札の山に入らず、 このバトルでは再び使用できません。"
-  },
-  State_3722_Desc = {
-    Text = "ダメージを与えるたびに、一時的に [StateArg1] の触手ダメージが上昇し、最大 5 スタックまで重ね挂け可能。スタックが満タンになったときに 1 本の触手が生成される。"
-  },
-  State_3722_Name = {
-    Text = "遺物祭司の杖"
-  },
-  State_3722_WeaponDesc = {
-    Text = "ダメージを与えるたびに、一時的に [StateArg1] の触手ダメージが上昇し、最大 5 スタックまで重ね挂け可能。スタックが満タンになったときに 1 本の触手が生成される。"
   },
   State_3723_Name = {
     Text = "遺物黒い鏡面"
@@ -12677,11 +12912,11 @@ local Text_State = readonly({
   State_3733_Desc = {
     Text = "奇数ターン終了時、残りの行動力が次ターンの追加ドローになる。偶数ターン終了時、残りの手札が次ターンの追加行動力になる。"
   },
-  State_3735_Name = {
-    Text = "味方チームの「毒」の点数が半減する。"
+  State_3735_Desc = {
+    Text = "味方チームの毒点数が半減する。"
   },
   State_3738_Desc = {
-    Text = "ターン終了時に<EmbryoFusionIconKeywords:胚胎融合>+15％。手札に「胚胎」がある場合、[Arg1]ライフを回復。"
+    Text = "ターン終了時に胚胎融合+15％。手札に「胚胎」がある場合、[Arg1]ライフを回復。"
   },
   State_3738_Name = {
     Text = "疫病診断書"
@@ -12713,19 +12948,19 @@ local Text_State = readonly({
   State_3744_Name = {
     Text = "遺物メンフィスの鏡カウント"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "山札からカードを1枚選択して手札に追加する"
   },
-  State_3748_Name = {
+  State_3748_Desc = {
     Text = "クリティカル率が[DescArg1]%増加し、クリティカルダメージが[DescArg2]%増加する"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "一時的なクリティカル率+[DescArg1]%。この戦闘中「首切りの一撃」と「千変万化」の基礎ダメージが5%増加"
   },
-  State_3751_Name = {
-    Text = "[StateArg1]点の<PowerIconKeywords:力>を獲得"
+  State_3751_Desc = {
+    Text = "[Power:StateArg1] 点<PowerIconKeywords:力>を獲得"
   },
-  State_3752_Name = {
+  State_3752_Desc = {
     Text = "<Posse:[DescArg1]>キーエネルギーを獲得。<Block:[Block:StateArg1]>点のシールドを獲得"
   },
   State_3753_Desc = {
@@ -12826,7 +13061,7 @@ local Text_State = readonly({
     Text = "ターン開始時にダメージを受ける。"
   },
   State_3774_Desc = {
-    Text = "毎ターン「狂気解放」をリリースすると、[Arg1] ポイズンの「毒感染」カードを1枚獲得します。ターン終了時に手札に3枚の「毒感染」がある場合、中毒をトリガーする「毒発動」を1枚合成できます。"
+    Text = "狂気解放を発動するたび、[Arg1] 点の毒を付与できる「毒性汚染」を1枚獲得する。ターン終了時、手札に「毒性汚染」が 3 枚あるごとに、毒を発動させる「毒性発作」を1枚合成できる。"
   },
   State_3776_Desc = {
     Text = "アクティブダメージを受けるたびに、「警鐘」が1回増加。「警鐘」が3回に達すると後退する。"
@@ -12857,15 +13092,6 @@ local Text_State = readonly({
   },
   State_3779_WeaponDesc = {
     Text = "触腕の上限が 2本減少。ターン終了時にすべての触腕を追加で 1 回攻撃させる。"
-  },
-  State_3781_Desc = {
-    Text = "ターン開始時、デッキの上から2枚のカードに「停滞の呪い」をかける。"
-  },
-  State_3781_Name = {
-    Text = "「深淵の呪眼」"
-  },
-  State_3781_WeaponDesc = {
-    Text = "ターン開始時、デッキの上から2枚のカードに「停滞呪詛」を付与する。"
   },
   State_3782_Desc = {
     Text = "チーム唯一：探索開始時、装備者の「防御」を1枚デッキに加える。装備者の「防御」シールドが<WeaponEffect_Num:[StateArg1]%>増加する。"
@@ -12941,15 +13167,6 @@ local Text_State = readonly({
   },
   State_3794_Name = {
     Text = "状態@試作長剣クリティカルダメージ"
-  },
-  State_3796_Desc = {
-    Text = "ライフが20%毎に減少すると、すべての覚醒体は10の狂気を獲得する。死亡後、触腕ダメージが上昇する"
-  },
-  State_3796_Name = {
-    Text = "析出した銀粒__「開発用」"
-  },
-  State_3796_WeaponDesc = {
-    Text = "ライフが20%毎に減少すると、すべての覚醒体は10の狂気を獲得する。死亡後、触腕ダメージが上昇する"
   },
   State_3797_Desc = {
     Text = "ダメージを受けるたびに、[StateArg1]点の一時的な力を獲得、ターン開始時に解除。"
@@ -13027,10 +13244,6 @@ local Text_State = readonly({
   State_3808_WeaponDesc = {
     Text = "ステータス@共通現在のライフを変える"
   },
-  State_3810_Desc = {
-    Text = "死亡後、他の味方の力が増加する。__「開発用」"
-  },
-  State_3810_Name = {Text = "死語"},
   State_3811_Desc = {
     Text = "ステータス@プロローグリセットデッキ0＿1＿4＿1"
   },
@@ -13084,7 +13297,7 @@ local Text_State = readonly({
     Text = "装備者の狂気解放の基礎ダメージが[StateArg1]%増加する。探索開始時、装備者は学者人格状態に入る。装備者が狂気解放を発動した後、学者人格と道化師人格の間で切り替わる。\n学者人格：ターン終了時、装備者は<WeaponEffect_Num:[StateArg2]>点の狂気を獲得する。\n道化師人格：ターン終了時、装備者のクリティカル率とクリティカルダメージが<WeaponEffect_Num:+[StateArg3]%>。"
   },
   State_3825_Desc = {
-    Text = "アクティブダメージを受けた時、ダメージ源に同スタック数の<FixedDamage:純粋ダメージ>を与える。"
+    Text = "承受アクティブダメージ時、ダメージの発生源に同じスタック数の<FixedDamage:純粋ダメージ>を与える。"
   },
   State_3825_Name = {
     Text = "<RetaliateIconKeywords:反撃>"
@@ -13101,7 +13314,7 @@ local Text_State = readonly({
   State_3827_WeaponDesc = {
     Text = "装備者のライフ回復が<WeaponEffect_Num:[StateArg1]%>増加する。狂気爆発を発動した後、次のターン開始時に失ったライフの<WeaponEffect_Num:[DescArg1]%>を回復する。"
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "追加で1回効果発動"
   },
   State_3831_Name = {
@@ -13146,13 +13359,6 @@ local Text_State = readonly({
   },
   State_3842_WeaponDesc = {
     Text = "すべてのダメージが [DescArg1] ％減少します。"
-  },
-  State_3843_Desc = {
-    Text = "行動するたびに[Layer]点の出血を付与する"
-  },
-  State_3843_Name = {Text = "重傷"},
-  State_3843_WeaponDesc = {
-    Text = "各行動で[Layer]出血を追加し、治療で出血効果を除去できる"
   },
   State_3844_Desc = {
     Text = "くじらとびのすべてのダメージ回数＋1。"
@@ -13293,12 +13499,6 @@ local Text_State = readonly({
   State_3874_Name = {
     Text = "状態@風鈴カード復元"
   },
-  State_3876_Desc = {
-    Text = "偶数ターンごとに味方の力が減少。__「開発用」"
-  },
-  State_3876_Name = {
-    Text = "「死夢の穴」__「開発用」"
-  },
   State_3878_Desc = {
     Text = "2のライフを失うごとに、次のターン開始時に[Layer]のシールドを獲得。"
   },
@@ -13348,7 +13548,7 @@ local Text_State = readonly({
   State_3888_WeaponDesc = {
     Text = "すべての覚醒体の狂気解放は使用できません。"
   },
-  State_3890_Name = {
+  State_3890_Desc = {
     Text = "捨て札の枚数+[DescArg1]枚のカードを引く"
   },
   State_3893_Desc = {
@@ -13379,9 +13579,6 @@ local Text_State = readonly({
   State_3900_Name = {
     Text = "カードが封印され、使用できない。捨てる時に解除される"
   },
-  State_3901_Name = {
-    Text = "遺物祭司の杖カウント"
-  },
   State_3902_Desc = {
     Text = "このターンに与えるアクティブダメージが[Layer]減少。"
   },
@@ -13404,12 +13601,6 @@ local Text_State = readonly({
   State_3905_WeaponDesc = {
     Text = "アクティブダメージを受けるたびに、攻撃者に [Layer] 点の<FixedDamage:純粋ダメージ>を与える。"
   },
-  State_3906_Name = {
-    Text = "残留するシルバーコア"
-  },
-  State_3907_Name = {
-    Text = "残留するシルバーコア"
-  },
   State_3908_Desc = {
     Text = "缸の中の脳が回復するとき、[Arg2] 枚のカードを引く。"
   },
@@ -13419,18 +13610,6 @@ local Text_State = readonly({
   State_3908_WeaponDesc = {
     Text = "缸の中の脳が回復するとき、[Arg2] 枚のカードを引く。"
   },
-  State_3909_Name = {
-    Text = "残留するシルバーコア"
-  },
-  State_3910_Name = {
-    Text = "残留するシルバーコア"
-  },
-  State_3911_Name = {
-    Text = "残留するシルバーコア"
-  },
-  State_3912_Name = {
-    Text = "残留するシルバーコア"
-  },
   State_3913_Desc = {
     Text = "チーム唯一：装備者が与えるシールドが<WeaponEffect_Num:[StateArg1]%>増加する。ターン開始時、残りシールドの<WeaponEffect_Num:[StateArg2]%>を保持する。保持されるシールドは最大HP の<WeaponEffect_Num:[StateArg3]%>分のシールドまで。"
   },
@@ -13439,12 +13618,6 @@ local Text_State = readonly({
   },
   State_3914_Desc = {
     Text = "毎ターン2回目の狂気解放を発動した後、すべての覚醒体が10の狂気を獲得。毎ターン3回目の狂気解放を発動した後、すべての覚醒体の狂気クールダウンがリセットされ、10の狂気を獲得。"
-  },
-  State_3915_Name = {
-    Text = "残留するシルバーコア"
-  },
-  State_3916_Name = {
-    Text = "残留するシルバーコア"
   },
   State_3917_Desc = {
     Text = "次のターンに一時的な力を獲得。"
@@ -13636,7 +13809,7 @@ local Text_State = readonly({
   State_44484_Name = {
     Text = "ボス戦で3回使用可能"
   },
-  State_44485_Name = {
+  State_44485_Desc = {
     Text = "(残り:[Layer])"
   },
   State_44491_Name = {
@@ -13880,7 +14053,7 @@ local Text_State = readonly({
     Text = "深海の呼び声"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:運命の札>：装備時および「攻撃」使用時、手札にある装備者の非派生「スキル」が、順番に装備者の他の「スキル」に変化する。[ShowIfState:<CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]。"
+    Text = "<PVPWeaponKeywords:命輪>：装備時および「打撃」の前に、手札にある装備者の非派生「スキル」を、順番に装備者の他の「スキル」に変化させる。[ShowIfState:， <CardKeyWord:<SkillName3:<CardKeyWord:<SkillName3:>>>>→<CardKeyWord:<SkillName2:<CardKeyWord:<SkillName2:>>>>→<CardKeyWord:<SkillName1:<CardKeyWord:<SkillName1:>>>>→<CardKeyWord:<SkillName3:<CardKeyWord:<SkillName3:>>>>]"
   },
   State_45331_Name = {
     Text = "昔日の花と詩"
@@ -14158,88 +14331,88 @@ local Text_State = readonly({
   State_47096_Name = {
     Text = "原質沈殿"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "躁狂人格に切り替える。血肉·うつ病：<EmbryoFusionIconKeywords:胚胎融合> +[Blood:StateArg5]、[StateArg6] 点の猩紅炉回復量を蓄積する"
   },
-  State_47192_Name = {
+  State_47192_Desc = {
     Text = "抑鬱人格：他の覚醒体に[DescArg1]狂気を獲得させる。躁狂人格：追加で[DescArg2]倍の狂気を獲得。"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "抑鬱人格に切り替える。血肉・躁狂：ダメージは[DescArg1]倍の<PowerIconKeywords:力>ボーナスを受け、ターゲットにダメージの200%分の<BleedingIconKeywords:出血>を付与し、[StateArg7]点の<PowerIconKeywords:力>を獲得する。"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "躁狂人格に切り替える。混沌・抑鬱：<Posse:[StateArg1]>キーエネルギーを獲得し、次のキーオーダーの効果は2回発動する。"
   },
-  State_47206_Name = {
-    Text = "躁狂人格に切り替える。深海・抑鬱：対象に2点の<WeaknessIconKeywords:虚弱>と<VulnerabilityIconKeywords:易傷>を付与する。触腕を1本獲得し、<TentacleInjurieIconKeywords:触腕ダメージ>+[StateArg3]。"
+  State_47206_Desc = {
+    Text = "躁狂人格に切り替える。深海・抑鬱：対象に2点の<WeaknessIconKeywords:虚弱>と<VulnerabilityIconKeywords:易傷>を付与する。触腕を1本獲得し、<TentacleInjurieIconKeywords:触腕ダメージ>+[TentaclePower:StateArg3]。"
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "うつ病の人格に切り替える。超次元·躁狂：与えたダメージの15%の<RetaliateIconKeywords:カウンター>を得て、他の敵に同量の<FixedDamage:純粋ダメージ>を与える。このターン「啓示」を1枚発射するたびに、そのダメージをこのターン内に[StateArg9]点上昇させ、最大[StateArg10]点まで上昇できる"
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "抑鬱人格：手札にある行動力が最も高いカード[DescArg1]枚の行動力消費を1減少させ、一時的な<RetainIconKeywords:保持>を獲得する。躁狂人格：追加でダメージを[DescArg2]回与える。"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = "抑鬱と躁狂の人格を切り替え、現在の界域と人格に応じて追加効果を発動する。"
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "抑鬱人格に切り替える。深海・躁狂：このダメージは[StateArg4]%の<TentacleInjurieIconKeywords:触腕ダメージ>ボーナスを獲得し、すべての敵に30%の<IntoxicationIconKeywords:毒>を付与する。"
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "抑鬱人格に切り替える。混沌・躁狂：ダメージを3回与える。「24」が与えるすべてのダメージが[StateArg2]増加する。"
   },
-  State_47218_Name = {
-    Text = "躁狂人格に切り替える。超次元・抑鬱：「啓示」を2枚手札に追加。対象から<PowerIconKeywords:力>を一時的に[Power:StateArg8]減少させる。"
+  State_47218_Desc = {
+    Text = "躁狂人格に切り替える。超次元・抑鬱：「啓示」を2枚手札に追加。対象から<ExhaustionIconKeywords:力>を一時的に[Power:StateArg8]減少させる。"
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "抑鬱人格：手札にある行動力が最も高いカード[DescArg1]枚の行動力消費を1減少させ、一時的な<RetainIconKeywords:保持>を獲得する。<AwakerCard_24Lost:躁狂人格：追加でダメージを[DescArg2]回与える。>"
   },
-  State_47224_Name = {
+  State_47224_Desc = {
     Text = "抑鬱人格：他の覚醒体に[DescArg1] 倍の狂気を獲得させる。<AwakerCard_24Lost:躁狂人格：追加で[DescArg2]倍の狂気を獲得。>"
   },
-  State_47228_Name = {
+  State_47228_Desc = {
     Text = "<AwakerCard_24Lost:抑鬱人格：他の覚醒体に[DescArg1]倍の狂気を獲得させる。>躁狂人格：追加で[DescArg2]倍の狂気を獲得。"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:抑鬱人格：手札にある行動力が最も高いカード[DescArg1]枚の行動力消費を1減少させ、一時的な<RetainIconKeywords:保持>を獲得する。>躁狂人格：追加でダメージを[DescArg2]回与える。"
   },
   State_47451_Name = {
     Text = "ライカーのキーオーダーは運命の札効果を無効にする__「開発用」"
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "抑鬱人格：手札にある行動力が最も高いカード[DescArg1]枚の行動力消費を2減少させ、一時的な<RetainIconKeywords:保持>を獲得する。躁狂人格：追加でダメージを[DescArg2]回与える。"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "抑鬱人格：手札にある行動力が最も高いカード[DescArg1]枚の行動力消費を2減少させ、一時的な<RetainIconKeywords:保持>を獲得する。<AwakerCard_24Lost:躁狂人格：追加でダメージを[DescArg2]回与える。>"
   },
-  State_47488_Name = {
+  State_47488_Desc = {
     Text = "抑鬱人格：追加で<Energy: [DescArg1]>狂気を獲得。躁狂人格：追加でシールドを[DescArg2]回獲得。"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:抑鬱人格：手札にある行動力が最も高いカード[DescArg1]枚の行動力消費を2減少させ、一時的な<RetainIconKeywords:保持>を獲得する。>躁狂人格：追加でダメージを[DescArg2]回与える。"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "抑鬱人格：追加で<Energy: [DescArg1]>狂気を獲得。<AwakerCard_24Lost:躁狂人格：追加でダメージを[DescArg2]回与える。>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "抑鬱人格：追加で<Energy: [DescArg1]>狂気を獲得。躁狂人格：追加でダメージを[DescArg2]回与える。"
   },
-  State_47494_Name = {
+  State_47494_Desc = {
     Text = "抑鬱人格：他の覚醒体に[DescArg1]倍の狂気を獲得させる。すべての敵に[DescArg3]点の<WeaknessIconKeywords:虚弱>を付与する。躁狂人格：追加で[DescArg2] 倍の狂気を獲得。すべての敵に[DescArg3]点の<VulnerabilityIconKeywords:易傷>を付与する。"
   },
-  State_47495_Name = {
+  State_47495_Desc = {
     Text = "抑鬱人格：他の覚醒体に[DescArg1]倍の狂気を獲得させる。すべての敵に[DescArg3]点の<WeaknessIconKeywords:虚弱>を付与する。<AwakerCard_24Lost:躁狂人格：追加で[DescArg2]倍の狂気を獲得。すべての敵に[DescArg3]点の易傷を付与する。>"
   },
-  State_47496_Name = {
+  State_47496_Desc = {
     Text = "<AwakerCard_24Lost:抑鬱人格：他の覚醒体に[DescArg1]倍の狂気を獲得させる。すべての敵に[DescArg3]点の虚弱を付与する。>躁狂人格：追加で[DescArg2]倍の狂気を獲得。すべての敵に[DescArg3]点の<VulnerabilityIconKeywords:易傷>を付与する。"
   },
-  State_47498_Name = {
+  State_47498_Desc = {
     Text = "<AwakerCard_24Lost:抑鬱人格：追加で[DescArg1]狂気を獲得。>躁狂人格：追加でダメージを[DescArg2]回与える。"
   },
-  State_47499_Name = {
+  State_47499_Desc = {
     Text = "<AwakerCard_24Lost:抑鬱人格：追加で[DescArg1]狂気を獲得。>躁狂人格：追加でシールドを[DescArg2]回獲得。"
   },
-  State_47500_Name = {
+  State_47500_Desc = {
     Text = "抑鬱人格：追加で<Energy: [DescArg1] >狂気を獲得。<AwakerCard_24Lost:躁狂人格：追加でシールドを[DescArg2]回獲得。>"
   },
   State_47517_Desc = {
@@ -14252,7 +14425,7 @@ local Text_State = readonly({
     Text = "銀ダラの決意のカウンター__「開発用」"
   },
   State_47528_Desc = {
-    Text = "このターン、「攻撃」+[DescArg1]%ダメージ<PVPPenetrateKeywords:貫通>。"
+    Text = "このターン、「打撃」は対象の後ろにいる覚醒体にも半分のダメージを与える。"
   },
   State_47530_Desc = {
     Text = "このターン中に最後に使用した「スキル」として扱う。"
@@ -14350,19 +14523,19 @@ local Text_State = readonly({
   State_47873_Desc = {
     Text = "次のターン終了時、点数に等しいダメージを与える。"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "現在のチームの界域に応じた効果を獲得。"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "血肉：「24」が行動力を1点消費するたびに<EmbryoFusionIconKeywords:胚胎融合> +[Blood:DescArg1]、[StateArg3] 点の<PowerIconKeywords:力>を獲得する。「24」の狂気解放は追加で300%の力ボーナスを享受する"
   },
-  State_47889_Name = {
-    Text = "深海：「24」が与えるダメージは[StateArg2]%の<TentacleInjurieIconKeywords:触腕ダメージ>ボーナスを獲得する。10%の<IntoxicationIconKeywords:毒>を付与する。「24」の狂気解放は50%の<IntoxicationIconKeywords:毒>を付与する。"
+  State_47889_Desc = {
+    Text = "深海：「24」が与えるダメージは[StateArg2]%の<TentacleInjurieIconKeywords:触腕ダメージ>ボーナスを獲得する。10%の<IntoxicationIconKeywords:毒>を付与する。「24」の狂気解放は[StateArg6]%の<IntoxicationIconKeywords:毒>を付与する。"
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "混沌：「24」のクリティカル率とクリティカルダメージ +[StateArg4]%。キーオーダーを使用するたびに、「24」の狂気解放の最終ダメージが [StateArg1]% アップする"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "超次元：「24」のダメージは[StateArg5]%の<RetaliateIconKeywords:反撃>ダメージボーナスを獲得する。ターン終了時、「啓示」を1枚捨て札に追加する。手札の上限+2。"
   },
   State_48009_Desc = {
@@ -14392,16 +14565,16 @@ local Text_State = readonly({
   State_48013_Name = {
     Text = "<CardKeyWord:刻印：上位合奏>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:模擬演繹>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord:魂の誕生>"
   },
-  State_48021_Name = {
+  State_48021_Desc = {
     Text = "<CardKeyWord:灰霧の正体>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:星彩擬態>"
   },
   State_48099_Desc = {
@@ -14438,7 +14611,7 @@ local Text_State = readonly({
     Text = "鏡の中の人"
   },
   State_48140_Desc = {
-    Text = "探検開始時、「24」は抑鬱人格状態になる。\n<School_1:混沌・抑鬱>：<Posse:[StateArg1]>キーエネルギーを獲得し、次のキーオーダーは2回発動する。\n<School_1:混沌・躁狂>：ダメージを3回与え、「24」の与えるすべてのダメージが[StateArg2]増加する。\n<School_2:深海・抑鬱>：対象に2点の<WeaknessIconKeywords:虚弱>と<VulnerabilityIconKeywords:易傷>を付与する。触腕を1本獲得し、<TentacleInjurieIconKeywords:触腕ダメージ>+[StateArg3]。\n<School_2:深海・躁狂>：[StateArg4]%の<TentacleInjurieIconKeywords:触腕ダメージ>ボーナスを獲得し、すべての敵にダメージの30%の<IntoxicationIconKeywords:毒>を付与する。\n<School_3:肉体・抑鬱>：<EmbryoFusionIconKeywords:胎児融合>+[Blood:StateArg5]、[StateArg6]点の猩紅炉を蓄積する。\n<School_3:肉体・躁狂>：ダメージは6倍の<PowerIconKeywords:力>ボーナスを受け、対象にダメージの200%の<BleedingIconKeywords:出血>を付与する。[StateArg7]点の<PowerIconKeywords:力>を獲得。\n<School_4:超次元・抑鬱>：「啓示」を2枚手札に追加。対象の<PowerIconKeywords:力>を一時的に[StateArg8]点減少させる。\n<School_4:超次元・躁狂>：ダメージの15%の<RetaliateIconKeywords:カウンター>を獲得し、他の敵に同量の<FixedDamage:純粋ダメージ>を与える。このターンに「啓示」を使用するたび、ダメージが[StateArg9]増加し、最大[StateArg10]点まで増加する。"
+    Text = "探検開始時、「24」は抑鬱人格状態になる。\n<School_1:混沌・抑鬱>：<Posse:[StateArg1]>キーエネルギーを獲得し、次のキーオーダーは2回発動する。\n<School_1:混沌・躁狂>：ダメージを3回与え、「24」の与えるすべてのダメージが[StateArg2]増加する。\n<School_2:深海・抑鬱>：対象に2点の<WeaknessIconKeywords:虚弱>と<VulnerabilityIconKeywords:易傷>を付与する。触腕を1本獲得し、<TentacleInjurieIconKeywords:触腕ダメージ>+[StateArg3]。\n<School_2:深海・躁狂>：[StateArg4]%の<TentacleInjurieIconKeywords:触腕ダメージ>ボーナスを獲得し、すべての敵にダメージの30%の<IntoxicationIconKeywords:毒>を付与する。\n<School_3:血肉・抑鬱>：<EmbryoFusionIconKeywords:胚胎融合>+[Blood:StateArg5]%、[StateArg6]点の猩紅炉を蓄積する。\n<School_3:血肉・躁狂>：5倍の<PowerIconKeywords:力>ボーナスを獲得し、対象にダメージの200%の<BleedingIconKeywords:出血>を付与する。[StateArg7]点の<PowerIconKeywords:力>を獲得。\n<School_4:超次元・抑鬱>：「啓示」を2枚手札に追加。対象から[StateArg8]点の<ExhaustionIconKeywords:力>を一時的に減少させる。\n<School_4:超次元・躁狂>：ダメージの15%の<RetaliateIconKeywords:反撃>を獲得し、他の敵に同量の<FixedDamage:固定ダメージ>を与える。このターンに「啓示」を使用するたび、ダメージが[StateArg9]増加し、最大[StateArg10]点まで増加する。"
   },
   State_48140_Name = {
     Text = "界域と人格効果"
@@ -14522,7 +14695,7 @@ local Text_State = readonly({
   State_49149_WeaponDesc = {
     Text = "使用すると、永久にデッキに現れない。"
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "100のキーエネルギーを獲得"
   },
   State_49225_Desc = {
@@ -14641,19 +14814,25 @@ local Text_State = readonly({
     Text = "腐敗の血"
   },
   State_49602_Desc = {
-    Text = "すべての敵に1点の<VulnerabilityIconKeywords:軟化>を付与。"
+    Text = "すべての敵に1点の軟化を付与。"
   },
   State_49602_Name = {
     Text = "腐敗の血"
   },
+  State_49603_Desc = {
+    Text = "胚融合 +[Blood:DescArg1]。"
+  },
   State_49603_Name = {
     Text = "生殖の血"
+  },
+  State_49604_Desc = {
+    Text = "胚融合 +[Blood:DescArg1]。"
   },
   State_49604_Name = {
     Text = "生殖の血"
   },
   State_49605_Desc = {
-    Text = "すべての敵に1点の<WeaknessIconKeywords:倦怠>を付与。"
+    Text = "すべての敵に1点の倦怠を付与。"
   },
   State_49605_Name = {
     Text = "恐怖の血"
@@ -14722,7 +14901,7 @@ local Text_State = readonly({
     Text = "各层の遅延により、カードの計算力消費が 1 ポイント増加します。"
   },
   State_49958_Desc = {
-    Text = "アクティブおよび触手ダメージを受けた時、覚醒体への攻撃の狂気解放とすべてのカードを1ターン封印し、<ResentChainsKeywords:怨恨の鎖>を1スタック除去する。"
+    Text = "アクティブダメージを受けたとき、攻撃してきた覚醒体の狂気解放とすべての指令カードを1ターン封印し、<ResentChainsKeywords:怨恨の鎖>を1回除去する。相手のターン終了時に消去。"
   },
   State_49958_Name = {
     Text = "<ResentChainsKeywords1:怨恨の鎖>"
@@ -14942,7 +15121,7 @@ local Text_State = readonly({
     Text = "神国は必ず再臨する"
   },
   State_53115_Desc = {
-    Text = "このターン、ミリアムの次の<O07CardKeyWord:祭儀>効果が50%増加。"
+    Text = "このターン、ミリアムの次の祭儀効果が50%増加。"
   },
   State_53115_Name = {
     Text = "深淵への祈祷"
@@ -14960,7 +15139,7 @@ local Text_State = readonly({
     Text = "<CardKeyWord:啓示への献身>"
   },
   State_53673_Desc = {
-    Text = "腺体分裂の数は最大10枚。"
+    Text = "「腺体分裂」は最大 10 枚まで所持可能。"
   },
   State_53673_Name = {
     Text = "腺体分裂の制限"
@@ -14990,7 +15169,7 @@ local Text_State = readonly({
     Text = "狂想の詩篇・怒"
   },
   State_53759_Desc = {
-    Text = "すべての覚醒体が与えるシールドとライフ回復、<PowerIconKeywords:力>の減少効果が[DescArg1]%増加。「華やかな章」のライフ回復効果が増加。"
+    Text = "すべての覚醒体が与えるシールドとライフ回復、<ExhaustionIconKeywords:力>の減少効果が[DescArg1]%増加。「華やかな章」のライフ回復効果が増加。"
   },
   State_53759_Name = {
     Text = "哀悼の詩篇・哀"
@@ -15068,7 +15247,7 @@ local Text_State = readonly({
     Text = "オジールが与えるアクティブダメージの回数 +1、[Layer] ターン持続する。"
   },
   State_54071_Name = {
-    Text = "七つの技、継承した美徳"
+    Text = "献身の決意"
   },
   State_54121_Desc = {
     Text = "この戦闘中「混沌の獣」が与える基礎ダメージが[Layer]％増加。"
@@ -15119,10 +15298,10 @@ local Text_State = readonly({
     Text = "歪んだ死体の宴"
   },
   State_54798_Desc = {
-    Text = "すべての覚醒体が獲得するシールドとライフ回復、<PowerIconKeywords:力>の減少効果が[StateArg1]%増加し、「華やかな章」のライフ回復効果が増加。"
+    Text = "すべての覚醒体が獲得するシールドとライフ回復、力の減少効果が[StateArg1]%増加し、「華やかな章」のライフ回復効果が増加。"
   },
   State_54799_Desc = {
-    Text = "すべての覚醒体が付与する<PowerIconKeywords:力>、<RetaliateIconKeywords:反撃>、<IntoxicationIconKeywords:毒>が[StateArg1]%増加し、「華やかな章」で獲得する<PowerIconKeywords:力>が増加。"
+    Text = "すべての覚醒体が付与する力、反撃、毒が[StateArg1]%増加し、「華やかな章」で獲得する力が増加。"
   },
   State_54800_Desc = {
     Text = "すべての覚醒体が与える最終ダメージが[StateArg1]%上昇し、華やかな篇章のクリティカル率とクリティカルダメージが上昇する。"
@@ -15142,23 +15321,23 @@ local Text_State = readonly({
   State_55113_Name = {
     Text = "花と詩の再会"
   },
-  State_55465_Name = {
+  State_55465_Desc = {
     Text = "[Layer]点の隠喩「怒」を消費し、追加でダメージを[DescArg1]回を与える"
   },
-  State_55466_Name = {
+  State_55466_Desc = {
     Text = "[Layer]点の隠喩「哀」を消費し、ライフを<Heal:[Heal:DescArg1]>回復"
   },
-  State_55467_Name = {
+  State_55467_Desc = {
     Text = "[Layer]点の隠喩「惧」を消費し、追加で[Power:DescArg1]点の<PowerIconKeywords:力>を獲得"
   },
-  State_55469_Name = {
+  State_55469_Desc = {
     Text = "[Layer]点の隠喩「喜」を消費し、追加で<Energy:[Energy:DescArg1]>狂気を獲得"
   },
   State_55470_Name = {
     Text = "首切りの一撃"
   },
   State_55485_Desc = {
-    Text = "カシアが次に出す[Layer]枚のカードは自身の攻撃力の10％の力量を獲得する。"
+    Text = "カーシアが発射する次の [Layer] 枚のカードは [StateArg1] ポイントの<PowerIconKeywords:力>を獲得する。"
   },
   State_55485_Name = {
     Text = "思い切り笑う"
@@ -15175,16 +15354,16 @@ local Text_State = readonly({
   State_55489_Name = {
     Text = "時空折躍"
   },
-  State_55806_Name = {
+  State_55806_Desc = {
     Text = "<PoetryKeywords:詩>：すべての敵にデバフの<PVPWonderfulEffectKeywords:不思議な効果>を与えるか、すべての味方にバフの<PVPWonderfulEffectKeywords:不思議な効果>を与えるか、またはカードを1枚引き、1点の行動力を獲得する。最後の詩は2回発動する"
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "カードを1枚引き、1点の行動力を獲得する。"
   },
-  State_55808_Name = {
+  State_55808_Desc = {
     Text = "<PoetryKeywords:詩>：すべての味方にバフの<PVPWonderfulEffectKeywords:不思議な効果>を与えるか、またはカードを1枚引き、1点の行動力を獲得する。最後の詩は2回発動する"
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "すべての敵にデバフの<PVPWonderfulEffectKeywords:不思議な効果>を与える"
   },
   State_55811_Desc = {
@@ -15193,13 +15372,13 @@ local Text_State = readonly({
   State_55811_Name = {
     Text = "<ComaColour:選択>"
   },
-  State_55813_Name = {
+  State_55813_Desc = {
     Text = "<PoetryKeywords:詩>：すべての敵にデバフの<PVPWonderfulEffectKeywords:不思議な効果>を与えるか、またはカードを1枚引き、1点の行動力を獲得する。最後の詩は2回発動する"
   },
-  State_55814_Name = {
+  State_55814_Desc = {
     Text = "<PoetryKeywords:詩>：すべての敵にデバフの<PVPWonderfulEffectKeywords:不思議な効果>を与えるか、またはすべての味方にバフの<PVPWonderfulEffectKeywords:不思議な効果>を与える。最後の詩は2回発動する"
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "すべての味方にバフの<PVPWonderfulEffectKeywords:不思議な効果>を与える"
   },
   State_55824_Desc = {
@@ -15246,7 +15425,7 @@ local Text_State = readonly({
     Text = "このターン、覚醒体のシールドと治癒が[Layer]%アップ。"
   },
   State_56031_Desc = {
-    Text = "このターン、ダメージを与えるたびに一時的なクリティカル率が[Layer]%増加。"
+    Text = "このターン、アクティブダメージまたは触腕ダメージを 1 回与えるたび、一時的なクリティカルレート +[Layer]%。"
   },
   State_56031_Name = {Text = "蝶"},
   State_56034_Desc = {
@@ -15346,7 +15525,7 @@ local Text_State = readonly({
   },
   State_56372_Name = {Text = "花と詩"},
   State_56400_Desc = {
-    Text = "「攻撃」使用時、手札にある装備者の非派生「スキル」が、順番に装備者の他の「スキル」に変化する。[ShowIfState: <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]。"
+    Text = "「打撃」後、手札にある自身の「スキル」を順番に他の「スキル」に変化させる[ShowIfState:：<CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]。"
   },
   State_56400_Name = {
     Text = "昔日の花と詩"
@@ -15394,7 +15573,7 @@ local Text_State = readonly({
   State_57326_Name = {
     Text = "昔日の花と詩"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "このカードのダメージは [DescArg1] 倍の力ボーナスを獲得"
   },
   State_57356_Name = {
@@ -15403,7 +15582,7 @@ local Text_State = readonly({
   State_57368_Name = {
     Text = "ステータス＠沈淵者カウンタートラップ"
   },
-  State_57413_Name = {
+  State_57413_Desc = {
     Text = "シールド1点につき、このカードのダメージが[DescArg1]増加する"
   },
   State_57417_Desc = {
@@ -15449,7 +15628,7 @@ local Text_State = readonly({
     Text = "羊飼いの杖"
   },
   State_57767_Desc = {
-    Text = "<PVPWeaponKeywords:運命の札>：ターン終了時、<Energy:[Energy:Arg1]>狂気を消費して<PVPDerivativeCardKeywords_12:「小さな願い」>に変換する。変換に失敗した場合、<Energy:[Energy:Arg2]>狂気を獲得する。"
+    Text = "<PVPWeaponKeywords:運命の札>：ターン終了時、<Energy:[Energy:StateArg1]>狂気を消費して<PVPDerivativeCardKeywords_12:「小さな願い」>に変換する。変換に失敗した場合、<Energy:[Energy:StateArg2]>狂気を獲得する。"
   },
   State_57767_Name = {
     Text = "永劫の演奏"
@@ -15590,13 +15769,13 @@ local Text_State = readonly({
   State_58947_Desc = {
     Text = "このステージ中、クリティカル率が[Layer]%増加する。"
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = "1回使用可能"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = "2回使用可能"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = "3回使用可能"
   },
   State_59117_Desc = {
@@ -15654,7 +15833,7 @@ local Text_State = readonly({
   State_59439_Name = {
     Text = "特定の状態を持っている場合、受けるダメージが倍になる__「開発用」"
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "山札か捨て札の山にある指令カードを1枚選択して手札に追加し、その行動力消費を0にする。"
   },
   State_59520_Desc = {
@@ -15663,7 +15842,7 @@ local Text_State = readonly({
   State_59520_Name = {
     Text = "<WhiteQuality:知識の理>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "現在のライフの10%を失う([DescArg1])"
   },
   State_59522_Desc = {
@@ -15672,7 +15851,7 @@ local Text_State = readonly({
   State_59522_Name = {
     Text = "<WhiteQuality:歓喜の理>"
   },
-  State_59525_Name = {
+  State_59525_Desc = {
     Text = "指令カードに対応する覚醒体が50狂気を獲得"
   },
   State_59526_Desc = {
@@ -15684,7 +15863,7 @@ local Text_State = readonly({
   State_59534_Name = {
     Text = "このマークがある時、このカードは幻影を発動しない。__「開発用」"
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "三大神子の刻印を受けたカードを1枚手札に追加"
   },
   State_59671_Desc = {
@@ -15700,15 +15879,15 @@ local Text_State = readonly({
     Text = "拾取時に他のすべてのつくりものを失い、ランダムに2つのゴールドクリエイションを獲得する。"
   },
   State_59878_Desc = {
-    Text = "ターン終了時、追加で1層の「混沌」を減少させ、[StateArg1]<PowerIconKeywords:力量>を獲得。後続で召喚される「N」の分身のライフが200％増加し、死亡しても「N」の「混沌」層数を減少させず、<PowerIconKeywords:力量>を得ない。"
+    Text = "ターン終了時、追加で1点の「混沌」を減少させ、[StateArg1]点の<PowerIconKeywords:力>を獲得。以降召喚される「N」の分身はライフが200%増加するが、死亡時に「N」の「混沌」を減少させず、<PowerIconKeywords:力>も獲得しない。"
   },
   State_59878_Name = {
     Text = "混沌到来"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = "このカードの使用時、最大5点の<EnergyStorageKeywords:蓄力>を消費する"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "失ったライフの10%を回復する([DescArg1])"
   },
   State_60000_Desc = {
@@ -15723,8 +15902,8 @@ local Text_State = readonly({
   State_60028_Name = {
     Text = "錯乱の檻"
   },
-  State_60044_Name = {
-    Text = "[Layer]回使用後に除外"
+  State_60044_Desc = {
+    Text = "[Layer] 回使用後に消費"
   },
   State_60083_Desc = {
     Text = "このターンに受けるダメージが [Layer] ％低下する。"
@@ -15779,7 +15958,7 @@ local Text_State = readonly({
     Text = "与えるすべてのダメージが[DescArg1]%減少。"
   },
   State_60106_Desc = {
-    Text = "ターン開始時、ランダムに1枚の手札の行動力消費が3に変わり、ターン終了時に元に戻る。"
+    Text = "ターン開始後、ランダムに手札1枚の行動力消費を 3 に変化させ、ターン終了時に回復する。"
   },
   State_60106_Name = {
     Text = "錯乱の檻"
@@ -15877,7 +16056,7 @@ local Text_State = readonly({
   State_60265_Name = {
     Text = "<BleedingColour: 溶血>__「開発用」"
   },
-  State_60279_Name = {
+  State_60279_Desc = {
     Text = "ターン終了後、このカードは除外される"
   },
   State_60284_Desc = {
@@ -15912,10 +16091,10 @@ local Text_State = readonly({
     Text = "このターン、狂気解放を発動後、失ったライフの5%([DescArg1])を回復。"
   },
   State_60315_Name = {Text = "鎮魂歌"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "使用後、1点の行動力を獲得し、カードを1枚引く。このカードは除外される。"
   },
-  State_60339_Name = {
+  State_60339_Desc = {
     Text = "このターンに使用後、1点の行動力を獲得し、カードを1枚引く。このカードは除外される。"
   },
   State_60367_Desc = {
@@ -16058,16 +16237,16 @@ local Text_State = readonly({
     Text = "ターン終了時、10点の「血の誓い」を獲得。「血の誓い」はダメージを受けると1点解除。"
   },
   State_60543_Name = {
-    Text = "灯心の火"
+    Text = "蝋燭の灯芯の炎"
   },
-  State_60554_Name = {
-    Text = "<HuihuanbKeywords:循環楽音>"
+  State_60554_Desc = {
+    Text = "<HuihuanbKeywords:ループ楽音>"
   },
-  State_60558_Name = {
-    Text = "<HuihuanbKeywords:循環楽音>"
+  State_60558_Desc = {
+    Text = "<HuihuanbKeywords:ループ楽音>"
   },
   State_60562_Desc = {
-    Text = "使用後、効果が2回発動し、「高揚楽音」に変化する"
+    Text = "発射後に1回追加で発動し、「チャージドメロディ」に変化する。"
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:循環楽音>"
@@ -16082,12 +16261,12 @@ local Text_State = readonly({
     Text = "使用後、ハムリンは3狂気を獲得。"
   },
   State_60567_Name = {
-    Text = "<XushiAKeywords:高揚楽音>"
+    Text = "<XushiBKeywords:高揚楽音>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:高揚楽音>"
+  State_60568_Desc = {
+    Text = "<XushiAKeywords:チャージドメロディ>"
   },
-  State_60569_Name = {
+  State_60569_Desc = {
     Text = "<XushiBKeywords:高揚楽音>"
   },
   State_60570_Desc = {
@@ -16096,8 +16275,8 @@ local Text_State = readonly({
   State_60570_Name = {
     Text = "<XushiBKeywords:高揚楽音>"
   },
-  State_60571_Name = {
-    Text = "<HuihuanaKeywords:循環楽音>"
+  State_60571_Desc = {
+    Text = "<HuihuanaKeywords:ループ楽音>"
   },
   State_60576_Desc = {
     Text = "プレイヤーのターン開始時、ランダムに1枚の手札の行動力消費がこのターン中に3に変わる。このキャラクターの死亡時、この効果は無効となり、撃破した覚醒体のすべてのカードの行動力消費がこのターン1減少する。"
@@ -16122,7 +16301,7 @@ local Text_State = readonly({
     Text = "ターン終了後、装備者が5ポイントの狂気を獲得する。装備者が狂気爆発を発動後、このターンに出す次の装備者の指令カードのクリティカル率、クリティカルダメージ、シールド、HP回復が<WeaponEffect_Num:[StateArg1]％>増加する。"
   },
   State_60898_Desc = {
-    Text = "アクティブおよび触手ダメージを受けた時、覚醒体への攻撃の狂気解放とすべてのカードを1ターン封印し、<ResentChainsKeywords:怨恨の鎖>を1スタック除去する。"
+    Text = "アクティブダメージを受けたとき、攻撃してきた覚醒体の狂気解放とすべての指令カードを1ターン封印し、<ResentChainsKeywords:怨恨の鎖>を1回除去する。相手のターン終了時に消去。"
   },
   State_60898_Name = {
     Text = "<ResentChainsKeywords1:怨恨の鎖>"
@@ -16182,7 +16361,7 @@ local Text_State = readonly({
     Text = "第四楽章"
   },
   State_61085_Desc = {
-    Text = "行動力消費-2。使用後、効果が2回発動し、「高揚楽音」に変化する"
+    Text = "行動力消費 -2、発射後に1回追加で発動し、「チャージドメロディ」に変化する。"
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:循環楽音>"
@@ -16215,7 +16394,7 @@ local Text_State = readonly({
     Text = "血の誓い"
   },
   State_62213_Desc = {
-    Text = "与える虚弱効果が、与えるアクティブおよび触手ダメージを [Layer]% 低下させる効果に変わる。"
+    Text = "付与する虚弱効果が、与えるダメージを[Layer]%減少させる効果に変わる。"
   },
   State_62213_Name = {
     Text = "<Rune_14_High:倦怠化>"
@@ -16275,10 +16454,10 @@ local Text_State = readonly({
     Text = "装備者が与える基礎ダメージが<WeaponEffect_Num:[StateArg1]%>増加する。戦闘開始時、装備者は25層の「氷雪」を獲得する。装備者がカードを使用した後、2点の狂気を獲得し1層を除去する。「氷雪」が完全に除去された後、装備者のクリティカル率が<WeaponEffect_Num:[StateArg2]%>増加する（現在残り[DescArg1]層の氷雪）"
   },
   State_65362_Desc = {
-    Text = "アクティブダメージを[StateArg1]回受けるたび(残り[Layer]回）、ランダムな指令カードを1枚凍結する。"
+    Text = "アクティブダメージを累計 [StateArg1] 回受けるたびに（残り [Layer] 回）、手札のランダムな指令カード 1 枚を凍結する。"
   },
   State_65362_Name = {Text = "霜返し"},
-  State_65463_Name = {
+  State_65463_Desc = {
     Text = "黒章を5獲得"
   },
   State_65490_Desc = {
@@ -16309,19 +16488,19 @@ local Text_State = readonly({
   State_65559_Name = {
     Text = "悠久の欠片"
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = "\n<D05EX_Relic:調査隊員たちのヘロットへの疑念は深まる一方だ。敵が迫る前に、混乱した隊員に対処する必要がある>"
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = "\n<D05EX_Relic:調査隊員の疑念を無視して進む。>"
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = "\n<D05EX_Relic:調査団員に状況を説明する。>"
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = "\n<D05EX_Relic:ヘロットを拘束し、調査隊員を保護する。>"
   },
-  State_65568_Name = {
+  State_65568_Desc = {
     Text = "\n<D05EX_Relic:ヘロットを拘束し、覚醒体の力で調査隊員を守り抜く。>"
   },
   State_65585_Desc = {
@@ -16337,7 +16516,7 @@ local Text_State = readonly({
     Text = "古今を貫く鎖"
   },
   State_66306_Desc = {
-    Text = "アクティブおよび触手ダメージを受けた時、覚醒体への攻撃の狂気解放とすべてのカードを1ターン封印し、<ResentChainsKeywords:怨恨の鎖>を1スタック除去する。"
+    Text = "アクティブダメージを受けたとき、攻撃してきた覚醒体の狂気解放とすべての指令カードを1ターン封印し、<ResentChainsKeywords:怨恨の鎖>を1回除去する。相手のターン終了時に消去。"
   },
   State_66306_Name = {
     Text = "<ResentChainsKeywords1:怨恨の鎖>"
@@ -16481,7 +16660,7 @@ local Text_State = readonly({
     Text = "ハッピーレコード"
   },
   State_66561_Desc = {
-    Text = "3ターン毎にすべての敵に1回<VulnerabilityIconKeywords:軟化>を付与。<VulnerabilityIconKeywords:軟化>の敵にダメージを与える度、一時的に[DescArg1]の<PowerIconKeywords:力>を失わせる。各ターンで最大3回発動。"
+    Text = "3ターン毎にすべての敵に1回<VulnerabilityIconKeywords:軟化>を付与。<VulnerabilityIconKeywords:軟化>の敵にダメージを与える度、一時的に[DescArg1]の<ExhaustionIconKeywords:力>を失わせる。各ターンで最大3回発動。"
   },
   State_66561_Name = {
     Text = "春の祭り"
@@ -16553,7 +16732,7 @@ local Text_State = readonly({
     Text = "チーム唯一：戦闘開始後、装備者のキーチャージの<WeaponEffect_Num:[StateArg1]%>分のキーエネルギーを獲得する。各戦闘で初めてキーオーダーを発動した後、この効果を1回繰り返す。"
   },
   State_66893_WeaponDesc = {
-    Text = "戦闘開始後、装備者の<WeaponEffect_Num:[StateArg1]%>キーチャージ分のキーエネルギーを獲得する。各戦闘で初めてキーオーダーを発動した後、この効果を1回繰り返す。"
+    Text = "戦闘開始後、装備者の<WeaponEffect_Num:[DescArg1]%>キーチャージ分のキーエネルギーを獲得する。各戦闘で初めてキーオーダーを発動した後、この効果を1回繰り返す。"
   },
   State_66896_WeaponDesc = {
     Text = "プレイ前にカードの計算力を変更"
@@ -16601,7 +16780,7 @@ local Text_State = readonly({
     Text = "魂の疫病"
   },
   State_67240_Desc = {
-    Text = "「才媛剣士」は25回の一時的な<ReinforcePVEKeywords:堅固>と[Power:StateArg1]点の一時的な<PowerIconKeywords:力>を獲得し、この状態を解除。"
+    Text = "「知者」は25回の一時的な<ReinforcePVEKeywords:堅固>と[Power:StateArg1]点の一時的な<PowerIconKeywords:力>を獲得し、この状態を解除。"
   },
   State_67241_Desc = {
     Text = "死亡時すべてのライフを回復、ライフ上限+100%、リリース「騎士の熱意」"
@@ -16732,7 +16911,7 @@ local Text_State = readonly({
     Text = "祭司の杖"
   },
   State_67604_Desc = {
-    Text = "前のカードと覚醒体が異なる指令カードを1枚使用するたび、その覚醒体は3狂気を獲得し、「活性」を1点蓄積する。10点蓄積した時、すべての「活性」をクリアし、すべての覚醒体の、行動力消費が1減少し<DepleteIconKeywords:除外>を持つランダムな指令カードをそれぞれ1枚手札に追加する。1ターンに1回のみ有効。"
+    Text = "前のカードと覚醒体が異なる指令カードを1枚使用するたび、その覚醒体は3狂気を獲得し、「活性」を1点蓄積する。10点蓄積した時、すべての「活性」をクリアし、すべての覚醒体の、行動力消費が1減少し除外を持つランダムな指令カードをそれぞれ1枚手札に追加する。1ターンに1回のみ有効。"
   },
   State_67604_Name = {
     Text = "時の振り子・衍化"
@@ -16809,7 +16988,7 @@ local Text_State = readonly({
     Text = "祝福・不運の儀式鳥"
   },
   State_67622_Desc = {
-    Text = "最後の1の行動力を使い果たすと、2点の行動力を獲得。1ターンに最大2回まで発動。"
+    Text = "最後の1行動力を使い果たした時、行動力を2獲得する（各ターン最大2回まで発動）。"
   },
   State_67622_Name = {
     Text = "銀白の演算器"
@@ -16934,7 +17113,7 @@ local Text_State = readonly({
   State_67653_Name = {
     Text = "忘れられし者の血"
   },
-  State_67654_Name = {
+  State_67654_Desc = {
     Text = "追加で [DescArg1] 回発動"
   },
   State_67656_Desc = {
@@ -17056,7 +17235,7 @@ local Text_State = readonly({
   State_67704_Name = {
     Text = "無名の神のヴェール"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords:万物の理を通じて>：使用後復元し、<Energy:[StateArg1]>狂気を獲得。"
   },
   State_67841_WeaponDesc = {
@@ -17216,15 +17395,15 @@ local Text_State = readonly({
   },
   State_70322_Name = {Text = "終末"},
   State_70330_Desc = {
-    Text = "1ターンの「興奮」ステータスを獲得する：ダメージ強化 +[Arg2]％。"
+    Text = "1ターンの「興奮」ステータスを獲得する：ダメージ強化 +[StateArg2]％。"
   },
   State_70330_Name = {Text = "興奮"},
   State_70346_Desc = {
-    Text = "すべての敵に[StateArg1]点の<WeaknessIconKeywords:虚弱> を付与し、このターン中、[Exhaustion:StateArg3]点の <PowerIconKeywords:力>を減少させる。"
+    Text = "すべての敵に[StateArg1]点の<WeaknessIconKeywords:虚弱> を付与し、このターン中、[Exhaustion:StateArg3]点の <ExhaustionIconKeywords:力>を減少させる。"
   },
   State_70346_Name = {Text = "呪い"},
   State_70347_Desc = {
-    Text = "このターン中、すべての敵から[Exhaustion:StateArg3]点の<PowerIconKeywords:力>を減少させる。"
+    Text = "このターン中、すべての敵から[Exhaustion:StateArg3]点の<ExhaustionIconKeywords:力>を減少させる。"
   },
   State_70347_Name = {Text = "呪い"},
   State_70374_Desc = {
@@ -17553,7 +17732,7 @@ local Text_State = readonly({
     Text = "ターン開始時リッツは15狂気を獲得。「死告の舞い」に捨てられたカードは追加で1回効果を発揮し、3ターンクールダウン。"
   },
   State_71178_Desc = {
-    Text = "ターン開始時にラモンナは15 狂気を獲得。ラモンナの指令カードを3枚目に使用するたび、その指令カードが追加で1回効果を発揮します。"
+    Text = "ターン開始時にラモンナは 15 狂気を獲得する。ラモンナの指令カードを 3 枚発射するたび、その指令カードは1回追加で発動する。"
   },
   State_71179_Desc = {
     Text = "ターン開始時にユウハシュは15の狂気を獲得。ユウハシュの狂気消費が10減少し、狂気解放を放つたびに狂気消費がさらに5減少し、各ターンで2回狂気解放を放つことができる。"
@@ -17613,7 +17792,7 @@ local Text_State = readonly({
     Text = "ターン開始時にエリカは15 狂気を獲得。エリカが1ターン内に3枚の指令カードを使用した後、「啓示」を1枚獲得し、この戦闘中の「電磁爆破」の力と警戒のボーナスが1倍増加。"
   },
   State_71277_Desc = {
-    Text = "ターン開始時、カーシアは15狂気を獲得。1枚カードを引くごとにカーシアは1狂気を獲得。カーシアが狂気解放を発動すると、すべての敵は32点の力を失う。"
+    Text = "ターン開始時にカーシアは 15 の狂気を獲得する。カードを 1 枚引くたびにカーシアは 1 の狂気を獲得する。カーシアが狂気解放を発動した時、すべての敵は 32 の力を失う。"
   },
   State_71278_Desc = {
     Text = "ターン開始時ウインクルは15狂気を獲得。他の覚醒体が狂気解放を放つたびにウインクルは5の狂気を獲得し、手札の「精神再建」の行動力消費が1減る。"
@@ -17622,17 +17801,20 @@ local Text_State = readonly({
     Text = "ダメージ強化 +[StateArg1]％、[Layer] ターン持続。"
   },
   State_71279_Name = {Text = "興奮"},
-  State_71503_Name = {
+  State_71503_Desc = {
     Text = "「終末形態」：追加でカードを3枚引き、3点の行動力を獲得。すべての敵に[DescArg1]%の<IntoxicationIconKeywords:毒>を付与。「溶融・ドール」の狂気上限が50増加。最大3回。"
   },
   State_71581_Name = {
     Text = "霊塑適性"
   },
   State_71589_Name = {
-    Text = "1本のタッチアームを刺激して敵を攻撃し、8ポイント回復する。"
+    Text = "触手 1 本を励起して敵を攻撃し、ライフを 8 点回復する。"
+  },
+  State_71605_Desc = {
+    Text = "[StateArg1]点のシールドを得る"
   },
   State_71605_Name = {
-    Text = "[StateArg1]点のシールドを得る"
+    Text = "<OrangeQuality:次元影像・サンガー>"
   },
   State_71650_Desc = {
     Text = "死亡後、復活して異なる数の分身を召喚するが、復活後は、堅固も無敵も獲得しない。[Layer]回発動可能。"
@@ -17743,19 +17925,19 @@ local Text_State = readonly({
   State_72137_Name = {
     Text = "行動力充実"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "研究進捗「[DescArg1] / 15」"
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "研究進捗「[DescArg1] / 2」"
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "研究進捗「[DescArg1] / 10」"
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "研究進捗「[DescArg1] / 30」"
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "研究進捗「[DescArg1] / 5」"
   },
   State_73518_Desc = {
@@ -17771,16 +17953,16 @@ local Text_State = readonly({
     Text = "「連結者」"
   },
   State_73533_Desc = {
-    Text = "プレイヤーターン終了時に手札を捨てなくなる。戦闘開始時、プレイヤーの手札上限を8に変更する。"
+    Text = "プレイヤーのターン狩猟時、手札を捨てなくなる。戦闘開始時、プレイヤーの手札上限を8にする。"
   },
   State_73533_Name = {
-    Text = "巣群感応"
+    Text = "精神感応"
   },
   State_73535_Desc = {
-    Text = "自身のターン中、受けるダメージが75％減少。力が減少される時、50%の力の層数のみ減少する。"
+    Text = "自身のターン中、被ダメージが75%減少する。力が減少する時、力は点数の50%しか減少しない。"
   },
   State_73535_Name = {
-    Text = "自体保護"
+    Text = "自己防衛"
   },
   State_73566_Desc = {
     Text = "非指令カードを1枚使用するたび、[Power:StateArg1]点の<PowerIconKeywords:力>と<Block:[Block:StateArg2]>点のシールドを獲得。"
@@ -17822,28 +18004,31 @@ local Text_State = readonly({
     Text = "装備者が狂気解放を使用した後、そのターン内で自身のシールドと治療の強力が2倍になる。"
   },
   State_74012_Desc = {
-    Text = "すべての敵に最大ライフの[StateArg1]%の<FixedDamage:純粋ダメージ>(最低[DescArg1])を与える。使用後「メルトダウン・ドル」の特定スキルが「終末形態」に変わる。"
+    Text = "すべての敵に最大ライフの[StateArg1]%の<RealDamage:固定ダメージ>(最低[DescArg1])を与える。使用後「溶壊・ドール」の特定スキルが「終末形態」に変化する。"
   },
   State_74012_Name = {
     Text = "虚無終結"
   },
   State_74013_Desc = {
-    Text = "すべての敵に最大ライフの[StateArg1]%の<FixedDamage:純粋ダメージ>を与える。このダメージは自身の最大ライフの500%を下回らない。使用後「メルトダウン・ドル」の特定スキルが「終末形態」に変わる。"
+    Text = "すべての敵に最大ライフの[StateArg1]%の<RealDamage:固定ダメージ>を与える。このダメージは自身の最大ライフの500%を下回らない。使用後「溶壊・ドール」の特定スキルが「終末形態」に変化する。"
   },
   State_74013_Name = {
     Text = "虚無終結"
   },
   State_74014_Desc = {
-    Text = "すべての敵に最大ライフの[StateArg1]%の<FixedDamage:純粋ダメージ>を与える。このダメージは自身の最大ライフの500%を下回らない。失われたライフの30%を回復。使用後「メルトダウン・ドル」の特定スキルが「終末形態」に変わる。"
+    Text = "すべての敵に最大ライフの[StateArg1]%の<RealDamage:固定ダメージ>を与える。（このダメージは自身の最大ライフの500%を下回らない。）失ったライフの30%を回復。使用後「溶壊・ドール」の特定スキルが「終末形態」に変化する。"
   },
   State_74014_Name = {
     Text = "虚無終結"
   },
   State_74015_Desc = {
-    Text = "すべての敵に最大ライフの[StateArg1]%の<FixedDamage:純粋ダメージ>(最低[DescArg1])を与える。ライフを<Heal:[Heal:DescArg2]>回復。使用後「メルトダウン・ドル」の特定スキルが「終末形態」に変わる。"
+    Text = "すべての敵に最大ライフの[StateArg1]%の<RealDamage:固定ダメージ>(最低[DescArg1])を与える。ライフを<Heal:[Heal:DescArg2]>回復。使用後「溶壊・ドール」の特定スキルが「終末形態」に変化する。"
   },
   State_74015_Name = {
     Text = "虚無終結"
+  },
+  State_74016_Name = {
+    Text = "（廃棄済み）"
   },
   State_74019_Desc = {
     Text = "すべての覚醒体が付与する毒、反撃、基礎ダメージが[Layer]%増加。"
@@ -17857,11 +18042,11 @@ local Text_State = readonly({
   State_74142_Name = {
     Text = "霊塑適性"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "使用後、手札に戻る"
   },
   State_74273_Desc = {
-    Text = "血ノ鎖・ヘロットが与えるアクティブダメージの際、[StateArg1]%の出血が追加され、[Layer]ターン継続する。"
+    Text = "血鎖・ヘロットがアクティブダメージを与えた時、[StateArg1]% の出血を付与する。[Layer] ターン持続。"
   },
   State_74273_Name = {
     Text = "呪縛の鎖"
@@ -17884,25 +18069,25 @@ local Text_State = readonly({
   State_74791_Name = {
     Text = "キーエネルギー調和"
   },
-  State_74809_Name = {
+  State_74809_Desc = {
     Text = "「終末形態」：追加でカードを3枚引き、3点の行動力を獲得。すべての敵に[DescArg1]%の<IntoxicationIconKeywords:毒>を付与。「溶融・ドール」の狂気上限が50増加。最大3回。"
   },
-  State_74826_Name = {
+  State_74826_Desc = {
     Text = "ランダムに [DescArg1] 点の<FixedDamage:純粋ダメージ>を [DescArg2] 回与える（このダメージは1倍の力ボーナスを受ける）"
   },
-  State_74827_Name = {
+  State_74827_Desc = {
     Text = "このターン、すべての覚醒体のクリティカルとクリティカルダメージが[DescArg1]%増加する"
   },
-  State_74828_Name = {
+  State_74828_Desc = {
     Text = "すべての敵に[DescArg1]点の毒を付与する"
   },
-  State_74829_Name = {
+  State_74829_Desc = {
     Text = "全体の敵に失ったライフの [DescArg1]% に等しい<FixedDamage:純粋ダメージ>を与える"
   },
-  State_74830_Name = {
-    Text = "[DescArg1]点の力を獲得"
+  State_74830_Desc = {
+    Text = "[DescArg1] の力を獲得する"
   },
-  State_74831_Name = {
+  State_74831_Desc = {
     Text = "すべての覚醒体が[DescArg1]狂気を獲得する"
   },
   State_74847_Desc = {
@@ -17911,37 +18096,37 @@ local Text_State = readonly({
   State_74847_WeaponDesc = {
     Text = "装備者が毎ターン使用する最初の指令カードの基礎ダメージが<WeaponEffect_Num:[StateArg1]%>増加する。その指令カードが超次元空間に入った場合、装備者は<WeaponEffect_Num:[StateArg2]>点の狂気を獲得する。"
   },
-  State_74879_Name = {
+  State_74879_Desc = {
     Text = "[DescArg1]点の行動力を獲得"
   },
-  State_74881_Name = {
+  State_74881_Desc = {
     Text = "覚醒体を1体選択し、[DescArg1]狂気を獲得させる"
   },
-  State_74882_Name = {
+  State_74882_Desc = {
     Text = "[DescArg1]点の界域知識を獲得"
   },
-  State_74883_Name = {
+  State_74883_Desc = {
     Text = "次に使用する[DescArg1]枚の指令カードは、追加で[DescArg2]キーエネルギーを獲得する"
   },
-  State_74884_Name = {
+  State_74884_Desc = {
     Text = "このターンに与える毒、反撃、出血が[DescArg1]%増加する"
   },
-  State_74885_Name = {
+  State_74885_Desc = {
     Text = "すべての覚醒体が[DescArg1]狂気を獲得する"
   },
-  State_74887_Name = {
+  State_74887_Desc = {
     Text = "[DescArg1]点のシールドを獲得"
   },
-  State_74888_Name = {
+  State_74888_Desc = {
     Text = "[DescArg1]点の死亡抵抗を獲得"
   },
-  State_74889_Name = {
+  State_74889_Desc = {
     Text = "[DescArg1]点の反撃を獲得"
   },
-  State_74890_Name = {
+  State_74890_Desc = {
     Text = "すべての敵から[DescArg1]点の一時的な力を奪う"
   },
-  State_74891_Name = {
+  State_74891_Desc = {
     Text = "ランダムに [DescArg1] 点の<FixedDamage:純粋ダメージ>を [DescArg2] 回与える（このダメージは1倍の力ボーナスを受ける）"
   },
   State_74910_Desc = {
@@ -18115,7 +18300,7 @@ local Text_State = readonly({
   State_76435_Name = {
     Text = "レインボーレンズ"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "このカードは「攻撃」として扱う。"
   },
   State_76529_Desc = {
@@ -18137,7 +18322,7 @@ local Text_State = readonly({
     Text = "半機械形態"
   },
   State_77688_Desc = {
-    Text = "第5ターン開始時または撃破されそうな時、死亡を無効化し、行動予測を「機械昇華」に転換する。"
+    Text = "第5ターン開始時または撃破されそうな時、死亡を無効化し、行動予測を「機械昇華」に変化する。"
   },
   State_77688_Name = {
     Text = "肉体脆弱"
@@ -18147,20 +18332,20 @@ local Text_State = readonly({
   },
   State_77690_Name = {Text = "終末"},
   State_77692_Desc = {
-    Text = "ターン終了時、融蝕の怪物を2体召喚する。最大2体まで同時に存在可能。召喚された融蝕の怪物が撃破されると、「溶融・ドール」は最大ライフの5%を失う。"
+    Text = "ターン終了時、融蝕の怪物を2体召喚する。最大2体まで同時に存在可能。召喚された融蝕の怪物が撃破されると、「溶壊・ドール」は最大ライフの5%を失う。"
   },
   State_77692_Name = {
     Text = "深淵の門"
   },
   State_77693_Desc = {
-    Text = "撃破されると「溶融・ドール」は最大ライフの5%を失う。"
+    Text = "撃破されると「溶壊・ドール」は最大ライフの5%を失う。"
   },
   State_77693_Name = {Text = "溶解"},
   State_78102_Desc = {
     Text = "与えるダメージが15%減少し、受けるダメージが30%増加する。戦闘終了まで持続。"
   },
   State_78102_Name = {
-    Text = "システムダウン"
+    Text = "高周波麻痺"
   },
   State_78694_Desc = {
     Text = "戦闘開始時、[Arg1]点の力を獲得する。ターン開始時、[Arg2]点の永続の力ごとに[Arg3]点の一時的な力を獲得し、最大[Arg4]点まで一時的な力を獲得し、ターン終了時、この遺物によって獲得した一時的な力の半分のシールドを失う。"
@@ -18236,71 +18421,68 @@ local Text_State = readonly({
   State_80207_Desc = {
     Text = "このカードを使用した後に「次元転送」が発動した場合、後続の効果を発動できる。超次元空間から取り出した時、そのカードの行動力消費–1。"
   },
-  State_80207_Name = {
-    Text = "<WormholeKeywords:超距離>"
-  },
   State_80328_Desc = {
-    Text = "彼女の感情、認識、あらゆるものが巣の意志と永遠に結びついている。最大15点まで累積可能。クレメンタインの狂気解放「生命再構築治療」によってデバフ効果に変換される。"
+    Text = "彼女の感情、認識、そのすべてが集合意識と永遠にリンクしている。最大15点まで累積可能。クレメンタインの狂気解放「生命再構築治療」によってデバフ効果に変換される。"
   },
   State_80331_Desc = {
-    Text = "巣群の侵蝕の下、あなたの弱点が露わになる。このターンに受けるアクティブおよび触手ダメージが [DescArg1]％ 上昇する。"
+    Text = "巣群に侵食され、あなたの弱点が露わになる。このターンに受けるアクティブダメージと触腕ダメージが[DescArg1]%増加する。"
   },
   State_80331_Name = {
-    Text = "<D13Colour:心的外傷>"
+    Text = "<D13Colour:トラウマ>"
   },
   State_80332_Desc = {
-    Text = "彼女の感情、認識、あらゆるものが巣の意志と永遠に結びついている。最大10点まで累積可能。クレメンタインの狂気解放「生命再構築治療」によってデバフ効果に変換される。"
+    Text = "彼女の感情、認識、そのすべてが集合意識と永遠にリンクしている。最大10点まで累積可能。クレメンタインの狂気解放「生命再構築治療」によってデバフ効果に変換される。"
   },
   State_80335_Desc = {
-    Text = "巣群の侵蝕の下、あなたの弱点が露わになる。このターンに受けるアクティブおよび触手ダメージが [DescArg1]％ 上昇する。"
+    Text = "巣群に侵食され、あなたの弱点が露わになる。このターンに受けるアクティブダメージと触腕ダメージが[DescArg1]%増加する。"
   },
   State_80335_Name = {
-    Text = "<D13Colour:心的外傷>"
+    Text = "<D13Colour:トラウマ>"
   },
   State_80336_Desc = {
-    Text = "巣群の侵蝕の下、あなたの恐怖は隠しきれない。このターンに与えるアクティブおよび触手ダメージが [DescArg1]％ 減少する。"
+    Text = "巣群に侵食され、あなたの恐怖が露わになる。このターンに与えるアクティブダメージと触腕ダメージが[DescArg1]%減少する。"
   },
   State_80336_Name = {
-    Text = "<D13Colour:恐怖の固着>"
+    Text = "<D13Colour:パニック障害>"
   },
   State_80338_Desc = {
-    Text = "巣群の侵蝕の下、あなたの恐怖は隠しきれない。このターンに与えるアクティブおよび触手ダメージが [DescArg1]％ 減少する。"
+    Text = "巣群に侵食され、あなたの恐怖が露わになる。このターンに与えるアクティブダメージと触腕ダメージが[DescArg1]%減少する。"
   },
   State_80338_Name = {
-    Text = "<D13Colour:恐怖の固着>"
+    Text = "<D13Colour:パニック障害>"
   },
   State_80575_Desc = {
-    Text = "アクティブダメージまたは触手ダメージを受けた後、同量の「古の残り火」を除去し、除去した量の300%のライフを失う。その他のダメージを受けた場合、半分を除去する。「古の残り火」の点数は毎ターンリセットされる。"
+    Text = "アクティブダメージまたは触腕ダメージを受けた後、同量の「旧日の燃えかす」を除去し、除去量の300%のライフを失う。その他のダメージを受けた場合は半分を除去する。「旧日の燃えかす」の点数は毎ターンリセットされる。"
   },
   State_80575_Name = {
-    Text = "古の残り火"
+    Text = "旧日の燃えかす"
   },
   State_80644_Name = {
     Text = "状態@超越の光中"
   },
   State_80773_Desc = {
-    Text = "力減少効果を受けた時、力のスタック数が50%しか減少しない。自身のターン中、受けるアクティブおよび触手ダメージ以外のダメージが100％上昇する。"
+    Text = "力が減少する時、力は点数の50%しか減少しない。自身のターン中、受ける非アクティブダメージと触腕ダメージが100%増加する。"
   },
   State_80773_Name = {
     Text = "異次元抗体"
   },
   State_80774_Desc = {
-    Text = "アクティブダメージまたは触腕ダメージを受けた時、同量の「古の残り火」を除去し、除去した量の300%のライフを失う。その他のダメージを受けた場合は、半分を除去する。「古の残り火」の点数は毎ターンリセットされる。「古の残り火」がすべて除去された後、50点の「堅固」を獲得する。"
+    Text = "アクティブダメージまたは触腕ダメージを受けた後、同量の「旧日の燃えかす」を除去し、除去量の300%のライフを失う。その他のダメージを受けた場合は半分を除去する。「旧日の燃えかす」の点数は毎ターンリセットされる。「旧日の燃えかす」がすべて除去された後、50点の「堅固」を獲得する。"
   },
   State_80774_Name = {
-    Text = "古の残り火"
+    Text = "旧日の燃えかす"
   },
   State_80777_Desc = {
-    Text = "戦闘開始時、すべての覚醒体のクリティカル率が10%減少する。死亡後、他の味方が[DescArg1]点の力と[DescArg2]点の「古の残り火」を獲得。"
+    Text = "戦闘開始時、すべての覚醒体のクリティカル率を10%減少させる。死亡後、他の味方は[DescArg1]点の力と[DescArg2]点の「旧日古の燃えかす」を獲得する。"
   },
   State_80777_Name = {
-    Text = "巣の共感・伝承"
+    Text = "虫群の共感・継承"
   },
   State_80778_Desc = {
-    Text = "死亡後、他の味方が 1 スタックの一時的<MadnessIconKeywords:発狂>を獲得する。"
+    Text = "死亡後、他の味方は1点の一時的な<MadnessIconKeywords:発狂>を獲得する。"
   },
   State_80778_Name = {
-    Text = "巣の共感・融合"
+    Text = "虫巣の共感・融合"
   },
   State_80782_Desc = {
     Text = "この戦闘中、すべての覚醒体のクリティカル率が[Layer]%減少。"
@@ -18315,50 +18497,44 @@ local Text_State = readonly({
     Text = "同族の絆"
   },
   State_80784_Desc = {
-    Text = "ライフが50%未満になると、後列に「最初の変異体」を召喚する。戦闘ごとに1回のみ発動する。"
+    Text = "ライフが50%未満になった後、「初期変異者」を1体後ろに召喚する。各戦闘で1回のみ発動する。"
   },
   State_80784_Name = {
-    Text = "巣の共感・分裂"
+    Text = "虫巣の共感・分裂"
   },
   State_80785_Desc = {
-    Text = "力が降低される時、力のスタック数が50％しか降低されない。プレイヤーが狂気解放を放す度に、1スタックの一時的<MadnessIconKeywords:発狂>を獲得する。"
+    Text = "力が減少するとき、力は点数の50%しか減少しない。プレイヤーが狂気解放を発動するたび、1点の一時的な<MadnessIconKeywords:発狂>を獲得する。"
   },
   State_80785_Name = {
-    Text = "巣の共感・異次元"
+    Text = "虫群の共感・異次元"
   },
   State_80788_Desc = {
-    Text = "力が降低される時、力のスタック数が25％しか降低されない。プレイヤーが狂気解放を放す度に、1スタックの一時的<MadnessIconKeywords:発狂>を獲得する。"
+    Text = "力が減少するとき、力は点数の25%しか減少しない。プレイヤーが狂気解放を発動するたび、1点の一時的な<MadnessIconKeywords:発狂>を獲得する。"
   },
   State_80788_Name = {
-    Text = "巣の共感・異次元"
+    Text = "虫群の共感・異次元"
   },
   State_80789_Desc = {
     Text = "受けるアクティブおよび触手ダメージが100％上昇し、1ターン持続する。"
   },
   State_80789_Name = {Text = "潜伏"},
   State_80790_Desc = {
-    Text = "点数が多いほど、変異を遂げた後の姿は完全体へと近づく……"
+    Text = "変身後、宇宙の霊能1点ごとに、それはより完璧になっていく……"
   },
   State_80790_Name = {
-    Text = "宇宙のエーテル"
+    Text = "宇宙の霊能"
   },
   State_80792_Desc = {
-    Text = "プレイヤーが狂気解放を発動するたびに、1 スタックの一時的<MadnessIconKeywords:発狂>を獲得する。"
+    Text = "プレイヤーが狂気解放を発動するたび、1点の一時的な<MadnessIconKeywords:発狂>を獲得する。"
   },
   State_80792_Name = {
-    Text = "巣の共感・異次元"
-  },
-  State_80794_Desc = {
-    Text = "カード使用不可、ターン終了後も手札に残る。"
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:呪縛>"
+    Text = "虫群の共感・異次元"
   },
   State_80807_Desc = {
-    Text = "5ターン目が開始または撃破されそうになった場合、他の敵をすべて排除し、行動予測を「変異の瞬間」に転換する。"
+    Text = "第5ターン開始時または致命的なダメージを受けた時、他のすべての敵を除去し、行動予測は「変身の刻」に変化する。"
   },
   State_80807_Name = {
-    Text = "変異の瞬間"
+    Text = "変身の刻"
   },
   State_80809_Desc = {
     Text = "ターン終了時、手札にある虚無を持つカードは捨てられる。"
@@ -18367,16 +18543,16 @@ local Text_State = readonly({
     Text = "<PVPVoidKeyColour:虚無>"
   },
   State_80810_Desc = {
-    Text = "アクティブダメージまたは触手ダメージを受けた後、同量の「古の残り火」を除去し、除去した量の300%のライフを失う。その他のダメージを受けた場合、半分を除去する。「古の残り火」の点数は毎ターンリセットされる。"
+    Text = "アクティブダメージまたは触腕ダメージを受けた後、同量の「旧日の燃えかす」を除去し、除去量の300%のライフを失う。その他のダメージを受けた場合は半分を除去する。「旧日の燃えかす」の点数は毎ターンリセットされる。"
   },
   State_80810_Name = {
-    Text = "古の残り火"
+    Text = "旧日の燃えかす"
   },
   State_80827_Desc = {
-    Text = "合計15枚のカードを使用するたび、現在の行動予測を「外傷猛撃」に転換する。（残り[Layer]枚)"
+    Text = "カードを累計15枚使用するたび、現在の行動予測を「外傷猛撃」に置き換える（残り[Layer]枚)"
   },
   State_80827_Name = {
-    Text = "怒りの懲罰"
+    Text = "怒りの罰"
   },
   State_81022_WeaponDesc = {
     Text = "1つのダメージを受けたとき、全員の覚醒体に1ポイントの狂気を追加する。"
@@ -18385,52 +18561,52 @@ local Text_State = readonly({
     Text = "このカードの所持者は「虫族」となる。行動力消費-1。使用後に「除外」される。"
   },
   State_81027_Name = {
-    Text = "命の儀式"
+    Text = "生命の儀式"
   },
   State_81054_Desc = {
-    Text = "巣群の侵蝕の下、あなたの恐怖は逃げ場を失う。1スタックごとに今ターン与えるアクティブダメージと触手ダメージが3％減少し、最大15スタックまで蓄積する。"
+    Text = "巣群に侵食され、あなたの恐怖が露わになる。1点につきこのターンに与えるアクティブダメージと触腕ダメージが3%減少する。最大15点まで累積可能。"
   },
   State_81054_Name = {
-    Text = "<D13AFKeyWordQ1:恐怖の固着>"
+    Text = "<D13AFKeyWordQ1:パニック障害>"
   },
   State_81055_Desc = {
-    Text = "巣群の侵蝕の下、あなたの恐怖は逃げ場を失う。1スタックごとに今ターン受けるアクティブダメージと触手ダメージが3％上昇し、最大10スタックまで蓄積する。"
+    Text = "巣群に侵食され、あなたの恐怖が露わになる。1点につきこのターンに受けるアクティブダメージと触腕ダメージが3%増加する。最大10点まで累積可能。"
   },
   State_81055_Name = {
-    Text = "<D13AFKeyWord2:心的外傷>"
+    Text = "<D13AFKeyWord2:トラウマ>"
   },
   State_81056_Desc = {
-    Text = "巣群の侵蝕の下、あなたの恐怖は逃げ場を失う。1スタックごとに今ターン受けるアクティブダメージと触手ダメージが3％上昇し、最大15スタックまで蓄積する。"
+    Text = "巣群に侵食され、あなたの恐怖が露わになる。1点につきこのターンに受けるアクティブダメージと触腕ダメージが3%増加する。最大15点まで累積可能。"
   },
   State_81056_Name = {
-    Text = "<D13AFKeyWordQ2:心的外傷>"
+    Text = "<D13AFKeyWordQ2:トラウマ>"
   },
   State_81057_Desc = {
-    Text = "巣群の侵蝕の下、あなたの恐怖は逃げ場を失う。1スタックごとに今ターン与えるアクティブダメージと触手ダメージが3％減少し、最大10スタックまで蓄積する。"
+    Text = "巣群に侵食され、あなたの恐怖が露わになる。1点につきこのターンに与えるアクティブダメージと触腕ダメージが3%減少する。最大10点まで累積可能。"
   },
   State_81057_Name = {
-    Text = "<D13AFKeyWord1:恐怖の固着>"
+    Text = "<D13AFKeyWord1:パニック障害>"
   },
   State_81058_Desc = {
-    Text = "彼女の感情、認識、あらゆるものが巣の意志と永遠に結びついている。クレメンタインの狂気解放「生命再構築治療」を発動した時、デバフ効果に変換される。最大15点まで累積可能。"
+    Text = "彼女の感情、認識、そのすべてが集合意識と永遠にリンクしている。クレメンタインの狂気解放「生命再構築治療」を発動後、デバフ効果に変換される。最大15点まで累積可能。"
   },
   State_81059_Desc = {
-    Text = "彼女の感情、認識、あらゆるものが巣の意志と永遠に結びついている。クレメンタインの狂気解放「生命再構築治療」を発動した時、デバフ効果に変換される。最大10点まで累積可能。"
+    Text = "彼女の感情、認識、そのすべてが集合意識と永遠にリンクしている。クレメンタインの狂気解放「生命再構築治療」を発動後、デバフ効果に変換される。最大10点まで累積可能。"
   },
   State_81073_Desc = {
-    Text = "致命的ダメージを受けた場合、即座にすべてのライフを回復し、80%の一時的な堅固を獲得し、後列に「最初の変異体」を1体召喚する。2回まで発動可能。"
+    Text = "致命的なダメージを受けた後、即座にすべてのライフを回復し、80%の一時的な堅固を獲得し、「初期変異者」を1体後ろに召喚する。2回発動できる。"
   },
   State_81073_Name = {
-    Text = "巣の共感・分裂"
+    Text = "虫巣の共感・分裂"
   },
   State_81278_Desc = {
-    Text = "毎ターン初めてキーの解放後、すべての覚醒体は10狂気を獲得するが、キーの解放消費が永久に10%増加する。"
+    Text = "毎ターン初めて「キーオーダー」を発動した後、すべての覚醒体が10狂気を獲得するが、キーオーダーの消費が永久に10%増加する。"
   },
   State_81278_Name = {
-    Text = "シルバーキー・サプレッション"
+    Text = "シルバーキー抑制"
   },
   State_81312_Desc = {
-    Text = "致命的ダメージを受けた後、すべてのライフを回復し、50点の一時的な堅固を獲得する。[Layer]回触発可能。"
+    Text = "致命的なダメージを受けた後、すべてのライフを回復し、50点の一時的な堅固を獲得する。あと[Layer]回触発可能。"
   },
   State_81312_Name = {
     Text = "宇宙の輪廻"
@@ -18559,13 +18735,13 @@ local Text_State = readonly({
     Text = "状態@プレイヤー10%の生命損失カウント中間値"
   },
   State_83627_Desc = {
-    Text = "ライフを[Layer]失うと、1点の「出航」を獲得。"
+    Text = "ライフを[DescArg1]失うと、1点の「出航」を獲得。"
   },
   State_83627_Name = {
     Text = "「出航」獲得数"
   },
   State_83807_Name = {
-    Text = "遠き海に沈む"
+    Text = "遠海に沈む"
   },
   State_83808_Desc = {
     Text = "このカードが捨てられた時、「余波」効果を発動する。"
@@ -18588,7 +18764,7 @@ local Text_State = readonly({
   State_84140_Name = {
     Text = "賑やかな海"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "このスキルは追加で[Layer]%の力ボーナスを獲得"
   },
   State_84255_Desc = {
@@ -18673,7 +18849,7 @@ local Text_State = readonly({
     Text = "「不屈の心」"
   },
   State_89447_Desc = {
-    Text = "<PVPWeaponKeywords:運命の札>：手札上限+[StateArg2]。「狂気解放」後、[StateArg1]算力を獲得。"
+    Text = "<PVPWeaponKeywords:運命輪>：手札上限＋[StateArg3]。「狂気爆発」後、手札内の基礎算力消費が[StateArg1]である「スキル」の算力消費が[StateArg2]減少する。"
   },
   State_89447_Name = {
     Text = "耐え難き自由"
@@ -18760,7 +18936,7 @@ local Text_State = readonly({
     Text = "定数表設定用のステータスで、一時的に廃止されました。"
   },
   State_90059_Desc = {
-    Text = "このターンにアクティブダメージまたは触腕ダメージを受けた場合、同量の侵蝕を除去し、除去した量の300%のライフを失う。それ以外のダメージを受けた場合は、ダメージの50%の侵蝕を除去する。"
+    Text = "このターンにアクティブダメージまたは触腕ダメージを受けた場合、同量の侵蝕を除去し、除去した量の[DescArg1]%のライフを失う。それ以外のダメージを受けた場合は、ダメージの50%の侵蝕を除去する。"
   },
   State_90059_Name = {Text = "侵蝕"},
   State_90094_Name = {Text = "黒い羽"},
@@ -18780,30 +18956,30 @@ local Text_State = readonly({
     Text = "装備者の獲得するシールドが <WeaponEffect_Num:[StateArg1]%>増加し、ターン終了時、<WeaponEffect_Num:[Block:DescArg1]>点のシールドを獲得する。"
   },
   State_90294_Desc = {
-    Text = "このターンにアクティブダメージまたは触腕ダメージを受けた場合、同量の侵蝕を除去し、除去した量の300%のライフを失う。それ以外のダメージを受けた場合は、ダメージの50%の侵蝕を除去する。"
+    Text = "このターンにアクティブダメージまたは触腕ダメージを受けた場合、同量の侵蝕を除去し、除去した量の[DescArg1]%のライフを失う。それ以外のダメージを受けた場合は、ダメージの50%の侵蝕を除去する。"
   },
   State_90294_Name = {
     Text = "<Corrosion:侵蝕>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "「啓示」を[Layer]枚手札に追加"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "と[Layer]点点の一時的な警戒"
   },
-  State_90599_Name = {
+  State_90599_Desc = {
     Text = "すべての覚醒体は[Layer]狂気を獲得"
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "[Layer]キーエネルギーを獲得"
   },
-  State_90601_Name = {
+  State_90601_Desc = {
     Text = "(残りの<harmonyKeyWord:「ブレンド」回数　[DescArg1]回>)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "[Layer] 点の一時的な力を獲得"
   },
-  State_90604_Name = {
+  State_90604_Desc = {
     Text = "ライフを[Layer]回復。失ったライフに応じて増加する。"
   },
   State_90696_Desc = {
@@ -18820,7 +18996,7 @@ local Text_State = readonly({
     Text = "蒼白の卵"
   },
   State_91235_Desc = {
-    Text = "ライフを失う際に同量のスタック数を減少させ、伤势が0になると、すべての覚醒体が10の狂気を獲得し、伤势のスタック数をリセットする。"
+    Text = "ライフを失った時に同量のスタック数を減らし、傷勢が 0 になった時、すべての覚醒体は 10 の狂気を獲得し、傷勢のスタック数をリセットする。"
   },
   State_91235_Name = {Text = "負傷"},
   State_91236_Name = {
@@ -19024,7 +19200,7 @@ local Text_State = readonly({
     Text = "グールの吸収：待機"
   },
   State_95937_Desc = {
-    Text = "<PVPWeaponKeywords:運命の札>：「狂気解放」の後、自身の「スキル」を優先してカードを[StateArg1]枚引く。さらにその行動力消費を-[StateArg2]する。"
+    Text = "<PVPWeaponKeywords:命輪>：「狂気解放」後にカードを [StateArg1] 枚引き、自身の「スキル」を優先して引き、その行動力消費を – [StateArg2] する。"
   },
   State_95937_Name = {Text = "珍味"},
   State_95938_Desc = {
@@ -19070,7 +19246,7 @@ local Text_State = readonly({
     Text = "装備者が与える基礎ダメージが<WeaponEffect_Num:[StateArg1]%>増加する。現在の界域が「血肉」の場合、装備者が敵を撃破した時、<WeaponEffect_Num:[DescArg1]>点の猩紅炉を蓄積する。"
   },
   State_95966_Desc = {
-    Text = "次のターン開始時、その覚醒体のカードを[Layer]枚引く。"
+    Text = "次のターン開始時、この覚醒体のカードを [Layer] 枚引く。"
   },
   State_95966_Name = {
     Text = "残忍なる敬意"
@@ -19144,7 +19320,7 @@ local Text_State = readonly({
   State_96416_Name = {
     Text = "クリティカル耐性"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "このターンに使用しなかった場合、次のターンの開始時に「ブレンド」効果を1回発動"
   },
   State_96610_Name = {
@@ -19377,7 +19553,7 @@ local Text_State = readonly({
     Text = "<MonsterExFlameKeywords:爆炎>が10点に達すると、行動予測は高ダメージの「テラフレア」に転換する！"
   },
   State_98147_Desc = {
-    Text = "敵が<BurningKeywords:燃焼>の付与されたカードを使用した時、自身に1点の<MonsterExFlameKeywords:爆炎>を付与し、[DescArg1]点の<PowerIconKeywords:力>が一時的に減少する。"
+    Text = "敵が<BurningKeywords:燃焼>の付与されたカードを使用した時、自身に1点の<MonsterExFlameKeywords:爆炎>を付与し、[DescArg1]点の<ExhaustionIconKeywords:力>が一時的に減少する。"
   },
   State_98147_Name = {
     Text = "不滅の炎"
@@ -19467,13 +19643,13 @@ local Text_State = readonly({
   State_98444_WeaponDesc = {
     Text = "唯一装備：装備者の与える基礎ダメージが<WeaponEffect_Num:[StateArg1]%>増加する。装備者の指令カードを5枚使用した後、装備者のクリティカル率が一時的に<WeaponEffect_Num:[StateArg2]%>獲得する。この効果は1ターンに1回のみ発動する。（現在、[DescArg1]/5枚使済み）"
   },
-  State_98466_Name = {
+  State_98466_Desc = {
     Text = "<HuoyanKeywords1:火焔1>"
   },
-  State_98468_Name = {
+  State_98468_Desc = {
     Text = "<HuoyanKeywords3:火焔3>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:火焔2>"
   },
   State_98474_Desc = {
@@ -19621,7 +19797,7 @@ local Text_State = readonly({
     Text = "毎ターン初めて「キーオーダー」を使用した後、すべての敵に[Arg1]点の毒を付与し、[Arg2]点の反撃を獲得する。"
   },
   State_98596_Desc = {
-    Text = "毎ターン初めて「キーオーダー」を発動した後、消費したキーエネルギーの[Arg1]%を返還する。"
+    Text = "各ターン最初の「キーオーダー」は、消費したキーエネルギーの[Arg1]％が返還される。"
   },
   State_98597_Desc = {
     Text = "シルバーキー覚醒後、ライフを[Arg1]回復し、[Arg2]キーエネルギーを獲得。"
@@ -19669,7 +19845,7 @@ local Text_State = readonly({
     Text = "「狂気解放」を5回発動するたびに、次に使用する[Arg1]枚の非派生指令カードは追加で1回効果を発動する。"
   },
   State_98615_Desc = {
-    Text = "毎ターン初めて「キーオーダー」を発動した後、消費したキーエネルギーの[Arg1]%を返還する。"
+    Text = "各ターン最初の「キーオーダー」は、消費したキーエネルギーの[Arg1]％が返還される。"
   },
   State_98616_Desc = {
     Text = "すべての覚醒体のライフ回復とシールドの基礎効果が[Arg1]%増加する。"
@@ -19709,6 +19885,12 @@ local Text_State = readonly({
   },
   State_98632_Desc = {
     Text = "戦闘開始時、[Arg1]%のダメージ強化を獲得する。毎ターン初めて反撃を獲得した後、1/2の行動力を獲得する。"
+  },
+  State_98685_Desc = {
+    Text = "捨て札フェイズ時、捨て札に行かず、手札に残る。"
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:保持>"
   },
   State_98686_Desc = {
     Text = "次に使用する[Layer]枚の非派生指令カードは追加で1回効果を発動する。"
@@ -19817,7 +19999,7 @@ local Text_State = readonly({
     Text = "毎ターン2回目のキーオーダーを発動した後、<WeaponEffect_Num:[StateArg1]%>の確率で装備者の指令カードを1枚引く。毎ターン3枚目の装備者の指令カードを発射した後、<WeaponEffect_Num:[StateArg2]>ポイントのキーエネルギーを獲得する。"
   },
   State_99294_Desc = {
-    Text = "すべての覚醒体が獲得する狂気が[StateArg1]%増加し、ターン終了時の行動力と指令カードは次のターンに持ち越すことができる。「華やかな章」で獲得する狂気が増加。"
+    Text = "すべての覚醒体が獲得する狂気が[DescArg1]%増加し、ターン終了時の行動力と指令カードは次のターンに持ち越すことができる。「華やかな章」で獲得する狂気が増加。"
   },
   State_99295_Desc = {
     Text = "すべての覚醒体が獲得する狂気が[StateArg1]%増加し、ターン終了時の行動力と指令カードは次のターンに持ち越すことができる。「華やかな章」で獲得する狂気が増加。"

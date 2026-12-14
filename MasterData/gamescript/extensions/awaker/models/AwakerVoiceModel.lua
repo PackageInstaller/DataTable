@@ -32,6 +32,11 @@ function AwakerVoiceModel:GetPvpVoiceState(pvpVoiceTid)
       return CommonDefine.AwakerStoryVoiceState.Hide
     end
   end
+  local belongAwakerTid = PvpOpeningVoiceCfgUtils.GetVoiceBelongAwaker(pvpVoiceTid)
+  local collectTid = PvpCollectCfgUtils.GetCollectTidByAwakerTid(belongAwakerTid)
+  if collectTid and not PvpCollectCfgUtils.IsCollectDisplayedByCfgTime(collectTid) then
+    return CommonDefine.AwakerStoryVoiceState.Lock
+  end
   return self._pvpVoiceStateDict[pvpVoiceTid] or CommonDefine.AwakerStoryVoiceState.Lock
 end
 

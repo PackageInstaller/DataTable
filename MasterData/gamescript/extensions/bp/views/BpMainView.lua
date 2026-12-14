@@ -174,13 +174,11 @@ function BpMainView:_InitData()
 end
 
 function BpMainView:BpRewardRedFunc()
-  do return end
-  return RedPointDataUtils.IsShowBpRewardRedDot
+  return RedPointDataUtils.IsShowBpRewardRedDot()
 end
 
 function BpMainView:BpTaskRedFunc()
-  do return RedPointDataUtils.IsShowTaskReceiveRedDot end
-  return RedPointDataUtils.IsShowTaskReceiveRedDot, BpTaskModel.Instance.taskTabList
+  return RedPointDataUtils.IsShowTaskReceiveRedDot(BpTaskModel.Instance.taskTabList)
 end
 
 function BpMainView:OnRoleClick()

@@ -42,14 +42,12 @@ function M.set_report_by_bufsize_fn(report_by_bufsize_fn)
 end
 
 function M.retrieve_data(dtype)
-  do return store.retrieve_data end
-  return store.retrieve_data, dtype
+  return store.retrieve_data(dtype)
 end
 
 function M.submit_stats(stats)
   assert(type(stats) == "table", "params#1 stats should be a table")
-  do return store.submit_stats end
-  return store.submit_stats, stats, "params#1 stats should be a table"
+  return store.submit_stats(stats)
 end
 
 function M.submit_event(event)
@@ -60,14 +58,12 @@ function M.submit_event(event)
   if CollectFilter.is_in_event_blacklist(event.event_name) then
     return
   end
-  do return store.submit_event end
-  return store.submit_event, event, "params#1 event should be a table"
+  return store.submit_event(event)
 end
 
 function M.submit_log(log)
   assert(type(log) == "table", "params#1 log should be a table")
-  do return store.submit_log end
-  return store.submit_log, log, "params#1 log should be a table"
+  return store.submit_log(log)
 end
 
 function M.submit_trace(span)
@@ -75,8 +71,7 @@ function M.submit_trace(span)
   if not has_initialized then
     return
   end
-  do return store.submit_trace end
-  return store.submit_trace, span, "params#1 span should be a table"
+  return store.submit_trace(span)
 end
 
 function M.get_store_type()

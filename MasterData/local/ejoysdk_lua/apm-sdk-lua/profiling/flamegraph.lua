@@ -200,9 +200,7 @@ end
 
 local function exec_deferred_task(task)
   local function exec_task_func()
-    do return exec_task_immediately end
-    
-    return exec_task_immediately, task
+    return exec_task_immediately(task)
   end
   
   local interval = task.actionTimestamp - Time.now_utc()
@@ -214,11 +212,9 @@ local function exec_task(task)
   E.LOG.debug(LOGGER, "ready to exec task")
   E.LOG.debug(LOGGER, task)
   if task.actionMode == M.TaskActionModeEnum.IMMEDIATE then
-    do return exec_task_immediately end
-    return exec_task_immediately, task, task
+    return exec_task_immediately(task)
   end
-  do return exec_deferred_task end
-  return exec_deferred_task, task, task
+  return exec_deferred_task(task)
 end
 
 local executed_tasks = {}

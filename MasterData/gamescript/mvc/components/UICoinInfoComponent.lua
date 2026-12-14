@@ -3,13 +3,14 @@ local UICoinInfoComponent, Super = NewViewComponent("CoinInfoComponent")
 local challengeSkipConsumeList = DT.GetOriginalConstant("DailyChallengeSkipConsume")
 local challengeSkipConsumeItem = challengeSkipConsumeList[1]
 
-function UICoinInfoComponent:ctor(uiNode, view, itemTid, clickCallBack, showTipCallBack, ingCheckReddot)
+function UICoinInfoComponent:ctor(uiNode, view, itemTid, clickCallBack, showTipCallBack, ingCheckReddot, formatMode)
   Super.ctor(self, uiNode, view)
   self.ui = UI_Common_Item_CoinResource(uiNode)
   self.itemTid = itemTid
   self.clickCallBack = clickCallBack
   self.showTipCallBack = showTipCallBack
   self.ingCheckReddot = ingCheckReddot
+  self.formatMode = formatMode
 end
 
 function UICoinInfoComponent:RegisterNotifications()
@@ -58,7 +59,7 @@ function UICoinInfoComponent:_RefreshCoinInfo()
     end
   end
   self:SetImage(self.ui.Image_Icon, smallIcon)
-  self:SetText(self.ui.Text_Count, showVal)
+  self:SetText(self.ui.Text_Count, self:_FormatShowVal(showVal))
   if self.ui and self.ui.Btn_Add and not IsNil(self.ui.Btn_Add) then
     self.ui.Btn_Add:SetActive(self.clickCallBack ~= nil)
   end
@@ -75,6 +76,17 @@ function UICoinInfoComponent:_RefreshCoinInfo()
     end
     self:SetText(self.ui.Text_Time_Counter, "")
   end
+end
+
+function UICoinInfoComponent:_FormatShowVal(showVal)
+  if type(showVal) ~= "number" then
+    return showVal
+  end
+  local useTrade = self.formatMode == "trade" or type(self.formatMode) == "function" and self.formatMode(self.itemTid)
+  if useTrade then
+    return UICurrencyUtils.FormatTradeNum(showVal)
+  end
+  return UICurrencyUtils.FormatTopBarCurrencyNum(self.itemTid, showVal)
 end
 
 function UICoinInfoComponent:_GetCountDownDesc(countDown)
@@ -126,7 +138,9 @@ function UICoinInfoComponent:_OnBagItemDataChanged(uid, tid)
   if IsNil(self.gameObject) then
     return
   end
-  if self.itemTid == tid or ItemDataUtils.IsPayMoneyType(self.itemTid) and ItemDataUtils.IsPayMoneyType(tid) then
+  local isPayMoneyCoin = ItemDataUtils.IsPayMoneyType(self.itemTid)
+  local isPayMoneyFamilyChanged = ItemDataUtils.IsPayMoneyType(tid) or tid == CommonDefine.CurrencyType.FreePayMoney
+  if self.itemTid == tid or isPayMoneyCoin and isPayMoneyFamilyChanged then
     self:_RefreshCoinInfo()
     self:_RefreshReddot()
   end

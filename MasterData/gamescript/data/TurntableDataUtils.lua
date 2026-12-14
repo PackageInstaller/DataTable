@@ -62,12 +62,6 @@ function TurntableDataUtils.GetCurTurntableTid()
   return turntableTid
 end
 
-function TurntableDataUtils.GetCurTurntableCfg()
-  local turntableTid = TurntableDataUtils.GetCurTurntableTid()
-  do return TurntableDataUtils.GetTurntableCfg end
-  return TurntableDataUtils.GetTurntableCfg, turntableTid
-end
-
 function TurntableDataUtils.ShowSkinTicketBuyPanel()
   local curActivityTurntableTid = TurntableDataUtils.GetCurTurntableTid()
   local turntableData = TurntableDataUtils.GetTurntableData(curActivityTurntableTid)
@@ -79,12 +73,12 @@ function TurntableDataUtils.ShowSkinTicketBuyPanel()
   local buyTid = turntableCfg.Cost[1]
   local TurntableCostItemExchange = turntableCfg.CostChange
   local costId, costNum = table.unpack(TurntableCostItemExchange)
-  local maxBuyCount = TurntableDataUtils.GetMaxSkinTicketBuyCount(curActivityTurntableTid)
+  local stockCount = TurntableDataUtils.GetMaxSkinTicketBuyCount(curActivityTurntableTid)
   local buyData = {
     buyTid = buyTid,
     costTid = costId,
     costNum = costNum,
-    maxBuyCount = maxBuyCount,
+    stockCount = stockCount,
     buyFunc = function(buyCount)
       if buyCount <= 0 then
         Alert.ShowStr(LT.Text("StoreSoldOut"))
@@ -217,8 +211,12 @@ function TurntableDataUtils.GetInitRateList(turntableTid)
   return rateList
 end
 
-function TurntableDataUtils.GetDropMap()
-  local turntableCfg = TurntableDataUtils.GetCurTurntableCfg()
+function TurntableDataUtils.GetDropMap(turntableTid)
+  local turntableCfg = TurntableDataUtils.GetTurntableCfg(turntableTid)
+  if not turntableCfg then
+    Logger.Error("GetDropMap 转盘配置不存在, turntableTid =", tostring(turntableTid))
+    return {}
+  end
   local dropId = turntableCfg.DropIds[1]
   local dropCfg = DT.Drop[dropId]
   local dropMap = {}
@@ -277,11 +275,6 @@ function TurntableDataUtils.IsGot(turntableTid, dropItemId)
   if not turntableData or not dropItemCfg then
     return false
   end
-  local itemTid = dropItemCfg.DropItem
-  local itemCfg = ItemDataUtils.GetItemConfig(itemTid)
-  if itemCfg and itemCfg.Type == cd.ItemType.SkinItem and AwakerSkinUtils.IsOwnSkin(itemTid) then
-    return true
-  end
   if dropItemCfg.StartDropAfter and (turntableData.turnNum or 0) < dropItemCfg.StartDropAfter then
     return false
   end
@@ -302,8 +295,7 @@ function TurntableDataUtils.GetDropNum(turntableTid, dropItemId)
   end
   local item = TurntableDataUtils.GetItem(turntableTid, dropItemId)
   if not item then
-    do return TurntableDataUtils.GetCfgMaxDropNum, turntableTid end
-    return TurntableDataUtils.GetCfgMaxDropNum, turntableTid, dropItemId
+    return TurntableDataUtils.GetCfgMaxDropNum(turntableTid, dropItemId)
   end
   return item.dropNum or 0
 end

@@ -24,10 +24,12 @@ function BERoleDie:DoEffect()
     return true
   end
   local isIntro = self.battleEngine:GetData("isIntro")
-  local cost = self.battleEngine:GetData("respawnCost")
   if self.battleEngine:IsPVE() and role.camp == bc.BattleCamp.Camp1 then
-    if cost < role.data.lives then
-      self.battleEngine.recordMgr:OnConfirm(self.uid, bc.ConfirmType.Respawn, role.data.lives)
+    if role:CanPVERespawn() then
+      self.battleEngine.recordMgr:OnConfirm(self.uid, bc.ConfirmType.Respawn, {
+        lives = role.data.lives,
+        isFristFree = role:CanUseFirstFreeRespawn()
+      })
       local data = {
         effectUid = self.uid,
         isReliveChoose = true
@@ -40,7 +42,9 @@ function BERoleDie:DoEffect()
       self.battleEngine.isNeedCheckEnd = true
       return true
     else
-      self.battleEngine.recordMgr:OnConfirm(self.uid, bc.ConfirmType.Respawn, role.data.lives)
+      self.battleEngine.recordMgr:OnConfirm(self.uid, bc.ConfirmType.Respawn, {
+        lives = role.data.lives
+      })
       local data = {
         effectUid = self.uid,
         isReliveChoose = true
@@ -61,7 +65,7 @@ function BERoleDie:OnConfirm(msgData)
   if not role then
     return false
   end
-  if msgData.confirm == true and role.data.lives > self.battleEngine:GetData("respawnCost") then
+  if msgData.confirm == true and role:CanPVERespawn() then
     local effectMgr = self.battleEngine.effectMgr
     effectMgr:Resume()
     role:Respawn()
@@ -73,8 +77,7 @@ function BERoleDie:OnConfirm(msgData)
   else
     self:DoRoleDie()
   end
-  do return self.AfterEffect end
-  return self.AfterEffect, self, self.battleEngine.CreateEventEffect, self.battleEngine, BattleLogicEvent.ConfirmRespawn, {}
+  return self:AfterEffect()
 end
 
 function BERoleDie:DoRoleDie()

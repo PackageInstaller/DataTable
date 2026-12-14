@@ -140,13 +140,11 @@ function InvitationCodeModel:GetInviteeCount()
 end
 
 function InvitationCodeModel:GetMaxInviteeCount()
-  do return DT.GetConstant, "FriendInvitationMaxNum" end
-  return DT.GetConstant, "FriendInvitationMaxNum", 0
+  return DT.GetConstant("FriendInvitationMaxNum", 0)
 end
 
 function InvitationCodeModel:GetRewardTaskList()
-  do return DT.GetOriginalConstant, "InviterTaskList" end
-  return DT.GetOriginalConstant, "InviterTaskList", {}
+  return DT.GetOriginalConstant("InviterTaskList", {})
 end
 
 function InvitationCodeModel:GetMyInvitorName()

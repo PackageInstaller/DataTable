@@ -51,7 +51,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "과찬입니다. 하지만 제 가게는 공정한 거래가 원칙입니다. 구경만 하는 손님이 늘면, 저도 골치가 아파질 거예요."
   },
   PVPOpeningVoice_100016_AwakerVoiceContent = {
-    Text = "두려움을 모르는 노예라고? 좋네, 조교하는 재미가 있겠어."
+    Text = "두려움을 모르는 노예인가? 좋아, 조교하는 재미가 있겠군."
   },
   PVPOpeningVoice_100017_AwakerVoiceContent = {
     Text = "신도들에게 모든 욕망을 버리라고 하는 신이라니, 재미없는 신앙이네."
@@ -87,7 +87,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "단서는 디테일 속에 숨겨져 있어."
   },
   PVPOpeningVoice_100028_AwakerVoiceContent = {
-    Text = "전략 실타래패, 다음에는 계획을 더 조정해야겠어..."
+    Text = "전략 실패, 다음에는 계획을 더 조정해야겠어..."
   },
   PVPOpeningVoice_100029_AwakerVoiceContent = {
     Text = "열심히 훈련한다면, 언젠가 골리아 님처럼 강해질 수 있을까요?"
@@ -138,7 +138,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "모든 손님을 만족시키는 것이야말로 살롱 주인의 자질이죠."
   },
   PVPOpeningVoice_100045_AwakerVoiceContent = {
-    Text = "큰 상처를 겪으신 것 같네요. 괜찮다면 좀 더 얘기해주실타래 수 있나요?"
+    Text = "큰 상처를 겪으신 것 같네요. 괜찮다면 좀 더 얘기해주실 수 있나요?"
   },
   PVPOpeningVoice_100046_AwakerVoiceContent = {
     Text = "나에게 피만 계속 준다면, 널 위해 계속해서 싸울 수 있어."
@@ -168,10 +168,10 @@ local Text_PVPOpeningVoice = readonly({
     Text = "제 붉은 치맛자락에 입을 맞추세요!"
   },
   PVPOpeningVoice_100055_AwakerVoiceContent = {
-    Text = "자동 의족을 연구해볼 테니, 오늘 밤에 제 광원 장치를 지켜주실타래 수 있나요?"
+    Text = "자동 의족을 연구해볼 테니, 오늘 밤에 제 광원 장치를 지켜주실 수 있나요?"
   },
   PVPOpeningVoice_100056_AwakerVoiceContent = {
-    Text = "젠킨, 보아하니 깨어남체 전투 기술 수업 숙제를 안 했구나?"
+    Text = "젠킨, 보아하니 각성체 전투 기술 수업 숙제를 안 했구나?"
   },
   PVPOpeningVoice_100057_AwakerVoiceContent = {
     Text = "엘바, 언제든 출전 가능합니다."
@@ -183,7 +183,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "사냥 시작, 마음껏 불태워보자고."
   },
   PVPOpeningVoice_100060_AwakerVoiceContent = {
-    Text = "죄송합니다, 손님. 실타래수한 부분은 변상해 드리도록 하죠."
+    Text = "죄송합니다, 손님. 실수한 부분은 변상해 드리도록 하죠."
   },
   PVPOpeningVoice_100061_AwakerVoiceContent = {
     Text = "장미가... 시들었어..."
@@ -216,7 +216,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "괘씸한 것들, 너희 모두 내 자식들의 먹이로 던져주겠어..."
   },
   PVPOpeningVoice_100071_AwakerVoiceContent = {
-    Text = "기대한 실타래험 결과와 다르다니?"
+    Text = "기대한 실험 결과와 다르다니?"
   },
   PVPOpeningVoice_100072_AwakerVoiceContent = {
     Text = "당연히 안 되지, 꼬맹아. 안타깝게도 힘은 때로 타고나는 거야."
@@ -252,7 +252,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "힘을 마음껏 발휘해, 언니! 모두에게 언니의 아름다운 색채를 보여줘!"
   },
   PVPOpeningVoice_100083_AwakerVoiceContent = {
-    Text = "하! 이 몸의 실타래력을 맛보라고!"
+    Text = "하! 이 몸의 실력을 맛보라고!"
   },
   PVPOpeningVoice_100084_AwakerVoiceContent = {
     Text = "아... 아이기스, 힘낼게요!"
@@ -309,13 +309,13 @@ local Text_PVPOpeningVoice = readonly({
     Text = "맨날 그런 끈적한 디저트만 먹어서 근육이 생기겠냐? 고기나 더 먹어!"
   },
   PVPOpeningVoice_100102_AwakerVoiceContent = {
-    Text = "근심할 필요 없습니다. 인자하신 아버지께서 결국 모든 고난을 거두어 주실타래 것입니다."
+    Text = "근심할 필요 없습니다. 인자하신 아버지께서 결국 모든 고난을 거두어 주실 것입니다."
   },
   PVPOpeningVoice_100103_AwakerVoiceContent = {
     Text = "글쎄, 나는 입이 가벼운 사람을 별로 좋아하지 않아서."
   },
   PVPOpeningVoice_100104_AwakerVoiceContent = {
-    Text = "또 실타래수로 에너지를 흡수해버렸어... 조금 더 멀리 떨어질게!"
+    Text = "또 실수로 에너지를 흡수해버렸어... 조금 더 멀리 떨어질게!"
   },
   PVPOpeningVoice_100105_AwakerVoiceContent = {
     Text = "으... 생각해야 해, 의젓한 기사라면 어떻게 할까..."
@@ -351,7 +351,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "아아, 유우하시 님! 이번에는 제 치아를 원하시나요? 아니면 제 손가락, 귀... 뭐든 좋아요!"
   },
   PVPOpeningVoice_100116_AwakerVoiceContent = {
-    Text = "제가 새로 지은 시를 들어보실타래래요?"
+    Text = "제가 새로 지은 시를 들어보실래요?"
   },
   PVPOpeningVoice_100117_AwakerVoiceContent = {
     Text = "그래서... 소원은 말하지 않을 거야?"
@@ -423,10 +423,10 @@ local Text_PVPOpeningVoice = readonly({
     Text = "잿더미가... 되는구나..."
   },
   PVPOpeningVoice_100140_AwakerVoiceContent = {
-    Text = "노틸러스호, 전속력으로 돌진!"
+    Text = "환영호, 전속력으로 돌진!"
   },
   PVPOpeningVoice_100141_AwakerVoiceContent = {
-    Text = "한 번의 실타래수는 벌로 끝나지만, 두 번이면 멍청한 거야. 난 멍청한 하인은 정말 싫어."
+    Text = "한 번의 실수는 벌로 끝나지만, 두 번이면 멍청한 거야. 난 멍청한 하인은 정말 싫어."
   },
   PVPOpeningVoice_100142_AwakerVoiceContent = {
     Text = "내가 왔다. 폐허를 마주할 준비나 하라고."
@@ -435,7 +435,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "너, 왜 자발적으로 노예가 돼서 남에게 휘둘려다니는 거냐?"
   },
   PVPOpeningVoice_100144_AwakerVoiceContent = {
-    Text = "시시한 실타래패작은 존재할 가치도 없어."
+    Text = "시시한 실패작은 존재할 가치도 없어."
   },
   PVPOpeningVoice_100145_AwakerVoiceContent = {
     Text = "오지에는 젠킨보다 어린데도, 침착하고 믿음직스럽구나."
@@ -459,7 +459,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "네 얼굴이 싫어. 그 부드러운 모습은 과거 내 양어머니만큼이나 위선적이야."
   },
   PVPOpeningVoice_100152_AwakerVoiceContent = {
-    Text = "저는 욕망이 없는 것이 아닙니다. 저는 세상의 모든 고통을 지우기를 원하며, 모든 생명이 성배에 담긴 축복의 단비를 나눠 마실타래 수 있길 원합니다."
+    Text = "저는 욕망이 없는 것이 아닙니다. 저는 세상의 모든 고통을 지우기를 원하며, 모든 생명이 성배에 담긴 축복의 단비를 나눠 마실 수 있길 원합니다."
   },
   PVPOpeningVoice_100153_AwakerVoiceContent = {
     Text = "번개를 마주한 선장이라— 감동적인 주제네."
@@ -592,7 +592,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "돌 교수님이 이렇게 되다니... 운명은 정말 알 수 없네."
   },
   PVPOpeningVoice_100197_AwakerVoiceContent = {
-    Text = "전쟁에서 실타래패는 흔한 일이지..."
+    Text = "전쟁에서 실패는 흔한 일이지..."
   },
   PVPOpeningVoice_100198_AwakerVoiceContent = {
     Text = "이런! 예감이 좋지 않네!"
@@ -610,7 +610,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "연회를 계속해 주세요. 아니면 혹시 제 대접이 소홀한 부분이 있었나요?"
   },
   PVPOpeningVoice_100203_AwakerVoiceContent = {
-    Text = "물론이죠! 님피아 양도 시를 좋아하실타래 줄은 몰랐어요. 제가 고전 시집을 많이 가지고 있는데, 괜찮으시다면 같이 읽어요."
+    Text = "물론이죠! 님피아 양도 시를 좋아하실 줄은 몰랐어요. 제가 고전 시집을 많이 가지고 있는데, 괜찮으시다면 같이 읽어요."
   },
   PVPOpeningVoice_100204_AwakerVoiceContent = {
     Text = "내 검으로 어디를 베어야 가슴에 타오르는 불길을 잠시 억누를 수 있을까..."
@@ -679,7 +679,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "깃털들이... 떨어지는구나..."
   },
   PVPOpeningVoice_116788_AwakerVoiceContent = {
-    Text = "망설임은 실타래패의 전조가 될 수도 있다."
+    Text = "망설임은 실패의 전조가 될 수도 있다."
   },
   PVPOpeningVoice_116789_AwakerVoiceContent = {
     Text = "나와 돌풍 모두 준비가 되었다."
@@ -751,7 +751,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "약하고 순진해빠졌어... 과거의 내 모습이 이토록 어리석다니, 정말 우습구나."
   },
   PVPOpeningVoice_120264_AwakerVoiceContent = {
-    Text = "그분은 대체 언제 태어나실타래까...?"
+    Text = "그분은 대체 언제 태어나실까...?"
   },
   PVPOpeningVoice_120265_AwakerVoiceContent = {
     Text = "대체 얼마나 급한 일이기에 감히 신모의 휴식을 방해하는가?"
@@ -766,7 +766,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "아무리 대련이라지만, 가능하면 너와는 싸우고 싶지 않아."
   },
   PVPOpeningVoice_120269_AwakerVoiceContent = {
-    Text = "어리석은 꼬마, 절대적인 힘은 언제나 자신의 손으로 확실타래하게 쥐고 있어야 한다고."
+    Text = "어리석은 꼬마, 절대적인 힘은 언제나 자신의 손으로 확실하게 쥐고 있어야 한다고."
   },
   PVPOpeningVoice_120270_AwakerVoiceContent = {
     Text = "아아아악!! 왜 다들 내 창작활동을 방해하는 거야?!"
@@ -787,7 +787,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "죄악을 직면하는 것... 내가 응당 받아야 할 벌이다..."
   },
   PVPOpeningVoice_120276_AwakerVoiceContent = {
-    Text = "바라던 바야, 픽맨. 네 작품이라면 날 실타래망시키지 않을 거라 믿어."
+    Text = "바라던 바야, 픽맨. 네 작품이라면 날 실망시키지 않을 거라 믿어."
   },
   PVPOpeningVoice_120277_AwakerVoiceContent = {
     Text = "내 모델이 되어줘!"
@@ -949,10 +949,10 @@ local Text_PVPOpeningVoice = readonly({
     Text = "스스로 운명의 고난을 받아들이다니……너는 아무도 가지 않는 길을 택했구나."
   },
   PVPOpeningVoice_135218_AwakerVoiceContent = {
-    Text = "실타래이 엮여 그물이 되고……"
+    Text = "실타래가 엮여 그물이 되고……"
   },
   PVPOpeningVoice_135219_AwakerVoiceContent = {
-    Text = "끊어버려라, 끊어버려라, 연약한 실타래올이여!"
+    Text = "끊어버려라, 끊어버려라, 손상된 실이여!"
   },
   PVPOpeningVoice_135220_AwakerVoiceContent = {
     Text = "운명을 조종하는 신이여, 나는 이미 너의 죄업을 꿰뚫어 보았다!"
@@ -1015,28 +1015,28 @@ local Text_PVPOpeningVoice = readonly({
     Text = "뭘 중얼중얼거리는 거야, 이거나 받아라, 샤이닝☆토네이도!!!"
   },
   PVPOpeningVoice_143454_AwakerVoiceContent = {
-    Text = "이런 일이 일어나선 안 됐는데."
+    Text = "이런 일이 일어나서는 안 됐는데."
   },
   PVPOpeningVoice_143455_AwakerVoiceContent = {
-    Text = "……고문의 용도에 대해 우리는 서로 다른 이해를 가지고 있는 것 같네요."
+    Text = "……고문의 용도에 대해 우린 서로 다른 생각을 지니고 있는 것 같군."
   },
   PVPOpeningVoice_143456_AwakerVoiceContent = {
-    Text = "물론이죠, 게다가— 컬트 추종자들에게는 창의적인 심문 방식을 기꺼이 제공해드리겠어요."
+    Text = "물론이지, 게다가—— 그 추종자들에게는 내가 창의적인 고문 방식을 내어주도록 하지."
   },
   PVPOpeningVoice_143457_AwakerVoiceContent = {
-    Text = "안심하세요, 반드시 사는 게 죽는 것보다 못하다는 게 무엇인지 느끼게 해드릴 테니까."
+    Text = "안심해. 반드시 사는 것이 죽는 것보다 나은 것은 아니라는 게 무엇인지 뼈저리게 느끼도록 해줄 테니까."
   },
   PVPOpeningVoice_143458_AwakerVoiceContent = {
     Text = "음~ 이 몸을 잡을 기회를 드릴까요, 히히."
   },
   PVPOpeningVoice_143459_AwakerVoiceContent = {
-    Text = "서둘러요, 성대한 경축 연회를 준비해뒀으니까."
+    Text = "서두르자, 성대한 축하연을 준비해 뒀으니 말이지."
   },
   PVPOpeningVoice_143460_AwakerVoiceContent = {
-    Text = "심연에 굴복해!"
+    Text = "심연에 굴복하거라!"
   },
   PVPOpeningVoice_143461_AwakerVoiceContent = {
-    Text = "어, 바다가 때로는 이런, 지나치게 순진한 아이를 낳기도 하죠."
+    Text = "음, 바다가 때로는 이런 지나치게 순진한 생명체를 낳기도 하는 법이지."
   },
   PVPOpeningVoice_143462_AwakerVoiceContent = {
     Text = "친근해! 익숙해! 모스랑 놀아줘!"
@@ -1045,22 +1045,22 @@ local Text_PVPOpeningVoice = readonly({
     Text = "새로운 재주라도 있으면, 저한테도 좀 가르쳐줘요~"
   },
   PVPOpeningVoice_143464_AwakerVoiceContent = {
-    Text = "강한 먹잇감이어야, 사냥할 가치가 있지."
+    Text = "강한 먹잇감이어야, 사냥할 맛이 나지."
   },
   PVPOpeningVoice_143465_AwakerVoiceContent = {
-    Text = "그래, 바로 그거야, 그들의 발버둥을 감상하는 거야……"
+    Text = "그래, 바로 그거다. 그들이 발버둥 치는 걸 음미하는 거다……"
   },
   PVPOpeningVoice_143466_AwakerVoiceContent = {
     Text = "오호, 우리 추적 사냥 목표가 같다고 들었는데."
   },
   PVPOpeningVoice_143467_AwakerVoiceContent = {
-    Text = "심연은……파멸시킬 수 없어."
+    Text = "심연은…… 파멸시킬 수 없을 거다."
   },
   PVPOpeningVoice_146415_AwakerVoiceContent = {
     Text = "나는 알고 싶다, 무한한 차원을 넘나들 수 있는 한 명의 상대방이, 과연 어떠한 힘을 지니고 있는지를."
   },
   PVPOpeningVoice_146416_AwakerVoiceContent = {
-    Text = "경천(鯨天), 이곳~에서 추락하라!"
+    Text = "별하늘 고래, 이곳에서 낙하하다!"
   },
   PVPOpeningVoice_146417_AwakerVoiceContent = {
     Text = "평화, 선량함, 수호……이런 나약한 말들은, 구역질이 난다."
@@ -1108,7 +1108,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "요정 강림☆어서 무릎 꿇어~"
   },
   PVPOpeningVoice_150090_AwakerVoiceContent = {
-    Text = "안타깝지만, 에포양스는 당분간 신앙이 필요하지도, 부족하지도 않다고 생각해."
+    Text = "안타깝지만, 당분간 에뷔노스는 신앙이 필요하지도, 또 부족하다고 생각되지 않아."
   },
   PVPOpeningVoice_150091_AwakerVoiceContent = {
     Text = "미안하지만……동료를 수호하는 것을 포기하는 일만큼은, 절대 안 돼."
@@ -1145,6 +1145,72 @@ local Text_PVPOpeningVoice = readonly({
   },
   PVPOpeningVoice_150102_AwakerVoiceContent = {
     Text = "한 입에 먹기 좋은 작은 과자는 누구일까……?"
+  },
+  PVPOpeningVoice_152590_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152591_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152592_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152593_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152594_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152595_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152596_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152597_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152598_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152599_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152600_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152601_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152602_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152603_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152604_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152605_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152606_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152607_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_152608_AwakerVoiceContent = {
+    Text = "신왕 툴루를 위한 임시 텍스트"
+  },
+  PVPOpeningVoice_152609_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_154173_AwakerVoiceContent = {
+    Text = "임시 텍스트"
+  },
+  PVPOpeningVoice_154174_AwakerVoiceContent = {
+    Text = "임시 텍스트"
   },
   PVPOpeningVoice_99739_AwakerVoiceContent = {
     Text = "숨어있다가 나뭇가지를 밟은 것 같아..."
@@ -1183,7 +1249,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "으으, 도망가고 싶어, 못 참겠어... …"
   },
   PVPOpeningVoice_99751_AwakerVoiceContent = {
-    Text = "아, 물론이죠. 혹시 저와 함께 여정을 떠나지 않으실타래래요? 예술가 아가씨."
+    Text = "아, 물론이죠. 혹시 저와 함께 여정을 떠나지 않으실래요? 예술가 아가씨."
   },
   PVPOpeningVoice_99752_AwakerVoiceContent = {
     Text = "내 함대는 영원히 침몰하지 않을 것이다!"
@@ -1204,7 +1270,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "망자들에게 안식처와 의미를 주신다고 들었습니다. 그 또한 생명에 대한 구원의 한 형태이지요."
   },
   PVPOpeningVoice_99758_AwakerVoiceContent = {
-    Text = "잠시 실타래패했을 뿐이야..."
+    Text = "잠시 실패했을 뿐이야..."
   },
   PVPOpeningVoice_99759_AwakerVoiceContent = {
     Text = "쯧, 놓쳤잖아..."
@@ -1213,7 +1279,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "용서는 바라지도 않아. 지금은 그저 조금이라도 속죄하고 싶을 뿐이야..."
   },
   PVPOpeningVoice_99761_AwakerVoiceContent = {
-    Text = "아, 사실타래 이런 삶도 가끔은 좀 지루할 때가 있어..."
+    Text = "아, 사실 이런 삶도 가끔은 좀 지루할 때가 있어..."
   },
   PVPOpeningVoice_99762_AwakerVoiceContent = {
     Text = "아름다움에 이 한 몸 바쳐..."
@@ -1237,7 +1303,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "화염 아래 녹아내리는 세상의 울부짖음을 들어라!"
   },
   PVPOpeningVoice_99769_AwakerVoiceContent = {
-    Text = "기체 기능 훼손. 미사그 자원관리실타래에 수리 신청을 제출해주시기 바랍니다."
+    Text = "기체 기능 훼손. 미사그 자원관리실에 수리 신청을 제출해주시기 바랍니다."
   },
   PVPOpeningVoice_99770_AwakerVoiceContent = {
     Text = "릴리... 일어날 수 없어요..."
@@ -1258,7 +1324,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "시스템 오류, 재부팅을 시도해 주세요."
   },
   PVPOpeningVoice_99776_AwakerVoiceContent = {
-    Text = "실타래수로 가사를 잘못 불렀어요. 이러면 안 되는데..."
+    Text = "실수로 가사를 잘못 불렀어요. 이러면 안 되는데..."
   },
   PVPOpeningVoice_99777_AwakerVoiceContent = {
     Text = "아직 씨앗을... 심지 못했는데..."
@@ -1486,7 +1552,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "무슨 말인지는 모르겠지만, 정말 불편하네요..."
   },
   PVPOpeningVoice_99852_AwakerVoiceContent = {
-    Text = "돌 교수님과의 대결이라니, 조사관 특별 훈련 교실타래로 돌아온 것 같네요."
+    Text = "돌 교수님과의 대결이라니, 조사관 특별 훈련 교실로 돌아온 것 같네요."
   },
   PVPOpeningVoice_99853_AwakerVoiceContent = {
     Text = "명령 수신 완료, 전투 데이터를 기록하는 중입니다."
@@ -1576,7 +1642,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "와! 카시아에게 공포를 가르쳐 준다고? 해볼래, 해볼래!"
   },
   PVPOpeningVoice_99882_AwakerVoiceContent = {
-    Text = "요청 거절. 점검 권한의 인증에 실타래패했습니다."
+    Text = "요청 거절. 점검 권한의 인증에 실패했습니다."
   },
   PVPOpeningVoice_99883_AwakerVoiceContent = {
     Text = "리듬에 맞춰서, 팔을 올려!"
@@ -1588,7 +1654,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "고국의 웅장함을 느껴보세요!"
   },
   PVPOpeningVoice_99886_AwakerVoiceContent = {
-    Text = "클레멘타인 양은 겉보기에 무해해 보이지만, 실타래상은 유리엣트와 같은 부류의 사람입니다."
+    Text = "클레멘타인 양은 겉보기에 무해해 보이지만, 실상은 유리엣트와 같은 부류의 사람입니다."
   },
   PVPOpeningVoice_99887_AwakerVoiceContent = {
     Text = "어머, 날 다시 초대한 거야?"
@@ -1711,7 +1777,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "궁극의 진리를 목도하라."
   },
   PVPOpeningVoice_99927_AwakerVoiceContent = {
-    Text = "장미에게 바치는 나이팅게일의 연시를 들어주세요!"
+    Text = "이 나이팅게일이 장미에게 바치는 연시를 들어보세요!"
   },
   PVPOpeningVoice_99928_AwakerVoiceContent = {
     Text = "알겠습니다, 엘바 교관님!"
@@ -1747,7 +1813,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "매일 요양원을 정성껏 관리하고 있어. 프랜시스가 돌아올 때면, 모든 게 가장 좋은 모습이 되어 있을 거야... 걱정 마."
   },
   PVPOpeningVoice_99939_AwakerVoiceContent = {
-    Text = "당신을 제 무대에 꼭 초대하고 싶은데, 당신의 춤 실타래력을 저평가하는 게 되지 않을까요?"
+    Text = "당신을 제 무대에 꼭 초대하고 싶은데, 당신의 춤 실력을 저평가하는 게 되지 않을까요?"
   },
   PVPOpeningVoice_99940_AwakerVoiceContent = {
     Text = "살상용 폭파무기 가동 준비—"
@@ -1792,7 +1858,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "녹염의 포옹 속에 함께 타오르자!"
   },
   PVPOpeningVoice_99954_AwakerVoiceContent = {
-    Text = "실타래패에 대한 벌을 받고 싶어요..."
+    Text = "실패에 대한 벌을 받고 싶어요..."
   },
   PVPOpeningVoice_99955_AwakerVoiceContent = {
     Text = "가, 감사합니다, 24 양!"
@@ -1819,7 +1885,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "공연의 리듬을 늦추지 말고, 서둘러 음악에 맞추십시오."
   },
   PVPOpeningVoice_99963_AwakerVoiceContent = {
-    Text = "하멜른 씨, 심리 분석에도 관심이 있으실타래 줄은 몰랐네요?"
+    Text = "하멜른 씨, 심리 분석에도 관심이 있으실 줄은 몰랐네요?"
   },
   PVPOpeningVoice_99964_AwakerVoiceContent = {
     Text = "익숙한 냄새, 기분 좋아요. 릴리, 안심이 돼요."
@@ -1915,7 +1981,7 @@ local Text_PVPOpeningVoice = readonly({
     Text = "로탄과의 대련... 참 그립네."
   },
   PVPOpeningVoice_99995_AwakerVoiceContent = {
-    Text = "앗... 실타래수했어요..."
+    Text = "앗... 실수했어요..."
   },
   PVPOpeningVoice_99996_AwakerVoiceContent = {
     Text = "따분하구나... 짐이 그리 싫으면, 내 휴식을 방해하지 말도록..."

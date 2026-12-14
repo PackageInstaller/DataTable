@@ -9,22 +9,22 @@ local Text_BattlePass = readonly({
     Text = "Prophezeiungsfluss Rückverfolgung"
   },
   BattlePass_18595_Name = {
-    Text = "Gnostischer Index Messung"
+    Text = "Bestimmung des gnostischen Index"
   },
   BattlePass_18596_Name = {
-    Text = "Beobachtungen der Südmeere"
+    Text = "Südsee-Beobachtungsnotizen"
   },
   BattlePass_18597_Name = {
-    Text = "Beobachtungsleitfaden zu Katastrophen"
+    Text = "Katastrophenbeobachtungsleitfaden"
   },
   BattlePass_18598_Name = {
     Text = "Prophezeiungsfluss Rückverfolgung"
   },
   BattlePass_18599_Name = {
-    Text = "Umweltuntersuchung des Auges des Sturms"
+    Text = "Umweltuntersuchung im Sturmauge"
   },
   BattlePass_18600_Name = {
-    Text = "Aktive Materialkultivierung"
+    Text = "Züchtung von Aktivstoffen"
   },
   BattlePass_18601_Name = {
     Text = "Geheime Traumspähung"
@@ -42,37 +42,37 @@ local Text_BattlePass = readonly({
     Text = "Arktische Forschungsaufzeichnungen"
   },
   BattlePass_54531_Name = {
-    Text = "Beobachtungen der Südmeere"
+    Text = "Südsee-Beobachtungsnotizen"
   },
   BattlePass_54532_Name = {
     Text = "Prophezeiungsfluss Rückverfolgung"
   },
   BattlePass_54533_Name = {
-    Text = "Umweltuntersuchung des Auges des Sturms"
+    Text = "Umweltuntersuchung im Sturmauge"
   },
   BattlePass_54534_Name = {
-    Text = "Beobachtungsleitfaden zu Katastrophen"
+    Text = "Katastrophenbeobachtungsleitfaden"
   },
   BattlePass_54535_Name = {
     Text = "Prophezeiungsfluss Rückverfolgung"
   },
   BattlePass_54536_Name = {
-    Text = "Beobachtungen der Südmeere"
+    Text = "Südsee-Beobachtungsnotizen"
   },
   BattlePass_54537_Name = {
     Text = "Geheime Traumspähung"
   },
   BattlePass_54538_Name = {
-    Text = "Umweltuntersuchung des Auges des Sturms"
+    Text = "Umweltuntersuchung im Sturmauge"
   },
   BattlePass_54539_Name = {
-    Text = "Gnostischer Index Messung"
+    Text = "Bestimmung des gnostischen Index"
   },
   BattlePass_54540_Name = {
-    Text = "Gnostischer Index Messung"
+    Text = "Bestimmung des gnostischen Index"
   },
   BattlePass_54541_Name = {
-    Text = "Aktive Materialkultivierung"
+    Text = "Züchtung von Aktivstoffen"
   },
   BattlePass_81130_Name = {
     Text = "Arktische Forschungsaufzeichnungen"

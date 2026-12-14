@@ -69,8 +69,7 @@ local function cvt_to_time_unix_nano(timeMill)
   if nano_time_counter >= 1.0E7 then
     nano_time_counter = 1
   end
-  do return string.format, "%s%06d", (tostring(timeMill)) end
-  return string.format, "%s%06d", tostring(timeMill), nano_time_counter
+  return string.format("%s%06d", tostring(timeMill), nano_time_counter)
 end
 
 local function add_service_name(resource)
@@ -128,8 +127,7 @@ function M.build_otlp_logs_v2(resource, data)
   if rtype == Global.DataCgrEnum.APM_LOG and Global.is_apus_sdk_initialized() then
     minimised_resource = Labeler.minimise_resource(resource)
   end
-  do return string.format, log_output_format, get_static_resource_json(minimised_resource, rtype, false), JSON.encode(logs) end
-  return string.format, log_output_format, get_static_resource_json(minimised_resource, rtype, false), JSON.encode(logs)
+  return string.format(log_output_format, get_static_resource_json(minimised_resource, rtype, false), JSON.encode(logs))
 end
 
 function M.build_otlp_spans_v2(resource, data)
@@ -141,8 +139,7 @@ function M.build_otlp_spans_v2(resource, data)
     end
     table.insert(spans, record)
   end
-  do return string.format, span_output_format, get_static_resource_json(resource, rtype, true), JSON.encode(spans) end
-  return string.format, span_output_format, get_static_resource_json(resource, rtype, true), JSON.encode(spans)
+  return string.format(span_output_format, get_static_resource_json(resource, rtype, true), JSON.encode(spans))
 end
 
 M.convert_kv_list = convert_kv_list

@@ -12,82 +12,82 @@ local Text_Produce = readonly({
     Text = "Wohlwollen der Bürger"
   },
   Produce_44283_UnlockTips = {
-    Text = "Freigeschaltet nach Aktivierung der \"Einfachen Methode\" in \"Resonanz: Seelen-Gabel\""
+    Text = "„Leichtes Verfahren\" wird nach der Aktivierung in „Resonanz: Seelenspalte\" freigeschaltet"
   },
   Produce_44283_WorldviewText = {
-    Text = "Graue Seelen freuen sich: Der Vater lehrt uns, andere mit Güte zu behandeln. Welcher besserer Weg gibt es, Liebe zu zeigen, als durch einen Wohltätigkeitsverkauf?\nKommen Sie hierher, um Ihre Wohltätigkeitsgutscheine zu beanspruchen und lassen Sie Ihre Goodwill durch Papier und Waren verbreiten."
+    Text = "Die grauen Seelen jubelten: Der Vater lehrte uns, gut zu sein. Was zeigt mehr Liebe als ein Wohltätigkeitsverkauf?\nHol dir hier deinen Gutschein und lass deine Freundlichkeit durch Papier und Waren verbreiten"
   },
   Produce_47535_Name = {
-    Text = "Randlagerung"
+    Text = "Rand-Speicherung"
   },
   Produce_47535_UnlockTips = {
-    Text = "Nach der Aktivierung von \"Diagnose: Dissoziative Identitätsstörung\" in \"Resonanz: Trennungs-Syndrom\" freigeschaltet"
+    Text = "In „Resonanz: Dissoziative Störung\" nach Aktivierung von „Diagnose: Schizophrenie\" freigeschaltet"
   },
   Produce_47535_WorldviewText = {
-    Text = "Das limbische System, auch bekannt als \"älteres Säugetiergehirn\", speichert Emotionen und nicht Instinkte. Dies ist der reichhaltigste Bereich im Gehirn von \"24\", der allen Außenstehenden offensteht."
+    Text = "Das Randsystem, auch „altes Säugetiergehirn\" genannt, speichert Emotionen statt Instinkte. Es ist der reichste Bereich im Gehirn von „24\" und steht allen Fremden offen"
   },
   Produce_52089_Name = {
-    Text = "Souveräns Dekret"
+    Text = "Königliches Dekret"
   },
   Produce_52089_UnlockTips = {
-    Text = "Freigeschaltet nach Aktivierung des \"Opferungsversuchs\" in \"Resonanz: Abgründiges Ritual\""
+    Text = "In „Resonanz: Tiefsee-Ritual\" nach Aktivierung von „Opferprobe\" freigeschaltet"
   },
   Produce_52089_WorldviewText = {
-    Text = "Der König von Lemuria ruht auf dem heiligen Thron. Du wartest darauf, dass der König erwacht und göttliche Dekrete aus dem Reich der Träume an sein Volk überbringt."
+    Text = "Der König von Lemuria schläft auf dem heiligen Thron. Du wartest, wartest, dass der König erwacht und für sein Volk die heilige Botschaft der Träume bringt"
   },
   Produce_55173_Name = {
-    Text = "Muse's Kuss"
+    Text = "Kuss der Muse"
   },
   Produce_55173_UnlockTips = {
-    Text = "Freigeschaltet nach Aktivierung von \"Alles wächst\" in \"Resonanz: Garten Elegie\""
+    Text = "In „Resonanz: Garten-Elegie\" nach Aktivierung von „Alles wächst\" freigeschaltet"
   },
   Produce_55173_WorldviewText = {
-    Text = "Wandere durch die Welt der Poesie und erlebe die Taufe der Schönheit.\nWenn du am wenigsten damit rechnest, wird die Muse dir auf die Stirn küssen."
+    Text = "Wandere durch die Welt der Gedichte, spüre die Schönheit.\nUnbemerkt wird die Muse deine Stirn küssen"
   },
   Produce_56437_Name = {
-    Text = "Souveräns Dekret"
+    Text = "Königliches Dekret"
   },
   Produce_56437_UnlockTips = {
-    Text = "Freigeschaltet nach Aktivierung des \"Opferungsversuchs\" in \"Resonanz: Abgründiges Ritual\""
+    Text = "In „Resonanz: Tiefsee-Ritual\" nach Aktivierung von „Opferprobe\" freigeschaltet"
   },
   Produce_56437_WorldviewText = {
-    Text = "Der König von Lemuria ruht auf dem heiligen Thron. Du wartest darauf, dass der König erwacht und göttliche Dekrete aus dem Reich der Träume an sein Volk überbringt."
+    Text = "Der König von Lemuria schläft auf dem heiligen Thron. Du wartest, wartest, dass der König erwacht und für sein Volk die heilige Botschaft der Träume bringt"
   },
   Produce_56438_Name = {
     Text = "Wohlwollen der Bürger"
   },
   Produce_56438_UnlockTips = {
-    Text = "Freigeschaltet nach Aktivierung der \"Einfachen Methode\" in \"Resonanz: Seelen-Gabel\""
+    Text = "„Leichtes Verfahren\" wird nach der Aktivierung in „Resonanz: Seelenspalte\" freigeschaltet"
   },
   Produce_56438_WorldviewText = {
-    Text = "Graue Seelen freuen sich: Der Vater lehrt uns, andere mit Güte zu behandeln. Welcher besserer Weg gibt es, Liebe zu zeigen, als durch einen Wohltätigkeitsverkauf?\nKommen Sie hierher, um Ihre Wohltätigkeitsgutscheine zu beanspruchen und lassen Sie Ihre Goodwill durch Papier und Waren verbreiten."
+    Text = "Die grauen Seelen jubelten: Der Vater lehrte uns, gut zu sein. Was zeigt mehr Liebe als ein Wohltätigkeitsverkauf?\nHol dir hier deinen Gutschein und lass deine Freundlichkeit durch Papier und Waren verbreiten"
   },
   Produce_56439_Name = {
-    Text = "Randlagerung"
+    Text = "Rand-Speicherung"
   },
   Produce_56439_UnlockTips = {
-    Text = "Nach der Aktivierung von \"Diagnose: Dissoziative Identitätsstörung\" in \"Resonanz: Trennungs-Syndrom\" freigeschaltet"
+    Text = "In „Resonanz: Dissoziative Störung\" nach Aktivierung von „Diagnose: Schizophrenie\" freigeschaltet"
   },
   Produce_56439_WorldviewText = {
-    Text = "Das limbische System, auch bekannt als \"älteres Säugetiergehirn\", speichert Emotionen und nicht Instinkte. Dies ist der reichhaltigste Bereich im Gehirn von \"24\", der allen Außenstehenden offensteht."
+    Text = "Das Randsystem, auch „altes Säugetiergehirn\" genannt, speichert Emotionen statt Instinkte. Es ist der reichste Bereich im Gehirn von „24\" und steht allen Fremden offen"
   },
   Produce_88982_Name = {
     Text = "Traumgleiter"
   },
   Produce_88982_WorldviewText = {
-    Text = "Dies ist Castors Traum, der durch das dunkle Untergrund während unzähliger Nächte wandert und ständig nach dem Ausgang sucht, der warmes Licht ausstrahlt. Bitte folge ihm, begleite ihn und führe ihn in eine hoffnungsvolle Zukunft."
+    Text = "Dies ist Castors Traum. Er hat bereits in unzähligen Nächten durch die düsteren Untergründe geirrt, ohne aufzuhören, nach dem Ausgang zu suchen, der ein warmes Licht ausströmt. Bitte folge ihm, begleite ihn und führe ihn zu einer hoffnungsvollen Zukunft."
   },
   Produce_95258_Name = {
-    Text = "Das stille Lagerfeuer"
+    Text = "Stilles Fest"
   },
   Produce_95258_WorldviewText = {
-    Text = "Dieses Festmahl hat keine Unordnung, keinen Lärm, nur die Nostalgie der Vergangenheit. Der Wein in den Bechern ist so köstlich, dass niemand aufwachen möchte."
+    Text = "Dieses Fest war weder chaotisch noch laut, sondern nur von einem warmen Gefühl der Erinnerung erfüllt. Der Wein in den Gläsern schmeckte so köstlich, dass niemand aufwachen wollte."
   },
   Produce_97706_Name = {
     Text = "Vorübergehender Text"
   },
   Produce_97706_WorldviewText = {
-    Text = "Vorübergehender Text"
+    Text = "Unzählige Tentakel wickelten sich um das profane Gebet, während die Seefahrer im Blutstrom der Fruchtwasserflut des Allvaters wild tanzten. Er wird zurückkehren, er wird erwachen!\nFür diese große Wiedergeburt ist das Opfer belanglos, die Qual nichtig – singt, singt ewig im endlosen Kreislauf!"
   }
 })
 return Text_Produce

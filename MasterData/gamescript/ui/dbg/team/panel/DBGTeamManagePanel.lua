@@ -33,8 +33,7 @@ function DBGTeamManagePanel:OnBind(binder)
     end
     return #self.model.allTeamList
   end, function(view, index)
-    do return self.TeamCellAtIndex, self, view end
-    return self.TeamCellAtIndex, self, view, index
+    return self:TeamCellAtIndex(view, index)
   end, function()
     return 701, 203
   end)

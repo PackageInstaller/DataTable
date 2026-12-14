@@ -18,8 +18,7 @@ local function createActivityModelViews(_)
     if not tid then
       return
     end
-    do return ActivityDataUtils.GetActivityData end
-    return ActivityDataUtils.GetActivityData, tid
+    return ActivityDataUtils.GetActivityData(tid)
   end
   
   function views:GetDisplayActivityTidMap()
@@ -27,8 +26,7 @@ local function createActivityModelViews(_)
   end
   
   function views:CheckCondition(activityData)
-    do return ActivityDataUtils.CheckActivityDataCondition end
-    return ActivityDataUtils.CheckActivityDataCondition, activityData
+    return ActivityDataUtils.CheckActivityDataCondition(activityData)
   end
   
   function views:GetNotOpenSubplotActivities()
@@ -148,8 +146,7 @@ local function createActivityModelViews(_)
       "PeriodTrigger",
       "LimitedTimeSale"
     }
-    do return self.GetActivityListByTypeAndSysType, self, activityTypeList, sysTypeList end
-    return self.GetActivityListByTypeAndSysType, self, activityTypeList, sysTypeList, true
+    return self:GetActivityListByTypeAndSysType(activityTypeList, sysTypeList, true)
   end
   
   function views:GetPopupLimitGiftActivityMap()
@@ -230,8 +227,7 @@ local function createActivityModelViews(_)
   end
   
   function views:IsTrialActivityTid(activityTid)
-    do return table.contains, self.trialTidList end
-    return table.contains, self.trialTidList, activityTid
+    return table.contains(self.trialTidList, activityTid)
   end
   
   function views:HasOpeningAbyssActivity()

@@ -163,7 +163,7 @@ Cristalli di Memoria ottenuti nel Dominio Arcano, utilizzati per scambiare ogget
   Item_10023_Name = {
     Text = "Pugnale Prototipo (Reame) - Per uso di sviluppo"
   },
-  Item_10023_StoryDesc = {Text = "Incompleto"},
+  Item_10023_StoryDesc = {Text = "In corso"},
   Item_10024_Desc = {
     Text = "La coscienza perduta di un'antica volontà. Mythag illumina la coscienza dei Risvegliati attraverso un rituale misterioso, e il Risvegliato Illuminato otterrà potenziamenti permanenti.\nConvertita al momento dell'ottenimento di un duplicato di Lotan. Attiva le Illuminazioni di Lotan."
   },
@@ -233,7 +233,7 @@ Indossare un trench crea un'aura con musica che risuona alle tue spalle, lascian
 Disponibile per un periodo limitato durante l'evento "Manuale del Detective".]]
   },
   Item_100318_Name = {
-    Text = "Tenuta con trench da detective"
+    Text = "Cappotto del Detective"
   },
   Item_10032_Desc = {
     Text = "Dopo aver registrato questo Posse, potrai selezionare l'Abilità di posse: \"Ossessione Eterna\" durante la formazione.\n\nDalla Morsa della Paranoia che la attanaglia, ho un vago presentimento: questo Rito millenario non ha ancora raggiunto la sua fine..."
@@ -587,7 +587,7 @@ Contiene un pezzo casuale di Patto del set Abbraccio Scarlatto.]]
     Text = "Al Mio Caro Amico"
   },
   Item_10079_StoryDesc = {
-    Text = "\"Sei stato via così a lungo, e io non me ne sono nemmeno accorta.\n\nContinuo a sognare quel giorno—il dolore del colpo di fucile al braccio sinistro, lo stordimento per la perdita di sangue, i topi impazziti che ci inseguivano...\nPoi sei apparso tu, nella tua uniforme del Mythag, e mi hai portata fuori da quel vecchio castello maledetto.\n\nAlla fine del sogno, eri in piedi accanto al mio letto e mi dicesti:\nper gli investigatori, la morte è sempre alle calcagna.\n\nNon riesco più a distinguere la realtà dal sogno.\n\nOgni volta che sono confusa, cerco il mio braccio sinistro—se sento il metallo freddo e intricato, so di essere sveglia.\n\nMa il più delle volte, non afferro altro che aria.\""
+    Text = "\"Manchi da così tanto tempo, e non me ne sono nemmeno reso conto.\n\nContinuo a sognare quel giorno: il dolore dello sparo al braccio sinistro, la nebbia per la perdita di sangue, i ratti impazziti che ci inseguivano...\nPoi sei apparso tu, con la tua uniforme della Mythag, portandomi via da quel vecchio castello maledetto.\n\nAlla fine del sogno, eri in piedi accanto al mio letto di convalescenza e mi dicevi:\nper gli investigatori, la morte è sempre alle calcagna.\n\nNon riesco più a distinguere la realtà dal sogno.\n\nOgni volta che sono confuso, allungo la mano verso il braccio sinistro: se sento il metallo freddo e intricato, so di essere sveglio.\n\nMa il più delle volte, non stringo altro che aria.\""
   },
   Item_10080_Desc = {
     Text = "Ruota del destino con l'attributo Resistenza alla Morte."
@@ -874,7 +874,7 @@ Modello di Gnosi*12]]
   Item_10118_Name = {
     Text = "Spadone Prototipo (Aliemus) per uso di sviluppo"
   },
-  Item_10118_StoryDesc = {Text = "Incompleto"},
+  Item_10118_StoryDesc = {Text = "In corso"},
   Item_10119_Desc = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Amplificazione del Danno o Resistenza alla Morte."
   },
@@ -885,7 +885,7 @@ Modello di Gnosi*12]]
     Text = "Godete di questo festino, fra i canti."
   },
   Item_116523_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116523_Name = {
     Text = "Oblazione Devota"
@@ -903,7 +903,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116526_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116526_Name = {
     Text = "Oblazione Devota"
@@ -927,7 +927,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione d'Udienza"
   },
   Item_116530_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116530_Name = {
     Text = "Oblazione Devota"
@@ -945,7 +945,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116533_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116533_Name = {
     Text = "Oblazione Devota"
@@ -963,13 +963,13 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116536_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116536_Name = {
     Text = "Oblazione Devota"
   },
   Item_116537_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116537_Name = {
     Text = "Oblazione Devota"
@@ -999,13 +999,13 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116542_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116542_Name = {
     Text = "Oblazione Devota"
   },
   Item_116543_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116543_Name = {
     Text = "Oblazione Devota"
@@ -1017,13 +1017,13 @@ Modello di Gnosi*12]]
     Text = "Oblazione d'Udienza"
   },
   Item_116545_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116545_Name = {
     Text = "Oblazione Devota"
   },
   Item_116546_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116546_Name = {
     Text = "Oblazione Devota"
@@ -1035,7 +1035,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione Devota"
   },
   Item_116548_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116548_Name = {
     Text = "Oblazione Devota"
@@ -1047,13 +1047,13 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116550_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116550_Name = {
     Text = "Oblazione Devota"
   },
   Item_116551_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116551_Name = {
     Text = "Oblazione Devota"
@@ -1083,7 +1083,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116556_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116556_Name = {
     Text = "Oblazione Devota"
@@ -1095,7 +1095,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116558_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116558_Name = {
     Text = "Oblazione Devota"
@@ -1107,7 +1107,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116560_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116560_Name = {
     Text = "Oblazione Devota"
@@ -1119,19 +1119,19 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116562_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116562_Name = {
     Text = "Oblazione Devota"
   },
   Item_116563_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116563_Name = {
     Text = "Oblazione Devota"
   },
   Item_116564_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116564_Name = {
     Text = "Oblazione Devota"
@@ -1161,7 +1161,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione d'Udienza"
   },
   Item_116569_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116569_Name = {
     Text = "Oblazione Devota"
@@ -1185,7 +1185,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione d'Udienza"
   },
   Item_116573_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116573_Name = {
     Text = "Oblazione Devota"
@@ -1209,7 +1209,7 @@ Modello di Gnosi*12]]
     Text = "Oblazione d'Udienza"
   },
   Item_116577_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116577_Name = {
     Text = "Oblazione Devota"
@@ -1257,13 +1257,13 @@ Modello di Gnosi*12]]
     Text = "Oblazione di Penitenza"
   },
   Item_116585_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116585_Name = {
     Text = "Oblazione Devota"
   },
   Item_116586_Desc = {
-    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la loro luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
+    Text = "Prova necessaria per dimostrare fedeltà al Portatore di Luce. I veri giusti non nascondono la propria luce, ma danno fuoco al proprio spirito come offerta.\n\nCade almeno {s1}"
   },
   Item_116586_Name = {
     Text = "Oblazione Devota"
@@ -1557,7 +1557,7 @@ Sbloccabile dopo aver ottenuto la skin "Banchetto del Desiderio".
     Text = "Decadenza Peccaminosa"
   },
   Item_119690_Desc = {
-    Text = "Plop... plop...\nIn quanto il più abile cacciatore di Aram, mi ero da tempo abituato ai più svariati ambienti ostili: deserti, foreste pluviali, paludi, persino le viscere piene d'acido di bestie colossali. Nulla di tutto ciò mi aveva mai provocato il benché minimo fremito.\nEppure, quando quel fluido appiccicoso e viscoso mi ricoprì la pelle, un brivido di profonda repulsione mi attraversò il corpo. Sembrava empio, una sostanza immonda che nessun essere umano avrebbe mai dovuto toccare.\n\"Figlio mio... mio buon figlio...\"\nMi ero forse trasformato in un neonato? Non potevo esserne certo, ma il mio corpo aveva sicuramente subito un cambiamento drastico. Un paio di mani calde mi sollevarono delicatamente e mi strinsero contro un petto materno. Un'ondata di desiderio grezzo e primordiale mi invase, eppure era calda come liquido amniotico, e placò interamente la mia inquietudine.\nLottai più volte prima di riuscire finalmente a forzare gli occhi ad aprirsi. Ma la vista terrificante che mi si parò davanti mi fece contorcere istintivamente, mentre cercavo disperatamente di sprofondare con tutto il corpo nel seno morbido e pieno alle mie spalle.\nQuello era un mostro diverso da qualsiasi altro avessi mai visto: tentacoli contorti avvolti attorno alle sue corna, una bocca spalancata che gli spaccava la testa verticalmente a metà, e una melma verdastra che gocciolava costante, senza fine. Desideravo distogliere lo sguardo, eppure mi ritrovai incantato, incapace di staccare gli occhi dall'abominio.\nMi fissavano intensamente; potevo leggere facilmente nei loro occhi un desiderio vorace per la mia carne.\nMa perché... perché quegli occhi frenetici contenevano un'aspettativa così pura?\n\"Buon figlio... non avere paura...\"\nParole materne e gentili mi risuonarono nelle orecchie, accompagnate dalla sensazione di mani calde che accarezzavano tutto il mio corpo. In quel momento, il mio cuore si placò, come se l'entità dietro di me fosse davvero mia madre, e io mi trovassi nel porto più sicuro.\nSebbene la mia razionalità urlasse che tutto ciò era impossibile, mi strofinai comunque affettuosamente contro di lei mentre mi pettinava il pelo... Aspetta — <Italic:mi pettinava il pelo?>\nLa consapevolezza mi colpì. Allungai la mano per toccarmi — e ciò che vidi non era la mia mano umana coperta di cicatrici, ma uno zoccolo fesso, nero come la pece.\nAh... ecco cos'è. Questa è la mia vera forma. Questo è ciò che la Madre mi ha donato...\nQuando me ne resi conto, ricordi sepolti nel profondo della mia stirpe affiorarono istantaneamente davanti ai miei occhi. Finalmente compresi la mia identità, il mio scopo — e il desiderio insaziabile che mi scorreva dentro, impossibile da reprimere.\n\"ROOOOAR—\"\nNon potevo aspettare. Balzai giù dall'abbraccio della Madre, scatenando un ruggito assordante, e mi lanciai verso i miei fratelli.\nDevo adempiere al mio dovere; devo eseguire la volontà della Madre.\n\"ROOOAAARRR———!!!\"\nCon il mio arrivo, tutti i miei fratelli eruppero in ululati estatici e frenetici. Il suono scosse cielo e terra — era l'ouverture del banchetto.\nLecchiamo. Ci avvinghiamo. Spingiamo spessi tentacoli in profondità in ogni fessura l'uno dell'altro. Poi strappiamo e mordiamo, lasciando che la nostra carne e il nostro sangue si mescolino liberamente.\nAvanziamo verso l'esterno, divorando tutto sul nostro cammino senza distinzione. Siamo la progenie maledetta della Madre della Lussuria Delirante — gli unici protagonisti di questo banchetto profano.\nNon c'è più bisogno di frenare i nostri desideri. Ci siamo liberati dei nostri fragili involucri mortali. Ora divoreremo, ci riprodurremo e scateneremo — senza limiti — la fame sacra e sconfinata ereditata dalla nostra Madre.\nQuesto banchetto è un'offerta a Lei. Trasformeremo questo mondo in carne pulsante e contorta — consacrata come dono alla nostra Madre Onnipotente!\nThais si ergeva nel cuore dell'orgia, ascoltando le urla agonizzanti del mondo mentre veniva consumato.\n\"Sì... proprio così,\" mormorò.\nOsservando i suoi figli abbandonarsi completamente all'estasi, la Madre amorevole rivelò la sua follia più autentica e rapita.\n\"Andate, andate! Gettate via quei fragili travestimenti — mostrate al mondo le vostre vere forme!\"\nI suoi veli di garza ondeggiavano nell'aria ad ogni passo della sua danza, rivelando scorci di pelle color miele al di sotto.\n\"Apostoli del Primordiale! Non avete bisogno dell'approvazione di nessuno! Non dovete più reprimere quei desideri che il mondo mortale non osa accettare!\"\n\nQuesta è una danza che non avrà mai fine. Questo è un banchetto che non cesserà mai.\n\"Andate, trasformate questo intero mondo nei vostri fratelli!\""
+    Text = "Plop... plop...\nCome miglior cacciatore di Aram, ero da tempo abituato a diversi ambienti ostili: deserti, foreste pluviali, paludi, persino i ventri saturi di acido di bestie colossali. Nulla di tutto ciò mi aveva mai provocato il minimo tremito.\nEppure, mentre questo fluido vischioso e appiccicoso ricopriva la mia pelle, un brivido di profondo disgusto mi attraversò comunque. Sembrava empio, una sostanza immonda che nessun essere umano avrebbe mai dovuto toccare.\n\"Bambino mio... mio caro bambino...\"\nEro forse tornato un neonato? Non potevo esserne certo, ma il mio corpo aveva sicuramente subito un drastico cambiamento. Un paio di mani calde mi sollevò delicatamente e mi strinse a un seno nutriente. Un'ondata di desiderio crudo e primordiale mi travolse, eppure era calda come il liquido amniotico, placando del tutto la mia inquietudine.\nLottai più volte prima di riuscire finalmente a forzare gli occhi ad aprirsi. Ma la vista terrificante davanti a me mi fece contorcere per l'istinto, nel disperato tentativo di rintanarmi con tutto il corpo nel seno morbido e prosperoso alle mie spalle.\nQuello era un mostro diverso da qualsiasi cosa avessi mai visto: tentacoli contorti avvolti attorno alle sue corna, una fauce spalancata che divideva verticalmente la sua testa a metà, e una bava verdastra che colava incessantemente. Desideravo distogliere lo sguardo, eppure mi ritrovai ammaliato, incapace di staccare gli occhi da quell'abominio.\nMi fissavano intensamente; potevo facilmente leggere nei loro occhi un desiderio famelico per la mia carne.\nMa perché... perché quegli occhi frenetici racchiudevano un'attesa così pura?\n\"Bravo piccolo... non avere paura...\"\nParole materne e gentili risuonarono nelle mie orecchie, accompagnate dalla sensazione di mani calde che mi accarezzavano tutto il corpo. In quel momento, il mio cuore si calmò, come se l'entità alle mie spalle fosse davvero mia madre, e io fossi nel porto più sicuro.\nSebbene la mia razionalità gridasse che ciò fosse impossibile, mi strofinai comunque con affetto contro di lei mentre mi pettinava la pelliccia... Aspetta—<Italic:pettinava la mia pelliccia?>\nLa consapevolezza mi colpì. Allungai la mano per toccarmi, e ciò che vidi non era la mia mano umana segnata da cicatrici, ma uno zoccolo fesso nero come la pece.\nAh... allora è questo. Questa è la mia vera forma. Questo è ciò che la Madre mi ha conferito...\nQuando me ne resi conto, ricordi sepolti nel profondo della mia stirpe riaffiorarono all'istante davanti ai miei occhi. Compresi finalmente la mia identità, il mio scopo... e l'insaziabile desiderio che scorreva in me, impossibile da reprimere.\n\"ROOOOAR—\"\nNon potevo attendere. Balzai giù dall'abbraccio della Madre, lanciando un ruggito assordante, e caricai verso i miei fratelli.\nDevo compiere il mio dovere; devo eseguire la volontà della Madre.\n\"ROOOAAARRR———!!!\"\nCon il mio arrivo, tutti i miei fratelli esplosero in ululati estatici e frenetici. Il suono scosse cielo e terra: era l'ouverture del banchetto.\nLecchiamo. Ci avvinghiamo. Spingiamo spessi tentacoli in profondità in ogni nostra fessura. Poi ci laceriamo e mordiamo, lasciando che la nostra carne e il nostro sangue si mescolino liberamente.\nCi riversiamo all'esterno, divorando indiscriminatamente tutto ciò che troviamo sul nostro cammino. Siamo la progenie maledetta della Madre della Brama Frenetica, gli unici protagonisti di questo profano banchetto.\nNon c'è più bisogno di trattenere i nostri desideri. Ci siamo spogliati dei nostri fragili involucri mortali. Ora divoreremo, ci riprodurremo e scateneremo, senza limiti, la sconfinata e sacra fame ereditata da nostra Madre.\nQuesto banchetto è un'offerta per Lei. Trasformeremo questo mondo in carne contorta e pulsante, consacrata come dono alla nostra Madre Onnipotente!\nThais si ergeva al centro dell'orgia, ascoltando le grida agonizzanti del mondo mentre veniva consumato.\n\"Sì... proprio così\", mormorò.\nGuardando i suoi figli abbandonarsi completamente all'estasi, l'amorevole Madre rivelò la sua follia più autentica e radiosa.\n\"Andate, andate! Spogliatevi di quei fragili travestimenti, mostrate al mondo le vostre vere forme!\"\nI suoi veli impalpabili fluttuavano nell'aria a ogni passo di danza, svelando scorci di pelle dorata al di sotto.\n\"Apostoli del Primordiale! Non avete bisogno dell'approvazione di nessuno! Non dovete più reprimere quei desideri che il mondo mortale non osa accettare!\"\n\nQuesta è una danza che non avrà mai fine. Questo è un banchetto che non cesserà mai.\n\"Andate, trasformate l'intero mondo nei vostri fratelli!\""
   },
   Item_119690_Name = {
     Text = "Decadenza Peccaminosa"
@@ -1730,7 +1730,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Registro del Corso #28"
   },
   Item_121027_Desc = {
-    Text = "Sblocca e completa tutte le missioni per ottenere ricompense extra"
+    Text = "Sblocca e completa tutte le Missioni nella \"Danza della Capra d'Oro\" per ottenere Ricompense Extra"
   },
   Item_121027_Name = {
     Text = "Danza della Capra Dorata"
@@ -1747,7 +1747,7 @@ Si sblocca dopo aver ottenuto la skin "Con Nardo e Mirra".
     Text = "Wanda: Con Nardo e Mirra"
   },
   Item_121772_Desc = {
-    Text = "Nel Cambrian, tutti conoscono il tuo nome, e tutti ti hanno inviato i loro moniti."
+    Text = "Nel Cambriano, tutti conoscono il tuo nome, e tutti ti hanno inviato i loro moniti.\nEra una famigerata infamia che ingannava il mondo, un demone tracotante, l'incarnazione di ambizione e desiderio.\nEra la maliarda che soggiogava la tua terra natia con crudeltà e lascivia, o Ginestra del Cambriano, spada? O vino avvelenato? — Il tuo inno comincerà con la sua sepoltura.\n\"Wanda.\"\nTua moglie.\n\"Lady Wanda.\"\nL'oro colato scorreva sulla pelle notturna della signora; era bella, ricca, dissoluta, altera.\nIn seguito, molte ballate bizzarre e volgari vennero intonate prima che la terra cadesse insieme a lei, sul tragico sacrificio e la ribellione del nobile cavaliere.\nMa nessuno lo saprà mai, e nemmeno lei lo saprà.\nRaccontiamo una nuova storia.\nUna storia di molto prima che tu fossi chiamato la Ginestra del Cambriano.\nLa fede imprigionava l'anima di un cavaliere, che sembrava sempre immerso nella luce, ma che non era nato per essa.\nFinché la maliarda della città nel lago non mostrò a tutti metodi fulminei e tormenti prolungati come il miele.\nIl cavaliere guardava le spine crescere ai suoi piedi, fantasticando di spine che crescevano lungo la schiena… spine che crescevano nella sua mente.\nFece di tutto per giungere alla vetta, proclamando che si sarebbe unito a quella crudele dea della bellezza, e che la sua ribellione necessitava dell'aiuto altrui.\nPerché forse questo gli avrebbe permesso di diventare, ancor meglio, il bell'oggetto amato da Wanda.\nUna farsa goffa e ridicola, un dono sontuosamente ornato, un occulto e indicibile desiderio finalmente appagato.\nTi piace questa nuova storia; la sua mano è già sollevata, in attesa di un occhio di gatto.\nLì ci sarà il tuo cuore, la tua aguzzina, la tua padrona.\nLa tua anima, perforata e poi marinata da brividi estremi, amara paura e dolcezza."
   },
   Item_121772_Name = {
     Text = "Con Nardo e Mirra"
@@ -1759,7 +1759,7 @@ Si sblocca dopo aver ottenuto la skin "Con Nardo e Mirra".
     Text = "Caro Babbo Natale"
   },
   Item_122106_StoryDesc = {
-    Text = "\"O voi che camminate in una Penitenza che dura tutta la vita, possa questo dono scaldare la vostra anima, possa l'amore del Padre lenire la vostra agonia e portarvi sogni dolci e sereni.\"\n\nLa notte velata d'argento volgeva al termine, e la luce delle candele tremolava fioca.\nPer la prima volta dopo molto tempo, Salvador mise da parte le pesanti tavole di pietra.\nScambiò le sue vesti solenni e austere con un caldo abito di velluto cremisi.\nIn preparazione della Festa del Solstizio ormai prossima, aveva visitato il negozio di Daffodil per preparare sorprese natalizie per gli studenti di Mythag.\n\n\"Questa è l'ultima scatola regalo...\"\nSalvador si accomodò in silenzio su una vecchia sedia in un angolo del campus.\nLa stanchezza infine lo sopraffece, e scivolò inconsciamente in un Sonno Profondo.\nFu un dolce sogno.\nLa scatola regalo ai suoi piedi si aprì misteriosamente — quattro bambine di pan di zenzero ne balzarono fuori, i loro occhi punteggiati di glassa brillavano vivaci.\nI profumi di cannella e chiodi di garofano vorticavano in cerchio nell'aria fredda.\nQuel profumo risvegliò Memorie a lungo sepolte.\nSi ritrovò ancora una volta nei chiostri della cattedrale della sua Infanzia, il caramello che si scioglieva sulla lingua inviando quieti segnali di dolcezza.\nTutte le Benedizioni un tempo contaminate dalla sofferenza e dalla pestilenza ora si risvegliavano silenziosamente, volteggiando piano al ritmo di questo valzer zuccherino.\n\nNel frattempo, quattro piccole figure furtive strisciavano verso Salvador addormentato.\n\"Maestro... il Maestro penserà che siamo cattive...?\"\n\"Hehe... Aurita è così, così curiosa! Presto, apriamola! Uno, due... wow, quanti biscotti di pan di zenzero!\"\n\"Tu, tu hai detto il tuo nome ad alta voce...! E se... la gente ci odierà...!\"\n\"Allora possiamo dare la colpa a Brown! Noi siamo brave bambine! Non abbiamo fatto niente!\"\n\nSalvador udì le piccole bambine di pan di zenzero chiacchierare, e sentì una di loro saltargli in grembo, l'inconfondibile profumo di cannella sfiorare la sua mano rugosa.\nRealizzò con un dolce sussulto che queste non erano i dolci fantasma del suo sogno, ma le birichine fanciulle della realtà.\nPoteva facilmente immaginare i loro volti felici e raggianti mentre aprivano di nascosto la scatola regalo.\nPer questo istante di bellezza, felicità e pace, era disposto a sopportare qualsiasi dolore.\n\n\"Oh... la mia barba, la stanno legando ai miei capelli?\"\n\nSalvador finse di restare profondamente addormentato, lasciando che le bambine continuassero la loro gioiosa \"missione segreta.\""
+    Text = "\"O voi che camminate in una penitenza perpetua, possa questo dono riscaldare la vostra anima, possa l'amore del Padre lenire la vostra agonia e donarvi sogni dolci e sereni.\"\n\nLa notte argentata di brina volgeva al termine, e la fiamma della candela tremolava fioca.\nPer la prima volta dopo molto tempo, Salvador posò le pesanti tavole di pietra.\nCambiò le sue solenni e austere vesti con un caldo abito di velluto cremisi.\nIn preparazione per il prossimo Passaggio del Solstizio, aveva visitato il negozio di Daffodil per preparare sorprese natalizie per gli studenti di Mythag.\n\n\"Questo è l'ultimo pacco dono...\"\nSalvador si sistemò tranquillamente su una vecchia sedia in un angolo del campus.\nLa stanchezza lo sopraffece infine, e inconsapevolmente scivolò in un profondo sonno.\nFu un sogno dolce.\nIl pacco dono ai suoi piedi si aprì misteriosamente — quattro bambine di pan di zenzero balzarono fuori, i loro occhi punteggiati di glassa che brillavano vivacemente.\nI profumi di cannella e chiodi di garofano turbinavano in cerchio nell'aria fredda.\nQuella fragranza risvegliò ricordi a lungo sepolti.\nSi ritrovò ancora una volta nei chiostri della cattedrale della sua infanzia, il caramello mou che si scioglieva sulla sua lingua inviando silenziosi segnali di dolcezza.\nTutte le benedizioni un tempo contaminate dalla sofferenza e dalla pestilenza si risvegliarono silenziosamente, volteggiando dolcemente al ritmo di questo valzer zuccherino.\n\nNel frattempo, quattro piccole figure furtive si avvicinarono al dormiente Salvador.\n\"Maestro... il Maestro penserà che siamo cattive...?\"\n\"Ehehe... Aurita è così, così curiosa! Presto, apriamolo! Uno, due... wow, quanti biscotti di pan di zenzero!\"\n\"Tu, tu hai detto il tuo nome ad alta voce...! E se... la gente ci odiasse...!\"\n\"Allora possiamo dare la colpa a Brown! Noi siamo brave bambine! Non abbiamo fatto niente!\"\n\nSalvador sentì le piccole bambine di pan di zenzero chiacchierare, e sentì una di loro saltargli in grembo, il distinto profumo di cannella che sfiorava la sua mano rugosa.\nCapì con un dolce sobbalzo che quelle non erano i dolci fantasmatici del suo sogno, ma le bambine birichine della realtà.\nRiusciva facilmente a immaginare i loro visi felici e raggianti mentre aprivano di nascosto il pacco dono.\nPer questo momento di bellezza, felicità e pace, era disposto a sopportare qualsiasi dolore.\n\n\"Oh... la mia barba, la stanno legando ai miei capelli?\"\n\nSalvador finse di continuare a dormire profondamente, lasciando che le bambine proseguissero nella loro gioiosa \"missione segreta\"."
   },
   Item_122107_Desc = {
     Text = "Ruota del destino con l'attributo Livello di Ricarica della Chiave d'Argento."
@@ -2305,7 +2305,7 @@ Cade almeno {s1}]]
     Text = "Sblocca e completa tutte le missioni per ottenere ricompense extra"
   },
   Item_123321_Name = {
-    Text = "Archivio Gelido d'Argento"
+    Text = "Archivi del Gelo d'Argento"
   },
   Item_123478_Desc = {
     Text = [[
@@ -3173,7 +3173,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
     Text = "Speciale Traguardi d'Indagine: Capitolo Astrale V"
   },
   Item_126491_Desc = {
-    Text = "Disponibile in \"Soliloqui di Panlong\".\n\"Metti da parte queste inezie, mia dolce. Ogni squisito pensiero, ogni petalo della tua passione... li legherò per sempre a una forma che sfugge a ogni nome, dietro questo ventaglio.\""
+    Text = "Disponibile in \"Soliloqui di Panlong\".\n\"Getta via queste piccolezze, tesoro mio. Ogni pensiero squisito, ogni petalo della tua passione... Li legherò per sempre a una forma innominabile dietro questo ventaglio.\""
   },
   Item_126491_Name = {
     Text = "Dietro il Suo Ventaglio"
@@ -3193,10 +3193,12 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_127020_Desc = {
     Text = "Thais-Fascino"
   },
-  Item_127020_EmojiName = {Text = "Fascino"},
+  Item_127020_EmojiName = {
+    Text = "\"Che ne dici di trascorrere un po' di... 'tempo di qualità' insieme?~\""
+  },
   Item_127020_Name = {Text = "Credito"},
   Item_127020_StoryDesc = {
-    Text = "Curriculum 37° periodo"
+    Text = "Curriculum #37"
   },
   Item_127021_Desc = {
     Text = "\"Per il mio compagno! Lealtà!\""
@@ -3211,9 +3213,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_127022_Desc = {
     Text = "\"Beh, non posso farci nulla se ogni tanto commetto un errore o due... Ehehe~\""
   },
-  Item_127022_EmojiName = {
-    Text = "Errore Fatale"
-  },
+  Item_127022_EmojiName = {Text = "Errore"},
   Item_127022_Name = {
     Text = "Karen-Errore"
   },
@@ -3264,8 +3264,14 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_127027_StoryDesc = {
     Text = "Curriculum - 35° periodo"
   },
+  Item_127028_Desc = {
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Un francobollo in edizione limitata emesso internamente da Mythag, con stampato il visino adorabile di una ragazza. Chissà se piacerebbe anche a lei ricevere un regalo del genere?»"
+  },
   Item_127028_Name = {
     Text = "Francobollo da Collezione: Murphy"
+  },
+  Item_127028_StoryDesc = {
+    Text = "Programma #39"
   },
   Item_127029_Desc = {
     Text = "\"Solo mantenendo costante l'allenamento puoi diventare più forte!\""
@@ -3291,7 +3297,9 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_127033_Desc = {
     Text = "\"Aaaah! Non voglio vedere!\""
   },
-  Item_127033_EmojiName = {Text = "Scioccato"},
+  Item_127033_EmojiName = {
+    Text = "Non voglio vedere"
+  },
   Item_127033_Name = {
     Text = "Custode-Donna-Scioccata"
   },
@@ -3322,9 +3330,9 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_127037_Desc = {
     Text = "\"Dove si nascondono gli indizi...?\""
   },
-  Item_127037_EmojiName = {Text = "Indagine"},
+  Item_127037_EmojiName = {Text = "Trovare"},
   Item_127037_Name = {
-    Text = "Ryker-Detective"
+    Text = "Ryker-Trovare"
   },
   Item_127037_StoryDesc = {
     Text = "Traphase - Stagione 31"
@@ -3337,7 +3345,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
     Text = "Jenkin-Furtività"
   },
   Item_127038_StoryDesc = {
-    Text = "Progetto Semestrale Numero #34"
+    Text = "Curriculum #34"
   },
   Item_127039_Desc = {
     Text = "\"Come diavolo hai fatto a portarlo qui dentro?\""
@@ -3426,7 +3434,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Miryam-Preghiera"
   },
   Item_127047_StoryDesc = {
-    Text = "Curriculum 37° periodo"
+    Text = "Curriculum #37"
   },
   Item_127048_Desc = {
     Text = "\"Il compleanno è arrivato. Presto, presentate la torta Premium alla crema di cadavere!\""
@@ -3452,7 +3460,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Aurita-Schivata"
   },
   Item_127052_StoryDesc = {
-    Text = "Progetto Semestrale Numero #34"
+    Text = "Curriculum #34"
   },
   Item_127053_Desc = {Text = "\"Andiamo!\""},
   Item_127053_EmojiName = {
@@ -3495,7 +3503,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Francobollo da Collezione: Doresain"
   },
   Item_127056_StoryDesc = {
-    Text = "Curriculum 37° periodo"
+    Text = "Curriculum #37"
   },
   Item_127057_Desc = {
     Text = "\"Perché stanotte... non riesco ad addormentarmi...\""
@@ -3567,7 +3575,9 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
   Item_127065_Desc = {
     Text = "\"Aaaah! Non voglio vedere!\""
   },
-  Item_127065_EmojiName = {Text = "Scioccato"},
+  Item_127065_EmojiName = {
+    Text = "Non voglio vedere"
+  },
   Item_127065_Name = {
     Text = "Custode-Uomo-Scioccato"
   },
@@ -3582,7 +3592,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Uvhash-Rissa"
   },
   Item_127066_StoryDesc = {
-    Text = "Progetto Semestrale Numero #34"
+    Text = "Curriculum #34"
   },
   Item_127067_Desc = {
     Text = [[
@@ -3601,10 +3611,12 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
   Item_127069_Desc = {
     Text = "Dexter-Credito"
   },
-  Item_127069_EmojiName = {Text = "Credito"},
+  Item_127069_EmojiName = {
+    Text = "\"Il mio Credito è... 99.\""
+  },
   Item_127069_Name = {Text = "Navigare"},
   Item_127069_StoryDesc = {
-    Text = "Curriculum 37° periodo"
+    Text = "Curriculum #37"
   },
   Item_127070_Desc = {
     Text = "\"Lascia che guardi cosa c'è nel tuo cuore... Eh? Le parole possono essere disposte così?\""
@@ -4084,7 +4096,7 @@ Cade almeno {s1}]]
   Item_130071_Desc = {
     Text = "Si sblocca dopo aver ottenuto il Risveglio \"Saya\""
   },
-  Item_130071_Name = {Text = "Shaye"},
+  Item_130071_Name = {Text = "Saya"},
   Item_130072_Desc = {
     Text = [[
 Polvere di scaglie che brilla di una luce abbagliante. Sembra risuonare in modo meraviglioso con il giardino di Saya. Portala da Saya e ricevi qualche ricompensa da lei.
@@ -4416,33 +4428,15 @@ Cade almeno {s1}]]
   Item_130224_StoryDesc = {
     Text = "Convertito all'ottenimento di un duplicato di Saya. Attiva le Illuminazioni di Saya."
   },
-  Item_130225_Name = {Text = "Shaye"},
-  Item_130363_Desc = {
-    Text = "Si sblocca dopo aver ottenuto il Risveglio \"Tsathoggua\""
-  },
-  Item_130363_Name = {Text = "Tsathoggua"},
-  Item_130364_Desc = {
-    Text = "La coscienza perduta di un'antica volontà. Mythag illumina la coscienza dei Risvegliati attraverso un misterioso rito, e il Risvegliato Illuminato otterrà potenziamenti permanenti.\nConvertito all'ottenimento di un duplicato di Tsathoggua. Attiva le Illuminazioni di Tsathoggua."
-  },
-  Item_130364_Name = {
-    Text = "Frammento: Tsathoggua"
-  },
-  Item_130364_StoryDesc = {
-    Text = "Convertito all'ottenimento di un duplicato di Tsathoggua. Attiva le Illuminazioni di Tsathoggua."
-  },
-  Item_130366_Name = {Text = "Tsathoggua"},
-  Item_130367_Name = {Text = "Tsathoggua"},
-  Item_130468_Desc = {
-    Text = "Ruota del destino con l'attributo Livello di Ricarica della Chiave d'Argento."
-  },
-  Item_130468_Name = {
-    Text = "Sartogua SR (testo temporaneo)"
-  },
-  Item_130468_StoryDesc = {
-    Text = "Sartogua SR (testo temporaneo)"
+  Item_130225_Name = {Text = "Saya"},
+  Item_130542_Desc = {
+    Text = "Disponibile dopo aver acquistato i \"Temi Premium\" nel \"Curriculum\".\nDarò la mia migliore interpretazione. Non deluderò le vostre aspettative, mio signore!"
   },
   Item_130542_Name = {
     Text = "Interludio Mythag: Ogier"
+  },
+  Item_130542_StoryDesc = {
+    Text = "Curriculum #38"
   },
   Item_130543_Desc = {
     Text = [[
@@ -4475,8 +4469,14 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Curriculum".
   Item_130545_StoryDesc = {
     Text = "Registro del Corso #32"
   },
+  Item_130546_Desc = {
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Non ho mai partecipato a qualcosa del genere... È davvero un'esperienza nuova.»"
+  },
   Item_130546_Name = {
     Text = "Interludio Mythag: Alva"
+  },
+  Item_130546_StoryDesc = {
+    Text = "Programma #40"
   },
   Item_130547_Desc = {
     Text = "Disponibile dopo aver acquistato gli \"Argomenti Premium\" nel \"Curriculum\".\n\"Ehm... Io, \"noi\" possiamo interpretare molti ruoli—se ne avete bisogno.\""
@@ -4503,7 +4503,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Curriculum".
     Text = "Interludio Mythag: Nymphaea"
   },
   Item_130549_StoryDesc = {
-    Text = "Curriculum 37° periodo"
+    Text = "Curriculum #37"
   },
   Item_130550_Desc = {
     Text = [[
@@ -4534,7 +4534,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Interludio Mythag: Ryker"
   },
   Item_130552_StoryDesc = {
-    Text = "Progetto Semestrale Numero #34"
+    Text = "Curriculum #34"
   },
   Item_130553_Desc = {
     Text = [[
@@ -5287,7 +5287,7 @@ Cade almeno {s1}]]
     Text = "Sblocca e completa tutti i Compiti in \"Vincitore Fortunato\" per ottenere ricompense extra"
   },
   Item_131368_Name = {
-    Text = "Fortunato vincitore"
+    Text = "Vincitore Fortunato"
   },
   Item_131369_Desc = {
     Text = "Ruota del destino che ha una probabilità di fornire risorse di Aliemus a tutti gli alleati."
@@ -5296,7 +5296,7 @@ Cade almeno {s1}]]
     Text = "Posta della Saggezza"
   },
   Item_131369_StoryDesc = {
-    Text = "All'ingresso di un club sfarzosamente dorato, un portiere in camicia bianca immacolata alza una mano, sbarrando cortesemente il passo a Ryker."
+    Text = "All'ingresso di un club sfarzosamente dorato, un portiere in camicia bianca immacolata alza una mano, sbarrando cortesemente il passo a Ryker.\n\"Signore, non possiede un invito e non è nostro membro, non può entrare.\"\n\"Davvero?… La faccenda si fa complicata…\"\nRyker si accarezza il mento con la mano, fingendo di riflettere. In realtà, sta solo aspettando.\nAspetta il sospettato del caso che sta seguendo.\nAspetta quel predestinato favore della sorte.\nE infatti, l'attesa viene ripagata—\n\"Ma non è forse il famoso Detective Fortunato di Londinium! Venga, venga, le farò volentieri da garante.\"\n\"È da tempo che desidero ammirare la sua leggendaria fortuna, non mi deluda per nessun motivo…\"\nDice il gentiluomo, sfoggiando un sorriso apparentemente gentile ma carico di malizia.\nEspressioni del genere sono comuni nei club, dopotutto non si può pretendere che degli scommettitori in cerca di baldoria seguano le regole. Perciò, quando capisce di essere stato incastrato, Ryker non se ne cura: si limita a sorridere e prende con calma le carte da whist.\nNiente fretta, il gioco è appena cominciato, non è vero?\nCosì, prima mano, seconda mano, terza mano… una partita dopo l'altra.\nFinché Ryker non perde fino all'ultima fiche.\n\"Detective Fortunato, sembra che oggi la fortuna non sia dalla sua parte. Del resto, nessuno può essere baciato dalla sorte per sempre…\"\n\"Vuole continuare? Detective, peccato che ormai non le sia rimasto più nulla.\"\n\"Più nulla? Non direi.\" Il detective, dopo aver perso tutto, sorride e indica se stesso: \"Ho ancora questo abito elegante, questo costoso bastone da passeggio, e poi…\"\nIl detective fa una pausa, estrae un minuscolo congegno dal taschino della giacca, abbassa la voce e lo maneggia sorridendo: \"Ammetto che i suoi trucchi per barare sono estremamente abili, al punto che persino il proprietario di questo club non è riuscito a smascherarli e ha dovuto chiedere il mio aiuto. Ma per quanto ingegnosa sia una tecnica, richiede tempo, esecuzione e complicità.\"\n\"Che disdetta: questo gingillo prodotto da Mythag ha registrato chiaramente le prove di come lei e il suo complice avete barato poco fa nel club.\"\nIl gentiluomo rimane sbigottito, colto da stupore e indignazione; il suo complice, furibondo per l'umiliazione, vorrebbe dare una lezione al detective. Sotto gli occhi di tutti, però, il gentiluomo non osa fare mosse azzardate. Tanto più che il detective gli offre una scelta, una scelta che non può rifiutare.\n\"Un'altra scommessa, che ne dice? Se vince, questo aggeggio e la mia vita saranno suoi. Ha capito cosa intendo.\"\n\"E se dovessi perdere?\"\n\"Se perde, avrà la premura di costituirsi.\" Ryker scrolla le spalle con un sorriso, mostrando le zanne lucenti: \"Crede davvero che perderà? Un vero scommettitore preferisce credere solo alla propria vittoria.\"\nSì, ogni scommettitore crede che vincerà. Ecco perché nessuno potrebbe mai rifiutare una simile scommessa.\nCosì, le carte da whist tornano a scorrere sul tavolo: calate, scarti, prese, fino a decidere il vincitore.\n\"Lucky~\"\nSenza degnare lo sconfitto di un solo sguardo, Ryker solleva la mano ridendo e lancia in aria il denaro appena vinto. Il club, già rumoroso, diventa ancora più frenetico, riempiendosi di urla di persone che si contendono le banconote, strilli di chi afferra una fortuna e risate.\nE tra queste urla, strilli e risate, Ryker ripone nel taschino la decorazione distribuita a tutti da Mythag, si dà una pacca sulla tasca dei pantaloni dove si trova l'invito con su scritto il suo nome, e curva le labbra in un sorriso mentre si abbassa il cappello.\nUn vero scommettitore preferisce credere solo alla propria vittoria.\nPerché crede fermamente che, qualunque cosa faccia, il favore della sorte lo accompagnerà sempre."
   },
   Item_131889_Desc = {
     Text = [[
@@ -5324,7 +5324,7 @@ Ottenibile dopo aver acquistato gli "Argomenti Premium" nel "Curriculum".
     Text = "Un Ieri che Non Sbiadisce: Aurita"
   },
   Item_132445_StoryDesc = {
-    Text = "Curriculum 37° periodo"
+    Text = "Curriculum #37"
   },
   Item_132446_Desc = {
     Text = [[
@@ -5343,7 +5343,7 @@ Ottenuto dopo aver acquistato gli "Argomenti Premium" nel "Curriculum".
 "Mio signore, mi salverete......"]]
   },
   Item_132448_Name = {
-    Text = "Un Ieri che Non Sbiadisce: Miryam"
+    Text = "Ieri Che Non Svanisce: Miryam"
   },
   Item_132448_StoryDesc = {
     Text = "Curriculum - 35° periodo"
@@ -5378,8 +5378,14 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
   Item_132451_StoryDesc = {
     Text = "Progetto Semestrale Numero #33"
   },
+  Item_132452_Desc = {
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Guardarti mi ispira tantissimo. Che meraviglia.»"
+  },
   Item_132452_Name = {
     Text = "Un Ieri che Non Sbiadisce: Sanga"
+  },
+  Item_132452_StoryDesc = {
+    Text = "Programma #39"
   },
   Item_132453_Desc = {
     Text = [[
@@ -5407,16 +5413,16 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
 "Un francobollo in edizione limitata emesso internamente da Mythag. Una tenue dolcezza persiste sull'adesivo, invitando a sprofondare nell''amore'."]]
   },
   Item_132663_Name = {
-    Text = "Francobollo da Collezione Premium: Thais"
+    Text = "Francobollo da Collezione: Thais"
   },
   Item_132663_StoryDesc = {
-    Text = "Progetto Semestrale Numero #34"
+    Text = "Curriculum #34"
   },
   Item_132664_Desc = {
     Text = "Disponibile dopo aver acquistato gli \"Argomenti Premium\" nel \"Registro del Corso\".\n\"Un francobollo in edizione limitata emesso internamente da Mythag che ha raggiunto prezzi esorbitanti nel momento stesso in cui è stato messo sul mercato. Dopotutto, nessuno può resistere alla perla più splendente di Londinium.\""
   },
   Item_132664_Name = {
-    Text = "Francobollo Premium: Sorel"
+    Text = "Francobollo da Collezione: Sorel"
   },
   Item_132664_StoryDesc = {
     Text = "Curriculum - 35° periodo"
@@ -5436,7 +5442,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Disponibile dopo aver acquistato gli \"Argomenti Premium\" nel \"Registro del Corso\".\n\"Un francobollo in edizione limitata emesso internamente da Mythag. Attenti a quegli occhi iridescenti—a meno che non desideriate ricevere una lettera scolpita nella pietra.\""
   },
   Item_132666_Name = {
-    Text = "Francobollo da Collezione Premium: Aigis"
+    Text = "Francobollo da Collezione: Aigis"
   },
   Item_132666_StoryDesc = {
     Text = "Registro del Corso #32"
@@ -5514,6 +5520,9 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
   Item_133404_Name = {
     Text = "Interludio Mythag: Karen"
   },
+  Item_133404_StoryDesc = {
+    Text = "Curriculum #38"
+  },
   Item_133405_Name = {
     Text = "Interludio Mythag: Tawil"
   },
@@ -5530,7 +5539,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Il tintinnio delle catene di ferro echeggiava nel dungeon deserto.\nCon l'unica mano ancora funzionante, la ragazza trascinava il suo corpo spezzato, avanzando lentamente verso la melma nera come la pece.\nQui, gli unici testimoni erano i cumuli di ossa ammassati nell'angolo.\nNon le importava se avrebbe fatto la loro stessa fine. Sapeva solo quanto la gente temesse quel potere.\n\n\"Almeno... non può essere peggio di così...\"\n\nLa melma risalì lungo il suo esile indice e la inghiottì intera in un istante.\nCominciò a ribollire e a gorgogliare. Si contorceva con una gioia frenetica, come se avesse finalmente trovato il suo recipiente predestinato.\nDopo un lungo tempo, il silenzio tornò nella cella. Mani contorte perforarono il bozzolo di melma, squarciando l'ultimo guscio che l'avesse mai separata dal mondo.\nLa ragazza osservò con calma i suoi arti, ora mutati in melma nera e gocciolante. Le catene che le stringevano i polsi e il collo si frantumarono senza sforzo contro questo nuovo potere. Per la prima volta, si sentì davvero libera da ogni peso.\nInspirò avidamente l'aria della prigione. Il fetore di cadaveri in decomposizione e di lordura la circondava, ma non le importava.\nPerché finalmente l'aveva assaporata—quella cosa che aveva sognato fin dalla nascita:\n<Italic:La libertà.>\nLa gabbia era spezzata. La dea della vendetta sfoderò i suoi artigli, rivolgendo la sua ira contro tutti coloro che l'avevano resa schiava.\n...\nLa gente urlava.\n\"A-aiuto! Questa schiava è impazzita! Guardie! Dove sono le guardie?!\"\nLa gente implorava.\n\"Non uccidermi! Ti prego, lasciami andare... Io—ti darò tutti i miei soldi!\"\nLa gente fuggiva.\n\"Il Re è morto! Correte, correte per salvarvi! Non è umana... è un mostro!\"\nLa gente tacque.\n\"...Ngh... Ugh...\"\n...\nIl massacro cessò. Gettò via con noncuranza una testa senza nemmeno guardarla—un volto congelato in una smorfia di soffocamento, vie aeree ostruite, vita strozzata.\nCon la furia esaurita, cominciò a chiedersi: <Italic:e adesso?>\nIl vento spazzava la città-stato disseminata di cadaveri, trascinando fanghiglia e sangue a imbrattare le rovine con pennellate sfrenate.\nInfine, la ragazza fece un passo avanti.\nAvrebbe vissuto come una guerriera—irrequieta, indomita—per seminare i semi della libertà.\nAvrebbe viaggiato verso nord, fino ai confini dei ghiacci polari."
   },
   Item_133477_Name = {
-    Text = "L'Attimo della Liberazione"
+    Text = "Lo spezzacatene"
   },
   Item_133478_Desc = {
     Text = [[
@@ -5574,7 +5583,7 @@ Sbloccato dopo aver ottenuto il costume "Lo Spezzacatene".
     Text = "Ruota del destino con attributo Bottino di Sigilli."
   },
   Item_134392_Name = {
-    Text = "Verso le Stelle"
+    Text = "Ex Stellaris"
   },
   Item_134392_StoryDesc = {
     Text = "Vaghi tra le nebulose, testimone di stelle cadenti che precipitano una dopo l'altra.\nAlcune roventi, alcune accecanti, alcune gelide, alcune spente — senza il tempo di un addio, trascinano le loro lunghe code e svaniscono dal firmamento, una a una.\nRaccogli le ceneri, desiderando imprimere nel cuore le tracce della loro esistenza.\nMa quelle immagini sfuggono tra le dita, attraversano ricordi sempre più labili, disperdendosi nell'infinità dello spazio-tempo.\nScopri di non essere che una tra le miriadi di stelle nella pioggia celeste.\nMa non ti fermerai. Continuerai a camminare, attraversando la lunga estinzione, fino alla prossima era.\nFino a quando il cielo tornerà a risplendere di stelle."
@@ -5605,7 +5614,7 @@ Scrivi l'amore nelle canzoni, nelle poesie.
 Poi fiorisci, e tingi questo mondo con la nostra gioia.]]
   },
   Item_140193_Desc = {
-    Text = "Liquido sorgente ad alta purezza estratto dalla melma corrosiva, estremamente prezioso. Può essere raffinato e decaduto in Nucleargento.\n\nQuando si consuma \"Liquido sorgente\", viene detratto per primo il \"Liquido sorgente\" ottenuto in regalo."
+    Text = "Un Primo Argento altamente purificato estratto dalla D-melma, estremamente raro. Può essere raffinato o decomposto in Argento.\n\nIl Primo Argento ricevuto in regalo verrà consumato per primo.\nEstratto: {s1}\nRegalato: {s2}"
   },
   Item_140193_Name = {
     Text = "Essenza di Silver Core"
@@ -5647,7 +5656,7 @@ Poi fiorisci, e tingi questo mondo con la nostra gioia.]]
     Text = "Saya·Volare"
   },
   Item_140206_Desc = {
-    Text = "\"Un francobollo in edizione limitata emesso internamente da Mythag. La sua superficie mostra un v&%2uS, tHrOｦ爨kNg m齉ﾍS oF fLｳeﾎh... Raffigura una bellissima ragazza dai capelli verdi.\""
+    Text = "\"Un francobollo in edizione limitata emesso internamente da Mythag. La sua superficie mostra un v&%2uS, tHrOｦψkNg mæﾍS oF fLｳeﾎh... Raffigura una bellissima ragazza dai capelli verdi.\""
   },
   Item_140206_Name = {
     Text = "Timbro del Collezionista: Saya"
@@ -5797,7 +5806,7 @@ Si sblocca dopo aver ottenuto l'illuvestito "Preludio dei mille suoni".
     Text = "Un ieri che non sbiadisce mai: Pharos"
   },
   Item_140570_StoryDesc = {
-    Text = "Progetto Semestrale Numero #34"
+    Text = "Curriculum #34"
   },
   Item_141152_Desc = {
     Text = "È risaputo che i pesci abissali crescono in modo sfrenato. Avere dimensioni mostruosamente esagerate è normale... Assomigliare agli esseri umani è anch'esso del tutto normale.\n\nCade almeno {s1}"
@@ -5938,7 +5947,7 @@ Si sblocca dopo aver ottenuto l'illuvestito "Preludio dei mille suoni".
     Text = "Dopo aver registrato questa Posse, puoi selezionare l'Abilità di posse: \"Il Vuoto\" durante la Formazione squadra.\n\nLascia che ti racconti la storia di tutto ciò che hai vissuto nella tua vita, non avrà più eco.\nCome l'acqua del mare che scorre negli abissi, per restarci per sempre."
   },
   Item_141174_Name = {
-    Text = "L'uomo vuoto"
+    Text = "Il Senz'anima"
   },
   Item_141174_StoryDesc = {
     Text = "Lascia che ti racconti la storia di tutto ciò che hai vissuto nella tua vita, non avrà più eco.\nCome l'acqua del mare che scorre negli abissi, per restarci per sempre."
@@ -6133,7 +6142,7 @@ Si sblocca dopo aver ottenuto l'illuvestito "Preludio dei mille suoni".
     Text = "Gabbia Vivente"
   },
   Item_141205_StoryDesc = {
-    Text = "Se i desideri potessero davvero avverarsi, Pontos avrebbe voluto che i commiati annunciassero il loro arrivo prima di presentarsi.\nI suoi genitori scomparvero in silenzio; in un tranquillo pomeriggio, sua sorella Leisha pagò un risciò, poi arrivò il lungo mostro di lamiera che lui ancora non conosceva, e tra odore di gasolio e fragore, raggiunse quella cittadina sul mare.\nLeisha non disse una parola sulla sorte dei genitori; dopo una violenta lite, lui si precipitò verso il porto impregnato di salsedine.\nI pescatori dagli occhi troppo distanti vendevano pesci dalle forme bizzarre, provenienti da abissi irraggiungibili per mano umana.\n\"Ehi, tieniti alla larga, questi pesci potrebbero essere Maledetti come le creature che li hanno catturati.\"\nUn passante abbassò la voce — nessuno voleva vedere quel bel giovane appena arrivato cacciarsi nei guai.\nLui sorrise all'altro per abitudine, ma Lo Sguardo cadde involontariamente su quella esca oscura e corrotta: la sua bocca spalancata era piena di denti aguzzi, orribile, Distorta, sfacciata, e una voce immaginaria narrava la vita di quella cosa morta.\nNei fondali bui e senza luce, essa seduceva, saccheggiava, non si fermava davanti a nulla; il suo corpo era una solida Gabbia Vivente che imprigionava la sua prole, i suoi amati, i suoi nemici e le sue prede.\nLe cose belle della sua vita avrebbero dovuto svanire in un istante, ma essa le aveva trattenute tutte — esse dimoravano nel suo corpo come sostrato, strette l'una all'altra, in Separazione mai.\nPontos scosse bruscamente la testa, guardandosi intorno con terrore tra i rumori assordanti che gli risuonavano nelle orecchie.\nLa voce svanì come un'onda; lui attribuì tutto a un momento di distrazione, ridendo interiormente della propria nevrosi.\nPoi, senza accorgersene, precipitò verso il Fato già scritto."
+    Text = "Se i desideri potessero davvero avverarsi, Pontos vorrebbe che gli addii si annunciassero prima di arrivare.\nI suoi genitori erano svaniti senza lasciare traccia. In un tranquillo pomeriggio, sua sorella Leisha noleggiò un risciò, che più tardi li condusse a un lungo colosso di ferro che puzzava di gasolio, sferragliante e ruggente, finché non lo sputò fuori in una cittadina sul mare.\nLeisha non fece parola di dove fossero finiti i loro genitori. Dopo un'aspra discussione, lui se ne andò su tutte le furie, precipitandosi verso il porto intriso della puzza di salmastro e pesce.\nLa gente di mare, dagli occhi innaturalmente distanti tra loro, vendeva bizzarri pesci pescati dagli abissi, profondità che nessuna forza umana avrebbe mai potuto raggiungere.\n\"Ehi, stammi lontano. Quei pesci potrebbero essere maledetti, proprio come le creature che li hanno catturati\", lo avvertì un passante a bassa voce.\nNessuno voleva vedere quel bel giovanotto appena arrivato cacciarsi nei guai.\nEgli sfoggiò il suo consueto sorriso disinvolto, ma il suo sguardo fu irresistibilmente attratto da un'esca scura e in decomposizione. Proprio sotto di essa giaceva una fauce spalancata, irta di denti aguzzi, orrenda e contorta, incurvata verso l'interno in un selvaggio disordine. Una voce spettrale mormorò dalle profondità della sua mente, raccontando la vita di quella creatura morta.\n<Italic:Giù negli abissi senza luce, attirava, depredava e non si fermava davanti a nulla. Il suo corpo era una fortezza, una gabbia vivente che intrappolava la sua prole, i suoi amanti, i suoi nemici e le sue prede.>\n<Italic:Tutte le cose belle della sua vita erano destinate a essere fugaci, ma essa le teneva tutte strette. Fece del proprio corpo il loro ricettacolo, fondendoli in un inseparabile, eterno abbraccio.>\nPontos scosse bruscamente la testa, guardandosi intorno terrorizzato tra un acuto ronzio alle orecchie.\nLa voce si ritirò come una marea. Liquidò l'intero episodio come una fugace allucinazione, deridendo in silenzio i propri nervi a fior di pelle.\nE così, del tutto ignaro, iniziò la sua discesa verso il destino predestinato."
   },
   Item_141206_Desc = {
     Text = "Non chiederti perché i pesci camminano sulla terraferma. Questo è Ebwynnos.\n\nCade almeno {s1}"
@@ -6804,25 +6813,7 @@ Si sblocca dopo aver ottenuto l'illuvestito "Preludio dei mille suoni".
     Text = "Curriculum - 35° periodo"
   },
   Item_143936_Name = {Text = "Taisui"},
-  Item_143937_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_143937_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_143938_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_143938_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
   Item_143939_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_143940_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_143940_Name = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   Item_144225_Desc = {
@@ -6834,541 +6825,10 @@ Si sblocca dopo aver ottenuto l'illuvestito "Preludio dei mille suoni".
   Item_144225_StoryDesc = {
     Text = "Taisui SR (Testo Segnaposto)"
   },
-  Item_144226_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144226_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144227_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144227_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144228_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144228_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144229_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144229_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144230_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144230_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144231_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144231_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144232_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144232_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144233_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144233_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144234_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144234_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144235_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144235_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144236_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144236_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144237_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144237_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144238_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144238_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144239_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144239_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144240_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144240_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144241_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144241_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144242_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144242_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144243_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144243_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144244_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144244_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144245_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144245_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144246_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144246_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144247_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144247_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144248_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144248_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144249_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144249_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144250_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144250_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144251_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144251_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144252_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144252_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144253_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144253_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144254_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144254_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
   Item_144255_Desc = {
     Text = "Si sblocca dopo aver ottenuto il Risvegliatore \"Taisui\""
   },
   Item_144255_Name = {Text = "Taisui"},
-  Item_144256_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144256_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144257_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144257_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144258_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144258_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144259_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144259_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144260_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144260_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144261_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144261_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144262_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144262_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144263_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144263_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144264_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144264_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144265_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144265_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144266_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144266_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144267_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144267_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144268_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144268_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144269_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144269_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144270_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144270_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144271_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144271_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144272_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144272_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144273_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144273_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144274_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144274_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144275_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144275_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144276_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144276_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144277_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144277_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144278_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144278_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144279_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144279_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144280_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144280_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144281_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144281_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144282_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144282_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144283_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144283_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144284_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144284_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144285_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144285_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
   Item_144286_Desc = {
     Text = "È la coscienza perduta di un'antica volontà. Mythag risveglia la coscienza del Risvegliatore attraverso misteriosi rituali; il Risvegliatore così illuminato aumenterà permanentemente le proprie capacità mentali.\nOttenuto come conversione quando si riceve Taisui in duplicato, utilizzato per attivare l'Illuminare di Taisui."
   },
@@ -7377,123 +6837,6 @@ Almeno {s1} oggetti al drop]]
   },
   Item_144286_StoryDesc = {
     Text = "Ottenuto come conversione quando si riceve Taisui in duplicato, utilizzato per attivare l'Illuminare di Taisui."
-  },
-  Item_144287_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144287_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144288_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144288_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144289_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144289_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144290_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144290_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144291_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144291_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144292_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144292_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144293_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144293_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144294_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144294_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144295_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144295_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144296_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144296_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144297_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144297_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144298_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144298_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_144299_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_144299_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   Item_144346_Desc = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
@@ -7531,8 +6874,16 @@ Almeno {s1} oggetti al drop]]
   Item_144521_StoryDesc = {
     Text = "Curriculum #36"
   },
+  Item_144522_Desc = {
+    Text = [[
+Disponibile dopo aver acquistato i "Temi Premium" nel "Curriculum".
+Un francobollo in edizione limitata emesso internamente da Mythag. Sembra implorare ogni collezionista che lo ottiene di squarciarlo, di farlo a pezzi.]]
+  },
   Item_144522_Name = {
     Text = "Timbro del Collezionista Premium: Leigh"
+  },
+  Item_144522_StoryDesc = {
+    Text = "Curriculum #38"
   },
   Item_144523_Name = {
     Text = "Timbro del Collezionista: Uvhash"
@@ -7544,19 +6895,19 @@ Almeno {s1} oggetti al drop]]
     Text = "Timbro del Collezionista: Helot-catena"
   },
   Item_145273_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1620"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145273_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145274_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1848"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145274_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145275_Desc = {
-    Text = "Il Leviatano si delizierà della tua ambizione e spietatezza, caro sfidante.\n\nDroppa almeno 1440"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145275_Name = {
     Text = "Sacrificio Cremisi"
@@ -7577,19 +6928,19 @@ Almeno {s1} oggetti al drop]]
     Text = "Nel giorno più straziante eppure appagante della sua vita, le lame di Lotan imperversarono come una tempesta contro il dio che le stava dinanzi. Nella tempesta, le sue grandi lame e la massa planetaria del Leviatano si frantumarono insieme, scheggia dopo scheggia.\nRegalò la Corona intrisa di sangue allo schiavo dell'ordine cavalleresco. In cambio, chiese una sola cosa: una nuova arma.\nAmmirato e terrorizzato, il nuovo re ordinò che le ossa del Leviatano fossero raccolte e forgiate in un paio di incomparabili lame d'osso. Lavorate e temprate giorno e notte dai migliori fabbri dei Sei Regni, i resti di una divinità morta rinacquero nelle mani di colei che l'aveva uccisa.\nUn degno rivale assistette un giorno a queste lame immortali. Il suo martello da guerra spezzò l'armatura di Lotan e le sue lame d'osso. Crepe a ragnatela percorsero la lama, schegge d'avorio che si dispersero nell'aria cremisi—proprio come nel giorno in cui aveva abbattuto il Leviatano. Credette di aver trovato un'apertura. Poi la vide rialzarsi dinanzi a lui. La lama che avrebbe dovuto essere spezzata gli trapassò il petto, bevendo il suo sangue, divorando la sua carne. Dalle fratture, nuove ossa eruppero—più affilate, più dense, schizzando verso l'esterno come spine selvatiche nel deserto. Sentì, con perfetta chiarezza, la propria vita essere masticata e inghiottita dalla lama forgiata d'osso.\nA quanto pare, la bestia divoratrice di stelle non era mai veramente morta. Dal momento in cui il loro patto fu sigillato, era diventata tutt'uno con lei. Ogni volta che Lotan alza le sue lame, spine d'osso erompono lungo i bordi, le loro punte affilate che stridono in un crudele trionfo.\nÈ la sua arma. Lei è il suo passo. Dall'inizio alla fine, lei e lui hanno condiviso la stessa fame. Legati come uno, sono immortali e insaziabili.\nE l'eterno campo di battaglia è la loro unica casa."
   },
   Item_145278_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1512"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145278_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145279_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1680"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145279_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145280_Desc = {
-    Text = "Il Leviatano si delizierà della tua ambizione e spietatezza, caro sfidante.\n\nDroppa almeno 1248"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145280_Name = {
     Text = "Sacrificio Cremisi"
@@ -7604,49 +6955,49 @@ Almeno {s1} oggetti al drop]]
     Text = "La tempesta si frantuma in rovina. La tempesta non guarda mai indietro."
   },
   Item_145282_Desc = {
-    Text = "Il Leviatano si delizierà della tua ambizione e spietatezza, caro sfidante.\n\nDroppa almeno 960"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145282_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145283_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1728"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145283_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145284_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1320"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145284_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145285_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1452"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145285_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145286_Desc = {
-    Text = "Il Leviatano si delizierà della tua ambizione e spietatezza, caro sfidante.\n\nDroppa almeno 1080"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145286_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145287_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1560"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145287_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145288_Desc = {
-    Text = "Il Leviatano si delizierà della tua ambizione e spietatezza, caro sfidante.\n\nDroppa almeno 1152"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145288_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145289_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 2016"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145289_Name = {
     Text = "Sacrificio Cremisi"
@@ -7661,19 +7012,19 @@ Almeno {s1} oggetti al drop]]
     Text = "Ottenuto tramite conversione quando si ottiene nuovamente Lotan: Cetarcon, utilizzato per attivare l'Illuminare di Lotan: Cetarcon."
   },
   Item_145291_Desc = {
-    Text = "Il Leviatano si delizierà della tua ambizione e spietatezza, caro sfidante.\n\nDroppa almeno 1440"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145291_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145292_Desc = {
-    Text = "Il Leviatano si delizierà della tua ambizione e spietatezza, caro sfidante.\n\nDroppa almeno 1056"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145292_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145293_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1320"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145293_Name = {
     Text = "Sacrificio Cremisi"
@@ -7682,31 +7033,31 @@ Almeno {s1} oggetti al drop]]
     Text = "Lotan: Cetarcon"
   },
   Item_145295_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1188"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145295_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145296_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1200"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145296_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145297_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1716"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145297_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145298_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1872"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145298_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145299_Desc = {
-    Text = "Il Leviatano si delizierà della tua ambizione e spietatezza, caro sfidante.\n\nDroppa almeno 1440"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145299_Name = {
     Text = "Sacrificio Cremisi"
@@ -7732,49 +7083,49 @@ Ricompensa del traguardo nell'evento "Il Gioco del Leviatano".
     Text = "Evento di Gameplay Lotan: Cetarchon"
   },
   Item_145302_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 2160"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145302_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145303_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1404"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145303_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145304_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1980"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145304_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145305_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1800"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145305_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145306_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1296"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145306_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145307_Desc = {
-    Text = "Il Leviatano si delizierà della tua ambizione e spietatezza, caro sfidante.\n\nDroppa almeno 1344"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145307_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145308_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1584"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145308_Name = {
     Text = "Sacrificio Cremisi"
   },
   Item_145309_Desc = {
-    Text = "Leviatano si rallegrerà della tua ambizione e spietatezza, caro sfidante.\n\nFornisce almeno 1584"
+    Text = "Il Leviatano apprezzerà la tua ambizione e spietatezza, caro sfidante.\n\nNe ottieni almeno {s1}"
   },
   Item_145309_Name = {
     Text = "Sacrificio Cremisi"
@@ -7796,7 +7147,7 @@ Ricompensa del traguardo nell'evento "Il Gioco del Leviatano".
     Text = "Curriculum #36"
   },
   Item_145970_Desc = {
-    Text = "Dopo aver registrato questa Posse, puoi selezionare l'Abilità di Posse: \"Ciò che Non è Menzogna\" durante la formazione.\n\nCon essa, il serpente intriso di peccato tentò i puri e gli ignari nell'Eden; con essa, la regina divorata dall'invidia ingannò la principessa candida e innocente; con essa, un mortale armato di nient'altro che astuzia superò la cacciatrice dei boschi.\nEppure questa cosa non è una menzogna.\nÈ solo quel piccolo, indicibile desiderio annidato in fondo al cuore di ogni essere umano."
+    Text = "Dopo aver registrato questa Posse, puoi selezionare l'Abilità di posse: \"Ciò che Non è Menzogna\".\n\nIl serpente malvagio un tempo lo usò per ingannare gli esseri umani innocenti e ignari dell'Eden, la regina colma di gelosia lo usò per ingannare la principessa candida come la Neve, e perfino i mortali dotati di mera saggezza riuscirono, grazie ad esso, a vincere la corsa contro i cacciatori delle Terre Selvagge.\nMa questo oggetto non è una menzogna.\nÈ solo quel desiderio nel profondo del cuore che non si può pronunciare ad alta voce."
   },
   Item_145970_Name = {
     Text = "Ciò che Non è Menzogna"
@@ -7823,516 +7174,6 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   },
   Item_146539_Name = {
     Text = "Speciale Traguardo·Regno Astrale VI"
-  },
-  Item_146668_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146668_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146669_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146669_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146670_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146670_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146671_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146671_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146672_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146672_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146673_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146673_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146674_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146674_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146675_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146675_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146676_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146676_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146677_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146677_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146678_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146678_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146679_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146679_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146680_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146680_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146681_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146681_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146682_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146682_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146683_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146683_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146684_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146684_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146685_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146685_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146686_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146686_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146687_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146687_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146688_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146688_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146689_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146689_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146690_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146690_Name = {
-    Text = "Con la Chiave d'Argento: Genesi Ogier"
-  },
-  Item_146690_StoryDesc = {
-    Text = "Attività di gioco Genesi Ogier"
-  },
-  Item_146691_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146691_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146692_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146692_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146693_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146693_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146694_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146694_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146695_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146695_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146696_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146696_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146697_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146697_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146698_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146698_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146699_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146699_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146700_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146700_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146701_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146701_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146702_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146702_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146703_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146703_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146704_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146704_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146705_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146705_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146706_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146706_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146707_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146707_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146708_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146708_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146709_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146709_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146710_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146710_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146711_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146711_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146712_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146712_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146713_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146713_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146714_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146714_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146715_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146715_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146716_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146716_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146717_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146717_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146718_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146718_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146719_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146719_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146720_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146720_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146721_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146721_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146722_Desc = {
-    Text = [[
-Testo Temporaneo
-
-Almeno {s1} oggetti al drop]]
-  },
-  Item_146722_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146872_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146872_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_146947_Desc = {
-    Text = "Dopo aver registrato questa Posse, è possibile selezionare l'abilità di posse: \"Nuovo Capitolo Permanente\" durante la formazione della squadra.\n\nIndipendentemente da com'era ieri, quando il Sole sorge di nuovo, volta la pagina della storia al capitolo successivo — sarà un nuovo inizio."
-  },
-  Item_146947_Name = {
-    Text = "Nuovo Capitolo Permanente"
-  },
-  Item_146947_StoryDesc = {
-    Text = "Qualunque cosa sia accaduta ieri, quando il sole sorge di nuovo, volta la pagina della storia: sarà un capitolo tutto nuovo."
   },
   Item_147220_Desc = {
     Text = [[
@@ -9100,6 +7941,2215 @@ Almeno {s1} oggetti al drop]]
   Item_148484_Name = {
     Text = "Piuma d'Onice"
   },
+  Item_148637_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148637_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148638_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148638_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148639_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148639_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148640_Desc = {
+    Text = "Una medaglia al valore nascosta nel punto più profondo dell'armatura. Reliquia di un regno caduto, ha ormai perso del tutto il suo valore originale e non può che finire nelle tasche di un avido mercante."
+  },
+  Item_148640_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148641_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148641_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148642_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148642_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148643_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148643_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148644_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148644_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148645_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148645_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148646_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148646_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148647_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148647_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148648_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148648_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148649_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148649_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148650_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148650_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148651_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148651_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148652_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148652_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148653_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148653_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148654_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148654_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148655_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148655_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148656_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148656_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148657_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148657_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148658_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148658_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148659_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148659_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148660_Desc = {
+    Text = "Amplifica lo Scudo e la Potenza conferiti dall'\"Esaltazione\" del portatore e fornisce più Scudo e Potenza quando si usa la \"Difesa\"."
+  },
+  Item_148660_Name = {
+    Text = "Sempre verso il Sole"
+  },
+  Item_148660_StoryDesc = {
+    Text = "\"Metti la corona per bene — questa è la tua cerimonia di investitura, mio caro piccolo cavaliere.\"\nQuando le margherite fiorivano nei prati, c'erano sempre soldati sfaccendati che, con il pretesto di fare la guardia, trascinavano il giovane ragazzo a vagabondare da queste parti.\nUn ornamento intrecciato con i fiori più comuni del Ducato d'Aquitania, posato delicatamente su capelli dorati.\n\"Mio signore, forse… dovremmo allenarci?\"\nIl ragazzo disse questo, eppure raddrizzò obbedientemente la corona di fiori bianchi.\nQueste piante delicate, sempre inondate di luce, erano anche simboli di speranza nella terra natale del ragazzo.\n\nQuando riaprì gli occhi, quelle immagini vivide e luminose erano svanite.\nI cavalli da guerra nitrivano, i nemici avanzavano con disprezzo, e in mezzo a migliaia di soldati, lui era solo.\nPoi, il frastuono stridente cessò di colpo—\nUna marea nera si riversò nella sua anima.\nA seguirla venne il suono lacerante di una lancia che squarciava la carne, lo scorrere del sangue, il lamento dei nemici.\nIl disprezzo su quei volti svanì senza lasciare traccia, sostituito da una paura travolgente e dalla ritirata.\nE il ragazzo alzò la mano meccanicamente — affondò, ritirò, alzò di nuovo.\nFinché l'ultimo soldato cadde.\nPolvere e fumo inghiottirono innumerevoli volti, i resti di conquistatori e conquistati ammucchiati sul terreno, indistinguibili gli uni dagli altri.\n\nUn'ombra si avvolse attorno alla sua spina dorsale, sogghignando: \"Continua. Lascia cadere la tua lancia, solo un'altra volta.\"\n\"Tra guardiano e distruttore, c'è sempre stata solo una linea sottile. Ora, hai fatto la tua scelta.\"\n\nL'oscurità avvolse il cielo, il sangue impregnò la terra.\nGuardò verso la campagna lontana — in una sola breve notte, aveva perso per sempre i suoi colori di un tempo.\nIl vento sollevò l'orlo dei vestiti del ragazzo e soffiò su quella striscia d'erba che in qualche modo era sopravvissuta.\nNella notte silenziosa, in un angolo ignoto persino ai demoni, una traccia di bianco puro, appena percettibile, aleggiava ancora nel profondo dei suoi occhi.\nEra l'ultima margherita di questa terra, che cresceva in silenzio in un luogo che nessuno si curava di notare.\nSebbene macchiata di rosso, con lo stelo piegato, non era ancora caduta."
+  },
+  Item_148661_Name = {
+    Text = "Genesi: Ogier"
+  },
+  Item_148662_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148662_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148663_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148663_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148664_Desc = {
+    Text = "È la coscienza perduta di un'antica volontà. Mythag ispira la coscienza del Risvegliatore attraverso un rituale misterioso, aumentandone permanentemente le capacità spirituali.\nOttenuto dalla conversione delle copie di Spergiuro · Ogier, serve ad attivare l'Illuminare di Spergiuro · Ogier."
+  },
+  Item_148664_Name = {
+    Text = "Frammento·Spergiuro·Ogier"
+  },
+  Item_148664_StoryDesc = {
+    Text = "Ottenuto convertendo i duplicati di Spergiuro · Ogier, usato per attivare l'Illuminare di Spergiuro · Ogier."
+  },
+  Item_148665_Desc = {
+    Text = "Ruota del destino con attributo Tasso di Crit."
+  },
+  Item_148665_Name = {
+    Text = "I giorni passati come un'ombra"
+  },
+  Item_148665_StoryDesc = {
+    Text = "Una pestilenza senza nome divorava città e villaggi, i guerrafondai massacravano liberamente nel caos, e una sinfonia di ferro e sangue ribolliva fino alla follia.\nPer paura, o sfruttando la paura.\nLa paura è un nemico invisibile, un nemico antico, un nemico letale.\nEra un cavaliere indegno — era stato sconfitto dalla paura.\n\nEppure il voto un tempo solennemente giurato risuonava ancora nelle sue orecchie, anno dopo anno, attraverso una terra natale già ridotta a nulla.\n\"Tratterò i deboli con misericordia, affronterò i forti con coraggio.\"\nLa notte celava le orme di chi faceva del male, fiumi di urla e pianti sommergevano strade e vicoli, le folle come un gregge di pecore in preda al panico.\n\"Mi opporrò ai malvagi senza riserve, combatterò per chi non può combattere.\"\nPunte di lancia macchiate di sangue, scudi d'argento corrosi dalla ruggine, l'ombra sorrideva soddisfatta, uno stormo di corvi volteggiava in alto, un bagliore diabolico guizzava nelle loro pupille.\n\"Aiuterò chi ha bisogno del mio aiuto.\"\n\"È lui, è arrivato.\" La gente mormorava sottovoce, la paura deformava i loro volti, \"Il mostro vuoto, lo spettro vendicativo, tornato dalle profondità della morte per trascinare i suoi nemici nel pantano nero del risentimento.\"\nEra lui. Non aveva dimenticato — non aveva mai dimenticato.\n\nPerché persistere? Se tutte le cose devono perire alla fine, persino la gloria e la fede.\nPerché ritirarsi? Poiché non importa quanto il destino si faccia beffe, si può solo chinare il capo e cedere.\nÈ forse solo per essere fedeli alla fedeltà, per dedicarsi alla dedizione?\nL'ultimo cavaliere del Ducato chiedeva invano, la sua anima desolata quanto il suo corpo spezzato, il residuo immondo della paura scorreva senza freni, confluendo in un oceano di distruzione.\nEppure il petto vuoto rimase silenzioso, e la risposta perduta era ancora irrintracciabile."
+  },
+  Item_148666_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148666_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148667_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148667_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148668_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148668_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148669_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148669_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148670_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148670_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148671_Desc = {
+    Text = "Dopo aver registrato questa Posse, è possibile selezionare l'abilità di posse: \"Nuovo Capitolo Permanente\" durante la formazione della squadra.\n\nIndipendentemente da com'era ieri, quando il Sole sorge di nuovo, volta la pagina della storia al capitolo successivo — sarà un nuovo inizio."
+  },
+  Item_148671_Name = {
+    Text = "Nuovo Capitolo Permanente"
+  },
+  Item_148671_StoryDesc = {
+    Text = "Qualunque cosa sia accaduta ieri, quando il sole sorge di nuovo, volta la pagina della storia: sarà un capitolo tutto nuovo."
+  },
+  Item_148672_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148672_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148673_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148673_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148674_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148674_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148675_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148675_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148676_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148676_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148677_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148677_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148678_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148678_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148679_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148679_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148680_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148680_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148681_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148681_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148682_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148682_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148683_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148683_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148684_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148684_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148685_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148685_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148686_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148686_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148687_Desc = {
+    Text = "Ricompensa obiettivo dell'evento «La magia delle storie».\n«Per quanto mi impegni... questa melma nera non viene via.»"
+  },
+  Item_148687_Name = {
+    Text = "Con la Chiave d'Argento: Spergiuro·Ogier"
+  },
+  Item_148687_StoryDesc = {
+    Text = "Evento di gioco di Spergiuro · Ogier"
+  },
+  Item_148688_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148688_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148689_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148689_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148690_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148690_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148691_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148691_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148692_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148692_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148693_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148693_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148694_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148694_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148695_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148695_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148696_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148696_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_148697_Desc = {
+    Text = "Si sblocca dopo aver ottenuto il Risvegliatore \"Spergiuro · Ogier\""
+  },
+  Item_148697_Name = {
+    Text = "Genesi: Ogier"
+  },
+  Item_148698_Desc = {
+    Text = "Una medaglia d'onore, nascosta tra le pieghe più profonde della sua armatura. Reliquia di un regno caduto, il suo valore è ormai del tutto svanito: adatta solo alla tasca di un avido mercante ambulante.\n\nRilascia almeno {s1}"
+  },
+  Item_148698_Name = {
+    Text = "Medaglia del passato"
+  },
+  Item_150480_Name = {Text = "Rosa"},
+  Item_150810_Desc = {
+    Text = "\"Quando cresceranno questi piccoletti...\""
+  },
+  Item_150810_EmojiName = {
+    Text = "Irrigazione"
+  },
+  Item_150810_Name = {
+    Text = "Salvador-Irrigazione"
+  },
+  Item_150810_StoryDesc = {
+    Text = "Curriculum #38"
+  },
+  Item_150811_Desc = {
+    Text = "\"Uuuuh, non picchiarmi più!\""
+  },
+  Item_150811_EmojiName = {
+    Text = "Basta combattere"
+  },
+  Item_150811_Name = {
+    Text = "Custode·Basta combattere"
+  },
+  Item_150811_StoryDesc = {
+    Text = "Programma #39"
+  },
+  Item_150812_Desc = {
+    Text = "\"Osi disobbedire a me, che brandisco la Lama di Mythag?\""
+  },
+  Item_150812_EmojiName = {
+    Text = "Maestosità"
+  },
+  Item_150812_Name = {
+    Text = "FKeeper·Maestosità"
+  },
+  Item_150812_StoryDesc = {
+    Text = "Programma #40"
+  },
+  Item_150813_Desc = {
+    Text = "\"Il tornado distrugge il Duello di Fase!\""
+  },
+  Item_150813_EmojiName = {Text = "Tornado"},
+  Item_150813_Name = {
+    Text = "Mouchette·Tornado"
+  },
+  Item_150813_StoryDesc = {
+    Text = "Programma #40"
+  },
+  Item_150814_Desc = {
+    Text = "\"Osi disobbedire a me, che brandisco la Lama di Mythag?\""
+  },
+  Item_150814_EmojiName = {
+    Text = "Maestosità"
+  },
+  Item_150814_Name = {
+    Text = "MKeeper·Maestosità"
+  },
+  Item_150814_StoryDesc = {
+    Text = "Programma #40"
+  },
+  Item_150815_Desc = {
+    Text = "\"È davvero troppo, bisogna farne subito notizia!\""
+  },
+  Item_150815_EmojiName = {Text = "Foto"},
+  Item_150815_Name = {
+    Text = "Hannah·Foto"
+  },
+  Item_150815_StoryDesc = {
+    Text = "Programma #39"
+  },
+  Item_150816_Desc = {
+    Text = "\"Mmh… sto ascoltando…\""
+  },
+  Item_150816_EmojiName = {Text = "\"Lavoro\""},
+  Item_150816_Name = {
+    Text = "Tulu·\"Lavoro\""
+  },
+  Item_150817_Desc = {
+    Text = "\"Uuuuh, non picchiarmi più!\""
+  },
+  Item_150817_EmojiName = {
+    Text = "Basta combattere"
+  },
+  Item_150817_Name = {
+    Text = "MKeeper·Basta combattere"
+  },
+  Item_150817_StoryDesc = {
+    Text = "Programma #39"
+  },
+  Item_150818_Desc = {
+    Text = "\"Diamo un'occhiata al tuo Destino di oggi.\""
+  },
+  Item_150818_EmojiName = {
+    Text = "Divinazione"
+  },
+  Item_150818_Name = {
+    Text = "Arachne·Divinazione"
+  },
+  Item_150818_StoryDesc = {
+    Text = "Programma #40"
+  },
+  Item_150819_Desc = {
+    Text = "\"Indovina cosa ti sei dimenticato?\""
+  },
+  Item_150819_EmojiName = {
+    Text = "Brutte notizie"
+  },
+  Item_150819_Name = {
+    Text = "\"24\"·Brutte notizie"
+  },
+  Item_150819_StoryDesc = {
+    Text = "Programma #39"
+  },
+  Item_150820_Desc = {
+    Text = "\"Stai lontano da me...\""
+  },
+  Item_150820_EmojiName = {Text = "Disprezzo"},
+  Item_150820_Name = {
+    Text = "Xu-Disprezzo"
+  },
+  Item_150820_StoryDesc = {
+    Text = "Curriculum #38"
+  },
+  Item_150821_Desc = {
+    Text = "\"Uuuuh, non picchiarmi più!\""
+  },
+  Item_150821_EmojiName = {
+    Text = "Basta combattere"
+  },
+  Item_150821_Name = {
+    Text = "FKeeper·Basta combattere"
+  },
+  Item_150821_StoryDesc = {
+    Text = "Programma #39"
+  },
+  Item_150822_Desc = {
+    Text = "\"Osi disobbedire a me, che brandisco la Lama di Mythag?\""
+  },
+  Item_150822_EmojiName = {
+    Text = "Maestosità"
+  },
+  Item_150822_Name = {
+    Text = "Custode·Maestosità"
+  },
+  Item_150822_StoryDesc = {
+    Text = "Programma #40"
+  },
+  Item_150823_Desc = {
+    Text = "\"D'accordo, ho capito, ecco com'è~\""
+  },
+  Item_150823_EmojiName = {Text = "Intervista"},
+  Item_150823_Name = {
+    Text = "Hannah·Intervista"
+  },
+  Item_150824_Desc = {
+    Text = "\"Cosa sta facendo il padrone?\""
+  },
+  Item_150824_EmojiName = {Text = "Sbirciata"},
+  Item_150824_Name = {
+    Text = "Lily·Sbirciata"
+  },
+  Item_150825_Desc = {
+    Text = "\"Ma ti senti quando parli?\""
+  },
+  Item_150825_EmojiName = {Text = "Perplesso"},
+  Item_150825_Name = {
+    Text = "Doll-Perplesso"
+  },
+  Item_150825_StoryDesc = {
+    Text = "Curriculum #38"
+  },
+  Item_150826_Desc = {
+    Text = "\"Aspetta, questo è…\""
+  },
+  Item_150826_EmojiName = {Text = "Scopri"},
+  Item_150826_Name = {
+    Text = "William·Scopri"
+  },
+  Item_150827_Desc = {
+    Text = "\"Ti osserverò per sempre…\""
+  },
+  Item_150827_EmojiName = {Text = "Sguardo"},
+  Item_150827_Name = {
+    Text = "Tohuwabohu·Sguardo"
+  },
+  Item_151259_Desc = {
+    Text = "Una Ruota del destino versatile: giocarla permette di ottenere Arithmetica, tenerla in mano accumula risorse di Guarigione della Vita e di Aliemus, e fornisce una Rinascita."
+  },
+  Item_151259_Name = {
+    Text = "Più oscuro dell'oscurità"
+  },
+  Item_151259_StoryDesc = {
+    Text = "O tu che dormi nell'oscurità, ascolta la mia chiamata.\nIl mondo che un tempo conoscevi è assediato da una tenebra chiamata Oblio. Il caos silenzioso sta divorando ogni traccia della tua esistenza.\nDal lontano passato, prima ancora che nascesse la terra, fino a questo preciso istante—\nattraverso gli oltre tre secoli trascorsi dal Grande Diluvio, la marea nera ha raggiunto ogni luogo senza risparmiare alcunché.\nScorre sulla tua anima, lasciando gocce lucenti d'Argento.\nEsse sono la luce che guida il cammino.\nPreghiamo per il tuo risveglio, per il tuo legame con coloro che indicano la via.\nPreghiamo affinché lo splendore della tua anima diventi la roccia fondamentale della civiltà: fondamenta che resistono oltre l'oscurità, fino all'immortalità.\nChe la Chiave d'Argento ci guidi."
+  },
+  Item_151262_Desc = {
+    Text = "Sblocca e completa tutti gli incarichi per riscattare ricompense extra"
+  },
+  Item_151262_Name = {
+    Text = "Nato nell'oscurità"
+  },
+  Item_151334_Desc = {
+    Text = "Acquista per ottenere tutte le ricompense sbloccate nel tempo"
+  },
+  Item_151334_Name = {
+    Text = "L'ora della strega furtiva"
+  },
+  Item_151337_Desc = {
+    Text = "Disponibile in \"L'ora della strega furtiva\".\n\"Il tempo e lo spazio sono fatti di minuscole bolle sferiche. Non far scoppiare la piccola bolla soffiata dal Dio@2Rospo, o il veleno della strega ti farà pentire.\""
+  },
+  Item_151337_Name = {
+    Text = "Non bussare"
+  },
+  Item_151337_StoryDesc = {
+    Text = "Evento di pre-ordine della versione V2.6.2"
+  },
+  Item_151409_Desc = {
+    Text = [[
+Testo temporaneo.
+Utilizzato per aumentare la risonanza del Custode nell'evento di indagine "Testo temporaneo".]]
+  },
+  Item_151409_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_151695_Desc = {
+    Text = "Dopo aver registrato questa Posse, puoi selezionare l'Abilità di posse: \"Malvagità notturna\" durante la formazione della squadra\nDopo il calar della notte, il cappello emetteva una risatina gracchiante e orribile. «L'amore», diceva, «è un veleno che ti fa scoppiare le viscere e marcire la pancia»."
+  },
+  Item_151695_Name = {
+    Text = "Male Notturno"
+  },
+  Item_151695_StoryDesc = {
+    Text = "Dopo il tramonto, il cappello emetteva una risatina gracchiante e orribile. «L’amore», diceva, «è un veleno che ti fa scoppiare le viscere e imputridire la pancia»."
+  },
+  Item_151696_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151696_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151697_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151697_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151698_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151698_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151699_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151699_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151700_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Tenebroso: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente."
+  },
+  Item_151700_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151701_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151701_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151702_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151702_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151703_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151703_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151704_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151704_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151705_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151705_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151706_Desc = {
+    Text = "Si sblocca dopo aver ottenuto il Risvegliatore \"Vivian\""
+  },
+  Item_151706_Name = {Text = "Vivian"},
+  Item_151707_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151707_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151708_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151708_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151709_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151709_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151710_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151710_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151711_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151711_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151712_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151712_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151713_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Damigella Rospo: di notte puoi legarti a un altro giocatore, che morirà d'amore per te... Probabilmente."
+  },
+  Item_151713_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151714_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151714_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151715_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151715_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151716_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151716_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151717_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151717_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151718_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151718_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151719_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151719_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151720_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151720_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151721_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151721_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151722_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151722_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151723_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151723_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151724_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151724_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151725_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151725_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151726_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151726_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151727_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151727_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151728_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151728_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151729_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151729_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151730_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151730_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151731_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151731_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151732_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151732_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151733_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151733_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151734_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore quando vuoi... Probabilmente."
+  },
+  Item_151734_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151735_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151735_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151736_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151736_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151737_Desc = {
+    Text = "Potenzia l'applicazione di Corrosione del portatore e il Recupero PV fisso della sua Esaltazione. Genera una grande quantità di FOR temporanea quando il portatore sprigiona la propria Esaltazione."
+  },
+  Item_151737_Name = {
+    Text = "L'enigma del veggente"
+  },
+  Item_151737_StoryDesc = {
+    Text = "Vivian non apparteneva a quella gente, e lo sapeva fin da piccola. Le loro menti erano troppo lente e si preoccupavano di troppe cose. Probabilmente avrebbe potuto gestire tutta quella faccenda intricata di chi fosse imparentato con chi e di chi non parlasse con chi quella settimana, ma erano le cose meno, MENO importanti del mondo.\n\nDi tanto in tanto, uno strano pensiero le affiorava in testa. Il mondo era un enorme calderone, e tutto il resto erano ingredienti per una pozione. Distillalo, e ottieni l'onore. Congelalo, e ottieni la storia. Mescolalo per bene, e ottieni l'amore. E alla fine, dopo moltissimo tempo, ciò che avevi preparato era un'eternità di amarezza.\n\nAltrimenti perché tutto ciò che è piacevole dovrebbe farti male, e ogni ricompensa degna di essere ottenuta richiedere più sofferenze di quante chiunque possa immaginare?\n\nL'unica cosa dolce e affidabile al mondo era il sonno, il salario minimo più facile che qualunque creatura vivente potesse guadagnarsi.\n\nPerciò, quando fu scelta dall'antico tempio sacro di Aequidan, non ne fu affatto sorpresa.\n\nOdiava così tanto avere a che fare con le persone che, naturalmente, ci si aspettava che usasse il potere del Veggente per preparare la miseria.\n\nElisir o Veleno. Scegli da che parte stare. Poi, una volta nella vita, potrai scegliere l'altra.\n\n«È un'offerta che capita una volta sola nella vita, sai.»\n\nDalle ombre, il Veggente emise una risatina gorgogliante.\n\nScelse l'Elisir.\n\nIl Veggente, ora costretto a condividere con lei il Suo potere, le balzò tra le braccia, gracidando furioso.\n\n«Mi hai ingannato! Piccola impostora bifronte! Con quella vena cupa che ti tieni nascosta, avresti dovuto scegliere il veleno senza pensarci due volte! Avresti dovuto passare tutta la vita a inoltrarti sempre più giù per sentieri proibiti, diventare una strega il cui nome metteva in fuga la gente, poi imbatterti nell'unica persona capace di redimere la tua anima, commuoverti profondamente e infine usare la tua unica occasione per preparare un elisir e salvarla.»\n\n«E poi ti avrei detto che l'occasione era falsa, e sareste morti entrambi disperati. Era così che doveva andare!»\n\n«Quindi, qualunque parte avessi scelto, avrei potuto preparare solo veleno?»\n\n«Ma certo che no. Questo è un contratto autentico. Neanche io posso infrangerlo.»\n\n«Allora... significa che non ho nemmeno una possibilità di preparare del veleno?»\n\nIl Veggente non disse nulla. Beh, la possibilità era ancora lì. Quando qualcuno che aveva passato tutta la vita a preparare elisir avesse finalmente deciso di distillare una sola goccia d'amarezza...\n\nAh, sarebbe stato di certo un veleno magnifico."
+  },
+  Item_151738_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151738_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151739_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151739_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151740_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151740_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151741_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151741_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151742_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151742_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151743_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151743_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151744_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151744_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151745_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151745_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151746_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151746_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151747_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151747_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151748_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151748_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151749_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151749_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151750_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151750_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151751_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151751_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151752_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151752_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151753_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151753_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151754_Desc = {
+    Text = "La coscienza perduta di un'antica volontà. Mythag illumina la coscienza dei Risvegliatori attraverso un misterioso rituale, e il Risvegliatore illuminato otterrà potenziamenti permanenti.\nSi converte ottenendo un duplicato di Vivian. Attiva le Illuminazioni di Vivian."
+  },
+  Item_151754_Name = {
+    Text = "Frammento·Vivian"
+  },
+  Item_151754_StoryDesc = {
+    Text = "Ottenuto convertendo i duplicati di Vivian, usato per attivare l'Illuminare di Vivian."
+  },
+  Item_151755_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151755_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151756_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151756_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151757_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151757_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151758_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151758_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151759_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151759_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151760_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151760_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151761_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151761_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151762_Desc = {
+    Text = "Ricompensa obiettivo dell'evento «E poi non rimase nessuno».\n«Niente faccende noiose? Meraviglioso. Vado subito a dormire.»"
+  },
+  Item_151762_Name = {
+    Text = "Con la Chiave d'Argento: Vivian"
+  },
+  Item_151762_StoryDesc = {
+    Text = "Evento di gioco di Vivian"
+  },
+  Item_151763_Desc = {
+    Text = "Ruota del destino con attributo Tasso di Crit."
+  },
+  Item_151763_Name = {
+    Text = "Lei e la cavità del suo albero"
+  },
+  Item_151763_StoryDesc = {
+    Text = "A Zvil Vivian non era mai piaciuta. Odiava tutto della sorella maggiore: dal suo nome noioso al fatto che avesse avuto la sfrontatezza di nascere qualche anno prima, per non parlare della sua detestabile personalità bifronte.\n\nZvil non riusciva a capire come le fosse capitata una sorella così. Di tanto in tanto, dopo una sessione particolarmente estenuante di convenevoli, sentiva Vivian borbottare e lamentarsi dietro la porta della sua camera. Ma per la maggior parte del tempo Vivian era così, così gentile e premurosa con tutti. Tutti tranne Zvil.\n\n«Zvil, mia cara sorellina.»\n\nVivian la tirò fuori dalla cavità dell'albero con una mano. Zvil si dimenò come un ragno saltatore che aveva fatto pessime scelte di vita e agitava tutte le zampe per protestare. Rossa in viso per l'umiliazione e la rabbia, si contorse e strillò.\n\n«Non andrò mai più a quelle lezioni noiose! Non voglio sentire un'altra parola! Tanto tu sei la più grande e la più intelligente. Finirò in qualche feudo minuscolo, a vivere in una misera cavità d'albero, passando tutta la vita a mangiare, giocare nel fango e dormire. Perché non cominciare subito?»\n\n«Non puoi fare i capricci solo perché alla tua età non hai imparato quanto avevo imparato io alla tua. E di certo non puoi rubarmi il mio sogno di vita.»\n\nGli occhi di Zvil si spalancarono.\n\n«Nascondermi in una cavità d'albero è il MIO piano. Tu sei affascinata da decreti fiscali e leggi da quando avevi quattro anni. Quanta parte della tua paghetta per i vestiti spendi di nascosto ogni anno per la gente comune? Li ami davvero. Io davvero non li sopporto.»\n\n«E non credere che farò favoritismi. Se i miei fratelli e le mie sorelle vogliono quella corona ridicolmente pesante... ognuno di voi dovrà divorare altrettanti libri e sopportare altrettanta miseria.»\n\n«Ma farò tutto il possibile. Vi insegnerò tutto quello che so. Vi proteggerò e vi aiuterò, fino al giorno in cui Madre e Padre avranno bisogno che uno di voi salga al trono e il migliore di voi sarà pronto.»\n\n«E quando quel giorno arriverà, correrò nella mia cavità d'albero, felicissima, senza fermarmi neanche un secondo, e non ne uscirò mai più. Voi lascerete regolarmente all'ingresso tutto ciò di cui ho bisogno, poi ve ne andrete il più lontano possibile.»\n\n...\n\nMolti anni dopo, lontano dalla sua terra natale, Zvil e il suo popolo costruirono un piccolo nuovo paese che non compare in nessun libro.\n\nA volte, nei pomeriggi d'autunno, fissava una cavità d'albero e si perdeva nei pensieri.\n\nAveva sempre la sensazione di aver dimenticato qualcosa. Ed era ovvio: quel potere oscuro aveva fatto dimenticare a tutti quel paese e tutti coloro che erano rimasti in quel palazzo.\n\nAveva dimenticato una principessa di nome Vivian.\n\nVivian era la peggiore principessa del mondo. Era intelligente, elegante e garbata.\n\nVivian era la migliore principessa del mondo. Era maleducata, pigra e faceva ciò che le pareva.\n\nVivian si fece ridurre a una pentola di zuppa."
+  },
+  Item_151764_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151764_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151765_Name = {Text = "Vivian"},
+  Item_151766_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151766_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151767_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151767_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151768_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151768_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151769_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151769_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151770_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151770_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151771_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151771_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151772_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151772_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_151773_Desc = {
+    Text = "Un gettone che rappresenta il tuo ruolo nel gioco. Sei l'affascinante Rospo Ammaliatore: di notte puoi stringere un legame con un altro giocatore, che morirà d'amore per te... Probabilmente.\n\nNe ottieni almeno {s1}."
+  },
+  Item_151773_Name = {
+    Text = "Gettone Belle Rospo"
+  },
+  Item_151774_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151774_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151775_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il tirannico Re Rospo Pallido: puoi trascinare con te un altro giocatore a tuo piacimento... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151775_Name = {
+    Text = "Gettone Rospo Pallido"
+  },
+  Item_151776_Desc = {
+    Text = [[
+Un gettone che rappresenta il tuo ruolo nel gioco. Sei il sinistro Re Rospo Funesto: quando vieni accusato, puoi trascinare con te un altro giocatore... Probabilmente.
+
+Ne ottieni almeno {s1}.]]
+  },
+  Item_151776_Name = {
+    Text = "Gettone Rospo Crudele"
+  },
+  Item_152378_Desc = {
+    Text = "Dopo aver registrato questa Posse, puoi selezionare l'abilità di posse: \"Testo temporaneo\" durante la composizione della squadra.\n\nTesto temporaneo"
+  },
+  Item_152378_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152378_StoryDesc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152379_Desc = {
+    Text = [[
+Disponibile in "Testo Temporaneo".
+"Testo Temporaneo"]]
+  },
+  Item_152379_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152379_StoryDesc = {
+    Text = "Evento di preordine versione V2.7"
+  },
+  Item_152380_Desc = {
+    Text = "Acquista per ottenere tutte le ricompense sbloccate nel tempo"
+  },
+  Item_152380_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152665_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152665_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152666_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152666_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152667_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152667_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152668_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152668_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152669_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152669_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152670_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152670_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152671_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152671_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152672_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152672_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152673_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152673_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152674_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152674_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152675_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152675_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152676_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152676_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152677_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152677_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152678_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152678_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152679_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152679_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152680_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152680_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152681_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152681_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152682_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152682_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152683_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152683_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152684_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152684_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152685_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152685_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152686_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152686_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152687_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152687_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152688_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152688_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152689_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152689_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152690_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152690_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152691_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152691_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152692_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152692_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152693_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152693_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152694_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152694_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152695_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152695_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152696_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152696_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152697_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152697_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152698_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152698_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152699_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152699_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152700_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152700_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152701_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152701_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152702_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152702_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152703_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152703_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152704_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152704_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152705_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152705_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152706_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152706_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152707_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152707_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152708_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152708_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152709_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152709_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152710_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152710_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152711_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152711_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152712_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152712_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152713_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152713_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152714_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152714_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152715_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152715_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152716_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152716_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152717_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152717_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152718_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152718_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152719_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_152719_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_152843_Name = {
+    Text = "Ieri Che Non Svanisce: Wanda"
+  },
+  Item_152844_Name = {
+    Text = "Ieri Che Non Svanisce: Arachne"
+  },
+  Item_152845_Name = {
+    Text = "Ieri Che Non Svanisce: Winkle"
+  },
+  Item_152846_Name = {
+    Text = "Ieri Che Non Svanisce: Daffodil"
+  },
+  Item_152847_Name = {
+    Text = "Ieri Che Non Svanisce: Jenkin"
+  },
+  Item_152848_Name = {
+    Text = "Ieri Che Non Svanisce: Clementine"
+  },
+  Item_152849_Name = {
+    Text = "Ieri Che Non Svanisce: Erica"
+  },
+  Item_152850_Name = {
+    Text = "Ieri Che Non Svanisce: Castor"
+  },
+  Item_152851_Name = {
+    Text = "Ieri Che Non Svanisce: Horla"
+  },
+  Item_152852_Desc = {
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Tutti, tenete gli occhi sulla mia bandiera e seguitemi!»"
+  },
+  Item_152852_Name = {
+    Text = "Ieri Che Non Svanisce: Corposant"
+  },
+  Item_152852_StoryDesc = {
+    Text = "Programma #40"
+  },
+  Item_152853_Desc = {
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Tante volte hai voluto parlare con la ragazza sull'albero maestro, ma non hai mai ricevuto risposta. Se ne sta sempre in silenzio a guardare lontano, forse ripensando al passato, o forse riflettendo sul vero significato di un desiderio.»"
+  },
+  Item_152853_Name = {
+    Text = "Ieri Che Non Svanisce: Celeste"
+  },
+  Item_152853_StoryDesc = {
+    Text = "Programma #39"
+  },
+  Item_152854_Name = {
+    Text = "Ieri Che Non Svanisce: Casiah"
+  },
+  Item_152855_Name = {
+    Text = "Ieri Che Non Svanisce: Hameln"
+  },
+  Item_152856_Desc = {
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Ah—sto facendo esercizi di riscaldamento vocale. Così posso essere sempre in forma e pronta a cantare in qualsiasi momento.»"
+  },
+  Item_152856_Name = {
+    Text = "Ieri Che Non Svanisce: Tinct"
+  },
+  Item_152857_Desc = {
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Ti va di vedere il mio nuovo ballo?»"
+  },
+  Item_152857_Name = {
+    Text = "Ieri Che Non Svanisce: Liz"
+  },
+  Item_152857_StoryDesc = {
+    Text = "Programma #41"
+  },
+  Item_152859_Name = {
+    Text = "Timbro del Collezionista: Aurita"
+  },
+  Item_152860_Name = {
+    Text = "Timbro del Collezionista: Faros"
+  },
+  Item_152861_Name = {
+    Text = "Timbro del Collezionista: Golia"
+  },
+  Item_152862_Name = {
+    Text = "Timbro del Collezionista: Celeste"
+  },
+  Item_152863_Name = {
+    Text = "Timbro del Collezionista: Sanga"
+  },
+  Item_152864_Desc = {
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Un francobollo in edizione limitata emesso internamente da Mythag. Purtroppo, un foglietto così sottile non subirà alcun tipo di cambiamento, come la crescita di branchie più complete.»"
+  },
+  Item_152864_Name = {
+    Text = "Timbro del Collezionista: Caecus"
+  },
+  Item_152864_StoryDesc = {
+    Text = "Programma #40"
+  },
+  Item_152865_Name = {
+    Text = "Timbro del Collezionista: Miryam"
+  },
+  Item_152909_Desc = {
+    Text = "«Ho registrato tutti i vostri commenti e li trasmetterò subito all'Ufficio Amministrativo dell'Università di Mythag!»"
+  },
+  Item_152909_Name = {
+    Text = "Hannah: Appunti del Colloquio"
+  },
+  Item_152909_StoryDesc = {
+    Text = "Collega Discord"
+  },
+  Item_152951_Desc = {
+    Text = "Sblocca e completa tutte le attività dell'\"Anatomista delle anime\" per ottenere ricompense extra"
+  },
+  Item_152951_Name = {
+    Text = "Anatomista dell'Anima"
+  },
+  Item_152952_Desc = {
+    Text = "Una Ruota del destino strategica che attira i nemici a sferrare attacchi in cambio di bonus alle carte, per poi raccoglierne gli esemplari e creare Posse."
+  },
+  Item_152952_Name = {
+    Text = "La clinica di Imago"
+  },
+  Item_152952_StoryDesc = {
+    Text = "La pioggia e la notte avevano avvolto la città di Londinium. Un detective perfettamente ordinario, all’ultimo gradino della scala, bussò alla porta di quella stanza. Era stato mandato a indagare su un sospettato, eppure, in un batter d’occhio, si ritrovò già seduto al tavolo.\n\nLa fioca luce gialla della lampada proiettava sul muro l’ombra di un insetto, le cui antenne tremavano.\n\n«Sa, Dottore, non volevo nemmeno questo incarico... ma sono venuto lo stesso. Per me, non per nessun altro, al diavolo tutti... Sì, dev’essere così!»\n\nPolvere scintillante fluttuava nella luce della lampada come briciole di un’anima, o briciole di un biscotto inzuppato in troppo zucchero.\n\n«Il mio capo mi ha detto che sarebbe stato un lavoro facile... quel maiale! Lo dice sempre. L’ultima volta che l’ha detto, è morto il mio collega. La volta prima mi sono rotto due costole!»\n\nLa farfalla svolazzava su e giù, danzando, perché desiderava confessarsi, liberarsi, essere libera.\n\n«Ah! Ho interrogato così tanti sospettati che giuravano di avere le loro ragioni. Si lamentavano con me, mi urlavano contro, mi imploravano di capirli, ma chi capisce le mie sofferenze? Dottore, so che lei può fare miracoli. La prego, mi ascolti ancora un po’...»\n\n<Italic:Tac.> Proprio quando la farfalla raggiunse il culmine del suo volo, una lama invisibile le trafisse le ali, rendendola eterna, congelata nel suo momento più bello. Intitolata <Italic:Le sofferenze di un certo uomo>, era una rara opera d’arte che nessun collezionista si sarebbe lasciato sfuggire.\n\nClementine si limitò a sorridere e ad ascoltare. Il paziente, che continuava a parlare senza dare segno di volersi fermare, non aveva idea che ogni pensiero sepolto nel profondo del suo cuore, insieme a qualcuno che non aveva mai davvero avuto, gli venisse spremuto fino all’ultima goccia.\n\nE non sapeva nemmeno che il suo volto contorto e il suo urlo terribile venivano, proprio in quel momento, congelati sul posto, affinché la persona seduta di fronte a lui potesse ammirarli e assaporarli ancora e ancora.\n\n...\n\n«Che seduta deliziosa. Se qualche tuo collega ha problemi simili, mandamelo pure.»\n\nQuel giorno, lo studio di psicologia di Clementine si arricchì di un nuovo e piuttosto speciale esemplare di farfalla. Non sarebbe stato l’ultimo. La vetrina realizzata con tanto amore aveva ancora parecchio spazio: ce n’era abbastanza per altre, e altre, e altre ancora...\n\nLa cacciatrice sedeva al tavolo, gli occhi socchiusi, appagata. Aveva intenzione di assaporare quel particolare dolore ancora a lungo. Non aveva mai bisogno di attirare nessuno. Le persone le consegnavano sempre di persona i loro sentimenti dolci come il miele e molto spesso dimenticavano persino perché fossero venute.\n\nLa pioggia continuava a cadere, coprendo una gran quantità di suoni che non avrebbero dovuto esserci. Ma il secco schiocco di un insetto che usciva dal bozzolo e il ronzio che chiamava il caos arrivavano sempre puntuali, intrecciandosi in alto sopra la città in una sinfonia che apparteneva soltanto a lei e ai suoi simili. Ogni esemplare era una canzone sulla sofferenza."
+  },
+  Item_153731_Desc = {
+    Text = "Si sblocca dopo aver ottenuto il Risvegliatore \"Tulu: Re Divino\""
+  },
+  Item_153731_Name = {
+    Text = "Tulu: Re Divino"
+  },
+  Item_153732_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153732_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153733_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153733_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153734_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153734_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153735_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153735_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153736_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153736_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153737_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153737_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153738_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153738_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153739_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153739_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153740_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153740_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153741_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153741_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153742_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153742_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153743_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153743_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153744_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153744_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153745_Desc = {
+    Text = "Ruota del destino con l'attributo Livello di Ricarica della Chiave d'Argento."
+  },
+  Item_153745_Name = {
+    Text = "Tulu: Re DivinoSR(Testo temporaneo)"
+  },
+  Item_153745_StoryDesc = {
+    Text = "Tulu: Re DivinoSR(Testo temporaneo)"
+  },
+  Item_153746_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153746_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153747_Name = {
+    Text = "Tulu: Re Divino"
+  },
+  Item_153748_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153748_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153749_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153749_Name = {
+    Text = "Con la Chiave d'Argento: Tulu: Re Divino"
+  },
+  Item_153749_StoryDesc = {
+    Text = "Evento di gioco di Tulu: Re Divino"
+  },
+  Item_153750_Name = {
+    Text = "Tulu: Re Divino"
+  },
+  Item_153751_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153751_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153752_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153752_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153753_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153753_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153754_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153754_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153755_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153755_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153756_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153756_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153757_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153757_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153758_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153758_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153759_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153759_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153760_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153760_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153761_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153761_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153762_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153762_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153763_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153763_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153764_Desc = {
+    Text = "La coscienza perduta di un'antica volontà. Mythag illumina la coscienza dei Risvegliatori attraverso un rituale misterioso, e il Risvegliatore illuminato otterrà potenziamenti permanenti.\nSi converte quando si ottiene un doppione di Tulu: Re Divino. Attiva le Illuminazioni di Tulu: Re Divino."
+  },
+  Item_153764_Name = {
+    Text = "Frammento: Tulu: Re Divino"
+  },
+  Item_153764_StoryDesc = {
+    Text = "Si converte quando si ottiene un duplicato di Tulu: Re Divino. Attiva le Illuminazioni di Tulu: Re Divino."
+  },
+  Item_153765_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153765_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153766_Desc = {
+    Text = [[
+Testo Temporaneo
+
+Almeno {s1} oggetti al drop]]
+  },
+  Item_153766_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153963_Desc = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_153963_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_154106_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  Item_154122_Desc = {
+    Text = "Caramelle festive dalla forma di zucca, preparate appositamente, ripiene di un mix di farciture diverse; si dice che ci sia la possibilità di assaporare gusti estremamente bizzarri."
+  },
+  Item_154122_Name = {
+    Text = "Caramella di zucca bizzarra"
+  },
   Item_20124_Name = {
     Text = "Foto Generica"
   },
@@ -9538,7 +10588,10 @@ Se noti che la tua borsa si contorce silenziosamente da sola, ti preghiamo di re
     Text = "Ispirazione alla Deriva"
   },
   Item_34724_Desc = {
-    Text = "Particelle emotive che fluttuano nel set di riprese temporaneo—al contatto, si può udire la risata soddisfatta dei bambini.\nSblocca i Nodi di Risonanza nell'Evento di Gioco \"La Magia delle Storie\".\nSi ottiene come ricompensa Obiettivo nell'Evento \"La Magia delle Storie\"."
+    Text = [[
+Particelle emotive che fluttuano nel set delle riprese temporaneo: al contatto, si possono udire le risate soddisfatte dei bambini.
+Sblocca i Nodi di Risonanza nell'evento di gioco "La magia delle storie".
+Ottenibile come ricompensa obiettivo nell'evento "La magia delle storie".]]
   },
   Item_34724_Name = {
     Text = "Cuore della deduzione"
@@ -9833,7 +10886,7 @@ Usato per sbloccare contenuti delle storie secondarie come il Registro Operazion
     Text = "Soglia della Realtà"
   },
   Item_36889_Desc = {
-    Text = "Particelle emotive che fluttuano nel Cambriano—al contatto, si può percepire il profumo di vino rosso e cenere bruciante.\nSblocca i Nodi di Risonanza nell'Evento di Gioco \"Città nel Lago\".\nPuò essere ottenuto completando i Premi Obiettivo in \"Festa delle Fiamme\"."
+    Text = "Particelle emotive che fluttuano nel Cambriano: al contatto, si può percepire il profumo di vino rosso e cenere ardente.\nSblocca i Nodi di Risonanza nell'evento di gioco \"Città nel lago\".\nOttenibile completando le ricompense obiettivo in \"Banchetto delle fiamme\"."
   },
   Item_36889_Name = {
     Text = "Cuore Edonista"
@@ -10561,7 +11614,7 @@ Bottino minimo {s1}]]
     Text = "Notte dell'Epidemia Mimetica"
   },
   Item_44174_Desc = {
-    Text = "Particelle emotive che fluttuano nella Chiesa—al contatto, si possono quasi udire le preghiere e i sussurri di qualcuno.\nSblocca i Nodi di Risonanza nell'Evento \"Pastore di Anime\", potenziando le capacità di combattimento del Custode nell'Evento di Gioco \"Sentiero Sacrosanto\" e nelle Operazioni Speciali \"Il Colore del Sangue\".\nSi ottiene come ricompensa Obiettivo nell'Evento \"Pastore di Anime\"."
+    Text = "Particelle emotive che fluttuano nella Chiesa: al contatto, si possono quasi udire le preghiere e i sussurri di qualcuno.\nSblocca i Nodi di Risonanza nell'evento \"Pastore di anime\", potenziando le capacità di combattimento del Custode nell'evento di gioco \"Cammino sacrosanto\" e nelle Operazioni speciali \"Il Colore del Sangue\".\nOttenibile come ricompensa obiettivo nell'evento \"Pastore di anime\"."
   },
   Item_44174_Name = {
     Text = "Cuore Penitente"
@@ -11242,7 +12295,7 @@ Offre tutto all'oceano, e questo non ha nulla a che fare con l'oceano.]]
   Item_46763_Desc = {
     Text = "\"Mar Baltico... Mar Bananico?\""
   },
-  Item_46763_EmojiName = {Text = "Smarrito"},
+  Item_46763_EmojiName = {Text = "Confusione"},
   Item_46763_Name = {
     Text = "Jenkin-Confusione"
   },
@@ -12023,7 +13076,7 @@ Ricompensa per obiettivo nell'evento "Guarigione Molteplice".
     Text = "Puzzle della Memoria α"
   },
   Item_47304_Desc = {
-    Text = "Sblocca i Nodi di Risonanza nell'Evento \"Sintomi Dissociativi\", potenziando le capacità di combattimento del Custode nell'Evento di Gioco \"Codice della Memoria\" e nelle Operazioni Speciali \"Fissione Serena\".\nOttenuto completando Obiettivi e acquistando nell'Evento \"Dissezione dell'Ego\"."
+    Text = "Particelle emotive che fluttuano nel Museo delle Cere: al contatto, si possono vedere lacrime, un nastro rosso e Londinium nella nebbia.\nSblocca i Nodi di Risonanza nell'evento \"Dissezione dell'Io\", potenziando le capacità di combattimento del Custode nell'evento di gioco \"Codice della memoria\" e nelle Operazioni speciali \"Fissione serena\".\nOttenibile completando gli obiettivi e acquistando nell'evento \"Dissezione dell'Io\"."
   },
   Item_47304_Name = {
     Text = "Cuore della Scissione"
@@ -13008,7 +14061,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Lacrime del Sacrificatore"
   },
   Item_52069_Desc = {
-    Text = "Particelle emotive che fluttuano in Lemuria. Sblocca i Nodi di Risonanza nell'Evento di Gioco \"Rinascita Divina\".\nPuò essere ottenuto completando i Premi Obiettivo in \"Sacrificio abissale\"."
+    Text = "Particelle emotive che fluttuano a Lemuria. Sblocca i Nodi di Risonanza nella modalità evento \"Rinascita divina\".\nOttenibile completando le ricompense obiettivo in \"Sacrificio abissale\"."
   },
   Item_52069_Name = {
     Text = "Cuore di Devozione"
@@ -13912,7 +14965,7 @@ Disponibile per un tempo limitato durante "Epistola alla Rosa".]]
   Item_54124_Desc = {
     Text = "\"Q-questo... N-non lo so neanch'io...\""
   },
-  Item_54124_EmojiName = {Text = "Panico"},
+  Item_54124_EmojiName = {Text = "Nel Panico"},
   Item_54124_Name = {
     Text = "Rogers-Nel panico"
   },
@@ -14056,7 +15109,7 @@ Ricompensa obiettivo nell'evento "Portale di Tutti i Reami".
     Text = "Evento Prenotazione Steam"
   },
   Item_54472_Desc = {
-    Text = "\"Ah... il mare è altrettanto abbagliante oggi... Cosa? Dici che è il riflesso della luce che emano?\""
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Ah... il mare è abbagliante come sempre, oggi... Cosa? Dici che è il riflesso della luce che emano?»"
   },
   Item_54472_Name = {
     Text = "In Nome della Chiave d'Argento: Faros"
@@ -14397,367 +15450,607 @@ Si dice che tali segni posseggano effetti speciali.]]
     Text = "Poesie di Malinconia"
   },
   Item_55129_Desc = {
-    Text = "Il fuoco si è spento, lasciando cenere sparsa ovunque nel luogo dove un tempo fiorivano le rose.\nSblocca i Nodi di Risonanza nell'Evento \"Prima che la Primavera Svanisca\", potenziando le capacità di combattimento del Custode nell'Evento di Gioco \"Giardino dei Ricordi\" e nelle Operazioni Speciali \"Dimora della Rosa\".\nOttenuto come ricompensa di Obiettivo nell'Evento \"Prima che la Primavera Svanisca\"."
+    Text = "Il fuoco si è spento, lasciando cenere sparsa ovunque un tempo sbocciavano le rose.\nSblocca i Nodi di Risonanza nell'evento \"Prima che la primavera appassisca\", potenziando le capacità di combattimento del Custode nell'evento di gioco \"Giardino dei Ricordi\" e nelle Operazioni speciali \"Dimora della Rosa\".\nOttenibile come ricompensa obiettivo nell'evento \"Prima che la primavera appassisca\"."
   },
   Item_55129_Name = {
     Text = "Cuore di Cenere"
   },
   Item_55246_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 570."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55246_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55247_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 570."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55247_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55248_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 461."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55248_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55249_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 518."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55249_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55250_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 726."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55250_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55251_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 778."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55251_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55252_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 674."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55252_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55253_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 461."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55253_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55254_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 726."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55254_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55255_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 518."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55255_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55256_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 518."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55256_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55257_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 422."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55257_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55258_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 778."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55258_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55259_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino delle campanule\".\n\nNe cadranno almeno 518."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55259_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55260_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 461."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55260_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55261_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 576."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55261_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55262_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 576."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55262_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55263_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 576."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55263_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55264_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 778."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55264_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55265_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 538."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55265_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55266_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 384."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55266_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55267_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino delle campanule\".\n\nNe cadranno almeno 674."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55267_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55268_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 726."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55268_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55269_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 518."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55269_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55270_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 726."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55270_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55271_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 674."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55271_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55272_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 384."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55272_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55273_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 922."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55273_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55274_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 422."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55274_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55275_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 538."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55275_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55276_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 1290."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55276_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55277_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 499."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55277_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55278_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino degli iris\".\n\nNe cadranno almeno 778."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55278_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55279_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 499."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55279_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55280_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 570."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55280_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55281_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 538."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55281_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55282_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino di rose\".\n\nNe cadranno almeno 576."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55282_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55283_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino delle campanule\".\n\nNe cadranno almeno 518."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55283_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55284_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino di rose\".\n\nNe cadranno almeno 576."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55284_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55285_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino di rose\".\n\nNe cadranno almeno 576."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55285_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55286_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino delle campanule\".\n\nNe cadranno almeno 384."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55286_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55287_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 570."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55287_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55288_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 576."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55288_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55289_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino delle campanule\".\n\nSe ne otterranno almeno 576."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55289_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55290_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino di rose\".\n\nNe cadranno almeno 674."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55290_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55291_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino degli iris\".\n\nNe cadranno almeno 570."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55291_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55292_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino degli iris\".\n\nNe cadranno almeno 1106."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55292_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55293_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino degli iris\".\n\nNe cadranno almeno 570."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55293_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55294_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino degli iris\".\n\nNe cadranno almeno 778."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55294_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55295_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 576."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55295_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55296_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 726."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55296_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55297_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino degli iris\".\n\nNe cadranno almeno 499."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55297_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55298_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino di rose\".\n\nNe cadranno almeno 674."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55298_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55299_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino degli iris\".\n\nNe cadranno almeno 1198."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55299_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55300_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino degli iris\".\n\nSe ne otterranno almeno 726."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55300_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55301_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino degli iris\".\n\nNe cadranno almeno 1382."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55301_Name = {
     Text = "Poesie di Malinconia"
   },
   Item_55302_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino di rose\".\n\nNe cadranno almeno 422."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55302_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55303_Desc = {
-    Text = "Il rimpianto è il linguaggio della campanula.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino delle campanule\".\n\nNe cadranno almeno 674."
+    Text = [[
+Nel linguaggio dei fiori, il platicodone simboleggia il rimpianto.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di platicodoni".
+
+Almeno {s1} pezzi]]
   },
   Item_55303_Name = {
     Text = "Poemi del Rimpianto"
   },
   Item_55304_Desc = {
-    Text = "La gioia è il linguaggio della rosa.\nPoesia rinvenuta tra le ceneri del giardino, utilizzata per scambiare l'inventario nel \"Giardino di rose\".\n\nSe ne otterranno almeno 778."
+    Text = [[
+Nel linguaggio dei fiori, la rosa simboleggia la gioia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di rose".
+
+Almeno {s1} pezzi]]
   },
   Item_55304_Name = {
     Text = "Poemi di Gioia"
   },
   Item_55305_Desc = {
-    Text = "La malinconia è il linguaggio dell'iris.\nPoesia trovata nelle ceneri del giardino, utilizzata per scambiare inventario nel \"Giardino degli iris\".\n\nNe cadranno almeno 1014."
+    Text = [[
+Nel linguaggio dei fiori, l'iris simboleggia la malinconia.
+Poesia rinvenuta tra le ceneri del giardino, utilizzabile per scambiare materiali presso "Aiuola di iris".
+
+Almeno {s1} pezzi]]
   },
   Item_55305_Name = {
     Text = "Poesie di Malinconia"
@@ -14909,7 +16202,7 @@ Indossare un trench crea un'aura con musica che risuona alle tue spalle, lascian
 Disponibile per un periodo limitato durante l'evento "Manuale del Detective".]]
   },
   Item_55911_Name = {
-    Text = "Tenuta con trench da detective"
+    Text = "Cappotto del Detective"
   },
   Item_55912_Desc = {
     Text = "Accessori essenziali per il Detective per antonomasia. Da usare durante la riflessione; anche se vuota, è più elegante di un lecca-lecca.\nScorte limitate durante il periodo del \"Manuale del Detective\"."
@@ -15057,7 +16350,9 @@ Un bocciolo appena sbocciato sulla cima di Elworth, utilizzato per scambiare inv
     Text = "Bocciolo di Luce Solare"
   },
   Item_56493_Desc = {
-    Text = "Particelle emotive che fluttuano tra le nevi di Elworth—al contatto, si possono udire i suoni di bestie che mordono e divorano.\nSblocca i Nodi di Risonanza nella Storia Principale \"Il Ritornante di Elworth\"."
+    Text = [[
+Particelle emotive che fluttuano tra le nevi di Elworth: al contatto, si possono udire i versi di bestie che mordono e divorano.
+Sblocca i Nodi di Risonanza nella storia principale "Il reduce di Elworth".]]
   },
   Item_56493_Name = {
     Text = "Cuore Divorante"
@@ -19750,15 +21045,6 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_68683_StoryDesc = {
     Text = "Il legame tra la strega e il cappello a tesa larga è talvolta come la relazione tra l'uovo e la gallina; è difficile distinguere se sia stato il cappello a fare la strega o la strega a fare il cappello.\nMa in ogni caso, Daffodil possiede un tale elegante cappello a tesa larga.\nQuesto cappello apparteneva originariamente alla precedente bottegaia, quando il nome Daffodil non le apparteneva ancora. Era soltanto uno spirito confuso, sottomesso e disorientato, come una bestia ignara.\nLa donna che sorrideva sempre la prese con sé, insegnandole pazientemente, come si insegnerebbe a una bambina, poco a poco, come essere una \"persona\", e i segreti per interagire con gli altri.\nLa vivace città portuale raccoglieva le più ricche cristallizzazioni della cultura umana di quel tempo. La strada dove si trova la Borsa di Scambio ospitava una moltitudine di negozi, con un vasto assortimento di merci, e la bottegaia sembrava sempre chiacchierare con tutti i proprietari come se fossero vecchi amici.\n\"È davvero straordinaria,\" pensava Daffodil allora, \"ma non è strano; nessuno potrebbe non amarla.\"\nLa bottegaia amava fare acquisti, così per la prima volta in millenni, a Daffodil, che aveva sempre interpretato il ruolo di un umano a cui aveva reciso la testa, fu chiesto di esprimere la propria opinione.\n\"Quale pensi stia meglio? Questo piccolo Cilindro o questo cappello a tesa larga?\"\nLa donna provava una serie di cappelli sfavillanti davanti allo specchio. Per Daffodil, erano semplici accessori per avvolgere il proprio corpo e sembrare più umana.\nMa quel giorno, mentre osservava la bottegaia indossare il cappello a tesa larga come un grande fiore sulla testa, un'immagine emerse improvvisamente nella sua mente: la donna con quel cappello, e loro due a passeggio sulla spiaggia.\n\"Questo,\" disse all'improvviso, \"proprio questo.\"\nLa bottegaia si voltò sorpresa, come se non si aspettasse che Daffodil esprimesse le proprie preferenze con tanta chiarezza.\n\"D'accordo, è davvero un bel cappello. Dato che l'hai scelto per me, ne avrò gran cura.\"\nChe fosse per incoraggiare Daffodil o meno, questo cappello, proprio come la bottegaia aveva promesso, divenne un ornamento Permanente sulla sua testa fino all'ultimo istante in cui fu consegnato a Daffodil dalla bottegaia, insieme alla sua testa sorridente.\n\"Che cappello incantevole, ne avrò sicuramente gran cura.\"\nI sontuosi fiori nero-porpora sbocciarono infine sul capo della nuova proprietaria."
   },
-  Item_68688_Desc = {
-    Text = "Ruota del destino con l'attributo Livello di Ricarica della Chiave d'Argento."
-  },
-  Item_68688_Name = {
-    Text = "Genesi Tulu SR (Testo Temporaneo)"
-  },
-  Item_68688_StoryDesc = {
-    Text = "Genesi Tulu SR (Testo Temporaneo)"
-  },
   Item_68689_Desc = {
     Text = "Ruota del destino con l'attributo Livello di Ricarica della Chiave d'Argento."
   },
@@ -20235,7 +21521,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_68855_Desc = {
     Text = "\"Quindi è così. Quello che hai detto ha senso, e ci rifletterò seriamente.\""
   },
-  Item_68855_EmojiName = {Text = "In Effetti"},
+  Item_68855_EmojiName = {Text = "Davvero"},
   Item_68855_Name = {
     Text = "Horla - Già"
   },
@@ -20275,9 +21561,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_68859_Desc = {
     Text = "\"Grazie per la visita.\""
   },
-  Item_68859_EmojiName = {
-    Text = "Cala il Sipario"
-  },
+  Item_68859_EmojiName = {Text = "Addio"},
   Item_68859_Name = {
     Text = "Sorel-Addio"
   },
@@ -21433,9 +22717,7 @@ Disponibile tramite il "Buono Regalo dell'Informe".
   Item_72854_Desc = {
     Text = "\"Grazie per la vostra visita. Bentornati la prossima volta.\""
   },
-  Item_72854_EmojiName = {
-    Text = "Ondeggiante"
-  },
+  Item_72854_EmojiName = {Text = "Saluto"},
   Item_72854_Name = {
     Text = "Daffodil - Saluto"
   },
@@ -21596,7 +22878,7 @@ Ricompensa per un traguardo nell'evento "Ondeggiando nella tempesta".
     Text = "\"Pensi che questo sia bello?\""
   },
   Item_72872_EmojiName = {
-    Text = "Tu che ne pensi?"
+    Text = "Che ne pensi？"
   },
   Item_72872_Name = {
     Text = "Sanga - Che ne pensi?"
@@ -21989,7 +23271,9 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
   Item_72913_Desc = {
     Text = "\"Benvenuto, da questa parte, prego.\""
   },
-  Item_72913_EmojiName = {Text = "Per favore"},
+  Item_72913_EmojiName = {
+    Text = "Da questa parte"
+  },
   Item_72913_Name = {
     Text = "Daffodil-Da questa parte"
   },
@@ -22227,7 +23511,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Esclusiva Voucher Cosmetico"
   },
   Item_72937_Desc = {
-    Text = "\"Notizie, notizie, dov'è la grande notizia?\""
+    Text = "Disponibile dopo aver acquistato gli «Argomenti Premium» nel «Programma scolastico».\n«Notizie, notizie, dov'è la grande notizia?»"
   },
   Item_72937_Name = {
     Text = "In Nome della Chiave d'Argento: Hannah"
@@ -22392,7 +23676,9 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
   Item_72953_Desc = {
     Text = "\"Hahahahahaha!\""
   },
-  Item_72953_EmojiName = {Text = "Gioia"},
+  Item_72953_EmojiName = {
+    Text = "Che divertimento"
+  },
   Item_72953_Name = {
     Text = "Lotan-Che spasso"
   },
@@ -22494,7 +23780,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
   Item_73471_Desc = {
     Text = "Woof! Come ho fatto a finire di nuovo così! Sono spacciato, woof!! Il capo non mi lascerà passarla liscia, ahhh! Se solo... se solo potessi trovare il tappo d'Argento..."
   },
-  Item_73471_EmojiName = {Text = "Scioccato"},
+  Item_73471_EmojiName = {Text = "Stupefatto"},
   Item_73471_Name = {
     Text = "Light-Stupita"
   },
@@ -22977,8 +24263,8 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_77865_StoryDesc = {
     Text = "Convertito al momento dell'ottenimento di un duplicato di Pickman. Attiva le Illuminazioni di Pickman."
   },
-  Item_77866_Name = {Text = "Aforgomon"},
-  Item_77867_Name = {Text = "Avvoltoio"},
+  Item_77866_Name = {Text = "Yafagomon"},
+  Item_77867_Name = {Text = "Vulture"},
   Item_77868_Desc = {
     Text = "La coscienza perduta di un'antica volontà. Mythag illumina la coscienza dei Risvegliati attraverso un misterioso rito, e il Risvegliato Illuminato otterrà potenziamenti permanenti.\nSi converte ottenendo un duplicato di Avvoltoio. Attiva le Illuminazioni di Avvoltoio."
   },
@@ -23024,7 +24310,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
     Text = "Paradosso del Realismo"
   },
   Item_77877_StoryDesc = {
-    Text = "Vide il campanile della chiesa sciogliersi come una candela, gocciolare sulle ali bianche e pure del sacerdote.\nI santi nelle vetrate si decomponevano in scheletri a grande velocità, per poi regredire istantaneamente in infanti.\nForme Geometriche aguzze e morbide venivano recitate dalle bocche dei fedeli, riempiendo l'intera sala.\n\nVide lo spazio della stazione ferroviaria piegarsi ripetutamente in uno spazio non euclideo, la piattaforma lontana a portata di mano, mentre il vicino tornello era impossibilmente distante.\nL'orologio nella sala ruotava in senso antiorario, e la folla ossuta camminava all'indietro, trascinata da fili invisibili, mentre un denso fumo violaceo si riversava dalle nuvole nella bocca del treno.\n\nVide il \"vuoto\" nella foresta prendere forma, con alberi, rocce e rampicanti che si limitavano a delineare il contorno traslucido tracciato dal \"vuoto\".\nLe piume del cigno mutavano costantemente in colori a mosaico, e dove nuotava, l'acqua del lago si solidificava in vetrate traslucide.\nSotto la panchina dove le coppie si stringevano, un'ombra vivida arancio-gialla tentava di rosicchiare la caviglia del proprio padrone.\n\nVide le note della sala dell'opera abbattersi sul pubblico come gocce di pioggia, e vide il cimitero sollevarsi e abbassarsi dolcemente, come la pelle di una gigantesca bestia che respira...\n\nVide molto, moltissimo. Raccontò ciò che vedeva a sua madre, ai suoi insegnanti, ai suoi amici, e dipinse ciò che vedeva nelle sue opere.\nVoleva portare il mondo che vedeva davanti alla gente, ma le persone intorno a lui si facevano sempre più rare, e un mondo si allontanava da lui.\n\nMa perché? Egli si limitava a registrare ciò che vedeva.\nPickman non riusciva a comprendere.\n\nIl triste Pickman stava davanti allo specchio.\nVide un ghoul che gli sorrideva con fauci aguzze e dentate.\n\n\"Non c'è nulla di più importante che testimoniare il reale. Follia, caos, avidità...\nVuoi vedere, Pickman?\"\n\nIl Pickman illuminato gli sorrise e varcò lo specchio.\n\nVoleva soltanto testimoniare con i propri occhi la Follia più estrema della realtà e raffigurarla fedelmente sulla sua tela.\n\nNon è né umano né ghoul.\n\nÈ semplicemente Pickman, il Pittore realista."
+    Text = "Vide la guglia della chiesa sciogliersi come una candela, gocciolando sulle ali candide del sacerdote.\nI santi nelle vetrate marcirono fino a diventare scheletri a una velocità impressionante, per poi regredire istantaneamente allo stato di neonati.\nForme geometriche affilate e morbide venivano recitate dalle bocche dei fedeli, riempiendo l'intera sala.\n\nVide lo spazio della stazione ferroviaria piegarsi ripetutamente in uno spazio non euclideo, la banchina lontana a portata di mano, mentre il vicino tornello era incredibilmente distante.\nL'orologio nel salone girava in senso antiorario e la folla scheletrica camminava all'indietro, mossa da fili invisibili, mentre un denso fumo violaceo scendeva dalle nuvole nella bocca del treno.\n\nVide il \"vuoto\" nella foresta prendere forma, con alberi, rocce e rampicanti che si limitavano a delineare il contorno traslucido tracciato dal \"vuoto\".\nLe piume del cigno cambiavano costantemente i colori di un mosaico, e dove nuotavano, l'acqua del lago si solidificava in una vetrata traslucida.\nSotto la panchina dove le coppie si scambiavano tenerezze, un'ombra di un vivido colore giallo-arancio cercava di rosicchiare la caviglia del suo proprietario.\n\nVide le note del teatro dell'opera abbattersi sul pubblico come gocce di pioggia, e vide il cimitero alzarsi e abbassarsi dolcemente, come la pelle di una bestia gigantesca che respirava...\n\nVide molto, tantissimo. Raccontò ciò che vide a sua madre, agli insegnanti e agli amici, e dipinse ciò che vide nelle sue opere d'arte.\nVoleva portare il mondo che vedeva davanti agli occhi della gente, ma le persone attorno a lui divennero sempre meno, e un intero mondo si allontanò da lui.\n\nMa perché? Si era limitato a registrare ciò che vedeva.\nPickman non riusciva a capire.\n\nTriste, Pickman si fermò davanti allo specchio.\nVide un ghoul che gli sorrideva con fauci aguzze e piene di denti.\n\n\"Non c'è nulla di più importante del testimoniare il reale. Follia, caos, avidità...\nVuoi vedere, Pickman?\"\n\nL'illuminato Pickman gli sorrise ed entrò nello specchio.\n\nVoleva solo assistere con i propri occhi alla follia più estrema della realtà e raffigurarla fedelmente sulla sua tela.\n\nNon è né un essere umano né un ghoul.\n\nÈ solo Pickman, il pittore realista."
   },
   Item_77879_Name = {Text = "Pollux"},
   Item_77880_Name = {Text = "Caraboo"},
@@ -23091,7 +24377,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
     Text = "Amplifica lo Scudo generato dal portatore e fornisce periodicamente una grande quantità di Amplificazione del Danno all'attivazione di \"Caccia\". Genera una grande quantità di Aliemus all'attivazione di \"Navetta Dimensionale\"."
   },
   Item_77893_Name = {
-    Text = "Trama dell'Eternità"
+    Text = "Intreccio eterno"
   },
   Item_77893_StoryDesc = {
     Text = "Arachne lavorava all'ombra di una futilità nota.\nGiorno dopo giorno, faceva girare il filatoio, tessendo nella sua vasta e senza tempo ragnatela le gioie e i dolori degli umani, la gloria e la rovina degli imperi, e la fugace scintilla della poesia e dell'amore.\nOperava con maestria: precisa, misurata e gentile.\nScartava i fili \"erranti\" e recuperava quelli \"giusti\". E così generazione dopo generazione sbocciava dal disfacimento; civiltà dopo civiltà risorgeva dalle ceneri per riscrivere se stessa.\nEppure la gioia un tempo accesa dal tessere, la stanchezza incisa nelle sue ossa, e ogni sua ultima tenerezza — tutto era da tempo appassito, ridotto a nulla dall'incessante girare della sua fatica.\nAveva reciso la propria vulnerabilità. Ciò che restava era soltanto volontà, lucida e fredda — affinché ogni scelta potesse nascere dal dovere, e mai dalla debolezza.\nLa vera tragedia, tuttavia, non risiedeva nel lavoro in sé, ma nella sua stessa spietata lucidità. Sapeva che per quanto fedelmente rammendasse e tessesse, il mondo alla fine avrebbe ceduto al richiamo del vuoto silenzioso.\nLe civiltà non erano che castelli di sabbia davanti a una marea inevitabile e inarrestabile.\nLa sua devozione era un grande spettacolo messo in scena per un teatro vuoto; una veglia a cui nulla, e nessuno, avrebbe mai risposto.\n\"Il fato ci ha da tempo condannati a un'eterna solitudine — perché dovremmo sopportare una sentenza così crudele?\"\n\"Strappala, distruggila... e sfuggirai a questa fatica...\"\nAbbassò lo sguardo, recidendo con delicatezza quei pensieri ribelli, poi si chinò ancora una volta sul suo lavoro: tessere, sostenere, soffrire, resistere...\nTutte le lotte vane e tutti i destini insolubili erano già stati intessuti in questa ragnatela.\nE lì, al centro della ragnatela, scorse se stessa."
@@ -23114,7 +24400,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_77897_StoryDesc = {
     Text = "Convertito al momento dell'ottenimento di un duplicato di Pollux. Attiva le Illuminazioni di Pollux."
   },
-  Item_77898_Name = {Text = "Aforgomon"},
+  Item_77898_Name = {Text = "Yafagomon"},
   Item_77899_Name = {Text = "Kathigu-Ra"},
   Item_77900_Desc = {
     Text = "Una Ruota del destino di tipo sopravvivenza che amplifica lo Scudo generato dall'Esaltazione del portatore e, dopo aver inflitto il Sintomo: Debolezza, amplifica anche lo Scudo generato dalle Carte di comando del portatore. Pesca inoltre una delle carte abilità del portatore quando si utilizza la Fornace Cremisi."
@@ -23143,7 +24429,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_77903_StoryDesc = {
     Text = "Convertito al momento dell'ottenimento di un duplicato di Aforgomon. Attiva le Illuminazioni di Aforgomon."
   },
-  Item_77905_Name = {Text = "Avvoltoio"},
+  Item_77905_Name = {Text = "Vulture"},
   Item_77906_Name = {Text = "Nephren-Ka"},
   Item_77907_Name = {
     Text = "Rhan-Tegoth"
@@ -23162,7 +24448,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_77929_Desc = {
     Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Avagomong\""
   },
-  Item_77929_Name = {Text = "Aforgomon"},
+  Item_77929_Name = {Text = "Yafagomon"},
   Item_77931_Desc = {
     Text = "Si sblocca dopo aver ottenuto il Risveglio \"Corposant\""
   },
@@ -23188,7 +24474,7 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   Item_77939_Desc = {
     Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Avvoltoio\""
   },
-  Item_77939_Name = {Text = "Avvoltoio"},
+  Item_77939_Name = {Text = "Vulture"},
   Item_77940_Desc = {
     Text = "Si sblocca dopo aver ottenuto il Risveglio \"Clementine\""
   },
@@ -23227,36 +24513,6 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
   },
   Item_78732_Name = {
     Text = "Canti degli Insettoidi: Pre-ordine a Tempo Limitato"
-  },
-  Item_78758_Desc = {
-    Text = "La coscienza perduta di un'antica volontà. Mythag illumina la coscienza dei Risvegliati attraverso un misterioso rito, e il Risvegliato Illuminato otterrà potenziamenti permanenti.\nSi converte ottenendo un duplicato di Tulu: Re Divino. Attiva le Illuminazioni di Tulu: Re Divino."
-  },
-  Item_78758_Name = {
-    Text = "Frammento · Tulu: Re Divino"
-  },
-  Item_78758_StoryDesc = {
-    Text = "Convertito al momento dell'ottenimento di un duplicato di Tulu: Re Divino. Attiva le Illuminazioni di Tulu: Re Divino."
-  },
-  Item_78759_Name = {
-    Text = "Tulu: Re Divino"
-  },
-  Item_78760_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_78760_Name = {
-    Text = "In Nome della Chiave d'Argento: Tulu: Sovrana"
-  },
-  Item_78760_StoryDesc = {
-    Text = "Evento Gameplay di Tulu: Sovrana"
-  },
-  Item_78761_Desc = {
-    Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Tulu: Sovrana\""
-  },
-  Item_78761_Name = {
-    Text = "Tulu: Re Divino"
-  },
-  Item_78762_Name = {
-    Text = "Tulu: Re Divino"
   },
   Item_78774_Desc = {
     Text = "Aumenta notevolmente la Rigenerazione Keyflare e il Danno Esaltazione e la Generazione di Scudo del Personaggio. Con il cambio della Postura del Tentacolo, genera una grande quantità di Aliemus e amplifica i danni subiti dai nemici."
@@ -23382,11 +24638,9 @@ Scorte limitate disponibili. Che la Chiave d'Argento ci Guidi.]]
     Text = "Sole Incombente"
   },
   Item_78885_StoryDesc = {
-    Text = "Il Sole emette oltre 300 sestilioni di joule di energia ogni secondo, una minuscola frazione della quale percorre oltre 14,7 miliardi di metri attraverso lo spazio sotto forma di luce e calore verso la Terra.\n\nQuesta energia sostiene ogni forma di vita sulla Terra, permettendo a tutte le specie dei suoi complessi, vasti e caotici tre domini di proliferare e di evolversi.\n\n\n\n\"Questa è la verità del mondo, immutabile in qualsiasi circostanza.\"\n\nSe lo ripeteva costantemente per mantenere la propria stabilità mentale.\n\n\"Ma perché... fa così caldo, c'è così tanta luce?\"\n\nPerché ciò che giaceva a 14,7 miliardi di metri di distanza stava lentamente riempiendo le sue pupille.\n\nLuce e calore irradiavano dai suoi occhi, bruciando ogni centimetro del suo nobile corpo.\n\n\"Ora capisco, ora capisco, capisco perché la luce impiega 8 minuti e 20 secondi per raggiungere la Terra.\"\n\n\"Perché non possiamo sostenere il costo di guardare la luce direttamente.\"\n\nQuando accettò ogni cosa, scoppiò in una risata fragorosa.\n\n\"Quindi, a quanto pare, ero più vicino al Sole di quanto Icaro lo sia mai stato.\""
+    Text = "Il Sole emette oltre 300 sestilioni di joule di energia ogni secondo, una minuscola frazione dei quali percorre più di 14,7 miliardi di metri attraverso lo spazio sotto forma di luce e calore verso la Terra.\n\nQuesta energia sostiene ogni forma di vita sulla Terra, permettendo a tutte le specie nei suoi complessi, vasti e caotici tre domini di proliferare e di evolversi.\n\n\n\n\"Questa è la verità del mondo, immutabile in qualsiasi circostanza.\"\n\nSe lo ripeteva costantemente per mantenere la propria stabilità mentale.\n\n\"Ma perché... fa così caldo, c'è così tanta luce?\"\n\nPerché ciò che giaceva a 14,7 miliardi di metri di distanza stava lentamente colmando le sue pupille.\n\nLuce e calore irradiavano dai suoi occhi, bruciando ogni centimetro del suo nobile corpo.\n\n\"Ora capisco, ora capisco, capisco perché la luce impiega 8 minuti e 20 secondi per raggiungere la Terra.\"\n\n\"Perché non possiamo permetterci il costo di guardare la luce direttamente.\"\n\nNell'accettare ogni cosa, scoppiò a ridere.\n\n\"Dunque ero più vicino al Sole di quanto Icaro sia mai stato.\""
   },
-  Item_79294_Name = {
-    Text = "Il Mio Turno"
-  },
+  Item_79294_Name = {Text = "My Turn!"},
   Item_79412_Desc = {
     Text = [[
 Un segno identificativo posseduto soltanto da pochi eletti tra i Custodi.
@@ -24911,17 +26165,6 @@ Disponibile in "Antifona dell'Ossario: Archivi a tempo limitato".
   Item_90857_StoryDesc = {
     Text = "Evento di preordine versione V2.5"
   },
-  Item_90858_Desc = {
-    Text = [[
-Disponibile in "Testo Temporaneo".
-"Testo Temporaneo"]]
-  },
-  Item_90858_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Item_90858_StoryDesc = {
-    Text = "Evento di preordine versione V2.7"
-  },
   Item_90859_Desc = {
     Text = "Disponibile in \"Gestazione dell'Abisso: Archivi a tempo limitato\".\n\"Quando la gloria nel petto si riversa nel mondo, la Madre Divina sacrificata sull'altare versò l'ultima lacrima in quanto essere umano.\""
   },
@@ -24951,12 +26194,6 @@ Disponibile in "Testo Temporaneo".
   },
   Item_90912_Name = {
     Text = "Gestazione dell'Abisso: Archivi a Tempo Limitato"
-  },
-  Item_90913_Desc = {
-    Text = "Acquista per ottenere tutte le ricompense sbloccate nel tempo"
-  },
-  Item_90913_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
   },
   Item_90914_Desc = {
     Text = "Acquista per ottenere tutte le ricompense sbloccate nel tempo"
@@ -25233,7 +26470,7 @@ Si sblocca dopo aver ottenuto la skin "Diadema Forgiato nel Sangue".
     Text = "Uvhash: Diadema Forgiato nel Sangue"
   },
   Item_91765_Desc = {
-    Text = "Non importava quanti anni fossero trascorsi, non avrebbe mai dimenticato quell'era — l'epoca gloriosa e intrisa di sangue dei gladiatori\n\"Uvhash...\"\nAll'inizio, il padrone di schiavi che aveva pagato una fortuna per la sua carne doveva ancora urlare il suo nome alla folla. Ma dopo che ebbe massacrato i suoi avversari, dopo che le sue mani nude strapparono le viscere fumanti e i suoi denti bevvero a fondo dalle loro gole, l'arena stessa prese a scandire i suoi titoli.\n\"Il Vampiro,\" \"Il Diavolo,\" \"Il Tiranno dell'Arena\"...\nI nomi mutavano come sabbie del deserto mentre i suoi avversari divenivano sempre più forti — dapprima fanciulli tremanti, poi guerrieri temprati, poi tigri e leoni affamati le cui ossa si spezzavano come sterpi secchi sotto le sue mani.\nPer Uvhash, le ultime parole dei morenti valevano meno delle mosche che ronzano attorno ai cadaveri. Non ricordava mai le loro suppliche — \"Per cosa combatti?\" Una sola cosa contava. Un unico, semplice atto che ripeteva: il massacro. Finché restava nell'arena, ne era il re senza corona.\nE questa semplicità gli concesse ogni cosa.\nLa gente ruggiva il suo nome finché il più grande colosseo di Roma tremava. Lo ricoprivano di tanto oro che la sabbia macchiata di sangue scompariva sotto le monete. A lui non importava nulla.\nGli applausi si facevano cenere nelle sue orecchie; la ricchezza valeva meno della polvere. Solo il calore del sangue fresco era reale. Solo il massacro aveva significato.\nPoiché la sua fame esigeva il più semplice dei sacramenti:\nVenni. Vidi. Massacrai."
+    Text = "Non importava quanti anni fossero passati, non avrebbe mai dimenticato quell'era: la gloriosa e sanguinaria epoca dei gladiatori.\n\"Uvhash...\"\nAll'inizio, il proprietario di schiavi che aveva pagato una fortuna per la sua carne doveva ancora urlare il suo nome alla folla. Ma dopo che ebbe massacrato i suoi avversari, dopo che le sue mani nude ebbero strappato le loro viscere fumanti e i suoi denti si furono abbeverati alle loro gole, fu l'arena stessa a iniziare a scandire i suoi titoli.\n\"Il Vampiro\", \"Il Diavolo\", \"Tiranno dell'Arena\"...\nI nomi mutavano come sabbie del deserto man mano che i suoi avversari diventavano sempre più forti: prima bambini tremanti, poi guerrieri esperti, poi tigri e leoni affamati le cui ossa si spezzavano come rami secchi sotto le sue mani.\nPer Uvhash, le loro ultime parole contavano meno delle mosche che ronzano sui cadaveri. Non ricordava mai le loro suppliche: \"Per cosa stai combattendo?\" Solo una cosa contava. Un unico, semplice atto che ripeteva: il massacro. Finché restava nell'arena, ne era il re indiscusso.\nE questa semplicità gli concesse tutto.\nLa folla ruggiva il suo nome fino a far tremare il più grande colosseo di Roma. Lo inondavano di così tanto oro che la sabbia insanguinata scompariva sotto le monete. A lui non importava affatto.\nLe acclamazioni diventavano cenere nelle sue orecchie; la ricchezza valeva meno della polvere. Solo il calore del sangue fresco sembrava reale. Solo il massacro aveva un significato.\nPerché la sua fame esigeva il più semplice dei sacramenti:\nVenni. Vidi. Massacrai."
   },
   Item_91765_Name = {
     Text = "Diadema Forgiato nel Sangue"
@@ -25253,7 +26490,7 @@ Sbloccato dopo aver ottenuto la Skin Risvegliatore "Patto Pallido".
     Text = "Agrippa: Patto Pallido"
   },
   Item_94417_Desc = {
-    Text = "Non importava quanti anni fossero trascorsi, non avrebbe mai dimenticato quell'era — l'epoca gloriosa e intrisa di sangue dei gladiatori\n\"Uvhash...\"\nAll'inizio, il padrone di schiavi che aveva pagato una fortuna per la sua carne doveva ancora urlare il suo nome alla folla. Ma dopo che ebbe massacrato i suoi avversari, dopo che le sue mani nude strapparono le viscere fumanti e i suoi denti bevvero a fondo dalle loro gole, l'arena stessa prese a scandire i suoi titoli.\n\"Il Vampiro,\" \"Il Diavolo,\" \"Il Tiranno dell'Arena\"...\nI nomi mutavano come sabbie del deserto mentre i suoi avversari divenivano sempre più forti — dapprima fanciulli tremanti, poi guerrieri temprati, poi tigri e leoni affamati le cui ossa si spezzavano come sterpi secchi sotto le sue mani.\nPer Uvhash, le ultime parole dei morenti valevano meno delle mosche che ronzano attorno ai cadaveri. Non ricordava mai le loro suppliche — \"Per cosa combatti?\" Una sola cosa contava. Un unico, semplice atto che ripeteva: il massacro. Finché restava nell'arena, ne era il re senza corona.\nE questa semplicità gli concesse ogni cosa.\nLa gente ruggiva il suo nome finché il più grande colosseo di Roma tremava. Lo ricoprivano di tanto oro che la sabbia macchiata di sangue scompariva sotto le monete. A lui non importava nulla.\nGli applausi si facevano cenere nelle sue orecchie; la ricchezza valeva meno della polvere. Solo il calore del sangue fresco era reale. Solo il massacro aveva significato.\nPoiché la sua fame esigeva il più semplice dei sacramenti:\nVenni. Vidi. Massacrai."
+    Text = "Non importava quanti anni fossero passati, non avrebbe mai dimenticato quell'era: la gloriosa e sanguinaria epoca dei gladiatori.\n\"Uvhash...\"\nAll'inizio, il proprietario di schiavi che aveva pagato una fortuna per la sua carne doveva ancora urlare il suo nome alla folla. Ma dopo che ebbe massacrato i suoi avversari, dopo che le sue mani nude ebbero strappato le loro viscere fumanti e i suoi denti si furono abbeverati alle loro gole, fu l'arena stessa a iniziare a scandire i suoi titoli.\n\"Il Vampiro\", \"Il Diavolo\", \"Tiranno dell'Arena\"...\nI nomi mutavano come sabbie del deserto man mano che i suoi avversari diventavano sempre più forti: prima bambini tremanti, poi guerrieri esperti, poi tigri e leoni affamati le cui ossa si spezzavano come rami secchi sotto le sue mani.\nPer Uvhash, le loro ultime parole contavano meno delle mosche che ronzano sui cadaveri. Non ricordava mai le loro suppliche: \"Per cosa stai combattendo?\" Solo una cosa contava. Un unico, semplice atto che ripeteva: il massacro. Finché restava nell'arena, ne era il re indiscusso.\nE questa semplicità gli concesse tutto.\nLa folla ruggiva il suo nome fino a far tremare il più grande colosseo di Roma. Lo inondavano di così tanto oro che la sabbia insanguinata scompariva sotto le monete. A lui non importava affatto.\nLe acclamazioni diventavano cenere nelle sue orecchie; la ricchezza valeva meno della polvere. Solo il calore del sangue fresco sembrava reale. Solo il massacro aveva un significato.\nPerché la sua fame esigeva il più semplice dei sacramenti:\nVenni. Vidi. Massacrai."
   },
   Item_94417_Name = {
     Text = "Diadema Forgiato nel Sangue"
@@ -25277,12 +26514,6 @@ Sbloccato dopo aver ottenuto la Skin Risvegliatore "Patto Pallido".
   Item_94441_StoryDesc = {
     Text = "Convertito al momento dell'ottenimento di un duplicato di Mouchette. Attiva le Illuminazioni di Mouchette."
   },
-  Item_94442_Desc = {
-    Text = "Si sblocca dopo aver ottenuto il Risvegliato \"Genesi: Ogier\""
-  },
-  Item_94442_Name = {
-    Text = "Genesi Ogier"
-  },
   Item_94443_Desc = {
     Text = "Ruota del destino con l'attributo Resistenza alla Morte."
   },
@@ -25293,27 +26524,6 @@ Sbloccato dopo aver ottenuto la Skin Risvegliatore "Patto Pallido".
     Text = "Con la ragione come luce guida, si può dissipare la nebbia della vita.\n\nUn tempo, Mouchette aveva udito queste parole.\n\nForse era stato un tecnico della Thoreau Company a esprimere casualmente questo pensiero mentre calibrava una lampada da nebbia?\nO forse era stata la battuta di un passante durante una visita al ristorante di Filingen?\n\nMouchette aveva dimenticato; tutto ciò che ricordava chiaramente era il sorriso sociale abituale sul suo volto quando udì quelle parole, e il sarcasmo celato dietro quel sorriso.\n\n\"Luce guida?\nHa, che reliquia antiquata.\nOggigiorno la gente usa le torce elettriche.\"\n\nNon ignorava che fosse solo una metafora; semplicemente ne derideva l'idea.\n\nPerché un giorno sarebbe morta.\nE dopo la morte, quale ragione, quale nebbia sarebbe rimasta — sarebbe stata completamente liberata da questo mondo.\n\nEra una conclusione ragionevole e inevitabile.\nTutto ciò che doveva fare era godersi il processo prima che questa \"inevitabilità\" giungesse.\n\nMa nessuno le aveva mai detto che l'\"inevitabilità\" poteva anche incontrare l'\"imprevisto.\"\n\nNebbia simile, difficoltà simili, eppure non c'erano lampade da nebbia, né squadre investigative, nulla di familiare.\nLa sua ascia poteva recidere i mostri del mondo, ma non poteva tagliare la nebbia nata dalla sua stessa solitudine e confusione.\n\nPotrà tornare indietro?\nTornerà indietro?\nQuando potrà tornare indietro...\n\nUna domanda dopo l'altra affiorava dal suo cuore, come un'acqua profonda invisibile, che lentamente inghiottiva la sua anima.\nIn quel momento, l'unico pensiero nella sua mente, la totalità dei suoi pensieri, era —\nMantenere la ragione.\n\nNon impazzire!\nNon impazzire!\nNon impazzire!\n\nChe si trattasse della nebbia di quel mondo, della nebbia di questo mondo, o della nebbia nel suo cuore.\n\nPer poter fare ritorno ancora una volta."
   },
   Item_94444_Name = {Text = "Mouchette"},
-  Item_94445_Desc = {
-    Text = "La coscienza perduta di un'antica volontà. Mythag illumina la coscienza dei Risvegliati attraverso un misterioso rito, e il Risvegliato Illuminato otterrà potenziamenti permanenti.\nSi converte ottenendo un duplicato di Genesi: Ogier. Attiva le Illuminazioni di Genesi: Ogier."
-  },
-  Item_94445_Name = {
-    Text = "Frammento: Genesi: Ogier"
-  },
-  Item_94445_StoryDesc = {
-    Text = "Convertito al momento dell'ottenimento di un duplicato di Genesi: Ogier. Attiva le Illuminazioni di Genesi: Ogier."
-  },
-  Item_94446_Name = {
-    Text = "Genesi: Ogier"
-  },
-  Item_94447_Desc = {
-    Text = "Ruota del destino con attributo Tasso di Crit."
-  },
-  Item_94447_Name = {
-    Text = "I giorni passati come un'ombra"
-  },
-  Item_94447_StoryDesc = {
-    Text = "Una pestilenza senza nome divorava città e villaggi, i guerrafondai massacravano liberamente nel caos, e una sinfonia di ferro e sangue ribolliva fino alla follia.\nPer paura, o sfruttando la paura.\nLa paura è un nemico invisibile, un nemico antico, un nemico letale.\nEra un cavaliere indegno — era stato sconfitto dalla paura.\n\nEppure il voto un tempo solennemente giurato risuonava ancora nelle sue orecchie, anno dopo anno, attraverso una terra natale già ridotta a nulla.\n\"Tratterò i deboli con misericordia, affronterò i forti con coraggio.\"\nLa notte celava le orme di chi faceva del male, fiumi di urla e pianti sommergevano strade e vicoli, le folle come un gregge di pecore in preda al panico.\n\"Mi opporrò ai malvagi senza riserve, combatterò per chi non può combattere.\"\nPunte di lancia macchiate di sangue, scudi d'argento corrosi dalla ruggine, l'ombra sorrideva soddisfatta, uno stormo di corvi volteggiava in alto, un bagliore diabolico guizzava nelle loro pupille.\n\"Aiuterò chi ha bisogno del mio aiuto.\"\n\"È lui, è arrivato.\" La gente mormorava sottovoce, la paura deformava i loro volti, \"Il mostro vuoto, lo spettro vendicativo, tornato dalle profondità della morte per trascinare i suoi nemici nel pantano nero del risentimento.\"\nEra lui. Non aveva dimenticato — non aveva mai dimenticato.\n\nPerché persistere? Se tutte le cose devono perire alla fine, persino la gloria e la fede.\nPerché ritirarsi? Poiché non importa quanto il destino si faccia beffe, si può solo chinare il capo e cedere.\nÈ forse solo per essere fedeli alla fedeltà, per dedicarsi alla dedizione?\nL'ultimo cavaliere del Ducato chiedeva invano, la sua anima desolata quanto il suo corpo spezzato, il residuo immondo della paura scorreva senza freni, confluendo in un oceano di distruzione.\nEppure il petto vuoto rimase silenzioso, e la risposta perduta era ancora irrintracciabile."
-  },
   Item_94448_Desc = {
     Text = "Aumenta il DAN Base inflitto da \"Esaltazione\" e \"Caccia\" del Portatore, e potenzia continuamente il DAN inflitto dal Colpo del Portatore con l'uso di carte Colpo."
   },
@@ -25322,15 +26532,6 @@ Sbloccato dopo aver ottenuto la Skin Risvegliatore "Patto Pallido".
   },
   Item_94448_StoryDesc = {
     Text = "\"Che tipo di divertimento accade quando un mondo si avvia verso la propria fine?\"\n\nMouchette non lo sapeva, ma non vedeva l'ora di scoprirlo.\n\nQuesta attesa era diversa da prima; questa volta non si trattava solo di divertirsi un po' con qualche antico Mostro, era Ricerca e Indagine misurate sulla scala di un intero mondo. E al centro di questa Ricerca e Indagine c'era una persona—\n il Custode di Mythag.\n\n\"Salverò questo mondo...\"\n\n\"Questo mondo non andrà sicuramente incontro a un destino di rovina...\"\n\nQuella persona, che custodiva ideali e portava sulle spalle il destino di un mondo, fece una tale promessa. In risposta, Mouchette sapeva che avrebbe dovuto mostrare un'espressione commossa; era il galateo stabilito nella società umana.\n\nMa non voleva più fingere, o meglio, dopo aver visto il Custode affrontare @4, sacrificandosi per salvare un mondo, sentiva che non c'era bisogno di fingere davanti a qualcuno che aveva sperimentato l'Orrore cosmico.\n\n\"Fingere\" era la regola del gioco della società umana—decorosa eppure noiosa—mentre l'universo... l'universo era reale e diretto—\n o sopravvivi o perisci.\n\nPertanto, la sua risposta al Custode fu altrettanto genuina e diretta.\n\n\"Non mi importa se questo mondo sarà salvato o distrutto... Rispetto a ciò, sono più curiosa di te.\"\n\nSono curiosa di sapere se riuscirai a realizzare i tuoi ideali o se andrai incontro al Crollo della Fortezza sul Sentiero per raggiungerli.\n\nSono anche curiosa di sapere se questo mondo risponderà ai tuoi desideri o se si avvierà inevitabilmente verso la Distruzione.\n\nQualunque sia l'esito, sarà una forma di divertimento grandiosa e rara.\n\nAttenderò sempre quel giorno...\n\ncon i miei occhi e la mia ascia, in Attesa."
-  },
-  Item_94449_Desc = {
-    Text = "Amplifica lo Scudo e la Potenza conferiti dall'\"Esaltazione\" del portatore e fornisce più Scudo e Potenza quando si usa la \"Difesa\"."
-  },
-  Item_94449_Name = {
-    Text = "Genesi: Ogier"
-  },
-  Item_94449_StoryDesc = {
-    Text = "\"Metti la corona per bene — questa è la tua cerimonia di investitura, mio caro piccolo cavaliere.\"\nQuando le margherite fiorivano nei prati, c'erano sempre soldati sfaccendati che, con il pretesto di fare la guardia, trascinavano il giovane ragazzo a vagabondare da queste parti.\nUn ornamento intrecciato con i fiori più comuni del Ducato d'Aquitania, posato delicatamente su capelli dorati.\n\"Mio signore, forse… dovremmo allenarci?\"\nIl ragazzo disse questo, eppure raddrizzò obbedientemente la corona di fiori bianchi.\nQueste piante delicate, sempre inondate di luce, erano anche simboli di speranza nella terra natale del ragazzo.\n\nQuando riaprì gli occhi, quelle immagini vivide e luminose erano svanite.\nI cavalli da guerra nitrivano, i nemici avanzavano con disprezzo, e in mezzo a migliaia di soldati, lui era solo.\nPoi, il frastuono stridente cessò di colpo—\nUna marea nera si riversò nella sua anima.\nA seguirla venne il suono lacerante di una lancia che squarciava la carne, lo scorrere del sangue, il lamento dei nemici.\nIl disprezzo su quei volti svanì senza lasciare traccia, sostituito da una paura travolgente e dalla ritirata.\nE il ragazzo alzò la mano meccanicamente — affondò, ritirò, alzò di nuovo.\nFinché l'ultimo soldato cadde.\nPolvere e fumo inghiottirono innumerevoli volti, i resti di conquistatori e conquistati ammucchiati sul terreno, indistinguibili gli uni dagli altri.\n\nUn'ombra si avvolse attorno alla sua spina dorsale, sogghignando: \"Continua. Lascia cadere la tua lancia, solo un'altra volta.\"\n\"Tra guardiano e distruttore, c'è sempre stata solo una linea sottile. Ora, hai fatto la tua scelta.\"\n\nL'oscurità avvolse il cielo, il sangue impregnò la terra.\nGuardò verso la campagna lontana — in una sola breve notte, aveva perso per sempre i suoi colori di un tempo.\nIl vento sollevò l'orlo dei vestiti del ragazzo e soffiò su quella striscia d'erba che in qualche modo era sopravvissuta.\nNella notte silenziosa, in un angolo ignoto persino ai demoni, una traccia di bianco puro, appena percettibile, aleggiava ancora nel profondo dei suoi occhi.\nEra l'ultima margherita di questa terra, che cresceva in silenzio in un luogo che nessuno si curava di notare.\nSebbene macchiata di rosso, con lo stelo piegato, non era ancora caduta."
   },
   Item_94559_Desc = {
     Text = "Dopo aver registrato questo Posse, potrai selezionare l'Abilità di posse: \"Risolutezza Vorace\".\n\nQuesta è La Terra Promessa giurata da Mythag ai suoi guerrieri — dove le giare traboccano di miele e le credenze gemono sotto il peso della carne.\nNessuna forza potrà sbarrare la via ai valorosi; ciò che spetta loro di diritto, essi lo reclameranno."
@@ -25424,7 +26625,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95107_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95108_Desc = {
     Text = [[
@@ -25433,7 +26634,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95108_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95109_Desc = {
     Text = [[
@@ -25457,7 +26658,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95110_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95111_Desc = {
     Text = [[
@@ -25520,7 +26721,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95117_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95118_Desc = {
     Text = [[
@@ -25529,7 +26730,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95118_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95119_Desc = {
     Text = "L'ombra grigia avvolge strettamente questa munizione; il suo aspetto simboleggia sangue e morte inevitabili. Consegnala a Kathigu-Ra per ottenere alcune ricompense."
@@ -25610,7 +26811,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95127_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95128_Desc = {
     Text = [[
@@ -25619,7 +26820,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95128_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95129_Desc = {
     Text = [[
@@ -25670,7 +26871,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95133_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95134_Desc = {
     Text = [[
@@ -25679,7 +26880,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95134_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95135_Desc = {
     Text = [[
@@ -25688,7 +26889,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95135_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95136_Desc = {
     Text = [[
@@ -25724,7 +26925,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95139_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_9513_Desc = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
@@ -25760,7 +26961,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95142_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95143_Desc = {
     Text = [[
@@ -25814,7 +27015,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95148_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95149_Desc = {
     Text = [[
@@ -25823,7 +27024,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95149_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_9514_Desc = {
     Text = "Gli occhi ambrati della cameriera custodiscono mille desideri silenziosi e bellissimi che non può più pronunciare.\nSfida la Morte\nRipristina HP\nRiduce lo stress di Arithmetica"
@@ -25836,7 +27037,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95150_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95151_Desc = {
     Text = [[
@@ -25863,7 +27064,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95153_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95154_Desc = {
     Text = [[
@@ -25908,7 +27109,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95158_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95159_Desc = {
     Text = [[
@@ -25917,7 +27118,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95159_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_9515_Desc = {
     Text = "Arma SR solo per test degli sviluppatori"
@@ -25925,7 +27126,7 @@ Cade almeno {s1}]]
   Item_9515_Name = {
     Text = "Spadone Prototipo (Danno Crit) - Per uso di sviluppo"
   },
-  Item_9515_StoryDesc = {Text = "Incompleto"},
+  Item_9515_StoryDesc = {Text = "In corso"},
   Item_95160_Desc = {
     Text = [[
 I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompagnano i proiettili mentre giungono sul campo di battaglia. Consegnali a Kathigu-Ra per scambiarli con alcune ricompense.
@@ -25933,7 +27134,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95160_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95161_Desc = {
     Text = [[
@@ -25951,7 +27152,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95162_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95163_Desc = {
     Text = [[
@@ -25996,7 +27197,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95167_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95168_Desc = {
     Text = [[
@@ -26011,7 +27212,7 @@ Cade almeno {s1}]]
     Text = "In rappresentanza di Kathigu-Ra, il proiettile ambrato: fiamme feroci accompagnano il proiettile mentre esce dalla camera per discendere sul campo di battaglia. Consegnalo a Kathigu-Ra per ottenere alcune ricompense."
   },
   Item_95169_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_9516_Desc = {
     Text = "Ruota del destino con attributo Danno Crit."
@@ -26047,7 +27248,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95172_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95173_Desc = {
     Text = [[
@@ -26056,7 +27257,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95173_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95174_Desc = {
     Text = [[
@@ -26065,7 +27266,7 @@ I caratteristici proiettili color ambra di Kathigu-Ra. Fiamme impetuose accompag
 Cade almeno {s1}]]
   },
   Item_95174_Name = {
-    Text = "\"Sigillo\" di Guerra"
+    Text = "\"Sigillo\" della Guerra"
   },
   Item_95175_Desc = {
     Text = [[
@@ -26166,7 +27367,7 @@ Cade almeno {s1}]]
   Item_9523_Name = {
     Text = "Spadone Prototipo (Reame) per uso di sviluppo"
   },
-  Item_9523_StoryDesc = {Text = "Incompleto"},
+  Item_9523_StoryDesc = {Text = "In corso"},
   Item_9524_Desc = {
     Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Padronanza del Reame o Bottino di Sigilli."
   },
@@ -26259,7 +27460,7 @@ Cade almeno {s1}]]
   Item_9537_Name = {
     Text = "Spadone Prototipo (Crit) - Per uso di sviluppo"
   },
-  Item_9537_StoryDesc = {Text = "Incompleto"},
+  Item_9537_StoryDesc = {Text = "In corso"},
   Item_9538_Desc = {
     Text = "La coscienza perduta di un'antica volontà. Mythag illumina la coscienza dei Risvegliati attraverso un misterioso rito, e il Risvegliato Illuminato otterrà potenziamenti permanenti.\nSi converte ottenendo un duplicato di Faros. Attiva le Illuminazioni di Faros."
   },
@@ -26521,7 +27722,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
   Item_9561_Name = {
     Text = "Spadone Prototipo (Fortuna) per uso di sviluppo"
   },
-  Item_9561_StoryDesc = {Text = "Incompleto"},
+  Item_9561_StoryDesc = {Text = "In corso"},
   Item_9562_Desc = {
     Text = "All'acquisto, ricevi una parte casuale del Patto di qualità SSR: Banchetto da Lontano"
   },
@@ -26904,7 +28105,7 @@ Cade almeno {s1}]]
     Text = "L'Ultimo Verso"
   },
   Item_9570_StoryDesc = {
-    Text = "Quando aprì gli occhi nella serra, il fuoco aveva già divorato l'intero giardino, giungendo proprio davanti a lei.\nLa porta della serra era chiusa dall'esterno, e il forte odore di alcol e grasso impregnava l'aria. Chiamò a gran voce il nome di Colette finché la voce non le si spezzò per il fumo, e tutto ciò che le rispose fu il ruggito delle fiamme.\nProvò sollievo. Per fortuna Colette era uscita; altrimenti, con un incendio così vasto, anche lei sarebbe stata in pericolo.\nProvò tristezza. Nei suoi ultimi istanti di vita, non poteva vedere la sua migliore amica un'ultima volta. Quando Colette fosse tornata e avesse visto il giardino bruciato e lei stessa, ne sarebbe stata sicuramente molto addolorata, vero?\nProvò rimpianto. Le loro vite stavano appena migliorando, ma questo incendio vi avrebbe posto fine.\nBrucia. La casa brucia. Il cielo brucia. Le foglie bruciano. I petali bruciano. Le scene vissute nel giardino scorrono e si dipanano davanti a lei: l'aveva portata nel giardino, le aveva donato una rosa, le aveva portato del pane morbido dopo una giornata di fatica. Giocavano, si rincorrevano, giacevano sotto la luce tranquilla del sole, sognando il giorno in cui si sarebbero trasferite nella stanza della Contessa.\nBrucia. Il passato brucia. Il futuro brucia. Il giardino, con tutte le sue storie e le sue emozioni, arde furiosamente.\nLe lacrime le scivolarono sul viso, svanendo rapidamente sotto le fiamme roventi.\nProvò bellezza. Nella poesia, il dolore e il rimpianto sono belli. Si guardò intorno e trovò la carta e la penna quasi interamente consumate dalle fiamme.\nGratitudine, affetto, riluttanza, Benedizione, bellezza. Voleva lasciare tutto questo, il più bello, a Colette.\n\"...A Colette. Horla, nel fuoco.\"\nAlla fine del poema, lasciò la sua ultima firma.\nCento metri più in là, sulla strada di fronte al giardino, Colette sembrò percepire qualcosa. Alzò lo sguardo, le fiamme feroci riflesse sul suo volto.\nLe lacrime le scivolarono sul viso, svanendo rapidamente sotto le fiamme roventi."
+    Text = "Quando aprì gli occhi nella serra, il fuoco aveva già avvolto l'intero giardino, arrivandole proprio davanti.\nLa porta della serra era chiusa a chiave dall'esterno, e l'odore acre di alcol e grasso riempiva l'aria. Gridò a gran voce il nome di Colette finché la voce non le si spezzò per il fumo, ma a risponderle vi era solo il ruggito delle fiamme.\nProvò sollievo. Per fortuna Colette era uscita; altrimenti, con un incendio simile, anche lei si sarebbe trovata in pericolo.\nProvò tristezza. Negli ultimi istanti della sua vita, non poteva vedere la sua migliore amica un'ultima volta. Quando Colette fosse tornata e avesse visto il giardino bruciato e lei stessa, sarebbe stata sicuramente distrutta dal dolore, non è vero?\nProvò rimpianto. La loro vita stava appena cominciando a migliorare, ma quel fuoco vi avrebbe posto fine.\nBruciare. La casa sta bruciando. Il cielo sta bruciando. Le foglie stanno bruciando. I petali stanno bruciando. Le scene vissute nel giardino scorrono e fluiscono davanti a lei: l'aveva portata in giardino, le aveva offerto una rosa, le aveva portato pane morbido dopo una giornata di fatiche. Scherzavano, si rincorrevano, si sdraiavano sotto la placida luce del sole, sognando il giorno in cui si sarebbero trasferite nella stanza della Contessa.\nBruciare. Il passato sta bruciando. Il futuro sta bruciando. Il giardino, con tutte le sue storie e le sue emozioni, arde con ferocia.\nLe lacrime le rigavano il volto, svanendo rapidamente sotto le fiamme roventi.\nPercepì la bellezza. Nella poesia, il dolore e il rimpianto sono meravigliosi. Cercò intorno a sé e trovò la carta e la penna che erano state quasi del tutto consumate dalle fiamme.\nGratitudine, affetto, riluttanza, benedizione, bellezza. Voleva lasciare questo splendido tutto a Colette.\n\"...A Colette. Horla, tra le fiamme.\"\nAlla fine della poesia, lasciò la sua ultima firma.\nA cento metri di distanza, sulla strada di fronte al giardino, Colette sembrò avvertire qualcosa. Alzò lo sguardo, le fiamme feroci riflesse sul suo volto.\nLe lacrime le rigavano il volto, svanendo rapidamente sotto le fiamme roventi."
   },
   Item_9571_Desc = {
     Text = "Si dice sia un detrito di un meteorite caduto nella Valle di Cambrian.\nUn curioso minerale che emette un misterioso bagliore violaceo.\nUn materiale utilizzato per potenziare le abilità dei Risvegliatori del Reame Ultra."
@@ -26972,7 +28173,7 @@ Recupero massiccio dei PV della squadra]]
     Text = "Nascita Celata"
   },
   Item_9581_StoryDesc = {
-    Text = "Madre. Madre.\nMurphy ha perso la maggior parte delle Memorie legate a lei.\nSi dice che la madre morente l'abbia protetta, soffocando nel proprio sangue.\nPoi la gente si precipitò avanti, separandole in modo brutale.\nIn quell'istante, Murphy vide il volto di sua madre. Quel volto era frenetico, eppure bellissimo.\nDopo che iniziò a ricordare, ebbe una nuova \"madre\".\nGentile e cauta, soddisfaceva ogni richiesta irragionevole di Murphy mantenendo una distanza né troppo ravvicinata né troppo distante.\nProprio quando Murphy pensava che il loro rapporto sarebbe continuato così per sempre, come l'Espressione immutabile di Miryam, fu sollevata in alto sul Trono oscuro e vide l'\"Uovo\" luminescente nei suoi sogni.\nBrillava nella notte buia, come un occhio o una stella. Canti eterei circondavano il santuario:\n<Italic:Dalla @1 di sua figlia, il Dio discende @1...>\nLe fu affidata una grande missione, al contempo legata e non legata a lei: diventare la madre che riporta in vita il Dio.\nChe stranezza. Ancora non comprende cosa sia una madre, cosa sia una figlia, eppure deve iniziare a imparare a essere una \"madre\".\nMurphy ricordò quel volto frenetico e bellissimo, e il sapore dolce eppure amaro sulla lingua.\nQuella persona bellissima non vuole che io cada nella fossa così, vero?"
+    Text = "Madre. Madre.\nMurphy ha perso la maggior parte dei ricordi legati a lei.\nSi dice che sua madre, morente, l'abbia protetta, con il sangue che le soffocava la gola.\nPoi la gente si precipitò in avanti, separandole bruscamente.\nIn quel momento, Murphy vide il volto di sua madre. Quel volto era sconvolto, eppure bellissimo.\nDa quando iniziò a ricordare, ebbe una nuova \"madre\".\nDolce e premurosa, esaudiva ogni irragionevole richiesta di Murphy, mantenendo al contempo una distanza né troppo lontana né troppo vicina.\nProprio quando Murphy pensava che il loro rapporto sarebbe continuato così per sempre, come l'immutabile espressione di Miryam, fu sollevata in alto sull'oscuro Trono e vide lo splendente \"Uovo\" nei suoi sogni.\nBrillava nella notte buia, come un occhio o una stella. Canti eterei circondavano il santuario:\n<Italic:Dal @1 di sua figlia, il Dio discende @1...>\nLe fu affidata una grande missione, che la riguardava e al contempo non la riguardava: diventare la madre che riporta in vita il Dio.\nChe strano. Non comprende ancora cosa sia una madre, cosa sia una figlia, eppure deve iniziare a imparare a essere una \"madre\".\nMurphy ricordò quel volto sconvolto e bellissimo, e il sapore dolce ma amaro sulla sua lingua.\nQuella persona bellissima non vuole che io cada nella tomba in questo modo, vero?"
   },
   Item_9582_Desc = {
     Text = "Statistica principale scelta casualmente tra Livello di Ricarica della Chiave d'Argento, Livello Ricarica Aliemus, Padronanza del Reame o Bottino di Sigilli."
@@ -27051,7 +28252,7 @@ Gemelli Distorti: Bianco VI]]
   Item_9591_Name = {
     Text = "Cannone Laser Prototipo (Colpo Critico) per uso di sviluppo"
   },
-  Item_9591_StoryDesc = {Text = "Incompleto"},
+  Item_9591_StoryDesc = {Text = "In corso"},
   Item_9592_Desc = {
     Text = "Per la conservazione e la longevità dell'umanità.\nEmozioni preservate in una cornice.\nUn materiale utilizzato nell'Edificazione dei Risvegliatori di Caro."
   },
@@ -27180,7 +28381,7 @@ Banchetto Distante VI]]
   Item_9608_Name = {
     Text = "Pugnale Prototipo (Aliemus) per uso di sviluppo"
   },
-  Item_9608_StoryDesc = {Text = "Incompleto"},
+  Item_9608_StoryDesc = {Text = "In corso"},
   Item_9609_Desc = {
     Text = [[
 Mentre si tuffava nel lago, le bolle vorticanti si levarono ad abbracciarlo come un dolce sospiro.
@@ -27441,7 +28642,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
   Item_9641_Name = {
     Text = "Cannone Laser Prototipo (Aliemus) per uso di sviluppo"
   },
-  Item_9641_StoryDesc = {Text = "Incompleto"},
+  Item_9641_StoryDesc = {Text = "In corso"},
   Item_9642_Desc = {
     Text = "Ruota del destino con l'attributo Resistenza alla Morte."
   },
@@ -27464,7 +28665,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Inno al Sovrano"
   },
   Item_9644_StoryDesc = {
-    Text = "Egli è il re che tutto conosce, il supremo sovrano di Lemuria.\nIl lapislazzuli è il suo trono, l'oro la sua corona. Le anime sono il suo scettro, ed egli riposa sulla vetta.\nI sacerdoti che servono gli dèi servono anche lui, genuflessi al suo cospetto,\nsudditi leali e devoti credenti.\n\nDi notte, gli dèi inviano il chiaro di luna, invitandolo al palazzo eterno,\ndove condividono il cibo delle anime, conferendogli la saggezza divina.\nSogni senza fine gli permettono di contemplare il principio di ogni cosa e la fine del tempo.\nEgli ha appreso: ogni principio nasce dal caos; gli dèi si destarono e innalzarono palazzi fluttuanti nell'oscurità.\nEgli ha appreso: la fine del tempo è oscurità, e tutto ritorna al caos.\n\nRe dei re, amato dagli dèi,\nChi può eguagliarti?\nChi comanda nei sogni come te, brandendo la tua maestà?\nNobile re-dio, giovane sovrano,\nDormi sereno.\nI tuoi sudditi e seguaci attenderanno pazienti il tuo ritorno, portando con sé la profezia degli dèi.\nRispettato signore delle Nereidi, padrone dell'abisso,\nLascia che invochiamo il tuo nome e concedici protezione,\nTulu, Tulu."
+    Text = "Egli è il re che tutto conosce, il supremo sovrano di Lemuria.\n\nIl lapislazzuli è il suo trono, l'oro la sua corona. Le anime sono il suo scettro, ed egli riposa sulla vetta.\n\nI sacerdoti che servono gli dèi servono anche lui, genuflessi al suo cospetto,\n\nsudditi leali e credenti devoti.\n\n\nDi notte, gli dèi inviano il chiaro di luna, invitandolo al palazzo eterno,\n\ndove condividono il cibo delle anime, conferendogli la saggezza divina.\n\nSogni infiniti gli permettono di contemplare il principio di ogni cosa e la fine del tempo.\n\nEgli ha appreso: Ogni principio scaturisce dal caos; gli dèi si destarono e costruirono palazzi fluttuanti nell'oscurità.\n\nEgli ha appreso: La fine del tempo è oscurità, e tutto ritorna al caos.\n\n\nRe dei re, amato dagli dèi,\n\nChi può paragonarsi a te?\n\nChi comanda nei sogni come te, brandendo la tua maestà?\n\nNobile re-dio, giovane sovrano,\n\nDormi serenamente.\n\nI tuoi sudditi e seguaci attenderanno pazientemente il tuo ritorno, recando la profezia degli dèi.\n\nRispettato signore delle Nereidi, padrone dell'abisso,\n\nLascia che invochiamo il tuo nome e concedici protezione,\n\nTulu, Tulu."
   },
   Item_9645_Desc = {
     Text = "Statistica principale scelta casualmente tra Livello di Ricarica della Chiave d'Argento, Livello Ricarica Aliemus, Amplificazione del Danno o Resistenza alla Morte."
@@ -27635,6 +28836,9 @@ Gemelli Distorti: Nero VI]]
   Item_9663_StoryDesc = {
     Text = "Godete di questo festino, fra i canti."
   },
+  Item_96640_Desc = {
+    Text = "Di recente, Massone aveva ricevuto un ombrello di carta. Quell'ombrello era una meraviglia d'ingegno in bambù e tensione, un dono di un Investigatore di Mythag di ritorno dall'Oriente. La sua calotta rosso brillante era ingannevolmente fragile; Massone aveva temuto che la pioggia avrebbe trafitto la carta, eppure aveva retto. Rimanendo sotto quel tenue bagliore cremisi, avvolta dal profumo dell'olio aromatico e della pioggia, provò un raro momento di quiete: una tregua dal rumore nella sua mente.\nQuando arrivò l'invito al banchetto autunnale di Mythag, Massone seppe di dover rendere onore all'ombrello. Un tempo era stata la migliore tessitrice di Londinium e, sebbene i motivi orientali fossero per lei un mistero, lasciò che le scarse descrizioni della biblioteca guidassero il suo ago.\nSotto il debole ronzio della lampada da tavolo, il vestito prese forma: garza bianca, pizzo delicato e maniche lunghe e ampie che imitavano le sagome orientali. Aggiunse un tocco di cremisi all'orlo e alla fodera delle maniche per richiamare la vivacità dell'ombrello.\n\"Ecco\", sussurrò Massone, lisciando la stoffa sul manichino. \"Ora è al suo posto.\"\nAllungò la mano per toccare il pizzo, ma la mano si bloccò prima di scattare verso l'alto a sorreggersi la testa.\n\"Credi di essere degna di qualcosa di così puro, lurida sciocca?\" Il persecutore, un'identità frammentata forgiata dal più profondo disprezzo di sé di Massone, si spinse in primo piano. I suoi arti si contorsero per il dolore mentre si aggrovigliavano e si dilaniavano in un caos: urla, dimenarsi e sangue che schizzava ovunque.\n\"Hahaha, non basta! Non è abbastanza rosso! Deve essere rosso come quell'ombrello!\"\nQuando l'amnesia finalmente svanì, minuti (o forse ore) dopo, Massone era sul pavimento. I suoi arti dolevano per il calore fantasma di una lotta che non riusciva a ricordare. La sua vista tornò nitida davanti a una scena dell'orrore: i polsini e l'orlo della garza bianca non erano più candidi. Erano bagnati, macchiati dagli schizzi frenetici e irregolari del suo stesso sangue.\nMassone si precipitò verso il catino, con le mani che le tremavano violentemente. Sfregò finché la pelle non fu a vivo, ma il sangue non scomparve; sbocciò soltanto in ostinate chiazze rosa pallido sul tessuto delicato.\n\"Ma... il banchetto è domani...\" Si accasciò sul pavimento, piangendo per quella ragazza \"inutile\" che non riusciva nemmeno a impedire alle proprie mani di tradirla.\n\"Sorella? È pronto?\"\nLa porta cigolò aprendosi. Jenkin fece irruzione, trascinando per mano una timida Aigis. \"Aigis vuole imparare come—\"\nI bambini si fermarono. Videro l'abito umido e macchiato e Massone che si asciugava in fretta gli occhi, cercando di fingere un sorriso vuoto.\n\"Non... non è niente\", mentì Massone, con voce flebile. \"Ho avuto un incidente. Metterò qualcos'altro. Questo... lo terrò per la prossima volta.\"\nAigis, con l'aria ancora più triste di Massone, accarezzò il pizzo cucito con cura. Arrossendo all'improvviso, tirò con ansia la manica di Massone.\n\"Venendo qui\", sussurrò Aigis, con la voce che si accendeva di un guizzo improvviso, \"io e Jenkin abbiamo visto un pittore nel boschetto. Dipingeva le foglie d'acero mentre cadevano.\" Alzò lo sguardo verso Massone. \"E se gli chiedessimo di dipingere sopra le macchie? Questo rosso... è già il colore della foresta. Potrebbero essere foglie d'acero!\"\nJenkin lanciò un grido: \"Geniale!\", che riecheggiò nella piccola stanza.\nIl nodo nel petto di Massone si sciolse. Strinse i due bambini in un abbraccio impetuoso, mentre le sue lacrime si trasformavano finalmente dal dolore alla gratitudine.\nLa sera successiva, sotto un cielo di braci cadenti, Massone camminava lungo il sentiero del campus. Teneva alto l'ombrello rosso e, mentre il vento agitava la sua gonna bianca, le foglie d'acero dipinte sembravano danzare."
+  },
   Item_96640_Name = {
     Text = "Aceri Cremisi"
   },
@@ -27758,14 +28962,14 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
   Item_9680_Name = {
     Text = "Pugnale Prototipo (Danno Crit) - Per uso di sviluppo"
   },
-  Item_9680_StoryDesc = {Text = "Incompleto"},
+  Item_9680_StoryDesc = {Text = "In corso"},
   Item_9681_Desc = {
     Text = "Solo per test di pianificazione - Arma R"
   },
   Item_9681_Name = {
     Text = "Pugnale Prototipo (Fortuna) - Per uso di sviluppo"
   },
-  Item_9681_StoryDesc = {Text = "Incompleto"},
+  Item_9681_StoryDesc = {Text = "In corso"},
   Item_96825_Desc = {
     Text = "Un pigmento che Pickman acquista in grandi quantità. Per imprimere sulla tela la sostanza stessa dei sogni."
   },
@@ -27899,7 +29103,7 @@ Linea di ritorno VI]]
   Item_9696_Name = {
     Text = "Cannone Laser Prototipo (Danno Critico) - Per uso di sviluppo"
   },
-  Item_9696_StoryDesc = {Text = "Incompleto"},
+  Item_9696_StoryDesc = {Text = "In corso"},
   Item_9697_Desc = {
     Text = "Ruota del destino con attributo Bottino di Sigilli."
   },
@@ -27916,7 +29120,7 @@ Linea di ritorno VI]]
     Text = "Tonalità della Verità"
   },
   Item_96986_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_96986_Name = {
     Text = "Tonalità del Delirium"
@@ -27934,7 +29138,7 @@ Linea di ritorno VI]]
     Text = "Tonalità della Verità"
   },
   Item_96989_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_96989_Name = {
     Text = "Tonalità del Delirium"
@@ -27967,13 +29171,13 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Tonalità Onirica"
   },
   Item_96993_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_96993_Name = {
     Text = "Tonalità del Delirium"
   },
   Item_96994_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_96994_Name = {
     Text = "Tonalità del Delirium"
@@ -27997,7 +29201,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Tonalità Onirica"
   },
   Item_96998_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_96998_Name = {
     Text = "Tonalità del Delirium"
@@ -28018,7 +29222,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Tonalità Onirica"
   },
   Item_97001_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97001_Name = {
     Text = "Tonalità del Delirium"
@@ -28030,7 +29234,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Tonalità Onirica"
   },
   Item_97003_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97003_Name = {
     Text = "Tonalità del Delirium"
@@ -28054,7 +29258,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Tonalità Onirica"
   },
   Item_97007_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97007_Name = {
     Text = "Tonalità del Delirium"
@@ -28081,19 +29285,19 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Shh... Il segreto giace nascosto nei morbidi cuscinetti delle zampe."
   },
   Item_97010_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97010_Name = {
     Text = "Tonalità del Delirium"
   },
   Item_97011_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97011_Name = {
     Text = "Tonalità del Delirium"
   },
   Item_97012_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97012_Name = {
     Text = "Tonalità del Delirium"
@@ -28105,7 +29309,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Tonalità della Verità"
   },
   Item_97014_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97014_Name = {
     Text = "Tonalità del Delirium"
@@ -28135,7 +29339,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Tonalità Onirica"
   },
   Item_97019_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97019_Name = {
     Text = "Tonalità del Delirium"
@@ -28153,7 +29357,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Tonalità della Verità"
   },
   Item_97021_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97021_Name = {
     Text = "Tonalità del Delirium"
@@ -28177,7 +29381,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
     Text = "Tonalità della Verità"
   },
   Item_97025_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97025_Name = {
     Text = "Tonalità del Delirium"
@@ -28232,19 +29436,19 @@ Bozzolo della Fanciulla VI]]
     Text = "Tonalità della Verità"
   },
   Item_97032_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97032_Name = {
     Text = "Tonalità del Delirium"
   },
   Item_97033_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97033_Name = {
     Text = "Tonalità del Delirium"
   },
   Item_97034_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97034_Name = {
     Text = "Tonalità del Delirium"
@@ -28256,7 +29460,7 @@ Bozzolo della Fanciulla VI]]
     Text = "Tonalità Onirica"
   },
   Item_97036_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97036_Name = {
     Text = "Tonalità del Delirium"
@@ -28274,7 +29478,7 @@ Bozzolo della Fanciulla VI]]
     Text = "Tonalità Onirica"
   },
   Item_97039_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97039_Name = {
     Text = "Tonalità del Delirium"
@@ -28319,7 +29523,7 @@ Bozzolo della Fanciulla VI]]
     Text = "Tonalità Onirica"
   },
   Item_97045_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97045_Name = {
     Text = "Tonalità del Delirium"
@@ -28343,7 +29547,7 @@ Bozzolo della Fanciulla VI]]
     Text = "Tonalità Onirica"
   },
   Item_97049_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97049_Name = {
     Text = "Tonalità del Delirium"
@@ -28382,7 +29586,7 @@ Bozzolo della Fanciulla VI]]
     Text = "Tonalità della Verità"
   },
   Item_97054_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97054_Name = {
     Text = "Tonalità del Delirium"
@@ -28394,7 +29598,7 @@ Bozzolo della Fanciulla VI]]
     Text = "Tonalità della Verità"
   },
   Item_97056_Desc = {
-    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}\n\nCade almeno {s1}"
+    Text = "Un pigmento acquistato in grandi quantità da Pickman. Scrivere l'anima nella follia.\n\nCade almeno {s1}"
   },
   Item_97056_Name = {
     Text = "Tonalità del Delirium"
@@ -28512,7 +29716,7 @@ Converti PV in FOR]]
   Item_9716_Name = {
     Text = "Spadone Prototipo (Tenacia) per uso di sviluppo"
   },
-  Item_9716_StoryDesc = {Text = "Incompleto"},
+  Item_9716_StoryDesc = {Text = "In corso"},
   Item_9717_Desc = {
     Text = "Non un prodotto dell'artigianato, bensì la tragica fine di una farfalla che ha incontrato un alchimista.\nUna semplice farfalla cristallina.\nUn materiale utilizzato per potenziare le abilità dei Risvegliatori del Caos."
   },
@@ -28598,7 +29802,7 @@ Ri-evoluzione VI]]
   Item_9725_Name = {
     Text = "Pugnale Prototipo (Crit) - Per uso di sviluppo"
   },
-  Item_9725_StoryDesc = {Text = "Incompleto"},
+  Item_9725_StoryDesc = {Text = "In corso"},
   Item_9726_Desc = {
     Text = "Nessuno oserebbe più usarla per la divinazione.\nUna gemma purpurea che stilla D-melma.\nUn materiale utilizzato per potenziare le abilità dei Risvegliatori del Reame Ultra."
   },
@@ -28812,7 +30016,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Love U: Celeste"
   },
   Item_97364_Name = {
-    Text = "Love U: Celeste"
+    Text = "Celeste-Love U"
   },
   Item_97365_Desc = {
     Text = "\"Ascoltami. Fissa il pendolo, sì, proprio così—3, 2, 1...\""
@@ -28934,7 +30138,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Love U: Sorel"
   },
   Item_97375_Name = {
-    Text = "Love U: Sorel"
+    Text = "Sorel-Love U"
   },
   Item_97375_StoryDesc = {
     Text = "Traphase - Stagione 24"
@@ -29186,7 +30390,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
   Item_9739_Name = {
     Text = "Cannone Laser Prototipo (Fortuna) - Per uso di sviluppo"
   },
-  Item_9739_StoryDesc = {Text = "Incompleto"},
+  Item_9739_StoryDesc = {Text = "In corso"},
   Item_97400_Desc = {
     Text = [[
 Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso".
@@ -29205,7 +30409,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Love U: Ramona"
   },
   Item_97401_Name = {
-    Text = "Love U: Ramona"
+    Text = "Ramona-Love U"
   },
   Item_97401_StoryDesc = {
     Text = "Traphase - Stagione 25"
@@ -29264,7 +30468,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
     Text = "Love U: Salvador"
   },
   Item_97407_Name = {
-    Text = "Love U: Salvador"
+    Text = "Salvador-Love U"
   },
   Item_97407_StoryDesc = {
     Text = "Traphase - Stagione 25"
@@ -29395,9 +30599,7 @@ Disponibile dopo aver acquistato gli "Argomenti Premium" nel "Registro del Corso
   Item_97420_Desc = {
     Text = "\"...Ehm, così?\""
   },
-  Item_97420_EmojiName = {
-    Text = "Pollice in Su"
-  },
+  Item_97420_EmojiName = {Text = "Pollice"},
   Item_97420_Name = {
     Text = "Castor-Pollice"
   },
@@ -30196,45 +31398,45 @@ Forma Organica VI]]
   },
   Item_97775_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1800.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97775_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97776_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 2520.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97776_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97777_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di splendidi ricordi infranti nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Ottieni almeno 2340.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97777_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97778_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1800.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97778_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97779_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 2142.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97779_Name = {
     Text = "Conchiglie della riviera"
@@ -30250,81 +31452,81 @@ Rilascia almeno 2142.]]
   },
   Item_97780_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1800.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97780_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97781_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di splendidi ricordi infranti nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Ottieni almeno 1620.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97781_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97782_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 2259.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97782_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97783_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di splendidi ricordi infranti nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Ottieni almeno 1557.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97783_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97784_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1440.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97784_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97785_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1485.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97785_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97786_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1656.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97786_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97787_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di splendidi ricordi infranti nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Ottieni almeno 1350.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97787_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97788_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di splendidi ricordi infranti nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Ottieni almeno 1890.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97788_Name = {
     Text = "Conchiglie della riviera"
@@ -30343,90 +31545,90 @@ Ottieni almeno 1890.]]
   },
   Item_97790_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di splendidi ricordi infranti nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Ottieni almeno 2304.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97790_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97791_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di splendidi ricordi infranti nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Ottieni almeno 2700.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97791_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97792_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1323.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97792_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97793_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1980.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97793_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97794_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di splendidi ricordi infranti nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Ottieni almeno 2106.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97794_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97795_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1683.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97795_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97796_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1647.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97796_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97797_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1809.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97797_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97798_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1200.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97798_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97799_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 2025.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97799_Name = {
     Text = "Conchiglie della riviera"
@@ -30439,54 +31641,54 @@ Rilascia almeno 2025.]]
   },
   Item_97800_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1980.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97800_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97801_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1953.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97801_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97802_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1503.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97802_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97803_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 2160.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97803_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97804_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 1755.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97804_Name = {
     Text = "Conchiglie della riviera"
   },
   Item_97805_Desc = {
     Text = [[
-Il subconscio collettivo dei Risvegliati di Mythag sospinge a riva queste conchiglie della riviera evocate dall'oceano delle memorie, ciascuna unica e custode di ricordi splendidi frantumati nei sogni.
+Il subconscio collettivo dei Risvegliatori di Mythag porta a riva queste conchiglie marine evocate dall'oceano dei ricordi, tutte uniche e custodi di splendidi ricordi infranti nei sogni.
 
-Rilascia almeno 2475.]]
+Ne ottieni almeno {s1}]]
   },
   Item_97805_Name = {
     Text = "Conchiglie della riviera"
@@ -30728,7 +31930,7 @@ Un materiale utilizzato nell'Edificazione dei Risvegliatori del Caos.]]
   Item_9807_Name = {
     Text = "Cannone Laser Prototipo (Robustezza) per uso di sviluppo"
   },
-  Item_9807_StoryDesc = {Text = "Incompleto"},
+  Item_9807_StoryDesc = {Text = "In corso"},
   Item_9808_Desc = {
     Text = "Statistica principale scelta casualmente tra Amplificazione del Danno, Resistenza alla Morte, Padronanza del Reame o Bottino di Sigilli."
   },
@@ -30977,7 +32179,7 @@ Fornisce supporto multidimensionale]]
     Text = "Ascesa Immortale"
   },
   Item_9849_StoryDesc = {
-    Text = "Nascono dall'immaginazione dell'umanità riguardo alla creatura sconosciuta, eppure non possiedono l'isteria e il comportamento feroce spesso immaginati.\n\nSono razionali; sono calmi.\n\nVengono per il futuro, vengono per l'esistenza.\n\nSono i più insoliti, i più incredibili miracoli.\n\nAll'inizio, la loro voce era simile al frinire degli insetti. Ma dopo aver compreso appieno i loro pensieri, quella voce tacque.\n\nEppure, in seguito, i padroni della voce tentarono di influenzare ogni decisione che lei prendeva.\n\nNel suo primo anno come <Awakener>, imparò a coesistere con le voci nella sua testa.\n\nSi immerse nella coscienza, divenendo parte della gestalt, afferrando le informazioni e la conoscenza di cui aveva bisogno, per poi disimpegnarsi in sicurezza e fare ritorno alla realtà.\n\nFece lo stesso quando la \"Peste Nera\" venne per questo corpo.\n\nMirava a separare il corpo dalla conoscenza, dalla memoria e dall'anima, rendendo il cervello un'entità immortale.\n\nDopo l'intervento, quasi sprofondò in un sonno vivido e meraviglioso — ma nel giro di pochi secondi, i suoi pensieri ripresero a operare.\n\nSapeva con chiarezza che si stava avvicinando a quella distruzione assoluta che trascende la forma, il potere e il caos della simmetria."
+    Text = "Nascono dall'immaginazione dell'umanità riguardo alla creatura sconosciuta, eppure non possiedono l'isteria e il comportamento feroce spesso immaginati.\n\nSono razionali; sono calmi.\n\nVengono per il futuro, vengono per l'esistenza.\n\nSono i più insoliti, i più incredibili miracoli.\n\nAll'inizio, la loro voce era simile al frinire degli insetti. Ma dopo aver compreso appieno i loro pensieri, quella voce tacque.\n\nEppure, in seguito, i padroni della voce tentarono di influenzare ogni decisione che lei prendeva.\n\nNel suo primo anno come Awakener, imparò a coesistere con le voci nella sua testa.\n\nSi immerse nella coscienza, divenendo parte della gestalt, afferrando le informazioni e la conoscenza di cui aveva bisogno, per poi disimpegnarsi in sicurezza e fare ritorno alla realtà.\n\nFece lo stesso quando la \"Peste Nera\" venne per questo corpo.\n\nMirava a separare il corpo dalla conoscenza, dalla memoria e dall'anima, rendendo il cervello un'entità immortale.\n\nDopo l'intervento, quasi sprofondò in un sonno vivido e meraviglioso — ma nel giro di pochi secondi, i suoi pensieri ripresero a operare.\n\nSapeva con chiarezza che si stava avvicinando a quella distruzione assoluta che trascende la forma, il potere e il caos della simmetria."
   },
   Item_9850_Desc = {
     Text = "Ruota del destino con l'attributo Padronanza del Reame."
@@ -31166,10 +32368,10 @@ Steppenwolf VI]]
     Text = "Ruota del destino con attributo Bottino di Sigilli."
   },
   Item_9873_Name = {
-    Text = "Il Voto di un Cavaliere"
+    Text = "Cuore di Cavaliere"
   },
   Item_9873_StoryDesc = {
-    Text = "Quando il Duca lo nominò cavaliere, il ragazzo aveva visto soltanto sette cicli delle quattro stagioni.\n\nSebbene il gesto del Duca fosse nato da un capriccio scherzoso, la corte prese il giuramento sul serio. I cavalieri Veterano affinarono le sue abilità nel tiro con l'arco a cavallo, gli attendenti lo istruirono nelle sfumature dell'etichetta, e la Principessa — sopra tutti gli altri — ripose fiducia assoluta nel suo giovane protettore.\n\nPasseggiando attraverso gli altopiani selvaggi di Aequidan e addentrandosi nella gola profonda, il giovane cavaliere conduceva il cavallo della Principessa per le redini. Lei giaceva debole sulla sella, un'Oscurità nascosta che lentamente le divorava il corpo dall'interno.\n\n\"Principessa, non possiamo andare oltre,\" sussurrò.\n\nAttraversare la gola e il fiume oltre significava abbandonare la terra stessa che li aveva nutriti. Oltre i loro confini, la guerra infuriava; il nemico osservava le loro terre fertili con uno sguardo famelico e predatorio. Solo il grande abisso aveva preservato la loro pace, permettendo a questo piccolo Frammento di mondo di mantenere la dignità di una \"nazione.\"\n\nDalla sicurezza delle scogliere, avevano osservato la caduta di coloro al di là delle acque. Le suppliche degli innocenti annegavano nel fiume, destinate soltanto a divenire il tragico metro della poesia dei vincitori.\n\nMa per quanto grande sia una nazione, nessuna può davvero sfuggire alle correnti della storia.\n\nIl nemico infine giunse. Recisero le tenere mani del cavaliere, assicurandosi che non potesse mai più impugnare lancia o Scudo del Personaggio. Frantumarono le sue ginocchia Fragile, costringendolo a guardare in agonia impotente mentre la cavalleria sfondava le porte del palazzo. Anche allora, il cavaliere lottò, mordendo le zampe dei destrieri nemici, un disperato e vano tentativo di arrestare le loro atrocità.\n\nFu allora che vide per la prima volta la \"Peste nera\" di cui la Principessa lo aveva avvertito.\n\nUn'ondata di liquido oscuro eruppe dalle porte del palazzo. Sommerse i gambali della cavalleria, eppure gli invasori non cedettero. La \"Peste nera\" salì, riempiendo la bocca e il naso del cavaliere, soffocandogli i polmoni, eppure egli resistette all'impulso di soccombere.\n\nPoi, una Voce Familiare — dolce e conosciuta — riecheggiò nelle stanze della sua mente. \"Hai fatto abbastanza... mio cavaliere più leale.\"\n\nAlla fine, rimase soltanto un vasto, silenzioso vuoto."
+    Text = "Quando il Duca lo nominò cavaliere, il ragazzo aveva visto solo sette cicli delle quattro stagioni.\n\nSebbene il gesto del Duca fosse nato da un capriccioso scherzo, la corte prese a cuore quel giuramento. I cavalieri veterani affinarono le sue abilità nel tiro con l'arco a cavallo, i cortigiani lo istruirono nelle sfumature dell'etichetta e la Principessa — più di chiunque altro — ripose una fiducia cieca nel suo giovane protettore.\n\nMentre avanzavano attraverso i selvaggi altopiani di Aequidan verso la profonda gola, il giovane cavaliere conduceva il cavallo della Principessa per le redini. Lei giaceva debole sulla sella, mentre un'oscurità nascosta le divorava lentamente il corpo dall'interno.\n\n\"Principessa, non possiamo andare oltre\", sussurrò.\n\nAttraversare la gola e il fiume oltre di essa significava abbandonare la terra stessa che li aveva nutriti. Oltre i loro confini infuriava la guerra; il nemico osservava le loro fertili terre con sguardo famelico e predatore. Solo la grande voragine aveva preservato la loro pace, permettendo a questo piccolo frammento di mondo di mantenere la dignità di una \"nazione\".\n\nDalla sicurezza delle scogliere, avevano assistito alla caduta di coloro che si trovavano oltre l'acqua. Le suppliche degli innocenti erano annegate nel fiume, destinate unicamente a diventare la tragica metrica della poesia dei vincitori.\n\nMa per quanto grande sia la nazione, nessuna può davvero sfuggire alle correnti della storia.\n\nAlla fine il nemico arrivò. Recisero le tenere mani del cavaliere, assicurandosi che non potesse mai più levare lancia o scudo. Gli spezzarono le fragili ginocchia, costringendolo ad assistere in una straziante agonia alla cavalleria che abbatteva le porte del palazzo. Persino allora il cavaliere lottò, mordendo le zampe dei destrieri nemici, in un disperato e vano tentativo di fermare le loro atrocità.\n\nPoi, per la prima volta, vide la \"peste nera\" di cui la Principessa lo aveva avvertito.\n\nUna marea di liquido scuro eruppe dalle porte del palazzo. Si riversò sugli schinieri della cavalleria, eppure gli invasori non vacillarono. La \"peste nera\" salì, riempiendo la bocca e il naso del cavaliere e soffocandogli i polmoni, ma egli lottò per non soccombere.\n\nPoi, una voce familiare — dolce e conosciuta — echeggiò nei meandri della sua mente. \"Hai fatto abbastanza... mio lealissimo cavaliere.\"\n\nAlla fine, rimase solo un vuoto immenso e silenzioso."
   },
   Item_9874_Desc = {
     Text = [[
@@ -31837,7 +33039,7 @@ Ottieni Contatore]]
   Item_9945_Name = {
     Text = "Cannone Laser Prototipo (Reame) per uso di sviluppo"
   },
-  Item_9945_StoryDesc = {Text = "Incompleto"},
+  Item_9945_StoryDesc = {Text = "In corso"},
   Item_9946_Desc = {
     Text = "Per la conservazione e la longevità dell'umanità.\nEmozioni preservate in una cornice.\nUn materiale utilizzato nell'Edificazione dei Risvegliatori di Caro."
   },
@@ -31984,7 +33186,7 @@ Forma Organica VI]]
   Item_9959_Name = {
     Text = "Pugnale Prototipo (Resistenza) per uso di sviluppo"
   },
-  Item_9959_StoryDesc = {Text = "Incompleto"},
+  Item_9959_StoryDesc = {Text = "In corso"},
   Item_9960_Desc = {
     Text = "Statistica principale scelta casualmente tra Livello di Ricarica della Chiave d'Argento, Livello Ricarica Aliemus, Amplificazione del Danno o Resistenza alla Morte."
   },

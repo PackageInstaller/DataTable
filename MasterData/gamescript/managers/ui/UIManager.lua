@@ -28,6 +28,7 @@ function UIManager:Awake(binder)
   binder:BindOnceEvent(EventMgr.Instance.OnSdkInitSuccess, System.fn(self, self._ResolutionAdaption))
   binder:BindEvent(EventMgr.Instance.TopUIAudioEvent, System.fn(self, self._StackTopUIAudioProcess))
   binder:BindEvent(EventMgr.Instance.TopUIChangeEvent, System.fn(self, self._SetPlayerState))
+  binder:BindEvent(EventMgr.Instance.GamepadBack, System.fn(self, self._OnGamepadBack))
 end
 
 function UIManager:OnDestroy()
@@ -79,11 +80,9 @@ function UIManager:Reopen(url, ...)
       end
       self:_CloseByUrl(url, {bandStack = true})
     end
-    do return UIAsyncLoadMgr.Instance.ReopenPanel, UIAsyncLoadMgr.Instance, url, ... end
-    return UIAsyncLoadMgr.Instance.ReopenPanel, UIAsyncLoadMgr.Instance, url, ...
+    return UIAsyncLoadMgr.Instance:ReopenPanel(url, ...)
   else
-    do return self.ReopenSync, self, url, ... end
-    return self.ReopenSync, self, url, ...
+    return self:ReopenSync(url, ...)
   end
 end
 
@@ -93,24 +92,20 @@ function UIManager:ReopenSync(url, ...)
     panel.closeWithoutAnim = true
   end
   self:_CloseByUrl(url, {bandStack = true})
-  do return self._Open, self, url, ... end
-  return self._Open, self, url, ...
+  return self:_Open(url, ...)
 end
 
 function UIManager:Show(url, ...)
   Logger.ReportApusInfo("OpenPanel:{url}", url)
   if UIAsyncLoadMgr.Instance:IsAsyncLoaded(url) then
-    do return UIAsyncLoadMgr.Instance.OpenPanel, UIAsyncLoadMgr.Instance, url, ... end
-    return UIAsyncLoadMgr.Instance.OpenPanel, UIAsyncLoadMgr.Instance, url, ...
+    return UIAsyncLoadMgr.Instance:OpenPanel(url, ...)
   else
-    do return self.ShowSync, self, url, ... end
-    return self.ShowSync, self, url, ...
+    return self:ShowSync(url, ...)
   end
 end
 
 function UIManager:ShowSync(url, ...)
-  do return self._Open, self, url, ... end
-  return self._Open, self, url, ...
+  return self:_Open(url, ...)
 end
 
 function UIManager:ReShowBehindPanel(panel)
@@ -185,7 +180,7 @@ function UIManager:ClearAllPanelCloseCb()
 end
 
 function UIManager:OpenSceneUI(sceneType, url, ...)
-  Logger.Info("OpenSceneUI", sceneType, url, debug.traceback())
+  Logger.Info("OpenSceneUI", sceneType, url)
   self.sceneOpenUI = self.sceneOpenUI or {}
   self.sceneOpenUI[sceneType] = self.sceneOpenUI[sceneType] or {}
   table.insert(self.sceneOpenUI[sceneType], {
@@ -212,7 +207,7 @@ function UIManager:ClearSceneUI(sceneType)
 end
 
 function UIManager:InsertUIQueue(sceneType, isReopen, url, ...)
-  Logger.Info("InsertUIQueue", sceneType, isReopen, url, debug.traceback())
+  Logger.Info("InsertUIQueue", sceneType, isReopen, url)
   self.sceneUIQueue = self.sceneUIQueue or {}
   self.sceneUIQueue[sceneType] = self.sceneUIQueue[sceneType] or {}
   table.insert(self.sceneUIQueue[sceneType], {
@@ -289,7 +284,7 @@ end
 function UIManager:_Open(url, ...)
   Logger.Info("#打开界面:", url, ...)
   if ApplicationUtils.is_debug_mode() and not UIDefine.IgnoreTraceBack[url] then
-    Logger.Info("#打开界面stack:", url, debug.traceback())
+    Logger.Info("#打开界面stack:", url)
   end
   local panel = self:_CreateUIPanel(url, ...)
   if nil == panel then
@@ -451,21 +446,36 @@ function UIManager:_GetForwardPanelList(panel)
   return higherList
 end
 
+function UIManager:_IsSkipForwardPanel(url)
+  return table.contains(UIDefine.ExceptUrls, url) or table.contains(UIDefine.IgnoreCountUrls, url)
+end
+
 function UIManager:HaveForwardPanel(panel)
   local panels = self:_GetForwardPanelList(panel)
   if #panels > 0 then
     local realCount = #panels
-    local exceptPanels = UIDefine.ExceptUrls
-    local ignoreCountUrls = UIDefine.IgnoreCountUrls
     for i = 1, #panels do
-      if table.contains(exceptPanels, panels[i].url) then
-        realCount = realCount - 1
-      elseif table.contains(ignoreCountUrls, panels[i].url) then
+      if self:_IsSkipForwardPanel(panels[i].url) then
         realCount = realCount - 1
       end
     end
     if realCount > 0 then
       return true
+    end
+  end
+end
+
+function UIManager:CloseForwardPanels(panel)
+  if not panel then
+    return
+  end
+  local panels = self:_GetForwardPanelList(panel)
+  for i = 1, #panels do
+    local forward = panels[i]
+    local url = forward and forward.url
+    if url and not self:_IsSkipForwardPanel(url) then
+      forward.closeWithoutAnim = true
+      self:CloseByUrl(url)
     end
   end
 end
@@ -483,7 +493,7 @@ function UIManager:_CreateUIPanel(url, ...)
       if self._silentDestroyStack then
         Logger.Info("销毁界面: %s", panel.url)
       else
-        Logger.Info("销毁界面: %s -> %s %s", panel.url, panel.url, debug.traceback())
+        Logger.Info("销毁界面: %s -> %s", panel.url, panel.url)
       end
     end
     if self.urlCloseCbMap and self.urlCloseCbMap[url] then
@@ -526,7 +536,7 @@ end
 
 function UIManager:CloseAll()
   if ApplicationUtils.is_debug_mode() then
-    Logger.Info("关闭所有界面CloseAll", debug.traceback())
+    Logger.Info("关闭所有界面CloseAll")
   else
     Logger.Info("关闭所有界面CloseAll")
   end
@@ -551,7 +561,7 @@ function UIManager:CloseAllExcept(exceptUrls)
   end
   UIAudioManager.Instance:SetChangeUIProcess(false)
   if ApplicationUtils.is_debug_mode() then
-    Logger.Info("关闭所有界面CloseAllExcept", debug.traceback())
+    Logger.Info("关闭所有界面CloseAllExcept")
   else
     Logger.Info("关闭所有界面CloseAllExcept")
   end
@@ -567,6 +577,13 @@ function UIManager:CloseAllExcept(exceptUrls)
   UIAudioManager.Instance:SetChangeUIProcess(true)
 end
 
+function UIManager:RefreshOpenedPanelsLocalize()
+  if not self._uiLocalizeRefreshComp then
+    self._uiLocalizeRefreshComp = UILocalizeRefreshComp()
+  end
+  self._uiLocalizeRefreshComp:RefreshOpenedPanels(self.panelList)
+end
+
 function UIManager:_CloseByUrl(url, _)
   self:TryStopHideLowerLayerPanelTimer(url)
   LuaProfiler.Begin("CloseWindow")
@@ -575,7 +592,7 @@ function UIManager:_CloseByUrl(url, _)
     return
   end
   if ApplicationUtils.is_debug_mode() and not UIDefine.IgnoreTraceBack[url] then
-    Logger.Info("关闭界面", url, debug.traceback())
+    Logger.Info("关闭界面", url)
   end
   Logger.ReportApusInfo("ClosePanel:{url}", url)
   self:_ClosePanel(windowInfo)
@@ -650,13 +667,11 @@ function UIManager:GetLayerIndex(layer)
 end
 
 function UIManager.GetTipPopRoot()
-  do return UIManager.Instance.GetLayerNode, UIManager.Instance end
-  return UIManager.Instance.GetLayerNode, UIManager.Instance, UIDefine.LayerCfg.TipPopRoot
+  return UIManager.Instance:GetLayerNode(UIDefine.LayerCfg.TipPopRoot)
 end
 
 function UIManager.GetTopRoot()
-  do return UIManager.Instance.GetLayerNode, UIManager.Instance end
-  return UIManager.Instance.GetLayerNode, UIManager.Instance, UIDefine.LayerCfg.TopRoot
+  return UIManager.Instance:GetLayerNode(UIDefine.LayerCfg.TopRoot)
 end
 
 function UIManager:GetLayerNode(layerCfg)
@@ -744,7 +759,7 @@ end
 
 function UIManager:ForbidBack()
   UIBackCommandStack.Clear()
-  self.forbidenBack = true
+  self.forbiddenBack = true
 end
 
 function UIManager:Update()
@@ -755,47 +770,65 @@ function UIManager:Update()
 end
 
 function UIManager:UpdateBack()
-  if self.forbidenBack then
+  if self.forbiddenBack then
     return
   end
   if NewbieGuideManager.Instance:IsInForceGuide() then
     return
   end
   if supportGoBack and Input.GetKeyDown(KC_Escape) then
-    if self.backExpandFunc then
-      self:BackExpandFunc()
-      return
-    end
-    local topEle = UIBackCommandStack.GetTopElement()
-    if not topEle then
-      return
-    end
-    local panel = self:GetWindow(topEle.uiPanel.url)
-    if panel and panel:IgnorePushBackCommand() then
-      return
-    end
-    local cmd = UIBackCommandStack.Pop()
-    if cmd then
-      if cmd.uiPanel.url == Urls.LoginPanel or cmd.uiPanel.url == Urls.MainPanel then
-        if not self:IsPanelRendering(cmd.uiPanel.url) then
-          UIBackCommandStack.Push(cmd)
-          return
-        end
-        
-        local function restoreBackCmd()
-          UIBackCommandStack.Push(cmd)
-        end
-        
-        Alert.ShowEx(CommonDefine.ExitGameConfirmTipTid, {
-          cancelFunc = restoreBackCmd,
-          closeCb = restoreBackCmd,
-          confirmFunc = function()
-            ApplicationUtils.ExitGame()
-          end
-        })
-      else
-        cmd.Execute()
+    self:_ExecuteBackCommand(false)
+  end
+end
+
+function UIManager:_OnGamepadBack()
+  self:_ExecuteBackCommand(true)
+end
+
+function UIManager:_ExecuteBackCommand(isGamepad)
+  if self.forbiddenBack then
+    return
+  end
+  if NewbieGuideManager.Instance:IsInForceGuide() then
+    return
+  end
+  if self.backExpandFunc then
+    self:BackExpandFunc()
+    return
+  end
+  local topEle = UIBackCommandStack.GetTopElement()
+  if not topEle then
+    return
+  end
+  local panel = self:GetWindow(topEle.uiPanel.url)
+  if panel and panel:IgnorePushBackCommand() then
+    return
+  end
+  local cmd = UIBackCommandStack.Pop()
+  if cmd then
+    if cmd.uiPanel.url == Urls.LoginPanel or cmd.uiPanel.url == Urls.MainPanel then
+      if not self:IsPanelRendering(cmd.uiPanel.url) then
+        UIBackCommandStack.Push(cmd)
+        return
       end
+      if isGamepad then
+        UIBackCommandStack.Push(cmd)
+        return
+      end
+      
+      local function restoreBackCmd()
+        UIBackCommandStack.Push(cmd)
+      end
+      
+      Alert.ShowEx(CommonDefine.ExitGameConfirmTipTid, {
+        cancelFunc = restoreBackCmd,
+        closeCb = restoreBackCmd,
+        confirmFunc = function()
+          ApplicationUtils.ExitGame()
+        end
+      })
+    else
+      cmd.Execute()
     end
   end
 end
@@ -854,7 +887,7 @@ function UIManager:GetLayerName(panel)
     return panel.layerName
   end
   local layerName = self:GetTempPanelLayer(panel.url) or panel.panelCfg.layer
-  if self:GetWindow(Urls.WorldStageMainPanel) and "FixedRoot" == layerName and panel.isFullScreen then
+  if self:GetWindow(Urls.WorldStageMainView) and "FixedRoot" == layerName and panel.isFullScreen then
     layerName = "PopUpRoot"
   end
   panel.layerName = layerName

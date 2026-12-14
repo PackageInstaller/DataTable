@@ -124,9 +124,7 @@ local Text_ActorAttrType = readonly({
     Text = "Danno base +{s1}"
   },
   ActorAttrType_18129_Text = {Text = "Danno base"},
-  ActorAttrType_18130_Text = {
-    Text = "EXP Custode"
-  },
+  ActorAttrType_18130_Text = {Text = "Livello"},
   ActorAttrType_18131_AttributeDesc = {
     Text = "Quantità di Aliemus recuperata automaticamente alla fine dei turni"
   },
@@ -167,7 +165,7 @@ local Text_ActorAttrType = readonly({
     Text = "Quando giochi una Carta di comando o attivi il Risveglio, ottieni {s1} punti di Energia-S per ogni punto di Arithmetica consumato. All'aumentare di questo attributo, il bonus aggiuntivo di Energia-S diminuirà gradualmente."
   },
   ActorAttrType_18139_AttributeUpText = {
-    Text = "Ricarica Keyflare +{s1}"
+    Text = "Ricarica della chiave d'argento +{s1}"
   },
   ActorAttrType_18139_Text = {
     Text = "Livello di Ricarica della chiave d'argento"
@@ -218,7 +216,7 @@ local Text_ActorAttrType = readonly({
     Text = "Regolazione Num. Guarigione Ricevuta"
   },
   ActorAttrType_18147_AttributeUpText = {
-    Text = "Tasso di Orison Fortunato +{s1}"
+    Text = "Tasso di Orazione fortunata +{s1}"
   },
   ActorAttrType_18147_Text = {
     Text = "Tasso di Orazione fortunata"
@@ -265,7 +263,7 @@ local Text_ActorAttrType = readonly({
     Text = "Tasso critico +{s1}"
   },
   ActorAttrType_18159_Text = {
-    Text = "Tasso di Crit."
+    Text = "Tasso critico"
   },
   ActorAttrType_18160_AttributeDesc = {
     Text = "Livello Abilità 1"
@@ -276,9 +274,7 @@ local Text_ActorAttrType = readonly({
   ActorAttrType_18160_Text = {
     Text = "Livello Abilità 1"
   },
-  ActorAttrType_18161_Text = {
-    Text = "EXP Custode"
-  },
+  ActorAttrType_18161_Text = {Text = "Livello"},
   ActorAttrType_18162_Text = {
     Text = "Aumento Danno"
   },
@@ -297,12 +293,12 @@ local Text_ActorAttrType = readonly({
   ActorAttrType_18167_AttributeUpText = {
     Text = "Difesa +{s1}"
   },
-  ActorAttrType_18167_Text = {Text = "Difesa"},
+  ActorAttrType_18167_Text = {Text = "DIF"},
   ActorAttrType_18168_AttributeDesc = {
     Text = "Livello Risveglio"
   },
   ActorAttrType_18168_AttributeUpText = {
-    Text = "Livello di Risveglio +{s1}"
+    Text = "Livello Risveglio +{s1}"
   },
   ActorAttrType_18168_Text = {
     Text = "Livello Risveglio"

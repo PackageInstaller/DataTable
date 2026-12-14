@@ -14,7 +14,7 @@ He reached out his hand, trying to grasp something, only to feel that something 
     Text = "Goodwill of the Citizens"
   },
   Produce_44283_UnlockTips = {
-    Text = "Unlocked after activating \"Easy Method\" in \"Resonance: Soul's Fork\""
+    Text = "Activate \"Easy Method\" in \"Resonance: Soul's Fork\""
   },
   Produce_44283_WorldviewText = {
     Text = "The gray soul is overjoyed and inspired: The All-Father teaches us to treat others with kindness—what better way to show love than a charity sale? \nCome here to claim your Charity Coupons, and let your goodwill flow through paper and goods."
@@ -23,7 +23,7 @@ He reached out his hand, trying to grasp something, only to feel that something 
     Text = "Manic Accumulation"
   },
   Produce_47535_UnlockTips = {
-    Text = "Unlocks after activating \"Diagnosis: Dissociative Identity Disorder\" in \"Resonance: Dissociative Syndrome\""
+    Text = "Activate \"Diagnosis: Shattered Self\" in \"Resonance: Dissociative Syndrome\""
   },
   Produce_47535_WorldviewText = {
     Text = "The limbic system, also known as the \"Paleomammalian Brain,\" stores emotions rather than instincts. This is the most expansive region of the \"24\" brain, which is open to all outsiders."
@@ -32,16 +32,16 @@ He reached out his hand, trying to grasp something, only to feel that something 
     Text = "Sovereign's Decree"
   },
   Produce_52089_UnlockTips = {
-    Text = "Unlocked after activating \"Trial by Sacrifice\" in \"Resonance: Abyss Ritual\""
+    Text = "Activate \"Trial by Sacrifice\" in \"Resonance: Abyssal Rite\""
   },
   Produce_52089_WorldviewText = {
-    Text = "The King of Lemuria slumbers upon the sacred throne. You wait for the King to awaken, to deliver His people the sacred decrees from the dream."
+    Text = "The King of Lemuria rests on the sacred throne. You wait for the King to awaken and deliver divine decrees from the realm of dreams to His people."
   },
   Produce_55173_Name = {
     Text = "Muse's Kiss"
   },
   Produce_55173_UnlockTips = {
-    Text = "Unlocked after activating \"Everything Grows\" in \"Resonance: Garden Dirge\""
+    Text = "Activate \"Everything Grows\" in \"Resonance: Garden Dirge\""
   },
   Produce_55173_WorldviewText = {
     Text = [[
@@ -52,7 +52,7 @@ In an unguarded moment, the Muse will place a kiss upon your brow.]]
     Text = "Sovereign's Decree"
   },
   Produce_56437_UnlockTips = {
-    Text = "Unlocked after activating the \"Sacrificial Trial\" in \"Resonance: Abyssal Rite\""
+    Text = "Activate \"Trial by Sacrifice\" in \"Resonance: Abyssal Rite\""
   },
   Produce_56437_WorldviewText = {
     Text = "The King of Lemuria rests on the sacred throne. You wait for the King to awaken and deliver divine decrees from the realm of dreams to His people."
@@ -61,21 +61,19 @@ In an unguarded moment, the Muse will place a kiss upon your brow.]]
     Text = "Goodwill of the Citizens"
   },
   Produce_56438_UnlockTips = {
-    Text = "Unlocked after activating the \"Easy Method\" in \"Resonance: Soul's Fork\""
+    Text = "Activate \"Easy Method\" in \"Resonance: Soul's Fork\""
   },
   Produce_56438_WorldviewText = {
-    Text = [[
-Gray Souls Rejoice: The Father teaches us to treat others with kindness. What better way to show love than through a charity sale?
-Come here to claim your charity coupons and let your goodwill spread through paper and goods.]]
+    Text = "The gray soul is overjoyed and inspired: The All-Father teaches us to treat others with kindness—what better way to show love than a charity sale? \nCome here to claim your Charity Coupons, and let your goodwill flow through paper and goods."
   },
   Produce_56439_Name = {
     Text = "Manic Accumulation"
   },
   Produce_56439_UnlockTips = {
-    Text = "Unlocks after activating \"Diagnosis: Dissociative Identity Disorder\" in \"Resonance: Dissociative Syndrome\""
+    Text = "Activate \"Diagnosis: Shattered Self\" in \"Resonance: Dissociative Syndrome\""
   },
   Produce_56439_WorldviewText = {
-    Text = "The Limbic System, also known as the \"Ancient Mammal Brain,\" stores emotions rather than instincts. This is the most abundant area within the brain of \"24,\" which is open to all outsiders."
+    Text = "The limbic system, also known as the \"Paleomammalian Brain,\" stores emotions rather than instincts. This is the most expansive region of the \"24\" brain, which is open to all outsiders."
   },
   Produce_88982_Name = {
     Text = "Oneiric Cruise"

@@ -10,8 +10,7 @@ end
 function MarqueePanel:OnBind(binder)
   self.binder = binder
   binder:BindToText(self.ui.Text_Notice, function()
-    do return LT.Text end
-    return LT.Text, self.showTet
+    return LT.Text(self.showTet)
   end)
   self:PlayMarqueeAnim()
 end

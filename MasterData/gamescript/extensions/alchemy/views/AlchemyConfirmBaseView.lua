@@ -21,8 +21,7 @@ function AlchemyConfirmBaseView:_InitRewardListView()
     end
     return #self.showItemGroup
   end, function(view, index)
-    do return self._RewardCellAtIndex, self, view end
-    return self._RewardCellAtIndex, self, view, index
+    return self:_RewardCellAtIndex(view, index)
   end, function()
     return width, height
   end)

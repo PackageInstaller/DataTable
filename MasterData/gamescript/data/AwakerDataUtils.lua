@@ -326,8 +326,7 @@ function AwakerDataUtils.CalcLevelUpCoinCost(needExp)
   local rate = DT.GetConstant("AwakerExpCoinRatio") or 0
   local billableExp = AwakerDataUtils.CalcLevelUpBillableExp(needExp)
   local beforeCalc = math.floor(billableExp * rate)
-  do return TalentDataUtils.CalReduceCoin_WhenLvUp end
-  return TalentDataUtils.CalReduceCoin_WhenLvUp, beforeCalc
+  return TalentDataUtils.CalReduceCoin_WhenLvUp(beforeCalc)
 end
 
 function AwakerDataUtils.CalcAutoPlaceExpItemUseCounts(needExp, playerGold)
@@ -431,8 +430,7 @@ function AwakerDataUtils.CalcRemainSmallExpBottleNeed(needExp, reservedCountMap)
       ownedSmallUnits = ownedSmallUnits + math.floor(info.expValue / E3) * availableNum
     end
   end
-  do return math.max, 0 end
-  return math.max, 0, xNeed - ownedSmallUnits, ipairs(bottles)
+  return math.max(0, xNeed - ownedSmallUnits)
 end
 
 function AwakerDataUtils.GetUpgradeConfig(level, quality)
@@ -465,8 +463,7 @@ function AwakerDataUtils.CalReduceUpgradeExp(curExp)
   local funcModule = "AwakerLevelUp"
   local resuceExp = TalentDataUtils.GetResouceReduceResult(curExp, effectType, funcModule)
   if resuceExp then
-    do return math.floor end
-    return math.floor, resuceExp, funcModule
+    return math.floor(resuceExp)
   end
   return curExp
 end
@@ -568,6 +565,20 @@ end
 function AwakerDataUtils.InitAwakerMapByServerData(serverAwakerData)
   if not serverAwakerData then
     return
+  end
+  local awakerMap = DataCenter.awakerData.awakerMap
+  if awakerMap then
+    local incomingTid = {}
+    for _, awakerData in ipairs(serverAwakerData) do
+      if awakerData and awakerData.tid then
+        incomingTid[awakerData.tid] = true
+      end
+    end
+    for tid, _ in pairs(awakerMap) do
+      if not incomingTid[tid] then
+        awakerMap[tid] = AwakerDataUtils.CreateDefaultAwakerData(tid)
+      end
+    end
   end
   for _, awakerData in ipairs(serverAwakerData) do
     AwakerDataUtils.UpdateAwakerData(awakerData, true)
@@ -923,8 +934,7 @@ function AwakerDataUtils.GetWeaponSlotDataWithType(awaker, slotType)
   local slot = slotType
   local weaponUid, unlocked
   if not (awaker and awaker.weaponSlots) or not awaker.weaponSlots[slot] then
-    do return AwakerDataUtils.CreateWeaponSlotData, slot, weaponUid end
-    return AwakerDataUtils.CreateWeaponSlotData, slot, weaponUid, unlocked, nil, nil, nil, nil, nil
+    return AwakerDataUtils.CreateWeaponSlotData(slot, weaponUid, unlocked)
   end
   local weaponSlotData = awaker.weaponSlots[slot]
   weaponUid = weaponSlotData.weaponUid
@@ -951,13 +961,11 @@ function AwakerDataUtils.GetWeapon(awaker, slotType)
   end
   if weaponSlot.unlocked then
     if weaponSlot.weaponUid > 0 then
-      do return ItemDataUtils.GetItemByUid end
-      return ItemDataUtils.GetItemByUid, weaponSlot.weaponUid, nil, nil
+      return ItemDataUtils.GetItemByUid(weaponSlot.weaponUid)
     else
-      do return ItemDataUtils.ConstructWeaponItem, weaponSlot.tid end
-      return ItemDataUtils.ConstructWeaponItem, weaponSlot.tid, {
+      return ItemDataUtils.ConstructWeaponItem(weaponSlot.tid, {
         potencyLv = weaponSlot.level
-      }, weaponSlot.level
+      })
     end
   end
 end
@@ -1006,13 +1014,11 @@ function AwakerDataUtils.CreateBreakthroughSkillInfoList(awaker)
   local awakerTid = awaker.tid
   local targetSlot = #awaker.skills + 1
   local breakSkillUnlock = awaker.breakSkillUnlock
-  do return AwakerDataUtils._CreateBreakthroughSkillInfoList, awakerTid, targetSlot end
-  return AwakerDataUtils._CreateBreakthroughSkillInfoList, awakerTid, targetSlot, breakSkillUnlock
+  return AwakerDataUtils._CreateBreakthroughSkillInfoList(awakerTid, targetSlot, breakSkillUnlock)
 end
 
 function AwakerDataUtils.CreateBreakthroughSkillInfoListByAwakerId(awakerTid, targetSlot)
-  do return AwakerDataUtils._CreateBreakthroughSkillInfoList, awakerTid end
-  return AwakerDataUtils._CreateBreakthroughSkillInfoList, awakerTid, targetSlot
+  return AwakerDataUtils._CreateBreakthroughSkillInfoList(awakerTid, targetSlot)
 end
 
 function AwakerDataUtils._CreateBreakthroughSkillInfoList(awakerTid, targetSlot, breakSkillUnlock)
@@ -1082,8 +1088,7 @@ function AwakerDataUtils.GetSpecialSkillWorldDesc(tid)
   if not config then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, config.ExtraDesc
+  return LT.Text(config.ExtraDesc)
 end
 
 function AwakerDataUtils._AddBreakthroughSkillInfo(awaker)
@@ -1224,12 +1229,10 @@ end
 function AwakerDataUtils.IsUnlockedOriginType(tid)
   local isOriginType = AwakerDataUtils.IsOriginType(tid)
   if isOriginType then
-    do return AwakerDataUtils.HasOwnedAwaker end
-    return AwakerDataUtils.HasOwnedAwaker, tid, nil
+    return AwakerDataUtils.HasOwnedAwaker(tid)
   elseif AwakerDataUtils.HasOriginType(tid) then
     local originId = AwakerDataUtils.GetChangerForm(tid)
-    do return AwakerDataUtils.HasOwnedAwaker end
-    return AwakerDataUtils.HasOwnedAwaker, originId
+    return AwakerDataUtils.HasOwnedAwaker(originId)
   else
     return false
   end
@@ -1492,6 +1495,25 @@ function AwakerDataUtils.GetAwakerSkillIds(tid, model)
     end
   end
   return ids
+end
+
+function AwakerDataUtils.GetOwnedSkillTidByType(awakerTid, targetType)
+  local awaker = AwakerDataUtils.GetAwakerData(awakerTid)
+  if not awaker or not awaker.skills then
+    return nil
+  end
+  local breakSkillLevel = AwakerDataUtils.GetBreakSkillLevel(awaker)
+  local _, potencyLevel = AwakerDataUtils.GetBreakAndPotencyLevel(awaker)
+  for _, skill in pairs(awaker.skills) do
+    local skillCfg = DT.Skill[skill.tid]
+    if skillCfg then
+      local skillTypes = BattleSkillUtils.GetSkillType(skillCfg, breakSkillLevel, potencyLevel)
+      if skillTypes and skillTypes[1] == targetType then
+        return skill.tid
+      end
+    end
+  end
+  return nil
 end
 
 function AwakerDataUtils.UpdateSkill(tid, slot, data)
@@ -1949,8 +1971,7 @@ function AwakerDataUtils.GetAwakerStar(tid)
   if not awakerData then
     return 0
   end
-  do return math.floor end
-  return math.floor, awakerData.potency / 3
+  return math.floor(awakerData.potency / 3)
 end
 
 function AwakerDataUtils.IsAwakerPotencyMax(tid)
@@ -2247,8 +2268,7 @@ end
 
 function AwakerDataUtils.GetSkillLevelUplockConditionTips(curLevel)
   local nextLevel = curLevel + 1
-  do return PlayerDataUtils.GetFeatureLogicUnlockTips, CommonDefine.FeatureId.AwakerSkillLevel end
-  return PlayerDataUtils.GetFeatureLogicUnlockTips, CommonDefine.FeatureId.AwakerSkillLevel, nextLevel
+  return PlayerDataUtils.GetFeatureLogicUnlockTips(CommonDefine.FeatureId.AwakerSkillLevel, nextLevel)
 end
 
 function AwakerDataUtils.GetSchoolSortValue(tid)
@@ -2273,8 +2293,7 @@ end
 
 function AwakerDataUtils.GetAwakerSchoolIcon(tid)
   local school = AwakerDataUtils.GetAwakerSchool(tid)
-  do return AwakerDataUtils.GetSchoolIcon end
-  return AwakerDataUtils.GetSchoolIcon, school
+  return AwakerDataUtils.GetSchoolIcon(school)
 end
 
 function AwakerDataUtils.GetAwakerSortId(tid)
@@ -2400,14 +2419,11 @@ function AwakerDataUtils.Sort(list, order, sortType)
   local function sortFunc(a, b)
     if a.state == b.state then
       if a.state == CommonDefine.AwakerState.NotOwn then
-        do return AwakerDataUtils.CommonSort, a end
-        return AwakerDataUtils.CommonSort, a, b, nil
+        return AwakerDataUtils.CommonSort(a, b)
       end
-      do return func, a, b end
-      return func, a, b, order
+      return func(a, b, order)
     end
-    do return AwakerDataUtils.SortByState, a end
-    return AwakerDataUtils.SortByState, a, b, order
+    return AwakerDataUtils.SortByState(a, b)
   end
   
   if 0 == #listCollect then
@@ -2437,15 +2453,13 @@ function AwakerDataUtils.Compare(a, b, order)
 end
 
 function AwakerDataUtils.SortByState(a, b)
-  do return AwakerDataUtils.Compare, a.state, b.state end
-  return AwakerDataUtils.Compare, a.state, b.state, CommonDefine.SortOrder.Descend
+  return AwakerDataUtils.Compare(a.state, b.state, CommonDefine.SortOrder.Descend)
 end
 
 function AwakerDataUtils.SortBySortId(a, b, order)
   local sortValA = DT.AwakerConfig[a.tid].SortID
   local sortValB = DT.AwakerConfig[b.tid].SortID
-  do return AwakerDataUtils.Compare, sortValA, sortValB end
-  return AwakerDataUtils.Compare, sortValA, sortValB, order
+  return AwakerDataUtils.Compare(sortValA, sortValB, order)
 end
 
 function AwakerDataUtils.CommonSort(a, b)
@@ -2462,46 +2476,36 @@ function AwakerDataUtils.CommonSort(a, b)
       if schoolSortA == schoolSortB then
         local aSortId = AwakerDataUtils.GetAwakerSortId(tidA)
         local bSortId = AwakerDataUtils.GetAwakerSortId(tidB)
-        do return AwakerDataUtils.Compare, aSortId, bSortId end
-        return AwakerDataUtils.Compare, aSortId, bSortId, CommonDefine.SortOrder.Ascend
+        return AwakerDataUtils.Compare(aSortId, bSortId, CommonDefine.SortOrder.Ascend)
       else
-        do return AwakerDataUtils.Compare, schoolSortA, schoolSortB end
-        return AwakerDataUtils.Compare, schoolSortA, schoolSortB, CommonDefine.SortOrder.Ascend, bSortId, CommonDefine.SortOrder.Ascend
+        return AwakerDataUtils.Compare(schoolSortA, schoolSortB, CommonDefine.SortOrder.Ascend)
       end
     else
-      do return AwakerDataUtils.Compare, qualitySortA, qualitySortB end
-      return AwakerDataUtils.Compare, qualitySortA, qualitySortB, defaultOrder, schoolSortB, CommonDefine.SortOrder.Ascend, bSortId, CommonDefine.SortOrder.Ascend
+      return AwakerDataUtils.Compare(qualitySortA, qualitySortB, defaultOrder)
     end
   end
-  do return AwakerDataUtils.Compare, a.level, b.level end
-  return AwakerDataUtils.Compare, a.level, b.level, defaultOrder, qualitySortA, qualitySortB, defaultOrder, schoolSortB, CommonDefine.SortOrder.Ascend, bSortId, CommonDefine.SortOrder.Ascend
+  return AwakerDataUtils.Compare(a.level, b.level, defaultOrder)
 end
 
 function AwakerDataUtils.SortByCombat(a, b, order)
   if a.fighting == b.fighting then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, CommonDefine.SortOrder.Descend
+    return AwakerDataUtils.CommonSort(a, b, CommonDefine.SortOrder.Descend)
   end
-  do return AwakerDataUtils.Compare, a.fighting, b.fighting end
-  return AwakerDataUtils.Compare, a.fighting, b.fighting, order
+  return AwakerDataUtils.Compare(a.fighting, b.fighting, order)
 end
 
 function AwakerDataUtils.SortByLevel(a, b, order)
   if a.level == b.level then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
-  do return AwakerDataUtils.Compare, a.level, b.level end
-  return AwakerDataUtils.Compare, a.level, b.level, order
+  return AwakerDataUtils.Compare(a.level, b.level, order)
 end
 
 function AwakerDataUtils.SortByPotencyLv(a, b, order)
   if a.potencyLevel == b.potencyLevel then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
-  do return AwakerDataUtils.Compare, a.potencyLevel, b.potencyLevel end
-  return AwakerDataUtils.Compare, a.potencyLevel, b.potencyLevel, order
+  return AwakerDataUtils.Compare(a.potencyLevel, b.potencyLevel, order)
 end
 
 function AwakerDataUtils.SortByQuality(a, b, order)
@@ -2509,26 +2513,21 @@ function AwakerDataUtils.SortByQuality(a, b, order)
   local qualitySortA = AwakerDataUtils.GetQualitySort(math.abs(a.tid)) or default
   local qualitySortB = AwakerDataUtils.GetQualitySort(math.abs(b.tid)) or default
   if qualitySortA == qualitySortB then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
-  do return AwakerDataUtils.Compare, qualitySortA, qualitySortB end
-  return AwakerDataUtils.Compare, qualitySortA, qualitySortB, order
+  return AwakerDataUtils.Compare(qualitySortA, qualitySortB, order)
 end
 
 function AwakerDataUtils.SortByPotency(a, b, order)
   if a.potency == b.potency then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order, nil, nil
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
   local potencyIndexA = AwakerDataUtils.GetAwakerPotencyIndex(a.tid, a.potency)
   local potencyIndexB = AwakerDataUtils.GetAwakerPotencyIndex(b.tid, b.potency)
   if potencyIndexA == potencyIndexB then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
-  do return AwakerDataUtils.Compare, potencyIndexA, potencyIndexB end
-  return AwakerDataUtils.Compare, potencyIndexA, potencyIndexB, order
+  return AwakerDataUtils.Compare(potencyIndexA, potencyIndexB, order)
 end
 
 function AwakerDataUtils.SortByHp(a, b, order)
@@ -2537,11 +2536,9 @@ function AwakerDataUtils.SortByHp(a, b, order)
   local hpA = AttrUtils.GetAwakerFinalAttr(a.attrs.physique, perValA)
   local hpB = AttrUtils.GetAwakerFinalAttr(b.attrs.physique, perValB)
   if hpA == hpB then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
-  do return AwakerDataUtils.Compare, hpA, hpB end
-  return AwakerDataUtils.Compare, hpA, hpB, order
+  return AwakerDataUtils.Compare(hpA, hpB, order)
 end
 
 function AwakerDataUtils.SortByAtk(a, b, order)
@@ -2550,11 +2547,9 @@ function AwakerDataUtils.SortByAtk(a, b, order)
   local atkA = AttrUtils.GetAwakerFinalAttr(a.attrs.atk, perValA)
   local atkB = AttrUtils.GetAwakerFinalAttr(b.attrs.atk, perValB)
   if atkA == atkB then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
-  do return AwakerDataUtils.Compare, atkA, atkB end
-  return AwakerDataUtils.Compare, atkA, atkB, order
+  return AwakerDataUtils.Compare(atkA, atkB, order)
 end
 
 function AwakerDataUtils.SortByDef(a, b, order)
@@ -2563,30 +2558,24 @@ function AwakerDataUtils.SortByDef(a, b, order)
   local defA = AttrUtils.GetAwakerFinalAttr(a.attrs.def, perValA)
   local defB = AttrUtils.GetAwakerFinalAttr(b.attrs.def, perValB)
   if defA == defB then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
-  do return AwakerDataUtils.Compare, defA, defB end
-  return AwakerDataUtils.Compare, defA, defB, order
+  return AwakerDataUtils.Compare(defA, defB, order)
 end
 
 function AwakerDataUtils.SortByFavorability(a, b, order)
   if a.likeLevel == b.likeLevel then
     if a.like == b.like then
-      do return AwakerDataUtils.CommonSort, a, b end
-      return AwakerDataUtils.CommonSort, a, b, order
+      return AwakerDataUtils.CommonSort(a, b, order)
     end
-    do return AwakerDataUtils.Compare, a.like, b.like end
-    return AwakerDataUtils.Compare, a.like, b.like, order
+    return AwakerDataUtils.Compare(a.like, b.like, order)
   end
-  do return AwakerDataUtils.Compare, a.likeLevel, b.likeLevel end
-  return AwakerDataUtils.Compare, a.likeLevel, b.likeLevel, order
+  return AwakerDataUtils.Compare(a.likeLevel, b.likeLevel, order)
 end
 
 function AwakerDataUtils.SortByInterest(a, b, order)
   if a.interest == b.interest then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
   if order == CommonDefine.SortOrder.Ascend then
     return not a.interest
@@ -2598,11 +2587,9 @@ function AwakerDataUtils.SortByPosType(a, b, order)
   local typeA = DT.AwakerConfig[a.tid].Type
   local typeB = DT.AwakerConfig[b.tid].Type
   if typeA == typeB then
-    do return AwakerDataUtils.CommonSort, a, b end
-    return AwakerDataUtils.CommonSort, a, b, order
+    return AwakerDataUtils.CommonSort(a, b, order)
   end
-  do return AwakerDataUtils.Compare, typeA, typeB end
-  return AwakerDataUtils.Compare, typeA, typeB, order
+  return AwakerDataUtils.Compare(typeA, typeB, order)
 end
 
 function AwakerDataUtils.GetAwakerDiffAttrMap(awakerData)
@@ -2685,8 +2672,7 @@ function AwakerDataUtils.GetSchoolName(school)
     Logger.Error("Error : Can't find school => ", school, debug.traceback())
   end
   local schoolConfig = DT.SchoolConfig[school]
-  do return LT.Text end
-  return LT.Text, schoolConfig.Name, debug.traceback()
+  return LT.Text(schoolConfig.Name)
 end
 
 function AwakerDataUtils.GetSchoolSubplotCover(school)
@@ -2735,8 +2721,7 @@ function AwakerDataUtils.ResolveSchoolCondText(fieldValue, parserEnv)
   end
   if type(fieldValue) == "table" then
     local cmdParser = BattleCmdParserClient(parserEnv or {})
-    do return CmdParserUtils.GetCfgByCond, fieldValue end
-    return CmdParserUtils.GetCfgByCond, fieldValue, cmdParser
+    return CmdParserUtils.GetCfgByCond(fieldValue, cmdParser)
   end
 end
 
@@ -2750,8 +2735,7 @@ function AwakerDataUtils.GetSchoolTipsByField(schoolId, fieldName, schoolArgs, p
   if not desc then
     return nil
   end
-  do return AwakerDataUtils.ParseSchoolDescByArgs, desc end
-  return AwakerDataUtils.ParseSchoolDescByArgs, desc, schoolArgs
+  return AwakerDataUtils.ParseSchoolDescByArgs(desc, schoolArgs)
 end
 
 function AwakerDataUtils.GetSchoolTips(schoolId, isPve, schoolArgs)
@@ -2760,8 +2744,7 @@ function AwakerDataUtils.GetSchoolTips(schoolId, isPve, schoolArgs)
   if not desc then
     return nil
   end
-  do return AwakerDataUtils.ParseSchoolDescByArgs, desc end
-  return AwakerDataUtils.ParseSchoolDescByArgs, desc, schoolArgs
+  return AwakerDataUtils.ParseSchoolDescByArgs(desc, schoolArgs)
 end
 
 function AwakerDataUtils.ParseSchoolDescByArgs(desc, schoolArgs)
@@ -2857,8 +2840,7 @@ function AwakerDataUtils.GetAwakerQualityImage(tid)
   if not config then
     return
   end
-  do return ItemDataUtils.GetQualityFramePathByQuality end
-  return ItemDataUtils.GetQualityFramePathByQuality, config.Quality
+  return ItemDataUtils.GetQualityFramePathByQuality(config.Quality)
 end
 
 function AwakerDataUtils.GetAwakerTeamFrame(tid)
@@ -2866,8 +2848,7 @@ function AwakerDataUtils.GetAwakerTeamFrame(tid)
   if not config then
     return
   end
-  do return ItemDataUtils.GetTeamFramePathByQuality end
-  return ItemDataUtils.GetTeamFramePathByQuality, config.Quality
+  return ItemDataUtils.GetTeamFramePathByQuality(config.Quality)
 end
 
 function AwakerDataUtils.GetAwakerQualityColor(tid)
@@ -2887,28 +2868,23 @@ function AwakerDataUtils.GetAwakerQualityIcon(awakerTid)
 end
 
 function AwakerDataUtils.GetAwakerDefaultBust(awakerTid)
-  do return AwakerSkinUtils.GetAwakerDefaultFullHeadImg end
-  return AwakerSkinUtils.GetAwakerDefaultFullHeadImg, awakerTid
+  return AwakerSkinUtils.GetAwakerDefaultFullHeadImg(awakerTid)
 end
 
 function AwakerDataUtils.GetAwakerBust(awakerTid, skinId, isOthers)
   if skinId then
     if skinId == CommonDefine.DefaultSkinTid then
-      do return AwakerDataUtils.GetAwakerDefaultBust end
-      return AwakerDataUtils.GetAwakerDefaultBust, awakerTid, nil
+      return AwakerDataUtils.GetAwakerDefaultBust(awakerTid)
     end
-    do return AwakerSkinUtils.GetSkinFullHeadImg end
-    return AwakerSkinUtils.GetSkinFullHeadImg, skinId, nil
+    return AwakerSkinUtils.GetSkinFullHeadImg(skinId)
   end
   if not isOthers then
     local dressedSkin = AwakerSkinUtils.GetAwakerDressedSkin(awakerTid)
     if dressedSkin then
-      do return AwakerSkinUtils.GetSkinFullHeadImg end
-      return AwakerSkinUtils.GetSkinFullHeadImg, dressedSkin
+      return AwakerSkinUtils.GetSkinFullHeadImg(dressedSkin)
     end
   end
-  do return AwakerDataUtils.GetAwakerDefaultBust end
-  return AwakerDataUtils.GetAwakerDefaultBust, awakerTid, dressedSkin
+  return AwakerDataUtils.GetAwakerDefaultBust(awakerTid)
 end
 
 function AwakerDataUtils.GetChipCount(tid)
@@ -2917,8 +2893,7 @@ function AwakerDataUtils.GetChipCount(tid)
   if not chipItemTid then
     return 0
   end
-  do return ItemDataUtils.GetItemNum end
-  return ItemDataUtils.GetItemNum, chipItemTid
+  return ItemDataUtils.GetItemNum(chipItemTid)
 end
 
 function AwakerDataUtils.GetDefaultPortraitNo(tid)
@@ -2930,22 +2905,18 @@ function AwakerDataUtils.GetAwakerResNum(tid, isOthers, curSkin)
   if not isOthers then
     local skinTid = AwakerSkinUtils.GetAwakerDressedSkin(tid)
     if skinTid and skinTid ~= CommonDefine.DefaultSkinTid then
-      do return AwakerSkinUtils.GetSkinResNum end
-      return AwakerSkinUtils.GetSkinResNum, skinTid
+      return AwakerSkinUtils.GetSkinResNum(skinTid)
     end
   end
   if curSkin and curSkin ~= cd.DefaultSkinTid then
-    do return AwakerSkinUtils.GetSkinResNum end
-    return AwakerSkinUtils.GetSkinResNum, curSkin, skinTid
+    return AwakerSkinUtils.GetSkinResNum(curSkin)
   end
-  do return AwakerDataUtils.GetDefaultPortraitNo end
-  return AwakerDataUtils.GetDefaultPortraitNo, tid, skinTid
+  return AwakerDataUtils.GetDefaultPortraitNo(tid)
 end
 
 function AwakerDataUtils.ReplaceMyAwakerSkinRes(resPath, awakerTid)
   local replaceResNo = AwakerDataUtils.GetAwakerResNum(awakerTid)
-  do return AwakerDataUtils.ReplaceSkinRes, resPath, awakerTid end
-  return AwakerDataUtils.ReplaceSkinRes, resPath, awakerTid, replaceResNo
+  return AwakerDataUtils.ReplaceSkinRes(resPath, awakerTid, replaceResNo)
 end
 
 function AwakerDataUtils.ReplaceSkinRes(resPath, awakerTid, replaceResNo)
@@ -2954,8 +2925,7 @@ function AwakerDataUtils.ReplaceSkinRes(resPath, awakerTid, replaceResNo)
   end
   local defaultResNum = awakerTid and AwakerDataUtils.GetDefaultPortraitNo(awakerTid)
   if defaultResNum ~= replaceResNo then
-    do return resPath.gsub, resPath, defaultResNum end
-    return resPath.gsub, resPath, defaultResNum, replaceResNo
+    return resPath:gsub(defaultResNum, replaceResNo)
   end
   return resPath
 end
@@ -2967,8 +2937,7 @@ function AwakerDataUtils.ReplaceSkinTidRes(resPath, awakerTid, skinTid)
   local defaultResNum = awakerTid and AwakerDataUtils.GetDefaultPortraitNo(awakerTid)
   local replaceResNo = AwakerSkinUtils.GetSkinResNum(skinTid)
   if defaultResNum ~= replaceResNo then
-    do return resPath.gsub, resPath, defaultResNum end
-    return resPath.gsub, resPath, defaultResNum, replaceResNo
+    return resPath:gsub(defaultResNum, replaceResNo)
   end
   return resPath
 end
@@ -2990,14 +2959,12 @@ function AwakerDataUtils.GetLittleIcon(tid, isOthers, curSkin)
   else
     resNum = AwakerDataUtils.GetAwakerResNum(tid, isOthers)
   end
-  do return string.format, "Portraits/Minihead/Portrait_Minihead_Awaker_%s.png" end
-  return string.format, "Portraits/Minihead/Portrait_Minihead_Awaker_%s.png", resNum
+  return string.format("Portraits/Minihead/Portrait_Minihead_Awaker_%s.png", resNum)
 end
 
 function AwakerDataUtils.GetFullHeadIcon(tid, isOthers)
   local resNum = AwakerDataUtils.GetAwakerResNum(tid, isOthers)
-  do return string.format, "Portraits/Fullhead/Portrait_Fullhead_Awaker_%s.png" end
-  return string.format, "Portraits/Fullhead/Portrait_Fullhead_Awaker_%s.png", resNum
+  return string.format("Portraits/Fullhead/Portrait_Fullhead_Awaker_%s.png", resNum)
 end
 
 function AwakerDataUtils.GetCircleHeadIcon(tid)
@@ -3006,8 +2973,7 @@ function AwakerDataUtils.GetCircleHeadIcon(tid)
   end
   local config = DT.AwakerConfig[tid]
   assert(nil ~= config, "找不到唤醒体配置: " .. tostring(tid))
-  do return AwakerDataUtils.ReplaceMyAwakerSkinRes, config.Circularhead end
-  return AwakerDataUtils.ReplaceMyAwakerSkinRes, config.Circularhead, tid, tostring(tid), tid
+  return AwakerDataUtils.ReplaceMyAwakerSkinRes(config.Circularhead, tid)
 end
 
 function AwakerDataUtils.GetAttrIdByName(name)
@@ -3055,8 +3021,7 @@ end
 
 function AwakerDataUtils.GetAwakerBaseAttrValueByAwakerData(awakerTid, level, attrName, awakerData)
   local talentTid, talentLevel = AwakerDataUtils.GetAwakerAttrTalentTidAndLevel(awakerData)
-  do return AwakerDataUtils.GetAwakerBaseAttrValue, awakerTid, level, attrName, talentTid end
-  return AwakerDataUtils.GetAwakerBaseAttrValue, awakerTid, level, attrName, talentTid, talentLevel
+  return AwakerDataUtils.GetAwakerBaseAttrValue(awakerTid, level, attrName, talentTid, talentLevel)
 end
 
 function AwakerDataUtils.GetAwakerBaseAttrValue(awakerTid, level, attrName, talentTid, talentLevel)
@@ -3100,8 +3065,7 @@ function AwakerDataUtils.GetAwakerBaseAttrValue(awakerTid, level, attrName, tale
     setmetatable(fenv, mt)
     
     local function cmdFunc()
-      do return (LoadFuncUtils.GetFunc(formula)) end
-      return LoadFuncUtils.GetFunc(formula), fenv
+      return LoadFuncUtils.GetFunc(formula)(fenv)
     end
     
     local _, v = xpcall(cmdFunc, function(error)
@@ -3184,8 +3148,7 @@ end
 
 function AwakerDataUtils.GetAwakerTypeIcon(tid)
   local cfg = DT.AwakerConfig[tid]
-  do return DT.GetConstant end
-  return DT.GetConstant, "Actor_Type_Icon_" .. cfg.Type, cfg.Type
+  return DT.GetConstant("Actor_Type_Icon_" .. cfg.Type)
 end
 
 function AwakerDataUtils.GetExpItemId()
@@ -3201,8 +3164,7 @@ function AwakerDataUtils.GetAwakerType(tid)
   if not config then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, DT.CommonID[config.Type].Desc, config.Type
+  return LT.Text(DT.CommonID[config.Type].Desc)
 end
 
 function AwakerDataUtils.GetAwakerTypeDesc(tid)
@@ -3210,8 +3172,7 @@ function AwakerDataUtils.GetAwakerTypeDesc(tid)
   if not config then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, config.Characteristic
+  return LT.Text(config.Characteristic)
 end
 
 function AwakerDataUtils.LoadAllAwakerBank()
@@ -3221,8 +3182,7 @@ function AwakerDataUtils.LoadAllAwakerBank()
       table.insert(allAwakerTids, awaker.ConfigId)
     end
   end
-  do return AwakerDataUtils.LoadAwakerBank end
-  return AwakerDataUtils.LoadAwakerBank, allAwakerTids, pairs(DataCenter.awakerData.awakerMap)
+  return AwakerDataUtils.LoadAwakerBank(allAwakerTids)
 end
 
 function AwakerDataUtils.LoadAwakerBank(awakerTids)
@@ -3482,8 +3442,7 @@ function AwakerDataUtils.GetSpecialSkillOriginDescByAwaker(awakerTid)
   end
   local config = TalentDataUtils.GetSpecialSkillConfig(specialSkillId)
   local key = string.format("%sTag", config.Type)
-  do return LT.Text end
-  return LT.Text, key
+  return LT.Text(key)
 end
 
 function AwakerDataUtils.GetSpecialSkillTitle(tid)
@@ -3491,8 +3450,7 @@ function AwakerDataUtils.GetSpecialSkillTitle(tid)
   if not config then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, config.Name
+  return LT.Text(config.Name)
 end
 
 function AwakerDataUtils.GetSpecialSkillDesc(tid)
@@ -3500,8 +3458,7 @@ function AwakerDataUtils.GetSpecialSkillDesc(tid)
   if not config then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, config.Desc
+  return LT.Text(config.Desc)
 end
 
 function AwakerDataUtils.GetSpecialSkillAwakerIcon(tid)
@@ -3510,8 +3467,7 @@ function AwakerDataUtils.GetSpecialSkillAwakerIcon(tid)
     return ""
   end
   local awakerTid = config.AwakerID and config.AwakerID[1]
-  do return AwakerDataUtils.GetLittleIcon end
-  return AwakerDataUtils.GetLittleIcon, awakerTid
+  return AwakerDataUtils.GetLittleIcon(awakerTid)
 end
 
 function AwakerDataUtils.GetSpecialSkillIcon(tid)
@@ -3528,8 +3484,7 @@ function AwakerDataUtils.GetSpecialSkillOwnerName(tid)
     return ""
   end
   local awakerTid = config.AwakerID and config.AwakerID[1]
-  do return AwakerDataUtils.GetAwakerName end
-  return AwakerDataUtils.GetAwakerName, awakerTid
+  return AwakerDataUtils.GetAwakerName(awakerTid)
 end
 
 function AwakerDataUtils.GetSpecialSkillOwnerQualityFrame(tid)
@@ -3538,8 +3493,7 @@ function AwakerDataUtils.GetSpecialSkillOwnerQualityFrame(tid)
     return ""
   end
   local awakerTid = config.AwakerID and config.AwakerID[1]
-  do return AwakerDataUtils.GetAwakerQualityImage end
-  return AwakerDataUtils.GetAwakerQualityImage, awakerTid
+  return AwakerDataUtils.GetAwakerQualityImage(awakerTid)
 end
 
 function AwakerDataUtils.OpenAwakerSpecialSkillActivePanel(effectType, funcModule)
@@ -3600,11 +3554,9 @@ end
 
 local function formatNumber(number)
   if 0 == number % 1 then
-    do return string.format, "%d" end
-    return string.format, "%d", number
+    return string.format("%d", number)
   else
-    do return tostring end
-    return tostring, number, number
+    return tostring(number)
   end
 end
 
@@ -3618,8 +3570,7 @@ function AwakerDataUtils.GetTeamAwakerAttrs(awakerList, attrName, assistAwaker)
       sum = sum + (awaker.attrs[attrName] or 0)
     end
   end
-  do return formatNumber end
-  return formatNumber, sum, pairs(awakerList)
+  return formatNumber(sum)
 end
 
 function AwakerDataUtils.GetAwakerAttrByName(awakerData, attrName)
@@ -3687,8 +3638,7 @@ function AwakerDataUtils.GetAwakerPotencyLevelValue(awaker, activePotencyIndex)
       activePotencyIndex = AwakerDataUtils.GetAwakerPotencyIndex(awaker.tid, awaker.potency)
     end
   end
-  do return AwakerDataUtils.GetPotencyExtraLevelLimit, awaker end
-  return AwakerDataUtils.GetPotencyExtraLevelLimit, awaker, activePotencyIndex
+  return AwakerDataUtils.GetPotencyExtraLevelLimit(awaker, activePotencyIndex)
 end
 
 function AwakerDataUtils.GetPotencyUtlSkillStatus(awakerTid)
@@ -3999,8 +3949,7 @@ function AwakerDataUtils.GetUltiSkillName(awakerTid, awakerData)
 end
 
 function AwakerDataUtils.GetAwakerPVPSkillList(awakerTid)
-  do return AwakerDataUtils.GetAwakerConfigByField, "PVPSkillList" end
-  return AwakerDataUtils.GetAwakerConfigByField, "PVPSkillList", awakerTid
+  return AwakerDataUtils.GetAwakerConfigByField("PVPSkillList", awakerTid)
 end
 
 function AwakerDataUtils.GetAwakerPVPSkillListByType(awakerTid, targetType)
@@ -4161,17 +4110,8 @@ function AwakerDataUtils.GetBoundTrinketsFormAware(awakerTid)
   end
   local awaker = AwakerDataUtils.GetAwakerData(awakerTid)
   local bound = awaker and awaker.boundTrinkets
-  local changerTid = AwakerDataUtils.GetChangerForm(awakerTid)
-  local changerBound
-  if changerTid and 0 ~= changerTid then
-    local changerAwaker = AwakerDataUtils.GetAwakerData(changerTid)
-    changerBound = changerAwaker and changerAwaker.boundTrinkets
-  end
   if bound and table.next(bound) then
     return bound
-  end
-  if changerBound and table.next(changerBound) then
-    return changerBound
   end
   return bound or EMPTY_BOUND_TRINKETS
 end
@@ -4342,8 +4282,7 @@ function AwakerDataUtils._IsAutoSelectForbidden(itemData)
 end
 
 function AwakerDataUtils._IsAutoSelectDeprioritized(itemData)
-  do return AwakerDataUtils._IsTrinketDeveloped end
-  return AwakerDataUtils._IsTrinketDeveloped, itemData
+  return AwakerDataUtils._IsTrinketDeveloped(itemData)
 end
 
 function AwakerDataUtils.AutoSelectUnbindMaterials(awakerTid, pos, count, excludeUids)

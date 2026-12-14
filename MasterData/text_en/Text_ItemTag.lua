@@ -13,9 +13,7 @@ local Text_ItemTag = readonly({
   ItemTag_18660_Name = {
     Text = "Covenant Enhancement Material"
   },
-  ItemTag_18661_Name = {
-    Text = "Quest Experience"
-  },
+  ItemTag_18661_Name = {Text = "Topic EXP"},
   ItemTag_18662_Name = {
     Text = "Resonance Activation Material"
   },
@@ -37,7 +35,7 @@ local Text_ItemTag = readonly({
     Text = "Rare Currency"
   },
   ItemTag_18670_Name = {
-    Text = "Emergency Gnosis Unit"
+    Text = "Emergency Gnosis"
   },
   ItemTag_18671_Name = {Text = "Posse"},
   ItemTag_18672_Name = {

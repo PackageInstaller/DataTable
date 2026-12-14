@@ -17,11 +17,29 @@ local Text_Setup = readonly({
   Setup_134015_SetupTitle = {
     Text = "লগইন ব্যাকগ্রাউন্ড অ্যানিমেশন পরিবর্তন করুন"
   },
-  Setup_148459_SetupDesc = {
-    Text = "সমসংস্থান হার ২০ স্তরে উন্নীত হলে, এই জাগরণকারী 「তদন্ত」 বা 「ট্র্যাফেজ」 যুদ্ধে বিশেষ কার্ড রূপ প্রদর্শন করবে।"
+  Setup_150843_SetupTitle = {
+    Text = "ডিফল্ট মাউস পয়েন্টার"
   },
-  Setup_148459_SetupTitle = {
-    Text = "「দীপ্তিময় ঝলক」 প্রভাব"
+  Setup_152418_SetupTitle = {
+    Text = "「গলন বিপর্যয় নিষিদ্ধ অঞ্চল」চ্যালেঞ্জ করা হয়নি"
+  },
+  Setup_152419_SetupTitle = {
+    Text = "「একাডেমি উপহার」ইভেন্ট আপডেট"
+  },
+  Setup_152420_SetupTitle = {
+    Text = "「ট্র্যাফেজ–প্রি-সেট মোড」 সিজন মিশন অসম্পূর্ণ"
+  },
+  Setup_152421_SetupTitle = {
+    Text = "「মায়াবী অবগাহন」সিজন মিশন সম্পন্ন হয়নি"
+  },
+  Setup_152422_SetupTitle = {
+    Text = "「দ্রুতগামী আনন্দ এক্সপ্রেস」সিজন মিশন সম্পন্ন হয়নি"
+  },
+  Setup_152423_SetupTitle = {
+    Text = "「ট্র্যাফেজ–রোটেশন মোড」 সিজন মিশন অসম্পূর্ণ"
+  },
+  Setup_152424_SetupTitle = {
+    Text = "বিনিময় শপ প্রতি মাসে রিফ্রেশ হয়"
   },
   Setup_18433_SetupTitle = {
     Text = "গেম টেক্সট"
@@ -90,7 +108,7 @@ local Text_Setup = readonly({
     Text = "বিশেষ প্রভাবের গুণমান"
   },
   Setup_18469_SetupDesc = {
-    Text = "৩০ FPS শক্তি সাশ্রয়ী, আর ৬০ FPS আরও মসৃণ অভিজ্ঞতা দেয়।"
+    Text = "30 FPS শক্তি সাশ্রয়ী, আর 60 FPS আরও মসৃণ অভিজ্ঞতা দেয়।"
   },
   Setup_18469_SetupTitle = {
     Text = "লক্ষ্য ফ্রেম রেট"
@@ -139,16 +157,16 @@ local Text_Setup = readonly({
     Text = "কার্ড 5 নির্বাচন করুন"
   },
   Setup_54682_SetupTitle = {
-    Text = "এক্সাল্ট ১"
+    Text = "এক্সাল্ট 1"
   },
   Setup_54683_SetupTitle = {
-    Text = "এক্সাল্ট ২"
+    Text = "এক্সাল্ট 2"
   },
   Setup_54684_SetupTitle = {
-    Text = "এক্সাল্ট ৩"
+    Text = "এক্সাল্ট 3"
   },
   Setup_54685_SetupTitle = {
-    Text = "এক্সাল্ট ৪"
+    Text = "এক্সাল্ট 4"
   },
   Setup_54686_SetupTitle = {
     Text = "ড্র পাইল দেখুন"

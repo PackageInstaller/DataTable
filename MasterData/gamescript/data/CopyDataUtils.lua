@@ -2,16 +2,20 @@ local StageGroupType = CommonDefine.StageGroupType
 local FeatureId = CommonDefine.FeatureId
 local TaskState = CommonDefine.TaskState
 local CopyDataUtils = {}
+local fetchedStageGroupIds = {}
 
 function CopyDataUtils.ResetAll()
   DataCenter.copyData.data = {}
   DataCenter.copyData.stageInfo = {}
+  DataCenter.stageGroupVersions = {}
+  table.clear(fetchedStageGroupIds)
   CopyDataUtils.Set_needShowBattleSettleTips(false)
 end
 
 function CopyDataUtils.ResetStageGroupData(stageGroupId)
   DataCenter.copyData.data[stageGroupId] = nil
   DataCenter.copyData.stageInfo[stageGroupId] = nil
+  fetchedStageGroupIds[stageGroupId] = nil
 end
 
 CopyDataUtils.StageGroupTypeMapFeatureId = {
@@ -90,7 +94,8 @@ function CopyDataUtils.CollectGuideNoteNeedRequestStageGroupIds(stageGroupIdList
   for _, stageGroupId in ipairs(stageGroupIdList) do
     if not stageGroupId or 0 == stageGroupId or added[stageGroupId] then
     elseif CopyDataUtils.HasStageGroupStageList(stageGroupId) then
-    elseif CopyDataUtils.IsCrazyStageGroup(stageGroupId) then
+    elseif fetchedStageGroupIds[stageGroupId] then
+    elseif CopyDataUtils.ShouldSkipCrazyStageRequest(stageGroupId) then
     elseif CopyDataUtils.IsStageGroupFeatureLocked(stageGroupId) then
     else
       added[stageGroupId] = true
@@ -197,7 +202,6 @@ function CopyDataUtils.PrepareActivityChallengeStageData(stageGroupId, openFunc,
   local stageList = CopyDataUtils.GetStageList(stageGroupId)
   if stageList and #stageList > 0 then
     openFunc()
-    CopyDataUtils.ReqCopyData(featureId, stageGroupId, nil, true)
     return
   end
   CopyDataUtils.ReqCopyData(featureId, stageGroupId, openFunc, true)
@@ -295,8 +299,7 @@ function CopyDataUtils.GetStageGroupUnlockTip(stageGroupId)
   if not cfg or not cfg.LockTip then
     return nil
   end
-  do return LT.Text end
-  return LT.Text, cfg.LockTip
+  return LT.Text(cfg.LockTip)
 end
 
 function CopyDataUtils.GetStageUnlockTip(stageId)
@@ -304,8 +307,7 @@ function CopyDataUtils.GetStageUnlockTip(stageId)
   if not stageCfg or not stageCfg.BelongGroup then
     return nil
   end
-  do return CopyDataUtils.GetStageGroupUnlockTip end
-  return CopyDataUtils.GetStageGroupUnlockTip, stageCfg.BelongGroup
+  return CopyDataUtils.GetStageGroupUnlockTip(stageCfg.BelongGroup)
 end
 
 function CopyDataUtils.IsPrologue(stageOrGroupId)
@@ -377,19 +379,21 @@ function CopyDataUtils.GetStageGroupCfgList(stageGroupType, isFilterDisplayDate)
 end
 
 function CopyDataUtils.GetWeekCopyCfgList()
-  do return CopyDataUtils.GetStageGroupCfgList end
-  return CopyDataUtils.GetStageGroupCfgList, {
+  return CopyDataUtils.GetStageGroupCfgList({
     CommonDefine.StageGroupType.WeeklyCopy,
     CommonDefine.StageGroupType.WeeklyCopy2
-  }, CommonDefine.StageGroupType.WeeklyCopy, CommonDefine.StageGroupType.WeeklyCopy2
+  })
 end
 
 function CopyDataUtils.UpdateCopyData(data)
   MainCopyDataUtils.UpdateStageData(data)
+  DataCenter.stageGroupVersions = DataCenter.stageGroupVersions or {}
   local copyData = DataCenter.copyData
   for _, v in pairs(data) do
+    fetchedStageGroupIds[v.stageGroupID] = true
     copyData.data[v.stageGroupID] = v.stageList
     copyData.stageInfo[v.stageGroupID] = v
+    DataCenter.stageGroupVersions[v.stageGroupID] = (DataCenter.stageGroupVersions[v.stageGroupID] or 0) + 1
     GlobalDispatcher:Dispatch(NotifyId.OnStageDataChanged, v.stageGroupID)
   end
 end
@@ -631,8 +635,7 @@ function CopyDataUtils.GetStageOpenCountDown(stageId)
   if nil == cfgData.OpenTime then
     return 0
   end
-  do return math.max, 0 end
-  return math.max, 0, cfgData.OpenTime - TimeUtils.GetServerTime(), (TimeUtils.GetServerTime())
+  return math.max(0, cfgData.OpenTime - TimeUtils.GetServerTime())
 end
 
 function CopyDataUtils.GetStageGroupIndex(stageGroupId)
@@ -644,25 +647,20 @@ function CopyDataUtils.GetStageGroupIndexName(stageGroupId)
   if not CopyDataUtils.IsNewStageChapter(stageGroupId) then
     local stageGroupCfg = CopyDataUtils.GetStageGroupConfig(stageGroupId)
     if stageGroupCfg and stageGroupCfg.Sequence then
-      do return CopyDataUtils.GetMainCopyName end
-      return CopyDataUtils.GetMainCopyName, stageGroupCfg.Sequence, nil
+      return CopyDataUtils.GetMainCopyName(stageGroupCfg.Sequence)
     end
-    do return CopyDataUtils.GetMainCopyName, CopyDataUtils.GetStageGroupIndex(stageGroupId) end
-    return CopyDataUtils.GetMainCopyName, CopyDataUtils.GetStageGroupIndex(stageGroupId)
+    return CopyDataUtils.GetMainCopyName(CopyDataUtils.GetStageGroupIndex(stageGroupId))
   else
     local cfg = CopyDataUtils.GetStageGroupConfig(stageGroupId)
-    do return LT.Textf, "MainLines_Chapterx" end
-    return LT.Textf, "MainLines_Chapterx", cfg.Sequence
+    return LT.Textf("MainLines_Chapterx", cfg.Sequence)
   end
 end
 
 function CopyDataUtils.GetMainCopyName(index)
   if 9 == index then
-    do return LT.Text end
-    return LT.Text, "MainLines_Chapter9", nil
+    return LT.Text("MainLines_Chapter9")
   end
-  do return LT.Textf, "MainLines_Chapterx" end
-  return LT.Textf, "MainLines_Chapterx", index
+  return LT.Textf("MainLines_Chapterx", index)
 end
 
 function CopyDataUtils.GetStageGroupFeature(groupTid)
@@ -786,8 +784,7 @@ function CopyDataUtils.CanOpenSubPlotGroupPanel(stageGroupTid)
   if not CopyDataUtils.IsStageGroupNeedUnlockItem(stageGroupTid) then
     return true
   end
-  do return CopyDataUtils.IsStageGroupUseUnlockItem end
-  return CopyDataUtils.IsStageGroupUseUnlockItem, stageGroupTid
+  return CopyDataUtils.IsStageGroupUseUnlockItem(stageGroupTid)
 end
 
 function CopyDataUtils.IsStageGroupUnlockItemEnough(stageGroupTid)
@@ -1212,8 +1209,7 @@ function CopyDataUtils.SortCopyRewards(rewards, stageId)
 end
 
 function CopyDataUtils._IsNodeKey(key)
-  do return string.contains, key end
-  return string.contains, key, "Xaxis"
+  return string.contains(key, "Xaxis")
 end
 
 function CopyDataUtils.GetMapNodeList(mapId)
@@ -1239,8 +1235,7 @@ function CopyDataUtils.GetStageNodeList(stageId)
     return stageCfg.Map
   end
   local mapId = stageCfg.Map and stageCfg.Map[1] or -1
-  do return CopyDataUtils.GetMapNodeList end
-  return CopyDataUtils.GetMapNodeList, mapId
+  return CopyDataUtils.GetMapNodeList(mapId)
 end
 
 function CopyDataUtils.GetOneLineStageBattleNodes(stageId)
@@ -1449,8 +1444,7 @@ function CopyDataUtils.GetMonsterUniqueKey(monsterId)
   local name = LT.Text(cfg.MonsterName)
   local desc = LT.Text(cfg.Desc)
   local icon = cfg.MiniIcon
-  do return string.format, "%s-%s-%s", name, desc end
-  return string.format, "%s-%s-%s", name, desc, icon
+  return string.format("%s-%s-%s", name, desc, icon)
 end
 
 function CopyDataUtils.IsContainsAffix(affixIdsList, affixIds)
@@ -1584,8 +1578,7 @@ function CopyDataUtils.GetMonsterLevel(stageId, monsterId)
   if not monsterDataModel or not monsterCfg then
     return 0
   end
-  do return math.floor end
-  return math.floor, monsterDataModel.StandardLv
+  return math.floor(monsterDataModel.StandardLv)
 end
 
 function CopyDataUtils.GetMonsterName(monsterId, stageId)
@@ -1615,8 +1608,7 @@ function CopyDataUtils.GetMonsterDesc(monsterId)
   if not monsterCfg then
     return
   end
-  do return LT.Text end
-  return LT.Text, monsterCfg.Desc
+  return LT.Text(monsterCfg.Desc)
 end
 
 function CopyDataUtils.GetIsLocked(stageId, stageDataList)
@@ -1682,8 +1674,7 @@ function CopyDataUtils.GetMonsterTypeName(monsterId)
     return false
   end
   local imageKey = string.format("LevelDetailBattle_%s_Tips", monsterCfg.MonsterClass)
-  do return LT.Text end
-  return LT.Text, imageKey
+  return LT.Text(imageKey)
 end
 
 function CopyDataUtils.GetMonsterStateComputeList(stageId, monsterId)
@@ -1734,14 +1725,14 @@ function CopyDataUtils.HandleGearBattleResult(data, sceneType, callBack)
   end
   local price_type = data.prize and data.prize[1] and data.prize[1].type
   if "enchant" == price_type then
-    UIManager.Instance:InsertUIQueue(sceneType, true, Urls.WorldStageBattleRewardPanel, true, {
+    UIManager.Instance:InsertUIQueue(sceneType, true, Urls.WorldStageBattleRewardView, true, {
       gainNum = 1,
       type = "enchant",
       items = data.prize[1].items,
       giveUpEnchantArg = data.giveUpEnchantArg
     })
     if callBack then
-      UIManager.Instance:RegisterPanelClose(Urls.WorldStageBattleRewardPanel, callBack)
+      UIManager.Instance:RegisterPanelClose(Urls.WorldStageBattleRewardView, callBack)
     end
   elseif "relic" == price_type then
     local userData = {
@@ -1750,9 +1741,9 @@ function CopyDataUtils.HandleGearBattleResult(data, sceneType, callBack)
       relics = data.prize[1].items,
       titleStr = LT.Textf("Relic_Select", 1)
     }
-    UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicThreeSelectPanel, userData)
+    UIManager.Instance:InsertCopyUIShowQueue(Urls.WorldStageRelicThreeSelectView, userData)
     if callBack then
-      UIManager.Instance:RegisterPanelClose(Urls.WorldStageRelicSelectPanel, callBack)
+      UIManager.Instance:RegisterPanelClose(Urls.WorldStageRelicSelectView, callBack)
     end
   elseif callBack then
     callBack()
@@ -1808,8 +1799,7 @@ function CopyDataUtils.GetStageNameNumber(stageId)
   local stageCfg = CopyDataUtils.GetStageCfg(stageId)
   local chapterText = CopyDataUtils.GetStageChapterTextAndIdx(stageId)
   if stageCfg and stageCfg.NameNumber and chapterText then
-    do return string.format, "%s<space=0.2em>%s", LT.Text(chapterText), LT.Text(stageCfg.NameNumber) end
-    return string.format, "%s<space=0.2em>%s", LT.Text(chapterText), LT.Text(stageCfg.NameNumber)
+    return string.format("%s<space=0.2em>%s", LT.Text(chapterText), LT.Text(stageCfg.NameNumber))
   end
 end
 
@@ -1922,13 +1912,26 @@ function CopyDataUtils.GetStageGroupCfgByStage(stageId)
   if not stageCfg or not stageCfg.BelongGroup then
     return
   end
-  do return CopyDataUtils.GetStageGroupConfig end
-  return CopyDataUtils.GetStageGroupConfig, stageCfg.BelongGroup
+  return CopyDataUtils.GetStageGroupConfig(stageCfg.BelongGroup)
 end
 
 function CopyDataUtils.IsWorldBossStage(stageId)
   local stageCfg = CopyDataUtils.GetStageCfg(stageId)
   return stageCfg and stageCfg.StageHighDifficulty == CommonDefine.StageDiffType.Boss
+end
+
+function CopyDataUtils.GetMadnessLevel(stageId)
+  local stageCfg = CopyDataUtils.GetStageCfg(stageId)
+  return stageCfg and stageCfg.DailyChallengeMadnessDifficulty or CommonDefine.MadnessLevel.None
+end
+
+function CopyDataUtils.IsMadnessStage(stageId)
+  return CopyDataUtils.GetMadnessLevel(stageId) > CommonDefine.MadnessLevel.None
+end
+
+function CopyDataUtils.GetStageDiffType(stageId)
+  local stageCfg = CopyDataUtils.GetStageCfg(stageId)
+  return stageCfg and stageCfg.StageHighDifficulty or CommonDefine.StageDiffType.Normal
 end
 
 function CopyDataUtils.GetStageCfgByField(field, tid)
@@ -1979,8 +1982,7 @@ function CopyDataUtils.GetStageName(tid)
   if not stageCfg then
     return ""
   end
-  do return LT.Text end
-  return LT.Text, stageCfg.Name
+  return LT.Text(stageCfg.Name)
 end
 
 function CopyDataUtils.GetSubplotList(isLarge)
@@ -2380,6 +2382,591 @@ function CopyDataUtils.GetDefaultStageTid(stageDataList)
     return stageDataList[targetIdx].stageID
   end
   return 0
+end
+
+function CopyDataUtils.InitMainCopyDifficult2IdMap()
+  local difficult2IdMap = {}
+  local Difficulty = CommonDefine.Difficulty
+  for groupId, groupInfo in pairs(DT.StageGroup) do
+    if groupInfo.Type == CommonDefine.StageGroupType.MainCopy then
+      local index2TidMap = {
+        [Difficulty.Normal] = groupId
+      }
+      difficult2IdMap[groupId] = index2TidMap
+      if groupInfo.HardMode then
+        local hardGroupId = groupInfo.HardMode[Difficulty.Hard]
+        if hardGroupId then
+          index2TidMap[Difficulty.Hard] = hardGroupId
+          difficult2IdMap[hardGroupId] = index2TidMap
+        end
+        local crazyGroupId = groupInfo.HardMode[Difficulty.Super]
+        if crazyGroupId then
+          index2TidMap[Difficulty.Super] = crazyGroupId
+          difficult2IdMap[crazyGroupId] = index2TidMap
+        end
+      end
+    end
+  end
+  CopyDataUtils.MainCopyGroupDifficultIdMap = difficult2IdMap
+end
+
+function CopyDataUtils.GetMainCopyDifficult2IdMap(stageGroupId)
+  if not stageGroupId then
+    return
+  end
+  if not CopyDataUtils.MainCopyGroupDifficultIdMap then
+    CopyDataUtils.InitMainCopyDifficult2IdMap()
+  end
+  return CopyDataUtils.MainCopyGroupDifficultIdMap[stageGroupId]
+end
+
+function CopyDataUtils.GetMainCopyRelatedGroupId(stageGroupId, difficulty)
+  local map = CopyDataUtils.GetMainCopyDifficult2IdMap(stageGroupId)
+  if not map or nil == difficulty then
+    return
+  end
+  return map[difficulty]
+end
+
+function CopyDataUtils.GetMainCopyNormalGroupId(stageGroupId)
+  if not stageGroupId then
+    return
+  end
+  local normalGroupId = CopyDataUtils.GetMainCopyRelatedGroupId(stageGroupId, CommonDefine.Difficulty.Normal)
+  if normalGroupId then
+    return normalGroupId
+  end
+  return stageGroupId
+end
+
+function CopyDataUtils.GetMainCopyAwardRedGroupIds(stageGroupId)
+  if not stageGroupId then
+    return {}
+  end
+  local normalGroupId = CopyDataUtils.GetMainCopyRelatedGroupId(stageGroupId, CommonDefine.Difficulty.Normal)
+  if not normalGroupId or normalGroupId ~= stageGroupId then
+    return {stageGroupId}
+  end
+  local groupIds = {stageGroupId}
+  for _, difficulty in ipairs({
+    CommonDefine.Difficulty.Hard,
+    CommonDefine.Difficulty.Super
+  }) do
+    local groupId = CopyDataUtils.GetMainCopyRelatedGroupId(stageGroupId, difficulty)
+    if groupId then
+      table.insert(groupIds, groupId)
+    end
+  end
+  return groupIds
+end
+
+function CopyDataUtils.GetMainCopyDifficultyByGroupId(stageGroupId)
+  local groupCfg = DT.StageGroup[stageGroupId]
+  if not groupCfg then
+    return
+  end
+  local StageGroupType = CommonDefine.StageGroupType
+  if groupCfg.Type == StageGroupType.MainCopy then
+    return CommonDefine.Difficulty.Normal
+  elseif groupCfg.Type == StageGroupType.MainCopyHard then
+    return CommonDefine.Difficulty.Hard
+  elseif groupCfg.Type == StageGroupType.MainCopyCrazy then
+    return CommonDefine.Difficulty.Super
+  end
+end
+
+function CopyDataUtils.GetMainCopyDifficultyTitle(difficulty)
+  if difficulty == CommonDefine.Difficulty.Hard then
+    return LT.Text("MainLinesHard")
+  elseif difficulty == CommonDefine.Difficulty.Super then
+    return LT.Text("SocialSystemMainLineMadness")
+  end
+  return LT.Text("MainLinesSimple")
+end
+
+function CopyDataUtils.GetStageGroupStarRewardProgress(stageGroupId)
+  local cur, total = 0, 0
+  if not stageGroupId then
+    return cur, total
+  end
+  local stageGroupCfg = DT.StageGroup[stageGroupId]
+  if not stageGroupCfg or not stageGroupCfg.StageGroupDrop then
+    return cur, total
+  end
+  local dropList = stageGroupCfg.StageGroupDrop
+  local groupData = DataCenter.MainCopyData.allPlots[stageGroupId]
+  local starGainInfo = groupData and groupData.starGainInfo
+  for i = 1, #dropList, 2 do
+    local needStar = dropList[i]
+    local dropId = dropList[i + 1]
+    if needStar and dropId then
+      total = total + 1
+      if starGainInfo and starGainInfo[needStar] then
+        cur = cur + 1
+      end
+    end
+  end
+  return cur, total
+end
+
+function CopyDataUtils.GetStageGroupAchieveProgress(stageGroupId)
+  if not stageGroupId then
+    return 0, 0
+  end
+  return MainCopyDataUtils.GetAchievementProgress(stageGroupId)
+end
+
+function CopyDataUtils.HasStageGroupLevelAchieve(stageGroupId)
+  if not stageGroupId then
+    return false
+  end
+  local stageList = CopyDataUtils.GetCfgStageList(stageGroupId)
+  for _, stageCfg in ipairs(stageList) do
+    if stageCfg.LevelAchieve and #stageCfg.LevelAchieve > 0 then
+      return true
+    end
+  end
+  return false
+end
+
+function CopyDataUtils.ShouldUseMainCopyDifficultyTabPrefab(stageGroupId)
+  if not stageGroupId then
+    return false
+  end
+  if not CopyMainModel.Instance:CheckMainChapterDifficultyModeUnlocked(CommonDefine.Difficulty.Hard) then
+    return false
+  end
+  local normalGroupId = CopyDataUtils.GetMainCopyNormalGroupId(stageGroupId)
+  if not normalGroupId then
+    return false
+  end
+  return CopyDataUtils.GetMainCopyRelatedGroupId(normalGroupId, CommonDefine.Difficulty.Hard) ~= nil
+end
+
+function CopyDataUtils.ShouldUseMainCopyStageAchieveTabPrefab(stageGroupId)
+  if not CopyDataUtils.ShouldUseMainCopyDifficultyTabPrefab(stageGroupId) then
+    return false
+  end
+  local normalGroupId = CopyDataUtils.GetMainCopyNormalGroupId(stageGroupId)
+  local hardGroupId = CopyDataUtils.GetMainCopyRelatedGroupId(normalGroupId, CommonDefine.Difficulty.Hard)
+  if not hardGroupId then
+    return false
+  end
+  return CopyDataUtils.HasStageGroupLevelAchieve(normalGroupId) and CopyDataUtils.HasStageGroupLevelAchieve(hardGroupId)
+end
+
+function CopyDataUtils.ResolveStageAchieveDisplayGroupId(stageGroupId)
+  if not stageGroupId then
+    return stageGroupId
+  end
+  if CopyDataUtils.HasStageGroupLevelAchieve(stageGroupId) then
+    return stageGroupId
+  end
+  local normalGroupId = CopyDataUtils.GetMainCopyNormalGroupId(stageGroupId) or stageGroupId
+  local hardGroupId = CopyDataUtils.GetMainCopyRelatedGroupId(normalGroupId, CommonDefine.Difficulty.Hard)
+  if hardGroupId and CopyDataUtils.HasStageGroupLevelAchieve(hardGroupId) then
+    return hardGroupId
+  end
+  if CopyDataUtils.HasStageGroupLevelAchieve(normalGroupId) then
+    return normalGroupId
+  end
+  return stageGroupId
+end
+
+local MainCopyStageByNormalDiff, MainCopyStageByGroupSeq
+
+local function BuildMainCopyStageIndexes()
+  local byNormalDiff, byGroupSeq = {}, {}
+  for _, cfg in pairs(DT.Stage) do
+    local groupId = cfg.BelongGroup
+    if groupId then
+      if cfg.Sequence ~= nil then
+        local seqMap = byGroupSeq[groupId]
+        if not seqMap then
+          seqMap = {}
+          byGroupSeq[groupId] = seqMap
+        end
+        seqMap[cfg.Sequence] = cfg.ID
+      end
+      local normalId = cfg.NormalModeStage
+      if normalId then
+        if not DT.Stage[normalId] then
+          Logger.ReportApusErrorS("Stage.NormalModeStage 指向不存在的关卡 stageId=" .. tostring(cfg.ID) .. " normalId=" .. tostring(normalId))
+        else
+          local difficulty = CopyDataUtils.GetMainCopyDifficultyByGroupId(groupId)
+          if difficulty == CommonDefine.Difficulty.Hard or difficulty == CommonDefine.Difficulty.Super then
+            local diffMap = byNormalDiff[normalId]
+            if not diffMap then
+              diffMap = {}
+              byNormalDiff[normalId] = diffMap
+            end
+            diffMap[difficulty] = cfg.ID
+          end
+        end
+      end
+    end
+  end
+  MainCopyStageByNormalDiff = byNormalDiff
+  MainCopyStageByGroupSeq = byGroupSeq
+end
+
+function CopyDataUtils.GetRelatedMainCopyStageId(stageId, targetDifficulty)
+  if not stageId or nil == targetDifficulty then
+    return
+  end
+  local stageCfg = DT.Stage[stageId]
+  if not stageCfg then
+    return
+  end
+  if stageCfg.NormalModeStage and targetDifficulty == CommonDefine.Difficulty.Normal then
+    return stageCfg.NormalModeStage
+  end
+  local curGroupId = stageCfg.BelongGroup
+  local curDifficulty = CopyDataUtils.GetMainCopyDifficultyByGroupId(curGroupId)
+  if curDifficulty == targetDifficulty then
+    return stageId
+  end
+  local relatedGroupId = CopyDataUtils.GetMainCopyRelatedGroupId(curGroupId, targetDifficulty)
+  if not relatedGroupId then
+    return
+  end
+  if not MainCopyStageByGroupSeq then
+    BuildMainCopyStageIndexes()
+  end
+  if targetDifficulty ~= CommonDefine.Difficulty.Normal then
+    local diffMap = MainCopyStageByNormalDiff and MainCopyStageByNormalDiff[stageId]
+    local matched = diffMap and diffMap[targetDifficulty]
+    local matchedCfg = matched and DT.Stage[matched]
+    if matchedCfg and matchedCfg.BelongGroup == relatedGroupId then
+      return matched
+    end
+  end
+  local curSequence = stageCfg.Sequence
+  if not curSequence then
+    return
+  end
+  local seqMap = MainCopyStageByGroupSeq and MainCopyStageByGroupSeq[relatedGroupId]
+  return seqMap and seqMap[curSequence]
+end
+
+function CopyDataUtils.ShouldBorrowRelatedNormalPlot(stageId)
+  if not stageId then
+    return false
+  end
+  local stageCfg = DT.Stage[stageId]
+  local difficulty = stageCfg and CopyDataUtils.GetMainCopyDifficultyByGroupId(stageCfg.BelongGroup)
+  if difficulty ~= CommonDefine.Difficulty.Hard and difficulty ~= CommonDefine.Difficulty.Super then
+    return false
+  end
+  local normalStageId = CopyDataUtils.GetRelatedMainCopyStageId(stageId, CommonDefine.Difficulty.Normal)
+  if not normalStageId or normalStageId == stageId then
+    return false
+  end
+  if MainCopyDataUtils.IsStageDataFirstFinish(normalStageId) or MainCopyDataUtils.IsStageDataFirstFinish(stageId) then
+    return false
+  end
+  return true, normalStageId
+end
+
+local MapNodeIdByCnID
+
+function CopyDataUtils.GetMapNodeIdByCnID(cnId)
+  if not cnId then
+    return
+  end
+  if not MapNodeIdByCnID then
+    MapNodeIdByCnID = {}
+    for nodeId, cfg in pairs(DT.MapNode) do
+      if type(nodeId) == "number" and cfg and cfg.CnID then
+        MapNodeIdByCnID[cfg.CnID] = nodeId
+      end
+    end
+  end
+  return MapNodeIdByCnID[cnId]
+end
+
+function CopyDataUtils.GetRelatedNormalMapNodeId(nodeTid)
+  if not nodeTid then
+    return
+  end
+  local nodeCfg = DT.MapNode[nodeTid]
+  if not nodeCfg then
+    return
+  end
+  local linkNodeTid = nodeCfg.MapNodeAvgLink
+  if linkNodeTid and 0 ~= linkNodeTid then
+    if DT.MapNode[linkNodeTid] then
+      return linkNodeTid
+    end
+    Logger.ReportApusErrorS("MapNodeAvgLink miss, nodeTid " .. tostring(nodeTid) .. " linkNodeTid " .. tostring(linkNodeTid))
+  end
+  local cnId = nodeCfg.CnID
+  if not cnId or not string.find(cnId, "困难", 1, true) then
+    return
+  end
+  local normalCnId = string.gsub(cnId, "困难", "", 1)
+  if not normalCnId or normalCnId == cnId then
+    return
+  end
+  return CopyDataUtils.GetMapNodeIdByCnID(normalCnId)
+end
+
+function CopyDataUtils.IsMainCopyHardErosionLocked(stageId, isUnlocked)
+  if not stageId then
+    return false
+  end
+  local stageCfg = DT.Stage[stageId]
+  if not stageCfg then
+    return false
+  end
+  local difficulty = CopyDataUtils.GetMainCopyDifficultyByGroupId(stageCfg.BelongGroup)
+  if difficulty ~= CommonDefine.Difficulty.Hard and difficulty ~= CommonDefine.Difficulty.Super then
+    return false
+  end
+  if nil == isUnlocked then
+    local stageData = MainCopyDataUtils.GetStageData(stageId)
+    isUnlocked = stageData and stageData.unlocked
+  end
+  return not isUnlocked
+end
+
+function CopyDataUtils.GetPreviousMainCopyStageId(stageId)
+  local stageCfg = DT.Stage[stageId]
+  if not stageCfg or not stageCfg.BelongGroup then
+    return
+  end
+  local groupData = DataCenter.MainCopyData.allPlots[stageCfg.BelongGroup]
+  local stageList = groupData and groupData.stageList
+  if not stageList then
+    return
+  end
+  for index, stageData in ipairs(stageList) do
+    if stageData.stageID == stageId then
+      local prevStage = stageList[index - 1]
+      return prevStage and prevStage.stageID
+    end
+  end
+end
+
+function CopyDataUtils.GetMainCopyHardUnlockRequireStageId(hardStageId)
+  local relatedNormalStageId = CopyDataUtils.GetRelatedMainCopyStageId(hardStageId, CommonDefine.Difficulty.Normal)
+  if not relatedNormalStageId then
+    return
+  end
+  return CopyDataUtils.GetPreviousMainCopyStageId(relatedNormalStageId)
+end
+
+function CopyDataUtils.GetMainCopyHardUnlockTips(stageId)
+  local tipCfg = DT.TipsType and DT.TipsType.MainCopyHardUnlockTips
+  local unlockStageId = CopyDataUtils.GetMainCopyHardUnlockRequireStageId(stageId)
+  unlockStageId = unlockStageId or CopyDataUtils.GetRelatedMainCopyStageId(stageId, CommonDefine.Difficulty.Normal) or stageId
+  if tipCfg and tipCfg.Desc then
+    local featureName = ""
+    local unlockStageCfg = DT.Stage[unlockStageId]
+    local featureGroupId = unlockStageCfg and unlockStageCfg.BelongGroup
+    local featureCfg = FeatureUnlockCfgUtils.GetFeatureConfigByFeatureId(CommonDefine.FeatureId.MainCopy, featureGroupId)
+    if featureCfg and featureCfg.FeatureName then
+      featureName = LT.Text(featureCfg.FeatureName)
+    else
+      featureName = LT.Text("MainCopyTitle")
+    end
+    local stageName = StageCfgUtils.GetStageName(unlockStageId)
+    return LT.Textf(tipCfg.Desc, featureName or "", stageName or "")
+  end
+  local _, lockReason = CopyDataUtils.CheckStageIsUnlocked(stageId)
+  if lockReason then
+    Logger.Warn("MainCopyHardUnlockTips missing, fallback lockReason stageId=%s", tostring(stageId))
+    return lockReason
+  end
+end
+
+function CopyDataUtils.ClearMainCopyNewStageRed(stageId)
+  if not stageId then
+    return
+  end
+  local RedType = RedPointDataUtils.RedType
+  local AttrType = RedPointDataUtils.RedAttrType
+  if RedPointDataUtils.GetRedPointState(RedType.NewStageUnlock, {stageId}) then
+    RedPointDataUtils.ReqRemoveData(RedType.NewStageUnlock, AttrType.IsNew, stageId)
+  end
+end
+
+function CopyDataUtils.IsMainCopyOverkillConfigReady()
+  local tip = DT.TipsType and DT.TipsType.StageOverkillTips
+  if not tip or not tip.Desc then
+    return false
+  end
+  local consecutive = DT.GetOriginalConstant and DT.GetOriginalConstant("StageOverkillConsecutiveNum")
+  if type(consecutive) ~= "number" or consecutive <= 0 then
+    return false
+  end
+  return true
+end
+
+function CopyDataUtils.EnsureStageOverkillTipsDontRemind()
+  local tip = DT.TipsType and DT.TipsType.StageOverkillTips
+  if tip and tip.DonotRemind == nil then
+    tip.DonotRemind = 7
+  end
+  return tip
+end
+
+function CopyDataUtils.SetMainCopyOverkillTeamAvgOverride(level)
+  CopyDataUtils._overkillTeamAvgOverride = level
+end
+
+function CopyDataUtils._CalcAwakerListAverageLevel(tids)
+  if type(tids) ~= "table" then
+    return 0
+  end
+  local total = 0
+  local count = 0
+  for _, tid in pairs(tids) do
+    local awakerTid = tonumber(tid) or 0
+    if 0 ~= awakerTid then
+      local awakerData = AwakerDataUtils.GetAwakerData(math.abs(awakerTid))
+      local level = awakerData and awakerData.level or 0
+      if level > 0 then
+        total = total + level
+        count = count + 1
+      end
+    end
+  end
+  if 0 == count then
+    return 0
+  end
+  return math.floor(total / count)
+end
+
+function CopyDataUtils.GetMainCopyTeamAverageLevel(stageId)
+  if CopyDataUtils._overkillTeamAvgOverride ~= nil then
+    return CopyDataUtils._overkillTeamAvgOverride
+  end
+  if DBGTeamBuildModel and DBGTeamBuildModel.Instance and DBGTeamBuildModel.Instance.GetTeamAvergerLevel then
+    local avg = DBGTeamBuildModel.Instance:GetTeamAvergerLevel()
+    if avg and avg > 0 then
+      return avg
+    end
+  end
+  local team = DataCenter.teamData and DataCenter.teamData.Team
+  if team and type(team.awakerTids) == "table" then
+    local avg = CopyDataUtils._CalcAwakerListAverageLevel(team.awakerTids)
+    if avg > 0 then
+      return avg
+    end
+  end
+  if DBGTeamDataUtils and DBGTeamDataUtils.GetDBGTeams then
+    local teams = DBGTeamDataUtils.GetDBGTeams(CommonDefine.TeamType.Normal)
+    local lastIdx = DBGTeamDataUtils.GetDBGLastSelectTeam and DBGTeamDataUtils.GetDBGLastSelectTeam(CommonDefine.TeamType.Normal)
+    local teamData = teams and (teams[lastIdx] or teams[1])
+    if teamData then
+      local avg = CopyDataUtils._CalcAwakerListAverageLevel(teamData.awakerTids or teamData.awakerTidList)
+      if avg > 0 then
+        return avg
+      end
+    end
+  end
+  if stageId then
+    local stageCfg = DT.Stage[stageId]
+    local groupId = stageCfg and stageCfg.BelongGroup
+    local dbgTeams = DataCenter.dbgTeamData and DataCenter.dbgTeamData.teams
+    if type(dbgTeams) == "table" then
+      local byStage = dbgTeams[stageId]
+      if byStage then
+        local avg = CopyDataUtils._CalcAwakerListAverageLevel(byStage.awakerTids or byStage.awakerTidList)
+        if avg > 0 then
+          return avg
+        end
+      end
+      if groupId then
+        for key, data in pairs(dbgTeams) do
+          local cfg = DT.Stage[key]
+          if cfg and cfg.BelongGroup == groupId and data then
+            local avg = CopyDataUtils._CalcAwakerListAverageLevel(data.awakerTids or data.awakerTidList)
+            if avg > 0 then
+              return avg
+            end
+          end
+        end
+      end
+    end
+  end
+  return 0
+end
+
+function CopyDataUtils.IsMainCopyLevelOverkill(stageId)
+  if not CopyDataUtils.IsMainCopyOverkillConfigReady() then
+    return false
+  end
+  if not stageId then
+    return false
+  end
+  local hardStageId = CopyDataUtils.GetRelatedMainCopyStageId(stageId, CommonDefine.Difficulty.Hard)
+  if not hardStageId then
+    return false
+  end
+  if not MainCopyDataUtils.IsStageIdUnlock(hardStageId) then
+    return false
+  end
+  local hardCfg = DT.Stage[hardStageId]
+  local recommend = hardCfg and hardCfg.StageLevel or 0
+  if recommend <= 0 then
+    return false
+  end
+  local teamAvg = CopyDataUtils.GetMainCopyTeamAverageLevel(stageId)
+  return recommend <= teamAvg
+end
+
+function CopyDataUtils.SetMainCopyOverkillConsecutiveOverride(count)
+  CopyDataUtils._overkillConsecutiveOverride = count
+end
+
+function CopyDataUtils.GetMainCopyOverkillConsecutive()
+  if CopyDataUtils._overkillConsecutiveOverride ~= nil then
+    return CopyDataUtils._overkillConsecutiveOverride
+  end
+  local key = CommonDefine.PlayerStatsType.StageOverkillConsecutive
+  return tonumber(PlayerDataUtils.GetBaseStatsData(key)) or 0
+end
+
+function CopyDataUtils.IsMainCopyTrainOverkill()
+  if not CopyDataUtils.IsMainCopyOverkillConfigReady() then
+    return false
+  end
+  local need = DT.GetOriginalConstant("StageOverkillConsecutiveNum")
+  return need <= CopyDataUtils.GetMainCopyOverkillConsecutive()
+end
+
+function CopyDataUtils.ShouldShowMainCopyOverkillTips(stageId)
+  if not CopyDataUtils.IsMainCopyOverkillConfigReady() then
+    return false
+  end
+  if not stageId then
+    return false
+  end
+  local stageCfg = DT.Stage[stageId]
+  if not stageCfg then
+    return false
+  end
+  local difficulty = CopyDataUtils.GetMainCopyDifficultyByGroupId(stageCfg.BelongGroup)
+  if difficulty ~= CommonDefine.Difficulty.Normal then
+    return false
+  end
+  local hardStageId = CopyDataUtils.GetRelatedMainCopyStageId(stageId, CommonDefine.Difficulty.Hard)
+  if not hardStageId or not MainCopyDataUtils.IsStageIdUnlock(hardStageId) then
+    return false
+  end
+  CopyDataUtils.EnsureStageOverkillTipsDontRemind()
+  if UIPopTipsDataUtils.ShallTipRemind("StageOverkillTips") then
+    return false
+  end
+  if CopyDataUtils.IsMainCopyLevelOverkill(stageId) then
+    return true
+  end
+  if CopyDataUtils.IsMainCopyTrainOverkill() then
+    return true
+  end
+  return false
 end
 
 return CopyDataUtils

@@ -17,8 +17,7 @@ function AwakerTextAttrItem:_ShowAttrName()
     return
   end
   if self.data.nameTextFunc then
-    do return end
-    return self.data.nameTextFunc
+    return self.data.nameTextFunc()
   end
   return self.data.nameText
 end
@@ -28,8 +27,7 @@ function AwakerTextAttrItem:_ShowAttrValue()
     return
   end
   if self.data.attrValueTextFunc then
-    do return end
-    return self.data.attrValueTextFunc
+    return self.data.attrValueTextFunc()
   end
   return self.data.attrValueText
 end

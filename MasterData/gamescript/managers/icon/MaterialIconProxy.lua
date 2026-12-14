@@ -77,7 +77,7 @@ function MaterialIconProxy:SetGameObject(go)
     return
   end
   self.iconGameObject = go
-  if self.view and self.view.binder then
+  if self.view and self.view.binder and not self.view.binder:isDestroyed() then
     self.view.binder:UpdateLocalizedTextAndResouce(go)
   end
   local trans2 = go:GetComponent(Type_RectTransform)
@@ -172,8 +172,7 @@ function MaterialIconProxy:_InitBridge()
         if this.iconInstance ~= nil then
           local func = this.iconInstance[key]
           if nil ~= func then
-            do return func, this.iconInstance, unpack(arg) end
-            return func, this.iconInstance, unpack(arg)
+            return func(this.iconInstance, unpack(arg))
           end
         else
           mytable._getter[key] = arg

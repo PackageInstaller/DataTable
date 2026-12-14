@@ -94,7 +94,7 @@ Karena aku sangat pandai menunggu.]]
   },
   LanguageConfig_AbyssChallengeTipsTitle_CN = {Text = "Peraturan"},
   LanguageConfig_AbyssChallengeTipsV2_CN = {
-    Text = "<Title:\"Efek-d regional terlarang\">\n·Efek-d regional terlarang adalah sistem permainan dengan tingkat kesulitan yang cukup tinggi. Penjaga perlu menyusun beberapa tim tantangan secara fleksibel untuk mendapatkan Nilai Latihan sebanyak mungkin demi memperoleh lebih banyak hadiah.\n\n<Title:\"Aturan Dasar Zona Terlarang\">\n·Efek-d regional terlarang terbagi menjadi 5 gelombang, setiap gelombang berisi tingkat dengan tingkat kesulitan yang berbeda.\n·Setelah menyelesaikan tahap, kamu akan mendapatkan Nilai Latihan dalam jumlah yang sesuai, detailnya dapat dilihat di halaman detail tingkat.\n·Ketika Nilai Latihan mencapai persyaratan yang ditentukan, selain dapat mengklaim \"Perak\" dan \"Persembahan hitam\", kamu juga bisa mendapatkan sumber daya langka \"Nuklir Jiwa Asli\" dan \"Esensi Inti Roh Primer\"! Ini adalah inti roh misterius yang berasal dari Kolam Hitam bawah tanah Mythag, yang dapat membantu Awakener meningkatkan batas tingkat, hingga maksimal tingkat 90!\n·\"Efek-d regional terlarang\" akan memperbarui konten tingkat dan hadiah secara berkala, umumnya diperbarui setiap 14 hari sekali. Setelah periode saat ini berakhir, tantangan yang masih berlangsung dari periode sebelumnya akan segera berakhir, hadiah yang belum diklaim tidak dapat diperoleh lagi, Penjaga harap segera menyelesaikan dan mengklaimnya ya~\n\n<Title:\"Aturan Khusus Zona Terlarang\">\n·Di Efek-d regional terlarang terdapat aturan pembatasan unik: Awakener dan Posse yang sama, serta Roda takdir dengan nama yang sama tidak dapat tampil berulang kali, Penjaga dapat memilih tim tantangan secara fleksibel berdasarkan Relic awal, monster, dan tingkat yang direkomendasikan.\n·Setelah menyelesaikan tantangan, jika Penjaga menemukan susunan yang lebih baik, dapat menggunakan fungsi \"Reset\" untuk mereset tim tantangan pada tingkat yang bersangkutan. Setelah direset, Awakener, Posse, dan Roda takdir dapat tampil kembali, namun Nilai Latihan yang diperoleh dari menyelesaikan tingkat tersebut juga akan dipotong (tidak mempengaruhi status hadiah).\n·Di \"Efek-d regional terlarang\" dapat menggunakan 1 kali Bantuan Tempur, Awakener dan Roda takdir Bantuan Tempur tidak akan terpengaruh oleh aturan pembatasan; saat mereset tim tantangan yang memiliki Awakener Bantuan Tempur, 1 kali Bantuan Tempur juga akan dikembalikan.\n·Selama tantangan berlangsung dapat menggunakan \"Tubuh Gnosis Darurat\" untuk membantu menyelesaikan tahap, setiap penggunaan memerlukan 3 \"Tubuh Gnosis Darurat\". Tantangan yang diselesaikan setelah penggunaan dan Nilai Latihan akan ditandai secara khusus, hadiah Nilai Latihan dapat diklaim secara normal, namun tidak dihitung dalam papan peringkat.\n\n<Title:\"Tantangan Tambahan\">\n·Setelah menyelesaikan tahap mana pun, kamu dapat membuka \"Tantangan Tambahan\" dari tingkat tersebut untuk menghadapi ujian dengan kesulitan lebih tinggi.\n·Tantangan tambahan memerlukan susunan tim tantangan tersendiri, dan juga dipengaruhi oleh aturan pembatasan: Awakener dan Posse yang sama, serta Roda takdir dengan nama yang sama tidak dapat tampil berulang kali, jumlah Bantuan Tempur berbagi dengan tantangan biasa (total 1 kali untuk seluruh mode permainan).\n·Menyelesaikan tahap tantangan tambahan akan mendapatkan 5 poin Nilai Latihan, dihitung ke dalam total Nilai Latihan periode ini, membantu mengklaim lebih banyak hadiah dan meningkatkan peringkat di papan peringkat.\n·Dapat menggunakan fungsi \"Reset\" untuk mereset tim tantangan tambahan atau tim tantangan biasa secara terpisah.\n·Jika mereset tim tantangan biasa setelah menyelesaikan tantangan tambahan, tim tantangan tambahan akan berubah menjadi tim tantangan biasa yang baru, progres tantangan tambahan akan dihapus, dan Nilai Latihan penyelesaian tambahan akan dipotong.\n\n<Title:\"Papan Peringkat\">\n·Sekarang kamu dapat melihat papan peringkat Nilai Latihan periode ini dan periode sebelumnya, serta informasi penyelesaian tahap Penjaga lain di Efek-d regional terlarang, sebagai referensi bagi Penjaga.\n·Papan peringkat akan menampilkan Nilai Latihan dan informasi penyelesaian tahap saat mencapai Nilai Latihan tertinggi periode ini, reset tidak akan mempengaruhi peringkat, dan juga tidak akan mempengaruhi tampilan informasi Susunan tim penyelesaian tahap.\n·Harap diperhatikan, Nilai Latihan yang diperoleh dari menyelesaikan tantangan menggunakan \"Tubuh Gnosis Darurat\" akan ditandai secara khusus dan tidak akan dihitung dalam papan peringkat."
+    Text = "<Title:\"Efek-d regional terlarang\">\n·Efek-d regional terlarang adalah sebuah sistem gameplay dengan tingkat kesulitan yang cukup tinggi. Penjaga perlu secara fleksibel mengatur beberapa tim tantangan untuk memperoleh Nilai Latihan sebanyak mungkin, demi mendapatkan lebih banyak hadiah.\n\n<Title:\"Aturan Dasar Wilayah Terlarang\">\n·Efek-d regional terlarang dibagi menjadi total 5 gelombang, setiap gelombang berisi Tingkat dengan Tingkat kesulitan yang berbeda.\n·Setelah Menyelesaikan tahap Tingkat, kamu bisa mendapatkan Nilai Latihan dalam jumlah yang sesuai, yang dapat dilihat secara rinci di antarmuka detail Tingkat.\n·Saat Nilai Latihan mencapai persyaratan yang ditentukan, selain dapat mengambil \"Perak\" dan \"Persembahan hitam\", kamu juga bisa mendapatkan material langka \"Fragmen gnosis\", \"Nuklir Jiwa Asli\", dan \"Fragmen Gnosis Essensi\"! Ini adalah Inti misterius yang berasal dari Kolam Hitam bawah tanah Mythag, yang dapat membantu Awakener meningkatkan batas Tingkat, hingga maksimal Tingkat 90!\n·\"Efek-d regional terlarang\" akan memperbarui konten Tingkat dan hadiah secara berkala, umumnya setiap 14 hari sekali. Setelah periode saat ini berakhir, tantangan dari periode sebelumnya yang masih berlangsung akan segera berakhir, dan hadiah yang belum diambil tidak akan bisa didapatkan lagi. Penjaga, ingatlah untuk menyelesaikan dan mengambilnya tepat waktu ya~\n\n<Title:\"Aturan Khusus Wilayah Terlarang\">\n·Di Efek-d regional terlarang terdapat hukum pembatasan yang unik: Awakener dan Posse yang sama, serta Roda takdir dengan nama yang sama tidak dapat dikerahkan berulang kali. Penjaga dapat secara fleksibel memilih tim tantangan kali ini berdasarkan Relic awal, monster, dan rekomendasi Tingkat.\n·Setelah menyelesaikan tantangan, jika Penjaga mendapati Temuan skema susunan yang lebih baik, fungsi \"Reset\" dapat digunakan untuk mengatur ulang tim tantangan Tingkat yang sesuai. Setelah diatur ulang, Awakener, Posse, dan Roda takdir dapat dikerahkan kembali, namun Nilai Latihan yang diperoleh dari Menyelesaikan tahap Tingkat tersebut juga akan dikurangi (tidak memengaruhi Negara hadiah).\n·Di \"Efek-d regional terlarang\", kamu dapat menggunakan 1 kali Bantuan Tempur. Awakener Bantuan Tempur dan Roda takdir tidak akan terpengaruh oleh hukum pembatasan; saat mengatur ulang tim tantangan yang membawa Awakener Bantuan Tempur, 1 kali kesempatan Bantuan Tempur juga akan dikembalikan.\n·Selama proses tantangan, \"Tubuh Gnosis Darurat\" dapat digunakan untuk membantu Menyelesaikan tahap. Setiap kali digunakan, memerlukan 3 \"Tubuh Gnosis Darurat\". Tantangan yang diselesaikan dan Nilai Latihan setelah penggunaan akan ditandai secara khusus, hadiah latihan dapat diambil seperti biasa, tetapi tidak akan dihitung ke dalam papan peringkat.\n\n<Title:\"Tantangan Tambahan\">\n·Setelah Menyelesaikan tahap Tingkat mana pun, \"Tantangan Tambahan\" untuk Tingkat tersebut akan terbuka untuk menghadapi ujian dengan tingkat kesulitan yang lebih tinggi.\n·Tantangan tambahan memerlukan Susunan tim tantangan tersendiri dan juga terpengaruh oleh hukum pembatasan: Awakener dan Posse yang sama serta Roda takdir bernama sama tidak dapat dikerahkan berulang kali, dan jumlah kesempatan Bantuan Tempur dibagikan dengan tantangan biasa (total 1 kali untuk seluruh gameplay).\n·Menyelesaikan tahap tantangan tambahan akan memberikan 5 poin Nilai Latihan, yang dihitung ke dalam total Nilai Latihan periode ini untuk membantu mengambil lebih banyak hadiah dan meningkatkan posisi di papan peringkat.\n·Fungsi \"Reset\" dapat digunakan untuk mengatur ulang tim tantangan tambahan atau tim tantangan biasa secara terpisah.\n·Jika tim tantangan biasa diatur ulang setelah Menyelesaikan tahap tambahan, tim tantangan tambahan akan dialihkan menjadi tim tantangan biasa yang baru, progres tantangan tambahan akan dikosongkan, dan Nilai Latihan dari Menyelesaikan tahap tambahan akan dipotong.\n\n<Title:\"Papan Peringkat\">\n·Sekarang kamu dapat melihat papan peringkat Nilai Latihan periode saat ini dan periode sebelumnya, serta informasi Menyelesaikan tahap dari Penjaga lain di Efek-d regional terlarang, untuk memberikan informasi referensi bagi Penjaga.\n·Papan peringkat akan menampilkan Nilai Latihan dan informasi Menyelesaikan tahap saat mencapai Nilai Latihan tertinggi pada periode ini. Pengaturan ulang tidak akan memengaruhi peringkat maupun tampilan informasi Susunan tim Menyelesaikan tahap.\n·Harap diperhatikan bahwa Nilai Latihan yang diperoleh dengan menggunakan \"Tubuh Gnosis Darurat\" untuk Menyelesaikan tahap tantangan akan ditandai secara khusus dan tidak akan dihitung ke dalam papan peringkat."
   },
   LanguageConfig_AbyssChallengeTips_CN = {
     Text = "<Title:\"Efek-d regional terlarang\">\n·Efek-d regional terlarang adalah sistem gameplay dengan tingkat kesulitan yang cukup tinggi. Penjaga perlu menyusun beberapa tim tantangan secara fleksibel untuk mendapatkan Nilai Latihan sebanyak mungkin demi memperoleh lebih banyak hadiah.\n\n<Title:\"Aturan Dasar Zona Terlarang\">\n·Efek-d regional terlarang dibagi menjadi 5 gelombang, setiap gelombang berisi tingkat dengan tingkat kesulitan yang berbeda.\n·Setelah menyelesaikan tahap, kamu dapat memperoleh Nilai Latihan dalam jumlah yang sesuai, detailnya dapat dilihat di antarmuka detail tingkat.\n·Ketika Nilai Latihan mencapai persyaratan yang ditentukan, selain dapat mengklaim \"Perak\" dan \"Persembahan hitam\", kamu juga dapat memperoleh sumber daya langka \"Nuklir Jiwa Asli\" dan \"Esensi Inti Roh Primer\"! Ini adalah inti roh misterius yang berasal dari Kolam Hitam bawah tanah Mythag, yang dapat membantu Awakener meningkatkan batas level, hingga maksimal level 90!\n·\"Efek-d regional terlarang\" akan memperbarui konten tingkat dan hadiah secara berkala, umumnya diperbarui setiap 14 hari. Setelah periode saat ini berakhir, hadiah yang belum diklaim tidak dapat diperoleh lagi, Penjaga ingat untuk menyelesaikan dan mengklaimnya tepat waktu ya~\n\n<Title:\"Aturan Khusus Zona Terlarang\">\n·Di Efek-d regional terlarang terdapat aturan pembatasan unik: Awakener dan Posse yang sama, serta Roda takdir dengan nama yang sama tidak dapat digunakan berulang kali, Penjaga dapat memilih tim tantangan secara fleksibel berdasarkan Relic awal, monster, dan level yang direkomendasikan.\n·Setelah menyelesaikan tantangan, jika Penjaga menemukan susunan yang lebih baik, dapat menggunakan fungsi \"Reset\" untuk mereset tim tantangan pada tingkat yang sesuai. Setelah direset, Awakener, Posse, dan Roda takdir dapat digunakan kembali, namun Nilai Latihan yang diperoleh dari tingkat tersebut juga akan dikurangi (tidak mempengaruhi status hadiah).\n·Di \"Efek-d regional terlarang\" dapat menggunakan Bantuan Tempur sebanyak 1 kali, Awakener dan Roda takdir Bantuan Tempur tidak akan terpengaruh oleh aturan pembatasan; saat mereset tim tantangan yang memiliki Awakener Bantuan Tempur, jumlah Bantuan Tempur juga akan dikembalikan sebanyak 1 kali.\n\n<Title:\"Tantangan Tambahan\">\n·Setelah menyelesaikan tahap mana pun, kamu dapat membuka \"Tantangan Tambahan\" dari tingkat tersebut untuk menghadapi ujian dengan kesulitan lebih tinggi.\n·Tantangan Tambahan memerlukan susunan tim tantangan tersendiri, dan juga dipengaruhi oleh aturan pembatasan: Awakener dan Posse yang sama, serta Roda takdir dengan nama yang sama tidak dapat digunakan berulang kali, jumlah Bantuan Tempur berbagi dengan tantangan biasa (total 1 kali untuk seluruh gameplay).\n·Menyelesaikan tahap Tantangan Tambahan dapat memperoleh 5 poin Nilai Latihan, dihitung ke dalam total Nilai Latihan periode ini, membantu mengklaim lebih banyak hadiah dan meningkatkan peringkat papan peringkat.\n·Dapat menggunakan fungsi \"Reset\" untuk mereset tim Tantangan Tambahan atau tim tantangan biasa secara terpisah.\n·Jika mereset tim tantangan biasa setelah menyelesaikan tahap tambahan, tim Tantangan Tambahan akan berubah menjadi tim tantangan biasa yang baru, progres Tantangan Tambahan akan dihapus, dan Nilai Latihan penyelesaian tambahan akan dikurangi.\n\n<Title:\"Papan Peringkat\">\n·Sekarang dapat melihat papan peringkat Nilai Latihan periode ini dan periode sebelumnya, serta informasi penyelesaian tahap Penjaga lain di Efek-d regional terlarang, sebagai referensi bagi Penjaga.\n·Papan peringkat akan menampilkan Nilai Latihan dan informasi penyelesaian tahap saat mencapai Nilai Latihan tertinggi periode ini, reset tidak akan mempengaruhi peringkat, dan juga tidak akan mempengaruhi tampilan informasi susunan tim penyelesaian tahap."
@@ -232,9 +232,9 @@ Karena aku sangat pandai menunggu.]]
   },
   LanguageConfig_AlchemyDecomposeTrinketRuleContent_CN = {
     Text = [[
-1. Penjaga dapat melakukan dekomposisi Covenant di sini, setelah dekomposisi tidak dapat dipulihkan, harap Penjaga memilih dengan hati-hati. 
-2. Jika Roda Takdir yang dipilih untuk didekomposisi kali ini mengandung Covenant yang telah diperkuat, Penjaga perlu menyelesaikan pertanyaan untuk dapat melakukan dekomposisi. 
-3. Covenant yang saat ini digunakan dalam 'Susunan tim' atau 'Rencana Covenant' atau 'Bantuan Awakener' tidak dapat didekomposisi.]]
+1. Penjaga dapat melakukan Dekomposisi Perjanjian di sini. Setelah didekomposisi tidak dapat dipulihkan, harap Penjaga memilih dengan hati-hati.
+2. Jika Roda takdir yang dipilih untuk didekomposisi kali ini mencakup Roda takdir yang telah diperkuat, Penjaga harus menyelesaikan kuis untuk dapat mendekonstruksinya.
+3. Covenant yang sedang digunakan dalam "Susunan tim", "Skema Covenant", atau "Awakener Bantuan Tempur" apa pun saat ini tidak dapat didekomposisi.]]
   },
   LanguageConfig_AlchemyDecomposeWeaponConfirmTIps_CN = {
     Text = "Inventaris yang akan diuraikan kali ini mencakup <Blue:Roda takdir tingkat SSR atau Roda takdir yang telah ditumpuk>, nilai inventaris cukup tinggi. Untuk konfirmasi penguraian, silakan masukkan <Blue:jawaban yang benar> di kotak input. Setelah mengklik OK, proses penguraian akan dilakukan."
@@ -321,7 +321,7 @@ Karena aku sangat pandai menunggu.]]
     Text = "Aturan Dukungan"
   },
   LanguageConfig_AwakerAssistRule_CN = {
-    Text = "·Saat memainkan mode seperti Reruntuhan Pelarutan, Pencatatan Tabu, Terjunan Gaib, dan Keberadaan Transenden, kamu dapat memilih untuk menggunakan satu Pembangun bantuan dari Penjaga yang sudah saling memperhatikan untuk bertanding. \n·Pembangun bantuan harus memenuhi batasan Alam dari susunan tim saat ini. Pembangun bantuan yang tidak memenuhi syarat tidak dapat digunakan, dan Penjaga dapat kembali menyesuaikan susunan tim sebelum melanjutkan pertandingan. \n·Beberapa acara mungkin memiliki aturan bantuan khusus tambahan, silakan lihat \"Penjelasan Acara\" untuk detail lebih lanjut."
+    Text = "·Saat memainkan mode seperti Reruntuhan Pelarutan, Rekam Tabu, Terjunan gaib, Keberadaan Transenden, dsb., Anda dapat memilih untuk menggunakan 1 Awakener Bantuan Tempur dari Penjaga yang saling mengikuti untuk bertempur.\n·Awakener Bantuan Tempur harus memenuhi batasan Realm dari susunan tim saat ini. Awakener Bantuan Tempur yang tidak memenuhi syarat tidak dapat bertempur. Penjaga dapat kembali untuk menyesuaikan susunan tim sebelum masuk ke medan tempur.\n·Beberapa acara mungkin memiliki aturan bantuan tempur khusus tambahan, silakan periksa \"Petunjuk Acara\" dari acara tersebut untuk informasi terperinci."
   },
   LanguageConfig_AwakerChipChestPreviewTitle_CN = {
     Text = "Pratinjau Serpihan Pembangun"
@@ -565,7 +565,7 @@ Selesaikan latihan harian dan latihan mingguan di Kelas Domain, tingkatkan level
     Text = "\n\n<Title:[Tantangan Khusus]>\n·Periode tantangan edisi kali ini adalah {s1} - {s2}(GMT+8), menyelesaikan tugas untuk mendapatkan pengalaman tantangan dua kali lipat, membantu peningkatan tingkat tantangan dengan cepat."
   },
   LanguageConfig_BPRuleTxt_CN = {
-    Text = "<Title:[Kategori Topik]>\n·Dalam setiap periode topik, Topik Dasar akan terbuka secara default, Penjaga juga dapat membuka Topik Lanjutan untuk mendapatkan hadiah yang lebih melimpah.\n·Biasanya setiap periode topik berlangsung selama 28 hari, terkadang Mythag akan membuka topik khusus dengan durasi lebih singkat, pengalaman topik yang diperoleh selama topik khusus akan berlipat ganda, membantu Penjaga menyelesaikan topik periode ini lebih cepat!\n \n·Topik yang berlangsung 28 hari:\n  ·Membuka \"Topik Lanjutan\" membutuhkan \"Perak utama\"×680, dan dapat segera mendapatkan \"Perak\"×680.\n  ·Membuka \"Topik Inti\" membutuhkan \"Perak utama\"×1280, dan dapat segera mendapatkan \"Perak\"×1460.\n  ·Meningkatkan \"Topik Adv.\" menjadi \"Topik Inti\" membutuhkan \"Perak utama\"×780, dan dapat segera mendapatkan \"Perak\"×780.\n \n·Topik Khusus:\n  ·\"Pengalaman Topik\" yang diperoleh selama periode topik berlipat ganda.\n  ·Membuka \"Topik Lanjutan\" membutuhkan \"Perak utama\"×680, dan dapat segera mendapatkan \"Perak\"×680.\n  ·Membuka \"Topik Inti\" membutuhkan \"Perak utama\"×980, dan dapat segera mendapatkan \"Perak\"×1070.\n  ·Meningkatkan \"Topik Adv.\" menjadi \"Topik Inti\" membutuhkan \"Perak utama\"×390, dan dapat segera mendapatkan \"Perak\"×390.\n\n<Title:[Keistimewaan Topik Inti]>\n·Setelah membuka \"Topik Inti\", kamu dapat memperoleh keistimewaan selama periode topik ini berlangsung.\n·\"Titik awal realitas\", \"Inti murni\", \"Pengalaman\", \"Perak\" yang diperoleh dari hadiah akumulasi \"Ion Aktif Dasar\" di \"Misi Harian\" meningkat hingga 3 kali lipat. Setelah membeli \"Topik Inti\", bagian kelipatan tambahan dari hadiah akumulasi \"Ion Aktif Dasar\" yang sudah diklaim pada periode ini akan dikirimkan sebagai kompensasi.\n·Dapat menggunakan \"Mundur Waktu\" dalam pertempuran untuk kembali ke giliran yang telah dilalui.\n·Dapat membuka semua Kartu secara terbatas waktu di \"Traphase\".\n\n<Title:[Tingkat Topik]>\n·Penjaga dapat memperoleh pengalaman topik dengan menyelesaikan Misi Harian dan Misi Mingguan di Ruang Kelas Realm Rahasia, meningkatkan tingkat topik, dan mendapatkan hadiah yang melimpah.\n·\"Misi Harian\" akan disegarkan pada pukul 9:00, dan \"Misi Mingguan\" akan disegarkan setiap hari Senin pada pukul 9:00 (GMT+8).\n·Setelah tingkat topik mencapai level 50, setiap peningkatan 1 level akan mendapatkan 1 hadiah tambahan."
+    Text = "<Title:[Kategori Topik]>\n·Dalam setiap periode Topik, Topik Dasar akan terbuka secara otomatis. Penjaga juga dapat membuka Topik Lanjutan untuk memperoleh hadiah yang lebih melimpah.\n·Biasanya, setiap periode Topik berlangsung selama 28 hari. Terkadang Mythag akan membuka Topik khusus dengan durasi yang lebih singkat. Selama Topik khusus berlangsung, Pengalaman Topik yang diperoleh akan dilipatgandakan, membantu Penjaga menyelesaikan Topik periode ini lebih cepat!\n \n·Topik yang berlangsung selama 28 hari:\n  ·Membuka \"Topik Lanjutan\" membutuhkan \"Perak utama\" ×680 dan langsung memberikan \"Perak\" ×680.\n  ·Membuka \"Topik Inti\" membutuhkan \"Perak utama\" ×1280 dan langsung memberikan \"Perak\" ×1460.\n  ·Meningkatkan \"Topik Lanjutan\" menjadi \"Topik Inti\" membutuhkan \"Perak utama\" ×780 dan langsung memberikan \"Perak\" ×780.\n \n·Topik khusus:\n  ·\"Pengalaman Topik\" yang diperoleh selama Topik berlangsung akan dilipatgandakan.\n  ·Membuka \"Topik Lanjutan\" membutuhkan \"Perak utama\" ×680 dan langsung memberikan \"Perak\" ×680.\n  ·Membuka \"Topik Inti\" membutuhkan \"Perak utama\" ×980 dan langsung memberikan \"Perak\" ×1070.\n  ·Meningkatkan \"Topik Lanjutan\" menjadi \"Topik Inti\" membutuhkan \"Perak utama\" ×390 dan langsung memberikan \"Perak\" ×390.\n\n<Title:[Hak Istimewa Topik Inti]>\n·Setelah membuka \"Topik Inti\", kamu bisa memperoleh hak istimewa selama periode Topik ini berlangsung.\n·Hadiah akumulasi \"Titik awal realitas\", \"Inti murni\", \"Pengalaman\", dan \"Perak\" yang diperoleh dari \"Ion Aktif Dasar\" di \"Misi Harian\" akan meningkat menjadi 3 kali lipat. Setelah membeli \"Topik Inti\", bagian bonus dari pengali hadiah akumulasi \"Ion Aktif Dasar\" periode ini yang sudah diklaim akan dikirimkan.\n·Kamu dapat menggunakan \"Mundur Waktu\" tanpa batas dalam pertempuran untuk kembali ke giliran yang telah dijalani.\n·Semua Kartu dapat dibuka untuk waktu terbatas di \"Traphase\".\n\n<Title:[Tingkat Topik]>\n·Penjaga dapat memperoleh Pengalaman Topik dengan menyelesaikan Misi Harian dan Misi Mingguan di Ruang Kelas Realm Rahasia, menaikkan Tingkat Topik, dan mendapatkan hadiah yang melimpah.\n·\"Misi Harian\" akan disegarkan pukul 9.00, sedangkan \"Misi Mingguan\" akan disegarkan setiap Senin pukul 9.00 (GMT+8).\n·Setelah Tingkat Topik mencapai tingkat 50, setiap kenaikan 1 tingkat akan memberikan 1 hadiah tambahan."
   },
   LanguageConfig_BPSingleChooseTitle_CN = {
     Text = "Silakan pilih hadiah yang diperoleh"
@@ -589,6 +589,12 @@ Selesaikan latihan harian dan latihan mingguan di Kelas Domain, tingkatkan level
   },
   LanguageConfig_BacktrackCannotSkipTips_CN = {
     Text = "Sedang dalam penyelidikan, tidak dapat melanjutkan."
+  },
+  LanguageConfig_BacktrackDailyFreeTimesTips_CN = {
+    Text = "Jatah gratis harian {s1}/{s2}"
+  },
+  LanguageConfig_BacktrackMoreTimesBtn_CN = {
+    Text = "Jatah Lainnya"
   },
   LanguageConfig_BacktrackRedirectHint_CN = {Text = "Buka Kunci"},
   LanguageConfig_BacktrackRichText1_CN = {
@@ -804,7 +810,7 @@ Selesaikan latihan harian dan latihan mingguan di Kelas Domain, tingkatkan level
     Text = "Embryo Fusion"
   },
   LanguageConfig_Battle_Tips_BloodTips_CN = {
-    Text = "·Pada awal giliran <CardKeyWord:Fusi Embrio> +20 (meningkat seiring kehilangan HP, maksimum 40), jika mencapai batas maksimum, letakkan 1 <CardKeyWord:「Embrio」> ke dalam Hand.\n·「Muliakan」 di alam Caro akan menghabiskan <CardKeyWord:「Embrio」> untuk memicu efek <CardKeyWord:Melahap>."
+    Text = "·Pada awal giliran <CardKeyWord:Fusi Embrio> +20 (meningkat seiring kehilangan HP, maksimum 40), jika mencapai batas maksimum, letakkan 1 <CardKeyWord:\"Embrio\"> ke dalam Hand.\n·\"Muliakan\" di alam Caro akan menghabiskan <CardKeyWord:\"Embrio\"> untuk memicu efek <CardKeyWord:Melahap>."
   },
   LanguageConfig_Battle_Tips_BoutCount_CN = {
     Text = "Total jumlah ronde dalam semua Pertempuran."
@@ -998,6 +1004,9 @@ Setiap kali musuh mati, kerusakan tentakel akan meningkat secara permanen.]]
   LanguageConfig_BonusRuleContent_DoresainActivity_CN = {
     Text = "1. Penjaga yang memiliki tubuh bangun atau Roda takdir tertentu (tidak perlu dihadirkan) dapat membuat hadiah tugas dalam misi level\"Pesta Menggigit Jiwa\"mendapatkan tambahan hasil jatuh berupa\"Tulang Busuk\", rincian tambahan sebagai berikut:\n· Tubuh bangun\"Dulcinea\": Mencerahkan 0/1/2/3 dan di atas, tambahan 20%/30%/40%/50%.\n· Roda takdir SSR\"Ciuman Istirahat\": Peningkatan level 0/1/2/3 dan di atas, tambahan 20%/30%/40%/50%.\n· Roda takdir SR\"Hidangan Spesial\": Peningkatan level 0/1/2/3 dan di atas, tambahan 20%/30%/40%/50%.\n2. Berbagai tubuh bangun atau Roda takdir akan dihitung dengan cara penumpukan untuk\"tambahan aktivitas\"."
   },
+  LanguageConfig_BonusRuleContent_GenesisOgierActivity_CN = {
+    Text = "1. Memiliki Awakener atau Roda takdir tertentu (tidak wajib dikerahkan) memungkinkan Penjaga memperoleh bonus drop tambahan untuk \"Lencana Masa Lampau\" dari hadiah misi Tingkat \"Perjalanan Mencari Cawan Suci\". Rincian bonusnya adalah sebagai berikut:\n·Awakener \"Pelanggar Sumpah · Ogier\": Mencerahkan 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n·Roda takdir SSR \"Tumbuh Menuju Surya\": Posisi Tumpuk 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n·Roda takdir SR \"Masa Lalu Mengikuti Bak Bayangan\": Posisi Tumpuk 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n2. \"Bonus Acara\" dari berbagai Awakener atau Roda takdir akan dihitung secara bertumpuk."
+  },
   LanguageConfig_BonusRuleContent_GenesisTinctActivity_CN = {
     Text = "1、Penjaga yang memiliki Awakener atau Roda takdir tertentu (tidak perlu diturunkan ke lapangan) dapat membuat \"Teks Sementara\", \"Teks Sementara\", \"Teks Sementara\" dalam hadiah misi tingkat \"Teks Sementara\" mendapatkan bonus drop tambahan, detail bonusnya sebagai berikut:\n·Awakener \"Bintang Senja·Tinkter\": Mencerahkan 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n·Roda takdir SSR \"Teks Sementara\": Posisi Tumpuk 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n·Roda takdir SR \"Teks Sementara\": Posisi Tumpuk 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n2、\"[Aktivitas]\" dari Awakener atau Roda takdir yang berbeda dihitung dengan cara ditumpuk."
   },
@@ -1067,7 +1076,7 @@ Setiap kali musuh mati, kerusakan tentakel akan meningkat secara permanen.]]
 2. Khususnya, hadiah tantangan untuk penyelesaian pertama pada tingkat kesulitan gila tidak akan terpengaruh oleh "penambahan aktivitas".]]
   },
   LanguageConfig_BonusRuleContent_TaisuiActivity_CN = {
-    Text = "1、Penjaga Rahasia yang memiliki Awakened tertentu atau Roda Takdir (tidak perlu dipasang) dapat membuat「Teks Sementara」pada hadiah misi level「Teks Sementara」mendapatkan bonus drop tambahan, detail bonus sebagai berikut:\n·Awakened「Taisui」: Kebangkitan 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n·Roda Takdir SSR「Teks Sementara」: Tumpukan 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n·Roda Takdir SR「Teks Sementara」: Tumpukan 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n2、「Bonus Aktivitas」dari Awakened atau Roda Takdir yang berbeda dihitung dengan cara ditumpuk."
+    Text = "1、Penjaga Rahasia yang memiliki Awakened tertentu atau Roda Takdir (tidak perlu dipasang) dapat membuat\"Teks Sementara\"pada hadiah misi level\"Teks Sementara\"mendapatkan bonus drop tambahan, detail bonus sebagai berikut:\n·Awakened\"Taisui\": Kebangkitan 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n·Roda Takdir SSR\"Teks Sementara\": Tumpukan 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n·Roda Takdir SR\"Teks Sementara\": Tumpukan 0/1/2/3 ke atas, bonus 20%/30%/40%/50%.\n2、\"Bonus Aktivitas\"dari Awakened atau Roda Takdir yang berbeda dihitung dengan cara ditumpuk."
   },
   LanguageConfig_BonusRuleContent_TawilActivity_CN = {
     Text = "1. Penjaga yang memiliki Pembangun atau Roda takdir tertentu (tidak diharuskan untuk tampil) dapat memberikan bonus drop tambahan untuk \"Penunjuk Akhir\"di hadiah misi \"Tes Akhir\"(termasuk pengulangan). Bonus spesifik adalah sebagai berikut: \n· Pembangun \"Tawil\": Mencerahkan 0/1/2/3 atau lebih, bonus 20%/30%/40%/50% \n· Roda takdir SSR \"Roda Tersembunyi\": Tumpukan 0/1/2/3 atau lebih, bonus 20%/30%/40%/50% \n· Roda takdir SR \"Gerbang Kebenaran\": Tumpukan 0/1/2/3 atau lebih, bonus 20%/30%/40%/50% \n2. Bonus \"Penunjuk Akhir\"dari Pembangun atau Roda takdir yang berbeda akan dihitung secara kumulatif."
@@ -1077,6 +1086,12 @@ Setiap kali musuh mati, kerusakan tentakel akan meningkat secara permanen.]]
   },
   LanguageConfig_BonusRuleContent_TuluActivity_CN = {
     Text = "1. Penjaga yang memiliki Pembangun atau Roda takdir tertentu (tidak diharuskan untuk diturunkan) dapat memberikan bonus tambahan drop (termasuk rekreasi) pada hadiah misi level \"Pandangan Dalam Laut\" untuk item \"Pikiran Lelah\", \"Pikiran Sedih\", dan \"Pikiran Gembira\". Bonus spesifik adalah sebagai berikut: \n· Pembangun \"Tulu\": Mencerahkan 0/1/2/3 atau lebih tinggi, bonus 20%/30%/40%/50% \n· Roda takdir SSR \"Nyanyian Raja Dewa\": Stack 0/1/2/3 atau lebih tinggi, bonus 20%/30%/40%/50% \n· Roda takdir SR \"Takhta Batu Hijau\": Stack 0/1/2/3 atau lebih tinggi, bonus 20%/30%/40%/50% \n2. Bonus pikiran dari Pembangun atau Roda takdir yang berbeda akan dihitung secara kumulatif."
+  },
+  LanguageConfig_BonusRuleContent_TuluGodkingActivity_CN = {
+    Text = "1. Penjaga yang memiliki Awakener atau Roda takdir tertentu (tidak harus dipasang di tim) akan mendapatkan bonus drop tambahan untuk \"Teks Sementara\" dari hadiah misi Tingkat \"Teks Sementara\". Rincian bonusnya sebagai berikut:\n·Awakener \"Tulu: Sovereign\": Mencerahkan 0/1/2/3 atau lebih, bonus 20%/30%/40%/50%.\n·Roda takdir SSR \"Teks Sementara\": Posisi Tumpuk 0/1/2/3 atau lebih, bonus 20%/30%/40%/50%.\n·Roda takdir SR \"Teks Sementara\": Posisi Tumpuk 0/1/2/3 atau lebih, bonus 20%/30%/40%/50%.\n2. \"Bonus Aktivitas\" dari Awakener atau Roda takdir yang berbeda akan dihitung secara kumulatif."
+  },
+  LanguageConfig_BonusRuleContent_VivianActivity_CN = {
+    Text = "1. Penjaga yang memiliki Awakener atau Roda takdir tertentu (tidak harus dipasang di tim) akan mendapatkan bonus drop tambahan untuk \"Token Katak Galak\", \"Token Katak Putih\", dan \"Token Putri Katak\" dari hadiah misi Tingkat \"Malam Misteri Pembunuhan\". Rincian bonusnya sebagai berikut:\n·Awakener \"Vivian\": Mencerahkan 0/1/2/3 atau lebih, bonus 20%/30%/40%/50%.\n·Roda takdir SSR \"Teka-Teki Penujum\": Posisi Tumpuk 0/1/2/3 atau lebih, bonus 20%/30%/40%/50%.\n·Roda takdir SR \"Dia dan Lubang Pohonnya\": Posisi Tumpuk 0/1/2/3 atau lebih, bonus 20%/30%/40%/50%.\n2. \"Bonus Aktivitas\" dari Awakener atau Roda takdir yang berbeda akan dihitung secara kumulatif."
   },
   LanguageConfig_BonusRuleContent_WandaActivity_CN = {
     Text = "1. Penjaga yang memiliki Pembangun tertentu atau Roda takdir (tidak diharuskan untuk diturunkan) dapat memberikan bonus tambahan drop untuk \"Tulang Kering Asli\", \"Amonit Daun Bulat\", dan \"Relik Spiral\" dalam hadiah misi level \"Pesta Api yang Membakar\" (termasuk pengulangan), dengan bonus spesifik sebagai berikut: \n· Pembangun \"Wanda\": Mencerahkan 0/1/2/3 ke atas, bonus 20%/30%/40%/50% \n· Roda takdir SSR \"Hukum Ratu\": Stack 0/1/2/3 ke atas, bonus 20%/30%/40%/50% \n· Roda takdir SR \"Pandangan Isarau\": Stack 0/1/2/3 ke atas, bonus 20%/30%/40%/50% \n2. Bonus \"harta langka\" dari Pembangun atau Roda takdir yang berbeda akan dihitung secara kumulatif."
@@ -1340,6 +1355,9 @@ Pada akhir setiap ronde, dapatkan nilai Perisai yang setara dengan jumlah lapisa
   LanguageConfig_Card_Select_Discard_Tips2_CN = {
     Text = "Pilih 2 kartu untuk dibuang"
   },
+  LanguageConfig_Card_Select_Exhaust_CN = {
+    Text = "Pilih Kartu sebagai bahan, lalu masukkan ke dalam Periuk"
+  },
   LanguageConfig_Card_Select_Get_Tips1_CN = {
     Text = "Pilih 1 kartu untuk dimasukkan ke tangan"
   },
@@ -1369,6 +1387,9 @@ Pada akhir setiap ronde, dapatkan nilai Perisai yang setara dengan jumlah lapisa
   },
   LanguageConfig_Card_Select_Get_Tips3_CN = {
     Text = "Pilih 3 kartu untuk ditambahkan ke tangan."
+  },
+  LanguageConfig_Card_Select_Get_TipsMingWen_CN = {
+    Text = "Pilih 1 \"Hukum Prasasti\" untuk dimasukkan ke Hand, lalu berikan Retain padanya agar biayanya menjadi 0."
   },
   LanguageConfig_Card_Select_Get_Tips_Caroboo_CN = {
     Text = "Koin atau cokelat? Saatnya menguji ketajaman matamu~"
@@ -1416,10 +1437,13 @@ Pada akhir setiap ronde, dapatkan nilai Perisai yang setara dengan jumlah lapisa
     Text = "Pilih 1 kartu untuk ditambahkan ke tangan, sisa kartu dimasukkan ke dalam tumpukan kartu buang."
   },
   LanguageConfig_Card_Select_Get_Tipslaxiang_CN = {
-    Text = "Pilih 1 kartu tangan, membuat konsumsi arithmetica-nya menjadi 0,"
+    Text = "Pilih 1 Kartu di Hand untuk mengubah Arithmetica Cost-nya menjadi 0."
   },
   LanguageConfig_Card_Select_Get_Tipslengcai_CN = {
     Text = "Pilih 1 Relik yang menakjubkan."
+  },
+  LanguageConfig_Card_Select_Get_Tipslianyao_CN = {
+    Text = "Pilih 1 bahan untuk dimasukkan ke \"Periuk\"."
   },
   LanguageConfig_Card_Select_Get_Tipspikeman1_CN = {
     Text = "Pilih 1 kartu untuk dimasukkan ke dalam tangan, dan berikan status \"Lelah\" dan \"Tahan\"."
@@ -1440,10 +1464,13 @@ Pada akhir setiap ronde, dapatkan nilai Perisai yang setara dengan jumlah lapisa
     Text = "Pilih 1 efek kenangan dan lepaskan."
   },
   LanguageConfig_Card_Select_Get_Unit4BossBuff_CN = {
-    Text = "Pilih untuk mendapatkan 1 \"Berkat Patung Suci\""
+    Text = "Pilih untuk mendapatkan 1 \"Berkah Ikon Suci\""
   },
   LanguageConfig_Card_Select_Get_Unit4BossDeBuff_CN = {
-    Text = "Pilih 1 \"Berkat Patung Suci\", ubah menjadi \"Kutukan\""
+    Text = "Pilih 1 \"Berkah Ikon Suci\", balikkan menjadi \"kutukan\""
+  },
+  LanguageConfig_Card_Select_Get_Unit7Resonance_CN = {
+    Text = "Konsumsi Inskripsi, pilih untuk mengumpulkan satu faksi."
   },
   LanguageConfig_Card_Select_Get_tawil_CN = {
     Text = "Pilih 3 Kartu perintah untuk dikonsumsi"
@@ -1776,7 +1803,7 @@ Menghabiskan 1 embrio daging dari tangan, memicu efek tambahan]]
     Text = "Membuka Kunci"
   },
   LanguageConfig_CollectionUnlockItem_CN = {
-    Text = "Membuka animasi latar belakang ini memerlukan <Blue:「{s1}」×{s2}>.\nSetelah dibuka, dapat diatur sebagai latar belakang asrama."
+    Text = "Membuka animasi latar belakang ini memerlukan <Blue:\"{s1}\"×{s2}>.\nSetelah dibuka, dapat diatur sebagai latar belakang asrama."
   },
   LanguageConfig_Collection_Reward_Desc_CN = {
     Text = "Jumlah pengumpulan yang terakumulasi mencapai"
@@ -1810,7 +1837,7 @@ Menghabiskan 1 embrio daging dari tangan, memicu efek tambahan]]
   LanguageConfig_CommonReceive_CN = {Text = "Terima"},
   LanguageConfig_CommonTabAll_CN = {Text = "Semua"},
   LanguageConfig_CommonTipsOwnedText_CN = {
-    Text = "Saat ini dimiliki: {s1}"
+    Text = "Sudah dimiliki: {s1}"
   },
   LanguageConfig_Common_Button_Confirm_CN = {Text = "Konfirmasi"},
   LanguageConfig_CommonlyAssistCount_CN = {
@@ -1952,6 +1979,11 @@ Menghabiskan 1 embrio daging dari tangan, memicu efek tambahan]]
   LanguageConfig_CurrencyNotEnoughTitle_CN = {
     Text = "Perak utama tidak mencukupi"
   },
+  LanguageConfig_CurrencyUnitB_CN = {Text = "Mlr"},
+  LanguageConfig_CurrencyUnitK_CN = {Text = "Rb"},
+  LanguageConfig_CurrencyUnitM_CN = {Text = "Jt"},
+  LanguageConfig_CurrencyUnitWan_CN = {Text = "10 ribu"},
+  LanguageConfig_CurrencyUnitYi_CN = {Text = "100 juta"},
   LanguageConfig_CurrentLevelFavorability_1_CN = {
     Text = "(Saat ini: {s1})"
   },
@@ -2092,10 +2124,10 @@ Menghabiskan 1 embrio daging dari tangan, memicu efek tambahan]]
     Text = "({s1}) \"{s2}\": {s3}"
   },
   LanguageConfig_DailyChallengeInstructionsV2_CN = {
-    Text = "<Title:[Terjunan Gaib]>\n·Relic awal dan Relic tingkat akan berubah setiap Senin pukul 09.00 (GMT+8).\n·Setiap tantangan akan memasuki skenario tantangan secara acak.\n<Title:[Pengalaman Selam Dalam]>\n·Jika \"Tingkat Penjaga\" mendekati tingkat yang direkomendasikan untuk tingkat tersebut, memenangkan tantangan akan menyelesaikan pencapaian Selam Dalam dan mendapatkan \"Pengalaman Selam Dalam\".\n   ·\"Perjalanan Tantangan\": Ketika \"Tingkat yang Direkomendasikan\" dari tingkat kesulitan tantangan lebih tinggi dari \"Tingkat Penjaga\" - 40 tingkat, kamu dapat memperoleh Pengalaman Selam Dalam dasar.\n   ·\"Perjalanan Melampaui Batas\": Ketika \"Tingkat yang Direkomendasikan\" dari tingkat kesulitan tantangan lebih tinggi dari \"Tingkat Penjaga\" - 20 tingkat, kamu dapat memperoleh satu porsi tambahan Pengalaman Selam Dalam dasar.\n<Title:[Tingkat Selam Dalam]>\n·Ketika Pengalaman Selam Dalam mencapai nilai tertentu, Tingkat Selam Dalam meningkat. Setiap kenaikan tingkat akan memberikan hadiah yang melimpah.\n<Title:[Pembaruan Musim]>\n·Pada umumnya, musim direset setiap 28 hari.\n·Setelah investigasi selesai, kamu akan mendapatkan skor investigasi. Setiap musim akan mencatat skor investigasi tertinggi musim ini sebagai peringkat musim ini, dan kamu dapat mengulangi investigasi untuk meningkatkan skor. Ketika skor investigasi sama dengan Penjaga lain, akan dianggap berada di peringkat yang sama.\n·Pada akhir musim, peringkat musim ini akan dihitung, dan hadiah peringkat musim ini akan dikirim melalui email. Penjaga dapat melihat hadiah peringkat dengan mengklik \"Papan Peringkat\" - \"Hadiah Peringkat\".\n·Setiap musim akan memiliki Misi Musim, menyelesaikan Misi Musim akan memberikan hadiah yang melimpah. Misi Musim akan direset pada akhir musim.\n<Title:[Memperkuat Tubuh Terjaga Setiap Musim]>\n·Setiap musim, dua Tubuh Terjaga acak dari setiap Realm akan menjadi ganas dalam aksi Terjunan Gaib musim ini, sehingga CON, ATK, dan DEF mereka meningkat 50%.\n<Title:[Skor Investigasi]>\n·Setelah investigasi selesai, skor dasar kesulitan tingkat saat ini akan dihitung bersama item penilaian yang diselesaikan. Semakin tinggi kesulitan yang ditantang, semakin tinggi skor dasar kesulitannya.\n·Berikut adalah item penilaian spesifik.\n1、\"Pasir Waktu\": Ronde awal adalah 50, setiap 1 ronde tersisa mendapatkan tambahan 20 poin.\n2、\"Panggilan Jurang\": Saat mengerahkan 1 / 2 / 3 / 4 Tubuh Terjaga yang diperkuat, mendapatkan 250 / 500 / 750 / 1000 poin.\n3、\"Penyelamatan Dunia Ilusi\": Setiap penggunaan 1 Tubuh Gnosis Darurat, skor investigasi berkurang 20%, berlipat ganda untuk setiap pemicu tambahan.\n4、\"Pelopor Penjelajah Mimpi\": Bermain pertama kali setiap hari mendapatkan 500 poin."
+    Text = "<Title:[Terjunan gaib]>\n·Relic awal dan Relic Tingkat akan berubah setiap hari Senin pukul 09:00 (GMT+8).\n·Setiap tantangan akan secara acak memasuki skenario tantangan.\n<Title:[Pengalaman Selam Dalam]>\n·Jika \"Tingkat Penjaga\" mendekati Tingkat Rekomendasi dari Tingkat tersebut, memenangkan tantangan akan menyelesaikan pencapaian Selam Dalam dan mendapatkan \"Pengalaman Selam Dalam\".\n   ·\"Perjalanan Tantangan\": Saat \"Tingkat Rekomendasi\" dari tingkat kesulitan tantangan lebih tinggi dari \"Tingkat Penjaga\" - 40 Tingkat, Pengalaman Selam Dalam dasar dapat diperoleh.\n   ·\"Perjalanan Melampaui Batas\": Saat \"Tingkat Rekomendasi\" dari tingkat kesulitan tantangan lebih tinggi dari \"Tingkat Penjaga\" - 20 Tingkat, tambahan satu bagian Pengalaman Selam Dalam dasar dapat diperoleh.\n<Title:[Tingkat Selam Dalam]>\n·Ketika Pengalaman Selam Dalam mencapai nilai tertentu, Tingkat Selam Dalam akan meningkat. Setiap peningkatan satu tingkat akan memberikan hadiah berlimpah.\n<Title:[Pembaruan Musim]>\n·Secara umum, musim akan direset setiap 28 hari.\n·Setelah investigasi selesai, skor investigasi akan diperoleh. Skor investigasi tertinggi di musim ini akan dicatat untuk peringkat musim saat ini. Investigasi dapat diulang untuk meningkatkan skor. Jika memiliki skor investigasi yang sama dengan Penjaga lain, akan dianggap menempati peringkat yang sama.\n·Di akhir musim, peringkat musim ini akan dihitung, dan hadiah peringkat musim akan dikirimkan melalui surat. Penjaga dapat melihat hadiah peringkat dengan mengetuk \"Papan Peringkat\" - \"Hadiah Peringkat\".\n·Setiap musim memiliki Misi Musim, dan menyelesaikan Misi Musim akan memberikan hadiah yang berlimpah. Misi Musim akan direset saat musim berakhir.\n<Title:[Awakener Diperkuat Setiap Musim]>\n·Di setiap musim, dua Awakener acak dari setiap Realm akan menjadi mania dalam operasi Terjunan gaib musim ini, sehingga CON, ATK, dan DEF mereka meningkat 50%.\n<Title:[Skor Investigasi]>\n·Di akhir investigasi, skor dasar tingkat kesulitan dari Tingkat saat ini dan item penilaian yang diselesaikan akan dihitung. Semakin tinggi tingkat kesulitan yang ditantang, semakin tinggi skor dasar kesulitannya.\n·Berikut adalah rincian item penilaian.\n1. \"Jam Pasir Urutan\": Ronde awal adalah 50, setiap sisa 1 ronde memberikan tambahan 20 poin.\n2. \"Panggilan Jurang\": Mengerahkan 1 / 2 / 3 / 4 Awakener yang diperkuat memberikan 250 / 500 / 750 / 1000 poin.\n3. \"Penyelamatan di Alam Ilusi\": Setiap penggunaan 1 Tubuh Gnosis Darurat mengurangi skor investigasi sebesar 20%, dihitung secara perkalian jika dipicu berkali-kali.\n4. \"Pelopor Penjelajah Mimpi\": Bermain untuk pertama kali setiap hari memberikan 500 poin."
   },
   LanguageConfig_DailyChallengeInstructions_CN = {
-    Text = "<Title:[Terjunan gaib]>\n·Perubahan Relic awal dan Relic tingkat akan terjadi pada pukul 9 pagi (GMT+8) setiap hari Senin.\n·Setiap tantangan akan memasuki skenario tantangan secara acak.\n<Title:[Pengalaman Selam Dalam]>\n·Jika \"Tingkat Penjaga\" mendekati tingkat yang direkomendasikan untuk tingkat tersebut, memenangkan tantangan akan menyelesaikan pencapaian selam dalam dan mendapatkan \"Pengalaman Selam Dalam\".\n   ·\"Perjalanan Tantangan\": Ketika \"Tingkat yang Direkomendasikan\" dari kesulitan tantangan lebih tinggi dari \"Tingkat Penjaga\" - 40 tingkat, dapat memperoleh Pengalaman Selam Dalam dasar.\n   ·\"Perjalanan Melampaui\": Ketika \"Tingkat yang Direkomendasikan\" dari kesulitan tantangan lebih tinggi dari \"Tingkat Penjaga\" - 20 tingkat, dapat memperoleh satu porsi tambahan Pengalaman Selam Dalam dasar.\n<Title:[Tingkat Selam Dalam]>\n·Ketika Pengalaman Selam Dalam mencapai nilai tertentu, Tingkat Selam Dalam meningkat. Setiap kenaikan tingkat dapat memperoleh hadiah yang melimpah.\n<Title:[Pembaruan Musim]>\n·Pada umumnya, musim direset setiap 28 hari.\n·Setelah investigasi selesai, akan mendapatkan skor investigasi. Setiap musim akan mencatat skor investigasi tertinggi musim ini untuk peringkat musim ini, dapat mengulangi investigasi untuk meningkatkan skor. Ketika skor investigasi sama dengan penjaga lain, akan dianggap sebagai peringkat yang sama.\n·Pada akhir musim, peringkat musim ini akan dihitung dan hadiah peringkat musim ini akan dikirim melalui email. Penjaga dapat memeriksa hadiah peringkat dengan mengklik \"Papan Peringkat\" - \"Hadiah Peringkat\".\n·Setiap musim akan memiliki Misi Musim, menyelesaikan Misi Musim dapat memperoleh hadiah yang melimpah. Misi Musim akan direset pada akhir musim.\n<Title:[Penguatan Tubuh Terjaga Setiap Musim]>\n·Setiap musim, dua Tubuh Terjaga acak di setiap Realm akan menjadi ganas dalam Aksi Terjunan gaib musim ini, sehingga CON, ATK, dan DEF mereka meningkat 50%.\n<Title:[Skor Investigasi]>\n·Setelah investigasi selesai, skor dasar kesulitan tingkat saat ini akan digunakan bersama item skor yang diselesaikan untuk perhitungan, semakin tinggi kesulitan tantangan semakin tinggi skor dasar kesulitannya.\n·Di Bawah adalah item skor spesifik.\n1. \"Pasir Waktu\": Putaran awal adalah 50, setiap 1 putaran tersisa mendapatkan tambahan 20 poin.\n2. \"Panggilan Jurang\": Saat menggunakan 1/2 Tubuh Terjaga yang diperkuat untuk bertarung, mendapatkan 250 / 500 poin.\n3. \"Penyelamatan di Ilusi\": Setiap menggunakan 1 Tubuh Gnosis Darurat, skor investigasi berkurang 20%, beberapa pemicu akan dikalikan beberapa kali.\n4. \"Pelopor Mimpi\": Bermain pertama kali setiap hari mendapatkan 500 poin."
+    Text = "<Title:[Terjunan gaib]>\n·Relic awal dan Relic Tingkat akan berubah setiap hari Senin pukul 09:00 (GMT+8).\n·Setiap tantangan akan secara acak memasuki skenario tantangan.\n<Title:[Pengalaman Selam Dalam]>\n·Jika \"Tingkat Penjaga\" mendekati Tingkat Rekomendasi dari Tingkat tersebut, memenangkan tantangan akan menyelesaikan pencapaian Selam Dalam dan mendapatkan \"Pengalaman Selam Dalam\".\n   ·\"Perjalanan Tantangan\": Saat \"Tingkat Rekomendasi\" dari tingkat kesulitan tantangan lebih tinggi dari \"Tingkat Penjaga\" - 40 Tingkat, Pengalaman Selam Dalam dasar dapat diperoleh.\n   ·\"Perjalanan Melampaui Batas\": Saat \"Tingkat Rekomendasi\" dari tingkat kesulitan tantangan lebih tinggi dari \"Tingkat Penjaga\" - 20 Tingkat, tambahan satu bagian Pengalaman Selam Dalam dasar dapat diperoleh.\n<Title:[Tingkat Selam Dalam]>\n·Ketika Pengalaman Selam Dalam mencapai nilai tertentu, Tingkat Selam Dalam akan meningkat. Setiap peningkatan satu tingkat akan memberikan hadiah berlimpah.\n<Title:[Pembaruan Musim]>\n·Secara umum, musim akan direset setiap 28 hari.\n·Setelah investigasi selesai, skor investigasi akan diperoleh. Skor investigasi tertinggi di musim ini akan dicatat untuk peringkat musim saat ini. Investigasi dapat diulang untuk meningkatkan skor. Jika memiliki skor investigasi yang sama dengan Penjaga lain, akan dianggap menempati peringkat yang sama.\n·Di akhir musim, peringkat musim ini akan dihitung, dan hadiah peringkat musim akan dikirimkan melalui surat. Penjaga dapat melihat hadiah peringkat dengan mengetuk \"Papan Peringkat\" - \"Hadiah Peringkat\".\n·Setiap musim memiliki Misi Musim, dan menyelesaikan Misi Musim akan memberikan hadiah yang berlimpah. Misi Musim akan direset saat musim berakhir.\n<Title:[Awakener Diperkuat Setiap Musim]>\n·Di setiap musim, dua Awakener acak dari setiap Realm akan menjadi mania dalam operasi Terjunan gaib musim ini, sehingga CON, ATK, dan DEF mereka meningkat 50%.\n<Title:[Skor Investigasi]>\n·Di akhir investigasi, skor dasar tingkat kesulitan dari Tingkat saat ini dan item penilaian yang diselesaikan akan dihitung. Semakin tinggi tingkat kesulitan yang ditantang, semakin tinggi skor dasar kesulitannya.\n·Berikut adalah rincian item penilaian.\n1. \"Jam Pasir Urutan\": Ronde awal adalah 50, setiap sisa 1 ronde memberikan tambahan 20 poin.\n2. \"Panggilan Jurang\": Mengerahkan 1/2 Awakener yang diperkuat memberikan 250 / 500 poin.\n3. \"Penyelamatan di Alam Ilusi\": Setiap penggunaan 1 Tubuh Gnosis Darurat mengurangi skor investigasi sebesar 20%, dihitung secara perkalian jika dipicu berkali-kali.\n4. \"Pelopor Penjelajah Mimpi\": Bermain untuk pertama kali setiap hari memberikan 500 poin."
   },
   LanguageConfig_DailyChallengeLevel_CN = {Text = "{s1}level"},
   LanguageConfig_DailyChallengeLimitedDoubleLessTip_CN = {
@@ -2171,7 +2203,7 @@ Menghabiskan 1 embrio daging dari tangan, memicu efek tambahan]]
     Text = "Tinggal {s1}<Star> lagi untuk mendapatkan hadiah tahap berikutnya"
   },
   LanguageConfig_DailyChallengeTips_CN = {
-    Text = "Selingan: Semua level Pembangun, level Keterampilan disesuaikan ke level 1. Kekuatan Relik sama dengan kekuatan saat level Penyelidikan Penjaga adalah 1."
+    Text = "Latihan Antarbabak: Semua Tingkat Awakener dan Tingkat Keterampilan disesuaikan ke Tingkat 1, dan kekuatan Relic selaras dengan kekuatan saat Tingkat investigasi Penjaga berada di Tingkat 1."
   },
   LanguageConfig_DailyChallengeTodayRelicGetConfirmButton_CN = {Text = "Konfirmasi"},
   LanguageConfig_DailyChallengeTodayRelicGetTitle_CN = {
@@ -2251,7 +2283,7 @@ Ambil semua yang bisa diambil, tentu saja ambil semuanya.]]
   },
   LanguageConfig_DataStatistics_CN = {Text = "Statistik"},
   LanguageConfig_DataTransmissionTips_CN = {
-    Text = "Mentransfer data, harap tunggu sebentar."
+    Text = "Mentransfer data, silakan tunggu"
   },
   LanguageConfig_DayChallengeOptionalDifficuly1_10_CN = {
     Text = "Musuh Nyawa +750%"
@@ -2428,7 +2460,7 @@ Setiap tetes Perak utama yang Anda sumbangkan sangat berharga. Mereka akan digun
 Semoga Kunci perak membimbing kita.]]
   },
   LanguageConfig_DiamondDonateTipContent_CN = {
-    Text = "<Title:Aturan Donasi>\n·Cairan Sumber yang digunakan melalui 「Donasi Cairan Sumber」 akan dihitung dalam total nilai donasi. \n·Selain itu, cairan sumber yang didonasikan langsung ketika kekurangan 「Perak」 dalam 「Awaken」 juga akan dihitung. \n<Title:Aturan Hadiah>\n·Setiap 1 tetes cairan sumber yang didonasikan akan mendapatkan 1 poin kontribusi. \n·Setiap mencapai 2500 poin kontribusi, akan mendapatkan 1 hadiah khusus. \n·Setiap 20 hadiah akan menjadi satu siklus. \n·Total hadiah dalam setiap siklus mencakup: 「Nuklir Jiwa Asli Murni」×1,「Nuklir Jiwa Asli」×3,「Batu Bijak」×6,「Bulu Pen Duka」×800,「Voucher Hadiah Tak Berwujud」×100,「Cap Segel Seribu Wajah」×5000,「Rose Scrip」×50000000."
+    Text = "<Title:Aturan Donasi>\n·Cairan Sumber yang digunakan melalui \"Donasi Cairan Sumber\" akan dihitung dalam total nilai donasi. \n·Selain itu, cairan sumber yang didonasikan langsung ketika kekurangan \"Perak\" dalam \"Awaken\" juga akan dihitung. \n<Title:Aturan Hadiah>\n·Setiap 1 tetes cairan sumber yang didonasikan akan mendapatkan 1 poin kontribusi. \n·Setiap mencapai 2500 poin kontribusi, akan mendapatkan 1 hadiah khusus. \n·Setiap 20 hadiah akan menjadi satu siklus. \n·Total hadiah dalam setiap siklus mencakup: \"Nuklir Jiwa Asli Murni\"×1,\"Nuklir Jiwa Asli\"×3,\"Batu Bijak\"×6,\"Bulu Pen Duka\"×800,\"Voucher Hadiah Tak Berwujud\"×100,\"Cap Segel Seribu Wajah\"×5000,\"Rose Scrip\"×50000000."
   },
   LanguageConfig_DiamondDonateTipTitle_CN = {Text = "Peraturan"},
   LanguageConfig_DiamondShop_Str_Title_CN = {
@@ -2584,7 +2616,7 @@ Semoga Kunci perak membimbing kita.]]
     Text = "Sisa durasi {s1} lebih dari {s2} hari, tidak dapat dibeli."
   },
   LanguageConfig_EnergyMonthCardRuleContent_CN = {
-    Text = "【Pengantar Pengisian Ulang di Sarung】\nSetiap kali membeli pengisian ulang di sarung, dapatkan segera 「Perak」× 680 dan waktu berlaku pengisian ulang di sarung selama 30 hari.\nSelama waktu berlaku pengisian ulang di sarung, setiap hari dapat mengambil 「Menophin」× 300 dan 「Bulu Pen Duka」× 30 dari kotak surat, reset setiap hari pukul 9 pagi【GMT+8】.\n \n【Catatan Penting】\nJika waktu berlaku pengisian ulang di sarung tersisa ≤180 hari saat melakukan pembelian ulang, maka total waktu berlaku akan diperpanjang.\nKetika waktu berlaku pengisian ulang di sarung tersisa ＞180 hari, pembelian tidak dapat dilakukan lagi.\nJika karena alasan khusus terjadi pembelian ulang, total waktu berlaku tidak dapat diakumulasikan dan 「Perak」× 680 akan dikembalikan langsung.\nPemain yang tidak mengambil 「Menophin」 dan 「Bulu Pen Duka」 selama periode berlaku pengisian ulang di sarung, tidak akan dikembalikan."
+    Text = "【Pengantar Pengisian Ulang di Sarung】\nSetiap kali membeli pengisian ulang di sarung, dapatkan segera \"Perak\"× 680 dan waktu berlaku pengisian ulang di sarung selama 30 hari.\nSelama waktu berlaku pengisian ulang di sarung, setiap hari dapat mengambil \"Menophin\"× 300 dan \"Bulu Pen Duka\"× 30 dari kotak surat, reset setiap hari pukul 9 pagi【GMT+8】.\n \n【Catatan Penting】\nJika waktu berlaku pengisian ulang di sarung tersisa ≤180 hari saat melakukan pembelian ulang, maka total waktu berlaku akan diperpanjang.\nKetika waktu berlaku pengisian ulang di sarung tersisa ＞180 hari, pembelian tidak dapat dilakukan lagi.\nJika karena alasan khusus terjadi pembelian ulang, total waktu berlaku tidak dapat diakumulasikan dan \"Perak\"× 680 akan dikembalikan langsung.\nPemain yang tidak mengambil \"Menophin\" dan \"Bulu Pen Duka\" selama periode berlaku pengisian ulang di sarung, tidak akan dikembalikan."
   },
   LanguageConfig_EnergyMonthCardRuleTitle_CN = {
     Text = "Penjelasan Suplai Internal"
@@ -2618,7 +2650,7 @@ Semoga Kunci perak membimbing kita.]]
     Text = "Masukkan <color=#5EF2FF>nilai fase</color>"
   },
   LanguageConfig_Event_ItemOwnCnt_CN = {
-    Text = "Jumlah yang dimiliki: {s1}"
+    Text = "Sudah dimiliki: {s1}"
   },
   LanguageConfig_Event_ItemUseCancel_CN = {Text = "Batal"},
   LanguageConfig_Event_ItemUseCnt_CN = {
@@ -2817,7 +2849,7 @@ Kamu memperoleh {s1} kartu "{s2}".]]
     Text = "\"Tawil: Pintu Seribu Fenomena\""
   },
   LanguageConfig_FinalBoss_Tips1_CN = {
-    Text = "Bahkan dewa yang maha tahu pun memiliki kelemahan. Menggunakan Posse akan menyebabkan niat-Nya beralih, menyesuaikan strategi dapat lebih efektif mengalahkan-Nya!"
+    Text = "Bahkan dewa yang mahatahu memiliki hal yang tidak dapat ditolak. Menggunakan Posse akan mengubah niat-Nya, sesuaikan strategi untuk menaklukkannya dengan lebih efektif!"
   },
   LanguageConfig_FinalBoss_Tips2_CN = {
     Text = "Memainkan banyak Kartu perintah akan membuat-Nya mempercepat Aksi, bersiaplah lebih awal!"
@@ -2955,7 +2987,7 @@ Kamu memperoleh {s1} kartu "{s2}".]]
   },
   LanguageConfig_Frenzy_CN = {Text = "Hehehe"},
   LanguageConfig_FriendGameCount_CN = {
-    Text = "Pertandingan Persahabatan{s1}<size=24>Undangan untuk {s1} orang</size>"
+    Text = "Pertandingan Persahabatan{s1}<size=24>Undangan</size>"
   },
   LanguageConfig_FriendGameInviteTipsDraft_CN = {
     Text = "Sedang mengundangmu untuk berpartisipasi dalam Mode Pemilihan Giliran…"
@@ -2995,6 +3027,12 @@ Bergabunglah dengan "Malam yang Terlupakan" dan mulailah perjalanan petualanganm
     Text = "Fitur belum selesai"
   },
   LanguageConfig_GMNetText_CN = {Text = "{s1} ms"},
+  LanguageConfig_GMNowVersionShowDirty_CN = {
+    Text = "(Bukan terbaru)"
+  },
+  LanguageConfig_GMNowVersionShow_CN = {
+    Text = "Versi {s1}: <color=#75ecff>{s2}</color>({s3})"
+  },
   LanguageConfig_GMUserIdText_CN = {Text = "UID: {s1}"},
   LanguageConfig_GMVersionText_CN = {Text = "Ver: {s1}"},
   LanguageConfig_GamePassportTip_CN = {
@@ -3009,7 +3047,7 @@ Buka Catatan Perjalanan Tingkat Lanjut
     Text = "Mengubah gender Penjaga menjadi <Blue:\"{s1}\">, dan nikmati cerita permainan."
   },
   LanguageConfig_GenderChangeConfirmFreeTips_CN = {
-    Text = "Modifikasi kali ini gratis, modifikasi berikutnya akan mengonsumsi <Blue:「{s1}」× {s2}>."
+    Text = "Modifikasi kali ini gratis, modifikasi berikutnya akan mengonsumsi <Blue:\"{s1}\"× {s2}>."
   },
   LanguageConfig_GenderChangeConfirmTitle_CN = {
     Text = "Ganti jenis kelamin"
@@ -3059,7 +3097,10 @@ Buka Catatan Perjalanan Tingkat Lanjut
     Text = "Penuhi syarat Upgrade (pilih salah satu)"
   },
   LanguageConfig_GuideNote_CrazyOmen_CN = {
-    Text = "Syarat Peningkatan Pertanda Gila"
+    Text = [[
+[Madness Omen]
+Salah satu Talent Awakener. Setelah ditingkatkan, Awakener akan memperoleh lebih banyak Aliemus awal setiap kali penyelidikan dimulai.
+Syarat Peningkatan:]]
   },
   LanguageConfig_GuideNote_ExplorationProgress_CN = {
     Text = "Progres Pengumpulan Saat Ini"
@@ -3073,14 +3114,48 @@ Buka Catatan Perjalanan Tingkat Lanjut
   LanguageConfig_GuideNote_MoreImprovement_CN = {
     Text = "Peningkatan Lainnya"
   },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_Abyss_CN = {
+    Text = "Sering digunakan di Efek-d regional terlarang"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_CN = {
+    Text = "Susunan tim yang Disarankan"
+  },
+  LanguageConfig_GuideNote_RecTeam_Text_Rec_DailyChallenge_CN = {
+    Text = "Sering digunakan dalam Terjunan gaib"
+  },
   LanguageConfig_GuideNote_RecommendMystic_CN = {
     Text = "Mystic yang Direkomendasikan"
+  },
+  LanguageConfig_GuideNote_Recommend_Attributes_CN = {
+    Text = "Atribut yang direkomendasikan:"
+  },
+  LanguageConfig_GuideNote_ResExploration_MainCopy_CN = {
+    Text = "Penyelidikan"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Achieve_CN = {Text = "Pencapaian"},
+  LanguageConfig_GuideNote_ResExploration_Tag_First_CN = {
+    Text = "Pertama kali menyelesaikan"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Hide_CN = {
+    Text = "Menyembunyikan"
+  },
+  LanguageConfig_GuideNote_ResExploration_Tag_Perfect_CN = {
+    Text = "Tiga Bintang"
+  },
+  LanguageConfig_GuideNote_ResSummary_Achievement_CN = {
+    Text = "Hadiah Prestasi"
+  },
+  LanguageConfig_GuideNote_ResSummary_Infinity_CN = {
+    Text = "Tak terbatas"
+  },
+  LanguageConfig_GuideNote_ResSummary_Shop_CN = {
+    Text = "Penukaran di Toko"
   },
   LanguageConfig_GuideNote_ResetTime_CN = {
     Text = "Waktu Reset"
   },
   LanguageConfig_GuideNote_Rules_Description3_CN = {
-    Text = "<Title:Penguatan Ritual>\n·Pilih seorang Awakener untuk melihat material yang dibutuhkan serta Covenant yang direkomendasikan. Material yang dibutuhkan dihitung berdasarkan material yang dimiliki saat ini dan batas maksimal yang dapat dicapai."
+    Text = "<Title:Memperkuat Ritual Rahasia>\n·Pilih seorang Awakener untuk melihat material yang dibutuhkan, Susunan tim yang direkomendasikan, serta Roda takdir dan Covenant yang disarankan untuk dikenakan. Material yang dibutuhkan dihitung berdasarkan material yang dimiliki saat ini dan batas maksimal yang dapat dicapai saat ini."
   },
   LanguageConfig_GuideNote_Rules_Title1_CN = {
     Text = "Latihan Harian"
@@ -3107,7 +3182,7 @@ Buka Catatan Perjalanan Tingkat Lanjut
     Text = "Ruang Kelas Dimensi Rahasia"
   },
   LanguageConfig_GuideNote_Title2_CN = {
-    Text = "Latihan Harian"
+    Text = "Misi Uji Coba"
   },
   LanguageConfig_GuideNote_Title3_CN = {
     Text = "Latihan Mingguan"
@@ -3144,7 +3219,7 @@ Buka Catatan Perjalanan Tingkat Lanjut
     Text = "Imun terhadap penurunan Arithmetica"
   },
   LanguageConfig_InGameDownloadChecking_CN = {
-    Text = "Sedang memverifikasi sumber daya, harap tunggu...{s1}%"
+    Text = "Sedang memverifikasi sumber daya, harap tunggu…{s1}%"
   },
   LanguageConfig_InGameDownloadReady_CN = {
     Text = "Siap untuk mengunduh sumber daya"
@@ -3365,7 +3440,7 @@ Pergilah, dan kau takkan bisa bertemu dengannya di sini lagi.]]
     Text = "Batas level maksimum ditingkatkan"
   },
   LanguageConfig_LevelSuppression_Description_Detail_CN = {
-    Text = "·Level rekomendasi terutama memberikan standar referensi tingkat kesulitan investigasi ini kepada Penjaga. Jika level rata-rata tim atau level investigasi Penjaga berada di bawah level rekomendasi, mereka mungkin menghadapi tantangan yang lebih besar selama penyelidikan."
+    Text = "·Tingkat Rekomendasi terutama memberikan standar referensi tingkat kesulitan investigasi ini kepada Penjaga. Jika Tingkat rata-rata tim atau Tingkat investigasi Penjaga lebih rendah dari Tingkat Rekomendasi, Penjaga mungkin akan menghadapi tantangan yang lebih besar saat melakukan investigasi."
   },
   LanguageConfig_LevelSuppression_Description_Title_CN = {
     Text = "Tingkat yang Direkomendasikan"
@@ -3639,22 +3714,22 @@ Keberadaan yang lebih penting dari diri sendiri, keberadaan yang lebih penting d
     Text = "Hampir, tinggal sedikit lagi, coba sekali lagi~"
   },
   LanguageConfig_LotteryPhoneticDialogue61_CN = {
-    Text = "Teks sementara"
+    Text = "Hehehehe, orang lemah sepertimu saja berani berharap bisa menguasai Ramuan Mahakuasa?"
   },
   LanguageConfig_LotteryPhoneticDialogue62_CN = {
-    Text = "Teks sementara"
+    Text = "Apa?! Ramuan itu direbut?! Tidak mungkin! Kembali ke sini!"
   },
   LanguageConfig_LotteryPhoneticDialogue63_CN = {
-    Text = "Teks sementara"
+    Text = "Tidak apa-apa. Meski sesekali menempuh jalan yang salah, Pulau Apel yang sudah ditakdirkan itu pasti akan bisa dicapai suatu hari nanti."
   },
   LanguageConfig_LotteryPhoneticDialogue64_CN = {
-    Text = "Teks sementara"
+    Text = "Aku tahu kamu pasti bisa."
   },
   LanguageConfig_LotteryPhoneticDialogue65_CN = {
-    Text = "Teks sementara"
+    Text = "Haaah—belum dapat juga? Cepatlah, aku mau istirahat."
   },
   LanguageConfig_LotteryPhoneticDialogue66_CN = {
-    Text = "Teks sementara"
+    Text = "Ya, ya, aku tahu. Semua yang kamu inginkan akan kuberikan."
   },
   LanguageConfig_LotteryPhoneticDialogue6_CN = {
     Text = "Oh, lumayan beruntung. Tidak seperti Besar John di sebelah, barang-barangku semuanya menekankan efek praktis. Semoga bisa berguna untukmu."
@@ -3894,22 +3969,22 @@ Keberadaan yang lebih penting dari diri sendiri, keberadaan yang lebih penting d
     Text = "Bukan... salah... ku..."
   },
   LanguageConfig_MonsterMeatReaction2_CN = {
-    Text = "Buﾉkan ｲ...驫sa8lahﾃ...P kuｬ..."
+    Text = "Buﾉkan ｲ...§sa8lahﾃ...P kuｬ..."
   },
   LanguageConfig_MonsterMeatReaction3_CN = {
     Text = "Hanya ingin… terus hidup…"
   },
   LanguageConfig_MonsterMeatReaction4_CN = {
-    Text = "Haﾗnyaｸ...ﾎ麤inﾑginw hiｦdup..."
+    Text = "Haﾗnyaｸ...ﾎ¿inﾑginw hiｦdup..."
   },
   LanguageConfig_MonsterMeatTips1_CN = {
-    Text = "GumﾑpalanW dagｦingJ seﾒolahｩ mampﾇu齉 menﾯge7nalﾘ KarﾝtuQ Tuﾱbuhﾏ Terｮjagaﾌ,d naﾙmun3 pengｪenaﾔlan龥 berﾈlebihanG akanｽ mengﾈ-Corrosion kesadarannya..."
+    Text = "GumﾑpalanW dagｦingJ seﾒolahｩ mampﾇuæ menﾯge7nalﾘ KarﾝtuQ Tuﾱbuhﾏ Terｮjagaﾌ,d naﾙmun3 pengｪenaﾔlan† berﾈlebihanG akanｽ mengﾈ-Corrosion kesadarannya..."
   },
   LanguageConfig_MonsterMeatTips2_CN = {
     Text = "Gumpalan daging sepertinya mampu mengenali Kartu Tubuh Terjaga, namun pengenalan yang berlebihan akan meng-Corrosion kesadarannya…"
   },
   LanguageConfig_MonsterMeat_Bubble1_CN = {
-    Text = "Bisﾐa4Pｾ......diﾙmaﾙkanq齉ｪ......nの東鬱ｿ7nyaｪ"
+    Text = "Bisﾐa4Pｾ......diﾙmaﾙkanqæｪ......nのþðｿ7nyaｪ"
   },
   LanguageConfig_MonsterMeat_Bubble2_CN = {
     Text = "Bisa… dimakan… sesuatu"
@@ -4752,6 +4827,75 @@ Keberadaan yang lebih penting dari diri sendiri, keberadaan yang lebih penting d
   LanguageConfig_Monster_NewUnit5_EndBoss_Tips2_CN = {
     Text = "Memainkan kartu perintah akan memasuki celah dimensi, dan memberikan kartu dengan nama yang sama\"Serpihan Takdir\". Kumpulkan Serpihan Takdir, dan biarkan Arachne memperbaiki takdir yang terdistorsi ini!"
   },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken1_CN = {
+    Text = "Kunci Iblis rusak parah!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken2_CN = {
+    Text = "Bulu Keadilan rusak parah!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken3_CN = {
+    Text = "Mata Pemusnah rusak parah!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken4_CN = {
+    Text = "Benang Takdir rusak parah!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Broken5_CN = {
+    Text = "Cermin Peramal rusak parah!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble1_CN = {
+    Text = "Persembahkan ibadah, persembahkan sumpah… kalian akan terkubur dalam arus!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble2_CN = {
+    Text = "Harta… semuanya milikku… kekuatanku!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble3_CN = {
+    Text = "Biarkan aku mengunyahmu dengan puas!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble4_CN = {
+    Text = "Renungkanlah di dalam perutku!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Bubble5_CN = {
+    Text = "Caro-ku, harta-ku, kekuatan-ku!! Kembalikan semuanya, kembalikan semuanya padaku!!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt1_CN = {
+    Text = "Kunci Iblis rusak!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt2_CN = {
+    Text = "Bulu Keadilan rusak!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt3_CN = {
+    Text = "Mata Pemusnah rusak!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt4_CN = {
+    Text = "Benang Takdir rusak!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Hurt5_CN = {
+    Text = "Cermin Peramal rusak!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Name_CN = {
+    Text = "Lu@1·Shako@3"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips1_CN = {
+    Text = "Musuh melancarkan Ambush yang sangat cepat! Blokir serangan musuh untuk mencegah musuh menambah Tabungan kekuatan!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips2_CN = {
+    Text = "Musuh telah merebut kekuatan harta yang dahsyat! Hancurkan harta tersebut untuk menstabilkan situasi!"
+  },
+  LanguageConfig_Monster_NewUnit6_EndBoss_Tips3_CN = {
+    Text = "Efek \"Buah Godaan\" telah dihapus, namun dingin yang Scathe pun mulai menyebar… Akhiri pertempuran ini secepatnya!"
+  },
+  LanguageConfig_Monster_NewUnit6_N_Bless_CN = {
+    Text = "Berkah\"Kesenangan\", berbeda dengan milik peri penipu."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble1_CN = {
+    Text = "Tak seorang pun bisa luput dari penghakiman nasib—bahkan nasib itu sendiri."
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Bubble2_CN = {
+    Text = "Ayo, anak-anak, pegang Benang Sutra—biarkan tragedi akbar ini dimulai!"
+  },
+  LanguageConfig_Monster_NewUnit7_Nefraea_Tips1_CN = {
+    Text = "Awas! Kerusakan yang tidak berhasil ditangkis akan disertai Penghakiman Takdir!"
+  },
   LanguageConfig_Monster_O01_SideDia1_CN = {Text = "zzzZZZZ..."},
   LanguageConfig_Monster_O01_SideDia2_CN = {
     Text = "*&...%￥...@...&......zzzzZZZZ......"
@@ -4800,7 +4944,7 @@ Keberadaan yang lebih penting dari diri sendiri, keberadaan yang lebih penting d
     Text = "\"Anak Suci · Malam Putih\" akan segera melepaskan \"Hati Suci\"! Meng-play Kartu perintah akan membuatnya semakin Kegilaan, bertindaklah dengan hati-hati!"
   },
   LanguageConfig_Monster_Pollux_bubble_tips_02_CN = {
-    Text = "「Putra Suci·Malam Putih」 akan menanggung setiap \"Tanda Dosa\" yang dihasilkan dari setiap tindakan, dan efek penghapusan \"Kambing Hitam\" berkurang setengahnya."
+    Text = "\"Putra Suci·Malam Putih\" akan menanggung setiap \"Tanda Dosa\" yang dihasilkan dari setiap tindakan, dan efek penghapusan \"Kambing Hitam\" berkurang setengahnya."
   },
   LanguageConfig_Monster_Pollux_bubble_tips_03_CN = {
     Text = "Sakit sedang menunggu untuk dilampiaskan… \"Hati Suci\" mungkin bisa menjadi jalan keluarnya."
@@ -4983,7 +5127,7 @@ Keberadaan yang lebih penting dari diri sendiri, keberadaan yang lebih penting d
     Text = "Tersisa {s1} hari"
   },
   LanguageConfig_MonthCardRuleText_CN = {
-    Text = "<Title:【Pengantar Pengamatan Fase Bulan】>\n· Setiap pembelian Pengamatan Fase Bulan, dapat langsung memperoleh「Perak」× 300 dan izin Pengamatan Fase Bulan selama 30 hari.\n· Selama waktu efektif Pengamatan Fase Bulan, login harian dapat mengklaim「Perak」× 200. (Diperbarui setiap hari pada pukul 9 pagi【GMT+8】)\n\n\n<Title:【Catatan Penting】>\n· Perpanjangan waktu efektif dapat dilakukan jika sisa waktu efektif Pengamatan Fase Bulan ≤ 150 hari.\n· Selama periode efektif Pengamatan Fase Bulan,「Perak」yang tidak diklaim karena tidak login oleh Penjaga tidak akan dikembalikan."
+    Text = "<Title:【Pengantar Pengamatan Fase Bulan】>\n· Setiap pembelian Pengamatan Fase Bulan, dapat langsung memperoleh\"Perak\"× 300 dan izin Pengamatan Fase Bulan selama 30 hari.\n· Selama waktu efektif Pengamatan Fase Bulan, login harian dapat mengklaim\"Perak\"× 200. (Diperbarui setiap hari pada pukul 9 pagi【GMT+8】)\n\n\n<Title:【Catatan Penting】>\n· Perpanjangan waktu efektif dapat dilakukan jika sisa waktu efektif Pengamatan Fase Bulan ≤ 150 hari.\n· Selama periode efektif Pengamatan Fase Bulan,\"Perak\"yang tidak diklaim karena tidak login oleh Penjaga tidak akan dikembalikan."
   },
   LanguageConfig_MoppingUp_lock_Warn_CN = {
     Text = "Penyelidikan Tingkat 2 Membuka Penyelidikan Cepat"
@@ -5169,7 +5313,7 @@ Setiap giliran dimulai akan menarik 5 kartu, ketika kartu yang dipegang mencapai
     Text = "Sudah memberikan like kepada lawan"
   },
   LanguageConfig_PVPInstructions_CN = {
-    Text = "<Title:【Traphase】>\n· Mode Traphase adalah fitur tambahan dari 《Morimens》, di mana setiap musim, setiap kartu dan mekanisme permainan secara keseluruhan mungkin akan mengalami perubahan besar untuk menciptakan lingkungan permainan yang lebih seimbang dan menarik. Oleh karena itu, mohon berhati-hati dalam menginvestasikan sumber daya untuk membuka konten permainan Traphase.\n<Title:【Pencocokan】>\n· Traphase adalah permainan dua pemain, yang memerlukan fungsi pencocokan untuk menunggu beberapa saat guna mencari lawan, fungsi pencocokan akan memprioritaskan pencarian lawan yang seimbang untuk bertanding denganmu.\n·Pencocokan sinkron: Penjaga dapat mencentang 「Mode Pra-konstruksi」 dan 「Mode Seleksi Bergilir」 secara bersamaan untuk mencocokkan beberapa mode, yang dapat secara efektif mempersingkat waktu tunggu pencocokan lawan.\n·Pencocokan presisi: Mengaktifkan pengaturan ini akan mencari lawan yang lebih seimbang, tetapi akan memperpanjang waktu tunggu pencocokan. Menonaktifkan pengaturan ini akan mempersingkat waktu tunggu pencocokan, tetapi lawan mungkin kurang seimbang.\n·Lawan simulasi: Mengaktifkan pengaturan ini akan memungkinkan pencocokan untuk mengalokasikan lawan simulasi sesuai situasi, yang akan mempersingkat waktu tunggu pencocokan. Menonaktifkan pengaturan ini hanya akan mengalokasikan lawan manusia saat pencocokan, yang akan memperpanjang waktu tunggu pencocokan.\n<Title:【Peringkat Poin】>\n·Aturan skor: Poin awal adalah 0, Penjaga dapat memperoleh poin melalui pertandingan pencocokan.\n·Perubahan skor: Ketika skor kedua belah pihak sama, pihak yang menang akan mendapatkan 5% dari total poin sebagai poin, sedangkan pihak yang kalah akan kehilangan poin yang setara.\n·Perlindungan pemula: Ketika poin di bawah 1500, kemenangan akan memberikan lebih banyak poin, dan kekalahan akan mengurangi poin lebih sedikit.\n·Tantangan lawan kuat: Mendapatkan lebih banyak poin ketika mengalahkan lawan kuat, dan kehilangan lebih sedikit poin ketika kalah dari lawan kuat. Mendapatkan lebih sedikit poin ketika mengalahkan lawan lemah.\n·Poin independen: 「Mode Pra-konstruksi」 dan 「Mode Seleksi Bergilir」 masing-masing memiliki poin independen, tetapi keduanya menggunakan aturan poin yang sama seperti di atas.\n<Title:【Pembaruan Musim】>\n·Reset musim: Biasanya, musim akan direset setiap 28 hari. Setelah direset, bagian poin semua orang yang melebihi 3000 akan dikurangi setengah.\n·Peringkat musim: 「Mode Pra-konstruksi」 dan 「Mode Seleksi Bergilir」 masing-masing memiliki musim dan peringkat musim independen, hadiah peringkat musim akan dihitung pada setiap akhir musim.\n·Syarat peringkat: Berpartisipasi dalam satu pertandingan dalam musim saat ini sudah cukup untuk masuk ke peringkat musim mode yang sesuai, dengan skor tertinggi sepanjang musim sebagai dasar peringkat. Memenangkan satu pertandingan dalam musim saat ini sudah cukup untuk menerima hadiah berdasarkan peringkat musim saat akhir musim.\n·Misi musim: 「Mode Pra-konstruksi」 dan 「Mode Seleksi Bergilir」 keduanya memiliki misi musim, menyelesaikan misi musim dapat memberikan hadiah yang melimpah. Misi musim akan direset setiap kali musim diperbarui.\n<Title:【Mode Pra-konstruksi】>\n· 「Mode Pra-konstruksi」 adalah mode dasar Traphase, menggunakan formasi yang telah disiapkan sebelumnya untuk bertanding melawan lawan, sebelum pencocokan perlu memilih formasi sendiri untuk bertanding melawan lawan dengan formasi yang tidak diketahui.\n<Title:【Mode Seleksi Bergilir】>\n·「Mode Seleksi Bergilir」 adalah mode lanjutan Traphase, tidak perlu menyusun tim terlebih dahulu untuk melakukan pencocokan, sebelum pertempuran dimulai kedua belah pihak perlu memilih secara bergiliran dari kumpulan kartu yang berisi Awakener, Roda Takdir, dan Posse untuk membangun formasi mereka dan bertanding.\n· Dalam setiap pertandingan, sistem akan secara acak memilih satu Relic yang akan berlaku selama pertempuran."
+    Text = "<Title:【Traphase】>\n· Mode Traphase adalah fitur tambahan dari \"Morimens\", di mana setiap musim, setiap kartu dan mekanisme permainan secara keseluruhan mungkin akan mengalami perubahan besar untuk menciptakan lingkungan permainan yang lebih seimbang dan menarik. Oleh karena itu, mohon berhati-hati dalam menginvestasikan sumber daya untuk membuka konten permainan Traphase.\n<Title:【Pencocokan】>\n· Traphase adalah permainan dua pemain, yang memerlukan fungsi pencocokan untuk menunggu beberapa saat guna mencari lawan, fungsi pencocokan akan memprioritaskan pencarian lawan yang seimbang untuk bertanding denganmu.\n·Pencocokan sinkron: Penjaga dapat mencentang \"Mode Pra-konstruksi\" dan \"Mode Seleksi Bergilir\" secara bersamaan untuk mencocokkan beberapa mode, yang dapat secara efektif mempersingkat waktu tunggu pencocokan lawan.\n·Pencocokan presisi: Mengaktifkan pengaturan ini akan mencari lawan yang lebih seimbang, tetapi akan memperpanjang waktu tunggu pencocokan. Menonaktifkan pengaturan ini akan mempersingkat waktu tunggu pencocokan, tetapi lawan mungkin kurang seimbang.\n·Lawan simulasi: Mengaktifkan pengaturan ini akan memungkinkan pencocokan untuk mengalokasikan lawan simulasi sesuai situasi, yang akan mempersingkat waktu tunggu pencocokan. Menonaktifkan pengaturan ini hanya akan mengalokasikan lawan manusia saat pencocokan, yang akan memperpanjang waktu tunggu pencocokan.\n<Title:【Peringkat Poin】>\n·Aturan skor: Poin awal adalah 0, Penjaga dapat memperoleh poin melalui pertandingan pencocokan.\n·Perubahan skor: Ketika skor kedua belah pihak sama, pihak yang menang akan mendapatkan 5% dari total poin sebagai poin, sedangkan pihak yang kalah akan kehilangan poin yang setara.\n·Perlindungan pemula: Ketika poin di bawah 1500, kemenangan akan memberikan lebih banyak poin, dan kekalahan akan mengurangi poin lebih sedikit.\n·Tantangan lawan kuat: Mendapatkan lebih banyak poin ketika mengalahkan lawan kuat, dan kehilangan lebih sedikit poin ketika kalah dari lawan kuat. Mendapatkan lebih sedikit poin ketika mengalahkan lawan lemah.\n·Poin independen: \"Mode Pra-konstruksi\" dan \"Mode Seleksi Bergilir\" masing-masing memiliki poin independen, tetapi keduanya menggunakan aturan poin yang sama seperti di atas.\n<Title:【Pembaruan Musim】>\n·Reset musim: Biasanya, musim akan direset setiap 28 hari. Setelah direset, bagian poin semua orang yang melebihi 3000 akan dikurangi setengah.\n·Peringkat musim: \"Mode Pra-konstruksi\" dan \"Mode Seleksi Bergilir\" masing-masing memiliki musim dan peringkat musim independen, hadiah peringkat musim akan dihitung pada setiap akhir musim.\n·Syarat peringkat: Berpartisipasi dalam satu pertandingan dalam musim saat ini sudah cukup untuk masuk ke peringkat musim mode yang sesuai, dengan skor tertinggi sepanjang musim sebagai dasar peringkat. Memenangkan satu pertandingan dalam musim saat ini sudah cukup untuk menerima hadiah berdasarkan peringkat musim saat akhir musim.\n·Misi musim: \"Mode Pra-konstruksi\" dan \"Mode Seleksi Bergilir\" keduanya memiliki misi musim, menyelesaikan misi musim dapat memberikan hadiah yang melimpah. Misi musim akan direset setiap kali musim diperbarui.\n<Title:【Mode Pra-konstruksi】>\n· \"Mode Pra-konstruksi\" adalah mode dasar Traphase, menggunakan formasi yang telah disiapkan sebelumnya untuk bertanding melawan lawan, sebelum pencocokan perlu memilih formasi sendiri untuk bertanding melawan lawan dengan formasi yang tidak diketahui.\n<Title:【Mode Seleksi Bergilir】>\n·\"Mode Seleksi Bergilir\" adalah mode lanjutan Traphase, tidak perlu menyusun tim terlebih dahulu untuk melakukan pencocokan, sebelum pertempuran dimulai kedua belah pihak perlu memilih secara bergiliran dari kumpulan kartu yang berisi Awakener, Roda Takdir, dan Posse untuk membangun formasi mereka dan bertanding.\n· Dalam setiap pertandingan, sistem akan secara acak memilih satu Relic yang akan berlaku selama pertempuran."
   },
   LanguageConfig_PVPMatchDefeat_CN = {
     Text = "Kekalahan dalam pertandingan"
@@ -5207,6 +5351,12 @@ Setiap giliran dimulai akan menarik 5 kartu, ketika kartu yang dipegang mencapai
   LanguageConfig_PVPSettleAccelerateField_CN = {
     Text = "Pengalaman Penjaga Dipercepat"
   },
+  LanguageConfig_PVPSpectateAttentionBtnUnClickableStateTips_CN = {
+    Text = "Kamu sudah mengikuti pemain ini"
+  },
+  LanguageConfig_PVPSpectateGoodBtnUnClickableStateTips_CN = {
+    Text = "Kamu sudah menyukai pemain ini"
+  },
   LanguageConfig_PVPTargetErrorTips_CN = {
     Text = "Target keterampilan salah, silakan pilih target lagi."
   },
@@ -5223,7 +5373,7 @@ Setiap giliran dimulai akan menarik 5 kartu, ketika kartu yang dipegang mencapai
     Text = "Kucing Sekolah Mythag"
   },
   LanguageConfig_PVPTraning_ResetCooldown_CN = {
-    Text = "Fungsi reset sedang dalam masa cooldown, silakan coba lagi nanti."
+    Text = "Fungsi reset sedang cooldown, silakan coba lagi nanti"
   },
   LanguageConfig_PVPWinningStreak_CN = {
     Text = "Kemenangan berturut-turut"
@@ -5268,7 +5418,7 @@ Setiap giliran dimulai akan menarik 5 kartu, ketika kartu yang dipegang mencapai
     Text = "Dalam antrian"
   },
   LanguageConfig_PasswordBattleRuleTips_CN = {
-    Text = "· Perjanjian Rahasia: Setelah membuat pertarungan, kamu dapat mengirimkan <color=#5EF2FF>nilai fase</color> melalui media sosial atau aplikasi pesan untuk mengundang orang lain. Penjaga lain dapat bergabung dengan pertarunganmu dengan memasukkan <color=#5EF2FF>nilai fase</color>. Karena kamu hanya dapat bertarung dengan satu orang pada satu waktu, kuota pertarungan berlaku siapa cepat dia dapat. Setelah pertarungan berhasil dimulai, Penjaga lain yang diundang akan ditolak.\n· Menolak Pertarungan: Jika bertemu Penjaga yang tidak ingin kamu lawan, pembuat juga dapat menolak bertarung dengannya. Jika terlalu sering menolak, akan muncul peringatan blokir. Kamu dapat memblokir untuk mencegahnya bergabung dengan pertarunganmu hingga blokir dicabut."
+    Text = "·Pertempuran Kata Sandi: Setelah membuat pertempuran, kamu dapat mengirimkan Undangan ke grup dengan membagikan <color=#5EF2FF>Nilai Fase</color> di media sosial atau aplikasi pesan. Penjaga lain dapat memasukkan <color=#5EF2FF>Nilai Fase</color> untuk bergabung ke pertempuranmu. Karena hanya dapat bertarung dengan satu orang dalam satu waktu, slot pertempuran berlaku siapa cepat dia dapat. Setelah pertempuran berhasil dimulai, Penjaga lain yang menerima undangan akan ditolak.\n·Tolak Pertempuran: Jika bertemu Penjaga yang tidak ingin kamu ajak bertarung, pembuat pertempuran juga dapat menolak untuk bertarung dengannya. Menolak terlalu banyak akan memunculkan Petunjuk pemblokiran. Kamu dapat mencegah mereka bergabung ke pertempuranmu dengan memblokirnya hingga pemblokiran dibuka."
   },
   LanguageConfig_PasswordBattle_CN = {
     Text = "Pertempuran Kata Sandi"
@@ -5786,8 +5936,19 @@ Dapat menerima semua hadiah tepat waktu]]
   LanguageConfig_PvpOnlyKeeperSkillClickTips_CN = {
     Text = "Kunci Geng ini adalah kunci khusus untuk \"Traphase\", tidak dapat digunakan dalam penyelidikan"
   },
+  LanguageConfig_PvpRecoverHideBtnText_CN = {Text = "Pulihkan"},
   LanguageConfig_PvpRuleTipsCreationTitle_CN = {
     Text = "[Kreasi Pilihan Giliran]"
+  },
+  LanguageConfig_PvpSpectateExitBtn_CN = {
+    Text = "Keluar dari mode menonton"
+  },
+  LanguageConfig_PvpSpectateWaitTip_CN = {
+    Text = "Sedang memasuki mode menonton…"
+  },
+  LanguageConfig_PvpSpectateWaitTitle_CN = {Text = "Menonton"},
+  LanguageConfig_PvpSpectateWatchingTip_CN = {
+    Text = "Sedang menonton"
   },
   LanguageConfig_PvpTaskViewTitle_CN = {
     Text = "Catatan Pertandingan Catur"
@@ -5804,7 +5965,7 @@ Dapat menerima semua hadiah tepat waktu]]
     Text = "Pasti Bunuh"
   },
   LanguageConfig_QuantityHeld_CN = {
-    Text = "Jumlah yang dimiliki: {s1}"
+    Text = "Sudah dimiliki: {s1}"
   },
   LanguageConfig_QuestionnaireEmailSender_CN = {
     Text = "Bagian Urusan Universitas Mythag"
@@ -5829,7 +5990,7 @@ Dapat menerima semua hadiah tepat waktu]]
     Text = "Spesifikasi Ruang Elegan"
   },
   LanguageConfig_RailWayLevelAdjustmentTipsContent_CN = {
-    Text = "Di dalam \"Kereta Kesukacitaan yang Melaju Kencang\" terdapat mekanisme kompensasi tingkat, dengan aturan sebagai berikut: \n  · Dalam tim penyelidikan, Awakener yang tingkatnya kurang dari 60 akan dikompensasi hingga tingkat 60 dalam tantangan ini. \n  · Dalam tim penyelidikan, Awakener yang tingkat keterampilannya kurang dari 5 akan dikompensasi hingga tingkat 5 dalam tantangan ini. \n  · Dalam tim penyelidikan, Awakener yang memiliki \"Madness Omen\" kurang dari 6 akan dikompensasi hingga tingkat 6 dalam tantangan ini. \n  · Dalam tim penyelidikan, Awakener yang memiliki \"Soulforge Aptitude\" kurang dari 5 akan dikompensasi hingga tingkat 5 dalam tantangan ini. \n  · Jika tingkat Penjaga kurang dari 60, maka dalam tantangan ini akan dikompensasi hingga tingkat 60."
+    Text = "Dalam \"Kereta Kesukacitaan yang Melaju Kencang\" terdapat mekanisme kompensasi Tingkat. Rinciannya sebagai berikut:\n  ·Awakener dalam tim Operasi yang Tingkatnya di bawah 60 akan mendapat kompensasi hingga Tingkat 60 untuk tantangan ini.\n  ·Awakener dalam tim Operasi yang Tingkat skill-nya di bawah 5 akan mendapat kompensasi hingga Tingkat 5 untuk tantangan ini.\n  ·Awakener dalam tim Operasi yang \"Madness Omen\"-nya di bawah Tingkat 6 akan mendapat kompensasi hingga Tingkat 6 untuk tantangan ini.\n  ·Awakener dalam tim Operasi yang \"Soulforge Aptitude\"-nya di bawah Tingkat 5 akan mendapat kompensasi hingga Tingkat 5 untuk tantangan ini.\n  ·Jika Tingkat Penjaga di bawah 60, akan mendapat kompensasi hingga Tingkat 60 untuk tantangan ini."
   },
   LanguageConfig_RailWayLevelAdjustmentTipsTitle_CN = {
     Text = "Kompensasi Tingkat"
@@ -5848,19 +6009,19 @@ Dapat menerima semua hadiah tepat waktu]]
   },
   LanguageConfig_RailWayResonanceRuleContent_CN = {
     Text = [[
-1.Di "Kereta Kesukacitaan yang Melaju Kencang" terdapat penguatan resonansi yang lebih kaya, untuk memberikan bantuan kuat kepada Penjaga dalam tantangan. 
-2.Di "Mengabadikan Momen di Sepanjang Perjalanan" dapat memperoleh bahan peningkatan resonansi, menghabiskan bahan dapat mengaktifkan efek resonansi. 
-3.Setiap tahap akan ada acara resonansi operasi, setelah memasuki acara resonansi operasi akan mendapatkan efek resonansi kuat dari bab yang sesuai, efek resonansi ini akan bertahan hingga akhir seluruh penyelidikan. 
-4.Efek resonansi yang diperoleh di "Bantuan Kecil dari "N"" akan bertahan dari awal penyelidikan hingga akhir penyelidikan.]]
+1, "Kereta Kesukacitaan yang Melaju Kencang" memiliki lebih banyak peningkatan Resonansi untuk memberikan bantuan kuat kepada para Penjaga selama tantangan.
+2, Material Peningkatan Resonansi dapat diperoleh melalui "Mengabadikan Momen di Sepanjang Perjalanan". Gunakan material untuk mengaktifkan Efek Resonansi.
+3, Setiap tahap memiliki peristiwa Resonansi Operasi. Setelah memasuki peristiwa Resonansi Operasi, kamu akan memperoleh Efek Resonansi kuat yang sesuai dengan bab tersebut. Efek Resonansi ini akan bertahan hingga Operasi berakhir.
+4, Efek Resonansi yang diperoleh dari "Bantuan Kecil "N"" akan bertahan sejak Operasi dimulai hingga berakhir.]]
   },
   LanguageConfig_RailWayRulesContentV2_CN = {
-    Text = "<Title:Pengenalan Gameplay>\n1、Kereta Kesukacitaan yang Melaju Kencang adalah mode tantangan berkelanjutan yang menggunakan aturan \"Bab Bintang\". Para Penjaga akan terus-menerus menantang bos akhir yang muncul dalam berbagai Operasi di tengah pertemuan acak yang beragam!\n2、Batas kepemilikan Relic dalam gameplay ini dapat ditingkatkan hingga maksimal 36 buah.\n3、Selama tantangan, kamu dapat memiliki dan memperkuat 3 efek \"Resonansi\" kuat dari berbagai Operasi secara bersamaan.\n4、Setiap 1 kali penggunaan Tubuh Gnosis Darurat akan mengurangi 20% Poin VIP yang diperoleh dari tantangan ini.\n5、Mendukung keluar di tengah jalan dengan menyimpan progres, namun status tim tidak akan diperbarui secara sinkron mengikuti perubahan pengembangan eksternal. Progres disimpan paling lama hingga 7 hari setelah tantangan terakhir; jika tidak dilanjutkan selama masa penyimpanan, dianggap menyerah dan progres tidak lagi disimpan.\n\n<Title:Kompensasi Tingkat>\nBerpartisipasi dalam \"Keberangkatan Kereta\" akan mendapatkan kompensasi tingkat, dengan aturan sebagai berikut:\n  ·Awakener dalam tim investigasi yang tingkatnya belum mencapai 60 akan dikompensasi hingga tingkat 60 dalam tantangan ini.\n  ·Awakener dalam tim investigasi yang tingkat skillnya belum mencapai 5 akan dikompensasi hingga tingkat 5 dalam tantangan ini.\n  ·Awakener dalam tim investigasi yang \"Madness Omen\"-nya belum mencapai tingkat 6 akan dikompensasi hingga tingkat 6 dalam tantangan ini.\n  ·Awakener dalam tim investigasi yang \"Soulforge Aptitude\"-nya belum mencapai tingkat 5 akan dikompensasi hingga tingkat 5 dalam tantangan ini.\n  ·Jika tingkat Penjaga belum mencapai 60, dalam tantangan ini akan dikompensasi hingga tingkat 60.\n\n<Title:Fase Tingkat>\n1、Satu kali tantangan dibagi menjadi tiga fase, tema musuh dan efek resonansi setiap fase akan dibangkitkan secara acak dalam rentang yang sesuai:\n  ·Fase Pertama: Sesuai dengan konten bab satu hingga empat \"Bab Lupakan\".\n  ·Fase Kedua: Sesuai dengan konten bab lima hingga delapan \"Bab Lupakan\".\n  ·Fase Ketiga: Sesuai dengan konten bab satu hingga empat \"Bab Bintang\".\n ·Dalam mode Kegilaan, setelah menyelesaikan tantangan fase ketiga akan ada tambahan tantangan bos akhir fase keempat yaitu \"Tawil\".\n2、Setelah mengalahkan bos fase, kamu dapat memilih satu dari 3 \"Pendulum waktu\" acak.\n\n<Title:Kesulitan dan Relic Awal>\nTantangan ini memiliki tiga tingkat kesulitan, masing-masing kesulitan memiliki hadiah tingkat dan Relic awal yang berbeda. Para Penjaga dapat melihat informasi detail sebelum memilih tingkat kesulitan tantangan.\n\n<Title:Hadiah Tingkat>\n1、Dengan mengalahkan Elite dan bos di berbagai kesulitan, kamu dapat memperoleh Poin VIP. Poin VIP digunakan untuk meningkatkan tingkat Spesifikasi Ruang Elegan guna mendapatkan hadiah.\n  ·Fase Pertama: Kalahkan Elite/Bos mendapatkan Poin VIP ×25/75\n  ·Fase Kedua: Kalahkan Elite/Bos mendapatkan Poin VIP ×50/150\n  ·Fase Ketiga: Kalahkan Elite/Bos mendapatkan Poin VIP ×75/225\n2、Semakin tinggi kesulitan tantangan, semakin banyak Poin VIP yang akan diperoleh.\n  ·[Keras]: Poin VIP yang diperoleh dari menyelesaikan tiga fase meningkat 150%\n\n  ·[Kegilaan]: Poin VIP yang diperoleh dari menyelesaikan tiga fase meningkat 400%\n ·Setelah mengalahkan bos akhir \"Tawil\", dapat memperoleh tambahan Poin VIP × 1500.\n\n<Title:Pembaruan Musim>\n1、Daftar Tamu VIP akan mencatat Penjaga yang berprestasi dalam tantangan. Penjaga yang menantang minimal 1 kali dalam setiap musim dan berhasil mendapatkan Poin VIP dapat masuk ke Daftar Tamu VIP.\n2、Peringkat musim Daftar Tamu VIP didasarkan pada Poin VIP terbanyak yang diperoleh dalam satu kali tantangan dan jumlah \"ronde\" paling sedikit yang digunakan. Tantangan dapat diulang untuk meningkatkan peringkat.\n3、Setelah musim berakhir, hadiah peringkat Daftar Tamu VIP musim ini akan diselesaikan melalui email.\n4、Setiap musim akan memiliki Misi Musim, menyelesaikan Misi Musim akan mendapatkan hadiah yang melimpah. Misi Musim akan direset setiap kali musim diperbarui.\n5、Saat pergantian musim, tingkat yang masih dalam pertempuran dapat langsung menyelesaikan Misi Musim terbaru setelah menyelesaikan tantangan, namun tidak dapat masuk ke Daftar Tamu VIP."
+    Text = "<Title:Pengantar Gameplay>\n1, \"Kereta Kesukacitaan yang Melaju Kencang\" adalah mode tantangan beruntun yang menggunakan aturan \"Bab Bintang\". Penjaga akan menghadapi secara beruntun para Pemimpin terakhir yang pernah muncul dalam berbagai Operasi, melalui serangkaian pertemuan acak yang beragam!\n2, Batas maksimum Relic yang dapat dimiliki dalam gameplay ini dapat ditingkatkan hingga 36.\n3, Selama tantangan, kamu dapat memiliki dan Memperkuat Efek \"Resonansi\" kuat dari 3 jenis Operasi sekaligus.\n4, Setiap kali menggunakan Tubuh Gnosis Darurat, Poin VIP yang diperoleh dalam tantangan ini akan berkurang 20%.\n5, Kamu dapat keluar di tengah tantangan dan Retain progres, tetapi Negara tim tidak akan diperbarui mengikuti perubahan pengembangan dari luar. Progres hanya dapat Retain hingga 7 hari setelah tantangan terakhir. Jika tidak melanjutkan tantangan selama periode tersebut, tantangan dianggap dibatalkan dan progres tidak akan Retain.\n\n<Title:Kompensasi Tingkat>\nBerpartisipasi dalam \"Keberangkatan Kereta\" akan memberikan kompensasi Tingkat. Rinciannya sebagai berikut:\n  ·Awakener dalam tim Operasi yang Tingkatnya di bawah 60 akan mendapat kompensasi hingga Tingkat 60 untuk tantangan ini.\n  ·Awakener dalam tim Operasi yang Tingkat skill-nya di bawah 5 akan mendapat kompensasi hingga Tingkat 5 untuk tantangan ini.\n  ·Awakener dalam tim Operasi yang \"Madness Omen\"-nya di bawah Tingkat 6 akan mendapat kompensasi hingga Tingkat 6 untuk tantangan ini.\n  ·Awakener dalam tim Operasi yang \"Soulforge Aptitude\"-nya di bawah Tingkat 5 akan mendapat kompensasi hingga Tingkat 5 untuk tantangan ini.\n  ·Jika Tingkat Penjaga di bawah 60, akan mendapat kompensasi hingga Tingkat 60 untuk tantangan ini.\n\n<Title:Tahap Tingkat>\n1, Satu tantangan terdiri dari tiga tahap. Musuh bertema dan Efek Resonansi setiap tahap akan muncul secara acak dalam cakupan yang sesuai:\n  ·Tahap pertama: Sesuai dengan isi Bab 1 hingga 4 \"Bab Lupakan\".\n  ·Tahap kedua: Sesuai dengan isi Bab 5 hingga 8 \"Bab Lupakan\".\n  ·Tahap ketiga: Sesuai dengan isi Bab 1 hingga 4 \"Bab Bintang\".\n ·Pada kesulitan Kegilaan, setelah menyelesaikan tahap ketiga, kamu akan menghadapi Pemimpin terakhir tahap keempat, \"Tawil\".\n2, Setelah mengalahkan Pemimpin tahap, kamu dapat memilih 1 dari 3 \"Pendulum waktu\" acak untuk diperoleh.\n\n<Title:Kesulitan dan Relic Awal>\nTantangan ini memiliki tiga tingkat kesulitan. Setiap tingkat kesulitan memiliki hadiah Tingkat dan Relic awal yang berbeda. Para Penjaga dapat melihat informasi detail sebelum memilih tingkat kesulitan tantangan.\n\n<Title:Hadiah Tingkat>\n1, Kalahkan Elite dan Pemimpin pada setiap tingkat kesulitan untuk memperoleh Poin VIP. Poin VIP digunakan untuk meningkatkan Tingkat \"Spesifikasi Ruang Elegan\" demi mendapatkan hadiah.\n  ·Tahap pertama: Kalahkan Elite/Pemimpin untuk memperoleh Poin VIP ×25/75 \n  ·Tahap kedua: Kalahkan Elite/Pemimpin untuk memperoleh Poin VIP ×50/150 \n  ·Tahap ketiga: Kalahkan Elite/Pemimpin untuk memperoleh Poin VIP ×75/225 \n2, Semakin tinggi tingkat kesulitan tantangan, semakin banyak Poin VIP yang akan diperoleh.\n  ·[Kesulitan Keras]: Poin VIP yang diperoleh setelah menyelesaikan tiga tahap meningkat 150% \n\n  ·[Kesulitan Kegilaan]: Poin VIP yang diperoleh setelah menyelesaikan tiga tahap meningkat 400%\n ·Setelah mengalahkan Pemimpin terakhir \"Tawil\", kamu akan memperoleh tambahan Poin VIP × 1500.\n\n<Title:Pembaruan Musim>\n1, \"Daftar Tamu VIP\" mencatat para Penjaga dengan performa tantangan yang luar biasa. Penjaga yang menyelesaikan 1 tantangan selama setiap musim dan berhasil memperoleh Poin VIP dapat masuk ke \"Daftar Tamu VIP\".\n2, Peringkat musim \"Daftar Tamu VIP\" ditentukan berdasarkan Poin VIP terbanyak yang diperoleh dalam satu tantangan dan \"Jumlah Ronde\" paling sedikit yang digunakan. Tantangan dapat diulang untuk meningkatkan peringkat.\n3, Setelah musim berakhir, hadiah peringkat \"Daftar Tamu VIP\" untuk musim ini akan diberikan melalui surat.\n4, Setiap musim memiliki Misi Musim. Selesaikan Misi Musim untuk memperoleh berbagai hadiah. Misi Musim akan direset setiap kali musim diperbarui.\n5, Saat musim berganti, Tingkat yang masih dalam pertarungan dapat langsung menyelesaikan Misi Musim terbaru setelah tantangan selesai, tetapi tidak dapat masuk ke \"Daftar Tamu VIP\"."
   },
   LanguageConfig_RailWayRulesContent_CN = {
-    Text = "<Title:Pengenalan Gameplay>\n1、\"Kereta Kesukacitaan yang Melaju Kencang\" adalah mode tantangan berkelanjutan yang menggunakan aturan \"Bab Bintang\". Penjaga akan terus menantang bos akhir yang pernah muncul di berbagai Operasi dalam berbagai pertemuan acak yang beragam!\n2、Batas In Hand Relic dalam gameplay ini dapat ditingkatkan hingga maksimal 36 buah.\n3、Selama tantangan berlangsung, dapat memiliki dan Memperkuat 3 jenis efek \"Resonansi\" kuat dari Operasi secara bersamaan.\n4、Setiap menggunakan 1 kali Tubuh Gnosis Darurat, akan mengurangi 20% Poin VIP yang diperoleh dalam tantangan ini.\n5、Mendukung keluar di tengah jalan dan menyimpan progres, namun status tim tidak akan diperbarui secara sinkron mengikuti perubahan pengembangan eksternal. Progres disimpan maksimal hingga 7 hari setelah tantangan terakhir, jika tidak dilanjutkan selama masa penyimpanan maka dianggap menyerah dan progres tidak lagi disimpan.\n\n<Title:Kompensasi Level>\nMengikuti \"Kereta Berangkat\" akan mendapatkan kompensasi level, aturan detailnya sebagai berikut:\n  ·Dalam tim Operasi, Awakener yang levelnya kurang dari 60 akan dikompensasi menjadi level 60 dalam tantangan ini.\n  ·Dalam tim Operasi, Awakener yang level skillnya kurang dari 5 akan dikompensasi menjadi level 5 dalam tantangan ini.\n  ·Dalam tim Operasi, Awakener yang \"Madness Omen\"-nya kurang dari level 6 akan dikompensasi menjadi level 6 dalam tantangan ini.\n  ·Dalam tim Operasi, Awakener yang \"Soulforge Aptitude\"-nya kurang dari level 5 akan dikompensasi menjadi level 5 dalam tantangan ini.\n  ·Jika level Penjaga kurang dari 60, dalam tantangan ini akan dikompensasi menjadi level 60.\n\n<Title:Fase Tingkat>\n1、Satu kali tantangan dibagi menjadi tiga fase, tema musuh dan efek resonansi setiap fase akan dibuat secara acak dalam rentang yang sesuai:\n  ·Fase pertama: Sesuai dengan konten bab satu hingga empat \"Bab Lupakan\".\n  ·Fase kedua: Sesuai dengan konten bab lima hingga delapan \"Bab Lupakan\".\n  ·Fase ketiga: Sesuai dengan konten bab satu hingga empat \"Bab Bintang\".\n2、Setelah mengalahkan bos fase, dapat memilih satu dari 3 \"Pendulum waktu\" acak.\n\n<Title:Kesulitan dan Relic Awal>\nTantangan ini memiliki tiga tingkat kesulitan, setiap kesulitan memiliki hadiah tingkat dan Relic awal yang berbeda, para Penjaga dapat melihat informasi detailnya sebelum memilih tingkat kesulitan tantangan.\n\n<Title:Hadiah Tingkat>\n1、Dengan mengalahkan Elite dan Bos di berbagai kesulitan dapat memperoleh Poin VIP, Poin VIP digunakan untuk meningkatkan level Spesifikasi Ruang Elegan guna mendapatkan hadiah.\n  ·Fase pertama: Kalahkan Elite/Bos mendapatkan Poin VIP ×25/75 \n  ·Fase kedua: Kalahkan Elite/Bos mendapatkan Poin VIP ×50/150 \n  ·Fase ketiga: Kalahkan Elite/Bos mendapatkan Poin VIP ×75/225 \n2、Semakin tinggi kesulitan tantangan, semakin banyak Poin VIP yang akan diperoleh.\n  ·[Tingkat Keras]: Poin VIP yang diperoleh dari menyelesaikan tiga fase meningkat 150%\n  ·[Tingkat Kegilaan]: Poin VIP yang diperoleh dari menyelesaikan tiga fase meningkat 400%\n\n<Title:Pembaruan Musim>\n1、\"Daftar Tamu VIP\" akan mencatat Penjaga yang berprestasi baik dalam tantangan, Penjaga yang melakukan tantangan minimal 1 kali selama musim berlangsung dan berhasil mendapatkan Poin VIP dapat masuk ke \"Daftar Tamu VIP\".\n2、Peringkat musim \"Daftar Tamu VIP\" didasarkan pada Poin VIP terbanyak yang diperoleh dalam satu kali tantangan dan jumlah \"ronde\" paling sedikit yang digunakan, dapat mengulangi tantangan untuk meningkatkan peringkat.\n3、Setelah musim berakhir, hadiah peringkat \"Daftar Tamu VIP\" musim ini akan diselesaikan melalui surat.\n4、Setiap musim akan memiliki Misi Musim, menyelesaikan Misi Musim dapat memperoleh hadiah yang melimpah. Misi Musim akan direset setiap kali musim diperbarui.\n5、Saat pergantian musim, tingkat yang masih dalam pertempuran dapat langsung menyelesaikan Misi Musim terbaru setelah tantangan selesai, namun tidak dapat masuk ke \"Daftar Tamu VIP\" edisi terbaru."
+    Text = "<Title:Pengantar Gameplay>\n1, \"Kereta Kesukacitaan yang Melaju Kencang\" adalah mode tantangan beruntun yang menggunakan aturan \"Bab Bintang\". Penjaga akan menghadapi secara beruntun para Pemimpin terakhir yang pernah muncul dalam berbagai Operasi, melalui serangkaian pertemuan acak yang beragam!\n2, Batas maksimum Relic yang dapat dimiliki dalam gameplay ini dapat ditingkatkan hingga 36.\n3, Selama tantangan, kamu dapat memiliki dan Memperkuat Efek \"Resonansi\" kuat dari 3 jenis Operasi sekaligus.\n4, Setiap kali menggunakan Tubuh Gnosis Darurat, Poin VIP yang diperoleh dalam tantangan ini akan berkurang 20%.\n5, Kamu dapat keluar di tengah tantangan dan Retain progres, tetapi Negara tim tidak akan diperbarui mengikuti perubahan pengembangan dari luar. Progres hanya dapat Retain hingga 7 hari setelah tantangan terakhir. Jika tidak melanjutkan tantangan selama periode tersebut, tantangan dianggap dibatalkan dan progres tidak akan Retain.\n\n<Title:Kompensasi Tingkat>\nBerpartisipasi dalam \"Keberangkatan Kereta\" akan memberikan kompensasi Tingkat. Rinciannya sebagai berikut:\n  ·Awakener dalam tim Operasi yang Tingkatnya di bawah 60 akan mendapat kompensasi hingga Tingkat 60 untuk tantangan ini.\n  ·Awakener dalam tim Operasi yang Tingkat skill-nya di bawah 5 akan mendapat kompensasi hingga Tingkat 5 untuk tantangan ini.\n  ·Awakener dalam tim Operasi yang \"Madness Omen\"-nya di bawah Tingkat 6 akan mendapat kompensasi hingga Tingkat 6 untuk tantangan ini.\n  ·Awakener dalam tim Operasi yang \"Soulforge Aptitude\"-nya di bawah Tingkat 5 akan mendapat kompensasi hingga Tingkat 5 untuk tantangan ini.\n  ·Jika Tingkat Penjaga di bawah 60, akan mendapat kompensasi hingga Tingkat 60 untuk tantangan ini.\n\n<Title:Tahap Tingkat>\n1, Satu tantangan terdiri dari tiga tahap. Musuh bertema dan Efek Resonansi setiap tahap akan muncul secara acak dalam cakupan yang sesuai:\n  ·Tahap pertama: Sesuai dengan isi Bab 1 hingga 4 \"Bab Lupakan\".\n  ·Tahap kedua: Sesuai dengan isi Bab 5 hingga 8 \"Bab Lupakan\".\n  ·Tahap ketiga: Sesuai dengan isi Bab 1 hingga 4 \"Bab Bintang\".\n2, Setelah mengalahkan Pemimpin tahap, kamu dapat memilih 1 dari 3 \"Pendulum waktu\" acak untuk diperoleh.\n\n<Title:Kesulitan dan Relic Awal>\nTantangan ini memiliki tiga tingkat kesulitan. Setiap tingkat kesulitan memiliki hadiah Tingkat dan Relic awal yang berbeda. Para Penjaga dapat melihat informasi detail sebelum memilih tingkat kesulitan tantangan.\n\n<Title:Hadiah Tingkat>\n1, Kalahkan Elite dan Pemimpin pada setiap tingkat kesulitan untuk memperoleh Poin VIP. Poin VIP digunakan untuk meningkatkan Tingkat \"Spesifikasi Ruang Elegan\" demi mendapatkan hadiah.\n  ·Tahap pertama: Kalahkan Elite/Pemimpin untuk memperoleh Poin VIP ×25/75 \n  ·Tahap kedua: Kalahkan Elite/Pemimpin untuk memperoleh Poin VIP ×50/150 \n  ·Tahap ketiga: Kalahkan Elite/Pemimpin untuk memperoleh Poin VIP ×75/225 \n2, Semakin tinggi tingkat kesulitan tantangan, semakin banyak Poin VIP yang akan diperoleh.\n  ·[Kesulitan Keras]: Poin VIP yang diperoleh setelah menyelesaikan tiga tahap meningkat 150%\n  ·[Kesulitan Kegilaan]: Poin VIP yang diperoleh setelah menyelesaikan tiga tahap meningkat 400%\n\n<Title:Pembaruan Musim>\n1, \"Daftar Tamu VIP\" mencatat para Penjaga dengan performa tantangan yang luar biasa. Penjaga yang menyelesaikan 1 tantangan selama setiap musim dan berhasil memperoleh Poin VIP dapat masuk ke \"Daftar Tamu VIP\".\n2, Peringkat musim \"Daftar Tamu VIP\" ditentukan berdasarkan Poin VIP terbanyak yang diperoleh dalam satu tantangan dan \"Jumlah Ronde\" paling sedikit yang digunakan. Tantangan dapat diulang untuk meningkatkan peringkat.\n3, Setelah musim berakhir, hadiah peringkat \"Daftar Tamu VIP\" untuk musim ini akan diberikan melalui surat.\n4, Setiap musim memiliki Misi Musim. Selesaikan Misi Musim untuk memperoleh berbagai hadiah. Misi Musim akan direset setiap kali musim diperbarui.\n5, Saat musim berganti, Tingkat yang masih dalam pertarungan dapat langsung menyelesaikan Misi Musim terbaru setelah tantangan selesai, tetapi tidak dapat masuk ke \"Daftar Tamu VIP\" musim terbaru."
   },
   LanguageConfig_RailWayRulesTitle_CN = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   LanguageConfig_RailWaySaveAndExit_CN = {
     Text = "Simpan dan Keluar"
@@ -6056,7 +6217,7 @@ Saat ini, ada 3 tahap dalam penyelidikan, setiap tahap terdiri dari 6 pertempura
     Text = "Anda telah mencapai batas maksimal penggunaan kode penukaran dengan tipe yang sama."
   },
   LanguageConfig_RedemptionTips_10607_CN = {
-    Text = "Sistem sibuk, silakan coba lagi nanti."
+    Text = "Sistem sedang sibuk, silakan coba lagi nanti."
   },
   LanguageConfig_RedemptionTips_10608_CN = {
     Text = "Nomor karakter atau nama karakter yang Anda masukkan salah. Silakan coba lagi."
@@ -6074,7 +6235,7 @@ Saat ini, ada 3 tahap dalam penyelidikan, setiap tahap terdiri dari 6 pertempura
     Text = "Anda tidak memenuhi syarat untuk mengklaim hadiah kode penukaran ini."
   },
   LanguageConfig_RedemptionTips_200_CN = {
-    Text = "Penukaran berhasil! Silakan periksa Kotak surat Anda nanti."
+    Text = "Penukaran berhasil! Silakan periksa kotak surat Anda sebentar lagi."
   },
   LanguageConfig_RedemptionTips_419_CN = {
     Text = "Kode penukaran tidak ditemukan."
@@ -6216,9 +6377,9 @@ Saat ini, ada 3 tahap dalam penyelidikan, setiap tahap terdiri dari 6 pertempura
   },
   LanguageConfig_RepairTipsContent_CN = {
     Text = [[
-Fungsi pemulihan akan menghapus semua sumber daya permainan yang telah diunduh, setelah mengklik konfirmasi, sumber daya akan diunduh ulang. 
-Disarankan untuk menggunakan fungsi ini hanya ketika permainan tidak dapat berjalan dengan normal, mengalami crash, dan masalah lainnya. 
-Apakah Anda yakin ingin menghapus sumber daya?]]
+Fitur perbaikan akan menghapus semua sumber daya game yang telah diunduh, dan akan mengunduh ulang setelah mengetuk konfirmasi.
+Disarankan untuk hanya menggunakan fitur ini jika game tidak dapat berjalan normal, mengalami crash, atau kondisi serupa lainnya.
+Konfirmasi untuk menghapus sumber daya?]]
   },
   LanguageConfig_RepairTipsTitle_CN = {
     Text = "Pemulihan Sumber Daya"
@@ -6250,10 +6411,19 @@ Apakah Anda yakin ingin menghapus sumber daya?]]
     Text = "Setelah digunakan, mendapatkan \"Menophin\" × <Blue:{s1}>"
   },
   LanguageConfig_ReplenishEnergy_ExchangeDesc2_CN = {
-    Text = "Konsumsi <Blue:「Perak」× {s1}>, mendapatkan 「Menophin」× <Blue:{s2}>, sisa kesempatan pengambilan hari ini: <Blue:{s3}>"
+    Text = "Konsumsi <Blue:\"Perak\" × {s1}>, dapatkan \"Menophin\" × <Blue:{s2}>"
   },
   LanguageConfig_ReplenishEnergy_ExchangeSubDesc2_CN = {
-    Text = "Semakin banyak jumlah pengisian ulang dalam sehari, semakin banyak \"Perak\" yang dibutuhkan"
+    Text = "Sisa kesempatan pengambilan hari ini: <Blue:{s1}>"
+  },
+  LanguageConfig_ReplenishEnergy_PayCountLimit_CN = {
+    Text = "Jumlah pembelian hari ini telah mencapai batas maksimum."
+  },
+  LanguageConfig_ReplenishEnergy_PayViewCountTip_CN = {
+    Text = "Jumlah Penukaran"
+  },
+  LanguageConfig_ReplenishEnergy_PayViewTitle_CN = {
+    Text = "Penukaran Cepat"
   },
   LanguageConfig_ReplenishEnergy_Supplement_CN = {
     Text = "Metode Pengisian"
@@ -6408,6 +6578,9 @@ Saat memainkan "Pantulan Siklus", temukan sebuah "Efek Kenangan" dan lepaskan, l
   LanguageConfig_Resonance_Group_Desc_x6_CN = {
     Text = "Teks sementara, deskripsi fungsi Resonansi bab enam bintang."
   },
+  LanguageConfig_Resonance_Group_Desc_x7_CN = {
+    Text = "Teks sementara, deskripsi fungsi resonansi Bab Bintang Tujuh."
+  },
   LanguageConfig_Resonance_Group_Name_1_CN = {
     Text = "Nyanyian Anak-anak"
   },
@@ -6436,7 +6609,7 @@ Saat memainkan "Pantulan Siklus", temukan sebuah "Efek Kenangan" dan lepaskan, l
     Text = "Kehendak Tertinggi"
   },
   LanguageConfig_Resonance_Group_Name_Railway_CN = {
-    Text = "Kereta Kegembiraan Berkecepatan Tinggi"
+    Text = "Kereta Khusus Kesenangan yang Melaju Kencang"
   },
   LanguageConfig_ResurrectionCoinPurchaseTips_CN = {
     Text = "(Setelah ditukar akan langsung dikonsumsi dan kebangkitan dilakukan; jika mundur, Tubuh Gnosis Darurat akan dikembalikan. Tubuh Gnosis Darurat dibatasi pembelian 3 kali per minggu, sisa kali saat ini: {s1}/3)"
@@ -6558,7 +6731,7 @@ Manfaatkan kesempatan terakhir ini]]
     Text = "Pilih 1 Kartu untuk dipasang Orison"
   },
   LanguageConfig_SDKLogining_CN = {
-    Text = "Sedang masuk ke\"Pusat Pengguna\"、silakan tunggu sebentar."
+    Text = "Sedang masuk ke \"Pusat Pengguna\", harap tunggu."
   },
   LanguageConfig_SEWDResonance1_1_CN = {
     Text = "Mendapatkan Relik terkutuk secara acak"
@@ -6595,7 +6768,7 @@ Manfaatkan kesempatan terakhir ini]]
   },
   LanguageConfig_School_Activate_CN = {Text = "Terkunci"},
   LanguageConfig_School_Blood_Content_String_CN = {
-    Text = "·Pada awal giliran <CardKeyWord:Fusi Embrio> +20 (meningkat seiring dengan kehilangan Hidup, maksimum 40), ketika mencapai batas maksimum, letakkan 1 kartu <CardKeyWord:「Embrio」> ke dalam tangan.\n·「Muliakan」 di alam Caro akan menghabiskan <CardKeyWord:「Embrio」> untuk memicu efek <CardKeyWord:Melahap>, setelah menelan untuk pertama kalinya setiap ronde, akan mendapatkan Perisai 2% dari Max HP dan 1% Kekuatan Sementara. (Meningkat seiring dengan kehilangan Hidup, maksimum 2 kali)"
+    Text = "·Pada awal giliran <CardKeyWord:Fusi Embrio> +20 (meningkat seiring dengan kehilangan Hidup, maksimum 40), ketika mencapai batas maksimum, letakkan 1 kartu <CardKeyWord:\"Embrio\"> ke dalam tangan.\n·\"Muliakan\" di alam Caro akan menghabiskan <CardKeyWord:\"Embrio\"> untuk memicu efek <CardKeyWord:Melahap>, setelah menelan untuk pertama kalinya setiap ronde, akan mendapatkan Perisai 2% dari Max HP dan 1% Kekuatan Sementara. (Meningkat seiring dengan kehilangan Hidup, maksimum 2 kali)"
   },
   LanguageConfig_School_Blood_Title_String_CN = {
     Text = "Crimson Sacrifice"
@@ -6741,13 +6914,13 @@ Dalam mode penyelidikan, aktifkan efek warisan alam berdasarkan alam yang terdap
     Text = "Tautan terputus"
   },
   LanguageConfig_Server_Warn_10_CN = {
-    Text = "Domain tidak ditemukan"
+    Text = "Domain yang sesuai tidak ditemukan"
   },
   LanguageConfig_Server_Warn_11_CN = {
     Text = "Acara Domain telah selesai"
   },
   LanguageConfig_Server_Warn_12_CN = {
-    Text = "Konfigurasi jenis Acara Domain salah"
+    Text = "Kesalahan pengisian tipe konfigurasi peristiwa Domain"
   },
   LanguageConfig_Server_Warn_13_CN = {
     Text = "Acara Domain tidak tersedia"
@@ -6901,6 +7074,9 @@ Dalam mode penyelidikan, aktifkan efek warisan alam berdasarkan alam yang terdap
     Text = "Altar Pengorbanan Koloseum"
   },
   LanguageConfig_ShopName_ActivityShop20_CN = {
+    Text = "Ransel Pedagang Keliling"
+  },
+  LanguageConfig_ShopName_ActivityShop21_CN = {
     Text = "Teks sementara"
   },
   LanguageConfig_ShopName_ActivityShop2_CN = {
@@ -6978,7 +7154,7 @@ Dalam mode penyelidikan, aktifkan efek warisan alam berdasarkan alam yang terdap
   },
   LanguageConfig_Shop_GiftBag_Exchange_CN = {Text = "Tukarkan"},
   LanguageConfig_Shop_Now_Num_Goods_Str_CN = {
-    Text = "Jumlah yang dimiliki: {s1}"
+    Text = "Sudah dimiliki: {s1}"
   },
   LanguageConfig_Shop_Refresh_Cost_Text_CN = {
     Text = "Mengeluarkan {s1} Segil hitam"
@@ -7038,6 +7214,9 @@ Dalam mode penyelidikan, aktifkan efek warisan alam berdasarkan alam yang terdap
   },
   LanguageConfig_SkinTurntableActivityDesc3_CN = {
     Text = "Teruskan menarik untuk mendapatkan hadiah yang tersisa."
+  },
+  LanguageConfig_SkinTurntableActivityOwnedTip_CN = {
+    Text = "Kamu sudah memiliki \"Kasus perampokan permen\". Jika mendapatkannya lagi, item tersebut akan dikonversi menjadi \"Inti Kembali Jiwa\" ×1"
   },
   LanguageConfig_SmallPotencyDesc_CN = {
     Text = "Keriangan Sekunder (Dibuang)"
@@ -7275,6 +7454,12 @@ Dalam mode penyelidikan, aktifkan efek warisan alam berdasarkan alam yang terdap
   LanguageConfig_SocializeOnLineState_Manual_CN = {
     Text = "Sedang memeriksa arsip akademik..."
   },
+  LanguageConfig_SocializeOnLineState_PVPDraft_CN = {
+    Text = "Sedang bermain Mode Pilihan Roda Traphase…"
+  },
+  LanguageConfig_SocializeOnLineState_PVPPreBuilt_CN = {
+    Text = "Sedang bermain Mode Pra-Grupp Traphase…"
+  },
   LanguageConfig_SocializeOnLineState_PVP_CN = {
     Text = "Sedang dalam Traphase..."
   },
@@ -7431,6 +7616,14 @@ Semoga Kunci Perak membimbing jalan ke depan]]
   LanguageConfig_StageInitialStateTitle_CN = {
     Text = "Efek Negatif"
   },
+  LanguageConfig_StageMadnessDifficultTipsContent_CN = {
+    Text = [[
+Jalan di depan dipenuhi dengan bahaya, menyimpan hal-hal yang sulit ditandingi oleh manusia
+Siapkan segalanya, berhati-hatilah dalam setiap pilihan
+Menghormati mereka yang berani menghadapi kegelapan dan yang tidak dikenal
+Semoga Kunci Perak membimbing jalan ke depan]]
+  },
+  LanguageConfig_StageMadnessDifficultTipsTitle_CN = {Text = "Peringatan"},
   LanguageConfig_StageOpenCountdownText_CN = {
     Text = "{s1} lagi untuk membuka"
   },
@@ -7914,6 +8107,7 @@ Aktivitas Bangun]]
   LanguageConfig_TDJZMainDia1_CN = {
     Text = "Malam abadi akan tiba, cahaya penebusan datang"
   },
+  LanguageConfig_TagRemaining_CN = {Text = "Sisa"},
   LanguageConfig_TalentActivationConditionPrompt_CN = {
     Text = "Perlu memenuhi syarat aktivasi"
   },
@@ -8118,7 +8312,7 @@ Aktivitas Bangun]]
     Text = "Tim yang dapat diberi Tugas tidak cukup"
   },
   LanguageConfig_Task_GoldShop_Rules_CN = {
-    Text = "<Title:【Aturan Penukaran Kupon Emas】>\n·Toko penukaran kupon emas akan direset setiap hari pada pukul 9:00【GMT+8】.\n·Penjaga dapat menghabiskan jumlah tertentu dari 「Mawar Emas」 untuk menyegarkan persediaan toko penukaran kupon emas.\n·Setiap reset dapat menyegarkan maksimal 5 kali secara manual, jumlah 「Mawar Emas」 yang dihabiskan akan meningkat.\n·Ketika tingkat penyelidikan Penjaga meningkat, barang penukaran kupon emas juga akan ditingkatkan dan konten baru akan dibuka."
+    Text = "<Title:【Aturan Penukaran Kupon Emas】>\n·Toko penukaran kupon emas akan direset setiap hari pada pukul 9:00【GMT+8】.\n·Penjaga dapat menghabiskan jumlah tertentu dari \"Mawar Emas\" untuk menyegarkan persediaan toko penukaran kupon emas.\n·Setiap reset dapat menyegarkan maksimal 5 kali secara manual, jumlah \"Mawar Emas\" yang dihabiskan akan meningkat.\n·Ketika tingkat penyelidikan Penjaga meningkat, barang penukaran kupon emas juga akan ditingkatkan dan konten baru akan dibuka."
   },
   LanguageConfig_Task_Module_Btn_CN = {
     Text = "Pintu Masuk Misi"
@@ -8358,10 +8552,10 @@ Target transkripsi otomatis Covenant tercapai!
     Text = "Pilih Otomatis: Prioritaskan Covenant dengan kualitas lebih rendah dan Tingkat lebih rendah sebagai material"
   },
   LanguageConfig_TrinketBatchUnbindComingSoon_CN = {
-    Text = "Fitur 析离 sekaligus akan segera dibuka"
+    Text = "Fitur Pelepasan sekaligus akan segera dibuka"
   },
   LanguageConfig_TrinketBatchUnbindTitle_CN = {
-    Text = "析离 Sekaligus"
+    Text = "Pelepasan Sekaligus"
   },
   LanguageConfig_TrinketBindBonusDesc_CN = {
     Text = "Setelah dikombinasikan, atribut utama Covenant meningkat tambahan {s1}!"
@@ -8370,7 +8564,7 @@ Target transkripsi otomatis Covenant tercapai!
     Text = "Tidak ada Covenant yang dapat dikombinasikan, harap pilih setidaknya satu."
   },
   LanguageConfig_TrinketBindRuleDesc_CN = {
-    Text = "<Title:Kombinasi Covenant>\n·Penjaga kini dapat mengombinasikan Covenant untuk Awakener.\n·Setiap slot Awakener dapat dikombinasikan dengan 1 Covenant, total 6 buah.\n·Setelah dikombinasikan, atribut utama Covenant di setiap slot meningkat tambahan sebesar 50%.\n·Covenant yang telah dikombinasikan tidak akan muncul di \"Perbekalan-Covenant\" dan \"Alkimia\".\n·Dalam Susunan tim dan Bantuan Tempur Awakener, jika Covenant tidak dipasangkan pada Awakener, Covenant yang telah dikombinasikan akan dipasang secara otomatis.\n·Memperkuat komponen Covenant yang telah dikombinasikan tidak mengubah status kombinasi, peningkatan atribut utama akan diperbarui sesuai status setelah diperkuat.\n\n<Title:析离 Covenant>\n·Untuk mengubah atau membatalkan Kombinasi Covenant, perlu melakukan 析离 pada Covenant yang telah dikombinasikan di halaman Kombinasi Covenant.\n·析离 satu komponen memerlukan 10 Covenant dengan tipe yang sama (tidak terbatas slot).\n·Saat melakukan 析离 Covenant, Covenant yang sudah digunakan tidak akan muncul dalam pilihan material."
+    Text = "<Title:Kombinasi Covenant>\n·Penjaga kini dapat mengombinasikan Covenant untuk Awakener.\n·Setiap slot Awakener dapat dikombinasikan dengan 1 Covenant, total 6 buah.\n·Setelah dikombinasikan, atribut utama Covenant di setiap slot meningkat tambahan sebesar 50%.\n·Covenant yang telah dikombinasikan tidak akan muncul di \"Perbekalan-Covenant\" dan \"Alkimia\".\n·Dalam Susunan tim dan Bantuan Tempur Awakener, jika Covenant tidak dipasangkan pada Awakener, Covenant yang telah dikombinasikan akan dipasang secara otomatis.\n·Memperkuat komponen Covenant yang telah dikombinasikan tidak mengubah status kombinasi, peningkatan atribut utama akan diperbarui sesuai status setelah diperkuat.\n\n<Title:Pelepasan Covenant>\n·Untuk mengubah atau membatalkan Kombinasi Covenant, perlu melakukan Pelepasan pada Covenant yang telah dikombinasikan di halaman Kombinasi Covenant.\n·Pelepasan satu komponen memerlukan 10 Covenant dengan tipe yang sama (tidak terbatas slot).\n·Saat melakukan Pelepasan Covenant, Covenant yang sudah digunakan tidak akan muncul dalam pilihan material."
   },
   LanguageConfig_TrinketBindSuccessTips_CN = {
     Text = "Kombinasi Covenant berhasil"
@@ -8433,7 +8627,7 @@ Target transkripsi otomatis Covenant tercapai!
   },
   LanguageConfig_TrinketEquipped_CN = {Text = "Terkunci"},
   LanguageConfig_TrinketFilterMainAttrTitle_CN = {
-    Text = "Atribut Utama: (Atribut Utama dipengaruhi oleh posisi)"
+    Text = "Atribut Utama"
   },
   LanguageConfig_TrinketFilterPartTitle_CN = {Text = "Lokasi"},
   LanguageConfig_TrinketFilterSubAttrTitle_CN = {
@@ -8525,10 +8719,10 @@ Target transkripsi otomatis Covenant tercapai!
   },
   LanguageConfig_TrinketTypeName_CN = {Text = "Covenant"},
   LanguageConfig_TrinketUnBindSuccessTips_CN = {
-    Text = "析离 Covenant berhasil"
+    Text = "Pelepasan Covenant berhasil"
   },
   LanguageConfig_TrinketUnbindMaterialTitle_CN = {
-    Text = "Pemilihan Material 析离"
+    Text = "Pemilihan Material Pelepasan"
   },
   LanguageConfig_TrinketUpgradeConsumeReturn_CN = {
     Text = "Pengembalian Kelebihan Memperkuat"
@@ -8930,7 +9124,7 @@ Target transkripsi otomatis Covenant tercapai!
     Text = "Persembahan"
   },
   LanguageConfig_WorldstageShopRelicStrength_CN = {
-    Text = "Menggunakan Segil Hitam untuk memperkuat Relik Perak menjadi emas, setiap kali penguatan dengan Segil Hitam akan meningkatkan biaya."
+    Text = "Habiskan Segil hitam untuk memperkuat Relik perak menjadi Emas. Biaya Segil hitam untuk setiap penguatan akan meningkat."
   },
   LanguageConfig_XLMainDia1_CN = {
     Text = "Hmph, hanya mengandalkan kalian saja."
@@ -8972,7 +9166,7 @@ Target transkripsi otomatis Covenant tercapai!
     Text = "Pelanggaran terdeteksi. Silakan kunjungi [Pusat Layanan Pelanggan] untuk menghubungi layanan pelanggan dan mengajukan banding."
   },
   LanguageConfig_risk_error_msg_maliciousEnv_CN = {
-    Text = "Perangkat atau lingkungan jaringan mengalami kelainan, silakan coba lagi nanti."
+    Text = "Lingkungan perangkat atau jaringan tidak normal, silakan coba lagi nanti."
   },
   LanguageConfig_risk_error_msg_requestLimit_CN = {
     Text = "Sistem sedang sibuk, silakan coba lagi nanti."
@@ -9019,7 +9213,9 @@ Target transkripsi otomatis Covenant tercapai!
     Text = "Ronde 3 opsional pilih 2 orang untuk diberi tanda"
   },
   LanguageConfig_test_api_a4_CN = {
-    Text = "Ronde 4 saring yang memiliki {状态@空状态}\nwajib pilih 4 orang untuk diberi tanda"
+    Text = [[
+Ronde 4 saring yang memiliki {Status@Keadaan kosong}
+wajib pilih 4 orang untuk diberi tanda]]
   },
   LanguageConfig_yixiang10_1_CN = {
     Text = "Karangan Bunga"

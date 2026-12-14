@@ -9,10 +9,10 @@ local Text_State = readonly({
     Text = "Entblößung"
   },
   State_100292_Name = {
-    Text = "Rundenbeginn"
+    Text = "Runde beginnt"
   },
   State_100293_Desc = {
-    Text = "Alle Erwachten haben 50% weniger Wahnsinn, am Ende der Runde erhalten sie 1 Schicht “<DarkEgo:Dunkle Seite des Selbst>“: Zu Beginn der Runde erhalten alle Erwachten 3 Wahnsinn."
+    Text = "Alle Erwachten haben 50% weniger Wahnsinn, am Ende der Runde erhalten sie 1 Schicht “Dunkle Seite des Selbst“: Zu Beginn der Runde erhalten alle Erwachten 3 Wahnsinn."
   },
   State_100293_Name = {
     Text = "Persönlichkeitsschatten"
@@ -33,16 +33,16 @@ local Text_State = readonly({
     Text = "Seelenbarriere"
   },
   State_100298_Desc = {
-    Text = "Zu Beginn der Runde verliere 10% deines aktuellen Lebens und erhalte [DescArg1] Stärke."
+    Text = "Zu Beginn der Runde verliere 10% deines aktuellen Lebens und erhalte [DescArg1] <PowerIconKeywords:Stärke>."
   },
   State_100298_Name = {
     Text = "Barrierenzerfall"
   },
   State_100299_Desc = {
-    Text = "Exalt Count"
+    Text = "Exaltieren Zähler"
   },
   State_100299_Name = {
-    Text = "Exalt Count"
+    Text = "Exaltieren Zähler"
   },
   State_100302_Name = {
     Text = "Exaltieren hören"
@@ -72,7 +72,7 @@ local Text_State = readonly({
     Text = "<TrueConfess:Offenbarung>"
   },
   State_100329_Desc = {
-    Text = "Alle Erwachten haben 50% weniger Wahnsinn, am Ende der Runde erhalten sie 1 Schicht “<DarkEgo:Dunkle Seite des Selbst>“: Zu Beginn der Runde erhalten alle Erwachten 3 Wahnsinn."
+    Text = "Der durch alle Erwecker verursachte Wahnsinn wird um 50% verringert. Erhalte am Ende der Runde 1 Schicht <DarkEgo:Schatten-Ich>."
   },
   State_100329_Name = {
     Text = "<ShadowSelf:Persönlichkeits Schatten>"
@@ -289,10 +289,10 @@ local Text_State = readonly({
     Text = "Götterflamme"
   },
   State_117777_Desc = {
-    Text = "Team Unique: Der Grundschaden und der kritische Schaden der Karten des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%. Zu Beginn der Runde und nach dem Auslösen der Verherrlichung erhält der Ausrüster 1 Schicht Herzfeuer. Wenn der Ausrüster in dieser Runde eine Befehlskarte spielt, wird 1 Schicht “Herzfeuer“ verbraucht, was den Gesamtschaden und den Schild um <WeaponEffect_Num:[StateArg2]%> erhöht. In der Ultra-Runde wird stattdessen “Götterflamme“ erhalten, der Effekt wird verdoppelt."
+    Text = "Team Unique: Der Grundschaden und der kritische Schaden der Karten des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Zu Beginn der Runde und nach dem Auslösen der Verherrlichung erhält der Ausrüster 1 Schicht Herzfeuer. Wenn der Ausrüster in dieser Runde eine Befehlskarte spielt, wird 1 Schicht “Herzfeuer“ verbraucht, was den Gesamtschaden und den Schild um <WeaponEffect_Num:[StateArg2]%> erhöht. In der Ultra-Runde wird stattdessen “Götterflamme“ erhalten, der Effekt wird verdoppelt."
   },
   State_117777_WeaponDesc = {
-    Text = "Der Grundschaden und der kritische Schaden der Karten des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%. Zu Beginn der Runde und nach dem Einsatz von Verherrlichung erhält der Ausrüster 1 Schicht Herzfeuer. Wenn der Ausrüster in dieser Runde eine Befehlskarte spielt, wird 1 Schicht “Herzfeuer“ verbraucht, wodurch der Gesamtschaden und der Schild um <WeaponEffect_Num:[StateArg2]%> erhöht werden. In der Ultra-Runde wird stattdessen “Götterflamme“ erhalten, und der Effekt wird verdoppelt."
+    Text = "Der Grundschaden und der kritische Schaden der Karten des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Zu Beginn der Runde und nach dem Einsatz von Verherrlichung erhält der Ausrüster 1 Schicht Herzfeuer. Wenn der Ausrüster in dieser Runde eine Befehlskarte spielt, wird 1 Schicht “Herzfeuer“ verbraucht, wodurch der Gesamtschaden und der Schild um <WeaponEffect_Num:[StateArg2]%> erhöht werden. In der Ultra-Runde wird stattdessen “Götterflamme“ erhalten, und der Effekt wird verdoppelt."
   },
   State_117778_Desc = {
     Text = "In dieser Runde erhöht sich der Gesamtschaden und Schutzschild der [Layer] Befehlskarten um [StateArg1] %."
@@ -335,7 +335,7 @@ local Text_State = readonly({
     Text = "Vorbereiten, um “Aequor-Fliegender Fisch“ zu beschwören"
   },
   State_117876_Desc = {
-    Text = "Schwäche-, Zerbrechlich- und Verderbenseffekte auf 50 % erhöht."
+    Text = "<WeaknessIconKeywords:Schwäche>-, <FragileIconKeywords:Zerbrechlich>- und <HeavyInjuryKeywords:Verderben>seffekte auf 50 % erhöht."
   },
   State_117876_Name = {
     Text = "Schwäche&Zerbrechlich&Schwere Verletzung Vertiefung"
@@ -347,7 +347,7 @@ local Text_State = readonly({
     Text = "Fischschwarm springt zusätzlich ausgelöst"
   },
   State_117883_Desc = {
-    Text = "Bei Erreichen von 5 Schichten werden alle Erwecker sofort versiegelt, und die Absicht wird geändert in: “Ruhm von Lemuria!+“."
+    Text = "Bei 5 Stapelungen wird allen Erweckern sofort 1 Stapelung <Exalt_Seal:Siegel der Verherrlichung> zugefügt und die Absicht geändert zu: „Ruhm von Lemuria! +“."
   },
   State_117883_Name = {Text = "Ruf"},
   State_117885_Desc = {
@@ -573,7 +573,7 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:Schicksrad>: Alle Verbündeten erhalten einen “Schlag“-Schadenserhöhung von [StateArg1]% ."
   },
   State_119061_Name = {
-    Text = "Licht des Verstandes"
+    Text = "Vernunftslaterne"
   },
   State_119063_Desc = {
     Text = "Bei Erreichen von 5 Schichten wird die Absicht geändert in: “Ruhm von Lemuria!“."
@@ -592,7 +592,7 @@ local Text_State = readonly({
     Text = "Vorbereiten Beschwörung“Lemuria Erwecker“"
   },
   State_119077_Desc = {
-    Text = "“Ruf“erreicht 5 Schichten, versiegelt sofort alle Erwecker."
+    Text = "Wenn „Ruf“ 5 Stapelungen erreicht, wird allen Erweckern sofort 1 Stapelung <Exalt_Seal:Siegel der Verherrlichung> zugefügt."
   },
   State_119077_Name = {
     Text = "Miriam Erwachen!"
@@ -645,7 +645,9 @@ local Text_State = readonly({
   State_119105_Desc = {
     Text = "Nach dem Tod verliere alle “Lebensschwellen“. Jede Schicht regeneriert 1 % der maximalen Lebenspunkte und erhöht den Tentakelschaden um 1 %."
   },
-  State_119105_Name = {Text = "Bündnis"},
+  State_119105_Name = {
+    Text = "Schicksalsvertrag"
+  },
   State_119106_Name = {
     Text = "Monster Dunwang Murphy Absicht Überwachung"
   },
@@ -653,13 +655,13 @@ local Text_State = readonly({
     Text = "Göttliches Reich Ordnung Verwaltung"
   },
   State_119108_Desc = {
-    Text = "Beim Verlust von Leben erhält man für jede Schicht 1 % des verlorenen Lebens als Opferritual."
+    Text = "Beim Verlust von Leben erhält man für jede Schicht 1 % des verlorenen Lebens als <SacrificeKeyWord:Opferritual>."
   },
   State_119108_Name = {
     Text = "Geburtsritual"
   },
   State_119109_Desc = {
-    Text = "Beim Verlust von Leben erhält man 50 % des verlorenen Lebens als Opferritual. Bei 0 Schichten erhält man 1 Schicht “Lebensschwelle“ und setzt die Schichten zurück."
+    Text = "Beim Verlust von Leben erhält man 50 % des verlorenen Lebens als <SacrificeKeyWord:Opferritual>. Bei 0 Schichten erhält man 1 Schicht “Lebensschwelle“ und setzt die Schichten zurück."
   },
   State_119109_Name = {
     Text = "Göttliches Reich Ordnung"
@@ -692,9 +694,6 @@ local Text_State = readonly({
     Text = "Gelassenheit"
   },
   State_119366_Desc = {
-    Text = "Nach dem Abwerfen kehrt es auf die Hand zurück"
-  },
-  State_119366_Name = {
     Text = "Nach dem Abwerfen kehrt es auf die Hand zurück"
   },
   State_119367_Name = {
@@ -744,7 +743,7 @@ local Text_State = readonly({
     Text = "Alle Erwecker erhalten den Stärke-Effekt um 50 % reduziert."
   },
   State_119741_Name = {
-    Text = "Fluch: Rückgang"
+    Text = "Ikonischer Fluch: Trauer des Verfalls"
   },
   State_119742_Desc = {
     Text = "Zu Beginn jeder Runde stelle 15% des verlorenen Lebens wieder her."
@@ -755,7 +754,9 @@ local Text_State = readonly({
   State_119743_Desc = {
     Text = "Alle Erwecker haben die Lebensregeneration um 50% verringert."
   },
-  State_119743_Name = {Text = "Fluch: Tod"},
+  State_119743_Name = {
+    Text = "Heiligenbild Fluch: Zerstörung des Hasses"
+  },
   State_119744_Desc = {
     Text = "“Heiligenbild Fluch: Zerstörung des Hasses“ ist 1 Runde lang inaktiv."
   },
@@ -799,10 +800,10 @@ local Text_State = readonly({
     Text = "Dunkle Tide der Tiefsee Zählung"
   },
   State_119754_Desc = {
-    Text = "Alle Erwachten haben 50% weniger Wahnsinn, am Ende der Runde erhalten sie 1 Schicht “<DarkEgo:Dunkle Seite des Selbst>“: Zu Beginn der Runde erhalten alle Erwachten 3 Wahnsinn."
+    Text = "Alle Erwachten haben 50% weniger Wahnsinn, am Ende der Runde erhalten sie 1 Schicht “Dunkle Seite des Selbst“: Zu Beginn der Runde erhalten alle Erwachten 3 Wahnsinn."
   },
   State_119754_Name = {
-    Text = "Fluch: Torheit"
+    Text = "Götzenfluch: Seufzer der Torheit"
   },
   State_119755_Name = {
     Text = "Todeszählung"
@@ -831,9 +832,7 @@ local Text_State = readonly({
   State_119789_Desc = {
     Text = "Zu Beginn der Runde heile [Layer] LP."
   },
-  State_119789_Name = {
-    Text = "Blüte des Schlammes"
-  },
+  State_119789_Name = {Text = "Sumpfloch"},
   State_119837_Desc = {
     Text = "Ramona wirkt die nächste gespielte Befehlskarte in dieser Runde 2 Mal."
   },
@@ -868,7 +867,7 @@ local Text_State = readonly({
     Text = "Verursachter Aktiver Schaden und Tentakelschaden –35%. Dieser Zustand wird aufgehoben, wenn die aktuellen LP über 50% liegen."
   },
   State_119960_Name = {
-    Text = "<PurpleKeyWord:Verfall>"
+    Text = "<RedKeyWord:Verfall>"
   },
   State_120215_Desc = {
     Text = "Fügt zu den Karten in der Hand des Schutzherrn zu Beginn seiner Runde 1 Schicht <SlowIconKeywords:Stagnierung> hinzu, die der Anzahl der Schichten von <Abyssallock:Traumfesselung> entspricht. Jedes Mal, wenn der „Paradiesvorhang„ durch Aktiven Schaden zerstört wird, reduziert sich die Anzahl um 1 Schicht und der angreifende Erwecker wird für 1 Runde „vollständig versiegelt„."
@@ -906,7 +905,9 @@ local Text_State = readonly({
   State_120320_Desc = {
     Text = "Jede Ebene erhöht das nächste “Geburtsritual“, das von der “Prinzessin der Täuschung“ angewendet wird, um 20 %, maximal bis zu 5 Stapel. Nach Erreichen von 5 Stapeln wird die Schadenszahl der nächsten “Prinzessin der Täuschung“ verdoppelt."
   },
-  State_120320_Name = {Text = "Bündnis"},
+  State_120320_Name = {
+    Text = "Schicksalsvertrag"
+  },
   State_120321_Desc = {
     Text = "Jede Stapelung fügt „Opferritual“-Stapelungen in Höhe von 1% des erlittenen Aktiven Schadens oder Tentakelschadens hinzu. Maximal 75 Stapelungen. Wird am Zugende entfernt."
   },
@@ -914,10 +915,10 @@ local Text_State = readonly({
     Text = "<DwmofeiKeywords:Geburtsritual>"
   },
   State_120322_Desc = {
-    Text = "Team Unique: Maximale Handgröße +2, nicht stapelbar mit anderen Handgrößen, die durch das Schicksalsrad bereitgestellt werden. Der Ausrüster erhält durch die Keyflare-Regeneration, den Gesamtschaden der Verherrlichung und den Schutzschild erhöht <WeaponEffect_Num:[StateArg1]%. Beim Wechsel in die Haltung “Ruhiges Meer“ erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Aliemus, 3 Runden Abklingzeit. Beim Wechsel in die Haltung “Tobende Wellen“ wird allen Feinden <WeaponEffect_Num:[StateArg3]> Schichten <DwmofeiKeywords:Geburtsritual> auferlegt, 3 Runden Abklingzeit."
+    Text = "Team Unique: Maximale Handgröße +2, nicht stapelbar mit anderen Handgrößen, die durch das Schicksalsrad bereitgestellt werden. Der Ausrüster erhält durch die Keyflare-Regeneration, den Gesamtschaden der Verherrlichung und den Schutzschild erhöht <WeaponEffect_Num:[StateArg1]%>. Beim Wechsel in die Haltung “Ruhiges Meer“ erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Aliemus, 3 Runden Abklingzeit. Beim Wechsel in die Haltung “Tobende Wellen“ wird allen Feinden <WeaponEffect_Num:[StateArg3]> Schichten <DwmofeiKeywords:Geburtsritual> auferlegt, 3 Runden Abklingzeit."
   },
   State_120322_WeaponDesc = {
-    Text = "Maximale Handgröße +2, kann nicht mit anderen von Schicksalsrad bereitgestellten Handkartenlimits gestapelt werden. Der Ausrüster erhält eine Regeneration von Keyflare, der Gesamtschaden von Verherrlichung und der Schutzschild erhöht sich um <WeaponEffect_Num:[StateArg1]%. Beim Wechsel in die Haltung“Ruhiges Meer“ erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Wahnsinn, mit einer Abklingzeit von 3 Runden. Beim Wechsel in die Haltung“Tobende Wellen“ wird allen Feinden <WeaponEffect_Num:[StateArg3]> Schichten von <DwmofeiKeywords:Geburtsritual> auferlegt, mit einer Abklingzeit von 3 Runden."
+    Text = "Maximale Handgröße +2, kann nicht mit anderen von Schicksalsrad bereitgestellten Handkartenlimits gestapelt werden. Der Ausrüster erhält eine Regeneration von Keyflare, der Gesamtschaden von Verherrlichung und der Schutzschild erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Beim Wechsel in die Haltung“Ruhiges Meer“ erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Wahnsinn, mit einer Abklingzeit von 3 Runden. Beim Wechsel in die Haltung“Tobende Wellen“ wird allen Feinden <WeaponEffect_Num:[StateArg3]> Schichten von <DwmofeiKeywords:Geburtsritual> auferlegt, mit einer Abklingzeit von 3 Runden."
   },
   State_120324_Desc = {
     Text = "Jede Stapel fügt „Opfergabe“-Stapel in Höhe von [Layer]% des erlittenen Aktiven Schadens oder Tentakelschadens hinzu. Stapelt bis zu 75. Wird am Rundenende entfernt."
@@ -1041,13 +1042,13 @@ local Text_State = readonly({
   State_121151_Name = {
     Text = "<SeastriderCurse:Seefahrerfluch>"
   },
-  State_121210_Name = {
+  State_121210_Desc = {
     Text = "Gib allen Feinden negative <PVPWonderfulEffectKeywords:wunderbare Effekte>, wirkt 2 Mal"
   },
-  State_121211_Name = {
+  State_121211_Desc = {
     Text = "Ziehe 2 Karten, erhalte 2 Arithmetica"
   },
-  State_121212_Name = {
+  State_121212_Desc = {
     Text = "Gib allen Verbündeten positive <PVPWonderfulEffectKeywords:Wunderbare Wirkung>, wirkt 2 Mal"
   },
   State_121213_Desc = {
@@ -1057,7 +1058,7 @@ local Text_State = readonly({
     Text = "Immun gegen jeglichen Schaden."
   },
   State_121231_Desc = {
-    Text = "Jede Schicht erhöht die nächste Anwendung der \"Abgründigen Prinzessin\" des \"Opferrituals\" um 20%, bis zu 5 Schichten stapelbar, und wenn auf 5 Schichten gestapelt, wird die Schadenszahl der nächsten \"Abgründigen Prinzessin\" verdoppelt."
+    Text = "Jede Ebene erhöht das nächste „Geburtsritual\", das von der „Prinzessin der Täuschung\" angewendet wird, um 20 %, maximal bis zu 5 Stapel. Nach Erreichen von 5 Stapeln wird die Schadenszahl der nächsten „Prinzessin der Täuschung\" verdoppelt."
   },
   State_121231_Name = {
     Text = "<MingqiKeywords:Schicksalsvertrag>"
@@ -1065,16 +1066,16 @@ local Text_State = readonly({
   State_121365_Desc = {
     Text = "Zusätzlich [Layer]% Tentakelschaden erleiden."
   },
-  State_121377_Name = {
+  State_121377_Desc = {
     Text = "<RetainIconKeywords:Behalten>: Zu Beginn jeder Runde erhältst du 500 Punkte Keyflare"
   },
-  State_121378_Name = {
+  State_121378_Desc = {
     Text = "<RetainIconKeywords:Behalten>: Alle Erwecker erhöhen die Lebensregeneration und den Schild um 40%"
   },
-  State_121380_Name = {
+  State_121380_Desc = {
     Text = "<RetainIconKeywords:Behalten>: Alle Erwecker verursachen eine Erhöhung von 50% Aliemus"
   },
-  State_121719_Name = {
+  State_121719_Desc = {
     Text = "<RippleKeywords:Nachbeben>: Ziehe 1 Karte, erhalte [DescArg1] Punkte vorübergehende <PowerIconKeywords:Stärke>"
   },
   State_121734_Desc = {
@@ -1118,15 +1119,17 @@ local Text_State = readonly({
   },
   State_121740_Name = {Text = "Eerie Flow"},
   State_121797_Desc = {
-    Text = "Alle verursachten Schäden, Heilungen und Schild-Effekte werden um 10% reduziert, maximal 2 Stapel, kann nicht vertrieben werden. Alle Betrunkenheit des Betroffenen wird entfernt, wenn der letzte Verursacher der Betrunkenheit stirbt."
+    Text = "Alle verursachten Schäden, Heilungen und Schild-Effekte werden um 10% reduziert, maximal 2 Stapel, kann nicht vertrieben werden. <StatusApplier:> stirbt, wird alle Betrunkenheit des Betroffenen entfernt."
   },
   State_121797_Name = {
-    Text = "<PVPLostSoulKeyWords:Verzaubert>"
+    Text = "<PVPLostSoulKeyWords:Betrunkenheit>"
   },
   State_121798_Desc = {
     Text = "Verursachter Schaden, Heilung und Schild-Effekte werden um [DescArg1]% reduziert. Kann nicht vertrieben werden. Maximal 2 Stapelungen.\nNach dem Töten von <StatusApplier:> entfernt."
   },
-  State_121798_Name = {Text = "Spellbound"},
+  State_121798_Name = {
+    Text = "Betrunkenheit"
+  },
   State_121799_Name = {
     Text = "Viertes Kapitel Lemuria Unterstützungskarte"
   },
@@ -1136,7 +1139,7 @@ local Text_State = readonly({
   State_121850_Name = {
     Text = "Goliath: Unterstützung"
   },
-  State_121863_Name = {
+  State_121863_Desc = {
     Text = "<RippleKeywords:Nachbeben>: Ziehe 2 Karten"
   },
   State_121878_Name = {
@@ -1161,13 +1164,13 @@ local Text_State = readonly({
     Text = "Countdown-Moment"
   },
   State_122442_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Ausrüsten, um <Block:[Block:StateArg1]> Schild und <Energy:[Energy:StateArg1]> Aliemus zu erhalten. Am Ende des Zuges wird dieses Rad des Schicksals automatisch abgerüstet, wodurch der bei der nächsten Ausrüstung von „Kiste der Kindheit“ gewonnene Aliemus und Schild um [StateArg2] erhöht wird."
+    Text = "<PVPWeaponKeywords:Schicksalsrad>: Beim Ausrüsten erhältst du <Block:[Block:StateArg1]> Schild und <Energy:[Energy:StateArg1]> Wahnsinn. Am Ende der Runde wird dieses Schicksalsrad automatisch abgenommen und der Wahnsinn und der Schild, die beim nächsten Ausrüsten von „Kinderspaß im Kasten \" erhalten werden, erhöhen sich um [StateArg2]."
   },
   State_122442_Name = {
     Text = "Kinderspaß im Kasten"
   },
   State_122443_Desc = {
-    Text = "Zu Rundenbeginn, Stapelanzahl - 1. Sobald die Stapel erschöpft sind, entferne Debuffs von dir selbst und erhalte 100 Aliemus, dann gewinne 3 Stapel Countdown zurück. Das Ändern des Rads des Schicksals entfernt den Countdown-Zustand."
+    Text = "Zu Rundenbeginn -1 Stapelungen, nach Verbrauch aller Stapelung entferne negative Zustände und erhalte 100 Aliemus, anschließend erhalte 3 Stapel Countdown-Moment. Wechsel des Schicksrads verliert den Zustand Countdown-Moment."
   },
   State_122443_Name = {
     Text = "<PVPFlowerKeywords:Countdown-Moment>"
@@ -1193,7 +1196,7 @@ local Text_State = readonly({
   State_122654_Name = {
     Text = "Zu Beginn jeder Runde und nach dem Ende einer Aktion wird versucht, die leere Spielerkarte zurückzusetzen. Wenn sie nicht leer ist, wird sie nicht zurückgesetzt.__“Nur für Entwicklungszwecke“"
   },
-  State_122706_Name = {
+  State_122706_Desc = {
     Text = "<CardKeyWord:Wiedersehen Wunsch>"
   },
   State_122707_Desc = {
@@ -1231,35 +1234,35 @@ local Text_State = readonly({
     Text = "<PVPWaterPowerKeyWords:Wirbel>"
   },
   State_123294_Desc = {
-    Text = "In dieser Runde wurden [DescArg1] Karten durch „Schlag“ gezogen."
+    Text = "In dieser Runde wurden durch „Schlag\" [DescArg1] Karten gezogen."
   },
-  State_123294_Name = {Text = "Slaughter"},
+  State_123294_Name = {Text = "Wahnsinn"},
   State_123507_Desc = {
-    Text = "Team Einzigartig: Zu Beginn der Erkundung füge 1 \"Countdown-Moment: 5\" dem Deck hinzu: Nach dem Spielen ziehe 1 Karte und mische das nächste \"Countdown-Moment\" in den Ablagestapel. \"<DestructionKeywords:Zerstören>\". \"Countdown-Moment: 0\": Ziehe 3 Karten, erhalte 3 Arithmetica und habe eine <WeaponEffect_Num:[StateArg1]%> Chance, \"Countdown-Moment: 5\" in den Ablagestapel zu mischen. Behalten. \"<DestructionKeywords:Zerstören>\"."
+    Text = "Team Unique: Nach Beginn der Erkundung füge 1 Karte „Countdown-Moment: 5 \" in das Deck hinzu: Nach dem Spielen ziehe 1 Karte und mische die nächste „Countdown-Moment\" in den Ablagestapel. „<DestructionKeywords: Zerstören>\". „Countdown-Moment: 0\": Ziehe 3 Karten, erhalte 3 Punkte Arithmetica und habe <WeaponEffect_Num:[StateArg1] %> Wahrscheinlichkeit, „Countdown-Moment: 5 \" in den Ablagestapel zu mischen. Behalten. „<DestructionKeywords: Zerstören>\"."
   },
   State_123507_WeaponDesc = {
-    Text = "Zu Beginn der Erkundung füge 1 \"Countdown: 5\" dem Deck hinzu: Nach dem Spielen ziehe 1 Karte und mische das nächste \"Countdown\" in den Ablagestapel. \"<DestructionKeywords:Zerstören>\". \"Countdown: 0\": Ziehe 3 Karten, erhalte 3 Arithmetica und habe eine <WeaponEffect_Num:[StateArg1]%> Chance, \"Countdown: 5\" in den Ablagestapel zu mischen. Behalten. \"<DestructionKeywords:Zerstören>\"."
+    Text = "Nach Beginn der Erkundung füge 1 „Countdown: 5 \" dem Deck hinzu: Nach dem Spielen ziehe 1 Karte und mische die nächste „Countdown\" in den Ablagestapel. „<DestructionKeywords: Zerstören>\". „Countdown: 0\": Ziehe 3 Karten, erhalte 3 Punkte Arithmetica und habe eine <WeaponEffect_Num:[StateArg1] %> Wahrscheinlichkeit, „Countdown: 5 \" in den Ablagestapel zu mischen. Behalten. „<DestructionKeywords: Zerstören>\"."
   },
   State_123520_Desc = {
-    Text = "Team-Einzigartig: Nach der ersten Freisetzung der Posse in jeder Runde gibt es eine <WeaponEffect_Num:[StateArg1]>% Chance, 1 „Schlag“ des Trägers zu ziehen."
+    Text = "Einzigartig im Team: Nach der ersten Freisetzung des Posse in jeder Runde besteht eine <WeaponEffect_Num:[StateArg1]>% Wahrscheinlichkeit, 1 Karte des Ausrüsters „Schlag \" zu ziehen."
   },
   State_123520_WeaponDesc = {
-    Text = "Nach der ersten Freisetzung der Posse in jeder Runde gibt es eine <WeaponEffect_Num:[StateArg1]>% Chance, 1 „Schlag“ des Trägers zu ziehen."
+    Text = "Nach der ersten Freisetzung des Posse in jeder Runde besteht eine <WeaponEffect_Num:[StateArg1]>% Wahrscheinlichkeit, 1 Karte des Ausrüsters „Schlag \" zu ziehen."
   },
   State_123521_Desc = {
-    Text = "Team-Einzigartig: Der Basis-Schaden von Exalt und Verfolgung des Trägers +<WeaponEffect_Num:[StateArg1]%>. Nachdem in dieser Runde ein „Schlag“ eines Erweckers gespielt wurde, erhöht sich der „Schlag“-Schaden des Trägers vorübergehend um <WeaponEffect_Num:[StateArg2]%> des Angriffs des Trägers. Dieser Effekt kann bis zu 8 Mal pro Runde ausgelöst werden."
+    Text = "Team Unique: Der Grundschaden von Aelius und Verfolgung des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1] %>. Nachdem in dieser Runde ein beliebiger Erwecker „Schlag \" gespielt wurde, erhöht sich der Schaden des „Schlags\" des Ausrüsters vorübergehend um <WeaponEffect_Num:[StateArg2] %> seines Angriffes, maximal 8 Mal pro Runde."
   },
   State_123521_WeaponDesc = {
-    Text = "Der Schaden des Trägers für Erheben und Verfolgen beträgt +<WeaponEffect_Num:[StateArg1]%>. Nachdem in dieser Runde ein „Schlag“ eines Erweckers gespielt wurde, erhöht sich der Schaden des Trägers für „Schlag“ vorübergehend um +<WeaponEffect_Num:[DescArg2]>. Dieser Effekt kann bis zu 8 Mal pro Runde ausgelöst werden."
+    Text = "Der Grundschaden der Verherrlichung und Verfolgung des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1] %>. Nachdem in dieser Runde ein beliebiger „Schlag \" des Erweckers gespielt wurde, erhöht sich der Schaden des „Schlags\" des Ausrüsters vorübergehend um <WeaponEffect_Num:[DescArg2]>, maximal 8 Mal pro Runde."
   },
   State_123810_Desc = {
-    Text = "Ersetze die aktuelle Absicht des Feindes mit \"Kann nicht handeln\"."
+    Text = "Ersetze die aktuelle Absicht des Feindes mit „Kann nicht handeln\"."
   },
   State_123810_Name = {
     Text = "<HunmiKeywords:Ohnmächtig>"
   },
   State_123812_Desc = {
-    Text = "Am Ende der Runde wird der Stromverbrauch reduziert."
+    Text = "Am Ende der Runde werden die Arithmetica-Kosten gesenkt."
   },
   State_123812_Name = {
     Text = "<PrepareKeywords:Vorbereiten>"
@@ -1274,55 +1277,55 @@ local Text_State = readonly({
     Text = "Nach Beginn der nächsten Runde, erhalte [Layer] Arithmetica."
   },
   State_124010_Name = {
-    Text = "Verzögerte Arithmetica"
+    Text = "Latenz Arithmetica"
   },
   State_124024_Desc = {
-    Text = "In dieser Runde wurden [Layer] „Schlag“-Karten gespielt, was „Dramatische Begegnung“ [DescArg1] Mal auslöst."
+    Text = "In dieser Runde wurden [Layer] „Schlag„-Karten gespielt, was „Dramatische Begegnung„ [DescArg1] Mal auslöst."
   },
   State_124024_Name = {
     Text = "Dramatische Begegnung"
   },
   State_124034_Desc = {
-    Text = "Der „Schlag“-Schaden aller Erwecker wird um [StateArg1] für [Layer] Runden erhöht."
+    Text = "Alle Erwecker erhalten einen Schadensbonus für „Schlag\" von [StateArg1], der [Layer] Runden anhält."
   },
   State_124034_Name = {
     Text = "Glänzender☆Wirbelsturm"
   },
   State_124037_Desc = {
-    Text = "Mouchettes Anzahl der Schadensinstanzen +1, der „Schlag“-Schaden aller Erwecker erhöht sich um [StateArg1] und hält [Layer] Runden an."
+    Text = "Mouchette Schadensanzahl +1, alle Erwecker erhalten einen Schadensbonus für „Schlag\" von [StateArg1], der [Layer] Runden anhält."
   },
   State_124037_Name = {
     Text = "Glänzender☆Wirbelsturm"
   },
   State_124107_Desc = {
-    Text = "Beim Tod des \"Sterngeborenen Sprosses\" wird man immun gegen allen Schaden und wird geweckt, wobei die maximale Gesundheit verdoppelt wird und die maximale Gesundheit entsprechend den verbleibenden Lebenspunkten erhöht wird. Nach dem Erwachen werden alle negativen Zustände beseitigt."
+    Text = "Nach dem Tod des „Sternenspross\" wird man immun gegen allen Schaden und erweckt, wobei die maximale Gesundheit verdoppelt wird und die maximale Gesundheit entsprechend dem verbleibenden Leben erhöht wird. Nach dem Erwachen werden alle negativen Zustände beseitigt."
   },
   State_124107_Name = {
     Text = "Nicht erweckt"
   },
   State_124108_Name = {
-    Text = "Stimmen aus dem Jenseits zählen"
+    Text = "Zählung der Stimmen aus dem Jenseits"
   },
   State_124109_Desc = {
-    Text = "Du erhältst einen zusätzlichen 5% <PowerIconKeywords:Stärke> Bonus von <RetaliateIconKeywords:Gegenschlag>. Nachdem du in einem einzigen Zug [DescArg1] HP verloren hast, tausche die Positionen mit dem \"Sänger\""
+    Text = "Der eigene <RetaliateIconKeywords:Gegenangriff> erhält zusätzlich einen Bonus von 5% <PowerIconKeywords:Stärke>. Nachdem du in einem einzigen Zug [DescArg1] LP verloren hast, tausche die Positionen mit der „Die Sängerin\""
   },
   State_124109_Name = {
     Text = "Sekundäre Geburtsbinden"
   },
   State_124111_Desc = {
-    Text = "Die Wiederherstellung der HP durch den Todeswiderstand wird auf 25% erhöht. Für jede vom Gegner gespielte Befehlskarte wird vorübergehend <TouquKeywords:Stehlen> [DescArg1] <PowerIconKeywords:STR>."
+    Text = "Der Todwiderstand erhöht die LP-Wiederherstellung auf 25%. Für jede vom Gegner gespielte Befehlskarte wird vorübergehend <TouquKeywords:Stehlen> [DescArg1] Punkte <PowerIconKeywords:Stärke>."
   },
   State_124111_Name = {
     Text = "Grenzenloses Sternenlicht"
   },
   State_124112_Desc = {
-    Text = "Beim Tod des \"Sängers\" wird man immun gegen allen Schaden und wird geweckt, wobei die maximale Gesundheit verdoppelt wird und die maximale Gesundheit entsprechend dem verbleibenden Leben erhöht wird."
+    Text = "Nach dem Tod der „Sängerin\" wird man immun gegen allen Schaden und erweckt, wobei die maximale Gesundheit verdoppelt wird und die maximale Gesundheit entsprechend dem verbleibenden Leben erhöht wird."
   },
   State_124112_Name = {
     Text = "Nicht erweckt"
   },
   State_124113_Desc = {
-    Text = "Der Gegner wird am Ende seines Zuges seine Hand nicht abwerfen. Am Ende des Zuges füge nacheinander 2 Schichten <FragileIconKeywords: Zerbrechlich>, <WeaknessIconKeywords: Schwäche>, <HeavyInjuryKeywords: Blight> und <VulnerabilityIconKeywords: Verwundbar> hinzu."
+    Text = "Der Gegner wird am Ende seines Zuges seine Handkarten nicht abwerfen. Am Ende des Zuges werden nacheinander 2 Schichten <FragileIconKeywords:Zerbrechlich>, <WeaknessIconKeywords:Schwäche>, <HeavyInjuryKeywords:Verderben> und <VulnerabilityIconKeywords:Verwundbar> angewendet."
   },
   State_124113_Name = {
     Text = "Stimmen aus dem Jenseits"
@@ -1334,19 +1337,19 @@ local Text_State = readonly({
     Text = "Planetenreisender"
   },
   State_124121_Name = {
-    Text = "Anzahl der planetaren Reisenden"
+    Text = "Planetenreisender Zählung"
   },
   State_124122_Name = {
-    Text = "Planetarischer Reisender Spieler Zuhörer"
+    Text = "Planetenreisender Spieler Zuhörer"
   },
   State_124190_Desc = {
-    Text = "Du erhältst einen zusätzlichen 5% <PowerIconKeywords:Stärke> Bonus von <RetaliateIconKeywords:Gegenschlag>."
+    Text = "Der eigene <RetaliateIconKeywords:Gegenangriff> erhält zusätzlich einen Bonus von 5% <PowerIconKeywords:Stärke>."
   },
   State_124190_Name = {
     Text = "Sekundäre Geburtsbinden"
   },
   State_124193_Name = {
-    Text = "Widerstand gegen den Tod, Heilungsrückgewinnung auf 25% erhöht."
+    Text = "Der Heileffekt des Todeswiderstands wird auf 25% gesteigert."
   },
   State_124198_Desc = {
     Text = "Die Effekte von zugefügtem <FragileIconKeywords:Zerbrechlich>, <HeavyInjuryKeywords:Verderben> und <WeaknessIconKeywords:Symptom: Schwäche> werden auf 50% erhöht."
@@ -1427,7 +1430,7 @@ local Text_State = readonly({
     Text = "Zuhörer-Test 2"
   },
   State_124748_Desc = {
-    Text = "Wenn der Feind <BurningKeywords:Brennen> Karten spielt, gewähre dir 1 Stapel <MonsterExFlameKeywords:Verbrennung>, reduziere aber vorübergehend [DescArg1] <PowerIconKeywords:STR>."
+    Text = "Wenn der Gegner <BurningKeywords:Brennen> Karten spielt, gewähre dir 1 Schicht <MonsterExFlameKeywords:Flammeninferno>, reduziere aber vorübergehend [DescArg1] <ExhaustionIconKeywords:Stärke>."
   },
   State_124748_Name = {
     Text = "Ewige Flamme"
@@ -1442,13 +1445,13 @@ local Text_State = readonly({
     Text = "Überprüfen Sie, ob Parameter 3 der BEAttachPostAction-Schnittstelle korrekt filtert oder den entsprechenden Auslöser aktiviert."
   },
   State_124753_Name = {
-    Text = "Zuhörer-Test 4"
+    Text = "Überwachungstest 4"
   },
   State_124754_Desc = {
     Text = "Überprüfen Sie, ob Parameter 3 der BEAttachPostAction-Schnittstelle korrekt filtert oder den entsprechenden Auslöser aktiviert."
   },
   State_124754_Name = {
-    Text = "Zuhörer-Test 5"
+    Text = "Überwachungstest 5"
   },
   State_124765_Desc = {
     Text = "Kritische Rate erhöht um [Layer] %"
@@ -1498,26 +1501,26 @@ local Text_State = readonly({
     Text = "Zuhörer-Test 9"
   },
   State_124886_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Nachdem der Träger eine Fähigkeitskarte spielt, ziehe [StateArg1] Karten, wobei Karten von anderen Erweckern priorisiert werden. Der Effekt kann nur einmal pro Zug aktiviert werden."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Nachdem der Ausrüster eine Fähigkeitskarte gespielt hat, ziehe [StateArg1] Karten, wobei zuerst Karten anderer Erwecker gezogen werden. Maximal 1-mal pro Runde wirksam."
   },
   State_124886_Name = {Text = "Glücksrad"},
   State_124887_Desc = {
     Text = "Die „Textil\"-Schadensanzahl dieses Erweckers erhöht sich um [Layer]."
   },
-  State_124887_Name = {Text = "Textile"},
+  State_124887_Name = {Text = "Textil"},
   State_124888_Desc = {
-    Text = "Verwandelt sich nach dem Spielen in eine zufällige feindliche „Fähigkeit\" mit –1 Kosten."
+    Text = "Verwandelt sich jedes Mal, wenn eine Karte gespielt wird, in eine zufällige gegnerische „Fertigkeit“ mit –2 Kosten."
   },
   State_124888_Name = {
     Text = "<CardKeyWord:Prophezeiung>"
   },
   State_124890_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Nach „Erheben“ lasse die nächste [StateArg1] gespielte „Fähigkeit“ 2 Mal aktivieren."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Nach „Verherrlichung\" lässt die eigenen [StateArg1] gespielten „Fähigkeiten\" 2 Mal wirken."
   },
   State_124890_Name = {
     Text = "Netz der Ewigen Weberkunst"
   },
-  State_124892_Name = {
+  State_124892_Desc = {
     Text = "<CardKeyWord:Prophezeiung>"
   },
   State_124916_Desc = {
@@ -1561,13 +1564,13 @@ local Text_State = readonly({
     Text = "<PVPWeaponKeywords:Schicksalsrad>: Nach „Wahnsinniger Ausbruch\" wird dem Feind mit <HPAndShieldMax:höchstem Leben und Schild> [StateArg1] Stapel <PVPLostSoulKeyWords:Taumel> auferlegt."
   },
   State_125472_Name = {
-    Text = "Magnolienverlockung"
+    Text = "Magnolienköder"
   },
   State_125486_Desc = {
     Text = "<PVPWeaponKeywords:Schicksrad>: Nach der „Verherrlichung\" eines anderen Verbündeten werden die Arithmetica-Kosten aller „Fähigkeiten\" des Ausrüsters in der Hand um [StateArg1] reduziert."
   },
   State_125486_Name = {
-    Text = "Eitle Bedauern"
+    Text = "Verärgertes Stirnrunzeln"
   },
   State_125925_Desc = {
     Text = "Dieser Erwecker ist noch ungeweckt... wird er kurz vor dem Fall erwachen, sein Leben wiedererlangen und in seiner wahren Form mit dem Kampf beginnen"
@@ -1576,34 +1579,34 @@ local Text_State = readonly({
     Text = "Nicht erweckt"
   },
   State_125926_Name = {
-    Text = "Status@Monster Tawil Wechsel Absicht Spieler Zuhörer"
+    Text = "Zustand@Monster Tawil Wechsel Absicht Spieler Zuhörer"
   },
   State_125927_Desc = {
-    Text = "Nachdem [DescArg1] Befehlskarten ausgespielt wurden, wechsle die Absicht zu \"Sechs Flügel\"."
+    Text = "Nachdem [DescArg1] Befehlskarten ausgespielt wurden, wechsle die Absicht zu „Sechs Flügel\"."
   },
   State_125927_Name = {
     Text = "Vier Flügel"
   },
   State_125928_Desc = {
-    Text = "Nachdem eine Befehlskarte gespielt wurde, versiegle das Exalt des entsprechenden Erweckers und alle Befehlskarten für 2 Runden."
+    Text = "Nach dem Spielen der Befehlskarte werden die Verherrlichung des entsprechenden Erweckers und alle Karten für 2 Runden versiegelt."
   },
   State_125928_Name = {
     Text = "Zahnräder der Zeit"
   },
   State_125929_Desc = {
-    Text = "Nachdem du in einem einzigen Zug [DescArg1] DMG erlitten hast, erhalte 70 Stapel temporärer <ReinforceColour:Burg> und 1 Stapel von <ResentChainsKeywords:Ketten des Grolls>."
+    Text = "Nach Erhalt von [DescArg1] Punkten Schaden in einer Runde erhältst du 70 Schichten vorübergehende <ReinforceColour:Festung> und 1 Schicht <ResentChainsKeywords:Grollketten>."
   },
   State_125929_Name = {
     Text = "Nicht existierende Existenz"
   },
   State_125933_Desc = {
-    Text = "Nachdem [DescArg1] Befehlskarten ausgespielt wurden, wechsle die Absicht zu \"Vier Flügel\"."
+    Text = "Nachdem [DescArg1] Befehlskarten ausgespielt wurden, wechsle die Absicht zu „Vier Flügel\"."
   },
   State_125933_Name = {
     Text = "Zwillingsflügel"
   },
   State_125934_Desc = {
-    Text = "Beim Verbrauch von Arithmetica wird die gewonnene Keyflare um 50% reduziert. Nachdem Tawil unblockierten Schaden verursacht, lege 1 Karte „<DerivativeCardKeywords_131:Zeitparadox EX>\" in die Hand."
+    Text = "Beim Verbrauch von Arithmetica wird das erhaltene Keyflare um –50 % reduziert. Nachdem Tawil ungeblockten Schaden zugefügt hat, wird 1 „<DerivativeCardKeywords_131:Zeitparadox EX>\" auf die Hand gelegt."
   },
   State_125934_Name = {
     Text = "Das Silberschlüsseltor"
@@ -1613,7 +1616,7 @@ local Text_State = readonly({
     Text = "Beim Ziehen bist du für 1 Runde geschwächt. Nach der Benutzung werden alle Gegner für 1 Runde geschwächt. Nicht verkäuflich"
   },
   State_125937_Desc = {
-    Text = "Nachdem eine Befehlskarte gespielt wurde, versiegle das Exalt des entsprechenden Erweckers und alle Befehlskarten für 2 Runden."
+    Text = "Nach dem Spielen der Befehlskarte werden die Verherrlichung des entsprechenden Erweckers und alle Karten für 2 Runden versiegelt."
   },
   State_125937_Name = {
     Text = "Zahnräder der Zeit"
@@ -1625,40 +1628,40 @@ local Text_State = readonly({
     Text = "Das Silberschlüsseltor"
   },
   State_126010_Desc = {
-    Text = "Team-Einzigartig: Die durch den Träger verursachten festen Vergiftungseffekte und Vergiftungseffekte werden um <WeaponEffect_Num:[StateArg1]%> erhöht, und die automatisch im Caro-Reich wiederhergestellte <EmbryoFusionIconKeywords:Embryo-Verschmelzung> wird um <WeaponEffect_Num:[StateArg2]%.> erhöht. Das erste Mal, wenn der Träger in jeder Runde „Resonanz“ auslöst, erhalten andere Erwecker <WeaponEffect_Num:[StateArg3]> Aliemus."
+    Text = "Team Unique: Der Ausrüster erhöht den festen Gift- und den Auslösungs-Effekt um <WeaponEffect_Num:[StateArg1]%>, die automatisch erhaltene <EmbryoFusionIconKeywords:Embryofusion> im Fleisch-Reich um <WeaponEffect_Num:[StateArg2]%>. Wenn der Ausrüster in jeder Runde zum ersten Mal „Resonanz“ auslöst, erhalten andere Erwecker <WeaponEffect_Num:[StateArg3]> Punkte Aliemus."
   },
   State_126010_WeaponDesc = {
     Text = "Der Ausrüster erhöht den festen Gift- und den Auslösungs-Effekt um <WeaponEffect_Num:[StateArg1] %>, die automatisch in der Fleischwelt regenerierte <EmbryoFusionIconKeywords:Embryofusion> erhöht sich um <WeaponEffect_Num:[StateArg2] %>. Wenn der Ausrüster in jeder Runde zum ersten Mal „Resonanz \" auslöst, erhalten andere Erwecker <WeaponEffect_Num:[StateArg3]> Punkte Aliemus."
   },
   State_126463_Name = {
-    Text = "Status@Monster Liz Mottenfalle Feuer Schaden Überwachung"
+    Text = "Zustand@Monster Liz Mottenfängerfeuer Schaden Überwachung"
   },
   State_126464_Desc = {
-    Text = "Maximal 10 Schichten, jede Schicht erhöht den von Liz verursachten Schaden um [DescArg1] Punkte."
+    Text = "Obergrenze 10 Schichten, jede Schicht erhöht den von Liz verursachten Schaden um [DescArg1] Punkte."
   },
   State_126464_Name = {
-    Text = "<GreenWord:Smaragdgrüne Funken>"
+    Text = "<GreenWord:Smaragdgrünes Feuerkern>"
   },
   State_126465_Name = {
     Text = "Monster Liz Absicht Überwachung"
   },
   State_126466_Desc = {
-    Text = "Dein Gegner wird am Ende seines Zuges keine Karten abwerfen. Wenn du zur Absicht „Grüne Flammen“ wechselst und mindestens 6 Stapel von <MonsterLizVerdantSpark: Smaragdglut> hast, verbrauche 6 Stapel, um die Absicht auf „Tödliche Flammen“ aufzuwerten, die <Damage:[Damage:DescArg1]> Schaden [AttackTimes:DescArg2] Mal verursacht; wenn du mindestens 3 Stapel hast, verbrauche 3 Stapel, um die Absicht auf „Verderbte Flammen“ aufzuwerten, die <Damage:[Damage:DescArg3]> Schaden [AttackTimes:DescArg4] Mal verursacht."
+    Text = "Der Gegner wird am Ende der Runde keine Handkarten ablegen. Wenn die Absicht zu Grüne Flammen wechselt und man mindestens 6 Schichten <MonsterLizVerdantSpark:Smaragdenkohle> hat, verbrauche 6 Schichten, um die Absicht auf die „Tödliche Grüne Flamme \" aufzuwerten, die <Damage:[Damage:DescArg1]> Schaden [AttackTimes:DescArg2] Mal verursacht; wenn man mindestens 3 Schichten hat, verbrauche 3 Schichten, um die Absicht auf die „Verdorbene Grüne Flamme\" aufzuwerten, die <Damage:[Damage:DescArg3]> Schaden [AttackTimes:DescArg4] Mal verursacht."
   },
   State_126466_Name = {
     Text = "Unsterbliche Grünflamme"
   },
   State_126467_Desc = {
-    Text = "Dieser Erwecker ist noch nicht geweckt... Sie werden geweckt, wenn sie kurz davor stehen, besiegt zu werden, stellen HP wieder her und kämpfen mit voller Kraft, wobei sie die Fähigkeit erhalten, negative Zustände für \"Tanz zur Zerstörung\" zu entfernen"
+    Text = "Dieser Erwecker ist noch ungeweckt... wird er kurz vor dem Fall erwachen, LP-Wiederherstellung und in seiner wahren Form mit dem Kampf beginnen, und ihm die Fähigkeit verleihen, negative Zustände mit dem „Tanz zur Zerstörung\" aufzuheben."
   },
   State_126467_Name = {
     Text = "Nicht erweckt"
   },
   State_126468_Name = {
-    Text = "State@Monster Liz Smaragd Reflexionsverwaltung"
+    Text = "Zustand@Monster Liz Smaragdgrüne Reflexion Verwaltung"
   },
   State_126469_Desc = {
-    Text = "Für jede verlorene [DescArg1] HP erhalte [DescArg2] Stapel von <MonsterLizVerdantSpark:Smaragdenkohle>."
+    Text = "Erhalte pro [DescArg1] verlorenen Lebenspunkten [DescArg2] Stufen <MonsterLizVerdantSpark:Smaragdenkohle>."
   },
   State_126469_Name = {
     Text = "Smaragdgrüne Reflexion"
@@ -1667,28 +1670,28 @@ local Text_State = readonly({
     Text = "Zustand@Monster Liz Hinweisanzahl"
   },
   State_126479_Desc = {
-    Text = "Maximal 10 Stapel, erhöht den von Liz verursachten Schaden."
+    Text = "Obergrenze 10 Schichten, um den Schaden von Liz zu erhöhen."
   },
   State_126479_Name = {
-    Text = "<GreenWord:Smaragdgrüne Funken>"
+    Text = "<GreenWord:Smaragdgrünes Feuerkern>"
   },
   State_126540_Desc = {
-    Text = "Wenn Xu \"Resonanz\" [Layer] Mal auslöst, wird der \"Resonanz\"-Effekt verdoppelt."
+    Text = "Wenn Xu [Layer] Mal „Resonanz\" auslöst, wird der „Resonanz\"-Effekt verdoppelt."
   },
   State_126540_Name = {
-    Text = "Nebelschwur"
+    Text = "Gelübde im Nachtnebel"
   },
   State_126568_Desc = {
-    Text = "Jedes Mal, wenn ein Erwecker aktiven DMG verursacht, befehle 1 Tentakel, das Ziel anzugreifen und [Layer]% Tentakel-DMG zuzufügen."
+    Text = "Jeder aktive Schaden, den der Erwecker verursacht, befiehlt 1 Tentakel, das Ziel mit [Layer]% Tentakelschaden anzugreifen."
   },
   State_126568_Name = {
-    Text = "Trotzende Wellen"
+    Text = "Tobende Wellen"
   },
   State_126569_Desc = {
     Text = "Jeder aktive Schaden, den der Erwecker verursacht, befiehlt 1 Tentakel, das Ziel mit 50% Tentakelschaden anzugreifen."
   },
   State_126569_Name = {
-    Text = "Trotzende Wellen"
+    Text = "Tobende Wellen"
   },
   State_126643_Desc = {
     Text = "Dieser Zustand MaxLayer=1. Quelle Erwecker: [DescArg1]"
@@ -1703,15 +1706,15 @@ local Text_State = readonly({
     Text = "Durchbrechen der maximalen Stapelungen"
   },
   State_126645_Desc = {
-    Text = "Ramonas Grundschaden erhöht sich um [DescArg1]%"
+    Text = "Ramona erhöht den Grundschaden um [DescArg1] %"
   },
   State_126645_Name = {
-    Text = "Erhabenes Temperieren"
+    Text = "Apex' Veredelung"
   },
   State_126651_Desc = {
     Text = "Der Zuhörer nach dem Freigeben der Verfolgung ist [Layer] Mal zufrieden gewesen."
   },
-  State_126651_Name = {Text = "Theke"},
+  State_126651_Name = {Text = "Zähler"},
   State_126652_Desc = {
     Text = "Nachdem du es erhalten hast, zwinge die vorderen Feinde, eine verzögerte Aktion hinzuzufügen, indem sie ihre aktuelle Absicht ausspielen."
   },
@@ -1728,7 +1731,7 @@ local Text_State = readonly({
     Text = "Wenn der benannte Zuhörer ausgelöst wird, drucke die Anzahl 1 Mal."
   },
   State_126654_Name = {
-    Text = "Benannter Zuhörer"
+    Text = "Benannte Überwachung"
   },
   State_126655_Desc = {
     Text = "Nachdem du es erhalten hast, zwinge den Schutzherrn, eine verzögerte Aktion hinzuzufügen und die Fähigkeit @Protagonist Skill@Stimmen in deinem Kopf zu spielen."
@@ -1737,19 +1740,19 @@ local Text_State = readonly({
     Text = "Lass den Schutzherrn verfolgen"
   },
   State_126677_Desc = {
-    Text = "In dieser Runde wirkt die nächste [Layer] \"Klinge der Herausforderung\" zweimal."
+    Text = "In dieser Runde wirken die nächsten [Layer] „Klinge des Trotzes\" 2 Mal."
   },
   State_126677_Name = {
-    Text = "Ursprünglicher Leviathan"
+    Text = "Uralte Walgesänge"
   },
   State_126678_WeaponDesc = {
     Text = "Alle Schadensinstanzen des Wal-Sprungs +1"
   },
   State_126714_Desc = {
-    Text = "Aigis' nächste [Layer] \"Verteidigung\" tritt 3 Mal in Kraft."
+    Text = "Aigis aktiviert die nächste [Layer] „Verteidigung\" 3 Mal."
   },
   State_126714_Name = {
-    Text = "Kristallisierte Träne"
+    Text = "Erstarrte Träne"
   },
   State_126714_WeaponDesc = {
     Text = "Alle Schadensinstanzen des Wal-Sprungs +1"
@@ -1758,18 +1761,20 @@ local Text_State = readonly({
     Text = "Alle Schadensinstanzen des Wal-Sprungs +1"
   },
   State_126776_Desc = {
-    Text = "Für jeden Stapel erhöht sich der feste erlittene Gift-Schaden um 5%, der verursachte DMG verringert sich um [DescArg1]%, maximal bis zu [DescArg2] Stapeln."
+    Text = "Jede Schicht erhöht den erlittenen festen Giftwert um 5 %, der verursachte Schaden wird um [DescArg1]% reduziert, maximal [DescArg2] Schichten."
   },
   State_126776_Name = {
-    Text = "<WitherKeywords:Verzaubert>"
+    Text = "<WitherKeywords:Betrunkenheit>"
   },
   State_126783_Name = {
     Text = "Vorübergehend verworfen"
   },
   State_126784_Desc = {
-    Text = "Erhöhe den festgelegten erlittenen Vergiftungseffekt um [DescArg1] %, reduziere den verursachten Schaden um [DescArg2] %, maximal [DescArg3] Schichten."
+    Text = "Erhöhter fester Giftwert um [DescArg1] %, der verursachte Schaden wird um [DescArg2] % reduziert, maximal [DescArg3] Schichten."
   },
-  State_126784_Name = {Text = "Spellbound"},
+  State_126784_Name = {
+    Text = "Betrunkenheit"
+  },
   State_126785_Desc = {
     Text = "Wenn andere Erwecker X gespielte Befehlskarten angesammelt haben, lösen sich nach dem Spielen folgende Effekte aus. Setze deine Resonanzanzahl nach dem Spielen deiner eigenen Befehlskarten oder am Ende deiner Runde zurück."
   },
@@ -1777,19 +1782,19 @@ local Text_State = readonly({
     Text = "<ResonanceKeywords:Resonanz X>"
   },
   State_126789_Desc = {
-    Text = "Fügt allen Feinden 2 Schichten <WitherKeywords:Verzaubert> zu."
+    Text = "Fügt allen Feinden 2 Schichten <WitherKeywords:Betrunkenheit> zu."
   },
   State_126789_Name = {
-    Text = "<WitherKeywords1:Verloben>"
+    Text = "<WitherKeywords1:versprochen>"
   },
   State_126790_Desc = {
-    Text = "Entferne alle <WitherKeywords:Betrunkenheit> der Feinde. Jeder entfernte Stapel verursacht [DescArg1]% des maximalen Lebens des Ziels als festgesetzten Schaden und löst 40% Gift aus."
+    Text = "Entferne alle <WitherKeywords:Betrunkenheit> der Feinde. Jeder entfernte Stapel verursacht [DescArg1]% <FixedDamage:Echten Schaden> des Ziels als festgesetzten Schaden und löst 40% Gift aus."
   },
   State_126790_Name = {
-    Text = "<WitherKeywords2:Fesseln>"
+    Text = "<WitherKeywords2:Seelenraub>"
   },
   State_126803_Desc = {
-    Text = "Die nächsten [DescArg1] Befehlskarten, die gespielt werden, werden 3 Runden in die Zukunft geschickt."
+    Text = "Die nächsten [DescArg1] Befehlskarten, die ausgespielt werden, werden 3 Runden in die Zukunft geschickt."
   },
   State_126803_Name = {
     Text = "Vorherbestimmtes Rad"
@@ -1798,7 +1803,7 @@ local Text_State = readonly({
     Text = "Zustand@Schicksal Ultra Reiner Identifikator"
   },
   State_126895_Desc = {
-    Text = "Gesamtschaden, fester <PowerIconKeywords:STR>- & <TentacleInjurieIconKeywords:Tentakelschaden>-Gewinn, festes <IntoxicationIconKeywords:Gift> & fester <RetaliateIconKeywords:Gegenangriff> dieser Karte jeweils +[DescArg1]%; Finaler fester Rollen-Schild, feste LP-Wiederherstellung und <ExhaustionIconKeywords:STR▼> dieser Karte jeweils +[DescArg2]%. Karten mit „Singularitätslaterne“ können keinen „Dimensionsgleiter“ auslösen."
+    Text = "Der Endschaden dieser Karte, der feste Gewinn an Kraft & Tentakelschaden, das feste Gift & der feste Gegenangriff steigen jeweils um [DescArg1]%; der feste finale Charakterschild, die feste LP-Regeneration und die reduzierte Kraft steigen jeweils um [DescArg2]%. Karten mit „Singularitätsfeuer\" können nicht mehr in das „Ultra-Reich\" kopiert werden."
   },
   State_126895_Name = {
     Text = "<SingularityKeywords:Singularitätslaterne [DescArg2]>"
@@ -1816,37 +1821,37 @@ local Text_State = readonly({
     Text = "Zustand@Hyperraum Quasar Markierung"
   },
   State_126927_Desc = {
-    Text = "Team-Einzigartig: Die festen Vergiftungs- und Vergiftungswirkungsauslöser des Trägers werden um <WeaponEffect_Num:[StateArg1]%.> erhöht. Der Träger erhält <WeaponEffect_Num:[StateArg2]> Aliemus, wenn er „Resonanz“ in jeder Runde zum ersten Mal auslöst."
+    Text = "Team Unique: Der Ausrüster erhöht den festen Gift- und den Auslösungs-Effekt um <WeaponEffect_Num:[StateArg1] %>. Wenn der Ausrüster in jeder Runde zum ersten Mal „Resonanz \" auslöst, erhält er <WeaponEffect_Num:[StateArg2]> Punkte Aliemus."
   },
   State_126927_WeaponDesc = {
-    Text = "Die festen Vergiftungs- und Vergiftungswirkungsauslöser des Trägers werden um <WeaponEffect_Num:[StateArg1]%.> erhöht. Der Träger erhält <WeaponEffect_Num:[StateArg2]> Aliemus, wenn er in jeder Runde zum ersten Mal „Resonanz“ auslöst."
+    Text = "Der Ausrüster erhöht den festen Gift- und den Auslösungs-Effekt um <WeaponEffect_Num:[StateArg1] %>. Wenn der Ausrüster in jeder Runde zum ersten Mal „Resonanz \" auslöst, erhält er <WeaponEffect_Num:[StateArg2]> Punkte Aliemus."
   },
   State_126990_Name = {
     Text = "<IntoxicationColour:Vergiftung>"
   },
   State_127108_Desc = {
-    Text = "Fügt allen Feinden 5 Schichten <WitherKeywords:Spellbound> zu."
+    Text = "Fügt allen Feinden 5 Schichten <WitherKeywords:Betrunkenheit> zu."
   },
   State_127108_Name = {
-    Text = "<WitherKeywords3:Verloben>"
+    Text = "<WitherKeywords3:versprochen>"
   },
   State_127109_Desc = {
-    Text = "Entferne alle <WitherKeywords:Betrunkenheit> der Feinde. Für jeden entfernten Stapel sammele 20% KON des Blutroten Ofens, füge [DescArg1]% des maximalen LP des Ziels als festgesetzten Schaden zu und löse 40% Gift aus."
+    Text = "Entferne alle <WitherKeywords:Betrunkenheit> der Feinde. Für jeden entfernten Stapel sammele 20% KON des Blutroten Ofens, füge [DescArg1]% <FixedDamage:Echten Schaden> des Ziels als festgesetzten Schaden zu und löse 40% Gift aus."
   },
   State_127109_Name = {
-    Text = "<WitherKeywords4:Fesseln>"
+    Text = "<WitherKeywords4:Seelenraub>"
   },
   State_127176_Desc = {
-    Text = "Für jeden Stapel erhöht sich der feste erlittene Gift-Schaden um 5%, der verursachte DMG verringert sich um [DescArg1]%, maximal bis zu [DescArg2] Stapeln."
+    Text = "Jede Schicht erhöht den erlittenen festen Giftwert um 5 %, der verursachte Schaden wird um [DescArg1]% reduziert, maximal [DescArg2] Schichten."
   },
   State_127176_Name = {
-    Text = "<WitherKeywords0:Verzaubert>"
+    Text = "<WitherKeywords0:Betrunkenheit>"
   },
   State_127264_Desc = {
-    Text = "Beim Spielen dieser Karte erhält der \"Wahrnehmer\" 1 Stapel von <MonsterTimeBeacon:Schleife>. Wenn diese Karte verworfen wird, verliert der \"Wahrnehmer\" 1 Stapel von <MonsterTimeBeacon:Schleife>."
+    Text = "Beim Spielen dieser Karte erhält der „Warnehmende\" 1 Schicht <MonsterTimeBeacon:Schleife>. Wenn diese Karte verworfen wird, verliert der „Warnehmende\" 1 Schicht <MonsterTimeBeacon:Schleife>."
   },
   State_127264_Name = {
-    Text = "<MonsterSightUnbound:Blick Ungebunden>"
+    Text = "<MonsterSightUnbound:Unbegrenzte Sicht>"
   },
   State_127266_Desc = {
     Text = "Dieser Erwecker ist noch ungeweckt... wird er kurz vor dem Fall erwachen, sein Leben wiedererlangen und in seiner wahren Form mit dem Kampf beginnen"
@@ -1855,37 +1860,37 @@ local Text_State = readonly({
     Text = "Nicht erweckt"
   },
   State_127267_Desc = {
-    Text = "Am Ende des Zuges, erhalte 1 Stapel von <MonsterTimeBeacon:Schleife>."
+    Text = "Am Ende der Runde erhältst du 1 Schicht <MonsterTimeBeacon:Schleife>."
   },
   State_127267_Name = {
     Text = "Entropie rückgängig gemacht"
   },
   State_127271_Desc = {
-    Text = "Nach der Freigabe der Posse erhält man 1 Stapel von <MonsterTimeBeacon:Schleife>."
+    Text = "Nach der Freigabe des Schlüsselbefehls erhältst du 1 Schicht <MonsterTimeBeacon:Schleife>."
   },
   State_127271_Name = {
     Text = "Mobius-Gefangener"
   },
   State_127272_Desc = {
-    Text = "Maximal 3 Stapel. Wenn der „Wahrnehmende“ eine Absicht mit 3 Stapeln von <MonsterTimeBeacon:Schleife> freisetzt, wird der <MonsterTimeBeacon:Schleife>-Effekt ausgelöst, die <MonsterTimeBeacon:Schleife> wird gelöscht und negative Zustände entfernt."
+    Text = "Maximal 3 Stapel. Wenn der „Warnehmende\" eine Absicht mit 3 Stapeln von <MonsterTimeBeacon:Schleife> freisetzt, wird der <MonsterTimeBeacon:Schleife>-Effekt ausgelöst, die <MonsterTimeBeacon:Schleife> wird gelöscht und negative Zustände entfernt."
   },
   State_127272_Name = {
     Text = "<WhiteWord:Schleife>"
   },
   State_127275_Desc = {
-    Text = "Für jeden Stapel erhöht sich der feste erlittene Gift-Schaden um 5%, der verursachte DMG verringert sich um [DescArg1]%, maximal bis zu [DescArg2] Stapeln."
+    Text = "Jede Schicht erhöht den erlittenen festen Giftwert um 5 %, der verursachte Schaden wird um [DescArg1]% reduziert, maximal [DescArg2] Schichten."
   },
   State_127275_Name = {
-    Text = "<WitherKeywords:Verzaubert>"
+    Text = "<WitherKeywords:Betrunkenheit>"
   },
   State_127276_Desc = {
-    Text = "Beim Spielen dieser Karte erhält der \"Wahrnehmer\" 1 Stapel von <MonsterTimeBeacon:Schleife>. Wenn diese Karte verworfen wird, verliert der \"Wahrnehmer\" 1 Stapel von <MonsterTimeBeacon:Schleife>."
+    Text = "Beim Spielen dieser Karte erhält der „Warnehmende\" 1 Schicht <MonsterTimeBeacon:Schleife>. Wenn diese Karte verworfen wird, verliert der „Warnehmende\" 1 Schicht <MonsterTimeBeacon:Schleife>."
   },
   State_127276_Name = {
-    Text = "<MonsterSightUnbound:Blick Ungebunden>"
+    Text = "<MonsterSightUnbound:Unbegrenzte Sicht>"
   },
   State_127312_Desc = {
-    Text = "Wenn der Psyche-Ansturm des Erweckers +12 erreicht, wird das \"Absolute Axiom\" aktiviert, das einzigartige Effekte gewährt."
+    Text = "Wenn die Persönlichkeitsvertiefung des Erweckers +12 erreicht, wird das „Ultimative Gesetz\" aktiviert, das einige einzigartige Effekte gewährt."
   },
   State_127312_Name = {
     Text = "<UltraPotencyKeywords:Letzte Regel>"
@@ -1991,7 +1996,7 @@ local Text_State = readonly({
     Text = "Auslöser des Schwarzen Kreislaufs"
   },
   State_128251_Desc = {
-    Text = "Nachdem der Gegner eine Nicht-Befehlskarte spielt, erhält man [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> von <Chapter5_Monster_Fervor1:Wahnsinn>, und tausche die Positionen mit einem Verbündeten in der hinteren Reihe, nachdem „Alte Glut\" aufgebraucht ist."
+    Text = "Nachdem der Gegner eine Nicht-Befehlskarte spielt, erhält man [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> von <Chapter5_Monster_Fervor2:Wahnsinn>, und tausche die Positionen mit einem Verbündeten in der hinteren Reihe, nachdem „Alte Glut\" aufgebraucht ist."
   },
   State_128251_Name = {
     Text = "Rad des Abgrunds"
@@ -2061,7 +2066,7 @@ local Text_State = readonly({
     Text = "Sinfonie der Gesetze"
   },
   State_129625_Desc = {
-    Text = "Die Absicht wird zufällig aus vier Typen ausgewählt, darf sich jedoch nicht wiederholen. Wechsle die Absicht sofort nach der Freisetzung eines Erhebens. Erhalte 1 Stapel von <Chapter5_Monster_Fervor3:Fervor>, nachdem eine Befehlskarte gespielt wurde. Erhalte 1 Stapel von \"Verzerrungsfusion\", jedes Mal wenn die Absicht gewechselt wird."
+    Text = "Die Absicht wird zufällig aus vier Typen ausgewählt, darf sich jedoch nicht wiederholen. Wechsle die Absicht sofort nach der Freisetzung einer Verherrlichung. Erhalte 1 Stapelung von <Chapter5_Monster_Fervor3:Wahnsinn>, nachdem du eine Befehlskarte gespielt hast. Bei jedem Wechsel der Absicht erhältst du 1 Stapelung „Entwirrtes Schicksal\"."
   },
   State_129625_Name = {
     Text = "Sinfonie der Gesetze"
@@ -2070,7 +2075,7 @@ local Text_State = readonly({
     Text = "Erhalte 1 Schicht jedes Mal, wenn die Absicht gewechselt wird. Bei 10 Schichten von „Entwirrtes Schicksal\" ändert sich die Absicht zur unveränderlichen „Rasende Emergenz\", die massiven Schaden verursacht und Debuffs zufügt."
   },
   State_129643_Name = {
-    Text = "Verdrehte Schicksal"
+    Text = "Entwirrtes Schicksal"
   },
   State_129644_Name = {
     Text = "Verzerrte Fusionssperrabsichten"
@@ -2154,13 +2159,10 @@ local Text_State = readonly({
   State_130387_Name = {
     Text = "Begräbnis des Schicksals"
   },
-  State_130388_Name = {
+  State_130388_Desc = {
     Text = "<RetainIconKeywords:Behalten>: Erhalte [DescArg1] Silberschlüssel-Energie"
   },
   State_130389_Desc = {
-    Text = "Nach dem Ausspielen erhalten alle Erwecker [DescArg1] Aliemus"
-  },
-  State_130389_Name = {
     Text = "Nach dem Ausspielen erhalten alle Erwecker [DescArg1] Aliemus"
   },
   State_130390_Desc = {
@@ -2218,7 +2220,7 @@ local Text_State = readonly({
     Text = "Fernes Eden"
   },
   State_131047_Desc = {
-    Text = "Diese Runde wird die nächste [Layer]-Nutzung von Bande zweimal wirksam."
+    Text = "In dieser Runde wirken Schlüsselbefehle [Layer] Mal doppelt"
   },
   State_131047_Name = {
     Text = "Doppelte Schlüsselanweisung"
@@ -2230,7 +2232,7 @@ local Text_State = readonly({
     Text = "Eingesperrter Wahnsinn"
   },
   State_131055_Desc = {
-    Text = "Ziehe in jeder Runde -1 Karte. Die Schild- und Gesundheitsregeneration aller Erwecker wird um 20% erhöht."
+    Text = "Ziehen pro Runde -1. Alle Erwecker erhöhen den Schild und die LP-Wiederherstellung um 20%."
   },
   State_131055_Name = {
     Text = "Haare kämmen"
@@ -2251,19 +2253,19 @@ local Text_State = readonly({
     Text = "Mosk Ultimative Fähigkeit Aufstieg"
   },
   State_131061_Desc = {
-    Text = "Silberschlüssel-Energiegrenze und Verbrauch von Schlüsseltoken Silberschlüssel-Energie +350. Der erste Schlüsseltoken wird in jeder Runde 2 Mal wirksam."
+    Text = "Die Obergrenze der s-Energie und der Verbrauch von Posse +350. Der erste Posse wirkt 2 Mal pro Runde."
   },
   State_131061_Name = {
     Text = "Snacks füttern"
   },
   State_131064_Desc = {
-    Text = "Erhalte 1 Macht nach der Freisetzung von Wahnexplosion, und jeder Erwecker kann es nur einmal pro Runde auslösen."
+    Text = "Nach der Freigabe der Verherrlichung erhältst du 1 Punkt Arithmetica, und jeder Erwecker kann pro Runde nur einmal ausgelöst werden."
   },
   State_131064_Name = {
     Text = "Wange reiben"
   },
   State_131069_Desc = {
-    Text = "Die Schildgeneration und Lebensregeneration aller Erwecker +20%."
+    Text = "Alle Erwecker erhöhen den Schild und die LP-Wiederherstellung um 20%."
   },
   State_131069_Name = {
     Text = "Haare kämmen"
@@ -2275,7 +2277,7 @@ local Text_State = readonly({
     Text = "Zu Beginn des Kampfes erhältst du [DescArg1] Punkte Aliemus. Der Gesamtschaden der Verherrlichung des Ausrüsters erhöht sich um [DescArg2] %. Beim Wechsel in den Zustand „Tobende Wellen \" erhältst du [DescArg3] Punkte vorübergehende Reichsbeherrschung, 3 Runden Abkühlung(verbleibend [DescArg4] Runden)."
   },
   State_131078_Desc = {
-    Text = "Die erste Aktivierung der Posse wirkt in jeder Runde zweimal."
+    Text = "Der erste „Schlüsselbefehl“ jeder Runde wirkt 2 Mal."
   },
   State_131078_Name = {
     Text = "Snacks füttern"
@@ -2411,7 +2413,7 @@ local Text_State = readonly({
     Text = "Zustand@Zucht Fleisch Perfektes Identifikator"
   },
   State_131824_Name = {
-    Text = "Status@Monster Tawil Wechsel Absicht Spieler Zuhörer"
+    Text = "Zustand@Monster Tawil Wechsel Absicht Spieler Zuhörer"
   },
   State_131846_Desc = {
     Text = "Beschwört beim Tod einen zufälligen „Abgrundspinnenschwarm\" oder eine „Leng-Spinnenkolonie\" und reduziert dessen „Schwarmeffekt\" um 1 Stapel."
@@ -2484,7 +2486,7 @@ local Text_State = readonly({
   State_132669_Name = {
     Text = "Schicksals-Hyperdimension α"
   },
-  State_132840_Name = {
+  State_132840_Desc = {
     Text = "Der Persönlichkeitseffekt-Bonus der Befehlskarte von „24„ wird verdoppelt. Nachdem „24„ Verherrlichung entfesselt hat, läuft der verdoppelte Persönlichkeitsbonus-Effekt in diesem Zug ab"
   },
   State_132891_Desc = {
@@ -2533,7 +2535,7 @@ local Text_State = readonly({
     Text = "<CutKeywords:Endgültiges Urteil>"
   },
   State_133395_Desc = {
-    Text = "Die nächsten [Layer] <plural value=\"[Layer]\" singular=\"Befehlskarte\" plural=\"Befehlskarten\">, die gespielt werden, lösen „Dimensionsgleiter\" aus."
+    Text = "Die nächsten [Layer] <plural value=\"[Layer]\" singular=\"Befehlskarte\" plural=\"Befehlskarten\">, die gespielt werden, lösen „Dimensionsgleiter“ aus."
   },
   State_133395_Name = {
     Text = "Dimensionsgleiter"
@@ -2545,13 +2547,13 @@ local Text_State = readonly({
     Text = "Kartenattribut-Verbreitung"
   },
   State_133774_Desc = {
-    Text = "Jede Stapelung erhöht den Gesamtschaden dieser Karte, den festen <PowerIconKeywords:STR>- & <TentacleInjurieIconKeywords:Tentakelschaden>-Gewinn, das feste <IntoxicationIconKeywords:Gift> & den festen <RetaliateIconKeywords:Gegenangriff> um 2 % sowie den finalen festen Rollen-Schild, die feste LP-Wiederherstellung und <ExhaustionIconKeywords:STR▼> um 1 %. Diese Karte kann keinen <SingularityKeywords3:Dimensionsgleiter> auslösen."
+    Text = "Jede Stapelung erhöht den Gesamtschaden dieser Karte, den festen STR- & Tentakelschaden-Gewinn, das feste Gift & den festen Gegenangriff um 2 % sowie den finalen festen Rollen-Schild, die feste LP-Wiederherstellung und STR▼ um 1 %. Diese Karte kann keinen Dimensionsgleiter auslösen."
   },
   State_133774_Name = {
     Text = "<SingularityKeywords1:Singularitätslaterne>"
   },
   State_133775_Desc = {
-    Text = "Jede Stapelung erhöht den Gesamtschaden dieser Karte, den festen <PowerIconKeywords:STR>- & <TentacleInjurieIconKeywords:Tentakelschaden>-Gewinn, das feste <IntoxicationIconKeywords:Gift> & den festen <RetaliateIconKeywords:Gegenangriff> um 2 % sowie den finalen festen Rollen-Schild, die feste LP-Wiederherstellung und <ExhaustionIconKeywords:STR▼> um 1 %"
+    Text = "Jede Stapelung erhöht den Gesamtschaden dieser Karte, den festen STR- & Tentakelschaden-Gewinn, das feste Gift & den festen Gegenangriff um 2 % sowie den finalen festen Rollen-Schild, die feste LP-Wiederherstellung und STR▼ um 1 %"
   },
   State_133775_Name = {
     Text = "<SingularityKeywords2:Singularitätsprisma>"
@@ -2563,19 +2565,13 @@ local Text_State = readonly({
     Text = "Nach Beginn der Erkundung wird 1 „Frühlingsbotschaft \" in das Deck gemischt: Arithmetica-Kosten 1, erhalte <WeaponEffect_Num:[StateArg1]> Keyflare, verwandelt sich nach dem Spielen dauerhaft in „Kirschblüten\": Arithmetica-Kosten 1, erhalte <WeaponEffect_Num:[StateArg2]> Keyflare, nach dem Spielen verwandelt es sich dauerhaft in „Hanafubuki \": Arithmetica-Kosten 1, erhalte <WeaponEffect_Num:[StateArg3]> Keyflare, verwandelt sich nach dem Spielen dauerhaft in „Ichigo Ichie\": Arithmetica-Kosten 1, wähle 1 aus 3 zufälligen freigeschalteten Posse, um sie sofort einzusetzen und 2 Mal auszulösen, verwandelt sich nach dem Spielen dauerhaft in „Frühlingsbotschaft \". Alle diese Karten haben „Behalten\"."
   },
   State_133994_Desc = {
-    Text = "Gesamtschaden, fester <PowerIconKeywords:STR>- & <TentacleInjurieIconKeywords:Tentakelschaden>-Gewinn, festes <IntoxicationIconKeywords:Gift> & fester <RetaliateIconKeywords:Gegenangriff> aller Erwecker jeweils +[DescArg1]%; Finaler fester Rollen-Schild, feste LP-Wiederherstellung und <ExhaustionIconKeywords:STR▼> dieser Karte jeweils +[DescArg2]%"
+    Text = "Gesamtschaden, fester STR- & Tentakelschaden-Gewinn, festes Gift & fester Gegenangriff aller Erwecker jeweils +[DescArg1]%; Finaler fester Rollen-Schild, feste LP-Wiederherstellung und STR▼ dieser Karte jeweils +[DescArg2]%"
   },
   State_133994_Name = {
     Text = "Singularitätsprisma"
   },
-  State_133998_Desc = {
-    Text = "Schaden, Schild und Stärkeänderungen dieser Karte werden um [DescArg2]% erhöht, der endgültige Effekt von Tentakelschaden, LP-Heilung, festem Gift und festem Konter wird um [DescArg1]% erhöht. Wird am Ende der Runde oder nach dem Spielen entfernt."
-  },
-  State_133998_Name = {
-    Text = "<TempPowerKeywords1:Temporäre Verstärkung [DescArg1]>"
-  },
   State_133999_Desc = {
-    Text = "Jede Stapelung erhöht den Gesamtschaden dieser Karte, den festen <PowerIconKeywords:STR>- & <TentacleInjurieIconKeywords:Tentakelschaden>-Gewinn, das feste <IntoxicationIconKeywords:Gift> & den festen <RetaliateIconKeywords:Gegenangriff> um 2 % sowie den finalen festen Rollen-Schild, die feste LP-Wiederherstellung und <ExhaustionIconKeywords:STR▼> um 1 %. Wird beim Spielen oder am Ende des Zuges aufgehoben."
+    Text = "Jede Stapelung erhöht den Gesamtschaden dieser Karte, den festen STR- & Tentakelschaden-Gewinn, das feste Gift & den festen Gegenangriff um 2 % sowie den finalen festen Rollen-Schild, die feste LP-Wiederherstellung und STR▼ um 1 %. Wird beim Spielen oder am Ende des Zuges aufgehoben."
   },
   State_133999_Name = {
     Text = "<TempPowerKeywords:Temporäre Verstärkung>"
@@ -2675,13 +2671,13 @@ local Text_State = readonly({
     Text = "Vom Ausrüster generiertes Rollen-Schild +<WeaponEffect_Num:[StateArg1] %>, und wenn der Ausrüster „Verfolgung \" einsetzt, Temporäre Amplifikation +<WeaponEffect_Num:[StateArg2] %>, bis zu 5-mal pro Runde."
   },
   State_134384_Desc = {
-    Text = "Die nächsten [Layer] <plural value=\"[Layer]\" singular=\"Befehlskarte\" plural=\"Befehlskarten\">, die gespielt werden, lösen „Dimensionsgleiter\" aus."
+    Text = "Die nächsten [Layer] <plural value=\"[Layer]\" singular=\"Befehlskarte\" plural=\"Befehlskarten\">, die gespielt werden, lösen „Dimensionsgleiter“ aus."
   },
   State_134384_Name = {
     Text = "Dimensionsgleiter"
   },
   State_134389_Desc = {
-    Text = "Gesamtschaden, fester <PowerIconKeywords:STR>- & <TentacleInjurieIconKeywords:Tentakelschaden>-Gewinn, festes <IntoxicationIconKeywords:Gift> & fester <RetaliateIconKeywords:Gegenangriff> dieser Karte jeweils +[DescArg1]%; Finaler fester Rollen-Schild, feste LP-Wiederherstellung und <ExhaustionIconKeywords:STR▼> dieser Karte jeweils +[DescArg2]%. Karten mit „Singularitätslaterne“ können keinen „Dimensionsgleiter“ auslösen."
+    Text = "Der Endschaden dieser Karte, der feste Gewinn an Kraft & Tentakelschaden, das feste Gift & der feste Gegenangriff steigen jeweils um [DescArg1]%; der feste finale Charakterschild, die feste LP-Regeneration und die reduzierte Kraft steigen jeweils um [DescArg2]%. Karten mit „Singularitätsfeuer\" können nicht mehr in das „Ultra-Reich\" kopiert werden."
   },
   State_134389_Name = {
     Text = "<SingularityKeywords:Singularitätslaterne [DescArg2]>"
@@ -2692,17 +2688,17 @@ local Text_State = readonly({
   State_134391_Name = {
     Text = "<SingularityKeywords3:Dimensions-Shuttle>"
   },
-  State_135232_Name = {
-    Text = "<SingularityKeywords:Singularitäts-Verzerrung>: Für den Rest dieses Zuges, wenn ein anderer Erwecker eine Befehlskarte spielt, verbrauche 1 <SilkKeywords:Weberin>, um Verfolgung auszulösen: <DerivativeCardKeywords_137:„Unendliche Fäden\">"
+  State_135232_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Singularitäts-Verzerrung>: Für den Rest dieses Zuges, wenn ein anderer Erwecker eine Befehlskarte spielt, verbrauche 1 <SilkKeywords:Weberin>, um Verfolgung auszulösen: <DerivativeCardKeywords_144:„Unendliche Fäden\">>"
   },
-  State_135233_Name = {
-    Text = "<SingularityKeywords:Singularitäts-Verzerrung>: Für den Rest dieses Zuges, wenn ein anderer Erwecker eine Befehlskarte spielt, verbrauche 1 <SilkKeywords:Weberin>, um Verfolgung auszulösen: <DerivativeCardKeywords_137:„Unendliche Fäden\">"
+  State_135233_Desc = {
+    Text = "<SingularityKeywords:Singularitätsverzerrung>: Für den Rest dieser Runde, nachdem ein anderer Erweckungskörper eine Befehlskarte gespielt hat, verbrauche 1 <SilkKeywords:Lebensweber>, um die Jagd auszulösen: <DerivativeCardKeywords_144:„Endlose Fäden“>."
   },
-  State_135919_Name = {
-    Text = "<SingularityKeywords:Singularitäts-Verzerrung>: Für den Rest dieses Zuges, wenn ein anderer Erwecker eine Befehlskarte spielt, verbrauche 1 <SilkKeywords:Weberin>, um Verfolgung auszulösen: <DerivativeCardKeywords_137:„Unendliche Fäden\">"
+  State_135919_Desc = {
+    Text = "<AwakerCard_24Lost:<SingularityKeywords:Singularitäts-Verzerrung>: Für den Rest dieses Zuges, wenn ein anderer Erwecker eine Befehlskarte spielt, verbrauche 1 <SilkKeywords:Weberin>, um Verfolgung auszulösen: <DerivativeCardKeywords_144:„Unendliche Fäden\">>"
   },
-  State_135920_Name = {
-    Text = "<SingularityKeywords:Singularitäts-Verzerrung>: Für den Rest dieses Zuges, wenn ein anderer Erwecker eine Befehlskarte spielt, verbrauche 1 <SilkKeywords:Weberin>, um Verfolgung auszulösen: <DerivativeCardKeywords_137:„Unendliche Fäden\">"
+  State_135920_Desc = {
+    Text = "<SingularityKeywords:Singularitätsverzerrung>: Für den Rest dieser Runde, nachdem ein anderer Erweckungskörper eine Befehlskarte gespielt hat, verbrauche 1 <SilkKeywords:Lebensweber>, um die Jagd auszulösen: <DerivativeCardKeywords_144:„Endlose Fäden“>."
   },
   State_135921_Desc = {
     Text = "Schaden des Erweckungskörpers um 25% erhöht"
@@ -2729,10 +2725,10 @@ local Text_State = readonly({
     Text = "<KaiHuajishu:Gynoecium>"
   },
   State_139688_Desc = {
-    Text = "Team Unique: Arithmetica-Grenze +1, Effekte desselben Typs können nicht gestapelt werden.\nFür je 10 Basis-Aliemus des Ausrüsters verursacht dieser +<WeaponEffect_Num:[StateArg1]%> <Corrosion:Korrosion>-Stapelungen und bewirkt +<WeaponEffect_Num:[Float:StateArg2]％> Embryofusion."
+    Text = "Team Unique: Arithmetica-Grenze +1, Effekte desselben Typs können nicht gestapelt werden.\nFür je 10 Basis-Aliemus des Ausrüsters verursacht dieser +<WeaponEffect_Num:[StateArg1]%> <Corrosion:Korrosion>-Stapelungen und bewirkt +<WeaponEffect_Num:[Float:StateArg2]%> <EmbryoFusionIconKeywords:Embryofusion>."
   },
   State_139688_WeaponDesc = {
-    Text = "Arithmetica-Grenze +1, Effekte desselben Typs können nicht gestapelt werden.\nFür je 10 Basis-Aliemus des Ausrüsters verursacht dieser +<WeaponEffect_Num:[StateArg1]%> Feste <Corrosion:Korrosion>-Stapelungen und bewirkt +<WeaponEffect_Num:[Float:StateArg2]%> Embryofusion."
+    Text = "Arithmetica-Grenze +1, Effekte desselben Typs können nicht gestapelt werden.\nFür je 10 Basis-Aliemus des Ausrüsters verursacht dieser +<WeaponEffect_Num:[StateArg1]%> feste <Corrosion:Korrosion>-Stapelungen und bewirkt +<WeaponEffect_Num:[Float:StateArg2]%> <EmbryoFusionIconKeywords:Embryofusion>."
   },
   State_139689_Desc = {
     Text = "Team Unique: Nach dem Einsatz von „Blutroter Ofen“ erhält der Ausrüster Aliemus in Höhe von <WeaponEffect_Num:[StateArg1]%> des Basis-Aliemus. 3 Züge Abklingzeit."
@@ -2741,7 +2737,7 @@ local Text_State = readonly({
     Text = "Nach der Verwendung des „Blutroten Ofens \" erhält der Ausrüster <WeaponEffect_Num:[StateArg1] %> Basis-Aliemus als Aliemus, 3 Runden Abklingzeit."
   },
   State_139977_Desc = {
-    Text = "Wenn du in diesem Zug „Schlag \" spielst, verursacht „Schlag\"+[DescArg1] % Schaden mit Durchstechen; andernfalls erhältst du am Zugende +[Layer] Barriere."
+    Text = "Wenn du in diesem Zug „Schlag“ spielst, verursacht „Schlag“ beim dahinterstehenden Gegner zusätzlich 50 % Schaden; andernfalls erhältst du am Ende des Zuges +[Layer] Schild."
   },
   State_139977_Name = {
     Text = "Sternenbestie"
@@ -2762,7 +2758,7 @@ local Text_State = readonly({
     Text = "Pro Stapel wird der finale Effekt der nächsten Verherrlichung dieses Erweckers in dieser Runde – einschließlich Schaden, festes Schild, feste LP-Heilung, feste Stärke, STR▼, Tentakelschaden erhöht, festes Gift und fester Konter – um 1% erhöht."
   },
   State_140135_Name = {
-    Text = "<BreedingKeywords2:Ausbreitungsfiesta>"
+    Text = "<BreedingKeywords1:Ausbreitungsfiesta>"
   },
   State_140186_WeaponDesc = {
     Text = "Alle Schadensinstanzen des Wal-Sprungs +1"
@@ -2952,7 +2948,7 @@ local Text_State = readonly({
   State_140873_Name = {
     Text = "<AdaptKeywords:Anpassung>"
   },
-  State_140877_Name = {
+  State_140877_Desc = {
     Text = "Zusätzlich [DescArg1] Mal wirksam"
   },
   State_141468_Desc = {
@@ -3048,7 +3044,7 @@ local Text_State = readonly({
     Text = "Vorübergehender Wahnsinn"
   },
   State_142066_Desc = {
-    Text = "Schwäche-, Zerbrechlich- und Verderbenseffekte auf 50 % erhöht."
+    Text = "<WeaknessIconKeywords:Schwäche>-, <FragileIconKeywords:Zerbrechlich>- und <HeavyInjuryKeywords:Verderben>seffekte auf 50 % erhöht."
   },
   State_142066_Name = {
     Text = "Wesenseinblick"
@@ -3090,7 +3086,7 @@ local Text_State = readonly({
     Text = "Sechsflügel-Verdopplungsmarkierung"
   },
   State_142166_Desc = {
-    Text = "Siehe die allgemeine Streiklogik für spezifische Effekte. __ \"Nur für Entwicklungszwecke\""
+    Text = "Die spezifischen Effekte hängen von der allgemeinen Schlaglogik ab."
   },
   State_142213_Name = {
     Text = "Senke das Rechenleistungslimit"
@@ -3158,18 +3154,6 @@ local Text_State = readonly({
   State_142954_Name = {
     Text = "Arithmetica-Grenze"
   },
-  State_143002_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
-  },
-  State_143002_Name = {
-    Text = "Sattogua SR (Vorübergehender Text)"
-  },
-  State_143004_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
-  },
-  State_143004_Name = {
-    Text = "Satogua-Spezialwaffe (Temporärer Text)"
-  },
   State_143005_Desc = {
     Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
   },
@@ -3218,12 +3202,6 @@ local Text_State = readonly({
   State_143012_Name = {
     Text = "Shatako-Vogel SR (Vorübergehender Text)"
   },
-  State_143013_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
-  },
-  State_143013_Name = {
-    Text = "Genesis-Ogier SR (Vorübergehender Text)"
-  },
   State_143014_Desc = {
     Text = "<PVPWeaponKeywords:Schicksrad>: Vor der „Verherrlichung\" verliert man 25% der aktuellen LP; nach der „Verherrlichung\" verursacht man [StateArg1] Schaden an allen Gegnern und absaugt die gleiche Menge LP."
   },
@@ -3242,23 +3220,11 @@ local Text_State = readonly({
   State_143017_Name = {
     Text = "Lantigos-Spezialwaffe (Temporärer Text)"
   },
-  State_143018_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
-  },
-  State_143018_Name = {
-    Text = "Ursymbol Tulu SR (Vorübergehender Text)"
-  },
   State_143019_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: Nach „Verherrlichung\" werden allen Feinden [StateArg1] Stapel <PVPBless:Segen> auferlegt."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Fügt allen Gegnern nach „Verherrlichung“ [StateArg1] Stapelungen <PVPBless:Segen> zu."
   },
   State_143019_Name = {
     Text = "Die angenehme Wahrheit"
-  },
-  State_143020_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
-  },
-  State_143020_Name = {
-    Text = "Ursprung Ogier-Exklusivwaffe (Temporärer Text)"
   },
   State_143022_Desc = {
     Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
@@ -3279,13 +3245,13 @@ local Text_State = readonly({
     Text = "Offenbarung von Ursache und Wirkung"
   },
   State_143331_Desc = {
-    Text = "Bis zum Ende der nächsten Runde trägt <StatusApplier:> die Hälfte des Schadens. Dieser Zustand ist pro Team Unique, wird entfernt, wenn einer der beiden Gebundenen stirbt, und kann nicht vertrieben werden."
+    Text = "Absorbiert vor Ende des nächsten Zugs die Hälfte des SCH für <StatusApplier:>. Dieser Status ist Team Unique. Wird entfernt, wenn diese Einheit oder <StatusApplier:> stirbt. Kann nicht gebannt werden."
   },
   State_143331_Name = {
     Text = "Schaden tragen"
   },
   State_143333_Desc = {
-    Text = "Vor Beginn der nächsten Runde trägt <StatusApplier:> die Hälfte des Schadens. Dieser Zustand ist pro Team Unique, wird entfernt, wenn einer der beiden Gebundenen stirbt, und kann nicht vertrieben werden."
+    Text = "<StatusApplier:> absorbiert vor Beginn des nächsten Zugs die Hälfte des SCH für diese Einheit. Dieser Status ist Team Unique. Wird entfernt, wenn diese Einheit oder <StatusApplier:> stirbt. Kann nicht gebannt werden."
   },
   State_143333_Name = {
     Text = "Schadensverschiebung"
@@ -3300,7 +3266,7 @@ local Text_State = readonly({
     Text = "Verleiht „Der Knechtgaunt\" 1 zusätzliche Wirkung. Beim Spielen von „Der Knechtgaunt\" wird 1 Stapel verbraucht. Maximum 9 Stapel, wird am Kampfende nicht entfernt."
   },
   State_143340_Name = {
-    Text = "<BattueKeywords:Die Jagd>"
+    Text = "<BattueKeywords1:Die Jagd>"
   },
   State_143386_Desc = {
     Text = "Trägt die Hälfte des Schadens für <StatusApplier:>, kann nicht vertrieben werden."
@@ -3314,11 +3280,11 @@ local Text_State = readonly({
   State_143387_Name = {
     Text = "Schadensverschiebung"
   },
-  State_143406_Name = {
+  State_143406_Desc = {
     Text = "Diese Karte wirkt [DescArg1] Mal zusätzlich"
   },
   State_143408_Desc = {
-    Text = "Wenn von einem Feind angegriffen, wechsle zum Aliemus des Angreifers."
+    Text = "Wenn du von einem feindlichen Aliemus angegriffen wirst, verwandle dich in die [Layer]-Raserei des Angreifers."
   },
   State_143408_Name = {
     Text = "Der irrende Kompass"
@@ -3487,7 +3453,7 @@ local Text_State = readonly({
     Text = "<WormGrowth:Mahl>"
   },
   State_145229_Desc = {
-    Text = "Du bist Teil des Segens~! Kann von Caraboos Verherrlichung für einen Buff verbraucht werden, stapelt bis zu 5. Bleibt zwischen Kämpfen erhalten."
+    Text = "<Italic:Du bist Teil des Segens~!> Kann von Caraboos Verherrlichung für einen Buff verbraucht werden, stapelt bis zu 5 Mal. Bleibt über Kämpfe hinweg erhalten."
   },
   State_145229_Name = {
     Text = "<SacrificialMark:Opfer>"
@@ -3620,7 +3586,7 @@ local Text_State = readonly({
     Text = "Nach 2 Runden [StateArg1] Arithmetica erhalten [Layer] Mal."
   },
   State_145646_Name = {
-    Text = "Verzögerte Arithmetica"
+    Text = "Latenz Arithmetica"
   },
   State_145647_Desc = {
     Text = "Nach 2 Runden [StateArg1] Punkte <PowerIconKeywords:Stärke> erhalten [Layer] Mal."
@@ -3677,9 +3643,6 @@ Gegner
   State_145693_WeaponDesc = {
     Text = "Karten werden nicht in der Ablagephase in den Ablagestapel gelegt, sondern bleiben im Handkartenbereich"
   },
-  State_145694_Name = {
-    Text = "Symbiose mit dem Schwarzen Sumpf"
-  },
   State_145698_Desc = {
     Text = "Greift bevorzugt den per Zielerfassung gesperrten <StatusApplier:> an. Bei der Auswahl eines Einzelziels kann nur das gesperrte Ziel gewählt werden. Ignoriert Verspotten und Verborgenheit."
   },
@@ -3696,13 +3659,13 @@ Gegner
     Text = "Jede Stapel erhöht die Max LP um 10% von Caraboos KON (max. 50 Stapelungen). Bei maximalen Stapelungen heilen überschüssige Stapelungen stattdessen um das 3-Fache dieses LP-Wertes. Pro Nicht-Boss-Kampf können bis zu 10 Stapelungen „Sattheit“ erhalten werden. „Sattheit“ bleibt zwischen Kämpfen erhalten."
   },
   State_145709_Name = {
-    Text = "<WormGrowth:Mahl>"
+    Text = "<WormGrowth1:Mahl>"
   },
   State_145710_Desc = {
-    Text = "Du bist Teil des Segens~! Kann von Caraboos Verherrlichung für einen Buff verbraucht werden, stapelt bis zu 5. Bleibt zwischen Kämpfen erhalten."
+    Text = "<Italic:Du bist Teil des Segens~!> Kann von Caraboos Verherrlichung für einen Buff verbraucht werden, stapelt bis zu 5 Mal. Bleibt über Kämpfe hinweg erhalten."
   },
   State_145710_Name = {
-    Text = "<SacrificialMark:Opfer>"
+    Text = "<SacrificialMark1:Opfer>"
   },
   State_145901_Desc = {
     Text = [=[
@@ -3716,7 +3679,7 @@ Unsere Seite
     Text = "LP-Veränderung nach Zurücksetzen"
   },
   State_146041_Desc = {
-    Text = "Dieser Erweckter Körper fühlt sich vom weltlichen Lärm losgelöst.\n·Bis zum Ende des Zuges können keine Aktionen ausgeführt werden, Schaden wird um 99% reduziert; besitzt das Ziel keinen Widerstand, erhält es Widerstand.\n·Nach Ende des Effekts verursacht er <Damage:[Layer]> passiven Schaden an allen verbündeten Einheiten.\n·Besitzt das Ziel beim Anwenden bereits Widerstand, endet die Täuschung sofort und der Schaden am Ziel wird verdoppelt."
+    Text = "Dieser Erwecker fühlt sich von der sterblichen Welt losgelöst.\nKann vor dem Ende des Zuges keine Aktion ausführen, verringert SCH um 99 % und gewährt dem Ziel Widerstand, wenn es keinen Widerstand hat.\n· Wenn der Effekt endet, fügt allen befreundeten Zielen <Damage:[Layer]> Reinen SCH zu.\n· Hat das Ziel beim Anwenden bereits Widerstand, endet Täuschung sofort und der dem Ziel zugefügte SCH wird verdoppelt."
   },
   State_146041_Name = {Text = "Täuschung"},
   State_146043_Desc = {
@@ -3788,10 +3751,10 @@ Unsere Seite
   State_146155_Desc = {
     Text = "Dieser Erweckter Körper fühlt sich gut.\n·In den nächsten [Layer] „Fähigkeit\"-Karten werden zu „Segen?\"-Karten verändert; nach der Veränderung werden entsprechende Stapelungen verbraucht."
   },
-  State_146155_Name = {Text = "Sege"},
+  State_146155_Name = {Text = "Segnen"},
   State_146155_WeaponDesc = {Text = "Nein"},
   State_146202_Desc = {
-    Text = "Lässt diesen Erweckten Körper das Gefühl haben, dem weltlichen Lärm enthoben zu sein.\n·Bis zum Ende der Runde können keine Aktionen durchgeführt werden. Schaden wird um 99 % reduziert. Falls das Ziel keinen Widerstand hat, erhält es Widerstand.\n·Nach Ende des Effekts wird allen befreundeten Einheiten passiver Schaden in Höhe der entsprechenden Stapelungen zugefügt.\n·Falls das Ziel beim Anwenden bereits Widerstand besitzt, endet Täuschung sofort und der Schaden am Ziel wird verdoppelt."
+    Text = "Lässt den Erwecker die Geräusche der Welt vergessen.\nKann vor dem Ende des Zuges keine Aktion ausführen, verringert erlittenen SCH um 99 %. Hat das Ziel keinen Widerstand, erhält das Ziel Widerstand.\n· Wenn der Effekt endet, fügt allen verbündeten Einheiten Reinen SCH in Höhe der Anzahl der Stapelungen zu.\n· Hat das Ziel beim Anwenden bereits Widerstand, endet Täuschung sofort und der dem Ziel zugefügte SCH wird verdoppelt."
   },
   State_146202_Name = {
     Text = "<CardKeyWord:Beschwatzen>"
@@ -3935,7 +3898,7 @@ Unsere Seite
     Text = "Der <Blessing:Segen>-Effekt der nächsten gespielten <DerivativeCardKeywords_152:„Feengabe“> wird um 50% erhöht"
   },
   State_147737_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: Beim Ausrüsten erhält man [StateArg1] <MaxHPKeywords:Max LP>. Zu Rundenbeginn wird allen Gegnern <Damage:[Damage:StateArg2]> <PVPBleedingKeywords:Bluten>-Schaden zugefügt,"
+    Text = "<PVPWeaponKeywords:Schicksrad>: Erhält beim Ausrüsten [StateArg1] <MaxHPKeywords:Max LP>. Fügt zu Beginn des Zuges allen Gegnern <Damage:[Damage:StateArg2]> <PVPBleedingKeywords:Bluten>-SCH zu,"
   },
   State_147737_Name = {
     Text = "Dunkler als Dunkelheit"
@@ -3971,7 +3934,7 @@ Unsere Seite
     Text = "Zustand@Caraboo-Aktivität fügt vorübergehendes Keyflare-Limit hinzu_normales Chaos"
   },
   State_147797_Desc = {
-    Text = "Kann Aliemus, <PowerIconKeywords:Stärke>, LP, Keyflare und Arithmetica gewinnen oder verlieren sowie Karten ziehen."
+    Text = "Kann Aliemus, LP, Keyflare, Arithmetica und Ziehen erhalten oder verlieren, sowie <PowerIconKeywords:Stärke> erhalten oder <ExhaustionIconKeywords:Stärke> verringern."
   },
   State_147797_Name = {
     Text = "Pistoles de Marie"
@@ -3982,22 +3945,22 @@ Unsere Seite
   State_147800_Name = {
     Text = "Pistoles de Marie"
   },
-  State_147869_Name = {
+  State_147869_Desc = {
     Text = "Ziehe [Layer] Karten"
   },
-  State_147870_Name = {
+  State_147870_Desc = {
     Text = "Verursacht [Layer] Runden Schwäche an allen Feinden"
   },
-  State_147871_Name = {
+  State_147871_Desc = {
     Text = "Erhalte [Energy:DescArg1] Wahnsinn"
   },
-  State_147872_Name = {
+  State_147872_Desc = {
     Text = "Verursacht [Layer] Runden Verwundbarkeit an allen Feinden"
   },
-  State_147873_Name = {
+  State_147873_Desc = {
     Text = "Erhalte [Layer] Arithmetica"
   },
-  State_147874_Name = {
+  State_147874_Desc = {
     Text = "Erhalte [Block:DescArg1] Schildpunkte"
   },
   State_147962_Desc = {
@@ -4023,7 +3986,7 @@ Unsere Seite
     Text = "Göttliche Offenbarung des Neuen Bundes"
   },
   State_147971_Desc = {
-    Text = "Dieser Erwecker hat noch keine Erweckung erfahren... Wenn er kurz vor der Niederlage steht, werden LP wiederhergestellt und er erhält 1 Stapelung <InvincibleUntilRoused:Undurchdringliche Panzerung>. Nach der Erweckung wird <InvincibleUntilRoused:Undurchdringliche Panzerung> entfernt und er beginnt den Kampf in seiner wahren Form."
+    Text = "Dieser Erwecker wurde noch nicht erweckt... Er wird LP regenerieren und 1 Stapel <InvincibleUntilRoused:Silberkern-Verfestigung> erhalten, wenn er kurz vor der Niederlage steht; sobald er erweckt wird, verliert er den <InvincibleUntilRoused:Silberkern-Verfestigung>-Stapel und kämpft mit voller Kraft."
   },
   State_147971_Name = {
     Text = "Nicht erweckt"
@@ -4053,25 +4016,13 @@ Unsere Seite
     Text = "Qual Erlösung"
   },
   State_148020_Desc = {
-    Text = "Immun gegen jeden Schaden und kann keine LP verlieren. Wird nach dem Erwecken entfernt."
+    Text = "Immun gegen allen Schaden und kann keine LP verlieren, wird nach dem Erwecken entfernt."
   },
   State_148020_Name = {
     Text = "Silberkern-Verfestigung"
   },
   State_148021_Name = {
     Text = "Zustand@Monster allgemeine Wiederbelebung vor Erwecken Immun-Entfernung Markierung"
-  },
-  State_148073_Name = {
-    Text = "Ziehe 1 Karte"
-  },
-  State_148074_Desc = {
-    Text = "Karten werden nicht in der Ablagephase in den Ablagestapel gelegt, sondern bleiben im Handkartenbereich"
-  },
-  State_148074_Name = {
-    Text = "<RetainIconKeywords:Behalten>"
-  },
-  State_148074_WeaponDesc = {
-    Text = "Karten werden nicht in der Ablagephase in den Ablagestapel gelegt, sondern bleiben im Handkartenbereich"
   },
   State_148076_Name = {
     Text = "Weg zur Reinheit Kartenspiel-Überwachung"
@@ -4107,7 +4058,7 @@ Unsere Seite
     Text = "Blutige Fesseln"
   },
   State_148387_Desc = {
-    Text = "Dieser Erwecker hat noch keine Erweckung erfahren... Wenn er kurz vor der Niederlage steht, werden LP wiederhergestellt und er erhält 1 Stapelung <InvincibleUntilRoused:Undurchdringliche Panzerung>. Nach der Erweckung wird <InvincibleUntilRoused:Undurchdringliche Panzerung> entfernt und er beginnt den Kampf in seiner wahren Form."
+    Text = "Dieser Erwecker wurde noch nicht erweckt... Er wird LP regenerieren und 1 Stapel <InvincibleUntilRoused:Silberkern-Verfestigung> erhalten, wenn er kurz vor der Niederlage steht; sobald er erweckt wird, verliert er den <InvincibleUntilRoused:Silberkern-Verfestigung>-Stapel und kämpft mit voller Kraft."
   },
   State_148387_Name = {
     Text = "Nicht erweckt"
@@ -4182,7 +4133,7 @@ Unsere Seite
     Text = "Nach Beginn der Erkundung wird 1 <Backupbody[StateArg3]:„Seelensynchronisation\"> zum Kartendeck hinzugefügt. „Seelensynchronisation“: Arithmetica-Kosten 0, nach dem Spielen erhält man 1 Arithmetica. <RetainIconKeywords:Behalten>: Sammelt eine feste LP-Heilungsmenge in Höhe von <WeaponEffect_Num:[StateArg1]%> der KON des Ausrüsters sowie <WeaponEffect_Num:[StateArg2]> feste Aliemus-Punkte in dieser Karte. Wurde diese Karte nicht zerstört, kann einmal der Tod verhindert werden und alle gesammelten LP-Heilungsmengen und Aliemus werden freigesetzt. Danach wird diese Karte <DestructionKeywords:zerstört>."
   },
   State_148513_Desc = {
-    Text = "Der Gegner wird am Ende seines Zuges seine Hand nicht abwerfen. Am Ende des Zuges füge nacheinander 2 Schichten <FragileIconKeywords: Zerbrechlich>, <WeaknessIconKeywords: Schwäche>, <HeavyInjuryKeywords: Blight> und <VulnerabilityIconKeywords: Verwundbar> hinzu."
+    Text = "Der Gegner wird am Ende seines Zuges seine Handkarten nicht abwerfen. Am Ende des Zuges werden nacheinander 2 Schichten <FragileIconKeywords:Zerbrechlich>, <WeaknessIconKeywords:Schwäche>, <HeavyInjuryKeywords:Verderben> und <VulnerabilityIconKeywords:Verwundbar> angewendet."
   },
   State_148513_Name = {
     Text = "Stimmen aus dem Jenseits"
@@ -4193,19 +4144,13 @@ Unsere Seite
   State_148520_Name = {
     Text = "Fesseln der Feindschaft"
   },
-  State_148522_Desc = {
-    Text = "Team Unique: Schild und Stärke der „Verherrlichung“ des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%>."
-  },
-  State_148524_Desc = {
-    Text = "Team Unique: Schild und Stärke der „Verherrlichung“ des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Die Schild-Verstärkung der „Verteidigung“ des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg2]%>. Nach dem Spielen von „Verteidigung“ erhält der Ausrüster Stärke in Höhe von <WeaponEffect_Num:[StateArg3]%> seiner ANG."
-  },
   State_148540_Desc = {
     Text = "Latenz[Layer]: Die Arithmetica-Kosten der [StateArg1] Befehlskarten mit der höchsten Arithmetica von <AwakerName:[DescArg1]> werden um [StateArg2] gesenkt."
   },
   State_148540_Name = {
     Text = "Spiegel der Voraussicht – Latenz[Layer]"
   },
-  State_148541_Name = {
+  State_148541_Desc = {
     Text = "Entferne den „Stagnierung“-Effekt von der Karte des ausgewählten Erweckers auf der Hand"
   },
   State_148544_Desc = {
@@ -4226,7 +4171,7 @@ Unsere Seite
   State_148548_Name = {
     Text = "In Reflexion versunken"
   },
-  State_148549_Name = {
+  State_148549_Desc = {
     Text = "Alle „Vorbereiten“-Effekte auf der Hand auslösen"
   },
   State_148553_Desc = {
@@ -4265,11 +4210,11 @@ Unsere Seite
   State_148561_Name = {
     Text = "<ExclamationPointColour:Verdrehter Wunsch>"
   },
-  State_148562_Name = {
+  State_148562_Desc = {
     Text = "Der gewählte Erwecker erhält 10 Punkte Aliemus"
   },
   State_148563_Desc = {
-    Text = "Latenz[Layer]: Der Schild und die LP-Heilungs-Verstärkung, die <AwakerName:[DescArg1]> bei der nächsten Verherrlichung erhält, werden um [StateArg1]% erhöht."
+    Text = "Verzögerung[Layer] ：Der endgültige Schild und die LP-Heilung, die <AwakerName:[DescArg1]> beim nächsten Aliemus-Ausbruch erhält, werden um [StateArg1]％ erhöht."
   },
   State_148563_Name = {
     Text = "Feder der Gerechtigkeit – Latenz[Layer]"
@@ -4281,7 +4226,7 @@ Unsere Seite
     Text = "Faden des Schicksals"
   },
   State_148569_Desc = {
-    Text = "Der Schild und die LP-Heilungs-Verstärkung, die <AwakerName:[DescArg1]> bei der nächsten Verherrlichung erhält, werden um [Layer]% erhöht."
+    Text = "Der endgültige Schild und die LP-Heilung, die <AwakerName:[DescArg1]> beim nächsten Aliemus-Ausbruch erhält, werden um [Layer]％ erhöht."
   },
   State_148569_Name = {
     Text = "Feder der Gerechtigkeit"
@@ -4298,8 +4243,32 @@ Unsere Seite
   State_148574_Name = {
     Text = "Faden des Schicksals – Latenz[Layer]"
   },
-  State_148575_Name = {
+  State_148575_Desc = {
     Text = "Der gewählte Erwecker erhält 20 Punkte Aliemus"
+  },
+  State_148975_Desc = {
+    Text = "Karten werden nicht in der Ablagephase in den Ablagestapel gelegt, sondern bleiben im Handkartenbereich"
+  },
+  State_148975_Name = {
+    Text = "<RetainIconKeywords:Behalten>"
+  },
+  State_148975_WeaponDesc = {
+    Text = "Karten werden nicht in der Ablagephase in den Ablagestapel gelegt, sondern bleiben im Handkartenbereich"
+  },
+  State_148978_Desc = {
+    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
+  },
+  State_148978_Name = {
+    Text = "Eidbrecher · Ogier SR (vorübergehender Text)"
+  },
+  State_148980_Desc = {
+    Text = "Ziehe 1 Karte"
+  },
+  State_148985_Desc = {
+    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
+  },
+  State_148985_Name = {
+    Text = "Eidbrecher · Ogier – Exklusivwaffe (vorübergehender Text)"
   },
   State_149089_Name = {
     Text = "Zustand@Laternen-Hund Kleines Fress-Aliemus-Kennzeichen"
@@ -4311,10 +4280,10 @@ Unsere Seite
     Text = "Verschlingen"
   },
   State_149094_Desc = {
-    Text = "Team Unique: Der Basis-Schild, der durch die Verherrlichung des Ausrüsters erzeugt wird, +<WeaponEffect_Num:[StateArg1]%>. Nachdem der Ausrüster eine Befehlskarte gespielt hat, die ein Symptom: Schwäche verursacht, erhöht sich der Basis-Schild der nächsten Ausrüstungs-Befehlskarte um +<WeaknessIconKeywords:Schwäche>... Warte – der Basis-Schild der nächsten Ausrüstungs-Befehlskarte +<WeaponEffect_Num:[StateArg1]%>. Nicht stapelbar. Bei Verwendung von „Blutroter Ofen\" wird die Fähigkeitskarte des Ausrüsters mit den höchsten Arithmetica-Kosten gezogen, Embryofusion +<EmbryoFusionIconKeywords:Embryofusion>... +<WeaponEffect_Num:[StateArg1]%>, 3 Runden Abklingzeit."
+    Text = "Team Unique: Der vom Ausrüster durch Verherrlichung erzeugte Basis-Schild +<WeaponEffect_Num:[StateArg1]%>. Nachdem der Ausrüster eine Befehlskarte spielt, die <WeaknessIconKeywords:Symptom: Schwäche> verursacht, erhöht sich der Basis-Schild der nächsten Ausrüstungs-Befehlskarte um +<WeaponEffect_Num:[StateArg1]%>. Nicht stapelbar. Bei Verwendung von „Blutroter Ofen“ wird die Fähigkeitskarte des Ausrüsters mit den höchsten Arithmetica-Kosten gezogen, <EmbryoFusionIconKeywords:Embryofusion> +<WeaponEffect_Num:[StateArg1]%>, 3-Zug-Abklingzeit."
   },
   State_149094_WeaponDesc = {
-    Text = "Der Basis-Schild der Verherrlichung des Ausrüsters +<WeaponEffect_Num:[StateArg1]%>. Nachdem der Ausrüster eine Befehlskarte gespielt hat, die <WeaknessIconKeywords:Symptom: Schwäche> verursacht, erhöht sich der Befehlskarten-Basis-Schild des Ausrüsters um +<WeaponEffect_Num:[StateArg1]%>. Bei Verwendung von „Blutroter Ofen\" wird die Fähigkeitskarte des Ausrüsters mit den höchsten Arithmetica-Kosten gezogen, Embryofusion +<EmbryoFusionIconKeywords:><WeaponEffect_Num: [StateArg1]>, 3-Runden-Abklingzeit."
+    Text = "Basis-Schild der Verherrlichung des Ausrüsters +<WeaponEffect_Num:[StateArg1]%>. Nachdem der Ausrüster eine Befehlskarte spielt, die <WeaknessIconKeywords:Symptom: Schwäche> verursacht, erhöht sich der Basis-Schild seiner Befehlskarte um +<WeaponEffect_Num:[StateArg1]%>. Bei Verwendung von „Blutroter Ofen“ wird die Fähigkeitskarte des Ausrüsters mit den höchsten Arithmetica-Kosten gezogen, <EmbryoFusionIconKeywords:Embryofusion> +<WeaponEffect_Num: [StateArg1]>, 3-Zug-Abklingzeit."
   },
   State_149122_Desc = {
     Text = "Beim Tod wird sofort 1 zufälliger „Laternen-Hund“ beschworen, dessen „Schwarmeffekt“ um 1 Stapelung reduziert ist."
@@ -4381,13 +4350,13 @@ Unsere Seite
     Text = "Max LP um [Layer] gesenkt, nach dem Kampf halbiert."
   },
   State_149167_Name = {
-    Text = "<BoneHitKeywords:Scathe>"
+    Text = "<BlueKeyWord:Scathe>"
   },
   State_149169_Desc = {
     Text = "Jede Stapel erhöht die Max LP um 10% von Caraboos KON (max. 50 Stapelungen). Bei maximalen Stapelungen heilen überschüssige Stapelungen stattdessen um das 3-Fache dieses LP-Wertes. Pro Nicht-Boss-Kampf können bis zu 10 Stapelungen „Sattheit“ erhalten werden. „Sattheit“ bleibt zwischen Kämpfen erhalten."
   },
   State_149169_Name = {
-    Text = "<WormGrowth:Mahl>"
+    Text = "<WormGrowth2:Mahl>"
   },
   State_149172_Desc = {
     Text = "Team Unique: Nachdem der Ausrüster eine Befehlskarte spielt, die <WeaknessIconKeywords:Symptom: Schwäche> verursacht, erhöht sich der Basis-Schild der nächsten Ausrüstungs-Befehlskarte um +<WeaponEffect_Num:[StateArg1]%>. Kann nicht gestapelt werden."
@@ -4528,7 +4497,7 @@ Unsere Seite
     Text = "Erlittener Verherrlichungsschaden +50%"
   },
   State_149265_Desc = {
-    Text = "Nach dem Tod wird sofort ein zufälliger „Wendigo“ beschworen, dessen „Schwarmeffekt“ um 1 Stapel verringert wird."
+    Text = "Beim Tod wird sofort „Der Schneewanderer“ oder „Der Flammengebundene“ beschworen und dessen „Schwarmeffekt“ um 1 Stapel reduziert."
   },
   State_149265_Name = {
     Text = "Schwarmeffekt"
@@ -4546,7 +4515,7 @@ Unsere Seite
     Text = "Schattenhülle"
   },
   State_149270_Desc = {
-    Text = "Nach dem Tod wird sofort ein zufälliger „Wendigo“ beschworen, dessen „Schwarmeffekt“ um 1 Stapel verringert wird."
+    Text = "Beim Tod wird sofort „Der Schneewanderer“ oder „Der Flammengebundene“ beschworen und dessen „Schwarmeffekt“ um 1 Stapel reduziert."
   },
   State_149270_Name = {
     Text = "Schwarmeffekt"
@@ -4555,7 +4524,7 @@ Unsere Seite
     Text = "Zustand@Laternen-Beter Stagnierung-Stapelungen-Aufzeichnung"
   },
   State_149391_Desc = {
-    Text = "Dieser Erwecker hat noch keine Erweckung erfahren... Wenn er kurz vor der Niederlage steht, werden LP wiederhergestellt und er erhält 1 Stapelung <InvincibleUntilRoused:Undurchdringliche Panzerung>. Nach der Erweckung wird <InvincibleUntilRoused:Undurchdringliche Panzerung> entfernt und er beginnt den Kampf in seiner wahren Form."
+    Text = "Dieser Erwecker wurde noch nicht erweckt... Er wird LP regenerieren und 1 Stapel <InvincibleUntilRoused:Silberkern-Verfestigung> erhalten, wenn er kurz vor der Niederlage steht; sobald er erweckt wird, verliert er den <InvincibleUntilRoused:Silberkern-Verfestigung>-Stapel und kämpft mit voller Kraft."
   },
   State_149391_Name = {
     Text = "Nicht erweckt"
@@ -4617,13 +4586,13 @@ Unsere Seite
   },
   State_149576_Name = {Text = "Mahl"},
   State_149618_Desc = {
-    Text = "Nach 2 Runden werden folgende Effekte ausgelöst:\nErhalte [DescArg1] Punkte Arithmetica. \nErhalte [DescArg2] Punkte Stärke. \nErhalte [DescArg3] Punkte Keyflare. \nErhalte [DescArg5] Punkte Aliemus. \n[DescArg6] Karte(n) ziehen.\nErhalte [DescArg7] Punkte vorübergehende Schadenamplifikation.\nAlle Feinde verlieren vorübergehend [DescArg4] Punkte Stärke."
+    Text = "Löst folgende Effekte nach 2 Runden aus:\nErhalte [DescArg1] Arithmetica.\nErhalte [DescArg2] STR.\nErhalte [DescArg3] Keyflare.\nErhalte [DescArg5] Festen Aliemus.\nZiehe [DescArg6] <plural value=\"[DescArg6]\" singular=\"Karte\" plural=\"Karten\">.\nErhalte [DescArg7] Vorübergehende Schadenamplifikation.\nReduziere vorübergehend die STR aller Feinde um [DescArg4]."
   },
   State_149618_Name = {
     Text = "Verpasste Gelegenheit2"
   },
   State_149619_Desc = {
-    Text = "Nach 1 Runde werden folgende Effekte ausgelöst:\nErhalte [DescArg1] Punkte Arithmetica. \nErhalte [DescArg2] Punkte Stärke. \nErhalte [DescArg3] Punkte Keyflare. \nErhalte [DescArg5] Punkte Aliemus. \n[DescArg6] Karte(n) ziehen.\nErhalte [DescArg7] Punkte vorübergehende Schadenamplifikation.\nAlle Feinde verlieren vorübergehend [DescArg4] Punkte Stärke."
+    Text = "Löst folgende Effekte nach 1 Runde aus:\nErhalte [DescArg1] Arithmetica.\nErhalte [DescArg2] STR.\nErhalte [DescArg3] Keyflare.\nErhalte [DescArg5] Festen Aliemus.\nZiehe [DescArg6] <plural value=\"[DescArg6]\" singular=\"Karte\" plural=\"Karten\">.\nErhalte [DescArg7] Vorübergehende Schadenamplifikation.\nReduziere vorübergehend die STR aller Feinde um [DescArg4]."
   },
   State_149619_Name = {
     Text = "Verpasste Gelegenheit1"
@@ -4704,7 +4673,7 @@ Unsere Seite
     Text = "Honigsüße Täuschung"
   },
   State_149744_Desc = {
-    Text = "Der nächste gespielte Segen löst keinen negativen Effekt aus"
+    Text = "Caraboos nächste [Layer] „Segen“ lösen keine „Preis“-Effekte aus."
   },
   State_149744_Name = {
     Text = "Debuff-Immunität"
@@ -4727,35 +4696,17 @@ Unsere Seite
   State_149782_Name = {
     Text = "Wandlungsfrucht"
   },
-  State_149787_Desc = {
-    Text = "Pro Stapel erhöht sich der Gesamtschaden der Befehlskarten von Eidbrecher·Ogier um [DescArg2]%, die Anzahl der gezogenen Karten zu Rundenbeginn wird um 1 verringert, Krit. Schaden erhöht sich um [DescArg3]%, Maximum [DescArg1] Stapel, wird am Kampfende nicht entfernt."
-  },
-  State_149787_Name = {
-    Text = "<KuangNu:Dunkle Strömung>"
-  },
-  State_149788_Desc = {
-    Text = "Beim Spielen von Eidbrecher·Ogiers „Fähigkeit“ 1 Stapelung verbrauchen, um 1 „Verteidigungs“-Karte zu ziehen, die vor dem nächsten Spielen Behalten erhält. Maximal [DescArg1] Stapelungen. Wird am Ende des Kampfes nicht zurückgesetzt."
-  },
-  State_149788_Name = {
-    Text = "<ShuZui:Selbstvorwurf>"
-  },
   State_149789_Desc = {
     Text = "Pro Stapel erhöht sich der Gesamtschaden der Befehlskarten von Eidbrecher·Ogier um 33%, die Anzahl der gezogenen Karten zu Rundenbeginn wird um 1 verringert, Maximum [DescArg1] Stapel, wird am Kampfende nicht entfernt."
   },
   State_149789_Name = {
-    Text = "<KuangNu:Dunkle Strömung>"
-  },
-  State_149790_Desc = {
-    Text = "Pro Stapel erhöht sich der Gesamtschaden der Befehlskarten von Eidbrecher·Ogier um [DescArg2]%, die Anzahl der gezogenen Karten zu Rundenbeginn wird um 1 verringert, Maximum [DescArg1] Stapel, wird am Kampfende nicht entfernt."
-  },
-  State_149790_Name = {
-    Text = "<KuangNu:Dunkle Strömung>"
+    Text = "<AnYong:Unterströmung>"
   },
   State_149791_Desc = {
-    Text = "Beim Spielen von Eidbrecher·Ogiers „Fähigkeit“ 1 Stapelung verbrauchen, um 1 „Verteidigungs“-Karte zu ziehen, die vor dem nächsten Spielen Behalten erhält. Maximal [DescArg1] Stapelungen. Wird am Ende des Kampfes nicht zurückgesetzt."
+    Text = "Wenn eine „Fertigkeit“ von Ogier: Eidgebunden gespielt wird, wird 1 Stapelung verbraucht, um 1 seiner Verteidigungskarten zu ziehen. Die gezogene Karte erhält Behalten, bis sie gespielt wird. Max. [DescArg1] Stapelungen. „Schuld“ bleibt zwischen Kämpfen bestehen."
   },
   State_149791_Name = {
-    Text = "<ShuZui:Selbstvorwurf>"
+    Text = "<ZiZui:Schuld>"
   },
   State_149814_Desc = {
     Text = "Temp. Schadenamplifikation +[Layer]."
@@ -4773,49 +4724,73 @@ Unsere Seite
   State_149892_Name = {
     Text = "Schöne Wahrheit"
   },
+  State_149913_Desc = {
+    Text = "Vor dem Ende des Zuges werden die Zustände <WeaknessIconKeywords:Symptom: Schwäche> und <VulnerabilityIconKeywords:Verwundbar> auf den Feind übertragen. [Kritisch beschädigt, kann nicht wirken]"
+  },
   State_149913_Name = {
-    Text = "Zustand@Makrophagen-Wurm-Schatz Effekt_Tinct Beschädigt"
+    Text = "(Zerbrochener) Spiegel der Voraussicht"
+  },
+  State_149914_Desc = {
+    Text = "Besitzt 0 Nebelschild-Lagen, entfernt am Ende der Runde 0 Keyflare des Gegners. [Vollständig zerstört, unwirksam, nicht reparierbar]"
   },
   State_149914_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_William Damaged"
+    Text = "(Zerbrochener) Schlüssel der Goetia"
+  },
+  State_149915_Desc = {
+    Text = "Besitzt 50 Nebelschild-Lagen, entfernt am Ende der Runde 350 Keyflare des Gegners. [Nach Einsatz von „Umschmieden: Silberschlüssel“ dauerhaft zerstört]"
   },
   State_149915_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_William"
+    Text = "Schlüssel der Goetia"
+  },
+  State_149916_Desc = {
+    Text = "Erhält zu Beginn der Runde ein <CardKeyWord:Frostschild> in Höhe von 0% der Max LP. [Schwer beschädigt, unwirksam]"
   },
   State_149916_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Castor Damaged"
+    Text = "(Zerbrochene) Feder der Gerechtigkeit"
+  },
+  State_149917_Desc = {
+    Text = "Fügt beim Verursachen von Schaden zusätzlich 0% <BleedingIconKeywords:Bluten> zu. [Schwer beschädigt, unwirksam]"
   },
   State_149917_Name = {
-    Text = "Zustand@Makrophagen-Wurm-Schatz Effekt_Blutkette Helot Beschädigt"
+    Text = "(Zerbrochenes) Auge des Verderbens"
   },
-  State_149918_Name = {
-    Text = "Zustand@Makrophagen-Wurm-Schatz Rundenstart-Test"
+  State_149919_Desc = {
+    Text = "Überträgt vor Ende der Runde die Zustände <WeaknessIconKeywords:Schwäche> und <VulnerabilityIconKeywords:Verwundbar> auf den Gegner. [Nach vollständigem Blocken von 1 Runde feindlicher Angriffe vernichtet]"
   },
   State_149919_Name = {
-    Text = "Zustand@Makrophagen-Wurm-Schatz Effekt_Tinct"
+    Text = "Spiegel der Voraussicht"
+  },
+  State_149920_Desc = {
+    Text = "Fügt jede Runde [DescArg1] Stapelungen <MonsterCutKeywords:Endgültiges Urteil> zu. [Wird zerstört und entfernt die Unendliche Wunde, wenn die Unendliche Wunde erhalten wird]"
   },
   State_149920_Name = {
-    Text = "Zustand@Makrophagen-Wurm-Schatz Effekt_Arachne"
+    Text = "Faden des Schicksals"
+  },
+  State_149921_Desc = {
+    Text = "Fügt jede Runde [DescArg1] Stapelungen <MonsterCutKeywords:Endgültiges Urteil> zu. [Schwer beschädigt, kann nicht aktiviert werden]"
   },
   State_149921_Name = {
-    Text = "Zustand@Makrophagen-Wurm-Schatz Effekt_Arachne Beschädigt"
+    Text = "(Zerbrochener) Faden des Schicksals"
+  },
+  State_149922_Desc = {
+    Text = "Erhält zu Beginn der Runde ein <CardKeyWord:Frostschild> in Höhe von 3% der Max LP ([DescArg2]). [Nach 2-maligem Zerstören des <CardKeyWord:Frostschilds> vernichtet, verbleibend: [DescArg1] Mal]"
   },
   State_149922_Name = {
-    Text = "State@Macrophage Worm Treasure Effect_Castor"
+    Text = "Feder der Gerechtigkeit"
+  },
+  State_149923_Desc = {
+    Text = "Fügt beim Verursachen von Schaden zusätzlich 35% <BleedingIconKeywords:Bluten> zu. [Nach 5 Einsätzen von Verherrlichung vernichtet, verbleibend: [DescArg1] Mal]"
   },
   State_149923_Name = {
-    Text = "Zustand@Makrophagen-Wurm-Schatz Effekt_Blutkette Helot"
+    Text = "Auge des Verderbens"
   },
   State_149930_Desc = {
     Text = "Pro Stapelung wird der Gesamtschaden der Befehlskarten von Eidbrecher·Ogier um 50% erhöht. Zu Beginn der Runde Ziehanzahl –1. Maximal [DescArg1] Stapelungen. Wird am Ende des Kampfes nicht zurückgesetzt."
   },
   State_149930_Name = {
-    Text = "<KuangNu2:Dunkle Strömung>"
+    Text = "<AnYong2:Unterströmung>"
   },
   State_149931_Desc = {
-    Text = "Es gibt 7 Arten von Effekten, darunter: STR erhalten, Blutroter Ofen-Antworten ansammeln, alle Erwecker erhalten Aliemus, Embryofusion-Verstärkung, Karten ziehen, Keyflare erhalten und vorübergehende Schadenamplifikation-Verstärkung."
-  },
-  State_149931_Name = {
     Text = "<Blessing:Segen>"
   },
   State_149933_Name = {
@@ -4829,6 +4804,911 @@ Unsere Seite
   },
   State_149939_Name = {
     Text = "Blutige Fesseln"
+  },
+  State_150110_Desc = {
+    Text = "Beim Verursachen von ungeblockt­em Schaden werden 5% in <IntoxicationIconKeywords:Gift> umgewandelt und die eigenen Max LP um 1% erhöht. Wann immer LP verloren gehen, können pro Mal maximal 5% ([DescArg1]) der Max LP verloren gehen."
+  },
+  State_150110_Name = {
+    Text = "Frucht der Versuchung"
+  },
+  State_150116_Desc = {
+    Text = "Wird zu Beginn des Zuges aufgehoben. Bei Erreichen von 10 Stapelungen wird sofort nach dem Spielen der nächsten Karte gehandelt und zur nächsten Absicht gewechselt."
+  },
+  State_150116_Name = {
+    Text = "Vorübergehender Wahnsinn"
+  },
+  State_150118_Desc = {
+    Text = "Beginne mit 10 Stapelungen Wahnsinn. Für jede erlittene Instanz von Aktivem Schaden erhältst du 1 Stapel Wahnsinn."
+  },
+  State_150118_Name = {
+    Text = "Gequälter Rausch"
+  },
+  State_150121_Desc = {
+    Text = "Beginne mit 10 Stapelungen Wahnsinn. Für jede erlittene Instanz von Aktivem Schaden erhältst du 1 Stapel Wahnsinn."
+  },
+  State_150121_Name = {
+    Text = "Gequälter Rausch"
+  },
+  State_150413_Desc = {
+    Text = "Wird zu Beginn des Zuges aufgehoben. Bei Erreichen von 10 Stapelungen wird sofort nach dem Spielen der nächsten Karte gehandelt und zur nächsten Absicht gewechselt."
+  },
+  State_150413_Name = {
+    Text = "Vorübergehender Wahnsinn"
+  },
+  State_150441_Desc = {
+    Text = "Kann nicht handeln, entfernt am Ende der Runde 1 Lage."
+  },
+  State_150441_Name = {
+    Text = "Omni-Erstickung"
+  },
+  State_150483_Name = {
+    Text = "Erwecker mit höchstem Schaden"
+  },
+  State_150484_Name = {
+    Text = "Erwecker mit höchstem Schaden"
+  },
+  State_150488_Desc = {
+    Text = "Testanzeige"
+  },
+  State_150488_Name = {
+    Text = "Zustand@Aktuelle Schatzanzahl des Makrophagen-Wurms"
+  },
+  State_150510_Desc = {
+    Text = "<RetainIconKeywordsColour:Sammeln [Layer]>"
+  },
+  State_150512_Desc = {
+    Text = "<RetainIconKeywordsColour:Sammeln [Layer]>"
+  },
+  State_150534_Desc = {
+    Text = "Erhält pro Zug Alte Glut in Höhe von 1% der Max LP, aber der Feind erhält pro Zug <BoneHitKeywords:Scathe> in Höhe von 15% der Max LP."
+  },
+  State_150534_Name = {Text = "Zerstreuen"},
+  State_150541_Name = {
+    Text = "Siebensternenausrichtung"
+  },
+  State_150543_Desc = {
+    Text = "Kann nicht handeln, entfernt am Ende der Runde 1 Lage."
+  },
+  State_150543_Name = {
+    Text = "Omni-Erstickung"
+  },
+  State_150544_Desc = {
+    Text = "Wenn sich 2 gleichnamige Karten in der Hand befinden, werden die gleichnamigen Karten zusammengeführt und ein Aufstieg durchgeführt."
+  },
+  State_150544_Name = {Text = "Sammeln 2"},
+  State_150620_Name = {
+    Text = "Spiegel der Voraussicht"
+  },
+  State_150634_Desc = {
+    Text = "Kann keine Aktion ausführen, verbleibend [DescArg1] Runden."
+  },
+  State_150634_Name = {
+    Text = "Omni-Erstickung"
+  },
+  State_150861_Desc = {
+    Text = "<FeverTips:Nach dem Spielen agiert der Gegner sofort>"
+  },
+  State_151359_Name = {
+    Text = "<IntoxicationColour:Vergiftung>"
+  },
+  State_151504_Desc = {
+    Text = "Test. Spielerattribut, optional.\nÄndert das Attribut <BlueKeyWord:test_gcrbf_target_flg>.\n0=Ziel nicht berechnen, 1=Gegner in vorderer Reihe, 2=Gegner in hinterer Reihe, 3=Zufälliger Gegner."
+  },
+  State_151504_Name = {
+    Text = "Test · Zielkennung"
+  },
+  State_151505_Desc = {
+    Text = "Test. Spielerattribut, optional.\nÄndert das Attribut <BlueKeyWord:test_gcrbf_caster_flg>.\n0=Standardwirker, 1/2/3/4=Erwecker-Positionsreihenfolge, 5=Spieler."
+  },
+  State_151505_Name = {
+    Text = "Test · Wirkerkennung"
+  },
+  State_151506_Desc = {
+    Text = "Test. Spielerattribut, erforderlich.\nÄndert das Attribut <BlueKeyWord:test_gcrbf_fm_flg>.\n1=Schaden, 2=Heilung, 3=Schild, 4=Aliemus, 5=Gift, 6=Stärke, 7=Kontaktschaden, 8=Gegenangriff, 9=Richtspruch, 10=Berauben, 11=Korrosion."
+  },
+  State_151506_Name = {
+    Text = "Test · Typkennung"
+  },
+  State_151523_Desc = {
+    Text = "Fügt dem Ziel in dieser Runde bei jedem Verursachen von Schaden 1-mal <FixedDamage:Reinen SCH> in Höhe von [DescArg1]% <PowerIconKeywords:Temporäre STR> zu."
+  },
+  State_151523_Name = {
+    Text = "Lemuria-Einberufung"
+  },
+  State_151539_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips1: Nekropolis-Aura>"
+  },
+  State_151540_Desc = {
+    Text = "Die erste Befehlskarte jeder Runde kostet [Layer] weniger Arithmetica."
+  },
+  State_151540_Name = {
+    Text = "<School_4:Aura des Schicksalstheaters>"
+  },
+  State_151541_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips1: Nekropolis-Aura>, <Unit7Resonance_Tips2: Lemuria-Aura>"
+  },
+  State_151542_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips3: Schicksalstheater-Aura>"
+  },
+  State_151543_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips1: Nekropolis-Aura>, <Unit7Resonance_Tips3: Schicksalstheater-Aura>"
+  },
+  State_151544_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips1: Nekropolis-Aura>, <Unit7Resonance_Tips2: Lemuria-Aura>, <Unit7Resonance_Tips3: Schicksalstheater-Aura>"
+  },
+  State_151545_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips2: Lemuria-Aura>, <Unit7Resonance_Tips3: Schicksalstheater-Aura>"
+  },
+  State_151546_WeaponDesc = {
+    Text = "Ändere die Arithmetica Kosten der Karte vor dem Spielen"
+  },
+  State_151547_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips2: Lemuria-Aura>"
+  },
+  State_151550_Desc = {
+    Text = "Die erste Befehlskarte jeder Runde kostet [DescArg1] weniger Arithmetica. Wird nach dem Versammeln einer Fraktion verbraucht."
+  },
+  State_151550_Name = {
+    Text = "<Unit7Resonance_Tips3:Schicksalstheater-Aura>"
+  },
+  State_151551_Desc = {
+    Text = "Fügt nach Rundenende dem Gegner mit den höchsten LP Schaden in Höhe von [DescArg1]% seiner Max LP zu, wird nach dem Versammeln der Fraktion verbraucht."
+  },
+  State_151551_Name = {
+    Text = "<Unit7Resonance_Tips2:Lemuria-Aura>"
+  },
+  State_151552_Desc = {
+    Text = "Nach Rundenende erhalten alle Erwecker [DescArg1] Aliemus, wird nach dem Versammeln der Fraktion verbraucht."
+  },
+  State_151552_Name = {
+    Text = "<Unit7Resonance_Tips1: Nekropolis-Aura>"
+  },
+  State_151569_Desc = {
+    Text = "Test. Rückgabewert der Schnittstelle für Formelberechnungsergebnis."
+  },
+  State_151569_Name = {
+    Text = "Test · Formelergebnis"
+  },
+  State_151909_Desc = {
+    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
+  },
+  State_151909_Name = {
+    Text = "Das Rätsel der Seherin"
+  },
+  State_151910_Desc = {
+    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
+  },
+  State_151910_Name = {
+    Text = "Sie und ihr Baumloch"
+  },
+  State_151922_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips4: Gottkönig-Aura>"
+  },
+  State_151923_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips1: Nekropolis-Aura>, <Unit7Resonance_Tips4: Gottkönig-Aura>"
+  },
+  State_151924_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips2: Lemuria-Aura>, <Unit7Resonance_Tips4: Gottkönig-Aura>"
+  },
+  State_151925_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips1: Nekropolis-Aura>, <Unit7Resonance_Tips2: Lemuria-Aura>, <Unit7Resonance_Tips4: Gottkönig-Aura>"
+  },
+  State_151926_Desc = {
+    Text = "Am Ende des Zuges kosten alle Befehlskarten mit Vorbereiten auf der Hand [DescArg1] weniger Arithmetica. Wird nach dem Versammeln einer Fraktion verbraucht."
+  },
+  State_151926_Name = {
+    Text = "<Unit7Resonance_Tips4:Gottkönig-Aura>"
+  },
+  State_151927_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips3: Schicksalstheater-Aura>, <Unit7Resonance_Tips4: Gottkönig-Aura>"
+  },
+  State_151929_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips2: Lemuria-Aura>, <Unit7Resonance_Tips3: Schicksalstheater-Aura>, <Unit7Resonance_Tips4: Gottkönig-Aura>"
+  },
+  State_151930_Desc = {
+    Text = "Die nächste Verherrlichung eines Erweckers wird als übertriebene Verherrlichung behandelt. Ist sie bereits eine übertriebene Verherrlichung, wird stattdessen 100 % Basis-Aliemus wiederhergestellt. Nach ihrer Freisetzung werden alle Befehlskarten dieses Erweckers gezogen und deren Arithmetica-Kosten auf 0 gesetzt."
+  },
+  State_151930_Name = {
+    Text = "Zeugnis des Gottkönigs"
+  },
+  State_151931_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips1: Nekropolis-Aura>, <Unit7Resonance_Tips2: Lemuria-Aura>, <Unit7Resonance_Tips3: Schicksalstheater-Aura>, <Unit7Resonance_Tips4: Gottkönig-Aura>"
+  },
+  State_151932_Desc = {
+    Text = "<RetainIconKeywords:Behalten>: <Unit7Resonance_Tips1: Nekropolis-Aura>, <Unit7Resonance_Tips3: Schicksalstheater-Aura>, <Unit7Resonance_Tips4: Gottkönig-Aura>"
+  },
+  State_151948_Desc = {
+    Text = "Zusätzlich [DescArg1] Mal wirksam"
+  },
+  State_151950_Desc = {
+    Text = "In diesem Zug wurde durch „Fertigkeit\" [Layer]-mal Aliemus erhalten."
+  },
+  State_151950_Name = {Text = "Flüstern"},
+  State_151995_Desc = {
+    Text = "Nach dem nächsten Wirken einer Posse 10% Max LP antworten."
+  },
+  State_151995_Name = {
+    Text = "Clementine-Unterstützung"
+  },
+  State_152002_Desc = {
+    Text = "Jede Stapelung lässt ihre „Befehlskarten“ so wirken, als hätten sie [DescArg2] <plural value=\"[DescArg2]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar.\nWenn in dieser Erkundung insgesamt 5/10/15/20/25 Stapelungen erhalten wurden, erzeuge 1 <Chongzubiaoben:„Insektenpräparat“> und füge es dauerhaft dem Deck hinzu. (Insgesamt erhalten: [DescArg3])"
+  },
+  State_152002_Name = {
+    Text = "Diagnoseprotokolle"
+  },
+  State_152003_Desc = {
+    Text = "In diesem Zug erhält der Ausrüster jedes Mal, wenn er aktiven oder Tentakelschaden erleidet, zu Beginn des nächsten Zuges 1 Stapelung „Diagnoseprotokolle“. Jede Stapelung lässt seine „Befehlskarten“ so wirken, als hätten sie [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar. Wird am Zugende entfernt."
+  },
+  State_152003_Name = {Text = "Diagnose"},
+  State_152004_Desc = {
+    Text = "Jede Stapelung lässt ihre „Befehlskarten“ so wirken, als hätten sie [DescArg2] <plural value=\"[DescArg2]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar.\nWenn in dieser Erkundung insgesamt 5/10/15/20/25 Stapelungen erhalten wurden, erzeuge 1 <Chongzubiaoben:„Insektenpräparat“> und füge es dauerhaft dem Deck hinzu. (Insgesamt erhalten: [DescArg3])"
+  },
+  State_152004_Name = {
+    Text = "Diagnoseprotokolle"
+  },
+  State_152006_Desc = {
+    Text = "In diesem Zug erhält der Ausrüster jedes Mal, wenn er aktiven oder Tentakelschaden erleidet, zu Beginn des nächsten Zuges 1 Stapelung „Diagnoseprotokolle“. Jede Stapelung lässt seine „Befehlskarten“ so wirken, als hätten sie [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar. Wird am Zugende entfernt."
+  },
+  State_152006_Name = {Text = "Diagnose"},
+  State_152007_Desc = {
+    Text = "In diesem Zug erhält der Ausrüster jedes Mal, wenn er aktiven oder Tentakelschaden erleidet, zu Beginn des nächsten Zuges 1 Stapelung „Diagnoseprotokolle“. Jede Stapelung lässt seine „Befehlskarten“ so wirken, als hätten sie [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar. Wird am Zugende entfernt."
+  },
+  State_152007_Name = {Text = "Diagnose"},
+  State_152008_Desc = {
+    Text = "Jede Stapelung lässt ihre „Befehlskarten“ so wirken, als hätten sie [DescArg2] <plural value=\"[DescArg2]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar.\nWenn in dieser Erkundung insgesamt 5/10/15/20/25 Stapelungen erhalten wurden, erzeuge 1 <Chongzubiaoben:„Insektenpräparat“> und füge es dauerhaft dem Deck hinzu. (Insgesamt erhalten: [DescArg3])"
+  },
+  State_152008_Name = {
+    Text = "Diagnoseprotokolle"
+  },
+  State_152009_Desc = {
+    Text = "Jede Stapelung lässt ihre „Befehlskarten“ so wirken, als hätten sie [DescArg2] <plural value=\"[DescArg2]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar.\nWenn in dieser Erkundung insgesamt 5/10/15/20/25 Stapelungen erhalten wurden, erzeuge 1 <Chongzubiaoben:„Insektenpräparat“> und füge es dauerhaft dem Deck hinzu. (Insgesamt erhalten: [DescArg3])"
+  },
+  State_152009_Name = {
+    Text = "Diagnoseprotokolle"
+  },
+  State_152010_Desc = {
+    Text = "In diesem Zug erhält der Ausrüster jedes Mal, wenn er aktiven oder Tentakelschaden erleidet, zu Beginn des nächsten Zuges 1 Stapelung „Diagnoseprotokolle“. Jede Stapelung lässt seine „Befehlskarten“ so wirken, als hätten sie [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar. Wird am Zugende entfernt."
+  },
+  State_152010_Name = {Text = "Diagnose"},
+  State_152011_Desc = {
+    Text = "In diesem Zug erhält der Ausrüster jedes Mal, wenn er aktiven oder Tentakelschaden erleidet, zu Beginn des nächsten Zuges 1 Stapelung „Diagnoseprotokolle“. Jede Stapelung lässt seine „Befehlskarten“ so wirken, als hätten sie [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar. Wird am Zugende entfernt."
+  },
+  State_152011_Name = {Text = "Diagnose"},
+  State_152012_Desc = {
+    Text = "In diesem Zug erhält der Ausrüster jedes Mal, wenn er aktiven oder Tentakelschaden erleidet, zu Beginn des nächsten Zuges 1 Stapelung „Diagnoseprotokolle“. Jede Stapelung lässt seine „Befehlskarten“ so wirken, als hätten sie [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar. Wird am Zugende entfernt."
+  },
+  State_152012_Name = {Text = "Diagnose"},
+  State_152013_Desc = {
+    Text = "Jede Stapelung lässt die „Befehlskarten“ des Besitzers so wirken, als hätten sie [DescArg2] <plural value=\"[DescArg2]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar.\nWenn in dieser Erkundung insgesamt 5/10/15/20/25 Stapelungen erhalten wurden, erzeuge 1 <Chongzubiaoben:„Insektenpräparat“> und füge es dauerhaft dem Deck hinzu."
+  },
+  State_152013_Name = {
+    Text = "Diagnoseprotokolle"
+  },
+  State_152014_Desc = {
+    Text = "In diesem Zug erhält der Ausrüster jedes Mal, wenn er aktiven oder Tentakelschaden erleidet, zu Beginn des nächsten Zuges 1 Stapelung „Diagnoseprotokolle“. Jede Stapelung lässt seine „Befehlskarten“ so wirken, als hätten sie [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar. Wird am Zugende entfernt."
+  },
+  State_152014_Name = {Text = "Diagnose"},
+  State_152015_Desc = {
+    Text = "In diesem Zug erhält der Ausrüster jedes Mal, wenn er aktiven oder Tentakelschaden erleidet, zu Beginn des nächsten Zuges 1 Stapelung „Diagnoseprotokolle“. Jede Stapelung lässt seine „Befehlskarten“ so wirken, als hätten sie [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar. Wird am Zugende entfernt."
+  },
+  State_152015_Name = {Text = "Diagnose"},
+  State_152016_Desc = {
+    Text = "Jede Stapelung lässt die „Befehlskarten“ des Besitzers so wirken, als hätten sie [DescArg2] <plural value=\"[DescArg2]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar.\nWenn in dieser Erkundung insgesamt 5/10/15/20/25 Stapelungen erhalten wurden, erzeuge 1 <Chongzubiaoben:„Insektenpräparat“> und füge es dauerhaft dem Deck hinzu."
+  },
+  State_152016_Name = {
+    Text = "Diagnoseprotokolle"
+  },
+  State_152017_Desc = {
+    Text = "Jede Stapelung lässt die „Befehlskarten“ des Besitzers so wirken, als hätten sie [DescArg2] <plural value=\"[DescArg2]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar.\nWenn in dieser Erkundung insgesamt 5/10/15/20/25 Stapelungen erhalten wurden, erzeuge 1 <Chongzubiaoben:„Insektenpräparat“> und füge es dauerhaft dem Deck hinzu."
+  },
+  State_152017_Name = {
+    Text = "Diagnoseprotokolle"
+  },
+  State_152018_Desc = {
+    Text = "Jede Stapelung lässt die „Befehlskarten“ des Besitzers so wirken, als hätten sie [DescArg2] <plural value=\"[DescArg2]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>, bis zu 5-mal stapelbar.\nWenn in dieser Erkundung insgesamt 5/10/15/20/25 Stapelungen erhalten wurden, erzeuge 1 <Chongzubiaoben:„Insektenpräparat“> und füge es dauerhaft dem Deck hinzu."
+  },
+  State_152018_Name = {
+    Text = "Diagnoseprotokolle"
+  },
+  State_152061_Desc = {
+    Text = "Von allen Erweckern erzeugte STR +[DescArg1]%."
+  },
+  State_152061_Name = {Text = "Sprint"},
+  State_152062_Desc = {
+    Text = "Team Unique: „Verherrlichung\" des Ausrüsters erzeugt +<WeaponEffect_Num:[StateArg1]%> Basis-Schild und feste STR."
+  },
+  State_152064_Desc = {
+    Text = "Pro Stapel erhöht sich der Gesamtschaden der Befehlskarten von Eidbrecher·Ogier um [DescArg2]%, die Anzahl der gezogenen Karten zu Rundenbeginn wird um 1 verringert, Krit. Schaden erhöht sich um [DescArg3]%, Maximum [DescArg1] Stapel, wird am Kampfende nicht entfernt."
+  },
+  State_152064_Name = {
+    Text = "<AnYong1:Unterströmung>"
+  },
+  State_152067_Desc = {
+    Text = "„Verteidigung“-Rollen-Schild +64% und erhält Temporäre STR in Höhe von 32% der aktuellen Permanenten STR."
+  },
+  State_152067_Name = {
+    Text = "Ruhmreicher Ansturm"
+  },
+  State_152068_Desc = {
+    Text = "Wenn eine „Fertigkeit“ von Ogier: Eidgebunden gespielt wird, wird 1 Stapelung verbraucht, um 1 seiner Verteidigungskarten zu ziehen. Die gezogene Karte erhält Behalten, bis sie gespielt wird. Max. [DescArg1] Stapelungen. „Schuld“ bleibt zwischen Kämpfen bestehen."
+  },
+  State_152068_Name = {
+    Text = "<ZiZui1:Eigene Sünde>"
+  },
+  State_152071_Desc = {
+    Text = "Team Unique: „Verherrlichung\" des Ausrüsters erzeugt +<WeaponEffect_Num:[StateArg1]%> Basis-Schild und feste STR. „Verteidigung\" des Ausrüsters erzeugt +<WeaponEffect_Num:[StateArg2]%> Basis-Schild. Nachdem der Ausrüster „Verteidigung\" spielt, erhalte STR in Höhe von <WeaponEffect_Num:[StateArg3]%> des ANG des Ausrüsters."
+  },
+  State_152072_Desc = {
+    Text = "Pro Stapel erhöht sich der Gesamtschaden der Befehlskarten von Eidbrecher·Ogier um [DescArg2]%, die Anzahl der gezogenen Karten zu Rundenbeginn wird um 1 verringert, Maximum [DescArg1] Stapel, wird am Kampfende nicht entfernt."
+  },
+  State_152072_Name = {
+    Text = "<AnYong1:Unterströmung>"
+  },
+  State_152073_Desc = {
+    Text = "Schilderzeugung und LP-Wiederherstellung aller Erwecker -[DescArg1]%. Zu Zugbeginn erhalten alle Erwecker [DescArg2] Aliemus."
+  },
+  State_152073_Name = {
+    Text = "Ungestümer Vorstoß"
+  },
+  State_152087_Desc = {
+    Text = "Hinzugefügte Karten: [DescArg1]. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Die Effekte von Rezepten: Basisschlag, Basisverteidigung und Fähigkeit +[DescArg2]%."
+  },
+  State_152087_Name = {
+    Text = "Rezept: Stärkung"
+  },
+  State_152088_Desc = {
+    Text = "Hinzugefügte Karten: [DescArg2]. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Erhalte [Power:DescArg1] <PowerIconKeywords:STR>."
+  },
+  State_152088_Name = {
+    Text = "Rezept: Basisschlag"
+  },
+  State_152089_Desc = {
+    Text = "Hinzugefügte Karten: [DescArg1]. Aus der Leere zu brauen, bringt nichts Nützliches hervor."
+  },
+  State_152089_Name = {
+    Text = "Rezept: Symptom"
+  },
+  State_152090_Desc = {
+    Text = "Hinzugefügte Karten: [DescArg1]. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Füge deiner Hand [DescArg1] <DerivativeCardKeywords_115:„Fortg. Einblick“> hinzu."
+  },
+  State_152090_Name = {
+    Text = "Rezept: Fertigkeit"
+  },
+  State_152091_Desc = {
+    Text = "Hinzugefügte Karten: [DescArg1]. Aus der Leere zu brauen, bringt nichts Nützliches hervor."
+  },
+  State_152091_Name = {
+    Text = "Rezept: Zustand"
+  },
+  State_152092_Desc = {
+    Text = "Hinzugefügte Karten: [DescArg2]. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Erhalte <Block:[Block:DescArg1]> Schild."
+  },
+  State_152092_Name = {
+    Text = "Rezept: Basisverteidigung"
+  },
+  State_152101_Desc = {
+    Text = "In diesem Zug gelten „Befehlskarten“ so, als hätten sie [Layer] <plural value=\"[Layer]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PowerKeywords:Verstärkung>."
+  },
+  State_152101_Name = {
+    Text = "Imagos Klinik"
+  },
+  State_152115_Desc = {
+    Text = "Dieser Effekt kann nur einmal pro Zug ausgelöst werden."
+  },
+  State_152115_Name = {
+    Text = "<TurnUniqueKeywords:Einmal pro Zug>"
+  },
+  State_152118_Desc = {
+    Text = "Test.\nDer Attributwert „test_expect_new_cost\" des Spielers bestimmt, auf welchen Wert die aktuelle Arithmetica nach dem Ausspielen dieser Karte geändert wird. Unterliegt den Obergrenzen-Regeln. Erfordert <BlueKeyWord:Zustand@Test_Aktuelle Arithmetica festlegen_Lauscher> zur Abnahme."
+  },
+  State_152118_Name = {
+    Text = "Test · Bedienungsanleitung"
+  },
+  State_152119_Desc = {
+    Text = "Test.\n<BlueKeyWord:Nach Verbrauch von Arithmetica> überwachen: [Layer]-mal ausgelöst."
+  },
+  State_152119_Name = {
+    Text = "Test · Bedienungsanleitung 2"
+  },
+  State_152120_Desc = {
+    Text = [[
+Test.
+Lauscht auf die Ereignisse <BlueKeyWord:Nach Erhalt von Arithmetica> und <BlueKeyWord:Nach Verbrauch von Arithmetica>.]]
+  },
+  State_152120_Name = {
+    Text = "Test · Arithmetica-Lauscher"
+  },
+  State_152121_Desc = {
+    Text = "Test.\nLauschen auf <BlueKeyWord:Nach Erhalt von Arithmetica> wurde bereits [Layer]-mal ausgelöst."
+  },
+  State_152121_Name = {
+    Text = "Test · Bedienungsanleitung 1"
+  },
+  State_152165_Desc = {
+    Text = "Erhöht den durch diese Karte verursachten Schaden, die feste Stärke und Tentakelschaden SCH-Verstärkung sowie den Endeffekt von festem Gift und festem Gegenangriff um [DescArg2] %, und erhöht den Endeffekt von verursachtem festen Schild, festen LP-Antworten und STR▼ um [DescArg1] %. Wird am Ende des Zuges oder nach dem Spielen entfernt."
+  },
+  State_152165_Name = {
+    Text = "<TempPowerKeywords1:Temporäre Verstärkung [DescArg1]>"
+  },
+  State_152219_Desc = {
+    Text = "Hinzugefügte Karten: [DescArg1]. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Füge deiner Hand die Erwecken-Karten hinzu, die in den <DerivativeCardKeywords_164:„Kessel“> gelegt wurden, und setze ihre Arithmetica-Kosten auf 0."
+  },
+  State_152219_Name = {
+    Text = "Rezept: Erwecken"
+  },
+  State_152225_Desc = {
+    Text = "Test.\nSowohl nach Anwenden des aktuellen Zustands als auch nach Rundenbeginn wird die Arithmetica über <BlueKeyWord:Aktuelle Arithmetica festlegen> auf 7 Punkte gesetzt."
+  },
+  State_152225_Name = {
+    Text = "Test · Arithmetica festlegen"
+  },
+  State_152240_Desc = {
+    Text = "Die nächsten [Layer] „Schlag\" werden 1 weiteres Mal ausgelöst."
+  },
+  State_152240_Name = {
+    Text = "Schwarze Flut – Erde neu geboren"
+  },
+  State_152241_Desc = {
+    Text = "Erzeugt zu Beginn der Erkundung 1 Karte <FallNight[StateArg2]:„In die Nacht stürzen“> im Deck. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152241_Name = {
+    Text = "Dunkler als Dunkelheit"
+  },
+  State_152241_WeaponDesc = {
+    Text = "Erzeuge nach Beginn der Erkundung 1 <FallNight[StateArg2]:„In die Nacht fallen\"> im Deck. <SpiritualEvolution:><BlackTideReBirth:>"
+  },
+  State_152251_Desc = {
+    Text = "Jede Stapelung erhöht die von allen Erweckern erzeugte STR um 4%. Max. 8 Stapelungen."
+  },
+  State_152251_Name = {Text = "Sprint"},
+  State_152252_Desc = {
+    Text = "Jede Stapelung verringert die Schilderzeugung und LP-Wiederherstellung aller Erwecker um 4% und gewährt allen Erweckern zu Zugbeginn 4 Aliemus. Max. 16 Stapelungen."
+  },
+  State_152252_Name = {
+    Text = "Ungestümer Vorstoß"
+  },
+  State_152316_Desc = {
+    Text = "Füge 3 Basisschläge hinzu. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Fülle deine Hand mit zufälligen „Basisschlag“-Karten der eingesetzten Erwecker mit <DepleteIconKeywords:Erschöpfung>; sie werden beim Ausspielen 1 zusätzliches Mal ausgelöst."
+  },
+  State_152316_Name = {
+    Text = "<Red:Verstärkung>"
+  },
+  State_152317_Desc = {
+    Text = "Füge 3 Basisverteidigungen hinzu. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Fülle deine Hand mit zufälligen „Basisverteidigung“-Karten eingesetzter Erwecker mit <DepleteIconKeywords:Erschöpfung>; beim Spielen werden sie 1 zusätzliches Mal ausgelöst."
+  },
+  State_152317_Name = {
+    Text = "<Red:Verstärkung>"
+  },
+  State_152318_Desc = {
+    Text = "Füge 3 „Fähigkeit. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Fülle deine Hand mit zufälligen „Fähigkeit“-Karten eingesetzter Erwecker mit <DepleteIconKeywords:Erschöpfung>; beim Spielen werden sie 1 zusätzliches Mal ausgelöst."
+  },
+  State_152318_Name = {
+    Text = "<Red:Verstärkung>"
+  },
+  State_152325_Desc = {
+    Text = "Füge 3 „Befehlskarten“ von verschiedenen Erweckern hinzu, darunter mindestens zwei aus „Basisschlag“, „Basisverteidigung“ und „Fähigkeit“. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Die nächste Verherrlichung der Erwecker, deren Karten hinzugefügt wurden, gilt als Übertriebene Verherrlichung. Ist sie bereits eine Übertriebene Verherrlichung, stelle stattdessen 100 % Basis-Aliemus wieder her."
+  },
+  State_152325_Name = {
+    Text = "<Purple:Kaiserliche Garde>"
+  },
+  State_152326_Desc = {
+    Text = "Füge „Basisschlag“, „Basisverteidigung“ und „Fähigkeit“ desselben Erweckers hinzu. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Dieser Erwecker erhält zu Beginn jeder Runde <Yellow:[DescArg1]> festes Aliemus."
+  },
+  State_152326_Name = {
+    Text = "<Yellow:Wahnsinn>"
+  },
+  State_152327_Desc = {
+    Text = "Füge 3 identische, nicht abgeleitete Befehlskarten hinzu. <DerivativeCardKeywords_165:„Trank“> erhält folgenden Effekt: Gesamtschaden +[DescArg1]%. Erzeugte Schilde und LP-Wiederherstellung +[DescArg1]%."
+  },
+  State_152327_Name = {
+    Text = "<WhiteQuality:Hexensuppe>"
+  },
+  State_152328_Desc = {
+    Text = "<AwakerName:[DescArg1]> erhält zu Beginn jeder Runde <Yellow:[Layer]> festes Aliemus."
+  },
+  State_152328_Name = {
+    Text = "<Yellow:Wahnsinn>"
+  },
+  State_152330_Desc = {
+    Text = "Nicht ausspielbar"
+  },
+  State_152330_Name = {
+    Text = "kann nicht ausführen"
+  },
+  State_152330_WeaponDesc = {
+    Text = "Karte kann nicht ausgespielt werden"
+  },
+  State_152342_Desc = {
+    Text = "Stufe beträgt [DescArg1], Stapelungen stehen für die Sternfarbe (Rot 1/Blau 2/Grün 3)"
+  },
+  State_152342_Name = {
+    Text = "Sternbild 2"
+  },
+  State_152343_Desc = {
+    Text = "Stufe beträgt [DescArg1], Stapelungen stehen für die Sternfarbe (Rot 1/Blau 2/Grün 3)"
+  },
+  State_152343_Name = {
+    Text = "Sternbild 3"
+  },
+  State_152344_Desc = {
+    Text = "Stufe beträgt [DescArg1], Stapelungen stehen für die Sternfarbe (Rot 1/Blau 2/Grün 3)"
+  },
+  State_152344_Name = {
+    Text = "Sternbild 1"
+  },
+  State_152347_Desc = {
+    Text = "Erhalte [Power:DescArg1] <PowerIconKeywords:Stärke>"
+  },
+  State_152359_Desc = {
+    Text = "Bedeutungslose Leere ohne besondere Wirkung"
+  },
+  State_152360_Desc = {
+    Text = "Erhalte <Block:[Block:DescArg1]> Schild"
+  },
+  State_152361_Desc = {
+    Text = "Füge deiner Hand die Erwecken-Karten hinzu, die in den <DerivativeCardKeywords_164:„Kessel“> gelegt wurden, und setze ihre Arithmetica-Kosten auf 0"
+  },
+  State_152362_Desc = {
+    Text = "Nimmt [DescArg1] <DerivativeCardKeywords_115:„Fortg. Einblick\"> auf die Hand."
+  },
+  State_152363_Desc = {
+    Text = "Bedeutungslose Leere ohne besondere Wirkung"
+  },
+  State_152364_Desc = {
+    Text = "Bedeutungslose Leere ohne besondere Wirkung"
+  },
+  State_152377_Desc = {
+    Text = "Beim Spielen erzeuge 1 <DerivativeCardKeywords_164:„Kessel“> und füge ihn deiner Hand hinzu"
+  },
+  State_152542_Desc = {
+    Text = "Wenn Feiner Schlaf auslösen würde, verbrauche 1 Stapelung, um zu verhindern, dass Vivian einschläft. Der STR-Gewinn, die Korrosion und die Karte spielen, um Wut zu erhalten, die aus dieser Aktion stammen, werden um [DescArg1]% erhöht. Alle Stapelungen werden am Rundenende entfernt."
+  },
+  State_152542_Name = {
+    Text = "<WrathKeywords1:Kochende Wut>"
+  },
+  State_152833_Desc = {
+    Text = "Gewähre vor dem Sterben allen Verbündeten [DescArg1] STR für jede Stapelung Eindämmung. Wechselt nach 6 Zügen die Absicht zu „Selbstzerstören“."
+  },
+  State_152833_Name = {Text = "Fluch"},
+  State_152834_Desc = {
+    Text = "Diese Befehlskarte wurde vom Gefäßauflöser eingeschlossen und wird zurückgegeben, wenn der Gefäßauflöser stirbt."
+  },
+  State_152834_Name = {
+    Text = "Eingeschlossen"
+  },
+  State_152835_Desc = {
+    Text = "Die Karte wurde manipuliert! Erleidet beim Spielen [Layer] Schaden. Reduziert die <CardKeyWord:Sabotage>-Stapelungen um die Hälfte."
+  },
+  State_152835_Name = {
+    Text = "<CardKeyWord: heimliche Zerstörung>"
+  },
+  State_152836_Desc = {
+    Text = "Enthaltene [DescArg1] <plural value=\"[DescArg1]\" singular=\"Befehlskarte\" plural=\"Befehlskarten\">. Enthaltene Befehlskarten werden zurückgegeben, bevor diese Einheit stirbt, und verstärken „Verliebtheit“ und „Fluch“."
+  },
+  State_152836_Name = {
+    Text = "Eindämmung"
+  },
+  State_152858_Desc = {
+    Text = "Zeichnet die Anzahl der eingeschlossenen Karten auf. Eingeschlossene Befehlskarten werden zurückgegeben, bevor diese Einheit stirbt, und verstärken „Verliebtheit“ und „Fluch“."
+  },
+  State_152858_Name = {
+    Text = "Eindämmung"
+  },
+  State_152890_Desc = {
+    Text = "Jede Stapelung verringert den Gesamtschaden, die LP-Wiederherstellung und das Schild, das man selbst gewährt, um 20 %, bis zu maximal 5 Stapelungen. +1 Stapelung am Ende des Zuges, -1 Stapelung, wenn eine Befehlskarte gespielt wird. Bei Erreichen von 5 Stapelungen werden Verflochten und 50 % Aliemus entfernt und Basis-Aliemus um 50 erhöht."
+  },
+  State_152890_Name = {
+    Text = "<BoneHitKeywords:Verflochten>"
+  },
+  State_152892_Desc = {
+    Text = "Wenn ein Erwecker eine Karte spielt, verbrauche 1 Stapelung, um ihm 2 Stapelungen Verflochten zuzufügen."
+  },
+  State_152892_Name = {
+    Text = "Klebrige Ranke"
+  },
+  State_152894_Desc = {
+    Text = "Erhalte am Ende des Zuges 1 Stapelung Klebriger Tentakel."
+  },
+  State_152894_Name = {
+    Text = "Geisterriegel"
+  },
+  State_152895_Desc = {
+    Text = "Basis-Aliemus +50."
+  },
+  State_152895_Name = {Text = "Erblüht"},
+  State_152896_Desc = {
+    Text = "Jede Stapelung verringert den Gesamtschaden, die LP-Wiederherstellung und das Schild des Erweckers um 20 %, bis zu maximal 5 Stapelungen. +1 Stapelung am Ende des Zuges, -1 Stapelung, wenn eine Befehlskarte gespielt wird. Bei Erreichen von 5 Stapelungen werden Verflochten und 50 % Aliemus entfernt und Basis-Aliemus um 50 erhöht."
+  },
+  State_152896_Name = {
+    Text = "<BoneHitKeywords:Verflochten>"
+  },
+  State_152897_Desc = {
+    Text = "Erhalte 1 Stapelung <WrathKeywords:Kochende Wut>.\nEffekte variieren je nach Art des gebrauten Tranks:\n<Blue:Bachkraut-Trank>: Ziehe 2 Karten.\n<Blue:Perlenlilien-Trank>: Erhalte 2 Arithmetica.\n<Blue:Heulbeeren-Trank>: Alle Erwecker erhalten 10 festen Aliemus.\nEine gewählte Zutat wird aus Vivians Vorrat entfernt, bis alle Zutaten gewählt wurden. Danach wird der Vorrat zurückgesetzt."
+  },
+  State_152897_Name = {
+    Text = "<MatterKeywords:Material>"
+  },
+  State_152898_Desc = {
+    Text = "Wenn Feiner Schlaf auslösen würde, verbrauche 1 Stapelung, um zu verhindern, dass Vivian einschläft. Der STR-Gewinn, die Korrosion und die Karte spielen, um Wut zu erhalten, die aus dieser Aktion stammen, werden um [DescArg1]% erhöht. Alle Stapelungen werden am Rundenende entfernt."
+  },
+  State_152898_Name = {
+    Text = "<WrathKeywords:Kochende Wut>"
+  },
+  State_152904_Desc = {
+    Text = "„Schlag\" hat 1 zusätzliche Wirkung. <TurnUniqueKeywords:Einmalig pro Zug>: Zieht beim Spielen von „Schlag\" 1 „Sündenbefleckter Speer\"."
+  },
+  State_152904_Name = {
+    Text = "Im Schimmer erinnert"
+  },
+  State_152906_Desc = {
+    Text = "Am Ende des Zuges erhöht sich die Max LP für jeden Erwecker mit „Verflochten“ um 0,5 %."
+  },
+  State_152906_Name = {
+    Text = "Dreamrot-Verbreitung"
+  },
+  State_152946_Desc = {
+    Text = "Erlittener aktiver Schaden -[Layer]%. Nach aktivem Schaden oder Tentakelschaden erleidet „Symbiotischer Wirt“ <FixedDamage:reinen SCH> in Höhe von [DescArg1]% des Schadens. Beim Tod erhält „Symbiotischer Wirt“ [DescArg2] [DescArg2] <plural value=\"[DescArg2]\" singular=\"Stapelung\" plural=\"Stapelungen\"> der <ReinforcePVEKeywords:vorübergehenden Festung>"
+  },
+  State_152946_Name = {Text = "Symbiose"},
+  State_152948_Desc = {
+    Text = "Gewährt zu Kampfbeginn den anderen Verbündeten „Symbiose“. Erlittener aktiver Schaden und Tentakelschaden −[Layer]%, aber andere Einheiten mit „Symbiose“ erleiden <FixedDamage:Reinen SCH> in Höhe von [DescArg1]% des Schadens. Solange sich andere Verbündete mit „Symbiose“ auf dem Feld befinden, wird der verursachte Schaden um 20% erhöht."
+  },
+  State_152948_Name = {
+    Text = "Symbiotischer Wirt"
+  },
+  State_152976_Name = {
+    Text = "Symbiontenanzahl"
+  },
+  State_152980_Desc = {
+    Text = "Bedeutungslose Leere ohne besondere Wirkung"
+  },
+  State_153000_Desc = {
+    Text = "Gewährt zu Kampfbeginn den anderen Verbündeten „Symbiose“. Erlittener aktiver Schaden und Tentakelschaden −[Layer]%, aber andere Einheiten mit „Symbiose“ erleiden <FixedDamage:Reinen SCH> in Höhe von [DescArg1]% des Schadens. Solange sich andere Verbündete mit „Symbiose“ auf dem Feld befinden, wird der verursachte Schaden um 30% erhöht."
+  },
+  State_153000_Name = {
+    Text = "Symbiotischer Wirt"
+  },
+  State_153022_Desc = {
+    Text = "Wenn sich vor dir freie Plätze befinden, verlierst du nach der Aktion 1 Stapelung und beschwörst 1 „Flora-Auflöser“."
+  },
+  State_153022_Name = {
+    Text = "Gegenseitiger Pakt: Flora-Auflöser"
+  },
+  State_153068_Desc = {
+    Text = "Anzahl der Asterismen im Orbit beträgt [DescArg1]"
+  },
+  State_153068_Name = {Text = "Orbit"},
+  State_153069_Desc = {
+    Text = "Sequenz: [DescArg1] (Gemischt 1/Geordnet 2/Einheitlich 3)"
+  },
+  State_153069_Name = {Text = "Sequenz"},
+  State_153075_WeaponDesc = {
+    Text = "Zu Beginn des Kampfes bleibt diese Karte in der Hand"
+  },
+  State_153126_Desc = {
+    Text = [[
+<AwakerName:[DescArg1]>: [DescArg2] Stapelungen.
+<AwakerName:[DescArg3]>: [DescArg4] Stapelungen.
+<AwakerName:[DescArg5]>: [DescArg6] Stapelungen.
+<AwakerName:[DescArg7]>: [DescArg8] Stapelungen.
+]]
+  },
+  State_153126_Name = {
+    Text = "Umschlingen"
+  },
+  State_153131_Desc = {
+    Text = "Der von einem selbst verursachte Gesamtschaden, die LP-Wiederherstellung und das Schild -[DescArg1]%."
+  },
+  State_153131_Name = {
+    Text = "<BlueKeyWord:Verflochten [Layer]>"
+  },
+  State_153169_Desc = {
+    Text = "Der Gesamtschaden aller Erwecker +[DescArg1]%, erzeugte Schilde und LP-Wiederherstellung +[DescArg1]%."
+  },
+  State_153169_Name = {
+    Text = "<WhiteQuality:Hexensuppe>"
+  },
+  State_153175_Desc = {
+    Text = "Wenn die Stapelungen dieses Zustands am Ende des Zuges größer oder gleich den LP des Ziels sind, entferne alles <MonsterCutKeywords:Endgültige Urteil> und töte das Ziel sofort."
+  },
+  State_153175_Name = {
+    Text = "<PurpleKeyWord:Endgültiges Urteil>"
+  },
+  State_153200_Desc = {
+    Text = "Erlittener Schaden +50%."
+  },
+  State_153200_Name = {
+    Text = "Vorübergehend deaktiviert"
+  },
+  State_153201_Desc = {
+    Text = "Solange andere Verbündete existieren, erhältst du 50 Stapelungen <ReinforcePVEKeywords:Festung> und fügst dem Gegner am Ende jedes Zuges [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <MonsterCutKeywords:Endgültiges Urteil> zu.\nWenn keine anderen Verbündeten existieren und alle Stapelungen von <MutualAid4:Gegenseitiger Pakt: Abgrund-Diener> entfernt wurden, zerstöre dauerhaft den <RetainIconKeywordsColour:Kokon des Schicksals>."
+  },
+  State_153201_Name = {
+    Text = "Schicksalsweber-Theater"
+  },
+  State_153202_Desc = {
+    Text = "Zu Beginn jedes Zuges: <AshesPastKeyWord:Alte Glut> +[DescArg1]. Nachdem <AshesPastKeyWord:Alte Glut> vollständig entfernt wurde, verringere das <MonsterCutKeywords:Endgültige Urteil> des Gegners um einen Betrag in Höhe von 20% seiner Max LP."
+  },
+  State_153202_Name = {
+    Text = "Schicksalsglut"
+  },
+  State_153204_Name = {
+    Text = "Zustand@Todesüberwachung für Nymphaea-Erwecker-Kleingegner"
+  },
+  State_153205_Desc = {
+    Text = "Wenn sich vor dir freie Plätze befinden, verlierst du nach der Aktion 1 Stapelung und beschwörst 1 „Abgrundspinne“ oder „Kalte Spinne“."
+  },
+  State_153205_Name = {
+    Text = "Gegenseitiger Pakt: Abgrund-Diener"
+  },
+  State_153208_Desc = {
+    Text = "Diese Einheit verliert auf einmal höchstens [DescArg1]% ihrer Max LP."
+  },
+  State_153208_Name = {
+    Text = "Kokon des Schicksals"
+  },
+  State_153220_Name = {
+    Text = "Zustand@Markierung für Nymphaea-Erwecker-Kleingegner"
+  },
+  State_153696_Desc = {
+    Text = "Aktiver Schaden und Tentakelschaden, den du diese Runde erleidest, um [DescArg1]% erhöht."
+  },
+  State_153696_Name = {
+    Text = "Pakt des Tempels"
+  },
+  State_153706_Desc = {
+    Text = "Für jede Stapelung erhöhen sich der durch diese Karte verursachte Schaden, feste STR und die Tentakelschaden-SCH-Verstärkung sowie die finale Wirkung von festem Gift und festem Gegenangriff um +2 %; die finale Wirkung von festem Rollen-Schild, fester LP-Wiederherstellung und STR▼ um +1 %."
+  },
+  State_153706_Name = {
+    Text = "<PowerKeywords:Verstärkung>"
+  },
+  State_153707_Desc = {
+    Text = "Team Unique: Zu Beginn der Erkundung füge 1 <Cuimian[StateArg2]:\"Imagos Klinik\"> dem Deck hinzu.<Chongzubiaoben:>"
+  },
+  State_153707_Name = {
+    Text = "Imagos Klinik"
+  },
+  State_153707_WeaponDesc = {
+    Text = "Zu Beginn der Erkundung füge 1 <Cuimian[StateArg2]:\"Imagos Klinik\"> dem Deck hinzu.<Chongzubiaoben:>"
+  },
+  State_153708_Desc = {
+    Text = "Wenn die Stapelungen dieses Zustands am Ende des Zuges größer oder gleich den LP des Ziels sind, entferne alles <MonsterCutKeywords:Endgültige Urteil> und töte das Ziel sofort."
+  },
+  State_153708_Name = {
+    Text = "<MonsterCutKeywords:Endgültiges Urteil>"
+  },
+  State_153712_Desc = {
+    Text = "Die nächste Verherrlichung von <AwakerName:[DescArg1]>, <AwakerName:[DescArg2]> und <AwakerName:[DescArg3]> gilt als Übertriebene Verherrlichung. Ist sie bereits eine Übertriebene Verherrlichung, stelle stattdessen 100 % Basis-Aliemus wieder her."
+  },
+  State_153712_Name = {
+    Text = "<Purple:Kaiserliche Garde>"
+  },
+  State_153927_Desc = {
+    Text = "<PVPWeaponKeywords:Schicksrad>: Nicht konfiguriert"
+  },
+  State_153927_Name = {
+    Text = "Tulu: Herrscher SR(vorübergehender Text)"
+  },
+  State_153930_Desc = {
+    Text = "Kann von Tulu: Herrscher verbraucht werden, um Buffs zu erhalten."
+  },
+  State_153930_Name = {
+    Text = "<BlueKeyWord:Gedächtnisinschrift>"
+  },
+  State_153991_Desc = {
+    Text = "Nachdem dieser Effekt abgehandelt wurde, schläft der Erwecker ein und kann für den Rest dieses Zuges nicht handeln."
+  },
+  State_153991_Name = {
+    Text = "<CardKeyWord:Feiner Schlaf>"
+  },
+  State_153993_Desc = {
+    Text = "Nachdem dieser Effekt abgehandelt wurde, schläft der Erwecker ein und kann für den Rest dieses Zuges nicht handeln."
+  },
+  State_153993_Name = {
+    Text = "<CardKeyWord:Feiner Schlaf>"
+  },
+  State_154016_Desc = {
+    Text = "Team Unique: Die Fixen <Corrosion:Korrosion>-Effekte des Ausrüsters werden um <WeaponEffect_Num:[StateArg1]%> erhöht, und die fixe LP-Wiederherstellung durch Verherrlichung um <WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154016_WeaponDesc = {
+    Text = "Die fixen <Corrosion:Korrosion>-Effekte des Ausrüsters werden um <WeaponEffect_Num:[StateArg1]%> erhöht, und die fixe LP-Wiederherstellung durch Verherrlichung um <WeaponEffect_Num:[StateArg2]%>."
+  },
+  State_154017_Desc = {
+    Text = "Team Unique: Die fixen <Corrosion:Korrosion>-Effekte des Ausrüsters werden um <WeaponEffect_Num:[StateArg1]%> erhöht, und die fixe LP-Wiederherstellung durch Verherrlichung um <WeaponEffect_Num:[StateArg2]%>. Nachdem der Ausrüster Verherrlichung ausgelöst hat, erhält er <WeaponEffect_Num:[StateArg3]%> seiner aktuellen Permanenten STR als ⟦T5⟧Temporäre STR⟦/T5⟧. 3 Runden Abklingzeit."
+  },
+  State_154017_WeaponDesc = {
+    Text = "Die fixen <Corrosion:Korrosion>-Effekte des Ausrüsters werden um <WeaponEffect_Num:[StateArg1]%> erhöht, und die fixe LP-Wiederherstellung durch Verherrlichung um <WeaponEffect_Num:[StateArg2]%>. Nachdem der Ausrüster Verherrlichung ausgelöst hat, erhält er <WeaponEffect_Num:[StateArg3]%> seiner aktuellen Permanenten STR als Temporäre STR. 3 Runden Abklingzeit."
+  },
+  State_154024_Desc = {
+    Text = "Einmalig pro Zug: Nachdem Vivian einen einfachen „Schlag“ oder eine einfache „Verteidigung“ gespielt hat, ziehe 1 ihrer Fähigkeiten und priorisiere dabei eine Fähigkeit, die sich noch nicht auf deiner Hand befindet."
+  },
+  State_154024_Name = {
+    Text = "Unreiner Krötengott"
+  },
+  State_154040_Desc = {
+    Text = "Kann den Wahnsinn nicht freisetzen und entfernt 1 Schicht am Ende der Runde"
+  },
+  State_154040_Name = {
+    Text = "<Seal1:Wutversiegelung>"
+  },
+  State_154061_Desc = {
+    Text = "Sternfarbe: [DescArg1] (Gemischt 1/Dreifarbig 2/Einfarbig 3)"
+  },
+  State_154061_Name = {Text = "Sternfarbe"},
+  State_154072_Desc = {
+    Text = "Entferne die Karte für diesen Kampf aus dem Deck."
+  },
+  State_154072_Name = {
+    Text = "<DepleteIconKeywords2:Erschöpfen>"
+  },
+  State_154072_WeaponDesc = {
+    Text = "Nach dem Ausspielen wird die Karte nicht in den Ablagestapel gelegt und kann in diesem Kampf nicht erneut verwendet werden"
+  },
+  State_154082_Desc = {
+    Text = "Befehlskarten wenden in diesem Zug bei verursachtem Schaden 100 % <CutKeywords:Endgültiges Urteil> an. Für jede gespielte Befehlskarte wird der von Gegnern in diesem Zug verursachte Aktiv- und Tentakelschaden um 2 % verringert."
+  },
+  State_154082_Name = {
+    Text = "Schicksalstheater-Einberufung"
+  },
+  State_154083_Desc = {
+    Text = "Verursachter Aktiv- und Tentakelschaden -[DescArg1]%."
+  },
+  State_154083_Name = {
+    Text = "Schicksalstheater-Einberufung"
+  },
+  State_154087_Desc = {
+    Text = "Latenz [Layer]: Löst den Effekt des Schicksalstheaters ein weiteres Mal aus."
+  },
+  State_154087_Name = {
+    Text = "Schicksalstheater – Latenz [Layer]"
+  },
+  State_154097_Desc = {
+    Text = "Die nächste Verherrlichung eines Erweckers wird als übertriebene Verherrlichung behandelt. Ist sie bereits eine übertriebene Verherrlichung, wird stattdessen 100 % Basis-Aliemus wiederhergestellt. Nach ihrer Freisetzung werden alle Befehlskarten dieses Erweckers gezogen und deren Arithmetica-Kosten auf 0 gesetzt."
+  },
+  State_154097_Name = {
+    Text = "Zeugnis des Gottkönigs"
+  },
+  State_154098_Desc = {
+    Text = "Füge deiner Hand nach der Wahl einer Fraktion, die du versammeln willst, 1 „Silberschlüssel-Glanz“ hinzu"
+  },
+  State_154099_Desc = {
+    Text = "Gewährt beim Verbrauch allen Erweckern [DescArg1] Aliemus"
+  },
+  State_154104_Desc = {
+    Text = "Jedes Brauen erhöht den Countdown von „Kessel“ um 3. \nJeder „Kessel“ kann bis zu [DescArg1]-mal gebraut werden ([DescArg2]/[DescArg1]). \nWenn sich kein Kessel auf der Hand befindet: Erzeuge 1 Kessel und wähle 1 Art von Trank zum Brauen aus.\nWenn sich bereits ein Kessel auf der Hand befindet: Stattdessen werden alle Effekte des Tranks um 100% erhöht und man erhält +1 Stapelung „Kochende Wut“."
+  },
+  State_154104_Name = {
+    Text = "<LianyaoKeywords:Brauen>"
+  },
+  State_154114_Desc = {
+    Text = "Test. Gilt als Auslöser für das Herabkommen des Göttlichen Reichs."
+  },
+  State_154114_Name = {
+    Text = "Test: Markierung 1 für das Herabkommen des Göttlichen Reichs"
+  },
+  State_154115_Desc = {
+    Text = "Test. Lauscht auf den Tod des Spielers und löst danach das Herabkommen des Göttlichen Reichs aus."
+  },
+  State_154115_Name = {
+    Text = "Test: Verwaltung des Herabkommens des Göttlichen Reichs"
+  },
+  State_154116_Desc = {
+    Text = "Test. Mechanik zur Initialisierung des Herabkommens des Göttlichen Reichs."
+  },
+  State_154116_Name = {
+    Text = "Test: Initialisierung des Herabkommens des Göttlichen Reichs"
+  },
+  State_154124_Desc = {
+    Text = "Test. Gilt als Beendigung des Herabkommens des Göttlichen Reichs."
+  },
+  State_154124_Name = {
+    Text = "Test: Markierung 2 für das Herabkommen des Göttlichen Reichs"
+  },
+  State_154164_Desc = {
+    Text = "Erhalte 1 Stapelung <WrathKeywords1:Kochende Wut>. Alle Gegner erleiden diese Runde +10% aktiven oder Tentakelschaden.\nEffekte variieren je nach Art des gebrauten Tranks:\n<Blue:Bachkraut-Trank>: Ziehe 2 Karten.\n<Blue:Perlenlilien-Trank>: Erhalte 2 Arithmetica.\n<Blue:Heulbeeren-Trank>: Alle Erwecker erhalten 10 festen Aliemus.\nEine gewählte Zutat wird aus Vivians Vorrat entfernt, bis alle Zutaten gewählt wurden. Danach wird der Vorrat zurückgesetzt."
+  },
+  State_154164_Name = {
+    Text = "<MatterKeywords:Material>"
   },
   State_19507_Desc = {
     Text = "Der erlittene aktive Angriffsschaden vor Beginn der nächsten Runde erhöht sich um 25%, wird bei der Anwendung mit verstärkt ausgeglichen"
@@ -4907,10 +5787,10 @@ Unsere Seite
     Text = "<SilverKeyColour:Schlüsselbefehl>"
   },
   State_19529_Desc = {
-    Text = "Jedes Mal, wenn du eine andere Karte spielst, reduziere die Arithmetica-Kosten dieser Karte für das nächste Spielen um 1; nach dem Spielen dieser Karte kehrt sie in deine Hand zurück und ihre Arithmetica-Kosten erhöhen sich um 1, dann wird sie am Rundenende abgeworfen."
+    Text = "Kann [Layer] Mal ausgespielt werden; jedes Mal, wenn eine andere Karte ausgespielt wird, verringern sich die Kosten für das nächste Ausspielen dieser Karte um -1."
   },
   State_19529_Name = {
-    Text = "<CardKeyWord:Trugbild>"
+    Text = "<CardKeyWord:Phantasma [Layer]>"
   },
   State_19530_Desc = {
     Text = "·Wird von Gegnern priorisiert angegriffen und Gegner können nur den provozierenden Erwecker als Einzelziel wählen.\n·Beim Erlangen von Spott werden der eigene Schleich und der Spott anderer Verbündeter entfernt, während der Schleich der Feinde entfernt wird."
@@ -5006,10 +5886,7 @@ Unsere Seite
     Text = "Stagnierung"
   },
   State_19556_Desc = {
-    Text = "Am Ende der Runde wird die Arithmetica-Kosten dieser Karte um -[Layer] reduziert."
-  },
-  State_19556_Name = {
-    Text = "<PrepareKeywords:Vorbereitung [Layer]>"
+    Text = "<PrepareKeywords:Vorbereiten [Layer] >"
   },
   State_19557_Desc = {
     Text = "Vor Beginn der nächsten Runde wird der erlittene aktive ANGsschaden um [DescArg1] % reduziert, bei Anwendung wird er durch Verwundbarkeit aufgehoben."
@@ -5022,7 +5899,7 @@ Unsere Seite
     Text = "Vor dem Ende der Runde kann Exaltieren nicht verwendet werden"
   },
   State_19560_Name = {Text = "Versiegelt"},
-  State_19561_Name = {
+  State_19561_Desc = {
     Text = ",kann 3 Mal verwendet werden"
   },
   State_19990_Desc = {
@@ -5096,7 +5973,7 @@ Unsere Seite
     Text = "Zu Beginn des Kampfes werden zwei Wahnsinnsaufladungen ins Deck gemischt"
   },
   State_20024_Desc = {
-    Text = "Nach jeder Auslösung von Aelius erhältst du eine Karte, die [Arg1] Punkte Gift anwendet, „Toxische Kontamination“. Am Ende der Runde können, wenn du in der Hand jeweils 3 „Toxische Kontamination“ hast, eine Karte, die Gift auslöst, „Toxische Ausbreitung“ kombiniert werden"
+    Text = "Erhalte beim Entfesseln von Verherrlichung 1 „Giftige Infusion\", die [Arg1] Gift anwenden kann. Synthetisiere am Zugende für alle 3 „Giftige Infusion\"-Karten auf der Hand 1 „Giftiger Ausbruch\", der Gift auslöst."
   },
   State_20024_Name = {
     Text = "Status@Schöpfung Mutation Fremde Zunge"
@@ -5117,7 +5994,7 @@ Unsere Seite
     Text = "Zustand @ Chrono-Pendel Erschöpfung"
   },
   State_20029_Desc = {
-    Text = "Nach jeder Auslösung von Aelius erhältst du eine Karte, die [Arg1] Punkte Gift anwendet, „Toxische Kontamination“. Am Ende der Runde können, wenn du in der Hand jeweils 3 „Toxische Kontamination“ hast, eine Karte, die Gift auslöst, „Toxische Ausbreitung“ kombiniert werden"
+    Text = "Erhalte beim Entfesseln von Verherrlichung 1 „Giftige Infusion\", die [Arg1] Gift anwenden kann. Synthetisiere am Zugende für alle 3 „Giftige Infusion\"-Karten auf der Hand 1 „Giftiger Ausbruch\", der Gift auslöst."
   },
   State_20029_Name = {
     Text = "Status@Schöpfung Mutation Fremde Zunge"
@@ -5180,7 +6057,7 @@ Unsere Seite
     Text = "Offenbarung"
   },
   State_20601_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: \"Schlag\" Schaden erhöht um [StateArg1]%. Wenn angegriffen, erhalte [StateArg2] Schichten von <EnergyStorageKeywords:Aufladung>."
+    Text = "<PVPWeaponKeywords:Schicksrad>: „Schlag \"-Schaden erhöht um [StateArg1] %. Pro erhaltenem Angriff erhalte [StateArg2] Stapel <EnergyStorageKeywords:Aufladen>."
   },
   State_20601_Name = {Text = "Fresssucht"},
   State_20602_Desc = {
@@ -5200,7 +6077,7 @@ Unsere Seite
   },
   State_20604_Name = {Text = "Saugen"},
   State_20605_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>：“Exaltieren“ vertreibt alle negativen Zustände aller Verbündeten; die Grundkosten für diese Karte übersteigen nicht die Fähigkeitshöhe"
+    Text = "<PVPWeaponKeywords:Rad des Schicksals>: <ComaKeywords:Koma>. “Exaltieren“ vertreibt alle negativen Zustände aller Verbündeten; die Grundkosten für diese Karte übersteigen nicht die Fähigkeitshöhe"
   },
   State_20605_Name = {
     Text = "Lordszepter"
@@ -5216,7 +6093,7 @@ Unsere Seite
     Text = "Durchtrennen und vernarben"
   },
   State_20608_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Erhalte <Energy:[Energy:StateArg1]> Wut beim Einsatz von „Fähigkeit“ und am Ende des Zuges."
+    Text = "<PVPWeaponKeywords:Schicksalsrad>: Nach „Fertigkeit“ erhält man <Energy:[Energy:StateArg1]> Aliemus, bis zu 5 Mal pro Runde (aktuell [DescArg1] Mal)."
   },
   State_20608_Name = {Text = "Flüstern"},
   State_20609_Desc = {
@@ -5254,13 +6131,13 @@ Unsere Seite
     Text = "Kernschmelze"
   },
   State_20615_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: „Schlag“ fügt zusätzlich [StateArg1] Schaden zu, <PVPMethysisKeywords:Gift>."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Der erste „Schlag\" pro Runde verursacht zusätzlich [StateArg1] Schaden und fügt die gleiche Menge <PVPMethysisKeywords:Gift> zu."
   },
   State_20615_Name = {
     Text = "Bitterer Fluch"
   },
   State_20616_Desc = {
-    Text = "<PVPWeaponKeywords:Wheel of Destiny>: Gewinnen Sie <Energy:[Energy:StateArg1]> Aelius am Ende der Runde."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Am Ende der Runde erhältst du <Energy:[Energy:StateArg1]> Aliemus."
   },
   State_20616_Name = {
     Text = "Frühling in Acushnet"
@@ -5270,7 +6147,7 @@ Unsere Seite
   },
   State_20617_Name = {Text = "Exil"},
   State_20618_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Vor dem „Erheben“ müssen beide Seiten alle Handkarten abwerfen und die gleiche Anzahl abgeworfener Karten +1 ziehen."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Vor „Verherrlichung\" lässt beide Seiten alle Handkarten abwerfen und dann eine Anzahl Karten gleich der abgeworfenen Menge +1 ziehen."
   },
   State_20618_Name = {
     Text = "Fröhliche Zaubershow"
@@ -5328,7 +6205,7 @@ Unsere Seite
   },
   State_20628_Name = {Text = "Pflicht"},
   State_20629_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Die Schadens-, Heilungs- und Schild-Effekte von „Erheben“ werden um [StateArg1]% erhöht."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Der durch „Verherrlichung \" verursachte Schaden, die Heilung und der Rollen-Schild-Effekt +[StateArg1] %."
   },
   State_20629_Name = {
     Text = "Im Namen der Rose"
@@ -5384,7 +6261,7 @@ Unsere Seite
     Text = "Geschenk des Verfalls"
   },
   State_20640_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>：Bei Ausrüstung und zu Beginn der Runde, erleiden alle feindlichen Einheiten <Damage:[Damage:StateArg1]> <PVPBleedingKeywords:Bluten> Schaden, und für jede Handkarte des Ziels erhöht sich der <PVPBleedingKeywords:Bluten> Schaden um +[StateArg2]"
+    Text = "<PVPWeaponKeywords:Schicksrad>: Fügt beim Ausrüsten und zu Beginn des Zuges allen Gegnern <Damage:[Damage:StateArg1]> <PVPBleedingKeywords:Blutung>-SCH zu. Erhöht den <PVPBleedingKeywords:Blutung>-SCH für jede Karte auf der Hand des Ziels um +[StateArg2]."
   },
   State_20640_Name = {
     Text = "Blutiges Festmahl"
@@ -5406,7 +6283,7 @@ Unsere Seite
   },
   State_20643_Name = {Text = "Amnesie"},
   State_20644_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Bei der Ausrüstung erhältst du <Block:[Block:StateArg2]> Schild und <PVPEntanglementKeywords:Umschlingen>. Für jeden gefallenen Verbündeten erhöht sich <StrongEffectKeywords:Amplifikation> um [StateArg1]."
+    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Bei der Ausrüstung erhältst du [StateArg2] Schild und <PVPEntanglementKeywords:Umschlingen>. Für jeden gefallenen Verbündeten erhöht sich <StrongEffectKeywords:Amplifikation> um [StateArg1]."
   },
   State_20644_Name = {
     Text = "Kostbare Sammlung"
@@ -5433,13 +6310,13 @@ Unsere Seite
     Text = "Stilles Festmahl"
   },
   State_20649_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Nach „Erheben“ kehre die zuletzt gespielte „Fähigkeit“ aus der vorherigen Runde in deine Hand zurück; ihre Arithmetica-Kosten -1. Wenn dieser Effekt mehrfach ausgelöst wird, wird weiter zurückverfolgt."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Nach „Verherrlichung\" wird die letzte im vorherigen Zug gespielte „Fähigkeit\" auf die Hand zurückgelegt; ihre Arithmetica-Kosten –1. Bei mehrfacher Auslösung dieser Art von Effekt wird rückblickend vorgegangen."
   },
   State_20649_Name = {
     Text = "Zeit zurückdrehen"
   },
   State_20650_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>：“Exaltieren“ vertreibt alle positiven Zustände aller Gegner; die Grundkosten für diese Karte übersteigen nicht die Fähigkeitshöhe"
+    Text = "<PVPWeaponKeywords:Rad des Schicksals>: <ComaKeywords:Koma>. “Exaltieren“ vertreibt alle positiven Zustände aller Gegner; die Grundkosten für diese Karte übersteigen nicht die Fähigkeitshöhe"
   },
   State_20650_Name = {Text = "Delirium"},
   State_20651_Desc = {
@@ -5487,7 +6364,7 @@ Unsere Seite
   },
   State_20659_Name = {Text = "Vitalität"},
   State_20660_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: “Verherrlichung“ lässt alle Verbündeten <Block:[Block:StateArg1]> Schild erhalten und dispelled die Hälfte <PVPBleedingKeywords:Bluten>."
+    Text = "<PVPWeaponKeywords:Rad des Schicksals>: “Verherrlichung“ lässt alle Verbündeten <Block:[Block:StateArg1]> Schild erhalten und dispelled die Hälfte Bluten."
   },
   State_20660_Name = {
     Text = "Herzbarriere"
@@ -5541,7 +6418,7 @@ Unsere Seite
     Text = "Frau Corals Tod"
   },
   State_20669_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Wenn ausgerüstet und zu Beginn deines Zuges, wenn es keine <PVPProtectiveKeywords:Barriere> gibt, erhalte [StateArg1] Stapel von <PVPProtectiveKeywords:Barriere>; andernfalls verringere die Arithmetica-Kosten einer „Fähigkeit“ in deiner Hand mit den höchsten Arithmetica-Kosten um 1."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Bei der Ausrüstung und zu Beginn der Runde erhält man [StateArg1] Stapelungen <PVPProtectiveKeywords:Barriere>, wenn man keine <PVPProtectiveKeywords:Barriere> besitzt; andernfalls werden die Kosten von 1 „Fähigkeit\"-Karte mit den höchsten Kosten auf der Hand um 1 reduziert."
   },
   State_20669_Name = {
     Text = "Schrifttafel"
@@ -5746,10 +6623,10 @@ Unsere Seite
   State_21671_Name = {
     Text = "Verursacht Bereichsschaden"
   },
-  State_21688_Name = {
+  State_21688_Desc = {
     Text = ", kann 1 Mal verwendet werden"
   },
-  State_21689_Name = {
+  State_21689_Desc = {
     Text = ", kann 2 Mal verwendet werden"
   },
   State_21720_Desc = {
@@ -5972,10 +6849,10 @@ Unsere Seite
   },
   State_23519_Name = {Text = "Absicht 2b"},
   State_23520_Name = {Text = "Absicht 2c"},
-  State_23521_Name = {
+  State_23521_Desc = {
     Text = "Lege beim Abwerfen die Kosten ab, ziehe alle Erwecker [StateArg1] Wahnsinn ab und mische 5 “Symptome“ in den Kartenstapel des Spielers"
   },
-  State_23522_Name = {
+  State_23522_Desc = {
     Text = "Lege beim Abwerfen die Kosten ab, ziehe allen Erweckern [StateArg1] Aliemus ab"
   },
   State_23524_Name = {Text = "Absicht 3a"},
@@ -6181,7 +7058,7 @@ Unsere Seite
     Text = "Temporäre Änderung der Kartenrechenleistung"
   },
   State_2406_Desc = {
-    Text = "Wenn die letzte 1 Arithmetica aufgebraucht wird, gewinne 2 Arithmetica. Dies kann pro Runde maximal 2 Mal ausgelöst werden"
+    Text = "Wenn die letzte 1 Arithmetica aufgebraucht ist, erhältst du 2 Arithmetica. Löst bis zu zweimal pro Zug aus."
   },
   State_2407_Name = {
     Text = "Beobachtungswert"
@@ -6225,29 +7102,6 @@ Unsere Seite
   State_2412_WeaponDesc = {
     Text = "Der Schaden im nächsten Zug wird verdoppelt"
   },
-  State_2413_Desc = {
-    Text = "Wahnsinn durch Schlag und VERT um [Layer] % reduziert."
-  },
-  State_2413_Name = {Text = "Leere"},
-  State_2413_WeaponDesc = {
-    Text = "Wahnsinn durch ANG und VERT [StateArg1] %"
-  },
-  State_2415_Desc = {
-    Text = "Wenn du in der letzten Runde Schaden erlitten hast, erhältst du zu Beginn der Runde 1 Runde Immunität"
-  },
-  State_2415_Name = {Text = "Anpassung"},
-  State_2415_WeaponDesc = {
-    Text = "Wenn du in der letzten Runde Schaden erlitten hast, erhältst du zu Beginn der Runde 1 Runde Immunität"
-  },
-  State_2416_Desc = {
-    Text = "Leben und Schaden seiner beschworenen Monster verdoppeln sich"
-  },
-  State_2416_Name = {
-    Text = "“Wachswelt“"
-  },
-  State_2416_WeaponDesc = {
-    Text = "Leben und Schaden seiner beschworenen Monster verdoppeln sich"
-  },
   State_24174_Desc = {
     Text = "Dieser Erwachte wird nicht mehr durch Schaden unter 1 Leben fallen"
   },
@@ -6287,7 +7141,7 @@ Unsere Seite
   State_24211_Name = {
     Text = "Göttliches Armglied"
   },
-  State_24213_Name = {
+  State_24213_Desc = {
     Text = "Wenn diese Karte in der Hand ist, erhält man am Ende der Runde 150 Punkte s-Energie"
   },
   State_24214_Desc = {
@@ -6302,10 +7156,10 @@ Unsere Seite
   State_24215_Name = {
     Text = "Göttliches Armglied"
   },
-  State_24217_Name = {
+  State_24217_Desc = {
     Text = "Entfernt eigene <VulnerabilityIconKeywords:Verwundbarkeit>, <WeaknessIconKeywords:Schwäche> und <FragileIconKeywords:Zerbrechlichkeit> Zustände"
   },
-  State_24220_Name = {
+  State_24220_Desc = {
     Text = "Erhalte [DescArg1] Schildpunkte"
   },
   State_24222_Desc = {
@@ -6333,7 +7187,7 @@ Unsere Seite
     Text = "Göttliches Armglied"
   },
   State_24227_Desc = {
-    Text = "·Am Rundenende füge vorderen Feinden [DescArg2] Schaden zu, bei Tötung +[DescArg3] Schaden, max. 5x (aktuell [DescArg5]).\n·Nach Verwendung des Schlüsselbefehls durch den Schutzherrn wird das ANGsziel für diese Runde auf alle Feinde geändert, im Bosskampf erhöht sich der Schaden durch “Göttliches Armglied“ zusätzlich um [DescArg4]."
+    Text = "\nFügt Gegnern in der vorderen Reihe am Rundenende [DescArg2] Schaden zu. Wenn ein Gegner getötet wird, Schaden +[DescArg3], bis zu 5 Mal (aktuell [DescArg5] <plural value=\"[DescArg5]\" singular=\"Mal\" plural=\"Mal\">).\nNachdem der Schutzherr die Posse eingesetzt hat, ändert sich das Angriffsziel für diese Runde auf alle Gegner. Handelt es sich um einen Anführer Kampf, erhöht sich der durch „Göttliches Armglied“ verursachte Schaden ebenfalls um +[DescArg4]."
   },
   State_24227_Name = {
     Text = "Göttliches Armglied"
@@ -6392,17 +7246,8 @@ Unsere Seite
   State_2429_WeaponDesc = {
     Text = "Verursachter Gesamtschaden um [Layer] % reduziert"
   },
-  State_2430_Desc = {
-    Text = "Zu Beginn des Kampfes erhalten alle Verbündeten 3 Schichten[Wachstumsrüstung]. Am Ende der Runde erleidet das eigene Team [Arg1] Schichten Bluten"
-  },
-  State_2430_Name = {
-    Text = "“ Wachsadel “"
-  },
-  State_2430_WeaponDesc = {
-    Text = "Zu Beginn des Kampfes erhalten alle Verbündeten 3 Schichten[Wachstumsrüstung]. Am Ende der Runde erleidet das eigene Team [Arg1] Schichten Bluten"
-  },
   State_2431_Desc = {
-    Text = "Team Unique: Die Schilde und die Lebensregeneration des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%> seines KON. Der durch den Ausrüster verursachte Gegenangriff erhöht sich um <WeaponEffect_Num:[StateArg3]%>. Beim Ausspielen von “VERT“ erhält man außerdem einen Gegenangriff in Höhe von <WeaponEffect_Num:[StateArg4]%> der VERT des Ausrüsters. Nach Kampfbeginn erhältst du eine Stärke in Höhe von <WeaponEffect_Num:[StateArg2]%> seines KON. Wenn das aktuelle Reich “Aequor“ ist, erhältst du zusätzlich den gleichen Betrag an Tentakelschaden."
+    Text = "Team Unique: Die Schilde und die Lebensregeneration des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%> seines KON. Der durch den Ausrüster verursachte Gegenangriff erhöht sich um <WeaponEffect_Num:[StateArg3]%>. Beim Ausspielen von “VERT“ erhält man außerdem einen Gegenangriff in Höhe von <WeaponEffect_Num:[StateArg4]%> der <RetaliateIconKeywords:VERT> des Ausrüsters. Nach Kampfbeginn erhältst du eine <PowerIconKeywords:Stärke> in Höhe von <WeaponEffect_Num:[StateArg2]%> seines KON. Wenn das aktuelle Reich “Aequor“ ist, erhältst du zusätzlich den gleichen Betrag an Tentakelschaden."
   },
   State_2431_WeaponDesc = {
     Text = "Der Ausrüster verursacht eine Erhöhung des Schildes und der Lebensregeneration um <WeaponEffect_Num:[DescArg1]> Punkte, die Gegenangriffe des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg3]%>. Beim Ausspielen der “VERT“ erhält man zusätzlich <WeaponEffect_Num:[Counterattack:DescArg3]> Schichten <RetaliateIconKeywords:Gegenangriff>. Nach Kampfbeginn erhält der Ausrüster <WeaponEffect_Num:[Power:DescArg2]> Punkte <PowerIconKeywords:Stärke>. Wenn das aktuelle Reich “Aequor“ ist, erhält man zusätzlich den gleichen Betrag an Tentakelschaden."
@@ -6453,32 +7298,32 @@ Unsere Seite
   State_2438_WeaponDesc = {
     Text = "Status@Schöpfung Silberne Differenzmaschine Zählung"
   },
-  State_2440_Name = {
+  State_2440_Desc = {
     Text = "Ziehe 1 Karte"
   },
-  State_2441_Name = {
+  State_2441_Desc = {
     Text = "Erhalte 1 Punkt Arithmetica"
   },
-  State_2442_Name = {
+  State_2442_Desc = {
     Text = "Fügt allen Feinden 1 Schicht <VulnerabilityIconKeywords:Verwundbarkeit> zu"
   },
-  State_2443_Name = {
+  State_2443_Desc = {
     Text = "Fügt allen Feinden 1 Schicht <WeaknessIconKeywords:Schwäche> zu"
   },
-  State_2444_Name = {
+  State_2444_Desc = {
     Text = "Erhalte <Energy:[DescArg1]> Wahnsinn"
   },
-  State_2445_Name = {
+  State_2445_Desc = {
     Text = "Andere Erwachte erhalten <Energy:[DescArg1]> Wahnsinn"
   },
-  State_2446_Name = {
+  State_2446_Desc = {
     Text = "Füge 1 Karte <DerivativeCardKeywords_4:„Inspiration“> dem Ziehstapel hinzu"
   },
   State_2447_Desc = {
-    Text = "Team Unique: Die Krit. Rate und der kritische Schaden der Befehlskarten des Ausrüsters sowie der durch die Befehlskarten verursachte Schild, die Lebensregeneration, der Aliemus und die Stärke erhöhen sich um <WeaponEffect_Num:[StateArg1]%. Wenn das aktuelle Reich “Ultra“ ist, erhältst du nach der Freigabe von “Vernichtung“ <WeaponEffect_Num:[StateArg2]> Punkte Keyflare. Nach dem Betreten der Ultra-Runde wird das nächste Posse in dieser Runde 2 Mal freigegeben."
+    Text = "Team Unique: Die Krit. Rate und der kritische Schaden der Befehlskarten des Ausrüsters sowie der durch die Befehlskarten verursachte Schild, die Lebensregeneration, der Aliemus und die Stärke erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Wenn das aktuelle Reich “Ultra“ ist, erhältst du nach der Freigabe von “Vernichtung“ <WeaponEffect_Num:[StateArg2]> Punkte Keyflare. Nach dem Betreten der Ultra-Runde wird das nächste Posse in dieser Runde 2 Mal freigegeben."
   },
   State_2447_WeaponDesc = {
-    Text = "Die kritische Rate und der kritische Schaden der Befehlskarten des Ausrüsters sowie der Schild, die Lebensregeneration, der Aliemus und die Stärke der Befehlskarten erhöhen sich um <WeaponEffect_Num:[StateArg1]%. Wenn das aktuelle Reich “Ultra“ ist, erhältst du nach der Freisetzung von “Vernichtung“ <WeaponEffect_Num:[StateArg2]> Punkte Keyflare. Nach Eintritt in die Ultra-Runde wird das nächste Posse in dieser Runde 2 Mal freigegeben."
+    Text = "Die kritische Rate und der kritische Schaden der Befehlskarten des Ausrüsters sowie der Schild, die Lebensregeneration, der Aliemus und die Stärke der Befehlskarten erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Wenn das aktuelle Reich “Ultra“ ist, erhältst du nach der Freisetzung von “Vernichtung“ <WeaponEffect_Num:[StateArg2]> Punkte Keyflare. Nach Eintritt in die Ultra-Runde wird das nächste Posse in dieser Runde 2 Mal freigegeben."
   },
   State_2448_Desc = {
     Text = "Karten werden nicht in der Ablagephase in den Ablagestapel gelegt, sondern bleiben im Handkartenbereich"
@@ -6486,21 +7331,8 @@ Unsere Seite
   State_2448_Name = {
     Text = "<CardKeyWord:Behalten>"
   },
-  State_2449_Desc = {
-    Text = "Nach tatsächlichem Schaden erhält man [Layer] Schild"
-  },
-  State_2449_Name = {Text = "Puffer"},
-  State_2449_WeaponDesc = {
-    Text = "Nach tatsächlichem Schaden erhält man [Layer] Schild"
-  },
   State_2450_Desc = {
     Text = "“Schaden“ ist garantiert ein kritischer Treffer. Der kritische Schaden wird um 50% erhöht"
-  },
-  State_2451_Desc = {
-    Text = "Am Ende der Runde, andere Verbündete erhalten [Layer] Stärke"
-  },
-  State_2451_Name = {
-    Text = "Licht der Erleuchtung"
   },
   State_2452_Desc = {
     Text = "Nach dem Ausspielen erhält man [StateArg1] Kraft"
@@ -6550,7 +7382,7 @@ Unsere Seite
   State_2456_Name = {
     Text = "Zustand @ Blauflammentänzerin erleuchten 15"
   },
-  State_2457_Name = {
+  State_2457_Desc = {
     Text = "Ziehe 1 Karte"
   },
   State_24584_Name = {
@@ -6574,7 +7406,7 @@ Unsere Seite
   },
   State_24596_Name = {Text = "Dunkelheit"},
   State_2460_Desc = {
-    Text = "Einzigartig im Team: Die Grundschäden, <IntoxicationIconKeywords:Gift> und <RetaliateIconKeywords:Gegenangriff> des Ausrüsters werden um <WeaponEffect_Num:[StateArg1]%> erhöht, die kritische Rate und der kritische Schaden erhöhen sich um <WeaponEffect_Num:[StateArg2]%"
+    Text = "Einzigartig im Team: Die Grundschäden, <IntoxicationIconKeywords:Gift> und <RetaliateIconKeywords:Gegenangriff> des Ausrüsters werden um <WeaponEffect_Num:[StateArg1]%> erhöht, die kritische Rate und der kritische Schaden erhöhen sich um <WeaponEffect_Num:[StateArg2]%>"
   },
   State_2460_WeaponDesc = {
     Text = "Der Ausrüstende verursacht eine Erhöhung des Grundschadens, <IntoxicationIconKeywords:Vergiftung> und <RetaliateIconKeywords:Retaliation> um <WeaponEffect_Num:[StateArg1]%>, die kritische Rate und kritischen Schaden erhöhen sich um <WeaponEffect_Num:[StateArg2]%>"
@@ -6611,7 +7443,7 @@ Unsere Seite
     Text = "Bis zum Beginn des nächsten Zuges greift der Tentakel für jede erlittene Schadensinstanz den Angreifer einmal mit einem Gegenangriff an. Temporärer Tentakelschaden +[Layer]."
   },
   State_2466_Name = {
-    Text = "[Discarded] Blutlinie der Häresie"
+    Text = "Blutlinie der Ketzerei"
   },
   State_24678_Name = {
     Text = "Status@N Klon@Flüstern2 Statuswechsel"
@@ -6685,13 +7517,6 @@ Unsere Seite
   State_24719_WeaponDesc = {
     Text = "Nach Beginn der nächsten Runde, erhalte Schild in Höhe des verlorenen Lebens der letzten Runde"
   },
-  State_2471_Desc = {
-    Text = "Zu Beginn der Runde verringert unser Team 1 Alarm"
-  },
-  State_2471_Name = {Text = "Verfall"},
-  State_2471_WeaponDesc = {
-    Text = "Zu Beginn der Runde verringert unser Team 1 Alarm"
-  },
   State_24720_Desc = {
     Text = "Die Macht des unbekannten Wesens verweilt weiterhin unter der schwarzen Pfütze und wird kurz vor der Niederlage vollständig erwachen, das Leben wiedererlangen und im Geiste der Befreiung den Kampf beginnen"
   },
@@ -6741,7 +7566,7 @@ Unsere Seite
     Text = "Erhöht den ANG um [Layer]%"
   },
   State_2475_Desc = {
-    Text = "Team-Einzigartig: Der aktive Schaden, der vom Träger verursacht wird, erhöht sich um <WeaponEffect_Num:[StateArg3]%.> Nach dem Ausspielen oder Abwerfen einer Befehlskarte des Trägers füge einem zufälligen Gegner <WeaponEffect_Num:[StateArg1]%> des ATK des Trägers als <IntoxicationIconKeywords:Gift> zu. Nach dem Ende der Ultra-Runde besteht eine <WeaponEffect_Num:[StateArg2]%> Chance, 100% Gift für alle Gegner auszulösen."
+    Text = "Team Unique: Der aktive Schaden des Ausrüsters erhöht sich um einen Betrag gleich dem ANG des Ausrüsters ×<WeaponEffect_Num:[StateArg3]%>. Nach dem Spielen oder Abwerfen einer Befehlskarte des Ausrüsters wird einem zufälligen Gegner einmal Schaden gleich dem ANG des Ausrüsters ×<WeaponEffect_Num:[StateArg1]%> als <IntoxicationIconKeywords:Gift> zugefügt. Nach dem Ende der Ultra-Runde gibt es eine <WeaponEffect_Num:[StateArg2]%> Chance, bei allen Gegnern 100% Gift auszulösen."
   },
   State_2475_WeaponDesc = {
     Text = "Der aktive Schaden des Ausrüsters erhöht sich um <WeaponEffect_Num:[DescArg2]> Punkte. Nach dem Spielen oder Abwerfen einer Befehlskarte des Ausrüsters wird einem zufälligen Feind <WeaponEffect_Num:[DescArg1]> Stapelungen <IntoxicationIconKeywords:Gift> zugefügt. Nach dem Ende der Ultra-Runde besteht eine Wahrscheinlichkeit von <WeaponEffect_Num:[StateArg2]>%, dass [DescArg3]% Gift auf alle Feinde ausgelöst wird."
@@ -6783,13 +7608,13 @@ Unsere Seite
     Text = "Status@PrologDeckReset0_2_3_1"
   },
   State_2482_Desc = {
-    Text = "Unter 50% Leben beschwört ein „Erosionsdreieck“ mit gleicher Lebensmenge"
+    Text = "LP unter 50 %: Beschwört 1 Auflösungsdreieck mit gleichen LP"
   },
   State_2482_Name = {
     Text = "Beschwören"
   },
   State_2482_WeaponDesc = {
-    Text = "Unter 50% Leben beschwört ein „Erosionsdreieck“ mit gleicher Lebensmenge"
+    Text = "LP unter 50 %: Beschwört 1 Auflösungsdreieck mit gleichen LP"
   },
   State_2486_Desc = {
     Text = "Zu Rundenbeginn erhalten Sie 1 Arithmetica für jeden Gegner. Wenn Sie einen Gegner mit Schaden töten, fügen Sie anderen Gegnern Bluten zu, das dem überschüssigen Schaden entspricht"
@@ -6799,7 +7624,7 @@ Unsere Seite
   },
   State_24879_Name = {Text = "Wahnwesen"},
   State_2488_Desc = {
-    Text = "Wenn du eine Buffkarte, Symptomkarte oder Zustandkarte spielst, erhält der Erwecker mit dem niedrigsten Aliemus 10 Aliemus."
+    Text = "Jedes Mal, wenn du eine Buff-Karte, Symptomkarte oder Statuskarte spielst, erhält der Erweckte mit dem wenigsten Aliemus 10 Aliemus."
   },
   State_2489_Desc = {
     Text = "Kritische Rate +10%. Nach dem ersten kritischen Treffer in jeder Runde erhöht sich die kritische Rate um 20%. Nach dem dritten kritischen Treffer in jeder Runde erhöht sich der kritische Schaden um 50%"
@@ -6813,13 +7638,6 @@ Unsere Seite
   },
   State_2491_Name = {
     Text = "Temporäre Versteifung"
-  },
-  State_2492_Desc = {
-    Text = "Pro Runde immun gegen den ersten aktiven Schaden"
-  },
-  State_2492_Name = {Text = "Festigkeit"},
-  State_2492_WeaponDesc = {
-    Text = "Pro Runde immun gegen den ersten aktiven Schaden"
   },
   State_2493_Desc = {
     Text = "Verringert den verursachten aktiven Schaden um [Layer]"
@@ -6886,18 +7704,14 @@ Unsere Seite
   State_2499_Name = {
     Text = "Stagnierender Fluch"
   },
-  State_2500_Desc = {
-    Text = "Jedes Mal, wenn man tatsächlichen Schaden verursacht, fügt man Gift hinzu"
-  },
-  State_2500_Name = {Text = "Toxin"},
   State_2501_Desc = {
-    Text = "Team Unique: Das Lebenslimit des Teams erhöht sich um 10%. Die Heilung und der Schild des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg3]%. Nach dem Ausspielen des “Schlags“ des Ausrüsters werden <WeaponEffect_Num:[StateArg1]%> der verlorenen Lebenspunkte wiederhergestellt. Nach dem Ausspielen der “VERT“ des Ausrüsters erhält man einen Schild in Höhe von <WeaponEffect_Num:[StateArg2]%> des aktuellen Lebens. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
+    Text = "Team Unique: Das Lebenslimit des Teams erhöht sich um 10%. Die Heilung und der Schild des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg3]%>. Nach dem Ausspielen des “Schlags“ des Ausrüsters werden <WeaponEffect_Num:[StateArg1]%> der verlorenen Lebenspunkte wiederhergestellt. Nach dem Ausspielen der “VERT“ des Ausrüsters erhält man einen Schild in Höhe von <WeaponEffect_Num:[StateArg2]%> des aktuellen Lebens. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
   },
   State_2501_Name = {
     Text = "Seele geboren"
   },
   State_2501_WeaponDesc = {
-    Text = "Die maximale Lebensgrenze des Teams erhöht sich um 10%. Die Heilung und der Schild, die vom Ausrüster verursacht werden, erhöhen sich um <WeaponEffect_Num:[StateArg3]%. Nach dem Spielen des “Schlags“ des Ausrüsters wird [StateArg1]% (<WeaponEffect_Num:[Heal:DescArg1]>) des verlorenen Lebens wiederhergestellt. Nach dem Spielen der “VERT“ des Ausrüsters erhält man [StateArg1]% (<WeaponEffect_Num:[Block:DescArg2]>) Schild basierend auf dem aktuellen Leben. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
+    Text = "Die maximale Lebensgrenze des Teams erhöht sich um 10%. Die Heilung und der Schild, die vom Ausrüster verursacht werden, erhöhen sich um <WeaponEffect_Num:[StateArg3]%>. Nach dem Spielen des “Schlags“ des Ausrüsters wird [StateArg1]% (<WeaponEffect_Num:[Heal:DescArg1]>) des verlorenen Lebens wiederhergestellt. Nach dem Spielen der “VERT“ des Ausrüsters erhält man [StateArg1]% (<WeaponEffect_Num:[Block:DescArg2]>) Schild basierend auf dem aktuellen Leben. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
   },
   State_2502_Desc = {
     Text = "Gesamter ausgeteilter Aktiver Schaden und Tentakelschaden –50%."
@@ -6909,10 +7723,10 @@ Unsere Seite
     Text = "Verringert den verursachten Gesamtschaden um 50 %"
   },
   State_2503_Desc = {
-    Text = "Team Unique: Der Grundschaden der Karten des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%. Zu Rundenbeginn besteht eine <WeaponEffect_Num:[StateArg2]%> Chance, eine zufällige Karte des Ausrüsters mit zusätzlichen Kosten auf die Hand zu ziehen. Wenn das aktuelle Reich “Fleisch“ ist, erhöht sich die kritische Rate des nächsten “Schlag“-Kartenangriffs des Ausrüsters in dieser Runde um <WeaponEffect_Num:+[StateArg3]%."
+    Text = "Team Unique: Der Grundschaden der Karten des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Zu Rundenbeginn besteht eine <WeaponEffect_Num:[StateArg2]%> Chance, eine zufällige Karte des Ausrüsters mit zusätzlichen Kosten auf die Hand zu ziehen. Wenn das aktuelle Reich “Fleisch“ ist, erhöht sich die kritische Rate des nächsten “Schlag“-Kartenangriffs des Ausrüsters in dieser Runde um <WeaponEffect_Num:+[StateArg3]%>."
   },
   State_2503_WeaponDesc = {
-    Text = "Der Grundschaden der Karten des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%.> Zu Beginn der Runde besteht eine <WeaponEffect_Num:[StateArg2]%> Chance, eine zufällige Karte des Ausrüsters auf die Hand zu ziehen, die zusätzliche Kosten verursacht. Wenn das aktuelle Reich “Fleisch“ ist, erhöht sich die kritische Trefferquote des nächsten “Schlag“-Kartenangriffs des Ausrüsters in dieser Runde um <WeaponEffect_Num:+[StateArg3]%>."
+    Text = "Der Grundschaden der Karten des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>.> Zu Beginn der Runde besteht eine <WeaponEffect_Num:[StateArg2]%> Chance, eine zufällige Karte des Ausrüsters auf die Hand zu ziehen, die zusätzliche Kosten verursacht. Wenn das aktuelle Reich “Fleisch“ ist, erhöht sich die kritische Trefferquote des nächsten “Schlag“-Kartenangriffs des Ausrüsters in dieser Runde um <WeaponEffect_Num:+[StateArg3]%>."
   },
   State_2504_Desc = {
     Text = "“Schaden“ erhält 2 Punkte Arithmetica, verworfen zufällig 1 Karte; „VERT“ zieht 2 Karten und verliert 1 Punkt Arithmetica"
@@ -7065,7 +7879,7 @@ Unsere Seite
     Text = "Ruhmreiche Taten"
   },
   State_2525_Desc = {
-    Text = "ANGszahl -1, erhalte [Schicht] Stärke"
+    Text = "ANGszahl -1, erhalte [Layer] Stärke"
   },
   State_2525_Name = {Text = "Lust"},
   State_2527_Name = {
@@ -7120,13 +7934,13 @@ Unsere Seite
     Text = "Wenn die Traumklinge ein Schild anlegt, erhalte [StateArg2] Punkte temporären Alarm"
   },
   State_2537_Name = {
-    Text = "Schlachtfeld-Einblick"
+    Text = "Hervorragender Veteran"
   },
   State_2537_WeaponDesc = {
     Text = "Wenn die Traumklinge ein Schild anlegt, erhalte [StateArg2] Punkte temporären Alarm"
   },
   State_2538_Desc = {
-    Text = "Nach Ausspielen [StateArg1] <RetaliateIconKeywords:Gegenangriff> erhalten, füge allen Gegnern [StateArg2]% echten Schaden durch <RetaliateIconKeywords:Gegenangriff> zu"
+    Text = "Nach Ausspielen [StateArg1] Gegenangriff erhalten, füge allen Gegnern [StateArg2]% <FixedDamage:echten Schaden> durch Gegenangriff zu"
   },
   State_2538_Name = {
     Text = "<Rune_9_High:Fortgeschrittene Spieß>"
@@ -7323,21 +8137,6 @@ Unsere Seite
   State_2565_WeaponDesc = {
     Text = "Wenn der Ausrüster Schaden verursacht, erhält er 20 Punkte Keyflare. Bei kritischem Schaden erhöht sich dies auf 50 Punkte Keyflare, maximal 3 Mal pro Runde."
   },
-  State_2566_Desc = {
-    Text = "Nach dem Erhalt von 3 Angriffen in einer Runde, erhalte 1 Stapel Temporärer Wahnsinn."
-  },
-  State_2566_Name = {
-    Text = "süße Pein"
-  },
-  State_2567_Desc = {
-    Text = "Hat [Layer] Schaden erhalten; nach 3 Malen erhält „Süße Bosheit\" für diese Runde 1 Stapel Wahnsinn."
-  },
-  State_2567_Name = {
-    Text = "“Süße Pein“-Anzahl"
-  },
-  State_2567_WeaponDesc = {
-    Text = "Bereits [Layer] Mal Schaden erlitten, nach 3 Mal erhält „Süßer Dämon“ in dieser Runde 1 Schicht Wahnsinn"
-  },
   State_2569_Desc = {
     Text = "Der Effekt des Reichbonus wird auf 50% erhöht, zu Beginn der Stufe erhöht sich deine Reichsbeherrschung um 100"
   },
@@ -7358,17 +8157,10 @@ Unsere Seite
     Text = "Wenn im Team ein Erwecker der Beruf[Chaos] vorhanden ist, erhöht sich die maximale Gesundheit (unvollständig), VERT und ANG des gesamten Teams um 50%"
   },
   State_2572_Desc = {
-    Text = "Nach Ausspielen <EmbryoFusionIconKeywords:Embryofusion> +[StateArg1]."
+    Text = "Nach Ausspielen Embryofusion +[StateArg1]."
   },
   State_2572_Name = {
     Text = "<Rune_12:Blutrausch>"
-  },
-  State_2573_Desc = {
-    Text = "Besitzt 5 Schichten [Zündschnur]. Nach dem Ausspielen einer Karte verringert sich die Schicht um 1. Bei 0 explodiert sie und verursacht 2,5-fachen Schaden"
-  },
-  State_2573_Name = {Text = "Granate"},
-  State_2573_WeaponDesc = {
-    Text = "Besitzt 5 Schichten [Zündschnur]. Nach dem Ausspielen einer Karte verringert sich die Schicht um 1. Bei 0 explodiert sie und verursacht 2,5-fachen Schaden"
   },
   State_2574_Desc = {
     Text = "Kritischer Schaden +50%. Wenn in einer Runde kein ANG erfolgt, ist der nächste ANG garantiert kritisch"
@@ -7389,7 +8181,7 @@ Unsere Seite
     Text = "Erhöht die Anzahl der ausgeteilten Aktiven SCH-Instanzen in dieser Runde um [Layer]."
   },
   State_2579_Name = {
-    Text = "Temporärer Wahnsinn"
+    Text = "<MadnessColour:Temporärer Wahnsinn>"
   },
   State_2580_Desc = {
     Text = "Jedes Mal, wenn eine Karte der Schädeljägerhexe in den ultra Raum eintritt oder ihn verlässt, erhältst du 1 Arithmetica"
@@ -7410,13 +8202,13 @@ Unsere Seite
     Text = "Status@Prototyp Laserkanone Wahnsinn"
   },
   State_2583_Desc = {
-    Text = "Bei jedem aktiven Schaden, füge dem Team eine Schicht Zähler hinzu"
+    Text = "Fügt dem Team jedes Mal, wenn Aktiver Schaden erlitten wird, eine Stapelung hinzu"
   },
   State_2583_Name = {
     Text = "Zustand @ Rache-Riesenblatt Enthauptungsschaden Zählen"
   },
   State_2583_WeaponDesc = {
-    Text = "Bei jedem aktiven Schaden, füge dem Team eine Schicht Zähler hinzu"
+    Text = "Fügt dem Team jedes Mal, wenn Aktiver Schaden erlitten wird, eine Stapelung hinzu"
   },
   State_2584_Desc = {
     Text = "Jedes Mal, wenn das Deck neu gemischt wird, erhält man [Arg1] Stärke"
@@ -7429,15 +8221,6 @@ Unsere Seite
   },
   State_2586_WeaponDesc = {
     Text = "Erhalte 25% weniger Schild"
-  },
-  State_2587_Desc = {
-    Text = "Wundschaden verdoppelt. Bei jedem tatsächlichen Schaden erhält man [Layer] Schildpunkte"
-  },
-  State_2587_Name = {
-    Text = "“ Himmelsfresser Zahn “"
-  },
-  State_2587_WeaponDesc = {
-    Text = "Wundschaden verdoppelt. Bei jedem tatsächlichen Schaden erhält man [Layer] Schildpunkte"
   },
   State_2588_Desc = {
     Text = "Erleidet am Rundenende [Layer] <FixedDamage:Reinen SCH> und entfernt diesen Zustand. Beim Wiederherstellen von LP werden Bluten-Stapelungen in doppelter Höhe des wiederhergestellten Betrags entfernt."
@@ -7472,15 +8255,6 @@ Unsere Seite
   State_2593_Name = {
     Text = "Status@Hymne von Blut und Sand"
   },
-  State_2594_Desc = {
-    Text = "Beim Verursachen von tatsächlichem Schaden erhält man Schild"
-  },
-  State_2594_Name = {
-    Text = "“ Himmelsfresser Zahn “"
-  },
-  State_2594_WeaponDesc = {
-    Text = "Beim Verursachen von tatsächlichem Schaden erhält man Schild"
-  },
   State_2595_Desc = {
     Text = "Für jeden verursachten Schaden erhältst du [StateArg2] Punkte temporäre Macht"
   },
@@ -7501,15 +8275,6 @@ Unsere Seite
   },
   State_2600_Name = {
     Text = "Status@TraumSilberschlüssel:Analyse"
-  },
-  State_2601_Desc = {
-    Text = "In geraden Runden 50% weniger Schaden, 33% mehr Schaden"
-  },
-  State_2601_Name = {
-    Text = "veränderlich"
-  },
-  State_2601_WeaponDesc = {
-    Text = "In geraden Runden 50% weniger Schaden, 33% mehr Schaden"
   },
   State_2602_Desc = {
     Text = "Du bist markiert! Nach dem Ausspielen erhält der Ewige Fanatiker [StateArg1] temporäre Stärke, und das Tiefseezeichen dieser Anweisung wird entfernt"
@@ -7631,7 +8396,7 @@ Unsere Seite
   State_2626_Desc = {
     Text = "Obergrenze der Krakenarme um 1 verringert. Am Rundenende greifen alle Krakenarme einmal zusätzlich an"
   },
-  State_2627_Name = {
+  State_2627_Desc = {
     Text = "Erhalte [StateArg1] Schlüsselenergie"
   },
   State_2627_WeaponDesc = {
@@ -7807,12 +8572,6 @@ Unsere Seite
     Text = "Nach Beginn der nächsten Runde, sofort abhauen!!!!!!"
   },
   State_2656_Name = {Text = "Flucht"},
-  State_2660_Desc = {
-    Text = "Zu Beginn des Kampfes erhält man Stärke, aber erleidet 5 mehr Schaden"
-  },
-  State_2660_Name = {
-    Text = "Rücken an Wasser"
-  },
   State_2661_Desc = {
     Text = "Zu Beginn des Kampfes verlieren alle Feinde [Arg1] Punkte Kraft."
   },
@@ -7867,13 +8626,6 @@ Unsere Seite
   State_2671_Name = {
     Text = "Nicht erweckt"
   },
-  State_2672_Desc = {
-    Text = "Zu Beginn jeder Runde Schichten „Fessel“ auf das eigene Team anwenden"
-  },
-  State_2672_Name = {Text = "Fesselung"},
-  State_2672_WeaponDesc = {
-    Text = "Zu Beginn jeder Runde Schichten „Fessel“ auf das eigene Team anwenden"
-  },
   State_2674_Desc = {
     Text = "Innerhalb dieser Runde erhöht sich die kritische Rate um [Layer] %"
   },
@@ -7885,15 +8637,6 @@ Unsere Seite
   },
   State_2676_WeaponDesc = {
     Text = "Nach der Freisetzung des Bande erhält der Ausrüstende 15% temporäre kritische Rate. Wenn der aktuelle kritische Schaden des Ausrüstenden über 80% liegt, erhält er zusätzlich 15% temporäre kritische Rate"
-  },
-  State_2677_Desc = {
-    Text = "In den ersten 3 Malen pro Runde wird der erlittene aktive/Tentakelschaden um 75% reduziert"
-  },
-  State_2677_Name = {
-    Text = "“ Unsterbliche Überreste “"
-  },
-  State_2677_WeaponDesc = {
-    Text = "In den ersten 3 Malen pro Runde wird der erlittene aktive/Tentakelschaden um 75% reduziert"
   },
   State_2679_Name = {
     Text = "Status@Kapitel 3 Resonanz 7 Markierung"
@@ -7921,10 +8664,10 @@ Unsere Seite
   },
   State_2683_Name = {Text = "Ziehen"},
   State_2684_Desc = {
-    Text = "Team-Einzigartig: Der „Schlag“ des Trägers hat eine <WeaponEffect_Num:[StateArg1]%> Chance, 1 Arithmetica zu erhalten und 10% <IntoxicationIconKeywords:Gift> für alle Feinde auszulösen. Wenn das aktuelle Reich „Aequor“ ist, verursacht dieser Effekt, dass 1 Tentakel einmal angreift, wenn er ausgelöst wird. Dieser Effekt kann pro Runde nur einmal ausgelöst werden."
+    Text = "Team Unique: Der „Schlag \" des Ausrüsters hat eine Wahrscheinlichkeit von <WeaponEffect_Num:[StateArg1] %>, 1 Arithmetica zu erhalten und bei allen Gegnern 10% <IntoxicationIconKeywords:Gift> auszulösen. Wenn das aktuelle Reich „Aequor\" ist, greift 1 Tentakel einmal an, wenn dieser Effekt ausgelöst wird. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
   },
   State_2684_WeaponDesc = {
-    Text = "Der „Schlag“ des Trägers hat eine <WeaponEffect_Num:[StateArg1]%> Chance, 1 Arithmetica zu gewinnen und [DescArg1]% von <IntoxicationIconKeywords:Gift> für alle Feinde auszulösen. Wenn das aktuelle Reich „Aequor“ ist, verursacht dieser Effekt, dass 1 Tentakel einmal angreift, wenn er ausgelöst wird. Dieser Effekt kann pro Runde maximal 1 Mal ausgelöst werden."
+    Text = "Der „Schlag \" des Ausrüsters hat eine Wahrscheinlichkeit von <WeaponEffect_Num:[StateArg1] %>, 1 Arithmetica zu erhalten und bei allen Gegnern [DescArg1] % <IntoxicationIconKeywords:Gift> auszulösen. Wenn das aktuelle Reich „Aequor\" ist, greift 1 Tentakel einmal an, wenn dieser Effekt ausgelöst wird. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
   },
   State_2685_Desc = {
     Text = "Immun gegen Schwäche, Zerbrechlichkeit und Verwundbarkeit, am Rundenende 1 Schicht entfernt"
@@ -7969,7 +8712,7 @@ Unsere Seite
     Text = "Rittereifer"
   },
   State_2691_Desc = {
-    Text = "Team Unique: Nach der Freisetzung der Verherrlichung erhält der Ausrüster <WeaponEffect_Num:[StateArg1]> Punkte Aliemus und <WeaponEffect_Num:[StateArg2]> Punkte Keyflare, und dieser Effekt wird einmal wiederholt für jede 4 Karten in der Hand. Wenn das aktuelle Reich “Ultra“ ist, erhält der Ausrüster, nachdem seine Karten in den Hyperraum eingetreten sind, vorübergehend Stärke in Höhe von <WeaponEffect_Num:[StateArg3]%] seiner ANGskraft, wobei dieser Effekt pro Runde maximal 2 Mal ausgelöst werden kann."
+    Text = "Team Unique: Nach der Freisetzung der Verherrlichung erhält der Ausrüster <WeaponEffect_Num:[StateArg1]> Punkte Aliemus und <WeaponEffect_Num:[StateArg2]> Punkte Keyflare, und dieser Effekt wird einmal wiederholt für jede 4 Karten in der Hand. Wenn das aktuelle Reich “Ultra“ ist, erhält der Ausrüster, nachdem seine Karten in den Hyperraum eingetreten sind, vorübergehend Stärke in Höhe von <WeaponEffect_Num:[StateArg3]%>] seiner ANGskraft, wobei dieser Effekt pro Runde maximal 2 Mal ausgelöst werden kann."
   },
   State_2691_WeaponDesc = {
     Text = "Nach dem Freisetzen von Verherrlichung erhält der Ausrüster <WeaponEffect_Num:[StateArg1]> Punkte Aliemus und <WeaponEffect_Num:[StateArg2]> Punkte Keyflare, wobei dieser Effekt alle 4 Karten einmal wiederholt wird. Wenn das aktuelle Reich “Ultra“ ist, erhält der Ausrüster nach dem Betreten des Hyperraums <WeaponEffect_Num:[Power:DescArg1]> Punkte vorübergehende Stärke, maximal 2 Mal pro Runde auslösbar."
@@ -8004,10 +8747,10 @@ Unsere Seite
   State_2696_WeaponDesc = {
     Text = "Status@PrologWahnsinn0_1_2Aktiv"
   },
-  State_2698_Name = {
+  State_2698_Desc = {
     Text = "Erhält +1 Rechenleistung am Beginn der nächsten Runde"
   },
-  State_2699_Name = {
+  State_2699_Desc = {
     Text = "Am Beginn der nächsten Runde +2 Rechenleistung"
   },
   State_2701_Desc = {
@@ -8115,15 +8858,6 @@ Unsere Seite
   State_2718_WeaponDesc = {
     Text = "Am Ende der Runde erhält der Ausrüster <WeaponEffect_Num:[StateArg1]> Punkte Wahnsinn und erhält die gleiche Menge an Silber-Energie, die der Silberschlüsselaufladung entspricht"
   },
-  State_2720_Desc = {
-    Text = "Beim Verursachen von tatsächlichem Schaden wird der Wahnsinn des erwachten Körpers mit dem höchsten Wahnsinn um 10 gesenkt"
-  },
-  State_2720_Name = {
-    Text = "Nichtigkeit"
-  },
-  State_2720_WeaponDesc = {
-    Text = "Beim Verursachen von tatsächlichem Schaden wird der Wahnsinn des erwachten Körpers mit dem höchsten Wahnsinn um 10 gesenkt"
-  },
   State_2721_Name = {
     Text = "Status@Stufe2_9Kampf5Blase1"
   },
@@ -8150,13 +8884,6 @@ Unsere Seite
   },
   State_2726_Name = {
     Text = "<Rune_10_High:Hochgift>"
-  },
-  State_2727_Desc = {
-    Text = "Bei bevorstehendem Tod, 1 Leben wiederherstellen und diesen Zustand entfernen"
-  },
-  State_2727_Name = {Text = "Wurzel"},
-  State_2727_WeaponDesc = {
-    Text = "Bei bevorstehendem Tod, 1 Leben wiederherstellen und diesen Zustand entfernen"
   },
   State_2728_Desc = {
     Text = "Zu Beginn der Runde erhalte für jeden anderen Verbündeten 1 Schicht <ParcloseIconKeywords:Barriere>"
@@ -8189,7 +8916,7 @@ Unsere Seite
   State_2732_WeaponDesc = {
     Text = "Status@PrologWahnsinnInitialisierung0_2_3"
   },
-  State_2734_Name = {
+  State_2734_Desc = {
     Text = "Zu Beginn der nächsten Runde +1 Karten ziehen"
   },
   State_2735_Desc = {
@@ -8401,9 +9128,6 @@ Unsere Seite
   State_2785_WeaponDesc = {
     Text = "Nachdem der Ausrüster eine Karte gespielt hat, erhält der Ausrüster 1 Punkt Wahnsinn. Beim Kampfbeginn erhält er <WeaponEffect_Num:[Power:DescArg1]> Punkte <PowerIconKeywords:Stärke>. Wenn das aktuelle Reich “Aequor“ ist, erhält er zusätzlich <WeaponEffect_Num:[DescArg2]> Punkte <CardKeyWord:Tentakelschaden>. Am Anfang jeder folgenden Runde erhält er <WeaponEffect_Num:[Power:DescArg3]> Punkte <PowerIconKeywords:Stärke>. Wenn das aktuelle Reich “Aequor“ ist, erhält er zusätzlich <WeaponEffect_Num:[DescArg4]> Punkte <CardKeyWord:Tentakelschaden>."
   },
-  State_2786_Name = {
-    Text = "Schöpfung Blutiger Kieselstein Zähler"
-  },
   State_2787_Desc = {
     Text = "Heile Leben, mische 1 „Nihil-Ende“ in den Ablagestapel. Permanent, zerstören"
   },
@@ -8439,15 +9163,6 @@ Unsere Seite
   },
   State_2790_WeaponDesc = {
     Text = "Nach Rundenende kann [StateArg1] Karten behalten"
-  },
-  State_2792_Desc = {
-    Text = "Zu Beginn des Kampfes erhalten alle Verbündeten 3 Schichten[Wachstumsrüstung]. Zu Beginn der Runde wird eine \"Anfälle\"-Karte in den Deckablage auf die eigene Seite gewaschen"
-  },
-  State_2792_Name = {
-    Text = "“Dame aus Wachs“"
-  },
-  State_2792_WeaponDesc = {
-    Text = "Zu Beginn des Kampfes erhalten alle Verbündeten 3 Schichten[Wachstumsrüstung]. Zu Beginn der Runde wird eine \"Anfälle\"-Karte in den Deckablage auf die eigene Seite gewaschen"
   },
   State_2793_Desc = {
     Text = "Status@Steinauge Todeskampf"
@@ -8508,12 +9223,6 @@ Unsere Seite
   },
   State_2804_Name = {
     Text = "Status@Prototyp Laserkanone Schaden"
-  },
-  State_2805_Desc = {
-    Text = "Am Ende der Runde, andere Verbündete erhalten Stärke"
-  },
-  State_2805_Name = {
-    Text = "Licht der Erleuchtung"
   },
   State_2807_Desc = {
     Text = "Zu Beginn der Runde füge einen „Sonnenschirm“ mit [Arg1] Alarm, den du in dieser Runde erhältst, zu deiner Hand hinzu. Nachdem du 6 Karten gespielt hast, erhöhe alle „Sonnenschirm“ in deiner Hand um [Arg2] Alarm"
@@ -8586,10 +9295,10 @@ Unsere Seite
     Text = "Temporäre Immunität gegen Verwundbarkeit"
   },
   State_2823_Desc = {
-    Text = "Team Unique: Zu Kampfbeginn werden den vorderen Feinden 2 Stapel <VulnerabilityIconKeywords:Verwundbar> auferlegt. Zu Rundenbeginn verlieren Feinde im Verwundbar-Zustand temporäre <PowerIconKeywords:Stärke> in Höhe von <WeaponEffect_Num:[StateArg1] %> der ANG des Ausrüsters. Befindet sich das aktuelle Reich im „Caro \"-Bereich, erhöht sich nach dem Einsetzen der „Verherrlichung\" durch den Ausrüster die Embryofusion +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Team Unique: Zu Beginn des Kampfes werden den Feinden in der vorderen Reihe 2 Stapelungen <VulnerabilityIconKeywords:Verwundbar> zugefügt. Zu Beginn jedes Zuges verlieren Feinde im Zustand „Verwundbar“ temporären <PowerIconKeywords:STR> in Höhe von <WeaponEffect_Num:[StateArg1]%> des ANG des Ausrüsters. Wenn das aktuelle Reich „Caro“ ist, nach dem Entfesseln von „Verherrlichung“ durch den Ausrüster, <EmbryoFusionIconKeywords:Embryofusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2823_WeaponDesc = {
-    Text = "Zu Kampfbeginn werden den vorderen Feinden 2 Stapel <VulnerabilityIconKeywords:Verwundbar> auferlegt. Zu Rundenbeginn verlieren Feinde im Verwundbar-Zustand <WeaponEffect_Num:[Power:DescArg1]> Punkte temporäre <PowerIconKeywords:Stärke>. Befindet sich das aktuelle Reich im „Caro \"-Bereich, erhöht sich nach dem Einsetzen der „Verherrlichung\" durch den Ausrüster die Embryofusion +<WeaponEffect_Num:[Blood:StateArg2]>."
+    Text = "Zu Beginn des Kampfes werden den Feinden in der vorderen Reihe 2 Stapelungen <VulnerabilityIconKeywords:Verwundbar> zugefügt. Zu Beginn des Zuges verlieren Feinde im Zustand „Verwundbar“ <WeaponEffect_Num:[Power:DescArg1]> temporären <PowerIconKeywords:STR>. Wenn das aktuelle Reich „Caro“ ist, nach dem Entfesseln von „Verherrlichung“ durch den Ausrüster, <EmbryoFusionIconKeywords:Embryofusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2825_Desc = {
     Text = "Monster Überdimensional-Kartenplatzlimit"
@@ -8611,12 +9320,6 @@ Unsere Seite
   },
   State_2827_Name = {
     Text = "<CardKeyWord:Aufrüsten>"
-  },
-  State_2829_Desc = {
-    Text = "Beim Verursachen von tatsächlichem Schaden erhält man [Layer] Kraft"
-  },
-  State_2829_Name = {
-    Text = "“Verwirrte Persönlichkeit“"
   },
   State_2830_Desc = {
     Text = "Wenn im Team ein Erwecker der Beruf[Aequor] vorhanden ist, erhöht sich die maximale Gesundheit (unvollständig), VERT und ANG des gesamten Teams um 50%"
@@ -8658,7 +9361,7 @@ Unsere Seite
     Text = "Nach dem Ende der Runde erleide [Layer] Punkte Schaden und entferne diesen Zustand; jede Heilung kann die Schichten halbieren"
   },
   State_2842_Desc = {
-    Text = "Nach Ausspielen [StateArg1] <RetaliateIconKeywords:Gegenangriff> erhalten, füge allen Gegnern [StateArg2]% echten Schaden durch <RetaliateIconKeywords:Gegenangriff> zu"
+    Text = "Nach Ausspielen [StateArg1] Gegenangriff erhalten, füge allen Gegnern [StateArg2]% <FixedDamage:echten Schaden> durch Gegenangriff zu"
   },
   State_2842_Name = {
     Text = "<Rune_9:Spieß>"
@@ -8702,13 +9405,6 @@ Unsere Seite
   State_2853_Desc = {
     Text = "Ruhe-Sessel-Zähler der Schöpfung"
   },
-  State_2854_Desc = {
-    Text = "Nach dem Tod keine Wahnsinnsenergie für Erwachensformen"
-  },
-  State_2854_Name = {Text = "egoistisch"},
-  State_2854_WeaponDesc = {
-    Text = "Nach dem Tod keine Wahnsinnsenergie für Erwachensformen"
-  },
   State_2855_Desc = {
     Text = "Schadensbonus für Schlagkarten um [StateArg1] %, für [Layer] Runden."
   },
@@ -8745,7 +9441,7 @@ Unsere Seite
   State_2860_WeaponDesc = {
     Text = "Beim Ziehen sinkt deine maximale Gesundheit um 10%. Nach der Benutzung erhöht sich der kritische Schaden aller Erwecker in dieser Runde um 100%. Nicht verkäuflich"
   },
-  State_2861_Name = {
+  State_2861_Desc = {
     Text = "(Verbleibend: [Layer])"
   },
   State_2862_Desc = {
@@ -8773,28 +9469,28 @@ Unsere Seite
     Text = "Nach Beginn der nächsten Runde, erhalte Schild in Höhe des verlorenen Lebens der letzten Runde"
   },
   State_2866_Desc = {
-    Text = "Team Unique: Maximale Handgröße +2, am Ende der Runde erhältst du Keyflare in Höhe von <WeaponEffect_Num:[StateArg1] %> der Keyflare-Regeneration des Ausrüsters. Nach jeder Freisetzung der Posse erhalten alle Erwecker <WeaponEffect_Num:[StateArg2]> Punkte Aliemus, und wenn das aktuelle Reich „Fleisch \" ist, erhöht sich die Embryofusion um <WeaponEffect_Num:+[Blood:StateArg3] %>."
+    Text = "Team Unique: Maximale Handgröße +2. Am Zugende Keyflare in Höhe von <WeaponEffect_Num:[StateArg1]%> der Keyflare-Regeneration des Ausrüsters erhalten. Nach dem Entfesseln jeder Posse erhalten alle Erwecker <WeaponEffect_Num:[StateArg2]> Aliemus. Wenn das aktuelle Reich „Caro“ ist, wird zusätzlich <EmbryoFusionIconKeywords:Embryofusion> <WeaponEffect_Num:+[Blood:StateArg3]> ausgelöst."
   },
   State_2866_WeaponDesc = {
-    Text = "Maximale Handgröße +2. Am Rundenende erhält man <WeaponEffect_Num:[DescArg1]> Keyflare. Nach jeder ausgelösten Posse erhalten alle Erwecker <WeaponEffect_Num:[StateArg2]> Aliemus. Ist das aktuelle Reich „Fleisch \", erhöht sich die Embryofusion zusätzlich um <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Maximale Handgröße +2 und am Ende des Zuges <WeaponEffect_Num:[DescArg1]> Keyflare erhalten. Jedes Mal, wenn eine Posse entfesselt wird, erhalten alle Erwecker <WeaponEffect_Num:[StateArg2]> Aliemus. Wenn das aktuelle Reich „Caro“ ist, wird zusätzlich <EmbryoFusionIconKeywords:Embryofusion> <WeaponEffect_Num:+[Blood:StateArg3]> ausgelöst."
   },
   State_2868_Desc = {
     Text = "Am Ende der Runde erhalten alle Erwachten 2 Wahnsinn für jede ungespielte Karte in deiner Hand"
   },
   State_2871_Desc = {
-    Text = "Unter 50%([StateArg1]) Leben beschwört ein „Erosionsdreieck“ mit gleicher Lebensmenge"
+    Text = "Beschwört 1 Auflösungsdreieck mit gleichen LP, wenn die LP unter 50 % sinken ([StateArg1])"
   },
   State_2871_Name = {
     Text = "Beschwören"
   },
   State_2871_WeaponDesc = {
-    Text = "Unter 50%([StateArg1]) Leben beschwört ein „Erosionsdreieck“ mit gleicher Lebensmenge"
+    Text = "Beschwört 1 Auflösungsdreieck mit gleichen LP, wenn die LP unter 50 % sinken ([StateArg1])"
   },
   State_2874_Desc = {
     Text = "Der Erwachte wird vom Schädeljäger beobachtet, das Spielen seiner Karten zieht 2 zusätzliche Karten"
   },
   State_2875_Desc = {
-    Text = "Nach Ausspielen <EmbryoFusionIconKeywords:Embryofusion> +[StateArg1]."
+    Text = "Nach Ausspielen Embryofusion +[StateArg1]."
   },
   State_2875_Name = {
     Text = "<Rune_12_High:Hochblutrausch>"
@@ -8810,13 +9506,6 @@ Unsere Seite
   },
   State_2877_Name = {
     Text = "Privileg der Gastgeberin"
-  },
-  State_2878_Desc = {
-    Text = "Schadensanzahl +1, aber Schaden um 25% reduziert"
-  },
-  State_2878_Name = {Text = "Raserei"},
-  State_2878_WeaponDesc = {
-    Text = "Schadensanzahl +1, aber Schaden um 25% reduziert"
   },
   State_2879_Name = {
     Text = "süße Schnecke"
@@ -8839,7 +9528,7 @@ Unsere Seite
   State_2883_WeaponDesc = {
     Text = "Nachdem der Ausrüster Aktiven Schaden verursacht, besteht eine Chance von <WeaponEffect_Num:[StateArg1]%>, 1 seiner Befehlskarten zu ziehen und deren Arithmetica-Kosten um 1 zu reduzieren. Dieser Effekt wird nur einmal pro Runde ausgelöst."
   },
-  State_2884_Name = {
+  State_2884_Desc = {
     Text = "Der verursachte Schaden ist <PunctureDamagewords:Durchdringungsschaden>. Reduziere den Arithmetica-Verbrauch der höchsten Karte in deiner Hand um 1"
   },
   State_2885_Name = {
@@ -8860,17 +9549,8 @@ Unsere Seite
   State_2888_WeaponDesc = {
     Text = "Verbrauche Embryo-Karten aus der Hand und aktiviere einen mächtigen Verschlingungseffekt"
   },
-  State_2889_Name = {
+  State_2889_Desc = {
     Text = "Wähle 1 Erwachten, erhalte <Energy:[DescArg1]> Wahnsinn"
-  },
-  State_2890_Desc = {
-    Text = "Zu Beginn des Kampfes erleidet das Team 1 Schicht Verwundbarkeit"
-  },
-  State_2890_Name = {
-    Text = "Rüstungsdurchdringung"
-  },
-  State_2890_WeaponDesc = {
-    Text = "Zu Beginn des Kampfes erleidet das Team 1 Schicht Verwundbarkeit"
   },
   State_2891_Name = {
     Text = "Wut-Auftakt-Antworten-Steigerung"
@@ -8933,16 +9613,10 @@ Unsere Seite
     Text = "Nach jedem tatsächlichen Schaden, erhalte 10 Schild"
   },
   State_2905_Desc = {
-    Text = "Team Unique: Der Schutzschild, der durch die “Verherrlichung“ des Ausrüsters verursacht wird, erhöht sich um <WeaponEffect_Num:[StateArg2]%. Nach der Freisetzung der “Verherrlichung“ erhält der Ausrüster vorübergehend <PowerIconKeywords:Stärke> in Höhe von <WeaponEffect_Num:[StateArg1]%> Stapelungen seiner VERT. Wenn unser Team im Zustand <FragileIconKeywords:Zerbrechlich> ist, wird der Effekt verdoppelt."
+    Text = "Team Unique: Der Schutzschild, der durch die “Verherrlichung“ des Ausrüsters verursacht wird, erhöht sich um <WeaponEffect_Num:[StateArg2]%>. Nach der Freisetzung der “Verherrlichung“ erhält der Ausrüster vorübergehend <PowerIconKeywords:Stärke> in Höhe von <WeaponEffect_Num:[StateArg1]%> Stapelungen seiner VERT. Wenn unser Team im Zustand <FragileIconKeywords:Zerbrechlich> ist, wird der Effekt verdoppelt."
   },
   State_2905_WeaponDesc = {
-    Text = "Der Schutzschild, der durch die “Verherrlichung“ des Ausrüsters verursacht wird, erhöht sich um <WeaponEffect_Num:[StateArg2]%. Nach der Freisetzung von “Verherrlichung“ erhält der Ausrüster [Power:DescArg1] Punkte vorübergehende <PowerIconKeywords:Stärke>. Wenn unser Team im Zustand <FragileIconKeywords:Zerbrechlich> ist, wird der Effekt verdoppelt."
-  },
-  State_2906_Desc = {
-    Text = "Nach Verursachen von tatsächlichem Schaden wird die temporäre Kraft des Teams um [Layer] gesenkt"
-  },
-  State_2906_Name = {
-    Text = "Lähmungsstoß"
+    Text = "Der Schutzschild, der durch die “Verherrlichung“ des Ausrüsters verursacht wird, erhöht sich um <WeaponEffect_Num:[StateArg2]%>. Nach der Freisetzung von “Verherrlichung“ erhält der Ausrüster [Power:DescArg1] Punkte vorübergehende <PowerIconKeywords:Stärke>. Wenn unser Team im Zustand <FragileIconKeywords:Zerbrechlich> ist, wird der Effekt verdoppelt."
   },
   State_2909_Desc = {
     Text = "Besitze [Layer] Punkte Wahnsinn. Wenn der Wahnsinn größer oder gleich 5 ist, wird die Absicht zu „Schmaus auf die Verdorbenen“, nach einer Verringerung des Wahnsinns wird sie wiederhergestellt"
@@ -8954,10 +9628,10 @@ Unsere Seite
     Text = "Besitze [Layer] Punkte Wahnsinn. Wenn der Wahnsinn größer oder gleich 5 ist, wird die Absicht zu „Schmaus auf die Verdorbenen“, nach einer Verringerung des Wahnsinns wird sie wiederhergestellt"
   },
   State_2910_Desc = {
-    Text = "Team Unique: Zu Beginn der Erkundung wird eine „Einblick“-Karte und eine „Schlag“-Karte des Ausrüsters ins Deck gemischt. Der Grundschaden des „Schlags“ des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%, nach dem Ausspielen besteht eine <WeaponEffect_Num:[StateArg2]% Chance, eine Karte zu ziehen. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden. Wenn das aktuelle Reich „Ultra“ ist und in einer Ultra-Runde, wird eine „Einblick“-Karte auf die Hand des Ausrüsters gelegt, dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
+    Text = "Team Unique: Zu Beginn der Erkundung wird eine „Einblick“-Karte und eine „Schlag“-Karte des Ausrüsters ins Deck gemischt. Der Grundschaden des „Schlags“ des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>, nach dem Ausspielen besteht eine <WeaponEffect_Num:[StateArg2]%> Chance, eine Karte zu ziehen. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden. Wenn das aktuelle Reich „Ultra“ ist und in einer Ultra-Runde, wird eine „Einblick“-Karte auf die Hand des Ausrüsters gelegt, dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
   },
   State_2910_WeaponDesc = {
-    Text = "Zu Beginn der Erkundung wird eine „Einblick“-Karte und eine „Schlag“-Karte des Ausrüsters ins Deck eingefügt. Der Grundschaden des „Schlags“ des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%, und nach dem Ausspielen besteht eine Wahrscheinlichkeit von <WeaponEffect_Num:[StateArg2]%, 1 Karte zu ziehen. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden. Wenn das aktuelle Reich „Ultra“ ist und in einer Ultra-Runde, wird 1 „Einblick“ in die Hand des Ausrüsters gelegt, dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
+    Text = "Zu Beginn der Erkundung wird eine „Einblick“-Karte und eine „Schlag“-Karte des Ausrüsters ins Deck eingefügt. Der Grundschaden des „Schlags“ des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>, und nach dem Ausspielen besteht eine Wahrscheinlichkeit von <WeaponEffect_Num:[StateArg2]%>, 1 Karte zu ziehen. Dieser Effekt kann pro Runde maximal einmal ausgelöst werden. Wenn das aktuelle Reich „Ultra“ ist und in einer Ultra-Runde, wird 1 „Einblick“ in die Hand des Ausrüsters gelegt, dieser Effekt kann pro Runde maximal einmal ausgelöst werden."
   },
   State_2911_Desc = {
     Text = "Status@Reine Fantasiewelt Modifikation Zählung"
@@ -8986,13 +9660,6 @@ Unsere Seite
   State_2913_WeaponDesc = {
     Text = "Zu Beginn des Kampfes 3 Runden lang selbst verletzlich"
   },
-  State_2914_Desc = {
-    Text = "Unter 50% Leben ändert sich die Absicht, ein „Erosionsdreieck“ mit gleicher Lebensmenge zu beschwören"
-  },
-  State_2914_Name = {Text = "Spaltung"},
-  State_2914_WeaponDesc = {
-    Text = "Unter 50% Leben ändert sich die Absicht, ein „Erosionsdreieck“ mit gleicher Lebensmenge zu beschwören"
-  },
   State_2915_Desc = {
     Text = "Erhöht die Schadensanzahl von „Kette des Grolls“ um +[Layer] Mal"
   },
@@ -9005,15 +9672,6 @@ Unsere Seite
   },
   State_2917_Name = {
     Text = "Status@TraumSilberschlüssel:Berechnung"
-  },
-  State_2918_Desc = {
-    Text = "Schaden um 99 % reduziert. Nach aktivem Schaden wird 1 Schicht entfernt, zu Beginn der Runde auf 3 Schichten wiederhergestellt"
-  },
-  State_2918_Name = {
-    Text = "“ Unsterbliche Überreste “"
-  },
-  State_2918_WeaponDesc = {
-    Text = "Schaden um 99 % reduziert. Nach aktivem Schaden wird 1 Schicht entfernt, zu Beginn der Runde auf 3 Schichten wiederhergestellt"
   },
   State_2919_Desc = {
     Text = "Status@Smaragdfeuer Smaragd Spiegelung Vorzeit"
@@ -9049,10 +9707,10 @@ Unsere Seite
     Text = "Status@Fluch Delirium Veränderung"
   },
   State_2929_Desc = {
-    Text = "Team Unique: Jedes Mal, wenn der Ausrüster 1 Mal Schaden verursacht, besteht eine Chance von <WeaponEffect_Num:[StateArg3] %>, dass der Ausrüster 2% temporären Krit. Schaden erhält. Nach der Verherrlichung des Ausrüsters wird 3 Mal aktiver Schaden in Höhe von <WeaponEffect_Num:[StateArg1] %> des ATK des Ausrüsters an zufällige Feinde verursacht. Ist das aktuelle Reich „Fleisch \", erhöht sich die Embryofusion um <WeaponEffect_Num:[Blood:StateArg2]> für jeden vom Ausrüster verschlungenen Embryo."
+    Text = "Team Unique: Bei jedem Schadenstref­fer des Ausrüsters besteht eine Chance von <WeaponEffect_Num:[StateArg3]%>, dass der Ausrüster 2% temporären Krit. Schaden erhält. Nachdem der Ausrüster Verherrlichung einsetzt, verursacht er 3-mal Aktiven Schaden an einem zufälligen Feind in Höhe von <WeaponEffect_Num:[StateArg1]%> des ANG des Ausrüsters. Wenn das aktuelle Reich „Caro“ ist, für jeden verschlungenen Embryo, <EmbryoFusionIconKeywords:Embryofusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2929_WeaponDesc = {
-    Text = "Jedes Mal, wenn der Ausrüster 1 Mal Schaden verursacht, besteht eine Chance von <WeaponEffect_Num:[StateArg3] %>, dass der Ausrüster 2% temporären Krit. Schaden erhält. Nach der Verherrlichung des Ausrüsters wird 3 Mal [DescArg1] aktiver Schaden an zufällige Feinde verursacht. Ist das aktuelle Reich „Fleisch \", erhöht sich die Embryofusion um <WeaponEffect_Num:+[Blood:StateArg2]> für jeden vom Ausrüster verschlungenen Embryo."
+    Text = "Bei jedem Schadenstref­fer des Ausrüsters besteht eine Chance von <WeaponEffect_Num:[StateArg3]%>, dass der Ausrüster 2% temporären Krit. Schaden erhält. Nachdem der Ausrüster Verherrlichung einsetzt, verursacht er [DescArg1] Aktiven Schaden 3-mal an einem zufälligen Feind. Wenn das aktuelle Reich „Caro“ ist, für jeden verschlungenen Embryo, <EmbryoFusionIconKeywords:Embryofusion> +<WeaponEffect_Num:[Blood:StateArg2]>."
   },
   State_2930_Name = {
     Text = "Status@George@Kraft bei Tod"
@@ -9105,15 +9763,6 @@ Unsere Seite
   State_2942_Name = {
     Text = "Kampfrettung"
   },
-  State_2946_Desc = {
-    Text = "Wahnsinnige Kombos bieten extrem hohe Schilde"
-  },
-  State_2946_Name = {
-    Text = "“Unbewegliche Festung“"
-  },
-  State_2946_WeaponDesc = {
-    Text = "Wahnsinnige Kombos bieten extrem hohe Schilde"
-  },
   State_2947_Name = {Text = "Lösung2"},
   State_2948_Desc = {
     Text = "Ändere die Arithmetica Kosten der Karte vor dem Spielen"
@@ -9160,13 +9809,6 @@ Unsere Seite
   State_2956_WeaponDesc = {
     Text = "Jeder erlittene Schaden gewährt allen Erwachten [StateArg1] Wahnsinn"
   },
-  State_2957_Desc = {
-    Text = "Nach dem Tod, beschwöre vor Ort ein [Schmelzendes Dreieck] mit 1/3 der eigenen HP"
-  },
-  State_2957_Name = {Text = "Auflösung"},
-  State_2957_WeaponDesc = {
-    Text = "Nach dem Tod, beschwöre vor Ort ein [Schmelzendes Dreieck] mit 1/3 der eigenen HP"
-  },
   State_2960_Desc = {
     Text = "In geraden Runden, wenn deine Arithmetica 0 ist, erhältst du 2 Arithmetica"
   },
@@ -9177,7 +9819,7 @@ Unsere Seite
     Text = "In geraden Runden, wenn deine Arithmetica 0 ist, erhältst du 2 Arithmetica"
   },
   State_2961_Desc = {
-    Text = "Team Unique: Der vom Ausrüster verursachte <IntoxicationIconKeywords:Gift> erhöht sich um <WeaponEffect_Num:[StateArg1]%. Vor der Freisetzung von Verherrlichung wird allen Feinden Gift in Höhe von <WeaponEffect_Num:[StateArg2]%> des ANG des Ausrüsters zugefügt. Nach der Verwendung des Schlüsselbefehls erhält der Ausrüster <WeaponEffect_Num:[StateArg3]> Punkte Aliemus."
+    Text = "Team Unique: Der vom Ausrüster verursachte <IntoxicationIconKeywords:Gift> erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Vor der Freisetzung von Verherrlichung wird allen Feinden Gift in Höhe von <WeaponEffect_Num:[StateArg2]%> des ANG des Ausrüsters zugefügt. Nach der Verwendung des Schlüsselbefehls erhält der Ausrüster <WeaponEffect_Num:[StateArg3]> Punkte Aliemus."
   },
   State_2961_WeaponDesc = {
     Text = "Der vom Ausrüster verursachte <IntoxicationIconKeywords:Gift> erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Vor der Freisetzung von Verherrlichung wird allen Feinden <WeaponEffect_Num:[Poison:DescArg1]> Schichten Gift zugefügt. Nach der Verwendung des Schlüsselbefehls erhält der Ausrüster <WeaponEffect_Num:[StateArg3]> Punkte Aliemus."
@@ -9256,13 +9898,13 @@ Unsere Seite
     Text = "Jeder erlittene Punkt Schaden reduziert eine Schicht. Bei 0 Schichten in den VERTsmodus wechseln"
   },
   State_2979_Desc = {
-    Text = "Team Unique: Die Vergiftung und der Schild, die vom Ausrüster verursacht werden, erhöhen sich um <WeaponEffect_Num:[StateArg3]%. Die kritische Rate und der kritische Schaden des “Schlags“ des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%, und man erhält einen Schild in Höhe von <WeaponEffect_Num:[StateArg2]%> der maximalen Lebenspunkte. Der Schild-Effekt kann pro Runde höchstens 1 Mal in Kraft treten."
+    Text = "Team Unique: Die Vergiftung und der Schild, die vom Ausrüster verursacht werden, erhöhen sich um <WeaponEffect_Num:[StateArg3]%>. Die kritische Rate und der kritische Schaden des “Schlags“ des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%>, und man erhält einen Schild in Höhe von <WeaponEffect_Num:[StateArg2]%> der maximalen Lebenspunkte. Der Schild-Effekt kann pro Runde höchstens 1 Mal in Kraft treten."
   },
   State_2979_Name = {
     Text = "Gnade durch Schmerz"
   },
   State_2979_WeaponDesc = {
-    Text = "Der Ausrüster verursacht eine Erhöhung von Gift und Schild um <WeaponEffect_Num:[StateArg3]%. Die kritische Trefferquote und der kritische Schaden des Ausrüsters bei “Schlag“ erhöhen sich um <WeaponEffect_Num:[StateArg1]%> und erhält einen Schild in Höhe von [StateArg2]% der maximalen Lebenspunkte ([DescArg1]), wobei der Schild-Effekt pro Runde maximal 1 Mal aktiv ist."
+    Text = "Der Ausrüster verursacht eine Erhöhung von Gift und Schild um <WeaponEffect_Num:[StateArg3]%>. Die kritische Trefferquote und der kritische Schaden des Ausrüsters bei “Schlag“ erhöhen sich um <WeaponEffect_Num:[StateArg1]%> und erhält einen Schild in Höhe von [StateArg2]% der maximalen Lebenspunkte ([DescArg1]), wobei der Schild-Effekt pro Runde maximal 1 Mal aktiv ist."
   },
   State_2983_Desc = {
     Text = "Wenn die Karte in der Abwurfphase noch auf der Hand ist, wird sie verbraucht und erscheint in diesem Kampf nicht mehr"
@@ -9372,10 +10014,10 @@ Unsere Seite
     Text = "Nach Beginn der nächsten Runde, erhalte Schild in Höhe des verlorenen Lebens der letzten Runde"
   },
   State_3011_Desc = {
-    Text = "Team Unique: Die kritische Trefferquote und der kritische Schaden von Aelius' “Verherrlichung“ erhöhen sich um <WeaponEffect_Num:[StateArg2]%. Nach der Freisetzung von “Verherrlichung“ erhält der Ausrüster eine <PowerIconKeywords:Stärke> von <WeaponEffect_Num:[StateArg1]%> seiner KON. Wenn diese Verherrlichung den Effekt <CardKeyWord:Verschlingen> aktiviert, erhält er zusätzlich 1 Punkt <PowerIconKeywords:Stärke>."
+    Text = "Team Unique: Die kritische Trefferquote und der kritische Schaden von Aelius' “Verherrlichung“ erhöhen sich um <WeaponEffect_Num:[StateArg2]%>. Nach der Freisetzung von “Verherrlichung“ erhält der Ausrüster eine <PowerIconKeywords:Stärke> von <WeaponEffect_Num:[StateArg1]%> seiner KON. Wenn diese Verherrlichung den Effekt <CardKeyWord:Verschlingen> aktiviert, erhält er zusätzlich 1 Punkt <PowerIconKeywords:Stärke>."
   },
   State_3011_WeaponDesc = {
-    Text = "Die kritische Trefferquote und der kritische Schaden von Aelius' “Verherrlichung“ erhöhen sich um <WeaponEffect_Num:[StateArg2]%. Nach der Freisetzung von “Verherrlichung“ erhält der Ausrüster <WeaponEffect_Num:[Power:DescArg1]> Punkte Stärke. Wenn diese Verherrlichung den Effekt <CardKeyWord:Verschlingen> aktiviert, erhält er zusätzlich 1 Punkt <PowerIconKeywords:Stärke>."
+    Text = "Die kritische Trefferquote und der kritische Schaden von Aelius' “Verherrlichung“ erhöhen sich um <WeaponEffect_Num:[StateArg2]%>. Nach der Freisetzung von “Verherrlichung“ erhält der Ausrüster <WeaponEffect_Num:[Power:DescArg1]> Punkte Stärke. Wenn diese Verherrlichung den Effekt <CardKeyWord:Verschlingen> aktiviert, erhält er zusätzlich 1 Punkt <PowerIconKeywords:Stärke>."
   },
   State_3012_Desc = {
     Text = "Unbrauchbarer Leerlaufzustand"
@@ -9403,15 +10045,6 @@ Unsere Seite
   State_3015_WeaponDesc = {
     Text = "Status@Wachsrüstung Team"
   },
-  State_3016_Desc = {
-    Text = "Beschworene Monster haben doppelte Lebenspunkte"
-  },
-  State_3016_Name = {
-    Text = "“Überfluss der Reue“"
-  },
-  State_3016_WeaponDesc = {
-    Text = "Beschworene Monster haben doppelte Lebenspunkte"
-  },
   State_3017_Name = {
     Text = "Status@Fluch Delirium"
   },
@@ -9429,13 +10062,6 @@ Unsere Seite
   },
   State_3019_WeaponDesc = {
     Text = "Für 10 schwarze Siegel kehre 1% Leben zurück"
-  },
-  State_3020_Desc = {
-    Text = "Wenn du in der letzten Runde Schaden erlitten hast, erhältst du zu Beginn der Runde 1 Runde Immunität"
-  },
-  State_3020_Name = {Text = "Anpassung"},
-  State_3020_WeaponDesc = {
-    Text = "Wenn du in der letzten Runde Schaden erlitten hast, erhältst du zu Beginn der Runde 1 Runde Immunität"
   },
   State_3021_Desc = {
     Text = "Zu Rundenbeginn erhalten Sie 1 Arithmetica"
@@ -9515,27 +10141,11 @@ Unsere Seite
   State_30369_Name = {
     Text = "Maximale Handgröße"
   },
-  State_3036_Desc = {
-    Text = "Schwäche- und Verwundbarkeitseffekte von 33 % auf 50 % erhöht"
-  },
-  State_3036_Name = {
-    Text = "“Nachhall der Stille“"
-  },
-  State_3036_WeaponDesc = {
-    Text = "Schwäche- und Verwundbarkeitseffekte von 33 % auf 50 % erhöht"
-  },
   State_3038_Desc = {
     Text = "Einzigartig für das Team: Nach dem Schlüsselbefehl erhält der Träger <WeaponEffect_Num:[StateArg1]> Wahnsinn"
   },
   State_3038_WeaponDesc = {
     Text = "Nach Schlüsselbefehl erhält der Träger <WeaponEffect_Num:[StateArg1]> Wahnsinn"
-  },
-  State_3040_Desc = {
-    Text = "Zu Beginn jeder Runde [Layer] Schichten „Fessel“ auf das eigene Team anwenden"
-  },
-  State_3040_Name = {Text = "Fesselung"},
-  State_3040_WeaponDesc = {
-    Text = "Zu Beginn jeder Runde [Layer] Schichten „Fessel“ auf das eigene Team anwenden"
   },
   State_3041_Desc = {
     Text = "Dauerhaft im Deck behalten"
@@ -9545,15 +10155,6 @@ Unsere Seite
   },
   State_3042_Desc = {
     Text = "Jedes Mal, wenn man Schaden verursacht, erhält man in dieser Runde [Arg1] Stärke, bis zu 3 Mal stapelbar. Bei voller Stapelung wird der Effekt verdoppelt"
-  },
-  State_3043_Desc = {
-    Text = "In geraden Runden 50% weniger Schaden, 33% mehr Schaden"
-  },
-  State_3043_Name = {
-    Text = "veränderlich"
-  },
-  State_3043_WeaponDesc = {
-    Text = "In geraden Runden 50% weniger Schaden, 33% mehr Schaden"
   },
   State_3045_Desc = {
     Text = "Nachdem Aelius freigesetzt wurde, erhält der entsprechende Erwecker 20 Aelius"
@@ -9586,31 +10187,8 @@ Unsere Seite
   State_3049_WeaponDesc = {
     Text = "Erhöht die Schadensanzahl von Georges nächstem ANG um 1"
   },
-  State_3050_Desc = {
-    Text = "Zu Beginn des Kampfes wird 1 \"Anfälle\"-Karte in den Deckablage gewaschen"
-  },
-  State_3050_Name = {Text = "Schrecken"},
-  State_3050_WeaponDesc = {
-    Text = "Zu Beginn des Kampfes wird 1 \"Anfälle\"-Karte in den Deckablage gewaschen"
-  },
-  State_3051_Desc = {
-    Text = "Beim Verursachen von unblockiertem Schaden, mische eine Schreikarte in den Ziehstapel"
-  },
-  State_3051_Name = {
-    Text = "Wachsheiße Lust"
-  },
-  State_3051_WeaponDesc = {
-    Text = "Beim Verursachen von echtem Schaden, mische eine Schreikarte in den Ziehstapel"
-  },
   State_3054_Name = {
     Text = "Status@Fluch Schock"
-  },
-  State_3055_Desc = {
-    Text = "Zu Beginn des Kampfes erleidet das Team 1 Schicht Verwundbarkeit"
-  },
-  State_3055_Name = {Text = "Durchgang"},
-  State_3055_WeaponDesc = {
-    Text = "Zu Beginn des Kampfes erleidet das Team 1 Schicht Verwundbarkeit"
   },
   State_3056_Desc = {
     Text = "Am Ende der Runde, entferne 1 Schicht Schwäche und Verwundbarkeit"
@@ -9630,17 +10208,6 @@ Unsere Seite
   },
   State_3060_WeaponDesc = {
     Text = "Nach Beginn der nächsten Runde, ziehe [Layer] Karten"
-  },
-  State_3063_Desc = {
-    Text = "Jedes Mal, wenn man tatsächlichen Schaden verursacht, fügt man [Layer] Gift hinzu"
-  },
-  State_3063_Name = {Text = "Toxin"},
-  State_3064_Desc = {
-    Text = "Vor dem Ausspielen der Karte erleide Schaden in Höhe der Schichten. Am Ende des Zuges entfernen"
-  },
-  State_3064_Name = {Text = "Fesselung"},
-  State_3064_WeaponDesc = {
-    Text = "Vor dem Ausspielen der Karte erleide Schaden in Höhe der Schichten. Am Ende des Zuges entfernen"
   },
   State_3065_Name = {
     Text = "Status@Schöpfung Vergangene Opfergabe 2"
@@ -9664,7 +10231,7 @@ Unsere Seite
     Text = "Einzigartig im Team: Der „Schlag“ des Ausrüsters verringert die temporäre <PowerIconKeywords:Kraft> des Zielgegners um <WeaponEffect_Num:[StateArg1]%> seines ANGs. Dieser Effekt kann dreimal pro Runde ausgelöst werden"
   },
   State_3070_WeaponDesc = {
-    Text = "Die „Schläge“ des Ausrüstenden senken vorübergehend die <WeaponEffect_Num:[Power:DescArg1]> Punkte <PowerIconKeywords:Kraft> des Zielgegners. Dieser Effekt kann pro Runde bis zu 3 Mal ausgelöst werden"
+    Text = "Die „Schläge“ des Ausrüstenden senken vorübergehend die <WeaponEffect_Num:[Power:DescArg1]> Punkte <ExhaustionIconKeywords:Kraft> des Zielgegners. Dieser Effekt kann pro Runde bis zu 3 Mal ausgelöst werden"
   },
   State_3071_Desc = {
     Text = "Einzigartig im Team: Nach dem Ausspielen der „VERT“ des Ausrüsters, erhalte temporäre <PowerIconKeywords: Kraft> entsprechend <WeaponEffect_Num:[StateArg1]%> der ANGskraft des Ausrüsters"
@@ -9725,7 +10292,7 @@ Unsere Seite
     Text = "<Rune_13_High:Fortgeschrittene Teleportation>"
   },
   State_3084_WeaponDesc = {
-    Text = "Nach dem Ausspielen wird sie verbraucht, aber [StateArg1] temporäre ursprüngliche Kopien werden in den Dimensionsraum gelegt"
+    Text = "Beim Spielen [StateArg1] <plural value=\"[StateArg1]\" singular=\"Kopie\" plural=\"Kopien\"> davon zu vorübergehenden Hyperraum-Plätzen hinzufügen."
   },
   State_3087_Desc = {
     Text = "Schadensbonus für ANGskarten um [Layer] %"
@@ -9745,7 +10312,7 @@ Unsere Seite
   State_3088_WeaponDesc = {
     Text = "Aktiver Schaden erhöht sich um [Layer]. Bei jedem Schaden vergrößert sich die Erosionswunde, zu Beginn der Runde wiederhergestellt"
   },
-  State_3092_Name = {
+  State_3092_Desc = {
     Text = "Wenn es ein Bosskampf ist, erhalten alle Erwecker 30 Aelius und befreien sich von dem versiegelten Zustand"
   },
   State_3093_Name = {
@@ -9806,18 +10373,6 @@ Unsere Seite
   State_3108_WeaponDesc = {
     Text = "Nach Beginn einer geraden Runde erhältst du 1 Arithmetica"
   },
-  State_3109_Name = {
-    Text = "Zustand @ Kapitel 4 Resonanz @ Arithmetica -1"
-  },
-  State_3109_WeaponDesc = {
-    Text = "“Naive Rückgabe” Verbrauch der Rechenleistung reduziert um 1"
-  },
-  State_3110_Name = {
-    Text = "Zustand @ Kapitel 4 Resonanz @ Arithmetica -1"
-  },
-  State_3110_WeaponDesc = {
-    Text = "“Naive Rückgabe” Verbrauch der Rechenleistung reduziert um 1"
-  },
   State_3111_Desc = {
     Text = "Nach Beginn der nächsten Runde, verwandle verbleibendes Schild in das Doppelte an Leben"
   },
@@ -9825,7 +10380,7 @@ Unsere Seite
     Text = "Ewige Blume"
   },
   State_3112_Desc = {
-    Text = "Team Unique: Der durch den Ausrüster verursachte Gift erhöht sich um <WeaponEffect_Num:[StateArg3]%. Nach der Freisetzung von Verherrlichung regeneriert der Ausrüster Lebenspunkte in Höhe von <WeaponEffect_Num:[StateArg1]%> seines KON. Für jeden verbleibenden Punkt Arithmetica regeneriert der Ausrüster zusätzlich <WeaponEffect_Num:[StateArg2]%> seines KON an Lebenspunkten."
+    Text = "Team Unique: Der durch den Ausrüster verursachte Gift erhöht sich um <WeaponEffect_Num:[StateArg3]%>. Nach der Freisetzung von Verherrlichung regeneriert der Ausrüster Lebenspunkte in Höhe von <WeaponEffect_Num:[StateArg1]%> seines KON. Für jeden verbleibenden Punkt Arithmetica regeneriert der Ausrüster zusätzlich <WeaponEffect_Num:[StateArg2]%> seines KON an Lebenspunkten."
   },
   State_3112_Name = {
     Text = "Stilles Festmahl"
@@ -9834,13 +10389,13 @@ Unsere Seite
     Text = "Die Giftwirkung des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg3]%>. Nachdem der Ausrüster die Verherrlichung freigibt, regeneriert er <WeaponEffect_Num:[Heal:DescArg1]> LP und für jeden verbleibenden Punkt Arithmetica erhält er zusätzlich <WeaponEffect_Num:[Heal:DescArg2]> LP."
   },
   State_3113_Desc = {
-    Text = "Status@PrologWahnsinn0_1_4"
+    Text = "Status@PrologWahnsinn0_1_4__「仅开发用」"
   },
   State_3113_Name = {
-    Text = "Status@PrologWahnsinn0_1_4"
+    Text = "Status@PrologWahnsinn0_1_4__「仅开发用」"
   },
   State_3113_WeaponDesc = {
-    Text = "Status@PrologWahnsinn0_1_4"
+    Text = "Status@PrologWahnsinn0_1_4__「仅开发用」"
   },
   State_3114_Desc = {
     Text = "Status@PrologWahnsinn0_1_2"
@@ -9870,7 +10425,7 @@ Unsere Seite
     Text = "Der Grundschaden von “Schlag“ und “Verherrlichung“ des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Nachdem der Ausrüstende “Schlag“ gespielt hat, erhält der Ausrüstende 5% temporäre kritische Trefferquote, maximal 3 Mal pro Runde. Nach 3 Mal erhält er 15% temporären kritischen Schaden."
   },
   State_3118_Desc = {
-    Text = "Zu Beginn der Runde [Layer]% der verlorenen HP wiederherstellen."
+    Text = "Zu Beginn der Runde regenerierst du [Layer]% der verlorenen LP."
   },
   State_3118_Name = {
     Text = "Schutz der Leitsegel"
@@ -9879,13 +10434,13 @@ Unsere Seite
     Text = "[VERT] erhält [Arg1] Schichten Theke"
   },
   State_3121_Desc = {
-    Text = "Wenn die Absicht des Feindes nicht ANG ist, fügt nach aktivem oder Tentakelschaden ein Blutung hinzu, die der Hälfte des Schadensträgers entspricht"
+    Text = "Wenn die Absicht des Gegners kein Angriff ist, fügt das Zufügen von Aktivem Schaden oder Tentakelschaden Bluten in Höhe der Hälfte des zugefügten Schadens zu."
   },
   State_3123_Desc = {
-    Text = "Team Unique: Der Träger's <RetaliateIconKeywords:counter> wird um <WeaponEffect_Num:[StateArg3]%> erhöht. Für jeden erhaltenen Angriff erhält man temporäre <PowerIconKeywords:STR> in Höhe von <WeaponEffect_Num:[StateArg1]%> des ATK des Trägers. Nachdem der Träger Exalt verwendet, erhält man <RetaliateIconKeywords:counter> in Höhe von <WeaponEffect_Num:[StateArg2]%> des ATK des Trägers."
+    Text = "Team Unique: Der <RetaliateIconKeywords:Konter> des Ausrüsters erhöht sich um +<WeaponEffect_Num:[StateArg3]%>. Bei jedem erhaltenen Angriff erhält man temporär <PowerIconKeywords:Stärke> in Höhe von <WeaponEffect_Num:[StateArg1]%> des ANG des Ausrüsters. Nach der Verwendung von Verherrlichung erhält der Ausrüster einen <RetaliateIconKeywords:Konter> in Höhe von <WeaponEffect_Num:[StateArg2]%> seines ANG."
   },
   State_3123_WeaponDesc = {
-    Text = "Der Ausrüster erhöht den Gegenangriff um <WeaponEffect_Num:[StateArg3]%. Bei jedem ANG erhält er <WeaponEffect_Num:[Power:DescArg1]> Punkte vorübergehende <PowerIconKeywords:Stärke>. Nach der Nutzung der Verherrlichung erhält der Ausrüster <WeaponEffect_Num:[Counterattack:DescArg2]> Punkte Gegenangriff."
+    Text = "Der Ausrüster erhöht den Gegenangriff um <WeaponEffect_Num:[StateArg3]%>. Bei jedem ANG erhält er <WeaponEffect_Num:[Power:DescArg1]> Punkte vorübergehende <PowerIconKeywords:Stärke>. Nach der Nutzung der Verherrlichung erhält der Ausrüster <WeaponEffect_Num:[Counterattack:DescArg2]> Punkte Gegenangriff."
   },
   State_3124_Desc = {
     Text = "Die schwarzen Siegel, die der glückliche Detektiv erhält, verdoppeln sich"
@@ -9940,12 +10495,8 @@ Unsere Seite
   State_3140_Desc = {
     Text = "Zu Beginn des Kampfes wird „Halluzination“ in den Hyperraum gelegt, bis dein Hyperraum 4 Karten erreicht"
   },
-  State_3143_Desc = {
-    Text = "Beim Verursachen von tatsächlichem Schaden verliert das Team [Layer] temporäre Kraft"
-  },
-  State_3143_Name = {Text = "Lähmung"},
-  State_3144_Name = {
-    Text = "Die Anzahl der \"Gift\" und \"Bluten\" Schichten in unserer Gruppe wurde halbiert"
+  State_3144_Desc = {
+    Text = "Gift- & Bluten-Stapelungen auf deinem Team –50 %"
   },
   State_3145_Desc = {
     Text = "In [Layer] Runden keine Karten spielbar"
@@ -9969,12 +10520,6 @@ Unsere Seite
   State_3149_WeaponDesc = {
     Text = "Erhöhter Gesamtschaden um 50 %"
   },
-  State_3150_Desc = {
-    Text = "Nach dem Erhalt von 3 Angriffen in einer Runde, erhalte 1 Stapel Temporärer Wahnsinn."
-  },
-  State_3150_Name = {
-    Text = "süße Pein"
-  },
   State_3151_Desc = {
     Text = "Nach dem Aufheben erhält man dauerhaft [Arg1] Kraft"
   },
@@ -9986,14 +10531,6 @@ Unsere Seite
   },
   State_3153_Name = {
     Text = "Status@Fluch Delirium Wiederherstellung"
-  },
-  State_3154_Name = {Text = "Krit. Rate"},
-  State_3155_Desc = {
-    Text = "Pro Runde 10% des verlorenen Lebens wiederherstellen"
-  },
-  State_3155_Name = {Text = "Heilung"},
-  State_3155_WeaponDesc = {
-    Text = "Pro Runde 10% des verlorenen Lebens wiederherstellen"
   },
   State_3156_Desc = {
     Text = "Der erste erlittene Schaden jeder Runde wird verfünffacht"
@@ -10023,7 +10560,7 @@ Unsere Seite
   State_3165_Name = {
     Text = "Durchstreicher Erleuchten 3"
   },
-  State_3166_Name = {
+  State_3166_Desc = {
     Text = "Dieser Kampf wurde ausgelöst"
   },
   State_3168_Desc = {
@@ -10046,12 +10583,6 @@ Unsere Seite
   },
   State_3171_Name = {
     Text = "Status@Stufe2_1Kampf3Blase1"
-  },
-  State_3172_Desc = {
-    Text = "Jedes Mal, wenn man Schaden verursacht, erhält man [StateArg1] temporäre Stärke, bis zu [StateArg2] Mal stapelbar. Bei voller Stapelung wird der Effekt verdoppelt"
-  },
-  State_3172_Name = {
-    Text = "Schöpfung Blutiger Kieselstein"
   },
   State_3174_Desc = {
     Text = "Lebenslimit um 30% reduziert"
@@ -10113,7 +10644,6 @@ Unsere Seite
   State_3180_Name = {
     Text = "Zustand @ Illusionssilberschlüssel: kritisches Heilen"
   },
-  State_3181_Name = {Text = "Krit. Rate"},
   State_3183_Desc = {
     Text = "Innerhalb dieser Runde erhöht sich der kritische Schaden um [Layer] %"
   },
@@ -10200,7 +10730,7 @@ Unsere Seite
     Text = "Versteinert, kann sich nicht bewegen, wird am Ende der Runde entfernt"
   },
   State_3208_Name = {
-    Text = "<PetrifactionColour:Petrifizieren>"
+    Text = "<PetrifactionColour:Versteinern>"
   },
   State_3209_Name = {
     Text = "Schmuckstück Lebensentzug"
@@ -10248,7 +10778,7 @@ Unsere Seite
     Text = "Nach der Freisetzung von Exaltieren ziehe 1 Karte. Wenn die Lebenspunkte unter 25% liegen, ziehe zusätzlich 1 Karte"
   },
   State_3223_Desc = {
-    Text = "Schwächeeffekt um 10 % erhöht. Alle 3 Runden 1 Schicht Schwäche auf alle Feinde"
+    Text = "Erhöht den Symptom: Schwäche-Effekt um 10%. Alle 3 Runden 1 Stapel Symptom: Schwäche auf alle Feinde"
   },
   State_3224_Name = {
     Text = "Arithmetica der Schöpfungsarkana aufzeichnen"
@@ -10302,18 +10832,6 @@ Unsere Seite
   State_3232_WeaponDesc = {
     Text = "Status@MonsterHyperdimensionalerSlotTrigger"
   },
-  State_3234_Desc = {
-    Text = "Zu Beginn des Kampfes erhält man 3 Stärke, aber erleidet 5 mehr Schaden."
-  },
-  State_3234_Name = {
-    Text = "Rücken an Wasser"
-  },
-  State_3235_Desc = {
-    Text = "Zu Beginn des Kampfes erhält man [Layer] Stärke, aber erleidet 5 mehr Schaden"
-  },
-  State_3235_Name = {
-    Text = "Rücken an Wasser"
-  },
   State_3236_Desc = {
     Text = "Nach dem Ausspielen erhalten andere Erwachte [StateArg1] Wahnsinn"
   },
@@ -10341,7 +10859,7 @@ Unsere Seite
   State_3239_WeaponDesc = {
     Text = "Erhöht den ANG um [Layer] Punkte"
   },
-  State_3242_Name = {
+  State_3242_Desc = {
     Text = "2 <DerivativeCardKeywords_4:“Inspiration“> werden in den Ziehstapel gelegt"
   },
   State_3243_Desc = {
@@ -10352,22 +10870,6 @@ Unsere Seite
   },
   State_3243_WeaponDesc = {
     Text = "Kartenrechenleistung erhöht"
-  },
-  State_3244_Desc = {
-    Text = "Beschworene Monster haben doppelte Lebenspunkte"
-  },
-  State_3244_Name = {
-    Text = "“Überfluss der Reue“"
-  },
-  State_3244_WeaponDesc = {
-    Text = "Beschworene Monster haben doppelte Lebenspunkte"
-  },
-  State_3245_Desc = {
-    Text = "Zu Beginn des Kampfes sinkt die kritische Rate unseres Teams um 30%, die kritische Schaden erhöht sich um 30%"
-  },
-  State_3245_Name = {Text = "Inhibieren"},
-  State_3245_WeaponDesc = {
-    Text = "Zu Beginn des Kampfes sinkt die kritische Rate unseres Teams um 30%, die kritische Schaden erhöht sich um 30%"
   },
   State_3246_Desc = {
     Text = "Zu Beginn des Kampfes erhält das Leben gewöhnlicher Feinde eine Erhöhung um 30%, und nach dem Sieg im Kampf erhält man zusätzlich 25 schwarze Siegel"
@@ -10386,13 +10888,6 @@ Unsere Seite
   },
   State_3247_WeaponDesc = {
     Text = "[Wahnsinnsexplosion]Reduziert die Arithmetica-Kosten aller Handkarten um -1"
-  },
-  State_3249_Desc = {
-    Text = "Andere Verbündete erhalten 1 Stapel Wahnsinn, der beim Tod dieser Einheit entfernt wird."
-  },
-  State_3249_Name = {Text = "Unruhe"},
-  State_3249_WeaponDesc = {
-    Text = "Andere Verbündete erhalten 1 Schicht Wahnsinn, nach dem Tod aufgehoben"
   },
   State_3250_Desc = {
     Text = "Bleibt nach dem Kampf im Deck, wird aber nach dem Ausspielen oder Verbrauchen dauerhaft entfernt."
@@ -10448,15 +10943,6 @@ Unsere Seite
   State_3260_WeaponDesc = {
     Text = "Wenn der Hyperdimensionale Raum voll ist, erhalte eine zusätzliche Hyperdimensionale Runde, alle Karten des Hyperdimensionalen Raums werden auf die Hand genommen"
   },
-  State_3261_Desc = {
-    Text = "Der Schaden seiner beschworenen Monster verdoppelt sich"
-  },
-  State_3261_Name = {
-    Text = "“Wachsarmee“"
-  },
-  State_3261_WeaponDesc = {
-    Text = "Der Schaden seiner beschworenen Monster verdoppelt sich"
-  },
   State_3262_Desc = {
     Text = "Status@Wachsbeschichtung Team"
   },
@@ -10472,7 +10958,7 @@ Unsere Seite
   State_3264_Name = {
     Text = "Sicherer Treffer"
   },
-  State_3265_Name = {
+  State_3265_Desc = {
     Text = "Verwerfen und entfernen Sie es"
   },
   State_3266_Desc = {
@@ -10480,15 +10966,6 @@ Unsere Seite
   },
   State_3266_Name = {
     Text = "Status@Stärkungssprung der Nekropolis der Träume"
-  },
-  State_3267_Desc = {
-    Text = "Zu Beginn des Kampfes erhält man 5 Schichten „Wachsrüstung“"
-  },
-  State_3267_Name = {
-    Text = "“ Wachsadel “"
-  },
-  State_3267_WeaponDesc = {
-    Text = "Zu Beginn des Kampfes erhält man 5 Schichten „Wachsrüstung“"
   },
   State_3268_Desc = {
     Text = "Zu Rundenbeginn ziehen Sie 1 Karte. Jedes Mal, wenn Sie 1 Karte ziehen, ändert sich der Arithmetica-Verbrauch zufällig (0-4)"
@@ -10525,13 +11002,13 @@ Unsere Seite
     Text = "Nach dem Ausspielen einer Karte des Ausrüsters erhält man <WeaponEffect_Num:[Block:DescArg1]> Schild, für jeden Tentakel erhöht sich das Schild um <WeaponEffect_Num:[DescArg2]>. Dieser Effekt tritt pro Runde nur 1 Mal in Kraft"
   },
   State_3274_Desc = {
-    Text = "Bei jedem aktiven Schaden, füge dem Team eine Schicht Zähler hinzu"
+    Text = "Fügt dem Team jedes Mal, wenn Aktiver Schaden erlitten wird, eine Stapelung hinzu"
   },
   State_3274_Name = {
     Text = "Zustand @ Rache-Riesenblatt Enthauptungsschaden Zählen für unser Team"
   },
   State_3274_WeaponDesc = {
-    Text = "Bei jedem aktiven Schaden, füge dem Team eine Schicht Zähler hinzu"
+    Text = "Fügt dem Team jedes Mal, wenn Aktiver Schaden erlitten wird, eine Stapelung hinzu"
   },
   State_3277_Desc = {
     Text = "Nach dem Ausspielen erhält der zugehörige Erwachte [StateArg1] Wahnsinn"
@@ -10596,10 +11073,6 @@ Unsere Seite
   State_3290_Name = {
     Text = "Besessenheit"
   },
-  State_3291_Desc = {
-    Text = "Beim Verursachen von tatsächlichem Schaden verliert das Team 3 temporäre Kraft"
-  },
-  State_3291_Name = {Text = "Lähmung"},
   State_3292_Desc = {
     Text = "Beim Freisetzen von Aelius, wenn ein Feind 1 Schaden verursachen will, wird er mit [Arg1] Schichten Gift belegt"
   },
@@ -10661,7 +11134,7 @@ Unsere Seite
   State_3305_Name = {
     Text = "<Rune_17:Inspiration>"
   },
-  State_3307_Name = {
+  State_3307_Desc = {
     Text = "(Verbleibend: [Layer])"
   },
   State_3308_Desc = {
@@ -10735,13 +11208,6 @@ Unsere Seite
   },
   State_3325_Desc = {
     Text = "Bei jedem Zurücksetzen des Decks, füge 2 Karten „Dreizack“, die in dieser Runde [Arg1] Punkte Macht erhalten, und 1 Karte „Sonnenschirm“, die in dieser Runde [Arg2] Punkte Alarm erhalten hat, deiner Hand hinzu"
-  },
-  State_3326_Desc = {
-    Text = "Pro Runde immun gegen den ersten aktiven Schaden"
-  },
-  State_3326_Name = {Text = "Festigkeit"},
-  State_3326_WeaponDesc = {
-    Text = "Pro Runde immun gegen den ersten aktiven Schaden"
   },
   State_3327_Desc = {
     Text = "Lebenspunkte des Monsters vor dem Tod"
@@ -11010,13 +11476,6 @@ Unsere Seite
   State_3379_WeaponDesc = {
     Text = "Unter 50% Leben wird der Kettenbrecher wütend"
   },
-  State_3380_Desc = {
-    Text = "Zu Beginn des Kampfes wird 1 \"Verwirrung\"-Karte in den Deckablage gewaschen"
-  },
-  State_3380_Name = {Text = "Verwirrung"},
-  State_3380_WeaponDesc = {
-    Text = "Zu Beginn des Kampfes wird 1 \"Verwirrung\"-Karte in den Deckablage gewaschen"
-  },
   State_3381_Name = {
     Text = "Hyperdimensionaler Beruf Initialisierung"
   },
@@ -11025,15 +11484,6 @@ Unsere Seite
   },
   State_3383_Name = {
     Text = "Hyperdimensionaler Beruf Initialisierung"
-  },
-  State_3385_Desc = {
-    Text = "Aktiver und Tentakelschaden um 33 % reduziert"
-  },
-  State_3385_Name = {
-    Text = "Spiegelschild"
-  },
-  State_3385_WeaponDesc = {
-    Text = "Aktiver und Tentakelschaden um 33 % reduziert"
   },
   State_3386_Desc = {
     Text = "Der durch den Ausrüster verursachte Schaden, Schild und die Heilung erhöhen sich um [StateArg1]% (temporär)"
@@ -11065,7 +11515,7 @@ Unsere Seite
   State_3393_Desc = {
     Text = "Zu Beginn jeder Runde +30% Embryo-Fusion. Alle deine Verschlingungseffekte werden zu unbegrenzter Verschlingung"
   },
-  State_3394_Name = {
+  State_3394_Desc = {
     Text = "Lege 1 Karte <DerivativeCardKeywords_4:„Inspiration“> in den Ziehstapel"
   },
   State_3395_Desc = {
@@ -11101,25 +11551,25 @@ Unsere Seite
   State_3403_Name = {
     Text = "Nicht erweckt"
   },
-  State_3405_Name = {
-    Text = "Alle Feinde vorübergehend um [Power:StateArg1] Punkte <PowerIconKeywords:Kraft> senken, Schild und <PowerIconKeywords:Kraft> um 50% für 1 Runde reduzieren"
+  State_3405_Desc = {
+    Text = "Alle Gegner verlieren vorübergehend [Exhaustion:StateArg1] <ExhaustionIconKeywords:STR>, und ihre Rollen-Schild- und <ExhaustionIconKeywords:STR>-Generierung wird für 1 Runde um -50% reduziert"
   },
-  State_3406_Name = {
-    Text = "Erhalte [StateArg1] Punkt<PowerIconKeywords:Kraft>"
+  State_3406_Desc = {
+    Text = "Erhalte [Power:StateArg1] <PowerIconKeywords:STR>"
   },
-  State_3407_Name = {
+  State_3407_Desc = {
     Text = "Wähle eine Karte aus dem Nachziehstapel und füge sie deiner Hand hinzu und reduziere ihren Arithmetica-Verbrauch um 1"
   },
-  State_3408_Name = {
+  State_3408_Desc = {
     Text = "Erhalte <Posse:[DescArg1]> Punkte Silberschlüssel-Energie. In diesem Kampf erhöht sich der Grundschaden von „Enthauptung“ und „Tausend Fata Morgana“ um 10%"
   },
-  State_3409_Name = {
+  State_3409_Desc = {
     Text = "Wähle 1 Erwachten, erhalte <Energy:[DescArg1]> Wahnsinn"
   },
-  State_3410_Name = {
+  State_3410_Desc = {
     Text = "Die Kritische Rate und kritischer Schaden dieser Karte erhöhen sich um 50% und verursachen durchdringenden Schaden"
   },
-  State_3411_Name = {
+  State_3411_Desc = {
     Text = "Immun gegen <FragileIconKeywords:Zerbrechlichkeit>, <WeaknessIconKeywords:Schwäche>, <VulnerabilityIconKeywords:Verwundbarkeit> für 1 Runde. Erhält <Block:[Block:StateArg1]> Schildpunkte"
   },
   State_3412_Desc = {
@@ -11141,10 +11591,10 @@ Unsere Seite
     Text = "Beim Aufnehmen wähle 1 von 3 Korruptions-Relikten. Korruptions-Relikte sind mächtiger als gewöhnliche Relikte, verbrauchen aber Karten beim Ausspielen"
   },
   State_3416_Desc = {
-    Text = "Team Unique: Nach Kampfbeginn erhält man Gegenangriff in Höhe von <WeaponEffect_Num:[StateArg1] %> der VERT des Ausrüsters. Nach dem Auslösen von <DeathResistanceIconKeywords: Todwiderstand> erhält man bis zu insgesamt 2 Stapel „Wiege \": Das von allen Verbündeten erzeugte Schutzschild und die LP-Heilung erhöhen sich um <WeaponEffect_Num:[StateArg2] %>; am Rundenende wird 1 Stapel entfernt. Befindet sich das aktuelle Reich im „Caro\"-Bereich, erhöht sich nach dem Auslösen von <DeathResistanceIconKeywords: Todwiderstand> die Embryofusion <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Team Unique: Zu Beginn des Kampfes Gegenangriff in Höhe von <WeaponEffect_Num:[StateArg1]%> der VERT des Ausrüsters erhalten. Nach dem Auslösen von <DeathResistanceIconKeywords:Todwiderstand> bis zu insgesamt 2 Stapelungen „Wiege“ erhalten: Von allen Verbündeten gewährter Schild und wiederhergestellte LP +<WeaponEffect_Num:[StateArg2]%>, am Ende des Zuges wird 1 Stapelung entfernt. Wenn das aktuelle Reich „Caro“ ist, nach dem Auslösen von <DeathResistanceIconKeywords:Todwiderstand>, <EmbryoFusionIconKeywords:Embryofusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3416_WeaponDesc = {
-    Text = "Nach Kampfbeginn erhält man <WeaponEffect_Num:[Counterattack:DescArg1]> Stapel Gegenangriff. Nach dem Auslösen von <DeathResistanceIconKeywords: Todwiderstand> erhält man bis zu insgesamt 2 Stapel „Wiege \": Das von allen Verbündeten erzeugte Schutzschild und die LP-Heilung erhöhen sich um <WeaponEffect_Num:[StateArg2] %>; am Rundenende wird 1 Stapel entfernt. Befindet sich das aktuelle Reich im „Caro\"-Bereich, erhöht sich nach dem Auslösen von <DeathResistanceIconKeywords: Todwiderstand> die Embryofusion <WeaponEffect_Num:+[Blood:StateArg3]>."
+    Text = "Nach Kampfbeginn <WeaponEffect_Num:[Counterattack:DescArg1]> Stapelung(en) Gegenangriff erhalten. Nach dem Auslösen von <DeathResistanceIconKeywords:Todwiderstand> bis zu insgesamt 2 Stapelung(en) „Wiege“ erhalten: LP-Wiederherstellungsbonus und von allen Verbündeten gewährter Schild erhöhen sich um <WeaponEffect_Num:[StateArg2]%>, am Ende des Zuges wird 1 Stapelung entfernt. Wenn das aktuelle Reich „Caro“ ist, nach dem Auslösen von <DeathResistanceIconKeywords:Todwiderstand>, <EmbryoFusionIconKeywords:Embryofusion> <WeaponEffect_Num:+[Blood:StateArg3]>."
   },
   State_3418_Desc = {
     Text = "Nach Rundenende -temporäre Stärke"
@@ -11154,13 +11604,6 @@ Unsere Seite
   },
   State_3419_Desc = {
     Text = "Beim Aufnehmen werden 3 Karten mit fortgeschrittenen oder verfluchten Relikten angezeigt, wähle 1 und gewähre ihr das entsprechende Relikt"
-  },
-  State_3420_Desc = {
-    Text = "Jede Aktion verursacht Bluten, das Heilen kann die Anzahl der Blutungsschichten halbieren"
-  },
-  State_3420_Name = {Text = "Blutspur"},
-  State_3420_WeaponDesc = {
-    Text = "Jede Aktion verursacht Bluten, das Heilen kann die Anzahl der Blutungsschichten halbieren"
   },
   State_3421_Desc = {
     Text = "Zu Beginn der Runde füge einen „Dreizack“ mit [Arg1] Macht, den du in dieser Runde erhältst, zu deiner Hand hinzu. Nach der Freisetzung von Exaltieren erhöhe alle „Dreizack“ in deiner Hand um [Arg2] Macht"
@@ -11186,15 +11629,6 @@ Unsere Seite
   State_3425_Name = {Text = "Rachezeit"},
   State_3425_WeaponDesc = {
     Text = "Wenn das Leben unter 50% ([StateArg1]) fällt, wird die Absicht zu „überlebendes Dilemma“ geändert: Zerreissfälle wie Zerbrechlichkeit, Schwäche und Gift werden entfernt, aber es werden 99 Schichten Schwäche und Zerbrechlichkeit dem Team zugefügt"
-  },
-  State_3429_Desc = {
-    Text = "Jede Aktion fügt Bluten hinzu, das Heilen kann die Blutenwirkung entfernen"
-  },
-  State_3429_Name = {
-    Text = "Schwere Verletzung"
-  },
-  State_3429_WeaponDesc = {
-    Text = "Jede Aktion fügt Bluten hinzu, das Heilen kann die Blutenwirkung entfernen"
   },
   State_3430_Desc = {
     Text = "Nach dem Freisetzen von Aelius erhältst du [Arg1] Punkte Theke. Wenn dies die 6. Auslösung im aktuellen Kampf ist, verdoppelt sich deine Theke"
@@ -11271,20 +11705,6 @@ Unsere Seite
   State_3445_WeaponDesc = {
     Text = "Erhöht die VERT um [Layer]%"
   },
-  State_3446_Desc = {
-    Text = "Besitzt 5 Schichten [Zündschnur]. Nach dem Ausspielen einer Karte verringert sich die Schicht um 1. Bei 0 explodiert sie und verursacht 2,5-fachen Schaden"
-  },
-  State_3446_Name = {Text = "Granate"},
-  State_3446_WeaponDesc = {
-    Text = "Besitzt 5 Schichten [Zündschnur]. Nach dem Ausspielen einer Karte verringert sich die Schicht um 1. Bei 0 explodiert sie und verursacht 2,5-fachen Schaden"
-  },
-  State_3447_Desc = {
-    Text = "Besitzt 5 Schichten [Zündschnur]. Nach dem Ausspielen einer Karte verringert sich die Schicht um 1. Bei 0 explodiert sie und verursacht 2,5-fachen Schaden"
-  },
-  State_3447_Name = {Text = "Granate"},
-  State_3447_WeaponDesc = {
-    Text = "Besitzt 5 Schichten [Zündschnur]. Nach dem Ausspielen einer Karte verringert sich die Schicht um 1. Bei 0 explodiert sie und verursacht 2,5-fachen Schaden"
-  },
   State_3448_Desc = {
     Text = "Nach jeder Runde aktiviere alle Tentakel"
   },
@@ -11311,15 +11731,6 @@ Unsere Seite
   },
   State_3450_WeaponDesc = {
     Text = "Erlittener Schaden –99%. Nach dem Erleiden von Schaden wird 1 Stapelung verloren."
-  },
-  State_3451_Desc = {
-    Text = "Beim Tod erhalten alle Erwachten 10 Wahnsinn"
-  },
-  State_3451_Name = {
-    Text = "Sterbende Silberschuppen"
-  },
-  State_3451_WeaponDesc = {
-    Text = "Beim Tod erhalten alle Erwachten 10 Wahnsinn"
   },
   State_3452_Desc = {
     Text = "Bei jeder gespielten Karte, erleide [StateArg1] Schaden und entferne 1 Schicht. Wenn am Rundenende noch vorhanden, brüte ein „Meereswesen“ aus, erhöhe pro Schicht Leben um 10%"
@@ -11501,21 +11912,6 @@ Unsere Seite
   State_3482_Desc = {
     Text = "Verwundbarkeitseffekt um 25 % erhöht. Alle 3 Runden 1 Schicht Verwundbarkeit auf alle Feinde"
   },
-  State_3483_Desc = {
-    Text = "Jede Aktion fügt Bluten hinzu, das Heilen kann die Blutenwirkung entfernen"
-  },
-  State_3483_Name = {
-    Text = "Schwere Verletzung"
-  },
-  State_3483_WeaponDesc = {
-    Text = "Jede Aktion fügt Bluten hinzu, das Heilen kann die Blutenwirkung entfernen"
-  },
-  State_3484_Desc = {
-    Text = "Beim Verursachen von tatsächlichem Schaden erhält man Kraft"
-  },
-  State_3484_Name = {
-    Text = "“Verwirrte Persönlichkeit“"
-  },
   State_3485_Desc = {
     Text = "Status@LaternenRitualAktiv"
   },
@@ -11545,19 +11941,6 @@ Unsere Seite
   },
   State_3490_Name = {
     Text = "Wieder parasitiert"
-  },
-  State_3492_Desc = {
-    Text = "Jede gerade Runde reduziert die Kraft unseres Teams um [Layer]"
-  },
-  State_3492_Name = {Text = "Abwehr"},
-  State_3495_Desc = {
-    Text = "Jede Aktion fügt [Layer] Bluten hinzu"
-  },
-  State_3495_Name = {
-    Text = "Schwere Verletzung"
-  },
-  State_3495_WeaponDesc = {
-    Text = "Jede Aktion fügt [Layer] Bluten hinzu, das Heilen kann die Blutenwirkung entfernen"
   },
   State_34964_Desc = {
     Text = "Zu Beginn der Runde erhält man <PainWord:erdulden> in Höhe von 10 % der maximalen Gesundheit."
@@ -11624,7 +12007,7 @@ Unsere Seite
     Text = "Status@Prototyp Langschwert Glück"
   },
   State_35120_Desc = {
-    Text = "Für jede erlittene Instanz von Aktivem Schaden wird dem Angreifer [StateArg1] <plural value=\"[Poison:StateArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> Gift zugefügt, für [Layer] <plural value=\"[Layer]\" singular=\"Runde\" plural=\"Runden\">."
+    Text = "Für jede erlittene Instanz von Aktivem Schaden wird dem Angreifer [StateArg1] <plural value=\"[StateArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> Gift zugefügt, für [Layer] <plural value=\"[Layer]\" singular=\"Runde\" plural=\"Runden\">."
   },
   State_35120_Name = {
     Text = "Unsterbliche Blume im Schleim"
@@ -11688,7 +12071,7 @@ Unsere Seite
     Text = "Nach dem Ausspielen werden alle Feinde für [StateArg1] Runden geschwächt"
   },
   State_3523_Name = {
-    Text = "<Rune_2_High:Fortgeschrittene Schwäche>"
+    Text = "<Rune_1_High:Fortgeschrittene Schwäche>"
   },
   State_3524_Desc = {
     Text = "Erhöhter Schaden um [Layer] Punkte"
@@ -11698,15 +12081,6 @@ Unsere Seite
   },
   State_3524_WeaponDesc = {
     Text = "Erhöhter Schaden um [Layer] Punkte"
-  },
-  State_3525_Desc = {
-    Text = "Unser Team erhält bei jeder gespielten Karte 2 Schichten [Fessel]"
-  },
-  State_3525_Name = {
-    Text = "Ostbezirk-Spezialität"
-  },
-  State_3525_WeaponDesc = {
-    Text = "Unser Team erhält bei jeder gespielten Karte 2 Schichten [Fessel]"
   },
   State_35264_Desc = {
     Text = "In dieser Runde erhält der „Zauberer“ für jede gespielte Karte 1 Schicht Phantasma"
@@ -11766,22 +12140,22 @@ Unsere Seite
     Text = "Die Arithmetica der Karte verbraucht zusätzliche [Layer] Punkte. Dieser negative Effekt wird am Ende der Runde oder nach dem Ausspielen der Karte entfernt."
   },
   State_3535_Name = {
-    Text = "<SlowColour:Vorübergehende Langsamkeit [Layer]>"
+    Text = "<SlowColour:Vorübergehende Verlangsamung [Layer]>"
   },
   State_3535_WeaponDesc = {
     Text = "Die Arithmetica der Karte verbraucht zusätzliche [Layer] Punkte"
   },
-  State_3536_Name = {
+  State_3536_Desc = {
     Text = "In Bosskämpfen 3 Mal verwendbar"
   },
   State_3537_Desc = {
-    Text = "Erhalte eine Gravur, wenn du \"Naives Geschenk\" erhältst"
+    Text = "Erhalte ein Gebet beim Erhalt von „Unschuldiges Gegengeschenk\"."
   },
   State_3537_Name = {
     Text = "Status@Kapitel 1 Resonanz 4"
   },
   State_3537_WeaponDesc = {
-    Text = "Erhalte eine Gravur, wenn du \"Naives Geschenk\" erhältst"
+    Text = "Erhalte ein Gebet beim Erhalt von „Unschuldiges Gegengeschenk\"."
   },
   State_3538_Desc = {
     Text = "Verwende „Naives Geschenk“ zur Wahnsinnsregeneration"
@@ -11827,24 +12201,6 @@ Unsere Seite
   },
   State_3545_WeaponDesc = {
     Text = "Für jede ausgespielte Karte erhält man [StateArg1]% Widerstand gegen den Tod. Bei Erhalt des Todeswiderstands, erhält man [StateArg2] Leben zurück"
-  },
-  State_3546_Desc = {
-    Text = "Unser Team erhält bei jeder gespielten Karte [Layer] Schichten [Fessel]"
-  },
-  State_3546_Name = {
-    Text = "Ostbezirk-Spezialität"
-  },
-  State_3546_WeaponDesc = {
-    Text = "Unser Team erhält bei jeder gespielten Karte [Layer] Schichten [Fessel]"
-  },
-  State_3547_Desc = {
-    Text = "Unser Team erhält bei jeder gespielten Karte [Layer] Schichten [Fessel]"
-  },
-  State_3547_Name = {
-    Text = "Ostbezirk-Spezialität"
-  },
-  State_3547_WeaponDesc = {
-    Text = "Unser Team erhält bei jeder gespielten Karte [Layer] Schichten [Fessel]"
   },
   State_3548_Desc = {
     Text = "Beim Ziehen bist du für 1 Runde geschwächt. Nach der Benutzung werden alle Gegner für 1 Runde geschwächt. Nicht verkäuflich"
@@ -11915,12 +12271,6 @@ Unsere Seite
   },
   State_3561_Name = {
     Text = "Status@TraumSilberschlüssel:WilderSchlagZählen"
-  },
-  State_3562_Desc = {
-    Text = "Nach dem Tod, Stärke anderer Verbündeter +[Layer]"
-  },
-  State_3562_Name = {
-    Text = "Todessprache"
   },
   State_35635_Name = {
     Text = "Zustand @ Erwecker Casiah Telekinese erlaubt aktive Auslösung"
@@ -11995,20 +12345,11 @@ Unsere Seite
   State_3568_WeaponDesc = {
     Text = "Wenn Ramona Schaden verursacht, erhält sie [StateArg1] Punkte Arithmetica"
   },
-  State_3570_Name = {
+  State_3570_Desc = {
     Text = "Zu Beginn der nächsten Runde +2 Karten ziehen"
   },
   State_3571_Name = {
     Text = "Temporäre Immunität gegen Schwäche"
-  },
-  State_3572_Desc = {
-    Text = "Der Schaden seiner beschworenen Monster verdoppelt sich"
-  },
-  State_3572_Name = {
-    Text = "Befehlshaber"
-  },
-  State_3572_WeaponDesc = {
-    Text = "Der Schaden seiner beschworenen Monster verdoppelt sich"
   },
   State_3573_Desc = {
     Text = "Der erste erlittene Schaden jeder Runde wird verfünffacht"
@@ -12020,16 +12361,16 @@ Unsere Seite
   State_3574_Desc = {
     Text = "Jedes Mal, wenn dieselbe Karte eines Erwachens nacheinander gespielt wird, erhält das Erwachen 10 Wahnsinn"
   },
-  State_35768_Name = {
+  State_35768_Desc = {
     Text = "Erhalte 300 Punkte s-Energie"
   },
-  State_35769_Name = {
+  State_35769_Desc = {
     Text = "Erhalte 1 Punkt Arithmetica"
   },
-  State_35770_Name = {
+  State_35770_Desc = {
     Text = "Vertreibe <IntoxicationIconKeywords:Vergiftung>, Versiegelung und <SlowIconKeywords:Verlangsamung> von dir selbst"
   },
-  State_35771_Name = {
+  State_35771_Desc = {
     Text = "Erhalte [DescArg1]% (<Block:[DescArg2]>) Schild von maximaler Gesundheit"
   },
   State_35772_Name = {
@@ -12135,13 +12476,10 @@ Unsere Seite
     Text = "Schaden durch Tentakel erhöht"
   },
   State_3593_Desc = {
-    Text = "Team Unique: Der vom Ausrüster verursachte <IntoxicationIconKeywords:Gift> erhöht sich um <WeaponEffect_Num:[StateArg1]%. Der “Schlag“ fügt dem Zielgegner <WeaponEffect_Num:[StateArg2]%> des ANG als <IntoxicationIconKeywords:Gift> zu. Dieser Effekt kann pro Runde maximal 3 Mal aktiviert werden."
+    Text = "Team Unique: Der vom Ausrüster verursachte <IntoxicationIconKeywords:Gift> erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Der “Schlag“ fügt dem Zielgegner <WeaponEffect_Num:[StateArg2]%> des ANG als <IntoxicationIconKeywords:Gift> zu. Dieser Effekt kann pro Runde maximal 3 Mal aktiviert werden."
   },
   State_3593_WeaponDesc = {
     Text = "Der Ausrüstende verursacht eine Erhöhung des <IntoxicationIconKeywords:Gift> um <WeaponEffect_Num:[StateArg1]%>. “Schlag“ fügt dem Zielgegner <WeaponEffect_Num:[Poison:DescArg1]> Schichten <IntoxicationIconKeywords:Gift> hinzu. Dieser Effekt kann pro Runde maximal 3 Mal aktiviert werden."
-  },
-  State_3596_Name = {
-    Text = "Residueller Silberkern"
   },
   State_35970_Desc = {
     Text = "Nach dem Tod, 1 Runde <VulnerabilityIconKeywords:Verwundbarkeit> auf Spieler"
@@ -12153,12 +12491,6 @@ Unsere Seite
     Text = "Beim Auftreten erhaltet ihr einen Schild, der 50% der maximalen Gesundheit entspricht"
   },
   State_35971_Name = {Text = "Eierschale"},
-  State_3597_Name = {
-    Text = "Residueller Silberkern"
-  },
-  State_3598_Name = {
-    Text = "Residueller Silberkern"
-  },
   State_3599_Desc = {
     Text = "Wenn du eine Karte spielst, die tatsächlich 4 oder mehr Arithmetica kostet, sinken die Arithmetica Kosten anderer Handkarten um 1"
   },
@@ -12166,9 +12498,6 @@ Unsere Seite
     Text = "Nach dem Tod erscheint “Sohn des Schlafes“ an der Stelle."
   },
   State_36006_Name = {Text = "Bossphase"},
-  State_3600_Name = {
-    Text = "Residueller Silberkern"
-  },
   State_36013_Desc = {
     Text = "Dieser Zustand gilt auch als <SacrificeKeyWord:Opfer>, zu Beginn der nächsten Runde erhältst du [Layer] Schichten <SacrificeKeyWord:Opfer>"
   },
@@ -12196,7 +12525,7 @@ Unsere Seite
     Text = "Nach dem Tod, wenn andere Verbündete vorhanden sind, erscheint „Kind des Traums“"
   },
   State_36024_Name = {Text = "Bossphase"},
-  State_3603_Name = {
+  State_3603_Desc = {
     Text = "In Bosskämpfen 2 Mal verwendbar, nach der ersten Verwendung zurück auf die Hand"
   },
   State_3604_Desc = {
@@ -12217,7 +12546,7 @@ Unsere Seite
   State_3607_WeaponDesc = {
     Text = "Nach dem Einsatz von Gnosis-Erwecken erhält der Erwecker in diesem Kampf besondere Fähigkeitssteigerungen. Aber wiederholte Einsätze von Gnosis-Erwecken können nicht gestapelt werden"
   },
-  State_3608_Name = {
+  State_3608_Desc = {
     Text = "Alle Verbündeten erhalten [StateArg1] Wahnsinn"
   },
   State_36092_Desc = {
@@ -12236,7 +12565,7 @@ Unsere Seite
   State_36094_Name = {
     Text = "Geisterwirt"
   },
-  State_3609_Name = {
+  State_3609_Desc = {
     Text = "Im Bosskampf darf es zweimal verwendet werden, und nach dem ersten Einsatz kehrt es in die Handkarten zurück, das neu gezogene Kartenelement hat in dieser Runde einen Arithmetica-Verbrauch von -1"
   },
   State_36111_Desc = {
@@ -12269,8 +12598,8 @@ Unsere Seite
   State_3612_WeaponDesc = {
     Text = "Status@PrologMonsterPassiv13"
   },
-  State_36136_Name = {
-    Text = "Solange auf der Hand: Erleidet [StateArg1] <FixedDamage:Reinen SCH> für jede andere gespielte Karte."
+  State_36136_Desc = {
+    Text = "Erleide auf der Hand [StateArg1] <FixedDamage:Reinen SCH> für jede andere gespielte Karte"
   },
   State_3613_Desc = {
     Text = "Status@PrologMonsterPassiv10"
@@ -12314,10 +12643,10 @@ Unsere Seite
   State_3616_WeaponDesc = {
     Text = "Status@PrologMonsterPassiv14"
   },
-  State_36173_Name = {
+  State_36173_Desc = {
     Text = "In Bosskämpfen [DescArg1] Mal verwendbar"
   },
-  State_36174_Name = {
+  State_36174_Desc = {
     Text = "（Noch [Layer] Mal übrig）"
   },
   State_3617_Desc = {
@@ -12329,15 +12658,8 @@ Unsere Seite
   State_3617_WeaponDesc = {
     Text = "Status@PrologMonsterPassiv15"
   },
-  State_36182_Name = {
+  State_36182_Desc = {
     Text = "Erhalte [DescArg1]% (<Block:[DescArg2]>) Schild von maximaler Gesundheit und heile die gleiche Menge an Leben, der Schild erhöht sich basierend auf dem verlorenen Leben"
-  },
-  State_3618_Desc = {
-    Text = "Beim Erleiden von tatsächlichem Schaden erhält man einen Schild"
-  },
-  State_3618_Name = {Text = "Puffer"},
-  State_3618_WeaponDesc = {
-    Text = "Beim Erleiden von tatsächlichem Schaden erhält man einen Schild"
   },
   State_36196_Desc = {
     Text = "Lotans „Dieke“-Schaden erhöht sich um 30 %"
@@ -12392,20 +12714,20 @@ Unsere Seite
   State_3628_Name = {
     Text = "Status@NachAusspielenSchutzBrechen"
   },
-  State_3629_Name = {
+  State_3629_Desc = {
     Text = "Ziehe 2 Karten"
   },
-  State_3630_Name = {
+  State_3630_Desc = {
     Text = "Fügt allen Feinden 2 Schichten <VulnerabilityIconKeywords:Verwundbarkeit> zu"
   },
   State_36315_Desc = {
     Text = "Am Ende der Runde erhalte [Layer] Stärke"
   },
   State_36315_Name = {Text = "Mont"},
-  State_3631_Name = {
+  State_3631_Desc = {
     Text = "Erhalte 2 Punkte Arithmetica"
   },
-  State_3632_Name = {
+  State_3632_Desc = {
     Text = "Erhalte <Energy:[DescArg1]> Wahnsinn"
   },
   State_36332_Desc = {
@@ -12420,7 +12742,7 @@ Unsere Seite
   State_36334_Name = {
     Text = "Schraubengrabenruf"
   },
-  State_3633_Name = {
+  State_3633_Desc = {
     Text = "Fügt allen Feinden 2 Schichten <WeaknessIconKeywords:Schwäche> zu"
   },
   State_36346_Desc = {
@@ -12429,10 +12751,10 @@ Unsere Seite
   State_36346_Name = {
     Text = "Sporenbildung"
   },
-  State_3634_Name = {
+  State_3634_Desc = {
     Text = "2 <DerivativeCardKeywords_4:“Inspiration“> werden in den Ziehstapel aufgenommen"
   },
-  State_3635_Name = {
+  State_3635_Desc = {
     Text = "Andere Erwachte erhalten <Energy:[DescArg1]> Wahnsinn"
   },
   State_36360_Desc = {
@@ -12629,10 +12951,10 @@ Unsere Seite
     Text = "Ausrüster: Am Rundenende 3 Wahnsinn. Bei Wahnsinnsaufladung > 10, zusätzlich 2 Wahnsinn"
   },
   State_3667_Desc = {
-    Text = "Team Unique: Der <RetaliateIconKeywords:Gegenangriff> des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg4]%. Nach dem Ausspielen einer Karte erhält der Ausrüster einen <RetaliateIconKeywords:Gegenangriff> in Höhe von <WeaponEffect_Num:[StateArg1]%> seiner VERT, maximal 2 Mal pro Runde. Wenn er in den Hyperraum eintritt, erhält der Ausrüster zusätzlich <WeaponEffect_Num:[StateArg2]> Punkte Aliemus. Nach der Freisetzung von Verherrlichung verlieren alle Feinde temporäre Stärke in Höhe von <WeaponEffect_Num:[StateArg3]%> seiner VERT."
+    Text = "Team Unique: Der <RetaliateIconKeywords:Gegenangriff> des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg4]%>. Nach dem Ausspielen einer Karte erhält der Ausrüster einen <RetaliateIconKeywords:Gegenangriff> in Höhe von <WeaponEffect_Num:[StateArg1]%> seiner VERT, maximal 2 Mal pro Runde. Wenn er in den Hyperraum eintritt, erhält der Ausrüster zusätzlich <WeaponEffect_Num:[StateArg2]> Punkte Aliemus. Nach der Freisetzung von Verherrlichung verlieren alle Feinde temporäre Stärke in Höhe von <WeaponEffect_Num:[StateArg3]%> seiner VERT."
   },
   State_3667_WeaponDesc = {
-    Text = "Der Ausrüster erhöht den <RetaliateIconKeywords:Gegenangriff> um <WeaponEffect_Num:[StateArg4]%. Nach dem Ausspielen einer Karte erhält der Ausrüster <WeaponEffect_Num:[Counterattack:DescArg1]> Punkte <RetaliateIconKeywords:Gegenangriff>, was pro Runde bis zu 2 Mal ausgelöst werden kann. Wenn er den Hyperraum betritt, erhält der Ausrüster zusätzlich <WeaponEffect_Num:[StateArg2]> Punkte Aliemus. Nach der Freisetzung von Verherrlichung senken alle Feinde vorübergehend <WeaponEffect_Num:[Power:DescArg2]> Punkte Stärke."
+    Text = "Der Ausrüster erhöht den <RetaliateIconKeywords:Gegenangriff> um <WeaponEffect_Num:[StateArg4]%>. Nach dem Ausspielen einer Karte erhält der Ausrüster <WeaponEffect_Num:[Counterattack:DescArg1]> Punkte <RetaliateIconKeywords:Gegenangriff>, was pro Runde bis zu 2 Mal ausgelöst werden kann. Wenn er den Hyperraum betritt, erhält der Ausrüster zusätzlich <WeaponEffect_Num:[StateArg2]> Punkte Aliemus. Nach der Freisetzung von Verherrlichung senken alle Feinde vorübergehend <WeaponEffect_Num:[Power:DescArg2]> Punkte Stärke."
   },
   State_3668_Desc = {
     Text = "Zustand @ entarteter Garten Hüter Kennzeichen"
@@ -12661,16 +12983,7 @@ Unsere Seite
   State_3673_Name = {
     Text = "Schwarze Sternenasche der Schöpfung"
   },
-  State_3674_Desc = {
-    Text = "Am Ende der Runde, reduziere den Wahnsinn aller Erwachten um 10"
-  },
-  State_3674_Name = {
-    Text = "Vernichtung"
-  },
-  State_3674_WeaponDesc = {
-    Text = "Am Ende der Runde, reduziere den Wahnsinn aller Erwachten um 10"
-  },
-  State_3675_Name = {
+  State_3675_Desc = {
     Text = "Ziehe verworfene Kartenanzahl + 1 Karte"
   },
   State_3676_Desc = {
@@ -12711,7 +13024,7 @@ Unsere Seite
     Text = "Für jeden verursachten Schaden fügst du dem Ziel [Arg1] Schichten Gift hinzu. Wenn die Auslösungen in diesem Kampf 25 erreichen, wird sofort Gift auf alle Gegner aktiviert"
   },
   State_3681_Desc = {
-    Text = "Beim Austeilen von ungebloctem Schaden werden [DescArg1] Stapelungen <BrokenCard:Sabotage> auf 2 zufälligen „Befehlskarten“ hinterlassen."
+    Text = "Hinterlässt beim Zufügen von nicht geblocktem SCH [DescArg1] Stapelungen <BrokenCard:Sabotage> auf 2 zufälligen „Befehlskarten“."
   },
   State_3681_Name = {
     Text = "Jenkins erwacht!"
@@ -12719,20 +13032,11 @@ Unsere Seite
   State_3681_WeaponDesc = {
     Text = "Nach Beginn der nächsten Runde, erhalte Schild in Höhe des verlorenen Lebens der letzten Runde"
   },
-  State_3682_Desc = {
-    Text = "Bei jedem 10% Lebensverlust erhalten alle Erwachten 10 Wahnsinn, nach dem Tod erhöht sich der Tentakelschaden"
-  },
-  State_3682_Name = {
-    Text = "Tief vergrabener Silberkern"
-  },
-  State_3682_WeaponDesc = {
-    Text = "Bei jedem 10% Lebensverlust erhalten alle Erwachten 10 Wahnsinn, nach dem Tod erhöht sich der Tentakelschaden"
-  },
   State_3683_Desc = {
-    Text = "Team Unique: Die Heilung, die durch die Befehlskarten des Ausrüsters verursacht wird, erhöht sich um <WeaponEffect_Num:[StateArg2]%. Vor der Freisetzung von “Verherrlichung“ erhalten andere Erwecker <WeaponEffect_Num:[StateArg1]> Punkte Aliemus. Wenn unser Team im Zustand <VulnerabilityIconKeywords:Verwundbar> ist, wird der Effekt verdoppelt."
+    Text = "Team Unique: Die Heilung, die durch die Befehlskarten des Ausrüsters verursacht wird, erhöht sich um <WeaponEffect_Num:[StateArg2]%>. Vor der Freisetzung von “Verherrlichung“ erhalten andere Erwecker <WeaponEffect_Num:[StateArg1]> Punkte Aliemus. Wenn unser Team im Zustand <VulnerabilityIconKeywords:Verwundbar> ist, wird der Effekt verdoppelt."
   },
   State_3683_WeaponDesc = {
-    Text = "Die Heilung, die durch die Befehlskarten des Ausrüsters verursacht wird, erhöht sich um <WeaponEffect_Num:[StateArg2]%. Vor der Freisetzung der Verherrlichung erhält jeder andere Erwecker <WeaponEffect_Num:[StateArg1]> Punkte Aliemus. Wenn unser Team im Zustand <VulnerabilityIconKeywords:Verwundbar> ist, wird der Effekt verdoppelt."
+    Text = "Die Heilung, die durch die Befehlskarten des Ausrüsters verursacht wird, erhöht sich um <WeaponEffect_Num:[StateArg2]%>. Vor der Freisetzung der Verherrlichung erhält jeder andere Erwecker <WeaponEffect_Num:[StateArg1]> Punkte Aliemus. Wenn unser Team im Zustand <VulnerabilityIconKeywords:Verwundbar> ist, wird der Effekt verdoppelt."
   },
   State_3684_Desc = {
     Text = "Jeder erlittene Schaden verringert 1 Schicht. Wenn der Wert 0 erreicht, wird die Absicht durch die unsterbliche Blume ersetzt und eine defensivere Fähigkeitsgruppe verwendet"
@@ -12742,13 +13046,6 @@ Unsere Seite
   },
   State_3684_WeaponDesc = {
     Text = "Jeder erlittene Punkt Schaden reduziert eine Schicht. Bei 0 Schichten in den VERTsmodus wechseln"
-  },
-  State_3685_Desc = {
-    Text = "Beim Ziehen verlierst du 1 Arithmetica und ziehst 1 Karte"
-  },
-  State_3685_Name = {Text = "Verwirrung"},
-  State_3685_WeaponDesc = {
-    Text = "Beim Ziehen verlierst du 1 Arithmetica und ziehst 1 Karte"
   },
   State_3686_Desc = {
     Text = "Beim Ziehen verlierst du 1 Arithmetica und ziehst 1 Karte"
@@ -12807,9 +13104,6 @@ Unsere Seite
   State_3698_Name = {
     Text = "<Rune_13:Warp>"
   },
-  State_3699_Name = {
-    Text = "Residueller Silberkern"
-  },
   State_3700_Desc = {
     Text = "Erhöht den ANG um [Layer]%"
   },
@@ -12861,13 +13155,6 @@ Unsere Seite
   State_3709_WeaponDesc = {
     Text = "Bei ungeraden Runden zieht jede verbleibende Arithmetica eine Karte zu Beginn der nächsten Runde"
   },
-  State_3711_Desc = {
-    Text = "Jede Aktion verursacht [Layer] Bluten"
-  },
-  State_3711_Name = {Text = "Blutspur"},
-  State_3711_WeaponDesc = {
-    Text = "Jede Aktion verursacht [Layer] Bluten, das Heilen kann die Anzahl der Blutungsschichten halbieren"
-  },
   State_3712_Desc = {
     Text = "Nach dem Ausspielen der Karte wird sie verbraucht, Befehlskarten verursachen 3-fachen Schaden und Schutz für 1 Runde"
   },
@@ -12903,15 +13190,6 @@ Unsere Seite
   State_3721_Name = {Text = "Verbrauch"},
   State_3721_WeaponDesc = {
     Text = "Nach dem Ausspielen wird die Karte nicht in den Ablagestapel gelegt und kann in diesem Kampf nicht erneut verwendet werden"
-  },
-  State_3722_Desc = {
-    Text = "Jedes Mal, wenn man Schaden verursacht, erhöht sich temporär der Tentakelschaden um [StateArg1], bis zu 5 Mal stapelbar. Bei voller Stapelung wird ein Tentakel erzeugt"
-  },
-  State_3722_Name = {
-    Text = "Schöpfung Priesterstab"
-  },
-  State_3722_WeaponDesc = {
-    Text = "Jedes Mal, wenn man Schaden verursacht, erhöht sich temporär der Tentakelschaden um [StateArg1], bis zu 5 Mal stapelbar. Bei voller Stapelung wird ein Tentakel erzeugt"
   },
   State_3723_Name = {
     Text = "Schwarzer Spiegel der Schöpfung"
@@ -12955,8 +13233,8 @@ Unsere Seite
   State_3733_Desc = {
     Text = "Bei ungeraden Runden wird die verbleibende Arithmetica in zusätzliche Karten für die nächste Runde umgewandelt; bei geraden Runden wird die verbleibende Handkarte in zusätzliche Arithmetica für die nächste Runde umgewandelt"
   },
-  State_3735_Name = {
-    Text = "Die „Gift“-Schichten unseres Teams werden halbiert"
+  State_3735_Desc = {
+    Text = "Gift-Stapelungen auf deinem Team –50 %"
   },
   State_3738_Desc = {
     Text = "Am Ende der Runde wird Embryo-Fusion um +15% erhöht. Wenn sich ein „Embryo“ im Handkarten befindet, erhält man [Arg1] Gesundheit zurück"
@@ -12991,19 +13269,19 @@ Unsere Seite
   State_3744_Name = {
     Text = "Schöpfung Memphis Ritualspiegel Zähler"
   },
-  State_3747_Name = {
+  State_3747_Desc = {
     Text = "Wähle eine Karte aus dem Nachziehstapel und füge sie deiner Hand hinzu"
   },
-  State_3748_Name = {
+  State_3748_Desc = {
     Text = "Die Kritische Rate des verursachten Schadens erhöht sich um [DescArg1] %, der kritische Schaden erhöht sich um [DescArg2] %"
   },
-  State_3750_Name = {
+  State_3750_Desc = {
     Text = "Temporäre kritische Rate +[DescArg1]%. In diesem Kampf erhöht sich der Grundschaden von “Schädelräuber“ und “Tausend-Fata Morgana“ um 5%."
   },
-  State_3751_Name = {
-    Text = "Erhalte [StateArg1] Punkt<PowerIconKeywords:Kraft>"
+  State_3751_Desc = {
+    Text = "Erhalte [Power:StateArg1] <PowerIconKeywords:STR>"
   },
-  State_3752_Name = {
+  State_3752_Desc = {
     Text = "Erhalte <Posse:[DescArg1]> Punkte Silberschlüssel-Energie. Erhalte <Block:[Block:StateArg1]> Punkte Schild"
   },
   State_3753_Desc = {
@@ -13019,10 +13297,10 @@ Unsere Seite
     Text = "Beim Verursachen von aktivem Schaden erhöht sich der Tentakelschaden in dieser Runde um [Arg1], bis zu 3 Stapel. Bei vollem Stapel wird 1 Tentakel erzeugt, am Rundenende entfernt"
   },
   State_3755_Desc = {
-    Text = "Team Unique: Die Schilde des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%, die Lebensregeneration erhöht sich um <WeaponEffect_Num:[StateArg1]%. Am Ende der ungeraden Runde erhöht sich die kritische Rate des Ausrüsters um <WeaponEffect_Num:[StateArg2]%> und er erhält <WeaponEffect_Num:[StateArg3]> Punkte Aliemus; am Ende der geraden Runde erhöht sich der kritische Schaden des Ausrüsters um <WeaponEffect_Num:[StateArg2]%> und er erhält <WeaponEffect_Num:[StateArg4]> Punkte Keyflare. Wenn das aktuelle Reich “Fleisch“ ist, wird das Maximum des Blutroten Ofens um <WeaponEffect_Num:[StateArg5]%> erhöht."
+    Text = "Team Unique: Die Schilde des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%>, die Lebensregeneration erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Am Ende der ungeraden Runde erhöht sich die kritische Rate des Ausrüsters um <WeaponEffect_Num:[StateArg2]%> und er erhält <WeaponEffect_Num:[StateArg3]> Punkte Aliemus; am Ende der geraden Runde erhöht sich der kritische Schaden des Ausrüsters um <WeaponEffect_Num:[StateArg2]%> und er erhält <WeaponEffect_Num:[StateArg4]> Punkte Keyflare. Wenn das aktuelle Reich “Fleisch“ ist, wird das Maximum des Blutroten Ofens um <WeaponEffect_Num:[StateArg5]%> erhöht."
   },
   State_3755_WeaponDesc = {
-    Text = "Der Schutzschild des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>, die Lebensregeneration erhöht sich um <WeaponEffect_Num:[StateArg1]%. Am Ende der ungeraden Runden erhöht sich die kritische Rate des Ausrüsters um +<WeaponEffect_Num:[StateArg2]%> und er erhält <WeaponEffect_Num:[StateArg3]> Punkte Aliemus; am Ende der geraden Runden erhöht sich der kritische Schaden des Ausrüsters um +<WeaponEffect_Num:[StateArg2]%> und er erhält <WeaponEffect_Num:[StateArg4]> Punkte Keyflare. Wenn das aktuelle Reich “Fleisch“ ist, wird das maximale Ansammeln des Blutroten Ofens um <WeaponEffect_Num:[StateArg5]%> erhöht."
+    Text = "Der Schutzschild des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>, die Lebensregeneration erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Am Ende der ungeraden Runden erhöht sich die kritische Rate des Ausrüsters um +<WeaponEffect_Num:[StateArg2]%> und er erhält <WeaponEffect_Num:[StateArg3]> Punkte Aliemus; am Ende der geraden Runden erhöht sich der kritische Schaden des Ausrüsters um +<WeaponEffect_Num:[StateArg2]%> und er erhält <WeaponEffect_Num:[StateArg4]> Punkte Keyflare. Wenn das aktuelle Reich “Fleisch“ ist, wird das maximale Ansammeln des Blutroten Ofens um <WeaponEffect_Num:[StateArg5]%> erhöht."
   },
   State_3757_Desc = {
     Text = "Unser Team erhält bei jeder gespielten Karte [StateArg1] Schichten Schild. Hält 1 Runde"
@@ -13104,7 +13382,7 @@ Unsere Seite
     Text = "Zu Beginn der Runde erleidest du Schaden"
   },
   State_3774_Desc = {
-    Text = "Nach jeder Auslösung von Aelius erhältst du eine Karte, die [Arg1] Punkte Gift anwendet, „Toxische Kontamination“. Am Ende der Runde können, wenn du in der Hand jeweils 3 „Toxische Kontamination“ hast, eine Karte, die Gift auslöst, „Toxische Ausbreitung“ kombiniert werden"
+    Text = "Erhalte beim Entfesseln von Verherrlichung 1 „Giftige Infusion\", die [Arg1] Gift anwenden kann. Synthetisiere am Zugende für alle 3 „Giftige Infusion\"-Karten auf der Hand 1 „Giftiger Ausbruch\", der Gift auslöst."
   },
   State_3776_Desc = {
     Text = "Bei jedem aktiven Schaden, erhöhe eine Schicht „Wachsamkeit“. Bei 3 Schichten, weiche zurück"
@@ -13135,15 +13413,6 @@ Unsere Seite
   },
   State_3779_WeaponDesc = {
     Text = "Obergrenze der Krakenarme um 2 verringert. Am Rundenende greifen alle Krakenarme einmal zusätzlich an"
-  },
-  State_3781_Desc = {
-    Text = "Zu Beginn der Runde, belege die obersten 2 Karten des Decks mit „Stagnationsfluch“"
-  },
-  State_3781_Name = {
-    Text = "“Tiefenfluchauge“"
-  },
-  State_3781_WeaponDesc = {
-    Text = "Zu Beginn der Runde, belege die obersten 2 Karten des Decks mit „Stagnationsfluch“"
   },
   State_3782_Desc = {
     Text = "Team-Einzigartig: Zu Beginn der Erkundung wird eine „VERT“-Karte des Ausrüsters ins Deck gemischt. Der Schild der „VERT“ des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>"
@@ -13219,15 +13488,6 @@ Unsere Seite
   },
   State_3794_Name = {
     Text = "Status@Prototyp Langschwert Schaden"
-  },
-  State_3796_Desc = {
-    Text = "Bei jedem 20% Lebensverlust erhalten alle Erwachten 10 Wahnsinn, nach dem Tod erhöht sich der Tentakelschaden"
-  },
-  State_3796_Name = {
-    Text = "ausgefallene Silberpartikel"
-  },
-  State_3796_WeaponDesc = {
-    Text = "Bei jedem 20% Lebensverlust erhalten alle Erwachten 10 Wahnsinn, nach dem Tod erhöht sich der Tentakelschaden"
   },
   State_3797_Desc = {
     Text = "Bei jedem Schaden, erhalte [StateArg1] temporäre Stärke, entfernt zu Rundenbeginn"
@@ -13305,12 +13565,6 @@ Unsere Seite
   State_3808_WeaponDesc = {
     Text = "Status@Allgemeine Änderung aktuelles Leben"
   },
-  State_3810_Desc = {
-    Text = "Nach dem Tod, Stärke anderer Verbündeter +"
-  },
-  State_3810_Name = {
-    Text = "Todessprache"
-  },
   State_3811_Desc = {
     Text = "Status@PrologDeckReset0_1_4_1"
   },
@@ -13358,7 +13612,7 @@ Unsere Seite
     Text = "Nach Beginn der nächsten Runde, erhalte Schild in Höhe des verlorenen Lebens der letzten Runde"
   },
   State_3824_Desc = {
-    Text = "Team Unique: Der Grundschaden von Aelius' Verherrlichung erhöht sich um [StateArg1]%. Zu Beginn der Erkundung tritt der Ausrüster in den Gelehrten-Persona-Zustand ein. Nach der Freisetzung von Verherrlichung wechselt der Ausrüster zwischen der Gelehrten-Persona und der Narr-Persona. \nGelehrten-Persona: Am Ende der Runde erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Aliemus. \nNarr-Persona: Am Ende der Runde erhöht sich die kritische Rate und der kritische Schaden des Ausrüsters um <WeaponEffect_Num:+[StateArg3]%. ."
+    Text = "Team Unique: Der Grundschaden von Aelius' Verherrlichung erhöht sich um [StateArg1]%. Zu Beginn der Erkundung tritt der Ausrüster in den Gelehrten-Persona-Zustand ein. Nach der Freisetzung von Verherrlichung wechselt der Ausrüster zwischen der Gelehrten-Persona und der Narr-Persona. \nGelehrten-Persona: Am Ende der Runde erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Aliemus. \nNarr-Persona: Am Ende der Runde erhöht sich die kritische Rate und der kritische Schaden des Ausrüsters um <WeaponEffect_Num:+[StateArg3]%>. ."
   },
   State_3824_WeaponDesc = {
     Text = "Der Grundschaden von Aelius' Wut-Exaltation erhöht sich um [StateArg1]%. Zu Beginn der Erkundung wechselt der Ausrüster in den Gelehrten-Persönlichkeitsmodus. Nach dem Einsatz von Wut-Exaltation wechselt der Ausrüster zwischen der Gelehrten-Persönlichkeit und der Joker-Persönlichkeit. \nGelehrten-Persönlichkeit: Am Ende der Runde erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Wahnsinn. \nJoker-Persönlichkeit: Am Ende der Runde erhöht sich die kritische Rate und der kritische Schaden des Ausrüsters um <WeaponEffect_Num:+[StateArg3]%>."
@@ -13376,12 +13630,12 @@ Unsere Seite
     Text = "Status@TraumSilberschlüssel:ExplosionZählen"
   },
   State_3827_Desc = {
-    Text = "Einzigartig für das Team: Die Lebensrückgewinnung des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%. Nach der Freisetzung von Exaltieren wird zu Beginn der nächsten Runde <WeaponEffect_Num:[StateArg2]%> der verlorenen Lebenspunkte wiederhergestellt"
+    Text = "Einzigartig für das Team: Die Lebensrückgewinnung des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Nach der Freisetzung von Exaltieren wird zu Beginn der nächsten Runde <WeaponEffect_Num:[StateArg2]%> der verlorenen Lebenspunkte wiederhergestellt"
   },
   State_3827_WeaponDesc = {
     Text = "Die Lebensregeneration des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Nach dem Einsatz von Aelius wird zu Beginn der nächsten Runde <WeaponEffect_Num:[DescArg1]%> des verlorenen Lebens regeneriert"
   },
-  State_3830_Name = {
+  State_3830_Desc = {
     Text = "1 zusätzliche Wirkung"
   },
   State_3831_Name = {
@@ -13405,10 +13659,10 @@ Unsere Seite
   State_3836_Desc = {Text = "Test123"},
   State_3836_Name = {Text = "Test123"},
   State_3837_Desc = {
-    Text = "Team Unique: Das vom Ausrüster erzeugte Aliemus +<WeaponEffect_Num:[StateArg1]%> und das vom Ausrüster verursachte <IntoxicationIconKeywords:Gift> +<WeaponEffect_Num:[StateArg2]%>.\nNachdem der Ausrüster Aktiven Schaden verursacht, erhalten alle Erwecker einen Temporären Kritischen Schaden in Höhe von <WeaponEffect_Num:[StateArg3]%> des Basis-Krit.-Schadens des Ausrüsters.\nWenn das Reich Aequor umfasst, erhöht sich das Tentakel-Limit um +1 und zu Kampfbeginn wird 1 Tentakel beschworen."
+    Text = "Team Unique: Das vom Ausrüster erzeugte Aliemus +<WeaponEffect_Num:[StateArg1]%> und das vom Ausrüster verursachte Gift +<WeaponEffect_Num:[StateArg2]%>.\nNachdem der Ausrüster Aktiven Schaden verursacht, erhalten alle Erwecker einen Temporären Kritischen Schaden in Höhe von <WeaponEffect_Num:[StateArg3]%> des Basis-Krit.-Schadens des Ausrüsters.\nWenn das Reich Aequor umfasst, erhöht sich das Tentakel-Limit um +1 und zu Kampfbeginn wird 1 Tentakel beschworen."
   },
   State_3837_WeaponDesc = {
-    Text = "Das vom Ausrüster erzeugte Aliemus +<WeaponEffect_Num:[StateArg1]%> und das vom Ausrüster verursachte <IntoxicationIconKeywords:Gift> +<WeaponEffect_Num:[StateArg2]%>.\nNachdem der Ausrüster Aktiven Schaden verursacht, erhalten alle Erwecker Temporären Kritischen Schaden +<WeaponEffect_Num:[DescArg1]%>.\nWenn das Reich Aequor umfasst, erhöht sich das Tentakel-Limit um +1 und zu Kampfbeginn wird 1 Tentakel beschworen."
+    Text = "Das vom Ausrüster erzeugte Aliemus +<WeaponEffect_Num:[StateArg1]%> und das vom Ausrüster verursachte Gift +<WeaponEffect_Num:[StateArg2]%>.\nNachdem der Ausrüster Aktiven Schaden verursacht, erhalten alle Erwecker Temporären Kritischen Schaden +<WeaponEffect_Num:[DescArg1]%>.\nWenn das Reich Aequor umfasst, erhöht sich das Tentakel-Limit um +1 und zu Kampfbeginn wird 1 Tentakel beschworen."
   },
   State_3839_Desc = {
     Text = "Zu Beginn des Kampfes erhält man für jede Symptome-Karte im Deck [Arg1] Punkte Macht. Alle Symptome-Karten erhalten Schwäche"
@@ -13425,15 +13679,6 @@ Unsere Seite
   State_3842_Name = {Text = "Schwäche"},
   State_3842_WeaponDesc = {
     Text = "Verursachter Gesamtschaden um [DescArg1] % reduziert"
-  },
-  State_3843_Desc = {
-    Text = "Jede Aktion fügt [Layer] Bluten hinzu"
-  },
-  State_3843_Name = {
-    Text = "Schwere Verletzung"
-  },
-  State_3843_WeaponDesc = {
-    Text = "Jede Aktion fügt [Layer] Bluten hinzu, das Heilen kann die Blutenwirkung entfernen"
   },
   State_3844_Desc = {
     Text = "Alle Schadensinstanzen des Wal-Sprungs +1"
@@ -13577,12 +13822,6 @@ Unsere Seite
   State_3874_Name = {
     Text = "Status@Windspiel Karten Wiederherstellung"
   },
-  State_3876_Desc = {
-    Text = "Jede gerade Runde reduziert die Kraft unseres Teams"
-  },
-  State_3876_Name = {
-    Text = "Todesloch der Träume"
-  },
   State_3878_Desc = {
     Text = "Für je 2 verlorene Lebenspunkte, erhalte zu Beginn der nächsten Runde [Layer] Schild"
   },
@@ -13637,7 +13876,7 @@ Unsere Seite
   State_3888_WeaponDesc = {
     Text = "Alle Erwecker können die Wutverzweiflung nicht nutzen"
   },
-  State_3890_Name = {
+  State_3890_Desc = {
     Text = "Ziehe [DescArg1] Karten mehr aus dem Ablagestapel"
   },
   State_3893_Desc = {
@@ -13673,9 +13912,6 @@ Unsere Seite
   State_3900_Name = {
     Text = "Karte ist versiegelt, kann nicht ausgespielt werden, wird beim Abwerfen entsiegelt"
   },
-  State_3901_Name = {
-    Text = "Schöpfung Priesterstab Zähler"
-  },
   State_3902_Desc = {
     Text = "In dieser Runde verursachter aktiver Schaden -[Layer]"
   },
@@ -13698,12 +13934,6 @@ Unsere Seite
   State_3905_WeaponDesc = {
     Text = "Jedes Mal, wenn Aktiver Schaden erlitten wird, wird dem Angreifer [Layer] <FixedDamage:Reiner SCH> zugefügt."
   },
-  State_3906_Name = {
-    Text = "Residueller Silberkern"
-  },
-  State_3907_Name = {
-    Text = "Residueller Silberkern"
-  },
   State_3908_Desc = {
     Text = "Wenn das Gehirn im Glas Wiederherstellung anwendet, ziehe [Arg2] Karten"
   },
@@ -13713,32 +13943,14 @@ Unsere Seite
   State_3908_WeaponDesc = {
     Text = "Wenn das Gehirn im Glas Wiederherstellung anwendet, ziehe [Arg2] Karten"
   },
-  State_3909_Name = {
-    Text = "Residueller Silberkern"
-  },
-  State_3910_Name = {
-    Text = "Residueller Silberkern"
-  },
-  State_3911_Name = {
-    Text = "Residueller Silberkern"
-  },
-  State_3912_Name = {
-    Text = "Residueller Silberkern"
-  },
   State_3913_Desc = {
-    Text = "Team-Einzigartig: Die Schildgenerierung des Trägers +<WeaponEffect_Num:[StateArg1]%>. Zu Rundenbeginn werden <WeaponEffect_Num:[StateArg2]%> der verbleibenden Schilde beibehalten, maximal bis zu <WeaponEffect_Num:[StateArg3]%> der maximalen HP."
+    Text = "Team Unique: Rollen-Schild-Erzeugung des Ausrüsters +<WeaponEffect_Num:[StateArg1]%>. Zu Beginn jeder Runde wird <WeaponEffect_Num:[StateArg2]%> der verbleibenden Rollen-Schilde beibehalten, maximal bis zu <WeaponEffect_Num:[StateArg3]%> der Max LP."
   },
   State_3913_WeaponDesc = {
-    Text = "Die Schildgenerierung des Trägers +<WeaponEffect_Num:[StateArg1]%>. Zu Rundenbeginn werden <WeaponEffect_Num:[StateArg2]%> der verbleibenden Schilde beibehalten, maximal bis zu <WeaponEffect_Num:[StateArg3]%> der maximalen Lebenspunkte."
+    Text = "Rollen-Schild-Erzeugung des Ausrüsters +<WeaponEffect_Num:[StateArg1]%>. Zu Beginn jeder Runde wird <WeaponEffect_Num:[StateArg2]%> der verbleibenden Rollen-Schilde beibehalten, maximal bis zu <WeaponEffect_Num:[StateArg3]%> der Max LP."
   },
   State_3914_Desc = {
     Text = "Nach dem Auslösen der Wahnexplosion zum zweiten Mal pro Runde erhalten alle Erwecker 10 Punkte Wahn. Nach dem Auslösen der Wahnexplosion zum dritten Mal pro Runde wird die Wahn-Abklingzeit aller Erwecker zurückgesetzt und sie erhalten 10 Punkte Wahn"
-  },
-  State_3915_Name = {
-    Text = "Residueller Silberkern"
-  },
-  State_3916_Name = {
-    Text = "Residueller Silberkern"
   },
   State_3917_Desc = {
     Text = "Temporäre Stärke im nächsten Zug"
@@ -13939,7 +14151,7 @@ Unsere Seite
   State_44484_Name = {
     Text = "Kann 3 Mal in Anführer-Kämpfen verwendet werden"
   },
-  State_44485_Name = {
+  State_44485_Desc = {
     Text = "(Verbleibend: [Layer])"
   },
   State_44491_Name = {
@@ -14174,13 +14386,13 @@ Unsere Seite
   },
   State_45328_Name = {Text = "35mm Magie"},
   State_45329_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksalsrad>: „Schlag“ wählt Ziel, schiebt vor „Schlag“ alle entfernenden positiven Zustände des Ziels zu den Erwachten dahinter."
+    Text = "<PVPWeaponKeywords:Schicksalsrad>: „Schlag“ wählt Ziel, schiebt vor „Schlag“ <PVPRepelKeywords:alle entfernenden positiven Zustände> des Ziels zu den Erwachten dahinter."
   },
   State_45329_Name = {
     Text = "Der Ruf der Tiefe See"
   },
   State_45331_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: Beim Ausrüsten und nach “Schlag“ werden die nicht abgeleiteten “Fähigkeiten“ des Ausrüsters in der Hand nacheinander in andere “Fähigkeiten“ des Ausrüsters umgewandelt [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Beim Ausrüsten und vor „Schlag“ werden die nicht abgeleiteten „Fähigkeiten“ des Ausrüsters auf der Hand nacheinander in ihre anderen „Fähigkeiten“ umgewandelt [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_45331_Name = {
     Text = "Blumen und Gedichte der Vergangenheit"
@@ -14222,7 +14434,7 @@ Unsere Seite
     Text = "kann nicht ausführen"
   },
   State_45356_Desc = {
-    Text = "Am Ende des Zuges verwandle dich in die zuletzt gespielte „Fähigkeit“-Karte und reduziere ihre Arithmetica-Kosten um 2. Nach dem Ausspielen wird „Entität des grauen Nebels“ in das Deck gemischt."
+    Text = "Am Ende der Runde wird sie zur letzten gespielten „Fähigkeit\"-Karte, und ihre Arithmetica-Kosten werden um –2 reduziert. Nachdem sie ausgespielt wurde, wird „Wahrheit hinter dem grauen Nebel\" in den Kartenstapel gemischt."
   },
   State_45356_Name = {
     Text = "<CardKeyWord:Nebelgestalt>"
@@ -14238,7 +14450,7 @@ Unsere Seite
   },
   State_45385_Name = {Text = "STR▼"},
   State_45387_Desc = {
-    Text = "Alle verursachten DMG +[Layer] in diesem Kampf und kann nicht aufgehoben werden. [DescArg1] Stapel temporärer STR werden am Ende der Runde entfernt."
+    Text = "Gesamtschaden in diesem Kampf +[Layer], nicht entfernbar. [DescArg1] <plural value=\"[DescArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> Temporäre STR wird am Rundenende entfernt."
   },
   State_45387_Name = {Text = "Stärke"},
   State_45397_Desc = {
@@ -14317,13 +14529,13 @@ Unsere Seite
     Text = "<CardKeyWord:Sternen-Mimikry>"
   },
   State_46139_Desc = {
-    Text = "Bei jedem erlittenen aktiven Schaden erhält man Aufladen und fügt dem Angreifer Stagnierung zu."
+    Text = "Bei jedem erlittenen aktiven Schaden erhält man [Layer] Stapel Aufladen und fügt dem Angreifer [Layer] Stapel Stagnierung zu."
   },
   State_46139_Name = {
     Text = "Anomale Schwerkraft"
   },
   State_46155_Desc = {
-    Text = "Nach der eigenen „Fähigkeit“ erhalte [StateArg1] Schichten Aufladung und verringere die Schichten um 1, am Ende der Runde verbrauche alle abnormen Blutpunkte und heile <Heal:[Heal:StateArg2]> Leben pro Schicht"
+    Text = "Nach der eigenen „Fähigkeit“ erhalte [StateArg1] Schichten Aufladung und verringere die Schichten um 1, am Ende der Runde verbrauche alle abnormen Blutpunkte und heile [StateArg2] Leben pro Schicht"
   },
   State_46155_Name = {
     Text = "Abnormes Blut"
@@ -14466,92 +14678,92 @@ Unsere Seite
   State_47096_Name = {
     Text = "Protoplasmaablagerung"
   },
-  State_47189_Name = {
+  State_47189_Desc = {
     Text = "Wechsle zur Manischen Persönlichkeit. Caro·Deprimiert: <EmbryoFusionIconKeywords:Embryofusion> +[Blood:StateArg5], sammle [StateArg6] Punkte Blutroter Ofen-Heilung"
   },
-  State_47192_Name = {
+  State_47192_Desc = {
     Text = "deprimierte Persönlichkeit: Lässt auch andere Erwecker [DescArg1]-fachen Aliemus erhalten. Manische Persönlichkeit: Erhält zusätzlich [DescArg2]-fachen Aliemus"
   },
-  State_47199_Name = {
+  State_47199_Desc = {
     Text = "Wechsele zur depressiven Persönlichkeit. Fleisch·Manie: Schaden profitiert von [DescArg1]-fachem <PowerIconKeywords:Macht> Bonus und fügt dem Ziel 200% Schaden von <BleedingIconKeywords:Bluten> zu, erhalte [StateArg7] <PowerIconKeywords:Macht>"
   },
-  State_47204_Name = {
+  State_47204_Desc = {
     Text = "Wechseln zu manischer Persönlichkeit. Chaos·Depression: Erhalte <Posse:[StateArg1]> Punkte s-Energie, der nächste Schlüssel wirkt 2 Mal"
   },
-  State_47206_Name = {
+  State_47206_Desc = {
     Text = "Wechsel zu manischer Persönlichkeit. Tiefsee-Depression: <WeaknessIconKeywords:Schwäche> und <VulnerabilityIconKeywords:Verwundbarkeit> des Ziels für 2 Runden, erzeugt 1 Tentakel, <TentacleInjurieIconKeywords:Tentakelschaden>+ [TentaclePower:StateArg3]"
   },
-  State_47209_Name = {
+  State_47209_Desc = {
     Text = "Wechsle zur deprimierten Persönlichkeit. Ultra: Symptom: Wahnsinn: Erhalte 15 % des verursachten Schadens als <RetaliateIconKeywords:Zähler> und verursache dann einen gleich hohen Betrag an <FixedDamage:Reinem SCH> an anderen Feinden. Für jede in diesem Zug gespielte „Einblick“-Karte wird dieser Schaden für den Rest des Zuges um [StateArg9] erhöht, bis zu [StateArg10]"
   },
-  State_47211_Name = {
+  State_47211_Desc = {
     Text = "deprimierte Persönlichkeit: Reduziert die Arithmetica-Kosten der [DescArg1] Karten mit den höchsten Arithmetica-Kosten in der Hand um 1 Punkt und erhält temporäres <RetainIconKeywords:Behalten>. Manische Persönlichkeit: Verursacht zusätzlich [DescArg2] Schaden"
   },
-  State_47212_Name = {
+  State_47212_Desc = {
     Text = "Lässt „24“ zwischen depressiver und manischer Persönlichkeit wechseln und löst je nach aktueller Domäne und Persönlichkeit zusätzliche Effekte aus"
   },
-  State_47216_Name = {
+  State_47216_Desc = {
     Text = "Wechsle zu depressiv. Tiefsee-Manie：+ [StateArg4]% <TentacleInjurieIconKeywords:Tentakelschaden> und 30% Schaden <IntoxicationIconKeywords:Vergiftung> an alle Feinde"
   },
-  State_47217_Name = {
+  State_47217_Desc = {
     Text = "Wechsel zu depressiver Persönlichkeit. Chaos·Manie: Verursacht 3-mal Schaden, erhöht den gesamten Schaden von „24“ um [StateArg2] Punkte"
   },
-  State_47218_Name = {
-    Text = "Wechsel zu manischer Persönlichkeit. Hyperdimensionale Depression: Füge 2 \"Inspiration\" zu deiner Hand hinzu, reduziere das Ziel temporär um [Power:StateArg8] Punkte <PowerIconKeywords:Stärke>"
+  State_47218_Desc = {
+    Text = "Wechsel zu manischer Persönlichkeit. Hyperdimensionale Depression: Füge 2 \"Inspiration\" zu deiner Hand hinzu, reduziere das Ziel temporär um [Power:StateArg8] Punkte <ExhaustionIconKeywords:Stärke>"
   },
-  State_47222_Name = {
+  State_47222_Desc = {
     Text = "deprimierte Persönlichkeit: Reduziert die Arithmetica-Kosten der [DescArg1] Karten mit den höchsten Arithmetica-Kosten in der Hand um 1 Punkt und erhält temporäres <RetainIconKeywords:Behalten>. <AwakerCard_24Lost:Manische Persönlichkeit: Verursacht zusätzlich [DescArg2] Schaden>"
   },
-  State_47224_Name = {
+  State_47224_Desc = {
     Text = "deprimierte Persönlichkeit: Lässt auch andere Erwecker [DescArg1]-fachen Aliemus erhalten. <AwakerCard_24Lost:Manische Persönlichkeit: Erhält zusätzlich [DescArg2]-fachen Aliemus>"
   },
-  State_47228_Name = {
+  State_47228_Desc = {
     Text = "<AwakerCard_24Lost:deprimierte Persönlichkeit: Lässt auch andere Erwecker [DescArg1]-fachen Aliemus erhalten.> Manische Persönlichkeit: Erhält zusätzlich [DescArg2]-fachen Aliemus"
   },
-  State_47229_Name = {
+  State_47229_Desc = {
     Text = "<AwakerCard_24Lost:deprimierte Persönlichkeit: Reduziert die Arithmetica-Kosten der [DescArg1] Karten mit den höchsten Arithmetica-Kosten in der Hand um 1 Punkt und erhält temporäres <RetainIconKeywords:Behalten>.> Manische Persönlichkeit: Verursacht zusätzlich [DescArg2] Schaden"
   },
   State_47451_Name = {
     Text = "Ryker Posse deaktiviert Schicksrad Effekt"
   },
-  State_47485_Name = {
+  State_47485_Desc = {
     Text = "deprimierte Persönlichkeit: Reduziert die Arithmetica-Kosten der [DescArg1] Karten mit den höchsten Arithmetica-Kosten in der Hand um 2 Punkte und erhält temporäres <RetainIconKeywords:Behalten>. Manische Persönlichkeit: Verursacht zusätzlich [DescArg2] Schaden"
   },
-  State_47486_Name = {
+  State_47486_Desc = {
     Text = "deprimierte Persönlichkeit: Reduziert die Arithmetica-Kosten der [DescArg1] Karten mit den höchsten Arithmetica-Kosten in der Hand um 2 Punkte und erhält temporäres <RetainIconKeywords:Behalten>. <AwakerCard_24Lost:Manische Persönlichkeit: Verursacht zusätzlich [DescArg2] Schaden>"
   },
-  State_47488_Name = {
+  State_47488_Desc = {
     Text = "deprimierte Persönlichkeit: Erhält zusätzlich <Energy: [DescArg1]> Punkte Aliemus. Manische Persönlichkeit: Erhält zusätzlich [DescArg2] Schild"
   },
-  State_47489_Name = {
+  State_47489_Desc = {
     Text = "<AwakerCard_24Lost:deprimierte Persönlichkeit: Reduziert die Arithmetica-Kosten der [DescArg1] Karten mit den höchsten Arithmetica-Kosten in der Hand um 2 Punkte und erhält temporäres <RetainIconKeywords:Behalten>.> Manische Persönlichkeit: Verursacht zusätzlich [DescArg2] Schaden"
   },
-  State_47492_Name = {
+  State_47492_Desc = {
     Text = "deprimierte Persönlichkeit: Erhält zusätzlich <Energy: [DescArg1]> Punkte Aliemus. <AwakerCard_24Lost:Manische Persönlichkeit: Verursacht zusätzlich [DescArg2] Schaden>"
   },
-  State_47493_Name = {
+  State_47493_Desc = {
     Text = "deprimierte Persönlichkeit: Erhält zusätzlich <Energy: [DescArg1]> Punkte Aliemus. Manische Persönlichkeit: Verursacht zusätzlich [DescArg2] Schaden"
   },
-  State_47494_Name = {
+  State_47494_Desc = {
     Text = "deprimierte Persönlichkeit: Lässt auch andere Erwecker [DescArg1]-fachen Aliemus erhalten, <WeaknessIconKeywords:Schwäche> für alle Feinde für [DescArg3] Runden. Manische Persönlichkeit: Erhält zusätzlich [DescArg2]-fachen Aliemus, <VulnerabilityIconKeywords:Verwundbar> für alle Feinde für [DescArg3] Runden"
   },
-  State_47495_Name = {
+  State_47495_Desc = {
     Text = "deprimierte Persönlichkeit: Lässt auch andere Erwecker [DescArg1]-fachen Aliemus erhalten, <WeaknessIconKeywords:Schwäche> für alle Feinde für [DescArg3] Runden. <AwakerCard_24Lost:Manische Persönlichkeit: Erhält zusätzlich [DescArg2]-fachen Aliemus, Verwundbar für alle Feinde für [DescArg3] Runden>"
   },
-  State_47496_Name = {
+  State_47496_Desc = {
     Text = "<AwakerCard_24Lost:deprimierte Persönlichkeit: Lässt auch andere Erwecker [DescArg1]-fachen Aliemus erhalten, Schwäche für alle Feinde für [DescArg3] Runden.> Manische Persönlichkeit: Erhält zusätzlich [DescArg2]-fachen Aliemus, <VulnerabilityIconKeywords:Verwundbar> für alle Feinde für [DescArg3] Runden"
   },
-  State_47498_Name = {
+  State_47498_Desc = {
     Text = "<AwakerCard_24Lost:deprimierte Persönlichkeit: Erhält zusätzlich [DescArg1] Punkte Aliemus.> Manische Persönlichkeit: Verursacht zusätzlich [DescArg2] Schaden"
   },
-  State_47499_Name = {
+  State_47499_Desc = {
     Text = "<AwakerCard_24Lost:deprimierte Persönlichkeit: Erhalte zusätzlich [DescArg1] Punkte Aliemus.>Manische Persönlichkeit: Erhalte zusätzlich [DescArg2] Schild"
   },
-  State_47500_Name = {
+  State_47500_Desc = {
     Text = "deprimierte Persönlichkeit: Erhält zusätzlich <Energy: [DescArg1] > Punkte Aliemus. <AwakerCard_24Lost:Manische Persönlichkeit: Erhält zusätzlich [DescArg2] Schild>"
   },
   State_47517_Desc = {
-    Text = "<PVPWeaponKeywords:wheel of destiny>: Am Ende des Zuges, verworfen Sie [StateArg1] Karten von anderen Erweckern. Wenn das Verwerfen erfolgreich ist, ziehen Sie [StateArg2] Karten."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Am Ende der Runde werden [StateArg1] Karten anderer Erwecker abgeworfen. Falls das Abwerfen erfolgreich war, werden [StateArg2] Karten gezogen."
   },
   State_47517_Name = {
     Text = "Entschlossenheit des Silberkabeljaus"
@@ -14560,7 +14772,7 @@ Unsere Seite
     Text = "Silberkabeljaus Entschlossenheit Zähler__„Dev Only\""
   },
   State_47528_Desc = {
-    Text = "In dieser Runde verursacht „Schlag \" +[DescArg1] % Schaden. <PVPPenetrateKeywords:Durchstechen>."
+    Text = "In dieser Runde verursacht „Schlag“ beim Spielen außerdem 50 % Schaden an der Einheit dahinter."
   },
   State_47528_Name = {
     Text = "Nachglühen"
@@ -14667,19 +14879,19 @@ Unsere Seite
   State_47873_Name = {
     Text = "<PVPVulnerabilityIconColour:Bluten>"
   },
-  State_47887_Name = {
+  State_47887_Desc = {
     Text = "Erhalte unterschiedliche Effekte basierend auf der aktuellen Teamdomäne"
   },
-  State_47888_Name = {
+  State_47888_Desc = {
     Text = "Caro: „24\" pro verbrauchtem Punkt Arithmetica <EmbryoFusionIconKeywords:Embryofusion> +[Blood:DescArg1], erhält [StateArg3] Punkte <PowerIconKeywords:Stärke>, „24\" Verherrlichung genießt zusätzlich 300% Stärke-Bonus"
   },
-  State_47889_Name = {
-    Text = "Aequor: Der Schaden „24“ erhält einen [StateArg2]% <TentacleInjurieIconKeywords:Tentakelschaden>-Bonus und fügt <IntoxicationIconKeywords:Gift> in Höhe von 10% des verursachten Schadens zu. Das Exaltieren von „24“ kann [StateArg6]% <IntoxicationIconKeywords:Gift> bei Feinden auslösen."
+  State_47889_Desc = {
+    Text = "Aequor: Der Schaden von „24 \" profitiert von [StateArg2] % <TentacleInjurieIconKeywords:Tentakelschaden>-Bonus und verursacht <IntoxicationIconKeywords:Gift> in Höhe von 10% des verursachten Schadens. Die Verherrlichung von „24\" kann beim Feind [StateArg6] % <IntoxicationIconKeywords:Gift> auslösen"
   },
-  State_47892_Name = {
+  State_47892_Desc = {
     Text = "Chaos: Krit. Rate und Krit. Schaden von „24 \" +[StateArg4] %. Jedes Mal, wenn die Posse verwendet wird, erhöht sich der Gesamtschaden der Verherrlichung von „24\" um [StateArg1] %"
   },
-  State_47894_Name = {
+  State_47894_Desc = {
     Text = "Ultra: Der Schaden von „24“ erhält [StateArg5]% <RetaliateIconKeywords:Schaden> Bonus. Am Ende der Runde wird 1 „Inspiration“ in den Ablagestapel gemischt, Handkartenlimit +2"
   },
   State_48009_Desc = {
@@ -14715,16 +14927,16 @@ Unsere Seite
   State_48013_Name = {
     Text = "<CardKeyWord:Orison:Fortgeschrittenes Ensemble>"
   },
-  State_48019_Name = {
+  State_48019_Desc = {
     Text = "<CardKeyWord:Simulation>"
   },
-  State_48020_Name = {
+  State_48020_Desc = {
     Text = "<CardKeyWord:Geburt einer Seele>"
   },
-  State_48021_Name = {
+  State_48021_Desc = {
     Text = "<CardKeyWord:Nebelgestalt>"
   },
-  State_48078_Name = {
+  State_48078_Desc = {
     Text = "<CardKeyWord:Sternen-Mimikry>"
   },
   State_48099_Desc = {
@@ -14759,13 +14971,13 @@ Unsere Seite
     Text = "Spiegelbild"
   },
   State_48140_Desc = {
-    Text = "Zu Beginn der Erkundung wechselt „24“ in den Zustand der deprimierten Persönlichkeit.\n<School_1:Chaos: Depression>: Erhält <Posse:[StateArg1]> Keyflare, der nächste Schlüssel wirkt 2 Mal.\n<School_1:Chaos: Manie>: Verursacht 3-mal Schaden und erhöht den gesamten Schaden von „24“ um [StateArg2].\n<School_2:Aequor: Depression>: Fügt dem Ziel für 2 Runden <WeaknessIconKeywords:Symptom: Schwäche> und <VulnerabilityIconKeywords:Verwundbar> zu und erzeugt 1 Tentakel mit <TentacleInjurieIconKeywords:Tentakelschaden> +[StateArg3].\n<School_2:Aequor: Manie>: Dieser Schaden profitiert von [StateArg4]% <TentacleInjurieIconKeywords:Tentakelschaden> Bonus und fügt allen Feinden 30% Schaden als <IntoxicationIconKeywords:Gift> zu.\n<School_3:Caro: Depression>: <EmbryoFusionIconKeywords:Embryofusion> +[Blood:StateArg5], sammelt [StateArg6] Blutroter Ofen.\n<School_3:Caro: Manie>: Schaden profitiert von 6-fachem <PowerIconKeywords:STR> Bonus und fügt dem Ziel 200% Schaden als <BleedingIconKeywords:Bluten> zu, erhalte [StateArg7] <PowerIconKeywords:STR>.\n<School_4:Ultra: Depression>: Füge 2 „Einblick“-Karten zur Hand hinzu und reduziere das <PowerIconKeywords:STR> des Ziels vorübergehend um [StateArg8].\n<School_4:Ultra: Manie>: Erhalte <RetaliateIconKeywords:Gegenangriff> in Höhe von 15% des verursachten Schadens und füge dann anderen Feinden den gleichen Betrag als <RealDamage:Festgesetzter Schaden> zu. Für jede in dieser Runde gespielte „Einblick“-Karte erhöht sich dieser Schaden um [StateArg9], maximal um [StateArg10]."
+    Text = "Zu Beginn der Erkundung wechselt “24“ in den Zustand der depressiven Persönlichkeit. \n<School_1:Chaos·Depression>: Erhält <Posse:[StateArg1]> Punkte Silberschlüssel-Energie, der nächste Schlüssel wirkt 2 Mal. \n<School_1:Chaos·Manie>: Verursacht 3-mal Schaden und erhöht den gesamten Schaden von “24“ um [StateArg2] Punkte. \n<School_2:Aequor·Depression>: <WeaknessIconKeywords:Schwäche> und <VulnerabilityIconKeywords:Verwundbarkeit> des Ziels für 2 Runden, erzeugt 1 Tentakel, <TentacleInjurieIconKeywords:Tentakelschaden> + [StateArg3]. \n<School_2:Aequor·Manie>: Dieser Schaden profitiert von [StateArg4]% <TentacleInjurieIconKeywords:Tentakelschaden> Bonus und fügt allen Feinden 30% Schaden von <IntoxicationIconKeywords:Vergiftung> zu. \n<School_3:Fleisch·Depression>: <EmbryoFusionIconKeywords:Embryofusion> +[Blood:StateArg5]%, sammelt [StateArg6] Punkte Rückmeldung des Blutroten Ofens. \n<School_3:Fleisch·Manie>: Schaden profitiert von 5-fachem <PowerIconKeywords:Macht> Bonus und fügt dem Ziel 200% Schaden von <BleedingIconKeywords:Bluten> zu, erhalte [StateArg7] Punkte <PowerIconKeywords:Macht>. \n<School_4:Ultra·Depression>: Füge 2 “Inspiration“ zu deiner Hand hinzu, reduziere das Ziel <ExhaustionIconKeywords:Macht> vorübergehend um [StateArg8] Punkte. \n<School_4:Ultra·Manie>: Erhalte 15% des verursachten Schadens als <RetaliateIconKeywords:Gegenangriff> und füge dann anderen Feinden den gleichen Betrag von <FixedDamage:Festgesetzter Schaden> zu. Für jede ausgespielte “Inspiration“ in dieser Runde erhöht sich dieser Schaden in dieser Runde um [StateArg9] Punkte, maximal um [StateArg10] Punkte."
   },
   State_48140_Name = {
     Text = "Grenzgebiet und Persönlichkeitseffekt"
   },
   State_48141_Desc = {
-    Text = "<School_1:Chaos>: Kritische Rate und kritischer Schaden von „24„ +[StateArg4]%. Jedes Mal, wenn die Posse verwendet wird, erhöht sich der Gesamtschaden der Verherrlichung von „24„ um [StateArg1]%.\n<School_2:Aequor>: „24„ Schaden profitiert von [StateArg2]% <TentacleInjurieIconKeywords:Tentakelschaden> und verursacht 10% des Schadens als <IntoxicationIconKeywords:Gift>. Das Exaltieren von „24„ kann beim Feind 50% <IntoxicationIconKeywords:Gift> auslösen.\n<School_3:Fleisch>: „24„ erhält für jeden verbrauchten Punkt Arithmetica <EmbryoFusionIconKeywords:Embryofusion> +[Blood:5], und erhält [StateArg3] Punkte <PowerIconKeywords:Macht>. Ihre Verherrlichung profitiert von einem zusätzlichen 300% Macht-Bonus.\n<School_4:Ultra>: Der Schaden von „24„ erhält [StateArg5]% <RetaliateIconKeywords:Gegenangriff> Bonus. Am Ende der Runde wird 1 „Einblick„ in den Ablagestapel gemischt, Handkartenlimit +2."
+    Text = "<School_1:Chaos>: Die kritische Trefferchance und der kritische Schaden von „24“ +[StateArg4]%. Jedes Mal, wenn der Schlüsselbefehl verwendet wird, erhöht sich der finale Schaden von „24“ Exaltieren um [StateArg1]%.\n<School_2:Aequor>: Der von „24“ verursachte Schaden profitiert von [StateArg2]% <TentacleInjurieIconKeywords:Tentakelschaden>-Bonus und verursacht 10% des Schadens als <IntoxicationIconKeywords:Gift>. Das Exaltieren von „24“ kann beim Feind 50% <IntoxicationIconKeywords:Gift> auslösen.\n<School_3:Fleisch>: Für jeden verbrauchten Punkt Arithmetica <EmbryoFusionIconKeywords:Embryofusion> +[Blood:DescArg1] erhält „24“ [StateArg3] Punkte <PowerIconKeywords:Stärke>. Das Exaltieren von „24“ profitiert zusätzlich von einem 300%igen Stärke-Bonus.\n<School_4:Überdimensional>: Der von „24“ verursachte Schaden profitiert von [StateArg5]% <RetaliateIconKeywords:Vergeltung>-Schadensbonus. Am Ende des Zuges wird 1 „Inspiration“ in den Ablagestapel gemischt, und das Handkartenlimit erhöht sich um 2."
   },
   State_48141_Name = {
     Text = "Reichseffekt"
@@ -14822,7 +15034,7 @@ Unsere Seite
     Text = "Erhöhter Kampfeswille"
   },
   State_49109_Desc = {
-    Text = "Karte erhält <RetainIconKeywords:Behalten>, wenn sie am Ende des Zuges auf der Hand ist, erhält man 1 ursprüngliche Kopie dieser Befehlskarte mit <DepleteIconKeywords:Verbrauchen>."
+    Text = "Karte erhält Behalten, wenn sie am Ende des Zuges auf der Hand ist, erhält man 1 ursprüngliche Kopie dieser Befehlskarte mit Verbrauchen."
   },
   State_49109_Name = {
     Text = "<Rune_20_High:Geburt>"
@@ -14845,7 +15057,7 @@ Unsere Seite
   State_49149_WeaponDesc = {
     Text = "Nach dem Ausspielen wird sie dauerhaft entfernt"
   },
-  State_49207_Name = {
+  State_49207_Desc = {
     Text = "erhalte 100 Schlüsselenergie"
   },
   State_49225_Desc = {
@@ -15047,7 +15259,7 @@ Unsere Seite
     Text = "Jede Schicht Verzögerung erhöht die Arithmetica-Kosten der Karte um 1 Punkt"
   },
   State_49958_Desc = {
-    Text = "Beim Erleiden von Aktivem Schaden und Tentakelschaden werden die Verherrlichung und Befehlskarten des angreifenden Erweckers für 1 Runde versiegelt und 1 Stapel <ResentChainsKeywords:Kette des Grolls> wird entfernt."
+    Text = "Bei erlittenem Aktiv- oder Tentakelschaden werden die Verherrlichungs- und Befehlskarten des angreifenden Erweckers für 1 Runde versiegelt und 1 Stapelung der <ResentChainsKeywords:Kette des Grolls> entfernt."
   },
   State_49958_Name = {
     Text = "<ResentChainsKeywords1:Kette des Grolls>"
@@ -15290,7 +15502,7 @@ Unsere Seite
     Text = "<CardKeyWord:Inspiration>"
   },
   State_53673_Desc = {
-    Text = "Die Anzahl der Drüsenaufspaltungen kann bis zu 10 betragen"
+    Text = "Du kannst bis zu 10 „Drüsenteilung\" halten."
   },
   State_53673_Name = {
     Text = "Drüsensektionslimit"
@@ -15320,7 +15532,7 @@ Unsere Seite
     Text = "Knurrpsalm·Wut"
   },
   State_53759_Desc = {
-    Text = "Alle angewendeten Schilde und Lebensregeneration sowie die Senkung der <PowerIconKeywords:Stärke>-Effekte der Erwachten erhöhen sich um [DescArg1]%. „Kapitel der Blumenpracht“ erhöht die Regeneration"
+    Text = "Alle angewendeten Schilde und Lebensregeneration sowie die Senkung der <ExhaustionIconKeywords:Stärke>-Effekte der Erwachten erhöhen sich um [DescArg1]%. „Kapitel der Blumenpracht“ erhöht die Regeneration"
   },
   State_53759_Name = {
     Text = "Trauergedicht·Trauer"
@@ -15398,7 +15610,7 @@ Unsere Seite
     Text = "Ogiers Anzahl der Aktiven SCH-Instanzen +1, hält [Layer] <plural value=\"[Layer]\" singular=\"Runde\" plural=\"Runden\"> an."
   },
   State_54071_Name = {
-    Text = "Sieben Künste, Acht Tugenden"
+    Text = "Widmung der Entschlossenheit"
   },
   State_54121_Desc = {
     Text = "In diesem Kampf erhöht sich der Grundschaden der “Chaosbestie“ um [Layer] %."
@@ -15449,11 +15661,11 @@ Unsere Seite
     Text = "Verdrehtes Leichenfest"
   },
   State_54798_Desc = {
-    Text = "Alle von Erweckern verursachten Schutz und Lebensregeneration sowie die Effekte des verursachten <PowerIconKeywords:Macht> verringern sich um [StateArg1]%, die Regenerationswirkung des glänzenden Kapitels erhöht sich"
+    Text = "Alle von Erweckern verursachten Schutz und Lebensregeneration sowie die Effekte des verursachten Macht verringern sich um [StateArg1]%, die Regenerationswirkung des glänzenden Kapitels erhöht sich"
   },
   State_54798_Name = {Text = "“Ai“"},
   State_54799_Desc = {
-    Text = "Alle von Erweckern verliehenen <PowerIconKeywords:Macht>, <RetaliateIconKeywords:Theke> und <IntoxicationIconKeywords:Gift> erhöhen sich um [StateArg1]%. Die <PowerIconKeywords:Macht> des glänzenden Kapitels erhöht sich"
+    Text = "Alle von Erweckern verliehenen Macht, Theke und Gift erhöhen sich um [StateArg1]%. Die Macht des glänzenden Kapitels erhöht sich"
   },
   State_54799_Name = {
     Text = "“Furcht“"
@@ -15479,23 +15691,23 @@ Unsere Seite
   State_55113_Name = {
     Text = "Wiederbegegnung von Blume und Gedicht"
   },
-  State_55465_Name = {
+  State_55465_Desc = {
     Text = "Verbraucht [Layer] Schichten Metapher „Wut“, verursacht zusätzlichen Schaden [DescArg1] Mal"
   },
-  State_55466_Name = {
+  State_55466_Desc = {
     Text = "Verbraucht [Layer] Schichten Metapher „Trauer“, stellt <Heal:[Heal:DescArg1]> Leben wieder her"
   },
-  State_55467_Name = {
+  State_55467_Desc = {
     Text = "Verbraucht [Layer] Schichten Metapher „Furcht“, erhält zusätzlich [Power:DescArg1] <PowerIconKeywords:Kraft>"
   },
-  State_55469_Name = {
+  State_55469_Desc = {
     Text = "Verbraucht [Layer] Schichten Metapher „Freude“, erhält zusätzlich <Energy:[Energy:DescArg1]> Wahnsinn"
   },
   State_55470_Name = {
     Text = "Schädelräuber"
   },
   State_55485_Desc = {
-    Text = "Die nächsten [Layer] Karten, die Casiah spielt, erhalten Macht in Höhe von 10% ihres ANG."
+    Text = "Die nächsten [Layer] Karten, die Casiah spielt, erhalten [StateArg1] <PowerIconKeywords:STR>."
   },
   State_55485_Name = {
     Text = "Lass dich gehen und lache"
@@ -15510,16 +15722,16 @@ Unsere Seite
     Text = "Mehrere Berechnungen"
   },
   State_55489_Name = {Text = "Zeitfalte"},
-  State_55806_Name = {
+  State_55806_Desc = {
     Text = "<PoetryKeywords:Opfergabe>: Gewähre allen feindlichen Einheiten einen negativen <PVPWonderfulEffectKeywords: wunderbarer Effekt> oder gewähre allen befreundeten Einheiten einen positiven <PVPWonderfulEffectKeywords: wunderbarer Effekt> oder ziehe 1 Karte und erhalte 1 Arithmetica"
   },
-  State_55807_Name = {
+  State_55807_Desc = {
     Text = "Ziehe 1 Karte, erhalte 1 Arithmetica"
   },
-  State_55808_Name = {
+  State_55808_Desc = {
     Text = "<PoetryKeywords:Opfergabe>: Gewähre allen befreundeten Einheiten einen positiven <PVPWonderfulEffectKeywords: wunderbarer Effekt> oder ziehe 1 Karte und erhalte 1 Arithmetica"
   },
-  State_55809_Name = {
+  State_55809_Desc = {
     Text = "Gib allen Feinden negative <PVPWonderfulEffectKeywords:wunderbare Effekte>"
   },
   State_55811_Desc = {
@@ -15528,13 +15740,13 @@ Unsere Seite
   State_55811_Name = {
     Text = "<ComaColour:Wahl>"
   },
-  State_55813_Name = {
+  State_55813_Desc = {
     Text = "<PoetryKeywords:Opfergabe>: Gewähre allen feindlichen Einheiten einen negativen <PVPWonderfulEffectKeywords: wunderbarer Effekt> oder ziehe 1 Karte und erhalte 1 Arithmetica"
   },
-  State_55814_Name = {
+  State_55814_Desc = {
     Text = "<PoetryKeywords:Opfergabe>: Gewähre allen feindlichen Einheiten einen negativen <PVPWonderfulEffectKeywords: wunderbarer Effekt> oder gewähre allen befreundeten Einheiten einen positiven <PVPWonderfulEffectKeywords: wunderbarer Effekt>"
   },
-  State_55816_Name = {
+  State_55816_Desc = {
     Text = "Gib allen Verbündeten positive <PVPWonderfulEffectKeywords:wunderbare Effekte>"
   },
   State_55824_Desc = {
@@ -15582,7 +15794,7 @@ Unsere Seite
   },
   State_56030_Name = {Text = "Schnee"},
   State_56031_Desc = {
-    Text = "In dieser Runde erhältst du für jeden verursachten Schaden vorübergehend eine erhöhte kritische Rate von +[Layer] %"
+    Text = "Für jede Instanz von verursachtem Aktivem Schaden oder Tentakelschaden in diesem Zug, Temporäre Kritische Trefferquote +[Layer]%."
   },
   State_56031_Name = {
     Text = "Schmetterling"
@@ -15592,7 +15804,7 @@ Unsere Seite
   },
   State_56034_Name = {Text = "Metapher"},
   State_56208_Desc = {
-    Text = "Klagelied des Regens: Stellt <Heal:[DescArg1]> LP wieder her.\nWindespsalm: Erhält [DescArg2] <PowerIconKeywords:Stärke>.\nBlumenhymne: Gewährt allen Erweckten Körpern <Energy:10> Aliemus.\nMondhymne: Krit. Rate +30% in dieser Runde."
+    Text = "Regensang: Stellt <Heal:[DescArg1]> Lebenspunkte wieder her。  \nWindgesang: Erhält [DescArg2] Punkte <PowerIconKeywords:Macht>。  \nBlumengesang: Alle Erwecker erhalten [DescArg3] Punkte Wahnsinn。  \nMondgesang: Die kritische Trefferchance wird vorübergehend um [DescArg4]% erhöht。"
   },
   State_56208_Name = {Text = "Dichtblatt"},
   State_56330_Desc = {
@@ -15686,7 +15898,7 @@ Unsere Seite
     Text = "Blume und Gedicht"
   },
   State_56400_Desc = {
-    Text = "Nach “Schlag“ werden die eigenen “Fähigkeiten“ in der Hand nacheinander in andere “Fähigkeiten“ geändert [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
+    Text = "Wechselt nach „Schlag“ die Fertigkeiten dieses Erweckers auf deiner Hand nacheinander zu anderen Fertigkeiten: [ShowIfState:, <CardKeyWord:<SkillName3:>>→<CardKeyWord:<SkillName2:>>→<CardKeyWord:<SkillName1:>>→<CardKeyWord:<SkillName3:>>]."
   },
   State_56400_Name = {
     Text = "Blumen und Gedichte der Vergangenheit"
@@ -15734,7 +15946,7 @@ Unsere Seite
   State_57326_Name = {
     Text = "Blumen und Gedichte der Vergangenheit"
   },
-  State_57335_Name = {
+  State_57335_Desc = {
     Text = "Diese Karte erhält zusätzlichen Schaden von [DescArg1] mal Stärke"
   },
   State_57356_Name = {
@@ -15743,11 +15955,11 @@ Unsere Seite
   State_57368_Name = {
     Text = "Zustand @ Abgrundbekämpfer Rückschlagsprung"
   },
-  State_57413_Name = {
+  State_57413_Desc = {
     Text = "Jeder Schildpunkt erhöht den Schaden dieser Karte um [DescArg1]"
   },
   State_57417_Desc = {
-    Text = "Jedes Mal, wenn der Todwiderstand ausgelöst wird, füge 100% festen Gegenangriff-Schaden zu. Jedes Mal, wenn der Todwiderstand während dieses Kampfes ausgelöst wird, erhöht sich der festgesetzte Schaden um 25%"
+    Text = "Jedes Mal, wenn Todwiderstand ausgelöst wird, wird <FixedDamage:Reiner SCH> in Höhe von 100 % des Gegenangriffs zugefügt. Jedes Mal, wenn Todwiderstand in diesem Kampf ausgelöst wird, erhöht sich der <FixedDamage:Reine SCH> um 25 %."
   },
   State_57417_Name = {
     Text = "Liebeswiege"
@@ -15771,19 +15983,19 @@ Unsere Seite
     Text = "Geschenk der Blutwoge"
   },
   State_57751_Desc = {
-    Text = "Team Unique: Die Schilde des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%. Nach der Freisetzung des Bande erhalten alle Erwecker <WeaponEffect_Num:[StateArg2]%> temporäre kritische Trefferquote und kritischen Schaden, jedoch mit einem Opfer von 3% der maximalen Lebenspunkte. Wenn das aktuelle Reich “Aequor“ ist, erhöht sich der Tentakelschaden um <WeaponEffect_Num:[StateArg3]%> der ANGskraft des Ausrüsters nach der Freisetzung des Bande."
+    Text = "Team Unique: Die Schilde des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Nach der Freisetzung des Bande erhalten alle Erwecker <WeaponEffect_Num:[StateArg2]%> temporäre kritische Trefferquote und kritischen Schaden, jedoch mit einem Opfer von 3% der maximalen Lebenspunkte. Wenn das aktuelle Reich “Aequor“ ist, erhöht sich der Tentakelschaden um <WeaponEffect_Num:[StateArg3]%> der ANGskraft des Ausrüsters nach der Freisetzung des Bande."
   },
   State_57751_WeaponDesc = {
-    Text = "Der Ausrüster erhöht das Schutzschild um <WeaponEffect_Num:[StateArg1]%. Nach der Freisetzung des Bande erhalten alle Erwecker <WeaponEffect_Num:[StateArg2]%> temporäre kritische Trefferquote und kritischen Schaden, aber es werden [DescArg1] Punkte Opferritual hinzugefügt. Wenn das aktuelle Reich “Aequor“ ist, erhöht sich nach der Freisetzung des Bande der Tentakelschaden um [DescArg2] Punkte."
+    Text = "Der Ausrüster erhöht das Schutzschild um <WeaponEffect_Num:[StateArg1]%>. Nach der Freisetzung des Bande erhalten alle Erwecker <WeaponEffect_Num:[StateArg2]%> temporäre kritische Trefferquote und kritischen Schaden, aber es werden [DescArg1] Punkte Opferritual hinzugefügt. Wenn das aktuelle Reich “Aequor“ ist, erhöht sich nach der Freisetzung des Bande der Tentakelschaden um [DescArg2] Punkte."
   },
   State_57753_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Erhalte [StateArg1] Stapel von <PVPSleepKeywords:Qualitätsnap>, wenn ausgerüstet."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Bei der Ausrüstung erhältst du [StateArg1] <plural value=\"[StateArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PVPSleepKeywords:Feiner Schlaf>."
   },
   State_57753_Name = {
     Text = "Schlaf unter dem Gletscher"
   },
   State_57766_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Nach dem ersten „Erheben“ in jedem Zug, erhalte temporäre <StrongEffectKeywords:Amplifikation> +[StateArg1]."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Nach der ersten „Verherrlichung\" pro Runde erhältst du Temporär <StrongEffectKeywords:Amplifikation> +[StateArg1]."
   },
   State_57766_Name = {Text = "Hirtenstab"},
   State_57767_Desc = {
@@ -15793,7 +16005,7 @@ Unsere Seite
     Text = "Vorstellung, die nie aufhört"
   },
   State_57768_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Der Schaden von „Fähigkeit“ wird um [StateArg1]% erhöht. Nach „Erheben“ stelle [StateArg2]% der verlorenen HP wieder her."
+    Text = "<PVPWeaponKeywords:Schicksrad>: „Fähigkeit \"-Schaden +[StateArg1] %. Nach „Verherrlichung\" werden [StateArg2] % der verlorene LP wiederhergestellt."
   },
   State_57768_Name = {
     Text = "Bis der Schneeberg schmilzt"
@@ -15814,7 +16026,7 @@ Unsere Seite
     Text = "Wenn dieses Zeichen vorhanden ist, bedeutet dies, dass das Schicksalsrad gewechselt wird. Einige Logik benötigt dieses Zeichen zur Identifizierung."
   },
   State_57817_Desc = {
-    Text = "Kann nicht handeln. Am Ende der Runde Stapel - 1. Sobald die Stapel erschöpft sind, <StrongEffectKeywords:Amplifikation> +5. Kann nicht aufgelöst werden. Das Ändern des Rads des Schicksals entfernt den Zustand Qualitätsnap."
+    Text = "Kann nicht handeln, Stapelungen –1 am Rundenende. Bei Verbrauch aller Stapelungen <StrongEffectKeywords:Amplifikation> +5, kann nicht aufgelöst werden. Wechsel des Schicksrads verliert den Zustand des Feinen Schlafs."
   },
   State_57817_Name = {
     Text = "Feiner Schlaf"
@@ -15863,7 +16075,7 @@ Unsere Seite
     Text = "Schutz der göttlichen Mutter"
   },
   State_57976_Desc = {
-    Text = "„Sohn der Dunkelheit“ führt eine Erzwungene Fusion durch und verursacht festgesetzten Schaden an „Anfang des Vergessens“, der dem 3-fachen seines aktuellen Lebens entspricht"
+    Text = "„Sohn der Dunkelheit\" führt Erzwungene Fusion aus und fügt „Vergessener Beginn\" <FixedDamage:Reinen SCH> in Höhe des Dreifachen seiner aktuellen LP zu."
   },
   State_57976_Name = {Text = "Opfergabe"},
   State_58051_Desc = {
@@ -15897,10 +16109,10 @@ Unsere Seite
     Text = "In diesem Level wird die kritische Rate um [Layer]% erhöht"
   },
   State_58259_Desc = {
-    Text = "Team Unique: Die kritische Rate des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%. Nach dem Töten eines Feindes erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Schwarzes Mal, maximal 3 Mal während der Erkundung. Nach 3 Auslösungen erhöht sich die kritische Rate des Ausrüsters in dieser Erkundung dauerhaft um <WeaponEffect_Num:[StateArg3]%."
+    Text = "Team Unique: Die kritische Rate des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Nach dem Töten eines Feindes erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Schwarzes Mal, maximal 3 Mal während der Erkundung. Nach 3 Auslösungen erhöht sich die kritische Rate des Ausrüsters in dieser Erkundung dauerhaft um <WeaponEffect_Num:[StateArg3]%>."
   },
   State_58259_WeaponDesc = {
-    Text = "Die kritische Trefferquote des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Nach dem Töten eines Feindes erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte schwarzes Mal, maximal 3 Mal während der Erkundung ([DescArg1]/3). Nach 3 Mal erhöht sich die kritische Trefferquote des Ausrüsters dauerhaft um <WeaponEffect_Num:[StateArg3]%> in dieser Erkundung."
+    Text = "Die kritische Trefferquote des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Nach dem Töten eines Feindes erhält der Ausrüster <WeaponEffect_Num:[DescArg2]> Punkte schwarzes Mal, maximal 3 Mal während der Erkundung ([DescArg1]/3). Nach 3 Mal erhöht sich die kritische Trefferquote des Ausrüsters dauerhaft um <WeaponEffect_Num:[StateArg3]%> in dieser Erkundung."
   },
   State_58297_Desc = {
     Text = "Ryker erhält [DescArg3] Schwarze Imprägnierung(en), wenn er einen Feind tötet, maximal 5 Mal pro Erkundung.([DescArg1] /5)\nDurch den Kampf erhält man 50/125/250 Schwarze Imprägnierungen, das Schöpfungslimit erhöht sich um 1. Am Ende des Kampfes wähle ein „Das Erbe des Chaos \" und füge es der Reliktliste hinzu.(Bereits erhalten: [DescArg2] Schwarze Imprägnierungen)"
@@ -15937,13 +16149,13 @@ Unsere Seite
   State_58947_Desc = {
     Text = "In diesem Level wird die kritische Rate um [Layer]% erhöht"
   },
-  State_59078_Name = {
+  State_59078_Desc = {
     Text = ", kann 1 Mal verwendet werden"
   },
-  State_59079_Name = {
+  State_59079_Desc = {
     Text = ", kann 2 Mal verwendet werden"
   },
-  State_59080_Name = {
+  State_59080_Desc = {
     Text = ",kann 3 Mal verwendet werden"
   },
   State_59117_Desc = {
@@ -16003,7 +16215,7 @@ Unsere Seite
   State_59439_Name = {
     Text = "Wenn ein bestimmter Zustand vorhanden ist, wird der erlittene Schaden verdoppelt"
   },
-  State_59519_Name = {
+  State_59519_Desc = {
     Text = "Wähle eine Befehlskarte aus dem Ablagestapel oder aus dem Nachziehstapel und füge sie deiner Hand hinzu, während ihr Arithmetica-Verbrauch auf 0 gesetzt wird"
   },
   State_59520_Desc = {
@@ -16012,7 +16224,7 @@ Unsere Seite
   State_59520_Name = {
     Text = "<WhiteQuality:Wissen>"
   },
-  State_59521_Name = {
+  State_59521_Desc = {
     Text = "Verliere 10% aktuelles Leben ([DescArg1])"
   },
   State_59522_Desc = {
@@ -16021,11 +16233,11 @@ Unsere Seite
   State_59522_Name = {
     Text = "<WhiteQuality:Freude>"
   },
-  State_59525_Name = {
+  State_59525_Desc = {
     Text = "Die zugehörige Erwachte der Befehlskarte erhält 50 Wahnsinnspunkte"
   },
   State_59526_Desc = {
-    Text = "Nach dem Spielen fülle die Handkarten mit einer ursprünglichen Kopie, die <NothingnessIconKeywords: Nichtigkeit> und <DepleteIconKeywords: Verbrauch> hat. Die Prägung in diesem Kampf wird unwirksam"
+    Text = "Nach dem Spielen fülle die Handkarten mit einer ursprünglichen Kopie, die <RetainIconKeywords: Nichtigkeit> und <DepleteIconKeywords: Verbrauch> hat. Die Prägung in diesem Kampf wird unwirksam"
   },
   State_59526_Name = {
     Text = "<WhiteQuality:Fortpflanzung>"
@@ -16033,7 +16245,7 @@ Unsere Seite
   State_59534_Name = {
     Text = "Wenn dieses Zeichen vorhanden ist, bedeutet es, dass diese Karte das Auslösen von Phantasma verbietet."
   },
-  State_59560_Name = {
+  State_59560_Desc = {
     Text = "Wähle eine Karte, die drei Grundmarkierungen erhalten hat, um sie in die Hand zu nehmen"
   },
   State_59671_Desc = {
@@ -16049,15 +16261,15 @@ Unsere Seite
     Text = "Beim Aufnehmen verliere alle anderen Relikte und erhalte zufällig 2 goldene Relikte"
   },
   State_59878_Desc = {
-    Text = "Am Ende der Runde reduziere zusätzlich 1 Stapelung von „Chaos \" und erhalte [StateArg1] <PowerIconKeywords:Stärke>. Die LP der nachfolgend beschworenen Klone von „ N\" erhöhen sich um 200%, und nach dem Tod reduziert „ N \" nicht mehr die Stapelungen von „Chaos\" und erhält keine <PowerIconKeywords:Stärke> mehr."
+    Text = "Am Ende der Runde reduziere zusätzlich 1 Schicht “Chaos“ und erhalte [StateArg1] <PowerIconKeywords:Stärke>. Die Lebenspunkte der nachfolgenden Klone von “N“ erhöhen sich um 200%, und nach dem Tod reduziert “N“ nicht mehr die Schichten von “Chaos“ und erhält <PowerIconKeywords:Stärke>."
   },
   State_59878_Name = {
     Text = "Chaos-Ankunft"
   },
-  State_59991_Name = {
+  State_59991_Desc = {
     Text = ", diese Karte kann beim Ausspielen maximal 5 Schichten <EnergyStorageKeywords:Aufladung> verbrauchen"
   },
-  State_59993_Name = {
+  State_59993_Desc = {
     Text = "Stelle 10% des verlorenen Lebens wieder her ([DescArg1])"
   },
   State_60000_Desc = {
@@ -16070,7 +16282,7 @@ Unsere Seite
     Text = "Zu Beginn des Zuges des Spielers wird zufällig eine seiner Handkarten die Rechenleistung in diesem Zug auf 3 ändern. Nach dem Tod verliert dieser Effekt seine Wirkung und reduziert die Rechenleistung aller Karten des Täters in diesem Zug um 1"
   },
   State_60028_Name = {Text = "Wahnkäfig"},
-  State_60044_Name = {
+  State_60044_Desc = {
     Text = "Verbraucht nach [Layer] Anwendungen"
   },
   State_60083_Desc = {
@@ -16126,7 +16338,7 @@ Unsere Seite
     Text = "Verursachter Gesamtschaden um [DescArg1] % reduziert"
   },
   State_60106_Desc = {
-    Text = "Nach Rundenbeginn ändert sich der Arithmetica-Verbrauch einer zufälligen Handkarte auf 3 und wird am Rundenende wiederhergestellt"
+    Text = "Zu Zugbeginn ändern sich die Arithmetica-Kosten einer zufälligen Handkarte zu 3 und werden am Zugende zurückgesetzt."
   },
   State_60106_Name = {Text = "Wahnkäfig"},
   State_60112_Desc = {
@@ -16228,7 +16440,7 @@ Unsere Seite
   State_60265_Name = {
     Text = "<BleedingColour: Hämolyse>"
   },
-  State_60279_Name = {
+  State_60279_Desc = {
     Text = "Diese Karte wird am Ende der Runde verbraucht"
   },
   State_60284_Desc = {
@@ -16265,10 +16477,10 @@ Unsere Seite
     Text = "Nach der Freisetzung von Wahnsinn in dieser Runde wird 5% ( [DescArg1] ) verlorenes Leben wiederhergestellt"
   },
   State_60315_Name = {Text = "Requiem"},
-  State_60336_Name = {
+  State_60336_Desc = {
     Text = "Nach dem Ausspielen erhalte 1 Punkt Arithmetica und ziehe 1 Karte, jedoch wird diese Karte verbraucht"
   },
-  State_60339_Name = {
+  State_60339_Desc = {
     Text = "Nach dem Ausspielen erhalte 1 Rechenleistung und ziehe 1 Karte, jedoch wird diese Karte verbraucht"
   },
   State_60367_Desc = {
@@ -16361,7 +16573,7 @@ Unsere Seite
     Text = "Wille zum Leben"
   },
   State_60491_Desc = {
-    Text = "Alle Erwachten haben 50% weniger Wahnsinn, am Ende der Runde erhalten sie 1 Schicht “<DarkEgo:Dunkle Seite des Selbst>“: Zu Beginn der Runde erhalten alle Erwachten 3 Wahnsinn."
+    Text = "Alle Erwachten haben 50% weniger Wahnsinn, am Ende der Runde erhalten sie 1 Schicht “Dunkle Seite des Selbst“: Zu Beginn der Runde erhalten alle Erwachten 3 Wahnsinn."
   },
   State_60491_Name = {
     Text = "Mutterbaumritual"
@@ -16416,14 +16628,14 @@ Unsere Seite
   State_60543_Name = {
     Text = "Lichtkernflamme"
   },
-  State_60554_Name = {
+  State_60554_Desc = {
     Text = "<HuihuanbKeywords:Echo-Ton>"
   },
-  State_60558_Name = {
+  State_60558_Desc = {
     Text = "<HuihuanbKeywords:Echo-Ton>"
   },
   State_60562_Desc = {
-    Text = "Nach dem Ausspielen wirkt sie 2 Mal und wird zu „Ladende Melodie“"
+    Text = "Nach dem Ausspielen wirkt sie 2 Mal und wird zu „<HuihuanaKeywords:Rondino>“."
   },
   State_60562_Name = {
     Text = "<HuihuanaKeywords:Echo-Ton>"
@@ -16438,12 +16650,12 @@ Unsere Seite
     Text = "Nach dem Spielen erhält Hameln 3 Punkte Aelius"
   },
   State_60567_Name = {
+    Text = "<XushiBKeywords:Kraftvolle Musik>"
+  },
+  State_60568_Desc = {
     Text = "<XushiAKeywords:Kraftvolle Musik>"
   },
-  State_60568_Name = {
-    Text = "<XushiAKeywords:Kraftvolle Musik>"
-  },
-  State_60569_Name = {
+  State_60569_Desc = {
     Text = "<XushiBKeywords:Kraftvolle Musik>"
   },
   State_60570_Desc = {
@@ -16452,7 +16664,7 @@ Unsere Seite
   State_60570_Name = {
     Text = "<XushiBKeywords:Kraftvolle Musik>"
   },
-  State_60571_Name = {
+  State_60571_Desc = {
     Text = "<HuihuanaKeywords:Echo-Ton>"
   },
   State_60576_Desc = {
@@ -16478,7 +16690,7 @@ Unsere Seite
     Text = "Nach dem Ende der Runde erhält der Ausrüster 5 Punkte Wahnsinn. Nachdem der Ausrüster Exaltieren freisetzt, erhöht sich die kritische Rate, der kritische Schaden, das Schild und die Lebensregeneration der nächsten Befehlskarte des Ausrüsters in dieser Runde um <WeaponEffect_Num:[StateArg1]%>"
   },
   State_60898_Desc = {
-    Text = "Beim Erleiden von Aktivem Schaden und Tentakelschaden werden die Verherrlichung und Befehlskarten des angreifenden Erweckers für 1 Runde versiegelt und 1 Stapel <ResentChainsKeywords:Kette des Grolls> wird entfernt."
+    Text = "Bei erlittenem Aktiv- oder Tentakelschaden werden die Verherrlichungs- und Befehlskarten des angreifenden Erweckers für 1 Runde versiegelt und 1 Stapelung der <ResentChainsKeywords:Kette des Grolls> entfernt."
   },
   State_60898_Name = {
     Text = "<ResentChainsKeywords1:Kette des Grolls>"
@@ -16496,7 +16708,7 @@ Unsere Seite
     Text = "Laternenheiligtum"
   },
   State_60953_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: \"Wahnsinns-Exaltation\" fügt allen feindlichen Zielen [StateArg1] Schichten von <PVPSlowKeywords:Langsam> hinzu, bevor sie geworfen werden."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Vor der „Verherrlichung\" verursache [StateArg1] Stapel <PVPSlowKeywords:Stagnierung> an allen Feinden."
   },
   State_60953_Name = {
     Text = "Ewiges Requiem"
@@ -16539,7 +16751,7 @@ Unsere Seite
     Text = "Vierte Symphonie"
   },
   State_61085_Desc = {
-    Text = "Verbrauch der Rechenleistung - 2, wirkt 2 Mal nach Ausspielen, ändere zu „Kraftvolle Musik“"
+    Text = "Arithmetica-Kosten -2. Nach dem Ausspielen wirkt sie 2 Mal und wird zu „<HuihuanbKeywords:Rondino>“."
   },
   State_61085_Name = {
     Text = "<HuihuanbKeywords:Echo-Ton>"
@@ -16616,7 +16828,7 @@ Unsere Seite
   },
   State_65346_Name = {Text = "Frostfall"},
   State_65358_Desc = {
-    Text = "Team Unique: Der Grundschaden, den der Ausrüster verursacht, erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Vor der Freisetzung von Verherrlichung erhöht sich die temporäre Handgröße um +1, und der Ausrüster zieht eine Befehlskarte. Wenn das aktuelle Reich “Fleisch“ ist, erhöht sich der temporäre kritische Schaden des Ausrüsters beim Auslösen von Verschlingen um <WeaponEffect_Num:[StateArg1]%, und dieser Effekt kann pro Runde nur einmal aktiviert werden."
+    Text = "Team Unique: Der Grundschaden, den der Ausrüster verursacht, erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Vor der Freisetzung von Verherrlichung erhöht sich die temporäre Handgröße um +1, und der Ausrüster zieht eine Befehlskarte. Wenn das aktuelle Reich “Fleisch“ ist, erhöht sich der temporäre kritische Schaden des Ausrüsters beim Auslösen von Verschlingen um <WeaponEffect_Num:[StateArg1]%>, und dieser Effekt kann pro Runde nur einmal aktiviert werden."
   },
   State_65358_WeaponDesc = {
     Text = "Der Grundschaden des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]>. Vor der Freisetzung der Verherrlichung erhöht sich die temporäre Handgröße um 1, und der Ausrüster zieht 1 Befehlskarte. Wenn das aktuelle Reich “Fleisch“ ist, erhöht sich der temporäre kritische Schaden des Ausrüsters um <WeaponEffect_Num:[StateArg1]>, wenn er den Verschlingungseffekt auslöst, maximal einmal pro Runde."
@@ -16628,12 +16840,12 @@ Unsere Seite
     Text = "Der Grundschaden des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Zu Beginn des Kampfes erhält der Ausrüster 25 Schichten “Schnee“. Nachdem der Ausrüster eine Karte gespielt hat, erhält er 2 Punkte Aliemus und entfernt 1 Schicht. Wenn “Schnee“ vollständig entfernt ist, erhält der Ausrüster <WeaponEffect_Num:[StateArg2]%> kritische Trefferquote (aktuell verbleibende [DescArg1] Schichten Schnee)."
   },
   State_65362_Desc = {
-    Text = "Nach dem Empfang von [StateArg1] aktiven Schäden (verbleibend [Layer] Mal), friere zufällig 1 Befehlskarte in deiner Hand ein"
+    Text = "Nach Erhalt von [StateArg1] <plural value=\"[StateArg1]\" singular=\"Instanz\" plural=\"Instanzen\"> Aktivem Schaden (verbleibend: [Layer]) wird zufällig 1 Befehlskarte auf der Hand eingefroren."
   },
   State_65362_Name = {
     Text = "Frostwiederkehr"
   },
-  State_65463_Name = {
+  State_65463_Desc = {
     Text = "Erhalte 5 Punkte das schwarze Siegel"
   },
   State_65490_Desc = {
@@ -16669,21 +16881,21 @@ Unsere Seite
   State_65559_Name = {
     Text = "Urweltsplitter"
   },
-  State_65564_Name = {
+  State_65564_Desc = {
     Text = "\n<D05EX_Relic: Die Zweifel der Mitglieder der Expedition an Helot nehmen ständig zu, Sie müssen eine Wahl treffen, bevor der Feind näher kommt, um das verwirrte Team zu beruhigen>"
   },
-  State_65565_Name = {
+  State_65565_Desc = {
     Text = [[
 
 <D05EX_Relic:Ignoriere das Misstrauen der Teilnehmer und gehe weiter>]]
   },
-  State_65566_Name = {
+  State_65566_Desc = {
     Text = "\n<D05EX_Relic:Erkläre die Situation den Expeditionsteilnehmern>"
   },
-  State_65567_Name = {
+  State_65567_Desc = {
     Text = "\n<D05EX_Relic: Fesseln Sie Helot, um die Teammitglieder weiter zu schützen>"
   },
-  State_65568_Name = {
+  State_65568_Desc = {
     Text = "\n<D05EX_Relic: Einschränkung des Heloten und volle Kraftschutz der Teammitglieder mithilfe der Energie des Erweckers>"
   },
   State_65585_Desc = {
@@ -16699,7 +16911,7 @@ Unsere Seite
     Text = "Das zeitlose Schloss"
   },
   State_66306_Desc = {
-    Text = "Beim Erleiden von Aktivem Schaden und Tentakelschaden werden die Verherrlichung und Befehlskarten des angreifenden Erweckers für 1 Runde versiegelt und 1 Stapel <ResentChainsKeywords:Kette des Grolls> wird entfernt."
+    Text = "Bei erlittenem Aktiv- oder Tentakelschaden werden die Verherrlichungs- und Befehlskarten des angreifenden Erweckers für 1 Runde versiegelt und 1 Stapelung der <ResentChainsKeywords:Kette des Grolls> entfernt."
   },
   State_66306_Name = {
     Text = "<ResentChainsKeywords1:Kette des Grolls>"
@@ -16848,7 +17060,7 @@ Unsere Seite
     Text = "Fröhliche Schallplatte"
   },
   State_66561_Desc = {
-    Text = "Alle 3 Runden füge allen Feinden 1 Schicht <VulnerabilityIconKeywords:Verwundbarkeit> hinzu. Bei Schaden gegen <VulnerabilityIconKeywords:Verwundbarkeit>-Feinde verlieren diese [DescArg1] temporären <PowerIconKeywords:Stärke> (max. 3 Mal pro Runde)"
+    Text = "Alle 3 Runden füge allen Feinden 1 Schicht <VulnerabilityIconKeywords:Verwundbarkeit> hinzu. Bei Schaden gegen <VulnerabilityIconKeywords:Verwundbarkeit>-Feinde verlieren diese [DescArg1] temporären <ExhaustionIconKeywords:Stärke> (max. 3 Mal pro Runde)"
   },
   State_66561_Name = {
     Text = "Frühlinszeremonie"
@@ -16882,13 +17094,13 @@ Unsere Seite
     Text = "Träne der Sirene"
   },
   State_66703_Desc = {
-    Text = "Team Unique: Die Obergrenze der Silberschlüsselansammlung erhöht sich um 100%. Maximale Handgröße +2, kann nicht mit der von anderen Schicksalsrädern bereitgestellten Handgrößenerhöhung gestapelt werden. Die Keyflare-Regeneration des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%. Nach dem Spielen einer Karte des Ausrüsters erhöht sich in dieser Runde die Krit. Rate und der Krit. Schaden, die verursachten Schilde, Aliemus und Stärke des Ausrüsters um <WeaponEffect_Num:[StateArg2]%>, bis zu 5 Mal stapelbar."
+    Text = "Team Unique: Die Obergrenze der Silberschlüsselansammlung erhöht sich um 100%. Maximale Handgröße +2, kann nicht mit der von anderen Schicksalsrädern bereitgestellten Handgrößenerhöhung gestapelt werden. Die Keyflare-Regeneration des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Nach dem Spielen einer Karte des Ausrüsters erhöht sich in dieser Runde die Krit. Rate und der Krit. Schaden, die verursachten Schilde, Aliemus und Stärke des Ausrüsters um <WeaponEffect_Num:[StateArg2]%>, bis zu 5 Mal stapelbar."
   },
   State_66703_WeaponDesc = {
     Text = "Die Obergrenze der Silberschlüsselansammlung erhöht sich um 100%. Maximale Handgröße +2, kann nicht mit anderen durch das Schicksalsrad bereitgestellten maximalen Handgrößen gestapelt werden. Die Silberschlüsselaufladung des Ausrüsters erhöht sich um <WeaponEffect_Num:[DescArg2]>. Nachdem der Ausrüster eine Karte gespielt hat, erhöhen sich die kritische Rate und der kritische Schaden der Befehlskarten des Ausrüsters in dieser Runde sowie der verursachte Schild, Wahnsinn und Stärke um <WeaponEffect_Num:[StateArg2]%>, maximal 5 Stapel (aktuell [DescArg1] Stapel)."
   },
   State_66722_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Wenn ausgerüstet und zu Rundenbeginn, wenn es keine <PVPProtectiveKeywords:Barriere> gibt, erhalte [StateArg1] Stapel von <PVPProtectiveKeywords:Barriere>; andernfalls erhalte <StrengthenKeywords:Verbessern>."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Bei Ausrüstung und zu Rundenbeginn, wenn keine <PVPProtectiveKeywords:Barriere> vorhanden ist, erhältst du [StateArg1] <plural value=\"[StateArg1]\" singular=\"Stapelung\" plural=\"Stapelungen\"> <PVPProtectiveKeywords:Barriere>; andernfalls erhältst du <StrengthenKeywords:Verstärkung>."
   },
   State_66722_Name = {
     Text = "Unsichtbares Rad"
@@ -16980,7 +17192,7 @@ Unsere Seite
     Text = "Nicht erweckt"
   },
   State_67243_Desc = {
-    Text = "Am Ende der Runde beschwöre einen \"Gehirn im Fass\"-Klone. Wenn der \"Gehirn im Fass\"-Klone \"Trennung der Essenz\" auslöst, stiehlt er zusätzlich 5% deiner Stärke."
+    Text = "Am Ende der Runde beschwøre 1 „Gehirn im Glas Teil\". Wenn das Gehirn im Glas Teil „Intellekttrennung\" auslöst, stiehlt es zusätzlich 5% der Macht des Spielers"
   },
   State_67243_Name = {
     Text = "@1gelöstes Gewebe"
@@ -17066,7 +17278,7 @@ Unsere Seite
     Text = "<WhiteQuality:hohe Freude Prinzip>"
   },
   State_67419_Desc = {
-    Text = "Nach dem Spielen fülle die Handkarten mit einer ursprünglichen Kopie, die <NothingnessIconKeywords: Nichtigkeit> und <DepleteIconKeywords: Verbrauch> hat, ihre Arithmetica Kosten um -1 senke. Die Prägung in diesem Kampf wird unwirksam"
+    Text = "Nach dem Spielen fülle die Handkarten mit einer ursprünglichen Kopie, die <RetainIconKeywords: Nichtigkeit> und <DepleteIconKeywords: Verbrauch> hat, ihre Arithmetica Kosten um -1 senke. Die Prägung in diesem Kampf wird unwirksam"
   },
   State_67419_Name = {
     Text = "<WhiteQuality:hohe Zucht Prinzip>"
@@ -17176,7 +17388,7 @@ Unsere Seite
     Text = "Gesegnet: Omen-Ritualvogel"
   },
   State_67622_Desc = {
-    Text = "Wenn die letzte 1 Arithmetica aufgebraucht wird, gewinne 2 Arithmetica. Dies kann pro Runde maximal 2 Mal ausgelöst werden"
+    Text = "Wenn die letzte 1 Arithmetica aufgebraucht ist, erhältst du 2 Arithmetica. Löst bis zu zweimal pro Zug aus."
   },
   State_67622_Name = {
     Text = "Differenzialmotor"
@@ -17305,7 +17517,7 @@ Unsere Seite
   State_67653_Name = {
     Text = "Verlassenes Blut"
   },
-  State_67654_Name = {
+  State_67654_Desc = {
     Text = "Zusätzlich [DescArg1] Mal wirksam"
   },
   State_67656_Desc = {
@@ -17427,7 +17639,7 @@ Unsere Seite
   State_67704_Name = {
     Text = "Schleier der namenlosen Gottheit"
   },
-  State_67796_Name = {
+  State_67796_Desc = {
     Text = "<TongxiaoKeywords:Allwissenheit>：Nach Ausführung wird zurückgesetzt, erhalte <Energy:[StateArg1]> Aelius Punkte"
   },
   State_67841_WeaponDesc = {
@@ -17590,17 +17802,17 @@ Unsere Seite
   },
   State_70322_Name = {Text = "Ende"},
   State_70330_Desc = {
-    Text = "Erhalte 1 Runde „Begeisterung \"-Zustand: Schadenamplifikation des Teams um [Arg2] % erhöht."
+    Text = "Erhalte 1 Runde „Begeisterung \"-Zustand: Schadenamplifikation des Teams um [StateArg2] % erhöht."
   },
   State_70330_Name = {
     Text = "Begeisterung"
   },
   State_70346_Desc = {
-    Text = "Fügt allen Feinden [StateArg1] Runden <WeaknessIconKeywords:Schwäche> hinzu und verringert in dieser Runde ihre <PowerIconKeywords:Kraft> um [Exhaustion:StateArg3] Punkte."
+    Text = "Fügt allen Feinden [StateArg1] Runden <WeaknessIconKeywords:Schwäche> hinzu und verringert in dieser Runde ihre <ExhaustionIconKeywords:Kraft> um [Exhaustion:StateArg3] Punkte."
   },
   State_70346_Name = {Text = "Fluch"},
   State_70347_Desc = {
-    Text = "Reduziert in dieser Runde die <PowerIconKeywords:Kraft> aller Feinde um [Exhaustion:StateArg3] Punkte."
+    Text = "Reduziert in dieser Runde die <ExhaustionIconKeywords:Kraft> aller Feinde um [Exhaustion:StateArg3] Punkte."
   },
   State_70347_Name = {Text = "Fluch"},
   State_70374_Desc = {
@@ -17680,7 +17892,7 @@ Unsere Seite
     Text = "“Schlag“ verursacht Gift in Höhe von 10 %/20 % des Schadens, maximal 320/640 Schaden pro Runde."
   },
   State_70620_Desc = {
-    Text = "Wenn der Feind angreift, erleidet er einmalig festen Schaden in Höhe von 25%/50% des eigenen maximalen Lebenswerts. Dieser Schaden erhält einen Gegenangriffs-Bonus von 100%/200% und kann pro Feind und Runde maximal einmal ausgelöst werden."
+    Text = "Fügt bei gegnerischen Angriffen <FixedDamage:Reinen SCH> in Höhe von 25%/50% deiner Max LP zu. Dieser SCH profitiert von 100%/200% Gegenangriffsbonus und kann maximal einmal pro Gegner in jedem Zug ausgelöst werden."
   },
   State_70620_Name = {
     Text = "Ritualdolch"
@@ -17770,7 +17982,7 @@ Unsere Seite
     Text = "Nach Eintritt in den Hyperraum-Zug löst die erste gespielte nicht abgeleitete Befehlskarte 1/2 Mal zusätzlich aus."
   },
   State_70678_Desc = {
-    Text = "Zu Beginn des Kampfes erhält man 640 <RetaliateIconKeywords:Theke>, im Bosskampf wird der Effekt verdoppelt."
+    Text = "Zu Beginn des Kampfes erhält man 640 Theke, im Bosskampf wird der Effekt verdoppelt."
   },
   State_70681_Desc = {
     Text = "Alle Erwecker erhöhen den Basisschaden um 60%."
@@ -17846,10 +18058,10 @@ Unsere Seite
     Text = "Beim Kampfbeginn erhält der Ausrüster Wahnsinn in Höhe von <WeaponEffect_Num:[StateArg1]%> seiner Wahnsinnsregeneration (<WeaponEffect_Num:[DescArg1]>). Beim ersten Mal, wenn der Ausrüster im Kampf Exaltation einsetzt, wird dieser Effekt wiederholt."
   },
   State_70835_Desc = {
-    Text = "Team Unique: Der durch den Ausrüster verursachte Wahnsinn, das Gift und die Lebensregeneration erhöhen sich um <WeaponEffect_Num:[StateArg1]%. Nach der Freisetzung der Verherrlichung erhält der Ausrüster Wahnsinn in Höhe von <WeaponEffect_Num:[StateArg2]%> seines aktuellen Wutverbrauchs."
+    Text = "Team Unique: Der durch den Ausrüster verursachte Wahnsinn, das Gift und die Lebensregeneration erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Nach der Freisetzung der Verherrlichung erhält der Ausrüster Wahnsinn in Höhe von <WeaponEffect_Num:[StateArg2]%> seines aktuellen Wutverbrauchs."
   },
   State_70835_WeaponDesc = {
-    Text = "Der vom Ausrüster verursachte Aliemus, Gift und die Lebensregeneration erhöhen sich um <WeaponEffect_Num:[StateArg1]%. Nach der Freisetzung der Verherrlichung erhält der Ausrüster Wahnsinn in Höhe von <WeaponEffect_Num:[StateArg2]%> seines aktuellen Wutverbrauchs."
+    Text = "Der vom Ausrüster verursachte Aliemus, Gift und die Lebensregeneration erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Nach der Freisetzung der Verherrlichung erhält der Ausrüster Wahnsinn in Höhe von <WeaponEffect_Num:[StateArg2]%> seines aktuellen Wutverbrauchs."
   },
   State_70989_Desc = {
     Text = "Nach 4-maligem Auslösen von Exaltieren in einer Runde erhältst du 3/6 Arithmetica. Abklingzeit: 3 Runden."
@@ -17927,7 +18139,7 @@ Unsere Seite
     Text = "Zu Rundenbeginn erhält Liz 15 Wahnsinn. „Tanz der Vernichtung“: Die abgelegten Karten wirken zusätzlich 1 Mal. Abklingzeit: 3 Runden."
   },
   State_71178_Desc = {
-    Text = "Zu Beginn der Runde erhält Ramona 15 Wahnsinn. Jede dritte von Ramona ausgespielte Befehlskarte wirkt zusätzlich 1 Mal."
+    Text = "Zu Zugbeginn erhält Ramona 15 Aliemus. Jede 3. von Ramona gespielte Befehlskarte gewährt 1-mal einen zusätzlichen Effekt."
   },
   State_71179_Desc = {
     Text = "Zu Beginn der Runde erhält Yuwachasi 15 Wahnsinn. Der Wahnsinnsverbrauch von Yuwachasi wird um 10 reduziert. Bei jedem Auslösen einer Wahnsinnsexplosion verringert sich der Wahnsinnsverbrauch zusätzlich um 5, und pro Runde können 2 Wahnsinnsexplosionen ausgelöst werden."
@@ -17957,7 +18169,7 @@ Unsere Seite
     Text = "Zu Beginn der Runde erhält Ogier 15 Wahnsinn. Nach dem ersten Ausspielen von Ogiers „Speer der Durchdringung“ oder „Schlag“ in dieser Runde erhöhen sich die in dieser Runde erzeugten Schutzschilde und die Macht um 50 %."
   },
   State_71191_Desc = {
-    Text = "Zu Rundenbeginn erhält Ryker 15 Aliemus. Das Ergebnis des ersten Würfelergebnisses jeder Runde ist immer 6."
+    Text = "Zu Beginn der Runde erhält Ryker 15 Aliemus. Das erste Würfelergebnis jeder Runde ist stets eine 6."
   },
   State_71192_Desc = {
     Text = "Zu Beginn der Runde erhält Ring-Ramona 15 Wahnsinn. Beim ersten Auslösen von „Schleife“ pro Runde erhältst du 500 Punkte s-Energie und 1 Stufe Negentropie."
@@ -17987,7 +18199,7 @@ Unsere Seite
     Text = "Zu Rundenbeginn erhält Erika 15 Wahnsinn. Wenn Erika innerhalb einer Runde 3 Befehlskarten ausspielt, erhält sie 1 “Inspiration“ und die Stärke- und Wachsamkeitsboni von “Elektromagnetische Explosion“ in diesem Kampf werden um das 1-fache gesteigert."
   },
   State_71277_Desc = {
-    Text = "Zu Rundenbeginn erhält Casiah 15 Wahnsinn. Für jede gezogene Karte erhält Casiah 1 Punkt Wahnsinn. Wenn Casiah Wahnsinnsexplosion auslöst, verlieren alle Feinde 32 Punkte Stärke."
+    Text = "Zu Zugbeginn erhält Casiah 15 Aliemus. Das Ziehen von 1 Karte gewährt Casiah 1 Punkt Aliemus. Wenn Casiah Verherrlichung entfesselt, verlieren alle Gegner 32 STR."
   },
   State_71278_Desc = {
     Text = "Am Beginn des Zuges erhält Wenkel 15 Wahnsinn. Jedes Mal, wenn ein anderer Erwachter eine Wahnexplosion auslöst, erhält Wenkel 5 Wahnsinn-Punkte, und die Ressourcenkosten von „Geistige Rekonstruktion“ in seiner Hand werden um 1 reduziert."
@@ -17998,17 +18210,20 @@ Unsere Seite
   State_71279_Name = {
     Text = "Begeisterung"
   },
-  State_71503_Name = {
+  State_71503_Desc = {
     Text = "“Endgültige Form“: Zusätzlich 3 Karten ziehen, 3 Rechenpunkte erhalten, [DescArg1] % <IntoxicationIconKeywords:Vergiftung> bei allen Feinden auslösen, das Wahnsinnsmaximum von “Schmelzen·Puppe“ um 50 Punkte erhöhen, maximal 3-mal"
   },
   State_71581_Name = {
     Text = "Seelenschmiede-Begabung"
   },
   State_71589_Name = {
-    Text = "Aktiviere 1 Tentakel, greife den Feind an und heile 8 Punkte wieder auf."
+    Text = "Befiehl 1 Tentakel anzugreifen und stelle 8 LP wieder her."
+  },
+  State_71605_Desc = {
+    Text = "Erhalte [StateArg1] Schildpunkte"
   },
   State_71605_Name = {
-    Text = "Erhalte [StateArg1] Schildpunkte"
+    Text = "<OrangeQuality:Dimensionales Bild · Schimmer>"
   },
   State_71650_Desc = {
     Text = "Nach dem Tod wiederbeleben und unterschiedlich viele Doppelgänger beschwören, aber nach der Wiederbelebung werden keine Stärkungen oder Immunitäten gewährt. Kann noch [Layer]-mal wirken."
@@ -18125,19 +18340,19 @@ Unsere Seite
   State_72137_Name = {
     Text = "Rechenleistung voll"
   },
-  State_72206_Name = {
+  State_72206_Desc = {
     Text = "Forschungsfortschritt “[DescArg1] / 15“"
   },
-  State_72208_Name = {
+  State_72208_Desc = {
     Text = "Forschungsfortschritt “[DescArg1] / 2“"
   },
-  State_72212_Name = {
+  State_72212_Desc = {
     Text = "Forschungsfortschritt “[DescArg1] / 10“"
   },
-  State_72213_Name = {
+  State_72213_Desc = {
     Text = "Forschungsfortschritt “[DescArg1] / 30“"
   },
-  State_72220_Name = {
+  State_72220_Desc = {
     Text = "Forschungsfortschritt: “[DescArg1] / 5“"
   },
   State_73518_Desc = {
@@ -18202,28 +18417,31 @@ Unsere Seite
     Text = "Nach der Nutzung der Wahnsinnsexplosion werden die Schutzschilde und die Heilungskraft des Ausrüstenden in dieser Runde verdoppelt"
   },
   State_74012_Desc = {
-    Text = "Verursacht [StateArg1]% des maximalen Lebens aller Feinde als <RealDamage:Festgesetzter Schaden> (Minimum: [DescArg1]). Danach wird die spezielle Fähigkeit von „Schmelzen · Dor“ in „Ende“ geändert."
+    Text = "Verursacht [StateArg1]% des maximalen Lebens aller Feinde als <FixedDamage:Festgesetzter Schaden> (Minimum: [DescArg1]). Danach wird die spezielle Fähigkeit von „Schmelzen · Dor“ in „Ende“ geändert."
   },
   State_74012_Name = {
     Text = "Das Ende der Illusion"
   },
   State_74013_Desc = {
-    Text = "Verursacht [StateArg1]% der maximalen Lebenspunkte aller Feinde als <RealDamage:Festgesetzter Schaden>, dieser Schaden unterschreitet nicht 500% des eigenen maximalen Lebens. Danach wird die spezielle Fähigkeit von „Schmelzen · Dor“ in „Ende“ geändert."
+    Text = "Verursacht [StateArg1]% der maximalen Lebenspunkte aller Feinde als <FixedDamage:Festgesetzter Schaden>, dieser Schaden unterschreitet nicht 500% des eigenen maximalen Lebens. Danach wird die spezielle Fähigkeit von „Schmelzen · Dor“ in „Ende“ geändert."
   },
   State_74013_Name = {
     Text = "Das Ende der Illusion"
   },
   State_74014_Desc = {
-    Text = "Verursacht bei allen Feinden [StateArg1]% ihres maximalen Lebens als <RealDamage:Festgesetzter Schaden> (dieser Schaden liegt nicht unter 500% des eigenen maximalen Lebens) und stellt 30% der verlorenen Lebenspunkte wieder her. Danach wird die spezielle Fähigkeit von „Schmelzen · Dor“ in „Ende“ geändert."
+    Text = "Verursacht bei allen Feinden [StateArg1]% ihres maximalen Lebens als <FixedDamage:Festgesetzter Schaden> (dieser Schaden liegt nicht unter 500% des eigenen maximalen Lebens) und stellt 30% der verlorenen Lebenspunkte wieder her. Danach wird die spezielle Fähigkeit von „Schmelzen · Dor“ in „Ende“ geändert."
   },
   State_74014_Name = {
     Text = "Das Ende der Illusion"
   },
   State_74015_Desc = {
-    Text = "Verursacht bei allen Feinden [StateArg1]% ihrer maximalen Lebenspunkte als <RealDamage:Festgesetzter Schaden> (Minimum: [DescArg1]) und stellt <Heal:[Heal:DescArg2]> Lebenspunkte wieder her. Danach wird die spezielle Fähigkeit von „Schmelzen · Dor“ in „Ende“ geändert."
+    Text = "Verursacht bei allen Feinden [StateArg1]% ihrer maximalen Lebenspunkte als <FixedDamage:Festgesetzter Schaden> (Minimum: [DescArg1]) und stellt <Heal:[Heal:DescArg2]> Lebenspunkte wieder her. Danach wird die spezielle Fähigkeit von „Schmelzen · Dor“ in „Ende“ geändert."
   },
   State_74015_Name = {
     Text = "Das Ende der Illusion"
+  },
+  State_74016_Name = {
+    Text = "(Verworfen)"
   },
   State_74019_Desc = {
     Text = "Alle Erwecker erhöhen die Vergiftung, den Konter und den Basisschaden um [Layer]%."
@@ -18237,17 +18455,17 @@ Unsere Seite
   State_74142_Name = {
     Text = "Seelenschmiede-Begabung"
   },
-  State_74219_Name = {
+  State_74219_Desc = {
     Text = "Nach dem Ausspielen in die Hand zurückkehren"
   },
   State_74273_Desc = {
-    Text = "Beim aktiven Schaden von Blutkette · Helot wird zusätzlich [StateArg1] % Blutung hinzugefügt und hält [Layer] Runden lang an."
+    Text = "Wenn Helot: Kette Aktiven Schaden verursacht, wird [StateArg1]% Blutung zugefügt, die [Layer] <plural value=\"[Layer]\" singular=\"Runde\" plural=\"Runden\"> lang anhält."
   },
   State_74273_Name = {
     Text = "Blutige Fesseln"
   },
   State_74771_Desc = {
-    Text = "用于1次Exaltieren释放所需的Wahnsinn值。"
+    Text = "Die Menge an Aliemus, die benötigt wird, um einmal Verherrlichung auszulösen."
   },
   State_74771_Name = {Text = "Wutlimit"},
   State_74788_Desc = {
@@ -18262,65 +18480,65 @@ Unsere Seite
   State_74791_Name = {
     Text = "Schlüsselenergie harmonisieren"
   },
-  State_74809_Name = {
+  State_74809_Desc = {
     Text = "“Endgültige Form“: Zusätzlich 3 Karten ziehen, 3 Rechenpunkte erhalten, [DescArg1] % <IntoxicationIconKeywords:Vergiftung> bei allen Feinden auslösen, das Wahnsinnsmaximum von “Schmelzen·Puppe“ um 50 Punkte erhöhen, maximal 3-mal"
   },
-  State_74826_Name = {
-    Text = "Verursacht zufällig [DescArg1] <FixedDamage:Reinen SCH> [DescArg2] <plural value=\"[DescArg2]\" singular=\"Mal\" plural=\"Mal\"> (profitiert von 1× <PowerIconKeywords:STR>)"
+  State_74826_Desc = {
+    Text = "Verursacht zufällig [DescArg1] <FixedDamage:Reinen SCH> [DescArg2] <plural value=\"[DescArg2]\" singular=\"Mal\" plural=\"Mal\"> (profitiert von 1× STR)"
   },
-  State_74827_Name = {
+  State_74827_Desc = {
     Text = "In dieser Runde erhöhen alle Erweckten die kritische Trefferchance und den kritischen Schaden um [DescArg1]%"
   },
-  State_74828_Name = {
+  State_74828_Desc = {
     Text = "Fügt allen Feinden [DescArg1] Schichten Gift zu"
   },
-  State_74829_Name = {
+  State_74829_Desc = {
     Text = "Verursacht <FixedDamage:Reinen SCH> an allen Feinden in Höhe von [DescArg1]% ihrer fehlenden LP"
   },
-  State_74830_Name = {
+  State_74830_Desc = {
     Text = "Erhalte [DescArg1] Kraft"
   },
-  State_74831_Name = {
+  State_74831_Desc = {
     Text = "Alle Erwachten erhalten [DescArg1] Wahnsinn"
   },
   State_74847_Desc = {
     Text = "Einzigartig im Team: Der Grundschaden der ersten Befehlskarte, die der Ausrüster pro Runde einsetzt, erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Wenn er den Hyperraum betritt, erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Wahnsinn."
   },
   State_74847_WeaponDesc = {
-    Text = "Der Grundschaden der ersten Befehlskarte, die der Ausrüster pro Runde einsetzt, erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Wenn er den <DimensionalSpaceIconKeywords:Hyperraum> betritt, erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Wahnsinn."
+    Text = "Der Grundschaden der ersten Befehlskarte, die der Ausrüster pro Runde einsetzt, erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Wenn er den Hyperraum betritt, erhält der Ausrüster <WeaponEffect_Num:[StateArg2]> Punkte Wahnsinn."
   },
-  State_74879_Name = {
+  State_74879_Desc = {
     Text = "Erhalte [DescArg1] Punkte Arithmetica"
   },
-  State_74881_Name = {
+  State_74881_Desc = {
     Text = "Wähle 1 Erwachten, erhalte [DescArg1] Wahnsinn"
   },
-  State_74882_Name = {
+  State_74882_Desc = {
     Text = "Erhalte [DescArg1] Punkte Reichsbeherrschung"
   },
-  State_74883_Name = {
+  State_74883_Desc = {
     Text = "Die nächsten [DescArg1] ausgespielten Befehlskarten erhalten zusätzlich [DescArg2] Punkte Schlüsselenergie."
   },
-  State_74884_Name = {
+  State_74884_Desc = {
     Text = "Der in dieser Runde verursachte Giftschaden, Konter und Blutung erhöhen sich um [DescArg1]%"
   },
-  State_74885_Name = {
+  State_74885_Desc = {
     Text = "Alle Erwachten erhalten [DescArg1] Wahnsinn"
   },
-  State_74887_Name = {
+  State_74887_Desc = {
     Text = "Erhalte [DescArg1] Schildpunkte"
   },
-  State_74888_Name = {
+  State_74888_Desc = {
     Text = "Erhalte [DescArg1] Punkt Todeswiderstand"
   },
-  State_74889_Name = {
+  State_74889_Desc = {
     Text = "Erhalte [DescArg1] Schichten Konter"
   },
-  State_74890_Name = {
+  State_74890_Desc = {
     Text = "Stehle allen Feinden [DescArg1] temporäre Kraft"
   },
-  State_74891_Name = {
-    Text = "Verursacht zufällig [DescArg1] <FixedDamage:Reinen SCH> [DescArg2] <plural value=\"[DescArg2]\" singular=\"Mal\" plural=\"Mal\"> (profitiert von 1× <PowerIconKeywords:STR>)"
+  State_74891_Desc = {
+    Text = "Verursacht zufällig [DescArg1] <FixedDamage:Reinen SCH> [DescArg2] <plural value=\"[DescArg2]\" singular=\"Mal\" plural=\"Mal\"> (profitiert von 1× STR)"
   },
   State_74910_Desc = {
     Text = "Team Unique: Wenn der Ausrüster der Erwecker „Ramona“ ist, wird die beim Abschluss der Stufe erhaltene Synchro-Rate um +<WeaponEffect_Num:[StateArg1]%> erhöht."
@@ -18369,7 +18587,7 @@ Unsere Seite
     Text = "Der Preis für das Erwecken des Erweckers in der Fusionsnarbe wird um <WeaponEffect_Num:[StateArg1]> Punkte schwarzes Mal gesenkt. Der Gnosis des Ausrüsters erhält Inhärent. Im Sternekapitel wird der Effekt geändert in: “Die Wahrscheinlichkeit, dass das Dimensionsbild des Ausrüsters als Relikt erscheint, erhöht sich um 100 %“."
   },
   State_76280_Desc = {
-    Text = "Team Unique: Die Wiederherstellung am Rastplatz erhöht sich um <WeaponEffect_Num:[StateArg1]%, nach der Auswahl der LP-Wiederherstellung werden 2 “Einblick“ in das Deck gemischt. Im Sternekapitel wird der Effekt wie folgt geändert: “Die Wahrscheinlichkeit, dass das Dimensionsbild des Ausrüsters als Relikt erscheint, erhöht sich um 100 %“."
+    Text = "Team Unique: Die Wiederherstellung am Rastplatz erhöht sich um <WeaponEffect_Num:[StateArg1]%>, nach der Auswahl der LP-Wiederherstellung werden 2 “Einblick“ in das Deck gemischt. Im Sternekapitel wird der Effekt wie folgt geändert: “Die Wahrscheinlichkeit, dass das Dimensionsbild des Ausrüsters als Relikt erscheint, erhöht sich um 100 %“."
   },
   State_76280_WeaponDesc = {
     Text = "Die Heilung am Rastplatz erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Wähle nach der Heilung LP wiederherzustellen, füge 2 „Einblick“ in dein Deck hinzu. Im Kapitel „Sterne“ wird der Effekt geändert in: „Die Wahrscheinlichkeit, dass das Dimensionsbild des Ausrüsters als Relikt erscheint, erhöht sich um 100 %“."
@@ -18491,7 +18709,7 @@ Unsere Seite
   State_76435_Name = {
     Text = "Prisma-Linse"
   },
-  State_76528_Name = {
+  State_76528_Desc = {
     Text = "Diese Karte wird als “Schlag“ betrachtet."
   },
   State_76529_Desc = {
@@ -18603,7 +18821,7 @@ Unsere Seite
     Text = "Einzigartig im Team: Die Silberschlüsselaufladung des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Nach Beginn des ersten Kampfes werden allen Feinden 1 Schicht Schwäche und Verwundbarkeit hinzugefügt."
   },
   State_80174_WeaponDesc = {
-    Text = "Die Silberschlüsselaufladung des Ausrüsters wird um <WeaponEffect_Num:[DescArg1]> erhöht. Nach Beginn des ersten Kampfes erhalten alle Feinde 1 Schicht <WeaknessIconKeywords:Schwäche> und <VulnerabilityIconKeywords:Verwundbarkeit>."
+    Text = "Die Silberschlüsselaufladung des Ausrüsters wird um <WeaponEffect_Num:[DescArg1]> erhöht. Nach Beginn des ersten Kampfes erhalten alle Feinde 1 Schicht Schwäche und Verwundbarkeit."
   },
   State_80207_Desc = {
     Text = "Wenn diese Karte nach dem Spielen „Dimensionsgleiter\" auslöst, wird der Folgeeffekt ausgelöst. Arithmetica-Kosten –1, wenn aus dem Hyperraum entnommen."
@@ -18667,7 +18885,7 @@ Unsere Seite
     Text = "Hive Empathy: Legacy"
   },
   State_80778_Desc = {
-    Text = "Nach dem Tod erhalten andere Verbündete 1 Stapel „Temporärer Wahnsinn\"."
+    Text = "Nach dem Tod erhalten andere Verbündete 1 Stapel „Temporärer <MadnessIconKeywords:Wahnsinn>\"."
   },
   State_80778_Name = {
     Text = "Hive Empathie: Fusion"
@@ -18679,7 +18897,7 @@ Unsere Seite
     Text = "Kritische Trefferquote verringert"
   },
   State_80783_Desc = {
-    Text = "Um Zugende 1 Stapel „Wahnsinn\" erhalten."
+    Text = "Um Zugende 1 Stapel „<MadnessIconKeywords:Wahnsinn>\" erhalten."
   },
   State_80783_Name = {
     Text = "Artgenossenband"
@@ -18691,13 +18909,13 @@ Unsere Seite
     Text = "Hive Empathy: Spaltung"
   },
   State_80785_Desc = {
-    Text = "Stärke reduziert wirkt auf diesen Feind nur zu 50%. Jedes Mal, wenn du Verherrlichung einsetzt, erhalte 1 Stapel „Temporärer Wahnsinn\"."
+    Text = "Stärke reduziert wirkt auf diesen Feind nur zu 50%. Jedes Mal, wenn du Verherrlichung einsetzt, erhalte 1 Stapel „Temporärer <MadnessIconKeywords:Wahnsinn>\"."
   },
   State_80785_Name = {
     Text = "Hive Empathy: Dimension"
   },
   State_80788_Desc = {
-    Text = "Stärke reduziert wirkt auf diesen Feind nur zu 25%. Jedes Mal, wenn du Verherrlichung einsetzt, erhalte 1 Stapel „Temporärer Wahnsinn\"."
+    Text = "Stärke reduziert wirkt auf diesen Feind nur zu 25%. Jedes Mal, wenn du Verherrlichung einsetzt, erhalte 1 Stapel „Temporärer <MadnessIconKeywords:Wahnsinn>\"."
   },
   State_80788_Name = {
     Text = "Hive Empathy: Dimension"
@@ -18715,16 +18933,10 @@ Unsere Seite
     Text = "Kosmisches Äther"
   },
   State_80792_Desc = {
-    Text = "Immer wenn du eine Verherrlichung einsetzt, erhalte 1 Stapel „Temporärer Wahnsinn\"."
+    Text = "Immer wenn du eine Verherrlichung einsetzt, erhalte 1 Stapel „Temporärer <MadnessIconKeywords:Wahnsinn>\"."
   },
   State_80792_Name = {
     Text = "Hive Empathy: Dimension"
-  },
-  State_80794_Desc = {
-    Text = "Karte kann nicht ausgespielt werden und bleibt am Ende der Runde weiterhin auf der Hand."
-  },
-  State_80794_Name = {
-    Text = "<Boundkeywords:Binden>"
   },
   State_80807_Desc = {
     Text = "Zu Beginn der fünften Runde oder im Nahen des Todes entferne alle anderen Feinde und wechsel die Absicht zu „Augenblick der Verwandlung“."
@@ -18743,7 +18955,7 @@ Unsere Seite
   },
   State_80810_Name = {Text = "Alte Glut"},
   State_80827_Desc = {
-    Text = "Jedes Mal, wenn insgesamt 15 Karten gespielt wurden, ersetze die aktuelle Intention durch „Wundenhieb“ (derzeit verbleiben [Layer] Karten)."
+    Text = "Ersetzt alle 15 gespielten Karten die aktuelle Absicht durch „Trauma-Schlag“ (aktuell verbleibend: [Layer] <plural value=\"[Layer]\" singular=\"Karte\" plural=\"Karten\">.)."
   },
   State_80827_Name = {
     Text = "Wütende Strafe"
@@ -18968,7 +19180,7 @@ Unsere Seite
   State_84140_Name = {
     Text = "Tosender Ozean"
   },
-  State_84184_Name = {
+  State_84184_Desc = {
     Text = "Diese Fähigkeit erhält einen zusätzlichen [Layer]%igen Stärkebonus"
   },
   State_84255_Desc = {
@@ -18981,10 +19193,10 @@ Unsere Seite
     Text = "Beim Kampfbeginn <WeaponEffect_Num:[Block:DescArg1]> Schildpunkte erhalten. Nach Auslösen des Todeswiderstands wird dieser Effekt zu Beginn der nächsten Runde erneut ausgelöst."
   },
   State_84257_Desc = {
-    Text = "Team Unique: Der durch die Verherrlichung des Ausrüsters verursachte Schild erhöht sich um <WeaponEffect_Num:[StateArg1]%>, nach der Freisetzung der Verherrlichung erhöht sich der temporäre kritische Schaden aller Erwecker um <WeaponEffect_Num:[StateArg2]%, wobei jede zusätzliche Tentakel um 1% erhöht. Nach der erstmaligen Auslösung des Todeswiderstands während der Erkundung wird zu Beginn der nächsten Runde <WeaponEffect_Num:[StateArg3]%> des maximalen Lebens wiederhergestellt."
+    Text = "Team Unique: Der durch die Verherrlichung des Ausrüsters verursachte Schild erhöht sich um <WeaponEffect_Num:[StateArg1]%>, nach der Freisetzung der Verherrlichung erhöht sich der temporäre kritische Schaden aller Erwecker um <WeaponEffect_Num:[StateArg2]%>, wobei jede zusätzliche Tentakel um 1% erhöht. Nach der erstmaligen Auslösung des Todeswiderstands während der Erkundung wird zu Beginn der nächsten Runde <WeaponEffect_Num:[StateArg3]%> des maximalen Lebens wiederhergestellt."
   },
   State_84257_WeaponDesc = {
-    Text = "Der durch die Wut-Explosion des Ausrüsters verursachte Schutzschild erhöht sich um <WeaponEffect_Num:[StateArg1]%>, nach der Freisetzung der Wut-Explosion erhöht sich der temporäre kritische Schaden aller Erwecker um <WeaponEffect_Num:[StateArg2]%, wobei jede Tentakel zusätzlich um 1% erhöht wird. Nach dem ersten Auslösen des Todeswiderstands in jeder Erkundung regeneriert sich zu Beginn der nächsten Runde <WeaponEffect_Num:[StateArg3]%> der maximalen Gesundheit."
+    Text = "Der durch die Wut-Explosion des Ausrüsters verursachte Schutzschild erhöht sich um <WeaponEffect_Num:[StateArg1]%>, nach der Freisetzung der Wut-Explosion erhöht sich der temporäre kritische Schaden aller Erwecker um <WeaponEffect_Num:[StateArg2]%>, wobei jede Tentakel zusätzlich um 1% erhöht wird. Nach dem ersten Auslösen des Todeswiderstands in jeder Erkundung regeneriert sich zu Beginn der nächsten Runde <WeaponEffect_Num:[StateArg3]%> der maximalen Gesundheit."
   },
   State_84272_Desc = {
     Text = "<PVPWeaponKeywords:Schicksalsrad>: Am Ende der Runde wird dem Verbündeten mit dem meisten verlorenen Leben <Heal:[Heal:StateArg1]> Leben wiederhergestellt."
@@ -19029,7 +19241,7 @@ Unsere Seite
     Text = "Versunken im Tiefgründigen"
   },
   State_84400_Desc = {
-    Text = "Nach Beginn der nächsten Runde wird jede Schicht <PVPProtectiveKeywords:Barriere> in 1 Schicht <ReinforcePVEKeywords:verstärkt> umgewandelt."
+    Text = "Nach Beginn der nächsten Runde wird jede Schicht Barriere in 1 Schicht <ReinforcePVEKeywords:verstärkt> umgewandelt."
   },
   State_84400_Name = {
     Text = "“Navigation“"
@@ -19053,13 +19265,13 @@ Unsere Seite
     Text = "“Unnachgiebiges Herz“"
   },
   State_89447_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: Maximale Handgröße +[StateArg2]. Nach „Verherrlichung„ erhältst du [StateArg1] Arithmetica."
+    Text = "<PVPWeaponKeywords:Schicksalsrad>: Handkartenlimit + [StateArg3]. Nach „Wahnsinnsausbruch“ werden die Rechenkosten von „Fähigkeiten“ auf der Hand, deren Grundkosten [StateArg1] betragen, um [StateArg2] reduziert."
   },
   State_89447_Name = {
     Text = "Unerträgliche Freiheit"
   },
   State_89448_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Am Ende des Zuges erhält der Verbündete mit den niedrigsten Lebenspunkten und Schild [StateArg1] <PVPDerivativeCardKeywords_16:\"Onyx-Feder\">."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Am Rundenende erhält der Verbündete mit den niedrigsten LP und Rollen-Schild [StateArg1] <PVPDerivativeCardKeywords_16:„Schwarze Feder\">."
   },
   State_89448_Name = {
     Text = "Einsame Feder"
@@ -19146,7 +19358,7 @@ Unsere Seite
     Text = "Team Unique: Maximale Handgröße +2, gleichartige Effekte können sich nicht stapeln. Der Ausrüster erhöht Schild und Grundschaden um <WeaponEffect_Num:[StateArg1]%>, erhält <WeaponEffect_Num:[StateArg2]> Punkte Aliemus, wenn er in die Ultra-Runde eintritt. Nach der Freigabe von “Vernichtung“ erhalten alle Erwecker vorübergehend Krit. Schaden +<WeaponEffect_Num:[StateArg3]%>, 3 Runden Abklingzeit."
   },
   State_90218_WeaponDesc = {
-    Text = "Maximale Handgröße +2, gleichartige Effekte sind nicht stapelbar. Der Ausrüster erhöht Schild und Grundschaden um <WeaponEffect_Num:[StateArg1]%>, erhält <WeaponEffect_Num:[StateArg2]> Punkte Wahnsinn, wenn er in die Ultra-Runde eintritt. Nach der Freigabe von “Vernichtung“ erhalten alle Erwecker vorübergehenden kritischen Schaden +<WeaponEffect_Num:[StateArg3]%, 3 Runden Abkühlung."
+    Text = "Maximale Handgröße +2, gleichartige Effekte sind nicht stapelbar. Der Ausrüster erhöht Schild und Grundschaden um <WeaponEffect_Num:[StateArg1]%>, erhält <WeaponEffect_Num:[StateArg2]> Punkte Wahnsinn, wenn er in die Ultra-Runde eintritt. Nach der Freigabe von “Vernichtung“ erhalten alle Erwecker vorübergehenden kritischen Schaden +<WeaponEffect_Num:[StateArg3]%>, 3 Runden Abkühlung."
   },
   State_90221_Desc = {
     Text = "Einzigartig für das Team: Die Schilde des Trägers erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Zu Rundenende erhält man einen Schild in Höhe von <WeaponEffect_Num:[StateArg2]%> der VERT des Trägers, wobei die VERT jede Runde um 2 % ansteigt."
@@ -19163,26 +19375,26 @@ Unsere Seite
   State_90294_Name = {
     Text = "<Corrosion:Korrosion>"
   },
-  State_90591_Name = {
+  State_90591_Desc = {
     Text = "Lege [Layer] Karten „Inspiration“ in die Hand"
   },
-  State_90594_Name = {
+  State_90594_Desc = {
     Text = "und [Layer] temporäre Alarm"
   },
-  State_90599_Name = {
+  State_90599_Desc = {
     Text = "Verleiht allen Erwachten [Layer] Wahnsinn"
   },
-  State_90600_Name = {
+  State_90600_Desc = {
     Text = "Erhalte [Layer] Punkte Silberschlüssel-Energie"
   },
-  State_90601_Name = {
-    Text = "(剩余 [DescArg1] 次 <harmonyKeyWord:“Harmonisierung“>)"
+  State_90601_Desc = {
+    Text = "([DescArg1]-mal <harmonyKeyWord:„Harmonisierung“> verbleibend)"
   },
-  State_90603_Name = {
+  State_90603_Desc = {
     Text = "Erhalte [Layer] temporäre Stärke"
   },
-  State_90604_Name = {
-    Text = "Stelle [Layer] HP wieder her, erhöht sich mit verlorenem HP"
+  State_90604_Desc = {
+    Text = "Stelle [Layer] Lebenspunkte wieder her. Effekt steigt mit verlorenen LP."
   },
   State_90696_Desc = {
     Text = "Beim Ausspielen wird zuvor 1 “Gewürz“ entdeckt, hinzugefügt und dessen Effekt ausgelöst. Im Bosskampf erhöht sich die Anzahl der Harmonisierungen um 1."
@@ -19196,7 +19408,7 @@ Unsere Seite
   State_91106_Name = {Text = "Wahnsinn"},
   State_91165_Name = {Text = "Blasses Ei"},
   State_91235_Desc = {
-    Text = "Beim Verlieren von LP wird eine gleiche Anzahl von Stapelungen reduziert. Wenn Verletzung 0 erreicht, erhalten alle Erwecker 10 Aliemus und die Verletzungs-Stapelungen werden zurückgesetzt."
+    Text = "Beim Verlust von LP wird eine gleiche Anzahl an Stapelungen verringert. Wenn Verletzung 0 erreicht, erhalten alle Erwecker 10 Aliemus und die Stapelungen von Verletzung werden zurückgesetzt."
   },
   State_91235_Name = {Text = "Verletzung"},
   State_91236_Name = {
@@ -19209,7 +19421,7 @@ Unsere Seite
     Text = "Makabre Delikatessen"
   },
   State_91521_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: Am Ende des Zuges mische [StateArg1] <PVPDerivativeCardKeywords_17:\"Einblick\"> in die Hand."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Am Rundenende mische [StateArg1] <PVPDerivativeCardKeywords_17:„Einblick\"> in die Hand."
   },
   State_91521_Name = {
     Text = "Drill zur schnellen Bereitstellung"
@@ -19255,7 +19467,7 @@ Unsere Seite
     Text = "Nach dem Ausspielen dieser Karte erhalten die vorderen Feinde [Layer] Schild."
   },
   State_91799_Name = {
-    Text = "<PVPredKeyword:Verschleierte Qual [Layer]>"
+    Text = "<PVPredKeyword:Verschleierte Qual [Layer] >"
   },
   State_91809_Desc = {
     Text = "Die Arithmetica dieser Karte verringert sich um -[Layer]."
@@ -19419,7 +19631,7 @@ Unsere Seite
     Text = "Ghul aussaugen und warten"
   },
   State_95937_Desc = {
-    Text = "<PVPWeaponKeywords:Schicksrad>: “Verherrlichung“ zieht [StateArg1] Karten, wobei zuerst eigene “Fähigkeit“-Karten gezogen werden, und deren Arithmetica-Kosten - [StateArg2] sind."
+    Text = "<PVPWeaponKeywords:Schicksrad>: Ziehe nach „Verherrlichung“ [StateArg1] <plural value=\"[StateArg1]\" singular=\"Karte\" plural=\"Karten\">, wobei eigene „Fertigkeit“-Karten priorisiert werden, und verringere ihre Arithmetica-Kosten um [StateArg2]."
   },
   State_95937_Name = {
     Text = "Makabre Delikatessen"
@@ -19470,7 +19682,7 @@ Unsere Seite
     Text = "Der Grundschaden des Ausrüsters wird um <WeaponEffect_Num:[StateArg1]%> erhöht. Wenn das aktuelle Reich „Fleisch“ ist, werden beim Eliminieren eines Gegners <WeaponEffect_Num:[DescArg1]> Punkte des Purpurnen Ofens angesammelt."
   },
   State_95966_Desc = {
-    Text = "Zu Beginn der nächsten Runde ziehe [Layer] Karten des entsprechenden Erwachten."
+    Text = "Zu Beginn des Zuges ziehe [Layer] <plural value=\"[Layer]\" singular=\"Karte\" plural=\"Karten\"> dieses Erweckers."
   },
   State_95966_Name = {
     Text = "Grausame Homage"
@@ -19550,7 +19762,7 @@ Unsere Seite
   State_96416_Name = {
     Text = "Krit. Widerstand"
   },
-  State_96603_Name = {
+  State_96603_Desc = {
     Text = "Falls diese Karte in dieser Runde nicht gespielt wird, wird zu Beginn der nächsten Runde einmal der Effekt „Harmonisierung“ ausgelöst"
   },
   State_96610_Name = {
@@ -19566,13 +19778,13 @@ Unsere Seite
     Text = "<ExclamationPointColour:Hitze>"
   },
   State_96719_Desc = {
-    Text = "Wenn in dieser Runde eine <BurningKeywords:brennende> Karte ausgespielt wird, erhältst du keine <Heat:Hitze> mehr, stattdessen wird 1 Punkt <Heat:Hitze> verbraucht, um die Wirkung 2-mal auszulösen. Am Ende der Runde wird <Heat:Hitze> entfernt."
+    Text = "Wenn in dieser Runde eine <BurningKeywords:brennende> Karte ausgespielt wird, erhältst du keine Hitze mehr, stattdessen wird 1 Punkt <Heat:Hitze> verbraucht, um die Wirkung 2-mal auszulösen. Am Ende der Runde wird <Heat:Hitze> entfernt."
   },
   State_96719_Name = {
-    Text = "<BurningColor:Explosionsüberlastung>"
+    Text = "Explosionsüberlastung"
   },
   State_96731_Desc = {
-    Text = "Wenn in dieser Runde eine <BurningKeywords:brennende> Karte ausgespielt wird, erhältst du keine <Heat:Hitze> mehr, sondern verbrauchst 1 Punkt <Heat:Hitze>, um die Wirkung 2-mal auszulösen. Am Ende der Runde wird <Heat:Hitze> entfernt."
+    Text = "Wenn in dieser Runde eine <BurningKeywords:brennende> Karte ausgespielt wird, erhältst du keine Hitze mehr, sondern verbrauchst 1 Punkt <Heat:Hitze>, um die Wirkung 2-mal auszulösen. Am Ende der Runde wird <Heat:Hitze> entfernt."
   },
   State_96731_Name = {
     Text = "<Overload:Explosionsüberlastung>"
@@ -19649,7 +19861,7 @@ Unsere Seite
     Text = "Rekombinationsmarker"
   },
   State_97114_Desc = {
-    Text = "<PVPWeaponKeywords:Rad des Schicksals>: „Schlag“ erhält [StateArg1] Arithmetica, „Fähigkeit“ Schaden +[StateArg2]%."
+    Text = "<PVPWeaponKeywords:Schicksrad>: „Schlag \" erhält [StateArg1] Arithmetica, „Fähigkeit\"-Schaden +[StateArg2] %."
   },
   State_97114_Name = {
     Text = "Ankommende Sonne"
@@ -19703,10 +19915,10 @@ Unsere Seite
     Text = "Beim Ziehen bist du für 1 Runde geschwächt. Nach der Benutzung werden alle Gegner für 1 Runde geschwächt. Nicht verkäuflich"
   },
   State_97219_Desc = {
-    Text = "Die nächsten <plural value=\"[Layer]\" singular=\"Karte\" plural=\"Karten\">, die Wanda spielt, wirken 1 zusätzliches Mal."
+    Text = "Die nächsten [Layer] <plural value=\"[Layer]\" singular=\"Karte\" plural=\"Karten\">, die Wanda spielt, wirken 1 zusätzliches Mal."
   },
   State_97219_Name = {
-    Text = "Königin der Dornen"
+    Text = "Dornenkönigin"
   },
   State_97251_Desc = {
     Text = "·Wird nicht zum bevorzugten Angriffsziel der Gegner und kann von Gegnern nicht als Einzelziel ausgewählt werden, wenn der schleichende Erwecker \n·Beim Erlangen von Schleich wird der eigene Spott und der Schleich anderer Verbündeter entfernt. Wenn es keine anderen Verbündeten gibt oder ein Gegner den Spott erhält, wird der Schleich entfernt."
@@ -19716,7 +19928,7 @@ Unsere Seite
     Text = "·Wird nicht zum bevorzugten Angriffsziel der Gegner und kann von Gegnern nicht als Einzelziel gewählt werden, wenn der Erwecker im Schleichmodus ist.\n·Beim Erlangen von Schleich wird der eigene Spott und der Schleich anderer Verbündeter entfernt. Wenn keine anderen Verbündeten vorhanden sind oder ein Feind Spott erhält, wird der Schleich aufgehoben."
   },
   State_97252_Name = {
-    Text = "<CardKeyWord:Versteckung>"
+    Text = "<PVPSneakKeywords:Versteckung>"
   },
   State_97339_Name = {
     Text = "Mythag-Meisterschaftspokal"
@@ -19798,7 +20010,7 @@ Unsere Seite
     Text = "<BurningColor:Flammeninferno>"
   },
   State_98147_Desc = {
-    Text = "Wenn der Feind <BurningKeywords:Brennen> Karten spielt, gewähre dir 1 Stapel <MonsterExFlameKeywords:Verbrennung>, reduziere aber vorübergehend [DescArg1] <PowerIconKeywords:STR>."
+    Text = "Wenn der Gegner <BurningKeywords:Brennen> Karten spielt, gewähre dir 1 Schicht <MonsterExFlameKeywords:Flammeninferno>, reduziere aber vorübergehend [DescArg1] <ExhaustionIconKeywords:Stärke>."
   },
   State_98147_Name = {
     Text = "Status@Monster Katigora Brennender Wächter"
@@ -19890,13 +20102,13 @@ Unsere Seite
   State_98444_WeaponDesc = {
     Text = "Der Grundschaden des Ausrüsters erhöht sich um <WeaponEffect_Num:[StateArg1]%>. Nachdem 5 Befehlskarten des Ausrüsters ausgespielt wurden, erhält der Ausrüster <WeaponEffect_Num:[StateArg2]%> kritische Trefferquote. Dieser Effekt kann pro Runde nur einmal ausgelöst werden (momentan wurden [DescArg1]/5 Karten ausgespielt)."
   },
-  State_98466_Name = {
+  State_98466_Desc = {
     Text = "<HuoyanKeywords1:Lebendiges Feuer 1>"
   },
-  State_98468_Name = {
+  State_98468_Desc = {
     Text = "<HuoyanKeywords3:Lebendiges Feuer 3>"
   },
-  State_98470_Name = {
+  State_98470_Desc = {
     Text = "<HuoyanKeywords2:Lebendiges Feuer 2>"
   },
   State_98474_Desc = {
@@ -19981,7 +20193,7 @@ Unsere Seite
     Text = "Nachdem aktiver oder Tentakelschaden verursacht wurde, erhöht sich der Tentakelschaden, den das Ziel in dieser Runde erleidet, um [Arg1] %, maximal 20 Mal pro Runde auslösbar."
   },
   State_98563_Desc = {
-    Text = "Kampfbeginn: Erhalte [Arg1] <PowerIconKeywords:Stärke>. Für jede ausgespielte Karte mit <DepleteIconKeywords:Verbrauch> erhält man [Arg2] temporäre <PowerIconKeywords:Stärke>, maximal [Arg3]-mal auslösbar."
+    Text = "Kampfbeginn: Erhalte [Arg1] Stärke. Für jede ausgespielte Karte mit Verbrauch erhält man [Arg2] temporäre Stärke, maximal [Arg3]-mal auslösbar."
   },
   State_98564_Desc = {
     Text = "Bei“Wahnsinnsausbruch“werden [Arg1] s-Energie gewährt, maximal 3-mal pro Runde auslösbar"
@@ -20023,7 +20235,7 @@ Unsere Seite
     Text = "Alle Erwachten erhalten bei ihrer ersten Befehlskarte jeder Runde [Arg1] Punkte s-Energie."
   },
   State_98582_Desc = {
-    Text = "Nach dem fünfmaligen Einsatz von \"exaltieren\" wirken die nächsten [Arg1] Nicht-Derivationsbefehlskarten 1 zusätzliches Mal."
+    Text = "Nach jeder 5. Auslösung von „Wahnsinnsexplosion\" wirkt die nächste [Arg1] nicht abgeleitete Befehlskarte 1 Mal zusätzlich."
   },
   State_98583_Desc = {
     Text = "Alle Erwachten erhalten bei ihrer ersten Befehlskarte in jeder Runde [Arg1] Punkte s-Energie."
@@ -20047,7 +20259,7 @@ Unsere Seite
     Text = "Nach dem ersten “Schlüsselbefehl“ jeder Runde erhalten alle Feinde [Arg1] Schichten Gift, und Sie erhalten [Arg2] Schichten Gegenschlag."
   },
   State_98596_Desc = {
-    Text = "Beim ersten “Schlüsselbefehl“ jeder Runde werden [Arg1]% der verbrauchten s-Energie erstattet."
+    Text = "Die erste „Posse“ in jedem Zug erstattet [Arg1] % des verbrauchten Keyflares zurück."
   },
   State_98597_Desc = {
     Text = "Nach der Silberschlüsselerweckung [Arg1] Leben wiederherstellen und [Arg2] Punkte s-Energie erhalten."
@@ -20092,10 +20304,10 @@ Unsere Seite
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Für jede gespielte Befehlskarte eines anderen Erweckers erhält man zusätzlich 15/30% temporäre Schadensverstärkung."
   },
   State_98614_Desc = {
-    Text = "Nach dem fünfmaligen Einsatz von \"exaltieren\" wirken die nächsten [Arg1] Nicht-Derivationsbefehlskarten 1 zusätzliches Mal."
+    Text = "Nach jeder 5. Auslösung von „Wahnsinnsexplosion\" wirkt die nächste [Arg1] nicht abgeleitete Befehlskarte 1 Mal zusätzlich."
   },
   State_98615_Desc = {
-    Text = "Beim ersten “Schlüsselbefehl“ jeder Runde werden [Arg1]% der verbrauchten Silberschlüsselenergie zurückerstattet."
+    Text = "Die erste „Posse“ in jedem Zug erstattet [Arg1] % des verbrauchten Keyflares zurück."
   },
   State_98616_Desc = {
     Text = "Alle Erwachten erhöhen die Basiswirkung von Heilung und Schilden um [Arg1]%."
@@ -20135,6 +20347,12 @@ Unsere Seite
   },
   State_98632_Desc = {
     Text = "Beim Kampfbeginn [Arg1]% Schadensverstärkung erhalten. Zu Rundenbeginn, beim ersten Mal, wenn ein Hinterhalt ausgelöst wird, erhält man 1/2 Arithmetica."
+  },
+  State_98685_Desc = {
+    Text = "Karten werden nicht in der Ablagephase in den Ablagestapel gelegt, sondern bleiben im Handkartenbereich"
+  },
+  State_98685_Name = {
+    Text = "<RetainIconKeywords:Behalten>"
   },
   State_98686_Desc = {
     Text = "Die nächste [Layer]-Karte, nicht abgeleitete Befehlskarte, wirkt einmal zusätzlich."
@@ -20216,7 +20434,7 @@ Unsere Seite
     Text = "Nach der Freisetzung des Bande erhöht sich die temporäre kritische Rate des Ausrüsters um <WeaponEffect_Num:[StateArg1]%>."
   },
   State_99134_Desc = {
-    Text = "“Maler“ verwendete Farbstoffe, die die Fähigkeitseffekte verstärken. Nach dem Ausspielen einer “<ColorInkKeywords:Farbige Tinte>“ oder “<ErosionColorInkKeywords:Auflösende Tinte>“ Karte erhält sie 1 Schicht, maximal 10 Schichten."
+    Text = "“Maler“ verwendete Farbstoffe, die die Fähigkeitseffekte verstärken. Nach dem Ausspielen einer “Farbige Tinte“ oder “Auflösende Tinte“ Karte erhält sie 1 Schicht, maximal 10 Schichten."
   },
   State_99134_Name = {
     Text = "Phantasma-Farbe"
@@ -20252,13 +20470,13 @@ Unsere Seite
     Text = "“ Freude “"
   },
   State_99295_Desc = {
-    Text = "Die von allen Erwachenen erzeugte Aelius erhöht sich um [StateArg1]%, und Arithmetica- und Befehlskarten können in die nächste Runde übernommen werden. Der Aelius des Prachtkapitels erhöht sich ebenfalls."
+    Text = "Der von allen Erweckern verursachte Aelius erhöht sich um [StateArg1]%, die Arithmetica und die Befehlskarten können bis zur nächsten Runde behalten werden. Das Aelius des glänzenden Kapitels erhöht sich"
   },
   State_99295_Name = {
     Text = "“ Freude “"
   },
   State_99336_Desc = {
-    Text = "„Farben“ des „Malers“, die die Fähigkeitseffekte verstärken. Nach dem Ausspielen einer „<ColorInkKeywords:Farbige Tinte>“ oder „<ErosionColorInkKeywords:Auflösung-farbige Tinte>“ Karte erhält sie 1 Schicht, maximal 10 Schichten."
+    Text = "„Farben“ des „Malers“, die die Fähigkeitseffekte verstärken. Nach dem Ausspielen einer „Farbige Tinte“ oder „Auflösung-farbige Tinte“ Karte erhält sie 1 Schicht, maximal 10 Schichten."
   },
   State_99336_Name = {
     Text = "<DecayDye:Phantasma-Farbe>"
@@ -20282,10 +20500,10 @@ Unsere Seite
     Text = "Kreativität"
   },
   State_99723_Desc = {
-    Text = "Team-Unique: Der Wahnsinn und die Stärke des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%. Nach der Freisetzung von Aelius erhöht sich der endgültige Schaden, der Schild und die Lebensrückgewinnung der nächsten anderen Erwecker in dieser Runde um <WeaponEffect_Num:[StateArg2]%. Wenn bei dieser Aelius Freisetzung “Verschlingen“ ausgelöst wird, erhält der Ausrüster <WeaponEffect_Num:[StateArg3]> Punkte Aelius."
+    Text = "Team-Unique: Der Wahnsinn und die Stärke des Ausrüsters erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Nach der Freisetzung von Aelius erhöht sich der endgültige Schaden, der Schild und die Lebensrückgewinnung der nächsten anderen Erwecker in dieser Runde um <WeaponEffect_Num:[StateArg2]%>. Wenn bei dieser Aelius Freisetzung “Verschlingen“ ausgelöst wird, erhält der Ausrüster <WeaponEffect_Num:[StateArg3]> Punkte Aelius."
   },
   State_99723_WeaponDesc = {
-    Text = "Der Wahnsinn und die Stärke, die der Ausrüster verursacht, erhöhen sich um <WeaponEffect_Num:[StateArg1]%. Nach dem Einsatz der Wut-Exaltation wird der endgültige Schaden, der Schild und die Lebensregeneration der nächsten Wahnexplosion anderer Erwachter in dieser Runde um <WeaponEffect_Num:[StateArg2]%> erhöht. Wenn diese Wut-Exaltation “Verschlingen“ auslöst, erhält der Ausrüster <WeaponEffect_Num:[StateArg3]> Punkte Wahnsinn."
+    Text = "Der Wahnsinn und die Stärke, die der Ausrüster verursacht, erhöhen sich um <WeaponEffect_Num:[StateArg1]%>. Nach dem Einsatz der Wut-Exaltation wird der endgültige Schaden, der Schild und die Lebensregeneration der nächsten Wahnexplosion anderer Erwachter in dieser Runde um <WeaponEffect_Num:[StateArg2]%> erhöht. Wenn diese Wut-Exaltation “Verschlingen“ auslöst, erhält der Ausrüster <WeaponEffect_Num:[StateArg3]> Punkte Wahnsinn."
   }
 })
 return Text_State

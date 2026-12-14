@@ -209,8 +209,7 @@ function MultNameDescTipsView:_GetRootPosition()
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(self.rootGameObject.transform.position, CS.UnityEngine.GameObject.Find("UIRoot"):GetComponent(typeof(RectTransform)), CameraManager:GetUICamera())
   local rootSize = self.rootGameObject:GetComponent(typeof(RectTransform)).sizeDelta
   local pivot = self.rootGameObject.transform.pivot
-  do return CS.UnityEngine.Vector2, localPos.x - pivot.x * rootSize.x end
-  return CS.UnityEngine.Vector2, localPos.x - pivot.x * rootSize.x, localPos.y + (1 - pivot.y) * rootSize.y, (1 - pivot.y) * rootSize.y, rootSize.y
+  return CS.UnityEngine.Vector2(localPos.x - pivot.x * rootSize.x, localPos.y + (1 - pivot.y) * rootSize.y)
 end
 
 return MultNameDescTipsView

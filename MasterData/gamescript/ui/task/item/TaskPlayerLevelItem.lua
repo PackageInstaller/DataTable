@@ -24,8 +24,7 @@ function TaskPlayerLevelItem:BindLeftDescPart(binder)
       return ""
     end
     local showLevel = self.taskCfg.CompleteCondPara[1]
-    do return LT.Text end
-    return LT.Text, showLevel
+    return LT.Text(showLevel)
   end)
 end
 
@@ -62,12 +61,10 @@ function TaskPlayerLevelItem:BindRightStatePart(binder)
     return self.taskState == TaskState.Doing and not self:LockByPlayerLevel()
   end)
   binder:BindToVisible(self.ui.Group_Lock, function()
-    do return self.LockByPlayerLevel end
-    return self.LockByPlayerLevel, self
+    return self:LockByPlayerLevel()
   end)
   binder:BindZ1Button(self.ui.Btn_Get, System.fn(self, self.OnTaskReceive), nil, function()
-    do return LT.Text end
-    return LT.Text, "TaskModule_btn_reward"
+    return LT.Text("TaskModule_btn_reward")
   end, function()
     return RedPointDataUtils.RedAttrType.Red
   end)

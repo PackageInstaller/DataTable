@@ -1284,18 +1284,12 @@ function M.resend_resource_msg(destination, data, send_id, cb)
 end
 
 function M.send(destination, session_id, content, at_list, cb)
-  do return server.send, destination, session_id, content, at_list, function(ret)
+  return server.send(destination, session_id, content, at_list, function(ret)
     if M.check_send_ret_fail(cb, ret, ret.send_id) then
       return
     end
     cb(true, ret.session_id, ret.msg_id, ret.send_id)
-  end end
-  return server.send, destination, session_id, content, at_list, function(ret)
-    if M.check_send_ret_fail(cb, ret, ret.send_id) then
-      return
-    end
-    cb(true, ret.session_id, ret.msg_id, ret.send_id)
-  end, at_list
+  end, at_list)
 end
 
 function M.get_player_latest_at_msgs(destination, cb)
@@ -1857,13 +1851,11 @@ function M.report_msg(report_type_id, report_desc, session_id, msg_id, cb)
 end
 
 function M.get_ignore_data()
-  do return end
-  return cache.get_ignore_data, nil
+  return cache.get_ignore_data()
 end
 
 function M.is_ignore_session(session_id)
-  do return cache.is_ignore_session end
-  return cache.is_ignore_session, session_id
+  return cache.is_ignore_session(session_id)
 end
 
 function M.recall_msg(destination, params, cb)

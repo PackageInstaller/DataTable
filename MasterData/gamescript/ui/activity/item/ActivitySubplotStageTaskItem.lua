@@ -75,8 +75,7 @@ function ActivitySubplotStageTaskItem:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "CommonReceive"
+    return LT.Text("CommonReceive")
   end)
   binder:BindToVisible(self.ui.Image_Undone, function()
     return self.taskData.state == CommonDefine.TaskCommonState.Running

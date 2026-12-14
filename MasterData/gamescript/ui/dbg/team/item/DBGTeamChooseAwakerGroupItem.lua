@@ -75,8 +75,7 @@ function DBGTeamChooseAwakerGroupItem:OnBind(binder)
     self:OnClose()
   end)
   binder:BindToVisible(self.ui.Btn_Mask, function()
-    do return self.IsQuickBuildType end
-    return self.IsQuickBuildType, self
+    return self:IsQuickBuildType()
   end)
   binder:BindButtonClick(self.ui.Btn_Sort_Group_Mask, System.fn(self, self.OnClickSortType))
   binder:BindToVisible(self.ui.Btn_Sort_Group_Mask, function()
@@ -93,8 +92,7 @@ function DBGTeamChooseAwakerGroupItem:OnBind(binder)
       return
     end
     if self.model:IsPresetFakeAwakerData(awakerData) then
-      do return self.model.GetChoosePanelSkillLevelText, self.model end
-      return self.model.GetChoosePanelSkillLevelText, self.model, awakerData, nil, nil, nil, nil, nil, nil
+      return self.model:GetChoosePanelSkillLevelText(awakerData)
     end
     local skills = awakerData.skills
     if not skills or not skills[1] then
@@ -114,12 +112,10 @@ function DBGTeamChooseAwakerGroupItem:OnBind(binder)
     return awakerData and TalentDataUtils.GetDisplayTalentLvDesc(awakerData.talents)
   end)
   binder:BindToText(self.ui.Text_Tips, function()
-    do return LT.Text end
-    return LT.Text, "Formation_SelectRole_Nothing_Tips"
+    return LT.Text("Formation_SelectRole_Nothing_Tips")
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "Formation_SelectRole_Title_String"
+    return LT.Text("Formation_SelectRole_Title_String")
   end)
   binder:SetZ1Toggle(self.ui.Toggle_All, true, true)
   self.model:SetCurSelectSchool(self.model.showAllSchool)
@@ -225,16 +221,13 @@ function DBGTeamChooseAwakerGroupItem:OnBind(binder)
     return self.model.sortOrder
   end)
   binder:BindToText(self.ui.Text_Battle, function()
-    do return self.model.GetSortTypeName, self.model end
-    return self.model.GetSortTypeName, self.model, self.model.sortType
+    return self.model:GetSortTypeName(self.model.sortType)
   end)
   binder:BindToText(self.ui.Text_Sort, function()
     if self.model.sortOrder == CommonDefine.SortOrder.Descend then
-      do return LT.Text end
-      return LT.Text, "ActorString_Sort_Descend"
+      return LT.Text("ActorString_Sort_Descend")
     end
-    do return LT.Text end
-    return LT.Text, "ActorString_Sort_Ascend"
+    return LT.Text("ActorString_Sort_Ascend")
   end)
   UIBackCommandStack.Push({
     uiPanel = tostring(self),
@@ -393,21 +386,18 @@ function DBGTeamChooseAwakerGroupItem:_BindAwakerInfo(binder)
     if not tid or 0 == tid then
       return
     end
-    do return AwakerDataUtils.GetAwakerName end
-    return AwakerDataUtils.GetAwakerName, tid
+    return AwakerDataUtils.GetAwakerName(tid)
   end)
   binder:BindToImage(self.ui.Image_Quality_Icon, function()
     local tid = self:GetCurSlotAbsAwakerTid()
     if not tid or 0 == tid then
       return
     end
-    do return AwakerDataUtils.GetAwakerSchoolIcon end
-    return AwakerDataUtils.GetAwakerSchoolIcon, tid
+    return AwakerDataUtils.GetAwakerSchoolIcon(tid)
   end)
   binder:BindToText(self.ui.Text_Name_type, function()
     local tid = self:GetCurSlotAbsAwakerTid()
-    do return AwakerDataUtils.GetAwakerType end
-    return AwakerDataUtils.GetAwakerType, tid
+    return AwakerDataUtils.GetAwakerType(tid)
   end)
   binder:BindToText(self.ui.Text_Level_Count, function()
     local awakerData = self.model:GetAwakerDataBySlot(self.model.curAwakerSlot)
@@ -418,8 +408,7 @@ function DBGTeamChooseAwakerGroupItem:_BindAwakerInfo(binder)
     local tid = self:GetCurSlotAbsAwakerTid()
     if AwakerDataUtils.HasOwnedAwaker(tid) then
       local currLevelLimit = AwakerDataUtils.GetAwakerCurrLevelLimit(awakerData)
-      do return string.format, "%s/%s", currLevel end
-      return string.format, "%s/%s", currLevel, currLevelLimit
+      return string.format("%s/%s", currLevel, currLevelLimit)
     else
       return currLevel
     end
@@ -526,13 +515,14 @@ function DBGTeamChooseAwakerGroupItem:_BindAwakerFavor(binder)
       return false
     end
     local awakerData
+    local isAssistAwaker = false
     if self.model.curAwakerSlot == CommonDefine.TeamAssign.MaxBattleNum then
       awakerData = self.model:GetAssistAwaker()
+      isAssistAwaker = nil ~= awakerData
     else
       awakerData = self.model:GetAwakerDataByCfgId(tid)
     end
-    do return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, tid end
-    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked, tid, awakerData
+    return FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(tid, awakerData, isAssistAwaker)
   end)
 end
 
@@ -545,15 +535,13 @@ function DBGTeamChooseAwakerGroupItem:GetPotency()
     return awakerData.potencyLevel
   end
   if awakerData.potency then
-    do return AwakerDataUtils.GetAwakerPotencyIndex, (math.abs(awakerData.tid)) end
-    return AwakerDataUtils.GetAwakerPotencyIndex, math.abs(awakerData.tid), awakerData.potency
+    return AwakerDataUtils.GetAwakerPotencyIndex(math.abs(awakerData.tid), awakerData.potency)
   end
   return 0
 end
 
 function DBGTeamChooseAwakerGroupItem:GetCurSlotAwakerTid()
-  do return self.model.GetCurBuildingAwakerTeam, self.model end
-  return self.model.GetCurBuildingAwakerTeam, self.model, self.model.curAwakerSlot
+  return self.model:GetCurBuildingAwakerTeam(self.model.curAwakerSlot)
 end
 
 function DBGTeamChooseAwakerGroupItem:GetCurSlotAbsAwakerTid()
@@ -563,8 +551,7 @@ end
 
 function DBGTeamChooseAwakerGroupItem:GetAwakerData()
   local tid = self:GetCurSlotAwakerTid()
-  do return self.model.GetAwakerDataByCfgId, self.model end
-  return self.model.GetAwakerDataByCfgId, self.model, tid
+  return self.model:GetAwakerDataByCfgId(tid)
 end
 
 function DBGTeamChooseAwakerGroupItem:RecordReplaceSlot(oldAwakerId, clickedAwakerSlot)

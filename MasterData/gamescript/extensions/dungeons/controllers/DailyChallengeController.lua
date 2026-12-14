@@ -35,12 +35,11 @@ end
 function DailyChallengeController:ReqEnterStage()
   ProtoManager.Instance:ReqServer("StageRequest", "Enter", function()
   end, function()
-  end, 1, self.teamIdx or 1, self.assistAwakerTid, self.playerUid, extraParam)
+  end, 1, self.teamIdx or 1, self.assistAwakerTid, self.playerUid)
 end
 
 function DailyChallengeController:GetSvrData()
-  do return DailyChallengeModel.Instance.GetSvrData end
-  return DailyChallengeModel.Instance.GetSvrData, DailyChallengeModel.Instance
+  return DailyChallengeModel.Instance:GetSvrData()
 end
 
 function DailyChallengeController:SetSvrData(data)
@@ -63,8 +62,7 @@ function DailyChallengeController:GetWeekRelicInfo()
   local weekRelicID = DailyChallengeModel.Instance.weekRelicID
   if weekRelicID and 0 ~= weekRelicID then
     local superscript = LT.Text("ThisWeek")
-    do return self._GetRelicInfo, self, weekRelicID end
-    return self._GetRelicInfo, self, weekRelicID, superscript
+    return self:_GetRelicInfo(weekRelicID, superscript)
   end
 end
 
@@ -83,14 +81,12 @@ function DailyChallengeController:GetDayRelicInfo()
   local dayRelicID = DailyChallengeModel.Instance.dayRelicID
   if dayRelicID and 0 ~= dayRelicID then
     local superscript = LT.Text("Today")
-    do return self._GetRelicInfo, self, dayRelicID end
-    return self._GetRelicInfo, self, dayRelicID, superscript
+    return self:_GetRelicInfo(dayRelicID, superscript)
   end
 end
 
 function DailyChallengeController:GetSelectedLevelMonsterIDs()
-  do return CopyDataUtils.GetStageMonsterWithAffixList, DT.Constant.DailyChallengeExampleStage.Data end
-  return CopyDataUtils.GetStageMonsterWithAffixList, DT.Constant.DailyChallengeExampleStage.Data, true
+  return CopyDataUtils.GetStageMonsterWithAffixList(DT.Constant.DailyChallengeExampleStage.Data, true)
 end
 
 function DailyChallengeController:GetRecommendedSchoolInfo()
@@ -134,17 +130,7 @@ function DailyChallengeController:GetSelectedLevelPassRewards(curSelectIndex)
       end
       return aCfg.BaseSortID < bCfg.BaseSortID
     end)
-    do return ItemDataUtils.KickoutAwakerFavorItem end
-    return ItemDataUtils.KickoutAwakerFavorItem, rewards, function(a, b)
-      local aFirst = a.itemAwardType == CommonDefine.ItemAwardType.First
-      local bFirst = b.itemAwardType == CommonDefine.ItemAwardType.First
-      local aCfg = DT.Item[a.tid]
-      local bCfg = DT.Item[b.tid]
-      if aFirst ~= bFirst then
-        return bFirst
-      end
-      return aCfg.BaseSortID < bCfg.BaseSortID
-    end, table.iteraDouble(cfg.FirstTimeReward)
+    return ItemDataUtils.KickoutAwakerFavorItem(rewards)
   end
   return {}
 end
@@ -162,18 +148,15 @@ function DailyChallengeController:GetLevelPassIndex()
 end
 
 function DailyChallengeController:GetLastRewardRankId()
-  do return DailyChallengeModel.Instance.GetLastRewardRankId end
-  return DailyChallengeModel.Instance.GetLastRewardRankId, DailyChallengeModel.Instance
+  return DailyChallengeModel.Instance:GetLastRewardRankId()
 end
 
 function DailyChallengeController:CutClassStateFinish()
-  do return DailyChallengeModel.Instance.CutClassStateFinish end
-  return DailyChallengeModel.Instance.CutClassStateFinish, DailyChallengeModel.Instance
+  return DailyChallengeModel.Instance:CutClassStateFinish()
 end
 
 function DailyChallengeController:UpdateAfterCutClass(svrData)
-  do return DailyChallengeModel.Instance.UpdateAfterCutClass, DailyChallengeModel.Instance end
-  return DailyChallengeModel.Instance.UpdateAfterCutClass, DailyChallengeModel.Instance, svrData
+  return DailyChallengeModel.Instance:UpdateAfterCutClass(svrData)
 end
 
 function DailyChallengeController:GetRankID()
@@ -254,8 +237,7 @@ function DailyChallengeController:GetDayHighestScoreLevelName()
   local dayHighestScoreLevelID = DailyChallengeModel.Instance.dayHighestScoreLevelID
   if dayHighestScoreLevelID and dayHighestScoreLevelID > 0 then
     local cfg = DT.Stage[dayHighestScoreLevelID]
-    do return LT.Text end
-    return LT.Text, cfg.Name
+    return LT.Text(cfg.Name)
   end
   return ""
 end
@@ -271,8 +253,7 @@ end
 function DailyChallengeController:GetSelectedLevelDesc(selectedLevelIdx)
   local cfg = self:_GetSelectedLevelCfg(selectedLevelIdx)
   if cfg and cfg.Desc then
-    do return LT.Text end
-    return LT.Text, cfg.Desc
+    return LT.Text(cfg.Desc)
   end
   return ""
 end
@@ -288,8 +269,7 @@ end
 function DailyChallengeController:GetSelectedLevelName(selectedLevelIdx)
   local cfg = self:_GetSelectedLevelCfg(selectedLevelIdx)
   if cfg then
-    do return LT.Text end
-    return LT.Text, cfg.Name
+    return LT.Text(cfg.Name)
   end
   return ""
 end
@@ -312,8 +292,7 @@ end
 
 function DailyChallengeController:GetStageGroupName()
   if DailyChallengeModel.Instance.stageGroupCfg then
-    do return LT.Text end
-    return LT.Text, DailyChallengeModel.Instance.stageGroupCfg.Name
+    return LT.Text(DailyChallengeModel.Instance.stageGroupCfg.Name)
   end
   return ""
 end
@@ -333,7 +312,7 @@ function DailyChallengeController:BoxLevelInfoItemData(selectIdx)
         unlocked = 1 == idx and true,
         unlockDesc = 1 == idx and "" or levelUnlockDesc,
         curSelectIdx = selectIdx,
-        isCarzy = cfg.DailyChallengeMadnessDifficulty and 1 == cfg.DailyChallengeMadnessDifficulty or false
+        isCarzy = CopyDataUtils.IsMadnessStage(id)
       })
     end
   end

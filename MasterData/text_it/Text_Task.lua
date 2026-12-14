@@ -13,15 +13,15 @@ local Text_Task = readonly({
     Text = "10 vittorie"
   },
   Task_100333_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_100333_Name = {Text = "6 vittorie"},
   Task_100334_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_100334_Name = {Text = "3 vittorie"},
   Task_100523_Desc = {
-    Text = "Completa l'Immersione Psichica \"Dipinto del Mondo Distorto\""
+    Text = "Azzera L'errante \"Tela macabra\""
   },
   Task_100523_Name = {
     Text = "Rapsodia di Questo Mondo"
@@ -97,7 +97,7 @@ local Text_Task = readonly({
   },
   Task_10153_Name = {Text = "Bersaglio"},
   Task_10154_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10154_Name = {
     Text = "Superamento Perfetto"
@@ -317,13 +317,13 @@ local Text_Task = readonly({
     Text = "Mente Limpida"
   },
   Task_10191_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10191_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10192_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10192_Name = {
     Text = "Superamento Perfetto"
@@ -1042,13 +1042,13 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
   },
   Task_10336_Name = {Text = "Bersaglio"},
   Task_10337_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10337_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10338_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10338_Name = {
     Text = "Superamento Perfetto"
@@ -1060,43 +1060,43 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Vinci la Battaglia finale entro 7 turni"
   },
   Task_10340_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10340_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10341_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10341_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10342_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10342_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10343_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10343_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10344_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10344_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10345_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10345_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10346_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10346_Name = {
     Text = "Superamento Perfetto"
@@ -1721,7 +1721,7 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Completa il livello"
   },
   Task_10472_Desc = {
-    Text = "Completa il Capitolo 2 della Storia principale \"Eredità di Cera\""
+    Text = "Completa Stadio 2-16"
   },
   Task_10473_CompleteCondDesc = {
     Text = "Livello Totale>={s1}"
@@ -1955,13 +1955,13 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Rivelazione stupefacente"
   },
   Task_10514_Desc = {
-    Text = "Il numero di Carte di Tipo X è minore o uguale a 3 al Completamento del Livello."
+    Text = "Quando il numero di carte di Tipo X è inferiore o uguale a 3 al completamento"
   },
   Task_10514_Name = {
     Text = "Frontiera dell'Immunità"
   },
   Task_10515_Desc = {
-    Text = "Al Completamento, il numero di Carte di Tipo X è maggiore o uguale a 3."
+    Text = "Quando il numero di carte di Tipo X è superiore o uguale a 3 al completamento"
   },
   Task_10515_Name = {
     Text = "Condizioni Critiche"
@@ -2003,7 +2003,7 @@ Ignoranti, privi di luce, privi di nome.]]
   },
   Task_10523_Name = {Text = "Compito 2"},
   Task_10524_Desc = {
-    Text = "Completamento Storia Principale: Difficile 1-8"
+    Text = "Completa Stadio Difficile 1-8"
   },
   Task_10524_Name = {Text = "Compito 3"},
   Task_10525_Desc = {
@@ -2093,34 +2093,34 @@ Ignoranti, privi di luce, privi di nome.]]
   },
   Task_10539_Name = {Text = "Fase II"},
   Task_10540_Desc = {
-    Text = "Completamento Storia Principale Capitolo 1 \"L'enigma del Distretto Est\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 1-8"
   },
   Task_10544_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10544_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10545_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10545_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10546_Desc = {
-    Text = "Accesso cumulativo per 2 giorni"
+    Text = "Accesso × 2 giorni"
   },
   Task_10546_Name = {
     Text = "Ciao, Custode"
   },
   Task_10547_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10547_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10548_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10548_Name = {
     Text = "Superamento Perfetto"
@@ -2129,7 +2129,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Completamento Fessura del Caos I"
   },
   Task_10550_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10550_Name = {
     Text = "Superamento Perfetto"
@@ -2165,7 +2165,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Pianificazione Strategica"
   },
   Task_10557_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10557_Name = {
     Text = "Superamento Perfetto"
@@ -2311,7 +2311,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Vinci la Battaglia finale entro 15 turni"
   },
   Task_10595_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10595_Name = {
     Text = "Superamento Perfetto"
@@ -2345,7 +2345,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Accedi al gioco"
   },
   Task_10601_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10601_Name = {
     Text = "Superamento Perfetto"
@@ -2399,7 +2399,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Calma ed Eleganza"
   },
   Task_10610_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10610_Name = {
     Text = "Superamento Perfetto"
@@ -2459,7 +2459,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Rovine dell'Ultra III"
   },
   Task_10622_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10622_Name = {
     Text = "Superamento Perfetto"
@@ -2471,7 +2471,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Rovine dell'Ultra"
   },
   Task_10624_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10624_Name = {
     Text = "Superamento Perfetto"
@@ -2507,7 +2507,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Rovine di Aequor V"
   },
   Task_10630_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10630_Name = {
     Text = "Superamento Perfetto"
@@ -2519,19 +2519,19 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Ora della Caccia"
   },
   Task_10632_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10632_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10633_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10633_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10634_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10634_Name = {
     Text = "Superamento Perfetto"
@@ -2543,19 +2543,19 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Potere delle Reliquie"
   },
   Task_10636_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10636_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10637_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10637_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10638_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10638_Name = {
     Text = "Superamento Perfetto"
@@ -2565,31 +2565,31 @@ Ignoranti, privi di luce, privi di nome.]]
   },
   Task_10639_Name = {Text = "Fase IV"},
   Task_10640_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10640_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10641_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10641_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10642_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10642_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10643_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10643_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10644_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10644_Name = {
     Text = "Superamento Perfetto"
@@ -2669,8 +2669,10 @@ Ignoranti, privi di luce, privi di nome.]]
   Task_10658_Name = {
     Text = "Battaglia Vinta <size=20><color=#747474>30 punti per battaglia</color></size>"
   },
-  Task_10660_Desc = {Text = "Squeak"},
-  Task_10660_Name = {Text = "Squeak"},
+  Task_10660_Desc = {Text = "Squeak!"},
+  Task_10660_Name = {
+    Text = "Squeak squeak!"
+  },
   Task_10661_Desc = {
     Text = "Livello completato"
   },
@@ -2727,7 +2729,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Acquisto Oro"
   },
   Task_10672_Desc = {
-    Text = "Metti \"mi piace\" ai tuoi Alumni 10 volte"
+    Text = "Metti Mi piace ad altri Custodi 10 volte"
   },
   Task_10672_Name = {
     Text = "Metti \"mi piace\" ai tuoi amici"
@@ -2749,7 +2751,7 @@ Ignoranti, privi di luce, privi di nome.]]
   },
   Task_10675_Name = {Text = "Prove"},
   Task_10676_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_10676_Name = {
     Text = "Supporto amici"
@@ -2791,10 +2793,10 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "La Sicurezza Prima di Tutto"
   },
   Task_10682_Desc = {
-    Text = "Vinci la battaglia finale entro 25 turni"
+    Text = "Vinci la Battaglia finale entro 25 turni"
   },
   Task_10682_Name = {
-    Text = "Vinci la battaglia finale entro 25 turni"
+    Text = "Vinci la Battaglia finale entro 25 turni"
   },
   Task_10683_Desc = {
     Text = "Edificare 1 Risvegliato del Reame del Caos al Grado 2"
@@ -2809,7 +2811,7 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Esegui la Risonanza 8 volte nell'Evento d'Indagine \"Attenti ai Segugi\"."
   },
   Task_10684_Name2 = {
-    Text = "Eco di Resilienza III"
+    Text = "Eco della Sopportazione III"
   },
   Task_10685_Desc = {
     Text = "Completare il livello con almeno 2 Risvegliatori del Caos"
@@ -2868,19 +2870,19 @@ Ignoranti, privi di luce, privi di nome.]]
   },
   Task_10694_Name = {Text = "Bersaglio"},
   Task_10695_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10695_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10696_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10696_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10698_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10698_Name = {
     Text = "Superamento Perfetto"
@@ -2968,19 +2970,19 @@ Ignoranti, privi di luce, privi di nome.]]
     Text = "Difesa Eccessiva"
   },
   Task_10727_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10727_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10728_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10728_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10729_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10729_Name = {
     Text = "Superamento Perfetto"
@@ -3021,7 +3023,7 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Ricerca: Brewscript"
   },
   Task_10737_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10737_Name = {
     Text = "Superamento Perfetto"
@@ -3033,13 +3035,13 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Risoluzione Rapida"
   },
   Task_10739_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10739_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10740_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10740_Name = {
     Text = "Superamento Perfetto"
@@ -3174,7 +3176,7 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Esegui la Risonanza 10 volte nell'Evento d'Indagine \"Attenti ai Segugi\""
   },
   Task_10759_Name2 = {
-    Text = "Eco di Resilienza IV"
+    Text = "Eco della Sopportazione IV"
   },
   Task_10760_Desc = {
     Text = "Risuona 3 volte nell'Evento d'Indagine \"@1@2\""
@@ -3276,73 +3278,73 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Zona D-Effetto"
   },
   Task_10775_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10775_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10776_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10776_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10777_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10777_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10778_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10778_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10779_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10779_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10780_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10780_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10781_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10781_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10782_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10782_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10783_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10783_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10784_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10784_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10785_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10785_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10786_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10786_Name = {
     Text = "Superamento Perfetto"
@@ -3357,49 +3359,49 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Ricerca: Formulae Codex"
   },
   Task_10789_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10789_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10790_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10790_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10791_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10791_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10792_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10792_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10793_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10793_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10794_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10794_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10795_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10795_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10796_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10796_Name = {
     Text = "Superamento Perfetto"
@@ -3513,43 +3515,43 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Farmacologa geniale"
   },
   Task_10818_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10818_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10819_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10819_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10820_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10820_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10821_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10821_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10822_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10822_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10823_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10823_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10824_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10824_Name = {
     Text = "Superamento Perfetto"
@@ -3567,7 +3569,7 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Completa il livello"
   },
   Task_10827_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10827_Name = {
     Text = "Superamento Perfetto"
@@ -3579,13 +3581,13 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Risoluzione Rapida"
   },
   Task_10830_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10830_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10831_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10831_Name = {
     Text = "Superamento Perfetto"
@@ -3657,7 +3659,7 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Pianificazione Strategica"
   },
   Task_10852_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10852_Name = {
     Text = "Superamento Perfetto"
@@ -3819,7 +3821,7 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Signore dell'Ultra V"
   },
   Task_10880_Desc = {
-    Text = "Completamento Storia Principale: Difficile 2-11"
+    Text = "Completa Stadio Difficile 2-11"
   },
   Task_10880_Name = {Text = "Compito 3"},
   Task_10881_Desc = {
@@ -3971,7 +3973,7 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Colpo Preciso"
   },
   Task_10908_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10908_Name = {
     Text = "Superamento Perfetto"
@@ -4003,7 +4005,9 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
   Task_10913_Desc = {
     Text = "Squeak, squeak...!!"
   },
-  Task_10913_Name = {Text = "Squeak"},
+  Task_10913_Name = {
+    Text = "Squeak squeak!"
+  },
   Task_10914_Desc = {
     Text = "Prosegui verso l'ufficio del direttore"
   },
@@ -4114,7 +4118,7 @@ Devi fare del tuo meglio per assicurarti che non restino indietro.]]
     Text = "Evocazione Nera IV"
   },
   Task_10933_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10933_Name = {
     Text = "Superamento Perfetto"
@@ -4134,7 +4138,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Si sblocca al Livello Custode 25"
   },
   Task_10935_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10935_Name = {
     Text = "Superamento Perfetto"
@@ -4190,7 +4194,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "HP Residui <size=20><color=#747474>1 punto per 1% HP, max 100</color></size>"
   },
   Task_10953_Desc = {
-    Text = "Completamento Storia Principale Capitolo 2 \"Eredità di Cera\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 2-11"
   },
   Task_10954_Desc = {
     Text = "Calma i fanciulli adirati"
@@ -4284,7 +4288,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Colpo Preciso"
   },
   Task_10974_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10974_Name = {
     Text = "Superamento Perfetto"
@@ -4302,7 +4306,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Si sblocca al completamento della Storia principale 1-13"
   },
   Task_10976_Desc = {
-    Text = "Completamento Storia Principale: Difficile 4-12"
+    Text = "Completa Stadio Difficile 4-12"
   },
   Task_10976_Name = {Text = "Compito 3"},
   Task_10977_Desc = {
@@ -4318,19 +4322,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Vinci la Battaglia finale entro 5 turni"
   },
   Task_10982_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10982_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10983_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10983_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10984_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10984_Name = {
     Text = "Superamento Perfetto"
@@ -4342,13 +4346,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Rovine della Caro III"
   },
   Task_10986_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10986_Name = {
     Text = "Superamento Perfetto"
   },
   Task_10987_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_10987_Name = {
     Text = "Superamento Perfetto"
@@ -4428,7 +4432,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Rovine di Aequor IV"
   },
   Task_11006_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11006_Name = {
     Text = "Superamento Perfetto"
@@ -4443,7 +4447,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Mamma, Non Mi Fa Male"
   },
   Task_11008_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11008_Name = {
     Text = "Superamento Perfetto"
@@ -4473,7 +4477,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_11013_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11013_Name = {
     Text = "Superamento Perfetto"
@@ -4628,31 +4632,31 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_11042_Name = {Text = "Bersaglio"},
   Task_11043_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11043_Name = {
     Text = "Superamento Perfetto"
   },
   Task_11044_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11044_Name = {
     Text = "Superamento Perfetto"
   },
   Task_11045_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11045_Name = {
     Text = "Superamento Perfetto"
   },
   Task_11046_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11046_Name = {
     Text = "Superamento Perfetto"
   },
   Task_11047_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11047_Name = {
     Text = "Superamento Perfetto"
@@ -4748,7 +4752,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_11069_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11069_Name = {
     Text = "Superamento Perfetto"
@@ -4932,13 +4936,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_11102_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11102_Name = {
     Text = "Superamento Perfetto"
   },
   Task_11103_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11103_Name = {
     Text = "Superamento Perfetto"
@@ -4962,7 +4966,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Signore della Caro III"
   },
   Task_11107_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11107_Name = {
     Text = "Superamento Perfetto"
@@ -5007,10 +5011,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa una Missione Quotidiana"
   },
   Task_11116_Name = {
-    Text = "Sfida Giornaliera"
+    Text = "Sfide Giornaliere"
   },
   Task_11117_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11117_Name = {
     Text = "Superamento Perfetto"
@@ -5076,7 +5080,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_11129_Name = {Text = "Bersaglio"},
   Task_11130_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11130_Name = {
     Text = "Superamento Perfetto"
@@ -5194,10 +5198,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Mente Limpida"
   },
   Task_11156_Desc = {
-    Text = "Completamento Storia Principale Capitolo 1 \"L'enigma del Distretto Est\""
+    Text = "Completa Stadio 1-15"
   },
   Task_11157_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_11157_Name = {
     Text = "Superamento Perfetto"
@@ -5308,7 +5312,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa la Prova di Pollux 1 volta"
   },
   Task_116768_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_116769_Desc = {
     Text = "Supera il Dominio Arcano una volta"
@@ -5329,7 +5333,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa 20 Incarichi"
   },
   Task_116775_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_116776_Desc = {
     Text = "Completa 4 Missioni Quotidiane"
@@ -5353,7 +5357,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa la Prova di Pollux 1 volta"
   },
   Task_116793_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_116793_Name = {Text = "3 vittorie"},
   Task_116794_Desc = {
@@ -5361,7 +5365,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_116794_Name = {Text = "1 vittoria"},
   Task_116795_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_116795_Name = {Text = "6 vittorie"},
   Task_116796_Desc = {
@@ -5419,31 +5423,31 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 9 giorni"
   },
   Task_116888_Desc = {
-    Text = "Accedi per un totale di 10 giorni"
+    Text = "Accesso: 10 giorni"
   },
   Task_116890_Desc = {
-    Text = "Accedi per un totale di 8 giorni"
+    Text = "Accesso: 8 giorni"
   },
   Task_116891_Desc = {
     Text = "Accesso: 16 giorni"
   },
   Task_116892_Desc = {
-    Text = "Accedi per un totale di 15 giorni"
+    Text = "Accedi per 15 giorni"
   },
   Task_116894_Desc = {
     Text = "Accedi per un totale di 4 giorni"
   },
   Task_116895_Desc = {
-    Text = "Accedi per 5 giorni cumulativi"
+    Text = "Accedi per un totale di 5 giorni"
   },
   Task_116896_Desc = {
-    Text = "Accedi per 3 giorni cumulativi"
+    Text = "Accedi per un totale di 3 giorni"
   },
   Task_116897_Desc = {
-    Text = "Accesso cumulativo per 6 giorni"
+    Text = "Accedi per un totale di 6 giorni"
   },
   Task_116899_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_116900_Desc = {
     Text = "Accesso: 14 giorni"
@@ -5471,11 +5475,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_117304_Name = {Text = "1 vittoria"},
   Task_117305_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_117305_Name = {Text = "6 vittorie"},
   Task_117306_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_117306_Name = {Text = "3 vittorie"},
   Task_117307_Desc = {
@@ -5485,19 +5489,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_117487_Desc = {
-    Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\" in difficoltà ardua"
+    Text = "Completa il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\" in modalità Difficile"
   },
   Task_117487_Name = {
     Text = "Mai dire mai: Difficile"
   },
   Task_117488_Desc = {
-    Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\""
+    Text = "Completa il Paesaggio Onirico \"Ci Vediamo nell'Isola che Non C'è\""
   },
   Task_117488_Name = {
     Text = "Mai dire mai"
   },
   Task_117489_Desc = {
-    Text = "Completa il Paesaggio Onirico \"Oltre i cieli: Parte II\""
+    Text = "Clear Dreamscape \"Beyond the Skies: Part II\""
   },
   Task_117489_Name = {
     Text = "Sopra il cielo azzurro"
@@ -5732,13 +5736,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Estrai 36000 Essenza di Silver Core"
   },
   Task_119695_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_119696_Desc = {
     Text = "Completa il Capitolo dell'Oblio Capitolo 4 \"Dove regna il silenzio\""
   },
   Task_119697_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale \"Paradise.\""
+    Text = "Completa il Capitolo Astrale, Capitolo 4: \"Paradiso\""
   },
   Task_119698_Desc = {
     Text = "Usa l'Abilità di posse 200 volte"
@@ -5774,7 +5778,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Paradiso Perduto"
   },
   Task_120504_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale a difficoltà 4-6"
+    Text = "Azzera Regno Astrale Capitolo 4-6"
   },
   Task_120505_Desc = {
     Text = "Completa l'Evento d'Indagine \"Paradise\" a difficoltà Difficile"
@@ -5798,7 +5802,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_120509_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale \"Paradise\" a difficoltà difficile"
+    Text = "Azzera Regno Astrale Capitolo 4 \"Paradiso\" Difficile"
   },
   Task_120510_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
@@ -5807,7 +5811,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_120512_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale a difficoltà 4-6"
+    Text = "Azzera Regno Astrale Capitolo 4-6"
   },
   Task_120514_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
@@ -5816,16 +5820,16 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_120516_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale a difficoltà 4-5 (difficile)"
+    Text = "Azzera Regno Astrale Capitolo 4-5: Difficile"
   },
   Task_120517_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_120518_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale a difficoltà 4-5 (difficile)"
+    Text = "Azzera Regno Astrale Capitolo 4-5: Difficile"
   },
   Task_120519_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale \"Paradise.\""
+    Text = "Azzera Regno Astrale 4-16"
   },
   Task_120520_Desc = {
     Text = "Risuona 7 volte nell'Evento d'Indagine \"@1@2\""
@@ -5837,7 +5841,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Eco del Delirio IV"
   },
   Task_120521_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale \"Paradise\" a difficoltà difficile"
+    Text = "Azzera Regno Astrale Capitolo 4 \"Paradiso\" Difficile"
   },
   Task_120522_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
@@ -5852,7 +5856,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Eco del Delirio II"
   },
   Task_120524_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale \"Paradise.\""
+    Text = "Azzera Regno Astrale 4-16"
   },
   Task_120535_Desc = {
     Text = "Completa il Capitolo dell'Oblio Capitolo 4 \"Dove regna il silenzio\""
@@ -5861,10 +5865,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completamento Capitolo dell'Oblio Capitolo 7 \"Flusso del Desiderio\""
   },
   Task_120537_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_120538_Desc = {
-    Text = "Completa il Capitolo 4 del Capitolo Astrale \"Paradise.\""
+    Text = "Completa il Capitolo Astrale, Capitolo 4: \"Paradiso\""
   },
   Task_120549_Desc = {
     Text = "Combatti 100 partite in Traphase senza arrenderti"
@@ -5948,7 +5952,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Punteggio massimo raggiunto in Immersione Fantasmatica: 5000"
   },
   Task_120890_Desc = {
-    Text = "Completa un'\"Immersione Fantasmatica\""
+    Text = "Completa una volta l'\"Immersione Fantasmatica\""
   },
   Task_120891_Desc = {
     Text = "Copia la formazione una volta nella \"Classifica\" in \"Immersione Fantasmatica\""
@@ -5963,11 +5967,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Punteggio massimo nell'Immersione Fantasmatica: 3000"
   },
   Task_120966_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_120966_Name = {Text = "3 vittorie"},
   Task_120967_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_120967_Name = {Text = "6 vittorie"},
   Task_120968_Desc = {
@@ -6044,7 +6048,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Supera il Dominio Arcano una volta"
   },
   Task_121045_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_121046_Desc = {
     Text = "Completa la Prova di Mouchette una volta"
@@ -6068,7 +6072,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Supera il Dominio Arcano una volta"
   },
   Task_121061_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_121062_Desc = {
     Text = "Completa la Prova di Mouchette una volta"
@@ -6377,67 +6381,67 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa 1 \"Immersione Fantasmatica\" usando Risvegliatori di Caro e del Reame Ultra"
   },
   Task_121834_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121834_Name = {
     Text = "Superamento Perfetto"
   },
   Task_121835_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121835_Name = {
     Text = "Superamento Perfetto"
   },
   Task_121836_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121836_Name = {
     Text = "Superamento Perfetto"
   },
   Task_121837_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121837_Name = {
     Text = "Superamento Perfetto"
   },
   Task_121838_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121838_Name = {
     Text = "Superamento Perfetto"
   },
   Task_121839_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121839_Name = {
     Text = "Superamento Perfetto"
   },
   Task_121840_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121840_Name = {
     Text = "Superamento Perfetto"
   },
   Task_121841_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121841_Name = {
     Text = "Superamento Perfetto"
   },
   Task_121842_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121842_Name = {
     Text = "Superamento Perfetto"
   },
   Task_121843_Desc = {
-    Text = "Sopporta tutte le Maledizioni e sconfiggi il \"Velo del Paradiso\" entro 15 turni."
+    Text = "Sopporta tutte le Maledizioni e sconfiggi il \"Velo del Paradiso\" entro 15 turni"
   },
   Task_121843_Name = {
     Text = "Paradiso Perduto: Nascosto"
   },
   Task_121844_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_121844_Name = {
     Text = "Superamento Perfetto"
@@ -6557,10 +6561,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Usa un qualsiasi Risvegliatore del Caos per vincere due volte ne \"L'Io Perduto\""
   },
   Task_122411_Desc = {
-    Text = "+250/500/750/1000 punti per 1/2/3/4 Risvegliatori Potenziati schierati. (Attualmente: {s1})"
+    Text = "Ottieni 250/500 pt quando vengono schierati 1/2 Risvegliatori potenziati della settimana. (Attualmente: {s1})"
   },
   Task_122411_Name = {
-    Text = "Richiamo dell'Abisso<size=20><color=#747474>Quando si schierano 1/2/3/4 Risvegliatori Potenziati, si ottengono 250 / 500 / 750 / 1000 punti</color></size>"
+    Text = "Designazione <size=20><color=#747474>ottieni 250/500 pt quando vengono schierati 1/2 Risvegliatori potenziati della settimana.</color></size>"
   },
   Task_122584_Name = {
     Text = "Uccidere tutti i BOSS"
@@ -6671,7 +6675,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Supera il Dominio Arcano una volta"
   },
   Task_123328_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_123329_Desc = {
     Text = "Completa 4 Missioni Quotidiane"
@@ -6686,7 +6690,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risveglio 30 volte"
   },
   Task_123333_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_123334_Desc = {
     Text = "Completa la Prova di Thais una volta"
@@ -6707,11 +6711,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risveglio 30 volte"
   },
   Task_123488_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_123488_Name = {Text = "3 vittorie"},
   Task_123489_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_123489_Name = {Text = "6 vittorie"},
   Task_123490_Desc = {
@@ -6740,7 +6744,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Vinci 2 volte in \"Ambizione Bestiale\" usando un Risvegliatore Caro"
   },
   Task_124214_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_124214_Name = {Text = "3 vittorie"},
   Task_124215_Desc = {
@@ -6754,7 +6758,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_124216_Name = {Text = "1 vittoria"},
   Task_124217_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_124217_Name = {Text = "6 vittorie"},
   Task_124797_Desc = {
@@ -6938,7 +6942,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completamento di \"Ascensione del cadavere\" a Difficoltà Follia"
   },
   Task_125500_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_125500_Name = {Text = "6 vittorie"},
   Task_125501_Desc = {
@@ -6952,7 +6956,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_125502_Name = {Text = "1 vittoria"},
   Task_125503_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_125503_Name = {Text = "3 vittorie"},
   Task_125686_Desc = {
@@ -6996,61 +7000,61 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_125695_Name = {Text = "Bersaglio"},
   Task_125845_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125845_Name = {
     Text = "Superamento Perfetto"
   },
   Task_125846_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125846_Name = {
     Text = "Superamento Perfetto"
   },
   Task_125847_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125847_Name = {
     Text = "Superamento Perfetto"
   },
   Task_125848_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125848_Name = {
     Text = "Superamento Perfetto"
   },
   Task_125849_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125849_Name = {
     Text = "Superamento Perfetto"
   },
   Task_125850_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125850_Name = {
     Text = "Superamento Perfetto"
   },
   Task_125851_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125851_Name = {
     Text = "Superamento Perfetto"
   },
   Task_125852_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125852_Name = {
     Text = "Superamento Perfetto"
   },
   Task_125853_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125853_Name = {
     Text = "Superamento Perfetto"
   },
   Task_125854_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_125854_Name = {
     Text = "Superamento Perfetto"
@@ -7137,13 +7141,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Supera \"Colpi di scena\" a qualsiasi difficoltà"
   },
   Task_126385_Desc = {
-    Text = "Supera il Capitolo 5 \"Fated Theater\" di Astral Reign: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   Task_126386_Desc = {
-    Text = "Supera il Capitolo 5 \"Fated Theater\" di Astral Reign: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\": Difficile"
   },
   Task_126387_Desc = {
-    Text = "Supera il Capitolo 5-7 di Astral Reign"
+    Text = "Azzera Regno Astrale Capitolo 5-7"
   },
   Task_126388_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
@@ -7164,22 +7168,22 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_126395_Desc = {
-    Text = "Supera il Capitolo 5 \"Fated Theater\" di Astral Reign"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   Task_126396_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_126397_Desc = {
-    Text = "Supera il Capitolo 5-6 di Astral Reign: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 5-6: Difficile"
   },
   Task_126398_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_126399_Desc = {
-    Text = "Supera il Capitolo 5-6 di Astral Reign: Difficile"
+    Text = "Azzera Regno Astrale Capitolo 5-6: Difficile"
   },
   Task_126400_Desc = {
-    Text = "Supera il Capitolo 5-7 di Astral Reign"
+    Text = "Azzera Regno Astrale Capitolo 5-7"
   },
   Task_126401_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
@@ -7188,7 +7192,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_126403_Desc = {
-    Text = "Supera il Capitolo 5 \"Fated Theater\" di Astral Reign"
+    Text = "Azzera Regno Astrale Capitolo 5 \"Teatro del Fato\""
   },
   Task_126493_Desc = {
     Text = "Soliloqui di Panlong VII"
@@ -7224,11 +7228,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_127072_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_127072_Name = {Text = "3 vittorie"},
   Task_127073_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_127073_Name = {Text = "6 vittorie"},
   Task_127074_Desc = {
@@ -7425,7 +7429,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Fase 2: Sconfiggi \"Feto Divino\" a qualsiasi difficoltà"
   },
   Task_129895_Desc = {
-    Text = "Completa il Registro Operazioni Speciali \"Espresso del Festival di Primavera\""
+    Text = "Completa il Registro Operazioni Speciali \"Espresso della Festa di primavera\""
   },
   Task_129895_Name = {
     Text = "Vigilia di Capodanno"
@@ -7532,15 +7536,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_130213_Desc = {
     Text = "Con i Risvegliatori del Caos, vinci due volte in \"rinascita sottosopra\""
   },
-  Task_130412_Desc = {
-    Text = "Illuminare 2 all'ottenimento di Genesi: Ogier"
-  },
-  Task_130412_Name = {
-    Text = "Illuminare 2 all'ottenimento di Genesi: Ogier"
-  },
-  Task_130412_UnlockCondDesc = {
-    Text = "Evento @ Evento Pacchetto Illuminare 2 del Risvegliatore Genesi Ogier"
-  },
   Task_130413_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
@@ -7562,58 +7557,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_130416_UnlockCondDesc = {
     Text = "Evento @ Evento Pacchetto Illuminare 2 del Risvegliatore Shaye"
   },
-  Task_130417_Desc = {
-    Text = "Illuminare 2 all'ottenimento di Satogua"
-  },
-  Task_130417_Name = {
-    Text = "Illuminare 2 all'ottenimento di Satogua"
-  },
-  Task_130417_UnlockCondDesc = {
-    Text = "Evento @ Evento Pacchetto Illuminare 2 del Risvegliatore Satogua"
-  },
-  Task_130418_Desc = {
-    Text = "Illuminare 6 all'ottenimento di Satogua"
-  },
-  Task_130418_Name = {
-    Text = "Illuminare 6 all'ottenimento di Satogua"
-  },
-  Task_130418_UnlockCondDesc = {
-    Text = "Evento @ Evento Pacchetto Illuminare 2 del Risvegliatore Satogua"
-  },
-  Task_130420_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_130421_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
   Task_130424_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_130425_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_130427_Desc = {
-    Text = "Illuminare 6 all'ottenimento di Oberon: Falsonata"
-  },
-  Task_130427_Name = {
-    Text = "Illuminare 6 all'ottenimento di Oberon: Falsonata"
-  },
-  Task_130427_UnlockCondDesc = {
-    Text = "Evento @ Evento Pacchetto Illuminare 2 del Risvegliatore Genesi Ogier"
-  },
-  Task_130429_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_130440_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_130441_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_130442_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_130446_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_130447_UnlockCondDesc = {
@@ -7622,17 +7566,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_130448_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
-  Task_130459_Desc = {
-    Text = "L'Affinità di Ogier Genesi raggiunge il Livello 10"
-  },
-  Task_130460_Desc = {
-    Text = "L'Affinità di Tsathoggua raggiunge il Livello 10"
-  },
   Task_130461_Desc = {
     Text = "L'Affinità di Shaye raggiunge il Livello 10"
   },
   Task_130555_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_130555_Name = {Text = "3 vittorie"},
   Task_130556_Desc = {
@@ -7646,7 +7584,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_130557_Name = {Text = "1 vittoria"},
   Task_130558_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_130558_Name = {Text = "6 vittorie"},
   Task_130950_Desc = {
@@ -7807,7 +7745,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completare tutti i compiti delle Prove settimanali in 1 settimana"
   },
   Task_131376_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_131377_Desc = {
     Text = "Completa 20 Incarichi"
@@ -7831,7 +7769,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Supera il Dominio Arcano una volta"
   },
   Task_131384_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_131385_Desc = {
     Text = "Completamento della Prova di Ryker 1 volta"
@@ -8377,7 +8315,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Usa Esaltazione 12 volte in Traphase"
   },
   Task_131768_Desc = {
-    Text = "Completamento Psico-immersione \"La riva perduta\""
+    Text = "Completa l'Immersione Psichica \"Mai più la riva\""
   },
   Task_131768_Name = {Text = "Cip!"},
   Task_131801_Name = {
@@ -8420,11 +8358,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_132455_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_132455_Name = {Text = "3 vittorie"},
   Task_132456_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_132456_Name = {Text = "6 vittorie"},
   Task_132457_Desc = {
@@ -8519,7 +8457,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa 20 Incarichi"
   },
   Task_132933_Desc = {
-    Text = "I Punti Addestramento della Zona D-Effetto raggiungono 100"
+    Text = "Raggiungi 100 punti in D-zona"
   },
   Task_133297_Desc = {
     Text = "Supera il Paesaggio Onirico \"Dominio Culinario\""
@@ -8531,7 +8469,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Gli Ioni attivi raffinati raggiungono 1000"
   },
   Task_133303_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_133304_Desc = {
     Text = "Gli Ioni attivi raffinati raggiungono 1000"
@@ -8567,7 +8505,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa una qualsiasi Missione stagionale"
   },
   Task_133315_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_133316_Desc = {
     Text = "Accesso × 1 giorno"
@@ -8681,7 +8619,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Eco dell'Obbedienza II"
   },
   Task_134099_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_134099_Name = {
     Text = "Superamento Perfetto"
@@ -8701,14 +8639,8 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_134125_Desc = {
     Text = "Saya raggiunge Ondata Psichica 12"
   },
-  Task_134126_Desc = {
-    Text = "Tsathoggua raggiunge Ondata Psichica 12"
-  },
   Task_134127_Desc = {
     Text = "Thais raggiunge Ondata Psichica 12"
-  },
-  Task_134128_Desc = {
-    Text = "Tulu: Sovrano raggiunge Ondata Psichica 12"
   },
   Task_134129_Desc = {
     Text = "Helot raggiunge Ondata Psichica 12"
@@ -8843,10 +8775,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Miryam raggiunge Ondata Psichica 12"
   },
   Task_134394_Desc = {
-    Text = "Accesso cumulativo per 6 giorni"
+    Text = "Accedi per un totale di 6 giorni"
   },
   Task_134395_Desc = {
-    Text = "Accedi per un totale di 10 giorni"
+    Text = "Accesso: 10 giorni"
   },
   Task_134396_Desc = {
     Text = "Accesso: 16 giorni"
@@ -8855,7 +8787,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accedi per un totale di 7 giorni"
   },
   Task_134398_Desc = {
-    Text = "Accedi per un totale di 15 giorni"
+    Text = "Accedi per 15 giorni"
   },
   Task_134399_Desc = {
     Text = "Accesso: 9 giorni"
@@ -8867,7 +8799,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 14 giorni"
   },
   Task_134402_Desc = {
-    Text = "Accedi per 5 giorni cumulativi"
+    Text = "Accedi per un totale di 5 giorni"
   },
   Task_134403_Desc = {
     Text = "Accesso: 11 giorni"
@@ -8876,16 +8808,16 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 13 giorni"
   },
   Task_134405_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_134406_Desc = {
     Text = "Accedi per un totale di 2 giorni"
   },
   Task_134407_Desc = {
-    Text = "Accedi per 3 giorni cumulativi"
+    Text = "Accedi per un totale di 3 giorni"
   },
   Task_134408_Desc = {
-    Text = "Accedi per un totale di 8 giorni"
+    Text = "Accesso: 8 giorni"
   },
   Task_134409_Desc = {
     Text = "Accesso: 12 giorni"
@@ -8912,7 +8844,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Gioca un totale di 300 carte"
   },
   Task_138586_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_138587_Desc = {
     Text = "I Punti Addestramento della Zona D-Effetto raggiungono 100"
@@ -8930,7 +8862,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Gioca un totale di 300 carte"
   },
   Task_138592_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_138593_Desc = {
     Text = "Gli Ioni attivi raffinati raggiungono 1000"
@@ -8963,7 +8895,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa tutte le missioni sopra indicate"
   },
   Task_139121_Desc = {
-    Text = "Risveglio 1000 volte"
+    Text = "Effettua il Risveglio 1000 volte"
   },
   Task_139123_Desc = {
     Text = "Effettua il Risveglio 250 volte"
@@ -9272,7 +9204,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa una qualsiasi Missione stagionale"
   },
   Task_141513_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_141514_Desc = {
     Text = "Completa 15 Incarichi"
@@ -9290,7 +9222,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa una qualsiasi Missione stagionale"
   },
   Task_141519_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_141520_Desc = {
     Text = "Gli Ioni attivi raffinati raggiungono 1000"
@@ -9422,7 +9354,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Una fresca notte d'estate · Difficile"
   },
   Task_143321_Desc = {
-    Text = "Completa L'errante \"Ebwynnos Evermore\""
+    Text = "Azzera L'errante \"Ebwynnos Evermore\""
   },
   Task_143321_Name = {
     Text = "Una fresca notte d'estate"
@@ -9442,112 +9374,85 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Restare a Ebwynnos"
   },
   Task_144311_Desc = {
-    Text = "Ottieni 250/500/750/1000 pt quando vengono schierati 1/2/3/4 Risvegliatori potenziati settimanali. (Attualmente: {s1})"
+    Text = "Ottieni 250/500/750/1000 pt quando vengono schierati 1/2/3/4 Risvegliatori potenziati della settimana. (Attualmente: {s1})"
   },
   Task_144311_Name = {
-    Text = "Richiamo dell'Abisso<size=20><color=#747474>Quando si schierano 1/2/3/4 Risvegliatori Potenziati, si ottengono 250 / 500 / 750 / 1000 punti </color></size>"
+    Text = "Evocazione dell'Abisso<size=20><color=#747474>Quando schieri 1/2/3/4 Risvegliatori potenziati, ottieni 250 / 500 / 750 / 1000 punti </color></size>"
   },
   Task_144312_Desc = {
     Text = "Supera L'errante \"Testo Temporaneo\""
   },
   Task_144313_Desc = {
-    Text = "rinascita sottosopra: Completato"
+    Text = "Il viaggio alla ricerca del Santo Graal · Completamento"
   },
   Task_144314_Desc = {
-    Text = "Azzera \"Neurotrauma\" in Difficoltà Follia"
-  },
-  Task_144315_Desc = {
-    Text = "Con i Risvegliatori di Aequor, vinci una volta in \"rinascita sottosopra\""
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_144316_Desc = {
-    Text = "Azzera \"Bicchiere della Staffa\" in Difficoltà Follia"
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_144317_Desc = {
-    Text = "Azzera \"Bicchiere della Staffa\" in qualsiasi difficoltà"
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144318_Desc = {
-    Text = "rinascita sottosopra: Reame"
+    Text = "Il viaggio alla ricerca del Santo Graal · Dominio"
   },
   Task_144319_Desc = {
-    Text = "Azzera \"L'Ospedale\" a qualsiasi difficoltà"
-  },
-  Task_144320_Desc = {
-    Text = "Con i Risvegliatori di Aequor, vinci due volte in \"rinascita sottosopra\""
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144321_Desc = {
-    Text = "Azzera \"Tavolo da Pranzo\" in qualsiasi difficoltà"
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144322_Desc = {
-    Text = "Azzera \"Tavolo da Pranzo\" in Difficoltà Follia"
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_144323_Desc = {
-    Text = "Azzera \"Casa Nostra\" a qualsiasi difficoltà"
-  },
-  Task_144324_Desc = {
-    Text = "Con i Risvegliatori Ultra, vinci una volta in \"rinascita sottosopra\""
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144325_Desc = {
-    Text = "Azzera \"Il Pozzo\" in qualsiasi difficoltà"
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144326_Desc = {
-    Text = "Azzera \"Casa Nostra\" a qualsiasi difficoltà"
-  },
-  Task_144327_Desc = {
-    Text = "Con i Risvegliatori del Caos, vinci due volte in \"rinascita sottosopra\""
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144328_Desc = {
-    Text = "Azzera \"L'Ospedale\" a qualsiasi difficoltà"
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144329_Desc = {
-    Text = "Azzera \"Il Pozzo\" in qualsiasi difficoltà"
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144330_Desc = {
-    Text = "Azzera \"A Scuola\" in qualsiasi difficoltà"
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144331_Desc = {
-    Text = "Azzera \"Neurotrauma\" in qualsiasi difficoltà"
-  },
-  Task_144332_Desc = {
-    Text = "Completa tutti gli obiettivi di \"rinascita sottosopra: Completato\""
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144333_Desc = {
-    Text = "Azzera \"Tavolo da Pranzo\" in qualsiasi difficoltà"
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144334_Desc = {
-    Text = "Azzera \"A Scuola\" in Difficoltà Follia"
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_144335_Desc = {
-    Text = "Completa \"Casa Nostra\" a Difficoltà Follia"
-  },
-  Task_144336_Desc = {
-    Text = "Con i Risvegliatori di Caro, vinci una volta in \"rinascita sottosopra\""
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_144337_Desc = {
-    Text = "Azzera \"Neurotrauma\" in qualsiasi difficoltà"
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144338_Desc = {
-    Text = "Azzera \"A Scuola\" in qualsiasi difficoltà"
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144339_Desc = {
-    Text = "Azzera \"Bicchiere della Staffa\" in qualsiasi difficoltà"
-  },
-  Task_144340_Desc = {
-    Text = "Con i Risvegliatori di Caro, vinci due volte in \"rinascita sottosopra\""
-  },
-  Task_144341_Desc = {
-    Text = "Con i Risvegliatori del Caos, vinci una volta in \"rinascita sottosopra\""
-  },
-  Task_144342_Desc = {
-    Text = "Con i Risvegliatori Ultra, vinci due volte in \"rinascita sottosopra\""
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_144343_Desc = {
-    Text = "rinascita sottosopra: Follia"
+    Text = "Il viaggio alla ricerca del Santo Graal · Follia"
   },
   Task_144344_Desc = {
-    Text = "Azzera \"Il Pozzo\" in Difficoltà Follia"
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_144345_Desc = {
-    Text = "Completa \"L'Ospedale\" a Difficoltà Follia"
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_144360_Desc = {
     Text = "Gioca un totale di 300 carte"
@@ -9589,10 +9494,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risveglio 30 volte"
   },
   Task_144373_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_144374_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_144375_Desc = {
     Text = "Accesso × 1 giorno"
@@ -9723,9 +9628,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_145479_Name = {
     Text = "Io Sono la Tempesta"
   },
-  Task_145576_Desc = {
-    Text = "Testo Temporaneo · Esclusiva a tempo limitato"
-  },
   Task_145578_Desc = {
     Text = "Arte dei Mille Desideri: Esclusiva Limitata"
   },
@@ -9739,28 +9641,28 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_146545_Desc = {
-    Text = "Azzera il Capitolo 6-8 del Regno Astrale"
+    Text = "Azzera Regno Astrale Capitolo 6-9"
   },
   Task_146546_Desc = {
-    Text = "Azzera il Capitolo 6 del Regno Astrale \"Quando la Montagna Banchetta\": Difficile"
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\": Difficile"
   },
   Task_146547_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_146548_Desc = {
-    Text = "Azzera il Capitolo 6 del Regno Astrale \"Quando la Montagna Banchetta\": Difficile"
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\": Difficile"
   },
   Task_146549_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_146550_Desc = {
-    Text = "Azzera il Capitolo 6-8 del Regno Astrale"
+    Text = "Azzera Regno Astrale Capitolo 6-9"
   },
   Task_146552_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_146553_Desc = {
-    Text = "Azzera il Capitolo 6 del Regno Astrale \"Quando la Montagna Banchetta\""
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
   },
   Task_146554_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
@@ -9769,10 +9671,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_146556_Desc = {
-    Text = "Azzera il Capitolo 6 6-5 del Regno Astrale in difficoltà Difficile"
+    Text = "Azzera Regno Astrale Capitolo 6-5: Difficile"
   },
   Task_146557_Desc = {
-    Text = "Azzera il Capitolo 6 6-5 del Regno Astrale in difficoltà Difficile"
+    Text = "Azzera Regno Astrale Capitolo 6-5: Difficile"
   },
   Task_146558_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
@@ -9781,127 +9683,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_146560_Desc = {
-    Text = "Azzera il Capitolo 6 del Regno Astrale \"Quando la Montagna Banchetta\""
-  },
-  Task_146801_Desc = {
-    Text = "Usa un Risvegliatore del Mare Profondo e vinci una volta in \"Testo Temporaneo\""
-  },
-  Task_146802_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146803_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
-  },
-  Task_146804_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146805_Desc = {
-    Text = "Usa un qualsiasi Risvegliatore Caro e vinci due volte in \"Testo Temporaneo\""
-  },
-  Task_146806_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146807_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146808_Desc = {
-    Text = "Azzera L'errante \"Cinque giorni di racconti\""
-  },
-  Task_146809_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146810_Desc = {
-    Text = "Usa un Risvegliatore del Mare Profondo e vinci due volte in \"Testo Temporaneo\""
-  },
-  Task_146811_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146812_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146813_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146814_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146815_Desc = {
-    Text = "Usa un qualsiasi Risvegliatore del Caos e vinci una volta in \"Testo Temporaneo\""
-  },
-  Task_146816_Desc = {
-    Text = "Usa un qualsiasi Risvegliatore Ultra e vinci una volta in \"Testo Temporaneo\""
-  },
-  Task_146817_Desc = {
-    Text = "Testo Temporaneo · Completamento"
-  },
-  Task_146818_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146819_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146820_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146821_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
-  },
-  Task_146822_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
-  },
-  Task_146823_Desc = {
-    Text = "Testo Temporaneo · Reame"
-  },
-  Task_146824_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
-  },
-  Task_146825_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
-  },
-  Task_146826_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146827_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146828_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
-  },
-  Task_146829_Desc = {
-    Text = "Usa un qualsiasi Risvegliatore del Caos e vinci due volte in \"Testo Temporaneo\""
-  },
-  Task_146830_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
-  },
-  Task_146831_Desc = {
-    Text = "Usa un qualsiasi Risvegliatore Ultra e vinci due volte in \"Testo Temporaneo\""
-  },
-  Task_146832_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146833_Desc = {
-    Text = "Usa un qualsiasi Risvegliatore Caro e vinci una volta in \"Testo Temporaneo\""
-  },
-  Task_146834_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146835_Desc = {
-    Text = "Testo Temporaneo·Follia"
-  },
-  Task_146836_Desc = {
-    Text = "Completa tutti gli obiettivi di \"Testo Temporaneo · Completamento\""
-  },
-  Task_146837_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
-  },
-  Task_146838_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
-  },
-  Task_146839_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
-  },
-  Task_146840_Desc = {
-    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+    Text = "Azzera Regno Astrale Capitolo 6 \"Quando la Montagna Banchetta\""
   },
   Task_147442_Desc = {
     Text = "Usa un qualsiasi Risvegliatore Caro e vinci due volte in \"Testo Temporaneo\""
@@ -9942,12 +9724,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_147461_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
-  Task_147464_Desc = {
-    Text = "Completa il vagabondaggio \"Testo Temporaneo\""
-  },
-  Task_147464_Name = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
   Task_147465_Desc = {
     Text = "Illuminare 6 all'ottenimento di Tinct: Vespera"
   },
@@ -9971,12 +9747,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_147476_Desc = {
     Text = "Completa tutti gli obiettivi di \"Testo Temporaneo · Completamento\""
-  },
-  Task_147478_Desc = {
-    Text = "Completa L'errante \"Testo Temporaneo\" in difficoltà Difficile"
-  },
-  Task_147478_Name = {
-    Text = "Testo Temporaneo·Difficile"
   },
   Task_147483_Desc = {
     Text = "Usa un qualsiasi Risvegliatore Ultra e vinci due volte in \"Testo Temporaneo\""
@@ -10015,7 +9785,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_147563_Desc = {
-    Text = "Testo Temporaneo·Follia"
+    Text = "Testo temporaneo: Follia"
   },
   Task_147564_Desc = {
     Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
@@ -10033,7 +9803,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_147569_Desc = {
-    Text = "Testo Temporaneo · Reame"
+    Text = "Testo temporaneo·Reame"
   },
   Task_147570_Desc = {
     Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
@@ -10048,69 +9818,41 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
   },
   Task_147574_Desc = {
-    Text = "Testo Temporaneo · Completamento"
+    Text = "Testo temporaneo: Completato"
   },
   Task_147575_Desc = {
     Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
   },
   Task_147676_Desc = {
-    Text = "Il Livello del giocatore raggiunge il Livello 2"
+    Text = "Aumenta per la prima volta il Livello del Custode"
   },
   Task_147676_Name = {
-    Text = "(Da confezionare)"
+    Text = "La prima lezione"
   },
   Task_147677_Desc = {
-    Text = "Possiedi 1 Risvegliatore di Livello 10"
+    Text = "Aumenta per la prima volta il Livello del Risvegliatore"
   },
   Task_147677_Name = {
-    Text = "(Da confezionare)"
+    Text = "Gli spiriti prendono forma"
   },
   Task_147678_Desc = {
     Text = "Completa l'Evento d'Indagine \"Giorno d'iscrizione\""
   },
   Task_147678_Name = {
-    Text = "(Da confezionare)"
+    Text = "Ci attende una lunga notte"
   },
   Task_147679_Desc = {
-    Text = "Possiedi 5 Risvegliatori"
+    Text = "Effettua il Risveglio per la prima volta"
   },
   Task_147679_Name = {
-    Text = "(Da confezionare)"
+    Text = "Dall'aldilà"
   },
-  Task_147894_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147894_Name = {Text = "Bersaglio"},
   Task_147895_Desc = {
     Text = "Completa la Storia Principale \"Quando la Montagna Banchetta\" in Modalità Difficile"
   },
   Task_147895_Name = {
     Text = "Riposo a 8.840 Metri: Difficile"
   },
-  Task_147896_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147896_Name = {Text = "Bersaglio"},
-  Task_147897_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147897_Name = {Text = "Bersaglio"},
-  Task_147898_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147898_Name = {Text = "Bersaglio"},
-  Task_147899_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147899_Name = {Text = "Bersaglio"},
-  Task_147900_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147900_Name = {Text = "Bersaglio"},
-  Task_147901_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147901_Name = {Text = "Bersaglio"},
   Task_147902_Desc = {
     Text = "Risuona 9 volte nell'Evento d'Indagine \"@1@2\""
   },
@@ -10120,14 +9862,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_147902_Name2 = {
     Text = "Rito Settuplice degli Ingenui IV"
   },
-  Task_147903_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147903_Name = {Text = "Bersaglio"},
-  Task_147904_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147904_Name = {Text = "Bersaglio"},
   Task_147905_Desc = {
     Text = "Risuona 3 volte nell'Evento d'Indagine \"@1@2\""
   },
@@ -10164,14 +9898,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_147908_Name2 = {
     Text = "Riposo a 8.840 Metri"
   },
-  Task_147909_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147909_Name = {Text = "Bersaglio"},
-  Task_147910_Desc = {
-    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
-  },
-  Task_147910_Name = {Text = "Bersaglio"},
   Task_148121_Desc = {
     Text = "Completa 15 Incarichi"
   },
@@ -10203,13 +9929,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa 15 Incarichi"
   },
   Task_148131_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_148132_Desc = {
     Text = "Gli Ioni attivi raffinati raggiungono 1000"
   },
   Task_148133_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_148134_Desc = {
     Text = "Gioca un totale di 300 carte"
@@ -10220,27 +9946,777 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_148136_Desc = {
     Text = "Gioca un totale di 300 carte"
   },
-  Task_148489_Desc = {
-    Text = "Completa L'errante \"Cinque giorni di racconti\""
+  Task_148901_Desc = {
+    Text = "Vinci 1 volta in «Il viaggio alla ricerca del Santo Graal» usando un Risvegliatore del Reame Ultra"
   },
-  Task_148489_Name = {
-    Text = "Il trionfo di chi ha perso la patria"
+  Task_148903_Desc = {
+    Text = "Completa «Ritorno nella luce» a difficoltà Follia"
   },
-  Task_148490_Desc = {
-    Text = "Completa L'errante \"Cinque giorni di racconti\" in modalità Difficile"
+  Task_148904_Desc = {
+    Text = "Completa «Il cavaliere invisibile» a qualsiasi difficoltà"
   },
-  Task_148490_Name = {
-    Text = "Il trionfo di chi ha perso la patria·Difficile"
+  Task_148905_Desc = {
+    Text = "Completa «Ai confini della landa desolata» a qualsiasi difficoltà"
   },
-  Task_149335_Desc = {
-    Text = "Uccidi il drago"
+  Task_148906_Desc = {
+    Text = "Vinci 1 volta in «Il viaggio alla ricerca del Santo Graal» usando un Awakener del Dominio della Carne"
   },
-  Task_149335_Name = {Text = "Bersaglio"},
+  Task_148907_Desc = {
+    Text = "Completa «L'appuntamento mancato» a difficoltà Follia"
+  },
+  Task_148908_Desc = {
+    Text = "Completa «Il cavaliere invisibile» a difficoltà Follia"
+  },
+  Task_148909_Desc = {
+    Text = "Completa «La tentazione dell'ombra demoniaca» a qualsiasi difficoltà"
+  },
+  Task_148910_Desc = {
+    Text = "Completa «Ai confini della landa desolata» a difficoltà Follia"
+  },
+  Task_148911_Desc = {
+    Text = "Completa «Le ossa della guerra» a qualsiasi difficoltà"
+  },
+  Task_148912_Desc = {
+    Text = "Completa «La sede pericolosa» a qualsiasi difficoltà"
+  },
+  Task_148913_Desc = {
+    Text = "Completa «Le ossa della guerra» a difficoltà Follia"
+  },
+  Task_148914_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_148915_Desc = {
+    Text = "Completa «La torre oscura» a difficoltà Follia"
+  },
+  Task_148916_Desc = {
+    Text = "L'Affinità di Ogier: Oathbound raggiunge il Livello 10"
+  },
+  Task_148917_Desc = {
+    Text = "Completa «La torre oscura» a qualsiasi difficoltà"
+  },
+  Task_148918_Desc = {
+    Text = "Completa «Pellegrinaggio verso il risentimento» a difficoltà Follia"
+  },
+  Task_148919_Desc = {
+    Text = "Vinci 2 volte in «Il viaggio alla ricerca del Santo Graal» usando un Awakener del Dominio delle profondità marine"
+  },
+  Task_148920_Desc = {
+    Text = "Completa «Pellegrinaggio verso il risentimento» a qualsiasi difficoltà"
+  },
+  Task_148921_Desc = {
+    Text = "Completa «Ai confini della landa desolata» a qualsiasi difficoltà"
+  },
+  Task_148922_Desc = {
+    Text = "Completa «L'appuntamento mancato» a qualsiasi difficoltà"
+  },
+  Task_148923_Desc = {
+    Text = "Il viaggio alla ricerca del Santo Graal · Follia"
+  },
+  Task_148924_Desc = {
+    Text = "Illuminare 2 all'ottenimento di Spergiuro · Ogier"
+  },
+  Task_148924_Name = {
+    Text = "Illuminare 2 all'ottenimento di Spergiuro · Ogier"
+  },
+  Task_148924_UnlockCondDesc = {
+    Text = "Evento@Evento pacchetto Illuminare 2 Risvegliatore Spergiuro · Ogier"
+  },
+  Task_148926_Desc = {
+    Text = "Completa «La tentazione dell'ombra demoniaca» a qualsiasi difficoltà"
+  },
+  Task_148927_Desc = {
+    Text = "Completa tutti gli obiettivi di «Il viaggio alla ricerca del Santo Graal · Completamento»"
+  },
+  Task_148928_Desc = {
+    Text = "Il viaggio alla ricerca del Santo Graal · Completamento"
+  },
+  Task_148929_Desc = {
+    Text = "Completa «Le ossa della guerra» a qualsiasi difficoltà"
+  },
+  Task_148930_Desc = {
+    Text = "Vinci 2 volte in «Il viaggio alla ricerca del Santo Graal» usando un Risvegliatore del Reame Ultra"
+  },
+  Task_148931_Desc = {
+    Text = "Completa «La sede pericolosa» a difficoltà Follia"
+  },
+  Task_148933_Desc = {
+    Text = "Vinci 1 volta in «Il viaggio alla ricerca del Santo Graal» usando un Awakener del Dominio delle profondità marine"
+  },
+  Task_148934_Desc = {
+    Text = "Completa «Ritorno nella luce» a qualsiasi difficoltà"
+  },
+  Task_148935_Desc = {
+    Text = "Completa «L'appuntamento mancato» a qualsiasi difficoltà"
+  },
+  Task_148936_Desc = {
+    Text = "Completa «Ritorno nella luce» a qualsiasi difficoltà"
+  },
+  Task_148937_Desc = {
+    Text = "Completa «La sede pericolosa» a qualsiasi difficoltà"
+  },
+  Task_148938_Desc = {
+    Text = "Vinci 1 volta in «Il viaggio alla ricerca del Santo Graal» usando un Awakener del Dominio del Caos"
+  },
+  Task_148939_Desc = {
+    Text = "Vinci 2 volte in «Il viaggio alla ricerca del Santo Graal» usando un Awakener del Dominio della Carne"
+  },
+  Task_148940_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_148941_Desc = {
+    Text = "Completa «La tentazione dell'ombra demoniaca» a difficoltà Follia"
+  },
+  Task_148942_Desc = {
+    Text = "Azzera L'errante \"Cinque giorni di racconti\""
+  },
+  Task_148943_Desc = {
+    Text = "Il viaggio alla ricerca del Santo Graal · Dominio"
+  },
+  Task_148944_Desc = {
+    Text = "Completa «La torre oscura» a qualsiasi difficoltà"
+  },
+  Task_148945_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_148946_Desc = {
+    Text = "Completa «Pellegrinaggio verso il risentimento» a qualsiasi difficoltà"
+  },
+  Task_148947_Desc = {
+    Text = "Illuminare 6 all'ottenimento di Spergiuro · Ogier"
+  },
+  Task_148947_Name = {
+    Text = "Illuminare 6 all'ottenimento di Spergiuro · Ogier"
+  },
+  Task_148947_UnlockCondDesc = {
+    Text = "Evento@Evento pacchetto Illuminare 2 Risvegliatore Spergiuro · Ogier"
+  },
+  Task_148948_Desc = {
+    Text = "Vinci 2 volte in «Il viaggio alla ricerca del Santo Graal» usando un Awakener del Dominio del Caos"
+  },
+  Task_148949_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_148950_Desc = {
+    Text = "Completa «Il cavaliere invisibile» a qualsiasi difficoltà"
+  },
   Task_149989_Desc = {
     Text = "Azzera Regno Astrale 6-1"
   },
   Task_149990_Desc = {
-    Text = "Raggiungi Approfondire della personalità 12 con Genesi Ogier"
+    Text = "Ogier: Oathbound raggiunge l'Ondata psichica 12"
+  },
+  Task_150430_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150430_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150431_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150431_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150432_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150432_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150433_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150433_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150434_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150434_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150435_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150435_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150436_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150436_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150437_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150437_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150438_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150438_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150439_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150439_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_150525_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_150526_Desc = {
+    Text = "Azzera con Vita non inferiore al 60%"
+  },
+  Task_150612_Desc = {
+    Text = "Sconfiggi il \"Verme della Montagna\" entro 15 turni mentre tutti i suoi tesori sono in Stato di grave danneggiamento."
+  },
+  Task_150612_Name = {
+    Text = "Allineamento delle Sette Stelle·Nascosto"
+  },
+  Task_150931_Name = {
+    Text = "Ricompletamento Missione secondaria Normale 5 di Spergiuro · Ogier"
+  },
+  Task_151264_Desc = {
+    Text = "Risveglio 30 volte"
+  },
+  Task_151265_Desc = {
+    Text = "Accesso × 1 giorno"
+  },
+  Task_151266_Desc = {
+    Text = "Gioca un totale di 300 carte"
+  },
+  Task_151267_Desc = {
+    Text = "Risveglio 30 volte"
+  },
+  Task_151268_Desc = {
+    Text = "Usa il Supporto Risveglio 3 volte"
+  },
+  Task_151269_Desc = {
+    Text = "Completa 15 Incarichi"
+  },
+  Task_151270_Desc = {
+    Text = "I Punti Addestramento della Zona D-Effetto raggiungono 100"
+  },
+  Task_151271_Desc = {
+    Text = "I Punti Addestramento della Zona D-Effetto raggiungono 100"
+  },
+  Task_151272_Desc = {
+    Text = "Usa il Supporto Risveglio 3 volte"
+  },
+  Task_151273_Desc = {
+    Text = "Completa una qualsiasi Missione stagionale"
+  },
+  Task_151274_Desc = {
+    Text = "Gli Ioni attivi raffinati raggiungono 1000"
+  },
+  Task_151275_Desc = {
+    Text = "Completa 15 Incarichi"
+  },
+  Task_151276_Desc = {
+    Text = "Accesso × 1 giorno"
+  },
+  Task_151277_Desc = {
+    Text = "Gli Ioni attivi raffinati raggiungono 1000"
+  },
+  Task_151278_Desc = {
+    Text = "Completa una qualsiasi Missione stagionale"
+  },
+  Task_151279_Desc = {
+    Text = "Gioca un totale di 300 carte"
+  },
+  Task_151306_Desc = {
+    Text = "L'ora della strega furtiva: Esclusiva limitata"
+  },
+  Task_151307_Desc = {
+    Text = "L'ora della strega furtiva VII"
+  },
+  Task_151308_Desc = {
+    Text = "L'ora della strega furtiva II"
+  },
+  Task_151309_Desc = {
+    Text = "L'ora della strega furtiva III"
+  },
+  Task_151311_Desc = {
+    Text = "L'ora della strega furtiva I"
+  },
+  Task_151313_Desc = {
+    Text = "L'ora della strega furtiva VI"
+  },
+  Task_151315_Desc = {
+    Text = "L'ora della strega furtiva V"
+  },
+  Task_151318_Desc = {
+    Text = "L'ora della strega furtiva IV"
+  },
+  Task_151321_Desc = {
+    Text = "L'ora della strega furtiva: Gratis"
+  },
+  Task_151358_Desc = {
+    Text = "Vinci la Battaglia finale entro 10 turni"
+  },
+  Task_151469_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151469_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151470_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151470_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151471_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151471_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151472_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151472_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151473_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151473_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151474_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151474_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151475_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151475_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151476_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151476_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151477_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151477_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151478_Desc = {
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
+  },
+  Task_151478_Name = {
+    Text = "Superamento Perfetto"
+  },
+  Task_151857_Desc = {
+    Text = "Azzera \"L'alba è giunta\" a qualsiasi difficoltà"
+  },
+  Task_151858_Desc = {
+    Text = "Azzera \"Gli assassini\" a qualsiasi difficoltà"
+  },
+  Task_151859_Desc = {
+    Text = "Ottieni tutti i risultati di \"Serata del mistero omicida: Completato\""
+  },
+  Task_151860_Desc = {
+    Text = "Azzera \"Il Veggente\" a qualsiasi difficoltà"
+  },
+  Task_151861_Desc = {
+    Text = "Azzera \"Il Cavaliere\" a qualsiasi difficoltà"
+  },
+  Task_151862_Desc = {
+    Text = "Serata del mistero omicida: Completato"
+  },
+  Task_151863_Desc = {
+    Text = "Vinci 1 partita in \"Serata del mistero omicida\" con il Risvegliatore Caro"
+  },
+  Task_151864_Desc = {
+    Text = "Illuminare 6 all'ottenimento di Vivian"
+  },
+  Task_151864_Name = {
+    Text = "Illuminare 6 all'ottenimento di Vivian"
+  },
+  Task_151864_UnlockCondDesc = {
+    Text = "Evento@Evento pacchetto Illuminare 2 Risvegliatore Vivian"
+  },
+  Task_151865_Desc = {
+    Text = "Vinci 1 partita in \"Serata del mistero omicida\" con il Risvegliatore Ultra"
+  },
+  Task_151866_Desc = {
+    Text = "Azzera \"La Strega\" a qualsiasi difficoltà"
+  },
+  Task_151867_Desc = {
+    Text = "Azzera \"Il Veggente\" a qualsiasi difficoltà"
+  },
+  Task_151868_Desc = {
+    Text = "Azzera \"L'alba è giunta\" in Difficoltà Follia"
+  },
+  Task_151869_Desc = {
+    Text = "Azzera \"Il Cavaliere\" a Difficoltà Follia"
+  },
+  Task_151870_Desc = {
+    Text = "Azzera \"La strega\" a Difficoltà Follia"
+  },
+  Task_151872_Desc = {
+    Text = "Vinci 2 partite in \"Serata del mistero omicida\" con il Risvegliatore Caro"
+  },
+  Task_151874_Desc = {
+    Text = "Serata del mistero omicida: Reame"
+  },
+  Task_151875_Desc = {
+    Text = "Azzera L'errante \"I diari di una principessa\""
+  },
+  Task_151876_Desc = {
+    Text = "Vinci 1 partita in \"Serata del mistero omicida\" con il Risvegliatore del Chaos"
+  },
+  Task_151877_Desc = {
+    Text = "Azzera \"Il Cacciatore\" a qualsiasi difficoltà"
+  },
+  Task_151878_Desc = {
+    Text = "Azzera \"Cala la notte, chiudi gli occhi\" in Difficoltà Follia"
+  },
+  Task_151879_Desc = {
+    Text = "Azzera \"Il Cacciatore\" a qualsiasi difficoltà"
+  },
+  Task_151880_Desc = {
+    Text = "Azzera \"Il Veggente\" a Difficoltà Follia"
+  },
+  Task_151881_Desc = {
+    Text = "Illuminare 2 all'ottenimento di Vivian"
+  },
+  Task_151881_Name = {
+    Text = "Illuminare 2 all'ottenimento di Vivian"
+  },
+  Task_151881_UnlockCondDesc = {
+    Text = "Evento@Evento pacchetto Illuminare 2 Risvegliatore Vivian"
+  },
+  Task_151882_Desc = {
+    Text = "Vinci 2 partite in \"Serata del mistero omicida\" con il Risvegliatore di Aequor"
+  },
+  Task_151883_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_151884_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_151885_Desc = {
+    Text = "Azzera \"Gli assassini\" a Difficoltà Follia"
+  },
+  Task_151886_Desc = {
+    Text = "Azzera \"Cala la notte, chiudi gli occhi\" in qualsiasi difficoltà"
+  },
+  Task_151887_Desc = {
+    Text = "Azzera \"Cala la notte, chiudi gli occhi\" in qualsiasi difficoltà"
+  },
+  Task_151889_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_151890_Desc = {
+    Text = "Azzera \"Il Cavaliere\" a qualsiasi difficoltà"
+  },
+  Task_151891_Desc = {
+    Text = "Vinci 2 partite in \"Serata del mistero omicida\" con il Risvegliatore del Chaos"
+  },
+  Task_151892_Desc = {
+    Text = "Vinci 2 partite in \"Serata del mistero omicida\" con il Risvegliatore Ultra"
+  },
+  Task_151893_Desc = {
+    Text = "Azzera \"Gli assassini\" a qualsiasi difficoltà"
+  },
+  Task_151894_Desc = {
+    Text = "Azzera \"L'alba è giunta\" a qualsiasi difficoltà"
+  },
+  Task_151895_Desc = {
+    Text = "Azzera \"Il Cacciatore\" a Difficoltà Follia"
+  },
+  Task_151896_Desc = {
+    Text = "Vinci 1 partita in \"Serata del mistero omicida\" con il Risvegliatore di Aequor"
+  },
+  Task_151897_Desc = {
+    Text = "Serata del mistero omicida: Follia"
+  },
+  Task_151898_Desc = {
+    Text = "Azzera \"La Strega\" a qualsiasi difficoltà"
+  },
+  Task_151899_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_151900_Desc = {
+    Text = "L'Affinità di Vivian raggiunge il livello 10"
+  },
+  Task_151901_Desc = {
+    Text = "Vivian raggiunge Approfondire personalità 12"
+  },
+  Task_152047_Desc = {
+    Text = "Uccidi il drago"
+  },
+  Task_152047_Name = {Text = "Bersaglio"},
+  Task_152048_Desc = {
+    Text = "Completa L'errante \"The Pentameron\""
+  },
+  Task_152048_Name = {
+    Text = "Il ritorno dell'Esilio"
+  },
+  Task_152049_Desc = {
+    Text = "Completa L'errante \"The Pentameron\": Difficile"
+  },
+  Task_152049_Name = {
+    Text = "Il ritorno dell'Esilio: Difficile"
+  },
+  Task_152382_Desc = {
+    Text = "Testo Temporaneo: Gratuito"
+  },
+  Task_152383_Desc = {
+    Text = "Testo Temporaneo III"
+  },
+  Task_152384_Desc = {
+    Text = "Testo Temporaneo VII"
+  },
+  Task_152385_Desc = {
+    Text = "Testo Temporaneo II"
+  },
+  Task_152386_Desc = {
+    Text = "Testo Temporaneo I"
+  },
+  Task_152387_Desc = {
+    Text = "Testo Temporaneo V"
+  },
+  Task_152388_Desc = {
+    Text = "Testo Temporaneo VI"
+  },
+  Task_152389_Desc = {
+    Text = "Testo Temporaneo · Esclusiva a tempo limitato"
+  },
+  Task_152390_Desc = {
+    Text = "Testo Temporaneo IV"
+  },
+  Task_152741_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
+  },
+  Task_152742_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore Caro e vinci una volta in \"Testo Temporaneo\""
+  },
+  Task_152743_Desc = {
+    Text = "Usa un Risvegliatore del Mare Profondo e vinci due volte in \"Testo Temporaneo\""
+  },
+  Task_152744_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore Caro e vinci due volte in \"Testo Temporaneo\""
+  },
+  Task_152745_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore Ultra e vinci una volta in \"Testo Temporaneo\""
+  },
+  Task_152746_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore del Caos e vinci due volte in \"Testo Temporaneo\""
+  },
+  Task_152747_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore del Caos e vinci una volta in \"Testo Temporaneo\""
+  },
+  Task_152748_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_152749_Desc = {
+    Text = "Completa tutti gli obiettivi di \"Testo Temporaneo · Completamento\""
+  },
+  Task_152750_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
+  },
+  Task_152751_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_152752_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_152753_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore Ultra e vinci due volte in \"Testo Temporaneo\""
+  },
+  Task_152754_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_152755_Desc = {
+    Text = "Usa un Risvegliatore del Mare Profondo e vinci una volta in \"Testo Temporaneo\""
+  },
+  Task_152910_Desc = {
+    Text = "Collega il tuo account Discord in \"Alumni - Comunità\""
+  },
+  Task_152954_Desc = {
+    Text = "Accesso × 1 giorno"
+  },
+  Task_152955_Desc = {
+    Text = "Completa una qualsiasi Missione stagionale"
+  },
+  Task_152956_Desc = {
+    Text = "Gli Ioni attivi raffinati raggiungono 1000"
+  },
+  Task_152957_Desc = {
+    Text = "Completa 15 Incarichi"
+  },
+  Task_152958_Desc = {
+    Text = "Completa una qualsiasi Missione stagionale"
+  },
+  Task_152959_Desc = {
+    Text = "Risveglio 30 volte"
+  },
+  Task_152960_Desc = {
+    Text = "I Punti Addestramento della Zona D-Effetto raggiungono 100"
+  },
+  Task_152961_Desc = {
+    Text = "Accesso × 1 giorno"
+  },
+  Task_152962_Desc = {
+    Text = "Gioca un totale di 300 carte"
+  },
+  Task_152963_Desc = {
+    Text = "Risveglio 30 volte"
+  },
+  Task_152964_Desc = {
+    Text = "Gioca un totale di 300 carte"
+  },
+  Task_152965_Desc = {
+    Text = "Usa il Supporto Risveglio 3 volte"
+  },
+  Task_152966_Desc = {
+    Text = "Gli Ioni attivi raffinati raggiungono 1000"
+  },
+  Task_152967_Desc = {
+    Text = "Usa il Supporto Risveglio 3 volte"
+  },
+  Task_152968_Desc = {
+    Text = "I Punti Addestramento della Zona D-Effetto raggiungono 100"
+  },
+  Task_152969_Desc = {
+    Text = "Completa 15 Incarichi"
+  },
+  Task_153844_Desc = {
+    Text = "Illumina 2 dopo aver ottenuto Tulu: Re Divino"
+  },
+  Task_153844_Name = {
+    Text = "Illumina 2 dopo aver ottenuto Tulu: Re Divino"
+  },
+  Task_153844_UnlockCondDesc = {
+    Text = "Evento@Pacchetto Illuminazione Risvegliatore Tulu: Re Divino 2 Evento"
+  },
+  Task_153845_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_153846_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_153847_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
+  },
+  Task_153848_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153849_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
+  },
+  Task_153850_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_153851_Desc = {
+    Text = "Usa un Risvegliatore del Mare Profondo e vinci due volte in \"Testo Temporaneo\""
+  },
+  Task_153852_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153853_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore Caro e vinci una volta in \"Testo Temporaneo\""
+  },
+  Task_153854_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore del Caos e vinci due volte in \"Testo Temporaneo\""
+  },
+  Task_153855_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153856_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153857_Desc = {
+    Text = "Tulu: Re Divino raggiunge Ondata della Psiche 12"
+  },
+  Task_153858_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
+  },
+  Task_153859_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore del Caos e vinci una volta in \"Testo Temporaneo\""
+  },
+  Task_153860_Desc = {
+    Text = "Usa un Risvegliatore del Mare Profondo e vinci una volta in \"Testo Temporaneo\""
+  },
+  Task_153861_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153862_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore Caro e vinci due volte in \"Testo Temporaneo\""
+  },
+  Task_153863_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153864_Desc = {
+    Text = "Completa tutti gli obiettivi di \"Testo Temporaneo · Completamento\""
+  },
+  Task_153865_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153866_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
+  },
+  Task_153867_Desc = {
+    Text = "L'Affinità di Tulu: Re Divino raggiunge il Livello 10"
+  },
+  Task_153868_Desc = {
+    Text = "Testo temporaneo: Follia"
+  },
+  Task_153869_Desc = {
+    Text = "Testo temporaneo·Reame"
+  },
+  Task_153870_Desc = {
+    Text = "Illumina 6 dopo aver ottenuto Tulu: Re Divino"
+  },
+  Task_153870_Name = {
+    Text = "Illumina 6 dopo aver ottenuto Tulu: Re Divino"
+  },
+  Task_153870_UnlockCondDesc = {
+    Text = "Evento@Pacchetto Illuminazione Risvegliatore Tulu: Re Divino 2 Evento"
+  },
+  Task_153871_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore Ultra e vinci una volta in \"Testo Temporaneo\""
+  },
+  Task_153872_Desc = {
+    Text = "Usa un qualsiasi Risvegliatore Ultra e vinci due volte in \"Testo Temporaneo\""
+  },
+  Task_153873_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153874_Desc = {
+    Text = "Testo temporaneo: Completato"
+  },
+  Task_153875_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a difficoltà Follia"
+  },
+  Task_153877_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153878_Desc = {
+    Text = "Completa \"Testo Temporaneo\" a qualsiasi difficoltà"
+  },
+  Task_153880_UnlockCondDesc = {
+    Text = "Riscatta il pacchetto regalo precedente."
+  },
+  Task_153964_Desc = {
+    Text = "Azzera L'errante \"Diario della principessa\""
+  },
+  Task_153964_Name = {
+    Text = "Il peggior cappello del mondo"
   },
   Task_19734_Desc = {
     Text = "Completamento Fessura del Viaggio Ultra VI"
@@ -10315,13 +10791,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_20991_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_20991_Name = {
     Text = "Superamento Perfetto"
   },
   Task_20992_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_20992_Name = {
     Text = "Superamento Perfetto"
@@ -10333,13 +10809,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Magia letale"
   },
   Task_20994_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_20994_Name = {
     Text = "Superamento Perfetto"
   },
   Task_20995_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_20995_Name = {
     Text = "Superamento Perfetto"
@@ -10361,7 +10837,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_20998_Name = {Text = "Pesca!"},
   Task_20999_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_20999_Name = {
     Text = "Superamento Perfetto"
@@ -10373,7 +10849,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21001_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21001_Name = {
     Text = "Superamento Perfetto"
@@ -10457,7 +10933,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Corpo d'Acciaio"
   },
   Task_21015_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21015_Name = {
     Text = "Superamento Perfetto"
@@ -10469,7 +10945,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Elegante e Preciso"
   },
   Task_21017_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21017_Name = {
     Text = "Superamento Perfetto"
@@ -10487,7 +10963,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Elegante e Preciso"
   },
   Task_21020_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21020_Name = {
     Text = "Superamento Perfetto"
@@ -10499,7 +10975,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21022_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21022_Name = {
     Text = "Superamento Perfetto"
@@ -10511,7 +10987,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risparmio Energetico"
   },
   Task_21024_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21024_Name = {
     Text = "Superamento Perfetto"
@@ -10523,7 +10999,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Magia letale"
   },
   Task_21026_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21026_Name = {
     Text = "Superamento Perfetto"
@@ -10547,7 +11023,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Tocca a me!"
   },
   Task_21030_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21030_Name = {
     Text = "Superamento Perfetto"
@@ -10559,13 +11035,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Colpo con Tutta la Forza"
   },
   Task_21033_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21033_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21034_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21034_Name = {
     Text = "Superamento Perfetto"
@@ -10577,7 +11053,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21036_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21036_Name = {
     Text = "Superamento Perfetto"
@@ -10649,7 +11125,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Magia letale"
   },
   Task_21048_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21048_Name = {
     Text = "Superamento Perfetto"
@@ -10673,7 +11149,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Scorta segreta"
   },
   Task_21052_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21052_Name = {
     Text = "Superamento Perfetto"
@@ -10737,7 +11213,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21063_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21063_Name = {
     Text = "Superamento Perfetto"
@@ -10803,7 +11279,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risparmio Energetico"
   },
   Task_21074_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21074_Name = {
     Text = "Superamento Perfetto"
@@ -10827,19 +11303,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Tocca a me!"
   },
   Task_21078_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21078_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21079_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21079_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21080_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21080_Name = {
     Text = "Superamento Perfetto"
@@ -10863,13 +11339,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21084_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21084_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21085_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21085_Name = {
     Text = "Superamento Perfetto"
@@ -10893,7 +11369,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21089_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21089_Name = {
     Text = "Superamento Perfetto"
@@ -10999,7 +11475,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_21106_Name = {Text = "Pesca!"},
   Task_21107_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21107_Name = {
     Text = "Superamento Perfetto"
@@ -11029,7 +11505,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Sradicare e Recidere"
   },
   Task_21113_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21113_Name = {
     Text = "Superamento Perfetto"
@@ -11053,7 +11529,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Elegante e Preciso"
   },
   Task_21117_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21117_Name = {
     Text = "Superamento Perfetto"
@@ -11095,13 +11571,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21124_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21124_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21125_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21125_Name = {
     Text = "Superamento Perfetto"
@@ -11119,7 +11595,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21128_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21128_Name = {
     Text = "Superamento Perfetto"
@@ -11131,7 +11607,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risparmio Energetico"
   },
   Task_21130_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21130_Name = {
     Text = "Superamento Perfetto"
@@ -11153,7 +11629,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_21133_Name = {Text = "Pesca!"},
   Task_21134_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21134_Name = {
     Text = "Superamento Perfetto"
@@ -11309,7 +11785,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_21160_Name = {Text = "Pesca!"},
   Task_21161_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21161_Name = {
     Text = "Superamento Perfetto"
@@ -11339,7 +11815,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Tocca a me!"
   },
   Task_21166_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21166_Name = {
     Text = "Superamento Perfetto"
@@ -11409,19 +11885,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risparmio Energetico"
   },
   Task_21179_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21179_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21180_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21180_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21181_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21181_Name = {
     Text = "Superamento Perfetto"
@@ -11541,19 +12017,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risparmio Energetico"
   },
   Task_21201_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21201_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21202_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21202_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21203_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21203_Name = {
     Text = "Superamento Perfetto"
@@ -11601,7 +12077,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Tocca a me!"
   },
   Task_21211_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21211_Name = {
     Text = "Superamento Perfetto"
@@ -11669,13 +12145,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Scorta segreta"
   },
   Task_21223_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21223_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21224_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21224_Name = {
     Text = "Superamento Perfetto"
@@ -11699,7 +12175,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Marchio dell'Anima"
   },
   Task_21228_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21228_Name = {
     Text = "Superamento Perfetto"
@@ -11729,13 +12205,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Il Senza Fiamma"
   },
   Task_21233_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21233_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21234_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21234_Name = {
     Text = "Superamento Perfetto"
@@ -11757,7 +12233,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21238_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21238_Name = {
     Text = "Superamento Perfetto"
@@ -11769,13 +12245,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Magia letale"
   },
   Task_21240_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21240_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21241_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21241_Name = {
     Text = "Superamento Perfetto"
@@ -11889,13 +12365,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Tocca a me!"
   },
   Task_21260_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21260_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21261_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21261_Name = {
     Text = "Superamento Perfetto"
@@ -11907,7 +12383,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Marchio dell'Anima"
   },
   Task_21263_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21263_Name = {
     Text = "Superamento Perfetto"
@@ -11925,13 +12401,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21266_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21266_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21267_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21267_Name = {
     Text = "Superamento Perfetto"
@@ -11943,7 +12419,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Abbraccio Infinito"
   },
   Task_21269_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21269_Name = {
     Text = "Superamento Perfetto"
@@ -11973,7 +12449,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21274_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21274_Name = {
     Text = "Superamento Perfetto"
@@ -11985,7 +12461,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21276_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21276_Name = {
     Text = "Superamento Perfetto"
@@ -11997,13 +12473,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_21278_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21278_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21279_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21279_Name = {
     Text = "Superamento Perfetto"
@@ -12021,67 +12497,67 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risparmio Energetico"
   },
   Task_21282_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21282_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21283_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21283_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21284_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21284_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21285_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21285_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21286_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21286_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21287_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21287_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21288_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21288_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21289_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21289_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21290_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21290_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21291_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21291_Name = {
     Text = "Superamento Perfetto"
   },
   Task_21292_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21292_Name = {
     Text = "Superamento Perfetto"
@@ -12129,9 +12605,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_21300_Desc = {
     Text = "Squeak, squeak...!!"
   },
-  Task_21300_Name = {Text = "Squeak"},
+  Task_21300_Name = {
+    Text = "Squeak squeak!"
+  },
   Task_21301_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_21301_Name = {
     Text = "Superamento Perfetto"
@@ -12143,7 +12621,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Missione Quotidiana"
   },
   Task_21794_Desc = {
-    Text = "Accedi per 3 giorni cumulativi"
+    Text = "Accedi per un totale di 3 giorni"
   },
   Task_21795_Desc = {
     Text = "Accedi per un totale di 7 giorni"
@@ -12730,7 +13208,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Carte in Mano di un Risvegliatore ≤2/1 (+50/+100 pti)"
   },
   Task_24474_Name = {
-    Text = "<Il Dimenticato> <size=20><color=#747474>Carte Risveglio ≤2 al completamento</color></size>"
+    Text = "Il Dimenticato <size=20><color=#747474>Carte Risveglio ≤2 al completamento</color></size>"
   },
   Task_24475_Desc = {
     Text = "Finale: Usa Esaltazione per 3/4/5+ turni consecutivi (+30/+60/+100 pti)"
@@ -12742,7 +13220,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Carte in Mano di un Risvegliatore ≤2/1 (+50/+100 pti)"
   },
   Task_24476_Name = {
-    Text = "<Il Dimenticato> <size=20><color=#747474>Carte Risveglio ≤1 al completamento</color></size>"
+    Text = "Il Dimenticato <size=20><color=#747474>Carte Risveglio ≤1 al completamento</color></size>"
   },
   Task_24477_Desc = {
     Text = "Finale: Usa Esaltazione per 3/4/5+ turni consecutivi (+30/+60/+100 pti)"
@@ -12935,7 +13413,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa l'Evento d'Indagine \"{s1}\""
   },
   Task_25024_Desc = {
-    Text = "Completa l'Immersione Psichica \"A un passo\" in Modalità Normale"
+    Text = "Completa l'Immersione Psichica \"A un Passo\" in Modalità Normale"
   },
   Task_25024_Name = {
     Text = "Ricompensa Completamento"
@@ -13177,10 +13655,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Consuma 180 Menofina"
   },
   Task_38750_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_38751_Desc = {
-    Text = "Metti \"mi piace\" ai tuoi Alumni 10 volte"
+    Text = "Metti Mi piace ad altri Custodi 10 volte"
   },
   Task_38752_Desc = {
     Text = "Completa la Prova Settimanale"
@@ -13282,19 +13760,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Soccorso nel Miraggio <size=20><color=#747474>-20% per Corpo di Gnosi d'Emergenza</color></size>"
   },
   Task_40465_Desc = {
-    Text = "Attiva <Guaiwusiwangdikang:Resistenza alla Morte> 1/2/3+ volte (+100/+300/+500 pti)"
+    Text = "Attiva Resistenza alla Morte 1/2/3+ volte (+100/+300/+500 pti)"
   },
   Task_40465_Name = {
     Text = "Non Oggi! <size=20><color=#747474>Attiva Resistenza alla Morte 1x</color></size>"
   },
   Task_40466_Desc = {
-    Text = "Attiva <Guaiwusiwangdikang:Resistenza alla Morte> 1/2/3+ volte (+100/+300/+500 pti)"
+    Text = "Attiva Resistenza alla Morte 1/2/3+ volte (+100/+300/+500 pti)"
   },
   Task_40466_Name = {
     Text = "Non Oggi! <size=20><color=#747474>Attiva Resistenza alla Morte 3+x</color></size>"
   },
   Task_40467_Desc = {
-    Text = "Attiva <Guaiwusiwangdikang:Resistenza alla Morte> 1/2/3+ volte (+100/+300/+500 pti)"
+    Text = "Attiva Resistenza alla Morte 1/2/3+ volte (+100/+300/+500 pti)"
   },
   Task_40467_Name = {
     Text = "Non Oggi! <size=20><color=#747474>Attiva Resistenza alla Morte 2x</color></size>"
@@ -13318,34 +13796,34 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Collezionista di Reliquie <size=20><color=#747474>Possiedi 6 Reliquie</color></size>"
   },
   Task_40471_Desc = {
-    Text = "Vinci in ≤11/10/9/8 turni (+250/+500/+750/+1000 pti)"
+    Text = "Vinci la Battaglia finale in ≤11/10/9/8 turni (+250/+500/+750/+1.000 pt)"
   },
   Task_40471_Name = {
-    Text = "Vittoria Fulminea <size=20><color=#747474>Sconfiggi il Boss in ≤8 turni</color></size>"
+    Text = "Vittoria Rapida <size=20><color=#747474>Sconfiggi il boss in ≤8 turni</color></size>"
   },
   Task_40472_Desc = {
-    Text = "Vinci in ≤11/10/9/8 turni (+250/+500/+750/+1000 pti)"
+    Text = "Vinci la Battaglia finale in ≤11/10/9/8 turni (+250/+500/+750/+1.000 pt)"
   },
   Task_40472_Name = {
-    Text = "Vittoria Fulminea <size=20><color=#747474>Sconfiggi il Boss in ≤8 turni</color></size>"
+    Text = "Vittoria Rapida <size=20><color=#747474>Sconfiggi il boss in ≤8 turni</color></size>"
   },
   Task_40473_Desc = {
-    Text = "Vinci in ≤11/10/9/8 turni (+250/+500/+750/+1000 pti)"
+    Text = "Vinci la Battaglia finale in ≤11/10/9/8 turni (+250/+500/+750/+1.000 pt)"
   },
   Task_40473_Name = {
-    Text = "Vittoria Fulminea <size=20><color=#747474>Sconfiggi il Boss in ≤9 turni</color></size>"
+    Text = "Vittoria Rapida <size=20><color=#747474>Sconfiggi il boss in ≤9 turni</color></size>"
   },
   Task_40474_Desc = {
-    Text = "Vinci in ≤11/10/9/8 turni (+250/+500/+750/+1000 pti)"
+    Text = "Vinci la Battaglia finale in ≤11/10/9/8 turni (+250/+500/+750/+1.000 pt)"
   },
   Task_40474_Name = {
-    Text = "Vittoria Fulminea <size=20><color=#747474>Sconfiggi il Boss in ≤10 turni</color></size>"
+    Text = "Vittoria Rapida <size=20><color=#747474>Sconfiggi il boss in ≤10 turni</color></size>"
   },
   Task_40475_Desc = {
-    Text = "Vinci in ≤11/10/9/8 turni (+250/+500/+750/+1000 pti)"
+    Text = "Vinci la Battaglia finale in ≤11/10/9/8 turni (+250/+500/+750/+1.000 pt)"
   },
   Task_40475_Name = {
-    Text = "Vittoria Fulminea <size=20><color=#747474>Sconfiggi il Boss in ≤11 turni</color></size>"
+    Text = "Vittoria Rapida <size=20><color=#747474>Sconfiggi il boss in ≤11 turni</color></size>"
   },
   Task_40476_Desc = {
     Text = "Vittoria sul Boss: 1000 pti"
@@ -13410,28 +13888,28 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_43514_Name = {Text = "Bersaglio"},
   Task_43561_Desc = {
-    Text = "Completa il Capitolo 6 della Storia principale \"Stelle distorte\""
+    Text = "Completa Stadio 6-15"
   },
   Task_43562_Desc = {
-    Text = "Completa il Capitolo 5 della Storia principale \"Occhio del Ciclone\""
+    Text = "Completa Stadio 5-15"
   },
   Task_43563_Desc = {
-    Text = "Completa il Capitolo 3 della Storia principale \"Attenti ai segugi\""
+    Text = "Completa Stadio 3-14"
   },
   Task_43564_Desc = {
-    Text = "Completamento Storia Principale Capitolo 6 \"Stelle distorte\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 6-10"
   },
   Task_43565_Desc = {
-    Text = "Completamento Storia Principale Capitolo 4 \"Dove regna il silenzio\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 4-12"
   },
   Task_43566_Desc = {
-    Text = "Completamento Storia Principale Capitolo 3 \"Attenti ai segugi\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 3-10"
   },
   Task_43567_Desc = {
-    Text = "Completa il Capitolo 5 della Storia principale \"Occhio del Ciclone\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 5-10"
   },
   Task_43568_Desc = {
-    Text = "Completa il Capitolo 4 della Storia principale \"Dove regna il silenzio\""
+    Text = "Completa Stadio 4-16"
   },
   Task_43822_Desc = {
     Text = "Possiedi un Risvegliato a livello 80"
@@ -13482,11 +13960,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Veleno della Realtà I"
   },
   Task_43832_Desc = {
-    Text = "Completa l'Immersione Psichica \"Il Desiderio del Cavaliere\""
+    Text = "Azzera L'errante \"Il Desiderio di un Cavaliere\""
   },
   Task_43832_Name = {Text = "1001 Notti"},
   Task_43833_Desc = {
-    Text = "Completa l'Immersione Psichica \"Banchetto di Fiamme\""
+    Text = "Azzera L'errante \"Banchetto di Fiamme\""
   },
   Task_43833_Name = {
     Text = "Nulla di nuovo sotto la luna"
@@ -13684,13 +14162,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Così parlò la Bestia: Hard"
   },
   Task_43885_Desc = {
-    Text = "Completa l'Immersione Psichica \"A un passo\""
+    Text = "Azzera L'errante \"A un Passo\""
   },
   Task_43885_Name = {
     Text = "Messaggero del Circuito"
   },
   Task_43886_Desc = {
-    Text = "Completa l'Immersione Psichica \"Eadem Omnia\""
+    Text = "Azzera L'errante \"Eadem Omnia\""
   },
   Task_43886_Name = {
     Text = "La Città Invisibile"
@@ -13702,31 +14180,31 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Le Mille e Una Notte: Hard"
   },
   Task_43888_Desc = {
-    Text = "Completa l'Immersione Psichica \"Banchetto di Fiamme\" in difficoltà Difficile"
+    Text = "Azzera L'errante \"Banchetto di Fiamme\": Difficile"
   },
   Task_43888_Name = {
     Text = "Nulla di nuovo sotto la luna: Hard"
   },
   Task_43889_Desc = {
-    Text = "Completa l'Immersione Psichica \"Scultura Melodica\""
+    Text = "Azzera L'errante \"Scultura Melodica\""
   },
   Task_43889_Name = {
     Text = "Segreto di Aleph"
   },
   Task_43890_Desc = {
-    Text = "Completa l'Immersione Psichica \"Sangue e Sabbia\""
+    Text = "Azzera L'errante \"Sangue e Sabbia\""
   },
   Task_43890_Name = {
     Text = "Così parlò la Bestia"
   },
   Task_43891_Desc = {
-    Text = "Completa l'Immersione Psichica \"Nucleo Distorto\""
+    Text = "Azzera L'errante \"Nucleo Distorto\""
   },
   Task_43891_Name = {
     Text = "Le Bambole Meccaniche Sognano?"
   },
   Task_43892_Desc = {
-    Text = "Completa l'Immersione Psichica \"Discendente Pallido\""
+    Text = "Azzera L'errante \"Discendente Pallido\""
   },
   Task_43892_Name = {
     Text = "Il Mio Demian"
@@ -13738,7 +14216,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Veleno della Realtà II"
   },
   Task_43896_Desc = {
-    Text = "Completa l'Immersione Psichica \"A un passo\" a difficoltà ardua"
+    Text = "Azzera L'errante \"A un Passo\": Difficile"
   },
   Task_43896_Name = {
     Text = "Messaggero del Circuito: Hard"
@@ -13828,7 +14306,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Cantore dell'Anima I"
   },
   Task_43911_Desc = {
-    Text = "Completa l'Immersione Psichica \"Discendente Pallido\" a difficoltà ardua"
+    Text = "Azzera L'errante \"Discendente Pallido\": Difficile"
   },
   Task_43911_Name = {
     Text = "Il Mio Demian: Difficile"
@@ -14303,11 +14781,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_46812_Name = {Text = "350 punti"},
   Task_46821_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_46821_Name = {Text = "6 vittorie"},
   Task_46822_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_46822_Name = {Text = "3 vittorie"},
   Task_46823_Desc = {
@@ -14411,11 +14889,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_46852_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_46852_Name = {Text = "3 vittorie"},
   Task_46853_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_46853_Name = {Text = "6 vittorie"},
   Task_46854_Desc = {
@@ -14617,7 +15095,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 14 giorni"
   },
   Task_48831_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_48832_Desc = {
     Text = "Accesso: 16 giorni"
@@ -14629,13 +15107,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 13 giorni"
   },
   Task_48835_Desc = {
-    Text = "Accedi per un totale di 10 giorni"
+    Text = "Accesso: 10 giorni"
   },
   Task_48836_Desc = {
-    Text = "Accedi per 5 giorni cumulativi"
+    Text = "Accedi per un totale di 5 giorni"
   },
   Task_48837_Desc = {
-    Text = "Accesso cumulativo per 6 giorni"
+    Text = "Accedi per un totale di 6 giorni"
   },
   Task_48838_Desc = {
     Text = "Accedi per un totale di 7 giorni"
@@ -14644,16 +15122,16 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accedi per un totale di 2 giorni"
   },
   Task_48840_Desc = {
-    Text = "Accedi per 3 giorni cumulativi"
+    Text = "Accedi per un totale di 3 giorni"
   },
   Task_48841_Desc = {
-    Text = "Accedi per un totale di 8 giorni"
+    Text = "Accesso: 8 giorni"
   },
   Task_48842_Desc = {
     Text = "Accesso: 9 giorni"
   },
   Task_48843_Desc = {
-    Text = "Accedi per un totale di 15 giorni"
+    Text = "Accedi per 15 giorni"
   },
   Task_48844_Desc = {
     Text = "Accedi per un totale di 4 giorni"
@@ -14663,11 +15141,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_49241_Name = {Text = "1 vittoria"},
   Task_49242_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_49242_Name = {Text = "3 vittorie"},
   Task_49243_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_49243_Name = {Text = "6 vittorie"},
   Task_49244_Desc = {
@@ -14687,11 +15165,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_49246_Name = {Text = "1 vittoria"},
   Task_49247_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_49247_Name = {Text = "6 vittorie"},
   Task_49248_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_49248_Name = {Text = "3 vittorie"},
   Task_49262_Desc = {
@@ -14965,7 +15443,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_49804_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49804_Name = {
     Text = "Superamento Perfetto"
@@ -14983,61 +15461,61 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Il Senza Fiamma"
   },
   Task_49807_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49807_Name = {
     Text = "Superamento Perfetto"
   },
   Task_49808_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49808_Name = {
     Text = "Superamento Perfetto"
   },
   Task_49809_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49809_Name = {
     Text = "Superamento Perfetto"
   },
   Task_49810_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49810_Name = {
     Text = "Superamento Perfetto"
   },
   Task_49811_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49811_Name = {
     Text = "Superamento Perfetto"
   },
   Task_49812_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49812_Name = {
     Text = "Superamento Perfetto"
   },
   Task_49813_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49813_Name = {
     Text = "Superamento Perfetto"
   },
   Task_49814_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49814_Name = {
     Text = "Superamento Perfetto"
   },
   Task_49815_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49815_Name = {
     Text = "Superamento Perfetto"
   },
   Task_49816_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49816_Name = {
     Text = "Superamento Perfetto"
@@ -15085,7 +15563,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_49824_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_49824_Name = {
     Text = "Superamento Perfetto"
@@ -15534,11 +16012,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_54542_Name = {Text = "1 vittoria"},
   Task_54543_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_54543_Name = {Text = "6 vittorie"},
   Task_54544_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_54544_Name = {Text = "3 vittorie"},
   Task_54545_Desc = {
@@ -15564,7 +16042,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_54549_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_54549_Name = {Text = "6 vittorie"},
   Task_54550_Desc = {
@@ -15572,19 +16050,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_54550_Name = {Text = "1 vittoria"},
   Task_54551_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_54551_Name = {Text = "3 vittorie"},
   Task_54552_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_54552_Name = {Text = "6 vittorie"},
   Task_54553_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_54553_Name = {Text = "3 vittorie"},
   Task_54554_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_54554_Name = {Text = "6 vittorie"},
   Task_54555_Desc = {
@@ -15598,7 +16076,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_54557_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_54557_Name = {Text = "3 vittorie"},
   Task_54585_Desc = {
@@ -15793,7 +16271,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_55852_Name = {Text = "Compito 2"},
   Task_55853_Desc = {
-    Text = "Completa il Capitolo 7 della Storia Principale: Normale"
+    Text = "Azzera Eredità Sbiadita Capitolo 7: Normale"
   },
   Task_55853_Name = {Text = "Compito 3"},
   Task_55854_Desc = {
@@ -15821,7 +16299,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_55859_Name = {Text = "Compito 2"},
   Task_55860_Desc = {
-    Text = "Completa il Capitolo 6 della Storia Principale: Normale"
+    Text = "Azzera Eredità Sbiadita Capitolo 6: Normale"
   },
   Task_55860_Name = {Text = "Compito 3"},
   Task_55861_Desc = {
@@ -15849,7 +16327,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "La Città Invisibile: Hard"
   },
   Task_56004_Desc = {
-    Text = "Completa l'Immersione Psichica \"La Caduta di un Gigante\""
+    Text = "Azzera L'errante \"La Caduta di un Gigante\""
   },
   Task_56004_Name = {
     Text = "Ferocia Impareggiabile"
@@ -16203,13 +16681,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa \"Lama del Boia\" a qualsiasi difficoltà"
   },
   Task_56414_Desc = {
-    Text = "Utero Oscuro: Completamento"
+    Text = "Utero Oscuro: Completato"
   },
   Task_56415_Desc = {
     Text = "Completa \"Velo del Sudario\" a qualsiasi difficoltà"
-  },
-  Task_56416_Desc = {
-    Text = "Utero Oscuro: Reame"
   },
   Task_56417_Desc = {
     Text = "Completa \"Dormienza\" a qualsiasi difficoltà"
@@ -16271,20 +16746,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_57136_Desc = {
     Text = "Vinci una volta in \"Utero Oscuro\" usando un qualsiasi Risvegliatore del Reame Ultra"
   },
-  Task_57137_Desc = {
-    Text = "Utero Oscuro: Follia"
-  },
   Task_57369_Desc = {
     Text = "Completa \"Un Ramoscello\" a qualsiasi difficoltà"
   },
-  Task_57370_Desc = {
-    Text = "Racconti al chiaro di luna: Follia"
-  },
   Task_57371_Desc = {
     Text = "Completa \"Enigma della Stanza Segreta\" a qualsiasi difficoltà"
-  },
-  Task_57372_Desc = {
-    Text = "Racconti al chiaro di luna: Completato"
   },
   Task_57373_Desc = {
     Text = "Completa \"Un Ramoscello\" a Difficoltà Follia"
@@ -16339,9 +16805,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_57390_Desc = {
     Text = "Usa un qualsiasi Risvegliatore del Reame del Caos per vincere una volta in \"Racconti al chiaro di luna\""
-  },
-  Task_57391_Desc = {
-    Text = "Racconti al chiaro di luna: Reame"
   },
   Task_57392_Desc = {
     Text = "Completa \"Alleato del detective\" a Difficoltà Follia"
@@ -16494,7 +16957,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa l'Evento d'Indagine \"{s1}\""
   },
   Task_58500_Desc = {
-    Text = "Rombo delle Macchine: Completamento"
+    Text = "Macchine Ruggenti: Completato"
   },
   Task_58501_Desc = {
     Text = "Completa \"Grande Orchestrazione\" a Difficoltà Follia"
@@ -16533,7 +16996,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa \"Guida del Sogno Perduto\" a qualsiasi difficoltà"
   },
   Task_58513_Desc = {
-    Text = "Rombo delle Macchine: Reame"
+    Text = "Macchine Ruggenti: Reame"
   },
   Task_58514_Desc = {
     Text = "Completa \"Echi\" a Difficoltà Follia"
@@ -16542,7 +17005,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa \"Minuetto\" a qualsiasi difficoltà"
   },
   Task_58516_Desc = {
-    Text = "Rombo delle Macchine: Follia"
+    Text = "Macchine Ruggenti: Follia"
   },
   Task_58517_Desc = {
     Text = "Completa \"Allegro\" a qualsiasi difficoltà"
@@ -16681,7 +17144,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risoluzione Rapida"
   },
   Task_59001_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59001_Name = {
     Text = "Superamento Perfetto"
@@ -16699,7 +17162,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risparmio Energetico"
   },
   Task_59004_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59004_Name = {
     Text = "Superamento Perfetto"
@@ -16711,7 +17174,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Scorta segreta"
   },
   Task_59006_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59006_Name = {
     Text = "Superamento Perfetto"
@@ -16723,7 +17186,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Scorta segreta"
   },
   Task_59008_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59008_Name = {
     Text = "Superamento Perfetto"
@@ -16815,55 +17278,55 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_59023_Name = {Text = "Pesca!"},
   Task_59024_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59024_Name = {
     Text = "Superamento Perfetto"
   },
   Task_59025_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59025_Name = {
     Text = "Superamento Perfetto"
   },
   Task_59026_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59026_Name = {
     Text = "Superamento Perfetto"
   },
   Task_59027_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59027_Name = {
     Text = "Superamento Perfetto"
   },
   Task_59028_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59028_Name = {
     Text = "Superamento Perfetto"
   },
   Task_59029_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59029_Name = {
     Text = "Superamento Perfetto"
   },
   Task_59030_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59030_Name = {
     Text = "Superamento Perfetto"
   },
   Task_59031_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59031_Name = {
     Text = "Superamento Perfetto"
   },
   Task_59032_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_59032_Name = {
     Text = "Superamento Perfetto"
@@ -16993,7 +17456,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Si sblocca dopo il completamento di 8-10"
   },
   Task_60443_Desc = {
-    Text = "Completa il Capitolo 4 della Storia principale \"Dove regna il silenzio\""
+    Text = "Completa Stadio 4-16"
   },
   Task_60444_Desc = {
     Text = "Raggiungi 150 Punti Addestramento per la prima volta"
@@ -17008,43 +17471,43 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Raggiungi 100 Punti Addestramento per la prima volta"
   },
   Task_60448_Desc = {
-    Text = "Completamento Storia Principale Capitolo 4 \"Dove regna il silenzio\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 4-12"
   },
   Task_60449_Desc = {
     Text = "Raggiungi 300 Punti Addestramento per la prima volta"
   },
   Task_60450_Desc = {
-    Text = "Completa il Capitolo 2 della Storia principale \"Eredità di Cera\""
+    Text = "Completa Stadio 2-16"
   },
   Task_60451_Desc = {
-    Text = "Completa il Capitolo 5 della Storia principale \"Occhio del Ciclone\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 5-10"
   },
   Task_60452_Desc = {
     Text = "Raggiungi 225 Punti Addestramento per la prima volta"
   },
   Task_60453_Desc = {
-    Text = "Completamento Storia Principale Capitolo 1 \"L'enigma del Distretto Est\""
+    Text = "Completa Stadio 1-15"
   },
   Task_60454_Desc = {
-    Text = "Completamento Storia Principale Capitolo 6 \"Stelle distorte\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 6-10"
   },
   Task_60455_Desc = {
-    Text = "Completamento Storia Principale Capitolo 2 \"Eredità di Cera\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 2-11"
   },
   Task_60456_Desc = {
-    Text = "Completa il Capitolo 5 della Storia principale \"Occhio del Ciclone\""
+    Text = "Completa Stadio 5-15"
   },
   Task_60457_Desc = {
-    Text = "Completamento Storia Principale Capitolo 3 \"Attenti ai segugi\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 3-10"
   },
   Task_60458_Desc = {
-    Text = "Completamento Storia Principale Capitolo 1 \"L'enigma del Distretto Est\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 1-8"
   },
   Task_60459_Desc = {
-    Text = "Completa il Capitolo 3 della Storia principale \"Attenti ai segugi\""
+    Text = "Completa Stadio 3-14"
   },
   Task_60460_Desc = {
-    Text = "Completa il Capitolo 6 della Storia principale \"Stelle distorte\""
+    Text = "Completa Stadio 6-15"
   },
   Task_60461_Desc = {
     Text = "Raggiungi 350 Punti Addestramento per la prima volta"
@@ -17563,28 +18026,28 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Ottieni Murphy"
   },
   Task_61157_Desc = {
-    Text = "Completamento Storia Principale Capitolo 8 \"Ultima sinfonia\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 8-10"
   },
   Task_61158_Desc = {
-    Text = "Completa il Capitolo 7 della Storia principale \"Flusso del Desiderio\""
+    Text = "Completa Stadio 7-19"
   },
   Task_61159_Desc = {
-    Text = "Completamento Storia Principale Capitolo 7 \"Flusso del Desiderio\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 7-12"
   },
   Task_61160_Desc = {
-    Text = "Completamento Storia Principale Capitolo 8 \"Ultima sinfonia\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 8-10"
   },
   Task_61161_Desc = {
-    Text = "Completa il Capitolo 8 della Storia principale \"Ultima sinfonia\""
+    Text = "Completa Stadio 8-14"
   },
   Task_61162_Desc = {
-    Text = "Completamento Storia Principale Capitolo 7 \"Flusso del Desiderio\": Modalità Difficile"
+    Text = "Completa Stadio Difficile 7-12"
   },
   Task_61163_Desc = {
-    Text = "Completa il Capitolo 7 della Storia principale \"Flusso del Desiderio\""
+    Text = "Completa Stadio 7-19"
   },
   Task_61164_Desc = {
-    Text = "Completa il Capitolo 8 della Storia principale \"Ultima sinfonia\""
+    Text = "Completa Stadio 8-14"
   },
   Task_61186_Desc = {
     Text = "Completa \"Ricordo fugace\" a qualsiasi difficoltà"
@@ -17680,7 +18143,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 12 giorni"
   },
   Task_61376_Desc = {
-    Text = "Accedi per 3 giorni cumulativi"
+    Text = "Accedi per un totale di 3 giorni"
   },
   Task_61377_Desc = {
     Text = "Accesso: 9 giorni"
@@ -17689,25 +18152,25 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 11 giorni"
   },
   Task_61379_Desc = {
-    Text = "Accedi per un totale di 10 giorni"
+    Text = "Accesso: 10 giorni"
   },
   Task_61380_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_61381_Desc = {
     Text = "Accedi per un totale di 4 giorni"
   },
   Task_61382_Desc = {
-    Text = "Accedi per un totale di 15 giorni"
+    Text = "Accedi per 15 giorni"
   },
   Task_61383_Desc = {
     Text = "Accesso: 14 giorni"
   },
   Task_61384_Desc = {
-    Text = "Accedi per 5 giorni cumulativi"
+    Text = "Accedi per un totale di 5 giorni"
   },
   Task_61385_Desc = {
-    Text = "Accedi per un totale di 8 giorni"
+    Text = "Accesso: 8 giorni"
   },
   Task_61386_Desc = {
     Text = "Accedi per un totale di 2 giorni"
@@ -17716,7 +18179,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 13 giorni"
   },
   Task_61388_Desc = {
-    Text = "Accesso cumulativo per 6 giorni"
+    Text = "Accedi per un totale di 6 giorni"
   },
   Task_61389_Desc = {
     Text = "Accesso: 16 giorni"
@@ -19491,7 +19954,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Uccidere tutti i BOSS"
   },
   Task_66580_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_66580_Name = {
     Text = "Superamento Perfetto"
@@ -19801,7 +20264,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Sconfiggi tutti i cloni di 6 Visuali Primordiali"
   },
   Task_67930_Name = {
-    Text = "Tutti gli avatar della Visione Primordiale sono stati sconfitti"
+    Text = "Sconfiggi tutti i cloni di 1 Visuale Primordiale"
   },
   Task_67931_Name = {
     Text = "Sconfiggi tutti i cloni di 7 Visuali Primordiali"
@@ -19970,11 +20433,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_68860_Name = {Text = "1 vittoria"},
   Task_68861_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_68861_Name = {Text = "6 vittorie"},
   Task_68862_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_68862_Name = {Text = "3 vittorie"},
   Task_68863_Desc = {
@@ -19984,11 +20447,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_68864_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_68864_Name = {Text = "3 vittorie"},
   Task_68865_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_68865_Name = {Text = "6 vittorie"},
   Task_68866_Desc = {
@@ -21897,11 +22360,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_73585_Name = {Text = "1 vittoria"},
   Task_73586_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_73586_Name = {Text = "6 vittorie"},
   Task_73587_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_73587_Name = {Text = "3 vittorie"},
   Task_73588_Desc = {
@@ -22068,7 +22531,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_74222_Desc = {
-    Text = "Completa l'Immersione Psichica \"Giorno dell'Incoronazione\""
+    Text = "Azzera L'errante \"Giorno dell'incoronazione\""
   },
   Task_74222_Name = {
     Text = "Sovranità Eterna"
@@ -22133,7 +22596,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Danza delle Fiamme Smeraldo"
   },
   Task_74296_Desc = {
-    Text = "Completa l'Immersione Psichica \"Passione in Polvere\" a difficoltà ardua"
+    Text = "Completa l'Immersione Psichica \"Passione in Polvere\" in modalità Difficile"
   },
   Task_74296_Name = {
     Text = "Danza delle Fiamme Smeraldo: Hard"
@@ -23372,52 +23835,52 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa \"Lei e Quello\" a qualsiasi difficoltà"
   },
   Task_76237_Desc = {
-    Text = "Completa il Capitolo Astrale 1-5 in Modalità Difficile"
+    Text = "Azzera Regno Astrale Capitolo 1-5: Difficile"
   },
   Task_76238_Desc = {
-    Text = "Completamento Capitolo Finale: \"Fine di un Lungo Sogno\""
+    Text = "Completa Stadio 9-13"
   },
   Task_76239_Desc = {
-    Text = "Completa il Capitolo Astrale 1-6"
+    Text = "Azzera Regno Astrale Capitolo 1-6"
   },
   Task_76240_Desc = {
-    Text = "Completamento Capitolo Finale, Livello 9-3 in difficoltà Difficile"
+    Text = "Azzera Eredità Sbiadita Finale 9-3: Difficile"
   },
   Task_76241_Desc = {
-    Text = "Completa il Capitolo Finale: \"Fine di un Lungo Sogno\" in difficoltà ardua"
+    Text = "Completa Stadio Difficile 9-11"
   },
   Task_76242_Desc = {
-    Text = "Completamento Capitolo Finale: \"Fine di un Lungo Sogno\""
+    Text = "Completa Stadio 9-13"
   },
   Task_76243_Desc = {
-    Text = "Completa il Capitolo Astrale Capitolo 1 \"Ritorno alla Grande Nebbia\""
+    Text = "Completa Regno Astrale Difficile 1-10"
   },
   Task_76244_Desc = {
-    Text = "Completa il Capitolo Astrale Capitolo 1 \"Ritorno alla Grande Nebbia\""
+    Text = "Completa Regno Astrale Difficile 1-10"
   },
   Task_76245_Desc = {
-    Text = "Completamento Capitolo Finale, Livello 9-4"
+    Text = "Azzera Eredità Sbiadita Finale 9-4"
   },
   Task_76246_Desc = {
-    Text = "Completa il Capitolo Astrale 1-6"
+    Text = "Azzera Regno Astrale Capitolo 1-6"
   },
   Task_76247_Desc = {
-    Text = "Completa il Capitolo Astrale Capitolo 1 \"Ritorno alla Grande Nebbia\""
+    Text = "Completa Regno Astrale 1-14"
   },
   Task_76248_Desc = {
-    Text = "Completa il Capitolo Astrale 1-5 in Modalità Difficile"
+    Text = "Azzera Regno Astrale Capitolo 1-5: Difficile"
   },
   Task_76249_Desc = {
-    Text = "Completa il Capitolo Finale: \"Fine di un Lungo Sogno\" in difficoltà ardua"
+    Text = "Completa Stadio Difficile 9-11"
   },
   Task_76250_Desc = {
-    Text = "Completamento Capitolo Finale, Livello 9-3 in difficoltà Difficile"
+    Text = "Azzera Eredità Sbiadita Finale 9-3: Difficile"
   },
   Task_76251_Desc = {
-    Text = "Completamento Capitolo Finale, Livello 9-4"
+    Text = "Azzera Eredità Sbiadita Finale 9-4"
   },
   Task_76252_Desc = {
-    Text = "Completa il Capitolo Astrale Capitolo 1 \"Ritorno alla Grande Nebbia\""
+    Text = "Completa Regno Astrale 1-14"
   },
   Task_76339_Desc = {
     Text = "Completa \"Verso il Mare di Cenere\" a qualsiasi difficoltà"
@@ -23493,11 +23956,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_77675_Name = {Text = "1 vittoria"},
   Task_77676_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_77676_Name = {Text = "3 vittorie"},
   Task_77677_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_77677_Name = {Text = "6 vittorie"},
   Task_78106_Desc = {
@@ -24551,39 +25014,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_78730_Desc = {
     Text = "Canti degli Insettoidi IV"
   },
-  Task_78740_Desc = {
-    Text = "Illuminare 6 all'acquisizione di Genesi Maestro del Sonno"
-  },
-  Task_78740_Name = {
-    Text = "Illuminare 6 all'acquisizione di Genesi Maestro del Sonno"
-  },
-  Task_78740_UnlockCondDesc = {
-    Text = "Evento @Risveglio Genesi Signore del Dormiveglia Pacco Dono Illuminare 2 Evento"
-  },
-  Task_78741_Desc = {
-    Text = "L'Affinità di Tulu: Re Divino raggiunge il Livello 10"
-  },
-  Task_78742_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_78743_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_78745_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_78746_UnlockCondDesc = {
-    Text = "Riscatta il pacchetto regalo precedente."
-  },
-  Task_78748_Desc = {
-    Text = "Illuminare 2 all'acquisizione di Maestro del Sonno Genesi"
-  },
-  Task_78748_Name = {
-    Text = "Illuminare 2 all'acquisizione di Maestro del Sonno Genesi"
-  },
-  Task_78748_UnlockCondDesc = {
-    Text = "Evento @Risveglio Genesi Signore del Dormiveglia Pacco Dono Illuminare 2 Evento"
-  },
   Task_78763_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
   },
@@ -24618,67 +25048,67 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_79259_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79259_Name = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79283_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79283_Name = {
     Text = "Superamento Perfetto"
   },
   Task_79284_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79284_Name = {
     Text = "Superamento Perfetto"
   },
   Task_79285_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79285_Name = {
     Text = "Superamento Perfetto"
   },
   Task_79286_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79286_Name = {
     Text = "Superamento Perfetto"
   },
   Task_79287_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79287_Name = {
     Text = "Superamento Perfetto"
   },
   Task_79288_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79288_Name = {
     Text = "Superamento Perfetto"
   },
   Task_79289_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79289_Name = {
     Text = "Superamento Perfetto"
   },
   Task_79290_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79290_Name = {
     Text = "Superamento Perfetto"
   },
   Task_79291_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79291_Name = {
     Text = "Superamento Perfetto"
   },
   Task_79292_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_79292_Name = {
     Text = "Superamento Perfetto"
@@ -25035,73 +25465,73 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_80220_Name = {Text = "Bersaglio"},
   Task_80221_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80221_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80222_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80222_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80223_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80223_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80224_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80224_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80225_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80225_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80226_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80226_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80227_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80227_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80228_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80228_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80229_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80229_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80230_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80230_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80231_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80231_Name = {
     Text = "Superamento Perfetto"
   },
   Task_80232_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_80232_Name = {
     Text = "Superamento Perfetto"
@@ -25143,22 +25573,22 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_80241_Name = {Text = "Bersaglio"},
   Task_80286_Desc = {
-    Text = "Completa il Capitolo Astrale 2-9"
+    Text = "Azzera Regno Astrale Capitolo 2-9"
   },
   Task_80287_Desc = {
-    Text = "Completa il Capitolo Astrale 2-6 in Modalità Difficile"
+    Text = "Azzera Regno Astrale Capitolo 2-6: Difficile"
   },
   Task_80288_Desc = {
     Text = "Completa l'evento d'indagine \"@1@2\""
   },
   Task_80288_Desc2 = {
-    Text = "Completa l'evento d'indagine \"Metamorfosi\""
+    Text = "Completa la Storia principale \"Metamorfosi\""
   },
   Task_80288_Name2 = {
     Text = "Ascoltando il Ronzio Cosmico"
   },
   Task_80289_Desc = {
-    Text = "Completa l'Evento d'Indagine \"Metamorfosi\" a difficoltà Difficile"
+    Text = "Completa la Storia principale \"Metamorfosi\" in Modalità Difficile"
   },
   Task_80289_Name = {
     Text = "Ascoltando il Ronzio Cosmico: Hard"
@@ -25170,19 +25600,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_80292_Desc = {
-    Text = "Completa il Capitolo Astrale 2 \"Metamorfosi\""
+    Text = "Completa Regno Astrale 2-18"
   },
   Task_80293_Desc = {
-    Text = "Completa il Capitolo Astrale Capitolo 2 \"Metamorfosi\" Modalità Difficile"
+    Text = "Completa Regno Astrale Difficile 2-12"
   },
   Task_80294_Desc = {
-    Text = "Completa il Capitolo Astrale 2-6 in Modalità Difficile"
+    Text = "Azzera Regno Astrale Capitolo 2-6: Difficile"
   },
   Task_80295_Desc = {
     Text = "Risuona 9 volte nell'Evento d'Indagine \"@1@2\""
   },
   Task_80295_Desc2 = {
-    Text = "Ottieni 9 Risonanze nell'Evento d'Indagine \"Metamorfosi\""
+    Text = "Risuona 9 volte nella Storia Principale \"Metamorfosi\""
   },
   Task_80295_Name2 = {
     Text = "Eco della Metamorfosi III"
@@ -25191,7 +25621,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risuona 6 volte nell'Evento d'Indagine \"@1@2\""
   },
   Task_80296_Desc2 = {
-    Text = "Ottieni 6 Risonanze nell'Evento d'Indagine \"Trasformazione\""
+    Text = "Risuona 6 volte nella Storia Principale \"Metamorfosi\""
   },
   Task_80296_Name2 = {
     Text = "Eco della Metamorfosi II"
@@ -25200,19 +25630,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risuona 3 volte nell'Evento d'Indagine \"@1@2\""
   },
   Task_80297_Desc2 = {
-    Text = "Ottieni 3 Risonanze nell'Evento d'Indagine \"Trasformazione\""
+    Text = "Risuona 3 volte nella Storia Principale \"Metamorfosi\""
   },
   Task_80297_Name2 = {
     Text = "Eco della Metamorfosi"
   },
   Task_80298_Desc = {
-    Text = "Completa il Capitolo Astrale 2-9"
+    Text = "Azzera Regno Astrale Capitolo 2-9"
   },
   Task_80299_Desc = {
     Text = "Ottieni 11 Risonanze nell'Evento d'Indagine \"@1@2\""
   },
   Task_80299_Desc2 = {
-    Text = "Ottieni 11 Risonanze nell'Evento d'Indagine \"Metamorfosi\""
+    Text = "Risuona 11 volte nella Storia Principale \"Metamorfosi\""
   },
   Task_80299_Name2 = {
     Text = "Eco della Metamorfosi IV"
@@ -25221,7 +25651,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_80301_Desc = {
-    Text = "Completa il Capitolo Astrale 2 \"Metamorfosi\""
+    Text = "Completa Regno Astrale 2-18"
   },
   Task_80302_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
@@ -25245,7 +25675,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_80310_Desc = {
-    Text = "Completa il Capitolo Astrale Capitolo 2 \"Metamorfosi\" Modalità Difficile"
+    Text = "Completa Regno Astrale Difficile 2-12"
   },
   Task_80419_Name = {
     Text = "Completa il Capitolo Astrale 2-18"
@@ -25257,11 +25687,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_80434_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_80434_Name = {Text = "6 vittorie"},
   Task_80435_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_80435_Name = {Text = "3 vittorie"},
   Task_80436_Desc = {
@@ -25296,7 +25726,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Strumento di Pulizia Ottenuto"
   },
   Task_81000_Desc = {
-    Text = "Accesso cumulativo per 6 giorni"
+    Text = "Accedi per un totale di 6 giorni"
   },
   Task_81001_Desc = {
     Text = "Completa una qualsiasi operazione di indagine 1 volta"
@@ -25305,7 +25735,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Spolverare i Ricordi"
   },
   Task_81002_Desc = {
-    Text = "Accedi per 3 giorni cumulativi"
+    Text = "Accedi per un totale di 3 giorni"
   },
   Task_81003_Desc = {
     Text = "Strumento di Pulizia Ottenuto"
@@ -25326,7 +25756,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Disinfezione Dimensionale"
   },
   Task_81008_Desc = {
-    Text = "Accedi per 5 giorni cumulativi"
+    Text = "Accedi per un totale di 5 giorni"
   },
   Task_81009_Desc = {
     Text = "Accedi per un totale di 7 giorni"
@@ -25335,7 +25765,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Strumento di Pulizia Ottenuto"
   },
   Task_81011_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_81012_Desc = {
     Text = "Accedi per un totale di 4 giorni"
@@ -25356,7 +25786,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Pulizia della Dissoluzione"
   },
   Task_81017_Desc = {
-    Text = "7 giorni di accesso"
+    Text = "Accesso di 7 giorni"
   },
   Task_81018_Desc = {
     Text = "Completata un'Immersione Fantasmatica"
@@ -25365,7 +25795,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Ventilazione Onirica"
   },
   Task_81083_Desc = {
-    Text = "Perduti nel Mare Profondo: Follia"
+    Text = "Persi negli Abissi: Follia"
   },
   Task_81084_Desc = {
     Text = "Completamento di \"Elegia finale\" a qualsiasi difficoltà"
@@ -25452,7 +25882,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completamento di \"Elegia finale\" a Difficoltà Follia"
   },
   Task_81112_Desc = {
-    Text = "Perduti nel Mare Profondo: Clear"
+    Text = "Persi negli Abissi: Completato"
   },
   Task_81113_Desc = {
     Text = "Completamento di \"Traiettoria Stellare\" a qualsiasi difficoltà"
@@ -25473,7 +25903,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completamento di \"Carta Stellare Rattoppata\" a qualsiasi difficoltà"
   },
   Task_81119_Desc = {
-    Text = "Perduti nel Mare Profondo: Realm"
+    Text = "Persi negli Abissi: Reame"
   },
   Task_81120_Desc = {
     Text = "Usa un Risvegliatore del Caos per vincere 2 volte in \"Odissea del Mare Profondo\""
@@ -25518,13 +25948,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Supera di nuovo il Livello Normale 4 della missione secondaria di Corposant"
   },
   Task_84143_Desc = {
-    Text = "Accesso cumulativo per 2 giorni"
+    Text = "Accesso × 2 giorni"
   },
   Task_84144_Desc = {
     Text = "Accesso × 3 giorni"
   },
   Task_84145_Desc = {
-    Text = "Accesso cumulativo per 2 giorni"
+    Text = "Accesso × 2 giorni"
   },
   Task_84146_Desc = {
     Text = "Accesso × 5 giorni"
@@ -25533,7 +25963,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso × 8 giorni"
   },
   Task_84148_Desc = {
-    Text = "Accesso cumulativo per 2 giorni"
+    Text = "Accesso × 2 giorni"
   },
   Task_84149_Desc = {
     Text = "Accesso × 5 giorni"
@@ -25560,7 +25990,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso × 6 giorni"
   },
   Task_84157_Desc = {
-    Text = "Accesso cumulativo per 2 giorni"
+    Text = "Accesso × 2 giorni"
   },
   Task_84158_Desc = {
     Text = "Accesso × 4 giorni"
@@ -25608,11 +26038,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso × 3 giorni"
   },
   Task_84323_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_84323_Name = {Text = "3 vittorie"},
   Task_84324_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_84324_Name = {Text = "6 vittorie"},
   Task_84325_Desc = {
@@ -25626,7 +26056,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_84349_Desc = {
-    Text = "Completa la peregrinazione della coscienza \"L'Ultima Navigazione\""
+    Text = "Azzera L'errante \"Timoneria Finale\""
   },
   Task_84349_Name = {
     Text = "Guida delle Stelle e dell'Abisso"
@@ -25737,22 +26167,22 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 12 giorni"
   },
   Task_89578_Desc = {
-    Text = "Accedi per un totale di 15 giorni"
+    Text = "Accedi per 15 giorni"
   },
   Task_89579_Desc = {
     Text = "Accedi per un totale di 2 giorni"
   },
   Task_89580_Desc = {
-    Text = "Accedi per un totale di 10 giorni"
+    Text = "Accesso: 10 giorni"
   },
   Task_89581_Desc = {
     Text = "Accesso: 11 giorni"
   },
   Task_89582_Desc = {
-    Text = "Accedi per 3 giorni cumulativi"
+    Text = "Accedi per un totale di 3 giorni"
   },
   Task_89583_Desc = {
-    Text = "Accesso cumulativo per 6 giorni"
+    Text = "Accedi per un totale di 6 giorni"
   },
   Task_89584_Desc = {
     Text = "Accesso: 16 giorni"
@@ -25761,7 +26191,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accedi per un totale di 4 giorni"
   },
   Task_89586_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_89587_Desc = {
     Text = "Accedi per un totale di 7 giorni"
@@ -25770,10 +26200,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Accesso: 14 giorni"
   },
   Task_89589_Desc = {
-    Text = "Accedi per un totale di 8 giorni"
+    Text = "Accesso: 8 giorni"
   },
   Task_89590_Desc = {
-    Text = "Accedi per 5 giorni cumulativi"
+    Text = "Accedi per un totale di 5 giorni"
   },
   Task_89591_Desc = {
     Text = "Accesso: 13 giorni"
@@ -25800,11 +26230,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Ottieni un Voucher Costume!"
   },
   Task_90036_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_90036_Name = {Text = "6 vittorie"},
   Task_90037_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_90037_Name = {Text = "3 vittorie"},
   Task_90038_Desc = {
@@ -25829,14 +26259,8 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_90867_Desc = {
     Text = "Arte dei Mille Desideri I"
   },
-  Task_90868_Desc = {
-    Text = "Testo Temporaneo: Gratuito"
-  },
   Task_90869_Desc = {
     Text = "Antifona dell'Ossario VII"
-  },
-  Task_90870_Desc = {
-    Text = "Testo Temporaneo IV"
   },
   Task_90871_Desc = {
     Text = "Fati Coniugati III"
@@ -25849,9 +26273,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_90874_Desc = {
     Text = "Gestazione dell'Abisso VI"
-  },
-  Task_90875_Desc = {
-    Text = "Testo Temporaneo I"
   },
   Task_90876_Desc = {
     Text = "Gestazione dell'Abisso: Gratuita"
@@ -25874,17 +26295,8 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_90882_Desc = {
     Text = "Fati Coniugati II"
   },
-  Task_90883_Desc = {
-    Text = "Testo Temporaneo V"
-  },
   Task_90884_Desc = {
     Text = "Antifona dell'Ossario V"
-  },
-  Task_90885_Desc = {
-    Text = "Testo Temporaneo VI"
-  },
-  Task_90886_Desc = {
-    Text = "Testo Temporaneo VII"
   },
   Task_90887_Desc = {
     Text = "Fati Coniugati VI"
@@ -25906,9 +26318,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_90893_Desc = {
     Text = "Gestazione dell'Abisso II"
-  },
-  Task_90894_Desc = {
-    Text = "Testo Temporaneo III"
   },
   Task_90895_Desc = {
     Text = "Fati Coniugati VII"
@@ -25939,9 +26348,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_90904_Desc = {
     Text = "Arte dei Mille Desideri VII"
-  },
-  Task_90905_Desc = {
-    Text = "Testo Temporaneo II"
   },
   Task_91028_Desc = {
     Text = "Completa \"Corona del Campione\" a Difficoltà Follia"
@@ -26056,31 +26462,31 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_91335_Name = {Text = "Bersaglio"},
   Task_91336_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91336_Name = {
     Text = "Superamento Perfetto"
   },
   Task_91337_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91337_Name = {
     Text = "Superamento Perfetto"
   },
   Task_91338_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91338_Name = {
     Text = "Superamento Perfetto"
   },
   Task_91339_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91339_Name = {
     Text = "Superamento Perfetto"
   },
   Task_91340_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91340_Name = {
     Text = "Superamento Perfetto"
@@ -26098,7 +26504,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_91343_Name = {Text = "Bersaglio"},
   Task_91344_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91344_Name = {
     Text = "Superamento Perfetto"
@@ -26108,19 +26514,19 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_91345_Name = {Text = "Bersaglio"},
   Task_91346_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91346_Name = {
     Text = "Superamento Perfetto"
   },
   Task_91347_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91347_Name = {
     Text = "Superamento Perfetto"
   },
   Task_91348_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91348_Name = {
     Text = "Superamento Perfetto"
@@ -26130,7 +26536,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_91349_Name = {Text = "Bersaglio"},
   Task_91350_Desc = {
-    Text = "Completa senza attivare il Corpo di Gnosi d'Emergenza"
+    Text = "Completamento senza utilizzare il Corpo di Gnosi d'Emergenza"
   },
   Task_91350_Name = {
     Text = "Superamento Perfetto"
@@ -26143,7 +26549,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_91358_Desc = {
-    Text = "Completamento Capitolo Astrale 3-5"
+    Text = "Azzera Regno Astrale Capitolo 3-5"
   },
   Task_91359_Desc = {
     Text = "Completa l'evento d'indagine \"@1@2\""
@@ -26158,10 +26564,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_91361_Desc = {
-    Text = "Completa il Capitolo Astrale Capitolo 3, Livello 3-5 in difficoltà ardua"
+    Text = "Azzera Regno Astrale Capitolo 3 Stadio 3-5: Difficile"
   },
   Task_91362_Desc = {
-    Text = "Completa il Capitolo Astrale Capitolo 3: \"Gala dell'Ossario\" in difficoltà ardua"
+    Text = "Completa Regno Astrale Difficile 3-10"
   },
   Task_91363_Desc = {
     Text = "Completa l'Evento d'Indagine \"Sazietà\" a difficoltà Difficile"
@@ -26173,7 +26579,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_91365_Desc = {
-    Text = "Completamento Capitolo Astrale Capitolo 3: \"Gala dell'Ossario\""
+    Text = "Completa Regno Astrale 3-11"
   },
   Task_91366_UnlockCondDesc = {
     Text = "Riscatta il pacchetto regalo precedente."
@@ -26197,27 +26603,27 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Riscatta il pacchetto regalo precedente."
   },
   Task_91379_Desc = {
-    Text = "Completamento Capitolo Astrale Capitolo 3, Livello 2-5 a difficoltà Difficile"
+    Text = "Azzera Regno Astrale Capitolo 3 Stadio 3-5: Difficile"
   },
   Task_91380_Desc = {
-    Text = "Completamento Capitolo Astrale Capitolo 3, Livello 2-5"
+    Text = "Azzera Regno Astrale Capitolo 3-5"
   },
   Task_91381_Desc = {
-    Text = "Completa il Capitolo Astrale Capitolo 3: \"Gala dell'Ossario\" in difficoltà ardua"
+    Text = "Completa Regno Astrale Difficile 3-10"
   },
   Task_91382_Desc = {
-    Text = "Completamento Capitolo Astrale Capitolo 3: \"Gala dell'Ossario\""
+    Text = "Completa Regno Astrale 3-11"
   },
   Task_91436_Desc = {
     Text = "Ottieni 1 vittoria in questa stagione"
   },
   Task_91436_Name = {Text = "1 vittoria"},
   Task_91437_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_91437_Name = {Text = "3 vittorie"},
   Task_91438_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_91438_Name = {Text = "6 vittorie"},
   Task_91439_Desc = {
@@ -26338,7 +26744,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Risvegli cumulativi: 100 volte"
   },
   Task_94865_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_94867_Desc = {
     Text = "I Punti Addestramento della Zona D-Effetto raggiungono 100"
@@ -26356,7 +26762,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa 20 Incarichi"
   },
   Task_94882_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_94885_Desc = {
     Text = "Completa 2 settimane di Prova Settimanale"
@@ -26365,10 +26771,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa la Prova di Kathigu-Ra una volta"
   },
   Task_94888_Desc = {
-    Text = "Usa Supporto 3 volte"
+    Text = "Usa il Supporto Risveglio 3 volte"
   },
   Task_94891_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_94895_Desc = {
     Text = "I Punti Addestramento della Zona D-Effetto raggiungono 100"
@@ -26663,11 +27069,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_96334_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_96334_Name = {Text = "3 vittorie"},
   Task_96335_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_96335_Name = {Text = "6 vittorie"},
   Task_96336_Desc = {
@@ -26693,7 +27099,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Supera il Dominio Arcano una volta"
   },
   Task_96624_Desc = {
-    Text = "Accedi per un totale di 15 giorni"
+    Text = "Accedi per 15 giorni"
   },
   Task_96625_Desc = {
     Text = "Completa 20 Incarichi"
@@ -26708,10 +27114,10 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Consuma 1800 Menofina"
   },
   Task_96629_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_96630_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_96631_Desc = {
     Text = "Acquista con Certificati Rosa 3 volte"
@@ -26721,9 +27127,6 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_96633_Desc = {
     Text = "Supera la \"24\"Prova una volta"
-  },
-  Task_96840_Desc = {
-    Text = "Schizzo Bizzarro: Completato"
   },
   Task_96841_Desc = {
     Text = "Completamento di \"Rivoluzione all'Inferno\" a qualsiasi Difficoltà"
@@ -26768,10 +27171,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa \"Spettro del Filo\" a qualsiasi difficoltà"
   },
   Task_96855_Desc = {
-    Text = "Completa \"Fermo del Carnevale\" a qualsiasi difficoltà"
-  },
-  Task_96856_Desc = {
-    Text = "Schizzo Bizzarro: Reame"
+    Text = "Completamento di \"Fermo del Carnevale\" a qualsiasi Difficoltà"
   },
   Task_96857_Desc = {
     Text = "Usa un qualsiasi Risvegliatore del Reame Aequor per vincere due volte in \"Schizzo Bizzarro\""
@@ -26803,11 +27203,8 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   Task_96866_Desc = {
     Text = "Completamento di \"Cumulo di Incubi\" a qualsiasi Difficoltà"
   },
-  Task_96867_Desc = {
-    Text = "Schizzo Bizzarro: Follia"
-  },
   Task_96868_Desc = {
-    Text = "Completa \"Fermo del Carnevale\" a qualsiasi difficoltà"
+    Text = "Completamento di \"Fermo del Carnevale\" a qualsiasi Difficoltà"
   },
   Task_96869_Desc = {
     Text = "Completa \"Invasione d'Ispirazione\" a qualsiasi difficoltà"
@@ -26825,13 +27222,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Usa un qualsiasi Risveglio del Reame Ultra per vincere una volta in \"Schizzo Bizzarro\""
   },
   Task_97192_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_97193_Desc = {
     Text = "Completa 20 Incarichi"
   },
   Task_97194_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_97195_Desc = {
     Text = "Completa la Prova di Doresain 1 volta"
@@ -27017,7 +27414,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Usa un qualsiasi Risvegliatore del Reame di Caro per vincere una volta in \"Novità sotto il Sole\""
   },
   Task_97856_Desc = {
-    Text = "Accesso cumulativo per 6 giorni"
+    Text = "Accedi per un totale di 6 giorni"
   },
   Task_97857_Desc = {
     Text = "Accedi per un totale di 4 giorni"
@@ -27029,7 +27426,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\""
   },
   Task_97860_Desc = {
-    Text = "Accedi per 3 giorni cumulativi"
+    Text = "Accedi per un totale di 3 giorni"
   },
   Task_97861_Desc = {
     Text = "Completa tutti gli obiettivi in \"Novità sotto il Sole: Completato\""
@@ -27074,7 +27471,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Usa un qualsiasi Risvegliatore del Reame di Caro per vincere due volte in \"Novità sotto il Sole\""
   },
   Task_97875_Desc = {
-    Text = "Accedi per 5 giorni cumulativi"
+    Text = "Accedi per un totale di 5 giorni"
   },
   Task_97876_Desc = {
     Text = "Completa \"Ritorno ai Vecchi Luoghi\" a qualsiasi difficoltà"
@@ -27101,13 +27498,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Usa un qualsiasi Risvegliatore del Reame del Caos per vincere una volta in \"Novità sotto il Sole\""
   },
   Task_97884_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_97885_Desc = {
     Text = "Novità sotto il Sole: Follia"
   },
   Task_97886_Desc = {
-    Text = "7 giorni di accesso"
+    Text = "Accesso di 7 giorni"
   },
   Task_97887_Desc = {
     Text = "Usa un qualsiasi Risvegliatore del Reame Ultra per vincere due volte in \"Novità sotto il Sole\""
@@ -27131,7 +27528,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Completa il Paesaggio Onirico \"Arrivederci, Terra di Mai\""
   },
   Task_97955_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_97956_Desc = {
     Text = "Supera il Dominio Arcano una volta"
@@ -27167,7 +27564,7 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "Supera il Dominio Arcano una volta"
   },
   Task_97967_Desc = {
-    Text = "Accesso cumulativo per 1 giorno"
+    Text = "Accedi per un totale di 1 giorno"
   },
   Task_98151_Desc = {
     Text = "Gestazione dell'Abisso: Esclusiva a tempo limitato"
@@ -27179,11 +27576,11 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
     Text = "10 vittorie"
   },
   Task_98348_Desc = {
-    Text = "Ottieni un totale di 3 vittorie in questa stagione"
+    Text = "Ottieni 3 vittorie in questa stagione"
   },
   Task_98348_Name = {Text = "3 vittorie"},
   Task_98349_Desc = {
-    Text = "Ottieni un totale di 6 vittorie in questa stagione"
+    Text = "Ottieni 6 vittorie in questa stagione"
   },
   Task_98349_Name = {Text = "6 vittorie"},
   Task_98350_Desc = {
@@ -27191,13 +27588,13 @@ Come il flusso incessante del tempo, segna l'inizio della fine.]]
   },
   Task_98350_Name = {Text = "1 vittoria"},
   Task_98505_Desc = {
-    Text = "Completa l'Immersione Psichica \"Giorno eterno immortale\""
+    Text = "Azzera L'errante \"Tormento Eterno\""
   },
   Task_98505_Name = {
     Text = "L'Idolo Senza Volto si Infrange"
   },
   Task_98700_Desc = {
-    Text = "Accedi per un totale di 15 giorni"
+    Text = "Accedi per 15 giorni"
   },
   Task_98701_Desc = {
     Text = "Completa 2 Prove Settimanali"

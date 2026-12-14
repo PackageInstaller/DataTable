@@ -24,13 +24,11 @@ local function createMainCopyRelicGroupModelViews(_)
   local views = {}
   
   function views:GetRelicName(relicTid)
-    do return RelicDataUtils.GetRelicName end
-    return RelicDataUtils.GetRelicName, relicTid
+    return RelicDataUtils.GetRelicName(relicTid)
   end
   
   function views:GetEnchantName(enchantTid)
-    do return EnchantDataUtils.GetEnchantName end
-    return EnchantDataUtils.GetEnchantName, enchantTid
+    return EnchantDataUtils.GetEnchantName(enchantTid)
   end
   
   function views:GetRelicDesc(relicTid)
@@ -42,53 +40,43 @@ local function createMainCopyRelicGroupModelViews(_)
   end
   
   function views:GetRelicStoryDesc(relicTid)
-    do return RelicDataUtils.GetStoryDesc end
-    return RelicDataUtils.GetStoryDesc, relicTid
+    return RelicDataUtils.GetStoryDesc(relicTid)
   end
   
   function views:GetRelicTypeName(relicTid)
-    do return RelicDataUtils.GetTypeName end
-    return RelicDataUtils.GetTypeName, relicTid
+    return RelicDataUtils.GetTypeName(relicTid)
   end
   
   function views:GetEnchantDesc(enchantTid)
-    do return SkillUtils.GetEnchantDesc, enchantTid end
-    return SkillUtils.GetEnchantDesc, enchantTid, self.stageTid
+    return SkillUtils.GetEnchantDesc(enchantTid, self.stageTid)
   end
   
   function views:GetEnchantTypeName(enchantTid)
-    do return EnchantDataUtils.GetTypeName end
-    return EnchantDataUtils.GetTypeName, enchantTid
+    return EnchantDataUtils.GetTypeName(enchantTid)
   end
   
   function views:GetRelicIcon(relicTid)
-    do return RelicDataUtils.GetRelicIcon end
-    return RelicDataUtils.GetRelicIcon, relicTid
+    return RelicDataUtils.GetRelicIcon(relicTid)
   end
   
   function views:GetEnchantIcon(enchantTid)
-    do return EnchantDataUtils.GetEnchantIcon end
-    return EnchantDataUtils.GetEnchantIcon, enchantTid
+    return EnchantDataUtils.GetEnchantIcon(enchantTid)
   end
   
   function views:GetRelicListByGroup(group)
-    do return RelicDataUtils.GetRelicListByGroup end
-    return RelicDataUtils.GetRelicListByGroup, group
+    return RelicDataUtils.GetRelicListByGroup(group)
   end
   
   function views:GetEnchantListByGroup(group)
-    do return EnchantDataUtils.GetEnchantListByGroup end
-    return EnchantDataUtils.GetEnchantListByGroup, group
+    return EnchantDataUtils.GetEnchantListByGroup(group)
   end
   
   function views:GetRelicGroupName(group)
-    do return RelicDataUtils.GetRelicGroupName end
-    return RelicDataUtils.GetRelicGroupName, group
+    return RelicDataUtils.GetRelicGroupName(group)
   end
   
   function views:GetEnchantGroupName(group)
-    do return EnchantDataUtils.GetEnchantGroupName end
-    return EnchantDataUtils.GetEnchantGroupName, group
+    return EnchantDataUtils.GetEnchantGroupName(group)
   end
   
   return views

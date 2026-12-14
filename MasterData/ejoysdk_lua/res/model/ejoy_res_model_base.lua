@@ -160,11 +160,9 @@ end
 
 function M.static_get_storage_path_by_type(storage_type)
   if storage_type == M.STORAGE_TYPE.EXTERNAL_APP_PRIVATE then
-    do return end
-    return static_get_external_private_root_path
+    return static_get_external_private_root_path()
   elseif storage_type == M.STORAGE_TYPE.INTERNAL_APP_PRIVATE then
-    do return end
-    return static_get_internal_private_root_path
+    return static_get_internal_private_root_path()
   else
     return nil
   end

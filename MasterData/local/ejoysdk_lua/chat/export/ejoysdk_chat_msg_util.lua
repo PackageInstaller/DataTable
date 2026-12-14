@@ -67,21 +67,17 @@ function M._cmp(msg1, msg2)
   local msg_id1 = msg1.msg_id
   local msg_id2 = msg2.msg_id
   if nil ~= msg_id1 and nil ~= msg_id2 then
-    do return M._cmp_to_int, msg_id1 end
-    return M._cmp_to_int, msg_id1, msg_id2
+    return M._cmp_to_int(msg_id1, msg_id2)
   elseif nil == msg_id1 and nil == msg_id2 then
-    do return M._cmp_to_int, msg1.send_id end
-    return M._cmp_to_int, msg1.send_id, msg2.send_id
+    return M._cmp_to_int(msg1.send_id, msg2.send_id)
   elseif nil == msg_id1 then
     if msg1.is_local_msg then
-      do return M._cmp_to_int, msg1.ts end
-      return M._cmp_to_int, msg1.ts, msg2.ts
+      return M._cmp_to_int(msg1.ts, msg2.ts)
     end
     return 1
   else
     if msg2.is_local_msg then
-      do return M._cmp_to_int, msg1.ts end
-      return M._cmp_to_int, msg1.ts, msg2.ts
+      return M._cmp_to_int(msg1.ts, msg2.ts)
     end
     return -1
   end

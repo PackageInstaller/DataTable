@@ -54,8 +54,7 @@ function RedDotBaseFlow:IsValidRedDot(result)
   if type(result) == "boolean" and result then
     return true
   end
-  do return table.contains, RedDotDefine.RedDotType end
-  return table.contains, RedDotDefine.RedDotType, result
+  return table.contains(RedDotDefine.RedDotType, result)
 end
 
 function RedDotBaseFlow:GetServerRedStatus(svrRedType, args)

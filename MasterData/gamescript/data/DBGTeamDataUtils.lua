@@ -142,6 +142,28 @@ function DBGTeamDataUtils._DoReqUnlockTeam(teamType, index, callback)
   end, nil, teamType, index)
 end
 
+function DBGTeamDataUtils._StripBoundTrinketsFromAwakers(awakers)
+  if not awakers then
+    return
+  end
+  for awakerTid, awakerData in pairs(awakers) do
+    local trinkets = awakerData.trinket and awakerData.trinket.trinkets
+    if trinkets then
+      local boundUidSet = {}
+      for _, boundUid in pairs(AwakerDataUtils.GetBoundTrinketsFormAware(awakerTid)) do
+        if boundUid and 0 ~= boundUid then
+          boundUidSet[boundUid] = true
+        end
+      end
+      for slot, uid in pairs(trinkets) do
+        if uid and boundUidSet[uid] then
+          trinkets[slot] = 0
+        end
+      end
+    end
+  end
+end
+
 function DBGTeamDataUtils.UpdateTeam(sendData)
   if sendData.teamMode == CommonDefine.TeamAssign.eStageTeamMode.Preview then
     return
@@ -162,6 +184,7 @@ function DBGTeamDataUtils.UpdateTeam(sendData)
     teamDt.name = sendData.name
     teamDt.keeperSkill = sendData.keeperSkill
     teamDt.schoolTid = data.schoolTid
+    DBGTeamDataUtils._StripBoundTrinketsFromAwakers(data.awakers)
     teamDt.awakers = data.awakers
     teamsData.lastSelectTeam = sendData.teamIdx
     if sendData.callback then
@@ -177,6 +200,14 @@ function DBGTeamDataUtils.UpdateTeam(sendData)
   local equipData = {}
   for tid, info in pairs(sendData.awakerEquipData) do
     if tid and tid > 0 then
+      if DBGTeamDataUtils.CheckEquipEmpty(info.trinkets) then
+        info.trinkets = info.trinkets or {}
+        for pos, boundUid in pairs(AwakerDataUtils.GetBoundTrinketsFormAware(tid)) do
+          if boundUid and 0 ~= boundUid then
+            info.trinkets[pos] = boundUid
+          end
+        end
+      end
       equipData[tid] = info
     end
   end
@@ -223,6 +254,9 @@ function DBGTeamDataUtils.ParseShowTeamData(teamType, data)
   local allTeams = DBGTeamDataUtils.GetAllTeamsData()
   allTeams[teamType] = allTeams[teamType] or {}
   local teamDataOfType = allTeams[teamType]
+  for _, teamData in pairs(data.teams or {}) do
+    DBGTeamDataUtils._StripBoundTrinketsFromAwakers(teamData.awakers)
+  end
   teamDataOfType.teams = data.teams
   teamDataOfType.lastSelectTeam = data.lastSelectTeam
   teamDataOfType.teamsUnlock = data.teamsUnlock
@@ -232,6 +266,7 @@ function DBGTeamDataUtils.ParseShowOneTeamData(teamType, idx, teamData)
   Logger.ReportApusInfo("DBGTeam ParseShowOneTeamData")
   local teamsData = DBGTeamDataUtils.GetTeamsDataByType(teamType)
   teamsData.teams = teamsData.teams or {}
+  DBGTeamDataUtils._StripBoundTrinketsFromAwakers(teamData and teamData.awakers)
   teamsData.teams[idx] = teamData
 end
 

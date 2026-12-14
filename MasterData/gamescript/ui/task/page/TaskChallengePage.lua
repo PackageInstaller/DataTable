@@ -15,12 +15,10 @@ function TaskChallengePage:OnBind(binder)
     return DataCenter.playerData.DRole.name
   end)
   binder:BindToText(self.ui.Text_Time, function()
-    do return TimeUtils.TimestampToString, DataCenter.playerData.DRole.createTime end
-    return TimeUtils.TimestampToString, DataCenter.playerData.DRole.createTime, TimeUtils.TimeExactType.Day
+    return TimeUtils.TimestampToString(DataCenter.playerData.DRole.createTime, TimeUtils.TimeExactType.Day)
   end)
   binder:BindToText(self.ui.Text_Challenge, function()
-    do return LT.Text, PlayerDataUtils.GetLevel() end
-    return LT.Text, PlayerDataUtils.GetLevel()
+    return LT.Text(PlayerDataUtils.GetLevel())
   end)
   binder:BindToImage(self.ui.Image_PLayer, function()
     local genderCfg = GenderDataUtils.GetGenderCfgByRoleData()

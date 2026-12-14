@@ -23,8 +23,7 @@ local function GetCostItemNumText(needNum, currNum, effectResultValue)
   if effectResultValue then
     needNum = LT.Textf("{s1} <color=#9A9A9A><Del:{s2}></color>", effectResultValue, needNum)
   end
-  do return LT.Textf, "{s1}/{s2}", currNumText end
-  return LT.Textf, "{s1}/{s2}", currNumText, needNum
+  return LT.Textf("{s1}/{s2}", currNumText, needNum)
 end
 
 function AwakerSkillLevelUpPanel:OnBind(binder)
@@ -92,8 +91,7 @@ function AwakerSkillLevelUpPanel:OnBind(binder)
     end
     local currLevel = self.model.selectSlotLevel
     if not AwakerDataUtils.CheckSkillLevelUpUnlockCondition(currLevel, false) then
-      do return AwakerDataUtils.GetSkillLevelUplockConditionTips end
-      return AwakerDataUtils.GetSkillLevelUplockConditionTips, currLevel, false
+      return AwakerDataUtils.GetSkillLevelUplockConditionTips(currLevel)
     end
     local warningText = LT.Textf("AwakerSkillUpgradeTips", self.model.needAwakerLevel)
     return warningText
@@ -107,13 +105,11 @@ function AwakerSkillLevelUpPanel:OnBind(binder)
     local funcModule = "AwakerSkillLvUp"
     local awakerModel = self.model.awakerModel
     local effectResultValue = awakerModel:GetResNeedReducePreviewResult(moneyNeed, effectType, funcModule)
-    do return GetCostItemNumText, moneyNeed, moneyOwned end
-    return GetCostItemNumText, moneyNeed, moneyOwned, effectResultValue
+    return GetCostItemNumText(moneyNeed, moneyOwned, effectResultValue)
   end)
   binder:BindToImage(self.ui.Image_Coin_Icon, function()
     local moneyTid = self.model.levelUpNeedMoneyData.tid
-    do return ItemDataUtils.GetSmallIcon end
-    return ItemDataUtils.GetSmallIcon, moneyTid
+    return ItemDataUtils.GetSmallIcon(moneyTid)
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Levelup_List, function()
     return self.model.skillChangeArgs

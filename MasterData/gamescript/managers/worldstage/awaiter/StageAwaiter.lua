@@ -17,8 +17,7 @@ function StageAwaiter.Get()
     awaiter.inPool = false
     return awaiter
   else
-    do return end
-    return StageAwaiter
+    return StageAwaiter()
   end
 end
 

@@ -5,8 +5,7 @@ function RedDotStageGroupsMorimenChapterEntryWork:ctor()
 end
 
 function RedDotStageGroupsMorimenChapterEntryWork:Execute()
-  do return Super.Execute end
-  return Super.Execute, self
+  return Super.Execute(self)
 end
 
 return RedDotStageGroupsMorimenChapterEntryWork

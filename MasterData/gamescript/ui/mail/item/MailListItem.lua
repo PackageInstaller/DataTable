@@ -24,8 +24,7 @@ function MailListItem:OnBind(binder)
     end
   end
   binder:BindToText(self.ui.Text_Introduce, function()
-    do return self.model.GetMailListTitle, self.model end
-    return self.model.GetMailListTitle, self.model, self.data.mailUid
+    return self.model:GetMailListTitle(self.data.mailUid)
   end)
   binder:BindToTextColor(self.ui.Text_Introduce, function()
     local hasRead = self.model:IsMailRead(self.data.mailUid)
@@ -35,8 +34,7 @@ function MailListItem:OnBind(binder)
     return CommonDefine.ColorType.Light
   end)
   binder:BindToText(self.ui.Text_Detail, function()
-    do return self.model.GetPublisher, self.model end
-    return self.model.GetPublisher, self.model, self.data.mailUid
+    return self.model:GetPublisher(self.data.mailUid)
   end)
   binder:BindToTextColor(self.ui.Text_Detail, function()
     local hasRead = self.model:IsMailRead(self.data.mailUid)
@@ -46,8 +44,7 @@ function MailListItem:OnBind(binder)
     return CommonDefine.ColorType.Light
   end)
   binder:BindToText(self.ui.Text_Date, function()
-    do return self.model.GetLeftTime, self.model end
-    return self.model.GetLeftTime, self.model, self.data.mailUid
+    return self.model:GetLeftTime(self.data.mailUid)
   end)
   binder:BindToTextColor(self.ui.Text_Date, function()
     local hasRead = self.model:IsMailRead(self.data.mailUid)
@@ -69,8 +66,7 @@ function MailListItem:OnBind(binder)
     return promptImg
   end)
   binder:BindToVisible(self.ui.Icon_Gift, function()
-    do return self.model.CanReceiveAttachment, self.model end
-    return self.model.CanReceiveAttachment, self.model, self.data.mailUid
+    return self.model:CanReceiveAttachment(self.data.mailUid)
   end)
   binder:BindToVisible(self.ui.Group_Mail_Bg_Nor, function()
     if self.data.collection then
@@ -82,8 +78,7 @@ function MailListItem:OnBind(binder)
     if self.data.collection then
       return false
     end
-    do return self.model.IsMailRead, self.model end
-    return self.model.IsMailRead, self.model, self.data.mailUid
+    return self.model:IsMailRead(self.data.mailUid)
   end)
   binder:BindToVisible(self.ui.Selected, self.isSelectFunc)
   binder:BindToVisible(self.ui.Image_Unchecked, function()

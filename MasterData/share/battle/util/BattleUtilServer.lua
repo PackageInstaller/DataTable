@@ -93,8 +93,7 @@ function BattleUtilServer.GetTQList(tqList, breakSkillLevel, potencyLevel)
   end
   local k, v = table.next(tqList)
   if not v or "table" ~= type(v) then
-    do return table.clone end
-    return table.clone, tqList, nil, nil
+    return table.clone(tqList)
   end
   local matchKey = BattleUtilServer.GetMatchTQ(tqList, breakSkillLevel, potencyLevel)
   return tqList[matchKey] and table.clone(tqList[matchKey])
@@ -135,40 +134,31 @@ BattleUtilServer.MonsterDataFormula = {
 
 function BattleUtilServer.__GetFormulaVariables(key)
   if "StandardHp" == key then
-    do return tonumber end
-    return tonumber, BattleUtilServer.stageConfig.StandardHp, nil, nil
+    return tonumber(BattleUtilServer.stageConfig.StandardHp)
   end
   if "StandardAtk" == key then
-    do return tonumber end
-    return tonumber, BattleUtilServer.stageConfig.StandardAtk, nil, nil
+    return tonumber(BattleUtilServer.stageConfig.StandardAtk)
   end
   if "StandardTurn" == key then
-    do return tonumber end
-    return tonumber, BattleUtilServer.stageConfig.StandardTurn, nil, nil
+    return tonumber(BattleUtilServer.stageConfig.StandardTurn)
   end
   if "StandardDef" == key then
-    do return tonumber end
-    return tonumber, BattleUtilServer.stageConfig.StandardDef, nil, nil
+    return tonumber(BattleUtilServer.stageConfig.StandardDef)
   end
   if "StandardLevel" == key then
-    do return tonumber end
-    return tonumber, BattleUtilServer.stageConfig.StandardLv, nil, nil
+    return tonumber(BattleUtilServer.stageConfig.StandardLv)
   end
   if "MonsterProportion" == key then
-    do return tonumber end
-    return tonumber, BattleUtilServer.monsterConfig.MonsterProportion, nil, nil
+    return tonumber(BattleUtilServer.monsterConfig.MonsterProportion)
   end
   if "MonsterHpPercent" == key then
-    do return tonumber end
-    return tonumber, BattleUtilServer.monsterConfig.MonsterHpPercent, nil, nil
+    return tonumber(BattleUtilServer.monsterConfig.MonsterHpPercent)
   end
   if "MonsterDefPercent" == key then
-    do return tonumber end
-    return tonumber, BattleUtilServer.monsterConfig.MonsterDefPercent, nil, nil
+    return tonumber(BattleUtilServer.monsterConfig.MonsterDefPercent)
   end
   if "MonsterAtkPercent" == key then
-    do return tonumber end
-    return tonumber, BattleUtilServer.monsterConfig.MonsterAtkPercent, nil, nil
+    return tonumber(BattleUtilServer.monsterConfig.MonsterAtkPercent)
   end
   assert(false, key .. "找不到")
 end
@@ -187,8 +177,7 @@ function BattleUtilServer.GetMonsterDataValue(battleEngine, dataName, monsterCon
       if _G[key] then
         return _G[key]
       end
-      do return BattleUtilServer.__GetFormulaVariables end
-      return BattleUtilServer.__GetFormulaVariables, key
+      return BattleUtilServer.__GetFormulaVariables(key)
     end
   }
   local env = {}
@@ -198,8 +187,7 @@ function BattleUtilServer.GetMonsterDataValue(battleEngine, dataName, monsterCon
   if not ret then
     return 0
   end
-  do return math.max, 1, math.ceil(v) end
-  return math.max, 1, math.ceil(v)
+  return math.max(1, math.ceil(v))
 end
 
 function BattleUtilServer.GetStageColByDifficulty(DT, stageId, difficultyId, colName)
@@ -441,7 +429,7 @@ function BattleUtilServer.CorrosionFormula(env)
   if env.skipNewChaosKeeperskill ~= true then
     newChaosAtkMultiplier = BattleUtilServer.GetNewChaosAtkMultiplier(env.keeperskill_atk_per, env.is_chaos_type2)
   end
-  local curValue = math.ceil(env.value * 10000 * (1 + (env.basic_state_layer_per_corrosion or 0) / HUNDRED) * newChaosAtkMultiplier / 10000 - BattleUtilServer.FLOAT_ERROR)
+  local curValue = math.ceil(env.value * 10000 * (1 + (env.basic_state_layer_per_corrosion or 0) / HUNDRED) * (1 + (env.fix_state_layer_per_corrosion or 0) / HUNDRED) * newChaosAtkMultiplier / 10000 - BattleUtilServer.FLOAT_ERROR)
   return curValue, env.value
 end
 
@@ -450,7 +438,7 @@ function BattleUtilServer.CounterattackFormula(env)
   if env.skipNewChaosKeeperskill ~= true then
     newChaosAtkMultiplier = BattleUtilServer.GetNewChaosAtkMultiplier(env.keeperskill_atk_per, env.is_chaos_type2)
   end
-  local curValue = math.ceil(env.value * 10000 * (1 + env.state_layer_per_counterattack / 100) * (1 + env.i_state_layer_per_counterattack / 100) * (1 + (env.card_fixed_state_layer_per_counterattack or 0) / 100 + (env.card_fixed_state_layer_per_counterattack_n2 or 0) / 100) * (1 + (env.awaker_CmdCard_fixed_state_layer_per_counterattack or 0) / 100) * (1 + (env.awaker_ulti_fixed_state_layer_per_counterattack or 0) / 100) * (1 + (env.card_state_layer_per_counterattack or 0) / 100) * (1 + (env.awaker_CmdCard_state_layer_per_counterattack or 0) / 100) * (1 + (env.awaker_ulti_state_layer_per_counterattack or 0) / 100) * newChaosAtkMultiplier / 10000 - BattleUtilServer.FLOAT_ERROR)
+  local curValue = math.ceil(env.value * 10000 * (1 + env.state_layer_per_counterattack / 100) * (1 + env.i_state_layer_per_counterattack / 100) * (1 + (env.fix_state_layer_per_counterattack or 0) / 100) * (1 + (env.card_fixed_state_layer_per_counterattack or 0) / 100 + (env.card_fixed_state_layer_per_counterattack_n2 or 0) / 100) * (1 + (env.awaker_CmdCard_fixed_state_layer_per_counterattack or 0) / 100) * (1 + (env.awaker_ulti_fixed_state_layer_per_counterattack or 0) / 100) * (1 + (env.card_state_layer_per_counterattack or 0) / 100) * (1 + (env.awaker_CmdCard_state_layer_per_counterattack or 0) / 100) * (1 + (env.awaker_ulti_state_layer_per_counterattack or 0) / 100) * newChaosAtkMultiplier / 10000 - BattleUtilServer.FLOAT_ERROR)
   return curValue, env.value
 end
 
@@ -537,15 +525,35 @@ function BattleUtilServer.IsPVPSkillOpen(battleEngine, skillId, now)
   return now >= cfg.DisplayDate
 end
 
-function BattleUtilServer.IsAwakerOpen(DT, awakerTid, now)
-  local awakerCfg = DT.AwakerConfig[awakerTid]
-  if not awakerCfg then
+function BattleUtilServer.GetCollectionIdByAwakerTid(awakerTid)
+  if not awakerTid then
+    return nil
+  end
+  local DT = require("System.DataTable")
+  for collectId, collectCfg in pairs(DT.PVPCollect) do
+    if collectCfg.Type == "CollectionTypeAwaker" then
+      local itemCfg = DT.Item[collectCfg.Item]
+      if itemCfg and itemCfg.SpParam and itemCfg.SpParam[1] == awakerTid then
+        return collectId
+      end
+    end
+  end
+  return nil
+end
+
+function BattleUtilServer.IsPVPAwakerOpen(DT, awakerTid, now)
+  local collectId = BattleUtilServer.GetCollectionIdByAwakerTid(awakerTid)
+  if not collectId then
     return false
   end
-  if not awakerCfg.OpenDate then
+  local collectCfg = DT.PVPCollect[collectId]
+  if not collectCfg then
+    return false
+  end
+  if not collectCfg.DisplayDate then
     return true
   end
-  return now >= awakerCfg.OpenDate
+  return now >= collectCfg.DisplayDate
 end
 
 function BattleUtilServer.Comparison(a, operator, b)

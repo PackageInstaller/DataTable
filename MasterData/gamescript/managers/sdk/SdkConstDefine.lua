@@ -6,5 +6,4 @@ M.SdkFuncListener = Readonly({
   GetServerList = "get_server_list_listener",
   Logout = "logout_listener"
 }, "SdkConstDefine.SdkFuncListener")
-do return Readonly, M end
-return Readonly, M, "SdkConstDefine"
+return Readonly(M, "SdkConstDefine")

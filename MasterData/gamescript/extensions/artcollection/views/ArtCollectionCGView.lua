@@ -121,8 +121,7 @@ end
 
 function ArtCollectionCGView:UpdateCollectRate()
   self:AddViewComponentOnce(self.ui.Image_Mail, CollectionRewardCom, self:_GetRewardType(), function()
-    do return ArtCollectionController.Instance.CollectCnt, ArtCollectionController.Instance, self.feature end
-    return ArtCollectionController.Instance.CollectCnt, ArtCollectionController.Instance, self.feature, self.targetPage
+    return ArtCollectionController.Instance:CollectCnt(self.feature, self.targetPage)
   end)
 end
 

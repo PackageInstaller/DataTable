@@ -5,8 +5,7 @@ local has_ejoy2dx_lib, os_utils = pcall(require, "ejoy2dx.os_utils")
 
 local function get_ejoy2d_app_mem()
   if has_ejoy2dx_lib and os_utils and os_utils.get_used_memory then
-    do return end
-    return os_utils.get_used_memory, nil
+    return os_utils.get_used_memory()
   end
   return nil
 end

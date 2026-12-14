@@ -77,8 +77,7 @@ function MailTreasurePanel:OnBind(binder)
       return ""
     end
     local timeText = self.mailModel:GetTimeInfoText(self.mailModel.selectTreasureMailUid)
-    do return LT.Textf, "Mail_SendTime" end
-    return LT.Textf, "Mail_SendTime", timeText
+    return LT.Textf("Mail_SendTime", timeText)
   end)
   binder:BindToRaw(function(cbinder, content)
     if not content then
@@ -142,8 +141,7 @@ function MailTreasurePanel:OnBind(binder)
     local viewSizeDelta = self.ui.Content.transform.sizeDelta
     self.ui.Content.transform.sizeDelta = CS.UnityEngine.Vector2(viewSizeDelta.x, contentHeight)
   end, function()
-    do return mailModel.ParseMailText, mailModel end
-    return mailModel.ParseMailText, mailModel, mailModel.selectTreasureMailUid
+    return mailModel:ParseMailText(mailModel.selectTreasureMailUid)
   end, true)
   binder:BindToCircularListView(self.ui.ScrollView_Mail, function()
     if not self.mailModel then

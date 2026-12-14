@@ -57,8 +57,7 @@ end
 function MapController:GetGearItem(uid)
   local gearMgr = self:GetComponent(MapGearManager)
   if gearMgr then
-    do return gearMgr.GetGearByUid, gearMgr end
-    return gearMgr.GetGearByUid, gearMgr, uid
+    return gearMgr:GetGearByUid(uid)
   end
 end
 
@@ -97,8 +96,7 @@ end
 
 function MapController:RunGearEndStory(uid)
   local gearItem = self:GetGearItem(uid)
-  local cfgData = self.model:GetGearConfigData(uid)
-  local endStoryList = cfgData and cfgData.AfterDialogueId
+  local endStoryList = self.model:GetGearNodeDialogueList(uid, "AfterDialogueId")
   if gearItem and gearItem:_IsStorygListValid(endStoryList) then
     gearItem:_PlayStoryList(endStoryList)
     return true
@@ -125,8 +123,7 @@ end
 function MapController:RunGearAfterChoose(uid, data)
   local gearItem = self:GetGearItem(uid)
   if gearItem then
-    do return gearItem.AfterChoose, gearItem end
-    return gearItem.AfterChoose, gearItem, data
+    return gearItem:AfterChoose(data)
   end
   return false
 end
@@ -302,6 +299,10 @@ function MapController:ReqTriggerByUid(uid, triggerMonitor)
   if not uid then
     return
   end
+  if self.model:IsGearAvgLinkNode(uid) then
+    self:TriggerAvgLinkNodeByUid(uid)
+    return
+  end
   WorldStageManager.Instance:SetCurTriggeredGearType(self.model:GetGearType(uid))
   EventMgr.Instance.OpenReqMask:Dispatch()
   self.model:SetGearWaitingForProto(uid, true)
@@ -319,13 +320,29 @@ function MapController:ReqTriggerByUid(uid, triggerMonitor)
   end, uid, {triggerMonitor = triggerMonitor})
 end
 
+function MapController:TriggerAvgLinkNodeByUid(uid)
+  local tid = self.model:GetGearTid(uid)
+  local nodeCfg = tid and DT.MapNode[tid]
+  local plot = nodeCfg and nodeCfg.Effect and nodeCfg.Effect[1]
+  if not plot then
+    Logger.Warn("[NewMap] TriggerAvgLinkNode missing plot", uid, tid)
+    self.model:EndGearTrigger(uid)
+    return
+  end
+  local svrData = {
+    uid = uid,
+    tid = tid,
+    data = {plot = plot}
+  }
+  self:OnGearTriggerDataInternalByUid(uid, svrData)
+end
+
 function MapController:OnGearTriggerData(gearItem, svrData)
   self:OnGearTriggerDataInternalByUid(gearItem and gearItem:GetUid(), svrData)
 end
 
 function MapController:EnterGearBattle(gearItem, battleData, options)
-  do return self.EnterGearBattleByUid, self, gearItem and gearItem:GetUid(), battleData end
-  return self.EnterGearBattleByUid, self, gearItem and gearItem:GetUid(), battleData, options
+  return self:EnterGearBattleByUid(gearItem and gearItem:GetUid(), battleData, options)
 end
 
 function MapController:EnterGearBattleByUid(uid, battleData, options)
@@ -337,10 +354,16 @@ function MapController:EnterGearBattleByUid(uid, battleData, options)
   end
   options = options or {}
   if options.closeEventPanel then
-    UIManager.Instance:CloseByUrl(Urls.WorldStageEventPanel)
+    UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
   end
   if options.clearWaiting and uid then
     self.model:SetGearWaitingForProto(uid, false)
+  end
+  if uid then
+    local avgDialogueIds = self.model:GetGearAvgDialogueIds(uid)
+    if avgDialogueIds then
+      battleData.avgDialogueIds = avgDialogueIds
+    end
   end
   BattleManager.Instance:EnterBattle(battleData, uid and self.model:IsGearRecovering(uid) or false)
   return true
@@ -435,8 +458,7 @@ function MapController:PreTriggerByUid(uid, svrData)
     self:OnTriggerByUid(uid, svrData)
     return
   end
-  local cfgData = self.model:GetGearConfigData(uid)
-  local beginStoryList = cfgData and cfgData.BeginDialogueId
+  local beginStoryList = self.model:GetGearNodeDialogueList(uid, "BeginDialogueId")
   if self:RunGearBeginStory(uid, beginStoryList, svrData) then
     return
   else
@@ -506,8 +528,7 @@ function MapController:OnGearMoveAndTrigger(gearItem)
 end
 
 function MapController:MoveAndDoTrigger(gearItem)
-  do return self.MoveAndDoTriggerByUid, self end
-  return self.MoveAndDoTriggerByUid, self, gearItem and gearItem:GetUid(), gearItem
+  return self:MoveAndDoTriggerByUid(gearItem and gearItem:GetUid())
 end
 
 function MapController:MoveAndDoTriggerByUid(uid)
@@ -527,8 +548,7 @@ function MapController:MoveAndDoTriggerByUid(uid)
   end
   local moveMgr = self:GetComponent(MapMoveManager)
   if moveMgr then
-    do return moveMgr.DirectMoveDuringGearTrigger, moveMgr, x, y, nil end
-    return moveMgr.DirectMoveDuringGearTrigger, moveMgr, x, y, nil, uid
+    return moveMgr:DirectMoveDuringGearTrigger(x, y, nil, uid)
   end
   return false
 end
@@ -586,12 +606,12 @@ function MapController:OpenEventPanelByUid(uid, userData, callBack)
     end
   end
   self.model:SetGearEventPanelOpen(uid, true)
-  local eventPanelComp = UIManager.Instance:GetWindow(Urls.WorldStageEventPanel)
+  local eventPanelComp = UIManager.Instance:GetWindow(Urls.WorldStageEventView)
   if eventPanelComp then
     eventPanelComp:SetCallFunc(callBack)
     eventPanelComp:RefreshDataByEventData(userData)
   else
-    UIManager.Instance:OpenCopySceneUI(Urls.WorldStageEventPanel, userData, nil, callBack)
+    UIManager.Instance:OpenCopySceneUI(Urls.WorldStageEventView, userData, nil, callBack)
     self:PlayGearAudio(uid)
   end
 end
@@ -626,7 +646,7 @@ function MapController:ReqChooseByUid(uid, index, eventId, callBack)
     Logger.Info("[NewMap] OnGearChooose Return", isClose, data.isCancel)
     local isAfterChooseHandled = self:RunGearAfterChoose(uid, data)
     if isClose then
-      UIManager.Instance:CloseByUrl(Urls.WorldStageEventPanel)
+      UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
       self.model:SetGearCancel(uid, data.isCancel)
       if not CommonDefine.GearBattleType[self.model:GetGearType(uid)] and not isAfterChooseHandled then
         self:AfterTriggerByUid(uid)
@@ -640,7 +660,7 @@ function MapController:ReqChooseByUid(uid, index, eventId, callBack)
       self:TriggerAfterMonitorChoiceByUid(uid)
     end
   end, function()
-    UIManager.Instance:CloseByUrl(Urls.WorldStageEventPanel)
+    UIManager.Instance:CloseByUrl(Urls.WorldStageEventView)
     self:AfterTriggerByUid(uid)
     if callBack then
       callBack(-1)
@@ -726,7 +746,7 @@ function MapController:OnGearEventPanelClosedInternalByUid(uid, url)
   if not self:IsReady() then
     return
   end
-  if url ~= Urls.WorldStageEventPanel then
+  if url ~= Urls.WorldStageEventView then
     return
   end
   self.model:SetGearEventPanelOpen(uid, nil)

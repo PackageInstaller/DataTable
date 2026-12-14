@@ -8,8 +8,7 @@ end
 
 function SettingTitleItem:OnBind(binder)
   binder:BindToText(self.ui.Text_Content_Title, function()
-    do return LT.Text end
-    return LT.Text, self.data.titleText or ""
+    return LT.Text(self.data.titleText or "")
   end)
 end
 

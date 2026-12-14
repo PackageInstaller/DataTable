@@ -25,8 +25,14 @@ function PvPRoleMgrClient:Dispose()
 end
 
 function PvPRoleMgrClient:InitAllRole(msgData)
-  self:InitRoleList(msgData.roleDataList, msgData.roleDataList[1].camp)
-  self:InitRoleList(msgData.monsterDataList, msgData.monsterDataList[1].camp)
+  local roleDataList = msgData.roleDataList or {}
+  local monsterDataList = msgData.monsterDataList or {}
+  if #roleDataList > 0 then
+    self:InitRoleList(roleDataList, roleDataList[1].camp)
+  end
+  if #monsterDataList > 0 then
+    self:InitRoleList(monsterDataList, monsterDataList[1].camp)
+  end
 end
 
 function PvPRoleMgrClient:InitRoleList(roleDataList, camp)

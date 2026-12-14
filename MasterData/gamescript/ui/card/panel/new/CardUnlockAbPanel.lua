@@ -34,7 +34,7 @@ function CardUnlockAbPanel:OnBind(binder)
   if MAX_RELIC_NUM < maxLit then
     self.uiAniController:PlayState("UI_Dbgcopy_Panel_Select_Arousal_Title")
   end
-  UICommonBtnVibes.BindCommonBtnVibes(binder, self.ui.UI_Common_Btn_Vibes)
+  WorldStageUtils.BindCommonBtnVibesMVVM(binder, self.ui.UI_Common_Btn_Vibes)
   FrameWaiter.OnNextFrame(function()
     if self.ui then
       local layoutGroup = self.ui.Group_Wake:GetComponent(typeof(CS.UnityEngine.UI.HorizontalLayoutGroup))
@@ -43,11 +43,9 @@ function CardUnlockAbPanel:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Not, function()
     if 1 == self.userData.cardType then
-      do return LT.Text end
-      return LT.Text, "AllAwakerAwaked"
+      return LT.Text("AllAwakerAwaked")
     else
-      do return LT.Text end
-      return LT.Text, "NoAwakerAwaked"
+      return LT.Text("NoAwakerAwaked")
     end
   end)
   binder:SetActive(self.ui.Text_Not, 0 == #self.cardInfo)
@@ -55,23 +53,20 @@ function CardUnlockAbPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.UI_Common_Item_Btn_1, System.fn(self, self.OnClickGain), function()
     return self.btn1State.value
   end, function()
-    do return LT.Text end
-    return LT.Text, "Choose"
+    return LT.Text("Choose")
   end, nil, nil, nil)
   binder:BindZ1Button(self.ui.UI_Common_Item_Btn_2, function()
     self:Close()
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalCancelButton"
+    return LT.Text("UniversalCancelButton")
   end, nil, nil, nil)
   self.btn3State = Vue.ref(CommonDefine.BtnType.Unclickable)
   binder:BindZ1Button(self.ui.UI_Common_Item_Btn_3, System.fn(self, self.OnClickGain), function()
     return self.btn3State.value
   end, function()
-    do return LT.Text end
-    return LT.Text, "Choose"
+    return LT.Text("Choose")
   end, nil, nil, nil)
   binder:BindToVisible(self.ui.UI_Common_Item_Btn_1, function()
     return not self.userData.price

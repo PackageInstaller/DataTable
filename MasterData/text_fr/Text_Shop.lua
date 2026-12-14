@@ -6,7 +6,7 @@ local Text_Shop = readonly({
     Text = "Débloqué après avoir terminé la Mission d'enquête Chapitre des Étoiles 4"
   },
   Shop_126405_UnlockText = {
-    Text = "Terminer le Chapitre 5 de la Domination Astrale pour débloquer"
+    Text = "Débloquer le Chapitre 5 de la Mission d'enquête des Étoiles"
   },
   Shop_146564_UnlockText = {
     Text = "Terminer le chapitre 6 du Chapitre des Étoiles de la Mission d'enquête pour déverrouiller"

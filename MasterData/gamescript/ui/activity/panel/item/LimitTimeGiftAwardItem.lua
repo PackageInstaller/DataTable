@@ -24,12 +24,10 @@ function LimitTimeGiftAwardItem:OnBind(binder)
       return not TaskDataUtils.IsTaskDoneByTaskId(self.taskId)
     end,
     isGotFunc = function()
-      do return TaskDataUtils.TaskFinshAndGetedAward end
-      return TaskDataUtils.TaskFinshAndGetedAward, self.taskId
+      return TaskDataUtils.TaskFinshAndGetedAward(self.taskId)
     end,
     redFunc = function()
-      do return self.IsCanGet end
-      return self.IsCanGet, self
+      return self:IsCanGet()
     end
   }
   self.binder:BindComponent(CommonIconItemType2(self.ui.UI_Common_Item_WuPin_Type2, itemData))
@@ -53,16 +51,14 @@ function LimitTimeGiftAwardItem:IsPreTaskRewardGot()
   if not self.preTaskId then
     return true
   end
-  do return TaskDataUtils.TaskFinshAndGetedAward end
-  return TaskDataUtils.TaskFinshAndGetedAward, self.preTaskId
+  return TaskDataUtils.TaskFinshAndGetedAward(self.preTaskId)
 end
 
 function LimitTimeGiftAwardItem:IsCanGet()
   if not self:IsPreTaskRewardGot() then
     return false
   end
-  do return TaskDataUtils.IsTaskCanReward end
-  return TaskDataUtils.IsTaskCanReward, self.taskId
+  return TaskDataUtils.IsTaskCanReward(self.taskId)
 end
 
 return LimitTimeGiftAwardItem

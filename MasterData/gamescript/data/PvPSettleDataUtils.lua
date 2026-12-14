@@ -199,8 +199,7 @@ function PvPSettleDataUtils.GetIsPasswordGame()
 end
 
 function PvPSettleDataUtils.GetStatsData()
-  do return table.deepclone end
-  return table.deepclone, PvPSettleData.statsData
+  return table.deepclone(PvPSettleData.statsData)
 end
 
 function PvPSettleDataUtils.GetSettleData()

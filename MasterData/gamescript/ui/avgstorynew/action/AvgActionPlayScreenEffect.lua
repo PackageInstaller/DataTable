@@ -3,6 +3,9 @@ local CanvasGroup = CS.UnityEngine.CanvasGroup
 local TimeUtil = CS.Framework.TimeUtil
 local Vector2 = CS.UnityEngine.Vector2
 local TypeUIAnimationController = typeof(CS.Z1Client.UIAnimationController)
+local TypeParticleSystem = typeof(CS.UnityEngine.ParticleSystem)
+local TypeAnimator = typeof(CS.UnityEngine.Animator)
+local WHITE_SMOKE_FALL_DURATION = 3
 local AvgActionPlayScreenEffect, Super = System.NewClass("AvgActionPlayScreenEffect", AvgActionBase)
 
 function AvgActionPlayScreenEffect:ctor(...)
@@ -32,7 +35,6 @@ function AvgActionPlayScreenEffect:DoAction(_, _, finishCb)
   }
   local TopEffectConfig = {
     [AvgScreenEffect.WhiteSmoke] = CommonRes.AVGScreenEffect.WhiteSmoke,
-    [AvgScreenEffect.WhiteSmokeFall] = CommonRes.AVGScreenEffect.WhiteSmokeFall,
     [AvgScreenEffect.WhiteSmokeFallLoop] = CommonRes.AVGScreenEffect.WhiteSmokeFallLoop,
     [AvgScreenEffect.LightRain] = CommonRes.AVGScreenEffect.LightRain,
     [AvgScreenEffect.OldFilm] = CommonRes.AVGScreenEffect.OldFilm,
@@ -66,6 +68,7 @@ function AvgActionPlayScreenEffect:DoAction(_, _, finishCb)
     local parentTf = self.ui.Group_UI_Vx_Top.transform
     self:TweenShowOrCloseByLoadPrefab(parentTf, effectPath, showState, self:GetIsPreShow(effectName))
   end
+  self:_HandleWhiteSmokeFall(screenEffectMap[AvgScreenEffect.WhiteSmokeFall], self:GetIsPreShow(AvgScreenEffect.WhiteSmokeFall))
   self:UniqDisturbEffect(screenEffectMap[AvgScreenEffect.Disturb], self:GetIsPreShow(AvgScreenEffect.Disturb))
   self:ContinueShakeEffect(screenEffectMap[AvgScreenEffect.ContinueShake], self:GetIsPreShow(AvgScreenEffect.ContinueShake))
   local screenEffectAni = {
@@ -184,8 +187,7 @@ function AvgActionPlayScreenEffect:TweenShowOrClose(gameObj, isCurShow, isPreSho
 end
 
 function AvgActionPlayScreenEffect:GetCanvasGroup(gameObj)
-  do return gameObj.GetComponent, gameObj, typeof(CanvasGroup) end
-  return gameObj.GetComponent, gameObj, typeof(CanvasGroup)
+  return gameObj:GetComponent(typeof(CanvasGroup))
 end
 
 function AvgActionPlayScreenEffect:UniqDisturbEffect(isCurShow, isPreShow)
@@ -243,6 +245,72 @@ function AvgActionPlayScreenEffect:ContinueShakeEffect(isCurShow, isPreShow)
       self.ui.Image_Bg_Show.transform.anchoredPosition = Vector2.zero
     end
   end
+end
+
+function AvgActionPlayScreenEffect:_HandleWhiteSmokeFall(isCurShow, isPreShow)
+  local parentTf = self.ui.Group_UI_Vx.transform
+  local effectPath = CommonRes.AVGScreenEffect.WhiteSmokeFall
+  local progress = self.avgModel:ConsumeWhiteSmokeFallProgress()
+  if progress then
+    self:_EnsureWhiteSmokeFallInstance(parentTf, effectPath)
+    self:_ApplyWhiteSmokeFallProgress(progress.step, progress.total)
+    return
+  end
+  self:TweenShowOrCloseByLoadPrefab(parentTf, effectPath, isCurShow, isPreShow)
+end
+
+function AvgActionPlayScreenEffect:_EnsureWhiteSmokeFallInstance(parentTf, effectPath)
+  local copy = self.copyMap[effectPath]
+  if copy and not IsNil(copy) then
+    return
+  end
+  local prefab = ResLoadMgr.LoadAsset(effectPath, self)
+  copy = GameObject.Instantiate(prefab, parentTf)
+  copy:SetActive(true)
+  self.copyMap[effectPath] = copy
+  local canvasGroup = self:GetCanvasGroup(copy)
+  if canvasGroup then
+    canvasGroup.alpha = 1
+  end
+end
+
+function AvgActionPlayScreenEffect:_ForEachWhiteSmokeFallParticle(callback)
+  local copy = self.copyMap[CommonRes.AVGScreenEffect.WhiteSmokeFall]
+  if IsNil(copy) then
+    return
+  end
+  local comps = copy:GetComponentsInChildren(TypeParticleSystem, true)
+  if not comps then
+    return
+  end
+  for i = 1, comps.Length do
+    local ps = comps:GetValue(i - 1)
+    if ps then
+      callback(ps)
+    end
+  end
+end
+
+function AvgActionPlayScreenEffect:_ApplyWhiteSmokeFallProgress(step, total)
+  step = tonumber(step) or 0
+  total = tonumber(total) or 1
+  if total <= 0 then
+    total = 1
+  end
+  step = math.max(0, math.min(step, total))
+  local t = WHITE_SMOKE_FALL_DURATION * (step / total)
+  local copy = self.copyMap[CommonRes.AVGScreenEffect.WhiteSmokeFall]
+  if IsNil(copy) then
+    return
+  end
+  local animator = copy:GetComponent(TypeAnimator)
+  if animator then
+    animator.enabled = false
+  end
+  self:_ForEachWhiteSmokeFallParticle(function(ps)
+    ps:Simulate(t, false, true)
+    ps:Pause(false)
+  end)
 end
 
 return AvgActionPlayScreenEffect

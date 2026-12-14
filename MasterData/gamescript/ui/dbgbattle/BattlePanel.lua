@@ -68,8 +68,7 @@ function BattlePanel:OnBind(binder)
     self:OnBoutDamageChange(self.curDamage, oldDisplay)
     self._lastCurDamage = self.curDamage
   end, function()
-    do return boutMgr.GetBoutDamage end
-    return boutMgr.GetBoutDamage, boutMgr
+    return boutMgr:GetBoutDamage()
   end)
   local ultiSkillList = bg.battleRender.ultiSkillMgr:GetAllUltiSkillDatas()
   self.ultiSkillPanel = self.binder:BindComponent(BattleAwakerHeadPanel(self.ui.uiNode, ultiSkillList))
@@ -230,20 +229,17 @@ function BattlePanel:BindKeeperSkill()
   roleInfo.name = bg.battleDataCenter:GetPlayerName()
   
   function roleInfo.GetKeeperSkillId()
-    do return bg.battleDataCenter.GetPlayerKeeperSkill end
-    return bg.battleDataCenter.GetPlayerKeeperSkill, bg.battleDataCenter
+    return bg.battleDataCenter:GetPlayerKeeperSkill()
   end
   
   roleInfo.keeper_energy = bg.battleDataCenter:GetPlayerRoleProperty(bc.RoleProperty.keeper_energy)
   
   function roleInfo.GetLivesFunc()
-    do return math.max, bg.battleRender and (bg.battleRender.lives or 1) - 1 or 0 end
-    return math.max, bg.battleRender and (bg.battleRender.lives or 1) - 1 or 0, 0
+    return math.max(bg.battleRender and (bg.battleRender.lives or 1) - 1 or 0, 0)
   end
   
   function roleInfo.GetKeeperSkillArgs()
-    do return bg.battleDataCenter.GetPlayerKeeperSkillArgs end
-    return bg.battleDataCenter.GetPlayerKeeperSkillArgs, bg.battleDataCenter
+    return bg.battleDataCenter:GetPlayerKeeperSkillArgs()
   end
   
   roleInfo.keeperSkillArgs = nil
@@ -499,8 +495,7 @@ function BattlePanel:GetCardUI(_)
 end
 
 function BattlePanel:GetCardItemByUid(cardUid, createIfNone)
-  do return self.cardUI.GetCardItemByUid, self.cardUI, cardUid end
-  return self.cardUI.GetCardItemByUid, self.cardUI, cardUid, createIfNone
+  return self.cardUI:GetCardItemByUid(cardUid, createIfNone)
 end
 
 function BattlePanel:SetPanelAniHash(hash)
@@ -576,7 +571,7 @@ end
 function BattlePanel:OnAddNewRelic(data)
   if data and data.relic and data.relic.tid then
     print("[RelicGlow] BattlePanel:OnAddNewRelic recv tid=", data.relic.tid, "data=", table.tostring(data))
-    bg.battleRender.relicMgr:OnAddNewRelic(data.relic.tid)
+    bg.battleRender.relicMgr:OnAddNewRelic(data.relic)
   end
 end
 
@@ -588,9 +583,7 @@ end
 
 function BattlePanel:OnBattleFinish(winCamp)
   self.winCamp.value = winCamp
-  UIManager.Instance:CloseByUrl(Urls.BuffListPanelNew)
-  UIManager.Instance:CloseByUrl(Urls.CardFeatureInfoPanel)
-  UIManager.Instance:CloseByUrl(Urls.CardPanel)
+  UIManager.Instance:CloseForwardPanels(self)
 end
 
 function BattlePanel:OpenRelicPanel()
@@ -799,8 +792,7 @@ function BattlePanel:BindAutoBattle(binder)
     self.binder:SetActive(self.ui.Image_AutoFight_Nor, not isAuto)
     bg.battleRender.robotMgr:SetAuto(isAuto)
   end, function()
-    do return self.IsAutoFight end
-    return self.IsAutoFight, self
+    return self:IsAutoFight()
   end)
   CS.Framework.TransformUtil.SetLocalPos(self.ui.Group_AutoFight_Adaptive.transform, 0, 0, 0)
   local ratio = AdaptiveManager.Instance:GetHeightRatio()

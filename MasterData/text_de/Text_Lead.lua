@@ -17,7 +17,7 @@ local Text_Lead = readonly({
   Lead_2_brotherorsister2 = {Text = "Schwester"},
   Lead_2_heorshe = {Text = "Sie"},
   Lead_2_himorher = {Text = "Sie"},
-  Lead_2_hisorher = {Text = "Ihre"},
+  Lead_2_hisorher = {Text = "Ihr"},
   Lead_2_lordorlady = {Text = "Fräulein"},
   Lead_2_sirormadam = {Text = "Fräulein"}
 })

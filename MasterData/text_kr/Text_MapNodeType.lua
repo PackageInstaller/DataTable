@@ -41,12 +41,18 @@ local Text_MapNodeType = readonly({
   MapNodeType_149067_Name = {
     Text = "하늘 위 신기루"
   },
+  MapNodeType_151501_Desc = {
+    Text = "은열쇠가 당신을 이곳으로 인도했습니다. 이곳에 존재하는 것과 공명하세요."
+  },
+  MapNodeType_151501_Name = {
+    Text = "하늘 위 신기루"
+  },
   MapNodeType_18391_Desc = {
     Text = "위험인지 기회인지는, 당신의 결정에 달려 있습니다."
   },
   MapNodeType_18391_Name = {Text = "이벤트"},
   MapNodeType_18392_Desc = {
-    Text = "은열쇠가 당신을 이곳으로 이끌었습니다. 이곳에 있는 것과 공명하세요."
+    Text = "은열쇠가 당신을 이곳으로 이끌었다. 이곳에 있는 것과 공명해보자."
   },
   MapNodeType_18392_Name = {
     Text = "기괴한 농포"
@@ -80,9 +86,9 @@ local Text_MapNodeType = readonly({
     Text = "연락 지점"
   },
   MapNodeType_18399_Desc = {
-    Text = "은열쇠가 당신을 이곳으로 이끌었습니다. 이곳에 있는 것과 공명하세요."
+    Text = "은열쇠가 당신을 이곳으로 이끌었다. 이곳에 있는 것과 공명해보자."
   },
-  MapNodeType_18399_Name = {Text = "꿀 와인"},
+  MapNodeType_18399_Name = {Text = "벌꿀주"},
   MapNodeType_18400_Desc = {
     Text = "어두운 웅덩이는 그 깊이를 헤아릴 수 없으며, 알 수 없는 것들로 가득 차 있습니다. 발동 후 랜덤 보상을 획득할 수 있습니다."
   },
@@ -110,10 +116,10 @@ local Text_MapNodeType = readonly({
     Text = "검은 인장"
   },
   MapNodeType_18405_Desc = {
-    Text = "은열쇠가 당신을 이곳으로 이끌었습니다. 이곳에 있는 것과 공명하세요."
+    Text = "은열쇠가 당신을 이곳으로 이끌었다. 이곳에 있는 것과 공명해보자."
   },
   MapNodeType_18405_Name = {
-    Text = "미완성 조각상"
+    Text = "미완성된 조각상"
   },
   MapNodeType_18406_Desc = {
     Text = "비밀 통로의 출구는 이미 무너져 있어, 다시 입구로 돌아갈 수 없습니다."
@@ -138,10 +144,10 @@ local Text_MapNodeType = readonly({
     Text = "테스트 수정구슬"
   },
   MapNodeType_18410_Desc = {
-    Text = "은열쇠가 당신을 이곳으로 이끌었습니다. 이곳에 있는 것과 공명하세요."
+    Text = "은열쇠가 당신을 이곳으로 이끌었다. 이곳에 있는 것과 공명해보자."
   },
   MapNodeType_18410_Name = {
-    Text = "대행의 의식"
+    Text = "대행 의식"
   },
   MapNodeType_18411_Desc = {
     Text = "일부 강한 적들과의 전투는 더 어렵습니다."
@@ -154,7 +160,7 @@ local Text_MapNodeType = readonly({
     Text = "정제 융식 흔적"
   },
   MapNodeType_18413_Desc = {
-    Text = "미사그 대학의 지원을 받아 HP를 회복하거나, 깨어남체 한 명을 깨어남시킬 수 있습니다."
+    Text = "미사그 대학의 지원을 받아 HP를 회복하거나, 각성체 한 명을 각성시킬 수 있습니다."
   },
   MapNodeType_18413_Name = {
     Text = "연락 지점"
@@ -234,7 +240,7 @@ local Text_MapNodeType = readonly({
   },
   MapNodeType_18428_Name = {Text = "은심"},
   MapNodeType_18429_Desc = {
-    Text = "은열쇠가 당신을 이곳으로 이끌었습니다. 이곳에 있는 것과 공명하세요."
+    Text = "은열쇠가 당신을 이곳으로 이끌었다. 이곳에 있는 것과 공명해보자."
   },
   MapNodeType_18429_Name = {
     Text = "선의의 선물"
@@ -260,13 +266,13 @@ local Text_MapNodeType = readonly({
   },
   MapNodeType_24876_Name = {Text = "엘리트"},
   MapNodeType_35056_Desc = {
-    Text = "은열쇠가 당신을 이곳으로 이끌었습니다. 이곳에 있는 것과 공명하세요."
+    Text = "은열쇠가 당신을 이곳으로 이끌었다. 이곳에 있는 것과 공명해보자."
   },
   MapNodeType_35056_Name = {
     Text = "프로듀서의 딜레마"
   },
   MapNodeType_35889_Desc = {
-    Text = "은열쇠가 당신을 이곳으로 이끌었습니다. 이곳에 있는 것과 공명하세요."
+    Text = "은열쇠가 당신을 이곳으로 이끌었다. 이곳에 있는 것과 공명해보자."
   },
   MapNodeType_35889_Name = {
     Text = "순백의 돛"
@@ -330,7 +336,7 @@ local Text_MapNodeType = readonly({
     Text = "피의 웅덩이"
   },
   MapNodeType_49100_Desc = {
-    Text = "은열쇠가 당신을 이곳으로 이끌었습니다. 이곳에 있는 것과 공명하세요."
+    Text = "은열쇠가 당신을 이곳으로 이끌었다. 이곳에 있는 것과 공명해보자."
   },
   MapNodeType_49100_Name = {
     Text = "잉태의 어머니"
@@ -382,7 +388,7 @@ local Text_MapNodeType = readonly({
     Text = "심사회 요원"
   },
   MapNodeType_59662_Desc = {
-    Text = "은열쇠가 당신을 이곳으로 이끌었습니다. 이곳에 있는 것과 공명하세요."
+    Text = "은열쇠가 당신을 이곳으로 이끌었다. 이곳에 있는 것과 공명해보자."
   },
   MapNodeType_59662_Name = {Text = "입학식"},
   MapNodeType_65469_Desc = {

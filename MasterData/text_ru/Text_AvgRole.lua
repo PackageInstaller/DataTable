@@ -822,13 +822,13 @@ local Text_AvgRole = readonly({
     Text = "Солдаты"
   },
   AvgRole_1244_RoleName = {
-    Text = "Илот: Верига"
+    Text = "«Шило»"
   },
   AvgRole_1244_Sign = {
     Text = "Не тревожь меня"
   },
   AvgRole_1245_RoleName = {
-    Text = "Рамона"
+    Text = "«Рамона»"
   },
   AvgRole_1245_Sign = {
     Text = "Жду встречи с тобой."
@@ -2755,7 +2755,7 @@ local Text_AvgRole = readonly({
     Text = "Катхигу-Ра"
   },
   AvgRole_1992_Sign = {
-    Text = "「Верующие \"N\" могут получить бесплатное питание по своему адресу.」"
+    Text = "«Верующие \"N\" могут получить бесплатное питание по своему адресу.»"
   },
   AvgRole_1993_RoleName = {Text = "Увхаш"},
   AvgRole_1994_RoleName = {Text = "???"},
@@ -2936,7 +2936,9 @@ local Text_AvgRole = readonly({
   AvgRole_2069_RoleName = {
     Text = "Поллукс"
   },
-  AvgRole_2100_RoleName = {Text = "Мёрфи"},
+  AvgRole_2100_RoleName = {
+    Text = "«Мерфи»"
+  },
   AvgRole_2100_Sign = {
     Text = "Как купить все лимитированные версии?"
   },
@@ -3546,52 +3548,63 @@ local Text_AvgRole = readonly({
   AvgRole_2419_RoleName = {
     Text = "Кастор"
   },
-  AvgRole_2420_RoleName = {Text = "Ожье"},
-  AvgRole_2421_RoleName = {Text = "???"},
-  AvgRole_2422_RoleName = {
-    Text = "Лицемерный священник"
+  AvgRole_2420_RoleName = {
+    Text = "«Ожье»"
+  },
+  AvgRole_2420_Sign = {
+    Text = "Если появятся задания, свяжитесь со мной напрямую."
+  },
+  AvgRole_2421_RoleName = {
+    Text = "«Ожье»"
+  },
+  AvgRole_2421_Tittle = {
+    Text = "Твой рыцарь"
+  },
+  AvgRole_2422_RoleName = {Text = "???"},
+  AvgRole_2422_Tittle = {
+    Text = "Твой рыцарь"
   },
   AvgRole_2423_RoleName = {
-    Text = "Невежественный крестьянин"
+    Text = "Лицемерный священник"
   },
   AvgRole_2424_RoleName = {
     Text = "Невежественный крестьянин"
   },
   AvgRole_2425_RoleName = {
-    Text = "Добросердечная монахиня"
+    Text = "Невежественный крестьянин"
   },
   AvgRole_2426_RoleName = {
-    Text = "Безумный помещик"
+    Text = "Невежественный крестьянин"
   },
   AvgRole_2427_RoleName = {
-    Text = "Патрульный стражник"
+    Text = "Добросердечная монахиня"
   },
   AvgRole_2428_RoleName = {
-    Text = "Кладбищенский причётник"
+    Text = "Безумный помещик"
   },
   AvgRole_2429_RoleName = {
-    Text = "Умирающий стражник"
+    Text = "Патрульный стражник"
   },
   AvgRole_2430_RoleName = {
-    Text = "Тяжелобольной лорд"
+    Text = "Кладбищенский причётник"
   },
   AvgRole_2431_RoleName = {
-    Text = "Простодушная девушка"
+    Text = "Умирающий стражник"
   },
   AvgRole_2432_RoleName = {
-    Text = "Молчаливый цирюльник-хирург"
+    Text = "Тяжелобольной лорд"
   },
   AvgRole_2433_RoleName = {
-    Text = "Растерянный крестьянин"
+    Text = "Простодушная девушка"
   },
   AvgRole_2434_RoleName = {
-    Text = "Испуганный крестьянин"
+    Text = "Молчаливый цирюльник-хирург"
   },
   AvgRole_2435_RoleName = {
-    Text = "Клятвопреступник·Ожье"
+    Text = "Растерянный крестьянин"
   },
   AvgRole_2436_RoleName = {
-    Text = "Невежественный крестьянин"
+    Text = "Испуганный крестьянин"
   },
   AvgRole_2437_RoleName = {
     Text = "Испуганный кузнец"
@@ -3604,6 +3617,86 @@ local Text_AvgRole = readonly({
   },
   AvgRole_2440_RoleName = {
     Text = "монстр"
+  },
+  AvgRole_2441_RoleName = {
+    Text = "Ленивый голос"
+  },
+  AvgRole_2442_RoleName = {
+    Text = "Язвительный голос"
+  },
+  AvgRole_2442_Tittle = {
+    Text = "Пророк"
+  },
+  AvgRole_2443_RoleName = {
+    Text = "Члены комиссии по рассмотрению"
+  },
+  AvgRole_2444_RoleName = {
+    Text = "Великий герцог @1"
+  },
+  AvgRole_2445_RoleName = {
+    Text = "Робкий ребёнок"
+  },
+  AvgRole_2446_RoleName = {
+    Text = "Печальный мужчина"
+  },
+  AvgRole_2447_RoleName = {
+    Text = "Разгневанная женщина"
+  },
+  AvgRole_2448_RoleName = {
+    Text = "Шепчущиеся люди"
+  },
+  AvgRole_2449_RoleName = {Text = "Звиер"},
+  AvgRole_2450_RoleName = {Text = "Сэмю"},
+  AvgRole_2451_RoleName = {
+    Text = "Звиер и Сэмю"
+  },
+  AvgRole_2452_RoleName = {
+    Text = "Служанки"
+  },
+  AvgRole_2453_RoleName = {Text = "???"},
+  AvgRole_2454_RoleName = {Text = "???"},
+  AvgRole_2455_RoleName = {Text = "???"},
+  AvgRole_2456_RoleName = {Text = "???"},
+  AvgRole_2457_RoleName = {
+    Text = "Нежный женский голос"
+  },
+  AvgRole_2458_RoleName = {
+    Text = "Герцогиня @2"
+  },
+  AvgRole_2459_RoleName = {Text = "???"},
+  AvgRole_2460_RoleName = {
+    Text = "Разведчик"
+  },
+  AvgRole_2461_RoleName = {
+    Text = "Сержант"
+  },
+  AvgRole_2462_RoleName = {
+    Text = "Буль-буль"
+  },
+  AvgRole_2462_Tittle = {
+    Text = "Обычная живая шляпа"
+  },
+  AvgRole_2463_Tittle = {
+    Text = "Пророк"
+  },
+  AvgRole_2464_RoleName = {
+    Text = "Вивиан"
+  },
+  AvgRole_2465_RoleName = {
+    Text = "Вивиан"
+  },
+  AvgRole_2466_RoleName = {Text = "???"},
+  AvgRole_2466_Sign = {
+    Text = "Твой рыцарь"
+  },
+  AvgRole_2467_RoleName = {
+    Text = "Тревожная бабушка"
+  },
+  AvgRole_2468_RoleName = {
+    Text = "Вивиан"
+  },
+  AvgRole_2468_Sign = {
+    Text = "Сплю, не беспокоить."
   },
   AvgRole_7777001_RoleName = {Text = "Мёрфи"},
   AvgRole_8001_RoleName = {Text = "???"},

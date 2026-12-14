@@ -15,7 +15,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:계산>"
   },
   EnchantConfig_18170_Desc = {
-    Text = "사용 후 [Arg1] 층 <RetaliateIconKeywords:반격>을 획득하고, 모든 적에게 [Arg2]% <RetaliateIconKeywords:반격>을 발동합니다."
+    Text = "사용 후 <RetaliateIconKeywords:반격> [Arg1]스택을 획득하고, 전체 적에게 고정 피해를 <RetaliateIconKeywords:반격> 스택의 [Arg2]%만큼 입힌다."
   },
   EnchantConfig_18170_Name = {
     Text = "<OrangeQuality:고급 가시>"
@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:고급 반향>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "모든 적의 임시 <PowerIconKeywords:힘>이 [Arg1] 감소합니다."
+    Text = "사용 후 모든 적이 임시 <ExhaustionIconKeywords:힘>을 [Arg1]점 잃습니다."
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:쇠약>"
@@ -153,16 +153,16 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:허약>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "모든 적의 임시 <PowerIconKeywords:힘>이 [Arg1] 감소합니다."
+    Text = "사용 후 모든 적이 임시 <ExhaustionIconKeywords:힘>을 [Arg1]점 잃습니다."
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:고급 쇠약>"
   },
   EnchantConfig_18194_Desc = {
-    Text = "사용 후 해당 카드의 복사본 [Arg1]장을 임시 <DimensionalSpaceIconKeywords:초차원 공간>에 추가합니다."
+    Text = "사용 후 해당 카드의 복사본 [Arg1]장을 임시 <DimensionalSpaceIconKeywords:초차원 공간>에 추가한다."
   },
   EnchantConfig_18194_Name = {
-    Text = "<OrangeQuality:고급 도약>"
+    Text = "<OrangeQuality:상급 워프>"
   },
   EnchantConfig_18195_Desc = {
     Text = "[Arg1]의 <PowerIconKeywords:힘>을 획득합니다."
@@ -183,13 +183,13 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:고급 계산>"
   },
   EnchantConfig_18198_Desc = {
-    Text = "자신을 제외한 모든 깨어남체가 [Arg1] 광기를 획득합니다."
+    Text = "자신을 제외한 모든 각성체가 [Arg1] 광기를 획득합니다."
   },
   EnchantConfig_18198_Name = {
     Text = "<OrangeQuality:고급 촉매>"
   },
   EnchantConfig_18199_Desc = {
-    Text = "사용 후 [Arg1] 층 <RetaliateIconKeywords:반격>을 획득하고, 모든 적에게 [Arg2]% <RetaliateIconKeywords:반격>을 발동합니다."
+    Text = "사용 후 <RetaliateIconKeywords:반격> [Arg1]스택을 획득하고, 전체 적에게 고정 피해를 <RetaliateIconKeywords:반격> 스택의 [Arg2]%만큼 입힌다."
   },
   EnchantConfig_18199_Name = {
     Text = "<WhiteQuality:가시>"
@@ -213,16 +213,16 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:폭발>"
   },
   EnchantConfig_18203_Desc = {
-    Text = "자신을 제외한 모든 깨어남체가 [Arg1] 광기를 획득합니다."
+    Text = "자신을 제외한 모든 각성체가 [Arg1] 광기를 획득합니다."
   },
   EnchantConfig_18203_Name = {
     Text = "<WhiteQuality:촉매>"
   },
   EnchantConfig_18204_Desc = {
-    Text = "사용 후 해당 카드의 복사본 [Arg1]장을 임시 <DimensionalSpaceIconKeywords:초차원 공간>에 추가합니다."
+    Text = "사용 후 해당 카드의 복사본 [Arg1]장을 임시 <DimensionalSpaceIconKeywords:초차원 공간>에 추가한다."
   },
   EnchantConfig_18204_Name = {
-    Text = "<WhiteQuality:도약>"
+    Text = "<WhiteQuality:워프>"
   },
   EnchantConfig_48006_Desc = {
     Text = "턴마다 한 번, 사용 시 2회 발동합니다."
@@ -243,13 +243,13 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:잉태>"
   },
   EnchantConfig_59530_Desc = {
-    Text = "사용 후 해당 깨어남체 이외의 모든 카드를 버리고, 무작위 비깨어남체 카드 5장을 획득한다. 매 전투 1회만 발동한다."
+    Text = "사용 후 해당 각성체 이외의 모든 카드를 버리고, 무작위 비각성체 카드 5장을 획득한다. 매 전투 1회만 발동한다."
   },
   EnchantConfig_59530_Name = {
     Text = "<OrangeQuality:환희의 이치>"
   },
   EnchantConfig_59531_Desc = {
-    Text = "사용 후 카드를 2장 뽑고, 각인된 카드의 실타래제 산출력 소비량만큼 뽑은 카드의 산출력 소비를 감소시킵니다. 전투당 1회만 발동합니다."
+    Text = "해당 카드의 산출력 소비가 1 증가합니다. 사용 시 카드를 3장 뽑고, 각인된 카드의 산출력 소비량만큼 뽑은 카드의 산출력 소비를 감소시킵니다. 사용 후 해당 전투에서 이 각인의 효과가 무효화됩니다."
   },
   EnchantConfig_59531_Name = {
     Text = "<OrangeQuality:지혜의 이치>"
@@ -261,13 +261,13 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:번식의 이치>"
   },
   EnchantConfig_67415_Desc = {
-    Text = "사용 후 해당 깨어남체 이외의 모든 카드를 버리고, 무작위 비깨어남체 카드 5장을 획득한다. 매 전투 1회만 발동한다."
+    Text = "사용 후 해당 각성체 이외의 모든 카드를 버리고, 무작위 비각성체 카드 5장을 획득한다. 매 전투 1회만 발동한다."
   },
   EnchantConfig_67415_Name = {
     Text = "<RedQuality:고급 환희의 이치>"
   },
   EnchantConfig_67416_Desc = {
-    Text = "사용 후 카드를 4장 뽑고, 각인된 카드의 실타래제 산출력 소비량만큼 뽑은 카드의 산출력 소비를 감소시킵니다. 전투당 1회만 발동합니다."
+    Text = "해당 카드의 산출력 소비가 1 증가합니다. 사용 시 카드를 5장 뽑고, 각인된 카드의 산출력 소비량만큼 뽑은 카드의 산출력 소비를 감소시킵니다. 사용 후 해당 전투에서 이 각인의 효과가 무효화됩니다."
   },
   EnchantConfig_67416_Name = {
     Text = "<RedQuality:고급 지혜의 이치>"

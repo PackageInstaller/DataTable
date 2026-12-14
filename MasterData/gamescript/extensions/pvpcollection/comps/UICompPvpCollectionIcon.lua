@@ -28,23 +28,19 @@ function UICompPvpCollectionIcon:_InitViewData(viewData)
 end
 
 function UICompPvpCollectionIcon:_GetKeeperSkillCollectionIcon()
-  do return PVPCollectionDataUtils.GetKeeperSkillCollectionPortrait end
-  return PVPCollectionDataUtils.GetKeeperSkillCollectionPortrait, self._collectTid
+  return PVPCollectionDataUtils.GetKeeperSkillCollectionPortrait(self._collectTid)
 end
 
 function UICompPvpCollectionIcon:_GetAwakerCollectionIcon()
   local awakerTid = PvpCollectCfgUtils.GetAwakerTidByCollectTid(self._collectTid)
   if awakerTid then
-    do return AwakerDataUtils.GetLittleIcon, awakerTid end
-    return AwakerDataUtils.GetLittleIcon, awakerTid, false
+    return AwakerDataUtils.GetLittleIcon(awakerTid, false)
   end
-  do return PvpCollectCfgUtils.GetCollectionFormationImage end
-  return PvpCollectCfgUtils.GetCollectionFormationImage, self._collectTid, false
+  return PvpCollectCfgUtils.GetCollectionFormationImage(self._collectTid)
 end
 
 function UICompPvpCollectionIcon:_GetWeaponCollectionIcon()
-  do return PvpCollectCfgUtils.GetCollectionFormationImage end
-  return PvpCollectCfgUtils.GetCollectionFormationImage, self._collectTid
+  return PvpCollectCfgUtils.GetCollectionFormationImage(self._collectTid)
 end
 
 function UICompPvpCollectionIcon:_IsSelected()

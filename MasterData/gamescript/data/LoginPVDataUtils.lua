@@ -17,8 +17,7 @@ function LoginPVDataUtils.GetBeforeLoginAvgId()
 end
 
 function LoginPVDataUtils.GetDefaultLoginPVInfo()
-  do return DT.GetOriginalConstant end
-  return DT.GetOriginalConstant, "LoginPV1"
+  return DT.GetOriginalConstant("LoginPV1")
 end
 
 function LoginPVDataUtils.GetManualLoginPVInfo()

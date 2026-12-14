@@ -3,211 +3,211 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_LoadingTips = readonly({
   LoadingTips_17465_LoadingTips = {
-    Text = "\nTaxa de Afinidade: O grau de sincronização mental entre o Investigador, o Guardião e seu Despertar parceiro.\nQuanto maior a Taxa de Afinidade, mais profunda a compreensão, mais próximo o relacionamento e mais forte a confiança entre eles."
+    Text = "A taxa de afinidade indica o grau de sintonia espiritual entre o investigador, o guardião e o despertador que é seu parceiro.\nQuanto maior a taxa de afinidade, mais profundo é o entendimento entre o investigador, o guardião e o despertador, e mais próxima e forte é a relação de confiança"
   },
   LoadingTips_17466_LoadingTips = {
-    Text = "No Domínio, emoções, pensamentos, ideias e obsessões podem se manifestar como projeções observáveis. Essas projeções são geralmente itens intangíveis, ilusões enganosas criadas pela dimensão espiritual para enganar os sentidos dos indivíduos na dimensão real."
+    Text = "No domínio, emoções, pensamentos, raciocínios e obsessões podem ter projeções observáveis. Essas projeções geralmente são objetos ilusórios, uma ilusão sensorial da dimensão espiritual sobre a dimensão real"
   },
   LoadingTips_17467_LoadingTips = {
-    Text = "A transferência de gnose é um dispositivo especial instalado nas pastas dos Investigadores e Guardiões, possibilitando a transferência de consciência para Cartões de alta dimensão: Cartões de Comando, visíveis apenas através de equipamentos de observação de Dissolução."
+    Text = "O transferidor de gnose é um dispositivo especial embutido nas maletas de pesquisadores e guardiões, que pode transferir a consciência em espírito para cartas de alta dimensão visualizadas apenas através de dispositivos de dissolução: cartas de comando"
   },
   LoadingTips_17468_LoadingTips = {
-    Text = "Uma vez que uma D-Rift se forma, não pode encolher ou ser encerrada.\nMeios ordinários não podem afetar uma D-Rift, mas uma Chave Prata pode suprimir ou até mesmo \"fechar\" para algum grau."
+    Text = "Uma vez gerada, a fenda de corrosão não pode ser reduzida ou interrompida.\nMétodos comuns não afetam a fenda, mas a chave de prata pode suprimir ou até \"fechar\" a fenda"
   },
   LoadingTips_17469_LoadingTips = {
-    Text = "A maioria dos indivíduos afetados pela Dissolução experimenta distúrbios mentais, como paranoia, TOC e mania, juntamente com perda de memória."
+    Text = "A maioria dos indivíduos corroídos também tem pensamentos perturbados, apresentando paranoia, TOC, euforia e perda de memória"
   },
   LoadingTips_17470_LoadingTips = {
-    Text = "A corrosão da Dissolução pode ocorrer em seres orgânicos, incluindo humanos, animais e plantas, bem como em substâncias inorgânicas, como minerais e metais.\nNenhum material foi encontrado imune ao Fenômeno d."
+    Text = "A dissolução pode afetar organismos orgânicos, incluindo humanos, animais e plantas, assim como também ocorrer em minerais e metais.\nAté agora, não foi encontrada nenhuma substância imune ao fenômeno da dissolução"
   },
   LoadingTips_17471_LoadingTips = {
-    Text = "A maioria dos humanos não pode observar o Fenômeno d a olho nu."
+    Text = "A grande maioria dos humanos não consegue observar o fenômeno de dissolução a olho nu"
   },
   LoadingTips_17472_LoadingTips = {
-    Text = "Corpos dissoludos podem ser geralmente classificados com base em diferentes aberrações. Os tipos mais comuns são corpos dissoludos cooperativos, corpos dissoludos de interferência e corpos dissoludos compostos."
+    Text = "Dependendo das anomalias, os corpos dissolutos podem ser aproximadamente divididos em diferentes tipos. Os mais comuns são os corpos dissolutos colaborativos, interventores e compostos"
   },
   LoadingTips_17473_LoadingTips = {
-    Text = "Manifestações do Fenômeno d em materiais aparecem como buracos triangulares pequenos, invertidos, únicos ou múltiplos. \nEsses buracos variam em tamanho de aproximadamente 3mm a 1cm, com Marcas d se expandindo à medida que a dissolução avança."
+    Text = "Quando o fenômeno de dissolução se manifesta em materiais, se expressa em pequenas aberturas em forma de triângulo invertido, uma ou várias.\nEssas aberturas variam de 3 mm a 1 cm, e à medida que a dissolução avança, o rastro de dissolução se expande gradualmente"
   },
   LoadingTips_17474_LoadingTips = {
-    Text = "A Dissolução é um fenômeno único de desintegração e dissolução material, com características regionais."
+    Text = "A Erosão de Fusão é um fenômeno especial de dissolução de matéria, com características regionais"
   },
   LoadingTips_17475_LoadingTips = {
-    Text = "Em uma certa fase do desenvolvimento do Fenômeno d, há uma certa probabilidade de que crescimentos surgirão das Marca d.\nEsses podem ser membros extras, tentáculos ou talvez engrenagens e partes metálicas..."
+    Text = "Após um determinado estágio de desenvolvimento do fenômeno de dissolução, há uma certa probabilidade de que organismos adicionais surjam a partir do rastro de dissolução.\nEles podem ser membros ou tentáculos adicionais, ou até mesmo engrenagens e metais"
   },
   LoadingTips_17476_LoadingTips = {
-    Text = "D-Limo é hidrofóbico, impermeável e difícil de dissolver em água, com viscosidade moderada e alguma elasticidade.\nCentenas de anos atrás, humanos imprudentes tentaram usá-lo como material industrial e artístico."
+    Text = "O lodo de dissolução é hidrofóbico, não é permeável à água e é difícil de dissolver, com viscosidade média e certa elasticidade.\nCentenas de anos atrás, humanos imprudentes tentaram usá-lo como material industrial e artístico"
   },
   LoadingTips_17477_LoadingTips = {
-    Text = "\"Bem-vindo ao Celeiro—onde temos os maiores arquivos e os menores funerais.\"\nO Arquivo e Escritório de Registros do CMT é humoristicamente apelidado de \"Celeiro\" pelo Comitê devido à sua similaridade fonética."
+    Text = "\"Bem-vindo ao Celeiro — onde há mais arquivos e menos funerais.\"\nO Departamento de Arquivos e Registros da CMT é apelidado de \"Celeiro\" pelos membros do comitê"
   },
   LoadingTips_17478_LoadingTips = {
-    Text = "Membros dos escultores costumam se referir a si mesmos como \"Pigmalião\", e seu logotipo organizacional também é um cinzel."
+    Text = "Os membros da Associação dos Escultores às vezes se autodenominam \"Pigmaleão\", e o símbolo da organização é um cinzel"
   },
   LoadingTips_17479_LoadingTips = {
-    Text = "A Dissolução é desconhecida para os mundanos, mas em certas sociedades secretas, as pessoas acreditam firmemente que não é uma calamidade, mas sim uma benção de Deus."
+    Text = "A dissolução não é reconhecida pelo mundo, mas em algumas sociedades secretas, as pessoas acreditam firmemente que a dissolução não é uma catástrofe, mas sim uma bênção dos deuses"
   },
   LoadingTips_17480_LoadingTips = {
-    Text = "\nUma enorme Marca d com um diâmetro superior a 5 metros e o potencial para expansão adicional é conhecida como uma Fenda d.\nO núcleo da fenda é chamado de \"Clades\"."
+    Text = "Uma enorme marca de dissolução com mais de 5 metros de diâmetro e potencial para expansão, conhecida como fenda de dissolução.\nO núcleo da fenda é chamado de \"calamidade\""
   },
   LoadingTips_17481_LoadingTips = {
-    Text = "A Gnose de emergência impacta diretamente o espírito do Despertador, desbloqueando seu potencial e restaurando instantaneamente seu estado. O único lado negativo é seu alto custo."
+    Text = "A energia de emergência atua diretamente na mente do Despertado, estimulando seu potencial e restaurando seu estado instantaneamente. O único problema é o alto custo"
   },
   LoadingTips_17482_LoadingTips = {
-    Text = "Missões em campo são altamente imprevisíveis e repletas de fatores incontroláveis.\nPara lidar com isso, a Universidade Mythag fornece dispositivos de emergência para pessoal de campo, visando maximizar sua segurança."
+    Text = "As missões de campo são imprevisíveis e apresentam uma alta incontrolabilidade. \n Para essa situação, a universidade de mythag fornece alguns dispositivos de emergência para maximizar a segurança dos agentes"
   },
   LoadingTips_17483_LoadingTips = {
-    Text = "Investigadores e Guardiões geralmente não lidam com eventos ordinários do mundo real, mas sim com eventos especiais envolvendo Dissolução, Corpos Dissolutos e conexões significativas com a Dimensão do Espírito."
+    Text = "Investigadores e guardiões normalmente não lidam com eventos reais comuns, mas com ocorrências especiais que envolvem dissolução, corpos dissolutos e outras situações profundamente conectadas à dimensão espiritual"
   },
   LoadingTips_17484_LoadingTips = {
-    Text = "Em áreas com Fenômeno d, as projeções da Dimensão espiritual são mais claras e os Domínios são mais fáceis de observar, embora sejam mais voláteis e perigosos."
+    Text = "Na área onde ocorre a dissolução, as projeções da dimensão espiritual se tornam mais claras, o domínio também se torna mais fácil de observar, mas também mais mutável e perigoso"
   },
   LoadingTips_17485_LoadingTips = {
-    Text = "Despertadores são aproximadamente divididos em quatro Reinos: Aequor, Caro, Ultra e Caos, com base em suas características."
+    Text = "De acordo com suas características, os despertos são divididos em quatro domínios: Profundezas, Carne, Dimensão e Caos"
   },
   LoadingTips_17486_LoadingTips = {
-    Text = "Após o Ritual da Chave Mound, Investigadores e Guardiões devem completar uma tarefa de campo supervisionada com seus Despertadores parceiros para garantir que possuam a habilidade de realizar futuras tarefas de campo de forma independente."
+    Text = "Após o Ritual do Túmulo da Chave, os investigadores e guardiões devem realizar uma missão externa supervisionada para garantir a capacidade de executar missões futuras de forma independente"
   },
   LoadingTips_17487_LoadingTips = {
-    Text = "O Comitê Mystia (abreviado como CMT) é uma organização secreta composta por humanos comuns, criada em conjunto pelos governos, mas existindo independentemente deles. \nÉ o primeiro descobridor e primeiro respondente ao Fenômeno d, \ne também a primeira linha de defesa para humanos comuns contra a Dissolução."
+    Text = "O Comitê de Revisão do Acordo de Mystia (CMT) é uma organização secreta formada por humanos comuns, estabelecida pelos governos, mas independente deles.\nÉ o primeiro a descobrir e responder ao fenômeno de fusão,\n e a primeira linha de defesa dos humanos comuns contra a fusão"
   },
   LoadingTips_17488_LoadingTips = {
-    Text = "Despertadores diferentes no mesmo Reino podem cooperar melhor, enquanto pode haver alguma repulsão entre diferentes Reinos.\nApenas o Reino do Caos não apresenta esse fenômeno."
+    Text = "Despertares no mesmo domínio podem cooperar melhor, mas pode haver repulsão entre diferentes domínios.\nSomente o domínio do Caos não apresenta esse fenômeno"
   },
   LoadingTips_17489_LoadingTips = {
-    Text = "As Pratas geralmente existem em duas formas no mundo real: prata prime e Pratas romboédricas."
+    Text = "Os chips de prata existem em duas formas no mundo real: líquido primordial de prata e chips de prata em forma de cristal hexagonal"
   },
   LoadingTips_17490_LoadingTips = {
-    Text = "O índice gnóstico mede a estabilidade dos Fragmentos do Espírito em Pratas.\nDespertadores com índices mais altos têm menos probabilidade de perder o controle, e se o fizerem, causarão menos vítimas."
+    Text = "O índice gnóstico é um valor que mede a estabilidade dos fragmentos espirituais no núcleo de prata.\nQuanto maior o valor, menor a probabilidade de um despertador perder o controle, e menores também serão as possíveis perdas após a perda de controle"
   },
   LoadingTips_17491_LoadingTips = {
-    Text = "A criação de uma Chave de Prata envolve uma série de processos complexos, culminando na gravação de um número único.\nChaves de Prata são estritamente proibidas de serem comercializadas ou presenteadas, e serão reclamadas por Mythag quando não tiverem proprietário."
+    Text = "A criação de uma chave de prata envolve processos complexos e recebe um número único.\nProibida a venda ou transferência. Missaga recupera chaves sem dono"
   },
   LoadingTips_17492_LoadingTips = {
-    Text = "Os livros tabus estão trancados na prateleira mais alta da biblioteca e só podem ser acessados por pessoal autorizado."
+    Text = "Os textos proibidos estão trancados na prateleira mais alta da biblioteca, apenas pessoas com autorizações podem consultá-los"
   },
   LoadingTips_17493_LoadingTips = {
-    Text = "A Universidade Mythag fornecerá suporte da Tecnologia de Chip Prata ao Comitê do Tratado Mystia conforme as cláusulas relevantes do Tratado Mystia para resistir conjuntamente à dissolução e enfrentar a crise"
+    Text = "De acordo com os termos do \"Tratado de Mystia\", a Universidade de Mythag fornecerá suporte relacionado à tecnologia de chip de prata à Comissão do Tratado de Mystia, a fim de resistir à dissolução e enfrentar crises em conjunto"
   },
   LoadingTips_17494_LoadingTips = {
-    Text = "Cada indivíduo resulta em diferentes quantidades de Prata ao se dissolver.\nIndivíduos com maior poder espiritual resultam em mais Prata quando dissolvidos, enquanto aqueles com menor poder espiritual resultam em menos."
+    Text = "Cada indivíduo libera uma quantidade diferente de núcleo de prata ao se dissolver.\nQuanto mais forte a mente, mais núcleo de prata é liberado após a dissolução, e vice-versa"
   },
   LoadingTips_17495_LoadingTips = {
-    Text = "Os itens representativos na Tecnologia de Chips de Prata incluem Equipamento de Observação de Dissolução, Comunicador da Universidade Mythag e Chave de Prata.\nO mais único e precioso deles é a Chave de Prata."
+    Text = "Os itens representativos na tecnologia de chip de prata incluem: equipamentos de observação de dissolução, comunicadores da universidade de mythag, chaves de prata, etc.\nDentre os quais, o mais especial e precioso é a chave de prata"
   },
   LoadingTips_17496_LoadingTips = {
-    Text = "Na Cerimônia de Despertar, Investigadores e Guardiães usam Chaves de Prata para fortalecer a conexão entre a Prata e a Dimensão do Espírito.\nAtravés dessa conexão, Investigadores e Guardiães podem capturar Fragmentos de Espírito que vagueiam na Dimensão do Espírito e ancorá-los dentro da Prata."
+    Text = "Durante a cerimônia de despertar, os investigadores e guardiães utilizarão a chave de prata para fortalecer a conexão entre o núcleo prateado e a dimensão espiritual. \nUsando essa conexão, os investigadores e guardiães poderão capturar fragmentos espirituais vagando na dimensão espiritual e fixá-los no núcleo prateado"
   },
   LoadingTips_17497_LoadingTips = {
-    Text = "Despertadores são criados à força quando a Prata captura e fixa Fragmentos de Espírito da Dimensão Espírito. Esses fragmentos são influenciados pela Dimensão Espírito, portanto, todos os Despertadores naturalmente entram em um Estado de Loucura ao serem despertados. Esse estado persiste até que um Investigador ou Guardião estabeleça um Link com eles."
+    Text = "O despertador é forçado a pegar fragmentos de espírito do dimensão espiritual usando prata, e os fragmentos de espírito são influenciados pela dimensão espiritual. Portanto, todos os despertadores estão naturalmente em estado de loucura até que um investigador ou guardião estabeleça um link com eles"
   },
   LoadingTips_17498_LoadingTips = {
-    Text = "A Universidade Mythag, estabelecida em 16 de outubro de 187 Hongji, é uma instituição de ensino superior dedicada a pesquisar e combater a Dissolução."
+    Text = "A universidade de Mythag, estabelecida em 16 de outubro do 187º ano da era de inundação, é uma instituição de ensino superior dedicada à pesquisa e combate à dissolução"
   },
   LoadingTips_17499_LoadingTips = {
-    Text = "O antecessor da Universidade Mythag, o Colégio Mythag, foi fundado em 16 de outubro do Ano 90 da Era Hongji por Wald Phillips e dois outros fundadores."
+    Text = "A predecessora da Universidade de Mythag, a Faculdade de Mythag, foi estabelecida em 16 de outubro de 90 no período de inundação, por Ward Phillips e outros dois fundadores"
   },
   LoadingTips_17500_LoadingTips = {
-    Text = "Investigadores e Guardiões com uma Chave Prateada podem atravessar a Névoa do Pátio da Escola e entrar no campus com Despertadores Ligados."
+    Text = "Investigadores e guardiões que possuem a chave de prata podem passar com êxito pela névoa do pátio escolar e entrar no campus junto com os despertadores já conectados"
   },
   LoadingTips_17501_LoadingTips = {
-    Text = "Há 315 anos, um desastre massivo varreu o globo.\nEste ano foi marcado como o início de uma nova era— a Época da Inundação."
+    Text = "Há 315 anos, uma grande catástrofe varreu o mundo.\nAs pessoas marcaram o ano do desastre como o início de uma nova era - a Era Diluviana"
   },
   LoadingTips_17502_LoadingTips = {
-    Text = "\"Que a Chave de Prata guie seu caminho.\"\nUma bênção comum entre os membros da Universidade Mythag, incorporando seu espírito indomável."
+    Text = "\"Que a chave de prata guie o caminho.\"\nEsta é a saudação comum entre os membros da universidade de Mythag, que contém a crença inflexível dos mythagianos de seguir em frente"
   },
   LoadingTips_17503_LoadingTips = {
-    Text = "\"Jure perfurar a escuridão com a lâmina.\"\nUm juramento comum dos membros do Comitê do Tratado Mystia, refletindo sua determinação inabalável de lutar contra a Dissolução."
+    Text = "\"Juro que a lâmina atravessará a escuridão.\"\nÉ uma saudação comum entre os membros do comitê do tratado de Mystia, carregando a determinação firme dos membros de lutar contra a dissolução"
   },
   LoadingTips_17504_LoadingTips = {
-    Text = "Aqueles talentos especiais que possuem mais habilidades e podem conectar mais Despertadores do que os investigadores comuns recebem o título de Guardião.\nAté agora, apenas alguns no mundo possuem o nome de Guardião."
+    Text = "Aqueles com mais capacidades do que investigadores comuns, capazes de linkar mais despertadores, serão agraciados com o título de guardião.\nAté agora, são poucos os que podem andar pelo mundo sob o nome de guardião"
   },
   LoadingTips_17505_LoadingTips = {
-    Text = "Geralmente, um Investigador pode apenas se conectar a um Despertador por vez. No entanto, exceções existem."
+    Text = "Normalmente, um investigador só pode linkar-se a um despertador de cada vez. No entanto, casos especiais não estão excluídos"
   },
   LoadingTips_17506_LoadingTips = {
-    Text = "Quando não há missões de campo, Investigadores, Guardiões e seus Despertadores descansam na Universidade Mythag.\nEles assistem aulas, fazem exames e completam longas tarefas extraclasse."
+    Text = "Quando não há tarefa externa, investigadores e guardiões descansam junto com seu despertador na universidade de mythag. \nTodos precisam assistir às aulas, fazer exames e concluir longas tarefas escolares"
   },
   LoadingTips_17507_LoadingTips = {
-    Text = "Todos os Despertadores devem respeitar as regulamentações do Tratado Mystia e registrar-se após o despertar"
+    Text = "Todos os despertos devem cumprir as normas do \"Acordo de Mystia\" e registrar-se após o despertar"
   },
   LoadingTips_17508_LoadingTips = {
-    Text = "Falando estritamente, os Despertadores também são uma forma de Tecnologia de Chip de Prata."
+    Text = "Em sentido estrito, despertadores também são uma forma de tecnologia de chip de prata"
   },
   LoadingTips_36756_LoadingTips = {
     Text = "Dependendo do tipo da fissura, uma fissura pode ter um ou mais núcleos conhecidos como \"Catástrofe.\""
   },
   LoadingTips_36757_LoadingTips = {
-    Text = "Mythag desenvolveu, refinou e personalizou uma série de processos de triagem baseados na teoria de \"Composição Mental e Potencial do Investigador\" para descobrir Investigadores potenciais sem alarmar o público em geral."
+    Text = "Missaga desenvolveu e aperfeiçoou uma série de processos de seleção com base na teoria \"Composição Mental e Potencial dos Investigadores\" para descobrir potenciais investigadores sem alarmar o público"
   },
   LoadingTips_36758_LoadingTips = {
-    Text = "O espírito de todos é diferente, e as habilidades únicas de cada Guardião também variam.\nAs habilidades conhecidas atualmente incluem: Memória compartilhada, emoções compartilhadas e percepção de humor, entre outras."
+    Text = "A mente de cada pessoa é única, assim como as especialidades de cada guardião.\nAs habilidades conhecidas atualmente incluem: compartilhar memória, compartilhar emoções, perceber emoções, entre outras"
   },
   LoadingTips_36759_LoadingTips = {
-    Text = "Há 315 anos, uma grande inundação varreu o mundo. A ordem desmoronou, cidades ruíram e montanhas sob o mar surgiram repentinamente, formando novas terras."
+    Text = "Há 315 anos, uma grande inundação varreu o mundo. A ordem colapsou, as cidades desmoronaram, montanhas subiram do fundo do mar, formando novas terras"
   },
   LoadingTips_36760_LoadingTips = {
-    Text = "Leo Fang, a moeda comum do Reino de Leo. Moedas auxiliares como Crina e Pensh também estão em circulação. 1 Leo Fang é igual a 10 Crinas, e 1 Crina é igual a 10 Penshs."
+    Text = "Leo Coin, a moeda comum do Reino de Leo. No mercado, também circulam moedas auxiliares principalmente de crina e pensh. 1 Leo Coin é igual a 10 crina, 1 crina é igual a 10 pensh"
   },
   LoadingTips_36761_LoadingTips = {
-    Text = "Um espaço especial temporariamente isolado com a ajuda de instrumentos e Prata, não afetado por outros espíritos ou pela dimensão real, é chamado de Domínio Artificial."
+    Text = "Um espaço especial temporariamente independente, sem influência mental ou dimensional, criado com a ajuda de instrumentos e núcleos de prata, é chamado de Domínio Artificial"
   },
   LoadingTips_36762_LoadingTips = {
-    Text = "Através do elevador, você pode alcançar o espaço subterrâneo de Mythag.\nAlém da maior Fissura L-01 \"Piscina Negra\" em Londinium, há várias áreas restritas que requerem um certo nível de segurança para entrar."
+    Text = "Por meio do elevador, pode-se alcançar o espaço subterrâneo de Mythag.\nAlém do maior fenda L-01 \"piscina negra\" de Londinium, há várias áreas restritas que requerem um certo nível de segurança para acessar"
   },
   LoadingTips_36763_LoadingTips = {
-    Text = "Devido à conexão entre a chave de prata e a dimensão espiritual, a chave pode reagir quando perto de indivíduos com estados espirituais anormais"
+    Text = "A Chave de Prata pode reagir perto de indivíduos com anomalias mentais devido a uma conexão com a dimensão espiritual"
   },
   LoadingTips_36764_LoadingTips = {
-    Text = "Pactos são runas misteriosas registradas em materiais com Pratas usando métodos especiais.\nDiferentes pactos fornecem diferentes auxílios, e a mesma série de pactos pode oferecer mais assistência."
+    Text = "Pacto, runas misteriosas registradas em materiais com núcleo de prata usando métodos especiais.\nDiferentes pactos oferecem diferentes ajudas, e pactos da mesma série podem oferecer mais ajuda"
   },
   LoadingTips_36765_LoadingTips = {
-    Text = "D-limo é uma gosma preta que permeia os D-marques.\nAssim como o próprio D-fenômeno, sem instrumentos especiais, pessoas comuns não podem observá-lo diretamente."
+    Text = "O lodo de dissolução é uma secreção negra que transborda do rastro de dissolução.\nAssim como o fenômeno da dissolução em si, os humanos comuns não conseguem observá-lo diretamente sem instrumentos especiais"
   },
   LoadingTips_36766_LoadingTips = {
-    Text = "Alguns corpos dissolutos se transformam em um pó negro, conhecido como Poeira d, ao morrer."
+    Text = "Um pó negro que alguns corpos dissolutos se transformam após a morte, conhecido como poeira d"
   },
   LoadingTips_36767_LoadingTips = {
-    Text = "O Reino do Leão está localizado a leste do Oceano Atlanta, fazendo fronteira com a Federação Constante e a União Evergreen.\nO reino é pequeno em tamanho, mas poderoso, sendo um dos primeiros a completar a reconstrução após o dilúvio."
+    Text = "O Reino de Leo está situado no lado leste do Oceano Atlanta, fazendo fronteira com a Federação Constante e a União Perene. \nEmbora o reino não seja grande, sua força é robusta, sendo um dos primeiros países a completar a reconstrução após a inundação"
   },
   LoadingTips_36768_LoadingTips = {
-    Text = "A República Aglo está localizada no lado ocidental do Oceano Atlanta, cercada pelo mar e possuindo vastas áreas interiores.\nA República Aglo é altamente desenvolvida na indústria e nas finanças, com seu centro financeiro, Fletcher, sendo um ponto movimentado que muitos sonham em visitar."
+    Text = "A República Agló está localizada no lado oeste do oceano atlanta, cercada pelo mar, com um vasto interior.\nA República Agló tem indústrias e finanças muito desenvolvidas, e sua cidade financeira de Fletcher é o lugar próspero que muitos desejam"
   },
   LoadingTips_36769_LoadingTips = {
-    Text = "No Domínio, emoções, pensamentos, ideias e obsessões podem se manifestar como projeções observáveis.\nEssas projeções geralmente são intangíveis ou se dissipam ao toque, ilusões da Dimensão Espiritual que enganam os sentidos dos indivíduos na dimensão física."
+    Text = "No domínio, emoções, pensamentos, raciocínios e obsessões podem ter projeções observáveis.\nEssas projeções geralmente não podem ser tocadas, ou se desfazem ao toque, sendo uma ilusão sensorial da dimensão espiritual sobre a dimensão real"
   },
   LoadingTips_36770_LoadingTips = {
-    Text = "A Federação Constante está localizada no continente Leste de Laurasia, uma federação formada por vários pequenos países. Na federação, a arte é uma busca comum para todos."
+    Text = "A federação constante está localizada na Laurásia oriental, composta por várias pequenas nações. Dentro da federação, a arte é a busca comum de todos"
   },
   LoadingTips_36771_LoadingTips = {
-    Text = "Algumas projeções especiais podem ser capturadas pelo Transferência de Gnose e anexadas a cartões de comando, fornecendo bônus aos Despertadores. Essas projeções são chamadas de Oração."
+    Text = "Algumas projeções especiais podem ser capturadas pelo transferidor de gnose e anexadas à carta de comando, permitindo que o despertador receba melhorias. Essas projeções são chamadas de orações"
   },
   LoadingTips_36772_LoadingTips = {
-    Text = "Com base no tamanho dos D-Rifts, eles podem ser classificados grosso modo em seis categorias: C, B, A, S, SS e SSS."
+    Text = "De acordo com o tamanho da fenda de dissolução, as fendas de dissolução podem ser aproximadamente classificadas em 6 categorias: C, B, A, S, SS, SSS"
   },
   LoadingTips_36773_LoadingTips = {
-    Text = "Os Escultores, uma organização extrema obcecada por experimentos humanos pecaminosos, foi fundada por Robert Rosenthal, um traidor de Mythag."
+    Text = "Associação dos Escultores, um grupo extremista obcecado com experimentos humanos. Fundado pelo traidor de Missaga, Robert Rosenthal"
   },
   LoadingTips_36774_LoadingTips = {
-    Text = "Os Marinheiros são uma antiga organização religiosa liderada por Miryam.\nEles trabalham arduamente, tudo para o propósito de reviver seu único e verdadeiro Deus-Rei."
+    Text = "Marinheiros, uma antiga organização religiosa liderada por Miryam.\nEles se esforçam muito apenas para ressuscitar seu único Deus-Rei"
   },
   LoadingTips_36775_LoadingTips = {
-    Text = "Diferentes áreas do Domínio produzem diferentes itens durante a Investigação. Mesmo itens aparentemente idênticos podem possuir essências vastamente diferentes."
+    Text = "As coisas que podem ser coletadas nas diferentes áreas do domínio variam durante a investigação, mesmo que pareçam iguais, podem ter essências muito diferentes"
   },
   LoadingTips_36776_LoadingTips = {
-    Text = "Um Domínio é uma dimensão especial entre a dimensão espiritual e a dimensão física, e é o espaço mais próximo que os humanos podem fisicamente entrar na dimensão espiritual."
+    Text = "O domínio (Domain) é uma dimensão especial entre a dimensão espiritual e a dimensão real, sendo o espaço mais próximo da dimensão espiritual que os humanos podem entrar fisicamente"
   },
   LoadingTips_36777_LoadingTips = {
-    Text = "A Universidade Mythag é uma terceira parte absolutamente neutra. Todos os assuntos, grandes ou pequenos, são decididos em conjunto pelo diretor e pela equipe de gestão através de consultas, livres de quaisquer constrangimentos organizacionais."
+    Text = "A Universidade de Mythag é uma terceira parte absolutamente neutra; todos os assuntos, grandes e pequenos, são decididos conjuntamente pelo diretor e pela administração, não estão sujeitos a nenhuma organização"
   },
   LoadingTips_36778_LoadingTips = {
-    Text = "D-Rifts não precisam depender de objetos físicos para existir; podem aparecer no céu, no oceano e em outros locais."
+    Text = "A fenda de corrosão não precisa de objetos físicos para existir, pode aparecer no céu, no mar, etc"
   },
   LoadingTips_36779_LoadingTips = {
-    Text = "Igreja da Luz do Templo, uma seita secreta e maligna, parece ter laços profundos com os Escultores e Marinheiros."
+    Text = "A igreja da luz do templo, uma organização religiosa secreta e maligna. Parece ter laços profundos com os escultores e marinheiros"
   },
   LoadingTips_36780_LoadingTips = {
-    Text = "O Comitê do Tratado Mystia é uma organização extremamente grande.\nAlém do Reino de Leo, possui filiais na República Aglo, Federação Constante e até mesmo no Império Remouahe."
+    Text = "O comitê do tratado de mystia é uma organização muito grande.\nAlém do reino de Leo, possui filiais na República Agló, na federação constante e até mesmo no império Lemvashi"
   }
 })
 return Text_LoadingTips

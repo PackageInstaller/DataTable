@@ -45,14 +45,12 @@ function CompActivityKarenTaskItem:_RefreshTaskBaseInfo()
   local taskTid = self.taskData.tid
   local taskCfg = TaskCfgUtils.GetCfg(taskTid)
   self.binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, taskCfg.Name
+    return LT.Text(taskCfg.Name)
   end)
   self.binder:BindToText(self.ui.Text_Desc, function()
     local count = self.taskData and self.taskData.count or 0
     local taskProgressLimit = TaskDataUtils.GetTaskProgressLimit(taskTid)
-    do return string.format, "%s(%s/%s)", LT.Text(taskCfg.Desc), count end
-    return string.format, "%s(%s/%s)", LT.Text(taskCfg.Desc), count, taskProgressLimit
+    return string.format("%s(%s/%s)", LT.Text(taskCfg.Desc), count, taskProgressLimit)
   end)
   self._rewardTableView:ReloadData()
 end
@@ -94,8 +92,7 @@ end
 
 function CompActivityKarenTaskItem:_GetItemGetsTid()
   local taskTid = self.taskData.tid
-  do return TaskDataUtils.GetTaskJumpTo end
-  return TaskDataUtils.GetTaskJumpTo, taskTid
+  return TaskDataUtils.GetTaskJumpTo(taskTid)
 end
 
 return CompActivityKarenTaskItem

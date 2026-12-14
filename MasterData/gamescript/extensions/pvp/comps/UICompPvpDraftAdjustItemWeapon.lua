@@ -1,8 +1,7 @@
 local UICompPvpDraftAdjustItemWeapon, Super = NewViewComponent("UICompPvpDraftAdjustItemWeapon", UICompPvpDraftAdjustItemBase)
 
 function UICompPvpDraftAdjustItemWeapon:_GetCollectImage()
-  do return PVPCollectionDataUtils.GetWeaponCollectionPortrait end
-  return PVPCollectionDataUtils.GetWeaponCollectionPortrait, self._collectionTid
+  return PVPCollectionDataUtils.GetWeaponCollectionPortrait(self._collectionTid)
 end
 
 function UICompPvpDraftAdjustItemWeapon:_OnClick()

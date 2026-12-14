@@ -231,8 +231,7 @@ local function createModelActions(data)
   function actions:_GetWeaponExp(weapon, cfg)
     local quality = cfg.Quality
     if "White" == quality then
-      do return DT.GetConstant end
-      return DT.GetConstant, "WhiteWeaponMaterialExperience", nil, nil, nil, nil, nil
+      return DT.GetConstant("WhiteWeaponMaterialExperience")
     end
     local baseExp = 0
     if "Orange" == quality then
@@ -245,8 +244,7 @@ local function createModelActions(data)
     local expType = Quality2ExpType[quality]
     local enhanceExp = TotalExpOfLevel(weapon.enhanceLevel, expType) + weapon.exp
     local rate = DT.GetConstant("ExperienceConversionRate")
-    do return math.ceil end
-    return math.ceil, baseExp * weapon.level + enhanceExp * rate, enhanceExp * rate
+    return math.ceil(baseExp * weapon.level + enhanceExp * rate)
   end
   
   function actions:_CreateMtrl(item, isWeapon, exp)

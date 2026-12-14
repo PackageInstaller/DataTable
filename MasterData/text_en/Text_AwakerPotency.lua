@@ -36,7 +36,7 @@ local Text_AwakerPotency = readonly({
     Text = "Psyche Surge"
   },
   AwakerPotency_122474_PotencyDesc = {
-    Text = "\"Shining☆Tornado\" grants Mouchette +1 hits count this turn."
+    Text = "\"Shining☆Tornado\" grants Mouchette +1 hit count this turn."
   },
   AwakerPotency_122474_PotencyName = {
     Text = "Cleave Out a Future"
@@ -129,7 +129,7 @@ local Text_AwakerPotency = readonly({
     Text = "Thus Spoke the Outcast"
   },
   AwakerPotency_13058_PotencyDesc = {
-    Text = "\"Ready and Set\" Counter Trigger Rate +50%. After release, gain Immune to Fragile, Weakness, and Vulnerable for 1 turn."
+    Text = "\"Ready and Set\" Counter Trigger multiplier +50%. After release, gain Immune to Fragile, Weakness, and Vulnerable for 1 turn."
   },
   AwakerPotency_13058_PotencyName = {
     Text = "Forgotten Dreams"
@@ -141,7 +141,7 @@ local Text_AwakerPotency = readonly({
     Text = "Let's All Have Fun Together!"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "\"Equivalent Exchange\" increases Base HP recovery and discard HP recovery effects by 20%. For each card discarded, an additional amount of HP is recovered and an equal amount of shield is obtained."
+    Text = "\"Equivalent Exchange\" increases Base HP Recovery and discard HP Recovery effects by 20%. For each card discarded, an additional amount of HP is recovered and an equal amount of shield is obtained."
   },
   AwakerPotency_13060_PotencyName = {
     Text = "Beyond Death"
@@ -530,7 +530,7 @@ For each point of Realm Mastery that Vortice, her WoDs, and Covenants have: "Vor
     Text = "Psyche Surge"
   },
   AwakerPotency_13144_PotencyDesc = {
-    Text = "\"Basic Strike\" and \"Energy Beam\" DMG enjoys a 25% Counter bonus."
+    Text = "\"Basic Strike\" and \"Energy Beam\" DMG enjoy a 50% Counter bonus."
   },
   AwakerPotency_13144_PotencyName = {
     Text = "Dread of the Darkness"
@@ -665,7 +665,7 @@ For each point of Realm Mastery that Vortice, her WoDs, and Covenants have: "Vor
     Text = "At turn end, for each card in hand, trigger 3% Poison on all enemies and gain 3 Aliemus."
   },
   AwakerPotency_13177_PotencyName = {
-    Text = "Flickering Candle"
+    Text = "Faint Candlelight"
   },
   AwakerPotency_13178_PotencyName = {
     Text = "Psyche Surge"
@@ -1253,7 +1253,7 @@ For each point of Realm Mastery that Vortice, her WoDs, and Covenants have: "Vor
     Text = "Psyche Surge"
   },
   AwakerPotency_13255_PotencyDesc = {
-    Text = "Hand Limit +2. At turn end, choose 1 card to retain and reduce its Arithmetica Cost by 1 for 3 turns."
+    Text = "Hand Limit +2. At turn end, choose 1 card in hand to retain and reduce its Arithmetica Cost by 1 for 3 turns."
   },
   AwakerPotency_13255_PotencyName = {
     Text = "Light of the Lost"
@@ -1277,7 +1277,7 @@ For each point of Realm Mastery that Vortice, her WoDs, and Covenants have: "Vor
     Text = "At turn start, obtain a Shield equal to 60% DEF and Tentacle DMG equal to 15% ATK, generating 2 temporary Tentacles that last for 3 turns."
   },
   AwakerPotency_13261_PotencyName = {
-    Text = "Oath of Liberation"
+    Text = "Oath of Freedom"
   },
   AwakerPotency_13262_PotencyName = {
     Text = "Psyche Surge"
@@ -1307,7 +1307,7 @@ For each point of Realm Mastery that Vortice, her WoDs, and Covenants have: "Vor
     Text = "Psyche Surge"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "Makes the next 3 Command Cards of Sorel take effect 2 times. Each time this Exalt deals DMG, at turn end, it heals HP equal to CON [Arg1]%."
+    Text = "Makes the next 3 Command Cards of Sorel take effect 2 times. Each time this Exalt deals DMG, at turn end, it heals HP equal to [Arg1]% CON."
   },
   AwakerPotency_13271_PotencyName = {
     Text = "Rose's Infinite Desire"
@@ -1883,7 +1883,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "Psyche Surge"
   },
   AwakerPotency_13419_PotencyDesc = {
-    Text = "Additionally places 2 copies of \"Sacrament\" into hand, increasing the Tentacle Limit and Tentacle Count by +1."
+    Text = "Additionally places 2 copies of \"Sacrament\" into hand. Spawn 1 Tentacle. Tentacle Limit +1"
   },
   AwakerPotency_13419_PotencyName = {
     Text = "Unacquainted Pain"
@@ -2026,7 +2026,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "Rule by the Strongest"
   },
   AwakerPotency_13454_PotencyDesc = {
-    Text = "Heal HP equal to 7.5% of CON at turn end."
+    Text = "Restores HP equal to 7.5% of CON at turn end."
   },
   AwakerPotency_13454_PotencyName = {
     Text = "Outcast's Anguish"
@@ -2089,7 +2089,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "Psyche Surge"
   },
   AwakerPotency_13471_PotencyDesc = {
-    Text = "Current Shield +50%, ignore the Shield Limit. Counter Trigger Rate is increased to 500%."
+    Text = "This Exalt's Shield Generation ignores Shield Limit, and the Counter Trigger multiplier is increased to 500%."
   },
   AwakerPotency_13471_PotencyName = {
     Text = "Vroom Vroom!"
@@ -2338,7 +2338,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "Psyche Surge"
   },
   AwakerPotency_13538_PotencyDesc = {
-    Text = "At the start of the battle, place 1 \"Irregular Form\" into hand."
+    Text = "At battle start, place 1 \"Irregular Form\" into hand."
   },
   AwakerPotency_13538_PotencyName = {
     Text = "Regent's Heir"
@@ -2368,7 +2368,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "Rite of Creation"
   },
   AwakerPotency_13545_PotencyDesc = {
-    Text = "Each time Death Resistance is triggered, trigger 100% Counter on front row enemies. Each time Death Resistance is triggered in this battle, Counter Trigger Rate +25%."
+    Text = "Each time Death Resistance is triggered, trigger 100% Counter on front row enemies. Each time Death Resistance is triggered in this battle, Counter Trigger multiplier +25%."
   },
   AwakerPotency_13545_PotencyName = {
     Text = "Cradle of Love"
@@ -2651,7 +2651,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "Psyche Surge"
   },
   AwakerPotency_13616_PotencyDesc = {
-    Text = "At the start of the battle, add 1 \"Irregular Form: Chains\" to your hand. \"Sanguine Fetters\" breaks the target's shield and prevents the target from obtaining Shield for 1 turn."
+    Text = "At battle start, add 1 \"Irregular Form: Chains\" to your hand. \"Sanguine Fetters\" breaks the target's shield and prevents the target from obtaining Shield for 1 turn."
   },
   AwakerPotency_13616_PotencyName = {
     Text = "Remnant's Requiem"
@@ -2837,7 +2837,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "At turn start, accumulate Crimson Furnace equal to 6% of CON. Exalt \"He Who Protects\" grants Salvador a 35% Temporary Crit. DMG increase."
   },
   AwakerPotency_13677_PotencyName = {
-    Text = "Salvation's Hand"
+    Text = "Salvation Bestowal"
   },
   AwakerPotency_13678_PotencyDesc = {
     Text = "At turn end, \"24\" obtains 10 Aliemus. Each time \"24\" releases Exalt, the Aliemus obtained from this effect in battle +1."
@@ -2882,7 +2882,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "After the battle, obtain 5 additional Black Sigils. This effect is enhanced by the Sigil Yield. After Wanda plays a card, gain 1 stack of <DreamGuide:Dreamlure>. This effect can trigger up to 2 times per turn."
   },
   AwakerPotency_13686_PotencyName = {
-    Text = "Venus and Fur"
+    Text = "Salvation's Hand"
   },
   AwakerPotency_13687_PotencyName = {
     Text = "Psyche Surge"
@@ -2961,7 +2961,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "Psyche Surge"
   },
   AwakerPotency_13706_PotencyDesc = {
-    Text = "\"Waltz of Lemuria\" Tentacle DMG, Shield Generation, and Final DMG +10%, with an additional 0.2% increase for each point of Keyflare Regen Level."
+    Text = "\"Waltz of Lemuria\" Tentacle DMG, Shield Generation, and Final DMG +10%, with an additional 0.2% increase for each point of Keyflare Regen Lv.."
   },
   AwakerPotency_13706_PotencyName = {
     Text = "Kneeler's Supplication"
@@ -2988,7 +2988,7 @@ Enhance the bonus effect corresponding to the current emotion state when using "
     Text = "Psyche Surge"
   },
   AwakerPotency_13715_PotencyDesc = {
-    Text = "At the start of battle, Embryo Fusion +25. Each time Death Resistance is triggered, Embryo Fusion +25. For each instance of DMG Sorel deals this turn, her DMG dealt this turn +4% of her ATK."
+    Text = "At battle start, Embryo Fusion +25. Each time Death Resistance is triggered, Embryo Fusion +25. For each instance of DMG Sorel deals this turn, her DMG dealt this turn +4% of her ATK."
   },
   AwakerPotency_13715_PotencyName = {
     Text = "Lustrous Pearl"
@@ -3199,10 +3199,10 @@ For every 1% Sigil Yield provided by Lotan: Cetarchon and her equipped WoD & Cov
     Text = "Psyche Surge"
   },
   AwakerPotency_147405_PotencyName = {
-    Text = "Her Somnolent Refrain"
+    Text = "Her Serenade"
   },
   AwakerPotency_147406_PotencyName = {
-    Text = "Waiting, Waiting..."
+    Text = "Waiting, Waiting"
   },
   AwakerPotency_147407_PotencyName = {
     Text = "Psyche Surge"
@@ -3238,16 +3238,20 @@ For every 1% Sigil Yield provided by Lotan: Cetarchon and her equipped WoD & Cov
     Text = "Psyche Surge"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = "The Shield and Strength multiplier from \"Knight's Heart Undimmed\" increases by 20%, and each stack of \"Undercurrent\" increases Oath-Breaker·Ogier's Crit. DMG by 10%.\nFor every 1% Crit. Rate on Oath-Breaker·Ogier's Awakener, Wheel of Destiny, and Covenant, the Shield and Strength multiplier from \"Knight's Heart Undimmed\" additionally increases by 0.6%, and each stack of \"Undercurrent\" additionally increases Oath-Breaker·Ogier's Crit. DMG by 0.3%."
+    Text = [[
+"Unfallen Heart" Shield and STR generation multipliers +10%. Each stack of "Undertow" grants Ogier: Oathbound +10% Crit. DMG.
+For every 1% Crit. Rate provided by Ogier: Oathbound and his equipped WoD & Covenant, the Shield and STR generation multipliers of "Unfallen Heart" additionally +0.3%, and the Crit. DMG granted by each stack of "Undertow" additionally +0.3%.]]
   },
   AwakerPotency_148465_PotencyName = {
-    Text = "Standing Guard for the Cause"
+    Text = "Stand to Defend"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "Rouse \"Symbiosis with the Black Marsh\" is Enhanced, \"Sin-Stained Spearhead\" Base DMG is increased by 100%, additionally enjoys a 200% Power bonus, and the Shield Boost Effect of \"Defense\" becomes 100%."
+    Text = [[
+Rouse "Flesh as Fortress" is enhanced.
+"Sin-Stained Spear" gains +200% Base DMG and an additional 400% STR bonus. The Base Shield increase for Ogier: Oathbound's "Defense" cards becomes 100%.]]
   },
   AwakerPotency_148466_PotencyName = {
-    Text = "Vow, As It Was from the Start"
+    Text = "The Vow, Sworn Anew"
   },
   AwakerPotency_148467_PotencyName = {
     Text = "Psyche Surge"
@@ -3256,16 +3260,16 @@ For every 1% Sigil Yield provided by Lotan: Cetarchon and her equipped WoD & Cov
     Text = "Psyche Surge"
   },
   AwakerPotency_148469_PotencyDesc = {
-    Text = "Strength gained becomes 3 times the original amount."
+    Text = "STR gained is tripled."
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "I Am the Wall"
+    Text = "Oath to Tomorrow"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "Each stack of \"Undercurrent\" changes the Command Card's Final DMG Boost Effect to 50%, and for every stack of \"Undercurrent\" consumed by \"Knight's Heart Undimmed\", the Shield and Strength Boost Effect changes to 50%."
+    Text = "Each stack of \"Undertow\" now increases the Final DMG of Ogier: Oathbound's Command Cards by 50%. The Base Shield and STR increase provided by \"Unfallen Heart\" for each stack of \"Undertow\" consumed becomes 50%."
   },
   AwakerPotency_148470_PotencyName = {
-    Text = "Fallen for the Greater Good"
+    Text = "Fall for the Cause"
   },
   AwakerPotency_148471_PotencyName = {
     Text = "Psyche Surge"
@@ -3277,10 +3281,127 @@ For every 1% Sigil Yield provided by Lotan: Cetarchon and her equipped WoD & Cov
     Text = "Psyche Surge"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "\"Strike\" Takes effect 1 additional time."
+    Text = "Strike takes effect 1 additional time. <TurnUniqueKeywords:Turn Unique>: When \"Strike\" is played, draw 1 \"Sin-Stained Spear\"."
   },
   AwakerPotency_148474_PotencyName = {
-    Text = "Remembered by the Glimmer"
+    Text = "Bear the Glimmer"
+  },
+  AwakerPotency_152482_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_152483_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "The Permanent STR gained from \"The Sleeper of Heaths\" is increased by 50%. All Potions additionally cause all enemies to take 10% more Active and Tentacle DMG this turn."
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "Pact of the Temple"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "Rouse \"Parchment Scroll\" is enhanced. Vivian's Skills cost 1 less Arithmetica."
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "Once-in-a-Life Potion"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "HP Recovery is tripled."
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "The Satiated Darkness"
+  },
+  AwakerPotency_152487_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_152488_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_152489_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_152490_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "The STR scaling of \"Soup Rains from Above\" +100%, plus an additional 5% for every 1% Crit Rate from Vivian herself, her WoD, and her Covenant. \"Whatever's at Hand\" grants the selected Awakener +10% Temporary Crit Rate, plus an additional 0.3% for every 1% Crit Rate from Vivian herself, her WoD, and her Covenant. This effect is boosted by \"Boiling Anger\"."
+  },
+  AwakerPotency_152491_PotencyName = {
+    Text = "Heir to the Throne"
+  },
+  AwakerPotency_152492_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "Turn Unique: After Vivian plays a basic \"Strike\" or \"Defense\", draw 1 of her Skills, prioritizing a Skill not already in hand."
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "Unclean Toad God"
+  },
+  AwakerPotency_152494_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_152495_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_152496_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "Tulu: Godking's DMG, Shield, and HP Recovery are temporarily increased by 35%. Instead, Discover 3 from 10 Skill cards of the current Realm, and immediately gain 3 Arithmetica."
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "Infinite Radiant Brilliance"
+  },
+  AwakerPotency_153813_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153814_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "\"Basic Strike\" and \"Basic Defense\" grant Tulu: Godking 3% Crit. Rate and Crit. DMG, up to 30%. The first time Death Resistance triggers during exploration, add 1 \"Echoes of the Past\" to your hand."
+  },
+  AwakerPotency_153815_PotencyName = {
+    Text = "Nonexistent Existence"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "\"Revolving Orbit\" and \"Basic Strike\" Crit. Rate +10%. For every 1 Aliemus Regen Lv. provided by Tulu: Godking and his equipped WoD & Covenant, \"Revolving Orbit\" and \"Basic Strike\" gain an additional +0.75% Crit. Rate."
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "Divine King's Power"
+  },
+  AwakerPotency_153817_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153818_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153819_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153820_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153821_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153822_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "\"Omnifex Convergence\" cards obtained via Discover gain Prepare 1."
+  },
+  AwakerPotency_153823_PotencyName = {
+    Text = "Omniscient and Omnipotent"
+  },
+  AwakerPotency_153824_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153825_PotencyName = {
+    Text = "Psyche Surge"
+  },
+  AwakerPotency_153826_PotencyName = {
+    Text = "Psyche Surge"
   },
   AwakerPotency_21727_PotencyDesc = {
     Text = "\"Seven Arts and Virtues\" increases Shield and Temp. STR by 20%. If the character is in a fragile state, \"Seven Arts and Virtues\" grants an additional 33% shield."
@@ -3558,7 +3679,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Secret Devotions"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "Discover 2 sets of \"Blessing\" cards with different \"Gifts\", each set contains 2 cards. Choose 1 set to add to hand. Permanently reduce all enemies' STR by 9% of Caraboo's DEF."
+    Text = "Discover 2 sets of \"Blessing\" cards with different \"Gifts\" and \"Prices\", each set contains 2 cards. Choose 1 set to add to hand. Permanently reduce all enemies' STR by 9% of Caraboo's DEF."
   },
   AwakerPotency_78998_PotencyName = {
     Text = "Flawless Fairy Tale"
@@ -3574,12 +3695,6 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
   },
   AwakerPotency_79001_PotencyName = {
     Text = "Psyche Surge"
-  },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "Damage dealt, Shield, and HP Healing by Tulu: Sovereign are Temporarily increased by 35%. Instead Discover 3 from 10 skill cards of the current Realm, and immediately gain 3 Arithmetica."
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "Infinite Radiant Brilliance"
   },
   AwakerPotency_79003_PotencyName = {
     Text = "Psyche Surge"
@@ -3602,9 +3717,6 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
   AwakerPotency_79009_PotencyName = {
     Text = "Psyche Surge"
   },
-  AwakerPotency_79010_PotencyName = {
-    Text = "Psyche Surge"
-  },
   AwakerPotency_79011_PotencyName = {
     Text = "Psyche Surge"
   },
@@ -3617,15 +3729,6 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
   AwakerPotency_79013_PotencyName = {
     Text = "Knocking on Mind's Portal"
   },
-  AwakerPotency_79014_PotencyName = {
-    Text = "Psyche Surge"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "\"Omniscient Verity\" reduces the Arithmetica of the card it changes into by 1. \"Pinions of Time\" places an additional \"Insight\" into hand."
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "Boundless Sagacity"
-  },
   AwakerPotency_79017_PotencyName = {
     Text = "Psyche Surge"
   },
@@ -3633,9 +3736,6 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79020_PotencyName = {
-    Text = "Psyche Surge"
-  },
-  AwakerPotency_79021_PotencyName = {
     Text = "Psyche Surge"
   },
   AwakerPotency_79024_PotencyDesc = {
@@ -3651,7 +3751,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Boundless Sagacity"
   },
   AwakerPotency_79026_PotencyDesc = {
-    Text = "\"Base Strike\" and \"Base DEF\" grant Rhan-Tegoth 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
+    Text = "\"Basic Strike\" and \"Basic Defense\" grant Rhan-Tegoth 3% Crit. Rate and Crit. DMG, up to 30%. When triggering Death Resistance for the first time during exploration, place one \"Echoes of the Past\" into hand."
   },
   AwakerPotency_79026_PotencyName = {
     Text = "Nonexistent Existence"
@@ -3666,7 +3766,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79029_PotencyDesc = {
-    Text = "Caraboo's Exalt DMG hits count +2. The Max HP bonus from each stack of \"Satiety\" +50%. Exalt Base DMG and Shield Generation +50%."
+    Text = "Caraboo's Exalt hit count +2. The bonuses to Max HP, Exalt Base DMG, and Exalt Shield Generation provided by each stack of \"Satiety\" are increased by 50%."
   },
   AwakerPotency_79029_PotencyName = {
     Text = "Threefold Vow"
@@ -3675,9 +3775,6 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79031_PotencyName = {
-    Text = "Psyche Surge"
-  },
-  AwakerPotency_79033_PotencyName = {
     Text = "Psyche Surge"
   },
   AwakerPotency_79034_PotencyName = {
@@ -3702,7 +3799,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79042_PotencyDesc = {
-    Text = "Damage dealt, Shield, and HP Healing by Vulture are Temporarily increased by 35%. Instead, Discover 3 from 10 skill cards of the current Realm, and immediately gain 3 Arithmetica."
+    Text = "Vulture's DMG, Shield Generation, and HP Recovery temporarily increase by 35%. Discover 3 Skill Cards from 10 instead of 5 current realm cards and immediately obtain 3 Arithmetica."
   },
   AwakerPotency_79042_PotencyName = {
     Text = "Infinite Radiant Brilliance"
@@ -3717,7 +3814,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Omniscient and Omnipotent"
   },
   AwakerPotency_79046_PotencyDesc = {
-    Text = "\"Base Strike\" and \"Base DEF\" grant Nephren-Ka 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
+    Text = "\"Basic Strike\" and \"Basic Defense\" grant Nephren-Ka 3% Crit. Rate and Crit. DMG, up to 30%. When triggering Death Resistance for the first time during exploration, place one \"Echoes of the Past\" into hand."
   },
   AwakerPotency_79046_PotencyName = {
     Text = "Nonexistent Existence"
@@ -3736,15 +3833,6 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
   },
   AwakerPotency_79050_PotencyName = {
     Text = "Psyche Surge"
-  },
-  AwakerPotency_79051_PotencyName = {
-    Text = "Psyche Surge"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "\"Omnifex Convergence\" cards obtained via Discover gain Prepare 1."
-  },
-  AwakerPotency_79052_PotencyName = {
-    Text = "Omniscient and Omnipotent"
   },
   AwakerPotency_79053_PotencyDesc = {
     Text = "Every 7th time Caraboo plays \"Strike\" or \"Defense\", gain 1 stack of \"Offering\" and Discover 2 \"Blessing\" cards with different \"Prices\". Choose 1 to add to your hand."
@@ -3783,7 +3871,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79063_PotencyDesc = {
-    Text = "\"Base Strike\" and \"Base DEF\" grant Shantak 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
+    Text = "\"Basic Strike\" and \"Basic Defense\" grant Shatank 3% Crit. Rate and Crit. DMG, up to 30%. When triggering Death Resistance for the first time during exploration, place one \"Echoes of the Past\" into hand."
   },
   AwakerPotency_79063_PotencyName = {
     Text = "Nonexistent Existence"
@@ -3822,7 +3910,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Moirae's Finale"
   },
   AwakerPotency_79072_PotencyDesc = {
-    Text = "Damage dealt, Shield, and HP Healing by Rhan-Tegoth are Temporarily increased by 35%. Instead Discover 3 from 10 skill cards of the current Realm, and immediately gain 3 Arithmetica."
+    Text = "Tawil's DMG, Shield Generation, and HP Recovery temporarily increase by 35%. Discover 3 Skill Cards from 10 instead of 5 current realm cards and immediately obtain 3 Arithmetica."
   },
   AwakerPotency_79072_PotencyName = {
     Text = "Infinite Radiant Brilliance"
@@ -3837,12 +3925,6 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79076_PotencyName = {
-    Text = "Psyche Surge"
-  },
-  AwakerPotency_79077_PotencyName = {
-    Text = "Psyche Surge"
-  },
-  AwakerPotency_79078_PotencyName = {
     Text = "Psyche Surge"
   },
   AwakerPotency_79079_PotencyName = {
@@ -3879,7 +3961,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79089_PotencyDesc = {
-    Text = "At the start of the battle, apply 1 stack of \"Fiamma\" to all Kathigu-Ra's Default Command Cards. For each stack of \"Combust\" gained, Kathigu-Ra's Base DMG +5% for this battle."
+    Text = "At battle start, apply 1 stack of \"Fiamma\" to all Kathigu-Ra's Default Command Cards. For each stack of \"Combust\" gained, Kathigu-Ra's Base DMG +5% for this battle."
   },
   AwakerPotency_79089_PotencyName = {
     Text = "Endless Purgatory"
@@ -3896,20 +3978,14 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
   AwakerPotency_79093_PotencyName = {
     Text = "Psyche Surge"
   },
-  AwakerPotency_79096_PotencyName = {
-    Text = "Psyche Surge"
-  },
   AwakerPotency_79097_PotencyName = {
     Text = "Psyche Surge"
   },
   AwakerPotency_79098_PotencyName = {
     Text = "Psyche Surge"
   },
-  AwakerPotency_79099_PotencyName = {
-    Text = "Psyche Surge"
-  },
   AwakerPotency_79100_PotencyDesc = {
-    Text = "Damage dealt, Shield, and HP Healing by Shantak are Temporarily increased by 35%. Instead, Discover 3 from 10 skill cards of the current Realm, and immediately gain 3 Arithmetica."
+    Text = "Shatank's DMG, Shield Generation, and HP Recovery temporarily increase by 35%. Discover 3 Skill Cards from 10 instead of 5 current realm cards and immediately obtain 3 Arithmetica."
   },
   AwakerPotency_79100_PotencyName = {
     Text = "Infinite Radiant Brilliance"
@@ -3921,7 +3997,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79103_PotencyDesc = {
-    Text = "\"Base Strike\" and \"Base DEF\" grant Vulture 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
+    Text = "\"Basic Strike\" and \"Basic Defense\" grant Vulture 3% Crit. Rate and Crit. DMG, up to 30%. When triggering Death Resistance for the first time during exploration, place one \"Echoes of the Past\" into hand."
   },
   AwakerPotency_79103_PotencyName = {
     Text = "Nonexistent Existence"
@@ -3953,14 +4029,11 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
   AwakerPotency_79120_PotencyName = {
     Text = "Psyche Surge"
   },
-  AwakerPotency_79121_PotencyName = {
-    Text = "Psyche Surge"
-  },
   AwakerPotency_79122_PotencyName = {
     Text = "Psyche Surge"
   },
   AwakerPotency_79123_PotencyDesc = {
-    Text = "At the start of the battle, place 1 \"Onyx Plume\" into hand."
+    Text = "At battle start, place 1 \"Onyx Plume\" into hand."
   },
   AwakerPotency_79123_PotencyName = {
     Text = "Caged Underground"
@@ -3969,7 +4042,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79125_PotencyDesc = {
-    Text = "Damage dealt, Shield, and HP Healing by Nephren-Ka are Temporarily increased by 35%. Instead Discover 3 from 10 skill cards of the current Realm, and immediately gain 3 Arithmetica."
+    Text = "Nephren-Ka's DMG, Shield Generation, and HP Recovery temporarily increase by 35%. Discover 3 Skill Cards from 10 instead of 5 current realm cards and immediately obtain 3 Arithmetica."
   },
   AwakerPotency_79125_PotencyName = {
     Text = "Infinite Radiant Brilliance"
@@ -3986,12 +4059,6 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
   AwakerPotency_79129_PotencyName = {
     Text = "Psyche Surge"
   },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "\"Base Strike\" and \"Base DEF\" grant Tulu: Sovereign 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
-  },
-  AwakerPotency_79131_PotencyName = {
-    Text = "Nonexistent Existence"
-  },
   AwakerPotency_79132_PotencyDesc = {
     Text = "\"Lifeform Reconstruction\" additionally gains 200% of Clementine's Keyflare Regen as Keyflare. For each stack of \"Symbiosis\" removed, Clementine's Base DMG +3%. At the end of each battle, Clementine's Base DMG +25%."
   },
@@ -4004,9 +4071,6 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
   AwakerPotency_79133_PotencyName = {
     Text = "You Will Recover"
   },
-  AwakerPotency_79134_PotencyName = {
-    Text = "Psyche Surge"
-  },
   AwakerPotency_79135_PotencyName = {
     Text = "Psyche Surge"
   },
@@ -4014,7 +4078,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79137_PotencyDesc = {
-    Text = "\"Base Strike\" and \"Base DEF\" grant Aforgomon 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
+    Text = "\"Basic Strike\" and \"Basic Defense\" grant Aforgomon 3% Crit. Rate and Crit. DMG, up to 30%. When triggering Death Resistance for the first time during exploration, place one \"Echoes of the Past\" into hand."
   },
   AwakerPotency_79137_PotencyName = {
     Text = "Nonexistent Existence"
@@ -4029,7 +4093,7 @@ For every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Co
     Text = "Psyche Surge"
   },
   AwakerPotency_79141_PotencyDesc = {
-    Text = "Damage dealt, Shield, and HP Healing by Aforgomon are Temporarily increased by 35%. Instead, Discover 3 from 10 skill cards of the current Realm, and immediately gain 3 Arithmetica."
+    Text = "Aforgomon's DMG, Shield Generation, and HP Recovery temporarily increase by 35%. Discover 3 Skill Cards from 10 instead of 5 current realm cards and immediately obtain 3 Arithmetica."
   },
   AwakerPotency_79141_PotencyName = {
     Text = "Infinite Radiant Brilliance"
@@ -4090,7 +4154,7 @@ For each "Sacred Heart" played, the Arithmetica Cost of the next "Cleansing Judg
     Text = "Flames of Salvation"
   },
   AwakerPotency_79153_PotencyDesc = {
-    Text = "At the start of the battle, put 1 \"Sacred Heart\" into hand."
+    Text = "At battle start, put 1 \"Sacred Heart\" into hand."
   },
   AwakerPotency_79153_PotencyName = {
     Text = "Lightbearer's Herald"
@@ -4237,13 +4301,13 @@ For every point of Realm Mastery provided by Arachne and her equipped WoD & Cove
     Text = "Future, As I Foresee"
   },
   AwakerPotency_79197_PotencyDesc = {
-    Text = "<CutKeywords:Final Verdict> inflicted by \"Eternal Weave\" +50%. \"Fate-Binding Web\" gains <PrepareKeypvewordscolour:Prepare> and <RetainIconKeywords:Retain>."
+    Text = "Final Verdict inflicted by \"Eternal Weave\" +50%. \"Fate-Binding Web\" gains Prepare and Retain."
   },
   AwakerPotency_79197_PotencyName = {
     Text = "Universe, As I Conceive"
   },
   AwakerPotency_79198_PotencyDesc = {
-    Text = "Max <SilkKeywords:Weaver> stacks increases from 3 to 5, and <SingularityKeywords2:Singularity Prism> gained from \"Infinite Threads\" is doubled."
+    Text = "Max Weaver stacks increases from 3 to 5, and Singularity Prism gained from \"Infinite Threads\" is doubled."
   },
   AwakerPotency_79198_PotencyName = {
     Text = "Destiny, As I Arrange"
@@ -4294,7 +4358,7 @@ For every point of Realm Mastery provided by Arachne and her equipped WoD & Cove
     Text = "Omniscient and Omnipotent"
   },
   AwakerPotency_79225_PotencyDesc = {
-    Text = "\"Base Strike\" and \"Base DEF\" grant Training Mode Ally School Cat 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
+    Text = "\"Basic Strike\" and \"Basic Defense\" grant Training Mode Ally School Cat 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
   },
   AwakerPotency_79225_PotencyName = {
     Text = "Nonexistent Existence"
@@ -4348,7 +4412,7 @@ For every point of Realm Mastery provided by Arachne and her equipped WoD & Cove
     Text = "Psyche Surge"
   },
   AwakerPotency_79241_PotencyDesc = {
-    Text = "\"Base Strike\" and \"Base DEF\" grant Training Mode Enemy School Cat 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
+    Text = "\"Basic Strike\" and \"Basic Defense\" grant Training Mode Enemy School Cat 3% Crit. Rate and Crit. DMG, up to 30%. When Death Resistance is triggered for the first time during exploration, add an \"Echoes of the Past\" to your hand."
   },
   AwakerPotency_79241_PotencyName = {
     Text = "Nonexistent Existence"

@@ -1789,13 +1789,13 @@ Dunia kosong hampa, hanya satu-satunya cahaya, menerangi satu-satunya panggung i
     Text = "Masuk·Bagian Satu"
   },
   Stage_129163_Name = {
-    Text = "Kereta Kesukacitaan yang Melaju Cepat·Umum"
+    Text = "Kereta Kesukacitaan yang Melaju Kencang·Normal"
   },
   Stage_129164_Name = {
-    Text = "Kereta Kesukacitaan yang Melaju Keras·Keras"
+    Text = "Kereta Kesukacitaan yang Melaju Kencang·Keras"
   },
   Stage_129165_Name = {
-    Text = "Kereta Cepat Kesukacitaan·Kesetanan"
+    Text = "Kereta Kesukacitaan yang Melaju Kencang·Kesetanan"
   },
   Stage_129500_Desc = {
     Text = [[
@@ -2262,9 +2262,6 @@ Harap selalu perhatikan keselamatan.]]
   },
   Stage_130163_Name = {
     Text = "Kerusakan Otak· enam"
-  },
-  Stage_130372_Name = {
-    Text = "Level Uji Coba Satogoya"
   },
   Stage_130373_Name = {
     Text = "Level Uji Coba Saya"
@@ -3319,10 +3316,7 @@ Kamu tidak tahu, perjalanan belum sampai setengahnya, kamu hanya bisa terus meng
     Text = "Bulu·Empat"
   },
   Stage_141750_Desc = {
-    Text = [[
-Oh, serpihan dewa kecil, juru selamat Kadas, harapan di tengah segala kehancuran, kelahiran baru di tengah segala jalan buntu, satu-satunya Penjaga milik Mythag.
-Kamu menggenggam erat kunci yang menemanimu hingga saat ini, hatimu dipenuhi tekad.
-Baiklah, bagaimana kata-kata itu berbunyi...? Semoga Kunci Perak menuntun kita!]]
+    Text = "Oh, serpihan dewa yang mungil, penyelamat Kadas, harapan dari segala kehancuran, kelahiran baru di tengah segala keputusasaan, satu-satunya Penjaga di Mythag.\nKau menggenggam erat kunci yang telah menemanimu hingga hari ini, hatimu dipenuhi dengan tekad.\nBaiklah, bagaimana bunyinya lagi tadi… ? Semoga Kunci Perak menuntun kita!"
   },
   Stage_141750_Name = {
     Text = "Kunci· ketiga"
@@ -3413,10 +3407,7 @@ Di matanya, kita tak bisa menemukan apa pun selain kebencian.]]
     Text = "Mata· enam"
   },
   Stage_141761_Desc = {
-    Text = [[
-Oh, serpihan dewa kecil, juru selamat Kadas, harapan di tengah segala kehancuran, kelahiran baru di tengah segala jalan buntu, satu-satunya Penjaga milik Mythag.
-Kamu menggenggam erat kunci yang menemanimu hingga saat ini, hatimu dipenuhi tekad.
-Baiklah, bagaimana kata-kata itu berbunyi...? Semoga Kunci Perak menuntun kita!]]
+    Text = "Oh, serpihan dewa yang mungil, penyelamat Kadas, harapan dari segala kehancuran, kelahiran baru di tengah segala keputusasaan, satu-satunya Penjaga di Mythag.\nKau menggenggam erat kunci yang telah menemanimu hingga hari ini, hatimu dipenuhi dengan tekad.\nBaiklah, bagaimana bunyinya lagi tadi… ? Semoga Kunci Perak menuntun kita!"
   },
   Stage_141761_Name = {
     Text = "Kunci· lima"
@@ -3468,10 +3459,7 @@ Senyata setiap kata dalam cerita ini!]]
     Text = "Cermin·Kedua"
   },
   Stage_141768_Desc = {
-    Text = [[
-Oh, serpihan dewa kecil, juru selamat Kadas, harapan di tengah segala kehancuran, kelahiran baru di tengah segala jalan buntu, satu-satunya Penjaga milik Mythag.
-Kamu menggenggam erat kunci yang menemanimu hingga saat ini, hatimu dipenuhi tekad.
-Baiklah, bagaimana kata-kata itu berbunyi...? Semoga Kunci Perak menuntun kita!]]
+    Text = "Oh, serpihan dewa yang mungil, penyelamat Kadas, harapan dari segala kehancuran, kelahiran baru di tengah segala keputusasaan, satu-satunya Penjaga di Mythag.\nKau menggenggam erat kunci yang telah menemanimu hingga hari ini, hatimu dipenuhi dengan tekad.\nBaiklah, bagaimana bunyinya lagi tadi… ? Semoga Kunci Perak menuntun kita!"
   },
   Stage_141768_Name = {
     Text = "Kunci· salah satu dari"
@@ -3525,10 +3513,7 @@ Kamu tidak tahu, perjalanan belum sampai setengahnya, kamu hanya bisa terus meng
     Text = "Benang Sutra· salah satu dari"
   },
   Stage_141774_Desc = {
-    Text = [[
-Oh, serpihan dewa kecil, juru selamat Kadas, harapan di tengah segala kehancuran, kelahiran baru di tengah segala jalan buntu, satu-satunya Penjaga milik Mythag.
-Kamu menggenggam erat kunci yang menemanimu hingga saat ini, hatimu dipenuhi tekad.
-Baiklah, bagaimana kata-kata itu berbunyi...? Semoga Kunci Perak menuntun kita!]]
+    Text = "Oh, serpihan dewa yang mungil, penyelamat Kadas, harapan dari segala kehancuran, kelahiran baru di tengah segala keputusasaan, satu-satunya Penjaga di Mythag.\nKau menggenggam erat kunci yang telah menemanimu hingga hari ini, hatimu dipenuhi dengan tekad.\nBaiklah, bagaimana bunyinya lagi tadi… ? Semoga Kunci Perak menuntun kita!"
   },
   Stage_141774_Name = {
     Text = "Kunci· enam"
@@ -3562,10 +3547,7 @@ Biarlah dijelaskan di cerita berikutnya!]]
     Text = "Mahkota· ketiga"
   },
   Stage_141778_Desc = {
-    Text = [[
-Oh, serpihan dewa kecil, juru selamat Kadas, harapan di tengah segala kehancuran, kelahiran baru di tengah segala jalan buntu, satu-satunya Penjaga milik Mythag.
-Kamu menggenggam erat kunci yang menemanimu hingga saat ini, hatimu dipenuhi tekad.
-Baiklah, bagaimana kata-kata itu berbunyi...? Semoga Kunci Perak menuntun kita!]]
+    Text = "Oh, serpihan dewa yang mungil, penyelamat Kadas, harapan dari segala kehancuran, kelahiran baru di tengah segala keputusasaan, satu-satunya Penjaga di Mythag.\nKau menggenggam erat kunci yang telah menemanimu hingga hari ini, hatimu dipenuhi dengan tekad.\nBaiklah, bagaimana bunyinya lagi tadi… ? Semoga Kunci Perak menuntun kita!"
   },
   Stage_141778_Name = {
     Text = "Kunci·Kesetanan"
@@ -3618,19 +3600,13 @@ Senyata setiap kata dalam cerita ini!]]
     Text = "Bulu·kedua"
   },
   Stage_141785_Desc = {
-    Text = [[
-Oh, serpihan dewa kecil, juru selamat Kadas, harapan di tengah segala kehancuran, kelahiran baru di tengah segala jalan buntu, satu-satunya Penjaga milik Mythag.
-Kamu menggenggam erat kunci yang menemanimu hingga saat ini, hatimu dipenuhi tekad.
-Baiklah, bagaimana kata-kata itu berbunyi...? Semoga Kunci Perak menuntun kita!]]
+    Text = "Oh, serpihan dewa yang mungil, penyelamat Kadas, harapan dari segala kehancuran, kelahiran baru di tengah segala keputusasaan, satu-satunya Penjaga di Mythag.\nKau menggenggam erat kunci yang telah menemanimu hingga hari ini, hatimu dipenuhi dengan tekad.\nBaiklah, bagaimana bunyinya lagi tadi… ? Semoga Kunci Perak menuntun kita!"
   },
   Stage_141785_Name = {
     Text = "Kunci·Empat"
   },
   Stage_141786_Desc = {
-    Text = [[
-Oh, serpihan dewa kecil, juru selamat Kadas, harapan di tengah segala kehancuran, kelahiran baru di tengah segala jalan buntu, satu-satunya Penjaga milik Mythag.
-Kamu menggenggam erat kunci yang menemanimu hingga saat ini, hatimu dipenuhi tekad.
-Baiklah, bagaimana kata-kata itu berbunyi...? Semoga Kunci Perak menuntun kita!]]
+    Text = "Oh, serpihan dewa yang mungil, penyelamat Kadas, harapan dari segala kehancuran, kelahiran baru di tengah segala keputusasaan, satu-satunya Penjaga di Mythag.\nKau menggenggam erat kunci yang telah menemanimu hingga hari ini, hatimu dipenuhi dengan tekad.\nBaiklah, bagaimana bunyinya lagi tadi… ? Semoga Kunci Perak menuntun kita!"
   },
   Stage_141786_Name = {
     Text = "Kunci·kedua"
@@ -4612,429 +4588,6 @@ Keinginan tidak pernah menjadi pemberian gratis.]]
   Stage_146355_Name = {
     Text = "Mimpi Agung"
   },
-  Stage_146724_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146724_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146725_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146725_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146726_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146726_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146727_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146727_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146728_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146728_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146729_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146729_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146730_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146730_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146731_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146731_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146732_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146732_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146733_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146733_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146734_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146734_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146735_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146735_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146736_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146736_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146737_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146737_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146738_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146738_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146739_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146739_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146740_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146740_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146741_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146741_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146742_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146742_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146743_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146743_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146744_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146744_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146745_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146745_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146746_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146746_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146747_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146747_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146748_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146748_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146749_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146749_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146750_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146750_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146751_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146751_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146752_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146752_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146753_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146753_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146754_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146754_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146755_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146755_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146756_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146756_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146757_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146757_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146758_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146758_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146759_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146759_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146760_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146760_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146761_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146761_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146762_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146762_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146763_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146763_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146764_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146764_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146765_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146765_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146766_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146766_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146767_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146767_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146768_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146768_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146769_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146769_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146770_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146770_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146771_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146771_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146772_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146772_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146773_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146773_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146774_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146774_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146775_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146775_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146776_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146776_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146777_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146777_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146778_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146778_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146779_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146779_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146780_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146780_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146781_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146781_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146782_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146782_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146783_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146783_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146784_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146784_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146785_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146785_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146786_Desc = {
-    Text = "Teks sementara"
-  },
-  Stage_146786_Name = {
-    Text = "Teks sementara"
-  },
-  Stage_146928_Desc = {
-    Text = "Putri yang tertimpa musibah diselamatkan oleh seorang ksatria, ini adalah kisah tradisional yang sudah dikenal semua orang."
-  },
-  Stage_146928_Name = {Text = "Putri"},
-  Stage_146929_Desc = {
-    Text = [[
-Naga terbangun, kebencian kembali membara. Napas sang beast menyembur dari balik bebatuan, racun perang berkobar menyala, hingga kini belum padam.
-Bumi pun menggelegar bagai guntur.]]
-  },
-  Stage_146929_Name = {
-    Text = "Sarang Naga"
-  },
-  Stage_146930_Desc = {
-    Text = [[
-Sang ksatria melangkah di jalan yang asing, melewati padang dan bukit yang tandus, hanya bayangannya yang menemani.
-Mungkin ia telah lama mati, namun tanpa saksi, ia pun terlupakan.
-Dunia ini begitu sunyi senyap.]]
-  },
-  Stage_146930_Name = {Text = "Makam"},
-  Stage_146931_Desc = {
-    Text = "Hujan deras empat puluh hari empat puluh malam turun ke bumi, kami tidak bisa melanjutkan, namun kami tetap akan melanjutkan."
-  },
-  Stage_146931_Name = {Text = "Pulau Apel"},
-  Stage_146932_Desc = {
-    Text = [[
-Naga terbangun, kebencian kembali membara. Napas sang beast menyembur dari balik bebatuan, racun perang berkobar menyala, hingga kini belum padam.
-Bumi pun menggelegar bagai guntur.]]
-  },
-  Stage_146932_Name = {
-    Text = "Sarang Naga"
-  },
-  Stage_146933_Desc = {
-    Text = [[
-Itulah akar dan bunga dari taman surga, mahkota segala keinginan di dunia, kelimpahan yang tak pernah habis.
-Minumlah anggur dalam cangkir itu, kau akan melihat hal yang paling kau rindukan.]]
-  },
-  Stage_146933_Name = {Text = "Piala Suci"},
-  Stage_146934_Desc = {
-    Text = [[
-Naga terbangun, kebencian kembali membara. Napas sang beast menyembur dari balik bebatuan, racun perang berkobar menyala, hingga kini belum padam.
-Bumi pun menggelegar bagai guntur.]]
-  },
-  Stage_146934_Name = {
-    Text = "Sarang Naga"
-  },
   Stage_147302_Desc = {
     Text = "Teks sementara"
   },
@@ -5381,16 +4934,2968 @@ Bumi pun menggelegar bagai guntur.]]
     Text = "Teks sementara"
   },
   Stage_148356_Name = {
-    Text = "Kereta Kesukacitaan yang Melaju Cepat·Umum"
+    Text = "Kereta Kesukacitaan yang Melaju Kencang·Normal"
   },
   Stage_148357_Name = {
-    Text = "Kereta Cepat Kesukacitaan·Kesetanan"
+    Text = "Kereta Kesukacitaan yang Melaju Kencang·Kesetanan"
   },
   Stage_148358_Name = {
-    Text = "Kereta Kesukacitaan yang Melaju Keras·Keras"
+    Text = "Kereta Kesukacitaan yang Melaju Kencang·Keras"
+  },
+  Stage_148700_Desc = {
+    Text = [[
+Bumi membentang tanpa batas, dan perjalanan ini pun tiada berujung.
+Satu-satunya hal yang patut disyukuri adalah, di padang belantara yang sunyi ini, bukan hanya ada satu orang yang berjalan sendirian.]]
+  },
+  Stage_148700_Name = {
+    Text = "Ujung Tanah Gersang· enam"
+  },
+  Stage_148701_Desc = {
+    Text = [[
+Bumi membentang tanpa batas, dan perjalanan ini pun tiada berujung.
+Satu-satunya hal yang patut disyukuri adalah, di padang belantara yang sunyi ini, bukan hanya ada satu orang yang berjalan sendirian.]]
+  },
+  Stage_148701_Name = {
+    Text = "Ujung Tanah Gersang·Empat"
+  },
+  Stage_148702_Desc = {
+    Text = [[
+Apakah kau masih ingat di sudut mana kau mencampakkan impian dan janji masa kecilmu?
+Kedatangan yang terlambat pun masih bermakna, setidaknya, bagi jantung itu.]]
+  },
+  Stage_148702_Name = {
+    Text = "Janji Tak Terpenuhi· enam"
+  },
+  Stage_148703_Desc = {
+    Text = [[
+Daging busuk di tanah gersang, jasad yang dibiarkan dipatuk Burung Bangkai, pernahkah ia menjadi kekasih seseorang, atau anak dari seseorang?
+Ia memejamkan mata, berkata pada dirinya sendiri untuk tidak memikirkannya lagi.
+Itu adalah pertanyaan yang jawabannya sudah pasti, pertanyaan yang tak lagi bermakna.]]
+  },
+  Stage_148703_Name = {
+    Text = "Tulang Belulang Sisa Pertempuran· salah satu dari"
+  },
+  Stage_148704_Desc = {
+    Text = "Sering kali, bukan takdir yang mendatangimu, melainkan dirimu yang memilih takdir itu."
+  },
+  Stage_148704_Name = {
+    Text = "Kursi Berbahaya·Kesetanan"
+  },
+  Stage_148705_Desc = {
+    Text = "Sering kali, bukan takdir yang mendatangimu, melainkan dirimu yang memilih takdir itu."
+  },
+  Stage_148705_Name = {
+    Text = "Kursi Berbahaya· ketiga"
+  },
+  Stage_148706_Desc = {
+    Text = [[
+Naga terbangun, kebencian kembali membara. Napas sang beast menyembur dari balik bebatuan, racun perang berkobar menyala, hingga kini belum padam.
+Bumi pun menggelegar bagai guntur.]]
+  },
+  Stage_148706_Name = {
+    Text = "Sarang Naga"
+  },
+  Stage_148707_Desc = {
+    Text = [[
+Bumi membentang tanpa batas, dan perjalanan ini pun tiada berujung.
+Satu-satunya hal yang patut disyukuri adalah, di padang belantara yang sunyi ini, bukan hanya ada satu orang yang berjalan sendirian.]]
+  },
+  Stage_148707_Name = {
+    Text = "Ujung Tanah Gersang·kedua"
+  },
+  Stage_148708_Desc = {
+    Text = "Wahai pahlawan, setelah melalui ribuan rintangan hingga tiba di depan menara, saat sangkakala ditiup, kau tak tahu apakah kemenangan atau kehancuran yang akan dihadapi."
+  },
+  Stage_148708_Name = {
+    Text = "Menara Gelap· lima"
+  },
+  Stage_148709_Desc = {
+    Text = [[
+Apakah kau masih ingat di sudut mana kau mencampakkan impian dan janji masa kecilmu?
+Kedatangan yang terlambat pun masih bermakna, setidaknya, bagi jantung itu.]]
+  },
+  Stage_148709_Name = {
+    Text = "Janji yang Belum Ditepati·kedua"
+  },
+  Stage_148710_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_148710_Name = {
+    Text = "Kembali ke Cahaya· salah satu dari"
+  },
+  Stage_148711_Desc = {
+    Text = [[
+Selalu mendampingi, takkan pernah mengkhianati, ia adalah sahabat sekaligus musuh terbaikmu.
+Kau takkan pernah bisa lepas darinya, sejak lahir hingga ajal menjemput.
+Ia adalah bayanganmu.]]
+  },
+  Stage_148711_Name = {
+    Text = "Godaan Bayangan Siluman· enam"
+  },
+  Stage_148712_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_148712_Name = {
+    Text = "Ksatria Tak Kasatmata· enam"
+  },
+  Stage_148713_Desc = {
+    Text = [[
+Bumi membentang tanpa batas, dan perjalanan ini pun tiada berujung.
+Satu-satunya hal yang patut disyukuri adalah, di padang belantara yang sunyi ini, bukan hanya ada satu orang yang berjalan sendirian.]]
+  },
+  Stage_148713_Name = {
+    Text = "Ujung Tanah Gersang· ketiga"
+  },
+  Stage_148714_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_148714_Name = {
+    Text = "Ksatria Tak Kasatmata· lima"
+  },
+  Stage_148716_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_148716_Name = {
+    Text = "Kembali ke Cahaya· ketiga"
+  },
+  Stage_148717_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_148717_Name = {
+    Text = "Kembali ke Cahaya·Empat"
+  },
+  Stage_148718_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_148718_Name = {
+    Text = "Ksatria Tak Kasat Mata· salah satu dari"
+  },
+  Stage_148719_Desc = {
+    Text = [[
+Sang ksatria melangkah di jalan yang asing, melewati padang dan bukit yang tandus, hanya bayangannya yang menemani.
+Mungkin ia telah lama mati, namun tanpa saksi, ia pun terlupakan.
+Dunia ini begitu sunyi senyap.]]
+  },
+  Stage_148719_Name = {Text = "Makam"},
+  Stage_148720_Desc = {
+    Text = [[
+Apakah kau masih ingat di sudut mana kau mencampakkan impian dan janji masa kecilmu?
+Kedatangan yang terlambat pun masih bermakna, setidaknya, bagi jantung itu.]]
+  },
+  Stage_148720_Name = {
+    Text = "Janji Tak Terpenuhi· lima"
+  },
+  Stage_148721_Desc = {
+    Text = [[
+Daging busuk di tanah gersang, jasad yang dibiarkan dipatuk Burung Bangkai, pernahkah ia menjadi kekasih seseorang, atau anak dari seseorang?
+Ia memejamkan mata, berkata pada dirinya sendiri untuk tidak memikirkannya lagi.
+Itu adalah pertanyaan yang jawabannya sudah pasti, pertanyaan yang tak lagi bermakna.]]
+  },
+  Stage_148721_Name = {
+    Text = "Tulang Belulang Sisa Perang· enam"
+  },
+  Stage_148722_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_148722_Name = {
+    Text = "Ksatria Tak Kasatmata· ketiga"
+  },
+  Stage_148724_Desc = {
+    Text = [[
+Kau bebas memilih siapa yang ingin kau imani, dewa atau iblis.
+Hingga saat kejatuhan tiba, banyak orang baru menyadari:
+Malaikat hanya memandang rendah semua makhluk dari atas, sementara iblis justru kerap berjalan berdampingan bersamamu.]]
+  },
+  Stage_148724_Name = {
+    Text = "Ziarah Menuju Kebencian· ketiga"
+  },
+  Stage_148725_Desc = {
+    Text = [[
+Daging busuk di tanah gersang, jasad yang dibiarkan dipatuk Burung Bangkai, pernahkah ia menjadi kekasih seseorang, atau anak dari seseorang?
+Ia memejamkan mata, berkata pada dirinya sendiri untuk tidak memikirkannya lagi.
+Itu adalah pertanyaan yang jawabannya sudah pasti, pertanyaan yang tak lagi bermakna.]]
+  },
+  Stage_148725_Name = {
+    Text = "Tulang Belulang Sisa Perang·Kesetanan"
+  },
+  Stage_148726_Desc = {
+    Text = [[
+Kau bebas memilih siapa yang ingin kau imani, dewa atau iblis.
+Hingga saat kejatuhan tiba, banyak orang baru menyadari:
+Malaikat hanya memandang rendah semua makhluk dari atas, sementara iblis justru kerap berjalan berdampingan bersamamu.]]
+  },
+  Stage_148726_Name = {
+    Text = "Ziarah Menuju Kebencian· enam"
+  },
+  Stage_148727_Desc = {
+    Text = [[
+Selalu mendampingi, takkan pernah mengkhianati, ia adalah sahabat sekaligus musuh terbaikmu.
+Kau takkan pernah bisa lepas darinya, sejak lahir hingga ajal menjemput.
+Ia adalah bayanganmu.]]
+  },
+  Stage_148727_Name = {
+    Text = "Godaan Bayangan Siluman·Empat"
+  },
+  Stage_148728_Desc = {
+    Text = [[
+Selalu mendampingi, takkan pernah mengkhianati, ia adalah sahabat sekaligus musuh terbaikmu.
+Kau takkan pernah bisa lepas darinya, sejak lahir hingga ajal menjemput.
+Ia adalah bayanganmu.]]
+  },
+  Stage_148728_Name = {
+    Text = "Godaan Bayangan Siluman·Kesetanan"
+  },
+  Stage_148729_Desc = {
+    Text = [[
+Apakah kau masih ingat di sudut mana kau mencampakkan impian dan janji masa kecilmu?
+Kedatangan yang terlambat pun masih bermakna, setidaknya, bagi jantung itu.]]
+  },
+  Stage_148729_Name = {
+    Text = "Janji yang Belum Ditepati· salah satu dari"
+  },
+  Stage_148730_Desc = {
+    Text = "Wahai pahlawan, setelah melalui ribuan rintangan hingga tiba di depan menara, saat sangkakala ditiup, kau tak tahu apakah kemenangan atau kehancuran yang akan dihadapi."
+  },
+  Stage_148730_Name = {
+    Text = "Menara Gelap· salah satu dari"
+  },
+  Stage_148731_Desc = {
+    Text = "Wahai pahlawan, setelah melalui ribuan rintangan hingga tiba di depan menara, saat sangkakala ditiup, kau tak tahu apakah kemenangan atau kehancuran yang akan dihadapi."
+  },
+  Stage_148731_Name = {
+    Text = "Menara Gelap· ketiga"
   },
   Stage_148732_Name = {
-    Text = "Sumpah Ingkar·Tingkat Percobaan Ogier"
+    Text = "Tingkat Uji Coba Ogier: Oathbound"
+  },
+  Stage_148733_Desc = {
+    Text = [[
+Kau bebas memilih siapa yang ingin kau imani, dewa atau iblis.
+Hingga saat kejatuhan tiba, banyak orang baru menyadari:
+Malaikat hanya memandang rendah semua makhluk dari atas, sementara iblis justru kerap berjalan berdampingan bersamamu.]]
+  },
+  Stage_148733_Name = {
+    Text = "Ziarah Menuju Kebencian·kedua"
+  },
+  Stage_148734_Desc = {
+    Text = "Wahai pahlawan, setelah melalui ribuan rintangan hingga tiba di depan menara, saat sangkakala ditiup, kau tak tahu apakah kemenangan atau kehancuran yang akan dihadapi."
+  },
+  Stage_148734_Name = {
+    Text = "Menara Gelap·Kesetanan"
+  },
+  Stage_148735_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_148735_Name = {
+    Text = "Kembali ke Cahaya· lima"
+  },
+  Stage_148736_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_148736_Name = {
+    Text = "Ksatria Tak Kasatmata·Empat"
+  },
+  Stage_148737_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_148737_Name = {
+    Text = "Ksatria Tak Kasatmata·Kesetanan"
+  },
+  Stage_148738_Desc = {
+    Text = "Wahai pahlawan, setelah melalui ribuan rintangan hingga tiba di depan menara, saat sangkakala ditiup, kau tak tahu apakah kemenangan atau kehancuran yang akan dihadapi."
+  },
+  Stage_148738_Name = {
+    Text = "Menara Gelap·Empat"
+  },
+  Stage_148739_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_148739_Name = {
+    Text = "Ksatria Tak Kasat Mata·kedua"
+  },
+  Stage_148740_Desc = {
+    Text = "Hujan deras empat puluh hari empat puluh malam turun ke bumi, kami tidak bisa melanjutkan, namun kami tetap akan melanjutkan."
+  },
+  Stage_148740_Name = {Text = "Ekspedisi"},
+  Stage_148741_Desc = {
+    Text = [[
+Naga terbangun, kebencian kembali membara. Napas sang beast menyembur dari balik bebatuan, racun perang berkobar menyala, hingga kini belum padam.
+Bumi pun menggelegar bagai guntur.]]
+  },
+  Stage_148741_Name = {
+    Text = "Sarang Naga"
+  },
+  Stage_148742_Desc = {
+    Text = "Wahai pahlawan, setelah melalui ribuan rintangan hingga tiba di depan menara, saat sangkakala ditiup, kau tak tahu apakah kemenangan atau kehancuran yang akan dihadapi."
+  },
+  Stage_148742_Name = {
+    Text = "Menara Gelap· enam"
+  },
+  Stage_148743_Desc = {
+    Text = [[
+Apakah kau masih ingat di sudut mana kau mencampakkan impian dan janji masa kecilmu?
+Kedatangan yang terlambat pun masih bermakna, setidaknya, bagi jantung itu.]]
+  },
+  Stage_148743_Name = {
+    Text = "Janji yang Belum Ditepati· ketiga"
+  },
+  Stage_148744_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_148744_Name = {
+    Text = "Kembali ke Cahaya·Kesetanan"
+  },
+  Stage_148745_Desc = {
+    Text = [[
+Apakah kau masih ingat di sudut mana kau mencampakkan impian dan janji masa kecilmu?
+Kedatangan yang terlambat pun masih bermakna, setidaknya, bagi jantung itu.]]
+  },
+  Stage_148745_Name = {
+    Text = "Janji Tak Terpenuhi·Empat"
+  },
+  Stage_148746_Desc = {
+    Text = [[
+Kau bebas memilih siapa yang ingin kau imani, dewa atau iblis.
+Hingga saat kejatuhan tiba, banyak orang baru menyadari:
+Malaikat hanya memandang rendah semua makhluk dari atas, sementara iblis justru kerap berjalan berdampingan bersamamu.]]
+  },
+  Stage_148746_Name = {
+    Text = "Ziarah Menuju Kebencian·Kesetanan"
+  },
+  Stage_148747_Desc = {
+    Text = [[
+Apakah kau masih ingat di sudut mana kau mencampakkan impian dan janji masa kecilmu?
+Kedatangan yang terlambat pun masih bermakna, setidaknya, bagi jantung itu.]]
+  },
+  Stage_148747_Name = {
+    Text = "Janji Tak Terpenuhi·Kesetanan"
+  },
+  Stage_148748_Desc = {
+    Text = [[
+Selalu mendampingi, takkan pernah mengkhianati, ia adalah sahabat sekaligus musuh terbaikmu.
+Kau takkan pernah bisa lepas darinya, sejak lahir hingga ajal menjemput.
+Ia adalah bayanganmu.]]
+  },
+  Stage_148748_Name = {
+    Text = "Godaan Bayangan Siluman·kedua"
+  },
+  Stage_148749_Desc = {
+    Text = "Sering kali, bukan takdir yang mendatangimu, melainkan dirimu yang memilih takdir itu."
+  },
+  Stage_148749_Name = {
+    Text = "Kursi Berbahaya· salah satu dari"
+  },
+  Stage_148750_Desc = {
+    Text = [[
+Selalu mendampingi, takkan pernah mengkhianati, ia adalah sahabat sekaligus musuh terbaikmu.
+Kau takkan pernah bisa lepas darinya, sejak lahir hingga ajal menjemput.
+Ia adalah bayanganmu.]]
+  },
+  Stage_148750_Name = {
+    Text = "Godaan Bayangan Siluman· ketiga"
+  },
+  Stage_148751_Desc = {
+    Text = "Sering kali, bukan takdir yang mendatangimu, melainkan dirimu yang memilih takdir itu."
+  },
+  Stage_148751_Name = {
+    Text = "Kursi Berbahaya· lima"
+  },
+  Stage_148752_Desc = {
+    Text = [[
+Itulah akar dan bunga dari taman surga, mahkota segala keinginan di dunia, kelimpahan yang tak pernah habis.
+Minumlah anggur dalam cangkir itu, kau akan melihat hal yang paling kau rindukan.]]
+  },
+  Stage_148752_Name = {Text = "Piala Suci"},
+  Stage_148753_Desc = {
+    Text = [[
+Daging busuk di tanah gersang, jasad yang dibiarkan dipatuk Burung Bangkai, pernahkah ia menjadi kekasih seseorang, atau anak dari seseorang?
+Ia memejamkan mata, berkata pada dirinya sendiri untuk tidak memikirkannya lagi.
+Itu adalah pertanyaan yang jawabannya sudah pasti, pertanyaan yang tak lagi bermakna.]]
+  },
+  Stage_148753_Name = {
+    Text = "Tulang Belulang Sisa Pertempuran·kedua"
+  },
+  Stage_148754_Desc = {
+    Text = [[
+Selalu mendampingi, takkan pernah mengkhianati, ia adalah sahabat sekaligus musuh terbaikmu.
+Kau takkan pernah bisa lepas darinya, sejak lahir hingga ajal menjemput.
+Ia adalah bayanganmu.]]
+  },
+  Stage_148754_Name = {
+    Text = "Godaan Bayangan Siluman· salah satu dari"
+  },
+  Stage_148755_Desc = {
+    Text = [[
+Selalu mendampingi, takkan pernah mengkhianati, ia adalah sahabat sekaligus musuh terbaikmu.
+Kau takkan pernah bisa lepas darinya, sejak lahir hingga ajal menjemput.
+Ia adalah bayanganmu.]]
+  },
+  Stage_148755_Name = {
+    Text = "Godaan Bayangan Siluman· lima"
+  },
+  Stage_148756_Desc = {
+    Text = [[
+Daging busuk di tanah gersang, jasad yang dibiarkan dipatuk Burung Bangkai, pernahkah ia menjadi kekasih seseorang, atau anak dari seseorang?
+Ia memejamkan mata, berkata pada dirinya sendiri untuk tidak memikirkannya lagi.
+Itu adalah pertanyaan yang jawabannya sudah pasti, pertanyaan yang tak lagi bermakna.]]
+  },
+  Stage_148756_Name = {
+    Text = "Tulang Belulang Sisa Perang· lima"
+  },
+  Stage_148757_Desc = {
+    Text = [[
+Bumi membentang tanpa batas, dan perjalanan ini pun tiada berujung.
+Satu-satunya hal yang patut disyukuri adalah, di padang belantara yang sunyi ini, bukan hanya ada satu orang yang berjalan sendirian.]]
+  },
+  Stage_148757_Name = {
+    Text = "Ujung Tanah Gersang·Kesetanan"
+  },
+  Stage_148758_Desc = {
+    Text = "Wahai pahlawan, setelah melalui ribuan rintangan hingga tiba di depan menara, saat sangkakala ditiup, kau tak tahu apakah kemenangan atau kehancuran yang akan dihadapi."
+  },
+  Stage_148758_Name = {
+    Text = "Menara Gelap·kedua"
+  },
+  Stage_148759_Desc = {
+    Text = [[
+Daging busuk di tanah gersang, jasad yang dibiarkan dipatuk Burung Bangkai, pernahkah ia menjadi kekasih seseorang, atau anak dari seseorang?
+Ia memejamkan mata, berkata pada dirinya sendiri untuk tidak memikirkannya lagi.
+Itu adalah pertanyaan yang jawabannya sudah pasti, pertanyaan yang tak lagi bermakna.]]
+  },
+  Stage_148759_Name = {
+    Text = "Tulang Belulang Sisa Pertempuran·Empat"
+  },
+  Stage_148760_Desc = {
+    Text = "Sering kali, bukan takdir yang mendatangimu, melainkan dirimu yang memilih takdir itu."
+  },
+  Stage_148760_Name = {
+    Text = "Kursi Berbahaya·kedua"
+  },
+  Stage_148761_Desc = {
+    Text = [[
+Kau bebas memilih siapa yang ingin kau imani, dewa atau iblis.
+Hingga saat kejatuhan tiba, banyak orang baru menyadari:
+Malaikat hanya memandang rendah semua makhluk dari atas, sementara iblis justru kerap berjalan berdampingan bersamamu.]]
+  },
+  Stage_148761_Name = {
+    Text = "Ziarah Menuju Kebencian·Empat"
+  },
+  Stage_148762_Desc = {
+    Text = "Sering kali, bukan takdir yang mendatangimu, melainkan dirimu yang memilih takdir itu."
+  },
+  Stage_148762_Name = {
+    Text = "Kursi Berbahaya·Empat"
+  },
+  Stage_148763_Desc = {
+    Text = [[
+Bumi membentang tanpa batas, dan perjalanan ini pun tiada berujung.
+Satu-satunya hal yang patut disyukuri adalah, di padang belantara yang sunyi ini, bukan hanya ada satu orang yang berjalan sendirian.]]
+  },
+  Stage_148763_Name = {
+    Text = "Ujung Tanah Gersang· lima"
+  },
+  Stage_148764_Desc = {
+    Text = "Sering kali, bukan takdir yang mendatangimu, melainkan dirimu yang memilih takdir itu."
+  },
+  Stage_148764_Name = {
+    Text = "Kursi Berbahaya· enam"
+  },
+  Stage_148765_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_148765_Name = {
+    Text = "Kembali ke Cahaya·kedua"
+  },
+  Stage_148766_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_148766_Name = {
+    Text = "Kembali ke Cahaya· enam"
+  },
+  Stage_148767_Desc = {
+    Text = [[
+Naga terbangun, kebencian kembali membara. Napas sang beast menyembur dari balik bebatuan, racun perang berkobar menyala, hingga kini belum padam.
+Bumi pun menggelegar bagai guntur.]]
+  },
+  Stage_148767_Name = {
+    Text = "Sarang Naga"
+  },
+  Stage_148768_Desc = {
+    Text = [[
+Kau bebas memilih siapa yang ingin kau imani, dewa atau iblis.
+Hingga saat kejatuhan tiba, banyak orang baru menyadari:
+Malaikat hanya memandang rendah semua makhluk dari atas, sementara iblis justru kerap berjalan berdampingan bersamamu.]]
+  },
+  Stage_148768_Name = {
+    Text = "Ziarah Menuju Kebencian· lima"
+  },
+  Stage_148769_Desc = {
+    Text = "Putri yang tertimpa musibah diselamatkan oleh seorang ksatria, ini adalah kisah tradisional yang sudah dikenal semua orang."
+  },
+  Stage_148769_Name = {Text = "Putri"},
+  Stage_148770_Desc = {
+    Text = [[
+Kau bebas memilih siapa yang ingin kau imani, dewa atau iblis.
+Hingga saat kejatuhan tiba, banyak orang baru menyadari:
+Malaikat hanya memandang rendah semua makhluk dari atas, sementara iblis justru kerap berjalan berdampingan bersamamu.]]
+  },
+  Stage_148770_Name = {
+    Text = "Ziarah Menuju Kebencian· salah satu dari"
+  },
+  Stage_148771_Desc = {
+    Text = [[
+Daging busuk di tanah gersang, jasad yang dibiarkan dipatuk Burung Bangkai, pernahkah ia menjadi kekasih seseorang, atau anak dari seseorang?
+Ia memejamkan mata, berkata pada dirinya sendiri untuk tidak memikirkannya lagi.
+Itu adalah pertanyaan yang jawabannya sudah pasti, pertanyaan yang tak lagi bermakna.]]
+  },
+  Stage_148771_Name = {
+    Text = "Tulang Belulang Sisa Pertempuran· ketiga"
+  },
+  Stage_148772_Desc = {
+    Text = [[
+Bumi membentang tanpa batas, dan perjalanan ini pun tiada berujung.
+Satu-satunya hal yang patut disyukuri adalah, di padang belantara yang sunyi ini, bukan hanya ada satu orang yang berjalan sendirian.]]
+  },
+  Stage_148772_Name = {
+    Text = "Ujung Tanah Gersang· salah satu dari"
+  },
+  Stage_150901_Desc = {
+    Text = "Pertempuran Simulasi"
+  },
+  Stage_150901_Name = {
+    Text = "Uji Arena Simulasi"
+  },
+  Stage_150977_Desc = {
+    Text = "Khusus untuk pengujian internal"
+  },
+  Stage_150977_Name = {
+    Text = "Lingkungan Uji·Audio Acak"
+  },
+  Stage_151420_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151420_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151421_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151421_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151422_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151422_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151423_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151423_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151424_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151424_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151425_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151425_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151426_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151426_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151427_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151427_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151428_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151428_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151429_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151429_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151430_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151430_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151431_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151431_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151432_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151432_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151433_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151433_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151434_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151434_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151435_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151435_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151436_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151436_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151437_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151437_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151438_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151438_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151439_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151439_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151440_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151440_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151441_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151441_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151442_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151442_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151443_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151443_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151444_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151444_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151445_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151445_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151446_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_151446_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_151778_Desc = {
+    Text = [[
+Para pembunuh yang bersatu, Bulan Merah telah naik tinggi di langit. Bukalah mata kalian dan pastikan satu sama lain masih ada.
+Jilat Darah dari cakar kalian, dan ubahlah hutan yang tenteram ini menjadi tempat penjagalan kalian.
+Sebelum fajar tiba, kalian adalah penguasa mutlak.]]
+  },
+  Stage_151778_Name = {
+    Text = "Para Pembunuh·Kesetanan"
+  },
+  Stage_151779_Desc = {
+    Text = [[
+Diam-diam, diam-diam, jangan biarkan makhluk-makhluk berbahaya itu menemukan tempatmu.
+Penujum adalah urat nadi warga sipil yang baik. Hanya kau yang bisa mendeteksi keberadaan para pembunuh.]]
+  },
+  Stage_151779_Name = {
+    Text = "Sang Penujum· ketiga"
+  },
+  Stage_151780_Desc = {
+    Text = [[
+Malam telah tiba, para pemain.
+Seperti halnya di dunia nyata, peran kita dalam permainan tak pernah ditentukan oleh diri kita sendiri.]]
+  },
+  Stage_151780_Name = {
+    Text = "Malam Tiba, Mata Terpejam·Empat"
+  },
+  Stage_151781_Desc = {
+    Text = [[
+Ksatria yang manis. Ksatria yang mengusung perisai raksasa. Ksatria yang terkikis kegelapan. Ksatria yang hanya mampu melindungi satu orang.
+Bisakah kau mengenali Peri Penyihir yang paling, paling penting bagimu dari balik bayang-bayang tengah malam?]]
+  },
+  Stage_151781_Name = {
+    Text = "Sang Ksatria· lima"
+  },
+  Stage_151782_Desc = {
+    Text = [[
+Ksatria yang manis. Ksatria yang mengusung perisai raksasa. Ksatria yang terkikis kegelapan. Ksatria yang hanya mampu melindungi satu orang.
+Bisakah kau mengenali Peri Penyihir yang paling, paling penting bagimu dari balik bayang-bayang tengah malam?]]
+  },
+  Stage_151782_Name = {
+    Text = "Sang Ksatria· ketiga"
+  },
+  Stage_151783_Desc = {
+    Text = [[
+Penyihir, silakan buka mata. Kau punya sebotol racun dan sebotol penawar, tetapi bilah senjata para pembunuh mengancam di atas kepalamu. Penawar itu tak bisa menyelamatkan nyawamu sendiri.
+Ini racunmu, racun mematikan yang hanya butuh setetes untuk membunuh seseorang.
+Akankah kau menumpahkannya ke pegunungan, sungai, dan aliran air?]]
+  },
+  Stage_151783_Name = {
+    Text = "Sang Penyihir· salah satu dari"
+  },
+  Stage_151784_Desc = {
+    Text = [[
+Para pembunuh yang bersatu, Bulan Merah telah naik tinggi di langit. Bukalah mata kalian dan pastikan satu sama lain masih ada.
+Jilat Darah dari cakar kalian, dan ubahlah hutan yang tenteram ini menjadi tempat penjagalan kalian.
+Sebelum fajar tiba, kalian adalah penguasa mutlak.]]
+  },
+  Stage_151784_Name = {
+    Text = "Para Pembunuh· salah satu dari"
+  },
+  Stage_151785_Desc = {
+    Text = [[
+Malam telah tiba, para pemain.
+Seperti halnya di dunia nyata, peran kita dalam permainan tak pernah ditentukan oleh diri kita sendiri.]]
+  },
+  Stage_151785_Name = {
+    Text = "Malam Tiba, Mata Terpejam· lima"
+  },
+  Stage_151786_Desc = {
+    Text = [[
+Diam-diam, diam-diam, jangan biarkan makhluk-makhluk berbahaya itu menemukan tempatmu.
+Penujum adalah urat nadi warga sipil yang baik. Hanya kau yang bisa mendeteksi keberadaan para pembunuh.]]
+  },
+  Stage_151786_Name = {
+    Text = "Sang Penujum· lima"
+  },
+  Stage_151787_Desc = {
+    Text = [[
+Mungkin kita takkan pernah bertemu lagi.
+Yang membuatnya begitu berharga adalah waktu yang berlalu perlahan saat menunggu.]]
+  },
+  Stage_151787_Name = {Text = "Surat"},
+  Stage_151788_Desc = {
+    Text = "Di hutan kejam ini, tempat yang kuat memangsa yang lemah, selain suara tembakan di saat ajal menjemput, kau tak punya apa-apa."
+  },
+  Stage_151788_Name = {
+    Text = "Sang Pemburu· salah satu dari"
+  },
+  Stage_151789_Desc = {
+    Text = [[
+Penyihir, silakan buka mata. Kau punya sebotol racun dan sebotol penawar, tetapi bilah senjata para pembunuh mengancam di atas kepalamu. Penawar itu tak bisa menyelamatkan nyawamu sendiri.
+Ini racunmu, racun mematikan yang hanya butuh setetes untuk membunuh seseorang.
+Akankah kau menumpahkannya ke pegunungan, sungai, dan aliran air?]]
+  },
+  Stage_151789_Name = {
+    Text = "Sang Penyihir·Kesetanan"
+  },
+  Stage_151790_Desc = {
+    Text = [[
+Wahai arwah tercinta, mari kita bergandengan tangan.
+Di fajar yang baru, kita semua akan kembali ke sungai kehampaan dan melangkah menuju siklus berikutnya.]]
+  },
+  Stage_151790_Name = {
+    Text = "Fajar Telah Tiba· ketiga"
+  },
+  Stage_151791_Desc = {
+    Text = [[
+Para pembunuh yang bersatu, Bulan Merah telah naik tinggi di langit. Bukalah mata kalian dan pastikan satu sama lain masih ada.
+Jilat Darah dari cakar kalian, dan ubahlah hutan yang tenteram ini menjadi tempat penjagalan kalian.
+Sebelum fajar tiba, kalian adalah penguasa mutlak.]]
+  },
+  Stage_151791_Name = {
+    Text = "Para Pembunuh·Empat"
+  },
+  Stage_151792_Desc = {
+    Text = [[
+Diam-diam, diam-diam, jangan biarkan makhluk-makhluk berbahaya itu menemukan tempatmu.
+Penujum adalah urat nadi warga sipil yang baik. Hanya kau yang bisa mendeteksi keberadaan para pembunuh.]]
+  },
+  Stage_151792_Name = {
+    Text = "Sang Penujum·Empat"
+  },
+  Stage_151793_Desc = {
+    Text = "Di hutan kejam ini, tempat yang kuat memangsa yang lemah, selain suara tembakan di saat ajal menjemput, kau tak punya apa-apa."
+  },
+  Stage_151793_Name = {
+    Text = "Sang Pemburu·Kesetanan"
+  },
+  Stage_151794_Desc = {
+    Text = [[
+Malam telah tiba, para pemain.
+Seperti halnya di dunia nyata, peran kita dalam permainan tak pernah ditentukan oleh diri kita sendiri.]]
+  },
+  Stage_151794_Name = {
+    Text = "Malam Tiba, Mata Terpejam· salah satu dari"
+  },
+  Stage_151795_Desc = {
+    Text = [[
+Diam-diam, diam-diam, jangan biarkan makhluk-makhluk berbahaya itu menemukan tempatmu.
+Penujum adalah urat nadi warga sipil yang baik. Hanya kau yang bisa mendeteksi keberadaan para pembunuh.]]
+  },
+  Stage_151795_Name = {
+    Text = "Sang Penujum·kedua"
+  },
+  Stage_151796_Desc = {
+    Text = "Di hutan kejam ini, tempat yang kuat memangsa yang lemah, selain suara tembakan di saat ajal menjemput, kau tak punya apa-apa."
+  },
+  Stage_151796_Name = {
+    Text = "Sang Pemburu· enam"
+  },
+  Stage_151797_Desc = {
+    Text = [[
+Kau menatap topi itu, dan topi itu pun menatapmu.
+Katanya: Gubble?
+Ia tak pernah mengucapkan sepatah kata pun lagi.]]
+  },
+  Stage_151797_Name = {Text = "Gulu Gulu"},
+  Stage_151798_Desc = {
+    Text = [[
+Penyihir, silakan buka mata. Kau punya sebotol racun dan sebotol penawar, tetapi bilah senjata para pembunuh mengancam di atas kepalamu. Penawar itu tak bisa menyelamatkan nyawamu sendiri.
+Ini racunmu, racun mematikan yang hanya butuh setetes untuk membunuh seseorang.
+Akankah kau menumpahkannya ke pegunungan, sungai, dan aliran air?]]
+  },
+  Stage_151798_Name = {
+    Text = "Sang Penyihir·Empat"
+  },
+  Stage_151799_Desc = {
+    Text = [[
+Ia sering merasa dirinya seperti bahan makanan pilihan yang diasinkan dengan cinta.
+Apakah ia melakukannya atas kemauan sendiri? Apakah ia tidak melakukannya atas kemauan sendiri? Apa ia punya pilihan lain?
+Tak seorang pun tahu jawabannya, bahkan Penujum paling berwawasan luas di dunia.]]
+  },
+  Stage_151799_Name = {Text = "Di Aquidan"},
+  Stage_151800_Desc = {
+    Text = [[
+Ksatria yang manis. Ksatria yang mengusung perisai raksasa. Ksatria yang terkikis kegelapan. Ksatria yang hanya mampu melindungi satu orang.
+Bisakah kau mengenali Peri Penyihir yang paling, paling penting bagimu dari balik bayang-bayang tengah malam?]]
+  },
+  Stage_151800_Name = {
+    Text = "Sang Ksatria·Kesetanan"
+  },
+  Stage_151801_Desc = {
+    Text = "Di hutan kejam ini, tempat yang kuat memangsa yang lemah, selain suara tembakan di saat ajal menjemput, kau tak punya apa-apa."
+  },
+  Stage_151801_Name = {
+    Text = "Sang Pemburu·Empat"
+  },
+  Stage_151802_Desc = {
+    Text = [[
+Wahai arwah tercinta, mari kita bergandengan tangan.
+Di fajar yang baru, kita semua akan kembali ke sungai kehampaan dan melangkah menuju siklus berikutnya.]]
+  },
+  Stage_151802_Name = {
+    Text = "Fajar Telah Tiba·Kesetanan"
+  },
+  Stage_151803_Desc = {
+    Text = [[
+Wahai arwah tercinta, mari kita bergandengan tangan.
+Di fajar yang baru, kita semua akan kembali ke sungai kehampaan dan melangkah menuju siklus berikutnya.]]
+  },
+  Stage_151803_Name = {
+    Text = "Fajar Telah Tiba·Empat"
+  },
+  Stage_151804_Desc = {
+    Text = [[
+Malam telah tiba, para pemain.
+Seperti halnya di dunia nyata, peran kita dalam permainan tak pernah ditentukan oleh diri kita sendiri.]]
+  },
+  Stage_151804_Name = {
+    Text = "Malam Tiba, Mata Terpejam· ketiga"
+  },
+  Stage_151805_Desc = {
+    Text = [[
+Malam telah tiba, para pemain.
+Seperti halnya di dunia nyata, peran kita dalam permainan tak pernah ditentukan oleh diri kita sendiri.]]
+  },
+  Stage_151805_Name = {
+    Text = "Malam Tiba, Mata Terpejam· enam"
+  },
+  Stage_151806_Name = {
+    Text = "Tingkat Uji Coba Vivian"
+  },
+  Stage_151807_Desc = {
+    Text = [[
+Para pembunuh yang bersatu, Bulan Merah telah naik tinggi di langit. Bukalah mata kalian dan pastikan satu sama lain masih ada.
+Jilat Darah dari cakar kalian, dan ubahlah hutan yang tenteram ini menjadi tempat penjagalan kalian.
+Sebelum fajar tiba, kalian adalah penguasa mutlak.]]
+  },
+  Stage_151807_Name = {
+    Text = "Para Pembunuh· enam"
+  },
+  Stage_151808_Desc = {
+    Text = [[
+Ksatria yang manis. Ksatria yang mengusung perisai raksasa. Ksatria yang terkikis kegelapan. Ksatria yang hanya mampu melindungi satu orang.
+Bisakah kau mengenali Peri Penyihir yang paling, paling penting bagimu dari balik bayang-bayang tengah malam?]]
+  },
+  Stage_151808_Name = {
+    Text = "Sang Ksatria·kedua"
+  },
+  Stage_151809_Desc = {
+    Text = [[
+Wahai arwah tercinta, mari kita bergandengan tangan.
+Di fajar yang baru, kita semua akan kembali ke sungai kehampaan dan melangkah menuju siklus berikutnya.]]
+  },
+  Stage_151809_Name = {
+    Text = "Fajar Telah Tiba· lima"
+  },
+  Stage_151810_Desc = {
+    Text = [[
+Penyihir, silakan buka mata. Kau punya sebotol racun dan sebotol penawar, tetapi bilah senjata para pembunuh mengancam di atas kepalamu. Penawar itu tak bisa menyelamatkan nyawamu sendiri.
+Ini racunmu, racun mematikan yang hanya butuh setetes untuk membunuh seseorang.
+Akankah kau menumpahkannya ke pegunungan, sungai, dan aliran air?]]
+  },
+  Stage_151810_Name = {
+    Text = "Sang Penyihir· enam"
+  },
+  Stage_151811_Desc = {
+    Text = [[
+Malam telah tiba, para pemain.
+Seperti halnya di dunia nyata, peran kita dalam permainan tak pernah ditentukan oleh diri kita sendiri.]]
+  },
+  Stage_151811_Name = {
+    Text = "Malam Tiba, Mata Terpejam·Kesetanan"
+  },
+  Stage_151812_Desc = {
+    Text = [[
+Apa boleh buat.
+Yang terpenting, cepat-cepatlah tidur nyenyak.]]
+  },
+  Stage_151812_Name = {Text = "Tidur"},
+  Stage_151813_Desc = {
+    Text = [[
+Malam telah tiba, para pemain.
+Seperti halnya di dunia nyata, peran kita dalam permainan tak pernah ditentukan oleh diri kita sendiri.]]
+  },
+  Stage_151813_Name = {
+    Text = "Malam Tiba, Mata Terpejam·kedua"
+  },
+  Stage_151814_Desc = {
+    Text = [[
+Para pembunuh yang bersatu, Bulan Merah telah naik tinggi di langit. Bukalah mata kalian dan pastikan satu sama lain masih ada.
+Jilat Darah dari cakar kalian, dan ubahlah hutan yang tenteram ini menjadi tempat penjagalan kalian.
+Sebelum fajar tiba, kalian adalah penguasa mutlak.]]
+  },
+  Stage_151814_Name = {
+    Text = "Para Pembunuh·kedua"
+  },
+  Stage_151815_Desc = {
+    Text = [[
+Wahai arwah tercinta, mari kita bergandengan tangan.
+Di fajar yang baru, kita semua akan kembali ke sungai kehampaan dan melangkah menuju siklus berikutnya.]]
+  },
+  Stage_151815_Name = {
+    Text = "Fajar Telah Tiba· enam"
+  },
+  Stage_151816_Desc = {
+    Text = "Di hutan kejam ini, tempat yang kuat memangsa yang lemah, selain suara tembakan di saat ajal menjemput, kau tak punya apa-apa."
+  },
+  Stage_151816_Name = {
+    Text = "Sang Pemburu· lima"
+  },
+  Stage_151817_Desc = {
+    Text = [[
+Para pembunuh yang bersatu, Bulan Merah telah naik tinggi di langit. Bukalah mata kalian dan pastikan satu sama lain masih ada.
+Jilat Darah dari cakar kalian, dan ubahlah hutan yang tenteram ini menjadi tempat penjagalan kalian.
+Sebelum fajar tiba, kalian adalah penguasa mutlak.]]
+  },
+  Stage_151817_Name = {
+    Text = "Para Pembunuh· ketiga"
+  },
+  Stage_151818_Desc = {
+    Text = [[
+Ksatria yang manis. Ksatria yang mengusung perisai raksasa. Ksatria yang terkikis kegelapan. Ksatria yang hanya mampu melindungi satu orang.
+Bisakah kau mengenali Peri Penyihir yang paling, paling penting bagimu dari balik bayang-bayang tengah malam?]]
+  },
+  Stage_151818_Name = {
+    Text = "Sang Ksatria·Empat"
+  },
+  Stage_151819_Desc = {
+    Text = [[
+Diam-diam, diam-diam, jangan biarkan makhluk-makhluk berbahaya itu menemukan tempatmu.
+Penujum adalah urat nadi warga sipil yang baik. Hanya kau yang bisa mendeteksi keberadaan para pembunuh.]]
+  },
+  Stage_151819_Name = {
+    Text = "Sang Penujum·Kesetanan"
+  },
+  Stage_151820_Desc = {
+    Text = "Di hutan kejam ini, tempat yang kuat memangsa yang lemah, selain suara tembakan di saat ajal menjemput, kau tak punya apa-apa."
+  },
+  Stage_151820_Name = {
+    Text = "Sang Pemburu· ketiga"
+  },
+  Stage_151821_Desc = {
+    Text = [[
+Wahai arwah tercinta, mari kita bergandengan tangan.
+Di fajar yang baru, kita semua akan kembali ke sungai kehampaan dan melangkah menuju siklus berikutnya.]]
+  },
+  Stage_151821_Name = {
+    Text = "Fajar Telah Tiba·kedua"
+  },
+  Stage_151822_Desc = {
+    Text = [[
+Ksatria yang manis. Ksatria yang mengusung perisai raksasa. Ksatria yang terkikis kegelapan. Ksatria yang hanya mampu melindungi satu orang.
+Bisakah kau mengenali Peri Penyihir yang paling, paling penting bagimu dari balik bayang-bayang tengah malam?]]
+  },
+  Stage_151822_Name = {
+    Text = "Sang Ksatria· enam"
+  },
+  Stage_151823_Desc = {
+    Text = [[
+Ksatria yang manis. Ksatria yang mengusung perisai raksasa. Ksatria yang terkikis kegelapan. Ksatria yang hanya mampu melindungi satu orang.
+Bisakah kau mengenali Peri Penyihir yang paling, paling penting bagimu dari balik bayang-bayang tengah malam?]]
+  },
+  Stage_151823_Name = {
+    Text = "Sang Ksatria· salah satu dari"
+  },
+  Stage_151824_Desc = {
+    Text = [[
+Penyihir, silakan buka mata. Kau punya sebotol racun dan sebotol penawar, tetapi bilah senjata para pembunuh mengancam di atas kepalamu. Penawar itu tak bisa menyelamatkan nyawamu sendiri.
+Ini racunmu, racun mematikan yang hanya butuh setetes untuk membunuh seseorang.
+Akankah kau menumpahkannya ke pegunungan, sungai, dan aliran air?]]
+  },
+  Stage_151824_Name = {
+    Text = "Sang Penyihir· ketiga"
+  },
+  Stage_151825_Desc = {
+    Text = [[
+Wahai arwah tercinta, mari kita bergandengan tangan.
+Di fajar yang baru, kita semua akan kembali ke sungai kehampaan dan melangkah menuju siklus berikutnya.]]
+  },
+  Stage_151825_Name = {
+    Text = "Fajar Telah Tiba· salah satu dari"
+  },
+  Stage_151826_Desc = {
+    Text = [[
+Diam-diam, diam-diam, jangan biarkan makhluk-makhluk berbahaya itu menemukan tempatmu.
+Penujum adalah urat nadi warga sipil yang baik. Hanya kau yang bisa mendeteksi keberadaan para pembunuh.]]
+  },
+  Stage_151826_Name = {
+    Text = "Sang Penujum· salah satu dari"
+  },
+  Stage_151828_Desc = {
+    Text = [[
+Penyihir, silakan buka mata. Kau punya sebotol racun dan sebotol penawar, tetapi bilah senjata para pembunuh mengancam di atas kepalamu. Penawar itu tak bisa menyelamatkan nyawamu sendiri.
+Ini racunmu, racun mematikan yang hanya butuh setetes untuk membunuh seseorang.
+Akankah kau menumpahkannya ke pegunungan, sungai, dan aliran air?]]
+  },
+  Stage_151828_Name = {
+    Text = "Sang Penyihir·kedua"
+  },
+  Stage_151829_Desc = {
+    Text = "Di hutan kejam ini, tempat yang kuat memangsa yang lemah, selain suara tembakan di saat ajal menjemput, kau tak punya apa-apa."
+  },
+  Stage_151829_Name = {
+    Text = "Sang Pemburu·kedua"
+  },
+  Stage_151830_Desc = {
+    Text = "Kita selalu ingin menemukan cara untuk menang dengan pasti, tetapi tak pernah terpikir bahwa cara itulah yang mungkin menyebabkan kekalahan."
+  },
+  Stage_151830_Name = {
+    Text = "Tujuh Gereja"
+  },
+  Stage_151831_Desc = {
+    Text = [[
+Para pembunuh yang bersatu, Bulan Merah telah naik tinggi di langit. Bukalah mata kalian dan pastikan satu sama lain masih ada.
+Jilat Darah dari cakar kalian, dan ubahlah hutan yang tenteram ini menjadi tempat penjagalan kalian.
+Sebelum fajar tiba, kalian adalah penguasa mutlak.]]
+  },
+  Stage_151831_Name = {
+    Text = "Para Pembunuh· lima"
+  },
+  Stage_151832_Desc = {
+    Text = [[
+Penyihir, silakan buka mata. Kau punya sebotol racun dan sebotol penawar, tetapi bilah senjata para pembunuh mengancam di atas kepalamu. Penawar itu tak bisa menyelamatkan nyawamu sendiri.
+Ini racunmu, racun mematikan yang hanya butuh setetes untuk membunuh seseorang.
+Akankah kau menumpahkannya ke pegunungan, sungai, dan aliran air?]]
+  },
+  Stage_151832_Name = {
+    Text = "Sang Penyihir· lima"
+  },
+  Stage_151833_Desc = {
+    Text = [[
+Diam-diam, diam-diam, jangan biarkan makhluk-makhluk berbahaya itu menemukan tempatmu.
+Penujum adalah urat nadi warga sipil yang baik. Hanya kau yang bisa mendeteksi keberadaan para pembunuh.]]
+  },
+  Stage_151833_Name = {
+    Text = "Sang Penujum· enam"
+  },
+  Stage_152428_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_152428_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_152429_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_152429_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_152430_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_152430_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_152431_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_152431_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_152432_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_152432_Name = {
+    Text = "Teks sementara"
+  },
+  Stage_152720_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_152720_Name = {
+    Text = "Kembali ke Cahaya·Empat"
+  },
+  Stage_152721_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_152721_Name = {
+    Text = "Kembali ke Cahaya· enam"
+  },
+  Stage_152722_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_152722_Name = {
+    Text = "Ksatria Tak Kasatmata·Kesetanan"
+  },
+  Stage_152723_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_152723_Name = {
+    Text = "Kembali ke Cahaya·Kesetanan"
+  },
+  Stage_152724_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_152724_Name = {
+    Text = "Ksatria Tak Kasatmata· enam"
+  },
+  Stage_152725_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_152725_Name = {
+    Text = "Ksatria Tak Kasat Mata·kedua"
+  },
+  Stage_152726_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_152726_Name = {
+    Text = "Kembali ke Cahaya· lima"
+  },
+  Stage_152727_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_152727_Name = {
+    Text = "Ksatria Tak Kasatmata·Empat"
+  },
+  Stage_152728_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_152728_Name = {
+    Text = "Kembali ke Cahaya·kedua"
+  },
+  Stage_152729_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_152729_Name = {
+    Text = "Ksatria Tak Kasatmata· lima"
+  },
+  Stage_152730_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_152730_Name = {
+    Text = "Kembali ke Cahaya· salah satu dari"
+  },
+  Stage_152731_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_152731_Name = {
+    Text = "Ksatria Tak Kasat Mata· salah satu dari"
+  },
+  Stage_152732_Desc = {
+    Text = [[
+Kerap kali di akhir hayat, manusia baru dapat melihat cahaya sejati.
+Mereka melihat, jauh di lubuk ilusi yang menyilaukan itu, sosok diri mereka semasa kecil muncul perlahan.]]
+  },
+  Stage_152732_Name = {
+    Text = "Kembali ke Cahaya· ketiga"
+  },
+  Stage_152733_Desc = {
+    Text = [[
+Ksatria sejatinya adalah sesuatu yang tak pernah ada, hanya kesetiaan, keberanian, dan kebajikan yang memberikannya wujud.
+Ketika kisah akhirnya mencapai penghujung, dan kerajaan terakhir yang masih memiliki ksatria pun musnah, tak ada lagi sebutan sekuno itu di dunia.
+Mungkin, ksatria yang tak bernoda, sejak awal memang tak berwujud...]]
+  },
+  Stage_152733_Name = {
+    Text = "Ksatria Tak Kasatmata· ketiga"
+  },
+  Stage_153176_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153177_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153177_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153178_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153178_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153179_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153179_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153180_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153181_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153181_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153182_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153183_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153183_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153184_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153185_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153185_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153369_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153369_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153370_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153371_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153372_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153372_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153373_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153374_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153374_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153375_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153376_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153377_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153377_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153378_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153379_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153379_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153380_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153380_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153381_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153382_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153382_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153383_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153384_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153385_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153385_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153386_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153386_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153387_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153387_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153388_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153389_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153389_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153390_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153391_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153392_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153392_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153393_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153393_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153394_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153394_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153395_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153396_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153396_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153397_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153398_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153399_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153400_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153400_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153401_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153401_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153402_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153403_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153403_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153404_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153404_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153405_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153405_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153406_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153406_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153407_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153407_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153408_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153408_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153409_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153409_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153410_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153411_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153412_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153413_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153414_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153414_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153415_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153415_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153416_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153416_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153417_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153417_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153418_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153419_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153419_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153420_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153420_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153421_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153421_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153422_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153423_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153424_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153425_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153425_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153426_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153427_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153427_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153428_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153429_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153430_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153430_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153431_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153432_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153432_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153433_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153433_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153434_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153434_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153435_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153435_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153436_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153436_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153437_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153438_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153439_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153440_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153440_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153441_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153442_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153443_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153443_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153444_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153445_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153446_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153446_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153447_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153448_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153448_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153449_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153450_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153450_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153451_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153451_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153452_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153453_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153453_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153454_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153455_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153455_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153456_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153456_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153457_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153457_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153458_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153459_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153459_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153460_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153461_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153461_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153462_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153463_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153464_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153465_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153466_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153467_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153468_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153469_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153470_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153470_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153471_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153472_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153473_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153473_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153474_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153474_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153475_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153475_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153476_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153476_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153477_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153477_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153478_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153478_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153479_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153479_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153480_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153480_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153481_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153481_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153482_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153483_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153483_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153484_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153484_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153485_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153486_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153486_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153487_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153487_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153488_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153488_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153489_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153490_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153491_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153491_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153492_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153492_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153493_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153493_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153494_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153494_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153495_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153496_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153497_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153497_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153498_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153499_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153500_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153500_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153501_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153501_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153502_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153502_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153503_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153503_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153504_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153504_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153505_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153506_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153507_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153507_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153508_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153509_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153509_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153510_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153510_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153511_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153511_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153512_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153512_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153513_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153514_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153514_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153515_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153515_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153516_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153517_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153517_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153518_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153518_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153519_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153520_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153521_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153521_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153522_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153522_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153523_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153523_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153524_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153525_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153526_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153526_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153527_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153527_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153528_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153529_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153529_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153530_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153530_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153531_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153532_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153532_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153533_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153533_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153534_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153535_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153536_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153536_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153537_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153537_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153538_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153539_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153539_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153540_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153541_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153542_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153542_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153543_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153543_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153544_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153544_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153545_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153546_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153547_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153547_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153548_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153549_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153550_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153550_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153551_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153552_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153552_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153553_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153554_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153555_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153555_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153556_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153557_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153557_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153558_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153558_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153559_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153560_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153560_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153561_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153561_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153562_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153563_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153563_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153564_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153564_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153565_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153566_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153566_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153567_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153567_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153568_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153568_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153569_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153570_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153570_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153571_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153571_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153572_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153572_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153573_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153573_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153574_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153575_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153575_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153576_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153576_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153577_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153577_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153578_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153578_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153579_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153579_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153580_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153581_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153581_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153582_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153582_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153583_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153583_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153584_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153585_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153585_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153586_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153587_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153587_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153588_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153588_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153589_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153590_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153591_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153591_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153592_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153593_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153593_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153594_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153594_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153595_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153595_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153596_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153596_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153597_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153597_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153598_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153599_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153599_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153600_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153601_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153601_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153602_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153603_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153604_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153605_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153605_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153606_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153606_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153607_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153607_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153608_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153609_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153609_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153610_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153611_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153611_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153612_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153612_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153613_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153613_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153614_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153615_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153615_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153616_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153616_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153617_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153617_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153618_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153618_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153619_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153619_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153620_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153620_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153621_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153621_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153622_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153622_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153623_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153623_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153624_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153624_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153625_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153626_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153626_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153627_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153627_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153628_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153628_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153629_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153629_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153630_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153631_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153631_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153632_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153632_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153633_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153634_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153634_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153635_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153636_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153636_Name = {
+    Text = "Zona Terlarang Kelima·Tingkat Bahaya SSS"
+  },
+  Stage_153637_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153638_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153639_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153639_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153640_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153640_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153641_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153641_Name = {
+    Text = "Zona Terlarang Ketiga·Tingkat Bahaya SSS"
+  },
+  Stage_153642_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153642_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153643_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153643_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153644_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153645_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153645_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153646_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153646_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153647_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153647_Name = {
+    Text = "Zona Terlarang Pertama·Tingkat Bahaya SSS"
+  },
+  Stage_153648_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153649_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153649_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153650_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153651_Name = {
+    Text = "Zona Terlarang Kedua·@4"
+  },
+  Stage_153652_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153652_Name = {
+    Text = "Zona Terlarang Keempat·Tingkat Bahaya SSS"
+  },
+  Stage_153653_Name = {
+    Text = "Zona Terlarang Ketiga·@4"
+  },
+  Stage_153654_Name = {
+    Text = "Zona Terlarang Pertama·@4"
+  },
+  Stage_153655_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153655_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153656_Desc = {
+    Text = "Batas antara dunia fana dan jurang masih terus runtuh, apa yang ditelan oleh Gelombang Hitam bukan lagi sekadar raga. Gelombang Hitam bergolak, memenjarakan dan menyeret Gnosis para penyusup, bersama-sama terjerumus ke dalam pemusnahan abadi."
+  },
+  Stage_153656_Name = {
+    Text = "Zona Terlarang Kedua·Tingkat Bahaya SSS"
+  },
+  Stage_153657_Desc = {
+    Text = "@1@3@2@4@3@1@2@4@4@1@3@2@1@4@2@3"
+  },
+  Stage_153657_Name = {
+    Text = "Zona Terlarang Kelima·@4"
+  },
+  Stage_153658_Name = {
+    Text = "Zona Terlarang Keempat·@4"
+  },
+  Stage_153768_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153768_Name = {
+    Text = "Binatang Terkurung·kedua"
+  },
+  Stage_153769_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153769_Name = {
+    Text = "Binatang Terkurung· ketiga"
+  },
+  Stage_153770_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153770_Name = {
+    Text = "Aula Pembantaian· enam"
+  },
+  Stage_153771_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153771_Name = {
+    Text = "Persembahan Menghadap· salah satu dari"
+  },
+  Stage_153772_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153772_Name = {
+    Text = "Binatang Terkurung·Kesetanan"
+  },
+  Stage_153773_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153773_Name = {
+    Text = "Mahkota Nafsu Kekuasaan· ketiga"
+  },
+  Stage_153774_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153774_Name = {
+    Text = "Persembahan Menghadap·Kesetanan"
+  },
+  Stage_153775_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153775_Name = {
+    Text = "Cermin Tanpa Wajah· salah satu dari"
+  },
+  Stage_153776_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153776_Name = {
+    Text = "Cermin Tanpa Wajah· enam"
+  },
+  Stage_153777_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153777_Name = {
+    Text = "Cermin Tanpa Wajah·Kesetanan"
+  },
+  Stage_153778_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153778_Name = {
+    Text = "Aula Pembantaian· ketiga"
+  },
+  Stage_153779_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153779_Name = {
+    Text = "Mahkota Nafsu Kekuasaan· salah satu dari"
+  },
+  Stage_153780_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153780_Name = {
+    Text = "Persembahan Menghadap·kedua"
+  },
+  Stage_153781_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153781_Name = {
+    Text = "Persembahan Menghadap· enam"
+  },
+  Stage_153782_Name = {
+    Text = "Tulu: Sovereign Tingkat Uji Coba"
+  },
+  Stage_153783_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153783_Name = {
+    Text = "Aula Pembantaian·kedua"
+  },
+  Stage_153784_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153784_Name = {
+    Text = "Mahkota Nafsu Kekuasaan·kedua"
+  },
+  Stage_153785_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153785_Name = {
+    Text = "Binatang Terkurung·Empat"
+  },
+  Stage_153786_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153786_Name = {
+    Text = "Mahkota Nafsu Kekuasaan·Kesetanan"
+  },
+  Stage_153787_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153787_Name = {
+    Text = "Mahkota Nafsu Kekuasaan· enam"
+  },
+  Stage_153788_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153788_Name = {
+    Text = "Aula Pembantaian· salah satu dari"
+  },
+  Stage_153790_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153790_Name = {
+    Text = "Mahkota Nafsu Kekuasaan· lima"
+  },
+  Stage_153791_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153791_Name = {
+    Text = "Aula Pembantaian·Kesetanan"
+  },
+  Stage_153792_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153792_Name = {
+    Text = "Persembahan Menghadap· lima"
+  },
+  Stage_153793_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153793_Name = {
+    Text = "Binatang Terkurung· salah satu dari"
+  },
+  Stage_153794_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153794_Name = {
+    Text = "Cermin Tanpa Wajah· lima"
+  },
+  Stage_153795_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153795_Name = {
+    Text = "Persembahan Menghadap· ketiga"
+  },
+  Stage_153796_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153796_Name = {
+    Text = "Aula Pembantaian·Empat"
+  },
+  Stage_153797_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153797_Name = {
+    Text = "Cermin Tanpa Wajah· ketiga"
+  },
+  Stage_153798_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153798_Name = {
+    Text = "Cermin Tanpa Wajah·Empat"
+  },
+  Stage_153799_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153799_Name = {
+    Text = "Binatang Terkurung· lima"
+  },
+  Stage_153800_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153800_Name = {
+    Text = "Binatang Terkurung· enam"
+  },
+  Stage_153801_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153801_Name = {
+    Text = "Aula Pembantaian· lima"
+  },
+  Stage_153802_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153802_Name = {
+    Text = "Cermin Tanpa Wajah·kedua"
+  },
+  Stage_153803_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153803_Name = {
+    Text = "Mahkota Nafsu Kekuasaan·Empat"
+  },
+  Stage_153804_Desc = {
+    Text = "Teks sementara"
+  },
+  Stage_153804_Name = {
+    Text = "Persembahan Menghadap·Empat"
   },
   Stage_20089_Desc = {
     Text = "Dia telah menepati janjinya, akhirnya kalian bisa pulang bersama."
@@ -9793,40 +12298,40 @@ Akar muda adalah petualangan yang penuh keberanian.
   },
   Stage_49326_Desc = {
     Text = [[
-Tunas yang muncul adalah percobaan yang penuh keraguan.
-Tunas hijau yang lembut diam-diam menembus tanah yang keras, menyambut tantangan yang tidak diketahui.]]
+Bertunas adalah percobaan yang lugu.
+Tunas hijau yang rapuh menembus tanah keras dalam keheningan, menyambut ujian yang tak diketahui.]]
   },
   Stage_49326_Name = {
     Text = "Tunas·Bisikan Pertama"
   },
   Stage_49327_Desc = {
     Text = [[
-Tunas yang muncul adalah percobaan yang penuh keraguan.
-Tunas hijau yang lembut diam-diam menembus tanah yang keras, menyambut tantangan yang tidak diketahui.]]
+Bertunas adalah percobaan yang lugu.
+Tunas hijau yang rapuh menembus tanah keras dalam keheningan, menyambut ujian yang tak diketahui.]]
   },
   Stage_49327_Name = {
     Text = "Tunas·Bisikan Kedua"
   },
   Stage_49328_Desc = {
     Text = [[
-Tunas yang muncul adalah percobaan yang penuh keraguan.
-Tunas hijau yang lembut diam-diam menembus tanah yang keras, menyambut tantangan yang tidak diketahui.]]
+Bertunas adalah percobaan yang lugu.
+Tunas hijau yang rapuh menembus tanah keras dalam keheningan, menyambut ujian yang tak diketahui.]]
   },
   Stage_49328_Name = {
     Text = "Tunas·Bisikan Ketiga"
   },
   Stage_49329_Desc = {
     Text = [[
-Tunas yang muncul adalah percobaan yang penuh keraguan.
-Tunas hijau yang lembut diam-diam menembus tanah yang keras, menyambut tantangan yang tidak diketahui.]]
+Bertunas adalah percobaan yang lugu.
+Tunas hijau yang rapuh menembus tanah keras dalam keheningan, menyambut ujian yang tak diketahui.]]
   },
   Stage_49329_Name = {
     Text = "Tunas·Bisikan Keempat"
   },
   Stage_49330_Desc = {
     Text = [[
-Tunas yang muncul adalah percobaan yang penuh keraguan.
-Tunas hijau yang lembut diam-diam menembus tanah yang keras, menyambut tantangan yang tidak diketahui.]]
+Bertunas adalah percobaan yang lugu.
+Tunas hijau yang rapuh menembus tanah keras dalam keheningan, menyambut ujian yang tak diketahui.]]
   },
   Stage_49330_Name = {
     Text = "Tunas·Bisikan Kelima"
@@ -14036,30 +16541,30 @@ Teori estetika klasik menjelaskan hal ini sebagai berikut.]]
   },
   Stage_55551_Desc = {
     Text = [[
-Gunung salju ini memiliki kehidupan, di antara pegunungan bergema suara raungan. Itu adalah panggilan untuk putrinya. 
-Ayo cepat, ayo cepat. 
-Apakah putri yang mendekati ibu, atau ibu yang mendekati putri? 
-Di puncak gunung salju, dua lambung kosong akhirnya bertemu.]]
+Gunung salju ini bernyawa. Lolongan angin yang menggema di antara pegunungan adalah panggilannya kepada putrinya.
+Datanglah, datanglah.
+Apakah sang putri berjalan menuju ibunya, atau sang ibu yang berjalan menuju putrinya?
+Di puncak gunung salju, dua lambung yang hampa akhirnya bertemu.]]
   },
   Stage_55551_Name = {
     Text = "Lihat Gunung·Bagian Tiga"
   },
   Stage_55552_Desc = {
     Text = [[
-Gunung salju ini memiliki kehidupan, di antara pegunungan bergema suara raungan. Itu adalah panggilan untuk putrinya. 
-Ayo cepat, ayo cepat. 
-Apakah putri yang mendekati ibu, atau ibu yang mendekati putri? 
-Di puncak gunung salju, dua lambung kosong akhirnya bertemu.]]
+Gunung salju ini bernyawa. Lolongan angin yang menggema di antara pegunungan adalah panggilannya kepada putrinya.
+Datanglah, datanglah.
+Apakah sang putri berjalan menuju ibunya, atau sang ibu yang berjalan menuju putrinya?
+Di puncak gunung salju, dua lambung yang hampa akhirnya bertemu.]]
   },
   Stage_55552_Name = {
     Text = "Lihat Gunung·Dua"
   },
   Stage_55553_Desc = {
     Text = [[
-Gunung salju ini memiliki kehidupan, di antara pegunungan bergema suara raungan. Itu adalah panggilan untuk putrinya. 
-Ayo cepat, ayo cepat. 
-Apakah putri yang mendekati ibu, atau ibu yang mendekati putri? 
-Di puncak gunung salju, dua lambung kosong akhirnya bertemu.]]
+Gunung salju ini bernyawa. Lolongan angin yang menggema di antara pegunungan adalah panggilannya kepada putrinya.
+Datanglah, datanglah.
+Apakah sang putri berjalan menuju ibunya, atau sang ibu yang berjalan menuju putrinya?
+Di puncak gunung salju, dua lambung yang hampa akhirnya bertemu.]]
   },
   Stage_55553_Name = {
     Text = "Lihat Gunung · Bagian Satu"
@@ -14076,10 +16581,10 @@ Sebuah Benih yang tak kenal menyerah segera berkecambah di puncak gunung.]]
   },
   Stage_55555_Desc = {
     Text = [[
-Gunung salju ini memiliki kehidupan, di antara pegunungan bergema suara raungan. Itu adalah panggilan untuk putrinya. 
-Ayo cepat, ayo cepat. 
-Apakah putri yang mendekati ibu, atau ibu yang mendekati putri? 
-Di puncak gunung salju, dua lambung kosong akhirnya bertemu.]]
+Gunung salju ini bernyawa. Lolongan angin yang menggema di antara pegunungan adalah panggilannya kepada putrinya.
+Datanglah, datanglah.
+Apakah sang putri berjalan menuju ibunya, atau sang ibu yang berjalan menuju putrinya?
+Di puncak gunung salju, dua lambung yang hampa akhirnya bertemu.]]
   },
   Stage_55555_Name = {
     Text = "Lihat Gunung·Kegilaan"
@@ -14087,30 +16592,30 @@ Di puncak gunung salju, dua lambung kosong akhirnya bertemu.]]
   Stage_55555_StageInitStateText = {Text = "Pembiakan"},
   Stage_55556_Desc = {
     Text = [[
-Gunung salju ini memiliki kehidupan, di antara pegunungan bergema suara raungan. Itu adalah panggilan untuk putrinya. 
-Ayo cepat, ayo cepat. 
-Apakah putri yang mendekati ibu, atau ibu yang mendekati putri? 
-Di puncak gunung salju, dua lambung kosong akhirnya bertemu.]]
+Gunung salju ini bernyawa. Lolongan angin yang menggema di antara pegunungan adalah panggilannya kepada putrinya.
+Datanglah, datanglah.
+Apakah sang putri berjalan menuju ibunya, atau sang ibu yang berjalan menuju putrinya?
+Di puncak gunung salju, dua lambung yang hampa akhirnya bertemu.]]
   },
   Stage_55556_Name = {
     Text = "Lihat Gunung·Enam"
   },
   Stage_55557_Desc = {
     Text = [[
-Gunung salju ini memiliki kehidupan, di antara pegunungan bergema suara raungan. Itu adalah panggilan untuk putrinya. 
-Ayo cepat, ayo cepat. 
-Apakah putri yang mendekati ibu, atau ibu yang mendekati putri? 
-Di puncak gunung salju, dua lambung kosong akhirnya bertemu.]]
+Gunung salju ini bernyawa. Lolongan angin yang menggema di antara pegunungan adalah panggilannya kepada putrinya.
+Datanglah, datanglah.
+Apakah sang putri berjalan menuju ibunya, atau sang ibu yang berjalan menuju putrinya?
+Di puncak gunung salju, dua lambung yang hampa akhirnya bertemu.]]
   },
   Stage_55557_Name = {
     Text = "Lihat Gunung·Bagian Kelima"
   },
   Stage_55558_Desc = {
     Text = [[
-Gunung salju ini memiliki kehidupan, di antara pegunungan bergema suara raungan. Itu adalah panggilan untuk putrinya. 
-Ayo cepat, ayo cepat. 
-Apakah putri yang mendekati ibu, atau ibu yang mendekati putri? 
-Di puncak gunung salju, dua lambung kosong akhirnya bertemu.]]
+Gunung salju ini bernyawa. Lolongan angin yang menggema di antara pegunungan adalah panggilannya kepada putrinya.
+Datanglah, datanglah.
+Apakah sang putri berjalan menuju ibunya, atau sang ibu yang berjalan menuju putrinya?
+Di puncak gunung salju, dua lambung yang hampa akhirnya bertemu.]]
   },
   Stage_55558_Name = {
     Text = "Lihat Gunung·Bagian Keempat"
@@ -19697,16 +22202,16 @@ Semakin ekstrem dan keras lingkungannya, semakin cepat persaingan untuk bertahan
   Stage_70105_StageInitStateText = {Text = "Pembiakan"},
   Stage_70106_Desc = {
     Text = [[
-Tunas yang muncul adalah percobaan yang penuh keraguan.
-Tunas hijau yang lembut diam-diam menembus tanah yang keras, menyambut tantangan yang tidak diketahui.]]
+Bertunas adalah percobaan yang lugu.
+Tunas hijau yang rapuh menembus tanah keras dalam keheningan, menyambut ujian yang tak diketahui.]]
   },
   Stage_70106_Name = {
     Text = "Tunas·Bisikan Enam"
   },
   Stage_70107_Desc = {
     Text = [[
-Tunas yang muncul adalah percobaan yang penuh keraguan.
-Tunas hijau yang lembut diam-diam menembus tanah yang keras, menyambut tantangan yang tidak diketahui.]]
+Bertunas adalah percobaan yang lugu.
+Tunas hijau yang rapuh menembus tanah keras dalam keheningan, menyambut ujian yang tak diketahui.]]
   },
   Stage_70107_Name = {
     Text = "Tunas·Gumaman Kegilaan"
@@ -23390,8 +25895,8 @@ Serta membawakan kematian besar mereka.]]
   },
   Stage_7649_Desc = {
     Text = [[
-Londinium terkenal dengan peradaban industri yang gemilang, serta kabut tebal berwarna abu-abu timah yang menyelimuti wilayah perkotaan. 
- Kabut tersebut ada di mana-mana, dan bagi para pejalan kaki, kabut lebih terasa seperti ketidaknyamanan yang kebetulan dan tanpa makna.]]
+Londinium terkenal dengan peradaban industrinya yang gemilang, serta kabut tebal kelabu timah yang menyelimuti perkotaan.
+Kabut ada di mana-mana, dan bagi orang-orang yang melintas, ini lebih terasa seperti ketidaknyamanan yang kebetulan dan tak berarti.]]
   },
   Stage_7649_Name = {
     Text = "Ibu Kota Kabut Misterius II"
@@ -26448,8 +28953,8 @@ Mereka seperti penyihir yang sulit dipahami, melanglang di celah-celah waktu dan
   },
   Stage_7864_Desc = {
     Text = [[
-Londinium terkenal dengan peradaban industri yang gemilang, serta kabut tebal berwarna abu-abu timah yang menyelimuti wilayah perkotaan. 
- Kabut tersebut ada di mana-mana, dan bagi para pejalan kaki, kabut lebih terasa seperti ketidaknyamanan yang kebetulan dan tanpa makna.]]
+Londinium terkenal dengan peradaban industrinya yang gemilang, serta kabut tebal kelabu timah yang menyelimuti perkotaan.
+Kabut ada di mana-mana, dan bagi orang-orang yang melintas, ini lebih terasa seperti ketidaknyamanan yang kebetulan dan tak berarti.]]
   },
   Stage_7864_Name = {
     Text = "Ibu Kota Kabut Misterius I"
@@ -26505,9 +29010,6 @@ Kamu terlelap dalam keheningan malam,
   },
   Stage_7872_Name = {
     Text = "Benih Takdir"
-  },
-  Stage_78738_Name = {
-    Text = "Level Demo Tuan Genesis yang Tertidur"
   },
   Stage_7873_Desc = {
     Text = [[
@@ -27592,8 +30094,8 @@ Kamu terlelap dalam keheningan malam,
   Stage_7984_Name = {Text = "Ruang"},
   Stage_7985_Desc = {
     Text = [[
-Londinium terkenal dengan peradaban industri yang gemilang, serta kabut tebal berwarna abu-abu timah yang menyelimuti wilayah perkotaan. 
- Kabut tersebut ada di mana-mana, dan bagi para pejalan kaki, kabut lebih terasa seperti ketidaknyamanan yang kebetulan dan tanpa makna.]]
+Londinium terkenal dengan peradaban industrinya yang gemilang, serta kabut tebal kelabu timah yang menyelimuti perkotaan.
+Kabut ada di mana-mana, dan bagi orang-orang yang melintas, ini lebih terasa seperti ketidaknyamanan yang kebetulan dan tak berarti.]]
   },
   Stage_7985_Name = {
     Text = "Ibu Kota Kabut Misterius III"
@@ -29429,8 +31931,8 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   },
   Stage_8161_Desc = {
     Text = [[
-Londinium terkenal dengan peradaban industri yang gemilang, serta kabut tebal berwarna abu-abu timah yang menyelimuti wilayah perkotaan. 
- Kabut tersebut ada di mana-mana, dan bagi para pejalan kaki, kabut lebih terasa seperti ketidaknyamanan yang kebetulan dan tanpa makna.]]
+Londinium terkenal dengan peradaban industrinya yang gemilang, serta kabut tebal kelabu timah yang menyelimuti perkotaan.
+Kabut ada di mana-mana, dan bagi orang-orang yang melintas, ini lebih terasa seperti ketidaknyamanan yang kebetulan dan tak berarti.]]
   },
   Stage_8161_Name = {
     Text = "Ibu Kota Kabut Misterius IV"
@@ -29552,7 +32054,7 @@ Melalui patung gading itu, pandangannya menurunkan ke dunia ini.
 Sejak itu, kita semua terhanyut dalam kehendaknya.]]
   },
   Stage_81758_Name = {
-    Text = "Tatapan Suci"
+    Text = "Tatapan Ikon Suci"
   },
   Stage_81759_Desc = {
     Text = [[
@@ -29651,10 +32153,10 @@ Tidak perlu panik, itu hanya suara darahmu yang terbangun.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat I"
   },
   Stage_81787_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81787_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_81788_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -29663,10 +32165,10 @@ Tidak perlu panik, itu hanya suara darahmu yang terbangun.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat I"
   },
   Stage_81789_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81789_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_8178_Desc = {
     Text = "Manusia mengubah dunia dengan kehendak mereka sendiri, dan juga mengubah diri mereka sendiri dengan kehendak yang sama."
@@ -29709,28 +32211,28 @@ Tidak perlu panik, itu hanya suara darahmu yang terbangun.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat I"
   },
   Stage_81796_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81796_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_81797_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81797_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_81798_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81798_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_81799_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81799_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_8179_Desc = {
     Text = "Kerajaan-Nya adalah cangkang alam semesta, dan Keinginan-Nya tanpa batas."
@@ -29739,10 +32241,10 @@ Tidak perlu panik, itu hanya suara darahmu yang terbangun.]]
     Text = "Sarang Cacing IV"
   },
   Stage_81800_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81800_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_81801_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -29842,6 +32344,30 @@ Mereka melangkah mengikuti ritme kuno, menari mengikuti suara seruling yang bera
   Stage_81815_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat I"
   },
+  Stage_81816_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81816_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_81817_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81817_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_81818_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81818_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_81819_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81819_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
   Stage_8181_Desc = {
     Text = [[
 "Itulah satu-satunya, itulah segalanya, itulah harapan yang membuka pintu kebenaran."
@@ -29851,6 +32377,12 @@ Serta membawakan kematian besar mereka.]]
   Stage_8181_Name = {
     Text = "Penyelaman Ilusi III"
   },
+  Stage_81820_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81820_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
   Stage_81821_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
@@ -29858,31 +32390,31 @@ Serta membawakan kematian besar mereka.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat III"
   },
   Stage_81822_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81822_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
   },
   Stage_81823_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81823_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
   },
   Stage_81824_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81824_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
   },
   Stage_81825_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81825_Name = {
     Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
   },
   Stage_81826_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81826_Name = {
     Text = "Efek-d regional terlarang·Gelombang 1·Normal"
@@ -29930,28 +32462,28 @@ Serta membawakan kematian besar mereka.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat IV"
   },
   Stage_81833_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81833_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_81834_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81834_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_81835_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81835_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_81836_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81836_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_81837_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -29960,16 +32492,16 @@ Serta membawakan kematian besar mereka.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat III"
   },
   Stage_81838_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81838_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_81839_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81839_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_8183_Desc = {
     Text = "\"Pintu\"akan segera terbuka, dan kamu dapat melihat sebagian kebenaran di dalamnya. \nBukan hitam, juga bukan putih — kebenaran itu berwarna, tetapi juga keruh."
@@ -30011,7 +32543,7 @@ Serta membawakan kematian besar mereka.]]
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_81845_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_81846_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -30050,34 +32582,34 @@ Serta membawakan kematian besar mereka.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat III"
   },
   Stage_81851_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81851_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_81852_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81852_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_81853_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81853_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_81854_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81854_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_81855_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81855_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_81856_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -30133,7 +32665,7 @@ Ini adalah janji antara Detektif Kecil dan Sangat Kecil.]]
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_81863_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_81864_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -30153,6 +32685,12 @@ Ini adalah janji antara Detektif Kecil dan Sangat Kecil.]]
   Stage_81866_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat I"
   },
+  Stage_81867_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81867_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
   Stage_81868_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
@@ -30163,7 +32701,7 @@ Ini adalah janji antara Detektif Kecil dan Sangat Kecil.]]
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81869_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_8186_Desc = {
     Text = "\"Pintu\"telah dibuka, mimpi ilusi akan segera tersadar. \nShh… jangan menatap, jangan mendengarkan."
@@ -30175,49 +32713,61 @@ Ini adalah janji antara Detektif Kecil dan Sangat Kecil.]]
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81870_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_81871_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81871_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_81872_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81872_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_81873_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81873_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
+  },
+  Stage_81874_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81874_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_81875_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81875_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
   },
   Stage_81876_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81876_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_81877_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81877_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_81878_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81878_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_81879_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81879_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_8187_Desc = {
     Text = "Jangan melihat yang tidak senonoh, jangan mendengar yang tidak senonoh, jangan mengucapkan yang tidak senonoh."
@@ -30226,10 +32776,10 @@ Ini adalah janji antara Detektif Kecil dan Sangat Kecil.]]
     Text = "Jangan berbicara yang tidak sopan"
   },
   Stage_81880_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81880_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_81881_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -30298,34 +32848,58 @@ Ini adalah janji antara Detektif Kecil dan Sangat Kecil.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat III"
   },
   Stage_81891_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81891_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_81892_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81892_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_81893_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81893_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_81894_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81894_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_81895_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81895_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
+  },
+  Stage_81896_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81896_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_81897_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81897_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_81898_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81898_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_81899_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81899_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
   },
   Stage_8189_Desc = {
     Text = "Sang \"Tangan\" membuka tabir pada malam, hadir ke dunia dalam senyap."
@@ -30333,59 +32907,65 @@ Ini adalah janji antara Detektif Kecil dan Sangat Kecil.]]
   Stage_8189_Name = {
     Text = "Penyelaman Ilusi I"
   },
+  Stage_81900_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81900_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
   Stage_81901_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81901_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_81902_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81902_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_81903_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81903_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_81904_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81904_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_81905_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81905_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_81906_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81906_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_81907_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81907_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_81908_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81908_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_81909_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81909_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_8190_Desc = {
     Text = "Sang \"Tangan\" membuka tabir pada malam, hadir ke dunia dalam senyap."
@@ -30394,10 +32974,10 @@ Ini adalah janji antara Detektif Kecil dan Sangat Kecil.]]
     Text = "Penyelaman Ilusi II"
   },
   Stage_81910_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81910_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_81911_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -30507,41 +33087,71 @@ Ini adalah janji antara Detektif Kecil dan Sangat Kecil.]]
   Stage_81927_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat I"
   },
+  Stage_81928_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81928_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_81929_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81929_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
   Stage_8192_Desc = {
     Text = "Sang \"Tangan\" membuka tabir pada malam, hadir ke dunia dalam senyap."
   },
   Stage_8192_Name = {
     Text = "Penyelaman Ilusi IV"
   },
+  Stage_81930_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81930_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_81931_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81931_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_81932_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81932_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
   Stage_81933_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81933_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_81934_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81934_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_81935_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81935_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_81936_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81936_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_81937_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81937_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_81938_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -30565,19 +33175,19 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Penyelaman Ilusi IV"
   },
   Stage_81940_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81940_Name = {
     Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
   },
   Stage_81941_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81941_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
   },
   Stage_81942_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81942_Name = {
     Text = "Efek-d regional terlarang·Gelombang 1·Keras"
@@ -30589,7 +33199,7 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat V"
   },
   Stage_81944_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_81944_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
@@ -30606,6 +33216,24 @@ Adapaun hasilnya, dapat kau saksikan.]]
   Stage_81946_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat V"
   },
+  Stage_81947_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81947_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_81948_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81948_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_81949_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81949_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
   Stage_8194_Desc = {
     Text = "Sang \"Tangan\" membuka tabir pada malam, hadir ke dunia dalam senyap."
   },
@@ -30617,6 +33245,12 @@ Adapaun hasilnya, dapat kau saksikan.]]
   },
   Stage_81950_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat V"
+  },
+  Stage_81951_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81951_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
   },
   Stage_81952_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -30630,11 +33264,41 @@ Adapaun hasilnya, dapat kau saksikan.]]
   Stage_81953_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat V"
   },
+  Stage_81954_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81954_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_81955_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81955_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_81956_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81956_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_81957_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81957_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_81958_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_81958_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
   Stage_81959_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81959_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_8195_Desc = {
     Text = "Sang \"Tangan\" membuka tabir pada malam, hadir ke dunia dalam senyap."
@@ -30643,58 +33307,58 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Penyelaman Ilusi VII"
   },
   Stage_81960_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81960_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_81961_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81961_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_81962_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81962_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_81963_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81963_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_81964_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81964_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_81965_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81965_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_81966_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81966_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_81967_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81967_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_81968_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_81968_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_81969_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -30733,34 +33397,34 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat I"
   },
   Stage_81974_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81974_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_81975_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81975_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_81976_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81976_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_81977_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81977_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_81978_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_81978_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_81979_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -30895,10 +33559,10 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat IV"
   },
   Stage_81999_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_81999_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_8199_Desc = {
     Text = [[
@@ -30910,64 +33574,64 @@ Mereka awalnya adalah kumpulan tak sadar yang terdiri dari kesedihan, kebengkoka
     Text = "Rahasia Patung Lilin IV"
   },
   Stage_82000_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82000_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
-  },
-  Stage_82001_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82001_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
-  },
-  Stage_82002_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82002_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
-  },
-  Stage_82003_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82003_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
-  },
-  Stage_82004_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82004_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
-  },
-  Stage_82005_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82005_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
-  },
-  Stage_82006_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82006_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
-  },
-  Stage_82007_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82007_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
-  },
-  Stage_82008_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82008_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
-  },
-  Stage_82009_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
+  Stage_82000_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
+  },
+  Stage_82001_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82001_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
+  },
+  Stage_82002_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82002_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
+  },
+  Stage_82003_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82003_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
+  },
+  Stage_82004_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82004_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
+  },
+  Stage_82005_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82005_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
+  },
+  Stage_82006_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82006_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
+  },
+  Stage_82007_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82007_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
+  },
+  Stage_82008_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82008_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
+  },
+  Stage_82009_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
   Stage_82009_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_8200_Desc = {
     Text = [[
@@ -30979,64 +33643,64 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Penyelaman Ilusi III"
   },
   Stage_82010_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82010_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82011_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82011_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82012_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82012_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82013_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82013_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82014_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82014_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82015_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82015_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82016_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82016_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82017_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82017_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82018_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82018_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82019_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82019_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_8201_Desc = {
     Text = [[
@@ -31048,46 +33712,46 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Penyelaman Ilusi II"
   },
   Stage_82020_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82020_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82021_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82021_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82022_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82022_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82023_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82023_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82024_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82024_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82025_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82025_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82026_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82026_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82027_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -31141,22 +33805,22 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat I"
   },
   Stage_82034_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82034_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82035_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82035_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82036_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82036_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82037_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -31194,7 +33858,7 @@ Mereka melangkah mengikuti ritme kuno, menari mengikuti suara seruling yang bera
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82041_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82042_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -31260,58 +33924,58 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat IV"
   },
   Stage_82051_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82051_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82052_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82052_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82053_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82053_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82054_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82054_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82055_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82055_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82056_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82056_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82057_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82057_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82058_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82058_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82059_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82059_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_8205_Desc = {
     Text = [[
@@ -31323,37 +33987,37 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Penyelaman Ilusi VI"
   },
   Stage_82060_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82060_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82061_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82061_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
   },
   Stage_82062_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82062_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
   },
   Stage_82063_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82063_Name = {
     Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
   },
   Stage_82064_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82064_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
   },
   Stage_82065_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82065_Name = {
     Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
@@ -31434,22 +34098,22 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat V"
   },
   Stage_82077_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82077_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82078_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82078_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82079_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82079_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_8207_Desc = {
     Text = [[
@@ -31479,46 +34143,46 @@ Adapaun hasilnya, dapat kau saksikan.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat II"
   },
   Stage_82083_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82083_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82084_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82084_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82085_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82085_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82086_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82086_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82087_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82087_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82088_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82088_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82089_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82089_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_8208_Desc = {
     Text = [[
@@ -31558,71 +34222,131 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82094_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat III"
   },
+  Stage_82095_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82095_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82096_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82096_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82097_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82097_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82098_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82098_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82099_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82099_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
   Stage_82100_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82100_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82101_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82101_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82102_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82102_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82103_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82103_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82104_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82104_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82105_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82105_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82106_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82106_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82107_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82107_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82108_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82108_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82109_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82109_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82110_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82110_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat V"
+  },
+  Stage_82111_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82111_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82112_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82112_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82113_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82113_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82114_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82114_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82115_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82115_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
   },
   Stage_82116_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -31655,34 +34379,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat I"
   },
   Stage_82121_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82121_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82122_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82122_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82123_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82123_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82124_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82124_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82125_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82125_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82126_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -31751,28 +34475,28 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat V"
   },
   Stage_82136_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82136_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82137_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82137_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82138_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82138_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82139_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82139_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_8213_Desc = {
     Text = "\"Pintu\"telah dibuka, mimpi ilusi akan segera tersadar. \nShh… jangan menatap, jangan mendengarkan."
@@ -31781,58 +34505,64 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Perjalanan Ultra·Retakan Rotasi IV"
   },
   Stage_82140_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82140_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82141_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82141_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82142_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82142_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82143_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82143_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82144_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82144_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82145_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82145_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82146_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82146_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82147_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82147_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
+  },
+  Stage_82148_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82148_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
   },
   Stage_82149_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82149_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_8214_Desc = {
     Text = "\"Pintu\"telah dibuka, mimpi ilusi akan segera tersadar. \nShh… jangan menatap, jangan mendengarkan."
@@ -31840,11 +34570,29 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_8214_Name = {
     Text = "Perjalanan Ultra·Retakan Rotasi IV"
   },
+  Stage_82150_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82150_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82151_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82151_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82152_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82152_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
   Stage_82153_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82153_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82154_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -31876,11 +34624,41 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82158_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat V"
   },
+  Stage_82159_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82159_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
   Stage_8215_Desc = {
     Text = "\"Pintu\"telah dibuka, mimpi ilusi akan segera tersadar. \nShh… jangan menatap, jangan mendengarkan."
   },
   Stage_8215_Name = {
     Text = "Perjalanan Ultra·Retakan Rotasi III"
+  },
+  Stage_82160_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82160_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82161_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82161_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82162_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82162_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82163_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82163_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
   },
   Stage_82164_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -31979,10 +34757,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat III"
   },
   Stage_82179_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82179_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_8217_Desc = {
     Text = "\"Pintu\"telah dibuka, mimpi ilusi akan segera tersadar. \nShh… jangan menatap, jangan mendengarkan."
@@ -31991,55 +34769,55 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Perjalanan Ultra·Retakan Rotasi III"
   },
   Stage_82180_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82180_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82181_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82181_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82182_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82182_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82183_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82183_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82184_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82184_Name = {
     Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
   },
   Stage_82185_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82185_Name = {
     Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
   },
   Stage_82186_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82186_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
   },
   Stage_82187_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82187_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
   },
   Stage_82188_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82188_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
@@ -32152,6 +34930,36 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82206_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat IV"
   },
+  Stage_82207_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82207_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82208_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82208_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82209_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82209_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82210_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82210_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82211_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82211_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
   Stage_82212_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
@@ -32183,40 +34991,40 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat III"
   },
   Stage_82217_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82217_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
-  },
-  Stage_82218_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82218_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
-  },
-  Stage_82219_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82219_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
-  },
-  Stage_82220_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82220_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
-  },
-  Stage_82221_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
-  },
-  Stage_82221_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
-  },
-  Stage_82222_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
+  Stage_82217_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
+  },
+  Stage_82218_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82218_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
+  },
+  Stage_82219_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82219_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
+  },
+  Stage_82220_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82220_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
+  },
+  Stage_82221_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+  },
+  Stage_82221_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
+  },
+  Stage_82222_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
   Stage_82222_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82223_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -32249,88 +35057,88 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat II"
   },
   Stage_82228_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82228_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82229_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82229_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82230_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82230_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82231_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82231_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82232_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82232_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82233_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82233_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82234_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82234_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82235_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82235_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82236_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82236_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82237_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82237_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82238_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82238_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82239_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82239_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82240_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82240_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82241_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82241_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82242_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -32426,61 +35234,61 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82257_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82258_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82258_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82259_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82259_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82260_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82260_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82261_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82261_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82262_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82262_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82263_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82263_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82264_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82264_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82265_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82265_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82266_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82266_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82267_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -32513,46 +35321,46 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat IV"
   },
   Stage_82272_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82272_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82273_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82273_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82274_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82274_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82275_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82275_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82276_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82276_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82277_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82277_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82278_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82278_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82279_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -32561,22 +35369,22 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat IV"
   },
   Stage_82280_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82280_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82281_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82281_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82282_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82282_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82283_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -32621,10 +35429,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat IV"
   },
   Stage_82290_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82290_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82291_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -32651,10 +35459,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat V"
   },
   Stage_82295_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82295_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82296_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -32698,35 +35506,65 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82302_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat II"
   },
+  Stage_82303_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82303_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82304_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82304_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82305_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82305_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82306_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82306_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82307_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82307_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
   Stage_82308_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82308_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82309_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82309_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82310_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82310_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82311_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82311_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82312_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82312_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82313_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -32770,6 +35608,12 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82324_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat III"
   },
+  Stage_82325_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82325_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
   Stage_82326_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
@@ -32801,70 +35645,70 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat V"
   },
   Stage_82331_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82331_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82332_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82332_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82333_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82333_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82334_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82334_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82335_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82335_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82336_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82336_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82337_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82337_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82338_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82338_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82339_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82339_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82340_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82340_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82341_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82341_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82342_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -32896,65 +35740,95 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82346_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat V"
   },
+  Stage_82347_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82347_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82348_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82348_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82349_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82349_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82350_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82350_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82351_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82351_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
   Stage_82352_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82352_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82353_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82353_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82354_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82354_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82355_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82355_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82356_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82356_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82357_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82357_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82358_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82358_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82359_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82359_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82360_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82360_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82361_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82361_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82362_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -33022,11 +35896,23 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82372_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat III"
   },
+  Stage_82373_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82373_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
   Stage_82374_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82374_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat III"
+  },
+  Stage_82375_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82375_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
   },
   Stage_82376_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -33100,23 +35986,53 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82387_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat II"
   },
+  Stage_82388_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82388_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82389_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82389_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82390_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82390_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82391_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82391_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82392_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82392_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
   Stage_82393_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82393_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82394_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82394_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82395_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82395_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82396_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -33125,16 +36041,16 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat II"
   },
   Stage_82397_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82397_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82398_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82398_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82399_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -33188,31 +36104,31 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82407_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82408_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82408_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82409_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82409_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82410_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82410_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82411_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82411_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82412_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -33293,16 +36209,16 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat I"
   },
   Stage_82425_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82425_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82426_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82426_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82427_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -33335,52 +36251,52 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat I"
   },
   Stage_82432_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82432_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82433_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82433_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82434_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82434_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82435_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82435_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82436_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82436_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82437_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82437_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82438_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82438_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82439_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82439_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82440_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -33449,34 +36365,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat IV"
   },
   Stage_82451_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82451_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82452_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82452_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82453_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82453_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82454_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82454_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82455_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82455_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82456_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -33509,52 +36425,52 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat I"
   },
   Stage_82461_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82461_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82462_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82462_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82463_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82463_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82464_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82464_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82465_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82465_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82466_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82466_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82467_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82467_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82468_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82468_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82469_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -33590,61 +36506,61 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82474_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82475_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82475_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82476_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82476_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82477_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82477_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82478_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82478_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82479_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82479_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82480_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82480_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82481_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82481_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82482_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82482_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82483_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82483_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82484_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -33707,34 +36623,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat II"
   },
   Stage_82494_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82494_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82495_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82495_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82496_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82496_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82497_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82497_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82498_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82498_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82499_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -33776,55 +36692,61 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82505_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82506_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82506_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82507_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82507_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82508_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82508_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82509_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82509_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82510_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82510_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82511_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82511_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82512_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82512_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82513_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82513_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat I"
+  },
+  Stage_82514_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82514_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
   },
   Stage_82515_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -33837,6 +36759,36 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   },
   Stage_82516_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat I"
+  },
+  Stage_82517_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82517_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82518_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82518_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82519_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82519_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82520_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82520_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82521_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82521_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
   },
   Stage_82522_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -33923,34 +36875,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat IV"
   },
   Stage_82536_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82536_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82537_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82537_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82538_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82538_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82539_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82539_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82540_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82540_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82541_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -33958,41 +36910,59 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82541_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat II"
   },
+  Stage_82542_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82542_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
   Stage_82543_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82543_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat II"
   },
-  Stage_82546_Desc = {
+  Stage_82544_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82544_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82545_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82545_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82546_Desc = {
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82546_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82547_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82547_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82548_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82548_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82549_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82549_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82550_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82550_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82551_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -34073,64 +37043,94 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat III"
   },
   Stage_82564_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82564_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82565_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82565_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82566_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82566_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82567_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82567_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82568_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82568_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82569_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82569_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82570_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82570_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82571_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82571_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82572_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82572_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82573_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82573_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
+  },
+  Stage_82574_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82574_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82575_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82575_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82576_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82576_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82577_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82577_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82578_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82578_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
   },
   Stage_82579_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -34142,37 +37142,37 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82580_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82581_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82581_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82582_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82582_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82583_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82583_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82584_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82584_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82585_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82585_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82586_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -34181,22 +37181,22 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat III"
   },
   Stage_82587_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82587_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82588_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82588_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82589_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82589_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82590_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -34280,31 +37280,31 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82603_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82604_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82604_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82605_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82605_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82606_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82606_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82607_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82607_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82608_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -34337,22 +37337,22 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat V"
   },
   Stage_82613_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82613_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82614_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82614_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82615_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82615_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82616_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -34361,10 +37361,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat I"
   },
   Stage_82617_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82617_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82618_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -34373,16 +37373,16 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat I"
   },
   Stage_82619_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82619_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82620_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82620_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82621_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -34415,10 +37415,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat II"
   },
   Stage_82626_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82626_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82627_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -34451,16 +37451,16 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat V"
   },
   Stage_82632_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82632_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82633_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82633_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82634_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -34469,40 +37469,40 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat III"
   },
   Stage_82635_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82635_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82636_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82636_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82637_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82637_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82638_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82638_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82639_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82639_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82640_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82640_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82641_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -34511,220 +37511,220 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat IV"
   },
   Stage_82642_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82642_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82643_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82643_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82644_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82644_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82645_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82645_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82646_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82646_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82647_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82647_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82648_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82648_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82649_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82649_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82650_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82650_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82651_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82651_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82652_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82652_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82653_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82653_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82654_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82654_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82655_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82655_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82656_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82656_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82657_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82657_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82658_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82658_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82659_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82659_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82660_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82660_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82661_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82661_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82662_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82662_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82663_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82663_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82664_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82664_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82665_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82665_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82666_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82666_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82667_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82667_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82668_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82668_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82669_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82669_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82670_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82670_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82671_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82671_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82672_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82672_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82673_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82673_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82674_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82674_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82675_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82675_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82676_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82676_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82677_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82677_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82678_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -34847,34 +37847,64 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat IV"
   },
   Stage_82698_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82698_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82699_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82699_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82700_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82700_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82701_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82701_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82702_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82702_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
+  },
+  Stage_82703_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82703_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82704_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82704_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82705_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82705_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82706_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82706_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82707_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_82707_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
   },
   Stage_82708_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -34906,11 +37936,35 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82712_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat IV"
   },
+  Stage_82713_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82713_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_82714_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82714_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
   Stage_82715_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82715_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat I"
+  },
+  Stage_82716_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82716_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82717_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82717_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
   },
   Stage_82718_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -34919,16 +37973,28 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat I"
   },
   Stage_82719_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82719_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
+  },
+  Stage_82720_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82720_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
   },
   Stage_82721_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82721_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat II"
+  },
+  Stage_82722_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82722_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
   },
   Stage_82723_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -34942,107 +38008,137 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82724_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat II"
   },
+  Stage_82725_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82725_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82726_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82726_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82727_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82727_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82728_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82728_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82729_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82729_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
   Stage_82730_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82730_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82731_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82731_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82732_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82732_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82733_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82733_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82734_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82734_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82735_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82735_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82736_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82736_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82737_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82737_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82738_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82738_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82739_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82739_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82740_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82740_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82741_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82741_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82742_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82742_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82743_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82743_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82744_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82744_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82745_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82745_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82746_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82746_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82747_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -35084,31 +38180,31 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82753_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82754_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82754_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82755_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82755_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82756_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82756_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82757_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82757_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82758_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -35183,64 +38279,82 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat III"
   },
   Stage_82770_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82770_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82771_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82771_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82772_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82772_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82773_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82773_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82774_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82774_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82775_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82775_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82776_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82776_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
+  },
+  Stage_82777_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82777_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82778_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82778_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
   },
   Stage_82779_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82779_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
+  },
+  Stage_82780_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82780_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
   },
   Stage_82781_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82781_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82782_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82782_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82783_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -35261,7 +38375,7 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat V"
   },
   Stage_82786_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82786_Name = {
     Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
@@ -35297,34 +38411,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat III"
   },
   Stage_82792_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82792_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82793_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82793_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82794_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82794_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82795_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82795_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82796_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82796_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82797_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -35351,10 +38465,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat V"
   },
   Stage_82801_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82801_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82802_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -35369,10 +38483,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat IV"
   },
   Stage_82804_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82804_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82805_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -35423,64 +38537,64 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
   },
   Stage_82813_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82813_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82814_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82814_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82815_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82815_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82816_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82816_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82817_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82817_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82818_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82818_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82819_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82819_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82820_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82820_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82821_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82821_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82822_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82822_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82823_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -35513,10 +38627,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat IV"
   },
   Stage_82828_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82828_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82829_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -35642,25 +38756,25 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82849_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82850_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82850_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82851_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82851_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82852_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
   },
   Stage_82852_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82853_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -35680,107 +38794,113 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
   Stage_82855_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat V"
   },
+  Stage_82856_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82856_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
   Stage_82857_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82857_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82858_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82858_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82859_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82859_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82860_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82860_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82861_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82861_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82862_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82862_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82863_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82863_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82864_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82864_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_82865_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82865_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_82866_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82866_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_82867_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82867_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_82868_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_82868_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_82869_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82869_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82870_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82870_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82871_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82871_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82872_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82872_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82873_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82873_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82874_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -35813,46 +38933,76 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat II"
   },
   Stage_82879_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82879_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82880_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82880_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82881_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82881_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82882_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82882_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82883_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82883_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
+  },
+  Stage_82884_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82884_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_82885_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82885_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_82886_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82886_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_82887_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82887_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_82888_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82888_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
   },
   Stage_82889_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82889_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82890_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82890_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82891_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -35861,10 +39011,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat IV"
   },
   Stage_82892_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82892_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82893_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -35966,13 +39116,13 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82909_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82910_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82910_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82911_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -36008,13 +39158,13 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82916_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82917_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82917_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82918_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -36053,10 +39203,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat IV"
   },
   Stage_82924_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82924_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82925_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -36095,22 +39245,22 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat IV"
   },
   Stage_82931_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82931_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_82932_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82932_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82933_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82933_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82934_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -36119,16 +39269,16 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat IV"
   },
   Stage_82935_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82935_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82936_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82936_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_82937_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -36197,94 +39347,94 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat I"
   },
   Stage_82948_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82948_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82949_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82949_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82950_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82950_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82951_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82951_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82952_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82952_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82953_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82953_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82954_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82954_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82955_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82955_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82956_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82956_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82957_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82957_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82958_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82958_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82959_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82959_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82960_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82960_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_82961_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82961_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82962_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82962_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82963_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -36305,34 +39455,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat V"
   },
   Stage_82966_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82966_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_82967_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82967_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_82968_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82968_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_82969_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82969_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_82970_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_82970_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_82971_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -36383,58 +39533,70 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat I"
   },
   Stage_82979_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82979_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_82980_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82980_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_82981_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82981_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_82982_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82982_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_82983_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82983_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_82984_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_82984_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_82985_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82985_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
+  },
+  Stage_82986_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82986_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
   },
   Stage_82987_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82987_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_82988_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_82988_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
+  },
+  Stage_82989_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_82989_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
   },
   Stage_82990_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -36557,34 +39719,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat III"
   },
   Stage_83010_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83010_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_83011_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83011_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_83012_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83012_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_83013_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83013_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_83014_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83014_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_83015_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -36617,34 +39779,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat V"
   },
   Stage_83020_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83020_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_83021_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83021_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_83022_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83022_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83023_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83023_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_83024_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83024_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_83025_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -36656,97 +39818,127 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83026_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83027_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83027_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_83028_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83028_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_83029_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83029_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_83030_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83030_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_83031_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83031_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_83032_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83032_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_83033_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83033_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_83034_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83034_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_83035_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83035_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_83036_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83036_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
+  },
+  Stage_83037_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83037_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_83038_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83038_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_83039_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83039_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_83040_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83040_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_83041_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83041_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
   },
   Stage_83042_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83042_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_83043_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83043_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_83044_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83044_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_83045_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83045_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_83046_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83046_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_83047_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -36779,34 +39971,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat V"
   },
   Stage_83052_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83052_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_83053_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83053_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_83054_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83054_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83055_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83055_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_83056_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83056_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_83057_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -36839,34 +40031,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat II"
   },
   Stage_83062_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83062_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_83063_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83063_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_83064_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83064_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_83065_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83065_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_83066_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83066_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_83067_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -36899,34 +40091,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat V"
   },
   Stage_83072_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83072_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_83073_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83073_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_83074_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83074_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_83075_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83075_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_83076_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83076_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_83077_Desc = {
     Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
@@ -36977,34 +40169,64 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 2: Tingkat V"
   },
   Stage_83085_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83085_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_83086_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83086_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_83087_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83087_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_83088_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83088_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_83089_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83089_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat V"
+  },
+  Stage_83090_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83090_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_83091_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83091_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_83092_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83092_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_83093_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83093_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_83094_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83094_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
   },
   Stage_83095_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -37046,61 +40268,61 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83101_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_83102_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83102_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_83103_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83103_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_83104_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83104_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_83105_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83105_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83106_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83106_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_83107_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83107_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_83108_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83108_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_83109_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83109_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
   },
   Stage_83110_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83110_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_83111_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
@@ -37133,106 +40355,166 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat V"
   },
   Stage_83116_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83116_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
+  },
+  Stage_83117_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83117_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_83118_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83118_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
   },
   Stage_83119_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83119_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
+  },
+  Stage_83120_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83120_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_83121_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83121_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_83122_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83122_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
   },
   Stage_83123_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83123_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_83124_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83124_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83125_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83125_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83126_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83126_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_83127_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83127_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_83128_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83128_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_83129_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83129_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83130_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83130_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_83131_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83131_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_83132_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83132_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_83133_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83133_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_83134_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83134_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83135_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83135_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_83136_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83136_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_83137_Desc = {
     Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83137_Name = {
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat V"
+  },
+  Stage_83138_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83138_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_83139_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83139_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_83140_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83140_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_83141_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83141_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_83142_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83142_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
   },
   Stage_83143_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -37265,34 +40547,64 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat IV"
   },
   Stage_83148_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83148_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_83149_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83149_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_83150_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83150_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_83151_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83151_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_83152_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83152_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
+  },
+  Stage_83153_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83153_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_83154_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83154_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_83155_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83155_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_83156_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83156_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_83157_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83157_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
   },
   Stage_83158_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -37325,10 +40637,10 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat III"
   },
   Stage_83163_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83163_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_83164_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -37367,34 +40679,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat V"
   },
   Stage_83170_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83170_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83171_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83171_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_83172_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83172_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_83173_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83173_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_83174_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83174_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_83175_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -37433,64 +40745,64 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 1: Tingkat I"
   },
   Stage_83186_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83186_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_83187_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83187_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
   },
   Stage_83188_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83188_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_83189_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83189_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_83190_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83190_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Normal"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya C"
   },
   Stage_83191_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83191_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83192_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83192_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_83193_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83193_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_83194_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83194_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_83195_Desc = {
-    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
   },
   Stage_83195_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_83196_Desc = {
     Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
@@ -37523,10 +40835,40 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 5: Tingkat V"
   },
   Stage_83201_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83201_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
+  },
+  Stage_83202_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83202_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_83203_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83203_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_83204_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83204_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_83205_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83205_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_83206_Desc = {
+    Text = "Dari dalam jurang, kegelapan menyeruak; para pengusik meronta dalam ancaman yang mencekam sebelum ditelan oleh kegelapan."
+  },
+  Stage_83206_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
   },
   Stage_83207_Desc = {
     Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
@@ -37565,34 +40907,34 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 4: Tingkat IV"
   },
   Stage_83213_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83213_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Keras"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya B"
   },
   Stage_83214_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83214_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_83215_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83215_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_83216_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83216_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_83217_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83217_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_83218_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
@@ -37655,112 +40997,172 @@ Ini adalah pertemuan yang telah direncanakan sejak lama.]]
     Text = "Zona Kontaminasi Disolusi: Gelombang 3: Tingkat II"
   },
   Stage_83228_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83228_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Mimpi Buruk"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya A"
   },
   Stage_83229_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83229_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Mimpi Buruk"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya A"
   },
   Stage_83230_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83230_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Mimpi Buruk"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya A"
   },
   Stage_83231_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83231_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Mimpi Buruk"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya A"
   },
   Stage_83232_Desc = {
-    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+    Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83232_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Mimpi Buruk"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya A"
+  },
+  Stage_83233_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83233_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_83234_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83234_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
+  },
+  Stage_83235_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83235_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_83236_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83236_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_83237_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83237_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
   },
   Stage_83238_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83238_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Kegilaan"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya S"
   },
   Stage_83239_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83239_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Kegilaan"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya S"
   },
   Stage_83240_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83240_Name = {
-    Text = "Efek-d regional terlarang·Gelombang 1·Kegilaan"
+    Text = "Zona Terlarang 1 · Tingkat Bahaya S"
   },
   Stage_83241_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83241_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Kegilaan"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya S"
   },
   Stage_83242_Desc = {
     Text = "Petaka tak nampak bangkit kembali, menenggelamkan masa lampau dan masa kini dari dunia fana ke dalam jurang kegelapan."
   },
   Stage_83242_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Kegilaan"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya S"
   },
   Stage_83243_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83243_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Normal"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya C"
   },
   Stage_83244_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83244_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Normal"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya C"
   },
   Stage_83245_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83245_Name = {
-    Text = "Efek-d regional terlarang·Gelombang Kedua·Keras"
+    Text = "Zona Terlarang 2 · Tingkat Bahaya B"
   },
   Stage_83246_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83246_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-3·Keras"
+    Text = "Zona Terlarang 3 · Tingkat Bahaya B"
   },
   Stage_83247_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83247_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Keras"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya B"
   },
   Stage_83248_Desc = {
-    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
   },
   Stage_83248_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Keras"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya B"
   },
   Stage_83249_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83249_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-5·Normal"
+    Text = "Zona Terlarang 5 · Tingkat Bahaya C"
   },
   Stage_83250_Desc = {
-    Text = "Ombak kegelapan menerjang garis peringatan; bahkan riak terkecil pun pertanda bahaya besar yang siap melahap segalanya."
+    Text = "Pusaran ombak kegelapan bergejolak; di dalamnya, segala keburukan menjelma seraya kegelapan menjadi sangkar untuk para umat."
   },
   Stage_83250_Name = {
-    Text = "Efek-d regional terlarang·Gelombang ke-4·Normal"
+    Text = "Zona Terlarang 4 · Tingkat Bahaya C"
+  },
+  Stage_83251_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83251_Name = {
+    Text = "Zona Terlarang 3 · Tingkat Bahaya SS"
+  },
+  Stage_83252_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83252_Name = {
+    Text = "Zona Terlarang 2 · Tingkat Bahaya SS"
+  },
+  Stage_83253_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83253_Name = {
+    Text = "Zona Terlarang 1 · Tingkat Bahaya SS"
+  },
+  Stage_83254_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83254_Name = {
+    Text = "Zona Terlarang 5 · Tingkat Bahaya SS"
+  },
+  Stage_83255_Desc = {
+    Text = "Bencana purba pun bangkut—melintasi ambang menuju dunia, menghancurkan lautan kehantucan tak berujung."
+  },
+  Stage_83255_Name = {
+    Text = "Zona Terlarang 4 · Tingkat Bahaya SS"
   },
   Stage_88880_Desc = {
     Text = [[
@@ -39063,7 +42465,7 @@ Jutaan titik cahaya menari di siang hari yang ekstrem, saling beresonansi, suara
     Text = "Lagu Purgatori·Kelima"
   },
   Stage_95706_Desc = {
-    Text = "Jiwa-jiwa yang menyedihkan, indah, dan penuh dengan kenangan itu adalah alasan unik dari setiap bahan makanan.\nMembuat setiap lapisan bertarung, saling melawan dengan ujung lidahmu, dan kemudian menyatu.\n——Setiap almarhum menunggu seumur hidupnya adalah saat untuk ditelan."
+    Text = "Jiwa-jiwa yang pilu, indah, dan memikul terlampau banyak kenangan itulah alasan setiap bahan makanan menjadi begitu unik.\nBiarkan setiap lapisannya beradu dan bertarung melawan lidahmu, lalu kalian Menjadi satu.\n—Hal yang dinantikan setiap orang mati di sepanjang hidupnya adalah momen saat dimangsa ini."
   },
   Stage_95706_Name = {
     Text = "Jamuan Jiwa·Keenam"
@@ -39106,9 +42508,9 @@ Di atas papan catur ini, rempah-rempah adalah bidak dari koki.]]
   },
   Stage_95711_Desc = {
     Text = [[
-Kami memuji rasa dan keabadian, sedangkan api adalah antonim dari mereka.
- Namun, cita rasa yang paling abadi dan indah di dunia justru berasal dari api.
- Suatu sarkasme yang hebat, bukan?]]
+Kami memuji cita rasa dan keabadian, sedangkan api adalah kebalikannya.
+Namun cita rasa paling abadi dan paling menakjubkan di dunia ini, justru berasal dari api.
+Suatu ironi yang sempurna, bukan?]]
   },
   Stage_95711_Name = {
     Text = "Api Roh yang Hilang·Pertama"
@@ -39124,9 +42526,9 @@ Tubuh, adalah papan catur bagi juru masak.]]
   },
   Stage_95713_Desc = {
     Text = [[
-Kami memuji rasa dan keabadian, sedangkan api adalah antonim dari mereka.
- Namun, cita rasa yang paling abadi dan indah di dunia justru berasal dari api.
- Suatu sarkasme yang hebat, bukan?]]
+Kami memuji cita rasa dan keabadian, sedangkan api adalah kebalikannya.
+Namun cita rasa paling abadi dan paling menakjubkan di dunia ini, justru berasal dari api.
+Suatu ironi yang sempurna, bukan?]]
   },
   Stage_95713_Name = {
     Text = "Api Roh yang Hilang·Kedua"
@@ -39180,16 +42582,16 @@ Tubuh, adalah papan catur bagi juru masak.]]
     Text = "Pemisahan Daging Tulang·Kelima"
   },
   Stage_95720_Desc = {
-    Text = "Jiwa-jiwa yang menyedihkan, indah, dan penuh dengan kenangan itu adalah alasan unik dari setiap bahan makanan.\nMembuat setiap lapisan bertarung, saling melawan dengan ujung lidahmu, dan kemudian menyatu.\n——Setiap almarhum menunggu seumur hidupnya adalah saat untuk ditelan."
+    Text = "Jiwa-jiwa yang pilu, indah, dan memikul terlampau banyak kenangan itulah alasan setiap bahan makanan menjadi begitu unik.\nBiarkan setiap lapisannya beradu dan bertarung melawan lidahmu, lalu kalian Menjadi satu.\n—Hal yang dinantikan setiap orang mati di sepanjang hidupnya adalah momen saat dimangsa ini."
   },
   Stage_95720_Name = {
     Text = "Jamuan Jiwa·Pertama"
   },
   Stage_95721_Desc = {
     Text = [[
-Kami memuji rasa dan keabadian, sedangkan api adalah antonim dari mereka.
- Namun, cita rasa yang paling abadi dan indah di dunia justru berasal dari api.
- Suatu sarkasme yang hebat, bukan?]]
+Kami memuji cita rasa dan keabadian, sedangkan api adalah kebalikannya.
+Namun cita rasa paling abadi dan paling menakjubkan di dunia ini, justru berasal dari api.
+Suatu ironi yang sempurna, bukan?]]
   },
   Stage_95721_Name = {
     Text = "Api Roh yang Hilang·Keenam"
@@ -39214,15 +42616,15 @@ Tubuh, adalah papan catur bagi juru masak.]]
   },
   Stage_95724_Desc = {
     Text = [[
-Kami memuji rasa dan keabadian, sedangkan api adalah antonim dari mereka.
- Namun, cita rasa yang paling abadi dan indah di dunia justru berasal dari api.
- Suatu sarkasme yang hebat, bukan?]]
+Kami memuji cita rasa dan keabadian, sedangkan api adalah kebalikannya.
+Namun cita rasa paling abadi dan paling menakjubkan di dunia ini, justru berasal dari api.
+Suatu ironi yang sempurna, bukan?]]
   },
   Stage_95724_Name = {
     Text = "Api Roh yang Hilang·Kelima"
   },
   Stage_95725_Desc = {
-    Text = "Jiwa-jiwa yang menyedihkan, indah, dan penuh dengan kenangan itu adalah alasan unik dari setiap bahan makanan.\nMembuat setiap lapisan bertarung, saling melawan dengan ujung lidahmu, dan kemudian menyatu.\n——Setiap almarhum menunggu seumur hidupnya adalah saat untuk ditelan."
+    Text = "Jiwa-jiwa yang pilu, indah, dan memikul terlampau banyak kenangan itulah alasan setiap bahan makanan menjadi begitu unik.\nBiarkan setiap lapisannya beradu dan bertarung melawan lidahmu, lalu kalian Menjadi satu.\n—Hal yang dinantikan setiap orang mati di sepanjang hidupnya adalah momen saat dimangsa ini."
   },
   Stage_95725_Name = {
     Text = "Jamuan Jiwa·Kelima"
@@ -39256,9 +42658,9 @@ Di atas papan catur ini, rempah-rempah adalah bidak dari koki.]]
   },
   Stage_95730_Desc = {
     Text = [[
-Kami memuji rasa dan keabadian, sedangkan api adalah antonim dari mereka.
- Namun, cita rasa yang paling abadi dan indah di dunia justru berasal dari api.
- Suatu sarkasme yang hebat, bukan?]]
+Kami memuji cita rasa dan keabadian, sedangkan api adalah kebalikannya.
+Namun cita rasa paling abadi dan paling menakjubkan di dunia ini, justru berasal dari api.
+Suatu ironi yang sempurna, bukan?]]
   },
   Stage_95730_Name = {
     Text = "Api Roh yang Hilang·Ketiga"
@@ -39282,16 +42684,16 @@ Tubuh, adalah papan catur bagi juru masak.]]
     Text = "Pemisahan Daging Tulang·Kegilaa"
   },
   Stage_95733_Desc = {
-    Text = "Jiwa-jiwa yang menyedihkan, indah, dan penuh dengan kenangan itu adalah alasan unik dari setiap bahan makanan.\nMembuat setiap lapisan bertarung, saling melawan dengan ujung lidahmu, dan kemudian menyatu.\n——Setiap almarhum menunggu seumur hidupnya adalah saat untuk ditelan."
+    Text = "Jiwa-jiwa yang pilu, indah, dan memikul terlampau banyak kenangan itulah alasan setiap bahan makanan menjadi begitu unik.\nBiarkan setiap lapisannya beradu dan bertarung melawan lidahmu, lalu kalian Menjadi satu.\n—Hal yang dinantikan setiap orang mati di sepanjang hidupnya adalah momen saat dimangsa ini."
   },
   Stage_95733_Name = {
     Text = "Jamuan Jiwa·Keempat"
   },
   Stage_95734_Desc = {
     Text = [[
-Kami memuji rasa dan keabadian, sedangkan api adalah antonim dari mereka.
- Namun, cita rasa yang paling abadi dan indah di dunia justru berasal dari api.
- Suatu sarkasme yang hebat, bukan?]]
+Kami memuji cita rasa dan keabadian, sedangkan api adalah kebalikannya.
+Namun cita rasa paling abadi dan paling menakjubkan di dunia ini, justru berasal dari api.
+Suatu ironi yang sempurna, bukan?]]
   },
   Stage_95734_Name = {
     Text = "Api Roh yang Hilang·Keempat"
@@ -39306,7 +42708,7 @@ Dengan demikian, ia mendapatkan kehormatan untuk menjadi hidangan utama dari jam
     Text = "Petikan Peti Mati - Kegilaan"
   },
   Stage_95736_Desc = {
-    Text = "Jiwa-jiwa yang menyedihkan, indah, dan penuh dengan kenangan itu adalah alasan unik dari setiap bahan makanan.\nMembuat setiap lapisan bertarung, saling melawan dengan ujung lidahmu, dan kemudian menyatu.\n——Setiap almarhum menunggu seumur hidupnya adalah saat untuk ditelan."
+    Text = "Jiwa-jiwa yang pilu, indah, dan memikul terlampau banyak kenangan itulah alasan setiap bahan makanan menjadi begitu unik.\nBiarkan setiap lapisannya beradu dan bertarung melawan lidahmu, lalu kalian Menjadi satu.\n—Hal yang dinantikan setiap orang mati di sepanjang hidupnya adalah momen saat dimangsa ini."
   },
   Stage_95736_Name = {
     Text = "Jamuan Jiwa·Kedua"
@@ -39321,7 +42723,7 @@ Di atas papan catur ini, rempah-rempah adalah bidak dari koki.]]
     Text = "Pewangi Busuk - Bagian Satu"
   },
   Stage_95738_Desc = {
-    Text = "Jiwa-jiwa yang menyedihkan, indah, dan penuh dengan kenangan itu adalah alasan unik dari setiap bahan makanan.\nMembuat setiap lapisan bertarung, saling melawan dengan ujung lidahmu, dan kemudian menyatu.\n——Setiap almarhum menunggu seumur hidupnya adalah saat untuk ditelan."
+    Text = "Jiwa-jiwa yang pilu, indah, dan memikul terlampau banyak kenangan itulah alasan setiap bahan makanan menjadi begitu unik.\nBiarkan setiap lapisannya beradu dan bertarung melawan lidahmu, lalu kalian Menjadi satu.\n—Hal yang dinantikan setiap orang mati di sepanjang hidupnya adalah momen saat dimangsa ini."
   },
   Stage_95738_Name = {
     Text = "Jamuan Jiwa·Kegilaan"
@@ -39337,15 +42739,15 @@ Tubuh, adalah papan catur bagi juru masak.]]
   },
   Stage_95740_Desc = {
     Text = [[
-Kami memuji rasa dan keabadian, sedangkan api adalah antonim dari mereka.
- Namun, cita rasa yang paling abadi dan indah di dunia justru berasal dari api.
- Suatu sarkasme yang hebat, bukan?]]
+Kami memuji cita rasa dan keabadian, sedangkan api adalah kebalikannya.
+Namun cita rasa paling abadi dan paling menakjubkan di dunia ini, justru berasal dari api.
+Suatu ironi yang sempurna, bukan?]]
   },
   Stage_95740_Name = {
     Text = "Api Roh yang Hilang·Kegilaa"
   },
   Stage_95741_Desc = {
-    Text = "Jiwa-jiwa yang menyedihkan, indah, dan penuh dengan kenangan itu adalah alasan unik dari setiap bahan makanan.\nMembuat setiap lapisan bertarung, saling melawan dengan ujung lidahmu, dan kemudian menyatu.\n——Setiap almarhum menunggu seumur hidupnya adalah saat untuk ditelan."
+    Text = "Jiwa-jiwa yang pilu, indah, dan memikul terlampau banyak kenangan itulah alasan setiap bahan makanan menjadi begitu unik.\nBiarkan setiap lapisannya beradu dan bertarung melawan lidahmu, lalu kalian Menjadi satu.\n—Hal yang dinantikan setiap orang mati di sepanjang hidupnya adalah momen saat dimangsa ini."
   },
   Stage_95741_Name = {
     Text = "Jamuan Jiwa·Ketiga"
@@ -39667,9 +43069,9 @@ Pikman tertawa lebar, mengundangmu bergabung dalam tarian yang gila ini.]]
   },
   Stage_97089_Desc = {
     Text = [[
-Penari-penari fanatik berputar mengelilingi berhala palsu, tak seorang pun menghiraukan reruntuhan keyakinan, hanya pusaran kegembiraan yang semakin mengencang di luar kendali.
-Pada momen ini, segala rasa malu dan keraguan lenyap dalam putaran fanatik, semua makhluk menari liar demi bayangan ilusi.
-Pickman tertawa terbahak-bahak, mengundangmu bergabung dalam tarian fanatik ini.]]
+Para penari gila berputar mengelilingi idola yang tidak ada, tidak ada yang menghiraukan puing-puing keyakinan, hanya pusaran suka cita yang semakin mengencang dalam kehilangan kendali.
+Saat ini, semua rasa malu dan kekhawatiran hilang dalam putaran yang menggebu, semua makhluk berpesta pora hanya untuk ilusi.  
+Pikman tertawa lebar, mengundangmu bergabung dalam tarian yang gila ini.]]
   },
   Stage_97089_Name = {
     Text = "Tarian Kambing Emas·Satu"
@@ -39774,9 +43176,9 @@ Hanya warna darah ini, yang merupakan eksistensi paling hidup dan nyata di dunia
   },
   Stage_97100_Desc = {
     Text = [[
-Penari-penari fanatik berputar mengelilingi berhala palsu, tak seorang pun menghiraukan reruntuhan keyakinan, hanya pusaran kegembiraan yang semakin mengencang di luar kendali.
-Pada momen ini, segala rasa malu dan keraguan lenyap dalam putaran fanatik, semua makhluk menari liar demi bayangan ilusi.
-Pickman tertawa terbahak-bahak, mengundangmu bergabung dalam tarian fanatik ini.]]
+Para penari gila berputar mengelilingi idola yang tidak ada, tidak ada yang menghiraukan puing-puing keyakinan, hanya pusaran suka cita yang semakin mengencang dalam kehilangan kendali.
+Saat ini, semua rasa malu dan kekhawatiran hilang dalam putaran yang menggebu, semua makhluk berpesta pora hanya untuk ilusi.  
+Pikman tertawa lebar, mengundangmu bergabung dalam tarian yang gila ini.]]
   },
   Stage_97100_Name = {
     Text = "Tarian Kambing Emas·Dua"

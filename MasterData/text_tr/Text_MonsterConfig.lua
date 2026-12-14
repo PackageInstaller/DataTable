@@ -420,19 +420,19 @@ local Text_MonsterConfig = readonly({
     Text = "Uçurum Hapishanesi'ne fırlatılmış kırık bir kaderin parçaları, Nefraea'nın iradesiyle örümcek formlarına bürünmüştür."
   },
   MonsterConfig_127695_MonsterName = {
-    Text = "Küçük Leng Örümceği Siyah C"
+    Text = "Abissal Örümcek"
   },
   MonsterConfig_127696_Desc = {
     Text = "Uçurum Hapishanesi'ne fırlatılmış kırık bir kaderin parçaları, Nefraea'nın iradesiyle örümcek formlarına bürünmüştür."
   },
   MonsterConfig_127696_MonsterName = {
-    Text = "Küçük Leng Örümceği Siyah C"
+    Text = "Abissal Örümcek"
   },
   MonsterConfig_127697_Desc = {
     Text = "Uçurum Hapishanesi'ne fırlatılmış kırık bir kaderin parçaları, Nefraea'nın iradesiyle örümcek formlarına bürünmüştür."
   },
   MonsterConfig_127697_MonsterName = {
-    Text = "Küçük Leng Örümceği Siyah C"
+    Text = "Abissal Örümcek"
   },
   MonsterConfig_128017_Desc = {
     Text = "Arachne'nin Hizmetçilerinin örümcek formu, insanlardan dönüştürülmüş. Kader ipliklerini taşıyarak Arachne için o sınırsız ağı örerler."
@@ -465,7 +465,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_128223_Desc = {
     Text = "Uçurum Hapishanesi'nde kesecek hiçbir şey yok. Çılgın hanımefendisinin yanında bekliyor, Bekliyor, Bekliyor... kaderi kendi elleriyle kesebileceği günü."
   },
-  MonsterConfig_128223_MonsterName = {Text = "Terzi"},
+  MonsterConfig_128223_MonsterName = {Text = "Budayıcı"},
   MonsterConfig_128224_Desc = {
     Text = "Uçurum Hapishanesi'ne düşmüş bir Hizmetçi, hâlâ bir Hizmetçi duruşunu koruyarak Izdırap boşluğunda silme, düzenleme ve gülümseme hareketlerini tekrarlıyor — çoktan var olmayı bırakmış bir sahneye hizmet ediyor."
   },
@@ -648,13 +648,13 @@ local Text_MonsterConfig = readonly({
     Text = "Uçurum Hapishanesi'ne fırlatılmış kırık bir kaderin parçaları, Nefraea'nın iradesiyle örümcek formlarına bürünmüştür."
   },
   MonsterConfig_131181_MonsterName = {
-    Text = "Küçük Leng Örümceği Siyah C"
+    Text = "Abissal Örümcek"
   },
   MonsterConfig_131182_Desc = {
     Text = "Uçurum Hapishanesi'ne fırlatılmış kırık bir kaderin parçaları, Nefraea'nın iradesiyle örümcek formlarına bürünmüştür."
   },
   MonsterConfig_131182_MonsterName = {
-    Text = "Küçük Leng Örümceği Siyah C"
+    Text = "Abissal Örümcek"
   },
   MonsterConfig_131183_Desc = {
     Text = "Arachne'nin Hizmetçilerinin örümcek formu, insanlardan dönüştürülmüş. Kader ipliklerini taşıyarak Arachne için o sınırsız ağı örerler."
@@ -666,7 +666,7 @@ local Text_MonsterConfig = readonly({
     Text = "Uçurum Hapishanesi'ne fırlatılmış kırık bir kaderin parçaları, Nefraea'nın iradesiyle örümcek formlarına bürünmüştür."
   },
   MonsterConfig_131184_MonsterName = {
-    Text = "Küçük Leng Örümceği Siyah C"
+    Text = "Abissal Örümcek"
   },
   MonsterConfig_131246_Desc = {
     Text = "Kurtuluş, sana sunabileceği Tek Armağan."
@@ -681,22 +681,22 @@ local Text_MonsterConfig = readonly({
     Text = "Leng Örümceği Sürüsü"
   },
   MonsterConfig_131421_Desc = {
-    Text = "Leng Örümceklerinin yürüyüşünü taklit ederler, ama tutunacak iplikleri yoktur. Efendisiz hizmetkârlar, silinmiş bir geleceğe hizmet ederler."
-  },
-  MonsterConfig_131421_MonsterName = {
-    Text = "Uçurum Örümceği Sürüsü"
-  },
-  MonsterConfig_131422_Desc = {
     Text = "Bir Leng Örümceği sürüsü, Kader Ağı'nın molekülleri. O sayısız örümcek bedeninin bir araya geldiği şey, kaderin ta kendisidir."
   },
-  MonsterConfig_131422_MonsterName = {
+  MonsterConfig_131421_MonsterName = {
     Text = "Leng Örümceği Sürüsü"
   },
-  MonsterConfig_131423_Desc = {
+  MonsterConfig_131422_Desc = {
     Text = "Leng Örümceklerinin yürüyüşünü taklit ederler, ama tutunacak iplikleri yoktur. Efendisiz hizmetkârlar, silinmiş bir geleceğe hizmet ederler."
   },
-  MonsterConfig_131423_MonsterName = {
+  MonsterConfig_131422_MonsterName = {
     Text = "Uçurum Örümceği Sürüsü"
+  },
+  MonsterConfig_131423_Desc = {
+    Text = "Bir Leng Örümceği sürüsü, Kader Ağı'nın molekülleri. O sayısız örümcek bedeninin bir araya geldiği şey, kaderin ta kendisidir."
+  },
+  MonsterConfig_131423_MonsterName = {
+    Text = "Leng Örümceği Sürüsü"
   },
   MonsterConfig_131424_Desc = {
     Text = "Bir Leng Örümceği sürüsü, Kader Ağı'nın molekülleri. O sayısız örümcek bedeninin bir araya geldiği şey, kaderin ta kendisidir."
@@ -705,10 +705,10 @@ local Text_MonsterConfig = readonly({
     Text = "Leng Örümceği Sürüsü"
   },
   MonsterConfig_131425_Desc = {
-    Text = "Bir Leng Örümceği sürüsü, Kader Ağı'nın molekülleri. O sayısız örümcek bedeninin bir araya geldiği şey, kaderin ta kendisidir."
+    Text = "Leng Örümceklerinin yürüyüşünü taklit ederler, ama tutunacak iplikleri yoktur. Efendisiz hizmetkârlar, silinmiş bir geleceğe hizmet ederler."
   },
   MonsterConfig_131425_MonsterName = {
-    Text = "Leng Örümceği Sürüsü"
+    Text = "Uçurum Örümceği Sürüsü"
   },
   MonsterConfig_131426_Desc = {
     Text = "Leng Örümceklerinin yürüyüşünü taklit ederler, ama tutunacak iplikleri yoktur. Efendisiz hizmetkârlar, silinmiş bir geleceğe hizmet ederler."
@@ -729,16 +729,16 @@ local Text_MonsterConfig = readonly({
     Text = "Uçurum Örümceği Sürüsü"
   },
   MonsterConfig_131429_Desc = {
-    Text = "Leng Örümceklerinin yürüyüşünü taklit ederler, ama tutunacak iplikleri yoktur. Efendisiz hizmetkârlar, silinmiş bir geleceğe hizmet ederler."
-  },
-  MonsterConfig_131429_MonsterName = {
-    Text = "Uçurum Örümceği Sürüsü"
-  },
-  MonsterConfig_131430_Desc = {
     Text = "Bir Leng Örümceği sürüsü, Kader Ağı'nın molekülleri. O sayısız örümcek bedeninin bir araya geldiği şey, kaderin ta kendisidir."
   },
-  MonsterConfig_131430_MonsterName = {
+  MonsterConfig_131429_MonsterName = {
     Text = "Leng Örümceği Sürüsü"
+  },
+  MonsterConfig_131430_Desc = {
+    Text = "Leng Örümceklerinin yürüyüşünü taklit ederler, ama tutunacak iplikleri yoktur. Efendisiz hizmetkârlar, silinmiş bir geleceğe hizmet ederler."
+  },
+  MonsterConfig_131430_MonsterName = {
+    Text = "Uçurum Örümceği Sürüsü"
   },
   MonsterConfig_131431_Desc = {
     Text = "Leng Örümceklerinin yürüyüşünü taklit ederler, ama tutunacak iplikleri yoktur. Efendisiz hizmetkârlar, silinmiş bir geleceğe hizmet ederler."
@@ -897,7 +897,7 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_131885_Desc = {
     Text = "Uçurum Hapishanesi'nde kesecek hiçbir şey yok. Çılgın hanımefendisinin yanında bekliyor, Bekliyor, Bekliyor... kaderi kendi elleriyle kesebileceği günü."
   },
-  MonsterConfig_131885_MonsterName = {Text = "Terzi"},
+  MonsterConfig_131885_MonsterName = {Text = "Budayıcı"},
   MonsterConfig_131886_Desc = {
     Text = "Uçurum Hapishanesi'ne düşmüş bir Hizmetçi, hâlâ bir Hizmetçi duruşunu koruyarak Izdırap boşluğunda silme, düzenleme ve gülümseme hareketlerini tekrarlıyor — çoktan var olmayı bırakmış bir sahneye hizmet ediyor."
   },
@@ -1695,13 +1695,13 @@ local Text_MonsterConfig = readonly({
     Text = "Okyanus Hatıraları"
   },
   MonsterConfig_14091_Desc = {
-    Text = "Biçim Değiştirenler bu sureti seçti—kadim ve kalıcı. Parazit Tür Saldırısı’na dikkat et."
+    Text = "Şekil Değiştirenler bu formu seçti—kadim ve dayanıklı. Parazit Saldırısına dikkat et."
   },
   MonsterConfig_14091_MonsterName = {
     Text = "Deniz Yaratığı"
   },
   MonsterConfig_14092_Desc = {
-    Text = "Biçim Değiştirenler bu formu seçti—esnek ve dayanıklı. Parazit Tür Saldırılarına dikkat et."
+    Text = "Şekil Değiştirenler bu formu seçti—esnek ve dirençli. Parazit Saldırısına dikkat et."
   },
   MonsterConfig_14092_MonsterName = {
     Text = "Deniz Yaratığı"
@@ -2022,8 +2022,90 @@ local Text_MonsterConfig = readonly({
   MonsterConfig_149117_MonsterName = {
     Text = "Hati Sürüsü"
   },
-  MonsterConfig_149840_MonsterName = {
-    Text = "\"Devasa Solucan\""
+  MonsterConfig_150109_Desc = {
+    Text = "O bir dilektir. O oburluktur. O açgözlülüktür.\nO dağdır."
+  },
+  MonsterConfig_150109_MonsterName = {
+    Text = "\"Dağın Solucanı\""
+  },
+  MonsterConfig_152819_MonsterName = {
+    Text = "Kap Aşındırıcı Canavar"
+  },
+  MonsterConfig_152820_MonsterName = {
+    Text = "Kap Aşındırıcı Canavar"
+  },
+  MonsterConfig_152929_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_152929_MonsterName = {
+    Text = "Bitki Aşındırıcı Canavar B"
+  },
+  MonsterConfig_152930_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_152930_MonsterName = {
+    Text = "Bitki Aşındırıcı Canavar A"
+  },
+  MonsterConfig_153001_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153001_MonsterName = {
+    Text = "Bitki Aşındırıcı Elit Canavar"
+  },
+  MonsterConfig_153002_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153002_MonsterName = {
+    Text = "Bitki Aşındırıcı Lider Canavar"
+  },
+  MonsterConfig_153014_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153014_MonsterName = {
+    Text = "Bitki Aşındırıcı Canavar A"
+  },
+  MonsterConfig_153015_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153015_MonsterName = {
+    Text = "Bitki Aşındırıcı Canavar B"
+  },
+  MonsterConfig_153213_MonsterName = {Text = "Nefraea"},
+  MonsterConfig_153987_MonsterName = {
+    Text = "Geçici Yer Tutucu Metin"
+  },
+  MonsterConfig_153989_MonsterName = {
+    Text = "Geçici Yer Tutucu Metin"
+  },
+  MonsterConfig_153990_MonsterName = {
+    Text = "Geçici Yer Tutucu Metin"
+  },
+  MonsterConfig_153994_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153994_MonsterName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153995_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153995_MonsterName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153996_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153996_MonsterName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153997_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_153997_MonsterName = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  MonsterConfig_154027_MonsterName = {
+    Text = "Geçici Yer Tutucu Metin"
   },
   MonsterConfig_20789_Desc = {
     Text = "D-balçık tarafından aşındırılmış bir Mythag öğrencisi. Biçimler bükülmüş, çehreler kasvetli."
@@ -2422,7 +2504,7 @@ local Text_MonsterConfig = readonly({
     Text = "\"Yargı\"nın Elçisi"
   },
   MonsterConfig_44630_Desc = {
-    Text = "Eskiden iyi bir adamdı; sadece komşunun yetimini “büyütmek” için günde 20 saat çalışmaya razıydı."
+    Text = "Eskiden iyi bir adamdı; sadece komşunun yetimini \"büyütmek\" için günde 20 saat çalışmaya razıydı."
   },
   MonsterConfig_44630_MonsterName = {
     Text = "\"Hayırsever\"Kenny"

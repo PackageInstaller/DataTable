@@ -40,35 +40,35 @@ A material used in the Edification of Aequor Awakeners.]]
   },
   Item_10006_Name = {Text = "Delirium"},
   Item_10006_StoryDesc = {
-    Text = "Call its name: Erexis."
+    Text = "Call it by its name: Erexis."
   },
   Item_10007_Desc = {
     Text = "Wheel of Destiny with the Sigil Yield attribute."
   },
   Item_10007_Name = {Text = "Emerge"},
   Item_10007_StoryDesc = {
-    Text = "After a great many years of amassing tremendous power, we hereby declare—"
+    Text = "Ages of labour, oceans of knowledge. Now, we hereby decree—"
   },
   Item_10008_Desc = {
     Text = "Wheel of Destiny with the Crit. Rate attribute."
   },
   Item_10008_Name = {Text = "Favor"},
   Item_10008_StoryDesc = {
-    Text = "Offer love and death to the world."
+    Text = "To the world, my love. And then my death."
   },
   Item_10009_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_10009_Name = {Text = "Frenzy"},
   Item_10009_StoryDesc = {
-    Text = "Neither dwell on the past nor yearn for the future."
+    Text = "No past to mourn. No future to want."
   },
   Item_10010_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_10010_Name = {Text = "Gluttony"},
   Item_10010_StoryDesc = {
-    Text = "All things become mine."
+    Text = "All things come to me. Eventually."
   },
   Item_10011_Desc = {
     Text = "Wheel of Destiny with the Death Resistance attribute."
@@ -107,7 +107,7 @@ Theater Cat VI]]
     Text = "Theater Cat"
   },
   Item_10016_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_10016_Name = {
     Text = "Cursed Rabbit V"
@@ -154,7 +154,7 @@ A material used for enhancing the abilities of Aequor Awakeners.]]
     Text = "Tall Sea Lily"
   },
   Item_10021_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_10021_Name = {
     Text = "Sweet Slug V"
@@ -176,7 +176,9 @@ Memory Crystals dropped in Arcane Dominion, used to exchange items in the Mythag
   Item_10023_Name = {
     Text = "Prototype Knife (Realm) Dev Use"
   },
-  Item_10023_StoryDesc = {Text = "Incomplete"},
+  Item_10023_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_10024_Desc = {
     Text = [[
 The lost consciousness of an ancient will. Mythag enlightens the consciousness of Awakeners through a mysterious ritual, and the Enlightened Awakener will gain permanent enhancements.
@@ -309,7 +311,7 @@ From her paranoia's grip, I have a vague premonition: this ritual that spans mil
     Text = "Given her obsession, I have a vague feeling that this millennia-spanning ritual has yet to reach its end..."
   },
   Item_10033_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_10033_Name = {Text = "Greed"},
   Item_10033_StoryDesc = {
@@ -329,7 +331,7 @@ Convert upon obtaining duplicate Tulu. Activates Tulu's Enlightens.]]
     Text = "Convert upon obtaining duplicate Tulu. Activates Tulu's Enlightens."
   },
   Item_10035_Desc = {
-    Text = "Gift box containing a sufficient amount of Silver. Beware, do not be deceived by their glow."
+    Text = "A gift box containing a sufficient amount of Silver. Beware, do not be deceived by their glow."
   },
   Item_10035_Name = {
     Text = "Premium Silvers Giftbox"
@@ -342,7 +344,7 @@ The Arithmetica magician takes the stage with brilliance]]
   },
   Item_10036_Name = {Text = "Casiah"},
   Item_10037_Desc = {
-    Text = "Gift box containing a small amount of Silver. The quantity is not much, but it is sufficient for use."
+    Text = "A gift box containing a small amount of Silver. The quantity is not much, but it is sufficient for use."
   },
   Item_10037_Name = {
     Text = "Basic Silvers Giftbox"
@@ -371,7 +373,7 @@ Convert upon obtaining duplicate Miryam. Activates Miryam's Enlightens.]]
   },
   Item_10040_Desc = {
     Text = [[
-Betrayal and imprisonment fuel a fierce rebellion, their vengeful flames scorching all of Mysea.
+Betrayal and imprisonment fuel a fierce rebellion, their vengeful flames scorching all of Maysia.
 DMG increases as HP decreases
 Possess a tremendously powerful strike]]
   },
@@ -395,12 +397,12 @@ Provide team support]]
   Item_10043_Desc = {
     Text = [[
 Set:
-Whispers of the Burial Ground I
-Whispers of the Burial Ground II
-Whispers of the Burial Ground III
-Whispers of the Burial Ground IV
-Whispers of the Burial Ground V
-Whispers of the Burial Ground VI]]
+Burial Ground's Sighs I
+Burial Ground's Sighs II
+Burial Ground's Sighs III
+Burial Ground's Sighs IV
+Burial Ground's Sighs V
+Burial Ground's Sighs VI]]
   },
   Item_10043_Name = {
     Text = "Burial Ground's Sighs"
@@ -507,7 +509,7 @@ Everything beautiful, complete, and soft leads to one's downfall, and you choose
 After piercing through the false veil, you look back, and those smiling faces are frozen within pale lines, waiting for your true return.]]
   },
   Item_10057_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_10057_Name = {
     Text = "Feast from Afar I"
@@ -620,56 +622,53 @@ All Skills to Lv. 4]]
   },
   Item_10069_StoryDesc = {
     Text = [[
-The Father of All Beginnings came from gulfs beyond the stars.
-
+The Father of All Beginnings came from gulfs beyond the stars. 
 His feet trod upon the flames, and He spoke, "Let the fire fade."
-
-The molten earth grew still, and upon its face, the Father inscribed the First Law:
+The molten earth grew still, and upon its face, the Father inscribed the First Law: 
 "Let the land be the bedrock of existence."
-Thus were the valleys cloven, and the plains unfurled vast.
+Thus were the valleys cloven, and the plains unfurled vast. 
 And the Word was wrought in stone, the First Tablet decreed.
 
 Then the All-Father turned His gaze unto the burdened clouds, and He proclaimed: "Let the clouds pour forth weeping."
-The waters amassed, and upon them He carved the Second Law:
+The waters amassed, and upon them He carved the Second Law: 
 "Let the waters be the cradle of being."
-And the waters begat lakes, and lakes swelled into seas, and the seas consumed the margins of the earth.
+And the waters begat lakes, and lakes swelled into seas, and the seas consumed the margins of the earth. 
 And the Word was wrought in stone, the Second Tablet anointed.
 
 Then the All-Father beheld the waters, black and voiceless, and He intoned: "Let there be light."
-Light burst forth, and upon it He carved the Third Law:
+Light burst forth, and upon it He carved the Third Law: 
 "Let the light sustain."
-And warmth stole across the depths unplumbed.
+And warmth stole across the depths unplumbed. 
 And the Word was wrought in stone, the Third Tablet consecrated.
 
-Then the All-Father saw earth, water, and light forged, and He declared:
+Then the All-Father saw earth, water, and light forged, and He declared: 
 "Let life awaken."
-He let fall His blood, and upon it He carved the Fourth Law:
+He let fall His blood, and upon it He carved the Fourth Law: 
 "Let the blood hasten life."
 And His blood rained upon the waters, and the deep teemed with life.
 And the Word was wrought in stone, the Fourth Tablet Exalted.
 
-Then the All-Father saw life take root, and He spake:
+Then the All-Father saw life take root, and He spake: 
 "Let life transmute without end."
-Minute beings crept upon the land where waters receded, and upon them He carved the Fifth Law:
+Minute beings crept upon the land where waters receded, and upon them He carved the Sixth Law: 
 "Change shall not slumber."
 And they waxed in roots, in limbs, in forms manifold.
-And the Word was wrought in stone, the Fifth Tablet sealed.
+And the Word was wrought in stone, the Sixth Tablet sealed.
 
-Then the All-Father saw life and change abound, and He ordained: "Let death also descend." And death arose.
-The hoary and feeble faded, and upon them He carved the Sixth Law:
+Then the All-Father saw life and change abound, and He ordained: "Let death also descend." And death arose. 
+The hoary and feeble faded, and upon them He carved the Fifth Law: 
 "The dead shall return unto the genesis."
-And their flesh melted, drawn back to the All-Father's unseen fold.
-And the Word was wrought in stone, the Sixth Tablet inscribed.
+And their flesh melted, drawn back to the All-Father's unseen fold. 
+And the Word was wrought in stone, the Fifth Tablet inscribed.
 
-Then the All-Father beheld life, death, and change entwined, and He spake:
+Then the All-Father beheld life, death, and change entwined, and He spake: 
 "These are My deeds, and I shall grant a boon."
-He took of His own bone, and upon it He carved the Seventh Law:
+He took of His own bone, and upon it He carved the Seventh Law: 
 "At the end of all, My bone shall hold My dominion. Let flesh be the cost, and life be rekindled."
 And the Word was wrought in stone, the Seventh Tablet hallowed.
 
 And the All-Father looked upon all He had shaped, and He reposed.
 The waters enwrapped Him, the light lent Him solace, the earth veiled Him.
-
 And the All-Father slumbered. All things endure by His Word.
 So it standeth, even unto this age.]]
   },
@@ -685,7 +684,7 @@ Edify Tier 2]]
     Text = "Gnosis Amplifier III"
   },
   Item_10071_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_10071_Name = {
     Text = "Cocoon of the Maiden IV"
@@ -703,7 +702,7 @@ At 9 AM daily, if the current remaining uses are less than 5, you gain 1 automat
     Text = "Emergency Gnosis"
   },
   Item_10073_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_10073_Name = {
     Text = "Elevated Focus"
@@ -946,7 +945,7 @@ Adaptable DMG-dealing capabilities]]
   },
   Item_10098_Name = {Text = "Jenkin"},
   Item_10099_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_10099_Name = {
     Text = "Life Drain I"
@@ -1012,7 +1011,7 @@ You are the only Godking, the embodiment of immortality.
 May you end my wait, return to the world, and let me hear your words of wisdom.]]
   },
   Item_10102_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_10102_Name = {
     Text = "Crimson Pulse V"
@@ -1021,7 +1020,7 @@ May you end my wait, return to the world, and let me hear your words of wisdom.]
     Text = "Legends say the creator of the first golem nourished it with his own blood."
   },
   Item_10103_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_10103_Name = {
     Text = "Crimson Pulse I"
@@ -1036,7 +1035,7 @@ May you end my wait, return to the world, and let me hear your words of wisdom.]
     Text = "Ultimate Silver Giftbox"
   },
   Item_10105_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_10105_Name = {
     Text = "Cocoon of the Maiden I"
@@ -1077,7 +1076,7 @@ Gnosis Template*12]]
     Text = "Machinery is the purest of forms."
   },
   Item_10111_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_10111_Name = {
     Text = "Ring of Chamber 36 I"
@@ -1119,7 +1118,7 @@ Convert upon obtaining duplicate "24". Activates "24"'s Enlightens.]]
     Text = "Legends say the creator of the first golem nourished it with his own blood."
   },
   Item_10116_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_10116_Name = {
     Text = "Life Drain IV"
@@ -1142,7 +1141,9 @@ A material used for enhancing the abilities of Aequor Awakeners.]]
   Item_10118_Name = {
     Text = "Prototype Longsword (Aliemus) Dev Use"
   },
-  Item_10118_StoryDesc = {Text = "Incomplete"},
+  Item_10118_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_10119_Desc = {
     Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, DMG Amplification, or Death Resistance."
   },
@@ -1882,7 +1883,7 @@ Unlock after obtaining the skin "Dreamy Vacation".
     Text = "We Will Meet Again"
   },
   Item_116878_StoryDesc = {
-    Text = "You and Ramona couldn't promise to meet again.\n\nAs the Gate slowly closed, the temporary farewell you'd envisioned in your hearts solidified into an inevitable eternity.\n\nSo, when she lightly hooked your little finger in those final, fleeting moments...\nit was already an unexpected and fortunate reunion.\n\n\"You haven't changed at all,\" she says.\n\nFor these words—for the faint warmth of her fingertip—you would give everything to leap across the galaxy and meet her, even across two worlds.\n\nNext year on this day, you vow with a pinky promise."
+    Text = "You and Ramona couldn't promise to meet again.\nAs the Gate slowly closed, the temporary farewell you'd envisioned in your hearts solidified into an inevitable eternity.\nSo, when she lightly hooked your little finger in those final, fleeting moments...\nit was already an unexpected and fortunate reunion.\n\"You haven't changed at all,\" she says.\nFor these words—for the faint warmth of her fingertip—you would give everything to leap across the galaxy and meet her, even across two worlds.\nNext year on this day, you vow with a pinky promise."
   },
   Item_117263_Desc = {
     Text = "Emotional particles drifting through an unknown dream—upon contact, one can hear the bewildered whisper of someone looking back on their journey.\nUnlocks Resonance Nodes in the Main Story \"Paradise\"."
@@ -2055,7 +2056,7 @@ After recording this Posse, you can select the Posse skill: "Reunion's Wish" dur
 Countless longings transform into shooting stars, rushing to your reunion once again.]]
   },
   Item_119952_Name = {
-    Text = "Reunion Wish"
+    Text = "Reunion's Wish"
   },
   Item_119952_StoryDesc = {
     Text = "Countless longings transform into shooting stars, rushing to your reunion once again."
@@ -2071,7 +2072,7 @@ Contains a random Covenant piece for the Cocoon of the Maiden set.]]
   Item_120472_Desc = {
     Text = [[
 Science is spectral analysis, art is photosynthesis.
-Contains a random Covenant piece for the Photosynthesis Ritual set.]]
+Contains a random Covenant piece for the Photosynthesis Rite set.]]
   },
   Item_120472_Name = {
     Text = "Photosynthesis Ritual"
@@ -2099,7 +2100,7 @@ Contains a random Covenant piece for the Sweet Slug set.]]
   },
   Item_120492_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_120492_Name = {
@@ -2265,13 +2266,42 @@ Unlock after obtaining the skin "With Spikenard and Myrrh".
     Text = "\"O you who walk in lifelong penance, may this gift warm your soul, may the Father's love soothe your agony, and bring you sweet, peaceful dreams.\"\n\nThe silver-frosted night neared its end, and the candlelight flickered low.\nFor the first time in a long while, Salvador set aside the heavy stone tablets.\nHe exchanged his solemn, austere robes for a warm, crimson-velvet outfit.\nIn preparation for the coming Solstice Passage, he had visited Daffodil's shop to prepare holiday surprises for the students of Mythag.\n\n\"This is the last gift box...\"\nSalvador settled quietly onto an old chair in a corner of the campus.\nExhaustion finally overtook him, and he unconsciously drifted into a deep slumber.\nIt was a sweet dream.\nThe gift box at his feet mysteriously opened—four gingerbread girls leaped out, their frosting-dotted eyes shining brightly.\nThe scents of cinnamon and clove whirled in a circle in the cold air.\nThat fragrance stirred long-buried memories.\nHe found himself once more in the cathedral cloisters of his childhood, the melting toffee on his tongue sending quiet signals of sweetness.\nAll the blessings once tainted by suffering and plague now quietly awakened, twirling softly to the rhythm of this sugary waltz.\n\nMeanwhile, four sneaky little figures crept toward the sleeping Salvador.\n\"Master... will Master think we are naughty...?\"\n\"Hehe... Aurita's getting so, so curious! Hurry, open it! One, two... wow, so many gingerbread cookies!\"\n\"You, you said your name out loud...! What if... people are gonna hate us...!\"\n\"Then we can just push it on Brown! We're good girls! Didn't do anything!\"\n\nSalvador heard the little gingerbread girls chattering, and felt one of them hop onto his lap, the distinct scent of cinnamon brushing against his wrinkled hand.\nHe realized with a gentle jolt that these were not the phantom sweets of his dream, but the mischievous children of reality.\nHe could easily imagine their happy, glowing faces as they snuck open the gift box.\nFor this moment of beauty, happiness, and peace, he was willing to bear any pain.\n\n\"Oh... my beard, are they tying it to my hair?\"\n\nSalvador pretended to remain fast asleep, allowing the children to continue their joyful \"secret mission.\""
   },
   Item_122107_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_122107_Name = {
     Text = "Countdown Moment"
   },
   Item_122107_StoryDesc = {
-    Text = "In the new year, you decide to hold an unprecedented ceremony to solemnly welcome the passage of time.\nTo this end, you have been preparing for a long time. You light candles, letting their warm glow illuminate the winter night on campus; you set up a high platform in the center of the training ground, covered with a deep red velvet cloth adorned with intricate patterns. you even cut countless colorful ribbons wrapped in gold foil and silver gauze by hand, hoping that this countdown moment transcends the melancholy of farewell, transforming into an everlasting mark embraced by the year-end and the new year.\nBut... something is still missing.\nYou walk deep into the old warehouse, brushing away layers of dust, and finally find that antique clock. Its shell is worn, the hands have long since broken and fallen due to the erosion of time, and it is clearly unusable.\nJust when you are at your wits end, Thais appears, quietly standing behind a brand new clock.\nThat clock feels incredibly familiar. She still smiles playfully, but there is a certain gentle certainty hidden in her eyes.\n\"What do you think? This clock, paired with my dance, will surely be the grandest ceremony.\"\n\"This... can't be Tavi's clock, can it?\"\n\"Oh, you know she has been all alone in the pool, it's too dull for her.\"\n\"Letting her join our ceremony and feel my love might spark her interest a bit~\"\nMidnight quietly arrives, and Thais stands before the giant clock, like a gft wrapped by time itself.\nThe ribbons swirl around her body like unburned fireworks, creating golden-red and silver-blue ripples in the flowing light. The plump bow at her waist is the last knot tied by the new year—she is the grandest gift of the year-end, wrapped in joyful satin, waiting to be unsealed by time.\nHer arms slowly rise, her fingertips tracing the light and shadow, ultimately pointing to the hanging clock behind her. Twelve numbers connect in a halo on the clock face, dancing at her fingertips.\nThe congregation gazes at Thais's exuberant dance, seemingly infected by the joyous atmostphere, beginning to sway in rhythm with her.\nAnd as the chime falls, she lightly taps with her fingertip, touching the beginning of eternity. The bound gift opens its arms, transforming all the celebration stored at year-end into a shower of blessings that scatter across the world."
+    Text = [[
+In the new year, you decided to hold an unprecedented ceremony to welcome the passage of time.
+
+You had been preparing for it for a long time. You lit candles, letting their warm glow illuminate the winter night on campus. You erected a high platform at the center of the training ground and covered it with deep-red velvet cloth adorned with intricate patterns. You even cut countless colorful ribbons by hand, wrapping them in gold foil and silver gauze. You hoped to transform the melancholy of farewell into an everlasting moment embraced by both the departing year and the new one.
+
+But something was still missing.
+
+You ventured deep into the old warehouse, brushing away layers of dust, and finally found an antique clock. Its casing was worn, and its hands had long since broken off and fallen away under the erosion of time. It was clearly unusable.
+
+Just as you were at your wits' end, Thais appeared, standing quietly behind a brand-new clock.
+
+The clock seemed strangely familiar. Thais still wore her playful smile, but a gentle certainty shone in her eyes.
+
+"What do you think? This clock, paired with my dance, will surely make this the grandest ceremony ever."
+
+"This... isn't Tawil's clock, is it?"
+
+"Oh, you know she's been all alone in the pool. It must be terribly dull for her."
+
+"Letting her join our ceremony and feel my love might spark her interest a little~"
+
+Midnight arrived quietly, and Thais stood before the giant clock like a gift wrapped in time itself.
+
+Ribbons swirled around her like unfired fireworks, forming golden-red and silver-blue ripples in the flowing light. The plump bow at her waist was the final knot tied by the new year. She was the grandest gift of the year's end, wrapped in joyful satin and waiting for time to unseal her.
+
+Her arms rose slowly, her fingertips tracing the light and shadows before finally pointing toward the clock hanging behind her. Twelve numbers formed a halo around the clock face, dancing at her fingertips.
+
+The congregation watched Thais's exuberant dance, seemingly infected by the joyous atmosphere, and began to sway along with her.
+
+When the final chime rang out, she lightly tapped the clock with one fingertip, touching the beginning of eternity. The bound gift opened its arms, transforming all the celebration stored at the year's end into a shower of blessings that scattered across the world.]]
   },
   Item_122263_Desc = {
     Text = "Substances leaking from the periphery of the \"Mist\". Rumor has it Mouchette is collecting them as nutrients for Misty Essence."
@@ -3086,7 +3116,7 @@ The goddess of destiny knows neither joy nor sorrow; the wheel of fate turns for
     Text = "Magnolia's Lure"
   },
   Item_125136_StoryDesc = {
-    Text = "That was the second year after my father and I had moved to Shanghai. Evelyne's tearful complaints in her letter left me distraught, and I had already resolved to part ways with her.\n\nShanghai is a land draped in silk and ebony, where every vulture has sensed the chaos stirring in its slumber. Here, paper notes trade for their weight in gold, and whoever commands the shipping routes can move mountains of wealth at a pittance.\n\nYet Evelyne—perhaps driven by the neurosis of her obscure and tainted lineage—clung to her so-called ancestral message. She believed that in the East, sinister deities are worshipped by Their offshoots; that like deep-sea fish, They dangle swaying, delicious bait to lure prey into a slow, imperceptible feast.\n\nShe was wrong. Shanghai bears not the faintest tang of the brine. There is only the pervasive scent of white magnolia—so cloyingly sweet it drowns the senses in equal parts rapture and terror. The very magnolias that ensnared both my father and me.\n\n...Then, I saw her. The instant the woman named \"Xu\" appeared, I knew I could never tear myself away from this ancient soil.\n\nShe made me want to pull her close; she made me want to make her mine; she made me want to @3. She made made MADE Me mE want WANT wAnTwantWANT to SLICE HER, CUT HER, HACK HER forever forEVERFOREVERforever... @2@3@2!!\n\nAh... Why am I here? What am I supposed to take away? Who... am I? It no longer matters. She invited me, and now I sit at the table in that grand mansion.\n\nMy father—as mad now as I—wears a docile smile. A dazzling array of exquisite side dishes fills the table, though the lidded metal tray seems... out of place.\n\nXu sits in the sunset, a golden halo rimming her silhouette against the dying light. Slowly, she lowers her black fan. \n\nShe looks like Evelyne, like my childhood playmate, like a fleeting lover from some hazy romance... like my mother. Her face is as serene and exquisitely sculpted as a gilded temple idol.\n\nI hear no slurping. I smell no copper tang of blood from my father. I only stare, entranced, at that face—then at the pale, slender hand that reaches out, lifts the lid, and selects a choice piece of meat. With two thin wooden sticks, she pinches it up, raising it toward me.\n\nShe calls to me. The rendered animal fat drips onto the corner of my mouth. \"Young sir,\" she says, \"you should eat something.\"\n\nObedient and numb, I open my mouth. The magnolia is already in bloom; it rustles softly, swaying down toward me. \n\n—<Italic:Journal of the Nameless>."
+    Text = "That was the second year after my father and I had moved to Shencheng. Evelyne's tearful complaints in her letter left me distraught, and I had already resolved to part ways with her.\n\nShencheng is a land draped in silk and ebony, where every vulture has sensed the chaos stirring in its slumber. Here, paper notes trade for their weight in gold, and whoever commands the shipping routes can move mountains of wealth at a pittance.\n\nYet Evelyne—perhaps driven by the neurosis of her obscure and tainted lineage—clung to her so-called ancestral message. She believed that in the East, sinister deities are worshipped by Their offshoots; that like deep-sea fish, They dangle swaying, delicious bait to lure prey into a slow, imperceptible feast.\n\nShe was wrong. Shencheng bears not the faintest tang of the brine. There is only the pervasive scent of white magnolia—so cloyingly sweet it drowns the senses in equal parts rapture and terror. The very magnolias that ensnared both my father and me.\n\n...Then, I saw her. The instant the woman named \"Xu\" appeared, I knew I could never tear myself away from this ancient soil.\n\nShe made me want to pull her close; she made me want to make her mine; she made me want to @3. She made made MADE Me mE want WANT wAnTwantWANT to SLICE HER, CUT HER, HACK HER forever forEVERFOREVERforever... @2@3@2!!\n\nAh... Why am I here? What am I supposed to take away? Who... am I? It no longer matters. She invited me, and now I sit at the table in that grand mansion.\n\nMy father—as mad now as I—wears a docile smile. A dazzling array of exquisite side dishes fills the table, though the lidded metal tray seems... out of place.\n\nXu sits in the sunset, a golden halo rimming her silhouette against the dying light. Slowly, she lowers her black fan. \n\nShe looks like Evelyne, like my childhood playmate, like a fleeting lover from some hazy romance... like my mother. Her face is as serene and exquisitely sculpted as a gilded temple idol.\n\nI hear no slurping. I smell no copper tang of blood from my father. I only stare, entranced, at that face—then at the pale, slender hand that reaches out, lifts the lid, and selects a choice piece of meat. With two thin wooden sticks, she pinches it up, raising it toward me.\n\nShe calls to me. The rendered animal fat drips onto the corner of my mouth. \"Young sir,\" she says, \"you should eat something.\"\n\nObedient and numb, I open my mouth. The magnolia is already in bloom; it rustles softly, swaying down toward me. \n\n—<Italic:Journal of the Nameless>."
   },
   Item_125137_Desc = {
     Text = [[
@@ -3969,7 +3999,7 @@ Drops at least {s1}]]
   },
   Item_126362_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_126362_Name = {
@@ -4003,7 +4033,7 @@ Available in "Panlong Soliloquies".
     Text = "Thais-Charm"
   },
   Item_127020_StoryDesc = {
-    Text = "Curriculum #39"
+    Text = "Curriculum #37"
   },
   Item_127021_Desc = {
     Text = "\"For my partner! Loyalty!\""
@@ -4063,8 +4093,16 @@ Available in "Panlong Soliloquies".
   Item_127027_StoryDesc = {
     Text = "Curriculum #35"
   },
+  Item_127028_Desc = {
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"A limited-edition stamp issued internally by Mythag, printed with a girl's adorable face. Perhaps she'd like such a gift herself?"]]
+  },
   Item_127028_Name = {
     Text = "Collector's Stamp: Murphy"
+  },
+  Item_127028_StoryDesc = {
+    Text = "Curriculum #39"
   },
   Item_127029_Desc = {
     Text = "\"No pain, no gain!\""
@@ -4125,12 +4163,12 @@ Available in "Panlong Soliloquies".
   Item_127038_Desc = {
     Text = "\"Quietly now... quietly...\""
   },
-  Item_127038_EmojiName = {Text = "Sneak"},
+  Item_127038_EmojiName = {Text = "Stealth"},
   Item_127038_Name = {
     Text = "Jenkin-Sneak"
   },
   Item_127038_StoryDesc = {
-    Text = "Curriculum #35"
+    Text = "Curriculum #34"
   },
   Item_127039_Desc = {
     Text = "\"How on earth did you get this in here?\""
@@ -4231,7 +4269,7 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
     Text = "Aurita-Dodge"
   },
   Item_127052_StoryDesc = {
-    Text = "Curriculum #35"
+    Text = "Curriculum #34"
   },
   Item_127053_Desc = {
     Text = "\"Let's go!\""
@@ -4264,7 +4302,7 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
     Text = "Traphase - Season 31"
   },
   Item_127056_Desc = {
-    Text = "Obtainable after purchasing \"Premium Topics\" in \"Curriculum\".\n\"A limited-edition stamp issued internally by Mythag, emanating a faint, mysterious glow — seen only on the invitations to certain enigmatic and glamorous banquets.\""
+    Text = "Available after purchasing the \"Premium Topics\" in the \"Curriculum\".\n\"A limited-edition stamp issued internally by Mythag, emanating a faint, mysterious glow—seen only on the invitations to certain enigmatic and glamorous banquets.\""
   },
   Item_127056_Name = {
     Text = "Collector's Stamp: Doresain"
@@ -4357,7 +4395,7 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
     Text = "Uvhash-Brawl"
   },
   Item_127066_StoryDesc = {
-    Text = "Curriculum #35"
+    Text = "Curriculum #34"
   },
   Item_127067_Desc = {
     Text = [[
@@ -4381,7 +4419,7 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
     Text = "Dexter-Credit"
   },
   Item_127069_StoryDesc = {
-    Text = "Curriculum #38"
+    Text = "Curriculum #37"
   },
   Item_127070_Desc = {
     Text = "\"Let me see what's in your heart... Huh? Words can be arranged like this?\""
@@ -4464,7 +4502,7 @@ This Spring Festival is so brief, so sweet, like a beautiful dream. My dear, whe
 gazing upon the countless fireworks lighting the sky... pray, do not forget the devotion of this humble heart.]]
   },
   Item_129628_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_129628_Name = {
     Text = "Roses in Mud"
@@ -4712,7 +4750,7 @@ Drops at least {s1}]]
     Text = "Shiny Scale Dust"
   },
   Item_130053_Desc = {
-    Text = "A versatile Wheel of Destiny that increases the team's Arithmetica Limit and enhances the wielder's Corrosion dealt and Embryo Fusion capabilities."
+    Text = "A versatile Wheel of Destiny that increases the team's Arithmetica Limit, and enhances the wielder's Corrosion Infliction and Embryo Fusion Generation."
   },
   Item_130053_Name = {
     Text = "Fragrant Morphogenesis"
@@ -5213,34 +5251,16 @@ Convert upon obtaining duplicate Shaya. Activates Saya's Enlightens.]]
     Text = "Convert upon obtaining duplicate Saya. Activates Saya's Enlightens."
   },
   Item_130225_Name = {Text = "Saya"},
-  Item_130363_Desc = {
-    Text = "Unlocks after acquiring Awakener \"Tsathoggua\""
-  },
-  Item_130363_Name = {Text = "Tsathoggua"},
-  Item_130364_Desc = {
+  Item_130542_Desc = {
     Text = [[
-The lost consciousness of an ancient will. Mythag enlightens the consciousness of Awakeners through a mysterious ritual, and the Enlightened Awakener will gain permanent enhancements.
-Convert upon obtaining duplicate Tsathoggua. Activates Tsathoggua's Enlightens.]]
-  },
-  Item_130364_Name = {
-    Text = "Shard: Tsathoggua"
-  },
-  Item_130364_StoryDesc = {
-    Text = "Convert upon obtaining duplicate Tsathoggua. Activates Tsathoggua's Enlightens."
-  },
-  Item_130366_Name = {Text = "Tsathoggua"},
-  Item_130367_Name = {Text = "Tsathoggua"},
-  Item_130468_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
-  },
-  Item_130468_Name = {
-    Text = "Tsathoggua SR (Suggested Translation)"
-  },
-  Item_130468_StoryDesc = {
-    Text = "Tsathoggua SR (Suggested Translation)"
+Available after purchasing the "Premium Topics" in the "Curriculum".
+I shall give my finest performance. I will not fail your expectations, my lord!]]
   },
   Item_130542_Name = {
     Text = "Mythag Interlude: Ogier"
+  },
+  Item_130542_StoryDesc = {
+    Text = "Curriculum #38"
   },
   Item_130543_Desc = {
     Text = [[
@@ -5275,8 +5295,16 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
   Item_130545_StoryDesc = {
     Text = "Curriculum #32"
   },
+  Item_130546_Desc = {
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"I've never taken part in anything like this... It is indeed a novel experience."]]
+  },
   Item_130546_Name = {
     Text = "Mythag Interlude: Alva"
+  },
+  Item_130546_StoryDesc = {
+    Text = "Curriculum #40"
   },
   Item_130547_Desc = {
     Text = "Available after purchasing the \"Premium Topics\" in the \"Curriculum\".\n\"Um... I, \"we\" can play many roles—if you need us to.\""
@@ -5300,8 +5328,8 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
   },
   Item_130549_Desc = {
     Text = [[
-Obtainable after purchasing "Premium Topics" in "Curriculum".
-"This is rosemary, for Remembrance; and here is pansy, for thoughts... Ah, forgive me, I was reciting my lines. I'm quite fond of this scene where one ascends with flowers in hand."]]
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"This is rosemary, for remembrance; and here is pansy, for thoughts... Ah, forgive me, I was reciting my lines. I'm quite fond of this scene where one ascends with flowers in hand."]]
   },
   Item_130549_Name = {
     Text = "Mythag Interlude: Nymphaea"
@@ -6030,8 +6058,8 @@ Obtainable in "Unfading Memories."
   },
   Item_132445_Desc = {
     Text = [[
-Obtainable after purchasing "Premium Topics" in "Curriculum".
-"Wow! The ocean is sparkling, and there are so many, so many companions!"]]
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"Wow! The ocean is sparkling, and there are so many, so many friends!"]]
   },
   Item_132445_Name = {
     Text = "Unfading Yesterday: Aurita"
@@ -6041,7 +6069,7 @@ Obtainable after purchasing "Premium Topics" in "Curriculum".
   },
   Item_132446_Desc = {
     Text = [[
-Available after purchasing the "Premium Topics" in "Curriculum".
+Available after purchasing the "Premium Topics" in the "Curriculum".
 "Let me test your strength!"]]
   },
   Item_132446_Name = {
@@ -6052,7 +6080,7 @@ Available after purchasing the "Premium Topics" in "Curriculum".
   },
   Item_132448_Desc = {
     Text = [[
-Available after purchasing the "Premium Topics" in "Curriculum".
+Available after purchasing the "Premium Topics" in the "Curriculum".
 "My lord, will you save me..."]]
   },
   Item_132448_Name = {
@@ -6093,8 +6121,16 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
   Item_132451_StoryDesc = {
     Text = "Curriculum #33"
   },
+  Item_132452_Desc = {
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"Looking at you gives me so much inspiration. How delightful."]]
+  },
   Item_132452_Name = {
     Text = "Unfading Yesterday: Sanga"
+  },
+  Item_132452_StoryDesc = {
+    Text = "Curriculum #39"
   },
   Item_132453_Desc = {
     Text = [[
@@ -6114,7 +6150,7 @@ To help Coalsie I with their look, Coalsie II reluctantly lent out his beloved M
   },
   Item_132604_Name = {Text = "Coalsie II"},
   Item_132604_StoryDesc = {
-    Text = "‘26 April Fools Special Avatar"
+    Text = "'26 April Fools Special Avatar"
   },
   Item_132663_Desc = {
     Text = [[
@@ -6163,7 +6199,7 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
   },
   Item_132672_Name = {Text = "Coalsie I"},
   Item_132672_StoryDesc = {
-    Text = "‘26 April Fools Special Avatar"
+    Text = "'26 April Fools Special Avatar"
   },
   Item_132701_Desc = {
     Text = "High-purity active ions formed from the reaction between spiritual energy and Silver Cores—proof of your battles fought in the name of remembrance."
@@ -6206,7 +6242,7 @@ Unlocked after obtaining the outfit "Suggested Translation".
     Text = "Private Afternoon"
   },
   Item_133338_StoryDesc = {
-    Text = "Morning rides meant trotting with local squires to gauge their stance on the Reform Bill; luncheons required trading flattery with high-society matrons. At dinner, there were hollow, endless pre-meal prayers under silver candelabras, and even after the opera, the theater corridors were a gauntlet of ceaseless social pleasantries.\n\n\"Only afternoon tea on the back lawn feels like the only time that's truly mine.\"\n\"You are my first guest for afternoon tea. I’ll let you choose the topic then.\"\n\nSorel lifted a freshly poured cup of black tea.\n\"What would you like to know? Count de Crémay’s stance on the Reform Bill? The Beaumont family’s political gambling? Or perhaps a Viscountess’s secrets?\"\n\"None? You only care about the taste of this pink dessert?\"\nShe took a slow sip, her gaze finally settling on you.\n\"Then, by all means, have a taste.\"\n\"Some things must be experienced firsthand to be truly understood.\"\n\"Wouldn't you agree, my esteemed—Excellency?\"\n\nBlack mist began to seep from the collar and cuffs of the guest's uniform, churning into a mass of dark chaos.\n\"Hehehe... do you really think you can escape your fate?\"\n\"The sun is perfect, and I intend to enjoy my rare moment of leisure first,\" Sorel replied. \"If you wish to sample the season’s finest tea and sponge cake, help yourself. Otherwise, come back when my break is over.\""
+    Text = "Morning rides meant trotting with local squires to gauge their stance on the Reform Bill; luncheons required trading flattery with high-society matrons. At dinner, there were hollow, endless pre-meal prayers under silver candelabras, and even after the opera, the theater corridors were a gauntlet of ceaseless social pleasantries.\n\n\"Only afternoon tea on the back lawn feels like the only time that's truly mine.\"\n\"You are my first guest for afternoon tea. I'll let you choose the topic then.\"\n\nSorel lifted a freshly poured cup of black tea.\n\"What would you like to know? Count de Crémay's stance on the Reform Bill? The Beaumont family's political gambling? Or perhaps a Viscountess's secrets?\"\n\"None? You only care about the taste of this pink dessert?\"\nShe took a slow sip, her gaze finally settling on you.\n\"Then, by all means, have a taste.\"\n\"Some things must be experienced firsthand to be truly understood.\"\n\"Wouldn't you agree, my esteemed—Excellency?\"\n\nBlack mist began to seep from the collar and cuffs of the guest's uniform, churning into a mass of dark chaos.\n\"Hehehe... do you really think you can escape your fate?\"\n\"The sun is perfect, and I intend to enjoy my rare moment of leisure first,\" Sorel replied. \"If you wish to sample the season's finest tea and sponge cake, help yourself. Otherwise, come back when my break is over.\""
   },
   Item_133339_Desc = {
     Text = "Unlock & Complete all Tasks to Claim Extra Rewards"
@@ -6221,15 +6257,18 @@ Unlocked after obtaining the outfit "Suggested Translation".
     Text = "Sakura Reveries"
   },
   Item_133355_StoryDesc = {
-    Text = "As a top student at Mythag, Ramona operates on pure logic and reason. She is calm, witty, and incredibly reliable.\nYet occasionally, even she falls into quiet reverie when faced with the world’s absolute terror—or its absolute splendor.\nGazing at the endless sea of pink, Ramona fell silent.\nShe knew these cherry blossoms would fade within three weeks, their lush branches soon turning bare and desolate.\nA human life lasts far longer than three weeks or thirty years, yet like these trees, it comes only once.\nThe greatest human illusion is the belief that one will live forever.\nRamona understands this.\nLike the blooming and wilting of flowers, human life and death are ultimately just phenomena of nature.\nRamona understands this, too.\nBut humans always seek to give their existence meaning; that is why every new student enters the gates of Mythag.\nThey are the pioneers against Dissolution, the final line of defense for humanity’s future.\nTheir lives aren't just natural phenomena; even destined to perish, they are actively shaping the course of this world.\nThey fight side by side, weathering every storm together.\nLike two blossoms on the same branch, they bud together, sway in the wind together, and wither together.\nNow, it is time to go back.\nThe one who relies on her—and whom she can rely on in return—is still waiting."
+    Text = "As a top student at Mythag, Ramona operates on pure logic and reason. She is calm, witty, and incredibly reliable.\nYet occasionally, even she falls into quiet reverie when faced with the world's absolute terror—or its absolute splendor.\nGazing at the endless sea of pink, Ramona fell silent.\nShe knew these cherry blossoms would fade within three weeks, their lush branches soon turning bare and desolate.\nA human life lasts far longer than three weeks or thirty years, yet like these trees, it comes only once.\nThe greatest human illusion is the belief that one will live forever.\nRamona understands this.\nLike the blooming and wilting of flowers, human life and death are ultimately just phenomena of nature.\nRamona understands this, too.\nBut humans always seek to give their existence meaning; that is why every new student enters the gates of Mythag.\nThey are the pioneers against Dissolution, the final line of defense for humanity's future.\nTheir lives aren't just natural phenomena; even destined to perish, they are actively shaping the course of this world.\nThey fight side by side, weathering every storm together.\nLike two blossoms on the same branch, they bud together, sway in the wind together, and wither together.\nNow, it is time to go back.\nThe one who relies on her—and whom she can rely on in return—is still waiting."
   },
   Item_133404_Desc = {
     Text = [[
 Available after purchasing the "Premium Topics" in the "Curriculum".
-"Ta-da! Here is the gourmet prop set you ordered!"]]
+Ta-da~ Here's the gourmet prop combo you ordered~]]
   },
   Item_133404_Name = {
     Text = "Mythag Interlude: Karen"
+  },
+  Item_133404_StoryDesc = {
+    Text = "Curriculum #38"
   },
   Item_133405_Name = {
     Text = "Mythag Interlude: Tawil"
@@ -6244,7 +6283,7 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
     Text = "Curriculum #32"
   },
   Item_133477_Desc = {
-    Text = "The clinking of iron chains echoed through the empty dungeon.\nWith her only working hand, the girl dragged her broken body, inching slowly toward the pitch-black slime.\nHere, the only witnesses were the mounds of bones piled in the corner.\nShe didn't care whether she'd end up like them. She only knew how much people feared that power.\n\n\"At least... it can't be worse than this...\"\n\nThe slime crept upward along her slender index finger and swallowed her whole in an instant.\nIt began to churn and boil. It writhed with a frenzied joy, as if it had finally found its destined vessel.\nAfter a long while, silence returned to the cell. Twisted hands pierced through the cocoon of slime, tearing open the last shell that had ever kept her from the world.\nThe girl gazed calmly at her limbs, now mutated into oozing black slime. The chains binding her wrists and neck shattered effortlessly against this new power. For the first time, she felt truly unburdened.\nShe breathed in the prison air greedily. The stench of rotting corpses and filth surrounded her, but she did not care.\nFor she had finally tasted it—the thing she had dreamed of since birth:\n<Italic:Freedom.>\nThe cage was broken. The goddess of vengeance bared her claws, turning her wrath upon all who had enslaved her.\n...\nPeople screamed.\n\"H-help! This slave's gone mad! Guards! Where are the guards?!\"\nPeople begged.\n\"Don't kill me! Please, let me go... I—I’ll give you all my money!\"\nPeople fled.\n\"The King is dead! Run, run for your lives! She's not human... she's a monster!\"\nPeople fell silent.\n\"...Ngh... Ugh...\"\n...\nThe slaughter ceased. She casually tossed aside a head without a glance—a face frozen in the grimace of suffocation, airway clogged, life choked out.\nWith her fury spent, she began to wonder: <Italic:what now?>\nThe wind swept through the corpse-littered city-state, carrying sludge and blood to smear the ruins in wanton strokes.\nFinally, the girl took a step forward.\nShe would live as a warrior—restless, unyielding—to sow the seeds of freedom.\nShe would journey north, all the way to the ends of the polar ice."
+    Text = "The clinking of iron chains echoed through the empty dungeon.\nWith her only working hand, the girl dragged her broken body, inching slowly toward the pitch-black slime.\nHere, the only witnesses were the mounds of bones piled in the corner.\nShe didn't care whether she'd end up like them. She only knew how much people feared that power.\n\n\"At least... it can't be worse than this...\"\n\nThe slime crept upward along her slender index finger and swallowed her whole in an instant.\nIt began to churn and boil. It writhed with a frenzied joy, as if it had finally found its destined vessel.\nAfter a long while, silence returned to the cell. Twisted hands pierced through the cocoon of slime, tearing open the last shell that had ever kept her from the world.\nThe girl gazed calmly at her limbs, now mutated into oozing black slime. The chains binding her wrists and neck shattered effortlessly against this new power. For the first time, she felt truly unburdened.\nShe breathed in the prison air greedily. The stench of rotting corpses and filth surrounded her, but she did not care.\nFor she had finally tasted it—the thing she had dreamed of since birth:\n<Italic:Freedom.>\nThe cage was broken. The goddess of vengeance bared her claws, turning her wrath upon all who had enslaved her.\n...\nPeople screamed.\n\"H-help! This slave's gone mad! Guards! Where are the guards?!\"\nPeople begged.\n\"Don't kill me! Please, let me go... I—I'll give you all my money!\"\nPeople fled.\n\"The King is dead! Run, run for your lives! She's not human... she's a monster!\"\nPeople fell silent.\n\"...Ngh... Ugh...\"\n...\nThe slaughter ceased. She casually tossed aside a head without a glance—a face frozen in the grimace of suffocation, airway clogged, life choked out.\nWith her fury spent, she began to wonder: <Italic:what now?>\nThe wind swept through the corpse-littered city-state, carrying sludge and blood to smear the ruins in wanton strokes.\nFinally, the girl took a step forward.\nShe would live as a warrior—restless, unyielding—to sow the seeds of freedom.\nShe would journey north, all the way to the ends of the polar ice."
   },
   Item_133477_Name = {
     Text = "The Chainbreaker"
@@ -6344,7 +6383,12 @@ Write love into songs, into poems.
 Then bloom, and dye this world with our joy.]]
   },
   Item_140193_Desc = {
-    Text = "Highly pure Silver Prime extracted from D-Slime, exceptionally rare. Can be refined or decayed into Silver. When Silver Prime is consumed, gifted Silver Prime will be deducted first."
+    Text = [[
+A highly purified Silver Prime extracted from D-Slime, extremely rare. Can be refined or decayed into Silver.
+
+Gifted Silver Prime will be consumed first.
+Extracted: {s1}
+Gifted: {s2}]]
   },
   Item_140193_Name = {
     Text = "Silver Prime"
@@ -6352,7 +6396,7 @@ Then bloom, and dye this world with our joy.]]
   Item_140199_Desc = {
     Text = "\"What is this?\""
   },
-  Item_140199_EmojiName = {Text = "Huh?"},
+  Item_140199_EmojiName = {Text = "Hmm?"},
   Item_140199_Name = {Text = "Saya-Huh?"},
   Item_140200_Desc = {
     Text = "\"This one, this one... and everything except these, wrap it all up~\""
@@ -6371,7 +6415,7 @@ Then bloom, and dye this world with our joy.]]
   Item_140203_Desc = {
     Text = "\"Zzz... Good night~\""
   },
-  Item_140203_EmojiName = {Text = "Resting"},
+  Item_140203_EmojiName = {Text = "Rest"},
   Item_140203_Name = {
     Text = "Saya-Resting"
   },
@@ -6388,7 +6432,7 @@ Then bloom, and dye this world with our joy.]]
     Text = "Saya-Floaty"
   },
   Item_140206_Desc = {
-    Text = "\"A limited-edition stamp issued internally by Mythag. Its surface displays a v&%2uS, tHrOｦ爨kNg m齉ﾍS oF fLｳeﾎh... It features a beautiful green-haired girl.\""
+    Text = "Available after purchasing the \"Premium Topics\" in the \"Curriculum\".\n\"A limited-edition stamp issued internally by Mythag. Its surface displays a v&%2uS, tHrOｦψkNg mæﾍS oF fLｳeﾎh... It features a beautiful green-haired girl.\""
   },
   Item_140206_Name = {
     Text = "Collector's Stamp: Saya"
@@ -6688,7 +6732,7 @@ Drops at least {s1}]]
     Text = "By the Silver Key: Pontos"
   },
   Item_141169_StoryDesc = {
-    Text = "Pontos gameplay event"
+    Text = "Pontos Event"
   },
   Item_141170_Desc = {
     Text = [[
@@ -6946,7 +6990,7 @@ Drops at least {s1}]]
     Text = "Wheel of Destiny with the Crit. DMG attribute."
   },
   Item_141202_Name = {
-    Text = "Compass to False North"
+    Text = "The Errant Compass"
   },
   Item_141202_StoryDesc = {
     Text = "The old witch drifted between merchant ships, her figure always cloaked in the shadows of her tattered robe. The compass, she said, would guide people exactly where they were meant to go. The sailors laughed and jeered at her herb-scented nonsense, tossed down five Leonian Florins, and walked away with the exquisite brass trinket.\nLater, they docked at a small harbor town—one that would eventually lose its name.\nPontos loved this story. The compass's owner was charmed by Pontos.\nAfter all, no one could dislike Pontos—he was humorous, cheerful, as carefree as a passing breeze.\nGifted to his beloved nephew, it was meant to be a wonderful keepsake, a key to awaken his yearning for the distant town. Yet, it concealed the boy from him. Pontos would not allow it, nor would he ever permit his nephew's life to take any other course.\nYears passed, and as Pontos wandered through countless moonlit nights, searching for the figure who should have returned to Ebwynnos, this was exactly what he thought.\nOh right, that futile, protective spell had worn off at last. Pontos could finally bring him back.\nPontos knew the old tale well—that the compass guides people exactly where they are meant to go. What he failed to realize, however, was that just as every ship charts its own course, different travelers will inevitably choose different paths."
@@ -6970,10 +7014,10 @@ Drops at least {s1}]]
     Text = "Colossal \"Prey\""
   },
   Item_141205_Desc = {
-    Text = "A Wheel of Destiny that amplifies the wielder's STR▼ effects and boosts the team's Crit. DMG at key moments. Scoring a kill also increases the wielder's Aliemus gain at turn end."
+    Text = "A Wheel of Destiny that amplifies the wielder's STR▼ Infliction and boosts the team's Crit. DMG at key moments. Scoring a kill also increases the wielder's Aliemus recovery at turn end."
   },
   Item_141205_Name = {
-    Text = "The Living Cage"
+    Text = "Living Cage"
   },
   Item_141205_StoryDesc = {
     Text = "If wishes could truly come true, Pontos would wish for farewells to announce themselves before they arrived.\nHis parents vanished without a trace. On a quiet afternoon, his sister Leisha hired a rickshaw, which later brought them to a long iron behemoth reeking of diesel, rattling and roaring, until it spat him out at a seaside town.\nLeisha never breathed a single word about their parents' whereabouts. After a fierce argument, he stormed off, rushing into the harbor thick with the stench of brine and fish.\nThe sea folk, with unnaturally wide-set eyes, were peddling bizarre fish dredged from the abyss—depths no human strength could ever reach.\n\"Hey, stay back. Those fish might be cursed, just like the creatures that caught them,\" a passerby warned in a hushed tone.\nNo one wanted to see this handsome, newly arrived young man get mixed up in trouble.\nHe offered his habitual easygoing smile, but his gaze was irresistibly drawn to a dark, decaying lure. Right beneath it lay a gaping maw bristling with sharp teeth, ugly and contorted, curving inward in savage disarray. A phantom voice murmured from the depths of his mind, recounting the life of this dead creature.\n<Italic:Down in the lightless deep, it lured, plundered, and stopped at nothing. Its body was a fortress, a living cage, trapping its offspring, its lovers, its enemies, and its prey.>\n<Italic:All the beautiful things in its life were meant to be fleeting, but it held them all fast. It made its own body their vessel, fusing them in an inseparable, eternal embrace.>\nPontos gave his head a sharp shake, looking around in terror amidst a sharp, ringing noise in his ears.\nThe voice receded like a tide. He dismissed the whole episode as a fleeting delusion, silently mocking his own frayed nerves.\nAnd so, entirely unaware, he began his descent into his preordained fate."
@@ -7945,29 +7989,11 @@ Obtained by completing designated missions in the "Comms Shifting" event.
     Text = "Curriculum #35"
   },
   Item_143936_Name = {Text = "Taisui"},
-  Item_143937_Desc = {
-    Text = "Suggested Translation"
-  },
-  Item_143937_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_143938_Desc = {
-    Text = "Suggested Translation"
-  },
-  Item_143938_Name = {
-    Text = "Suggested Translation"
-  },
   Item_143939_Name = {
     Text = "Suggested Translation"
   },
-  Item_143940_Desc = {
-    Text = "Suggested Translation"
-  },
-  Item_143940_Name = {
-    Text = "Suggested Translation"
-  },
   Item_144225_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_144225_Name = {
     Text = "Suggested Translation"
@@ -7975,541 +8001,10 @@ Obtained by completing designated missions in the "Comms Shifting" event.
   Item_144225_StoryDesc = {
     Text = "Taisui SR (Placeholder Text)"
   },
-  Item_144226_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144226_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144227_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144227_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144228_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144228_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144229_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144229_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144230_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144230_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144231_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144231_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144232_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144232_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144233_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144233_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144234_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144234_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144235_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144235_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144236_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144236_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144237_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144237_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144238_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144238_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144239_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144239_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144240_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144240_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144241_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144241_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144242_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144242_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144243_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144243_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144244_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144244_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144245_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144245_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144246_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144246_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144247_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144247_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144248_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144248_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144249_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144249_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144250_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144250_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144251_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144251_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144252_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144252_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144253_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144253_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144254_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144254_Name = {
-    Text = "Suggested Translation"
-  },
   Item_144255_Desc = {
-    Text = "Unlocked after obtaining Awakener \"太岁\""
+    Text = "Unlocked after obtaining Awakener \"Taisui\""
   },
   Item_144255_Name = {Text = "Taisui"},
-  Item_144256_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144256_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144257_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144257_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144258_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144258_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144259_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144259_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144260_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144260_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144261_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144261_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144262_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144262_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144263_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144263_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144264_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144264_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144265_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144265_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144266_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144266_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144267_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144267_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144268_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144268_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144269_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144269_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144270_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144270_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144271_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144271_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144272_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144272_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144273_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144273_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144274_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144274_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144275_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144275_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144276_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144276_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144277_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144277_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144278_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144278_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144279_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144279_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144280_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144280_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144281_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144281_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144282_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144282_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144283_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144283_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144284_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144284_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144285_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144285_Name = {
-    Text = "Suggested Translation"
-  },
   Item_144286_Desc = {
     Text = [[
 It is the lost spirit of an ancient will. Mythag enlightens the Awakener's spirit through mysterious rituals, and the enlightened Awakener will permanently enhance their mental abilities.
@@ -8519,124 +8014,7 @@ Obtained by conversion upon receiving duplicate Taisui, used to activate Taisui'
     Text = "Shard·Taisui"
   },
   Item_144286_StoryDesc = {
-    Text = "Obtained by conversion upon receiving duplicate Taisui, used to activate Taisui's Enlighten."
-  },
-  Item_144287_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144287_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144288_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144288_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144289_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144289_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144290_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144290_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144291_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144291_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144292_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144292_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144293_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144293_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144294_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144294_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144295_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144295_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144296_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144296_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144297_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144297_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144298_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144298_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_144299_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_144299_Name = {
-    Text = "Suggested Translation"
+    Text = "Convert upon obtaining duplicate Taisui. Activates Taisui's Enlightens."
   },
   Item_144346_Desc = {
     Text = "Suggested Translation"
@@ -8674,8 +8052,16 @@ Drop at least {s1}]]
   Item_144521_StoryDesc = {
     Text = "Curriculum #36"
   },
+  Item_144522_Desc = {
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+A limited-edition stamp issued internally by Mythag. It seems to implore every collector who obtains it to slash it, to tear it apart.]]
+  },
   Item_144522_Name = {
     Text = "Premium Collector's Stamp: Leigh"
+  },
+  Item_144522_StoryDesc = {
+    Text = "Curriculum #38"
   },
   Item_144523_Name = {
     Text = "Collector's Stamp: Uvhash"
@@ -8690,7 +8076,7 @@ Drop at least {s1}]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1620]]
+Drops at least {s1}]]
   },
   Item_145273_Name = {
     Text = "Crimson Sacrifice"
@@ -8699,7 +8085,7 @@ Drops at least 1620]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1848]]
+Drops at least {s1}]]
   },
   Item_145274_Name = {
     Text = "Crimson Sacrifice"
@@ -8708,7 +8094,7 @@ Drops at least 1848]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1440]]
+Drops at least {s1}]]
   },
   Item_145275_Name = {
     Text = "Crimson Sacrifice"
@@ -8732,7 +8118,7 @@ Drops at least 1440]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1512]]
+Drops at least {s1}]]
   },
   Item_145278_Name = {
     Text = "Crimson Sacrifice"
@@ -8741,7 +8127,7 @@ Drops at least 1512]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1680]]
+Drops at least {s1}]]
   },
   Item_145279_Name = {
     Text = "Crimson Sacrifice"
@@ -8750,7 +8136,7 @@ Drops at least 1680]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1248]]
+Drops at least {s1}]]
   },
   Item_145280_Name = {
     Text = "Crimson Sacrifice"
@@ -8770,7 +8156,7 @@ The storm shatters to ruin. The storm never looks back.]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 960]]
+Drops at least {s1}]]
   },
   Item_145282_Name = {
     Text = "Crimson Sacrifice"
@@ -8779,7 +8165,7 @@ Drops at least 960]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1728]]
+Drops at least {s1}]]
   },
   Item_145283_Name = {
     Text = "Crimson Sacrifice"
@@ -8788,7 +8174,7 @@ Drops at least 1728]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1320]]
+Drops at least {s1}]]
   },
   Item_145284_Name = {
     Text = "Crimson Sacrifice"
@@ -8797,7 +8183,7 @@ Drops at least 1320]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1452]]
+Drops at least {s1}]]
   },
   Item_145285_Name = {
     Text = "Crimson Sacrifice"
@@ -8806,7 +8192,7 @@ Drops at least 1452]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1080]]
+Drops at least {s1}]]
   },
   Item_145286_Name = {
     Text = "Crimson Sacrifice"
@@ -8815,7 +8201,7 @@ Drops at least 1080]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1560]]
+Drops at least {s1}]]
   },
   Item_145287_Name = {
     Text = "Crimson Sacrifice"
@@ -8824,7 +8210,7 @@ Drops at least 1560]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1152]]
+Drops at least {s1}]]
   },
   Item_145288_Name = {
     Text = "Crimson Sacrifice"
@@ -8833,7 +8219,7 @@ Drops at least 1152]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 2016]]
+Drops at least {s1}]]
   },
   Item_145289_Name = {
     Text = "Crimson Sacrifice"
@@ -8853,7 +8239,7 @@ Convert upon obtaining duplicate Lotan: Cetarchon. Activates Lotan: Cetarchon's 
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1440]]
+Drops at least {s1}]]
   },
   Item_145291_Name = {
     Text = "Crimson Sacrifice"
@@ -8862,7 +8248,7 @@ Drops at least 1440]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1056]]
+Drops at least {s1}]]
   },
   Item_145292_Name = {
     Text = "Crimson Sacrifice"
@@ -8871,7 +8257,7 @@ Drops at least 1056]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1320]]
+Drops at least {s1}]]
   },
   Item_145293_Name = {
     Text = "Crimson Sacrifice"
@@ -8883,7 +8269,7 @@ Drops at least 1320]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1188]]
+Drops at least {s1}]]
   },
   Item_145295_Name = {
     Text = "Crimson Sacrifice"
@@ -8892,7 +8278,7 @@ Drops at least 1188]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1200]]
+Drops at least {s1}]]
   },
   Item_145296_Name = {
     Text = "Crimson Sacrifice"
@@ -8901,7 +8287,7 @@ Drops at least 1200]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1716]]
+Drops at least {s1}]]
   },
   Item_145297_Name = {
     Text = "Crimson Sacrifice"
@@ -8910,7 +8296,7 @@ Drops at least 1716]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1872]]
+Drops at least {s1}]]
   },
   Item_145298_Name = {
     Text = "Crimson Sacrifice"
@@ -8919,7 +8305,7 @@ Drops at least 1872]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1440]]
+Drops at least {s1}]]
   },
   Item_145299_Name = {
     Text = "Crimson Sacrifice"
@@ -8948,7 +8334,7 @@ Achievement reward in the event "Leviathan's Game".
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 2160]]
+Drops at least {s1}]]
   },
   Item_145302_Name = {
     Text = "Crimson Sacrifice"
@@ -8957,7 +8343,7 @@ Drops at least 2160]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1404]]
+Drops at least {s1}]]
   },
   Item_145303_Name = {
     Text = "Crimson Sacrifice"
@@ -8966,7 +8352,7 @@ Drops at least 1404]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1980]]
+Drops at least {s1}]]
   },
   Item_145304_Name = {
     Text = "Crimson Sacrifice"
@@ -8975,7 +8361,7 @@ Drops at least 1980]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1800]]
+Drops at least {s1}]]
   },
   Item_145305_Name = {
     Text = "Crimson Sacrifice"
@@ -8984,7 +8370,7 @@ Drops at least 1800]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1296]]
+Drops at least {s1}]]
   },
   Item_145306_Name = {
     Text = "Crimson Sacrifice"
@@ -8993,7 +8379,7 @@ Drops at least 1296]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1344]]
+Drops at least {s1}]]
   },
   Item_145307_Name = {
     Text = "Crimson Sacrifice"
@@ -9002,7 +8388,7 @@ Drops at least 1344]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1584]]
+Drops at least {s1}]]
   },
   Item_145308_Name = {
     Text = "Crimson Sacrifice"
@@ -9011,13 +8397,13 @@ Drops at least 1584]]
     Text = [[
 Leviathan will delight in your ambition and ruthlessness, dear challenger.
 
-Drops at least 1584]]
+Drops at least {s1}]]
   },
   Item_145309_Name = {
     Text = "Crimson Sacrifice"
   },
   Item_145310_Desc = {
-    Text = "Unlock after acquiring Awakener \"Lotan: Cetarchon\""
+    Text = "Unlocks after acquiring Awakener \"Lotan: Cetarchon\""
   },
   Item_145310_Name = {
     Text = "Lotan: Cetarchon"
@@ -9063,521 +8449,11 @@ It is only that small, unspeakable desire nestled at the bottom of every human h
   },
   Item_146539_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_146539_Name = {
     Text = "Milestone Special: Astral Reign Ⅵ"
-  },
-  Item_146668_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146668_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146669_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146669_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146670_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146670_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146671_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146671_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146672_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146672_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146673_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146673_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146674_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146674_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146675_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146675_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146676_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146676_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146677_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146677_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146678_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146678_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146679_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146679_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146680_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146680_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146681_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146681_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146682_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146682_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146683_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146683_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146684_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146684_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146685_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146685_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146686_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146686_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146687_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146687_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146688_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146688_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146689_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146689_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146690_Desc = {
-    Text = "Suggested Translation"
-  },
-  Item_146690_Name = {
-    Text = "By the Silver Key: Genesis Ogier"
-  },
-  Item_146690_StoryDesc = {
-    Text = "Genesis Ogier gameplay activity"
-  },
-  Item_146691_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146691_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146692_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146692_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146693_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146693_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146694_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146694_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146695_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146695_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146696_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146696_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146697_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146697_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146698_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146698_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146699_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146699_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146700_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146700_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146701_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146701_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146702_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146702_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146703_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146703_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146704_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146704_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146705_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146705_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146706_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146706_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146707_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146707_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146708_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146708_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146709_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146709_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146710_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146710_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146711_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146711_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146712_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146712_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146713_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146713_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146714_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146714_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146715_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146715_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146716_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146716_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146717_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146717_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146718_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146718_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146719_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146719_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146720_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146720_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146721_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146721_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146722_Desc = {
-    Text = [[
-Temporary Text
-
-Drop at least {s1}]]
-  },
-  Item_146722_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146872_Desc = {
-    Text = "Suggested Translation"
-  },
-  Item_146872_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_146947_Desc = {
-    Text = "After recording this Posse, you can select the Posse Skill: \"Permanent New Chapter\" during team formation.\n\nNo matter what yesterday held, when the Sun rises again, turn the story to the next page — for it will be a brand new chapter."
-  },
-  Item_146947_Name = {
-    Text = "Permanent New Chapter"
-  },
-  Item_146947_StoryDesc = {
-    Text = "No matter what yesterday held, when the sun rises again, turn the story to the next page — it will be a brand new chapter."
   },
   Item_147220_Desc = {
     Text = [[
@@ -9669,7 +8545,7 @@ Obtained by converting duplicate Tinct: Vespera, used to activate Tinct: Vespera
     Text = "Shard·Tinct: Vespera"
   },
   Item_147229_StoryDesc = {
-    Text = "Obtained by converting duplicate Tinct: Vespera, used to activate Tinct: Vespera's Enlighten."
+    Text = "Convert upon obtaining duplicate Tinct: Vespera. Activates Tinct: Vespera's Enlightens."
   },
   Item_147230_Desc = {
     Text = [[
@@ -9708,7 +8584,7 @@ Drop at least {s1}]]
     Text = "Suggested Translation"
   },
   Item_147234_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_147234_Name = {
     Text = "Tinct: Vespera SR (Temporary Text)"
@@ -9780,7 +8656,7 @@ Drop at least {s1}]]
     Text = "By the Silver Key: Tinct: Vespera"
   },
   Item_147242_StoryDesc = {
-    Text = "Tinct: Vespera gameplay activity"
+    Text = "Tinct: Vespera Event"
   },
   Item_147243_Desc = {
     Text = [[
@@ -10344,6 +9220,2364 @@ After recording this Posse, you may select the Posse Skill: "Temporary Text" whe
   },
   Item_148483_Name = {Text = "Coin Pouch"},
   Item_148484_Name = {Text = "Onyx Plume"},
+  Item_148637_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148637_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148638_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148638_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148639_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148639_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148640_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler."
+  },
+  Item_148640_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148641_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148641_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148642_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148642_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148643_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148643_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148644_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148644_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148645_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148645_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148646_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148646_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148647_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148647_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148648_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148648_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148649_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148649_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148650_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148650_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148651_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148651_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148652_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148652_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148653_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148653_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148654_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148654_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148655_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148655_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148656_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148656_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148657_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148657_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148658_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148658_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148659_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148659_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148660_Desc = {
+    Text = "Amplifies the Shield and STR generated by the wielder's \"Exalt\", and provides more Shield and STR when using \"Defense\"."
+  },
+  Item_148660_Name = {
+    Text = "Ever Sunward"
+  },
+  Item_148660_StoryDesc = {
+    Text = "\"Wear your garland straight, my dear young knight; let this be your accolade.\"\nIn those days, when daisies carpeted the fields, idle men-at-arms would often draw the lad along in their sauntering under the guise of patrol.\nA garland, woven from the commonest blooms of the Duchy of Aequidan, was laid gently upon his golden hair.\n\"Sir, perhaps... we ought to return to our drills?\"\nThe boy murmured, yet he meekly straightened the pure white garland upon his head.\nThis little flower, always bathed in light, was a symbol of hope in the boy's homeland.\n\nWhen his eyes opened again, all those sunlit visions were gone.\nWarhorses screamed; the enemy swarmed forward in disdain. Amid a thundering press of steel, he stood utterly alone.\nSuddenly, the cacophony ceased—\nA tide of viscous blackness surged into his soul.\nThere followed the sickening tear of a spear through flesh, the gurgle of welling blood, and the wailing of the enemy.\nThe scorn upon the enemy's faces vanished, replaced by all-engulfing dread.\nThe youth moved with soulless rhythm—thrust, withdraw, raise again.\nUntil the last soldier fell.\nSmoke and dust obscured countless faces. Conqueror and conquered lay heaped together, indistinguishable at last.\n\nThe shadow coiled about his spine, sneering. <Italic:\"Go on... Bring your spear down... Just once more.\">\n<Italic:\"Between the guardian and the destroyer, there is but a hair's breadth. And now... you have already made your choice.\">\n\nDarkness eclipsed the heavens; blood soaked the soil.\nHe looked toward the distant fields—in a single night, their former hues were lost forever.\nThe wind lifted his hem and brushed against a patch of meadow the slaughter had spared.\nThere, in the silent dark, in a corner hidden even from the fiend, a faint trace of white still lingered in his eyes.\nIt was the last daisy of this realm, growing quietly where none cared to look.\nThough its stem was bent and its petals stained with crimson, it refused to fall."
+  },
+  Item_148661_Name = {
+    Text = "Ogier: Oathbound"
+  },
+  Item_148662_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148662_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148663_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148663_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148664_Desc = {
+    Text = [[
+The lost consciousness of an ancient will. Mythag enlightens the consciousness of Awakeners through a mysterious ritual, and the Enlightened Awakener will gain permanent enhancements.
+Convert upon obtaining duplicate Ogier: Oathbound. Activates Ogier: Oathbound's Enlightens.]]
+  },
+  Item_148664_Name = {
+    Text = "Shard: Ogier: Oathbound"
+  },
+  Item_148664_StoryDesc = {
+    Text = "Convert upon obtaining duplicate Ogier: Oathbound. Activates Ogier: Oathbound's Enlightens."
+  },
+  Item_148665_Desc = {
+    Text = "Wheel of Destiny with the Crit. Rate attribute."
+  },
+  Item_148665_Name = {
+    Text = "Shadowed by the Past"
+  },
+  Item_148665_StoryDesc = {
+    Text = "A nameless plague devoured towns and villages. People who hungered for war slaughtered at will amid the turmoil, a symphony of iron and blood rising in frenzy.\nThey acted out of fear, or they fed upon it.\nFear—the formless foe, the ancient foe, the deadly foe.\nHe was a knight of no merit; he had succumbed to fear.\nYet the vows once solemnly sworn still rang in his ears—year upon year—echoing through a homeland long turned to naught.\n<Italic:\"I shall show mercy to the weak. I shall stand valiant against the mighty.\">\nThe night concealed the footprints of the killer. A deluge of screams and weeping drowned the streets. The crowds fled like panicked sheep.\n<Italic:\"I shall confront the wicked without reserve. I shall fight for those who cannot fight.\">\nSpearpoint stained with blood, silver shield rusted; the shadow smiled in sated glee as ravens circled overhead, a devilish glint in their eyes.\n<Italic:\"I shall aid all those who have need of me.\">\n\"It is him... he has come,\" the people stammered, their faces twisted by fear. \"The hollow monster, the vengeful ghost, returned from the abyss of death to drag his enemies into the mire of hatred.\"\nIt was him. He had not forgotten. He had never forgotten.\nWhy persist, if all must end in dust, glory and faith alike?\nWhy flinch, since fate only laughs and forces a man to his knees?\nLoyalty, devotion... what was it all for?\nThe last knight of the Duchy asked in vain—his soul as barren as his broken frame, and the dregs of fear flowing unchecked, gathering into a sea of ruin.\nBut his hollow chest remained silent, the lost answer nowhere to be found."
+  },
+  Item_148666_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148666_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148667_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148667_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148668_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148668_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148669_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148669_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148670_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148670_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148671_Desc = {
+    Text = "After recording this Posse, you can select the Posse Skill: \"Pages Ever New\".\nNo matter the yesterdays, when the sun rises anew, turn the page—a brand new chapter awaits."
+  },
+  Item_148671_Name = {
+    Text = "Pages Ever New"
+  },
+  Item_148671_StoryDesc = {
+    Text = "No matter the yesterdays, when the sun rises anew, turn the page—a brand new chapter awaits."
+  },
+  Item_148672_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148672_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148673_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148673_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148674_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148674_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148675_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148675_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148676_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148676_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148677_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148677_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148678_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148678_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148679_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148679_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148680_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148680_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148681_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148681_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148682_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148682_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148683_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148683_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148684_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148684_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148685_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148685_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148686_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148686_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148687_Desc = {
+    Text = [[
+Achievement reward in the event "The Magic of Stories".
+"No matter how hard I try... this black sludge just won't come off."]]
+  },
+  Item_148687_Name = {
+    Text = "By the Silver Key: Ogier: Oathbound"
+  },
+  Item_148687_StoryDesc = {
+    Text = "Ogier: Oathbound Gameplay Event"
+  },
+  Item_148688_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148688_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148689_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148689_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148690_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148690_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148691_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148691_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148692_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148692_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148693_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148693_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148694_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148694_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148695_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148695_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148696_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148696_Name = {
+    Text = "Medal of Old"
+  },
+  Item_148697_Desc = {
+    Text = "Unlocks after acquiring Awakener \"Ogier: Oathbound\""
+  },
+  Item_148697_Name = {
+    Text = "Ogier: Oathbound"
+  },
+  Item_148698_Desc = {
+    Text = "A badge of honor, hidden in the deepest folds of his armor. Relic of a fallen realm, its worth is now wholly spent—fit only for the pocket of a greedy peddler.\n\nDrops at least {s1}"
+  },
+  Item_148698_Name = {
+    Text = "Medal of Old"
+  },
+  Item_150480_Name = {Text = "Rose"},
+  Item_150810_Desc = {
+    Text = "\"When will these little ones grow up...\""
+  },
+  Item_150810_EmojiName = {Text = "Watering"},
+  Item_150810_Name = {
+    Text = "Salvador-Watering"
+  },
+  Item_150810_StoryDesc = {
+    Text = "Curriculum #38"
+  },
+  Item_150811_Desc = {
+    Text = "\"Waaaah, stop fighting!\""
+  },
+  Item_150811_EmojiName = {
+    Text = "Stop Fighting"
+  },
+  Item_150811_Name = {
+    Text = "Keeper: Stop Fighting"
+  },
+  Item_150811_StoryDesc = {
+    Text = "Curriculum #39"
+  },
+  Item_150812_Desc = {
+    Text = "\"Do you dare defy me, who wields Mythag's Blade?\""
+  },
+  Item_150812_EmojiName = {Text = "Majesty"},
+  Item_150812_Name = {
+    Text = "FKeeper: Majesty"
+  },
+  Item_150812_StoryDesc = {
+    Text = "Curriculum #40"
+  },
+  Item_150813_Desc = {
+    Text = "\"My tornado destroys Traphase!\""
+  },
+  Item_150813_EmojiName = {Text = "Tornado"},
+  Item_150813_Name = {
+    Text = "Mouchette: Tornado"
+  },
+  Item_150813_StoryDesc = {
+    Text = "Curriculum #40"
+  },
+  Item_150814_Desc = {
+    Text = "\"Do you dare defy me, who wields Mythag's Blade?\""
+  },
+  Item_150814_EmojiName = {Text = "Majesty"},
+  Item_150814_Name = {
+    Text = "MKeeper: Majesty"
+  },
+  Item_150814_StoryDesc = {
+    Text = "Curriculum #40"
+  },
+  Item_150815_Desc = {
+    Text = "\"This is outrageous, it must be reported immediately.\""
+  },
+  Item_150815_EmojiName = {Text = "Say Cheese"},
+  Item_150815_Name = {
+    Text = "Hannah: Photo"
+  },
+  Item_150815_StoryDesc = {
+    Text = "Curriculum #39"
+  },
+  Item_150816_Desc = {
+    Text = "\"Mm... I am listening...\""
+  },
+  Item_150816_EmojiName = {Text = "\"Work\""},
+  Item_150816_Name = {
+    Text = "Tulu: \"Work\""
+  },
+  Item_150817_Desc = {
+    Text = "\"Waaaah, stop fighting!\""
+  },
+  Item_150817_EmojiName = {
+    Text = "Stop Fighting"
+  },
+  Item_150817_Name = {
+    Text = "MKeeper: Stop Fighting"
+  },
+  Item_150817_StoryDesc = {
+    Text = "Curriculum #39"
+  },
+  Item_150818_Desc = {
+    Text = "\"Let's see what your fate is today.\""
+  },
+  Item_150818_EmojiName = {Text = "The Seer"},
+  Item_150818_Name = {
+    Text = "Arachne: The Seer"
+  },
+  Item_150818_StoryDesc = {
+    Text = "Curriculum #40"
+  },
+  Item_150819_Desc = {
+    Text = "\"Guess what you forgot?\""
+  },
+  Item_150819_EmojiName = {Text = "Bad News"},
+  Item_150819_Name = {
+    Text = "\"24\": Bad News"
+  },
+  Item_150819_StoryDesc = {
+    Text = "Curriculum #39"
+  },
+  Item_150820_Desc = {
+    Text = "\"Stay away from me...\""
+  },
+  Item_150820_EmojiName = {Text = "Disdain"},
+  Item_150820_Name = {Text = "Xu-Disdain"},
+  Item_150820_StoryDesc = {
+    Text = "Curriculum #38"
+  },
+  Item_150821_Desc = {
+    Text = "\"Waaaah, stop fighting!\""
+  },
+  Item_150821_EmojiName = {
+    Text = "Stop Fighting"
+  },
+  Item_150821_Name = {
+    Text = "FKeeper: Stop Fighting"
+  },
+  Item_150821_StoryDesc = {
+    Text = "Curriculum #39"
+  },
+  Item_150822_Desc = {
+    Text = "\"Do you dare defy me, who wields Mythag's Blade?\""
+  },
+  Item_150822_EmojiName = {Text = "Majesty"},
+  Item_150822_Name = {
+    Text = "Keeper: Majesty"
+  },
+  Item_150822_StoryDesc = {
+    Text = "Curriculum #40"
+  },
+  Item_150823_Desc = {
+    Text = "\"All right, understood, so that's how it is!\""
+  },
+  Item_150823_EmojiName = {Text = "Interview"},
+  Item_150823_Name = {
+    Text = "Hannah: Interview"
+  },
+  Item_150824_Desc = {
+    Text = "\"What is my master up to, I wonder?\""
+  },
+  Item_150824_EmojiName = {Text = "Peek"},
+  Item_150824_Name = {Text = "Lily: Peek"},
+  Item_150825_Desc = {
+    Text = "\"Can you even hear yourself?\""
+  },
+  Item_150825_EmojiName = {Text = "Puzzled"},
+  Item_150825_Name = {
+    Text = "Doll-Puzzled"
+  },
+  Item_150825_StoryDesc = {
+    Text = "Curriculum #38"
+  },
+  Item_150826_Desc = {
+    Text = "\"Wait, this is...\""
+  },
+  Item_150826_EmojiName = {Text = "Discover"},
+  Item_150826_Name = {
+    Text = "William: Discover"
+  },
+  Item_150827_Desc = {
+    Text = "\"I'll always be watching you...\""
+  },
+  Item_150827_EmojiName = {Text = "Stare"},
+  Item_150827_Name = {
+    Text = "Tohuwabohu: Stare"
+  },
+  Item_151259_Desc = {
+    Text = "A versatile Wheel of Destiny that grants Arithmetica when played, accumulates HP Recovery and Aliemus resources while held in hand, and provides one Revival."
+  },
+  Item_151259_Name = {
+    Text = "Darker than Darkness"
+  },
+  Item_151259_StoryDesc = {
+    Text = "O you who sleep in darkness, hear my call.\nThe world you once knew is besieged by a darkness called Oblivion. Silent chaos is devouring every trace of your existence.\nFrom the distant past, before land was born, to this very moment—\nthrough the three centuries and more since the Great Flood, the black tide has reached everywhere and spared nothing.\nIt washes over your soul, leaving shining drops of silver.\nThey are the light that guides the way.\nWe pray for your awakening, for your bond with those who lead the way.\nWe pray that the radiance of your soul may become the bedrock of civilization—a foundation that endures beyond darkness, unto immortality.\nMay the Silver Key guide us."
+  },
+  Item_151262_Desc = {
+    Text = "Unlock & Complete all Tasks to Claim Extra Rewards"
+  },
+  Item_151262_Name = {
+    Text = "Born in Darkness"
+  },
+  Item_151334_Desc = {
+    Text = "Purchase to claim all rewards unlocked over time"
+  },
+  Item_151334_Name = {
+    Text = "Sneaky Witch O' Clock"
+  },
+  Item_151337_Desc = {
+    Text = [[
+Available in "Sneaky Witch O' Clock".
+"Time and space are made of tiny, tiny spherical bubbles. Do not pop the little bubble blown by the Toad@2God, or the witch's poison will make you regret it."]]
+  },
+  Item_151337_Name = {
+    Text = "Do Not Knock"
+  },
+  Item_151337_StoryDesc = {
+    Text = "V2.6.2 Version Pre-order Event"
+  },
+  Item_151409_Desc = {
+    Text = [[
+Temporary text.
+Used to increase the Keeper's resonance in the investigation event "Temporary Text".]]
+  },
+  Item_151409_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_151695_Desc = {
+    Text = "After recording this Posse, you can select the Posse Skill:\"Nightborn Evil\" during lineup\nAfter nightfall, the hat would give a hideous, croaking chuckle. “Love,” it would say, “is a poison that makes your guts burst and your belly rot.”"
+  },
+  Item_151695_Name = {
+    Text = "Nightborn Evil"
+  },
+  Item_151695_StoryDesc = {
+    Text = "After nightfall, the hat would give a hideous, croaking chuckle. “Love,” it would say, “is a poison that makes your guts burst and your belly rot.”"
+  },
+  Item_151696_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151696_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151697_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151697_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151698_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151698_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151699_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151699_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151700_Desc = {
+    Text = "A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably."
+  },
+  Item_151700_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151701_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151701_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151702_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151702_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151703_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151703_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151704_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151704_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151705_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151705_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151706_Desc = {
+    Text = "Unlocked after obtaining Awakener \"Vivian\""
+  },
+  Item_151706_Name = {Text = "Vivian"},
+  Item_151707_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151707_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151708_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151708_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151709_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151709_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151710_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151710_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151711_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151711_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151712_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151712_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151713_Desc = {
+    Text = "A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably."
+  },
+  Item_151713_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151714_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151714_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151715_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151715_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151716_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151716_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151717_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151717_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151718_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151718_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151719_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151719_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151720_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151720_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151721_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151721_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151722_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151722_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151723_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151723_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151724_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151724_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151725_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151725_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151726_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151726_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151727_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151727_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151728_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151728_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151729_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151729_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151730_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151730_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151731_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151731_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151732_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151732_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151733_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151733_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151734_Desc = {
+    Text = "A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably."
+  },
+  Item_151734_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151735_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151735_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151736_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151736_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151737_Desc = {
+    Text = "Enhances the wielder's Corrosion Infliction and their Exalt's Fixed HP Recovery. Generates a large amount of Temp. STR when the wielder releases Exalt."
+  },
+  Item_151737_Name = {
+    Text = "The Seer's Riddle"
+  },
+  Item_151737_StoryDesc = {
+    Text = [[
+Vivian did not belong among these people, and she had known it from an early age. Their minds turned too slowly, and they worried about far too many things. She could probably have managed the whole tangled business of who was related to whom and who wasn't speaking to whom this week, but those were the least, LEAST important things in the world.
+
+Every so often, a strange idea would bubble up in her head. The world was one enormous cauldron, and everything else was ingredients for a potion. Distill it, and you got honor. Freeze it, and you got history. Give it a good stir, and you got love. And at the very end, after a very long time, what you had brewed was an eternity of bitterness.
+
+Why else would everything enjoyable be bad for you, and every reward worth having demand more hardship than anyone could imagine?
+
+The only sweet, dependable thing in the world was sleep, the easiest minimum wage any living creature could earn.
+
+So when she was chosen by Aequidan's ancient sacred temple, she wasn't the least bit surprised.
+
+She disliked dealing with people so much that, naturally, she'd be expected to use the Seer's power to cook up misery.
+
+Elixir or Poison. Pick a side. Then, once in your life, you may pick the other.
+
+"It's a once-in-a-lifetime offer, you know."
+
+The Seer gave a gurgling chuckle from the shadows.
+
+She chose the Elixir.
+
+The Seer, now obliged to share Their power with her, leapt into her arms, croaking with fury.
+
+"You tricked me! You two-faced little fraud! With the gloomy streak you keep tucked away, you should've picked poison without a second thought! You were supposed to spend your whole life wandering further and further down forbidden paths, become a witch whose name sent people running, then stumble across the one person who could redeem your soul, be deeply moved, and finally use your once-in-a-lifetime chance to brew an elixir and save them."
+
+"And then I'd tell you the chance was fake, and you'd both die in despair. That's how it was supposed to go!"
+
+"So whichever side I picked, I'd only ever have been able to brew poison?"
+
+"Of course not. This is a genuine contract. Even I can't break it."
+
+"Then... that means I don't actually get one chance to brew poison either?"
+
+The Seer said nothing. Well, the chance was still there. When someone who had spent her whole life brewing elixirs finally decided to distill a single drop of bitterness...
+
+Ah, it would be a magnificent poison, for sure.]]
+  },
+  Item_151738_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151738_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151739_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151739_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151740_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151740_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151741_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151741_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151742_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151742_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151743_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151743_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151744_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151744_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151745_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151745_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151746_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151746_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151747_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151747_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151748_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151748_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151749_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151749_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151750_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151750_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151751_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151751_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151752_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151752_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151753_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151753_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151754_Desc = {
+    Text = [[
+The lost consciousness of an ancient will. Mythag enlightens the consciousness of Awakeners through a mysterious ritual, and the Enlightened Awakener will gain permanent enhancements.
+Convert upon obtaining duplicate Vivian. Activates Vivian's Enlightens.]]
+  },
+  Item_151754_Name = {
+    Text = "Shard·Vivian"
+  },
+  Item_151754_StoryDesc = {
+    Text = "Convert upon obtaining duplicate Vivian. Activates Vivian's Enlightens."
+  },
+  Item_151755_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151755_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151756_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151756_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151757_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151757_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151758_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151758_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151759_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151759_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151760_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151760_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151761_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151761_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151762_Desc = {
+    Text = [[
+Achievement reward in the event "And Then There Were None".
+"No mundane chores? Wonderful. I'm going straight to sleep."]]
+  },
+  Item_151762_Name = {
+    Text = "By the Silver Key: Vivian"
+  },
+  Item_151762_StoryDesc = {
+    Text = "Vivian Gameplay Event"
+  },
+  Item_151763_Desc = {
+    Text = "Wheel of Destiny with the Crit. Rate attribute."
+  },
+  Item_151763_Name = {
+    Text = "She and Her Tree Hole"
+  },
+  Item_151763_StoryDesc = {
+    Text = [[
+Zvil never liked Vivian. She hated everything about her big sister, from her boring name, to the fact that she'd had the nerve to be born a few years earlier, let alone her utterly detestable two-faced personality.
+
+Zvil couldn't understand how she had ended up with a sister like that. Now and then, after a particularly grueling bout of socializing, Zvil would hear Vivian muttering and grumbling behind her bedroom door. But most of the time, Vivian was so very, very kind and gentle to everyone. Everyone except Zvil.
+
+"Zvil, my darling little sister."
+
+Vivian plucked her out of the tree hollow with one hand. Zvil thrashed about like a jumping spider that had made some poor life choices and was waving every leg it had in protest. Red-faced with humiliation and rage, she twisted round and shrieked.
+
+"I'm never going to those boring lessons again! Not one more word! You're the oldest and the cleverest anyway. I'll end up in some tiny fief, living in some shabby tree hollow, spending my whole life eating, playing in the mud, and sleeping. So why not start now?"
+
+"You can't throw a tantrum just because you haven't learned as much at your age as I had at mine. And you certainly can't steal my life's ambition."
+
+Zvil's eyes went very wide.
+
+"Hiding in a tree hollow is MY plan. You've been fascinated by tax decrees and laws since you were four. How much of your clothing allowance do you secretly spend on the common folk every year? You truly love them. I truly can't stand them."
+
+"And don't think I'll play favorites. If my siblings want that ridiculously heavy crown... every one of you will have just as many books to chew through and just as much misery to suffer."
+
+"But I'll do everything I can. I'll teach you everything I know. I'll protect you and help you, right up until the day Mother and Father need one of you on that throne, and the best of you is ready for it."
+
+"And when that day comes, I'll dash into my tree hollow, happy as anything, without stopping for a single second, and I will never come out again. You lot will leave everything I need at the entrance on a regular schedule, and then clear off as far as you possibly can."
+
+...
+
+Many years later, far from her homeland, Zvil and her people built a small new country that appears in no book anywhere.
+
+Sometimes, on autumn afternoons, she would stare at a tree hollow and drift away into thought.
+
+She always felt she had forgotten something. Of course she had. That black power had made everyone forget that country, and everyone who had stayed behind in that palace.
+
+She had forgotten a princess named Vivian.
+
+Vivian was the worst princess in the world. She was clever, elegant, and gracious.
+
+Vivian was the best princess in the world. She was rude, lazy, and did whatever she pleased.
+
+Vivian boiled herself down into a pot of soup.]]
+  },
+  Item_151764_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151764_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151765_Name = {Text = "Vivian"},
+  Item_151766_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151766_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151767_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151767_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151768_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151768_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151769_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151769_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151770_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151770_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151771_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151771_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151772_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151772_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_151773_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the beguiling Toad Belle: by night you may form a bond with another player, who will die of love for you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151773_Name = {
+    Text = "Toad Belle Token"
+  },
+  Item_151774_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151774_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151775_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the tyrannical Pale Toad King: you may drag another player down with you at will... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151775_Name = {
+    Text = "Pale Toad Token"
+  },
+  Item_151776_Desc = {
+    Text = [[
+A token that represents your role in the game. You are the sinister Dire Toad King: when accused, you may take another player down with you... Probably.
+
+Drops at least {s1}.]]
+  },
+  Item_151776_Name = {
+    Text = "Dire Toad Token"
+  },
+  Item_152378_Desc = {
+    Text = [[
+After recording this Posse, you can select the Posse Skill: "Temporary Text" during team formation.
+
+Temporary text]]
+  },
+  Item_152378_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152378_StoryDesc = {
+    Text = "Suggested Translation"
+  },
+  Item_152379_Desc = {
+    Text = [[
+Obtainable in "Suggested Translation".
+"Suggested Translation"]]
+  },
+  Item_152379_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152379_StoryDesc = {
+    Text = "V2.7 version pre-order event"
+  },
+  Item_152380_Desc = {
+    Text = "Purchase to claim all rewards unlocked over time"
+  },
+  Item_152380_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152665_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152665_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152666_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152666_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152667_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152667_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152668_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152668_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152669_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152669_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152670_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152670_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152671_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152671_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152672_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152672_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152673_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152673_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152674_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152674_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152675_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152675_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152676_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152676_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152677_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152677_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152678_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152678_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152679_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152679_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152680_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152680_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152681_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152681_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152682_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152682_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152683_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152683_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152684_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152684_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152685_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152685_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152686_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152686_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152687_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152687_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152688_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152688_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152689_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152689_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152690_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152690_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152691_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152691_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152692_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152692_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152693_Desc = {
+    Text = "Suggested Translation"
+  },
+  Item_152693_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152694_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152694_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152695_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152695_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152696_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152696_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152697_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152697_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152698_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152698_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152699_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152699_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152700_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152700_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152701_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152701_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152702_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152702_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152703_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152703_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152704_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152704_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152705_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152705_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152706_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152706_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152707_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152707_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152708_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152708_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152709_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152709_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152710_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152710_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152711_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152711_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152712_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152712_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152713_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152713_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152714_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152714_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152715_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152715_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152716_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152716_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152717_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152717_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152718_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152718_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152719_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_152719_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_152843_Name = {
+    Text = "Unfading Yesterday: Wanda"
+  },
+  Item_152844_Name = {
+    Text = "Unfading Yesterday: Arachne"
+  },
+  Item_152845_Name = {
+    Text = "Unfading Yesterday: Winkle"
+  },
+  Item_152846_Name = {
+    Text = "Unfading Yesterday: Daffodil"
+  },
+  Item_152847_Name = {
+    Text = "Unfading Yesterday: Jenkin"
+  },
+  Item_152848_Name = {
+    Text = "Unfading Yesterday: Clementine"
+  },
+  Item_152849_Name = {
+    Text = "Unfading Yesterday: Erica"
+  },
+  Item_152850_Name = {
+    Text = "Unfading Yesterday: Castor"
+  },
+  Item_152851_Name = {
+    Text = "Unfading Yesterday: Horla"
+  },
+  Item_152852_Desc = {
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"Everyone, keep your eyes on my flag and follow my lead!"]]
+  },
+  Item_152852_Name = {
+    Text = "Unfading Yesterday: Corposant"
+  },
+  Item_152852_StoryDesc = {
+    Text = "Curriculum #40"
+  },
+  Item_152853_Desc = {
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"Many times, you wanted to speak to the girl on the mast, yet never received a reply. She is always quietly gazing into the distance, perhaps recalling the past, or perhaps pondering what a wish truly means."]]
+  },
+  Item_152853_Name = {
+    Text = "Unfading Yesterday: Celeste"
+  },
+  Item_152853_StoryDesc = {
+    Text = "Curriculum #39"
+  },
+  Item_152854_Name = {
+    Text = "Unfading Yesterday: Casiah"
+  },
+  Item_152855_Name = {
+    Text = "Unfading Yesterday: Hameln"
+  },
+  Item_152856_Desc = {
+    Text = "Available after purchasing the \"Premium Topics\" in the \"Curriculum\".\n\"Ah—I'm doing vocal warm-ups. This way, I can always stay in top shape and be ready to sing at any moment.\""
+  },
+  Item_152856_Name = {
+    Text = "Unfading Yesterday: Tinct"
+  },
+  Item_152857_Desc = {
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"Would you like to see my new dance?"]]
+  },
+  Item_152857_Name = {
+    Text = "Unfading Yesterday: Liz"
+  },
+  Item_152857_StoryDesc = {
+    Text = "Curriculum #41"
+  },
+  Item_152859_Name = {
+    Text = "Collector's Stamp: Aurita"
+  },
+  Item_152860_Name = {
+    Text = "Collector's Stamp: Faros"
+  },
+  Item_152861_Name = {
+    Text = "Collector's Stamp: Goliath"
+  },
+  Item_152862_Name = {
+    Text = "Collector's Stamp: Celeste"
+  },
+  Item_152863_Name = {
+    Text = "Collector's Stamp: Sanga"
+  },
+  Item_152864_Desc = {
+    Text = "Available after purchasing the \"Premium Topics\" in the \"Curriculum\".\n\"A limited-edition stamp issued internally by Mythag. Sadly, such a thin slip of paper won't undergo any sort of change—like growing more complete gills.\""
+  },
+  Item_152864_Name = {
+    Text = "Collector's Stamp: Caecus"
+  },
+  Item_152864_StoryDesc = {
+    Text = "Curriculum #40"
+  },
+  Item_152865_Name = {
+    Text = "Collector's Stamp: Miryam"
+  },
+  Item_152909_Desc = {
+    Text = "\"I've recorded all of your feedback and will pass it on to the Mythag University Administration Office right away!\""
+  },
+  Item_152909_Name = {
+    Text = "Hannah: Interview Notes"
+  },
+  Item_152909_StoryDesc = {
+    Text = "Link Discord"
+  },
+  Item_152951_Desc = {
+    Text = "Unlock & Complete all \"Soul Anatomist\" Tasks to Claim Extra Rewards"
+  },
+  Item_152951_Name = {
+    Text = "Soul Anatomist"
+  },
+  Item_152952_Desc = {
+    Text = "A strategic Wheel of Destiny that lures enemies into attacking for card bonuses, then collects their specimens to craft Posses."
+  },
+  Item_152952_Name = {
+    Text = "Imago's Clinic"
+  },
+  Item_152952_StoryDesc = {
+    Text = "Rain and night had wrapped themselves around the city of Londinium. A perfectly ordinary detective from the very bottom rung of the ladder knocked on the door of this room. He had been sent to investigate a suspect, yet in the blink of an eye, he found himself already sitting at the table.\n\nThe dim yellow lamp cast the shadow of an insect onto the wall, its feelers trembling.\n\n\"You know, Doctor, I didn't even want this assignment... but I came anyway. For myself, not for anyone else, damn them all... Yes, that must be it!\"\n\nGlittering dust drifted down through the lamplight like crumbs of a soul, or crumbs of a biscuit that had been dunked in far too much sugar.\n\n\"My boss told me this job would be easy—that pig! He always says that. Last time he said it, my partner died. The time before that, I got two ribs broken!\"\n\nThe butterfly fluttered up and down, dancing, because it longed to confess, longed to let go, longed to be free.\n\n\"Ha! I've interrogated so many suspects who swore they had their reasons. They complained to me, shouted at me, begged me to understand, but who understands my suffering? Doctor, I know you can work wonders. Please, just listen to me a little longer...\"\n\n<Italic:Snap.> Just as the butterfly reached the top of its flight, an invisible blade pierced its wings and made it eternal, frozen at its most beautiful moment. Titled <Italic:A Certain Man's Suffering>, it was a rare piece of art no collector would miss.\n\nClementine simply smiled and listened. The patient, who was still talking and showed no sign of stopping, had no idea that every thought buried deep in his heart, along with a few he had never actually had, was being squeezed out of him down to the very last drop.\n\nNor did he know that his twisted face and his dreadful howl were, at that very moment, being frozen in place, for the person across the table to admire and savor again and again.\n\n...\n\n\"What a delightful session. If any of your colleagues have similar troubles, do send them my way.\"\n\nThat day, Clementine's psychology practice gained a new and rather special butterfly specimen. It would not be the last. The lovingly crafted display cabinet still had plenty of room, enough for more, and more, and more...\n\nThe hunter sat at the table, eyes half-closed and contented. She meant to savor this particular pain for a good long while. She never had to lure anyone. People always delivered their honey-sweet feelings to her in person, and quite often forgot why they had come in the first place.\n\nThe rain kept falling, covering up a great many sounds that shouldn't have been there. But the crisp crack of an insect breaking out of its cocoon, and the hum that called out to chaos, always arrived right on time, weaving together high above the city into a symphony that belonged to her and her kind alone. Every specimen was a song about suffering."
+  },
+  Item_153731_Desc = {
+    Text = "Unlocks after acquiring Awakener \"Tulu: Godking\""
+  },
+  Item_153731_Name = {
+    Text = "Tulu: Godking"
+  },
+  Item_153732_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153732_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153733_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153733_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153734_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153734_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153735_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153735_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153736_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153736_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153737_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153737_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153738_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153738_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153739_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153739_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153740_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153740_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153741_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153741_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153742_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153742_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153743_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153743_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153744_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153744_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153745_Desc = {
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
+  },
+  Item_153745_Name = {
+    Text = "Tulu: Godking SR (Temporary Text)"
+  },
+  Item_153745_StoryDesc = {
+    Text = "Tulu: Godking SR (Temporary Text)"
+  },
+  Item_153746_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153746_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153747_Name = {
+    Text = "Tulu: Godking"
+  },
+  Item_153748_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153748_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153749_Desc = {
+    Text = "Suggested Translation"
+  },
+  Item_153749_Name = {
+    Text = "By the Silver Key: Tulu: Godking"
+  },
+  Item_153749_StoryDesc = {
+    Text = "Tulu: Godking Gameplay Event"
+  },
+  Item_153750_Name = {
+    Text = "Tulu: Godking"
+  },
+  Item_153751_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153751_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153752_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153752_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153753_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153753_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153754_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153754_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153755_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153755_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153756_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153756_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153757_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153757_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153758_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153758_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153759_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153759_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153760_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153760_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153761_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153761_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153762_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153762_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153763_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153763_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153764_Desc = {
+    Text = [[
+The lost consciousness of an ancient will. Mythag enlightens the consciousness of Awakeners through a mysterious ritual, and the Enlightened Awakener will gain permanent enhancements.
+Convert upon obtaining duplicate Tulu: Godking. Activates Tulu: Godking's Enlightens.]]
+  },
+  Item_153764_Name = {
+    Text = "Shard: Tulu: Godking"
+  },
+  Item_153764_StoryDesc = {
+    Text = "Convert upon obtaining duplicate Tulu: Godking. Activates Tulu: Godking's Enlightens."
+  },
+  Item_153765_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153765_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153766_Desc = {
+    Text = [[
+Temporary Text
+
+Drop at least {s1}]]
+  },
+  Item_153766_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_153963_Desc = {
+    Text = "Suggested Translation"
+  },
+  Item_153963_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_154106_Name = {
+    Text = "Suggested Translation"
+  },
+  Item_154122_Desc = {
+    Text = "Specially made festive candies shaped like pumpkins, filled with a mix of different fillings, said to have a chance of tasting extremely bizarre flavors."
+  },
+  Item_154122_Name = {
+    Text = "Spooky Pumpkin Candy"
+  },
   Item_20124_Name = {
     Text = "Generic Photo"
   },
@@ -10353,9 +11587,7 @@ After recording this Posse, you may select the Posse Skill: "Temporary Text" whe
   Item_20469_Name = {
     Text = "Memphis Ritual Mirror"
   },
-  Item_20470_Name = {
-    Text = "Solar Disc+"
-  },
+  Item_20470_Name = {Text = "Solar Disc"},
   Item_20481_Desc = {
     Text = [[
 Thump, thump.
@@ -10367,7 +11599,7 @@ An unusual but valuable currency in the Mythag Store.]]
   },
   Item_20482_Desc = {
     Text = [[
-A shiny gold badge engraved with the Rose of the Kingdom of Leo. It can be sold for a good price on the black market.
+A shiny gold badge engraved with the Kingdom of Leonia's emblem. It can be sold for a good price on the black market.
 Awarded to Keepers who achieve outstanding results in investigation operations; a familiar currency in the Mythag Store.]]
   },
   Item_20482_Name = {
@@ -10379,7 +11611,7 @@ Awarded to Keepers who achieve outstanding results in investigation operations; 
   Item_21775_Desc = {
     Text = [[
 Their physical bodies, souls, and memories are all sealed within until the moment they are awakened.
-You may choose 1 of the following Awakeners from "Realm Study" to awaken:
+You may choose 1 of the following Awakeners from "Realms Research" to awaken:
 Nautila, Nymphaea, Pandia, Alva, Karen; Goliath, Faros, Caecus, Sanga, Celeste; Helot, Agrippa, Uvhash, Leigh, Faint; Liz, Tinct, Winkle, Jenkin, Casiah.]]
   },
   Item_21775_Name = {
@@ -10452,7 +11684,7 @@ Contains a random Covenant piece for the Re-evolution set.]]
   },
   Item_22717_Name = {Text = "2× EXP"},
   Item_23731_Desc = {
-    Text = "Gain Keeper EXP through \"Phantasmal Dive\" and \"Traphase\"; up to {s1} points can be obtained daily. You have obtained {s2} points today."
+    Text = "Keeper EXP can be earned through \"Phantasmal Dive\" and \"Traphase,\" with a daily cap of {s1} points. You have earned {s2} points today."
   },
   Item_23731_Name = {Text = "EXP"},
   Item_23899_Desc = {Text = "Default"},
@@ -10499,183 +11731,183 @@ Meteorite Fragment *9]]
     Text = "Level I Supplies"
   },
   Item_25083_Desc = {
-    Text = "Unlock after acquiring Awakener \"Doll\""
+    Text = "Unlocks after acquiring Awakener \"Doll\""
   },
   Item_25083_Name = {Text = "Doll"},
   Item_25084_Desc = {
-    Text = "Unlock after acquiring Awakener \"Caecus\""
+    Text = "Unlocks after acquiring Awakener \"Caecus\""
   },
   Item_25084_Name = {Text = "Caecus"},
   Item_25085_Desc = {
-    Text = "Unlock after acquiring Awakener \"24\""
+    Text = "Unlocks after acquiring Awakener \"24\""
   },
   Item_25085_Name = {Text = "\"24\""},
   Item_25086_Desc = {
-    Text = "Unlock after acquiring Awakener \"Doll: Inferno\"."
+    Text = "Unlocks after acquiring Awakener \"Doll: Inferno\""
   },
   Item_25086_Name = {
     Text = "Doll: Inferno"
   },
   Item_25087_Desc = {
-    Text = "Unlock after acquiring Awakener \"Lotan\""
+    Text = "Unlocks after acquiring Awakener \"Lotan\""
   },
   Item_25087_Name = {Text = "Lotan"},
   Item_25088_Desc = {
-    Text = "Unlock after acquiring Awakener \"Erica\""
+    Text = "Unlocks after acquiring Awakener \"Erica\""
   },
   Item_25088_Name = {Text = "Erica"},
   Item_25089_Desc = {
-    Text = "Unlock after acquiring Awakener \"Aigis\""
+    Text = "Unlocks after acquiring Awakener \"Aigis\""
   },
   Item_25089_Name = {Text = "Aigis"},
   Item_25090_Desc = {
-    Text = "Unlock after acquiring Awakener \"Winkle\""
+    Text = "Unlocks after acquiring Awakener \"Winkle\""
   },
   Item_25090_Name = {Text = "Winkle"},
   Item_25091_Desc = {
-    Text = "Unlock after acquiring Awakener \"Helot\""
+    Text = "Unlocks after acquiring Awakener \"Helot\""
   },
   Item_25091_Name = {Text = "Helot"},
   Item_25092_Desc = {
-    Text = "Unlock after acquiring Awakener \"Ramona: Timeworn\""
+    Text = "Unlocks after acquiring Awakener \"Ramona: Timeworn\""
   },
   Item_25092_Name = {
     Text = "Ramona: Timeworn"
   },
   Item_25093_Desc = {
-    Text = "Unlock after acquiring Awakener \"Casiah\""
+    Text = "Unlocks after acquiring Awakener \"Casiah\""
   },
   Item_25093_Name = {Text = "Casiah"},
   Item_25095_Desc = {
-    Text = "Unlock after acquiring Awakener \"Helot: Catena\""
+    Text = "Unlocks after acquiring Awakener \"Helot: Catena\""
   },
   Item_25095_Name = {
     Text = "Helot: Catena"
   },
   Item_25096_Desc = {
-    Text = "Unlock after acquiring Awakener \"Murphy: Fauxborn\""
+    Text = "Unlocks after acquiring Awakener \"Murphy: Fauxborn\""
   },
   Item_25096_Name = {
     Text = "Murphy: Fauxborn"
   },
   Item_25097_Desc = {
-    Text = "Unlock after acquiring Awakener \"Goliath\""
+    Text = "Unlocks after acquiring Awakener \"Goliath\""
   },
   Item_25097_Name = {Text = "Goliath"},
   Item_25098_Desc = {
-    Text = "Unlock after acquiring Awakener \"Salvador\""
+    Text = "Unlocks after acquiring Awakener \"Salvador\""
   },
   Item_25098_Name = {Text = "Salvador"},
   Item_25099_Desc = {
-    Text = "Unlock after acquiring Awakener \"Aurita\""
+    Text = "Unlocks after acquiring Awakener \"Aurita\""
   },
   Item_25099_Name = {Text = "Aurita"},
   Item_25100_Desc = {
-    Text = "Unlock after acquiring Awakener \"Wanda\""
+    Text = "Unlocks after acquiring Awakener \"Wanda\""
   },
   Item_25100_Name = {Text = "Wanda"},
   Item_25101_Desc = {
-    Text = "Unlock after acquiring Awakener \"Sanga\""
+    Text = "Unlocks after acquiring Awakener \"Sanga\""
   },
   Item_25101_Name = {Text = "Sanga"},
   Item_25102_Desc = {
-    Text = "Unlock after acquiring Awakener \"Faint\""
+    Text = "Unlocks after acquiring Awakener \"Faint\""
   },
   Item_25102_Name = {Text = "Faint"},
   Item_25103_Desc = {
-    Text = "Unlock after acquiring Awakener \"Thais\""
+    Text = "Unlocks after acquiring Awakener \"Thais\""
   },
   Item_25103_Name = {Text = "Thais"},
   Item_25104_Desc = {
-    Text = "Unlock after acquiring Awakener \"Tulu\""
+    Text = "Unlocks after acquiring Awakener \"Tulu\""
   },
   Item_25104_Name = {Text = "Tulu"},
   Item_25105_Desc = {
-    Text = "Unlock after acquiring Awakener \"Pandia\""
+    Text = "Unlocks after acquiring Awakener \"Pandia\""
   },
   Item_25105_Name = {Text = "Pandia"},
   Item_25106_Desc = {
-    Text = "Unlock after acquiring Awakener \"Celeste\""
+    Text = "Unlocks after acquiring Awakener \"Celeste\""
   },
   Item_25106_Name = {Text = "Celeste"},
   Item_25107_Desc = {
-    Text = "Unlock after acquiring Awakener \"Jenkin\""
+    Text = "Unlocks after acquiring Awakener \"Jenkin\""
   },
   Item_25107_Name = {Text = "Jenkin"},
   Item_25108_Desc = {
-    Text = "Unlock after acquiring Awakener \"Uvhash\""
+    Text = "Unlocks after acquiring Awakener \"Uvhash\""
   },
   Item_25108_Name = {Text = "Uvhash"},
   Item_25109_Desc = {
-    Text = "Unlock after acquiring Awakener \"Ramona\""
+    Text = "Unlocks after acquiring Awakener \"Ramona\""
   },
   Item_25109_Name = {Text = "Ramona"},
   Item_25110_Desc = {
-    Text = "Unlock after acquiring Awakener \"Nautila\""
+    Text = "Unlocks after acquiring Awakener \"Nautila\""
   },
   Item_25110_Name = {Text = "Nautila"},
   Item_25111_Desc = {
-    Text = "Unlock after acquiring Awakener \"Miryam\""
+    Text = "Unlocks after acquiring Awakener \"Miryam\""
   },
   Item_25111_Name = {Text = "Miryam"},
   Item_25112_Desc = {
-    Text = "Unlock after acquiring Awakener \"Daffodil\""
+    Text = "Unlocks after acquiring Awakener \"Daffodil\""
   },
   Item_25112_Name = {Text = "Daffodil"},
   Item_25113_Desc = {
-    Text = "Unlock after acquiring Awakener \"Ryker\""
+    Text = "Unlocks after acquiring Awakener \"Ryker\""
   },
   Item_25113_Name = {Text = "Ryker"},
   Item_25114_Desc = {
-    Text = "Unlock after acquiring Awakener \"Alva\""
+    Text = "Unlocks after acquiring Awakener \"Alva\""
   },
   Item_25114_Name = {Text = "Alva"},
   Item_25115_Desc = {
-    Text = "Unlock after acquiring Awakener \"Nymphaea\""
+    Text = "Unlocks after acquiring Awakener \"Nymphaea\""
   },
   Item_25115_Name = {Text = "Nymphaea"},
   Item_25116_Desc = {
-    Text = "Unlock after acquiring Awakener \"Sorel\""
+    Text = "Unlocks after acquiring Awakener \"Sorel\""
   },
   Item_25116_Name = {Text = "Sorel"},
   Item_25117_Desc = {
-    Text = "Unlock after acquiring Awakener \"Ogier\""
+    Text = "Unlocks after acquiring Awakener \"Ogier\""
   },
   Item_25117_Name = {Text = "Ogier"},
   Item_25118_Desc = {
-    Text = "Unlock after acquiring Awakener \"Murphy\""
+    Text = "Unlocks after acquiring Awakener \"Murphy\""
   },
   Item_25118_Name = {Text = "Murphy"},
   Item_25119_Desc = {
-    Text = "Unlock after acquiring Awakener \"Lily\""
+    Text = "Unlocks after acquiring Awakener \"Lily\""
   },
   Item_25119_Name = {Text = "Lily"},
   Item_25120_Desc = {
-    Text = "Unlock after acquiring Awakener \"Tinct\""
+    Text = "Unlocks after acquiring Awakener \"Tinct\""
   },
   Item_25120_Name = {Text = "Tinct"},
   Item_25121_Desc = {
-    Text = "Unlock after acquiring Awakener \"Faros\""
+    Text = "Unlocks after acquiring Awakener \"Faros\""
   },
   Item_25121_Name = {Text = "Faros"},
   Item_25122_Desc = {
-    Text = "Unlock after acquiring Awakener \"Horla\""
+    Text = "Unlocks after acquiring Awakener \"Horla\""
   },
   Item_25122_Name = {Text = "Horla"},
   Item_25123_Desc = {
-    Text = "Unlock after acquiring Awakener \"Karen\""
+    Text = "Unlocks after acquiring Awakener \"Karen\""
   },
   Item_25123_Name = {Text = "Karen"},
   Item_25124_Desc = {
-    Text = "Unlock after acquiring Awakener \"Liz\""
+    Text = "Unlocks after acquiring Awakener \"Liz\""
   },
   Item_25124_Name = {Text = "Liz"},
   Item_25125_Desc = {
-    Text = "Unlock after acquiring Awakener \"Agrippa\""
+    Text = "Unlocks after acquiring Awakener \"Agrippa\""
   },
   Item_25125_Name = {Text = "Agrippa"},
   Item_25126_Desc = {
-    Text = "Unlock after acquiring Awakener \"Leigh\""
+    Text = "Unlocks after acquiring Awakener \"Leigh\""
   },
   Item_25126_Name = {Text = "Leigh"},
   Item_25136_Desc = {
@@ -11241,7 +12473,7 @@ Used to unlock side story content such as Special Ops and Psyche Deepdive.]]
   Item_38702_Desc = {
     Text = [[
 Item used for exchanges in "Dim Vow".
-Giant stone debris scattered in the winds of Isalara.
+Giant stone debris scattered in the winds of Isarawu.
 They remain still, solemnly mourning the fallen capital.]]
   },
   Item_38702_Name = {
@@ -11250,7 +12482,7 @@ They remain still, solemnly mourning the fallen capital.]]
   Item_38703_Desc = {
     Text = [[
 Item used for exchanges in "Keeper of the Relics".
-A dream made up of circles of calcium carbonate, unlocking the secrets of the Book of Isalawu for you.]]
+A dream made up of circles of calcium carbonate, unlocking the secrets of the Book of Isarawu for you.]]
   },
   Item_38703_Name = {Text = "Tornoceras"},
   Item_38704_Desc = {
@@ -12096,21 +13328,33 @@ Drops at least {s1}]]
   },
   Item_41379_StoryDesc = {
     Text = [[
-The first Queen's Consort came from Isarawu.
-He had a pair of unique Isarawuan eyes, a faint golden hue that shimmered with a weak light in the pitch-black night sky.
-But that light faded with the fall of Isarawu, and Wanda retrieved the last vessel from the dark mire, carefully keeping it as a treasured possession.
-She met the second and third Queen's Consorts in the Fran Highlands.
-They were a pair of greedy twin lords, and Wanda had hoped to use their strength to rebuild the lost City in the Lake.
-She was deceived, and thus, the Spine Needles were deeply embedded in their marrow. In their Paralysis, Wanda extracted those two pairs of despicable and rude eyes, leaving them behind as traces of her presence.
-The fourth Queen's Consort, Wanda remembered him as "John."
-He was a dull mute, but served her well enough. What pleased her more was that "John" also had a pair of faint golden eyes, almost identical to hers. 
+The first consort had come from Isarawu.
 
- "Let's gouge out the Queen's Consort's eyes."
-"As you wish... but did the Queen's Consort do something wrong?"
-Wanda swirled the murky water in her cup, feeling the Toxin linger on her tongue. What a fool, even poisoning was done so clumsily.
-Watching "John" covered in wounds from Dissolution, she recalled the pairs of lifeless eyes that had seen her off from her homeland while she was still far away among the stars.
-They were just like "John's" eyes at that moment.
-"...let's say he lacks a sense of humor."]]
+He had possessed a pair of unique Isarawuan eyes: faintly golden, they shimmered with a weak light in the pitch-black night.
+
+But that light had faded with the fall of Isarawu. Wanda had retrieved the last vessel from the dark mire and carefully preserved it as a treasured possession.
+
+She had met the second and third consorts in the Franco Highlands.
+
+They had been a pair of greedy twin lords, and Wanda had hoped to use their strength to rebuild the lost City in the Lake.
+
+They deceived her, and so she embedded the Spine Needles deep in their marrow. While they were paralyzed, Wanda extracted their two pairs of despicable, insolent eyes and kept them as traces of her presence.
+
+The fourth consort was someone Wanda remembered as "John."
+
+He had been a dull-witted mute, but he had served her well enough. What pleased her more was that "John" also possessed a pair of faintly golden eyes, almost identical to her own.
+
+"Gouge his eyes out for me."
+
+"As you wish, my lady... but did the consort do something wrong?"
+
+Wanda swirled the murky water in her cup, feeling the toxin linger on her tongue. What a fool. Even his attempt at poisoning had been clumsy.
+
+As she watched "John," covered in wounds from Dissolution, she recalled the pairs of lifeless eyes that had watched her depart from her homeland while it still lay far away among the stars.
+
+They had looked just like "John's" eyes at that moment.
+
+"...Let's just say he lacked a sense of humor."]]
   },
   Item_43605_Desc = {
     Text = [[
@@ -12165,7 +13409,7 @@ Achievement reward in the event "Phantom of the Rainy Town".
   },
   Item_44576_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_44576_Name = {
@@ -12173,7 +13417,7 @@ Limited stock available. May the Silver Key guide us.]]
   },
   Item_44577_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_44577_Name = {
@@ -12181,7 +13425,7 @@ Limited stock available. May the Silver Key guide us.]]
   },
   Item_44578_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_44578_Name = {
@@ -12189,7 +13433,7 @@ Limited stock available. May the Silver Key guide us.]]
   },
   Item_44579_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_44579_Name = {
@@ -12197,7 +13441,7 @@ Limited stock available. May the Silver Key guide us.]]
   },
   Item_44580_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_44580_Name = {
@@ -12205,7 +13449,7 @@ Limited stock available. May the Silver Key guide us.]]
   },
   Item_44581_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_44581_Name = {
@@ -12625,7 +13869,7 @@ Drops at least {s1}]]
     Text = "Silver Cod's Determination"
   },
   Item_45297_StoryDesc = {
-    Text = "<Bold:Silver Cod 24>\nEvery time I pass that fish and chips restaurant, I can't help but want to scream.\nWhy is it always the silver cod that suffers? We're not even real cod!\nIs it our fault that our flesh is firm and delicious?\n\n<Bold:Cat 24>\nSlurp slurp... meow, meow (indeed, indeed)!\n\n<Bold:Silver Cod 24>\nIn the Leonian Kingdom, a silver cod dies every minute to become a human meal.\nYes, as we speak, 10 silver cod have already perished.\nTen in total! Father above, do you hear their cries?\n\n<Bold:Cat 24>\nUh... meow? Meow meow, meow meow (where is it)?\n\n<Bold:Silver Cod 24>\nIt's just a metaphor, silly. You may be a bit dim, but you have a heart of gold, overcoming the base instincts and shortsightedness of a cat.\nListen, I have a plan. I need your help to make it happen...\n\n—Excerpt from \"Explosion at Big John's Fish and Chips: Case Summary Testimony B-03.\" Due to overcrowding at Bethlehem Mental Hospital, the suspect was rejected and held in Londinium Tower for 23 days before being released."
+    Text = "<Bold:Silver Cod 24>\nEvery time I pass that fish-and-chips restaurant, I can't help wanting to scream.\n\nWhy is it always the silver cod that suffers? We aren't even real cod!\n\nIs it our fault that our flesh is firm and delicious?\n\n<Bold:Cat 24>\nSlurp, slurp... Meow, meow. (Indeed, indeed!)\n\n<Bold:Silver Cod 24>\nIn the Kingdom of Leonia, one silver cod dies every minute to become a human meal.\n\nYes, as we speak, ten silver cod have already perished.\n\nTen in total! Father above, do you hear their cries?\n\n<Bold:Cat 24>\nUh... meow? Meow, meow, meow, meow. (Where is it?)\n\n<Bold:Silver Cod 24>\nIt's just a metaphor, silly. You may be a little dim, but you have a heart of gold, overcoming the base instincts and shortsightedness of a cat.\n\nListen, I have a plan. I need your help to make it happen...\n\n—Excerpt from \"Explosion at Big John's Fish and Chips: Case Summary Testimony B-03.\" Due to overcrowding at Bethlehem Mental Hospital, the suspect was rejected and held in Londinium Tower for 23 days before being released."
   },
   Item_45298_Desc = {
     Text = [[
@@ -12753,9 +13997,7 @@ But when spring comes next year, faint signs of life will finally traverse the b
   Item_46740_Desc = {
     Text = "\"The situation is beyond redemption...\""
   },
-  Item_46740_EmojiName = {
-    Text = "Big Trouble"
-  },
+  Item_46740_EmojiName = {Text = "Uh Oh!"},
   Item_46740_Name = {
     Text = "Keeper (F)-Uh Oh!"
   },
@@ -12823,7 +14065,7 @@ But when spring comes next year, faint signs of life will finally traverse the b
   Item_46747_Desc = {
     Text = "\"Do you really think so...?\""
   },
-  Item_46747_EmojiName = {Text = "Huh?"},
+  Item_46747_EmojiName = {Text = "Hmm?"},
   Item_46747_Name = {
     Text = "Ramona-Hmm?"
   },
@@ -12846,7 +14088,7 @@ But when spring comes next year, faint signs of life will finally traverse the b
   Item_46749_Name = {Text = "Keeper-Hi"},
   Item_46749_StoryDesc = {Text = "Initial"},
   Item_46750_Desc = {
-    Text = "Hi! Wanna link with me?"
+    Text = "\"Hi! Wanna link with me?\""
   },
   Item_46750_Name = {Text = "Keeper-Hi"},
   Item_46750_StoryDesc = {Text = "Initial"},
@@ -13770,7 +15012,7 @@ Our faith abides with Him, till the stars decay, till time meets its end.]]
     Text = "Since her poems became popular in Cité, her friends have been even more diligent in bringing her flowers.\n\"There's no need for so many flowers, Colette. It's just too wasteful.\"\nToday's roses are piled up with those from yesterday, the day before, and the day before that. The old flowers have even started to rot due to overcrowding.\n\"How can it be wasteful? We agreed before to exchange my flowers for your poems.\"\nColette shook her head, looking at her somewhat awkwardly.\nYes, exchanging flowers for poems—that was their agreement. She could sense that something seemed to have changed, but she was unwilling to think further.\nShe continued to write poetry, day and night. Once, her poems flowed effortlessly from her pen, but now, her writing has become somewhat labored.\nThe looks on her friends' faces as they bring flowers have started to feel increasingly unfamiliar. As she gazes at the quickly decaying roses filling her room and smells their rotten scent, she genuinely feels regret and melancholy.\nBut she has never stopped her pen from moving.\n\"I will use the flowers that grow from this land to buy us clothes and food. One day, I will even buy the house up there!\"\n\"Everyone has something they were born to do. I was born to work for this garden, for that house... and you, you were born to write poetry.\"\n\"I believe in you, Horla! From today onwards, I will keep all your poems safe. In the future, I will exchange my flowers for your poems!\"\nFlowers and poetry are the promises they make to each other.\nShe will never stop her pen."
   },
   Item_47521_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_47521_Name = {
     Text = "Kiss of Farewell"
@@ -13933,7 +15175,7 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
   },
   Item_49318_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_49318_Name = {
@@ -15151,7 +16393,7 @@ Incomplete Covenant fragments, precariously patched together to be stored in a c
   },
   Item_51842_Desc = {
     Text = [[
-Can be used to lock a substat when transcribing Cocoon of the Maiden Covenants, or consumed in Material Substitution to create "Thousand Faces Seal".
+Can be used to lock a substat when transcribing Chrysalis of the Maiden Covenants, or consumed in Material Substitution to create "Thousand Faces Seal".
 
 Incomplete Covenant fragments, precariously patched together to be stored in a collage book.]]
   },
@@ -15178,7 +16420,7 @@ Incomplete Covenant fragments, precariously patched together to be stored in a c
   },
   Item_51845_Desc = {
     Text = [[
-Can be used to lock a substat when transcribing Photosynthesis Ritual Covenants, or consumed in Material Substitution to create "Thousand Faces Seal".
+Can be used to lock a substat when transcribing Photosynthesis Rite Covenants, or consumed in Material Substitution to create "Thousand Faces Seal".
 
 Incomplete Covenant fragments, precariously patched together to be stored in a collage book.]]
   },
@@ -15268,7 +16510,7 @@ Incomplete Covenant fragments, precariously patched together to be stored in a c
   },
   Item_51855_Desc = {
     Text = [[
-Can be used to lock a substat when transcribing Circular Psalm Covenants, or consumed in Material Substitution to create "Thousand Faces Seal".
+Can be used to lock a substat when transcribing Circular Poem Covenants, or consumed in Material Substitution to create "Thousand Faces Seal".
 
 Incomplete Covenant fragments, precariously patched together to be stored in a collage book.]]
   },
@@ -16722,11 +17964,11 @@ Available for a limited time during "Epistle to the Rose".]]
     Text = "Benedictus Mass"
   },
   Item_54104_Desc = {
-    Text = "Unlock after acquiring Awakener \"Hameln\""
+    Text = "Unlocks after acquiring Awakener \"Hameln\""
   },
   Item_54104_Name = {Text = "Hameln"},
   Item_54105_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_54105_Name = {
     Text = "Wheel Unseen"
@@ -16770,7 +18012,7 @@ Convert upon obtaining duplicate Hameln. Activates Hameln's Enlightens.]]
     Text = "Convert upon obtaining duplicate Hameln. Activates Hameln's Enlightens."
   },
   Item_54111_Desc = {
-    Text = "Unlock after acquiring Awakener \"Tawil\""
+    Text = "Unlocks after acquiring Awakener \"Tawil\""
   },
   Item_54111_Name = {Text = "Tawil"},
   Item_54112_Desc = {
@@ -16810,7 +18052,7 @@ But in my eyes, you are no different.
 ]]
   },
   Item_54114_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_54114_Name = {
     Text = "Eternal Requiem"
@@ -17023,7 +18265,9 @@ Achievement reward in the event "Gateway of All Realms".
     Text = "Steam Reservation Event"
   },
   Item_54472_Desc = {
-    Text = "\"Ah... the sea is just as dazzling today... What? You say that's the reflection of the light I emit?\""
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"Ah... the sea is just as dazzling today... What? You say that's the reflection of the light I emit?"]]
   },
   Item_54472_Name = {
     Text = "By the Silver Key: Faros"
@@ -17422,7 +18666,7 @@ Obtained as Achievement reward in "Before Spring Fades" Event.]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 528]]
+Drops at least {s1}]]
   },
   Item_55246_Name = {
     Text = "Poems of Regret"
@@ -17432,7 +18676,7 @@ Drops at least 528]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 528]]
+Drops at least {s1}]]
   },
   Item_55247_Name = {
     Text = "Poems of Joy"
@@ -17442,7 +18686,7 @@ Drops at least 528]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 461]]
+Drops at least {s1}]]
   },
   Item_55248_Name = {
     Text = "Poems of Joy"
@@ -17452,7 +18696,7 @@ Drops at least 461]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 480]]
+Drops at least {s1}]]
   },
   Item_55249_Name = {
     Text = "Poems of Sorrow"
@@ -17462,7 +18706,7 @@ Drops at least 480]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 672]]
+Drops at least {s1}]]
   },
   Item_55250_Name = {
     Text = "Poems of Sorrow"
@@ -17472,7 +18716,7 @@ Drops at least 672]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 720]]
+Drops at least {s1}]]
   },
   Item_55251_Name = {
     Text = "Poems of Regret"
@@ -17482,7 +18726,7 @@ Drops at least 720]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 624]]
+Drops at least {s1}]]
   },
   Item_55252_Name = {
     Text = "Poems of Sorrow"
@@ -17492,7 +18736,7 @@ Drops at least 624]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 461]]
+Drops at least {s1}]]
   },
   Item_55253_Name = {
     Text = "Poems of Regret"
@@ -17502,7 +18746,7 @@ Drops at least 461]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 672]]
+Drops at least {s1}]]
   },
   Item_55254_Name = {
     Text = "Poems of Regret"
@@ -17512,7 +18756,7 @@ Drops at least 672]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 480]]
+Drops at least {s1}]]
   },
   Item_55255_Name = {
     Text = "Poems of Joy"
@@ -17522,7 +18766,7 @@ Drops at least 480]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 480]]
+Drops at least {s1}]]
   },
   Item_55256_Name = {
     Text = "Poems of Sorrow"
@@ -17532,7 +18776,7 @@ Drops at least 480]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 422]]
+Drops at least {s1}]]
   },
   Item_55257_Name = {
     Text = "Poems of Regret"
@@ -17542,7 +18786,7 @@ Drops at least 422]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 720]]
+Drops at least {s1}]]
   },
   Item_55258_Name = {
     Text = "Poems of Joy"
@@ -17552,7 +18796,7 @@ Drops at least 720]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 480]]
+Drops at least {s1}]]
   },
   Item_55259_Name = {
     Text = "Poems of Regret"
@@ -17562,7 +18806,7 @@ Drops at least 480]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 461]]
+Drops at least {s1}]]
   },
   Item_55260_Name = {
     Text = "Poems of Sorrow"
@@ -17572,7 +18816,7 @@ Drops at least 461]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 576]]
+Drops at least {s1}]]
   },
   Item_55261_Name = {
     Text = "Poems of Regret"
@@ -17582,7 +18826,7 @@ Drops at least 576]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 576]]
+Drops at least {s1}]]
   },
   Item_55262_Name = {
     Text = "Poems of Regret"
@@ -17592,7 +18836,7 @@ Drops at least 576]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 576]]
+Drops at least {s1}]]
   },
   Item_55263_Name = {
     Text = "Poems of Sorrow"
@@ -17602,7 +18846,7 @@ Drops at least 576]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 720]]
+Drops at least {s1}]]
   },
   Item_55264_Name = {
     Text = "Poems of Regret"
@@ -17612,7 +18856,7 @@ Drops at least 720]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 537]]
+Drops at least {s1}]]
   },
   Item_55265_Name = {
     Text = "Poems of Sorrow"
@@ -17622,7 +18866,7 @@ Drops at least 537]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 384]]
+Drops at least {s1}]]
   },
   Item_55266_Name = {
     Text = "Poems of Sorrow"
@@ -17632,7 +18876,7 @@ Drops at least 384]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 624]]
+Drops at least {s1}]]
   },
   Item_55267_Name = {
     Text = "Poems of Regret"
@@ -17642,7 +18886,7 @@ Drops at least 624]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 672]]
+Drops at least {s1}]]
   },
   Item_55268_Name = {
     Text = "Poems of Joy"
@@ -17652,7 +18896,7 @@ Drops at least 672]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 480]]
+Drops at least {s1}]]
   },
   Item_55269_Name = {
     Text = "Poems of Joy"
@@ -17662,7 +18906,7 @@ Drops at least 480]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 672]]
+Drops at least {s1}]]
   },
   Item_55270_Name = {
     Text = "Poems of Regret"
@@ -17672,7 +18916,7 @@ Drops at least 672]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 624]]
+Drops at least {s1}]]
   },
   Item_55271_Name = {
     Text = "Poems of Sorrow"
@@ -17682,7 +18926,7 @@ Drops at least 624]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 384]]
+Drops at least {s1}]]
   },
   Item_55272_Name = {
     Text = "Poems of Joy"
@@ -17692,7 +18936,7 @@ Drops at least 384]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 768]]
+Drops at least {s1}]]
   },
   Item_55273_Name = {
     Text = "Poems of Sorrow"
@@ -17702,7 +18946,7 @@ Drops at least 768]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 422]]
+Drops at least {s1}]]
   },
   Item_55274_Name = {
     Text = "Poems of Sorrow"
@@ -17712,7 +18956,7 @@ Drops at least 422]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 537]]
+Drops at least {s1}]]
   },
   Item_55275_Name = {
     Text = "Poems of Regret"
@@ -17722,7 +18966,7 @@ Drops at least 537]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 1075]]
+Drops at least {s1}]]
   },
   Item_55276_Name = {
     Text = "Poems of Sorrow"
@@ -17732,7 +18976,7 @@ Drops at least 1075]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 499]]
+Drops at least {s1}]]
   },
   Item_55277_Name = {
     Text = "Poems of Joy"
@@ -17742,7 +18986,7 @@ Drops at least 499]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 720]]
+Drops at least {s1}]]
   },
   Item_55278_Name = {
     Text = "Poems of Sorrow"
@@ -17752,7 +18996,7 @@ Drops at least 720]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 499]]
+Drops at least {s1}]]
   },
   Item_55279_Name = {
     Text = "Poems of Regret"
@@ -17762,7 +19006,7 @@ Drops at least 499]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 528]]
+Drops at least {s1}]]
   },
   Item_55280_Name = {
     Text = "Poems of Regret"
@@ -17772,7 +19016,7 @@ Drops at least 528]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 537]]
+Drops at least {s1}]]
   },
   Item_55281_Name = {
     Text = "Poems of Joy"
@@ -17782,7 +19026,7 @@ Drops at least 537]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 576]]
+Drops at least {s1}]]
   },
   Item_55282_Name = {
     Text = "Poems of Joy"
@@ -17792,7 +19036,7 @@ Drops at least 576]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 480]]
+Drops at least {s1}]]
   },
   Item_55283_Name = {
     Text = "Poems of Regret"
@@ -17802,7 +19046,7 @@ Drops at least 480]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 576]]
+Drops at least {s1}]]
   },
   Item_55284_Name = {
     Text = "Poems of Joy"
@@ -17812,7 +19056,7 @@ Drops at least 576]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 576]]
+Drops at least {s1}]]
   },
   Item_55285_Name = {
     Text = "Poems of Joy"
@@ -17822,7 +19066,7 @@ Drops at least 576]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 384]]
+Drops at least {s1}]]
   },
   Item_55286_Name = {
     Text = "Poems of Regret"
@@ -17832,7 +19076,7 @@ Drops at least 384]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 528]]
+Drops at least {s1}]]
   },
   Item_55287_Name = {
     Text = "Poems of Joy"
@@ -17842,7 +19086,7 @@ Drops at least 528]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 576]]
+Drops at least {s1}]]
   },
   Item_55288_Name = {
     Text = "Poems of Sorrow"
@@ -17852,7 +19096,7 @@ Drops at least 576]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 576]]
+Drops at least {s1}]]
   },
   Item_55289_Name = {
     Text = "Poems of Regret"
@@ -17862,7 +19106,7 @@ Drops at least 576]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 624]]
+Drops at least {s1}]]
   },
   Item_55290_Name = {
     Text = "Poems of Joy"
@@ -17872,7 +19116,7 @@ Drops at least 624]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 528]]
+Drops at least {s1}]]
   },
   Item_55291_Name = {
     Text = "Poems of Sorrow"
@@ -17882,7 +19126,7 @@ Drops at least 528]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 921]]
+Drops at least {s1}]]
   },
   Item_55292_Name = {
     Text = "Poems of Sorrow"
@@ -17892,7 +19136,7 @@ Drops at least 921]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 528]]
+Drops at least {s1}]]
   },
   Item_55293_Name = {
     Text = "Poems of Sorrow"
@@ -17902,7 +19146,7 @@ Drops at least 528]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 720]]
+Drops at least {s1}]]
   },
   Item_55294_Name = {
     Text = "Poems of Sorrow"
@@ -17912,7 +19156,7 @@ Drops at least 720]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 576]]
+Drops at least {s1}]]
   },
   Item_55295_Name = {
     Text = "Poems of Sorrow"
@@ -17922,7 +19166,7 @@ Drops at least 576]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 672]]
+Drops at least {s1}]]
   },
   Item_55296_Name = {
     Text = "Poems of Joy"
@@ -17932,7 +19176,7 @@ Drops at least 672]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 499]]
+Drops at least {s1}]]
   },
   Item_55297_Name = {
     Text = "Poems of Sorrow"
@@ -17942,7 +19186,7 @@ Drops at least 499]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 624]]
+Drops at least {s1}]]
   },
   Item_55298_Name = {
     Text = "Poems of Joy"
@@ -17952,7 +19196,7 @@ Drops at least 624]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 998]]
+Drops at least {s1}]]
   },
   Item_55299_Name = {
     Text = "Poems of Sorrow"
@@ -17962,7 +19206,7 @@ Drops at least 998]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 672]]
+Drops at least {s1}]]
   },
   Item_55300_Name = {
     Text = "Poems of Sorrow"
@@ -17972,7 +19216,7 @@ Drops at least 672]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 1152]]
+Drops at least {s1}]]
   },
   Item_55301_Name = {
     Text = "Poems of Sorrow"
@@ -17982,7 +19226,7 @@ Drops at least 1152]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 422]]
+Drops at least {s1}]]
   },
   Item_55302_Name = {
     Text = "Poems of Joy"
@@ -17992,7 +19236,7 @@ Drops at least 422]]
 Regret is the language of the bellflower.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Bellflower Garden".
 
-Drops at least 624]]
+Drops at least {s1}]]
   },
   Item_55303_Name = {
     Text = "Poems of Regret"
@@ -18002,7 +19246,7 @@ Drops at least 624]]
 Joy is the language of the rose.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Rose Garden".
 
-Drops at least 720]]
+Drops at least {s1}]]
   },
   Item_55304_Name = {
     Text = "Poems of Joy"
@@ -18012,7 +19256,7 @@ Drops at least 720]]
 Melancholy is the language of the iris.
 Poetry found in the ashes of the garden, used to exchange inventory in the "Iris Garden".
 
-Drops at least 844]]
+Drops at least {s1}]]
   },
   Item_55305_Name = {
     Text = "Poems of Sorrow"
@@ -18024,7 +19268,7 @@ Describe the dream of flowers to it, and it will grant you a bouquet of roses.
 Limited supply during the "Before Spring Withers".]]
   },
   Item_55471_Name = {
-    Text = "Dream of Flowers and Poetry"
+    Text = "Verses of Petals"
   },
   Item_55472_Desc = {
     Text = [[
@@ -18033,7 +19277,7 @@ When your imagery is just right, it will allow you to see the truth.
 Limited supply during the "Before Spring Withers".]]
   },
   Item_55472_Name = {
-    Text = "Dreams of Meaning and Verses"
+    Text = "Verses of Muse"
   },
   Item_55473_Desc = {
     Text = [[
@@ -18042,7 +19286,7 @@ Describe your past to it, and it will grant you a touch of memory.
 Limited supply during "Before Spring Withers".]]
   },
   Item_55473_Name = {
-    Text = "Dreams of Heart and Poetry"
+    Text = "Verses of Love"
   },
   Item_55891_Desc = {
     Text = [[
@@ -18152,7 +19396,7 @@ Available for a limited time during the "Invisible Symphony".]]
     Text = "A newly sprouted dandelion seed at the peak of Elworth—a tiny sprout emerging from the frozen soil, brimming with vibrant life.\nAvailable for a limited time during \"Til the Snow Melts\"."
   },
   Item_55905_Name = {
-    Text = "Snow Mountain Dandelion Seed"
+    Text = "Dandelion Seed"
   },
   Item_55906_Desc = {
     Text = [[
@@ -18160,13 +19404,13 @@ A newly sprouted evergreen seed at the peak of Elworth. The resilient sapling wi
 Available for a limited time during "Til the Snow Melts".]]
   },
   Item_55906_Name = {
-    Text = "Snow Mountain Evergreen Seed"
+    Text = "Evergreen Seed"
   },
   Item_55907_Desc = {
     Text = "A newly sprouted white flower seed at the peak of Elworth, with ice and snow as its branches and leaves—even the bitter cold cannot wither its fragrance.\nAvailable for a limited time during \"Til the Snow Melts\"."
   },
   Item_55907_Name = {
-    Text = "Snow Mountain Moonlace Seed"
+    Text = "Moonlace Seed"
   },
   Item_55908_Desc = {
     Text = [[
@@ -18182,7 +19426,7 @@ The moment you put on the beret, the detective's gaze sharpens, and no one dares
 Available during the "Detective's Handbook" limited-time period.]]
   },
   Item_55910_Name = {
-    Text = "Detective Beret Outfit"
+    Text = "Detective's Beret"
   },
   Item_55911_Desc = {
     Text = [[
@@ -18191,7 +19435,7 @@ Wearing a trench coat creates an aura with music playing from behind, letting th
 Available for a limited time during the "Detective's Handbook" event.]]
   },
   Item_55911_Name = {
-    Text = "Detective coat outfit"
+    Text = "Detective's Coat"
   },
   Item_55912_Desc = {
     Text = [[
@@ -18199,7 +19443,7 @@ Essential accessories for the stereotypical detective. Please use while in conte
 Limited supply during the "Detective's Handbook" period.]]
   },
   Item_55912_Name = {
-    Text = "Detective Pipe Outfit"
+    Text = "Detective's Pipe"
   },
   Item_55914_Desc = {
     Text = [[
@@ -18273,7 +19517,7 @@ Available for a limited time during "The Stars Are Right".]]
   Item_56483_Desc = {
     Text = [[
 Precision gears representing the cutting-edge technology of the era can metabolize the outdated parts of the doll.
-Gears used by the doll to repair its body parts, used to exchange for necessary inventory in the shop.]]
+Gears used by Professor Doll to repair her body parts. You can exchange it for various items at the event store.]]
   },
   Item_56483_Name = {Text = "Doll Parts"},
   Item_56484_Desc = {
@@ -18380,7 +19624,7 @@ She remains silent here, bearing all inquiries, responding with silence.
 The one she awaits will eventually write their own answer.]]
   },
   Item_56636_Name = {
-    Text = "Answer of the Gate"
+    Text = "The Gated Answer"
   },
   Item_56636_StoryDesc = {
     Text = [[
@@ -18389,30 +19633,28 @@ She remains silent here, bearing all the inquiries, responding with silence.
 The one she awaits will eventually write their own answer.]]
   },
   Item_56637_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_56637_Name = {
     Text = "Shepherd's Staff"
   },
   Item_56637_StoryDesc = {
     Text = [[
-Vast flocks of sheep wander over vast grasslands.
-There are many, many sheep in this world, and sheep are born to be led by a shepherd.
-She has always been the prophet of this world, holding the staff of Knowledge.
-She has always been a good shepherd, determined to lead the flock on the right path.
-She disciplines the lambs with that staff, drives away the wolves with that staff.
-She raises the shepherd's staff high, for she can always foresee the road ahead.
-Once she led the flock to abundant water, to fresh pasture.
-Now she sees the truth of the world, so she leads the flock into the ultimate embrace.
-This way; don't look back.
-She smiles, waving her staff of wisdom.
-So the sheep cannot see the cliff ahead.
-One by one.
-The sheep fall, the shepherd sings.
-Follow the selfless shepherd, for she has shown you the truest path.
-Do not fear, even though you walk through the valley of the shadow of death, her staff is still with you.
-Until you both step into the Abyss of annihilation.
-]]
+Vast flocks of sheep wandered across endless grasslands.
+There were countless sheep in the world, and sheep were born to be led by a shepherd.
+She had always been the world's prophet, carrying the staff of Knowledge. She had always been a good shepherd, determined to lead her flock along the righteous path.
+With that staff, she disciplined the lambs and drove away the wolves. She raised it high, for she could always foresee the road ahead.
+Once, she had led her flock to abundant water and fresh pasture. Now that she had seen the truth of the world, she led them into its final embrace.
+
+"This way. Don't look back."
+She smiled and waved her staff of wisdom.
+The sheep could not see the cliff ahead.
+
+One by one, they fell.
+The shepherd sang.
+
+Follow the selfless shepherd, for she had shown you the truest path. Do not be afraid. Though you walked through the valley of the shadow of death, her staff remained with you.
+Until you both stepped into the Abyss of Annihilation.]]
   },
   Item_56638_Desc = {
     Text = [[
@@ -18479,7 +19721,7 @@ He hadn't lost yet, believing that one day he would win in the end.
 Even if it meant betting everything.]]
   },
   Item_56641_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_56641_Name = {
     Text = "Slumber Beneath the Glacier"
@@ -18488,7 +19730,7 @@ Even if it meant betting everything.]]
     Text = "To await \"that moment,\" the girl slept at the bottom of the glacier.\n\nThe deep ice of Elworth froze her body, but it failed to seal away her consciousness.\n\nThat wisp of consciousness belonged to a child—and a mother.\n\nWithin the dark womb of His daughter, the god dreamed an endless dream.\n\nOver those twenty-five years, did she ever think, yearn, or hope for anything?\n\nNo one can answer these questions now.\n\nAs for the girl herself... will she open her heart to those around her?\n\nOnly time and the future will tell."
   },
   Item_56642_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_56642_Name = {
     Text = "Gateway of Truth"
@@ -18513,7 +19755,7 @@ Do not look directly into those mad Eyes; be careful, she may have already infec
   Item_57171_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18523,7 +19765,7 @@ Drops at least {s1}]]
   Item_57172_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18533,7 +19775,7 @@ Drops at least {s1}]]
   Item_57173_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18543,7 +19785,7 @@ Drops at least {s1}]]
   Item_57174_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18553,7 +19795,7 @@ Drops at least {s1}]]
   Item_57175_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18563,7 +19805,7 @@ Drops at least {s1}]]
   Item_57176_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18573,7 +19815,7 @@ Drops at least {s1}]]
   Item_57177_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18583,7 +19825,7 @@ Drops at least {s1}]]
   Item_57178_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18593,7 +19835,7 @@ Drops at least {s1}]]
   Item_57179_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18603,7 +19845,7 @@ Drops at least {s1}]]
   Item_57180_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18613,7 +19855,7 @@ Drops at least {s1}]]
   Item_57181_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18623,7 +19865,7 @@ Drops at least {s1}]]
   Item_57182_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18633,7 +19875,7 @@ Drops at least {s1}]]
   Item_57183_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18643,7 +19885,7 @@ Drops at least {s1}]]
   Item_57184_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18653,7 +19895,7 @@ Drops at least {s1}]]
   Item_57185_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18663,7 +19905,7 @@ Drops at least {s1}]]
   Item_57186_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18673,7 +19915,7 @@ Drops at least {s1}]]
   Item_57187_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18683,7 +19925,7 @@ Drops at least {s1}]]
   Item_57188_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18693,7 +19935,7 @@ Drops at least {s1}]]
   Item_57189_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18703,7 +19945,7 @@ Drops at least {s1}]]
   Item_57190_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18713,7 +19955,7 @@ Drops at least {s1}]]
   Item_57191_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18723,7 +19965,7 @@ Drops at least {s1}]]
   Item_57192_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18733,7 +19975,7 @@ Drops at least {s1}]]
   Item_57193_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18743,7 +19985,7 @@ Drops at least {s1}]]
   Item_57194_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18753,7 +19995,7 @@ Drops at least {s1}]]
   Item_57195_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18763,7 +20005,7 @@ Drops at least {s1}]]
   Item_57196_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18773,7 +20015,7 @@ Drops at least {s1}]]
   Item_57197_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18783,7 +20025,7 @@ Drops at least {s1}]]
   Item_57198_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18793,7 +20035,7 @@ Drops at least {s1}]]
   Item_57199_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18803,7 +20045,7 @@ Drops at least {s1}]]
   Item_57200_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18813,7 +20055,7 @@ Drops at least {s1}]]
   Item_57201_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18823,7 +20065,7 @@ Drops at least {s1}]]
   Item_57202_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18833,7 +20075,7 @@ Drops at least {s1}]]
   Item_57203_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18843,7 +20085,7 @@ Drops at least {s1}]]
   Item_57204_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18853,7 +20095,7 @@ Drops at least {s1}]]
   Item_57205_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18863,7 +20105,7 @@ Drops at least {s1}]]
   Item_57206_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18873,7 +20115,7 @@ Drops at least {s1}]]
   Item_57207_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18883,7 +20125,7 @@ Drops at least {s1}]]
   Item_57208_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18893,7 +20135,7 @@ Drops at least {s1}]]
   Item_57209_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18903,7 +20145,7 @@ Drops at least {s1}]]
   Item_57210_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18913,7 +20155,7 @@ Drops at least {s1}]]
   Item_57211_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18923,7 +20165,7 @@ Drops at least {s1}]]
   Item_57212_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18933,7 +20175,7 @@ Drops at least {s1}]]
   Item_57213_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18943,7 +20185,7 @@ Drops at least {s1}]]
   Item_57214_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18953,7 +20195,7 @@ Drops at least {s1}]]
   Item_57215_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18963,7 +20205,7 @@ Drops at least {s1}]]
   Item_57216_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18973,7 +20215,7 @@ Drops at least {s1}]]
   Item_57217_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18983,7 +20225,7 @@ Drops at least {s1}]]
   Item_57218_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -18993,7 +20235,7 @@ Drops at least {s1}]]
   Item_57219_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19003,7 +20245,7 @@ Drops at least {s1}]]
   Item_57220_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19013,7 +20255,7 @@ Drops at least {s1}]]
   Item_57221_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19023,7 +20265,7 @@ Drops at least {s1}]]
   Item_57222_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19033,7 +20275,7 @@ Drops at least {s1}]]
   Item_57223_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19043,7 +20285,7 @@ Drops at least {s1}]]
   Item_57224_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19053,7 +20295,7 @@ Drops at least {s1}]]
   Item_57225_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19063,7 +20305,7 @@ Drops at least {s1}]]
   Item_57226_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19073,7 +20315,7 @@ Drops at least {s1}]]
   Item_57227_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19083,7 +20325,7 @@ Drops at least {s1}]]
   Item_57228_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19093,7 +20335,7 @@ Drops at least {s1}]]
   Item_57229_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19103,7 +20345,7 @@ Drops at least {s1}]]
   Item_57230_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19113,7 +20355,7 @@ Drops at least {s1}]]
   Item_57231_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19123,7 +20365,7 @@ Drops at least {s1}]]
   Item_57232_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19133,7 +20375,7 @@ Drops at least {s1}]]
   Item_57233_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19143,7 +20385,7 @@ Drops at least {s1}]]
   Item_57234_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19153,7 +20395,7 @@ Drops at least {s1}]]
   Item_57235_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19163,7 +20405,7 @@ Drops at least {s1}]]
   Item_57236_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19173,7 +20415,7 @@ Drops at least {s1}]]
   Item_57237_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19183,7 +20425,7 @@ Drops at least {s1}]]
   Item_57238_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19193,7 +20435,7 @@ Drops at least {s1}]]
   Item_57239_Desc = {
     Text = [[
 He is indifferent to this world.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19203,7 +20445,7 @@ Drops at least {s1}]]
   Item_57240_Desc = {
     Text = [[
 His consciousness still slumbers in the Abyss.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19213,7 +20455,7 @@ Drops at least {s1}]]
   Item_57241_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -19223,7 +20465,7 @@ Drops at least {s1}]]
   Item_57242_Desc = {
     Text = [[
 He devours all, forever insatiable.
-An embryo drifting in Aequor, used to exchange inventory in "Celestial Gestation".
+An embryo drifting in the deep sea, used to exchange inventory in "Celestial Gestation".
 
 Drops at least {s1}]]
   },
@@ -20490,7 +21732,7 @@ Drops at least {s1}]]
   },
   Item_61149_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_61149_Name = {
@@ -21193,7 +22435,7 @@ Drops at least {s1}]]
   },
   Item_61296_Name = {Text = "Tornoceras"},
   Item_61391_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_61391_Name = {
     Text = "Heart of Silver"
@@ -23376,7 +24618,7 @@ Drops at least {s1}]]
   },
   Item_68281_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_68281_Name = {
@@ -23413,7 +24655,7 @@ The Divine Sovereign's emotions leave a mark in the dimension of awareness, used
     Text = "Weary Thoughts"
   },
   Item_68682_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_68682_Name = {
     Text = "Blue Stone Throne"
@@ -23460,17 +24702,8 @@ Whether it was to encourage Daffodil or not, this hat, just as the shopkeeper pr
 "What a lovely hat, I will definitely cherish it well."
 The gorgeous purple-black flowers finally bloomed on the new owner's head.]]
   },
-  Item_68688_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
-  },
-  Item_68688_Name = {
-    Text = "Genesis Tulu SR (Suggested Translation)"
-  },
-  Item_68688_StoryDesc = {
-    Text = "Genesis Tulu SR (Suggested Translation)"
-  },
   Item_68689_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_68689_Name = {
     Text = "Hypnotic Pendulum"
@@ -24256,7 +25489,7 @@ Available for a limited time during "Epistle to the Rose".]]
     Text = "A newly sprouted dandelion seed at the peak of Elworth—a tiny sprout emerging from the frozen soil, brimming with vibrant life.\nAvailable for a limited time during \"Til the Snow Melts: Rerun\"."
   },
   Item_69851_Name = {
-    Text = "Catastrophe Alert Rite"
+    Text = "Dandelion Seed"
   },
   Item_69852_Desc = {
     Text = [[
@@ -24264,13 +25497,13 @@ A newly sprouted evergreen seed at the peak of Elworth. The resilient sapling wi
 Available for a limited time during "Til the Snow Melts: Rerun".]]
   },
   Item_69852_Name = {
-    Text = "Divine Celebration Rite"
+    Text = "Evergreen Seed"
   },
   Item_69853_Desc = {
     Text = "A newly sprouted white flower seed at the peak of Elworth, with ice and snow as its branches and leaves—even the bitter cold cannot wither its fragrance.\nAvailable for a limited time during \"Til the Snow Melts: Rerun\"."
   },
   Item_69853_Name = {
-    Text = "Tide Erosion Defense Rite"
+    Text = "Moonlace Seed"
   },
   Item_69854_Desc = {
     Text = [[
@@ -25231,7 +26464,9 @@ Achievement reward in the event "Dark Side of the Canvas."
     Text = "Curriculum #22"
   },
   Item_72841_Desc = {
-    Text = "Unlocked via \"Premium Topics\" in \"Curriculum\": \n\"Will you buy my flowers?\""
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"Will you buy my flowers?"]]
   },
   Item_72841_Name = {
     Text = "By the Silver Key: Colette"
@@ -25261,7 +26496,7 @@ Achievement reward in the event "Dark Side of the Canvas."
   },
   Item_72844_Desc = {
     Text = [[
-Obtained after purchasing the "Core Subject" in the "Course Record".
+Available after purchasing the "Premium Topics" in the "Curriculum".
 "Medical progress inevitably entails harm and sacrifice."]]
   },
   Item_72844_Name = {
@@ -25303,7 +26538,7 @@ Obtained after purchasing the "Core Subject" in the "Course Record".
   Item_72848_Desc = {
     Text = "\"Let's take a break.\""
   },
-  Item_72848_EmojiName = {Text = "Resting"},
+  Item_72848_EmojiName = {Text = "Rest"},
   Item_72848_Name = {Text = "Doll-Rest"},
   Item_72848_StoryDesc = {
     Text = "Traphase - Season 20"
@@ -25328,7 +26563,7 @@ Obtained after purchasing the "Core Subject" in the "Course Record".
   },
   Item_72851_Desc = {
     Text = [[
-Available after purchasing the "Premium Topics" in the "Curriculum"..
+Available after purchasing the "Premium Topics" in the "Curriculum".
 "What fun can we find today?"]]
   },
   Item_72851_Name = {
@@ -25418,8 +26653,8 @@ Available through "Formless One's Gift Card".
   },
   Item_72861_Desc = {
     Text = [[
-Available after purchasing "Core Topic" in "Course Record." 
-"May the lantern shine forever."]]
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"Forever may the Light shine."]]
   },
   Item_72861_Name = {
     Text = "By the Silver Key: Juliette"
@@ -26107,7 +27342,9 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
     Text = "Cosmetic Voucher Exclusive"
   },
   Item_72937_Desc = {
-    Text = "\"News, news, where's the big news?\""
+    Text = [[
+Available after purchasing the "Premium Topics" in the "Curriculum".
+"News, news, where's the big news?"]]
   },
   Item_72937_Name = {
     Text = "By the Silver Key: Hannah"
@@ -26178,9 +27415,7 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
   Item_72944_Desc = {
     Text = "\"Are you there? Want to play cards together?\""
   },
-  Item_72944_EmojiName = {
-    Text = "Are You There?"
-  },
+  Item_72944_EmojiName = {Text = "U There?"},
   Item_72944_Name = {
     Text = "Keeper (M)-U There?"
   },
@@ -26304,7 +27539,7 @@ Achievement reward in the event "A Million Suns Descend."
     Text = "Collab Event With My Turn"
   },
   Item_73464_Desc = {
-    Text = "Wuw... Traphase is so hard to play... harder than the most difficult piece to perform! Sister Lia, I need a recommendation for a beginner deck..."
+    Text = "Sob... Traphase is so hard... It's harder than any piece I've ever performed! Leah, please help me build a beginner deck..."
   },
   Item_73464_EmojiName = {Text = "Sob"},
   Item_73464_Name = {Text = "Betty-Sob"},
@@ -26332,7 +27567,7 @@ Achievement reward in the event "A Million Suns Descend."
   Item_73467_Desc = {
     Text = "Dimension wave equation? Silver extraction principle? What is that? Sorry... it seems the Radiant Goddess hasn't taught me that."
   },
-  Item_73467_EmojiName = {Text = "Doubt"},
+  Item_73467_EmojiName = {Text = "Hmm?"},
   Item_73467_Name = {Text = "Bonny-Hmm?"},
   Item_73467_StoryDesc = {
     Text = "Collab Event With My Turn"
@@ -26384,7 +27619,7 @@ Achievement reward in the event "A Million Suns Descend."
     Text = "Collab Event With My Turn"
   },
   Item_73582_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_73582_Name = {
     Text = "Unsent Flowers"
@@ -26412,7 +27647,7 @@ It will never see its master return.]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75778_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75779_Desc = {
     Text = "A beast skull with a greenish-black hue, its hollow eye sockets seemingly harboring a ghostly shadow—perhaps a lingering soul dwelling within.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
@@ -26434,7 +27669,7 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75781_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75782_Desc = {
     Text = "A beast skull with a greenish-black hue, its hollow eye sockets seemingly harboring a ghostly shadow—perhaps a lingering soul dwelling within.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
@@ -26466,19 +27701,19 @@ It seems capable of winning the favor of that shopkeeper.]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper."
   },
   Item_75786_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75787_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75787_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75788_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75788_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75789_Desc = {
     Text = "A beast skull with a greenish-black hue, its hollow eye sockets seemingly harboring a ghostly shadow—perhaps a lingering soul dwelling within.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
@@ -26516,7 +27751,7 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75793_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75794_Desc = {
     Text = [[
@@ -26568,7 +27803,7 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75799_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75800_Desc = {
     Text = "A beast skull with a greenish-black hue, its hollow eye sockets seemingly harboring a ghostly shadow—perhaps a lingering soul dwelling within.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
@@ -26580,7 +27815,7 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75801_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75802_Desc = {
     Text = "A beast skull with a greenish-black hue, its hollow eye sockets seemingly harboring a ghostly shadow—perhaps a lingering soul dwelling within.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
@@ -26608,19 +27843,19 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75805_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75806_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75806_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75807_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75807_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75808_Desc = {
     Text = "A beast skull with a greenish-black hue, its hollow eye sockets seemingly harboring a ghostly shadow—perhaps a lingering soul dwelling within.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
@@ -26638,19 +27873,19 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75810_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75811_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75811_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75812_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75812_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75813_Desc = {
     Text = [[
@@ -26676,7 +27911,7 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75815_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75816_Desc = {
     Text = [[
@@ -26756,25 +27991,25 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75825_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75826_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75826_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75827_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75827_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75828_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75828_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75829_Desc = {
     Text = "A beast skull with a greenish-black hue, its hollow eye sockets seemingly harboring a ghostly shadow—perhaps a lingering soul dwelling within.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
@@ -26802,13 +28037,13 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75832_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75833_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75833_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75834_Desc = {
     Text = "A beast skull with a greenish-black hue, its hollow eye sockets seemingly harboring a ghostly shadow—perhaps a lingering soul dwelling within.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
@@ -26820,19 +28055,19 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75835_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75836_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75836_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75837_Desc = {
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75837_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75838_Desc = {
     Text = [[
@@ -26848,7 +28083,7 @@ Drops at least {s1}]]
     Text = "A withered and pale beast skull, occasionally emitting a gnashing sound—perhaps it's just your imagination.\nIt seems capable of winning the favor of that shopkeeper.\n\nDrops at least {s1}"
   },
   Item_75839_Name = {
-    Text = "Pale White Beast Skull"
+    Text = "Pale Beast Skull"
   },
   Item_75840_Desc = {
     Text = [[
@@ -26874,7 +28109,7 @@ Drops at least {s1}]]
   },
   Item_76294_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_76294_Name = {
@@ -26913,7 +28148,7 @@ Convert upon obtaining duplicate Pickman. Activates Pickman's Enlightens.]]
   Item_77865_StoryDesc = {
     Text = "Convert upon obtaining duplicate Pickman. Activates Pickman's Enlightens."
   },
-  Item_77866_Name = {Text = "Yafagomon"},
+  Item_77866_Name = {Text = "Aforgomon"},
   Item_77867_Name = {Text = "Vulture"},
   Item_77868_Desc = {
     Text = [[
@@ -26968,39 +28203,7 @@ Convert upon obtaining duplicate Rhan-Tegoth. Activates Rhan-Tegoth's Enlightens
     Text = "Paradoxical Realism"
   },
   Item_77877_StoryDesc = {
-    Text = [[
-He saw the church spire melting like a candle, dripping down onto the priest's pure white wings.
-The saints in the stained glass rotted into skeletons at high speed, then instantaneously regressed into infants.
-Sharp and soft geometric shapes were recited from the mouths of the faithful, filling the entire hall.
-
-He saw the train station's space folding repeatedly into non-Euclidean space, the distant platform just within reach, while the nearby ticket gate was impossibly far away.
-The clock in the hall rotated counter-clockwise, and the bony crowd walked backwards, pulled by invisible lines, as thick violet smoke drifted from the clouds into the mouth of the train.
-
-He saw the "void" in the forest take shape, with trees, rocks, and vines merely outlining the translucent contour drawn by the "void".
-The swan's feathers were constantly changing mosaic colors, and where they swam, the lake water solidified into translucent stained glass.
-Beneath the bench where couples cuddled, a vivid orange-yellow shadow was trying to gnaw at its owner's ankle.
-
-He saw the notes of the opera hall beating down on the audience like raindrops, and he saw the graveyard gently rise and fall, like the skin of a breathing giant beast...
-
-He saw a lot, so much. He told what he saw to his mother, teachers, and friends, and painted what he saw into his artwork.
-He wanted to bring the world he saw before people, but the number of people around him grew fewer, and one world drifted further from him.
-
-But why is this? He merely recorded what he saw.
-Pickman couldn't understand.
-
-Sad Pickman stood before the mirror.
-He saw a ghoul grinning at him with sharp, toothy jaws.
-
-"There is nothing more important than witnessing the real. Madness, chaos, greed...
-Do you want to see, Pickman?"
-
-The enlightened Pickman smiled at him and stepped into the mirror.
-
-He only wanted to witness the most extreme madness of reality with his own eyes and faithfully depict it on his canvas.
-
-He is neither human nor ghoul.
-
-He is just Pickman, the realist painter.]]
+    Text = "He saw the church spire melting like a candle, its waxen remains dripping onto the priest's pure-white wings.\nThe saints depicted in the stained-glass windows rapidly rotted into skeletons, then instantly regressed into infants.\nSharp and soft geometric shapes spilled from the mouths of the faithful, filling the entire hall.\n\nHe saw the train station fold repeatedly into non-Euclidean space. The distant platform was almost within reach, while the nearby ticket gate lay impossibly far away.\nThe clock in the hall turned counterclockwise. The bony crowd walked backward, pulled along by invisible strings, as thick violet smoke drifted from the clouds into the mouth of the train.\n\nHe saw the \"void\" in the forest take shape. Trees, rocks, and vines merely traced the translucent outline drawn by the void.\nThe swan's feathers shifted constantly through mosaic colors, and wherever it swam, the lake water hardened into translucent stained glass.\nBeneath the bench where couples cuddled, a vivid orange-yellow shadow gnawed at its owner's ankle.\n\nHe saw the notes of the opera hall rain down upon the audience. He saw the graveyard gently rise and fall, like the skin of a breathing giant.\n\nHe saw so much—far too much.\n\nHe told his mother, his teachers, and his friends what he saw, and painted those visions into his artwork. He wanted to place the world he had witnessed before the eyes of others.\nBut the people around him gradually grew fewer, while one world drifted farther and farther away from him.\n\nWhy was this happening?\nHe was merely recording what he saw.\nPickman could not understand.\n\nA sorrowful Pickman stood before the mirror.\nIn its reflection, he saw a ghoul grinning at him with sharp, bloodstained teeth.\n\n\"There is nothing more important than witnessing reality. Madness, chaos, greed...\n\"Do you want to see, Pickman?\"\n\nThe enlightened Pickman smiled at him and stepped into the mirror.\nHe had only wanted to witness reality's most extreme madness with his own eyes and faithfully depict it on canvas.\n\nHe was neither human nor ghoul.\nHe was simply Pickman, the realist painter."
   },
   Item_77879_Name = {Text = "Pollux"},
   Item_77880_Name = {Text = "Caraboo"},
@@ -27011,7 +28214,7 @@ He is just Pickman, the realist painter.]]
     Text = "Flamebound Navigator"
   },
   Item_77882_StoryDesc = {
-    Text = "\"With mundane copper and iron, we measure the trajectories of stars, but the endless abyss has its own algorithm, ever-changing.\"\n\nIn the gradually sinking cruise ship, Corposant recited the \"Elegy of the Coxwain.\"\n\nShe had long been aware of her fate and had already chosen her destiny; thus, facing death, she felt no fear, only calmness—calmly burning, calmly completing her last navigation.\n\nBut the burning flames were too intense; she could not see the way ahead, could not make a sound, nor wave a flag. In such imperfect guidance, could the ship navigate correctly?\n\nShe did not know, and thus felt fear and worry.\n\nAt this moment, the \"Elegy of the Coxwain\" offered guidance: \"Young navigator, you shall be embraced by the brine, becoming the guiding phosphorescence.\"\n\nGuiding phosphorescence? Corposant fell silent. She had indeed heard the tales of St. Elmo's Fire among sailors, but how could a mere mortal body transform into the sacred light illuminating the world?\n\nYet even with hope fading, Corposant continuously prayed within her heart: praying that she could fulfill her duty, completing the final guidance.\n\nNo one could hear this prayer except for Corposant herself, but that was enough—\n\nIn the darkness, the Silver core, nourished by Dissolution slime, burst forth with intense light, fulfilling her final wish.\n\n\"The Tidal Black Book will record your name, causing the raging waves to compose an eternal requiem for you.\"\n\nUltimately, she died to the sea as foretold in the \"Elegy of the Coxwain.\"\n\nBut she transcended the \"Elegy of the Coxwain.\"\n\nThat was the arrogance and counsel of human navigators when facing the sea, yet now, she had become St. Elmo's Fire, eternally guiding the ships."
+    Text = "\"With mundane copper and iron, we measure the trajectories of the stars. But the endless abyss follows an algorithm of its own—one that is ever-changing.\"\n\nAboard the slowly sinking cruise ship, Corposant recited the <Italic:Elegy of the Coxwain.>\nShe had long known what awaited her and had already chosen her fate. Thus, as death approached, she felt no fear—only a quiet resolve. She would burn calmly and complete her final act of navigation.\nBut the flames were too fierce. She could no longer see the way ahead, call out, or signal with a flag. With her guidance so imperfect, could the ship still find its course?\nShe did not know. And for the first time, fear and worry took hold of her.\n\nThen the <Italic:Elegy of the Coxwain> offered her an answer:\n\"Young navigator, you shall be embraced by the brine and become the guiding phosphorescence.\"\n\nGuiding phosphorescence?\nCorposant fell silent. She had heard sailors' tales of St. Elmo's fire, but how could a mortal body become the sacred light that illuminated the world?\nEven as hope dwindled, Corposant continued to pray in her heart. She prayed that she might fulfill her duty—that she might complete the final guidance.\n\nNo one could hear her prayer but Corposant herself.\nBut that was enough.\n\nIn the darkness, her Silver Core, nourished by D-Slime, erupted in a blaze of brilliant light, granting her final wish.\n\"The Tidal Black Book shall record your name, and the raging waves shall compose an eternal requiem for you.\"\nIn the end, Corposant gave herself to the sea, just as the <Italic:Elegy of the Coxwain> had foretold.\n\nYet she also transcended it.\n\nThe Elegy was the arrogance and wisdom of human navigators confronting the sea. But now, Corposant had become St. Elmo's fire—an eternal light to guide ships through the darkness."
   },
   Item_77884_Name = {Text = "Nephren-Ka"},
   Item_77885_Desc = {
@@ -27038,7 +28241,7 @@ Convert upon obtaining duplicate Castor. Activates Castor's Enlightens.]]
     Text = "Convert upon obtaining duplicate Castor. Activates Castor's Enlightens."
   },
   Item_77888_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_77888_Name = {
     Text = "Veiled Anguish"
@@ -27198,7 +28401,7 @@ Convert upon obtaining duplicate Pollux. Activates Pollux's Enlightens.]]
   Item_77897_StoryDesc = {
     Text = "Convert upon obtaining duplicate Pollux. Activates Pollux's Enlightens."
   },
-  Item_77898_Name = {Text = "Yafagomon"},
+  Item_77898_Name = {Text = "Aforgomon"},
   Item_77899_Name = {Text = "Kathigu-Ra"},
   Item_77900_Desc = {
     Text = "A survival-type Wheel of Destiny that amplifies the Shield generated by the wielder's Exalt, and after inflicting Weakness, amplifies the Shield generated by the wielder's Command Cards. It also draws one of the wielder's skill cards when using the Crimson Furnace."
@@ -27248,57 +28451,57 @@ Convert upon obtaining duplicate Aforgomon. Activates Aforgomon's Enlightens.]]
   },
   Item_77910_Name = {Text = "Corposant"},
   Item_77929_Desc = {
-    Text = "Unlock after acquiring Awakener \"Avagomong\""
+    Text = "Unlocks after acquiring Awakener \"Aforgomon\""
   },
-  Item_77929_Name = {Text = "Yafagomon"},
+  Item_77929_Name = {Text = "Aforgomon"},
   Item_77931_Desc = {
-    Text = "Unlock after acquiring Awakener \"Corposant\""
+    Text = "Unlocks after acquiring Awakener \"Corposant\""
   },
   Item_77931_Name = {Text = "Corposant"},
   Item_77933_Desc = {
-    Text = "Unlock after acquiring Awakener \"Arachne\""
+    Text = "Unlocks after acquiring Awakener \"Arachne\""
   },
   Item_77933_Name = {Text = "Arachne"},
   Item_77934_Desc = {
-    Text = "Unlock after acquiring Awakener \"Black Pharaoh\""
+    Text = "Unlocks after acquiring Awakener \"Nephren-Ka\""
   },
   Item_77934_Name = {Text = "Nephren-Ka"},
   Item_77936_Desc = {
-    Text = "Unlock after acquiring Awakener \"Castor\""
+    Text = "Unlocks after acquiring Awakener \"Castor\""
   },
   Item_77936_Name = {Text = "Castor"},
   Item_77938_Desc = {
-    Text = "Unlock after acquiring Awakener \"Lantigos\""
+    Text = "Unlocks after acquiring Awakener \"Rhan-Tegoth\""
   },
   Item_77938_Name = {
     Text = "Rhan-Tegoth"
   },
   Item_77939_Desc = {
-    Text = "Unlock after acquiring Awakener \"Vulture\""
+    Text = "Unlocks after acquiring Awakener \"Vulture\""
   },
   Item_77939_Name = {Text = "Vulture"},
   Item_77940_Desc = {
-    Text = "Unlock after acquiring Awakener \"Clementine\""
+    Text = "Unlocks after acquiring Awakener \"Clementine\""
   },
   Item_77940_Name = {Text = "Clementine"},
   Item_77941_Desc = {
-    Text = "Unlock after acquiring Awakener \"Pollux\""
+    Text = "Unlocks after acquiring Awakener \"Pollux\""
   },
   Item_77941_Name = {Text = "Pollux"},
   Item_77942_Desc = {
-    Text = "Unlock after acquiring Awakener \"Kathigu-Ra\""
+    Text = "Unlocks after acquiring Awakener \"Kathigu-Ra\""
   },
   Item_77942_Name = {Text = "Kathigu-Ra"},
   Item_77943_Desc = {
-    Text = "Unlock after acquiring Awakener \"Shataruk Bird\""
+    Text = "Unlocks after acquiring Awakener \"Shantak\""
   },
   Item_77943_Name = {Text = "Shantak"},
   Item_77945_Desc = {
-    Text = "Unlock after acquiring Awakener \"Kalab\""
+    Text = "Unlocks after acquiring Awakener \"Caraboo\""
   },
   Item_77945_Name = {Text = "Caraboo"},
   Item_77946_Desc = {
-    Text = "Unlock after acquiring Awakener \"Pickman\""
+    Text = "Unlocks after acquiring Awakener \"Pickman\""
   },
   Item_77946_Name = {Text = "Pickman"},
   Item_78731_Desc = {
@@ -27318,38 +28521,6 @@ Available in "Songs of the Insectoids: Limited Pre-order".
   Item_78732_Name = {
     Text = "Songs of the Insectoids: Limited Pre-Order"
   },
-  Item_78758_Desc = {
-    Text = [[
-The lost consciousness of an ancient will. Mythag enlightens the consciousness of Awakeners through a mysterious ritual, and the Enlightened Awakener will gain permanent enhancements.
-Convert upon obtaining duplicate Tulu: Godking. Activates Tulu: Godking's Enlightens.]]
-  },
-  Item_78758_Name = {
-    Text = "Shard: Tulu: Godking"
-  },
-  Item_78758_StoryDesc = {
-    Text = "Convert upon obtaining duplicate Tulu: Godking. Activates Tulu: Godking's Enlightens."
-  },
-  Item_78759_Name = {
-    Text = "Tulu: Godking"
-  },
-  Item_78760_Desc = {
-    Text = "Suggested Translation"
-  },
-  Item_78760_Name = {
-    Text = "By the Silver Key: Tulu: Sovereign"
-  },
-  Item_78760_StoryDesc = {
-    Text = "Tulu: Sovereign Gameplay Event"
-  },
-  Item_78761_Desc = {
-    Text = "Unlock after acquiring Awakener \"Tulu: Sovereign\""
-  },
-  Item_78761_Name = {
-    Text = "Tulu: Sovereign"
-  },
-  Item_78762_Name = {
-    Text = "Tulu: Godking"
-  },
   Item_78774_Desc = {
     Text = "Greatly increase the Keyflare Regen and Exalt DMG & Shield Generation. With the switch of Tentacle Stance, it generates a large amount of Aliemus and amplify the damage taken by enemies."
   },
@@ -27361,21 +28532,16 @@ Convert upon obtaining duplicate Tulu: Godking. Activates Tulu: Godking's Enligh
 Amidst the wind and rain-swept night, the daughter of the deity sat alone beneath the porthole.
 
 The icy moonlight shone upon the swaddling clothes, where the Divine Fetus, dripping with black viscous fluid, slept peacefully.
-
 She began to sing a lullaby.
 
 <Italic:"Hush now, hush, my seaborne dear.">
-
 <Italic:"The Black Moon holds your cradle near...">
-
 <Italic:"Swallow the stars in your dream's mere.">
 
 The song was also a prayer, and deep-sea fish gathered at its call.
-
 The entire vessel became a gigantic altar, much like the day she gave birth to the Divine Fetus.
 
 She cut open her own chest, removed the dripping flesh and bone, repaying the kindness of her upbringing and the destiny of her race with her life.
-
 Her sacrifice did not earn the freedom she craved; death was not eternal rest, but merely the beginning of tragedy.
 
 Since then, her only peace came in the night.
@@ -27383,7 +28549,6 @@ Since then, her only peace came in the night.
 <Italic:"Hush now, hush, my seaborne dear...">
 
 When this lullaby concludes, the great Eternal Realm will pierce the surface and rise from the turbulent ocean.
-
 Embracing this futile illusion, Murphy gently closed her eyes.]]
   },
   Item_78775_Desc = {
@@ -27404,37 +28569,10 @@ Achievement reward in the event "Rite of the Birth of the Divine".
     Text = "Lone Feather"
   },
   Item_78871_StoryDesc = {
-    Text = [[
-Since their birth, the twins have not been allowed to freely fly with their wings.
-
-The second pair of arms growing on their backs resembles two ceremonial vessels displaying the majesty of the Son, always mandated to maintain a certain posture.
-
-In childhood, Pollux was the most protective of those wings among the two, daily grooming and applying essential oils to keep those feathers shining like satin.
-
-He always took advantage of brief moments of solitude to secretly flap those newly flourishing wings, wobbling off the ground in Castor's astonishment, reaching out to touch the embellished dome above.
-
-Compared to how Pollux could make his wings dance in various agile poses, Castor often felt that his wings were as clumsy as two wooden planks.
-
-During their secret time after going to bed each day, Castor quietly watched Pollux leap and spin in the dark, imitating flight within the small confines.
-
-"My brother's wings are so beautiful, but as for me, I might never learn to fly," Castor thought.
-
-So it was on the night of their escape that Castor first felt the coolness and ease of the evening breeze lifting his wings.
-
-The more skilled Pollux tightly held onto his clumsily flying brother, laughing joyously in the sky, drawing arcs of dive and spin like a real bird of the sky.
-
-Castor turned his head to see the moonlight gilding Pollux' long and powerful wings, reflecting a dazzling bluish-green halo among the feathers.
-
-"That must be the most beautiful thing in the world; no matter what happens, I will protect Pollux and safeguard those wings."
-
-Soon, the harsh wilderness life left Pollux's wings injured by beasts.
-
-Castor, heartbroken, picked up the fallen feathers of Pollux and tucked them into his bosom, silently vowing that such a thing would not happen again.
-
-But what he did not know was that this solitary feather would later become his most treasured possession, the last relic he would hold onto about those wings.]]
+    Text = "Since birth, the twins had never been allowed to fly freely with their wings.\n\nThe second pair of arms growing from their backs resembled ceremonial vessels that displayed the majesty of the Twin Divi. They were always required to maintain a prescribed posture.\n\nAs a child, Pollux had been the more protective of their wings. Every day, he groomed them and applied essential oils, keeping the feathers shining like satin.\n\nWhenever they were briefly alone, he secretly flapped his newly flourishing wings. To Castor's astonishment, he could even lift himself unsteadily from the ground and reach toward the embellished dome above.\n\nCompared with Pollux, who could make his wings dance through a variety of agile poses, Castor often felt that his own were as clumsy as two wooden planks.\n\nEach night, after they went to bed, Castor quietly watched Pollux leap and spin in the darkness, imitating flight within the cramped confines of their room.\n\n<Italic:My brother's wings are so beautiful. But as for me, I may never learn to fly,> Castor thought.\n\nIt was on the night of their escape that Castor first felt the cool, liberating evening breeze lift his wings.\n\nPollux, the more skilled flyer, held tightly to his clumsy brother as they laughed joyfully in the sky, tracing arcs of dives and spins like true birds.\n\nCastor turned his head and saw moonlight gilding Pollux's long, powerful wings, casting a dazzling blue-green halo across the feathers.\n\n<Italic:That must be the most beautiful sight in the world. No matter what happens, I will protect Pollux and safeguard those wings.>\n\nBefore long, the harsh wilderness left Pollux's wings wounded by beasts.\n\nHeartbroken, Castor gathered the feathers Pollux had shed and tucked them against his chest, silently vowing that such a thing would never happen again.\n\nBut he did not know that one solitary feather would later become his most treasured possession—the last relic he would keep of those wings."
   },
   Item_78872_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_78872_Name = {
     Text = "Vulture SR (Suggested Translation)"
@@ -27443,7 +28581,7 @@ But what he did not know was that this solitary feather would later become his m
     Text = "Vulture SR (Suggested Translation)"
   },
   Item_78873_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_78873_Name = {
     Text = "Nephren-Ka SR (Suggested Translation)"
@@ -27452,13 +28590,13 @@ But what he did not know was that this solitary feather would later become his m
     Text = "Nephren-Ka SR (Suggested Translation)"
   },
   Item_78874_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_78874_Name = {
     Text = "Thirsting Brush"
   },
   Item_78874_StoryDesc = {
-    Text = "On the seventh day of his transformation into a ghoul, he moans in agony as his limbs gradually rot.\n\nEvery slight movement tugs at his sensitive nerves, erupting in tearing pain...\nmixed with horrifying sparks of inspiration.\n\nYet, the perplexing shadows always loom over this artist—what kind of brush can depict the most extreme reality?\n\n\nPickman's weak eyes scan the area, from the stones by the mansion to the branches above the graves, and finally, his gaze locks onto the exposed white bone in his shriveled, rotting right leg.\n\nAs if hearing a sacred summons, Pickman extracts the leg bone, repeatedly rubbing away the adhered flesh and blood, turning it into a hard brush.\n\nHe sharpens the tip into a menacing fang, but before it can bite into the canvas, it first pierces the owner's bony fingertip.\n\nPickman, in pain, releases his grip, and the brush escapes his control.\n\nIt dances! It leaps! It twirls!\n\nIt wildly sweeps across the canvas, carving chaotic lines of madness.\n\nThe lines proliferate and grow wildly, dragging out a constantly expanding, strangely shaped dark smear that slowly but decisively gnaws at Pickman's throat.\n\nA momentary ecstasy pierces his remaining heart like a sharp blade—the swollen organ, in its chaotic form, fills him with tremors of fear, yet revives his waning senses.\n\nThey directly and sharply signify pain, strangeness, and desire in a disordered manner, erupting with unabashed, shocking power.\n\nIn this inversion, Pickman seems to draw closer to the sacred realm of 'beauty'.\n\n\nOnce everything has calmed down, Pickman extends his clawed hand, now corroded, repeatedly stroking the pale brush.\n\nFrom this still humanoid shell, a more intense and urgent desire spews forth.\n\nHe will together with this brush, complete the final stroke of that monumental painting."
+    Text = "On the seventh day of his transformation into a ghoul, he moans in agony as his limbs gradually rot. Every slight movement tugs at his sensitive nerves, erupting in tearing pain... mixed with horrifying sparks of inspiration.\nYet, the perplexing shadows always loom over this artist—what kind of brush can depict the most extreme reality?\nPickman's weak eyes scan the area, from the stones by the mansion to the branches above the graves, and finally, his gaze locks onto the exposed white bone in his shriveled, rotting right leg.\nAs if hearing a sacred summons, Pickman extracts the leg bone, repeatedly rubbing away the adhered flesh and blood, turning it into a hard brush.\nHe sharpens the tip into a menacing fang, but before it can bite into the canvas, it first pierces the owner's bony fingertip. Pickman, in pain, releases his grip, and the brush escapes his control.\nIt dances! It leaps! It twirls! It wildly sweeps across the canvas, carving chaotic lines of madness. The lines proliferate and grow wildly, dragging out a constantly expanding, strangely shaped dark smear that slowly but decisively gnaws at Pickman's throat.\nA momentary ecstasy pierces his remaining heart like a sharp blade—the swollen organ, in its chaotic form, fills him with tremors of fear, yet revives his waning senses. They directly and sharply signify pain, strangeness, and desire in a disordered manner, erupting with unabashed, shocking power.\nIn this inversion, Pickman seems to draw closer to the sacred realm of \"beauty.\"\nOnce everything has calmed down, Pickman extends his clawed hand, now corroded, repeatedly stroking the pale brush. From this still humanoid shell, a more intense and urgent desire spews forth.\nHe will together with this brush, complete the final stroke of that monumental painting."
   },
   Item_78877_Desc = {
     Text = "Wheel of Destiny with the Realm Mastery attribute."
@@ -27527,10 +28665,10 @@ And the wheel of fate would go on turning. It would bear witness to the battle s
     Text = "Navigator at Sea"
   },
   Item_78878_StoryDesc = {
-    Text = "Toot—Toot—\n\nAs the sound of the horn echoed, the cruise ship safely docked under the guidance of Corposant.\n\nPassengers laughed as they descended the gangway, tipping their hats to thank her, while sailors rushed over to express their praise.\n\n\"Well done, Corposant. If it weren't for your early warning, we would have been swallowed by the storm.\"\n\n\"Yeah, thanks to your correct guidance, we didn't get lost in the sea!\"\n\nThe sailors laughed, patted her shoulder, and gave her a thumbs-up.\n\nIn fact, Corposant could never adapt to such close social interactions; her rigid and rational mind had no thoughts beyond \"work\" and \"duty.\"\n\nSo, she could only attribute this to a part of \"work\" and \"duty.\"\n\n\"I was just doing my job. As a helmsman, my duty is to guide you safely home.\"\n\nA polite but dull response, yet the sailors who knew her well laughed heartily, bidding her farewell, singing sea shanties, and leaving the harbor with arms over each other.\n\n\"The Nautilus can finally set sail. Depart, Nautilus.\"\n\nThe singing gradually faded away, while Corposant remained on the shore, preparing for the future voyage.\n\nThe sea is unpredictable, no helmsman can guarantee victory every time; she cannot either. But she is willing to spend countless hours to increase even the slightest odds of success.\n\nChecking, patrolling, learning, verifying, it seems that \"work\" is the only thing left in her life.\n\nYet she is willing because all of this is for that moment, the successful helmsmanship, leading everyone home safely."
+    Text = "Toot—Toot—\nAs the sound of the horn echoed, the cruise ship safely docked under the guidance of Corposant.\nPassengers laughed as they descended the gangway, tipping their hats to thank her, while sailors rushed over to express their praise.\n\"Well done, Corposant. If it weren't for your early warning, we would have been swallowed by the storm.\"\n\"Yeah, thanks to your correct guidance, we didn't get lost in the sea!\"\nThe sailors laughed, patted her shoulder, and gave her a thumbs-up.\nIn fact, Corposant could never adapt to such close social interactions; her rigid and rational mind had no thoughts beyond \"work\" and \"duty.\"\nSo, she could only attribute this to a part of \"work\" and \"duty.\"\n\"I was just doing my job. As a helmsman, my duty is to guide you safely home.\"\nA polite but dull response, yet the sailors who knew her well laughed heartily, bidding her farewell, singing sea shanties, and leaving the harbor with arms over each other.\n\"The Nautilus can finally set sail. Depart, Nautilus.\"\nThe singing gradually faded away, while Corposant remained on the shore, preparing for the future voyage.\nThe sea is unpredictable, no helmsman can guarantee victory every time; she cannot either. But she is willing to spend countless hours to increase even the slightest odds of success.\nChecking, patrolling, learning, verifying, it seems that \"work\" is the only thing left in her life.\nYet she is willing because all of this is for that moment, the successful helmsmanship, leading everyone home safely."
   },
   Item_78879_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_78879_Name = {
     Text = "Shantak SR (Suggested Translation)"
@@ -27548,7 +28686,7 @@ And the wheel of fate would go on turning. It would bear witness to the battle s
     Text = "\"Won't you buy a match?\" the girl whispered, her hands and feet red with cold. It was a winter night. \"Just one. Please.\"\n\n\"I'm sorry, little one. I won't be buying your matches,\" said the person in white, bowing just slightly, blotting out the winter moon. \"But I have something to sell to you.\"\n\n\"But I don't have any money...\"\n\n\"That's all right. Trust in the fairy's blessing, and you'll be selling your matches in no time.\"\n\nThe fairy in white pressed a sweet into the girl's hand, then leaned close to her ear.\n\n\"Do you see that middle-aged woman across the street, the one in the fur cloak? Take hold of her hem and cry as hard as you can. Say: Kind lady, it's so terribly cold, and my grandmother is gravely ill—if she can't get one good meal she'll die of sickness by morning. Please, I'm begging you, give me a little money.\"\n\n\"But Grandmother left me a long, long time ago...\"\n\n\"Better still! Just try to remember how that felt, and it'll make the crying more convincing...\"\n\n\"And if she's still stingy and won't open her purse, I have another trick. A woman out wandering the streets on a night like New Year's Eve—her home life is surely an unhappy one. So you add: Grandmother is the only family I have, and tonight of all nights, on New Year's Eve, no one wants to be all alone. Please, beautiful lady, only three pennies, so I can sell out my matches early and go home to be with Grandmother again.\"\n\n\"But a match costs one penny...\"\n\n\"The other two pennies—one is my commission, and the last one is an offering to it.\" Caraboo gave the wand in her hand a little shake, and the sleeping white grubs flowed like ripples over water.\n\n\"Don't think too hard about it. Just trust in the fairy's blessing, and this trick will work every time. Now remember: Don't let go of her hem until she's got the money out. And if it fails, we'll simply go and find the next lonely rich woman. Don't you worry; in a world like this one, there are more than enough rich women with spare coin to feed the two of us.\"\n\nWhy a trick that worked every time should ever fail—no one bothered to look into that anymore. In any case, after updating the script one hundred and eighty-two times, the little girl did sell out her matches.\n\nThere is no Fairy Godmother in the real world, but a counterfeit fairy saved the poor, pitiful girl from freezing to death all the same.\n\nHow wonderful. How wonderful indeed."
   },
   Item_78881_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_78881_Name = {
     Text = "Aforgomon SR (Suggested Translation)"
@@ -27557,7 +28695,7 @@ And the wheel of fate would go on turning. It would bear witness to the battle s
     Text = "Aforgomon SR (Suggested Translation)"
   },
   Item_78882_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_78882_Name = {
     Text = "Rhan-Tegoth SR (Suggested Translation)"
@@ -27574,29 +28712,19 @@ And the wheel of fate would go on turning. It would bear witness to the battle s
   Item_78884_StoryDesc = {
     Text = [[
 "The Divus is the one watched over by the Lightbearer, born beneath His blessing.
-
 "The Divus must spread His will, bestowing light upon the devout and the righteous.
-
 "He must keep the purity of his soul.
-
 "He shall renounce worldly desires, practice devotion, and serve the Light wholeheartedly.
-
 "The Divus must not speak excessively, nor utter falsehood.
-
 "He shall stay far from sins, distance himself from the sinful, and never be polluted by the polluted souls."
-
 
 From the moment his memory began, these commandments had wrapped around him like chains, lifting him onto a revered pedestal from which he was forbidden to lose composure, to bow his head, or to indulge in a feeling.
 
-
 They draped him in wide, splendid robes. They surrounded him with countless squires. He played the part of the sacred representative as required, looking down upon the devout believers who knelt to carefully kiss his hem.
-
 
 The Divus should be this way. No one cared what emotions or preferences lay beneath that proud and unchanging facade. He had worn the haughty smile for so long that he no longer knew what face he wished to wear when he was alone.
 
-
 "Your Holiness, it is time for the Rite of Benediction." A maid, her head perpetually bowed, arranged the next segment of his immutable life.
-
 
 He turned. He raised his head. The smile was there at once, a sacred mask he had long since become. Beneath it, all the confusion, the void, the loneliness, were sealed away as if they had never been.]]
   },
@@ -27608,31 +28736,20 @@ He turned. He raised his head. The smile was there at once, a sacred mask he had
   },
   Item_78885_StoryDesc = {
     Text = [[
-The sun emits over 300 sextillion joules of energy every second, a tiny fraction of which travels over 14.7 billion meters through space in the form of light and heat toward Earth.
-
+The Sun emits over 300 sextillion joules of energy every second, a tiny fraction of which travels over 14.7 billion meters through space in the form of light and heat toward Earth.
 This energy sustains all life on Earth, allowing all species across its complex, vast, and chaotic three domains to proliferate and evolve.
 
-
-
 "This is the truth of the world, unchanging under any circumstances."
-
 He constantly reminded himself of this to maintain his mental stability.
-
 "But why... is it so hot, so bright?"
-
 Because that which lay 14.7 billion meters away was slowly filling his pupils.
-
 Light and heat radiated from his eyes, burning every inch of his noble body.
-
 "I understand now, I understand now, I understand why light takes 8 minutes and 20 seconds to reach Earth."
-
 "Because we cannot afford the cost of facing the light directly."
-
 As he accepted everything, he began to laugh out loud.
-
 "So it turns out I was closer to the Sun than Icarus ever was."]]
   },
-  Item_79294_Name = {Text = "My Turn"},
+  Item_79294_Name = {Text = "My Turn!"},
   Item_79412_Desc = {
     Text = [[
 An identity marker owned only by a select few Keepers.
@@ -27980,7 +29097,7 @@ The only special thing is that the patient is herself.]]
   },
   Item_81069_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_81069_Name = {
@@ -28570,7 +29687,7 @@ Because in this darkness, I am the only guide.]]
     Text = "A popular science encyclopedia summarizing all kinds of everyday knowledge, highly appealing to a certain studious yet ignorant soul. Used to exchange inventory in \"Thirst for Knowledge\"."
   },
   Item_88804_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88805_Desc = {
     Text = [[
@@ -28597,7 +29714,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88808_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88809_Desc = {
     Text = "A literature textbook filled with classic novels by renowned authors, highly appealing to a certain studious yet ignorant individual. Used to exchange inventory in \"Thirst for Knowledge\"."
@@ -28621,7 +29738,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88813_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88814_Desc = {
     Text = [[
@@ -28648,7 +29765,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88816_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88817_Desc = {
     Text = [[
@@ -28666,7 +29783,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88819_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88820_Desc = {
     Text = [[
@@ -28684,7 +29801,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88822_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88823_Desc = {
     Text = [[
@@ -28729,7 +29846,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88827_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88828_Desc = {
     Text = [[
@@ -28756,7 +29873,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88830_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88831_Desc = {
     Text = [[
@@ -28765,7 +29882,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88831_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88832_Desc = {
     Text = [[
@@ -28783,7 +29900,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88833_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88834_Desc = {
     Text = [[
@@ -28819,7 +29936,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88837_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88839_Desc = {
     Text = [[
@@ -28837,7 +29954,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88841_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88842_Desc = {
     Text = [[
@@ -28888,7 +30005,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88849_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88850_Desc = {
     Text = [[
@@ -28906,7 +30023,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88851_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88852_Desc = {
     Text = [[
@@ -28915,7 +30032,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88852_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88853_Desc = {
     Text = [[
@@ -28978,7 +30095,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88860_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88861_Desc = {
     Text = [[
@@ -28987,7 +30104,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88861_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88862_Desc = {
     Text = [[
@@ -29089,7 +30206,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88874_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88875_Desc = {
     Text = [[
@@ -29098,7 +30215,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88875_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88876_Desc = {
     Text = [[
@@ -29143,7 +30260,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88983_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88984_Desc = {
     Text = [[
@@ -29152,7 +30269,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88984_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88985_Desc = {
     Text = [[
@@ -29161,7 +30278,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88985_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88986_Desc = {
     Text = [[
@@ -29170,7 +30287,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88986_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88987_Desc = {
     Text = [[
@@ -29179,7 +30296,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88987_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88988_Desc = {
     Text = [[
@@ -29233,7 +30350,7 @@ A popular science encyclopedia summarizing all kinds of everyday knowledge, high
 Drops at least {s1}]]
   },
   Item_88993_Name = {
-    Text = "Common Sense Textbook"
+    Text = "General Studies Textbook"
   },
   Item_88994_Desc = {
     Text = [[
@@ -29245,7 +30362,7 @@ Drops at least {s1}]]
     Text = "Mathematics Textbook"
   },
   Item_89573_Desc = {
-    Text = "Wheel of Destiny with Aliemus Regen Level attribute"
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_89573_Name = {
     Text = "Annihilated Rebirth"
@@ -29533,21 +30650,10 @@ But the eternal weaver has long written the future of every person, weaving it i
   Item_90857_StoryDesc = {
     Text = "V2.5 Version Pre-order Event"
   },
-  Item_90858_Desc = {
-    Text = [[
-Obtainable in "Suggested Translation".
-"Suggested Translation"]]
-  },
-  Item_90858_Name = {
-    Text = "Suggested Translation"
-  },
-  Item_90858_StoryDesc = {
-    Text = "V2.7 Version Pre-order Event"
-  },
   Item_90859_Desc = {
     Text = [[
 Available in "Abyss Gestation: Limited Archives".
-"When the glory in the chest spills out into the world, the Divine Mother sacrificed on the altar shed the last drop of tear as a human."]]
+"When the glory in the chest spills out into the world, the Divine Mother sacrificed on the altar shed the last drop of tears as a human."]]
   },
   Item_90859_Name = {
     Text = "Deep Sea Elegy"
@@ -29577,12 +30683,6 @@ Available in "Myriad Wishcraft."
   },
   Item_90912_Name = {
     Text = "Abyss Gestation: Limited Archives"
-  },
-  Item_90913_Desc = {
-    Text = "Purchase to claim all rewards unlocked over time"
-  },
-  Item_90913_Name = {
-    Text = "Suggested Translation"
   },
   Item_90914_Desc = {
     Text = "Purchase to claim all rewards unlocked over time"
@@ -29791,9 +30891,7 @@ Available in "Myriad Wishcraft."
   Item_91157_Desc = {
     Text = "The Silver Key on your chest suddenly glows, seemingly resonating with something beyond this universe. You know this is proof of the resonance between two souls."
   },
-  Item_91157_Name = {
-    Text = "Glimmer Key"
-  },
+  Item_91157_Name = {Text = "Glimmer"},
   Item_91237_Desc = {
     Text = "A paper voucher that appeared out of nowhere. Touching it conjures a mysterious Illusion before your eyes. Can be used in \"Garment Ordering\" to redeem a Season 2 Basic Skin."
   },
@@ -29802,7 +30900,7 @@ Available in "Myriad Wishcraft."
   },
   Item_91353_Desc = {
     Text = [[
-The Logistics Department has issued special permits to Keepers who complete "Investigation." After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
+The Logistics Department has issued special permits to Keepers who complete the main story investigations. After each investigation, Keepers can purchase a batch of specially crafted, precious Silver for their next outing.
 Limited stock available. May the Silver Key guide us.]]
   },
   Item_91353_Name = {
@@ -29812,7 +30910,7 @@ Limited stock available. May the Silver Key guide us.]]
     Text = "Unlock & Complete all Tasks to Claim Extra Rewards"
   },
   Item_91354_Name = {
-    Text = "Fallen City Archives"
+    Text = "Ossuary Archives"
   },
   Item_91397_Desc = {
     Text = "\"There is always only one truth.\""
@@ -29897,7 +30995,7 @@ Unlocked after obtaining the Awakener Skin "Pallid Covenant."
     Text = "Pallid Covenant"
   },
   Item_94440_Desc = {
-    Text = "Unlock after acquiring Awakener \"Mouchette\""
+    Text = "Unlocks after acquiring Awakener \"Mouchette\""
   },
   Item_94440_Name = {Text = "Mouchette"},
   Item_94441_Desc = {
@@ -29911,12 +31009,6 @@ Convert upon obtaining duplicate Mouchette. Activates Mouchette's Enlightens.]]
   Item_94441_StoryDesc = {
     Text = "Convert upon obtaining duplicate Mouchette. Activates Mouchette's Enlightens."
   },
-  Item_94442_Desc = {
-    Text = "Unlock after acquiring Awakener \"Genesis: Ogier\""
-  },
-  Item_94442_Name = {
-    Text = "Genesis Ogier"
-  },
   Item_94443_Desc = {
     Text = "Wheel of Destiny with the Death Resistance attribute."
   },
@@ -29927,29 +31019,6 @@ Convert upon obtaining duplicate Mouchette. Activates Mouchette's Enlightens.]]
     Text = "With reason as a guiding light, one can dispel the mist of life.\n\nOnce upon a time, Mouchette had heard such words.\n\nPerhaps it was a technician from Thoreau Company casually expressing this sentiment while debugging a mist lamp?\nOr maybe it was a quip from a passerby during a visit to the Filingen restaurant?\n\nMouchette had forgotten; all she could clearly remember was the habitual social smile on her face when she heard those words, and the sarcasm hidden behind that smile.\n\n\"Guiding light?\nHa, what an old-fashioned relic.\nPeople use flashlights these days.\"\n\nShe wasn't unaware that it was just a metaphor; she simply scoffed at the idea.\n\nBecause one day, she would die.\nAnd after death, what reason, what mist, would remain—she would be completely liberated from this world.\n\nThat was a reasonable and inevitable conclusion.\nAll she needed to do was enjoy the process before this \"inevitability\" arrived.\n\nBut no one had ever told her that \"inevitability\" could also encounter \"unexpectedness.\"\n\nSimilar mist, similar predicaments, yet there were no mist lamps, no investigation teams, none of the familiar things.\nHer axe could sever the monsters of the world, but it could not cut through the mist born of her own loneliness and confusion.\n\nCan she go back?\nWill she go back?\nWhen can she go back...\n\nOne question after another surfaced from her heart, like an invisible deep water, slowly engulfing her soul.\nAt this moment, the only thought in her mind, the entirety of her thoughts, was—\nMaintain reason.\n\nDon't go insane!\nDon't go insane!\nDon't go insane!\n\nWhether facing the mist of that world, the mist of this world, or the mist within her heart.\n\nFor the sake of returning once more."
   },
   Item_94444_Name = {Text = "Mouchette"},
-  Item_94445_Desc = {
-    Text = [[
-The lost consciousness of an ancient will. Mythag enlightens the consciousness of Awakeners through a mysterious ritual, and the Enlightened Awakener will gain permanent enhancements.
-Convert upon obtaining duplicate Genesis: Ogier. Activates Genesis: Ogier's Enlightens.]]
-  },
-  Item_94445_Name = {
-    Text = "Shard: Genesis: Ogier"
-  },
-  Item_94445_StoryDesc = {
-    Text = "Convert upon obtaining duplicate Genesis: Ogier. Activates Genesis: Ogier's Enlightens."
-  },
-  Item_94446_Name = {
-    Text = "Oath-Breaker·Ogier"
-  },
-  Item_94447_Desc = {
-    Text = "Wheel of Destiny with the Crit. Rate attribute."
-  },
-  Item_94447_Name = {
-    Text = "Days Gone By Like a Shadow"
-  },
-  Item_94447_StoryDesc = {
-    Text = "An unnamed plague devoured towns and villages, warmongers slaughtered freely amid the chaos, and a symphony of iron and blood boiled into madness.\nOut of fear, or exploiting fear.\nFear is an invisible enemy, an ancient enemy, a deadly enemy.\nHe was an unworthy knight — he had been defeated by fear.\n\nYet the vow once solemnly sworn still echoed in his ears, year after year, passing through a homeland already reduced to nothing.\n\"I shall treat the weak with mercy, I shall face the strong with courage.\"\nThe night concealed the footprints of those who did harm, floods of screams and weeping submerged the streets and alleys, the crowds like a panicked flock of sheep.\n\"I shall oppose the wicked without reservation, I shall fight for those who cannot fight.\"\nSpear tips stained with blood, silver shields eaten by rust, the shadow smiled with satisfaction, a murder of crows circled overhead, a devil's gleam flickering in their pupils.\n\"I shall help those who need my help.\"\n\"It's him, he has come.\" The people murmured in hushed voices, fear contorting their faces, \"The hollow monster, the vengeful specter, returned from the depths of death to drag his enemies into the black mire of resentment.\"\nIt was him. He had not forgotten — he had never forgotten.\n\nWhy persist? If all things must perish in the end, even glory and faith.\nWhy retreat? Since no matter how fate mocks, one can only bow and submit.\nIs it merely to be loyal to loyalty, to dedicate oneself to dedication?\nThe last knight of the Duchy asked in vain, his soul as desolate as his broken body, the lingering filth of fear flowing unchecked, converging into an ocean of destruction.\nYet the hollow chest remained silent, and the lost answer was still nowhere to be found."
-  },
   Item_94448_Desc = {
     Text = "Increases the Base DMG dealt by the wielder's \"Exalt\" and \"Pursuit,\" and continuously enhance the DMG dealt by the wielder's Strike with the use of Strike cards."
   },
@@ -29958,15 +31027,6 @@ Convert upon obtaining duplicate Genesis: Ogier. Activates Genesis: Ogier's Enli
   },
   Item_94448_StoryDesc = {
     Text = "\"What kind of fun happens when a world is heading towards its end?\"\n\nMouchette didn't know, but she was looking forward to it.\n\nThis anticipation was different from before; this time it wasn't just about having a bit of fun with some Ancient Monsters, it was research and investigation measured on the scale of an entire world. And at the core of this research and investigation was one person—\n the Keeper of Mythag.\n\n\"I will save this world...\"\n\n\"This world will definitely not meet a fate of collapse...\"\n\nThat person, who held ideals and bore the fate of a world, made such a promise. In response, Mouchette knew she should show a moved expression; it was the social etiquette established in human society.\n\nBut she didn't want to pretend anymore, or rather, after witnessing the Keeper confront @4, sacrificing themselves to save a world, she felt there was no need to pretend in front of someone who had experienced cosmic horror.\n\n\"Pretending\" was the game rule of human society—decent yet boring—while the universe... the universe was real and straightforward—\n either survive or perish.\n\nThus, her response to the Keeper was also genuine and straightforward.\n\n\"I don't care if this world will be saved or destroyed... Compared to that, I am more curious about you.\"\n\nI am curious whether you can fulfill your ideals or if you will crumble on the path of pursuing them.\n\nI am also curious whether this world will respond to your wishes or inevitably head towards destruction.\n\nNo matter which outcome, it will be a grand and rare form of fun.\n\nI will always look forward to that day...\n\nwith my eyes and my axe, waiting."
-  },
-  Item_94449_Desc = {
-    Text = "Amplifies the Shield and Power granted by the wielder's \"Exalt\", and provides more Shield and Power when using \"Defense\"."
-  },
-  Item_94449_Name = {
-    Text = "And the Daisies Still Effloresce"
-  },
-  Item_94449_StoryDesc = {
-    Text = "\"Put the wreath on properly — this is your knighting ceremony, my dear little knight.\"\nWhen daisies bloomed across the meadows, there were always idle soldiers who, under the pretense of standing guard, would drag the young boy along to wander here.\nAn ornament woven from the most common flowers of the Duchy of Aquitaine, gently placed upon golden hair.\n\"My lord, perhaps… we should be training?\"\nThe boy said this, yet obediently straightened the white flower wreath.\nThese delicate plants, always bathed in light, were also symbols of hope in the boy's homeland.\n\nWhen he opened his eyes again, those bright and vivid images were gone.\nWar horses were screaming, enemies surged forward with contempt, and amid the thousands of troops, he stood alone.\nThen, the grating clamor ceased abruptly—\nA black tide poured into his soul.\nFollowing it came the tearing sound of a spear piercing flesh, the rushing of blood, the wailing of enemies.\nThe scorn on those faces vanished without a trace, replaced by overwhelming fear and retreat.\nAnd the boy only raised his hand mechanically — thrust, withdraw, raise again.\nUntil the last soldier fell.\nDust and smoke swallowed countless faces, the remains of conquerors and conquered alike piled upon the ground, indistinguishable from one another.\n\nA shadow coiled around his spine, sneering: \"Keep going. Let your spear fall, just one more time.\"\n\"Between guardian and destroyer, there has always been only a thin line. Now, you have made your choice.\"\n\nDarkness shrouded the sky, blood soaked the earth.\nHe gazed toward the distant countryside — in just one short night, it had forever lost its former colors.\nThe wind lifted the hem of the boy's clothes, and swept across that patch of grass that had somehow survived.\nIn the silent night, in a corner unknown even to demons, a trace of pure white, barely perceptible, still lingered in the depths of his eyes.\nIt was the last daisy in this land, growing quietly in a place no one cared to notice.\nThough stained with red, its stem bent, it had not yet fallen."
   },
   Item_94559_Desc = {
     Text = "After recording this Posse, you can select the Posse Skill: \"Voracious Resolve\".\n\nThis is the Promised Land sworn by Mythag to her warriors—where jars overflow with honey and cabinets groan with meat.\nNo force may bar the brave; what is theirs by right, they shall claim."
@@ -29987,7 +31047,7 @@ Unlock after obtaining the skin "Gnostic Reshape".
   },
   Item_94733_Desc = {
     Text = [[
-You can obtain it after purchasing the "Core Topic" in the "Course Record".
+Available after purchasing the "Premium Topics" in the "Curriculum".
 "A photo on the cover page of a top-secret file, where the photographer, embarrassed to look directly at the camera, has a very stiff smile."]]
   },
   Item_94733_Name = {
@@ -29998,7 +31058,7 @@ You can obtain it after purchasing the "Core Topic" in the "Course Record".
   },
   Item_94734_Desc = {
     Text = [[
-Available after purchasing "Premium Topics" in "Curriculum".
+Available after purchasing the "Premium Topics" in the "Curriculum".
 "The cover page of a top-secret file, captured by someone too shy to meet the camera's gaze."]]
   },
   Item_94734_Name = {
@@ -30014,7 +31074,7 @@ Available after purchasing "Premium Topics" in "Curriculum".
     Text = "Summer Archives"
   },
   Item_9507_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9507_Name = {
     Text = "Circular Psalm V"
@@ -30279,7 +31339,7 @@ Drops at least {s1}]]
     Text = "\"Seal\" of Wealth"
   },
   Item_9512_Desc = {
-    Text = "Upon purchase, receive a random part of SSR-quality Covenant: Antinomy"
+    Text = "Upon purchase, receive a random part of SSR-quality Covenant: Paradox"
   },
   Item_9512_Name = {
     Text = "Covenant Coffer: Paradox"
@@ -30318,7 +31378,7 @@ Kathigu-Ra's signature amber colored bullets. Fierce flames accompany the bullet
 Drops at least {s1}]]
   },
   Item_95133_Name = {
-    Text = "\"Seal\" of Death"
+    Text = "\"Seal\" of War"
   },
   Item_95134_Desc = {
     Text = [[
@@ -30327,7 +31387,7 @@ Kathigu-Ra's signature amber colored bullets. Fierce flames accompany the bullet
 Drops at least {s1}]]
   },
   Item_95134_Name = {
-    Text = "\"Seal\" of Death"
+    Text = "\"Seal\" of War"
   },
   Item_95135_Desc = {
     Text = [[
@@ -30375,7 +31435,7 @@ Drops at least {s1}]]
     Text = "\"Seal\" of War"
   },
   Item_9513_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9513_Name = {
     Text = "Unstained Chronicle I"
@@ -30462,7 +31522,7 @@ Kathigu-Ra's signature amber colored bullets. Fierce flames accompany the bullet
 Drops at least {s1}]]
   },
   Item_95148_Name = {
-    Text = "\"Seal\" of Death"
+    Text = "\"Seal\" of War"
   },
   Item_95149_Desc = {
     Text = [[
@@ -30471,7 +31531,7 @@ Kathigu-Ra's signature amber colored bullets. Fierce flames accompany the bullet
 Drops at least {s1}]]
   },
   Item_95149_Name = {
-    Text = "\"Seal\" of Death"
+    Text = "\"Seal\" of War"
   },
   Item_9514_Desc = {
     Text = [[
@@ -30560,7 +31620,7 @@ Kathigu-Ra's signature amber colored bullets. Fierce flames accompany the bullet
 Drops at least {s1}]]
   },
   Item_95158_Name = {
-    Text = "\"Seal\" of Death"
+    Text = "\"Seal\" of War"
   },
   Item_95159_Desc = {
     Text = [[
@@ -30577,7 +31637,9 @@ Drops at least {s1}]]
   Item_9515_Name = {
     Text = "Prototype Longsword (Crit DMG) Dev Use"
   },
-  Item_9515_StoryDesc = {Text = "Incomplete"},
+  Item_9515_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_95160_Desc = {
     Text = [[
 Kathigu-Ra's signature amber colored bullets. Fierce flames accompany the bullets as they arrive on the battlefield. Hand it over to Kathigu-Ra to exchange for some rewards.
@@ -30717,7 +31779,7 @@ Kathigu-Ra's signature amber colored bullets. Fierce flames accompany the bullet
 Drops at least {s1}]]
   },
   Item_95174_Name = {
-    Text = "\"Seal\" of Death"
+    Text = "\"Seal\" of War"
   },
   Item_95175_Desc = {
     Text = [[
@@ -30825,7 +31887,9 @@ To this day, it still cherishes the paths it once traced.]]
   Item_9523_Name = {
     Text = "Prototype Longsword (Realm) Dev Use"
   },
-  Item_9523_StoryDesc = {Text = "Incomplete"},
+  Item_9523_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9524_Desc = {
     Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Realm Mastery, or Sigil Yield."
   },
@@ -30880,7 +31944,7 @@ A material used in the Edification of Aequor Awakeners.]]
     Text = "Sail of Providence"
   },
   Item_9530_StoryDesc = {
-    Text = "In Cathuria, legends tell of a sunken civilization.\n\nIt is said that before recorded history, an abnormal shift in the stars caused a prehistoric civilization to sink beneath the sea, and the Cathurians are its descendants.\nAside from trading and fishing, one major reason Cathurians venture into the sea is to search for their lost ancestral civilization.\nThey believe that girls born under specific star alignments can sense this ancient civilization, guiding them to its location and protecting the fleet from storms.\n\nCeleste was chosen for this purpose.\nBound to the mast of a ship with white sails, she watched the people below bustling about.\nShe felt neither interest nor curiosity.\n\nCeleste could sense the weather at sea through the wind and birds, and sometimes even catch a faint trace of the distant sunken land.\nShe felt as though she belonged to the sea and the ship—often thinking that her captivity did not stir any emotion within her.\nSometimes she would leave the mast, chasing the white birds flying across the sky, with the ship closely following her.\nThe people believed that the girl symbolized safe voyages, bringing blessings to ships so they could return safely laden with wealth and advanced knowledge.\nBut she knew nothing of this."
+    Text = "In Cathuria, legends speak of a civilization lost beneath the sea.\n\nAccording to those legends, an unnatural shift in the stars caused a prehistoric civilization to sink beneath the waves. The Cathurians believe they are its descendants. Although they make their living through trade and fishing, many also take to the sea in search of their ancestral homeland.\n\nThey believe that girls born under certain celestial alignments can sense the lost civilization's presence. These girls are said to guide ships toward it and protect their crews from storms.\n\nCeleste had been chosen for this purpose.\nBound to the mast of a white-sailed ship, she watched the people below go about their work. She felt neither interest nor curiosity.\n\nCeleste could sense changes in the weather through the wind and the flight of birds. At times, she could even detect a faint trace of the distant sunken land. She felt as though she belonged to the sea and the ship, and often found herself unmoved by her captivity.\n\nSometimes, she would briefly leave her post atop the mast, following with her eyes the white birds gliding across the sky while the crew watched her closely. The people believed that the girl was a symbol of safe voyages—a blessing that would allow their ships to return laden with wealth and advanced knowledge.\n\nBut back then, Celeste knew nothing of what they believed."
   },
   Item_9531_Desc = {
     Text = "Wheel of Destiny with the Crit. DMG attribute."
@@ -30928,7 +31992,9 @@ Gifted: {s2}]]
   Item_9537_Name = {
     Text = "Prototype Longsword (Critical Hit) Dev Use"
   },
-  Item_9537_StoryDesc = {Text = "Incomplete"},
+  Item_9537_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9538_Desc = {
     Text = [[
 The lost consciousness of an ancient will. Mythag enlightens the consciousness of Awakeners through a mysterious ritual, and the Enlightened Awakener will gain permanent enhancements.
@@ -31004,7 +32070,7 @@ Apply opportunistic Poison to defeat enemies]]
   },
   Item_9546_Name = {Text = "Agrippa"},
   Item_9547_Desc = {
-    Text = "Mainstat randomly chosen from Realm Mastery, Aliemus Regen Level, Sigil Yield, and Keyflare Regen."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9547_Name = {
     Text = "Standard Covenant SSR"
@@ -31113,7 +32179,7 @@ A material used for enhancing the abilities of Chaos Awakeners.]]
     Text = "Shining Crystalfly"
   },
   Item_9552_Desc = {
-    Text = "Mainstat randomly chosen from Crit. Rate, Crit. DMG, Keyflare Regen Level, and Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9552_Name = {
     Text = "Standard Covenant SSR"
@@ -31145,7 +32211,7 @@ The brief sunset at this moment is meant to burst forth a more blazing sun.
 Now, the sun burning with amber flames rises again, never to set again.]]
   },
   Item_9554_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9554_Name = {
     Text = "Crimson Pulse IV"
@@ -31230,7 +32296,9 @@ A material used in the Edification of Chaos Awakeners.]]
   Item_9561_Name = {
     Text = "Prototype Longsword (Luck) Dev Use"
   },
-  Item_9561_StoryDesc = {Text = "Incomplete"},
+  Item_9561_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9562_Desc = {
     Text = "Upon purchase, receive a random part of SSR-quality Covenant: Feast from Afar"
   },
@@ -31334,10 +32402,10 @@ Drops at least {s1}]]
     Text = "Macabre Delicacies"
   },
   Item_95674_StoryDesc = {
-    Text = "Only the quietly dying are worth savoring.\nThe living struggle, and struggle makes the taste bitter.\n\nWhen the platter arrives, the heart at its center is still faintly warm, its surface rising slightly as if mid-beat.\nTwo eyes gaze up from the side, their pupils boiled docile—milky white, preserving a final instant of shock.\n\nHe lifts the knife, then pauses.\n\nThe soul inside still screams.\nA poet's heart, steeped in sickness and relief, yet tangled with one last regret.\nHe sets the blade down.\nFolds his hands.\nListens.\n\nTo truly honor this dish, he must wait.\n\nWait for the obsession in the meat to unravel.\nWait for the poet's last memories to soften into aroma—ink and herbs, a lover's trembling breath, the shyness of dawn.\n\nHe inhales deeply.\nThe air hums with stories.\n\nUnder the whispering tree, he sits, patient as a grave.\nThe fruit will fall when it is ripe."
+    Text = "Only the quietly dying are worth savoring. The living struggle, and struggle makes the taste bitter.\nWhen the platter arrives, the heart at its center is still faintly warm, its surface rising slightly as if mid-beat. Two eyes gaze up from the side, their pupils boiled docile—milky white, preserving a final instant of shock.\nHe lifts the knife, then pauses.\nThe soul inside still screams. A poet's heart, steeped in sickness and relief, yet tangled with one last regret. He sets the blade down. Folds his hands. Listens.\nTo truly honor this dish, he must wait.\nWait for the obsession in the meat to unravel. Wait for the poet's last memories to soften into aroma—ink and herbs, a lover's trembling breath, the shyness of dawn.\nHe inhales deeply. The air hums with stories.\nUnder the whispering tree, he sits, patient as a grave. The fruit will fall when it is ripe."
   },
   Item_95675_Desc = {
-    Text = "Unlock after acquiring Awakener \"Doresain\""
+    Text = "Unlocks after acquiring Awakener \"Doresain\""
   },
   Item_95675_Name = {Text = "Doresain"},
   Item_95676_Desc = {
@@ -31567,7 +32635,7 @@ Drops at least {s1}]]
     Text = "Do not fear death. It is merely the body returning the soul to the night, like the tide receding into the quiet dark. True horror is not the end—it is dissolving into nothingness, becoming an unremembered whisper in the void.\n\nShe did not die peacefully.\n\nThe withered corpse had stiffened, blood and dissolution fluid fused into dark crimson glass. Yet her soul still quivered in the hollow of her throat, a wisp of consciousness clinging like smoke between her bones. A butterfly with shattered wings, beautiful and doomed.\n\nDoresain stepped into the room, leaving the dust undisturbed. He knelt beside her, his gaze tracing her clenched eyelids, her frozen fingers, the restless ghost-light trapped within.\n\n\"Am I still alive?\"\n\n\"Will this darkness swallow me?\"\n\nHe did not answer. Instead, he pried open her cracked fingers with the care of one unfolding a dying flower. There was no pity in him, no judgment—only the serene patience of a god who deals in endings. And in that moment, she found peace.\n\nA rose between their joined hands—sweet, fragile. He bent low, pressing a kiss to her knuckles. As his lips met her skin, the last shudder of death stretched thin, then melted into the air like a sigh after a storm. No fear. No doubt. Only surrender.\n\n\"I will remember you.\"\n\nHe stood, studying her tranquil form. Then—sharp teeth, yielding flesh. Celina's voice curled through his mind:\n\n\"I believe in you, brother.\"\n\nShe was fortunate. In Doresain's memory, she would sleep forever."
   },
   Item_9569_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9569_Name = {
     Text = "Ring of Chamber 36 IV"
@@ -31653,7 +32721,7 @@ A material used for enhancing the abilities of Ultra Awakeners.]]
     Text = "Meteorite Fragment"
   },
   Item_9573_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9573_Name = {
     Text = "Dream of Medicine V"
@@ -31678,7 +32746,7 @@ A material used for enhancing the abilities of Ultra Awakeners.]]
     Text = "Damaged Ore"
   },
   Item_9576_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9576_Name = {
     Text = "Twisted Twins: White I"
@@ -31693,7 +32761,7 @@ A material used for enhancing the abilities of Ultra Awakeners.]]
     Text = "Treasured Rarity"
   },
   Item_9577_StoryDesc = {
-    Text = "The first time you saw a living golem was at the scholar lady's house.\n\n\"Even now, she still amazes me. To me, she is the universe itself.\"\n\nThe golem gives you a mechanical smile, muttering incomprehensibly.\n\nYou gaze into her gray eyes, feeling like you are in a surging gray ocean, the shimmering waves moving from one horizon to another.\n\nBefore leaving, the scholar lady hands you a worn booklet with notes on making golems.\n\nThat night, you spread it out to study the scribbled formulas and spells, but your mind is filled with the golem's elusive smile.\n\nYou never forget her.\n\nDays later, you find an excuse to visit again.\n\nYou step over piles of books, tools, and skeletons, pull aside heavy curtains and entwined cobwebs, finally squatting before the golem.\n\nThe scholar lady is huddled in a corner, looking haggard and drained of light in just a few days.\n\n\"You came... just like them.\"\n\nThe scholar lady coughs weakly.\n\n\"Yes... I came.\"\n\nYou pick up the golem's hand and kiss it repeatedly.\n\nIts cool fingertips brush against your neck, causing a slight pain. You close your eyes.\n\nWhen you wake up, you are bathed in warm white sunlight, your body fluctuating with gentle waves.\n\nYou feel unprecedented lightness, as if your soul has left your body.\n\nYou turn your head and see gray-black heads.\n\nThey wail, twist, like dark wildflowers scattered across the gray primeval ocean.\n\n\"No—\"\n\nYour throat chokes out black mucus, and you can no longer move.\n\nIt turns out you have become one of those heads.\n\n\"In June of Year 2, renowned alchemist Romalin Ludwig was found mysteriously dead in his study, his head missing. The mysterious alchemy manual also disappeared...\"\n\n(This content is recorded in Volume 2 of \"Alchemy Anecdotes\" from Mythag Library)"
+    Text = "The first time you saw a living golem was at the scholar lady's house.\n\n\"Even now, she still amazes me. To me, she is the universe itself.\"\n\nThe golem gave you a mechanical smile and muttered something incomprehensible. You gazed into her gray eyes and felt as though you had fallen into a surging gray ocean, its shimmering waves stretching from one horizon to the other.\n\nBefore you left, the scholar lady handed you a worn booklet containing notes on the creation of golems. That night, you spread it open and studied its scribbled formulas and spells, but your mind remained filled with the golem's elusive smile.\n\nYou could never forget her.\n\nSeveral days later, you found an excuse to visit again. You stepped over piles of books, tools, and skeletons, pulled aside heavy curtains tangled with cobwebs, and finally crouched before the golem.\n\nThe scholar lady was huddled in a corner. In just a few days, she had become haggard and drained of light.\n\n\"You came... just like the others.\"\n\nThe scholar lady coughed weakly.\n\n\"Yes... I came.\"\n\nYou took the golem's hand and kissed it again and again.\n\nIts cool fingertips brushed against your neck, causing a brief stab of pain. You closed your eyes.\n\nWhen you awoke, warm white sunlight bathed you. Your body undulated in gentle waves.\n\nYou felt lighter than ever before, as though your soul had slipped free of your body.\n\nYou turned your head and saw gray-black heads.\n\nThey wailed and writhed like dark wildflowers scattered across a gray primeval ocean.\n\n\"No—\"\n\nBlack mucus caught in your throat, and you could no longer move.\n\nYou realized that you had become one of those heads.\n\n\"In June of Year 2, the renowned alchemist Romalin Ludwig was found mysteriously dead in his study. His head was missing, and the mysterious alchemical manual had disappeared...\"\n\n—Recorded in Volume 2 of <Italic:Alchemy Anecdotes>, Mythag Library"
   },
   Item_9578_Desc = {
     Text = [[
@@ -31712,7 +32780,7 @@ A maximum of 3000 units can be held in hand.]]
     Text = "Seafarer Church Logo Blurred Version"
   },
   Item_9581_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_9581_Name = {
     Text = "Shrouded Birth"
@@ -31735,7 +32803,7 @@ Murphy recalled that frantic, beautiful face, and the sweet yet bitter taste on 
 That beautiful person does not want me to fall into the grave like this, right?]]
   },
   Item_9582_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9582_Name = {
     Text = "Cursed Rabbit IV"
@@ -31764,7 +32832,7 @@ Twisted Twins: White VI]]
     Text = "Twisted Twins: White"
   },
   Item_9585_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9585_Name = {
     Text = "Steppenwolf IV"
@@ -31780,7 +32848,7 @@ A material used for enhancing the abilities of Caro Awakeners.]]
   },
   Item_9586_Name = {Text = "Dried Pupa"},
   Item_9587_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9587_Name = {
     Text = "Returnal Line V"
@@ -31789,13 +32857,13 @@ A material used for enhancing the abilities of Caro Awakeners.]]
     Text = "Rise again, O lost city of prophesied return."
   },
   Item_9588_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_9588_Name = {
     Text = "Aberrant Devour"
   },
   Item_9588_StoryDesc = {
-    Text = "A.F.@1/06/05\nAlbinor brought back some rare Silvers from the D-Rift. Truly impressive.\nI made some improvements to the purification method.\nThis time, I introduced a sufficient amount of carbon dioxide and chlorine gas, followed by low-temperature evaporation and crystallization...\nThese mechanical steps aren't worth recording in detail.\n\nA.F.@1/06/06\nI dissected the internal organs and limbs of specimen 024.\nThis material was brought back by Albinor from the clinic and has generated 13 dissolution holes, with a maximum diameter of 8mm.\nCutting the parasitic organisms of the OS-106 D-Rift monster.\nAccording to the comparison of various test data, it shows the highest resonance compatibility with 024.\nThe only issue is... those tentacles are a bit too \"lively.\"\nI think I won't want to eat octopus for a long time.\nI hope the final result doesn't disappoint me.\n\n@1 Year 6 Month 6 Day\nThe grafting experiment succeeded, but the vital signs of the specimen disappeared.\nThis is a common occurrence; we just need to ensure that the grafting site hasn't spread infection.\nSent for a week of observation—what follows won't be my responsibility anymore.\nToday, I read two articles criticizing living Awakener experiments in the \"Internal Journal.\"\nNeedless to say, the signatures reveal they are my old friends from Mythag.\nIt's laughable—if these old fogeys would just move their hefty butts and visit the lab, they'd know my conclusions are unshakable.\nThe experiment with 024 will serve as an excellent counterattack.\n\nA.F.@1/06/22\nTwo weeks have passed, and the vital signs of 024 remain unstable—or rather, the personality within her is dividing and multiplying rapidly like cellular mitosis.\nThe experiment has failed in an astonishing manner.\nSend 024 to the wax museum; I don't need her following me daily, reminding me of my foolishness and rashness."
+    Text = "A.F.@1/06/05\nAlbino brought back some rare Silver Cores from the D-Rift. Truly impressive.\nI made some improvements to the purification method.\nThis time, I introduced a sufficient amount of carbon dioxide and chlorine gas, followed by low-temperature evaporation and crystallization...\nThese mechanical steps aren't worth recording in detail.\n\nA.F.@1/06/06\nI dissected the internal organs and limbs of specimen 024.\nThis material was brought back by Albino from the clinic and has generated 13 dissolution holes, with a maximum diameter of 8mm.\nCutting the parasitic organisms of the OS-106 D-Rift monster.\nAccording to the comparison of various test data, it shows the highest resonance compatibility with 024.\nThe only issue is... those tentacles are a bit too \"lively.\"\nI think I won't want to eat octopus for a long time.\nI hope the final result doesn't disappoint me.\n\n@1/06/06\nThe grafting experiment succeeded, but the vital signs of the specimen disappeared.\nThis is a common occurrence; we just need to ensure that the grafting site hasn't spread infection.\nSent for a week of observation—what follows won't be my responsibility anymore.\nToday, I read two articles criticizing living Awakener experiments in the \"Internal Journal.\"\nNeedless to say, the signatures reveal they are my old friends from Mythag.\nIt's laughable—if these old fogeys would just move their hefty butts and visit the lab, they'd know my conclusions are unshakable.\nThe experiment with 024 will serve as an excellent counterattack.\n\nA.F.@1/06/22\nTwo weeks have passed, and the vital signs of 024 remain unstable—or rather, the personality within her is dividing and multiplying rapidly like cellular mitosis.\nThe experiment has failed in an astonishing manner.\nSend 024 to the wax museum; I don't need her following me daily, reminding me of my foolishness and rashness."
   },
   Item_9589_Desc = {
     Text = "Wheel of Destiny with the DMG Amplification attribute."
@@ -31815,7 +32883,9 @@ A material used for enhancing the abilities of Caro Awakeners.]]
   Item_9591_Name = {
     Text = "Prototype Laser Cannon (Critical Hit) Dev Use"
   },
-  Item_9591_StoryDesc = {Text = "Incomplete"},
+  Item_9591_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9592_Desc = {
     Text = [[
 For the conservation and longevity of humanity.
@@ -31934,12 +33004,12 @@ A material used in the Edification of Ultra Awakeners.]]
   Item_9606_Desc = {
     Text = [[
 Set:
-Distant Feast I
-Distant Feast II
-Distant Feast III
-Distant Feast IV
-Distant Feast V
-Distant Feast VI]]
+Feast from Afar I
+Feast from Afar II
+Feast from Afar III
+Feast from Afar IV
+Feast from Afar V
+Feast from Afar VI]]
   },
   Item_9606_Name = {
     Text = "Feast from Afar"
@@ -31956,7 +33026,9 @@ A red stamp used to approve reports, applied to advance the progress of Curricul
   Item_9608_Name = {
     Text = "Prototype Knife (Aliemus) Dev Use"
   },
-  Item_9608_StoryDesc = {Text = "Incomplete"},
+  Item_9608_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9609_Desc = {
     Text = [[
 As he plunged into the lake, the swirling bubbles rose to embrace him like a gentle sigh.
@@ -31965,7 +33037,7 @@ Restore HP, empower Tentacles]]
   },
   Item_9609_Name = {Text = "Caecus"},
   Item_9610_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_9610_Name = {
     Text = "Moment of Reunion"
@@ -31974,22 +33046,15 @@ Restore HP, empower Tentacles]]
     Text = [[
 Since being taken in by Mr. Ward Philips, Alistair has accompanied him to numerous high-level meetings of Mythag.
 
-
 Though termed high-level, it feels more like a monthly debate competition:
-
 Mr. Philips speaks gently and leads the discussion;
-
 Khlarcus is sharp-tongued and unyielding.
-
 They take turns as the affirmative or negative side, arguing endlessly about the future of Mythag or the resource allocation for the Awakening Studies Department next month.
-
 Miss Tawil is a silent observer, never easily offering her suggestions.
-
 He himself strives to be an impartial scorekeeper, occasionally doubling as a referee, and even had to use some combat skills once to prevent the small conference table from facing mishap.
 
 
 Now, only two members remain in the meeting: one can never leave the Black Pool, and the other can no longer leave the underground in pursuit of that possible "future."
-
 As for that table, it has been lost since that incident.]]
   },
   Item_9611_Desc = {
@@ -32044,7 +33109,7 @@ Handle with care. Highly sought-after in the Mythag Store.]]
     Text = "Radix Sediment"
   },
   Item_9616_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_9616_Name = {
     Text = "Core Meltdown"
@@ -32067,7 +33132,7 @@ Used for Covenant Upgrade and Transcription. Covenant upgrades enhance Mainstats
     Text = "Thousand Faces Seal"
   },
   Item_9620_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9620_Name = {
     Text = "Sweet Slug IV"
@@ -32106,25 +33171,20 @@ A material used in the Edification of Aequor Awakeners.]]
   },
   Item_9624_Name = {Text = "Murphy"},
   Item_9625_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_9625_Name = {
     Text = "Spring in Yakutsk"
   },
   Item_9625_StoryDesc = {
     Text = [[
-After the Cataclysm vanished without a trace and the crisis was temporarily resolved, the Mythag Special Operations Team departed from Yakutsk with an "unexpected gain."
 
+After the disaster vanished without a trace and the crisis was temporarily resolved, the Mythag Special Operations Team departed from Yakutsk with "unexpected gains."
 Miss Dexter glanced back at the massive pit at the explosion site, noticing that unknown plant sprouts had quietly broken through the soil without her realizing it.
-
 She sighed in relief, feeling lighthearted.
-
-This forest will surely welcome its spring again next year.
-
+The vast forests of Yakutsk will surely welcome its spring.
 The willows will bud when the next spring arrives, and the lilies of the valley will bloom quietly after the next rainy season, with all life embracing new beginnings.
-
 And their journey against the unknown will embark on a new starting point.
-
 ]]
   },
   Item_9626_Desc = {
@@ -32146,7 +33206,7 @@ And their journey against the unknown will embark on a new starting point.
     Text = "Legends say the creator of the first golem nourished it with his own blood."
   },
   Item_9628_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9628_Name = {
     Text = "Steppenwolf V"
@@ -32220,7 +33280,7 @@ A material used for enhancing the abilities of Chaos Awakeners.]]
     Text = "Faded Crystalfly"
   },
   Item_9634_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9634_Name = {
     Text = "Organic Form I"
@@ -32229,7 +33289,7 @@ A material used for enhancing the abilities of Chaos Awakeners.]]
     Text = "Loneliness, love, despair, then death. Such is the fate of Lepidoptera."
   },
   Item_9635_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9635_Name = {
     Text = "Life Drain V"
@@ -32258,7 +33318,7 @@ A material used in the Edification of Aequor Awakeners.]]
     Text = "Tempered Reason"
   },
   Item_9640_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9640_Name = {
     Text = "Returnal Line I"
@@ -32272,7 +33332,9 @@ A material used in the Edification of Aequor Awakeners.]]
   Item_9641_Name = {
     Text = "Prototype Laser Cannon (Aliemus) Dev Use"
   },
-  Item_9641_StoryDesc = {Text = "Incomplete"},
+  Item_9641_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9642_Desc = {
     Text = "Wheel of Destiny with the Death Resistance attribute."
   },
@@ -32280,7 +33342,7 @@ A material used in the Edification of Aequor Awakeners.]]
     Text = "Death of Ms. Coral"
   },
   Item_9642_StoryDesc = {
-    Text = "She never dreams.\n\nThe young apprentice sculptor firmly believes in absolute rationality and order, just like her cold, lifeless works.\nFrom the moment she first laid eyes on it, she was captivated.\nSoft, pure—it was the perfect coloring material.\nUnder the moonlight, she worked tirelessly, bringing the black goo from the graveyard back to her studio.\n\nA week later, a sculpture titled \"@2\" was exhibited at the fair.\nThat night, she heard waves from afar.\nFor the first time, she dreamed.\nUnder the tranquil morning light, the dust-covered underwater palace lay peacefully asleep.\nShe wandered through the white coral clusters, breathing in an atmosphere thick with loneliness and forgetfulness.\n\nWhen she awoke, her fingers were curling, turning black, and eventually sprouted white coral.\nShe inhaled repeatedly, sensing the murmurs of ancient times, the countless whispers of long-departed creatures.\nIt was a truly soft fossil.\nNervously, she began to laugh—so this is what dreaming feels like.\nShe locked herself in the studio, starting to create obsessively.\nMolding, sculpting, coloring...\nChaotic yet orderly. Inorganic yet organic.\n\nShe will forever dream."
+    Text = "She had never dreamed.\n\nThe young apprentice sculptor believed firmly in absolute rationality and order, just like the cold, lifeless works she created.\nFrom the moment she first laid eyes on it, she was captivated. Soft and pure, it was the perfect coloring material.\nBy moonlight, she worked tirelessly, carrying the black goo from the graveyard back to her studio.\nA week later, a sculpture titled \"@2\" was displayed at the fair.\n\nThat night, she heard the distant sound of waves.\nFor the first time, she dreamed.\nBeneath the tranquil light of morning, a dust-covered underwater palace lay peacefully asleep. She wandered among clusters of white coral, breathing in an atmosphere heavy with loneliness and oblivion.\n\nWhen she awoke, her fingers had begun to curl and turn black. Eventually, white coral sprouted from them.\nShe held the coral to her nose again and again, sensing the murmurs of ancient times—the countless whispers of creatures that had long since passed away.\nIt was a truly soft fossil.\nNervously, she began to laugh. \n\"So this is what dreaming feels like.\"\n\nShe locked herself in her studio and began creating obsessively.\n\nMolding. Sculpting. Coloring...\nChaotic yet orderly. Inorganic yet organic.\n\nShe would dream forever."
   },
   Item_9643_Desc = {
     Text = "A cubic crystal formed from the active spiritual energy of a senior Keeper, which can be exchanged for precious materials at Daffodil's small shop."
@@ -32289,7 +33351,7 @@ A material used in the Edification of Aequor Awakeners.]]
     Text = "Rock Salt (Deprecated)"
   },
   Item_9644_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_9644_Name = {
     Text = "Hymn of the Sovereign"
@@ -32335,7 +33397,7 @@ Let us call upon your name and grant us protection,
 Tulu, Tulu.]]
   },
   Item_9645_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9645_Name = {
     Text = "April Tribute V"
@@ -32382,7 +33444,7 @@ A material used in the Edification of Chaos Awakeners.]]
   },
   Item_9649_Name = {Text = "Pale Notes"},
   Item_9650_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9650_Name = {
     Text = "Twisted Twins: Black V"
@@ -32398,7 +33460,7 @@ Restore HP]]
   },
   Item_9651_Name = {Text = "Celeste"},
   Item_9652_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9652_Name = {
     Text = "April Tribute IV"
@@ -32448,7 +33510,7 @@ Twisted Twins: Black VI]]
     Text = "Legends say the creator of the first golem nourished it with his own blood."
   },
   Item_9656_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9656_Name = {
     Text = "Unstained Chronicle IV"
@@ -32475,7 +33537,7 @@ A material used for enhancing the abilities of Chaos Awakeners.]]
     Text = "Chaos Crystal"
   },
   Item_9659_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9659_Name = {
     Text = "Scarlet Embrace IV"
@@ -32509,7 +33571,7 @@ A material used for enhancing the abilities of Caro Awakeners.]]
     Text = "Proliferate, proliferate! Let the souls infused with the blood of the Mother Tree spread across the world."
   },
   Item_9663_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9663_Name = {
     Text = "Feast from Afar V"
@@ -32537,7 +33599,7 @@ Twisted Twins: Black VI]]
     Text = "Twisted Twins: Black"
   },
   Item_9665_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9665_Name = {
     Text = "Twisted Twins: White V"
@@ -32546,7 +33608,7 @@ Twisted Twins: Black VI]]
     Text = "A blessing from the white mists."
   },
   Item_9666_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9666_Name = {
     Text = "Photosynthesis Ritual IV"
@@ -32602,7 +33664,7 @@ A material used for enhancing the abilities of Caro Awakeners.]]
     Text = "Spore Polymer"
   },
   Item_9672_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9672_Name = {
     Text = "Burial Ground's Sighs IV"
@@ -32649,36 +33711,7 @@ Dark red gem shards that can be used to synthesize Aetheric Stones.]]
     Text = "Queen's Edict"
   },
   Item_9677_StoryDesc = {
-    Text = [[
-The exact origins of Wanda are widely debated among the locals of Cambrian.
-
-Some say they have seen Wanda sitting on a giant stone sinking into the lakeside.
-A man say she is a pharaoh from Remoushe; he once saw with the same spine needle on a mummy.
-Still, some say she is a duchess from the Franco Highlands, who inherited a vast fortune after her four husbands all died in succession.
-..
-
-Rumors blew away like the wind, and the villagers continued to farm, weave, and grind.
-In those hard years, heavy taxes hung overhead like a razor, cutting off all the budding branches and illusions.
-Only... whenever passing by the lake area where the queen resides, the music from the thicket easily captivated everyone's hearts.
-That was a melody that shouldn't be here.
-It was too pleasant, too lazy, making it seem evil, like a devil's whisper.
-
-"Come, cast all this aside."
-"The merciful queen sits at the lake's center, waiting for the service of her blind servants..."
-
-So, on a windless night, the weary villagers put down their tools and decided to satisfy their curious desire.
-He circumvented the forest, crossed the small bridge, the path blooming with flowers, not a glance spared.
-He saw the green lake.
-It connected to the low-hanging starry sky, with an ancient castle rising at the edge.
-
-The thorn-crowned queen sat in the center of the lake, patiently awaiting the pilgrims.
-She extended her hand, enjoying the kisses and worship of mere mortals.
-The dark clouds dispersed, the bright moon rose.
-The queen drove the spine needle into his back.
-The paralyzing liquid spread through his veins, and he knelt on the ground, dismembered and gouged of his eyes.
-
-At this point, the heavy gravity from the earth could no longer attract him, all his poetry and dreams were solely tethered to that queen.
-He finally welcomed his destiny.]]
+    Text = "The true origins of Wanda remain a subject of widespread debate among the people of Cambrian.\n\nSome claim to have seen Wanda fall onto the lakeshore while seated upon a massive boulder.\n\nOne man insists that she was once a pharaoh from Remouahe. He claims to have seen the same spinal needles embedded in a mummy.\n\nOthers say she was a duchess from the Franco Highlands who inherited a vast fortune after all four of her husbands died in succession.\n\n...\n\nThe rumors scattered like leaves in the wind, while the villagers continued to farm, weave, and grind.\n\nIn those harsh years, heavy taxes hung over them like a razor, cutting away every budding hope and illusion.\n\nYet whenever they passed the lake where the queen resided, music from the thicket easily captivated their hearts.\n\nIt was a melody that had no place in that land—too beautiful, too languid. It seemed almost wicked, like a devil's whisper.\n\n\"Come. Cast all of this aside.\"\n\n\"The merciful queen sits at the center of the lake, waiting to receive the service of her blind servants...\"\n\nSo, on a windless night, the weary villagers put down their tools and decided to satisfy their curiosity.\n\nThey skirted the forest and crossed a small bridge. Flowers bloomed along the path, but they spared them not a glance.\n\nBefore them lay a green lake connected to the low-hanging, star-filled sky. An ancient castle rose along its edge.\n\nThe thorn-crowned queen sat at the center of the lake, patiently awaiting the pilgrims.\n\nShe extended her hand and reveled in the kisses and worship of mere mortals.\n\nThe dark clouds parted, and the bright moon emerged.\n\nThe queen drove a spinal needle into the villager's back.\n\nParalyzing liquid spread through his veins. He fell to his knees as his limbs were dismembered and his eyes gouged out.\n\nAt that moment, the earth's heavy gravity could no longer hold him. All his poetry and dreams were tethered solely to the queen.\n\nAt last, he welcomed his destiny."
   },
   Item_9679_Desc = {
     Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Realm Mastery, or Sigil Yield."
@@ -32695,32 +33728,38 @@ He finally welcomed his destiny.]]
   Item_9680_Name = {
     Text = "Prototype Knife (Crit DMG) Dev Use"
   },
-  Item_9680_StoryDesc = {Text = "Incomplete"},
+  Item_9680_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9681_Desc = {
     Text = "For planning test use only - R Weapon"
   },
   Item_9681_Name = {
     Text = "Prototype Knife (Luck) Dev Use"
   },
-  Item_9681_StoryDesc = {Text = "Incomplete"},
+  Item_9681_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_96825_Desc = {
     Text = "A pigment Pickman buys en masse. To daub the canvas with the very stuff of dreams."
   },
   Item_96825_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_96826_Desc = {
     Text = "A pigment Pickman buys en masse. It scrawls upon the psyche in scripts of blessed madness."
   },
   Item_96826_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_96827_Desc = {
     Text = "A pigment Pickman buys en masse. The pure, unadulterated soul of color given form."
   },
-  Item_96827_Name = {Text = "Truth Hue"},
+  Item_96827_Name = {
+    Text = "Paint of Truth"
+  },
   Item_9682_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9682_Name = {
     Text = "Cursed Rabbit I"
@@ -32729,7 +33768,7 @@ He finally welcomed his destiny.]]
     Text = "Everyone loves a fluffy white rabbit."
   },
   Item_9683_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9683_Name = {
     Text = "Dream of Medicine I"
@@ -32798,7 +33837,7 @@ Grow stronger as HP decreases]]
   },
   Item_9690_Name = {Text = "Uvhash"},
   Item_9691_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_9691_Name = {
     Text = "Nobleman's Staff"
@@ -32828,7 +33867,7 @@ It has once been stained with my parents' and brother's blood; does that count?"
     Text = "A story circulates in the underground world of Londinium.\n\nAt the busy docks, in secluded alleyways, and noisy taverns...\nYou never know when or where you might find that girl with a camera, wearing glasses, and dressed in uniform. But as long as you find her, you can buy any information you want, and the only cost is one—\n\nTo provide a secret known only to you.\n\nSome traded a drunken truth they overheard at the bar for a deadly weakness of a competitor.\nSome exchanged their own weakness for the untold past of a lover.\nThe girl possesses countless bits of information, but there is one that cannot be traded for any secret.\n\n\"About me? Sorry, that's not for sale.\""
   },
   Item_9693_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_9693_Name = {
     Text = "Mind Barrier"
@@ -32860,7 +33899,9 @@ A material used for enhancing the abilities of Ultra Awakeners.]]
   Item_9696_Name = {
     Text = "Prototype Laser Cannon (Crit DMG) Dev Use"
   },
-  Item_9696_StoryDesc = {Text = "Incomplete"},
+  Item_9696_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9697_Desc = {
     Text = "Wheel of Destiny with the Sigil Yield attribute."
   },
@@ -32876,17 +33917,17 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_96985_Name = {Text = "Truth Hue"},
+  Item_96985_Name = {
+    Text = "Paint of Truth"
+  },
   Item_96986_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_96986_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_96987_Desc = {
     Text = [[
@@ -32894,24 +33935,26 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_96987_Name = {Text = "Truth Hue"},
+  Item_96987_Name = {
+    Text = "Paint of Truth"
+  },
   Item_96988_Desc = {
     Text = [[
 A pigment Pickman bought en masse. The pure, unadulterated soul of color given form.
 
 Drops at least {s1}]]
   },
-  Item_96988_Name = {Text = "Truth Hue"},
+  Item_96988_Name = {
+    Text = "Paint of Truth"
+  },
   Item_96989_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_96989_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_9698_Desc = {
     Text = [[
@@ -32927,7 +33970,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_96990_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_96991_Desc = {
     Text = [[
@@ -32935,7 +33978,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_96991_Name = {Text = "Truth Hue"},
+  Item_96991_Name = {
+    Text = "Paint of Truth"
+  },
   Item_96992_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Embellishing the canvas with dreams.
@@ -32943,29 +33988,25 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_96992_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_96993_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_96993_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_96994_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_96994_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_96995_Desc = {
     Text = [[
@@ -32973,7 +34014,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_96995_Name = {Text = "Truth Hue"},
+  Item_96995_Name = {
+    Text = "Paint of Truth"
+  },
   Item_96996_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Embellishing the canvas with dreams.
@@ -32981,7 +34024,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_96996_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_96997_Desc = {
     Text = [[
@@ -32990,18 +34033,16 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_96997_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_96998_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_96998_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_96999_Desc = {
     Text = [[
@@ -33009,7 +34050,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_96999_Name = {Text = "Truth Hue"},
+  Item_96999_Name = {
+    Text = "Paint of Truth"
+  },
   Item_9699_Name = {
     Text = "Petrified Student"
   },
@@ -33020,18 +34063,16 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97000_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97001_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97001_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97002_Desc = {
     Text = [[
@@ -33040,18 +34081,16 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97002_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97003_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97003_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97004_Desc = {
     Text = [[
@@ -33059,7 +34098,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97004_Name = {Text = "Truth Hue"},
+  Item_97004_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97005_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Embellishing the canvas with dreams.
@@ -33067,7 +34108,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97005_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97006_Desc = {
     Text = [[
@@ -33076,18 +34117,16 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97006_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97007_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97007_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97008_Desc = {
     Text = [[
@@ -33096,7 +34135,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97008_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97009_Desc = {
     Text = [[
@@ -33104,7 +34143,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97009_Name = {Text = "Truth Hue"},
+  Item_97009_Name = {
+    Text = "Paint of Truth"
+  },
   Item_9700_Desc = {
     Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, DMG Amplification, or Death Resistance."
   },
@@ -33118,34 +34159,28 @@ Drops at least {s1}]]
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97010_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97011_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97011_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97012_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97012_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97013_Desc = {
     Text = [[
@@ -33153,17 +34188,17 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97013_Name = {Text = "Truth Hue"},
+  Item_97013_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97014_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97014_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97015_Desc = {
     Text = [[
@@ -33171,7 +34206,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97015_Name = {Text = "Truth Hue"},
+  Item_97015_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97016_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Embellishing the canvas with dreams.
@@ -33179,7 +34216,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97016_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97017_Desc = {
     Text = [[
@@ -33188,7 +34225,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97017_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97018_Desc = {
     Text = [[
@@ -33197,18 +34234,16 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97018_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97019_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97019_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_9701_Desc = {
     Text = [[
@@ -33225,17 +34260,17 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97020_Name = {Text = "Truth Hue"},
+  Item_97020_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97021_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97021_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97022_Desc = {
     Text = [[
@@ -33243,31 +34278,35 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97022_Name = {Text = "Truth Hue"},
+  Item_97022_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97023_Desc = {
     Text = [[
 A pigment Pickman bought en masse. The pure, unadulterated soul of color given form.
 
 Drops at least {s1}]]
   },
-  Item_97023_Name = {Text = "Truth Hue"},
+  Item_97023_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97024_Desc = {
     Text = [[
 A pigment Pickman bought en masse. The pure, unadulterated soul of color given form.
 
 Drops at least {s1}]]
   },
-  Item_97024_Name = {Text = "Truth Hue"},
+  Item_97024_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97025_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97025_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97026_Desc = {
     Text = [[
@@ -33276,7 +34315,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97026_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97027_Desc = {
     Text = [[
@@ -33284,7 +34323,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97027_Name = {Text = "Truth Hue"},
+  Item_97027_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97028_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Embellishing the canvas with dreams.
@@ -33292,7 +34333,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97028_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97029_Desc = {
     Text = [[
@@ -33300,7 +34341,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97029_Name = {Text = "Truth Hue"},
+  Item_97029_Name = {
+    Text = "Paint of Truth"
+  },
   Item_9702_Desc = {
     Text = [[
 Set:
@@ -33321,7 +34364,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97030_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97031_Desc = {
     Text = [[
@@ -33329,39 +34372,35 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97031_Name = {Text = "Truth Hue"},
+  Item_97031_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97032_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97032_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97033_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97033_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97034_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97034_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97035_Desc = {
     Text = [[
@@ -33370,18 +34409,16 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97035_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97036_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97036_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97037_Desc = {
     Text = [[
@@ -33389,7 +34426,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97037_Name = {Text = "Truth Hue"},
+  Item_97037_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97038_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Embellishing the canvas with dreams.
@@ -33397,18 +34436,16 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97038_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97039_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97039_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_9703_Desc = {
     Text = "Wheel of Destiny with the DMG Amplification attribute."
@@ -33416,12 +34453,9 @@ Drops at least {s1}]]
   Item_9703_Name = {Text = "Sunfall"},
   Item_9703_StoryDesc = {
     Text = [[
-A.F. 314, on a deep winter night, the sound of an explosion echoed through the Akutlin.
-
-The earth trembled, and the woods were illuminated as if it were midday.
-Accompanied by the shrieks of life and the wails of nature, the village was razed to the ground.
-
-According to Dexter, a pre-college student in the Awaken system who participated in the "Akut disaster Investigation," among the flames shooting into the sky that night, colors of black and silver shone brightly.]]
+A.F. 314, on a deep winter night, the sound of an explosion echoed through the Yakutsk Forests.
+The earth trembled, and the woods were illuminated as if it were midday. Accompanied by the shrieks of life and the wails of nature, the village was razed to the ground.
+According to Dexter, a pre-college student majoring in Awakener Studies who participated in the investigation, among the flames shooting into the sky that night, colors of black and silver shone brightly.]]
   },
   Item_97040_Desc = {
     Text = [[
@@ -33429,21 +34463,27 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97040_Name = {Text = "Truth Hue"},
+  Item_97040_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97041_Desc = {
     Text = [[
 A pigment Pickman bought en masse. The pure, unadulterated soul of color given form.
 
 Drops at least {s1}]]
   },
-  Item_97041_Name = {Text = "Truth Hue"},
+  Item_97041_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97042_Desc = {
     Text = [[
 A pigment Pickman bought en masse. The pure, unadulterated soul of color given form.
 
 Drops at least {s1}]]
   },
-  Item_97042_Name = {Text = "Truth Hue"},
+  Item_97042_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97043_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Embellishing the canvas with dreams.
@@ -33451,7 +34491,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97043_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97044_Desc = {
     Text = [[
@@ -33460,18 +34500,16 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97044_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97045_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97045_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97046_Desc = {
     Text = [[
@@ -33479,7 +34517,9 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97046_Name = {Text = "Truth Hue"},
+  Item_97046_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97047_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Embellishing the canvas with dreams.
@@ -33487,7 +34527,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97047_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97048_Desc = {
     Text = [[
@@ -33496,18 +34536,16 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97048_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97049_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97049_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_9704_Desc = {
     Text = "Wheel of Destiny with the Realm Mastery attribute."
@@ -33530,7 +34568,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97050_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97051_Desc = {
     Text = [[
@@ -33539,7 +34577,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97051_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97052_Desc = {
     Text = [[
@@ -33548,7 +34586,7 @@ A pigment Pickman bought en masse. Embellishing the canvas with dreams.
 Drops at least {s1}]]
   },
   Item_97052_Name = {
-    Text = "Oneiric Hue"
+    Text = "Paint of Dreams"
   },
   Item_97053_Desc = {
     Text = [[
@@ -33556,17 +34594,17 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97053_Name = {Text = "Truth Hue"},
+  Item_97053_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97054_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97054_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_97055_Desc = {
     Text = [[
@@ -33574,17 +34612,17 @@ A pigment Pickman bought en masse. The pure, unadulterated soul of color given f
 
 Drops at least {s1}]]
   },
-  Item_97055_Name = {Text = "Truth Hue"},
+  Item_97055_Name = {
+    Text = "Paint of Truth"
+  },
   Item_97056_Desc = {
     Text = [[
 A pigment Pickman bought en masse. Writing the soul in madness.
 
-Drops at least {s1}
-
 Drops at least {s1}]]
   },
   Item_97056_Name = {
-    Text = "Delirium Hue"
+    Text = "Paint of Madness"
   },
   Item_9705_Desc = {
     Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Realm Mastery, or Sigil Yield."
@@ -33709,7 +34747,9 @@ Convert HP into STR]]
   Item_9716_Name = {
     Text = "Prototype Longsword (Death Res) Dev Use"
   },
-  Item_9716_StoryDesc = {Text = "Incomplete"},
+  Item_9716_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9717_Desc = {
     Text = [[
 Not a product of craftsmanship, but the tragic end of a butterfly encountering an alchemist.
@@ -33720,7 +34760,7 @@ A material used for enhancing the abilities of Chaos Awakeners.]]
     Text = "Faded Crystalfly"
   },
   Item_9718_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9718_Name = {
     Text = "Sweet Slug I"
@@ -33801,7 +34841,9 @@ Re-evolution VI]]
   Item_9725_Name = {
     Text = "Prototype Knife (Critical Hit) Dev Use"
   },
-  Item_9725_StoryDesc = {Text = "Incomplete"},
+  Item_9725_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9726_Desc = {
     Text = [[
 No one would dare use it for divination now.
@@ -33853,7 +34895,7 @@ Circular Psalm VI]]
     Text = "Circular Psalm"
   },
   Item_97317_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_97317_Name = {
     Text = "Blue-Ringed Toxin"
@@ -34195,7 +35237,7 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
     Text = "Traphase - Season 23"
   },
   Item_97378_Desc = {
-    Text = "\"Despicable... Snow Mountain...\""
+    Text = "\"Despicable... snowy mountain...\""
   },
   Item_97378_EmojiName = {Text = "Frozen"},
   Item_97378_Name = {
@@ -34413,10 +35455,12 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
   Item_9739_Name = {
     Text = "Prototype Laser Cannon (Luck) Dev Use"
   },
-  Item_9739_StoryDesc = {Text = "Incomplete"},
+  Item_9739_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_97400_Desc = {
     Text = [[
-Available after purchasing "Premium Topics" in "Curriculum".
+Available after purchasing the "Premium Topics" in the "Curriculum".
 "Whip, candle, and boiling love! Oh, don't run away~ Let's enjoy this delightful pain together~"]]
   },
   Item_97400_Name = {
@@ -34639,7 +35683,8 @@ Available after purchasing the "Premium Topics" in the "Curriculum".
   },
   Item_97422_Desc = {
     Text = [[
-Available after purchasing "Premium Topics" in "Curriculum."
+Available after purchasing the "Premium Topics" in the "Curriculum".
+
 "Partner... I hope you don't mind me calling you that. Do you remember when we first met? Ah... right, I mean... when we met Ramona."]]
   },
   Item_97422_Name = {
@@ -34649,7 +35694,7 @@ Available after purchasing "Premium Topics" in "Curriculum."
     Text = "Curriculum #23"
   },
   Item_9742_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9742_Name = {Text = "Paradox I"},
   Item_9742_StoryDesc = {
@@ -35584,7 +36629,7 @@ Can be used to upgrade the Wheel of Destiny.]]
     Text = "Chaos Ether (Deprecated)"
   },
   Item_9774_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9774_Name = {
     Text = "Steppenwolf I"
@@ -35613,7 +36658,7 @@ Candies loved by children. Can be used to enhance the skills of certain Awakener
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1800]]
+Drops at least {s1}]]
   },
   Item_97775_Name = {
     Text = "Seaside Shells"
@@ -35622,7 +36667,7 @@ Drops at least 1800]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2520]]
+Drops at least {s1}]]
   },
   Item_97776_Name = {
     Text = "Seaside Shells"
@@ -35631,7 +36676,7 @@ Drops at least 2520]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2340]]
+Drops at least {s1}]]
   },
   Item_97777_Name = {
     Text = "Seaside Shells"
@@ -35640,7 +36685,7 @@ Drops at least 2340]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1800]]
+Drops at least {s1}]]
   },
   Item_97778_Name = {
     Text = "Seaside Shells"
@@ -35649,7 +36694,7 @@ Drops at least 1800]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2142]]
+Drops at least {s1}]]
   },
   Item_97779_Name = {
     Text = "Seaside Shells"
@@ -35669,7 +36714,7 @@ Convert upon obtaining duplicate Salvador. Activates Salvador's Enlightens.]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1800]]
+Drops at least {s1}]]
   },
   Item_97780_Name = {
     Text = "Seaside Shells"
@@ -35678,7 +36723,7 @@ Drops at least 1800]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1620]]
+Drops at least {s1}]]
   },
   Item_97781_Name = {
     Text = "Seaside Shells"
@@ -35687,7 +36732,7 @@ Drops at least 1620]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2259]]
+Drops at least {s1}]]
   },
   Item_97782_Name = {
     Text = "Seaside Shells"
@@ -35696,7 +36741,7 @@ Drops at least 2259]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1557]]
+Drops at least {s1}]]
   },
   Item_97783_Name = {
     Text = "Seaside Shells"
@@ -35705,7 +36750,7 @@ Drops at least 1557]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1440]]
+Drops at least {s1}]]
   },
   Item_97784_Name = {
     Text = "Seaside Shells"
@@ -35714,7 +36759,7 @@ Drops at least 1440]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1485]]
+Drops at least {s1}]]
   },
   Item_97785_Name = {
     Text = "Seaside Shells"
@@ -35723,7 +36768,7 @@ Drops at least 1485]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1656]]
+Drops at least {s1}]]
   },
   Item_97786_Name = {
     Text = "Seaside Shells"
@@ -35732,7 +36777,7 @@ Drops at least 1656]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1350]]
+Drops at least {s1}]]
   },
   Item_97787_Name = {
     Text = "Seaside Shells"
@@ -35741,7 +36786,7 @@ Drops at least 1350]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1890]]
+Drops at least {s1}]]
   },
   Item_97788_Name = {
     Text = "Seaside Shells"
@@ -35764,7 +36809,7 @@ A dark metal clasp. Can be used to enhance the skills of certain Awakeners.]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2304]]
+Drops at least {s1}]]
   },
   Item_97790_Name = {
     Text = "Seaside Shells"
@@ -35773,7 +36818,7 @@ Drops at least 2304]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2700]]
+Drops at least {s1}]]
   },
   Item_97791_Name = {
     Text = "Seaside Shells"
@@ -35782,7 +36827,7 @@ Drops at least 2700]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1323]]
+Drops at least {s1}]]
   },
   Item_97792_Name = {
     Text = "Seaside Shells"
@@ -35791,7 +36836,7 @@ Drops at least 1323]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1980]]
+Drops at least {s1}]]
   },
   Item_97793_Name = {
     Text = "Seaside Shells"
@@ -35800,7 +36845,7 @@ Drops at least 1980]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2106]]
+Drops at least {s1}]]
   },
   Item_97794_Name = {
     Text = "Seaside Shells"
@@ -35809,7 +36854,7 @@ Drops at least 2106]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1683]]
+Drops at least {s1}]]
   },
   Item_97795_Name = {
     Text = "Seaside Shells"
@@ -35818,7 +36863,7 @@ Drops at least 1683]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1647]]
+Drops at least {s1}]]
   },
   Item_97796_Name = {
     Text = "Seaside Shells"
@@ -35827,7 +36872,7 @@ Drops at least 1647]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1809]]
+Drops at least {s1}]]
   },
   Item_97797_Name = {
     Text = "Seaside Shells"
@@ -35836,7 +36881,7 @@ Drops at least 1809]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1200]]
+Drops at least {s1}]]
   },
   Item_97798_Name = {
     Text = "Seaside Shells"
@@ -35845,7 +36890,7 @@ Drops at least 1200]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2025]]
+Drops at least {s1}]]
   },
   Item_97799_Name = {
     Text = "Seaside Shells"
@@ -35862,7 +36907,7 @@ Unfinished wax sculpture molds. Can be used to enhance the skills of certain Awa
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1980]]
+Drops at least {s1}]]
   },
   Item_97800_Name = {
     Text = "Seaside Shells"
@@ -35871,7 +36916,7 @@ Drops at least 1980]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1953]]
+Drops at least {s1}]]
   },
   Item_97801_Name = {
     Text = "Seaside Shells"
@@ -35880,16 +36925,16 @@ Drops at least 1953]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1503]]
+Drops at least {s1}]]
   },
   Item_97802_Name = {
-    Text = "Pearl Shell Souvenir Decoration"
+    Text = "Seaside Shells"
   },
   Item_97803_Desc = {
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2160]]
+Drops at least {s1}]]
   },
   Item_97803_Name = {
     Text = "Seaside Shells"
@@ -35898,7 +36943,7 @@ Drops at least 2160]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 1755]]
+Drops at least {s1}]]
   },
   Item_97804_Name = {
     Text = "Seaside Shells"
@@ -35907,7 +36952,7 @@ Drops at least 1755]]
     Text = [[
 The collective subconscious of Mythag's Awakeners washes ashore these seaside shells conjured from the ocean of memories, each unique and harboring beautiful memories shattered in dreams.
 
-Drops at least 2475]]
+Drops at least {s1}]]
   },
   Item_97805_Name = {
     Text = "Seaside Shells"
@@ -35961,7 +37006,7 @@ A tool used by the Church of the Lightbearers to capture divine whispers in drea
     Text = "Dreamcatcher"
   },
   Item_9786_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_9786_Name = {
     Text = "Winter's Requiem"
@@ -36006,7 +37051,7 @@ Exalt consumes all Green Flames]]
   },
   Item_9789_StoryDesc = {
     Text = [[
-Humans are creatures who love to sing, and so are the people of Wild Star.
+Humans are creatures who love to sing, and so are the people of that now desolate planet.
 
 Melodies rise freely from their throats, without any intention or purpose.
 
@@ -36079,7 +37124,7 @@ Obtained during the "Summer under Black Sun" event.
     Text = "After unlocking, completing all tasks in the \"Drawing Measurement Chronicle\" will grant the following additional rewards"
   },
   Item_97949_Name = {
-    Text = "Survey Chronicle"
+    Text = "Vacation Archives"
   },
   Item_9794_Desc = {
     Text = [[
@@ -36230,9 +37275,11 @@ A material used for enhancing the abilities of Ultra Awakeners.]]
   Item_9807_Name = {
     Text = "Prototype Laser Cannon (Death Res) Dev Use"
   },
-  Item_9807_StoryDesc = {Text = "Incomplete"},
+  Item_9807_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9808_Desc = {
-    Text = "Mainstat randomly chosen from Realm Mastery, Sigil Yield, Death Resistance, and DMG Amplification."
+    Text = "Mainstat chosen at random from DMG Amplification, Death Resistance, Realm Mastery, or Sigil Yield."
   },
   Item_9808_Name = {
     Text = "Standard Covenant SSR"
@@ -36257,7 +37304,7 @@ A material used for enhancing the abilities of Aequor Awakeners.]]
     Text = "Uintacrinus"
   },
   Item_9813_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9813_Name = {
     Text = "Re-evolution I"
@@ -36286,7 +37333,7 @@ Convert upon obtaining duplicate Daffodil. Activates Daffodil's Enlightens.]]
     Text = "The umbilical cord is one's first connection to an endless future."
   },
   Item_9817_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_9817_Name = {
     Text = "Rewinding Time"
@@ -36321,12 +37368,12 @@ Balance offense and defense during Ultra Leaps]]
   Item_9819_Desc = {
     Text = [[
 Set:
-Pure Revelation I
-Pure Revelation II
-Pure Revelation III
-Pure Revelation IV
-Pure Revelation V
-Pure Revelation VI]]
+Unstained Chronicle I
+Unstained Chronicle II
+Unstained Chronicle III
+Unstained Chronicle IV
+Unstained Chronicle V
+Unstained Chronicle VI]]
   },
   Item_9819_Name = {
     Text = "Unstained Chronicle"
@@ -36345,7 +37392,7 @@ A material used in the Edification of Aequor Awakeners.]]
     Text = "Tempered Reason"
   },
   Item_9824_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9824_Name = {
     Text = "Photosynthesis Ritual V"
@@ -36389,25 +37436,18 @@ Unlock after obtaining the skin "Crimson Kaede".
   },
   Item_9827_StoryDesc = {
     Text = [[
-Separate. Experience. Flood in. Invade.
+Separate. Experience. Swarm. Invade.
+Scholars have long debated the true meaning of the Semitic root "p-l-sh" among the Philistines. For the first time in his life, Goliath felt that those ancient scholars had possessed genuine insight. These four brief words nearly encapsulated the entire life of a Philistine.
 
-Scholars have long debated the true meaning of the Semitic root "p-l-sh" among the Perishites.
-For the first time in his life, Goliath felt that these old scholars possessed some genuine insight, for these four brief words almost encapsulated his life as a Perishite.
+The Philistines were, indeed, a maritime people. They were like shoals of long-tailed sharks, drawn by the scent of blood toward islands where they could settle, only to slaughter the natives who lived there.
+The Philistines never tired. They never lingered. Once everything had been taken, their restless instincts drove them onward in search of new prey.
+They cared nothing for tomorrow. They squandered their plundered wealth with astonishing speed, drinking the last drop of wine, then breeding, fighting, and betraying one another with reckless abandon...
 
-The Perishites are indeed a maritime people.
-They are like schools of long-tailed sharks, drawn to inhabitable islands by the scent of blood, then slaughtering all the natives there.
+As they set sail, Goliath looked back at the trail their ships had left across the sea.
+The blood of the Philistines. The blood of the natives. The blood of their enemies. The blood of seabirds...
+It all merged together, like dark-red ink spilling into an endless blue.
 
-The Perishites never tire.
-They never linger; when everything settles, their restless instincts drive them to move on, seeking new prey.
-
-The Perishites don't care about tomorrow.
-They squander their plundered wealth at an astonishing speed, drinking the last drop of wine, then breeding, fighting, and betraying with reckless abandon...
-
-As they set sail, Goliath looked back at the trail left by the ships on the sea.
-The blood of the Perishites, the blood of the natives, the blood of enemies, the blood of seabirds...
-It merged into one, like dark red ink spilling into an endless blue.
-
-The next day, the sun rose as usual, the sea shimmered like countless shards of broken gold, and everything vanished without a trace.
+The next day, the sun rose as usual. The sea shimmered like countless shards of broken gold, and everything vanished without a trace.
 They were in the ocean, yet the ocean had forgotten them.]]
   },
   Item_9828_Desc = {
@@ -36425,7 +37465,7 @@ Consume Arithmetica to empower Tentacles]]
   },
   Item_9829_Name = {Text = "Tulu"},
   Item_9831_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9831_Name = {
     Text = "Returnal Line IV"
@@ -36462,7 +37502,7 @@ Inflict Vulnerability on enemies]]
   },
   Item_9835_Name = {Text = "Aigis"},
   Item_9836_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9836_Name = {
     Text = "April Tribute I"
@@ -36500,7 +37540,7 @@ Provide multi-dimensional support]]
   },
   Item_9840_Name = {Text = "Horla"},
   Item_9841_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9841_Name = {
     Text = "Theater Cat V"
@@ -36526,13 +37566,13 @@ Edify Tier 1]]
     Text = "Gnosis Amplifier II"
   },
   Item_9845_Desc = {
-    Text = "Has a chance to shuffle 1 Command Card of the wielder upon dealing Damage. Great for Awakeners who deal multiple instances of DMG."
+    Text = "Has a chance to shuffle 1 Command Card of the wielder upon dealing DMG. Great for Awakeners who deal multiple instances of DMG."
   },
   Item_9845_Name = {
     Text = "Path Forsaken"
   },
   Item_9845_StoryDesc = {
-    Text = "The girl opens her eyes to find herself in darkness.\n\"Hey!\" she shouts, \"Is anyone there?\"\nThe echo wavers and fades in the space with no visible boundaries as she takes a deep breath and shouts again, \"Sister, Brown, Westie!\"\n\"Is anyone there—\"\nA louder question than before drifts away and slowly returns. A few strands of bluish light seem to be drawn in by the echo from afar, formed by countless hovering, dust-like particles, winding through the air like serpents, rising and falling like waves. A continuous stream of light passes by the girl standing still, quickly turning the entire realm into a sea of stars, the tiny particles swishing through the girl's fingers and hair, leaving no trace.\n\"What is this...?\"\nThe glowing dust undulates slightly around her, offering no response.\n\"I remember the wax museum, I remember my sister, I... seem to have died. Is this heaven?\" She looks around, \"Why is there not even an angel here? It can't be hell, can it!\"\nHer voice falls beside her ear, and this time, even the echo does not appear again.\nAn inexplicable sense of loneliness arises from deep within her heart, and in a daze, she feels as if she has returned to before she met her sister and Brown. The foul odor from the dark sewer permeates, she is cold and hungry, yet unable to leave because someone pushed her down and a large barrel pressed down on top of the sewer.\nShe slaps her face and steps forward.\nThe dust parts in front of her, then gathers behind her. Lift a leg, set it down, lift a leg, set it down. She keeps walking and walking, unsure how long she has been walking or how far. Ahead of her are more dust and darkness, and behind her, whether the direction she came from or the path she had walked, has already left no trace until —\n\"Awake succeeded, Jenkin, Jenkin, can you hear me?\""
+    Text = "The girl opens her eyes and finds herself surrounded by darkness.\n\n\"Hey!\" she shouts. \"Is anyone there?\"\nHer voice wavers and fades into the boundless space. She takes a deep breath and calls out again.\n\"Sister? Brown? West-whelp?\"\n\"Is anyone there...?\"\n\nHer second question, louder than the first, drifts away and slowly returns. The echo seems to draw in strands of bluish light from the distance. Countless dust-like particles hover in the air, winding like serpents and rising and falling like waves.\nA continuous stream of light sweeps past the motionless girl, quickly transforming the entire realm into a sea of stars. The tiny particles slip through her fingers and hair, leaving no trace behind.\n\n\"What is this...?\"\nThe glowing dust undulates gently around her but offers no answer.\n\"I remember the wax museum. I remember my sister. I... think I died. Is this heaven?\"\nShe looks around.\n\"Why isn't there even an angel here? This can't be hell, can it?\"\nHer voice dies beside her ear. This time, even the echo fails to return.\n\nAn inexplicable loneliness rises from deep within her heart. Dazed, she feels as though she has returned to the time before she met her sister and Brown.\nThe foul stench of the dark sewer fills the air. She is cold and hungry, yet unable to escape. Someone had pushed her down, and a large barrel had been placed over the sewer, trapping her beneath it.\nShe slaps her face and steps forward.\nThe dust parts before her, then gathers behind her.\n\nLift a leg. Set it down.\nLift a leg. Set it down.\n\nShe continues walking, unsure how much time has passed or how far she has gone. Ahead lie only more dust and darkness. Behind her, the direction she came from and the path she has walked have vanished without a trace.\nUntil—\n\n\"You've been awakened... Jenkin? Jenkin, can you hear me?\""
   },
   Item_9846_Desc = {
     Text = "Wheel of Destiny with the DMG Amplification attribute."
@@ -36584,13 +37624,13 @@ A material used for enhancing the abilities of Chaos Awakeners.]]
     Text = "Faded Crystalfly"
   },
   Item_9849_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_9849_Name = {
     Text = "Deathless Ascent"
   },
   Item_9849_StoryDesc = {
-    Text = "They are born from humanity's imagination of the unknown, yet they do not possess the hysteria and clawing behavior often imagined.\n\nThey are rational; they are calm.\n\nThey come for the future, they come for existence.\n\nThey are the most unusual, the most incredible miracles.\n\nAt first, their voice was like the chirping of insects. But after fully comprehending their thoughts, that voice fell silent.\n\nYet afterward, the masters of the voice attempted to influence every decision she made.\n\nIn her first year as an <Awakener>, she learned to coexist with the voices in her head.\n\nShe plunged into consciousness, becoming part of the gestalt, seizing the information and knowledge she needed, and finally disengaging safely to return to reality.\n\nShe did the same when the \"Black Plague\" came for this body.\n\nShe aimed to separate the body from knowledge, memory, and soul, making the brain an immortal entity.\n\nAfter the surgery, she nearly entered a vivid and wonderful sleep—but within mere seconds, her thoughts began to operate once more.\n\nShe knew clearly that she was approaching that absolute destruction surpassing form, power, and the chaos of symmetry."
+    Text = "They are born from humanity's imagination of the unknown, yet they do not possess the hysteria and clawing behavior often imagined.\n\nThey are rational; they are calm.\n\nThey come for the future, they come for existence.\n\nThey are the most unusual, the most incredible miracles.\n\nAt first, their voice was like the chirping of insects. But after fully comprehending their thoughts, that voice fell silent.\n\nYet afterward, the masters of the voice attempted to influence every decision she made.\n\nIn her first year as an Awakener, she learned to coexist with the voices in her head.\n\nShe plunged into consciousness, becoming part of the gestalt, seizing the information and knowledge she needed, and finally disengaging safely to return to reality.\n\nShe did the same when the \"Black Plague\" came for this body.\n\nShe aimed to separate the body from knowledge, memory, and soul, making the brain an immortal entity.\n\nAfter the surgery, she nearly entered a vivid and wonderful sleep—but within mere seconds, her thoughts began to operate once more.\n\nShe knew clearly that she was approaching that absolute destruction surpassing form, power, and the chaos of symmetry."
   },
   Item_9850_Desc = {
     Text = "Wheel of Destiny with the Realm Mastery attribute."
@@ -36600,23 +37640,17 @@ A material used for enhancing the abilities of Chaos Awakeners.]]
   },
   Item_9850_StoryDesc = {
     Text = [[
-The acting dean is an oddity on the Mythag campus.
-
-Almost each Mythag investigator has unique abilities, while she is one of the very few with no powers beyond ordinary human limits.
-
-Yet she holds this vital role.
-
-Born into an ordinary family in the Elke Kingdom, she grew fierce and tenacious, shaped by local traditions.
-
-Later, her fellow prisoner in the camp, Sophia, ignited her passion for academic research.
+The acting dean was an oddity on the Mythag campus.
+Nearly every Mythag investigator possessed unique abilities, while she was one of the few with no powers beyond ordinary human limits.
+Yet she held this vital position.
+Born into an ordinary family in the Kingdom of Elke, she had grown fierce and tenacious, shaped by the traditions of her homeland.
+Later, her fellow prisoner in the camp, Sophia, had ignited her passion for academic research.
 
 Her remarkable academic achievements made her the most trusted student of her mentor, the former dean of the Mythag University Biological Institute.
-
 Thus, after her mentor disappeared, she naturally stepped in as acting dean.
+Under her steadfast leadership, the institute's research continued to run smoothly.
 
-Under her steadfast leadership, the institute's research continues to run smoothly.
-
-"Fear no violence, fear no power. And so, fear no duty."]]
+"Fear no violence. Fear no power. And so, fear no duty."]]
   },
   Item_9851_Desc = {
     Text = [[
@@ -36632,7 +37666,7 @@ Steppenwolf VI]]
     Text = "Steppenwolf"
   },
   Item_9852_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9852_Name = {
     Text = "Ring of Chamber 36 V"
@@ -36641,7 +37675,7 @@ Steppenwolf VI]]
     Text = "Spin, then forget—this is all of her life."
   },
   Item_9853_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9853_Name = {
     Text = "Organic Form V"
@@ -36650,7 +37684,7 @@ Steppenwolf VI]]
     Text = "Loneliness, love, despair, then death. Such is the fate of Lepidoptera."
   },
   Item_9854_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9854_Name = {
     Text = "Scarlet Embrace V"
@@ -36695,7 +37729,7 @@ Any pity you feel for Albino because of this account will lead you to ruin.]]
     Text = "Memory Spiral"
   },
   Item_9856_StoryDesc = {
-    Text = "Pain, intense pain filled her every sense.\n\nThe metal diving suit was insignificant under the water pressure, its shell buckling inward, screws bursting. Something pressed against her abdomen, something pierced her arm. Cold seawater squeezed in through the damaged suit, and only the thickened metal helmet barely held its form, preserving a meager amount of oxygen for her.\n\nThrough the lone peephole of the helmet, she watched as the water outside turned from azure to ink blue, and from ink blue to pitch black. The vapor from her breath condensed on the glass, and the roar of the whirlpool gradually faded, becoming mere phantasms in her ears. She gradually lost sensation in her limbs, her breathing growing heavier.\n\nShe guessed she must have fainted, from cold, blood loss, and lack of oxygen; any would be enough to cloud her consciousness. Yet she was unsure because, no matter how much she blinked, all she saw was the same darkness.\n\nThis was a place where light could not reach, an uncharted domain in Aequor.\n\nA dull excitement finally stirred her blood—an unknown domain, the final adventure. Wouldn't she have fulfilled her dream? Even though she couldn't see anything now.\n\nA strange sensation came from her ankle. Instinctively looking down, she discovered that, in the darkness, something seemed to climb up her leg. Was it a peculiar deep-sea creature, colder than the sea itself? How... in such darkness, she seemed able to see its outline?\n\nBlack, writhing, like sludge...\nWhat is this? Where is she? Who... is she?"
+    Text = "Pain—searing pain—filled every one of her senses.\nThe metal diving suit was no match for the pressure. Its shell buckled inward, and screws shot loose. Something crushed against her abdomen; something else pierced her arm. Cold seawater forced its way through the ruptured suit. Only the thickened metal helmet retained its shape, preserving a meager supply of oxygen.\nThrough the helmet's single peephole, she watched the water outside shift from azure to ink blue, then from ink blue to absolute black. Her breath fogged the glass. The roar of the whirlpool gradually faded, becoming little more than a phantom in her ears. Sensation slowly left her limbs, and each breath grew heavier than the last.\n\nShe assumed she had fainted from the cold, blood loss, or lack of oxygen. Any one of them would have been enough to cloud her consciousness. Yet she could not be certain. No matter how many times she blinked, all she saw was the same darkness.\nThis was a place beyond the reach of light—an uncharted domain in the deep sea.\nA dull excitement finally stirred within her. An unknown realm. Her final adventure. Had she not dreamed of this moment all her life? She couldn't see anything, though...\n \nThen she felt something strange around her ankle.\nShe instinctively looked down and saw something moving up her leg through the darkness. Was it some peculiar creature, colder than the sea itself?\n\nHow could she see its outline in such darkness?\nIt was black and writhing, like sludge...\n\n<Italic:\"What is this? Where am I? Who... am I?\">"
   },
   Item_9857_Desc = {
     Text = "Rewards for participating in the Exaltation training can be exchanged for rare items at the Mythag Shop on campus. Remember to check the stocked items regularly. Ms. Daffodil awaits your visit."
@@ -36704,7 +37738,7 @@ Any pity you feel for Albino because of this account will lead you to ruin.]]
     Text = "Training Badge (Deprecated)"
   },
   Item_9858_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9858_Name = {
     Text = "Cocoon of the Maiden V"
@@ -36725,7 +37759,7 @@ Any pity you feel for Albino because of this account will lead you to ruin.]]
     Text = "Loneliness, love, despair, then death. Such is the fate of Lepidoptera."
   },
   Item_9861_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9861_Name = {
     Text = "Burial Ground's Sighs V"
@@ -36753,7 +37787,7 @@ Sacrifice Max HP for Aliemus]]
   },
   Item_9864_Name = {Text = "Miryam"},
   Item_9865_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9865_Name = {
     Text = "Burial Ground's Sighs I"
@@ -36772,7 +37806,7 @@ A material used in the Edification of Aequor Awakeners.]]
     Text = "Tempered Instinct"
   },
   Item_9867_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9867_Name = {
     Text = "Deus Ex Machina I"
@@ -36805,7 +37839,7 @@ A material used in the Edification of Aequor Awakeners.]]
     Text = "Selectable Purple Character Shard (Dev Use)"
   },
   Item_9871_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9871_Name = {
     Text = "Organic Form IV"
@@ -36814,7 +37848,7 @@ A material used in the Edification of Aequor Awakeners.]]
     Text = "Loneliness, love, despair, then death. Such is the fate of Lepidoptera."
   },
   Item_9872_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9872_Name = {
     Text = "Deus Ex Machina IV"
@@ -36826,7 +37860,7 @@ A material used in the Edification of Aequor Awakeners.]]
     Text = "Wheel of Destiny with the Sigil Yield attribute."
   },
   Item_9873_Name = {
-    Text = "Heart of a Knight"
+    Text = "A Knight's Vow"
   },
   Item_9873_StoryDesc = {
     Text = "When the Duke appointed him a knight, the boy had witnessed only seven cycles of the four seasons.\n\nThough the Duke's gesture was born of a whimsical tease, the court took the oath to heart. The veteran knights honed his skills in horseback archery, the attendants drilled him in the nuances of etiquette, and the Princess—above all others—placed her absolute trust in her young protector.\n\nWhile strolling across the wild highlands of Aequidan and into the deep gorge, the young knight led the Princess's horse by the reigns. She lay weakly across the saddle, a hidden darkness slowly devouring her body from within.\n\n\"Princess, we can't go any further,\" he whispered.\n\nTo cross the gorge and the river beyond was to abandon the very soil that nurtured them. Outside their borders, war raged; the enemy watched their fertile lands with a hungry, predatory gaze. Only the great chasm had preserved their peace, allowing this small fragment of the world to maintain the dignity of a \"nation.\"\n\nFrom the safety of the cliffs, they had watched the downfall of those across the water. The pleas of the innocent drowned in the river, destined only to become the tragic meter of the victors' poetry.\n\nBut no matter how great the nation, none can truly escape the currents of history.\n\nThe enemy eventually came. They severed the knight's tender hands, ensuring he could never again raise spear or shield. They crushed his fragile knees, forcing him to watch in helpless agony as the cavalry smashed through the palace doors. Even then, the knight struggled, biting at the legs of the enemy's warhorses, a desperate and futile effort to halt their atrocities.\n\nThen, for the first time, he saw the \"black plague\" the Princess had warned of.\n\nA flood of dark liquid burst from the palace doors. It surged over the cavalry's greaves, yet the invaders did not falter. The \"black plague\" rose, filling the knight's mouth and nose and choking his lungs, yet he fought the urge to succumb.\n\nThen, a familiar voice—gentle and known—echoed in the chambers of his mind. \"You've done enough... my most loyal knight.\"\n\nIn the end, only a vast, silent blankness remained."
@@ -36929,7 +37963,7 @@ Convert upon obtaining duplicate Sorel. Activates Sorel's Enlightens.]]
     Text = "Convert upon obtaining duplicate Sorel. Activates Sorel's Enlightens."
   },
   Item_9879_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9879_Name = {
     Text = "Twisted Twins: Black IV"
@@ -36949,7 +37983,7 @@ Convert upon obtaining duplicate Sanga. Activates Sanga's Enlightens.]]
     Text = "Convert upon obtaining duplicate Sanga. Activates Sanga's Enlightens."
   },
   Item_9881_Desc = {
-    Text = "Stably gain Keyflare while releasing Posse to provide vital Aliemus for your team. Expanded Hand Limit and easier Embryo acquisition grant highly flexible strategic options."
+    Text = "Stably gain Keyflare while unleashing Posse to provide vital Aliemus for your team. Expanded Hand Limit and easier Embryo acquisition grant highly flexible strategic options."
   },
   Item_9881_Name = {
     Text = "Merciful Nurturing"
@@ -36982,13 +38016,13 @@ She pushes open the worn little door of the tavern, like opening a jewel box, mo
 The beauty, basked in moonlight, indeed has skin as sweet as honey.]]
   },
   Item_9882_Desc = {
-    Text = "Mainstat randomly chosen from Crit. Rate, Crit. DMG, Realm Mastery, and Sigil Yield."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Realm Mastery, or Sigil Yield."
   },
   Item_9882_Name = {
     Text = "Standard Covenant SSR"
   },
   Item_9883_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9883_Name = {
     Text = "Theater Cat I"
@@ -37003,7 +38037,7 @@ The beauty, basked in moonlight, indeed has skin as sweet as honey.]]
     Text = "By Rose Alone"
   },
   Item_9884_StoryDesc = {
-    Text = "A countryside village girl wearing an extravagant gown, gold and silver jewelry, and a feather fan sneaks into the world of the elite...\nNothing could be more improper than this. A person of lower status trespassing into our ranks is simply scandalous...!\nI say, there should be mandatory identification badges indicating their status, so they are not mistaken for one of us.\n—Duke Philip Harold\n\nIf you live in Londinium, you must be familiar with the so-called \"Sorel Effect.\" \nStill worried that your clothes won't sell? You'd better pray you have some connections to gain the favor of Lady Sorel—yes, even a ridiculously silly pig-tail dress hat, if placed on Lady Sorel's head, will sell like hotcakes.\nShe is the pop idol of the new era.\n—\"The Fame Quiz of Lady Sorel,\" The Lady's Guide\n\nIt was a clear summer night.\nWe sat together on the marble-paved terrace, sipping aged noble botrytis wine, discussing poetry and world peace.\nAnd then something happened @4\nGet to the point? Ahem, my apologies...\nIn short, this woman cheated me out of three thousand Leo Fang, two properties in Soreland, and a sincere heart!\n—A heartbroken viscount who wishes to remain anonymous"
+    Text = "A country girl from the provinces, dressed in an extravagant gown and adorned with gold and silver jewelry, sneaks into the world of the elite with a feather fan in hand...\nNothing could be more improper. Someone of inferior status trespassing among our ranks is simply scandalous!\nI say, there should be mandatory identification badges displaying one's social standing, so such people cannot be mistaken for one of us.\n\n—Duke Philip Harold\n\nIf you live in Londinium, you must be familiar with the so-called \"Sorel Effect.\"\nStill worried that your clothes will not sell? You had better pray that you have connections enough to win Lady Sorel's favor. Even a ridiculously silly pig-tail dress hat will sell like hotcakes if placed on Lady Sorel's head.\nShe is the pop idol of the new era.\n\n—\"The Fame Quiz of Lady Sorel,\" <Italic:The Lady's Guide>\n\nIt was a clear summer night.\nWe sat together on the marble-paved terrace, sipping aged noble botrytis wine and discussing poetry and world peace.\nAnd then something happened @4\nGet to the point? Ahem, my apologies...\nIn short, this woman cheated me out of three thousand Leo Fang, two properties in Sc@1and, and a sincere heart!\n\n—A heartbroken viscount who wishes to remain anonymous"
   },
   Item_9885_Desc = {
     Text = [[
@@ -37015,7 +38049,7 @@ A material used for enhancing the abilities of Aequor Awakeners.]]
     Text = "Short Sea Lily"
   },
   Item_9887_Desc = {
-    Text = "Mainstat randomly chosen from Aliemus Regen Level, Death Resistance, Keyflare Regen Level, and DMG Amplification."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9887_Name = {
     Text = "Standard Covenant SSR"
@@ -37027,7 +38061,7 @@ A material used for enhancing the abilities of Aequor Awakeners.]]
     Text = "Blue Wheel of Destiny Ascension Material (Dev Use)"
   },
   Item_9889_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9889_Name = {
     Text = "Dream of Medicine IV"
@@ -37058,7 +38092,7 @@ A material used in the Edification of Ultra Awakeners.]]
   },
   Item_9892_Name = {Text = "Daffodil"},
   Item_9893_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9893_Name = {
     Text = "Deus Ex Machina V"
@@ -37078,12 +38112,12 @@ A material used in the Edification of Ultra Awakeners.]]
   Item_9895_Desc = {
     Text = [[
 Set:
-Photosynthesis Ritual I
-Photosynthesis Ritual II
-Photosynthesis Ritual III
-Photosynthesis Ritual IV
-Photosynthesis Ritual V
-Photosynthesis Ritual VI]]
+Photosynthesis Rite I
+Photosynthesis Rite II
+Photosynthesis Rite III
+Photosynthesis Rite IV
+Photosynthesis Rite V
+Photosynthesis Rite VI]]
   },
   Item_9895_Name = {
     Text = "Photosynthesis Ritual"
@@ -37246,7 +38280,7 @@ Composed of Silver and secret elixirs, it exhibits a peculiar hue.]]
     Text = "Gnosis Elixir"
   },
   Item_9917_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9917_Name = {
     Text = "Photosynthesis Ritual I"
@@ -37461,7 +38495,7 @@ Incomplete Covenant fragments, precariously patched together to be stored in a c
     Text = "Cast yourself into these waters, and bid farewell to the mortal world."
   },
   Item_9923_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9923_Name = {
     Text = "Re-evolution V"
@@ -37598,7 +38632,7 @@ A permit directly approved by Acting Dean Czort, required to initiate investigat
     Text = "Research Permit (Deprecated)"
   },
   Item_9942_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9942_Name = {Text = "Paradox IV"},
   Item_9942_StoryDesc = {
@@ -37626,7 +38660,9 @@ Gain Counter]]
   Item_9945_Name = {
     Text = "Prototype Laser Cannon (Realm) Dev Use"
   },
-  Item_9945_StoryDesc = {Text = "Incomplete"},
+  Item_9945_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9946_Desc = {
     Text = [[
 For the conservation and longevity of humanity.
@@ -37637,7 +38673,7 @@ A material used in the Edification of Caro Awakeners.]]
     Text = "Emotion Replica"
   },
   Item_9947_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_9947_Name = {
     Text = "Incalculable Factor"
@@ -37646,7 +38682,7 @@ A material used in the Edification of Caro Awakeners.]]
     Text = "The towering spire collapsed with a thunderous roar, books written by scholars from different races across different times scattered all around. In an instant, black triangles of all sizes covered each book and every brick, quickly merging into one and spreading outwards.\nBlack slime flowed like lava along the orderly streets as people screamed and cried, attempting to escape this terrifying disaster. Many tried to use transportation to flee but crashed into buildings or other vehicles that had encountered accidents in the chaos; more people were caught off guard, running away from the slime only to be knocked over by others equally terrified and ultimately assimilated by the slime. Children cried loudly on the streets, while several young people hid in the remnants of buildings, deluding themselves that they could evade death this way.\n\"There was no warning, why, why!\"\n\"Why didn't anyone warn us!\"\n\"@1, it's dissolution! Help!\"\n\"Quick, initiate consciousness transfer! It's the only way—ah!\"\n\"@2, hurry, use the device!\" said a voice, \"We'll buy you time!\"\n\"No! I—\"\n\"We've already been @1, but you, you still have hope.\" answered a gentle voice, \"Survive, @2, survive. Then—\"\n\nWinkle awoke abruptly, her eyes snapping open to find herself surrounded by stacks of books and several coffee-stained mugs. On the nearby blackboard were notes and memos of varying sizes, along with an equation only partially completed. In the disheveled room, lights were placed in corners and at the center, as well as beside the large device she was at, illuminating the entire office brilliantly.\nShe remained silent for a moment, curling her body more into the positioning device, continuing the interrupted calculations."
   },
   Item_9948_Desc = {
-    Text = "Mainstat randomly chosen from Crit. Rate, Crit. DMG, Death Resistance, and DMG Amplification."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, DMG Amplification, or Death Resistance."
   },
   Item_9948_Name = {
     Text = "Standard Covenant SSR"
@@ -37677,7 +38713,7 @@ A material used for enhancing the abilities of Aequor Awakeners.]]
     Text = "I spit on your grave."
   },
   Item_9952_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9952_Name = {
     Text = "Twisted Twins: White IV"
@@ -37719,7 +38755,7 @@ Humus VI]]
   },
   Item_99537_Name = {Text = "Humus"},
   Item_9953_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9953_Name = {
     Text = "Re-evolution IV"
@@ -37752,7 +38788,7 @@ Organic Form VI]]
     Text = "Organic Form"
   },
   Item_9956_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9956_Name = {
     Text = "Theater Cat IV"
@@ -37784,9 +38820,11 @@ Convert upon obtaining duplicate Jenkin. Activates Jenkin's Enlightens.]]
   Item_9959_Name = {
     Text = "Prototype Knife (Death Res) Dev Use"
   },
-  Item_9959_StoryDesc = {Text = "Incomplete"},
+  Item_9959_StoryDesc = {
+    Text = "In Progress"
+  },
   Item_9960_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9960_Name = {
     Text = "Unstained Chronicle V"
@@ -37795,7 +38833,7 @@ Convert upon obtaining duplicate Jenkin. Activates Jenkin's Enlightens.]]
     Text = "It is a glimpse of the eternal, untainted truth."
   },
   Item_9961_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9961_Name = {
     Text = "Circular Psalm I"
@@ -37804,7 +38842,7 @@ Convert upon obtaining duplicate Jenkin. Activates Jenkin's Enlightens.]]
     Text = "Suspended in the crevices of cyclical time."
   },
   Item_9962_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9962_Name = {
     Text = "Twisted Twins: Black I"
@@ -37853,7 +38891,7 @@ Convert upon obtaining duplicate Faint. Activates Faint's Enlightens.]]
     Text = "Proliferate, proliferate! Let the souls infused with the blood of the Mother Tree spread across the world."
   },
   Item_9969_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9969_Name = {
     Text = "Feast from Afar IV"
@@ -37895,7 +38933,7 @@ He finally recovered all his memories and strength, but at the cost of everythin
     Text = "Seafarer Church Logo Clear Version"
   },
   Item_9974_Desc = {
-    Text = "Wheel of Destiny with the Aliemus Regen Level attribute."
+    Text = "Wheel of Destiny with the Aliemus Regen Lv. attribute."
   },
   Item_9974_Name = {
     Text = "Silent Banquet"
@@ -37957,14 +38995,14 @@ Whether the Erivinians feel lonely about this is of no importance.]]
     Text = "Everyone loves a fluffy white rabbit."
   },
   Item_9979_Desc = {
-    Text = "Wheel of Destiny with the Keyflare Regen Level attribute."
+    Text = "Wheel of Destiny with the Keyflare Regen Lv. attribute."
   },
   Item_9979_Name = {Text = "Vitality"},
   Item_9979_StoryDesc = {
     Text = "On the brink of death, the will to live ignites."
   },
   Item_9980_Desc = {
-    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Level, or Aliemus Regen Level."
+    Text = "Mainstat chosen at random from Crit. Rate, Crit. DMG, Keyflare Regen Lv., or Aliemus Regen Lv.."
   },
   Item_9980_Name = {
     Text = "Scarlet Embrace I"
@@ -37981,7 +39019,7 @@ Convert upon obtaining duplicate Murphy: Fauxborn. Activates Murphy: Fauxborn's 
     Text = "Shard: Murphy: Fauxborn"
   },
   Item_9981_StoryDesc = {
-    Text = "Convert upon obtaining duplicate Murphy. Activates Murphy's Enlightens."
+    Text = "Convert upon obtaining duplicate Murphy: Fauxborn. Activates Murphy: Fauxborn's Enlightens."
   },
   Item_9982_Desc = {
     Text = [[
@@ -38042,7 +39080,7 @@ Ring of Chamber 36 VI]]
     Text = "Ring of Chamber 36"
   },
   Item_9990_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, Realm Mastery, or Sigil Yield."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., Realm Mastery, or Sigil Yield."
   },
   Item_9990_Name = {
     Text = "Circular Psalm IV"
@@ -38074,18 +39112,18 @@ Mythag has always discouraged too much contact between me and that Merchant, but
   Item_9993_Desc = {
     Text = [[
 Set:
-Mecha Descent I
-Mecha Descent II
-Mecha Descent III
-Mecha Descent IV
-Mecha Descent V
-Mecha Descent VI]]
+Deus Ex Machina I
+Deus Ex Machina II
+Deus Ex Machina III
+Deus Ex Machina IV
+Deus Ex Machina V
+Deus Ex Machina VI]]
   },
   Item_9993_Name = {
     Text = "Deus Ex Machina"
   },
   Item_9994_Desc = {
-    Text = "Mainstat chosen at random from Keyflare Regen Level, Aliemus Regen Level, DMG Amplification, or Death Resistance."
+    Text = "Mainstat chosen at random from Keyflare Regen Lv., Aliemus Regen Lv., DMG Amplification, or Death Resistance."
   },
   Item_9994_Name = {Text = "Paradox V"},
   Item_9994_StoryDesc = {
@@ -38129,30 +39167,7 @@ Her soul will not fade; she will forever shine as a star of freedom.]]
     Text = "The Glutton's Tale"
   },
   Item_9998_StoryDesc = {
-    Text = [[
-<Bold:January 24>
-I smell terrible.
-Today, while riding home with Teresa the housekeeper, we passed through the South Anpus District.
-It was not a pleasant experience.
-It's a dangerous place. Some people have strange wounds, like triangular holes.
-Teresa the housekeeper says it's the punishment from the Arrival for the heretics.
-
-<Bold:February 22>
-I've had a fever for a month.
-Finally, I ate something today. Fresh steak, tender, juicy...
-Yes, juicy.
-Red, sweet, and delicious.
-All the mirrors at home have been removed, and even Bobby doesn't dare look at me.
-Hehe. They don't know that at night, I can see my reflection in the window's shadow.
-On my face, neck, chest... from top to bottom, densely packed,
-grown with black triangles.
-
-<Bold:March 17>
-My cornea feels as if covered with a red veil.
-The world turned the color of blood.
-Father yelled at me from within the blood mist, the first time he spoke to me so loudly.
-He was close, but his voice was distant. I smelled despair, disgust, and blood.
-Do not take me away, do not...]]
+    Text = "<Bold:January 24>\nI smell awful.\nToday, while riding home with our housekeeper, Teresa, we passed through the South Hamp@1on District. It was not a pleasant experience.\nIt's a dangerous place. Some people there had strange wounds—triangular holes in their bodies.\n\nTeresa said it was the Lord's punishment for heretics.\n\n<Bold:February 22>\nI've had a fever for a month.\nToday, I finally managed to eat something: fresh steak, tender and juicy...\nYes, juicy.\nRed, sweet, and delicious.\nAll the mirrors in the house have been removed, and even Bobby is afraid to look at me.\n\nHehe. They don't know that at night, I can still see my reflection in the shadowed window.\nMy face, neck, and chest—from top to bottom—are densely covered in black @2 triangles.\n\n<Bold:March 17>\nIt feels as though a red veil has been draped over my eyes.\nThe world has turned the color of blood.\n\nFather shouted at me from within the crimson mist. It was the first time he had ever spoken to me so loudly.\nHe was close, yet his voice sounded distant. I could smell despair, disgust, and blood.\n\nNo...@2... Please... take me away... No..."
   },
   Item_9999_Desc = {
     Text = "Wheel of Destiny with the DMG Amplification attribute."

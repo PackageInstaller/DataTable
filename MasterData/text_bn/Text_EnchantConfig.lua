@@ -3,7 +3,7 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_EnchantConfig = readonly({
   EnchantConfig_119927_Desc = {
-    Text = "আরও [Arg1] বার প্রভাব ফেলে। <DepleteIconKeywords:ক্ষয়>. <RippleKeywords:অনুকম্পন>: ২টি কার্ড ড্র করো।"
+    Text = "আরও [Arg1] বার প্রভাব ফেলে। <DepleteIconKeywords:ক্ষয়>. <RippleKeywords:অনুকম্পন>: 2টি কার্ড ড্র করো।"
   },
   EnchantConfig_119927_Name = {
     Text = "<BlueQuality:অতল প্রতিধ্বনি>"
@@ -27,7 +27,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:উন্নত প্রতিধ্বনি>"
   },
   EnchantConfig_18172_Desc = {
-    Text = "খেলার পরে সমস্ত শত্রু [Arg1] পয়েন্ট অস্থায়ী<PowerIconKeywords:শক্তি> হারায়।"
+    Text = "খেলার পরে সমস্ত শত্রু [Arg1] পয়েন্ট অস্থায়ী<ExhaustionIconKeywords:শক্তি> হারায়।"
   },
   EnchantConfig_18172_Name = {
     Text = "<WhiteQuality:ক্ষয়>"
@@ -57,7 +57,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:আধিপত্য>"
   },
   EnchantConfig_18177_Desc = {
-    Text = "[Arg1]টি কার্ড তুলুন।"
+    Text = "খেললে, [Arg1]টি কার্ড ড্র করুন।"
   },
   EnchantConfig_18177_Name = {
     Text = "<OrangeQuality:উন্নত নৈপুণ্য>"
@@ -75,7 +75,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:উন্নত শক্তি>"
   },
   EnchantConfig_18180_Desc = {
-    Text = "খেললে, তার অওয়েকেনারের অ্যালিমাস <Energy:[Arg1]> দ্বারা বৃদ্ধি করো।"
+    Text = "খেললে, তার অওয়েকেনারের অ্যালিমাস [Arg1] দ্বারা বৃদ্ধি করো।"
   },
   EnchantConfig_18180_Name = {
     Text = "<OrangeQuality:উন্নত উন্মত্ততা>"
@@ -99,7 +99,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:দুর্বল>"
   },
   EnchantConfig_18184_Desc = {
-    Text = "খেললে, <Block:[Arg1]> চরিত্রের ঢাল অর্জন করুন।"
+    Text = "খেললে, [Arg1] চরিত্রের ঢাল অর্জন করুন।"
   },
   EnchantConfig_18184_Name = {
     Text = "<OrangeQuality:উন্নত দুর্গপ্রাচীর>"
@@ -123,7 +123,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:উন্নত বিস্ফোরণ>"
   },
   EnchantConfig_18188_Desc = {
-    Text = "[Arg1]টি কার্ড তুলুন।"
+    Text = "খেললে, [Arg1]টি কার্ড ড্র করুন।"
   },
   EnchantConfig_18188_Name = {
     Text = "<WhiteQuality:নৈপুণ্য>"
@@ -153,7 +153,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:দুর্বলতা>"
   },
   EnchantConfig_18193_Desc = {
-    Text = "খেলার পরে সমস্ত শত্রু [Arg1] পয়েন্ট অস্থায়ী<PowerIconKeywords:শক্তি> হারায়।"
+    Text = "খেলার পরে সমস্ত শত্রু [Arg1] পয়েন্ট অস্থায়ী<ExhaustionIconKeywords:শক্তি> হারায়।"
   },
   EnchantConfig_18193_Name = {
     Text = "<OrangeQuality:উন্নত ক্ষয়>"
@@ -171,7 +171,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:শক্তি>"
   },
   EnchantConfig_18196_Desc = {
-    Text = "খেললে, <Block:[Arg1]> চরিত্রের ঢাল অর্জন করুন।"
+    Text = "খেললে, [Arg1] চরিত্রের ঢাল অর্জন করুন।"
   },
   EnchantConfig_18196_Name = {
     Text = "<WhiteQuality:ব্যাস্টিয়ন>"
@@ -183,7 +183,7 @@ local Text_EnchantConfig = readonly({
     Text = "<OrangeQuality:উন্নত গণনা>"
   },
   EnchantConfig_18198_Desc = {
-    Text = "খেলা হলে, অন্য সব জাগরণকারীর অ্যালিমাস <Energy:[Arg1]> দ্বারা বৃদ্ধি করো।"
+    Text = "খেলা হলে, অন্য সব জাগরণকারীর অ্যালিমাস [Arg1] দ্বারা বৃদ্ধি করো।"
   },
   EnchantConfig_18198_Name = {
     Text = "<OrangeQuality:উন্নত অনুঘটন>"
@@ -201,7 +201,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:প্রতিধ্বনি>"
   },
   EnchantConfig_18201_Desc = {
-    Text = "খেললে, তার অওয়েকেনারের অ্যালিমাস <Energy:[Arg1]> দ্বারা বৃদ্ধি করো।"
+    Text = "খেললে, তার অওয়েকেনারের অ্যালিমাস [Arg1] দ্বারা বৃদ্ধি করো।"
   },
   EnchantConfig_18201_Name = {
     Text = "<WhiteQuality:বার্সার্ক>"
@@ -213,7 +213,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:বিস্ফোরণ>"
   },
   EnchantConfig_18203_Desc = {
-    Text = "খেলা হলে, অন্য সব জাগরণকারীর অ্যালিমাস <Energy:[Arg1]> দ্বারা বৃদ্ধি করো।"
+    Text = "খেলা হলে, অন্য সব জাগরণকারীর অ্যালিমাস [Arg1] দ্বারা বৃদ্ধি করো।"
   },
   EnchantConfig_18203_Name = {
     Text = "<WhiteQuality:অনুঘটক>"
@@ -231,7 +231,7 @@ local Text_EnchantConfig = readonly({
     Text = "<WhiteQuality:সমবেত সুর>"
   },
   EnchantConfig_48007_Desc = {
-    Text = "প্রতিটি পালার প্রথম আঘাত ৩ বার কার্যকর হয়।"
+    Text = "প্রতিটি পালার প্রথম আঘাত 3 বার কার্যকর হয়।"
   },
   EnchantConfig_48007_Name = {
     Text = "<WhiteQuality:উন্নত যুগলবন্দি>"

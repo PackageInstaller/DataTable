@@ -74,13 +74,11 @@ function DailyTaskView:_UpdateViewData()
 end
 
 function DailyTaskView:GetDailyTaskRedPoint()
-  do return end
-  return RedPointDataUtils.GetDailyTaskRedPoint
+  return RedPointDataUtils.GetDailyTaskRedPoint()
 end
 
 function DailyTaskView:GetWeekTaskRedPoint()
-  do return end
-  return RedPointDataUtils.GetWeekTaskRedPoint
+  return RedPointDataUtils.GetWeekTaskRedPoint()
 end
 
 function DailyTaskView:GetButtonRedObj(owner)

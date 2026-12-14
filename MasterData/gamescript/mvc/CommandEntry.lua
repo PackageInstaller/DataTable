@@ -1,8 +1,7 @@
 local CommandEntry = NewClass("CommandEntry")
 
 function CommandEntry._PoolCreateFunc()
-  do return end
-  return CommandEntry, nil
+  return CommandEntry()
 end
 
 function CommandEntry._PoolDisposeFunc(entryObj)

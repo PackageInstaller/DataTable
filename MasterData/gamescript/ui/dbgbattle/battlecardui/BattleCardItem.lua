@@ -59,8 +59,7 @@ function BattleCardItem:OnBind(binder)
     end
   end, function()
     if self.card.value then
-      do return CardDataUtils.GetCardTypeCfg end
-      return CardDataUtils.GetCardTypeCfg, self.card.value.configId
+      return CardDataUtils.GetCardTypeCfg(self.card.value.configId)
     end
   end)
   self.ui.Text_Desc = self.cardBaseUI.Text_Desc
@@ -78,8 +77,7 @@ function BattleCardItem:OnBind(binder)
     if not self.card.value then
       return
     end
-    do return self.card.value.GetCardDescription end
-    return self.card.value.GetCardDescription, self.card.value
+    return self.card.value:GetCardDescription()
   end)
   binder:BindToRaw(function(cbinder, cardValue)
     if cardValue then
@@ -114,17 +112,11 @@ function BattleCardItem:OnBind(binder)
           return skillConfig.UnknownIcon
         end
       end
-      local ownerUid = card.ownerUid
-      local owner = bg.battleDataCenter:GetAwakerDataModel(ownerUid)
-      if card.configData.AwakerID and owner.tid ~= card.configData.AwakerID then
-        local awakerCfg = DT.AwakerConfig[owner.tid]
-        if awakerCfg and awakerCfg.PVPCardIcon then
-          do return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, awakerCfg.PVPCardIcon end
-          return bg.battleDataCenter.ReplaceSkinPath, bg.battleDataCenter, awakerCfg.PVPCardIcon, ownerUid
-        end
+      local mismatchIcon = BattleSkillUtils.GetOwnerMismatchPVPCardIcon(card.configData, card.ownerUid)
+      if mismatchIcon then
+        return mismatchIcon
       end
-      do return self.card.value.GetCardIcon end
-      return self.card.value.GetCardIcon, self.card.value, bg.battleDataCenter, awakerCfg.PVPCardIcon, ownerUid
+      return self.card.value:GetCardIcon()
     end
   end)
   binder:BindToVisible(self.ui.Effect_Card_BianYuan_Lan_yzw_vx, System.fn(self, self.CheckIsBlueEffect))
@@ -135,46 +127,14 @@ function BattleCardItem:OnBind(binder)
     local isShow = isBlue or isYellow or isRed
     return isShow
   end)
-  binder:BindToRaw(function(_, newVfxList, oldVfxList)
-    newVfxList = newVfxList or {}
-    oldVfxList = oldVfxList or {}
-    local deleteList = {}
-    local addList = {}
-    for _, vfxId in ipairs(oldVfxList) do
-      if not table.contains(newVfxList, vfxId) then
-        deleteList[vfxId] = true
-      end
-    end
-    for _, vfxId in ipairs(newVfxList) do
-      if not table.contains(oldVfxList, vfxId) then
-        addList[vfxId] = true
-      end
-    end
-    for vfxId in pairs(deleteList) do
-      if self.cardFaceVfxMap[vfxId] then
-        self:FreeSfx(self.cardFaceVfxMap[vfxId])
-        self.cardFaceVfxMap[vfxId] = nil
-      end
-    end
-    if not self:CanMountCardFaceVfx() then
-      return
-    end
-    for newVfxId in pairs(addList or {}) do
-      if not self.cardFaceVfxMap[newVfxId] then
-        local FaceVFX = self:PlaySfx(newVfxId)
-        if FaceVFX then
-          FaceVFX.rootNode.transform.localPosition = Vector3(0, 0, 0)
-          self.cardFaceVfxMap[newVfxId] = FaceVFX
-        end
-      end
-    end
+  binder:BindToRaw(function()
+    self:RefreshCardFaceVfx()
   end, function()
     if self.card.value == nil then
       return nil
     else
       local card = self.card.value
-      do return bg.battleDataCenter.stateData.GetCardFaceVFXList, bg.battleDataCenter.stateData end
-      return bg.battleDataCenter.stateData.GetCardFaceVFXList, bg.battleDataCenter.stateData, card.uid
+      return bg.battleDataCenter.stateData:GetCardFaceVFXList(card.uid)
     end
   end)
   binder:BindToVisible(self.ui.Effect_Card_BianYuan_Huang_yzw_vx, System.fn(self, self.CheckIsYellowEffect))
@@ -183,14 +143,21 @@ function BattleCardItem:OnBind(binder)
     if self.card.value == nil then
       return nil
     end
-    local awakerTid = self.card.value.configData and self.card.value.configData.AwakerID
+    local card = self.card.value
+    local awakerTid = card.configData and card.configData.AwakerID
+    local owner = card.ownerUid and bg.battleDataCenter:GetAwakerDataModel(card.ownerUid)
+    if awakerTid and owner and owner.tid and owner.tid ~= awakerTid then
+      awakerTid = owner.tid
+    end
     if awakerTid then
       local battleAwakerData = self.card.value.ownerRoleDataMode
-      local awakerData = CopyAwakerDataUtils.GetBattleAwakerData(awakerTid) or battleAwakerData and battleAwakerData.likeLevel and battleAwakerData or self:IsMyCamp() and AwakerDataUtils.GetAwakerData(awakerTid) or battleAwakerData
+      local copyBattleData = CopyAwakerDataUtils.GetBattleAwakerData(awakerTid)
+      local awakerData = copyBattleData or battleAwakerData and battleAwakerData.likeLevel and battleAwakerData or self:IsMyCamp() and AwakerDataUtils.GetAwakerData(awakerTid) or battleAwakerData
+      local isOtherPlayer = FavorabilityVisualUtils.IsOtherPlayerAwakerData(awakerData) or not self:IsMyCamp()
       if not self:IsMyCamp() and nil == awakerData then
         awakerData = {likeLevel = 0}
       end
-      if FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData) then
+      if FavorabilityVisualUtils.IsPremiumCardFaceUnlocked(awakerTid, awakerData, isOtherPlayer) then
         local cardTypeCfg = CardDataUtils.GetCardTypeCfg(self.card.value.configId)
         local favorRes = FavorabilityVisualUtils.GetPremiumCardFaceRes(awakerTid, cardTypeCfg and cardTypeCfg.CnID)
         if favorRes then
@@ -198,8 +165,7 @@ function BattleCardItem:OnBind(binder)
         end
       end
     end
-    do return CardDataUtils.GetIconFrame end
-    return CardDataUtils.GetIconFrame, self.card.value.configId, CardDataUtils.GetCardTypeCfg(self.card.value.configId), FavorabilityVisualUtils.GetPremiumCardFaceRes(awakerTid, cardTypeCfg and cardTypeCfg.CnID), awakerTid, cardTypeCfg and cardTypeCfg.CnID
+    return CardDataUtils.GetIconFrame(self.card.value.configId)
   end)
   binder:BindToRaw(function(cbinder, runeId)
     if runeId then
@@ -286,7 +252,7 @@ function BattleCardItem:BindCardName()
         showName = name:sub(1, math.random(2, 8))
       end
       self.binder:SetText(self.cardBaseUI.Text_Name, showName, nil, nil, {OpenConfuseText = isConfuse})
-      self.autoAdaptionTextComp = AutoAdaptionText.StartAutoAdaptionText(self.cardBaseUI.Text_Name)
+      self.autoAdaptionTextComp = AutoAdaptionText.StartAutoAdaptionText(self.cardBaseUI.Text_Name, 0, 0, 0, nil, true, true)
       if self.autoAdaptionTextComp and self.ui.Btn_Mask then
         self.autoAdaptionTextComp:SetBtn(self.ui.Btn_Mask)
       end
@@ -365,6 +331,7 @@ function BattleCardItem:DelayUpdateStateList()
     local cardDesc = self.card.value:GetCardDescription()
     self:SetCardDesc(cardDesc)
     self:RefreshCardName()
+    self:RefreshCardFaceVfx()
     if self.card.value.configData and self.card.value.configData.tempIcon then
       self:SetCardChangeBg(self.card.value:GetCardIcon())
     end
@@ -486,8 +453,7 @@ function BattleCardItem:IsBlessingCard()
   if not card then
     return false
   end
-  do return card.IsBlessingCard end
-  return card.IsBlessingCard, card
+  return card:IsBlessingCard()
 end
 
 function BattleCardItem:ShouldPlayConsumeCardEffect()
@@ -536,10 +502,13 @@ function BattleCardItem:ApplyDisplaySkillTid(skillTid, displayData)
   end
   self:SetCardDesc(desc)
   self._lockedDisplayDesc = desc
-  local iconFromCond = BattleSkillUtils.GetCondListValueByIndex(skillCfg.tempIcon, condList and condList.icon)
-  local icon = iconFromCond or card:GetCardIcon()
-  if iconFromCond and card.ownerUid and bg.battleDataCenter then
-    icon = bg.battleDataCenter:ReplaceSkinPath(iconFromCond, card.ownerUid) or iconFromCond
+  local icon = BattleSkillUtils.GetOwnerMismatchPVPCardIcon(skillCfg, card.ownerUid)
+  if not icon then
+    local iconFromCond = BattleSkillUtils.GetCondListValueByIndex(skillCfg.tempIcon, condList and condList.icon)
+    icon = iconFromCond or card:GetCardIcon()
+    if iconFromCond and card.ownerUid and bg.battleDataCenter then
+      icon = bg.battleDataCenter:ReplaceSkinPath(iconFromCond, card.ownerUid) or iconFromCond
+    end
   end
   if icon and self.cardBaseUI and self.cardBaseUI.Image_Icon then
     self.binder:SetImage(self.cardBaseUI.Image_Icon, icon)
@@ -560,8 +529,7 @@ function BattleCardItem:ExitState(animState)
 end
 
 function BattleCardItem:IsInState(animState)
-  do return self.animMgr.IsInState, self.animMgr end
-  return self.animMgr.IsInState, self.animMgr, animState
+  return self.animMgr:IsInState(animState)
 end
 
 function BattleCardItem:UpdateState(animState, ...)
@@ -569,8 +537,7 @@ function BattleCardItem:UpdateState(animState, ...)
 end
 
 function BattleCardItem:IsInAnyAnimState(exceptMap)
-  do return self.animMgr.IsInAnyAnimState, self.animMgr end
-  return self.animMgr.IsInAnyAnimState, self.animMgr, exceptMap
+  return self.animMgr:IsInAnyAnimState(exceptMap)
 end
 
 function BattleCardItem:GetUid()
@@ -602,7 +569,13 @@ function BattleCardItem:SetPos(pos)
 end
 
 function BattleCardItem:GetPos()
-  return self._cachedPos or self.rootRectTransform.anchoredPosition
+  if self._cachedPos then
+    return self._cachedPos
+  end
+  if IsNil(self.rootRectTransform) then
+    return BattleCardItem.OutOfScreenPos
+  end
+  return self.rootRectTransform.anchoredPosition
 end
 
 function BattleCardItem:SetSectorAngle(angle)
@@ -613,6 +586,9 @@ function BattleCardItem:SetSectorAngle(angle)
 end
 
 function BattleCardItem:GetSectorAngle()
+  if IsNil(self.rootRectTransform) then
+    return 0
+  end
   return -self.rootRectTransform.eulerAngles.z
 end
 
@@ -622,9 +598,16 @@ end
 
 function BattleCardItem:SetHandIndex(index)
   if not self.ui or IsNil(self.ui.uiNode) then
+    self.handIndex = index
     return
   end
   self.handIndex = index
+  if not index then
+    if self._uName then
+      self._uName.value = ""
+    end
+    return
+  end
   if not self.ui.Text_ShortcutKey then
     return
   end
@@ -638,7 +621,13 @@ function BattleCardItem:SetHandIndex(index)
 end
 
 function BattleCardItem:OnShortCutKeyClick()
-  if self.cardUI and self.cardUI:IsCardShortCutBlocked() then
+  if not self.cardUI or not self.handIndex then
+    return
+  end
+  if not self.card or not self.card.value then
+    return
+  end
+  if self.cardUI:IsCardShortCutBlocked() then
     return
   end
   if self:IsShowCardSelector() then
@@ -902,7 +891,7 @@ function BattleCardItem:Init(card, _, callback)
   self.configData = card.configData
   self:SetClickable(true)
   self.interactable.value = true
-  self.binder:SetActive(self.ui.Image_insufficient, false)
+  self:HideCannotReason()
   self.binder:SetActive(self.cardBaseUI.uiNode, true)
   self.inited = true
   if self.isBlessingDisplay or self.isCardDisplay then
@@ -922,19 +911,29 @@ function BattleCardItem:CanMountCardFaceVfx()
   if not self.inited or not self.card.value then
     return false
   end
-  do return self.card.value.IsInHand end
-  return self.card.value.IsInHand, self.card.value
+  return self.card.value:IsInHand()
 end
 
 function BattleCardItem:RefreshCardFaceVfx()
-  self:FreeCardFaceSfx()
   if not self:CanMountCardFaceVfx() then
+    self:FreeCardFaceSfx()
     return
   end
   if not bg.battleDataCenter or not bg.battleDataCenter.stateData then
+    self:FreeCardFaceSfx()
     return
   end
   local vfxList = bg.battleDataCenter.stateData:GetCardFaceVFXList(self.card.value.uid) or {}
+  local keepSet = {}
+  for _, vfxId in ipairs(vfxList) do
+    keepSet[vfxId] = true
+  end
+  for vfxId, vfx in pairs(self.cardFaceVfxMap) do
+    if not keepSet[vfxId] then
+      self:FreeSfx(vfx)
+      self.cardFaceVfxMap[vfxId] = nil
+    end
+  end
   for _, vfxId in ipairs(vfxList) do
     if not self.cardFaceVfxMap[vfxId] then
       local FaceVFX = self:PlaySfx(vfxId)
@@ -949,6 +948,55 @@ end
 function BattleCardItem:SetClickable(isClickable)
   if not IsNil(self.canvasGroup) then
     self.canvasGroup.blocksRaycasts = isClickable
+  end
+end
+
+function BattleCardItem:ResetCanvasGroupOnRecycle()
+  local canvasGroup = self.canvasGroup
+  if (not canvasGroup or IsNil(canvasGroup)) and self.ui and not IsNil(self.ui.uiNode) then
+    canvasGroup = self.ui.uiNode:GetComponent(typeof(CanvasGroup))
+    if canvasGroup and not IsNil(canvasGroup) then
+      self.canvasGroup = canvasGroup
+    end
+  end
+  if canvasGroup and not IsNil(canvasGroup) then
+    DOTween.Kill(canvasGroup)
+    canvasGroup.alpha = 1
+  end
+  self:RestoreCardBaseVisible()
+end
+
+function BattleCardItem:RestoreCardBaseVisible()
+  if not self.ui or IsNil(self.ui.Item_Card_Base) then
+    return
+  end
+  local baseGo = self.ui.Item_Card_Base
+  if not baseGo.activeSelf and self.binder and not self.binder:isDestroyed() then
+    self.binder:SetActive(baseGo, true)
+  elseif not baseGo.activeSelf then
+    baseGo:SetActive(true)
+  end
+  local baseCg = baseGo:GetComponent(typeof(CanvasGroup))
+  if baseCg and not IsNil(baseCg) then
+    DOTween.Kill(baseCg)
+    baseCg.alpha = 1
+  end
+end
+
+function BattleCardItem:HideCannotReason()
+  if not self.ui or IsNil(self.ui.Image_insufficient) then
+    return
+  end
+  if self.cardBaseAniCtr and not IsNil(self.cardBaseAniCtr) then
+    self.cardBaseAniCtr:StopPlayableGraph()
+  end
+  if self.binder and not self.binder:isDestroyed() then
+    self.binder:SetActive(self.ui.Image_insufficient, false)
+    if self.ui.Text_C_insufficient and not IsNil(self.ui.Text_C_insufficient) then
+      self.binder:SetRawText(self.ui.Text_C_insufficient, "")
+    end
+  else
+    self.ui.Image_insufficient:SetActive(false)
   end
 end
 
@@ -969,8 +1017,7 @@ function BattleCardItem:PlaySfx(sfxConfigId)
   if not self.abortController or not self.ui.Root_VxEffect then
     return
   end
-  do return bg.battleRender.sfxMgr.CreateSfx, bg.battleRender.sfxMgr, sfxConfigId, self.ui.Root_VxEffect.transform, Vector3(0, 0, 0), false, nil end
-  return bg.battleRender.sfxMgr.CreateSfx, bg.battleRender.sfxMgr, sfxConfigId, self.ui.Root_VxEffect.transform, Vector3(0, 0, 0), false, nil, self.abortController.signal
+  return bg.battleRender.sfxMgr:CreateSfx(sfxConfigId, self.ui.Root_VxEffect.transform, Vector3(0, 0, 0), false, nil, self.abortController.signal)
 end
 
 function BattleCardItem:SetCardUI(cardUI, cardRootNode)
@@ -983,35 +1030,91 @@ function BattleCardItem:SetCardUI(cardUI, cardRootNode)
 end
 
 function BattleCardItem:OnRecycle()
-  self.cardBaseAniCtr:StopPlayableGraph()
-  self.cardAniCtr:StopPlayableGraph()
+  if self.animMgr and self.animMgr.ResetAllStates then
+    self.animMgr:ResetAllStates()
+  end
+  self:HideCannotReason()
+  if self.cardBaseAniCtr and not IsNil(self.cardBaseAniCtr) then
+    self.cardBaseAniCtr:StopPlayableGraph()
+  end
+  if self.cardAniCtr and not IsNil(self.cardAniCtr) then
+    self.cardAniCtr:StopPlayableGraph()
+  end
   self:SetHandIndex(nil)
   self.cardUI = nil
   self._cardCost = nil
-  local trailRender = self.ui.Root_Effect_Trail:GetComponentInChildren(typeof(TrailRenderer))
-  trailRender.widthMultiplier = self.initTrailRenderSize
-  self.binder:SetActive(self.ui.Root_Effect_Trail, false)
-  self.binder:SetCanvasGroup(self.ui.Root_Effect_BianYuan, 1)
-  self.binder:SetCanvasGroup(self.cardBaseUI.bg, 1)
-  self.binder:SetCanvasGroup(self.cardBaseUI.Image_Icon, 1)
-  self.binder:SetActive(self.cardBaseUI.uiNode, true)
-  self.cardBaseUI.Card_Content.transform.localScale = Vector3.one
-  self.inAnimation = false
-  self.rootRectTransform.anchoredPosition = BattleCardItem.OutOfScreenPos
-  self.canvasGroup.alpha = 1
-  self.rootRectTransform.localScale = Vector3(0.8, 0.8, 0.8)
-  self:SetClickable(true)
-  self.binder:SetActive(self.ui.Image_insufficient, false)
-  self.binder:SetActive(self.ui.UI_Vx_Card_Red_Point, false)
-  DOTween.Kill(self.ui.uiNode)
+  self._recycleGen = (self._recycleGen or 0) + 1
+  if self._burnTimerId and self.binder and not self.binder:isDestroyed() then
+    self.binder:StopTimer(self._burnTimerId)
+    self._burnTimerId = nil
+  end
+  self._updateStateTick = nil
+  local binderValid = self.binder and not self.binder:isDestroyed()
+  if self.ui and self.ui.Root_Effect_Trail and not IsNil(self.ui.Root_Effect_Trail) then
+    local trailRender = self.ui.Root_Effect_Trail:GetComponentInChildren(typeof(TrailRenderer))
+    if trailRender and self.initTrailRenderSize then
+      trailRender.widthMultiplier = self.initTrailRenderSize
+      trailRender.enabled = false
+    end
+    if binderValid then
+      self.binder:SetActive(self.ui.Root_Effect_Trail, false)
+    end
+  end
+  if binderValid then
+    self:SetVxChooseShow(false)
+    if self.ui and self.ui.Root_Effect_BianYuan then
+      self.binder:SetCanvasGroup(self.ui.Root_Effect_BianYuan, 1)
+    end
+    if self.cardBaseUI then
+      if self.cardBaseUI.bg then
+        self.binder:SetCanvasGroup(self.cardBaseUI.bg, 1)
+      end
+      if self.cardBaseUI.Image_Icon then
+        self.binder:SetCanvasGroup(self.cardBaseUI.Image_Icon, 1)
+      end
+      if self.cardBaseUI.uiNode then
+        self.binder:SetActive(self.cardBaseUI.uiNode, true)
+      end
+      if self.cardBaseUI.Card_Content and not IsNil(self.cardBaseUI.Card_Content) then
+        self.cardBaseUI.Card_Content.transform.localScale = Vector3.one
+      end
+    end
+    if self.ui and self.ui.UI_Vx_Card_Red_Point then
+      self.binder:SetActive(self.ui.UI_Vx_Card_Red_Point, false)
+    end
+  end
   self.inAnimation = nil
   self.inCheck = nil
   self.initPos = nil
   self.initIndex = nil
-  self.rootRectTransform.localRotation = CS.UnityEngine.Quaternion.Euler(0, 0, 0)
+  self._cachedPos = nil
+  self.isFingerPressing = false
+  self.isTouchValid = false
+  if self.isInserting then
+    self.isInserting.value = false
+  end
+  if self.isShowLight then
+    self.isShowLight.value = true
+  end
+  if self.card then
+    self.card.value = nil
+  end
+  if self.rootRectTransform and not IsNil(self.rootRectTransform) then
+    DOTween.Kill(self.rootRectTransform)
+    self.rootRectTransform.anchoredPosition = BattleCardItem.OutOfScreenPos
+    self.rootRectTransform.localScale = Vector3(0.8, 0.8, 0.8)
+    self.rootRectTransform.localRotation = CS.UnityEngine.Quaternion.Euler(0, 0, 0)
+  end
+  self:ResetCanvasGroupOnRecycle()
+  self:SetClickable(true)
+  if self.ui and not IsNil(self.ui.uiNode) then
+    DOTween.Kill(self.ui.uiNode)
+  end
   if self.inited then
     self:FreeCardFaceSfx()
-    self.abortController:Abort()
+    if self.abortController then
+      self.abortController:Abort()
+    end
   end
   self.isDescHigh = not self.isCardDisplay
   self.inited = false

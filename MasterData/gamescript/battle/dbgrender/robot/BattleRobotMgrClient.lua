@@ -120,7 +120,7 @@ function BattleRobotMgrClient:GetCaredUrls(url)
     return self._caredUrls
   end
   self._caredUrls = {
-    Urls.StageStarDetailPanel,
+    Urls.WorldStageStarDetailView,
     Urls.TutorialMainView,
     Urls.SettingMainPanel,
     Urls.AlertConfirm2Panel,

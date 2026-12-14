@@ -32,29 +32,18 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_130226_Introduction = {
     Text = "Attraversando la vasta distesa tra stelle lontane, l'amore perdura come l'unica verità eterna."
   },
-  AwakerConfig_130226_Name = {Text = "Shaye"},
+  AwakerConfig_130226_Name = {Text = "Saya"},
   AwakerConfig_130226_Painter = {
     Text = "Suggested Translation"
   },
   AwakerConfig_130226_SummonSlogan = {
     Text = "Quando tutti i soffioni saranno dispersi dal vento, in nome dell'amore, ci rincontreremo."
   },
-  AwakerConfig_130226_Title = {Text = "Shaye"},
+  AwakerConfig_130226_Title = {Text = "Saya"},
   AwakerConfig_130226_VoiceActor = {
     Text = "Kawamura Midori"
   },
   AwakerConfig_130226_Weight = {Text = "?"},
-  AwakerConfig_130384_Age = {Text = "?"},
-  AwakerConfig_130384_Gender = {Text = "Femmina"},
-  AwakerConfig_130384_Gi = {Text = "?"},
-  AwakerConfig_130384_Height = {Text = "?"},
-  AwakerConfig_130384_Name = {Text = "Tsathoggua"},
-  AwakerConfig_130384_Painter = {
-    Text = "Suggested Translation"
-  },
-  AwakerConfig_130384_Title = {Text = "Tsathoggua"},
-  AwakerConfig_130384_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_130384_Weight = {Text = "?"},
   AwakerConfig_130901_Age = {Text = "13 luglio"},
   AwakerConfig_130901_AwakerIntroduction = {
     Text = "Una ragazza allegra che anela all'amicizia. Ispirata dall'Esaltazione dei suoi alleati, può scatenare attacchi coordinati come Inseguimento.\nIl suo enorme cannone, spaventosamente sproporzionato rispetto alla sua esile figura, divora energia con voracità. Quando i suoi vincoli vengono rilasciati, il vortice generato da quel cannone raderà al suolo all'istante tutto ciò che lo circonda.\n\nIn questa Fase, Vortice, Ramona e Ogier si uniranno alla battaglia a Livello 50, Livello Abilità 5 e Illuminare 3. All'inizio di ogni turno, tutti i Risvegliati ottengono 50 Aliemus, pescano 3 carte e ottengono 3 Arithmetica."
@@ -72,7 +61,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130901_Title = {Text = "Vortice"},
   AwakerConfig_130901_VoiceActor = {
-    Text = "Natsuki Matsumoto"
+    Text = "Matsumoto Nanami"
   },
   AwakerConfig_130901_Weight = {
     Text = "Antropometria non applicabile"
@@ -166,7 +155,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_141302_Title = {Text = "Pontos"},
   AwakerConfig_141302_VoiceActor = {
-    Text = "Junichi Suwabe"
+    Text = "Suwabe Junichi"
   },
   AwakerConfig_141302_Weight = {
     Text = "Impossibile da misurare"
@@ -203,7 +192,7 @@ local Text_AwakerConfig = readonly({
     Text = "Lotan: Cetarcon"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "Miharu Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_145363_Weight = {
     Text = "30 tonnellate"
@@ -224,8 +213,76 @@ local Text_AwakerConfig = readonly({
     Text = "Tinct: Vespera"
   },
   AwakerConfig_147397_VoiceActor = {
-    Text = "Mika Okamoto"
+    Text = "Okamoto Mika"
   },
+  AwakerConfig_148578_Age = {Text = "5 maggio"},
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·Un tempo cavaliere morto in amaro risentimento, un fango oscuro e incontrollabile ribolle ancora dentro di lui mentre combatte per le nuove cose che vale la pena proteggere.\n·Man mano che l'\"Ondata Oscura\" si accumula, i danni diventano sempre più formidabili, ma il peso che porta diventa a sua volta sempre più gravoso; nei momenti critici, tutta l'\"Ondata Oscura\" viene convertita nel potere della protezione.\n·In questa fase, Giuramento Infranto·Ogier verrà schierato al Livello 50, Livello Abilità 5 e Illuminare 3. All'inizio di ogni turno, pesca 3 carte, ottieni 3 Arithmetica e tutti i Risvegliatori ottengono 20 Aliemus."
+  },
+  AwakerConfig_148578_Gender = {Text = "Maschio"},
+  AwakerConfig_148578_Height = {Text = "?"},
+  AwakerConfig_148578_Introduction = {
+    Text = "Non dare ascolto ai Suoi sussurri ammalianti, poiché Esso ti condurrà dritto all'inferno. Il sentiero ora si divide davanti a te: massacrare o proteggere. La risposta risiede nel tuo cuore."
+  },
+  AwakerConfig_148578_Name = {
+    Text = "Genesi: Ogier"
+  },
+  AwakerConfig_148578_Painter = {
+    Text = "Suggested Translation"
+  },
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "Ancora una volta, il cavaliere leva scudo e lancia contro l'ombra invincibile. Conquisterà la gloria—o la morte."
+  },
+  AwakerConfig_148578_Title = {
+    Text = "Genesi: Ogier"
+  },
+  AwakerConfig_148578_VoiceActor = {Text = "Otowa Rina"},
+  AwakerConfig_148578_Weight = {Text = "?"},
+  AwakerConfig_151844_Age = {
+    Text = "22 febbraio"
+  },
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "Una strega pigra ed erudita, che prepara pozioni dai vari effetti per aiutare gli alleati o ostacolare i nemici. Tuttavia, dopo ogni azione si addormenta per qualche istante.\nMinaccia o fai del male a chi le è caro, e questa strega solitamente indifferente scatenerà un potere terrificante. Nessun nemico che affronti la sua ira ne esce illeso.\nIn questa fase, porterai Vivian in battaglia al Livello 50, con Livello abilità 5 e Illuminare 3. All'inizio della battaglia, ottieni 300 STR. A ogni turno, pesca 2 carte aggiuntive e ottieni 2 Arithmetica."
+  },
+  AwakerConfig_151844_Gender = {Text = "Femmina"},
+  AwakerConfig_151844_Introduction = {
+    Text = "Non disturbare mai il sonno di una strega, o scatenerà su di te una furia irresistibile."
+  },
+  AwakerConfig_151844_Name = {Text = "Vivian"},
+  AwakerConfig_151844_Painter = {
+    Text = "Suggested Translation"
+  },
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "Arriva una catastrofe che non lascerà nessuno in vita? Va bene, va bene... prima lasciala dormire ancora un po'..."
+  },
+  AwakerConfig_151844_Title = {Text = "Vivian"},
+  AwakerConfig_151844_VoiceActor = {
+    Text = "Yuduki Kazuka"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "<Italic:Shh...>"
+  },
+  AwakerConfig_153811_Age = {Text = "?"},
+  AwakerConfig_153811_Gender = {Text = "Maschio"},
+  AwakerConfig_153811_Gi = {Text = "?"},
+  AwakerConfig_153811_Height = {Text = "?"},
+  AwakerConfig_153811_Introduction = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  AwakerConfig_153811_Name = {
+    Text = "Tulu: Re Divino"
+  },
+  AwakerConfig_153811_Painter = {
+    Text = "Suggested Translation"
+  },
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
+  AwakerConfig_153811_Title = {
+    Text = "Tulu: Re Divino"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "Maruna"},
+  AwakerConfig_153811_Weight = {Text = "?"},
   AwakerConfig_15560_Age = {Text = "28 ottobre"},
   AwakerConfig_15560_AwakerIntroduction = {
     Text = "Tramite il Risveglio e le Carte di comando, puoi accumulare rapidamente <RetaliateIconKeywords:Contatore>. Maggiore è il Danno inflitto, più <RetaliateIconKeywords:Contatore> otterrai.\nPiù alto è il tuo <RetaliateIconKeywords:Contatore> attuale, maggiore sarà il Danno ad Area causato dall'Esaltazione. Se è presente un solo nemico, l'Esaltazione infliggerà anche un'istanza aggiuntiva di Danno.\nIn questa fase, Pandia si unirà alla battaglia al Livello 50, con Livello Abilità 5 e 3 livelli di Illuminazione. I nemici otterranno un Potenziamento al primo turno."
@@ -247,7 +304,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15560_Title = {Text = "Pandia"},
   AwakerConfig_15560_VoiceActor = {
-    Text = "Yuki Tachibana"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15562_Age = {Text = "31 gennaio"},
   AwakerConfig_15562_AwakerIntroduction = {
@@ -269,7 +326,7 @@ local Text_AwakerConfig = readonly({
     Text = "Nelle sue scarpette da punta rotanti, sogni e odio danzano con una fiamma ciano."
   },
   AwakerConfig_15562_Title = {Text = "Liz"},
-  AwakerConfig_15562_VoiceActor = {Text = "Yuka Aoike"},
+  AwakerConfig_15562_VoiceActor = {Text = "Aoike Yuka"},
   AwakerConfig_15562_Weight = {Text = "?"},
   AwakerConfig_15563_Age = {Text = "20 agosto"},
   AwakerConfig_15563_AwakerIntroduction = {
@@ -292,7 +349,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15563_Title = {Text = "Tulu"},
   AwakerConfig_15563_VoiceActor = {
-    Text = "Miharu Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15563_Weight = {Text = "70,5lbs"},
   AwakerConfig_15564_Age = {Text = "20 maggio"},
@@ -316,7 +373,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15564_Title = {Text = "Golia"},
   AwakerConfig_15564_VoiceActor = {
-    Text = "Akitsugu Kinoshita"
+    Text = "Kinoshita Akitsugu"
   },
   AwakerConfig_15564_Weight = {Text = "?"},
   AwakerConfig_15565_Age = {Text = "29 luglio"},
@@ -363,7 +420,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15566_Title = {Text = "Celeste"},
   AwakerConfig_15566_VoiceActor = {
-    Text = "Momoko Fujisaki"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15566_Weight = {Text = "?"},
   AwakerConfig_15567_Age = {
@@ -415,7 +472,7 @@ local Text_AwakerConfig = readonly({
     Text = "Ramona: Consunta dal tempo"
   },
   AwakerConfig_15568_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15569_Age = {Text = "21 marzo"},
   AwakerConfig_15569_Characteristic = {
@@ -434,7 +491,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15569_Title = {Text = "Lotan"},
   AwakerConfig_15569_VoiceActor = {
-    Text = "Miharu Miyazono"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15570_Age = {Text = "11 gennaio"},
   AwakerConfig_15570_Characteristic = {
@@ -453,7 +510,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15570_Title = {Text = "Doll"},
   AwakerConfig_15570_VoiceActor = {
-    Text = "Kayo Uotani"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15571_Age = {
     Text = "9 settembre"
@@ -478,7 +535,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15571_Title = {Text = "Karen"},
   AwakerConfig_15571_VoiceActor = {
-    Text = "Yukino Ninomiya"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15572_Age = {Text = "1 aprile"},
   AwakerConfig_15572_AwakerIntroduction = {
@@ -499,9 +556,7 @@ local Text_AwakerConfig = readonly({
     Text = "La sua magia ruba l'anima, ma ciò che esegue è ben più di un semplice trucco."
   },
   AwakerConfig_15572_Title = {Text = "Casiah"},
-  AwakerConfig_15572_VoiceActor = {
-    Text = "Rin Shichio"
-  },
+  AwakerConfig_15572_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15573_Age = {Text = "8 giugno"},
   AwakerConfig_15573_Characteristic = {
     Text = "Danno a colpi multipli    Penetrazione armatura"
@@ -520,7 +575,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15573_Title = {Text = "Aurita"},
   AwakerConfig_15573_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15574_Age = {Text = "7 marzo"},
   AwakerConfig_15574_AwakerIntroduction = {
@@ -543,7 +598,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15574_Title = {Text = "Tintura"},
   AwakerConfig_15574_VoiceActor = {
-    Text = "Mika Okamoto"
+    Text = "Okamoto Mika"
   },
   AwakerConfig_15575_Age = {Text = "8 aprile"},
   AwakerConfig_15575_AwakerIntroduction = {
@@ -565,7 +620,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15575_Title = {Text = "Faros"},
   AwakerConfig_15575_VoiceActor = {
-    Text = "Momoko Fujisaki"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15575_Weight = {Text = "?"},
   AwakerConfig_15576_Age = {
@@ -596,7 +651,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15576_Weight = {Text = "92,5lbs"},
   AwakerConfig_15577_Age = {Text = "7 marzo"},
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "Esaltazione può fornire Resistenza permanente alla tua squadra.\nDopo aver attivato la Resistenza, sia la DIF che la Guarigione verranno potenziate.\nRisveglio e Carte di comando possono entrambi ottenere un significativo Contrattacco e indebolire la <PowerIconKeywords:FOR> dei nemici, fornendo un vantaggio contro nemici multipli e colpi multipli.\nIn questo livello, Faint si unirà alla battaglia al Livello 50, con Livello Abilità 5 e Illuminazione 3. Ogni turno, guadagnerà 30 <EmbryoFusionIconKeywords:Fusione Embrionale> e 10 Aliemus. I nemici riceveranno Potenziare nei primi due turni."
+    Text = "Esaltazione può conferire a tutta la tua squadra Resistenza permanente. Una volta attivata la Resistenza, le sue capacità difensive e di cura vengono potenziate.\nSia il Risveglio che le Carte di comando possono ottenere un notevole Contrattacco e ridurre la <PowerIconKeywords:FOR> dei nemici, offrendoti un vantaggio contro gruppi di nemici e attacchi a colpi multipli.\nIn questa fase, porterai in battaglia Faint a Livello 50, Livello abilità 5, Illuminare 3. Ogni turno, otterrà 30 <EmbryoFusionIconKeywords:Fusione Embrionale> e 10 Aliemus. I nemici riceveranno Potenziare nei primi due turni."
   },
   AwakerConfig_15577_Characteristic = {
     Text = "Resistenza  Rubare Potere"
@@ -650,9 +705,7 @@ local Text_AwakerConfig = readonly({
     Text = "Persino le ombre della memoria possono evocare la terribile maledizione."
   },
   AwakerConfig_15579_Title = {Text = "Winkle"},
-  AwakerConfig_15579_VoiceActor = {
-    Text = "Rin Shichio"
-  },
+  AwakerConfig_15579_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15580_Age = {Text = "7 dicembre"},
   AwakerConfig_15580_AwakerIntroduction = {
     Text = "Accumula rapidamente <IntoxicationIconKeywords:Veleno> sui nemici usando le Carte di comando, poi attiva l'effetto di <IntoxicationIconKeywords:Veleno> del nemico con l'Esaltazione per infliggere DAN massicci.\nI DAN e il Veleno di \"Marea Notturna\" aumenteranno man mano che giochi Carte sintomo.\nIl Veleno applicato dall'Esaltazione aumenterà a ogni utilizzo.\nIn questa battaglia, porta Nymphaea con un Livello di 50, Livello Abilità 5 e 3 livelli di Illuminare, e ottieni 3 Carte sintomo all'inizio della battaglia."
@@ -673,9 +726,7 @@ local Text_AwakerConfig = readonly({
     Text = "La ninfea mai sbocciata ritorna, infine, all'abbraccio del mare."
   },
   AwakerConfig_15580_Title = {Text = "Nymphaea"},
-  AwakerConfig_15580_VoiceActor = {
-    Text = "Ayato Shinkai"
-  },
+  AwakerConfig_15580_VoiceActor = {Text = "Shoji Ayu"},
   AwakerConfig_15581_Age = {Text = "15 giugno"},
   AwakerConfig_15581_AwakerIntroduction = {
     Text = "Possiede potenti abilità di Difesa che si rafforzano al calare dei PV.\nPiù dolore, più Follia; scatena FOR letale nelle situazioni disperate.\nIn questa missione, una Lily di livello 50 con Abilità livello 5 e Illuminazione 3 si unirà alla Battaglia."
@@ -696,10 +747,10 @@ local Text_AwakerConfig = readonly({
     Text = "\"Mamma... Dove sei?\""
   },
   AwakerConfig_15581_Title = {Text = "Lily"},
-  AwakerConfig_15581_VoiceActor = {Text = "Rika Seiei"},
+  AwakerConfig_15581_VoiceActor = {Text = "Mori Erika"},
   AwakerConfig_15582_Age = {Text = "2 luglio"},
   AwakerConfig_15582_AwakerIntroduction = {
-    Text = "Le Carte di comando possiedono effetti Rituale unici che convertono il \"Sacramento\" per potenziarle.\nUsare Esaltazione non solo concede più \"Sacramento\", ma produce anche effetti diversi in base alle tue Posture del tentacolo.\nLe tre abilità Risveglio si attivano in sequenza, ognuna offrendo effetti distinti, garantendo infine l'acquisizione continua della potente carta potenziamento \"Illusione del Regno Divino\".\nIn questa fase, Miryam e Aurita (Livello 50, Livello Abilità 5, Livello di Illuminazione 3) sono schierate. Limite Massima della Mano +2. Miryam inizia con 35 Aliemus e ottiene 20 Aliemus ogni turno."
+    Text = "Le Carte di comando possiedono effetti <O07CardKeyWord:Rituale> unici che convertono il <O07CardKeyWord2:\"Sacramento\"> per potenziarle.\nUsare Esaltazione non solo concede più <O07CardKeyWord2:\"Sacramento\">, ma produce anche effetti diversi in base alle tue Posture del tentacolo.\nLe tre abilità Risveglio si attivano in sequenza, ognuna offrendo effetti distinti, garantendo infine l'acquisizione continua della potente carta potenziamento \"Illusione del Regno Divino\".\nIn questa fase, Miryam e Aurita (Livello 50, Livello Abilità 5, Livello di Illuminazione 3) sono schierate. Limite Massima della Mano +2. Miryam inizia con 35 Aliemus e ottiene 20 Aliemus ogni turno."
   },
   AwakerConfig_15582_Characteristic = {
     Text = "Generazione Tentacolo    Supporto Aliemus"
@@ -718,7 +769,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15582_Title = {Text = "Miryam"},
   AwakerConfig_15582_VoiceActor = {
-    Text = "Hitomi Kitazaki"
+    Text = "Kitazaki Hitomi"
   },
   AwakerConfig_15583_Age = {
     Text = "14 febbraio"
@@ -743,7 +794,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15583_Title = {Text = "Horla"},
   AwakerConfig_15583_VoiceActor = {
-    Text = "Yuki Tachibana"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15584_Age = {Text = "9 febbraio"},
   AwakerConfig_15584_AwakerIntroduction = {
@@ -765,7 +816,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15584_Title = {Text = "Sorel"},
   AwakerConfig_15584_VoiceActor = {
-    Text = "Yukari Tamura"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15585_Age = {Text = "5 maggio"},
   AwakerConfig_15585_Characteristic = {
@@ -786,12 +837,10 @@ local Text_AwakerConfig = readonly({
     Text = "\"Non permetterò più che nessuno soffra.\""
   },
   AwakerConfig_15585_Title = {Text = "Ogier"},
-  AwakerConfig_15585_VoiceActor = {
-    Text = "Kanade Otonari"
-  },
+  AwakerConfig_15585_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15586_Age = {Text = "2 novembre"},
   AwakerConfig_15586_AwakerIntroduction = {
-    Text = "Wanda possiede potenti Abilità di Contatore ed effetti unici che attivano il Salto.\nGioca Carte per accumulare \"Esca Onirica\", poi consumala con flessibilità per potenziare le sue Abilità. Accumula Contatore per indebolire i nemici e aumentare il Danno.\nIn questa fase, verrà schierata \"Wanda\" (Livello 50, Livello Abilità 5, Livello di Illuminazione 3)."
+    Text = "Wanda possiede potenti Abilità di <RetaliateIconKeywords:Contrattacco> ed effetti unici che attivano il Salto.\nGioca Carte per accumulare \"Esca Onirica\", poi consumala con flessibilità per potenziare le sue Abilità. Accumula <RetaliateIconKeywords:Contrattacco> per indebolire i nemici e aumentare il Danno.\nIn questa fase, verrà schierata \"Wanda\" (Livello 50, Livello Abilità 5, Livello di Illuminazione 3)."
   },
   AwakerConfig_15586_Characteristic = {
     Text = "Contrattacco elevato, Attivare Salto"
@@ -810,7 +859,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15586_Title = {Text = "Wanda"},
   AwakerConfig_15586_VoiceActor = {
-    Text = "Mariko Honda"
+    Text = "Honda Mariko"
   },
   AwakerConfig_15587_Age = {
     Text = "25 dicembre"
@@ -858,7 +907,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15588_Title = {Text = "Alva"},
   AwakerConfig_15588_VoiceActor = {
-    Text = "Yukino Ninomiya"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15589_Age = {
     Text = "22 dicembre"
@@ -910,7 +959,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15590_Title = {Text = "Daffodil"},
   AwakerConfig_15590_VoiceActor = {
-    Text = "Ami Koshimizu"
+    Text = "Koshimizu Ami"
   },
   AwakerConfig_15591_Age = {Text = "27 giugno"},
   AwakerConfig_15591_Characteristic = {
@@ -930,7 +979,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15591_Title = {Text = "Aigis"},
   AwakerConfig_15591_VoiceActor = {
-    Text = "Ayano Yamamoto"
+    Text = "Yamamoto Ayano"
   },
   AwakerConfig_15592_Age = {Text = "31 ottobre"},
   AwakerConfig_15592_AwakerIntroduction = {
@@ -952,9 +1001,7 @@ local Text_AwakerConfig = readonly({
     Text = "Oltre a essere gentile e bella, anche l'incisività e l'aggressività fanno parte dell'arte."
   },
   AwakerConfig_15592_Title = {Text = "Sanga"},
-  AwakerConfig_15592_VoiceActor = {
-    Text = "Kanade Otonari"
-  },
+  AwakerConfig_15592_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15593_Age = {Text = "1 gennaio"},
   AwakerConfig_15593_AwakerIntroduction = {
     Text = "\"Raduno dei Topi\" consuma Arithmetica per generare <DerivativeCardKeywords_12:\"Impatto dello Sciame\">. Più Arithmetica viene consumata, maggiore è il numero di colpi, permettendo danni elevati accumulando Arithmetica.\nOgni volta che giochi \"Prendetelo! Brown!\", sia \"Prendetelo! Brown!\" che <DerivativeCardKeywords_12:\"Impatto dello Sciame\"> infliggono Danni aumentati.\nEsaltazione e Risveglio possono aumentare il Tasso Crit. e il Danno Crit. di Jenkin, potenziando ulteriormente il suo output di danni.\nIn questa fase, porta una Jenkin di livello 50 con Abilità al livello 5 e Illuminare 3, ricevendo 1 <DerivativeCardKeywords_4:\"Intuizione\"> per turno, mentre il nemico è potenziato al primo turno."
@@ -997,7 +1044,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15594_Title = {Text = "Caecus"},
   AwakerConfig_15594_VoiceActor = {
-    Text = "Keigo Hoshino"
+    Text = "Hoshino Keigo"
   },
   AwakerConfig_15594_Weight = {Text = "114,6lbs"},
   AwakerConfig_15595_Age = {
@@ -1019,11 +1066,11 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15595_Title = {Text = "Ramona"},
   AwakerConfig_15595_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15596_Age = {Text = "19 aprile"},
   AwakerConfig_15596_AwakerIntroduction = {
-    Text = "Thais vanta l'Abilità unica di copiare Carte, e le Carte copiate hanno un Costo di Arithmetica ridotto.\nAll'attivazione del Risveglio, ottieni Rampollo della Purezza. Quando consumato dall'Esaltazione dei personaggi Caro, attiva l'Effetto divorante due volte. Quando si scatena il Seguito, converti \"Embrione\" in Rampollo della Purezza.\nIn questa fase, schierai il Risvegliatore \"Thais\" e \"Ramona\" (Livello 50, Livello Abilità 5, Livello di Illuminazione 3), insieme al Seguito Piccolo Desiderio."
+    Text = "Thais vanta l'Abilità unica di copiare Carte, inclusi <DerivativeCardKeywords_10:Figlio della Purezza> e <DerivativeCardKeywords_2:Cuore Puro>, e le Carte copiate hanno un Costo di Arithmetica ridotto.\nAll'attivazione del Risveglio, ottieni Rampollo della Purezza. Quando consumato dall'Esaltazione dei personaggi Caro, attiva l'Effetto divorante due volte. Quando si scatena il Seguito, converti \"Embrione\" in Rampollo della Purezza.\nIn questa fase, schierai il Risvegliatore \"Thais\" e \"Ramona\" (Livello 50, Livello Abilità 5, Livello di Illuminazione 3), insieme al Seguito Piccolo Desiderio."
   },
   AwakerConfig_15596_Characteristic = {
     Text = "Copia carta Rifornimento Aliemus"
@@ -1042,7 +1089,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15596_Title = {Text = "Thais"},
   AwakerConfig_15596_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15597_Age = {Text = "28 giugno"},
   AwakerConfig_15597_AwakerIntroduction = {
@@ -1087,7 +1134,9 @@ local Text_AwakerConfig = readonly({
     Text = "Non si lascia mai sfuggire un'occasione per annientare i suoi nemici."
   },
   AwakerConfig_15598_Title = {Text = "Uvhash"},
-  AwakerConfig_15598_VoiceActor = {Text = "Morita Eon"},
+  AwakerConfig_15598_VoiceActor = {
+    Text = "Morita Kaito"
+  },
   AwakerConfig_15599_Age = {Text = "30 maggio"},
   AwakerConfig_15599_AwakerIntroduction = {
     Text = "Accumulo unico di Fornace Cremisi da Carte di comando, HP e persino dai danni nemici.\nPuò convertire in modo flessibile il recupero della Fornace in Scudi o Danni consistenti.\nIn questa missione, un Salvador di livello 50 con livello abilità 5 e Illuminare 3 si unirà al gruppo, iniziando con il 50% di Prob. Critico, ottenendo 20 Aliemus ogni turno, ma i nemici ricevono 150 FOR temporanea nei primi due turni."
@@ -1131,7 +1180,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15600_Title = {Text = "Agrippa"},
   AwakerConfig_15600_VoiceActor = {
-    Text = "Asuna Ishikawa"
+    Text = "Ishikawa Anna"
   },
   AwakerConfig_15601_Age = {Text = "19 luglio"},
   AwakerConfig_15601_AwakerIntroduction = {
@@ -1182,7 +1231,7 @@ local Text_AwakerConfig = readonly({
     Text = "Doll: Inferno"
   },
   AwakerConfig_15602_VoiceActor = {
-    Text = "Kayo Uotani"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15602_Weight = {Text = "89,9lbs"},
   AwakerConfig_15603_Age = {
@@ -1204,7 +1253,7 @@ local Text_AwakerConfig = readonly({
     Text = "La biblioteca più vasta di Mythag non risiede in un edificio, ma nella sua mente."
   },
   AwakerConfig_15603_Title = {Text = "Erica"},
-  AwakerConfig_15603_VoiceActor = {Text = "Miura Koki"},
+  AwakerConfig_15603_VoiceActor = {Text = "Miura Saki"},
   AwakerConfig_15604_Age = {Text = "6 giugno"},
   AwakerConfig_15604_AwakerIntroduction = {
     Text = "L'Esaltazione e le Abilità di Ryker producono risultati casuali; migliore è la tua fortuna, maggiori saranno le ricompense.\nIl Risveglio concede o permette di selezionare potenziamenti per \"Eredità del Caos\".\nIn questa fase, Ryker e Lotan saranno schierati al Livello 50, Livello Abilità 5, Livello di Illuminazione 3. Ryker possiede inizialmente un bonus del 25% al Tasso di Critico, tutte le Reliquie di \"Eredità del Caos\" e un set aggiuntivo di Carte. Il nemico riceve un Potenziamento Temporaneo nel primo turno."
@@ -1251,7 +1300,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54116_Title = {Text = "Tawil"},
   AwakerConfig_54116_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_54116_Weight = {Text = "???"},
   AwakerConfig_54117_Age = {
@@ -1273,17 +1322,17 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_54117_Title = {Text = "Hameln"},
   AwakerConfig_54117_VoiceActor = {
-    Text = "Nomiyasu Kazama"
+    Text = "Nomiya Kazunori"
   },
   AwakerConfig_77911_Age = {Text = "?"},
   AwakerConfig_77911_Gender = {Text = "Femmina"},
   AwakerConfig_77911_Gi = {Text = "?"},
   AwakerConfig_77911_Height = {Text = "?"},
-  AwakerConfig_77911_Name = {Text = "Avvoltoio"},
+  AwakerConfig_77911_Name = {Text = "Vulture"},
   AwakerConfig_77911_Painter = {
     Text = "Suggested Translation"
   },
-  AwakerConfig_77911_Title = {Text = "Avvoltoio"},
+  AwakerConfig_77911_Title = {Text = "Vulture"},
   AwakerConfig_77911_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77911_Weight = {Text = "?"},
   AwakerConfig_77913_Age = {Text = "30 agosto"},
@@ -1303,7 +1352,7 @@ local Text_AwakerConfig = readonly({
     Text = "Lei è il sole che non tramonta mai, e la sua luce porta soltanto un'eguale morte a tutti."
   },
   AwakerConfig_77913_Title = {Text = "Kathigu-Ra"},
-  AwakerConfig_77913_VoiceActor = {Text = "Yuko Toba"},
+  AwakerConfig_77913_VoiceActor = {Text = "Toba Yuko"},
   AwakerConfig_77913_Weight = {Text = "135 kg"},
   AwakerConfig_77914_Age = {Text = "?"},
   AwakerConfig_77914_Gender = {Text = "Femmina"},
@@ -1337,7 +1386,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77917_Title = {Text = "Pollux"},
   AwakerConfig_77917_VoiceActor = {
-    Text = "Mitsuaki Aizawa"
+    Text = "Aizawa Mitsuaki"
   },
   AwakerConfig_77917_Weight = {Text = "141 kg"},
   AwakerConfig_77918_Age = {Text = "24-Mag"},
@@ -1357,7 +1406,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77918_Title = {Text = "Arachne"},
   AwakerConfig_77918_VoiceActor = {
-    Text = "Ōnishi Saori"
+    Text = "Onishi Saori"
   },
   AwakerConfig_77918_Weight = {Text = "135 kg"},
   AwakerConfig_77921_Age = {Text = "27-Apr"},
@@ -1418,7 +1467,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77923_Title = {Text = "Castor"},
   AwakerConfig_77923_VoiceActor = {
-    Text = "Shinya Kato"
+    Text = "Kato Shinya"
   },
   AwakerConfig_77924_Age = {Text = "?"},
   AwakerConfig_77924_Gender = {Text = "Femmina"},
@@ -1488,28 +1537,13 @@ In questa fase, un Pickman di livello 50 entra in battaglia al fianco di Lotan, 
   AwakerConfig_77928_Gender = {Text = "Femmina"},
   AwakerConfig_77928_Gi = {Text = "?"},
   AwakerConfig_77928_Height = {Text = "?"},
-  AwakerConfig_77928_Name = {Text = "Aforgomon"},
+  AwakerConfig_77928_Name = {Text = "Yafagomon"},
   AwakerConfig_77928_Painter = {
     Text = "Suggested Translation"
   },
-  AwakerConfig_77928_Title = {Text = "Aforgomon"},
+  AwakerConfig_77928_Title = {Text = "Yafagomon"},
   AwakerConfig_77928_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77928_Weight = {Text = "?"},
-  AwakerConfig_78754_Age = {Text = "?"},
-  AwakerConfig_78754_Gender = {Text = "Femmina"},
-  AwakerConfig_78754_Gi = {Text = "?"},
-  AwakerConfig_78754_Height = {Text = "?"},
-  AwakerConfig_78754_Name = {
-    Text = "Tulu: Re Divino"
-  },
-  AwakerConfig_78754_Painter = {
-    Text = "Suggested Translation"
-  },
-  AwakerConfig_78754_Title = {
-    Text = "Tulu: Re Divino"
-  },
-  AwakerConfig_78754_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_78754_Weight = {Text = "?"},
   AwakerConfig_78840_Age = {Text = "?"},
   AwakerConfig_78840_Characteristic = {
     Text = "Cerca Carte    Danno Multi-Colpo"
@@ -1527,7 +1561,7 @@ In questa fase, un Pickman di livello 50 entra in battaglia al fianco di Lotan, 
     Text = "Gatto del Campus di Mythag"
   },
   AwakerConfig_78840_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78840_Weight = {Text = "?"},
   AwakerConfig_78841_Age = {Text = "?"},
@@ -1547,7 +1581,7 @@ In questa fase, un Pickman di livello 50 entra in battaglia al fianco di Lotan, 
     Text = "Gatto del Campus di Mythag"
   },
   AwakerConfig_78841_VoiceActor = {
-    Text = "Ai Yamamoto"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78841_Weight = {Text = "?"},
   AwakerConfig_94450_Age = {
@@ -1572,26 +1606,6 @@ In questa fase, un Pickman di livello 50 entra in battaglia al fianco di Lotan, 
   AwakerConfig_94450_VoiceActor = {
     Text = "Hasegawa Ikumi"
   },
-  AwakerConfig_94451_Age = {Text = "5 maggio"},
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·Un tempo cavaliere morto in amaro risentimento, un fango oscuro e incontrollabile ribolle ancora dentro di lui mentre combatte per le nuove cose che vale la pena proteggere.\n·Man mano che l'\"Ondata Oscura\" si accumula, i danni diventano sempre più formidabili, ma il peso che porta diventa a sua volta sempre più gravoso; nei momenti critici, tutta l'\"Ondata Oscura\" viene convertita nel potere della protezione.\n·In questa fase, Giuramento Infranto·Ogier verrà schierato al Livello 50, Livello Abilità 5 e Illuminare 3. All'inizio di ogni turno, pesca 3 carte, ottieni 3 Arithmetica e tutti i Risvegliatori ottengono 20 Aliemus."
-  },
-  AwakerConfig_94451_Gender = {Text = "Maschio"},
-  AwakerConfig_94451_Height = {Text = "?"},
-  AwakerConfig_94451_Introduction = {
-    Text = "Un cavaliere che un tempo perse tutto — avendo portato il peso di tutti i suoi peccati, ha giurato nuovamente il suo voto di protezione."
-  },
-  AwakerConfig_94451_Name = {
-    Text = "Genesi: Ogier"
-  },
-  AwakerConfig_94451_Painter = {
-    Text = "Suggested Translation"
-  },
-  AwakerConfig_94451_Title = {
-    Text = "Genesi: Ogier"
-  },
-  AwakerConfig_94451_VoiceActor = {Text = "Maruna"},
-  AwakerConfig_94451_Weight = {Text = "?"},
   AwakerConfig_95786_Age = {
     Text = "20 novembre"
   },
@@ -1612,7 +1626,7 @@ In questa fase, un Pickman di livello 50 entra in battaglia al fianco di Lotan, 
   },
   AwakerConfig_95786_Title = {Text = "Doresain"},
   AwakerConfig_95786_VoiceActor = {
-    Text = "Takehito Koyasu"
+    Text = "Koyasu Takehito"
   },
   AwakerConfig_95786_Weight = {Text = "137 kg"}
 })

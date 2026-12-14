@@ -49,8 +49,7 @@ function BattleStateDataClient:GetDescArg(index)
   local descPara = self.configData.DescPara or {}
   local argStr = descPara[index]
   if argStr then
-    do return self.GetFormulaValue, self end
-    return self.GetFormulaValue, self, argStr
+    return self:GetFormulaValue(argStr)
   end
   return 0
 end
@@ -77,8 +76,7 @@ function BattleStateDataClient:GetDesc()
     return CardDataUtils.GetWordEffectSkillName(wordEffectKey, wordEffectValue, awakerTid, bg.isPVP) or "-"
   end)
   if not self.state.descArgs then
-    do return self.GetStateFormula, self end
-    return self.GetStateFormula, self, str, nil, nil
+    return self:GetStateFormula(str)
   end
   if self.state.mergeConfigData and self.state.descArgs.curValues then
     self.state.descArgs.curValues[1] = self.state.layer
@@ -89,18 +87,15 @@ function BattleStateDataClient:GetDesc()
 end
 
 function BattleStateDataClient:ReplaceStateTextArgs(str)
-  do return StateDataUtils.ReplaceStatusApplierText, str end
-  return StateDataUtils.ReplaceStatusApplierText, str, self.state
+  return StateDataUtils.ReplaceStatusApplierText(str, self.state)
 end
 
 function BattleStateDataClient:GetBuffName()
   local str = LT.Text(self.configData.Name)
   if not self.state.nameArgs then
-    do return self.GetStateFormula, self end
-    return self.GetStateFormula, self, str, nil
+    return self:GetStateFormula(str)
   end
-  do return CardDataUtils.ReplaceDescArgs, str, self.state.nameArgs end
-  return CardDataUtils.ReplaceDescArgs, str, self.state.nameArgs, self.configData.Name
+  return CardDataUtils.ReplaceDescArgs(str, self.state.nameArgs, self.configData.Name)
 end
 
 function BattleStateDataClient:GetBaseArgs()
@@ -110,6 +105,10 @@ function BattleStateDataClient:GetBaseArgs()
   if stateCfg.StatePara and next(stateCfg.StatePara) ~= nil then
     local stateParas = cmdParser:GetValueByCmdList(stateCfg.StatePara)
     for i, v in ipairs(stateParas) do
+      baseArgs["StateArg" .. i] = v
+    end
+  elseif self.state.stateParams and nil ~= next(self.state.stateParams) then
+    for i, v in ipairs(self.state.stateParams) do
       baseArgs["StateArg" .. i] = v
     end
   end
@@ -145,13 +144,11 @@ function BattleStateDataClient:GetStateFormula(str)
 end
 
 function BattleStateDataClient:GetBuffTypeDesc()
-  do return LT.Text end
-  return LT.Text, "Buff_Tips_Buff"
+  return LT.Text("Buff_Tips_Buff")
 end
 
 function BattleStateDataClient:GetLifeText()
-  do return LT.Textf, "Battle_State_Layer", bc.NumberToK(math.ceil(self.state.layer)) end
-  return LT.Textf, "Battle_State_Layer", bc.NumberToK(math.ceil(self.state.layer))
+  return LT.Textf("Battle_State_Layer", bc.NumberToK(math.ceil(self.state.layer)))
 end
 
 function BattleStateDataClient:ShowJudgement()
@@ -159,8 +156,7 @@ function BattleStateDataClient:ShowJudgement()
     return true
   end
   local cmdParser = self:GetCmdParser()
-  do return cmdParser.GetValueByCmd, cmdParser end
-  return cmdParser.GetValueByCmd, cmdParser, self.configData.ShowJudgement
+  return cmdParser:GetValueByCmd(self.configData.ShowJudgement)
 end
 
 return BattleStateDataClient

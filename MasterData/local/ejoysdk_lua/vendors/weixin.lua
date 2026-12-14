@@ -458,11 +458,9 @@ function WX.supportAuth()
   local sdk_infos = UNI.get_sdk_infos()
   if sdk_infos and sdk_infos[CHANNEL] then
     if _ejoysdk.os() == "android" then
-      do return E.Sysinfo.is_app_install end
-      return E.Sysinfo.is_app_install, ANDROID_WX_PACKAGE_NAME
+      return E.Sysinfo.is_app_install(ANDROID_WX_PACKAGE_NAME)
     elseif _ejoysdk.os() == "ios" then
-      do return E.Sysinfo.is_app_install end
-      return E.Sysinfo.is_app_install, "weixin://"
+      return E.Sysinfo.is_app_install("weixin://")
     end
   end
   return false

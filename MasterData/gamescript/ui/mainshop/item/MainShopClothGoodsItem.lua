@@ -12,12 +12,10 @@ function MainShopClothGoodsItem:_OnBindShopItemIcon()
     return itemCfg.SpIcon or itemCfg.Icon
   end)
   self.binder:BindToImage(self.ui.Image_Quality, function()
-    do return AwakerSkinCfgUtils.GetSkinShopQualityImage end
-    return AwakerSkinCfgUtils.GetSkinShopQualityImage, skinTid
+    return AwakerSkinCfgUtils.GetSkinShopQualityImage(skinTid)
   end)
   self.binder:BindToImage(self.ui.Image_SkinQuality, function()
-    do return AwakerSkinCfgUtils.GetSkinShopQualityBottomImage end
-    return AwakerSkinCfgUtils.GetSkinShopQualityBottomImage, skinTid
+    return AwakerSkinCfgUtils.GetSkinShopQualityBottomImage(skinTid)
   end)
 end
 

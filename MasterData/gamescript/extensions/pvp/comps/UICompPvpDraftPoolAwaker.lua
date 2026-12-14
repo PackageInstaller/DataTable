@@ -2,13 +2,11 @@ local UICompPvpDraftPoolAwaker, _ = NewViewComponent("UICompPvpDraftPoolAwaker",
 
 function UICompPvpDraftPoolAwaker:_GetCollectImage()
   local awakerTid = PvpCollectCfgUtils.GetCollectAwakerTid(self._collectionTid)
-  do return AwakerCfgUtils.GetCfgField, "PVPCardIcon" end
-  return AwakerCfgUtils.GetCfgField, "PVPCardIcon", awakerTid
+  return AwakerCfgUtils.GetCfgField("PVPCardIcon", awakerTid)
 end
 
 function UICompPvpDraftPoolAwaker:_GetAwakerTid()
-  do return PvpCollectCfgUtils.GetCollectAwakerTid end
-  return PvpCollectCfgUtils.GetCollectAwakerTid, self._collectionTid
+  return PvpCollectCfgUtils.GetCollectAwakerTid(self._collectionTid)
 end
 
 function UICompPvpDraftPoolAwaker:_GetCollectName()
@@ -20,8 +18,7 @@ function UICompPvpDraftPoolAwaker:_GetCollectName()
   if not awakerTid then
     return
   end
-  do return AwakerDataUtils.GetAwakerName end
-  return AwakerDataUtils.GetAwakerName, awakerTid
+  return AwakerDataUtils.GetAwakerName(awakerTid)
 end
 
 function UICompPvpDraftPoolAwaker:_RefreshQualityBg()
@@ -30,8 +27,7 @@ function UICompPvpDraftPoolAwaker:_RefreshQualityBg()
 end
 
 function UICompPvpDraftPoolAwaker:_IsCanNotSelect()
-  do return PvpDraftModel.Instance.IsAwakerCanNotSelect, PvpDraftModel.Instance end
-  return PvpDraftModel.Instance.IsAwakerCanNotSelect, PvpDraftModel.Instance, self._collectionTid
+  return PvpDraftModel.Instance:IsAwakerCanNotSelect(self._collectionTid)
 end
 
 return UICompPvpDraftPoolAwaker

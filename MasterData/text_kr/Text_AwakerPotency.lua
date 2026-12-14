@@ -42,7 +42,7 @@ local Text_AwakerPotency = readonly({
     Text = "미래를 열어가르다"
   },
   AwakerPotency_122475_PotencyDesc = {
-    Text = "피해 횟수 +1, 이번 전투에서 「죽음 저항」 1회 발동 시마다 추가 +1. 다음에 사용하는 「폭풍 충돌」의 기본 행동력 소모를 0으로 변경. 이번 전투에서 첫 번째 발동이라면, 추가로 전체 적을 「실타래신」 시킨다."
+    Text = "피해 횟수가 1회 증가하고, 해당 전투에서 「죽음 저항」이 1회 발동할 때마다, 추가로 1회 증가합니다. 다음으로 사용하는 「샤이닝☆크러시」의 행동력 소비를 0으로 변경합니다. 각 전투에서 처음 사용했을 경우, 추가로 모든 적을 「실신」시킵니다."
   },
   AwakerPotency_122475_PotencyName = {
     Text = "토네이도 세계 대붕괴☆!"
@@ -57,7 +57,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_122479_PotencyDesc = {
-    Text = "영지 깨어남 「안개 속의 유적」이 강화된다. 사용 시 추가로 임시 「인간 폭파」 1장을 생성하며, 해당 「인간 폭파」 2장의 행동력 소모가 0으로 변한다. 무셰트의 특성 「극적인 만남」의 매 턴 발동 횟수 상한이 5로 증가한다."
+    Text = "영지각성 「무경유맥」이 강화됩니다. 사용 시 추가로 임시 「인간 폭파」 1장을 생성하며 이 2장의 「인간 폭파」의 행동력 소모가 0이 됩니다. 모샤의 천부 「극적인 해후」의 매 라운드 발동 횟수 상한이 5로 증가합니다."
   },
   AwakerPotency_122479_PotencyName = {
     Text = "인격 심화"
@@ -69,7 +69,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_125349_PotencyDesc = {
-    Text = "영지깨어남 「불몽향의 주인」이 강화되어, 「치취」 상한이 15로 증가하고, 쉬가 매 라운드 처음 사용하는 지령 카드가 추가로 1회 더 발동합니다."
+    Text = "영지각성 「불몽향의 주인」이 강화되어, 「치취」 상한이 15로 증가하고, 쉬가 매 라운드 처음 사용하는 지령 카드가 추가로 1회 더 발동합니다."
   },
   AwakerPotency_125349_PotencyName = {
     Text = "인격 심화"
@@ -123,13 +123,13 @@ local Text_AwakerPotency = readonly({
     Text = "부채와 낫"
   },
   AwakerPotency_13057_PotencyDesc = {
-    Text = "영지깨어남 「자아 봉쇄」가 강화되어, 사용 시 즉시 광기가 가장 낮은 다른 깨어남체에게 광기 80을 부여합니다."
+    Text = "영지각성 「자아 봉쇄」가 강화되어, 사용 시 즉시 광기가 가장 낮은 다른 각성체에게 광기 80을 부여합니다."
   },
   AwakerPotency_13057_PotencyName = {
     Text = "이탈자의 말"
   },
   AwakerPotency_13058_PotencyDesc = {
-    Text = "「준비 완료」반격 배율 +50%, 사용 후 자신이 손상 면역, 허약, 취약 1턴."
+    Text = "「준비 완료」의 고정 피해량이 50% 증가하고, 발동 후 1턴 동안 손상, 취약, 허약 상태에 면역이 된다."
   },
   AwakerPotency_13058_PotencyName = {
     Text = "흐릿한 꿈"
@@ -141,7 +141,7 @@ local Text_AwakerPotency = readonly({
     Text = "다함께 놀자!"
   },
   AwakerPotency_13060_PotencyDesc = {
-    Text = "「등가교환」의 기본 치유량과 버린 카드 비례 치유량이 20% 상승하고, 카드를 1장 버릴 때마다 추가 치유량과 동일한 양의 방어막을 생성합니다."
+    Text = "「등가 교환」의 기본 HP 회복 및 카드 버리기 HP 회복 효과가 20% 증가하며, 카드를 1장 버릴 때마다 HP를 추가로 회복하고 동시에 동일한 양의 방어막을 획득한다."
   },
   AwakerPotency_13060_PotencyName = {
     Text = "죽음으로부터의 도피"
@@ -219,16 +219,16 @@ local Text_AwakerPotency = readonly({
     Text = "감싸안는 숲"
   },
   AwakerPotency_13081_PotencyDesc = {
-    Text = "「방어」사용 시, 히로의 임시 크리티컬 확률이 25% 상승합니다."
+    Text = "「기본 방어」 사용 시, 히로가 임시 크리티컬률을 25% 획득한다."
   },
   AwakerPotency_13081_PotencyName = {
     Text = "성자의 반신"
   },
   AwakerPotency_13082_PotencyDesc = {
-    Text = "「타격」 사용 시 머피의 공격력 [Arg1]%만큼 촉수 피해가 상승하고, 「방어」 사용 시 머피의 공격력 [Arg2]%만큼 촉수 피해가 상승합니다. (효과는 「타격」및 「방어」스킬 레벨에 따라 증가)"
+    Text = "「기본 타격」 사용 시 머피의 공격력의 [Arg1]%에 해당하는 촉수 피해를 획득하고, 「기본 방어」 사용 시 머피의 공격력의 [Arg2]%에 해당하는 촉수 피해를 획득한다. (효과는 「타격」 및 「방어」 레벨에 따라 증가)"
   },
   AwakerPotency_13082_PotencyName = {
-    Text = "떼어낼 수 없는 피"
+    Text = "씻을 수 없는 피"
   },
   AwakerPotency_13083_PotencyDesc = {
     Text = "「사라지는 마술!」로 카드가 1장 셔플될 때마다 카시아가 3 광기를 획득합니다."
@@ -249,7 +249,7 @@ local Text_AwakerPotency = readonly({
   },
   AwakerPotency_13086_PotencyName = {Text = "목격자"},
   AwakerPotency_13087_PotencyDesc = {
-    Text = "영지깨어남 「비취 영상」이 강화를 획득하여, 리즈가 3회 피해를 줄 때마다 리즈의 이번 전투 피해가 공격력의 15%만큼 추가로 증가합니다."
+    Text = "영지각성 「비취 영상」이 강화를 획득하여, 리즈가 3회 피해를 줄 때마다 리즈의 이번 전투 피해가 공격력의 15%만큼 추가로 증가합니다."
   },
   AwakerPotency_13087_PotencyName = {
     Text = "불타는 경례"
@@ -264,13 +264,13 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_130903_PotencyDesc = {
-    Text = "「심연! 소용돌이! 포!」가 HP가 가장 높은 적에게 주는 피해가 2배에서 3배로 증가하며, 소모한 광기 20마다 다른 깨어남체가 1 광기를 획득합니다."
+    Text = "「심연! 소용돌이! 포!」가 HP가 가장 높은 적에게 주는 피해가 2배에서 3배로 증가하며, 소모한 광기 20마다 다른 각성체가 1 광기를 획득합니다."
   },
   AwakerPotency_130903_PotencyName = {
     Text = "속박된 충동"
   },
   AwakerPotency_130904_PotencyDesc = {
-    Text = "「소용돌이! 발사!」는 목표 최대 HP의 0.5% 순수 피해도 가하며, 「심연! 소용돌이! 포!」 사용 후 영역 숙련 +50. 모스 자신, 명륜, 비밀 계약이 영역 숙련 1점을 보유할 때마다 「소용돌이! 발사!」가 목표 최대 HP의 0.005% 순수 피해를 추가로 가하며, 「심연! 소용돌이! 포!」 사용 후 영역 숙련 +0.5."
+    Text = "「소용돌이! 발사!」가 대상 최대 HP 0.5%만큼의 고정 피해를 추가로 입히고, 「심연! 소용돌이! 포!」 사용 후 영역 숙련이 50 증가한다. 모스 자신이 장착한 명륜 및 비밀계약의 영역 숙련 1마다, 「소용돌이! 탄! 발사!」가 대상 최대 HP 0.005%만큼의 고정 피해를 추가로 입히며, 「심연! 소용돌이! 포!」 사용 후 증가하는 영역 숙련이 0.5 증가한다."
   },
   AwakerPotency_130904_PotencyName = {
     Text = "끝없는 조수"
@@ -330,7 +330,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13093_PotencyDesc = {
-    Text = "영지깨어남 「비호의 힘」이 강화를 획득하여, 「불사의 극락조」 소생 발동 시 즉시 힐레스트 공격력의 150%에 해당하는 임시 촉완 피해를 획득하며, 보스전에서 효과가 2배가 됩니다."
+    Text = "영지각성 「비호의 힘」이 강화를 획득하여, 「불사의 극락조」 소생 발동 시 즉시 힐레스트 공격력의 150%에 해당하는 임시 촉완 피해를 획득하며, 보스전에서 효과가 2배가 됩니다."
   },
   AwakerPotency_13093_PotencyName = {
     Text = "공상의 카슈리아"
@@ -348,7 +348,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13098_PotencyDesc = {
-    Text = "영지깨어남 「붉은 제례」가 강화되어, 유우하시의 광기 폭발 최종 피해가 35% 증가하며, 생명력이 25% 미만일 때 효과가 2배가 됩니다."
+    Text = "영지각성 「붉은 제례」가 강화되어, 유우하시의 광기 폭발 최종 피해가 35% 증가하며, 생명력이 25% 미만일 때 효과가 2배가 됩니다."
   },
   AwakerPotency_13098_PotencyName = {
     Text = "사나운 광기의 찬가"
@@ -375,7 +375,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13106_PotencyDesc = {
-    Text = "영지깨어남 「갈혈자」가 강화됩니다. 레아의 카드를 사용한 후, 다음 광기 폭발이 강화됩니다: 현재 영구 힘의 10%에 해당하는 임시 힘을 획득하며, 최대 5회 중첩됩니다."
+    Text = "영지각성 「갈혈자」가 강화됩니다. 레아의 카드를 사용한 후, 다음 광기 폭발이 강화됩니다: 현재 영구 힘의 10%에 해당하는 임시 힘을 획득하며, 최대 5회 중첩됩니다."
   },
   AwakerPotency_13106_PotencyName = {
     Text = "치유할 수 없는 갈망"
@@ -447,7 +447,7 @@ local Text_AwakerPotency = readonly({
     Text = "비늘가시 결집"
   },
   AwakerPotency_13124_PotencyDesc = {
-    Text = "영지깨어남 「복수 예행」이 강화를 획득하여, 골리아가 노도 자세에서 추가로 300% 힘 보너스를 받습니다."
+    Text = "영지각성 「복수 예행」이 강화를 획득하여, 골리아가 노도 자세에서 추가로 300% 힘 보너스를 받습니다."
   },
   AwakerPotency_13124_PotencyName = {
     Text = "폭군의 등극"
@@ -492,7 +492,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13136_PotencyDesc = {
-    Text = "영지깨어남 「어머니를 보다」가 강화를 획득하여, 타이이스의 광기 폭발이 선택한 카드를 추가로 1장 복제합니다."
+    Text = "영지각성 「어머니를 보다」가 강화를 획득하여, 타이이스의 광기 폭발이 선택한 카드를 추가로 1장 복제합니다."
   },
   AwakerPotency_13136_PotencyName = {
     Text = "만물을 잉태하는 태해"
@@ -528,13 +528,13 @@ local Text_AwakerPotency = readonly({
     Text = "암흑 공포증"
   },
   AwakerPotency_13145_PotencyDesc = {
-    Text = "영지깨어남 「응체저주」가 강화됩니다. 아이기스가 광기 폭발을 발동한 후 자신의 다음 「방어」가 3회 발동하며, 추가로 광기 폭발 기초 피해가 50% 증가합니다."
+    Text = "영지각성 「응체저주」가 강화됩니다. 아이기스가 광기 폭발을 발동한 후 자신의 다음 「방어」가 3회 발동하며, 추가로 광기 폭발 기초 피해가 50% 증가합니다."
   },
   AwakerPotency_13145_PotencyName = {
     Text = "응고된 눈물"
   },
   AwakerPotency_13146_PotencyDesc = {
-    Text = "모든 적에게 추가로 1회 목표 최대 HP의 15% 순수 피해를 가함. 이 전투에서 「혼돈의 짐승」의 기본 피해 100% 증가."
+    Text = "모든 적에게 목표 최대 HP의 15%에 해당하는 순수 피해를 추가로 1회 입한다. 이번 전투에서 「혼돈의 짐승」의 기본 피해가 100% 증가한다."
   },
   AwakerPotency_13146_PotencyName = {
     Text = "행성의 종말에 이를 때까지"
@@ -591,7 +591,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13161_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 「혈쇄·히로」의 크리티컬 피해가 35% 상승하고, 임시 손패 상한이 2장 증가합니다. 「원한 발산」과 「피의 사슬」을 1장씩 손패에 추가하고, 산출력 소비를 1 감소시킵니다."
+    Text = "「혈쇄·히로」의 크리티컬 피해가 35% 증가하고, 임시 손패 상한이 2 증가한다. 「증오 발산」과 「선혈의 사슬」 1장을 각각 손에 넣고, 행동력 소비를 1 감소시킨다."
   },
   AwakerPotency_13161_PotencyName = {
     Text = "사슬에 묶인 원한"
@@ -634,7 +634,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13174_PotencyDesc = {
-    Text = "영지깨어남 「매개변수 피팅」이 강화를 획득하여, 에리카가 광기 폭발을 발동할 때마다 광기 폭발이 받는 힘과 경비 보너스가 추가로 1배 증가합니다."
+    Text = "영지각성 「매개변수 피팅」이 강화를 획득하여, 에리카가 광기 폭발을 발동할 때마다 광기 폭발이 받는 힘과 경비 보너스가 추가로 1배 증가합니다."
   },
   AwakerPotency_13174_PotencyName = {
     Text = "종결 프로토콜"
@@ -646,7 +646,7 @@ local Text_AwakerPotency = readonly({
     Text = "죽음 속 새로운 탄생"
   },
   AwakerPotency_13176_PotencyDesc = {
-    Text = "영지깨어남 「영혼 역병」이 강화를 획득하여, 「종말」 1층당 팀 피해 강효가 8% 증가하며, 「허무 종결」이 모든 깨어남체에게 30% 기본 광기를 부여합니다."
+    Text = "영지각성 「영혼 역병」이 강화를 획득하여, 「종말」 1스택당 팀 피해 강효가 8% 증가하며, 「허무 종결」이 모든 각성체에게 30% 기본 광기를 부여합니다."
   },
   AwakerPotency_13176_PotencyName = {
     Text = "모든 세계가 침몰하다"
@@ -664,13 +664,13 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13180_PotencyDesc = {
-    Text = "「타격」 사용 시 「혈쇄·히로」의 임시 크리티컬 확률과 임시 크리티컬 피해가 15% 상승합니다. 「방어」 사용 시 모든 적의 출혈 15%를 발동시킵니다."
+    Text = "「기본 타격」 사용 시, 「혈쇄·히로」가 임시 크리티컬률과 임시 크리티컬 피해를 15% 획득한다. 「기본 방어」 사용 시 전체 적의 출혈을 15% 발동시킨다."
   },
   AwakerPotency_13180_PotencyName = {
     Text = "끝없는 살육"
   },
   AwakerPotency_13181_PotencyDesc = {
-    Text = "현재 HP가 50% 미만일 때, 「금지된 검은 늪」사용 시 방어막을 추가로 1회 획득하고, 부여하는 중독 수치가 2배로 증가합니다."
+    Text = "현재 HP가 50% 미만일 시, 「금지된 검은 늪」이 방어막을 1회 추가 획득하고, 부여되는 중독 수치가 2배로 증가된다."
   },
   AwakerPotency_13181_PotencyName = {
     Text = "검은 양분"
@@ -739,7 +739,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_131872_PotencyDesc = {
-    Text = "영지 깨어남 「인지 개조」가 강화되어, 「진홍 용광로」 사용 후 샤야가 광기 50과 「우종」 1층을 획득합니다."
+    Text = "영지 각성 「인지 개조」가 강화되어, 「진홍 용광로」 사용 후 샤야가 광기 50과 「우종」 1스택을 획득합니다."
   },
   AwakerPotency_131872_PotencyName = {
     Text = "마지막 선물"
@@ -757,7 +757,7 @@ local Text_AwakerPotency = readonly({
     Text = "너를 위해 괴물이 되어줄게"
   },
   AwakerPotency_13187_PotencyDesc = {
-    Text = "획득하는 힘이 100% 증가하고, 모든 깨어남체의 크리티컬 확률과 크리티컬 피해가 10% 상승합니다."
+    Text = "초월 폭발: 힘 증가량이 100% 상승하고, 모든 각성체의 크리티컬 확률과 크리티컬 피해가 10% 상승합니다."
   },
   AwakerPotency_13187_PotencyName = {
     Text = "창백한 키스"
@@ -799,7 +799,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13200_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 이번 광기 폭발의 피해 횟수가 3배로 증가합니다. 이후 카시아의 명령 카드를 5회 사용할 때마다, 공격력의 10%에 해당하는 힘을 획득합니다."
+    Text = "초월 폭발: 이번 광기 폭발의 피해 횟수가 3배로 증가합니다. 이후 카시아의 명령 카드를 5회 사용할 때마다, 공격력의 10%에 해당하는 힘을 획득합니다."
   },
   AwakerPotency_13200_PotencyName = {
     Text = "환희의 웃음"
@@ -836,7 +836,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13209_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 영역 숙련이 24 상승하고, 다음으로 사용하는「24」의 명령 카드가 3번 발동합니다."
+    Text = "초월 폭발: 영역 숙련이 24 상승하고, 다음으로 사용하는「24」의 명령 카드가 3번 발동합니다."
   },
   AwakerPotency_13209_PotencyName = {
     Text = "변이 해부"
@@ -860,7 +860,7 @@ local Text_AwakerPotency = readonly({
     Text = "「아첨의 포옹」이 포식 발동 시 획득하는 힘 수치가 2배로 증가합니다."
   },
   AwakerPotency_13215_PotencyName = {
-    Text = "지하실타래의 수기"
+    Text = "지하실의 수기"
   },
   AwakerPotency_13216_PotencyName = {
     Text = "인격 심화"
@@ -869,7 +869,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13218_PotencyDesc = {
-    Text = "영지깨어남 「신앙의 증거」가 강화를 획득하여, 「성례」를 2장 뒤집을 때마다 「신국 환영」 1장을 손에 넣습니다."
+    Text = "영지각성 「신앙의 증거」가 강화를 획득하여, 「성례」를 2장 뒤집을 때마다 「신국 환영」 1장을 손에 넣습니다."
   },
   AwakerPotency_13218_PotencyName = {
     Text = "고국의 소생"
@@ -884,13 +884,13 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13221_PotencyDesc = {
-    Text = "턴 시작 시 최대 HP 10%와 같은 수치의 인내를 획득합니다. 「시들지 않는 진흙 속의 꽃」및 「보복의 일격」이 소모하는 인내 수치가 절반으로 감소합니다."
+    Text = "턴 시작 시 최대 HP의 10%에 해당하는 인내를 획득한다. 「늪 속에 핀 불멸의 꽃」과 「보복의 일격」의 인내를 절반 제거한다."
   },
   AwakerPotency_13221_PotencyName = {
-    Text = "잊어버리지 않아"
+    Text = "영원한 기억"
   },
   AwakerPotency_13222_PotencyDesc = {
-    Text = "영지깨어남 「활시 몽어」가 강화를 획득하여, 완다가 광기 폭발 발동 후 자신의 다음 2장 지령 카드가 추가로 1회 발동합니다."
+    Text = "영지각성 「활시 몽어」가 강화를 획득하여, 완다가 광기 폭발 발동 후 자신의 다음 2장 지령 카드가 추가로 1회 발동합니다."
   },
   AwakerPotency_13222_PotencyName = {
     Text = "흑석의 율령"
@@ -902,7 +902,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13225_PotencyDesc = {
-    Text = "영지깨어남 「최고의 행운」이 강화를 획득하여, 즉시 추가로 1회 「혼돈의 유증」을 획득하거나 업그레이드하며, 라이크의 모든 6면 주사위가 8면 주사위로 변합니다."
+    Text = "영지각성 「최고의 행운」이 강화를 획득하여, 즉시 추가로 1회 「혼돈의 유증」을 획득하거나 업그레이드하며, 라이크의 모든 6면 주사위가 8면 주사위로 변합니다."
   },
   AwakerPotency_13225_PotencyName = {
     Text = "그랜드슬램"
@@ -1007,7 +1007,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13236_PotencyDesc = {
-    Text = "턴 시작 시 돌의 체력 [Arg1]%만큼 HP를 회복합니다. 3턴 동안 지속됩니다. (효과는 「이성, 진리와 현실타래」의 레벨에 따라 증가)"
+    Text = "초월 폭발: 턴 시작 시 돌의 체력 [Arg1]%만큼 HP를 회복합니다. 3턴 동안 지속됩니다. (효과는 「이성, 진리와 현실」 스킬 레벨에 따라 증가)"
   },
   AwakerPotency_13236_PotencyName = {
     Text = "심리 분석"
@@ -1205,7 +1205,7 @@ local Text_AwakerPotency = readonly({
     Text = "무한한 검풍"
   },
   AwakerPotency_13245_PotencyDesc = {
-    Text = "「기초 타격」과 「기본 방어」가 추가로 광기 최대치의 5% 광기를 획득. 「허무의 끝」의 순수 피해가 25%에서 30%로 증가하며, 추가로 HP 소모의 30%를 회복."
+    Text = "「기본 타격」 및 「기본 방어」 사용 시 기초 광기 5%만큼의 광기를 획득한다. 「허무의 끝」의 고정 피해가 25%에서 30%로 증가하고, 추가로 잃은 HP를 30% 회복한다."
   },
   AwakerPotency_13245_PotencyName = {
     Text = "절멸의 사자"
@@ -1241,7 +1241,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13255_PotencyDesc = {
-    Text = "손패 상한이 2 증가한다. 턴 종료 시, 손패 1장을 선택하여 유지를 부여하고 그 카드의 행동력 소모를 1 감소시킨다. 3턴 동안 지속된다."
+    Text = "손패 상한이 2 증가한다. 턴 종료 시, 손패 1장을 선택하여 유지를 부여하고 그 카드의 행동력 소모를 1 감소시킨다. 예비 3턴 동안 지속된다."
   },
   AwakerPotency_13255_PotencyName = {
     Text = "헤매는 빛"
@@ -1262,7 +1262,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13261_PotencyDesc = {
-    Text = "턴 시작 시 방어력 60%의 방어막을 생성하고, 공격력 15%만큼 촉수 피해가 상승하며, 2개의 임시 촉수를 생성합니다. 3턴 동안 지속됩니다."
+    Text = "턴 시작 시 방어력의 60%에 해당하는 방어막을 생성하고, 공격력의 10%만큼 촉수 피해를 획득하며, 임시 촉수를 2개 생성한다. 3턴 동안 지속."
   },
   AwakerPotency_13261_PotencyName = {
     Text = "자유의 맹세"
@@ -1295,7 +1295,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13271_PotencyDesc = {
-    Text = "소렐의 다음 명령 카드 3장이 2번 발동합니다. 이번 광기 폭발로 피해를 1회 줄 때마다, 턴 종료 시 체력 [Arg1]%만큼의 HP를 회복합니다."
+    Text = "소렐의 다음 명령 카드 3장의 효과가 2회 적용된다. 이번 광기 폭발로 피해를 1회 줄 때마다, 턴 종료 시 체력의 [Arg1]%만큼 HP를 회복한다."
   },
   AwakerPotency_13271_PotencyName = {
     Text = "무한한 장미의 욕망"
@@ -1328,7 +1328,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13280_PotencyDesc = {
-    Text = "「개구리 스튜」의 중독 및 HP 회복량이 25% 상승합니다."
+    Text = "「개구리 스튜」의 중독 및 HP 회복량이 50% 상승합니다."
   },
   AwakerPotency_13280_PotencyName = {
     Text = "슈가파우더 첨가"
@@ -1373,7 +1373,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13291_PotencyDesc = {
-    Text = "영지깨어남 「주고받음」이 강화를 획득하여, 판디아가 영구 반격을 획득할 때 3%에 해당하는 동일한 양의 힘을 획득합니다."
+    Text = "영지각성 「주고받음」이 강화를 획득하여, 판디아가 영구 반격을 획득할 때 3%에 해당하는 동일한 양의 힘을 획득합니다."
   },
   AwakerPotency_13291_PotencyName = {
     Text = "애정 어린 징벌 선언"
@@ -1406,7 +1406,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13300_PotencyDesc = {
-    Text = "영지깨어남 「해제전의」가 강화를 획득하여, 낼 때 즉시 2층 「명계」를 획득합니다. 턴 종료 시 「조수」 자세일 경우, 추가로 1층 「명계」를 획득합니다."
+    Text = "영지 각성 「바다의 성례」가 강화를 획득해, 드로우한 후 「운명의 계약」을 2스택 획득한다. 턴 종료 시 「조수」 태세일 경우, 「운명의 계약」 1스택을 추가로 획득한다."
   },
   AwakerPotency_13300_PotencyName = {
     Text = "천인감응"
@@ -1436,7 +1436,7 @@ local Text_AwakerPotency = readonly({
     Text = "「파쇄의 장창」사용 시 [Arg1] 광기를 획득합니다. (효과는 「파쇄의 장창」 스킬 레벨에 따라 증가)"
   },
   AwakerPotency_13306_PotencyName = {
-    Text = "혈맥의 깨어남"
+    Text = "혈맥의 각성"
   },
   AwakerPotency_13307_PotencyDesc = {
     Text = "「영원한 환영」에 보존이 추가되며, 회복 효과가 25% 상승합니다."
@@ -1487,7 +1487,7 @@ local Text_AwakerPotency = readonly({
     Text = "모든 것은 정의를 위해"
   },
   AwakerPotency_13320_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 소모가 부여된 「임전 태세」와 「심안의 칼날」을 1장씩 손패에 추가합니다. 앨바의 크리티컬 피해가 이번 전투 동안 25% 증가합니다."
+    Text = "초월 폭발: 소모가 부여된 「임전 태세」와 「심안의 칼날」을 1장씩 손패에 추가합니다. 앨바의 크리티컬 피해가 이번 전투 동안 25% 증가합니다."
   },
   AwakerPotency_13320_PotencyName = {
     Text = "정의와 진리"
@@ -1517,7 +1517,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13328_PotencyDesc = {
-    Text = "영지깨어남 「수조지물」이 강화를 획득하여, 머피가 매 턴 처음으로 낸 「나선 역류」의 피해 횟수와 매 턴 처음으로 낸 「성녀 작성」의 획득 연산력이 2배가 됩니다."
+    Text = "영지 각성 「빚어진 존재」가 강화를 획득해, 머피가 매턴 최초로 드로우한 「나선 역류」의 피해 횟수와 매턴 최초로 낸 「성녀의 탄생」이 획득하는 행동력이 2배로 조정된다."
   },
   AwakerPotency_13328_PotencyName = {
     Text = "역명천성"
@@ -1556,7 +1556,7 @@ local Text_AwakerPotency = readonly({
     Text = "메이드의 규칙"
   },
   AwakerPotency_13337_PotencyDesc = {
-    Text = "영지깨어남 「전장의 탁견」이 강화됩니다. 엘바의 지령 카드가 매 라운드 최초로 피해를 입힌 후 방어력 80%의 보호막을 획득합니다."
+    Text = "영지각성 「전장의 탁견」이 강화됩니다. 엘바의 지령 카드가 매 라운드 최초로 피해를 입힌 후 방어력 80%의 보호막을 획득합니다."
   },
   AwakerPotency_13337_PotencyName = {
     Text = "유토피아를 향한 정벌"
@@ -1565,7 +1565,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13339_PotencyDesc = {
-    Text = "턴 종료 시, 머피가 5 광기를 획득합니다. 은열쇠 발동 후, 최대 HP의 2%에 해당하는 「희생」이 제거됩니다."
+    Text = "턴 종료 시, 머피가 광기를 5pt 획득한다. 은열쇠 발동 후, 최대 HP의 2%에 해당하는 「헌제」가 제거된다."
   },
   AwakerPotency_13339_PotencyName = {
     Text = "해방과 자유의 손길"
@@ -1604,10 +1604,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13349_PotencyDesc = {
-    Text = "전투 중 인내 최대치가 100% 증가하고, 최대 HP와 같은 수치의 인내를 획득합니다. 추가 소모가 부여된 「보복의 일격」 2장을 손패에 넣습니다."
+    Text = "전투 중 인내 상한이 100% 증가하고, 최대 HP와 같은 수치의 인내를 획득한다. 「보복의 일격」 2장을 손패에 넣는다."
   },
   AwakerPotency_13349_PotencyName = {
-    Text = "소원을 들어줄게"
+    Text = "소원 성취"
   },
   AwakerPotency_13350_PotencyName = {
     Text = "인격 심화"
@@ -1619,7 +1619,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13353_PotencyDesc = {
-    Text = "영지 깨어남 「전장의 열망」이 강화되고, 로탄이 「방어」를 사용한 후 이번 턴의 다음 「오만의 검」이 2회 발동한다."
+    Text = "영지 각성 「전장의 열망」이 강화되고, 로탄이 「방어」를 사용한 후 이번 턴의 다음 「오만의 검」이 2회 발동한다."
   },
   AwakerPotency_13353_PotencyName = {
     Text = "태고의 고래 울음"
@@ -1640,10 +1640,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13358_PotencyDesc = {
-    Text = "「나선역류」에 보존이 추가됩니다. 촉수가 2개 존재할 때마다 피해 횟수가 1회 증가합니다."
+    Text = "「나선 역류」에 보존이 추가된다. 촉수가 2개 존재할 때마다 피해 횟수가 1회 증가한다."
   },
   AwakerPotency_13358_PotencyName = {
-    Text = "고요한 반항"
+    Text = "고요한 반역"
   },
   AwakerPotency_13359_PotencyName = {
     Text = "인격 심화"
@@ -1652,7 +1652,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13361_PotencyDesc = {
-    Text = "영지깨어남 「인색의 집념」이 강화되어, 팔로스가 카드를 낸 후 이번 턴 촉완이 피해의 5%에 해당하는 중독을 부여하며, 최대 3회 발동합니다."
+    Text = "영지각성 「인색의 집념」이 강화되어, 팔로스가 카드를 낸 후 이번 턴 촉완이 피해의 5%에 해당하는 중독을 부여하며, 최대 3회 발동합니다."
   },
   AwakerPotency_13361_PotencyName = {
     Text = "마침내 빛나는 피안으로"
@@ -1685,7 +1685,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13368_PotencyDesc = {
-    Text = "영지깨어남 「영혼 사냥꾼의 선언」이 강화되어, 혈쇄 시로가 광기 폭발을 발동한 후, 손에 있는 각기 다른 자신의 지령 카드에 50층 <TempPowerKeywords:임시 강화>를 부여하며, 턴 종료 시 또는 사용 후 제거됩니다."
+    Text = "영지 각성 「영혼을 거두리」가 강화를 획득해, 혈쇄·히로가 광기 폭발을 발동한 후, 손에 있는 자신의 각각 다른 명령 카드에 <TempPowerKeywords:임시 강화> 50스택을 부여한다. 턴 종료 시 혹은 사용 후 제거."
   },
   AwakerPotency_13368_PotencyName = {
     Text = "사율 선고"
@@ -1716,7 +1716,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13376_PotencyDesc = {
-    Text = "영지깨어남 「영육 양분」이 강화되어, 부여하는 보호막 효과가 50% 증가합니다. 도르의 「타격」과 「방어」도 보호막 획득 효과를 발동할 수 있습니다."
+    Text = "영지각성 「영육 양분」이 강화되어, 부여하는 보호막 효과가 50% 증가합니다. 도르의 「타격」과 「방어」도 보호막 획득 효과를 발동할 수 있습니다."
   },
   AwakerPotency_13376_PotencyName = {
     Text = "자아 재구축"
@@ -1737,7 +1737,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13381_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 이번 광기 폭발로 생성하는 광기가 2배 증가하고, 모든 깨어남체가 생성하는 중독, 반격 및 기본 피해를 해당 전투 동안 10% 증가시킵니다. 보스 전투라면, 추가로 「종말」 1스택을 획득합니다. 「종말 상태」: 광기 10을 소모할 때마다, 추가로 모든 적의 중독 3%를 발동시킵니다."
+    Text = "초월 폭발: 이번 광기 폭발로 생성하는 광기가 2배 증가하고, 모든 각성체가 생성하는 중독, 반격 및 기본 피해를 해당 전투 동안 10% 증가시킵니다. 보스 전투라면, 추가로 「종말」 1스택을 획득합니다. 「종말 상태」: 광기 10을 소모할 때마다, 추가로 모든 적의 중독 3%를 발동시킵니다."
   },
   AwakerPotency_13381_PotencyName = {
     Text = "광기 감염"
@@ -1761,7 +1761,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13388_PotencyDesc = {
-    Text = "영지 깨어남 「차오르는 달 아래 춤」이 강화를 획득하여, 턴 종료 시 카렌의 명령 카드를 보존했을 경우에도 HP 및 광기 회복 효과가 2회 발동합니다."
+    Text = "영지 각성 「차오르는 달 아래 춤」이 강화를 획득하여, 턴 종료 시 카렌의 명령 카드를 보존했을 경우에도 HP 및 광기 회복 효과가 2회 발동합니다."
   },
   AwakerPotency_13388_PotencyName = {
     Text = "안개달의 만찬"
@@ -1791,7 +1791,7 @@ local Text_AwakerPotency = readonly({
     Text = "검은 용해"
   },
   AwakerPotency_13395_PotencyDesc = {
-    Text = "영지깨어남 「시책 서언」이 강화되어, 인멸 발동 후 오르라가 이번 턴 다음 지령 카드로 도약 효과를 발동합니다. 오르라가 은유를 3층 이상 소모할 때마다 현재 감정 오라 효과가 임시로 35% 증가하며, 중첩되지 않습니다."
+    Text = "영지각성 「시책 서언」이 강화되어, 인멸 발동 후 오르라가 이번 턴 다음 지령 카드로 도약 효과를 발동합니다. 오르라가 은유를 3스택 이상 소모할 때마다 현재 감정 오라 효과가 임시로 35% 증가하며, 중첩되지 않습니다."
   },
   AwakerPotency_13395_PotencyName = {
     Text = "잔불 속의 봄"
@@ -1893,13 +1893,13 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13426_PotencyDesc = {
-    Text = "영지깨어남 「불후 위엄」이 강화를 획득하여, 투루가 광기 폭발 발동 후 모든 적이 받는 촉완 피해가 10% 증가하며, 최대 5회 중첩됩니다."
+    Text = "영지각성 「불후 위엄」이 강화를 획득하여, 투루가 광기 폭발 발동 후 모든 적이 받는 촉완 피해가 10% 증가하며, 최대 5회 중첩됩니다."
   },
   AwakerPotency_13426_PotencyName = {
     Text = "고독한 왕"
   },
   AwakerPotency_13427_PotencyDesc = {
-    Text = "영지깨어남 「침몰 고해」가 강화되어, 턴 종료 시 닝피아가 부여하는 중독이 추가로 20% 증가합니다."
+    Text = "영지각성 「침몰 고해」가 강화되어, 턴 종료 시 닝피아가 부여하는 중독이 추가로 20% 증가합니다."
   },
   AwakerPotency_13427_PotencyName = {
     Text = "신사귀류"
@@ -1917,7 +1917,7 @@ local Text_AwakerPotency = readonly({
     Text = "외로운 고행"
   },
   AwakerPotency_13431_PotencyDesc = {
-    Text = "영지깨어남 「엔트로피 역전」이 강화되어, 매 턴 발동 횟수 제한이 사라집니다. 환행·라모나가 「회환」을 발동하는 카드를 낸 후, 은열쇠 에너지를 50 획득합니다."
+    Text = "영지각성 「엔트로피 역전」이 강화되어, 매 턴 발동 횟수 제한이 사라집니다. 환행·라모나가 「회환」을 발동하는 카드를 낸 후, 은열쇠 에너지를 50 획득합니다."
   },
   AwakerPotency_13431_PotencyName = {
     Text = "무한 귀일 특이점"
@@ -1948,7 +1948,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13440_PotencyDesc = {
-    Text = "영지 깨어남 「기사의 열정」이 강화되어, 오지에가 「기사의 열정」을 통해 얻는 힘이 추가로 50% 증가합니다. 이번 전투에서 죽음 저항이 발동된 후, 오지에의 광기 폭발로 얻는 임시 힘이 3배로 증가합니다."
+    Text = "영지 각성 「기사의 열정」이 강화되어, 오지에가 「기사의 열정」을 통해 얻는 힘이 추가로 50% 증가합니다. 이번 전투에서 죽음 저항이 발동된 후, 오지에의 광기 폭발로 얻는 임시 힘이 3배로 증가합니다."
   },
   AwakerPotency_13440_PotencyName = {
     Text = "충성, 죽음까지 변치 않는"
@@ -1978,16 +1978,16 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13447_PotencyDesc = {
-    Text = "영지깨어남 「영접 특권」이 강화를 획득하여, 소레일이 1회 피해를 줄 때마다 소레일의 임시 최종 피해가 +2%, 다른 깨어남체는 +1% 증가하며, 매 턴 최대 15회 발동합니다."
+    Text = "영지각성 「영접 특권」이 강화를 획득하여, 소레일이 1회 피해를 줄 때마다 소레일의 임시 최종 피해가 +2%, 다른 각성체는 +1% 증가하며, 매 턴 최대 15회 발동합니다."
   },
   AwakerPotency_13447_PotencyName = {
     Text = "비홍의 만개"
   },
   AwakerPotency_13448_PotencyDesc = {
-    Text = "영지깨어남 「계외의 소리」가 강화됩니다. 틴크트가 매 라운드 최초로 「스킬」을 사용할 때 연산력 소모가 0인 임시 「타격」 1장을 생성하며, 해당 「타격」의 랜덤 효과가 2배가 됩니다."
+    Text = "영지각성 「계외의 소리」가 강화됩니다. 틴크트가 매 라운드 최초로 「스킬」을 사용할 때 행동력 소모가 0인 임시 「타격」 1장을 생성하며, 해당 「타격」의 랜덤 효과가 2배가 됩니다."
   },
   AwakerPotency_13448_PotencyName = {
-    Text = "진홍빛이 가시를 적실타래 때"
+    Text = "진홍빛이 가시를 적실 때"
   },
   AwakerPotency_13449_PotencyDesc = {
     Text = "「부패 녹염」이 턴 종료 시 손패 또는 초차원 공간에 있다면, 「사멸 녹염」으로 강화됩니다."
@@ -2002,7 +2002,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13452_PotencyDesc = {
-    Text = "영지깨어남 「차원 투사」가 강화를 획득하여, 낼 때 즉시 연산력 소모가 0인 임시 「목 꺾기 일격」 1장을 생성하여 초차원 공간에 넣습니다."
+    Text = "영지각성 「차원 투사」가 강화를 획득하여, 낼 때 즉시 행동력 소모가 0인 임시 「목 꺾기 일격」 1장을 생성하여 초차원 공간에 넣습니다."
   },
   AwakerPotency_13452_PotencyName = {
     Text = "죽은 영혼"
@@ -2035,7 +2035,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13460_PotencyDesc = {
-    Text = "「강생 의식」을 추가로 5스택 부여합니다. 산출력 소비가 2인 「나선원무」 3장을 손패에 추가하고, 「준비」와 「소모」를 부여합니다."
+    Text = "「강탄의 의식」을 5스택 추가 부여한다. 행동력 소비가 2인 「레무리아의 왈츠」 3장을 생성하고, 「예비」와 「소모」를 부여한다."
   },
   AwakerPotency_13460_PotencyName = {
     Text = "끝없는 윤회의 장막"
@@ -2050,10 +2050,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13464_PotencyDesc = {
-    Text = "「타격」사용 시, 히로의 크리티컬 피해가 10% 상승합니다."
+    Text = "「기본 타격」 사용 시, 히로가 크리티컬 피해를 5% 획득한다."
   },
   AwakerPotency_13464_PotencyName = {
-    Text = "쇠사슬을 끊어내는 자"
+    Text = "사슬을 끊는 자"
   },
   AwakerPotency_13465_PotencyDesc = {
     Text = "「장미의 아름다움」의 기본 피해가 25% 상승하고, 피해를 1회 입힐 때마다 임시 크리티컬 확률이 5% 상승합니다."
@@ -2077,7 +2077,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13471_PotencyDesc = {
-    Text = "현재 방어막 50% 증가 효과가 방어막 상한을 무시하는 것으로 변경되며, 반격 배율이 500%로 증가."
+    Text = "방어막 비율 증가 효과가 방어막 상한을 무시할 수 있으며, 반격 배율이 500%로 증가한다."
   },
   AwakerPotency_13471_PotencyName = {
     Text = "엔진 시동!"
@@ -2110,7 +2110,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13479_PotencyDesc = {
-    Text = "이번 턴 모든 깨어남체가 주는 최종 피해량이 25% 증가합니다."
+    Text = "초월 폭발: 이번 턴 모든 각성체가 주는 피해량이 25% 증가합니다."
   },
   AwakerPotency_13479_PotencyName = {
     Text = "영겁을 초월하는 시선"
@@ -2164,7 +2164,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13495_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 손패의 모든 「녹염」과 「부패 녹염」을 「사멸 녹염」으로 업그레이드합니다. 이후 3턴 동안, 턴 시작 시 해당 효과를 1회 반복합니다."
+    Text = "초월 폭발: 손패의 모든 「녹염」과 「부패 녹염」을 「사멸 녹염」으로 업그레이드합니다. 이후 3턴 동안, 턴 시작 시 해당 효과를 1회 반복합니다."
   },
   AwakerPotency_13495_PotencyName = {
     Text = "다가오는 죽음의 징조"
@@ -2200,7 +2200,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13505_PotencyDesc = {
-    Text = "「형태 없는 전이」가 생성하는 방어막 및 반격 수치가 25% 증가합니다. 선택한 깨어남체가 이번 턴 광기 폭발을 2회 사용할 수 있게 됩니다."
+    Text = "「형태 없는 전이」가 생성하는 방어막 및 반격 수치가 25% 증가합니다. 선택한 각성체가 이번 턴 광기 폭발을 2회 사용할 수 있게 됩니다."
   },
   AwakerPotency_13505_PotencyName = {
     Text = "죽음 뒤의 부활"
@@ -2215,10 +2215,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13509_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 임시 최대 손패 수량이 2장 증가하고, 「불규칙한 형태」2장을 손패에 추가합니다. 히로의 크리티컬 피해가 25% 상승합니다."
+    Text = "임시 손패 상한이 2 증가하고, 「불규칙한 형태」 2장을 손에 넣는다. 히로가 크리티컬 피해를 25% 획득한다."
   },
   AwakerPotency_13509_PotencyName = {
-    Text = "피에는 피로"
+    Text = "피에는 피"
   },
   AwakerPotency_13510_PotencyName = {
     Text = "인격 심화"
@@ -2236,7 +2236,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13516_PotencyDesc = {
-    Text = "영지 깨어남 「첫 번째 철학」이 강화되어, 매번 발동 시 라모나가 주는 기본 데미지가 10% 증가합니다."
+    Text = "영지 각성 「첫 번째 철학」이 강화되어, 매번 발동 시 라모나가 주는 기본 데미지가 10% 증가합니다."
   },
   AwakerPotency_13516_PotencyName = {
     Text = "지고의 정련"
@@ -2260,7 +2260,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13522_PotencyDesc = {
-    Text = "영지깨어남 「조정 인격」이 강화를 획득하여, 「24」의 지령 카드 인격 효과 보너스가 2배가 됩니다. 「24」가 광기 폭발 발동 후 인격 보너스 2배 효과가 해당 턴 동안 무효화됩니다."
+    Text = "영지각성 「조정 인격」이 강화를 획득하여, 「24」의 지령 카드 인격 효과 보너스가 2배가 됩니다. 「24」가 광기 폭발 발동 후 인격 보너스 2배 효과가 해당 턴 동안 무효화됩니다."
   },
   AwakerPotency_13522_PotencyName = {
     Text = "아니무스 투사"
@@ -2293,7 +2293,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13530_PotencyDesc = {
-    Text = "영지깨어남 「자아 증식」이 강화되어, 오레타의 「타격」이 관통 피해로 변경되며, 추가로 3회 피해를 줍니다."
+    Text = "영지각성 「자아 증식」이 강화되어, 오레타의 「타격」이 관통 피해로 변경되며, 추가로 3회 피해를 줍니다."
   },
   AwakerPotency_13530_PotencyName = {
     Text = "반짝반짝 절친"
@@ -2317,7 +2317,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13536_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 생성하는 방어막이 200% 증가하고, 오지르가 주는 피해 횟수가 1회 증가합니다. 3턴 동안 지속됩니다."
+    Text = "초월 폭발: 생성하는 방어막이 200% 증가하고, 오지르가 주는 피해 횟수가 1회 증가합니다. 3턴 동안 지속됩니다."
   },
   AwakerPotency_13536_PotencyName = {
     Text = "헌신의 결의"
@@ -2326,7 +2326,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13538_PotencyDesc = {
-    Text = "전투 시작 시, 「불규칙한 형태」 1장을 손패에 추가합니다."
+    Text = "전투 시작 시, 「불규칙한 형태」 1장을 드로우 덱에 추가한다."
   },
   AwakerPotency_13538_PotencyName = {
     Text = "섭정의 딸"
@@ -2335,7 +2335,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13540_PotencyDesc = {
-    Text = "영지깨어남 「미로의 여정」이 강화됩니다. 매 라운드 아그리파가 중독을 1회 발동하거나 유발할 때마다, 라운드 종료 시 획득하는 보호막이 50% 증가하며, 최대 5중첩됩니다. 아그리파가 부여하는 중독 효과가 추가로 50% 증가합니다."
+    Text = "영지각성 「미로의 여정」이 강화됩니다. 매 라운드 아그리파가 중독을 1회 발동하거나 유발할 때마다, 라운드 종료 시 획득하는 보호막이 50% 증가하며, 최대 5중첩됩니다. 아그리파가 부여하는 중독 효과가 추가로 50% 증가합니다."
   },
   AwakerPotency_13540_PotencyName = {
     Text = "영원히 돌아오지 않는 계약"
@@ -2356,13 +2356,13 @@ local Text_AwakerPotency = readonly({
     Text = "창생의 제례"
   },
   AwakerPotency_13545_PotencyDesc = {
-    Text = "죽음 저항 발동 시마다 전열 적에게 100% 반격을 발동하며, 이 전투에서 죽음 저항이 발동될 때마다 반격 배율 +25%."
+    Text = "죽음 저항이 발동할 때마다, 전방의 적에게 반격 수치 100%의 고정 피해를 입힌다. 이번 전투에서 죽음 저항이 발동할 때마다 고정 피해량이 25% 증가한다."
   },
   AwakerPotency_13545_PotencyName = {
     Text = "사랑의 요람"
   },
   AwakerPotency_13546_PotencyDesc = {
-    Text = "영지깨어남 「복수 선언」이 강화를 획득하여, 낼 때 즉시 「파쇄일격」의 타격 보너스와 「면장한원」의 기본 피해가 50% 증가합니다."
+    Text = "영지 각성 「복수 선언」이 강화를 획득해, 드로우 시 「사슬 부수기」의 타격 보너스와 「원념」의 기본 피해가 50% 증가한다."
   },
   AwakerPotency_13546_PotencyName = {
     Text = "최후의 심판자"
@@ -2413,7 +2413,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13560_PotencyDesc = {
-    Text = "영지깨어남 「축복」이 강화되어, 「조주의 비호」와 「축복 골혈」이 축적하는 핏빛 용광로가 25% 증가합니다. 「응소지고」에서 「초도」를 선택할 때 최대 생명력 1%당 소모하는 핏빛 용광로의 최종 피해 증가 효과가 2%에서 5%로 증가합니다."
+    Text = "영지각성 「축복」이 강화되어, 「조주의 비호」와 「축복 골혈」이 축적하는 핏빛 용광로가 25% 증가합니다. 「응소지고」에서 「초도」를 선택할 때 최대 생명력 1%당 소모하는 핏빛 용광로의 최종 피해 증가 효과가 2%에서 5%로 증가합니다."
   },
   AwakerPotency_13560_PotencyName = {
     Text = "세상을 먹이는 고된 자비"
@@ -2437,7 +2437,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13565_PotencyDesc = {
-    Text = "영지깨어남 「망아지경」이 강화되어, 산이 주는 최종 피해가 15% 증가하며, 영구 촉완 1개마다 산이 주는 보호막과 최종 피해가 3% 증가합니다."
+    Text = "영지각성 「망아지경」이 강화되어, 산이 주는 최종 피해가 15% 증가하며, 영구 촉완 1개마다 산이 주는 보호막과 최종 피해가 3% 증가합니다."
   },
   AwakerPotency_13565_PotencyName = {
     Text = "물아일체"
@@ -2479,7 +2479,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13574_PotencyDesc = {
-    Text = "선택한 깨어남체가 턴 시작 시 35 광기를 획득합니다. 3턴 동안 지속됩니다."
+    Text = "초월 폭발: 선택한 각성체가 턴 시작 시 35 광기를 획득합니다. 3턴 동안 지속됩니다."
   },
   AwakerPotency_13574_PotencyName = {
     Text = "시공간 단절"
@@ -2497,7 +2497,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13579_PotencyDesc = {
-    Text = "영지깨어남 「점액 집결」이 강화됩니다. 광기 폭발로 이번 라운드에 공격을 1회 받을 때마다 다음 「보상 타격」의 인내 소모 효과가 40% 증가하며, 최대 5회 중첩됩니다."
+    Text = "영지 각성 「점액 응집」이 강화를 획득한다. 광기 폭발로 이번 턴에 공격을 1회 받을 때마다 다음 「보복의 일격」의 인내 소모 효과가 40% 증가한다, 최대 5회 중첩."
   },
   AwakerPotency_13579_PotencyName = {
     Text = "무욕의 백합"
@@ -2509,7 +2509,7 @@ local Text_AwakerPotency = readonly({
     Text = "사탕의 달콤한 향"
   },
   AwakerPotency_13581_PotencyDesc = {
-    Text = "「이성, 진리와 현실타래」의 치유량이 25% 상승하고, 광기 생성 효과가 돌에게도 적용됩니다."
+    Text = "「이성, 진리와 현실」의 치유량이 25% 상승하고, 광기 생성 효과가 돌에게도 적용됩니다."
   },
   AwakerPotency_13581_PotencyName = {
     Text = "육체의 초월"
@@ -2530,7 +2530,7 @@ local Text_AwakerPotency = readonly({
     Text = "검은 인장 1개를 소모할 때마다, 「무모한 도박」의 기본 피해량이 이번 탐색 동안 0.5% 상승합니다. 라이커의 「타격」 및 「방어」는 산출력이 부족할 경우 검은 인장 3개를 소모하여 사용할 수 있고, 이렇게 사용한 카드는 2회 발동됩니다."
   },
   AwakerPotency_13584_PotencyName = {
-    Text = "확실타래한 이익"
+    Text = "확실한 이익"
   },
   AwakerPotency_13585_PotencyDesc = {
     Text = "현재 HP가 50% 미만일 때, 「타격」이 2회 피해를 입히고, 배아 융합 +10. 「방어」가 방어막을 2회 생성하고, 배아 융합 +10."
@@ -2542,7 +2542,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13587_PotencyDesc = {
-    Text = "영지깨어남 「수리 대가」가 강화되어, 모든 깨어남체의 잠금 반격이 30% 증가합니다."
+    Text = "영지각성 「수리 대가」가 강화되어, 모든 각성체의 잠금 반격이 30% 증가합니다."
   },
   AwakerPotency_13587_PotencyName = {
     Text = "에이스 메카닉"
@@ -2584,7 +2584,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13600_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 추가로 「천면환상」의 복사본 2장을 손패에 추가합니다. 「목을 자르는 일격」의 기본 피해가 이번 전투 동안 50% 증가합니다."
+    Text = "초월 폭발: 추가로 「천면환상」의 복사본 2장을 손패에 추가합니다. 「목을 자르는 일격」의 기본 피해가 이번 전투 동안 50% 증가합니다."
   },
   AwakerPotency_13600_PotencyName = {
     Text = "환영의 연무"
@@ -2599,7 +2599,7 @@ local Text_AwakerPotency = readonly({
     Text = "「인연의 힘」사용 시 추가로 카드를 1장 뽑습니다."
   },
   AwakerPotency_13603_PotencyName = {
-    Text = "둥실타래둥실타래 여행"
+    Text = "둥실둥실 여행"
   },
   AwakerPotency_13604_PotencyName = {
     Text = "인격 심화"
@@ -2639,7 +2639,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13616_PotencyDesc = {
-    Text = "전투 시작 시, 「불규칙한 형태 · 혈쇄」 1장을 손패에 추가합니다. 「구속의 사슬」 이 목표의 방어막을 제거하고, 대상이 방어막을 생성할 수 없도록 합니다. 1턴 동안 지속됩니다."
+    Text = "전투 시작 시, 「불규칙한 형태·혈쇄」 1장을 드로우 덱에 추가한다. 「결박의 사슬」이 목표의 방어막을 제거하고, 대상이 방어막을 생성할 수 없도록 한다, 1턴 동안 지속."
   },
   AwakerPotency_13616_PotencyName = {
     Text = "죄업의 장송"
@@ -2810,7 +2810,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13673_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 타격·방어가 아닌 아그리파의 명령 카드 2장을 뽑고, 손에 있는 타격·방어가 아닌 아그리파의 명령 카드 2장의 산출력 소비를 이번 턴 동안 1 감소시킵니다."
+    Text = "초월 폭발: 타격·방어가 아닌 아그리파의 명령 카드 2장을 뽑고, 손에 있는 타격·방어가 아닌 아그리파의 명령 카드 2장의 산출력 소비를 이번 턴 동안 1 감소시킵니다."
   },
   AwakerPotency_13673_PotencyName = {
     Text = "미궁의 주인"
@@ -2849,13 +2849,13 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13682_PotencyDesc = {
-    Text = "영지깨어남 「공간 접기」가 강화를 획득하여, 젠킨 자신이 「공간 접기」와 「안개 도시의 거리 아이」에서 2배의 치명타 피해 효과를 획득합니다."
+    Text = "영지각성 「공간 접기」가 강화를 획득하여, 젠킨 자신이 「공간 접기」와 「안개 도시의 거리 아이」에서 2배의 치명타 피해 효과를 획득합니다."
   },
   AwakerPotency_13682_PotencyName = {
     Text = "안개 속에서 돌아온 자"
   },
   AwakerPotency_13683_PotencyDesc = {
-    Text = "영지깨어남 「탈피의 몸」이 강화를 획득하여, 케이케스가 카드를 낸 후 촉완 1개가 공격을 수행하고 가한 피해의 50%에 해당하는 반격을 획득합니다."
+    Text = "영지각성 「탈피의 몸」이 강화를 획득하여, 케이케스가 카드를 낸 후 촉완 1개가 공격을 수행하고 가한 피해의 50%에 해당하는 반격을 획득합니다."
   },
   AwakerPotency_13683_PotencyName = {
     Text = "불완전자의 노도"
@@ -2876,13 +2876,13 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13688_PotencyDesc = {
-    Text = "「원한 발산」이 획득하는 힘이 HP 50% 미만일 때 2배 증가합니다. 「피에 굶주린 철구」의 준비 효과가 준비 2로 변경됩니다."
+    Text = "「증오 발산」이 획득하는 힘이 HP 50% 미만일 시 2배 증가한다. 「피에 굶주린 철구」의 예비 효과가 예비 2로 조정된다."
   },
   AwakerPotency_13688_PotencyName = {
     Text = "해방된 복수"
   },
   AwakerPotency_13689_PotencyDesc = {
-    Text = "「보복의 일격」의 준비 1이 준비 2로 강화되고, 기본 피해량과 크리티컬 확률이 20% 증가합니다."
+    Text = "「보복의 일격」의 예비 1이 예비 2로 강화되며, 기본 피해와 크리티컬률이 20% 증가한다."
   },
   AwakerPotency_13689_PotencyName = {
     Text = "끈적한 포식"
@@ -2922,7 +2922,7 @@ local Text_AwakerPotency = readonly({
     Text = "바다의 몸"
   },
   AwakerPotency_13700_PotencyDesc = {
-    Text = "영지깨어남 「공연 서막」이 강화를 획득하여, 모든 깨어남체가 「타격」을 낼 때 해당 효과가 발동하여 임시 힘을 획득합니다."
+    Text = "영지각성 「공연 서막」이 강화를 획득하여, 모든 각성체가 「타격」을 낼 때 해당 효과가 발동하여 임시 힘을 획득합니다."
   },
   AwakerPotency_13700_PotencyName = {
     Text = "천하나의 기적"
@@ -2934,22 +2934,22 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13703_PotencyDesc = {
-    Text = "촉수 1개마다 「탄망·머피」의 크리티컬 확률이 3% 증가합니다. 「희생」과 「지연 희생」이 최대 HP의 1%에 달할 때마다 「탄망·머피」의 크리티컬 피해가 3% 증가합니다."
+    Text = "촉수 1개마다 「탄망·머피」의 크리티컬률이 3% 증가한다. 「헌제」와 「지연 헌제」가 최대 HP의 1%에 달할 때마다 「탄망·머피」의 크리티컬 피해가 3% 증가한다."
   },
   AwakerPotency_13703_PotencyName = {
     Text = "뒤집힌 잉태"
   },
   AwakerPotency_13704_PotencyDesc = {
-    Text = "「타격」 또는 「방어」 사용 시 「심해의 성가」 1장을 뽑습니다. 턴마다 1번만 발동합니다."
+    Text = "「타격」 또는 「방어」 사용 시 「심해의 성가」 1장을 드로우한다, 턴마다 1회만 발동."
   },
   AwakerPotency_13704_PotencyName = {
-    Text = "모독의 종말"
+    Text = "신성모독적 종말"
   },
   AwakerPotency_13705_PotencyName = {
     Text = "인격 심화"
   },
   AwakerPotency_13706_PotencyDesc = {
-    Text = "「나선원무」의 촉수 피해 증가량, 방어막 생성량, 최종 피해가 10% 증가하며, 은열쇠 충전 속성 1마다 추가로 0.2% 증가합니다."
+    Text = "「레무리아의 왈츠」의 촉수 피해, 방어막, 최종 피해가 10% 증가하며, 1pt 보유할 때마다 은열쇠 충전 레벨이 추가로 0.2% 증가한다."
   },
   AwakerPotency_13706_PotencyName = {
     Text = "무릎꿇은 자의 기도"
@@ -2967,7 +2967,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_13713_PotencyDesc = {
-    Text = "영지깨어남 「무한한 별빛」이 강화되어, 사용 시 즉시 모든 적의 공격력 25%에 해당하는 힘을 영구적으로 탈취합니다."
+    Text = "영지각성 「무한한 별빛」이 강화되어, 사용 시 즉시 모든 적의 공격력 25%에 해당하는 힘을 영구적으로 탈취합니다."
   },
   AwakerPotency_13713_PotencyName = {
     Text = "영원한 무의 시든 무지개빛"
@@ -3006,7 +3006,7 @@ local Text_AwakerPotency = readonly({
     Text = "빨간 리본"
   },
   AwakerPotency_13724_PotencyDesc = {
-    Text = "「불멸의 극락조」의 부활 효과가 발동한 후, 모든 깨어남체가 25 광기를 획득하고, 6턴 후 다시 부활 효과를 얻을 수 있게 됩니다."
+    Text = "「불멸의 극락조」의 부활 효과가 발동한 후, 모든 각성체가 25 광기를 획득하고, 6턴 후 다시 부활 효과를 얻을 수 있게 됩니다."
   },
   AwakerPotency_13724_PotencyName = {
     Text = "기쁨과 슬픔을 넘어"
@@ -3051,7 +3051,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_142824_PotencyDesc = {
-    Text = "매 라운드 첫 번째 「타격」과 첫 번째 「방어」 시 「건트」 1장을 뽑습니다. 「건트」는 「여파: 행동력 소모-1」을 획득합니다."
+    Text = "매턴 최초 「타격」과 최초 「방어」 시 「건트」 1장을 드로우한다. 「건트」가 「여파: 행동력 소모 1 감소」를 획득한다."
   },
   AwakerPotency_142824_PotencyName = {
     Text = "부재의 향연"
@@ -3069,7 +3069,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_142829_PotencyDesc = {
-    Text = "「사냥의 건트」의 잠금 피해가 10% 증가하고, 「끝없는 사냥」의 힘 감소 효과가 5% 증가합니다. 폰토스 깨어남체 자신, 명륜, 비밀 계약이 보유한 크리티컬 피해 1%마다 「사냥의 건트」의 잠금 피해가 추가로 0.2% 증가하고, 「끝없는 사냥」의 힘 감소 효과가 추가로 0.1% 증가합니다."
+    Text = "「사냥의 건트」의 고정 피해가 10% 증가하고, 「끝없는 사냥」의 힘 감소 효과가 5% 증가한다. 폰토스 각성체 자신, 명륜, 비밀계약이 보유한 크리티컬 피해 1%마다 「사냥의 건트」의 고정 피해가 추가로 0.2% 증가하고, 「끝없는 사냥」의 힘 감소 효과가 추가로 0.1% 증가한다."
   },
   AwakerPotency_142829_PotencyName = {
     Text = "빛을 향하는 미끼"
@@ -3078,7 +3078,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_142831_PotencyDesc = {
-    Text = "영지 깨어남 「심연의 분노」가 강화되어, 매 턴 첫 번째 「타격」과 첫 번째 「방어」 시 추가로 광기 15점을 획득합니다. 「집단 사냥」 발동에 필요한 「건트」 수가 3에서 2로 감소합니다."
+    Text = "영지 각성 「심연의 분노」가 강화를 획득해, 매턴 최초 「타격」 및 「방어」 시 광기를 추가로 15pt 획득한다. 「집단 사냥」 발동에 필요한 「건트」 수가 3에서 2로 감소된다."
   },
   AwakerPotency_142831_PotencyName = {
     Text = "지극히 깊고 고요한 삼킴"
@@ -3087,7 +3087,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_142833_PotencyDesc = {
-    Text = "잠금 피해가 3배로 변합니다. 처치 시 「악몽 감금」 1장을 추가로 생성합니다. 모든 곳의 「악몽 감금」 행동력 소모를 -1 합니다."
+    Text = "고정 피해가 3배로 조정된다. 처치 시 「건트」 1장을 추가 생성한다. 모든 「건트」의 행동력 소모를 1 감소시킨다."
   },
   AwakerPotency_142833_PotencyName = {
     Text = "또 다른 에뷔노스"
@@ -3099,7 +3099,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_142836_PotencyDesc = {
-    Text = "요마 습격의 기본 데미지가 25% 증가하며, 피해와 광기 효과가 X+1회 적용됩니다."
+    Text = "요마 습격의 기본 피해가 25% 증가하며, 피해와 광기 효과가 X+1회 적용된다."
   },
   AwakerPotency_142836_PotencyName = {
     Text = "빈 껍데기"
@@ -3150,7 +3150,7 @@ local Text_AwakerPotency = readonly({
     Text = "왕관 없는 폭풍"
   },
   AwakerPotency_145375_PotencyDesc = {
-    Text = "영지 깨어남 「항고귀원」이 강화되어, 「식멸」이 훔치기를 통해 획득한 광기, 최종 피해 보너스, 최종 피해 보너스 중첩 상한이 50% 증가합니다."
+    Text = "영지 각성 「항고귀원」이 강화되어, 「식멸」이 훔치기를 통해 획득한 광기, 최종 피해 보너스, 최종 피해 보너스 중첩 상한이 50% 증가합니다."
   },
   AwakerPotency_145375_PotencyName = {
     Text = "오랜 세월 속 고독의 강림"
@@ -3162,7 +3162,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_145378_PotencyDesc = {
-    Text = "침식·로탄 「타격」 치명타율 10%, 기본 피해 20%가 증가한다. 침식·로탄 깨어남체 자신, 명륜, 비밀 계약에 검은 인장 드롭율이 1%마다 「타격」 치명타율 0.5%, 기본 피해가 1% 증가한다."
+    Text = "침식·로탄 「타격」 치명타율 10%, 기본 피해 20%가 증가한다. 타격체 자신, 명륜, 비밀 계약에 검은 인장 드롭율이 1%마다 「타격」 치명타율 0.5%, 기본 피해가 1% 증가한다."
   },
   AwakerPotency_145378_PotencyName = {
     Text = "부패된 잔해"
@@ -3228,16 +3228,16 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_148465_PotencyDesc = {
-    Text = "「미추락의 기사 심장」이 가하는 방어막과 힘 배율 20% 증가, 「암류」 1층마다 부서약·오지에의 치명타 피해 10% 증가.\n부서약·오지에 각성체 자신, 명륜, 비밀 계약이 치명타율 1%를 보유할 때마다 「미추락의 기사 심장」이 가하는 방어막과 힘 배율이 추가로 0.6% 증가하며, 「암류」 1층마다 부서약·오지에의 치명타 피해가 추가로 0.3% 증가."
+    Text = "「시들지 않는 기사의 마음」이 생성하는 방어막 및 힘 배율이 10% 증가하고, 「암류」 1중첩마다 서약·오지에의 크리티컬 피해가 10% 증가한다.\n서약·오지에 각성체 자신, 명륜, 비밀계약의 크리티컬률 1%마다, 「시들지 않는 기사의 마음」이 생성하는 방어막 및 힘 배율이 추가로 0.3% 증가하며, 「암류」 1중첩마다 서약·오지에의 크리티컬 피해가 추가로 0.3% 증가한다."
   },
   AwakerPotency_148465_PotencyName = {
-    Text = "수호를 위해 우뚝 서다"
+    Text = "수호를 위한 대항"
   },
   AwakerPotency_148466_PotencyDesc = {
-    Text = "영지각성 「흑색 늪과의 공생」이 강화되어, 「죄를 물들인 창끝」의 기본 피해가 100% 증가하고, 추가로 200%의 힘 볼러스를 받으며, 「방어」의 보호막 증가 효과가 100%로 변경됩니다."
+    Text = "영지 각성 「몸을 방패 삼아」가 강화되어, 「죄로 물든 창끝」의 기본 피해가 200% 증가하고, 추가로 400% 힘 보너스를 받으며, 서약·오지에의 「방어」 기본 방어막 증가 효과가 100%로 조정한다."
   },
   AwakerPotency_148466_PotencyName = {
-    Text = "서약, 처음과 같이"
+    Text = "서약, 초심 그대로"
   },
   AwakerPotency_148467_PotencyName = {
     Text = "인격 심화"
@@ -3249,13 +3249,13 @@ local Text_AwakerPotency = readonly({
     Text = "획득한 힘이 3배가 됩니다."
   },
   AwakerPotency_148469_PotencyName = {
-    Text = "나를 방벽으로 삼아"
+    Text = "내일로 바치는 서약"
   },
   AwakerPotency_148470_PotencyDesc = {
-    Text = "「암류」 1층마다 명령 카드 최종 피해 증가 효과가 50%로 변경되며, 「미추락의 기사 심장」이 「암류」 1층을 소모할 때마다 가하는 방어막과 힘 증가 효과가 50%로 변경됨."
+    Text = "「암류」 1중첩마다 명령 카드의 최종 피해 증가 효과가 50%로 변경되며, 「시들지 않는 기사의 마음」이 「암류」를 1중첩 소모할 때마다 생성하는 기본 방어막 및 힘 증가 효과가 50%로 변경된다."
   },
   AwakerPotency_148470_PotencyName = {
-    Text = "대의를 위해 목숨을 바치다"
+    Text = "대의를 위한 희생"
   },
   AwakerPotency_148471_PotencyName = {
     Text = "인격 심화"
@@ -3267,10 +3267,127 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_148474_PotencyDesc = {
-    Text = "「타격」 추가 1회 발동."
+    Text = "「타격」 추가 1회 발동. <TurnUniqueKeywords:턴당 1회>: 「타격」 사용 시 「죄로 물든 창끝」 1장을 드로우한다."
   },
   AwakerPotency_148474_PotencyName = {
-    Text = "미광을 위해 새기다"
+    Text = "희미한 빛을 위한 명심"
+  },
+  AwakerPotency_152482_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_152483_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_152484_PotencyDesc = {
+    Text = "「황무지에 잠든 자」로 얻는 영구 힘 배율이 50% 증가합니다. 모든 마법 물약 재료에 「모든 적이 이번 턴에 받는 능동 또는 촉수 피해가 10% 증가」 효과가 부여됩니다."
+  },
+  AwakerPotency_152484_PotencyName = {
+    Text = "신전의 계약"
+  },
+  AwakerPotency_152485_PotencyDesc = {
+    Text = "영지 각성 「양피지 두루마리」가 강화되고, 비비안 「기술」의 행동력 소비가 -1 됩니다."
+  },
+  AwakerPotency_152485_PotencyName = {
+    Text = "인생에 단 한 번 뿐인 조제"
+  },
+  AwakerPotency_152486_PotencyDesc = {
+    Text = "HP 회복량이 3배가 됩니다."
+  },
+  AwakerPotency_152486_PotencyName = {
+    Text = "흑연이 만족한 순간"
+  },
+  AwakerPotency_152487_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_152488_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_152489_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_152490_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_152491_PotencyDesc = {
+    Text = "「하늘에서 쏟아진 수프」 힘 증가량 +100%, 비비안 각성체 자신, 명륜, 비밀계약이 크리티컬률 1%마다 힘 증가량 +5%를 추가로 얻습니다. 「있는 거 아무거나」는 선택한 각성체의 임시 크리티컬 확률을 +10% 올리며, 비비안 각성체 자신, 명륜, 비밀계약이 크리티컬률 1%마다 해당 임시 크리티컬 확률을 +0.3% 추가로 올리고, 이 효과는 「불타는 분노」의 보정을 받습니다."
+  },
+  AwakerPotency_152491_PotencyName = {
+    Text = "왕위 계승자"
+  },
+  AwakerPotency_152492_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_152493_PotencyDesc = {
+    Text = "턴당 1회: 비비안이 「타격」 또는 「방어」를 사용한 후, 「기술」을 1장 뽑습니다. 손에 없는 「기술」을 우선으로 뽑습니다."
+  },
+  AwakerPotency_152493_PotencyName = {
+    Text = "불결한 두꺼비 신"
+  },
+  AwakerPotency_152494_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_152495_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_152496_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153812_PotencyDesc = {
+    Text = "신왕·툴루가 입히는 피해, 방어막, HP 회복이 35% 임시 증가합니다. 변경되어 현재 영역의 기술 카드 10장에서 3장을 발견하고 행동력 3을 즉시 얻습니다."
+  },
+  AwakerPotency_153812_PotencyName = {
+    Text = "무한한 억만의 빛"
+  },
+  AwakerPotency_153813_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153814_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153815_PotencyDesc = {
+    Text = "「기본 타격」과 「기본 방어」는 신왕·툴루에게 크리티컬률과 크리티컬 피해를 3% 부여하며, 최대 30%까지 적용됩니다. 탐험 중 처음으로 죽음 저항이 발동되면, 「과거의 에코」 카드 1장을 손에 넣습니다."
+  },
+  AwakerPotency_153815_PotencyName = {
+    Text = "존재하지 않는 존재"
+  },
+  AwakerPotency_153816_PotencyDesc = {
+    Text = "「성궤 유전」과 「기본 타격」 크리티컬률 +10% ，신왕·툴루 각성체 자신, 명륜, 비밀계약이 광기 충전 레벨을 1점 보유할 때마다 「성궤 유전」과 「기본 타격」의 크리티컬률이 0.75% 추가로 증가합니다."
+  },
+  AwakerPotency_153816_PotencyName = {
+    Text = "신왕의 권능"
+  },
+  AwakerPotency_153817_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153818_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153819_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153820_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153821_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153822_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153823_PotencyDesc = {
+    Text = "「만물귀일」 로 발견한 카드에 준비 1이 추가됩니다."
+  },
+  AwakerPotency_153823_PotencyName = {
+    Text = "전지전능"
+  },
+  AwakerPotency_153824_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153825_PotencyName = {
+    Text = "인격 심화"
+  },
+  AwakerPotency_153826_PotencyName = {
+    Text = "인격 심화"
   },
   AwakerPotency_21727_PotencyDesc = {
     Text = "「일곱 덕목, 미덕의 전승」으로 생성하는 방어막과 임시 힘이 20% 증가합니다. 만약 자신이 취약 상태라면, 「일곱 덕목, 미덕의 전승」이 생성하는 방어막이 추가로 33% 증가합니다."
@@ -3297,25 +3414,25 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_54161_PotencyDesc = {
-    Text = "영지깨어남 「은빛 열쇠의 문을 넘어」가 강화됩니다. 타비가 광기 폭발을 발동한 후 다른 깨어남체의 이번 라운드 지령 카드 최종 피해 +15%, 또한 다음 1장의 다른 깨어남체 지령 카드가 추가로 1회 발동합니다."
+    Text = "영지각성 「은빛 열쇠의 문을 넘어」가 강화됩니다. 타비가 광기 폭발을 발동한 후 다른 각성체의 이번 라운드 지령 카드 최종 피해 +15%, 또한 다음 1장의 다른 각성체 지령 카드가 추가로 1회 발동합니다."
   },
   AwakerPotency_54161_PotencyName = {
     Text = "창생의 진리"
   },
   AwakerPotency_54162_PotencyDesc = {
-    Text = "「타격」과 「방어」 사용 시 공격력 15%의 임시 힘을 획득합니다. 「선율」 효과가 발동할 경우, 해당 효과로 획득하는 임시 힘이 2배가 됩니다."
+    Text = "「기본 타격」과 「기본 방어」 사용 시 공격력 10%에 해당하는 임시 힘을 획득한다. 「음악」 효과가 발동될 경우, 해당 효과로 획득하는 임시 힘을 2배로 획득한다."
   },
   AwakerPotency_54162_PotencyName = {
     Text = "영혼의 협주곡"
   },
   AwakerPotency_54163_PotencyDesc = {
-    Text = "「반복되는 선율」이 부여된 카드의 산출력 소비가 2 감소합니다."
+    Text = "「반복되는 선율」이 부여된 카드의 행동력 소비가 2 감소한다."
   },
   AwakerPotency_54163_PotencyName = {
-    Text = "꿈속의 원무곡"
+    Text = "꿈속의 왈츠"
   },
   AwakerPotency_54164_PotencyDesc = {
-    Text = "「선율」 효과를 발동하거나, 「협주의 교향」을 사용한 후, 하멜른의 크리티컬 확률과 크리티컬 피해가 1% 상승합니다. 10회 발동할 때마다 해당 전투에서 「영혼의 서곡」 및 「원초의 선율」 피해 횟수가 1 증가하며, 최대 3회까지 증가할 수 있습니다."
+    Text = "「음악」 효과를 발동하거나, 「협주의 교향곡」을 사용한 후, 하멜른이 크리티컬률과 크리티컬 피해를 1% 획득한다. 10회 발동될 때마다 해당 전투에서 「영혼의 서곡」 및 「원초의 선율」의 피해 횟수가 1 증가한다, 최대 3회까지 증가."
   },
   AwakerPotency_54164_PotencyName = {
     Text = "월하의 광상곡"
@@ -3333,7 +3450,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_54169_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 각 공격이 피해를 입힐 때, 대상에게 무작위로 1종의 기묘한 부정 효과를 부여하며, 추가로 「선율」이 없는 비소모 비파생 명령 카드 1장을 선택하여 「반복되는 선율」을 부여합니다."
+    Text = "각 공격으로 피해를 입힐 시, 대상에게 랜덤으로 기묘한 디버프를 1종 부여하며, 추가로 「음악」이 없는 비소모 비파생 명령 카드를 1장 선택해 「반복되는 선율」을 부여한다."
   },
   AwakerPotency_54169_PotencyName = {
     Text = "종말의 소나타"
@@ -3375,10 +3492,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_54179_PotencyDesc = {
-    Text = "영지깨어남 「이 곡은 찬송받아 마땅하다」가 강화를 획득하여, 턴 시작 시 악음을 보유한 지령 카드 1장당 하멜린이 5 포인트의 광기를 획득합니다. 하멜린이 광기 폭발 발동 시 악음을 보유한 지령 카드 2장당 피해 횟수가 +1됩니다."
+    Text = "영지 각성 「칭송받아 마땅한 곡」이 강화를 획득해, 턴 시작 시 음악을 보유한 명령 카드 1장당 하멜른이 광기를 5pt 획득한다. 하멜른이 광기 폭발 발동 시 음악을 보유한 명령 카드 2장당 피해 횟수가 1 증가한다."
   },
   AwakerPotency_54179_PotencyName = {
-    Text = "만계가 이곳에서 울려 퍼지다"
+    Text = "이곳에서 만계가 울려 퍼진다"
   },
   AwakerPotency_54180_PotencyName = {
     Text = "인격 심화"
@@ -3393,7 +3510,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_54184_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 타비의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 발견하는 카드의 수가 5장에서 10장으로 변경되고, 즉시 산출력 3을 획득합니다."
+    Text = "초월 폭발: 타비의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 발견하는 카드의 수가 5장에서 10장으로 변경되고, 즉시 산출력 3을 획득합니다."
   },
   AwakerPotency_54184_PotencyName = {
     Text = "무한히 빛나는 광휘"
@@ -3411,25 +3528,25 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_78946_PotencyDesc = {
-    Text = "「혼돈의 깃발 신호」가 모든 적에게 1턴 동안 허약을 부여합니다. 촉수 1개마다 「항로 인도」의 방어막, 힘 및 촉수 피해가 5% 증가하며, 최대 50%까지 증가합니다."
+    Text = "「혼돈의 깃발 신호」가 전체 적에게 1턴 동안 허약을 부여한다. 촉수 1개마다 「항로 개척」의 방어막, 힘 및 촉수 피해가 5% 증가하며, 이는 최대 50%까지 증가한다."
   },
   AwakerPotency_78946_PotencyName = {
-    Text = "육분의 측량"
+    Text = "별자리 측량"
   },
   AwakerPotency_78947_PotencyDesc = {
-    Text = "「심해를 비추는 인도」가 모든 적에게 1턴 동안 취약을 부여하고, 임시 크리티컬 피해를 30% 상승시킵니다. 해당 전투에서 죽음 저항이 발동할 때마다 상승량이 15%씩 증가합니다."
+    Text = "「만리해를 밝히는 등불」이 전체 적에게 1턴 동안 취약을 부여하고, 임시 크리티컬 피해를 30% 증가시킨다. 해당 전투에서 죽음 저항이 발동할 때마다 추가로 15% 증가된다."
   },
   AwakerPotency_78947_PotencyName = {
-    Text = "후회 없는 희생"
+    Text = "후회 없을 희생"
   },
   AwakerPotency_78948_PotencyDesc = {
-    Text = "「타격」과 「방어」로 획득하는 광기가 5 증가하고, 다음 「여파」 효과를 얻습니다: 다음 사용 시 얻는 광기가 5 증가합니다. (최대 2회 중첩)"
+    Text = "「기본 타격」과 「기본 방어」로 획득하는 광기가 5pt 증가하고, 「여파」를 획득한다: 다음 드로우 시 획득하는 광기가 5pt 증가된다, 최대 2회까지 중첩."
   },
   AwakerPotency_78948_PotencyName = {
     Text = "북극성의 속삭임"
   },
   AwakerPotency_78949_PotencyDesc = {
-    Text = "영지깨어남 「비상의 숙원」이 강화되어, 카스토르가 매 턴 처음으로 흑우를 낼 때 전열 적에게 천부 「성우 세죄」에 해당하는 침식을 부여하며, 침식 제거 시 잃는 생명력이 300%에서 500%로 증가합니다."
+    Text = "영지각성 「비상의 숙원」이 강화되어, 카스토르가 매 턴 처음으로 흑우를 낼 때 전열 적에게 천부 「성우 세죄」에 해당하는 침식을 부여하며, 침식 제거 시 잃는 생명력이 300%에서 500%로 증가합니다."
   },
   AwakerPotency_78949_PotencyName = {
     Text = "속죄의 영야"
@@ -3447,7 +3564,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_78961_PotencyDesc = {
-    Text = "영지깨어남 「요충의 부름」이 강화를 획득하여, 클레멘틴이 가하는 피해 횟수가 +1되며, 「공감」 상한이 20으로 증가합니다."
+    Text = "영지 각성 「괴충의 부름」이 강화를 획득해, 클레멘타인이 입히는 피해 횟수가 1 증가되며, 「공감」 상한이 20으로 증가된다."
   },
   AwakerPotency_78961_PotencyName = {
     Text = "집단 무의식 공간"
@@ -3471,7 +3588,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_78972_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>：추가로 「검은 깃털」 3장을 손패에 추가합니다. 이번 턴에 「검은 깃털」의 보존 효과로 생성하는 방어막이 카스토르의 방어력 10%만큼 증가하고, 「검은 깃털」을 사용할 때마다 추가로 카스토르 공격력 160%의 「침식」을 대상에게 부여합니다."
+    Text = "초월 폭발：추가로 「검은 깃털」 3장을 손패에 추가합니다. 이번 턴에 「검은 깃털」의 보존 효과로 생성하는 방어막이 카스토르의 방어력 10%만큼 증가하고, 「검은 깃털」을 사용할 때마다 추가로 카스토르 공격력 160%의 「침식」을 대상에게 부여합니다."
   },
   AwakerPotency_78972_PotencyName = {
     Text = "가시의 바다를 넘어"
@@ -3489,10 +3606,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_78982_PotencyDesc = {
-    Text = "영지깨어남 「원해에 침몰」이 강화를 획득하여, 코퍼산트가 매 턴 첫 번째 「징벌 뇌정」과 「혼돈 기어」 사용 시 추가로 「항해」 1장을 손에 넣으며, 「항해」 효과가 50% 증가합니다."
+    Text = "영지 각성 「먼바다의 침몰」이 강화를 획득해, 코퍼산트가 매턴 최초 「징벌의 천둥」과 「혼돈의 깃발 신호」 사용 시 「항로 인도」 1장을 손에 넣고, 「항로 인도」 효과가 50% 증가된다."
   },
   AwakerPotency_78982_PotencyName = {
-    Text = "꺼지지 않고, 멸하지 않고, 재가 되지 않고"
+    Text = "꺼지지 않고, 멸하지 않으며, 재가 되지 않는다"
   },
   AwakerPotency_78983_PotencyName = {
     Text = "인격 심화"
@@ -3540,13 +3657,13 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_78997_PotencyDesc = {
-    Text = "「흩날리는 눈의 저주」가 가하는 고정 피해 30% 증가, 광기 10점 획득. 카라부 각성체 자신, 명륜, 비밀 계약이 영역 숙련 1점을 보유할 때마다 「흩날리는 눈의 저주」가 가하는 고정 피해 0.15% 증가, 획득하는 광기 0.05점 증가."
+    Text = "「흩날리는 눈의 저주」가 입히는 고정 피해가 30% 증가되고, 광기를 10pt 획득한다. 카라부 각성체 자신, 명륜, 비밀계약이 영역 숙련 1pt를 보유할 시마다 「흩날리는 눈의 저주」가 입히는 고정 피해가 0.15% 증가되고, 획득하는 광기가 0.05pt 증가된다."
   },
   AwakerPotency_78997_PotencyName = {
     Text = "은밀한 신앙"
   },
   AwakerPotency_78998_PotencyDesc = {
-    Text = "「선물」이 다른 「축복」 2세트를 발견하며, 각 세트는 2장을 포함하고 1세트를 선택해 손에 넣음. 모든 적의 힘을 방어력의 9%만큼 영구적으로 감소시킴."
+    Text = "「선물」이 서로 다르고 「대가」를 보유한 「축복」 2세트를 발견한다. 세트당 2장이 포함되며, 1세트를 선택해 손패에 넣는다. 모든 적의 힘이 영구적으로 방어력의 9%만큼 감소한다."
   },
   AwakerPotency_78998_PotencyName = {
     Text = "흠 없는 동화"
@@ -3555,19 +3672,13 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79000_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 클레멘타인 공격력 50%의 힘과 은열쇠 충전 300%의 은열쇠 에너지를 획득합니다. 「공감」을 제거할 때, 「정신적 외상」 및 「두려움 고착」의 효과가 모두 발동합니다."
+    Text = "클레멘타인 공격력 50%에 해당하는 힘과 은열쇠 충전 300%에 해당하는 은열쇠 에너지를 획득한다. 「공감」 제거 시, 「심리적 트라우마」 및 「공포에 사로잡힘」 효과가 모두 발동된다."
   },
   AwakerPotency_79000_PotencyName = {
     Text = "잠재의식의 침식"
   },
   AwakerPotency_79001_PotencyName = {
     Text = "인격 심화"
-  },
-  AwakerPotency_79002_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 본원 툴루의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 계역의 스킬 카드 10장에서 3장을 발견하고, 즉시 산출력 3을 획득합니다."
-  },
-  AwakerPotency_79002_PotencyName = {
-    Text = "무한히 빛나는 광휘"
   },
   AwakerPotency_79003_PotencyName = {
     Text = "인격 심화"
@@ -3590,9 +3701,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79009_PotencyName = {
     Text = "인격 심화"
   },
-  AwakerPotency_79010_PotencyName = {
-    Text = "인격 심화"
-  },
   AwakerPotency_79011_PotencyName = {
     Text = "인격 심화"
   },
@@ -3600,19 +3708,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79013_PotencyDesc = {
-    Text = "전투 시작 시, 「공감」 5스택을 획득합니다. 「생체 재구성」의 기본 피해량이 20% 상승합니다."
+    Text = "전투 시작 시, 「공감」 5스택을 획득한다. 「생명체 재구성」의 기본 피해가 20% 증가된다."
   },
   AwakerPotency_79013_PotencyName = {
     Text = "마음의 문을 두드리다"
-  },
-  AwakerPotency_79014_PotencyName = {
-    Text = "인격 심화"
-  },
-  AwakerPotency_79016_PotencyDesc = {
-    Text = "「만물을 꿰뚫는 이치」 로 변화한 명령 카드의 산출력 소비가 1 감소합니다. 「시공을 가르는 날개」 사용 시 추가로 「영감」 한 장을 손패에 넣습니다."
-  },
-  AwakerPotency_79016_PotencyName = {
-    Text = "무한한 지혜"
   },
   AwakerPotency_79017_PotencyName = {
     Text = "인격 심화"
@@ -3621,9 +3720,6 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79020_PotencyName = {
-    Text = "인격 심화"
-  },
-  AwakerPotency_79021_PotencyName = {
     Text = "인격 심화"
   },
   AwakerPotency_79024_PotencyDesc = {
@@ -3654,7 +3750,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79029_PotencyDesc = {
-    Text = "카라부 광기 폭발 피해 횟수 +2. 「과식」 각 층이 제공하는 HP 상한 보너스 효과 50% 증가, 광기 폭발 기본 피해와 방어막 보너스 효과 50% 증가."
+    Text = "카라부의 광기 폭발 피해 횟수가 2 증가한다. 「과식」 매 스택이 주는 HP 상한 보너스 효과가 50% 증가하고, 광기 폭발 기본 피해와 방어막 보너스 효과가 50% 증가한다."
   },
   AwakerPotency_79029_PotencyName = {
     Text = "3번의 서약"
@@ -3663,9 +3759,6 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79031_PotencyName = {
-    Text = "인격 심화"
-  },
-  AwakerPotency_79033_PotencyName = {
     Text = "인격 심화"
   },
   AwakerPotency_79034_PotencyName = {
@@ -3690,7 +3783,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79042_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 벌처의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
+    Text = "초월 폭발: 벌처의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
   },
   AwakerPotency_79042_PotencyName = {
     Text = "무한히 빛나는 광휘"
@@ -3725,17 +3818,8 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79050_PotencyName = {
     Text = "인격 심화"
   },
-  AwakerPotency_79051_PotencyName = {
-    Text = "인격 심화"
-  },
-  AwakerPotency_79052_PotencyDesc = {
-    Text = "「만물귀일」 로 발견한 카드에 준비 1이 추가됩니다."
-  },
-  AwakerPotency_79052_PotencyName = {
-    Text = "전지전능"
-  },
   AwakerPotency_79053_PotencyDesc = {
-    Text = "카라부가 7번째로 「타격」 또는 「방어」를 사용할 때마다 「봉헌」 1층을 획득하고 「대가」가 다른 「축복」 2장을 발견하여 1장을 선택해 손에 넣음."
+    Text = "카라부가 7번째로 「타격」 또는 「방어」를 사용할 시마다 「봉헌」 1스택을 획득하고 「대가」가 다른 「축복」 2장을 발견 후 1장을 선택해 손에 넣는다."
   },
   AwakerPotency_79053_PotencyName = {
     Text = "7번의 예배"
@@ -3780,10 +3864,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79065_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 촉수 3개를 생성하고, 버린 카드의 「여파」 효과가 추가로 1회 발동됩니다."
+    Text = "촉수 3개를 생성하고, 버린 카드의 「여파」 효과를 1회 추가 발동한다."
   },
   AwakerPotency_79065_PotencyName = {
-    Text = "죽음에 맞서는 천화"
+    Text = "죽음을 마주하는 천화"
   },
   AwakerPotency_79066_PotencyName = {
     Text = "인격 심화"
@@ -3804,13 +3888,13 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79071_PotencyDesc = {
-    Text = "영지 각성 「인형극장 개막」이 강화되어, 「소멸」 사용 후 즉시 모든 적에게 「운명 재단」의 50%에 해당하는 순수 피해를 가하며, 다음 광기 폭발이 가하는 피해 증폭과 방어막이 50% 증가."
+    Text = "영지 각성 「인형극장 개막」이 강화되어, 「소멸」 사용 후 즉시 모든 적에게 「운명 재단」의 50%에 해당하는 순수 피해를 가하며, 다음 광기 폭발이 가하는 피해 증폭과 방어막이 50% 증가한다."
   },
   AwakerPotency_79071_PotencyName = {
     Text = "모이라이의 종장"
   },
   AwakerPotency_79072_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 란테고스의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 계역의 스킬 카드 10장에서 3장을 발견하고, 즉시 산출력 3을 획득합니다."
+    Text = "초월 폭발: 란테고스의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 계역의 스킬 카드 10장에서 3장을 발견하고, 즉시 산출력 3을 획득합니다."
   },
   AwakerPotency_79072_PotencyName = {
     Text = "무한히 빛나는 광휘"
@@ -3825,12 +3909,6 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79076_PotencyName = {
-    Text = "인격 심화"
-  },
-  AwakerPotency_79077_PotencyName = {
-    Text = "인격 심화"
-  },
-  AwakerPotency_79078_PotencyName = {
     Text = "인격 심화"
   },
   AwakerPotency_79079_PotencyName = {
@@ -3855,10 +3933,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79086_PotencyDesc = {
-    Text = "영지깨어남 「정세지로」가 강화되어, 「성심」이 사용으로 인해 드로우 더미에 섞인 후, 해당 「성심」의 이번 턴 산력 소모가 0이 되며 추가로 피해의 100%에 해당하는 출혈을 부여합니다."
+    Text = "영지 각성 「정화의 길」이 강화를 획득해, 「성심」 사용으로 인해 드로우 더미에 섞이게 될 시, 해당 「성심」의 이번 턴 행동력 소모가 0이 되며 추가로 피해의 100%에 해당하는 출혈을 부여한다."
   },
   AwakerPotency_79086_PotencyName = {
-    Text = "성심장명"
+    Text = "영원히 빛나는 성심"
   },
   AwakerPotency_79087_PotencyName = {
     Text = "인격 심화"
@@ -3873,7 +3951,7 @@ local Text_AwakerPotency = readonly({
     Text = "끝나지 않는 연옥"
   },
   AwakerPotency_79090_PotencyDesc = {
-    Text = "영지깨어남 「업화 재연」이 강화됩니다. 케이티구라의 「활염」 1층당 최종 피해 및 힘 효과가 +30%됩니다."
+    Text = "영지각성 「업화 재연」이 강화됩니다. 케이티구라의 「활염」 1스택당 최종 피해 및 힘 효과가 +30%됩니다."
   },
   AwakerPotency_79090_PotencyName = {
     Text = "진멸종국"
@@ -3884,20 +3962,14 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79093_PotencyName = {
     Text = "인격 심화"
   },
-  AwakerPotency_79096_PotencyName = {
-    Text = "인격 심화"
-  },
   AwakerPotency_79097_PotencyName = {
     Text = "인격 심화"
   },
   AwakerPotency_79098_PotencyName = {
     Text = "인격 심화"
   },
-  AwakerPotency_79099_PotencyName = {
-    Text = "인격 심화"
-  },
   AwakerPotency_79100_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 샨타크의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
+    Text = "초월 폭발: 샨타크의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
   },
   AwakerPotency_79100_PotencyName = {
     Text = "무한히 빛나는 광휘"
@@ -3941,9 +4013,6 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79120_PotencyName = {
     Text = "인격 심화"
   },
-  AwakerPotency_79121_PotencyName = {
-    Text = "인격 심화"
-  },
   AwakerPotency_79122_PotencyName = {
     Text = "인격 심화"
   },
@@ -3957,7 +4026,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79125_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 네프렌카의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 계역의 스킬 카드 10장에서 3장을 발견하고, 즉시 산출력 3을 획득합니다."
+    Text = "초월 폭발: 네프렌카의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 계역의 스킬 카드 10장에서 3장을 발견하고, 즉시 산출력 3을 획득합니다."
   },
   AwakerPotency_79125_PotencyName = {
     Text = "무한히 빛나는 광휘"
@@ -3974,26 +4043,17 @@ local Text_AwakerPotency = readonly({
   AwakerPotency_79129_PotencyName = {
     Text = "인격 심화"
   },
-  AwakerPotency_79131_PotencyDesc = {
-    Text = "「타격」과 「방어」 사용 시, 본원 툴루의 크리티컬 확률과 크리티컬 피해가 3% 상승합니다. (최대 30%). 탐색 중 처음으로 죽음 저항이 발동할 때, 「과거의 메아리」 1장을 손패에 추가합니다."
-  },
-  AwakerPotency_79131_PotencyName = {
-    Text = "존재하지 않는 존재"
-  },
   AwakerPotency_79132_PotencyDesc = {
-    Text = "「생체 재구성」이 추가로 클레멘타인의 은열쇠 충전 200%만큼 은열쇠 에너지를 충전합니다. 「공감」 1스택이 제거될 때마다 클레멘타인이 가하는 피해가 3% 증가합니다. 전투가 종료 시마다, 클레멘타인이 가하는 기본 피해가 25% 증가합니다."
+    Text = "「생명체 재구성」이 클레멘타인의 은열쇠 충전의 200%만큼 은열쇠 에너지를 추가로 충전한다. 「공감」이 1스택 제거될 때마다 클레멘타인이 입히는 피해가 3% 증가한다. 전투 종료 후마다, 클레멘타인이 입히는 기본 피해가 25% 증가한다."
   },
   AwakerPotency_79132_PotencyName = {
-    Text = "영혼 치료의 여정"
+    Text = "영혼 치유의 여정"
   },
   AwakerPotency_79133_PotencyDesc = {
-    Text = "턴 종료 시, 「공감」 2스택을 획득합니다. 「공감」, 「정신적 외상」, 「두려움 고착」의 최대 스택이 15로 증가합니다."
+    Text = "턴 종료 시, 「공감」 2스택을 획득한다. 「공감」, 「심리적 트라우마」, 「공포에 사로잡힘」의 스택 상한이 15로 증가된다."
   },
   AwakerPotency_79133_PotencyName = {
-    Text = "곧 나을 거에요"
-  },
-  AwakerPotency_79134_PotencyName = {
-    Text = "인격 심화"
+    Text = "금방 좋아질 거예요"
   },
   AwakerPotency_79135_PotencyName = {
     Text = "인격 심화"
@@ -4017,7 +4077,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79141_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 아포고몬의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
+    Text = "초월 폭발: 아포고몬의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
   },
   AwakerPotency_79141_PotencyName = {
     Text = "무한히 빛나는 광휘"
@@ -4056,25 +4116,25 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79150_PotencyDesc = {
-    Text = "「타격」 또는 「방어」 사용 시, 출전 깨어남체 중 1명의 「스킬」 1장을 뽑습니다. 이 효과는 매 턴 최대 1회 발동합니다."
+    Text = "「타격」 또는 「방어」 사용 시, 출전 각성체 중 1명의 「스킬」 1장을 뽑습니다. 이 효과는 매 턴 최대 1회 발동합니다."
   },
   AwakerPotency_79150_PotencyName = {
     Text = "교차 묘법"
   },
   AwakerPotency_79151_PotencyDesc = {
-    Text = "「성심」을 3번 사용하여 소모될 경우, 다음으로 사용하는 폴룩스의 명령 카드 효과가 추가로 1회 발동합니다."
+    Text = "「성심」을 3번 사용하여 소모될 경우, 다음으로 사용하는 폴룩스의 명령 카드 효과가 1회 추가로 발동된다."
   },
   AwakerPotency_79151_PotencyName = {
-    Text = "계시의 신약"
+    Text = "계시 신약"
   },
   AwakerPotency_79152_PotencyDesc = {
-    Text = "손패의 카드 1장마다 「타격」과 「방어」 사용 시 1 광기를 추가로 획득합니다. 「성심」을 1장 사용할 때마다 다음으로 사용하는 「부정의 심판」의 산출력 소비가 1 감소합니다."
+    Text = "손패 카드 1장마다 「타격」과 「방어」 사용 시 광기를 1pt 추가 획득한다.\n「성심」 1장 사용 시마다 다음으로 사용하는 「속죄의 심판」의 행동력 소비가 1 감소한다."
   },
   AwakerPotency_79152_PotencyName = {
-    Text = "구세의 광염"
+    Text = "구원의 손길"
   },
   AwakerPotency_79153_PotencyDesc = {
-    Text = "전투 시작 시 「성심」 1장을 손패에 추가합니다."
+    Text = "전투 시작 시, 「성심」 1장을 손에 넣는다."
   },
   AwakerPotency_79153_PotencyName = {
     Text = "등불의 전령"
@@ -4104,7 +4164,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79164_PotencyDesc = {
-    Text = "영지깨어남 「묘원 화실타래」이 강화를 획득하여, 「회영모형」이 창구한 황금 유물의 지속 턴 수가 1턴에서 2턴으로 증가합니다."
+    Text = "영지각성 「묘원 화실」이 강화를 획득하여, 「회영모형」이 창구한 황금 유물의 지속 턴 수가 1턴에서 2턴으로 증가합니다."
   },
   AwakerPotency_79164_PotencyName = {
     Text = "그림 속 세계"
@@ -4134,10 +4194,10 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79173_PotencyDesc = {
-    Text = "이번 턴 동안 폴룩스의 각 명령 카드에 추가로 50%의 「고통 구원」 효과가 적용됩니다. 추가로 「성심」 1장을 손패에 추가하고, 자신의 다음 명령 카드 효과가 추가로 1회 발동합니다."
+    Text = "이번 턴 동안 폴룩스의 명령 카드에 「고통 구원」 효과가 50% 적용된다. 「성심」 1장을 추가로 손에 넣고, 다음으로 사용하는 폴룩스의 명령 카드 효과가 1회 추가 발동된다."
   },
   AwakerPotency_79173_PotencyName = {
-    Text = "백야를 밝히는 성광"
+    Text = "백야를 가르는 빛"
   },
   AwakerPotency_79174_PotencyName = {
     Text = "인격 심화"
@@ -4212,19 +4272,19 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79196_PotencyDesc = {
-    Text = "아라크네의 광기 폭발로 인한 임시 피해 증폭이 25% 증가합니다. 아라크네 깨어남체가 자신, 명륜, 비밀 계약을 통해 1점 영역 마스터리를 보유할 때마다, 발생하는 임시 피해 증폭 효과가 추가로 0.25% 증가합니다."
+    Text = "아라크네의 광기 폭발로 인한 임시 피해 증폭이 25% 증가합니다. 아라크네 각성체가 자신, 명륜, 비밀 계약을 통해 1점 영역 마스터리를 보유할 때마다, 발생하는 임시 피해 증폭 효과가 추가로 0.25% 증가합니다."
   },
   AwakerPotency_79196_PotencyName = {
     Text = "읽어낸 미래"
   },
   AwakerPotency_79197_PotencyDesc = {
-    Text = "\"영겁의 베틀\"로 인한 \"운명의 판결\"이 50% 상승합니다.\"운명을 얽는 실타래\"이 \"준비\"와 \"보존\"을 얻습니다."
+    Text = "\"영겁의 베틀\"로 인한 \"운명의 판결\"이 50% 상승합니다.\"운명을 얽는 실\"이 \"준비\"와 \"보존\"을 얻습니다."
   },
   AwakerPotency_79197_PotencyName = {
     Text = "빚어낸 만물"
   },
   AwakerPotency_79198_PotencyDesc = {
-    Text = "\"운명을 짜는 자\" 상한이 3에서 5로 증가하였고, \"끝없는 실타래타래\"로 얻는 \"싱귤래리티 프리즘\"의 수량이 두 배로 증가합니다."
+    Text = "\"운명을 짜는 자\" 상한이 3에서 5로 증가하였고, \"끝없는 실타래\"로 얻는 \"싱귤래리티 프리즘\"의 수량이 두 배로 증가합니다."
   },
   AwakerPotency_79198_PotencyName = {
     Text = "숙명은 내가 짠 대로"
@@ -4251,7 +4311,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79220_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 훈련 모드 아군 캠퍼스 고양이의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
+    Text = "초월 폭발: 훈련 모드 아군 캠퍼스 고양이의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
   },
   AwakerPotency_79220_PotencyName = {
     Text = "무한히 빛나는 광휘"
@@ -4287,7 +4347,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_79228_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 훈련 모드 적 캠퍼스 고양이의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
+    Text = "초월 폭발: 훈련 모드 적 캠퍼스 고양이의 피해량, 방어막, 치유량이 일시적으로 35% 증가하며, 현재 영역의 스킬 카드 10장 중 3장을 발견하고, 즉시 산출력 3을 획득합니다."
   },
   AwakerPotency_79228_PotencyName = {
     Text = "무한히 빛나는 광휘"
@@ -4362,7 +4422,7 @@ local Text_AwakerPotency = readonly({
     Text = "인격 심화"
   },
   AwakerPotency_95791_PotencyDesc = {
-    Text = "<OverLimitUtlSkillKeywords:초월 폭발>: 이번 광기 폭발의 크리티컬 확률이 25%, 기본 피해가 50%, 최종 피해가 100% 상승합니다."
+    Text = "초월 폭발: 이번 광기 폭발의 크리티컬 확률이 25%, 기본 피해가 50%, 최종 피해가 100% 상승합니다."
   },
   AwakerPotency_95791_PotencyName = {
     Text = "모든 영혼의 만찬"

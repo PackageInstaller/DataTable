@@ -89,8 +89,7 @@ function BattleMonsterSpawnerMgr:SpawnMonsterWithConfig(tid, battleFieldPos, def
   end
   roleData.properties[BP.hp] = math.ceil(roleData.properties.hp)
   roleData.properties[BP.max_hp] = roleData.properties.hp
-  do return self.battleEngine.roleMgr.SpawnMonster, self.battleEngine.roleMgr end
-  return self.battleEngine.roleMgr.SpawnMonster, self.battleEngine.roleMgr, roleData, roleData.properties.hp, nil, nil, roleData[k], roleData.properties, propertyName, monsterConfig, dataConfig
+  return self.battleEngine.roleMgr:SpawnMonster(roleData)
 end
 
 function BattleMonsterSpawnerMgr:OnSnapShot()

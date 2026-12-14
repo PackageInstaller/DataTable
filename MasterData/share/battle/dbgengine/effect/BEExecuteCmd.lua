@@ -19,8 +19,7 @@ function BEExecuteCmd:DoEffect()
   end
   self.totalEffectTimes = exeTimes
   self.leftEffectTimes = self.totalEffectTimes
-  do return self.DoMultiEffect end
-  return self.DoMultiEffect, self
+  return self:DoMultiEffect()
 end
 
 function BEExecuteCmd:__DoMultiEffect()

@@ -139,7 +139,7 @@ function AwakerTalentComp:BindButtons(binder)
   binder:BindComponent(CommonCurrencyGroupItem(self.ui.UI_Common_Item_Coin_Group, {
     DT.GetConstant("GoldItemTid"),
     DT.GetConstant("CommonSummonItemTid")
-  }))
+  }, false, false, nil, "trade"))
   self.ui.UI_Common_Item_Coin_Group:SetActive(not AwakerDataUtils.IsMocking())
   binder:BindButtonClick(self.ui.Image_Location, System.fn(self, self.JumpToTask))
 end
@@ -228,8 +228,7 @@ function AwakerTalentComp:BindTalentItemRed(cbinder)
     cbinder:BindToVisible(talentUIRes.RedDot, function()
       local talentTid = self.extModel:GetTalentIdByIndex(i)
       if talentTid then
-        do return RedPointDataUtils.IsShowTalentRed end
-        return RedPointDataUtils.IsShowTalentRed, talentTid
+        return RedPointDataUtils.IsShowTalentRed(talentTid)
       end
     end)
   end
@@ -328,8 +327,7 @@ function AwakerTalentComp:SetReqBtnInfo()
   local maxLevel = self.extModel:GetTalentMaxLevelByIndex(selectIndex)
   local awakerTid = self.extModel.awakerTid
   self.binder:BindToText(self.ui.Text_Levelup_Btn, function()
-    do return self._GetLevelUpText end
-    return self._GetLevelUpText, self
+    return self:_GetLevelUpText()
   end)
   self.binder:SetText(self.ui.Text_Condition, LT.Text(0 == level and "TalentActivationConditions" or "TalentUpgradeConditions"))
   local isUnlocked, unlockDesc, jumpTo = self.extModel:IsUnlockedByIndex(selectIndex)
@@ -359,11 +357,9 @@ function AwakerTalentComp:_GetLevelUpText()
   local costMoney = self.extModel:GetUpgradeNeedMoney(index)
   if self.extModel:IsUpgradeItemEnough(index) or not ItemAlchemyUtils.OpenUpgradeViewWithItemFlatList(self.extModel:GetRequireItemByIndex(index), true, costMoney) then
     local level = self.extModel.level
-    do return LT.Text end
-    return LT.Text, 0 == level and "AwakerPotencyBtnText" or "AwakerUpgradeBtnText", costMoney
+    return LT.Text(0 == level and "AwakerPotencyBtnText" or "AwakerUpgradeBtnText")
   else
-    do return LT.Text end
-    return LT.Text, "AwakerUpgradeMaterialCompose", 0 == level and "AwakerPotencyBtnText" or "AwakerUpgradeBtnText", costMoney
+    return LT.Text("AwakerUpgradeMaterialCompose")
   end
 end
 

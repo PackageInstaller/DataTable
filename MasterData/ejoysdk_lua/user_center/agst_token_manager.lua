@@ -38,8 +38,7 @@ function M.build_agst_token(pid, ext, ver)
   local agst_ver = ver or BASE_MODEL.AGST_VERSION
   E.LOG.debug(TAG, "agst# token version " .. agst_ver)
   local pack = compat_string.pack("<Bs1I4Bs1", agst_ver, pid, timestamp, AGST_EXT_TYPE, ext)
-  do return _ejoysdk_crypt.base64encode end
-  return _ejoysdk_crypt.base64encode, pack, pid, timestamp, AGST_EXT_TYPE, ext, timestamp
+  return _ejoysdk_crypt.base64encode(pack)
 end
 
 function M.get_token(cb)

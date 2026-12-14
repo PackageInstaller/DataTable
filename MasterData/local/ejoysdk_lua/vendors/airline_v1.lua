@@ -261,13 +261,11 @@ function M.check_function_support(func)
 end
 
 function M.is_delete_msg_check()
-  do return M.check_function_support end
-  return M.check_function_support, SYNC_IS_DELETE_MSG_CHECK
+  return M.check_function_support(SYNC_IS_DELETE_MSG_CHECK)
 end
 
 function M.is_delete_app_update()
-  do return M.check_function_support end
-  return M.check_function_support, SYNC_IS_DELETE_APP_UPDATE
+  return M.check_function_support(SYNC_IS_DELETE_APP_UPDATE)
 end
 
 function M.should_lua_login()

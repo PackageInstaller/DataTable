@@ -90,8 +90,7 @@ function BpTaskModel:GetTaskProgress(taskUid)
   if count < limitNum and taskCfg.TaskType ~= CommonDefine.TaskType.TaskType_Period and self:_IsGuideNoteActivityFullByTaskCfg(taskCfg) then
     return "ActivityFull"
   end
-  do return string.format, "%s/%s", count end
-  return string.format, "%s/%s", count, taskProgressLimit
+  return string.format("%s/%s", count, taskProgressLimit)
 end
 
 function BpTaskModel:GetTaskCountDown(taskUid)
@@ -103,27 +102,22 @@ function BpTaskModel:GetTaskCountDown(taskUid)
   local countDown = endTs - TimeUtils.GetServerTime()
   local d, h, m = TimeUtils.ConvertTime(countDown)
   if countDown >= TimeUtils.OneDaySeconds then
-    do return LT.Textf, "BattlePassLeftTimeMore", d end
-    return LT.Textf, "BattlePassLeftTimeMore", d, h
+    return LT.Textf("BattlePassLeftTimeMore", d, h)
   end
-  do return LT.Textf, "BattlePassLeftTimeLess", h end
-  return LT.Textf, "BattlePassLeftTimeLess", h, m
+  return LT.Textf("BattlePassLeftTimeLess", h, m)
 end
 
 local function GetWeeklyTaskCountDown()
   local countDown = TimeCfgUtils.GetNextMonday()
   local d, h, m = TimeUtils.ConvertTime(countDown)
   if countDown >= 86400 then
-    do return LT.Textf, "BattlePassLeftTimeMore", d end
-    return LT.Textf, "BattlePassLeftTimeMore", d, h
+    return LT.Textf("BattlePassLeftTimeMore", d, h)
   end
-  do return LT.Textf, "BattlePassLeftTimeLess", h end
-  return LT.Textf, "BattlePassLeftTimeLess", h, m
+  return LT.Textf("BattlePassLeftTimeLess", h, m)
 end
 
 local function GetPeriodTaskCountDown()
-  do return end
-  return BattlePassDataUtils.GetEndCountDown, nil
+  return BattlePassDataUtils.GetEndCountDown()
 end
 
 local taskSeverIdx2CountDownFuncMap = {
@@ -134,8 +128,7 @@ local taskSeverIdx2CountDownFuncMap = {
 function BpTaskModel:GetTaskGroupCountDown(svrIdx)
   local coundDownFunc = taskSeverIdx2CountDownFuncMap[svrIdx]
   if coundDownFunc then
-    do return end
-    return coundDownFunc
+    return coundDownFunc()
   end
   return ""
 end

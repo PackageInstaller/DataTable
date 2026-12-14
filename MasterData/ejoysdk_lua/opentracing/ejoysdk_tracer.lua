@@ -15,8 +15,7 @@ local TAG = EM.MODULE.OPENTRACING .. "EjoyTracer"
 local LUA_OPENTRACING_VERSION = "1.3.2.0"
 
 function M:unique_id()
-  do return end
-  return EUUID.random_i64
+  return EUUID.random_i64()
 end
 
 local TracerBuilder = Class:Inherit("TracerBuilder")
@@ -60,8 +59,7 @@ function TracerBuilder:with_tags(kv_tags)
 end
 
 function TracerBuilder:create_tracer()
-  do return M.New, M end
-  return M.New, M, self
+  return M:New(self)
 end
 
 function TracerBuilder:build()
@@ -72,8 +70,7 @@ function TracerBuilder:build()
       return
     end
   end
-  do return self.create_tracer end
-  return self.create_tracer, self, "TracerBuilder:new reporter is nil"
+  return self:create_tracer()
 end
 
 M.TracerBuilder = TracerBuilder
@@ -101,17 +98,14 @@ function SpanBuilder:add_reference(reference_type, reference)
 end
 
 function SpanBuilder:as_child_of(span_context)
-  do return self.add_reference, self, ETAGS.CHILD_OF end
-  return self.add_reference, self, ETAGS.CHILD_OF, span_context
+  return self:add_reference(ETAGS.CHILD_OF, span_context)
 end
 
 function SpanBuilder:as_child_of_span(parent)
   if nil ~= parent then
-    do return self.add_reference, self, ETAGS.CHILD_OF, parent:context() end
-    return self.add_reference, self, ETAGS.CHILD_OF, parent:context()
+    return self:add_reference(ETAGS.CHILD_OF, parent:context())
   end
-  do return self.add_reference, self, ETAGS.CHILD_OF end
-  return self.add_reference, self, ETAGS.CHILD_OF, nil, parent:context()
+  return self:add_reference(ETAGS.CHILD_OF, nil)
 end
 
 function SpanBuilder:with_tag(k, v)
@@ -136,8 +130,7 @@ function SpanBuilder:preferred_reference()
       end
     end
   end
-  do return prefer.get_span_context end
-  return prefer.get_span_context, prefer, 1, nil, self.references[i], ETAGS.CHILD_OF, prefer.reference_type
+  return prefer:get_span_context()
 end
 
 function SpanBuilder:create_new_context()
@@ -156,8 +149,7 @@ end
 
 function SpanBuilder:get_baggage()
   if 1 == #self.references then
-    do return self.references[1]:get_span_context().get_baggage end
-    return self.references[1]:get_span_context().get_baggage, self.references[1]:get_span_context(), nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return self.references[1]:get_span_context():get_baggage()
   else
     local baggage
     for _, v in pairs(self.references) do
@@ -246,13 +238,11 @@ function M:http_headers_inject(span_context, carrier)
 end
 
 function M:http_headers_extract(carrier)
-  do return self.http_codec.extract, self.http_codec end
-  return self.http_codec.extract, self.http_codec, carrier
+  return self.http_codec:extract(carrier)
 end
 
 function M:context_as_string(span_context)
-  do return self.http_codec.context_as_string, self.http_codec end
-  return self.http_codec.context_as_string, self.http_codec, span_context
+  return self.http_codec:context_as_string(span_context)
 end
 
 function M:scope_manager()
@@ -260,8 +250,7 @@ function M:scope_manager()
 end
 
 function M:active_span()
-  do return self.scope_manager.active_span end
-  return self.scope_manager.active_span, self.scope_manager
+  return self.scope_manager:active_span()
 end
 
 function M:report_span(span)
@@ -273,13 +262,11 @@ function M:report_span(span)
 end
 
 local function create_span_builder(tracer, operation_name)
-  do return M.SpanBuilder.New, M.SpanBuilder, tracer end
-  return M.SpanBuilder.New, M.SpanBuilder, tracer, operation_name
+  return M.SpanBuilder:New(tracer, operation_name)
 end
 
 function M:build_span(operation_name)
-  do return create_span_builder, self end
-  return create_span_builder, self, operation_name
+  return create_span_builder(self, operation_name)
 end
 
 function M:close()
@@ -291,8 +278,7 @@ function M:get_hostname()
 end
 
 function M:activate_span(span)
-  do return self.scope_manager.activate, self.scope_manager end
-  return self.scope_manager.activate, self.scope_manager, span
+  return self.scope_manager:activate(span)
 end
 
 return M

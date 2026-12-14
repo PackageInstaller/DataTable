@@ -27,8 +27,14 @@ local Text_ShopType = readonly({
   ShopType_145432_ShopName = {
     Text = "Altar Pengorbanan Koloseum"
   },
-  ShopType_146866_ShopName = {
+  ShopType_148956_ShopName = {
+    Text = "Ransel Pedagang Keliling"
+  },
+  ShopType_152467_ShopName = {
     Text = "Teks sementara"
+  },
+  ShopType_153909_ShopName = {
+    Text = "Altar Pengorbanan Koloseum"
   },
   ShopType_18651_ShopName = {
     Text = "Penukaran Mutiara Fusi"

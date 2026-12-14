@@ -40,8 +40,7 @@ local function createDungeonSweepPanelModelState(stageId, activityTid, limitTime
       local haveNum = ItemDataUtils.GetItemNum(costItemTid) or 0
       canSweepTime = math.floor(haveNum / StageCfgUtils.GetExtraCostItemNum(state.stageId))
     end
-    do return math.min, constLimit end
-    return math.min, constLimit, canSweepTime, haveNum / StageCfgUtils.GetExtraCostItemNum(state.stageId), state.stageId
+    return math.min(constLimit, canSweepTime)
   end
   
   state.sweepTimes = 1

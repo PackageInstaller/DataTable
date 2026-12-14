@@ -74,8 +74,7 @@ function DungeonMaterailSubView:_InitTableView()
     end
     return #self.stageData
   end, function(view, index)
-    do return self._StageCellAtIndex, self, view end
-    return self._StageCellAtIndex, self, view, index
+    return self:_StageCellAtIndex(view, index)
   end)
   
   function self.stageView.reloadFinishCallback()
@@ -91,8 +90,7 @@ function DungeonMaterailSubView:_InitTableView()
     end
     return #self.InitRelicData
   end, function(view, index)
-    do return self._RelicCellAtIndex, self, view end
-    return self._RelicCellAtIndex, self, view, index
+    return self:_RelicCellAtIndex(view, index)
   end)
   self.rewardView = self:CreateTableview(self.ui.ScrollView_Article, function()
     if not self.rewardData then
@@ -100,8 +98,7 @@ function DungeonMaterailSubView:_InitTableView()
     end
     return #self.rewardData
   end, function(view, index)
-    do return self._RewardCellAtIndex, self, view end
-    return self._RewardCellAtIndex, self, view, index
+    return self:_RewardCellAtIndex(view, index)
   end)
 end
 
@@ -144,8 +141,7 @@ function DungeonMaterailSubView:_RewardCellAtIndex(view, index)
 end
 
 function DungeonMaterailSubView:GetDefaultStageId(stageDataList)
-  do return CopyDataUtils.GetDefaultStageTid end
-  return CopyDataUtils.GetDefaultStageTid, stageDataList
+  return CopyDataUtils.GetDefaultStageTid(stageDataList)
 end
 
 function DungeonMaterailSubView:_RefrshInfoDetail(stageId)
@@ -172,7 +168,7 @@ function DungeonMaterailSubView:_RefrshInfoDetail(stageId)
     star = starLevel,
     clickFunc = function()
       if stageId then
-        UIManager.Instance:Reopen(Urls.StageStarDetailPanel, {stageTid = stageId, star = starLevel})
+        UIManager.Instance:Reopen(Urls.WorldStageStarDetailView, {stageTid = stageId, star = starLevel})
       else
         Logger.Warn("没有传入stageTid")
       end

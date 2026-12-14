@@ -9,6 +9,7 @@ local Vue = require("Vue.Vue")
 function RedDotController:OnInit()
   EventMgr.Instance.AfterAddUIPanel:RegisterEvent(System.fn(self, self._OnViewOpening))
   EventMgr.Instance.AfterCloseUIPanel:RegisterEvent(System.fn(self, self._OnViewClosed))
+  EventMgr.Instance.OnPanelRenderStateChanged:RegisterEvent(System.fn(self, self._OnPanelRenderStateChanged))
   EventMgr.Instance.OnProtoMsgResponse:RegisterEvent(System.fn(self, self._OnProtoMsgData))
   EventMgr.Instance.OnProtoMsgRequest:RegisterEvent(System.fn(self, self._OnProtoMsgData))
   self:RegisterNotify(NotifyId.OnStoryReviewRedStatusChanged, self._OnStoryReviewRedStatusChanged, self)
@@ -18,6 +19,7 @@ function RedDotController:OnReset()
   self._redDotId2TreeFuncDict = {}
   self._redDotComponents = {}
   self._toUpdateCompComps = {}
+  self._pendingRenderRefreshUrls = {}
   self:_RegisterRedDotTrees()
 end
 
@@ -40,9 +42,14 @@ function RedDotController:_RegisterRedDotTrees()
   self:RegisterRedDotTree(DynamicRedDotID.ActivityWorldBossEntry, RedDotActivityTreeUtils.GetTwoAnniversaryWorldBossEntryRedDotTree)
   self:RegisterRedDotTree(DynamicRedDotID.GuideNoteSidebarTab, RedDotTreeUtils.GetGuideNoteSidebarRedDotTree)
   self:RegisterRedDotTree(DynamicRedDotID.GuideNoteMainEntry, RedDotTreeUtils.GetGuideNoteMainEntryRedDotTree)
+  self:RegisterRedDotTree(DynamicRedDotID.GuideNoteSubTab, RedDotTreeUtils.GetGuideNoteSubTabRedDotTree)
   self:RegisterRedDotTree(DynamicRedDotID.GuideNoteTierReward, RedDotTreeUtils.GetGuideNoteTierRewardRedDotTree)
   self:RegisterRedDotTree(DynamicRedDotID.RedDotConversionRemain, RedDotTreeUtils.GetRedDotConversionRemainRedDotTree)
   self:RegisterRedDotTree(DynamicRedDotID.DynamicFuncNew, RedDotTreeUtils.GetDynamicFuncNewRedDotTree)
+  self:RegisterRedDotTree(DynamicRedDotID.PvpCareerLevelReward, RedDotTreeUtils.GetPvpCareerLevelRewardRedDotTree)
+  self:RegisterRedDotTree(DynamicRedDotID.SummonRealmsEntry, RedDotTreeUtils.GetSummonRealmsRedDotTree)
+  self:RegisterRedDotTree(DynamicRedDotID.SummonPoolListItem, RedDotTreeUtils.GetSummonPoolListItemRedDotTree)
+  self:RegisterRedDotTree(DynamicRedDotID.SummonPoolGroupItemRed, RedDotTreeUtils.GetSummonPoolGroupItemRedDotTree)
   self:RegisterRedDotTree(RedDotID.RecallEntry, RedDotTreeUtils.GetRecallEntryRedDotTree)
   self:RegisterRedDotTree(RedDotID.GamePassportEntry, RedDotTreeUtils.GetGamePassportEntryRedDotTree)
   self:RegisterRedDotTree(RedDotID.CopyMainEntry, RedDotTreeUtils.GetCopyMainEntryRedDotTree)
@@ -64,6 +71,7 @@ function RedDotController:_RegisterRedDotTrees()
   self:RegisterRedDotTree(DynamicRedDotID.StageGroupStarsProgRedDot, RedDotTreeUtils.GetStageGroupStarsProgRedDotTree)
   self:RegisterRedDotTree(DynamicRedDotID.StageGroupArchivementRedDot, RedDotTreeUtils.GetStageGroupArchivementRedDotTree)
   self:RegisterRedDotTree(ServerRedDotID.StageNewRedDot, RedDotTreeUtils.GetStageNewRedDotTree)
+  self:RegisterRedDotTree(DynamicRedDotID.ChapterStageNewRedDot, RedDotTreeUtils.GetChapterStageNewRedDotTree)
   self:RegisterRedDotTree(DynamicRedDotID.SubplotStageGroupRedDot, RedDotTreeUtils.GetSubplotStageGroupRedDotTree)
   self:RegisterRedDotTree(DynamicRedDotID.SubplotStageRedDot, RedDotTreeUtils.GetSubplotStageRedDotTree)
   self:RegisterRedDotTree(DynamicRedDotID.SubplotStageGroupEntryRedDot, RedDotTreeUtils.GetSubplotStageGroupEntryRedDotTree)
@@ -85,6 +93,21 @@ end
 
 function RedDotController:UnregisterRedPointFunc(redDotID)
   self._redDotId2TreeFuncDict[redDotID] = nil
+end
+
+function RedDotController:RegisterImmediateRefreshUrl(url)
+  RedDotDefine.ImmediateRefreshUrls = RedDotDefine.ImmediateRefreshUrls or {}
+  RedDotDefine.ImmediateRefreshUrls[url] = true
+end
+
+function RedDotController:UnregisterImmediateRefreshUrl(url)
+  if RedDotDefine.ImmediateRefreshUrls then
+    RedDotDefine.ImmediateRefreshUrls[url] = nil
+  end
+end
+
+function RedDotController:_IsImmediateRefresh(url)
+  return RedDotDefine.ImmediateRefreshUrls and RedDotDefine.ImmediateRefreshUrls[url]
 end
 
 function RedDotController:_OnViewOpening(url)
@@ -119,6 +142,32 @@ function RedDotController:_OnViewClosed(url)
     return
   end
   self._redDotComponents[url] = nil
+  self._pendingRenderRefreshUrls[url] = nil
+end
+
+function RedDotController:_OnPanelRenderStateChanged(url, isRendering)
+  if not isRendering then
+    return
+  end
+  if not self._pendingRenderRefreshUrls or not self._pendingRenderRefreshUrls[url] then
+    return
+  end
+  self._pendingRenderRefreshUrls[url] = nil
+  local redCompCfgs = self._redDotComponents and self._redDotComponents[url]
+  if not redCompCfgs then
+    return
+  end
+  if self:_IsImmediateRefresh(url) then
+    Vue.pauseTracking()
+    for _, redComp in pairs(redCompCfgs) do
+      redComp:UpdateRedPointStatus()
+    end
+    Vue.resetTracking()
+  else
+    for _, redComp in pairs(redCompCfgs) do
+      self._toUpdateCompComps[redComp] = true
+    end
+  end
 end
 
 function RedDotController:_OnProtoMsgData(funcName)
@@ -199,22 +248,32 @@ end
 
 function RedDotController:RefreshAllRedDots(immediately)
   table.clear(self._toUpdateCompComps)
-  if immediately then
-    Vue.pauseTracking()
-    if self._redDotComponents then
-      for _, redCompCfgs in pairs(self._redDotComponents) do
-        for _, redComp in pairs(redCompCfgs) do
+  if not self._redDotComponents then
+    return
+  end
+  local hasImmediate = false
+  for url, redCompCfgs in pairs(self._redDotComponents) do
+    local immediate = immediately or self:_IsImmediateRefresh(url)
+    for _, redComp in pairs(redCompCfgs) do
+      local panel = redComp.view
+      if panel and panel.isRendering then
+        if immediate then
+          if not hasImmediate then
+            Vue.pauseTracking()
+            hasImmediate = true
+          end
           redComp:UpdateRedPointStatus()
+        else
+          self._toUpdateCompComps[redComp] = true
         end
+        self._pendingRenderRefreshUrls[panel.url] = nil
+      elseif panel then
+        self._pendingRenderRefreshUrls[panel.url] = true
       end
     end
+  end
+  if hasImmediate then
     Vue.resetTracking()
-  elseif self._redDotComponents then
-    for _, redCompCfgs in pairs(self._redDotComponents) do
-      for _, redComp in pairs(redCompCfgs) do
-        self._toUpdateCompComps[redComp] = true
-      end
-    end
   end
 end
 
@@ -233,8 +292,7 @@ end
 function RedDotController:GetRedDotTree(redDotId, args)
   local redTreeFunc = self._redDotId2TreeFuncDict[redDotId]
   if redTreeFunc then
-    do return redTreeFunc end
-    return redTreeFunc, args
+    return redTreeFunc(args)
   end
   return nil
 end

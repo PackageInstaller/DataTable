@@ -33,16 +33,14 @@ function PvPBattleResultBasePanel:_GetCurrencyImage()
   if not self.normalReward then
     return ""
   end
-  do return ItemDataUtils.GetItemIcon end
-  return ItemDataUtils.GetItemIcon, self.normalReward.tid
+  return ItemDataUtils.GetItemIcon(self.normalReward.tid)
 end
 
 function PvPBattleResultBasePanel:_GetTotalRewardDesc()
   if not self.normalReward then
     return ""
   end
-  do return LT.Text, string.format("+%s%s", self.normalReward.num + self.battleStyleReward.num, ItemDataUtils.GetItemName(self.normalReward.tid)) end
-  return LT.Text, string.format("+%s%s", self.normalReward.num + self.battleStyleReward.num, ItemDataUtils.GetItemName(self.normalReward.tid))
+  return LT.Text(string.format("+%s%s", self.normalReward.num + self.battleStyleReward.num, ItemDataUtils.GetItemName(self.normalReward.tid)))
 end
 
 function PvPBattleResultBasePanel:OnBindDiff(_)

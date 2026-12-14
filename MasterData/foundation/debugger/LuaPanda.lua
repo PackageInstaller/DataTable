@@ -278,8 +278,7 @@ end
 
 function this.testBreakpoint()
   if recordBreakPointPath and "" ~= recordBreakPointPath then
-    do return end
-    return this.breakpointTestInfo, nil, nil
+    return this.breakpointTestInfo()
   else
     local strTable = {}
     strTable[#strTable + 1] = "正在准备进行断点测试，请按照如下步骤操作\n"
@@ -287,8 +286,7 @@ function this.testBreakpoint()
     strTable[#strTable + 1] = "2. 在当前停止行打一个断点;\n"
     strTable[#strTable + 1] = "3. 再次运行 'LuaPanda.testBreakpoint()'"
     testBreakpointFlag = true
-    do return table.concat end
-    return table.concat, strTable
+    return table.concat(strTable)
   end
 end
 
@@ -362,8 +360,7 @@ Breakpoint: ]] .. recordBreakPointPath
       strTable[#strTable + 1] = "如果要进行断点测试，请使用 LuaPanda.testBreakpoint()。"
     end
   end
-  do return table.concat end
-  return table.concat, strTable, NormalizedPath, 1, true
+  return table.concat(strTable)
 end
 
 function this.getBaseInfo()
@@ -394,8 +391,7 @@ function this.getBaseInfo()
   if nil ~= OSTypeErrTip and "" ~= OSTypeErrTip then
     strTable[#strTable + 1] = "\n" .. OSTypeErrTip
   end
-  do return table.concat end
-  return table.concat, strTable, OSTypeErrTip, "\n", clibStr, math.ceil(forluaVer)
+  return table.concat(strTable)
 end
 
 function this.doctor()
@@ -504,10 +500,7 @@ filepath: ]] .. key
   if 0 == #strTable then
     strTable[#strTable + 1] = "未检测出问题"
   end
-  do return table.concat end
-  return table.concat, strTable, consoleLogLevel, ", 过低的日志等级会降低调试速度，建议调整LuaPanda.lua文件头部consoleLogLevel=2", "\n找不到文件:" .. runSource .. ", 请检查路径是否正确。\n或者在VSCode文件" .. pathArray[#pathArray] .. "中打一个断点后，再执行一次doctor命令，查看路径分析结果。", runSource, ", 请检查路径是否正确。\n或者在VSCode文件", pathArray[#pathArray], "中打一个断点后，再执行一次doctor命令，查看路径分析结果。", #strTable + 1, [[
-
-filepath: ]] .. key, key, 1, true
+  return table.concat(strTable)
 end
 
 function this.fileExists(path)
@@ -563,8 +556,7 @@ function this.getInfo()
 
 - Breaks Info: 
 Use 'LuaPanda.getBreaks()' to watch.]]
-  do return table.concat end
-  return table.concat, strTable, pathErrTip, "\n", this.getPath(DebuggerFileName), "\n"
+  return table.concat(strTable)
 end
 
 function this.isInMain()
@@ -610,8 +602,7 @@ function this.revSubString(str, subStr, plain)
   if nil == idx then
     return nil
   end
-  do return string.sub, str, idx + 1 end
-  return string.sub, str, idx + 1, str.length
+  return string.sub(str, idx + 1, str.length)
 end
 
 function this.stringSplit(str, separator)
@@ -1489,8 +1480,7 @@ function this.getFilenameFromPath(path)
   if nil == path then
     return ""
   end
-  do return string.match, path end
-  return string.match, path, "([^/]*)$"
+  return string.match(path, "([^/]*)$")
 end
 
 function this.getCurrentFunctionStackLevel()
@@ -2611,17 +2601,14 @@ function tools.show(t, name, indent)
     if type(o) == "function" then
       local info = debug.getinfo(o, "S")
       if info.what == "C" then
-        do return string.format, "%q" end
-        return string.format, "%q", so .. ", C function", ", C function", nil, nil, nil, nil, nil
+        return string.format("%q", so .. ", C function")
       else
-        do return string.format, "%q" end
-        return string.format, "%q", so .. ", defined in (" .. info.linedefined .. "-" .. info.lastlinedefined .. ")" .. info.source, ", defined in (", info.linedefined, "-", info.lastlinedefined, ")", info.source
+        return string.format("%q", so .. ", defined in (" .. info.linedefined .. "-" .. info.lastlinedefined .. ")" .. info.source)
       end
     elseif type(o) == "number" or type(o) == "boolean" then
       return so
     else
-      do return string.format, "%q" end
-      return string.format, "%q", so, so .. ", defined in (" .. info.linedefined .. "-" .. info.lastlinedefined .. ")" .. info.source, ", defined in (", info.linedefined, "-", info.lastlinedefined, ")", info.source
+      return string.format("%q", so)
     end
   end
   
@@ -2677,8 +2664,7 @@ function tools.createJson()
       return "\"" .. json_private.encodeString(v) .. "\""
     end
     if "number" == vtype or "boolean" == vtype then
-      do return tostring end
-      return tostring, v, "\"", nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+      return tostring(v)
     end
     if "table" == vtype then
       local rval = {}
@@ -2712,27 +2698,21 @@ function tools.createJson()
     assert(startPos <= string.len(s), "Unterminated JSON encoded object found at position in [" .. s .. "]")
     local curChar = string.sub(s, startPos, startPos)
     if "{" == curChar then
-      do return decode_scanObject, s end
-      return decode_scanObject, s, startPos, "]", nil
+      return decode_scanObject(s, startPos)
     end
     if "[" == curChar then
-      do return decode_scanArray, s end
-      return decode_scanArray, s, startPos, "]", nil
+      return decode_scanArray(s, startPos)
     end
     if string.find("+-0123456789.e", curChar, 1, true) then
-      do return decode_scanNumber, s end
-      return decode_scanNumber, s, startPos, 1, true
+      return decode_scanNumber(s, startPos)
     end
     if "\"" == curChar or "'" == curChar then
-      do return decode_scanString, s end
-      return decode_scanString, s, startPos, 1, true
+      return decode_scanString(s, startPos)
     end
     if string.sub(s, startPos, startPos + 1) == "/*" then
-      do return json.decode, s, decode_scanComment(s, startPos) end
-      return json.decode, s, decode_scanComment(s, startPos)
+      return json.decode(s, decode_scanComment(s, startPos))
     end
-    do return decode_scanConstant, s end
-    return decode_scanConstant, s, startPos, decode_scanComment(s, startPos)
+    return decode_scanConstant(s, startPos)
   end
   
   function json.null()
@@ -2838,8 +2818,7 @@ function tools.createJson()
   }
   setmetatable(escapeSequences, {
     __index = function(t, k)
-      do return string.sub, k end
-      return string.sub, k, 2
+      return string.sub(k, 2)
     end
   })
   
@@ -2902,10 +2881,9 @@ function tools.createJson()
   
   function json_private.encodeString(s)
     local s = tostring(s)
-    do return s.gsub, s, "." end
-    return s.gsub, s, ".", function(c)
+    return s:gsub(".", function(c)
       return escapeList[c]
-    end
+    end)
   end
   
   function isArray(t)
@@ -2958,8 +2936,7 @@ function tools.base64encode(data)
     for i = 1, 6 do
       c = c + (x:sub(i, i) == "1" and 2 ^ (6 - i) or 0)
     end
-    do return base64CharTable.sub, base64CharTable, c + 1 end
-    return base64CharTable.sub, base64CharTable, c + 1, c + 1, x:sub(i, i) == "1" and 2 ^ (6 - i) or 0, 2, i, i
+    return base64CharTable:sub(c + 1, c + 1)
   end) .. ({
     "",
     "==",
@@ -2986,8 +2963,7 @@ function tools.base64decode(data)
     for i = 1, 8 do
       c = c + (x:sub(i, i) == "1" and 2 ^ (8 - i) or 0)
     end
-    do return string.char end
-    return string.char, c, 1, nil, x:sub(i, i) == "1" and 2 ^ (8 - i) or 0, 2, i, i
+    return string.char(c)
   end))
 end
 

@@ -7,7 +7,7 @@ UIChangeAudioUtils.ChangeUI = {
     [Urls.TaskMainPanel] = "ANIM_INTERFACE_TRANS_NOTE_EXIT",
     [Urls.BagView] = "ANIM_INTERFACE_TRANS_OBJECT_EXIT",
     [Urls.SummonPanel] = "ANIM_INTERFACE_TRANS_AWAKING_EXIT",
-    [Urls.MainShopPanel] = "ANIM_INTERFACE_TRANS_MYTHAGSTORE_EXIT",
+    [Urls.MainShopView] = "ANIM_INTERFACE_TRANS_MYTHAGSTORE_EXIT",
     [Urls.AwakerBasePanel] = "ANIM_INTERFACE_TRANS_AWAKER_EXIT"
   }
 }
@@ -42,7 +42,7 @@ UIChangeAudioUtils.PanelWwiseEvts = {
   [Urls.DungeonsMainView] = {
     OpenEvent = "SET_STATE_A_INTERFACE_MATERIAL"
   },
-  [Urls.MainShopPanel] = {
+  [Urls.MainShopView] = {
     OpenEvent = "SET_STATE_A_INTERFACE_STORE_EXCHANGE"
   },
   [Urls.TaskMainPanel] = {
@@ -54,10 +54,10 @@ UIChangeAudioUtils.PanelWwiseEvts = {
   [Urls.CopyMainView] = {
     OpenEvent = "SET_STATE_A_INTERFACE_STORY"
   },
-  [Urls.MainCopyChapterPanel] = {
+  [Urls.CopyChapterView] = {
     OpenEvent = "SET_STATE_A_INTERFACE_STORY"
   },
-  [Urls.MainShopPanel] = {
+  [Urls.MainShopView] = {
     OpenEvent = "SET_STATE_A_INTERFACE_STORE_MYTHAG"
   },
   [Urls.SummonPanel] = {
@@ -72,15 +72,15 @@ UIChangeAudioUtils.PanelWwiseEvts = {
   [Urls.SettingMainPanel] = {
     OpenEvent = "SET_STATE_A_INTERFACE_SETTING"
   },
-  [Urls.WorldStageCardPanelEx] = {
+  [Urls.WorldStageCardViewEx] = {
     OpenEvent = "SET_STATE_A_FT_CARDVIEW",
     CloseEvent = "SET_STATE_A_FT_CARDVIEW_END"
   },
-  [Urls.BattleCardPanel] = {
+  [Urls.WorldStageBattleCardView] = {
     OpenEvent = "SET_STATE_A_FT_CARDVIEW",
     CloseEvent = "SET_STATE_A_FT_CARDVIEW_END"
   },
-  [Urls.ChargeMainPanel] = {
+  [Urls.ChargeView] = {
     OpenEvent = "Set_State_Aa_Interface_Store_Charge"
   },
   [Urls.MainPanel] = {

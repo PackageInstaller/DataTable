@@ -84,8 +84,7 @@ function M.cmd_dispatch(obj, cmd, t)
   if not info then
     return false, string.format("no cmd %s", cmd)
   end
-  do return M.key_dispatch, obj, info.key end
-  return M.key_dispatch, obj, info.key, t
+  return M.key_dispatch(obj, info.key, t)
 end
 
 function M.key_dispatch(obj, key, t)
@@ -103,11 +102,9 @@ function M.key_dispatch(obj, key, t)
     if not ok then
       return false, result
     end
-    do return xpcall, func, debug.traceback, target, tunpack(result, 1, #func_info.params) end
-    return xpcall, func, debug.traceback, target, tunpack(result, 1, #func_info.params)
+    return xpcall(func, debug.traceback, target, tunpack(result, 1, #func_info.params))
   else
-    do return xpcall, func, debug.traceback end
-    return xpcall, func, debug.traceback, target, debug.traceback, target, tunpack(result, 1, #func_info.params)
+    return xpcall(func, debug.traceback, target)
   end
 end
 

@@ -25,8 +25,7 @@ function CommunityJumpPanel:OnBind(binder)
   self:_OnBindCommunityEntry(binder)
   self:_OnBindThanksLetter(binder)
   binder:BindToText(self.ui.Text_Describe, function()
-    do return LT.Text end
-    return LT.Text, "CommunityJumpTips"
+    return LT.Text("CommunityJumpTips")
   end)
 end
 
@@ -52,8 +51,7 @@ function CommunityJumpPanel:_OnBindThanksLetter(binder)
   binder:SetText(entryNode.Text_RewardCount, ItemNumUtils.GetStr(RewardCount))
   binder:BindToVisible(entryNode.Group_Reward, System.fn(self, self._CheckCanReceiveReward))
   binder:BindComponent(RedDotComponent(entryNode.Com_RedDot, CommonDefine.RedDotType.Dot, nil, function()
-    do return self._CheckCanReceiveReward end
-    return self._CheckCanReceiveReward, self
+    return self:_CheckCanReceiveReward()
   end))
 end
 

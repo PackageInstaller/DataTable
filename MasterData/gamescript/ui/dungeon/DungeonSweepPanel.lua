@@ -80,22 +80,18 @@ function DungeonSweepPanel:OnBindRewardItems(binder, model)
 end
 
 function DungeonSweepPanel:_GetTeamStageTipContext()
-  do return TeamStageTipUtils.GetSweepContext end
-  return TeamStageTipUtils.GetSweepContext, self.model.stageCfg
+  return TeamStageTipUtils.GetSweepContext(self.model.stageCfg)
 end
 
 function DungeonSweepPanel:OnBindBonusInfo(binder, _)
   binder:BindToVisible(self.ui.Group_BounsTip, function()
-    do return TeamStageTipUtils.HasAnyTip, self:_GetTeamStageTipContext() end
-    return TeamStageTipUtils.HasAnyTip, self:_GetTeamStageTipContext()
+    return TeamStageTipUtils.HasAnyTip(self:_GetTeamStageTipContext())
   end)
   TeamStageTipUtils.BindSingleTextTip(binder, self.ui.Text_Bouns, function()
-    do return self._GetTeamStageTipContext end
-    return self._GetTeamStageTipContext, self
+    return self:_GetTeamStageTipContext()
   end)
   TeamStageTipUtils.BindIllustrateButton(binder, self.ui.Btn_Bouns, function()
-    do return self._GetTeamStageTipContext end
-    return self._GetTeamStageTipContext, self
+    return self:_GetTeamStageTipContext()
   end)
 end
 
@@ -186,8 +182,7 @@ function DungeonSweepPanel:GetStageSweepRewardList()
     end
     out = orderedOut
   end
-  do return ItemDataUtils.MovePlayerExpToEnd, TeamStageTipUtils.ApplySweepActivityBonusRewardSplit(out, self.model.stageCfg) end
-  return ItemDataUtils.MovePlayerExpToEnd, TeamStageTipUtils.ApplySweepActivityBonusRewardSplit(out, self.model.stageCfg)
+  return ItemDataUtils.MovePlayerExpToEnd(TeamStageTipUtils.ApplySweepActivityBonusRewardSplit(out, self.model.stageCfg))
 end
 
 function DungeonSweepPanel:OnBindCostItems(binder, model)
@@ -219,8 +214,7 @@ function DungeonSweepPanel:OnBindCostItems(binder, model)
     return isCanSweep and isCostToSweep
   end)
   binder:BindToVisible(self.ui.Group_No_Money, function()
-    do return self.NeedShowNoMoneyGourp end
-    return self.NeedShowNoMoneyGourp, self
+    return self:NeedShowNoMoneyGourp()
   end)
   binder:BindToVisible(self.ui.Group_Nor, function()
     return not self:NeedShowNoMoneyGourp()
@@ -240,17 +234,14 @@ function DungeonSweepPanel:OnBindButton(binder, _)
   end, function()
     local energyNotEnough = PlayerDataUtils.GetEnergy() < self.model.stageCfg.Cost
     if energyNotEnough then
-      do return LT.Text end
-      return LT.Text, "ReplenishEnergy_Title"
+      return LT.Text("ReplenishEnergy_Title")
     end
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.OnCancel), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalCancelButton"
+    return LT.Text("UniversalCancelButton")
   end)
   binder:BindZ1Button(self.ui.UI_Common_Btn_Question, function()
     UIManager.Instance:Reopen(Urls.CommonillustrateView, LT.Text("RuleTipsTitle"), LT.Text("SweepRuleTxt"))
@@ -260,8 +251,7 @@ end
 
 function DungeonSweepPanel:OnBindSlider(binder, model)
   binder:BindToText(self.ui.Text_Quantity, function()
-    do return math.max, model.sweepTimes end
-    return math.max, model.sweepTimes, 1
+    return math.max(model.sweepTimes, 1)
   end)
   binder:BindToText(self.ui.Text_Min, function()
     return model.sweepMinTime

@@ -20,8 +20,7 @@ function ArticleStateComponent:Awake(binder)
       self.avatar:DestroyAvatar()
     end
   end, function()
-    do return MapDataUtils.GetArticleState end
-    return MapDataUtils.GetArticleState, self.parent.uid
+    return MapDataUtils.GetArticleState(self.parent.uid)
   end)
 end
 

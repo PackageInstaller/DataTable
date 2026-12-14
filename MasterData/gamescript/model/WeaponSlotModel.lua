@@ -15,11 +15,9 @@ local function createViews()
   
   function views:GetUnlockBreakthroughLevel()
     if self.slotType == CommonDefine.WeaponSlotType.Primary then
-      do return DT.GetConstant end
-      return DT.GetConstant, "MainWeaponSlotUnlockBreakthroughLevel"
+      return DT.GetConstant("MainWeaponSlotUnlockBreakthroughLevel")
     elseif self.slotType == CommonDefine.WeaponSlotType.Secondary then
-      do return DT.GetConstant end
-      return DT.GetConstant, "SecondaryWeaponSlotUnlockBreakthroughLevel"
+      return DT.GetConstant("SecondaryWeaponSlotUnlockBreakthroughLevel")
     end
     return 0
   end
@@ -40,8 +38,7 @@ local function createViews()
     elseif self.slotType == CommonDefine.WeaponSlotType.Secondary then
       tips = PlayerDataUtils.GetFeatureLogicUnlockTips(CommonDefine.FeatureId.SecondaryWeapon, 0)
     end
-    do return LT.Text end
-    return LT.Text, tips, 0
+    return LT.Text(tips)
   end
   
   function views:HasWeapon()
@@ -90,8 +87,7 @@ local function createViews()
       local weapon = ItemDataUtils.GetItemByUid(slot.weaponUid)
       if weapon then
         local weaponCfg = DT.Item[weapon.tid]
-        do return LT.Text end
-        return LT.Text, weaponCfg.Name
+        return LT.Text(weaponCfg.Name)
       else
         return ""
       end
@@ -119,15 +115,12 @@ local function createViews()
     if slot and 0 ~= slot.weaponUid then
       local weapon = ItemDataUtils.GetItemByUid(slot.weaponUid)
       if weapon then
-        do return ItemDataUtils.GetWeaponSecAttr end
-        return ItemDataUtils.GetWeaponSecAttr, weapon
+        return ItemDataUtils.GetWeaponSecAttr(weapon)
       else
-        do return ItemDataUtils.GetWeaponSecAttr end
-        return ItemDataUtils.GetWeaponSecAttr, {}
+        return ItemDataUtils.GetWeaponSecAttr({})
       end
     else
-      do return ItemDataUtils.GetWeaponSecAttr end
-      return ItemDataUtils.GetWeaponSecAttr, {}, {}
+      return ItemDataUtils.GetWeaponSecAttr({})
     end
   end
   
@@ -136,8 +129,7 @@ local function createViews()
     if slot and 0 ~= slot.weaponUid then
       local weapon = ItemDataUtils.GetItemByUid(slot.weaponUid)
       if weapon then
-        do return SkillUtils.GetWeaponStateDesc, weapon.tid end
-        return SkillUtils.GetWeaponStateDesc, weapon.tid, weapon.level
+        return SkillUtils.GetWeaponStateDesc(weapon.tid, weapon.level)
       else
         return ""
       end
@@ -150,8 +142,7 @@ local function createViews()
     local awakerTid = self.awakerModel.selectAwakerId
     local awakerData = self.awakerModel:GetAwakerData(awakerTid)
     if awakerData then
-      do return AwakerDataUtils.GetWeaponSlotDataWithType, awakerData end
-      return AwakerDataUtils.GetWeaponSlotDataWithType, awakerData, self.slotType
+      return AwakerDataUtils.GetWeaponSlotDataWithType(awakerData, self.slotType)
     end
   end
   

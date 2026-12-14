@@ -106,9 +106,11 @@ local Text_PanelText = readonly({
     Text = "Malzeme Çöküşü"
   },
   PanelText_UI_Alchemy_Panel_Main_Text_C_ResolveWeapon_Content = {
-    Text = "Çark Sökme"
+    Text = "Tekerlek Sökümü"
   },
-  PanelText_UI_Alchemy_Panel_Main_Text_Title_Content = {Text = "Simya"},
+  PanelText_UI_Alchemy_Panel_Main_Text_Title_Content = {
+    Text = "Dökümhane"
+  },
   PanelText_UI_Alchemy_Popup_Break_Down_Placeholder_Content = {
     Text = "Cevabı girmek için tıkla"
   },
@@ -239,9 +241,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Popup_Resolve_Text_C_Whole_Content = {
     Text = "Tümünü Seç"
   },
-  PanelText_UI_Alchemy_Popup_Resolve_Text_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Alchemy_Popup_Resolve_Text_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Alchemy_Popup_Resolve_Text_None_Tips_Content = {
     Text = "Soldan sökülecek eşyaları seç."
   },
@@ -261,6 +261,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Popup_Suit_Item1_Text_C_Not_Content = {Text = "Boş"},
   PanelText_UI_Announcement_Item_Title_Text_New_Info_Content = {Text = "YENİ"},
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {Text = "Bonus"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "Seç"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {
+    Text = "Kuşanılmış"
+  },
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {
     Text = "Özellikler"
   },
@@ -268,9 +272,7 @@ local Text_PanelText = readonly({
     Text = "Özellikler"
   },
   PanelText_UI_Awaker_Item_Info_Text_C_Configuration_Content = {Text = "Dizilim"},
-  PanelText_UI_Awaker_Item_Info_Text_C_Grade_Content = {
-    Text = "Koruyucu TP"
-  },
+  PanelText_UI_Awaker_Item_Info_Text_C_Grade_Content = {Text = "Seviye"},
   PanelText_UI_Awaker_Item_Info_Text_C_High_Content = {Text = "Mevcut"},
   PanelText_UI_Awaker_Item_Info_Text_C_Level_Content = {Text = "Sv."},
   PanelText_UI_Awaker_Item_Info_Text_C_Love_Content = {Text = "Yakınlık"},
@@ -295,7 +297,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_List_3_Text_C_Full_Content = {
     Text = "Aydınlanma dolu"
   },
-  PanelText_UI_Awaker_Item_List_3_Text_C_Got_Content = {Text = "Uyanış"},
+  PanelText_UI_Awaker_Item_List_3_Text_C_Got_Content = {
+    Text = "Uyandırıldı"
+  },
   PanelText_UI_Awaker_Item_List_Text_C_Already_Content = {
     Text = "Zaten Sahip"
   },
@@ -313,8 +317,8 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Minihead_List_Text_C_Enlightenment_Content = {
     Text = "Aydınlanma"
   },
-  PanelText_UI_Awaker_Item_Minihead_List_Text_C_Information_Click_Content = {Text = "Arşiv"},
-  PanelText_UI_Awaker_Item_Minihead_List_Text_C_Information_Content = {Text = "Arşiv"},
+  PanelText_UI_Awaker_Item_Minihead_List_Text_C_Information_Click_Content = {Text = "Arşivler"},
+  PanelText_UI_Awaker_Item_Minihead_List_Text_C_Information_Content = {Text = "Arşivler"},
   PanelText_UI_Awaker_Item_Minihead_List_Text_C_Michi_Click_Content = {Text = "Ahit"},
   PanelText_UI_Awaker_Item_Minihead_List_Text_C_Michi_Content = {Text = "Ahit"},
   PanelText_UI_Awaker_Item_Minihead_List_Text_C_Skill_Click_Content = {Text = "Yetenek"},
@@ -346,9 +350,7 @@ local Text_PanelText = readonly({
     Text = "Meydan Okuma Modu"
   },
   PanelText_UI_Awaker_Item_Potency_Detail_Text_C_Current_Content = {Text = "Mevcut"},
-  PanelText_UI_Awaker_Item_Potency_Detail_Text_C_Lower_Content = {
-    Text = "Sonraki Seviye"
-  },
+  PanelText_UI_Awaker_Item_Potency_Detail_Text_C_Lower_Content = {Text = "Sonraki"},
   PanelText_UI_Awaker_Item_Potency_Detail_Text_C_Lv_Content = {Text = "Sv."},
   PanelText_UI_Awaker_Item_Potency_Detail_Text_C_Mad_Content = {
     Text = "Aşırı Yüceltme Kilidi Açıldı"
@@ -417,12 +419,15 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {
     Text = "Özellikler"
   },
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "Kart Görseli"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
-    Text = "Maksimum Seviyeye Ulaşıldı"
+    Text = "Seviye Maksimumda"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_High_Content = {Text = "Mevcut"},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Insufficient_Content = {
-    Text = "Uyandıran’ın Yüceltme seviyesi yetersiz"
+    Text = "Yetersiz Seviye"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Lv_1_Content = {Text = "Sv."},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Lv_Content = {Text = "Sv."},
@@ -432,12 +437,8 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Material_Content = {Text = "Malzemeler"},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Name_1_Content = {Text = "Mevcut"},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Name_2_Content = {Text = "Mevcut"},
-  PanelText_UI_Awaker_Item_Skill_Training_Text_C_Name_3_Content = {
-    Text = "Sonraki Seviye"
-  },
-  PanelText_UI_Awaker_Item_Skill_Training_Text_C_Name_4_Content = {
-    Text = "Sonraki Seviye"
-  },
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_Name_3_Content = {Text = "Sonraki"},
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_Name_4_Content = {Text = "Sonraki"},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Normal_Content = {Text = "Azami Sv."},
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_PressTip_Content = {
     Text = "Ayrıntılar için her karta uzun basarak yakınlaştır."
@@ -448,9 +449,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Tale_Content = {
     Text = "Bir Hikâye..."
   },
-  PanelText_UI_Awaker_Item_Skill_Training_Text_C_Text_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_Text_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Attribute_Content = {
     Text = "Özellikler"
   },
@@ -460,18 +459,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Material_Content = {Text = "Malzemeler"},
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_1_Content = {Text = "Mevcut"},
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_2_Content = {Text = "Mevcut"},
-  PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_3_Content = {
-    Text = "Sonraki Seviye"
-  },
-  PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_4_Content = {
-    Text = "Sonraki Seviye"
-  },
+  PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_3_Content = {Text = "Sonraki"},
+  PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Name_4_Content = {Text = "Sonraki"},
   PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Tale_Content = {
     Text = "Bir Hikâye..."
   },
-  PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Text_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Item_Skill_Upgrades_Text_C_Text_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Item_Story_Text_1_Content = {Text = "Giriş"},
   PanelText_UI_Awaker_Item_Story_Text_C_Bg_Content = {Text = "Bilgi"},
   PanelText_UI_Awaker_Item_Topped_DetailUp_Text_C_Material_Content = {Text = "Malzemeler"},
@@ -489,9 +482,7 @@ local Text_PanelText = readonly({
     Text = "Önkoşullar"
   },
   PanelText_UI_Awaker_Item_Topped_Detail_Text_C_Material_Content = {Text = "Malzemeler"},
-  PanelText_UI_Awaker_Item_Topped_Detail_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Item_Topped_Detail_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Item_Topped_Detail_Text_C_New_Content = {
     Text = "Yeni Beceri Etkinleştirilebilir"
   },
@@ -513,9 +504,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_1_Content = {Text = "Yükseltme"},
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_2_Content = {
-    Text = "Transkripsiyon"
+    Text = "Yazıya Dök"
   },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {Text = "Yükseltme"},
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "Önerilen Nitelikler"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "Ahit Ayrıntıları"
   },
@@ -529,12 +523,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Select_Content = {Text = "Savaş"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Normal_Content = {Text = "Günlük"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {Text = "Günlük"},
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "Sesi İndir"
+  },
   PanelText_UI_Awaker_Item_Voice_Text_C_Information_Content = {Text = "Bilgi"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Normal_Content = {Text = "Traphase"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Pvp_Select_Content = {Text = "Traphase"},
-  PanelText_UI_Awaker_Item_Weapon_Refine_Text_C_Coin_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Item_Weapon_Refine_Text_C_Coin_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Blackpool_Content = {
     Text = "Önizlemeye Dön"
   },
@@ -565,9 +560,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Name_5_Content = {Text = "Sonraki"},
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Name_6_Content = {Text = "Sonraki"},
-  PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Item_Weapon_Refining_Text_C_Next_Content = {
     Text = "<Blue:Sonraki Aşama Etkisi>"
   },
@@ -600,12 +593,8 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Fast_Content = {
     Text = "Hızlı Yerleştir"
   },
-  PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_1_Content = {
-    Text = "Gereksinimler"
-  },
-  PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_1_Content = {Text = "Gerektirir"},
+  PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Refine_Content = {Text = "Yükseliş"},
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Skill_Click_Content = {Text = "Yükseliş"},
   PanelText_UI_Awaker_Item_Weapon_Strengthen_Text_C_Skill_Content = {Text = "Yükseliş"},
@@ -616,9 +605,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_PanelStory_Main_Text_C_Story_Content = {
     Text = "Bir Hikâye..."
   },
-  PanelText_UI_Awaker_PanelStory_Main_Text_C_Title_Content = {
-    Text = "Temel Bilgiler"
-  },
+  PanelText_UI_Awaker_PanelStory_Main_Text_C_Title_Content = {Text = "Sade Bilgi"},
   PanelText_UI_Awaker_Panel_Main_Text_C_Ordinary_1_Content = {
     Text = "Normal Form"
   },
@@ -695,7 +682,7 @@ local Text_PanelText = readonly({
     Text = "Diğer yerleri keşfet"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "Diğer Uyandırıcılar tarafından kuşanılan veya kadro/plan/destek içinde bulunan Ahitler otomatik olarak kaldırıldı"
+    Text = "Kuşanılmış veya dizilişlerde/planlarda/destekte bulunan Ahitler, bağlama sırasında otomatik olarak kaldırılır."
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "Aşağıdaki Ahit bağlansın mı?"
@@ -703,9 +690,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "Bağlamayı Değiştirme Onayı"
   },
-  PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {
-    Text = "Gereksinimler"
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "Kart Görseli"
   },
+  PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Cancel_Name_Content = {Text = "İptal"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Confirm_Name_Content = {Text = "Onayla"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Tip_Content = {
@@ -713,7 +701,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Title_Content = {Text = "İpucu"},
   PanelText_UI_Awaker_Popup_Expired_Tip_Text_C_Expired_Content = {
-    Text = "Aşağıdaki eşyaların süresi doldu ve artık kullanılamaz."
+    Text = "Aşağıdaki eşyalar artık alınabilir değil."
   },
   PanelText_UI_Awaker_Popup_Expired_Tip_Text_C_Title_Content = {
     Text = "Eşyaların Süresi Doldu"
@@ -728,15 +716,11 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Popup_Levelup_Tip_Text_C_Title_Content = {
     Text = "Seviye Atla"
   },
-  PanelText_UI_Awaker_Popup_Levelup_Tip_Text_C_Xuyao_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Popup_Levelup_Tip_Text_C_Xuyao_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Popup_MyTeam_List_Text_C_William_Content = {
     Text = "Alınabilir yükseltme malzemesi yok"
   },
-  PanelText_UI_Awaker_Popup_Potential_Text_C_Coin_Count_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Popup_Potential_Text_C_Coin_Count_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Popup_Potential_Text_C_Material_Content = {Text = "Malzemeler"},
   PanelText_UI_Awaker_Popup_Potential_Text_C_Name_Content = {
     Text = "Gnostik İlerleme"
@@ -756,17 +740,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Popup_Skillup_Tip_Text_C_Title_Content = {
     Text = "Yetenek Yükseltme"
   },
-  PanelText_UI_Awaker_Popup_Skillup_Tip_Text_C_Xuyao_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Popup_Skillup_Tip_Text_C_Xuyao_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Condition_Content = {
     Text = "Açılma Koşulları"
   },
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Current_Content = {Text = "Mevcut"},
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_High_Content = {Text = "Mevcut"},
-  PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Lower_Content = {
-    Text = "Sonraki Seviye"
-  },
+  PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Lower_Content = {Text = "Sonraki"},
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Lv_Content = {Text = "Sv."},
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Normal_Content = {Text = "Azami Sv."},
   PanelText_UI_Awaker_Popup_Talent_Main_Text_C_Warning_EN_Content = {
@@ -836,9 +816,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Popup_Topped_Tip3_Text_C_Unsolved_Content = {Text = "Kilitli"},
   PanelText_UI_Awaker_Popup_Topped_Tip3_Text_C_WillSolved_Content = {Text = "Açılacak"},
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Material_Content = {Text = "Malzemeler"},
-  PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Reward_Content = {Text = "Ödül"},
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_C_Title_Content = {Text = "Önizleme"},
   PanelText_UI_Awaker_Popup_Topped_Tip_Text_Screening_Content = {
@@ -875,7 +853,7 @@ local Text_PanelText = readonly({
     Text = "Yeni Alt Özellikler"
   },
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Name_1_Content = {
-    Text = "Transkripsiyon"
+    Text = "Yazıya Dök"
   },
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Name_2_Content = {Text = "Değiştir"},
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_No_Entries_Content = {
@@ -884,9 +862,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Skip_Content = {
     Text = "Animasyonu Atla"
   },
-  PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Text_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_Text_Content = {Text = "Gerektirir"},
   PanelText_UI_Awaker_Popup_Trinket_Conversion_Text_C_illustrate_Content = {
     Text = "Transkripsiyon Talimatları"
   },
@@ -894,10 +870,10 @@ local Text_PanelText = readonly({
     Text = "SSR ve Altı Malzemeler"
   },
   PanelText_UI_Awaker_Popup_Trinket_Intensify_Detail_Text_C_Shortcut_Content = {
-    Text = "Hızlı Yerleştir"
+    Text = "Hızlı Ekle"
   },
   PanelText_UI_Awaker_Popup_Trinket_Intensify_Detail_Text_C_Upper_Limit_Content = {
-    Text = "Maksimum Seviyeye Ulaşıldı"
+    Text = "Seviye Maksimumda"
   },
   PanelText_UI_Awaker_Popup_Trinket_Intensify_List_Text_C_None_Content = {
     Text = "Kuşanılmamış Kader Çarkı yok"
@@ -968,9 +944,7 @@ local Text_PanelText = readonly({
     Text = "Seviyeyi En Yükseğe Çıkar"
   },
   PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Name_3_Content = {Text = "Yükseltme"},
-  PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Title_Content = {
-    Text = "Koruyucu TP"
-  },
+  PanelText_UI_Awaker_Popup_Trinket_Upgrade_Text_C_Title_Content = {Text = "Seviye"},
   PanelText_UI_Awaker_Popup_UnBindTrinket_Text_C_AutoSelect_Content = {
     Text = "Otomatik Seçim"
   },
@@ -1058,7 +1032,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Bag_Obtain_Awaken_Tips_Text_Confirm_Name_Content = {Text = "Onayla"},
   PanelText_UI_Bag_Panel_AppearancePreview_Text_C_BtnName_Content = {Text = "Al"},
-  PanelText_UI_Bag_Panel_AppearancePreview_Text_C_Emoji_Content = {Text = "İfade"},
+  PanelText_UI_Bag_Panel_AppearancePreview_Text_C_Emoji_Content = {
+    Text = "Duygu İfadesi"
+  },
   PanelText_UI_Bag_Panel_AppearancePreview_Text_C_Head_Content = {Text = "Avatar"},
   PanelText_UI_Bag_Panel_AppearancePreview_Text_C_NoTask_Content = {
     Text = "Tüm Kostümler elde edildi"
@@ -1088,7 +1064,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Bag_Panel_Main_Text_Normotopia_Content = {Text = "Yükseliş"},
   PanelText_UI_Bag_Panel_Main_Text_Title_Content = {Text = "Envanter"},
   PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_BtnName_Content = {Text = "Al"},
-  PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_Emoji_Content = {Text = "İfade"},
+  PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_Emoji_Content = {
+    Text = "Duygu İfadesi"
+  },
   PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_Head_Content = {Text = "Avatar"},
   PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_NoTask_Content = {Text = "Veri yok"},
   PanelText_UI_Bag_Panel_OptionalAppearance_Text_C_Title_Content = {
@@ -1123,6 +1101,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Battle_Panel_Dbg_Text_C_insufficient_Content = {
     Text = "Yetersiz Alan"
   },
+  PanelText_UI_Battle_Panel_Star_Text_C_Auto_Content = {Text = "OTOMATİK"},
+  PanelText_UI_Battle_Panel_Star_Text_C_Auto_Dis_Content = {Text = "OTOMATİK"},
+  PanelText_UI_Battle_Panel_Star_Text_C_Auto_Nor_Content = {Text = "OTOMATİK"},
   PanelText_UI_Battle_Popup_Anger_Overrun_Text_C_CD_Content = {
     Text = "Bekleme Süresinde..."
   },
@@ -1165,7 +1146,7 @@ local Text_PanelText = readonly({
     Text = "Başarısızlık"
   },
   PanelText_UI_Battle_Popup_Fail_Text_C_Victory_Content = {
-    Text = "Savaş Başarısız"
+    Text = "Kaybettin..."
   },
   PanelText_UI_Battle_Popup_Furnace_Text_C_Name_1_Content = {Text = "İptal"},
   PanelText_UI_Battle_Popup_Furnace_Text_C_Name_2_Content = {Text = "Onayla"},
@@ -1262,7 +1243,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Battle_ShenHai_Switch_Text_C_Activate_Content = {
     Text = "Geçerli Komut"
   },
-  PanelText_UI_Battle_ShenHai_Switch_Text_C_Defense_Content = {Text = "Savunma"},
+  PanelText_UI_Battle_ShenHai_Switch_Text_C_Defense_Content = {Text = "DEF"},
   PanelText_UI_Battle_ShenHai_Switch_Text_C_Disable_1_Content = {Text = "Seçilemez"},
   PanelText_UI_Battle_ShenHai_Switch_Text_C_Disable_2_Content = {Text = "Seçilemez"},
   PanelText_UI_Battle_ShenHai_Switch_Text_C_Frantic_Content = {Text = "Delilik"},
@@ -1281,7 +1262,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Battle_Tip_CounterAwaker_Text_C_Title_Content = {
     Text = "Düşman Özellikleri"
   },
-  PanelText_UI_Card_Panel_Discard_Text_C_Title_Content = {Text = "El"},
+  PanelText_UI_Card_Panel_Discard_Text_C_Title_Content = {
+    Text = "El Desteği"
+  },
   PanelText_UI_Chaper_Popup_Award_Optimized_Text_C_OneKey_Content = {
     Text = "Hepsini Topla"
   },
@@ -1303,6 +1286,22 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "Bugün artık hatırlatma yok"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "Zor"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {Text = "Normal"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "Hepsini Topla"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "Başarımlar"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "Zor"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {Text = "Normal"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "Hepsini Topla"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "Kümülatif Ödüller"
   },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {Text = "Yakarış"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Content = {Text = "Yakarış"},
@@ -1333,7 +1332,7 @@ local Text_PanelText = readonly({
     Text = "Gelen Kutusu Boş"
   },
   PanelText_UI_Chaper_Popup_Level_Success_Text_C_Title_Content = {
-    Text = "Sahne Başarımı"
+    Text = "Başarımlar"
   },
   PanelText_UI_Chaper_Popup_Particulars_New_Text_C_Achievement_Content = {
     Text = "Düşman Önizlemesi"
@@ -1361,7 +1360,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "Ödül Önizlemesi"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "Zor"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {Text = "Kayıt"},
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {Text = "Normal"},
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "Hepsini Topla"
   },
@@ -1372,7 +1373,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Difficulty_Content = {Text = "Zor"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Nightmare_Content = {Text = "Karabasan"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {Text = "Hikâye"},
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "Kolay"},
+  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "Normal"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {
     Text = "Tamamlanmadı"
   },
@@ -1382,9 +1383,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Expect_Content = {
     Text = "Takipte kalın"
   },
-  PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Tips_Content = {
-    Text = "Tamamlandı"
-  },
+  PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Tips_Content = {Text = "İlerleme"},
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect1_Content = {
     Text = "Henüz kilitli değil"
   },
@@ -1394,8 +1393,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Expect_Content = {
     Text = "Takipte kalın"
   },
-  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "Tamamlandı"
+  PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {Text = "İlerleme"},
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "Zor İlerlemesi"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {
     Text = "Rüya Görünümü"
@@ -1462,7 +1462,7 @@ local Text_PanelText = readonly({
     Text = "Soruşturma"
   },
   PanelText_UI_Chapter_Panel_Main_Text_C_Tishi_2_Content = {
-    Text = "Sahne Başarımı"
+    Text = "Başarımlar"
   },
   PanelText_UI_Chapter_Panel_Main_Text_C_Tishi_Content = {
     Text = "Seviye Skoru"
@@ -1483,21 +1483,17 @@ local Text_PanelText = readonly({
     Text = "Süreli Etkinlik"
   },
   PanelText_UI_Chapter_Panel_Spur_Text_C_Tishi_Content = {
-    Text = "Sahne Başarımı"
+    Text = "Başarımlar"
   },
   PanelText_UI_Chapter_Popup_Achievement_Text_C_Title_Content = {
     Text = "Başarımlar"
   },
-  PanelText_UI_Chapter_Popup_Chapter_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Chapter_Popup_Chapter_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Chapter_Popup_Monster_Details_Text_C_Title_Content = {
     Text = "Düşman Ayrıntıları"
   },
   PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Effect_Content = {Text = "Etki"},
-  PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Chapter_Popup_Vibes_List_Text_C_Story_Content = {
     Text = "Bir Hikâye..."
   },
@@ -1527,11 +1523,9 @@ local Text_PanelText = readonly({
     Text = "Kilitli Değil"
   },
   PanelText_UI_Chapter_Vindicate_View_Text_C_Name_Content = {
-    Text = "Hikâye Moduna Gir"
+    Text = "Hikâyeyi Başlat"
   },
-  PanelText_UI_Chapter_Vindicate_View_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Chapter_Vindicate_View_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Chapter_Vindicate_View_Text_C_NoTask_Content = {
     Text = "Üreme Çılgınlığı henüz kilitli"
   },
@@ -1569,9 +1563,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Collection_Item_Music_Text_C_Title_Content = {
     Text = "Kütüphane"
   },
-  PanelText_UI_Collection_Item_Music_Toggle_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Collection_Item_Music_Toggle_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Collection_Item_Music_Toggle_Text_C_UnLock_Content = {Text = "Kilidi Aç"},
   PanelText_UI_Collection_Item_Video_Text_C_UnLock_Content = {Text = "Kilidi Aç"},
   PanelText_UI_Collection_Panel_EquipDetail_Text_C_Title_Content = {
@@ -1604,10 +1596,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Collection_Panel_Main_Text_C_Creation_Content = {Text = "Kalıntı"},
   PanelText_UI_Collection_Panel_Main_Text_C_Event_Content = {Text = "Etkinlik"},
-  PanelText_UI_Collection_Panel_Main_Text_C_Image_Content = {Text = "Görüntü"},
+  PanelText_UI_Collection_Panel_Main_Text_C_Image_Content = {Text = "Medya"},
   PanelText_UI_Collection_Panel_Main_Text_C_Music_Content = {Text = "Gramofon"},
   PanelText_UI_Collection_Panel_Main_Text_C_Progress_Content = {Text = "İlerleme"},
-  PanelText_UI_Collection_Panel_Main_Text_C_Role_Content = {Text = "Karakter"},
+  PanelText_UI_Collection_Panel_Main_Text_C_Role_Content = {
+    Text = "Karakterler"
+  },
   PanelText_UI_Collection_Panel_Main_Text_C_Title_Content = {
     Text = "Kütüphane"
   },
@@ -1689,9 +1683,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Btn_Small_240x90_Text_Name_Content = {
     Text = "Yetenek Etkinleştir"
   },
-  PanelText_UI_Common_Group_Coin_Text_C_Text_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Common_Group_Coin_Text_C_Text_Content = {Text = "Gerektirir"},
   PanelText_UI_Common_Item_Btn_Back_1_Text_C_Name_Content = {Text = "Çıkış"},
   PanelText_UI_Common_Item_Detail_Text_C_AavtarName_Content = {
     Text = "Avatar ve İfade"
@@ -1711,7 +1703,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Item_Potency_Text_C_Max_Content = {Text = "MAKS"},
   PanelText_UI_Common_Item_Tip_Bg_Text_C_Label_Content = {Text = "Sırala."},
   PanelText_UI_Common_Item_Tip_Bg_Text_C_Name_Content = {Text = "Sırala"},
-  PanelText_UI_Common_Item_WuPin_Type1_Text_C_Dispatch_Content = {Text = "Görevler"},
+  PanelText_UI_Common_Item_WuPin_Type1_Text_C_Dispatch_Content = {
+    Text = "Görevde..."
+  },
   PanelText_UI_Common_Item_WuPin_Type1_Text_C_Expired_Content = {
     Text = "Süresi Doldu"
   },
@@ -1725,7 +1719,7 @@ local Text_PanelText = readonly({
     Text = "Üst limite ulaşıldı"
   },
   PanelText_UI_Common_Item_WuPin_Type1_Text_C_Using_Content = {
-    Text = "Kullanımda"
+    Text = "Kuşanılmış"
   },
   PanelText_UI_Common_Item_WuPin_Type2_Text_C_Full_Content = {
     Text = "Tam Yükseltilmiş"
@@ -1752,6 +1746,14 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Consume_Text_C_Confirm_Content = {Text = "Onayla"},
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "Eşya Kullanım Onayı"
+  },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "Çıkış"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {Text = "Onayla"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "Kaynak İndirme"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "Kaynak İndirme"
   },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "Bugün tekrar gösterme"
@@ -1790,19 +1792,24 @@ local Text_PanelText = readonly({
     Text = "(Hasar Görmüş)"
   },
   PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Material_Content = {Text = "Malzemeler"},
-  PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Reward_Content = {Text = "Ödül"},
   PanelText_UI_Common_Popup_Tips_Confirm_L_Text_C_Title_Content = {Text = "Önizleme"},
   PanelText_UI_Common_Popup_Tips_Confirm_S_Text_C_Day_Content = {Text = "g"},
-  PanelText_UI_Common_Popup_Tips_Confirm_S_Text_C_Month_Content = {Text = "Ay"},
+  PanelText_UI_Common_Popup_Tips_Confirm_S_Text_C_Month_Content = {Text = "/"},
   PanelText_UI_Common_Popup_Tips_Confirm_S_Text_Title_En_Content = {Text = "Duyuru"},
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "Daha fazla ödülü görmek için yukarı ve aşağı savur"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "Yetenek Tanıtımı"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {Text = "Uyanış"},
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "Değerlendirmeye Geç"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "Hesap Bağla"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "Özel Teşekkür"
@@ -1849,7 +1856,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Course_Panel_Text_Title_Content = {Text = "Öğretici"},
   PanelText_UI_Dbgcopy_Item_Select_Goods_Text_C_Sellout_Content = {Text = "Tükendi"},
   PanelText_UI_Dbgcopy_Item_Target_Title_Text_C_Achievement_Content = {
-    Text = "Sahne Başarımı"
+    Text = "Başarımlar"
   },
   PanelText_UI_Dbgcopy_Item_Target_Title_Text_C_Star_Content = {Text = "Derece"},
   PanelText_UI_Dbgcopy_Panel_Action_Text_C_Arousal_Sellout_Content = {Text = "Tükendi"},
@@ -1970,9 +1977,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_Daily_Challenge_New_Text_C_Title_Content = {
     Text = "Soruşturma Unvanı"
   },
-  PanelText_UI_Dungeons_Panel_Daily_Challenge_New_Text_Diving_Record_Content = {
-    Text = "Derin Dalış Kayıtları"
-  },
+  PanelText_UI_Dungeons_Panel_Daily_Challenge_New_Text_Diving_Record_Content = {Text = "Kayıtlar"},
   PanelText_UI_Dungeons_Panel_Daily_Challenge_New_Text_Main_Title_Content = {
     Text = "Hayali Dalış"
   },
@@ -1985,9 +1990,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_C_Record_Content = {
     Text = "Haftalık Performans"
   },
-  PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_C_Reward2_Content = {
-    Text = "Derin Dalış Kayıtları"
-  },
+  PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_C_Reward2_Content = {Text = "Kayıtlar"},
   PanelText_UI_Dungeons_Panel_Daily_Challenge_Text_C_Store_Content = {
     Text = "Borsa Mağazası"
   },
@@ -2021,9 +2024,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_Daily_Text_C_Award_Content = {
     Text = "Tamamlama Ödülü"
   },
-  PanelText_UI_Dungeons_Panel_Daily_Text_C_Highest_Content = {
-    Text = "En Yüksek Kayıt"
-  },
+  PanelText_UI_Dungeons_Panel_Daily_Text_C_Highest_Content = {Text = "Toplam"},
   PanelText_UI_Dungeons_Panel_Daily_Text_C_Record_Content = {
     Text = "Bugünkü Başarılar"
   },
@@ -2035,7 +2036,7 @@ local Text_PanelText = readonly({
     Text = "Borsa Mağazası"
   },
   PanelText_UI_Dungeons_Panel_Daily_Text_C_Title_Content = {
-    Text = "Sıralama Unvanı"
+    Text = "Soruşturma Unvanı"
   },
   PanelText_UI_Dungeons_Panel_Material_Text_Award_Content = {
     Text = "Görev Ödülleri"
@@ -2139,7 +2140,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_Try_Text_C_Award_Content = {
     Text = "Tamamlama Ödülleri"
   },
-  PanelText_UI_Dungeons_Panel_Try_Text_C_Emoji_Content = {Text = "İfade"},
+  PanelText_UI_Dungeons_Panel_Try_Text_C_Emoji_Content = {
+    Text = "Duygu İfadesi"
+  },
   PanelText_UI_Dungeons_Panel_Try_Text_C_Introduce_Content = {
     Text = "Yetenek Tanıtımı"
   },
@@ -2154,9 +2157,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_Try_Text_C_Undone_Content = {
     Text = "Tamamlanmadı"
   },
-  PanelText_UI_Dungeons_Panel_Try_Text_C_Wake_Content = {
-    Text = "Uyanışa Git"
-  },
+  PanelText_UI_Dungeons_Panel_Try_Text_C_Wake_Content = {Text = "Uyanış"},
   PanelText_UI_Dungeons_Panel_WeekBOSS_Optimized_Text_C_ActivityAchievement_Content = {
     Text = "Başarımlar"
   },
@@ -2172,6 +2173,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "Görev Ödülleri"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "Takip Sıralaması"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "Takip Sıralaması"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Info_Content = {
     Text = "Koruyucu Bilgisi"
   },
@@ -2182,6 +2189,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Rank_Content = {Text = "Rütbe"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "Tekrar Oynat"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "Liderlik Tablosu"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "Liderlik Tablosu"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {
     Text = "Eğitim Puanları"
@@ -2225,29 +2238,31 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "Rütbe Aralığı"
   },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Takip Sıralaması"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Takip Sıralaması"
+  },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "Mevcut Ödüller"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Empty_Content = {Text = "Kayıt yok"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_FilterAwaker_Content = {Text = "Filtre"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Grade_Content = {
-    Text = "Sıralama Unvanı"
+    Text = "Soruşturma Unvanı"
   },
   ["PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Haven't_Content"] = {
     Text = "Alınabilir ödül yok"
   },
-  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Highest_Content = {
-    Text = "En Yüksek Kayıt"
-  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Highest_Content = {Text = "Toplam"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_1_Content = {
     Text = "Koruyucu Bilgisi"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_2_Content = {
-    Text = "Sıralama Unvanı"
+    Text = "Soruşturma Unvanı"
   },
-  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_3_Content = {
-    Text = "En Yüksek Kayıt"
-  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_3_Content = {Text = "Toplam"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_4_Content = {Text = "Rütbe"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_5_Content = {Text = "Dizilim"},
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Information_6_Content = {Text = "Kayıt"},
@@ -2280,14 +2295,20 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "Rütbe Aralığı"
   },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "Takip Sıralaması"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "Takip Sıralaması"
+  },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
-    Text = "Sıralama Unvanı"
+    Text = "Soruşturma Unvanı"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Exp_Content = {
     Text = "En Yüksek Puan"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Grade_Content = {
-    Text = "Sıralama Unvanı"
+    Text = "Soruşturma Unvanı"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Info_Content = {
     Text = "Koruyucu Bilgisi"
@@ -2335,7 +2356,7 @@ local Text_PanelText = readonly({
     Text = "Standart Mod"
   },
   PanelText_UI_Dungeons_Rogue_View_Text_C_Daily_Content = {
-    Text = "Günlük Meydan Okuma"
+    Text = "Günlük Meydan Okumalar"
   },
   PanelText_UI_Dungeons_Rogue_View_Text_C_Name_Content = {
     Text = "Kule Roguelike"
@@ -2364,6 +2385,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "Toplam Yıldızlar"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "Toplam Yıldız Sayısı:"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {
+    Text = "Tamamlanmadı"
   },
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {
     Text = "Tamamlanmadı"
@@ -2485,7 +2512,7 @@ local Text_PanelText = readonly({
     Text = "Özel Eğitim Ödülleri"
   },
   PanelText_UI_Dungeous_Panel_Melt_Erosion_Text_C_Hint_Content = {
-    Text = "Bu savaşta kullanılan Uyandırıcılar, Kader Çarkları ve Müfreze diğer Bölgesel D-Etkisi Yasak Bölgeleri’nde görevlendirilemez."
+    Text = "*Once cleared, the Awakeners, Wheels of Destiny, and Posses cannot be deployed in other Regional D-Effect Zones."
   },
   PanelText_UI_Dungeous_Panel_Melt_Erosion_Text_C_Title_Content = {
     Text = "D-Etkisi Yasak Bölgesi"
@@ -2514,7 +2541,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Name_Content = {Text = "Sıfırla"},
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Name_Extra_Content = {Text = "Sıfırla"},
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_None_Content = {
-    Text = "Hiçbir kadro alınabilir değil"
+    Text = "Alınabilir Dizilim Yok"
   },
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Replay_Content = {Text = "Kayıt"},
   PanelText_UI_Dungeous_Panel_Molten_Optimized_Text_C_Special_Content = {
@@ -2600,7 +2627,7 @@ local Text_PanelText = readonly({
     Text = "Önerilen Diyar"
   },
   PanelText_UI_Dungeous_Panel_Realms_Text_C_Cost_Tips_Content = {
-    Text = "Grup Gereksinimleri"
+    Text = "Gereksinim:"
   },
   PanelText_UI_Dungeous_Panel_Realms_Text_C_Creation_Content = {
     Text = "Aşama Kalıntısı"
@@ -2649,7 +2676,7 @@ local Text_PanelText = readonly({
     Text = "*Bir Uyanan yalnızca bir SSR Kader Çarkı kuşanabilir."
   },
   PanelText_UI_Dungeous_Popup_Awaker_List_Text_C_Title_Content = {
-    Text = "Kader Çarkı Seç"
+    Text = "Select Wheel of Destiny"
   },
   PanelText_UI_Dungeous_Popup_FailTip_Text_C_Title_Content = {
     Text = "Güçlendirme İpuçları"
@@ -2676,9 +2703,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Swept_Content = {
     Text = "Yeniden Canlandırma Sayısı"
   },
-  PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Text_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Text_Content = {Text = "Gerektirir"},
   PanelText_UI_Dungeous_Popup_Swept_Tip2_Text_C_Tips_Content = {
     Text = "Üç yıldızlı soruşturma derecesi elde edildiğinde açılır."
   },
@@ -2700,7 +2725,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_Difficulty_Content = {Text = "Sıfırla"},
   PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_NoTask_Content = {Text = "Kayıt yok"},
   PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_Prohibit_Content = {
-    Text = "Bu seviye için Müfreze devre dışı"
+    Text = "Bu Aşama için Müfreze devre dışı"
   },
   PanelText_UI_Dungeous_Popup_Team_Tip_Text_C_Skill_Content = {
     Text = "Koruyucu Becerileri"
@@ -2712,10 +2737,10 @@ local Text_PanelText = readonly({
     Text = "Hepsini Topla"
   },
   PanelText_UI_Dungeous_Popup_Tips_Text_C_Activity2_Content = {
-    Text = "İlk Tamamlama Ödülü"
+    Text = "İlk Tamamlama"
   },
   PanelText_UI_Dungeous_Popup_Tips_Text_C_Activity_Content = {
-    Text = "İlk Tamamlama Ödülü"
+    Text = "İlk Tamamlama"
   },
   PanelText_UI_Dungeous_Popup_Tips_Text_C_Game2_Content = {
     Text = "Kümülatif Ödüller"
@@ -2758,7 +2783,7 @@ local Text_PanelText = readonly({
     Text = "Oynanış Kuralları"
   },
   PanelText_UI_Dungeous_illustrate_Tip_Text_C_Title_Content = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   PanelText_UI_Event_Activity_Castor_Text_C_Finish_Content = {
     Text = "Etkinlik sona erdi, edinim durduruldu."
@@ -2773,9 +2798,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Event_Activity_Castor_Text_C_SpeedTitle_Content = {
     Text = "Depolama Hızı:"
   },
-  PanelText_UI_Event_Activity_Castor_Text_None_Content = {
-    Text = "Envanter yok"
-  },
+  PanelText_UI_Event_Activity_Castor_Text_None_Content = {Text = "Eşya Yok"},
   PanelText_UI_Event_Activity_DonationBox_Text_C_Finish_Content = {
     Text = "Etkinlik sona erdi."
   },
@@ -2816,9 +2839,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Event_Activity_KathiguRa_Text_C_SpeedTitle_Content = {
     Text = "Depolama Hızı:"
   },
-  PanelText_UI_Event_Activity_KathiguRa_Text_None_Content = {
-    Text = "Envanter yok"
-  },
+  PanelText_UI_Event_Activity_KathiguRa_Text_None_Content = {Text = "Eşya Yok"},
   PanelText_UI_Event_Activity_Main_Text_C_Label_Content = {
     Text = "Bayan Gray'in Dükkânı"
   },
@@ -2845,9 +2866,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Event_Activity_Miriam_Text_C_SpeedTitle_Content = {
     Text = "Edinim Hızı"
   },
-  PanelText_UI_Event_Activity_Miriam_Text_None_Content = {
-    Text = "Envanter yok"
-  },
+  PanelText_UI_Event_Activity_Miriam_Text_None_Content = {Text = "Eşya Yok"},
   PanelText_UI_Event_Activity_OriMurphy_Text_C_Finish_Content = {
     Text = "Etkinlik sona erdi, edinim durduruldu."
   },
@@ -2861,12 +2880,8 @@ local Text_PanelText = readonly({
   PanelText_UI_Event_Activity_OriMurphy_Text_C_SpeedTitle_Content = {
     Text = "Depolama Hızı:"
   },
-  PanelText_UI_Event_Activity_OriMurphy_Text_None_Content = {
-    Text = "Envanter yok"
-  },
-  PanelText_UI_Event_Activity_Pollux_Text_None_Content = {
-    Text = "Envanter yok"
-  },
+  PanelText_UI_Event_Activity_OriMurphy_Text_None_Content = {Text = "Eşya Yok"},
+  PanelText_UI_Event_Activity_Pollux_Text_None_Content = {Text = "Eşya Yok"},
   PanelText_UI_Event_Activity_RewardList_Text_C_Reward_Content = {
     Text = "Yardım Satışı Listesi"
   },
@@ -2924,9 +2939,7 @@ local Text_PanelText = readonly({
     Text = "Manik Birikim"
   },
   PanelText_UI_Event_Activity_TwentyFour_Text_Name_Content = {Text = "Al"},
-  PanelText_UI_Event_Activity_TwentyFour_Text_None_Content = {
-    Text = "Envanter yok"
-  },
+  PanelText_UI_Event_Activity_TwentyFour_Text_None_Content = {Text = "Eşya Yok"},
   PanelText_UI_Event_Activity_XiaomaoGift_Text_C_Receive_Content = {
     Text = "Kalan Uyanışlar:"
   },
@@ -2950,7 +2963,7 @@ local Text_PanelText = readonly({
     Text = "Kilise Bölgesi"
   },
   PanelText_UI_Event_Panel_Activity_TwentyFour_Text_C_Introduction_Content = {
-    Text = "Şşşt... derin bir nefes al, dokunaçlarını gevşet. Şimdi “24”ün bilincinin derinliklerine inecek, gizli Anıları keşfedeceksin..."
+    Text = "Şşşt... derin bir nefes al, dokunaçlarını gevşet. Şimdi \"24\"ün bilincinin derinliklerine inecek, gizli Anıları keşfedeceksin..."
   },
   PanelText_UI_Event_Panel_Activity_TwentyFour_Text_C_Resonance_Content = {Text = "Rezonans"},
   PanelText_UI_Event_Panel_Activity_TwentyFour_Text_C_Title_Content = {
@@ -3038,25 +3051,25 @@ local Text_PanelText = readonly({
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Castor_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Clementine_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Clementine_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Daffodil_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Daffodil_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Doresain_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Doresain_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_GiftBag_Text_C_Free_Content = {Text = "Ücretsiz"},
   PanelText_UI_Events_Item_GiftBag_Text_C_High_Content = {Text = "Ücretsiz"},
@@ -3066,31 +3079,31 @@ local Text_PanelText = readonly({
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Hamline_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_KathiguRa_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_KathiguRa_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Lake_City_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Lake_City_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Miriam_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Miriam_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Murphy_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Murphy_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_OceanBoss_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
@@ -3099,7 +3112,7 @@ local Text_PanelText = readonly({
     Text = "Öldürüldü!"
   },
   PanelText_UI_Events_Item_OceanBoss_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_OceanBoss_Text_C_Progress_Content = {
     Text = "Meydan Okunabilir"
@@ -3114,25 +3127,25 @@ local Text_PanelText = readonly({
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_OriDoll_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_OriMurphy_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_OriMurphy_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Pickman_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Pickman_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Pollux_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Pollux_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_PreOrderGift_Text_C_Lock_Content = {
     Text = "Talep Etmek İçin Satın Al"
@@ -3141,7 +3154,7 @@ local Text_PanelText = readonly({
     Text = "Toplam Yakalamalar"
   },
   PanelText_UI_Events_Item_RAID_Text_C_Career_Content = {
-    Text = "Grup Gereksinimleri"
+    Text = "Gereksinim:"
   },
   PanelText_UI_Events_Item_RAID_Text_C_Finish_Content = {Text = "Sona Erdi"},
   PanelText_UI_Events_Item_RAID_Text_C_Kill_Content = {Text = "Yakalandı"},
@@ -3155,26 +3168,26 @@ local Text_PanelText = readonly({
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Rome_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Ryker_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Ryker_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_SignDiamond_Text_C_Receive_Content = {Text = "Alındı"},
   PanelText_UI_Events_Item_Sorel_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Sorel_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_StElmosFire_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_StElmosFire_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Stage_Text_C_Undone_Content = {
     Text = "Tamamlanmadı"
@@ -3183,13 +3196,13 @@ local Text_PanelText = readonly({
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Summer1_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Summer2_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Summer2_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_Summer2_Text_C_NormalTip_Content = {
     Text = "Normal Zorluk Tamamlanmayı Bekliyor"
@@ -3202,10 +3215,10 @@ local Text_PanelText = readonly({
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Tawil_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_TeamSchool_Text_C_Career_Content = {
-    Text = "Grup Gereksinimleri"
+    Text = "Gereksinim:"
   },
   PanelText_UI_Events_Item_TeamSchool_Text_C_Finish_Content = {Text = "Sona Erdi"},
   PanelText_UI_Events_Item_TeamSchool_Text_CareerLimit_Content = {
@@ -3215,7 +3228,7 @@ local Text_PanelText = readonly({
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Tulu_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_TwentyFour_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
@@ -3227,7 +3240,7 @@ local Text_PanelText = readonly({
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_Item_Wanda_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_WorldBoss_Text_C_Fall_Content = {
     Text = "Düşen Ögeler Önizlemesi"
@@ -3236,7 +3249,7 @@ local Text_PanelText = readonly({
     Text = "Ortadan Kaldırıldı!"
   },
   PanelText_UI_Events_Item_WorldBoss_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Item_WorldBoss_Text_C_Progress_Content = {
     Text = "Kalan Klon Sayısı"
@@ -3258,7 +3271,7 @@ local Text_PanelText = readonly({
     Text = "Düşen Ögeler Önizlemesi"
   },
   PanelText_UI_Events_OriHelot_Text_C_LockTips_Content = {
-    Text = "Aşama Kilit Açma Bildirimi"
+    Text = "Kilit Açma Yolu"
   },
   PanelText_UI_Events_Panel_2ndAnnivWorldBoss_Text_C_Challenge_Content = {
     Text = "Yıldız Ağıtı"
@@ -3340,7 +3353,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_Banquet_Text_C_Challenge_Content = {Text = "Kutsal Yol"},
   PanelText_UI_Events_Panel_Banquet_Text_C_Fill_Up_Content = {
-    Text = "(Depolama Sınırına Kalan:"
+    Text = "(Depolama Sınırına Kadar:"
   },
   PanelText_UI_Events_Panel_Banquet_Text_C_Finish_Content = {Text = "Sona Erdi"},
   PanelText_UI_Events_Panel_Banquet_Text_C_Finished_Content = {Text = "Sona Erdi"},
@@ -3376,9 +3389,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_Branch_Text_C_Award_Content = {
     Text = "Sınırlı Süreli Ödüller"
   },
-  PanelText_UI_Events_Panel_Branch_Text_C_Limit_Content = {
-    Text = "Soruşturma Ödülü"
-  },
+  PanelText_UI_Events_Panel_Branch_Text_C_Limit_Content = {Text = "Rewards"},
   PanelText_UI_Events_Panel_Branch_Text_C_Over_Content = {
     Text = "Tüm ödüller alındı"
   },
@@ -3496,7 +3507,7 @@ local Text_PanelText = readonly({
     Text = "Başarımlar"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Shop_Content = {
-    Text = "Nöroterapi odası"
+    Text = "Nöroterapi Odası"
   },
   PanelText_UI_Events_Panel_Clementine_Text_C_Topic_Content = {
     Text = "Hafızanın Altına Gömülü"
@@ -3616,6 +3627,34 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "Etkinlik Açıklaması"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "Derler ki yalnızca kalbi en saf olanlar altın kâseyi bulabilir.\nKaranlığa bürünmüş büyücü, gölgelerin arasından fısıldar:\n\"Sürülerin üzerine atıl ve yel değirmeni devlerinin gözlerini deş. Git, devam et. \"\nTam bir çaresizlik ve adaletsizlikten doğan, sonu vadedilmemiş bir hac yolculuğu. Ardında kan, ateş ve feryatlar yayılıyor, uzaklara doğru uzanıp gidiyor."
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {Text = "Rezonans"},
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "Süreli Etkinlik"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "Ücretsiz Kilit Açma Etkinliği"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "Psişe Derin Dalışı"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "Başarımlar"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "Seyyar Satıcının Çantası"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "Görkem Solarsa"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "Mızrağının ucunda çalınan Gümbürdeyen Makineler.\nUzun Rüya’ya Nüfuz Etmiş, Yıkım’ın Son Bölümüne dek."
   },
@@ -3727,7 +3766,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_KathiguRa_Text_C_Challenge_Content = {Text = "Kül Avı"},
   PanelText_UI_Events_Panel_KathiguRa_Text_C_Fill_Up_Content = {
-    Text = "(Depolama Sınırına Kalan:"
+    Text = "(Depolama Sınırına Kadar:"
   },
   PanelText_UI_Events_Panel_KathiguRa_Text_C_Finished_Content = {Text = "Sona Erdi"},
   PanelText_UI_Events_Panel_KathiguRa_Text_C_Max_Content = {Text = "Maks"},
@@ -3760,7 +3799,7 @@ local Text_PanelText = readonly({
     Text = "Oynanış Kuralları"
   },
   PanelText_UI_Events_Panel_Lily_StageGroup_Text_C_Introduction_Content = {
-    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca “eğlenin” diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, “eğlenmek” gerek, tamam mı."
+    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca \"eğlenin\" diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, \"eğlenmek\" gerek, tamam mı."
   },
   PanelText_UI_Events_Panel_Lily_StageGroup_Text_C_Resonance_Content = {Text = "Rezonans"},
   PanelText_UI_Events_Panel_Lily_StageGroup_Text_C_Title_Content = {
@@ -3788,7 +3827,7 @@ local Text_PanelText = readonly({
     Text = "Başarımlar"
   },
   PanelText_UI_Events_Panel_Lily_Text_C_Shop_Content = {
-    Text = "Gizemli kodeks emporyumu"
+    Text = "Sihirli Senaryo Dükkânı"
   },
   PanelText_UI_Events_Panel_Lily_Text_C_Topic_Content = {
     Text = "Hikâyelerin Büyüsü·Tekrar"
@@ -3828,7 +3867,7 @@ local Text_PanelText = readonly({
     Text = "Kurgulanmış Gizem"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Desc_Content = {
-    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca “eğlenin” diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, “eğlenmek” gerek, tamam mı."
+    Text = "Bebek’in verdiği görevler asla basit değildir.\nHerkese defalarca \"eğlenin\" diye hatırlatmasına rağmen, bir grup Uyanan’ı ilk kez dışarı çıkaran Koruyucu nasıl gergin olmasın?\nAma unutma, \"eğlenmek\" gerek, tamam mı."
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Own_Content = {
     Text = "Mevcut Sahip Olunan"
@@ -3846,7 +3885,7 @@ local Text_PanelText = readonly({
     Text = "Başarımlar"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Shop_Content = {
-    Text = "Gizemli kodeks emporyumu"
+    Text = "Sihirli Senaryo Dükkânı"
   },
   PanelText_UI_Events_Panel_MagicStory_Text_C_Topic_Content = {
     Text = "Hikâye Anlatımının Büyüsü"
@@ -3866,7 +3905,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_Main_Text_C_illustrate_Content = {
     Text = "Etkinlik Açıklaması"
   },
-  PanelText_UI_Events_Panel_Main_Text_Title_Content = {Text = "Etkinlik"},
+  PanelText_UI_Events_Panel_Main_Text_Title_Content = {Text = "Ödüller"},
   PanelText_UI_Events_Panel_Miriam_StageGroup_Text_C_Introduction_Content = {
     Text = "Bu çetin ve kutsal yola gir. Her şeyin sonunda, nihai Kapı senin için açılacak."
   },
@@ -3925,7 +3964,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_Mosk_Text_C_RecordTip_Content = {
     Text = "Ücretsiz Kilit Açma Etkinliği"
   },
-  PanelText_UI_Events_Panel_Mosk_Text_C_Record_Content = {Text = "İhtiras"},
+  PanelText_UI_Events_Panel_Mosk_Text_C_Record_Content = {
+    Text = "Kıyı Artık Yok"
+  },
   PanelText_UI_Events_Panel_Mosk_Text_C_Reward_Content = {
     Text = "Başarımlar"
   },
@@ -4149,7 +4190,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_PVPReRound_Text_C_RecordTip_Content = {
     Text = "Ücretsiz Kilit Açma Etkinliği"
   },
-  PanelText_UI_Events_Panel_PVPReRound_Text_C_Record_Content = {Text = "Sıram"},
+  PanelText_UI_Events_Panel_PVPReRound_Text_C_Record_Content = {
+    Text = "Sıra Bende!"
+  },
   PanelText_UI_Events_Panel_PVPReRound_Text_C_Resonance_Content = {
     Text = "Rezonans: Sıradağları Yutma"
   },
@@ -4305,9 +4348,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_Reward_Text_C_OneKey_Content = {
     Text = "Hepsini Topla"
   },
-  PanelText_UI_Events_Panel_Reward_Text_Title_Content = {
-    Text = "Görev Ödülleri"
-  },
+  PanelText_UI_Events_Panel_Reward_Text_Title_Content = {Text = "Ödüller"},
   PanelText_UI_Events_Panel_Rome_StageGroup_Text_C_Introduction_Content = {
     Text = "Biz etoburuz, kurdun çocuklarıyız. Arzuladığımız et—zengin, kızıl ve damlayan—er ya da geç dişlerimize ve dillerimize varacaktır; tıpkı her şeyin varmak zorunda olduğu gibi."
   },
@@ -4443,9 +4484,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_Sorel_Text_C_Topic_Content = {
     Text = "Güle Mektup"
   },
-  PanelText_UI_Events_Panel_Spur_Text_C_Limit_Content = {
-    Text = "Soruşturma Ödülü"
-  },
+  PanelText_UI_Events_Panel_Spur_Text_C_Limit_Content = {Text = "Rewards"},
   PanelText_UI_Events_Panel_Spur_Text_C_Over_Content = {
     Text = "Tüm ödül koşulları yerine getirildi."
   },
@@ -4676,9 +4715,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_Try_Text_C_Fail_Content = {
     Text = "Tamamlanmadı"
   },
-  PanelText_UI_Events_Panel_Try_Text_C_Summon_Content = {
-    Text = "Uyanışa Git"
-  },
+  PanelText_UI_Events_Panel_Try_Text_C_Summon_Content = {Text = "Uyanış"},
   PanelText_UI_Events_Panel_Tulu_StageGroup_Text_C_Introduction_Content = {
     Text = "Dua, Adanmışlık, Kurban; insanlığın derinliği, O’nun gözünde yalnızca kakofonik bir maskaralıktır.\nYine de bu maskaralık bazen izler bırakır, Tanrı-Kral’ın bakışında… ya da kalbinde."
   },
@@ -4732,7 +4769,7 @@ local Text_PanelText = readonly({
     Text = "Hafıza Kodu"
   },
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Fill_Up_Content = {
-    Text = "(Depolama Sınırına Kalan:"
+    Text = "(Depolama Sınırına Kadar:"
   },
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Finish_Content = {Text = "Sona Erdi"},
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Finished_Content = {Text = "Sona Erdi"},
@@ -4763,6 +4800,34 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "Çoklu Şifa: Tekrar"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "Yerlerinizi alın, sevgili dostlar—kanlı ay çağırıyor. Sessiz bir katliama, ses çıkarmayan bir sona davet ediyor."
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {Text = "Rezonans"},
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "Süreli Etkinlik"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "Ücretsiz Kilit Açma Etkinliği"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "Psişe Derin Dalışı"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "Başarımlar"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "İksir Kazanı"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "Ve Sonra Hiçbiri Kalmadı"
   },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "Göldeki Şehir Isarawu’nun, Wanda’nın memleketi olduğu söylenir.\nBu kez Rüya Kapısı’ndan geçecek ve saat dilleriyle dolu kadim kulelere varacaksın..."
@@ -4808,7 +4873,7 @@ local Text_PanelText = readonly({
     Text = "Başarımlar"
   },
   PanelText_UI_Events_Panel_Wanda_Text_C_Shop_Content = {
-    Text = "Wanda'nın Hazine Mahzeni"
+    Text = "Wanda'nın Hazine Sandığı"
   },
   PanelText_UI_Events_Panel_Wanda_Text_C_Topic_Content = {
     Text = "Alevlerin Şöleni"
@@ -4862,9 +4927,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_InitRate_Content = {
     Text = "Başlangıç Olasılığı"
   },
-  PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_Item_Content = {
-    Text = "Ödül Eşyası"
-  },
+  PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_Item_Content = {Text = "Ödüller"},
   PanelText_UI_Events_Popup_ClotherLotteryRate_Text_C_Rate_Content = {Text = "Olasılık"},
   PanelText_UI_Events_Popup_GiftBag_Text_C_Desc_Content = {
     Text = "Etkinlik Açıklaması"
@@ -4923,9 +4986,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_RAID_StageGroup_Text_C_Title_Content = {
     Text = "Kedi Gümüş Akını"
   },
-  PanelText_UI_Events_Stage_Tip_Text_C_Title_Content = {
-    Text = "Soruşturma Ödülü"
-  },
+  PanelText_UI_Events_Stage_Tip_Text_C_Title_Content = {Text = "Rewards"},
   PanelText_UI_Events_TeamSchool_StageGroup_Text_C_Introduction_Content = {
     Text = "Siyah, kara gelgit sonsuzca kabarıyor.\nÇılgına dönmüş kediler seni sardı, sayısız boyuttan üstüne doğru hücum ediyorlar."
   },
@@ -4941,6 +5002,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "Uyandıran Tanımı"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {Text = "Kalan"},
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "Tüm Malzemelere Sahipsiniz"
   },
@@ -4959,23 +5021,67 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "Seçmek için tıklayın"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "General Malzemeler"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {
     Text = "Ayrıntılar"
   },
-  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "Yetenek"},
-  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {
-    Text = "Koruyucu TP"
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "Değiştirilemez"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "Yetenek"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "Tüm Malzemelere Sahipsiniz"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "Seviye Atlama Malzemeleri"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "Seviye"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {Text = "Malzemeler"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {
     Text = "Daha Fazla Yükseltme"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "Henüz öneri yok"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "Bir Uyandırıcı Seçin"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "Görüntülemek için başka bir Uyandırıcıya geçin"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "Görüntülemek için başka bir Uyandırıcıya geçin"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "Önerilen Takımlar"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "Önerilen Ahit"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "Önerilen WoD"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "Genel Bakış"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "Beceri Malzemeleri"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {Text = "Yetenek"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Talent_Content = {Text = "Yetenek"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "Diğer yerleri keşfet"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "Ahit Bağlama"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "Önerilen Ahit"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "Önerilen WoD"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {Text = "İlerle"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {Text = "İlerle"},
@@ -5011,7 +5117,28 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "Traphase - Sıralı Seçim"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "Tümü"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {Text = "Sınırlı"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {Text = "Kalıcı"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "Günlük Tatbikatlar"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "Hepsini Topla"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "Haftalık Denemeler"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {Text = "İlerle"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "Arşivlendi"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "Tamamlanmamış içeriklerden kalan ödüller"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "Soruşturma"
+  },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {Text = "İlerle"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "Kalan Kaynaklar Önizlemesi"
@@ -5233,7 +5360,9 @@ local Text_PanelText = readonly({
     Text = "Odanıza bir Uyanan davet edin. Zamanla Afinite kazanacaklar."
   },
   PanelText_UI_Main_Helicopter_Tips_Text_C_Title_Content = {Text = "Yatakhane"},
-  PanelText_UI_Main_Helicopter_Tips_Text_Name_1_Content = {Text = "Davet"},
+  PanelText_UI_Main_Helicopter_Tips_Text_Name_1_Content = {
+    Text = "Misafiri Davet Et"
+  },
   PanelText_UI_Main_Helicopter_Tips_Text_Name_2_Content = {Text = "İptal"},
   PanelText_UI_Main_Helicopter_Tips_Text_ResetBg_Content = {
     Text = "Varsayılan Ayar"
@@ -5251,7 +5380,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Main_Panel_1_Text_C_Acclaim_Content = {
     Text = "Oyunu Değerlendir"
   },
-  PanelText_UI_Main_Panel_1_Text_C_Activity_Content = {Text = "Etkinlik"},
+  PanelText_UI_Main_Panel_1_Text_C_Activity_Content = {Text = "Ödüller"},
   PanelText_UI_Main_Panel_1_Text_C_Awaker_Content = {Text = "Uyandıran"},
   PanelText_UI_Main_Panel_1_Text_C_Bag_Content = {Text = "Envanter"},
   PanelText_UI_Main_Panel_1_Text_C_Close_1_Content = {Text = "Kapanış"},
@@ -5274,7 +5403,9 @@ local Text_PanelText = readonly({
     Text = "Tamamlandı"
   },
   PanelText_UI_Main_Panel_1_Text_C_GamePassport_Content = {Text = "Arşivler"},
-  PanelText_UI_Main_Panel_1_Text_C_Lesson_Content = {Text = "Müfredat"},
+  PanelText_UI_Main_Panel_1_Text_C_Lesson_Content = {
+    Text = "Ders Kaydı"
+  },
   PanelText_UI_Main_Panel_1_Text_C_Main_Content = {
     Text = "Soruşturma"
   },
@@ -5374,18 +5505,22 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "Uyandırıcı konumlarını değiştirmek için tıkla"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "İzleyicilikten Çık"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_My_Content = {Text = "Hazır!"},
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_StandBy_Other_Content = {Text = "Hazır!"},
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {Text = "Seç"},
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "İzleyicilikten Çık"
+  },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "\"Lütfen ödülleri seçin\""
   },
   PanelText_UI_Passport_Exchange_Text_C_Buy_Title_Content = {
     Text = "Seviye Atla"
   },
-  PanelText_UI_Passport_Exchange_Text_C_Cost_Tips_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Passport_Exchange_Text_C_Cost_Tips_Content = {Text = "Gerektirir"},
   PanelText_UI_Passport_Exchange_Text_C_Title_Content = {
     Text = "Konu Seviye Yükseltme"
   },
@@ -5395,13 +5530,15 @@ local Text_PanelText = readonly({
   PanelText_UI_Passport_Instructions_Text_C_Remainder_Content = {
     Text = "Bu Dönemin Kalan Süresi"
   },
-  PanelText_UI_Passport_Instructions_Text_C_Title_Content = {Text = "Müfredat"},
+  PanelText_UI_Passport_Instructions_Text_C_Title_Content = {
+    Text = "Ders Kaydı"
+  },
   PanelText_UI_Passport_Money_Item_New_Text_C_Additional_Content = {Text = "Hemen Al"},
   PanelText_UI_Passport_Money_Item_New_Text_C_Condition_Content = {
     Text = "Talep Etmek İçin Yükseltme"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Hoist_1_Content = {Text = "+"},
-  PanelText_UI_Passport_Money_Item_New_Text_C_Hoist_3_Content = {Text = "Seviye"},
+  PanelText_UI_Passport_Money_Item_New_Text_C_Hoist_3_Content = {Text = "Sv."},
   PanelText_UI_Passport_Money_Item_New_Text_C_Hoist_4_Content = {
     Text = "Konu Seviyesi"
   },
@@ -5418,7 +5555,7 @@ local Text_PanelText = readonly({
     Text = "Günlük Görevler\nÖdüller ×3"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "Savaş\nTur Geri Alma"
+    Text = "Savaş\nSınırsız Geri Alma"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "Traphase\nTüm Kartlar"
@@ -5453,7 +5590,7 @@ local Text_PanelText = readonly({
     Text = "Konu Seviyelerinden alınabilir"
   },
   PanelText_UI_Passport_Money_Item_Text_C_Hoist_1_Content = {Text = "+"},
-  PanelText_UI_Passport_Money_Item_Text_C_Hoist_3_Content = {Text = "Seviye"},
+  PanelText_UI_Passport_Money_Item_Text_C_Hoist_3_Content = {Text = "Sv."},
   PanelText_UI_Passport_Money_Item_Text_C_Hoist_4_Content = {
     Text = "Konu Seviyesi ve elde et"
   },
@@ -5484,12 +5621,12 @@ local Text_PanelText = readonly({
     Text = "Tüm Üst Düzey Konular içeriği"
   },
   PanelText_UI_Passport_Panel_Main_New_Text_C_Mail_Content = {Text = "Kurallar"},
-  PanelText_UI_Passport_Panel_Main_New_Text_C_Title_Content = {Text = "Müfredat"},
-  PanelText_UI_Passport_Panel_Main_Text_C_Experience_Content = {
-    Text = "Görev Deneyimi"
+  PanelText_UI_Passport_Panel_Main_New_Text_C_Title_Content = {
+    Text = "Ders Kaydı"
   },
+  PanelText_UI_Passport_Panel_Main_Text_C_Experience_Content = {Text = "Konu DP"},
   PanelText_UI_Passport_Panel_Main_Text_C_Full_Content = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   PanelText_UI_Passport_Panel_Main_Text_C_Instructions_Grade_Content = {
     Text = "Konu Seviyesi"
@@ -5501,7 +5638,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Passport_Panel_Main_Text_C_Online_Content = {
     Text = "Haftalık DEN Sınırı"
   },
-  PanelText_UI_Passport_Panel_Main_Text_C_Title_Content = {Text = "Müfredat"},
+  PanelText_UI_Passport_Panel_Main_Text_C_Title_Content = {
+    Text = "Ders Kaydı"
+  },
   PanelText_UI_Passport_Popup_Player_LevelUp_Text_C_Title_Content = {
     Text = "Konu Seviye Yükseltme"
   },
@@ -5516,11 +5655,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Passport_Praising_Item_Text_C_Title_Content = {
     Text = "Müfredat Onur Kutusu"
   },
-  PanelText_UI_Passport_Reward_Item_New_Text_C_Experience_Content = {
-    Text = "Görev Deneyimi"
-  },
+  PanelText_UI_Passport_Reward_Item_New_Text_C_Experience_Content = {Text = "Konu DP"},
   PanelText_UI_Passport_Reward_Item_New_Text_C_Full_Content = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   PanelText_UI_Passport_Reward_Item_New_Text_C_GainExperience_Content = {Text = "EXP Kazan"},
   PanelText_UI_Passport_Reward_Item_New_Text_C_Name_2_Content = {
@@ -5530,7 +5667,7 @@ local Text_PanelText = readonly({
     Text = "Hepsini Topla"
   },
   PanelText_UI_Passport_Reward_Item_New_Text_C_Online_Content = {
-    Text = "Bu Haftanın Sınırı"
+    Text = "Weekly Limit"
   },
   PanelText_UI_Passport_Reward_Item_New_Text_C_Ordinary_Title_Content = {
     Text = "Temel Konular"
@@ -5543,11 +5680,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Passport_Reward_Item_New_Text_C_Timing_Content = {Text = "Bu Sayı"},
   PanelText_UI_Passport_Reward_Item_New_Text_C_Unlock_Content = {Text = "Hemen Al"},
-  PanelText_UI_Passport_Reward_Item_Text_C_Experience_Content = {
-    Text = "Görev Deneyimi"
-  },
+  PanelText_UI_Passport_Reward_Item_Text_C_Experience_Content = {Text = "Konu DP"},
   PanelText_UI_Passport_Reward_Item_Text_C_Full_Content = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Name_2_Content = {
     Text = "Seviye Satın Al"
@@ -5556,7 +5691,7 @@ local Text_PanelText = readonly({
     Text = "Hepsini Topla"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Online_Content = {
-    Text = "Bu Haftanın Sınırı"
+    Text = "Weekly Limit"
   },
   PanelText_UI_Passport_Reward_Item_Text_C_Ordinary_Title_Content = {
     Text = "Temel Konular"
@@ -5581,14 +5716,12 @@ local Text_PanelText = readonly({
     Text = "Etkinlikte Kalan Süre"
   },
   PanelText_UI_Passport_Task_Choose_Text_C_Double_Content = {Text = "Çift EXP"},
-  PanelText_UI_Passport_Task_Choose_Text_C_Tab_Special_Content = {Text = "Etkinlik"},
+  PanelText_UI_Passport_Task_Choose_Text_C_Tab_Special_Content = {Text = "Ödüller"},
   PanelText_UI_Passport_Task_Description_Text_C_Name_Content = {Text = "Al"},
-  PanelText_UI_Passport_Task_Description_Text_C_Tab_Special_Content = {Text = "Etkinlik"},
-  PanelText_UI_Passport_Task_Item_Text_C_Experience_Content = {
-    Text = "Görev Deneyimi"
-  },
+  PanelText_UI_Passport_Task_Description_Text_C_Tab_Special_Content = {Text = "Ödüller"},
+  PanelText_UI_Passport_Task_Item_Text_C_Experience_Content = {Text = "Konu DP"},
   PanelText_UI_Passport_Task_Item_Text_C_Full_Content = {
-    Text = "Seviye Maksimumda"
+    Text = "Level Maxed"
   },
   PanelText_UI_Passport_Task_Item_Text_C_Name_3_Content = {
     Text = "Seviye Satın Al"
@@ -5597,7 +5730,7 @@ local Text_PanelText = readonly({
     Text = "Hepsini Topla"
   },
   PanelText_UI_Passport_Task_Item_Text_C_Online_Content = {
-    Text = "Bu Haftanın Sınırı"
+    Text = "Weekly Limit"
   },
   PanelText_UI_Passport_Task_Item_Text_C_Time_Content = {
     Text = "Bu Dönemin Kalan Süresi"
@@ -5632,7 +5765,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Item_Card_Text_C_Replace_Content = {Text = "Değiştir"},
   PanelText_UI_Pvp_Item_Collection_Comment_Text_C_Done_Content = {
-    Text = "Beni takip etti"
+    Text = "Beni Takip Etti"
   },
   PanelText_UI_Pvp_Item_Collection_Comment_Text_C_Mutual_Content = {
     Text = "Karşılıklı"
@@ -5658,6 +5791,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {
     Text = "Galibiyetler"
   },
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "İzle"},
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {Text = "Teslim Ol"},
   PanelText_UI_Pvp_Panel_Collection_Comment_Text_C_NoTask_Content = {
     Text = "Henüz yorum yok"
@@ -5701,7 +5835,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Toggle_2_Content = {Text = "Sıralama"},
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Toggle_3_Content = {Text = "Yorum"},
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Train_Name_Content = {
-    Text = "Uyanış Deneme Görevi"
+    Text = "Uyandırıcı Sınavı"
   },
   PanelText_UI_Pvp_Panel_Collection_Main_Text_C_Weapon_Name_Content = {
     Text = "Kader Çarkı"
@@ -5743,13 +5877,18 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "Belirli yollarla elde edilebilir."
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "Seyircilere İzin Ver"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {Text = "Ödüller"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_CardEdit_Content = {
     Text = "Hazır Düzen"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Close_Robot_Content = {Text = "Kapat"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Close_Speed_Content = {Text = "Kapat"},
-  PanelText_UI_Pvp_Panel_Main_1_Text_C_Collection_Content = {Text = "Topla"},
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Collection_Content = {
+    Text = "Koleksiyonlar"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_DraftPick_Content = {
     Text = "Sıralı Seçim Modu Sv."
   },
@@ -5792,6 +5931,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "PTS"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {Text = "Kurallar"},
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {Text = "Seyirciler"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "Tam Eşleşme"
   },
@@ -5842,7 +5982,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Fail_Content = {
     Text = "Başarısızlık"
   },
-  PanelText_UI_Pvp_Panel_Settlement_Text_C_Harm_Content = {Text = "Hasar"},
+  PanelText_UI_Pvp_Panel_Settlement_Text_C_Harm_Content = {Text = "DMG"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Ourside_Content = {Text = "Sen"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_Outcome_Content = {Text = "Zafer"},
   PanelText_UI_Pvp_Panel_Settlement_Text_C_OwnRespectable_Content = {
@@ -5862,7 +6002,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Train_Text_C_Position_Content = {Text = "Vardiya"},
   PanelText_UI_Pvp_Panel_Train_Text_C_Reset_Content = {Text = "Sıfırla"},
   PanelText_UI_Pvp_Panel_Train_Text_C_SelectRelic_Content = {
-    Text = "Bir Kalıntı Seç"
+    Text = "Kalıntıları Seç"
   },
   PanelText_UI_Pvp_Panel_Train_Text_C_Weapons_Content = {Text = "Çark"},
   PanelText_UI_Pvp_Panel_lineup_Show_Text_C_Point_01_Content = {Text = "Puan"},
@@ -5890,6 +6030,34 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "Galibiyet Serisi Bonusu"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "Genel Eğilim"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "Mesaj"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {Text = "Kayıt yok"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "Serbest Seçim Eğilimi"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {Text = "Rütbe"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "Sıralı Seçim Eğilimi"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {Text = "Kurallar"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*Bu kaydın örneklem büyüklüğünün son 4 haftanın en az birinde düşük olduğunu belirtir. Veriler tutarsız olabilir; dikkatli kullanın."
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "Güncel Seçilme Oranı"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "Geçmiş Seçilme Oranı"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "Güncel Kazanma Oranı"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "Geçmiş Kazanma Oranı"
   },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {
     Text = "Aydınlanma"
@@ -5929,7 +6097,7 @@ local Text_PanelText = readonly({
     Text = "Başarısızlık"
   },
   PanelText_UI_Pvp_Popup_Fail_Text_C_Victory_Content = {
-    Text = "Savaş Başarısız"
+    Text = "Kaybettin..."
   },
   PanelText_UI_Pvp_Popup_Fail_Text_Reward_1_Content = {
     Text = "Savaş Tarzı Ödülleri"
@@ -5966,7 +6134,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Cancel_Content = {Text = "İptal"},
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Done_Content = {
-    Text = "Beni takip etti"
+    Text = "Beni Takip Etti"
   },
   PanelText_UI_Pvp_Popup_PasswordReady_Text_C_Mutual_Content = {
     Text = "Karşılıklı"
@@ -6001,6 +6169,13 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Settle_Text_C_Pendants_Content = {Text = "Zafer"},
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {Text = "Zafer!"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "İzle"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {Text = "Veri yok"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "Diğer yerleri keşfet"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {Text = "Yenileme"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {Text = "Traphase"},
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "En Yüksek Puan"
   },
@@ -6018,6 +6193,12 @@ local Text_PanelText = readonly({
     Text = "Liderlik Tablosu"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {Text = "Ödüller"},
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "Takip Sıralaması"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "Takip Sıralaması"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {Text = "Ödüller"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Big_Content = {
     Text = "Koruyucu Bilgisi"
@@ -6030,12 +6211,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Grade_Content = {Text = "Rütbe"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "Sezon sonu uzlaşma ödüllerini almak için bu sezon bir maç kazanın."
+    Text = "Sezon sonunda sezon ödüllerini almak için bu sezon bir maç kazanın"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {Text = "Kayıt yok"},
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "Sezon Sıralamasına girmek için bu sezon bir maça katılın."
-  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "Serbest Seçim Modu"
   },
@@ -6051,6 +6229,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "Traphase Unvanı"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "Sezonluk Sıralama Tablosu'na girmek için bu sezon bir maça katılın"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "Diğer yerleri keşfet"
@@ -6103,9 +6284,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "Hızlı Dizilim"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "Tümünü Kaldır"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "Kopyala"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {
-    Text = "Beni takip etti"
+    Text = "Beni Takip Etti"
   },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Mutual_Content = {
     Text = "Karşılıklı"
@@ -6118,6 +6302,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "Yorum Ayrıntıları"
   },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {Text = "İptal"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {Text = "Onayla"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {Text = "Tur Seç"},
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {Text = "Bonus"},
   PanelText_UI_Recharge_Courtesy_Item_Text_C_DiscountMultipleTitle_Content = {Text = "DEĞER"},
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Haved_Content = {
@@ -6134,17 +6321,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Recharge_Exchange_Tips_Text_C_Not_Content = {
     Text = "Yetersiz Para Birimi"
   },
-  PanelText_UI_Recharge_Exchange_Tips_Text_C_Title_Content = {
-    Text = "Borsa Onayla"
-  },
+  PanelText_UI_Recharge_Exchange_Tips_Text_C_Title_Content = {Text = "Onayla"},
   PanelText_UI_Recharge_Exchange_Tips_Text_C_illustrate_Content = {
     Text = "Oynanış Kuralları"
   },
-  PanelText_UI_Recharge_Instructions_Text_C_Title_Content = {Text = "Müfredat"},
+  PanelText_UI_Recharge_Instructions_Text_C_Title_Content = {
+    Text = "Ders Kaydı"
+  },
   PanelText_UI_Recharge_Instructions_Text_Name_Content = {Text = "İlerle"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Cost_Tips_Content = {Text = "Toplam"},
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "İstemediğin eşyaların seçimini kaldırabilirsin."
+    Text = "Satın almak için eşya seçin."
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "Satın Alma Onayı"
@@ -6193,9 +6380,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Illustrate_Content = {
     Text = "Bu eşya birden fazla kez satın alınabilir."
   },
-  PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_OnekeyPurchase_Content = {
     Text = "Hepsini Satın Al"
   },
@@ -6203,7 +6388,7 @@ local Text_PanelText = readonly({
     Text = "Destek ile İletişime Geç"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "Toplamda 300 + 3000 Gümüş!"
+    Text = "*Toplam 6,300 Gümüş elde et!"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "Bugün Alındı"
@@ -6236,9 +6421,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Recharge_Panel_Main_Text_C_Illustrate_Content = {
     Text = "Bu eşya birden fazla kez satın alınabilir."
   },
-  PanelText_UI_Recharge_Panel_Main_Text_C_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Recharge_Panel_Main_Text_C_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Recharge_Panel_Main_Text_C_OnekeyPurchase_Content = {
     Text = "Hepsini Satın Al"
   },
@@ -6255,9 +6438,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Recharge_Panel_Main_Text_C_Stamina_Illustrate_Content = {
     Text = "Oynanış Kuralları"
   },
-  PanelText_UI_Recharge_Panel_Main_Text_C_Stamina_Need_Content = {
-    Text = "Gereksinimler"
-  },
+  PanelText_UI_Recharge_Panel_Main_Text_C_Stamina_Need_Content = {Text = "Gerektirir"},
   PanelText_UI_Recharge_Panel_Main_Text_C_Stamina_Tips_Content = {
     Text = "Günlük Olarak Postayla Teslim (30g)"
   },
@@ -6265,7 +6446,7 @@ local Text_PanelText = readonly({
     Text = "Kılıf İçi İkmal"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "Toplamda *300 + 6000 Gümüş!"
+    Text = "*Toplam 6,300 Gümüş elde et!"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "Mythag Mağazası"
@@ -6381,16 +6562,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Research_Popup_Recall2_Text_C_Dispatch_Content = {
     Text = "Uyandırıcıları Konuşlandır"
   },
-  PanelText_UI_Research_Popup_Recall2_Text_C_Reward_Content = {
-    Text = "Görev Ödülleri"
-  },
+  PanelText_UI_Research_Popup_Recall2_Text_C_Reward_Content = {Text = "Ödüller"},
   PanelText_UI_Research_Popup_Recall2_Text_C_Title_Content = {
     Text = "Görev Raporu"
   },
   PanelText_UI_Research_Popup_Recall2_Text_Close_Content = {Text = "Kapat"},
-  PanelText_UI_Research_Popup_Recall_Text_C_Award_Content = {
-    Text = "Görev Ödülleri"
-  },
+  PanelText_UI_Research_Popup_Recall_Text_C_Award_Content = {Text = "Ödüller"},
   PanelText_UI_Research_Popup_Recall_Text_C_Dispatch_Content = {
     Text = "Mevcut Toplam Seviye"
   },
@@ -6468,25 +6645,21 @@ local Text_PanelText = readonly({
     Text = "Hayali Dalış"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Fans_Content = {Text = "Takipçi"},
-  PanelText_UI_Social_Item_Data_Left_Text_C_Highest_Content = {
-    Text = "En Yüksek Kayıt"
-  },
+  PanelText_UI_Social_Item_Data_Left_Text_C_Highest_Content = {Text = "Puan"},
   PanelText_UI_Social_Item_Data_Left_Text_C_Indestructible_Content = {
     Text = "Işıksız Âlem: Dönüşüm Aralığı"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Lv_2_Content = {Text = "Sv."},
   PanelText_UI_Social_Item_Data_Left_Text_C_Pagoda_Content = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   PanelText_UI_Social_Item_Data_Left_Text_C_Privacy_Content = {
     Text = "Bu Koruyucu ilerlemesini gizlemiş."
   },
-  PanelText_UI_Social_Item_Data_Left_Text_C_Register_Content = {
-    Text = "Giriş Günleri"
-  },
+  PanelText_UI_Social_Item_Data_Left_Text_C_Register_Content = {Text = "Aktif Gün"},
   PanelText_UI_Social_Item_Data_Left_Text_C_Society_Content = {Text = "Lonca"},
   PanelText_UI_Social_Item_Data_Left_Text_C_Survey_Content = {
-    Text = "Soruşturma Durumu"
+    Text = "Soruşturma İlerlemesi"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Placeholder_Content = {
     Text = "Biyografini düzenle..."
@@ -6519,9 +6692,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Fans_Content = {Text = "Takipçi"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Gender_Content = {Text = "Cinsiyet"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Hard_Content = {Text = "Zor"},
-  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Highest_Content = {
-    Text = "En Yüksek Kayıt"
-  },
+  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Highest_Content = {Text = "Puan"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Indestructible_Content = {
     Text = "Işıksız Âlem: Dönüşüm Aralığı"
   },
@@ -6534,22 +6705,18 @@ local Text_PanelText = readonly({
     Text = "Ayarlanmadı"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Pagoda_Content = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Privacy_Content = {
     Text = "Bu Koruyucu ilerlemesini gizlemiş."
   },
-  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Register_Content = {
-    Text = "Giriş Günleri"
-  },
+  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Register_Content = {Text = "Aktif Gün"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Society_Content = {Text = "Lonca"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Survey_Content = {
-    Text = "Soruşturma Durumu"
+    Text = "Soruşturma İlerlemesi"
   },
   PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Total_1_Content = {Text = "Toplam"},
-  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Total_2_Content = {
-    Text = "En Yüksek Kayıt"
-  },
+  PanelText_UI_Social_Item_Data_Overview_Left_Text_C_Total_2_Content = {Text = "Toplam"},
   PanelText_UI_Social_Item_Data_Overview_Left_Text_NickNamePre_Content = {Text = "Not:"},
   PanelText_UI_Social_Item_Data_Right_Text_C_Help_Content = {
     Text = "Destek Uyandıran"
@@ -6572,7 +6739,7 @@ local Text_PanelText = readonly({
     Text = "İptal Edildi"
   },
   PanelText_UI_Social_Item_FriendlyInvite_Text_C_Done_Content = {
-    Text = "Beni takip etti"
+    Text = "Beni Takip Etti"
   },
   PanelText_UI_Social_Item_FriendlyInvite_Text_C_Mutual_Content = {
     Text = "Karşılıklı"
@@ -6663,15 +6830,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Social_Panel_Data_Text_C_Privacy_Content = {
     Text = "Bu Koruyucu ilerlemesini gizlemiş."
   },
-  PanelText_UI_Social_Panel_Data_Text_C_Register_Content = {
-    Text = "Giriş Günleri"
-  },
+  PanelText_UI_Social_Panel_Data_Text_C_Register_Content = {Text = "Aktif Gün"},
   PanelText_UI_Social_Panel_Data_Text_C_Society_Content = {Text = "Lonca"},
   PanelText_UI_Social_Panel_Data_Text_C_Squiggle_Content = {
     Text = "Gümüş bilgiyi doğurur."
   },
   PanelText_UI_Social_Panel_Data_Text_C_Survey_Content = {
-    Text = "Soruşturma Durumu"
+    Text = "Soruşturma İlerlemesi"
   },
   PanelText_UI_Social_Panel_Data_Text_C_Team_Content = {
     Text = "Uyandıran Görünümü"
@@ -6713,14 +6878,14 @@ local Text_PanelText = readonly({
     Text = "Destek Alınabilir değil. Lütfen filtre ayarınızı yeniden düzenleyin"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "Karşılıklı olduklarının Uyandıranlarını ödünç alabilirsin."
+    Text = "Karşılıklı arkadaşların Uyandırıcılarını ödünç alabilirsiniz."
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "Destek Seç"
   },
   PanelText_UI_Social_Panel_Main_Item_Text_C_Attention_Content = {Text = "Takip Et"},
   PanelText_UI_Social_Panel_Main_Item_Text_C_Done_Content = {
-    Text = "Beni takip etti"
+    Text = "Beni Takip Etti"
   },
   PanelText_UI_Social_Panel_Main_Item_Text_C_Following_Content = {
     Text = "Takip Ediliyor"
@@ -6782,7 +6947,7 @@ local Text_PanelText = readonly({
     Text = "Zaten Sahip"
   },
   PanelText_UI_Social_Popup_Birthday_Text_C_Day_Content = {Text = "g"},
-  PanelText_UI_Social_Popup_Birthday_Text_C_Month_Content = {Text = "Ay"},
+  PanelText_UI_Social_Popup_Birthday_Text_C_Month_Content = {Text = "/"},
   PanelText_UI_Social_Popup_Birthday_Text_C_Title_Content = {
     Text = "Doğum Günü Düzenle"
   },
@@ -6814,7 +6979,9 @@ local Text_PanelText = readonly({
     Text = "Sıralı Seçim Modu"
   },
   PanelText_UI_Social_Popup_MatchMode_Text_Title_Content = {Text = "Mod Seç"},
-  PanelText_UI_Social_Popup_Match_Text_C_Waiting_Content = {Text = "Bekleyiş"},
+  PanelText_UI_Social_Popup_Match_Text_C_Waiting_Content = {
+    Text = "Bekleyiş..."
+  },
   PanelText_UI_Social_Popup_Match_Text_Name_Content = {Text = "İptal"},
   PanelText_UI_Social_Popup_Match_Text_Title_Content = {
     Text = "Dostluk Maçı"
@@ -6828,10 +6995,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Social_Popup_PlayerHead_Text_C_Head_Content = {Text = "Avatar"},
   PanelText_UI_Social_Popup_PlayerHead_Text_C_Head_Sel_Content = {Text = "Avatar"},
   PanelText_UI_Social_Popup_PlayerHead_Text_C_Using_Content = {
-    Text = "Kullanımda"
+    Text = "Kuşanılmış"
   },
   PanelText_UI_Social_Popup_Situation_Tips_Text_C_AffixInfo_Content = {
-    Text = "Soruşturma Durumu"
+    Text = "Soruşturma İlerlemesi"
   },
   PanelText_UI_Social_Popup_SwitchGender_Text_C_Cost_Content = {Text = "Tüketme"},
   PanelText_UI_Social_Popup_SwitchGender_Text_Cancel_Name_Content = {Text = "İptal"},
@@ -6933,11 +7100,11 @@ local Text_PanelText = readonly({
     Text = "Diyar Özellikleri:"
   },
   PanelText_UI_Summon_Panel_Main_Text_C_Summon_Content = {
-    Text = "5 Kez Uyanış"
+    Text = "5 Kez Uyandırma"
   },
   PanelText_UI_Summon_Panel_Main_Text_C_System_Name_Content = {Text = "Uyanış"},
   PanelText_UI_Summon_Panel_Main_Text_C_TryName_Content = {
-    Text = "Uyanış Deneme Görevi"
+    Text = "Uyandırıcı Sınavı"
   },
   PanelText_UI_Summon_Panel_Main_Text_Desc_2_Content = {Text = "Açıklama"},
   PanelText_UI_Summon_Panel_Main_Text_FreeTen_Content = {Text = "Ücretsiz"},
@@ -7081,9 +7248,11 @@ local Text_PanelText = readonly({
     Text = "İlk Paylaşım Ödülü"
   },
   PanelText_UI_Summon_Popup_Total_Show_Text_Confirm_Name_Content = {Text = "Onayla"},
-  PanelText_UI_Summon_Popup_Total_Show_Text_Name_Content = {Text = "Uyanış"},
+  PanelText_UI_Summon_Popup_Total_Show_Text_Name_Content = {
+    Text = "Yeniden Uyanış"
+  },
   PanelText_UI_Summon_Popup_Total_Show_Text_ReSummon_Content = {
-    Text = "5 Kez Uyanış"
+    Text = "5 Kez Uyandırma"
   },
   PanelText_UI_Summon_Popup_Total_Show_Text_Toggle_Content = {
     Text = "Hızlı Uyanış"
@@ -7166,9 +7335,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Task_Popup_Challenge_Item1_Text_C_Info1_Content = {
     Text = "Daha fazlasını kazanmak için Koruyucu Seviyeni yükselt"
   },
-  PanelText_UI_Task_Popup_Challenge_Item1_Text_C_Level1_Content = {
-    Text = "Koruyucu TP"
-  },
+  PanelText_UI_Task_Popup_Challenge_Item1_Text_C_Level1_Content = {Text = "Seviye"},
   PanelText_UI_Task_Popup_Challenge_Item1_Text_C_Undone1_Content = {
     Text = "Tamamlanmadı"
   },
@@ -7176,9 +7343,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Task_Popup_Challenge_Item_Text_C_Info_Content = {
     Text = "Daha fazlasını kazanmak için Koruyucu Seviyeni yükselt"
   },
-  PanelText_UI_Task_Popup_Challenge_Item_Text_C_Level_Content = {
-    Text = "Koruyucu TP"
-  },
+  PanelText_UI_Task_Popup_Challenge_Item_Text_C_Level_Content = {Text = "Seviye"},
   PanelText_UI_Task_Popup_Challenge_Item_Text_Name_Content = {Text = "Al"},
   PanelText_UI_Task_Popup_Challenge_New_Text_C_1_Content = {Text = "İSİM"},
   PanelText_UI_Task_Popup_Challenge_New_Text_C_2_Content = {Text = "GİRİŞ"},
@@ -7217,7 +7382,7 @@ local Text_PanelText = readonly({
     Text = "Bugünün Önerisi"
   },
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Hint_Content = {
-    Text = "*Bir Uyanan yalnızca bir SSR Kader Çarkı kuşanabilir."
+    Text = "*Her Uyandıran yalnızca bir SSR Kader Çarkı kuşanabilir."
   },
   PanelText_UI_Team_Item_Secret_Contract_Text_C_Recommend_Content = {
     Text = "Bugünün Önerisi"
@@ -7306,7 +7471,7 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Team_Panel_Main_Text_C_Frequency_Content = {Text = "Kez"},
   PanelText_UI_Team_Panel_Main_Text_C_Hint_Content = {
-    Text = "Bu savaşta kullanılan Uyandırıcılar, Kader Çarkları ve Müfreze diğer Bölgesel D-Etkisi Yasak Bölgeleri’nde görevlendirilemez."
+    Text = "*Once cleared, the Awakeners, Wheels of Destiny, and Posses cannot be deployed in other Regional D-Effect Zones."
   },
   PanelText_UI_Team_Panel_Main_Text_C_Lives_Desc_Content = {
     Text = "Kalan Acil Gnosis:"
@@ -7315,15 +7480,13 @@ local Text_PanelText = readonly({
   PanelText_UI_Team_Panel_Main_Text_C_Lv2_Content = {Text = "Sv"},
   PanelText_UI_Team_Panel_Main_Text_C_Lv3_Content = {Text = "Sv"},
   PanelText_UI_Team_Panel_Main_Text_C_Lv4_Content = {Text = "Sv"},
-  PanelText_UI_Team_Panel_Main_Text_C_Name_1_Content = {
-    Text = "Serbest Bırak"
-  },
+  PanelText_UI_Team_Panel_Main_Text_C_Name_1_Content = {Text = "Kaldır"},
   PanelText_UI_Team_Panel_Main_Text_C_Name_2_Content = {Text = "Destek"},
   PanelText_UI_Team_Panel_Main_Text_C_NoActivate_Content = {
     Text = "Etkin Değil"
   },
   PanelText_UI_Team_Panel_Main_Text_C_Prohibit_Content = {
-    Text = "Bu seviye için Müfreze devre dışı"
+    Text = "Bu Aşama için Müfreze devre dışı"
   },
   PanelText_UI_Team_Panel_Main_Text_C_Skill_Content = {Text = "Müfreze"},
   PanelText_UI_Team_Panel_Main_Text_C_Tips2_Content = {
@@ -7355,7 +7518,7 @@ local Text_PanelText = readonly({
     Text = "Bugünün Önerisi"
   },
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Hint_Content = {
-    Text = "*Bir Uyanan yalnızca bir SSR Kader Çarkı kuşanabilir."
+    Text = "*Her Uyandıran yalnızca bir SSR Kader Çarkı kuşanabilir."
   },
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Name_2_Content = {Text = "Çıkar"},
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Name_3_Content = {Text = "Yükseliş"},
@@ -7363,7 +7526,7 @@ local Text_PanelText = readonly({
     Text = "Henüz Kader Çarkı Yok"
   },
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Title_Content = {
-    Text = "Kader Çarkı Seç"
+    Text = "Select Wheel of Destiny"
   },
   PanelText_UI_Team_Panel_Weapon_Equip_Text_C_Uninstall_Content = {
     Text = "Tümünü Çıkar"
@@ -7393,7 +7556,7 @@ local Text_PanelText = readonly({
     Text = "İlk tamamlamada şunları elde edeceksin:"
   },
   PanelText_UI_Vindicate_Popup_Reward_Text_Title_Content = {
-    Text = "İlk Tamamlama Ödülü"
+    Text = "İlk Tamamlama"
   },
   PanelText_UI_Vx_Battle_Chaowei_Butter_Text_C_ExtraTurn_Content = {Text = "Ekstra Tur"},
   PanelText_UI_Weapon_Item_Select_List_Text_C_1_Normal_Content = {

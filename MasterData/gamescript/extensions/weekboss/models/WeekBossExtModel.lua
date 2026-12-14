@@ -47,18 +47,15 @@ function WeekBossExtModel:GetPreviewRewards()
 end
 
 function WeekBossExtModel:GetWeekBossRefreshTimeDesc()
-  do return end
-  return DungeonUtils.GetWeekBossRefreshTimeDesc
+  return DungeonUtils.GetWeekBossRefreshTimeDesc()
 end
 
 function WeekBossExtModel:GetWeekRewardCountTotal()
-  do return DT.GetConstant, "WeeklyBossStageRewardCount" end
-  return DT.GetConstant, "WeeklyBossStageRewardCount", 0
+  return DT.GetConstant("WeeklyBossStageRewardCount", 0)
 end
 
 function WeekBossExtModel:GetWeekRewardCountLeft()
-  do return end
-  return CopyDataUtils.GetWeekBossRewardCnt
+  return CopyDataUtils.GetWeekBossRewardCnt()
 end
 
 function WeekBossExtModel:IsSelected(stageGroupId)
@@ -66,8 +63,7 @@ function WeekBossExtModel:IsSelected(stageGroupId)
 end
 
 function WeekBossExtModel:IsShowRed(stageGroupId)
-  do return RedPointDataUtils.IsShowWeekBossNew end
-  return RedPointDataUtils.IsShowWeekBossNew, stageGroupId
+  return RedPointDataUtils.IsShowWeekBossNew(stageGroupId)
 end
 
 function WeekBossExtModel:GetStageGroupCfg(stageGroupId)
@@ -80,13 +76,11 @@ function WeekBossExtModel:IsUnlocked(stageGroupId)
 end
 
 function WeekBossExtModel:GetUnlockTips(stageGroupId)
-  do return PlayerDataUtils.GetFeatureLogicUnlockTips, self.featureId end
-  return PlayerDataUtils.GetFeatureLogicUnlockTips, self.featureId, stageGroupId
+  return PlayerDataUtils.GetFeatureLogicUnlockTips(self.featureId, stageGroupId)
 end
 
 function WeekBossExtModel:IsInDoubleAct(stageGroupId)
-  do return ActivityManager.Instance.CheckDoubleOutputEffect, ActivityManager.Instance end
-  return ActivityManager.Instance.CheckDoubleOutputEffect, ActivityManager.Instance, stageGroupId
+  return ActivityManager.Instance:CheckDoubleOutputEffect(stageGroupId)
 end
 
 return WeekBossExtModel

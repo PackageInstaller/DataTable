@@ -96,8 +96,7 @@ function SummonSelectAwakerPanel:_RefreshView()
     local awakerData = AwakerDataUtils.GetAwakerData(awakerTid)
     
     local function showTextFunc()
-      do return LT.Text end
-      return LT.Text, awakerCfg.Name
+      return LT.Text(awakerCfg.Name)
     end
     
     local function selectBgFunc()
@@ -105,8 +104,7 @@ function SummonSelectAwakerPanel:_RefreshView()
     end
     
     local function fullAwakenFunc()
-      do return ItemDataUtils.IsAwakerChipOverFlow end
-      return ItemDataUtils.IsAwakerChipOverFlow, itemTid
+      return ItemDataUtils.IsAwakerChipOverFlow(itemTid)
     end
     
     local function clickFunc()
@@ -117,16 +115,14 @@ function SummonSelectAwakerPanel:_RefreshView()
       if fullAwakenFunc() then
         return ""
       end
-      do return LT.Text end
-      return LT.Text, "SummonSelectAwakerOwnedLabel"
+      return LT.Text("SummonSelectAwakerOwnedLabel")
     end
     
     local function wrongBgFunc()
       if fullAwakenFunc() then
         return true
       end
-      do return AwakerDataUtils.HasOwnedAwaker end
-      return AwakerDataUtils.HasOwnedAwaker, awakerTid
+      return AwakerDataUtils.HasOwnedAwaker(awakerTid)
     end
     
     local itemData = {
@@ -137,8 +133,7 @@ function SummonSelectAwakerPanel:_RefreshView()
       showTextFunc = showTextFunc,
       getWrongTextFunc = getWrongTextFunc,
       showPotencyInfoFunc = function()
-        do return AwakerDataUtils.HasOwnedAwaker end
-        return AwakerDataUtils.HasOwnedAwaker, awakerTid
+        return AwakerDataUtils.HasOwnedAwaker(awakerTid)
       end,
       wrongBgFunc = wrongBgFunc
     }

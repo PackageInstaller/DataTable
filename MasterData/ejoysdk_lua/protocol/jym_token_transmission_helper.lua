@@ -7,8 +7,7 @@ local TAG = "jym_token_transmission_helper"
 
 local function load_cgs_properties()
   local files_path = "/data/data/" .. E.Sysinfo.package_name() .. "/cgs_temporary.properties"
-  do return utils.load_properties end
-  return utils.load_properties, files_path
+  return utils.load_properties(files_path)
 end
 
 local function try_load_update_event(ds_token)

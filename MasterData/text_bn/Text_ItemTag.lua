@@ -18,7 +18,7 @@ local Text_ItemTag = readonly({
     Text = "কভেন্যান্ট বর্ধন উপাদান"
   },
   ItemTag_18661_Name = {
-    Text = "কোয়েস্ট অভিজ্ঞতা"
+    Text = "বিষয় অভিজ্ঞতা"
   },
   ItemTag_18662_Name = {
     Text = "অনুরণন সক্রিয়করণ উপাদান"
@@ -118,7 +118,7 @@ local Text_ItemTag = readonly({
     Text = "ইভেন্ট মুদ্রা"
   },
   ItemTag_46796_Name = {
-    Text = "অভিব্যক্তি"
+    Text = "ইমোট"
   },
   ItemTag_49407_Name = {
     Text = "সীমিত সময়ের জন্য দ্বিগুণ"

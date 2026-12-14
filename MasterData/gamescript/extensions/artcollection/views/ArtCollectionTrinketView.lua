@@ -20,8 +20,7 @@ function ArtCollectionTrinketView:_GetFeature()
 end
 
 function ArtCollectionTrinketView:_GetKey()
-  do return end
-  return PlayerDataUtils.GetFeatureMainTypeKey
+  return PlayerDataUtils.GetFeatureMainTypeKey()
 end
 
 function ArtCollectionTrinketView:_GetCollectCompRes()

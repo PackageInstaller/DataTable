@@ -71,6 +71,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_BATTLE_CREATE_FAILED_Desc = {
     Text = "Ошибка создания боя"
   },
+  ErrCode_ERR_BATTLE_FINISH_Desc = {
+    Text = "Бой завершён"
+  },
   ErrCode_ERR_BP_BUYLEVEL_NOT_ENOUGH_Desc = {
     Text = "Недостаточно валюты для покупки уровня пропуска"
   },
@@ -141,7 +144,7 @@ local Text_ErrCode = readonly({
     Text = "Не удалось найти сюжетную задачу для вызова копии"
   },
   ErrCode_ERR_CHALLENGE_NOT_IN_STAGEGROUP_Desc = {
-    Text = "Данные уровня «Иллюзорное Вдаль от берегов» обновляются, пожалуйста, повторите попытку позже."
+    Text = "Данные уровня Иллюзорного погружения обновляются, повторите попытку позже."
   },
   ErrCode_ERR_CHALLENGE_TASK_FINISH_Desc = {
     Text = "Задача на вызов завершена, награду уже нельзя получить"
@@ -395,6 +398,9 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_IN_COPIES_Desc = {
     Text = "Ошибка состояния копии, пожалуйста, войдите снова"
   },
+  ErrCode_ERR_IN_PVP_WATCH_Desc = {
+    Text = "Вы уже наблюдаете за боем"
+  },
   ErrCode_ERR_ITEM_BAG_FULL_Desc = {
     Text = "Рюкзак полон"
   },
@@ -506,6 +512,12 @@ local Text_ErrCode = readonly({
   ErrCode_ERR_NOT_HAVE_ITEM_Desc = {
     Text = "У вас нет этого предмета"
   },
+  ErrCode_ERR_NOT_IN_PVP_Desc = {
+    Text = "Противник покинул PvP"
+  },
+  ErrCode_ERR_NOT_IN_PVP_WATCH_Desc = {
+    Text = "Вы больше не наблюдаете за боем"
+  },
   ErrCode_ERR_NOT_MOVE_Desc = {
     Text = "Неподвижный"
   },
@@ -516,7 +528,7 @@ local Text_ErrCode = readonly({
     Text = "Условия не выполнены, награда недоступна"
   },
   ErrCode_ERR_NO_AWAKER_DETAIL_Desc = {
-    Text = "Обновление личной информации, пожалуйста, проверьте позже."
+    Text = "Личные данные обновляются, пожалуйста, проверьте позже."
   },
   ErrCode_ERR_NO_FRIEND_GAME_Desc = {
     Text = "Текущий дружеский матч не в процессе"
@@ -850,6 +862,15 @@ local Text_ErrCode = readonly({
   },
   ErrCode_ERR_VERSION_TOO_OLD_Desc = {
     Text = "Номер версии не соответствует, пожалуйста, обновите последнюю версию клиента; если уже обновлено, пожалуйста, подождите завершения обслуживания системы"
+  },
+  ErrCode_ERR_WATCH_FULL_Desc = {
+    Text = "Достигнуто максимальное число наблюдателей за боем противника"
+  },
+  ErrCode_ERR_WATCH_HIDE_Desc = {
+    Text = "Противник отключил возможность наблюдения"
+  },
+  ErrCode_ERR_WATCH_KICKED_Desc = {
+    Text = "Вас удалили из списка наблюдателей за этим боем. Повторно присоединиться нельзя"
   },
   ErrCode_FAILED_Desc = {
     Text = "Неудача"

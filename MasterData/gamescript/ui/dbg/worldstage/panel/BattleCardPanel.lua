@@ -41,8 +41,7 @@ function BattleCardPanel:ctor(params, maskClickClose)
     if skillCfgA.AwakerID ~= skillCfgB.AwakerID then
       return a.configId > b.configId
     end
-    do return sortByCardType, a end
-    return sortByCardType, a, b
+    return sortByCardType(a, b)
   end
   
   local drawCards = params.drawCards

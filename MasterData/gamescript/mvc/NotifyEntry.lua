@@ -1,8 +1,7 @@
 local NotifyEntry = NewClass("NotifyEntry")
 
 function NotifyEntry._PoolCreateFunc()
-  do return end
-  return NotifyEntry, nil
+  return NotifyEntry()
 end
 
 function NotifyEntry._PoolDisposeFunc(entryObj)

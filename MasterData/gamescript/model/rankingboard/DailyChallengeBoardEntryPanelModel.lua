@@ -9,6 +9,7 @@ end
 function DailyChallengeBoardEntryPanelModel:OnReset()
   self.seasonTid = 0
   self.showingBoard = nil
+  self._rankType = DailyRankType
   self.currPlayerRank = 0
   self.currPlayerRewardRankIndex = 0
   self.totalRankingNum = 100
@@ -18,6 +19,14 @@ function DailyChallengeBoardEntryPanelModel:OnReset()
   self.maxRankingNum = 1
   self.showPlayerRankingGroup = {}
   self.rankViewData = nil
+end
+
+function DailyChallengeBoardEntryPanelModel:SetRankType(rankType)
+  self._rankType = rankType or DailyRankType
+end
+
+function DailyChallengeBoardEntryPanelModel:_GetRankType()
+  return self._rankType or DailyRankType
 end
 
 function DailyChallengeBoardEntryPanelModel:SetSeasonTid(id)
@@ -55,31 +64,24 @@ function DailyChallengeBoardEntryPanelModel:GetScrollBarVal(boardIndex)
   return self.scrollBarVal[boardIndex] or 1
 end
 
-function DailyChallengeBoardEntryPanelModel:RequestRankRewardInfo(rankType, onUpdated)
-  RankController.Instance:ReqRankPrizeData(rankType, self:_GetRankSubTid(), function()
-    self:SetRankViewData(self:_BuildRankViewData())
-    if onUpdated then
-      onUpdated()
-    end
-  end)
-end
-
 function DailyChallengeBoardEntryPanelModel:_GetRankSubTid()
   local seasonTid = self:_GetSeasonId()
   return seasonTid > 0 and seasonTid or nil
 end
 
 function DailyChallengeBoardEntryPanelModel:_BuildRankViewData()
-  local rankType = DailyRankType
+  local rankType = self:_GetRankType()
   local subTid = self:_GetRankSubTid()
   local selfRank = RankModel.Instance:GetSelfRankData(rankType, subTid)
-  local totalNum = RankModel.Instance:GetRankLengthData(rankType, subTid) or 0
+  local totalNum = RankModel.Instance:GetRankParticipantCnt(rankType, subTid)
+  local listLen = RankModel.Instance:GetRankLengthData(rankType, subTid) or 0
   local personalIndex = selfRank and selfRank:GetRank() or 0
   local personalRewardIndex = selfRank and selfRank:GetRewardRankIndex() or personalIndex
   return {
     settling = RankModel.Instance:GetRankSettlingData(rankType, subTid),
     rankPercent = nil,
     totalNum = totalNum,
+    listLen = listLen,
     personalIndex = personalIndex or 0,
     personalRewardIndex = personalRewardIndex or 0,
     personalScore = selfRank and selfRank:GetScore() or 0,
@@ -91,7 +93,7 @@ end
 
 function DailyChallengeBoardEntryPanelModel:SetRankViewData(rankViewData)
   self.rankViewData = rankViewData or self:_BuildRankViewData()
-  self.maxRankingNum = math.max(self.rankViewData.totalNum or 0, 1)
+  self.maxRankingNum = math.max(self.rankViewData.listLen or 0, 1)
   local rewardShowData = SeasonRankStrategy.GetSortedRewardShowData(Strategy, self:_GetSeasonId())
   local totalNum = self.rankViewData.totalNum or 0
   local personalRewardIndex = self.rankViewData.personalRewardIndex or 0
@@ -182,7 +184,7 @@ function DailyChallengeBoardEntryPanelModel:_BuildShowPlayerRankingGroup()
 end
 
 function DailyChallengeBoardEntryPanelModel:SetPlayerCntInfo(info)
-  RankModel.Instance:ApplyOpenRankData(DailyRankType, self:_GetRankSubTid(), info or {})
+  RankModel.Instance:ApplyOpenRankData(self:_GetRankType(), self:_GetRankSubTid(), info or {})
   self:SetRankViewData(self:_BuildRankViewData())
 end
 

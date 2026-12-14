@@ -22,8 +22,7 @@ function SummonListItem:OnBind(binder)
   end
   binder:BindButtonClick(self.ui.Btn_Click, System.fn(self, self.OnButtonCLick))
   binder:BindToText(self.ui.Text_Name, function()
-    do return self.GetPoolTitle end
-    return self.GetPoolTitle, self
+    return self:GetPoolTitle()
   end)
   local comp = AutoAdaptionText.StartAutoAdaptionText(self.ui.Text_Name, 0, 0, 0, nil, true)
   if comp then
@@ -45,8 +44,7 @@ function SummonListItem:OnBind(binder)
     return self.firstPoolCfg.ListBGImageUnSelect
   end)
   binder:BindComponent(RedDotComponent(self.ui.Com_RedDot, nil, nil, function()
-    do return end
-    return self.redCb, nil
+    return self.redCb()
   end))
   if SummonDataUtils.CheckDiscountSummon(self.firstPoolId) then
     binder:BindToVisible(self.ui.Com_RedDot, function()
@@ -64,19 +62,16 @@ function SummonListItem:OnBind(binder)
     end)
   elseif isLuckyBagPool then
     binder:BindToVisible(self.ui.UI_Common_Item_Hint, function()
-      do return SummonDataUtils.CheckPoolListItemIsHint end
-      return SummonDataUtils.CheckPoolListItemIsHint, self.poolTidList
+      return SummonDataUtils.CheckPoolListItemIsHint(self.poolTidList)
     end)
     binder:BindToText(self.ui.Text_C_Recommend, function()
-      do return LT.Text end
-      return LT.Text, "LuckyBagRedDotText"
+      return LT.Text("LuckyBagRedDotText")
     end)
   else
     binder:SetActive(self.ui.UI_Common_Item_Hint, false)
   end
   binder:BindToVisible(self.ui.Image_Novice_Light, function()
-    do return self.IsSelected end
-    return self.IsSelected, self
+    return self:IsSelected()
   end)
   binder:BindToVisible(self.ui.Image_Novice_Dark, function()
     return not self:IsSelected()
@@ -98,18 +93,15 @@ function SummonListItem:IsSelected()
   local selectedPoolCfg = SummonDataUtils.GetSummonConfig(self.model.curPoolId)
   if selectedPoolCfg.Type == cd.SummonPoolType.NormalAwaker and self.firstPoolCfg.Type == cd.SummonPoolType.NormalAwaker then
     local SummonCareerSelectList = DT.GetOriginalConstant("SummonCareerSelectList")
-    do return table.contains, SummonCareerSelectList end
-    return table.contains, SummonCareerSelectList, self.model.curPoolId
+    return table.contains(SummonCareerSelectList, self.model.curPoolId)
   end
-  do return table.contains, self.poolTidList end
-  return table.contains, self.poolTidList, self.model.curPoolId, self.model.curPoolId
+  return table.contains(self.poolTidList, self.model.curPoolId)
 end
 
 function SummonListItem:GetPoolTitle()
   local groupId = self.showPoolData.poolGroupId
   if groupId then
-    do return LT.Text end
-    return LT.Text, "PoolGroupTitle_" .. groupId, groupId
+    return LT.Text("PoolGroupTitle_" .. groupId)
   end
   return self.firstPoolCfg.Title
 end

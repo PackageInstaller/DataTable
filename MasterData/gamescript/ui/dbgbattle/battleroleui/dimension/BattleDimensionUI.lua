@@ -49,11 +49,9 @@ function BattleDimensionUI:OnBindDimensionCard(binder)
     self:SetDimensionSlotPos()
   end, function()
     if self.roleData:IsPVEPlayerCamp() then
-      do return self.roleData.GetProperty, self.roleData end
-      return self.roleData.GetProperty, self.roleData, bc.RoleProperty.dimension_slot
+      return self.roleData:GetProperty(bc.RoleProperty.dimension_slot)
     else
-      do return self.roleData.GetProperty, self.roleData end
-      return self.roleData.GetProperty, self.roleData, bc.RoleProperty.monster_dimension_slot
+      return self.roleData:GetProperty(bc.RoleProperty.monster_dimension_slot)
     end
   end)
   binder:BindToRaw(function(_, _, _)
@@ -64,8 +62,7 @@ function BattleDimensionUI:OnBindDimensionCard(binder)
     local dimensionCards = bg.battleRender.cardMgr:GetCardListByDeck(deck)
     self:RefreshDimensionCards(dimensionCards)
   end, function()
-    do return bg.battleDataCenter.GetCardDimensionStep end
-    return bg.battleDataCenter.GetCardDimensionStep, bg.battleDataCenter
+    return bg.battleDataCenter:GetCardDimensionStep()
   end)
   binder:BindToRaw(function(_, nVal, oVal)
     if 0 ~= nVal and nVal == #self.dimensionSlots then

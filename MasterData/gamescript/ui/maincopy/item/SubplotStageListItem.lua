@@ -40,8 +40,7 @@ function SubplotStageListItem:_IsStoryStage()
   if not self.model then
     return false
   end
-  do return self.model.IsStoryStage, self.model end
-  return self.model.IsStoryStage, self.model, self.stageTid
+  return self.model:IsStoryStage(self.stageTid)
 end
 
 function SubplotStageListItem:_IsBattleStage()
@@ -64,8 +63,7 @@ function SubplotStageListItem:_GetStageIndex()
   if not self.model then
     return
   end
-  do return self.model.GetStageIndex, self.model end
-  return self.model.GetStageIndex, self.model, self.stageTid
+  return self.model:GetStageIndex(self.stageTid)
 end
 
 function SubplotStageListItem:_GetStageName()
@@ -76,8 +74,7 @@ function SubplotStageListItem:_GetStageName()
   if self:_IsLocked() then
     stageName = LT.Text("LockedSubplotStageName")
   end
-  do return StrUtils.ReplaceAvgContent end
-  return StrUtils.ReplaceAvgContent, stageName
+  return StrUtils.ReplaceAvgContent(stageName)
 end
 
 function SubplotStageListItem:_BindTimer(binder)

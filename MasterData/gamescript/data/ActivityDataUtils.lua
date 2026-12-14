@@ -83,6 +83,106 @@ function ActivityDataUtils.GetActivityCompInfoByTid(tid)
   return activityClsInfo
 end
 
+function ActivityDataUtils.IsServerActivityOpen(activityTid)
+  local activityData = ActivityDataUtils.GetActivityData(activityTid)
+  local state = activityData and activityData.base and activityData.base.state
+  if state ~= ActivityDefine.ActivityState.Running and state ~= ActivityDefine.ActivityState.Ready then
+    return false
+  end
+  return ActivityDataUtils.IsActivityOpen(activityTid)
+end
+
+function ActivityDataUtils.GetOpenAwakerTopicActivityTid(awakerTid)
+  for tid, cfg in pairs(DT.Activity) do
+    if type(cfg.ShowAwaker) == "table" and table.contains(cfg.ShowAwaker, awakerTid) then
+      local clsInfo = ActivityDataUtils.GetActivityCompInfoByTid(tid)
+      if clsInfo and clsInfo.compPath == ActivityAwakerTopicComp and ActivityDataUtils.IsServerActivityOpen(tid) then
+        return tid
+      end
+    end
+  end
+  return nil
+end
+
+local itemTid2TaskAwardActivityCache
+
+local function RecordActivityParaTaskIds(taskId2ActivityTids, activityTid, paraList)
+  for _, id in ipairs(paraList or {}) do
+    if DT.Task[id] then
+      local activityTids = taskId2ActivityTids[id]
+      if not activityTids then
+        activityTids = {}
+        taskId2ActivityTids[id] = activityTids
+      end
+      if not table.contains(activityTids, activityTid) then
+        table.insert(activityTids, activityTid)
+      end
+    end
+  end
+end
+
+local function BuildItemTid2TaskAwardActivityCache()
+  local taskId2ActivityTids = {}
+  for activityTid, activityCfg in pairs(DT.Activity) do
+    RecordActivityParaTaskIds(taskId2ActivityTids, activityTid, activityCfg.ActivityPara1)
+    RecordActivityParaTaskIds(taskId2ActivityTids, activityTid, activityCfg.ActivityPara3)
+    RecordActivityParaTaskIds(taskId2ActivityTids, activityTid, activityCfg.ActivityPara4)
+    RecordActivityParaTaskIds(taskId2ActivityTids, activityTid, activityCfg.ActivityPara5)
+    if type(activityCfg.ActivityPara2) == "string" then
+      local ids = string.split(activityCfg.ActivityPara2, ",")
+      for i = 1, #ids do
+        ids[i] = tonumber(ids[i])
+      end
+      RecordActivityParaTaskIds(taskId2ActivityTids, activityTid, ids)
+    end
+  end
+  local cache = {}
+  for taskId, taskCfg in pairs(DT.Task) do
+    local awardList = taskCfg.CompleteAward
+    if awardList and #awardList > 0 then
+      local belongId = taskCfg.BelongTaskGroup or taskId
+      local activityTids = taskId2ActivityTids[belongId] or taskId2ActivityTids[taskId]
+      if activityTids then
+        for i = 1, #awardList, 2 do
+          local itemTid = awardList[i]
+          if itemTid and itemTid > 0 then
+            local cachedTids = cache[itemTid]
+            if not cachedTids then
+              cachedTids = {}
+              cache[itemTid] = cachedTids
+            end
+            for _, activityTid in ipairs(activityTids) do
+              if not table.contains(cachedTids, activityTid) then
+                table.insert(cachedTids, activityTid)
+              end
+            end
+          end
+        end
+      end
+    end
+  end
+  return cache
+end
+
+function ActivityDataUtils.GetOpenActivityTidByTaskAwardItemTid(itemTid)
+  if not itemTid or itemTid <= 0 then
+    return nil
+  end
+  if nil == itemTid2TaskAwardActivityCache then
+    itemTid2TaskAwardActivityCache = BuildItemTid2TaskAwardActivityCache()
+  end
+  local activityTids = itemTid2TaskAwardActivityCache[itemTid]
+  if not activityTids then
+    return nil
+  end
+  for _, activityTid in ipairs(activityTids) do
+    if ActivityDataUtils.IsServerActivityOpen(activityTid) then
+      return activityTid
+    end
+  end
+  return nil
+end
+
 function ActivityDataUtils.UpdateActivityData(datas)
   local updateRedMap = {}
   for tid, activityData in pairs(datas) do
@@ -515,8 +615,7 @@ function ActivityDataUtils.GetActivityName(activityTid)
   if not config then
     return
   end
-  do return LT.Text end
-  return LT.Text, config.ActivityName
+  return LT.Text(config.ActivityName)
 end
 
 function ActivityDataUtils.GetUnlockConditionDesc(activityTid)
@@ -524,8 +623,7 @@ function ActivityDataUtils.GetUnlockConditionDesc(activityTid)
   if not config then
     return
   end
-  do return LT.Text end
-  return LT.Text, config.UnlockConditionExplanation
+  return LT.Text(config.UnlockConditionExplanation)
 end
 
 function ActivityDataUtils.GetActivityPlot(activityTid)
@@ -533,8 +631,7 @@ function ActivityDataUtils.GetActivityPlot(activityTid)
   if not config then
     return
   end
-  do return LT.Text end
-  return LT.Text, config.ActivityPlot
+  return LT.Text(config.ActivityPlot)
 end
 
 function ActivityDataUtils.GetTabImage(activityTid)
@@ -621,8 +718,7 @@ function ActivityDataUtils.GetLeftTime(activityData)
 end
 
 function ActivityDataUtils.GetRuleTitle(activityTid)
-  do return LT.Text end
-  return LT.Text, "ActivityDescriptionTitle"
+  return LT.Text("ActivityDescriptionTitle")
 end
 
 function ActivityDataUtils.GetRuleContent(activityTid)
@@ -631,11 +727,9 @@ function ActivityDataUtils.GetRuleContent(activityTid)
     return
   end
   if ActivityDataUtils.ActivityId2GetRuleFuncMap[activityTid] and ActivityDataUtils.ActivityId2GetRuleFuncMap[activityTid].GetContentFunc then
-    do return ActivityDataUtils.ActivityId2GetRuleFuncMap[activityTid].GetContentFunc end
-    return ActivityDataUtils.ActivityId2GetRuleFuncMap[activityTid].GetContentFunc, config.ActivityTips
+    return ActivityDataUtils.ActivityId2GetRuleFuncMap[activityTid].GetContentFunc(config.ActivityTips)
   end
-  do return LT.Text end
-  return LT.Text, config.ActivityTips
+  return LT.Text(config.ActivityTips)
 end
 
 function ActivityDataUtils.GetPrizeStateText(state)
@@ -686,8 +780,7 @@ function ActivityDataUtils.GetDoubleOutputProgressShowText(stageGroupId)
   local leftCount = doubleOutputData.count or 0
   local totalCount = ActivityDataUtils.GetDoubleOutputTotalCount(activityTid)
   if 0 == leftCount then
-    do return LT.Text end
-    return LT.Text, "DoubleOutputActivityTimesRunOut", nil, nil, nil, nil
+    return LT.Text("DoubleOutputActivityTimesRunOut")
   end
   return head .. " " .. LT.Textf("DoubleOutputActivityRemainTimes", leftCount, totalCount)
 end
@@ -1072,8 +1165,7 @@ function ActivityDataUtils.CheckPassportPassportTaskListEnergyIsOverMax(activity
     itemCount = itemCount + ActivityDataUtils._GetTaskEnergyCount(normalTask, false, energyItemId, isBoughtPlus)
     itemCount = itemCount + ActivityDataUtils._GetTaskEnergyCount(paidTask, true, energyItemId, isBoughtPlus)
   end
-  do return GetEnergyCheckUtils.EnergyIsOverMax end
-  return GetEnergyCheckUtils.EnergyIsOverMax, itemCount, ipairs(taskList)
+  return GetEnergyCheckUtils.EnergyIsOverMax(itemCount)
 end
 
 function ActivityDataUtils._GetTaskEnergyCount(taskId, isPlus, energyItemId, isBoughtPlus)
@@ -1102,8 +1194,7 @@ function ActivityDataUtils._GetTaskEnergyCount(taskId, isPlus, energyItemId, isB
 end
 
 function ActivityDataUtils.GetDiamondRechargeRuleTitle()
-  do return LT.Text end
-  return LT.Text, "PlayerExpRuleTitle"
+  return LT.Text("PlayerExpRuleTitle")
 end
 
 local DiamondRechargeActivityTid = DT.GetConstant("DiamondRechargeActivity")
@@ -1112,8 +1203,7 @@ function ActivityDataUtils.GetDiamondRechargeRuleContent(content)
   local oriExp = PlayerDataUtils.GetDRoleByField("originExp") or 0
   local bonusExp = PlayerDataUtils.GetDRoleByField("bonusExp") or 0
   local expBonus = PlayerDataUtils.GetExpBonusPercent()
-  do return LT.Textf, content, oriExp, bonusExp end
-  return LT.Textf, content, oriExp, bonusExp, expBonus
+  return LT.Textf(content, oriExp, bonusExp, expBonus)
 end
 
 ActivityDataUtils.ActivityId2GetRuleFuncMap = {
@@ -1141,8 +1231,7 @@ function ActivityDataUtils.IsMainPanelBannerActivityTimeOpen(activityData)
     local endTime = activityData.endTime or 0
     return endTime <= 0 or now < endTime
   end
-  do return ActivityManager.Instance.IsActivityBannerOpenedAboutTimeType, ActivityManager.Instance end
-  return ActivityManager.Instance.IsActivityBannerOpenedAboutTimeType, ActivityManager.Instance, activityData, 0, endTime <= 0 or now < endTime
+  return ActivityManager.Instance:IsActivityBannerOpenedAboutTimeType(activityData)
 end
 
 function ActivityDataUtils.GetMainPanelBannerActivityTidList()

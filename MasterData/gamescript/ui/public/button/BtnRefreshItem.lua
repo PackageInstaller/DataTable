@@ -19,15 +19,13 @@ function BtnRefreshItem:OnBind(binder)
     local notEnoughColor = StrUtils.GetWordsEffectColor(DT.WordsEffectConfig.Shop3)
     binder:SetTextColorByHtml(self.ui.Text_Count, n <= 0 and notEnoughColor or originColor)
   end, function()
-    do return self.GetNum end
-    return self.GetNum, self
+    return self:GetNum()
   end)
 end
 
 function BtnRefreshItem:GetNum()
   if type(self.num) == "function" then
-    do return end
-    return self.num, self.num
+    return self.num()
   end
   if self.num.value then
     return self.num.value

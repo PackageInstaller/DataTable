@@ -213,8 +213,7 @@ function Observer:__index(key)
   track(self, GET, key)
   local property = rawget(self, PROPERTIES)[key]
   if isRef(property) then
-    do return property end
-    return property, self, key
+    return property(self)
   else
     return property
   end
@@ -225,8 +224,7 @@ ModelStateObserver.__index = Observer.__index
 function ReadonlyObserver:__index(key)
   local property = rawget(self, PROPERTIES)[key]
   if isRef(property) then
-    do return property end
-    return property, self
+    return property(self)
   else
     return property
   end
@@ -401,8 +399,7 @@ local function reactive(target, hook)
     end
     return target
   end
-  do return createReactiveObject, target, TYPE_REACTIVE end
-  return createReactiveObject, target, TYPE_REACTIVE, hook
+  return createReactiveObject(target, TYPE_REACTIVE, hook)
 end
 
 local function shallowReactive(target)
@@ -412,8 +409,7 @@ local function shallowReactive(target)
     end
     return target
   end
-  do return createReactiveObject, target end
-  return createReactiveObject, target, TYPE_SHALLOW, tostring(target)
+  return createReactiveObject(target, TYPE_SHALLOW)
 end
 
 local function readonly(target)
@@ -423,8 +419,7 @@ local function readonly(target)
     end
     return target
   end
-  do return createReactiveObject, target end
-  return createReactiveObject, target, TYPE_READONLY, tostring(target)
+  return createReactiveObject(target, TYPE_READONLY)
 end
 
 local function shallowReadonly(target)
@@ -434,8 +429,7 @@ local function shallowReadonly(target)
     end
     return target
   end
-  do return createReactiveObject, target end
-  return createReactiveObject, target, TYPE_SHALLOW_READONLY, tostring(target)
+  return createReactiveObject(target, TYPE_SHALLOW_READONLY)
 end
 
 local function modelState(target)
@@ -445,8 +439,7 @@ local function modelState(target)
     end
     return target
   end
-  do return createReactiveObject, target end
-  return createReactiveObject, target, TYPE_MODELSTATE, tostring(target)
+  return createReactiveObject(target, TYPE_MODELSTATE)
 end
 
 local function markRaw(target)
@@ -457,8 +450,7 @@ local function markRaw(target)
     return target
   end
   if nil == getmetatable(target) then
-    do return setmetatable, target end
-    return setmetatable, target, SKIP, tostring(target)
+    return setmetatable(target, SKIP)
   else
     if __DEV__ then
       reactiveUtils.warn("target with metatable cannot be made raw: ", tostring(target))

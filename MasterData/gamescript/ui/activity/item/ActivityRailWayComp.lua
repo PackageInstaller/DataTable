@@ -30,8 +30,7 @@ function ActivityRailWayComp:BindAchievementProgress()
   self.binder:BindToText(self.ui.Text_AchieveProgress, function()
     local taskList = self.activityData.taskList
     local percent = self:GetTaskProgressPercent(taskList, parentTaskList)
-    do return string.format, "%s%%" end
-    return string.format, "%s%%", percent
+    return string.format("%s%%", percent)
   end)
   self.binder:BindComponent(NewRedCom(self.ui.Red_Achieve)):BindActivityTask(self.activityData)
 end
@@ -71,8 +70,7 @@ function ActivityRailWayComp:BindBtnChallenge()
   self.binder:SetActive(self.ui.Btn_Challenge, true)
   self.binder:BindZ1Button(self.ui.Btn_Challenge, System.fn(self, self._OnClickChallenge))
   self.binder:BindComponent(RedDotComponent(self.ui.NewTag_Challenge, nil, nil, function()
-    do return end
-    return RedPointDataUtils.IsRailWayEntryRed, nil
+    return RedPointDataUtils.IsRailWayEntryRed()
   end))
 end
 

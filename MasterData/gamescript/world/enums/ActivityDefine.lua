@@ -92,7 +92,9 @@ M.ActivityType = {
   TwoAndAHalfAnniversaryRechargeActiviity = "TwoAndAHalfAnniversaryRechargeActiviity",
   PontosActivity = "PontosActivity",
   LotanCetarchonActivity = "LotanCetarchonActivity",
-  CarabooActivity = "CarabooActivity"
+  CarabooActivity = "CarabooActivity",
+  GenesisOgierActivity = "GenesisOgierActivity",
+  VivianActivity = "VivianActivity"
 }
 M.ActivitySystemType = {
   ReturnEvent = "ReturnEvent",
@@ -530,6 +532,24 @@ M.ActivityCompClsInfo = {
     closeAnim = "UI_Events_Panel_Common_Close",
     openVideoPath = "Vx/UI_Events_Panel_Saya.mp4"
   },
+  [M.ActivityType.GenesisOgierActivity] = {
+    compPath = ActivityAwakerTopicComp,
+    resPath = UI_Events_Panel_GenesisOgierResource,
+    isUniqueRed = true,
+    fadeTime = 1,
+    openAnim = "UI_Events_Panel_Common_Open",
+    closeAnim = "UI_Events_Panel_Common_Close",
+    openVideoPath = "Vx/UI_Events_Panel_GenesisOgier.mp4"
+  },
+  [M.ActivityType.VivianActivity] = {
+    compPath = ActivityAwakerTopicComp,
+    resPath = UI_Events_Panel_VivianResource,
+    isUniqueRed = true,
+    fadeTime = 1,
+    openAnim = "UI_Events_Panel_Common_Open",
+    closeAnim = "UI_Events_Panel_Common_Close",
+    openVideoPath = "Vx/UI_Events_Panel_Vivian.mp4"
+  },
   [M.ActivityType.PontosActivity] = {
     compPath = ActivityAwakerTopicComp,
     resPath = UI_Events_Panel_PontosResource,
@@ -570,7 +590,7 @@ M.ActivityCompClsInfo = {
     compPath = ActivityAwakerTopicComp,
     resPath = UI_Events_Panel_PickmanResource,
     isUniqueRed = true,
-    fadeTime = 1,
+    fadeTime = 2,
     openAnim = "UI_Events_Panel_Pickman_Open",
     closeAnim = "UI_Events_Panel_Pickman_Close"
   },
@@ -966,6 +986,24 @@ M.StageGroupDefine = {
     StageGroupChildUIResCls = UI_Events_Item_StElmosFireResource,
     StageGroupDiffPosNum = 2,
     PanelResCls = UI_Events_Panel_Saya_StageGroupResource,
+    isSetDailyIcon = false
+  },
+  [M.ActivityType.GenesisOgierActivity] = {
+    StageGroupCellObjName = "UI_Event_Item_StElmosFire_Level",
+    StageGroupChildUINodeName = "UI_Events_Item_StElmosFire_",
+    StageGroupUIResCls = UI_Event_Item_StElmosFire_LevelResource,
+    StageGroupChildUIResCls = UI_Events_Item_StElmosFireResource,
+    StageGroupDiffPosNum = 2,
+    PanelResCls = UI_Events_Panel_GenesisOgier_StageGroupResource,
+    isSetDailyIcon = false
+  },
+  [M.ActivityType.VivianActivity] = {
+    StageGroupCellObjName = "UI_Event_Item_StElmosFire_Level",
+    StageGroupChildUINodeName = "UI_Events_Item_StElmosFire_",
+    StageGroupUIResCls = UI_Event_Item_StElmosFire_LevelResource,
+    StageGroupChildUIResCls = UI_Events_Item_StElmosFireResource,
+    StageGroupDiffPosNum = 2,
+    PanelResCls = UI_Events_Panel_Vivian_StageGroupResource,
     isSetDailyIcon = false
   },
   [M.ActivityType.PontosActivity] = {

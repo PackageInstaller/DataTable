@@ -376,9 +376,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "星辰篇普通6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "通关意识潜游-临时文本"
-  },
   ItemGets_147550_Desc = {
     Text = "通关意识潜游-临时文本"
   },
@@ -387,6 +384,69 @@ local Text_ItemGets = readonly({
   },
   ItemGets_147803_Desc = {
     Text = "分解「灵魂回溯碎片」"
+  },
+  ItemGets_148891_Desc = {
+    Text = "通关意识潜游-五日谈"
+  },
+  ItemGets_151451_Desc = {
+    Text = "星辰篇普通7-2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "星辰篇普通7-6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "星辰篇普通7-12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "星辰篇普通7-13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "星辰篇普通7-7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "星辰篇普通7-9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "星辰篇普通7-17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "主线关卡首通-星辰篇第7章"
+  },
+  ItemGets_151459_Desc = {
+    Text = "星辰篇普通7-5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "星辰篇普通7-14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "星辰篇普通7-16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "星辰篇普通7-10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "星辰篇普通7-8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "星辰篇普通7-3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "星辰篇普通7-15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "星辰篇普通7-4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "星辰篇普通7-11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "星辰篇普通7-1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "通关意识潜游-公主日记"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Discord账号绑定"
   },
   ItemGets_17853_Desc = {
     Text = "金券搜查"

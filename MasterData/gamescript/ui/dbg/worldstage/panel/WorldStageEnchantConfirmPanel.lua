@@ -13,8 +13,7 @@ end
 
 function WorldStageEnchantConfirmPanel:OnBind(binder)
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "StoreEnchantmentConfirm"
+    return LT.Text("StoreEnchantmentConfirm")
   end)
   binder:BindComponent(CardBaseComponent(self.ui.Item_Card_Base_1, self.uid, self.configId, false))
   local comp2 = binder:BindComponent(CardBaseComponent(self.ui.Item_Card_Base_2, self.uid, self.configId, false))
@@ -22,14 +21,12 @@ function WorldStageEnchantConfirmPanel:OnBind(binder)
   binder:BindZ1Button(self.ui.Btn_Confirm, System.fn(self, self.OnConfirmClick), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "StoreEnchantmentConfirm"
+    return LT.Text("StoreEnchantmentConfirm")
   end, nil, nil, nil)
   binder:BindZ1Button(self.ui.Btn_Cancel, System.fn(self, self.Close), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "StoreEnchantmentCancel"
+    return LT.Text("StoreEnchantmentCancel")
   end, nil, nil, nil)
 end
 

@@ -3,13 +3,14 @@ local featrueItemMap = {
 }
 local UICompCommonCurrencyGroupItem, Super = NewViewComponent("UICompCommonCurrencyGroupItem")
 
-function UICompCommonCurrencyGroupItem:ctor(uiNode, view, coinList, showBg, hidePlusBtn, ingCheckReddot)
+function UICompCommonCurrencyGroupItem:ctor(uiNode, view, coinList, showBg, hidePlusBtn, ingCheckReddot, formatMode)
   Super.ctor(self, uiNode, view)
   self.ui = UI_Common_Item_Coin_GroupResource(uiNode)
   self.coinList = coinList
   self.showBg = showBg and true or false
   self.hidePlusBtn = hidePlusBtn and true or false
   self.ingCheckReddot = ingCheckReddot or false
+  self.formatMode = formatMode
   self.coinGameObjs = {}
 end
 
@@ -37,7 +38,7 @@ function UICompCommonCurrencyGroupItem:OnEnterComponent()
       if not self.hidePlusBtn then
         clickCallBack = CurrencyDefine.CurrencyBuyFunc[coinId]
       end
-      self:AddViewComponentOnce(coinUI, UICoinInfoComponent, coinId, clickCallBack, nil, self.ingCheckReddot)
+      self:AddViewComponentOnce(coinUI, UICoinInfoComponent, coinId, clickCallBack, nil, self.ingCheckReddot, self.formatMode)
     elseif coinUI then
       self:RemoveViewComponentOnce(coinUI, UICoinInfoComponent)
     end
@@ -67,7 +68,7 @@ function UICompCommonCurrencyGroupItem.IsFeatrueUnlockItem(itemTid)
 end
 
 function UICompCommonCurrencyGroupItem:OnOpenChargePanel()
-  UIManager.Instance:Reopen(Urls.ChargeMainPanel)
+  ChargeController.Instance:OpenChargeView()
 end
 
 return UICompCommonCurrencyGroupItem

@@ -148,8 +148,7 @@ M.request_platform_service_retry_action = request_platform_service_retry_action
 M.request_platform_service = request_platform_service
 
 local function is_overseas()
-  do return E.CONFIG.get_config end
-  return E.CONFIG.get_config, E.CONFIG.KEY.MULTI_REGIONS_ENABLED
+  return E.CONFIG.get_config(E.CONFIG.KEY.MULTI_REGIONS_ENABLED)
 end
 
 function M.cba_action()

@@ -30,8 +30,7 @@ function AwakerSkillListComp:OnBind(binder)
     if not config then
       return ""
     end
-    do return self.model.GetSchoolName, self.model end
-    return self.model.GetSchoolName, self.model, config.School
+    return self.model:GetSchoolName(config.School)
   end)
   binder:BindToRaw(function(cb, n, _)
     if not n then

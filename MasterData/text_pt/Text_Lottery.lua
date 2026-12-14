@@ -20,15 +20,17 @@ local Text_Lottery = readonly({
   Lottery_116468_Name = {
     Text = "Precipite os pecados"
   },
-  Lottery_125044_DrawBtnText = {Text = "Oferta"},
+  Lottery_125044_DrawBtnText = {
+    Text = "Sacrifício a Deus"
+  },
   Lottery_125044_DrawTitle = {
-    Text = "Oferta Desolada"
+    Text = "Casa abandonada"
   },
   Lottery_125044_Name = {
-    Text = "Oferta Desolada"
+    Text = "Mesa de oferenda esculpida"
   },
   Lottery_125044_RuleContent = {
-    Text = "<Title:Introdução>\n1. Cada \"Oferta\" consumirá 750 \"Doces de Xarope de Pêra\" e recompensará aleatoriamente cinco itens da \"Oferta Desolada.\"\n2. As recompensas de itens da \"Oferta Desolada\" são divididas em \"Itens Especiais\" e \"Itens Comuns.\" Após a redefinição, a quantidade restante de itens especiais pode ser redefinida para o limite. As regras específicas são as seguintes:\n(1) Para os primeiros 5 resets: Quando não houver \"Itens Especiais\" restantes, o Guardião pode optar por redefinir, o que irá redefinir as quantidades restantes de \"Itens Especiais\" e \"Itens Comuns\" para seus limites; alternativamente, o Guardião pode optar por continuar trocando, mas quando não houver \"Itens Comuns\" restantes, uma redefinição deve ser realizada para continuar trocando.\n(2) A partir do 6º reset: Uma redefinição só pode ser realizada quando não houver \"Itens Comuns\" restantes. A redefinição restaurará a quantidade restante de \"Itens Comuns\" para o limite, e os \"Itens Especiais\" não serão mais redefinidos."
+    Text = "<Title:Introdução>\n1. Cada \"Manutenção\" consumirá 750 \"Doces de Pêra\" e concederá aleatoriamente cinco recompensas de itens de \"Casa abandonada\".\n2. As recompensas de itens de \"Casa abandonada\" são divididas em \"Item Especial\" e \"Item comum\", e durante a redefinição, a quantidade restante das recompensas de itens especiais pode ser redefinida para o máximo, com as seguintes regras: \n(1) Primeiras 5 redefinições: quando não houver quantidade restante de \"Item Especial\", o Guardião do Segredo pode escolher redefinir; após a redefinição, a quantidade restante de \"Item Especial\" e \"Item comum\" será redefinida para o máximo; também pode optar por continuar trocando, quando não houver quantidade restante de \"Item comum\", será necessário redefinir para continuar trocando. \n(2) A partir da 6ª redefinição: somente quando não houver quantidade restante de \"Item comum\" pode ser realizada a redefinição, que redefinirá a quantidade restante de \"Item comum\" para o máximo, e \"Item Especial\" não será mais redefinido."
   },
   Lottery_126065_DrawBtnText = {
     Text = "Troca de Presentes"
@@ -96,24 +98,6 @@ local Text_Lottery = readonly({
   Lottery_141554_Name = {
     Text = "Benção do Branco"
   },
-  Lottery_143761_DrawBtnText = {
-    Text = "Texto temporário"
-  },
-  Lottery_143761_DrawTitle = {
-    Text = "Texto temporário"
-  },
-  Lottery_143761_Name = {
-    Text = "Texto temporário"
-  },
-  Lottery_143761_RuleContent = {
-    Text = "<Title:Introdução>\n1, Cada troca consumirá\"Temporário\"/\"Temporário\"/\"Temporário\" × 750, obtendo aleatoriamente cinco recompensas de itens de \"Temporário\".\n2, As recompensas de itens de cada \"Temporário\" são divididas em \"Item Especial\" e \"Item comum\". Ao reiniciar, é possível redefinir a quantidade restante de recompensas de Item Especial ao limite máximo. As regras específicas são:\n(1) Primeiras 2 reinicializações: Quando o \"Item Especial\" não tiver quantidade restante, o Guardião pode optar por reiniciar; após a reinicialização, a quantidade restante de \"Item Especial\" e \"Item comum\" será redefinida ao limite máximo. Também é possível continuar trocando; quando o \"Item comum\" também não tiver quantidade restante, será necessário reiniciar para continuar trocando.\n(2) A partir da 3ª reinicialização: A reinicialização só pode ser feita quando o \"Item comum\" não tiver quantidade restante. A reinicialização redefinirá a quantidade restante de \"Item comum\" ao limite máximo, e o \"Item Especial\" não será mais reiniciado."
-  },
-  Lottery_143762_Name = {
-    Text = "Texto temporário"
-  },
-  Lottery_143763_Name = {
-    Text = "Texto temporário"
-  },
   Lottery_147104_Name = {
     Text = "Texto temporário"
   },
@@ -132,8 +116,24 @@ local Text_Lottery = readonly({
   Lottery_147106_Name = {
     Text = "Texto temporário"
   },
+  Lottery_151581_Name = {
+    Text = "Até que a morte nos separe"
+  },
+  Lottery_151582_DrawBtnText = {Text = "Preparar"},
+  Lottery_151582_DrawTitle = {
+    Text = "Caldeirão de Poções"
+  },
+  Lottery_151582_Name = {
+    Text = "Confronto mortal"
+  },
+  Lottery_151582_RuleContent = {
+    Text = "<Title:Visão geral>\n1. Cada troca consumirá 750 Ficha de Sapo Terrível / Ficha de Sapo Pálido / Ficha da Sapa Bela para obter aleatoriamente cinco recompensas de itens do \"Caldeirão de Poções.\"\n2. As recompensas de itens em cada \"Caldeirão de Poções\" são divididas em \"Itens Especiais\" e \"Itens comuns.\" Redefinir pode restaurar a quantidade restante de Itens Especiais ao máximo. As regras específicas são as seguintes:\n(1) Nas 2 primeiras redefinições: depois que todos os \"Itens Especiais\" forem resgatados, o Guardião do segredo poderá escolher redefinir, o que restaurará tanto os \"Itens Especiais\" quanto os \"Itens comuns\" às quantidades máximas; como alternativa, o Guardião do segredo poderá continuar trocando. Quando os \"Itens comuns\" também se esgotarem, será necessário redefinir para continuar trocando.\n(2) A partir da 3ª redefinição: só será possível redefinir depois que todos os \"Itens comuns\" forem resgatados. A redefinição restaurará os \"Itens comuns\" à quantidade máxima, mas os \"Itens Especiais\" não serão mais redefinidos."
+  },
+  Lottery_151583_Name = {
+    Text = "A aposta do mártir"
+  },
   Lottery_44279_DrawBtnText = {
-    Text = "Troca de itens"
+    Text = "Trocar mercadorias"
   },
   Lottery_44279_DrawTitle = {
     Text = "Local de venda beneficente da igreja"
@@ -142,10 +142,10 @@ local Text_Lottery = readonly({
     Text = "Loja da Sra. Grey"
   },
   Lottery_44279_RuleContent = {
-    Text = "<Title:Introdução>\n· Bem-vindo a todos os Guardiões à \"Venda de Caridade da Igreja\"! Aqui, você pode usar \"Cupons de Caridade\" para trocar por produtos nas lojas. Itens limitados como a Roda do Destino SR \"Homem no Espelho\", Núcleo Puro, e Semente Pura e outros itens aguardam sua troca!\n\n<Title:Lojas>\n1. A Venda de Caridade da Igreja apresenta três lojas com os seguintes horários de funcionamento:\n· Loja \"A Pequena Loja da Sra. Gray\": Abre inicialmente.\n· Loja \"A Caridade Mágica do John\": Abre no 4º dia do evento.\n· Loja \"Pechinchas do Smith\": Abre no 7º dia do evento.\n2. Lojas diferentes oferecem itens diferentes, e os Guardiões podem escolher itens de acordo com suas necessidades para troca.\n3. Cada loja contém itens especiais e comuns. Cada troca consumirá 600 \"Cupons de Caridade\", concedendo aleatoriamente cinco itens da loja.\n\n<Title:Reposição>\n1. Quando todos os itens especiais em uma loja tiverem sido trocados, o Guardião pode solicitar à loja para repor o estoque ou optar por continuar trocando. Quando todos os itens na loja tiverem sido trocados, o Guardião deve escolher repor o estoque antes de continuar a troca.\n2. Para as duas primeiras reposições em cada loja, as quantidades restantes de todos os itens serão reabastecidas até o limite máximo. A partir da terceira reposição, os itens especiais não serão mais reabastecidos, apenas os itens comuns serão repostos. Após a reposição, as quantidades restantes de itens que não foram trocados anteriormente não serão mantidas. Portanto, os Guardiões devem considerar cuidadosamente antes de optar por reabastecer!\n"
+    Text = "<Title:Introdução>\n·Bem-vindos, guardiões, ao \"Mercado Beneficente da Igreja\"! Aqui, você pode usar o \"Voucher de Venda\" para trocar por produtos nas lojas. Itens limitados como o SR roda do destino \"homem no espelho\", núcleo de luz e núcleo puro estão à sua espera para serem trocados!\n\n<Title: Lojas>\n1. Há três lojas no Mercado Beneficente da Igreja, com os seguintes horários de abertura:\n· Loja \"Loja da Senhora Gray\": abertura inicial.\n· Loja \"A Mágica Venda do Grande John\": abre no 4º dia do evento.\n· Loja \"Venda do Smith\": abre no 7º dia do evento.\n2. Os produtos nas lojas são diferentes, os guardiões podem escolher os itens que precisam para trocar.\n3. Cada loja contém itens especiais e normais, cada troca consumirá 600 \"Vouchers de Venda\", recebendo aleatoriamente cinco produtos da loja.\n\n<Title: Reposição de Itens>\n1. Quando todos os itens especiais da loja forem trocados, os guardiões podem solicitar a reposição ou continuar trocando. Após todos os itens da loja serem trocados, os guardiões devem escolher repor os itens antes de continuar a troca.\n2. Nas duas primeiras reposições de cada loja, a quantidade restante de todos os itens será restaurada ao máximo, a partir da 3ª reposição, os itens especiais não serão mais repostos, apenas os itens normais. Após a reposição, a quantidade restante dos itens não trocados anteriormente não será mantida. Os guardiões devem pensar com cuidado antes de escolher reabastecer!\n\n"
   },
   Lottery_44280_Name = {
-    Text = "Venda especial do Smith"
+    Text = "Venda especial de Smith"
   },
   Lottery_44281_Name = {
     Text = "Venda Mágica do Grande John"
@@ -163,22 +163,22 @@ local Text_Lottery = readonly({
     Text = "<Title:Introdução>\n1. Cada \"Intercâmbio de Sementes\" consome 750 \"Sementes de Abundância\" e concede aleatoriamente cinco recompensas de itens de \"Desejo Corrupto\".\n2. As recompensas de itens de \"Desejo Corrupto\" são divididas em dois tipos: \"Item Especial\" e \"Item comum\". Ao retroceder, é possível restaurar a quantidade restante de recompensas de itens especiais ao máximo. As regras específicas são as seguintes:\n(1) Nas primeiras 4 retrocessos: Quando não houver mais quantidade restante de \"Item Especial\", o Guardião pode escolher retroceder, restaurando a quantidade restante tanto de \"Item Especial\" quanto de \"Item comum\" ao máximo; ou pode optar por continuar fazendo intercâmbios, e quando também não houver mais quantidade restante de \"Item comum\", será necessário retroceder para continuar fazendo intercâmbios.\n(2) A partir do 5º retrocesso: Somente será possível retroceder quando não houver mais quantidade restante de \"Item comum\". O retrocesso restaurará a quantidade restante de \"Item comum\" ao máximo, enquanto os \"Item Especial\" não serão mais redefinidos."
   },
   Lottery_52046_Name = {
-    Text = "Alter de almas"
+    Text = "Altar da alma"
   },
   Lottery_52047_Name = {
-    Text = "Alter de sangue"
+    Text = "Altar de sangue"
   },
   Lottery_52048_DrawBtnText = {
-    Text = "Oferecer Sacrifício"
+    Text = "Oferecer sacrifício"
   },
   Lottery_52048_DrawTitle = {
     Text = "Resposta do Abismo"
   },
   Lottery_52048_Name = {
-    Text = "Alter de lágrimas"
+    Text = "Altar de erin"
   },
   Lottery_52048_RuleContent = {
-    Text = "<Title:Introdução>\n1. \"Resposta do Abismo\" possui três altares com os seguintes horários de abertura:\n· \"Altar de Erin\": 17 de junho, 9:00 AM ~ 8 de julho, 9:00 AM.\n· \"Altar de Sangue\": 19 de junho, 9:00 AM ~ 8 de julho, 9:00 AM.\n· \"Altar da Alma\": 21 de junho, 9:00 AM ~ 8 de julho, 9:00 AM.\n2. Cada oferta consome 500 \"Lágrimas Sacrificiais\"/\"Sangue Sacrificial\"/\"Medula Sacrificial\", concedendo cinco recompensas aleatórias do altar.\n3. As recompensas de item de cada altar são divididas em \"Presentes do Reino de Deus\" e \"Recompensas Mundanas\". Durante os reinícios, a quantidade restante de recompensas de item especificadas pode ser redefinida para o limite máximo de acordo com as seguintes regras:\n(1) Para os dois primeiros reinícios: Quando \"Presentes do Reino de Deus\" não tiverem quantidade restante, o Guardião pode optar por reiniciar. Após o reinício, tanto \"Presentes do Reino de Deus\" quanto \"Recompensas Mundanas\" terão suas quantidades restantes redefinidas para o limite máximo. Alternativamente, o Guardião pode continuar oferecendo, mas quando \"Recompensas Mundanas\" também não tiverem quantidade restante, um reinício é necessário para continuar a oferta.\n(2) A partir do terceiro reinício: Reiniciar só é possível quando \"Recompensas Mundanas\" não tiverem quantidade restante. O reinício redefinirá a quantidade restante de \"Recompensas Mundanas\" para o limite máximo, enquanto \"Presentes do Reino de Deus\" não serão mais redefinidos."
+    Text = "<Title:Introdução>\n1.\"A Resposta do Abismo\" possui três altares, com horários de abertura como segue:\n·\"Altar de Erin\": 17 de junho, 9h ~ 8 de julho, 9h.\n·\"Altar de Sangue\": 19 de junho, 9h ~ 8 de julho, 9h.\n·\"Altar da Alma\": 21 de junho, 9h ~ 8 de julho, 9h.\n2. Cada oferta de sacrifício consumirá 500 \"Lágrimas Sacrificiais\"/\"Sangue Sacrificial\"/\"Medula Sacrificial\", recebendo aleatoriamente cinco recompensas dos altares.\n3. As recompensas dos altares dividem-se em \"Benção do Reino de Deus\" e \"Recompensa Comum\", e ao serem redefinidas, permite que a quantidade restante de itens especificados volte ao máximo, com as seguintes regras:\n(1)As duas primeiras redefinições: Quando \"Benção do Reino de Deus\" não tiver mais quantidade restante, o guardião pode escolher redefinir, isso irá restaurar a quantidade restante de \"Benção do Reino de Deus\" e \"Recompensa Comum\" ao máximo; também pode optar por continuar oferecendo, sendo necessário redefinir para continuar oferecendo quando \"Recompensa Comum\" não tiver mais quantidade.\n(2)A partir da terceira redefinição: só pode redefinir quando \"Recompensa Comum\" não tiver mais quantidade, a redefinição irá restaurar a quantidade restante de \"Recompensa Comum\" ao máximo,\"Benção do Reino de Deus\" não será mais redefinida"
   },
   Lottery_55169_DrawBtnText = {
     Text = "Troca de Poesia"
@@ -193,19 +193,19 @@ local Text_Lottery = readonly({
     Text = "<Title:Introdução>\n1, A \"Casa de Flores da Colette\" possui três canteiros de flores, com os seguintes horários de abertura:\n·\"Canteiro de Íris\": Abre em 10 de agosto às 9h.\n·\"Canteiro de Balão\": Abre em 12 de agosto às 9h.\n·\"Canteiro de Rosas\": Abre em 14 de agosto às 9h.\n2, Cada troca consumirá 750 \"poesia melancólica\"/\"Poema de Arrependimento\"/\"Poesia Alegre\", obtendo aleatoriamente cinco recompensas de itens do canteiro de flores.\n3, As recompensas de itens de cada canteiro de flores são divididas em \"Item Especial\" e \"Item comum\". Ao reiniciar, é possível redefinir a quantidade restante de recompensas de Item Especial ao limite máximo. As regras específicas são:\n(1) Primeiras 2 reinicializações: Quando o \"Item Especial\" não tiver quantidade restante, o Guardião pode optar por reiniciar; após a reinicialização, a quantidade restante de \"Item Especial\" e \"Item comum\" será redefinida ao limite máximo. Também é possível continuar trocando; quando o \"Item comum\" também não tiver quantidade restante, será necessário reiniciar para continuar trocando.\n(2) A partir da 3ª reinicialização: A reinicialização só pode ser feita quando o \"Item comum\" não tiver quantidade restante. A reinicialização redefinirá a quantidade restante de \"Item comum\" ao limite máximo, e o \"Item Especial\" não será mais reiniciado.\n4, Após as 9:00 do dia 14 de setembro(GMT+8), os \"Poemas\" restantes não trocados serão recolhidos na proporção de Cupom de ouro rosa*40 por unidade. Por favor, Guardiões, verifiquem seus e-mails."
   },
   Lottery_55170_Name = {
-    Text = "Canteiro de Kikyo"
+    Text = "Campo de Campânulas"
   },
   Lottery_55171_Name = {
     Text = "Jardim de rosas"
   },
   Lottery_58139_Name = {
-    Text = "Venda especial do Smith"
+    Text = "Venda especial de Smith"
   },
   Lottery_58140_Name = {
     Text = "Venda Mágica do Grande John"
   },
   Lottery_58141_DrawBtnText = {
-    Text = "Troca de itens"
+    Text = "Trocar mercadorias"
   },
   Lottery_58141_DrawTitle = {
     Text = "Local de venda beneficente da igreja"
@@ -217,37 +217,37 @@ local Text_Lottery = readonly({
     Text = "<Title:Introdução>\n1. O \"Bazar de Caridade do Santuário\" possui um total de três lojas, que estarão disponíveis nos seguintes horários:\n· \"A Lojinha da Sra. Gray\": disponível a partir das 9 horas do dia 24 de março.\n· \"A Venda de Caridade Maravilhosa do Grande John\": disponível a partir das 9 horas do dia 27 de março.\n· \"A Loja Especial do Smith\": disponível a partir das 9 horas do dia 30 de março.\n2. Cada intercâmbio consome 750 \"Cupons de Venda\" e aleatoriamente concede recompensas de cinco itens dentre os disponíveis na loja.\n3. As recompensas de cada loja são divididas em dois tipos: \"Itens Especiais\" e \"Itens Comuns\". Ao redefinir, é possível recarregar a quantidade restante dos itens especiais ao limite máximo. As regras específicas são as seguintes:\n(1) Nas duas primeiras redefinições: quando não houver mais \"Itens Especiais\" disponíveis, o Guardião poderá optar por redefinir, o que recarregará tanto os \"Itens Especiais\" quanto os \"Itens Comuns\" até seus limites máximos. Alternativamente, pode-se optar por continuar trocando; quando também não houver mais \"Itens Comuns\" disponíveis, será necessário redefinir para continuar fazendo trocas.\n(2) A partir da terceira redefinição: só será possível redefinir quando não houver mais \"Itens Comuns\" disponíveis. A redefinição recarregará a quantidade restante dos \"Itens Comuns\" até o limite máximo, enquanto os \"Itens Especiais\" não serão mais redefinidos."
   },
   Lottery_58889_DrawBtnText = {
-    Text = "Oferecer Sacrifício"
+    Text = "Oferecer sacrifício"
   },
   Lottery_58889_DrawTitle = {
     Text = "Resposta do Abismo"
   },
   Lottery_58889_Name = {
-    Text = "Alter de lágrimas"
+    Text = "Altar de erin"
   },
   Lottery_58889_RuleContent = {
     Text = "<Title:Introdução>\n1. Existem três altares no total em \"Resposta do Abismo\", os horários de início são os seguintes:\n· Altar de Lágrimas Cristalinas: será ativado às 9 horas do dia 28 de julho.\n· Altar de Sangue de Macaco: será ativado às 9 horas do dia 30 de julho.\n· Altar da Médula Espiritual: será ativado às 9 horas do dia 1 de agosto.\n2. Cada oferenda consumará 1000 unidades de \"Lágrima do Sacrificador\"/\"Sangue do Sacrificador\"/\"Medula do Sacrificador\", e recompensará aleatoriamente cinco itens dentre os disponíveis no altar.\n3. Os itens recompensados em cada altar são divididos em duas categorias: \"Itens Especiais\" e \"Itens Comuns\". Ao reiniciar, é possível redefinir a quantidade restante dos itens recompensados ao limite máximo. As regras específicas são as seguintes:\n(1) Primeiros 3 reinícios: Quando não houver mais \"Itens Especiais\" disponíveis, o guardião poderá optar por reiniciar, o que redefinirá a quantidade restante tanto dos \"Itens Especiais\" quanto dos \"Itens Comuns\" ao limite máximo; ou poderá continuar fazendo oferendas. Quando também não houver mais \"Itens Comuns\" disponíveis, será necessário reiniciar para continuar fazendo oferendas.\n(2) A partir do 4º reinício: Somente será possível reiniciar quando não houver mais \"Itens Comuns\" disponíveis. O reinício redefinirá a quantidade restante dos \"Itens Comuns\" ao limite máximo, enquanto os \"Itens Especiais\" não serão mais reiniciados."
   },
   Lottery_58890_Name = {
-    Text = "Alter de almas"
+    Text = "Altar da alma"
   },
   Lottery_58891_Name = {
-    Text = "Alter de sangue"
+    Text = "Altar de sangue"
   },
   Lottery_62136_DrawBtnText = {
-    Text = "Troca de brotos"
+    Text = "Troca de botões"
   },
   Lottery_62136_DrawTitle = {
     Text = "Boca Gigante da Montanha"
   },
   Lottery_62136_Name = {
-    Text = "Ambição insaciável"
+    Text = "Ambição Devoradora"
   },
   Lottery_62136_RuleContent = {
     Text = "<Title:Introdução>\n1, A \"Boca Gigante da Montanha\" possui três lojas de troca, com os seguintes horários de abertura:\n·\"Ambição Devoradora\": Abre em 13 de julho às 9h.\n·\"Espírito de Vingança\": Abre em 15 de julho às 9h.\n·\"Esperança de ressurreição\": Abre em 17 de julho às 9h.\n2, Cada troca consumirá 750 \"Brotinho congelado\"/\"Brotinho de prata com geada\"/\"Botão de sol\", obtendo aleatoriamente cinco recompensas de itens da loja de troca.\n3, As recompensas de itens de cada loja de troca são divididas em \"Item Especial\" e \"Item comum\". Ao reiniciar, é possível redefinir a quantidade restante de recompensas de Item Especial ao limite máximo. As regras específicas são:\n(1) Primeiras 2 reinicializações: Quando o \"Item Especial\" não tiver quantidade restante, o Guardião pode optar por reiniciar; após a reinicialização, a quantidade restante de \"Item Especial\" e \"Item comum\" será redefinida ao limite máximo. Também é possível continuar trocando; quando o \"Item comum\" também não tiver quantidade restante, será necessário reiniciar para continuar trocando.\n(2) A partir da 3ª reinicialização: A reinicialização só pode ser feita quando o \"Item comum\" não tiver quantidade restante. A reinicialização redefinirá a quantidade restante de \"Item comum\" ao limite máximo, e o \"Item Especial\" não será mais reiniciado.\n4, Após as 9:00 do dia 17 de agosto(GMT+8), os \"Brotinhos\" restantes não trocados serão recolhidos na proporção de Cupom de ouro rosa*40 por unidade. Por favor, Guardiões, verifiquem seus e-mails."
   },
   Lottery_62137_Name = {
-    Text = "Fúria de Vingança"
+    Text = "Espírito de Vingança"
   },
   Lottery_62138_Name = {
     Text = "Esperança de ressurreição"
@@ -271,7 +271,7 @@ local Text_Lottery = readonly({
     Text = "Tesouro Secreto Deslumbrante"
   },
   Lottery_76319_DrawBtnText = {
-    Text = "Troca de itens"
+    Text = "Intercâmbio de Itens"
   },
   Lottery_76319_DrawTitle = {
     Text = "Tesouro da Bruxa"
@@ -292,7 +292,7 @@ local Text_Lottery = readonly({
     Text = "Sala de Tratamento Neurológico"
   },
   Lottery_79567_RuleContent = {
-    Text = "<Title:Introdução>\n1. Cada \"envio de relatório\" consumirá 1000 \"relatórios de diagnóstico\", recompensando aleatoriamente um dos cinco itens em \"sala de tratamento neurológico\".\n2. As recompensas de itens em \"sala de tratamento neurológico\" são divididas em dois tipos: \"itens especiais\" e \"itens comuns\". Ao redefinir, é possível restaurar a quantidade restante de itens especiais ao máximo. As regras específicas são as seguintes:\n(1) Nas primeiras 5 redefinições: Quando não houver mais \"itens especiais\" disponíveis, o guardião poderá escolher entre redefinir ou continuar trocando. Ao redefinir, a quantidade restante de \"itens especiais\" e \"itens comuns\" será restaurada ao máximo. Também é possível continuar trocando, mas quando não houver mais \"itens comuns\" disponíveis, será necessário redefinir para continuar trocando.\n(2) A partir da 6ª redefinição: Somente será possível redefinir quando não houver mais \"itens comuns\" disponíveis. Ao redefinir, a quantidade restante de \"itens comuns\" será restaurada ao máximo, enquanto os \"itens especiais\" não serão mais redefinidos."
+    Text = "<Title:Introdução>\n1. Cada \"Enviar Relatório\" consome 1000 \"Relatórios de Diagnóstico\" para obter aleatoriamente cinco itens de recompensa da \"Sala de Tratamento Neural\".\n2. As recompensas na \"Sala de Tratamento Neural\" são categorizadas em \"Item Especial\" e \"Item comum\". Redefinir reabastece o estoque de itens especiais ao máximo. As regras específicas são as seguintes:\n(1) Primeiras 5 Redefinições: Assim que o \"Item Especial\" for esgotado, o Guardião do segredo pode redefinir para reabastecer completamente tanto o \"Item Especial\" quanto o \"Item comum\"; o Guardião do segredo também pode continuar trocando até que o \"Item comum\" também seja esgotado e, então, redefinir para continuar trocando.\n(2) A partir da 6ª Redefinição: O Guardião do segredo só pode redefinir após o \"Item comum\" ser esgotado. Redefinir reabastece apenas o \"Item comum\"; o \"Item Especial\" não será mais reabastecido."
   },
   Lottery_81263_DrawBtnText = {
     Text = "Entregar a bandeira"
@@ -337,19 +337,19 @@ local Text_Lottery = readonly({
     Text = "Ateliê da Loucura"
   },
   Lottery_97424_Name = {
-    Text = "Texto temporário"
+    Text = "Nascimento do Deus Profundo"
   },
   Lottery_97425_Name = {
-    Text = "Texto temporário"
+    Text = "Pesadelo sem esperança"
   },
   Lottery_97426_DrawBtnText = {
-    Text = "Texto temporário"
+    Text = "Oferecer incenso"
   },
   Lottery_97426_DrawTitle = {
-    Text = "Texto temporário"
+    Text = "Quarto da Mãe Divina"
   },
   Lottery_97426_Name = {
-    Text = "Texto temporário"
+    Text = "Sonho Doce de Caminho Estranho"
   },
   Lottery_97426_RuleContent = {
     Text = "<Title:Introdução>\n1. Cada intercâmbio consome 750 \"Texto Temporário\"/\"Texto Temporário\"/\"Texto Temporário\", e aleatoriamente concede cinco recompensas de itens do tesouro.\n2. As recompensas de itens de cada tesouro são divididas em dois tipos: \"itens especiais\" e \"itens comuns\". Ao resetar, é possível redefinir a quantidade restante dos itens recompensa ao máximo. As regras específicas são as seguintes:\n(1) Nos primeiros 2 resets: Quando não houver mais quantidade restante de \"itens especiais\", o guardião poderá escolher resetar, o que redefinirá a quantidade restante de \"itens especiais\" e \"itens comuns\" ao máximo; também poderá optar por continuar fazendo intercâmbios, e quando a quantidade de \"itens comuns\" também se esgotar, será necessário resetar para continuar fazendo intercâmbios.\n(2) A partir do 3º reset: Somente será possível resetar quando a quantidade restante de \"itens comuns\" se esgotar. O reset redefinirá a quantidade restante de \"itens comuns\" ao máximo, enquanto os \"itens especiais\" não serão mais redefinidos."

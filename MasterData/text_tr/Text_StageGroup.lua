@@ -64,7 +64,7 @@ local Text_StageGroup = readonly({
   },
   StageGroup_118157_Name = {Text = "Cennet"},
   StageGroup_118157_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_118158_Desc = {
     Text = "“Paradise” adlı dev yolcu gemisi, uçsuz bucaksız okyanusta seyreden Denizciler Tarikatı’na ev sahipliği yapar.\nDileklerinizi bu gemiye sunun; aradığınız mutluluk asla son bulmasın."
@@ -253,7 +253,7 @@ local Text_StageGroup = readonly({
     Text = "Kader Tiyatrosu"
   },
   StageGroup_125685_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_126265_Name = {
     Text = "Spoiler Yok"
@@ -366,7 +366,9 @@ local Text_StageGroup = readonly({
   StageGroup_130895_Desc = {
     Text = "Daha fazlası, açgözlü olana bahşedilir; kolayca tatmin olandan ise bir zamanlar sahip olduğu her şey soyulup alınır.\nDenize baktığımızda, yalnızca enginliğine ve güzelliğine bakmayız; deniz anıları yutar, deniz korkuyu yutar ve akıntılarının tüm kavşak noktaları bir anda yok olur.\nDeniz seni çağırıyor; sessizliğin ebedi yalnızlığına batman için."
   },
-  StageGroup_130895_Name = {Text = "İhtiras"},
+  StageGroup_130895_Name = {
+    Text = "Kıyı Artık Yok"
+  },
   StageGroup_130895_TypeText = {
     Text = "Psişe Derin Dalışı"
   },
@@ -643,7 +645,7 @@ local Text_StageGroup = readonly({
     Text = "Dağ Ziyafet Kurduğunda"
   },
   StageGroup_146256_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_146257_Desc = {
     Text = "Dağlar dünyanın sonunda yükseliyor.\nYıl boyu donmuş, kesintisiz kar ve buzun üzerinde, kadim Açlık uzun Derin Uyku'sundan Uyanış'a geçiyor.\nDağ ağzını sonuna kadar açıyor, derin ve alaycı bir kahkaha atıyor.\nSabırla bekle — Dilek sahipleri zaten Yol'da, ziyafete doğru ilerliyor."
@@ -653,87 +655,6 @@ local Text_StageGroup = readonly({
   },
   StageGroup_146257_TypeText = {
     Text = "Soruşturma"
-  },
-  StageGroup_146787_Desc = {
-    Text = "Geçmiş nesiller hatırlanmaz, gelecek nesiller de sonradan gelenler tarafından hatırlanmayacak.\nGeçmişe olan bağlılık rüzgarı yakalamaya benzer, bu yüzden candan nefret ederim."
-  },
-  StageGroup_146787_Name = {
-    Text = "Beş Günlük Hikaye"
-  },
-  StageGroup_146787_TypeText = {
-    Text = "Psişe Derin Dalışı"
-  },
-  StageGroup_146788_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146788_TypeText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146789_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146789_TypeText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146790_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146790_TypeText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146791_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146791_TypeText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146792_Desc = {
-    Text = "Geçmiş nesiller hatırlanmaz, gelecek nesiller de sonradan gelenler tarafından hatırlanmayacak.\nGeçmişe olan bağlılık rüzgarı yakalamaya benzer, bu yüzden candan nefret ederim."
-  },
-  StageGroup_146792_Name = {
-    Text = "Beş Günlük Hikaye"
-  },
-  StageGroup_146792_TypeText = {
-    Text = "Psişe Derin Dalışı"
-  },
-  StageGroup_146793_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146793_TypeText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146794_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146794_TypeText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146795_Desc = {
-    Text = "Geçmiş nesiller hatırlanmaz, gelecek nesiller de sonradan gelenler tarafından hatırlanmayacak.\nGeçmişe olan bağlılık rüzgarı yakalamaya benzer, bu yüzden candan nefret ederim."
-  },
-  StageGroup_146795_Name = {
-    Text = "Beş Günlük Hikaye"
-  },
-  StageGroup_146795_TypeText = {
-    Text = "Psişe Derin Dalışı"
-  },
-  StageGroup_146796_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146796_TypeText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146797_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146797_TypeText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146798_Name = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
-  },
-  StageGroup_146798_TypeText = {
-    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   StageGroup_147362_Name = {
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
@@ -810,6 +731,184 @@ local Text_StageGroup = readonly({
   StageGroup_147780_TypeText = {
     Text = "Çılgın Gökyüzü Rayı"
   },
+  StageGroup_148848_Name = {
+    Text = "Tehlikeli Makam"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  StageGroup_148849_Name = {Text = "Kin Haccı"},
+  StageGroup_148849_TypeText = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  StageGroup_148850_Name = {
+    Text = "Biçimsiz Şövalye"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  StageGroup_148851_Desc = {
+    Text = "Geçmiş nesiller hatırlanmaz, gelecek nesiller de sonradan gelenler tarafından hatırlanmayacak.\nGeçmişe olan bağlılık rüzgarı yakalamaya benzer, bu yüzden candan nefret ederim."
+  },
+  StageGroup_148851_Name = {
+    Text = "Beş Günlük Hikaye"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "Psişe Derin Dalışı"
+  },
+  StageGroup_148852_Name = {
+    Text = "Çorak Toprakların Kıyısı"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  StageGroup_148853_Name = {
+    Text = "Tutulmayan Söz"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  StageGroup_148854_Name = {
+    Text = "Son Parıltı"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  StageGroup_148855_Desc = {
+    Text = "Geçmiş nesiller hatırlanmaz, gelecek nesiller de sonradan gelenler tarafından hatırlanmayacak.\nGeçmişe olan bağlılık rüzgarı yakalamaya benzer, bu yüzden candan nefret ederim."
+  },
+  StageGroup_148855_Name = {
+    Text = "Beş Günlük Hikaye"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "Psişe Derin Dalışı"
+  },
+  StageGroup_148856_Name = {
+    Text = "Savaş Kemikleri"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  StageGroup_148857_Desc = {
+    Text = "Geçmiş nesiller hatırlanmaz, gelecek nesiller de sonradan gelenler tarafından hatırlanmayacak.\nGeçmişe olan bağlılık rüzgarı yakalamaya benzer, bu yüzden candan nefret ederim."
+  },
+  StageGroup_148857_Name = {
+    Text = "Beş Günlük Hikaye"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "Psişe Derin Dalışı"
+  },
+  StageGroup_148858_Name = {Text = "Kara Kule"},
+  StageGroup_148858_TypeText = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  StageGroup_148859_Name = {
+    Text = "Gölgenin Cazibesi"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "Kutsal Kase Arayışı"
+  },
+  StageGroup_151447_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_151447_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_151447_TypeText = {
+    Text = "Soruşturma: Zor"
+  },
+  StageGroup_151448_Desc = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_151448_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_151448_TypeText = {
+    Text = "Soruşturma"
+  },
+  StageGroup_151834_Name = {
+    Text = "Şafak Söktü"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  StageGroup_151835_Name = {Text = "Cadı"},
+  StageGroup_151835_TypeText = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  StageGroup_151836_Name = {Text = "Avcı"},
+  StageGroup_151836_TypeText = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  StageGroup_151837_Desc = {
+    Text = "Hepimiz bu hikâyenin sonunu zaten biliyoruz. Baştan bir kez daha anlatalım.\nÇok ama çok uzun zaman önce, küçük bir guguk kuşu bir serçenin yuvasında gözlerini açtı."
+  },
+  StageGroup_151837_Name = {
+    Text = "Bir Prensesin Günlükleri"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "Psişe Derin Dalışı"
+  },
+  StageGroup_151838_Name = {Text = "Katiller"},
+  StageGroup_151838_TypeText = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  StageGroup_151839_Name = {Text = "Fal"},
+  StageGroup_151839_TypeText = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  StageGroup_151840_Name = {Text = "Refakat"},
+  StageGroup_151840_TypeText = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  StageGroup_151841_Name = {
+    Text = "Gece Çöker, Gözler Kapalı"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "Cinayet Gizemi Gecesi"
+  },
+  StageGroup_152734_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_152734_TypeText = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_152735_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_152735_TypeText = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153806_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153806_TypeText = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153807_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153807_TypeText = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153808_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153808_TypeText = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153809_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153809_TypeText = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153810_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
+  StageGroup_153810_TypeText = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
   StageGroup_15868_Desc = {
     Text = "Dökülen put, halkına bakar;\nOnların hayatta kalışını, çoğalışını, savaşını—andan sonra da onu tümden unutmalarını seyreder.\nDökülen put, halkını özler..."
   },
@@ -859,7 +958,7 @@ local Text_StageGroup = readonly({
     Text = "Kozmik Kalıntı"
   },
   StageGroup_15873_Desc = {
-    Text = "Londinium, göz kamaştırıcı endüstriyel uygarlığı ve şehri saran kurşuni sisiyle Ünlü’dür.\nSis her yerdedir—yoldan geçenler için, önemsiz, anlamsız bir rahatsızlıktan fazlası değildir."
+    Text = "Londinium, görkemli sanayi uygarlığı ve şehri örten kurşun gibi sisiyle meşhurdur.\nSis her yerdedir—gelip geçenler içinse tesadüfi, anlamsız bir zahmetten öteye gitmez."
   },
   StageGroup_15873_Name = {
     Text = "Büyük Duman Şehri"
@@ -1079,7 +1178,7 @@ local Text_StageGroup = readonly({
     Text = "Balmumu Mirası"
   },
   StageGroup_15895_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_15896_Desc = {
     Text = "Sis, kadim Londinium şehrini örtmüştür ve solgun sokak lambalarının erişemediği yerde Karanlık pusuda bekler."
@@ -1145,7 +1244,7 @@ local Text_StageGroup = readonly({
     Text = "Işıksız Kaos I"
   },
   StageGroup_15902_TypeText = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   StageGroup_15903_Desc = {
     Text = "Kozmosun derinliklerinde gizlenen eğri ufuk.\nSeni bir karanlıktan alıp diğerine götürür."
@@ -1178,7 +1277,7 @@ local Text_StageGroup = readonly({
     Text = "Fırtınanın Gözü"
   },
   StageGroup_15905_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_15906_Desc = {
     Text = "Misafirperver Rye kasabasına hoş geldiniz—kış gecelerinde köpek havlamaları, her ziyaretçiye kendini evinde hissettirir."
@@ -1187,7 +1286,7 @@ local Text_StageGroup = readonly({
     Text = "Tazılara Dikkat"
   },
   StageGroup_15906_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_15907_Desc = {
     Text = "Tuhaf bir gemi; tuhaf bir kız; ve tuhaf düşmanlar. Denizlerde sürüklenirken, Müfettişlerimizi bekleyen, kaderle bir hesaplaşmadır..."
@@ -1265,7 +1364,7 @@ local Text_StageGroup = readonly({
     Text = "Işıksız Kaos II"
   },
   StageGroup_15914_TypeText = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   StageGroup_15915_Desc = {
     Text = "Okyanusun Sır larını Sessizlik içinde Muhafız lık ederek korurlar; ruhları, kozmos kadar dipsizdir."
@@ -1295,7 +1394,7 @@ local Text_StageGroup = readonly({
     Text = "Doğu Bölge'nin Muamması"
   },
   StageGroup_15917_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_15918_Desc = {
     Text = "Ücretsiz Giriş sunan bir balmumu müzesi.\nKaranlık, kocaman ağzı andıran kapılarını yalnızca gece yarısı açar ve kötü Niyet taşıyanları içeri buyur eder..."
@@ -1331,7 +1430,7 @@ local Text_StageGroup = readonly({
     Text = "Sessizliğin Hüküm Sürdüğü Yerde"
   },
   StageGroup_15921_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_15922_Desc = {
     Text = "Misafirperver Rye kasabasına hoş geldiniz—kış gecelerinde köpek havlamaları, her ziyaretçiye kendini evinde hissettirir."
@@ -1572,7 +1671,7 @@ local Text_StageGroup = readonly({
     Text = "Çarpık Yıldızlar"
   },
   StageGroup_15946_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_15947_Desc = {
     Text = "Her yağmurlu gece, beraberinde bir cinayet Fısıltısı getirir.\nBu kez, tek başına, Rye'ın kuzeyindeki Renny Kasabası'na, tuhaf bir vakayı araştırmaya gidiyorsun..."
@@ -1912,7 +2011,7 @@ local Text_StageGroup = readonly({
     Text = "Özel Görev Kayıtları"
   },
   StageGroup_24552_Desc = {
-    Text = "Bir adım öne atar ve başka bir zaman ile mekâna geçersin."
+    Text = "Bir adım ileri atarsın ve başka bir zaman ve mekâna geçersin."
   },
   StageGroup_24552_Name = {
     Text = "Bir Adım Ötede"
@@ -1921,7 +2020,7 @@ local Text_StageGroup = readonly({
     Text = "Psişe Derin Dalışı"
   },
   StageGroup_24553_Desc = {
-    Text = "Bir adım öne atar ve başka bir zaman ile mekâna geçersin."
+    Text = "Bir adım ileri atarsın ve başka bir zaman ve mekâna geçersin."
   },
   StageGroup_24553_Name = {
     Text = "Bir Adım Ötede"
@@ -1930,7 +2029,7 @@ local Text_StageGroup = readonly({
     Text = "Psişe Derin Dalışı"
   },
   StageGroup_24554_Desc = {
-    Text = "Bir adım öne atar ve başka bir zaman ile mekâna geçersin."
+    Text = "Bir adım ileri atarsın ve başka bir zaman ve mekâna geçersin."
   },
   StageGroup_24554_Name = {
     Text = "Bir Adım Ötede"
@@ -2431,7 +2530,7 @@ local Text_StageGroup = readonly({
     Text = "Arzu Akıntısı"
   },
   StageGroup_48869_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_48870_Desc = {
     Text = "Remouahe, Kadath’ın merkezinde yer alan bir çöl ulusudur.\n \"Kutsal Nehir\" tarafından beslenen Aram uygarlığı sessizce yükselir—ve sessizce, silinip gider..."
@@ -3278,7 +3377,9 @@ local Text_StageGroup = readonly({
   StageGroup_55795_TypeText = {
     Text = "Vahşi Hırs"
   },
-  StageGroup_55796_Name = {Text = "Dönüş"},
+  StageGroup_55796_Name = {
+    Text = "Geri Dönen"
+  },
   StageGroup_55796_TypeText = {
     Text = "Vahşi Hırs"
   },
@@ -3623,7 +3724,7 @@ local Text_StageGroup = readonly({
     Text = "Son Senfoni"
   },
   StageGroup_58906_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_66376_Name = {
     Text = "Yoksullar Evi: Ağıtın Vizyonu"
@@ -3674,7 +3775,7 @@ local Text_StageGroup = readonly({
     Text = "Uzun Rüyanın Sonu"
   },
   StageGroup_67785_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_67786_Desc = {
     Text = "Uzun bir rüya görmüştü.\nTanrıları ve yıldızları düşlemişti; tozdan doğan uygarlıkları ve uygarlıkların yeniden toza dönmesini.\nNefreti ve sevgiyi; sevinci ve korkuyu düşlemişti.\nSıçrayarak uyandı. Rüyasında gördüğü her şey—hiç var olmamıştı."
@@ -4077,7 +4178,7 @@ local Text_StageGroup = readonly({
     Text = "Kemiklik Şöleni"
   },
   StageGroup_72073_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_72074_Desc = {
     Text = "Kolektif bilinçdışı tarafından inşa edilmiş bir sanatoryum.\nBurada kabuğun çözünmesi son değildir; son olan zihnin ölümüdür.\nİçeri girenler, lütfen akıl sağlığınızı koruyun. Zihninizin labirentinde ilerlerken tek dayanağınız İnsanlığın Işığı olacaktır."
@@ -4086,7 +4187,7 @@ local Text_StageGroup = readonly({
     Text = "Başkalaşım"
   },
   StageGroup_72074_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_72075_Desc = {
     Text = "Gri sisin altında, kadim bir kentin harabeleri gömülü.\nIşıksız yıldızların boşluğunu aş, hasar görmüş bir Boyut’ta Yüce İrade’nin parçalanmış düşünceleriyle yeniden birleş."
@@ -4095,7 +4196,7 @@ local Text_StageGroup = readonly({
     Text = "Sisli Şehre Dönüş"
   },
   StageGroup_72075_TypeText = {
-    Text = "Soruşturma Zorluğu"
+    Text = "Soruşturma: Zor"
   },
   StageGroup_74236_Desc = {
     Text = "Göğün alevlere boğulduğu o gece, yeniden doğan yalnızca onun sanatı değildi."
@@ -4127,7 +4228,9 @@ local Text_StageGroup = readonly({
   StageGroup_74338_Desc = {
     Text = "Esrarengiz bir varlık Traphase’e gelir—boynuzlu bir kız herkesin önünde bir kumar ortaya atar.\nPalamut topla, güçlü rakipleri alt et; hepsi mekânı bir kez daha tersine çevirmek için.\nGöğü yaran gümüş ışık, her şeyi aydınlatan kızgın güneşi parçaladığında, kız nihayet anlar.\nBir türlü vazgeçemediği şey, geçmişe kök salmış bir takıntıdır.\nZincirler kırılıp takıntı döküldüğünde, yolculuğunun sonuna varmış kız, dostlarına en içten lütuflarını sunar."
   },
-  StageGroup_74338_Name = {Text = "Sıram"},
+  StageGroup_74338_Name = {
+    Text = "Sıra Bende!"
+  },
   StageGroup_74338_TypeText = {
     Text = "Çok Boyutlu Bağlantı"
   },
@@ -4656,7 +4759,7 @@ local Text_StageGroup = readonly({
     Text = "Takım Dizilişi"
   },
   StageGroup_79569_Name = {
-    Text = "Alevi Kovalayan Güve"
+    Text = "Ateş Güvesi"
   },
   StageGroup_79569_TypeText = {
     Text = "Korku Terapisi"
@@ -5228,7 +5331,7 @@ local Text_StageGroup = readonly({
     Text = "Derin Denizde Kayıp"
   },
   StageGroup_81259_Name = {
-    Text = "Kılavuz Işığı"
+    Text = "Yol Gösteren Işık"
   },
   StageGroup_81259_TypeText = {
     Text = "Derin Denizde Kayıp"
@@ -5253,7 +5356,7 @@ local Text_StageGroup = readonly({
     Text = "Kasvetli Gelgit"
   },
   StageGroup_81765_Name = {
-    Text = "Kutsal Simgenin Bakışı"
+    Text = "Göksel Tanık"
   },
   StageGroup_81765_TypeText = {
     Text = "Kasvetli Gelgit"
@@ -5288,163 +5391,163 @@ local Text_StageGroup = readonly({
   StageGroup_81770_TypeText = {
     Text = "Kasvetli Gelgit"
   },
-  StageGroup_83339_Name = {Text = "Dalga 3"},
+  StageGroup_83339_Name = {Text = "Bölge 3"},
   StageGroup_83339_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83340_Name = {Text = "Dalga 2"},
+  StageGroup_83340_Name = {Text = "Bölge 2"},
   StageGroup_83340_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83341_Name = {Text = "Dalga 1"},
+  StageGroup_83341_Name = {Text = "Bölge 1"},
   StageGroup_83341_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83342_Name = {Text = "Dalga 5"},
+  StageGroup_83342_Name = {Text = "Bölge 5"},
   StageGroup_83342_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83343_Name = {Text = "Dalga 4"},
+  StageGroup_83343_Name = {Text = "Bölge 4"},
   StageGroup_83343_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83344_Name = {Text = "Dalga 2"},
+  StageGroup_83344_Name = {Text = "Bölge 2"},
   StageGroup_83344_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83345_Name = {Text = "Dalga 3"},
+  StageGroup_83345_Name = {Text = "Bölge 3"},
   StageGroup_83345_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83346_Name = {Text = "Dalga 1"},
+  StageGroup_83346_Name = {Text = "Bölge 1"},
   StageGroup_83346_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83347_Name = {Text = "Dalga 4"},
+  StageGroup_83347_Name = {Text = "Bölge 4"},
   StageGroup_83347_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83348_Name = {Text = "Dalga 5"},
+  StageGroup_83348_Name = {Text = "Bölge 5"},
   StageGroup_83348_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83349_Name = {Text = "Dalga 4"},
+  StageGroup_83349_Name = {Text = "Bölge 4"},
   StageGroup_83349_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83350_Name = {Text = "Dalga 5"},
+  StageGroup_83350_Name = {Text = "Bölge 5"},
   StageGroup_83350_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83351_Name = {Text = "Dalga 2"},
+  StageGroup_83351_Name = {Text = "Bölge 2"},
   StageGroup_83351_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83352_Name = {Text = "Dalga 3"},
+  StageGroup_83352_Name = {Text = "Bölge 3"},
   StageGroup_83352_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83353_Name = {Text = "Dalga 1"},
+  StageGroup_83353_Name = {Text = "Bölge 1"},
   StageGroup_83353_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83354_Name = {Text = "Dalga 5"},
+  StageGroup_83354_Name = {Text = "Bölge 5"},
   StageGroup_83354_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83355_Name = {Text = "Dalga 4"},
+  StageGroup_83355_Name = {Text = "Bölge 4"},
   StageGroup_83355_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83356_Name = {Text = "Dalga 1"},
+  StageGroup_83356_Name = {Text = "Bölge 1"},
   StageGroup_83356_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83357_Name = {Text = "Dalga 3"},
+  StageGroup_83357_Name = {Text = "Bölge 3"},
   StageGroup_83357_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83358_Name = {Text = "Dalga 2"},
+  StageGroup_83358_Name = {Text = "Bölge 2"},
   StageGroup_83358_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83359_Name = {Text = "Dalga 4"},
+  StageGroup_83359_Name = {Text = "Bölge 4"},
   StageGroup_83359_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83360_Name = {Text = "Dalga 5"},
+  StageGroup_83360_Name = {Text = "Bölge 5"},
   StageGroup_83360_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83361_Name = {Text = "Dalga 1"},
+  StageGroup_83361_Name = {Text = "Bölge 1"},
   StageGroup_83361_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83362_Name = {Text = "Dalga 2"},
+  StageGroup_83362_Name = {Text = "Bölge 2"},
   StageGroup_83362_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83363_Name = {Text = "Dalga 3"},
+  StageGroup_83363_Name = {Text = "Bölge 3"},
   StageGroup_83363_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83364_Name = {Text = "Dalga 4"},
+  StageGroup_83364_Name = {Text = "Bölge 4"},
   StageGroup_83364_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83365_Name = {Text = "Dalga 5"},
+  StageGroup_83365_Name = {Text = "Bölge 5"},
   StageGroup_83365_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83366_Name = {Text = "Dalga 2"},
+  StageGroup_83366_Name = {Text = "Bölge 2"},
   StageGroup_83366_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83367_Name = {Text = "Dalga 3"},
+  StageGroup_83367_Name = {Text = "Bölge 3"},
   StageGroup_83367_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83368_Name = {Text = "Dalga 1"},
+  StageGroup_83368_Name = {Text = "Bölge 1"},
   StageGroup_83368_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83369_Name = {Text = "Dalga 5"},
+  StageGroup_83369_Name = {Text = "Bölge 5"},
   StageGroup_83369_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83370_Name = {Text = "Dalga 4"},
+  StageGroup_83370_Name = {Text = "Bölge 4"},
   StageGroup_83370_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83371_Name = {Text = "Dalga 1"},
+  StageGroup_83371_Name = {Text = "Bölge 1"},
   StageGroup_83371_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83372_Name = {Text = "Dalga 3"},
+  StageGroup_83372_Name = {Text = "Bölge 3"},
   StageGroup_83372_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83373_Name = {Text = "Dalga 2"},
+  StageGroup_83373_Name = {Text = "Bölge 2"},
   StageGroup_83373_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83374_Name = {Text = "Dalga 4"},
+  StageGroup_83374_Name = {Text = "Bölge 4"},
   StageGroup_83374_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83375_Name = {Text = "Dalga 5"},
+  StageGroup_83375_Name = {Text = "Bölge 5"},
   StageGroup_83375_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83376_Name = {Text = "Dalga 1"},
+  StageGroup_83376_Name = {Text = "Bölge 1"},
   StageGroup_83376_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83377_Name = {Text = "Dalga 2"},
+  StageGroup_83377_Name = {Text = "Bölge 2"},
   StageGroup_83377_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83378_Name = {Text = "Dalga 3"},
+  StageGroup_83378_Name = {Text = "Bölge 3"},
   StageGroup_83378_TypeText = {
     Text = "Takım Dizilişi"
   },
@@ -5528,443 +5631,443 @@ local Text_StageGroup = readonly({
   StageGroup_83398_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83399_Name = {Text = "Dalga 5"},
+  StageGroup_83399_Name = {Text = "Bölge 5"},
   StageGroup_83399_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83400_Name = {Text = "Dalga 4"},
+  StageGroup_83400_Name = {Text = "Bölge 4"},
   StageGroup_83400_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83401_Name = {Text = "Dalga 1"},
+  StageGroup_83401_Name = {Text = "Bölge 1"},
   StageGroup_83401_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83402_Name = {Text = "Dalga 3"},
+  StageGroup_83402_Name = {Text = "Bölge 3"},
   StageGroup_83402_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83403_Name = {Text = "Dalga 2"},
+  StageGroup_83403_Name = {Text = "Bölge 2"},
   StageGroup_83403_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83404_Name = {Text = "Dalga 4"},
+  StageGroup_83404_Name = {Text = "Bölge 4"},
   StageGroup_83404_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83405_Name = {Text = "Dalga 5"},
+  StageGroup_83405_Name = {Text = "Bölge 5"},
   StageGroup_83405_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83406_Name = {Text = "Dalga 1"},
+  StageGroup_83406_Name = {Text = "Bölge 1"},
   StageGroup_83406_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83407_Name = {Text = "Dalga 2"},
+  StageGroup_83407_Name = {Text = "Bölge 2"},
   StageGroup_83407_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83408_Name = {Text = "Dalga 3"},
+  StageGroup_83408_Name = {Text = "Bölge 3"},
   StageGroup_83408_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83409_Name = {Text = "Dalga 3"},
+  StageGroup_83409_Name = {Text = "Bölge 3"},
   StageGroup_83409_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83410_Name = {Text = "Dalga 2"},
+  StageGroup_83410_Name = {Text = "Bölge 2"},
   StageGroup_83410_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83411_Name = {Text = "Dalga 1"},
+  StageGroup_83411_Name = {Text = "Bölge 1"},
   StageGroup_83411_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83412_Name = {Text = "Dalga 5"},
+  StageGroup_83412_Name = {Text = "Bölge 5"},
   StageGroup_83412_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83413_Name = {Text = "Dalga 4"},
+  StageGroup_83413_Name = {Text = "Bölge 4"},
   StageGroup_83413_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83414_Name = {Text = "Dalga 2"},
+  StageGroup_83414_Name = {Text = "Bölge 2"},
   StageGroup_83414_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83415_Name = {Text = "Dalga 3"},
+  StageGroup_83415_Name = {Text = "Bölge 3"},
   StageGroup_83415_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83416_Name = {Text = "Dalga 1"},
+  StageGroup_83416_Name = {Text = "Bölge 1"},
   StageGroup_83416_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83417_Name = {Text = "Dalga 4"},
+  StageGroup_83417_Name = {Text = "Bölge 4"},
   StageGroup_83417_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83418_Name = {Text = "Dalga 5"},
+  StageGroup_83418_Name = {Text = "Bölge 5"},
   StageGroup_83418_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83419_Name = {Text = "Dalga 5"},
+  StageGroup_83419_Name = {Text = "Bölge 5"},
   StageGroup_83419_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83420_Name = {Text = "Dalga 4"},
+  StageGroup_83420_Name = {Text = "Bölge 4"},
   StageGroup_83420_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83421_Name = {Text = "Dalga 3"},
+  StageGroup_83421_Name = {Text = "Bölge 3"},
   StageGroup_83421_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83422_Name = {Text = "Dalga 2"},
+  StageGroup_83422_Name = {Text = "Bölge 2"},
   StageGroup_83422_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83423_Name = {Text = "Dalga 1"},
+  StageGroup_83423_Name = {Text = "Bölge 1"},
   StageGroup_83423_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83424_Name = {Text = "Dalga 1"},
+  StageGroup_83424_Name = {Text = "Bölge 1"},
   StageGroup_83424_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83425_Name = {Text = "Dalga 3"},
+  StageGroup_83425_Name = {Text = "Bölge 3"},
   StageGroup_83425_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83426_Name = {Text = "Dalga 2"},
+  StageGroup_83426_Name = {Text = "Bölge 2"},
   StageGroup_83426_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83427_Name = {Text = "Dalga 5"},
+  StageGroup_83427_Name = {Text = "Bölge 5"},
   StageGroup_83427_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83428_Name = {Text = "Dalga 4"},
+  StageGroup_83428_Name = {Text = "Bölge 4"},
   StageGroup_83428_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83429_Name = {Text = "Dalga 1"},
+  StageGroup_83429_Name = {Text = "Bölge 1"},
   StageGroup_83429_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83430_Name = {Text = "Dalga 2"},
+  StageGroup_83430_Name = {Text = "Bölge 2"},
   StageGroup_83430_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83431_Name = {Text = "Dalga 3"},
+  StageGroup_83431_Name = {Text = "Bölge 3"},
   StageGroup_83431_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83432_Name = {Text = "Dalga 4"},
+  StageGroup_83432_Name = {Text = "Bölge 4"},
   StageGroup_83432_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83433_Name = {Text = "Dalga 5"},
+  StageGroup_83433_Name = {Text = "Bölge 5"},
   StageGroup_83433_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83434_Name = {Text = "Dalga 5"},
+  StageGroup_83434_Name = {Text = "Bölge 5"},
   StageGroup_83434_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83435_Name = {Text = "Dalga 4"},
+  StageGroup_83435_Name = {Text = "Bölge 4"},
   StageGroup_83435_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83436_Name = {Text = "Dalga 3"},
+  StageGroup_83436_Name = {Text = "Bölge 3"},
   StageGroup_83436_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83437_Name = {Text = "Dalga 2"},
+  StageGroup_83437_Name = {Text = "Bölge 2"},
   StageGroup_83437_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83438_Name = {Text = "Dalga 1"},
+  StageGroup_83438_Name = {Text = "Bölge 1"},
   StageGroup_83438_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83439_Name = {Text = "Dalga 4"},
+  StageGroup_83439_Name = {Text = "Bölge 4"},
   StageGroup_83439_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83440_Name = {Text = "Dalga 5"},
+  StageGroup_83440_Name = {Text = "Bölge 5"},
   StageGroup_83440_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83441_Name = {Text = "Dalga 2"},
+  StageGroup_83441_Name = {Text = "Bölge 2"},
   StageGroup_83441_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83442_Name = {Text = "Dalga 3"},
+  StageGroup_83442_Name = {Text = "Bölge 3"},
   StageGroup_83442_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83443_Name = {Text = "Dalga 5"},
+  StageGroup_83443_Name = {Text = "Bölge 5"},
   StageGroup_83443_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83444_Name = {Text = "Dalga 1"},
+  StageGroup_83444_Name = {Text = "Bölge 1"},
   StageGroup_83444_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83445_Name = {Text = "Dalga 4"},
+  StageGroup_83445_Name = {Text = "Bölge 4"},
   StageGroup_83445_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83446_Name = {Text = "Dalga 5"},
+  StageGroup_83446_Name = {Text = "Bölge 5"},
   StageGroup_83446_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83447_Name = {Text = "Dalga 2"},
+  StageGroup_83447_Name = {Text = "Bölge 2"},
   StageGroup_83447_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83448_Name = {Text = "Dalga 3"},
+  StageGroup_83448_Name = {Text = "Bölge 3"},
   StageGroup_83448_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83449_Name = {Text = "Dalga 1"},
+  StageGroup_83449_Name = {Text = "Bölge 1"},
   StageGroup_83449_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83450_Name = {Text = "Dalga 1"},
+  StageGroup_83450_Name = {Text = "Bölge 1"},
   StageGroup_83450_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83451_Name = {Text = "Dalga 3"},
+  StageGroup_83451_Name = {Text = "Bölge 3"},
   StageGroup_83451_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83452_Name = {Text = "Dalga 2"},
+  StageGroup_83452_Name = {Text = "Bölge 2"},
   StageGroup_83452_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83453_Name = {Text = "Dalga 5"},
+  StageGroup_83453_Name = {Text = "Bölge 5"},
   StageGroup_83453_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83454_Name = {Text = "Dalga 4"},
+  StageGroup_83454_Name = {Text = "Bölge 4"},
   StageGroup_83454_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83455_Name = {Text = "Dalga 1"},
+  StageGroup_83455_Name = {Text = "Bölge 1"},
   StageGroup_83455_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83456_Name = {Text = "Dalga 2"},
+  StageGroup_83456_Name = {Text = "Bölge 2"},
   StageGroup_83456_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83457_Name = {Text = "Dalga 3"},
+  StageGroup_83457_Name = {Text = "Bölge 3"},
   StageGroup_83457_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83458_Name = {Text = "Dalga 4"},
+  StageGroup_83458_Name = {Text = "Bölge 4"},
   StageGroup_83458_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83459_Name = {Text = "Dalga 5"},
+  StageGroup_83459_Name = {Text = "Bölge 5"},
   StageGroup_83459_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83460_Name = {Text = "Dalga 5"},
+  StageGroup_83460_Name = {Text = "Bölge 5"},
   StageGroup_83460_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83461_Name = {Text = "Dalga 4"},
+  StageGroup_83461_Name = {Text = "Bölge 4"},
   StageGroup_83461_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83462_Name = {Text = "Dalga 3"},
+  StageGroup_83462_Name = {Text = "Bölge 3"},
   StageGroup_83462_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83463_Name = {Text = "Dalga 2"},
+  StageGroup_83463_Name = {Text = "Bölge 2"},
   StageGroup_83463_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83464_Name = {Text = "Dalga 1"},
+  StageGroup_83464_Name = {Text = "Bölge 1"},
   StageGroup_83464_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83465_Name = {Text = "Dalga 5"},
+  StageGroup_83465_Name = {Text = "Bölge 5"},
   StageGroup_83465_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83466_Name = {Text = "Dalga 4"},
+  StageGroup_83466_Name = {Text = "Bölge 4"},
   StageGroup_83466_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83467_Name = {Text = "Dalga 3"},
+  StageGroup_83467_Name = {Text = "Bölge 3"},
   StageGroup_83467_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83468_Name = {Text = "Dalga 2"},
+  StageGroup_83468_Name = {Text = "Bölge 2"},
   StageGroup_83468_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83469_Name = {Text = "Dalga 1"},
+  StageGroup_83469_Name = {Text = "Bölge 1"},
   StageGroup_83469_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83470_Name = {Text = "Dalga 3"},
+  StageGroup_83470_Name = {Text = "Bölge 3"},
   StageGroup_83470_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83471_Name = {Text = "Dalga 2"},
+  StageGroup_83471_Name = {Text = "Bölge 2"},
   StageGroup_83471_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83472_Name = {Text = "Dalga 5"},
+  StageGroup_83472_Name = {Text = "Bölge 5"},
   StageGroup_83472_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83473_Name = {Text = "Dalga 4"},
+  StageGroup_83473_Name = {Text = "Bölge 4"},
   StageGroup_83473_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83474_Name = {Text = "Dalga 1"},
+  StageGroup_83474_Name = {Text = "Bölge 1"},
   StageGroup_83474_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83475_Name = {Text = "Dalga 2"},
+  StageGroup_83475_Name = {Text = "Bölge 2"},
   StageGroup_83475_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83476_Name = {Text = "Dalga 3"},
+  StageGroup_83476_Name = {Text = "Bölge 3"},
   StageGroup_83476_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83477_Name = {Text = "Dalga 4"},
+  StageGroup_83477_Name = {Text = "Bölge 4"},
   StageGroup_83477_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83478_Name = {Text = "Dalga 5"},
+  StageGroup_83478_Name = {Text = "Bölge 5"},
   StageGroup_83478_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83479_Name = {Text = "Dalga 1"},
+  StageGroup_83479_Name = {Text = "Bölge 1"},
   StageGroup_83479_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83480_Name = {Text = "Dalga 4"},
+  StageGroup_83480_Name = {Text = "Bölge 4"},
   StageGroup_83480_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83481_Name = {Text = "Dalga 5"},
+  StageGroup_83481_Name = {Text = "Bölge 5"},
   StageGroup_83481_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83482_Name = {Text = "Dalga 2"},
+  StageGroup_83482_Name = {Text = "Bölge 2"},
   StageGroup_83482_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83483_Name = {Text = "Dalga 3"},
+  StageGroup_83483_Name = {Text = "Bölge 3"},
   StageGroup_83483_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83484_Name = {Text = "Dalga 1"},
+  StageGroup_83484_Name = {Text = "Bölge 1"},
   StageGroup_83484_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83485_Name = {Text = "Dalga 1"},
+  StageGroup_83485_Name = {Text = "Bölge 1"},
   StageGroup_83485_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83486_Name = {Text = "Dalga 4"},
+  StageGroup_83486_Name = {Text = "Bölge 4"},
   StageGroup_83486_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83487_Name = {Text = "Dalga 3"},
+  StageGroup_83487_Name = {Text = "Bölge 3"},
   StageGroup_83487_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83488_Name = {Text = "Dalga 2"},
+  StageGroup_83488_Name = {Text = "Bölge 2"},
   StageGroup_83488_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83489_Name = {Text = "Dalga 3"},
+  StageGroup_83489_Name = {Text = "Bölge 3"},
   StageGroup_83489_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83490_Name = {Text = "Dalga 2"},
+  StageGroup_83490_Name = {Text = "Bölge 2"},
   StageGroup_83490_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83491_Name = {Text = "Dalga 1"},
+  StageGroup_83491_Name = {Text = "Bölge 1"},
   StageGroup_83491_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83492_Name = {Text = "Dalga 5"},
+  StageGroup_83492_Name = {Text = "Bölge 5"},
   StageGroup_83492_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83493_Name = {Text = "Dalga 4"},
+  StageGroup_83493_Name = {Text = "Bölge 4"},
   StageGroup_83493_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83494_Name = {Text = "Dalga 2"},
+  StageGroup_83494_Name = {Text = "Bölge 2"},
   StageGroup_83494_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83495_Name = {Text = "Dalga 3"},
+  StageGroup_83495_Name = {Text = "Bölge 3"},
   StageGroup_83495_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83496_Name = {Text = "Dalga 1"},
+  StageGroup_83496_Name = {Text = "Bölge 1"},
   StageGroup_83496_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83497_Name = {Text = "Dalga 4"},
+  StageGroup_83497_Name = {Text = "Bölge 4"},
   StageGroup_83497_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83498_Name = {Text = "Dalga 5"},
+  StageGroup_83498_Name = {Text = "Bölge 5"},
   StageGroup_83498_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83499_Name = {Text = "Dalga 5"},
+  StageGroup_83499_Name = {Text = "Bölge 5"},
   StageGroup_83499_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83500_Name = {Text = "Dalga 4"},
+  StageGroup_83500_Name = {Text = "Bölge 4"},
   StageGroup_83500_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83501_Name = {Text = "Dalga 1"},
+  StageGroup_83501_Name = {Text = "Bölge 1"},
   StageGroup_83501_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83502_Name = {Text = "Dalga 3"},
+  StageGroup_83502_Name = {Text = "Bölge 3"},
   StageGroup_83502_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83503_Name = {Text = "Dalga 2"},
+  StageGroup_83503_Name = {Text = "Bölge 2"},
   StageGroup_83503_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83504_Name = {Text = "Dalga 4"},
+  StageGroup_83504_Name = {Text = "Bölge 4"},
   StageGroup_83504_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83505_Name = {Text = "Dalga 5"},
+  StageGroup_83505_Name = {Text = "Bölge 5"},
   StageGroup_83505_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83506_Name = {Text = "Dalga 1"},
+  StageGroup_83506_Name = {Text = "Bölge 1"},
   StageGroup_83506_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83507_Name = {Text = "Dalga 2"},
+  StageGroup_83507_Name = {Text = "Bölge 2"},
   StageGroup_83507_TypeText = {
     Text = "Takım Dizilişi"
   },
-  StageGroup_83508_Name = {Text = "Dalga 3"},
+  StageGroup_83508_Name = {Text = "Bölge 3"},
   StageGroup_83508_TypeText = {
     Text = "Takım Dizilişi"
   },

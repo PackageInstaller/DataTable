@@ -49,8 +49,7 @@ function PvPTeamMultiBuildPanel:OnBindTitle()
     return false
   end)
   binder:BindToText(self.ui.Text_Title, function()
-    do return LT.Text end
-    return LT.Text, "PvPTeamMultiBuildTitle"
+    return LT.Text("PvPTeamMultiBuildTitle")
   end)
 end
 
@@ -146,8 +145,7 @@ function PvPTeamMultiBuildPanel:_BuildMultiSelectItemData(tid)
   local itemCfg = PvpCollectCfgUtils.GetItemCfgByCollectTid(tid)
   
   local function nameFunc()
-    do return PvpCollectCfgUtils.GetCollectionName end
-    return PvpCollectCfgUtils.GetCollectionName, tid
+    return PvpCollectCfgUtils.GetCollectionName(tid)
   end
   
   local function mainIconFunc()
@@ -158,8 +156,7 @@ function PvPTeamMultiBuildPanel:_BuildMultiSelectItemData(tid)
     end
     local awakerTid = PvpCollectCfgUtils.GetAwakerTidByCollectTid(tid)
     if awakerTid then
-      do return AwakerDataUtils.GetAwakerBust end
-      return AwakerDataUtils.GetAwakerBust, awakerTid
+      return AwakerDataUtils.GetAwakerBust(awakerTid)
     end
     return collectCfg.CollectImage
   end
@@ -174,8 +171,7 @@ function PvPTeamMultiBuildPanel:_BuildMultiSelectItemData(tid)
     if table.contains(model.curAwakerGroup, tid) then
       return false
     end
-    do return PvPTeamBuildDataUtils.CheckPositionConflict, tid end
-    return PvPTeamBuildDataUtils.CheckPositionConflict, tid, model.curSelectPosGroup
+    return PvPTeamBuildDataUtils.CheckPositionConflict(tid, model.curSelectPosGroup)
   end
   
   local function clickFunc()
@@ -214,8 +210,7 @@ function PvPTeamMultiBuildPanel:_BuildMultiSelectItemData(tid)
   end
   
   local function isMultiChooseFunc()
-    do return table.contains, model.type2GroupMap[itemCfg.Type] end
-    return table.contains, model.type2GroupMap[itemCfg.Type], tid
+    return table.contains(model.type2GroupMap[itemCfg.Type], tid)
   end
   
   local function itemTypeFunc()
@@ -223,8 +218,7 @@ function PvPTeamMultiBuildPanel:_BuildMultiSelectItemData(tid)
   end
   
   local function nameFrameIconFunc()
-    do return PVPCollectionDataUtils.GetCollectionNameFrameImage end
-    return PVPCollectionDataUtils.GetCollectionNameFrameImage, tid
+    return PVPCollectionDataUtils.GetCollectionNameFrameImage(tid)
   end
   
   local function showNotOwnedIconFunc()
@@ -242,8 +236,7 @@ function PvPTeamMultiBuildPanel:_BuildMultiSelectItemData(tid)
     nameFrameIconFunc = nameFrameIconFunc,
     showNotOwnedIconFunc = showNotOwnedIconFunc,
     isUnlockByBattlePassFunc = function()
-      do return PVPCollectionDataUtils.IsUnlockByBattlePass end
-      return PVPCollectionDataUtils.IsUnlockByBattlePass, tid
+      return PVPCollectionDataUtils.IsUnlockByBattlePass(tid)
     end
   }
 end
@@ -254,8 +247,7 @@ function PvPTeamMultiBuildPanel:OnBindTeamInfo()
     return true
   end)
   binder:BindToText(self.ui.Text_Team_Name, function()
-    do return LT.Text, PvPTeamBuildDataUtils.GetTeamNameByIdx(self.mainModel.curTeamIdx) end
-    return LT.Text, PvPTeamBuildDataUtils.GetTeamNameByIdx(self.mainModel.curTeamIdx)
+    return LT.Text(PvPTeamBuildDataUtils.GetTeamNameByIdx(self.mainModel.curTeamIdx))
   end)
   binder:BindButtonClick(self.ui.Btn_Rename, function()
     UIManager.Instance:Reopen(Urls.PvPTeamRenamePanel, self.mainModel.curTeamIdx)
@@ -266,8 +258,7 @@ function PvPTeamMultiBuildPanel:OnBindTeamInfo()
     end
     
     local function mainIconFunc()
-      do return PvpCollectCfgUtils.GetCollectAwakerFormationImage end
-      return PvpCollectCfgUtils.GetCollectAwakerFormationImage, model.curAwakerGroup[idx], idx
+      return PvpCollectCfgUtils.GetCollectAwakerFormationImage(model.curAwakerGroup[idx])
     end
     
     local function nameFrameFunc()
@@ -323,8 +314,7 @@ function PvPTeamMultiBuildPanel:BindWeaponKeeperSkillItem(compGroup, type)
       end
       local awakerTid = PvpCollectCfgUtils.GetAwakerTidByCollectTid(tid)
       if awakerTid then
-        do return AwakerDataUtils.GetAwakerBust end
-        return AwakerDataUtils.GetAwakerBust, awakerTid
+        return AwakerDataUtils.GetAwakerBust(awakerTid)
       end
       return collectCfg and collectCfg.CollectImage
     end
@@ -378,8 +368,7 @@ function PvPTeamMultiBuildPanel:OnBindAwakerImage()
       childBinder:BindComponent(AwakerPortraitComp(self.ui.Container_Awaker_Half, awakerTid, skinRes, nil, portraitAlign))
     end
   end, function()
-    do return self.GetAwakerId end
-    return self.GetAwakerId, self
+    return self:GetAwakerId()
   end)
 end
 
@@ -389,8 +378,7 @@ function PvPTeamMultiBuildPanel:OnBindButton()
   binder:BindZ1Button(self.ui.UI_Common_Btn_Level1, System.fn(self, self.SaveTeamBuilding), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Formation_SelectRole_Sure_Btn2"
+    return LT.Text("Formation_SelectRole_Sure_Btn2")
   end)
 end
 

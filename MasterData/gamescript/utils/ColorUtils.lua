@@ -15,11 +15,9 @@ function ColorUtils.ParseHtmlStringToUnityColor(htmlString, alpha)
       idx = idx + 2
     end
     if 3 == #temp then
-      do return CS.UnityEngine.Color, temp[1] / 255, temp[2] / 255, temp[3] / 255 end
-      return CS.UnityEngine.Color, temp[1] / 255, temp[2] / 255, temp[3] / 255, alpha and alpha or 1.0
+      return CS.UnityEngine.Color(temp[1] / 255, temp[2] / 255, temp[3] / 255, alpha and alpha or 1.0)
     else
-      do return CS.UnityEngine.Color, temp[1] / 255, temp[2] / 255, temp[3] / 255 end
-      return CS.UnityEngine.Color, temp[1] / 255, temp[2] / 255, temp[3] / 255, temp[4] / 255
+      return CS.UnityEngine.Color(temp[1] / 255, temp[2] / 255, temp[3] / 255, temp[4] / 255)
     end
   end
 end
@@ -28,12 +26,10 @@ function ColorUtils.ColorToColor32(color)
   local function toByte01(v)
     v = math.max(0, math.min(1, v or 0))
     
-    do return math.floor end
-    return math.floor, v * 255 + 0.5, math.min(1, v or 0)
+    return math.floor(v * 255 + 0.5)
   end
   
-  do return CS.UnityEngine.Color32, toByte01(color.r), toByte01(color.g), toByte01(color.b), toByte01(color.a) end
-  return CS.UnityEngine.Color32, toByte01(color.r), toByte01(color.g), toByte01(color.b), toByte01(color.a)
+  return CS.UnityEngine.Color32(toByte01(color.r), toByte01(color.g), toByte01(color.b), toByte01(color.a))
 end
 
 function ColorUtils.GetColorConfig(tid)

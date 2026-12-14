@@ -64,8 +64,7 @@ end
 
 function UnityBattleSceneMgr:IsCameraValid(cameraName)
   if self.unityBattleScene then
-    do return self.unityBattleScene.IsCameraValid, self.unityBattleScene end
-    return self.unityBattleScene.IsCameraValid, self.unityBattleScene, cameraName
+    return self.unityBattleScene:IsCameraValid(cameraName)
   end
 end
 

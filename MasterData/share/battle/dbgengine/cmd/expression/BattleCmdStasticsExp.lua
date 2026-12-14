@@ -24,8 +24,7 @@ function BattleCmdStasticsExp:GetAttr(attrName)
     local ret = self.cmdServer:GetStats(attrName) or 0
     return ret
   end
-  do return self.statsMgr.GetStats, self.statsMgr, self.type end
-  return self.statsMgr.GetStats, self.statsMgr, self.type, attrName
+  return self.statsMgr:GetStats(self.type, attrName)
 end
 
 function BattleCmdStasticsExp:GetUsedCountOfCardByConfigId(cardConfigId)
@@ -39,8 +38,7 @@ function BattleCmdStasticsExp:GetUsedCountOfCardByConfigId(cardConfigId)
     end
     return usedCardStats[cardConfigId] or 0
   end
-  do return self.statsMgr.GetUsedCountOfCardByConfigId, self.statsMgr, self.type end
-  return self.statsMgr.GetUsedCountOfCardByConfigId, self.statsMgr, self.type, cardConfigId
+  return self.statsMgr:GetUsedCountOfCardByConfigId(self.type, cardConfigId)
 end
 
 return BattleCmdStasticsExp

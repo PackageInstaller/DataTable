@@ -23,8 +23,7 @@ function BattleZoneUtil.GetTentacleCrit(role)
     crit = crit + awaker:GetProperty(BP.crit) * (100 + critPer) / 100
   end
   local curTotalCrit = crit / #awakerList
-  do return math.ceil end
-  return math.ceil, curTotalCrit + outsideCrit - 5, ipairs(awakerList)
+  return math.ceil(curTotalCrit + outsideCrit - 5)
 end
 
 function BattleZoneUtil.GetTentacleCritDmg(role)
@@ -38,8 +37,7 @@ function BattleZoneUtil.GetTentacleCritDmg(role)
     critDmg = critDmg + awaker:GetProperty(BP.crit_damage)
   end
   local curTotalCritDmg = critDmg / #awakerList
-  do return math.ceil end
-  return math.ceil, curTotalCritDmg + outsideCritDmg - 50, ipairs(awakerList)
+  return math.ceil(curTotalCritDmg + outsideCritDmg - 50)
 end
 
 return BattleZoneUtil

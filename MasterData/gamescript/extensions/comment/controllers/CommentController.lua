@@ -41,7 +41,7 @@ function CommentController:ReqViewCommentOfUid(pvpCollectTid, playerUid, callbac
   end, pvpCollectTid, playerUid)
 end
 
-function CommentController:ReqViewComments(pvpCollectTid, page, pageSize, sortMode, callback)
+function CommentController:ReqViewComments(pvpCollectTid, page, pageSize, sortMode, callback, onFail)
   ProtoManager.Instance:ReqServer("CommentRequest", "ViewComments", function(data)
     Logger.Info("========== ReqViewComments Successful ==========\n", table.tostring(data or {}))
     CommentModel.Instance:UpdateBySvrData(pvpCollectTid, sortMode, data)
@@ -50,6 +50,9 @@ function CommentController:ReqViewComments(pvpCollectTid, page, pageSize, sortMo
     end
   end, function(data)
     Logger.Info("========== ReqViewComments Failed ==========\n", table.tostring(data or {}))
+    if onFail then
+      onFail()
+    end
   end, pvpCollectTid, page, pageSize, sortMode)
 end
 

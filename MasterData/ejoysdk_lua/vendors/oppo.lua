@@ -271,8 +271,7 @@ function OPPO.supportAuth()
   local sdk_infos = UNI.get_sdk_infos()
   E.LOG.debug(TAG, sdk_infos)
   if sdk_infos and sdk_infos[CHANNEL] then
-    do return end
-    return OPPO.is_channel_device, TAG, sdk_infos
+    return OPPO.is_channel_device()
   end
   return false
 end

@@ -9,8 +9,8 @@ local ResonanceGroup = readonly({
       readonly({
         BaseSortID = 1,
         Material = {9617},
-        Name = "ResonanceGroup_116444_Name_1|长肉鸽共鸣组名称",
-        Desc = "ResonanceGroup_116444_Desc_1|长肉鸽共鸣组描述",
+        Name = "ResonanceGroup_116444_Name_0c7c500c#1|长肉鸽共鸣组名称",
+        Desc = "ResonanceGroup_116444_Desc_79348477#1|长肉鸽共鸣组描述",
         Size = {2, 2}
       })
     })

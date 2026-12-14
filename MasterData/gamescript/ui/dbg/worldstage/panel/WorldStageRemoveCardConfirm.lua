@@ -16,16 +16,14 @@ function WorldStageRemoveCardConfirm:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Common_Button_Confirm"
+    return LT.Text("Common_Button_Confirm")
   end, nil, nil, nil)
   binder:BindZ1Button(self.ui.Btn_Cancel, function()
     self:Close()
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Common_Button_Cancel"
+    return LT.Text("Common_Button_Cancel")
   end, nil, nil, nil)
   for i = 1, 3 do
     local uiNode = self.ui["Item_Card_Base_" .. i]

@@ -59,8 +59,7 @@ function ShopOneKeyPurchaseView:InitShopItemListView()
     end
     return #self.model:Get_showShopItemList()
   end, function(view, index)
-    do return self._ShopItemCellAtIndex, self, view end
-    return self._ShopItemCellAtIndex, self, view, index
+    return self:_ShopItemCellAtIndex(view, index)
   end)
   self.rewardListView:ReloadData()
 end

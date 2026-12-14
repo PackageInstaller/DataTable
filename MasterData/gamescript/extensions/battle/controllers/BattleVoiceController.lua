@@ -7,7 +7,7 @@ function BattleVoiceController:OnReset()
 end
 
 function BattleVoiceController:PlayPvpVoice(needInterrupt)
-  if not bg.battleScene then
+  if not bg.battleScene or not bg.isPVP then
     return
   end
   local targetVoiceInfo = BattleVoiceModel.Instance:GetToPlayVoiceInfoListByIdx(1)

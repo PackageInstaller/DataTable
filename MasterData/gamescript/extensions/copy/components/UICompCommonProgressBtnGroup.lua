@@ -24,8 +24,7 @@ function UICompCommonProgressBtnGroup:OnEnterComponent()
     MainCopyDataUtils.OpenMainCopyAchievementTips(self.stageGroupId)
   end)
   self:AddViewComponentOnce(self.ui.RedDot, UICompRedDot, CommonDefine.RedDotType.Dot, function()
-    do return RedPointDataUtils.IsShowStageGroupAchievementReward end
-    return RedPointDataUtils.IsShowStageGroupAchievementReward, self.stageGroupId
+    return RedPointDataUtils.IsShowStageGroupAchievementReward(self.stageGroupId)
   end)
 end
 

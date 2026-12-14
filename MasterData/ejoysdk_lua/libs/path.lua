@@ -42,8 +42,7 @@ function Path.trim_end_separator(path)
     return path
   end
   local pattern = "^(.-)[/\\]*$"
-  do return path.gsub, path, pattern end
-  return path.gsub, path, pattern, "%1"
+  return path:gsub(pattern, "%1")
 end
 
 function Path.trim_separators(path)
@@ -51,8 +50,7 @@ function Path.trim_separators(path)
     return path
   end
   local pattern = "^[/\\]*(.-)[/\\]*$"
-  do return path.gsub, path, pattern end
-  return path.gsub, path, pattern, "%1"
+  return path:gsub(pattern, "%1")
 end
 
 function Path.trim_begin_separator(path)
@@ -60,13 +58,11 @@ function Path.trim_begin_separator(path)
     return path
   end
   local pattern = "^[/\\]*(.-)$"
-  do return path.gsub, path, pattern end
-  return path.gsub, path, pattern, "%1"
+  return path:gsub(pattern, "%1")
 end
 
 function Path.get_ext_file_dir()
-  do return end
-  return E.File.get_ext_file_dir, nil
+  return E.File.get_ext_file_dir()
 end
 
 local function string_by_deleting_last_component(path)

@@ -127,14 +127,14 @@ local Text_Mail = readonly({
     Text = "Doll: Inferno"
   },
   Mail_122569_Desc = {
-    Text = "Mio Signore,"
+    Text = "Mio Signore,\nHo sempre creduto che un cavaliere non sia l'armatura e lo stemma che indossa, ma la Lealtà e la volontà di Guardiano impresse nel cuore. Con la vostra condotta e la vostra Scelta, mi avete mostrato cosa significhi davvero essere un cavaliere. Da voi ho appreso la vera essenza della cavalleria: non farsi vanto del proprio nome, ma proteggere gli altri; non essere valorosi per la gloria, ma ergersi per senso del dovere.\n\nSo di non essere ancora all'altezza: nel momento in cui combattevate per difendere la speranza, non ho potuto essere al vostro fianco. Non ho mai dimenticato il giuramento fatto con voi in passato: vi dedicherò la devozione di un cavaliere, proteggerò la vostra incolumità ed eliminerò i vostri nemici.\n\nRipenso spesso alla nostra prima indagine insieme, quando ci avete guidato attraverso le nebbie di Londinium per scorgere infine La Verità. Tutte le risate e il Dolore di allora sono diventati una Forza indelebile nella mia Vita.\n\nOra posso solo vegliare da lontano e prepararvi un dono così modesto... ma per non deludere le aspettative del mio signore, non ho mai trascurato il mio addestramento. Al vostro Ritorno, vi prego di concedermi di seguire i vostri passi: sarò per sempre lo scudo del mio signore! La mia spada di Guardiano risplenderà per voi!"
   },
   Mail_122569_Name = {
     Text = "Un Osservatore..."
   },
   Mail_122569_Sender = {Text = "Ogier"},
   Mail_122570_Desc = {
-    Text = "{Male=Sig.,Female=Sig.na} Custode,"
+    Text = "{Male=Sig.,Female=Sig.na} Custode,\nDopo la nostra separazione a Necrovia, penso spesso al tempo trascorso a Combattere Insieme. Ho saputo che hai scelto ancora una volta il Sentiero solitario percorso solo dai sovrani. Come immaginavo, sei un'esistenza davvero speciale a questo mondo, che non segue mai la via comune.\n\nCredo fermamente che l'estrema Agonia possa forgiare un'anima ancora più inebriante. La lunga prova che hai affrontato ha ormai iniziato a Trascendere i confini del dolore comune. Posso già immaginare quanto complessa e sconvolgente sarà la tua fragranza maturata nella sofferenza. No, se si tratta di te, sei sicuramente {Male=destinato,Female=destinata} a Trascendere ogni mia immaginazione, distruggendo qualsiasi mia concezione di perfezione.\n\nPer questo continuerò La Veglia. In attesa di quel Banchetto che esisterà solo per noi due. Alla fine del tempo, nel silenzio dove ha inizio l'eternità, con quale portamento mi offrirai questo banchetto dal sapore capace di Perforare il Destino?\n\n{Male=Signore,Female=Signora}, accetta il mio Dono e prolunga questo tormento... Non deludere le mie aspettative."
   },
   Mail_122570_Name = {
     Text = "Banchetto dell'Agonia..."
@@ -147,7 +147,9 @@ local Text_Mail = readonly({
     Text = "Le Rose promesse..."
   },
   Mail_122571_Sender = {Text = "Ramona"},
-  Mail_122572_Desc = {Text = "Custode,"},
+  Mail_122572_Desc = {
+    Text = "Custode,\ni ricordi dello scontro con l'oscura Calamità continuano a essere elaborati in ciclo ad alta priorità nel mio cervello, e la pace che hai ottenuto in cambio sembra un evento miracoloso a probabilità infinitesimale. Tuttavia, la tua dipartita, per il tuo partner e per tutti gli individui connessi a te, sta logorando la loro coscienza attraverso un processo inarrestabile.\n\nIl Dipartimento di Ricerca non ha mai smesso di inseguire l'ultimo barlume di speranza. Fortunatamente, dopo innumerevoli cicli circadiani privi di qualsiasi riscontro dalla tua coscienza, abbiamo finalmente agganciato le tue tracce. Lungo questo periglioso viaggio riesco a captare segnali di Paura; eppure so bene che la Paura non ti piegherà, ma renderà solo la tua volontà ancora più incrollabile.\n\nIn questo preciso istante il mio involucro continua a funzionare nel laboratorio, eppure il cervello continua a generare comandi di pianto. Smettila di disturbare i miei pensieri... Mio studente che più di tutti ha saltato le lezioni, ti prego di non assentarti mai più dalla mia classe… Continua ad avanzare con coraggio: preparerò per te i rifornimenti, in attesa del giorno della nostra Riunione."
+  },
   Mail_122572_Name = {
     Text = "Giorno della Riunione..."
   },
@@ -167,14 +169,14 @@ local Text_Mail = readonly({
   },
   Mail_122574_Sender = {Text = "Pollux"},
   Mail_122575_Desc = {
-    Text = "Mio caro vecchio cliente,"
+    Text = "Caro vecchio cliente,\nproprio Oltre il Cancello che risplende di una tenue luce, i tuoi cari amici ti attendono ormai da tempo.\n\nTuttavia, ti prego di non abbassare la guardia. La Navetta Dimensionale è da sempre intrisa d'inganno e pericolo: sarai testimone silenzioso dei Mille miraggi che si susseguono come fugaci ombre della memoria, a riflettere tanto i desideri quanto la paura. È un dipinto di Caos plasmato dalla volontà dell'Origine e persino io non sono in grado di scrutarne la totalità. Per questo, ogni attraversamento non è solo una prova per la propria fede, ma anche una misura per i propri desideri.\n\nEppure so bene che, per persone come noi, pur di scovare nuovi pezzi da collezione e raggiungere ciò che brilla prezioso nel profondo dell'anima, ogni incognita e sacrificio vale la pena di essere affrontato. Comprendo la tua scelta e rispetto questa dedizione quasi ostinata.\n\nIn questo universo retto dalla legge dello scambio equivalente, il prezzo che hai pagato farà infine il suo ritorno sotto un'altra forma.\n\nAccetta questo dono e, quando la polvere si sarà posata, sarai sempre il benvenuto nel mio negozio. Quale prezzo sarai disposto a pagare, allora, per realizzare i tuoi desideri?"
   },
   Mail_122575_Name = {
     Text = "Beni preziosi..."
   },
   Mail_122575_Sender = {Text = "Daffodil"},
   Mail_123134_Desc = {
-    Text = "Caro Custode:\n Nell'aggiornamento V2.4.0, si è verificato un problema con l'ottenimento delle ricompense a 3 stelle dalle sfide \"Ci vediamo a Neverland\" e \"Arrivederci, Neverland\" nel \"Paesaggio Onirico\". In base ai tuoi precedenti registri di indagine e completamento delle sfide, provvederemo a inviare una compensazione una tantum per le ricompense che non hai potuto riscuotere. Controlla la tua casella di posta."
+    Text = "Gentile Custode:\n Nell'aggiornamento V2.4.0 si è verificato un problema con l'ottenimento delle ricompense a 3 stelle dalle sfide \"Ci Vediamo nell'Isola che Non C'è\" e \"Addio, Isola che Non C'è\" in \"Paesaggio Onirico\". In base ai dati delle tue precedenti indagini e del superamento delle sfide, invieremo una compensazione una tantum per le ricompense che non hai potuto riscuotere. Ti preghiamo di controllare la tua casella di posta."
   },
   Mail_123134_Name = {
     Text = "Ridistribuzione Ricompense Paesaggio Onirico V2.4.0"
@@ -226,7 +228,7 @@ local Text_Mail = readonly({
     Text = "Caro Custode:\n\nLo sapevi? Qualche giorno fa, una misteriosa signora ha fatto visita a Mythag all'improvviso. Indossava un abbagliante abito nero attillato che non avevo mai visto prima—ho chiesto a Jenkin e Mason, e nemmeno loro avevano mai visto un vestito così bello.\nCome posso descriverlo? L'abito sembrava tessuto con i più bei capelli lunghi, morbido, leggero ed elegante, con una superficie che riluceva di un bagliore unico, simile all'acqua...\nVedendo la mia curiosità, Jenkin chiese coraggiosamente alla misteriosa signora informazioni sull'abito, e lei sorrise, dicendo che il materiale del vestito era seta dell'Oriente, tessuta con fili prodotti da una larva chiamata \"baco da seta\", e lo stile si chiama \"qipao\"... Poi, regalò ad Aigis un grande rotolo—disse che si chiamava \"un rotolo\" della stessa \"seta\"...\nLa \"seta\" è troppo preziosa, così ho seguito il modello che ci aveva fornito e ho cucito un \"hebao\" per ciascuno dei miei amici. Alla festa di compleanno di quest'anno, preparerò altri \"hebao\" per tutti... Custode, ti piacerebbe unirti a noi se hai tempo?\nSe sei troppo impegnato, chiederò a Brown di consegnare l'hebao nel tuo dormitorio.\n\nAigis"
   },
   Mail_123548_Name = {
-    Text = "Dama Misteriosa"
+    Text = "Dama Misteriosa..."
   },
   Mail_123548_Sender = {Text = "Aigis"},
   Mail_123549_Desc = {
@@ -243,15 +245,6 @@ local Text_Mail = readonly({
     Text = "VUOI QUALCUNO MORTO?"
   },
   Mail_123644_Sender = {Text = "Helot"},
-  Mail_124059_Desc = {
-    Text = "Caro Custode:\nL'evento \"Sacrificio abissale: Replica\" è terminato. Le rimanenti \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\" saranno convertiti al tasso di \"Buono Rosa* 40\" per oggetto. Ricordati di controllare le tue ricompense."
-  },
-  Mail_124059_Name = {
-    Text = "Valuta Sacrificio abissale convertita"
-  },
-  Mail_124059_Sender = {
-    Text = "Comitato dell'Università di Mythag"
-  },
   Mail_124290_Desc = {
     Text = "Custode:\n\nCome sai, la gioia è in realtà un'emozione piuttosto estranea per me.\nSpesso sento che il mondo ordinario è un clamore sulla superficie dell'acqua, e prima ancora di riuscire a integrarmi in esso, il mio appassire è già arrivato.\nA volte mi fa provare nostalgia, ma più spesso mi lascia disorientata e soffocata. Eppure, in giorni come oggi, per non rattristare la mamma e il papà, resisto con tutte le mie forze... fino a quando arriva il giorno della liberazione, fino a quando il Mare Profondo mi abbraccia.\nPensavo che solo le profondità dell'acqua fossero la mia vera casa. Tuttavia, Custode, grazie a te e alla presenza dei Mythag, persino qualcuna come me, che si sente fuori posto nel mondo ordinario, può iniziare a provare un certo calore genuino. Proprio come il sole bacia le foglie e i petali di una Ninfea mentre galleggia.\nAnche se è caotico, sento che è necessario mettere questi pensieri su carta e inviarteli; ti prego, perdona i miei capricci occasionali.\nSpero solo che tu sappia quanto è preziosa la spinta che mi hai dato nell'acqua che troppo presto era stata sepolta dalla desolazione.\nChe tu possa essere sempre nella gioia e nella pace.\n\nNymphaea"
   },
@@ -267,7 +260,7 @@ local Text_Mail = readonly({
   },
   Mail_124291_Sender = {Text = "\"Murphy\""},
   Mail_124292_Desc = {
-    Text = "Custode,\n\nSylvia mi ha detto che rivelare occasionalmente i miei bisogni alle persone più care aiuta ad alleviare la paura che mi segue costantemente. Non sono sicuro che funzioni, ma non c'è dubbio che oggi sia un buon momento. \nMi concederesti un desiderio? Posso darti tutte le scorte del laboratorio oggi. \nNo, non un sacchetto di chicchi di caffè. \nSebbene quella terrificante oscurità mi abbia portato via quasi tutti i miei affetti e mi perseguiti come un'ombra, tu l'hai sconfitta. \nCi hai permesso di vivere al sicuro a Mythag, o almeno finora abbiamo vissuto al sicuro a Mythag. \nÈ ora di liberarsi da questa malsana dipendenza dalla caffeina, Custode. Puoi dedicarmi un po' di tempo questa sera? \nSe sarai al mio fianco, forse riuscirò a trovare il coraggio di fare un breve pisolino in un posto dove la luce è meno abbondante, anche solo per un po'. \n\nWinkle, che desidera ricordare cosa si prova ad addormentarsi serenamente"
+    Text = "Custode,\n\nSylvia mi ha detto che rivelare occasionalmente i propri bisogni alle persone vicine aiuta ad alleviare la paura che mi perseguita costantemente. Non so se funzioni, ma non c'è dubbio che oggi sia il momento giusto.\nEsaudiresti un mio desiderio? Oggi posso darti tutte le provviste del laboratorio.\nNo, non un sacchetto di chicchi di caffè.\nSebbene quella terrificante oscurità mi abbia portato via quasi tutte le persone care e mi perseguiti come un'ombra, tu l'hai sconfitta.\nCi hai permesso di vivere al sicuro a Mythag, o almeno finora abbiamo vissuto al sicuro a Mythag.\nÈ giunto il momento di liberarsi da questa malsana dipendenza dalla caffeina, Custode. Puoi concedermi un po' di tempo questa sera?\nSe sarai al mio fianco, forse riuscirò a trovare il coraggio di fare un breve sonnellino in un luogo dove la luce è meno abbondante, anche solo per poco.\n\nWinkle, che desidera ricordare come ci si sente ad addormentarsi in pace"
   },
   Mail_124292_Name = {
     Text = "Desiderio..."
@@ -277,7 +270,7 @@ local Text_Mail = readonly({
     Text = "{Male=Mr.,Female=Miss} Custode,\n\nStamattina mi sono svegliata con un sogno. Ho richiamato alla mente con cura ogni dettaglio: la brezza gentile che soffiava sotto il caldo sole, rose e tulipani che ricoprivano l'intera distesa, mille gabbiani argentati che cantavano all'unisono con la gente festosa... Era da molto tempo che non mi ritrovavo in una scena così felice. Credo di essere stata forse nel maniero della mia infanzia, nella Casa dei Fiori di Colette, o in qualche parco della Cité... Ma quando mi sono voltata, ho visto quei magnifici edifici gotici di Mythag, e te, {Male=Mr.,Female=Miss} Custode. Stavi in piedi tra i fiori e la luce del sole, diventando il verso più meraviglioso di questa poesia. \nAmo profondamente la Cité, {Male=Mr.,Female=Miss} Custode. Eppure in quell'istante, ho capito all'improvviso che avevo iniziato ad abituarmi e a innamorarmi di ogni cosa qui, che esiste finalmente un luogo in questo mondo capace di rapire la mia anima ancor più della Cité. \nUn compleanno segna la fine di un periodo e l'inizio di un altro. In questo giorno in cui un nuovo anno ha inizio, mi chiedo se ci sarà quella persona nel giardino sul retro di Mythag, tra la luce del sole e le rose in fiore, disposta ad ascoltare la brezza insieme a me, qualcuno che cattura la mia anima e i miei sogni?\nHorla"
   },
   Mail_124293_Name = {
-    Text = "Sogno di Fiori e Poesia"
+    Text = "Sogno di Fiori e Poesia..."
   },
   Mail_124293_Sender = {Text = "Horla"},
   Mail_124294_Desc = {
@@ -335,7 +328,7 @@ local Text_Mail = readonly({
   Mail_124302_Desc = {
     Text = "Caro Custode:\n\nDal giorno in cui sono entrata a far parte di Mythag, una miriade di regole mi ha avviluppata. Vietato portare i servitori a passeggio nella sede, vietato calpestare i volti degli studenti nella piazza del campus, vietato organizzare orge nell'auditorium...\nQuei fastidiosi puristi di Mythag mi hanno ingabbiata, e questa non è la vita che una Regina di Isarawu dovrebbe condurre. Merito di godere di tutto ciò che mi spetta di diritto: vino inebriante, schiene morbide e i miei amati servitori... In questo giorno della mia nascita, in cui dovrei abbandonarmi liberamente ai piaceri, è naturale che tali pensieri affiorino.\nLa notte è fonda e la mia pazienza per le questioni futili si è esaurita. Non ti manderò in missione a mezzanotte, né ti chiederò di indovinare da solo. Ho bisogno che tu resti al mio fianco.\nVieni alla mia tenuta, ora, senza esitare, e liberati di ogni indumento e titolo superfluo.\nStanotte, e ogni notte a venire, mi appartieni.\n\nConsidera questo il tuo primo incarico permanente.\n\nWanda"
   },
-  Mail_124302_Name = {Text = "Regole"},
+  Mail_124302_Name = {Text = "Regole..."},
   Mail_124302_Sender = {Text = "Wanda"},
   Mail_124303_Desc = {
     Text = "Custode,\n\nTintura mi ha detto che ha in programma un viaggio interstellare dopo il suo concerto personale, finanziato con i proventi ricavati, e che vuole portarmi con sé. Ma... se andassi con lei, si distrarrebbe sicuramente a prendersi cura di me. Non voglio che la sua felicità venga compromessa per causa mia. \nAma così tanto la luce nella sua vita, rapita dalla miriade di colori e dai fiumi di stelle che scorrono in questo universo. Se mi portasse con sé, probabilmente non potrebbe cantare liberamente né ammirare ciò che desidera... \nQuindi... potresti aiutarmi a convincerla? Per favore, lascia che viaggi da sola, che vada su pianeti diversi per i suoi concerti e che abbracci tutti i paesaggi che tanto desidera... Oppure potresti prendere il mio posto in questo viaggio? Dopotutto, sia Tintura che io ti siamo molto grati e vogliamo ricambiare la tua gentilezza... Se fossi disposto/a... \nSolo, per favore, non dirle che è un mio desiderio. Non voglio essere un peso nel suo viaggio verso la libertà. \n\nFaint"
@@ -364,7 +357,7 @@ local Text_Mail = readonly({
   },
   Mail_124306_Sender = {Text = "Caecus"},
   Mail_124307_Desc = {
-    Text = "Custode,\n\nAscolta bene, stanotte a qualunque costo vieni con me a <Italic:quella pasticceria.>\nI vestiti per il travestimento ti sono già stati inviati, quindi assicurati, assolutamente, che nessuno ci riconosca!\nI dolci in edizione limitata di quel negozio sono in vendita, e quella spregevole versione di me spuntata dal nulla deve aver corrotto un sacco di gente, non possiamo farle sapere dove mi trovo.\nAnche se ha prenotato tutte le edizioni limitate di ogni pasticceria di Londinium per impedirmi di comprarle, beh... hehe.\nHo già segretamente preso accordi con lo chef di <Italic:quella pasticceria> per togliere dal menu il dolce migliore.\nHmph, oggi farò capire a quella tipa che certe cose non si possono ottenere solo con i soldi.\nA quel punto, ci intrufileremo silenziosamente dalla porta sul retro, apriremo la cassaforte con tripla serratura e prenderemo il meglio delle edizioni limitate.\nQuanto alla ricompensa, te ne darò <Del:un pezzo>, metà della torta!\nStanotte alle undici ti aspetterò nella stanza, devi venire, assolutamente! Hai capito?!\nDeve restare un segreto, altrimenti, se la notizia trapela e lei scopre dove siamo, sarà tutto rovinato!\n\nMurphy"
+    Text = "Cucciolo dell'OvestCustode,\nOriginariamente non avevo intenzione di scrivere di nuovo roba così sdolcinata, ma Aigis ha continuato a tormentarmi riguardo a non so quale significato commemorativo, insistendo che ti scrivessi questa lettera.\nPer il bene di Aigis, dirò qualche parola a malincuore. Beh, è passato un anno da quando sono qui. Nel complessivamente, sono soddisfatto dell'alloggio e del cibo della scuola, ma le lenzuola del dormitorio sono davvero troppo scivolose, e faccio fatica ad abituarmi a dormirci. Non trovi anche tu che solo le lenzuola di cotone grezzo siano comode per dormire?\nSe proprio dovessi trovare qualcosa da ridire, è che la cucina della mensa è troppo salutare. Anche se mi sento sazio dopo aver mangiato, ho sempre la sensazione di non avere sapore in bocca, il che è assolutamente incomparabile al cibo di strada!\nQuindi per la festa di compleanno di quest'anno, non ho intenzione di disturbare quegli chef. Lasciate che questo buongustaio guidi tutti nei vicoli misteriosi del Distretto Est per assaggiare le bancarelle che io e Brown raccomandiamo caldamente. Vi garantisco che rimarrete immediatamente conquistati dalle delizie di strada!\nNaturalmente, tutte le spese di oggi saranno a carico del Ragazzo del Distretto Ovest. Speranza che non ti dispiaccia?\n\nI tuoi compari,\nJenkin e Brown"
   },
   Mail_124307_Name = {
     Text = "Battaglia per la torta..."
@@ -457,7 +450,7 @@ local Text_Mail = readonly({
   Mail_124771_Desc = {
     Text = "Cucciolo di Mythag:\n\nAnche quest'anno sei intrappolato in quelle solite routine quotidiane ripetitive: cacciarti nei guai, salvare il mondo, fare amicizia, imparare cose nuove e continuare a fabbricare un'illusione di normalità.\nA quanto pare, anche se dovessi estrarre il cervello dal corpo e distaccare il tuo intelletto da una dimensione all'altra, ciò non influirebbe minimamente sul tuo correre qua e là e sul tuo affaccendarti in modo assurdamente divertente.\nÈ davvero tutto frenetico e rumoroso, caro piccolo cucciolo.\nNon credi a quei fatti; insisti nel prolungare la loro sofferenza, nel trascinare ancora un po' il processo di estinzione. Qual è il tuo scopo? Stai davvero fingendo di essere sciocco, o gli esseri umani possono essere veramente così sciocchi? Anche se ho effettivamente dissezionato gli strati corticali del tuo cervello, questi restano un mistero per me.\nCongratulazioni, mi hai davvero scosso; comincio davvero a dubitare: se osservarti mi procura una gioia così immensa, può ancora tutto essere considerato privo di significato?\nProprio come quelle cose prive di significato in cui eccelli, prega senza significato, non importa chi sia l'oggetto della tua preghiera.\nPrego che tu possa sempre confinarmi, piccolo cucciolo, così che sia tu che io possiamo trovare un po' di gioia in questo mondo privo di significato.\n\n\"Doll\""
   },
-  Mail_124771_Name = {Text = "Pregare"},
+  Mail_124771_Name = {Text = "Prega..."},
   Mail_124771_Sender = {
     Text = "Doll: Inferno"
   },
@@ -530,7 +523,7 @@ Chi uccide spesso sa
     Text = "Hannah Peaslee"
   },
   Mail_124794_Desc = {
-    Text = "Pallido Messaggero:\n\nCon l'avvicinarsi della Vigilia di Argentogelo, permettimi innanzitutto di porgerti i miei più sinceri auguri.\n\nL'ultima volta che ho fatto visita ai bambini dell'Orfanotrofio di Lillian, alcuni di loro mi hanno chiesto in segreto: 'Babbo Natale esiste davvero?'\nEro curioso di sapere perché la pensassero così; se ricordo bene, ogni bambino ha ricevuto un regalo da 'Babbo Natale' l'anno scorso. A quanto pare, i bambini mi hanno detto: 'Ho visto quell'uomo affascinante consegnare i regali alla Direttrice Diana, non assomigliava per niente a Babbo Natale!'\nSembra che Lord Dexter sia stato avvistato dai bambini mentre consegnava i regali, generando questi piccoli dubbi.\n\nPertanto, per la Vigilia di Argentogelo di quest'anno, ho preparato due costumi molto tradizionali da Babbo Natale. Vorrei invitare te, Pallido Messaggero, a giocare il ruolo di Babbo Natale insieme a me e consegnare i regali a questi bambini.\nSono certo che alcuni bambini sbirceranno con gli occhi socchiusi durante la notte, ricorderanno la nostra immagine in vesti e cappelli rossi, e poi racconteranno entusiasti a tutti nel Giorno di Babbo Natale: 'Ho visto Babbo Natale!'\n\nHo preparato anche un regalo speciale per te. Spero che ti piaccia.\nBuon Solstizio.\n\nSalvador"
+    Text = "Messaggero Pallido:\n\nCon l'avvicinarsi della Vigilia d'Argentogelo, permettimi innanzitutto di porgerti le mie più sincere benedizioni.\n\nL'ultima volta che ho fatto visita ai bambini della Workhouse di Lillian, alcuni di loro mi hanno chiesto in segreto: \"Babbo Natale esiste davvero?\".\nEro curioso di sapere perché la pensassero così; se ricordo bene, l'anno scorso ogni bambino ha ricevuto un regalo da \"Babbo Natale\". A quanto pare, i bambini mi hanno detto: \"Ho visto quell'uomo affascinante dare i regali alla matrona Diana, non sembrava affatto Babbo Natale!\".\nSembra che Lord Dexter sia stato avvistato dai bambini mentre consegnava i regali, suscitando questi piccoli dubbi.\n\nPertanto, per la Vigilia d'Argentogelo di quest'anno, ho preparato due tradizionali costumi da Babbo Natale. Vorrei invitarti, Messaggero Pallido, a giocare il ruolo di Babbo Natale insieme a me e a consegnare i regali a questi bambini.\nSono certo che alcuni bambini sbirceranno durante la notte, ricorderanno la nostra figura con abiti e cappelli rossi, e poi diranno con entusiasmo a tutti il Giorno di Babbo Natale: \"Ho visto Babbo Natale!\".\n\nHo anche preparato un regalo speciale per te. Spero che ti piaccia.\nBuon Solstizio.\n\nSalvador"
   },
   Mail_124794_Name = {
     Text = "Messaggero del Solstizio"
@@ -578,7 +571,7 @@ Chi uccide spesso sa
   },
   Mail_126935_Sender = {Text = "Golia"},
   Mail_126936_Desc = {
-    Text = "Caro Custode,\n\nSaluti.\nPer servire al meglio il corpo docente e gli studenti di Mythag, Erica ha effettuato un'automanutenzione e un aggiornamento di sistema alcuni giorni fa. Sei stato appositamente selezionato come valutatore per questo aggiornamento. La valutazione si svolgerà di persona e richiederà di verificare la funzionalità del Modulo Emotivo N. LY-S-761 appena installato nell'automa Erica. Il test dovrebbe durare circa 90 minuti; ti preghiamo di organizzarti di conseguenza per evitare conflitti di programma.\n\nCompiti di Valutazione:\n1. Intrattenere una conversazione aperta e approfondita con Erica per almeno 15 minuti sul tema del \"Compleanno\" per valutare l'ampiezza e la profondità della sua comprensione emotiva.\n2. Interagire con Erica in uno scenario simulato di \"Consegna di un Regalo\" per valutare l'accuratezza, la flessibilità e il livello di naturalezza del suo riconoscimento emotivo e delle sue risposte empatiche.\n3. Durante la seconda metà della sessione, menzionare intenzionalmente dettagli personali condivisi in precedenza da Erica (ad es., il suo atteggiamento o la sua percezione dei compleanni) per verificare se la sua memoria interattiva a lungo termine e le sue capacità associative funzionano correttamente.\n\nAl termine di quanto sopra, pronuncia la frase \"Erica, buon compleanno\" per concludere la valutazione. L'automa entrerà quindi automaticamente in modalità di caricamento dati.\nGrazie per la tua partecipazione. Al termine, Erica ti consegnerà uno speciale piccolo regalo. Ti preghiamo di continuare a supportare l'aggiornamento di Erica; la tua devotissima assistente, Erica, sarà sempre al tuo fianco.\n\nErica"
+    Text = "Gentile Custode,\n\nSaluti.\nPer offrire un servizio migliore al corpo docente e agli studenti di Mythag, qualche giorno fa Erica ha eseguito un'automanutenzione e un aggiornamento del sistema. Sei stato selezionato appositamente come valutatore di questo aggiornamento. La valutazione si svolgerà di persona e ti verrà richiesto di esaminare il funzionamento del nuovo Modulo emotivo n. LY-S-761 installato nell'automa Erica. Il test dovrebbe durare 90 minuti; ti preghiamo di organizzarti di conseguenza per evitare conflitti di programmazione.\n\nAttività di valutazione:\n1. Intrattieni con Erica una conversazione approfondita e a tema libero per almeno 15 minuti sull'argomento \"Compleanno\", per valutare l'ampiezza e la profondità della sua comprensione emotiva.\n2. Interagisci con Erica in uno scenario simulato di \"Fare un regalo\" per valutare l'accuratezza, la flessibilità e il grado di naturalezza del suo riconoscimento emotivo e delle sue risposte empatiche.\n3. Nella seconda metà della sessione, menziona intenzionalmente dettagli personali che Erica ha condiviso in precedenza (ad es. il suo atteggiamento o la sua percezione dei compleanni), per verificare che la sua memoria interattiva a lungo termine e le sue capacità associative funzionino normalmente.\n\nAl termine delle attività sopra indicate, dì: \"Erica, buon compleanno\" per concludere la valutazione. L'automa entrerà quindi automaticamente in modalità di caricamento dei dati.\nGrazie per la partecipazione. Al termine, Erica ti farà un piccolo regalo speciale. Continua a sostenere l'aggiornamento di Erica; la tua assistente più devota, Erica, sarà sempre al tuo fianco.\n\nErica"
   },
   Mail_126936_Name = {
     Text = "Valutazione Potenziamento di Nascita"
@@ -592,7 +585,7 @@ Chi uccide spesso sa
   },
   Mail_126937_Sender = {Text = "Lotan"},
   Mail_126938_Desc = {
-    Text = "Mio carissimo, amatissimo Padrone,\n\nAvete sentito? La residenza del sindaco ospita un ballo assolutamente stravagante stasera! Ogni gentiluomo e gentildonna in città farebbe follie per un invito.\nNaturalmente, essendo una cameriera, Karen non è esattamente nella lista degli invitati. Ma voi, il Custode dei Mythag—mio caro, adorato Padrone—meritate tutte le cose belle del mondo, incluso questo ballo!\nQuindi mi sono presa la libertà di accettare l'invito a nome vostro! Ho anche organizzato una carrozza e mi sono occupata di tutti i dettagli. Tutto quello che dovete fare è presentarvi con me alla tenuta del sindaco~\nIndosserò il mio vestito più elegante e i miei gioielli più scintillanti—tutti vedranno quanto è capace (e abbagliante!) la più grande cameriera del mondo! Vi renderò fiero di me!\nAh... quando leggerete questa lettera, dovrei già essere ad aspettarvi fuori dalla porta. La carrozza è qui, i servitori che consegnano il vostro nuovo abito e i vostri accessori sono pronti—ma c'è solo un piccolissimo problema... il pagamento non è ancora stato saldato...\nMa il mio più gentile, più dolce Padrone non si lascerà certo turbare da simili inezie, giusto? Il sindaco ci aspetta~\n\nLa vostra cameriera più carina e brillante,\nKaren"
+    Text = "Mio carissimo, amatissimo Padrone,\n\nHai sentito? Stasera alla villa del sindaco si terrà un ballo assolutamente sfarzoso! Ogni dama e gentiluomo in città muore dalla voglia di ricevere un invito.\nNaturalmente, in quanto cameriera, Karen non è esattamente sulla lista degli ospiti. Ma tu, il Custode di Mythag — mio caro, adorato Padrone — meriti tutte le cose più belle del mondo, compreso questo ballo!\nCosì ho preso l'iniziativa e ho accettato l'invito a tuo nome! Ho anche organizzato una carrozza e pensato a ogni singolo dettaglio. Tutto ciò che devi fare è presentarti insieme a me alla tenuta del sindaco~\nIndosserò il mio vestito più bello e i miei gioielli più splendenti: tutti vedranno quanto sia capace (e sfolgorante!) la cameriera migliore del mondo! Ti renderò fiero!\nAh... quando leggerai questa lettera, dovrei già essere ad attenderti fuori dalla tua porta. La carrozza è qui, i servitori pronti a consegnare il tuo nuovo abito e gli accessori... c'è solo un piccolissimo problema... il pagamento non è ancora stato saldato...\nMa il mio padrone più gentile e dolce non si lascerebbe mai turbare da simili inezie, vero? Il sindaco ci sta aspettando~\n\nLa tua cameriera più carina e brillante,\nKaren"
   },
   Mail_126938_Name = {
     Text = "Il Gran Ballo"
@@ -606,14 +599,14 @@ Chi uccide spesso sa
   },
   Mail_126940_Sender = {Text = "Aurita"},
   Mail_126941_Desc = {
-    Text = "Custode,\n\nGrazie per aver camminato con me lungo la riva nelle prime ore di oggi. Il fragore delle onde, il cielo stellato luminoso—mi hanno donato pace e mi hanno ricordato... cose di molto, molto tempo fa.\nAllora, all'equipaggio era proibito parlare con me, quindi per la maggior parte del tempo potevo solo contemplare il mare in continuo mutamento e i gabbiani che volteggiavano in alto. Quando i marinai osservavano quegli uccelli volare, inconsciamente esprimevano desideri rivolti a me.\nA volte desideravano diventare uccelli e volare a casa, tornare al fianco dei loro cari; a volte pregavano che il viaggio finisse presto così da poter scambiare il carico con ricchezze; a volte sognavano storie d'amore, o di incontrare una sirena o una creatura marina delle leggende...\nMa per quanto vari fossero i desideri, a mezzanotte diventavano tutti uguali: il desiderio di un sonno tranquillo. In quei momenti, esaudivo le loro preghiere—addolcendo il vento, placando le onde.\nQuindi, Custode, se fai fatica a dormire, ti prego, non vagare da solo lungo la riva all'alba. Vieni a cercare me, invece.\nVoglio condividere i tuoi fardelli, essere utile. E in questo momento, concederti un sonno tranquillo è ciò che posso fare.\nQuesto è anche... il \"desiderio\" che ho espresso in questo giorno speciale.\n\nCeleste"
+    Text = "Custode,\n\ngrazie per aver camminato con me lungo la riva nelle prime ore di oggi. Lo scroscio delle onde, il cielo stellato e luminoso... mi hanno portato pace e mi hanno ricordato... cose di tanto, tanto tempo fa.\nAllora all'equipaggio era proibito parlarmi, quindi per la maggior parte del tempo potevo solo contemplare il mare in continuo mutamento e gli uccelli marini che volteggiavano sopra la mia testa. Quando i marinai guardavano quegli uccelli volare, esprimevano inconsciamente desideri rivolti a me.\nA volte desideravano diventare uccelli e volare a casa, per tornare al fianco della persona amata; a volte pregavano che il viaggio finisse presto per poter scambiare il carico con grandi ricchezze; a volte sognavano il romanticismo, o di incontrare una sirena della leggenda...\nMa per quanto variegati fossero i desideri, a mezzanotte diventavano tutti lo stesso: il desiderio di un sonno sereno. In quei momenti, esaudivo le loro preghiere, calmando il vento e addolcendo le onde.\nQuindi, Custode, se hai difficoltà a dormire, ti prego di non vagare sulla riva in solitudine all'alba. Vieni invece a cercarmi.\nVoglio condividere i tuoi fardelli, esserti utile. E in questo momento, concederti un sonno sereno è ciò che posso fare.\nQuesto è anche... il \"desiderio\" che ho espresso in questo giorno speciale.\n\nCeleste"
   },
   Mail_126941_Name = {
     Text = "Ti auguro un sonno sereno"
   },
   Mail_126941_Sender = {Text = "Celeste"},
   Mail_126942_Desc = {
-    Text = "Al Custode dell'Università di Mythag, mio saggio e benevolo signore,\n\nSaluti!\nHo esitato a lungo prima di scrivere queste righe, ma l'onestà è una virtù che ogni cavaliere deve rispettare. In quanto vostro cavaliere giurato, vi devo lealtà assoluta senza nulla di celato, perciò devo dirvi la verità.\nNel giorno del mio compleanno, mio signore, vi chiedo umilmente di venire nella mia stanza e leggermi una storia della buonanotte.\nVi prego, concedetemi... di avvicinarmi a voi e addormentarmi cullato da quei racconti onirici e meravigliosi che sapete narrare.\nA dire il vero, questo era uno dei miei desideri d'infanzia. Ma l'addestramento cavalleresco non ammette ozio, e da tempo ho superato l'età per simili cose, così ho seppellito quel desiderio nel profondo del cuore senza mai parlarne. Ma voi... mio signore, voi siete diverso. Non desidero nascondervi nulla.\nMio signore, se ritenete che ciò sia inappropriato, vi prego di dirmelo apertamente. Non parlerò mai più di una richiesta tanto ardita e raddoppierò invece i miei sforzi nell'addestramento.\nIn attesa di una vostra risposta.\n\nOgier"
+    Text = "Al Custode dell'Università di Mythag, mio saggio e benevolo signore,\n\nsaluti!\nHo esitato a lungo prima di scrivere queste righe, ma l'onestà è una virtù che ogni cavaliere deve sostenere. In quanto vostro cavaliere giurato, devo offrirvi assoluta lealtà senza nascondere nulla, quindi devo dirvi la verità.\nPer il mio compleanno, mio signore, vi chiedo umilmente di venire nella mia stanza a leggermi una favola della buonanotte.\nVi prego di permettermi... di rannicchiarmi vicino a voi e addormentarmi tra quelle splendide storie da sogno che raccontate.\nA dire il vero, questo era uno dei desideri della mia infanzia. Ma l'addestramento da cavaliere non concede ozio, e ho superato da tempo l'età per simili cose, così ho sepolto questo desiderio nel profondo senza parlarne mai. Ma voi... mio signore, voi siete diverso. Non desidero nascondervi nulla.\nMio signore, se ritenete ciò sconveniente, vi prego di dirmelo apertamente. Non farò mai più una richiesta così presuntuosa e raddoppierò invece i miei sforzi nell'addestramento.\nIn attesa di una vostra risposta.\n\nOgier"
   },
   Mail_126942_Name = {
     Text = "La richiesta di un Cavaliere"
@@ -630,11 +623,11 @@ Chi uccide spesso sa
     Text = "Custode,\n\nQualche giorno fa, hai detto che volevi esprimere un desiderio durante una pioggia di meteore, così ho organizzato appositamente questo viaggio. Grazie per aver accettato il mio invito. Come concordato, ti aspetterò puntuale sulla riva.\nStai tranquillo/a: sarà un breve viaggio. Ho esplorato a fondo le acque circostanti e ti guiderò in sicurezza fino al punto in cui cadono le meteore. Ti aiuterò a recuperare un meteorite.\nIn questo modo, potrai toccare una stella caduta con le tue mani ed esprimere il tuo desiderio a distanza così ravvicinata. Sicuramente una stella così vicina sentirà il desiderio del tuo cuore e lo esaudirà! Essere colui che ti guida a esprimere quel desiderio è una delle cose più speciali che abbia mai fatto. Mi sento profondamente onorato.\nGrazie ancora per avermi dato una nuova \"missione di navigazione\" in questo giorno speciale. Mi raccomando, vieni puntuale: ti aspetterò.\n\nCorposant"
   },
   Mail_126944_Name = {
-    Text = "Un Desiderio a Portata di Mano"
+    Text = "Un desiderio a portata di mano"
   },
   Mail_126944_Sender = {Text = "Corposant"},
   Mail_129637_Desc = {
-    Text = "Saluti.\n\nNon ricordo quante volte sono passata davanti alle aiuole dietro il campanile, ma una volta mi è capitato di notare il roseto al loro interno.\n\nDa allora, ho percorso questo sentiero molte volte — attraverso momenti in cui la Pozza Nera ribolliva d'inquietudine, attraverso ore di morte e scontro, e attraverso il mutare delle maree temporali. Eppure le rose restavano lì, fredde e silenziose, come sono sempre state.\n\nQuesta vista ha risvegliato un ricordo che non mi appartiene: un mazzo di rose che Ramona desiderava donarti. Per questo motivo, ho provato un lieve senso di pace.\n\nSebbene siamo separati dalle dimensioni, ho sempre creduto che, qualunque difficoltà tu debba affrontare, tu e quella \"Ramona\" rimarrete sempre calmi e impavidi, trovando un modo per spezzare lo stallo.\n\nDopotutto, non importa come cambi il mondo, le rose sbocciano sempre quando è il loro momento.\n\n\"Ramona\""
+    Text = "Saluti.\n\nNon ricordo quante volte sia passata davanti alle aiuole dietro la torre campanaria, ma una volta mi è capitato di notare il roseto al loro interno.\n\nDa allora, ho percorso questo sentiero molte volte: nei momenti in cui il Black Pool ribolliva d'inquietudine, nelle ore di morte e di scontro, e attraverso il mutare delle maree temporali. Eppure le rose se ne stavano lì, fredde e silenziose, come sono sempre state.\n\nQuesta vista ha risvegliato un ricordo che non mi appartiene: un mazzo di rose che Ramona desiderava donarti. Per questa ragione, ho avvertito un lieve senso di pace.\n\nSebbene siamo separate da diverse dimensioni, ho sempre creduto che, a prescindere dalle avversità che affronterai, tu e quella \"Ramona\" rimarrete sempre calmi e impavidi, trovando un modo per spezzare lo stallo.\n\nDopotutto, a prescindere da come cambi il mondo, le rose sbocciano sempre a tempo debito.\n\n\"Ramona\""
   },
   Mail_129637_Name = {
     Text = "Giardino di Rose..."
@@ -798,14 +791,14 @@ Gentile Custode:
   Mail_134067_Name = {
     Text = "Una passeggiata…"
   },
-  Mail_134067_Sender = {Text = "Shaye"},
+  Mail_134067_Sender = {Text = "Saya"},
   Mail_134068_Desc = {
-    Text = "Custode dei Segreti:\n\nSento che oggi è un giorno speciale. Eppure i contorni dei miei ricordi restano così sfocati.\nSolo il nome \"Saya\" riesce a malapena a tenermi legata a questo luogo.\n\nQuesta sensazione non è solitudine, né tristezza, non è un'emozione così vivida.\nSe proprio dovessi dare un nome a ciò che provo... probabilmente sarebbe \"vuoto\".\nNon c'è nulla, solo un tempo infinitamente limpido, trasparente e silenzioso.\n\nSe un giorno i semi di soffione, trasportati dal vento,\ncadessero semplicemente candidi e silenziosi in ogni angolo di questo mondo...\nAllora, forse, riuscirei finalmente a sentire che questo mondo è \"speciale\".\n\nIn quel momento, la nebbia grigia che avvolge Londinium, il rosso ardente del cielo al tramonto, e quel cielo che contemplavi sempre dalla piazza della scuola, tutto verrebbe ricoperto dai soffioni, tingendosi di un bianco puro. Del colore che mi appartiene.\n\nPerciò... se volessi donarmi qualcosa,\nnon serve che sia un regalo, basta solo un \"ricordo\".\n\nIo, nel mondo candido dove i soffioni sbocciano,\nattendo in silenzio l'arrivo di quel momento.\n\nQuando un giorno alzerai di nuovo lo sguardo al cielo nella piazza di Misagr,\nti prego, sovrapponi quel filo di lanugine bianca che sfiora il bordo del tuo campo visivo\nalla figura di me che un tempo ha parlato con te.\n\nSaya"
+    Text = "Sento che oggi è un giorno speciale. Ma i contorni dei miei ricordi sono ancora così sfocati.\nSolo il nome \"Saya\" mi tiene a malapena legata a questo luogo.\n\nQuesta sensazione non è solitudine, né tristezza — niente di così vivido. Se dovessi darle un nome... probabilmente sarebbe \"vuoto\".\nUn nulla assoluto. Infinitamente limpido e trasparente. Un tranquillo trascorrere del tempo.\n\nSe un giorno i semi di soffione portati dal vento scendessero, candidi e silenziosi, in ogni angolo di questo mondo... allora forse potrei finalmente percepire che questo mondo è \"speciale\".\n\nLa nebbia grigia che avvolge Londinium, le nuvole rosso fuoco che bruciano al tramonto, il cielo che guardavi sempre dalla piazza della scuola... tutto ricoperto di soffioni, diventato di un bianco puro. Diventato di un colore che mi appartiene.\n\nQuindi... se volessi darmi qualcosa, non è necessario che sia un regalo. Basterebbe solo un \"ricordo\".\n\nIo, in questo mondo candido dove fioriscono i soffioni, sto semplicemente, silenziosamente attendendo l'arrivo di quel momento.\n\nQuando un giorno guarderai di nuovo il cielo dalla piazza,\nti prego, fa' che quel ciuffo di lanugine bianca che sfiora il limite del tuo sguardo si sovrapponga, anche solo un poco, alla figura di me che una volta ti parlava."
   },
   Mail_134068_Name = {
     Text = "La promessa del soffione…"
   },
-  Mail_134068_Sender = {Text = "Shaye"},
+  Mail_134068_Sender = {Text = "Saya"},
   Mail_139809_Desc = {
     Text = "Caro Custode:\n        Grazie per il tuo supporto e riconoscimento di [Ere Oblivion's Dawn]. Al fine di offrire ai Custodi una migliore esperienza di gioco all'Università di Mythag, ti invitiamo sinceramente a compilare il seguente questionario di valutazione dell'esperienza. Come segno di apprezzamento per la tua collaborazione, abbiamo preparato Argento × 200 come ricompensa, che potrà essere riscossa al completamento del questionario. La scadenza del sondaggio è il 16 maggio alle 9:00. Assicurati di compilarlo in tempo.\n        <SurveyLink:[Clicca qui per compilare]>\n        Prenderemo attentamente in considerazione i suggerimenti di ogni Custode, e il tuo feedback contribuirà sicuramente a rendere l'Università di Mythag sempre migliore!\n        —Che la Chiave d'argento illumini il tuo cammino."
   },
@@ -956,7 +949,7 @@ Gentile Custode:
     Text = "Il tuo caro \"zio\""
   },
   Mail_143935_Desc = {
-    Text = "Stimato Custode:\nL'evento \"Suggested Translation\" è terminato. I tuoi \"Suggested Translation\", \"Suggested Translation\" e \"Suggested Translation\" rimanenti sono stati convertiti al tasso di 1 oggetto = \"Rosa dorata\" × 40. Ricordati di controllare e raccoglierli."
+    Text = "Gentile Custode:\nL'attività \"Testo temporaneo\" è terminata. I \"testi temporanei\" rimanenti del Custode saranno convertiti al tasso di 40 Rosa dorata per ciascuno. Ricordati di riscuoterli."
   },
   Mail_143935_Name = {
     Text = "Riciclo Testo Temporaneo"
@@ -980,24 +973,6 @@ Gentile Custode:
     Text = "Recupero Conchiglie della riviera"
   },
   Mail_145468_Sender = {
-    Text = "Comitato dell'Università di Mythag"
-  },
-  Mail_146401_Desc = {
-    Text = "I calendari sono un'invenzione tediosa. Nessun giorno differisce dall'altro—oggi incluso.\nSecondo il tuo calendario, oggi è il giorno in cui sono nata. Anche se \"nata\" è a malapena la parola giusta per me. Sono un frammento strappato dal caos, una lama forgiata e affilata attraverso innumerevoli battaglie. Nessun grembo mi ha creata; sono stata plasmata da ogni avversario che abbia mai incrociato la spada con me. E tu—\ntu sei il più importante di tutti.\nLa tua gente tiene in grande considerazione giorni come questo. Banchetti, doni, auguri—non ne ho bisogno.\nHo bisogno solo di una battaglia.\nHai fatto cose straordinarie, in questi ultimi giorni. Ma so che ciò che hai mostrato è ben lontano dal tuo limite.\nAll'imbrunire di oggi, al campo di addestramento. Porta la tua arma; ti starò aspettando. Dimentica vittoria o sconfitta, vita o morte. Lo scontro senza riserve delle nostre lame è l'unico dono che desidero.\nMostrami di cosa è veramente capace un frammento di @4.\nPenso che mi sorprenderai, mio \"avversario\"."
-  },
-  Mail_146401_Name = {
-    Text = "La Mia Unica Aspettativa"
-  },
-  Mail_146401_Sender = {
-    Text = "Lotan: Cetarcon"
-  },
-  Mail_146873_Desc = {
-    Text = "Stimato Custode:\nL'evento \"Suggested Translation\" è terminato. I tuoi \"Suggested Translation\", \"Suggested Translation\" e \"Suggested Translation\" rimanenti sono stati convertiti al tasso di 1 oggetto = \"Rosa dorata\" × 40. Ricordati di controllare e raccoglierli."
-  },
-  Mail_146873_Name = {
-    Text = "Riciclo Testo Temporaneo"
-  },
-  Mail_146873_Sender = {
     Text = "Comitato dell'Università di Mythag"
   },
   Mail_147081_Desc = {
@@ -1121,8 +1096,17 @@ Gentile Custode:
     Text = "☆☆☆Email con Super Premi☆☆☆"
   },
   Mail_148515_Sender = {Text = "Caraboo"},
+  Mail_148959_Desc = {
+    Text = "Gentile Custode:\nL'evento \"Se la gloria dovesse svanire\" è terminato. Le Medaglie antiche rimanenti sono state convertite al tasso di \"Rosa dorata\" × 40 ciascuna. Ricordati di controllare le tue ricompense."
+  },
+  Mail_148959_Name = {
+    Text = "Conversione Medaglie antiche"
+  },
+  Mail_148959_Sender = {
+    Text = "Comitato dell'Università di Mythag"
+  },
   Mail_149949_Desc = {
-    Text = "Questa lettera ha circolato diecimila volte tra i regni dei vivi e dei morti. NON CANCELLARLA!\n\nNella quindicesima notte del settimo mese, il cancello dei fantasmi si spalanca, il vento freddo si alza, e le anime erranti tornano a casa.\nSono ███ della Città di Hu nell'antico Impero di Panlong—Yizhi Yè, artigiano dello Zhizha, piegatore di effigi di carta e offerte votive per i defunti, al vostro servizio!\n\nPer decreto del Festival dei Fantasmi dello Zhongyuan, recando il talismano-scritto evocatore di anime, poso questa maledizione su di te stanotte. Chiunque posi gli occhi su queste parole: la tua anima sarà iscritta nel registro, il tuo nome è già vergato sul libro mastro.\n\nE se non verrà trasmessa a cinquanta anime del mondo dei vivi prima dell'Ora di Zi, quando la notte vira a mezzanotte, tu certamente—\n\n...i tuoi documenti si corromperanno un attimo prima di essere salvati...\n...il tuo tè boba avrà per sempre tre perle in meno...\n...il tuo Comunicatore con Nucleo d'Argento rimarrà all'1% di batteria per tutta l'eternità—caricalo quanto vuoi, non si ricaricherà mai...\n\nSii un bravo bambino e fa' come ti viene detto: la maledizione si scioglierà da sola, il talismano brucerà se stesso in cenere, nessuno spirito vendicativo ti seguirà i passi, e la tua lampada della vita continuerà ad ardere.\n\nINOLTRALO!! ORA!!!"
+    Text = "Questa lettera ha circolato diecimila volte tra i regni dei vivi e dei morti. NON CANCELLARLA!\n\nNella quindicesima notte del settimo mese, il cancello dei fantasmi si spalanca, il vento freddo si leva, e le anime erranti tornano a casa.\nSono ███ di Hu City nell'antico Impero di Panlong—Yizhi Yè, artigiano dello Zhizha, piegatore di effigi di carta e offerte votive per i defunti, al vostro servizio!\n\nPer decreto del Festival dei Fantasmi dello Zhongyuan, recando con me il talismano-scritto evocatore di anime, poso questa maledizione su di te questa notte. Chiunque posi gli occhi su queste parole: la tua anima sarà iscritta nel registro, il tuo nome è già vergato nel libro mastro.\n\nE se non verrà trasmessa a cinquanta anime del mondo dei vivi prima dell'Ora di Zi, quando la notte volge a mezzanotte, tu con tutta certezza—\n\n...i tuoi documenti si corromperanno un istante prima di essere salvati...\n...il tuo tè boba avrà per sempre tre perle in meno...\n...il tuo Comunicatore con Nucleo d'Argento resterà all'1% di batteria per tutta l'eternità—caricalo quanto vuoi, non si ricaricherà mai...\n\nSii un bravo bambino e fa' come ti viene detto: la maledizione si scioglierà da sola, il talismano brucerà se stesso in cenere, nessuno spirito vendicativo ti seguirà i passi, e la tua lampada della vita continuerà ad ardere all'infinito.\n\nINOLTRALA!! ADESSO!!!"
   },
   Mail_149949_Name = {
     Text = "CANCELLA QUESTO, E TU..."
@@ -1137,8 +1121,91 @@ Gentile Custode:
   Mail_149985_Sender = {
     Text = "Genesi: Ogier"
   },
+  Mail_151333_Desc = {
+    Text = "Gentile Custode:\nL'evento \"Il Richiamo della Grande Zucca: Replica\" è terminato. Gli oggetti della lotteria rimanenti, \"Caramella di Zucca Spettrale\", saranno convertiti al tasso di \"Argento primordiale donato × 60\" per oggetto. Controlla le tue ricompense, Custode."
+  },
+  Mail_151333_Name = {
+    Text = "Recupero Caramella di zucca bizzarra"
+  },
+  Mail_151333_Sender = {
+    Text = "Comitato dell'Università di Mythag"
+  },
+  Mail_151486_Desc = {
+    Text = "Caro Custode:\nL'evento \"Sacrificio abissale: Replica\" è terminato. Le rimanenti \"Lacrime del Sacrificatore\", \"Sangue del Sacrificatore\" e \"Midollo del Sacrificatore\" saranno convertiti al tasso di \"Buono Rosa* 40\" per oggetto. Ricordati di controllare le tue ricompense."
+  },
+  Mail_151486_Name = {
+    Text = "Valuta Sacrificio abissale convertita"
+  },
+  Mail_151486_Sender = {
+    Text = "Comitato dell'Università di Mythag"
+  },
+  Mail_151908_Desc = {
+    Text = "Gentile Custode:\n\"E poi non ne rimase nessuno\" è Terminato. I Gettone Rospo Crudele, Gettone Rospo Pallido e Gettone Belle Rospo rimanenti del Custode verranno convertiti in ragione di 40 Rosa dorata per ciascun gettone. Si prega il Custode di ritirare la ricompensa."
+  },
+  Mail_151908_Name = {
+    Text = "Recupero dei gettoni del rospo"
+  },
+  Mail_151908_Sender = {
+    Text = "Comitato dell'Università di Mythag"
+  },
+  Mail_152217_Desc = {
+    Text = "Mio carissimo Piccolo Gelsomino,\nLa luna piena è tornata di nuovo. Nella mia terra natia, nessun'altra luna dell'anno è come questa.\nLa gente dell'Impero Panlong crede che la luna sia al suo massimo splendore in questa notte. Per quanto lontano abbiano vagato, tutti intraprendono il lungo viaggio di ritorno dalle proprie famiglie.\nUn tempo era una terra davvero meravigliosa. Ascoltavano il vento, la pioggia, ogni presagio dei cieli. Credevano che ogni cosa possedesse uno spirito. Nelle loro storie, una peonia in fiore, un dipinto antico divenuto immortale, un serpente vissuto per decine di migliaia di anni avrebbero attraversato le immense distanze tra cielo e terra per venire a sussurrare loro parole d'amore.\nLa gente di Panlong non avrebbe mai accettato che la persona amata fosse introvabile. Avrebbe cercato nei cieli più alti e negli inferi più profondi; avrebbe cercato l'immortalità o la rinascita; si sarebbe trasformata in farfalle, o in coppie di anatre mandarine, o in alberi che crescono lentamente l'uno nell'abbraccio dell'altro: avrebbe fatto qualsiasi cosa pur di restare insieme per sempre.\nIn passato non riuscivo a comprendere fino in fondo un tale anelito... <Italic:Così luminosa la luna... eppure, anche al suo culmine, è destinata a calare.>\nLa cosa più bella della luna è che, quando è al suo massimo, è già sul punto di calare. Senza l'addio, non ci sarebbe gioia nel ricongiungimento. È il lungo dolore della separazione a rendere così dolci quei brevi momenti insieme.\nAmanti di ieri o di oggi... alla fine, le persone si somigliano tutte in modo così stancante.\nSenza la sofferenza, cosa renderebbe prezioso l'amore?\nEppure, ciò che desidero adesso è... <Italic:Così luminosa la luna... proprio come brillava in questo periodo lo scorso anno.>\nAmanti, familiari, amici più cari... nell'Impero Panlong insistiamo nel non separarci mai da coloro che amiamo, vita dopo vita, per tutta l'eternità. Siamo fatti semplicemente così.\nE così ho preso la penna per scriverti questa benedizione. Quanto a cosa, esattamente, io stia desiderando...\nEheh...\nPiccolo Gelsomino, hai sempre avuto l'intuito più brillante di tutti. Di sicuro saprai leggere tra le righe, no?\nMa non temere. Non c'è bisogno di disturbare la miriade di dei e Buddha dell'Oriente, o qualsiasi salvatore abbiate in Occidente. Ci penserò io a far sì che io e il mio Piccolo Gelsomino non ci separiamo mai, in questa vita e in tutte quelle a venire.\nP.S.\nI dolci in queste terre straniere hanno sempre un sapore un po' strano. Stanotte, nella Terra Senza Sogni, porterò al mio Piccolo Gelsomino dei dolcetti... più interessanti.\n\"Qian Shan\""
+  },
+  Mail_152217_Name = {
+    Text = "In occasione delle feste"
+  },
+  Mail_152217_Sender = {
+    Text = "\"Qian Shan\""
+  },
+  Mail_152221_Desc = {
+    Text = "Caramelle, caramelle, caramelle, caramelle, caramelle!\nBlub~ Oggi è Ognissanti! Caramelle! Dalle ad Aurita!\nDolcetto o scherzetto~ Blub blub~\nFai presto, fai presto, dai tutti i dolciumi ad Aurita~\nAltrimenti Aurita continuerà a fare bolle al tuo fianco: blub blub blub blub—\nTi prego ti prego ti preeeego~"
+  },
+  Mail_152221_Name = {
+    Text = "Dolcetto o... o..."
+  },
+  Mail_152221_Sender = {Text = "Aurita"},
+  Mail_152222_Desc = {
+    Text = "Oggi è il Passaggio del Solstizio.\nSo che in questo giorno voi mortali vi riunite con i vostri familiari attorno al focolare, condividendo zuppe calde e dolci.\nChe scena commovente! Ne sono quasi toccata...\nPurtroppo, considerando la sfortunata dipartita dei miei precedenti mariti, un simile calore familiare risulta un po' complicato per me.\nPertanto, ti invito formalmente al mio castello per trascorrere insieme il Passaggio del Solstizio.\nNel caso temessi che accettare il mio invito significhi trascurare gli altri tuoi amici... non temere! Ho già fatto \"invitare\" Ramona, William e gli altri, che ora sono comodamente sistemati nel salone dei banchetti.\nSe poi loro ne siano felici o meno... ah, una bazzecola a cui non vale la pena badare.\nIl vino è caldo, le pietanze sono pronte. Mancano quarantacinque minuti all'inizio del banchetto.\nQuarantaquattro minuti.\nArrivare in ritardo sarebbe davvero scortese."
+  },
+  Mail_152222_Name = {
+    Text = "Un invito misterioso..."
+  },
+  Mail_152222_Sender = {Text = "Wanda"},
+  Mail_152323_Desc = {
+    Text = "I calendari sono un'invenzione noiosa. Nessun giorno è diverso dall'altro — oggi compreso.\nSecondo il tuo calendario, oggi è il giorno in cui sono nato. Sebbene \"nato\" sia a malapena il termine adatto a me. Sono un frammento strappato al caos, una lama forgiata e affilata attraverso innumerevoli battaglie. Nessun grembo mi ha creato; sono stato plasmato da ogni avversario che abbia mai incrociato le armi con me. E tu —\ntu sei il più fondamentale tra tutti loro.\nLa tua specie tiene molto a giorni come questo. Banchetti, regali, auguri... non ho bisogno di nulla di tutto ciò.\nHo bisogno soltanto di una battaglia.\nHai compiuto gesta straordinarie in questi ultimi giorni. Ma so bene che ciò che hai mostrato è ben lontano dal tuo limite.\nOggi al crepuscolo, al campo d'addestramento. Porta la tua arma; ti aspetterò. Dimentica vittoria o sconfitta, vita o morte. Il nostro scontro di lame senza riserve è l'unico dono che desidero.\nMostrami di cosa sia veramente capace un frammento di @4.\nCredo proprio che saprai sorprendermi, mio \"avversario\"."
+  },
+  Mail_152323_Name = {
+    Text = "La mia unica aspettativa"
+  },
+  Mail_152323_Sender = {Text = "Vivian"},
+  Mail_152324_Desc = {
+    Text = "Custode:\n\nTanto tempo fa, in questo giorno di ogni anno, l'intero ducato organizzava festeggiamenti per celebrare la festa della principessa. Da bambina, sedevo in cima a un carro altissimo, ascoltando le acclamazioni dei sudditi. Quelle parole traboccavano di un ardente affetto per me e di elogi esagerati, molti dei quali non corrispondevano a ciò che ero davvero da fanciulla.\nA quel tempo mi sentivo persino un po' stanca: stanca di far fronte a tutte quelle lodi sperticate, stanca di soddisfare le aspettative che l'intero ducato riponeva nella principessa.\nRipensandoci ora, ero davvero arrogante allora, al punto da credere che quell'affetto immotivato fosse qualcosa di naturale e inalienabile.\nFinché le voci sulla Maledizione della principessa strega non si diffusero in tutto il ducato: l'affetto si trasformò in Paura, le lodi divennero imprecazioni, e poi la guerra e la morte ridussero il ducato in cenere.\nSolo allora compresi che non era qualcosa che mi spettasse per diritto di nascita, bensì il frutto della benevolenza non ancora inaridita della gente.\nPer questo, la cerimonia di compleanno che tutti a Mythag hanno preparato per me, ricreando quel momento dei miei ricordi, è anch'essa una manifestazione di tale benevolenza.\nSe possibile, spero che anche tu possa unirti a questo corteo di benevolenza. Perché momenti come questi, immersi in una Gioia effimera, una volta perduti non torneranno mai più.\n\nVivian"
+  },
+  Mail_152324_Name = {Text = "Corteo…"},
+  Mail_152324_Sender = {Text = "Vivian"},
+  Mail_153045_Desc = {
+    Text = "Gentile Custode:\nL'evento \"Lato Oscuro della Tela: Replica\" è terminato. I rimanenti \"Colore della Verità\", \"Colore dei Sogni\" e \"Colore della Follia\" verranno convertiti al tasso di \"Rosa dorata* 40\" per ciascun oggetto. Ricordati di controllare le tue ricompense."
+  },
+  Mail_153045_Name = {
+    Text = "Recupero tintura"
+  },
+  Mail_153045_Sender = {
+    Text = "Comitato dell'Università di Mythag"
+  },
+  Mail_153913_Desc = {
+    Text = "Gentile Custode:\nL'attività \"Testo temporaneo\" è terminata. I \"testi temporanei\" rimanenti del Custode saranno convertiti al tasso di 40 Rosa dorata per ciascuno. Ricordati di riscuoterli."
+  },
+  Mail_153913_Name = {
+    Text = "Riciclo Testo Temporaneo"
+  },
+  Mail_153913_Sender = {
+    Text = "Comitato dell'Università di Mythag"
+  },
   Mail_18019_Desc = {
-    Text = "Gentile Custode,\nIl sistema ha rilevato un'azione di rimborso sull'account corrente. Il team di produzione ha detratto la valuta virtuale corrispondente al tuo ordine di rimborso il {s1}. Se il saldo mostra un valore negativo dopo la detrazione, è necessario ripristinarlo a un importo positivo prima di poter riprendere l'utilizzo normale.\nIn caso di domande, contatta il servizio clienti."
+    Text = [[
+Gentile Custode,
+il sistema ha rilevato un'operazione di rimborso sull'account corrente. Il team di produzione ha detratto la valuta virtuale corrispondente al tuo ordine di rimborso il {s1}. Se il saldo mostra un valore negativo dopo la detrazione, deve essere riportato a un importo positivo prima del normale utilizzo.
+In caso di domande, contatta il servizio clienti.]]
   },
   Mail_18019_Name = {
     Text = "Avviso di elaborazione rimborso"
@@ -1264,7 +1331,7 @@ Gentile Custode:
   },
   Mail_21460_Sender = {Text = "Daffodil"},
   Mail_21461_Desc = {
-    Text = "Quando fui portata via dalla mia famiglia, la mia madre adottiva... la moglie del Governatore frantumò il coccio di ceramica su cui erano incise le informazioni sulla mia nascita, distruggendo il mio passato di Tiria. Naturalmente, il mio vero compleanno non merita più di essere menzionato.\nDopo che ci siamo separati a Rye, ho riflettuto... Se considero la notte in cui sono fuggita dalla prigionia e ho iniziato la mia vendetta come il mio \"compleanno\", tu cosa ne pensi?\nAnche se non c'è più bisogno di commemorare un anno in più, non sembra male come promemoria del passare del tempo."
+    Text = "Quando fui portato via dalla mia famiglia, la mia madre adottiva... la moglie del Governatore ridusse in frantumi il coccio di ceramica su cui erano incise le mie informazioni di nascita, mandando in pezzi il mio passato da Tyrian. Naturalmente, il mio vero compleanno non merita più di essere menzionato.\nDopo che ci siamo separati a Segale, ho riflettuto... Se considerassi la notte in cui sono fuggito dalla prigionia e ho iniziato la mia vendetta come il mio \"compleanno\", cosa ne penseresti?\nSebbene non vi sia più alcuna necessità di commemorare un anno in più, non sembra una cattiva idea come promemoria del tempo che passa."
   },
   Mail_21461_Name = {
     Text = "Il giorno della Nascita"
@@ -1472,7 +1539,7 @@ hai raggiunto il "Grado {s1}" nell'indagine di ieri dell'Immersione Fantasmatica
   Mail_24878_Name = {Text = "Turbato..."},
   Mail_24878_Sender = {Text = "Lily"},
   Mail_25147_Desc = {
-    Text = "Caro Custode,\n       Nell'aggiornamento V1.1.0, le ricompense settimanali a punti dell'Immersione Fantasmatica sono state sostituite con la nuova \"Prova Settimanale\". Per garantire l'equità, compenseremo coloro che avevano sbloccato l'\"Immersione Fantasmatica\" ma non avevano riscosso tutte le ricompense settimanali a punti e che hanno effettuato l'accesso prima delle 5:00 del 15 gennaio, con le ricompense settimanali a punti non riscosse. Si prega di verificare."
+    Text = "Gentile Custode,\ncon l'aggiornamento V1.1.0, le ricompense in punti settimanali dell'Immersione Fantasmatica sono state sostituite con la nuova \"Prova settimanale\". Per garantire equità, risarciremo coloro che avevano sbloccato l'\"Immersione Fantasmatica\" ma non avevano riscosso tutte le ricompense in punti settimanali e hanno effettuato l'accesso prima delle 5:00 del 15 gennaio con le ricompense in punti settimanali non riscosse. Ti preghiamo di controllare."
   },
   Mail_25147_Name = {
     Text = "Compensazione ricompense settimanali Immersione Fantasmatica V1.1.0"
@@ -1481,7 +1548,7 @@ hai raggiunto il "Grado {s1}" nell'indagine di ieri dell'Immersione Fantasmatica
     Text = "Ufficio Affari Mythag"
   },
   Mail_25148_Desc = {
-    Text = "Caro Custode,\n       Nell'aggiornamento V1.1.0, la \"Ricompensa Settimanale\" di Traphase (beta) è stata rimossa e sostituita con la \"Prova Settimanale\", che condivide gli stessi progressi e ricompense della \"Prova Settimanale\" dell'Immersione Fantasmatica. Per garantire l'equità, compenseremo i Custodi che avevano già sbloccato \"Traphase (beta)\" ma non avevano completato o riscosso la \"Ricompensa Settimanale\" di questa settimana, e che hanno effettuato l'accesso al gioco prima del 15 gennaio alle 5:00 (UTC+8), con 1.000 D-gemme. Controlla le tue ricompense."
+    Text = "Gentile Custode,\ncon l'aggiornamento V1.1.0, la \"Ricompensa settimanale\" per Traphase (beta) è stata rimossa e sostituita con la \"Prova settimanale\", che condivide gli stessi progressi e le stesse ricompense della \"Prova settimanale\" dell'Immersione Fantasmatica. In un'ottica di equità, risarciremo i Custodi che avevano già sbloccato \"Traphase (beta)\" ma non hanno completato o riscosso la \"Ricompensa settimanale\" di questa settimana e che hanno effettuato l'accesso al gioco prima delle 5:00 (UTC+8) del 15 gennaio con 1.000 D-gemme. Ti preghiamo di controllare le tue ricompense."
   },
   Mail_25148_Name = {
     Text = "Compensazione ricompense settimanali Traphase V1.1.0"
@@ -1593,7 +1660,7 @@ hai raggiunto il "Grado {s1}" nell'indagine di ieri dell'Immersione Fantasmatica
     Text = "Ufficio Affari Mythag"
   },
   Mail_36865_Desc = {
-    Text = "Caro Custode,\n       Nell'aggiornamento V1.2.4, abbiamo modificato le ricompense della Prova Settimanale dell'\"Immersione Fantasmatica\" e non includeranno più \"D-gemme\", \"Cristalli Mimetici\" e \"Buoni Rosa\" tra le ricompense. Per garantire l'equità, compenseremo i Custodi che avevano sbloccato l'\"Immersione Fantasmatica\" prima dell'aggiornamento ma non avevano riscosso completamente le ricompense della prova settimanale, con le \"D-gemme\", i \"Cristalli Mimetici\" e i \"Buoni Rosa\" originali non riscossi. Questo compenso sarà disponibile per coloro che effettueranno l'accesso prima dell'11 marzo alle 5:00. Controlla le tue ricompense."
+    Text = "Gentile Custode,\ncon l'aggiornamento V1.2.4, abbiamo modificato le ricompense per la Prova settimanale dell'\"Immersione Fantasmatica\" e non includeremo più \"D-gemme\", \"Cristalli Mimetici\" e \"Rosa dorata\" tra le ricompense. Per garantire l'equità, risarciremo i Custodi che avevano sbloccato l'\"Immersione Fantasmatica\" prima dell'aggiornamento ma non hanno riscosso interamente le ricompense della prova di questa settimana con le \"D-gemme\", i \"Cristalli Mimetici\" e le \"Rose dorate\" originali non riscosse. Questo risarcimento sarà disponibile per coloro che effettueranno l'accesso prima delle 5:00 dell'11 marzo. Ti preghiamo di controllare le tue ricompense."
   },
   Mail_36865_Name = {
     Text = "Compensazione per adeguamento ricompense Prova Settimanale V1.2.4"
@@ -1602,7 +1669,7 @@ hai raggiunto il "Grado {s1}" nell'indagine di ieri dell'Immersione Fantasmatica
     Text = "Ufficio Affari Mythag"
   },
   Mail_36866_Desc = {
-    Text = "Caro Custode,\n       Nell'aggiornamento V1.2.4, completando le fasi dell'\"Immersione Fantasmatica\" \"Sangue e Sabbia\", \"Nucleo Distorto\" e \"Il Desiderio del Cavaliere\" in modalità Normale si sbloccano nuovi Accompagnatori: \"Sangue e Sabbia Ruggenti\", \"Eternità Effimera\" e \"L'ultimo voto\". Per i Custodi che avevano già completato questi capitoli in modalità Normale prima dell'aggiornamento, invieremo gli Accompagnatori corrispondenti come compensazione. Vi preghiamo di controllare le vostre ricompense."
+    Text = "Gentile Custode,\ncon l'aggiornamento V1.2.4, superare i livelli \"Sangue e Sabbia\", \"Nucleo Distorto\" e \"Il Desiderio del Cavaliere\" ne \"L'errante\" in modalità Normale sblocca nuove Posse: \"Sangue e Sabbia Ruggenti\", \"Eternità effimera\" e \"L'ultimo voto\". Ai Custodi che avevano completato questi capitoli in modalità Normale prima dell'aggiornamento, invieremo le Posse corrispondenti come risarcimento. Ti preghiamo di controllare le tue ricompense."
   },
   Mail_36866_Name = {
     Text = "Riemissione Squadra Psyche Deepdive V1.2.4"
@@ -1629,7 +1696,7 @@ hai raggiunto il "Grado {s1}" nell'indagine di ieri dell'Immersione Fantasmatica
     Text = "Comitato dell'Università di Mythag"
   },
   Mail_39293_Desc = {
-    Text = "Caro Custode,\n       Nell'aggiornamento V1.2.7, completando l'Immersione Fantasmatica \"Scultura Melodica\", \"Discendente Pallido\" e \"A un passo\" in modalità Normale si sbloccano nuovi Accompagnatori: \"Abbraccio Corrosivo\", \"Sguardo sul Lago\" e \"Porta della Retrospezione\". Per i Custodi che avevano già completato questi capitoli in modalità Normale prima dell'aggiornamento, invieremo come compensazione gli Accompagnatori corrispondenti. Vi preghiamo di controllare le vostre ricompense."
+    Text = "Gentile Custode,\ncon l'aggiornamento V1.2.7, completare i capitoli de L'errante \"Scultura Melodica\", \"Discendente Pallido\" e \"A un Passo\" in modalità Normale sblocca nuove Posse: \"Abbraccio Corrosivo\", \"Sguardo sul Lago\" e \"Porta della Retrospezione\". Per i Custodi che hanno completato questi capitoli in modalità Normale prima dell'aggiornamento, compenseremo con le Posse corrispondenti. Ti preghiamo di controllare le tue ricompense."
   },
   Mail_39293_Name = {
     Text = "Riemissione Squadra Psyche Deepdive V1.2.7"
@@ -1692,7 +1759,7 @@ hai svolto lavoro sul campo durante l'Immersione Fantasmatica di ieri con il tit
     Text = "Comitato dell'Università di Mythag"
   },
   Mail_44831_Desc = {
-    Text = "Caro Custode,\n       Nell'aggiornamento V1.3.0, completando il Registro Operazioni Speciali \"Fantasma della Città Piovosa\", \"Tributo alla Rosa\" e \"La Magia delle Storie\" in modalità Normale si sbloccano nuovi Accompagnatori: \"Verità Dietro la Nebbia Grigia\", \"Vittoria delle Rose\" e \"Visione di Mezza Estate\". Per i Custodi che avevano già completato questi capitoli in modalità Normale prima dell'aggiornamento, invieremo gli Accompagnatori corrispondenti come compensazione. Vi preghiamo di controllare le vostre ricompense."
+    Text = "Gentile Custode,\ncon l'aggiornamento V1.3.0, superare le Operazioni Speciali \"Fantasma della Città Piovosa\", \"Tributo alla Rosa\" e \"La Magia delle Storie\" in modalità Normale sblocca nuove Posse: \"Verità Dietro la Nebbia Grigia\", \"Vittoria della Rosa\" e \"Visione di Mezza Estate\". Ai Custodi che avevano completato questi capitoli in modalità Normale prima dell'aggiornamento, invieremo le Posse corrispondenti come risarcimento. Ti preghiamo di controllare le tue ricompense."
   },
   Mail_44831_Name = {
     Text = "V1.3.0 Riemissione Posse del Registro Operazioni Speciali"
@@ -1719,7 +1786,7 @@ hai svolto lavoro sul campo durante l'Immersione Fantasmatica di ieri con il tit
   Mail_44843_Desc = {
     Text = [[
 Caro Custode,
-  Nell'aggiornamento V1.3.0, abbiamo rimosso il privilegio dei "Temi Fondamentali" che garantiva EXP Custode doppia in "Immersione Fantasmatica" e "Traphase (beta)". Come scusa, forniremo una compensazione giornaliera di 240 EXP Custode a coloro che hanno acquistato gli attuali "Temi Fondamentali" fino al termine del Curriculum in corso. Vi preghiamo di controllare le vostre ricompense.]]
+ nell'aggiornamento V1.3.0, abbiamo rimosso il privilegio degli "Argomenti Premium" che garantiva il doppio dell'Esperienza del Custode in "Immersione Fantasmatica" e "Traphase (beta)". Come scusa, forniremo una compensazione giornaliera di 240 Esperienza del Custode a coloro che hanno acquistato gli "Argomenti Premium" attuali fino alla fine del Registro del Corso di questo periodo. Controlla le tue ricompense.]]
   },
   Mail_44843_Name = {
     Text = "V1.3.0 Riemissione ricompense argomenti Premium"
@@ -2180,7 +2247,7 @@ In base a questi risultati, riceverai le seguenti ricompense aggiuntive. Ricorda
     Text = "Helot: catena"
   },
   Mail_68909_Desc = {
-    Text = "Custode,\n\nForse te l'ho già detto quanto amo l'acqua; rispetto al chiassoso mondo degli umani, il regno sottomarino è così sereno e tranquillo.\nHo vagato tra alghe e coralli, e ho persino conversato con banchi di pesci. Più ci si allontana dalla superficie, più i colori si fanno scuri. Quando, cullata dolcemente dalle correnti, alzo lo sguardo verso il cielo, la luce screziata crea un mosaico onirico— è lo spettacolo più bello che il mio cuore conosca.\nLo sapevi? Alcune creature marine riescono a ricordare i volti delle persone. Quando torni, questi \"amici\" ti nuotano incontro con entusiasmo per salutarti— come il piccolo polpo furbo che conosco, o quel dolce pesce giallo.\nIn questo compleanno, mi ritrovo a sentire di nuovo la mancanza del mondo sottomarino. Mi chiedo se ti andrebbe di fare un'immersione con me. Desidero davvero condividere con te questo luogo di pace e i miei meravigliosi amici.\n\nNymphaea"
+    Text = "Custode,\n\nforse ti ho già detto quanto ami l'acqua; rispetto al rumoroso mondo degli umani, il regno sottomarino appare così sereno e pacifico.\nMi sono lasciata trasportare tra alghe e coralli, e ho persino conversato con banchi di pesci. Più scendo in profondità dalla superficie, più i colori si fanno scuri. Quando vengo cullata dolcemente dalle correnti e guardo verso il cielo, la luce screziata crea un mosaico onirico: è lo spettacolo più bello nel mio cuore.\nLo sapevi? Alcune creature marine sanno ricordare i volti delle persone. Quando torni, questi \"amici\" nuotano impazienti vicino a te per salutarti, come il piccolo polpo intelligente che conosco, o quel placido pesce giallo.\nIn questo giorno del mio compleanno, mi ritrovo di nuovo a sentire la mancanza del mondo sottomarino. Mi chiedo se ti andrebbe di unirti a me per un'immersione. Spero davvero di condividere questo luogo tranquillo e i miei meravigliosi amici con te.\n\nNymphaea"
   },
   Mail_68909_Name = {
     Text = "Mondo sottomarino..."
@@ -2236,7 +2303,7 @@ In base a questi risultati, riceverai le seguenti ricompense aggiuntive. Ricorda
     Text = "Doll: Inferno"
   },
   Mail_68917_Desc = {
-    Text = "Custode,\n\nDi recente, tra l'alta società di Londinium si è diffusa la moda di creare bozzetti di propria mano e commissionare gioielli su misura.\nQuesti sedicenti intenditori d'arte, dopo essersi vantati delle dimensioni delle loro gemme, ora si sono messi a confrontare la complessità dei loro bozzetti, ignari del fatto che il loro ricorso segreto a pittori rinomati è tanto evidente quanto suonare una campana proprio accanto alle loro orecchie.\nGrazie a questa moda, anche la lista dei miei regali di compleanno si è arricchita di parecchie gemme e gioielli piuttosto pretenziosi. Tra questi c'è un pregiato rubino sangue di piccione che al momento è privo di una montatura adeguata.\nInvece di rivolgermi a quei noiosi vecchi, perché non chiedere al mio cavaliere di disegnare per me un bozzetto fatto col cuore come regalo? Che ne pensi?\nAttendo con impazienza la tua opera; sono certa che il tuo gusto debba essere eccellente.\n\nSorel"
+    Text = "Custode,\n\ndi recente, tra l'alta società di Londinium è emersa la moda di creare i propri bozzetti di design e commissionare gioielli personalizzati.\nQuesti sedicenti intenditori d'arte, dopo essersi vantati delle dimensioni delle loro pietre preziose, sono ora passati a confrontare la complessità dei loro bozzetti, ignari del fatto che il loro ingaggiare in segreto pittori famosi sia palese quanto suonare una campana proprio accanto alle loro orecchie.\nGrazie a questa moda, anche la lista dei regali per il mio compleanno si è arricchita di un bel po' di gemme e gioielli pretenziosi. Tra questi c'è un pregevole rubino sangue di piccione a cui al momento manca una montatura per anello abbinata.\nInvece di rivolgermi a quei noiosi vecchietti, perché non chiedere al mio cavaliere di disegnare un bozzetto sincero per me come regalo? Che ne pensi?\nNon vedo l'ora di vedere il tuo lavoro; sono certa che il tuo gusto debba essere eccellente.\n\nSorel"
   },
   Mail_68917_Name = {
     Text = "Progettare Gioielli..."
@@ -2283,7 +2350,7 @@ In base a questi risultati, riceverai le seguenti ricompense aggiuntive. Ricorda
   Mail_68923_Name = {Text = "Comando..."},
   Mail_68923_Sender = {Text = "Wanda"},
   Mail_68924_Desc = {
-    Text = "<Del:Cucciolo dell'Ovest><Del:Custode>Custode,\nOriginariamente non avevo intenzione di scrivere di nuovo roba così sdolcinata, ma Aigis ha continuato a tormentarmi riguardo a non so quale significato commemorativo, insistendo che ti scrivessi questa lettera.\nPer il bene di Aigis, dirò qualche parola a malincuore. Beh, è passato un anno da quando sono qui. Nel complesso, sono soddisfatto dell'alloggio e del cibo della scuola, ma le lenzuola del dormitorio sono davvero troppo scivolose, e faccio fatica ad abituarmi a dormirci. Non trovi anche tu che solo le lenzuola di cotone grezzo siano comode per dormire?\nSe proprio dovessi trovare qualcosa da ridire, è che la cucina della mensa è troppo salutare. Anche se mi sento sazio dopo aver mangiato, ho sempre la sensazione di non avere sapore in bocca, il che è assolutamente incomparabile al cibo di strada!\nQuindi per la festa di compleanno di quest'anno, non ho intenzione di disturbare quegli chef. Lasciate che questo buongustaio guidi tutti nei vicoli misteriosi del Distretto Est per assaggiare le bancarelle che io e Brown raccomandiamo caldamente. Vi garantisco che rimarrete immediatamente conquistati dalle delizie di strada!\nNaturalmente, tutte le spese di oggi saranno a carico del Ragazzo del Distretto Ovest. Speranza che non ti dispiaccia?\n\nI tuoi compari,\nJenkin e Brown"
+    Text = "<Del:Cucciolo dell'Ovest>Custode,\nOriginariamente non avevo intenzione di scrivere di nuovo roba così sdolcinata, ma Aigis ha continuato a tormentarmi riguardo a non so quale significato commemorativo, insistendo che ti scrivessi questa lettera.\nPer il bene di Aigis, dirò qualche parola a malincuore. Beh, è passato un anno da quando sono qui. Nel complessivamente, sono soddisfatto dell'alloggio e del cibo della scuola, ma le lenzuola del dormitorio sono davvero troppo scivolose, e faccio fatica ad abituarmi a dormirci. Non trovi anche tu che solo le lenzuola di cotone grezzo siano comode per dormire?\nSe proprio dovessi trovare qualcosa da ridire, è che la cucina della mensa è troppo salutare. Anche se mi sento sazio dopo aver mangiato, ho sempre la sensazione di non avere sapore in bocca, il che è assolutamente incomparabile al cibo di strada!\nQuindi per la festa di compleanno di quest'anno, non ho intenzione di disturbare quegli chef. Lasciate che questo buongustaio guidi tutti nei vicoli misteriosi del Distretto Est per assaggiare le bancarelle che io e Brown raccomandiamo caldamente. Vi garantisco che rimarrete immediatamente conquistati dalle delizie di strada!\nNaturalmente, tutte le spese di oggi saranno a carico del Ragazzo del Distretto Ovest. Speranza che non ti dispiaccia?\n\nI tuoi compari,\nJenkin e Brown"
   },
   Mail_68924_Name = {
     Text = "Cibo di strada..."
@@ -2344,7 +2411,7 @@ In base a questi risultati, riceverai le seguenti ricompense aggiuntive. Ricorda
   },
   Mail_68932_Sender = {Text = "Sanga"},
   Mail_68933_Desc = {
-    Text = "Possa questa lettera trovarti in buona salute.\n\nDopo lunga riflessione, scrivo questa lettera in questo mondo dell'Oblio. Per molto tempo avevo quasi dimenticato il mio compleanno; in un mondo simile, le celebrazioni sono naturalmente prive di significato.\nMa da quando ti ho incontrato, sono diventata sempre più avida. Giorno dopo giorno, persino la solitudine che un tempo sopportavo è diventata insostenibile.\nIn momenti come questi, una strana emozione sorge nel mio cuore: un accenno di invidia verso la \"me\" di quel mondo, forse con un'impercettibile traccia di gelosia. Vedi, persino una come me, che si vanta della propria razionalità, può ancora nutrire pensieri così spregevoli, a dimostrazione che l'equità e la razionalità umane hanno i loro limiti.\nSo che tipo di invito mi rivolgerai, ma per il bene del tempo e dello spazio, le interferenze non necessarie vanno evitate il più possibile. Non devo, né andrò, nel tuo mondo.\nMentre scrivo, sto contemplando l'universo, il punto in cui si apre il Tunnel. Se per caso anche tu stai alzando lo sguardo, allora si può dire che stiamo contemplando lo stesso cielo stellato.\nSpero che questa lettera possa prendere il mio posto, attraversando il tempo e lo spazio, planando nel palmo della tua mano, passando attraverso i tuoi occhi e le tue labbra, per incontrarti, per stringermi a te.\nQuando abbraccerai questo Foglio di Lettera, io immaginerò di abbracciarti da questo lato del mondo.\n\nCon affetto,\nl'altra \"Ramona\""
+    Text = "Spero che questa lettera ti trovi bene.\n\nDopo molte riflessioni, scrivo questa lettera in questo mondo di Oblio. Per molto tempo ho quasi dimenticato il mio compleanno; in un mondo simile, festeggiare non ha naturalmente alcun senso.\nMa da quando ti ho incontrato, sono diventata sempre più avida. Giorno dopo giorno, persino la solitudine che un tempo sopportavo è diventata insopportabile.\nIn momenti come questi, un'emozione strana sorge nel mio cuore: una punta di invidia per la \"me\" di quel mondo, forse con un'impercettibile traccia di gelosia. Vedi, una persona come me, che si vanta della propria razionalità, può ancora nutrire pensieri così spregevoli, a dimostrazione che l'equità e la razionalità umane hanno dei limiti.\nSo che tipo di invito mi faresti, ma per il bene dello spazio e del tempo, i turbamenti non necessari dovrebbero essere evitati il più possibile. Non dovrei, né vorrei, venire nel tuo mondo.\nMentre scrivo questo, sto contemplando l'universo, nel punto in cui si apre il Tunnel. Se, per caso, anche tu stai guardando in alto, allora si può dire che stiamo ammirando lo stesso cielo stellato.\nSpero che questa lettera possa prendere il mio posto, attraversando il tempo e lo spazio, scivolando nel palmo della tua mano, passando davanti ai tuoi occhi e alle tue labbra, per incontrarti, per posarsi contro di te.\nQuando stringerai questa lettera, immaginerò di abbracciarti da questa parte del mondo.\n\nCon sincerità,\nl'altra \"Ramona\""
   },
   Mail_68933_Name = {
     Text = "Contemplare Insieme l'Orizzonte..."
@@ -2580,7 +2647,7 @@ In base a questi risultati, riceverai le seguenti ricompense aggiuntive. Ricorda
     Text = "Gentile Custode:\n        Grazie per il tuo supporto e riconoscimento verso [Prima dell'Alba dell'Oblio]. Per migliorare l'esperienza di gioco dei Custodi all'Università di Mythag, ti invitiamo a compilare il seguente sondaggio sull'esperienza. Come ringraziamento per la tua collaborazione, abbiamo preparato Argento × 200 come ricompensa, che potrai ricevere al completamento del sondaggio. Il sondaggio scade il 9 novembre alle 9:00; ti preghiamo di compilarlo in tempo.\n        <SurveyLink:[Clicca qui per compilare]>\n        Ascolteremo attentamente i suggerimenti di ogni Custode, e il tuo feedback contribuirà sicuramente a rendere l'Università di Mythag sempre migliore!\n        — Che la Chiave d'Argento illumini il tuo cammino."
   },
   Mail_89903_Name = {
-    Text = "Sondaggio esperienza versione V2.6.2"
+    Text = "Sondaggio sull'esperienza di gioco V2.6.2"
   },
   Mail_89903_Sender = {
     Text = "Ufficio Affari Mythag"

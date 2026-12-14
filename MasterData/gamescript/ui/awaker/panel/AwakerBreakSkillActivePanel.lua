@@ -63,8 +63,7 @@ function AwakerBreakSkillActivePanel:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalCancelButton"
+    return LT.Text("UniversalCancelButton")
   end)
   binder:BindZ1Button(self.ui.Btn_Confirm, function()
     local isGoldEnough, isMtrlEnough = self:_CheckGoldAndMtrlEnough()
@@ -87,8 +86,7 @@ function AwakerBreakSkillActivePanel:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end)
 end
 
@@ -121,8 +119,7 @@ function AwakerBreakSkillActivePanel:_GetSkillDesc(skill)
   local mode = self.model.mode
   local desc = self.model:GetSkillDesc(slot, mode)
   local stateDesc = self.model:GetSkillStateDesc(skill)
-  do return string.format, "%s%s", desc end
-  return string.format, "%s%s", desc, stateDesc
+  return string.format("%s%s", desc, stateDesc)
 end
 
 return AwakerBreakSkillActivePanel

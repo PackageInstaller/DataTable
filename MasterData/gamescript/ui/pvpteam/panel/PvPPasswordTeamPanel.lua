@@ -41,8 +41,7 @@ function PvPPasswordTeamPanel:OnBindBottomBtn()
     end
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "PvPChallengeBtnText"
+    return LT.Text("PvPChallengeBtnText")
   end)
   if PvpPasswordModel.Instance:GetSelfStatus() == PvpDefine.RoomPlayerStatus.SelectedTeam then
     self:OpenWaitingPanel()

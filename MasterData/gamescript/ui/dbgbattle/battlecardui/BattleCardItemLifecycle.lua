@@ -19,8 +19,7 @@ function BattleCardItemLifecycle:ClearDetachAnim(cardItem)
 end
 
 function BattleCardItemLifecycle:IsInMap(cardItem)
-  do return self.cardUI.IsInHandMap, self.cardUI end
-  return self.cardUI.IsInHandMap, self.cardUI, cardItem
+  return self.cardUI:IsInHandMap(cardItem)
 end
 
 function BattleCardItemLifecycle:GetInPoolByUid(cardUid)
@@ -32,7 +31,7 @@ function BattleCardItemLifecycle:GetInPoolByUid(cardUid)
     return
   end
   for _, cardItem in pairs(pool.usingObjects) do
-    if cardItem:GetUid() == cardUid and not cardItem.isBlessingDisplay and cardItem.binder and not cardItem.binder:isDestroyed() then
+    if cardItem:GetUid() == cardUid and not cardItem.isBlessingDisplay and not cardItem._burnDisposed and cardItem.binder and not cardItem.binder:isDestroyed() then
       return cardItem
     end
   end
@@ -83,15 +82,20 @@ function BattleCardItemLifecycle:DestroyExistingByUid(cardUid)
     end
   end
   for cardItem, _ in pairs(destroySet) do
-    self:DestroyCardItemNoPool(cardItem)
+    self:ReturnToPool(cardItem)
   end
 end
 
-function BattleCardItemLifecycle:DestroyCardItemNoPool(cardItem)
+function BattleCardItemLifecycle:UnlinkCardItem(cardItem)
   if not cardItem then
     return
   end
   local cardUI = self.cardUI
+  self:ClearInsertFlyState(cardItem)
+  self:ClearCheckCardIfNeeded(cardItem)
+  if cardUI._previewCard == cardItem then
+    cardUI._previewCard = nil
+  end
   local cardData = cardItem.card and cardItem.card.value
   if cardData and cardUI.cardItemMap[cardData] == cardItem then
     cardUI.cardItemMap[cardData] = nil
@@ -100,14 +104,49 @@ function BattleCardItemLifecycle:DestroyCardItemNoPool(cardItem)
   cardUI:ClearPutbackCardItem(cardItem)
   self:ClearDetachAnim(cardItem)
   self:KillCardTweener(cardItem)
+end
+
+function BattleCardItemLifecycle:CanReturnToPool(cardItem)
+  if not cardItem or cardItem._burnDisposed then
+    return false
+  end
+  if not cardItem.pool or not cardItem.pool.Free then
+    return false
+  end
+  if not cardItem.binder or cardItem.binder:isDestroyed() then
+    return false
+  end
+  if not cardItem.ui or IsNil(cardItem.ui.uiNode) or IsNil(cardItem.rootRectTransform) then
+    return false
+  end
+  return true
+end
+
+function BattleCardItemLifecycle:ReturnToPool(cardItem)
+  if not cardItem then
+    return
+  end
+  self:UnlinkCardItem(cardItem)
+  if self:CanReturnToPool(cardItem) then
+    cardItem.pool:Free(cardItem)
+    return
+  end
+  self:DestroyCardItemNoPool(cardItem)
+end
+
+function BattleCardItemLifecycle:DestroyCardItemNoPool(cardItem)
+  if not cardItem then
+    return
+  end
+  self:UnlinkCardItem(cardItem)
   if cardItem.binder and not cardItem.binder:isDestroyed() then
     cardItem.binder:teardown()
   end
   local pool = cardItem.pool
   if pool and pool.usingObjects then
     pool.usingObjects[cardItem] = nil
-    cardItem.pool = nil
   end
+  cardItem.pool = nil
 end
 
 function BattleCardItemLifecycle:FindByUid(cardUid)
@@ -208,25 +247,11 @@ function BattleCardItemLifecycle:ClearInsertFlyState(cardItem)
 end
 
 function BattleCardItemLifecycle:ForceRecycle(cardItem)
-  if not cardItem or IsNil(cardItem.rootRectTransform) then
+  if not cardItem then
     return
   end
   BattleHandCardLogUtils.LogForceRecycle(self.cardUI, cardItem, "ForceRecycle")
-  local cardUI = self.cardUI
-  self:ClearInsertFlyState(cardItem)
-  self:ClearCheckCardIfNeeded(cardItem)
-  local cardData = cardItem.card and cardItem.card.value
-  if cardData and cardUI.cardItemMap[cardData] == cardItem then
-    cardUI.cardItemMap[cardData] = nil
-  end
-  cardUI:RemoveCardItemCache(cardItem)
-  cardUI:ClearPutbackCardItem(cardItem)
-  self:ClearDetachAnim(cardItem)
-  self:KillCardTweener(cardItem)
-  cardItem:SetClickable(false)
-  if cardItem.binder then
-    cardItem.binder:teardown()
-  end
+  self:ReturnToPool(cardItem)
 end
 
 function BattleCardItemLifecycle:IsOrphan(cardItem)
@@ -397,9 +422,7 @@ function BattleCardItemLifecycle:RemoveCards(cards, isDispose)
     if cardItem then
       self:UnregisterFromMap(card, cardItem)
       if isDispose then
-        self:ClearInsertFlyState(cardItem)
-        self:ClearDetachAnim(cardItem)
-        cardItem.binder:teardown()
+        self:ReturnToPool(cardItem)
       else
         self:MarkDetachAnim(cardItem)
       end
@@ -414,26 +437,15 @@ function BattleCardItemLifecycle:FreeCardItem(cardItem, isForce)
     return
   end
   if isForce then
-    self:ClearInsertFlyState(cardItem)
-    self:RemoveCards({
-      cardItem.card.value
-    })
-    self:ClearDetachAnim(cardItem)
-    cardItem.binder:teardown()
-  else
-    local cardUI = self.cardUI
-    local isHold = false
-    for _, v in pairs(cardUI.cardItemMap) do
-      if v == cardItem then
-        isHold = true
-        break
-      end
+    local cardData = cardItem.card and cardItem.card.value
+    if cardData then
+      self:RemoveCards({cardData})
     end
-    if not isHold then
-      cardUI:ClearPutbackCardItem(cardItem)
-      self:ClearDetachAnim(cardItem)
-      cardItem.binder:teardown()
-    end
+    self:ReturnToPool(cardItem)
+    return
+  end
+  if not self:IsInMap(cardItem) then
+    self:ReturnToPool(cardItem)
   end
 end
 

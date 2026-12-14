@@ -3,10 +3,10 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_RelicConfig = readonly({
   RelicConfig_100300_BattleDesc = {
-    Text = "Após o início da batalha, ganhe 3 camadas de \"<MindWall:barreira mental>\" e 1 camada de \"<TrueConfess:confissão>\". Após ativar 3 vezes \"<MindWall:barreira mental>\", ganhe 1 camada de \"<BarrierCrash:colapso da barreira>\". Após liberar a explosão de loucura, mude \"<TrueConfess:confissão>\" para \"<ShadowSelf:sombra da personalidade>\"."
+    Text = "Após o início da batalha, ganhe 1 camada de «<MindWall:barreira mental>». Após 3 turnos, transforme-a em «<BarrierCrash:colapso da barreira>»."
   },
   RelicConfig_100300_Desc = {
-    Text = "Após o início da batalha, ganhe 3 camadas de \"<MindWall:barreira mental>\" e 1 camada de \"<TrueConfess:confissão>\". Após ativar 3 vezes \"<MindWall:barreira mental>\", ganhe 1 camada de \"<BarrierCrash:colapso da barreira>\". Após liberar a explosão de loucura, mude \"<TrueConfess:confissão>\" para \"<ShadowSelf:sombra da personalidade>\"."
+    Text = "Após o início da batalha, ganhe 1 camada de «<MindWall:barreira mental>». Após 3 turnos, transforme-a em «<BarrierCrash:colapso da barreira>»."
   },
   RelicConfig_100300_Name = {
     Text = "Análise da Mente"
@@ -99,10 +99,10 @@ local Text_RelicConfig = readonly({
     Text = "O dia da metamorfose será o seu fim"
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "Cada vez que causar dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 15 ativações por turno."
+    Text = "Ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário sempre que Dano ativo for causado, até 15 vezes por turno."
   },
   RelicConfig_100407_Desc = {
-    Text = "Cada vez que causar dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 15 ativações por turno."
+    Text = "Ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário sempre que Dano ativo for causado, até 15 vezes por turno."
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:Ágata Enrolada Copiada>"
@@ -135,10 +135,10 @@ local Text_RelicConfig = readonly({
     Text = "Nascido do puro mal, mesmo que não fosse sua vontade"
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "Cada vez que causar dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 15 ativações por turno."
+    Text = "Ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário sempre que Dano ativo for causado, até 15 vezes por turno."
   },
   RelicConfig_100410_Desc = {
-    Text = "Cada vez que causar dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 15 ativações por turno."
+    Text = "Ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário sempre que Dano ativo for causado, até 15 vezes por turno."
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:Ágata Enrolada Copiada+>"
@@ -234,7 +234,7 @@ local Text_RelicConfig = readonly({
     Text = "Chave enferrujada"
   },
   RelicConfig_119371_BattleDesc = {
-    Text = "Limite de cartas na mão +1. \nNo início do turno, se todos os rituais não estiverem completos, ganhe <SacrificeKeyWord:Sacrifício> equivalente a 10% da Vida máxima. Adicione 1 carta de \"Oferecer aos deuses\" à mão, mantendo no máximo 1 carta."
+    Text = "Limite de cartas na mão +1. \nNo início do turno, se todos os rituais não estiverem completos, ganhe <SacrificeKeyWord:Sacrifício> equivalente a 10% da Vida máxima. Adicione 1 carta de \"<DerivativeCardKeywords_119:Oferecer aos deuses>\" à mão, mantendo no máximo 1 carta."
   },
   RelicConfig_119371_Desc = {
     Text = "Limite de cartas na mão +1. \n No início do turno, se todos os rituais não estiverem completos, ganhe 10% da Vida máxima como <SacrificeKeyWord:Sacrifício>. Adicione 1 carta de \"<DerivativeCardKeywords_119:Oferecer aos deuses>\" à mão, podendo manter no máximo 1 carta."
@@ -255,10 +255,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Caleidoscópio>"
   },
   RelicConfig_120373_BattleDesc = {
-    Text = "Disparar as primeiras [Arg1] \"Roda do destino\" com consumo de potência de cálculo -5/-3/-1/+1, compre 1 carta."
+    Text = "Disparar as primeiras [Arg1] \"<PVPWeaponKeywords:Roda do destino>\" com consumo de potência de cálculo -5/-3/-1/+1, compre 1 carta."
   },
   RelicConfig_120373_Desc = {
-    Text = "Disparar as primeiras [Arg1] \"Roda do destino\" com consumo de potência de cálculo -5/-3/-1/+1, compre 1 carta."
+    Text = "Disparar as primeiras [Arg1] \"<PVPWeaponKeywords:Roda do destino>\" com consumo de potência de cálculo -5/-3/-1/+1, compre 1 carta."
   },
   RelicConfig_120373_Name = {
     Text = "<OrangeQuality:Medalha de Mythag>"
@@ -279,10 +279,10 @@ local Text_RelicConfig = readonly({
     Text = "Dano Final aumentado em 250%, a cada dano causado reduzido em 50%, e aumenta o Escudo causado em 10%, podendo ser ativado até 5 vezes, reiniciado após o início de cada turno."
   },
   RelicConfig_121689_Name = {
-    Text = "<OrangeQuality:\"Retorno Prateado: Nascimento\">"
+    Text = "<OrangeQuality:\"O Retorno da Prata Pura · Nascimento\">"
   },
   RelicConfig_121690_BattleDesc = {
-    Text = "No início da batalha, escolha 3 cartas para que elas recebam \" <RippleKeywords:Réplica>: compre uma carta e ganhe [Arg3] pontos de força temporária\". No início do turno, compre 2 cartas que tenham <RippleKeywords:Réplica>, todos os efeitos de <RippleKeywords:Réplica> são acionados uma vez adicionalmente, e após acionar 10 vezes <RippleKeywords:Réplica>, adicione 1 <DerivativeCardKeywords_1:\"Eco do Espírito\"> à sua mão."
+    Text = "No início da batalha, escolha 3 cartas para que elas recebam \" <RippleKeywords:Réplica>: compre uma carta e ganhe [Arg3] pontos de <PowerIconKeywords:força> temporária\". No início do turno, compre 2 cartas que tenham <RippleKeywords:Réplica>, todos os efeitos de <RippleKeywords:Réplica> são acionados uma vez adicionalmente, e após acionar 10 vezes <RippleKeywords:Réplica>, adicione 1 <DerivativeCardKeywords_1:\"Eco do Espírito\"> à sua mão."
   },
   RelicConfig_121690_Desc = {
     Text = "No início da batalha, escolha 3 cartas para que elas ganhem \"<RippleKeywords:Réplica>: compre 1 carta, ganhe [Arg3] pontos de <PowerIconKeywords:poder> temporário\". No início do turno, compre 2 cartas que possuem <RippleKeywords:Réplica>, todos os efeitos de <RippleKeywords:Réplica> são ativados uma vez a mais, e após ativar 10 vezes <RippleKeywords:Réplica>, adicione 1 <DerivativeCardKeywords_1:\"Eco do Espírito\"> à sua mão."
@@ -291,10 +291,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:\"O Retorno da Prata Pura · Loucura\">"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "O Dano Final da Fúria Explosiva de todos os Corpos Despertos aumenta em 100%. Cada vez que um Corpo Desperto usa Fúria Explosiva, obtém Energia de chave igual a 500% do Aliemus Base desse Corpo Desperto, e o Aliemus Base de todos os Corpos Despertos é reduzido em 20, com um máximo de 5 vezes."
+    Text = "Dano Final da Fúria Explosiva de todos os Corpos Despertos +100%. Sempre que a Fúria Explosiva for liberada, obtém Energia de chave igual a 500% da Fúria Básica do Corpo Desperto, e diminui a Fúria Básica de todos os Corpos Despertos em 20, até 5 vezes."
   },
   RelicConfig_121691_Desc = {
-    Text = "O Dano Final da Fúria Explosiva de todos os Corpos Despertos aumenta em 100%. Cada vez que um Corpo Desperto usa Fúria Explosiva, obtém Energia de chave igual a 500% do Aliemus Base desse Corpo Desperto, e o Aliemus Base de todos os Corpos Despertos é reduzido em 20, com um máximo de 5 vezes."
+    Text = "Dano Final da Fúria Explosiva de todos os Corpos Despertos +100%. Sempre que a Fúria Explosiva for liberada, obtém Energia de chave igual a 500% da Fúria Básica do Corpo Desperto, e diminui a Fúria Básica de todos os Corpos Despertos em 20, até 5 vezes."
   },
   RelicConfig_121691_Name = {
     Text = "<OrangeQuality:\"O Retorno da Prata Pura · medo\">"
@@ -318,10 +318,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:\"O Retorno da Prata Pura · Calafrio\">"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "Todos os Corpos Despertos ganham 25 pontos de Fúria na primeira carta de comando de cada turno e colocam uma <DerivativeCardKeywords_4:Inspiração> na mão. Após liberar 4 vezes a Fúria Explosiva, remove o estado de <Seal:Selo> de todos os Corpos Despertos e concede 50 pontos de Fúria a todos os Corpos Despertos."
+    Text = "No início do turno, todos os Corpos Despertos recebem 25 de Fúria e compram 1 <DerivativeCardKeywords_4:Discernimento> para a mão. Após liberar \"Fúria Explosiva\" 4 vezes, remove o estado <Seal:Selar> de todos os Corpos Despertos e concede a eles 50 de Fúria."
   },
   RelicConfig_121694_Desc = {
-    Text = "Todos os Corpos Despertos ganham 25 pontos de Fúria na primeira carta de comando de cada turno e colocam uma <DerivativeCardKeywords_4:Inspiração> na mão. Após liberar 4 vezes a Fúria Explosiva, remova o estado de <Seal:Selo> de todos os Corpos Despertos e faça com que todos os Corpos Despertos ganhem 50 pontos de Fúria."
+    Text = "No início do turno, todos os Corpos Despertos recebem 25 de Fúria e compram 1 <DerivativeCardKeywords_4:Discernimento> para a mão. Após liberar \"Fúria Explosiva\" 4 vezes, remove o estado <Seal:Selar> de todos os Corpos Despertos e concede a eles 50 de Fúria."
   },
   RelicConfig_121694_Name = {
     Text = "<OrangeQuality:\"O Retorno da Prata Pura · Deceit\">"
@@ -336,10 +336,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:\"O Retorno da Prata Pura · Choro de tristeza\">"
   },
   RelicConfig_122625_BattleDesc = {
-    Text = "No início da batalha, coloque [Arg1] \"<PVPDerivativeCardKeywords_25:Chá Vermelho da Sylvia>\" na mão."
+    Text = "Após o início da batalha, coloque [Arg1] cartas \"<PVPDerivativeCardKeywords_25:Chá Vermelho da Sylvia>\" na mão."
   },
   RelicConfig_122625_Desc = {
-    Text = "No início da batalha, coloque [Arg1] \"<PVPDerivativeCardKeywords_25:Chá Vermelho da Sylvia>\" na mão."
+    Text = "Após o início da batalha, coloque [Arg1] cartas \"<PVPDerivativeCardKeywords_25:Chá Vermelho da Sylvia>\" na mão."
   },
   RelicConfig_122625_Name = {
     Text = "<OrangeQuality:Chá preto de Ceilão>"
@@ -372,10 +372,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Manifestação do Pesadelo>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "No mazo de robo haverá cartas de corpo desperto em dobro. Após disparar uma carta, se o número de cartas na mão for menor que [Arg1] pela primeira vez nesta rodada, compre [Arg2] cartas."
+    Text = "Haverá o dobro da quantidade de cartas de Corpo Desperto no Mazo de robo. Após disparar uma carta, quando o número de cartas ficar abaixo de [Arg1] pela primeira vez neste turno, compre [Arg2] <plural value=\"[Arg2]\" singular=\"carta\" plural=\"cartas\">."
   },
   RelicConfig_122629_Desc = {
-    Text = "No mazo de robo haverá cartas de Corpo Desperto em dobro. Após disparar uma carta, se o número de cartas na mão for menor que [Arg1] pela primeira vez nesta rodada, compre [Arg2] cartas."
+    Text = "Haverá o dobro da quantidade de cartas de Corpo Desperto no Mazo de robo. Após disparar uma carta, quando o número de cartas ficar abaixo de [Arg1] pela primeira vez neste turno, compre [Arg2] <plural value=\"[Arg2]\" singular=\"carta\" plural=\"cartas\">."
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:Disco feliz>"
@@ -390,10 +390,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:Faca Ritual Perdida>"
   },
   RelicConfig_122768_BattleDesc = {
-    Text = "No início do turno, compre [Arg1] cartas \"Golpe\" com Custo de Aritmética -1. Após liberar Exaltação, gere [Arg2] cartas \"Golpe\" do Despertador correspondente com <DepleteIconKeywords:Exausto>, <PrepareKeypvewords:Preparar 1>, e <RetainIconKeywords:Retenção>. \n Para cada [Arg3] \"Golpe\" jogado em 1 turno, ganhe [Arg4] Temporário <PowerIconKeywords:Poder>; após jogar [Arg5] cartas \"Golpe\", compre [Arg6] cartas e ganhe [Arg7] Aritmética; após jogar [Arg8] cartas \"Golpe\", todos os Despertadores ganham [Arg9] Aliemus."
+    Text = "No início do turno, compre [Arg1] cartas de \"golpe\" com consumo de poder -1. Após liberar Fúria Explosiva, gere [Arg2] cartas de \"golpe\" correspondentes que possuem <DepleteIconKeywords:Consumo>, <PrepareKeypvewords:Pronto 1> e <RetainIconKeywords:Preservar>.\nA cada [Arg3] \"golpe\" jogado durante 1 turno, ganhe [Arg4] pontos de <PowerIconKeywords:força> temporários; após jogar [Arg5] \"golpe\", compre [Arg6] cartas e ganhe [Arg7] pontos de poder de cálculo; após jogar [Arg8] \"golpe\", todos os Corpos Despertos ganham [Arg9] pontos de Fúria."
   },
   RelicConfig_122768_Desc = {
-    Text = "No início do turno, compre [Arg1] cartas \"Golpe\" com Custo de Aritmética -1. Após liberar Exaltação, gere [Arg2] cartas \"Golpe\" do Despertador correspondente com <DepleteIconKeywords:Exausto>, <PrepareKeypvewords:Preparar 1>, e <RetainIconKeywords:Retenção>. \n Para cada [Arg3] \"Golpe\" jogado em 1 turno, ganhe [Arg4] Temporário <PowerIconKeywords:Poder>; após jogar [Arg5] cartas \"Golpe\", compre [Arg6] cartas e ganhe [Arg7] Aritmética; após jogar [Arg8] cartas \"Golpe\", todos os Despertadores ganham [Arg9] Aliemus."
+    Text = "No início do turno, compre [Arg1] cartas de \"golpe\" com consumo de poder -1. Após liberar Fúria Explosiva, gere [Arg2] cartas de \"golpe\" correspondentes que possuem <DepleteIconKeywords:Consumo>, <PrepareKeypvewords:Pronto 1> e <RetainIconKeywords:Preservar>.\nA cada [Arg3] \"golpe\" jogado durante 1 turno, ganhe [Arg4] pontos de <PowerIconKeywords:força> temporários; após jogar [Arg5] \"golpe\", compre [Arg6] cartas e ganhe [Arg7] pontos de poder de cálculo; após jogar [Arg8] \"golpe\", todos os Corpos Despertos ganham [Arg9] pontos de Fúria."
   },
   RelicConfig_122768_Name = {
     Text = "Eco do Outro Mundo"
@@ -408,7 +408,7 @@ local Text_RelicConfig = readonly({
     Text = "No início do turno, Mouchette ganha [Arg1] pontos de loucura, gerando 1 carta de \"golpe\" temporária com custo de aritmética 0 de Mouchette. Cada vez que \"Encontro dramático\" é ativado, o efeito de aumento do dano básico e do dano de \"Brilho☆Redemoinho\" nesta batalha aumenta em [Arg2]%."
   },
   RelicConfig_123724_Name = {
-    Text = "<OrangeQuality:Imagem Dimensional: Moxia>"
+    Text = "<OrangeQuality:Imagem Dimensional·Mouchette>"
   },
   RelicConfig_125488_BattleDesc = {
     Text = "Todos os Corpos Despertos ganham [Arg1] pontos de Fúria ao disparar a carta de comando pela primeira vez em cada turno. Após disparar 4 cartas de comando pertencentes a Despertados diferentes em um único turno, aplique [Arg2]% da Vida máxima do nosso lado como <IntoxicationIconKeywords:envenenamento> a todos os inimigos."
@@ -417,22 +417,22 @@ local Text_RelicConfig = readonly({
     Text = "Todos os Corpos Despertos ganham [Arg1] pontos de Fúria ao disparar a carta de comando pela primeira vez em cada turno. Após disparar 4 cartas de comando pertencentes a Despertados diferentes em um único turno, aplique [Arg2]% da Vida máxima do nosso lado de <IntoxicationIconKeywords:envenenamento> a todos os inimigos."
   },
   RelicConfig_125488_Name = {
-    Text = "A Arrogância das Concubinas"
+    Text = "A postura da tia"
   },
   RelicConfig_125489_BattleDesc = {
-    Text = "No início do turno, Xu ganha [Arg1] de Aliemus e aplica 1 pilha de <WitherKeywords:Enfeitiçado> em todos os inimigos. A primeira Carta de Comando que Xu jogar a cada turno sempre ativará o efeito \"Ressonância\"."
+    Text = "Ao iniciar a rodada, Xu ganha [Arg1] pontos de Fúria e aplica 1 camada de <WitherKeywords:Embriagado> a todos os inimigos. A primeira carta de comando disparada por Xu a cada rodada sempre ativa o efeito de \"Ressonância\"."
   },
   RelicConfig_125489_Desc = {
-    Text = "No início do turno, Xu ganha [Arg1] de Aliemus e aplica 1 pilha de <WitherKeywords:Enfeitiçado> em todos os inimigos. A primeira Carta de Comando que Xu jogar a cada turno sempre ativará o efeito \"Ressonância\"."
+    Text = "Ao iniciar a rodada, Xu ganha [Arg1] pontos de Fúria e aplica 1 camada de <WitherKeywords:Embriagado> a todos os inimigos. A primeira carta de comando disparada por Xu a cada rodada sempre ativa o efeito de \"Ressonância\"."
   },
   RelicConfig_125489_Name = {
-    Text = "<OrangeQuality:Imagem Dimensional: Xu>"
+    Text = "<OrangeQuality:Imagem Dimensional·Xu>"
   },
   RelicConfig_126673_BattleDesc = {
-    Text = "Tamanho Máximo da Mão +3. Registre as primeiras 3 Cartas de Comando Não Derivadas jogadas a cada turno, e no início do turno 3 turnos depois, reduza seu Custo de Aritmética em 1 e adicione cópias com <DepleteIconKeywords:Esgotar> à sua mão."
+    Text = "Limite de cartas na mão +3. Registre as 3 primeiras cartas de comando não derivadas disparadas a cada turno e, no início do turno após 3 turnos, reduza seu consumo de potência de cálculo em -1 e adicione uma cópia com <DepleteIconKeywords:Consumo> à mão."
   },
   RelicConfig_126673_Desc = {
-    Text = "Tamanho Máximo da Mão +3. Registre as primeiras 3 Cartas de Comando Não Derivadas jogadas a cada turno, e no início do turno 3 turnos depois, reduza seu Custo de Aritmética em 1 e adicione cópias com <DepleteIconKeywords:Esgotar> à sua mão."
+    Text = "Limite de cartas na mão +3. Registre as 3 primeiras cartas de comando não derivadas disparadas a cada turno e, no início do turno após 3 turnos, reduza seu consumo de potência de cálculo em -1 e adicione uma cópia com <DepleteIconKeywords:Consumo> à mão."
   },
   RelicConfig_126673_Name = {
     Text = "Roda do destino"
@@ -540,13 +540,13 @@ local Text_RelicConfig = readonly({
     Text = "Artista de cera: ajudante do médico, cliente da indústria funerária, provedor dos vermes do túmulo"
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "Dano Crítico +50%. Cada terceiro ataque será crítico"
+    Text = "Dano crítico +50%. A cada terceiro Dano Ativo ou Dano de tentáculo, é garantido um Golpe Crítico."
   },
   RelicConfig_13742_Desc = {
-    Text = "Dano Crítico +50%. Cada terceiro ataque será crítico"
+    Text = "Dano crítico +50%. A cada terceiro Dano Ativo ou Dano de tentáculo, é garantido um Golpe Crítico."
   },
   RelicConfig_13742_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Meditação\">"
+    Text = "<OrangeQuality: pêndulo crono\"meditação\">"
   },
   RelicConfig_13743_BattleDesc = {
     Text = "Ao iniciar a rodada, o despertar com menos loucura ganha 15 de loucura. Ao jogar 2 cartas consecutivas com um custo de aritmética menor que a última, o despertar com menos loucura ganha 15 de loucura"
@@ -579,7 +579,7 @@ local Text_RelicConfig = readonly({
     Text = "O efeito de bônus do reino foi aumentado para 50%, e sua taxa de impressão de sorte dobrará no início da fase"
   },
   RelicConfig_13745_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Sonho Profundo\">"
+    Text = "<OrangeQuality:pêndulo crono\"sono profundo\">"
   },
   RelicConfig_13747_BattleDesc = {
     Text = "Imune a 1 morte, recupera 10% de vida após ativar, falha permanentemente após 3 ativações"
@@ -635,10 +635,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Taxa crítica aumenta em 25%, e o dano causado na primeira vez de cada rodada é dobrado"
   },
   RelicConfig_13751_Desc = {
-    Text = "Taxa crítica aumenta em 25%, e o dano causado na primeira vez de cada rodada é dobrado"
+    Text = "Taxa de Crítico +25%; dobra o primeiro Dano Ativo ou Dano de tentáculo causado a cada turno."
   },
   RelicConfig_13751_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Aprofundando\">"
+    Text = "<OrangeQuality: pêndulo crono\"profundização\">"
   },
   RelicConfig_13752_BattleDesc = {
     Text = "Recupere [Arg1] de vida no início do turno. Se a vida estiver abaixo de 50%, a recuperação aumenta para [Arg2]"
@@ -665,10 +665,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Criação que precisa de conteúdo adicional"
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "A cada 5º dano que você causa é um crítico garantido"
+    Text = "A cada 5º Dano Ativo ou Dano de tentáculo seu, sempre causa um Golpe Crítico."
   },
   RelicConfig_13754_Desc = {
-    Text = "A cada 5º dano que você causa é um crítico garantido"
+    Text = "A cada 5º Dano Ativo ou Dano de tentáculo seu, sempre causa um Golpe Crítico."
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:Corretor de Visão>"
@@ -686,7 +686,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:Prisma>"
   },
   RelicConfig_13755_StoryDesc = {
-    Text = "\"A luz é composta de sete cores.\""
+    Text = "\"A luz é composta por sete cores.\""
   },
   RelicConfig_13756_BattleDesc = {
     Text = "Ao pegar, perca todas as outras relíquias e ganhe aleatoriamente 2 relíquias de ouro"
@@ -824,7 +824,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "A saúde máxima aumenta em 2. Após jogar \"Golpe\" ou \"Defesa\", o despertador correspondente ganha 5 pontos de aliemus. Após liberar aliemus, ganhe 1 \"Golpe\" que consome ilusão anexada ao despertador correspondente, após liberar o bando, ganhe aleatoriamente 1 \"Defesa\" que consome ilusão"
   },
   RelicConfig_13768_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Asas\">"
+    Text = "<OrangeQuality:pêndulo crono\"asas\">"
   },
   RelicConfig_13769_BattleDesc = {
     Text = "No início do turno, <EmbryoFusionIconKeywords:Fusão de embriões>+30. Todos os seus efeitos de <DevouredIconKeywords:Devorar> se tornam <UnlimitedDevouredIconKeywords:Devorar sem limites>"
@@ -851,13 +851,13 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Mãos de bênção, punhos firmes"
   },
   RelicConfig_13771_BattleDesc = {
-    Text = "O nível de Regeneração de Chave de todos os Despertadores aumentou em 30. Após liberar o Bando, embaralhe 3 <DerivativeCardKeywords_4:\"Inspiração\"> no seu baralho."
+    Text = "A recarga de chave de prata de todos os despertadores aumenta em 30. Após liberar a chave de bando, 3 cartas de <DerivativeCardKeywords_4:\"inspiracão\"> são embaralhadas no seu baralho"
   },
   RelicConfig_13771_Desc = {
-    Text = "O nível de Regeneração de Chave de todos os Despertadores aumentou em 30. Após liberar o Bando, embaralhe 3 <DerivativeCardKeywords_4:\"Inspiração\"> no seu baralho."
+    Text = "A recarga de chave de prata de todos os despertadores aumenta em 30. Após liberar a chave de bando, 3 cartas de <DerivativeCardKeywords_4:\"inspiracão\"> são embaralhadas no seu baralho"
   },
   RelicConfig_13771_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Soneca Leve\">"
+    Text = "<OrangeQuality: pêndulo crono\"sono leve\">"
   },
   RelicConfig_13772_BattleDesc = {
     Text = "Ao final da batalha, ganha adicionalmente 75 selos negros e 1 carta de sintoma"
@@ -890,7 +890,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Ao jogar 1 carta com custo de aritmética real de 3, puxe 1 carta e ganhe 2 de aritmética; ao jogar 1 carta com custo de aritmética real de 4 ou mais, o consumo de aritmética de outras cartas na mão diminui em 1"
   },
   RelicConfig_13774_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Olho\">"
+    Text = "<OrangeQuality: pêndulo crono\"olho\">"
   },
   RelicConfig_13775_BattleDesc = {
     Text = "Ao pegar, escolha uma carta de comando para ganhar \"inato\", \"manter\" e \"compre 1 carta ao jogá-la\""
@@ -953,10 +953,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Atenda ao seu desejo"
   },
   RelicConfig_13780_BattleDesc = {
-    Text = "Cada vez que você libera o Exaltar, ganhe 1 <DerivativeCardKeywords_7:\"Infestação Tóxica\">, e se você possuir 3 <DerivativeCardKeywords_7:\"Infestação Tóxica\"> na mão, sintetize em um <IntoxicationIconKeywords:Veneno> <DerivativeCardKeywords_8:\"Erupção Tóxica\"> que ativa."
+    Text = "A cada vez que liberar uma explosão de loucura,receba 1 <DerivativeCardKeywords_7: \"infecção venenosa\">; se você tiver 3 <DerivativeCardKeywords_7: \"infecção venenosa\"> na mão, combine-as para criar uma <DerivativeCardKeywords_8: \"explosão venenosa\"> que aciona <IntoxicationIconKeywords:veneno>"
   },
   RelicConfig_13780_Desc = {
-    Text = "Cada vez que você libera o Exaltar, ganhe 1 <DerivativeCardKeywords_7:\"Infestação Tóxica\">, e se você possuir 3 <DerivativeCardKeywords_7:\"Infestação Tóxica\"> na mão, sintetize em um <IntoxicationIconKeywords:Veneno> <DerivativeCardKeywords_8:\"Erupção Tóxica\"> que ativa."
+    Text = "A cada vez que liberar uma explosão de loucura,receba 1 <DerivativeCardKeywords_7: \"infecção venenosa\">; se você tiver 3 <DerivativeCardKeywords_7: \"infecção venenosa\"> na mão, combine-as para criar uma <DerivativeCardKeywords_8: \"explosão venenosa\"> que aciona <IntoxicationIconKeywords:veneno>"
   },
   RelicConfig_13780_Name = {
     Text = "<OrangeQuality:Língua Estranha>"
@@ -1106,7 +1106,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Ao coletar, o sigilo negro da equipe cai para 150% do valor original. Após recuperar vida, todos os despertadores ganham 3 pontos de aliemus; ao perder vida, ganhe [Arg1] pontos <PowerIconKeywords:poder> e dano de tentáculo, com efeito acumulativo de no máximo 5 vezes por turno"
   },
   RelicConfig_13793_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Lua\">"
+    Text = "<OrangeQuality: pêndulo crono\"lua\">"
   },
   RelicConfig_13794_BattleDesc = {
     Text = "Após o final do turno, todos os despertadores ganham 5 de exaltação. Para cada 1 ponto de aritmética restante, todos os despertadores ganham 3 de exaltação adicionais"
@@ -1175,13 +1175,13 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início do primeiro turno da batalha, adicione <DerivativeCardKeywords_1:\"Eco do Espírito\"> à sua mão; no segundo turno, adicione <DerivativeCardKeywords_41:\"Resonância da Chave de Prata\"> à sua mão; no terceiro turno, adicione <DerivativeCardKeywords_39:\"Ecos do passado\"> à sua mão."
   },
   RelicConfig_13799_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Estrelas\">"
+    Text = "<OrangeQuality:pêndulo crono\"constelações\">"
   },
   RelicConfig_13800_BattleDesc = {
-    Text = "No início do seu turno, adicione 1 <DerivativeCardKeywords_6:\"Parasol\"> à sua mão. Após jogar 6 cartas, aumente o <AlertIconKeywords:Alert> de todos os <DerivativeCardKeywords_6:\"Parasol\"> em sua mão em [Arg2]"
+    Text = "No início do turno, adiciona 1 cartão <DerivativeCardKeywords_6:\"guarda-chuva\"> à mão, após jogar 6 cartões, aumenta o poder de todos os <DerivativeCardKeywords_6:\"guarda-chuva\"><AlertIconKeywords:alerta> na mão em [Arg2]"
   },
   RelicConfig_13800_Desc = {
-    Text = "No início do seu turno, adicione 1 <DerivativeCardKeywords_6:\"Parasol\"> à sua mão. Após jogar 6 cartas, aumente o <AlertIconKeywords:Alert> de todos os <DerivativeCardKeywords_6:\"Parasol\"> em sua mão em [Arg2]"
+    Text = "No início do turno, adiciona 1 cartão <DerivativeCardKeywords_6:\"guarda-chuva\"> à mão, após jogar 6 cartões, aumenta o poder de todos os <DerivativeCardKeywords_6:\"guarda-chuva\"><AlertIconKeywords:alerta> na mão em [Arg2]"
   },
   RelicConfig_13800_Name = {
     Text = "<WhiteQuality:Guarda-sol de Viagem>"
@@ -1244,7 +1244,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Comunicação do Abismo>"
   },
   RelicConfig_13806_StoryDesc = {
-    Text = "Na periferia desolada, um telefone toca na cabine solitária.\n\"Escuridão... hiss... interminável... hiss... escuridão...\""
+    Text = "No deserto desolado, o telefone na cabine solitária toca.\n\"Escuro... sss... sem fim... sss... escuridão...\""
   },
   RelicConfig_13807_BattleDesc = {
     Text = "No início da batalha, <EmbryoFusionIconKeywords:Fusão de embriões>+50. Para cada Corpo Desperto com pelo menos 50 de Fúria, efeito adicional 1 vez"
@@ -1304,7 +1304,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<RedQuality:☆Carne do Imortal☆>"
   },
   RelicConfig_13812_StoryDesc = {
-    Text = "\"A vida marinha frequentemente desprende membros para sobreviver.\""
+    Text = "\"Criaturas marinhas costumam sacrificar membros para sobreviver.\""
   },
   RelicConfig_13813_BattleDesc = {
     Text = "No início da batalha, vida dos inimigos elite e chefe reduzida em 20%"
@@ -1346,7 +1346,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Ao início da batalha, todos os inimigos ganham [Arg1] pontos <RetaliateIconKeywords:balcão>. Sempre que causar dano, o despertador com a menor loucura ganha 6 pontos de loucura"
   },
   RelicConfig_13816_Desc = {
-    Text = "Ao início da batalha, todos os inimigos ganham [Arg1] pontos <RetaliateIconKeywords:balcão>. Sempre que causar dano, o despertador com a menor loucura ganha 6 pontos de loucura"
+    Text = "No início da batalha, todos os inimigos ganham [Arg1] de <RetaliateIconKeywords:Contrataque>. Sempre que Dano for causado, o Corpo Desperto com a menor Fúria ganha 6 de Fúria."
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆Sino do Lamento☆>"
@@ -1400,7 +1400,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:☆Incenso☆>"
   },
   RelicConfig_13820_StoryDesc = {
-    Text = "\"Um aroma doce e sedutor.\""
+    Text = "\"Aroma doce e tentador.\""
   },
   RelicConfig_13821_BattleDesc = {
     Text = "Após liberar a exaltação, compre 1 cartão. Se a vida estiver abaixo de 25%, compre um cartão adicional"
@@ -1460,10 +1460,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Raiz Inversa"
   },
   RelicConfig_13826_BattleDesc = {
-    Text = "Quando você joga uma Carta de Buff, Carta de Sintoma ou Carta de Estado, o Despertador com o menor Aliemus ganha 10 de Aliemus."
+    Text = "Sempre que você jogar uma carta de Buff, Cartão de sintomas ou Cartão de status, o Corpo Desperto com a menor Fúria ganha 10 de Fúria."
   },
   RelicConfig_13826_Desc = {
-    Text = "Quando você joga uma Carta de Buff, Carta de Sintoma ou Carta de Estado, o Despertador com o menor Aliemus ganha 10 de Aliemus."
+    Text = "Sempre que você jogar uma carta de Buff, Cartão de sintomas ou Cartão de status, o Corpo Desperto com a menor Fúria ganha 10 de Fúria."
   },
   RelicConfig_13826_Name = {
     Text = "<WhiteQuality:Álbum de Selos Estrangeiros>"
@@ -1538,13 +1538,13 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:Relógio de Bolso Supercorda>"
   },
   RelicConfig_13832_StoryDesc = {
-    Text = "\"\"Oh não, o relógio de bolso parou.\""
+    Text = "\"Oh, o relógio parou.\""
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "A cada dano, aplica [Arg1] camadas de <IntoxicationIconKeywords:veneno> no alvo. Após 25 ativações na batalha, aplica veneno em todos os inimigos"
+    Text = "A cada 1 dano ativo ou de tentáculo causado, aplica [Arg1] camadas de <IntoxicationIconKeywords:envenenamento> ao alvo. Se acumulado 25 vezes nesta batalha, ativa imediatamente o <IntoxicationIconKeywords:envenenamento> de todos os inimigos."
   },
   RelicConfig_13833_Desc = {
-    Text = "A cada dano, aplica [Arg1] camadas de <IntoxicationIconKeywords:veneno> no alvo. Após 25 ativações na batalha, aplica veneno em todos os inimigos"
+    Text = "A cada 1 dano ativo ou de tentáculo causado, aplica [Arg1] camadas de <IntoxicationIconKeywords:envenenamento> ao alvo. Se acumulado 25 vezes nesta batalha, ativa imediatamente o <IntoxicationIconKeywords:envenenamento> de todos os inimigos."
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆Máquina de Costura empoeirada☆>"
@@ -1562,7 +1562,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Fragmento do Sábio>"
   },
   RelicConfig_13834_StoryDesc = {
-    Text = "\"Quão tolos são os humanos, acreditando cegamente simplesmente porque é antiquado.\""
+    Text = "\"Os humanos são tão tolos, acreditam cegamente no que é antigo.\""
   },
   RelicConfig_13835_BattleDesc = {
     Text = "Compre 1 carta no início do turno"
@@ -1577,10 +1577,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Não aponta direção, apenas campo magnético"
   },
   RelicConfig_13836_BattleDesc = {
-    Text = "Randomly place <DerivativeCardKeywords_4:\"Seizure\"> and <DerivativeCardKeywords_3:\"Inspiration\"> into <DimensionalSpaceIconKeywords:Ultra Space> until full at the start of battle. Gain [Arg1] <PowerIconKeywords:FORÇA> in Ultra Space turn."
+    Text = "No início da batalha, coloque aleatoriamente <DerivativeCardKeywords_3:\"Convulsão\"> e <DerivativeCardKeywords_4:\"Inspiração\"> no <DimensionalSpaceIconKeywords:Espaço Dimensional> até o limite. Após entrar no turno dimensional, ganhe [Arg1] pontos de <PowerIconKeywords:força>"
   },
   RelicConfig_13836_Desc = {
-    Text = "Randomly place <DerivativeCardKeywords_4:\"Seizure\"> and <DerivativeCardKeywords_3:\"Inspiration\"> into <DimensionalSpaceIconKeywords:Ultra Space> until full at the start of battle. Gain [Arg1] <PowerIconKeywords:FORÇA> in Ultra Space turn."
+    Text = "No início da batalha, coloque aleatoriamente <DerivativeCardKeywords_3:\"Convulsão\"> e <DerivativeCardKeywords_4:\"Inspiração\"> no <DimensionalSpaceIconKeywords:Espaço Dimensional> até o limite. Após entrar no turno dimensional, ganhe [Arg1] pontos de <PowerIconKeywords:força>"
   },
   RelicConfig_13836_Name = {
     Text = "<RedQuality:Artefato de Afonso>"
@@ -1622,13 +1622,13 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:☆Luvas Mágicas☆>"
   },
   RelicConfig_13839_StoryDesc = {
-    Text = "\"Não tenha medo, é apenas uma ilusão.\""
+    Text = "\"Não tenha medo, é só um truque de mágica.\""
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "A cada 3 turnos, adiciona 1 camada de <WeaknessIconKeywords:fraqueza> a todos os inimigos. Causar dano a inimigos com <WeaknessIconKeywords:fraqueza> concede [Arg1] de <PowerIconKeywords:força> temporária, até 3 vezes por turno"
+    Text = "A cada 3 turnos, adiciona 1 capa de <WeaknessIconKeywords:Enfraquecer> a todos os inimigos. Após causar Dano a um inimigo com <WeaknessIconKeywords:Enfraquecer>, ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário, com no máximo 3 ativações por turno."
   },
   RelicConfig_13840_Desc = {
-    Text = "A cada 3 turnos, adiciona 1 camada de <WeaknessIconKeywords:Sintoma: Enfraquecer> a todos os inimigos. Causar dano a inimigos com <WeaknessIconKeywords:Sintoma: Enfraquecer> concede [Arg1] de <PowerIconKeywords:FOR> Temporário, até 3 vezes por turno"
+    Text = "A cada 3 turnos, adiciona 1 capa de <WeaknessIconKeywords:Enfraquecer> a todos os inimigos. Após causar Dano a um inimigo com <WeaknessIconKeywords:Enfraquecer>, ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário, com no máximo 3 ativações por turno."
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:Menino Travesso>"
@@ -1673,16 +1673,16 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "A última obra de um artista insano, dizem que se pode ver seu rosto aterrorizado nela"
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "Ao esgotar o último ponto de poder, ganha 2 de poder. Pode ser acionado até 2 vezes por rodada"
+    Text = "Quando o último 1 Poder de cálculo for esgotado, ganhe 2 de Poder de cálculo. Ativa até duas vezes por turno."
   },
   RelicConfig_13845_Desc = {
-    Text = "Ao esgotar o último ponto de poder, ganha 2 de poder. Pode ser acionado até 2 vezes por rodada"
+    Text = "Quando o último 1 Poder de cálculo for esgotado, ganhe 2 de Poder de cálculo. Ativa até duas vezes por turno."
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆Máquina Diferencial Prateada☆>"
   },
   RelicConfig_13845_StoryDesc = {
-    Text = "\"Mudou a história.\""
+    Text = "\"Ele mudou a história.\""
   },
   RelicConfig_13846_BattleDesc = {
     Text = "Sempre que perder vida, ganha [Arg1] pontos de <PowerIconKeywords:força>, máximo de 10 camadas por batalha. Ao atingir o máximo, recupera 25% da vida perdida"
@@ -1715,13 +1715,13 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Ao pegar, a maestria do domínio da equipe aumenta para 150% do valor original. Após jogar a 5ª carta de comando em cada turno, todos os despertos ganham 20 de loucura"
   },
   RelicConfig_13848_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Impuro\">"
+    Text = "<OrangeQuality: pêndulo crono\"impuro\">"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "Ao causar o 3º dano, ganhe [Arg1] de escudo. Ao 6º dano, ganhe [Arg2] de <PowerIconKeywords:força>"
+    Text = "Após causar o 3º Dano a cada turno, ganhe [Arg1] de Escudo. Após causar o 6º Dano a cada turno, ganhe [Arg2] de <PowerIconKeywords:FOR>."
   },
   RelicConfig_13849_Desc = {
-    Text = "Ao causar o 3º dano, ganhe [Arg1] de escudo. Ao 6º dano, ganhe [Arg2] de <PowerIconKeywords:força>"
+    Text = "Após causar o 3º Dano a cada turno, ganhe [Arg1] de Escudo. Após causar o 6º Dano a cada turno, ganhe [Arg2] de <PowerIconKeywords:FOR>."
   },
   RelicConfig_13849_Name = {
     Text = "<WhiteQuality:Saída de Emergência>"
@@ -1754,10 +1754,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Aproveite, mas não coma"
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "Sempre que causar dano, ganhe [Arg1] pontos Temporários de <RetaliateIconKeywords:Contrataque>, podendo ativar no máximo 5 vezes por turno. Na 5ª ativação, coloque uma <DerivativeCardKeywords_4:\"Discernimento\"> no Mazo de robo"
+    Text = "Sempre que Dano Ativo ou Dano de tentáculo for causado, ganhe [Arg1] de <RetaliateIconKeywords:Contrataque> Temporário, podendo ser ativado até 5 vezes por turno. Ao ser ativado pela 5ª vez, coloca um <DerivativeCardKeywords_4:\"Discernimento\"> no Mazo de robo."
   },
   RelicConfig_13853_Desc = {
-    Text = "Sempre que causar dano, ganhe [Arg1] pontos Temporários de <RetaliateIconKeywords:Contrataque>, podendo ativar no máximo 5 vezes por turno. Na 5ª ativação, coloque uma <DerivativeCardKeywords_4:\"Discernimento\"> no Mazo de robo"
+    Text = "Sempre que Dano Ativo ou Dano de tentáculo for causado, ganhe [Arg1] de <RetaliateIconKeywords:Contrataque> Temporário, podendo ser ativado até 5 vezes por turno. Ao ser ativado pela 5ª vez, coloca um <DerivativeCardKeywords_4:\"Discernimento\"> no Mazo de robo."
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:Faca Cerimonial Perdida>"
@@ -1862,10 +1862,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Ria à vontade!"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "Após pegar, perde permanentemente [Arg1] de <PowerIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
+    Text = "Após pegar, perde permanentemente [Arg1] de <ExhaustionIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
   },
   RelicConfig_13862_Desc = {
-    Text = "Após pegar, perde permanentemente [Arg1] de <PowerIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
+    Text = "Após pegar, perde permanentemente [Arg1] de <ExhaustionIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:Beijo da Lampreia>"
@@ -1910,10 +1910,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "O violino do famoso violinista Eric Eckstein.\nAgora, não pode mais ser tocado"
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "A cada 3 turnos, adiciona 1 camada <VulnerabilityIconKeywords:vulnerável> a todos os inimigos. Após causar dano a inimigos <VulnerabilityIconKeywords:vulnerável>, eles perdem [Arg1] pontos de <PowerIconKeywords:força> temporários, até 3 vezes por turno"
+    Text = "A cada 3 turnos, adiciona 1 capa de <VulnerabilityIconKeywords:Vulnerável> a todos os inimigos. Após causar Dano a um inimigo <VulnerabilityIconKeywords:Vulnerável>, reduz o <ExhaustionIconKeywords:FOR> Temporário dele em [Arg1], com no máximo 3 ativações por turno."
   },
   RelicConfig_13866_Desc = {
-    Text = "A cada 3 turnos, adiciona 1 camada <VulnerabilityIconKeywords:vulnerável> a todos os inimigos. Após causar dano a inimigos <VulnerabilityIconKeywords:vulnerável>, eles perdem [Arg1] pontos de <PowerIconKeywords:força> temporários, até 3 vezes por turno"
+    Text = "A cada 3 turnos, adiciona 1 capa de <VulnerabilityIconKeywords:Vulnerável> a todos os inimigos. Após causar Dano a um inimigo <VulnerabilityIconKeywords:Vulnerável>, reduz o <ExhaustionIconKeywords:FOR> Temporário dele em [Arg1], com no máximo 3 ativações por turno."
   },
   RelicConfig_13866_Name = {
     Text = "<WhiteQuality:Ritual da Primavera>"
@@ -1943,7 +1943,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:☆Plano de Fuga☆>"
   },
   RelicConfig_13868_StoryDesc = {
-    Text = "\"Após embarcar, por favor, localize primeiro a saída de emergência mais próxima de sua cabine.\""
+    Text = "\"Após embarcar, encontre primeiro a saída de emergência mais próxima da cabine.\""
   },
   RelicConfig_13869_BattleDesc = {
     Text = "<ProficientInRealmsIconKeywords:Maestria em Domínios> aumenta 100. Cada dano ativo causado, dano temporário de tentáculo + [Arg1], cada dano de tentáculo causado, ganha [Arg2] de escudo. Máximo 6 vezes por turno"
@@ -1952,7 +1952,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<ProficientInRealmsIconKeywords:Maestria em Domínios> aumenta 100. Cada dano ativo causado, dano temporário de tentáculo + [Arg1], cada dano de tentáculo causado, ganha [Arg2] de escudo. Máximo 6 vezes por turno"
   },
   RelicConfig_13869_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Pesadelo\">"
+    Text = "<OrangeQuality: pêndulo crono\"pesadelo\">"
   },
   RelicConfig_13870_BattleDesc = {
     Text = "A cada vez que consumir 1 ponto de poder, o correspondente despertador ganha 2 pontos de aliemus"
@@ -1979,10 +1979,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Cuidado, o sono profundo pode engolir tudo sem que você perceba"
   },
   RelicConfig_13873_BattleDesc = {
-    Text = "Após jogar \"<ExaltIconKeywords:Despertar>\", remova todos os escudos dos inimigos."
+    Text = "Após jogar \"<ExaltIconKeywords:Despertar da Sabedoria>\", remova todos os escudos dos inimigos"
   },
   RelicConfig_13873_Desc = {
-    Text = "Após jogar \"<ExaltIconKeywords:Despertar>\", remova todos os escudos dos inimigos."
+    Text = "Após jogar \"<ExaltIconKeywords:Despertar da Sabedoria>\", remova todos os escudos dos inimigos"
   },
   RelicConfig_13873_Name = {
     Text = "Espelho negro"
@@ -2078,7 +2078,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:Estátua da Mãe>"
   },
   RelicConfig_13882_StoryDesc = {
-    Text = "\"Eu te darei qualquer coisa, o que você quiser, por favor, deixe-o ir.\""
+    Text = "\"Aqui, pode levar tudo, por favor, poupe-o.\""
   },
   RelicConfig_13883_BattleDesc = {
     Text = "Sempre que um Despertado realiza 1 <DevouredIconKeywords:devorar>, outros Despertados ganham 10 loucura"
@@ -2093,10 +2093,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "O dia da metamorfose será o seu fim"
   },
   RelicConfig_13884_BattleDesc = {
-    Text = "\"Strike\" aplica [Arg1] pilhas de <IntoxicationIconKeywords:Veneno> a todos os inimigos."
+    Text = "\"Impacto\" aplica [Arg1] camadas de <IntoxicationIconKeywords:veneno> a todos os inimigos"
   },
   RelicConfig_13884_Desc = {
-    Text = "\"Strike\" aplica [Arg1] pilhas de <IntoxicationIconKeywords:Veneno> a todos os inimigos."
+    Text = "\"Impacto\" aplica [Arg1] camadas de <IntoxicationIconKeywords:veneno> a todos os inimigos"
   },
   RelicConfig_13884_Name = {
     Text = "<WhiteQuality:Neurotoxina>"
@@ -2117,10 +2117,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Esperando ou temendo o momento em que o sino tocar"
   },
   RelicConfig_13886_BattleDesc = {
-    Text = "Cada vez que você reinicia o baralho, adicione 2 <DerivativeCardKeywords_6:\"Tridente\"> e 1 <DerivativeCardKeywords_5:\"Parasol\"> à sua mão."
+    Text = "A cada vez que reiniciar o baralho, adicione 2 <DerivativeCardKeywords_5:\"tridente\"> e 1 <DerivativeCardKeywords_6:\"guarda-chuva\"> à sua mão"
   },
   RelicConfig_13886_Desc = {
-    Text = "Cada vez que você reinicia o baralho, adicione 2 <DerivativeCardKeywords_6:\"Tridente\"> e 1 <DerivativeCardKeywords_5:\"Parasol\"> à sua mão."
+    Text = "A cada vez que reiniciar o baralho, adicione 2 <DerivativeCardKeywords_5:\"tridente\"> e 1 <DerivativeCardKeywords_6:\"guarda-chuva\"> à sua mão"
   },
   RelicConfig_13886_Name = {
     Text = "<WhiteQuality:☆Bolsa de Dama☆>"
@@ -2129,10 +2129,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Deveria carregar delicadeza, não morte"
   },
   RelicConfig_13887_BattleDesc = {
-    Text = "No início do turno, adicione 1 <DerivativeCardKeywords_5:\"Tridente\"> à mão. Após liberar exaltar, aumente <PowerIconKeywords:STR> de todos os \"Tridentes\" na mão em [Arg2]"
+    Text = "No início do turno, adiciona 1 cartão <DerivativeCardKeywords_5:\"tridente\"> à mão. Após liberar a exaltação, aumenta o poder de todos os <DerivativeCardKeywords_5:\"tridente\"><PowerIconKeywords:poder> na mão em [Arg2]"
   },
   RelicConfig_13887_Desc = {
-    Text = "No início do turno, adicione 1 <DerivativeCardKeywords_5:\"Tridente\"> à mão. Após liberar exaltar, aumente <PowerIconKeywords:STR> de todos os \"Tridentes\" na mão em [Arg2]"
+    Text = "No início do turno, adiciona 1 cartão <DerivativeCardKeywords_5:\"tridente\"> à mão. Após liberar a exaltação, aumenta o poder de todos os <DerivativeCardKeywords_5:\"tridente\"><PowerIconKeywords:poder> na mão em [Arg2]"
   },
   RelicConfig_13887_Name = {
     Text = "<WhiteQuality:tridente>"
@@ -2189,10 +2189,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Refletiu uma sombra distorcida"
   },
   RelicConfig_13892_BattleDesc = {
-    Text = "Ganhe uma missão. Complete a missão para receber recompensas. [Event Placeholder]"
+    Text = "Obtenha uma missão. Complete a missão para ganhar recompensas. [Espaço reservado para evento de missão]"
   },
   RelicConfig_13892_Desc = {
-    Text = "Ganhe uma missão. Complete a missão para receber recompensas. [Event Placeholder]"
+    Text = "Obtenha uma missão. Complete a missão para ganhar recompensas. [Espaço reservado para evento de missão]"
   },
   RelicConfig_13892_Name = {
     Text = "<WhiteQuality:Diário Velho>"
@@ -2231,7 +2231,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Sempre que perder vida, o Despertado com menos loucura ganha 10 loucura. A cada 5 perdas de vida, recupera 20% da vida perdida"
   },
   RelicConfig_13895_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono\"Análise\">"
+    Text = "<OrangeQuality:pêndulo crono\"análise\">"
   },
   RelicConfig_13896_BattleDesc = {
     Text = "A saúde máxima aumenta em 2. A cada vez que o baralho for resetado, adicione 1 <DerivativeCardKeywords_9:\"Tropeço\"> ao baralho de puxar"
@@ -2246,10 +2246,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Queime a lucidez, caia na ilusão"
   },
   RelicConfig_13897_BattleDesc = {
-    Text = "\"<ExaltIconKeywords:Rouse>\" persiste no final da curva."
+    Text = "\"<ExaltIconKeywords:Despertar da Consciência>\" permanece no final do turno"
   },
   RelicConfig_13897_Desc = {
-    Text = "\"<ExaltIconKeywords:Rouse>\" persiste no final da curva."
+    Text = "\"<ExaltIconKeywords:Despertar da Consciência>\" permanece no final do turno"
   },
   RelicConfig_13897_Name = {
     Text = "Espelho branco"
@@ -2273,7 +2273,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início do turno, <ProficientInRealmsIconKeywords:Maestria em Domínios> aumenta em 50. Quando não estiver em estado negativo, <ProficientInRealmsIconKeywords:Maestria em Domínios> aumenta para 150"
   },
   RelicConfig_13899_Name = {
-    Text = "<WhiteQuality:☆\"Pela Liberdade\"☆>"
+    Text = "<WhiteQuality:☆\"Liberdade\"☆>"
   },
   RelicConfig_13899_StoryDesc = {
     Text = "Um punhado de prata nostálgica"
@@ -2399,7 +2399,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:Devoção>"
   },
   RelicConfig_13911_StoryDesc = {
-    Text = "\"Eu te darei qualquer coisa, qualquer coisa mesmo. Por favor, tenha piedade de mim.\""
+    Text = "\"Aqui, pode levar tudo, por favor, poupe-me.\""
   },
   RelicConfig_13912_BattleDesc = {
     Text = "Ao final da rodada, a cada 1 carta na mão, ganhe 1 ponto de poder ao iniciar a próxima rodada"
@@ -2408,7 +2408,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Ao final da rodada, a cada 1 carta na mão, ganhe 1 ponto de poder ao iniciar a próxima rodada"
   },
   RelicConfig_13912_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Desempenho\">"
+    Text = "<OrangeQuality: pêndulo crono\"interpretação\">"
   },
   RelicConfig_13913_BattleDesc = {
     Text = "Ao iniciar a rodada, se a vida for maior que [Arg1], perca [Arg1] de vida, ganhando [Arg2] pontos de <PowerIconKeywords:poder> e [Arg3] pontos de <AlertIconKeywords:alerta> durante a rodada"
@@ -2425,10 +2425,10 @@ Uma parte sagrada.
 Mesmo separada do corpo, ainda se sente o calor]]
   },
   RelicConfig_13914_BattleDesc = {
-    Text = "\"Ataque\" ganha 2 Aritmética e descarta 1 cartão aleatório; \"Defesa\" compra 2 cartões e perde 1 Aritmética. Pode ser ativado até 3 vezes por turno."
+    Text = "\"Golpe\" ganha 2 pontos de poder, descarta 1 carta aleatória; \"Defesa\" compra 2 cartas, perde 1 ponto de poder. Máximo de 3 ativações por turno"
   },
   RelicConfig_13914_Desc = {
-    Text = "\"Ataque\" ganha 2 Aritmética e descarta 1 cartão aleatório; \"Defesa\" compra 2 cartões e perde 1 Aritmética. Pode ser ativado até 3 vezes por turno."
+    Text = "\"Golpe\" ganha 2 pontos de poder, descarta 1 carta aleatória; \"Defesa\" compra 2 cartas, perde 1 ponto de poder. Máximo de 3 ativações por turno"
   },
   RelicConfig_13914_Name = {
     Text = "<RedQuality:Disco da Felicidade>"
@@ -2443,7 +2443,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Efeito de bônus da recomendação de domínio aumentado para 50%, no início da fase sua <ProficientInRealmsIconKeywords:Maestria em Domínios> é dobrada"
   },
   RelicConfig_13915_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Entrando no Sonho\">"
+    Text = "<OrangeQuality: pêndulo crono\"mergulho\">"
   },
   RelicConfig_13916_BattleDesc = {
     Text = "Após liberar a Fúria Explosiva, o próximo cartão de comando jogado tem efeito 2 vezes"
@@ -2452,13 +2452,13 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Após liberar a Fúria Explosiva, o próximo cartão de comando jogado tem efeito 2 vezes"
   },
   RelicConfig_13916_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mergulhando\">"
+    Text = "<OrangeQuality: pêndulo crono\"mergulho profundo\">"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "Se a intenção do inimigo for ataque, causar dano fará com que seu <PowerIconKeywords: poder> diminua temporariamente [Arg1] pontos, caso contrário, adicionará sangramento equivalente a 25% do dano <BleedingIconKeywords: sangramento>, podendo ser ativado no máximo 6 vezes por rodada"
+    Text = "Se a intenção do inimigo for ataque, causar dano fará com que seu <ExhaustionIconKeywords: poder> diminua temporariamente [Arg1] pontos, caso contrário, adicionará sangramento equivalente a 25% do dano <BleedingIconKeywords: sangramento>, podendo ser ativado no máximo 6 vezes por rodada"
   },
   RelicConfig_13917_Desc = {
-    Text = "Se a intenção do inimigo for ataque, causar dano fará com que seu <PowerIconKeywords: poder> diminua temporariamente [Arg1] pontos, caso contrário, adicionará sangramento equivalente a 25% do dano <BleedingIconKeywords: sangramento>, podendo ser ativado no máximo 6 vezes por rodada"
+    Text = "Se a intenção do inimigo for ataque, causar dano fará com que seu <ExhaustionIconKeywords: poder> diminua temporariamente [Arg1] pontos, caso contrário, adicionará sangramento equivalente a 25% do dano <BleedingIconKeywords: sangramento>, podendo ser ativado no máximo 6 vezes por rodada"
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:Coração Alienígena>"
@@ -2467,10 +2467,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Dois \"corações\" juntos"
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "Cada vez que causa dano, ganha [Arg1] pontos de <PowerIconKeywords:força> temporária, até 3 vezes. Ao atingir o máximo, o efeito dobra"
+    Text = "A cada vez que Dano Ativo ou Dano de tentáculo for causado, ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário, até 3 vezes. Com o máximo de capas, o efeito é dobrado."
   },
   RelicConfig_13918_Desc = {
-    Text = "Cada vez que causa dano, ganha [Arg1] pontos de <PowerIconKeywords:força> temporária, até 3 vezes. Ao atingir o máximo, o efeito dobra"
+    Text = "A cada vez que Dano Ativo ou Dano de tentáculo for causado, ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário, até 3 vezes. Com o máximo de capas, o efeito é dobrado."
   },
   RelicConfig_13918_Name = {
     Text = "<WhiteQuality:Ágata Enrolada>"
@@ -2494,7 +2494,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Efeito de fraqueza aumentado em 5%. Ao aplicar <WeaknessIconKeywords:fraqueza>, rouba temporariamente [Arg1] pontos de <PowerIconKeywords:força> do alvo"
   },
   RelicConfig_13920_Desc = {
-    Text = "Efeito de Sintoma: Enfraquecer aumentado em 5%. Ao aplicar <WeaknessIconKeywords:Sintoma: Enfraquecer>, rouba temporariamente [Arg1] pontos de <PowerIconKeywords:FOR> do alvo"
+    Text = "Efeito de fraqueza aumentado em 5%. Ao aplicar <WeaknessIconKeywords:fraqueza>, rouba temporariamente [Arg1] pontos de <PowerIconKeywords:força> do alvo"
   },
   RelicConfig_13920_Name = {
     Text = "<WhiteQuality:Foto Desbotada>"
@@ -2525,13 +2525,13 @@ Mesmo separada do corpo, ainda se sente o calor]]
   },
   RelicConfig_13922_StoryDesc = {Text = "Derretendo"},
   RelicConfig_13923_BattleDesc = {
-    Text = "Para cada dano causado, ganhe [Arg1] de escudo. A cada 3 escudos restantes no início do turno, ganhe 1 de <PowerIconKeywords:força> temporária e dano de tentáculo"
+    Text = "Para cada instância de Dano Ativo ou Dano de tentáculo causado, ganhe [Arg1] de Escudo. No início do turno, para cada 3 de Escudo restante, ganhe 1 de <PowerIconKeywords:FOR> Temporário e Dano de tentáculo."
   },
   RelicConfig_13923_Desc = {
-    Text = "Para cada dano causado, ganhe [Arg1] de escudo. A cada 3 escudos restantes no início do turno, ganhe 1 de <PowerIconKeywords:força> temporária e dano de tentáculo"
+    Text = "Para cada instância de Dano Ativo ou Dano de tentáculo causado, ganhe [Arg1] de Escudo. No início do turno, para cada 3 de Escudo restante, ganhe 1 de <PowerIconKeywords:FOR> Temporário e Dano de tentáculo."
   },
   RelicConfig_13923_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Segredo\">"
+    Text = "<OrangeQuality:pêndulo crono\"oculto\">"
   },
   RelicConfig_13924_BattleDesc = {
     Text = "Sempre que o efeito <TransitionIconKeywords: salto> é ativado, roube [Arg1] pontos temporários de <PowerIconKeywords: poder> de todos os inimigos; se houver apenas 1 inimigo, roube [Arg2] pontos temporários de <PowerIconKeywords: poder> adicionais"
@@ -2567,7 +2567,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<OrangeQuality:☆Medalha da Guilda☆>"
   },
   RelicConfig_13926_StoryDesc = {
-    Text = "\"Vista isso, e você será um membro da Câmara de Comércio de Londinium.\""
+    Text = "\"Coloque isso e você será um membro da Guilda de Lentini.\""
   },
   RelicConfig_13927_BattleDesc = {
     Text = "Ao pegar, remova 1 cartão sintoma. Atualize 1 marca aleatória para uma marca avançada"
@@ -2591,7 +2591,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<OrangeQuality:Espelho Ritual de Mênfis>"
   },
   RelicConfig_13928_StoryDesc = {
-    Text = "\"O que você viu dentro?\""
+    Text = "\"O que você viu lá dentro?\""
   },
   RelicConfig_13929_BattleDesc = {
     Text = "Cada vez que você perde Vida, ganha [Arg1] <plural value=\"[Arg1]\" singular=\"capa\" plural=\"capas\"> de <RetaliateIconKeywords:Contador>. Se este for o 3º acionamento em um único turno, aciona 100% de <RetaliateIconKeywords:Contador> contra todos os inimigos."
@@ -2618,10 +2618,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Um ungüento caseiro para feridas, não use sem orientação médica"
   },
   RelicConfig_13931_BattleDesc = {
-    Text = "Ganhe [Arg1] <PowerIconKeywords:STR> ao ser coletado. Ganhe [Arg2] Temporário <PowerIconKeywords:STR> sempre que um <DerivativeCardKeywords_2:\"Embrião\"> for fundido"
+    Text = "Ao pegar, ganha [Arg1] de <PowerIconKeywords:força>. Cada vez que um <DerivativeCardKeywords_2:\"embrião\"> é fundido, ganha [Arg2] de <PowerIconKeywords:força> temporária"
   },
   RelicConfig_13931_Desc = {
-    Text = "Ganhe [Arg1] <PowerIconKeywords:STR> ao ser coletado. Ganhe [Arg2] Temporário <PowerIconKeywords:STR> sempre que um <DerivativeCardKeywords_2:\"Embrião\"> for fundido"
+    Text = "Ao pegar, ganha [Arg1] de <PowerIconKeywords:força>. Cada vez que um <DerivativeCardKeywords_2:\"embrião\"> é fundido, ganha [Arg2] de <PowerIconKeywords:força> temporária"
   },
   RelicConfig_13931_Name = {
     Text = "<WhiteQuality:Seixo Ensanguentado>"
@@ -2630,10 +2630,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Um, dois, três, quatro, cinco"
   },
   RelicConfig_13932_BattleDesc = {
-    Text = "A cada terceira vez que \"Defesa\" é jogado, ganhe [Arg1] pontos de Escudo. O respectivo Despertador ganha 15 Aliemus."
+    Text = "A cada 3ª vez que usar \"Defesa\", ganha [Arg1] de escudo e 15 de loucura"
   },
   RelicConfig_13932_Desc = {
-    Text = "A cada terceira vez que \"Defesa\" é jogado, ganhe [Arg1] pontos de Escudo. O respectivo Despertador ganha 15 Aliemus."
+    Text = "A cada 3ª vez que usar \"Defesa\", ganha [Arg1] de escudo e 15 de loucura"
   },
   RelicConfig_13932_Name = {
     Text = "<WhiteQuality:Luvas Silenciosas>"
@@ -2699,10 +2699,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Desafio Diário Substituto 1"
   },
   RelicConfig_13939_BattleDesc = {
-    Text = "No início da rodada 3, aumente a taxa crítica nesta batalha em 15%, e adicione 1 <DerivativeCardKeywords_39:\"Ecos do Passado\"> à sua mão."
+    Text = "No início da 3ª rodada, a taxa de crítico nesta batalha aumenta em 15%, adicionando 1 carta <DerivativeCardKeywords_39:\"Eco do Passado\"> à mão"
   },
   RelicConfig_13939_Desc = {
-    Text = "No início da rodada 3, aumente a taxa crítica nesta batalha em 15%, e adicione 1 <DerivativeCardKeywords_39:\"Ecos do Passado\"> à sua mão."
+    Text = "No início da 3ª rodada, a taxa de crítico nesta batalha aumenta em 15%, adicionando 1 carta <DerivativeCardKeywords_39:\"Eco do Passado\"> à mão"
   },
   RelicConfig_13939_Name = {
     Text = "<OrangeQuality:Tributo do Passado>"
@@ -2723,16 +2723,16 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Elegante e caro, mas não muito prático"
   },
   RelicConfig_13941_BattleDesc = {
-    Text = "\"Strike\" restaura [Arg1] Vida e reduz [Arg1] pilhas de <IntoxicationIconKeywords:Veneno>."
+    Text = "\"Impacto\" recupera [Arg1] pontos de vida e reduz em [Arg1] camadas <IntoxicationIconKeywords:veneno>"
   },
   RelicConfig_13941_Desc = {
-    Text = "\"Strike\" restaura [Arg1] Vida e reduz [Arg1] pilhas de <IntoxicationIconKeywords:Veneno>."
+    Text = "\"Impacto\" recupera [Arg1] pontos de vida e reduz em [Arg1] camadas <IntoxicationIconKeywords:veneno>"
   },
   RelicConfig_13941_Name = {
     Text = "<WhiteQuality:Pinça Hemostática>"
   },
   RelicConfig_13941_StoryDesc = {
-    Text = "\"Apressa-te, apressa-te! Dá-me isso!\""
+    Text = "\"Rápido, rápido, me dê isso!\""
   },
   RelicConfig_13942_BattleDesc = {
     Text = "Para cada tentáculo, receberá [Arg1] pontos de escudo ao final do turno; se o tentáculo estiver em postura de mar calmo, esse efeito obterá um adicional de 50% de escudo"
@@ -2819,10 +2819,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<RedQuality:Pêndulo Dimensional–Espreita>"
   },
   RelicConfig_140840_BattleDesc = {
-    Text = "Limite de cartas na mão +1. No início da batalha, gera 1 carta \"<DerivativeCardKeywords_148:驭魇>\" e coloca na mão. Ao Disparar o \"Golpe Básico\" do Corpo Desperto, o Poder de cálculo de \"<DerivativeCardKeywords_148:驭魇>\" -1 e causa [Arg1] pontos de Corrosão a todos os inimigos. Ao Disparar a \"Defesa Básica\" do Corpo Desperto, obtém [Arg2] pontos de Força e o Efeito de Dano Final e a Força da próxima vez que Disparar \"<DerivativeCardKeywords_148:驭魇>\" aumentam em [Arg3]%."
+    Text = "Limite de cartas na mão +1. No início da batalha, gera 1 carta \"<DerivativeCardKeywords_148:Domar Pesadelo>\" e coloca na mão. Ao Disparar o \"Golpe Básico\" do Corpo Desperto, o Consumo de potência de cálculo de \"<DerivativeCardKeywords_148:Domar Pesadelo>\" -1 e causa [Arg1] pontos de Corrosão a todos os inimigos. Ao Disparar a \"Defesa Básica\" do Corpo Desperto, obtém [Arg2] pontos de Força e o Efeito de Dano Final e a Força da próxima vez que Disparar \"<DerivativeCardKeywords_148:Domar Pesadelo>\" aumentam em [Arg3]%."
   },
   RelicConfig_140840_Desc = {
-    Text = "Limite de cartas na mão +1. No início da batalha, gera 1 carta \"<DerivativeCardKeywords_148:驭魇>\" e coloca na mão. Ao Disparar o \"Golpe Básico\" do Corpo Desperto, o Poder de cálculo de \"<DerivativeCardKeywords_148:驭魇>\" -1 e causa [Arg1] pontos de Corrosão a todos os inimigos. Ao Disparar a \"Defesa Básica\" do Corpo Desperto, obtém [Arg2] pontos de Força e o Efeito de Dano Final e a Força da próxima vez que Disparar \"<DerivativeCardKeywords_148:驭魇>\" aumentam em [Arg3]%."
+    Text = "Limite de cartas na mão +1. No início da batalha, gera 1 carta \"<DerivativeCardKeywords_148:Domar Pesadelo>\" e coloca na mão. Ao Disparar o \"Golpe Básico\" do Corpo Desperto, o Consumo de potência de cálculo de \"<DerivativeCardKeywords_148:Domar Pesadelo>\" -1 e causa [Arg1] pontos de Corrosão a todos os inimigos. Ao Disparar a \"Defesa Básica\" do Corpo Desperto, obtém [Arg2] pontos de Força e o Efeito de Dano Final e a Força da próxima vez que Disparar \"<DerivativeCardKeywords_148:Domar Pesadelo>\" aumentam em [Arg3]%."
   },
   RelicConfig_140840_Name = {
     Text = "O Esforço Inútil"
@@ -2882,10 +2882,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Doce e precioso... ou será que não?"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "No início do turno, Ogier Ligado pelo Juramento ganha [Arg1] de Fúria, e \"Surge Sombrio\" não reduz mais o número de compras de carta."
+    Text = "No início do turno, Ogier: Fiel ao Juramento ganha [Arg1] de Fúria. \"Ressaca\" não reduz mais a compra de cartas. O máximo de capas de \"Ressaca\" e \"Culpa\" aumenta para 5."
   },
   RelicConfig_148525_Desc = {
-    Text = "No início do turno, Ogier Ligado pelo Juramento ganha [Arg1] de Fúria, e \"Surge Sombrio\" não reduz mais o número de compras de carta."
+    Text = "No início do turno, Ogier: Fiel ao Juramento ganha [Arg1] de Fúria. \"Ressaca\" não reduz mais a compra de cartas. O máximo de capas de \"Ressaca\" e \"Culpa\" aumenta para 5."
   },
   RelicConfig_148525_Name = {
     Text = "<OrangeQuality:Imagem Dimensional·Juramento Negativo·Ogier>"
@@ -2902,14 +2902,68 @@ Mesmo separada do corpo, ainda se sente o calor]]
   RelicConfig_149665_StoryDesc = {
     Text = "Não traz o frio.\nApenas lembra à terra que o inverno nunca foi embora."
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "No início da exploração, Limite de criação+1, e o ambiente atual é tratado como \"Campos de Gelo\"."
+  },
+  RelicConfig_150663_Desc = {
+    Text = "No início da exploração, Limite de criação+1, e o ambiente atual é tratado como \"Campos de Gelo\"."
+  },
+  RelicConfig_150663_Name = {
+    Text = "<OrangeQuality:Globo de Cristal>"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = "Não traz o frio.\nApenas lembra à terra que o inverno nunca foi embora."
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "Limite de cartas na mão +1. No início da batalha, adicione 1 <DerivativeCardKeywords_164:\"Caldeirão\"> à sua mão. No início do turno, se você tiver um <DerivativeCardKeywords_164:\"Caldeirão\">, pode Esgotar 1 carta da sua mão e colocá-la no <DerivativeCardKeywords_164:\"Caldeirão\">. Quando as condições de preparo forem atendidas, o <DerivativeCardKeywords_164:\"Caldeirão\"> se transforma em uma <DerivativeCardKeywords_165:\"Poção\">."
+  },
+  RelicConfig_151981_Desc = {
+    Text = "Limite de cartas na mão +1. No início da batalha, adicione 1 <DerivativeCardKeywords_164:\"Caldeirão\"> à sua mão. No início do turno, se você tiver um <DerivativeCardKeywords_164:\"Caldeirão\">, pode Esgotar 1 carta da sua mão e colocá-la no <DerivativeCardKeywords_164:\"Caldeirão\">. Quando as condições de preparo forem atendidas, o <DerivativeCardKeywords_164:\"Caldeirão\"> se transforma em uma <DerivativeCardKeywords_165:\"Poção\">."
+  },
+  RelicConfig_151981_Name = {
+    Text = "Distintivo Policial"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "Talvez sejam necessários muitos séculos mais até que alguém descubra por que uma história ambientada numa floresta à meia-noite, sob uma lua de sangue — com Bruxas e Videntes — ainda precisa realizar uma eleição para xerife."
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "No início do turno e após liberar Fúria Explosiva, ganha 1 capa de \"<Genesis_Ogier_Tips_1:Arrancada>\". A cada 2 Ordens de chave liberadas, converte \"<Genesis_Ogier_Tips_1:Arrancada>\" em \"<Genesis_Ogier_Tips_2:Investida Desenfreada>\". Quando \"<Genesis_Ogier_Tips_2:Investida Desenfreada>\" atingir 16 capas pela primeira vez, remove \"<Genesis_Ogier_Tips_2:Investida Desenfreada>\" e ganha \"<Genesis_Ogier_Tips_3:Carga Rumo à Glória>\"."
+  },
+  RelicConfig_152074_Desc = {
+    Text = "No início do turno e após liberar Fúria Explosiva, ganha 1 capa de \"<Genesis_Ogier_Tips_1:Arrancada>\". A cada 2 Ordens de chave liberadas, converte \"<Genesis_Ogier_Tips_1:Arrancada>\" em \"<Genesis_Ogier_Tips_2:Investida Desenfreada>\". Quando \"<Genesis_Ogier_Tips_2:Investida Desenfreada>\" atingir 16 capas pela primeira vez, remove \"<Genesis_Ogier_Tips_2:Investida Desenfreada>\" e ganha \"<Genesis_Ogier_Tips_3:Carga Rumo à Glória>\"."
+  },
+  RelicConfig_152074_Name = {
+    Text = "Espora Cerimonial"
+  },
+  RelicConfig_152074_StoryDesc = {
+    Text = "Um símbolo da cavalaria, banhado a ouro e concedido pelo rei. No entanto, como um mero escudeiro, ele recebeu apenas um par de esporas de prata. Quanto à promessa dourada... essa esperança foi rompida há muito tempo."
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "No início do turno, Vivian ganha [Arg1] Fúria. O limite de <LianyaoKeywords:Preparar> aumenta de 3 para 5. No início da batalha, <LianyaoKeywords:Preparar> uma vez e reduza a contagem regressiva do <DerivativeCardKeywords_166:Caldeirão> em 3."
+  },
+  RelicConfig_152481_Desc = {
+    Text = "No início do turno, Vivian ganha [Arg1] Fúria. O limite de <LianyaoKeywords:Preparar> aumenta de 3 para 5. No início da batalha, <LianyaoKeywords:Preparar> uma vez e reduza a contagem regressiva do <DerivativeCardKeywords_166:Caldeirão> em 3."
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:Imagem Dimensional: Vivian>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "No início do turno, Murphy ganha [Arg1] pontos de aliemus. O \"golpe\" e a \"defesa\" de Murphy podem converter [Arg2]% do \"sacrifício\" em dano de tentáculo temporário, mas só podem ser ativados uma vez por turno."
+  },
+  RelicConfig_153931_Desc = {
+    Text = "No início do turno, Murphy ganha [Arg1] pontos de aliemus. O \"golpe\" e a \"defesa\" de Murphy podem converter [Arg2]% do \"sacrifício\" em dano de tentáculo temporário, mas só podem ser ativados uma vez por turno."
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:Imagem Dimensional·Murphy>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "A cada dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 5 camadas. Ao atingir o máximo, ganha [Arg1] de força"
+    Text = "Para cada instância de Dano Ativo ou Dano de tentáculo causado, ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário, até 5 capas. Ao atingir o limite de capas, ganhe [Arg1] de <PowerIconKeywords:FOR>."
   },
   RelicConfig_20164_Desc = {
-    Text = "A cada dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 5 camadas. Ao atingir o máximo, ganha [Arg1] de força"
+    Text = "Para cada instância de Dano Ativo ou Dano de tentáculo causado, ganhe [Arg1] de <PowerIconKeywords:FOR> Temporário, até 5 capas. Ao atingir o limite de capas, ganhe [Arg1] de <PowerIconKeywords:FOR>."
   },
   RelicConfig_20164_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Agitação\">"
+    Text = "<OrangeQuality: pêndulo crono\"insone\">"
   },
   RelicConfig_20165_BattleDesc = {
     Text = "Ao coletar, desperte todos os despertadores. Após jogar <ExaltIconKeywords:despertar>, receba aleatoriamente 2 cartas de comando desse despertador e adicione \"exausto\" e \"ilusão\""
@@ -2930,7 +2984,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<ProficientInRealmsIconKeywords:Maestria em Domínios> aumenta 100. Recoloca a primeira carta jogada a cada turno do monte de descarte na sua mão. No início do turno ultra, quando o limite de cartas na mão +5 e duplica sua mão, as cartas copiadas recebem <NothingnessIconKeywords:Nada> e <DepleteIconKeywords:Consumo>."
   },
   RelicConfig_20166_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Roubo de Sonho\">"
+    Text = "<OrangeQuality:pêndulo crono\"sonho furtado\">"
   },
   RelicConfig_20167_BattleDesc = {
     Text = "No final do turno, se houver aritmética restante, na próxima rodada, compre 2 cartas extras; se houver cartas restantes, na próxima rodada, ganhe 2 pontos extras de aritmética"
@@ -2951,7 +3005,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Limite de tentáculo +2. Após liberar a explosão da loucura, o dano de tentáculo aumenta em [Arg1]. Se você soltar 3 explosões de loucura em uma rodada, todos os tentáculos serão ativados uma vez"
   },
   RelicConfig_20168_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Soneca Leve\">"
+    Text = "<OrangeQuality: pêndulo crono\"sono leve\">"
   },
   RelicConfig_20169_BattleDesc = {
     Text = "<ProficientInRealmsIconKeywords:Domínio de área> +100. Cada carta Disparada, <EmbryoFusionIconKeywords:Fusão de embriões> +10; quando a Vida estiver abaixo de 25%, o aumento se torna 20%. Este efeito pode ser acionado no máximo 10 vezes por turno."
@@ -2960,13 +3014,13 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<ProficientInRealmsIconKeywords:Domínio de área> +100. Cada carta Disparada, <EmbryoFusionIconKeywords:Fusão de embriões> +10; quando a Vida estiver abaixo de 25%, o aumento se torna 20%. Este efeito pode ser acionado no máximo 10 vezes por turno."
   },
   RelicConfig_20169_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Impulso\">"
+    Text = "<OrangeQuality: pêndulo crono\"fluxo\">"
   },
   RelicConfig_20170_BattleDesc = {
-    Text = "No início da batalha, todos os Despertadores ganham 50 pontos de Aliemus. Puxe 2 <DerivativeCardKeywords_1:\"Eco Eclipsado\"> para sua mão."
+    Text = "Ao início da batalha, todos os despertadores ganham 50 pontos de loucura. Coloque 2 cartas de<DerivativeCardKeywords_1:\"eco das sombras\"> na sua mão"
   },
   RelicConfig_20170_Desc = {
-    Text = "No início da batalha, todos os Despertadores ganham 50 pontos de Aliemus. Puxe 2 <DerivativeCardKeywords_1:\"Eco Eclipsado\"> para sua mão."
+    Text = "Ao início da batalha, todos os despertadores ganham 50 pontos de loucura. Coloque 2 cartas de<DerivativeCardKeywords_1:\"eco das sombras\"> na sua mão"
   },
   RelicConfig_20170_Name = {
     Text = "<OrangeQuality:Equipamento de Comunicação+>"
@@ -2993,7 +3047,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Após jogar 3 cartas de comando em uma rodada, ganha 1 <DerivativeCardKeywords_4:\"inspiração\">, ao atingir 6 cartas, ganhe mais 1 <DerivativeCardKeywords_4:\"inspiração\">, e ao atingir 10, no início da próxima rodada, pode escolher 2 cartas do baralho para adicionar à mão"
   },
   RelicConfig_20172_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Eco\">"
+    Text = "<OrangeQuality: pêndulo crono\"eco\">"
   },
   RelicConfig_20173_BattleDesc = {
     Text = "Dano aumentado em 50% contra inimigos em estado negativo, e o executor ganha 100 de loucura ao matar um inimigo"
@@ -3014,7 +3068,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao coletar, Dano potencializado da equipe x150%. No início do turno, causa [Arg1] de <FixedDamage:Dano Puro> a um inimigo aleatório. Para cada Ordem de chave usada nesta batalha, aumenta o Dano causado em [Arg2]. Este bônus de Dano usufrui do bônus de Dano potencializado da equipe."
   },
   RelicConfig_20174_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Perdido\">"
+    Text = "<OrangeQuality:pêndulo crono\"perda\">"
   },
   RelicConfig_20175_BattleDesc = {
     Text = "O efeito de <WeaknessIconKeywords:fraqueza> causado aumenta em 8%, o efeito de <VulnerabilityIconKeywords:vulnerável> aumenta em 25%. Ao aplicar <WeaknessIconKeywords:fraqueza> ou <VulnerabilityIconKeywords:vulnerável>, roube temporariamente [Arg1] de <PowerIconKeywords:poder> do alvo"
@@ -3044,10 +3098,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao ser coletado, a resistência à morte se dobra. Após causar dano, também aplicará um <BleedingIconKeywords:sangrando> equivalente a 50% do dano ao alvo. Cada vez que a resistência à morte é ativada, o sangramento de todos os inimigos será ativado imediatamente uma vez"
   },
   RelicConfig_20177_Desc = {
-    Text = "Ao ser coletado, a resistência à morte se dobra. Após causar dano, também aplicará um <BleedingIconKeywords:sangrando> equivalente a 50% do dano ao alvo. Cada vez que a resistência à morte é ativada, o sangramento de todos os inimigos será ativado imediatamente uma vez"
+    Text = "Pegar este item após a morte dobra a Resistência à Morte. Após causar Dano ativo ou Dano de tentáculo, inflige <BleedingIconKeywords:Sangramento> igual a 50% do Dano causado. Sempre que a Resistência à Morte for ativada, todos os inimigos ativam imediatamente 1 ocorrência de Sangramento."
   },
   RelicConfig_20177_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Revival\">"
+    Text = "<OrangeQuality: pêndulo crono\"ressurreição\">"
   },
   RelicConfig_20178_BattleDesc = {
     Text = "A cada dano ativo, ganha 3 de loucura e aplica [Arg1] camadas de <IntoxicationIconKeywords:veneno> no alvo. Após 25 ativações na batalha, aplica veneno em todos os inimigos"
@@ -3062,10 +3116,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Uma mãe carinhosa, remendando as feridas do coração"
   },
   RelicConfig_21906_BattleDesc = {
-    Text = "\"Ataque\" ganha 3 Aritméticas e descarta 1 carta aleatória; \"Defesa\" compra 3 cartas e perde 1 Aritmética."
+    Text = "\"Golpe\" ganha 3 pontos de poder, descarta 1 carta aleatória; \"Defesa\" compra 3 cartas, perde 1 ponto de poder"
   },
   RelicConfig_21906_Desc = {
-    Text = "\"Ataque\" ganha 3 Aritméticas e descarta 1 carta aleatória; \"Defesa\" compra 3 cartas e perde 1 Aritmética."
+    Text = "\"Golpe\" ganha 3 pontos de poder, descarta 1 carta aleatória; \"Defesa\" compra 3 cartas, perde 1 ponto de poder"
   },
   RelicConfig_21906_Name = {
     Text = "<RedQuality:Disco da Felicidade+>"
@@ -3080,16 +3134,16 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "A cada vez que ativar a devorar, ganhe 30 <EmbryoFusionIconKeywords: fusão de embrião> e [Arg1] pontos <PowerIconKeywords:poder>. Se ativar pela 2ª vez em um turno, ganhe 1 ponto de poder e compre 1 carta; se ativar pela 3ª vez em um turno, ganhe 2 pontos de poder e compre 2 cartas"
   },
   RelicConfig_23688_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Reverberação\">"
+    Text = "<OrangeQuality: pêndulo crono\"reverberação\">"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "Após a coleta, todos os corpos despertos ganham 30 pontos de loucura. A cada liberação de Fúria Explosiva, aumenta 1 ponto de contagem. Após liberar a ordem de chave, ganhe [Arg1] pontos de precaução temporária, [Arg2] pontos de <PowerIconKeywords:força> temporária e todos os corpos despertos ganham 6 pontos de loucura, consumindo toda a contagem, cada ponto de contagem toma efeito 1 vez adicional."
+    Text = "Ao pegar, concede a todos os Corpos Despertos 30 de Fúria. Cada liberação de Fúria Explosiva aumenta o Contador em 1 ponto. Após liberar a Ordem de chave, ganha [Arg1] de Precaução temporária, [Arg2] de <PowerIconKeywords:FOR> Temporária e todos os Corpos Despertos ganham 6 de Fúria, consumindo todo o Contador, com cada ponto de Contador fazendo efeito 1 vez adicional."
   },
   RelicConfig_23689_Desc = {
-    Text = "Após coletar, todos os corpos despertos ganham 30 pontos de fúria. A cada liberação de explosão de fúria, aumenta 1 ponto de contagem. Após liberar a ordem de chave, ganhe [Arg1] pontos de precaução temporária, [Arg2] pontos de <PowerIconKeywords:força> temporários e todos os corpos despertos ganham 6 pontos de fúria, consumindo toda a contagem, cada ponto de contagem tem efeito adicional 1 vez."
+    Text = "Ao pegar, concede a todos os Corpos Despertos 30 de Fúria. Cada liberação de Fúria Explosiva aumenta o Contador em 1 ponto. Após liberar a Ordem de chave, ganha [Arg1] de Precaução temporária, [Arg2] de <PowerIconKeywords:FOR> Temporária e todos os Corpos Despertos ganham 6 de Fúria, consumindo todo o Contador, com cada ponto de Contador fazendo efeito 1 vez adicional."
   },
   RelicConfig_23689_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Carga\">"
+    Text = "<OrangeQuality:pêndulo crono\"acumulação\">"
   },
   RelicConfig_23690_BattleDesc = {
     Text = "Para cada 1 ponto de poder de cálculo adicional ou carta adicional comprada, roube [Arg1] pontos de <PowerIconKeywords:força> de todos os inimigos, ganhe 4% de Taxa de Crítico Temporária, e os efeitos em batalhas de Elite ou Líder são dobrados. Após o início do Turno Ultra, ganhe [Arg2] pontos de <PowerIconKeywords:força>, e o Dano Crítico aumenta em 15%."
@@ -3098,34 +3152,34 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Para cada 1 ponto de poder ou 1 carta extra que você ganha, roube [Arg1] pontos de <PowerIconKeywords:força> de todos os inimigos, ganhando 4% de Taxa de Crítico Temporária, e os efeitos de Elite ou Batalha do Líder são dobrados. Após o início do Turno Ultra, ganhe [Arg2] pontos de <PowerIconKeywords:força> e Dano Crítico +15%."
   },
   RelicConfig_23690_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Fissura\">"
+    Text = "<OrangeQuality:pêndulo crono\"fissura\">"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "Para cada 5 danos causados, recupere [Arg1] de vida. Para cada vida perdida, dano de tentáculo +[Arg2], se perder mais de [Arg3] de vida, ative todos os tentáculos 1 vez"
+    Text = "A cada 5 danos ativos ou de tentáculos causados, recupera [Arg1] de vida. A cada 1 perda de vida, dano de tentáculo +[Arg2], se a perda de vida exceder 10% da vida máxima, excita todos os tentáculos 1 vez."
   },
   RelicConfig_23691_Desc = {
-    Text = "A cada 5 pontos de dano causados, restaure [Arg1] pontos de vida. A cada 1 ponto de vida perdido, o dano de tentáculo aumenta em +[Arg2]; se perder mais de 10% da saúde máxima, todos os tentáculos ativam uma vez"
+    Text = "A cada 5 danos ativos ou de tentáculos causados, recupera [Arg1] de vida. A cada 1 perda de vida, dano de tentáculo +[Arg2], se a perda de vida exceder 10% da vida máxima, excita todos os tentáculos 1 vez."
   },
   RelicConfig_23691_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Surge da Maré\">"
+    Text = "<OrangeQuality: pêndulo crono\"onda crescente\">"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "Para cada dano causado, ganhe [Arg1] de <PowerIconKeywords:força> temporária e [Arg2] de dano temporário de tentáculo, até 12 ativações por turno. Se causar 4 danos em 1 turno, aplique 1 camada de vulnerável a todos os inimigos e ganhe [Arg3] de escudo; se causar 8 danos, aplique 1 camada de fraqueza a todos os inimigos e recupere [Arg3] de vida."
+    Text = "Para cada ocorrência de Dano ativo ou Dano de tentáculo causada, ganha [Arg1] de <PowerIconKeywords:FOR> Temporária e [Arg2] de Dano temporário de tentáculo, até 12 ativações por turno. Se 4 ocorrências de Dano forem causadas em um único turno, aplica 1 capa de Vulnerável a todos os inimigos e ganha [Arg3] de Escudo. Se 8 ocorrências de Dano forem causadas no mesmo turno, aplica 1 capa de Enfraquecer a todos os inimigos e restaura [Arg3] de Vida."
   },
   RelicConfig_35135_Desc = {
-    Text = "Para cada dano causado, ganhe [Arg1] de <PowerIconKeywords:força> temporária e [Arg2] de dano temporário de tentáculo, até 12 ativações por turno. Se causar 4 danos em um turno, aplique 1 camada de vulnerável a todos os inimigos e ganhe [Arg3] de escudo; se causar 8 danos, aplique 1 camada de fraqueza a todos os inimigos e recupere [Arg3] de vida."
+    Text = "Para cada ocorrência de Dano ativo ou Dano de tentáculo causada, ganha [Arg1] de <PowerIconKeywords:FOR> Temporária e [Arg2] de Dano temporário de tentáculo, até 12 ativações por turno. Se 4 ocorrências de Dano forem causadas em um único turno, aplica 1 capa de Vulnerável a todos os inimigos e ganha [Arg3] de Escudo. Se 8 ocorrências de Dano forem causadas no mesmo turno, aplica 1 capa de Enfraquecer a todos os inimigos e restaura [Arg3] de Vida."
   },
   RelicConfig_35135_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Fascínio\">"
+    Text = "<OrangeQuality: pêndulo crono\"fascinação\">"
   },
   RelicConfig_35136_BattleDesc = {
-    Text = "\"Dano de Ataque\" e \"escudo de Defesa\" aumentam em 30%. Se você jogar 4 ou mais cartas de \"Ataque\" e \"Defesa\" em um turno, compre 2 cartas e ganhe 1 Aritmética no início do próximo turno."
+    Text = "O dano de \"Impacto\" e o escudo adquirido através de \"Defesa\" aumentam em 30%. Se você jogar 4 ou mais cartas de \"Impacto\" e \"Defesa\" em 1 turno, no início do próximo turno, compre 2 cartas e ganhe 1 ponto de aritmética"
   },
   RelicConfig_35136_Desc = {
-    Text = "\"Dano de Ataque\" e \"escudo de Defesa\" aumentam em 30%. Se você jogar 4 ou mais cartas de \"Ataque\" e \"Defesa\" em um turno, compre 2 cartas e ganhe 1 Aritmética no início do próximo turno."
+    Text = "O dano de \"Impacto\" e o escudo adquirido através de \"Defesa\" aumentam em 30%. Se você jogar 4 ou mais cartas de \"Impacto\" e \"Defesa\" em 1 turno, no início do próximo turno, compre 2 cartas e ganhe 1 ponto de aritmética"
   },
   RelicConfig_35136_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Obstinação\">"
+    Text = "<OrangeQuality: pêndulo crono\"teimosia\">"
   },
   RelicConfig_35137_BattleDesc = {
     Text = "Sempre que jogar 1 carta, ganhe [Arg1] pontos temporários de <PowerIconKeywords: poder> e recupere [Arg2] pontos de vida; após causar dano ativo, remova [Arg2] pontos de <PowerIconKeywords: poder> adquiridos dessa criação. O despertador ganha 30 pontos de loucura ao eliminar um inimigo"
@@ -3134,7 +3188,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Sempre que jogar 1 carta, ganhe [Arg1] pontos temporários de <PowerIconKeywords: poder> e recupere [Arg2] pontos de vida; após causar dano ativo, remova [Arg2] pontos de <PowerIconKeywords: poder> adquiridos dessa criação. O despertador ganha 30 pontos de loucura ao eliminar um inimigo"
   },
   RelicConfig_35137_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono\"Acumulação\">"
+    Text = "<OrangeQuality:pêndulo crono\"carga\">"
   },
   RelicConfig_35138_BattleDesc = {
     Text = "Após liberar a exaltação, aplique [Arg1] pontos de veneno a um inimigo aleatório. Para cada carta de comando jogada, ganhe [Arg2] pontos de ataque temporário. A cada 4 turnos, cause dano equivalente ao total das camadas de veneno dos inimigos e camadas de ataque"
@@ -3143,16 +3197,16 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Após liberar a exaltação, aplique [Arg1] pontos de veneno a um inimigo aleatório. Para cada carta de comando jogada, ganhe [Arg2] pontos de ataque temporário. A cada 4 turnos, cause dano equivalente ao total das camadas de veneno dos inimigos e camadas de ataque"
   },
   RelicConfig_35138_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Espalhar\">"
+    Text = "<OrangeQuality:pêndulo crono\"propagação\">"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "Ao pegar, a força de dano da equipe aumenta em 30%. O quarto ataque causará um crítico e os danos críticos aumentam em 50%, se esse dano resultar em um abate, ganhe 5 pontos de sigilo negro"
+    Text = "Ao pegar, aumenta o Dano potencializado da equipe em 30%. A cada 4 ocorrências de Dano ativo ou Dano de tentáculo causadas, o ataque será um Golpe Crítico, e Dano crítico +50%. Se o golpe resultar em uma eliminação, ganha 5 Marca Negra."
   },
   RelicConfig_35139_Desc = {
-    Text = "Ao pegar, a força de dano da equipe aumenta em 30%. O quarto ataque causará um crítico e os danos críticos aumentam em 50%, se esse dano resultar em um abate, ganhe 5 pontos de sigilo negro"
+    Text = "Ao pegar, aumenta o Dano potencializado da equipe em 30%. A cada 4 ocorrências de Dano ativo ou Dano de tentáculo causadas, o ataque será um Golpe Crítico, e Dano crítico +50%. Se o golpe resultar em uma eliminação, ganha 5 Marca Negra."
   },
   RelicConfig_35139_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Término\">"
+    Text = "<OrangeQuality:pêndulo crono\"fim\">"
   },
   RelicConfig_36823_BattleDesc = {
     Text = "Após liberar a exaltação, compre 1 cartão. Para cada cartão descartado, todos os despertadores ganham 3 de aliemus, limitado a 15 por turno"
@@ -3161,7 +3215,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Após liberar a exaltação, compre 1 cartão. Para cada cartão descartado, todos os despertadores ganham 3 de aliemus, limitado a 15 por turno"
   },
   RelicConfig_36823_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Vindo e Indo\">"
+    Text = "<OrangeQuality: pêndulo crono\"trânsito\">"
   },
   RelicConfig_36824_BattleDesc = {
     Text = "Cada vez que consumir aritmética, compre 1 carta, ativa no máximo 5 vezes por turno. Cada vez que o baralho for resetado, receba 2 pontos de aritmética"
@@ -3170,16 +3224,16 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Cada vez que consumir aritmética, compre 1 carta, ativa no máximo 5 vezes por turno. Cada vez que o baralho for resetado, receba 2 pontos de aritmética"
   },
   RelicConfig_36824_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Insônia\">"
+    Text = "<OrangeQuality: pêndulo crono\"insone\">"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "Embaralhe 1 <DerivativeCardKeywords_4:\"Inspiração\"> na pilha de compra a cada 4 acertos, até 3 vezes por turno. Após um Exaltar, jogue e exaure todas as <DerivativeCardKeywords_4:\"Inspiração\"> na pilha de compra."
+    Text = "Embaralha 1 <DerivativeCardKeywords_4:\"Discernimento\"> no Mazo de robo a cada 4 golpes, até 3 vezes por turno. Após uma Fúria Explosiva, Disparar e Exaurir todos os <DerivativeCardKeywords_4:\"Discernimento\"> no Mazo de robo."
   },
   RelicConfig_39302_Desc = {
-    Text = "Embaralhe 1 <DerivativeCardKeywords_4:\"Inspiração\"> na pilha de compra a cada 4 acertos, até 3 vezes por turno. Após um Exaltar, jogue e exaure todas as <DerivativeCardKeywords_4:\"Inspiração\"> na pilha de compra."
+    Text = "Embaralha 1 <DerivativeCardKeywords_4:\"Discernimento\"> no Mazo de robo a cada 4 golpes, até 3 vezes por turno. Após uma Fúria Explosiva, Disparar e Exaurir todos os <DerivativeCardKeywords_4:\"Discernimento\"> no Mazo de robo."
   },
   RelicConfig_39302_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Sonho Perdido\">"
+    Text = "<OrangeQuality:pêndulo crono\"sonhos perdidos\">"
   },
   RelicConfig_39303_BattleDesc = {
     Text = "Quando o poder de cálculo atual for ímpar, considera-se que você possui [Arg2] pontos de precaução temporária adicionais. Quando o poder de cálculo atual for par, considera-se que você possui [Arg1] pontos de <PowerIconKeywords:força> temporária adicionais e [Arg3] pontos de dano de tentáculo temporário. Para cada criação de ouro que você possui, o efeito dessa criação aumenta em 50%, e para cada criatura amaldiçoada que você possui, aumenta em 80%."
@@ -3188,7 +3242,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Quando o poder de cálculo atual for ímpar, considera-se que você possui [Arg2] pontos de precaução temporária adicionais. Quando o poder de cálculo atual for par, considera-se que você possui [Arg1] pontos temporários de <PowerIconKeywords:força> e [Arg3] pontos temporários de dano de tentáculo. Para cada criação de ouro que você possui, o efeito dessa criação aumenta em 50%, e para cada criatura amaldiçoada que você possui, aumenta em 80%."
   },
   RelicConfig_39303_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Despertar do Sonho\">"
+    Text = "<OrangeQuality: pêndulo crono\"sonho inquieto\">"
   },
   RelicConfig_44192_BattleDesc = {
     Text = "No início de cada rodada, todos os despertadores ganham 20 loucura. Ao coletar, a saúde máxima diminui em 50%"
@@ -3289,10 +3343,10 @@ Separada do corpo, foi corrompida pelo pecado]]
     Text = "O ganancioso vê os outros como objetos, tirando prazer do sofrimento alheio"
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "Após pegar, perde permanentemente [Arg1] de <PowerIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
+    Text = "Após pegar, perde permanentemente [Arg1] de <ExhaustionIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
   },
   RelicConfig_44608_Desc = {
-    Text = "Após pegar, perde permanentemente [Arg1] de <PowerIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
+    Text = "Após pegar, perde permanentemente [Arg1] de <ExhaustionIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:Culpa: Beijo da Lampreia>"
@@ -3411,10 +3465,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Todos os desejos foram abandonados"
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "Após pegar, ganha permanentemente [Arg1] de <PowerIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
+    Text = "Ganha permanentemente [Arg1] de <PowerIconKeywords:FOR> após pegar. Sempre que causar Dano ativo ou Dano de tentáculo, cura [Arg2] de Vida, com um máximo de 6 ativações por turno."
   },
   RelicConfig_44664_Desc = {
-    Text = "Após pegar, ganha permanentemente [Arg1] de <PowerIconKeywords:força>. Cada vez que causa dano, recupera [Arg2] de vida, até 6 vezes por turno"
+    Text = "Ganha permanentemente [Arg1] de <PowerIconKeywords:FOR> após pegar. Sempre que causar Dano ativo ou Dano de tentáculo, cura [Arg2] de Vida, com um máximo de 6 ativações por turno."
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:Abençoado: Beijo da Lampreia>"
@@ -3423,13 +3477,13 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Recuse este beijo de perdição, o abraço do Pai é mais quente que qualquer escuridão"
   },
   RelicConfig_47444_BattleDesc = {
-    Text = "\"Ataque\" e \"Defesa\" ganham um adicional de 50 Keyflare. Cada vez que você jogar uma carta com um custo de Aritmética de 2 ou mais, compre uma carta com custo de Aritmética de 1 e reduza seu custo para 0, até 3 vezes por turno."
+    Text = "\"Impacto\" e \"Defesa\" ganham 50 pontos de s-energia. Sempre que você jogar 1 carta que consuma 2 ou mais pontos de aritmética, compre 1 carta que consuma 1 ponto de aritmética e altere seu consumo para 0, podendo se aplicar no máximo 3 vezes por turno"
   },
   RelicConfig_47444_Desc = {
-    Text = "\"Ataque\" e \"Defesa\" ganham um adicional de 50 Keyflare. Cada vez que você jogar uma carta com um custo de Aritmética de 2 ou mais, compre uma carta com custo de Aritmética de 1 e reduza seu custo para 0, até 3 vezes por turno."
+    Text = "\"Impacto\" e \"Defesa\" ganham 50 pontos de s-energia. Sempre que você jogar 1 carta que consuma 2 ou mais pontos de aritmética, compre 1 carta que consuma 1 ponto de aritmética e altere seu consumo para 0, podendo se aplicar no máximo 3 vezes por turno"
   },
   RelicConfig_47444_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Almas Gêmeas\">"
+    Text = "<OrangeQuality: pêndulo crono\"gêmeo\">"
   },
   RelicConfig_50338_BattleDesc = {
     Text = "No início da batalha, embaralhe todas as <ExaltIconKeywords: gnose> dos despertadores no baralho. Após o início do 6º turno, táias fornecerá suporte ao combate a cada turno"
@@ -3438,7 +3492,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, embaralhe todas as <ExaltIconKeywords: gnose> dos despertadores no baralho. Após o início do 6º turno, táias fornecerá suporte ao combate a cada turno"
   },
   RelicConfig_50338_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Fascinação\">"
+    Text = "<OrangeQuality: pêndulo crono\"paixão\">"
   },
   RelicConfig_50338_StoryDesc = {
     Text = "Ele disse, não tenha medo"
@@ -3462,7 +3516,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início do primeiro turno da batalha, adicione <DerivativeCardKeywords_46:\"Príons\"> à sua mão; no terceiro turno, adicione <DerivativeCardKeywords_49:\"Golpe Insaciável\"> à sua mão; após ativar a resistência à morte, adicione <DerivativeCardKeywords_52:\"Casulo de Ressurreição\"> à sua mão."
   },
   RelicConfig_50487_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Abençoar\">"
+    Text = "<OrangeQuality:pêndulo crono\"a bênção\">"
   },
   RelicConfig_50488_BattleDesc = {
     Text = "No final do turno: o desperto com menos loucura ganha 35 pontos de loucura. Se a vida restante for ≥50%, ganhe [Arg1] pontos de <PowerIconKeywords:força>. Se a vida restante for <50%, recupere [Arg2] pontos de vida"
@@ -3471,16 +3525,16 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No final do turno: o desperto com menos loucura ganha 35 pontos de loucura. Se a vida atual for ≥50%, ganhe [Arg1] pontos de <PowerIconKeywords:força>. Se a vida atual for <50%, recupere [Arg2] pontos de vida"
   },
   RelicConfig_50488_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Equilibrar\">"
+    Text = "<OrangeQuality: pêndulo crono\"equilíbrio\">"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "Taxa crítica e dano crítico aumentados em 100%. Cada vez que causar 1 dano, a taxa crítica e o dano crítico de todos os despertadores diminuem em 10%, até um máximo de 50%. Cada vez que causar 1 dano, o veneno e a retaliação causados neste turno aumentam em 10%, podendo aumentar até 50%"
+    Text = "Taxa de Crítico e Dano crítico +100%. Para cada ocorrência de Dano ativo ou Dano de tentáculo causada neste turno, a Taxa de Crítico e o Dano crítico de todos os Corpos Despertos –10%, e o Dano de Envenenamento e Contrataque causado +10%, até 5 capas."
   },
   RelicConfig_50489_Desc = {
-    Text = "Taxa crítica e dano crítico aumentados em 100%. Cada vez que causar 1 dano/dano de tentáculo neste turno: a taxa crítica e dano crítico de todos os despertadores diminuem em 10%, até um máximo de 50%. O veneno e a retaliação causados aumentam em 10%, podendo aumentar até 50%"
+    Text = "Taxa de Crítico e Dano crítico +100%. Para cada ocorrência de Dano ativo ou Dano de tentáculo causada neste turno, a Taxa de Crítico e o Dano crítico de todos os Corpos Despertos –10%, e o Dano de Envenenamento e Contrataque causado +10%, até 5 capas."
   },
   RelicConfig_50489_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Surge de Fluxo\">"
+    Text = "<OrangeQuality:pêndulo crono\"transpiração\">"
   },
   RelicConfig_51686_BattleDesc = {
     Text = "Cada vez que uma carta de comando pertencente a um Despertador diferente da anterior for jogada, o Despertador correspondente ganha 3 pontos de Fúria e acumula 1 camada de \"Vitalidade\". Ao acumular 10 camadas, todas as \"Vitalidades\" são limpas, e uma carta de comando aleatória com custo de potência de cálculo reduzido em 1 e com \"Consumo\" é colocada na mão de cada Despertador, podendo ser ativada no máximo 1 vez por turno."
@@ -3489,16 +3543,16 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Cada vez que uma carta de comando pertencente a um Despertar diferente da anterior for disparada, o Despertar correspondente ganha 3 pontos de Fúria e acumula 1 camada de \"Vitalidade\". Ao acumular 10 camadas, todas as \"Vitalidades\" são zeradas, e uma carta de comando aleatória com custo de potência de cálculo reduzido em 1 e a habilidade \"Consumo\" é colocada na mão de cada Despertar, podendo ser acionada no máximo 1 vez por turno."
   },
   RelicConfig_51686_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"evolução\">"
+    Text = "<OrangeQuality:pêndulo crono\"mutação\">"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "Após jogar uma carta de comando que não seja de \"ataque\" ou \"defesa\", se esta carta não for uma carta derivada, o despertador correspondente ganha 15 pontos de loucura, sendo possível acionar no máximo 5 vezes por turno. Na primeira ativação de cada turno, a carta jogada retorna à sua mão."
+    Text = "Após Disparar uma Carta de comando que não seja \"golpear\" ou \"Defesa\", se a carta não for uma carta derivada, o Corpo Desperto correspondente ganha 15 de Fúria, sendo possível acionar no máximo 5 vezes por turno. Na primeira ativação de cada turno, a carta Disparada também retorna à sua mão."
   },
   RelicConfig_51687_Desc = {
     Text = "Após Disparar uma Carta de comando que não seja \"golpear\" ou \"Defesa\", se a carta não for uma carta derivada, o Corpo Desperto correspondente ganha 15 de Fúria, sendo possível acionar no máximo 5 vezes por turno. Na primeira ativação de cada turno, a carta Disparada também retorna à sua mão."
   },
   RelicConfig_51687_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Projeção\">"
+    Text = "<OrangeQuality: pêndulo crono\"projeção\">"
   },
   RelicConfig_51688_BattleDesc = {
     Text = "Ao coletar, adicione \"manter\" a todas as cartas de comando. No final do turno, se o número de cartas na mão for maior ou igual a 5, o custo de poder de 3 cartas na mão será reduzido em 1, caso contrário, compre 3 cartas"
@@ -3507,7 +3561,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Ao coletar, adicione \"manter\" a todas as cartas de comando. No final do turno, se o número de cartas na mão for maior ou igual a 5, o custo de poder de 3 cartas na mão será reduzido em 1, caso contrário, compre 3 cartas"
   },
   RelicConfig_51688_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Cama Quente\">"
+    Text = "<OrangeQuality: pêndulo crono\"berço\">"
   },
   RelicConfig_51689_BattleDesc = {
     Text = "No início da batalha, coloque 3 cartas de sintomas aleatórias no deck. No início do turno, compre 1 carta. A cada vez que você disparar 1 carta de sintomas, ganhe 2 pontos de poder de cálculo. A cada vez que você descartar 1 carta de sintomas, todos os corpos despertos ganham 5 pontos de fúria, podendo ser acionado no máximo 5 vezes por turno."
@@ -3516,7 +3570,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, coloque 3 cartas de sintomas aleatórias no baralho. No início da rodada, compre 1 carta. Para cada carta de sintomas jogada, ganhe 2 pontos de poder de cálculo. Para cada carta de sintomas descartada, todos os corpos despertos ganham 5 pontos de fúria, podendo ser acionado no máximo 5 vezes por turno."
   },
   RelicConfig_51689_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Praga\">"
+    Text = "<OrangeQuality: pêndulo crono\"epidemia\">"
   },
   RelicConfig_55847_BattleDesc = {
     Text = "Conjunto de 7 Itens Padrão"
@@ -3531,10 +3585,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Na era estranha, as flores eram os primeiros espectadores da humanidade.\nNão se mova, elas preferem exposições silenciosas"
   },
   RelicConfig_55874_BattleDesc = {
-    Text = "Ganhe [Arg1] camadas de \"Tinta\" após a batalha. Quando \"Tinta\" atinge 2 camadas, consuma-a para colocar aleatoriamente 1 cartão \"Imagem\" no baralho."
+    Text = "Após a batalha, ganhe [Arg1] camadas de \"Tinta\", ao atingir 2 camadas, consome e coloque aleatoriamente uma carta \"Imagem\" no baralho"
   },
   RelicConfig_55874_Desc = {
-    Text = "Ganhe [Arg1] camadas de \"Tinta\" após a batalha. Quando \"Tinta\" atinge 2 camadas, consuma-a para colocar aleatoriamente 1 cartão \"Imagem\" no baralho."
+    Text = "Após a batalha, ganhe [Arg1] camadas de \"Tinta\", ao atingir 2 camadas, consome e coloque aleatoriamente uma carta \"Imagem\" no baralho"
   },
   RelicConfig_55874_Name = {
     Text = "<OrangeQuality: a pena e a tinta de Horla>"
@@ -3555,10 +3609,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Os pecados antigos estão gravados aqui"
   },
   RelicConfig_56356_BattleDesc = {
-    Text = "Ganhe [Arg1] camadas de \"Tinta\" após a batalha. Quando \"Tinta\" atinge 2 camadas, consuma-a para escolher 1 cartão \"Imagem\" para colocar no baralho."
+    Text = "Após a batalha, ganhe [Arg1] camadas de \"Tinta\", ao atingir 2 camadas, consome e escolha uma carta \"Imagem\" para colocar no baralho"
   },
   RelicConfig_56356_Desc = {
-    Text = "Ganhe [Arg1] camadas de \"Tinta\" após a batalha. Quando \"Tinta\" atinge 2 camadas, consuma-a para escolher 1 cartão \"Imagem\" para colocar no baralho."
+    Text = "Após a batalha, ganhe [Arg1] camadas de \"Tinta\", ao atingir 2 camadas, consome e escolha uma carta \"Imagem\" para colocar no baralho"
   },
   RelicConfig_56356_Name = {
     Text = "<OrangeQuality: a pena e a tinta de Horla>"
@@ -3654,7 +3708,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Limite de relíquias +1. Nos primeiros cinco turnos após o início da batalha, ao início de cada turno, uma relíquia será obtida, selecionando entre \"broche de rubi, ágata retorcida, sinal de socorro, ritual de má sorte, pêndulo crono·fascínio\""
   },
   RelicConfig_57791_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Tesouro Afundado\">"
+    Text = "<OrangeQuality: pêndulo crono\"tesouro de naufrágio\">"
   },
   RelicConfig_57791_StoryDesc = {
     Text = "Diz a lenda que Lemúria afundou nesta região do mar. Quem consegue resistir à tentação de descobrir os segredos dos tesouros submersos?"
@@ -3666,7 +3720,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Limite de relíquias +1. Nos primeiros cinco turnos após o início da batalha, ao início de cada turno, uma relíquia será obtida, selecionando entre \"tridente, carimbo de terra, registros arcanos, marca de consciência, pêndulo crono·acúmulo\""
   },
   RelicConfig_57792_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Tesouro Afundado\">"
+    Text = "<OrangeQuality: pêndulo crono\"tesouro de naufrágio\">"
   },
   RelicConfig_57792_StoryDesc = {
     Text = "Dizem que Lemúria caiu neste mar. Quem consegue resistir à tentação de explorar os segredos dos tesouros submersos?"
@@ -3678,7 +3732,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Limite de relíquias +1. Nos primeiros cinco turnos após o início da batalha, ao início de cada turno, uma relíquia será obtida, selecionando entre \"mandíbula a laser, pomada suspeita, máquina de costura empoeirada, língua de espécie alienígena, pêndulo crono·fluxo\""
   },
   RelicConfig_57793_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Tesouro Afundado\">"
+    Text = "<OrangeQuality: pêndulo crono\"tesouro de naufrágio\">"
   },
   RelicConfig_57793_StoryDesc = {
     Text = "Diz a lenda que Lemúria caiu nesta região do mar. Quem consegue resistir à tentação de explorar os segredos do tesouro submerso?"
@@ -3690,7 +3744,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Limite de relíquia +1. Nos primeiros cinco turnos após o início da batalha, ao começar cada turno, ganha uma relíquia, entre \"colete de urtiga, relógio do falecido, fragmento do antigo sábio, membro da caridade, pêndulo crono·espalhar\""
   },
   RelicConfig_57794_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Tesouro Afundado\">"
+    Text = "<OrangeQuality: pêndulo crono\"tesouro de naufrágio\">"
   },
   RelicConfig_57794_StoryDesc = {
     Text = "Diz a lenda que Lemúria afundou nesta área do mar. Quem pode resistir a explorar os segredos dos tesouros submersos?"
@@ -3702,7 +3756,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Limite de relíquias +1. Nos primeiros cinco turnos após o início da batalha, ao início de cada turno, uma relíquia será obtida, selecionando entre \"espada folheada, pinça hemostática, quebra-cabeça antigo, consciência de enxame, pêndulo crono·gêmeos\""
   },
   RelicConfig_57795_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Tesouro Afundado\">"
+    Text = "<OrangeQuality: pêndulo crono\"tesouro de naufrágio\">"
   },
   RelicConfig_57795_StoryDesc = {
     Text = "Diz a lenda que Lemúria caiu nesta área do mar. Quem pode resistir à curiosidade de explorar os segredos dos tesouros submersos?"
@@ -3714,7 +3768,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Limite de relíquias +1. Nos primeiros cinco turnos após o início da batalha, ao início de cada turno, uma relíquia será obtida, selecionando entre \"cronômetro de precisão, abotoaduras de louro, véu do deus sem nome, aparição de pesadelo, pêndulo crono·equilíbrio\""
   },
   RelicConfig_57796_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Tesouro Afundado\">"
+    Text = "<OrangeQuality: pêndulo crono\"tesouro de naufrágio\">"
   },
   RelicConfig_57796_StoryDesc = {
     Text = "Diz a lenda que Lemúria afundou nesta região do mar. Quem consegue resistir a explorar os segredos do tesouro do navio afundado?"
@@ -3726,7 +3780,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Limite de relíquia +1. Nos primeiros cinco turnos após o início da batalha, ao começar cada turno, ganha uma relíquia, entre \"carteira nova, emblema de mythag, vinho das estrelas, beijo da lampreia, pêndulo crono·olho\""
   },
   RelicConfig_57797_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Tesouro Afundado\">"
+    Text = "<OrangeQuality: pêndulo crono\"tesouro de naufrágio\">"
   },
   RelicConfig_57797_StoryDesc = {
     Text = "Diz a lenda que Lemúria afundou nesta região do mar. Quem consegue resistir à tentação de explorar os segredos do tesouro afundado?"
@@ -3738,7 +3792,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. Nos próximos 5 turnos, ao início de cada turno, obtenha uma relíquia, incluindo \"faca de willows enferrujadas, novo eixo, nossa casa, gancho peculiar, pêndulo crono·cativante\""
   },
   RelicConfig_58872_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Tesouro Secreto α\">"
+    Text = "<OrangeQuality:pêndulo crono\"relicário α\">"
   },
   RelicConfig_58873_BattleDesc = {
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. Nos próximos 5 turnos, ao início de cada turno, obtenha uma relíquia, incluindo \"tinta doce, gramofone mudo, vinho das estrelas, chapéu mágico, pêndulo crono·fluxo\""
@@ -3747,7 +3801,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. Nos próximos 5 turnos, ao início de cada turno, obtenha uma relíquia, incluindo \"tinta doce, gramofone mudo, vinho das estrelas, chapéu mágico, pêndulo crono·fluxo\""
   },
   RelicConfig_58873_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Tesouro Secreto β\">"
+    Text = "<OrangeQuality:pêndulo crono\"relicário β\">"
   },
   RelicConfig_59118_BattleDesc = {
     Text = "Após o início do turno, ganhe um \"Dado da Sorte de Ryker\". O número do dado jogado aumenta em 1. No início do turno e após cada lançamento de dado, todos os despertadores ganham 4% de dano crítico, com um máximo de 100%"
@@ -3756,7 +3810,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Após o início do turno, ganhe um \"Dado da Sorte de Ryker\". O número do dado jogado aumenta em 1. No início do turno e após cada lançamento de dado, todos os despertadores ganham 4% de dano crítico, com um máximo de 100%"
   },
   RelicConfig_59118_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Presente do Caos\">"
+    Text = "<OrangeQuality: pêndulo crono\"dádiva do caos\">"
   },
   RelicConfig_59118_StoryDesc = {
     Text = "Os pecados antigos estão gravados aqui"
@@ -3783,127 +3837,127 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Batuta do Maestro>"
   },
   RelicConfig_60723_StoryDesc = {
-    Text = "Uma fina batuta de maestro, mas possui força maior que uma barra de ferro.\n\n Regendo notas, regendo almas, regendo destinos."
+    Text = "Uma batuta fina, mas mais poderosa que um pé-de-cabra.\nComanda notas, almas, destinos"
   },
   RelicConfig_60724_BattleDesc = {
-    Text = "No início da batalha, ganhe a Oração \"Vulnerável\" e a Oração \"Explosão\" e suas Orações Avançadas, escolha uma Oração em um Cartão."
+    Text = "Ao início da batalha, receba os selos de\"vulnerável\"e\"explosão\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60724_Desc = {
-    Text = "No início da batalha, ganhe a Oração \"Vulnerável\" e a Oração \"Explosão\" e suas Orações Avançadas, escolha uma Oração em um Cartão."
+    Text = "Ao início da batalha, receba os selos de\"vulnerável\"e\"explosão\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60724_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mensagem do Diretor\">"
+    Text = "<OrangeQuality: pêndulo crono\"discurso do diretor\">"
   },
   RelicConfig_60724_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_60725_BattleDesc = {
-    Text = "No início da batalha, ganhe a Oração \"Aliemus\" e a Oração \"Catalisador\" junto com suas Orações Avançadas, e escolha uma Oração em uma carta."
+    Text = "Ao início da batalha, receba os selos de\"loucura\"e\"catalisador\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60725_Desc = {
-    Text = "No início da batalha, ganhe a Oração \"Aliemus\" e a Oração \"Catalisador\" junto com suas Orações Avançadas, e escolha uma Oração em uma carta."
+    Text = "Ao início da batalha, receba os selos de\"loucura\"e\"catalisador\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60725_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mensagem do Diretor\">"
+    Text = "<OrangeQuality: pêndulo crono\"discurso do diretor\">"
   },
   RelicConfig_60725_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_60726_BattleDesc = {
-    Text = "No início da batalha, ganhe a Oração \"Fraqueza\" e a Oração \"Cálculo\" juntamente com suas Orações Avançadas, e escolha uma Oração em uma carta."
+    Text = "Ao início da batalha, receba os selos de\"fraqueza\"e\"cálculo\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60726_Desc = {
-    Text = "No início da batalha, ganhe a Oração \"Fraqueza\" e a Oração \"Cálculo\" juntamente com suas Orações Avançadas, e escolha uma Oração em uma carta."
+    Text = "Ao início da batalha, receba os selos de\"fraqueza\"e\"cálculo\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60726_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mensagem do Diretor\">"
+    Text = "<OrangeQuality: pêndulo crono\"discurso do diretor\">"
   },
   RelicConfig_60726_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_60727_BattleDesc = {
-    Text = "No início da batalha, ganhe a Oração \"Muralha de Ferro\" e a Oração \"Hábil\" e suas Orações Avançadas, e escolha uma Oração em um Cartão."
+    Text = "Ao início da batalha, receba os selos de\"muralha de ferro\"e\"habilidade\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60727_Desc = {
-    Text = "No início da batalha, ganhe a Oração \"Muralha de Ferro\" e a Oração \"Hábil\" e suas Orações Avançadas, e escolha uma Oração em um Cartão."
+    Text = "Ao início da batalha, receba os selos de\"muralha de ferro\"e\"habilidade\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60727_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mensagem do Diretor\">"
+    Text = "<OrangeQuality: pêndulo crono\"discurso do diretor\">"
   },
   RelicConfig_60727_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_60728_BattleDesc = {
-    Text = "No início da batalha, ganhe a Oração \"Nurture\" e a Oração \"Eco\" e suas Orações Avançadas, escolha uma Oração em um cartão."
+    Text = "Ao início da batalha, receba os selos de\"gestação\"e\"eco\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60728_Desc = {
-    Text = "No início da batalha, ganhe a Oração \"Nurture\" e a Oração \"Eco\" e suas Orações Avançadas, escolha uma Oração em um cartão."
+    Text = "Ao início da batalha, receba os selos de\"gestação\"e\"eco\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60728_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mensagem do Diretor\">"
+    Text = "<OrangeQuality: pêndulo crono\"discurso do diretor\">"
   },
   RelicConfig_60728_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_60729_BattleDesc = {
-    Text = "No início da batalha, ganhe a Oração \"Habilidade\" e a Oração \"Inspiração\" junto com suas Orações Avançadas, e escolha uma Oração em um cartão."
+    Text = "Ao início da batalha, receba os selos de\"habilidade\"e\"inspiração\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60729_Desc = {
-    Text = "No início da batalha, ganhe a Oração \"Habilidade\" e a Oração \"Inspiração\" junto com suas Orações Avançadas, e escolha uma Oração em um cartão."
+    Text = "Ao início da batalha, receba os selos de\"habilidade\"e\"inspiração\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60729_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mensagem do Diretor\">"
+    Text = "<OrangeQuality: pêndulo crono\"discurso do diretor\">"
   },
   RelicConfig_60729_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_60730_BattleDesc = {
-    Text = "No início da batalha, ganhe a Oração \"Força Bruta\" e a Oração \"Exaustão\" assim como suas Orações Avançadas, e escolha uma Oração em uma carta."
+    Text = "Ao início da batalha, receba os selos de\"força bruta\"e\"exaustão\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60730_Desc = {
-    Text = "No início da batalha, ganhe a Oração \"Força Bruta\" e a Oração \"Exaustão\" assim como suas Orações Avançadas, e escolha uma Oração em uma carta."
+    Text = "Ao início da batalha, receba os selos de\"força bruta\"e\"exaustão\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60730_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mensagem do Diretor\">"
+    Text = "<OrangeQuality: pêndulo crono\"discurso do diretor\">"
   },
   RelicConfig_60730_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_60731_BattleDesc = {
-    Text = "No início da batalha, ganhe 2 Orações \"Conjunto\" e sua Oração Avançada, e escolha uma Oração em um cartão."
+    Text = "Ao início da batalha, receba 2 selos de\"conjunto\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60731_Desc = {
-    Text = "No início da batalha, ganhe 2 Orações \"Conjunto\" e sua Oração Avançada, e escolha uma Oração em um cartão."
+    Text = "Ao início da batalha, receba 2 selos de\"conjunto\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60731_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mensagem do Diretor\">"
+    Text = "<OrangeQuality: pêndulo crono\"discurso do diretor\">"
   },
   RelicConfig_60731_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_60732_BattleDesc = {
-    Text = "No início da batalha, ganhe a Oração \"Cálculo\" e a Oração \"Espelho\" e suas Orações Avançadas, e escolha uma Oração em um cartão."
+    Text = "Ao início da batalha, receba os selos de\"cálculo\"e\"imagem\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60732_Desc = {
-    Text = "No início da batalha, ganhe a Oração \"Cálculo\" e a Oração \"Espelho\" e suas Orações Avançadas, e escolha uma Oração em um cartão."
+    Text = "Ao início da batalha, receba os selos de\"cálculo\"e\"imagem\"e seus selos avançados, escolha os selos nas cartas"
   },
   RelicConfig_60732_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Mensagem do Diretor\">"
+    Text = "<OrangeQuality: pêndulo crono\"discurso do diretor\">"
   },
   RelicConfig_60732_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_65376_BattleDesc = {
     Text = "Inicialmente possui [Arg1] membros da expedição. No início da batalha, coloque 5 cartas de <DerivativeCardKeywords_73:Suspeita> no baralho"
   },
   RelicConfig_65376_Desc = {
-    Text = "Inicialmente possui [Arg1] membros da Equipe de Pesquisa. No início da batalha, embaralhe 5 <DerivativeCardKeywords_73:Desconfiado> no baralho."
+    Text = "Inicialmente possui [Arg1] membros da expedição. No início da batalha, coloque 5 cartas de <DerivativeCardKeywords_73:Suspeita> no baralho"
   },
   RelicConfig_65376_Name = {
     Text = "<OrangeQuality:Expedição Científica>"
   },
   RelicConfig_65376_StoryDesc = {
-    Text = "As palavras do fundador de Mythag ecoam em seus ouvidos.\n\nQue a chave prateada ilumine seu caminho, guardião de Mythag."
+    Text = "As palavras do fundador de Misaq ecoam em seus ouvidos.\nQue a Chave de Prata ilumine o seu caminho, Guardião do Segredo de Misaq."
   },
   RelicConfig_65406_BattleDesc = {
     Text = "No início do turno, ganhe [Arg1] <DerivativeCardKeywords_71:\"Brilho Humano Brilhante\">.\n<D05EX_Relic:Todo o seu esforço valeu a pena. Você quase salvou toda a equipe de pesquisa, e os sobreviventes são sinceramente gratos a você.>"
@@ -3984,7 +4038,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de capacidade de cálculo aumenta em 1, e todos os corpos despertos despertam. Nos próximos 5 turnos, ao início de cada turno, obtenha uma criação, incluindo \"equipamento de comunicação, o sacrifício da primavera, cajado de sacerdote, pássaro do ritual de azar, pêndulo temporal·projétil\"."
   },
   RelicConfig_65569_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Tesouro Secreto δ\">"
+    Text = "<OrangeQuality:pêndulo crono\"relicário δ\">"
   },
   RelicConfig_65570_BattleDesc = {
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. Nos próximos 5 turnos, ao início de cada turno, obtenha uma relíquia, incluindo \"emblema de mythag, maleta do doutor, bateria protótipo, gravação de consciência, pêndulo crono·derivação\""
@@ -3993,7 +4047,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. Nos próximos 5 turnos, ao início de cada turno, obtenha uma relíquia, incluindo \"emblema de mythag, maleta do doutor, bateria protótipo, gravação de consciência, pêndulo crono·derivação\""
   },
   RelicConfig_65570_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Tesouro Secreto γ\">"
+    Text = "<OrangeQuality:pêndulo crono\"relicário γ\">"
   },
   RelicConfig_66515_BattleDesc = {
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. Nos próximos 5 turnos, ao início de cada turno, obtenha uma relíquia, incluindo \"notícias de Putney, princípios estéticos, canção da multidão, rosto incompleto, pêndulo crono·transações\""
@@ -4002,7 +4056,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. Nos próximos 5 turnos, ao início de cada turno, obtenha uma relíquia, incluindo \"notícias de Putney, princípios estéticos, canção da multidão, rosto incompleto, pêndulo crono·transações\""
   },
   RelicConfig_66515_Name = {
-    Text = "<OrangeQuality:Chrono Pendulum\"Tesouro Secreto ε\">"
+    Text = "<OrangeQuality:pêndulo crono\"relicário ε\">"
   },
   RelicConfig_66518_BattleDesc = {
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. No início dos turnos ímpares, descubra um relíquia, totalizando até cinco descobertas"
@@ -4011,7 +4065,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. No início dos turnos ímpares, descubra um relíquia, totalizando até cinco descobertas"
   },
   RelicConfig_66518_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Desejo β\">"
+    Text = "<OrangeQuality:pêndulo crono\"oração β\">"
   },
   RelicConfig_66519_BattleDesc = {
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. No início dos turnos ímpares, descubra um relíquia, totalizando até cinco descobertas"
@@ -4020,7 +4074,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. No início dos turnos ímpares, descubra um relíquia, totalizando até cinco descobertas"
   },
   RelicConfig_66519_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Desejo α\">"
+    Text = "<OrangeQuality: pêndulo crono\"desejo α\">"
   },
   RelicConfig_67690_BattleDesc = {
     Text = "No início de cada rodada, todos os despertadores ganham 25 loucura. Ao coletar, a saúde máxima se torna 1,5 vezes"
@@ -4047,10 +4101,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Memórias congeladas no tempo passado, enterradas no fundo negro"
   },
   RelicConfig_67789_BattleDesc = {
-    Text = "Quando coletado, coloque 1 <DerivativeCardKeywords_1:\"Ethereal Echo\"> na sua mão."
+    Text = "Ao coletar, coloque 1 <DerivativeCardKeywords_1:\"eco das sombras\"> em sua mão"
   },
   RelicConfig_67789_Desc = {
-    Text = "Quando coletado, coloque 1 <DerivativeCardKeywords_1:\"Ethereal Echo\"> na sua mão."
+    Text = "Ao coletar, coloque 1 <DerivativeCardKeywords_1:\"eco das sombras\"> em sua mão"
   },
   RelicConfig_67789_Name = {
     Text = "<WhiteQuality:Equipamento de Comunicação>"
@@ -4083,10 +4137,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Não só o tempo descolore o tecido, o medo e a dor também"
   },
   RelicConfig_67793_BattleDesc = {
-    Text = "No início da batalha, todos os Despertadores ganham 50 pontos de Aliemus. Puxe 2 <DerivativeCardKeywords_1:\"Eco Eclipsado\"> para sua mão."
+    Text = "Ao início da batalha, todos os despertadores ganham 50 pontos de loucura. Coloque 2 cartas de<DerivativeCardKeywords_1:\"eco das sombras\"> na sua mão"
   },
   RelicConfig_67793_Desc = {
-    Text = "Quando pegado, todos os Despertadores ganham 50 pontos de Aliemus e coloque 2 <DerivativeCardKeywords_1:\"Ethereal Echo\"> na sua mão."
+    Text = "Ao coletar, todos os despertadores ganham 50 pontos de aliemus e coloque 2 <DerivativeCardKeywords_1:\"eco das sombras\"> em sua mão"
   },
   RelicConfig_67793_Name = {
     Text = "<OrangeQuality:dispositivo de comunicação+β>"
@@ -4107,85 +4161,85 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "O ganancioso grava seus erros no coração e busca redenção por seu passado"
   },
   RelicConfig_67818_BattleDesc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67818_Desc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67818_Name = {
-    Text = "<OrangeQuality:\"Porta de Tudo ε\">"
+    Text = "<OrangeQuality:\"Portal dos Mil Aspectos ε\">"
   },
   RelicConfig_67819_BattleDesc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67819_Desc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67819_Name = {
-    Text = "<OrangeQuality:\"Porta de Tudo ζ\">"
+    Text = "<OrangeQuality:\"Portal dos Mil Aspectos ζ\">"
   },
   RelicConfig_67820_BattleDesc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67820_Desc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67820_Name = {
-    Text = "<OrangeQuality:\"Porta de Todos θ\">"
+    Text = "<OrangeQuality:\"Portal dos Mil Aspectos θ\">"
   },
   RelicConfig_67821_BattleDesc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67821_Desc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67821_Name = {
-    Text = "<OrangeQuality:\"Porta de Todos γ\">"
+    Text = "<OrangeQuality:\"Portal dos Mil Aspectos γ\">"
   },
   RelicConfig_67822_BattleDesc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67822_Desc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67822_Name = {
-    Text = "<OrangeQuality:\"Porta de Todos α\">"
+    Text = "<OrangeQuality:\"Portal dos Mil Aspectos α\">"
   },
   RelicConfig_67823_BattleDesc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67823_Desc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67823_Name = {
-    Text = "<OrangeQuality:\"Porta de Todos η\">"
+    Text = "<OrangeQuality:\"Portal dos Mil Aspectos η\">"
   },
   RelicConfig_67824_BattleDesc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67824_Desc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67824_Name = {
-    Text = "<OrangeQuality:\"Porta de Todos δ\">"
+    Text = "<OrangeQuality:\"Portal dos Mil Aspectos δ\">"
   },
   RelicConfig_67825_BattleDesc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67825_Desc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67825_Name = {
-    Text = "<OrangeQuality:\"Porta de Tudo β\">"
+    Text = "<OrangeQuality:\"Portal dos Mil Aspectos β\">"
   },
   RelicConfig_67826_BattleDesc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67826_Desc = {
-    Text = "No início da batalha, a Aritmética máxima +1, Desperte todos os Despertadores. No início do turno, descubra aleatoriamente uma \"Relíquia\" ou \"Suporte\", por um total de cinco descobertas."
+    Text = "Ao início da batalha, Limite de capacidade de cálculo +1, desperte todos os Corpos Despertos. No início do turno, descubra aleatoriamente uma \"Criação\" ou \"Apoio\", até 5 vezes."
   },
   RelicConfig_67826_Name = {
-    Text = "<OrangeQuality:\"Porta de Todos ι\">"
+    Text = "<OrangeQuality:\"Portal dos Mil Aspectos ι\">"
   },
   RelicConfig_68651_BattleDesc = {
     Text = "No início da batalha, desperte todos os Corpos Despertos, coloque <DerivativeCardKeywords_84:\"Recordações do Brilho - Estátua de Cera Inacabada\"> na sua mão e copie todas as cartas do mazo de robo. Compre 5 cartas adicionais a cada turno e ganhe 5 pontos de poder de cálculo. Após disparar \"golpe\" ou \"defesa\", ganhe [Arg1] pontos de escudo."
@@ -4230,7 +4284,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Ao começar a batalha, desperte todos os Corpos Despertos e coloque <DerivativeCardKeywords_89:\"Recordações do Crepúsculo - Núcleo de Abundância\"> na sua mão. Ao final do turno, preserve o poder de cálculo restante e não descarte mais cartas da mão. Para cada dano ativo causado, ganhe [Arg1] pontos de força temporária e [Arg2] pontos de escudo."
   },
   RelicConfig_68655_Name = {
-    Text = "<OrangeQuality:\"Prata Pura · Chegada\">"
+    Text = "<OrangeQuality:\"Núcleo de Prata Pura · Chegada\">"
   },
   RelicConfig_68656_BattleDesc = {
     Text = "Ao iniciar a batalha, desperte todos os Corpos Despertos, coloque <DerivativeCardKeywords_86:\"Recordações do Brilho - Vinho Doce de Mel\"> na sua mão, e o dano crítico de todos os Corpos Despertos se torna 1,5 vezes. No final do turno, os Corpos Despertos que não liberaram a Fúria Explosiva ganham [Arg1] pontos de Fúria. Se o número de cartas disparadas for menor que [Arg2], na próxima rodada compre 2 cartas e ganhe 2 pontos de Poder de cálculo."
@@ -4269,7 +4323,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. No início dos turnos ímpares, descubra um relíquia, totalizando até cinco descobertas"
   },
   RelicConfig_69319_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Desejo ε\">"
+    Text = "<OrangeQuality:pêndulo crono\"desejo ε\">"
   },
   RelicConfig_69320_BattleDesc = {
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. No início dos turnos ímpares, descubra um relíquia, totalizando até cinco descobertas"
@@ -4278,7 +4332,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. No início dos turnos ímpares, descubra um relíquia, totalizando até cinco descobertas"
   },
   RelicConfig_69320_Name = {
-    Text = "<OrangeQuality:Pêndulo Crono \"Desejando γ\">"
+    Text = "<OrangeQuality:pêndulo crono\"desejo γ\">"
   },
   RelicConfig_69321_BattleDesc = {
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. No início dos turnos ímpares, descubra um relíquia, totalizando até cinco descobertas"
@@ -4287,7 +4341,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1, e todos os despertadores despertam. No início dos turnos ímpares, descubra um relíquia, totalizando até cinco descobertas"
   },
   RelicConfig_69321_Name = {
-    Text = "<OrangeQuality:Pêndulo Chrono \"Desejando δ\">"
+    Text = "<OrangeQuality:pêndulo crono\"desejo δ\">"
   },
   RelicConfig_70042_BattleDesc = {
     Text = "No início do turno, acumule 1 ponto de \"Fonte do Abismo\", escolha \"Sono\" ou \"Despertar\". Sono: acumule 1 ponto adicional de \"Fonte do Abismo\". Despertar: consuma 1/5/10 pontos de \"Fonte do Abismo\" para obter a ajuda de Tulu. Quanto mais pontos de \"Fonte do Abismo\" forem consumidos, mais forte será o efeito da ajuda de Tulu."
@@ -4299,10 +4353,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Poder do Rei Divino>"
   },
   RelicConfig_70084_BattleDesc = {
-    Text = "No início da batalha, embaralhe todas as <ExaltIconKeywords: gnose> dos despertadores no baralho de compra."
+    Text = "No início da batalha, embaralhe todas as  gnose dos despertadores no baralho de compra."
   },
   RelicConfig_70084_Desc = {
-    Text = "No início da batalha, embaralhe todas as <ExaltIconKeywords: gnose> dos despertadores no baralho de compra."
+    Text = "No início da batalha, embaralhe todas as  gnose dos despertadores no baralho de compra."
   },
   RelicConfig_70084_Name = {
     Text = "<OrangeQuality:Despertar>"
@@ -4437,7 +4491,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Fragmento do Sábio+>"
   },
   RelicConfig_70711_StoryDesc = {
-    Text = "\"Quão tolos são os humanos, acreditando cegamente simplesmente porque é antiquado.\""
+    Text = "\"Os humanos são tão tolos, acreditam cegamente no que é antigo.\""
   },
   RelicConfig_70712_BattleDesc = {
     Text = "Após usar o Despertar da Chave de Prata, obtenha [Arg1] <PowerIconKeywords:força> e [Arg2] pontos de s-energia."
@@ -4545,7 +4599,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:Máquina de Diferença Prateada>"
   },
   RelicConfig_70721_StoryDesc = {
-    Text = "\"Mudou a história.\""
+    Text = "\"Ele mudou a história.\""
   },
   RelicConfig_70722_BattleDesc = {
     Text = "Após usar o Despertar da Chave de Prata, obtenha [Arg1] <PowerIconKeywords:força> e [Arg2] pontos de s-energia."
@@ -4605,7 +4659,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:Relógio de Bolso Supercorda>"
   },
   RelicConfig_70726_StoryDesc = {
-    Text = "\"\"Oh não, o relógio de bolso parou.\""
+    Text = "\"Oh, o relógio parou.\""
   },
   RelicConfig_70727_BattleDesc = {
     Text = "No fim do turno, recupera [Heal:Arg1] de Vida."
@@ -4620,10 +4674,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Doce e suave, com aroma de rosas"
   },
   RelicConfig_70728_BattleDesc = {
-    Text = "Use a posição de mar tranquilo para fazer todos os inimigos perderem [Arg1] pontos de <ExhaustionIconKeywords: força> temporária, com um tempo de espera de 3 rodadas."
+    Text = "Use a Postura do Mar Calmo para fazer todos os inimigos perderem [Arg1] pontos de <ExhaustionIconKeywords:força> temporária. Tempo de recarga: 3 turnos."
   },
   RelicConfig_70728_Desc = {
-    Text = "Use a posição de mar tranquilo para fazer todos os inimigos perderem [Arg1] pontos de <ExhaustionIconKeywords: força> temporária, com um tempo de espera de 3 rodadas."
+    Text = "Use a Postura do Mar Calmo para fazer todos os inimigos perderem [Arg1] pontos de <ExhaustionIconKeywords:força> temporária. Tempo de recarga: 3 turnos."
   },
   RelicConfig_70728_Name = {
     Text = "<OrangeQuality:Apêndice Sem Nome+>"
@@ -4644,10 +4698,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Vermelho escorrendo"
   },
   RelicConfig_70731_BattleDesc = {
-    Text = "Ao ser atacado por um inimigo, causa [Arg1] de Dano Fixo a ele. Este Dano usufrui de um bônus de [Arg2]% de <RetaliateIconKeywords:Contador>. Cada inimigo pode acionar este efeito até 1 vez por turno."
+    Text = "Ao ser atacado por um inimigo, causa [Arg1] de <FixedDamage:Dano Fixo> a ele. Este Dano usufrui de um bônus de [Arg2]% de <RetaliateIconKeywords:Contador>. Cada inimigo pode acionar este efeito até 1 vez por turno."
   },
   RelicConfig_70731_Desc = {
-    Text = "Ao ser atacado por um inimigo, causa Dano Fixo igual a [Arg3]% da Vida máxima da equipe. Este Dano usufrui de um bônus de [Arg2]% de <RetaliateIconKeywords:Contador>. Cada inimigo pode acionar este efeito até 1 vez por turno."
+    Text = "Ao ser atacado por um inimigo, causa <FixedDamage:Dano Fixo> igual a [Arg3]% da Vida máxima da equipe. Este Dano usufrui de um bônus de [Arg2]% de <RetaliateIconKeywords:Contador>. Cada inimigo pode acionar este efeito até 1 vez por turno."
   },
   RelicConfig_70731_Name = {
     Text = "<OrangeQuality:Adaga de Sacrifício Perdida+>"
@@ -4704,10 +4758,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Fim do destino"
   },
   RelicConfig_70736_BattleDesc = {
-    Text = "Use a posição de mar tranquilo para fazer todos os inimigos perderem [Arg1] pontos de <ExhaustionIconKeywords: força> temporária, com um tempo de espera de 3 rodadas."
+    Text = "Use a Postura do Mar Calmo para fazer todos os inimigos perderem [Arg1] pontos de <ExhaustionIconKeywords:força> temporária. Tempo de recarga: 3 turnos."
   },
   RelicConfig_70736_Desc = {
-    Text = "Use a posição de mar tranquilo para fazer todos os inimigos perderem [Arg1] pontos de <ExhaustionIconKeywords: força> temporária, com um tempo de espera de 3 rodadas."
+    Text = "Use a Postura do Mar Calmo para fazer todos os inimigos perderem [Arg1] pontos de <ExhaustionIconKeywords:força> temporária. Tempo de recarga: 3 turnos."
   },
   RelicConfig_70736_Name = {
     Text = "<WhiteQuality:Apêndice Sem Nome>"
@@ -4725,7 +4779,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:Luvas de Mágica>"
   },
   RelicConfig_70737_StoryDesc = {
-    Text = "\"Não tenha medo, é apenas uma ilusão.\""
+    Text = "\"Não tenha medo, é só um truque de mágica.\""
   },
   RelicConfig_70738_BattleDesc = {
     Text = "No fim do turno, recupera [Heal:Arg1] de Vida."
@@ -4845,7 +4899,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Luvas de Mágica+>"
   },
   RelicConfig_70747_StoryDesc = {
-    Text = "\"Não tenha medo, é apenas uma ilusão.\""
+    Text = "\"Não tenha medo, é só um truque de mágica.\""
   },
   RelicConfig_70748_BattleDesc = {
     Text = "Após usar o Despertar da chave de prata, obtenha [Arg1] pontos de escudo e [Arg2] pontos de s-energia."
@@ -4860,10 +4914,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Até hoje, ele é profundamente amado por alguém"
   },
   RelicConfig_70749_BattleDesc = {
-    Text = "Sempre que uma carta entra no espaço ultra-dimensional, se esta carta pertencer a um proprietário diferente de outras cartas ultra-dimensionais, coloque [Arg1] <DerivativeCardKeywords_4:\"Inspiração\"> cartas na mão."
+    Text = "Sempre que uma carta entra no espaço ultra, se esta carta pertence a um proprietário diferente das outras cartas no espaço ultra, coloque [Arg1] cartas <DerivativeCardKeywords_4:\"inspiração\"> na mão."
   },
   RelicConfig_70749_Desc = {
-    Text = "Sempre que uma carta entra no espaço ultra-dimensional, se esta carta pertencer a um proprietário diferente de outras cartas ultra-dimensionais, coloque [Arg1] <DerivativeCardKeywords_4:\"Inspiração\"> cartas na mão."
+    Text = "Sempre que uma carta entra no espaço ultra, se esta carta pertence a um proprietário diferente das outras cartas no espaço ultra, coloque [Arg1] cartas <DerivativeCardKeywords_4:\"inspiração\"> na mão."
   },
   RelicConfig_70749_Name = {
     Text = "<OrangeQuality:Artefato de Afonso+>"
@@ -4905,7 +4959,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<WhiteQuality:Fragmento do Sábio>"
   },
   RelicConfig_70752_StoryDesc = {
-    Text = "\"Quão tolos são os humanos, acreditando cegamente simplesmente porque é antiquado.\""
+    Text = "\"Os humanos são tão tolos, acreditam cegamente no que é antigo.\""
   },
   RelicConfig_70753_BattleDesc = {
     Text = "Após o início da batalha, aplique [Arg1] camadas de <VulnerabilityIconKeywords:vulnerável> a todos os inimigos. O efeito é dobrado em combates contra chefes. Todos os despertadores têm um aumento de [Arg2]% no dano base causado."
@@ -4932,10 +4986,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Um, dois, três, quatro, cinco"
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "Cada vez que causar dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 15 ativações por turno."
+    Text = "Ganha [Arg1] de <PowerIconKeywords:FOR> Temporária sempre que causar Dano ativo, até 15 vezes por turno."
   },
   RelicConfig_70755_Desc = {
-    Text = "Cada vez que causar dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 15 ativações por turno."
+    Text = "Ganha [Arg1] de <PowerIconKeywords:FOR> Temporária sempre que causar Dano ativo, até 15 vezes por turno."
   },
   RelicConfig_70755_Name = {
     Text = "<OrangeQuality:Ágata Enrolada+>"
@@ -5025,7 +5079,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Diferencial Prateado+>"
   },
   RelicConfig_70762_StoryDesc = {
-    Text = "\"Mudou a história.\""
+    Text = "\"Ele mudou a história.\""
   },
   RelicConfig_70763_BattleDesc = {
     Text = "Após liberar a \"exaltação\", ganhe [Arg1] pontos de <PowerIconKeywords:poder> temporários."
@@ -5040,10 +5094,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Uma fechadura grossa e robusta, difícil de abrir sem chave.\nClaro, para um mestre ladrão, isso não é nada"
   },
   RelicConfig_70764_BattleDesc = {
-    Text = "Ao ser atacado por um inimigo, causa [Arg1] de Dano Fixo a ele. Este Dano usufrui de um bônus de [Arg2]% de <RetaliateIconKeywords:Contador>. Cada inimigo pode acionar este efeito até 1 vez por turno."
+    Text = "Ao ser atacado por um inimigo, causa [Arg1] de <FixedDamage:Dano Fixo> a ele. Este Dano usufrui de um bônus de [Arg2]% de <RetaliateIconKeywords:Contador>. Cada inimigo pode acionar este efeito até 1 vez por turno."
   },
   RelicConfig_70764_Desc = {
-    Text = "Ao ser atacado por um inimigo, causa Dano Fixo igual a [Arg3]% da Vida máxima da equipe. Este Dano usufrui de um bônus de [Arg2]% de <RetaliateIconKeywords:Contador>. Cada inimigo pode acionar este efeito até 1 vez por turno."
+    Text = "Ao ser atacado por um inimigo, causa <FixedDamage:Dano Fixo> igual a [Arg3]% da Vida máxima da equipe. Este Dano usufrui de um bônus de [Arg2]% de <RetaliateIconKeywords:Contador>. Cada inimigo pode acionar este efeito até 1 vez por turno."
   },
   RelicConfig_70764_Name = {
     Text = "<WhiteQuality:Faca Cerimonial Perdida>"
@@ -5052,10 +5106,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Uma adaga de lâmina curva, usada em rituais"
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "Cada vez que causar dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 15 ativações por turno."
+    Text = "Ganha [Arg1] de <PowerIconKeywords:FOR> Temporária sempre que causar Dano ativo, até 15 vezes por turno."
   },
   RelicConfig_70765_Desc = {
-    Text = "Cada vez que causar dano, ganha [Arg1] de <PowerIconKeywords:força> temporária, até 15 ativações por turno."
+    Text = "Ganha [Arg1] de <PowerIconKeywords:FOR> Temporária sempre que causar Dano ativo, até 15 vezes por turno."
   },
   RelicConfig_70765_Name = {
     Text = "<WhiteQuality:Ágata Enrolada>"
@@ -5148,10 +5202,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Uma carteira de couro com o emblema da universidade de Mythag.\nEstá agora completamente vazia, sem nada dentro"
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "O dano causado nas cinco primeiras ocorrências de cada turno aumenta em [Arg1]%."
+    Text = "Aumenta as cinco primeiras ocorrências de Dano ativo ou Dano de tentáculo causadas a cada turno em [Arg1]%."
   },
   RelicConfig_70774_Desc = {
-    Text = "O dano causado nas cinco primeiras ocorrências de cada turno aumenta em [Arg1]%."
+    Text = "Aumenta as cinco primeiras ocorrências de Dano ativo ou Dano de tentáculo causadas a cada turno em [Arg1]%."
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:Corretor de Visão>"
@@ -5172,10 +5226,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Não pode identificar o líquido contaminado"
   },
   RelicConfig_70777_BattleDesc = {
-    Text = "Após jogar 4 Cartas de Comando pertencentes a Despertadores diferentes em um único turno, todos os Despertadores ganham [Arg1] de Aliemus, com um tempo de recarga de 3 turnos."
+    Text = "Após Disparar 4 Cartas de comando pertencentes a Corpos Despertos diferentes consecutivamente no mesmo turno, todos os Corpos Despertos ganham [Arg1] de Fúria. Tempo de recarga: 3 turnos."
   },
   RelicConfig_70777_Desc = {
-    Text = "Após jogar 4 Cartas de Comando pertencentes a Despertadores diferentes em um único turno, todos os Despertadores ganham [Arg1] de Aliemus, com um tempo de recarga de 3 turnos."
+    Text = "Após Disparar 4 Cartas de comando pertencentes a Corpos Despertos diferentes consecutivamente no mesmo turno, todos os Corpos Despertos ganham [Arg1] de Fúria. Tempo de recarga: 3 turnos."
   },
   RelicConfig_70777_Name = {
     Text = "<WhiteQuality:Véu do Deus Sem Nome>"
@@ -5244,10 +5298,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "O doutor da dissecação passou a vida sem ver uma bela mulher, apenas um saco cheio de ossos, nervos inflamados por doenças, músculos e tecidos"
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "O dano causado nas cinco primeiras ocorrências de cada turno aumenta em [Arg1]%."
+    Text = "Aumenta as cinco primeiras ocorrências de Dano ativo ou Dano de tentáculo causadas a cada turno em [Arg1]%."
   },
   RelicConfig_70783_Desc = {
-    Text = "O dano causado nas cinco primeiras ocorrências de cada turno aumenta em [Arg1]%."
+    Text = "Aumenta as cinco primeiras ocorrências de Dano ativo ou Dano de tentáculo causadas a cada turno em [Arg1]%."
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:Corretor de Visão+>"
@@ -5256,10 +5310,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Alguém uma vez encontrou a verdade através dele"
   },
   RelicConfig_70784_BattleDesc = {
-    Text = "Sempre que uma carta entra no espaço ultra-dimensional, se esta carta pertencer a um proprietário diferente de outras cartas ultra-dimensionais, coloque [Arg1] <DerivativeCardKeywords_4:\"Inspiração\"> cartas na mão."
+    Text = "Sempre que uma carta entra no espaço ultra, se esta carta pertence a um proprietário diferente das outras cartas no espaço ultra, coloque [Arg1] cartas <DerivativeCardKeywords_4:\"inspiração\"> na mão."
   },
   RelicConfig_70784_Desc = {
-    Text = "Sempre que uma carta entra no espaço ultra-dimensional, se esta carta pertencer a um proprietário diferente de outras cartas ultra-dimensionais, coloque [Arg1] <DerivativeCardKeywords_4:\"Inspiração\"> cartas na mão."
+    Text = "Sempre que uma carta entra no espaço ultra, se esta carta pertence a um proprietário diferente das outras cartas no espaço ultra, coloque [Arg1] cartas <DerivativeCardKeywords_4:\"inspiração\"> na mão."
   },
   RelicConfig_70784_Name = {
     Text = "<WhiteQuality:Artefato de Afonso>"
@@ -5268,10 +5322,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "Diferente do destino incerto, as estrelas têm suas próprias leis"
   },
   RelicConfig_70785_BattleDesc = {
-    Text = "Após jogar 4 Cartas de Comando pertencentes a Despertadores diferentes em um único turno, todos os Despertadores ganham [Arg1] de Aliemus, com um tempo de recarga de 3 turnos."
+    Text = "Após Disparar 4 Cartas de comando pertencentes a Corpos Despertos diferentes consecutivamente no mesmo turno, todos os Corpos Despertos ganham [Arg1] de Fúria. Tempo de recarga: 3 turnos."
   },
   RelicConfig_70785_Desc = {
-    Text = "Após jogar 4 Cartas de Comando pertencentes a Despertadores diferentes em um único turno, todos os Despertadores ganham [Arg1] de Aliemus, com um tempo de recarga de 3 turnos."
+    Text = "Após Disparar 4 Cartas de comando pertencentes a Corpos Despertos diferentes consecutivamente no mesmo turno, todos os Corpos Despertos ganham [Arg1] de Fúria. Tempo de recarga: 3 turnos."
   },
   RelicConfig_70785_Name = {
     Text = "<OrangeQuality:Véu do Deus Anônimo+>"
@@ -5385,7 +5439,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Relógio de Bolso Supercorda+>"
   },
   RelicConfig_70794_StoryDesc = {
-    Text = "\"\"Oh não, o relógio de bolso parou.\""
+    Text = "\"Oh, o relógio parou.\""
   },
   RelicConfig_70795_BattleDesc = {
     Text = "Após jogar uma carta de comando não derivada, embaralhe [Arg1] cópias temporárias dessa carta com custo de aritmética reduzido em 2 no baralho de compra, com tempo de recarga de 3 turnos."
@@ -5466,7 +5520,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1 e todos os despertadores despertam. No início dos turnos ímpares, escolha 1 entre 2 relíquias para obter, efeito que dura por 5 turnos ímpares."
   },
   RelicConfig_70986_Name = {
-    Text = "<OrangeQuality:Pêndulo do Tempo \"Desejo η\">"
+    Text = "<OrangeQuality:pêndulo crono\"desejo η\">"
   },
   RelicConfig_70987_BattleDesc = {
     Text = "No início da batalha, o limite de aritmética aumenta em 1 e todos os despertadores despertam. No início dos turnos ímpares, escolha 1 entre 2 relíquias para obter, efeito que dura por 5 turnos ímpares."
@@ -5475,7 +5529,7 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "No início da batalha, o limite de aritmética aumenta em 1 e todos os despertadores despertam. No início dos turnos ímpares, escolha 1 entre 2 relíquias para obter, efeito que dura por 5 turnos ímpares."
   },
   RelicConfig_70987_Name = {
-    Text = "<OrangeQuality:Pêndulo do Tempo \"Desejo ζ\">"
+    Text = "<OrangeQuality:pêndulo crono\"desejo ζ\">"
   },
   RelicConfig_71195_BattleDesc = {
     Text = "No início do turno, Ciclo·Ramona ganha [Arg1] pontos de insanidade. Na primeira ativação de \"Ciclo\" em cada turno, ganhe [Arg2] pontos de energia da Chave de Prata e [Arg3] camadas de \"neguentropia\"."
@@ -5721,10 +5775,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Imagem Dimensional·Fient>"
   },
   RelicConfig_71254_BattleDesc = {
-    Text = "No início do turno, Tawil ganha [Arg1] de Aliemus. Se [Arg2] das Cartas de Comando de Tawil forem jogadas em um único turno, adicione 1 <DerivativeCardKeywords_67:\"Chave Prateada do Amanhecer\"> à mão. Tempo de recarga: [Arg3] turnos."
+    Text = "No início do turno, Tawil ganha [Arg1] de Fúria. Se [Arg2] Cartas de comando de Tawil forem Disparadas em um único turno, adicione 1 <DerivativeCardKeywords_67:«Luz do Amanhecer da Chave de Prata»> à mão. Tempo de recarga: [Arg3] <plural value=\"[Arg3]\" singular=\"turno\" plural=\"turnos\">."
   },
   RelicConfig_71254_Desc = {
-    Text = "No início do turno, Tawil ganha [Arg1] de Aliemus. Se [Arg2] das Cartas de Comando de Tawil forem jogadas em um único turno, adicione 1 <DerivativeCardKeywords_67:\"Chave Prateada do Amanhecer\"> à mão. Tempo de recarga: [Arg3] turnos."
+    Text = "No início do turno, Tawil ganha [Arg1] de Fúria. Se [Arg2] Cartas de comando de Tawil forem Disparadas em um único turno, adicione 1 <DerivativeCardKeywords_67:«Luz do Amanhecer da Chave de Prata»> à mão. Tempo de recarga: [Arg3] <plural value=\"[Arg3]\" singular=\"turno\" plural=\"turnos\">."
   },
   RelicConfig_71254_Name = {
     Text = "<OrangeQuality:Imagem Dimensional·Tavi>"
@@ -5802,10 +5856,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Imagem Dimensional · Pandia>"
   },
   RelicConfig_71263_BattleDesc = {
-    Text = "No início do turno, Lily ganha [Arg1] Aliemus. O limite de Suportar de Lily aumenta em 100%. Quando ela lança \"Flor sobre lodo\" ou \"Golpe para proteger,\" ela recupera 8% de Vida das pilhas de \"Suportar\"."
+    Text = "No início do turno, Lily ganha [Arg1] pontos de Fúria. O limite de Paciência de Lily aumenta em 100%. Ao liberar \"Flor imortal no lodo\" ou \"Golpe de recompensa\", recupera vida equivalente a 8% das capas de Paciência."
   },
   RelicConfig_71263_Desc = {
-    Text = "No início do turno, Lily ganha [Arg1] Aliemus. O limite de Suportar de Lily aumenta em 100%. Quando ela lança \"Flor sobre lodo\" ou \"Golpe para proteger,\" ela recupera 8% de Vida das pilhas de \"Suportar\"."
+    Text = "No início do turno, Lily ganha [Arg1] pontos de Fúria. O limite de Paciência de Lily aumenta em 100%. Ao liberar \"Flor imortal no lodo\" ou \"Golpe de recompensa\", recupera vida equivalente a 8% das capas de Paciência."
   },
   RelicConfig_71263_Name = {
     Text = "<OrangeQuality:Imagem Dimensional·Lili>"
@@ -5874,10 +5928,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "<OrangeQuality:Imagem Dimensional·Shan>"
   },
   RelicConfig_71662_BattleDesc = {
-    Text = "No início de rodadas de número par, coloque 1 <DerivativeCardKeywords_105:\"Tesouro Prateado Sem Fim\"> na sua mão."
+    Text = "Nos turnos pares, no início do turno, coloque 1 <DerivativeCardKeywords_105:\"Tesouro Infinito do Núcleo de Prata\"> na mão."
   },
   RelicConfig_71662_Desc = {
-    Text = "No início de rodadas de número par, coloque 1 <DerivativeCardKeywords_105:\"Tesouro Prateado Sem Fim\"> na sua mão."
+    Text = "Nos turnos pares, no início do turno, coloque 1 <DerivativeCardKeywords_105:\"Tesouro Infinito do Núcleo de Prata\"> na mão."
   },
   RelicConfig_71662_Name = {
     Text = "<OrangeQuality:O Tesouro do Gato>"
@@ -6026,10 +6080,10 @@ Mesmo separada do corpo, suas pegadas se espalharam pelos mares]]
     Text = "A antiga tribo acreditava que esculpir símbolos especiais na cabeça dos mortos deixaria suas almas para sempre, proporcionando companhia eterna"
   },
   RelicConfig_78674_BattleDesc = {
-    Text = "Ao início da batalha, cause [Arg1] pontos de <IntoxicationIconKeywords:veneno> a todos os inimigos. No início do turno, remova [Arg2]% do <IntoxicationIconKeywords:veneno> dos inimigos e aplique <BleedingIconKeywords:sangramento> equivalente a [Arg3]% da quantidade removida."
+    Text = "Ao início da batalha, cause [Arg1] pontos de veneno a todos os inimigos. No início do turno, remova [Arg2]% do veneno dos inimigos e aplique sangramento equivalente a [Arg3]% da quantidade removida."
   },
   RelicConfig_78674_Desc = {
-    Text = "Ao início da batalha, cause [Arg1] pontos de <IntoxicationIconKeywords:veneno> a todos os inimigos. No início do turno, remova [Arg2]% do <IntoxicationIconKeywords:veneno> dos inimigos e aplique <BleedingIconKeywords:sangramento> equivalente a [Arg3]% da quantidade removida."
+    Text = "Ao início da batalha, cause [Arg1] pontos de veneno a todos os inimigos. No início do turno, remova [Arg2]% do veneno dos inimigos e aplique sangramento equivalente a [Arg3]% da quantidade removida."
   },
   RelicConfig_78674_Name = {
     Text = "<RedQuality:Membro da Salvação>"
@@ -6073,22 +6127,22 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<OrangeQuality:Imagem Dimensional - Clementine>"
   },
   RelicConfig_83509_BattleDesc = {
-    Text = "No início da exploração, aumente o limite de relíquias em +1, e o Despertador do Reino \"Aequor\" ganha sua \"Ilusão Dimensional\". Para cada Despertador do Reino \"Aequor\" na equipe, aumente o limite de relíquias em +1."
+    Text = "Ao início da exploração, Limite de criação +1, e o Corpo Desperto do domínio \"Mar Profundo\" obtém sua \"Imagem Dimensional\". Para cada Corpo Desperto do domínio \"Mar Profundo\" no grupo, Limite de criação +1."
   },
   RelicConfig_83509_Desc = {
-    Text = "No início da exploração, aumente o limite de relíquias em +1, e o Despertador do Reino \"Aequor\" ganha sua \"Ilusão Dimensional\". Para cada Despertador do Reino \"Aequor\" na equipe, aumente o limite de relíquias em +1."
+    Text = "Ao início da exploração, Limite de criação +1, e o Corpo Desperto do domínio \"Mar Profundo\" obtém sua \"Imagem Dimensional\". Para cada Corpo Desperto do domínio \"Mar Profundo\" no grupo, Limite de criação +1."
   },
   RelicConfig_83509_Name = {
     Text = "<OrangeQuality:\"Anel do Mar Profundo\">"
   },
   RelicConfig_83509_StoryDesc = {
-    Text = "Os sonhadores no oceano abissal começam a mostrar a autoridade esquecida ao mundo."
+    Text = "\"Ele mudou a história.\""
   },
   RelicConfig_83510_BattleDesc = {
-    Text = "No início da exploração, aumente o limite de relíquias em +1, e o Despertador do Reino \"Caro\" ganha sua \"Ilusão Dimensional\". Para cada Despertador do Reino \"Caro\" na equipe, aumente o limite de relíquias em +1."
+    Text = "Ao início da exploração, Limite de criação +1, e o Corpo Desperto do domínio \"Carne\" obtém sua \"Imagem Dimensional\". Para cada Corpo Desperto do domínio \"Carne\" no grupo, Limite de criação +1."
   },
   RelicConfig_83510_Desc = {
-    Text = "No início da exploração, aumente o limite de relíquias em +1, e o Despertador do Reino \"Caro\" ganha sua \"Ilusão Dimensional\". Para cada Despertador do Reino \"Caro\" na equipe, aumente o limite de relíquias em +1."
+    Text = "Ao início da exploração, Limite de criação +1, e o Corpo Desperto do domínio \"Carne\" obtém sua \"Imagem Dimensional\". Para cada Corpo Desperto do domínio \"Carne\" no grupo, Limite de criação +1."
   },
   RelicConfig_83510_Name = {
     Text = "<OrangeQuality:\"Anel de Carne e Osso\">"
@@ -6097,10 +6151,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Esperança portátil"
   },
   RelicConfig_83511_BattleDesc = {
-    Text = "No início da exploração, aumente o limite de relíquias em +1, e o Despertador do Reino \"Ultra\" ganha sua \"Ilusão Dimensional\". Para cada Despertador do Reino \"Ultra\" na equipe, aumente o limite de relíquias em +1."
+    Text = "Ao início da exploração, Limite de criação +1, e o Corpo Desperto do domínio \"Ultra\" obtém sua \"Imagem Dimensional\". Para cada Corpo Desperto do domínio \"Ultra\" no grupo, Limite de criação +1."
   },
   RelicConfig_83511_Desc = {
-    Text = "No início da exploração, aumente o limite de relíquias em +1, e o Despertador do Reino \"Ultra\" ganha sua \"Ilusão Dimensional\". Para cada Despertador do Reino \"Ultra\" na equipe, aumente o limite de relíquias em +1."
+    Text = "Ao início da exploração, Limite de criação +1, e o Corpo Desperto do domínio \"Ultra\" obtém sua \"Imagem Dimensional\". Para cada Corpo Desperto do domínio \"Ultra\" no grupo, Limite de criação +1."
   },
   RelicConfig_83511_Name = {
     Text = "<OrangeQuality:\"Anel Dimensional\">"
@@ -6109,10 +6163,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Dimensões infinitas se sobrepõem, neste momento \"Eu\" estou infinitamente completo."
   },
   RelicConfig_83512_BattleDesc = {
-    Text = "No início da exploração, aumente o limite de relíquias em +1, e o Despertador do Reino \"Caos\" ganha sua \"Ilusão Dimensional\". Para cada Despertador do Reino \"Caos\" na equipe, aumente o limite de relíquias em +1."
+    Text = "Ao início da exploração, Limite de criação +1, e o Corpo Desperto do domínio \"Caos\" obtém sua \"Imagem Dimensional\". Para cada Corpo Desperto do domínio \"Caos\" no grupo, Limite de criação +1."
   },
   RelicConfig_83512_Desc = {
-    Text = "No início da exploração, aumente o limite de relíquias em +1, e o Despertador do Reino \"Caos\" ganha sua \"Ilusão Dimensional\". Para cada Despertador do Reino \"Caos\" na equipe, aumente o limite de relíquias em +1."
+    Text = "Ao início da exploração, Limite de criação +1, e o Corpo Desperto do domínio \"Caos\" obtém sua \"Imagem Dimensional\". Para cada Corpo Desperto do domínio \"Caos\" no grupo, Limite de criação +1."
   },
   RelicConfig_83512_Name = {
     Text = "<OrangeQuality:\"Anel do Caos\">"
@@ -6142,22 +6196,22 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<OrangeQuality:Imagem Dimensional·Agripa>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "No início do turno, Caraboo ganha [Arg1] Fúria. As cartas \"Bênção\" de Caraboo oferecem mais 1 opção ao serem <FaxianKeywords:descobertas>. A Fúria Explosiva de Caraboo inflige capas de Corrosão iguais à quantidade de dano causado."
+    Text = "No início do turno, Caraboo ganha [Arg1] Fúria. As cartas de <DerivativeCardKeywords_152:Bênção> de Caraboo oferecem mais 1 opção ao serem <FaxianKeywords:descobertas>. Para cada instância de dano causado pela Fúria Explosiva, inflige capas de <Corrosion:Corrosão> iguais ao dano causado após a conclusão da Fúria Explosiva."
   },
   RelicConfig_84113_Desc = {
-    Text = "No início do turno, Caraboo ganha [Arg1] Fúria. As cartas \"Bênção\" de Caraboo oferecem mais 1 opção ao serem <FaxianKeywords:descobertas>. A Fúria Explosiva de Caraboo inflige capas de Corrosão iguais à quantidade de dano causado."
+    Text = "No início do turno, Caraboo ganha [Arg1] Fúria. As cartas de <DerivativeCardKeywords_152:Bênção> de Caraboo oferecem mais 1 opção ao serem <FaxianKeywords:descobertas>. Para cada instância de dano causado pela Fúria Explosiva, inflige capas de <Corrosion:Corrosão> iguais ao dano causado após a conclusão da Fúria Explosiva."
   },
   RelicConfig_84113_Name = {
     Text = "<OrangeQuality:Imagem Dimensional: Caraboo>"
   },
   RelicConfig_84114_BattleDesc = {
-    Text = "No início do turno, Pikeman ganha [Arg1] Aliemus. Cada vez que uma pilha de \"Inspiração\" é ganha, reduza aleatoriamente o exaurir aritmético de 1 carta da mão por 1 neste turno. Quando Pikeman exaustar uma \"Inspiração\", todos os Despertadores ganham [Arg2] pontos de Aliemus."
+    Text = "No início do turno, Pickman ganha [Arg1] de Fúria. Para cada camada de \"Criatividade\" obtida, reduza aleatoriamente o Consumo de potência de cálculo de 1 carta na mão em 1 neste turno. Quando Pickman consumir \"Criatividade\", todos os Corpos Despertos ganham [Arg2] de Fúria adicionalmente."
   },
   RelicConfig_84114_Desc = {
-    Text = "No início do turno, Pikeman ganha [Arg1] Aliemus. Cada vez que uma pilha de \"Inspiração\" é ganha, reduza aleatoriamente o exaurir aritmético de 1 carta da mão por 1 neste turno. Quando Pikeman exaustar uma \"Inspiração\", todos os Despertadores ganham [Arg2] pontos de Aliemus."
+    Text = "No início do turno, Pickman ganha [Arg1] de Fúria. Para cada camada de \"Criatividade\" obtida, reduza aleatoriamente o Consumo de potência de cálculo de 1 carta na mão em 1 neste turno. Quando Pickman consumir \"Criatividade\", todos os Corpos Despertos ganham [Arg2] de Fúria adicionalmente."
   },
   RelicConfig_84114_Name = {
-    Text = "<OrangeQuality:Imagem da Dimensão·Pickman>"
+    Text = "<OrangeQuality:Imagem Dimensional: Pickman>"
   },
   RelicConfig_84116_BattleDesc = {
     Text = "No início do turno, Erika ganha [Arg1] pontos de loucura. Após Erika jogar [Arg2] cartas de comando dentro de 1 turno, ela ganha 2 pontos de aritmética e dobra o bônus de poder e prontidão concedido pela \"Explosão Eletromagnética\" nesta batalha."
@@ -6169,13 +6223,13 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<OrangeQuality:Imagem Dimensional·Erica>"
   },
   RelicConfig_84117_BattleDesc = {
-    Text = "No início da rodada, Murphy: fauxborn ganha [Arg1] loucura. \"Valsa Espiral\" ativa 3 vezes a cada 3 liberações."
+    Text = "No início do turno, Murphy: Fauxborn ganha [Arg1] de Fúria. \"Dança Circular de Luo Yan\" tem efeito 3 vezes a cada 3º Disparo."
   },
   RelicConfig_84117_Desc = {
-    Text = "No início da rodada, Murphy: fauxborn ganha [Arg1] loucura. \"Valsa Espiral\" ativa 3 vezes a cada 3 liberações."
+    Text = "No início do turno, Murphy: Fauxborn ganha [Arg1] de Fúria. \"Dança Circular de Luo Yan\" tem efeito 3 vezes a cada 3º Disparo."
   },
   RelicConfig_84117_Name = {
-    Text = "<OrangeQuality:imagem dimensional: murphy: fauxborn>"
+    Text = "<OrangeQuality:Imagem Dimensional: Murphy: Fauxborn>"
   },
   RelicConfig_84118_BattleDesc = {
     Text = "Ao iniciar a rodada, Casiah ganha [Arg1] pontos de loucura. Para cada carta comprada, Casiah ganha [Arg2] pontos de loucura. Quando Casiah libera a exaltação, todos os inimigos perdem [Arg3] pontos de poder."
@@ -6185,15 +6239,6 @@ Mesmo separada do corpo, ainda se sente o calor]]
   },
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:Imagem Dimensional·Cassia>"
-  },
-  RelicConfig_84119_BattleDesc = {
-    Text = "No início do turno, Murphy ganha [Arg1] pontos de aliemus. O \"golpe\" e a \"defesa\" de Murphy podem converter [Arg2]% do \"sacrifício\" em dano de tentáculo temporário, mas só podem ser ativados uma vez por turno."
-  },
-  RelicConfig_84119_Desc = {
-    Text = "No início do turno, Murphy ganha [Arg1] pontos de aliemus. O \"golpe\" e a \"defesa\" de Murphy podem converter [Arg2]% do \"sacrifício\" em dano de tentáculo temporário, mas só podem ser ativados uma vez por turno."
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:Imagem Dimensional·Murphy>"
   },
   RelicConfig_84121_BattleDesc = {
     Text = "Arachne ganha [Arg1] de Fúria no início do turno. \"Golpear\" e \"Defesa\" acionam imediatamente a Caçada: \"Fios infinitos\" uma vez, cada um com efeito no máximo uma vez por turno."
@@ -6214,13 +6259,13 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<OrangeQuality:Imagem Dimensional·Turu>"
   },
   RelicConfig_84123_BattleDesc = {
-    Text = "No início da rodada, Pollux ganha [Arg1] aliemus. No início da batalha, ganhe 1 \"Coração Sagrado\", o \"Coração Sagrado\" tornará todos os inimigos vulneráveis na 3ª jogada, causando 2 vezes o dano."
+    Text = "No início do turno, Pollux ganha [Arg1] de Fúria. No início da batalha, ganhe 1 \"Coração Santo\". Quando esgotado no seu 3º uso, \"Coração Santo\" inflige Vulnerável em todos os inimigos e causa Dano duas vezes."
   },
   RelicConfig_84123_Desc = {
-    Text = "No início da rodada, Pollux ganha [Arg1] aliemus. No início da batalha, ganhe 1 \"Coração Sagrado\", o \"Coração Sagrado\" tornará todos os inimigos vulneráveis na 3ª jogada, causando 2 vezes o dano."
+    Text = "No início do turno, Pollux ganha [Arg1] de Fúria. No início da batalha, ganhe 1 \"Coração Santo\". Quando esgotado no seu 3º uso, \"Coração Santo\" inflige Vulnerável em todos os inimigos e causa Dano duas vezes."
   },
   RelicConfig_84123_Name = {
-    Text = "<OrangeQuality:Imagem Dimensional·Pollux>"
+    Text = "<OrangeQuality:Imagem Dimensional: Pollux>"
   },
   RelicConfig_84124_BattleDesc = {
     Text = "No início da rodada, Hamlin ganha [Arg1] de sanidade. O custo de poder de \"Ária da Alma\" é reduzido em [Arg2] e o número básico de acertos é aumentado em [Arg3]."
@@ -6238,7 +6283,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "No início do turno, Katie Gula ganha [Arg1] de Fúria. Após acumular 10 capas de \"Chama Viva\", compre imediatamente 1 Carta de comando de Katie Gula e conceda a ela 3 capas de \"Chama Viva\". Este efeito não acumulará capas pelo resto deste turno."
   },
   RelicConfig_84125_Name = {
-    Text = "<OrangeQuality:Imagem Dimensional·Katie Gula>"
+    Text = "<OrangeQuality:Imagem Dimensional: Katie Gula>"
   },
   RelicConfig_84126_BattleDesc = {
     Text = "No início do turno, Castor ganha [Arg1] pontos de loucura. No início da batalha, coloque 2 cartas \"Pluma Negra\" na mão; após jogar uma carta \"Pluma Negra\" pela primeira vez em cada turno, ganhe [Arg2] pontos de força temporária."
@@ -6280,10 +6325,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Elixir de Sangue Corrompido da Supercorda"
   },
   RelicConfig_89646_BattleDesc = {
-    Text = "Ganhe 250 Chave de Fogo no início do turno.\nApós usar o Despertar da Chave de Fogo, coloque 1 <DerivativeCardKeywords_129:\"Brilho da Chave de Prata\"> na sua mão.\nDescubra 1 carta de apoio de Despertador no início do turno."
+    Text = "No início do turno, ganhe 250 pontos de Energia de chave.\nApós usar o Despertar da Chave de Prata, coloque 1 <DerivativeCardKeywords_129:\"Luz sutil da chave de prata\"> na sua mão.\nNo início do turno, Descubra 1 carta de Apoio de batalha de Corpo Desperto."
   },
   RelicConfig_89646_Desc = {
-    Text = "Ganhe 250 Chave de Fogo no início do turno.\nApós usar o Despertar da Chave de Fogo, coloque 1 <DerivativeCardKeywords_129:\"Brilho da Chave de Prata\"> na sua mão.\nDescubra 1 carta de apoio de Despertador no início do turno."
+    Text = "No início do turno, ganhe 250 pontos de Energia de chave.\nApós usar o Despertar da Chave de Prata, coloque 1 <DerivativeCardKeywords_129:\"Luz sutil da chave de prata\"> na sua mão.\nNo início do turno, Descubra 1 carta de Apoio de batalha de Corpo Desperto."
   },
   RelicConfig_89646_Name = {
     Text = "Poção de Diferenciação Integrada"
@@ -6307,10 +6352,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Elixir de Sangue Corrompido da Supercorda"
   },
   RelicConfig_91096_BattleDesc = {
-    Text = "No início do turno, ambas as partes ganham uma camada de <Kuangre:fervor>, cada camada de <Kuangre:fervor> faz com que o dano ativo e o dano de tentáculo causados incluam sangramento equivalente a 10% do dano. \n A cada 20% de dano causado à vida do líder, todos os Corpos Despertos ganham 10 de Fúria. \n No início da batalha, embaralhe <DerivativeCardKeywords_108:\"Inspiração da Prole\"> e <DerivativeCardKeywords_109:\"Proteção dos Filhos\"> no mazo de robo."
+    Text = "No início do turno, ambas as partes ganham uma camada de <Kuangre:fervor>, cada camada de <Kuangre:fervor> faz com que o dano ativo e o dano de tentáculo causados incluam <BleedingIconKeywords:sangramento> equivalente a 10% do dano. \n A cada 20% de dano causado à vida do líder, todos os Corpos Despertos ganham 10 de Fúria. \n No início da batalha, embaralhe <DerivativeCardKeywords_108:\"Inspiração da Prole\"> e <DerivativeCardKeywords_109:\"Proteção dos Filhos\"> no mazo de robo."
   },
   RelicConfig_91096_Desc = {
-    Text = "No início do turno, ambas as partes ganham uma camada de <Kuangre:fervor>, cada camada de <Kuangre:fervor> faz com que o dano ativo e o dano de tentáculo causados incluam sangramento equivalente a 10% do dano. \n A cada 20% de dano causado à vida do líder, todos os Corpos Despertos ganham 10 de Fúria. \n No início da batalha, embaralhe <DerivativeCardKeywords_108:\"Inspiração da Prole\"> e <DerivativeCardKeywords_109:\"Proteção dos Filhos\"> no mazo de robo."
+    Text = "No início do turno, ambas as partes ganham uma camada de <Kuangre:fervor>, cada camada de <Kuangre:fervor> faz com que o dano ativo e o dano de tentáculo causados incluam <BleedingIconKeywords:sangramento> equivalente a 10% do dano. \n A cada 20% de dano causado à vida do líder, todos os Corpos Despertos ganham 10 de Fúria. \n No início da batalha, embaralhe <DerivativeCardKeywords_108:\"Inspiração da Prole\"> e <DerivativeCardKeywords_109:\"Proteção dos Filhos\"> no mazo de robo."
   },
   RelicConfig_91096_Name = {
     Text = "Ovo Pálido"
@@ -6319,43 +6364,43 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "A incitação do Filho Pálido prestes a nascer. \n Cuidado, eles estão quase aqui."
   },
   RelicConfig_94695_BattleDesc = {
-    Text = "Depois que um Despertador é morto, outros aliados ganham [Arg1] <StrongEffectKeywords: Efeito Forte>, esse efeito pode ser acionado apenas uma vez para cada Despertador."
+    Text = "Quando um Corpo Desperto é eliminado, os outros aliados ganham [Arg1] <StrongEffectKeywords:Eficaz>. Este efeito pode ser ativado apenas uma vez por Corpo Desperto."
   },
   RelicConfig_94695_Desc = {
-    Text = "Depois que um Despertador é morto, outros aliados ganham [Arg1] <StrongEffectKeywords: Efeito Forte>, esse efeito pode ser acionado apenas uma vez para cada Despertador."
+    Text = "Quando um Corpo Desperto é eliminado, os outros aliados ganham [Arg1] <StrongEffectKeywords:Eficaz>. Este efeito pode ser ativado apenas uma vez por Corpo Desperto."
   },
   RelicConfig_94695_Name = {
     Text = "<OrangeQuality:Cinzas Ardentes da Estrela Negra>"
   },
   RelicConfig_94696_BattleDesc = {
-    Text = "Após o início da batalha, coloque [Arg1] <PVPDerivativeCardKeywords_21:Abraço Gelado> na mão."
+    Text = "Após o início da batalha, coloque [Arg1] <PVPDerivativeCardKeywords_21:Abraço Erosivo> na mão."
   },
   RelicConfig_94696_Desc = {
-    Text = "Após o início da batalha, coloque [Arg1] <PVPDerivativeCardKeywords_21:Abraço Gelado> na mão."
+    Text = "Após o início da batalha, coloque [Arg1] <PVPDerivativeCardKeywords_21:Abraço Erosivo> na mão."
   },
   RelicConfig_94696_Name = {
     Text = "<OrangeQuality:Injeção Ativa>"
   },
   RelicConfig_94697_BattleDesc = {
-    Text = "No final do turno, descarte toda a mão e compre o número correspondente de cartas."
+    Text = "No final do turno, descarte toda a sua mão e compre a mesma quantidade de cartas."
   },
   RelicConfig_94697_Desc = {
-    Text = "No final do turno, descarte toda a mão e compre o número correspondente de cartas."
+    Text = "No final do turno, descarte toda a sua mão e compre a mesma quantidade de cartas."
   },
   RelicConfig_94697_Name = {
     Text = "<OrangeQuality:Sinos Sedutores>"
   },
   RelicConfig_94698_BattleDesc = {
-    Text = "Após o início da batalha, coloque [Arg1] <PVPDerivativeCardKeywords_22:Investida Última, Melhor Investida> e <PVPDerivativeCardKeywords_23:Vozes na Sua Cabeça> no baralho de puxar."
+    Text = "Após o início da batalha, insira [Arg1] <PVPDerivativeCardKeywords_22:Contra-ataque> e <PVPDerivativeCardKeywords_23:Vozes na Sua Cabeça> no Mazo de robo."
   },
   RelicConfig_94698_Desc = {
-    Text = "Após o início da batalha, coloque [Arg1] <PVPDerivativeCardKeywords_22:Investida Última, Melhor Investida> e <PVPDerivativeCardKeywords_23:Vozes na Sua Cabeça> no baralho de puxar."
+    Text = "Após o início da batalha, insira [Arg1] <PVPDerivativeCardKeywords_22:Contra-ataque> e <PVPDerivativeCardKeywords_23:Vozes na Sua Cabeça> no Mazo de robo."
   },
   RelicConfig_94698_Name = {
     Text = "<OrangeQuality:Artefato de Afonso>"
   },
   RelicConfig_95975_BattleDesc = {
-    Text = "Limite de mão +1.\nNo início do turno, se não houver <DerivativeCardKeywords_111:\"Devorar Alma\">, coloque-o na mão. Se a \"Satisfação\" atingir 10, transforme-o em <DerivativeCardKeywords_112:\"Ressonância da Memória\">."
+    Text = "Limite de cartas na mão +1. \nNo início do turno, se não possuir <DerivativeCardKeywords_111:\"Alma Devoradora\">, adicione-a à mão. Se \"Saciado\" atingir 10, transforme-a em <DerivativeCardKeywords_112:\"Resonância de Memória\">.\n\n."
   },
   RelicConfig_95975_Desc = {
     Text = "Limite de cartas +1. \nNo início do turno, se você não tiver \"Alma Devoradora\", coloque-a na mão. Se \"Saciado\" atingir 10, transforme em \"Resonância de Memória\"."
@@ -6376,10 +6421,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<OrangeQuality:Imagem Dimensional - Duresein>"
   },
   RelicConfig_96652_BattleDesc = {
-    Text = "No início do turno, concede 1 Carta de comando na mão o efeito de \"<BurningKeywords2:Queimando>\" e acumula 1 camada de \"<Heat:Chama Sombria>\". Quando \"<Heat:Chama Sombria>\" atingir 3 camadas, coloque uma carta de \"<Overload:Chama Infinita>\" em sua mão."
+    Text = "No início do turno, aplique <BurningKeywords2:Queimando> a 1 Carta de comando na mão e ganhe 1 camada de <Heat:Chama Sombria>. Quando <Heat:Chama Sombria> atingir 3 camadas, coloque 1 <Overload:Chama explosiva infinita> na mão."
   },
   RelicConfig_96652_Desc = {
-    Text = "No início do turno, concede 1 Carta de comando na mão o efeito de \"<BurningKeywords2:Queimando>\" e acumula 1 camada de \"<Heat:Chama Sombria>\". Quando \"<Heat:Chama Sombria>\" atingir 3 camadas, coloque uma carta de \"<Overload:Chama Infinita>\" em sua mão."
+    Text = "No início do turno, aplique <BurningKeywords2:Queimando> a 1 Carta de comando na mão e ganhe 1 camada de <Heat:Chama Sombria>. Quando <Heat:Chama Sombria> atingir 3 camadas, coloque 1 <Overload:Chama explosiva infinita> na mão."
   },
   RelicConfig_96652_Name = {
     Text = "Chama Sombria"
@@ -6436,10 +6481,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Hoje, vamos esquecer o medo, esquecer a dor, e apenas desfrutar da festa."
   },
   RelicConfig_98274_BattleDesc = {
-    Text = "Limite de cartas na mão +1, no início da batalha, ganhe 「<DerivativeCardKeywords_116:Paleta>」. \nNo início do turno, ganhe 1 「<PrimaryColor:Primária>」 e faça com que aleatoriamente 2 cartas de comando recebam 「<ColorInkKeywords:Tinta colorida>」. Após jogar uma carta com 「<ColorInkKeywords:Tinta colorida>」, ganhe 1 「<PrimaryColor:Primária>」 na sequência. \n「<PrimaryColor:Primária>」 jogada será registrada na 「<DerivativeCardKeywords_116:Paleta>」. Se houver 2 tipos diferentes de 「<PrimaryColor:Primária>」 na 「<DerivativeCardKeywords_116:Paleta>」, isso concederá um bônus contínuo. \nSe houver 3 tipos diferentes de 「<PrimaryColor:Primária>」 na 「<DerivativeCardKeywords_116:Paleta>」, todos os inimigos perdem 5% da vida máxima imediatamente e 「<DerivativeCardKeywords_116:Paleta>」 será esvaziada."
+    Text = "Limite de cartas na mão +1, no início da batalha, ganhe «<DerivativeCardKeywords_116:Paleta>». \nNo início do turno, ganhe 1 «<PrimaryColor:Primária>» e faça com que aleatoriamente 2 cartas de comando recebam «<ColorInkKeywords:Tinta colorida>». Após jogar uma carta com «<ColorInkKeywords:Tinta colorida>», ganhe 1 «<PrimaryColor:Primária>» na sequência. \n«<PrimaryColor:Primária>» jogada será registrada na «<DerivativeCardKeywords_116:Paleta>». Se houver 2 tipos diferentes de «<PrimaryColor:Primária>» na «<DerivativeCardKeywords_116:Paleta>», isso concederá um bônus contínuo. \nPaleta com 3 tipos diferentes de «<PrimaryColor:Primária>», todos os inimigos perdem 5% da vida máxima imediatamente e «<DerivativeCardKeywords_116:Paleta>» será esvaziada."
   },
   RelicConfig_98274_Desc = {
-    Text = "Limite de cartas na mão +1, no início da batalha, ganhe 「<DerivativeCardKeywords_116:Paleta>」. \nNo início do turno, ganhe 1 「<PrimaryColor:Primária>」 e faça com que aleatoriamente 2 cartas de comando recebam 「<ColorInkKeywords:Tinta colorida>」. Após jogar uma carta com 「<ColorInkKeywords:Tinta colorida>」, ganhe 1 「<PrimaryColor:Primária>」 na sequência. \n「<PrimaryColor:Primária>」 jogada será registrada na 「<DerivativeCardKeywords_116:Paleta>」. Se houver 2 tipos diferentes de 「<PrimaryColor:Primária>」 na 「<DerivativeCardKeywords_116:Paleta>」, isso concederá um bônus contínuo. \nSe houver 3 tipos diferentes de 「<PrimaryColor:Primária>」 na 「<DerivativeCardKeywords_116:Paleta>」, todos os inimigos perdem 5% da vida máxima imediatamente e 「<DerivativeCardKeywords_116:Paleta>」 será esvaziada."
+    Text = "Limite de cartas na mão +1, no início da batalha, ganhe «<DerivativeCardKeywords_116:Paleta>». \nNo início do turno, ganhe 1 «<PrimaryColor:Primária>» e faça com que aleatoriamente 2 cartas de comando recebam «<ColorInkKeywords:Tinta colorida>». Após jogar uma carta com «<ColorInkKeywords:Tinta colorida>», ganhe 1 «<PrimaryColor:Primária>» na sequência. \n«<PrimaryColor:Primária>» jogada será registrada na «<DerivativeCardKeywords_116:Paleta>». Se houver 2 tipos diferentes de «<PrimaryColor:Primária>» na «<DerivativeCardKeywords_116:Paleta>», isso concederá um bônus contínuo. \nPaleta com 3 tipos diferentes de «<PrimaryColor:Primária>», todos os inimigos perdem 5% da vida máxima imediatamente e «<DerivativeCardKeywords_116:Paleta>» será esvaziada."
   },
   RelicConfig_98274_Name = {
     Text = "Paleta de Ilusões"
@@ -6487,7 +6532,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao início da batalha, aplica [Arg1] camadas de fraqueza e vulnerabilidade a todos os inimigos. Este efeito também é ativado após a \"Aniquilação\", mas possui um tempo de recarga de 3 turnos."
   },
   RelicConfig_98370_Desc = {
-    Text = "Ao início da batalha, aplica [Arg1] camadas de fraqueza e vulnerabilidade a todos os inimigos. Este efeito também é ativado após a \"Aniquilação\", mas possui um tempo de recarga de 3 turnos."
+    Text = "Ao início da batalha, aplica [Arg1] camadas de <WeaknessIconKeywords:fraqueza> e <VulnerabilityIconKeywords:vulnerabilidade> a todos os inimigos. Este efeito também é ativado após a \"Aniquilação\", mas possui um tempo de recarga de 3 turnos."
   },
   RelicConfig_98370_Name = {
     Text = "<WhiteQuality:Distorcedor de Espaço>"
@@ -6508,10 +6553,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Não simboliza mais justiça"
   },
   RelicConfig_98372_BattleDesc = {
-    Text = "No final do turno, se a Chama da Chave estiver cheia, consuma [Arg1] Chama da Chave para colocar uma <DerivativeCardKeywords_129:\"Brilho da Chave Prateada\"> em sua mão."
+    Text = "Se, no final do turno, a energia da chave de prata estiver cheia, consuma [Arg1] pontos de energia da chave de prata para colocar uma <DerivativeCardKeywords_129:\"chave de prata cintilante\"> na mão."
   },
   RelicConfig_98372_Desc = {
-    Text = "No final do turno, se a Chama da Chave estiver cheia, consuma [Arg1] Chama da Chave para colocar uma <DerivativeCardKeywords_129:\"Brilho da Chave Prateada\"> em sua mão."
+    Text = "Se, no final do turno, a energia da chave de prata estiver cheia, consuma [Arg1] pontos de energia da chave de prata para colocar uma <DerivativeCardKeywords_129:\"chave de prata cintilante\"> na mão."
   },
   RelicConfig_98372_Name = {
     Text = "<WhiteQuality:Na Luz do Crepúsculo>"
@@ -6535,7 +6580,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Após a primeira vez em cada turno que um \"mandato\" é usado, aplique [Arg1] camadas de veneno a todos os inimigos e ganhe [Arg2] camadas de contra-ataque."
   },
   RelicConfig_98374_Desc = {
-    Text = "Após a primeira utilização de «Chave» em cada turno, aplique [Arg1] camadas de veneno a todos os inimigos e ganhe [Arg2] camadas de contra-ataque."
+    Text = "Após a primeira utilização de «Chave» em cada turno, aplique [Arg1] camadas de <IntoxicationIconKeywords:veneno> a todos os inimigos e ganhe [Arg2] camadas de <RetaliateIconKeywords:contra-ataque>."
   },
   RelicConfig_98374_Name = {
     Text = "<OrangeQuality:Lâmpada dos Desejos do Profeta+>"
@@ -6544,10 +6589,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Atenda ao seu desejo"
   },
   RelicConfig_98375_BattleDesc = {
-    Text = "No final do turno, se a Chave de Fogo estiver cheia, consuma [Arg1] pontos de Chave de Fogo para colocar uma <DerivativeCardKeywords_67:\"Aurora da Chave de Prata\"> na sua mão."
+    Text = "Se a energia da chave de prata estiver cheia no final do turno, consuma [Arg1] pontos de energia da chave de prata para colocar uma <DerivativeCardKeywords_67:\"chave de prata do alvorecer\"> na mão."
   },
   RelicConfig_98375_Desc = {
-    Text = "No final do turno, se a Chave de Fogo estiver cheia, consuma [Arg1] pontos de Chave de Fogo para colocar uma <DerivativeCardKeywords_67:\"Aurora da Chave de Prata\"> na sua mão."
+    Text = "Se a energia da chave de prata estiver cheia no final do turno, consuma [Arg1] pontos de energia da chave de prata para colocar uma <DerivativeCardKeywords_67:\"chave de prata do alvorecer\"> na mão."
   },
   RelicConfig_98375_Name = {
     Text = "<OrangeQuality:No Crepúsculo+>"
@@ -6577,13 +6622,13 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<WhiteQuality:Prisma>"
   },
   RelicConfig_98377_StoryDesc = {
-    Text = "\"A luz é composta de sete cores.\""
+    Text = "\"A luz é composta por sete cores.\""
   },
   RelicConfig_98378_BattleDesc = {
     Text = "Ao início da batalha, ganhe [Arg1]% de eficácia aumentada de dano. Após receber dano, ganhe [Arg2] contra-ataques, com um máximo de 3 ativações por rodada."
   },
   RelicConfig_98378_Desc = {
-    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Após receber dano, ganhe [Arg2] contra-ataques, com no máximo 3 ativações por rodada."
+    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Após receber dano, ganhe [Arg2] <RetaliateIconKeywords:contra-ataques>, com no máximo 3 ativações por rodada."
   },
   RelicConfig_98378_Name = {
     Text = "<OrangeQuality:Saída de Emergência+>"
@@ -6628,10 +6673,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Floresce na terra sem luz"
   },
   RelicConfig_98382_BattleDesc = {
-    Text = "Após o início da batalha, ganhe [Arg1] <ProficientInRealmsIconKeywords:domínio do reino>. No início dos turnos ímpares, compre [Arg2] cartas, no início dos turnos pares, ganhe [Arg2] pontos de aritmética."
+    Text = "Após o início do combate, obtém [Arg1] <ProficientInRealmsIconKeywords:Domínio de área>. No início dos turnos ímpares, compra [Arg2] carta(s); no início dos turnos pares, obtém [Arg2] ponto(s) de Poder de cálculo."
   },
   RelicConfig_98382_Desc = {
-    Text = "Após o início da batalha, ganhe [Arg1] <ProficientInRealmsIconKeywords:domínio do reino>. No início dos turnos ímpares, compre [Arg2] cartas, no início dos turnos pares, ganhe [Arg2] pontos de aritmética."
+    Text = "Após o início do combate, obtém [Arg1] <ProficientInRealmsIconKeywords:Domínio de área>. No início dos turnos ímpares, compra [Arg2] carta(s); no início dos turnos pares, obtém [Arg2] ponto(s) de Poder de cálculo."
   },
   RelicConfig_98382_Name = {
     Text = "<OrangeQuality:Roda do Sol e Lua+>"
@@ -6665,7 +6710,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Após a primeira utilização de \"Chave\" em cada turno, aplique [Arg1] camadas de veneno a todos os inimigos e ganhe [Arg2] camadas de contra-ataque."
   },
   RelicConfig_98385_Desc = {
-    Text = "Após a primeira utilização de \"Chave\" em cada turno, aplique [Arg1] camadas de veneno a todos os inimigos e ganhe [Arg2] camadas de contra-ataque."
+    Text = "Após a primeira utilização de \"Chave\" em cada turno, aplique [Arg1] camadas de <IntoxicationIconKeywords:veneno> a todos os inimigos e ganhe [Arg2] camadas de <RetaliateIconKeywords:contra-ataque>."
   },
   RelicConfig_98385_Name = {
     Text = "<WhiteQuality:Lâmpada dos Desejos do Profeta>"
@@ -6674,10 +6719,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Atenda ao seu desejo"
   },
   RelicConfig_98386_BattleDesc = {
-    Text = "No início do turno, se a vida estiver abaixo de 50%, aumenta temporariamente o dano forte em [Arg1]%. Se a vida estiver abaixo de 25%, compre [Arg2] cartas extras e ganhe [Arg2] Aritmética."
+    Text = "No início do turno, se a vida estiver abaixo de 50%, aumente a força de dano temporária em +[Arg1]%. Se a vida estiver abaixo de 25%, compre [Arg2] cartas adicionais e ganhe [Arg2] aritmética."
   },
   RelicConfig_98386_Desc = {
-    Text = "No início do turno, se a vida estiver abaixo de 50%, aumenta temporariamente o dano forte em [Arg1]%. Se a vida estiver abaixo de 25%, compre [Arg2] cartas extras e ganhe [Arg2] Aritmética."
+    Text = "No início do turno, se a vida estiver abaixo de 50%, aumente a força de dano temporária em +[Arg1]%. Se a vida estiver abaixo de 25%, compre [Arg2] cartas adicionais e ganhe [Arg2] aritmética."
   },
   RelicConfig_98386_Name = {
     Text = "<WhiteQuality:maleta do doutor>"
@@ -6689,7 +6734,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao início da batalha, aplica [Arg1] camadas de fraqueza e vulnerabilidade a todos os inimigos. Este efeito também é ativado após a \"Aniquilação\", mas possui um tempo de recarga de 3 turnos."
   },
   RelicConfig_98387_Desc = {
-    Text = "Ao início da batalha, aplica [Arg1] camadas de fraqueza e vulnerabilidade a todos os inimigos. Este efeito também é ativado após a \"Aniquilação\", mas possui um tempo de recarga de 3 turnos."
+    Text = "Ao início da batalha, aplica [Arg1] camadas de <WeaknessIconKeywords:fraqueza> e <VulnerabilityIconKeywords:vulnerabilidade> a todos os inimigos. Este efeito também é ativado após a \"Aniquilação\", mas possui um tempo de recarga de 3 turnos."
   },
   RelicConfig_98387_Name = {
     Text = "<OrangeQuality:Espaço Distorcido+>"
@@ -6710,10 +6755,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Uma vez oferecido em sacrifício"
   },
   RelicConfig_98389_BattleDesc = {
-    Text = "Após o início da batalha, ganhe [Arg1] <ProficientInRealmsIconKeywords:domínio do reino>. No início dos turnos ímpares, compre [Arg2] cartas, no início dos turnos pares, ganhe [Arg2] pontos de aritmética."
+    Text = "Após o início do combate, obtém [Arg1] <ProficientInRealmsIconKeywords:Domínio de área>. No início dos turnos ímpares, compra [Arg2] carta(s); no início dos turnos pares, obtém [Arg2] ponto(s) de Poder de cálculo."
   },
   RelicConfig_98389_Desc = {
-    Text = "Após o início da batalha, ganhe [Arg1] <ProficientInRealmsIconKeywords:domínio do reino>. No início dos turnos ímpares, compre [Arg2] cartas, no início dos turnos pares, ganhe [Arg2] pontos de aritmética."
+    Text = "Após o início do combate, obtém [Arg1] <ProficientInRealmsIconKeywords:Domínio de área>. No início dos turnos ímpares, compra [Arg2] carta(s); no início dos turnos pares, obtém [Arg2] ponto(s) de Poder de cálculo."
   },
   RelicConfig_98389_Name = {
     Text = "<WhiteQuality:Roda do Sol e da Lua>"
@@ -6725,7 +6770,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Cada vez que comprar ou descartar uma carta, ganhe [Arg1] pontos de força temporária, com um máximo de 15 ativações por turno."
   },
   RelicConfig_98390_Desc = {
-    Text = "Cada vez que comprar ou descartar uma carta, ganhe [Arg1] pontos de força temporária, com um máximo de 15 ativações por turno."
+    Text = "Cada vez que comprar ou descartar uma carta, ganhe [Arg1] pontos de <PowerIconKeywords:força> temporária, com um máximo de 15 ativações por turno."
   },
   RelicConfig_98390_Name = {
     Text = "<WhiteQuality:Prelúdio Silencioso>"
@@ -6758,10 +6803,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Droga de composição desconhecida.\nDizem que o famoso violinista Eric a aprecia"
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "Todos os despertados ganham [Arg1] pontos de s-energia ao usar uma \"carta de comando\" pela primeira vez em cada turno."
+    Text = "Todos os Corpos Despertos geram [Arg1] de Energia de chave com sua primeira \"Carta de comando\" a cada turno."
   },
   RelicConfig_98393_Desc = {
-    Text = "Todos os despertos ganham [Arg1] pontos de s-energia ao usar uma \"carta de comando\" pela primeira vez em cada turno."
+    Text = "Todos os Corpos Despertos geram [Arg1] de Energia de chave com sua primeira \"Carta de comando\" a cada turno."
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:Língua Afiada>"
@@ -6770,10 +6815,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Não só os comerciantes são eloquentes, mas também os devotos"
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "Na primeira vez de cada turno que um \"bando\" é usado, devolve [Arg1]% da s-energia consumida."
+    Text = "A primeira \"Ordem de chave\" a cada turno reembolsa [Arg1]% da Energia de chave consumida."
   },
   RelicConfig_98394_Desc = {
-    Text = "Na primeira vez de cada turno que um \"bando\" é usado, devolve [Arg1]% da s-energia consumida."
+    Text = "A primeira \"Ordem de chave\" a cada turno reembolsa [Arg1]% da Energia de chave consumida."
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:Pé de Coelho da Sorte>"
@@ -6785,7 +6830,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Após causar dano ativo, aplique [Arg2] camadas de veneno em todos os inimigos, podendo ser ativado no máximo 5 vezes por rodada."
   },
   RelicConfig_98395_Desc = {
-    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Após causar dano ativo, aplique [Arg2] camadas de veneno a todos os inimigos, podendo ser ativado no máximo 5 vezes por rodada."
+    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Após causar dano ativo, aplique [Arg2] camadas de <IntoxicationIconKeywords:veneno> a todos os inimigos, podendo ser ativado no máximo 5 vezes por rodada."
   },
   RelicConfig_98395_Name = {
     Text = "<OrangeQuality:Cetro do Sacerdote+>"
@@ -6818,10 +6863,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Uma das invenções mais malignas da humanidade"
   },
   RelicConfig_98398_BattleDesc = {
-    Text = "No início da batalha, faz todos os inimigos perderem temporariamente [Arg1] pontos de força. Usar a \"Fornalha Carmesim\" também ativa esse efeito, mas tem um tempo de recarga de 3 turnos."
+    Text = "No início da batalha, faz todos os inimigos perderem temporariamente [Arg1] pontos de <ExhaustionIconKeywords:força>. Usar a \"Fornalha Carmesim\" também ativa esse efeito, mas tem um tempo de recarga de 3 turnos."
   },
   RelicConfig_98398_Desc = {
-    Text = "No início da batalha, faz todos os inimigos perderem temporariamente [Arg1] pontos de força. Usar a \"Fornalha Carmesim\" também ativa esse efeito, mas tem um tempo de recarga de 3 turnos."
+    Text = "No início da batalha, faz todos os inimigos perderem temporariamente [Arg1] pontos de <ExhaustionIconKeywords:força>. Usar a \"Fornalha Carmesim\" também ativa esse efeito, mas tem um tempo de recarga de 3 turnos."
   },
   RelicConfig_98398_Name = {
     Text = "<OrangeQuality:Mãos Leves+>"
@@ -6845,7 +6890,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Cada vez que comprar ou descartar uma carta, ganhe [Arg1] pontos de força temporária, com máximo de 15 ativações por turno."
   },
   RelicConfig_98400_Desc = {
-    Text = "Cada vez que comprar ou descartar uma carta, ganhe [Arg1] pontos de força temporária, com um máximo de 15 ativações por turno."
+    Text = "Cada vez que comprar ou descartar uma carta, ganhe [Arg1] pontos de <PowerIconKeywords:força> temporária, com um máximo de 15 ativações por turno."
   },
   RelicConfig_98400_Name = {
     Text = "<OrangeQuality:Prelúdio Silencioso+>"
@@ -6857,7 +6902,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Na primeira vez que receber um contra-ataque em cada turno, ganhe [Arg2] aritméticas."
   },
   RelicConfig_98401_Desc = {
-    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Na primeira vez que receber um contra-ataque em cada turno, ganhe [Arg2] aritméticas."
+    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Na primeira vez que receber um <RetaliateIconKeywords:contra-ataque> em cada turno, ganhe [Arg2] aritméticas."
   },
   RelicConfig_98401_Name = {
     Text = "<OrangeQuality:Jornal da Manhã de Putney+>"
@@ -6878,7 +6923,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Sonhos são estrelas e oceanos!"
   },
   RelicConfig_98403_BattleDesc = {
-    Text = "Ao iniciar a batalha, obtenha [Arg1] pontos de <PowerIconKeywords:poder>. Cada vez que jogar uma carta com \"consumo\", ganhe [Arg2] pontos de <PowerIconKeywords:força> temporária, com um máximo de 10 ativações por turno."
+    Text = "Ao iniciar a batalha, obtenha [Arg1] pontos de poder. Cada vez que jogar uma carta com \"consumo\", ganhe [Arg2] pontos de força temporária, com um máximo de 10 ativações por turno."
   },
   RelicConfig_98403_Desc = {
     Text = "Ao iniciar a batalha, obtenha [Arg1] pontos de <PowerIconKeywords:poder>. Cada vez que jogar uma carta com \"consumo\", ganhe [Arg2] pontos de <PowerIconKeywords:força> temporária, com um máximo de 10 ativações por turno."
@@ -6902,10 +6947,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Preserve a beleza efêmera para sempre"
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "Todos os despertados ganham [Arg1] pontos de s-energia na primeira vez que uma \"carta de comando\" é usada em cada turno."
+    Text = "Todos os Corpos Despertos geram [Arg1] de Energia de chave com sua primeira \"Carta de comando\" a cada turno."
   },
   RelicConfig_98405_Desc = {
-    Text = "Todos os despertados ganham [Arg1] pontos de s-energia na primeira vez que uma \"carta de comando\" é usada em cada turno."
+    Text = "Todos os Corpos Despertos geram [Arg1] de Energia de chave com sua primeira \"Carta de comando\" a cada turno."
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:Língua Afiada+>"
@@ -6914,10 +6959,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Não só os comerciantes são eloquentes, mas também os devotos"
   },
   RelicConfig_98406_BattleDesc = {
-    Text = "Ganhe [Arg1] Fornalha carmesim para cada \"embrião\" gerado, ativando até 3 vezes por turno."
+    Text = "Cada vez que um \"embrião\" é gerado, ganha [Arg1] pontos de fornalha carmesim, com no máximo 3 ativações por turno."
   },
   RelicConfig_98406_Desc = {
-    Text = "Ganhe [Arg1] Fornalha carmesim para cada \"embrião\" gerado, ativando até 3 vezes por turno."
+    Text = "Cada vez que um \"embrião\" é gerado, ganha [Arg1] pontos de fornalha carmesim, com no máximo 3 ativações por turno."
   },
   RelicConfig_98406_Name = {
     Text = "<OrangeQuality:Querido tesouro+>"
@@ -6926,10 +6971,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "O carpinteiro fez um boneco de madeira para sua esposa, que substituiria seu filho, dormindo em seu ventre"
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "Na primeira vez de cada turno que usar \"Chave\", devolve [Arg1]% da s-energia consumida."
+    Text = "A primeira \"Ordem de chave\" a cada turno reembolsa [Arg1]% da Energia de chave consumida."
   },
   RelicConfig_98407_Desc = {
-    Text = "Na primeira vez de cada turno, a chave devolve [Arg1]% da s-energia consumida."
+    Text = "A primeira \"Ordem de chave\" a cada turno reembolsa [Arg1]% da Energia de chave consumida."
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:Pé de Coelho da Sorte+>"
@@ -6950,10 +6995,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Aproveite, mas não coma"
   },
   RelicConfig_98409_BattleDesc = {
-    Text = "No início da batalha, faz todos os inimigos perderem temporariamente [Arg1] pontos de força. Usar a \"Fornalha Carmesim\" também ativa esse efeito, mas tem um tempo de recarga de 3 turnos."
+    Text = "No início da batalha, faz todos os inimigos perderem temporariamente [Arg1] pontos de <ExhaustionIconKeywords:força>. Usar a \"Fornalha Carmesim\" também ativa esse efeito, mas tem um tempo de recarga de 3 turnos."
   },
   RelicConfig_98409_Desc = {
-    Text = "No início da batalha, faz todos os inimigos perderem temporariamente [Arg1] pontos de força. Usar a \"Fornalha Carmesim\" também ativa esse efeito, mas tem tempo de recarga de 3 turnos."
+    Text = "No início da batalha, faz todos os inimigos perderem temporariamente [Arg1] pontos de <ExhaustionIconKeywords:força>. Usar a \"Fornalha Carmesim\" também ativa esse efeito, mas tem tempo de recarga de 3 turnos."
   },
   RelicConfig_98409_Name = {
     Text = "<WhiteQuality:Mãos Leves>"
@@ -6962,10 +7007,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ferramenta perfeita para matar e roubar"
   },
   RelicConfig_98410_BattleDesc = {
-    Text = "Ganhe [Arg1] Fornalha carmesim para cada \"embrião\" gerado, ativando até 3 vezes por turno."
+    Text = "Cada vez que um \"embrião\" é gerado, ganha [Arg1] pontos de fornalha carmesim, com no máximo 3 ativações por turno."
   },
   RelicConfig_98410_Desc = {
-    Text = "Ganhe [Arg1] Fornalha carmesim para cada \"embrião\" gerado, ativando até 3 vezes por turno."
+    Text = "Cada vez que um \"embrião\" é gerado, ganha [Arg1] pontos de fornalha carmesim, com no máximo 3 ativações por turno."
   },
   RelicConfig_98410_Name = {
     Text = "<WhiteQuality:Querido Bebê>"
@@ -7001,7 +7046,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Após receber dano, ganhe [Arg2] contra-ataques, com no máximo 3 ativações por rodada."
   },
   RelicConfig_98413_Desc = {
-    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Após receber dano, ganhe [Arg2] contra-ataques, com um máximo de 3 ativações por rodada."
+    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Após receber dano, ganhe [Arg2] <RetaliateIconKeywords:contra-ataques>, com um máximo de 3 ativações por rodada."
   },
   RelicConfig_98413_Name = {
     Text = "<WhiteQuality:Saída de Emergência>"
@@ -7035,7 +7080,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Na primeira vez que receber um contra-ataque em cada turno, ganhe [Arg2] aritméticas."
   },
   RelicConfig_98416_Desc = {
-    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Na primeira vez que receber um contra-ataque em cada turno, ganhe [Arg2] pontos de aritmética."
+    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Na primeira vez que receber um <RetaliateIconKeywords:contra-ataque> em cada turno, ganhe [Arg2] pontos de aritmética."
   },
   RelicConfig_98416_Name = {
     Text = "<WhiteQuality:Jornal da Manhã de Putney>"
@@ -7059,7 +7104,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada. Na primeira vez que aplicar veneno em cada turno, compre [Arg2] cartas."
   },
   RelicConfig_98418_Desc = {
-    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Na primeira vez que aplicar veneno em cada turno, compre [Arg2] cartas."
+    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada de dano. Na primeira vez que aplicar <IntoxicationIconKeywords:veneno> em cada turno, compre [Arg2] cartas."
   },
   RelicConfig_98418_Name = {
     Text = "<OrangeQuality:Papiro Rhind+>"
@@ -7089,7 +7134,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "<OrangeQuality:Prisma+>"
   },
   RelicConfig_98420_StoryDesc = {
-    Text = "\"A luz é composta de sete cores.\""
+    Text = "\"A luz é composta por sete cores.\""
   },
   RelicConfig_98421_BattleDesc = {
     Text = "Após usar o Despertar da Chave de Prata, as [Arg1] cartas com a aritmética mais alta em sua mão ganham retenção e preparação antes de serem jogadas pela próxima vez, e você obtém [Arg2] pontos de energia da chave de prata."
@@ -7119,7 +7164,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Após causar dano ativo, aplique [Arg2] camadas de veneno a todos os inimigos, podendo ser ativado no máximo 5 vezes por rodada."
   },
   RelicConfig_98423_Desc = {
-    Text = "Ao início da batalha, ganha [Arg1]% de eficácia de dano aumentada. Após causar dano ativo, aplique [Arg2] camadas de veneno a todos os inimigos. Pode ser ativado no máximo 5 vezes por rodada."
+    Text = "Ao início da batalha, ganha [Arg1]% de eficácia de dano aumentada. Após causar dano ativo, aplique [Arg2] camadas de <IntoxicationIconKeywords:veneno> a todos os inimigos. Pode ser ativado no máximo 5 vezes por rodada."
   },
   RelicConfig_98423_Name = {
     Text = "<WhiteQuality:Cajado do Sacerdote>"
@@ -7131,7 +7176,7 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Na primeira vez que aplicar veneno em cada turno, compre [Arg2] cartas."
   },
   RelicConfig_98424_Desc = {
-    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Na primeira vez que aplicar veneno em cada turno, compre [Arg2] cartas."
+    Text = "Ao início da batalha, ganha [Arg1]% de eficácia aumentada em dano. Na primeira vez que aplicar <IntoxicationIconKeywords:veneno> em cada turno, compre [Arg2] cartas."
   },
   RelicConfig_98424_Name = {
     Text = "<WhiteQuality:Papiro de Reind>"
@@ -7140,10 +7185,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Agora, a pergunta: 10 monges dividem 6 pães, quanto cada um recebe?"
   },
   RelicConfig_98425_BattleDesc = {
-    Text = "Ao iniciar a batalha, obtenha [Arg1] pontos de poder. Cada vez que jogar uma carta com \"consumo\", ganhe [Arg2] pontos de força temporária, com um máximo de 10 ativações por turno."
+    Text = "Ao iniciar a batalha, obtenha [Arg1] de Poder. Cada vez que jogar uma carta com \"consumo\", ganhe [Arg2] pontos de força temporária, com um máximo de 10 ativações por turno."
   },
   RelicConfig_98425_Desc = {
-    Text = "Ao iniciar a batalha, obtenha [Arg1] pontos de poder. Cada vez que jogar uma carta com \"consumo\", ganhe [Arg2] pontos de força temporária, com um máximo de 10 ativações por turno."
+    Text = "Ao iniciar a batalha, obtenha [Arg1] de <PowerIconKeywords:Poder>. Cada vez que jogar uma carta com \"consumo\", ganhe [Arg2] pontos de força temporária, com um máximo de 10 ativações por turno."
   },
   RelicConfig_98425_Name = {
     Text = "<WhiteQuality:Caixinha de Música>"
@@ -7164,10 +7209,10 @@ Mesmo separada do corpo, ainda se sente o calor]]
     Text = "Este pequeno caracol amarelo é de origem nobre, com uma linhagem perfeita e impecável"
   },
   RelicConfig_98427_BattleDesc = {
-    Text = "No início do turno, se a vida estiver abaixo de 50%, aumenta temporariamente o dano forte em [Arg1]%. Se a vida estiver abaixo de 25%, compre [Arg2] cartas extras e ganhe [Arg2] Aritmética."
+    Text = "No início do turno, se a vida estiver abaixo de 50%, aumente a força de dano temporária em +[Arg1]%. Se a vida estiver abaixo de 25%, compre [Arg2] cartas adicionais e ganhe [Arg2] aritmética."
   },
   RelicConfig_98427_Desc = {
-    Text = "No início do turno, se a vida estiver abaixo de 50%, aumenta temporariamente o dano forte em [Arg1]%. Se a vida estiver abaixo de 25%, compre [Arg2] cartas extras e ganhe [Arg2] Aritmética."
+    Text = "No início do turno, se a vida estiver abaixo de 50%, aumente a força de dano temporária em +[Arg1]%. Se a vida estiver abaixo de 25%, compre [Arg2] cartas adicionais e ganhe [Arg2] aritmética."
   },
   RelicConfig_98427_Name = {
     Text = "<OrangeQuality:Maleta de Médico+>"

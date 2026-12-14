@@ -44,8 +44,7 @@ function SkillUtils.ResolveExistStateLayerValue(cmdParser, layerValue)
     if nil == value or "" == value or false == value then
       return 1
     end
-    do return math.ceil end
-    return math.ceil, tonumber(value) or value, value
+    return math.ceil(tonumber(value) or value)
   end
   return 1
 end
@@ -71,8 +70,7 @@ end
 function SkillUtils.ExecuteSkillLevelUpArg(cmdParser, originalArgValue, coefficientStr)
   if originalArgValue and coefficientStr then
     cmdParser:SetMemberValue("GrowArgValue", originalArgValue)
-    do return cmdParser.GetValueByCmd, cmdParser end
-    return cmdParser.GetValueByCmd, cmdParser, coefficientStr, originalArgValue
+    return cmdParser:GetValueByCmd(coefficientStr)
   end
 end
 
@@ -87,8 +85,7 @@ function SkillUtils.GetSkillLevelUpArgs(awakerData, skillId, skillLevel)
     awaker = awakerData
   }
   local cmdParser = BattleCmdParserClient(parserEnv)
-  do return SkillUtils.__GetSkillLevelUpArgsWithBreakthroughAndPotency end
-  return SkillUtils.__GetSkillLevelUpArgsWithBreakthroughAndPotency, cmdParser
+  return SkillUtils.__GetSkillLevelUpArgsWithBreakthroughAndPotency(cmdParser)
 end
 
 function SkillUtils.__GetSkillLevelUpArgsWithBreakthroughAndPotency(cmdParser)
@@ -119,8 +116,7 @@ function SkillUtils.GetAwakerPotencyDesc(awakerData, potencyTid, skillModel)
   for i, valueStr in ipairs(config.EffectPara or {}) do
     table.insert(stateParams, SkillUtils.GetPotencySkillParam(awakerData, skillModel, valueStr))
   end
-  do return SkillUtils.HandleDescArg, desc, stateParams, nil end
-  return SkillUtils.HandleDescArg, desc, stateParams, nil, true, table.insert, table.insert, stateParams, SkillUtils.GetPotencySkillParam(awakerData, skillModel, valueStr)
+  return SkillUtils.HandleDescArg(desc, stateParams, nil, true)
 end
 
 function SkillUtils.GetPotencySkillParam(awakerData, skillModel, valueStr)
@@ -166,13 +162,11 @@ function SkillUtils.GetColoredArgsDesc(desc, argsColor)
     return tagTokenPrefix .. idx .. tagTokenSuffix
   end)
   local coloredDesc = string.gsub(descWithoutTags, "%[Arg%d+%]", function(arg)
-    do return string.format, "<color=%s>%s</color>", argsColor end
-    return string.format, "<color=%s>%s</color>", argsColor, arg
+    return string.format("<color=%s>%s</color>", argsColor, arg)
   end)
-  do return string.gsub, coloredDesc, tagTokenPrefix .. "(%d+)" .. tagTokenSuffix end
-  return string.gsub, coloredDesc, tagTokenPrefix .. "(%d+)" .. tagTokenSuffix, function(idx)
+  return string.gsub(coloredDesc, tagTokenPrefix .. "(%d+)" .. tagTokenSuffix, function(idx)
     return tags[tonumber(idx)] or ""
-  end, tagTokenSuffix
+  end)
 end
 
 function SkillUtils.GetAwakerTalentDesc(talentTid, level, argsColor)
@@ -286,6 +280,29 @@ function SkillUtils.GetAwakerSkillDesc(awakerData, skillId, skillLevel, skillArg
   return desc
 end
 
+function SkillUtils.ResolveStateParamsForDesc(state, skillStateParams)
+  if state and state.stateParams and next(state.stateParams) then
+    return state.stateParams
+  end
+  return skillStateParams or {}
+end
+
+function SkillUtils.CanUseBattleStateDataClientForDesc(state, stateCfg)
+  if not (bg.battleScene and state and state.stateUid) or not stateCfg then
+    return false
+  end
+  if state.descArgs then
+    return true
+  end
+  if stateCfg.StatePara and next(stateCfg.StatePara) then
+    return true
+  end
+  if state.stateParams and next(state.stateParams) then
+    return true
+  end
+  return false
+end
+
 function SkillUtils.GetSkillDescStateInfoList(awakerData, skillId, skillLevel)
   local stateInfoList = {}
   local skillCfg = DT.Skill[skillId]
@@ -305,6 +322,9 @@ function SkillUtils.GetSkillDescStateInfoList(awakerData, skillId, skillLevel)
       skillLevel = skillLevel
     }
     local cmdParser = BattleCmdParserClient(parserEnv)
+    local breakSkillLevel, potencyLevel = SkillUtils.GetAwakerSkillTQLevels(awakerData)
+    local statePara = BattleSkillUtils.GetSkillStatePara(skillCfg, breakSkillLevel, potencyLevel)
+    local skillStateParams = cmdParser:GetValueByCmdList(statePara or {})
     for _, state in ipairs(stateList) do
       local stateCfg = DT.State[state.stateId]
       if not stateCfg then
@@ -318,12 +338,13 @@ function SkillUtils.GetSkillDescStateInfoList(awakerData, skillId, skillLevel)
             icon = bc.ICON_PATH_PERFIX .. stateCfg.Icon
           end
           local name, desc
-          if bg.battleScene and state.stateUid then
+          local stateParams = SkillUtils.ResolveStateParamsForDesc(state, skillStateParams)
+          if SkillUtils.CanUseBattleStateDataClientForDesc(state, stateCfg) then
             local stateDataClient = BattleStateDataClient(state, true)
             name = stateDataClient:GetBuffName()
             desc = stateDataClient:GetDesc()
           else
-            local stateCompute = OuterStateCompute(state.stateId, awakerData, state.layer or 1, state.stateParams, state, nil, skillId)
+            local stateCompute = OuterStateCompute(state.stateId, awakerData, state.layer or 1, stateParams, state, nil, skillId)
             desc = stateCompute:GetDesc()
             name = stateCompute:GetBuffName()
           end
@@ -358,7 +379,7 @@ function SkillUtils.__AppendSkillStateDesc(awakerData, skillId, skillLevel, desc
   for _, stateInfo in ipairs(stateInfoList) do
     local stateCfg = DT.State[stateInfo.stateId]
     if stateCfg.ShowType == CommonDefine.StateShowType.Describe then
-      desc = SkillUtils.AppendStateShowNameToDesc(desc, stateInfo.name)
+      desc = SkillUtils.AppendStateShowNameToDesc(desc, stateInfo.desc)
     end
   end
   return desc
@@ -374,6 +395,13 @@ function SkillUtils.ShouldSkipDescribeStateByDescArg(stateCfg, baseArgs)
   return 0 == (baseArgs.DescArg1 or 0)
 end
 
+function SkillUtils.GetStateAppendShowText(stateCfg, name, desc)
+  if stateCfg and stateCfg.ShowType == CommonDefine.StateShowType.Describe then
+    return desc
+  end
+  return name
+end
+
 function SkillUtils.AppendStateShowNameToDesc(desc, name)
   if not name then
     return desc
@@ -383,11 +411,66 @@ function SkillUtils.AppendStateShowNameToDesc(desc, name)
     return desc
   end
   if LangTable.NeedJoinSpaceBetweenDesc() then
-    do return LangTable.JoinWesternDescSegment, desc, StrUtils.ToWesternNoBreakNameText(name) end
-    return LangTable.JoinWesternDescSegment, desc, StrUtils.ToWesternNoBreakNameText(name)
+    return LangTable.JoinWesternDescSegment(desc, StrUtils.ToWesternNoBreakNameText(name))
   end
-  do return string.format, "%s%s%s", desc, name, LT.Text("Dot") end
-  return string.format, "%s%s%s", desc, name, LT.Text("Dot")
+  if SkillUtils.IsEndWithDot(name) or SkillUtils.IsEndWithDot(showName) then
+    return string.format("%s%s", desc, name)
+  end
+  return string.format("%s%s%s", desc, name, LT.Text("Dot"))
+end
+
+local tailOfDots = {
+  ".",
+  "。",
+  ".>",
+  "。>",
+  ". >",
+  "。 >"
+}
+local sentenceEndMarks = {
+  "?",
+  "？",
+  "!",
+  "！",
+  "…",
+  ",",
+  "，"
+}
+local closingWrappers = {
+  "】",
+  "]",
+  ")",
+  "）",
+  "」",
+  "\"",
+  "'"
+}
+
+function SkillUtils.IsEndWithDot(str)
+  if not str or "" == str then
+    return false
+  end
+  local checkStr = str:gsub("%s+$", "")
+  if "" == checkStr then
+    return false
+  end
+  for _, wrapper in ipairs(closingWrappers) do
+    if string.endswith(checkStr, wrapper) then
+      checkStr = checkStr:sub(1, #checkStr - #wrapper)
+      break
+    end
+  end
+  for _, tailDotsStr in ipairs(tailOfDots) do
+    if string.endswith(checkStr, tailDotsStr) then
+      return true
+    end
+  end
+  for _, mark in ipairs(sentenceEndMarks) do
+    if string.endswith(checkStr, mark) then
+      return true
+    end
+  end
+  return false
 end
 
 function SkillUtils.ResolveCardStateShowName(stateData, stateCfg, awakerData, card, skillId)
@@ -411,8 +494,25 @@ function SkillUtils.ResolveCardStateShowName(stateData, stateCfg, awakerData, ca
   if SkillUtils.ShouldSkipDescribeStateByDescArg(stateCfg, stateCompute:GetBaseArgs()) then
     return nil
   end
-  do return stateCompute.GetBuffName end
-  return stateCompute.GetBuffName, stateCompute, stateCompute:GetBaseArgs()
+  return SkillUtils.GetStateAppendShowText(stateCfg, stateCompute:GetBuffName(), stateCompute:GetDesc())
+end
+
+function SkillUtils.ResolveStateAppendShowText(stateData, stateCfg)
+  if not stateCfg then
+    return nil
+  end
+  if stateCfg.ShowType == CommonDefine.StateShowType.Describe then
+    local showText = stateData and stateData.desc or LT.Text(stateCfg.Desc)
+    if stateData and stateData.descArgs then
+      showText = CardDataUtils.ReplaceDescArgs(LT.Text(stateCfg.Desc), stateData.descArgs, stateCfg.Desc)
+    end
+    return showText
+  end
+  local showText = stateData and stateData.name or LT.Text(stateCfg.Name)
+  if stateData and stateData.nameArgs then
+    showText = CardDataUtils.ReplaceDescArgs(LT.Text(stateCfg.Name), stateData.nameArgs, stateCfg.Name)
+  end
+  return showText
 end
 
 function SkillUtils.MergeCardExistAndRuntimeStates(awakerData, skillId, skillLevel, runtimeStateList, card)
@@ -538,22 +638,19 @@ function SkillUtils.__ApendCardStateDesc(awakerData, skillId, skillLevel, desc, 
       if stateCfg.ShowJudgement and not cmdParser:GetValueByCmd(stateCfg.ShowJudgement) then
       elseif stateCfg.ShowType ~= CommonDefine.StateShowType.Normal and stateCfg.ShowType ~= CommonDefine.StateShowType.Describe then
       else
-        local name
+        local showText
         if WorldStageManager.Instance:IsInStage() and useCardRuntime then
-          name = SkillUtils.ResolveCardStateShowName(stateData, stateCfg, awakerData, card, cmdParser.parserEnv.skillId)
-          if not name then
-            goto lbl_309
+          showText = SkillUtils.ResolveCardStateShowName(stateData, stateCfg, awakerData, card, cmdParser.parserEnv.skillId)
+          if not showText then
+            goto lbl_295
           end
         else
-          name = stateData.name or LT.Text(stateCfg.Name)
-          if stateData.nameArgs then
-            name = CardDataUtils.ReplaceDescArgs(LT.Text(stateCfg.Name), stateData.nameArgs, stateCfg.Name)
-          end
+          showText = SkillUtils.ResolveStateAppendShowText(stateData, stateCfg)
         end
-        desc = SkillUtils.AppendStateShowNameToDesc(desc, name)
+        desc = SkillUtils.AppendStateShowNameToDesc(desc, showText)
       end
     end
-    ::lbl_309::
+    ::lbl_295::
   end
   return desc
 end
@@ -577,6 +674,7 @@ end
 
 SkillUtils.NonNegativeDescArgTags = {
   Damage = true,
+  FixedDamage = true,
   Block = true,
   Heal = true,
   AttackTimes = true,
@@ -657,45 +755,73 @@ function SkillUtils.CollectDescArgPlaceholders(desc)
   return holders
 end
 
-function SkillUtils.__LeafMatchesDescSlot(leafHolder, slot)
-  local leafSlot = SkillUtils.__ParseDescPlaceholderLeaf(leafHolder)
-  if slot.argNum and leafSlot.argNum == slot.argNum then
-    return true
+function SkillUtils.__DescSlotIdentity(slot)
+  if slot.argNum then
+    return (slot.tagStr or "") .. ":Arg" .. slot.argNum
   end
-  if not slot.argNum and slot.name and leafSlot.name == slot.name then
-    return true
-  end
-  return false
+  return (slot.tagStr or "") .. ":" .. (slot.name or "")
 end
 
-function SkillUtils.__FindTranslatedLeafHolder(transLeaves, slot, index)
-  local candidate = transLeaves[index]
-  if candidate and SkillUtils.__LeafMatchesDescSlot(candidate, slot) then
-    return candidate
+function SkillUtils.__LeafMatchesDescSlot(leafHolder, slot)
+  local leafSlot = SkillUtils.__ParseDescPlaceholderLeaf(leafHolder)
+  if (slot.tagStr or "") ~= (leafSlot.tagStr or "") then
+    return false
   end
-  for _, leafHolder in ipairs(transLeaves) do
-    if SkillUtils.__LeafMatchesDescSlot(leafHolder, slot) then
-      return leafHolder
+  if slot.argNum then
+    return leafSlot.argNum == slot.argNum
+  end
+  return slot.name ~= nil and leafSlot.name == slot.name
+end
+
+function SkillUtils.__FindTranslatedLeafHolder(transLeaves, slot, index, consumed)
+  consumed = consumed or {}
+  local candidate = transLeaves[index]
+  if candidate and not consumed[index] and SkillUtils.__LeafMatchesDescSlot(candidate, slot) then
+    return candidate, index
+  end
+  for leafIndex, leafHolder in ipairs(transLeaves) do
+    if not consumed[leafIndex] and SkillUtils.__LeafMatchesDescSlot(leafHolder, slot) then
+      return leafHolder, leafIndex
     end
   end
-  return nil
+  return nil, nil
+end
+
+function SkillUtils.__ReplaceFirstPlain(s, pattern, repl)
+  local startIndex, endIndex = string.find(s, pattern, 1, true)
+  if not startIndex then
+    return s, false
+  end
+  return string.sub(s, 1, startIndex - 1) .. repl .. string.sub(s, endIndex + 1), true
 end
 
 function SkillUtils.ReplaceDescArgPlaceholders(translatedDesc, slots, replaceParam)
   local transLeaves = SkillUtils.CollectDescLeafPlaceholders(translatedDesc)
+  local consumed = {}
+  local valueById = {}
   for index, slot in ipairs(slots) do
     local replaceValue = replaceParam[index]
     if nil == replaceValue then
       break
     end
-    local holder = SkillUtils.__FindTranslatedLeafHolder(transLeaves, slot, index)
+    local holder, leafIndex = SkillUtils.__FindTranslatedLeafHolder(transLeaves, slot, index, consumed)
     if not holder then
       Logger.Warn(string.format("ReplaceDescArgPlaceholders: 译文占位符不足 desc=%s slotIndex=%d name=%s", translatedDesc, index, slot.name or ""))
-      break
+    else
+      consumed[leafIndex] = true
+      replaceValue = tostring(replaceValue)
+      valueById[SkillUtils.__DescSlotIdentity(slot)] = replaceValue
+      translatedDesc = SkillUtils.__ReplaceFirstPlain(translatedDesc, holder, replaceValue)
+      translatedDesc = StrUtils.ReplaceWesternParamBoundarySpace(translatedDesc, replaceValue)
     end
-    replaceValue = tostring(replaceValue)
-    translatedDesc = string.replace(translatedDesc, holder, replaceValue, true)
-    translatedDesc = StrUtils.ReplaceWesternParamBoundarySpace(translatedDesc, replaceValue)
+  end
+  local leftoverLeaves = SkillUtils.CollectDescLeafPlaceholders(translatedDesc)
+  for _, leaf in ipairs(leftoverLeaves) do
+    local reuse = valueById[SkillUtils.__DescSlotIdentity(SkillUtils.__ParseDescPlaceholderLeaf(leaf))]
+    if reuse then
+      translatedDesc = SkillUtils.__ReplaceFirstPlain(translatedDesc, leaf, reuse)
+      translatedDesc = StrUtils.ReplaceWesternParamBoundarySpace(translatedDesc, reuse)
+    end
   end
   return translatedDesc
 end
@@ -714,65 +840,54 @@ end
 
 function SkillUtils.FormatDescArgShowValue(tagStr, value)
   if tagStr and SkillUtils.NonNegativeDescArgTags[tagStr] then
-    do return math.max, 0 end
-    return math.max, 0, value
+    return math.max(0, value)
   end
   return value
 end
 
 function SkillUtils.GetShowValue(cmdParser, prefix, value, paraPlusName)
   if "Damage" == prefix then
-    do return cmdParser.__GetShowDamage, cmdParser, value end
-    return cmdParser.__GetShowDamage, cmdParser, value, paraPlusName
+    return cmdParser:__GetShowDamage(value, paraPlusName)
+  end
+  if "FixedDamage" == prefix then
+    return cmdParser:__GetShowFixedDamage(value)
   end
   if "Block" == prefix then
-    do return cmdParser.__GetShowBlock, cmdParser, value end
-    return cmdParser.__GetShowBlock, cmdParser, value, paraPlusName
+    return cmdParser:__GetShowBlock(value, paraPlusName)
   end
   if "Heal" == prefix then
-    do return cmdParser.__GetShowHeal, cmdParser, value end
-    return cmdParser.__GetShowHeal, cmdParser, value, paraPlusName
+    return cmdParser:__GetShowHeal(value, paraPlusName)
   end
   if "AttackTimes" == prefix then
-    do return cmdParser.__GetAttackTimes, cmdParser end
-    return cmdParser.__GetAttackTimes, cmdParser, value, paraPlusName
+    return cmdParser:__GetAttackTimes(value)
   end
   if "Blood" == prefix then
     cmdParser:SetMemberValue("DynamicScarleBlood", value)
-    do return cmdParser.GetValueByCmd, cmdParser end
-    return cmdParser.GetValueByCmd, cmdParser, "SetScarletBloodFormula", value
+    return cmdParser:GetValueByCmd("SetScarletBloodFormula")
   end
   if "Energy" == prefix then
-    do return cmdParser.__GetShowUltiEnergy, cmdParser end
-    return cmdParser.__GetShowUltiEnergy, cmdParser, value, value
+    return cmdParser:__GetShowUltiEnergy(value)
   end
   if "Poison" == prefix then
-    do return cmdParser.__GetShowPoison, cmdParser end
-    return cmdParser.__GetShowPoison, cmdParser, value, value
+    return cmdParser:__GetShowPoison(value)
   end
   if "Counterattack" == prefix then
-    do return cmdParser.__GetShowCounterattack, cmdParser end
-    return cmdParser.__GetShowCounterattack, cmdParser, value, value
+    return cmdParser:__GetShowCounterattack(value)
   end
   if "Bleed" == prefix then
-    do return cmdParser.__GetShowBleed, cmdParser end
-    return cmdParser.__GetShowBleed, cmdParser, value, value
+    return cmdParser:__GetShowBleed(value)
   end
   if "Exhaustion" == prefix then
-    do return cmdParser.__GetShowExhaustion, cmdParser end
-    return cmdParser.__GetShowExhaustion, cmdParser, value, value
+    return cmdParser:__GetShowExhaustion(value)
   end
   if "Power" == prefix then
-    do return cmdParser.__GetShowPower, cmdParser end
-    return cmdParser.__GetShowPower, cmdParser, value, value
+    return cmdParser:__GetShowPower(value)
   end
   if "TentaclePower" == prefix then
-    do return cmdParser.__GetShowTentaclePower, cmdParser end
-    return cmdParser.__GetShowTentaclePower, cmdParser, value, value
+    return cmdParser:__GetShowTentaclePower(value)
   end
   if "FateCut" == prefix then
-    do return cmdParser.__GetShowFateCut, cmdParser end
-    return cmdParser.__GetShowFateCut, cmdParser, value, value
+    return cmdParser:__GetShowFateCut(value)
   end
   return value
 end
@@ -811,8 +926,7 @@ function SkillUtils.FillAwakerSkillDesc(cmdParser, skillDesc, skillArgs)
   end
   skillDesc = SkillUtils.ReplaceDescArgPlaceholders(skillDesc, slots, replaceParam)
   LT.InsertTextAndKey(skillDesc, langKey)
-  do return StateDataUtils.ReplacePosAwakerNameText end
-  return StateDataUtils.ReplacePosAwakerNameText, skillDesc, langKey, replaceParam, nil, nil, "0", Logger.Warn, string.format("%s 解析错误 %s", skillDesc, slot.leaf or ""), debug.traceback()
+  return StateDataUtils.ReplacePosAwakerNameText(skillDesc)
 end
 
 function SkillUtils.GetExistStateLayerBySkill(awakerData, skillId, skillLevel, stateId, card)
@@ -1162,8 +1276,7 @@ function SkillUtils.GetWeaponStateDesc(weaponTid, weaponLevel, inBattle, awakerU
     end
     return desc
   else
-    do return SkillUtils.__GetWeaponDesc, weaponTid end
-    return SkillUtils.__GetWeaponDesc, weaponTid, weaponLevel, weaponLevel
+    return SkillUtils.__GetWeaponDesc(weaponTid, weaponLevel)
   end
 end
 

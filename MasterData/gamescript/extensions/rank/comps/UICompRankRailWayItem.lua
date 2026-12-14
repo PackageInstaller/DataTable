@@ -81,8 +81,7 @@ function UICompRankRailWayItem:_GetTitleData()
   if not self._rankMO then
     return nil, nil
   end
-  do return self._rankMO.GetTitleAndIcon end
-  return self._rankMO.GetTitleAndIcon, self._rankMO
+  return self._rankMO:GetTitleAndIcon()
 end
 
 function UICompRankRailWayItem:_RefreshTitle()
@@ -107,12 +106,10 @@ function UICompRankRailWayItem:_GetRailWayTeam()
     return nil
   end
   if type(self._rankMO.GetTeamAwakers) == "function" then
-    do return self._rankMO.GetTeam end
-    return self._rankMO.GetTeam, self._rankMO
+    return self._rankMO:GetTeam()
   end
   if "function" == type(self._rankMO.GetRailWayTeam) then
-    do return self._rankMO.GetRailWayTeam end
-    return self._rankMO.GetRailWayTeam, self._rankMO
+    return self._rankMO:GetRailWayTeam()
   end
   return self._rankMO.railWayTeam
 end

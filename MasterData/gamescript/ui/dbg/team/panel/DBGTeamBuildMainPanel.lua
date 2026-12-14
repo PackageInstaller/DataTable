@@ -52,8 +52,7 @@ function DBGTeamBuildMainPanel:OnBind(binder)
   self:OnBindIllustrateTips(binder)
   self:OnBindTeamCopyAndShare(binder)
   binder:BindToVisible(self.ui.Text_C_Hint, function()
-    do return self.model.IsLimitAwakers end
-    return self.model.IsLimitAwakers, self.model
+    return self.model:IsLimitAwakers()
   end)
   binder:BindToRaw(function(_, tip)
     self.binder:SetText(self.ui.Text_C_Hint, tip)
@@ -84,8 +83,7 @@ function DBGTeamBuildMainPanel:OnBind(binder)
     return self.model.teamType == CommonDefine.TeamType.Normal
   end)
   binder:BindToVisible(self.ui.Group_Toggle, function()
-    do return TeamAssignDataUtils.IsTeamPanelShowGroupToggle end
-    return TeamAssignDataUtils.IsTeamPanelShowGroupToggle, self.data.teamMode
+    return TeamAssignDataUtils.IsTeamPanelShowGroupToggle(self.data.teamMode)
   end)
   binder:BindToRaw(function(childBinder, nVal, oVal)
     if nil == oVal then
@@ -151,7 +149,7 @@ function DBGTeamBuildMainPanel:_OnTeamCacheRefreshed(teamType)
 end
 
 function DBGTeamBuildMainPanel:_RefreshActivityBonusCard()
-  local isCrazy = self.model.stageCfg.DailyChallengeMadnessDifficulty and 1 == self.model.stageCfg.DailyChallengeMadnessDifficulty or false
+  local isCrazy = CopyDataUtils.IsMadnessStage(self.model.stageId)
   local stageGroupTid = self.model.stageCfg and self.model.stageCfg.BelongGroup or 0
   local assistAwaker = self.model:GetAssistAwaker()
   local assistItems = self.model:GetAssistItem()
@@ -165,7 +163,7 @@ function DBGTeamBuildMainPanel:_RefreshActivityBonusCard()
 end
 
 function DBGTeamBuildMainPanel:_RefreshActivityMadnessChallengeTips()
-  local isCrazy = self.model.stageCfg.DailyChallengeMadnessDifficulty and 1 == self.model.stageCfg.DailyChallengeMadnessDifficulty or false
+  local isCrazy = CopyDataUtils.IsMadnessStage(self.model.stageId)
   if not isCrazy then
     self.ui.Text_Madness:SetActive(false)
     return
@@ -227,16 +225,13 @@ function DBGTeamBuildMainPanel:BindKeeperSkill(binder)
       keeperSkillController:OpenKeeperSkillView(self.model)
     end)
     cBinder:BindToImage(self.ui.Keeper_Skill_Icon, function()
-      do return KeeperSkillUtils.GetSkillIcon end
-      return KeeperSkillUtils.GetSkillIcon, keeperSkillItem
+      return KeeperSkillUtils.GetSkillIcon(keeperSkillItem)
     end)
   end, function()
-    do return self.model.GetDisplayKeeperSkillItem end
-    return self.model.GetDisplayKeeperSkillItem, self.model
+    return self.model:GetDisplayKeeperSkillItem()
   end)
   binder:BindComponent(require("UI.Common.RedDotComponent")(self.ui.RedDot_KeeperSkill, CommonDefine.RedDotType.TextNew, function()
-    do return end
-    return RedPointDataUtils.GetKeeperRedPoint, nil
+    return RedPointDataUtils.GetKeeperRedPoint()
   end))
   binder:BindToVisible(self.ui.RedDot_KeeperSkill, function()
     return self.model.teamMode ~= eStageTeamMode.Preview
@@ -294,11 +289,9 @@ function DBGTeamBuildMainPanel:UpdateTeamAttr(childBinder)
     if attrName == bc.RoleProperty.occupation_master then
       local value = AwakerDataUtils.GetTeamAwakerAttrs(awakerList, attrName, assistAwaker)
       local finial_per = AwakerDataUtils.GetTeamAwakerAttrs(awakerList, "occupation_master_final_per", assistAwaker)
-      do return math.ceil end
-      return math.ceil, value * (1 + (finial_per or 0) / 100), assistAwaker
+      return math.ceil(value * (1 + (finial_per or 0) / 100))
     end
-    do return AwakerDataUtils.GetTeamAwakerAttrs, awakerList, attrName end
-    return AwakerDataUtils.GetTeamAwakerAttrs, awakerList, attrName, assistAwaker, assistAwaker
+    return AwakerDataUtils.GetTeamAwakerAttrs(awakerList, attrName, assistAwaker)
   end
   
   attrs[bc.RoleProperty.occupation_master] = GetTeamAwakerAttrsFunc(bc.RoleProperty.occupation_master)
@@ -468,9 +461,9 @@ function DBGTeamBuildMainPanel:Challenge()
   local awakerDataList = {}
   for idx, awakerTid in ipairs(awakerList) do
     if idx == self.model.MaxBattleNum and self.model:GetAssistUid() ~= nil then
-      table.insert(awakerDataList, self.model:GetAssistAwaker())
+      awakerDataList[idx] = self.model:GetAssistAwaker()
     else
-      table.insert(awakerDataList, AwakerDataUtils.GetAwakerData(awakerTid))
+      awakerDataList[idx] = AwakerDataUtils.GetAwakerData(awakerTid) or {tid = awakerTid}
     end
   end
   if #awakerNames > 0 then
@@ -593,8 +586,7 @@ function DBGTeamBuildMainPanel:OnBindBtns(binder)
   end))
   binder:BindButtonClick(self.ui.Btn_Page_Turn, System.fn(self, self.ShowTeamListPanel))
   binder:BindToVisible(self.ui.Btn_Challenge, function()
-    do return table.next end
-    return table.next, self.model.stageCfg
+    return table.next(self.model.stageCfg)
   end)
   binder:BindZ1Button(self.ui.Btn_Challenge, System.fn(self, self.Challenge), function()
     if self:CanStartChallenge() then
@@ -604,17 +596,14 @@ function DBGTeamBuildMainPanel:OnBindBtns(binder)
     end
   end, function()
     if self.data.sweepModel then
-      do return LT.Text end
-      return LT.Text, "Formation_Fast_Sure_Btn"
+      return LT.Text("Formation_Fast_Sure_Btn")
     end
-    do return LT.Text end
-    return LT.Text, "Formation_EnterCopy_Btn"
+    return LT.Text("Formation_EnterCopy_Btn")
   end, nil, nil, nil)
   binder:BindZ1Button(self.ui.Btn_Fast, System.fn(self, self.QuickBuildTeam), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "Formation_Fast_Btn"
+    return LT.Text("Formation_Fast_Btn")
   end, nil, nil, nil)
   binder:BindToVisible(self.ui.Btn_Fast, function()
     return self.model.teamMode ~= eStageTeamMode.Preview
@@ -641,23 +630,20 @@ function DBGTeamBuildMainPanel:OnBindRevivalCoin(binder)
 end
 
 function DBGTeamBuildMainPanel:_GetTeamStageTipContext()
-  do return TeamStageTipUtils.GetTeamBuildContext, self.model end
-  return TeamStageTipUtils.GetTeamBuildContext, self.model, function()
+  return TeamStageTipUtils.GetTeamBuildContext(self.model, function()
     return self.bonusCardDes.value
-  end
+  end)
 end
 
 function DBGTeamBuildMainPanel:OnBindIllustrateTips(binder)
   TeamStageTipUtils.BindIllustrateButton(binder, self.ui.Challenge_Award, function()
-    do return self._GetTeamStageTipContext end
-    return self._GetTeamStageTipContext, self
+    return self:_GetTeamStageTipContext()
   end, true)
 end
 
 function DBGTeamBuildMainPanel:OnBindForbidTipAndNormalTip()
   TeamStageTipUtils.BindDisableAndNormalTip(self.binder, self.ui.Text_Disable, self.ui.Text_Rule, function()
-    do return self._GetTeamStageTipContext end
-    return self._GetTeamStageTipContext, self
+    return self:_GetTeamStageTipContext()
   end)
 end
 
@@ -717,8 +703,7 @@ function DBGTeamBuildMainPanel:OnBindSchool(binder)
       cbinder:SetImage(self.ui.Icon_Actived_School, DT.GetConstant("School_None_Icon"))
     end
   end, function()
-    do return self.model.GetEnabledSchoolList end
-    return self.model.GetEnabledSchoolList, self.model
+    return self.model:GetEnabledSchoolList()
   end)
   self.binder:BindToTextColor(self.ui.Text_Career_Actived, function()
     local enabledSchools = self.model:GetEnabledSchoolList()
@@ -738,8 +723,7 @@ end
 
 function DBGTeamBuildMainPanel:OnBindAssistGroup(binder)
   binder:BindToVisible(self.ui.UI_Common_Btn_Help, function()
-    do return self.model.IsAssistStage end
-    return self.model.IsAssistStage, self.model
+    return self.model:IsAssistStage()
   end)
   binder:BindZ1Button(self.ui.UI_Common_Btn_Help, System.fn(self, self.AssistBattle), function()
     if self.model:IsAbyssChallenge() and 0 == self.model:GetCanAssistCount() then
@@ -758,8 +742,7 @@ function DBGTeamBuildMainPanel:OnBindAssistGroup(binder)
       return "/" .. DT.GetConstant("AbyssChallengeAwakerSupportTimes")
     end)
     binder:BindToText(self.ui.Text_Remaining, function()
-      do return self.model.GetCanAssistCount end
-      return self.model.GetCanAssistCount, self.model
+      return self.model:GetCanAssistCount()
     end)
     binder:BindZ1Button(self.ui.UI_Common_Btn_Question, function()
       UIManager.Instance:Reopen(Urls.CommonillustrateView, LT.Text("AbyssChallengeAwakerAssistRuleTitle"), LT.Text("AbyssChallengeAwakerAssistRule"))
@@ -913,9 +896,18 @@ function DBGTeamBuildMainPanel:IsCanSkipPlot()
     if self.model.stageGroupType == stageType then
       local stageId = self.model.stageId
       local stageCfg = DT.Stage[stageId]
+      if not stageCfg then
+        return false
+      end
       local stageGroupId = stageCfg.BelongGroup
-      local stageData = CopyDataUtils.GetAllTypeStageData(stageGroupId, stageId)
-      if stageData.winTimes > 0 then
+      local stageData = CopyDataUtils.GetAllTypeStageData(stageGroupId, stageId) or {}
+      if stageData.winTimes and stageData.winTimes > 0 then
+        return true
+      end
+      if stageData.firstRewardDraw then
+        return true
+      end
+      if stageData.star and stageData.star > 0 then
         return true
       end
     end
@@ -1113,8 +1105,7 @@ end
 
 function DBGTeamBuildMainPanel:OnBindManageEntry(binder)
   binder:BindToVisible(self.ui.Btn_Page_Turn, function()
-    do return self.model.CheckIsNormalTeam end
-    return self.model.CheckIsNormalTeam, self.model
+    return self.model:CheckIsNormalTeam()
   end)
   binder:BindButtonClick(self.ui.Btn_Page_Turn, function()
     UIManager.Instance:Reopen(Urls.DBGTeamManagePanel, self.model)
@@ -1125,8 +1116,7 @@ function DBGTeamBuildMainPanel:OnBindSpecialTeamTips(binder)
 end
 
 function DBGTeamBuildMainPanel.IsSettingOpen(settingUniqueName)
-  do return SettingManager.Instance.GetBoolSettingData, SettingManager.Instance end
-  return SettingManager.Instance.GetBoolSettingData, SettingManager.Instance, settingUniqueName
+  return SettingManager.Instance:GetBoolSettingData(settingUniqueName)
 end
 
 function DBGTeamBuildMainPanel:AssistBattle()

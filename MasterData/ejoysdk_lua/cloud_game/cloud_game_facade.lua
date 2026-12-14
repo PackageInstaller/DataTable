@@ -381,8 +381,7 @@ function M.exit_cloud_game(is_force, params, cb)
 end
 
 function M.get_cloud_state_info()
-  do return end
-  return CSG.get_cloud_state_info, nil
+  return CSG.get_cloud_state_info()
 end
 
 function M.get_download_info_for_ui()
@@ -431,8 +430,7 @@ function M._test_limit_speed(speed)
 end
 
 function M.get_quality_info()
-  do return end
-  return CSG.get_quality_info, nil
+  return CSG.get_quality_info()
 end
 
 function M.change_quality_level(params, cb)
@@ -573,14 +571,12 @@ function M.setup(opts, listeners)
 end
 
 function M.cloud_game_play_mode()
-  do return end
-  return CSG.cloud_game_play_mode, nil
+  return CSG.cloud_game_play_mode()
 end
 
 function M.clip_plain_text(label, text)
   E.LOG.debug(TAG, "clip_plain_text received, label:" .. tostring(label))
-  do return CA.clip_plain_text, label end
-  return CA.clip_plain_text, label, text, tostring(label), label
+  return CA.clip_plain_text(label, text)
 end
 
 function M._test_get_proxy()

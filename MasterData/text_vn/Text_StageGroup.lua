@@ -674,87 +674,6 @@ local Text_StageGroup = readonly({
   StageGroup_146257_TypeText = {
     Text = "Điều tra"
   },
-  StageGroup_146787_Desc = {
-    Text = "Các thế hệ đã qua, chẳng ai nhớ đến, các thế hệ mai sau, người đời sau cũng chẳng nhớ đến.\nSự chấp nhặt vào những gì đã mất chẳng khác nào bắt gió, vì vậy ta ghét bỏ sinh mệnh này."
-  },
-  StageGroup_146787_Name = {
-    Text = "Năm Ngày Đàm Thoại"
-  },
-  StageGroup_146787_TypeText = {
-    Text = "duy thức tiềm hành"
-  },
-  StageGroup_146788_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146788_TypeText = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146789_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146789_TypeText = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146790_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146790_TypeText = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146791_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146791_TypeText = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146792_Desc = {
-    Text = "Các thế hệ đã qua, chẳng ai nhớ đến, các thế hệ mai sau, người đời sau cũng chẳng nhớ đến.\nSự chấp nhặt vào những gì đã mất chẳng khác nào bắt gió, vì vậy ta ghét bỏ sinh mệnh này."
-  },
-  StageGroup_146792_Name = {
-    Text = "Năm Ngày Đàm Thoại"
-  },
-  StageGroup_146792_TypeText = {
-    Text = "duy thức tiềm hành"
-  },
-  StageGroup_146793_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146793_TypeText = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146794_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146794_TypeText = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146795_Desc = {
-    Text = "Các thế hệ đã qua, chẳng ai nhớ đến, các thế hệ mai sau, người đời sau cũng chẳng nhớ đến.\nSự chấp nhặt vào những gì đã mất chẳng khác nào bắt gió, vì vậy ta ghét bỏ sinh mệnh này."
-  },
-  StageGroup_146795_Name = {
-    Text = "Năm Ngày Đàm Thoại"
-  },
-  StageGroup_146795_TypeText = {
-    Text = "duy thức tiềm hành"
-  },
-  StageGroup_146796_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146796_TypeText = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146797_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146797_TypeText = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146798_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  StageGroup_146798_TypeText = {
-    Text = "Văn bản tạm thời"
-  },
   StageGroup_147362_Name = {
     Text = "Văn bản tạm thời"
   },
@@ -830,6 +749,188 @@ local Text_StageGroup = readonly({
   StageGroup_147780_TypeText = {
     Text = "Tàu hỏa hạnh phúc lao nhanh"
   },
+  StageGroup_148848_Name = {
+    Text = "Chỗ Ngồi Nguy Hiểm"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  StageGroup_148849_Name = {
+    Text = "Hành Hương Về Phía Oán Hận"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  StageGroup_148850_Name = {
+    Text = "Kỵ Sĩ Vô Hình"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  StageGroup_148851_Desc = {
+    Text = "Các thế hệ đã qua, chẳng ai nhớ đến, các thế hệ mai sau, người đời sau cũng chẳng nhớ đến.\nSự chấp nhặt vào những gì đã mất chẳng khác nào bắt gió, vì vậy ta ghét bỏ sinh mệnh này."
+  },
+  StageGroup_148851_Name = {
+    Text = "Năm Ngày Năm Đêm"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "duy thức tiềm hành"
+  },
+  StageGroup_148852_Name = {
+    Text = "Tận Cùng Hoang Nguyên"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  StageGroup_148853_Name = {
+    Text = "Cuộc Hẹn Bỏ Lỡ"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  StageGroup_148854_Name = {
+    Text = "Trở Về Nơi Ánh Sáng"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  StageGroup_148855_Desc = {
+    Text = "Các thế hệ đã qua, chẳng ai nhớ đến, các thế hệ mai sau, người đời sau cũng chẳng nhớ đến.\nSự chấp nhặt vào những gì đã mất chẳng khác nào bắt gió, vì vậy ta ghét bỏ sinh mệnh này."
+  },
+  StageGroup_148855_Name = {
+    Text = "Năm Ngày Năm Đêm"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "duy thức tiềm hành"
+  },
+  StageGroup_148856_Name = {
+    Text = "Hài Cốt Sau Trận Chiến"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  StageGroup_148857_Desc = {
+    Text = "Các thế hệ đã qua, chẳng ai nhớ đến, các thế hệ mai sau, người đời sau cũng chẳng nhớ đến.\nSự chấp nhặt vào những gì đã mất chẳng khác nào bắt gió, vì vậy ta ghét bỏ sinh mệnh này."
+  },
+  StageGroup_148857_Name = {
+    Text = "Năm Ngày Năm Đêm"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "duy thức tiềm hành"
+  },
+  StageGroup_148858_Name = {Text = "Ám Tháp"},
+  StageGroup_148858_TypeText = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  StageGroup_148859_Name = {
+    Text = "Cám Dỗ Của Yêu Ảnh"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "Hành trình tìm kiếm Chén Thánh"
+  },
+  StageGroup_151447_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_151447_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_151447_TypeText = {
+    Text = "Điều tra Khó khăn"
+  },
+  StageGroup_151448_Desc = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_151448_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_151448_TypeText = {
+    Text = "Điều tra"
+  },
+  StageGroup_151834_Name = {
+    Text = "Bình Minh Hé Lộ"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  StageGroup_151835_Name = {
+    Text = "Phù Thủy"
+  },
+  StageGroup_151835_TypeText = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  StageGroup_151836_Name = {Text = "Thợ Săn"},
+  StageGroup_151836_TypeText = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  StageGroup_151837_Desc = {
+    Text = "Chúng ta đều biết câu chuyện kết thúc ra sao, hãy cùng bắt đầu lại từ đầu.\nTừ rất, rất lâu trước đây, một con chim cu cu đã mở mắt trong tổ chim sẻ."
+  },
+  StageGroup_151837_Name = {
+    Text = "Nhật Ký của Công Chúa"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "duy thức tiềm hành"
+  },
+  StageGroup_151838_Name = {Text = "Sát Nhân"},
+  StageGroup_151838_TypeText = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  StageGroup_151839_Name = {Text = "Bói toán"},
+  StageGroup_151839_TypeText = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  StageGroup_151840_Name = {Text = "Vệ sĩ"},
+  StageGroup_151840_TypeText = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  StageGroup_151841_Name = {
+    Text = "Đêm Đến, Nhắm Mắt Lại"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "Đêm Của Sát Nhân"
+  },
+  StageGroup_152734_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_152734_TypeText = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_152735_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_152735_TypeText = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153806_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153806_TypeText = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153807_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153807_TypeText = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153808_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153808_TypeText = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153809_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153809_TypeText = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153810_Name = {
+    Text = "Văn bản tạm thời"
+  },
+  StageGroup_153810_TypeText = {
+    Text = "Văn bản tạm thời"
+  },
   StageGroup_15868_Desc = {
     Text = "Tượng thần sụp đổ quan sát con dân của nó; \nchứng kiến bọn họ sinh tồn, sinh sản, chiến đấu cùng nhau-- và cuối cùng, đánh mất chính mình trong quên lãng. \nTượng thần sụp đổ hoài niệm con dân của nó..."
   },
@@ -879,7 +980,7 @@ local Text_StageGroup = readonly({
     Text = "Dư ảnh chiều"
   },
   StageGroup_15873_Desc = {
-    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ và lớp sương mù màu chì xám bao phủ thành phố. \nSương mù hiện diện khắp nơi, đối với người đi đường, nó giống như một sự bất tiện ngẫu nhiên và không đáng kể."
+    Text = "Lentiennam nổi tiếng với nền văn minh công nghiệp rực rỡ, cùng làn sương mù màu xám chì bao phủ khắp nội ô.\nSương mù hiện diện khắp nơi, đối với người đi đường nó giống như một sự bất tiện ngẫu nhiên và vô nghĩa hơn."
   },
   StageGroup_15873_Name = {
     Text = "Thành phố Sương Quái Dị"
@@ -3727,7 +3828,7 @@ local Text_StageGroup = readonly({
     Text = "Ngài đã có một giấc mơ dài. \nNgài mơ thấy thần và các vì sao, mơ thấy bụi hóa thành văn minh, văn minh hóa thành bụi. \nNgài mơ thấy hận và yêu, mơ thấy vui sướng và sợ hãi. \nNgài tỉnh dậy từ giấc mơ. Mọi thứ trong giấc mơ, chưa bao giờ tồn tại."
   },
   StageGroup_67785_Name = {
-    Text = "Khi giấc mộng dài kết thúc"
+    Text = "Giấc mơ dài tàn"
   },
   StageGroup_67785_TypeText = {
     Text = "Điều tra Khó khăn"
@@ -3736,7 +3837,7 @@ local Text_StageGroup = readonly({
     Text = "Ngài đã có một giấc mơ dài. \nNgài mơ thấy thần và các vì sao, mơ thấy bụi hóa thành văn minh, văn minh hóa thành bụi. \nNgài mơ thấy hận và yêu, mơ thấy vui sướng và sợ hãi. \nNgài tỉnh dậy từ giấc mơ. Mọi thứ trong giấc mơ, chưa bao giờ tồn tại."
   },
   StageGroup_67786_Name = {
-    Text = "Khi giấc mộng dài kết thúc"
+    Text = "Giấc mơ dài tàn"
   },
   StageGroup_67786_TypeText = {
     Text = "Điều tra"
@@ -3745,7 +3846,7 @@ local Text_StageGroup = readonly({
     Text = "Ngài đã có một giấc mơ dài. \nNgài mơ thấy thần và các vì sao, mơ thấy bụi hóa thành văn minh, văn minh hóa thành bụi. \nNgài mơ thấy hận và yêu, mơ thấy vui sướng và sợ hãi. \nNgài tỉnh dậy từ giấc mơ. Mọi thứ trong giấc mơ, chưa bao giờ tồn tại."
   },
   StageGroup_67787_Name = {
-    Text = "Khi giấc mộng dài kết thúc"
+    Text = "Giấc mơ dài tàn"
   },
   StageGroup_67787_TypeText = {
     Text = "Điều tra Điên loạn"
@@ -5581,7 +5682,7 @@ local Text_StageGroup = readonly({
     Text = "Dòng triều biến động"
   },
   StageGroup_81765_Name = {
-    Text = "Ánh nhìn của thánh tượng"
+    Text = "Ánh Nhìn Của Thánh Tượng"
   },
   StageGroup_81765_TypeText = {
     Text = "Dòng triều biến động"
@@ -5617,241 +5718,241 @@ local Text_StageGroup = readonly({
     Text = "Dòng triều biến động"
   },
   StageGroup_83339_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83339_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83340_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83340_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83341_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83341_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83342_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83342_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83343_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83343_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83344_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83344_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83345_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83345_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83346_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83346_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83347_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83347_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83348_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83348_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83349_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83349_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83350_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83350_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83351_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83351_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83352_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83352_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83353_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83353_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83354_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83354_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83355_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83355_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83356_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83356_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83357_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83357_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83358_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83358_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83359_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83359_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83360_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83360_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83361_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83361_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83362_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83362_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83363_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83363_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83364_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83364_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83365_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83365_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83366_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83366_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83367_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83367_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83368_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83368_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83369_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83369_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83370_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83370_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83371_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83371_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83372_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83372_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83373_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83373_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83374_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83374_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83375_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83375_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83376_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83376_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83377_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83377_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83378_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83378_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
@@ -5977,661 +6078,661 @@ local Text_StageGroup = readonly({
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83399_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83399_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83400_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83400_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83401_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83401_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83402_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83402_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83403_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83403_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83404_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83404_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83405_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83405_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83406_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83406_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83407_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83407_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83408_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83408_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83409_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83409_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83410_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83410_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83411_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83411_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83412_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83412_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83413_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83413_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83414_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83414_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83415_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83415_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83416_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83416_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83417_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83417_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83418_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83418_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83419_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83419_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83420_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83420_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83421_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83421_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83422_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83422_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83423_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83423_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83424_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83424_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83425_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83425_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83426_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83426_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83427_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83427_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83428_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83428_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83429_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83429_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83430_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83430_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83431_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83431_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83432_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83432_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83433_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83433_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83434_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83434_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83435_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83435_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83436_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83436_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83437_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83437_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83438_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83438_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83439_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83439_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83440_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83440_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83441_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83441_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83442_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83442_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83443_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83443_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83444_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83444_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83445_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83445_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83446_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83446_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83447_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83447_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83448_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83448_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83449_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83449_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83450_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83450_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83451_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83451_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83452_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83452_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83453_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83453_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83454_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83454_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83455_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83455_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83456_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83456_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83457_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83457_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83458_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83458_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83459_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83459_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83460_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83460_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83461_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83461_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83462_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83462_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83463_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83463_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83464_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83464_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83465_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83465_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83466_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83466_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83467_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83467_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83468_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83468_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83469_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83469_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83470_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83470_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83471_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83471_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83472_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83472_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83473_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83473_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83474_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83474_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83475_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83475_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83476_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83476_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83477_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83477_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83478_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83478_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83479_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83479_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83480_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83480_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83481_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83481_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83482_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83482_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83483_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83483_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83484_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83484_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83485_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83485_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83486_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83486_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83487_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83487_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83488_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83488_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83489_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83489_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83490_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83490_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83491_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83491_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83492_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83492_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83493_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83493_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83494_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83494_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83495_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83495_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83496_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83496_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83497_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83497_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83498_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83498_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83499_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83499_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83500_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83500_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83501_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83501_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83502_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83502_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83503_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83503_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83504_Name = {
-    Text = "Đợt Thứ Tư"
+    Text = "Khu Cấm Thứ Tư"
   },
   StageGroup_83504_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83505_Name = {
-    Text = "Đợt Thứ Năm"
+    Text = "Khu Cấm Thứ Năm"
   },
   StageGroup_83505_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83506_Name = {
-    Text = "Đợt Đầu Tiên"
+    Text = "Khu Cấm Đầu Tiên"
   },
   StageGroup_83506_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83507_Name = {
-    Text = "Đợt Thứ Hai"
+    Text = "Khu Cấm Thứ Hai"
   },
   StageGroup_83507_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
   },
   StageGroup_83508_Name = {
-    Text = "Đợt Thứ Ba"
+    Text = "Khu Cấm Thứ Ba"
   },
   StageGroup_83508_TypeText = {
     Text = "Sắp Xếp Đội Hình - Vùng Cấm - Thảm Họa Phân Giải"
@@ -6823,31 +6924,31 @@ local Text_StageGroup = readonly({
     Text = "Cảm hứng xâm nhập"
   },
   StageGroup_96828_TypeText = {
-    Text = "Văn bản tạm thời"
+    Text = "Cuộn tranh dị giới"
   },
   StageGroup_96829_Name = {
     Text = "Lễ hội định hình"
   },
   StageGroup_96829_TypeText = {
-    Text = "Văn bản tạm thời"
+    Text = "Cuộn tranh dị giới"
   },
   StageGroup_96830_Name = {
     Text = "Chồng chất cơn ác mộng"
   },
   StageGroup_96830_TypeText = {
-    Text = "Văn bản tạm thời"
+    Text = "Cuộn tranh dị giới"
   },
   StageGroup_96832_Name = {
     Text = "Hồn đường nét hoành hành"
   },
   StageGroup_96832_TypeText = {
-    Text = "Văn bản tạm thời"
+    Text = "Cuộn tranh dị giới"
   },
   StageGroup_96833_Name = {
     Text = "Múa điên Kim Ngưu"
   },
   StageGroup_96833_TypeText = {
-    Text = "Văn bản tạm thời"
+    Text = "Cuộn tranh dị giới"
   },
   StageGroup_96834_Desc = {
     Text = "Đường nét cuồng loạn, bố cục hỗn loạn, sắc thái đáng sợ, tưởng tượng điên rồ...\ntrong tranh hay ngoài tranh? Thật hay ảo? Không ai thực sự muốn biết câu trả lời.\nCon vật chỉ cần một lễ hội cuồng nhiệt."
@@ -6862,13 +6963,13 @@ local Text_StageGroup = readonly({
     Text = "Biến đổi địa ngục"
   },
   StageGroup_96836_TypeText = {
-    Text = "Văn bản tạm thời"
+    Text = "Cuộn tranh dị giới"
   },
   StageGroup_96837_Name = {
     Text = "Màu đỏ lan tỏa"
   },
   StageGroup_96837_TypeText = {
-    Text = "Văn bản tạm thời"
+    Text = "Cuộn tranh dị giới"
   },
   StageGroup_97664_Name = {
     Text = "Ngày thứ nhất"

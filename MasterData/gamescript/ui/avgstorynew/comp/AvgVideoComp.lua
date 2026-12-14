@@ -136,8 +136,7 @@ function AvgVideoComp:_IsPreparedPlayerValid(videoPlayer)
 end
 
 function AvgVideoComp:IsVideoPrepared(videoUrl)
-  do return self._IsPreparedPlayerValid, self end
-  return self._IsPreparedPlayerValid, self, self.preparedMap[videoUrl]
+  return self:_IsPreparedPlayerValid(self.preparedMap[videoUrl])
 end
 
 function AvgVideoComp:GetPreparedVideoPlayer(videoUrl)

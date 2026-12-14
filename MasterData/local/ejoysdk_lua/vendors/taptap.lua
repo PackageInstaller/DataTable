@@ -219,8 +219,7 @@ function M.supportAuth()
       E.log(ret)
       return ret and ret.support == true or false
     elseif E.Sysinfo.os() == "windows" then
-      do return end
-      return M.is_support_channel_sdk, ret and ret.support == true or false, ret, "is_auth_support received ret:"
+      return M.is_support_channel_sdk()
     end
   end
   return false

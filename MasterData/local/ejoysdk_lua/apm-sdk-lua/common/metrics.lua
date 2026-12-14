@@ -35,8 +35,7 @@ local function hash_labels(labels)
       sb:append(APM_Global.labels_kvpair_concate_str)
     end
   end
-  do return sb.to_string end
-  return sb.to_string, sb, ipairs(sortedKeys(labels))
+  return sb:to_string()
 end
 
 M.__hash_lables = hash_labels
@@ -68,8 +67,7 @@ function Metric.new(metric_name, metric_type, clearable, verbose)
     nil_count = 0
   }
   metrics_full_list[metric_name] = 0
-  do return setmetatable, obj end
-  return setmetatable, obj, Metric
+  return setmetatable(obj, Metric)
 end
 
 function Metric:delete()
@@ -92,8 +90,7 @@ function Metric:should_collect()
   if not self.verbose then
     return true
   end
-  do return end
-  return Cfg.get_stats_verbose
+  return Cfg.get_stats_verbose()
 end
 
 local MetricGroup = {
@@ -112,8 +109,7 @@ function MetricGroup.new(metric_name, type)
     count = 0,
     vector = {}
   }
-  do return setmetatable, obj end
-  return setmetatable, obj, MetricGroup
+  return setmetatable(obj, MetricGroup)
 end
 
 function MetricGroup:get_or_create_metric(labels)
@@ -144,8 +140,7 @@ function MetricGroup:get(labels)
   local hash = hash_labels(labels)
   local metric = self.vector[hash]
   if nil ~= metric then
-    do return metric.get end
-    return metric.get, metric
+    return metric:get()
   end
   return nil
 end
@@ -190,8 +185,7 @@ Counter.__index = Counter
 function Counter.new(metric_name, clearable, verbose)
   local obj = Metric.new(metric_name, APM_Global.MetricTypeEnum.CounterType, clearable, verbose)
   if nil ~= obj then
-    do return setmetatable, obj end
-    return setmetatable, obj, Counter, verbose
+    return setmetatable(obj, Counter)
   end
   return nil
 end
@@ -233,14 +227,12 @@ CounterGroup.__index = CounterGroup
 
 function CounterGroup.new(metric_name)
   local obj = MetricGroup.new(metric_name, APM_Global.MetricTypeEnum.CounterType)
-  do return setmetatable, obj end
-  return setmetatable, obj, CounterGroup
+  return setmetatable(obj, CounterGroup)
 end
 
 function CounterGroup:inc(num, labels)
   local counter = self:get_or_create_metric(labels)
-  do return counter.inc, counter end
-  return counter.inc, counter, num
+  return counter:inc(num)
 end
 
 function CounterGroup:clear()
@@ -264,8 +256,7 @@ Gauge.__index = Gauge
 function Gauge.new(metric_name, verbose)
   local obj = Metric.new(metric_name, APM_Global.MetricTypeEnum.GaugeType, false, verbose)
   if nil ~= obj then
-    do return setmetatable, obj end
-    return setmetatable, obj, Gauge, verbose
+    return setmetatable(obj, Gauge)
   end
   return nil
 end
@@ -305,14 +296,12 @@ GaugeGroup.__index = GaugeGroup
 
 function GaugeGroup.new(metric_name)
   local obj = MetricGroup.new(metric_name, APM_Global.MetricTypeEnum.GaugeType)
-  do return setmetatable, obj end
-  return setmetatable, obj, GaugeGroup
+  return setmetatable(obj, GaugeGroup)
 end
 
 function GaugeGroup:set(value, labels)
   local gauge = self:get_or_create_metric(labels)
-  do return gauge.set, gauge end
-  return gauge.set, gauge, value
+  return gauge:set(value)
 end
 
 local Aggregate = {
@@ -329,8 +318,7 @@ Aggregate.__index = Aggregate
 function Aggregate.new(metric_name, clearable, verbose)
   local obj = Metric.new(metric_name, APM_Global.MetricTypeEnum.AggregateType, clearable, verbose)
   if nil ~= obj then
-    do return setmetatable, obj end
-    return setmetatable, obj, Aggregate, verbose
+    return setmetatable(obj, Aggregate)
   end
   return nil
 end
@@ -426,8 +414,7 @@ AggregateGroup.__index = AggregateGroup
 
 function AggregateGroup.new(metric_name)
   local obj = MetricGroup.new(metric_name, APM_Global.MetricTypeEnum.AggregateType)
-  do return setmetatable, obj end
-  return setmetatable, obj, AggregateGroup
+  return setmetatable(obj, AggregateGroup)
 end
 
 local has_print_aggr_update_err = false
@@ -442,8 +429,7 @@ function AggregateGroup:update(value, labels)
     end
     return
   end
-  do return aggr.update, aggr end
-  return aggr.update, aggr, value, value
+  return aggr:update(value)
 end
 
 function AggregateGroup:clear()
@@ -464,23 +450,19 @@ local MetricType = {
 }
 
 function M.create_metric(metric_name, metric_type, clearable)
-  do return MetricType[metric_type].new, metric_name end
-  return MetricType[metric_type].new, metric_name, clearable
+  return MetricType[metric_type].new(metric_name, clearable)
 end
 
 function M.new_counter(metric_name, clearable, verbose)
-  do return Counter.new, metric_name, clearable end
-  return Counter.new, metric_name, clearable, verbose
+  return Counter.new(metric_name, clearable, verbose)
 end
 
 function M.new_counter_group(metric_name)
-  do return CounterGroup.new end
-  return CounterGroup.new, metric_name
+  return CounterGroup.new(metric_name)
 end
 
 function M.new_gauge(metric_name, verbose)
-  do return Gauge.new, metric_name end
-  return Gauge.new, metric_name, verbose
+  return Gauge.new(metric_name, verbose)
 end
 
 function M.new_gauge_with_func(metric_name, verbose, func, ...)
@@ -490,23 +472,19 @@ function M.new_gauge_with_func(metric_name, verbose, func, ...)
 end
 
 function M.new_gauge_group(metric_name)
-  do return GaugeGroup.new end
-  return GaugeGroup.new, metric_name
+  return GaugeGroup.new(metric_name)
 end
 
 function M.new_aggregate(metric_name, verbose)
-  do return Aggregate.new, metric_name end
-  return Aggregate.new, metric_name, verbose
+  return Aggregate.new(metric_name, verbose)
 end
 
 function M.new_aggregate_group(metric_name)
-  do return AggregateGroup.new end
-  return AggregateGroup.new, metric_name
+  return AggregateGroup.new(metric_name)
 end
 
 function M.get_series_count()
-  do return Utils.table_size end
-  return Utils.table_size, metrics_full_list
+  return Utils.table_size(metrics_full_list)
 end
 
 return M

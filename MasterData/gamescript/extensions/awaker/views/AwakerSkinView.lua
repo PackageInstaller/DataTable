@@ -233,8 +233,7 @@ function AwakerSkinView:ClearNewSkinTag()
 end
 
 function AwakerSkinView:IsOwnedAwaker()
-  do return AwakerDataUtils.HasOwnedAwaker end
-  return AwakerDataUtils.HasOwnedAwaker, self.awakerTid
+  return AwakerDataUtils.HasOwnedAwaker(self.awakerTid)
 end
 
 function AwakerSkinView:_OnSkinClicked(skinId)

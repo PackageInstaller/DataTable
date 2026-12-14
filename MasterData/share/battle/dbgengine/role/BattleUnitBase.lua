@@ -692,8 +692,7 @@ function BattleUnitBase:GetSkillCmd(skillId, skillLevel, isPre)
     cmdCtorData.cmdId = self.battleEngine:GetValByCondList(ctorData, skillId, cmdField)
   end
   cmdCtorData.castRoleUid = self.uid
-  do return BattleCmdServer, self.battleEngine end
-  return BattleCmdServer, self.battleEngine, cmdCtorData, ctorData, skillId, cmdField
+  return BattleCmdServer(self.battleEngine, cmdCtorData)
 end
 
 function BattleUnitBase:GainBlock(value, configValue, extraData)
@@ -729,8 +728,7 @@ function BattleUnitBase:CanUseCard(cardUid, targetUids, replaceUids)
   end
   if card:CardTypeMatch(bc.SkillType.Keeper_Skill) then
     local player = self.battleEngine.roleMgr:GetPlayer(self.camp)
-    do return player.CanUseHandKeeperSkill, player end
-    return player.CanUseHandKeeperSkill, player, card, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return player:CanUseHandKeeperSkill(card)
   end
   if not card:JudgeCost() then
     return false, bc.CardFailedReason.Useless
@@ -807,8 +805,7 @@ function BattleUnitBase:AppendUseCardEffectChain(cardUid, targetUids)
     return false
   end
   if card:CardTypeMatch(bc.SkillType.Keeper_Skill) then
-    do return self.AppendUseKeeperFromHandChain, self, cardUid end
-    return self.AppendUseKeeperFromHandChain, self, cardUid, targetUids, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return self:AppendUseKeeperFromHandChain(cardUid, targetUids)
   end
   if self:IsCardHardBlockedFromPlay(card) then
     local cmdServerEarly = card:GetCardCmdServer()
@@ -1131,28 +1128,23 @@ function BattleUnitBase:UpdateSilverKeyAwakeArgs()
 end
 
 function BattleUnitBase:GetProperty(...)
-  do return self.property.GetProperty, self.property, ... end
-  return self.property.GetProperty, self.property, ...
+  return self.property:GetProperty(...)
 end
 
 function BattleUnitBase:ChangeProperty(...)
-  do return self.property.ChangeProperty, self.property, ... end
-  return self.property.ChangeProperty, self.property, ...
+  return self.property:ChangeProperty(...)
 end
 
 function BattleUnitBase:AddProperty(...)
-  do return self.property.AddProperty, self.property, ... end
-  return self.property.AddProperty, self.property, ...
+  return self.property:AddProperty(...)
 end
 
 function BattleUnitBase:SubProperty(...)
-  do return self.property.SubProperty, self.property, ... end
-  return self.property.SubProperty, self.property, ...
+  return self.property:SubProperty(...)
 end
 
 function BattleUnitBase:SetProperty(...)
-  do return self.property.SetProperty, self.property, ... end
-  return self.property.SetProperty, self.property, ...
+  return self.property:SetProperty(...)
 end
 
 function BattleUnitBase:OnBoutBegin()
@@ -1234,8 +1226,7 @@ function BattleUnitBase:CalcStateLayerLimit(stateId, layer)
       end
     end
   end
-  do return math.ceil end
-  return math.ceil, layer, pairs(bc.StateLayerLimit)
+  return math.ceil(layer)
 end
 
 function BattleUnitBase:CalcStateLayerLimitTotal(stateId, layer)
@@ -1259,8 +1250,7 @@ function BattleUnitBase:CalcStateLayerLimitTotal(stateId, layer)
       end
     end
   end
-  do return math.ceil end
-  return math.ceil, layer, pairs(bc.StateLayerLimitTotal)
+  return math.ceil(layer)
 end
 
 function BattleUnitBase:SubTentacle(subNum, extraData)
@@ -1292,6 +1282,9 @@ function BattleUnitBase:SubTentacle(subNum, extraData)
 end
 
 function BattleUnitBase:ChangeName(name)
+end
+
+function BattleUnitBase:ChangeMiniIcon(miniIcon)
 end
 
 function BattleUnitBase:OnInit()

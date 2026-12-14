@@ -163,8 +163,7 @@ function ActivityDrawPrizeMainView:_RefreshToggleState()
     local lotteryTid = toggleInfo.lotteryTid
     local gameObj = toggleInfo.gameObj
     self:AddViewComponentOnce(UI_Common_Item_Toggle_2Resource(gameObj).Com_RedDot, UICompRedDot, CommonDefine.RedDotType.TextNew, nil, function()
-      do return RedPointDataUtils.GetLotteryPoolRed end
-      return RedPointDataUtils.GetLotteryPoolRed, lotteryTid
+      return RedPointDataUtils.GetLotteryPoolRed(lotteryTid)
     end)
   end
 end

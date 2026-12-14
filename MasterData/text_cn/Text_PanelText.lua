@@ -262,6 +262,8 @@ local Text_PanelText = readonly({
   PanelText_UI_Alchemy_Popup_Suit_Item1_Text_C_Not_Content = {Text = "无"},
   PanelText_UI_Announcement_Item_Title_Text_New_Info_Content = {Text = "新"},
   PanelText_UI_Awaker_Button_Addition_Text_C_Tips_Content = {Text = "加成"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content = {Text = "选择"},
+  PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content = {Text = "使用中"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attribute_Content = {Text = "属性"},
   PanelText_UI_Awaker_Item_Info_Text_C_Attributes_Title_Content = {
     Text = "Attributes ."
@@ -412,6 +414,9 @@ local Text_PanelText = readonly({
     Text = "Requirement"
   },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Attribute_Content = {Text = "属性"},
+  PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content = {
+    Text = "卡牌外观"
+  },
   PanelText_UI_Awaker_Item_Skill_Training_Text_C_Full_Content = {
     Text = "已达等级上限"
   },
@@ -504,6 +509,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_1_Content = {Text = "升级"},
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_2_Content = {Text = "转录"},
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Name_3_Content = {Text = "升级"},
+  PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content = {
+    Text = "推荐属性"
+  },
   PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Refinement_Content = {
     Text = "密契详情"
   },
@@ -517,6 +525,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Awaker_Item_Voice_Text_C_Battle_Select_Content = {Text = "战斗"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Normal_Content = {Text = "日常"},
   PanelText_UI_Awaker_Item_Voice_Text_C_Daily_Select_Content = {Text = "日常"},
+  PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content = {
+    Text = "下载音频"
+  },
   PanelText_UI_Awaker_Item_Voice_Text_C_Information_Content = {
     Text = "Information"
   },
@@ -676,13 +687,16 @@ local Text_PanelText = readonly({
     Text = "去其他地方看看吧"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content = {
-    Text = "已被其他唤醒体装备或在编队/方案/助战中存在的密契被自动卸下"
+    Text = "编队、密契方案或助战中已装备的密契，在结合后将自动卸下。"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Tip_Content = {
     Text = "确认结合以下密契？"
   },
   PanelText_UI_Awaker_Popup_BindTrinket_Text_C_Title_Content = {
     Text = "结合确认"
+  },
+  PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content = {
+    Text = "卡牌外观"
   },
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_C_Need_Content = {Text = "需要"},
   PanelText_UI_Awaker_Popup_Exchange_Tip_Text_Cancel_Name_Content = {Text = "取消"},
@@ -1120,6 +1134,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Battle_Panel_Dbg_Text_C_insufficient_Content = {
     Text = "空间不足"
   },
+  PanelText_UI_Battle_Panel_Star_Text_C_Auto_Content = {Text = "AUTO"},
+  PanelText_UI_Battle_Panel_Star_Text_C_Auto_Dis_Content = {Text = "AUTO"},
+  PanelText_UI_Battle_Panel_Star_Text_C_Auto_Nor_Content = {Text = "AUTO"},
   PanelText_UI_Battle_Popup_Anger_Overrun_Text_C_CD_Content = {Text = "冷却中"},
   PanelText_UI_Battle_Popup_Anger_Overrun_Text_C_Cooling_Content = {
     Text = "冷却中，下回合才可以再次使用"
@@ -1291,6 +1308,22 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_BsetPlot_Text_C_Screening_Content = {
     Text = "今日不再提醒"
   },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content = {Text = "困难"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content = {Text = "普通"},
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content = {
+    Text = "一键领取"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content = {
+    Text = "关卡成就"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content = {Text = "困难"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content = {Text = "普通"},
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content = {
+    Text = "一键领取"
+  },
+  PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content = {
+    Text = "累计奖励"
+  },
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Bright_Content = {Text = "刻印"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Activity_Content = {Text = "刻印"},
   PanelText_UI_Chaper_Popup_Detailed_Text_C_Begone_Content = {
@@ -1348,7 +1381,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Chaper_Popup_Particulars_Text_C_Title_Content = {
     Text = "奖励预览"
   },
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content = {Text = "困难"},
   PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Replay_Content = {Text = "记录"},
+  PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content = {Text = "普通"},
   PanelText_UI_Chaper_Popup_StageAchieve_View_Text_C_OneKey_Content = {
     Text = "一键领取"
   },
@@ -1359,7 +1394,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Difficulty_Content = {Text = "困难"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Nightmare_Content = {Text = "噩梦"},
   PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Remember_Content = {Text = "溯梦"},
-  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "简单"},
+  PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content = {Text = "普通"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_C_Lost_Content = {Text = "未达成"},
   PanelText_UI_Chapter_Item_Achievement_List_Text_Lost_Content = {Text = "未达成"},
   PanelText_UI_Chapter_Item_Chapter_Big_Text_C_Expect_Content = {
@@ -1378,7 +1413,10 @@ local Text_PanelText = readonly({
     Text = "敬请期待"
   },
   PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content = {
-    Text = "关卡进度"
+    Text = "普通进度"
+  },
+  PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content = {
+    Text = "困难进度"
   },
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Chaoter_Content = {Text = "Dream View"},
   PanelText_UI_Chapter_Item_Dream_01_Text_C_Free_Unlock_Content = {
@@ -1717,6 +1755,14 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Consume_Text_C_Title_Content = {
     Text = "道具使用确认"
   },
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content = {Text = "退出"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content = {Text = "确认"},
+  PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content = {
+    Text = "资源下载"
+  },
+  PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content = {
+    Text = "资源下载"
+  },
   PanelText_UI_Common_Popup_Tip_01_Text_C_Screening_Content = {
     Text = "今日不再提示"
   },
@@ -1769,8 +1815,17 @@ local Text_PanelText = readonly({
   PanelText_UI_Common_Popup_Tips_Small_Text_C_Scroll_Tips_Content = {
     Text = "上下滑动可查看更多奖励"
   },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content = {
+    Text = "能力介绍"
+  },
+  PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content = {
+    Text = "前往唤醒"
+  },
   PanelText_UI_Community_Acclaim_Tips_Text_C_Name_1_Content = {
     Text = "前往评价"
+  },
+  PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content = {
+    Text = "绑定账号"
   },
   PanelText_UI_Community_Steer_Tips_Text_Thanks_Name_Content = {
     Text = "特别鸣谢"
@@ -2150,6 +2205,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Panel_WeekBOSS_Text_C_Award_Content = {
     Text = "任务报酬"
   },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content = {
+    Text = "关注排行"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content = {
+    Text = "关注排行"
+  },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_En_Content = {
     Text = "fdshsjfgjgf"
   },
@@ -2165,6 +2226,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Rank_Content = {Text = "排名"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Replay_Content = {
     Text = "记录回放"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content = {
+    Text = "赛季排行"
+  },
+  PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content = {
+    Text = "赛季排行"
   },
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Value_Content = {Text = "特训值"},
   PanelText_UI_Dungeons_Popup_AbyssRank_Text_Title_Content = {Text = "排行榜"},
@@ -2208,6 +2275,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Big_Content = {
     Text = "排名范围"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content = {
+    Text = "关注排行"
+  },
+  PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content = {
+    Text = "关注排行"
   },
   PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Current_Content = {
     Text = "当前奖励"
@@ -2282,6 +2355,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Big_Content = {
     Text = "排名范围"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content = {
+    Text = "关注排行"
+  },
+  PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content = {
+    Text = "关注排行"
   },
   PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_DivingTitle_Content = {
     Text = "调查头衔"
@@ -2380,6 +2459,10 @@ local Text_PanelText = readonly({
   PanelText_UI_Dungeous_Item_Popup_Award2_Text_C_Title_Content = {
     Text = "本关星级数目达"
   },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content = {
+    Text = "本关评分星级达"
+  },
+  PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content = {Text = "未达成"},
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Lost_Content = {Text = "未达成"},
   PanelText_UI_Dungeous_Item_Popup_Award_Text_C_Title_Content = {
     Text = "本关评分星级达"
@@ -3652,6 +3735,34 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_GamePassport_Text_C_illustrate_Content = {
     Text = "活动说明"
   },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content = {
+    Text = "人们说，唯有最纯洁之人才能寻到那传奇的金杯。\n于是魔法师将身形隐于黑夜，从影子中发出低语。\n冲进羊群厮杀吧，刺穿风车巨人的眼吧。去吧，去吧。\n这是一场不知结果的旅途，因一切绝望与无义而起。血火与哀鸣自身后蔓延，直至远方。"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content = {Text = "共鸣"},
+  PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content = {
+    Text = "追寻圣杯之旅"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content = {
+    Text = "玩法限时开放"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content = {
+    Text = "追寻圣杯之旅"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content = {
+    Text = "限时免费解锁"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content = {
+    Text = "意识潜游"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content = {
+    Text = "成就奖励"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content = {
+    Text = "游商的背包"
+  },
+  PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content = {
+    Text = "倘若荣光不复"
+  },
   PanelText_UI_Events_Panel_Hameln_StageGroup_Text_C_Introduction_Content = {
     Text = "轰鸣之音，在他游弋的棒尖奏响。\n沉浸长梦，直至毁灭终章。"
   },
@@ -4828,6 +4939,34 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_Panel_TwentyFour_Text_C_Topic_Content = {
     Text = "多重疗愈·复刻"
   },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content = {
+    Text = "入座吧，亲爱的朋友们，血月在召唤。\n召唤一场静谧的杀戮，一场无声的灭亡。"
+  },
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content = {Text = "共鸣"},
+  PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content = {
+    Text = "月黑风高杀人夜"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content = {
+    Text = "玩法限时开放"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content = {
+    Text = "月黑风高杀人夜"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content = {
+    Text = "限时免费解锁"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content = {
+    Text = "意识潜游"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content = {
+    Text = "成就奖励"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content = {
+    Text = "魔药坩埚"
+  },
+  PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content = {
+    Text = "今夜无人生还"
+  },
   PanelText_UI_Events_Panel_Wanda_StageGroup_Text_C_Describe_Content = {
     Text = "伊萨拉乌，湖中之城，据说是旺达故乡的所在。\n这次你将穿过梦境的大门，抵达那遍布钟舌的古老塔群……"
   },
@@ -5012,6 +5151,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Events_illustrate_Tip_Text_C_Title_Content = {
     Text = "唤醒体说明"
   },
+  PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content = {Text = "剩余"},
   PanelText_UI_GuideNote_Item_Material_Text_C_Full_Content = {
     Text = "素材已满足"
   },
@@ -5030,22 +5170,70 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Choose_Content = {
     Text = "点击选择唤醒体"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content = {
+    Text = "通用材料"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Detail_Content = {Text = "详情"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content = {
+    Text = "不可更换"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_En_Content = {
     Text = "fdshsjfgjgf"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_ExcludeTalent_Content = {Text = "天赋"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content = {
+    Text = "素材已满足"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content = {
+    Text = "等级材料"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Level_Content = {Text = "等级"},
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content = {
+    Text = "提升素材"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_More_Content = {
     Text = "更多提升"
   },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content = {
+    Text = "暂无推荐"
+  },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoTask_Content = {
     Text = "选择一名唤醒体"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content = {
+    Text = "可更换其他唤醒体查看"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content = {
+    Text = "可更换其他唤醒体查看"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content = {
+    Text = "推荐编队"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content = {
+    Text = "推荐密契"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content = {
+    Text = "推荐命轮"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content = {
+    Text = "培养概况"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content = {
+    Text = "技能材料"
   },
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Skill_Content = {Text = "技能"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Talent_Content = {Text = "天赋"},
   PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Time_Content = {
     Text = "去其他地方看看吧"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content = {
+    Text = "密契结合"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content = {
+    Text = "推荐密契"
+  },
+  PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content = {
+    Text = "推荐命轮"
   },
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_Abyss_Content = {Text = "前往"},
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Goto_DailyChallenge_Content = {Text = "前往"},
@@ -5089,7 +5277,28 @@ local Text_PanelText = readonly({
   PanelText_UI_GuideNote_Panel_PermTrain_Text_C_Title_RotationMode_Content = {
     Text = "相位对弈 - 轮选模式"
   },
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content = {Text = "全部"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content = {Text = "限时"},
+  PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content = {Text = "常驻"},
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content = {
+    Text = "日常试训"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content = {
+    Text = "一键领取"
+  },
+  PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content = {
+    Text = "周常试训"
+  },
   PanelText_UI_GuideNote_PermTrainBase_Text_C_Goto_Content = {Text = "前往"},
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content = {
+    Text = "已归档完成"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content = {
+    Text = "尚未完成内容剩余奖励"
+  },
+  PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content = {
+    Text = "调查行动"
+  },
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_Goto_Content = {Text = "前往"},
   PanelText_UI_GuideNote_Popup_ResSummary_Text_C_ItemsPreview_Content = {
     Text = "剩余资源预览"
@@ -5465,6 +5674,9 @@ local Text_PanelText = readonly({
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Adjust_Content = {
     Text = "点击更改唤醒体站位"
   },
+  PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content = {
+    Text = "退出观战"
+  },
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Location_1_Content = {Text = "1"},
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Location_2_Content = {Text = "2"},
   PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Location_3_Content = {Text = "3"},
@@ -5476,6 +5688,9 @@ local Text_PanelText = readonly({
     Text = "准备就绪！"
   },
   PanelText_UI_PVP_Panel_TeamRotation_Text_BtnName_Content = {Text = "选定"},
+  PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content = {
+    Text = "退出观战"
+  },
   PanelText_UI_Passport_Choose_Tip_Text_C_Title_Content = {
     Text = "请选择获得的奖励"
   },
@@ -5520,7 +5735,7 @@ local Text_PanelText = readonly({
     Text = "基础活性\n三倍奖励"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content = {
-    Text = "战斗回合\n回溯"
+    Text = "战斗回溯\n不限次"
   },
   PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_3_Content = {
     Text = "相位对弈\n全卡畅玩"
@@ -5758,6 +5973,7 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Item_Role_Text_C_Decks_Content = {Text = "牌组"},
   PanelText_UI_Pvp_Item_Role_Text_C_Maniac_Content = {Text = "狂气"},
   PanelText_UI_Pvp_Item_Role_Text_C_Role_Wins_Content = {Text = "胜场"},
+  PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content = {Text = "观战"},
   PanelText_UI_Pvp_Panel_Battle_Text_High_Content = {Text = "投降"},
   PanelText_UI_Pvp_Panel_Collection_Comment_Text_C_En_Content = {
     Text = "fdshsjfgjgf"
@@ -5835,6 +6051,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Formation_Text_C_Time_Content = {
     Text = "可通过特定途径获取"
   },
+  ["PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content"] = {
+    Text = "允许观战"
+  },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Award_Content = {
     Text = "胜场奖励"
   },
@@ -5890,6 +6109,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Panel_Main_1_Text_C_RotationMode_Score_Content = {Text = "积分"},
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Rule_Content = {
     Text = "规则说明"
+  },
+  PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content = {
+    Text = "观战校友"
   },
   PanelText_UI_Pvp_Panel_Main_1_Text_C_Speed_Content = {
     Text = "精准匹配"
@@ -5984,6 +6206,41 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Dan_Text_C_Streak_Content = {
     Text = "连胜加成"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content = {
+    Text = "综合走势"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_En_Content = {
+    Text = "fdshsjfgjgf"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content = {Text = "信息"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content = {
+    Text = "暂无记录"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content = {
+    Text = "预组走势"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content = {Text = "排名"},
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content = {
+    Text = "轮选走势"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content = {
+    Text = "规则说明"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content = {
+    Text = "*代表该对象近4周内至少一周的样本较少，数据可能不稳定，请谨慎参考"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content = {
+    Text = "当前登场率"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content = {
+    Text = "历史登场率"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content = {
+    Text = "当前胜率"
+  },
+  PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content = {
+    Text = "历史胜率"
   },
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Title_Content = {Text = "启灵"},
   PanelText_UI_Pvp_Popup_Enlightenment_Adjust_Text_C_Use_Content = {
@@ -6098,6 +6355,20 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Settle_Text_C_Succeed_Content = {
     Text = "战斗胜利"
   },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_En_Content = {
+    Text = "fdshsjfgjgf"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content = {Text = "观战"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content = {
+    Text = "暂无数据"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content = {
+    Text = "去其他地方看看吧"
+  },
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content = {Text = "刷新"},
+  PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content = {
+    Text = "相位对弈"
+  },
   PanelText_UI_Pvp_Popup_Tips2_Text_C_Highest_Content = {
     Text = "历史最高对弈积分："
   },
@@ -6119,6 +6390,12 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Popup_Tips_Text_C_Activity4_Content = {
     Text = "排行奖励"
   },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content = {
+    Text = "关注排行"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content = {
+    Text = "关注排行"
+  },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Award_Content = {Text = "奖励"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Big_Content = {
     Text = "守密人信息"
@@ -6134,13 +6411,10 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Grade_Content = {Text = "排名"},
   PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content = {
-    Text = "本赛季获胜一场即可在赛季结束时获得结算奖励。"
+    Text = "本赛季获胜一场即可在赛季结束时获得结算奖励"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_NoTask_Content = {
     Text = "暂无记录"
-  },
-  PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content = {
-    Text = "本赛季参与一场即可进入「赛季排行」。"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Rank_Pvp_Content = {
     Text = "预组模式"
@@ -6159,6 +6433,9 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Pvp_Popup_Tips_Text_C_Title_2_Content = {
     Text = "对弈头衔"
+  },
+  PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content = {
+    Text = "本赛季参与一场即可进入「赛季排行」"
   },
   PanelText_UI_Pvp_Popup_Tips_Text_Time_Content = {
     Text = "去其他地方看看吧"
@@ -6215,6 +6492,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Team_Main_Text_Name_Content = {
     Text = "快速编队"
   },
+  PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content = {
+    Text = "全部请离"
+  },
   PanelText_UI_Pvp_Tip_Comment_Text_C_Copy_Content = {Text = "复制"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Done_Content = {
     Text = "已关注我"
@@ -6229,6 +6509,11 @@ local Text_PanelText = readonly({
   PanelText_UI_Pvp_Tip_Comment_Text_C_Save_Content = {Text = "删除"},
   PanelText_UI_Pvp_Tip_Comment_Text_C_Title_Content = {
     Text = "评论详情"
+  },
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content = {Text = "取消"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content = {Text = "确定"},
+  PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content = {
+    Text = "回合选择"
   },
   PanelText_UI_Recharge_Courtesy_Item_Text_C_Additional_Content = {
     Text = "额外赠送"
@@ -6262,7 +6547,7 @@ local Text_PanelText = readonly({
     Text = "总计消耗"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content = {
-    Text = "可以选择移除无需购买的物品"
+    Text = "可以选择需要购买的物品"
   },
   PanelText_UI_Recharge_OnekeyPurchase_Text_C_Title_Content = {
     Text = "购买确认"
@@ -6319,7 +6604,7 @@ local Text_PanelText = readonly({
     Text = "联系客服"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content = {
-    Text = "*累计可获得300银芯结晶+3000银芯"
+    Text = "*累计可获得「银芯」×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Today_Content = {
     Text = "今天已领取"
@@ -6385,7 +6670,7 @@ local Text_PanelText = readonly({
     Text = "鞘内补给"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content = {
-    Text = "*累计可获得「银芯」× 300 +「银芯」× 6000"
+    Text = "*累计可获得「银芯」×6300"
   },
   PanelText_UI_Recharge_Panel_Main_Text_C_Title_Content = {
     Text = "弥萨格商店"
@@ -6826,7 +7111,7 @@ local Text_PanelText = readonly({
     Text = "暂无契合的助战唤醒体，建议调整「筛选唤醒体」"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content = {
-    Text = "可使用与你互相关注守密人的助战唤醒体出战"
+    Text = "可使用与你互相关注的守密人的助战唤醒体出战"
   },
   PanelText_UI_Social_Panel_HelpList_Text_C_Title_Content = {
     Text = "选择助战"
@@ -6929,6 +7214,9 @@ local Text_PanelText = readonly({
   PanelText_UI_Social_Popup_FriendlyInvite_Text_Title_Content = {
     Text = "友谊赛邀请"
   },
+  PanelText_UI_Social_Popup_Introduction_Text_C_AddEmoji_Content = {
+    Text = "添加表情"
+  },
   PanelText_UI_Social_Popup_Introduction_Text_C_Placeholder_Content = {
     Text = "请输入个人简介"
   },
@@ -6976,6 +7264,12 @@ local Text_PanelText = readonly({
   },
   PanelText_UI_Social_Popup_WatchList_Text_Tip_Content = {
     Text = "可查看近期新增的100名追随者"
+  },
+  PanelText_UI_Social_Tip_AddEmoji_Text_C_All_Content = {
+    Text = "全部表情"
+  },
+  PanelText_UI_Social_Tip_AddEmoji_Text_C_Recent_Content = {
+    Text = "最近使用"
   },
   PanelText_UI_Social_Tips_InviteBubble_Text_Name_Content = {Text = "友谊赛"},
   PanelText_UI_Story_Item_History_Text_Text_C_Choice_1_Content = {Text = "Choice."},

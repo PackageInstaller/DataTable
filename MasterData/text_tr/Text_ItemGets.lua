@@ -5,7 +5,7 @@ local Text_ItemGets = readonly({
   ItemGets_100584_Desc = {
     Text = "Düş Diyarı: Görüşürüz, Varolmayan Diyar"
   },
-  ItemGets_116329_Desc = {Text = "Etkinlik"},
+  ItemGets_116329_Desc = {Text = "Ödüller"},
   ItemGets_116337_Desc = {
     Text = "Ana Senaryo Normal 1-15"
   },
@@ -376,9 +376,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "Astral Hüküm: Normal 6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "Gezintiyi Tamamla - Geçici Metin"
-  },
   ItemGets_147550_Desc = {
     Text = "Gezintiyi Tamamla - Geçici Metin"
   },
@@ -387,6 +384,69 @@ local Text_ItemGets = readonly({
   },
   ItemGets_147803_Desc = {
     Text = "\"Ruh Geri Sarma Parçası\"nı parçala"
+  },
+  ItemGets_148891_Desc = {
+    Text = "Bilinç Dalışı - Beş Günlük Hikâye'yi Temizle"
+  },
+  ItemGets_151451_Desc = {
+    Text = "Astral Hüküm: Normal 7-2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "Astral Hüküm: Normal 7-6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "Astral Hüküm: Normal 7-12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "Astral Hüküm: Normal 7-13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "Astral Hüküm: Normal 7-7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "Astral Hüküm: Normal 7-9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "Astral Hüküm: Normal 7-17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "Ana Hikâye İlk Tamamlama - Astral Hüküm Bölüm 7"
+  },
+  ItemGets_151459_Desc = {
+    Text = "Astral Hüküm: Normal 7-5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "Astral Hüküm: Normal 7-14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "Astral Hüküm: Normal 7-16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "Astral Hüküm: Normal 7-10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "Astral Hüküm: Normal 7-8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "Astral Hüküm: Normal 7-3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "Astral Hüküm: Normal 7-15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "Astral Hüküm: Normal 7-4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "Astral Hüküm: Normal 7-11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "Astral Hüküm: Normal 7-1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "Psyche Deepdive: Bir Prensesin Günlükleri"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Discord Hesabını Bağla"
   },
   ItemGets_17853_Desc = {
     Text = "Gül Kuponu Avı"
@@ -494,7 +554,7 @@ local Text_ItemGets = readonly({
     Text = "Ana Hikâye Normal 6-3"
   },
   ItemGets_17889_Desc = {
-    Text = "Çark Sökme"
+    Text = "Tekerlek Sökümü"
   },
   ItemGets_17890_Desc = {
     Text = "Ana Senaryo İlk Geçiş: Bölüm 4"
@@ -632,7 +692,9 @@ local Text_ItemGets = readonly({
   ItemGets_17936_Desc = {
     Text = "Kılavuz: Görev Raporları"
   },
-  ItemGets_17937_Desc = {Text = "Müfredat"},
+  ItemGets_17937_Desc = {
+    Text = "Ders Kaydı"
+  },
   ItemGets_17938_Desc = {
     Text = "Ana Senaryo Yıldız Derecelendirmesi: Bölüm 3"
   },
@@ -934,7 +996,7 @@ local Text_ItemGets = readonly({
     Text = "Soruşturma"
   },
   ItemGets_22694_Desc = {
-    Text = "Işıksız Diyar"
+    Text = "Lightless Realm"
   },
   ItemGets_22695_Desc = {
     Text = "Perde Arası"
@@ -976,7 +1038,7 @@ local Text_ItemGets = readonly({
     Text = "Gizemli Hakimiyet"
   },
   ItemGets_38852_Desc = {
-    Text = "Wanda'nın Hazine Mahzeni"
+    Text = "Wanda'nın Hazine Sandığı"
   },
   ItemGets_38853_Desc = {
     Text = "Göldeki Şehir"

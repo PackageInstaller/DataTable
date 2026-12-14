@@ -59,8 +59,7 @@ function DungeonMockPanel:_BindView(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "DailyCopy_Start"
+    return LT.Text("DailyCopy_Start")
   end, nil, nil, nil)
 end
 

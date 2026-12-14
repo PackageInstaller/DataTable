@@ -199,7 +199,7 @@ local PanelText = readonly({
   },
   UI_Chapter_Item_Chapter_Small_Text_C_Tips = {
     ID = "UI_Chapter_Item_Chapter_Small_Text_C_Tips",
-    Content = "PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content|关卡进度"
+    Content = "PanelText_UI_Chapter_Item_Chapter_Small_Text_C_Tips_Content|普通进度"
   },
   UI_Chaper_Popup_Particulars_Text_C_Monster = {
     ID = "UI_Chaper_Popup_Particulars_Text_C_Monster",
@@ -875,7 +875,7 @@ local PanelText = readonly({
   },
   UI_Recharge_Panel_Main_Text_C_Tips = {
     ID = "UI_Recharge_Panel_Main_Text_C_Tips",
-    Content = "PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content|*累计可获得「银芯」× 300 +「银芯」× 6000"
+    Content = "PanelText_UI_Recharge_Panel_Main_Text_C_Tips_Content|*累计可获得「银芯」×6300"
   },
   UI_Recharge_Panel_Main_Text_C_Buy = {
     ID = "UI_Recharge_Panel_Main_Text_C_Buy",
@@ -5524,7 +5524,7 @@ local PanelText = readonly({
   },
   UI_Social_Panel_HelpList_Text_C_Time = {
     ID = "UI_Social_Panel_HelpList_Text_C_Time",
-    Content = "PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content|可使用与你互相关注守密人的助战唤醒体出战"
+    Content = "PanelText_UI_Social_Panel_HelpList_Text_C_Time_Content|可使用与你互相关注的守密人的助战唤醒体出战"
   },
   UI_Social_Panel_HelpList_Text_C_NoTask = {
     ID = "UI_Social_Panel_HelpList_Text_C_NoTask",
@@ -6522,7 +6522,7 @@ local PanelText = readonly({
   },
   UI_Pvp_Popup_Tips_Text_C_Hint = {
     ID = "UI_Pvp_Popup_Tips_Text_C_Hint",
-    Content = "PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content|本赛季获胜一场即可在赛季结束时获得结算奖励。"
+    Content = "PanelText_UI_Pvp_Popup_Tips_Text_C_Hint_Content|本赛季获胜一场即可在赛季结束时获得结算奖励"
   },
   UI_Events_Panel_TwentyFour_Text_C_Reward = {
     ID = "UI_Events_Panel_TwentyFour_Text_C_Reward",
@@ -6640,9 +6640,9 @@ local PanelText = readonly({
     ID = "UI_Pvp_Popup_Tips_Text_C_En",
     Content = "PanelText_UI_Pvp_Popup_Tips_Text_C_En_Content|fdshsjfgjgf"
   },
-  UI_Pvp_Popup_Tips_Text_C_RankTip = {
-    ID = "UI_Pvp_Popup_Tips_Text_C_RankTip",
-    Content = "PanelText_UI_Pvp_Popup_Tips_Text_C_RankTip_Content|本赛季参与一场即可进入「赛季排行」。"
+  UI_Pvp_Popup_Tips_Text_RankTip = {
+    ID = "UI_Pvp_Popup_Tips_Text_RankTip",
+    Content = "PanelText_UI_Pvp_Popup_Tips_Text_RankTip_Content|本赛季参与一场即可进入「赛季排行」"
   },
   UI_Pvp_Panel_Formation_Text_C_Empty_1 = {
     ID = "UI_Pvp_Panel_Formation_Text_C_Empty_1",
@@ -6678,7 +6678,7 @@ local PanelText = readonly({
   },
   UI_Chapter_Hard_Swich_Group_New_Text_C_Simple = {
     ID = "UI_Chapter_Hard_Swich_Group_New_Text_C_Simple",
-    Content = "PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content|简单"
+    Content = "PanelText_UI_Chapter_Hard_Swich_Group_New_Text_C_Simple_Content|普通"
   },
   UI_Chapter_Hard_Swich_Group_New_Text_C_Difficulty = {
     ID = "UI_Chapter_Hard_Swich_Group_New_Text_C_Difficulty",
@@ -7708,7 +7708,7 @@ local PanelText = readonly({
   },
   UI_Recharge_Panel_Main_Optimized_Text_C_Tips = {
     ID = "UI_Recharge_Panel_Main_Optimized_Text_C_Tips",
-    Content = "PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content|*累计可获得300银芯结晶+3000银芯"
+    Content = "PanelText_UI_Recharge_Panel_Main_Optimized_Text_C_Tips_Content|*累计可获得「银芯」×6300"
   },
   UI_Recharge_Panel_Main_Optimized_Text_C_Need = {
     ID = "UI_Recharge_Panel_Main_Optimized_Text_C_Need",
@@ -7728,7 +7728,7 @@ local PanelText = readonly({
   },
   UI_Recharge_OnekeyPurchase_Text_C_Tips = {
     ID = "UI_Recharge_OnekeyPurchase_Text_C_Tips",
-    Content = "PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content|可以选择移除无需购买的物品"
+    Content = "PanelText_UI_Recharge_OnekeyPurchase_Text_C_Tips_Content|可以选择需要购买的物品"
   },
   UI_Recharge_OnekeyPurchase_Text_C_Cost_Tips = {
     ID = "UI_Recharge_OnekeyPurchase_Text_C_Cost_Tips",
@@ -11658,7 +11658,7 @@ local PanelText = readonly({
   },
   UI_Passport_Money_Item_New_Text_C_Privilege_2 = {
     ID = "UI_Passport_Money_Item_New_Text_C_Privilege_2",
-    Content = "PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content|战斗回合\n回溯"
+    Content = "PanelText_UI_Passport_Money_Item_New_Text_C_Privilege_2_Content|战斗回溯\n不限次"
   },
   UI_Passport_Money_Item_New_Text_C_Privilege_3 = {
     ID = "UI_Passport_Money_Item_New_Text_C_Privilege_3",
@@ -13481,11 +13481,463 @@ local PanelText = readonly({
   },
   UI_Awaker_Popup_BindTrinket_Text_C_BindTip = {
     ID = "UI_Awaker_Popup_BindTrinket_Text_C_BindTip",
-    Content = "PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content|已被其他唤醒体装备或在编队/方案/助战中存在的密契被自动卸下"
+    Content = "PanelText_UI_Awaker_Popup_BindTrinket_Text_C_BindTip_Content|编队、密契方案或助战中已装备的密契，在结合后将自动卸下。"
   },
   UI_Awaker_Popup_Trinket_Bind_Text_C_Rule = {
     ID = "UI_Awaker_Popup_Trinket_Bind_Text_C_Rule",
     Content = "PanelText_UI_Awaker_Popup_Trinket_Bind_Text_C_Rule_Content|规则说明"
+  },
+  UI_Pvp_Popup_Tips_Text_C_Attention_Nor = {
+    ID = "UI_Pvp_Popup_Tips_Text_C_Attention_Nor",
+    Content = "PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Nor_Content|关注排行"
+  },
+  UI_Pvp_Popup_Tips_Text_C_Attention_Sel = {
+    ID = "UI_Pvp_Popup_Tips_Text_C_Attention_Sel",
+    Content = "PanelText_UI_Pvp_Popup_Tips_Text_C_Attention_Sel_Content|关注排行"
+  },
+  UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor = {
+    ID = "UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor",
+    Content = "PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Nor_Content|关注排行"
+  },
+  UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel = {
+    ID = "UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel",
+    Content = "PanelText_UI_Dungeons_Popup_List_Tip_Text_C_Btn_Attention_Sel_Content|关注排行"
+  },
+  UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor = {
+    ID = "UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor",
+    Content = "PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Nor_Content|赛季排行"
+  },
+  UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel = {
+    ID = "UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel",
+    Content = "PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Season_Sel_Content|赛季排行"
+  },
+  UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor = {
+    ID = "UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor",
+    Content = "PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Nor_Content|关注排行"
+  },
+  UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel = {
+    ID = "UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel",
+    Content = "PanelText_UI_Dungeons_Popup_AbyssRank_Text_C_Attention_Sel_Content|关注排行"
+  },
+  UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor = {
+    ID = "UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor",
+    Content = "PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Nor_Content|关注排行"
+  },
+  UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel = {
+    ID = "UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel",
+    Content = "PanelText_UI_Dungeons_Popup_RailWayRank_Text_C_Btn_Attention_Sel_Content|关注排行"
+  },
+  UI_Chaper_Popup_Particulars_View_Text_C_Simple = {
+    ID = "UI_Chaper_Popup_Particulars_View_Text_C_Simple",
+    Content = "PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Simple_Content|普通"
+  },
+  UI_Chaper_Popup_Particulars_View_Text_C_Difficulty = {
+    ID = "UI_Chaper_Popup_Particulars_View_Text_C_Difficulty",
+    Content = "PanelText_UI_Chaper_Popup_Particulars_View_Text_C_Difficulty_Content|困难"
+  },
+  UI_Chapter_Item_Chapter_Text_C_DifficultyProgress = {
+    ID = "UI_Chapter_Item_Chapter_Text_C_DifficultyProgress",
+    Content = "PanelText_UI_Chapter_Item_Chapter_Text_C_DifficultyProgress_Content|困难进度"
+  },
+  UI_Awaker_Item_Voice_Text_C_DownLoad = {
+    ID = "UI_Awaker_Item_Voice_Text_C_DownLoad",
+    Content = "PanelText_UI_Awaker_Item_Voice_Text_C_DownLoad_Content|下载音频"
+  },
+  UI_Common_Popup_ResourceDownload_Text_C_Title = {
+    ID = "UI_Common_Popup_ResourceDownload_Text_C_Title",
+    Content = "PanelText_UI_Common_Popup_ResourceDownload_Text_C_Title_Content|资源下载"
+  },
+  UI_Common_Popup_ResourceDownload_Text_C_Cancel = {
+    ID = "UI_Common_Popup_ResourceDownload_Text_C_Cancel",
+    Content = "PanelText_UI_Common_Popup_ResourceDownload_Text_C_Cancel_Content|退出"
+  },
+  UI_Common_Popup_ResourceDownload_Text_C_Confirm = {
+    ID = "UI_Common_Popup_ResourceDownload_Text_C_Confirm",
+    Content = "PanelText_UI_Common_Popup_ResourceDownload_Text_C_Confirm_Content|确认"
+  },
+  UI_Awaker_Item_Skill_Training_Text_C_CardAppearance = {
+    ID = "UI_Awaker_Item_Skill_Training_Text_C_CardAppearance",
+    Content = "PanelText_UI_Awaker_Item_Skill_Training_Text_C_CardAppearance_Content|卡牌外观"
+  },
+  UI_Awaker_Popup_CardAppearance_Text_C_Title = {
+    ID = "UI_Awaker_Popup_CardAppearance_Text_C_Title",
+    Content = "PanelText_UI_Awaker_Popup_CardAppearance_Text_C_Title_Content|卡牌外观"
+  },
+  UI_Awaker_Item_CardAppearance_Text_C_Select = {
+    ID = "UI_Awaker_Item_CardAppearance_Text_C_Select",
+    Content = "PanelText_UI_Awaker_Item_CardAppearance_Text_C_Select_Content|选择"
+  },
+  UI_Awaker_Item_CardAppearance_Text_C_Using = {
+    ID = "UI_Awaker_Item_CardAppearance_Text_C_Using",
+    Content = "PanelText_UI_Awaker_Item_CardAppearance_Text_C_Using_Content|使用中"
+  },
+  UI_Events_Panel_GenesisOgier_Text_C_Shop = {
+    ID = "UI_Events_Panel_GenesisOgier_Text_C_Shop",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_Text_C_Shop_Content|游商的背包"
+  },
+  UI_Events_Panel_GenesisOgier_Text_C_Reward = {
+    ID = "UI_Events_Panel_GenesisOgier_Text_C_Reward",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_Text_C_Reward_Content|成就奖励"
+  },
+  UI_Events_Panel_GenesisOgier_Text_C_Topic = {
+    ID = "UI_Events_Panel_GenesisOgier_Text_C_Topic",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_Text_C_Topic_Content|倘若荣光不复"
+  },
+  UI_Events_Panel_GenesisOgier_Text_C_Record = {
+    ID = "UI_Events_Panel_GenesisOgier_Text_C_Record",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_Text_C_Record_Content|意识潜游"
+  },
+  UI_Events_Panel_GenesisOgier_Text_C_RecordTip = {
+    ID = "UI_Events_Panel_GenesisOgier_Text_C_RecordTip",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_Text_C_RecordTip_Content|限时免费解锁"
+  },
+  UI_Events_Panel_GenesisOgier_Text_C_Challenge = {
+    ID = "UI_Events_Panel_GenesisOgier_Text_C_Challenge",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_Text_C_Challenge_Content|追寻圣杯之旅"
+  },
+  UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip = {
+    ID = "UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_Text_C_ChallengeTip_Content|玩法限时开放"
+  },
+  UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title = {
+    ID = "UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Title_Content|追寻圣杯之旅"
+  },
+  UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction = {
+    ID = "UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Introduction_Content|人们说，唯有最纯洁之人才能寻到那传奇的金杯。\n于是魔法师将身形隐于黑夜，从影子中发出低语。\n冲进羊群厮杀吧，刺穿风车巨人的眼吧。去吧，去吧。\n这是一场不知结果的旅途，因一切绝望与无义而起。血火与哀鸣自身后蔓延，直至远方。"
+  },
+  UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance = {
+    ID = "UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance",
+    Content = "PanelText_UI_Events_Panel_GenesisOgier_StageGroup_Text_C_Resonance_Content|共鸣"
+  },
+  UI_Chaper_Popup_ChapterStageAward_Text_C_Title = {
+    ID = "UI_Chaper_Popup_ChapterStageAward_Text_C_Title",
+    Content = "PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Title_Content|累计奖励"
+  },
+  UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey = {
+    ID = "UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey",
+    Content = "PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_OneKey_Content|一键领取"
+  },
+  UI_Chaper_Popup_ChapterStageAward_Text_C_Normal = {
+    ID = "UI_Chaper_Popup_ChapterStageAward_Text_C_Normal",
+    Content = "PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Normal_Content|普通"
+  },
+  UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty = {
+    ID = "UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty",
+    Content = "PanelText_UI_Chaper_Popup_ChapterStageAward_Text_C_Difficulty_Content|困难"
+  },
+  UI_Dungeous_Item_Popup_Award3_Text_C_Title = {
+    ID = "UI_Dungeous_Item_Popup_Award3_Text_C_Title",
+    Content = "PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_Title_Content|本关评分星级达"
+  },
+  UI_Dungeous_Item_Popup_Award3_Text_C_UnDone = {
+    ID = "UI_Dungeous_Item_Popup_Award3_Text_C_UnDone",
+    Content = "PanelText_UI_Dungeous_Item_Popup_Award3_Text_C_UnDone_Content|未达成"
+  },
+  UI_GuideNote_Panel_Task_Text_C_OneKey = {
+    ID = "UI_GuideNote_Panel_Task_Text_C_OneKey",
+    Content = "PanelText_UI_GuideNote_Panel_Task_Text_C_OneKey_Content|一键领取"
+  },
+  UI_GuideNote_Panel_Task_Text_C_Daily = {
+    ID = "UI_GuideNote_Panel_Task_Text_C_Daily",
+    Content = "PanelText_UI_GuideNote_Panel_Task_Text_C_Daily_Content|日常试训"
+  },
+  UI_GuideNote_Panel_Task_Text_C_Week = {
+    ID = "UI_GuideNote_Panel_Task_Text_C_Week",
+    Content = "PanelText_UI_GuideNote_Panel_Task_Text_C_Week_Content|周常试训"
+  },
+  UI_Common_Popup_ResourceGroupDownload_Text_C_Title = {
+    ID = "UI_Common_Popup_ResourceGroupDownload_Text_C_Title",
+    Content = "PanelText_UI_Common_Popup_ResourceGroupDownload_Text_C_Title_Content|资源下载"
+  },
+  UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title = {
+    ID = "UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title",
+    Content = "PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Title_Content|关卡成就"
+  },
+  UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey = {
+    ID = "UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey",
+    Content = "PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_OneKey_Content|一键领取"
+  },
+  UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal = {
+    ID = "UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal",
+    Content = "PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Normal_Content|普通"
+  },
+  UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty = {
+    ID = "UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty",
+    Content = "PanelText_UI_Chaper_Popup_ChapterStageAchieve_Text_C_Difficulty_Content|困难"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_Disable = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_Disable",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Disable_Content|不可更换"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_Other = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_Other",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other_Content|可更换其他唤醒体查看"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecWeapon_Content|推荐命轮"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTrinket_Content|推荐密契"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_TrinketBind_Content|密契结合"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_RecTeam_Content|推荐编队"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_NoRec_Content|暂无推荐"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_Rec = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_Rec",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Rec_Content|培养概况"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_Material = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_Material",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Material_Content|提升素材"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Weapon_Content|推荐命轮"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Trinket_Content|推荐密契"
+  },
+  UI_GuideNote_Panel_ResExploration_Text_C_All = {
+    ID = "UI_GuideNote_Panel_ResExploration_Text_C_All",
+    Content = "PanelText_UI_GuideNote_Panel_ResExploration_Text_C_All_Content|全部"
+  },
+  UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime = {
+    ID = "UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime",
+    Content = "PanelText_UI_GuideNote_Panel_ResExploration_Text_C_LimitedTime_Content|限时"
+  },
+  UI_GuideNote_Panel_ResExploration_Text_C_Permanent = {
+    ID = "UI_GuideNote_Panel_ResExploration_Text_C_Permanent",
+    Content = "PanelText_UI_GuideNote_Panel_ResExploration_Text_C_Permanent_Content|常驻"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_CommonMaterial_Content|通用材料"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_LevelMaterial_Content|等级材料"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_SkillMaterial_Content|技能材料"
+  },
+  UI_GuideNote_Item_Exploration_Text_C_Remain = {
+    ID = "UI_GuideNote_Item_Exploration_Text_C_Remain",
+    Content = "PanelText_UI_GuideNote_Item_Exploration_Text_C_Remain_Content|剩余"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_Full = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_Full",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Full_Content|素材已满足"
+  },
+  UI_GuideNote_Panel_AwakerStrength_Text_C_Other2 = {
+    ID = "UI_GuideNote_Panel_AwakerStrength_Text_C_Other2",
+    Content = "PanelText_UI_GuideNote_Panel_AwakerStrength_Text_C_Other2_Content|可更换其他唤醒体查看"
+  },
+  UI_GuideNote_Popup_MainResExploration_Text_C_Title = {
+    ID = "UI_GuideNote_Popup_MainResExploration_Text_C_Title",
+    Content = "PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Title_Content|调查行动"
+  },
+  UI_Community_Item_Platform_Text_C_BindAccount = {
+    ID = "UI_Community_Item_Platform_Text_C_BindAccount",
+    Content = "PanelText_UI_Community_Item_Platform_Text_C_BindAccount_Content|绑定账号"
+  },
+  UI_Pvp_Panel_Main_1_Text_C_Spectator = {
+    ID = "UI_Pvp_Panel_Main_1_Text_C_Spectator",
+    Content = "PanelText_UI_Pvp_Panel_Main_1_Text_C_Spectator_Content|观战校友"
+  },
+  ["UI_Pvp_Panel_Main_1_Text_C_Allow Spectators"] = {
+    ID = "UI_Pvp_Panel_Main_1_Text_C_Allow Spectators",
+    Content = "PanelText_UI_Pvp_Panel_Main_1_Text_C_Allow Spectators_Content|允许观战"
+  },
+  UI_Pvp_Item_Spectators_Text_C_Spectators = {
+    ID = "UI_Pvp_Item_Spectators_Text_C_Spectators",
+    Content = "PanelText_UI_Pvp_Item_Spectators_Text_C_Spectators_Content|观战"
+  },
+  UI_PVP_Panel_Rotation_Adjust_Text_C_Exit = {
+    ID = "UI_PVP_Panel_Rotation_Adjust_Text_C_Exit",
+    Content = "PanelText_UI_PVP_Panel_Rotation_Adjust_Text_C_Exit_Content|退出观战"
+  },
+  UI_PVP_Panel_TeamRotation_Text_C_Exit = {
+    ID = "UI_PVP_Panel_TeamRotation_Text_C_Exit",
+    Content = "PanelText_UI_PVP_Panel_TeamRotation_Text_C_Exit_Content|退出观战"
+  },
+  UI_Pvp_Popup_Spectators_Text_C_Title = {
+    ID = "UI_Pvp_Popup_Spectators_Text_C_Title",
+    Content = "PanelText_UI_Pvp_Popup_Spectators_Text_C_Title_Content|相位对弈"
+  },
+  UI_Pvp_Popup_Spectators_Text_C_Label = {
+    ID = "UI_Pvp_Popup_Spectators_Text_C_Label",
+    Content = "PanelText_UI_Pvp_Popup_Spectators_Text_C_Label_Content|观战"
+  },
+  UI_Pvp_Popup_Spectators_Text_C_Refresh = {
+    ID = "UI_Pvp_Popup_Spectators_Text_C_Refresh",
+    Content = "PanelText_UI_Pvp_Popup_Spectators_Text_C_Refresh_Content|刷新"
+  },
+  UI_Pvp_Popup_Spectators_Text_C_NoTask = {
+    ID = "UI_Pvp_Popup_Spectators_Text_C_NoTask",
+    Content = "PanelText_UI_Pvp_Popup_Spectators_Text_C_NoTask_Content|暂无数据"
+  },
+  UI_Pvp_Popup_Spectators_Text_C_Other = {
+    ID = "UI_Pvp_Popup_Spectators_Text_C_Other",
+    Content = "PanelText_UI_Pvp_Popup_Spectators_Text_C_Other_Content|去其他地方看看吧"
+  },
+  UI_Pvp_Popup_Spectators_Text_C_En = {
+    ID = "UI_Pvp_Popup_Spectators_Text_C_En",
+    Content = "PanelText_UI_Pvp_Popup_Spectators_Text_C_En_Content|fdshsjfgjgf"
+  },
+  UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove = {
+    ID = "UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove",
+    Content = "PanelText_UI_Pvp_Tip_BattleSpectators_Text_C_AllRemove_Content|全部请离"
+  },
+  UI_Pvp_Tip_PlaybackRound_Text_C_Title = {
+    ID = "UI_Pvp_Tip_PlaybackRound_Text_C_Title",
+    Content = "PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Title_Content|回合选择"
+  },
+  UI_Pvp_Tip_PlaybackRound_Text_C_Cancel = {
+    ID = "UI_Pvp_Tip_PlaybackRound_Text_C_Cancel",
+    Content = "PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Cancel_Content|取消"
+  },
+  UI_Pvp_Tip_PlaybackRound_Text_C_Sure = {
+    ID = "UI_Pvp_Tip_PlaybackRound_Text_C_Sure",
+    Content = "PanelText_UI_Pvp_Tip_PlaybackRound_Text_C_Sure_Content|确定"
+  },
+  UI_Events_Panel_Vivian_Text_C_Shop = {
+    ID = "UI_Events_Panel_Vivian_Text_C_Shop",
+    Content = "PanelText_UI_Events_Panel_Vivian_Text_C_Shop_Content|魔药坩埚"
+  },
+  UI_Events_Panel_Vivian_Text_C_Reward = {
+    ID = "UI_Events_Panel_Vivian_Text_C_Reward",
+    Content = "PanelText_UI_Events_Panel_Vivian_Text_C_Reward_Content|成就奖励"
+  },
+  UI_Events_Panel_Vivian_Text_C_Topic = {
+    ID = "UI_Events_Panel_Vivian_Text_C_Topic",
+    Content = "PanelText_UI_Events_Panel_Vivian_Text_C_Topic_Content|今夜无人生还"
+  },
+  UI_Events_Panel_Vivian_Text_C_Record = {
+    ID = "UI_Events_Panel_Vivian_Text_C_Record",
+    Content = "PanelText_UI_Events_Panel_Vivian_Text_C_Record_Content|意识潜游"
+  },
+  UI_Events_Panel_Vivian_Text_C_RecordTip = {
+    ID = "UI_Events_Panel_Vivian_Text_C_RecordTip",
+    Content = "PanelText_UI_Events_Panel_Vivian_Text_C_RecordTip_Content|限时免费解锁"
+  },
+  UI_Events_Panel_Vivian_Text_C_Challenge = {
+    ID = "UI_Events_Panel_Vivian_Text_C_Challenge",
+    Content = "PanelText_UI_Events_Panel_Vivian_Text_C_Challenge_Content|月黑风高杀人夜"
+  },
+  UI_Events_Panel_Vivian_Text_C_ChallengeTip = {
+    ID = "UI_Events_Panel_Vivian_Text_C_ChallengeTip",
+    Content = "PanelText_UI_Events_Panel_Vivian_Text_C_ChallengeTip_Content|玩法限时开放"
+  },
+  UI_Events_Panel_Vivian_StageGroup_Text_C_Title = {
+    ID = "UI_Events_Panel_Vivian_StageGroup_Text_C_Title",
+    Content = "PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Title_Content|月黑风高杀人夜"
+  },
+  UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction = {
+    ID = "UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction",
+    Content = "PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Introduction_Content|入座吧，亲爱的朋友们，血月在召唤。\n召唤一场静谧的杀戮，一场无声的灭亡。"
+  },
+  UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance = {
+    ID = "UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance",
+    Content = "PanelText_UI_Events_Panel_Vivian_StageGroup_Text_C_Resonance_Content|共鸣"
+  },
+  UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr = {
+    ID = "UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr",
+    Content = "PanelText_UI_Awaker_Item_Trinket_Refinement_Text_C_Rec_Attr_Content|推荐属性"
+  },
+  UI_Battle_Panel_Star_Text_C_Auto = {
+    ID = "UI_Battle_Panel_Star_Text_C_Auto",
+    Content = "PanelText_UI_Battle_Panel_Star_Text_C_Auto_Content|AUTO"
+  },
+  UI_Battle_Panel_Star_Text_C_Auto_Nor = {
+    ID = "UI_Battle_Panel_Star_Text_C_Auto_Nor",
+    Content = "PanelText_UI_Battle_Panel_Star_Text_C_Auto_Nor_Content|AUTO"
+  },
+  UI_Battle_Panel_Star_Text_C_Auto_Dis = {
+    ID = "UI_Battle_Panel_Star_Text_C_Auto_Dis",
+    Content = "PanelText_UI_Battle_Panel_Star_Text_C_Auto_Dis_Content|AUTO"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_All = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_All",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_All_Content|综合走势"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_Pvp = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_Pvp",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Pvp_Content|预组走势"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_RotationMode = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_RotationMode",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_RotationMode_Content|轮选走势"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_Rule = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_Rule",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rule_Content|规则说明"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_Rank = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_Rank",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Rank_Content|排名"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_Info = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_Info",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Info_Content|信息"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_Current_Content|当前胜率"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_WinRate_History_Content|历史胜率"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_Current_Content|当前登场率"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_UseRate_History_Content|历史登场率"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_NoTask = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_NoTask",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_NoTask_Content|暂无记录"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_En = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_En",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_En_Content|fdshsjfgjgf"
+  },
+  UI_Pvp_Popup_DataStatistics_Text_C_Tip = {
+    ID = "UI_Pvp_Popup_DataStatistics_Text_C_Tip",
+    Content = "PanelText_UI_Pvp_Popup_DataStatistics_Text_C_Tip_Content|*代表该对象近4周内至少一周的样本较少，数据可能不稳定，请谨慎参考"
+  },
+  UI_Common_Tip_AwakerDetail_Text_C_Introduce = {
+    ID = "UI_Common_Tip_AwakerDetail_Text_C_Introduce",
+    Content = "PanelText_UI_Common_Tip_AwakerDetail_Text_C_Introduce_Content|能力介绍"
+  },
+  UI_Common_Tip_AwakerDetail_Text_C_Wake = {
+    ID = "UI_Common_Tip_AwakerDetail_Text_C_Wake",
+    Content = "PanelText_UI_Common_Tip_AwakerDetail_Text_C_Wake_Content|前往唤醒"
+  },
+  UI_GuideNote_Popup_MainResExploration_Text_C_NoTask = {
+    ID = "UI_GuideNote_Popup_MainResExploration_Text_C_NoTask",
+    Content = "PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_NoTask_Content|已归档完成"
+  },
+  UI_GuideNote_Popup_MainResExploration_Text_C_Remain = {
+    ID = "UI_GuideNote_Popup_MainResExploration_Text_C_Remain",
+    Content = "PanelText_UI_GuideNote_Popup_MainResExploration_Text_C_Remain_Content|尚未完成内容剩余奖励"
   }
 })
 return PanelText

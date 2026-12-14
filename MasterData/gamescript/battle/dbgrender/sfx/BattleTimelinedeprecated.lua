@@ -14,8 +14,7 @@ function BattleTimelinedeprecated.Preload(assetPath, poolRoot)
 end
 
 function BattleTimelinedeprecated.Get(assetPath)
-  do return Pool.GetWithTag, BattleTimelinedeprecated, assetPath end
-  return Pool.GetWithTag, BattleTimelinedeprecated, assetPath, bg.battleScene.factoryLayer
+  return Pool.GetWithTag(BattleTimelinedeprecated, assetPath, bg.battleScene.factoryLayer)
 end
 
 function BattleTimelinedeprecated.Clear(assetPath)

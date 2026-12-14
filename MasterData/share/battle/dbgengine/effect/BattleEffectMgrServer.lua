@@ -100,11 +100,9 @@ function BattleEffectMgrServer:RunRootEffect()
     return
   end
   if self.rootEffect:TryDoEffect() then
-    do return self.rootEffect.XpcallDoEffect end
-    return self.rootEffect.XpcallDoEffect, self.rootEffect
+    return self.rootEffect:XpcallDoEffect()
   else
-    do return self.rootEffect.EffectEnd end
-    return self.rootEffect.EffectEnd, self.rootEffect
+    return self.rootEffect:EffectEnd()
   end
 end
 
@@ -203,8 +201,7 @@ function BattleEffectMgrServer:OnConfirm(msgData)
   if self.runningEffect.uid ~= msgData.effectUid then
     return
   end
-  do return self.runningEffect.OnConfirm, self.runningEffect end
-  return self.runningEffect.OnConfirm, self.runningEffect, msgData
+  return self.runningEffect:OnConfirm(msgData)
 end
 
 function BattleEffectMgrServer:OnSelectTargets(msgData)
@@ -212,8 +209,7 @@ function BattleEffectMgrServer:OnSelectTargets(msgData)
     return
   end
   print("OnSelectTargets", self.runningEffect.uid, msgData.effectUid)
-  do return self.runningEffect.OnSelectTargets, self.runningEffect end
-  return self.runningEffect.OnSelectTargets, self.runningEffect, msgData, msgData.effectUid
+  return self.runningEffect:OnSelectTargets(msgData)
 end
 
 function BattleEffectMgrServer:OnCancelSelectTargets(msgData)

@@ -23,28 +23,23 @@ function AwakerSpecialSkillListItem:OnBind(binder)
 end
 
 function AwakerSpecialSkillListItem:_GetSkillQualityFrame()
-  do return self.model.GetSpecialSkillOwnerQualityFrame, self.model end
-  return self.model.GetSpecialSkillOwnerQualityFrame, self.model, self.data.tid
+  return self.model:GetSpecialSkillOwnerQualityFrame(self.data.tid)
 end
 
 function AwakerSpecialSkillListItem:_GetSkillIcon()
-  do return self.model.GetSpecialSkillAwakerIcon, self.model end
-  return self.model.GetSpecialSkillAwakerIcon, self.model, self.data.tid
+  return self.model:GetSpecialSkillAwakerIcon(self.data.tid)
 end
 
 function AwakerSpecialSkillListItem:_GetOwnerName()
-  do return self.model.GetOwnerName, self.model end
-  return self.model.GetOwnerName, self.model, self.data.tid
+  return self.model:GetOwnerName(self.data.tid)
 end
 
 function AwakerSpecialSkillListItem:_GetSkillTitle()
-  do return self.model.GetSpecialSkillTitle, self.model end
-  return self.model.GetSpecialSkillTitle, self.model, self.data.tid
+  return self.model:GetSpecialSkillTitle(self.data.tid)
 end
 
 function AwakerSpecialSkillListItem:_GetSkillDesc()
-  do return self.model.GetSpecialSkillDesc, self.model end
-  return self.model.GetSpecialSkillDesc, self.model, self.data.tid
+  return self.model:GetSpecialSkillDesc(self.data.tid)
 end
 
 function AwakerSpecialSkillListItem:_NotActiveGroupVisible()

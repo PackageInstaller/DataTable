@@ -158,8 +158,7 @@ end
 
 function M.get_group(group_id)
   if _chat_impl_instance then
-    do return _chat_impl_instance.get_group_cache, _chat_impl_instance end
-    return _chat_impl_instance.get_group_cache, _chat_impl_instance, group_id, nil, nil, nil, nil, nil, nil, nil
+    return _chat_impl_instance:get_group_cache(group_id)
   end
   chat_log.call_api(chat_log_util.header(), TAG, "get_group", chat_log.LOG_LEVEL.LOW, {}, group_id)
   if not group_id then

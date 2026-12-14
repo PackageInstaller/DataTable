@@ -15,11 +15,9 @@ function CopiesSettleItem:OnBind(binder)
     if self.awardType.value == CopiesData.ItemAwardType.First then
       return DT.TipConfig[1000].Text
     elseif self.awardType.value == CopiesData.ItemAwardType.Loot then
-      do return LT.Text end
-      return LT.Text, "CopiesAccount_05"
+      return LT.Text("CopiesAccount_05")
     elseif self.awardType.value == CopiesData.ItemAwardType.Extra then
-      do return LT.Text end
-      return LT.Text, "CopiesAccount_06"
+      return LT.Text("CopiesAccount_06")
     end
     return ""
   end)

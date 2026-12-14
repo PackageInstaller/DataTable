@@ -24,20 +24,17 @@ function MainShopEnergyMonthCardItem:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Countdown_1, function()
     local endTs = MainShopDataUtils.GetEnergyMonthCardTs()
-    do return LT.Textf, "EnergyMonthCardCountDownDesc", MainShopDataUtils.GetMonthCardRemainDays(endTs) end
-    return LT.Textf, "EnergyMonthCardCountDownDesc", MainShopDataUtils.GetMonthCardRemainDays(endTs)
+    return LT.Textf("EnergyMonthCardCountDownDesc", MainShopDataUtils.GetMonthCardRemainDays(endTs))
   end)
   binder:BindToVisible(self.ui.Image_Countdown_1, function()
     local state = MainShopDataUtils.GetEnergyMonthCardState()
     return state == CommonDefine.MonthCardState.InEffect
   end)
   binder:BindToText(self.ui.Text_Name, function()
-    do return LT.Text end
-    return LT.Text, self.itemCfg.Name
+    return LT.Text(self.itemCfg.Name)
   end)
   binder:BindToText(self.ui.Text_Price, function()
-    do return LT.Text end
-    return LT.Text, self.price
+    return LT.Text(self.price)
   end)
   binder:BindToTextColor(self.ui.Text_Price, function()
     local totalCurrency = ItemDataUtils.GetItemNum(self.costItemTid) or 0
@@ -48,16 +45,14 @@ function MainShopEnergyMonthCardItem:OnBind(binder)
     end
   end)
   binder:BindToImage(self.ui.Image_Currency_Icon, function()
-    do return ItemDataUtils.GetIcon end
-    return ItemDataUtils.GetIcon, self.costItemTid
+    return ItemDataUtils.GetIcon(self.costItemTid)
   end, false)
   binder:BindZ1Button(self.ui.Image_Quality, System.fn(self, self.OnBtnBuyClick))
   binder:BindToVisible(self.ui.Red_Dot, function()
     return true
   end)
   binder:BindComponent(RedDotComponent(self.ui.Red_Dot, CommonDefine.RedDotType.TextNew, function()
-    do return RedPointDataUtils.GetRedPointState end
-    return RedPointDataUtils.GetRedPointState, RedPointDataUtils.RedType.EnergyCardExpire
+    return RedPointDataUtils.GetRedPointState(RedPointDataUtils.RedType.EnergyCardExpire)
   end))
   binder:BindToVisible(self.ui.Text_Remainder, function()
     return false

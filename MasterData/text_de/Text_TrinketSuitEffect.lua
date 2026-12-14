@@ -7,7 +7,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Kritischer Schaden +7,2%"
   },
   TrinketSuitEffect_18335_SuitEffectDesc_2 = {
-    Text = "Die Gruppe ist einzigartig: Zu Beginn der Runde, wenn die Gesamtheit des Lebens des Gegners über 75% liegt, erhält der Ausrüster temporär +35% kritische Rate und kritischen Schaden"
+    Text = "<TeamUnique:Die Gruppe ist einzigartig>: Zu Beginn der Runde, wenn die Gesamtheit des Lebens des Gegners über 75% liegt, erhält der Ausrüster temporär +35% kritische Rate und kritischen Schaden"
   },
   TrinketSuitEffect_18336_Name = {
     Text = "Ringgedicht (unvollständig)"
@@ -25,7 +25,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Reichsbeherrschung +12"
   },
   TrinketSuitEffect_18337_SuitEffectDesc_2 = {
-    Text = "Team Unique: Beim Kampfbeginn erhältst du eine Stärke von 12% der Angriffskraft des Ausrüsters. Wenn das aktuelle Reich Aequor ist, ändert sich der Effekt zu: „Zu Beginn jeder Runde gibt es (50+0,25*Reichsbeherrschung des Teams)% Chance, 1 Schicht Tentakelansammlung zu erhalten. Bei über 100% können mehrere Schichten erhalten werden, die Wahrscheinlichkeit verdoppelt sich im Anführer Kampf.“"
+    Text = "<TeamUnique:Team Unique>: Zu Kampfbeginn erhält der Ausrüster STÄ in Höhe von 12 % seines eigenen ANG. Wenn das aktuelle Reich Aequor ist, erhält er stattdessen folgenden Effekt: „Zu Beginn jedes Zugs besteht eine Chance von (50 + 0.25 × Reichsbeherrschung des Teams) %, 1 Stapelung von Tentakelansammlung zu erhalten. Wenn diese Chance 100 % überschreitet, können mehrere Stapelungen erhalten werden. Diese Chance wird im Anführer Kampf verdoppelt.\""
   },
   TrinketSuitEffect_18338_Name = {
     Text = "Fluchkaninchen"
@@ -50,7 +50,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Schwarze Stempel fallen +3,6%"
   },
   TrinketSuitEffect_18340_SuitEffectDesc_2 = {
-    Text = "Die Gruppe ist einzigartig. Zu Beginn der Erkundung wird bis zu 100% Widerstand gegen den Tod abgezogen. Für jeden abgezogenen 1% Widerstand gegen den Tod erhöht sich der durch den Ausrüster verursachte Wahnsinn um 0,15%"
+    Text = "<TeamUnique:Die Gruppe ist einzigartig>. Zu Beginn der Erkundung wird bis zu 100% Widerstand gegen den Tod abgezogen. Für jeden abgezogenen 1% Widerstand gegen den Tod erhöht sich der durch den Ausrüster verursachte Wahnsinn um 0,15%"
   },
   TrinketSuitEffect_18341_Name = {
     Text = "Scharlachrotes Pochen"
@@ -104,7 +104,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Wahnsinnsaufladungsstufe +2.4"
   },
   TrinketSuitEffect_18346_SuitEffectDesc_2 = {
-    Text = "Einzigartig im Team: Zu Beginn der Erkundung erhält der Ausrüster 35 Punkte Aelius. Nach der Nutzung von Aelius erhält der Ausrüster am Ende jeder Runde in diesem Kampf 2 Punkte Aelius, dieser Effekt kann bis zu 3 Mal gestapelt werden"
+    Text = "Einzigartig im <TeamUnique:Team>: Zu Beginn der Erkundung erhält der Ausrüster 35 Punkte Aelius. Nach der Nutzung von Aelius erhält der Ausrüster am Ende jeder Runde in diesem Kampf 2 Punkte Aelius, dieser Effekt kann bis zu 3 Mal gestapelt werden"
   },
   TrinketSuitEffect_18347_Name = {
     Text = "Lebensentzug"
@@ -122,7 +122,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Starker Schaden +4.8%"
   },
   TrinketSuitEffect_18348_SuitEffectDesc_2 = {
-    Text = "Die Gruppe ist einzigartig. Erhalt des schwarzen Siegels -8 am Ende des Kampfes, bei Kampfbeginn wird der originale Kopie der nicht-angreifenden Verteidigungs-Befehlskarte des Ausrüsters in den Ziehstapel gemischt, maximal 1 pro Art"
+    Text = "<TeamUnique:Die Gruppe ist einzigartig>. Erhalt des schwarzen Siegels -8 am Ende des Kampfes, bei Kampfbeginn wird der originale Kopie der nicht-angreifenden Verteidigungs-Befehlskarte des Ausrüsters in den Ziehstapel gemischt, maximal 1 pro Art"
   },
   TrinketSuitEffect_18349_Name = {
     Text = "süße Schnecke"
@@ -131,7 +131,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Todeswiderstand +16,8%"
   },
   TrinketSuitEffect_18349_SuitEffectDesc_2 = {
-    Text = "Team Unique. Nach der Verwendung von „Vernichtung“, wenn man sich in dieser Runde im Zustand des „Ruhigen Meeres“ befindet, erhöhen sich die Schild- und Heilungseffekte des Ausrüsters in dieser Runde um 30 %."
+    Text = "<TeamUnique:Team Unique>. Nach der Verwendung von „Vernichtung“, wenn man sich in dieser Runde im Zustand des „Ruhigen Meeres“ befindet, erhöhen sich die Schild- und Heilungseffekte des Ausrüsters in dieser Runde um 30 %."
   },
   TrinketSuitEffect_18350_Name = {
     Text = "Theaterkatze (Unvollständig)"
@@ -149,7 +149,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Wahnsinnsaufladungsstufe +2.4"
   },
   TrinketSuitEffect_18351_SuitEffectDesc_2 = {
-    Text = "Die Gruppe ist einzigartig. Die Obergrenze der s-Energie und der Verbrauch von Bande +200, die kritische Rate, der kritische Schaden, der Schild und die Wiederherstellung von Leben beim Exaltieren des Ausrüsters erhöhen sich um 30%"
+    Text = "<TeamUnique:Die Gruppe ist einzigartig>. Die Obergrenze der s-Energie und der Verbrauch von Bande +200, die kritische Rate, der kritische Schaden, der Schild und die Wiederherstellung von Leben beim Exaltieren des Ausrüsters erhöhen sich um 30%"
   },
   TrinketSuitEffect_18352_Name = {
     Text = "Verzerrte Zwillinge·Weiß"
@@ -185,7 +185,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Silberschlüsselaufladungsgrad +7.2"
   },
   TrinketSuitEffect_18355_SuitEffectDesc_2 = {
-    Text = "Team-Einzigartig: Nach dem Freisetzen der Bande regeneriert der Ausrüster 12% seines Lebens, wobei der Effekt mit dem Verlust an Leben ansteigt, maximal bis zu 24% seines Lebens"
+    Text = "<TeamUnique:Team>-Einzigartig: Nach dem Freisetzen der Bande regeneriert der Ausrüster 12% seines Lebens, wobei der Effekt mit dem Verlust an Leben ansteigt, maximal bis zu 24% seines Lebens"
   },
   TrinketSuitEffect_18356_Name = {
     Text = "Steppenwolf"
@@ -219,7 +219,7 @@ local Text_TrinketSuitEffect = readonly({
     Text = "Kritische Rate +4.8%"
   },
   TrinketSuitEffect_18359_SuitEffectDesc_2 = {
-    Text = "Team Unique. Nach dem ersten Verbrauch von Embryo pro Runde erhält der Ausrüster für jeden vorhandenen Tentakel 10% vorübergehenden kritischen Schaden."
+    Text = "<TeamUnique:Team Unique>. Nach dem ersten Verbrauch von Embryo pro Runde erhält der Ausrüster für jeden vorhandenen Tentakel 10% vorübergehenden kritischen Schaden."
   },
   TrinketSuitEffect_18360_Name = {
     Text = "Flüstern des Begräbnisplatzes"

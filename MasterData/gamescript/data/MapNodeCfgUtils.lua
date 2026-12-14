@@ -22,8 +22,7 @@ function MapNodeCfgUtils.ParseEffectField(mapNodeTid)
   if not parseFunc then
     return nil
   end
-  do return parseFunc end
-  return parseFunc, mapNodeCfg.Effect2
+  return parseFunc(mapNodeCfg.Effect2)
 end
 
 function MapNodeCfgUtils.ParseSpecialShopEffectField(fieldEffect)

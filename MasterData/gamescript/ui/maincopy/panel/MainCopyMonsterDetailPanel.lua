@@ -27,8 +27,7 @@ function MainCopyMonsterDetailPanel:OnBind(binder)
     end
   end)
   binder:BindToText(self.ui.Text_Monster_Name, function()
-    do return CopyDataUtils.GetMonsterName, self.monsterTid.value end
-    return CopyDataUtils.GetMonsterName, self.monsterTid.value, self.stageId
+    return CopyDataUtils.GetMonsterName(self.monsterTid.value, self.stageId)
   end)
   binder:BindToText(self.ui.Text_Details, function()
     local monsterCfg = CopyDataUtils.GetMonsterConfig(self.monsterTid.value) or {}
@@ -37,8 +36,7 @@ function MainCopyMonsterDetailPanel:OnBind(binder)
   binder:BindToRaw(function(_, stateList)
     self:OnMonsterStateChange(stateList or {})
   end, function()
-    do return CopyDataUtils.GetMonsterStateComputeList, self.stageId end
-    return CopyDataUtils.GetMonsterStateComputeList, self.stageId, self.monsterTid.value
+    return CopyDataUtils.GetMonsterStateComputeList(self.stageId, self.monsterTid.value)
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Monster, function()
     return self.monsters

@@ -86,7 +86,7 @@ function RoleFloatingText:InitFloat(text, icon, parent, position, freeCallback, 
   self.root.transform:SetParent(parent, false)
   if binder then
     binder:CheckUpdatePanelResource(self.root, DataCenter.gameData.CurrTextLanguage)
-    binder:LoadAllLangFont(self.ui.Text)
+    binder:UpdateAllLangFont(self.ui.Text)
   end
   self.root:SetActive(true)
   if not awakerUid then

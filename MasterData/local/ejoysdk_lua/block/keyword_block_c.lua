@@ -18,8 +18,7 @@ local function ch_list_to_str(list)
   for i = 1, #list do
     ret[i] = utf8.char(list[i])
   end
-  do return table.concat end
-  return table.concat, ret, 1, nil, utf8.char(list[i]), list[i]
+  return table.concat(ret)
 end
 
 local function replace_block(list, st, ed, block_char)
@@ -42,8 +41,7 @@ function KeywordBlockC:clean()
 end
 
 function KeywordBlockC:is_empty()
-  do return end
-  return ckeyword.is_empty
+  return ckeyword.is_empty()
 end
 
 function KeywordBlockC:is_contain_keyword(str)
@@ -74,8 +72,7 @@ function KeywordBlockC:is_contain_keyword(str)
 end
 
 function KeywordBlockC:size()
-  do return end
-  return ckeyword.size
+  return ckeyword.size()
 end
 
 function KeywordBlockC:replace_keyword(str, block_char)
@@ -112,8 +109,7 @@ function KeywordBlockC:replace_keyword(str, block_char)
   if ckeyword.is_end(node) then
     replace_block(list, st, #list, block_char)
   end
-  do return ch_list_to_str end
-  return ch_list_to_str, list, st, #list, block_char, i - 1, block_char
+  return ch_list_to_str(list)
 end
 
 return KeywordBlockC

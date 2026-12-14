@@ -46,14 +46,6 @@ function PvPTeamBuildDataUtils.OpenPvPTeamBuildMainPanel()
   UIManager.Instance:Reopen(Urls.PvPTeamBuildMainPanel)
 end
 
-function PvPTeamBuildDataUtils.OpenPvPTeamSingleBuildPanel(model, type, idx)
-  UIManager.Instance:Reopen(Urls.PvPTeamSingleBuildPanel, model, type, idx)
-end
-
-function PvPTeamBuildDataUtils.OpenPvPTeamMultiBuildPanel(model)
-  UIManager.Instance:Reopen(Urls.PvPTeamMultiBuildPanel, model)
-end
-
 function PvPTeamBuildDataUtils.ReqOnChooseTeam(teamIdx, callback)
   PvPTeamBuildDataUtils.SetLastChooseTeam(teamIdx)
   EventMgr.Instance.OpenReqMask:Dispatch()
@@ -194,39 +186,24 @@ function PvPTeamBuildDataUtils.SetLastChooseTeam(num)
   PVPTeamBuildData.lastChooseTeam = num
 end
 
-function PvPTeamBuildDataUtils.CheckSchoolConflict(tid, effectSchoolId)
-  local awakerCfg = DT.AwakerConfig[PvpCollectCfgUtils.GetAwakerTidByCollectTid(tid)]
-  if not awakerCfg then
-    return false
-  end
-  local schoolCfg = DT.SchoolConfig[awakerCfg.School]
-  local notChaos = schoolCfg.NameEn ~= CommonDefine.SchoolType.Chaos
-  local notMatchSchool = effectSchoolId and awakerCfg.School ~= effectSchoolId
-  local notEffectChaosSchool = effectSchoolId and DT.SchoolConfig[effectSchoolId].NameEn ~= CommonDefine.SchoolType.Chaos
-  return notMatchSchool and notEffectChaosSchool and notChaos
-end
-
 function PvPTeamBuildDataUtils.CheckPositionConflict(tid, chosenPositionTids)
   local awakerCfg = AwakerDataUtils.GetAwakerConfig(PvpCollectCfgUtils.GetAwakerTidByCollectTid(tid))
   if not awakerCfg then
     return false
   end
   local positionTid = PvpCollectCfgUtils.GetCollectAwakerPvpPosition(tid)
-  do return table.contains, chosenPositionTids end
-  return table.contains, chosenPositionTids, positionTid
+  return table.contains(chosenPositionTids, positionTid)
 end
 
 function PvPTeamBuildDataUtils.PasteTeamFromClipboard()
   local shareCode = StrUtils.PasteFromClipboard()
   print("-------------teamShareCode", shareCode)
   if not string.contains(shareCode, "@@") then
-    do return end
-    return PvPTeamBuildDataUtils.AlertPasterTeamError, shareCode, "@@", nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return PvPTeamBuildDataUtils.AlertPasterTeamError()
   end
   shareCode = string.match(shareCode, "@@(.-)@@")
   if not shareCode then
-    do return end
-    return PvPTeamBuildDataUtils.AlertPasterTeamError, shareCode, "@@(.-)@@", nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return PvPTeamBuildDataUtils.AlertPasterTeamError()
   end
   local awakerTids = {}
   local weaponTids = {}
@@ -243,8 +220,7 @@ function PvPTeamBuildDataUtils.PasteTeamFromClipboard()
     local codeNumber
     local step = 1
     if not TeamShareUtils.IsValidCode(code) then
-      do return end
-      return PvPTeamBuildDataUtils.AlertPasterTeamError, code, i, i
+      return PvPTeamBuildDataUtils.AlertPasterTeamError()
     end
     if not TeamShareUtils.IsMultipleCode(code) then
       codeNumber = TeamShareUtils.CodeToNumber(code)
@@ -257,26 +233,22 @@ function PvPTeamBuildDataUtils.PasteTeamFromClipboard()
     end
     local tid = 0 == codeNumber and 0 or collectKeys[codeNumber]
     if not codeNumber then
-      do return end
-      return PvPTeamBuildDataUtils.AlertPasterTeamError, code, i
+      return PvPTeamBuildDataUtils.AlertPasterTeamError()
     end
     if #awakerTids < CommonDefine.PvpTeamImportAwakerCount then
       table.insert(awakerTids, tid)
       if 0 ~= tid and PvpCollectCfgUtils.GetCollectionType(tid) ~= CommonDefine.PVPCollectionType.Awaker then
-        do return end
-        return PvPTeamBuildDataUtils.AlertPasterTeamError, CommonDefine.PVPCollectionType.Awaker, tid
+        return PvPTeamBuildDataUtils.AlertPasterTeamError()
       end
     elseif #weaponTids < CommonDefine.PvpTeamImportWeaponCount then
       table.insert(weaponTids, tid)
       if 0 ~= tid and PvpCollectCfgUtils.GetCollectionType(tid) ~= CommonDefine.PVPCollectionType.Weapon then
-        do return end
-        return PvPTeamBuildDataUtils.AlertPasterTeamError, CommonDefine.PVPCollectionType.Weapon, tid
+        return PvPTeamBuildDataUtils.AlertPasterTeamError()
       end
     else
       table.insert(keeperSkillTids, tid)
       if 0 ~= tid and PvpCollectCfgUtils.GetCollectionType(tid) ~= CommonDefine.PVPCollectionType.KeeperSkill then
-        do return end
-        return PvPTeamBuildDataUtils.AlertPasterTeamError, CommonDefine.PVPCollectionType.KeeperSkill, tid
+        return PvPTeamBuildDataUtils.AlertPasterTeamError()
       end
     end
     loopIndex = loopIndex + step
@@ -309,8 +281,7 @@ function PvPTeamBuildDataUtils.GetTeamShareContentByTeamIdx(teamIdx)
   local weaponTids = teamData.weaponList
   local keeperSkillTids = teamData.keeperSkillList
   local teamName = teamData.name
-  do return PvPTeamBuildDataUtils.GetTeamShareContent, awakerTids, weaponTids, keeperSkillTids end
-  return PvPTeamBuildDataUtils.GetTeamShareContent, awakerTids, weaponTids, keeperSkillTids, teamName
+  return PvPTeamBuildDataUtils.GetTeamShareContent(awakerTids, weaponTids, keeperSkillTids, teamName)
 end
 
 function PvPTeamBuildDataUtils.GetTeamShareCode(awakerTids, weaponTids, keeperSkillTids)
@@ -329,8 +300,7 @@ function PvPTeamBuildDataUtils.GetTeamShareCode(awakerTids, weaponTids, keeperSk
     end
   end
   local code = table.concat(tidList, "")
-  do return string.format, "@@%s@@" end
-  return string.format, "@@%s@@", code, keeperSkillTids or {}, nil, ipairs(list)
+  return string.format("@@%s@@", code)
 end
 
 function PvPTeamBuildDataUtils.GetTeamShareContent(awakerTids, weaponTids, keeperSkillTids, teamName)

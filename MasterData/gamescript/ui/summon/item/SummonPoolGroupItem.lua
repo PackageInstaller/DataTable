@@ -145,8 +145,7 @@ function SummonGroupItem:OnBind(binder)
     binder:SetActive(self.ui.Image_Pool, poolIcon)
     binder:SetImage(self.ui.Image_Pool, poolIcon)
     binder:BindToVisible(self.ui.Group_Got, function()
-      do return SummonDataUtils.CheckPoolIsSummonOut end
-      return SummonDataUtils.CheckPoolIsSummonOut, self.poolTid
+      return SummonDataUtils.CheckPoolIsSummonOut(self.poolTid)
     end)
   else
     binder:SetActive(self.ui.Group_Awaker, true)
@@ -184,8 +183,7 @@ function SummonGroupItem:OnBind(binder)
   end)
   if isLuckyBagPool then
     self.binder:BindToText(self.ui.Text_C_Recommend, function()
-      do return LT.Text end
-      return LT.Text, "LuckyBagRedDotText"
+      return LT.Text("LuckyBagRedDotText")
     end)
   end
 end
@@ -209,8 +207,7 @@ function SummonGroupItem:GetAwakerHead()
   local detailItemTid = self:GetDetailItemTid()
   local itemCfg = ItemDataUtils.GetItemConfig(detailItemTid) or {}
   if itemCfg.Type == cd.ItemType.AwakerItem and itemCfg.SpParam and itemCfg.SpParam[1] then
-    do return AwakerDataUtils.GetAwakerDefaultBust end
-    return AwakerDataUtils.GetAwakerDefaultBust, itemCfg.SpParam[1]
+    return AwakerDataUtils.GetAwakerDefaultBust(itemCfg.SpParam[1])
   end
 end
 
@@ -218,8 +215,7 @@ function SummonGroupItem:GetWeaponIcon()
   local detailItemTid = self:GetDetailItemTid()
   local itemType = detailItemTid and ItemDataUtils.GetItemConfigByField("Type", detailItemTid)
   if itemType == cd.ItemType.Weapon then
-    do return ItemDataUtils.GetSpIcon end
-    return ItemDataUtils.GetSpIcon, detailItemTid
+    return ItemDataUtils.GetSpIcon(detailItemTid)
   end
 end
 

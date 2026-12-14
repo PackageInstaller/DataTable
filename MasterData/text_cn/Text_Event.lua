@@ -1856,7 +1856,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_125869_Desc = {
-    Text = "「现在，你已经拥有它了。」\n黑猫蹭了蹭你的小腿，很快消失不见。\n在它们消失之处，一份礼物在等待着你。"
+    Text = "「现在，你已经拥有它了。」\n黑猫蹭了蹭你的小腿，很快消失不见。\n在它消失之处，一份礼物在等待着你。"
   },
   Event_125869_Name = {
     Text = "初见赠礼"
@@ -1865,7 +1865,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_125870_Desc = {
-    Text = "「现在，你已经拥有它了。」\n黑猫蹭了蹭你的小腿，很快消失不见。\n在它们消失之处，一份礼物在等待着你。"
+    Text = "「现在，你已经拥有它了。」\n黑猫蹭了蹭你的小腿，很快消失不见。\n在它消失之处，一份礼物在等待着你。"
   },
   Event_125870_Name = {
     Text = "初见赠礼"
@@ -3313,7 +3313,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_142118_Desc = {
-    Text = "商人接过了你递来的物品，对着月光翻来覆去地看，眼睛都快要瞪出来。你等了许久，他才裂开嘴角，从包里掏出一个生锈的铁盒。「来拆拆看吧，这可是时下最流行的盲盒。」\n你打开了它，却发现里面只有些许不尽如人意的黑色印记。商人搓了搓手，满眼歉疚地表示可以再试一次。"
+    Text = "商人接过了你递来的物品，对着月光翻来覆去地看，眼睛都快要瞪出来。你等了许久，他才咧开嘴角，从包里掏出一个生锈的铁盒。「来拆拆看吧，这可是时下最流行的盲盒。」\n你打开了它，却发现里面只有些许不尽如人意的黑色印记。商人搓了搓手，满眼歉疚地表示可以再试一次。"
   },
   Event_142118_Name = {
     Text = "褴褛行商"
@@ -3322,7 +3322,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_142119_Desc = {
-    Text = "商人接过了你递来的物品，对着月光翻来覆去地看，眼睛都快要瞪出来。你等了许久，他才裂开嘴角，从包里掏出一个生锈的铁盒。「来拆拆看吧，这可是时下最流行的盲盒。」\n你打开了它，里面躺着某样东西。"
+    Text = "商人接过了你递来的物品，对着月光翻来覆去地看，眼睛都快要瞪出来。你等了许久，他才咧开嘴角，从包里掏出一个生锈的铁盒。「来拆拆看吧，这可是时下最流行的盲盒。」\n你打开了它，里面躺着某样东西。"
   },
   Event_142119_Name = {
     Text = "褴褛行商"
@@ -3690,7 +3690,7 @@ local Text_Event = readonly({
     Text = "温柔的沉没"
   },
   Event_146267_ChoiceDesc1 = {
-    Text = "【离开】获得白银造物「(RelicConfig.Arg1)」"
+    Text = "【离开】获得造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
   },
   Event_146267_Desc = {
     Text = "「还给我，还给我，那是我的力量！」\n山在哭叫，山在哀嚎。\n山无法承受，它曾拥有的一切被剥夺殆尽。"
@@ -4087,7 +4087,7 @@ local Text_Event = readonly({
     Text = "巴甫洛夫反射"
   },
   Event_146312_ChoiceDesc1 = {
-    Text = "【离开】感染「(Skill.Arg1)」，获得50黑印"
+    Text = "【离开】获得造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
   },
   Event_146312_Desc = {
     Text = "「饿啊，饿啊。」\n山在哭叫，山在哀嚎。\n山无法承受，它的腹内空空。"
@@ -4307,7 +4307,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_146335_Desc = {
-    Text = "它俯身向你，鼻尖几乎触到你的额头，它的深情陶醉，像是嗅着一块蜜糖。\n那些翻涌不安的情绪被舔食得干干净净。\n它心满意足地哼鸣着退开，眼底翻涌起妖冶的光。\n你的心口空了一块，却又诡异地……轻松了不少。"
+    Text = "它俯身向你，鼻尖几乎触到你的额头，它的神情陶醉，像是嗅着一块蜜糖。\n那些翻涌不安的情绪被舔食得干干净净。\n它心满意足地哼鸣着退开，眼底翻涌起妖冶的光。\n你的心口空了一块，却又诡异地……轻松了不少。"
   },
   Event_146335_Name = {Text = "贪食者"},
   Event_146336_ChoiceDesc1 = {
@@ -4372,7 +4372,7 @@ local Text_Event = readonly({
     Text = "荒诞的公平"
   },
   Event_146342_ChoiceDesc1 = {
-    Text = "【离开】感染「(Skill.Arg1)」，获得50黑印"
+    Text = "【离开】获得造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
   },
   Event_146342_Desc = {
     Text = "「我还不能死去！」\n山在哭叫，山在哀嚎。\n山无法承受，它因贪婪而失去了明天的可能。"
@@ -4384,7 +4384,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_146343_Desc = {
-    Text = "你俯下身去，直至面颊与冰面相接。\n彻骨的寒冷从皮肤渗入骨髓，你忍不住打了个哆嗦。\n难以辩明的存在在封冻的冰层下缓慢翻滚，是水流或是某种生物？\n无论是哪一者，都与你的旅程无关。"
+    Text = "你俯下身去，直至面颊与冰面相接。\n彻骨的寒冷从皮肤渗入骨髓，你忍不住打了个哆嗦。\n难以辨明的存在在封冻的冰层下缓慢翻滚，是水流或是某种生物？\n无论是哪一者，都与你的旅程无关。"
   },
   Event_146343_Name = {
     Text = "湖底倒影"
@@ -4397,6 +4397,1411 @@ local Text_Event = readonly({
   },
   Event_148532_Name = {
     Text = "上现蜃景"
+  },
+  Event_151112_ChoiceDesc1 = {
+    Text = "【接受】获得3选1白银造物"
+  },
+  Event_151112_ChoiceDesc2 = {
+    Text = "【逃离】获得白银造物「(RelicConfig.Arg1)」「(RelicConfig.Arg2)」，感染两次「(Skill.Arg3)」"
+  },
+  Event_151112_Desc = {
+    Text = "哒哒，哒哒……鞋跟与木板碰撞，发出愉悦的脆响。\n两个穿着学生制服的木偶正在舞台上跳舞。忽然，他们停下了舞步，转身向你伸出手来。"
+  },
+  Event_151112_Name = {Text = "三人舞"},
+  Event_151113_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151113_Desc = {
+    Text = "提笔瞬间，信纸在密境中燃烧，烟灰簌簌落在手中，\n回过神来时，有什么东西随着信纸一同消散了。"
+  },
+  Event_151113_Name = {
+    Text = "单向倾诉"
+  },
+  Event_151114_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151114_Desc = {
+    Text = "蛮力无法破解命运，但或许智慧可以？\n你仔细观察着这张网，试图从中窥视出一些命运的轨迹……"
+  },
+  Event_151114_Name = {
+    Text = "缚命之网"
+  },
+  Event_151115_ChoiceDesc1 = {
+    Text = "【山恐惧饥饿】"
+  },
+  Event_151115_ChoiceDesc2 = {
+    Text = "【山恐惧失去】"
+  },
+  Event_151115_ChoiceDesc3 = {
+    Text = "【山恐惧死亡】"
+  },
+  Event_151115_Desc = {
+    Text = "你行走于山的身躯。\n山的颤抖暴露了它的秘密。\n山的贪婪，决定了山的恐惧。"
+  },
+  Event_151115_Name = {
+    Text = "山的秘密"
+  },
+  Event_151116_ChoiceDesc1 = {
+    Text = "【喂食老鼠】获得白银造物「(RelicConfig.Arg1)」，选择感染1次症状"
+  },
+  Event_151116_ChoiceDesc2 = {
+    Text = "【驱赶老鼠】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151116_ChoiceDesc3 = {
+    Text = "【无视老鼠】获得25黑印"
+  },
+  Event_151116_Desc = {
+    Text = "这艘船上的一切，都在轮回。\n那些在船上讨生活的，令人厌恶且长满肮脏绒毛的小东西们自然也无法避免这样的命运。\n一次又一次轮回中，它们吃所能看到的一切，却仍无法满足。\n「好……饿啊……」\n成群的老鼠们发出病态又刺耳的尖啸。\n一次次轮回令它们饥饿难忍，它们必须吃些什么。\n立刻，马上！"
+  },
+  Event_151116_Name = {
+    Text = "饥饿的鼠群"
+  },
+  Event_151117_ChoiceDesc1 = {
+    Text = "【拥抱疼痛】获得白银造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151117_ChoiceDesc2 = {
+    Text = "【拒绝疼痛】获得黄金造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」以及「(Skill.Arg3)」"
+  },
+  Event_151117_ChoiceDesc3 = {
+    Text = "【无视疼痛】获得25黑印"
+  },
+  Event_151117_Desc = {
+    Text = "疼痛有如顽石，植根于脑海。扩散开来的苦楚像是藤蔓，缠绕着每一寸神经，扭曲着你的意识。"
+  },
+  Event_151117_Name = {
+    Text = "肉体苦痛"
+  },
+  Event_151118_ChoiceDesc1 = {
+    Text = "【收件人：∞】感染「(Skill.Arg1)」"
+  },
+  Event_151118_ChoiceDesc2 = {
+    Text = "【收件人：自己】删除1张卡牌"
+  },
+  Event_151118_ChoiceDesc3 = {
+    Text = "【收件人：老师】获得25黑印"
+  },
+  Event_151118_Desc = {
+    Text = "祂给了密境行者一个机会：一个向未知连通的机会。\n几张残破的纸，一台逸散着油墨的打字机，与一个未知的、单向的收件人。\n意志或许能决定你的信息能传达向何方……"
+  },
+  Event_151118_Name = {
+    Text = "单向倾诉"
+  },
+  Event_151119_ChoiceDesc1 = {
+    Text = "【离开】获得白银造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151119_Desc = {
+    Text = "「狡猾……而正确的回答。」\n声音的主人对这个回答颇感兴趣，一个银色的物件被甩出水面。\n「记住，一切都有代价。」"
+  },
+  Event_151119_Name = {
+    Text = "界外之音"
+  },
+  Event_151120_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151120_Desc = {
+    Text = "膨胀，收缩，一触即发。"
+  },
+  Event_151120_Name = {
+    Text = "星月之音"
+  },
+  Event_151121_ChoiceDesc1 = {
+    Text = "【坠入螺旋】向螺旋的尽头眺望"
+  },
+  Event_151121_ChoiceDesc2 = {
+    Text = "【抽身离开】获得25黑印"
+  },
+  Event_151121_Desc = {
+    Text = "舷窗外已经看不见海面了。\n玻璃映照出你苍白的脸，而在你的瞳孔中，「你」也凝视着舷窗。\n现实与密境重叠、交织，最终扭曲成交错的多重螺旋。"
+  },
+  Event_151121_Name = {
+    Text = "螺旋深渊"
+  },
+  Event_151122_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151122_Desc = {
+    Text = "你不断抚摸这些焦躁不安的手，试图让它们安静下来。\n不一会儿，你的世界便彻底清净了。\n爱总是能获得回报。"
+  },
+  Event_151122_Name = {
+    Text = "黯色沼泽"
+  },
+  Event_151123_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151123_Desc = {
+    Text = "「无趣。」女声打了一个慵懒的哈欠。\n「带上你的力量，去俱乐部参加搏击去吧。」"
+  },
+  Event_151123_Name = {
+    Text = "命运之锁"
+  },
+  Event_151124_ChoiceDesc1 = {
+    Text = "【离开】获得25黑印，感染「(Skill.Arg1)」"
+  },
+  Event_151124_Desc = {
+    Text = "「你们人类再没有别的答案了吗？」\n声音的主人发出不耐的低吼，整个空间随之震颤。\n「贪婪且无知……这便是我厌倦你们的原因了。」"
+  },
+  Event_151124_Name = {
+    Text = "界外之音"
+  },
+  Event_151125_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151125_Desc = {
+    Text = "你沉入了黏稠的液体。\n尽管你极力挣动，却只是越陷越深。\n你无法独自逃离这片泥沼。"
+  },
+  Event_151125_Name = {
+    Text = "沉入深渊"
+  },
+  Event_151126_ChoiceDesc1 = {
+    Text = "【放任指针】获得黄金造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151126_ChoiceDesc2 = {
+    Text = "【摁住指针】获得黄金造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151126_ChoiceDesc3 = {
+    Text = "【离开】获得50黑印"
+  },
+  Event_151126_Desc = {
+    Text = "咔擦，咔嚓，咔——\n宿命的指针寸寸拨动，机括的弹响声冷漠挪移着，向那个你绝对不愿看到的方向狂奔而去。"
+  },
+  Event_151126_Name = {
+    Text = "针端之外"
+  },
+  Event_151127_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151127_Desc = {
+    Text = "你注意到一只与众不同的手。它细嫩、白皙，从始至终都表现得很平静。\n更重要的是——你认出来了，那是你自己的手。\n你轻轻握住了它。\n那只手也回握住你的。你感受到刺骨的寒冷与虚无，随后沼泽便消失了。"
+  },
+  Event_151127_Name = {
+    Text = "黯色沼泽"
+  },
+  Event_151128_ChoiceDesc1 = {
+    Text = "【与她讨论】删除1张指令卡，获得Arg1黑印"
+  },
+  Event_151128_ChoiceDesc2 = {
+    Text = "【沉默不语】"
+  },
+  Event_151128_Desc = {
+    Text = "「壮烈的结局是多么真实，可我们的现实已如此凄惨，就连在故事里，我们也无法给她一个美好的归宿吗……」\n剧作者闭目沉思。她对这个结局并不满意。"
+  },
+  Event_151128_Name = {
+    Text = "剧作的结局"
+  },
+  Event_151129_ChoiceDesc1 = {
+    Text = "【离开】获得造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151129_Desc = {
+    Text = "机械被拆解，真相被揭露。\n鼎沸人生消弭于无形之中，留给你真相大白的满足。"
+  },
+  Event_151129_Name = {Text = "牌算"},
+  Event_151130_ChoiceDesc1 = {
+    Text = "【投于炉火】删除1张卡牌"
+  },
+  Event_151130_ChoiceDesc2 = {
+    Text = "【尝试解读】获得「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151130_Desc = {
+    Text = "你的意识在无边的黑雾中浮沉，穿梭于无数生者与亡者的精神图景。\n在梦中，神奇的打字机中吐出一段陌生的诗句。这又是谁的故事？\n它刻印在未知来历的纸上，扭曲的字迹仿佛是清醒的醉酒者手写而成。\n你被梦中的无法言喻的冲动驱使，拿起那张纸，油墨在炉火的光影之间跳跃。"
+  },
+  Event_151130_Name = {
+    Text = "梦的启示"
+  },
+  Event_151131_ChoiceDesc1 = {
+    Text = "【回瞪】获得黄金造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151131_ChoiceDesc2 = {
+    Text = "【撕裂幕布】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151131_Desc = {
+    Text = "幕布张开无数扭曲的巨眼。\n潜匿在眼瞳之后的巨物流露出异常的饥渴，蠢蠢欲动。"
+  },
+  Event_151131_Name = {
+    Text = "魔术之眼"
+  },
+  Event_151132_ChoiceDesc1 = {
+    Text = "【守护的力量】获得白银造物「(RelicConfig.Arg1)」"
+  },
+  Event_151132_ChoiceDesc2 = {
+    Text = "【逃离的自由】随机1张卡牌获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151132_ChoiceDesc3 = {
+    Text = "【拒绝回答】获得50黑印"
+  },
+  Event_151132_Desc = {
+    Text = "午夜假面的酒精爬进你的脑袋，如同锁链般束缚住你。顺着冰冷的链条，年轻女性的声音在你脑海中萦绕。\n「告诉我，亲爱的。你想要的命运，究竟是什么？」"
+  },
+  Event_151132_Name = {
+    Text = "命运之锁"
+  },
+  Event_151133_ChoiceDesc1 = {
+    Text = "【另辟蹊径】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151133_ChoiceDesc2 = {
+    Text = "【任其存在】随机3张指令卡获得刻印：「(EnchantConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151133_Desc = {
+    Text = "「驱使灵魂，你需要引领亡者走到尽头。」\n伴随着杜勒赛因的话语，你如有明悟。\n并不是知识，也不是记忆——那东西更像是一种重量，从你的眼眶摄入，像洪水一样灌入你的大脑。\n你的情绪似乎不再属于此时此地，它退开，显露出一处宇宙疏忽的缝隙。\n你所能感知的一切，就在那里停止，像走到了一条路的最末端。"
+  },
+  Event_151133_Name = {
+    Text = "灵魂尽头"
+  },
+  Event_151134_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151134_Desc = {
+    Text = "奇怪的是，明明是未曾学习的言语，但你仿佛明白了其中的含义。\n诗句中写满了对亲人的思念，这份思念跨越生与死，在你的梦中得以传递。\n你隐约地在诗的末尾辨认出字迹——\n是「赛琳涅」。"
+  },
+  Event_151134_Name = {
+    Text = "梦的启示"
+  },
+  Event_151135_ChoiceDesc1 = {
+    Text = "【注视光芒】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151135_ChoiceDesc2 = {
+    Text = "【触碰胸口】选择觉醒1名唤醒体，感染「(Skill.Arg1)」"
+  },
+  Event_151135_ChoiceDesc3 = {
+    Text = "【继续奔跑】获得25黑印"
+  },
+  Event_151135_Desc = {
+    Text = "你心中迷茫，只能拼命奔跑，无暇思考许多。\n忽然，你感到胸口空落落。\n你低头看去，原本心脏的位置出现了一团钥匙形状的光芒。\n那光芒越来越亮，逐渐蔓延到你的全身。\n你看到自己化为了一颗星星。\n你忽然明白，或许这就是你一直以来的使命。"
+  },
+  Event_151135_Name = {Text = "窥视"},
+  Event_151136_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151136_Desc = {
+    Text = "「守密人，如果没有办法坚持了，请不要一个人忍受痛苦。」\n你不会逃避疼痛，它们是浮光掠影的生命的一部分。\n你不会躲避夜晚的阴影，因为你不怕被其中的黑暗吞噬。"
+  },
+  Event_151136_Name = {
+    Text = "肉体苦痛"
+  },
+  Event_151137_ChoiceDesc1 = {
+    Text = "【离开】获得造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151137_Desc = {
+    Text = "「还给我，还给我，那是我的力量！」\n山在哭叫，山在哀嚎。\n山无法承受，它曾拥有的一切被剥夺殆尽。"
+  },
+  Event_151137_Name = {
+    Text = "山的秘密"
+  },
+  Event_151138_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151138_Desc = {
+    Text = "「胆小。」女声丝毫不掩饰她笑声中的嘲弄。\n「走吧，走得越远越好。」"
+  },
+  Event_151138_Name = {
+    Text = "命运之锁"
+  },
+  Event_151139_ChoiceDesc1 = {
+    Text = "【抬头】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151139_ChoiceDesc2 = {
+    Text = "【离开】获得25黑印"
+  },
+  Event_151139_Desc = {
+    Text = "嘈杂的声音短暂地消失了。街头的人群陷入沉默，抬头望向天空。"
+  },
+  Event_151139_Name = {Text = "仰望"},
+  Event_151140_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151140_Desc = {
+    Text = "好奇驱使着你，将视线探向了显影池。\n那些图像浸泡在殷红药水中，而那浑身有着漆黑污渍的罪人，赫然有着与你相同的脸庞。"
+  },
+  Event_151140_Name = {Text = "忘却"},
+  Event_151141_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151141_Desc = {
+    Text = "她说的或许没错，那就是你，是你内心深处最隐晦最肮脏的想法。\n每个人都是自私的，你从未如他人所想的那样高尚。\n你品尝着那卑劣的痛苦。你知道过去的已经过去，而你的救赎就在前方。"
+  },
+  Event_151141_Name = {
+    Text = "苦痛蔓延"
+  },
+  Event_151142_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151142_Desc = {
+    Text = "相遇，离开，擦肩而过。"
+  },
+  Event_151142_Name = {
+    Text = "星月之音"
+  },
+  Event_151143_ChoiceDesc1 = {
+    Text = "【聆听月亮】感染「(Skill.Arg1)」"
+  },
+  Event_151143_ChoiceDesc2 = {
+    Text = "【聆听矮星】感染「(Skill.Arg1)」"
+  },
+  Event_151143_ChoiceDesc3 = {
+    Text = "【聆听流星】失去25黑印"
+  },
+  Event_151143_Desc = {
+    Text = "热烈，明亮，永不落幕。"
+  },
+  Event_151143_Name = {
+    Text = "星月之音"
+  },
+  Event_151144_ChoiceDesc1 = {
+    Text = "【继续坠落】感染「(Skill.Arg1)」，是否继续下坠"
+  },
+  Event_151144_ChoiceDesc2 = {
+    Text = "【抽身离开】获得25黑印"
+  },
+  Event_151144_Desc = {
+    Text = "「你」邀请着你。\n在螺旋的深处，过去与未来的「你」向你送上了来自不同维度的「赠礼」。"
+  },
+  Event_151144_Name = {
+    Text = "螺旋深渊"
+  },
+  Event_151145_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151145_Desc = {
+    Text = "你将自己的意识包裹起来，从而隔绝了未知的诱惑。\n你在灵魂的尽头迷失，只看到了自己。\n果然，身为活人的你无法拥有食尸鬼的能力。"
+  },
+  Event_151145_Name = {
+    Text = "灵魂尽头"
+  },
+  Event_151146_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151146_Desc = {
+    Text = "信纸消散在密境中的瞬间，你听见了温和而虚弱的关心。\n「在这种境况下能想起我，是我身为老师的荣幸。\n不过，我上次行走于密境中，已经是太久太久前的事情。如今的我，只能帮到你这些……」"
+  },
+  Event_151146_Name = {
+    Text = "单向倾诉"
+  },
+  Event_151147_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151147_Desc = {
+    Text = "「真是可惜，你的谨慎让你错失了知道真相的唯一机会。」\n它叹息着，无声溃散。"
+  },
+  Event_151147_Name = {
+    Text = "深度记忆"
+  },
+  Event_151148_ChoiceDesc1 = {
+    Text = "【是孟菲斯仪式镜】"
+  },
+  Event_151148_ChoiceDesc2 = {
+    Text = "【是定向罗盘】"
+  },
+  Event_151148_ChoiceDesc3 = {
+    Text = "【我没有掉东西】"
+  },
+  Event_151148_Desc = {
+    Text = "「跨越维度的先行者啊。」\n\n耳畔传来苍老的声音，似来自史前，似穿越万古。\n\n在极度紧张中，你听见那个声音问出了一个有些耳熟的问题。\n\n「你掉的，这个圆圆的，能让你在回合开始抽牌的东西是什么呢？」"
+  },
+  Event_151148_Name = {
+    Text = "界外之音"
+  },
+  Event_151149_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151149_Desc = {
+    Text = "你环顾着那些目光，向它们挥手致意。\n很快，你便会将故事的高潮赐予它们。"
+  },
+  Event_151149_Name = {Text = "观众"},
+  Event_151150_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151150_Desc = {
+    Text = "你转过身去，尝试忘记身后那些眼睛。但你发现自己的身体似乎难以像往常那样控制。\n你知道，那些凝望的目光，你永远无法逃离。"
+  },
+  Event_151150_Name = {Text = "观众"},
+  Event_151151_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151151_Desc = {
+    Text = "银色光幕在眼前闪过，一阵沉闷的风带走了所有声音。"
+  },
+  Event_151151_Name = {
+    Text = "无妄之念"
+  },
+  Event_151152_ChoiceDesc1 = {
+    Text = "【剪断绳子】感染「(Skill.Arg1)」，获得诅咒造物「(RelicConfig.Arg2)」"
+  },
+  Event_151152_ChoiceDesc2 = {
+    Text = "【替他松绑】感染两次「(Skill.Arg1)」，获得白银造物「(RelicConfig.Arg2)」以及「(RelicConfig.Arg3)」"
+  },
+  Event_151152_ChoiceDesc3 = {
+    Text = "【助他解脱】获得白银造物「(RelicConfig.Arg1)」"
+  },
+  Event_151152_Desc = {
+    Text = "「有人说，无尽的欲望是使人前进的动力。」\n「但当这欲望强大到不可忽视，不可斩断时，我却只觉得这来自自身的欲望，化为了困住我的牢笼。」\n黑暗中传来了有气无力的声音，你看不见对方的面容，只见到一双被捆缚的双手。\n「这些欲望以我的恐惧、懦弱、希望、痛苦为食，又反过来增进了我的欲望。」\n那有气无力的声音，发出最后的哀求。\n「我愿意献出一切！好心人，拯救我……或者给予我解脱……」"
+  },
+  Event_151152_Name = {
+    Text = "缠缚之欲"
+  },
+  Event_151153_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151153_Desc = {
+    Text = "信纸消散在密境中的瞬间，你听见了一声冷淡的叹息。\n「如果你在考试不合格时，也能这么积极寻求帮助就好了。」"
+  },
+  Event_151153_Name = {
+    Text = "单向倾诉"
+  },
+  Event_151154_ChoiceDesc1 = {
+    Text = "【随悲伤离去】复制卡牌，如果复制症状卡，获得75黑印"
+  },
+  Event_151154_ChoiceDesc2 = {
+    Text = "【随愤怒离去】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151154_Desc = {
+    Text = "液体从瞳孔喷涌而出，冰冷而汹涌地带走了部分灵魂。"
+  },
+  Event_151154_Name = {
+    Text = "冥滩之泪"
+  },
+  Event_151155_ChoiceDesc1 = {
+    Text = "【收件人：教务处】获得白银造物「(RelicConfig.Arg1)」"
+  },
+  Event_151155_ChoiceDesc2 = {
+    Text = "【收件人：搭档】获得白银造物「(RelicConfig.Arg1)」"
+  },
+  Event_151155_Desc = {
+    Text = "在写下收件人的刹那，信纸升腾起浓烟。无形的手穿越虚空，强硬地从你手中夺走了信纸——\n伴随一阵类似咀嚼的声响，身体倏地沉重了下来。\n但手中的造物告诉你，此行也并非全无收获。"
+  },
+  Event_151155_Name = {
+    Text = "单向倾诉"
+  },
+  Event_151156_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151156_Desc = {
+    Text = "在对方发动攻击的刹那，你立刻展开了回击。\n你明智地辨明了他们真正的面目，这本就是一群亮出獠牙的野兽。\n你幸运地胜利了。\n现在努力逃亡吧，千万不要被他们抓到。"
+  },
+  Event_151156_Name = {
+    Text = "沉入深渊"
+  },
+  Event_151157_ChoiceDesc1 = {
+    Text = "【离开】获得造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151157_Desc = {
+    Text = "「饿啊，饿啊。」\n山在哭叫，山在哀嚎。\n山无法承受，它的腹内空空。"
+  },
+  Event_151157_Name = {
+    Text = "山的秘密"
+  },
+  Event_151158_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151158_Desc = {
+    Text = "你尽力靠近它，认真地倾听它。\n蝴蝶扇动翅膀，离开了你的掌心。\n你什么也没有听见。"
+  },
+  Event_151158_Name = {
+    Text = "蝴蝶的小憩"
+  },
+  Event_151159_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151159_Desc = {
+    Text = "诡辩永远无法干扰你，你清晰地知道自己正走在一条什么样的道路，知道自己的终点是在何方。\n荆棘在你的体内消散。你踏上道路，一如往日。"
+  },
+  Event_151159_Name = {
+    Text = "苦痛蔓延"
+  },
+  Event_151160_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151160_Desc = {
+    Text = "你摆好姿势，站在相机面前。端正，好奇，投入，如同一位真正的观众。\n咕嘟——\n相机按下快门，黑色的粘浆从机身里炸开，喷溅在整座舞台。\n相机的尸体中央，胶卷上空无一物。"
+  },
+  Event_151160_Name = {
+    Text = "观众席的留影"
+  },
+  Event_151161_ChoiceDesc1 = {
+    Text = "【拼补】删除一张指令卡，获得造物：「(RelicConfig.Arg1)」"
+  },
+  Event_151161_ChoiceDesc2 = {
+    Text = "【抚摸】删除一张打击/防御卡，获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151161_ChoiceDesc3 = {
+    Text = "【厌恶】获得25黑印"
+  },
+  Event_151161_Desc = {
+    Text = "「你喜欢我的残躯吗？可以的话，能请你帮我拼凑身体吗？」\n只剩下半边身子的石膏像嘴唇瓮动，如轻纱落在耳畔的柔弱嗓音，从她本该坚硬冰凉的唇齿中溢出。"
+  },
+  Event_151161_Name = {
+    Text = "拼凑残躯"
+  },
+  Event_151162_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151162_Desc = {
+    Text = "你阅读着斑驳残破的纸张，支离破碎的句子从你口中流出，「先祖」、「圣子」、「永恒的死亡」、「漫长的记忆」等名词冲刷着脑海，刺激着你本就因梦魇而变得敏感脆弱的神经。"
+  },
+  Event_151162_Name = {
+    Text = "密令·上"
+  },
+  Event_151163_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151163_Desc = {
+    Text = "肺泡中的空气逐渐消失，你尝试在水下呼吸。\n多么愚蠢的行为，但你成功了。\n你的肺泡重新充盈，你可以畅快地吐息。\n但你不断吸入的到底是什么呢？"
+  },
+  Event_151163_Name = {
+    Text = "沉入深渊"
+  },
+  Event_151164_ChoiceDesc1 = {
+    Text = "【回避目光】随机觉醒1名唤醒体"
+  },
+  Event_151164_ChoiceDesc2 = {
+    Text = "【直视目光】选择觉醒1名唤醒体，并降低其觉醒卡算力消耗2点。感染「(Skill.Arg1)」"
+  },
+  Event_151164_ChoiceDesc3 = {
+    Text = "【离开】获得50黑印"
+  },
+  Event_151164_Desc = {
+    Text = "踏上舞台的时候，你听到一阵窃窃私语。你回过头去，一万名观众的眼睛浮在舞台的四周，凝望着你。\n来呀！它们说。精彩的戏剧，莫非就停在这里？\n跳吧！它们说。为我们带来这舞曲的高潮！"
+  },
+  Event_151164_Name = {Text = "观众"},
+  Event_151165_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151165_Desc = {
+    Text = "那具残缺的身体上苍白的瞳仁缓慢地转动着，注视着你抽身离去的身影，露出了一个惨淡的笑容。"
+  },
+  Event_151165_Name = {
+    Text = "拼凑残躯"
+  },
+  Event_151166_ChoiceDesc1 = {
+    Text = "【拾起照片】移除最多 3 张症状卡"
+  },
+  Event_151166_ChoiceDesc2 = {
+    Text = "【观察它】可以获得25黑印"
+  },
+  Event_151166_Desc = {
+    Text = "「所以，你如实记录下了所有的一切。」\n「是的，胶卷里就是真相。」\n交谈的声音陡然停下，无数双无形的眼睛齐齐指向了你，似乎在等待你最后的判决。"
+  },
+  Event_151166_Name = {Text = "忘却"},
+  Event_151167_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151167_Desc = {
+    Text = "一段超出认知的记忆被灌输进你的大脑，直接将你的理智击溃。\n在那犹如超速快进的画面里，你只记住了一个场景：三角形的神殿\n那是@2虫族为了伟大痴愚的@4而建的伟业。"
+  },
+  Event_151167_Name = {
+    Text = "深度记忆"
+  },
+  Event_151168_ChoiceDesc1 = {
+    Text = "【阅读】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151168_ChoiceDesc2 = {
+    Text = "【收入手提箱】感染「(Skill.Arg1)」，获得造物：「(RelicConfig.Arg2)」"
+  },
+  Event_151168_Desc = {
+    Text = "一页泛黄的纸从提灯教众的罩袍下脱落。\n纸上密密麻麻撰写着形状奇特的古怪文本，有些像是象形符号，有些怪异地上扬，有些字体甚至重叠在一起，只有少量文字勉强可以辨认。"
+  },
+  Event_151168_Name = {
+    Text = "密令·上"
+  },
+  Event_151169_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151169_Desc = {
+    Text = "那是一封寄给渊狱的电报。\n「不要着急，我的孩子们。监牢的大门即将开启，你们的自由就要来临。」"
+  },
+  Event_151169_Name = {
+    Text = "维度电报"
+  },
+  Event_151170_ChoiceDesc1 = {
+    Text = "【继续坠落】感染「(Skill.Arg1)」，是否继续下坠"
+  },
+  Event_151170_ChoiceDesc2 = {
+    Text = "【抽身离开】获得25黑印"
+  },
+  Event_151170_Desc = {
+    Text = "「你」邀请着你。\n在螺旋的深处，过去与未来的「你」向你送上来了来自不同维度的「赠礼」。"
+  },
+  Event_151170_Name = {
+    Text = "螺旋深渊"
+  },
+  Event_151171_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151171_Desc = {
+    Text = "「原来如此，我明白了，姐姐……」\n「剧作者从来无法改写角色的结局。那凄惨的命运早已注定，即便是你，也从来无法改变……」\n悲伤的哽咽消失了。剧作者的打字机化成一只只蝴蝶，散入空旷的命运剧院，再也看不见踪迹。"
+  },
+  Event_151171_Name = {
+    Text = "剧作的结局"
+  },
+  Event_151172_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151172_Desc = {
+    Text = "你心无旁骛地撕裂幕布。\n巨眼在你的手下化作一片缺乏立体感的破碎布料。"
+  },
+  Event_151172_Name = {
+    Text = "魔术之眼"
+  },
+  Event_151173_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151173_Desc = {
+    Text = "「对命运没有疑问的人，要如何期盼命运的回答呢？」"
+  },
+  Event_151173_Name = {
+    Text = "命运之锁"
+  },
+  Event_151174_ChoiceDesc1 = {
+    Text = "【无视它】获得3选1刻印"
+  },
+  Event_151174_ChoiceDesc2 = {
+    Text = "【碰触它】随机1张指令卡获得刻印：「(EnchantConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151174_Desc = {
+    Text = "类似孢子的奇怪东西引起了你的注意。\n它犹如血肉组成的纤细水母，又似大脑深处寄存着信号的神经纤维。\n「来碰触我吧。」它无声诱惑着你，「我会，向你展示一段残酷的记忆。」"
+  },
+  Event_151174_Name = {
+    Text = "深度记忆"
+  },
+  Event_151175_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151175_Desc = {
+    Text = "你注视着自己的双手，自己的全身，心中充满了希望与决心。\n如果这所有都是命运的安排，你已经准备好面对一切。\n在最终的时刻若真有通往天堂或地狱的大门，那么就由你来为世界亲手开启门扉。"
+  },
+  Event_151175_Name = {Text = "窥视"},
+  Event_151176_ChoiceDesc1 = {
+    Text = "【静观其变】尝试存活"
+  },
+  Event_151176_ChoiceDesc2 = {
+    Text = "【挥动武器】尝试突围"
+  },
+  Event_151176_ChoiceDesc3 = {
+    Text = "【握住一只手】获得25黑印"
+  },
+  Event_151176_Desc = {
+    Text = "你脚下的地面忽然生出一片黑色沼泽，无数只手从中涌了出来。\n它们有着各式各样的肤色、材质和纹理，孔雀蓝的、带鳞片的、长眼睛的，像是穿越无数维度和空间而来，正试图将下一个倒霉蛋拉入它们的大家庭。\n你决定——"
+  },
+  Event_151176_Name = {
+    Text = "黯色沼泽"
+  },
+  Event_151177_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151177_Desc = {
+    Text = "一切照常发生，毁灭如约而至，未燃尽的残渣里掩埋着珍贵之物，沉没在阴影中熠熠生辉。"
+  },
+  Event_151177_Name = {
+    Text = "针端之外"
+  },
+  Event_151178_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151178_Desc = {
+    Text = "不知名的演员，危险的舞步。没错，逃离总是最保险的。\n你转身奔跑，拉开剧场的帷幕，然后，你站在了舞台上。木偶拉起你的手，跳起欢快的舞。\n命运的舞台，从来没有选择。"
+  },
+  Event_151178_Name = {Text = "三人舞"},
+  Event_151179_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151179_Desc = {
+    Text = "机械被拆解，真相被揭露。\n鼎沸人生消弭于无形之中，留给你真相大白的满足。"
+  },
+  Event_151179_Name = {Text = "造物格"},
+  Event_151180_ChoiceDesc1 = {
+    Text = "【拍摄照片】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151180_Desc = {
+    Text = "面对镜头你有些惶恐。或许这个姿势拍出来会更好？或许那个？\n你仍在犹豫，可你看出来，相机已经很不耐烦了。"
+  },
+  Event_151180_Name = {
+    Text = "观众席的留影"
+  },
+  Event_151181_ChoiceDesc1 = {
+    Text = "【抵抗恶念】获得白银造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151181_ChoiceDesc2 = {
+    Text = "【拥抱恶念】获得白银造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151181_ChoiceDesc3 = {
+    Text = "【清醒离开】获得25黑印"
+  },
+  Event_151181_Desc = {
+    Text = "恶念成为了利刃，又仿佛是尖锐的牙。\n祂们撕咬着在密境中渐弱的理智，吞噬着残存的意志，一如现实对你所施的恶行一般……"
+  },
+  Event_151181_Name = {
+    Text = "无妄之念"
+  },
+  Event_151182_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151182_Desc = {
+    Text = "扭曲、蠕动、爬行……你用尽一切方法来摆脱这些恼人的手臂。\n最终你还是逃了出去，代价是一套簇新的校服、两根肋骨和几百根头发。"
+  },
+  Event_151182_Name = {
+    Text = "黯色沼泽"
+  },
+  Event_151183_ChoiceDesc1 = {
+    Text = "【挣扎】从牌库中随机获取3张指令卡，选择1张卡进行删除，获得75黑印"
+  },
+  Event_151183_ChoiceDesc2 = {
+    Text = "【思考】从牌库中随机获取3张指令卡，选择1张卡的原始复制进入牌库，获得25黑印"
+  },
+  Event_151183_ChoiceDesc3 = {
+    Text = "【歇息】获得50黑印"
+  },
+  Event_151183_Desc = {
+    Text = "一股熟悉的感觉向你袭来，不同的是，那种黏腻的触感、无力反抗的直觉，比上次更加强烈，更加致命。\n飞蛾坠入蛛网，而你也已踏入舞台。"
+  },
+  Event_151183_Name = {
+    Text = "缚命之网"
+  },
+  Event_151184_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151184_Desc = {
+    Text = "你惊慌不已，发出刺耳的尖叫声。\n似是被你的声音所惑，原本焦躁不安的手迟疑了一瞬。\n你抓住这个机会立刻逃了出去。"
+  },
+  Event_151184_Name = {
+    Text = "黯色沼泽"
+  },
+  Event_151185_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151185_Desc = {
+    Text = "你让灵魂远走。\n在「自我」的边界，你仿佛听到了亡者的低语。\n但当你仔细聆听时，一切都消失了。"
+  },
+  Event_151185_Name = {
+    Text = "灵魂尽头"
+  },
+  Event_151186_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151186_Desc = {
+    Text = "你注意到一只与众不同的手。它细嫩、白皙，从始至终都表现得很平静。\n更重要的是——你认出来了，那是你自己的手。\n你当机立断，将它狠狠拧断。\n耳畔传来无数刺耳的尖啸，沼泽终于消失了。"
+  },
+  Event_151186_Name = {
+    Text = "黯色沼泽"
+  },
+  Event_151187_ChoiceDesc1 = {
+    Text = "【感知】选择1个造物变化为黄金造物「(RelicConfig.Arg1)」"
+  },
+  Event_151187_ChoiceDesc2 = {
+    Text = "【凝视】获得白银造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151187_ChoiceDesc3 = {
+    Text = "【无视】获得25黑印"
+  },
+  Event_151187_Desc = {
+    Text = "卡萨利姆的街头，一家水晶店耀目的光芒吸引了你。你来到店铺前，拾起一块银芯形状的水晶。"
+  },
+  Event_151187_Name = {
+    Text = "水晶的秘密"
+  },
+  Event_151188_ChoiceDesc1 = {
+    Text = "【驱赶】随机1张指令卡获得刻印：「(EnchantConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151188_ChoiceDesc2 = {
+    Text = "【聆听】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151188_ChoiceDesc3 = {
+    Text = "【离开】获得25黑印"
+  },
+  Event_151188_Desc = {
+    Text = "一只蝴蝶轻轻停驻在你的手中。美丽的花纹如同眼珠，静静望向你。\n或许，它想要告诉你什么？"
+  },
+  Event_151188_Name = {
+    Text = "蝴蝶的小憩"
+  },
+  Event_151189_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151189_Desc = {
+    Text = "「不要抬头。离开这里。」\n你听见了命运的声音。你无比渴望望向天空，但你知道，她是对的。"
+  },
+  Event_151189_Name = {Text = "仰望"},
+  Event_151190_ChoiceDesc1 = {
+    Text = "【离开】获得造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151190_Desc = {
+    Text = "好奇驱使着你，将视线探向了显影池。\n那些图像浸泡在殷红药水中，而那浑身有着漆黑污渍的罪人，赫然有着与你相同的脸庞。"
+  },
+  Event_151190_Name = {Text = "牌算"},
+  Event_151191_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151191_Desc = {
+    Text = "你永不接受命运。你永不接受囚禁。\n你奋力挣扎，在献祭了一块飞蛾的肢体后，你终于得以逃离……"
+  },
+  Event_151191_Name = {
+    Text = "缚命之网"
+  },
+  Event_151192_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151192_Desc = {
+    Text = "「你以为我没有尝试过剪断它们？不，当你抗拒欲望时，它们只会变得更加强烈！」\n感受着欲望化成的绳子越来越紧，甚至勒入血肉，那声音发出绝望的狂呼。\n「我永远摆脱不了它们……永远！」"
+  },
+  Event_151192_Name = {
+    Text = "缠缚之欲"
+  },
+  Event_151193_ChoiceDesc1 = {
+    Text = "【聆听太阳】获得白银造物「(RelicConfig.Arg1)」"
+  },
+  Event_151193_ChoiceDesc2 = {
+    Text = "【离开】获得25黑印"
+  },
+  Event_151193_Desc = {
+    Text = " 在现实与虚幻的交织中，天体顺着既定轨道永恒回转。\n无数次的擦肩而过，奏出了一曲又一曲奇异诡谲的乐章……"
+  },
+  Event_151193_Name = {
+    Text = "星月之音"
+  },
+  Event_151194_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151194_Desc = {
+    Text = "重要的物证，还是认真保存，交由历史系研究解析为宜。"
+  },
+  Event_151194_Name = {
+    Text = "密令·上"
+  },
+  Event_151195_ChoiceDesc1 = {
+    Text = "【继续坠落】获得白银造物「(RelicConfig.Arg1)」，是否继续下坠"
+  },
+  Event_151195_ChoiceDesc2 = {
+    Text = "【抽身离开】获得25黑印"
+  },
+  Event_151195_Desc = {
+    Text = "「你」邀请着你。\n在螺旋的深处，过去与未来的「你」向你送上来了来自不同维度的「赠礼」。"
+  },
+  Event_151195_Name = {
+    Text = "螺旋深渊"
+  },
+  Event_151196_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151196_Desc = {
+    Text = "善变，凄冷，若即若离。"
+  },
+  Event_151196_Name = {
+    Text = "星月之音"
+  },
+  Event_151197_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151197_Desc = {
+    Text = "你并不会轻易上当，干脆利落地转身，离开了这里。"
+  },
+  Event_151197_Name = {
+    Text = "爬行裂痕"
+  },
+  Event_151198_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151198_Desc = {
+    Text = "你拦住指针，银片闪烁着割开柔软的手心，毁灭尚未降临，你脚下的影子却被浓墨般的夜色生吞。"
+  },
+  Event_151198_Name = {
+    Text = "针端之外"
+  },
+  Event_151199_ChoiceDesc1 = {
+    Text = "【抽身离开】"
+  },
+  Event_151199_Desc = {
+    Text = "这只是密境。\n你想要保护的，所要逃离的，是独一无二的现实。"
+  },
+  Event_151199_Name = {
+    Text = "螺旋深渊"
+  },
+  Event_151200_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151200_Desc = {
+    Text = "火舌缠上墨渍，留下一片血迹斑斑。\n那一刻，你在梦境和现实的边缘坠落。你看到自己变成了一个小女孩，牵起杜勒赛因的手与之共舞。\n当你醒来再次望向杜勒赛因之时，沉重的悲伤席卷了你的大脑。"
+  },
+  Event_151200_Name = {
+    Text = "梦的启示"
+  },
+  Event_151201_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151201_Desc = {
+    Text = "好奇驱使着你，将视线探向了显影池。\n那些图像浸泡在殷红药水中，而那浑身有着漆黑污渍的罪人，赫然有着与你相同的脸庞。"
+  },
+  Event_151201_Name = {Text = "典当"},
+  Event_151202_ChoiceDesc1 = {
+    Text = "【逐一击破】随机1个白银造物升级为黄金造物「(RelicConfig.Arg1)」"
+  },
+  Event_151202_ChoiceDesc2 = {
+    Text = "【包围二人】获得白银造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151202_ChoiceDesc3 = {
+    Text = "【偷听谈话】获得25黑印"
+  },
+  Event_151202_Desc = {
+    Text = "两名亚兰人看守着工厂大门。\n其中一个无所事事地闲晃着，找另一位搭话。\n「有人说，于丽埃特大人又在清点尝试突破风暴之壁的队伍了。」\n「我可千万千万别选上啊。」"
+  },
+  Event_151202_Name = {
+    Text = "闲散的看门人"
+  },
+  Event_151202_Tips1 = {
+    Text = "尚未拥有白银造物"
+  },
+  Event_151203_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151203_Desc = {
+    Text = "机械被拆解，真相被揭露。\n鼎沸人生消弭于无形之中，留给你真相大白的满足。"
+  },
+  Event_151203_Name = {Text = "忘却"},
+  Event_151204_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151204_Desc = {
+    Text = "你的指尖触碰着雕像，触感却时有意外柔软的凹陷，你总以为那是错觉。"
+  },
+  Event_151204_Name = {
+    Text = "拼凑残躯"
+  },
+  Event_151205_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151205_Desc = {
+    Text = "你鼓起勇气瞪视回去。\n幕布的巨眼陡然扭曲狞笑，你的顽强抵抗动摇溃败。"
+  },
+  Event_151205_Name = {
+    Text = "魔术之眼"
+  },
+  Event_151206_ChoiceDesc1 = {
+    Text = "【斩断一只手】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151206_ChoiceDesc2 = {
+    Text = "【安抚它们】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151206_Desc = {
+    Text = "你挥舞手中的利刃，将它们逐一斩断。\n各式各样的血溅到你的身上、脸上、头发上，你却浑然不觉。\n无数只手一齐发出痛苦的哀嚎，沼泽消失了。\n直到一星期后，你才不会在噩梦里听到那些哭声。"
+  },
+  Event_151206_Name = {
+    Text = "黯色沼泽"
+  },
+  Event_151207_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151207_Desc = {
+    Text = "你没有时间感慨，你只想尽快拯救这崩塌的一切。\n如果你变成了星星，那就让你化作流星吧。\n只要能照耀夜空，哪怕终将陨落。"
+  },
+  Event_151207_Name = {Text = "窥视"},
+  Event_151208_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151208_Desc = {
+    Text = "尽管在数量上占据优势，那些肮脏鼠类的胆量却比它们的身体更小。\n它们被你强势的态度所恐吓，一哄而散。"
+  },
+  Event_151208_Name = {
+    Text = "饥饿的鼠群"
+  },
+  Event_151209_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151209_Desc = {
+    Text = "你知道你必须要继续前行，哪怕是踉跄，哪怕是跌倒。"
+  },
+  Event_151209_Name = {
+    Text = "肉体苦痛"
+  },
+  Event_151210_ChoiceDesc1 = {
+    Text = "【继续坠落】随机1张指令卡获得刻印：「(EnchantConfig.Arg1)」，是否继续下坠"
+  },
+  Event_151210_ChoiceDesc2 = {
+    Text = "【抽身离开】获得25黑印"
+  },
+  Event_151210_Desc = {
+    Text = "「你」邀请着你。\n在螺旋的深处，过去与未来的「你」向你送上了来自不同维度的「赠礼」。"
+  },
+  Event_151210_Name = {
+    Text = "螺旋深渊"
+  },
+  Event_151211_ChoiceDesc1 = {
+    Text = "【拾起照片】造物上限 -1，获得黄金造物「(RelicConfig.Arg1)」"
+  },
+  Event_151211_ChoiceDesc2 = {
+    Text = "【观察它】造物上限 -2，获得黄金造物「(RelicConfig.Arg1)」,获得白银造物「(RelicConfig.Arg2)」"
+  },
+  Event_151211_Desc = {
+    Text = "「所以，你如实记录下了所有的一切。」\n「是的，胶卷里就是真相。」\n交谈的声音陡然停下，无数双无形的眼睛齐齐指向了你，似乎在等待你最后的判决。"
+  },
+  Event_151211_Name = {Text = "典当"},
+  Event_151212_ChoiceDesc1 = {
+    Text = "【离开】感染「(Skill.Arg1)」"
+  },
+  Event_151212_ChoiceDesc2 = {
+    Text = "【离开】感染「(Skill.Arg1)」"
+  },
+  Event_151212_ChoiceDesc3 = {
+    Text = "【离开】感染「(Skill.Arg1)」"
+  },
+  Event_151212_Desc = {
+    Text = "「不！我们不要这些！我们要更加……美味的东西。」\n「那就是……你的血肉！」\n成群的老鼠发出尖啸，向你涌来。\n看来泛滥的善心，有时反而会惹来麻烦。"
+  },
+  Event_151212_Name = {
+    Text = "饥饿的鼠群"
+  },
+  Event_151213_ChoiceDesc1 = {
+    Text = "【忍受痛苦】提高 Arg1 点最大生命"
+  },
+  Event_151213_ChoiceDesc2 = {
+    Text = "【反驳痛苦】随机1张指令卡获得刻印：「(EnchantConfig.Arg1)」，感染1张「(Skill.Arg2)」"
+  },
+  Event_151213_Desc = {
+    Text = "「你从未在意过莉兹的死。你从未在意过任何人。」\n「你在意的只有自己……你身边的所有人，都只是你通往自由与平静的工具。」\n「不是吗……守密人？」\n报幕人的窃语在你耳边响起。你的心脏揪紧，收缩，强烈的痛苦随着她的话语在你的身体里蔓延……"
+  },
+  Event_151213_Name = {
+    Text = "苦痛蔓延"
+  },
+  Event_151214_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151214_Desc = {
+    Text = "你们兵分两路，你和拉蒙娜自左，莱克自右，从两侧夹击。\n你抬手示意，拉蒙娜和莱克一齐出手，两名亚兰守卫无声倒地。"
+  },
+  Event_151214_Name = {
+    Text = "闲散的看门人"
+  },
+  Event_151215_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151215_Desc = {
+    Text = "任何对命运的反抗与窥探都是徒劳的。你静静闭上眼，任凭命运把你带往你将去到的地方。"
+  },
+  Event_151215_Name = {
+    Text = "缚命之网"
+  },
+  Event_151216_ChoiceDesc1 = {
+    Text = "【拍摄照片】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151216_ChoiceDesc2 = {
+    Text = "【再次更换】感染「(Skill.Arg1)」，更换选项1中所获得的刻印，还可以使用一次"
+  },
+  Event_151216_Desc = {
+    Text = "面对镜头你有些惶恐。或许这个姿势拍出来会更好？或许那个？"
+  },
+  Event_151216_Name = {
+    Text = "观众席的留影"
+  },
+  Event_151217_ChoiceDesc1 = {
+    Text = "【无视】删除1张指令卡，获得25黑印"
+  },
+  Event_151217_ChoiceDesc2 = {
+    Text = "【阅读】复制一张牌库中的牌，感染「(Skill.Arg1)」"
+  },
+  Event_151217_Desc = {
+    Text = "嗒嗒嗒，嗒嗒嗒……\n酒吧的角落空无一人，传真电报机清脆地响着，如同一支优美的钢琴曲。"
+  },
+  Event_151217_Name = {
+    Text = "维度电报"
+  },
+  Event_151218_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151218_Desc = {
+    Text = "面对你的驱赶，蝴蝶无动于衷。\n它执着地追逐着你的手掌，在你最后一次挥动手臂时，它终于选择离开。\n你有些后悔。或许，你该听听它的话？"
+  },
+  Event_151218_Name = {
+    Text = "蝴蝶的小憩"
+  },
+  Event_151219_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151219_Desc = {
+    Text = "「你逃不掉，没有人能抵抗内在的邪恶」\n恶念撕扯着神经，试图将你拉进深渊。但疼痛只让你的神智感到前所未有的清朗。\n恶念无法拥有你，你只会是你自己。"
+  },
+  Event_151219_Name = {
+    Text = "无妄之念"
+  },
+  Event_151220_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151220_Desc = {
+    Text = "「为什么不呢？」\n只要拥抱了那些可怖的念头，所有难题都将迎刃而解，世界上将不再存在名为「伦理」的悖论。"
+  },
+  Event_151220_Name = {
+    Text = "无妄之念"
+  },
+  Event_151221_ChoiceDesc1 = {
+    Text = "【置若罔闻】感染「(Skill.Arg1)」"
+  },
+  Event_151221_ChoiceDesc2 = {
+    Text = "【转身离开】随机觉醒1名唤醒体"
+  },
+  Event_151221_Desc = {
+    Text = "残酷的宿命匍匐在行者的脚下，路途如明镜光洁，背后有轻微的碎裂声响。\n究竟是谁踩碎了脚下的宿命？是虚妄，是陷阱，或仅仅只是呓语，是诳言……\n在你眼前，碎出了一道缓慢爬行的裂痕。\n<Italic:仿佛它将为觉醒的灵知沉沦。>"
+  },
+  Event_151221_Name = {
+    Text = "爬行裂痕"
+  },
+  Event_151222_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151222_Desc = {
+    Text = "当你碰触那欲望之绳的刹那，一种刺痛自你的灵魂深处涌起。\n你的恐惧、懦弱、希望、痛苦全部自你的体内涌出，转化为沾满血腥的绳子，捆住了你的双手。\n这时，你听到了那声音带着恶意的欢呼。\n「好心人，你会获得报酬的……当然，还有诅咒。」"
+  },
+  Event_151222_Name = {
+    Text = "缠缚之欲"
+  },
+  Event_151223_ChoiceDesc1 = {
+    Text = "【与她讨论】删除1张指令卡，获得Arg1黑印"
+  },
+  Event_151223_ChoiceDesc2 = {
+    Text = "【沉默不语】"
+  },
+  Event_151223_Desc = {
+    Text = "「这真是一出令人难过的戏剧……那可怜的女孩，是被自己所眷恋之人抛弃了吗，姐姐？」\n在这道熟悉的声音里，你没有听到任何的疯狂与仇恨。那道声音清澈，哀伤，如同林地里那道温柔的溪流。\n「那位歌唱者，一片无力飘荡的枯叶，只能任凭命运摧残……多么可怜的人啊……」\n「你说，如果我是那位执笔者……我应该为她书写一个怎样的结局呢？」"
+  },
+  Event_151223_Name = {
+    Text = "剧作的结局"
+  },
+  Event_151224_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151224_Desc = {
+    Text = "你凑过去，仔细地凝视着它。\n一道微光在你的眼中闪烁，它想要告诉你些什么……"
+  },
+  Event_151224_Name = {
+    Text = "水晶的秘密"
+  },
+  Event_151225_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151225_Desc = {
+    Text = "在你的示意下，莱克一骰子砸晕了沉默的亚兰看守，然后悄悄靠近了另一个仍在喋喋不休的家伙。\n「嘿，兄弟，如果那个什么于丽埃特大人是个骗子，你说怎么办？」\n「我也不知道怎么办。」\n莱克快乐地龇牙，看守浑身一颤，正欲尖叫，被莱克捂住了口鼻。"
+  },
+  Event_151225_Name = {
+    Text = "闲散的看门人"
+  },
+  Event_151226_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151226_Desc = {
+    Text = "好奇心被点燃。你来到人群中，像他们一样抬起头来。\n那里什么都没有，但不知道为什么，你就是不愿意将目光放下。你想就这样望着，一直望着……"
+  },
+  Event_151226_Name = {Text = "仰望"},
+  Event_151227_ChoiceDesc1 = {
+    Text = "【拍摄照片】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151227_ChoiceDesc2 = {
+    Text = "【更换姿势】感染「(Skill.Arg1)」，更换选项1中所获得的刻印，可以使用两次"
+  },
+  Event_151227_Desc = {
+    Text = "一架相机孤零零地站在舞台上，漆黑的镜头望向你，像是机械神明创造出的神秘复眼。\n「这座剧院已经很久没有观众了……欢迎！欢迎！来拍张照吧！完全免费！」\n相机兴奋地喊叫着。在这座无人在意的舞台上，它是唯一的主角。"
+  },
+  Event_151227_Name = {
+    Text = "观众席的留影"
+  },
+  Event_151228_ChoiceDesc1 = {
+    Text = "【拾起照片】选择 1 个黄金造物替换为随机白银造物并使造物上限 +2"
+  },
+  Event_151228_ChoiceDesc2 = {
+    Text = "【观察它】可以获得25黑印"
+  },
+  Event_151228_Desc = {
+    Text = "「所以，你如实记录下了所有的一切。」\n「是的，胶卷里就是真相。」\n交谈的声音陡然停下，无数双无形的眼睛齐齐指向了你，似乎在等待你最后的判决。"
+  },
+  Event_151228_Name = {Text = "造物格"},
+  Event_151229_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151229_Desc = {
+    Text = "一部分的愤怒正在沸腾，可泪水却仍不停歇地流向未知往世。"
+  },
+  Event_151229_Name = {
+    Text = "冥滩之泪"
+  },
+  Event_151230_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151230_Desc = {
+    Text = "「嘿，兄弟，如果那个什么于丽埃特大人是个骗子，你说怎么办？」\n「别乱说，自从于丽埃特到来，一切都被打理得井井有条。她是个骗子，为什么要帮亚兰人这么多？」\n他们闲谈间，莱克悄无声息地选好了埋伏的位置，砰砰两枚骰子飞出，将二人击倒在地。"
+  },
+  Event_151230_Name = {
+    Text = "闲散的看门人"
+  },
+  Event_151231_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151231_Desc = {
+    Text = "不知名的演员，危险的舞步……那又有什么关系？不会有什么比命运本身更糟糕了。\n你伸出手，踏上舞台。木偶拉起你的手，跳起欢快的舞。\n你听见了掌声。"
+  },
+  Event_151231_Name = {Text = "三人舞"},
+  Event_151232_ChoiceDesc1 = {
+    Text = "【慢慢挪动】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151232_ChoiceDesc2 = {
+    Text = "【俯身躺平】从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」"
+  },
+  Event_151232_Desc = {
+    Text = "「遇到沼泽时，千万不要挣扎。」\n你谨记这条生存法则，像复活节岛的雕像一样岿然不动。\n五分钟，十分钟，一小时……黑泥终于失去耐心，从你的脚底消失了。"
+  },
+  Event_151232_Name = {
+    Text = "黯色沼泽"
+  },
+  Event_151233_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151233_Desc = {
+    Text = "你低头挑拣着石膏碎块，将她一块块拼补回去，她躯体的一部分在你手下渐渐成形。"
+  },
+  Event_151233_Name = {
+    Text = "拼凑残躯"
+  },
+  Event_151234_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151234_Desc = {
+    Text = "你强制自己将注意力落在眼前的危机上，强硬地要求自己无视那些痛苦。"
+  },
+  Event_151234_Name = {
+    Text = "肉体苦痛"
+  },
+  Event_151235_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151235_Desc = {
+    Text = "一部分的悲伤正在蒸发，可泪水却仍不停歇地流向奇诡往世。"
+  },
+  Event_151235_Name = {
+    Text = "冥滩之泪"
+  },
+  Event_151236_ChoiceDesc1 = {
+    Text = "【离开】觉醒唤醒体数量少于3名时，获得白银造物「(RelicConfig.Arg1)」"
+  },
+  Event_151236_ChoiceDesc2 = {
+    Text = "【离开】已觉醒唤醒体数量至少为3名时，获得黄金造物「(RelicConfig.Arg1)」"
+  },
+  Event_151236_Desc = {
+    Text = "你没有理会这道痕迹，迈步向前。\n<Italic:觉醒的灵知何其沉重>，痕迹随着你的步子愈发扩大、愈发蜿蜒，似乎随时能从裂口中伸出一只手，将你拖入深处。"
+  },
+  Event_151236_Name = {
+    Text = "爬行裂痕"
+  },
+  Event_151237_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151237_Desc = {
+    Text = "你的指尖碰到银钥匙熟悉的触感，那是所有光芒的核心。\n这是你生命的浓缩，这是你命运的化身。\n过往的经历一幕幕闪过眼前。\n你的选择已经与这世界的选择牢牢绑定。\n你的命运已经与许许多多的人紧紧相连。"
+  },
+  Event_151237_Name = {Text = "窥视"},
+  Event_151238_ChoiceDesc1 = {
+    Text = "【离开】获得25黑印"
+  },
+  Event_151238_Desc = {
+    Text = "你的冷淡让声音的主人颇感遗憾，水面恹恹地荡出几个涟漪，再无波澜。"
+  },
+  Event_151238_Name = {
+    Text = "界外之音"
+  },
+  Event_151239_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151239_Desc = {
+    Text = "那声音与文字如同蜂群般钻入你的脑海。你屏息凝神，将那无用的杂念摒除在头脑之外。\n无视比阅读要困难太多太多，但你做到了。"
+  },
+  Event_151239_Name = {
+    Text = "维度电报"
+  },
+  Event_151240_ChoiceDesc1 = {
+    Text = "【呼吸】获得白银造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151240_ChoiceDesc2 = {
+    Text = "【反击】获得黄金造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」，「(Skill.Arg3)」"
+  },
+  Event_151240_ChoiceDesc3 = {
+    Text = "【挣扎】获得25黑印"
+  },
+  Event_151240_Desc = {
+    Text = "密集的脚步声响起，一群审查会的探员拦住了你的去路。\n“请配合我们的调查。”\n冷漠的声音隐含恶意。\n扑通一声，平静的水面被打破，他们将你投入深潭。"
+  },
+  Event_151240_Name = {
+    Text = "沉入深渊"
+  },
+  Event_151241_ChoiceDesc1 = {
+    Text = "【离开】获得造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
+  },
+  Event_151241_Desc = {
+    Text = "「我还不能死去！」\n山在哭叫，山在哀嚎。\n山无法承受，它因贪婪而失去了明天的可能。"
+  },
+  Event_151241_Name = {
+    Text = "山的秘密"
+  },
+  Event_151242_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151242_Desc = {
+    Text = "干脆利落的动作下，那双手无力地垂下。\n但你没有错过对方最后的叹息。\n他终于从自身无尽的欲望里，真正解脱。"
+  },
+  Event_151242_Name = {
+    Text = "缠缚之欲"
+  },
+  Event_151243_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151243_Desc = {
+    Text = "你闭上眼，仔细感知着它。\n一道微光在你的意识中闪烁，它想要告诉你些什么……"
+  },
+  Event_151243_Name = {
+    Text = "水晶的秘密"
+  },
+  Event_151244_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151244_Desc = {
+    Text = "好奇驱使着你，将视线探向了显影池。\n那些图像浸泡在殷红药水中，而那浑身有着漆黑污渍的罪人，赫然有着与你相同的脸庞。"
+  },
+  Event_151244_Name = {Text = "造物格"},
+  Event_151245_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151245_Desc = {
+    Text = "信纸消散在密境中的瞬间，你听见了急切的惊呼。\n「守密人，如果有任何不舒服的地方，请一定要让我知道。\n作为搭档，我会不遗余力帮助你。」"
+  },
+  Event_151245_Name = {
+    Text = "单向倾诉"
+  },
+  Event_151246_ChoiceDesc1 = {
+    Text = "【与她讨论】删除1张指令卡，获得Arg1黑印"
+  },
+  Event_151246_ChoiceDesc2 = {
+    Text = "【沉默不语】"
+  },
+  Event_151246_Desc = {
+    Text = "「欢乐的结局固然美好，可那虚假的欢乐，永远无法触及观众的心……」\n剧作者闭目沉思。她对这个结局并不满意。"
+  },
+  Event_151246_Name = {
+    Text = "剧作的结局"
+  },
+  Event_151247_ChoiceDesc1 = {
+    Text = "【拾起照片】"
+  },
+  Event_151247_ChoiceDesc2 = {
+    Text = "【观察它】"
+  },
+  Event_151247_Desc = {
+    Text = "「所以，你如实记录下了所有的一切。」\n「是的，胶卷里就是真相。」\n交谈的声音陡然停下，无数双无形的眼睛齐齐指向了你，似乎在等待你最后的判决。"
+  },
+  Event_151247_Name = {Text = "牌算"},
+  Event_151248_ChoiceDesc1 = {
+    Text = "【离开】"
+  },
+  Event_151248_Desc = {
+    Text = "机械被拆解，真相被揭露。\n鼎沸人生消弭于无形之中，留给你真相大白的满足。"
+  },
+  Event_151248_Name = {Text = "典当"},
+  Event_151499_ChoiceDesc1 = {
+    Text = "【领受赐福】战斗开始后，生成 1 张随机「万化之果」置入牌库。"
+  },
+  Event_151499_Desc = {
+    Text = "临时文本事件描述"
+  },
+  Event_151499_Name = {
+    Text = "临时文本"
   },
   Event_20778_ChoiceDesc1 = {
     Text = "【交给她吧】所有唤醒体回复Arg1狂气"
@@ -4675,7 +6080,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_22187_Desc = {
-    Text = "银色光幕在眼前闪过，一整沉闷的风带走了所有声音。"
+    Text = "银色光幕在眼前闪过，一阵沉闷的风带走了所有声音。"
   },
   Event_22187_Name = {
     Text = "无妄之念"
@@ -4774,7 +6179,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_22295_Desc = {
-    Text = "信纸消散在密境中的瞬间，你听见了急切的惊呼。\n「守密人，如果有任何不舒服的地方，请一定要让我知道。\n作为搭档，我会不留余力帮助你。」"
+    Text = "信纸消散在密境中的瞬间，你听见了急切的惊呼。\n「守密人，如果有任何不舒服的地方，请一定要让我知道。\n作为搭档，我会不遗余力帮助你。」"
   },
   Event_22295_Name = {
     Text = "单向倾诉"
@@ -5177,7 +6582,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_35908_Desc = {
-    Text = "随着意识的集中和内心的平静混乱的幻象开始慢慢溶解，最后像是潮水般退去。\n最终，大脑中的噪音也消失得无影无踪——只是，你会错过多少？无从得知。"
+    Text = "随着意识的集中和内心的平静，混乱的幻象开始慢慢溶解，最后像是潮水般退去。\n最终，大脑中的噪音也消失得无影无踪——只是，你会错过多少？无从得知。"
   },
   Event_35908_Name = {
     Text = "未来预警"
@@ -6401,7 +7806,7 @@ local Text_Event = readonly({
     Text = "【暗淡的记忆】将牌库中所有合奏刻印升级为高级合奏刻印"
   },
   Event_47464_Desc = {
-    Text = "她徘徊在意识之海的沙滩上。\n海浪的裙摆舔舐双脚，将散落的记忆送来岸边。\n它们有的闪亮，有的暗淡，还有的闻起来就像伦蒂尼恩的雨季。\n你选择拾起哪一块记忆？她徘徊在意识之海的沙滩上。"
+    Text = "她徘徊在意识之海的沙滩上。\n海浪的裙摆舔舐双脚，将散落的记忆送来岸边。\n它们有的闪亮，有的暗淡，还有的闻起来就像伦蒂尼恩的雨季。\n你选择拾起哪一块记忆？"
   },
   Event_47464_Name = {
     Text = "「主体融合」"
@@ -7907,7 +9312,7 @@ local Text_Event = readonly({
     Text = "入学仪式"
   },
   Event_59527_ChoiceDesc1 = {
-    Text = "选择一张卡牌领悟「智识之理」刻印。「智识之理」：打出后抽 2 张牌，它们算力消耗降低刻印卡牌实际消耗算力，每场战斗仅生效 1 次。"
+    Text = "选择一张卡牌领悟「智识之理」刻印。「智识之理」：打出后抽 2 张牌，它们算力消耗降低等同于刻印卡牌实际消耗的算力，每场战斗仅生效 1 次。"
   },
   Event_59527_Desc = {
     Text = "象征智识的标记刻印在你的证件上。\n塔薇的思绪汇入你的脑海。在那无尽的可能性中，你正走向唯一正确的道路。"
@@ -8661,7 +10066,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_59635_Desc = {
-    Text = "肺泡中的空气逐渐消失，你尝试在水下呼吸。\n多么愚蠢的行为，但你成功了。\n你的肺泡重新充盈，你可以畅快地吐息。\n但你不断吸入的到底什么呢？"
+    Text = "肺泡中的空气逐渐消失，你尝试在水下呼吸。\n多么愚蠢的行为，但你成功了。\n你的肺泡重新充盈，你可以畅快地吐息。\n但你不断吸入的到底是什么呢？"
   },
   Event_59635_Name = {
     Text = "沉入深渊"
@@ -9662,7 +11067,7 @@ local Text_Event = readonly({
     Text = "【离开】获得黄金造物「(RelicConfig.Arg1)」"
   },
   Event_6864_Desc = {
-    Text = "可恶！不是六点，但是还有有些赚的。\n所以，它们到底是几点？"
+    Text = "可恶！不是六点，但是还有些赚的。\n所以，它们到底是几点？"
   },
   Event_6864_Name = {
     Text = "无止境的赌局"
@@ -10278,7 +11683,7 @@ local Text_Event = readonly({
     Text = "单行密道"
   },
   Event_6927_ChoiceDesc1 = {
-    Text = "【感染「(Skill.Arg1)」，获得造物：(「(RelicConfig.Arg2)」】"
+    Text = "【感染「(Skill.Arg1)」，获得造物：「(RelicConfig.Arg2)」】"
   },
   Event_6927_ChoiceDesc2 = {
     Text = "【从3张指令卡中选择1张获得刻印：「(EnchantConfig.Arg1)」】"
@@ -10311,7 +11716,7 @@ local Text_Event = readonly({
     Text = "【揣进怀里】感染「(Skill.Arg1)」，获得造物：「(RelicConfig.Arg2)」"
   },
   Event_6929_Desc = {
-    Text = "这是一封求救的信件，写信者竭力保持镇静，那时而歪斜的笔迹，却将他深藏的恐惧展露无遗。\n「这一切完全超出了的预料，如果现在有人说我深中诅咒，我发誓一定深信不疑。」\n「有人说我是疯子，他只说对了一半，我正在在疯癫的边界摇摇欲坠。」\n「但我真的看到了！它在变异和消散，增殖的黑漆漆黏着物试图往我全身攀爬！」\n「我逃了！逃得飞快，但注视的目光从未从我身上移开，我有预感，它一定会找到我！那可憎的黑泥会再次灌入我的头骨，无论是谁收到了信，求求你，救我——」"
+    Text = "这是一封求救的信件，写信者竭力保持镇静，那时而歪斜的笔迹，却将他深藏的恐惧展露无遗。\n「这一切完全超出了的预料，如果现在有人说我深中诅咒，我发誓一定深信不疑。」\n「有人说我是疯子，他只说对了一半，我正在疯癫的边界摇摇欲坠。」\n「但我真的看到了！它在变异和消散，增殖的黑漆漆黏着物试图往我全身攀爬！」\n「我逃了！逃得飞快，但注视的目光从未从我身上移开，我有预感，它一定会找到我！那可憎的黑泥会再次灌入我的头骨，无论是谁收到了信，求求你，救我——」"
   },
   Event_6929_Name = {
     Text = "一封求救信"
@@ -11729,7 +13134,7 @@ local Text_Event = readonly({
     Text = "【他们在寻找某件物品】复制一张牌库中的牌，感染「(Skill.Arg1)」"
   },
   Event_7065_Desc = {
-    Text = "提灯教众为何会突然出现在拉伊小镇？这里的谜团太多了。\n地狱犬刻耳柏洛斯、拉伊疯人院院长弗朗西斯、雕塑家协会，提灯教会……\n一定有某个源头将他们汇聚在这个人丁并不兴旺的小镇。\n打字机突然自动喷发出油墨，仿佛引你前去输入什么。"
+    Text = "提灯教众为何会突然出现在拉伊小镇？这里的谜团太多了。\n地狱犬刻耳柏洛斯、拉伊疯人院院长弗朗西斯、雕塑家协会、提灯教会……\n一定有某个源头将他们汇聚在这个人丁并不兴旺的小镇。\n打字机突然自动喷发出油墨，仿佛引你前去输入什么。"
   },
   Event_7065_Name = {
     Text = "谜团输入法"
@@ -12222,7 +13627,7 @@ local Text_Event = readonly({
     Text = "【放回抽屉】获得25黑印"
   },
   Event_7112_Desc = {
-    Text = "在办公桌右手边第二个的抽屉中，孤零零地摆放着一枚成型的银芯。轻轻触摸时，你听见了风暴的呼啸，夹杂着雪粒摩擦的粉碎声，夹杂着呜咽的笛声……"
+    Text = "在办公桌右手边第二个抽屉中，孤零零地摆放着一枚成型的银芯。轻轻触摸时，你听见了风暴的呼啸，夹杂着雪粒摩擦的粉碎声，夹杂着呜咽的笛声……"
   },
   Event_7112_Name = {
     Text = "孤独银芯"
@@ -12447,7 +13852,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_7134_Desc = {
-    Text = "那具残缺的身体苍白的瞳仁缓慢地转动着，注视着你抽身离去的身影，露出了一个惨淡的笑容。"
+    Text = "那具残缺的身体上苍白的瞳仁缓慢地转动着，注视着你抽身离去的身影，露出了一个惨淡的笑容。"
   },
   Event_7134_Name = {
     Text = "拼凑残躯"
@@ -12539,7 +13944,7 @@ local Text_Event = readonly({
     Text = "【离开】获得3选1白银造物，感染「(Skill.Arg1)」"
   },
   Event_7144_Desc = {
-    Text = "少女的面容沉静如今夜的月光，她没有回应你，却高高举起了手中的罗盘——她在颤抖，举起着小小的罗盘仿佛就用尽了她的生命。"
+    Text = "少女的面容沉静如今夜的月光，她没有回应你，却高高举起了手中的罗盘——她在颤抖，举着小小的罗盘仿佛就用尽了她的生命。"
   },
   Event_7144_Name = {
     Text = "白裙少女"
@@ -13717,7 +15122,7 @@ local Text_Event = readonly({
     Text = "【离开】获得造物「(RelicConfig.Arg1)」，感染「(Skill.Arg2)」"
   },
   Event_7259_Desc = {
-    Text = "奇异的振翅声萦绕在你周围，恍惚间你看到，罗杰斯抱着玩偶乔治躺在诊疗床上，双手满是鲜血。\n你睁开眼，发现克莱门汀已经不见了踪迹。\n苏醒过来，克莱门汀已经离开。"
+    Text = "奇异的振翅声萦绕在你周围，恍惚间你看到，罗杰斯抱着玩偶乔治躺在诊疗床上，双手满是鲜血。\n你睁开眼，发现克莱门汀已经不见了踪迹。"
   },
   Event_7259_Name = {
     Text = "催眠疗法"
@@ -16529,7 +17934,7 @@ local Text_Event = readonly({
     Text = "黯色沼泽"
   },
   Event_7486_ChoiceDesc1 = {
-    Text = "【挣扎】感染「(Skill.Arg1)」，获得白银造物「(RelicConfig.Arg2)」】"
+    Text = "【挣扎】感染「(Skill.Arg1)」，获得白银造物「(RelicConfig.Arg2)」"
   },
   Event_7486_ChoiceDesc2 = {
     Text = "【放弃】感染「(Skill.Arg1)」，获得白银造物「(RelicConfig.Arg2)」"
@@ -17203,7 +18608,7 @@ local Text_Event = readonly({
     Text = "【离开】觉醒唤醒体数量少于3名时，获得白银造物「(RelicConfig.Arg1)」"
   },
   Event_7549_ChoiceDesc2 = {
-    Text = "【离开】已觉醒唤醒体数量至少拥有3名时，获得黄金造物「(RelicConfig.Arg1)」"
+    Text = "【离开】已觉醒唤醒体数量至少为3名时，获得黄金造物「(RelicConfig.Arg1)」"
   },
   Event_7549_Desc = {
     Text = "你没有理会这道痕迹，迈步向前。\n<Italic:觉醒的灵知何其沉重>，痕迹随着你的步子愈发扩大、愈发蜿蜒，似乎随时能从裂口中伸出一只手，将你拖入深处。"
@@ -17713,7 +19118,7 @@ local Text_Event = readonly({
     Text = "【嘲讽它】感染「(Skill.Arg1)」，再次随机刻印"
   },
   Event_7600_Desc = {
-    Text = "詹金说：强尼！你和以前还真是……大不相同，不管从哪方面来看。\n你说：你真是一个既勤奋又有追求的脑子。\n脑子扭捏了蠕动了几下，显然非常高兴。\n脑子说：来吧！既然你们如此认可我现在的成就，那我将授予你们我的毕生所学……"
+    Text = "詹金说：强尼！你和以前还真是……大不相同，不管从哪方面来看。\n你说：你真是一个既勤奋又有追求的脑子。\n脑子扭捏地蠕动了几下，显然非常高兴。\n脑子说：来吧！既然你们如此认可我现在的成就，那我将授予你们我的毕生所学……"
   },
   Event_7600_Name = {
     Text = "哲学之脑"
@@ -17983,7 +19388,7 @@ local Text_Event = readonly({
     Text = "【无视它】获得3选1刻印"
   },
   Event_7627_Desc = {
-    Text = "流动的符文从鱼形生命的的咆哮中涌出，它们填满了你的耳道，你的鼻腔，你的喉管。它们烧灼着你的身体，只需下一个十秒，你就能领会咆哮中的深意……"
+    Text = "流动的符文从鱼形生命的咆哮中涌出，它们填满了你的耳道，你的鼻腔，你的喉管。它们烧灼着你的身体，只需下一个十秒，你就能领会咆哮中的深意……"
   },
   Event_7627_Name = {
     Text = "符文狂意"
@@ -18551,7 +19956,7 @@ local Text_Event = readonly({
     Text = "【离开】"
   },
   Event_80638_Desc = {
-    Text = "「……」\n「…………」\n「………………」\n黑影忽然颤动着，消融进了你的身体。\n「朋友，前进吧，为了保护自己最珍贵的东西。」\n「虽然我们已经逝去，但仍愿意为你梦想，献上最后的祝福。」"
+    Text = "「……」\n「…………」\n「………………」\n黑影忽然颤动着，消融进了你的身体。\n「朋友，前进吧，为了保护自己最珍贵的东西。」\n「虽然我们已经逝去，但仍愿意为你的梦想，献上最后的祝福。」"
   },
   Event_80638_Name = {Text = "空心人"},
   Event_80639_ChoiceDesc1 = {
@@ -19104,7 +20509,7 @@ local Text_Event = readonly({
     Text = "赏味佳肴"
   },
   Event_91509_ChoiceDesc1 = {
-    Text = "【点燃】感染「(Skill.Arg1)」，获得白银造物「(RelicConfig.Arg2)」】"
+    Text = "【点燃】感染「(Skill.Arg1)」，获得白银造物「(RelicConfig.Arg2)」"
   },
   Event_91509_ChoiceDesc2 = {
     Text = "【等待】感染「(Skill.Arg1)」，获得白银造物「(RelicConfig.Arg2)」"

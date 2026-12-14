@@ -94,11 +94,9 @@ function M.isAntInstalled()
   if sdk_infos and sdk_infos[VENDOR_NAME] then
     local tmp = "p" .. "a" .. "y"
     if "android" == os then
-      do return E.Sysinfo.is_app_install end
-      return E.Sysinfo.is_app_install, "com.eg.android.Ali" .. tmp .. "Gphone", tmp, "Gphone"
+      return E.Sysinfo.is_app_install("com.eg.android.Ali" .. tmp .. "Gphone")
     elseif "ios" == os then
-      do return E.Sysinfo.is_app_install end
-      return E.Sysinfo.is_app_install, "ali" .. tmp .. ":", tmp, ":"
+      return E.Sysinfo.is_app_install("ali" .. tmp .. ":")
     end
   end
   return false

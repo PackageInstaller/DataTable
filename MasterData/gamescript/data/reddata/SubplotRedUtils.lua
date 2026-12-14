@@ -78,8 +78,7 @@ function SubplotRedUtils.GetLargeSubplotRed()
       end
     end
   end
-  do return end
-  return RedPointDataUtils.IsLargeSubplotGroupResonanceRedShow, ipairs(groupList)
+  return RedPointDataUtils.IsLargeSubplotGroupResonanceRedShow()
 end
 
 function SubplotRedUtils.GetLinkageActivityRed()
@@ -162,8 +161,7 @@ function SubplotRedUtils.GetAllDiifRedByGroupTid(groupTid)
   end
   local groupTidMap = CopyDataUtils.GetSubplotDifficult2IdMap(groupTid)
   if not groupTidMap then
-    do return SubplotRedUtils.GetRedByGroupTid end
-    return SubplotRedUtils.GetRedByGroupTid, groupTid, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil, nil
+    return SubplotRedUtils.GetRedByGroupTid(groupTid)
   end
   for _, tid in pairs(groupTidMap) do
     if SubplotRedUtils.CheckGroupRedValid(tid) then
@@ -204,8 +202,7 @@ function SubplotRedUtils.GetRedByGroupTid(groupTid)
   if achiveRed then
     return achiveRed
   end
-  do return SubplotRedUtils.GetSubplotGroupStarRed end
-  return SubplotRedUtils.GetSubplotGroupStarRed, {groupTid}, groupTid, nil, nil, SubplotRedUtils.GetRedByStageTid(stageData.stageID), stageData.stageID
+  return SubplotRedUtils.GetSubplotGroupStarRed({groupTid})
 end
 
 function SubplotRedUtils.GetSubplotGroupStarRed(args)

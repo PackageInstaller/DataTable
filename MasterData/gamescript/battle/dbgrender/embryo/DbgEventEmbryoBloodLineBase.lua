@@ -39,8 +39,7 @@ function DbgEventEmbryoBloodLineBase:GetCardItem()
   if not self.cardUid then
     return
   end
-  do return self.battlePanel.GetCardItemByUid, self.battlePanel end
-  return self.battlePanel.GetCardItemByUid, self.battlePanel, self.cardUid
+  return self.battlePanel:GetCardItemByUid(self.cardUid)
 end
 
 function DbgEventEmbryoBloodLineBase:StartBloodLineEffect(callback)

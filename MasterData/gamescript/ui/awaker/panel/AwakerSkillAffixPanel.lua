@@ -137,8 +137,7 @@ function AwakerSkillAffixPanel:GetRootPosition()
   local localPos = CS.Framework.UIUtilTool.ConvertUIWorldPosToLocalPos(parentNodePos, CS.UnityEngine.GameObject.Find("UIRoot"):GetComponent(typeof(RectTransform)), CameraManager:GetUICamera())
   local rootSize = self.parentNode:GetComponent(typeof(RectTransform)).sizeDelta
   local Pivot = self.parentNode.transform.pivot
-  do return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x end
-  return CS.UnityEngine.Vector2, localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y, (1 - Pivot.y) * rootSize.y, rootSize.y
+  return CS.UnityEngine.Vector2(localPos.x - Pivot.x * rootSize.x, localPos.y + (1 - Pivot.y) * rootSize.y)
 end
 
 function AwakerSkillAffixPanel:OnUnbind()

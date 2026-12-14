@@ -376,9 +376,6 @@ local Text_ItemGets = readonly({
   ItemGets_146380_Desc = {
     Text = "Astral Reign: Normal 6-6"
   },
-  ItemGets_146982_Desc = {
-    Text = "Clear Psyche Deepdive - Suggested Translation"
-  },
   ItemGets_147550_Desc = {
     Text = "Clear Psyche Deepdive - Suggested Translation"
   },
@@ -387,6 +384,69 @@ local Text_ItemGets = readonly({
   },
   ItemGets_147803_Desc = {
     Text = "Dismantle \"Soul Rewind Shard\""
+  },
+  ItemGets_148891_Desc = {
+    Text = "Psyche Deepdive: The Pentameron"
+  },
+  ItemGets_151451_Desc = {
+    Text = "Astral Reign: Normal 7-2"
+  },
+  ItemGets_151452_Desc = {
+    Text = "Astral Reign: Normal 7-6"
+  },
+  ItemGets_151453_Desc = {
+    Text = "Astral Reign: Normal 7-12"
+  },
+  ItemGets_151454_Desc = {
+    Text = "Astral Reign: Normal 7-13"
+  },
+  ItemGets_151455_Desc = {
+    Text = "Astral Reign: Normal 7-7"
+  },
+  ItemGets_151456_Desc = {
+    Text = "Astral Reign: Normal 7-9"
+  },
+  ItemGets_151457_Desc = {
+    Text = "Astral Reign: Normal 7-17"
+  },
+  ItemGets_151458_Desc = {
+    Text = "Main Story First Clear - Astral Reign Chapter 7"
+  },
+  ItemGets_151459_Desc = {
+    Text = "Astral Reign: Normal 7-5"
+  },
+  ItemGets_151460_Desc = {
+    Text = "Astral Reign: Normal 7-14"
+  },
+  ItemGets_151461_Desc = {
+    Text = "Astral Reign: Normal 7-16"
+  },
+  ItemGets_151462_Desc = {
+    Text = "Astral Reign: Normal 7-10"
+  },
+  ItemGets_151463_Desc = {
+    Text = "Astral Reign: Normal 7-8"
+  },
+  ItemGets_151464_Desc = {
+    Text = "Astral Reign: Normal 7-3"
+  },
+  ItemGets_151465_Desc = {
+    Text = "Astral Reign: Normal 7-15"
+  },
+  ItemGets_151466_Desc = {
+    Text = "Astral Reign: Normal 7-4"
+  },
+  ItemGets_151467_Desc = {
+    Text = "Astral Reign: Normal 7-11"
+  },
+  ItemGets_151468_Desc = {
+    Text = "Astral Reign: Normal 7-1"
+  },
+  ItemGets_151853_Desc = {
+    Text = "Psyche Deepdive: The Diaries of a Princess"
+  },
+  ItemGets_154062_Desc = {
+    Text = "Link Discord Account"
   },
   ItemGets_17853_Desc = {
     Text = "Rose Scrip Hunting"
@@ -812,7 +872,7 @@ local Text_ItemGets = readonly({
   },
   ItemGets_17999_Desc = {Text = "Awakening"},
   ItemGets_18000_Desc = {
-    Text = "Purchase Silvers"
+    Text = "Purchase Silver"
   },
   ItemGets_18001_Desc = {
     Text = "Hymn of the Womb"
@@ -845,7 +905,7 @@ local Text_ItemGets = readonly({
     Text = "Main Story Normal 5-1"
   },
   ItemGets_18011_Desc = {
-    Text = "Shadow Beyond"
+    Text = "Shadows Beyond"
   },
   ItemGets_18012_Desc = {
     Text = "Main Story Normal 5-9"
@@ -867,7 +927,7 @@ local Text_ItemGets = readonly({
   },
   ItemGets_19950_Desc = {Text = "Caro Marsh"},
   ItemGets_19951_Desc = {
-    Text = "Realm of Chaos"
+    Text = "Chaos Domain"
   },
   ItemGets_19952_Desc = {
     Text = "Aequor Legacy"
@@ -876,18 +936,18 @@ local Text_ItemGets = readonly({
     Text = "Aequor Legacy"
   },
   ItemGets_19954_Desc = {
-    Text = "Realm of Chaos"
+    Text = "Chaos Domain"
   },
   ItemGets_19955_Desc = {Text = "Caro Marsh"},
   ItemGets_19956_Desc = {
-    Text = "Realm of Chaos"
+    Text = "Chaos Domain"
   },
   ItemGets_19957_Desc = {
     Text = "Aequor Legacy"
   },
   ItemGets_19958_Desc = {Text = "Caro Marsh"},
   ItemGets_19959_Desc = {
-    Text = "Realm of Chaos"
+    Text = "Chaos Domain"
   },
   ItemGets_19960_Desc = {Text = "Caro Marsh"},
   ItemGets_19961_Desc = {
@@ -1169,7 +1229,7 @@ local Text_ItemGets = readonly({
     Text = "Main Story Normal 8-13"
   },
   ItemGets_59100_Desc = {
-    Text = "Tide of the Black Pool"
+    Text = "Tides of the Black Pool"
   },
   ItemGets_59101_Desc = {
     Text = "Main Story Normal 8-11"

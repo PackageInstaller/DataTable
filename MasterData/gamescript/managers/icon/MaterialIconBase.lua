@@ -39,6 +39,9 @@ function MaterialIconBase:SetView(view)
 end
 
 function MaterialIconBase:OnActive()
+  if self.view and self.view.binder and self.view.binder:isDestroyed() then
+    return
+  end
   if self.gameObject and self.view and self.view.binder then
     self.view.binder:UpdateLocalizedTextAndResouce(self.gameObject)
   end
@@ -214,8 +217,7 @@ function MaterialIconBase:BindTagRedDot()
     self:RefreshTagRedDot(isRed)
   end, function()
     if self.data.showRedFunc then
-      do return end
-      return self.data.showRedFunc, nil, nil, nil
+      return self.data.showRedFunc()
     end
     return ItemDataUtils.IsSpecificOnceRedItem(self.data.tid) and RedPointDataUtils.GetRedPointState(RedTypeDefine.RedType.SpecificItemOnceRed, {
       self.data.tid
@@ -278,8 +280,7 @@ function MaterialIconBase:BindAdvancedSelected()
     if not self.data.selectNumFunc then
       return ""
     end
-    do return end
-    return self.data.selectNumFunc, nil
+    return self.data.selectNumFunc()
   end)
   self.binder:BindToVisible(self.ui.Text_Article_Count, function()
     local hasChosen = self.data.selectedFunc and self.data.selectedFunc(self.data.tid, self.data.uid)
@@ -516,8 +517,7 @@ function MaterialIconBase:_IsSpecial()
 end
 
 function MaterialIconBase:_IsShowUseCount()
-  do return ItemDataUtils.IsHaveUseCount end
-  return ItemDataUtils.IsHaveUseCount, self.data.tid
+  return ItemDataUtils.IsHaveUseCount(self.data.tid)
 end
 
 return MaterialIconBase

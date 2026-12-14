@@ -25,11 +25,14 @@ function AwakerFaceManager:_StartFaceChange(awakerTid, facialExpressionSwitch)
   local faceChangeList = facialExpressionSwitch:split(",")
   for idx = 1, #faceChangeList, 2 do
     local time = tonumber(faceChangeList[idx])
-    local face = faceChangeList[idx + 1]
-    local timer = self.binder:BindTimer(time, 0, nil, function()
-      EventMgr.Instance.AwakerFaceChange:Dispatch(self:GetFaceTarget(), "" ~= face and face or nil)
-    end)
-    table.insert(self.faceTimers, timer)
+    if not time then
+    else
+      local face = faceChangeList[idx + 1]
+      local timer = self.binder:BindTimer(time, 0, nil, function()
+        EventMgr.Instance.AwakerFaceChange:Dispatch(self:GetFaceTarget(), "" ~= face and face or nil)
+      end)
+      table.insert(self.faceTimers, timer)
+    end
   end
 end
 
@@ -55,8 +58,7 @@ function AwakerFaceManager:StopSwitchFace(isHaveZeroTimeFace)
 end
 
 function AwakerFaceManager:GetFaceTarget()
-  do return AwakerDataUtils.GetAwakerResNum end
-  return AwakerDataUtils.GetAwakerResNum, self.currAwakerTid
+  return AwakerDataUtils.GetAwakerResNum(self.currAwakerTid)
 end
 
 function AwakerFaceManager:OnDestroy()

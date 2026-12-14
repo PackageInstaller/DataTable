@@ -182,14 +182,12 @@ function TeamWeaponModel:_CheckSSRWeaponForbidden(_, checkWeaponUid)
   if not unselectedWeaponUid or 0 == unselectedWeaponUid then
     return false
   end
-  do return AwakerDataUtils.CheckSSRWeaponForbidden, checkWeaponUid end
-  return AwakerDataUtils.CheckSSRWeaponForbidden, checkWeaponUid, unselectedWeaponUid
+  return AwakerDataUtils.CheckSSRWeaponForbidden(checkWeaponUid, unselectedWeaponUid)
 end
 
 function TeamWeaponModel:IsBanTid(weaponTid)
   if self.teamModel then
-    do return self.teamModel.IsBanTid, self.teamModel end
-    return self.teamModel.IsBanTid, self.teamModel, weaponTid
+    return self.teamModel:IsBanTid(weaponTid)
   end
   return false
 end
@@ -221,8 +219,7 @@ function TeamWeaponModel:_CheckSameWeaponForbidden(checkWeaponTid)
   if not unselectedWeaponUid or 0 == unselectedWeaponUid then
     return false
   end
-  do return AwakerDataUtils.CheckSameWeaponForbidden, checkWeaponTid end
-  return AwakerDataUtils.CheckSameWeaponForbidden, checkWeaponTid, unselectedWeaponUid
+  return AwakerDataUtils.CheckSameWeaponForbidden(checkWeaponTid, unselectedWeaponUid)
 end
 
 function TeamWeaponModel:GetUnselectedSlotInfo()

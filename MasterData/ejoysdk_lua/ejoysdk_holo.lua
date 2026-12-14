@@ -104,8 +104,7 @@ function M.get_player_token()
 end
 
 function M.get_player_token_body()
-  do return UTILS.deepcopy end
-  return UTILS.deepcopy, player_token_body
+  return UTILS.deepcopy(player_token_body)
 end
 
 function M.clear_player_token()
@@ -315,23 +314,20 @@ local audio_source = {
     local prefix = E.CONFIG.get_config("holo-cdn") .. "/" .. get_product_code() .. "/audio/"
     local dir1 = id:sub(-4, -3)
     local dir2 = id:sub(-2)
-    do return string.format, "%s%s/%s/%s.%s", prefix, dir1, dir2, id end
-    return string.format, "%s%s/%s/%s.%s", prefix, dir1, dir2, id, type_
+    return string.format("%s%s/%s/%s.%s", prefix, dir1, dir2, id, type_)
   end,
   RECORD_DIR = function(id, type_)
     type_ = type_ or "amr"
     local prefix = E.CONFIG.get_config("holo-cdn") .. "/" .. get_product_code() .. "/audio/"
     local dir1 = id:sub(-4, -3)
     local dir2 = id:sub(-2)
-    do return string.format, "%s%s/%s/%s.%s", prefix, dir1, dir2, id end
-    return string.format, "%s%s/%s/%s.%s", prefix, dir1, dir2, id, type_
+    return string.format("%s%s/%s/%s.%s", prefix, dir1, dir2, id, type_)
   end
 }
 
 function M.get_thumb_url(photo_info)
   local f = image_source[photo_info.source]
-  do return f, PHOTO_THUMB end
-  return f, PHOTO_THUMB, photo_info
+  return f(PHOTO_THUMB, photo_info)
 end
 
 function M.get_origin_url(photo_info)
@@ -339,14 +335,12 @@ function M.get_origin_url(photo_info)
     return
   end
   local f = image_source[photo_info.source]
-  do return f, PHOTO_ORIGIN end
-  return f, PHOTO_ORIGIN, photo_info
+  return f(PHOTO_ORIGIN, photo_info)
 end
 
 function M.get_audio_url(id, type_)
   local f = audio_source.HOLO
-  do return f, id end
-  return f, id, type_
+  return f(id, type_)
 end
 
 local function open_url(cb_url, is_webview, login_token)

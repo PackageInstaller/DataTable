@@ -22,8 +22,7 @@ function SettingBtnToggleItem:OnBind(binder)
     end
   end)
   binder:BindToText(self.ui.Text_Right_Btn_Dis, function()
-    do return LT.Text end
-    return LT.Text, "SettingToggleOpen"
+    return LT.Text("SettingToggleOpen")
   end)
   binder:BindToZ1Toggle(self.ui.Group_Right_Btn, nil, function(isOn)
     if isOn then
@@ -31,8 +30,7 @@ function SettingBtnToggleItem:OnBind(binder)
     end
   end)
   binder:BindToText(self.ui.Text_Left_Btn_Dis, function()
-    do return LT.Text end
-    return LT.Text, "SettingToggleClose"
+    return LT.Text("SettingToggleClose")
   end)
   binder:BindToZ1Toggle(self.ui.Group_Left_Btn, nil, function(isOn)
     if isOn then

@@ -228,12 +228,12 @@ return {
     y = 1873
   },
   Portrait_Full_Awaker_C03EX_AF = {
-    height = 5124,
-    pivotX = 0.4716067612171173,
-    pivotY = 0.46975019574165344,
-    width = 6815,
-    x = 3214,
-    y = 2407
+    height = 1837,
+    pivotX = 0.4488517642021179,
+    pivotY = 0.4763200879096985,
+    width = 2395,
+    x = 1075,
+    y = 875
   },
   Portrait_Full_Awaker_C03_AF = {
     height = 2348,
@@ -402,6 +402,22 @@ return {
     width = 3520,
     x = 1883,
     y = 2633
+  },
+  Portrait_Full_Awaker_C20_AF = {
+    height = 5550,
+    pivotX = 0.6767135858535767,
+    pivotY = 0.746126115322113,
+    width = 6536,
+    x = 4423,
+    y = 4141
+  },
+  Portrait_Full_Awaker_C20_HF = {
+    height = 3683,
+    pivotX = 0.6154910326004028,
+    pivotY = 0.8007059693336487,
+    width = 4338,
+    x = 2670,
+    y = 2949
   },
   Portrait_Full_Awaker_D01S01_AF = {
     height = 2362,
@@ -715,6 +731,14 @@ return {
     x = 583,
     y = 1711
   },
+  Portrait_Full_SpChar_Frog_NF = {
+    height = 3683,
+    pivotX = 0.38450899720191956,
+    pivotY = 0.6274775862693787,
+    width = 4338,
+    x = 1668,
+    y = 2311
+  },
   Portrait_Full_SpChar_Hannah_NF = {
     height = 4815,
     pivotX = 0.561019241809845,
@@ -985,11 +1009,11 @@ return {
   },
   Portrait_Fullhead_Awaker_C03EX_AF = {
     height = 250,
-    pivotX = 0.4702380895614624,
-    pivotY = 0.5759999752044678,
+    pivotX = 0.3928571343421936,
+    pivotY = 0.6439999938011169,
     width = 168,
-    x = 79,
-    y = 144
+    x = 66,
+    y = 161
   },
   Portrait_Fullhead_Awaker_C03_AF = {
     height = 250,
@@ -1126,6 +1150,14 @@ return {
     width = 168,
     x = 87,
     y = 156
+  },
+  Portrait_Fullhead_Awaker_C20_AF = {
+    height = 250,
+    pivotX = 0.5595238208770752,
+    pivotY = 0.7279999852180481,
+    width = 168,
+    x = 94,
+    y = 182
   },
   Portrait_Fullhead_Awaker_D01S01_AF = {
     height = 250,
@@ -4111,6 +4143,7 @@ return {
       Crazy2 = "Crazy2",
       Cry = "Cry",
       Cry2 = "Cry2",
+      Cry3 = "Cry3",
       Cute = "Cute",
       Happy = "Happy",
       Hate = "Hate",
@@ -4176,6 +4209,14 @@ return {
     y = 101
   },
   Portrait_Middle_Awaker_B11_AF_Face_Cry2 = {
+    height = 216,
+    pivotX = 0.5229358077049255,
+    pivotY = 0.46759259700775146,
+    width = 218,
+    x = 114,
+    y = 101
+  },
+  Portrait_Middle_Awaker_B11_AF_Face_Cry3 = {
     height = 216,
     pivotX = 0.5229358077049255,
     pivotY = 0.46759259700775146,
@@ -6084,14 +6125,172 @@ return {
     y = 115
   },
   Portrait_Middle_Awaker_C03EX_AF = {
-    facePosX = 800,
-    facePosY = 749,
+    facePosX = 880,
+    facePosY = 807,
+    faces = {
+      Angry = "Angry",
+      Avoid = "Avoid",
+      Insane = "Insane",
+      Serious = "Serious",
+      ShutEye = "ShutEye",
+      Shy = "Shy",
+      Smile = "Smile",
+      Surprised = "Surprised"
+    },
     height = 1500,
-    pivotX = 0.5049999952316284,
-    pivotY = 0.5453333258628845,
-    width = 1800,
-    x = 909,
-    y = 818
+    pivotX = 0.4819999933242798,
+    pivotY = 0.5926666855812073,
+    width = 2000,
+    x = 964,
+    y = 889
+  },
+  Portrait_Middle_Awaker_C03EX_AF_Face_Angry = {
+    height = 186,
+    pivotX = 0.4615384638309479,
+    pivotY = 0.4354838728904724,
+    width = 182,
+    x = 84,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_AF_Face_Avoid = {
+    height = 186,
+    pivotX = 0.4615384638309479,
+    pivotY = 0.4354838728904724,
+    width = 182,
+    x = 84,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_AF_Face_Insane = {
+    height = 186,
+    pivotX = 0.4615384638309479,
+    pivotY = 0.4354838728904724,
+    width = 182,
+    x = 84,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_AF_Face_Serious = {
+    height = 186,
+    pivotX = 0.4615384638309479,
+    pivotY = 0.4354838728904724,
+    width = 182,
+    x = 84,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_AF_Face_ShutEye = {
+    height = 186,
+    pivotX = 0.4615384638309479,
+    pivotY = 0.4354838728904724,
+    width = 182,
+    x = 84,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_AF_Face_Shy = {
+    height = 186,
+    pivotX = 0.4615384638309479,
+    pivotY = 0.4354838728904724,
+    width = 182,
+    x = 84,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_AF_Face_Smile = {
+    height = 186,
+    pivotX = 0.4615384638309479,
+    pivotY = 0.4354838728904724,
+    width = 182,
+    x = 84,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_AF_Face_Surprised = {
+    height = 186,
+    pivotX = 0.4615384638309479,
+    pivotY = 0.4354838728904724,
+    width = 182,
+    x = 84,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_NF = {
+    facePosX = 390,
+    facePosY = 1139,
+    faces = {
+      Angry = "Angry",
+      Avoid = "Avoid",
+      Insane = "Insane",
+      Serious = "Serious",
+      ShutEye = "ShutEye",
+      Shy = "Shy",
+      Smile = "Smile",
+      Surprised = "Surprised"
+    },
+    height = 1500,
+    pivotX = 0.39153847098350525,
+    pivotY = 0.8133333325386047,
+    width = 1300,
+    x = 509,
+    y = 1220
+  },
+  Portrait_Middle_Awaker_C03EX_NF_Face_Angry = {
+    height = 295,
+    pivotX = 0.39666667580604553,
+    pivotY = 0.2745762765407562,
+    width = 300,
+    x = 119,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_NF_Face_Avoid = {
+    height = 295,
+    pivotX = 0.39666667580604553,
+    pivotY = 0.2745762765407562,
+    width = 300,
+    x = 119,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_NF_Face_Insane = {
+    height = 295,
+    pivotX = 0.39666667580604553,
+    pivotY = 0.2745762765407562,
+    width = 300,
+    x = 119,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_NF_Face_Serious = {
+    height = 295,
+    pivotX = 0.39666667580604553,
+    pivotY = 0.2745762765407562,
+    width = 300,
+    x = 119,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_NF_Face_ShutEye = {
+    height = 295,
+    pivotX = 0.39666667580604553,
+    pivotY = 0.2745762765407562,
+    width = 300,
+    x = 119,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_NF_Face_Shy = {
+    height = 295,
+    pivotX = 0.39666667580604553,
+    pivotY = 0.2745762765407562,
+    width = 300,
+    x = 119,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_NF_Face_Smile = {
+    height = 295,
+    pivotX = 0.39666667580604553,
+    pivotY = 0.2745762765407562,
+    width = 300,
+    x = 119,
+    y = 81
+  },
+  Portrait_Middle_Awaker_C03EX_NF_Face_Surprised = {
+    height = 295,
+    pivotX = 0.39666667580604553,
+    pivotY = 0.2745762765407562,
+    width = 300,
+    x = 119,
+    y = 81
   },
   Portrait_Middle_Awaker_C03_AF = {
     facePosX = 718,
@@ -9241,6 +9440,264 @@ return {
     width = 213,
     x = 104,
     y = 91
+  },
+  Portrait_Middle_Awaker_C20_AF = {
+    facePosX = 927,
+    facePosY = 1028,
+    faces = {
+      Angry = "Angry",
+      Disgust = "Disgust",
+      Happy = "Happy",
+      Mean = "Mean",
+      Null = "Null",
+      Pain = "Pain",
+      Sad = "Sad",
+      Serious = "Serious",
+      ShutEye = "ShutEye",
+      Shy = "Shy",
+      Sleepy = "Sleepy",
+      Smile = "Smile",
+      Surprised = "Surprised"
+    },
+    height = 1500,
+    pivotX = 0.7257142663002014,
+    pivotY = 0.7393333315849304,
+    width = 1400,
+    x = 1016,
+    y = 1109
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Angry = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Disgust = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Happy = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Mean = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Null = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Pain = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Sad = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Serious = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_ShutEye = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Shy = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Sleepy = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Smile = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_AF_Face_Surprised = {
+    height = 157,
+    pivotX = 0.5597484111785889,
+    pivotY = 0.5095541477203369,
+    width = 159,
+    x = 89,
+    y = 80
+  },
+  Portrait_Middle_Awaker_C20_HF = {
+    facePosX = 755,
+    facePosY = 1210,
+    faces = {
+      Angry = "Angry",
+      Disgust = "Disgust",
+      Happy = "Happy",
+      Mean = "Mean",
+      Null = "Null",
+      Pain = "Pain",
+      Sad = "Sad",
+      Serious = "Serious",
+      ShutEye = "ShutEye",
+      Shy = "Shy",
+      Sleepy = "Sleepy",
+      Smile = "Smile",
+      Surprised = "Surprised"
+    },
+    height = 1500,
+    pivotX = 0.5512499809265137,
+    pivotY = 0.8579999804496765,
+    width = 1600,
+    x = 882,
+    y = 1287
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Angry = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Disgust = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Happy = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Mean = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Null = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Pain = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Sad = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Serious = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_ShutEye = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Shy = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Sleepy = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Smile = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
+  },
+  Portrait_Middle_Awaker_C20_HF_Face_Surprised = {
+    height = 229,
+    pivotX = 0.5336134433746338,
+    pivotY = 0.34061136841773987,
+    width = 238,
+    x = 127,
+    y = 78
   },
   Portrait_Middle_Awaker_D01S01_AF = {
     facePosX = 1038,
@@ -16047,6 +16504,72 @@ return {
     x = 112,
     y = 92
   },
+  Portrait_Middle_SpChar_C03EX_NF = {
+    facePosX = 463,
+    facePosY = 1123,
+    faces = {
+      Angry = "Angry",
+      Insane = "Insane",
+      Null = "Null",
+      Sad = "Sad",
+      Smile = "Smile",
+      Surprised = "Surprised"
+    },
+    height = 1500,
+    pivotX = 0.45307692885398865,
+    pivotY = 0.8159999847412109,
+    width = 1300,
+    x = 589,
+    y = 1224
+  },
+  Portrait_Middle_SpChar_C03EX_NF_Face_Angry = {
+    height = 300,
+    pivotX = 0.41999998688697815,
+    pivotY = 0.33666667342185974,
+    width = 300,
+    x = 126,
+    y = 101
+  },
+  Portrait_Middle_SpChar_C03EX_NF_Face_Insane = {
+    height = 300,
+    pivotX = 0.41999998688697815,
+    pivotY = 0.33666667342185974,
+    width = 300,
+    x = 126,
+    y = 101
+  },
+  Portrait_Middle_SpChar_C03EX_NF_Face_Null = {
+    height = 300,
+    pivotX = 0.41999998688697815,
+    pivotY = 0.33666667342185974,
+    width = 300,
+    x = 126,
+    y = 101
+  },
+  Portrait_Middle_SpChar_C03EX_NF_Face_Sad = {
+    height = 300,
+    pivotX = 0.41999998688697815,
+    pivotY = 0.33666667342185974,
+    width = 300,
+    x = 126,
+    y = 101
+  },
+  Portrait_Middle_SpChar_C03EX_NF_Face_Smile = {
+    height = 300,
+    pivotX = 0.41999998688697815,
+    pivotY = 0.33666667342185974,
+    width = 300,
+    x = 126,
+    y = 101
+  },
+  Portrait_Middle_SpChar_C03EX_NF_Face_Surprised = {
+    height = 300,
+    pivotX = 0.41999998688697815,
+    pivotY = 0.33666667342185974,
+    width = 300,
+    x = 126,
+    y = 101
+  },
   Portrait_Middle_SpChar_C09lce_NF = {
     facePosX = 552,
     facePosY = 1095,
@@ -17186,6 +17709,33 @@ return {
     x = 145,
     y = 127
   },
+  Portrait_Middle_SpChar_Frog_NF = {
+    facePosX = 61,
+    facePosY = 535,
+    faces = {Angry = "Angry", Serious = "Serious"},
+    height = 1500,
+    pivotX = 0.20749999582767487,
+    pivotY = 0.5360000133514404,
+    width = 1600,
+    x = 332,
+    y = 804
+  },
+  Portrait_Middle_SpChar_Frog_NF_Face_Angry = {
+    height = 552,
+    pivotX = 0.48049646615982056,
+    pivotY = 0.48731884360313416,
+    width = 564,
+    x = 271,
+    y = 269
+  },
+  Portrait_Middle_SpChar_Frog_NF_Face_Serious = {
+    height = 552,
+    pivotX = 0.48049646615982056,
+    pivotY = 0.48731884360313416,
+    width = 564,
+    x = 271,
+    y = 269
+  },
   Portrait_Middle_SpChar_Girl_NF = {
     height = 1500,
     pivotX = 0.4350000023841858,
@@ -17756,6 +18306,26 @@ return {
     x = 243,
     y = 138
   },
+  Portrait_Middle_SpChar_LittlePrince_NF = {
+    facePosX = 282,
+    facePosY = 1232,
+    height = 1650,
+    pivotX = 0.6162499785423279,
+    pivotY = 0.8169696927070618,
+    width = 800,
+    x = 493,
+    y = 1348
+  },
+  Portrait_Middle_SpChar_LittlePrincess_NF = {
+    facePosX = 267,
+    facePosY = 1242,
+    height = 1650,
+    pivotX = 0.5137500166893005,
+    pivotY = 0.8236363530158997,
+    width = 800,
+    x = 411,
+    y = 1359
+  },
   Portrait_Middle_SpChar_LittleRogers_NF = {
     facePosX = 105,
     facePosY = 1103,
@@ -17775,6 +18345,16 @@ return {
     width = 1100,
     x = 709,
     y = 1310
+  },
+  Portrait_Middle_SpChar_Lord_NF = {
+    facePosX = 732,
+    facePosY = 1196,
+    height = 1500,
+    pivotX = 0.5356249809265137,
+    pivotY = 0.878000020980835,
+    width = 1600,
+    x = 857,
+    y = 1317
   },
   Portrait_Middle_SpChar_MTCAgent_NF = {
     height = 1500,
@@ -18078,6 +18658,16 @@ return {
     width = 550,
     x = 376,
     y = 1330
+  },
+  Portrait_Middle_SpChar_Peasant_NF = {
+    facePosX = 413,
+    facePosY = 1188,
+    height = 1500,
+    pivotX = 0.5490000247955322,
+    pivotY = 0.8733333349227905,
+    width = 1000,
+    x = 549,
+    y = 1310
   },
   Portrait_Middle_SpChar_PigMale_NF = {
     height = 1500,
@@ -18929,6 +19519,16 @@ return {
     width = 300,
     x = 158,
     y = 135
+  },
+  Portrait_Middle_SpChar_Squire_NF = {
+    facePosX = 347,
+    facePosY = 1201,
+    height = 1500,
+    pivotX = 0.47699999809265137,
+    pivotY = 0.8966666460037231,
+    width = 1000,
+    x = 477,
+    y = 1345
   },
   Portrait_Middle_SpChar_StoneSanga_NF = {
     facePosX = 447,

@@ -128,14 +128,12 @@ local Text_ActorAttrType = readonly({
   ActorAttrType_18129_Text = {
     Text = "Temel Hasar"
   },
-  ActorAttrType_18130_Text = {
-    Text = "Koruyucu TP"
-  },
+  ActorAttrType_18130_Text = {Text = "Seviye"},
   ActorAttrType_18131_AttributeDesc = {
     Text = "Tur sonunda otomatik olarak yenilenen Aliemus miktarı"
   },
   ActorAttrType_18131_AttributeUpText = {
-    Text = "Aliemus Otomatik İyileşme +{s1}"
+    Text = "Aliemus Otomatik Yenilenme +{s1}"
   },
   ActorAttrType_18131_Text = {
     Text = "Aliemus Otomatik Yenilenme"
@@ -171,7 +169,7 @@ local Text_ActorAttrType = readonly({
     Text = "Bir Komut Kartı oynadığında veya Uyanış gerçekleştiğinde, harcanan her 1 Arithmetica başına {s1} S-Enerjisi kazanırsın. Bu özellik arttıkça, ek olarak kazanılan S-Enerjisi miktarı giderek azalır."
   },
   ActorAttrType_18139_AttributeUpText = {
-    Text = "Anahtar Parıltısı Yenilenmesi +{s1}"
+    Text = "Gümüş Anahtar Şarjı +{s1}"
   },
   ActorAttrType_18139_Text = {
     Text = "Gümüş Anahtar Şarjı Seviyesi"
@@ -222,7 +220,7 @@ local Text_ActorAttrType = readonly({
     Text = "Alınan İyileştirme Sayı Ayarı"
   },
   ActorAttrType_18147_AttributeUpText = {
-    Text = "Şanslı Orison Oranı +{s1}"
+    Text = "Şanslı Mühür Oranı +{s1}"
   },
   ActorAttrType_18147_Text = {
     Text = "Şanslı Mühür Oranı"
@@ -280,9 +278,7 @@ local Text_ActorAttrType = readonly({
   ActorAttrType_18160_Text = {
     Text = "Beceri 1 Seviyesi"
   },
-  ActorAttrType_18161_Text = {
-    Text = "Koruyucu TP"
-  },
+  ActorAttrType_18161_Text = {Text = "Seviye"},
   ActorAttrType_18162_Text = {
     Text = "Hasar Artışı"
   },
@@ -301,7 +297,7 @@ local Text_ActorAttrType = readonly({
   ActorAttrType_18167_AttributeUpText = {
     Text = "Savunma +{s1}"
   },
-  ActorAttrType_18167_Text = {Text = "Savunma"},
+  ActorAttrType_18167_Text = {Text = "DEF"},
   ActorAttrType_18168_AttributeDesc = {
     Text = "Uyanış Seviyesi"
   },

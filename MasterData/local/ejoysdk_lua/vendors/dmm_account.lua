@@ -151,8 +151,7 @@ function DMM.logout(params)
 end
 
 function DMM.merge_info(info, pinfo)
-  do return DMM.merge_helper, info end
-  return DMM.merge_helper, info, pinfo
+  return DMM.merge_helper(info, pinfo)
 end
 
 function DMM.simple_token()

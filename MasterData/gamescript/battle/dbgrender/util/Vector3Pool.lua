@@ -28,8 +28,7 @@ end
 
 function Vector3Pool:Pop()
   if self.index > self.size then
-    do return Vector3, 0, 0 end
-    return Vector3, 0, 0, 0
+    return Vector3(0, 0, 0)
   end
   local value = self.buffer[self.index]
   self.buffer[self.index] = nil

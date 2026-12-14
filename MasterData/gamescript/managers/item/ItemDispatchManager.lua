@@ -41,32 +41,28 @@ end
 function ItemDispatchManager:InitItem(item)
   local dispatch = self:GetDispatchByItemCid(item.tid)
   if dispatch then
-    do return dispatch.InitItem, dispatch end
-    return dispatch.InitItem, dispatch, item
+    return dispatch:InitItem(item)
   end
 end
 
 function ItemDispatchManager:SyncItem(item, reason)
   local dispatch = self:GetDispatchByItemCid(item.tid)
   if dispatch then
-    do return dispatch.SyncItem, dispatch, item end
-    return dispatch.SyncItem, dispatch, item, reason
+    return dispatch:SyncItem(item, reason)
   end
 end
 
 function ItemDispatchManager:GetItemByTid(tid)
   local dispatch = self:GetDispatchByItemCid(tid)
   if dispatch then
-    do return dispatch.GetItemByTid, dispatch end
-    return dispatch.GetItemByTid, dispatch, tid
+    return dispatch:GetItemByTid(tid)
   end
 end
 
 function ItemDispatchManager:GetItemName(tid)
   local dispatch = self:GetDispatchByItemCid(tid)
   if dispatch then
-    do return dispatch.GetItemName, dispatch end
-    return dispatch.GetItemName, dispatch, tid
+    return dispatch:GetItemName(tid)
   end
   return ""
 end
@@ -74,8 +70,7 @@ end
 function ItemDispatchManager:GetItemDesc(tid)
   local dispatch = self:GetDispatchByItemCid(tid)
   if dispatch then
-    do return dispatch.GetItemDesc, dispatch end
-    return dispatch.GetItemDesc, dispatch, tid
+    return dispatch:GetItemDesc(tid)
   end
   return ""
 end
@@ -83,8 +78,7 @@ end
 function ItemDispatchManager:GetItemIcon(tid)
   local dispatch = self:GetDispatchByItemCid(tid)
   if dispatch then
-    do return dispatch.GetItemIcon, dispatch end
-    return dispatch.GetItemIcon, dispatch, tid
+    return dispatch:GetItemIcon(tid)
   end
   return ""
 end
@@ -92,8 +86,7 @@ end
 function ItemDispatchManager:GetItemCount(tid)
   local dispatch = self:GetDispatchByItemCid(tid)
   if dispatch then
-    do return dispatch.GetItemCount, dispatch end
-    return dispatch.GetItemCount, dispatch, tid
+    return dispatch:GetItemCount(tid)
   else
     return 0
   end
@@ -102,8 +95,7 @@ end
 function ItemDispatchManager:CheckItemCount(tid, count)
   local dispatch = self:GetDispatchByItemCid(tid)
   if dispatch then
-    do return dispatch.CheckItemCount, dispatch, tid end
-    return dispatch.CheckItemCount, dispatch, tid, count
+    return dispatch:CheckItemCount(tid, count)
   else
     return false
   end
@@ -112,16 +104,14 @@ end
 function ItemDispatchManager:IsStackableItem(tid)
   local dispatch = self:GetDispatchByItemCid(tid)
   if dispatch then
-    do return dispatch.IsStackableItem end
-    return dispatch.IsStackableItem, dispatch
+    return dispatch:IsStackableItem()
   end
 end
 
 function ItemDispatchManager:IsBagItem(tid)
   local dispatch = self:GetDispatchByItemCid(tid)
   if dispatch then
-    do return dispatch.IsBagItem, dispatch end
-    return dispatch.IsBagItem, dispatch, tid
+    return dispatch:IsBagItem(tid)
   end
 end
 

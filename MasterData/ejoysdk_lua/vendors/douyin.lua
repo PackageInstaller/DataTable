@@ -503,8 +503,7 @@ function DOUYIN.supportAuth()
     if _ejoysdk.os() == "android" then
       return true
     elseif _ejoysdk.os() == "ios" then
-      do return E.Sysinfo.is_app_install end
-      return E.Sysinfo.is_app_install, "snssdk1128://"
+      return E.Sysinfo.is_app_install("snssdk1128://")
     end
   end
   return false

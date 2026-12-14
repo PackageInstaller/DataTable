@@ -1,5 +1,7 @@
 local BattleRelicSelectPanel, Super = System.NewClass("BattleRelicSelectPanel", UIBasePanel)
 BattleRelicSelectPanel.uiResCls = UI_Dbgcopy_Panel_Select_CreationResource
+local ConfirmInterval = 2
+local UnityTime = CS.UnityEngine.Time
 
 function BattleRelicSelectPanel:ctor(data, callback)
   Super.ctor(self)
@@ -11,12 +13,11 @@ end
 function BattleRelicSelectPanel:OnBind(binder)
   self.binder = binder
   binder:SetText(self.ui.Text_Desc, self.data.titleStr or LT.Text("Battle_Win_SelectRelic"))
-  UICommonBtnVibes.BindCommonBtnVibes(binder, self.ui.UI_Common_Btn_Vibes)
+  WorldStageUtils.BindCommonBtnVibesMVVM(binder, self.ui.UI_Common_Btn_Vibes)
   binder:BindZ1Button(self.ui.UI_Common_Item_Btn_2, System.fn(self, self.OnConfirmClick), function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "UniversalConfirmButton"
+    return LT.Text("UniversalConfirmButton")
   end, nil, nil, nil)
   local relics = {}
   for _, relicData in pairs(self.data.targetRelicList or {}) do
@@ -53,8 +54,15 @@ function BattleRelicSelectPanel:CreationClickCb(item)
 end
 
 function BattleRelicSelectPanel:OnConfirmClick()
-  if self.selectedItem and self.selectedItem and self.confirmCallback then
-    self.confirmCallback(self.selectedItem.uid)
+  if self.selectedItem and self.selectedItem then
+    local now = UnityTime.realtimeSinceStartup
+    if self.lastConfirmTime and now - self.lastConfirmTime < ConfirmInterval then
+      return
+    end
+    if self.confirmCallback then
+      self.lastConfirmTime = now
+      self.confirmCallback(self.selectedItem.uid)
+    end
   end
 end
 

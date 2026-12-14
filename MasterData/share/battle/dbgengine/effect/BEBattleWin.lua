@@ -39,8 +39,7 @@ function BEBattleWin:ShouldYieldLoseConfirm(winCamp)
   if not cmdServer then
     return false
   end
-  do return self.IsConfiguredConfirmState, self end
-  return self.IsConfiguredConfirmState, self, cmdServer.stateId
+  return self:IsConfiguredConfirmState(cmdServer.stateId)
 end
 
 function BEBattleWin:DoEffect()
@@ -51,7 +50,7 @@ function BEBattleWin:DoEffect()
     local confirmReason = bc.ConfirmReason.BoutLimit
     local cmdServer = self.cmdServer or self.effectConfig.cmdServer
     self.battleEngine:InfoS("BEBattleWin YieldConfirm stateId:{stateId} winCamp:{winCamp} reason:{reason}", cmdServer and cmdServer.stateId, winCamp, confirmReason)
-    self.battleEngine.recordMgr:OnConfirm(self.uid, bc.ConfirmType.Respawn, 0, confirmReason)
+    self.battleEngine.recordMgr:OnConfirm(self.uid, bc.ConfirmType.Respawn, {lives = 0, reason = confirmReason})
     local data = {
       effectUid = self.uid,
       isReliveChoose = true,
@@ -72,8 +71,7 @@ function BEBattleWin:OnConfirm(msgData)
   winCamp = winCamp or self.battleEngine.boutMgr:GetCurCamp()
   self.battleEngine:InfoS("BEBattleWin OnConfirm winCamp:{winCamp} confirm:{confirm} rewindToFirst:{rewind}", winCamp, tostring(msgData.confirm), tostring(msgData.rewindToFirst))
   self.battleEngine:ActiveBattleEnd(winCamp, true, false)
-  do return self.AfterEffect end
-  return self.AfterEffect, self, winCamp, true, false, tostring(msgData.rewindToFirst)
+  return self:AfterEffect()
 end
 
 return BEBattleWin

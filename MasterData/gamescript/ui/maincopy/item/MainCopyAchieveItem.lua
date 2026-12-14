@@ -27,15 +27,13 @@ function MainCopyAchieveItem:OnBind(binder)
     return cfg and LT.Text(cfg.Name) or ""
   end)
   binder:BindToText(self.ui.Text_Progress, function()
-    do return LT.Text, self:GetTaskProgressText() end
-    return LT.Text, self:GetTaskProgressText()
+    return LT.Text(self:GetTaskProgressText())
   end)
   binder:BindToVisible(self.ui.Group_Finish, function()
     return self.achieveState.value >= CommonDefine.MainCopyAchieveState.IsFinish
   end)
   binder:BindToVisible(self.ui.Group_Normal, function()
-    do return self.IsNotAchieved end
-    return self.IsNotAchieved, self
+    return self:IsNotAchieved()
   end)
   binder:BindToVisible(self.ui.Text_Lost, function()
     if self:IsShowTaskProgress() then
@@ -50,8 +48,7 @@ function MainCopyAchieveItem:OnBind(binder)
     return self.achieveState.value == CommonDefine.MainCopyAchieveState.IsFinish
   end)
   binder:BindToVisible(self.ui.Text_Progress, function()
-    do return self.IsShowTaskProgress end
-    return self.IsShowTaskProgress, self
+    return self:IsShowTaskProgress()
   end)
   binder:BindZ1Button(self.ui.Btn_Get, function()
     ProtoManager.Instance:ReqServer("GameRequest", "GainStageAchievementRw", function(_)
@@ -65,8 +62,7 @@ function MainCopyAchieveItem:OnBind(binder)
   end, function()
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "StoryLineTask_String_Available"
+    return LT.Text("StoryLineTask_String_Available")
   end)
   local rewards = {}
   for itemTid, itemCount in table.iteraDouble(cfg.CompleteAward or {}) do
@@ -143,8 +139,7 @@ function MainCopyAchieveItem:GetTaskProgressText()
   end
   local langKey = isOk and "MainLines_CurrentProgressGreen" or "MainLines_CurrentProgressRed"
   if count then
-    do return LT.Textf, langKey end
-    return LT.Textf, langKey, count
+    return LT.Textf(langKey, count)
   end
 end
 

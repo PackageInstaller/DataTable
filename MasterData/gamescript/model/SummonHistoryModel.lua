@@ -11,8 +11,7 @@ local function createSummonHistoryPanelState()
       rst = 1
       return rst
     end
-    do return math.ceil end
-    return math.ceil, rst / state.onePageShowNum
+    return math.ceil(rst / state.onePageShowNum)
   end
   
   state.curSummonType = table.deepclone(SummonDataUtils.GetLastSummonType())

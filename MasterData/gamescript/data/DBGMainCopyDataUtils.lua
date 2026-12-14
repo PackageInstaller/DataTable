@@ -238,23 +238,20 @@ function DBGMainCopyDataUtils.GetShowCopyId(selectHardType)
     local plot = DBGMainCopyDataUtils.GetLatestStoryLineId(copyID)
     return copyID, plot
   else
-    do return end
-    return DBGMainCopyDataUtils.GetShowCopyIdByHardCopy, DBGMainCopyDataUtils.GetLatestStoryLineId(copyID), copyID, plot
+    return DBGMainCopyDataUtils.GetShowCopyIdByHardCopy()
   end
 end
 
 function DBGMainCopyDataUtils.GetShowCopyIdByHardCopy()
   local storyLineTid = DBGMainCopyDataUtils.GetHardTypePos(TownDefine.DBGCopyLevelHardType.Hard)
   if not DT.Stage[storyLineTid] then
-    do return DBGMainCopyDataUtils.GetLatestCopyID end
-    return DBGMainCopyDataUtils.GetLatestCopyID, TownDefine.DBGCopyLevelHardType.Hard, nil, nil, nil, nil, nil
+    return DBGMainCopyDataUtils.GetLatestCopyID(TownDefine.DBGCopyLevelHardType.Hard)
   end
   local copyId = DT.Stage[storyLineTid].BelongGroup
   while true do
     local copyInfo = DataCenter.dbgMainCopyData.mainCopies[copyId]
     if not copyInfo then
-      do return DBGMainCopyDataUtils.GetLatestCopyID end
-      return DBGMainCopyDataUtils.GetLatestCopyID, TownDefine.DBGCopyLevelHardType.Hard, nil, nil, nil
+      return DBGMainCopyDataUtils.GetLatestCopyID(TownDefine.DBGCopyLevelHardType.Hard)
     end
     local featureType = CommonDefine.FeatureId.MainCopyHard
     local _, isUnlock = PlayerDataUtils.IsFeatureUnlock(featureType, copyId, false)

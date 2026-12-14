@@ -99,10 +99,10 @@ local Text_RelicConfig = readonly({
     Text = "蛻變之日即是你的死期。"
   },
   RelicConfig_100407_BattleDesc = {
-    Text = "每次造成傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
+    Text = "每次造成主動傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
   },
   RelicConfig_100407_Desc = {
-    Text = "每次造成傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
+    Text = "每次造成主動傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
   },
   RelicConfig_100407_Name = {
     Text = "<WhiteQuality:創構的纏絲瑪瑙>"
@@ -135,10 +135,10 @@ local Text_RelicConfig = readonly({
     Text = "脫胎於純粹的惡，即使這並非它所願。"
   },
   RelicConfig_100410_BattleDesc = {
-    Text = "每次造成傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
+    Text = "每次造成主動傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
   },
   RelicConfig_100410_Desc = {
-    Text = "每次造成傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
+    Text = "每次造成主動傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
   },
   RelicConfig_100410_Name = {
     Text = "<OrangeQuality:創構的纏絲瑪瑙+>"
@@ -240,10 +240,10 @@ local Text_RelicConfig = readonly({
     Text = "「仿照利莫里亞工藝打造了這枚香爐，願它能助您夜夜安寢。彌利亞姆留。」"
   },
   RelicConfig_120372_BattleDesc = {
-    Text = "手牌上限+[Arg1]。回合開始時、將 [Arg2] 張「<PVPDerivativeCardKeywords_11:不平等交換>」置入手牌。"
+    Text = "手牌上限+[Arg1]。回合開始時，將 [Arg2] 張「<PVPDerivativeCardKeywords_11:不平等交換>」置入手牌。"
   },
   RelicConfig_120372_Desc = {
-    Text = "手牌上限+[Arg1]。回合開始時、將 [Arg2] 張「<PVPDerivativeCardKeywords_11:不平等交換>」置入手牌。"
+    Text = "手牌上限+[Arg1]。回合開始時，將 [Arg2] 張「<PVPDerivativeCardKeywords_11:不平等交換>」置入手牌。"
   },
   RelicConfig_120372_Name = {
     Text = "<OrangeQuality:萬花筒>"
@@ -285,10 +285,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:「純銀的歸途· 瘋狂」>"
   },
   RelicConfig_121691_BattleDesc = {
-    Text = "所有喚醒體狂氣爆發最終傷害提升 100%、每次喚醒體在釋放狂氣爆發後、獲得其 500% 基礎狂氣的銀鑰能量、所有喚醒體基礎狂氣降低 20 點、最多降低 5 次。"
+    Text = "所有喚醒體狂氣爆發最終傷害提高 100％，每次喚醒體釋放狂氣爆發後，獲得其 500％ 基礎狂氣的銀鑰能量，所有喚醒體基礎狂氣降低 20點，最多降低 5 次。"
   },
   RelicConfig_121691_Desc = {
-    Text = "所有喚醒體狂氣爆發最終傷害提升 100%、每次喚醒體在釋放狂氣爆發後、獲得其 500% 基礎狂氣的銀鑰能量、所有喚醒體基礎狂氣降低 20 點、最多降低 5 次。"
+    Text = "所有喚醒體狂氣爆發最終傷害提高 100％，每次喚醒體釋放狂氣爆發後，獲得其 500％ 基礎狂氣的銀鑰能量，所有喚醒體基礎狂氣降低 20點，最多降低 5 次。"
   },
   RelicConfig_121691_Name = {
     Text = "<OrangeQuality:「純銀的歸途· 恐懼」>"
@@ -312,10 +312,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:「純銀的歸途· 刺骨」>"
   },
   RelicConfig_121694_BattleDesc = {
-    Text = "所有喚醒體每回合首次「指令卡」獲得 25 點狂氣並將一張<DerivativeCardKeywords_4:靈感>置入手牌。每釋放 4 次「狂氣爆發」後，解除所有喚醒體的<Seal:封印>狀態，並使所有喚醒體獲得 50 點狂氣。"
+    Text = "所有喚醒體每回合首次打出「指令卡」時獲得 25 點狂氣並將一張<DerivativeCardKeywords_4:靈感>置入手牌。每釋放 4 次「狂氣爆發」後，解除所有喚醒體的<Seal:封印>狀態，並使所有喚醒體獲得 50 點狂氣。"
   },
   RelicConfig_121694_Desc = {
-    Text = "所有喚醒體每回合首次「指令卡」獲得 25 點狂氣並將一張<DerivativeCardKeywords_4:靈感>置入手牌。每釋放 4 次「狂氣爆發」後，解除所有喚醒體的<Seal:封印>狀態，並使所有喚醒體獲得 50 點狂氣。"
+    Text = "所有喚醒體每回合首次打出「指令卡」時獲得 25 點狂氣並將一張<DerivativeCardKeywords_4:靈感>置入手牌。每釋放 4 次「狂氣爆發」後，解除所有喚醒體的<Seal:封印>狀態，並使所有喚醒體獲得 50 點狂氣。"
   },
   RelicConfig_121694_Name = {
     Text = "<OrangeQuality:「純銀的歸途· 詭譎」>"
@@ -330,19 +330,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:「純銀的歸途· 悲泣」>"
   },
   RelicConfig_122625_BattleDesc = {
-    Text = "戰鬥開始後、將 [Arg1] 張「<PVPDerivativeCardKeywords_25:茜爾維婭的紅茶>」置入手牌。"
+    Text = "戰鬥開始後，將 [Arg1] 張「<PVPDerivativeCardKeywords_25:茜爾維婭的紅茶>」置入手牌。"
   },
   RelicConfig_122625_Desc = {
-    Text = "戰鬥開始後、將 [Arg1] 張「<PVPDerivativeCardKeywords_25:茜爾維婭的紅茶>」置入手牌。"
+    Text = "戰鬥開始後，將 [Arg1] 張「<PVPDerivativeCardKeywords_25:茜爾維婭的紅茶>」置入手牌。"
   },
   RelicConfig_122625_Name = {
     Text = "<OrangeQuality:錫蘭紅茶>"
   },
   RelicConfig_122626_BattleDesc = {
-    Text = "在每輪抽牌堆裡置入 [Arg1] 張「<PVPDerivativeCardKeywords_14:現實模仿>」、所屬者為隨機喚醒體。"
+    Text = "在每輪抽牌堆裡置入 [Arg1] 張「<PVPDerivativeCardKeywords_14:現實模仿>」，所屬者為隨機喚醒體。"
   },
   RelicConfig_122626_Desc = {
-    Text = "在每輪抽牌堆裡置入 [Arg1] 張「<PVPDerivativeCardKeywords_14:現實模仿>」、所屬者為隨機喚醒體。"
+    Text = "在每輪抽牌堆裡置入 [Arg1] 張「<PVPDerivativeCardKeywords_14:現實模仿>」，所屬者為隨機喚醒體。"
   },
   RelicConfig_122626_Name = {
     Text = "<OrangeQuality:魔術手套>"
@@ -366,10 +366,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:噩夢表像>"
   },
   RelicConfig_122629_BattleDesc = {
-    Text = "抽牌堆裡會有雙倍的喚醒體卡牌。打出卡牌後，手牌數在本回合首次小於 [Arg1] 則抽 [Arg2] 牌。"
+    Text = "抽牌堆裡會有雙倍的喚醒體卡牌。打出卡牌後，手牌數在本回合首次小於 [Arg1] 則抽 [Arg2] 張牌。"
   },
   RelicConfig_122629_Desc = {
-    Text = "抽牌堆裡會有雙倍的喚醒體卡牌。打出卡牌後，手牌數在本回合首次小於 [Arg1] 則抽 [Arg2] 牌。"
+    Text = "抽牌堆裡會有雙倍的喚醒體卡牌。打出卡牌後，手牌數在本回合首次小於 [Arg1] 則抽 [Arg2] 張牌。"
   },
   RelicConfig_122629_Name = {
     Text = "<OrangeQuality:快樂唱片>"
@@ -435,10 +435,10 @@ local Text_RelicConfig = readonly({
     Text = "命運流轉，亙古不息。"
   },
   RelicConfig_129304_BattleDesc = {
-    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點、每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<OrangeQuality:維度贈禮>：探索開始時、隨機獲得 1 個維度影像造物、手牌上限提高 2 。\n<OrangeQuality:受祝儀式>：戰勝第一、第二階段的首領獎勵變更為隨機受祝造物 3 選 1。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%、「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命值。\n<RedQuality:暈眩徵兆>：戰鬥開始時、所有喚醒體當前狂氣與銀鑰能量降低 50%。\n<RedQuality:永夜長廊>：探索開始時、所有喚醒體的基礎狂氣與銀鑰能量上限提高 50%"
+    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<OrangeQuality:維度贈禮>：探索開始時，隨機獲得 1 個維度影像造物，手牌上限提高 2 。\n<OrangeQuality:受祝儀式>：戰勝第一、第二階段的首領獎勵變更為隨機受祝造物 3 選 1。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%，「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命值。\n<RedQuality:暈眩徵兆>：戰鬥開始時，所有喚醒體當前狂氣與銀鑰能量降低 50%。\n<RedQuality:永夜長廊>：探索開始時，所有喚醒體的基礎狂氣與銀鑰能量上限提高 50%"
   },
   RelicConfig_129304_Desc = {
-    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點、每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<OrangeQuality:維度贈禮>：探索開始時、隨機獲得 1 個維度影像造物、手牌上限提高 2 。\n<OrangeQuality:受祝儀式>：戰勝第一、第二階段的首領獎勵變更為隨機受祝造物 3 選 1。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%、「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命值。\n<RedQuality:暈眩徵兆>：戰鬥開始時、所有喚醒體當前狂氣與銀鑰能量降低 50%。\n<RedQuality:永夜長廊>：探索開始時、所有喚醒體的基礎狂氣與銀鑰能量上限提高 50%"
+    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<OrangeQuality:維度贈禮>：探索開始時，隨機獲得 1 個維度影像造物，手牌上限提高 2 。\n<OrangeQuality:受祝儀式>：戰勝第一、第二階段的首領獎勵變更為隨機受祝造物 3 選 1。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%，「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命值。\n<RedQuality:暈眩徵兆>：戰鬥開始時，所有喚醒體當前狂氣與銀鑰能量降低 50%。\n<RedQuality:永夜長廊>：探索開始時，所有喚醒體的基礎狂氣與銀鑰能量上限提高 50%"
   },
   RelicConfig_129304_Name = {
     Text = "<OrangeQuality:小「N」的混亂相機>"
@@ -447,22 +447,22 @@ local Text_RelicConfig = readonly({
     Text = "完蛋啦！相機徹底壞了！咦？怎麼還能工作？等等！這些限制都是什麼啊？！"
   },
   RelicConfig_129305_BattleDesc = {
-    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提高效果最大為 1 點、每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%、「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命值。"
+    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提高效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%，「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命值。"
   },
   RelicConfig_129305_Desc = {
-    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提高效果最大為 1 點、每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%、「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命值。"
+    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提高效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%，「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命值。"
   },
   RelicConfig_129305_Name = {
     Text = "<OrangeQuality:小「N」的完整相機>"
   },
   RelicConfig_129305_StoryDesc = {
-    Text = "別看了、這就是相機！嶄新出廠、童叟無欺。"
+    Text = "別看了，這就是相機！嶄新出廠，童叟無欺。"
   },
   RelicConfig_129306_BattleDesc = {
-    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點、每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<OrangeQuality:維度贈禮>：探索開始時、隨機獲得 1 個維度影像造物、手牌上限提高 1 。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%、「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命。\n<RedQuality:暈眩徵兆>：戰鬥開始時、所有喚醒體當前狂氣與銀鑰能量降低 50%。"
+    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<OrangeQuality:維度贈禮>：探索開始時，隨機獲得 1 個維度影像造物，手牌上限提高 1 。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%，「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命。\n<RedQuality:暈眩徵兆>：戰鬥開始時，所有喚醒體當前狂氣與銀鑰能量降低 50%。"
   },
   RelicConfig_129306_Desc = {
-    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點、每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<OrangeQuality:維度贈禮>：探索開始時、隨機獲得 1 個維度影像造物、手牌上限提高 1 。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%、「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命。\n<RedQuality:暈眩徵兆>：戰鬥開始時、所有喚醒體當前狂氣與銀鑰能量降低 50%。"
+    Text = "<OrangeQuality:黃金調和>：「算力調和」帶來的算力提升效果最大為 1 點，每擁有 1% 傷害強效則使得靈識研究深度效果提高 1%。\n<OrangeQuality:維度贈禮>：探索開始時，隨機獲得 1 個維度影像造物，手牌上限提高 1 。\n<RedQuality:長途倦意>：戰鬥中所有生命回覆效果降低 50%，「褪色遺骨」選擇「安葬」時變更為回覆 25％ 最大生命。\n<RedQuality:暈眩徵兆>：戰鬥開始時，所有喚醒體當前狂氣與銀鑰能量降低 50%。"
   },
   RelicConfig_129306_Name = {
     Text = "<OrangeQuality:小「N」的破舊相機>"
@@ -480,13 +480,13 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:維度影像·莫絲>"
   },
   RelicConfig_131080_BattleDesc = {
-    Text = "前 3 回合開始時、每回合觸發 1 次「海獺困境」。第 5 回合開始時移除所有「海獺困境」的負面效果並獲得「<DerivativeCardKeywords_135:二世衝擊！>」。"
+    Text = "前 3 回合開始時，每回合觸發 1 次「海獺困境」。第 5 回合開始時移除所有「海獺困境」的負面效果並獲得「<DerivativeCardKeywords_135:二世衝擊！>」。"
   },
   RelicConfig_131080_Desc = {
-    Text = "前 3 回合開始時、每回合觸發 1 次「海獺困境」。第 5 回合開始時移除所有「海獺困境」的負面效果並獲得「<DerivativeCardKeywords_135:二世衝擊！>」。"
+    Text = "前 3 回合開始時，每回合觸發 1 次「海獺困境」。第 5 回合開始時移除所有「海獺困境」的負面效果並獲得「<DerivativeCardKeywords_135:二世衝擊！>」。"
   },
   RelicConfig_131080_StoryDesc = {
-    Text = "莫絲女士強硬地說這就是造物。\n「壞人、咬他！」"
+    Text = "莫絲女士強硬地說這就是造物。\n「壞人，咬他！」"
   },
   RelicConfig_131178_BattleDesc = {
     Text = "戰鬥開始時將一張「<DerivativeCardKeywords_134:禁忌真相>」洗入牌庫。每回合抽牌數 +[Arg1]。打出指令卡後分別對手牌、抽牌堆和棄牌堆中的隨機 [Arg2] 張不帶有<ErosionColorInkKeywords:認知錯亂>的指令卡附加<ErosionColorInkKeywords:認知錯亂>。"
@@ -531,10 +531,10 @@ local Text_RelicConfig = readonly({
     Text = "蠟像師：醫生的幫手，殯儀業者的恩客，墓蟲的供養者。"
   },
   RelicConfig_13742_BattleDesc = {
-    Text = "暴擊傷害+50%。每造成的第三次攻擊必然暴擊。"
+    Text = "暴擊傷害+50％。造成的每第三次主動或觸腕傷害必定暴擊。"
   },
   RelicConfig_13742_Desc = {
-    Text = "暴擊傷害+50%。每造成的第三次攻擊必然暴擊。"
+    Text = "暴擊傷害+50％。造成的每第三次主動或觸腕傷害必定暴擊。"
   },
   RelicConfig_13742_Name = {
     Text = "<OrangeQuality:時靈擺「冥想」>"
@@ -597,10 +597,10 @@ local Text_RelicConfig = readonly({
     Text = "邏輯就像雞尾酒，攝入太多就失去它的益處了。"
   },
   RelicConfig_13749_BattleDesc = {
-    Text = "每 4 回合使所有敵人本回合受到的主動和觸腕傷害翻倍、但在該回合中釋放狂氣爆發後、封印所有喚醒體 1 回合。"
+    Text = "每 4 回合使所有敵人本回合受到的主動和觸腕傷害翻倍，但在該回合中釋放狂氣爆發後，封印所有喚醒體 1 回合。"
   },
   RelicConfig_13749_Desc = {
-    Text = "每 4 回合使所有敵人本回合受到的主動和觸腕傷害翻倍、但在該回合中釋放狂氣爆發後、封印所有喚醒體 1 回合。"
+    Text = "每 4 回合使所有敵人本回合受到的主動和觸腕傷害翻倍，但在該回合中釋放狂氣爆發後，封印所有喚醒體 1 回合。"
   },
   RelicConfig_13749_StoryDesc = {
     Text = "神聖的一部分。\n縱然與軀幹分離，其足跡也已遍佈四海。"
@@ -621,7 +621,7 @@ local Text_RelicConfig = readonly({
     Text = "暴擊率提高 25%，每回合首次造成的傷害翻倍。"
   },
   RelicConfig_13751_Desc = {
-    Text = "暴擊率提高 25%，每回合首次造成的傷害翻倍。"
+    Text = "暴擊率提高 25％，每回合首次造成的主動或觸腕傷害翻倍。"
   },
   RelicConfig_13751_Name = {
     Text = "<OrangeQuality:時靈擺「深化」>"
@@ -651,10 +651,10 @@ local Text_RelicConfig = readonly({
     Text = "需要補充內容的造物"
   },
   RelicConfig_13754_BattleDesc = {
-    Text = "你每造成的第 5 次傷害必定暴擊。"
+    Text = "你每造成的第 5 次主動或觸腕傷害必定暴擊。"
   },
   RelicConfig_13754_Desc = {
-    Text = "你每造成的第 5 次傷害必定暴擊。"
+    Text = "你每造成的第 5 次主動或觸腕傷害必定暴擊。"
   },
   RelicConfig_13754_Name = {
     Text = "<WhiteQuality:視力矯正器>"
@@ -1291,7 +1291,7 @@ local Text_RelicConfig = readonly({
     Text = "戰鬥開始時，所有敵人獲得 [Arg1] 點<RetaliateIconKeywords:反擊>。每當造成傷害時，狂氣最低的喚醒體獲得 6 點狂氣。"
   },
   RelicConfig_13816_Desc = {
-    Text = "戰鬥開始時，所有敵人獲得 [Arg1] 點<RetaliateIconKeywords:反擊>。每當造成傷害時，狂氣最低的喚醒體獲得 6 點狂氣。"
+    Text = "戰鬥開始時，所有敵人獲得 [Arg1] 點<RetaliateIconKeywords:反擊>。每當造成主動或觸腕傷害時，狂氣最低的喚醒體獲得 6 點狂氣。"
   },
   RelicConfig_13816_Name = {
     Text = "<RedQuality:☆哀嚎搖鈴☆>"
@@ -1474,10 +1474,10 @@ local Text_RelicConfig = readonly({
     Text = "「哎呀，懷錶停了。」"
   },
   RelicConfig_13833_BattleDesc = {
-    Text = "每造成 1 次傷害，對目標施加 [Arg1] 層<IntoxicationIconKeywords:中毒>。若本場戰鬥內觸發次數累計達 25 次，立刻觸發全體敵方<IntoxicationIconKeywords:中毒>。"
+    Text = "每造成 1 次主動或觸腕傷害，對目標施加 [Arg1] 層<IntoxicationIconKeywords:中毒>。若本場戰鬥內觸發次數累計達 25 次，立刻觸發全體敵方<IntoxicationIconKeywords:中毒>。"
   },
   RelicConfig_13833_Desc = {
-    Text = "每造成 1 次傷害，對目標施加 [Arg1] 層<IntoxicationIconKeywords:中毒>。若本場戰鬥內觸發次數累計達 25 次，立刻觸發全體敵方<IntoxicationIconKeywords:中毒>。"
+    Text = "每造成 1 次主動或觸腕傷害，對目標施加 [Arg1] 層<IntoxicationIconKeywords:中毒>。若本場戰鬥內觸發次數累計達 25 次，立刻觸發全體敵方<IntoxicationIconKeywords:中毒>。"
   },
   RelicConfig_13833_Name = {
     Text = "<OrangeQuality:☆蒙塵縫紉機☆>"
@@ -1552,10 +1552,10 @@ local Text_RelicConfig = readonly({
     Text = "「別害怕，這只是魔術。」"
   },
   RelicConfig_13840_BattleDesc = {
-    Text = "每 3 回合對所有敵人添加 1 層<WeaknessIconKeywords:虛弱>。對<WeaknessIconKeywords:虛弱>敵人造成傷害後獲得  [Arg1] 點臨時<PowerIconKeywords:力量>，每回合最多觸發 3 次。"
+    Text = "每 3 回合對所有敵人添加 1 層<WeaknessIconKeywords:虛弱>。對<WeaknessIconKeywords:虛弱>敵人造成主動傷害後獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，每回合最多觸發 3 次。"
   },
   RelicConfig_13840_Desc = {
-    Text = "每 3 回合對所有敵人添加 1 層<WeaknessIconKeywords:虛弱>。對<WeaknessIconKeywords:虛弱>敵人造成傷害後獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，每回合最多觸發 3 次。"
+    Text = "每 3 回合對所有敵人添加 1 層<WeaknessIconKeywords:虛弱>。對<WeaknessIconKeywords:虛弱>敵人造成主動傷害後獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，每回合最多觸發 3 次。"
   },
   RelicConfig_13840_Name = {
     Text = "<WhiteQuality:惡童>"
@@ -1594,10 +1594,10 @@ local Text_RelicConfig = readonly({
     Text = "一位精神錯亂的藝術家留下的最後作品，據說能從其中看到他驚恐的面容。"
   },
   RelicConfig_13845_BattleDesc = {
-    Text = "耗盡最後 1 點算力時，獲得 2 算力。每回合最多觸發 2 次。"
+    Text = "耗盡最後 1 點算力時，獲得 2 點算力。每回合最多觸發 2 次。"
   },
   RelicConfig_13845_Desc = {
-    Text = "耗盡最後 1 點算力時，獲得 2 算力。每回合最多觸發 2 次。"
+    Text = "耗盡最後 1 點算力時，獲得 2 點算力。每回合最多觸發 2 次。"
   },
   RelicConfig_13845_Name = {
     Text = "<OrangeQuality:☆銀白差分機☆>"
@@ -1639,10 +1639,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時靈擺「不潔」>"
   },
   RelicConfig_13849_BattleDesc = {
-    Text = "每回合造成第 3 次傷害後，獲得 [Arg1] 點護盾。每回合造成第 6 次傷害後，獲得 [Arg2] 點<PowerIconKeywords:力量>。"
+    Text = "每回合造成第 3 次主動或觸腕傷害後，獲得 [Arg1] 點護盾。每回合造成第 6 次主動或觸腕傷害後，獲得 [Arg2] 點<PowerIconKeywords:力量>。"
   },
   RelicConfig_13849_Desc = {
-    Text = "每回合造成第 3 次傷害後，獲得 [Arg1] 點護盾。每回合造成第 6 次傷害後，獲得 [Arg2] 點<PowerIconKeywords:力量>。"
+    Text = "每回合造成第 3 次主動或觸腕傷害後，獲得 [Arg1] 點護盾。每回合造成第 6 次主動或觸腕傷害後，獲得 [Arg2] 點<PowerIconKeywords:力量>。"
   },
   RelicConfig_13849_StoryDesc = {
     Text = "看來，他也沒能逃出去。"
@@ -1669,10 +1669,10 @@ local Text_RelicConfig = readonly({
     Text = "縱享歡樂，但不可食用。"
   },
   RelicConfig_13853_BattleDesc = {
-    Text = "每當造成傷害時獲得 [Arg1] 點臨時<RetaliateIconKeywords:反擊>，每回合最多觸發 5 次，第 5 次觸發時將一張 <DerivativeCardKeywords_4:「靈感」> 置入抽牌堆。"
+    Text = "每當造成主動或觸腕傷害時獲得 [Arg1] 點臨時<RetaliateIconKeywords:反擊>，每回合最多觸發 5 次，第 5 次觸發時將一張 <DerivativeCardKeywords_4:「靈感」> 置入抽牌堆。"
   },
   RelicConfig_13853_Desc = {
-    Text = "每當造成傷害時獲得 [Arg1] 點臨時<RetaliateIconKeywords:反擊>，每回合最多觸發 5 次，第 5 次觸發時將一張 <DerivativeCardKeywords_4:「靈感」> 置入抽牌堆。"
+    Text = "每當造成主動或觸腕傷害時獲得 [Arg1] 點臨時<RetaliateIconKeywords:反擊>，每回合最多觸發 5 次，第 5 次觸發時將一張 <DerivativeCardKeywords_4:「靈感」> 置入抽牌堆。"
   },
   RelicConfig_13853_Name = {
     Text = "<WhiteQuality:遺落的祭祀刀>"
@@ -1777,10 +1777,10 @@ local Text_RelicConfig = readonly({
     Text = "笑個痛快！"
   },
   RelicConfig_13862_BattleDesc = {
-    Text = "拾取後永久失去 [Arg1] <PowerIconKeywords:力量> 。每當造成傷害時，回復 [Arg2] 點生命，每回合最多觸發 6 次。"
+    Text = "拾取後永久失去 [Arg1] <ExhaustionIconKeywords:力量> 。每當造成主動或觸腕傷害時，回覆 [Arg2] 點生命，每回合最多觸發 6 次。"
   },
   RelicConfig_13862_Desc = {
-    Text = "拾取後永久失去 [Arg1] <PowerIconKeywords:力量> 。每當造成傷害時，回復 [Arg2] 點生命，每回合最多觸發 6 次。"
+    Text = "拾取後永久失去 [Arg1] <ExhaustionIconKeywords:力量> 。每當造成主動或觸腕傷害時，回覆 [Arg2] 點生命，每回合最多觸發 6 次。"
   },
   RelicConfig_13862_Name = {
     Text = "<RedQuality:七鰓鰻之吻>"
@@ -1825,10 +1825,10 @@ local Text_RelicConfig = readonly({
     Text = "著名小提琴家埃裡克·艾克施坦因的提琴。\n如今，它已不可再奏響。"
   },
   RelicConfig_13866_BattleDesc = {
-    Text = "每 3 回合對所有敵人添加 1 層<VulnerabilityIconKeywords:易傷>。對<VulnerabilityIconKeywords:易傷>敵人造成傷害後，使其失去 [Arg1] 點臨時<PowerIconKeywords:力量>，每回合最多觸發 3 次。"
+    Text = "每 3 回合對所有敵人添加 1 層<VulnerabilityIconKeywords:易傷>。對<VulnerabilityIconKeywords:易傷>敵人造成主動傷害後，使其失去 [Arg1] 點臨時<ExhaustionIconKeywords:力量>，每回合最多觸發 3 次。"
   },
   RelicConfig_13866_Desc = {
-    Text = "每 3 回合對所有敵人添加 1 層<VulnerabilityIconKeywords:易傷>。對<VulnerabilityIconKeywords:易傷>敵人造成傷害後，使其失去 [Arg1] 點臨時<PowerIconKeywords:力量>，每回合最多觸發 3 次。"
+    Text = "每 3 回合對所有敵人添加 1 層<VulnerabilityIconKeywords:易傷>。對<VulnerabilityIconKeywords:易傷>敵人造成主動傷害後，使其失去 [Arg1] 點臨時<ExhaustionIconKeywords:力量>，每回合最多觸發 3 次。"
   },
   RelicConfig_13866_StoryDesc = {
     Text = "在夜的歡笑聲中，獨木舟的剪影在湖面上自如地滑動。"
@@ -2341,19 +2341,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時靈擺「入夢」>"
   },
   RelicConfig_13916_BattleDesc = {
-    Text = "釋放狂氣爆發後、下一張打出的指令卡生效 2 次。"
+    Text = "釋放狂氣爆發後，下一張打出的指令卡生效 2 次。"
   },
   RelicConfig_13916_Desc = {
-    Text = "釋放狂氣爆發後、下一張打出的指令卡生效 2 次。"
+    Text = "釋放狂氣爆發後，下一張打出的指令卡生效 2 次。"
   },
   RelicConfig_13916_Name = {
     Text = "<OrangeQuality:時靈擺「潛遊」>"
   },
   RelicConfig_13917_BattleDesc = {
-    Text = "若敵人的意圖為攻擊，造成傷害後使其 <PowerIconKeywords:力量>臨時降低 [Arg1] 點，否則附加等同於 25% 傷害的<BleedingIconKeywords:出血>，每回合最多觸發 6 次。"
+    Text = "若敵人的意圖為攻擊，造成傷害後使其 <ExhaustionIconKeywords:力量>臨時降低 [Arg1] 點，否則附加等同於 25% 傷害的<BleedingIconKeywords:出血>，每回合最多觸發 6 次。"
   },
   RelicConfig_13917_Desc = {
-    Text = "若敵人的意圖為攻擊，造成傷害後使其 <PowerIconKeywords:力量>臨時降低 [Arg1] 點，否則附加等同於 25% 傷害的<BleedingIconKeywords:出血>，每回合最多觸發 6 次。"
+    Text = "若敵人的意圖為攻擊，造成傷害後使其 <ExhaustionIconKeywords:力量>臨時降低 [Arg1] 點，否則附加等同於 25% 傷害的<BleedingIconKeywords:出血>，每回合最多觸發 6 次。"
   },
   RelicConfig_13917_Name = {
     Text = "<WhiteQuality:異形之心>"
@@ -2362,10 +2362,10 @@ local Text_RelicConfig = readonly({
     Text = "兩顆相依相偎的「心臟」。"
   },
   RelicConfig_13918_BattleDesc = {
-    Text = "每次造成傷害時，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，最多堆疊 3 次。層數滿時效果翻倍。"
+    Text = "每當造成主動傷害時，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，最多堆疊 3 次。層數滿時效果翻倍。"
   },
   RelicConfig_13918_Desc = {
-    Text = "每次造成傷害時，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，最多堆疊 3 次。層數滿時效果翻倍。"
+    Text = "每當造成主動傷害時，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，最多堆疊 3 次。層數滿時效果翻倍。"
   },
   RelicConfig_13918_Name = {
     Text = "<WhiteQuality:纏絲瑪瑙>"
@@ -2419,10 +2419,10 @@ local Text_RelicConfig = readonly({
     Text = "日漸消融。"
   },
   RelicConfig_13923_BattleDesc = {
-    Text = "每造成 1 次傷害，獲得 [Arg1] 點護盾。回合開始時每有 3 點剩餘護盾，獲得 1 點臨時<PowerIconKeywords:力量>和觸腕傷害。"
+    Text = "每造成 1 次主動或觸腕傷害，獲得 [Arg1] 點護盾。回合開始時每有 3 點剩餘護盾，獲得 1 點臨時<PowerIconKeywords:力量>和觸腕傷害。"
   },
   RelicConfig_13923_Desc = {
-    Text = "每造成 1 次傷害，獲得 [Arg1] 點護盾。回合開始時每有 3 點剩餘護盾，獲得 1 點臨時<PowerIconKeywords:力量>和觸腕傷害。"
+    Text = "每造成 1 次主動或觸腕傷害，獲得 [Arg1] 點護盾。回合開始時每有 3 點剩餘護盾，獲得 1 點臨時<PowerIconKeywords:力量>和觸腕傷害。"
   },
   RelicConfig_13923_Name = {
     Text = "<OrangeQuality:時靈擺「隱秘」>"
@@ -2767,10 +2767,10 @@ local Text_RelicConfig = readonly({
     Text = "甜美而貴重……嗎？"
   },
   RelicConfig_148525_BattleDesc = {
-    Text = "回合開始時負誓·奧吉爾獲得 [Arg1] 點狂氣，「暗湧」不再減少抽牌數。"
+    Text = "回合開始時負誓·奧吉爾獲得 [Arg1] 點狂氣，「暗湧」不再減少抽牌數。「暗湧」和「自罪」的上限提高為 5。"
   },
   RelicConfig_148525_Desc = {
-    Text = "回合開始時負誓·奧吉爾獲得 [Arg1] 點狂氣，「暗湧」不再減少抽牌數。"
+    Text = "回合開始時負誓·奧吉爾獲得 [Arg1] 點狂氣，「暗湧」不再減少抽牌數。「暗湧」和「自罪」的上限提高為 5。"
   },
   RelicConfig_148525_Name = {
     Text = "<OrangeQuality:維度影像·負誓·奧吉爾>"
@@ -2784,11 +2784,59 @@ local Text_RelicConfig = readonly({
   RelicConfig_149665_StoryDesc = {
     Text = "它並非帶來寒冷。\n它只是提醒大地，冬天從未離去。"
   },
+  RelicConfig_150663_BattleDesc = {
+    Text = "探索開始時造物上限+1，當前環境視為「冰域」。"
+  },
+  RelicConfig_150663_Desc = {
+    Text = "探索開始時造物上限+1，當前環境視為「冰域」。"
+  },
+  RelicConfig_150663_StoryDesc = {
+    Text = "它並非帶來寒冷。\n它只是提醒大地，冬天從未離去。"
+  },
+  RelicConfig_151981_BattleDesc = {
+    Text = "手牌上限 +1。戰鬥開始時將 1 張<DerivativeCardKeywords_164:「坩堝」>置入手中。回合開始時，若手中持有<DerivativeCardKeywords_164:「坩堝」>，可以從手牌中消耗 1 張卡牌置入<DerivativeCardKeywords_164:「坩堝」>。滿足煉製條件後，<DerivativeCardKeywords_164:「坩堝」>變化為<DerivativeCardKeywords_165:「魔藥」>。"
+  },
+  RelicConfig_151981_Desc = {
+    Text = "手牌上限 +1。戰鬥開始時將 1 張<DerivativeCardKeywords_164:「坩堝」>置入手中。回合開始時，若手中持有<DerivativeCardKeywords_164:「坩堝」>，可以從手牌中消耗 1 張卡牌置入<DerivativeCardKeywords_164:「坩堝」>。滿足煉製條件後，<DerivativeCardKeywords_164:「坩堝」>變化為<DerivativeCardKeywords_165:「魔藥」>。"
+  },
+  RelicConfig_151981_StoryDesc = {
+    Text = "經過一千年也沒人能懂，為什麼在一個發生在血月之下、午夜森林中有女巫有先知的故事裡，還需要競選一個警長。"
+  },
+  RelicConfig_152074_BattleDesc = {
+    Text = "回合開始時和釋放狂氣爆發後獲得 1 層「<Genesis_Ogier_Tips_1:疾馳>」。每釋放 2 次鑰令後，將「<Genesis_Ogier_Tips_1:疾馳>」轉化為「<Genesis_Ogier_Tips_2:衝鋒>」。「<Genesis_Ogier_Tips_2:衝鋒>」首次到達 16 層後移除「<Genesis_Ogier_Tips_2:衝鋒>」並獲得「<Genesis_Ogier_Tips_3:長驅至榮光>」。"
+  },
+  RelicConfig_152074_Desc = {
+    Text = "回合開始時和釋放狂氣爆發後獲得 1 層「<Genesis_Ogier_Tips_1:疾馳>」。每釋放 2 次鑰令後，將「<Genesis_Ogier_Tips_1:疾馳>」轉化為「<Genesis_Ogier_Tips_2:衝鋒>」。「<Genesis_Ogier_Tips_2:衝鋒>」首次到達 16 層後移除「<Genesis_Ogier_Tips_2:衝鋒>」並獲得「<Genesis_Ogier_Tips_3:長驅至榮光>」。"
+  },
+  RelicConfig_152074_Name = {
+    Text = "儀典馬刺"
+  },
+  RelicConfig_152074_StoryDesc = {
+    Text = "屬於騎士的象徵，由王上親自授予，鍍以金色。而身為見習騎士的他僅能擁有一對銀製品——至於鍍金的可能，早已徹底斷絕。"
+  },
+  RelicConfig_152481_BattleDesc = {
+    Text = "回合開始時薇薇安獲得 [Arg1] 點狂氣。<LianyaoKeywords:魔藥煉製>次數上限由 3 提高為 5。戰鬥開始時進行 1 次<LianyaoKeywords:魔藥煉製>並使<DerivativeCardKeywords_166:魔藥坩堝>倒計時 –3。"
+  },
+  RelicConfig_152481_Desc = {
+    Text = "回合開始時薇薇安獲得 [Arg1] 點狂氣。<LianyaoKeywords:魔藥煉製>次數上限由 3 提高為 5。戰鬥開始時進行 1 次<LianyaoKeywords:魔藥煉製>並使<DerivativeCardKeywords_166:魔藥坩堝>倒計時 –3。"
+  },
+  RelicConfig_152481_Name = {
+    Text = "<OrangeQuality:維度影像·薇薇安>"
+  },
+  RelicConfig_153931_BattleDesc = {
+    Text = "回合開始時墨菲獲得 [Arg1] 狂氣。墨菲的「打擊」和「防禦」能夠將 [Arg2]% 的「獻祭」轉化為臨時觸腕傷害，但每回合最多生效 1 次。"
+  },
+  RelicConfig_153931_Desc = {
+    Text = "回合開始時墨菲獲得 [Arg1] 狂氣。墨菲的「打擊」和「防禦」能夠將 [Arg2]% 的「獻祭」轉化為臨時觸腕傷害，但每回合最多生效 1 次。"
+  },
+  RelicConfig_153931_Name = {
+    Text = "<OrangeQuality:維度影像·墨菲>"
+  },
   RelicConfig_20164_BattleDesc = {
-    Text = "每造成 1 次傷害，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，最多 5 層，層數滿時獲得 [Arg1] 點<PowerIconKeywords:力量>。"
+    Text = "每造成 1 次主動或觸腕傷害，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，最多 5 層，層數滿時獲得 [Arg1] 點<PowerIconKeywords:力量>。"
   },
   RelicConfig_20164_Desc = {
-    Text = "每造成 1 次傷害，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，最多 5 層，層數滿時獲得 [Arg1] 點<PowerIconKeywords:力量>。"
+    Text = "每造成 1 次主動或觸腕傷害，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>，最多 5 層，層數滿時獲得 [Arg1] 點<PowerIconKeywords:力量>。"
   },
   RelicConfig_20164_Name = {
     Text = "<OrangeQuality:時靈擺「未眠」>"
@@ -2920,7 +2968,7 @@ local Text_RelicConfig = readonly({
     Text = "拾取後死亡抵抗翻倍。造成傷害後，還會對目標施加等同於傷害 50% 的<BleedingIconKeywords:出血>。每觸發 1 次死亡抵抗，全體敵人的出血立刻觸發 1 次。"
   },
   RelicConfig_20177_Desc = {
-    Text = "拾取後死亡抵抗翻倍。造成傷害後，還會對目標施加等同於傷害 50% 的<BleedingIconKeywords:出血>。每觸發 1 次死亡抵抗，全體敵人的出血立刻觸發 1 次。"
+    Text = "拾取後死亡抵抗翻倍。造成主動或觸腕傷害後，還會對目標施加等同於傷害 50％ 的<BleedingIconKeywords:出血>。每觸發 1 次死亡抵抗，全體敵人的出血立刻觸發 1 次。"
   },
   RelicConfig_20177_Name = {
     Text = "<OrangeQuality:時靈擺「復甦」>"
@@ -2959,10 +3007,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時靈擺「回噬」>"
   },
   RelicConfig_23689_BattleDesc = {
-    Text = "拾取後所有喚醒體獲得 30 點狂氣。每釋放 1 次狂氣爆發增加 1 點計數。釋放鑰令後，獲得  [Arg1] 點臨時戒備、 [Arg2] 點臨時<PowerIconKeywords:力量>和所有喚醒體獲得 6 點狂氣，消耗所有計數，每點計數額外生效 1 次。"
+    Text = "拾取後所有喚醒體獲得 30 點狂氣。每釋放 1 次狂氣爆發增加 1 點計數。釋放鑰令後，獲得 [Arg1] 點臨時戒備、[Arg2] 點臨時<PowerIconKeywords:力量>，並使所有喚醒體獲得 6 點狂氣，消耗所有計數，每點計數額外生效 1 次。"
   },
   RelicConfig_23689_Desc = {
-    Text = "拾取後所有喚醒體獲得 30 點狂氣。每釋放 1 次狂氣爆發增加 1 點計數。釋放鑰令後，獲得  [Arg1] 點臨時戒備、 [Arg2] 點臨時<PowerIconKeywords:力量>和所有喚醒體獲得 6 點狂氣，消耗所有計數，每點計數額外生效 1 次。"
+    Text = "拾取後所有喚醒體獲得 30 點狂氣。每釋放 1 次狂氣爆發增加 1 點計數。釋放鑰令後，獲得 [Arg1] 點臨時戒備、[Arg2] 點臨時<PowerIconKeywords:力量>，並使所有喚醒體獲得 6 點狂氣，消耗所有計數，每點計數額外生效 1 次。"
   },
   RelicConfig_23689_Name = {
     Text = "<OrangeQuality:時靈擺「蓄力」>"
@@ -2977,19 +3025,19 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時靈擺「間隙」>"
   },
   RelicConfig_23691_BattleDesc = {
-    Text = "每造成 5 次傷害，回復 [Arg1] 點生命。每失去 1 次生命 ，觸腕傷害 +[Arg2]，若失去生命超過 [Arg3] 點，激發所有觸腕 1 次。"
+    Text = "每造成 5 次主動或觸腕傷害，回覆 [Arg1] 點生命。每失去 1 次生命 ，觸腕傷害 +[Arg2]，若失去生命超過 10％ 最大生命值，激發所有觸腕 1 次。"
   },
   RelicConfig_23691_Desc = {
-    Text = "每造成 5 次傷害，回復 [Arg1] 點生命。每失去 1 次生命 ，觸腕傷害 +[Arg2]，若失去生命超過 10% 最大生命，激發所有觸腕 1 次。"
+    Text = "每造成 5 次主動或觸腕傷害，回覆 [Arg1] 點生命。每失去 1 次生命 ，觸腕傷害 +[Arg2]，若失去生命超過 10％ 最大生命值，激發所有觸腕 1 次。"
   },
   RelicConfig_23691_Name = {
     Text = "<OrangeQuality:時靈擺「潮湧」>"
   },
   RelicConfig_35135_BattleDesc = {
-    Text = "每造成 1 次傷害，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>和 [Arg2] 點臨時觸腕傷害，每回合最多觸發 12 次。若 1 回合內造成了 4 次傷害，對全體敵人施加 1 層易傷並獲得 [Arg3] 點護盾，若造成了 8 次傷害，對全體敵人施加 1 層虛弱並回復 [Arg3] 點生命。"
+    Text = "每造成 1 次主動或觸腕傷害，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>和 [Arg2] 點臨時觸腕傷害，每回合最多觸發 12 次。若 1 回合內造成了 4 次傷害，對全體敵人施加 1 層易傷並獲得 [Arg3] 點護盾，若造成了 8 次傷害，對全體敵人施加 1 層虛弱並回覆 [Arg3] 點生命。"
   },
   RelicConfig_35135_Desc = {
-    Text = "每造成 1 次傷害，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>和 [Arg2] 點臨時觸腕傷害，每回合最多觸發 12 次。若 1 回合內造成了 4 次傷害，對全體敵人施加 1 層易傷並獲得 [Arg3] 點護盾，若造成了 8 次傷害，對全體敵人施加 1 層虛弱並回復 [Arg3] 點生命。"
+    Text = "每造成 1 次主動或觸腕傷害，獲得 [Arg1] 點臨時<PowerIconKeywords:力量>和 [Arg2] 點臨時觸腕傷害，每回合最多觸發 12 次。若 1 回合內造成了 4 次傷害，對全體敵人施加 1 層易傷並獲得 [Arg3] 點護盾，若造成了 8 次傷害，對全體敵人施加 1 層虛弱並回覆 [Arg3] 點生命。"
   },
   RelicConfig_35135_Name = {
     Text = "<OrangeQuality:時靈擺「入迷」>"
@@ -3022,10 +3070,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時靈擺「蔓延」>"
   },
   RelicConfig_35139_BattleDesc = {
-    Text = "拾取後隊伍傷害強效增加 30%。每造成的第 4 次傷害必定暴擊，且暴擊傷害提高 50%，若該次傷害造成了擊殺，獲得 5 點黑印。"
+    Text = "拾取後隊伍傷害強效增加 30％。每造成的第 4 次主動或觸腕傷害必定暴擊，且暴擊傷害提高 50％，若該次傷害造成了擊殺，獲得 5 點黑印。"
   },
   RelicConfig_35139_Desc = {
-    Text = "拾取後隊伍傷害強效增加 30%。每造成的第 4 次傷害必定暴擊，且暴擊傷害提高 50%，若該次傷害造成了擊殺，獲得 5 點黑印。"
+    Text = "拾取後隊伍傷害強效增加 30％。每造成的第 4 次主動或觸腕傷害必定暴擊，且暴擊傷害提高 50％，若該次傷害造成了擊殺，獲得 5 點黑印。"
   },
   RelicConfig_35139_Name = {
     Text = "<OrangeQuality:時靈擺「終結」>"
@@ -3049,10 +3097,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時靈擺「不眠」>"
   },
   RelicConfig_39302_BattleDesc = {
-    Text = "每造成 4 次傷害，將 1 張<DerivativeCardKeywords_4:「靈感」>洗入抽牌堆，每回合最多觸發 3 次。釋放狂氣爆發後，打出並消耗牌庫中所有的<DerivativeCardKeywords_4:「靈感」>。"
+    Text = "每造成 4 次主動或觸腕傷害，將 1 張<DerivativeCardKeywords_4:「靈感」>洗入抽牌堆，每回合最多觸發 3 次。釋放狂氣爆發後，打出並消耗牌庫中所有的<DerivativeCardKeywords_4:「靈感」>。"
   },
   RelicConfig_39302_Desc = {
-    Text = "每造成 4 次傷害，將 1 張<DerivativeCardKeywords_4:「靈感」>洗入抽牌堆，每回合最多觸發 3 次。釋放狂氣爆發後，打出並消耗牌庫中所有的<DerivativeCardKeywords_4:「靈感」>。"
+    Text = "每造成 4 次主動或觸腕傷害，將 1 張<DerivativeCardKeywords_4:「靈感」>洗入抽牌堆，每回合最多觸發 3 次。釋放狂氣爆發後，打出並消耗牌庫中所有的<DerivativeCardKeywords_4:「靈感」>。"
   },
   RelicConfig_39302_Name = {
     Text = "<OrangeQuality:時靈擺「迷夢」>"
@@ -3115,10 +3163,10 @@ local Text_RelicConfig = readonly({
     Text = "聽，有誰在裡面呼喚。"
   },
   RelicConfig_44594_BattleDesc = {
-    Text = "每 2 回合使所有敵人受到的主動和觸腕傷害翻倍、但在該回合中每釋放 1 次狂氣爆發、封印所有喚醒體 1 回合、自身易傷。"
+    Text = "每 2 回合使所有敵人受到的主動和觸腕傷害翻倍，但在該回合中每釋放 1 次狂氣爆發，封印所有喚醒體 1 回合，自身易傷。"
   },
   RelicConfig_44594_Desc = {
-    Text = "每 2 回合使所有敵人受到的主動和觸腕傷害翻倍、但在該回合中每釋放 1 次狂氣爆發、封印所有喚醒體 1 回合、自身易傷。"
+    Text = "每 2 回合使所有敵人受到的主動和觸腕傷害翻倍，但在該回合中每釋放 1 次狂氣爆發，封印所有喚醒體 1 回合，自身易傷。"
   },
   RelicConfig_44594_Name = {
     Text = "<RedQuality:負罪·行道之骸>"
@@ -3163,10 +3211,10 @@ local Text_RelicConfig = readonly({
     Text = "貪婪者以他人為物，在他人的痛苦中攫取自己的享樂。"
   },
   RelicConfig_44608_BattleDesc = {
-    Text = "拾取後永久失去 [Arg1] <PowerIconKeywords:力量> 。每當造成傷害時，回復 [Arg2] 點生命，每回合最多觸發 6 次。"
+    Text = "拾取後永久失去 [Arg1] <ExhaustionIconKeywords:力量> 。每當造成主動或觸腕傷害時，回覆 [Arg2] 點生命，每回合最多觸發 6 次。"
   },
   RelicConfig_44608_Desc = {
-    Text = "拾取後永久失去 [Arg1] <PowerIconKeywords:力量> 。每當造成傷害時，回復 [Arg2] 點生命，每回合最多觸發 6 次。"
+    Text = "拾取後永久失去 [Arg1] <ExhaustionIconKeywords:力量> 。每當造成主動或觸腕傷害時，回覆 [Arg2] 點生命，每回合最多觸發 6 次。"
   },
   RelicConfig_44608_Name = {
     Text = "<RedQuality:負罪·七鰓鰻之吻>"
@@ -3253,10 +3301,10 @@ local Text_RelicConfig = readonly({
     Text = "貪婪者將自己的過錯銘刻在心，並潛心為自己的過去贖罪。"
   },
   RelicConfig_44662_BattleDesc = {
-    Text = "每 2 回合使所有敵人受到的主動和觸腕傷害翻倍、在本回合每釋放 1 次狂氣爆發、隨機驅散 1 種負面狀態。"
+    Text = "每 2 回合使所有敵人受到的主動和觸腕傷害翻倍，在本回合每釋放 1 次狂氣爆發，隨機驅散 1 種負面狀態。"
   },
   RelicConfig_44662_Desc = {
-    Text = "每 2 回合使所有敵人受到的主動和觸腕傷害翻倍、在本回合每釋放 1 次狂氣爆發、隨機驅散 1 種負面狀態。"
+    Text = "每 2 回合使所有敵人受到的主動和觸腕傷害翻倍，在本回合每釋放 1 次狂氣爆發，隨機驅散 1 種負面狀態。"
   },
   RelicConfig_44662_StoryDesc = {
     Text = "神聖的一部分。\n縱然與軀幹分離，其足跡也已遍佈四海。"
@@ -3274,10 +3322,10 @@ local Text_RelicConfig = readonly({
     Text = "一切欲望已經放下。"
   },
   RelicConfig_44664_BattleDesc = {
-    Text = "拾取後永久獲得 [Arg1] <PowerIconKeywords:力量> 。每當造成傷害時，回復 [Arg2] 點生命，每回合最多觸發 6 次。"
+    Text = "拾取後永久獲得 [Arg1] <PowerIconKeywords:力量> 。每當造成主動或觸腕傷害時，回覆 [Arg2] 點生命，每回合最多觸發 6 次。"
   },
   RelicConfig_44664_Desc = {
-    Text = "拾取後永久獲得 [Arg1] <PowerIconKeywords:力量> 。每當造成傷害時，回復 [Arg2] 點生命，每回合最多觸發 6 次。"
+    Text = "拾取後永久獲得 [Arg1] <PowerIconKeywords:力量> 。每當造成主動或觸腕傷害時，回覆 [Arg2] 點生命，每回合最多觸發 6 次。"
   },
   RelicConfig_44664_Name = {
     Text = "<OrangeQuality:受祝·七鰓鰻之吻>"
@@ -3334,10 +3382,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時靈擺「均衡」>"
   },
   RelicConfig_50489_BattleDesc = {
-    Text = "暴擊率、暴傷提高100%。每造成 1 次傷害，所有喚醒體暴擊、暴傷降低 10%，至多降低 50%。每造成 1 次傷害，本回合造成的中毒和反擊提高 10%，最大提高至 50%。"
+    Text = "暴擊率、暴擊傷害提高100％。每造成 1 次主動或觸腕傷害，本回合所有喚醒體暴擊暴傷降低 10％，造成的中毒和反擊提高 10％，至多疊加 5 次。"
   },
   RelicConfig_50489_Desc = {
-    Text = "暴擊率、暴擊傷害提高100%。每造成 1 次傷害/觸腕傷害，本回合：所有喚醒體暴擊暴傷降低 10%，至多降低 50%。造成的中毒和反擊提高 10%，至多提高 50%。"
+    Text = "暴擊率、暴擊傷害提高100％。每造成 1 次主動或觸腕傷害，本回合所有喚醒體暴擊暴傷降低 10％，造成的中毒和反擊提高 10％，至多疊加 5 次。"
   },
   RelicConfig_50489_Name = {
     Text = "<OrangeQuality:時靈擺「移湧」>"
@@ -3352,7 +3400,7 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:時靈擺「衍化」>"
   },
   RelicConfig_51687_BattleDesc = {
-    Text = "非「打擊」「防禦」的指令卡打出後，若此卡牌不為衍生卡，對應喚醒體獲得 15 點狂氣，每回合最多觸發 5 次。每回合第 1 次觸發時，還會將打出的卡牌其移回手中。"
+    Text = "非「打擊」「防禦」的指令卡打出後，若此卡牌不為衍生卡，對應喚醒體獲得 15 點狂氣，每回合最多觸發 5 次。每回合第 1 次觸發時，還會將打出的卡牌移回手中。"
   },
   RelicConfig_51687_Desc = {
     Text = "非「打擊」「防禦」的指令卡打出後，若此卡牌不為衍生卡，對應喚醒體獲得 15 點狂氣，每回合最多觸發 5 次。每回合第 1 次觸發時，還會將打出的卡牌移回手中。"
@@ -3754,7 +3802,7 @@ local Text_RelicConfig = readonly({
     Text = "初始擁有 [Arg1] 科考團人數。戰鬥開始時，將 5 張<DerivativeCardKeywords_73:猜疑>置入牌庫中中。"
   },
   RelicConfig_65376_Desc = {
-    Text = "初始擁有 [Arg1] 科考團人數。戰鬥開始時，將 5 張<DerivativeCardKeywords_73:猜疑>置入牌庫中。"
+    Text = "初始擁有 [Arg1] 科考團人數。戰鬥開始時，將 5 張<DerivativeCardKeywords_73:猜疑>置入牌庫中中。"
   },
   RelicConfig_65376_Name = {
     Text = "<OrangeQuality:科考團>"
@@ -4762,10 +4810,10 @@ local Text_RelicConfig = readonly({
     Text = "<WhiteQuality:染血鵝卵石>"
   },
   RelicConfig_70755_BattleDesc = {
-    Text = "每次造成傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
+    Text = "每次造成主動或觸腕傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
   },
   RelicConfig_70755_Desc = {
-    Text = "每次造成傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
+    Text = "每次造成主動或觸腕傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
   },
   RelicConfig_70755_Name = {
     Text = "<OrangeQuality:纏絲瑪瑙+>"
@@ -4879,10 +4927,10 @@ local Text_RelicConfig = readonly({
     Text = "刃面彎曲的匕首，常用於祭祀儀式。"
   },
   RelicConfig_70765_BattleDesc = {
-    Text = "每次造成傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
+    Text = "每次造成主動或觸腕傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
   },
   RelicConfig_70765_Desc = {
-    Text = "每次造成傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
+    Text = "每次造成主動或觸腕傷害時獲得 [Arg1] 臨時<PowerIconKeywords:力量>，每回合至多觸發 15 次。"
   },
   RelicConfig_70765_Name = {
     Text = "<WhiteQuality:纏絲瑪瑙>"
@@ -4972,10 +5020,10 @@ local Text_RelicConfig = readonly({
     Text = "印刻了彌薩格大學校徽的皮質錢包。\n裡面現在空空如也，什麼也沒有。"
   },
   RelicConfig_70774_BattleDesc = {
-    Text = "每回合前五次造成的傷害提高 [Arg1]%。"
+    Text = "每回合前五次造成的主動或觸腕傷害提高 [Arg1]％。"
   },
   RelicConfig_70774_Desc = {
-    Text = "每回合前五次造成的傷害提高 [Arg1]%。"
+    Text = "每回合前五次造成的主動或觸腕傷害提高 [Arg1]％。"
   },
   RelicConfig_70774_Name = {
     Text = "<WhiteQuality:視力矯正器>"
@@ -5068,10 +5116,10 @@ local Text_RelicConfig = readonly({
     Text = "解剖醫生一生都看不到美麗的女人，只有一麻袋骨頭、因疾病發炎的神經、肌肉和組織。"
   },
   RelicConfig_70783_BattleDesc = {
-    Text = "每回合前五次造成的傷害提高 [Arg1]%。"
+    Text = "每回合前五次造成的主動或觸腕傷害提高 [Arg1]％。"
   },
   RelicConfig_70783_Desc = {
-    Text = "每回合前五次造成的傷害提高 [Arg1]%。"
+    Text = "每回合前五次造成的主動或觸腕傷害提高 [Arg1]％。"
   },
   RelicConfig_70783_Name = {
     Text = "<OrangeQuality:視力矯正器+>"
@@ -5515,10 +5563,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:維度影像·溫柯爾>"
   },
   RelicConfig_71252_BattleDesc = {
-    Text = "回合開始時圖魯獲得 [Arg1] 狂氣。圖魯的基礎狂氣降低 [Arg2] 點、釋放狂氣爆發後立刻生成 [Arg3] 條臨時觸腕。"
+    Text = "回合開始時圖魯獲得 [Arg1] 狂氣。圖魯的基礎狂氣降低 [Arg2] 點，釋放狂氣爆發後立刻生成 [Arg3] 條臨時觸腕。"
   },
   RelicConfig_71252_Desc = {
-    Text = "回合開始時圖魯獲得 [Arg1] 狂氣。圖魯的基礎狂氣降低 [Arg2] 點、釋放狂氣爆發後立刻生成 [Arg3] 條臨時觸腕。"
+    Text = "回合開始時圖魯獲得 [Arg1] 狂氣。圖魯的基礎狂氣降低 [Arg2] 點，釋放狂氣爆發後立刻生成 [Arg3] 條臨時觸腕。"
   },
   RelicConfig_71252_Name = {
     Text = "<OrangeQuality:維度影像·圖魯>"
@@ -5569,10 +5617,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:維度影像·墨菲>"
   },
   RelicConfig_71258_BattleDesc = {
-    Text = "回合開始時尤烏哈希獲得 [Arg1] 狂氣。尤烏哈希的基礎狂氣降低 [Arg2] 點、每次釋放狂氣爆發額外降低 5 點、每回合能夠釋放 [Arg3] 次狂氣爆發。"
+    Text = "回合開始時尤烏哈希獲得 [Arg1] 狂氣。尤烏哈希的基礎狂氣降低 [Arg2] 點，每次釋放狂氣爆發額外降低 5 點，每回合能夠釋放 [Arg3] 次狂氣爆發。"
   },
   RelicConfig_71258_Desc = {
-    Text = "回合開始時尤烏哈希獲得 [Arg1] 狂氣。尤烏哈希的基礎狂氣降低 [Arg2] 點、每次釋放狂氣爆發額外降低 5 點、每回合能夠釋放 [Arg3] 次狂氣爆發。"
+    Text = "回合開始時尤烏哈希獲得 [Arg1] 狂氣。尤烏哈希的基礎狂氣降低 [Arg2] 點，每次釋放狂氣爆發額外降低 5 點，每回合能夠釋放 [Arg3] 次狂氣爆發。"
   },
   RelicConfig_71258_Name = {
     Text = "<OrangeQuality:維度影像·尤烏哈希>"
@@ -5935,10 +5983,10 @@ local Text_RelicConfig = readonly({
     Text = "<OrangeQuality:維度影像·阿格里帕>"
   },
   RelicConfig_84113_BattleDesc = {
-    Text = "回合開始時卡拉布獲得 [Arg1] 狂氣。卡拉布每次<FaxianKeywords:發現> <DerivativeCardKeywords_152:「賜福」>時出現 1 個額外選項，狂氣爆發造成等量傷害的<Corrosion:侵蝕>。"
+    Text = "回合開始時卡拉布獲得 [Arg1] 狂氣。卡拉布每次<FaxianKeywords:發現> <DerivativeCardKeywords_152:「賜福」>時出現 1 個額外選項，狂氣爆發每造成 1 次傷害，狂氣爆發後對目標施加等量傷害的<Corrosion:侵蝕>。"
   },
   RelicConfig_84113_Desc = {
-    Text = "回合開始時卡拉布獲得 [Arg1] 狂氣。卡拉布每次<FaxianKeywords:發現> <DerivativeCardKeywords_152:「賜福」>時出現 1 個額外選項，狂氣爆發造成等量傷害的<Corrosion:侵蝕>。"
+    Text = "回合開始時卡拉布獲得 [Arg1] 狂氣。卡拉布每次<FaxianKeywords:發現> <DerivativeCardKeywords_152:「賜福」>時出現 1 個額外選項，狂氣爆發每造成 1 次傷害，狂氣爆發後對目標施加等量傷害的<Corrosion:侵蝕>。"
   },
   RelicConfig_84113_Name = {
     Text = "<OrangeQuality:維度影像·卡拉布>"
@@ -5978,15 +6026,6 @@ local Text_RelicConfig = readonly({
   },
   RelicConfig_84118_Name = {
     Text = "<OrangeQuality:維度影像·卡茜亞>"
-  },
-  RelicConfig_84119_BattleDesc = {
-    Text = "回合開始時墨菲獲得 [Arg1] 狂氣。墨菲的「打擊」和「防禦」能夠將 [Arg2]% 的「獻祭」轉化為臨時觸腕傷害，但每回合最多生效 1 次。"
-  },
-  RelicConfig_84119_Desc = {
-    Text = "回合開始時墨菲獲得 [Arg1] 狂氣。墨菲的「打擊」和「防禦」能夠將 [Arg2]% 的「獻祭」轉化為臨時觸腕傷害，但每回合最多生效 1 次。"
-  },
-  RelicConfig_84119_Name = {
-    Text = "<OrangeQuality:維度影像·墨菲>"
   },
   RelicConfig_84121_BattleDesc = {
     Text = "回合開始時阿拉克涅獲得 [Arg1] 狂氣。「打擊」和「防禦」立即釋放 1 次「無盡線縷」追擊，每回合最多各生效 1 次。"
@@ -6391,10 +6430,10 @@ local Text_RelicConfig = readonly({
     Text = "曾被進獻之物。"
   },
   RelicConfig_98381_BattleDesc = {
-    Text = "使用銀鑰覺醒後回覆 [Heal:Arg1] 生命、獲得 [Arg2] 銀鑰能量。"
+    Text = "使用銀鑰覺醒後回覆 [Heal:Arg1] 生命，獲得 [Arg2] 銀鑰能量。"
   },
   RelicConfig_98381_Desc = {
-    Text = "使用銀鑰覺醒後回覆 [Heal:Arg1] 生命、獲得 [Arg2] 銀鑰能量。"
+    Text = "使用銀鑰覺醒後回覆 [Heal:Arg1] 生命，獲得 [Arg2] 銀鑰能量。"
   },
   RelicConfig_98381_Name = {
     Text = "<WhiteQuality:旅行陽傘>"
@@ -6535,10 +6574,10 @@ local Text_RelicConfig = readonly({
     Text = "成分不明的藥物。\n據說著名提琴家埃裡克對其青睞有加。"
   },
   RelicConfig_98393_BattleDesc = {
-    Text = "所有喚醒體每回合首次「指令卡」獲得 [Arg1] 點銀鑰能量。"
+    Text = "所有喚醒體每回合首次打出「指令卡」時獲得 [Arg1] 點銀鑰能量。"
   },
   RelicConfig_98393_Desc = {
-    Text = "所有喚醒體每回合首次「指令卡」獲得 [Arg1] 點銀鑰能量。"
+    Text = "所有喚醒體每回合首次打出「指令卡」時獲得 [Arg1] 點銀鑰能量。"
   },
   RelicConfig_98393_Name = {
     Text = "<WhiteQuality:伶牙俐齒>"
@@ -6547,10 +6586,10 @@ local Text_RelicConfig = readonly({
     Text = "能說會道的不止商人，亦有虔信者。"
   },
   RelicConfig_98394_BattleDesc = {
-    Text = "每回合首次「鑰令」返還消耗 [Arg1]% 消耗的銀鑰能量。"
+    Text = "每回合首次「鑰令」返還 [Arg1]％ 消耗的銀鑰能量。"
   },
   RelicConfig_98394_Desc = {
-    Text = "每回合首次「鑰令」返還消耗 [Arg1]% 消耗的銀鑰能量。"
+    Text = "每回合首次「鑰令」返還 [Arg1]％ 消耗的銀鑰能量。"
   },
   RelicConfig_98394_Name = {
     Text = "<WhiteQuality:幸運兔腳>"
@@ -6676,10 +6715,10 @@ local Text_RelicConfig = readonly({
     Text = "將須臾的美保存至永遠。"
   },
   RelicConfig_98405_BattleDesc = {
-    Text = "所有喚醒體每回合首次「指令卡」獲得 [Arg1] 點銀鑰能量。"
+    Text = "所有喚醒體每回合首次打出「指令卡」時獲得 [Arg1] 點銀鑰能量。"
   },
   RelicConfig_98405_Desc = {
-    Text = "所有喚醒體每回合首次「指令卡」獲得 [Arg1] 點銀鑰能量。"
+    Text = "所有喚醒體每回合首次打出「指令卡」時獲得 [Arg1] 點銀鑰能量。"
   },
   RelicConfig_98405_Name = {
     Text = "<OrangeQuality:伶牙俐齒+>"
@@ -6700,10 +6739,10 @@ local Text_RelicConfig = readonly({
     Text = "木匠為妻子做了個栩栩如生的木偶，它將代替他們的兒子，在她腹中沉睡。"
   },
   RelicConfig_98407_BattleDesc = {
-    Text = "每回合首次「鑰令」返還消耗 [Arg1]% 消耗的銀鑰能量。"
+    Text = "每回合首次「鑰令」返還 [Arg1]％ 消耗的銀鑰能量。"
   },
   RelicConfig_98407_Desc = {
-    Text = "每回合首次「鑰令」返還消耗 [Arg1]% 消耗的銀鑰能量。"
+    Text = "每回合首次「鑰令」返還 [Arg1]％ 消耗的銀鑰能量。"
   },
   RelicConfig_98407_Name = {
     Text = "<OrangeQuality:幸運兔腳+>"
@@ -6787,10 +6826,10 @@ local Text_RelicConfig = readonly({
     Text = "日漸消融。"
   },
   RelicConfig_98415_BattleDesc = {
-    Text = "使用銀鑰覺醒後回覆 [Heal:Arg1] 生命、獲得 [Arg2] 銀鑰能量。"
+    Text = "使用銀鑰覺醒後回覆 [Heal:Arg1] 生命，獲得 [Arg2] 銀鑰能量。"
   },
   RelicConfig_98415_Desc = {
-    Text = "使用銀鑰覺醒後回覆 [Heal:Arg1] 生命、獲得 [Arg2] 銀鑰能量。"
+    Text = "使用銀鑰覺醒後回覆 [Heal:Arg1] 生命，獲得 [Arg2] 銀鑰能量。"
   },
   RelicConfig_98415_Name = {
     Text = "<OrangeQuality:旅行陽傘+>"

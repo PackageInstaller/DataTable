@@ -76,8 +76,7 @@ function ResonanceGroupItem:BindResonanceStateLinkedLines()
       end
     end
   end, function()
-    do return self.resonanceModel.GetResonanceGroupTotalLevel, self.resonanceModel end
-    return self.resonanceModel.GetResonanceGroupTotalLevel, self.resonanceModel, self.resonanceModel.resonanceGroupId
+    return self.resonanceModel:GetResonanceGroupTotalLevel(self.resonanceModel.resonanceGroupId)
   end)
 end
 

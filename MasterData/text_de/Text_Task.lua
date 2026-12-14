@@ -3,19 +3,19 @@ local System = require("System.System")
 local readonly = System.readonly
 local Text_Task = readonly({
   Task_100331_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_100331_Name = {Text = "1 Sieg"},
   Task_100332_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_100332_Name = {Text = "10 Siege"},
   Task_100333_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_100333_Name = {Text = "6 Siege"},
   Task_100334_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_100334_Name = {Text = "3 Siege"},
   Task_100523_Desc = {
@@ -31,1283 +31,1275 @@ local Text_Task = readonly({
     Text = "Zeitstrahl Sanduhr<size=20><color=#747474>Bei jeder Erfahrung von 1 Runde Kampf sinkt die Untersuchungsbewertung um 20 Punkte</color></size>"
   },
   Task_10143_Desc = {
-    Text = "Klare innerhalb von 72 insgesamt Runden"
+    Text = "In 72 Runden abschließen"
   },
   Task_10143_Name = {
-    Text = "Klare innerhalb von 72 insgesamt Runden"
+    Text = "In 72 Runden abschließen"
   },
   Task_10144_Desc = {
-    Text = "Räume aus innerhalb von 79 Runden"
+    Text = "In 79 Runden abschließen"
   },
   Task_10144_Name = {
-    Text = "Räume aus innerhalb von 79 Runden"
+    Text = "In 79 Runden abschließen"
   },
   Task_10145_Desc = {
-    Text = "Vollständig das Level innerhalb von 40 Schritten."
+    Text = "Nicht mehr als 40 Schritte zum Abschluss"
   },
-  Task_10145_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10145_Name = {Text = "Strategie"},
   Task_10146_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_10146_Name = {Text = "Refreshing"},
+  Task_10146_Name = {Text = "Erfrischt"},
   Task_10147_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_10147_Name = {Text = "Refreshing"},
+  Task_10147_Name = {Text = "Erfrischt"},
   Task_10148_Desc = {
-    Text = "Räume aus innerhalb von 31 Runden"
+    Text = "In 31 Runden abschließen"
   },
   Task_10148_Name = {
-    Text = "Räume aus innerhalb von 31 Runden"
+    Text = "In 31 Runden abschließen"
   },
   Task_10149_Desc = {
-    Text = "Vollständig innerhalb von 40 Runden"
+    Text = "In 40 Runden abschließen"
   },
   Task_10149_Name = {
-    Text = "Vollständig innerhalb von 40 Runden"
+    Text = "In 40 Runden abschließen"
   },
   Task_10150_Desc = {
-    Text = "Räume aus innerhalb von 47 Runden"
+    Text = "In 47 Runden abschließen"
   },
   Task_10150_Name = {
-    Text = "Räume aus innerhalb von 47 Runden"
+    Text = "In 47 Runden abschließen"
   },
   Task_10151_Desc = {
-    Text = "Räume aus innerhalb von insgesamt 58 Runden"
+    Text = "In 58 Runden abschließen"
   },
   Task_10151_Name = {
-    Text = "Räume aus innerhalb von insgesamt 58 Runden"
+    Text = "In 58 Runden abschließen"
   },
   Task_10152_Desc = {
-    Text = "Räume aus innerhalb von 65 Runden"
+    Text = "In 65 Runden abschließen"
   },
   Task_10152_Name = {
-    Text = "Räume aus innerhalb von 65 Runden"
+    Text = "In 65 Runden abschließen"
   },
   Task_10153_Desc = {
-    Text = "Eliminiere Auflösungsmonster"
+    Text = "Korrosionsmonster vernichten"
   },
   Task_10153_Name = {Text = "Ziel"},
   Task_10154_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10154_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10155_Desc = {
-    Text = "Clear die Stufe innerhalb von 18 Zügen."
+    Text = "Schließe ab, ohne mehr als 18 Schritte zu machen"
   },
-  Task_10155_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10155_Name = {Text = "Strategie"},
   Task_10156_Desc = {
-    Text = "Habe nicht mehr als 3 Symptome bei Abschluss"
+    Text = "Beim Abschluss höchstens 3 Symptome"
   },
-  Task_10156_Name = {Text = "Refreshing"},
+  Task_10156_Name = {Text = "Erfrischt"},
   Task_10157_Desc = {
-    Text = "Habe mindestens 100 Schwarze Siegel bei Abschluss."
+    Text = "Durchführung mit mindestens 100 schwarzen Siegeln"
   },
   Task_10157_Name = {
-    Text = "Für später speichern"
+    Text = "Nächstes Mal verwenden"
   },
   Task_10158_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10158_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10159_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 8 Zügen"
+    Text = "Finalkampf nicht länger als 8 Runden gewinnen"
   },
   Task_10159_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10160_Desc = {
-    Text = "Habe mindestens 2 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 2 Artefakte"
   },
   Task_10160_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10161_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10161_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10162_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_10162_Name = {
     Text = "Endgültige Ankunft"
   },
   Task_10163_Desc = {
-    Text = "Habe mindestens 4 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 4 Artefakte"
   },
   Task_10163_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10164_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10164_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10165_Desc = {
-    Text = "Erreiche Affinitätsstufe 5 mit 8 Erwachenden"
+    Text = "Mit 8 Erweckern erreicht das Affinitätslevel 5"
   },
   Task_10165_Name = {
-    Text = "Perfekter Partner IV"
+    Text = "Eingespieltes Team IV"
   },
   Task_10166_Desc = {
-    Text = "Erreiche Affinitätsstufe 3 mit 12 Erwachenden"
+    Text = "Mit 12 Erweckern erreicht das Affinitätslevel 3"
   },
   Task_10166_Name = {
-    Text = "Perfekter Partner V"
+    Text = "Eingespieltes Team V"
   },
   Task_10167_Desc = {
-    Text = "Vollständig innerhalb von 45 Zügen"
+    Text = "Nicht mehr als 45 Schritte zum Abschluss"
   },
-  Task_10167_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10167_Name = {Text = "Strategie"},
   Task_10168_Desc = {
-    Text = "Räume aus innerhalb von 17 Runden"
+    Text = "In 17 Runden abschließen"
   },
   Task_10168_Name = {
-    Text = "Räume aus innerhalb von 17 Runden"
+    Text = "In 17 Runden abschließen"
   },
   Task_10169_Desc = {
-    Text = "Hat 20 Wachende"
+    Text = "Besitzt 20 Erweckte"
   },
   Task_10169_Name = {
-    Text = "Seite an Seite kämpfen II"
+    Text = "Schulter an Schulter II"
   },
   Task_10170_Desc = {
-    Text = "Hat 30 Wachende"
+    Text = "Besitzt 30 Erweckte"
   },
   Task_10170_Name = {
-    Text = "Kämpfe Seite an Seite III"
+    Text = "Schulter an Schulter III"
   },
   Task_10171_Desc = {
-    Text = "Führe die Erwachungszeremonie 300 Mal durch"
+    Text = "300 Wachrituale durchführen"
   },
   Task_10171_Name = {
-    Text = "Genius Hüter IV"
+    Text = "Genialer Geheimnishüter IV"
   },
   Task_10172_Desc = {
-    Text = "Hat 10 Wachende"
+    Text = "Besitzt 10 Erweckte"
   },
   Task_10172_Name = {
-    Text = "Gemeinsam kämpfen"
+    Text = "Schulter an Schulter"
   },
   Task_10173_Desc = {
-    Text = "Erreiche Affinitätsstufe 5 mit 4 Erwachenden"
+    Text = "Mit 4 Erweckern erreicht das Affinitätslevel 5"
   },
   Task_10173_Name = {
-    Text = "Perfekte Partner II"
+    Text = "Eingespieltes Team II"
   },
   Task_10174_Desc = {
-    Text = "Geldbeutel abrufen"
+    Text = "Finde die Geldbörse"
   },
   Task_10174_Name = {Text = "Ziel"},
   Task_10175_Desc = {
-    Text = "Hat 40 Wachende"
+    Text = "Besitzt 40 Erweckte"
   },
   Task_10175_Name = {
-    Text = "Kollaborativer Kampf IV"
+    Text = "Schulter an Schulter IV"
   },
   Task_10176_Desc = {
-    Text = "Erreiche Affinitätslevel 3 mit 4 Erweckten Körpern"
+    Text = "Mit 4 Erweckern erreicht das Affinitätslevel 3"
   },
   Task_10176_Name = {
-    Text = "Perfekte Partner"
+    Text = "Eingespieltes Team"
   },
   Task_10177_Desc = {
-    Text = "Vervollständige 400 Durchläufe der Ruinen von Ponape"
+    Text = "400 Mal Ruinen von Ponape abgeschlossen"
   },
   Task_10177_Name = {
-    Text = "Segnung von Ponape IV"
+    Text = "Benediction von Bonape IV"
   },
   Task_10178_Desc = {
-    Text = "Vollständig 600 Durchläufe der Bonapé Ruinen"
+    Text = "600 Mal Ruinen von Ponape abgeschlossen"
   },
   Task_10178_Name = {
-    Text = "Segnung von Ponape V"
+    Text = "Benediction von Bonape V"
   },
   Task_10179_Desc = {
-    Text = "Vervollständige 50 Wurmlochs-Durchläufe"
+    Text = "50 Mal Wurmstätte abgeschlossen"
   },
   Task_10179_Name = {
-    Text = "Wurmwächter"
+    Text = "Wurmzüchter"
   },
   Task_10180_Desc = {
-    Text = "Vollständig 100 Durchläufe des Wurmlochs"
+    Text = "100 Mal Wurmstätte abgeschlossen"
   },
   Task_10180_Name = {
-    Text = "Wurm-Dompteur II"
+    Text = "Wurmzüchter II"
   },
   Task_10181_Desc = {
-    Text = "Vervollständige 200 Durchläufe des Wurmlochs"
+    Text = "200 Mal Wurmstätte abgeschlossen"
   },
   Task_10181_Name = {
-    Text = "Wurm-Dompteur III"
+    Text = "Wurmzüchter III"
   },
   Task_10182_Desc = {
-    Text = "Vervollständige 400 Durchläufe des Wurmlochs"
+    Text = "400 Mal Wurmstätte abgeschlossen"
   },
   Task_10182_Name = {
-    Text = "Wurm-Wächter IV"
+    Text = "Wurmzüchter IV"
   },
   Task_10183_Desc = {
-    Text = "Vollständig 600 Durchläufe des Wurm-Nests"
+    Text = "600 Mal Wurmstätte abgeschlossen"
   },
   Task_10183_Name = {
     Text = "Wurmzüchter V"
   },
   Task_10184_Desc = {
-    Text = "Klare die transzendente Existenz einmal"
+    Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_10184_Name = {
-    Text = "Bei verborgener Geburt"
+    Text = "Über die Geburt des Verborgenen"
   },
   Task_10185_Desc = {
-    Text = "Vollständig 10 transzendente Existenzen"
+    Text = "10 Mal Transzendente Existenz abschließen"
   },
   Task_10185_Name = {
-    Text = "Die Geburt der Geheimnisse II"
+    Text = "Über die Geburt des Verborgenen II"
   },
   Task_10186_Desc = {
-    Text = "Vollständig 25 Durchläufe der Transzendentalen Existenz"
+    Text = "25 Mal Transzendente Existenz abschließen"
   },
   Task_10186_Name = {
-    Text = "Die Geburt der Geheimhaltung III"
+    Text = "Über die Geburt des Verborgenen III"
   },
   Task_10187_Desc = {
-    Text = "Vollständige Ermittlung Ereignis Kapitel 3 \"Achte auf die Hunde\""
+    Text = "Abgeschlossen das Untersuchungsereignis Kapitel 3 „Vorsicht vor Hunden\""
   },
   Task_10187_Name = {
-    Text = "Sterngeborenes Sprössling"
+    Text = "Sternenspross"
   },
   Task_10188_Desc = {
-    Text = "Vollständig die Herausforderung in bis zu 6 Kämpfen."
+    Text = "Erlebe maximal 6 Kämpfe, um zu gewinnen"
   },
   Task_10188_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10189_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10189_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10190_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_10190_Name = {Text = "Refreshing"},
+  Task_10190_Name = {Text = "Erfrischt"},
   Task_10191_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10191_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10192_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10192_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10193_Desc = {
-    Text = "Finde Jenki"
+    Text = "Finde Jenkins"
   },
   Task_10193_Name = {Text = "Ziel"},
   Task_10194_Desc = {
-    Text = "Clearing Elixier Temperierung Schwierigkeit I"
+    Text = "Abschluss von „Reagenz Destillation“ Schwierigkeitsgrad I"
   },
-  Task_10194_Name = {Text = "Quest 3"},
+  Task_10194_Name = {Text = "Aufgabe 3"},
   Task_10195_Desc = {
-    Text = "Vollständig 2 Aufgaben"
+    Text = "Abgeschlossen 2-mal Aufgaben"
   },
-  Task_10195_Name = {Text = "Quest 2"},
+  Task_10195_Name = {Text = "Aufgabe 2"},
   Task_10196_Desc = {
-    Text = "Erwachen insgesamt 40 Mal"
+    Text = "40 Mal kumulativ erweckt"
   },
   Task_10196_Name = {Text = "Aufgabe 1"},
   Task_10197_Desc = {
-    Text = "Upgrade Kapitel 1 Resonanz 5 Mal"
+    Text = "Upgrade Kapitel 1, 5 Resonanzen"
   },
-  Task_10197_Name = {Text = "Quest 5"},
+  Task_10197_Name = {Text = "Aufgabe 5"},
   Task_10198_Desc = {
-    Text = "4 Erwecker erreichen Level 10"
+    Text = "4 Erwachte auf Stufe 10 bringen"
   },
-  Task_10198_Name = {Text = "Mission 4"},
+  Task_10198_Name = {Text = "Aufgabe 4"},
   Task_10199_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10199_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10200_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_10200_Name = {Text = "Refreshing"},
+  Task_10200_Name = {Text = "Erfrischt"},
   Task_10201_Desc = {
-    Text = "Flucht aus dem Kraftraum"
+    Text = "Flucht aus dem Kraftwerk"
   },
   Task_10201_Name = {Text = "Ziel"},
   Task_10202_Desc = {
-    Text = "Habe mindestens 8 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit mindestens 8 Orison-Karten"
   },
   Task_10202_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_10203_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10203_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10204_Desc = {
-    Text = "Gehe zur Ermittlungsstelle"
+    Text = "Zum Untersuchungsort"
   },
   Task_10204_Name = {Text = "Ziel"},
   Task_10205_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 8 Zügen"
+    Text = "Finalkampf nicht länger als 8 Runden gewinnen"
   },
   Task_10205_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10206_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10206_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10207_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10207_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10208_Desc = {
-    Text = "Vollständig das Level innerhalb von 35 Schritten"
+    Text = "Nicht mehr als 35 Schritte zum Abschluss"
   },
-  Task_10208_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10208_Name = {Text = "Strategie"},
   Task_10209_Desc = {
-    Text = "Habe mindestens 4 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 4 Artefakte"
   },
   Task_10209_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10210_Desc = {
-    Text = "Erschöpfen Sie 180 Menophin"
+    Text = "Verbrauche 180 Menophin"
   },
   Task_10210_Name = {
     Text = "Verbraucht Ausdauer"
   },
   Task_10211_Desc = {
-    Text = "Beseitige die Kinder, die den Weg blockieren"
+    Text = "Die Kinder aus dem Weg räumen"
   },
   Task_10211_Name = {Text = "Ziel"},
   Task_10212_Desc = {
-    Text = "Vollständig alle Aufgaben innerhalb der Phase, um Belohnungen zu erhalten"
+    Text = "Belohnung für Abschluss aller Aufgaben in der Phase verfügbar"
   },
-  Task_10212_Name = {Text = "Phase eins"},
+  Task_10212_Name = {
+    Text = "Erste Phase"
+  },
   Task_10213_Desc = {
-    Text = "Daffodil über Dimensionen verfolgen"
+    Text = "Verfolge Daphdale durch die Dimensionen"
   },
   Task_10213_Name = {Text = "Ziel"},
   Task_10215_Desc = {
-    Text = "Gewinne die finale Schlacht innerhalb von 6 Zügen"
+    Text = "Im Finalkampf in 6 Runden gewinnen"
   },
   Task_10215_Name = {
-    Text = "Gewinne die finale Schlacht innerhalb von 6 Zügen"
+    Text = "Im Finalkampf in 6 Runden gewinnen"
   },
   Task_10216_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10216_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10217_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen mit Stress unter 500."
+    Text = "Im Finalkampf in 15 Runden gewinnen und Stress unter 500 haben"
   },
   Task_10217_Name = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen mit Stress unter 500."
+    Text = "Im Finalkampf in 15 Runden gewinnen und unter 500 Stress bleiben"
   },
   Task_10218_Desc = {
-    Text = "Hat 4 Wachende des Grades 20 Caro"
+    Text = "Besitzt 4 Level-20-Fleisch-Erweckte"
   },
   Task_10218_Name = {
-    Text = "Meister von Caro II"
+    Text = "Fleischmeister II"
   },
   Task_10219_Desc = {
     Text = "Folge Murphy"
   },
   Task_10219_Name = {Text = "Ziel"},
   Task_10220_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10220_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10221_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10221_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10222_Desc = {
-    Text = "Spiele insgesamt 50 Karten"
+    Text = "50 Karten kumulativ gespielt"
   },
   Task_10223_Desc = {
-    Text = "Suche nach Hinweisen für den Schädeljäger"
+    Text = "Hinweise auf den Schädeljäger suchen"
   },
   Task_10223_Name = {Text = "Ziel"},
   Task_10224_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10224_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10226_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10226_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10228_Desc = {
-    Text = "Auf der Suche nach dem Kapitän"
+    Text = "Den Kapitän suchen"
   },
   Task_10228_Name = {Text = "Ziel"},
   Task_10229_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10229_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10230_Desc = {
-    Text = "Jagden Sie den \"Höllenhund\""
+    Text = "Verfolge den „Höllenhund\""
   },
   Task_10230_Name = {Text = "Ziel"},
   Task_10231_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10231_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10232_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10232_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10233_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10233_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10234_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10234_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10235_Desc = {
-    Text = "Ermittle 60 Abyssal-Nachbilder"
+    Text = "60 abyssale Rückstände untersuchen"
   },
   Task_10235_Name = {
-    Text = "Ruinen von Aequor III"
+    Text = "Abgrund der Tiefsee III"
   },
   Task_10236_Desc = {
-    Text = "Ermittle 30 Abyssal-Nachbilder"
+    Text = "30 abyssale Rückstände untersuchen"
   },
   Task_10236_Name = {
-    Text = "Ruinen von Aequor II"
+    Text = "Abgrund der Tiefsee II"
   },
   Task_10237_Desc = {
-    Text = "Ermittle 120 Düster-Nachbilder"
+    Text = "120 trübe Rückstände untersuchen"
   },
   Task_10237_Name = {
-    Text = "Chaos-Ruinen IV"
+    Text = "Ruinen des Chaos IV"
   },
   Task_10238_Desc = {
-    Text = "Ermittle das Düster-Nachbild 60 Mal"
+    Text = "60 trübe Rückstände untersuchen"
   },
   Task_10238_Name = {
-    Text = "Chaos-Ruinen III"
+    Text = "Ruinen des Chaos III"
   },
   Task_10239_Desc = {
-    Text = "Ermittle 15 Abyssal-Nachbilder"
+    Text = "15 abyssale Rückstände untersuchen"
   },
   Task_10239_Name = {
-    Text = "Ruinen von Aequor"
+    Text = "Abgrund der Tiefsee"
   },
   Task_10240_Desc = {
-    Text = "Ermittle 240 Düster-Nachbilder"
+    Text = "240 trübe Rückstände untersuchen"
   },
   Task_10240_Name = {
-    Text = "Chaos-Ruinen V"
+    Text = "Ruinen des Chaos V"
   },
   Task_10241_Desc = {
-    Text = "Vollständig 600 Elixier-Extraktionen"
+    Text = "600 Mal Präparat veredeln abgeschlossen"
   },
   Task_10241_Name = {
-    Text = "Meister Modulator V"
+    Text = "Modulationsmeister V"
   },
   Task_10242_Desc = {
-    Text = "Vollständig 400 Trankverfeinerungen"
+    Text = "400 Mal Präparat veredeln abgeschlossen"
   },
   Task_10242_Name = {
-    Text = "Meister Modulator IV"
+    Text = "Modulationsmeister IV"
   },
   Task_10243_Desc = {
-    Text = "Ermittle 30 Düster-Nachbilder"
+    Text = "30 trübe Rückstände untersuchen"
   },
   Task_10243_Name = {
-    Text = "Chaos-Ruinen II"
+    Text = "Ruinen des Chaos II"
   },
   Task_10244_Desc = {
-    Text = "Ermittle 15 Düster-Nachbilder"
+    Text = "15 trübe Rückstände untersuchen"
   },
   Task_10244_Name = {
     Text = "Ruinen des Chaos"
   },
   Task_10245_Desc = {
-    Text = "Schütze Jenkin"
+    Text = "Schütze Jenkins"
   },
   Task_10245_Name = {Text = "Ziel"},
   Task_10246_Desc = {
-    Text = "Wahnsinn Mann Halting Mutationen"
+    Text = "Wahnsinnige, die die Anomalie verhindern"
   },
   Task_10246_Name = {Text = "Ziel"},
   Task_10247_Desc = {
-    Text = "Vollständig alle Aufgaben innerhalb der Phase, um Belohnungen zu erhalten"
+    Text = "Belohnung für Abschluss aller Aufgaben in der Phase verfügbar"
   },
-  Task_10247_Name = {Text = "Stufe Drei"},
+  Task_10247_Name = {
+    Text = "Dritte Phase"
+  },
   Task_10248_Desc = {
-    Text = "Finde ein Werkzeug, um die Falltür aufzubrechen"
+    Text = "Finde ein Werkzeug zum Öffnen der Falltür"
   },
   Task_10248_Name = {Text = "Ziel"},
   Task_10249_Desc = {
-    Text = "Flucht vor Gefahr"
+    Text = "Gefahr entkommen"
   },
   Task_10249_Name = {Text = "Ziel"},
   Task_10250_Desc = {
-    Text = "Vollständig mindestens 2 verschiedene Ereignis-Knoten bis zum Ende des Levels."
+    Text = "Am Ende des Levels mindestens 2 Ereignis-Knoten passieren"
   },
   Task_10250_Name = {
-    Text = "Knoten auslösen"
+    Text = "Knotenpunkt-Trigger"
   },
   Task_10251_Desc = {
-    Text = "Vollständig das Level, ohne das Camp zur HP-Wiederherstellung zu nutzen."
+    Text = "Abschluss ohne Lebenswiederherstellung im Lager"
   },
   Task_10251_Name = {
-    Text = "Spezielle Wege"
+    Text = "Spezialherausforderungen"
   },
   Task_10252_Desc = {
-    Text = "Behalte mindestens 50% HP nach Abschluss des Finalen Kampfes."
+    Text = "Bei Abschluss des Finalkampfes bleiben mindestens 50% Lebenspunkte"
   },
   Task_10252_Name = {
-    Text = "Endkampf hp"
+    Text = "Lebenpunktanforderungen im Finalkampf"
   },
   Task_10253_Desc = {
-    Text = "Klare das Spiel mit mindestens 2 Symptomkarten"
+    Text = "Mindestens 2 Symptomkarten bei Abschluss"
   },
-  Task_10253_Name = {Text = "Deckbau"},
+  Task_10253_Name = {
+    Text = "Deckbau-Kategorie"
+  },
   Task_10254_Desc = {
-    Text = "Vollständig mit maximal 2 Symptom-Karten"
+    Text = "Maximal 2 Symptomkarten bei Abschluss"
   },
-  Task_10254_Name = {Text = "Deckbau"},
+  Task_10254_Name = {
+    Text = "Deckbau-Kategorie"
+  },
   Task_10255_Desc = {
-    Text = "Räume aus mit mindestens 30 Schritten"
+    Text = "Schließe mit mindestens 30 Schritten ab"
   },
-  Task_10255_Name = {Text = "Wegplanung"},
+  Task_10255_Name = {
+    Text = "Routenplanung"
+  },
   Task_10256_Desc = {
-    Text = "Vollständig innerhalb von <25 Schritten>"
+    Text = "Schließe mit maximal 25 Schritten ab"
   },
-  Task_10256_Name = {Text = "Wegplanung"},
+  Task_10256_Name = {
+    Text = "Routenplanung"
+  },
   Task_10258_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10258_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10259_Desc = {
-    Text = "Anzahl der Male, dass ein Zustand durch Befehl entfernt wurde (z.B. erfolgreich zweimal den Schwäche-Effekt aufgehoben)"
+    Text = "Zustand Anzahl der Entfernungen durch Anweisung (z. B.: Erfolgreiches Zerstreuen von zwei Schwäche Effekten)"
   },
   Task_10259_Name = {
-    Text = "Kampfeffekt"
+    Text = "Kampfeffekte"
   },
   Task_10260_Desc = {
-    Text = "Anzahl der Male, dass ein Zustand hinzugefügt wurde (z.B. erfolgreich einmal einen Schwäche-Effekt hinzugefügt)"
+    Text = "Zustand Anzahl der Hinzufügungen durch Anweisung (z. B.: Erfolgreiche Hinzufügung eines Schwäche Effekts)"
   },
   Task_10260_Name = {
-    Text = "Kampfeffekt"
+    Text = "Kampfeffekte"
   },
   Task_10265_Desc = {
-    Text = "Besiege den Schädeljäger"
+    Text = "Vertreibe den Schädeljäger"
   },
   Task_10265_Name = {Text = "Ziel"},
   Task_10266_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10266_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10267_Desc = {
-    Text = "Vollständig die Etappe in bis zu 3 Kämpfen."
+    Text = "Erlebe maximal 3 Kämpfe, um zu gewinnen"
   },
   Task_10267_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10268_Desc = {
-    Text = "Haben Sie mindestens 50 schwarze Siegel bei Abschluss?"
+    Text = "Durchführung mit mindestens 50 schwarzen Siegeln"
   },
   Task_10268_Name = {
-    Text = "Für später speichern"
+    Text = "Nächstes Mal verwenden"
   },
   Task_10269_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_10269_Name = {Text = "Refreshing"},
+  Task_10269_Name = {Text = "Erfrischt"},
   Task_10270_Desc = {
-    Text = "Habe mindestens 8 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit mindestens 8 Orison-Karten"
   },
   Task_10270_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_10271_Desc = {
-    Text = "Vollständig das Level innerhalb von 28 Zügen"
+    Text = "Schließe ab, ohne mehr als 28 Schritte zu machen"
   },
-  Task_10271_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10271_Name = {Text = "Strategie"},
   Task_10272_Desc = {
-    Text = "Clear das Spiel mit insgesamt 4 oder weniger Exaltierten in allen Kämpfen."
+    Text = "Die Gesamtzahl der Kampf-Exaltierungen ist weniger als oder gleich 4, um abzuschließen"
   },
   Task_10272_Name = {
     Text = "Ruhig und elegant"
   },
   Task_10273_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_10273_Name = {
     Text = "Endgültige Ankunft"
   },
   Task_10274_Desc = {
-    Text = "Habe mindestens 4 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 4 Artefakte"
   },
   Task_10274_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10275_Desc = {
-    Text = "Räume aus innerhalb von 73 Runden"
+    Text = "In 73 Runden abschließen"
   },
   Task_10275_Name = {
-    Text = "Räume aus innerhalb von 73 Runden"
+    Text = "In 73 Runden abschließen"
   },
   Task_10276_Desc = {
-    Text = "Betritt die Schiffskajüte"
+    Text = "In den Schiffsrumpf eintauchen"
   },
   Task_10276_Name = {Text = "Ziel"},
   Task_10277_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10277_Desc = {
-    Text = [[
-Im Bibliothek zu sitzen bringt dir keine weiteren Erwacher.
-Geh hinaus, bewege deine Beine und suche nach dieser eins-in-zehntausend Chance in der Natur.]]
+    Text = "Im Sitzen in der Bibliothek wirst du keine weiteren Erweckungskörper erhalten.\nMach dich auf den Weg, suche in der Natur nach der einen von zehntausend Möglichkeiten"
   },
   Task_10277_Name = {
-    Text = "Mission: Mithril-Spur"
+    Text = "Untersuchungsmission: Mithril-Spur"
   },
   Task_10278_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_10278_Name = {Text = "Refreshing"},
+  Task_10278_Name = {Text = "Erfrischt"},
   Task_10279_Desc = {
-    Text = "Vollständig innerhalb von 45 Zügen"
+    Text = "Nicht mehr als 45 Schritte zum Abschluss"
   },
-  Task_10279_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10279_Name = {Text = "Strategie"},
   Task_10280_Desc = {
-    Text = "Vollständig das Level innerhalb von 30 Schritten"
+    Text = "Schließe ab, ohne mehr als 30 Schritte zu machen"
   },
-  Task_10280_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10280_Name = {Text = "Strategie"},
   Task_10281_Desc = {
-    Text = "Bilde einen Ultra-Realm-Erwecker auf Stufe 2"
+    Text = "Hebe einen ultra-Reich Erwecker auf Stufe 2"
   },
   Task_10281_Name = {
-    Text = "Ultra Meisterschaft II"
+    Text = "Hyperdimensionale Meisterschaft II"
   },
   Task_10282_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10282_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10283_Desc = {
-    Text = "Vollständig alle Aufgaben innerhalb der Phase, um Belohnungen zu erhalten"
+    Text = "Belohnung für Abschluss aller Aufgaben in der Phase verfügbar"
   },
   Task_10283_Name = {
-    Text = "Stufe Fünf"
+    Text = "Fünfte Phase"
   },
   Task_10284_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 17 Zügen"
+    Text = "Im Finalkampf in 17 Runden gewinnen"
   },
   Task_10284_Name = {
-    Text = "Gewinne die Endschlacht innerhalb von 17 Zügen"
+    Text = "Im Finalkampf in 17 Runden gewinnen"
   },
   Task_10285_Desc = {
     Text = "Verbrauche 10000000 Goldene Rose"
   },
   Task_10285_Name = {
-    Text = "Verschwender V"
+    Text = "Geld wie Heu ausgeben V"
   },
   Task_10287_Desc = {
     Text = "Verbrauche 5000000 Goldene Rose"
   },
   Task_10287_Name = {
-    Text = "Verschwender IV"
+    Text = "Geld wie Heu ausgeben IV"
   },
   Task_10288_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Im Finalkampf in 15 Runden gewinnen"
   },
   Task_10288_Name = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Im Finalkampf in 15 Runden gewinnen"
   },
   Task_10289_Desc = {
-    Text = "Vollständig die Etappe in bis zu 5 Kämpfen."
+    Text = "Erlebe maximal 5 Kämpfe, um zu gewinnen"
   },
   Task_10289_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10290_Desc = {
-    Text = "Suche den Klang in der Ecke"
+    Text = "Die Stimme aus der Ecke suchen"
   },
   Task_10290_Name = {Text = "Ziel"},
   Task_10292_Desc = {
-    Text = "Kumulativer Login für 90 Tage"
+    Text = "Gesamte Anmeldung 90 Tage"
   },
   Task_10292_Name = {
-    Text = "Durchhaltevermögen"
+    Text = "Beharrlichkeit"
   },
   Task_10293_Desc = {
-    Text = "Insgesamt für 60 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 60 Tage"
   },
-  Task_10293_Name = {Text = "Jenseits"},
+  Task_10293_Name = {
+    Text = "Aus der anderen Welt"
+  },
   Task_10294_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10294_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10295_Desc = {
-    Text = "Flucht aus den Verstrickungen der geheimnisvollen Frau"
+    Text = "Die mysteriöse Frau loswerden"
   },
   Task_10295_Name = {Text = "Ziel"},
   Task_10297_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10297_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10298_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10298_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10301_Desc = {
-    Text = "Höllenhund eliminieren"
+    Text = "Höllenhund vernichten"
   },
   Task_10301_Name = {Text = "Ziel"},
   Task_10302_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10302_Desc = {
-    Text = "Chaos ist das Gesetz der Natur; Ordnung ist eine menschliche Illusion."
+    Text = "Chaos ist Naturgesetz, Ordnung ist menschliche Illusion"
   },
   Task_10302_Name = {
-    Text = "Forschung: Blasser Gesang"
+    Text = "Forschungsaufgabe: Weiße Epen"
   },
   Task_10302_UnlockCondDesc = {
-    Text = "Hüter freigeschaltet auf Level 25"
+    Text = "Hüter ab Stufe 25 verfügbar"
   },
   Task_10303_Desc = {
-    Text = "Hüter erreicht Level 35"
+    Text = "Geheimnisträger erreicht Level 35"
   },
   Task_10303_Name = {
-    Text = "Hüter Prüfung IV"
+    Text = "Geheimnisträger-Test IV"
   },
   Task_10305_Desc = {
-    Text = "Erreiche Affinitätslevel 3 mit 8 Erweckten Wesen"
+    Text = "Mit 8 Erweckern erreicht das Affinitätslevel 3"
   },
   Task_10305_Name = {
-    Text = "Perfekte Partner III"
+    Text = "Eingespieltes Team III"
   },
   Task_10307_Desc = {
-    Text = "Clear Chaos Bereich Riss I"
+    Text = "Durchführung des Chaos-Reichs Riss I"
   },
-  Task_10307_Name = {Text = "Quest 5"},
+  Task_10307_Name = {Text = "Aufgabe 5"},
   Task_10308_Desc = {
-    Text = "Vollständig jeden Residual Image Test einmal"
+    Text = "Einmaliger Abschluss einer Spiegelbild-Prüfung"
   },
-  Task_10308_Name = {Text = "Mission 4"},
+  Task_10308_Name = {Text = "Aufgabe 4"},
   Task_10309_Desc = {
-    Text = "Clearing Goldticket Suchschwierigkeit I"
+    Text = "Abschluss von Goldschein-Suche Schwierigkeitsgrad I"
   },
-  Task_10309_Name = {Text = "Quest 3"},
+  Task_10309_Name = {Text = "Aufgabe 3"},
   Task_10310_Desc = {
-    Text = "Erhebe 4 Erwacher auf Level 20"
+    Text = "Erhöhe 4 Erwachte auf Level 20"
   },
-  Task_10310_Name = {Text = "Quest 2"},
+  Task_10310_Name = {Text = "Aufgabe 2"},
   Task_10311_Desc = {
-    Text = "Vollständig \"Phantasmatische Tauchfahrt\" einmal"
+    Text = "Einmal phantasmalen Sturzflug durchspielen"
   },
   Task_10311_Name = {Text = "Aufgabe 1"},
   Task_10313_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10313_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10314_Desc = {
-    Text = "Vollständig das Level innerhalb von 30 Schritten"
+    Text = "Schließe ab, ohne mehr als 30 Schritte zu machen"
   },
-  Task_10314_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10314_Name = {Text = "Strategie"},
   Task_10315_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_10315_Name = {
     Text = "Endgültige Ankunft"
   },
   Task_10316_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10316_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10317_Desc = {
-    Text = "Habe nicht mehr als 3 Symptome bei Abschluss"
+    Text = "Beim Abschluss höchstens 3 Symptome"
   },
-  Task_10317_Name = {Text = "Refreshing"},
+  Task_10317_Name = {Text = "Erfrischt"},
   Task_10318_Desc = {
-    Text = "Habe mindestens 3 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 3 Artefakte"
   },
   Task_10318_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10319_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 8 Zügen"
+    Text = "Finalkampf nicht länger als 8 Runden gewinnen"
   },
   Task_10319_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10320_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10320_Desc = {
-    Text = "Nicht alles, was glänzt, ist Gold, aber es ist sicherlich wertvoll.\nDer Legende nach wurde Mythag von einer abgeschiedenen Gruppe von Alchemisten gegründet, deren Ambitionen weit über bloße Transmutation hinausgingen."
+    Text = "Nicht alles, was glänzt, ist Gold, aber es ist sicherlich teuer.\nEs wird gesagt, dass Missaga von einer Gruppe abtrünniger Alchemisten gegründet wurde, deren Ambitionen weit über die Verwandlung von Blei in Gold hinausgingen"
   },
   Task_10320_Name = {
-    Text = "Forschung: Formel-Kodex"
+    Text = "Forschungsaufgabe: Alchemie-Notizen"
   },
   Task_10321_Desc = {
-    Text = "Vollständig das Level innerhalb von 33 Schritten"
+    Text = "Nicht mehr als 33 Schritte zum Abschluss"
   },
-  Task_10321_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10321_Name = {Text = "Strategie"},
   Task_10322_Desc = {
-    Text = "Habe mindestens 5 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 5 Artefakte"
   },
   Task_10322_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10323_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10323_Desc = {
-    Text = "Streng genommen sind Erwachte auch eine Form der Silberchip-Technologie.\nDu musst dein Bestes tun, um sicherzustellen, dass sie nicht zurückfallen."
+    Text = "Streng genommen ist der Erwecker auch eine Art von Silberchiptechnologie.\nDu musst alles geben, damit sie nicht zurückfallen"
   },
   Task_10323_Name = {
-    Text = "Forschung: Braurezept"
+    Text = "Forschungsaufgabe: Herstellung von Präparaten"
   },
   Task_10324_Desc = {
-    Text = "Besiege das deformierte Monster im Büro des Dekans"
+    Text = "Vertreibe deformierte Monster im Dekanbüro"
   },
   Task_10324_Name = {Text = "Ziel"},
   Task_10325_Desc = {
-    Text = "Habe mindestens 2 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 2 Artefakte"
   },
   Task_10325_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10326_Desc = {
-    Text = "Habe mindestens 5 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit mindestens 5 Orison-Karten"
   },
   Task_10326_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_10327_Desc = {
-    Text = "Habe nicht mehr als 2 Symptome bei Abschluss"
+    Text = "Beim Abschluss höchstens 2 Symptome"
   },
-  Task_10327_Name = {Text = "Refreshing"},
+  Task_10327_Name = {Text = "Erfrischt"},
   Task_10328_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10328_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10329_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10329_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10330_Desc = {
-    Text = "Vollständig das Level innerhalb von 30 Schritten"
+    Text = "Schließe ab, ohne mehr als 30 Schritte zu machen"
   },
-  Task_10330_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10330_Name = {Text = "Strategie"},
   Task_10331_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10331_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10332_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Im Finalkampf in 12 Runden gewinnen"
   },
   Task_10332_Name = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Im Finalkampf in 12 Runden gewinnen"
   },
   Task_10333_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10333_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10334_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 3 Mal"
+    Text = "Erhöhe die Fähigkeiten des Erweckers um 3"
   },
   Task_10334_Name = {
-    Text = "Arena-Enthusiast (Inaktiv)"
+    Text = "Arena-Fan (nicht aktiviert)"
   },
   Task_10335_Desc = {
-    Text = "Vollständig das lichtlose Reich VIII (Unvollendet)"
+    Text = "Durchführung des dunklen Reichs VIII (unvollständig)"
   },
   Task_10336_Desc = {
-    Text = "Die Geheimnisse des Asyls aufdecken"
+    Text = "Geheimnisse der Anstalt erkunden"
   },
   Task_10336_Name = {Text = "Ziel"},
   Task_10337_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10337_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10338_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10338_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10339_Desc = {
-    Text = "Gewinne die finale Schlacht innerhalb von 7 Zügen"
+    Text = "Im Finalkampf in 7 Runden gewinnen"
   },
   Task_10339_Name = {
-    Text = "Gewinne die finale Schlacht innerhalb von 7 Zügen"
+    Text = "Im Finalkampf in 7 Runden gewinnen"
   },
   Task_10340_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10340_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10341_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10341_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10342_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10342_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10343_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10343_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10344_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10344_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10345_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10345_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10346_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10346_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10347_Desc = {
-    Text = "Bilde einen Ultra-Realm-Erwecker auf Stufe 3"
+    Text = "Hebe einen ultra-Reich Erwecker auf Stufe 3"
   },
   Task_10347_Name = {
-    Text = "Ultra Meisterschaft III"
+    Text = "Hyperdimensionale Meisterschaft III"
   },
   Task_10348_Desc = {
-    Text = "Bilde einen Caro Reich Erwecker auf Stufe 3"
+    Text = "Einen caro Reich Erwecker auf Stufe 3 heben"
   },
   Task_10348_Name = {
-    Text = "Caro Meisterschaft III"
+    Text = "Fleischbeherrschung III"
   },
   Task_10349_Desc = {
-    Text = "Bilde einen Tiefsee-Realm-Erwecker auf Stufe 3"
+    Text = "Einen Tiefseereich Erwecker auf Stufe 3 heben"
   },
   Task_10349_Name = {
-    Text = "Aequor-Meisterschaft III"
+    Text = "Tiefseemeister III"
   },
   Task_10350_Desc = {
-    Text = "Bilde 1 Chaos Reich Erwecker auf Stufe 3"
+    Text = "Einen Chaos Reich Erwecker auf Stufe 3 heben"
   },
   Task_10350_Name = {
-    Text = "Chaos-Meisterschaft III"
+    Text = "Meister des Chaos III"
   },
   Task_10351_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10351_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10352_Desc = {
-    Text = "Besitze 4 Level 40 Caro Erwachte"
+    Text = "Besitzt 4 Level-40-Fleisch-Erweckte"
   },
   Task_10352_Name = {
-    Text = "Meister von Caro IV"
+    Text = "Fleischmeister IV"
   },
   Task_10353_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10353_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10354_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10354_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10355_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10355_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10356_Desc = {
-    Text = "Hol Aigis ein"
+    Text = "Aigis einholen"
   },
   Task_10356_Name = {Text = "Ziel"},
   Task_10357_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10357_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10358_Desc = {
-    Text = "Gewinne die finale Schlacht innerhalb von 3 Zügen"
+    Text = "Im Finalkampf in 3 Runden gewinnen"
   },
   Task_10358_Name = {
-    Text = "Gewinne die finale Schlacht innerhalb von 3 Zügen"
+    Text = "Im Finalkampf in 3 Runden gewinnen"
   },
   Task_10359_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10359_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10360_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10360_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10361_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10361_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10362_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10362_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10363_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10363_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10364_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10364_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10365_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10365_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10366_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10366_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10367_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10367_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10368_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10368_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10369_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10369_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10370_Desc = {
-    Text = "Finde 10 Extraktionspunkte im Hauptgeschichten Kapitel 2 \"@1@2\""
+    Text = "Finde 10 Extraktionspunkte in Kapitel 2 der Hauptgeschichte „@1@2\""
   },
   Task_10370_Desc2 = {
-    Text = "Finde 10 Extraktionspunkte im Hauptgeschichten Kapitel 2 \"Im Namen der Wachsskulptur\""
+    Text = "Finde 10 Extraktionspunkte in Kapitel 2 der Hauptgeschichte „Im Namen der Wachsfigur\""
   },
   Task_10370_Name2 = {
-    Text = "Flüsternde Schatten II"
+    Text = "Verborgene Flüstern II"
   },
   Task_10371_Desc = {
-    Text = "Finde 9 Extraktionspunkte im Hauptgeschichten Kapitel 3 \"@1@2\""
+    Text = "Finde 9 Extraktionspunkte in Kapitel 3 der Hauptgeschichte „@1@2\""
   },
   Task_10371_Desc2 = {
-    Text = "Finde 9 Extraktionspunkte in der Hauptgeschichte Kapitel 3 \"Achte auf die Hunde\""
+    Text = "Finde 9 Extraktionspunkte der Hauptstory Kapitel 3 „Vorsicht vor Hunden\""
   },
   Task_10371_Name2 = {
-    Text = "Flüstern des Verborgenen III"
+    Text = "Verborgene Flüstern III"
   },
   Task_10372_Desc = {
-    Text = "Vollständig 336 Aufgabeneinheiten"
+    Text = "Abgeschlossen 336-mal Aufgaben"
   },
   Task_10372_Name = {
-    Text = "Sonderoperation V"
+    Text = "Sondereinsatz V"
   },
   Task_10373_Desc = {
-    Text = "Finde 8 Entnahmepunkte in der Hauptgeschichte Kapitel 1 \"Östliches Geheimnis\""
+    Text = "Finde 8 Extraktionspunkte der Hauptstory Kapitel 1 „Ost-Geheimnis\""
   },
   Task_10373_Name = {
-    Text = "Verborgenes Flüstern"
+    Text = "Verborgene Flüstern"
   },
   Task_10374_Desc = {
-    Text = "Vollständig 84 Aufgaben"
+    Text = "Abgeschlossen 84-mal Aufgaben"
   },
   Task_10374_Name = {
-    Text = "Sonderoperation III"
+    Text = "Sondereinsatz III"
   },
   Task_10375_Desc = {
-    Text = "Vollständig 168 Aufgaben"
+    Text = "Abgeschlossen 168-mal Aufgaben"
   },
   Task_10375_Name = {
-    Text = "Sonderoperation IV"
+    Text = "Sondereinsatz IV"
   },
   Task_10376_Desc = {
-    Text = "Vollständig 12 Aufgaben"
+    Text = "Abgeschlossen 12-mal Aufgaben"
   },
   Task_10376_Name = {
-    Text = "Sonderoperation"
+    Text = "Sondereinsatz"
   },
   Task_10377_Desc = {
-    Text = "Vollständig 36 Aufgaben"
+    Text = "Abgeschlossen 36-mal Aufgaben"
   },
   Task_10377_Name = {
-    Text = "Sonderoperation II"
+    Text = "Sondereinsatz II"
   },
   Task_10378_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10378_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10379_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10379_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10380_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10380_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10381_Desc = {
-    Text = "Finde 12 Extraktionspunkte im Hauptgeschichten Kapitel 4 \"@1@2\""
+    Text = "Finde 12 Extraktionspunkte in Kapitel 4 der Hauptgeschichte „@1@2\""
   },
   Task_10381_Desc2 = {
-    Text = "Finde 12 Extraktionspunkte im Kapitel 4 \"In der Stille\" der Hauptgeschichte."
+    Text = "Finde 12 Extraktionspunkte in Kapitel 4 der Hauptgeschichte „In der Stille\""
   },
   Task_10381_Name2 = {
-    Text = "Flüstern des Verborgenen IV"
+    Text = "Verborgene Flüstern IV"
   },
   Task_10382_Desc = {
-    Text = "Besitze vier Level 60 Tiefsee Erwecker"
+    Text = "Besitze 4 tiefsee Erwecker Level 60"
   },
   Task_10382_Name = {
-    Text = "Tiefsee Lord VI"
+    Text = "Tiefseefürst VI"
   },
   Task_10384_Desc = {
-    Text = "Sammeln Sie mindestens 1000 Schild in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde accumulated Schild größer oder gleich 1000"
   },
   Task_10384_Name = {
     Text = "Übermäßige Verteidigung"
   },
   Task_10385_Desc = {
-    Text = "Durch den Durchgang des Bewusstseins und folge Francis"
+    Text = "Durchquere den Bewusstseinsdurchgang, um Francis zu verfolgen"
   },
   Task_10385_Name = {Text = "Ziel"},
   Task_10387_Desc = {
-    Text = "Eliminiere die Auflösungs-Mutanten"
+    Text = "Korrosionsmutanten beseitigen"
   },
   Task_10387_Name = {Text = "Ziel"},
   Task_10388_Desc = {
@@ -1315,1830 +1307,1826 @@ Geh hinaus, bewege deine Beine und suche nach dieser eins-in-zehntausend Chance 
   },
   Task_10388_Name = {Text = "Ziel"},
   Task_10390_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10390_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10391_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10391_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10392_Desc = {
-    Text = "Flucht aus dem dimensionalen Raum und \"seinem\" Blick"
+    Text = "Verlassen des Dimensionsraums und der Beobachtung von „Ihm\""
   },
   Task_10392_Name = {Text = "Ziel"},
   Task_10394_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10394_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10395_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10395_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10396_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10396_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10397_Desc = {
-    Text = "Erwecke die benommene Lily"
+    Text = "Erwecke die abwesende Lily"
   },
   Task_10397_Name = {Text = "Ziel"},
   Task_10404_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10404_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10405_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10405_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10406_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10406_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10407_Desc = {
     Text = "Durch die dunkle U-Bahn"
   },
   Task_10407_Name = {Text = "Ziel"},
   Task_10409_Desc = {
-    Text = "Flucht aus dem Asylum"
+    Text = "Flucht aus der Irrenanstalt"
   },
   Task_10409_Name = {Text = "Ziel"},
   Task_10413_Desc = {
-    Text = "Habe mindestens 4 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 4 Artefakte"
   },
   Task_10413_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10419_Desc = {
-    Text = "Hol Pandia ein"
+    Text = "Pandia einholen"
   },
   Task_10419_Name = {Text = "Ziel"},
   Task_10420_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"In Stille\" auf harter Schwierigkeit"
+    Text = "Abgeschlossen das Untersuchungsereignis „Im Stillen\" in hartem Schwierigkeitsgrad"
   },
   Task_10420_Name = {
-    Text = "Mama, ich habe keine Schmerzen·Hart"
+    Text = "Mama, es tut nicht weh·hart"
   },
   Task_10421_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_10421_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10422_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 8 Zügen"
+    Text = "Finalkampf nicht länger als 8 Runden gewinnen"
   },
   Task_10422_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10423_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 8 Zügen"
+    Text = "Finalkampf nicht länger als 8 Runden gewinnen"
   },
   Task_10423_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10424_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10424_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10425_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10425_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10426_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10426_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10427_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10427_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10428_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10428_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10429_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10429_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10430_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10430_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10431_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10431_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10432_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10432_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10433_Desc = {
-    Text = "Vollständig die Herausforderung in bis zu 6 Kämpfen."
+    Text = "Erlebe maximal 6 Kämpfe, um zu gewinnen"
   },
   Task_10433_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10434_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10434_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10435_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_10435_Name = {Text = "Refreshing"},
+  Task_10435_Name = {Text = "Erfrischt"},
   Task_10436_Desc = {
-    Text = "Hör auf den Forscher"
+    Text = "Forscher stoppen"
   },
   Task_10436_Name = {Text = "Ziel"},
   Task_10437_Desc = {
-    Text = "Den Keller betreten"
+    Text = "Beim Betreten des Kellers"
   },
   Task_10437_Name = {Text = "Ziel"},
   Task_10438_Desc = {
-    Text = "Vollständig innerhalb von 24 Runden"
+    Text = "In 24 Runden abschließen"
   },
   Task_10438_Name = {
-    Text = "Vollständig innerhalb von 24 Runden"
+    Text = "In 24 Runden abschließen"
   },
   Task_10439_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10439_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10440_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10440_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10441_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10441_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10442_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10442_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10443_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10443_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10444_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10444_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10445_Desc = {
     Text = "Kumulative Ausgaben von 1000 das schwarze Siegel"
   },
   Task_10445_Name = {
-    Text = "Schwarzer Beschwörung III"
+    Text = "Schwarze Beschwörung III"
   },
   Task_10446_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10446_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10447_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10447_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10448_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10448_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10449_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10449_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10450_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10450_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10451_Desc = {
-    Text = "Vollständig 600 Tabu Kodizes"
+    Text = "Abgeschlossen 600-mal Tabu Sammlung"
   },
   Task_10451_Name = {
-    Text = "Bündnis-Graveur V"
+    Text = "Bündnis Siegelmeister V"
   },
   Task_10452_Desc = {
-    Text = "Vervollständige 400 Tabu-Codizes"
+    Text = "Abgeschlossen 400-mal Tabu Sammlung"
   },
   Task_10452_Name = {
-    Text = "Bündnis-Graveur IV"
+    Text = "Bündnis Siegelmeister IV"
   },
   Task_10453_Desc = {
-    Text = "Vervollständige 200 Tabu-Codizes"
+    Text = "Abgeschlossen 200-mal Tabu Sammlung"
   },
   Task_10453_Name = {
-    Text = "Bündnis-Graveur III"
+    Text = "Bündnis Siegelmeister III"
   },
   Task_10454_Desc = {
-    Text = "Aktiviere den Effekt des 6-Teile Bündnisses"
+    Text = "Aktiviert den Effekt des Bündnis-Sets (6 Teile)"
   },
-  Task_10454_Name = {Text = "Mission 4"},
+  Task_10454_Name = {Text = "Aufgabe 4"},
   Task_10455_Desc = {
-    Text = "Vervollständige 50 Tabu-Codizes"
+    Text = "Abgeschlossen 50-mal Tabu Sammlung"
   },
   Task_10455_Name = {
-    Text = "Bundesgraveur"
+    Text = "Bündnis Siegelmeister"
   },
   Task_10456_Desc = {
-    Text = "Vervollständige 50 Transzendenten Existenzen"
+    Text = "50 Mal Transzendente Existenz abschließen"
   },
   Task_10456_Name = {
-    Text = "Über die Geburt der Geheimnisse IV"
+    Text = "Über die Geburt des Verborgenen IV"
   },
   Task_10457_Desc = {
-    Text = "Finde Lotan"
+    Text = "Lotan gefunden"
   },
   Task_10457_Name = {Text = "Ziel"},
   Task_10458_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10458_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10459_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10459_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10460_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10460_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10461_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10461_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10462_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10462_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10463_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10463_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10464_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10464_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10465_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10465_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10466_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10466_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10467_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10467_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10468_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10468_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10469_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10469_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10470_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10470_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10471_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10471_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10472_Desc = {
-    Text = "Vollständig das Hauptuntersuchungskapitel 2: \"Im Namen der Wachskulpturen\""
+    Text = "Schließe Level 2-16 ab"
   },
   Task_10473_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10473_Desc = {
     Text = [[
-Sie winden sich in unbemerkter Angst.
-Unwissend, lichtlos, namenlos.]]
+Sie rollten in unbewusster Angst.
+Unwissend, ohne Licht, ohne Namen]]
   },
   Task_10473_Name = {
-    Text = "Forschung: Scharlachrote Reim"
+    Text = "Forschungsaufgabe: Rote Epen"
   },
   Task_10473_UnlockCondDesc = {
-    Text = "Hüter freigeschaltet auf Level 25"
+    Text = "Hüter ab Stufe 25 verfügbar"
   },
   Task_10474_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10474_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10475_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10475_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10476_Desc = {
-    Text = "Vervollständige 400 Goldticket-Suchen"
+    Text = "400 Mal Goldschein-Suche abgeschlossen"
   },
   Task_10476_Name = {
-    Text = "Prospektor IV"
+    Text = "Goldsucher IV"
   },
   Task_10477_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10477_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10478_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10478_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10479_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen."
+    Text = "Im Finalkampf in 10 Runden gewinnen"
   },
   Task_10479_Name = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen."
+    Text = "Im Finalkampf in 10 Runden gewinnen"
   },
   Task_10480_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10480_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10481_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10481_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10482_Desc = {
-    Text = "Schließen Sie die Hauptuntersuchung Kapitel 4 \"In Stille\" ab"
+    Text = "Abschluss der Hauptuntersuchung Kapitel 4 „In der Stille\""
   },
   Task_10483_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10483_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10484_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10484_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10485_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10485_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10486_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10486_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10487_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10487_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10488_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10488_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10489_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10489_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10490_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10490_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10492_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10492_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10493_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10493_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10494_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10494_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10495_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10495_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10496_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10496_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10497_Desc = {
-    Text = "Vervollständige 30 phantasmatische Tauchgänge"
+    Text = "Abgeschlossen 30-mal phantasmaler Sturzflug"
   },
   Task_10497_Name = {
-    Text = "Tiefer Taucher III"
+    Text = "Tiefseetaucher III"
   },
   Task_10498_Desc = {
-    Text = "Vervollständige 60 phantasmatische Tauchgänge"
+    Text = "Abgeschlossen 60-mal phantasmaler Sturzflug"
   },
   Task_10498_Name = {
-    Text = "Abgründiger Taucher IV"
+    Text = "Tiefseetaucher IV"
   },
   Task_10499_Desc = {
-    Text = "Vollständig 1 phantasmales Eintauchen"
+    Text = "Abgeschlossen 1-mal phantasmaler Sturzflug"
   },
   Task_10499_Name = {
     Text = "Tiefseetaucher"
   },
   Task_10500_Desc = {
-    Text = "Vervollständige 15 phantasmatischen Tauchgängen"
+    Text = "Abgeschlossen 15-mal phantasmaler Sturzflug"
   },
   Task_10500_Name = {
-    Text = "Tiefer Taucher II"
+    Text = "Tiefseetaucher II"
   },
   Task_10501_Desc = {
-    Text = "Handel 800 Schaden"
+    Text = "Einmaliger Schaden erreicht 800"
   },
   Task_10501_Name = {
     Text = "Starker Schaden III"
   },
   Task_10502_Desc = {
-    Text = "Verursache 1000 Schaden"
+    Text = "Einmaliger Schaden erreicht 1000"
   },
   Task_10502_Name = {
     Text = "Starker Schaden IV"
   },
   Task_10503_Desc = {
-    Text = "Handel 200 Schaden"
+    Text = "Einmaliger Schaden erreicht 200"
   },
   Task_10503_Name = {
     Text = "Starker Schaden"
   },
   Task_10504_Desc = {
-    Text = "Handel 400 Schaden"
+    Text = "Einmaliger Schaden erreicht 400"
   },
   Task_10504_Name = {
     Text = "Starker Schaden II"
   },
   Task_10505_Desc = {
-    Text = "Füge 5000 Schaden hinzu"
+    Text = "Einmaliger Schaden erreicht 5000"
   },
   Task_10505_Name = {
-    Text = "Fataler Schaden V"
+    Text = "Tödlicher SchadenV"
   },
   Task_10506_Desc = {
-    Text = "Füge dem Feind 500 Stacks Gift zu"
+    Text = "Füge dem Feind 500 Schichten Gift hinzu"
   },
-  Task_10506_Name = {
-    Text = "Toxicologist"
-  },
+  Task_10506_Name = {Text = "Toxikologe"},
   Task_10507_Desc = {
-    Text = "Stoppe Aigis"
+    Text = "Aigis stoppen"
   },
   Task_10507_Name = {Text = "Ziel"},
   Task_10510_Desc = {
-    Text = "Verursache 1000 oder mehr Schaden in einer einzelnen Runde während bestimmter Elitekämpfe (X)."
+    Text = "In einem bestimmten Kampf X, verursache in einer Runde mindestens 1000 Schaden (X-Elitekampf)"
   },
   Task_10510_Name = {
-    Text = "Schauerkarneval"
+    Text = "Schauer-Karneval"
   },
   Task_10511_Desc = {
-    Text = "Verwende Exalt 5 Mal in einer einzigen Runde in einem speziellen Kampftyp X"
+    Text = "In einem bestimmten Typ von Kampf X wird die Anzahl der Nutzung von Exaltieren pro Runde größer oder gleich 5 sein"
   },
   Task_10511_Name = {
-    Text = "Kettenrausch"
+    Text = "Kettenwahnsinn"
   },
   Task_10512_Desc = {
-    Text = "Verwenden Sie die Lagerheilungsfunktion ≤1 Mal während des Durchspiels."
+    Text = "Abschluss mit maximal 1 Lagerwiederherstellung"
   },
   Task_10512_Name = {
     Text = "Sicheres Haus"
   },
   Task_10513_Desc = {
-    Text = "Beim Abschluss eines Levels muss die Erkundungsrate der Karte des Camps größer oder gleich 80 % sein."
+    Text = "Abschluss mit mindestens 80% Kartenerkundung im Lager"
   },
   Task_10513_Name = {
-    Text = "Augenöffner"
+    Text = "Augenöffnend"
   },
   Task_10514_Desc = {
-    Text = "Die Anzahl der Typ X Karten ist kleiner oder gleich 3 beim Abschluss des Levels."
+    Text = "Wenn die Anzahl der Typ-X-Karten beim Abschluss kleiner oder gleich 3 ist"
   },
   Task_10514_Name = {
-    Text = "Grenze des Immunsystems"
+    Text = "Immun gegen Front"
   },
   Task_10515_Desc = {
-    Text = "Wenn die Anzahl der Typ-X-Karten beim Aufräumen größer oder gleich 3 ist"
+    Text = "Wenn die Anzahl der Typ-X-Karten beim Abschluss größer oder gleich 3 ist"
   },
   Task_10515_Name = {
     Text = "Kritischer Zustand"
   },
   Task_10516_Desc = {
-    Text = "Hast ≥3 spezifische Typ X Relikte (X Gold)"
+    Text = "Abschluss mit mindestens 3 Schöpfungen des Typs X (X Gold)"
   },
   Task_10516_Name = {
     Text = "Goldgräber"
   },
   Task_10517_Desc = {
-    Text = "Hast du ≥2 Arten von Orison nach Abschluss (Inspiration und Fortgeschrittene Inspiration gelten als dasselbe)"
+    Text = "Durchführung mit mindestens 2 verschiedenen Orison-Arten (Inspiration und große Inspiration zählen gleich)"
   },
   Task_10517_Name = {
     Text = "Orison-Sammler"
   },
   Task_10518_Desc = {
-    Text = "Wecke mindestens 2 Erwachte nach Abschluss"
+    Text = "Durchführung mit mindestens 2 Erweckern"
   },
   Task_10518_Name = {
-    Text = "Wach auf, wach auf"
+    Text = "Erwachensmoment"
   },
   Task_10519_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10519_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10520_Desc = {
-    Text = "Wehre die angreifenden Gläubigen des Tempellichts ab"
+    Text = "Weiche den angreifenden Tempellicht-Gläubigen aus"
   },
   Task_10520_Name = {Text = "Ziel"},
   Task_10521_Desc = {
-    Text = "Zeit gewinnen für das Zeichnen des magischen Kreises"
+    Text = "Um Zeit für den magischen Zirkel zu gewinnen"
   },
   Task_10521_Name = {Text = "Ziel"},
   Task_10523_Desc = {
-    Text = "Upgrade jede Awakener-Fähigkeit auf Level 3"
+    Text = "Erhöhe beliebige Erwecker-Fähigkeiten auf Stufe 3"
   },
-  Task_10523_Name = {Text = "Quest 2"},
+  Task_10523_Name = {Text = "Aufgabe 2"},
   Task_10524_Desc = {
-    Text = "Vollständige Hauptermittlung Ereignis · Hart 1-8"
+    Text = "Vergessenes Kapitel, Kapitel 1 „Ostviertel Geheimnis“: Schwierig abgeschlossen"
   },
-  Task_10524_Name = {Text = "Quest 3"},
+  Task_10524_Name = {Text = "Aufgabe 3"},
   Task_10525_Desc = {
-    Text = "Erhebe 4 Erwacher auf Level 40"
+    Text = "Erhöhe 4 Erwachte auf Level 40"
   },
   Task_10525_Name = {Text = "Aufgabe 1"},
   Task_10526_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10526_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10527_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10527_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10528_Desc = {
-    Text = "Vollständig 100 Elixier-Verfeinerungen"
+    Text = "100 Mal Präparat veredeln abgeschlossen"
   },
   Task_10528_Name = {
-    Text = "Genius Apotheker II"
+    Text = "Genialer Pharmakologe II"
   },
   Task_10529_Desc = {
-    Text = "Clear Chaos Bereich Riss VI"
+    Text = "Durchspielen des Risses des Chaosgebiets VI"
   },
-  Task_10529_Name = {Text = "Quest 5"},
+  Task_10529_Name = {Text = "Aufgabe 5"},
   Task_10530_Desc = {
-    Text = "Finaler Kampf gegen Helot"
+    Text = "Entscheidungsschlacht gegen Helot"
   },
   Task_10530_Name = {Text = "Ziel"},
   Task_10531_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10531_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10532_Desc = {
-    Text = "Vervollständige 200 Goldticket-Suchen"
+    Text = "200 Mal Goldschein-Suche abgeschlossen"
   },
   Task_10532_Name = {
-    Text = "Goldgräber III"
+    Text = "Goldsucher III"
   },
   Task_10533_Desc = {
-    Text = "Unterstütze Puppe beim Abwehren der Tempellichtgläubigen"
+    Text = "Mit Puppe zusammenarbeiten, um die Tempellicht-Gläubigen zurückzudrängen"
   },
   Task_10533_Name = {Text = "Ziel"},
   Task_10534_Desc = {
-    Text = "Vervollständige 50 Goldticket-Suchen"
+    Text = "50 Mal Goldschein-Suche abgeschlossen"
   },
   Task_10534_Name = {
     Text = "Goldgräber"
   },
   Task_10535_Desc = {
-    Text = "Vollständig 100 Goldvoucher-Ermittlungen"
+    Text = "100 Mal Goldschein-Suche abgeschlossen"
   },
   Task_10535_Name = {
     Text = "Goldsucher II"
   },
   Task_10536_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10536_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10537_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10537_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10538_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10538_Desc = {
-    Text = "Manchmal ist der Drang zu zerstören der Drang zu erschaffen.\nNimm deinen Pinsel; Kunst benötigt keine Vorbereitung."
+    Text = "Manchmal ist der Drang zu zerstören der Drang zu erschaffen.\nNimm deinen Pinsel, Kunst braucht keine Vorbereitung"
   },
   Task_10538_Name = {
-    Text = "Mission: Dadaismus"
+    Text = "Untersuchungsmission: Dadaismus"
   },
   Task_10538_UnlockCondDesc = {
-    Text = "Freigeschaltet nach Abschluss des Ermittlungsereignisses 1-13"
+    Text = "Abschluss des Untersuchungsereignisses 1-13 freigeschaltet"
   },
   Task_10539_Desc = {
-    Text = "Vollständig alle Aufgaben innerhalb der Phase, um Belohnungen zu erhalten"
+    Text = "Belohnung für Abschluss aller Aufgaben in der Phase verfügbar"
   },
-  Task_10539_Name = {Text = "Phase Zwei"},
+  Task_10539_Name = {
+    Text = "Zweite Phase"
+  },
   Task_10540_Desc = {
-    Text = "Vollständig Ermittlung Hauptmission Kapitel 1 \"Östliches Geheimnis\" im Schwierigkeitsgrad Hart"
+    Text = "Vergessenes Kapitel, Kapitel 1 „Ostviertel Geheimnis“: Schwierig abgeschlossen"
   },
   Task_10544_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10544_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10545_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10545_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10546_Desc = {
-    Text = "Kumulativer Login für 2 Tage"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_10546_Name = {
-    Text = "Hallo, Hüter"
+    Text = "Hallo, Geheimnishüter"
   },
   Task_10547_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10547_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10548_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10548_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10549_Desc = {
-    Text = "Clear Chaos Bereich Riss I"
+    Text = "Durchführung des Chaos-Reichs Riss I"
   },
   Task_10550_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10550_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10552_Desc = {
-    Text = "Habe mindestens 2 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 2 Artefakte"
   },
   Task_10552_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10553_Desc = {
-    Text = "Habe mindestens 5 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit mindestens 5 Orison-Karten"
   },
   Task_10553_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_10554_Desc = {
-    Text = "Habe nicht mehr als 2 Symptome bei Abschluss"
+    Text = "Beim Abschluss höchstens 2 Symptome"
   },
-  Task_10554_Name = {Text = "Refreshing"},
+  Task_10554_Name = {Text = "Erfrischt"},
   Task_10555_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_10555_Name = {
-    Text = "Reich Meisterschaft III"
+    Text = "ReichsbeherrschungIII"
   },
   Task_10556_Desc = {
-    Text = "Vollständig das Level innerhalb von 33 Schritten"
+    Text = "Nicht mehr als 33 Schritte zum Abschluss"
   },
-  Task_10556_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10556_Name = {Text = "Strategie"},
   Task_10557_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10557_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10558_Desc = {
-    Text = "Vollständig die Etappe in bis zu 5 Kämpfen."
+    Text = "Erlebe maximal 5 Kämpfe, um zu gewinnen"
   },
   Task_10558_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10565_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10565_Desc = {
     Text = [[
-Seine Instinkte, Vernunft und Herz sind in einer kleinen Glasflasche versiegelt.
-Die Welt ist ihm nicht mehr wichtig.]]
+Seine Instinkte, Vernunft und sein Herz sind in einer kleinen Glasflasche eingeschlossen.
+Die Welt hat nichts mehr mit ihm zu tun]]
   },
   Task_10565_Name = {
-    Text = "Mission: Dissoziation"
+    Text = "Untersuchungsmission: Aktivtrennung"
   },
   Task_10565_UnlockCondDesc = {
-    Text = "Freigeschaltet nach Abschluss des Ermittlungsereignisses 1-13"
+    Text = "Abschluss des Untersuchungsereignisses 1-13 freigeschaltet"
   },
   Task_10571_Desc = {
-    Text = "Führe die Erwachungszeremonie 150 Mal durch"
+    Text = "150 Wachrituale durchführen"
   },
   Task_10571_Name = {
-    Text = "Hüter der Genialität III"
+    Text = "Genialer Geheimnishüter III"
   },
   Task_10572_Desc = {
-    Text = "Führe die Erwachungszeremonie 100 Mal durch"
+    Text = "100 Wachrituale durchführen"
   },
   Task_10572_Name = {
-    Text = "Hüter der Genialität II"
+    Text = "Genialer Geheimnishüter II"
   },
   Task_10575_Desc = {
-    Text = "Bilde einen Caro Reich Erwecker auf Stufe 5"
+    Text = "Hebe einen Blutfleisch-Reich Erwecker auf Stufe 5"
   },
   Task_10575_Name = {
-    Text = "Caro Meisterschaft V"
+    Text = "Fleischbeherrschung V"
   },
   Task_10576_Desc = {
-    Text = "Bilde einen Tiefsee-Realm-Erwecker auf Stufe 5"
+    Text = "Einen Tiefseereich Erwecker auf Stufe 5 heben"
   },
   Task_10576_Name = {
-    Text = "Aequor-Meisterschaft V"
+    Text = "Tiefseemeister V"
   },
   Task_10577_Desc = {
-    Text = "Führe die Erwachungszeremonie 50 Mal durch"
+    Text = "50 Wachrituale durchführen"
   },
   Task_10577_Name = {
-    Text = "Genie-Hüter"
+    Text = "Genialer Geheimnishüter"
   },
   Task_10578_Desc = {
-    Text = "Bilde einen Ultra-Realm-Erwecker auf Stufe 5"
+    Text = "Hebe einen ultra-Reich Erwecker auf Stufe 5"
   },
   Task_10578_Name = {
-    Text = "Ultra Meisterschaft V"
+    Text = "Hyperdimensionale Meisterschaft V"
   },
   Task_10579_Desc = {
-    Text = "Hat 12 Stufe 9 Bündnisse"
+    Text = "Besitze 12 Stücke Level 9 Bündnis"
   },
   Task_10579_Name = {
-    Text = "Bündnis-Sammler II"
+    Text = "Bündnis Sammler II"
   },
   Task_10580_Desc = {
-    Text = "Besitze 6 Level 6 Bündnisse"
+    Text = "Besitze 6 Stücke Level 6 Bündnis"
   },
   Task_10580_Name = {
-    Text = "Bundes-Sammler"
+    Text = "Bündnis Sammler"
   },
   Task_10581_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10581_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10582_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10582_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10583_Desc = {
-    Text = "Verfolge die Überreste von Franciss Spur"
+    Text = "Verfolge Francis' Spuren"
   },
   Task_10583_Name = {Text = "Ziel"},
   Task_10584_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10584_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10585_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10585_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10586_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10586_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10587_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10587_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10588_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10588_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10589_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10589_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10590_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10590_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10591_Desc = {
-    Text = "Habe nicht mehr als 3 Symptome bei Abschluss"
+    Text = "Beim Abschluss höchstens 3 Symptome"
   },
-  Task_10591_Name = {Text = "Refreshing"},
+  Task_10591_Name = {Text = "Erfrischt"},
   Task_10592_Desc = {
-    Text = "Re-enter Lai-Asyl"
+    Text = "Rückkehr in die Laie-Irrenanstalt"
   },
   Task_10592_Name = {Text = "Ziel"},
   Task_10593_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Im Finalkampf in 15 Runden gewinnen"
   },
   Task_10593_Name = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Im Finalkampf in 15 Runden gewinnen"
   },
   Task_10595_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10595_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10596_Desc = {
-    Text = "Flucht aus dem Schneefeld"
+    Text = "Flucht aus der Schneewüste"
   },
   Task_10596_Name = {Text = "Ziel"},
   Task_10597_Desc = {
-    Text = "Führen Sie 3 Aufträge aus"
+    Text = "Führe 3 Aufträge aus"
   },
   Task_10597_Name = {
     Text = "Delegation durchführen"
   },
   Task_10598_Desc = {
-    Text = "Räume aus innerhalb von 38 Runden"
+    Text = "In 38 Runden abschließen"
   },
   Task_10598_Name = {
-    Text = "Räume aus innerhalb von 38 Runden"
+    Text = "In 38 Runden abschließen"
   },
   Task_10599_Desc = {
     Text = "Verbrauche 2500000 Goldene Rose"
   },
   Task_10599_Name = {
-    Text = "Verschwender III"
+    Text = "Geld wie Heu ausgeben III"
   },
   Task_10600_Desc = {
-    Text = "Logge dich ins Spiel ein"
+    Text = "Spiel anmelden"
   },
   Task_10600_Name = {
-    Text = "Logge dich ins Spiel ein"
+    Text = "Spiel anmelden"
   },
   Task_10601_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10601_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10602_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10602_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10603_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_10603_Name = {
     Text = "Endgültige Ankunft"
   },
   Task_10604_Desc = {
-    Text = "Habe mindestens 4 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 4 Artefakte"
   },
   Task_10604_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10605_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10605_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10606_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_10606_Name = {Text = "Refreshing"},
+  Task_10606_Name = {Text = "Erfrischt"},
   Task_10607_Desc = {
-    Text = "Habe mindestens 8 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit mindestens 8 Orison-Karten"
   },
   Task_10607_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_10608_Desc = {
-    Text = "Hüter erreicht Level 25"
+    Text = "Geheimnisträger erreicht Level 25"
   },
   Task_10608_Name = {
-    Text = "Hüter Prüfung III"
+    Text = "Geheimnisträger-Test III"
   },
   Task_10609_Desc = {
-    Text = "Clear das Spiel mit insgesamt 4 oder weniger Exaltierten in allen Kämpfen."
+    Text = "Die Gesamtzahl der Kampf-Exaltierungen ist weniger als oder gleich 4, um abzuschließen"
   },
   Task_10609_Name = {
     Text = "Ruhig und elegant"
   },
   Task_10610_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10610_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10611_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10611_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10612_Desc = {
-    Text = "Vollständig die Etappe in bis zu 3 Kämpfen."
+    Text = "Erlebe maximal 3 Kämpfe, um zu gewinnen"
   },
   Task_10612_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10613_Desc = {
-    Text = "Haben Sie mindestens 50 schwarze Siegel bei Abschluss?"
+    Text = "Durchführung mit mindestens 50 schwarzen Siegeln"
   },
   Task_10613_Name = {
-    Text = "Für später speichern"
+    Text = "Nächstes Mal verwenden"
   },
   Task_10614_Desc = {
-    Text = "Erreiche Affinitätsstufe 3 mit 16 Erwachenden"
+    Text = "Mit 16 Erweckern erreicht das Affinitätslevel 3"
   },
   Task_10614_Name = {
-    Text = "Perfekter Partner VII"
+    Text = "Eingespieltes Team VII"
   },
   Task_10616_Desc = {
-    Text = "Besitze vier Level 40 Tiefsee Erwecker"
+    Text = "Besitze 4 tiefsee Erwecker Level 40"
   },
   Task_10616_Name = {
-    Text = "Tiefsee Lord IV"
+    Text = "Tiefseefürst IV"
   },
   Task_10618_Desc = {
-    Text = "Räume aus innerhalb von 48 Zügen"
+    Text = "In 48 Runden abschließen"
   },
   Task_10618_Name = {
-    Text = "Räume aus innerhalb von 48 Zügen"
+    Text = "In 48 Runden abschließen"
   },
   Task_10619_Desc = {
-    Text = "Räume aus innerhalb von 53 Runden"
+    Text = "In 53 Runden abschließen"
   },
   Task_10619_Name = {
-    Text = "Räume aus innerhalb von 53 Runden"
+    Text = "In 53 Runden abschließen"
   },
   Task_10620_Desc = {
-    Text = "Ermittle 30 Dimensionale Nachbilder"
+    Text = "30 dimensionale Rückstände untersuchen"
   },
   Task_10620_Name = {
-    Text = "Ultra Ruinen II"
+    Text = "Ruinen der Hyperdimension II"
   },
   Task_10621_Desc = {
-    Text = "Ermittle 60 Dimensionale Nachbilder"
+    Text = "60 dimensionale Rückstände untersuchen"
   },
   Task_10621_Name = {
-    Text = "Ultra Ruinen III"
+    Text = "Ruinen der Hyperdimension III"
   },
   Task_10622_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10622_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10623_Desc = {
-    Text = "Ermittle 15 Dimensionale Nachbilder"
+    Text = "15 dimensionale Rückstände untersuchen"
   },
   Task_10623_Name = {
-    Text = "Ruinen von Ultra"
+    Text = "Ruinen der Hyperdimension"
   },
   Task_10624_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10624_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10625_Desc = {
-    Text = "Ermittle 120 Fälle von strukturellen Nachbildern"
+    Text = "120 organische Rückstände untersuchen"
   },
   Task_10625_Name = {
-    Text = "Ruinen von Caro IV"
+    Text = "Fleischruine IV"
   },
   Task_10626_Desc = {
-    Text = "Ermittle 15 Fälle von organischen Nachbildern"
+    Text = "15 organische Rückstände untersuchen"
   },
   Task_10626_Name = {
-    Text = "Ruinen von Caro"
+    Text = "Fleischruine"
   },
   Task_10627_Desc = {
-    Text = "Ermittle 30 Fälle von strukturellen Nachbildern"
+    Text = "30 organische Rückstände untersuchen"
   },
   Task_10627_Name = {
-    Text = "Ruinen von Caro II"
+    Text = "Fleischruine II"
   },
   Task_10628_Desc = {
-    Text = "Vollständig die Herausforderung in bis zu 6 Kämpfen."
+    Text = "Erlebe maximal 6 Kämpfe, um zu gewinnen"
   },
   Task_10628_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10629_Desc = {
-    Text = "Ermittle 240 Abyssal-Nachbilder"
+    Text = "240 abyssale Rückstände untersuchen"
   },
   Task_10629_Name = {
-    Text = "Aequor Ruinen V"
+    Text = "Abgrund der Tiefsee V"
   },
   Task_10630_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10630_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10631_Desc = {
-    Text = "Im Spezifischen Kampf X (Normal) töte 3 oder mehr Monster in einem einzigen Zug."
+    Text = "In bestimmtem Kampf X (normal), mindestens 3 Monster in einer Runde töten"
   },
   Task_10631_Name = {Text = "Jagdzeit"},
   Task_10632_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10632_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10633_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10633_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10634_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10634_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10635_Desc = {
-    Text = "Habe mindestens 5 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 5 Artefakte"
   },
   Task_10635_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10636_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10636_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10637_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10637_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10638_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10638_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10639_Desc = {
-    Text = "Vollständig alle Aufgaben innerhalb der Phase, um Belohnungen zu erhalten"
+    Text = "Belohnung für Abschluss aller Aufgaben in der Phase verfügbar"
   },
-  Task_10639_Name = {Text = "Phase vier"},
+  Task_10639_Name = {
+    Text = "Vierte Phase"
+  },
   Task_10640_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10640_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10641_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10641_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10642_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10642_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10643_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10643_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10644_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10644_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10645_Desc = {
-    Text = "Bilde einen Ultra-Realm-Erwecker auf Stufe 1"
+    Text = "Hebe einen ultra-Reich Erwecker auf Stufe 1"
   },
   Task_10645_Name = {
-    Text = "Ultra Meisterschaft I"
+    Text = "Hyperdimensionale Meisterschaft I"
   },
   Task_10646_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10646_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10647_Desc = {
-    Text = "Bilde 1 Chaos Reich Erwecker auf Stufe 1"
+    Text = "Einen Chaos Reich Erwecker auf Stufe 1 heben"
   },
   Task_10647_Name = {
-    Text = "Chaos-Meisterschaft I"
+    Text = "Meister des Chaos I"
   },
   Task_10648_Desc = {
-    Text = "Bilde einen Caro Reich Erwecker auf Stufe 1"
+    Text = "Einen caro Reich Erwecker auf Stufe 1 heben"
   },
   Task_10648_Name = {
-    Text = "Caro Meisterschaft I"
+    Text = "Fleischbeherrschung I"
   },
   Task_10649_Desc = {
-    Text = "Bilde einen Tiefsee Reich Erwecker auf Stufe 1"
+    Text = "Einen Tiefseereich Erwecker auf Stufe 1 heben"
   },
   Task_10649_Name = {
-    Text = "Aequor-Meisterschaft I"
+    Text = "Tiefseemeister I"
   },
   Task_10650_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10650_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10651_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10651_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10652_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_10652_Desc2 = {
-    Text = "Vollständig Ermittlungen Ereignis \"Im Namen der Wachs-Skulptur\""
+    Text = "Abschluss des Untersuchungsereignisses „Im Namen der Wachsfigur\""
   },
   Task_10652_Name2 = {
-    Text = "Rätsel im Wachs"
+    Text = "Wachsrätsel"
   },
   Task_10653_Desc = {
-    Text = "3 Mal in der Ermittlungsveranstaltung \"Östliches Geheimnis\" resonieren"
+    Text = "Bei der Ermittlung des Ereignisses„Ost-Geheimnis\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_10653_Name = {
-    Text = "Echoklang der Dankbarkeit"
+    Text = "Dankbares Echo"
   },
   Task_10654_Desc = {
-    Text = "Kumulative Anmeldung für 30 Tage"
+    Text = "Gesamte Anmeldung 30 Tage"
   },
-  Task_10654_Name = {
-    Text = "Der Aktivist"
-  },
+  Task_10654_Name = {Text = "Aktivist"},
   Task_10656_Desc = {
-    Text = "Vollständig das lichtlose Reich VII (Unvollendet)"
+    Text = "Durchführung des dunklen Reichs VII (unvollständig)"
   },
   Task_10656_Name = {
-    Text = "Der Bildhauer"
+    Text = "Die bildhauerin"
   },
   Task_10658_Desc = {
-    Text = "Jedes Spiel: 30 Punkte"
+    Text = "Pro Spiel 30 Punkte"
   },
   Task_10658_Name = {
-    Text = "Sieg im Kampf <size=20><color=#747474>30 Punkte pro Match</color></size>"
+    Text = "Kampfsieg  <size=20><color=#747474>30 Punkte pro Kampf</color></size>"
   },
-  Task_10660_Desc = {Text = "Quietschen"},
-  Task_10660_Name = {Text = "Quietschen"},
+  Task_10660_Desc = {Text = "Quiek"},
+  Task_10660_Name = {
+    Text = "Quiek Quiek"
+  },
   Task_10661_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10661_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10663_Desc = {
-    Text = "7-tägiger kumulativer Login"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_10663_Name = {
-    Text = "Frühaufsteher"
+    Text = "Der frühe Vogel fängt den Wurm"
   },
   Task_10664_Desc = {
-    Text = "Vollständig das Level in unter 50 Zügen"
+    Text = "Nicht mehr als 50 Schritte zum Abschluss"
   },
-  Task_10664_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10664_Name = {Text = "Strategie"},
   Task_10665_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10665_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10666_Desc = {
-    Text = "Vollständig die Etappe in bis zu 7 Kämpfen."
+    Text = "Erlebe maximal 7 Kämpfe, um zu gewinnen"
   },
   Task_10666_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10667_Desc = {
-    Text = "Upgrade 4 Erwecker auf Level 60"
+    Text = "Erhöhe 4 Erwachte auf Level 60"
   },
   Task_10667_Name = {Text = "Aufgabe 1"},
   Task_10668_Desc = {
-    Text = "Vollständig 20 Offensive Operationen/Defensive Übungen/Kooperative Missionen"
+    Text = "20 Mal Angriffs-/Verteidigungs-/Kooperationsoperation abgeschlossen"
   },
   Task_10668_Name = {
-    Text = "Fähigkeitsmaterialbuch (Inaktiv)"
+    Text = "Fähigkeitsmaterialbuch (nicht aktiviert)"
   },
   Task_10669_Desc = {
-    Text = "Vollständig die Hauptuntersuchungsphase 10 Mal"
+    Text = "10 Hauptuntersuchungsstufen abschließen"
   },
   Task_10669_Name = {
-    Text = "Hauptquestbuch (Inaktiv)"
+    Text = "Hauptquest Stufenbuch (nicht aktiviert)"
   },
   Task_10670_Desc = {
-    Text = "Clear Caro Sümpfe Riss I"
+    Text = "Durchspielen des Sumpfs des Blutes Riss I"
   },
   Task_10671_Desc = {
-    Text = "Austausch 3 Mal mit Goldener Rose im Laden"
+    Text = "Im Geschäft Rosen-Goldmünzen für 3 Einlösungen verwenden"
   },
   Task_10671_Name = {Text = "Goldkauf"},
   Task_10672_Desc = {
-    Text = "Wie deine Alumni 10 Mal"
+    Text = "Gib 10 Likes an Alumni"
   },
   Task_10672_Name = {
     Text = "Freundliches Like"
   },
   Task_10673_Desc = {
-    Text = "Vollständige Transzendente Existenz einmal"
+    Text = "1 Mal transzendente Existenz abgeschlossen"
   },
   Task_10673_Name = {
     Text = "Wöchentlicher Boss"
   },
   Task_10674_Desc = {
-    Text = "Nehmen Sie an der Traphase 3 Mal teil"
+    Text = "Nehme an 3 Traphase-Partien teil"
   },
-  Task_10674_Name = {Text = "PVP Kampf"},
+  Task_10674_Name = {Text = "PVP-Kampf"},
   Task_10675_Desc = {
-    Text = "Schließen Sie die wöchentlichen Prüfungen ab"
+    Text = "Abschluss der wöchentlichen Prüfung"
   },
   Task_10675_Name = {
     Text = "Wöchentliche Prüfungen"
   },
   Task_10676_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_10676_Name = {
-    Text = "Freund Unterstützung"
+    Text = "Freundliche Unterstützung"
   },
   Task_10677_Desc = {
-    Text = "Diese Woche haben die angesammelten Punkte für Phantasmagorischer Tauchgang 1800 erreicht."
+    Text = "Diese Woche hat die phantasmale Sturzflug-Gesamtpunktzahl 1800 erreicht"
   },
   Task_10677_Name = {
     Text = "Traumtauchen"
   },
   Task_10678_Desc = {
-    Text = "Gewinne 3 Punkte für jedes verbleibende Schwarze Sigil nach Abschluss, bis zu einem Maximum von 600 Punkten."
+    Text = "Durchführung mit 1 schwarzem Siegel für 3 Punkte, maximal 600 Punkte"
   },
   Task_10678_Name = {
-    Text = "Das Schwarze Sigil <size=20><color=#747474>Jedes verbleibende Schwarze Sigil erzielt am Ende des Laufs 3 Punkte, maximal 600 Punkte</color></size>"
+    Text = "Schwarzes Zeichen  <size=20><color=#747474>Für jeden verbleibenden schwarzen Punkt gibt es 3 Punkte, maximal 600 Punkte</color></size>"
   },
   Task_10679_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_10679_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10680_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10680_Desc = {
-    Text = "Dimensionen, Raum, Quanten... Vielleicht wirst du nie die tiefgründigen Bedeutungen hinter diesen Worten verstehen. \nSo wie du die meisten Dinge, die in dieser Welt geschehen, nicht verstehen kannst."
+    Text = [[
+Dimension, Raum, Quanten... Vielleicht wirst du nie die tiefere Bedeutung dieser Begriffe verstehen.
+So wie du die meisten Dinge in dieser Welt nicht verstehst]]
   },
   Task_10680_Name = {
-    Text = "Forschung: Violetter Gesang"
+    Text = "Forschungsaufgabe: Purpurne Epen"
   },
   Task_10680_UnlockCondDesc = {
-    Text = "Hüter freigeschaltet auf Level 25"
+    Text = "Hüter ab Stufe 25 verfügbar"
   },
   Task_10681_Desc = {
-    Text = "Räume aus mit Leben nicht unter 80%"
+    Text = "Beim Abschluss mindestens 80% Leben"
   },
   Task_10681_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10682_Desc = {
-    Text = "Gewinne die finale Schlacht innerhalb von 25 Zügen"
+    Text = "Im Finalkampf in 25 Runden gewinnen"
   },
   Task_10682_Name = {
-    Text = "Gewinne die finale Schlacht innerhalb von 25 Zügen"
+    Text = "Im Finalkampf in 25 Runden gewinnen"
   },
   Task_10683_Desc = {
-    Text = "Bilde 1 Chaos Reich Erwecker auf Stufe 2"
+    Text = "Einen Chaos Reich Erwecker auf Stufe 2 heben"
   },
   Task_10683_Name = {
-    Text = "Meisterschaft des Chaos II"
+    Text = "Meister des Chaos II"
   },
   Task_10684_Desc = {
-    Text = "In der Untersuchung Veranstaltung \"@1@2\" 8 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_10684_Desc2 = {
-    Text = "In der Untersuchung \"Achtung vor Hunden\" 8 Mal resoniere"
+    Text = "Bei der Ermittlung des Ereignisses„Vorsicht vor Hunden\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_10684_Name2 = {
-    Text = "Echo der Widerstandskraft III"
+    Text = "Echo der Geduld III"
   },
   Task_10685_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10685_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10686_Desc = {
-    Text = "Habe mindestens 3 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 3 Artefakte"
   },
   Task_10686_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10687_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10687_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10688_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10688_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10689_Desc = {
-    Text = "Vollständig das Level innerhalb von 30 Schritten"
+    Text = "Schließe ab, ohne mehr als 30 Schritte zu machen"
   },
-  Task_10689_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10689_Name = {Text = "Strategie"},
   Task_10690_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_10690_Name = {
     Text = "Endgültige Ankunft"
   },
   Task_10691_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10691_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10692_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10692_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10693_Desc = {
-    Text = "Die Quelle der Anomalie eliminieren"
+    Text = "Beseitige die Quelle der Anomalie"
   },
   Task_10693_Name = {Text = "Ziel"},
   Task_10694_Desc = {
-    Text = "Wehre die angreifenden Gläubigen des Tempellichts ab"
+    Text = "Weiche den angreifenden Tempellicht-Gläubigen aus"
   },
   Task_10694_Name = {Text = "Ziel"},
   Task_10695_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10695_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10696_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10696_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10698_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10698_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10706_Desc = {
-    Text = "Bündnis einmal stärken (Unvollständig)"
+    Text = "Stärkungsbündnis 1 (unvollständig)"
   },
   Task_10706_Name = {
-    Text = "Zubehör Stärkung (Deaktiviert)"
+    Text = "Schmuckverstärkung (nicht aktiviert)"
   },
   Task_10707_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10707_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10708_Desc = {
-    Text = "Vollständig das Level innerhalb von 35 Schritten"
+    Text = "Nicht mehr als 35 Schritte zum Abschluss"
   },
-  Task_10708_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10708_Name = {Text = "Strategie"},
   Task_10710_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10710_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10713_Desc = {
-    Text = "Bilde einen Chaos Reich Erwecker auf Stufe 5"
+    Text = "Einen Chaos Reich Erwecker auf Stufe 5 heben"
   },
   Task_10713_Name = {
-    Text = "Chaos-Meisterschaft V"
+    Text = "Meister des Chaos V"
   },
   Task_10714_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10714_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10715_Desc = {
-    Text = "Die Belagerung brechen"
+    Text = "Durchbrechen"
   },
   Task_10715_Name = {Text = "Ziel"},
   Task_10716_Desc = {
-    Text = "Hüter erreicht Level 5"
+    Text = "Geheimnisträger erreicht Level 5"
   },
   Task_10716_Name = {
-    Text = "Hüter Prüfung I"
+    Text = "Geheimnisträger-Test I"
   },
   Task_10717_Desc = {
-    Text = "Sammeln Sie mindestens 1500 Schild in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde accumulated Schild größer oder gleich 1500"
   },
   Task_10717_Name = {
     Text = "Übermäßige Verteidigung"
   },
   Task_10720_Desc = {
-    Text = "Clear Chaos-Riss VII"
+    Text = "Durchspielen des Risses des Chaosgebiets VII"
   },
-  Task_10720_Name = {Text = "Quest 5"},
+  Task_10720_Name = {Text = "Aufgabe 5"},
   Task_10721_Desc = {
     Text = "Stärke beliebige 6 Bündnisse auf Stufe 12"
   },
-  Task_10721_Name = {Text = "Mission 4"},
+  Task_10721_Name = {Text = "Aufgabe 4"},
   Task_10722_Desc = {
-    Text = "Habe mindestens 8 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit mindestens 8 Orison-Karten"
   },
   Task_10722_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_10723_Desc = {
-    Text = "Clear das Spiel mit insgesamt 4 oder weniger Exaltierten in allen Kämpfen."
+    Text = "Die Gesamtzahl der Kampf-Exaltierungen ist weniger als oder gleich 4, um abzuschließen"
   },
   Task_10723_Name = {
     Text = "Ruhig und elegant"
   },
   Task_10724_Desc = {
-    Text = "Upgrade jede Awakener-Fähigkeit auf Level 4"
+    Text = "Erhöhe beliebige Erwecker-Fähigkeiten auf Stufe 4"
   },
   Task_10724_Name = {Text = "Aufgabe 1"},
   Task_10725_Desc = {
-    Text = "Sammeln Sie mindestens 2000 Schild in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde accumulated Schild größer oder gleich 2000"
   },
   Task_10725_Name = {
     Text = "Übermäßige Verteidigung"
   },
   Task_10727_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10727_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10728_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10728_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10729_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10729_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10733_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10733_Desc = {
-    Text = "Das ist die Sprache, in der Gott das Universum schreibt.\nWenn du ihr zuhörst, hörst du die Unendlichkeit."
+    Text = "Das war die Sprache, mit der Gott das Universum schrieb.\nWenn du ihr zuhörst, hörst du die Unendlichkeit"
   },
   Task_10733_Name = {
-    Text = "Mission: verblasste Epoche"
+    Text = "Untersuchungsmission: Alte Fragmente"
   },
   Task_10733_UnlockCondDesc = {
-    Text = "Freigeschaltet nach Abschluss des Ermittlungsereignisses 1-13"
+    Text = "Abschluss des Untersuchungsereignisses 1-13 freigeschaltet"
   },
   Task_10734_Desc = {
-    Text = "Vervollständige 600 Goldschein-Suchen"
+    Text = "600 Mal Goldschein-Suche abgeschlossen"
   },
   Task_10734_Name = {
-    Text = "Goldgräber V"
+    Text = "Goldsucher V"
   },
   Task_10735_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10735_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10736_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10736_Desc = {
-    Text = "Streng genommen sind Erwachte auch eine Form der Silberchip-Technologie.\nDu musst dein Bestes tun, um sicherzustellen, dass sie nicht zurückfallen."
+    Text = "Streng genommen ist der Erwecker auch eine Art von Silberchiptechnologie.\nDu musst alles geben, damit sie nicht zurückfallen"
   },
   Task_10736_Name = {
-    Text = "Forschung: Braurezept"
+    Text = "Forschungsaufgabe: Herstellung von Präparaten"
   },
   Task_10737_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10737_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10738_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10738_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10739_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10739_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10740_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10740_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10741_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10741_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10742_Desc = {
-    Text = "Habe mindestens 2 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 2 Artefakte"
   },
   Task_10742_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10743_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10743_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10744_Desc = {
-    Text = "Vollständig die Etappe in bis zu 5 Kämpfen."
+    Text = "Erlebe maximal 5 Kämpfe, um zu gewinnen"
   },
   Task_10744_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10745_Desc = {
-    Text = "Habe nicht mehr als 3 Symptome bei Abschluss"
+    Text = "Beim Abschluss höchstens 3 Symptome"
   },
-  Task_10745_Name = {Text = "Refreshing"},
+  Task_10745_Name = {Text = "Erfrischt"},
   Task_10746_Desc = {
-    Text = "Habe mindestens 100 Schwarze Siegel bei Abschluss."
+    Text = "Durchführung mit mindestens 100 schwarzen Siegeln"
   },
   Task_10746_Name = {
-    Text = "Für später speichern"
+    Text = "Nächstes Mal verwenden"
   },
   Task_10747_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10747_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10748_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_10748_Name = {
     Text = "Endgültige Ankunft"
   },
   Task_10749_Desc = {
-    Text = "Habe mindestens 4 Relikte bei Abschluss"
+    Text = "Beim Abschluss mindestens 4 Artefakte"
   },
   Task_10749_Name = {
-    Text = "Macht der Relikte"
+    Text = "Schöpfungskraft"
   },
   Task_10750_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10750_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10751_Desc = {
-    Text = "Klare innerhalb von 88 Runden"
+    Text = "In 88 Runden abschließen"
   },
   Task_10751_Name = {
-    Text = "Klare innerhalb von 88 Runden"
+    Text = "In 88 Runden abschließen"
   },
   Task_10752_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10752_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10753_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_10753_Desc2 = {
-    Text = "In der Untersuchung \"Im Namen der Wachs-Skulptur\" 3 Mal resoniere"
+    Text = "Bei der Ermittlung des Ereignisses„Im Namen der Wachsskulptur\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_10753_Name2 = {
-    Text = "Echos der Krämpfe"
+    Text = "Echo der Krämpfe"
   },
   Task_10754_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_10754_Desc2 = {
-    Text = "In der Untersuchung \"Im Namen der Wachs-Skulptur\" 6 Mal resoniere"
+    Text = "Bei der Ermittlung des Ereignisses„Im Namen der Wachsskulptur\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_10754_Name2 = {
     Text = "Echo der Krämpfe II"
   },
   Task_10755_Desc = {
-    Text = "In der Untersuchung Veranstaltung \"@1@2\" 8 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_10755_Desc2 = {
-    Text = "In der Untersuchung \"Im Namen der Wachs-Skulptur\" 8 Mal resoniere"
+    Text = "Bei der Ermittlung des Ereignisses„Im Namen der Wachsskulptur\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_10755_Name2 = {
-    Text = "Konvulsives Echo III"
+    Text = "Echo der Krämpfe III"
   },
   Task_10756_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_10756_Desc2 = {
-    Text = "In der Untersuchung \"Achtung vor Hunden\" 3 Mal resoniere"
+    Text = "Bei der Ermittlung des Ereignisses„Vorsicht vor Hunden\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_10756_Name2 = {
-    Text = "Echo der Nachsicht"
+    Text = "Echo der Geduld"
   },
   Task_10757_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_10757_Desc2 = {
-    Text = "In der Untersuchung \"Achtung vor Hunden\" 6 Mal resoniere"
+    Text = "Bei der Ermittlung des Ereignisses„Vorsicht vor Hunden\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_10757_Name2 = {
-    Text = "Echo der Ausdauer II"
+    Text = "Echo der Geduld II"
   },
   Task_10758_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10758_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10759_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 10 Mal Resonanz erzeugt"
   },
   Task_10759_Desc2 = {
-    Text = "10 Mal in der Ermittlungsveranstaltung „Achtung, Hunde“ resonieren"
+    Text = "Bei der Ermittlung des Ereignisses„Vorsicht vor Hunden\" wurde 10 Mal Resonanz erzeugt"
   },
   Task_10759_Name2 = {
-    Text = "Echos der Resilienz IV"
+    Text = "Echo der Geduld IV"
   },
   Task_10760_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_10760_Desc2 = {
-    Text = "In der Untersuchung Veranstaltung \"In der Stille\" 3 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„In der Stille\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_10760_Name2 = {
     Text = "Echo des Schmerzes"
@@ -3147,245 +3135,243 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_10761_Desc2 = {
-    Text = "In der Untersuchung Veranstaltung \"In der Stille\" 6 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„In der Stille\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_10761_Name2 = {
     Text = "Echo des Schmerzes II"
   },
   Task_10762_Desc = {
-    Text = "In der Untersuchung Veranstaltung \"@1@2\" 8 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_10762_Desc2 = {
-    Text = "In der Untersuchung Veranstaltung \"In der Stille\" 8 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„In der Stille\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_10762_Name2 = {
-    Text = "Echo der Qual III"
+    Text = "Echo des Schmerzes III"
   },
   Task_10763_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10763_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10764_Desc = {
-    Text = "Vollständig \"Aequor\" einmal"
+    Text = "Schließe 1 Mal die „Tiefsee-Ruinen“ ab"
   },
   Task_10764_Name = {
-    Text = "Turmauffahrt - Aequor"
+    Text = "Turmsteigen-Tiefsee"
   },
   Task_10765_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_10765_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10766_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10766_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10767_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10767_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10768_Desc = {
-    Text = "Besitze vier Level 10 Ultra Erwecker"
+    Text = "Besitze 4 ultra Erwecker Level 10"
   },
   Task_10768_Name = {
-    Text = "Herr der Ultra"
+    Text = "Meister der Hyperdimension"
   },
   Task_10769_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10769_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10770_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_10770_Name = {
-    Text = "Reich Meisterschaft V"
+    Text = "ReichsbeherrschungV"
   },
   Task_10771_Desc = {
-    Text = "Klare das Reich des Chaos einmal"
+    Text = "Schließe 1 Mal das „Reich des Chaos“ ab"
   },
   Task_10771_Name = {
-    Text = "Turmauffahrt - Chaos"
+    Text = "Turmsteigen-Chaos"
   },
   Task_10772_Desc = {
-    Text = "Vollständig die Ultra-Dimension Reise einmal"
+    Text = "1 Mal die transdimensionale Reise abschließen"
   },
   Task_10772_Name = {
-    Text = "Turmauffahrt - Ultra"
+    Text = "Turmsteigen-Überdimensional"
   },
   Task_10773_Desc = {
-    Text = "Klare den Caro-Sumpf einmal"
+    Text = "Einmal den Fleischsumpf abgeschlossen"
   },
   Task_10773_Name = {
-    Text = "Turmauffahrt - Caro"
+    Text = "Turmsteigen-Fleisch"
   },
   Task_10774_Desc = {
-    Text = "Clear die regionale D-Effekt-Zone einmal (Trainingspunkte erreichen 30)"
+    Text = "Einmal das Katastrophengebiet abgeschlossen (Trainingspunkte 30 erreicht)"
   },
   Task_10774_Name = {
     Text = "Fusionskatastrophe Sperrzone"
   },
   Task_10775_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10775_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10776_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10776_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10777_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10777_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10778_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10778_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10779_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10779_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10780_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10780_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10781_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10781_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10782_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10782_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10783_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10783_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10784_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10784_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10785_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10785_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10786_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10786_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10787_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10787_Desc = {
-    Text = "Nicht alles, was glänzt, ist Gold, aber es ist sicherlich wertvoll.\nDer Legende nach wurde Mythag von einer abgeschiedenen Gruppe von Alchemisten gegründet, deren Ambitionen weit über bloße Transmutation hinausgingen."
+    Text = "Nicht alles, was glänzt, ist Gold, aber es ist sicherlich teuer.\nEs wird gesagt, dass Missaga von einer Gruppe abtrünniger Alchemisten gegründet wurde, deren Ambitionen weit über die Verwandlung von Blei in Gold hinausgingen"
   },
   Task_10787_Name = {
-    Text = "Forschung: Formel-Kodex"
+    Text = "Forschungsaufgabe: Alchemie-Notizen"
   },
   Task_10789_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10789_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10790_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10790_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10791_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10791_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10792_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10792_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10793_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10793_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10794_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10794_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10795_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10795_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10796_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10796_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10797_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10797_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10798_Desc = {
     Text = "Füge dem Feind 2000 Schichten Gift hinzu"
   },
   Task_10798_Name = {
-    Text = "Toxikologie-Experte III"
+    Text = "Toxikologe III"
   },
   Task_10799_Desc = {
-    Text = "Wendet 1000 Stapel Gift auf den Feind an"
+    Text = "Füge dem Feind 1000 Schichten Gift hinzu"
   },
   Task_10799_Name = {
-    Text = "Toxikologie-Experte II"
+    Text = "Toxikologe II"
   },
   Task_10800_Desc = {
-    Text = "Zähle 4 Feinde und sichere den Sieg"
+    Text = "Gegenangriff, töte 4 Feinde und gewinne"
   },
-  Task_10800_Name = {
-    Text = "Rechtfertigte Verteidigung"
-  },
+  Task_10800_Name = {Text = "Notwehr"},
   Task_10801_Desc = {
     Text = "Füge dem Feind 5000 Schichten Gift hinzu"
   },
@@ -3393,673 +3379,665 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Toxikologe IV"
   },
   Task_10802_Desc = {
-    Text = "Beim Betreten des Dungeons müssen sich 30 Karten im Deck befinden."
+    Text = "Abschluss eines Dungeons mit 30 Karten im Deck"
   },
   Task_10802_Name = {
     Text = "Kartensammler"
   },
   Task_10803_Desc = {
-    Text = "Besiege 6 Feinde mit kritischem Schaden und sichere den Sieg."
+    Text = "Besiege 6 Feinde durch kritischen Schaden und gewinne"
   },
   Task_10803_Name = {
     Text = "Plötzliche Brutalität"
   },
   Task_10804_Desc = {
-    Text = "Wegwerfe 30 Karten während eines Kampfes und erreiche den Sieg."
+    Text = "In einem Kampf 30 Karten abwerfen und gewinnen"
   },
-  Task_10804_Name = {
-    Text = "Äußerste Arroganz"
-  },
+  Task_10804_Name = {Text = "Arroganz"},
   Task_10805_Desc = {
-    Text = "Habe 8 Symptomkarten in deinem Deck beim Räumen eines Dungeons."
+    Text = "Während des Durchspielens des Dungeons sind 8 symptomatische Karten im Deck"
   },
   Task_10805_Name = {
-    Text = "Vom Schicksal verflucht"
+    Text = "Vom Pech verfolgt"
   },
   Task_10806_Desc = {
-    Text = "Verbrauchen Sie in einer Runde 10 Arithmetica und erzielen Sie den Sieg."
+    Text = "Für einen Durchgang werden 10 Arithmetica verbraucht und gewonnen"
   },
   Task_10806_Name = {
-    Text = "Fehlerlose Strategie"
+    Text = "Unfehlbare Strategie"
   },
   Task_10807_Desc = {
-    Text = "Habe 7 Relikte beim Räumen eines Dungeons"
+    Text = "Abschluss eines beliebigen Dungeons mit 7 Schöpfungen"
   },
   Task_10807_Name = {
-    Text = "Relikt-Sammler"
+    Text = "Schöpfung Sammler"
   },
   Task_10808_Desc = {
-    Text = "Upgrade jede Awakener-Fähigkeit auf Level 5"
+    Text = "Erhöhe beliebige Erwecker-Fähigkeiten auf Stufe 5"
   },
-  Task_10808_Name = {Text = "Quest 2"},
+  Task_10808_Name = {Text = "Aufgabe 2"},
   Task_10809_Desc = {
-    Text = "Bilde einen Chaos Reich Erwecker auf Stufe 4"
+    Text = "Einen Chaos Reich Erwecker auf Stufe 4 heben"
   },
   Task_10809_Name = {
-    Text = "Chaos-Meisterschaft IV"
+    Text = "Meister des Chaos IV"
   },
   Task_10810_Desc = {
-    Text = "Vollständig 10 Bündnis-Transkripte"
+    Text = "Vollende 10 Transkriptionen des Bündnisses"
   },
-  Task_10810_Name = {Text = "Mission 4"},
+  Task_10810_Name = {Text = "Aufgabe 4"},
   Task_10811_Desc = {
-    Text = "Clear Chaos-Riss VIII"
+    Text = "Durchspielen des Risses des Chaosgebiets VIII"
   },
-  Task_10811_Name = {Text = "Quest 5"},
+  Task_10811_Name = {Text = "Aufgabe 5"},
   Task_10812_Desc = {
-    Text = "Bilde einen Ultra-Realm-Erwecker auf Stufe 4"
+    Text = "Hebe einen ultra-Reich Erwecker auf Stufe 4"
   },
   Task_10812_Name = {
-    Text = "Ultra Meisterschaft IV"
+    Text = "Hyperdimensionale Meisterschaft IV"
   },
   Task_10814_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10814_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10815_Desc = {
-    Text = "Habe bis zu 6 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit maximal 6 Orison-Karten"
   },
   Task_10815_Name = {
-    Text = "Orison unterdrücken"
+    Text = "Orison-Unterdrückung"
   },
   Task_10817_Desc = {
-    Text = "Vollständig 50 Trankverfeinerungen"
+    Text = "50 Mal Präparat veredeln abgeschlossen"
   },
   Task_10817_Name = {
     Text = "Genialer Pharmakologe"
   },
   Task_10818_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10818_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10819_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10819_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10820_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10820_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10821_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10821_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10822_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10822_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10823_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10823_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10824_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10824_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10825_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10825_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10826_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10826_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10827_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10827_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10828_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10828_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10830_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10830_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10831_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10831_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10832_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10832_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10833_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10833_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10834_Desc = {
-    Text = "Habe mindestens 10 Orison-Karten bei Abschluss."
+    Text = "Durchführung mit mindestens 10 Orison-Karten"
   },
   Task_10834_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_10835_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10835_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10836_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 20 Zügen"
+    Text = "Im Finalkampf in 20 Runden gewinnen"
   },
   Task_10836_Name = {
-    Text = "Gewinne die Endschlacht innerhalb von 20 Zügen"
+    Text = "Im Finalkampf in 20 Runden gewinnen"
   },
   Task_10839_Desc = {
-    Text = "Vollständig das Level in unter 50 Zügen"
+    Text = "Nicht mehr als 50 Schritte zum Abschluss"
   },
-  Task_10839_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10839_Name = {Text = "Strategie"},
   Task_10840_Desc = {
-    Text = "Räume aus innerhalb von insgesamt 43 Runden"
+    Text = "In 43 Runden abschließen"
   },
   Task_10840_Name = {
-    Text = "Räume aus innerhalb von insgesamt 43 Runden"
+    Text = "In 43 Runden abschließen"
   },
   Task_10842_Desc = {
-    Text = "Vollständig Ermittlung Ereignis \"Vorsicht vor Hunden\" im Schwierigkeitsgrad Hart"
+    Text = "Abgeschlossen das Untersuchungsereignis „Vorsicht vor Hunden\" in hartem Schwierigkeitsgrad"
   },
   Task_10842_Name = {
-    Text = "Der Bildhauer"
+    Text = "Die bildhauerin"
   },
   Task_10844_Desc = {
-    Text = "Bilde einen Tiefsee-Realm-Erwecker auf Stufe 2"
+    Text = "Einen Tiefseereich Erwecker auf Stufe 2 heben"
   },
   Task_10844_Name = {
-    Text = "Aequor-Meisterschaft II"
+    Text = "Tiefseemeister II"
   },
   Task_10845_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10845_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10848_Desc = {
-    Text = "Vollständig das Level innerhalb von 24 Schritten"
+    Text = "Schließe ab, ohne mehr als 24 Schritte zu machen"
   },
-  Task_10848_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10848_Name = {Text = "Strategie"},
   Task_10852_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10852_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10853_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10853_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10854_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10854_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10855_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10855_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10857_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10857_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10858_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10858_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10859_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10859_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10860_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10860_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10861_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10861_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10862_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10862_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10863_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10863_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10864_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10864_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10865_Desc = {
-    Text = "100 Wachzeremonien abgeschlossen"
+    Text = "Kumulative Durchführung von 100 Erweckungszeremonien"
   },
   Task_10865_Name = {
-    Text = "Ziehen Sie Karten"
+    Text = "Karten ziehen"
   },
   Task_10866_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10866_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10867_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10867_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10868_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10868_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10869_Desc = {
-    Text = "Clear das Spiel mit insgesamt 4 oder weniger Exaltierten in allen Kämpfen."
+    Text = "Die Gesamtzahl der Kampf-Exaltierungen ist weniger als oder gleich 4, um abzuschließen"
   },
   Task_10869_Name = {
     Text = "Ruhig und elegant"
   },
   Task_10870_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 100 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 100 Mal"
   },
   Task_10870_Name = {
-    Text = "Fähigkeit Meisterschaft IV"
+    Text = "Kunstfertigkeit IV"
   },
   Task_10871_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 200 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 200 Mal"
   },
   Task_10871_Name = {
-    Text = "Kunstverfeinerung V"
+    Text = "Kunstfertigkeit V"
   },
   Task_10872_Desc = {
-    Text = "Besitze vier Level 60 Ultra Erwecker"
+    Text = "Besitze 4 ultra Erwecker Level 60"
   },
   Task_10872_Name = {
-    Text = "Ultra Herr VI"
+    Text = "Meister der Hyperdimension VI"
   },
   Task_10873_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 10 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 10 Mal"
   },
   Task_10873_Name = {
-    Text = "Fähigkeitsschärfung"
+    Text = "Kunstfertigkeit"
   },
   Task_10874_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 20 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 20 Mal"
   },
   Task_10874_Name = {
-    Text = "Fähigkeit Meisterschaft II"
+    Text = "Kunstfertigkeit II"
   },
   Task_10875_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 50 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 50 Mal"
   },
   Task_10875_Name = {
-    Text = "Fähigkeit Meisterschaft III"
+    Text = "Kunstfertigkeit III"
   },
   Task_10876_Desc = {
-    Text = "Besitze vier Level 20 Ultra Erwecker"
+    Text = "Besitze 4 ultra Erwecker Level 20"
   },
   Task_10876_Name = {
-    Text = "Ultra-Meister II"
+    Text = "Meister der Hyperdimension II"
   },
   Task_10877_Desc = {
-    Text = "Besitze vier Level 30 Ultra Erwecker"
+    Text = "Besitze 4 ultra Erwecker Level 30"
   },
   Task_10877_Name = {
-    Text = "Ultra-Dimension III"
+    Text = "Meister der Hyperdimension III"
   },
   Task_10878_Desc = {
-    Text = "Besitze vier Level 40 Ultra Erwecker"
+    Text = "Besitze 4 ultra Erwecker Level 40"
   },
   Task_10878_Name = {
-    Text = "Ultra-Dimension Herr IV"
+    Text = "Meister der Hyperdimension IV"
   },
   Task_10879_Desc = {
-    Text = "Besitze vier Level 50 Ultra Erwecker"
+    Text = "Besitze 4 ultra Erwecker Level 50"
   },
   Task_10879_Name = {
-    Text = "Ultra-Dimension Herr V"
+    Text = "Meister der Hyperdimension V"
   },
   Task_10880_Desc = {
-    Text = "Vollständige Hauptermittlung Ereignis · Hart 2-11"
+    Text = "Vergessenes Kapitel, Kapitel 2 „Im Namen der Wachsfiguren“: Schwierig abgeschlossen"
   },
-  Task_10880_Name = {Text = "Quest 3"},
+  Task_10880_Name = {Text = "Aufgabe 3"},
   Task_10881_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10881_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10882_Desc = {
-    Text = "Vollständig das Level innerhalb von 35 Schritten"
+    Text = "Nicht mehr als 35 Schritte zum Abschluss"
   },
-  Task_10882_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10882_Name = {Text = "Strategie"},
   Task_10883_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_10883_Name = {
-    Text = "Reich Meisterschaft II"
+    Text = "ReichsbeherrschungII"
   },
   Task_10884_Desc = {
-    Text = "Habe mindestens 8 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit mindestens 8 Orison-Karten"
   },
   Task_10884_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_10885_Desc = {
-    Text = "Vollständig die Etappe mit mindestens 2 Chaos-Erweckern"
+    Text = "Mindestens 2 Chaos-Erwecker an den Kampf teilnehmen"
   },
   Task_10885_Name = {
-    Text = "Aufstieg im Chaos"
+    Text = "Chaos ist die Leiter"
   },
   Task_10886_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10886_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10887_Desc = {
-    Text = "Gewinne die erste Schlacht, besiege diese Kinder und fordere deine Besitztümer zurück."
+    Text = "Erster Kampf, töte die Kinder und hol deine Sachen zurück"
   },
   Task_10887_Name = {
-    Text = "Erster Sieg im Kampf"
+    Text = "Erster Kampf"
   },
   Task_10888_Desc = {
-    Text = "Vollständig das Level innerhalb von 40 Schritten."
+    Text = "Nicht mehr als 40 Schritte zum Abschluss"
   },
-  Task_10888_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10888_Name = {Text = "Strategie"},
   Task_10889_Desc = {
-    Text = "Habe bis zu 6 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit maximal 6 Orison-Karten"
   },
   Task_10889_Name = {
-    Text = "Orison unterdrücken"
+    Text = "Orison-Unterdrückung"
   },
   Task_10890_Desc = {
-    Text = "Habe mindestens 10 Orison-Karten bei Abschluss."
+    Text = "Durchführung mit mindestens 10 Orison-Karten"
   },
   Task_10890_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_10892_Desc = {
-    Text = "Vollständig das Level innerhalb von 28 Zügen"
+    Text = "Schließe ab, ohne mehr als 28 Schritte zu machen"
   },
-  Task_10892_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10892_Name = {Text = "Strategie"},
   Task_10893_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10893_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10894_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10894_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10895_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10895_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10896_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10896_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10897_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10897_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10898_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10898_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10899_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10899_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10900_Desc = {
-    Text = "Für jedes 1% Widerstand gegen den Tod, der am Ende des Levels verbleibt, verdienst du 1 Punkt, bis maximal 600 Punkte."
+    Text = "Durchführung mit 1% verbleibendem Widerstand für 1 Punkt, maximal 600 Punkte"
   },
   Task_10900_Name = {
-    Text = "Mühelos <size=20><color=#747474>Verdiene 1 Punkt für jeden verbleibenden 1 % Widerstand am Ende, bis zu einem Maximum von 600 Punkten</color></size>"
+    Text = "Gewöhnlich <size=20><color=#747474>Erhalte 1 Punkt für jeden verbleibenden 1% Widerstand beim Abschluss, maximal 600 Punkte</color></size>"
   },
   Task_10901_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10901_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10902_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10902_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10904_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 8 Zügen"
+    Text = "Finalkampf nicht länger als 8 Runden gewinnen"
   },
   Task_10904_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10905_Desc = {
-    Text = "Kampf mit der unterirdischen Wachs-Skulptur"
+    Text = "Kampf gegen die unterirdischen Wachsfiguren"
   },
   Task_10905_Name = {Text = "Ziel"},
   Task_10906_Desc = {
-    Text = "Habe nicht mehr als 3 Symptome bei Abschluss"
+    Text = "Beim Abschluss höchstens 3 Symptome"
   },
-  Task_10906_Name = {Text = "Refreshing"},
+  Task_10906_Name = {Text = "Erfrischt"},
   Task_10907_Desc = {
-    Text = "Vollständig die Etappe in bis zu 7 Kämpfen."
+    Text = "Erlebe maximal 7 Kämpfe, um zu gewinnen"
   },
   Task_10907_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10908_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10908_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10909_Desc = {
-    Text = "Hüter erreicht Level 15"
+    Text = "Geheimnisträger erreicht Level 15"
   },
   Task_10909_Name = {
-    Text = "Hüter Prüfung II"
+    Text = "Geheimnisträger-Test II"
   },
   Task_10910_Desc = {
-    Text = "Resonieren Sie 8 Mal im Untersuchungsereignis \"Ostgeheimnis\""
+    Text = "Bei der Ermittlung des Ereignisses„Ost-Geheimnis\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_10910_Name = {
-    Text = "Echo der Dankbarkeit III"
+    Text = "Dankbares Echo III"
   },
   Task_10911_Desc = {
-    Text = "In der Untersuchung \"Ostnebel\" 6 Mal resoniere"
+    Text = "Bei der Ermittlung des Ereignisses„Ost-Nebel\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_10911_Name = {
-    Text = "Echo der Dankbarkeit II"
+    Text = "Dankbares Echo II"
   },
   Task_10912_Desc = {
-    Text = "Bilde einen Caro Reich Erwecker auf Stufe 2"
+    Text = "Einen caro Reich Erwecker auf Stufe 2 heben"
   },
   Task_10912_Name = {
-    Text = "Caro Meisterschaft II"
+    Text = "Fleischbeherrschung II"
   },
   Task_10913_Desc = {
-    Text = "Squeak, squeak...!!"
+    Text = "Quiek Quiek, Quiek Quiek......!!"
   },
-  Task_10913_Name = {Text = "Quietschen"},
+  Task_10913_Name = {
+    Text = "Quiek Quiek"
+  },
   Task_10914_Desc = {
-    Text = "Fortfahren zum Büro des Bibliothekars"
+    Text = "Zum Direktorzimmer"
   },
   Task_10914_Name = {Text = "Ziel"},
   Task_10915_Desc = {
-    Text = "Erreiche Affinitätsstufe 5 mit 12 Erwachenden"
+    Text = "Mit 12 Erweckern erreicht das Affinitätslevel 5"
   },
   Task_10915_Name = {
-    Text = "Perfekter Partner VI"
+    Text = "Eingespieltes Team VI"
   },
   Task_10916_Desc = {
-    Text = "Vollständig Ermittlungen Ereignis \"Ostgeheimnis\""
+    Text = "Abgeschlossen das Untersuchungsereignis „Ost-Geheimnis\""
   },
-  Task_10916_Name = {Text = "Goldfolie"},
+  Task_10916_Name = {
+    Text = "Goldenes Bonbonpapier"
+  },
   Task_10917_Desc = {
-    Text = "Erreiche Affinitätsstufe 5 mit 16 Erwachenden"
+    Text = "Mit 16 Erweckern erreicht das Affinitätslevel 5"
   },
   Task_10917_Name = {
-    Text = "Perfekter Partner VIII"
+    Text = "Eingespieltes Team VIII"
   },
   Task_10918_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_10918_Desc2 = {
-    Text = "Vollständig Ermittlungen Ereignis \"Achte auf die Hunde\""
+    Text = "Abgeschlossen das Untersuchungsereignis „Vorsicht vor Hunden\""
   },
   Task_10918_Name2 = {
-    Text = "Das Auge jenseits der Dimensionen"
+    Text = "Auge der Dimensionen überwinden"
   },
   Task_10919_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10919_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10920_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10920_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10921_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10921_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10922_Desc = {
-    Text = "Vervollständige 200 Durchläufe der Ruinen von Bonape"
+    Text = "200 Mal Ruinen von Ponape abgeschlossen"
   },
   Task_10922_Name = {
-    Text = "Segnung von Ponape III"
+    Text = "Benediction von Bonape III"
   },
   Task_10923_Desc = {
-    Text = "Vollständig 100 Durchläufe der Ruinen von Ponape"
+    Text = "100 Mal Ruinen von Ponape abgeschlossen"
   },
   Task_10923_Name = {
-    Text = "Segnung von Bonape II"
+    Text = "Benediction von Bonape II"
   },
   Task_10924_Desc = {
-    Text = "Vervollständige 400 Chaos-Cluster"
+    Text = "400 Mal Chaos-Cluster abgeschlossen"
   },
   Task_10924_Name = {
-    Text = "Cluster-Theoretiker IV"
+    Text = "Schwarmtheoretiker IV"
   },
   Task_10925_Desc = {
-    Text = "Vervollständige 200 Chaos-Cluster"
+    Text = "200 Mal Chaos-Cluster abgeschlossen"
   },
   Task_10925_Name = {
-    Text = "Cluster-Enthusiast III"
+    Text = "Schwarmtheoretiker III"
   },
   Task_10926_Desc = {
-    Text = "Vervollständige 50 Durchläufe der Ruinen von Ponape"
+    Text = "50 Mal Ruinen von Ponape abgeschlossen"
   },
   Task_10926_Name = {
-    Text = "Pohnpei Segen"
+    Text = "Benediction von Bonape"
   },
   Task_10927_Desc = {
-    Text = "Vervollständige 600 Chaos-Cluster"
+    Text = "600 Mal Chaos-Cluster abgeschlossen"
   },
   Task_10927_Name = {
-    Text = "Cluster-Theoretiker V"
+    Text = "Schwarmtheoretiker V"
   },
   Task_10928_Desc = {
-    Text = "Ermittle 240 Dimensionale Nachbilder"
+    Text = "240 dimensionale Rückstände untersuchen"
   },
   Task_10928_Name = {
-    Text = "Ultra Ruinen V"
+    Text = "Ruinen der Hyperdimension V"
   },
   Task_10929_Desc = {
-    Text = "Ermittle 120 Dimensionale Nachbilder"
+    Text = "120 dimensionale Rückstände untersuchen"
   },
   Task_10929_Name = {
-    Text = "Ultra Ruinen IV"
+    Text = "Ruinen der Hyperdimension IV"
   },
   Task_10931_Desc = {
-    Text = "Vervollständige 50 Chaos-Cluster"
+    Text = "50 Mal Chaos-Cluster abgeschlossen"
   },
   Task_10931_Name = {
-    Text = "Cluster-Theoretiker"
+    Text = "Schwarmtheoretiker"
   },
   Task_10932_Desc = {
     Text = "Kumulative Ausgaben von 2500 das schwarze Siegel"
@@ -4068,853 +4046,839 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Schwarze Beschwörung IV"
   },
   Task_10933_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10933_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10934_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10934_Desc = {
-    Text = "Alles Leben kehrt letztendlich zurück zum Meer.\nWie der unaufhörliche Fluss der Zeit, markiert es den Anfang des Endes."
+    Text = "Alles Leben kehrt letztlich zum Meer zurück.\nWie der unaufhörliche Fluss der Zeit, ist es der Anfang vom Ende"
   },
   Task_10934_Name = {
-    Text = "Forschung: Azurblauer Klagelaut"
+    Text = "Forschungsaufgabe: Blaue Epen"
   },
   Task_10934_UnlockCondDesc = {
-    Text = "Hüter freigeschaltet auf Level 25"
+    Text = "Hüter ab Stufe 25 verfügbar"
   },
   Task_10935_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10935_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10936_Desc = {
-    Text = "Jede Runde: 60 Punkte"
+    Text = "Pro Spiel 60 Punkte"
   },
   Task_10936_Name = {
-    Text = "Besiege Eliten <size=20><color=#747474>60 Punkte pro Spiel</color></size>"
+    Text = "Besiege Elite  <size=20><color=#747474>60 Punkte pro Kampf</color></size>"
   },
   Task_10938_Desc = {
-    Text = "Hat 18 Stufe 12 Bündnisse"
+    Text = "Besitze 18 Stücke Level 12 Bündnis"
   },
   Task_10938_Name = {
-    Text = "Bündnis-Sammler III"
+    Text = "Bündnis Sammler III"
   },
   Task_10941_Desc = {
-    Text = "Wenn kein Erwacher mehr als 1 Karte beim Abschluss hat, erhalte 100 Punkte."
+    Text = "Abschluss mit maximal 1 Erwachungskarte, 100 Punkte"
   },
   Task_10941_Name = {
-    Text = "Ignoriert <size=20><color=#747474>Vollständig mit nicht mehr als 1 Karte pro Erwacher</color></size>"
+    Text = "Übersehen <size=20><color=#747474>Beim Abschluss nicht mehr als 1 Karte pro Erwachten</color></size>"
   },
   Task_10944_Desc = {
-    Text = "Besitze vier Level 20 Aequor Wachmacher"
+    Text = "Besitze 4 tiefsee Erwecker Level 20"
   },
   Task_10944_Name = {
-    Text = "Tiefsee Lord II"
+    Text = "Tiefseefürst II"
   },
   Task_10946_Desc = {
-    Text = "Upgrade 4 Erwecker auf Level 50"
+    Text = "Erhöhe 4 Erwachte auf Level 50"
   },
-  Task_10946_Name = {Text = "Quest 2"},
+  Task_10946_Name = {Text = "Aufgabe 2"},
   Task_10947_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10947_Name = {
-    Text = "Ziel 1: Kopie wartet auf Verpackung"
+    Text = "Ziel 1 Verpackungstext ausstehend"
   },
   Task_10948_Desc = {
-    Text = "Untersuche das Asyl"
+    Text = "Ermittlung im Irrenhaus"
   },
   Task_10948_Name = {Text = "Ziel"},
   Task_10949_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_10949_Name = {Text = "Refreshing"},
+  Task_10949_Name = {Text = "Erfrischt"},
   Task_10951_Desc = {
-    Text = "Gewinne 1 Punkt für jede 1 % verbleibendes Leben am Ende des Levels, bis zu einem Maximum von 100 Punkten."
+    Text = "1 Punkt pro 1% verbleibendem Leben, max. 100 Punkte"
   },
   Task_10951_Name = {
-    Text = "Verbleibendes Leben <size=20><color=#747474>1 Punkt pro 1% übrig gebliebenem Leben am Ende, bis zu 100 Punkte</color></size>"
+    Text = "Verbleibendes Leben <size=20><color=#747474>Für jedes verbleibende 1% Leben bei Abschluss gibt es 1 Punkt, maximal 100 Punkte</color></size>"
   },
   Task_10953_Desc = {
-    Text = "Vollständig das Hauptuntersuchungskapitel 2 \"Im Namen der Wachskulpturen\" auf harter Schwierigkeit"
+    Text = "Vergessenes Kapitel, Kapitel 2 „Im Namen der Wachsfiguren“: Schwierig abgeschlossen"
   },
   Task_10954_Desc = {
-    Text = "\"Beruhige\" die wütenden Kinder"
+    Text = "„Beruhige die wütenden Kinder\""
   },
   Task_10954_Name = {Text = "Ziel"},
   Task_10955_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10955_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10956_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_10956_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10957_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_10957_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10958_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10958_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10959_Desc = {
-    Text = "Vollständig das lichtlose Reich III (Unvollendet)"
+    Text = "Durchführung des dunklen Reichs III (unvollständig)"
   },
   Task_10962_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10962_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10963_Desc = {
-    Text = "Vollständig das Level innerhalb von 35 Schritten"
+    Text = "Nicht mehr als 35 Schritte zum Abschluss"
   },
-  Task_10963_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10963_Name = {Text = "Strategie"},
   Task_10964_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10964_Name = {
-    Text = "Ziel-Hinweis: max 8 Zeichen"
+    Text = "Zielhinweis max. 8 Zeichen"
   },
   Task_10965_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_10965_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10966_Desc = {
-    Text = "Vollständig das Level innerhalb von 40 Schritten."
+    Text = "Nicht mehr als 40 Schritte zum Abschluss"
   },
-  Task_10966_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_10966_Name = {Text = "Strategie"},
   Task_10969_Desc = {
-    Text = "Räume aus mit Leben nicht unter 80%"
+    Text = "Beim Abschluss mindestens 80% Leben"
   },
   Task_10969_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10970_Desc = {
-    Text = "Bilde einen Tiefsee-Realm-Erwecker auf Stufe 4"
+    Text = "Einen Tiefseereich Erwecker auf Stufe 4 heben"
   },
   Task_10970_Name = {
-    Text = "Aequor-Meisterschaft IV"
+    Text = "Tiefseemeister IV"
   },
   Task_10971_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 8 Zügen"
+    Text = "Finalkampf nicht länger als 8 Runden gewinnen"
   },
   Task_10971_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_10972_Desc = {
-    Text = "Bilde einen Caro Reich Erwecker auf Stufe 4"
+    Text = "Einen caro Reich Erwecker auf Stufe 4 heben"
   },
   Task_10972_Name = {
-    Text = "Caro Meisterschaft IV"
+    Text = "Fleischbeherrschung IV"
   },
   Task_10973_Desc = {
-    Text = "Vollständig die Etappe in bis zu 7 Kämpfen."
+    Text = "Erlebe maximal 7 Kämpfe, um zu gewinnen"
   },
   Task_10973_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10974_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10974_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10975_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_10975_Desc = {
-    Text = "\"Es wird dein Herz neu schreiben.\"\n\"Ist das so? Dann muss es voller Löcher sein.\""
+    Text = "„Es wird dein Herz transkribieren.\"\n„Wirklich? Dann muss es voller Löcher sein.\""
   },
   Task_10975_Name = {
-    Text = "Mission: Bildtherapie"
+    Text = "Untersuchungsmission: Bildtherapie"
   },
   Task_10975_UnlockCondDesc = {
-    Text = "Freigeschaltet nach Abschluss des Ermittlungsereignisses 1-13"
+    Text = "Abschluss des Untersuchungsereignisses 1-13 freigeschaltet"
   },
   Task_10976_Desc = {
-    Text = "Vollständige Hauptermittlung Ereignis · Hart 4-12"
+    Text = "Vergessenes Kapitel, Kapitel 4 „In der Stille“: Schwierig abgeschlossen"
   },
-  Task_10976_Name = {Text = "Quest 3"},
+  Task_10976_Name = {Text = "Aufgabe 3"},
   Task_10977_Desc = {
-    Text = "Räume aus innerhalb von 26 Runden"
+    Text = "In 26 Runden abschließen"
   },
   Task_10977_Name = {
-    Text = "Räume aus innerhalb von 26 Runden"
+    Text = "In 26 Runden abschließen"
   },
   Task_10981_Desc = {
-    Text = "Gewinne die finale Schlacht innerhalb von 5 Zügen"
+    Text = "Im Finalkampf in 5 Runden gewinnen"
   },
   Task_10981_Name = {
-    Text = "Gewinne die finale Schlacht innerhalb von 5 Zügen"
+    Text = "Im Finalkampf in 5 Runden gewinnen"
   },
   Task_10982_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10982_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10983_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10983_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10984_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10984_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10985_Desc = {
-    Text = "Ermittle 60 Fälle von strukturellen Nachbildern"
+    Text = "60 organische Rückstände untersuchen"
   },
   Task_10985_Name = {
-    Text = "Ruinen von Caro III"
+    Text = "Fleischruine III"
   },
   Task_10986_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10986_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10987_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_10987_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_10988_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10988_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10989_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10989_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10991_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10991_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10992_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10992_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10993_Desc = {
-    Text = "Achte auf das, was im Dunkeln lauert"
+    Text = "Sei wachsam vor dem, was im Dunkeln lauert"
   },
   Task_10993_Name = {Text = "Ziel"},
   Task_10994_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10994_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10995_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_10995_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_10997_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_10997_Name = {
     Text = "Sicherheit zuerst"
   },
   Task_10998_Desc = {
-    Text = "Vollständig die Etappe in bis zu 7 Kämpfen."
+    Text = "Erlebe maximal 7 Kämpfe, um zu gewinnen"
   },
   Task_10998_Name = {
-    Text = "Präziser Schlag"
+    Text = "Präziser Durchbruch"
   },
   Task_10999_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 7 Zügen"
+    Text = "Finalkampf nicht länger als 7 Runden gewinnen"
   },
   Task_10999_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11003_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_11003_Name = {Text = "Refreshing"},
+  Task_11003_Name = {Text = "Erfrischt"},
   Task_11004_Desc = {
-    Text = "Unterstütze Lotan bei der Verfolgung von Feinde"
+    Text = "Hilf Lotan, die Feinde zu verfolgen"
   },
   Task_11004_Name = {Text = "Ziel"},
   Task_11005_Desc = {
-    Text = "Ermittle 120 Abyssal-Nachbilder"
+    Text = "120 abyssale Rückstände untersuchen"
   },
   Task_11005_Name = {
-    Text = "Aequor Ruinen IV"
+    Text = "Abgrund der Tiefsee IV"
   },
   Task_11006_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11006_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11007_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_11007_Desc2 = {
-    Text = "Schließen Sie das Ermittlungsereignis \"In Stille\" ab"
+    Text = "Abschluss des Untersuchungsereignisses „In der Stille\""
   },
   Task_11007_Name2 = {
-    Text = "Mama, ich fühle keinen Schmerz"
+    Text = "Mama, es tut mir nicht weh"
   },
   Task_11008_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11008_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11009_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11009_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11010_Desc = {
     Text = "Kumulative Ausgaben von 5000 das schwarze Siegel"
   },
   Task_11010_Name = {
-    Text = "Schwarzer Beschwörung V"
+    Text = "Schwarze Beschwörung V"
   },
   Task_11011_Desc = {
-    Text = "Wenn der verbleibende HP-Prozentsatz beim Aufräumen ≥ 80 beträgt"
+    Text = "Abschluss mit mindestens 80% verbleibendem Leben"
   },
   Task_11011_Name = {
     Text = "Kinderspiel"
   },
   Task_11012_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_11012_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11013_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11013_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11014_Desc = {
-    Text = "Stärke das Bündnis 3 Mal"
+    Text = "Stärke Bündnis 3 Mal"
   },
   Task_11014_Name = {
-    Text = "Zeitprüfung 2 (Inaktiv)"
+    Text = "Zeittest 2 (nicht aktiviert)"
   },
   Task_11015_Desc = {
-    Text = "Upgrade den Awakener 3 Mal"
+    Text = "Erweckung 3 Mal aufrüsten"
   },
   Task_11015_Name = {
-    Text = "Zeitprüfung 1 (Inaktiv)"
+    Text = "Zeittest 1 (nicht aktiviert)"
   },
   Task_11016_Desc = {
-    Text = "In spezifischem Kampf X (Elite), erhole ≥ 20 Stapel des Gift-Status (Y)."
+    Text = "In bestimmtem Kampf X (Elite), mindestens 20 Schichten des Zustands Gift (Y) erhalten"
   },
-  Task_11016_Name = {
-    Text = "Suchtpotenzielle Dosis"
-  },
+  Task_11016_Name = {Text = "Suchtmenge"},
   Task_11017_Desc = {
-    Text = "Sammeln Sie mindestens 1500 Schild in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde accumulated Schild größer oder gleich 1500"
   },
   Task_11017_Name = {
     Text = "Übermäßige Verteidigung"
   },
   Task_11018_Desc = {
-    Text = "Sammeln Sie den Verbrauch von 500 Schwarzen Sigillen"
+    Text = "Kumulative Ausgaben von 500 das schwarze Siegel"
   },
   Task_11018_Name = {
-    Text = "Schwarzer Beschwörung II"
+    Text = "Schwarze Beschwörung II"
   },
   Task_11019_Desc = {
-    Text = "Besitze vier Level 30 Tiefsee Erwecker"
+    Text = "Besitze 4 tiefsee Erwecker Level 30"
   },
   Task_11019_Name = {
-    Text = "Tiefsee Lord III"
+    Text = "Tiefseefürst III"
   },
   Task_11020_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11020_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11021_Desc = {
-    Text = "Besitze vier Level 50 Tiefsee Erwecker"
+    Text = "Besitze 4 tiefsee Erwecker Level 50"
   },
   Task_11021_Name = {
-    Text = "Tiefsee Lord V"
+    Text = "Tiefseefürst V"
   },
   Task_11022_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11022_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11023_Desc = {
-    Text = "Besitze 4 Level 50 Caro Erwachte"
+    Text = "Besitzt 4 Level-50-Fleisch-Erweckte"
   },
   Task_11023_Name = {
-    Text = "Meister von Caro V"
+    Text = "Fleischmeister V"
   },
   Task_11024_Desc = {
-    Text = "Sammeln Sie den Verbrauch von 250 Schwarzen Sigillen"
+    Text = "Kumulative Ausgaben von 250 das schwarze Siegel"
   },
   Task_11024_Name = {
     Text = "Schwarze Beschwörung"
   },
   Task_11025_Desc = {
-    Text = "Besitze vier Level 10 Aequor Wachmacher"
+    Text = "Besitze 4 tiefsee Erwecker Level 10"
   },
   Task_11025_Name = {
-    Text = "Herr des Aequor"
+    Text = "Tiefseefürst"
   },
   Task_11026_Desc = {
-    Text = "Besitze 4 Level 60 Caro Erwachte"
+    Text = "Besitzt 4 Level-60-Fleisch-Erweckte"
   },
   Task_11026_Name = {
-    Text = "Meister von Caro VI"
+    Text = "Fleischmeister VI"
   },
   Task_11027_Desc = {
-    Text = "In spezifischem Kampf X, spiele 20 oder mehr Karten in einem Zug"
+    Text = "In einem bestimmten Kampf X, spiele in einer Runde mindestens 20 Karten"
   },
   Task_11027_Name = {
-    Text = "Kartmeister"
+    Text = "Kartenspielmeister"
   },
   Task_11029_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 10 Mal Resonanz erzeugt"
   },
   Task_11029_Desc2 = {
-    Text = "Resonieren Sie 10 Mal im Untersuchungsereignis \"In Silence\""
+    Text = "Bei der Ermittlung des Ereignisses„In der Stille\" wurde 10 Mal Resonanz erzeugt"
   },
   Task_11029_Name2 = {
-    Text = "Echos des Schmerzes IV"
+    Text = "Echo des Schmerzes IV"
   },
   Task_11030_Desc = {
-    Text = "Habe mindestens 8 Orison-Karten bei Abschluss"
+    Text = "Durchführung mit mindestens 8 Orison-Karten"
   },
   Task_11030_Name = {
-    Text = "Kraft der Orison"
+    Text = "Kraft des Siegels"
   },
   Task_11031_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11031_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11032_Desc = {
-    Text = "In spezifischem Kampf X, ziehe 5 oder mehr Karten in einem Zug"
+    Text = "In einem bestimmten Kampf X, ziehe in einer Runde mindestens 5 Karten zusätzlich"
   },
-  Task_11032_Name = {Text = "Zufall"},
+  Task_11032_Name = {
+    Text = "Meisterhaftes Zufallswerk"
+  },
   Task_11033_Desc = {
-    Text = "Vollständig Ermittlung Ereignis \"Im Namen der Wachskulptur\" im Schwierigkeitsgrad Hart"
+    Text = "Abgeschlossen das Untersuchungsereignis „Im Namen der Wachsskulptur\" in hartem Schwierigkeitsgrad"
   },
   Task_11033_Name = {
-    Text = "Mystery in Wachs·Hart"
+    Text = "Wachsskulptur: Schwierigkeiten"
   },
   Task_11034_Desc = {
-    Text = "Narzisse zurückdrängen"
+    Text = "Vertreibe Daffodil"
   },
   Task_11034_Name = {Text = "Ziel"},
   Task_11035_Desc = {
-    Text = "In spezifischem Kampf X, akkumulieren einen Schildwert von ≥ 200 (X Elite Kampf)"
+    Text = "In bestimmtem Kampf X, Schildstapel ≥ 200 (X Elitekampf)"
   },
   Task_11035_Name = {
-    Text = "Unbreakable"
+    Text = "Unzerstörbar"
   },
   Task_11036_Desc = {
-    Text = "Vollständig die Ermittlungsepisode \"Ostgeheimnis\" auf harter Schwierigkeit"
+    Text = "Abgeschlossen das Untersuchungsereignis „Ost-Geheimnis\" in hartem Schwierigkeitsgrad"
   },
   Task_11036_Name = {
-    Text = "Ostnebel·Hart"
+    Text = "Ost-Nebel·schwierig"
   },
   Task_11038_Desc = {
-    Text = "Aktiviere den Tod-Widerstand nicht mehr als einmal nach Abschluss."
+    Text = "Beim Abschluss höchstens 1 Todeswiderstand ausgelöst"
   },
   Task_11038_Name = {
-    Text = "Keine Zeit zu sterben"
+    Text = "Keine Zeit zum Sterben"
   },
   Task_11041_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 8 Zügen"
+    Text = "Finalkampf nicht länger als 8 Runden gewinnen"
   },
   Task_11041_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11042_Desc = {
-    Text = "Finde Celeste"
+    Text = "Suche nach Celeste"
   },
   Task_11042_Name = {Text = "Ziel"},
   Task_11043_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11043_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11044_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11044_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11045_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11045_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11046_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11046_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11047_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11047_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11048_Desc = {
-    Text = "Vervollständige 100 Tabu-Codizes"
+    Text = "Abgeschlossen 100-mal Tabu Sammlung"
   },
   Task_11048_Name = {
-    Text = "Bündnis-Graveur II"
+    Text = "Bündnis Siegelmeister II"
   },
   Task_11050_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11050_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11052_Desc = {
-    Text = "Ermittle 240 Fälle von strukturellen Nachbildern"
+    Text = "240 organische Rückstände untersuchen"
   },
   Task_11052_Name = {
-    Text = "Ruinen von Caro V"
+    Text = "Fleischruine V"
   },
   Task_11053_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 18 Zügen"
+    Text = "Im Finalkampf in 18 Runden gewinnen"
   },
   Task_11053_Name = {
-    Text = "Gewinne die Endschlacht innerhalb von 18 Zügen"
+    Text = "Im Finalkampf in 18 Runden gewinnen"
   },
   Task_11054_Desc = {
-    Text = "Besucht Harriet's Hütte"
+    Text = "Besuche Harriets Hütte"
   },
   Task_11054_Name = {Text = "Ziel"},
   Task_11057_Desc = {
-    Text = "Vollständig das Level innerhalb von 40 Schritten."
+    Text = "Nicht mehr als 40 Schritte zum Abschluss"
   },
-  Task_11057_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_11057_Name = {Text = "Strategie"},
   Task_11058_Desc = {
-    Text = "Habe nicht mehr als 1 Symptom bei Abschluss"
+    Text = "Beim Abschluss höchstens 1 Symptom"
   },
-  Task_11058_Name = {Text = "Refreshing"},
+  Task_11058_Name = {Text = "Erfrischt"},
   Task_11059_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_11059_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11060_Desc = {
-    Text = "Vollständig 100 Chaos Cluster"
+    Text = "100 Mal Chaos-Cluster abgeschlossen"
   },
   Task_11060_Name = {
-    Text = "Cluster-Theoretiker II"
+    Text = "Schwarmtheoretiker II"
   },
   Task_11061_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_11061_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11062_Desc = {
-    Text = "Hol Murphy ein"
+    Text = "Verfolge Murphy"
   },
   Task_11062_Name = {Text = "Ziel"},
   Task_11063_Desc = {
-    Text = "Finde die Quelle des Geräusches"
+    Text = "Finde die Schallquelle"
   },
   Task_11063_Name = {Text = "Ziel"},
-  Task_11064_Desc = {
-    Text = "Vielen Dank."
-  },
-  Task_11064_Name = {Text = "Danke"},
+  Task_11064_Desc = {Text = "Danke dir"},
+  Task_11064_Name = {Text = "Danke dir,"},
   Task_11065_Desc = {
-    Text = "Wehre Harriet ab"
+    Text = "Vertreibe Harriet"
   },
   Task_11065_Name = {Text = "Ziel"},
   Task_11066_Desc = {
-    Text = "Vergiss mich nicht, okay?"
+    Text = "Vergiss mich nicht"
   },
   Task_11066_Name = {
-    Text = "Vergiss mich nicht, okay?"
+    Text = "Vergiss mich nicht"
   },
-  Task_11067_Desc = {
-    Text = "Danke euch allen..."
-  },
-  Task_11067_Name = {
-    Text = "Danke euch allen..."
-  },
+  Task_11067_Desc = {Text = "Danke euch"},
+  Task_11067_Name = {Text = "Danke euch"},
   Task_11068_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_11068_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11069_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11069_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11070_Desc = {
-    Text = "Räume aus innerhalb von 16 Gesamt-Runden"
+    Text = "Gesamtrunden abgeschlossen in 16 Runden"
   },
   Task_11070_Name = {
-    Text = "Räume aus innerhalb von 16 Gesamt-Runden"
+    Text = "Gesamtrunden abgeschlossen in 16 Runden"
   },
   Task_11071_Desc = {
-    Text = "Räume aus innerhalb von 21 Gesamt-Runden"
+    Text = "In 21 Runden abschließen"
   },
   Task_11071_Name = {
-    Text = "Räume aus innerhalb von 21 Gesamt-Runden"
+    Text = "In 21 Runden abschließen"
   },
   Task_11072_Desc = {
-    Text = "Räume aus innerhalb von insgesamt 11 Runden"
+    Text = "Gesamtrunden abgeschlossen in 11 Runden"
   },
   Task_11072_Name = {
-    Text = "Räume aus innerhalb von insgesamt 11 Runden"
+    Text = "Gesamtrunden abgeschlossen in 11 Runden"
   },
   Task_11073_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11073_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11074_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11074_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11075_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11075_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11076_Desc = {
-    Text = "Räume aus innerhalb von 31 Runden"
+    Text = "In 31 Runden abschließen"
   },
   Task_11076_Name = {
-    Text = "Räume aus innerhalb von 31 Runden"
+    Text = "In 31 Runden abschließen"
   },
   Task_11077_Desc = {
-    Text = "Besitze vier Level 50 Chaos Erwecker"
+    Text = "Besitze 4 Chaos-Erwecker Level 50"
   },
   Task_11077_Name = {
     Text = "Herr des Chaos V"
   },
   Task_11078_Desc = {
-    Text = "Besitze vier Level 40 Chaos Erwecker"
+    Text = "Besitze 4 Chaos-Erwecker Level 40"
   },
   Task_11078_Name = {
     Text = "Herr des Chaos IV"
   },
   Task_11079_Desc = {
-    Text = "Hat 4 Wachende des Grades 10 Caro"
+    Text = "Besitzt 4 Level-10-Fleisch-Erweckte"
   },
   Task_11079_Name = {
-    Text = "Herr von Caro"
+    Text = "Fleischmeister"
   },
   Task_11080_Desc = {
-    Text = "Besitze vier Level 60 Chaos Erwecker"
+    Text = "Besitze 4 Chaos-Erwecker Level 60"
   },
   Task_11080_Name = {
-    Text = "Lord des Chaos VI"
+    Text = "Herr des Chaos VI"
   },
   Task_11081_Desc = {
-    Text = "Besitze vier Level 10 Chaos Erwecker"
+    Text = "Besitze 4 Chaos-Erwecker Level 10"
   },
   Task_11081_Name = {
     Text = "Herr des Chaos"
   },
   Task_11082_Desc = {
-    Text = "Besitze vier Level 30 Chaos Erwecker"
+    Text = "Besitze 4 Chaos-Erwecker Level 30"
   },
   Task_11082_Name = {
     Text = "Herr des Chaos III"
   },
   Task_11083_Desc = {
-    Text = "Besitze vier Level 20 Chaos Erwecker"
+    Text = "Besitze 4 Chaos-Erwecker Level 20"
   },
   Task_11083_Name = {
     Text = "Herr des Chaos II"
   },
   Task_11084_Desc = {
-    Text = "Aktiviere den Tod-Widerstand 4 Mal in einem Kampf und erziele in dieser Runde den Sieg."
+    Text = "In einem Kampf 4 Mal Todeswiderstand auslösen und gewinnen"
   },
   Task_11084_Name = {
-    Text = "Kampf auf Leben und Tod"
+    Text = "Unaufhörlicher Kampf"
   },
   Task_11085_Desc = {
-    Text = "Greife den Feind 15 Mal mit Tentakelangriff in einer Runde an und erreiche den Sieg in diesem Kampf."
+    Text = "Greife den Feind 15 Mal mit Tentakeln in einer Runde an und gewinne"
   },
   Task_11085_Name = {
-    Text = "Meister von Lemuria"
+    Text = "Herr der Spiraltiefe"
   },
   Task_11086_Desc = {
-    Text = "Löse 5 Sprünge während einer Ultra-Drehung aus und erreiche den Sieg."
+    Text = "In der ultra Runde wurde 5 Mal ein Sprung ausgelöst und der Sieg errungen"
   },
   Task_11086_Name = {
-    Text = "Dimensionsspringer"
+    Text = "Dimension Jumping"
   },
   Task_11087_Desc = {
-    Text = "Verschlinge 5 Embryonen und erreiche einen Sieg in einer Runde."
+    Text = "Verschlinge 5 Embryonen in einer Runde und gewinne"
   },
-  Task_11087_Name = {Text = "Ravenous"},
+  Task_11087_Name = {Text = "Hungrig"},
   Task_11088_Desc = {
-    Text = "Gewinne, indem du 15 Karten in einem einzigen Zug spielst"
+    Text = "Spiele 15 Karten in einer Runde aus und gewinne"
   },
-  Task_11088_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_11088_Name = {Text = "Mein Zug"},
   Task_11089_Desc = {
-    Text = "Spiele 6 Symptom-Karten in einem Zug und gewinne"
+    Text = "Spiele 6 Symptomkarten in einer Runde aus und gewinne"
   },
   Task_11089_Name = {
-    Text = "Kritischer Patient"
+    Text = "Schwerkranker"
   },
   Task_11090_Desc = {
-    Text = "Spiele 10 Schlagkarten in einem Zug und erreiche den Sieg."
+    Text = "Spiele 10 Schlagkarten in einer Runde aus und gewinne"
   },
   Task_11090_Name = {
-    Text = "Endloser Schlag"
+    Text = "Endlose Schläge"
   },
   Task_11091_Desc = {
-    Text = "Gewinne die Schlacht mit insgesamt 8 oder weniger Karten in der Hand, im Ablagestapel und im Nachziehstapel zusammen."
+    Text = "Wenn beim Kampfsieg Handkarten, Ablagestapel und Ziehstapel zusammen weniger als oder gleich 8 Karten haben"
   },
   Task_11091_Name = {
-    Text = "Leere Taschen"
+    Text = "Taschen leer"
   },
   Task_11092_Desc = {
-    Text = "Verfolgung \"24\""
+    Text = "Verfolgung „24\""
   },
   Task_11092_Name = {Text = "Ziel"},
   Task_11094_Desc = {
-    Text = "Vollständig Ermittlung Ereignis \"Vorsicht vor Hunden\" im Schwierigkeitsgrad Hart"
+    Text = "Abgeschlossen das Untersuchungsereignis „Vorsicht vor Hunden\" in hartem Schwierigkeitsgrad"
   },
   Task_11094_Name = {
-    Text = "Auge über Dimensionen · Hart"
+    Text = "Überdimensionale Dimension-Augen·Hart"
   },
   Task_11095_Desc = {
     Text = "Verbrauche 500000 Goldene Rose"
   },
   Task_11095_Name = {
-    Text = "Spendthrift"
+    Text = "Geld wie Heu ausgeben"
   },
   Task_11096_Desc = {
     Text = "Verbrauche 1000000 Goldene Rose"
   },
   Task_11096_Name = {
-    Text = "Verschwender II"
+    Text = "Geld wie Heu ausgeben II"
   },
   Task_11097_Desc = {
-    Text = "Sieg im Bosskampf, wodurch 1200 Punkte verdient werden."
+    Text = "Nach Sieg im Bosskampf, erhalte 1200 Punkte"
   },
   Task_11097_Name = {
-    Text = "Besiege den Boss <size=20><color=#747474>Besiege den Bosskampf, um 1200 Punkte zu verdienen</color></size>"
+    Text = "Besiege den Boss  <size=20><color=#747474>1200 Punkte für den Sieg im Bosskampf</color></size>"
   },
   Task_11098_Desc = {
-    Text = "Gewinne die finale Schlacht innerhalb von 9 Zügen"
+    Text = "Im Finalkampf in 9 Runden gewinnen"
   },
   Task_11098_Name = {
-    Text = "Gewinne die finale Schlacht innerhalb von 9 Zügen"
+    Text = "Im Finalkampf in 9 Runden gewinnen"
   },
   Task_11099_Desc = {
-    Text = "Rückkehr zum Meister"
+    Text = "Zurück zum Meister"
   },
   Task_11099_Name = {Text = "Ziel"},
   Task_11100_Desc = {
-    Text = "Untersuche die Quelle des Geräuschs"
+    Text = "Quelle des Geräuschs suchen"
   },
   Task_11100_Name = {Text = "Ziel"},
   Task_11101_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 8 Zügen"
+    Text = "Finalkampf nicht länger als 8 Runden gewinnen"
   },
   Task_11101_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11102_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11102_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11103_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11103_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11104_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_11104_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11105_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11105_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11106_Desc = {
-    Text = "Besitze 4 Level 30 Caro Erwachte"
+    Text = "Besitzt 4 Level-30-Fleisch-Erweckte"
   },
   Task_11106_Name = {
-    Text = "Meister von Caro III"
+    Text = "Fleischmeister III"
   },
   Task_11107_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11107_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11108_Desc = {
-    Text = "Finde die Wachsskulptur \"Frühling\""
+    Text = "Finde die Wachsfigur „Frühling\""
   },
   Task_11108_Name = {Text = "Ziel"},
   Task_11109_Desc = {
@@ -4922,231 +4886,229 @@ Die Welt ist ihm nicht mehr wichtig.]]
   },
   Task_11109_Name = {Text = "Ziel"},
   Task_11111_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11111_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11112_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_11112_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11113_Desc = {
-    Text = "Hol den Schädeljäger ein"
+    Text = "Schädeljäger einholen"
   },
   Task_11113_Name = {Text = "Ziel"},
   Task_11114_Desc = {
-    Text = "Gewinne die finale Schlacht innerhalb von 8 Zügen"
+    Text = "Im Finalkampf in 8 Runden gewinnen"
   },
   Task_11114_Name = {
-    Text = "Gewinne die finale Schlacht innerhalb von 8 Zügen"
+    Text = "Im Finalkampf in 8 Runden gewinnen"
   },
   Task_11115_Desc = {
-    Text = "Räume aus innerhalb von insgesamt 58 Runden"
+    Text = "In 58 Runden abschließen"
   },
   Task_11115_Name = {
-    Text = "Räume aus innerhalb von insgesamt 58 Runden"
+    Text = "In 58 Runden abschließen"
   },
   Task_11116_Desc = {
-    Text = "Schließen Sie eine tägliche Aufgabe ab"
+    Text = "Vollende eine tägliche Aufgabe"
   },
   Task_11116_Name = {
     Text = "Tägliche Herausforderungen"
   },
   Task_11117_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11117_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11118_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11118_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11119_Desc = {
-    Text = "Eliminiere den aufgelösten Körper"
+    Text = "Zerstöre die Aufgelösten Körper"
   },
   Task_11119_Name = {Text = "Ziel"},
   Task_11120_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11120_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11121_Desc = {
-    Text = "Steige ins Rettungsboot"
+    Text = "Rettungsboot betreten"
   },
   Task_11121_Name = {Text = "Ziel"},
   Task_11122_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_11122_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11123_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_11123_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_11124_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11124_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11125_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_11125_Name = {
-    Text = "Reich Meisterschaft IV"
+    Text = "ReichsbeherrschungIV"
   },
   Task_11126_Desc = {
-    Text = "Vollständig 200 Elixier-Verfeinerungen"
+    Text = "200 Mal Präparat veredeln abgeschlossen"
   },
   Task_11126_Name = {
-    Text = "Meister Modulator III"
+    Text = "Modulationsmeister III"
   },
   Task_11128_Desc = {
-    Text = "Nutze nicht die Notfall-Gnosis zum Reinigen"
+    Text = "Ohne Notfall-Intelligenz durchspielen"
   },
   Task_11128_Name = {
-    Text = "Ein-Leben-clear  <size=20><color=#747474>Ohne Nutzung der Notfall-Gnosis beenden</color></size>"
+    Text = "Ein Leben durchspielen <size=20><color=#747474>Ohne Notfallwissen durchspielen</color></size>"
   },
   Task_11129_Desc = {
-    Text = "Kehren Sie zur Theke zurück und finden Sie Pandia."
+    Text = "Zurück zur Rezeption, finde Pandia"
   },
   Task_11129_Name = {Text = "Ziel"},
   Task_11130_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11130_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_11135_Desc = {
-    Text = "Entkomme von Miryam"
+    Text = "Flucht vor Miryam"
   },
   Task_11135_Name = {Text = "Ziel"},
   Task_11136_Desc = {
-    Text = "Insgesamt 6 mal die Fähigkeiten des Erwachers verbessert"
+    Text = "Kumulative Verbesserung der Erwecker-Fähigkeit 6 Mal"
   },
-  Task_11136_Name = {Text = "Mission 4"},
+  Task_11136_Name = {Text = "Aufgabe 4"},
   Task_11137_Desc = {
-    Text = "Vollständig 1 transzendente Existenz"
+    Text = "1 Mal Transzendente Existenz abgeschlossen"
   },
-  Task_11137_Name = {Text = "Quest 5"},
+  Task_11137_Name = {Text = "Aufgabe 5"},
   Task_11138_Desc = {
-    Text = "Führe einmal eine Materialsynthese in der Alchemie durch."
+    Text = "In der Alchemie findet eine Materialsynthetisierung einmal statt"
   },
   Task_11138_Name = {Text = "Aufgabe 1"},
   Task_11139_Desc = {
-    Text = "Upgrade 4 Erwecker auf Level 30"
+    Text = "Erhöhe 4 Erwachte auf Level 30"
   },
-  Task_11139_Name = {Text = "Quest 2"},
+  Task_11139_Name = {Text = "Aufgabe 2"},
   Task_11140_Desc = {
-    Text = "Clear Chaos-Riss IV"
+    Text = "Durchführung des Chaos-Reichs Riss IV"
   },
-  Task_11140_Name = {Text = "Quest 3"},
+  Task_11140_Name = {Text = "Aufgabe 3"},
   Task_11141_Desc = {
-    Text = "Räume aus innerhalb von 39 Runden"
+    Text = "In 39 Runden abschließen"
   },
   Task_11141_Name = {
-    Text = "Räume aus innerhalb von 39 Runden"
+    Text = "In 39 Runden abschließen"
   },
   Task_11142_Desc = {
-    Text = "Räume aus innerhalb von 33 Runden"
+    Text = "In 33 Runden abschließen"
   },
   Task_11142_Name = {
-    Text = "Räume aus innerhalb von 33 Runden"
+    Text = "In 33 Runden abschließen"
   },
   Task_11143_Desc = {
-    Text = "Räume aus innerhalb von 54 Gesamt-Runden"
+    Text = "In 54 Runden abschließen"
   },
   Task_11143_Name = {
-    Text = "Räume aus innerhalb von 54 Gesamt-Runden"
+    Text = "In 54 Runden abschließen"
   },
   Task_11144_Desc = {
-    Text = "Räume aus innerhalb von 48 Zügen"
+    Text = "In 48 Runden abschließen"
   },
   Task_11144_Name = {
-    Text = "Räume aus innerhalb von 48 Zügen"
+    Text = "In 48 Runden abschließen"
   },
   Task_11145_Desc = {
-    Text = "Räume aus innerhalb von 14 Gesamt-Runden"
+    Text = "Gesamtrunden abgeschlossen in 14 Runden"
   },
   Task_11145_Name = {
-    Text = "Räume aus innerhalb von 14 Gesamt-Runden"
+    Text = "Gesamtrunden abgeschlossen in 14 Runden"
   },
   Task_11146_Desc = {
-    Text = "Vollständig das Level in unter 50 Zügen"
+    Text = "Nicht mehr als 50 Schritte zum Abschluss"
   },
-  Task_11146_Name = {
-    Text = "Strategische Planung"
-  },
+  Task_11146_Name = {Text = "Strategie"},
   Task_11147_Desc = {
-    Text = "Räume aus innerhalb von 26 Runden"
+    Text = "In 26 Runden abschließen"
   },
   Task_11147_Name = {
-    Text = "Räume aus innerhalb von 26 Runden"
+    Text = "In 26 Runden abschließen"
   },
   Task_11148_Desc = {
-    Text = "Klare innerhalb von 20 Runden"
+    Text = "In 20 Runden abschließen"
   },
   Task_11148_Name = {
-    Text = "Klare innerhalb von 20 Runden"
+    Text = "In 20 Runden abschließen"
   },
   Task_11149_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11149_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11150_Desc = {
-    Text = "Räume aus innerhalb von 66 Runden"
+    Text = "In 66 Runden abschließen"
   },
   Task_11150_Name = {
-    Text = "Räume aus innerhalb von 66 Runden"
+    Text = "In 66 Runden abschließen"
   },
   Task_11151_Desc = {
-    Text = "Vollständig innerhalb von 60 Runden"
+    Text = "In 60 Runden abschließen"
   },
   Task_11151_Name = {
-    Text = "Vollständig innerhalb von 60 Runden"
+    Text = "In 60 Runden abschließen"
   },
   Task_11152_Desc = {
-    Text = "Vollständig alle Aufgaben innerhalb der Phase, um Belohnungen zu erhalten"
+    Text = "Belohnung für Abschluss aller Aufgaben in der Phase verfügbar"
   },
   Task_11152_Name = {
-    Text = "Stufe Sechs"
+    Text = "Sechste Phase"
   },
   Task_11153_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_11153_Name = {
-    Text = "Reich Meisterschaft I"
+    Text = "ReichsbeherrschungI"
   },
   Task_11154_Desc = {
-    Text = "Stufe geräumt"
+    Text = "Level abschließen"
   },
   Task_11154_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_11155_Desc = {
-    Text = "Habe nicht mehr als 3 Symptome bei Abschluss"
+    Text = "Beim Abschluss höchstens 3 Symptome"
   },
-  Task_11155_Name = {Text = "Refreshing"},
+  Task_11155_Name = {Text = "Erfrischt"},
   Task_11156_Desc = {
-    Text = "Vollständig Kapitel 1 der Hauptermittlung \"Ost Geheimnis\""
+    Text = "Schließe Level 1-15 ab"
   },
   Task_11157_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_11157_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_116471_Desc = {
     Text = "Mit einem Aequor-Reich-Erwecker zweimal im “Verschmelzendes Schmerzblut“ gewinnen"
@@ -5254,7 +5216,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "1x Pollux-Demo-Level abschließen"
   },
   Task_116768_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_116769_Desc = {
     Text = "1 Mal Transzendente Existenz abschließen"
@@ -5263,7 +5225,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_116771_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_116772_Desc = {
     Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
@@ -5272,46 +5234,46 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "20 Aufträge abgeschlossen"
   },
   Task_116774_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_116775_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_116776_Desc = {
     Text = "20 Aufträge abgeschlossen"
   },
   Task_116777_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_116778_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_116779_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_116780_Desc = {
     Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_116781_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_116782_Desc = {
     Text = "1x Pollux-Demo-Level abschließen"
   },
   Task_116793_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_116793_Name = {Text = "3 Siege"},
   Task_116794_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_116794_Name = {Text = "1 Sieg"},
   Task_116795_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_116795_Name = {Text = "6 Siege"},
   Task_116796_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_116796_Name = {Text = "10 Siege"},
   Task_116809_Desc = {
@@ -5327,103 +5289,103 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Nachklang des schönen Traums · Schwierig"
   },
   Task_116820_Name = {
-    Text = "Besiege BOSS 3 N-mal"
+    Text = "Defeat BOSS3 N times"
   },
   Task_116821_Name = {
-    Text = "Besiege BOSS 6 N-mal"
+    Text = "Defeat BOSS6 N times"
   },
   Task_116822_Name = {
-    Text = "Besiege alle Bosse"
+    Text = "Töte alle BOSSE"
   },
   Task_116823_Name = {
-    Text = "Besiege BOSS 5 Mal"
+    Text = "Defeat BOSS5 N times"
   },
   Task_116824_Name = {
-    Text = "Besiege BOSS 1 N-mal"
+    Text = "Defeat BOSS1 N times"
   },
   Task_116825_Name = {
-    Text = "Besiege BOSS 4 N-mal"
+    Text = "Defeat BOSS4 N times"
   },
   Task_116826_Name = {
-    Text = "Besiege BOSS 7 N-mal"
+    Text = "Defeat BOSS7 N times"
   },
   Task_116827_Name = {
-    Text = "Besiege BOSS 2 N-mal"
+    Text = "Defeat BOSS2 N times"
   },
   Task_116884_Desc = {
-    Text = "Kumulativer Login: 11 Tage"
+    Text = "Gesamte Anmeldung 11 Tage"
   },
   Task_116885_Desc = {
-    Text = "Kumulativer Login: 13 Tage"
+    Text = "Gesamte Anmeldung 13 Tage"
   },
   Task_116886_Desc = {
-    Text = "Logge dich insgesamt 7 Tage lang ein"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_116887_Desc = {
-    Text = "Insgesamt 9 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 9 Tage"
   },
   Task_116888_Desc = {
-    Text = "Logge dich insgesamt 10 Tage lang ein"
+    Text = "Gesamte Anmeldung 10 Tage"
   },
   Task_116890_Desc = {
-    Text = "Logge dich insgesamt 8 Tage lang ein"
+    Text = "Gesamte Anmeldung 8 Tage"
   },
   Task_116891_Desc = {
-    Text = "Insgesamt 16 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 16 Tage"
   },
   Task_116892_Desc = {
-    Text = "Logge dich insgesamt 15 Tage lang ein"
+    Text = "Gesamte Anmeldung 15 Tage"
   },
   Task_116894_Desc = {
-    Text = "Logge dich insgesamt 4 Tage lang ein"
+    Text = "Gesamte Anmeldung 4 Tage"
   },
   Task_116895_Desc = {
-    Text = "Logge dich an insgesamt 5 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 5 Tage"
   },
   Task_116896_Desc = {
-    Text = "Logge dich an insgesamt 3 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 3 Tage"
   },
   Task_116897_Desc = {
-    Text = "Kumulativer Login für 6 Tage"
+    Text = "Gesamte Anmeldung 6 Tage"
   },
   Task_116899_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_116900_Desc = {
-    Text = "14-tägliche kumulierte Anmeldung"
+    Text = "Gesamte Anmeldung 14 Tage"
   },
   Task_116901_Desc = {
-    Text = "Logge dich insgesamt 2 Tage lang ein"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_116903_Desc = {
-    Text = "Kumulativer Login: 12 Tage"
+    Text = "Gesamte Anmeldung 12 Tage"
   },
   Task_117156_Desc = {
-    Text = "Verwende den Erwecker im Tiefseereich, um einmal in \"Stadt im See\" zu gewinnen"
+    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker in der „Stadt im See\" 1 Mal gewinnen"
   },
   Task_117157_Desc = {
-    Text = "Verwenden des Caro Reich Erwächters, um einmal in \"City in the Lake\" zu gewinne"
+    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker einmal im „Stadt im See\" gewinnen"
   },
   Task_117158_Desc = {
-    Text = "Verwende den Ultra Reich Erwachter, um einmal in \"Stadt im See\" zu gewinne"
+    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker einmal im „Stadt im See\" gewinnen."
   },
   Task_117159_Desc = {
-    Text = "Verwenden Sie den Chaos-Reich-Erwacher, um einmal in \"Stadt im See\" zu gewinnen."
+    Text = "Mit einem Chaos-Grenzgebiet-Erwecker in der „Stadt im See\" 1 Mal gewinnen"
   },
   Task_117304_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_117304_Name = {Text = "1 Sieg"},
   Task_117305_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_117305_Name = {Text = "6 Siege"},
   Task_117306_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_117306_Name = {Text = "3 Siege"},
   Task_117307_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_117307_Name = {Text = "10 Siege"},
   Task_117487_Desc = {
@@ -5668,7 +5630,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Kumulative Extraktion von 36000 Quellflüssigkeit"
   },
   Task_119695_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_119696_Desc = {
     Text = "Abgeschlossen Vergessenes Kapitel 4 “Im Stillen“"
@@ -5686,10 +5648,10 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Abgeschlossen “Ermittlungsoperation“ Kapitel 7"
   },
   Task_120500_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120501_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120502_Desc = {
     Text = "Bei der Untersuchung des Ereignisses “@1@2“ entstand 2-mal Resonanz"
@@ -5701,7 +5663,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Echo der Wahnvorstellungen"
   },
   Task_120503_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_120503_Desc2 = {
     Text = "Abschluss des Untersuchungsereignisses “Paradies“"
@@ -5710,7 +5672,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Zerfall des Paradieses"
   },
   Task_120504_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel 4, 4-6"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 4, 4-6"
   },
   Task_120505_Desc = {
     Text = "Abschluss des Ermittlungsereignisses “Paradies“ in hartem Schwierigkeitsgrad"
@@ -5728,43 +5690,43 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Echo der Wahnvorstellungen III"
   },
   Task_120507_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120508_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120509_Desc = {
-    Text = "Abgeschlossen: Sternekapitel, Kapitel 4 “Paradies“ auf schwerem Schwierigkeitsgrad"
+    Text = "Schließe Sternekapitel 4-10 ab: Schwierig"
   },
   Task_120510_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120511_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120512_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel Kapitel 4, 4-6"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 4, 4-6"
   },
   Task_120514_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120515_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120516_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel, Kapitel 4, 4-5 auf schwerem Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 4, 4-5 im Schwierigkeitsgrad „Schwierig“"
   },
   Task_120517_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120518_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel Kapitel 4, 4-5 auf schwerem Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 4, 4-5 im Schwierigkeitsgrad „Schwierig“"
   },
   Task_120519_Desc = {
-    Text = "Abgeschlossen: Sternekapitel Kapitel 4 “Paradies“"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   Task_120520_Desc = {
-    Text = "In der Untersuchung Veranstaltung \"@1@2\" 7 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 7 Mal Resonanz erzeugt"
   },
   Task_120520_Desc2 = {
     Text = "Bei der Ermittlung des Ereignisses“Paradies“ wurde 7 Mal Resonanz erzeugt"
@@ -5773,10 +5735,10 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Echo der Wahnvorstellungen IV"
   },
   Task_120521_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel, Kapitel 4 “Paradies“ auf schwerem Schwierigkeitsgrad"
+    Text = "Schließe Sternekapitel 4-10 ab: Schwierig"
   },
   Task_120522_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_120523_Desc = {
     Text = "Bei der Untersuchung des Ereignisses “@1@2“ entstand 4-mal Resonanz"
@@ -5788,7 +5750,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Echo der Wahnvorstellungen II"
   },
   Task_120524_Desc = {
-    Text = "Abgeschlossen: Sternekapitel Kapitel 4 “Paradies“"
+    Text = "Schließe Sternekapitel 4-16 ab"
   },
   Task_120535_Desc = {
     Text = "Abgeschlossen Vergessenes Kapitel 4 “In der Stille“"
@@ -5797,7 +5759,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Abgeschlossen Vergessenes Kapitel 7 “Yuhé“"
   },
   Task_120537_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_120538_Desc = {
     Text = "Abgeschlossen: Sternekapitel Kapitel 4 “Paradies“"
@@ -5884,7 +5846,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "“Traumtauchen“höchste Punktzahl erreicht 5000"
   },
   Task_120890_Desc = {
-    Text = "Vollständig \"Phantasmatische Tauchfahrt\" einmal"
+    Text = "Einmal den „Traumtauchen\" abgeschlossen"
   },
   Task_120891_Desc = {
     Text = "Kopiere 1-mal die Aufstellung im “Traumtauchen“ unter “Rangliste“"
@@ -5899,32 +5861,32 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "“Traumtauchen“höchste Punktzahl erreicht 3000"
   },
   Task_120966_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_120966_Name = {Text = "3 Siege"},
   Task_120967_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_120967_Name = {Text = "6 Siege"},
   Task_120968_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_120968_Name = {Text = "10 Siege"},
   Task_120969_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_120969_Name = {Text = "1 Sieg"},
   Task_120994_Desc = {
     Text = "Vernichte alle Kopien von “Wiederkampf Ursprünglich·Disonante Ouvertüre“"
   },
   Task_120994_Name = {
-    Text = "Besiege BOSS1"
+    Text = "Töte BOSS1"
   },
   Task_120995_Desc = {
     Text = "Vernichte alle Duplikate von “Wiederkampf Ursprünglich·Verkehrter Klang“"
   },
   Task_120995_Name = {
-    Text = "Besiege BOSS4"
+    Text = "Töte BOSS4"
   },
   Task_120996_Name = {
     Text = "Weltboss-Aktivität beendet"
@@ -5933,52 +5895,52 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Vernichte alle Kopien von “Wiederkampf Ursprünglich·Ewiger Schlaf“"
   },
   Task_120997_Name = {
-    Text = "Besiege Boss 7"
+    Text = "BOSS töten 7"
   },
   Task_120998_Desc = {
     Text = "Vernichte alle Kopien von “Wiederkampf Ursprünglich·Stille Rhythmus“"
   },
   Task_120998_Name = {
-    Text = "Besiege Boss 3"
+    Text = "Töte BOSS3"
   },
   Task_120999_Desc = {
     Text = "Vernichte alle Duplikate von“Wiederkampf Ursprünglich·Häresie Klang“"
   },
   Task_120999_Name = {
-    Text = "Besiege BOSS 5"
+    Text = "Töte BOSS5"
   },
   Task_121000_Desc = {
     Text = "Vernichte alle Duplikate von “Wiederkampf Ursprünglich · Wahnsinn Schlusskapitel“"
   },
   Task_121000_Name = {
-    Text = "Besiege Boss 6"
+    Text = "BOSS töten 6"
   },
   Task_121001_Desc = {
     Text = "Vernichte alle Duplikate von “Wiederkampf Ursprünglich·Nichtsordentliches Vorspiel“"
   },
   Task_121001_Name = {
-    Text = "Besiege BOSS2"
+    Text = "Töte BOSS2"
   },
   Task_121033_Desc = {
     Text = "Insgesamt 30× geweckt"
   },
   Task_121035_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_121040_Desc = {
     Text = "20 Aufträge abgeschlossen"
   },
   Task_121041_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_121042_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_121044_Desc = {
     Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_121045_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_121046_Desc = {
     Text = "1 Mal das Probespiel-Level von Mouchette abschließen"
@@ -5987,7 +5949,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Insgesamt 30× geweckt"
   },
   Task_121050_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_121051_Desc = {
     Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
@@ -6002,7 +5964,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_121061_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_121062_Desc = {
     Text = "Abgeschlossen 1 Mal das Mouchette-Demo-Level"
@@ -6311,70 +6273,70 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Einmal den “Traumtauchen“ mit einem Fleisch-Reich und einem Ultra-Reich-Erwecker abschließen"
   },
   Task_121834_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121834_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121835_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121835_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121836_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121836_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121837_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121837_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121838_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121838_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121839_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121839_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121840_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121840_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121841_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121841_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121842_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121842_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121843_Desc = {
-    Text = "Erleide alle heiligen Flüche und besiege die “Paradiesprojektion“ in 15 Runden."
+    Text = "Halte alle Flüche aus und besiege den „Paradies-Schleier“ innerhalb von 15 Runden"
   },
   Task_121843_Name = {
     Text = "Zerfall des Paradieses·Verstecken"
   },
   Task_121844_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_121844_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_121897_Desc = {
     Text = "Für jede verbleibende Runde erhält man zusätzlich 20 Punkte. (Verbleibende Runden: {s1})"
@@ -6389,115 +6351,115 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Traumvorreiter<size=20><color=#747474>Erhalte 500 Punkte für das erste Spielen täglich</color></size>"
   },
   Task_122197_Desc = {
-    Text = "Verwende einen beliebigen Chaos-Erwecker, um einmal im \"Das verlorene Selbst\" zu gewinnen"
+    Text = "Mit einem Chaos-Reich-Erwecker einmal im „Verlorenes Selbst\" gewinnen"
   },
   Task_122198_Desc = {
-    Text = "Schließe \"Befehlen Sie die Gliedmaßen\" im Wahnsinnsmodus ab"
+    Text = "Abschluss von „Gliedmaßen kontrollieren\" im Wahnsinnsmodus"
   },
   Task_122199_Desc = {
-    Text = "Schließe \"Zersplittertes Herz\" im Wahnsinnsmodus ab"
+    Text = "Abschluss von „Herz zerschlagen\" im Wahnsinnsmodus"
   },
   Task_122200_Desc = {
-    Text = "Beende \"Appendektomie\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Appendektomie\" in beliebigem Modus"
   },
   Task_122201_Desc = {
-    Text = "Schließe \"Kontrollsprache\" in beliebigem Modus ab"
+    Text = "Abgeschlossen „Sprache kontrollieren\" in beliebigem Modus"
   },
   Task_122202_Desc = {
-    Text = "Schließe \"Instinktiv denken\" in beliebigem Modus ab"
+    Text = "Abschluss „Instinktives Denken\" beliebiger Schwierigkeitsgrad"
   },
   Task_122203_Desc = {
-    Text = "Schließe \"Befreiung des wahren Selbst\" im Wahnsinnsmodus ab"
+    Text = "Abschluss von „Die Befreiung des wahren Ichs\" im Wahnsinnsmodus"
   },
   Task_122204_Desc = {
-    Text = "Schließe \"Blindfolded\" im Wahnsinnsmodus ab"
+    Text = "Abschluss von „Die Augen blenden\" im Wahnsinnsmodus"
   },
   Task_122205_Desc = {
-    Text = "Schalte \"Zerbrich das Herz\" auf beliebigem Schwierigkeitsgrad frei"
+    Text = "Abschluss von „Herz zerschlagen\" in beliebigem Modus"
   },
   Task_122206_Desc = {
-    Text = "Schließe \"Kontrollsprache\" in beliebigem Modus ab"
+    Text = "Abgeschlossen „Sprache kontrollieren\" in beliebigem Modus"
   },
   Task_122207_Desc = {
-    Text = "Schließe \"Appendektomie\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „Appendektomie\" im Wahnsinnsmodus"
   },
   Task_122208_Desc = {
-    Text = "Schließe \"Instinktiv denken\" in beliebigem Modus ab"
+    Text = "Abschluss „Instinktives Denken\" beliebiger Schwierigkeitsgrad"
   },
   Task_122209_Desc = {
-    Text = "Verwende den Ultra-Realm-Erwecker, um einmal in \"Verlorenes Selbst\" zu gewinnen"
+    Text = "Mit einem Ultra-Reich Erwecker einmal im „Verlorenes Selbst\" gewinnen"
   },
   Task_122210_Desc = {
-    Text = "„Herrschaft über Gliedmaßen“ auf beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschluss von „Gliedmaßen kontrollieren\" beliebiger Schwierigkeitsgrad"
   },
   Task_122211_Desc = {
-    Text = "Schließe \"Das wahre Selbst entfesseln\" in beliebigem Modus ab"
+    Text = "Abschluss von „Die Befreiung des wahren Ichs\" beliebiger Schwierigkeitsgrad"
   },
   Task_122212_Desc = {
-    Text = "Klarer multidimensionaler Link \"Die Taufe von Silber und Blut\""
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\""
   },
   Task_122213_Desc = {
-    Text = "Vollständige alle Erfolge von \"Verlorenes Selbst: Bereinigt\""
+    Text = "Alle Erfolge von „Verlorenes Selbst·Abschluss\" abschließen"
   },
   Task_122214_Desc = {
-    Text = "Schließe \"Verschleiere die Augen\" in beliebigem Modus ab"
+    Text = "Abschluss von „Die Augen blenden\" in beliebigem Modus"
   },
   Task_122215_Desc = {
-    Text = "Verlorenes Selbst: Reich"
+    Text = "Verlorenes Selbst·Reich"
   },
   Task_122216_Desc = {
-    Text = "Schließe \"Instinktiv denken\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „Instinktives Denken\" im Wahnsinnsmodus"
   },
   Task_122217_Desc = {
-    Text = "„Herrschaft über Gliedmaßen“ auf beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschluss von „Gliedmaßen kontrollieren\" beliebiger Schwierigkeitsgrad"
   },
   Task_122218_Desc = {
-    Text = "Schließe \"Das wahre Selbst entfesseln\" in beliebigem Modus ab"
+    Text = "Abschluss von „Die Befreiung des wahren Ichs\" beliebiger Schwierigkeitsgrad"
   },
   Task_122219_Desc = {
-    Text = "Verlorenes Selbst: Bereinigt"
+    Text = "Verlorenes Selbst·Abschluss"
   },
   Task_122220_Desc = {
-    Text = "Verwende einen beliebigen Caro-Erwecker, um zweimal im \"Das verlorene Selbst\" zu gewinnen"
+    Text = "Mit einem Fleisch-Reich-Erwecker zweimal im „Verlorenes Selbst\" gewinnen"
   },
   Task_122221_Desc = {
-    Text = "Verlorenes Selbst: Wahnsinn"
+    Text = "Verlorenes Selbst·Wahnsinn"
   },
   Task_122222_Desc = {
-    Text = "Schließe \"Verschleiere die Augen\" in beliebigem Modus ab"
+    Text = "Abschluss von „Die Augen blenden\" in beliebigem Modus"
   },
   Task_122223_Desc = {
-    Text = "Schließe \"Kontrollsprache\" im Wahnsinnsmodus ab"
+    Text = "Abschluss von „Sprache kontrollieren\" im Wahnsinnsmodus"
   },
   Task_122224_Desc = {
-    Text = "Beende \"Appendektomie\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Appendektomie\" in beliebigem Modus"
   },
   Task_122225_Desc = {
-    Text = "Verwende einen beliebigen Aequor-Erwecker, um einmal im \"Das verlorene Selbst\" zu gewinnen"
+    Text = "Mit einem Aequor-Reich Erwecker einmal im „Verlorenes Selbst\" gewinnen"
   },
   Task_122226_Desc = {
-    Text = "Verwende einen beliebigen Aequor-Erwecker, um zweimal im \"Verlorenes Selbst\" zu gewinnen"
+    Text = "Mit einem Aequor-Reich-Erwecker zweimal im „Verlorenes Selbst\" gewinnen"
   },
   Task_122227_Desc = {
-    Text = "Verwende einen beliebigen Caro-Erwecker, um einmal in \"Das verlorene Selbst\" zu gewinnen"
+    Text = "Mit einem Fleisch-Reich-Erwecker einmal im „Verlorenes Selbst\" gewinnen"
   },
   Task_122228_Desc = {
-    Text = "Schalte \"Zerbrich das Herz\" auf beliebigem Schwierigkeitsgrad frei"
+    Text = "Abschluss von „Herz zerschlagen\" in beliebigem Modus"
   },
   Task_122229_Desc = {
-    Text = "Verwende den Ultra-Realm-Erwecker, um zweimal in \"Verlorenes Selbst\" zu gewinnen"
+    Text = "Mit einem Ultra-Reich-Erwecker zweimal im „Verlorenes Selbst\" gewinnen"
   },
   Task_122230_Desc = {
-    Text = "Verwende einen beliebigen Chaos-Erwecker, um zweimal in \"Das verlorene Selbst\" zu gewinnen"
+    Text = "Mit einem Chaos-Reich-Erwecker zweimal im „Verlorenes Selbst\" gewinnen"
   },
   Task_122411_Desc = {
-    Text = "+250/500/750/1000 Punkte für 1/2/3/4 eingesetzte Verstärkung Erwecker. (Aktuell: {s1})"
+    Text = "Erhalte 250/500 Pkt., wenn 1/2 wöchentlich verstärkte Erwecker eingesetzt werden. (Aktuell: {s1})"
   },
   Task_122411_Name = {
-    Text = "Abyss Ruf<size=20><color=#747474>Wenn du 1/2/3/4 dieser Woche Verstärkung Erwecker im Kampf einsetzt, erhältst du 250/500/750/1000 Punkte</color></size>"
+    Text = "Bestimmung <size=20><color=#747474>Erhalte 250/500 Pkt., wenn 1/2 wöchentlich verstärkte Erwecker eingesetzt werden.</color></size>"
   },
   Task_122584_Name = {
-    Text = "Besiege alle Bosse"
+    Text = "Töte alle BOSSE"
   },
   Task_122704_Desc = {
     Text = "Mouchette hat die Synchro-Rate von Stufe 10 erreicht"
@@ -6512,16 +6474,16 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Aktivität @Erweckungswesen Mouchette Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_122809_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_122812_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_122816_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_122819_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_122824_Desc = {
     Text = "Erwirb Mouchette bei Erleuchtung 2"
@@ -6593,10 +6555,10 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Nutze den Chaos-Reich-Erwecker, um in „Tiefseeblick\" 2 Mal zu gewinnen"
   },
   Task_123324_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_123325_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_123326_Desc = {
     Text = "20 Aufträge abgeschlossen"
@@ -6605,7 +6567,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_123328_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_123329_Desc = {
     Text = "20 Aufträge abgeschlossen"
@@ -6614,13 +6576,13 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Abgeschlossen 1 Mal Tais Demo Level"
   },
   Task_123331_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_123332_Desc = {
     Text = "Insgesamt 30× geweckt"
   },
   Task_123333_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_123334_Desc = {
     Text = "Abgeschlossen 1 Mal Tais Demo Level"
@@ -6632,7 +6594,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_123337_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_123338_Desc = {
     Text = "1 Mal Transzendente Existenz abschließen"
@@ -6641,23 +6603,23 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "30 Mal kumulativ erweckt"
   },
   Task_123488_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_123488_Name = {Text = "3 Siege"},
   Task_123489_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_123489_Name = {Text = "6 Siege"},
   Task_123490_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_123490_Name = {Text = "10 Siege"},
   Task_123491_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_123491_Name = {Text = "1 Sieg"},
   Task_123726_Name = {
-    Text = "Neu abschlossene Nebenschauplätze von Mouchette - Normal Schwierigkeitsgrad 6"
+    Text = "Neu abgeschlossene Nebenschauplätze von Mouchette - Normal 6"
   },
   Task_123878_Desc = {
     Text = "Mit einem Chaos-Reich-Erwecker 2 Mal in „Wildes Streben\" gewinnen"
@@ -6672,215 +6634,215 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit einem Fleisch-Reich-Erwecker 2 Mal in „Wildes Streben\" gewinnen"
   },
   Task_124214_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_124214_Name = {Text = "3 Siege"},
   Task_124215_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_124215_Name = {Text = "10 Siege"},
   Task_124216_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_124216_Name = {Text = "1 Sieg"},
   Task_124217_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_124217_Name = {Text = "6 Siege"},
   Task_124797_Desc = {
     Text = "Abgeschlossen der multidimensionalen Verbindung“Ich bin dran“"
   },
   Task_124797_Name = {
-    Text = "Kosmische Umkehr"
+    Text = "Phänomene umkehren"
   },
   Task_124798_Desc = {
-    Text = "Komplette Multiversenverbindung \"Taufe von Silber und Blut\" Hart"
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\" im harten Schwierigkeitsgrad"
   },
   Task_124798_Name = {
-    Text = "Die Zukunft wird kommen: Schwer"
+    Text = "Die Zukunft wird kommen·Schwierig"
   },
   Task_124799_Desc = {
-    Text = "Komplette multidimensionale Verbindung \"Die Taufe von Silber und Blut\""
+    Text = "Abgeschlossen der multidimensionalen Verbindung „Die Taufe von Silber und Blut\""
   },
   Task_124799_Name = {
     Text = "Die Zukunft wird kommen"
   },
   Task_124835_Desc = {
-    Text = "Abschluss „Ermittlung - Verblasste Erbschaft - Kapitel 1“"
+    Text = "Abgeschlossen „Ermittlungseinsatz - Vergessenes Kapitel - Kapitel 1\""
   },
   Task_125386_Desc = {
-    Text = "Schließe \"Auferstehung des Leichnams\" in beliebigem Modus ab"
+    Text = "Abschluss „Leichenschau\" beliebiger Schwierigkeitsgrad"
   },
   Task_125387_Desc = {
-    Text = "Schließe \"Schatten hinter\" in beliebigem Modus ab"
+    Text = "Abgeschlossen „Fensterhintergrund\" beliebiger Schwierigkeitsgrad"
   },
   Task_125388_Desc = {
-    Text = "Schließe \"Saugung\" in beliebigem Modus ab"
+    Text = "Abschluss „Saugen\" beliebiger Schwierigkeitsgrad"
   },
   Task_125389_Desc = {
-    Text = "Schließe \"Die Spur des Geruchs\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „Folge dem Duft\" im Wahnsinnsmodus"
   },
   Task_125390_Desc = {
-    Text = "Schließe \"Ordnung der schwellenden Gnade\" in beliebigem Modus ab"
+    Text = "Abschluss „Übergewichtige Menge\" beliebiger Schwierigkeitsgrad"
   },
   Task_125391_Desc = {
-    Text = "Verwende einen beliebigen Caro-Erwecker, um einmal in \"Obsidian-Matriarchin\" zu gewinnen"
+    Text = "Mit einem Fleisch-Reich-Erwecker im „Xuan-Nü ohne Form\" einmal gewinnen"
   },
   Task_125392_Desc = {
-    Text = "Abschluss des Wanderns „Nachtgespräch unter dem Fächer\""
+    Text = "Clear Psyche Deepdive \"Whispers Behind the Fan\""
   },
   Task_125392_Name = {
-    Text = "Schlaf, Baby, schlaf"
+    Text = "Himmel und Erde sind in Aufruhr"
   },
   Task_125393_Desc = {
-    Text = "Schließe \"Die Spur des Duftes\" in beliebigem Modus ab"
+    Text = "Abschluss „Folge dem Duft\" beliebiger Schwierigkeitsgrad"
   },
   Task_125394_Desc = {
-    Text = "Schließe \"Ungerechter Tod\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „umsonst gestorben\" im Wahnsinnsmodus"
   },
   Task_125395_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_125396_Desc = {
-    Text = "Verwende einen beliebigen Chaos-Erwecker, um zweimal in \"Obsidian-Matriarchin\" zu gewinnen"
+    Text = "Mit einem Chaos-Reich-Erwecker im „Xuan-Nü ohne Form\" zweimal gewinnen"
   },
   Task_125397_Desc = {
-    Text = "Schließe \"Von Groll gebunden\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „Liebe und Groll wachsen zusammen\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_125398_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_125399_Desc = {
-    Text = "Schließe \"Ungerechter Tod\" in beliebigem Modus ab"
+    Text = "Abschluss „umsonst gestorben\" beliebiger Schwierigkeitsgrad"
   },
   Task_125400_Desc = {
-    Text = "Verwende einen beliebigen Chaos-Erwecker, um einmal in \"Obsidian-Matriarchin\" zu gewinnen"
+    Text = "Mit einem Chaos-Reich-Erwecker im „Xuan-Nü ohne Form\" einmal gewinnen"
   },
   Task_125401_Desc = {
-    Text = "Obsidian-Matriarch: Klare"
+    Text = "Xuan-Nü ohne Form·Abschluss"
   },
   Task_125402_Desc = {
-    Text = "Schließe \"Saugung\" in beliebigem Modus ab"
+    Text = "Abschluss „Saugen\" beliebiger Schwierigkeitsgrad"
   },
   Task_125403_Desc = {
-    Text = "Schließe \"Schatten hinter\" in beliebigem Modus ab"
+    Text = "Abgeschlossen „Fensterhintergrund\" beliebiger Schwierigkeitsgrad"
   },
   Task_125404_Desc = {
-    Text = "Schließe \"Euphorie\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „Paradies\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_125406_Desc = {
-    Text = "Verwende einen beliebigen Aequor-Erwecker, um einmal in \"Obsidian-Matriarchin\" zu gewinnen"
+    Text = "Mit einem Aequor-Reich-Erwecker im „Xuan-Nü ohne Form\" einmal gewinnen"
   },
   Task_125407_Desc = {
-    Text = "Schließe \"Euphorie\" in beliebigem Modus ab"
+    Text = "Abschluss „Paradies\" beliebiger Schwierigkeitsgrad"
   },
   Task_125409_Desc = {
-    Text = "Schließe \"Euphorie\" in beliebigem Modus ab"
+    Text = "Abschluss „Paradies\" beliebiger Schwierigkeitsgrad"
   },
   Task_125410_Desc = {
-    Text = "Verwende einen beliebigen Caro-Erwecker, um zweimal in \"Obsidian-Matriarchin\" zu gewinnen"
+    Text = "Mit einem Fleisch-Reich-Erwecker im „Xuan-Nü ohne Form\" zweimal gewinnen"
   },
   Task_125411_Desc = {
-    Text = "Verwende einen beliebigen Aequor-Erwecker, um zweimal in \"Obsidian-Matriarchin\" zu gewinnen"
+    Text = "Mit einem Aequor-Reich-Erwecker im „Xuan-Nü ohne Form\" zweimal gewinnen"
   },
   Task_125412_Desc = {
-    Text = "Schließe \"Saugkraft\" im Wahnsinnsmodus ab"
+    Text = "Abschluss von „Saugen\" im Wahnsinnsmodus"
   },
   Task_125413_Desc = {
-    Text = "Löschen Sie \"Psyche Deepdive: Flüstern hinter dem Ventilator\""
+    Text = "Abgeschlossen „Bewusstseinsdrift: Nachtgespräch unter dem Fächer\""
   },
   Task_125414_Desc = {
-    Text = "Schließe \"Seidene Falle\" in beliebigem Schwierigkeitsgrad ab"
+    Text = "Abschluss „Weben\" beliebiger Schwierigkeitsgrad"
   },
   Task_125415_Desc = {
-    Text = "Xus Affinität erreicht Level 10"
+    Text = "Xu hat die Synchro-Rate Stufe 10 erreicht"
   },
   Task_125416_Desc = {
-    Text = "Verwende einen beliebigen Ultra-Erwecker, um zweimal in \"Obsidian-Matriarchin\" zu gewinnen"
+    Text = "Mit einem Ultra-Reich-Erwecker im „Xuan-Nü ohne Form\" zweimal gewinnen"
   },
   Task_125417_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_125418_Desc = {
-    Text = "Erleuchte 2 bei Erhalt von Xu"
+    Text = "Erwirb Xu bei der Erleuchtung 2"
   },
   Task_125418_Name = {
-    Text = "Erleuchte 2 bei Erhalt von Xu"
+    Text = "Erwirb Xu bei der Erleuchtung 2"
   },
   Task_125418_UnlockCondDesc = {
     Text = "Aktivität @Erwecker Xu Erleuchten Paket 2 Aktivität"
   },
   Task_125419_Desc = {
-    Text = "Schließe \"Durch Groll gebunden\" in beliebigem Modus ab"
+    Text = "Abschluss „Liebe und Groll wachsen zusammen\" beliebiger Schwierigkeitsgrad"
   },
   Task_125420_Desc = {
-    Text = "Obsidianmatriarchin: Reich"
+    Text = "Xuan-Nü ohne Form·Reich"
   },
   Task_125421_Desc = {
-    Text = "Schließe \"Schatten hinter\" im Wahnsinnsmodus ab"
+    Text = "Abschluss von „Fensterhintergrund\" im Wahnsinnsmodus"
   },
   Task_125422_Desc = {
-    Text = "Schließe \"Durch Groll gebunden\" in beliebigem Modus ab"
+    Text = "Abschluss „Liebe und Groll wachsen zusammen\" beliebiger Schwierigkeitsgrad"
   },
   Task_125423_Desc = {
-    Text = "Verwende einen beliebigen Ultra-Erwecker, um einmal in \"Obsidian-Matriarchin\" zu gewinnen"
+    Text = "Mit einem Ultra-Reich-Erwecker im „Xuan-Nü ohne Form\" einmal gewinnen"
   },
   Task_125424_Desc = {
-    Text = "Schließe \"Die Spur des Duftes\" in beliebigem Modus ab"
+    Text = "Abschluss „Folge dem Duft\" beliebiger Schwierigkeitsgrad"
   },
   Task_125425_Desc = {
-    Text = "Schließe \"Ordnung der Schwellenden Gnade\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „Übergewichtige Menge\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_125426_Desc = {
-    Text = "Erleuchte 6 bei Erhalt von Xu"
+    Text = "Erhalte Xu bei der Erleuchtung 6"
   },
   Task_125426_Name = {
-    Text = "Erleuchte 6 bei Erhalt von Xu"
+    Text = "Erhalte Xu bei der Erleuchtung 6"
   },
   Task_125426_UnlockCondDesc = {
     Text = "Aktivität @Erwecker Xu Erleuchten Paket 2 Aktivität"
   },
   Task_125427_Desc = {
-    Text = "Schließe \"Seidene Falle\" in beliebigem Schwierigkeitsgrad ab"
+    Text = "Abschluss „Weben\" beliebiger Schwierigkeitsgrad"
   },
   Task_125428_Desc = {
-    Text = "Vollständige alle Erfolge von \"Obsidian-Matriarchin: Bereinigt\""
+    Text = "Alle Erfolge von „Xuan-Nü ohne Form·Abschluss\" abschließen"
   },
   Task_125429_Desc = {
-    Text = "Schließe \"Auferstehung des Leichnams\" in beliebigem Modus ab"
+    Text = "Abschluss „Leichenschau\" beliebiger Schwierigkeitsgrad"
   },
   Task_125430_Desc = {
-    Text = "Schließe \"Seidene Falle\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „Weben\" im Wahnsinnsmodus"
   },
   Task_125431_Desc = {
-    Text = "Schließe \"Ordnung der schwellenden Gnade\" in beliebigem Modus ab"
+    Text = "Abschluss „Übergewichtige Menge\" beliebiger Schwierigkeitsgrad"
   },
   Task_125432_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_125433_Desc = {
-    Text = "Schließe \"Ungerechter Tod\" in beliebigem Modus ab"
+    Text = "Abschluss „umsonst gestorben\" beliebiger Schwierigkeitsgrad"
   },
   Task_125434_Desc = {
-    Text = "Obsidian-Matriarch: Wahnsinn"
+    Text = "Xuan-Nü ohne Form·Wahnsinn"
   },
   Task_125435_Desc = {
-    Text = "Schließe \"Leichnam-Aufstieg\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „Leichenschau\" im Wahnsinnsmodus"
   },
   Task_125500_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_125500_Name = {Text = "6 Siege"},
   Task_125501_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_125501_Name = {Text = "10 Siege"},
   Task_125502_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_125502_Name = {Text = "1 Sieg"},
   Task_125503_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_125503_Name = {Text = "3 Siege"},
   Task_125686_Desc = {
@@ -6924,64 +6886,64 @@ Die Welt ist ihm nicht mehr wichtig.]]
   },
   Task_125695_Name = {Text = "Ziel"},
   Task_125845_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125845_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_125846_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125846_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_125847_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125847_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_125848_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125848_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_125849_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125849_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_125850_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125850_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_125851_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125851_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_125852_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125852_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_125853_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125853_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_125854_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_125854_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_126276_Desc = {
     Text = "Schließe „Bitte keine Spoiler\" im Wahnsinnsmodus ab"
@@ -7065,125 +7027,125 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Schließe „Umkehren, umkehren\" auf einem beliebigen Schwierigkeitsgrad ab"
   },
   Task_126385_Desc = {
-    Text = "Abgeschlossen Sternekapitel Kapitel 5 „Schicksalsweber-Theater\" Schwierigkeit"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   Task_126386_Desc = {
-    Text = "Abgeschlossen Sternekapitel Kapitel 5 „Schicksalsweber-Theater\" Schwierigkeit"
+    Text = "Schließe Sternekapitel 5-11 ab: Schwierig"
   },
   Task_126387_Desc = {
-    Text = "Schließe Sternekapitel 5–7 ab"
+    Text = "Sternekapitel: Kapitel 5-7 abgeschlossen"
   },
   Task_126388_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126390_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126391_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126392_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126393_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126394_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126395_Desc = {
-    Text = "Abgeschlossen Sternekapitel Kapitel 5 „Schicksalsweber-Theater\""
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   Task_126396_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126397_Desc = {
-    Text = "Schließe Sternekapitel 5–6 ab: Schwierig"
+    Text = "Sternekapitel: Kapitel 5-6 Schwierig abgeschlossen"
   },
   Task_126398_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126399_Desc = {
-    Text = "Schließe Sternekapitel 5–6 ab: Schwierig"
+    Text = "Sternekapitel: Kapitel 5-6 Schwierig abgeschlossen"
   },
   Task_126400_Desc = {
-    Text = "Schließe Sternekapitel 5–7 ab"
+    Text = "Sternekapitel: Kapitel 5-7 abgeschlossen"
   },
   Task_126401_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126402_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_126403_Desc = {
-    Text = "Abgeschlossen Sternekapitel Kapitel 5 „Schicksalsweber-Theater\""
+    Text = "Schließe Sternekapitel 5-16 ab"
   },
   Task_126493_Desc = {
-    Text = "Panlong Monologe VII"
+    Text = "Alter Reich Mischbuch VII"
   },
   Task_126494_Desc = {
-    Text = "Panlong Monologe: Zeitlich begrenzte Exklusivität"
+    Text = "Alter Reich Mischbuch · Zeitlich begrenzt exklusiv"
   },
   Task_126495_Desc = {
-    Text = "Panlong Monologe V"
+    Text = "Alter Reich Mischbuch V"
   },
   Task_126496_Desc = {
-    Text = "Panlong Monologe I"
+    Text = "Alter Reich Mischbuch I"
   },
   Task_126497_Desc = {
-    Text = "Panlong Monologe VI"
+    Text = "Alter Reich Mischbuch VI"
   },
   Task_126498_Desc = {
-    Text = "Panlong Monologe III"
+    Text = "Alter Reich Mischbuch III"
   },
   Task_126499_Desc = {
-    Text = "Panlong Monologe IV"
+    Text = "Alter Reich Mischbuch IV"
   },
   Task_126500_Desc = {
-    Text = "Panlong Monologe: Kostenlos"
+    Text = "Alter Reich Mischbuch · Kostenlos"
   },
   Task_126501_Desc = {
-    Text = "Panlong Monologe II"
+    Text = "Alter Reich Mischbuch II"
   },
   Task_127071_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_127071_Name = {Text = "10 Siege"},
   Task_127072_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_127072_Name = {Text = "3 Siege"},
   Task_127073_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_127073_Name = {Text = "6 Siege"},
   Task_127074_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_127074_Name = {Text = "1 Sieg"},
   Task_127094_Desc = {
-    Text = "Aurita Erleuchtung erreicht Psyche Surge 12"
+    Text = "Aurita Erwachen erreicht Persönlichkeitsvertiefung 12"
   },
   Task_127095_Desc = {
-    Text = "Genesis Ramona Erleuchtung erreicht Psyche Surge 12"
+    Text = "Ursprüngliche Ramona Erwachen erreicht Persönlichkeitsvertiefung 12"
   },
   Task_127096_Desc = {
-    Text = "Ramona Erleuchtung erreicht Psyche-Ansturm 12"
+    Text = "Ramona Erwachen erreicht Persönlichkeitsvertiefung 12"
   },
   Task_127097_Desc = {
-    Text = "Aigis Erleuchtung erreicht Psyche-Anstieg 12"
+    Text = "Aigis Erwachen erreicht Persönlichkeitsvertiefung 12"
   },
   Task_127098_Desc = {
-    Text = "Lotan Erleuchtung erreicht Psyche-Anstieg 12"
+    Text = "Lotan Erwachen erreicht Persönlichkeitsvertiefung 12"
   },
   Task_127099_Desc = {
-    Text = "Erica erleuchtet erreicht Psyche-Anstieg 12"
+    Text = "Erica Erwachen erreicht Persönlichkeitsvertiefung 12"
   },
   Task_127100_Desc = {
-    Text = "Puppe Erleuchtung erreicht Psyche Aufschwung 12"
+    Text = "Doll Erwachen erreicht Persönlichkeitsvertiefung 12"
   },
   Task_127101_Desc = {
-    Text = "Ogier Erleuchtung erreicht Psyche-Anstieg 12"
+    Text = "Ogier Erwachen erreicht Persönlichkeitsvertiefung 12"
   },
   Task_129511_Desc = {
     Text = "Beseitige jede Schwierigkeit auf Schwierig- oder Wahnsinnsmodus mit einem Team, das aus 3 Fleisch- und 1 Ultra-Erwecker besteht"
@@ -7351,7 +7313,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Phase 2: Besiege „ Heiliges Kind \" in beliebigem Modus"
   },
   Task_129895_Desc = {
-    Text = "Abschluss des Sondereinsatzprotokolls „Der Zug zum Qisui-Festival\""
+    Text = "Clear Special Ops \"Spring Festival Express\""
   },
   Task_129895_Name = {
     Text = "Im Knallen der Feuerwerkskörper wird ein Jahr verabschiedet"
@@ -7458,17 +7420,8 @@ Die Welt ist ihm nicht mehr wichtig.]]
   Task_130213_Desc = {
     Text = "Gewinne zweimal mit Chaoswachkörpern in „Umgekehrtes Neugeboren\""
   },
-  Task_130412_Desc = {
-    Text = "Erwirb Ursprung Ogier bei Erleuchtung 2"
-  },
-  Task_130412_Name = {
-    Text = "Erwirb Ursprung Ogier bei Erleuchtung 2"
-  },
-  Task_130412_UnlockCondDesc = {
-    Text = "Aktivität @Erwecker Ursprung Ogier Erleuchten Paket 2 Aktivität"
-  },
   Task_130413_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_130414_Desc = {
     Text = "Erhalte Saya bei der Erleuchtung 2"
@@ -7488,89 +7441,32 @@ Die Welt ist ihm nicht mehr wichtig.]]
   Task_130416_UnlockCondDesc = {
     Text = "Aktivität @Erwecker Sha Ye Erleuchten Paket 2 Aktivität"
   },
-  Task_130417_Desc = {
-    Text = "Erwirb Satogua bei Erwachen 2"
-  },
-  Task_130417_Name = {
-    Text = "Erwirb Satogua bei Erwachen 2"
-  },
-  Task_130417_UnlockCondDesc = {
-    Text = "Aktivität @Erweckungswesen Satogua Erleuchtungs-Geschenkpaket 2 Aktivität"
-  },
-  Task_130418_Desc = {
-    Text = "Erwirb Satogua bei Erleuchtung 6"
-  },
-  Task_130418_Name = {
-    Text = "Erwirb Satogua bei Erleuchtung 6"
-  },
-  Task_130418_UnlockCondDesc = {
-    Text = "Aktivität @Erweckungswesen Satogua Erleuchtungs-Geschenkpaket 2 Aktivität"
-  },
-  Task_130420_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_130421_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
   Task_130424_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_130425_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_130427_Desc = {
-    Text = "Erwirb Ursprung Ogier bei Erwachen 6"
-  },
-  Task_130427_Name = {
-    Text = "Erwirb Ursprung Ogier bei Erwachen 6"
-  },
-  Task_130427_UnlockCondDesc = {
-    Text = "Aktivität @Erwecker Ursprung Ogier Erleuchten Paket 2 Aktivität"
-  },
-  Task_130429_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_130440_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_130441_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_130442_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_130446_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_130447_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_130448_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_130459_Desc = {
-    Text = "Ursprung Ogier hat die Affinität von Stufe 10 erreicht"
-  },
-  Task_130460_Desc = {
-    Text = "Satogua hat die Synchro-Rate von Stufe 10 erreicht"
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_130461_Desc = {
     Text = "Saya erreicht die Affinität Stufe 10"
   },
   Task_130555_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_130555_Name = {Text = "3 Siege"},
   Task_130556_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_130556_Name = {Text = "10 Siege"},
   Task_130557_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_130557_Name = {Text = "1 Sieg"},
   Task_130558_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_130558_Name = {Text = "6 Siege"},
   Task_130950_Desc = {
@@ -7607,7 +7503,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Abschluss „Großer Strudel\" beliebiger Schwierigkeitsgrad"
   },
   Task_130960_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_130961_Desc = {
     Text = "Mosk und Meer·Abschluss"
@@ -7658,7 +7554,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mosk hat die Synchro-Rate von Stufe 10 erreicht"
   },
   Task_130976_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_130977_Desc = {
     Text = "Abschluss „Gefährten entdecken\" in beliebiger Schwierigkeit"
@@ -7673,7 +7569,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit einem Chaos-Reich-Erwecker im „Mosk und Meer\" einmal gewinnen"
   },
   Task_130981_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_130982_Desc = {
     Text = "Abgeschlossen von „Rückkehrweg\" im Wahnsinnsmodus"
@@ -7682,7 +7578,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit einem Ultra Reich Erwecker im „Mosk und Meer\" 2-mal gewinnen"
   },
   Task_130984_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_130985_Desc = {
     Text = "Abschluss von „Zeit des Aussegelns\" in beliebigem Modus"
@@ -7716,46 +7612,46 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Konjugierte Schicksalswege · Zeitlich begrenzt exklusiv"
   },
   Task_131371_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_131372_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "Insgesamt 30× geweckt"
   },
   Task_131373_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "Insgesamt 30× geweckt"
   },
   Task_131374_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_131375_Desc = {
     Text = "Schließe alle wöchentlichen Prüfungsaufgaben für 1 Woche ab"
   },
   Task_131376_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_131377_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_131378_Desc = {
     Text = "Schließe alle wöchentlichen Prüfungsaufgaben für 1 Woche ab"
   },
   Task_131379_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_131380_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_131381_Desc = {
     Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_131382_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_131383_Desc = {
     Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_131384_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_131385_Desc = {
     Text = "1x Ryker-Demo-Level abschließen"
@@ -8338,19 +8234,19 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Abgeschlossen Bewusstseinsdrift „Kronungstag\""
   },
   Task_132454_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_132454_Name = {Text = "10 Siege"},
   Task_132455_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_132455_Name = {Text = "3 Siege"},
   Task_132456_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_132456_Name = {Text = "6 Siege"},
   Task_132457_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_132457_Name = {Text = "1 Sieg"},
   Task_132689_Desc = {
@@ -8393,10 +8289,10 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Schließe eine beliebige Saisonquest ab"
   },
   Task_132914_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_132915_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_132916_Desc = {
     Text = "Abgeschlossen 1 Mal die Arachne-Testlevel"
@@ -8408,7 +8304,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_132919_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_132920_Desc = {
     Text = "Wöchentliche Aktivität erreicht 1000"
@@ -8423,7 +8319,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_132924_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_132928_Desc = {
     Text = "Alle oben genannten Aufgaben ausführen"
@@ -8438,7 +8334,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_132932_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "Vervollständige 20 Senden"
   },
   Task_132933_Desc = {
     Text = "Fusionskatastrophe Sperrzone Trainingspunkte erreicht 100"
@@ -8453,7 +8349,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Raffinierte Aktiv-Ionen erreichen 1000"
   },
   Task_133303_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_133304_Desc = {
     Text = "Raffinierte Aktiv-Ionen erreichen 1000"
@@ -8462,16 +8358,16 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Spiele insgesamt 300 Karten aus"
   },
   Task_133306_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_133307_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_133308_Desc = {
     Text = "Spiele insgesamt 300 Karten aus"
   },
   Task_133309_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_133310_Desc = {
     Text = "Gesamte Anmeldung 1 Tag"
@@ -8480,7 +8376,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Schließe eine beliebige Saisonmission ab"
   },
   Task_133312_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_133313_Desc = {
     Text = "Schließe 15 Sendungen ab"
@@ -8489,7 +8385,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Schließe eine beliebige Saisonmission ab"
   },
   Task_133315_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_133316_Desc = {
     Text = "Gesamte Anmeldung 1 Tag"
@@ -8504,7 +8400,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Freundliches Like"
   },
   Task_133941_Desc = {
-    Text = "Erschöpfen Sie 180 Menophin"
+    Text = "Verbrauche 180 Menophin"
   },
   Task_133941_Name = {
     Text = "Verbraucht Ausdauer"
@@ -8516,7 +8412,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Tägliche Probe"
   },
   Task_133944_Desc = {
-    Text = "Führen Sie 3 Aufträge aus"
+    Text = "Führe 3 Aufträge aus"
   },
   Task_133944_Name = {
     Text = "Delegation durchführen"
@@ -8528,7 +8424,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Bündnis Transkription"
   },
   Task_133946_Desc = {
-    Text = "Vollständige Transzendente Existenz einmal"
+    Text = "1 Mal transzendente Existenz abgeschlossen"
   },
   Task_133946_Name = {
     Text = "Wöchentlicher Boss"
@@ -8537,7 +8433,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Führe 20 Erweckungszeremonien durch"
   },
   Task_133947_Name = {
-    Text = "Ziehen Sie Karten"
+    Text = "Karten ziehen"
   },
   Task_133948_Desc = {
     Text = "Verbrauche 1500 Menophin"
@@ -8549,10 +8445,10 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Verbrauche 1.000.000 Rosenskript"
   },
   Task_133949_Name = {
-    Text = "Spendthrift"
+    Text = "Geld wie Heu ausgeben"
   },
   Task_134074_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_134074_Desc2 = {
     Text = "Abschluss des Ermittlungsereignisses „Schicksalsweber-Theater\""
@@ -8603,10 +8499,10 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Echo der Fügsamkeit II"
   },
   Task_134099_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_134099_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_134121_Desc = {
     Text = "Caraboo erreicht Persönlichkeitsvertiefung 12"
@@ -8623,14 +8519,8 @@ Die Welt ist ihm nicht mehr wichtig.]]
   Task_134125_Desc = {
     Text = "Shaye erreicht Persönlichkeitsvertiefung 12"
   },
-  Task_134126_Desc = {
-    Text = "Satogua erreicht Persönlichkeitsvertiefung 12"
-  },
   Task_134127_Desc = {
     Text = "Thais erreicht Persönlichkeitsvertiefung 12"
-  },
-  Task_134128_Desc = {
-    Text = "Schlafender Herr von Ursprung erreicht Persönlichkeitsvertiefung 12"
   },
   Task_134129_Desc = {
     Text = "Helot erreicht Persönlichkeitsvertiefung 12"
@@ -8765,58 +8655,58 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Miryam erreicht Persönlichkeitsvertiefung 12"
   },
   Task_134394_Desc = {
-    Text = "Kumulativer Login für 6 Tage"
+    Text = "Gesamte Anmeldung 6 Tage"
   },
   Task_134395_Desc = {
-    Text = "Logge dich insgesamt 10 Tage lang ein"
+    Text = "Gesamte Anmeldung 10 Tage"
   },
   Task_134396_Desc = {
-    Text = "Insgesamt 16 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 16 Tage"
   },
   Task_134397_Desc = {
-    Text = "Logge dich insgesamt 7 Tage lang ein"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_134398_Desc = {
-    Text = "Logge dich insgesamt 15 Tage lang ein"
+    Text = "Gesamte Anmeldung 15 Tage"
   },
   Task_134399_Desc = {
-    Text = "Insgesamt 9 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 9 Tage"
   },
   Task_134400_Desc = {
-    Text = "Logge dich insgesamt 4 Tage lang ein"
+    Text = "Gesamte Anmeldung 4 Tage"
   },
   Task_134401_Desc = {
-    Text = "14-tägliche kumulierte Anmeldung"
+    Text = "Gesamte Anmeldung 14 Tage"
   },
   Task_134402_Desc = {
-    Text = "Logge dich an insgesamt 5 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 5 Tage"
   },
   Task_134403_Desc = {
-    Text = "Kumulativer Login: 11 Tage"
+    Text = "Gesamte Anmeldung 11 Tage"
   },
   Task_134404_Desc = {
-    Text = "Kumulativer Login: 13 Tage"
+    Text = "Gesamte Anmeldung 13 Tage"
   },
   Task_134405_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_134406_Desc = {
-    Text = "Logge dich insgesamt 2 Tage lang ein"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_134407_Desc = {
-    Text = "Logge dich an insgesamt 3 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 3 Tage"
   },
   Task_134408_Desc = {
-    Text = "Logge dich insgesamt 8 Tage lang ein"
+    Text = "Gesamte Anmeldung 8 Tage"
   },
   Task_134409_Desc = {
-    Text = "Kumulativer Login: 12 Tage"
+    Text = "Gesamte Anmeldung 12 Tage"
   },
   Task_135038_Desc = {
-    Text = "Logge dich ins Spiel ein"
+    Text = "Spiel anmelden"
   },
   Task_135038_Name = {
-    Text = "Logge dich ins Spiel ein"
+    Text = "Spiel anmelden"
   },
   Task_137649_Desc = {
     Text = "Spiele in dieser Saison 150 Karten aus"
@@ -8825,7 +8715,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Spiele in dieser Saison 150 Karten aus"
   },
   Task_138583_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_138584_Desc = {
     Text = "Schließe eine beliebige Saisonmission ab"
@@ -8834,16 +8724,16 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Spiele insgesamt 300 Karten aus"
   },
   Task_138586_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_138587_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_138588_Desc = {
     Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_138589_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_138590_Desc = {
     Text = "Schließe 15 Sendungen ab"
@@ -8852,7 +8742,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Spiele insgesamt 300 Karten aus"
   },
   Task_138592_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_138593_Desc = {
     Text = "Raffinierte Aktiv-Ionen erreichen 1000"
@@ -8870,7 +8760,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Schließe 15 Sendungen ab"
   },
   Task_138598_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_138762_Desc = {
     Text = "Besiege nach dem Erleiden von „Elegie jenseits des Schicksals\" die „Netz der Verratenen\" Nevreya."
@@ -9014,10 +8904,10 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Kumulative Extraktion von 20000 Silberprimus"
   },
   Task_140191_Desc = {
-    Text = "10000 Silber Prime ansammeln"
+    Text = "Kumulative Extraktion von 10000 Silberprimus"
   },
   Task_140192_Desc = {
-    Text = "30000 Silber Prime ansammeln"
+    Text = "Kumulative Extraktion von 30000 Silberprimus"
   },
   Task_140306_Desc = {
     Text = "Multiversen-Link „vergessene Liebe Samen\" Abgeschlossen: Schwierig"
@@ -9035,7 +8925,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Spiele insgesamt 200 Karten aus"
   },
   Task_140464_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "Vervollständige 20 Senden"
   },
   Task_140465_Desc = {
     Text = "Gesamte Anmeldung 1 Tag"
@@ -9065,19 +8955,19 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "„Met und Myrrhe\" in beliebigem Schwierigkeitsgrad abschließen"
   },
   Task_141316_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_141317_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_141318_Desc = {
     Text = "„Selbstgespräch\" in beliebigem Schwierigkeitsgrad abschließen"
   },
   Task_141319_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_141320_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_141321_Desc = {
     Text = "Mit einem Fleisch-Reich-Erwecker in „Die Jagd des Hohen Hauses\" 2 Mal gewonnen"
@@ -9194,7 +9084,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Schließe eine beliebige Saisonmission ab"
   },
   Task_141513_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_141514_Desc = {
     Text = "Schließe 15 Sendungen ab"
@@ -9206,28 +9096,28 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_141517_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_141518_Desc = {
     Text = "Schließe eine beliebige Saisonmission ab"
   },
   Task_141519_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_141520_Desc = {
     Text = "Raffinierte Aktiv-Ionen erreichen 1000"
   },
   Task_141521_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_141522_Desc = {
     Text = "Spiele insgesamt 300 Karten aus"
   },
   Task_141523_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_141524_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_141525_Desc = {
     Text = "Raffinierte Aktiv-Ionen erreichen 1000"
@@ -9257,13 +9147,13 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "„Apfel“ auf beliebigem Schwierigkeitsgrad abschließen"
   },
   Task_141806_Desc = {
-    Text = "Jede Schwierigkeit von \"Spiegel\" beseitigen"
+    Text = "Abschluss von „Spiegel\" in beliebigem Modus"
   },
   Task_141807_Desc = {
     Text = "„Schlüssel“ auf beliebigem Schwierigkeitsgrad abschließen"
   },
   Task_141808_Desc = {
-    Text = "Vollständig \"Spiegel\" im Wahnsinn-Schwierigkeitsgrad"
+    Text = "Abschluss von „Spiegel\" im Wahnsinnsmodus"
   },
   Task_141809_Desc = {
     Text = "Schließe „Krone“ im Wahnsinnsmodus ab"
@@ -9287,7 +9177,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit Fleisch-Erwachungskörpern einmal in „Umapatis Schätze“ gewinnen"
   },
   Task_141816_Desc = {
-    Text = "Jede Schwierigkeit von \"Spiegel\" beseitigen"
+    Text = "Abschluss von „Spiegel\" in beliebigem Modus"
   },
   Task_141817_Desc = {
     Text = "Schließe „Feder“ im Wahnsinnsmodus ab"
@@ -9338,13 +9228,13 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Handynummer oder E-Mail-Adresse im „Benutzercenter – Profil vervollständigen\" verknüpfen"
   },
   Task_143320_Desc = {
-    Text = "Schließe die Bewusstseinsdrift „Ebwynnos Evermore\" auf Schwierig ab"
+    Text = "Clear Psyche Deepdive \"Ebwynnos Evermore\": Hard"
   },
   Task_143320_Name = {
     Text = "Eine kühle Sommernacht · Schwierig"
   },
   Task_143321_Desc = {
-    Text = "Schließe die Bewusstseinsdrift „Ebwynnos Evermore\" ab"
+    Text = "Bewusstseinsdrift „Ebwynnos Immerdar“ abgeschlossen"
   },
   Task_143321_Name = {
     Text = "Eine kühle Sommernacht"
@@ -9364,112 +9254,85 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "In Ebwynnos bleiben"
   },
   Task_144311_Desc = {
-    Text = "Verdiene 250/500/750/1000 Punkte, wenn 1/2/3/4 wöchentlich verstärkte Erwecker eingesetzt werden. (Aktuell: {s1})"
+    Text = "Erhalte 250/500/750/1000 Pkt., wenn 1/2/3/4 wöchentlich verstärkte Erwecker eingesetzt werden. (Aktuell: {s1})"
   },
   Task_144311_Name = {
-    Text = "Ruf der Tiefe<size=20><color=#747474>Beim Einsatz von 1/2/3/4 verstärkten Erweckern im Kampf erhältst du 250 / 500 / 750 / 1000 Punkte </color></size>"
+    Text = "Abyssbeschwörung<size=20><color=#747474>Wenn 1/2/3/4 verstärkte Erwecker eingesetzt werden, erhalte 250 / 500 / 750 / 1000 Punkte </color></size>"
   },
   Task_144312_Desc = {
     Text = "Abgeschlossen Bewusstseinsdrift“Temporärer Text“"
   },
   Task_144313_Desc = {
-    Text = "Umgekehrtes Neugeboren·Abschluss"
+    Text = "Suche nach dem Heiligen Gral·Abschluss"
   },
   Task_144314_Desc = {
-    Text = "Abgeschlossen „Neurotrauma\" im Wahnsinnsmodus"
-  },
-  Task_144315_Desc = {
-    Text = "Gewinne einmal mit Tiefseewachkörpern in „Umgekehrtes Neugeboren\""
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_144316_Desc = {
-    Text = "Abgeschlossen „Schlummertrunk\" im Wahnsinnsmodus"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_144317_Desc = {
-    Text = "Abgeschlossen „Schlummertrunk\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144318_Desc = {
-    Text = "Umgekehrtes Neugeboren: Reich"
+    Text = "Suche nach dem Heiligen Gral·Reich"
   },
   Task_144319_Desc = {
-    Text = "Schließe „Krankenhaus\" auf einem beliebigen Schwierigkeitsgrad ab"
-  },
-  Task_144320_Desc = {
-    Text = "Gewinne zweimal mit Tiefseewachkörpern in „Umgekehrtes Neugeboren\""
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144321_Desc = {
-    Text = "Abgeschlossen „Esstisch\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144322_Desc = {
-    Text = "Abgeschlossen „Esstisch\" im Wahnsinnsmodus"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_144323_Desc = {
-    Text = "Schließe „Unser Zuhause\" auf einem beliebigen Schwierigkeitsgrad ab"
-  },
-  Task_144324_Desc = {
-    Text = "Gewinne einmal mit Hyperdimensionaler Erwachungsbodys in „Umgekehrtes Neugeboren\""
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144325_Desc = {
-    Text = "Abgeschlossen „Der Brunnen\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144326_Desc = {
-    Text = "Schließe „Unser Zuhause\" auf einem beliebigen Schwierigkeitsgrad ab"
-  },
-  Task_144327_Desc = {
-    Text = "Gewinne zweimal mit Chaoswachkörpern in „Umgekehrtes Neugeboren\""
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144328_Desc = {
-    Text = "Schließe „Krankenhaus\" auf einem beliebigen Schwierigkeitsgrad ab"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144329_Desc = {
-    Text = "Abgeschlossen „Der Brunnen\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144330_Desc = {
-    Text = "Abgeschlossen „In der Schule\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144331_Desc = {
-    Text = "Abgeschlossen „Neurotrauma\" in beliebigem Schwierigkeitsgrad"
-  },
-  Task_144332_Desc = {
-    Text = "Schließe alle Erfolge von „Umgekehrtes Neugeboren·Abschluss\" ab"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144333_Desc = {
-    Text = "Abgeschlossen „Esstisch\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144334_Desc = {
-    Text = "Abgeschlossen „In der Schule\" im Wahnsinnsmodus"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_144335_Desc = {
-    Text = "Schließe „Unser Zuhause\" im Wahnsinnsmodus ab"
-  },
-  Task_144336_Desc = {
-    Text = "Gewinne einmal mit Fleisch-Erwachungskörpern in „Umgekehrtes Neugeboren\""
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_144337_Desc = {
-    Text = "Abgeschlossen „Neurotrauma\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144338_Desc = {
-    Text = "Abgeschlossen „In der Schule\" in beliebigem Schwierigkeitsgrad"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144339_Desc = {
-    Text = "Abgeschlossen „Schlummertrunk\" in beliebigem Schwierigkeitsgrad"
-  },
-  Task_144340_Desc = {
-    Text = "Gewinne zweimal mit Fleisch-Erwachungskörpern in „Umgekehrtes Neugeboren\""
-  },
-  Task_144341_Desc = {
-    Text = "Gewinne einmal mit Chaoswachkörpern in „Umgekehrtes Neugeboren\""
-  },
-  Task_144342_Desc = {
-    Text = "Gewinne zweimal mit Hyperdimensionaler Erwachungsbodys in „Umgekehrtes Neugeboren\""
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_144343_Desc = {
-    Text = "Umgekehrtes Neugeboren·Wahnsinn"
+    Text = "Suche nach dem Heiligen Gral·Wahnsinn"
   },
   Task_144344_Desc = {
-    Text = "Abgeschlossen „Der Brunnen\" im Wahnsinnsmodus"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_144345_Desc = {
-    Text = "Schließe „Krankenhaus\" im Wahnsinnsmodus ab"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_144360_Desc = {
     Text = "Spiele insgesamt 300 Karten aus"
@@ -9478,7 +9341,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Schließe eine beliebige Saisonmission ab"
   },
   Task_144362_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_144363_Desc = {
     Text = "Schließe 15 Sendungen ab"
@@ -9487,10 +9350,10 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Raffinierte Aktiv-Ionen erreichen 1000"
   },
   Task_144365_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_144366_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_144367_Desc = {
     Text = "Gesamte Anmeldung 1 Tag"
@@ -9508,19 +9371,19 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Raffinierte Aktiv-Ionen erreichen 1000"
   },
   Task_144372_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_144373_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_144374_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_144375_Desc = {
     Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_145388_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_145389_Desc = {
     Text = "Gewinne mit Tiefseewachkörpern zweimal in „Gier und Blutdurst\""
@@ -9550,7 +9413,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Event @ Erweckter Körper Lotan: Cetarchon Erweckungs-Paket 2 Event"
   },
   Task_145397_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_145398_Desc = {
     Text = "Lotan: Cetarchons Synchro-Rate erreicht Level 10"
@@ -9577,10 +9440,10 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Gewinne mit Chaoswachkörpern zweimal in „Gier und Blutdurst\""
   },
   Task_145406_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_145408_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_145409_Desc = {
     Text = "Schließe „Krone der Begierde\" in einem beliebigen Schwierigkeitsgrad ab"
@@ -9640,217 +9503,94 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "„Halle des Gemetzels\" auf beliebigem Schwierigkeitsgrad abschließen"
   },
   Task_145479_Desc = {
-    Text = "Schließe die Bewusstseinsdrift „Bis der Cetus fällt\" ab"
+    Text = "Bewusstseinsdrift „Bis der Cetus fällt“ abgeschlossen"
   },
   Task_145479_Name = {
     Text = "Ich bin der Sturm"
-  },
-  Task_145576_Desc = {
-    Text = "Vorübergehender Text · Zeitlich begrenzte Exklusivität"
   },
   Task_145578_Desc = {
     Text = "Tausend Wünsche: Begrenzt Exklusiv"
   },
   Task_146542_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146543_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146544_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146545_Desc = {
-    Text = "Sternekapitel Kapitel 6-8 abgeschlossen"
+    Text = "Sternekapitel: Kapitel 6-9 abgeschlossen"
   },
   Task_146546_Desc = {
-    Text = "Sternekapitel Kapitel 6 „Wenn der Berg speist“·Schwierig abgeschlossen"
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ auf dem Schwierigkeitsgrad „Schwierig“ ab"
   },
   Task_146547_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146548_Desc = {
-    Text = "Sternekapitel Kapitel 6 „Wenn der Berg speist“·Schwierig abgeschlossen"
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ auf dem Schwierigkeitsgrad „Schwierig“ ab"
   },
   Task_146549_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146550_Desc = {
-    Text = "Sternekapitel Kapitel 6-8 abgeschlossen"
+    Text = "Sternekapitel: Kapitel 6-9 abgeschlossen"
   },
   Task_146552_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146553_Desc = {
-    Text = "Sternekapitel Kapitel 6 „Wenn der Berg speist“ abgeschlossen"
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
   },
   Task_146554_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146555_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146556_Desc = {
-    Text = "Sternekapitel Kapitel 6 6-5 Schwierig Abgeschlossen"
+    Text = "Sternekapitel: Kapitel 6-5 Schwierig abgeschlossen"
   },
   Task_146557_Desc = {
-    Text = "Sternekapitel Kapitel 6 6-5 Schwierig Abgeschlossen"
+    Text = "Sternekapitel: Kapitel 6-5 Schwierig abgeschlossen"
   },
   Task_146558_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146559_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_146560_Desc = {
-    Text = "Sternekapitel Kapitel 6 „Wenn der Berg speist“ abgeschlossen"
-  },
-  Task_146801_Desc = {
-    Text = "Einsatz des Tiefseereich Erwachers gewann 1 Mal in \"Vorübergehender Text\""
-  },
-  Task_146802_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146803_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
-  },
-  Task_146804_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146805_Desc = {
-    Text = "Einsatz des Caro-Reich Erwachers gewann 2 Mal in \"Vorübergehender Text\""
-  },
-  Task_146806_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146807_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146808_Desc = {
-    Text = "Abgeschlossen Bewusstseinsdrift „Fünf-Tage-Gespräch“"
-  },
-  Task_146809_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146810_Desc = {
-    Text = "Einsatz des Tiefseereich Erwachers gewann 2 Mal in \"Vorübergehender Text\""
-  },
-  Task_146811_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146812_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146813_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146814_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146815_Desc = {
-    Text = "Einsatz des Chaos-Reich Erwachers gewann 1 Mal in \"Vorübergehender Text\""
-  },
-  Task_146816_Desc = {
-    Text = "Einsatz des Ultra-Reich Erwachers gewann 1 Mal in \"Vorübergehender Text\""
-  },
-  Task_146817_Desc = {
-    Text = "Temporärer Text · Abschluss"
-  },
-  Task_146818_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146819_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146820_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146821_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
-  },
-  Task_146822_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
-  },
-  Task_146823_Desc = {
-    Text = "Temporärer Text · Reich"
-  },
-  Task_146824_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
-  },
-  Task_146825_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
-  },
-  Task_146826_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146827_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146828_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
-  },
-  Task_146829_Desc = {
-    Text = "Einsatz des Chaos-Reich Erwachers gewann 2 Mal in \"Vorübergehender Text\""
-  },
-  Task_146830_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
-  },
-  Task_146831_Desc = {
-    Text = "Einsatz des Ultra-Reich Erwachers gewann 2 Mal in \"Vorübergehender Text\""
-  },
-  Task_146832_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146833_Desc = {
-    Text = "Einsatz des Caro-Reich Erwachers gewann 1 Mal in \"Vorübergehender Text\""
-  },
-  Task_146834_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146835_Desc = {
-    Text = "Temporärer Text·Wahnsinn"
-  },
-  Task_146836_Desc = {
-    Text = "Vollständig alle Erfolge von \"Temporärer Text · Klärung\""
-  },
-  Task_146837_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
-  },
-  Task_146838_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
-  },
-  Task_146839_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
-  },
-  Task_146840_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Schließe Ermittlungseinsatz Teil 2, Kapitel 6 „Wenn der Berg speist“ ab"
   },
   Task_147442_Desc = {
-    Text = "Einsatz des Caro-Reich Erwachers gewann 2 Mal in \"Vorübergehender Text\""
+    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im „Temporärer Text\" 2-mal gewinnen"
   },
   Task_147443_Desc = {
     Text = "Synchro-Rate von Tinct: Vespera erreicht Level 10"
   },
   Task_147444_Desc = {
-    Text = "Einsatz des Tiefseereich Erwachers gewann 1 Mal in \"Vorübergehender Text\""
+    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Temporärer Text\" 1 Mal gewinnen"
   },
   Task_147450_Desc = {
     Text = "Abgeschlossen Bewusstseinsdrift“Temporärer Text“"
   },
   Task_147451_Desc = {
-    Text = "Einsatz des Ultra-Reich Erwachers gewann 1 Mal in \"Vorübergehender Text\""
+    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im „Temporärer Text\" einmal gewinnen"
   },
   Task_147452_Desc = {
-    Text = "Einsatz des Chaos-Reich Erwachers gewann 1 Mal in \"Vorübergehender Text\""
+    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im „Temporärer Text\" einmal gewinnen"
   },
   Task_147453_Desc = {
-    Text = "Einsatz des Tiefseereich Erwachers gewann 2 Mal in \"Vorübergehender Text\""
+    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Temporärer Text\" zweimal gewinnen"
   },
   Task_147454_Desc = {
-    Text = "Einsatz des Caro-Reich Erwachers gewann 1 Mal in \"Vorübergehender Text\""
+    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im „Temporärer Text\" einmal gewinnen"
   },
   Task_147456_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_147458_Desc = {
     Text = "Erwachen 2 beim Erhalten von Tinct: Vespera"
@@ -9862,13 +9602,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Aktivität@Erwecker Tinct: Vespera Erweckungspaket 2 Aktivität"
   },
   Task_147461_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_147464_Desc = {
-    Text = "Schließe das Wandern „Vorübergehender Text“ ab"
-  },
-  Task_147464_Name = {
-    Text = "Temporärer Text"
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_147465_Desc = {
     Text = "Erwachen 6 beim Erhalten von Tinct: Vespera"
@@ -9883,156 +9617,122 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Tinct: Vespera erreicht Persönlichkeitsvertiefung 12"
   },
   Task_147472_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_147474_Desc = {
-    Text = "Einsatz des Chaos-Reich Erwachers gewann 2 Mal in \"Vorübergehender Text\""
+    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im „Temporärer Text\" zweimal gewinnen"
   },
   Task_147475_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_147476_Desc = {
-    Text = "Vollständig alle Erfolge von \"Temporärer Text · Klärung\""
-  },
-  Task_147478_Desc = {
-    Text = "Bewusstseinsdrift „Vorübergehender Text“ auf Schwierig-Schwierigkeitsgrad abschließen"
-  },
-  Task_147478_Name = {
-    Text = "Temporärer Text·Hart"
+    Text = "Alle Erfolge von „Vorübergehender Text · Abschlossen\" abschließen"
   },
   Task_147483_Desc = {
-    Text = "Einsatz des Ultra-Reich Erwachers gewann 2 Mal in \"Vorübergehender Text\""
+    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im „Temporärer Text\" zweimal gewinnen"
   },
   Task_147552_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147553_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147554_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147555_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147556_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_147557_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147558_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147559_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147560_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_147561_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147562_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_147563_Desc = {
-    Text = "Temporärer Text·Wahnsinn"
+    Text = "Vorübergehender Text·Wahnsinn"
   },
   Task_147564_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147565_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147566_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147567_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_147568_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_147569_Desc = {
-    Text = "Temporärer Text · Reich"
+    Text = "Vorübergehender Text·Reich"
   },
   Task_147570_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147571_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147572_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_147573_Desc = {
-    Text = "Vollständig den \"Temporären Text\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
   },
   Task_147574_Desc = {
-    Text = "Temporärer Text · Abschluss"
+    Text = "Vorübergehender Text·Abschluss"
   },
   Task_147575_Desc = {
-    Text = "Vollständig \"Temporärer Text\" bei beliebigem Schwierigkeitsgrad abschließen"
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
   },
   Task_147676_Desc = {
-    Text = "Spielerlevel erreicht Level 2"
+    Text = "Steige zum ersten Mal im Schutzherr-Level auf"
   },
   Task_147676_Name = {
-    Text = "(Verpackung ausstehend)"
+    Text = "Die erste Lektion"
   },
   Task_147677_Desc = {
-    Text = "1 Erwecker auf Level 10 besitzen"
+    Text = "Steige zum ersten Mal im Erwecker-Level auf"
   },
   Task_147677_Name = {
-    Text = "(Verpackung ausstehend)"
+    Text = "Geister nehmen Gestalt an"
   },
   Task_147678_Desc = {
     Text = "Ermittlungsereignis „Einschulungstag“ abschließen"
   },
   Task_147678_Name = {
-    Text = "(Verpackung ausstehend)"
+    Text = "Eine lange Nacht steht bevor"
   },
   Task_147679_Desc = {
-    Text = "5 Erwecker besitzen"
+    Text = "Führe zum ersten Mal eine Erweckung durch"
   },
   Task_147679_Name = {
-    Text = "(Verpackung ausstehend)"
+    Text = "Aus dem Jenseits"
   },
-  Task_147894_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147894_Name = {Text = "Ziel"},
   Task_147895_Desc = {
     Text = "Schließe die Haupthandlung „Wenn der Berg speist“ im Schwierig-Modus ab"
   },
   Task_147895_Name = {
     Text = "Ruhe auf 8.840 Metern: Schwierig"
   },
-  Task_147896_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147896_Name = {Text = "Ziel"},
-  Task_147897_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147897_Name = {Text = "Ziel"},
-  Task_147898_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147898_Name = {Text = "Ziel"},
-  Task_147899_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147899_Name = {Text = "Ziel"},
-  Task_147900_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147900_Name = {Text = "Ziel"},
-  Task_147901_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147901_Name = {Text = "Ziel"},
   Task_147902_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 9 Mal Resonanz erzeugt"
   },
@@ -10042,14 +9742,6 @@ Die Welt ist ihm nicht mehr wichtig.]]
   Task_147902_Name2 = {
     Text = "Siebenfältiger Ritus der Arglosen IV"
   },
-  Task_147903_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147903_Name = {Text = "Ziel"},
-  Task_147904_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147904_Name = {Text = "Ziel"},
   Task_147905_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 3 Mal Resonanz erzeugt"
   },
@@ -10060,7 +9752,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Siebenfältiger Ritus der Arglosen"
   },
   Task_147906_Desc = {
-    Text = "In der Untersuchung Veranstaltung \"@1@2\" 7 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 7 Mal Resonanz erzeugt"
   },
   Task_147906_Desc2 = {
     Text = "9-mal in der Handlung „Wenn der Berg speist“ resonieren"
@@ -10078,7 +9770,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Siebenfältiger Ritus der Arglosen II"
   },
   Task_147908_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_147908_Desc2 = {
     Text = "Schließe die Haupthandlung „Wenn der Berg speist“ ab"
@@ -10086,25 +9778,17 @@ Die Welt ist ihm nicht mehr wichtig.]]
   Task_147908_Name2 = {
     Text = "Ruhe auf 8.840 Metern"
   },
-  Task_147909_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147909_Name = {Text = "Ziel"},
-  Task_147910_Desc = {
-    Text = "Temporärer Text"
-  },
-  Task_147910_Name = {Text = "Ziel"},
   Task_148121_Desc = {
     Text = "Schließe 15 Sendungen ab"
   },
   Task_148122_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_148123_Desc = {
     Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_148124_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_148125_Desc = {
     Text = "Gesamte Anmeldung 1 Tag"
@@ -10116,22 +9800,22 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Schließe eine beliebige Saisonmission ab"
   },
   Task_148128_Desc = {
-    Text = "Regionaler D-Effekt Spezialtraining erreicht 100"
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_148129_Desc = {
-    Text = "30 Mal erwachen"
+    Text = "30 Mal erwecken"
   },
   Task_148130_Desc = {
     Text = "Schließe 15 Sendungen ab"
   },
   Task_148131_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_148132_Desc = {
     Text = "Raffinierte Aktiv-Ionen erreichen 1000"
   },
   Task_148133_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_148134_Desc = {
     Text = "Spiele insgesamt 300 Karten aus"
@@ -10142,1953 +9826,2729 @@ Die Welt ist ihm nicht mehr wichtig.]]
   Task_148136_Desc = {
     Text = "Spiele insgesamt 300 Karten aus"
   },
-  Task_148489_Desc = {
-    Text = "Schließe Bewusstseinsdrift „Fünf-Tage-Gespräch“ ab"
+  Task_148901_Desc = {
+    Text = "Mit einem Ultra-Reich-Erwecker im „Suche nach dem Heiligen Gral\" 1 Mal gewinnen"
   },
-  Task_148489_Name = {
-    Text = "Triumph der Heimatlosen"
+  Task_148903_Desc = {
+    Text = "„Rückkehr ins Licht\" im Wahnsinnsmodus abschließen"
   },
-  Task_148490_Desc = {
-    Text = "Schließe Bewusstseinsdrift „Fünf-Tage-Gespräch“ im Schwierig-Modus ab"
+  Task_148904_Desc = {
+    Text = "„Der unsichtbare Ritter\" auf beliebigem Schwierigkeitsgrad abschließen"
   },
-  Task_148490_Name = {
-    Text = "Triumph der Heimatlosen·Schwierig"
+  Task_148905_Desc = {
+    Text = "„Am Ende des Ödlands\" auf beliebigem Schwierigkeitsgrad abschließen"
   },
-  Task_149335_Desc = {
-    Text = "Drachentöter"
+  Task_148906_Desc = {
+    Text = "Mit einem Caro-Reich-Erwecker im „Suche nach dem Heiligen Gral\" 1 Mal gewinnen"
   },
-  Task_149335_Name = {Text = "Ziel"},
+  Task_148907_Desc = {
+    Text = "„Die versäumte Verabredung\" im Wahnsinnsmodus abschließen"
+  },
+  Task_148908_Desc = {
+    Text = "„Der unsichtbare Ritter\" im Wahnsinnsmodus abschließen"
+  },
+  Task_148909_Desc = {
+    Text = "„Verlockung des Dämonenschattens\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148910_Desc = {
+    Text = "„Am Ende des Ödlands\" im Wahnsinnsmodus abschließen"
+  },
+  Task_148911_Desc = {
+    Text = "„Ausgebleichte Knochen der Schlacht\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148912_Desc = {
+    Text = "„Gefährlicher Sitzplatz\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148913_Desc = {
+    Text = "„Ausgebleichte Knochen der Schlacht\" im Wahnsinnsmodus abschließen"
+  },
+  Task_148914_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_148915_Desc = {
+    Text = "„Der dunkle Turm\" im Wahnsinnsmodus abschließen"
+  },
+  Task_148916_Desc = {
+    Text = "Die Synchro-Rate von Ogier: Eidgebunden erreicht Level 10"
+  },
+  Task_148917_Desc = {
+    Text = "„Der dunkle Turm\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148918_Desc = {
+    Text = "„Pilgerfahrt zum Groll\" im Wahnsinnsmodus abschließen"
+  },
+  Task_148919_Desc = {
+    Text = "Mit einem Aequor-Reich-Erwecker im „Suche nach dem Heiligen Gral\" 2 Mal gewinnen"
+  },
+  Task_148920_Desc = {
+    Text = "„Pilgerfahrt zum Groll\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148921_Desc = {
+    Text = "„Am Ende des Ödlands\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148922_Desc = {
+    Text = "„Die versäumte Verabredung\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148923_Desc = {
+    Text = "Suche nach dem Heiligen Gral·Wahnsinn"
+  },
+  Task_148924_Desc = {
+    Text = "Erwachen 2 beim Erhalt von Eidbrecher·Ogier"
+  },
+  Task_148924_Name = {
+    Text = "Erwachen 2 beim Erhalt von Eidbrecher·Ogier"
+  },
+  Task_148924_UnlockCondDesc = {
+    Text = "Event@Erwecker Eidbrecher·Ogier Erwachenspaket 2 Event"
+  },
+  Task_148926_Desc = {
+    Text = "„Verlockung des Dämonenschattens\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148927_Desc = {
+    Text = "Alle Erfolge von „Suche nach dem Heiligen Gral·Abschluss\" erlangen"
+  },
+  Task_148928_Desc = {
+    Text = "Suche nach dem Heiligen Gral·Abschluss"
+  },
+  Task_148929_Desc = {
+    Text = "„Ausgebleichte Knochen der Schlacht\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148930_Desc = {
+    Text = "Mit einem Ultra-Reich-Erwecker im „Suche nach dem Heiligen Gral\" 2 Mal gewinnen"
+  },
+  Task_148931_Desc = {
+    Text = "„Gefährlicher Sitzplatz\" im Wahnsinnsmodus abschließen"
+  },
+  Task_148933_Desc = {
+    Text = "Mit einem Aequor-Reich-Erwecker im „Suche nach dem Heiligen Gral\" 1 Mal gewinnen"
+  },
+  Task_148934_Desc = {
+    Text = "„Rückkehr ins Licht\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148935_Desc = {
+    Text = "„Die versäumte Verabredung\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148936_Desc = {
+    Text = "„Rückkehr ins Licht\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148937_Desc = {
+    Text = "„Gefährlicher Sitzplatz\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148938_Desc = {
+    Text = "Mit einem Chaos-Reich-Erwecker im „Suche nach dem Heiligen Gral\" 1 Mal gewinnen"
+  },
+  Task_148939_Desc = {
+    Text = "Mit einem Caro-Reich-Erwecker im „Suche nach dem Heiligen Gral\" 2 Mal gewinnen"
+  },
+  Task_148940_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_148941_Desc = {
+    Text = "„Verlockung des Dämonenschattens\" im Wahnsinnsmodus abschließen"
+  },
+  Task_148942_Desc = {
+    Text = "Abgeschlossen Bewusstseinsdrift „Fünf-Tage-Gespräch“"
+  },
+  Task_148943_Desc = {
+    Text = "Suche nach dem Heiligen Gral·Reich"
+  },
+  Task_148944_Desc = {
+    Text = "„Der dunkle Turm\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148945_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_148946_Desc = {
+    Text = "„Pilgerfahrt zum Groll\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_148947_Desc = {
+    Text = "Erwachen 6 beim Erhalt von Eidbrecher·Ogier"
+  },
+  Task_148947_Name = {
+    Text = "Erwachen 6 beim Erhalt von Eidbrecher·Ogier"
+  },
+  Task_148947_UnlockCondDesc = {
+    Text = "Event@Erwecker Eidbrecher·Ogier Erwachenspaket 2 Event"
+  },
+  Task_148948_Desc = {
+    Text = "Mit einem Chaos-Reich-Erwecker im „Suche nach dem Heiligen Gral\" 2 Mal gewinnen"
+  },
+  Task_148949_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_148950_Desc = {
+    Text = "„Der unsichtbare Ritter\" auf beliebigem Schwierigkeitsgrad abschließen"
+  },
   Task_149989_Desc = {
     Text = "Sternekapitel 6-1 abgeschlossen"
   },
   Task_149990_Desc = {
-    Text = "Ursprung Ogier erreicht Persönlichkeitsvertiefung 12"
+    Text = "Ogier: Eidgebunden erreicht Psyche Surge 12"
+  },
+  Task_150430_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150430_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150431_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150431_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150432_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150432_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150433_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150433_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150434_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150434_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150435_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150435_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150436_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150436_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150437_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150437_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150438_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150438_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150439_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150439_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_150525_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_150526_Desc = {
+    Text = "LP bei Abschluss nicht unter 60 %"
+  },
+  Task_150612_Desc = {
+    Text = "Besiege den „Wurm des Berges“ innerhalb von 15 Runden, während sich alle seine Schätze in einem schwer beschädigten Zustand befinden."
+  },
+  Task_150612_Name = {
+    Text = "Siebensternenausrichtung·Verborgen"
+  },
+  Task_150931_Name = {
+    Text = "Neu abgeschlossen: Eidbrecher·Ogier Nebenschauplätze Normal 5"
+  },
+  Task_151264_Desc = {
+    Text = "30 Mal erwecken"
+  },
+  Task_151265_Desc = {
+    Text = "Gesamte Anmeldung 1 Tag"
+  },
+  Task_151266_Desc = {
+    Text = "Spiele insgesamt 300 Karten aus"
+  },
+  Task_151267_Desc = {
+    Text = "30 Mal erwecken"
+  },
+  Task_151268_Desc = {
+    Text = "Verwende 3 Unterstützungsaktionen"
+  },
+  Task_151269_Desc = {
+    Text = "Schließe 15 Sendungen ab"
+  },
+  Task_151270_Desc = {
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
+  },
+  Task_151271_Desc = {
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
+  },
+  Task_151272_Desc = {
+    Text = "Verwende 3 Unterstützungsaktionen"
+  },
+  Task_151273_Desc = {
+    Text = "Schließe eine beliebige Saisonmission ab"
+  },
+  Task_151274_Desc = {
+    Text = "Raffinierte Aktiv-Ionen erreichen 1000"
+  },
+  Task_151275_Desc = {
+    Text = "Schließe 15 Sendungen ab"
+  },
+  Task_151276_Desc = {
+    Text = "Gesamte Anmeldung 1 Tag"
+  },
+  Task_151277_Desc = {
+    Text = "Raffinierte Aktiv-Ionen erreichen 1000"
+  },
+  Task_151278_Desc = {
+    Text = "Schließe eine beliebige Saisonmission ab"
+  },
+  Task_151279_Desc = {
+    Text = "Spiele insgesamt 300 Karten aus"
+  },
+  Task_151306_Desc = {
+    Text = "Heimliche Hexenstunde: Limitiert exklusiv"
+  },
+  Task_151307_Desc = {
+    Text = "Heimliche Hexenstunde VII"
+  },
+  Task_151308_Desc = {
+    Text = "Heimliche Hexenstunde II"
+  },
+  Task_151309_Desc = {
+    Text = "Heimliche Hexenstunde III"
+  },
+  Task_151311_Desc = {
+    Text = "Heimliche Hexenstunde I"
+  },
+  Task_151313_Desc = {
+    Text = "Heimliche Hexenstunde VI"
+  },
+  Task_151315_Desc = {
+    Text = "Heimliche Hexenstunde V"
+  },
+  Task_151318_Desc = {
+    Text = "Heimliche Hexenstunde IV"
+  },
+  Task_151321_Desc = {
+    Text = "Heimliche Hexenstunde: Gratis"
+  },
+  Task_151358_Desc = {
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
+  },
+  Task_151469_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151469_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151470_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151470_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151471_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151471_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151472_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151472_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151473_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151473_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151474_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151474_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151475_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151475_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151476_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151476_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151477_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151477_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151478_Desc = {
+    Text = "Kein Notfallwissen aktiviert"
+  },
+  Task_151478_Name = {
+    Text = "Perfekt bestanden"
+  },
+  Task_151857_Desc = {
+    Text = "\"Der Morgen ist gekommen\" in beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_151858_Desc = {
+    Text = "„Die Mörder“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151859_Desc = {
+    Text = "Alle Erfolge von \"Krimiabend·Abschluss\" freischalten"
+  },
+  Task_151860_Desc = {
+    Text = "„Der Seher“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151861_Desc = {
+    Text = "„Der Ritter“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151862_Desc = {
+    Text = "Krimiabend·Abschluss"
+  },
+  Task_151863_Desc = {
+    Text = "Mit dem Fleisch-Reich-Erwecker einmal in \"Krimiabend\" gewinnen"
+  },
+  Task_151864_Desc = {
+    Text = "Erwachen 6 beim Erhalt von Vivian"
+  },
+  Task_151864_Name = {
+    Text = "Erwachen 6 beim Erhalt von Vivian"
+  },
+  Task_151864_UnlockCondDesc = {
+    Text = "Event@Erwecker Vivian Erwachenspaket 2 Event"
+  },
+  Task_151865_Desc = {
+    Text = "Mit dem Ultra Reich Erwecker einmal in \"Krimiabend\" gewinnen"
+  },
+  Task_151866_Desc = {
+    Text = "„Die Hexe“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151867_Desc = {
+    Text = "„Der Seher“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151868_Desc = {
+    Text = "\"Der Morgen ist gekommen\" im Wahnsinnsmodus abschließen"
+  },
+  Task_151869_Desc = {
+    Text = "Schließe „Der Ritter“ im Wahnsinnsmodus ab"
+  },
+  Task_151870_Desc = {
+    Text = "Schließe „Die Hexe“ im Wahnsinnsmodus ab"
+  },
+  Task_151872_Desc = {
+    Text = "Mit dem Fleisch-Reich-Erwecker zweimal in \"Krimiabend\" gewinnen"
+  },
+  Task_151874_Desc = {
+    Text = "Krimiabend·Reich"
+  },
+  Task_151875_Desc = {
+    Text = "Bewusstseinsdrift „Die Tagebücher einer Prinzessin“ abschließen"
+  },
+  Task_151876_Desc = {
+    Text = "Mit dem Chaos-Reich-Erwecker einmal in \"Krimiabend\" gewinnen"
+  },
+  Task_151877_Desc = {
+    Text = "„Der Jäger“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151878_Desc = {
+    Text = "\"Nacht fällt, Augen geschlossen\" im Wahnsinnsmodus abschließen"
+  },
+  Task_151879_Desc = {
+    Text = "„Der Jäger“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151880_Desc = {
+    Text = "Schließe „Der Seher“ im Wahnsinnsmodus ab"
+  },
+  Task_151881_Desc = {
+    Text = "Erwachen 2 beim Erhalt von Vivian"
+  },
+  Task_151881_Name = {
+    Text = "Erwachen 2 beim Erhalt von Vivian"
+  },
+  Task_151881_UnlockCondDesc = {
+    Text = "Event@Erwecker Vivian Erwachenspaket 2 Event"
+  },
+  Task_151882_Desc = {
+    Text = "Mit dem Aequor-Reich Erwecker zweimal in \"Krimiabend\" gewinnen"
+  },
+  Task_151883_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_151884_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_151885_Desc = {
+    Text = "„Die Mörder“ im Wahnsinnsmodus abschließen"
+  },
+  Task_151886_Desc = {
+    Text = "\"Nacht fällt, Augen geschlossen\" in beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_151887_Desc = {
+    Text = "\"Nacht fällt, Augen geschlossen\" in beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_151889_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_151890_Desc = {
+    Text = "„Der Ritter“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151891_Desc = {
+    Text = "Mit dem Chaos-Reich-Erwecker zweimal in \"Krimiabend\" gewinnen"
+  },
+  Task_151892_Desc = {
+    Text = "Mit dem Ultra Reich Erwecker zweimal in \"Krimiabend\" gewinnen"
+  },
+  Task_151893_Desc = {
+    Text = "„Die Mörder“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151894_Desc = {
+    Text = "\"Der Morgen ist gekommen\" in beliebigem Schwierigkeitsgrad abschließen"
+  },
+  Task_151895_Desc = {
+    Text = "Schließe „Der Jäger“ im Wahnsinnsmodus ab"
+  },
+  Task_151896_Desc = {
+    Text = "Mit dem Aequor-Reich Erwecker einmal in \"Krimiabend\" gewinnen"
+  },
+  Task_151897_Desc = {
+    Text = "Krimiabend·Wahnsinn"
+  },
+  Task_151898_Desc = {
+    Text = "„Die Hexe“ auf einem beliebigen Schwierigkeitsgrad abschließen"
+  },
+  Task_151899_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_151900_Desc = {
+    Text = "Vivians Synchro-Rate erreicht Stufe 10"
+  },
+  Task_151901_Desc = {
+    Text = "Vivian erreicht Persönlichkeitsvertiefung 12"
+  },
+  Task_152047_Desc = {
+    Text = "Drachentöter"
+  },
+  Task_152047_Name = {Text = "Ziel"},
+  Task_152048_Desc = {
+    Text = "Schließe die Bewusstseinsdrift „Das Pentameron“ ab"
+  },
+  Task_152048_Name = {
+    Text = "Die Rückkehr aus dem Exil"
+  },
+  Task_152049_Desc = {
+    Text = "Schließe die Bewusstseinsdrift „Das Pentameron“: Schwierig ab"
+  },
+  Task_152049_Name = {
+    Text = "Die Rückkehr aus dem Exil: Schwierig"
+  },
+  Task_152382_Desc = {
+    Text = "Vorübergehender Text · Kostenlos"
+  },
+  Task_152383_Desc = {
+    Text = "Vorübergehender Text III"
+  },
+  Task_152384_Desc = {
+    Text = "Vorübergehender Text VII"
+  },
+  Task_152385_Desc = {
+    Text = "Vorübergehender Text II"
+  },
+  Task_152386_Desc = {
+    Text = "Vorübergehender Text I"
+  },
+  Task_152387_Desc = {
+    Text = "Vorübergehender Text V"
+  },
+  Task_152388_Desc = {
+    Text = "Vorübergehender Text VI"
+  },
+  Task_152389_Desc = {
+    Text = "Vorübergehender Text · Zeitlich begrenzt exklusiv"
+  },
+  Task_152390_Desc = {
+    Text = "Vorübergehender Text IV"
+  },
+  Task_152741_Desc = {
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
+  },
+  Task_152742_Desc = {
+    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im „Temporärer Text\" einmal gewinnen"
+  },
+  Task_152743_Desc = {
+    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Temporärer Text\" zweimal gewinnen"
+  },
+  Task_152744_Desc = {
+    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im „Temporärer Text\" 2-mal gewinnen"
+  },
+  Task_152745_Desc = {
+    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im „Temporärer Text\" einmal gewinnen"
+  },
+  Task_152746_Desc = {
+    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im „Temporärer Text\" zweimal gewinnen"
+  },
+  Task_152747_Desc = {
+    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im „Temporärer Text\" einmal gewinnen"
+  },
+  Task_152748_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_152749_Desc = {
+    Text = "Alle Erfolge von „Vorübergehender Text · Abschlossen\" abschließen"
+  },
+  Task_152750_Desc = {
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
+  },
+  Task_152751_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_152752_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_152753_Desc = {
+    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im „Temporärer Text\" zweimal gewinnen"
+  },
+  Task_152754_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_152755_Desc = {
+    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Temporärer Text\" 1 Mal gewinnen"
+  },
+  Task_152910_Desc = {
+    Text = "Verknüpfe dein Discord-Konto in „Alumni – Community“"
+  },
+  Task_152954_Desc = {
+    Text = "Gesamte Anmeldung 1 Tag"
+  },
+  Task_152955_Desc = {
+    Text = "Schließe eine beliebige Saisonmission ab"
+  },
+  Task_152956_Desc = {
+    Text = "Raffinierte Aktiv-Ionen erreichen 1000"
+  },
+  Task_152957_Desc = {
+    Text = "Schließe 15 Sendungen ab"
+  },
+  Task_152958_Desc = {
+    Text = "Schließe eine beliebige Saisonmission ab"
+  },
+  Task_152959_Desc = {
+    Text = "30 Mal erwecken"
+  },
+  Task_152960_Desc = {
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
+  },
+  Task_152961_Desc = {
+    Text = "Gesamte Anmeldung 1 Tag"
+  },
+  Task_152962_Desc = {
+    Text = "Spiele insgesamt 300 Karten aus"
+  },
+  Task_152963_Desc = {
+    Text = "30 Mal erwecken"
+  },
+  Task_152964_Desc = {
+    Text = "Spiele insgesamt 300 Karten aus"
+  },
+  Task_152965_Desc = {
+    Text = "Verwende 3 Unterstützungsaktionen"
+  },
+  Task_152966_Desc = {
+    Text = "Raffinierte Aktiv-Ionen erreichen 1000"
+  },
+  Task_152967_Desc = {
+    Text = "Verwende 3 Unterstützungsaktionen"
+  },
+  Task_152968_Desc = {
+    Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
+  },
+  Task_152969_Desc = {
+    Text = "Schließe 15 Sendungen ab"
+  },
+  Task_153844_Desc = {
+    Text = "Erwachen 2 bei Erhalt von Tulu: Herrscher"
+  },
+  Task_153844_Name = {
+    Text = "Erwachen 2 bei Erhalt von Tulu: Herrscher"
+  },
+  Task_153844_UnlockCondDesc = {
+    Text = "Event@Erwecker Tulu: Herrscher Erwachen-Paket 2 Event"
+  },
+  Task_153845_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_153846_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_153847_Desc = {
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
+  },
+  Task_153848_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153849_Desc = {
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
+  },
+  Task_153850_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_153851_Desc = {
+    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Temporärer Text\" zweimal gewinnen"
+  },
+  Task_153852_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153853_Desc = {
+    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im „Temporärer Text\" einmal gewinnen"
+  },
+  Task_153854_Desc = {
+    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im „Temporärer Text\" zweimal gewinnen"
+  },
+  Task_153855_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153856_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153857_Desc = {
+    Text = "Tulu: Herrscher erreicht Psyche Surge 12"
+  },
+  Task_153858_Desc = {
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
+  },
+  Task_153859_Desc = {
+    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im „Temporärer Text\" einmal gewinnen"
+  },
+  Task_153860_Desc = {
+    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Temporärer Text\" 1 Mal gewinnen"
+  },
+  Task_153861_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153862_Desc = {
+    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im „Temporärer Text\" 2-mal gewinnen"
+  },
+  Task_153863_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153864_Desc = {
+    Text = "Alle Erfolge von „Vorübergehender Text · Abschlossen\" abschließen"
+  },
+  Task_153865_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153866_Desc = {
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
+  },
+  Task_153867_Desc = {
+    Text = "Die Synchro-Rate von Tulu: Herrscher erreicht Level 10"
+  },
+  Task_153868_Desc = {
+    Text = "Vorübergehender Text·Wahnsinn"
+  },
+  Task_153869_Desc = {
+    Text = "Vorübergehender Text·Reich"
+  },
+  Task_153870_Desc = {
+    Text = "Erwachen 6 bei Erhalt von Tulu: Herrscher"
+  },
+  Task_153870_Name = {
+    Text = "Erwachen 6 bei Erhalt von Tulu: Herrscher"
+  },
+  Task_153870_UnlockCondDesc = {
+    Text = "Event@Erwecker Tulu: Herrscher Erwachen-Paket 2 Event"
+  },
+  Task_153871_Desc = {
+    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im „Temporärer Text\" einmal gewinnen"
+  },
+  Task_153872_Desc = {
+    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im „Temporärer Text\" zweimal gewinnen"
+  },
+  Task_153873_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153874_Desc = {
+    Text = "Vorübergehender Text·Abschluss"
+  },
+  Task_153875_Desc = {
+    Text = "Abschluss „Vorübergehender Text\" – Wahnsinn-Modus"
+  },
+  Task_153877_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153878_Desc = {
+    Text = "Abschließen von „Vorübergehender Text\" in beliebiger Schwierigkeit"
+  },
+  Task_153880_UnlockCondDesc = {
+    Text = "Bitte hole zuerst das vorherige Paket"
+  },
+  Task_153964_Desc = {
+    Text = "Schließe die Bewusstseinsdrift „Princess Diary“ ab"
+  },
+  Task_153964_Name = {
+    Text = "Der schlimmste Hut der Welt"
   },
   Task_19734_Desc = {
-    Text = "Vollständige Ultra-Reise Riss VI"
+    Text = "Durchspielen der ultra Reise - Riss VI"
   },
   Task_19735_Desc = {
-    Text = "Clear Caro-Sumpf · Riss VIII"
+    Text = "Durchspielen des Sumpfs des Blutes - Riss VIII"
   },
   Task_19736_Desc = {
-    Text = "Clear Ultra-Reise · Riss IV"
+    Text = "Durchspielen der ultra Reise - Riss IV"
   },
   Task_19737_Desc = {
-    Text = "Clear Caro-Sumpf · Riss II"
+    Text = "Durchspielen des Sumpfs des Blutes - Riss II"
   },
   Task_19738_Desc = {
-    Text = "Clear Ultra-Reise · Riss II"
+    Text = "Durchspielen der ultra Reise - Riss II"
   },
   Task_19739_Desc = {
-    Text = "Caro-Riss VI abschließen"
+    Text = "Durchspielen des Sumpfs des Blutes - Riss VI"
   },
   Task_19740_Desc = {
-    Text = "Setze Fallen und führe \"Jagd\" aus"
+    Text = "Falle stellen, „Jagd\" ausführen"
   },
   Task_19740_Name = {Text = "Ziel"},
   Task_19741_Desc = {
-    Text = "Clear Ultra-Reise: Riss VIII"
+    Text = "Durchspielen der ultra Reise - Riss VIII"
   },
   Task_19742_Desc = {
-    Text = "Vollständig Aequor: Riss II"
+    Text = "Durchführung des Aequor-Erbes·Riss II"
   },
   Task_19743_Desc = {
-    Text = "Clear Chaos-Bereich·Riss II"
+    Text = "Durchführung des Chaos-Reichs·Riss II"
   },
   Task_19744_Desc = {
-    Text = "Vollständig Aequor: Riss VI"
+    Text = "Durchführung des Aequor-Erbes·Riss VI"
   },
   Task_19745_Desc = {
-    Text = "Clear Chaos-Bereich·Riss IV"
+    Text = "Durchführung des Chaos-Reichs·Riss IV"
   },
   Task_19746_Desc = {
-    Text = "Vollständig Aequor: Riss IV"
+    Text = "Durchführung des Aequor-Erbes·Riss IV"
   },
   Task_19747_Desc = {
-    Text = "Clear Chaos-Bereich · Riss VI"
+    Text = "Durchführung des Chaos-Reichs·Riss VI"
   },
   Task_19748_Desc = {
-    Text = "Clear Chaos-Bereich · Riss VIII"
+    Text = "Durchführung des Chaos-Reichs·Riss VIII"
   },
   Task_19749_Desc = {
-    Text = "Vollständig Aequor: Riss VIII"
+    Text = "Durchführung des Aequor-Erbes·Riss VIII"
   },
   Task_19750_Desc = {
-    Text = "Setze Fallen und führe \"Jagd\" aus"
+    Text = "Falle stellen, „Jagd\" ausführen"
   },
   Task_19750_Name = {Text = "Ziel"},
   Task_19751_Desc = {
-    Text = "Unterstütze Lotan bei der Verfolgung von Feinde"
+    Text = "Hilf Lotan, die Feinde zu verfolgen"
   },
   Task_19751_Name = {Text = "Ziel"},
   Task_19752_Desc = {
-    Text = "Caro-Riss IV abschließen"
+    Text = "Durchspielen des Sumpfs des Blutes - Riss IV"
   },
   Task_20972_Desc = {
-    Text = "Clear Ultra Reise Riss I"
+    Text = "Durchspielen der ultra Reise Riss I"
   },
   Task_20973_Desc = {
-    Text = "Vollständig Aequor: Riss I"
+    Text = "Durchführung des Aequor-Erbes Riss I"
   },
   Task_20990_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_20990_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_20991_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_20991_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_20992_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_20992_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_20993_Desc = {
-    Text = "Im finalen Kampf aktiviere Exalt mindestens 4 Mal in einem Zug."
+    Text = "Im Finalkampf in einer Runde mindestens 4 Mal Aelius auslösen"
   },
   Task_20993_Name = {
     Text = "Tödliche Magie"
   },
   Task_20994_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_20994_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_20995_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_20995_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_20996_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_20996_Name = {
     Text = "Elegant und präzise"
   },
   Task_20997_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_20997_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_20998_Desc = {
-    Text = "Ziehe mindestens 5 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 5 Karten ziehen"
   },
-  Task_20998_Name = {Text = "Draw!"},
+  Task_20998_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_20999_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_20999_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21000_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21000_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21001_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21001_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21002_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_21002_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21003_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_21003_Name = {Text = "Seelenmark"},
+  Task_21003_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21004_Desc = {
-    Text = "Füge in einer Runde während eines Elite-Kampfes mindestens 240 Schadenspunkte zu."
+    Text = "In einer Runde im Elite-Kampf mindestens 240 Schaden verursachen"
   },
   Task_21004_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21005_Desc = {
-    Text = "Keine Lebenswiederherstellung von der Verbindung nach Abschluss"
+    Text = "Durchführung ohne Nutzung von Verbindungspunkten zur Heilung von Leben"
   },
   Task_21005_Name = {
-    Text = "Die Ungeweckten"
+    Text = "Feuerloser Mensch"
   },
   Task_21006_Desc = {
-    Text = "Habe nicht mehr als 3 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 3 Symptomkarten"
   },
   Task_21006_Name = {
     Text = "Energiesparmodus"
   },
   Task_21007_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21007_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21008_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21008_Name = {
     Text = "Energiesparmodus"
   },
   Task_21009_Desc = {
-    Text = "Spiele mindestens 4 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 4 Karten ausspielen"
   },
-  Task_21009_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21009_Name = {Text = "Mein Zug"},
   Task_21010_Desc = {
-    Text = "Erkundungsfortschritt erreicht 100%"
+    Text = "Erkundungsgrad 100% erreicht"
   },
   Task_21010_Name = {
-    Text = "Überblicke das Nebelreich"
+    Text = "Blick auf das Nebelreich"
   },
   Task_21011_Desc = {
-    Text = "Trage mindestens 5 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 5 Schöpfungen"
   },
   Task_21011_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21012_Desc = {
-    Text = "Trage mindestens 5 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 5 Schöpfungen"
   },
   Task_21012_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21013_Desc = {
-    Text = "Trage mindestens 5 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 5 Schöpfungen"
   },
   Task_21013_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21014_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 50% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 50% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_21014_Name = {Text = "Ironclad"},
+  Task_21014_Name = {
+    Text = "Stahlkörper"
+  },
   Task_21015_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21015_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21016_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21016_Name = {
     Text = "Elegant und präzise"
   },
   Task_21017_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21017_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21018_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21018_Name = {
     Text = "Elegant und präzise"
   },
   Task_21019_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21019_Name = {
     Text = "Elegant und präzise"
   },
   Task_21020_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21020_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21021_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_21021_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21022_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21022_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21023_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21023_Name = {
     Text = "Energiesparmodus"
   },
   Task_21024_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21024_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21025_Desc = {
-    Text = "Im finalen Kampf aktiviere Exalt mindestens 4 Mal in einem Zug."
+    Text = "Im Finalkampf in einer Runde mindestens 4 Mal Aelius auslösen"
   },
   Task_21025_Name = {
     Text = "Tödliche Magie"
   },
   Task_21026_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21026_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21027_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21027_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21028_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_21028_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21029_Desc = {
-    Text = "Spiele mindestens 6 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 6 Karten ausspielen"
   },
-  Task_21029_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21029_Name = {Text = "Mein Zug"},
   Task_21030_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21030_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21032_Desc = {
     Text = "Im Finalkampf in einer Runde mindestens 40000 Punkte Schaden verursachen"
   },
   Task_21032_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21033_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21033_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21034_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21034_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21035_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21035_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21036_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21036_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21037_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21037_Name = {
     Text = "Energiesparmodus"
   },
   Task_21038_Desc = {
-    Text = "Spiele mindestens 4 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 4 Karten ausspielen"
   },
-  Task_21038_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21038_Name = {Text = "Mein Zug"},
   Task_21039_Desc = {
-    Text = "Erkundungsfortschritt erreicht 100%"
+    Text = "Erkundungsgrad 100% erreicht"
   },
   Task_21039_Name = {
-    Text = "Überblicke das Nebelreich"
+    Text = "Blick auf das Nebelreich"
   },
   Task_21040_Desc = {
-    Text = "Trage mindestens 5 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 5 Schöpfungen"
   },
   Task_21040_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21041_Desc = {
-    Text = "Trage mindestens 5 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 5 Schöpfungen"
   },
   Task_21041_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21042_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21042_Name = {
     Text = "Elegant und präzise"
   },
   Task_21043_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 50% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 50% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_21043_Name = {Text = "Ironclad"},
+  Task_21043_Name = {
+    Text = "Stahlkörper"
+  },
   Task_21044_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_21044_Name = {Text = "Seelenmark"},
+  Task_21044_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21045_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21045_Name = {
     Text = "Elegant und präzise"
   },
   Task_21046_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21046_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21047_Desc = {
-    Text = "Im finalen Kampf aktiviere Exalt mindestens 4 Mal in einem Zug."
+    Text = "Im Finalkampf in einer Runde mindestens 4 Mal Aelius auslösen"
   },
   Task_21047_Name = {
     Text = "Tödliche Magie"
   },
   Task_21048_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21048_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21049_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21049_Name = {
     Text = "Energiesparmodus"
   },
   Task_21050_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_21050_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21051_Desc = {
-    Text = "Trage mindestens 2 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 2 Schöpfungen"
   },
   Task_21051_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21052_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21052_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21053_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_21053_Name = {Text = "Seelenmark"},
+  Task_21053_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21054_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_21054_Name = {Text = "Seelenmark"},
+  Task_21054_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21055_Desc = {
-    Text = "Füge in einer Runde während eines Elite-Kampfes mindestens 980 Schadenspunkte zu."
+    Text = "In einer Runde im Elite-Kampf mindestens 980 Schaden verursachen"
   },
   Task_21055_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21056_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21056_Name = {
     Text = "Elegant und präzise"
   },
   Task_21057_Desc = {
-    Text = "Habe nicht mehr als 3 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 3 Symptomkarten"
   },
   Task_21057_Name = {
     Text = "Energiesparmodus"
   },
   Task_21058_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21058_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21059_Desc = {
-    Text = "Erkundungsfortschritt erreicht 100%"
+    Text = "Erkundungsgrad 100% erreicht"
   },
   Task_21059_Name = {
-    Text = "Überblicke das Nebelreich"
+    Text = "Blick auf das Nebelreich"
   },
   Task_21060_Desc = {
-    Text = "Verwende Exalt mindestens 3 Mal in einer einzigen Runde während eines Elitekampfes."
+    Text = "In einer Runde des Elitekampfes 3 Mal Wahn auslösen"
   },
   Task_21060_Name = {
     Text = "Tödliche Magie"
   },
   Task_21061_Desc = {
-    Text = "Ziehe mindestens 5 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 5 Karten ziehen"
   },
-  Task_21061_Name = {Text = "Draw!"},
+  Task_21061_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21062_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21062_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21063_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21063_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21064_Desc = {
-    Text = "Trage mindestens 2 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 2 Schöpfungen"
   },
   Task_21064_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21065_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21065_Name = {
     Text = "Energiesparmodus"
   },
   Task_21066_Desc = {
-    Text = "Erhalte mindestens 3 Arten von Orisonen"
+    Text = "Erhalte mindestens 3 verschiedene Arten von Gravuren"
   },
-  Task_21066_Name = {Text = "Seelenmark"},
+  Task_21066_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21067_Desc = {
-    Text = "Wecke mindestens 2 Erwachte nach Abschluss"
+    Text = "Durchführung mit mindestens 2 Erweckern"
   },
   Task_21067_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21068_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21068_Name = {
     Text = "Elegant und präzise"
   },
   Task_21069_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21069_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21070_Desc = {
-    Text = "Spiele mindestens 4 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 4 Karten ausspielen"
   },
-  Task_21070_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21070_Name = {Text = "Mein Zug"},
   Task_21071_Desc = {
-    Text = "Im finalen Kampf aktiviere Exalt mindestens 3 Mal in einem Zug."
+    Text = "Im Finalkampf in einer Runde mindestens 3 Mal Aelius auslösen"
   },
   Task_21071_Name = {
     Text = "Tödliche Magie"
   },
   Task_21072_Desc = {
-    Text = "Habe nicht mehr als 3 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 3 Symptomkarten"
   },
   Task_21072_Name = {
     Text = "Energiesparmodus"
   },
   Task_21073_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21073_Name = {
     Text = "Energiesparmodus"
   },
   Task_21074_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21074_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21075_Desc = {
-    Text = "Besitze 4 verschiedene Arten von Orison"
+    Text = "Besitze 4 verschiedene Typen von Orison"
   },
-  Task_21075_Name = {Text = "Seelenmark"},
+  Task_21075_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21076_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21076_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21077_Desc = {
-    Text = "Spiele mindestens 5 Karten in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde mindestens 5 Karten ausspielen"
   },
-  Task_21077_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21077_Name = {Text = "Mein Zug"},
   Task_21078_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21078_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21079_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21079_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21080_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21080_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21081_Desc = {
-    Text = "Füge 350 Schaden in einer Runde während des Endkampfes zu."
+    Text = "Im Finalkampf in einer Runde 350 Punkte Schaden verursachen"
   },
   Task_21081_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21082_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21082_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21083_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21083_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21084_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21084_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21085_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21085_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21086_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21086_Name = {
     Text = "Energiesparmodus"
   },
   Task_21087_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21087_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21088_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21088_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21089_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21089_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21090_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21090_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21091_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21091_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21092_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21092_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21093_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21093_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21094_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21094_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21095_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21095_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21096_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21096_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21097_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21097_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21098_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21098_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21099_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21099_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21100_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21100_Name = {
     Text = "Elegant und präzise"
   },
   Task_21101_Desc = {
-    Text = "Besiege mindestens 2 Monster in einer Runde eines beliebigen Kampfes"
+    Text = "Besiege in einem Kampf in einer Runde mindestens 2 Monster"
   },
-  Task_21101_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_21101_Name = {Text = "Ausrotten"},
   Task_21102_Desc = {
-    Text = "Trage mindestens 8 Relikte bei Abschluss."
+    Text = "Abschluss mit mindestens 8 Schöpfungen"
   },
   Task_21102_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21103_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21103_Name = {
     Text = "Energiesparmodus"
   },
   Task_21104_Desc = {
-    Text = "Spiele mindestens 5 Karten in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde mindestens 5 Karten ausspielen"
   },
-  Task_21104_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21104_Name = {Text = "Mein Zug"},
   Task_21105_Desc = {
-    Text = "Füge in einer Runde während des Finalen Kampfes mindestens 300 Schadenspunkte zu"
+    Text = "Im Finalkampf in einer Runde mindestens 300 Punkte Schaden verursachen"
   },
   Task_21105_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21106_Desc = {
-    Text = "Ziehe mindestens 3 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 3 Karten ziehen"
   },
-  Task_21106_Name = {Text = "Draw!"},
+  Task_21106_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21107_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21107_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21108_Desc = {
     Text = "Im Finalkampf in einer Runde mindestens 96000 Punkte Schaden verursachen"
   },
   Task_21108_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21110_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21110_Name = {
     Text = "Energiesparmodus"
   },
   Task_21111_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21111_Name = {
     Text = "Energiesparmodus"
   },
   Task_21112_Desc = {
-    Text = "Besiege mindestens 2 Monster in einer Runde eines beliebigen Kampfes"
+    Text = "Besiege in einem Kampf in einer Runde mindestens 2 Monster"
   },
-  Task_21112_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_21112_Name = {Text = "Ausrotten"},
   Task_21113_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21113_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21114_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21114_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21115_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21115_Name = {
     Text = "Energiesparmodus"
   },
   Task_21116_Desc = {
-    Text = "Räume aus mit Leben nicht unter 80%"
+    Text = "Beim Abschluss mindestens 80% Leben"
   },
   Task_21116_Name = {
     Text = "Elegant und präzise"
   },
   Task_21117_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21117_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21118_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21118_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21119_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21119_Name = {
     Text = "Energiesparmodus"
   },
   Task_21120_Desc = {
-    Text = "Besiege mindestens 2 Monster in einer Runde eines beliebigen Kampfes"
+    Text = "Besiege in einem Kampf in einer Runde mindestens 2 Monster"
   },
-  Task_21120_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_21120_Name = {Text = "Ausrotten"},
   Task_21121_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21121_Name = {
     Text = "Energiesparmodus"
   },
   Task_21122_Desc = {
-    Text = "Füge in einer Runde während eines Elite-Kampfes mindestens 1600 Schadenspunkte zu."
+    Text = "In einer Runde im Elite-Kampf mindestens 1600 Schaden verursachen"
   },
   Task_21122_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21123_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21123_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21124_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21124_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21125_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21125_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21126_Desc = {
-    Text = "Verwende Exalt mindestens 3 Mal in einer einzigen Runde während eines Elitekampfes."
+    Text = "In einer Runde des Elitekampfes 3 Mal Wahn auslösen"
   },
   Task_21126_Name = {
     Text = "Tödliche Magie"
   },
   Task_21127_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21127_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21128_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21128_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21129_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21129_Name = {
     Text = "Energiesparmodus"
   },
   Task_21130_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21130_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21131_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_21131_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21132_Desc = {
-    Text = "Füge in einer Runde während des Finalen Kampfes mindestens 6000 Schadenspunkte zu"
+    Text = "Im Finalkampf in einer Runde mindestens 6000 Punkte Schaden verursachen"
   },
   Task_21132_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21133_Desc = {
-    Text = "Ziehe mindestens 5 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 5 Karten ziehen"
   },
-  Task_21133_Name = {Text = "Draw!"},
+  Task_21133_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21134_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21134_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21135_Desc = {
-    Text = "Ziehe mindestens 4 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 4 Karten ziehen"
   },
-  Task_21135_Name = {Text = "Draw!"},
+  Task_21135_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21136_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_21136_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21137_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21137_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21138_Desc = {
-    Text = "Füge in einer Runde während eines Elite-Kampfes mindestens 1800 Schadenspunkte zu."
+    Text = "In einer Runde im Elite-Kampf mindestens 1800 Schaden verursachen"
   },
   Task_21138_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21139_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21139_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21140_Desc = {
-    Text = "Spiele mindestens 5 Karten in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde mindestens 5 Karten ausspielen"
   },
-  Task_21140_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21140_Name = {Text = "Mein Zug"},
   Task_21141_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 65% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 65% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_21141_Name = {Text = "Ironclad"},
+  Task_21141_Name = {
+    Text = "Stahlkörper"
+  },
   Task_21142_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21142_Name = {
     Text = "Energiesparmodus"
   },
   Task_21143_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_21143_Name = {Text = "Seelenmark"},
+  Task_21143_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21144_Desc = {
-    Text = "Trage mindestens 2 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 2 Schöpfungen"
   },
   Task_21144_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21145_Desc = {
-    Text = "Verwende Verbindung zur Lebenswiederherstellung nicht mehr als 1 Mal."
+    Text = "Durchführung mit Nutzung von Verbindungspunkten zur Heilung von Leben nicht mehr als 1 Mal"
   },
   Task_21145_Name = {
-    Text = "Die Ungeweckten"
+    Text = "Feuerloser Mensch"
   },
   Task_21146_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21146_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21147_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21147_Name = {
     Text = "Energiesparmodus"
   },
   Task_21148_Desc = {
-    Text = "Füge in einer Runde während eines Elite-Kampfes mindestens 500 Schadenspunkte zu."
+    Text = "In einer Runde im Elite-Kampf mindestens 500 Schaden verursachen"
   },
   Task_21148_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21149_Desc = {
-    Text = "Besiege mindestens 2 Monster in einer Runde eines beliebigen Kampfes"
+    Text = "Besiege in einem Kampf in einer Runde mindestens 2 Monster"
   },
-  Task_21149_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_21149_Name = {Text = "Ausrotten"},
   Task_21150_Desc = {
-    Text = "Wecke mindestens 3 Erwachte"
+    Text = "Erwecke mindestens 3 Erwecker"
   },
   Task_21150_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21151_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_21151_Name = {Text = "Seelenmark"},
+  Task_21151_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21152_Desc = {
-    Text = "Erkundungsfortschritt erreicht 100%"
+    Text = "Erkundungsgrad 100% erreicht"
   },
   Task_21152_Name = {
-    Text = "Überblicke das Nebelreich"
+    Text = "Blick auf das Nebelreich"
   },
   Task_21153_Desc = {
-    Text = "Im finalen Kampf aktiviere Exalt mindestens 4 Mal in einem Zug."
+    Text = "Im Finalkampf in einer Runde mindestens 4 Mal Aelius auslösen"
   },
   Task_21153_Name = {
     Text = "Tödliche Magie"
   },
   Task_21154_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21154_Name = {
     Text = "Energiesparmodus"
   },
   Task_21155_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 60% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 60% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_21155_Name = {Text = "Ironclad"},
+  Task_21155_Name = {
+    Text = "Stahlkörper"
+  },
   Task_21156_Desc = {
-    Text = "Trage mindestens 8 Relikte bei Abschluss."
+    Text = "Abschluss mit mindestens 8 Schöpfungen"
   },
   Task_21156_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21157_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21157_Name = {
     Text = "Elegant und präzise"
   },
   Task_21158_Desc = {
-    Text = "Ziehe mindestens 4 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 4 Karten ziehen"
   },
-  Task_21158_Name = {Text = "Draw!"},
+  Task_21158_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21159_Desc = {
     Text = "Im Finalkampf in einer Runde mindestens 5200 Punkte Schaden verursachen"
   },
   Task_21159_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21160_Desc = {
-    Text = "Ziehe mindestens 3 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 3 Karten ziehen"
   },
-  Task_21160_Name = {Text = "Draw!"},
+  Task_21160_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21161_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21161_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21162_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 65% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 65% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_21162_Name = {Text = "Ironclad"},
+  Task_21162_Name = {
+    Text = "Stahlkörper"
+  },
   Task_21163_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21163_Name = {
     Text = "Energiesparmodus"
   },
   Task_21164_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21164_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21165_Desc = {
-    Text = "Spiele mindestens 4 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 4 Karten ausspielen"
   },
-  Task_21165_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21165_Name = {Text = "Mein Zug"},
   Task_21166_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21166_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21167_Desc = {
-    Text = "Besitze 4 verschiedene Arten von Orison"
+    Text = "Besitze 4 verschiedene Typen von Orison"
   },
-  Task_21167_Name = {Text = "Seelenmark"},
+  Task_21167_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21168_Desc = {
-    Text = "Verursache 120 Schaden in einer Runde während des Finalkampfs"
+    Text = "Im Finalkampf in einer Runde 120 Punkte Schaden verursachen"
   },
   Task_21168_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21169_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21169_Name = {
     Text = "Elegant und präzise"
   },
   Task_21170_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21170_Name = {
     Text = "Elegant und präzise"
   },
   Task_21171_Desc = {
-    Text = "Besiege mindestens 2 Monster in einer Runde eines beliebigen Kampfes"
+    Text = "Besiege in einem Kampf in einer Runde mindestens 2 Monster"
   },
-  Task_21171_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_21171_Name = {Text = "Ausrotten"},
   Task_21172_Desc = {
-    Text = "Ziehe mindestens 3 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 3 Karten ziehen"
   },
-  Task_21172_Name = {Text = "Draw!"},
+  Task_21172_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21173_Desc = {
-    Text = "Wecke mindestens 3 Erwachte"
+    Text = "Erwecke mindestens 3 Erwecker"
   },
   Task_21173_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21174_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21174_Name = {
     Text = "Elegant und präzise"
   },
   Task_21176_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21176_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21177_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21177_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21178_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21178_Name = {
     Text = "Energiesparmodus"
   },
   Task_21179_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21179_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21180_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21180_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21181_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21181_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21182_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21182_Name = {
     Text = "Energiesparmodus"
   },
   Task_21183_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21183_Name = {
     Text = "Energiesparmodus"
   },
   Task_21184_Desc = {
-    Text = "Erkundungsfortschritt erreicht 100%"
+    Text = "Erkundungsgrad 100% erreicht"
   },
   Task_21184_Name = {
-    Text = "Überblicke das Nebelreich"
+    Text = "Blick auf das Nebelreich"
   },
   Task_21185_Desc = {
-    Text = "Füge in einer Runde während des Finalen Kampfes mindestens 1000 Schadenspunkte zu"
+    Text = "Im Finalkampf in einer Runde mindestens 1000 Punkte Schaden verursachen"
   },
   Task_21185_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21186_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21186_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21187_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21187_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21188_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21188_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21189_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21189_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21190_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21190_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21191_Desc = {
-    Text = "Habe nicht mehr als 1 Symptomkarte bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 1 Symptomkarte"
   },
   Task_21191_Name = {
     Text = "Energiesparmodus"
   },
   Task_21192_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21192_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21193_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21193_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21194_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21194_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21195_Desc = {
     Text = "Im Finalkampf in einer Runde mindestens 7300 Punkte Schaden verursachen"
   },
   Task_21195_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21196_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21196_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21197_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21197_Name = {
     Text = "Elegant und präzise"
   },
   Task_21198_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21198_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21199_Desc = {
-    Text = "Spiele mindestens 4 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 4 Karten ausspielen"
   },
-  Task_21199_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21199_Name = {Text = "Mein Zug"},
   Task_21200_Desc = {
-    Text = "Habe nicht mehr als 3 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 3 Symptomkarten"
   },
   Task_21200_Name = {
     Text = "Energiesparmodus"
   },
   Task_21201_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21201_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21202_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21202_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21203_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21203_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21204_Desc = {
-    Text = "Trage mindestens 2 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 2 Schöpfungen"
   },
   Task_21204_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21205_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21205_Name = {
     Text = "Energiesparmodus"
   },
   Task_21206_Desc = {
-    Text = "Erhalte mindestens 3 Arten von Orisonen"
+    Text = "Erhalte mindestens 3 verschiedene Arten von Gravuren"
   },
-  Task_21206_Name = {Text = "Seelenmark"},
+  Task_21206_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21207_Desc = {
-    Text = "Wecke mindestens 2 Erwachte nach Abschluss"
+    Text = "Durchführung mit mindestens 2 Erweckern"
   },
   Task_21207_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21208_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21208_Name = {
     Text = "Elegant und präzise"
   },
   Task_21209_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21209_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21210_Desc = {
-    Text = "Spiele mindestens 4 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 4 Karten ausspielen"
   },
-  Task_21210_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21210_Name = {Text = "Mein Zug"},
   Task_21211_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21211_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21212_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21212_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21213_Desc = {
-    Text = "Füge in einer Runde während des Finalen Kampfes mindestens 2500 Schadenspunkte zu"
+    Text = "Im Finalkampf in einer Runde mindestens 2500 Punkte Schaden verursachen"
   },
   Task_21213_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21214_Desc = {
-    Text = "Ziehe mindestens 5 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 5 Karten ziehen"
   },
-  Task_21214_Name = {Text = "Draw!"},
+  Task_21214_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21215_Desc = {
-    Text = "Spiele mindestens 6 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 6 Karten ausspielen"
   },
-  Task_21215_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21215_Name = {Text = "Mein Zug"},
   Task_21216_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21216_Name = {
     Text = "Elegant und präzise"
   },
   Task_21217_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21217_Name = {
     Text = "Elegant und präzise"
   },
   Task_21218_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_21218_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21219_Desc = {
-    Text = "Ziehe mindestens 3 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 3 Karten ziehen"
   },
-  Task_21219_Name = {Text = "Draw!"},
+  Task_21219_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21220_Desc = {
-    Text = "Wecke mindestens 3 Erwachte"
+    Text = "Erwecke mindestens 3 Erwecker"
   },
   Task_21220_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21221_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21221_Name = {
     Text = "Elegant und präzise"
   },
   Task_21222_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21222_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21223_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21223_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21224_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21224_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21225_Desc = {
-    Text = "Besiege mindestens 2 Monster in einer Runde eines beliebigen Kampfes"
+    Text = "Besiege in einem Kampf in einer Runde mindestens 2 Monster"
   },
-  Task_21225_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_21225_Name = {Text = "Ausrotten"},
   Task_21226_Desc = {
-    Text = "Trage mindestens 2 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 2 Schöpfungen"
   },
   Task_21226_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21227_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_21227_Name = {Text = "Seelenmark"},
+  Task_21227_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21228_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21228_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21229_Desc = {
-    Text = "Keine Lebenswiederherstellung von der Verbindung nach Abschluss"
+    Text = "Durchführung ohne Nutzung von Verbindungspunkten zur Heilung von Leben"
   },
   Task_21229_Name = {
-    Text = "Die Ungeweckten"
+    Text = "Feuerloser Mensch"
   },
   Task_21230_Desc = {
-    Text = "Erkundungsfortschritt erreicht 100%"
+    Text = "Erkundungsgrad 100% erreicht"
   },
   Task_21230_Name = {
-    Text = "Überblicke das Nebelreich"
+    Text = "Blick auf das Nebelreich"
   },
   Task_21231_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21231_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21232_Desc = {
-    Text = "Verwende Verbindung zur Lebenswiederherstellung nicht mehr als 1 Mal."
+    Text = "Durchführung mit Nutzung von Verbindungspunkten zur Heilung von Leben nicht mehr als 1 Mal"
   },
   Task_21232_Name = {
-    Text = "Die Ungeweckten"
+    Text = "Feuerloser Mensch"
   },
   Task_21233_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21233_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21234_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21234_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21235_Desc = {
-    Text = "Ziehe mindestens 4 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 4 Karten ziehen"
   },
-  Task_21235_Name = {Text = "Draw!"},
+  Task_21235_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21236_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21236_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21237_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21237_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21238_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21238_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21239_Desc = {
-    Text = "Im finalen Kampf aktiviere Exalt mindestens 3 Mal in einem Zug."
+    Text = "Im Finalkampf in einer Runde mindestens 3 Mal Aelius auslösen"
   },
   Task_21239_Name = {
     Text = "Tödliche Magie"
   },
   Task_21240_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21240_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21241_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21241_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21242_Desc = {
-    Text = "Räume aus mit Leben nicht unter 80%"
+    Text = "Beim Abschluss mindestens 80% Leben"
   },
   Task_21242_Name = {
     Text = "Elegant und präzise"
   },
   Task_21243_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21243_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21244_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21244_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21245_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21245_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21246_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21246_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21247_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21247_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21248_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21248_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21249_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21249_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21250_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_21250_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21251_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21251_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21252_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21252_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21253_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21253_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21254_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21254_Name = {
     Text = "Elegant und präzise"
   },
   Task_21255_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21255_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21256_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21256_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21257_Desc = {
-    Text = "Füge in einer Runde während eines Elite-Kampfes mindestens 6000 Schadenspunkte zu."
+    Text = "In einer Runde im Elite-Kampf mindestens 6000 Schaden verursachen"
   },
   Task_21257_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_21258_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_21258_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21259_Desc = {
-    Text = "Spiele mindestens 5 Karten in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde mindestens 5 Karten ausspielen"
   },
-  Task_21259_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_21259_Name = {Text = "Mein Zug"},
   Task_21260_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21260_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21261_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21261_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21262_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_21262_Name = {Text = "Seelenmark"},
+  Task_21262_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_21263_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21263_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21264_Desc = {
-    Text = "Trage mindestens 2 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 2 Schöpfungen"
   },
   Task_21264_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21265_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21265_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21266_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21266_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21267_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21267_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21268_Desc = {
-    Text = "Wecke mindestens 3 Erwachte"
+    Text = "Erwecke mindestens 3 Erwecker"
   },
   Task_21268_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21269_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21269_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21270_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21270_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21271_Desc = {
-    Text = "Trage mindestens 5 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 5 Schöpfungen"
   },
   Task_21271_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_21272_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21272_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21273_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21273_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21274_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21274_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21275_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_21275_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21276_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21276_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21277_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21277_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21278_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21278_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21279_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21279_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21280_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_21280_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21281_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_21281_Name = {
     Text = "Energiesparmodus"
   },
   Task_21282_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21282_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21283_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21283_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21284_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21284_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21285_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21285_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21286_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21286_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21287_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21287_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21288_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21288_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21289_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21289_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21290_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21290_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21291_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21291_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21292_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21292_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21293_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_21293_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21294_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 60% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 60% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_21294_Name = {Text = "Ironclad"},
+  Task_21294_Name = {
+    Text = "Stahlkörper"
+  },
   Task_21295_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_21295_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_21296_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_21296_Name = {
     Text = "Elegant und präzise"
   },
   Task_21297_Desc = {
-    Text = "Ziehe mindestens 4 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 4 Karten ziehen"
   },
-  Task_21297_Name = {Text = "Draw!"},
+  Task_21297_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_21298_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_21298_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21299_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 15 Zügen"
+    Text = "Finalkampf nicht länger als 15 Runden gewinnen"
   },
   Task_21299_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_21300_Desc = {
-    Text = "Squeak, squeak...!!"
+    Text = "Quiek Quiek, Quiek Quiek......!!"
   },
-  Task_21300_Name = {Text = "Quietschen"},
+  Task_21300_Name = {
+    Text = "Quiek Quiek"
+  },
   Task_21301_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_21301_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_21401_Desc = {
-    Text = "Spiele 50 Karte"
+    Text = "50 Karten ausspielen"
   },
   Task_21401_Name = {
     Text = "Tägliche Probe"
   },
   Task_21794_Desc = {
-    Text = "Logge dich an insgesamt 3 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 3 Tage"
   },
   Task_21795_Desc = {
-    Text = "Logge dich insgesamt 7 Tage lang ein"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_21821_Desc = {
-    Text = "Startpunkt: 40 Punkte. Nach 3 Runden abziehen 5 Punkte pro Runde."
+    Text = "Start 40 Punkte, nach 3 Runden -5 Punkte pro Runde"
   },
   Task_21821_Name = {
-    Text = "Elite-Runden  <size=20><color=#747474>Beginnen Sie mit 40 Punkten, verlieren Sie ab der 3. Runde 5 Punkte pro Runde</color></size>"
+    Text = "Elite-Runden <size=20><color=#747474>Start 40 Punkte, nach 3 Runden -5 Punkte pro Runde</color></size>"
   },
   Task_21822_Desc = {
-    Text = "Startpunkt: 40 Punkte. Für jeden Schritt über 40 Schritte werden 2 Punkte abgezogen."
+    Text = "Start 40 Punkte, nach 40 Zügen -2 Punkte pro Zug"
   },
   Task_21822_Name = {
-    Text = "Gesamt Schritte <size=20><color=#747474>Beginne mit 40 Punkten, jeder Schritt über 40 zieht 2 Punkte ab</color></size>"
+    Text = "Gesamtschritte <size=20><color=#747474>Start 40 Punkte, nach 40 Schritten -2 Punkte pro Schritt</color></size>"
   },
   Task_21823_Desc = {
-    Text = "Beginne mit 600 Punkten, verliere 60 Punkte pro Runde nach 12 Runden."
+    Text = "Start 600 Punkte, nach 12 Runden -60 Punkte pro Runde"
   },
   Task_21823_Name = {
-    Text = "Finalkampf-Runden <size=20><color=#747474>Beginnt bei 600 Punkten, Abzug von 60 Punkten pro Runde nach 12 Runden</color></size>"
+    Text = "Anzahl der Runden im Finalkampf  <size=20><color=#747474>Start 600 Punkte, nach 12 Runden pro Runde 60 Punkte Abzug</color></size>"
   },
   Task_21824_Desc = {
-    Text = "Ursprüngliche Punktzahl von 30 pro Spiel, nach 2 Runden 3 Punkte pro Runde abziehen."
+    Text = "Pro Spiel Start mit 30 Punkten, nach 2 Runden pro Runde 3 Punkte Abzug"
   },
   Task_21824_Name = {
-    Text = "Kampf Runden <size=20><color=#747474>Beginnt mit 30 Punkten pro Match, verliert nach 2 Runden 3 Punkte pro Runde</color></size>"
+    Text = "Kampfrunden <size=20><color=#747474>Start mit 30 Punkten, nach 2 Runden -3 Punkte pro Runde</color></size>"
   },
   Task_21907_Desc = {
-    Text = "Insgesamt 50 Mal erwachen"
+    Text = "50 Mal kumulativ erweckt"
   },
   Task_21908_Desc = {
-    Text = "Sammeln Sie 300 Erwachungen"
+    Text = "300 Mal kumulativ erweckt"
   },
   Task_21914_Desc = {
-    Text = "Erreiche Ermittlungslevel 40"
+    Text = "Ermittlungsstufe 40 erreicht"
   },
   Task_21915_Desc = {
-    Text = "Vollständig \"Ermittlungsoperation\" Kapitel 1"
+    Text = "Vollende „Ermittlungsoperation\" Kapitel 1"
   },
   Task_21916_Desc = {
-    Text = "Erreiche Ermittlung Level 30"
+    Text = "Ermittlungsstufe 30 erreicht"
   },
   Task_21917_Desc = {
-    Text = "Ermittlungsstufe erreicht Stufe 20"
+    Text = "Ermittlungsstufe 20 erreicht"
   },
   Task_21918_Desc = {
-    Text = "Erreiche Ermittlung Level 50"
+    Text = "Ermittlungsstufe 50 erreicht"
   },
   Task_22347_Desc = {
     Text = "Besiege Uvhash"
   },
   Task_22347_Name = {Text = "Ziel"},
   Task_22348_Desc = {
-    Text = "Augustus der Impulsregler"
+    Text = "August, der Impulskontrollierte"
   },
   Task_22348_Name = {Text = "Ziel"},
   Task_22349_Desc = {
-    Text = "Bewache die Prinzessi"
+    Text = "Prinzessin beschützen"
   },
   Task_22349_Name = {Text = "Ziel"},
   Task_22350_Desc = {
@@ -12100,15 +12560,15 @@ Die Welt ist ihm nicht mehr wichtig.]]
   },
   Task_22351_Name = {Text = "Ziel"},
   Task_22352_Desc = {
-    Text = "Weiche dem Sandsturm aus"
+    Text = "Sandsturm ausweichen"
   },
   Task_22352_Name = {Text = "Ziel"},
   Task_22353_Desc = {
-    Text = "Schützen Sie Erica"
+    Text = "Schütze Erica"
   },
   Task_22353_Name = {Text = "Ziel"},
   Task_22354_Desc = {
-    Text = "Finde Erica"
+    Text = "Erica gefunden"
   },
   Task_22354_Name = {Text = "Ziel"},
   Task_22355_Desc = {
@@ -12116,89 +12576,89 @@ Die Welt ist ihm nicht mehr wichtig.]]
   },
   Task_22355_Name = {Text = "Ziel"},
   Task_22356_Desc = {
-    Text = "Die wütenden Sklaven zurückdrängen"
+    Text = "Vertreibe wütende Sklaven"
   },
   Task_22356_Name = {Text = "Ziel"},
   Task_22358_Desc = {
-    Text = "Gewährt ein Schild, das 50% der maximalen Gesundheit entspricht"
+    Text = "Shield, der 50% der maximalen Gesundheit überlagert"
   },
   Task_22358_Name = {
     Text = "Lebensschutz II"
   },
   Task_22359_Desc = {
-    Text = "Gewährt ein Schild, das 30% der maximalen Gesundheit entspricht"
+    Text = "Shield, der 30% der maximalen Gesundheit überlagert"
   },
   Task_22359_Name = {
-    Text = "Lebenswächter I"
+    Text = "Lebensschutz I"
   },
   Task_22380_Desc = {
-    Text = "Finde 10 Extraktionspunkte im Hauptgeschichten Kapitel 5 \"@1@2\""
+    Text = "Finde 10 Extraktionspunkte in Kapitel 5 der Hauptgeschichte „@1@2\""
   },
   Task_22380_Desc2 = {
-    Text = "Finde 10 Entnahmepunkte in der Hauptgeschichte Kapitel 5 \"Sturmauge\""
+    Text = "Finde 10 Extraktionspunkte der Hauptstory Kapitel 5 „Sturm Auge\""
   },
   Task_22380_Name2 = {
-    Text = "Flüstern in den Schatten V"
+    Text = "Verborgene Flüstern V"
   },
   Task_22381_Desc = {
-    Text = "Vervollständige 600 Schwarzschild-Hälsen"
+    Text = "600 Mal Schwarzschild-Kehle abgeschlossen"
   },
   Task_22381_Name = {
-    Text = "Verzerrter Horizont V"
+    Text = "Gekrümmte Sicht V"
   },
   Task_22382_Desc = {
-    Text = "Vervollständige 100 Schwarzschild-Hälsen"
+    Text = "100 Mal Schwarzschild-Kehle abgeschlossen"
   },
   Task_22382_Name = {
-    Text = "Verzerrte Sicht II"
+    Text = "Gekrümmte Sicht II"
   },
   Task_22383_Desc = {
-    Text = "Vervollständige 50 Durchläufe von Schwarzschild-Hälsen"
+    Text = "50 Mal Schwarzschild-Kehle abgeschlossen"
   },
   Task_22383_Name = {
-    Text = "Verzerrte Sicht"
+    Text = "Gekrümmte Sicht"
   },
   Task_22384_Desc = {
-    Text = "Vervollständige 400 Durchläufe von Schwarzschild-Hälsen"
+    Text = "400 Mal Schwarzschild-Kehle abgeschlossen"
   },
   Task_22384_Name = {
-    Text = "Verzerrte Sicht IV"
+    Text = "Gekrümmte Sicht IV"
   },
   Task_22385_Desc = {
-    Text = "Vervollständige 200 Schwarzschild-Hälse"
+    Text = "200 Mal Schwarzschild-Kehle abgeschlossen"
   },
   Task_22385_Name = {
-    Text = "Verzerrte Sicht III"
+    Text = "Gekrümmte Sicht III"
   },
   Task_22387_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_22387_Desc2 = {
-    Text = "Vollständig Ermittlungen Ereignis \"Sturmauge\""
+    Text = "Abgeschlossen das Untersuchungsereignis „Sturm Auge\""
   },
   Task_22387_Name2 = {
-    Text = "Das verlorene Dreieck"
+    Text = "Verlorenes Dreieck"
   },
   Task_22388_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_22388_Desc2 = {
-    Text = "Im Ermittlungsereignis \"Sturmauge\" 3 Mal Resonanz erreichen"
+    Text = "Bei der Ermittlung des Ereignisses„Sturm Auge\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_22388_Name2 = {
-    Text = "Echos der Verzweiflung"
+    Text = "Echo der Hoffnungslosigkeit"
   },
   Task_22389_Desc = {
-    Text = "Vollständig Ermittlung Ereignis \"Sturmauge\" im Schwierigkeitsgrad Hart"
+    Text = "Abgeschlossen das Untersuchungsereignis „Sturm Auge\" in hartem Schwierigkeitsgrad"
   },
   Task_22389_Name = {
-    Text = "Verlorenes Dreieck·Hart"
+    Text = "Verworrenes Dreieck·hart"
   },
   Task_22390_Desc = {
-    Text = "In der Untersuchung Veranstaltung \"@1@2\" 7 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 7 Mal Resonanz erzeugt"
   },
   Task_22390_Desc2 = {
-    Text = "Im Ermittlungsereignis \"Sturmauge\" 7 Mal Resonanz erreichen"
+    Text = "Bei der Ermittlung des Ereignisses„Sturm Auge\" wurde 7 Mal Resonanz erzeugt"
   },
   Task_22390_Name2 = {
     Text = "Echo der Hoffnungslosigkeit III"
@@ -12207,7 +12667,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_22391_Desc2 = {
-    Text = "Im Ermittlungsereignis \"Sturmauge\" 6 Mal Resonanz erreichen"
+    Text = "Bei der Ermittlung des Ereignisses„Sturm Auge\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_22391_Name2 = {
     Text = "Echo der Hoffnungslosigkeit II"
@@ -12216,258 +12676,254 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 10 Mal Resonanz erzeugt"
   },
   Task_22392_Desc2 = {
-    Text = "Resonieren Sie 10 Mal im Untersuchungsereignis \"Storm Eye\""
+    Text = "Bei der Ermittlung des Ereignisses„Sturm Auge\" wurde 10 Mal Resonanz erzeugt"
   },
   Task_22392_Name2 = {
-    Text = "Echos der Hoffnungslosigkeit IV"
+    Text = "Echo der Hoffnungslosigkeit IV"
   },
   Task_23613_Desc = {
-    Text = "Finde Gänseblümchen"
+    Text = "Suche nach Dafdel"
   },
   Task_23613_Name = {Text = "Ziel"},
   Task_23614_Desc = {
-    Text = "Gehe zum Kaufhaus"
+    Text = "Zum Kaufhaus"
   },
   Task_23614_Name = {Text = "Ziel"},
   Task_23615_Desc = {
-    Text = "Schießen abgeschlossen"
+    Text = "Abschluss der Aufnahme"
   },
   Task_23615_Name = {Text = "Ziel"},
   Task_23616_Desc = {
-    Text = "Rückkehr zum Veranstaltungsbereich"
+    Text = "Zurück zum Veranstaltungsort"
   },
   Task_23616_Name = {Text = "Ziel"},
   Task_23617_Desc = {
-    Text = "Beginne Schießen"
+    Text = "Fotografieren"
   },
   Task_23617_Name = {Text = "Ziel"},
   Task_23618_Desc = {
-    Text = "Materialien sammeln"
+    Text = "Materialbeschaffung"
   },
   Task_23618_Name = {Text = "Ziel"},
   Task_23619_Desc = {
-    Text = "Wehre die Feinde ab"
+    Text = "Vertreibe Feinde"
   },
   Task_23619_Name = {Text = "Ziel"},
   Task_23620_Desc = {
-    Text = "Das Sanatorium besuchen"
+    Text = "Besuche das Sanatorium"
   },
   Task_23620_Name = {Text = "Ziel"},
   Task_23646_Desc = {
-    Text = "Sammeln Sie 1000 Erwachungen"
+    Text = "1000 Mal kumulativ erweckt"
   },
   Task_23708_Desc = {
-    Text = "Ziehe in einem Zug während des letzten Kampfes 5 zusätzliche Karten und erhalte 100 Punkte."
+    Text = "Im Finalkampf in einer Runde zusätzlich 5 Karten ziehen und 100 Punkte erhalten"
   },
   Task_23708_Name = {
-    Text = "Ziehe erneut, ziehe erneut <size=20><color=#747474>Ziehe 5 zusätzliche Karten pro Zug während des Endkampfes</color></size>"
+    Text = "Noch einmal ziehen <size=20><color=#747474>Eine zusätzliche Ziehung von 5 Karten in der Endphase</color></size>"
   },
   Task_23709_Desc = {
-    Text = "5 goldene Relikte erhalten und 100 Punkte verdienen."
+    Text = "Erhalte 5 goldene Relikte, erhalte 100 Punkte"
   },
   Task_23709_Name = {
-    Text = "Strahlendes Gold <size=20><color=#747474>Erhalte 5 Gold Relikte</color></size>"
+    Text = "Glänzendes Gold <size=20><color=#747474>5 goldene Relikte erhalten</color></size>"
   },
   Task_23710_Desc = {
-    Text = "2 verfluchte Relikte erhalten und 100 Punkte verdienen."
+    Text = "Erhalte 2 verfluchte Relikte, erhalte 100 Punkte"
   },
   Task_23710_Name = {
-    Text = "Geheime Vorratskammer <size=20><color=#747474>Gewinne 2 verfluchte Relikte</color></size>"
+    Text = "Geheime Waffe  <size=20><color=#747474>Erhalte 2 verfluchte Relikte</color></size>"
   },
   Task_23711_Desc = {
-    Text = "Spiele 7 Karten in einem Zug während des Finalen Kampfes, um 100 Punkte zu erhalten."
+    Text = "Im Finalkampf in einer Runde 7 Karten ausspielen und 100 Punkte erhalten"
   },
   Task_23711_Name = {
-    Text = "Mein Zug <size=20><color=#747474>Karte 7 in einer Runde des Finalen Kampfes spielen</color></size>"
+    Text = "Mein Zug  <size=20><color=#747474>Beim Finalkampf werden 7 Karten in einem Zug ausgespielt</color></size>"
   },
   Task_23712_Desc = {
-    Text = "Wecke 4 Erwachte und erhalte 100 Punkte."
+    Text = "Erwecke 4 Erwecker und erhalte 100 Punkte"
   },
   Task_23712_Name = {
-    Text = "Erwachungsmoment <size=20><color=#747474>Erwecke 4 erweckte Wesen</color></size>"
+    Text = "Erwachensmoment <size=20><color=#747474>Erwecke 4 Erwachte</color></size>"
   },
   Task_23713_Desc = {
-    Text = "Gewinne 3 zusätzliche Arithmetica in einer Runde während des Finalen Kampfes und erhalte 100 Punkte."
+    Text = "Im Finalkampf in einer Runde zusätzlich 3 Arithmetica erhalten und 100 Punkte erhalten"
   },
   Task_23713_Name = {
-    Text = "Strategisches Genie <size=20><color=#747474>Gewinne 3 Arithmetica in einer Runde des finalen Kampfes</color></size>"
+    Text = "Göttliche Strategie <size=20><color=#747474>Zusätzlich 3 Arithmetica für eine Runde im Finalkampf</color></size>"
   },
   Task_23714_Desc = {
-    Text = "Im finalen Kampf benutze Exalt mindestens 3 Mal in einem Zug, um 100 Punkte zu erhalten."
+    Text = "Im Finalkampf in einer Runde mindestens 3 Mal Exaltieren verwenden und 100 Punkte erhalten"
   },
   Task_23714_Name = {
-    Text = "Fatale Magie <size=20><color=#747474>Verwende Exalt mindestens 3 Mal in einer einzigen Runde während des finalen Kampfes</color></size>"
+    Text = "Tödliche Magie <size=20><color=#747474>Im Finalkampf mindestens 3 Mal Exaltieren in einer Runde einsetzen</color></size>"
   },
   Task_23715_Desc = {
-    Text = "Gewinne 11 Orisonen und erhalte 100 Punkte."
+    Text = "Erhalte 11 Gravuren, erhalte 100 Punkte"
   },
   Task_23715_Name = {
-    Text = "Orison Macht <size=20><color=#747474>11 Orisons erhalten</color></size>"
+    Text = "Kraft des Siegels <size=20><color=#747474>Erhalte 11 Siegel</color></size>"
   },
   Task_23716_Desc = {
-    Text = "In einem Zug des finalen Kampfes füge Schaden in Höhe von 50% der maximalen Gesundheit des Bosses zu und erhalte 100 Punkte."
+    Text = "Im Finalkampf in einer Runde 50% des maximalen Lebens des Bosses schaden und 100 Punkte erhalten"
   },
   Task_23716_Name = {
-    Text = "Ankunft des Unrats <size=20><color=#747474>Fügen Sie im letzten Kampf in einer Runde mehr als 50 % der maximalen Gesundheit des Bosses Schaden zu</color></size>"
+    Text = "Ankunft der Unreinheit <size=20><color=#747474>Fügt im finalen Kampf pro Runde mehr als 50% der maximalen Gesundheit des Anführers als Schaden zu.</color></size>"
   },
   Task_23717_Desc = {
-    Text = "9 verschiedene Orisonen erhalten und 100 Punkte verdienen."
+    Text = "Erhalte 9 verschiedene Gravuren, erhalte 100 Punkte"
   },
   Task_23717_Name = {
-    Text = "Orison Sammlung <size=20><color=#747474>9 verschiedene Orisons erhalten</color></size>"
+    Text = "Orison-Sammlung <size=20><color=#747474>Erhalte 9 verschiedene Orisonen</color></size>"
   },
   Task_23718_Desc = {
-    Text = "In einem Zug des finalen Kampfes erhalte einen Schild in Höhe von 80% der maximalen Gesundheit und erhalte 100 Punkte."
+    Text = "Im Finalkampf in einer Runde 80% der maximalen Gesundheit als Schild erhalten und 100 Punkte erhalten"
   },
   Task_23718_Name = {
-    Text = "Stahlkörper <size=20><color=#747474>Erhalte einen Schild, der 80% der maximalen Gesundheit in einer Runde während des Finales entspricht</color></size>"
+    Text = "Körper aus Eisen <size=20><color=#747474>Erhalte 80% des maximalen Lebens als Schild im finalen Kampf in einer Runde</color></size>"
   },
   Task_23719_Desc = {
-    Text = "Habe nicht weniger als 4 Symptomkarten und erziele 100 Punkte bei Abschluss."
+    Text = "Durchführung mit nicht weniger als 4 Symptomkarten, Erhalt von 100 Punkten"
   },
   Task_23719_Name = {
-    Text = "Terminalerkrankung <size=20><color=#747474>Haben Sie mindestens 4 Symptomkarten bei Abschluss</color></size>"
+    Text = "Unheilbare Krankheit <size=20><color=#747474>Mindestens 4 Symptomkarten bei Abschluss</color></size>"
   },
   Task_23720_Desc = {
-    Text = "Im finalen Kampf benutze Exalt in jedem Zug, um 100 Punkte zu gewinnen."
+    Text = "Im Finalkampf in jeder Runde Aelius auslösen, 100 Punkte erhalten"
   },
   Task_23720_Name = {
-    Text = "Horrorshow <size=20><color=#747474>Finalkampf: verwendet exalt jede Runde</color></size>"
+    Text = "Schauspiel des Schreckens  <size=20><color=#747474>Endkampf verwendet jede Runde Wahnsinn entfesseln</color></size>"
   },
   Task_23721_Desc = {
-    Text = "7 Relikte erhalten und 100 Punkte verdienen."
+    Text = "Erhalte 7 Artefakte, erhalte 100 Punkte"
   },
   Task_23721_Name = {
-    Text = "Vollständige Ladung <size=20><color=#747474>Erhielte 7 Relikte</color></size>"
+    Text = "Voll beladen zurück <size=20><color=#747474>7 Schöpfungen erhalten</color></size>"
   },
   Task_23722_Desc = {
-    Text = "Besiege 4 Feinde in einer Runde eines beliebigen Kampfes und verdiene 100 Punkte."
+    Text = "Besiege in einem Kampf in einer Runde 4 Feinde, erhalte 100 Punkte"
   },
   Task_23722_Name = {
-    Text = "Unverzeihlich <size=20><color=#747474>Besiege 4 Feinde in einem einzigen Kampfzug</color></size>"
+    Text = "Unverzeihlich <size=20><color=#747474>In einem Kampf, in einer Runde 4 Feinde besiegen</color></size>"
   },
   Task_23789_Desc = {
-    Text = "Logge dich insgesamt 30 Tage lang ein"
+    Text = "Gesamte Anmeldung 30 Tage"
   },
   Task_23868_Desc = {
-    Text = "Gewinne 5 Traphase Kämpfe"
+    Text = "Gewinne 5 Traphase-Schlachten"
   },
   Task_23868_Name = {
     Text = "Wöchentliche Belohnungen"
   },
   Task_23869_Desc = {
-    Text = "Erreiche den Rang Senior I in der Traphase"
+    Text = "Der Rang in Traphase erreicht erfahrene I"
   },
   Task_23873_Desc = {
-    Text = "In einem Zug des finalen Kampfes füge Schaden in Höhe von 30% der maximalen Gesundheit des Bosses zu und erhalte 100 Punkte."
+    Text = "Im Finalkampf in einer Runde 30% des maximalen Lebens des Bosses schaden und 100 Punkte erhalten"
   },
   Task_23873_Name = {
-    Text = "Ankunft des Unrats <size=20><color=#747474>Fügen Sie im letzten Kampf in einer Runde mehr als 30 % der maximalen Gesundheit des Bosses Schaden zu</color></size>"
+    Text = "Ankunft der Unreinheit <size=20><color=#747474>Fügt im finalen Kampf pro Runde mehr als 30% der maximalen Gesundheit des Anführers als Schaden zu.</color></size>"
   },
   Task_23874_Desc = {
-    Text = "5 goldene oder verfluchte Relikte erhalten und 100 Punkte verdienen."
+    Text = "Erhalte 5 goldene oder verfluchte Relikte, erhalte 100 Punkte"
   },
   Task_23874_Name = {
-    Text = "Gut und Böse<size=20><color=#747474>Erwerbe 5 Gold- oder verfluchte Relikte, erhalte 100 Punkte</color></size>"
+    Text = "Egal ob gut oder schlecht <size=20><color=#747474>erhalte 5 Gold oder verfluchtes Relikt, erhalte 100 Punkte</color></size>"
   },
   Task_23875_Desc = {
-    Text = "8 verschiedene Orisonen erhalten und 100 Punkte verdienen."
+    Text = "Erhalte 8 verschiedene Gravuren, erhalte 100 Punkte"
   },
   Task_23875_Name = {
-    Text = "Orison Sammlung <size=20><color=#747474>8 verschiedene Orisons sammeln</color></size>"
+    Text = "Orison-Sammlung <size=20><color=#747474>Erhalte 8 verschiedene Orisonen</color></size>"
   },
   Task_23876_Desc = {
-    Text = "Gewinne 10 Orisonen und erhalte 100 Punkte."
+    Text = "Erhalte 10 Gravuren, erhalte 100 Punkte"
   },
   Task_23876_Name = {
-    Text = "Orison Macht <size=20><color=#747474>10 Orisons erhalten</color></size>"
+    Text = "Kraft des Siegels <size=20><color=#747474>Erhalte 10 Siegel</color></size>"
   },
   Task_23877_Desc = {
-    Text = "Im finalen Kampf benutze Exalt mindestens 4 Mal in einem Zug, um 100 Punkte zu erhalten"
+    Text = "Im Finalkampf in einer Runde mindestens 4 Mal Exaltieren verwenden und 100 Punkte erhalten"
   },
   Task_23877_Name = {
-    Text = "Fatale Magie <size=20><color=#747474>Verwende Exalt mindestens 4 Mal in einer einzigen Runde während des finalen Kampfes</color></size>"
+    Text = "Tödliche Magie <size=20><color=#747474>Im Finalkampf mindestens 4 Mal Exaltieren in einer Runde einsetzen</color></size>"
   },
   Task_23878_Desc = {
-    Text = "Besiege 3 Feinde in einer Runde eines beliebigen Kampfes, um 100 Punkte zu verdienen."
+    Text = "Besiege in einem Kampf in einer Runde 3 Feinde, erhalte 100 Punkte"
   },
   Task_23878_Name = {
-    Text = "Unverzeihlich <size=20><color=#747474>Eliminiere 3 Feinde in einem Zug in jedem Kampf</color></size>"
+    Text = "Unverzeihlich <size=20><color=#747474>In einem Kampf, in einer Runde 3 Feinde besiegen</color></size>"
   },
   Task_23879_Desc = {
-    Text = "8 Relikte erhalten und 100 Punkte verdienen."
+    Text = "Erhalte 8 Artefakte, erhalte 100 Punkte"
   },
   Task_23879_Name = {
-    Text = "Vollständige Ladung <size=20><color=#747474>Erhielte 8 Relikte</color></size>"
+    Text = "Voll beladen zurück <size=20><color=#747474>8 Schöpfungen erhalten</color></size>"
   },
   Task_23885_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_23886_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_23887_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_23888_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_23889_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_23890_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_23891_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_23892_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_23893_Desc = {
-    Text = "Vollständig \"Blasse Nachkommenschaft\" im Normalmodus während des Wandernden."
+    Text = "Clear Psyche Deepdive \"Pale Descendant\": Normal"
   },
   Task_23893_Name = {
     Text = "Abschlussbelohnung"
   },
   Task_23894_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_23895_Desc = {
-    Text = "Vollständig Aufgabenaufzeichnung \"Schatten in der regnerischen Stadt\" Normalmodus"
+    Text = "Abschluss des Einsatzprotokolls „Schatten der Regenstadt\" Normalmodus"
   },
   Task_23895_Name = {
     Text = "Abschlussbelohnung"
   },
   Task_23896_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_24139_Desc = {
-    Text = "Trage mindestens 5 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 5 Schöpfungen"
   },
   Task_24139_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_24140_Desc = {
-    Text = "Spiele mindestens 6 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 6 Karten ausspielen"
   },
-  Task_24140_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_24140_Name = {Text = "Mein Zug"},
   Task_24141_Desc = {
-    Text = "Trage mindestens 5 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 5 Schöpfungen"
   },
   Task_24141_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_24142_Desc = {
-    Text = "Spiele mindestens 6 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 6 Karten ausspielen"
   },
-  Task_24142_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_24142_Name = {Text = "Mein Zug"},
   Task_24177_Desc = {
-    Text = "Flucht aus dem Kraftraum"
+    Text = "Flucht aus dem Kraftwerk"
   },
   Task_24177_Name = {Text = "Ziel"},
   Task_24403_Desc = {
@@ -12475,353 +12931,353 @@ Die Welt ist ihm nicht mehr wichtig.]]
   },
   Task_24403_Name = {Text = "Ziel"},
   Task_24404_Desc = {
-    Text = "Vermeide den Blick von \"N\""
+    Text = "Dem Blick von „N\" ausweichen"
   },
   Task_24404_Name = {Text = "Ziel"},
   Task_24405_Desc = {
-    Text = "Suche nach „Rose Name“-Einladung"
+    Text = "Suche nach der Einladung „Rosenname\""
   },
   Task_24405_Name = {Text = "Ziel"},
   Task_24406_Desc = {
-    Text = "Betritt den künstlichen Bereich, kehre zum Tag des Vorfalls zurück."
+    Text = "In den künstlichen Bereich eintreten, zurück zum Tag des Vorfalls"
   },
   Task_24406_Name = {Text = "Ziel"},
   Task_24407_Desc = {
-    Text = "Fange den Verdächtigen Mann"
+    Text = "Fang den verdächtigen Mann"
   },
   Task_24407_Name = {Text = "Ziel"},
   Task_24408_Desc = {
-    Text = "Hol Maid Karen ein"
+    Text = "Die Dienstmagd Karen einholen"
   },
   Task_24408_Name = {Text = "Ziel"},
   Task_24409_Desc = {
-    Text = "Wehre die Angriffe des geheimnisvollen schwarzen Schattens ab"
+    Text = "Angriffe der mysteriösen Schatten abwehren"
   },
   Task_24409_Name = {Text = "Ziel"},
   Task_24410_Desc = {
-    Text = "Schütze dich vor dem Angriff der Maskierten Schatten"
+    Text = "Angriffe der maskierten Schatten abwehren"
   },
   Task_24410_Name = {Text = "Ziel"},
   Task_24411_Desc = {
-    Text = "Fange Mr. Lambert"
+    Text = "Lambert gefangen nehmen"
   },
   Task_24411_Name = {Text = "Ziel"},
   Task_24412_Desc = {
-    Text = "Wehre Auflösungsmonster ab"
+    Text = "Vertreibe korrosive Monster"
   },
   Task_24412_Name = {Text = "Ziel"},
   Task_24457_Desc = {
-    Text = "Im finalen Kampf benutze Exalt mindestens 3/4 Mal in einem Zug, um 50/100 Punkte zu erhalten."
+    Text = "Im Finalkampf in einer Runde mindestens 3/4 Mal Exaltieren verwenden und 50/100 Punkte erhalten"
   },
   Task_24457_Name = {
-    Text = "Fatale Magie<size=20><color=#747474>Verwende Exalt mindestens 3 Mal in einer Runde des finalen Kampfes</color></size>"
+    Text = "Tödliche Magie <size=20><color=#747474>Im Finalkampf mindestens 3 Mal Exaltieren in einer Runde einsetzen</color></size>"
   },
   Task_24458_Desc = {
-    Text = "7/9/11 Orisonen erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 7/9/11 Gravuren, erhalte 30/60/100 Punkte"
   },
   Task_24458_Name = {
-    Text = "Orison Macht<size=20><color=#747474>7 Orisons erhalten</color></size>"
+    Text = "Kraft des Siegels<size=20><color=#747474>Erhalte 7 Siegel</color></size>"
   },
   Task_24459_Desc = {
-    Text = "4/5/6 goldene Relikte erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 4/5/6 goldene Relikte, erhalte 30/60/100 Punkte"
   },
   Task_24459_Name = {
-    Text = "Strahlendes Gold<size=20><color=#747474>Erhalte 5 Gold Relikte</color></size>"
+    Text = "Glänzendes Gold<size=20><color=#747474>5 goldene Relikte erhalten</color></size>"
   },
   Task_24460_Desc = {
-    Text = "4/5/6 goldene Relikte erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 4/5/6 goldene Relikte, erhalte 30/60/100 Punkte"
   },
   Task_24460_Name = {
-    Text = "Strahlendes Gold<size=20><color=#747474>Erhalte 4 Gold Relikte</color></size>"
+    Text = "Glänzendes Gold<size=20><color=#747474>4 goldene Relikte erhalten</color></size>"
   },
   Task_24461_Desc = {
-    Text = "4/5/6 goldene oder verfluchte Relikte erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 4/5/6 goldene oder verfluchte Relikte, erhalte 30/60/100 Punkte"
   },
   Task_24461_Name = {
-    Text = "Gut und Böse<size=20><color=#747474>Erwerbe 6 Gold- oder verfluchte Relikte</color></size>"
+    Text = "Egal ob gut oder schlecht <size=20><color=#747474>erhalte 6 Gold oder verfluchtes Relikt</color></size>"
   },
   Task_24462_Desc = {
-    Text = "4/5/6 goldene oder verfluchte Relikte erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 4/5/6 goldene oder verfluchte Relikte, erhalte 30/60/100 Punkte"
   },
   Task_24462_Name = {
-    Text = "Gut und Böse<size=20><color=#747474>Erwerbe 4 Gold- oder verfluchte Relikte</color></size>"
+    Text = "Egal ob gut oder schlecht <size=20><color=#747474>erhalte 4 Gold oder verfluchtes Relikt</color></size>"
   },
   Task_24463_Desc = {
-    Text = "4/5/6 goldene oder verfluchte Relikte erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 4/5/6 goldene oder verfluchte Relikte, erhalte 30/60/100 Punkte"
   },
   Task_24463_Name = {
-    Text = "Gut und Böse<size=20><color=#747474>Erwerbe 5 Gold- oder verfluchte Relikte</color></size>"
+    Text = "Egal ob gut oder schlecht <size=20><color=#747474>erhalte 5 Gold oder verfluchtes Relikt</color></size>"
   },
   Task_24464_Desc = {
-    Text = "7/9/11 Orisonen erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 7/9/11 Gravuren, erhalte 30/60/100 Punkte"
   },
   Task_24464_Name = {
-    Text = "Orison Macht<size=20><color=#747474>9 Orisons erwerben</color></size>"
+    Text = "Kraft des Siegels<size=20><color=#747474>Erhalte 9 Siegel</color></size>"
   },
   Task_24465_Desc = {
-    Text = "Wecke 3/4 Erwachte, erhalte 50/100 Punkte."
+    Text = "Erwecke 3/4 Erwecker und erhalte 50/100 Punkte"
   },
   Task_24465_Name = {
-    Text = "Wecke Moment<size=20><color=#747474>Wecke 3 Erwachte</color></size>"
+    Text = "Erwachensmoment <size=20><color=#747474>Erwecke 3 Erwachte</color></size>"
   },
   Task_24466_Desc = {
-    Text = "Spiele 5/7/9 Karten in einem Zug während des Finalen Kampfes und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde 5/7/9 Karten ausspielen und 30/60/100 Punkte erhalten"
   },
   Task_24466_Name = {
-    Text = "Mein Zug <size=20><color=#747474>Karte 9 in einer Runde des Finalen Kampfes spielen</color></size>"
+    Text = "Mein Zug<size=20><color=#747474>Im finalen Kampf spielt man in einer Runde 9 Karten aus</color></size>"
   },
   Task_24467_Desc = {
-    Text = "Wecke 3/4 Erwachte, erhalte 50/100 Punkte."
+    Text = "Erwecke 3/4 Erwecker und erhalte 50/100 Punkte"
   },
   Task_24467_Name = {
-    Text = "Wecke Moment<size=20><color=#747474>Wecke 4 Erwachte</color></size>"
+    Text = "Erwachensmoment <size=20><color=#747474>Erwecke 4 Erwachte</color></size>"
   },
   Task_24468_Desc = {
-    Text = "Im finalen Kampf benutze Exalt mindestens 3/4 Mal in einem Zug, um 50/100 Punkte zu erhalten."
+    Text = "Im Finalkampf in einer Runde mindestens 3/4 Mal Exaltieren verwenden und 50/100 Punkte erhalten"
   },
   Task_24468_Name = {
-    Text = "Fatale Magie<size=20><color=#747474>Verwende Exalt mindestens 4 Mal in einer Runde des finalen Kampfes</color></size>"
+    Text = "Tödliche Magie <size=20><color=#747474>Im Finalkampf mindestens 4 Mal Exaltieren in einer Runde einsetzen</color></size>"
   },
   Task_24469_Desc = {
-    Text = "Gewinne 2/3/4 zusätzliche Arithmetica in einer Runde während des Endkampfes und erhalte 30/60/100 Punkte."
+    Text = "Finalkampf in einer Runde erhält zusätzliche 2/3/4 Arithmetica und 30/60/100 Punkte"
   },
   Task_24469_Name = {
-    Text = "Strategisches Genie <size=20><color=#747474>Gewinne 2 Arithmetica in einer Runde des finalen Kampfes</color></size>"
+    Text = "Göttliche Strategie <size=20><color=#747474>Zusätzlich 2 Arithmetica für eine Runde im Finalkampf</color></size>"
   },
   Task_24470_Desc = {
-    Text = "Gewinne 2/3/4 zusätzliche Arithmetica in einer Runde während des Endkampfes und erhalte 30/60/100 Punkte."
+    Text = "Finalkampf in einer Runde erhält zusätzliche 2/3/4 Arithmetica und 30/60/100 Punkte"
   },
   Task_24470_Name = {
-    Text = "Strategisches Genie <size=20><color=#747474>Gewinne zusätzlich 3 Arithmetica in einem Zug des finalen Kampfes</color></size>"
+    Text = "Göttliche Strategie <size=20><color=#747474>Zusätzlich 3 Arithmetica für eine Runde im Finalkampf</color></size>"
   },
   Task_24471_Desc = {
-    Text = "Habe mindestens 3/4 Symptomkarten und erziele 50/100 Punkte."
+    Text = "Durchführung mit nicht weniger als 3/4 Symptomkarten, Erhalt von 50/100 Punkten"
   },
   Task_24471_Name = {
-    Text = "Terminalerkrankung <size=20><color=#747474>Haben Sie mindestens 3 Symptomkarten bei Abschluss</color></size>"
+    Text = "Unheilbare Krankheit <size=20><color=#747474>Mindestens 3 Symptomkarten bei Abschluss</color></size>"
   },
   Task_24472_Desc = {
-    Text = "Habe mindestens 3/4 Symptomkarten und erziele 50/100 Punkte."
+    Text = "Durchführung mit nicht weniger als 3/4 Symptomkarten, Erhalt von 50/100 Punkten"
   },
   Task_24472_Name = {
-    Text = "Terminalerkrankung <size=20><color=#747474>Haben Sie mindestens 4 Symptomkarten beim Abschluss</color></size>"
+    Text = "Unheilbare Krankheit <size=20><color=#747474>Mindestens 4 Symptomkarten bei Abschluss</color></size>"
   },
   Task_24473_Desc = {
-    Text = "Gewinne 2/3/4 zusätzliche Arithmetica in einer Runde während des Endkampfes und erhalte 30/60/100 Punkte."
+    Text = "Finalkampf in einer Runde erhält zusätzliche 2/3/4 Arithmetica und 30/60/100 Punkte"
   },
   Task_24473_Name = {
-    Text = "Mastermind<size=20><color=#747474>Erhalte 4 Arithmetica pro Zug im letzten Kampf</color></size>"
+    Text = "Göttliche Strategie <size=20><color=#747474>Zusätzlich 4 Arithmetica für eine Runde im Finalkampf</color></size>"
   },
   Task_24474_Desc = {
-    Text = "Habe nicht mehr als 2/1 Karten für einen Erwachten, Punktzahl 50/100."
+    Text = "Abschluss mit maximal 2/1 Erwachungskarten, 50/100 Punkte"
   },
   Task_24474_Name = {
-    Text = "Ignoriert <size=20><color=#747474>Vollständig mit nicht mehr als 2 Karten für alle Erwacher</color></size>"
+    Text = "Übersehen <size=20><color=#747474>Beim Abschluss nicht mehr als 2 Karten pro Erwachten</color></size>"
   },
   Task_24475_Desc = {
-    Text = "Im finalen Kampf benutze Exalt für 3/4/5 aufeinanderfolgende Züge, um 30/60/100 Punkte zu gewinnen."
+    Text = "Im Finalkampf 3/4/5 aufeinanderfolgende Runden Aelius auslösen, 30/60/100 Punkte erhalten"
   },
   Task_24475_Name = {
-    Text = "Horrorshow <size=20><color=#747474>Finalkampf: verwendet exalt für 5 aufeinanderfolgende Runden</color></size>"
+    Text = "Schauspiel des Schreckens<size=20><color=#747474>Endkampf verwendet fünf aufeinanderfolgende Runden Wahnsinn entfesseln</color></size>"
   },
   Task_24476_Desc = {
-    Text = "Habe nicht mehr als 2/1 Karten für einen Erwachten, Punktzahl 50/100."
+    Text = "Abschluss mit maximal 2/1 Erwachungskarten, 50/100 Punkte"
   },
   Task_24476_Name = {
-    Text = "Ignoriert <size=20><color=#747474>Vollständig mit nicht mehr als 1 Karte für alle Erwacher</color></size>"
+    Text = "Übersehen <size=20><color=#747474>Beim Abschluss nicht mehr als 1 Karte pro Erwachten</color></size>"
   },
   Task_24477_Desc = {
-    Text = "Im finalen Kampf benutze Exalt für 3/4/5 aufeinanderfolgende Züge, um 30/60/100 Punkte zu gewinnen."
+    Text = "Im Finalkampf 3/4/5 aufeinanderfolgende Runden Aelius auslösen, 30/60/100 Punkte erhalten"
   },
   Task_24477_Name = {
-    Text = "Horrorshow <size=20><color=#747474>Finalkampf: verwendet exalt für 4 aufeinanderfolgende Runden</color></size>"
+    Text = "Schauspiel des Schreckens<size=20><color=#747474>Endkampf verwendet vier aufeinanderfolgende Runden Wahnsinn entfesseln</color></size>"
   },
   Task_24478_Desc = {
-    Text = "6/7/8 Relikte erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 6/7/8 Artefakte, erhalte 30/60/100 Punkte"
   },
   Task_24478_Name = {
-    Text = "Vollständige Ladung <size=20><color=#747474>Erhielte 7 Relikte</color></size>"
+    Text = "Voll beladen zurück <size=20><color=#747474>7 Schöpfungen erhalten</color></size>"
   },
   Task_24479_Desc = {
-    Text = "6/7/8 Relikte erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 6/7/8 Artefakte, erhalte 30/60/100 Punkte"
   },
   Task_24479_Name = {
-    Text = "Vollständige Ladung <size=20><color=#747474>Erhielte 6 Relikte</color></size>"
+    Text = "Voll beladen zurück <size=20><color=#747474>6 Schöpfungen erhalten</color></size>"
   },
   Task_24480_Desc = {
-    Text = "In einem Zug des finalen Kampfes erhalte einen Schild in Höhe von 25%/50%/75% der maximalen Gesundheit und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde 25%/50%/75% der maximalen Gesundheit als Schild erhalten und 30/60/100 Punkte erhalten"
   },
   Task_24480_Name = {
-    Text = "Stahlkörper<size=20><color=#747474>Erhalte einen Schild, der 25% der maximalen Gesundheit in einer Runde während des Finales entspricht</color></size>"
+    Text = "Körper aus Eisen<size=20><color=#747474>Erhalte 25% des maximalen Lebens als Schild im finalen Kampf in einer Runde</color></size>"
   },
   Task_24481_Desc = {
-    Text = "In einem Zug des finalen Kampfes füge Schaden in Höhe von 20%/30%/40% der maximalen Gesundheit des Bosses zu und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde 20%/30%/40% des maximalen Lebens des Bosses schaden und 30/60/100 Punkte erhalten"
   },
   Task_24481_Name = {
-    Text = "Ankunft des Unrats <size=20><color=#747474>Fügen Sie im letzten Kampf in einer Runde mehr als 30 % der maximalen Gesundheit des Bosses Schaden zu</color></size>"
+    Text = "Ankunft des Unheils<size=20><color=#747474>Im finalen Kampf, über 30% des maximalen Lebens des Bosses in einer Runde verursachen</color></size>"
   },
   Task_24482_Desc = {
-    Text = "6/7/8 Relikte erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 6/7/8 Artefakte, erhalte 30/60/100 Punkte"
   },
   Task_24482_Name = {
-    Text = "Vollständige Ladung <size=20><color=#747474>Erhielte 8 Relikte</color></size>"
+    Text = "Voll beladen zurück <size=20><color=#747474>8 Schöpfungen erhalten</color></size>"
   },
   Task_24483_Desc = {
-    Text = "5/7/9 verschiedene Orisonen erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 5/7/9 verschiedene Gravuren, erhalte 30/60/100 Punkte"
   },
   Task_24483_Name = {
-    Text = "Orison Sammlung<size=20><color=#747474>9 verschiedene Orisons erhalten</color></size>"
+    Text = "Orison-Sammlung<size=20><color=#747474>Erhalte 9 verschiedene Orisonen</color></size>"
   },
   Task_24484_Desc = {
-    Text = "5/7/9 verschiedene Orisonen erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 5/7/9 verschiedene Gravuren, erhalte 30/60/100 Punkte"
   },
   Task_24484_Name = {
-    Text = "Orison Sammlung<size=20><color=#747474>5 verschiedene Orisons erhalten</color></size>"
+    Text = "Orison-Sammlung<size=20><color=#747474>Erhalte 5 verschiedene Orisonen</color></size>"
   },
   Task_24485_Desc = {
-    Text = "5/7/9 verschiedene Orisonen erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 5/7/9 verschiedene Gravuren, erhalte 30/60/100 Punkte"
   },
   Task_24485_Name = {
-    Text = "Orison Sammlung<size=20><color=#747474>7 verschiedene Orisons sammeln</color></size>"
+    Text = "Orison-Sammlung<size=20><color=#747474>Erhalte 7 verschiedene Orisonen</color></size>"
   },
   Task_24486_Desc = {
-    Text = "4/5/6 goldene Relikte erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 4/5/6 goldene Relikte, erhalte 30/60/100 Punkte"
   },
   Task_24486_Name = {
-    Text = "Strahlendes Gold<size=20><color=#747474>Erhalte 6 Gold Relikte</color></size>"
+    Text = "Glänzendes Gold<size=20><color=#747474>6 goldene Relikte erhalten</color></size>"
   },
   Task_24487_Desc = {
-    Text = "Im finalen Kampf benutze Exalt für 3/4/5 aufeinanderfolgende Züge, um 30/60/100 Punkte zu gewinnen."
+    Text = "Im Finalkampf 3/4/5 aufeinanderfolgende Runden Aelius auslösen, 30/60/100 Punkte erhalten"
   },
   Task_24487_Name = {
-    Text = "Horrorshow <size=20><color=#747474>Finalkampf: verwendet exalt für 3 aufeinanderfolgende Runden</color></size>"
+    Text = "Schauspiel des Schreckens<size=20><color=#747474>Endkampf verwendet drei aufeinanderfolgende Runden Wahnsinn entfesseln</color></size>"
   },
   Task_24488_Desc = {
-    Text = "2/3 verfluchte Relikte erhalten und 50/100 Punkte verdienen."
+    Text = "Erhalte 2/3 verfluchte Relikte, erhalte 50/100 Punkte"
   },
   Task_24488_Name = {
-    Text = "Geheimes Versteck<size=20><color=#747474>Erhalte 3 verfluchte Relikte</color></size>"
+    Text = "Geheime Waffe<size=20><color=#747474>Erhalte 3 verfluchte Relikte</color></size>"
   },
   Task_24489_Desc = {
-    Text = "2/3 verfluchte Relikte erhalten und 50/100 Punkte verdienen."
+    Text = "Erhalte 2/3 verfluchte Relikte, erhalte 50/100 Punkte"
   },
   Task_24489_Name = {
-    Text = "Geheime Vorratskammer<size=20><color=#747474>Gewinne 2 verfluchte Relikte</color></size>"
+    Text = "Geheime Waffe<size=20><color=#747474>Erhalte 2 verfluchte Relikte</color></size>"
   },
   Task_24490_Desc = {
-    Text = "In einem Zug des finalen Kampfes erhalte einen Schild in Höhe von 25%/50%/75% der maximalen Gesundheit und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde 25%/50%/75% der maximalen Gesundheit als Schild erhalten und 30/60/100 Punkte erhalten"
   },
   Task_24490_Name = {
-    Text = "Stahlkörper<size=20><color=#747474>Erhalte einen Schild, der 50% der maximalen Gesundheit in einer Runde während des Finales entspricht</color></size>"
+    Text = "Körper aus Eisen<size=20><color=#747474>Erhalte 50% des maximalen Lebens als Schild im finalen Kampf in einer Runde</color></size>"
   },
   Task_24491_Desc = {
-    Text = "Spiele 5/7/9 Karten in einem Zug während des Finalen Kampfes und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde 5/7/9 Karten ausspielen und 30/60/100 Punkte erhalten"
   },
   Task_24491_Name = {
-    Text = "Mein Zug <size=20><color=#747474>7 Karten in einer Runde während des Finalen Kampfes spielen</color></size>"
+    Text = "Mein Zug<size=20><color=#747474>Im finalen Kampf spielt man in einer Runde 7 Karten aus</color></size>"
   },
   Task_24492_Desc = {
-    Text = "7/9/11 Orisonen erhalten und 30/60/100 Punkte verdienen."
+    Text = "Erhalte 7/9/11 Gravuren, erhalte 30/60/100 Punkte"
   },
   Task_24492_Name = {
-    Text = "Orison Macht<size=20><color=#747474>11 Orisons erhalten</color></size>"
+    Text = "Kraft des Siegels<size=20><color=#747474>Erhalte 11 Siegel</color></size>"
   },
   Task_24493_Desc = {
-    Text = "Spiele 5/7/9 Karten in einem Zug während des Finalen Kampfes und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde 5/7/9 Karten ausspielen und 30/60/100 Punkte erhalten"
   },
   Task_24493_Name = {
-    Text = "Mein Zug <size=20><color=#747474>Spiele 5 Karten in einer Runde des Finalen Kampfes</color></size>"
+    Text = "Mein Zug<size=20><color=#747474>Im finalen Kampf spielt man in einer Runde 5 Karten aus</color></size>"
   },
   Task_24494_Desc = {
-    Text = "In einem Zug des finalen Kampfes füge Schaden in Höhe von 20%/30%/40% der maximalen Gesundheit des Bosses zu und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde 20%/30%/40% des maximalen Lebens des Bosses schaden und 30/60/100 Punkte erhalten"
   },
   Task_24494_Name = {
-    Text = "Ankunft des Unrats <size=20><color=#747474>Fügen Sie im letzten Kampf in einer Runde mehr als 40 % der maximalen Gesundheit des Bosses Schaden zu</color></size>"
+    Text = "Ankunft des Unheils<size=20><color=#747474>Im finalen Kampf, über 40% des maximalen Lebens des Bosses in einer Runde verursachen</color></size>"
   },
   Task_24495_Desc = {
-    Text = "In einem Zug des finalen Kampfes erhalte einen Schild in Höhe von 25%/50%/75% der maximalen Gesundheit und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde 25%/50%/75% der maximalen Gesundheit als Schild erhalten und 30/60/100 Punkte erhalten"
   },
   Task_24495_Name = {
-    Text = "Stahlkörper<size=20><color=#747474>Erhalte einen Schild, der 75% der maximalen Gesundheit in einer Runde während des Finales entspricht</color></size>"
+    Text = "Körper aus Eisen<size=20><color=#747474>Erhalte 75% des maximalen Lebens als Schild im finalen Kampf in einer Runde</color></size>"
   },
   Task_24496_Desc = {
-    Text = "In einem Zug des finalen Kampfes füge Schaden in Höhe von 20%/30%/40% der maximalen Gesundheit des Bosses zu und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde 20%/30%/40% des maximalen Lebens des Bosses schaden und 30/60/100 Punkte erhalten"
   },
   Task_24496_Name = {
-    Text = "Ankunft des Unrats <size=20><color=#747474>Fügen Sie im letzten Kampf in einer Runde mehr als 20 % der maximalen Gesundheit des Bosses Schaden zu</color></size>"
+    Text = "Ankunft des Unheils<size=20><color=#747474>Im finalen Kampf, über 20% des maximalen Lebens des Bosses in einer Runde verursachen</color></size>"
   },
   Task_24497_Desc = {
-    Text = "Besiege 3/4 Feinde in einer Runde eines beliebigen Kampfes, um 50/100 Punkte zu verdienen."
+    Text = "Besiege in einem Kampf in einer Runde 3/4 Feinde, erhalte 50/100 Punkte"
   },
   Task_24497_Name = {
-    Text = "Unverzeihlich <size=20><color=#747474>Eliminiere 4 Feinde in einem einzigen Kampfzug</color></size>"
+    Text = "Unverzeihlich<size=20><color=#747474>Besiege in einem Kampf 4 Feinde in einer Runde</color></size>"
   },
   Task_24498_Desc = {
-    Text = "Ziehe in einem Zug während des letzten Kampfes 4/5/6 zusätzliche Karten und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde zusätzlich 4/5/6 Karten ziehen und 30/60/100 Punkte erhalten"
   },
   Task_24498_Name = {
-    Text = "Wieder ziehen, Wieder ziehen <size=20><color=#747474>Ziehe 5 zusätzliche Karten in einem Zug während des letzten Kampfes</color></size>"
+    Text = "Ziehe, ziehe <size=20><color=#747474>Finalkampf, ziehe in einer Runde 5 zusätzliche Karten</color></size>"
   },
   Task_24499_Desc = {
-    Text = "Ziehe in einem Zug während des letzten Kampfes 4/5/6 zusätzliche Karten und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde zusätzlich 4/5/6 Karten ziehen und 30/60/100 Punkte erhalten"
   },
   Task_24499_Name = {
-    Text = "Ziehe erneut, ziehe erneut <size=20><color=#747474>Ziehe 4 zusätzliche Karten pro Zug während des Endkampfes</color></size>"
+    Text = "Noch einmal ziehen<size=20><color=#747474>Eine zusätzliche Ziehung von 4 Karten in der Endphase</color></size>"
   },
   Task_24500_Desc = {
-    Text = "Besiege 3/4 Feinde in einer Runde eines beliebigen Kampfes, um 50/100 Punkte zu verdienen."
+    Text = "Besiege in einem Kampf in einer Runde 3/4 Feinde, erhalte 50/100 Punkte"
   },
   Task_24500_Name = {
-    Text = "Unverzeihlich <size=20><color=#747474>Besiege 3 Feinde in einem einzigen Kampfzug</color></size>"
+    Text = "Unverzeihlich<size=20><color=#747474>In einem Kampf, in einer Runde 3 Feinde besiegen</color></size>"
   },
   Task_24501_Desc = {
-    Text = "Ziehe in einem Zug während des letzten Kampfes 4/5/6 zusätzliche Karten und erhalte 30/60/100 Punkte."
+    Text = "Im Finalkampf in einer Runde zusätzlich 4/5/6 Karten ziehen und 30/60/100 Punkte erhalten"
   },
   Task_24501_Name = {
-    Text = "Ziehe erneut, ziehe erneut <size=20><color=#747474>Ziehe 6 zusätzliche Karten während der letzten Kampf-Runde</color></size>"
+    Text = "Ziehe, ziehe<size=20><color=#747474>Finalkampf, ziehe in einer Runde 6 zusätzliche Karten</color></size>"
   },
   Task_24534_Desc = {
-    Text = "Hol Ramona ein"
+    Text = "Ramona einholen"
   },
   Task_24534_Name = {Text = "Ziel"},
   Task_25013_Desc = {
-    Text = "Schließen Sie den speziellen Bericht \"Ode an die Rose\" im normalen Modus ab"
+    Text = "Abschluss des Einsatzprotokolls „Rosenhymne\" Normalmodus"
   },
   Task_25013_Name = {
     Text = "Abschlussbelohnung"
   },
   Task_25014_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25015_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25016_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25017_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25018_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25019_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25020_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25021_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25022_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25023_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_25024_Desc = {
-    Text = "Vollständig \"Einen Schritt entfernt\" im Normalmodus im Wandern"
+    Text = "Clear Psyche Deepdive \"One Step Away\": Normal"
   },
   Task_25024_Name = {
     Text = "Abschlussbelohnung"
@@ -12831,63 +13287,63 @@ Die Welt ist ihm nicht mehr wichtig.]]
   },
   Task_25164_Name = {Text = "Ziel"},
   Task_25167_Desc = {
-    Text = "Das geheimnisvolle Herrenhaus betreten"
+    Text = "Beim Betreten des mysteriösen Anwesens"
   },
   Task_25167_Name = {Text = "Ziel"},
   Task_25168_Desc = {
-    Text = "Rückkehr zur Box von Lady Sorel"
+    Text = "Zurück in Madame Sorels Loge"
   },
   Task_25168_Name = {Text = "Ziel"},
   Task_34729_Desc = {
-    Text = "Skript Geheimnis·Ultra"
+    Text = "Schriftmysterium·ultra"
   },
   Task_34731_Desc = {
-    Text = "Skript Geheimnis·Chaos"
+    Text = "Schriftmysterium·Chaos"
   },
   Task_34734_Desc = {
     Text = "Sondereinsatzdokument"
   },
   Task_34737_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_34740_Desc = {
-    Text = "Skript Geheimnis·Aequor"
+    Text = "Schriftmysterium·Aequor"
   },
   Task_34741_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_34742_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_34743_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_34744_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_34745_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_34746_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_34748_Desc = {
-    Text = "Skript Geheimnis·Caro"
+    Text = "Schriftmysterium·caro"
   },
   Task_34750_Desc = {
-    Text = "Wird nach dem Abschluss aller Aufgaben im \"Sonderoperationsprotokoll\" freigeschaltet"
+    Text = "Alle Aufgaben von „Sondereinsatzprotokoll\" abgeschlossen"
   },
   Task_34942_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Szenario-Rätsel“ insgesamt 25 Schlüsselbefehle verwenden"
   },
   Task_34943_Desc = {
-    Text = "Sammeln Sie 50 \"Embryo\"-Karten in \"Script Mystery\"."
+    Text = "Im „Schriftmysterium\" erhalte insgesamt 50 „Embryo\""
   },
   Task_34944_Desc = {
-    Text = "Sammeln Sie 10 Ultra-Runden in \"Script Mystery\""
+    Text = "Im „Schriftmysterium\" gehe insgesamt 10 Runden in ultra"
   },
   Task_34945_Desc = {
-    Text = "Sammle 250 Tentakelangriffe in \"Drehbuch-Rätsel\""
+    Text = "Im „Schriftmysterium\" verwende insgesamt 250 Tentakel-Angriffe"
   },
   Task_34946_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Szenario-Rätsel“ 1 Mal gewinnen"
@@ -12896,16 +13352,16 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im “Schriftmysterium“ 1 Mal gewinnen"
   },
   Task_34948_Desc = {
-    Text = "Sammle 100 Tentakelangriffe in \"Drehbuch-Rätsel\""
+    Text = "Im „Schriftmysterium\" verwende insgesamt 100 Tentakel-Angriffe"
   },
   Task_34949_Desc = {
-    Text = "Sammeln Sie 5 Ultra-Runden in \"Script Mystery\""
+    Text = "Im „Schriftmysterium\" gehe insgesamt 5 Runden in ultra"
   },
   Task_34950_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Szenario-Rätsel“ 1 Mal gewinnen"
   },
   Task_34951_Desc = {
-    Text = "Sammle 15 \"Embryo\"-Karten in \"Drehbuch-Rätsel\""
+    Text = "Im „Schriftmysterium\" erhalte insgesamt 15 „Embryo\""
   },
   Task_34952_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Schriftmysterium“ insgesamt 10 Schlüsselbefehle verwenden"
@@ -12914,7 +13370,7 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im \"Szenario-Rätsel\" 1 Mal gewinnen"
   },
   Task_35262_Desc = {
-    Text = "Wird nach dem Abschluss aller Bereichen Aufgaben von \"Drehbuch-Mysterium\" freigeschaltet"
+    Text = "Alle Aufgaben von „Schriftmysterium\" abgeschlossen"
   },
   Task_35263_Desc = {
     Text = "Schlusskapitel"
@@ -12923,162 +13379,160 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Kumulative Ausgaben von 500 Millionen Goldene Rose"
   },
   Task_35808_Name = {
-    Text = "Spendthrift"
+    Text = "Geld wie Heu ausgeben"
   },
   Task_36141_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_36141_Desc2 = {
-    Text = "Resonieren Sie 6 Mal im Ermittlungsereignis \"Twisted Stars\""
+    Text = "Bei der Ermittlung des Ereignisses„verzerrte Sterne\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_36141_Name2 = {
-    Text = "Echo der Begierde II"
+    Text = "Echo des Verlangens II"
   },
   Task_36142_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_36142_Desc2 = {
-    Text = "Vollständig das Ermittlungsereignis \"Verdrehte Sterne\""
+    Text = "Abgeschlossen das Untersuchungsereignis „verzerrte Sterne\""
   },
   Task_36142_Name2 = {
-    Text = "Den Ruf leugnen"
+    Text = "Ruf ablehnen"
   },
   Task_36143_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_36143_Desc2 = {
-    Text = "3 Mal in der Ermittlungsveranstaltung \"Verdrehte Sterne\" resonieren"
+    Text = "Bei der Ermittlung des Ereignisses„verzerrte Sterne\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_36143_Name2 = {
-    Text = "Echos des Verlangens"
+    Text = "Echo des Verlangens"
   },
   Task_36144_Desc = {
-    Text = "Vollständig die Ermittlungsepisode \"Verdrehte Sterne\" auf harter Schwierigkeit"
+    Text = "Abgeschlossen das Untersuchungsereignis „verzerrte Sterne\" in hartem Schwierigkeitsgrad"
   },
   Task_36144_Name = {
-    Text = "Anruf ablehnen·Hart"
+    Text = "Ablehnung des Rufes·hart"
   },
   Task_36145_Desc = {
-    Text = "In der Untersuchung Veranstaltung \"@1@2\" 8 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_36145_Desc2 = {
-    Text = "Resonieren Sie 8 Mal im Ermittlungsereignis \"Twisted Stars\""
+    Text = "Bei der Ermittlung des Ereignisses„verzerrte Sterne\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_36145_Name2 = {
-    Text = "Echo der Begierde III"
+    Text = "Echo des Verlangens III"
   },
   Task_36155_Desc = {
-    Text = "Schütze den Kapitän, während er steuert"
+    Text = "Deckung für den Kapitän"
   },
   Task_36155_Name = {Text = "Ziel"},
   Task_36156_Desc = {
-    Text = "Den Macht-Raum betreten"
+    Text = "In das Kraftwerk eintreten"
   },
   Task_36156_Name = {Text = "Ziel"},
   Task_36157_Desc = {
-    Text = "Finde Gefährte"
+    Text = "Gefährten suchen"
   },
   Task_36157_Name = {Text = "Ziel"},
   Task_36158_Desc = {
-    Text = "Widerstehen Sie dem Angriff des Seefahrers"
+    Text = "Widerstand gegen die Offensive der Seefahrer"
   },
   Task_36158_Name = {Text = "Ziel"},
   Task_36159_Desc = {
-    Text = "Nähere dich dem \"Heiligen Kind\""
+    Text = "Nähern Sie sich dem „Heiligen Kind\""
   },
   Task_36159_Name = {Text = "Ziel"},
   Task_36160_Desc = {
-    Text = "Angriff Widerstehen"
+    Text = "Angriffe abwehren"
   },
   Task_36160_Name = {Text = "Ziel"},
   Task_36161_Desc = {
-    Text = "Rückkehr zum Cockpit"
+    Text = "Zurück ins Cockpit"
   },
   Task_36161_Name = {Text = "Ziel"},
   Task_36162_Desc = {
-    Text = "Wehre die Feinde ab"
+    Text = "Vertreibe Feinde"
   },
   Task_36162_Name = {Text = "Ziel"},
   Task_36163_Desc = {
-    Text = "Kopf zum Cockpit"
+    Text = "Zum Cockpit"
   },
   Task_36163_Name = {Text = "Ziel"},
   Task_36164_Desc = {
-    Text = "Gehe zum Kraftraum"
+    Text = "Gehe zum Kraftwerk"
   },
   Task_36164_Name = {Text = "Ziel"},
-  Task_36169_Desc = {
-    Text = "Gehe zum Platz"
-  },
+  Task_36169_Desc = {Text = "Zum Platz"},
   Task_36169_Name = {Text = "Ziel"},
   Task_36316_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_36316_Name = {
     Text = "Energiesparmodus"
   },
   Task_36317_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_36317_Name = {
     Text = "Energiesparmodus"
   },
   Task_36359_Desc = {
-    Text = "Finde 10 Extraktionspunkte im Hauptgeschichten Kapitel 6 \"@1@2\""
+    Text = "Finde 10 Extraktionspunkte in Kapitel 6 der Hauptgeschichte „@1@2\""
   },
   Task_36359_Desc2 = {
-    Text = "Finde 10 Extraktionspunkte in Kapitel 6 der Hauptgeschichte, \"Verdrehte Sterne\"."
+    Text = "Finde 10 Extraktionspunkte der Hauptstory Kapitel 6 „verzerrte Sterne\""
   },
   Task_36359_Name2 = {
-    Text = "Flüstern des Verborgenen VI"
+    Text = "Verborgene Flüstern VI"
   },
   Task_36622_Desc = {
-    Text = "Der Dorfbewohner, der die Mutation kontrolliert"
+    Text = "Die mutierten Dorfbewohner kontrollieren"
   },
   Task_36622_Name = {Text = "Ziel"},
   Task_36623_Desc = {
-    Text = "Kopf zu Wandas Kammer"
+    Text = "Zum Schlafgemach von Wanda"
   },
   Task_36623_Name = {Text = "Ziel"},
   Task_36624_Desc = {
-    Text = "D-Slime-Monster zurückdrängen"
+    Text = "Weiche dem Monster aus, das den D-Schleim absondert"
   },
   Task_36624_Name = {Text = "Ziel"},
   Task_36842_Desc = {
-    Text = "Vollständig \"Alles wie gewohnt\" im normalen Modus in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\": Normal"
   },
   Task_36842_Name = {
     Text = "Abschlussbelohnung"
   },
   Task_36864_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_36872_Desc = {
-    Text = "Jede Verwendung der Notfall-Gnosis reduziert die Ermittlungspunktzahl um 30 %."
+    Text = "Jede Nutzung eines Notfallwissenskörpers senkt die Untersuchungsbewertung um 30%"
   },
   Task_36872_Name = {
-    Text = "Mentale Überlastung  <size=20><color=#747474>Jede Verwendung von Notfall-Gnosis verringert den Ermittlungspunktestand um 30%.</color></size>"
+    Text = "Gedankliche Erschöpfung <size=20><color=#747474>Jede Nutzung des Notfallbewusstseins senkt die Bewertung um 30%</color></size>"
   },
   Task_38749_Desc = {
-    Text = "Erschöpfen Sie 180 Menophin"
+    Text = "Verbrauche 180 Menophin"
   },
   Task_38750_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_38751_Desc = {
-    Text = "Wie deine Alumni 10 Mal"
+    Text = "Gib 10 Likes an Alumni"
   },
   Task_38752_Desc = {
-    Text = "Schließen Sie die wöchentlichen Prüfungen ab"
+    Text = "Abschluss der wöchentlichen Prüfung"
   },
   Task_38753_Desc = {
-    Text = "Führen Sie 3 Aufträge aus"
+    Text = "Führe 3 Aufträge aus"
   },
   Task_38754_Desc = {
-    Text = "Vollständige alle Ausbildungsmissionen"
+    Text = "Abschluss aller Trainingsaufgaben"
   },
   Task_38755_Desc = {
-    Text = "Erziele 1 Sieg im Phantasmagorischen Tauchgang"
+    Text = "Phantasmaler Sturzflug Sieg 1 Mal"
   },
   Task_38814_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker einmal in der “Stadt im See“ gewinnen"
@@ -13090,13 +13544,13 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker dreimal im „Stadt im See“ gewinnen"
   },
   Task_38817_Desc = {
-    Text = "Stadt im See·Caro"
+    Text = "Stadt im See·Fleisch"
   },
   Task_38818_Desc = {
-    Text = "Jede Reminiszenz in \"Offenbarung\" beseitigen"
+    Text = "Abschluss „Apokalypse\" beliebige Rückerinnerung"
   },
   Task_38819_Desc = {
-    Text = "\"A Segment of Memory\" in jeder Erinnerung erfolgreich abschließen"
+    Text = "Abschluss „Eine Erinnerung\" beliebige Rückerinnerung"
   },
   Task_38820_Desc = {
     Text = "5-mal mit einem Überdimensionalen Grenzgebiet-Erwecker in der “Stadt im See“ gewinnen"
@@ -13108,13 +13562,13 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker einmal im „Stadt im See“ gewinnen."
   },
   Task_38823_Desc = {
-    Text = "Stadt im See·Aequor"
+    Text = "Stadt im See·Tiefsee"
   },
   Task_38824_Desc = {
-    Text = "\"Kleine Canna\" in jeder Erinnerung abschließen"
+    Text = "Abschluss „Freesie\" beliebige Rückerinnerung"
   },
   Task_38825_Desc = {
-    Text = "Vollständig eine beliebige Erinnerung an \"Der Brunnen\""
+    Text = "Abschluss „Brunnen\" beliebige Rückerinnerung"
   },
   Task_38826_Desc = {
     Text = "Bewusstseinsdrift"
@@ -13129,19 +13583,19 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker einmal in der „Stadt im See“ gewinnen."
   },
   Task_38830_Desc = {
-    Text = "Clear jede Reminiszenz in \"Mirage\""
+    Text = "Abschluss „Fata Morgana\" beliebige Rückerinnerung"
   },
   Task_38831_Desc = {
     Text = "Stadt im See·Chaos"
   },
   Task_38832_Desc = {
-    Text = "Vollständig \"Realität\" in jeder Erinnerung"
+    Text = "Abschluss „Wahrheit\" beliebige Rückerinnerung"
   },
   Task_38833_Desc = {
-    Text = "Stadt im See · Erinnerung"
+    Text = "Stadt im See·Erinnerung"
   },
   Task_38834_Desc = {
-    Text = "Vollständig \"Stadt des Goldes\" in jeder Erinnerung"
+    Text = "Abschluss von „Goldene Stadt\" in beliebiger Erinnerung"
   },
   Task_38835_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker einmal in der “Stadt im See“ gewinnen"
@@ -13153,37 +13607,37 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker dreimal im „Stadt im See“ gewinnen"
   },
   Task_38838_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_38839_Desc = {
-    Text = "City im See·Ultra"
+    Text = "Stadt im See·Hyperdimension"
   },
   Task_38840_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_39279_Desc = {
-    Text = "Jede Nutzung eines Notfallwissenskörpers senkt die Untersuchungsbewertung um 20%"
+    Text = "Jede Nutzung eines Notfallwissenskörpers senkt die Untersuchungsbewertung um 20%. (Verwendungen: {s1})"
   },
   Task_39279_Name = {
-    Text = "Mirage Rescue<size=20><color=#747474>Jede Verwendung der Notfall-Gnosis reduziert den Ermittlungspunktestand um 20 %.</color></size>"
+    Text = "Illusionsrettung<size=20><color=#747474>Jede Nutzung eines Notfallwissens senkt die Bewertung um 20% </color></size>"
   },
   Task_40465_Desc = {
-    Text = "Aktiviere den Tod-Widerstand 1/2/3 Mal oder mehr, um 100/300/500 Punkte zu erhalten."
+    Text = "1/2/3 Mal Todeswiderstand auslösen, 100/300/500 Punkte erhalten"
   },
   Task_40465_Name = {
-    Text = "Am Rande von Leben und Tod<size=20><color=#747474>Auslöse 1 Widerstand gegen den Tod</color></size>"
+    Text = "Am Rande des Todes<size=20><color=#747474>1 Mal Todeswiderstand ausgelöst</color></size>"
   },
   Task_40466_Desc = {
-    Text = "Aktiviere den Tod-Widerstand 1/2/3 Mal oder mehr, um 100/300/500 Punkte zu erhalten."
+    Text = "1/2/3 Mal Todeswiderstand auslösen, 100/300/500 Punkte erhalten"
   },
   Task_40466_Name = {
-    Text = "Rand des Lebens und des Todes<size=20><color=#747474>Widerstand 3+ Mal auslösen</color></size>"
+    Text = "Am Rande des Todes<size=20><color=#747474>Mehr als 3 Mal Todeswiderstand ausgelöst</color></size>"
   },
   Task_40467_Desc = {
-    Text = "Aktiviere den Tod-Widerstand 1/2/3 Mal oder mehr, um 100/300/500 Punkte zu erhalten."
+    Text = "1/2/3 Mal Todeswiderstand auslösen, 100/300/500 Punkte erhalten"
   },
   Task_40467_Name = {
-    Text = "Rand des Lebens und des Todes<size=20><color=#747474>Auslösungen des Todeswiderstands 2 Mal</color></size>"
+    Text = "Am Rande des Todes<size=20><color=#747474>2 Mal Todeswiderstand ausgelöst</color></size>"
   },
   Task_40468_Desc = {
     Text = "Besitzt 5/6/7/8 Schöpfungen, erhalte 250/500/750/1000 Punkte."
@@ -13195,142 +13649,132 @@ Die Welt ist ihm nicht mehr wichtig.]]
     Text = "Besitzt 5/6/7/8 Schöpfungen, erhalte 250/500/750/1000 Punkte."
   },
   Task_40469_Name = {
-    Text = "Realitätskollektion<size=20><color=#747474>Besitze 7 Relikte</color></size>"
+    Text = "Realitätssammlung<size=20><color=#747474>Besitze 7 Schöpfungen</color></size>"
   },
   Task_40470_Desc = {
     Text = "Besitze 5/6/7/8 Schöpfungen, erhalte 250/500/750/1000 Punkte."
   },
   Task_40470_Name = {
-    Text = "Realitätskollektion<size=20><color=#747474>Besitze 6 Relikte</color></size>"
+    Text = "Realitätssammlung<size=20><color=#747474>Besitze 6 Schöpfungen</color></size>"
   },
   Task_40471_Desc = {
-    Text = [[
-Finale Schlacht innerhalb von 11/10/9/8 Runden gewinnen, 250/500/750/1000
-/1000 Punkte erhalten.]]
+    Text = "Gewinne den Endkampf in ≤11/10/9/8 Zügen (+250/+500/+750/+1.000 Pkt.)"
   },
   Task_40471_Name = {
-    Text = "Schnelle Traumjagd<size=20><color=#747474>Besiege den Boss in 8 Runden</color></size>"
+    Text = "Schnelle Träumerei <size=20><color=#747474>Besiege den Boss in ≤8 Zügen</color></size>"
   },
   Task_40472_Desc = {
-    Text = [[
-Finale Schlacht innerhalb von 11/10/9/8 Runden gewinnen, 250/500/750/1000
-/1000 Punkte erhalten.]]
+    Text = "Gewinne den Endkampf in ≤11/10/9/8 Zügen (+250/+500/+750/+1.000 Pkt.)"
   },
   Task_40472_Name = {
-    Text = "Schnelle Traumjagd<size=20><color=#747474>Besiege den Boss in 8 Runden</color></size>"
+    Text = "Schnelle Träumerei <size=20><color=#747474>Besiege den Boss in ≤8 Zügen</color></size>"
   },
   Task_40473_Desc = {
-    Text = [[
-Finale Schlacht innerhalb von 11/10/9/8 Runden gewinnen, 250/500/750/1000
-/1000 Punkte erhalten.]]
+    Text = "Gewinne den Endkampf in ≤11/10/9/8 Zügen (+250/+500/+750/+1.000 Pkt.)"
   },
   Task_40473_Name = {
-    Text = "Schnelle Traumverfolgung<size=20><color=#747474>Besiege den Boss in 9 Runden</color></size>"
+    Text = "Schnelle Träumerei <size=20><color=#747474>Besiege den Boss in ≤9 Zügen</color></size>"
   },
   Task_40474_Desc = {
-    Text = [[
-Finale Schlacht innerhalb von 11/10/9/8 Runden gewinnen, 250/500/750/1000
-/1000 Punkte erhalten.]]
+    Text = "Gewinne den Endkampf in ≤11/10/9/8 Zügen (+250/+500/+750/+1.000 Pkt.)"
   },
   Task_40474_Name = {
-    Text = "Schneller Traumangriff<size=20><color=#747474>Besiege den Boss in 10 Runden</color></size>"
+    Text = "Schnelle Träumerei <size=20><color=#747474>Besiege den Boss in ≤10 Zügen</color></size>"
   },
   Task_40475_Desc = {
-    Text = [[
-Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
-/1000 Punkte erhalten.]]
+    Text = "Gewinne den Endkampf in ≤11/10/9/8 Zügen (+250/+500/+750/+1.000 Pkt.)"
   },
   Task_40475_Name = {
-    Text = "Stiller Sprint<size=20><color=#747474>Den Boss innerhalb von 11 Runden besiegen</color></size>"
+    Text = "Schnelle Träumerei <size=20><color=#747474>Besiege den Boss in ≤11 Zügen</color></size>"
   },
   Task_40476_Desc = {
-    Text = "Gewinne die Endschlacht und verdiene 1000 Punkte."
+    Text = "Im Finalkampf gewinnen, 1000 Punkte erhalten"
   },
   Task_40476_Name = {
-    Text = "Sieg im Finalen Traum Denkmal<size=20><color=#747474>Sieg im Bosskampf</color></size>"
+    Text = "Endtraum-Monolith<size=20><color=#747474>Sieg im Bosskampf</color></size>"
   },
   Task_41334_Desc = {
-    Text = "Wehre den Boss{s1} ab"
+    Text = "Vertreibe den Boss {s1}"
   },
   Task_41334_Name = {Text = "Ziel"},
   Task_41367_Desc = {
-    Text = "Vollständiges Kapitel 3 der \"Ermittlungsoperation\""
+    Text = "Vollende „Ermittlungsoperation\" Kapitel 3"
   },
   Task_41368_Desc = {
-    Text = "Vollständiges Kapitel 5 der \"Ermittlungsoperation\""
+    Text = "Vollende „Ermittlungsoperation\" Kapitel 5"
   },
   Task_41369_Desc = {
-    Text = "Vollständiges Kapitel 4 der \"Ermittlungsoperation\""
+    Text = "Vollende „Ermittlungsoperation\" Kapitel 4"
   },
   Task_41370_Desc = {
-    Text = "Vollständiges Kapitel 2 der \"Ermittlungsoperation\""
+    Text = "Vollende „Ermittlungsoperation\" Kapitel 2"
   },
   Task_41371_Desc = {
-    Text = "Erstes Mal 325 Trainingspunkte erreicht"
+    Text = "Spezialtrainingswert erreicht erstmals 325"
   },
   Task_41372_Desc = {
-    Text = "Der Sondertrainingswert erreicht erstmals 350"
+    Text = "Spezialtrainingswert erreicht erstmals 350"
   },
   Task_41373_Desc = {
-    Text = "Der Sondertrainingswert erreicht erstmals 225"
+    Text = "Spezialtrainingswert erreicht erstmals 225"
   },
   Task_41374_Desc = {
-    Text = "Erstes Mal 300 Trainingspunkte erreicht"
+    Text = "Spezialtrainingswert erreicht erstmals 300"
   },
   Task_41375_Desc = {
-    Text = "Trainingspunkte erreichen zum ersten Mal 100"
+    Text = "Spezialtrainingswert erreicht erstmals 100"
   },
   Task_41376_Desc = {
-    Text = "Erstes Mal 150 Trainingspunkte erreicht"
+    Text = "Spezialtrainingswert erreicht erstmals 150"
   },
   Task_41377_Desc = {
-    Text = "Erste Mal 50 Trainingspunkte erreicht"
+    Text = "Spezialtrainingswert erreicht erstmals 50"
   },
   Task_41380_Desc = {
-    Text = "Vollständig alle oben genannten Erinnerungsaufgaben"
+    Text = "Abschluss aller oben genannten Erinnerungsaufgaben"
   },
   Task_43476_Desc = {
-    Text = "Hüter erreicht Level 55"
+    Text = "Geheimnisträger erreicht Level 55"
   },
   Task_43476_Name = {
-    Text = "Hüter Prüfung IV"
+    Text = "Geheimnisträger-Test IV"
   },
   Task_43477_Desc = {
-    Text = "Hüter erreicht Level 45"
+    Text = "Geheimnisträger erreicht Level 45"
   },
   Task_43477_Name = {
-    Text = "Hüter Prüfung III"
+    Text = "Geheimnisträger-Test III"
   },
   Task_43514_Desc = {
-    Text = "Wehre Glen und seine Gruppe ab"
+    Text = "Vertreibe Glen und andere"
   },
   Task_43514_Name = {Text = "Ziel"},
   Task_43561_Desc = {
-    Text = "Vollständige Ermittlung Hauptmission Kapitel 6 \"Verdrehte Sterne\""
+    Text = "Freigeschaltet nach Abschluss von Level 6–15"
   },
   Task_43562_Desc = {
-    Text = "Vollständige Ermittlung Hauptverlauf Kapitel 5 \"Augen des Sturms\""
+    Text = "Schließe Level 5-15 ab"
   },
   Task_43563_Desc = {
-    Text = "Vollständige Ermittlung Hauptverlauf Kapitel 3 \"Achte auf die Hunde\""
+    Text = "Schließe Level 3-14 ab"
   },
   Task_43564_Desc = {
-    Text = "Vollständig Ermittlung Hauptmission Kapitel 6 \"Verdrehte Sterne\" im Schwierigkeitsgrad Hart"
+    Text = "Freigeschaltet nach Abschluss von Level 6–10 (Schwierig)"
   },
   Task_43565_Desc = {
-    Text = "Vollständig das Hauptuntersuchungskapitel 4 \"In Stille\" auf harter Schwierigkeit"
+    Text = "Vergessenes Kapitel, Kapitel 4 „In der Stille“: Schwierig abgeschlossen"
   },
   Task_43566_Desc = {
-    Text = "Vollständig Ermittlung Hauptgeschichte Kapitel 3 \"Vorsicht vor Hunden\" im Schwierigkeitsgrad Hart"
+    Text = "Vergessenes Kapitel, Kapitel 3 „Vorsicht vor bösen Hunden“: Schwierig abgeschlossen"
   },
   Task_43567_Desc = {
-    Text = "Vollständig Ermittlung Hauptgeschichte Kapitel 5 \"Sturmauge\" im Schwierigkeitsgrad Hart"
+    Text = "Vergessenes Kapitel, Kapitel 5 „Sturm Auge“: Schwierig abgeschlossen"
   },
   Task_43568_Desc = {
-    Text = "Schließen Sie die Hauptuntersuchung Kapitel 4 \"In Stille\" ab"
+    Text = "Schließe Level 4-16 ab"
   },
   Task_43822_Desc = {
-    Text = "Besitze einen Erwachten auf Level 80"
+    Text = "Besitzt 1 Level-80-Erweckten"
   },
   Task_43822_Name = {
     Text = "„Kraft der Transzendenz\"I"
@@ -13351,7 +13795,7 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Einmaliger Schaden erreicht 50000"
   },
   Task_43826_Name = {
-    Text = "Der unerträgliche Schmerz des Lebens II"
+    Text = "Die unerträgliche Last des Lebens II"
   },
   Task_43827_Desc = {
     Text = "Einmaliger Schaden erreicht 100000"
@@ -13360,16 +13804,16 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Der unerträgliche Schmerz des Lebens III"
   },
   Task_43828_Desc = {
-    Text = "Habe 3 Erwachte auf Stufe 80"
+    Text = "Besitzt 3 Level-80-Erweckte"
   },
   Task_43828_Name = {
-    Text = "\"Macht Jenseits\" III"
+    Text = "„Kraft der Transzendenz\"III"
   },
   Task_43829_Desc = {
-    Text = "Habe 2 Erwachte auf Stufe 80"
+    Text = "Besitzt 2 Level-80-Erweckte"
   },
   Task_43829_Name = {
-    Text = "\"Macht Jenseits\" II"
+    Text = "„Kraft der Transzendenz\"II"
   },
   Task_43831_Desc = {
     Text = "Füge dem Feind 10000 Schichten Gift hinzu"
@@ -13378,73 +13822,73 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Gift der Realität I"
   },
   Task_43832_Desc = {
-    Text = "Vervollständige \"Wunsch des Ritters\" in The Wandering"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Wunsch des Ritters“"
   },
   Task_43832_Name = {
     Text = "Tausendundeine Nacht"
   },
   Task_43833_Desc = {
-    Text = "Schließe \"Brennendes Bankett\" in Der Wandering ab"
+    Text = "Clear Psyche Deepdive \"Feast of Flames\""
   },
   Task_43833_Name = {
-    Text = "Nichts Neues unter dem Mond"
+    Text = "Unter dem Mondlicht gibt es nichts Neues"
   },
   Task_43834_Desc = {
-    Text = "Vollständig den Sonderbericht \"Ode an die Rose\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Lob der Rose\" in hartem Schwierigkeitsgrad"
   },
   Task_43834_Name = {
-    Text = "Rote Rose wird nicht schweigen · Hart"
+    Text = "Die rote Rose wird nicht schweigen - hart"
   },
   Task_43835_Desc = {
-    Text = "Vollständig den Sonderbericht \"Magie der Geschichten\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Magie der Geschichte\" in hartem Schwierigkeitsgrad"
   },
   Task_43835_Name = {
-    Text = "Einfaches Kindheit · Hart"
+    Text = "Einfache Kindheit·hart"
   },
   Task_43836_Desc = {
-    Text = "Schließen Sie den speziellen Bericht \"Magie der Geschichten\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Magie der Geschichte\""
   },
   Task_43836_Name = {
-    Text = "Eine gewöhnliche Kindheit"
+    Text = "Einfache Kindheit"
   },
   Task_43837_Desc = {
-    Text = "Vollständig den Sonderbericht \"Schatten der Reganstadt\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Schattenspiele der Regensiedlung\" in hartem Schwierigkeitsgrad"
   },
   Task_43837_Name = {
-    Text = "Hexe der Ära · Hart"
+    Text = "Die Hexe der Zeit · hart"
   },
   Task_43838_Desc = {
-    Text = "Vollständig den Sonderbericht \"Schatten der Reganstadt\" abschließen"
+    Text = "Abschluss des Einsatzprotokolls „Schatten der Regenstadt\""
   },
   Task_43838_Name = {
-    Text = "Hexe einer Ära"
+    Text = "Hexe der Zeit"
   },
   Task_43839_Desc = {
-    Text = "Schließen Sie den speziellen Bericht \"Ode an die Rose\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Rosenhymne\""
   },
   Task_43839_Name = {
-    Text = "Rote Rosen bleiben nie still"
+    Text = "Rote Rose schweigt nicht"
   },
   Task_43840_Desc = {
-    Text = "2000 Kämpfe in der Traphase"
+    Text = "Im Traphase-Kampf 2000 mal"
   },
   Task_43840_Name = {
     Text = "Phasenüberlappung V"
   },
   Task_43843_Desc = {
-    Text = "Ein SSR Rad des Schicksals demontieren"
+    Text = "Ein SSR-Lebensrad zerlegen"
   },
   Task_43843_Name = {
-    Text = "Weltliche Besitztümer"
+    Text = "Äußere Besitztümer"
   },
   Task_43844_Desc = {
-    Text = "Rad des Schicksals 700-mal gestapelt"
+    Text = "Schicksalsrad 700 Mal gestapelt"
   },
   Task_43844_Name = {
     Text = "Zukunft der Quantenverschränkung I"
   },
   Task_43845_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 1.000 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 1000 Mal"
   },
   Task_43845_Name = {
     Text = "„Meister der Waffen\"VIII"
@@ -13456,175 +13900,175 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "„Meister der Waffen\"IX"
   },
   Task_43847_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 1.200 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 1200 Mal"
   },
   Task_43847_Name = {
     Text = "„Meister der Waffen\"X"
   },
   Task_43849_Desc = {
-    Text = "Zerleg 100 Räder des Schicksals"
+    Text = "100 Lebensräder zerlegen"
   },
   Task_43849_Name = {
     Text = "Wertvolle Neugier"
   },
   Task_43850_Desc = {
-    Text = "Zerleg 200 Räder des Schicksals"
+    Text = "200 Lebensräder zerlegen"
   },
   Task_43850_Name = {
-    Text = "Freude der Zerteilung"
+    Text = "Das Vergnügen, in Stücke zu reißen"
   },
   Task_43851_Desc = {
-    Text = "Zerleg 300 Räder des Schicksals"
+    Text = "300 Lebensräder zerlegen"
   },
   Task_43851_Name = {
     Text = "Das Universum in einer Nussschale"
   },
   Task_43863_Desc = {
-    Text = "Kämpfe 1000 Mal in Traphase"
+    Text = "Im Traphase-Kampf 1000 mal"
   },
   Task_43863_Name = {
-    Text = "Phase Überlappung IV"
+    Text = "Phasenüberlappung IV"
   },
   Task_43864_Desc = {
-    Text = "500 Kämpfe in der Traphase"
+    Text = "Im Traphase-Kampf 500 mal"
   },
   Task_43864_Name = {
     Text = "Phasenüberlappung III"
   },
   Task_43866_Desc = {
-    Text = "Vollständig 100 phantasmale Eintauchungen"
+    Text = "Abgeschlossen 100-mal phantasmaler Sturzflug"
   },
   Task_43866_Name = {
-    Text = "Flaches Abenteuer"
+    Text = "Oberflächliches Abenteuer"
   },
   Task_43867_Desc = {
-    Text = "250 Kämpfe in der Traphase"
+    Text = "Im Traphase-Kampf 250 mal"
   },
   Task_43867_Name = {
-    Text = "Phase Überlappung II"
+    Text = "Phasenüberlappung II"
   },
   Task_43868_Desc = {
-    Text = "100 Kämpfe in der Traphase"
+    Text = "Im Traphase-Kampf 100 mal"
   },
   Task_43868_Name = {
-    Text = "Phase Überlappung I"
+    Text = "Phasenüberlappung I"
   },
   Task_43869_Desc = {
-    Text = "Erreiche Affinitätslevel 10 mit 40 Erweckten"
+    Text = "Mit 40 Erweckern erreicht das Affinitätslevel 10"
   },
   Task_43869_Name = {
-    Text = "Meine kostbaren Flügel"
+    Text = "Ihr seid alle meine Flügel"
   },
   Task_43873_Desc = {
-    Text = "Rad des Schicksals 600-mal gestapelt"
+    Text = "Schicksalsrad 600 Mal gestapelt"
   },
   Task_43873_Name = {
-    Text = "Verflochtenes Schicksal VI"
+    Text = "Verflochtene Schicksale VI"
   },
   Task_43874_Desc = {
-    Text = "Rad des Schicksals 500-mal gestapelt"
+    Text = "Schicksalsrad 500 Mal gestapelt"
   },
   Task_43874_Name = {
-    Text = "Verflochtenes Schicksal V"
+    Text = "Verflochtene Schicksale V"
   },
   Task_43875_Desc = {
-    Text = "Rad des Schicksals 400-mal gestapelt"
+    Text = "Schicksalsrad 400 Mal gestapelt"
   },
   Task_43875_Name = {
     Text = "Verflochtene Schicksale IV"
   },
   Task_43876_Desc = {
-    Text = "Rad des Schicksals 300-mal gestapelt"
+    Text = "Schicksalsrad 300 Mal gestapelt"
   },
   Task_43876_Name = {
-    Text = "Verflochtenes Schicksal III"
+    Text = "Verflochtene Schicksale III"
   },
   Task_43877_Desc = {
-    Text = "Rad des Schicksals 200-mal gestapelt"
+    Text = "Schicksalsrad 200 Mal gestapelt"
   },
   Task_43877_Name = {
-    Text = "Verflochtenes Schicksal II"
+    Text = "Verflochtene Schicksale II"
   },
   Task_43878_Desc = {
-    Text = "Rad des Schicksals 100-mal gestapelt"
+    Text = "Schicksalsrad 100 Mal gestapelt"
   },
   Task_43878_Name = {
-    Text = "Verflochtenes Schicksal I"
+    Text = "Verflochtene Schicksale I"
   },
   Task_43880_Desc = {
-    Text = "Erwecker-Aktivierung: Erleuchte 600 Mal"
+    Text = "Wachkörper hat die Erleuchtung 600 Mal aktiviert"
   },
   Task_43880_Name = {
-    Text = "Ruf aus der Ferne"
+    Text = "Unbekannter Ruf"
   },
   Task_43881_Desc = {
-    Text = "Erwecker-Aktivierung: Erleuchte 500 Mal"
+    Text = "Wachkörper hat die Erleuchtung 500 Mal aktiviert"
   },
   Task_43881_Name = {
-    Text = "Fusion von Geist und Fleisch IV"
+    Text = "Verschmelzung von Geist und Fleisch IV"
   },
   Task_43882_Desc = {
-    Text = "Erwecker-Aktivierung: Erleuchte 400 Mal"
+    Text = "Wachkörper hat die Erleuchtung 400 Mal aktiviert"
   },
   Task_43882_Name = {
-    Text = "Fusion von Geist und Fleisch III"
+    Text = "Verschmelzung von Geist und Fleisch III"
   },
   Task_43883_Desc = {
-    Text = "Vollständig \"Eine Melodie formen\" in harter Schwierigkeit in Der Wanderer"
+    Text = "Abschluss des Wanderns „Die Melodie der Skulptur\" auf hartem Schwierigkeitsgrad"
   },
   Task_43883_Name = {
-    Text = "Alephs Geheimnis·Hart"
+    Text = "Das Geheimnis von Aleph·Hart"
   },
   Task_43884_Desc = {
-    Text = "Vollständig \"Blut und Sand\" im harten Schwierigkeitsgrad im Wandernden"
+    Text = "Abschluss des Wanderns „Blut und Sand\" auf hartem Schwierigkeitsgrad"
   },
   Task_43884_Name = {
-    Text = "Märchen des Biests·Hart"
+    Text = "Das Biest sprach - schwierig"
   },
   Task_43885_Desc = {
-    Text = "Vollständig \"Einen Schritt entfernt\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"One Step Away\""
   },
   Task_43885_Name = {
-    Text = "Der Botschafter des Kreislaufs"
+    Text = "Schaltkreis-Bote"
   },
   Task_43886_Desc = {
-    Text = "Schließe \"Alles wie gewohnt\" im Wandern ab"
+    Text = "Clear Psyche Deepdive \"Eadem Omnia\""
   },
   Task_43886_Name = {
     Text = "Die unsichtbare Stadt"
   },
   Task_43887_Desc = {
-    Text = "Vollständig \"Wunsch des Ritters\" in harter Schwierigkeit in Der Wanderer"
+    Text = "Abgeschlossen das Wandern „Wunsch des Ritters\" in hartem Schwierigkeitsgrad"
   },
   Task_43887_Name = {
-    Text = "Tausendundeine Nacht · Hart"
+    Text = "Tausend und eine Nacht · hart"
   },
   Task_43888_Desc = {
-    Text = "Schließe \"Brennendes Bankett\" auf Hart-Schwierigkeitsgrad in Der Wandering ab"
+    Text = "Clear Psyche Deepdive \"Feast of Flames\": Hard"
   },
   Task_43888_Name = {
-    Text = "Nichts Neues unter dem Mond · Hart"
+    Text = "Unter dem Mondlicht gibt es keine Neuigkeiten·hart"
   },
   Task_43889_Desc = {
-    Text = "Vollständig \"Lied formen\" im Wandern"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Wie eine Melodie geschnitzt“"
   },
   Task_43889_Name = {
-    Text = "Geheimnis von Aleph"
+    Text = "Alephs Geheimnis"
   },
   Task_43890_Desc = {
-    Text = "Schließe \"Blut und Sand\" in Der Wandering ab"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Blut und Sand“"
   },
   Task_43890_Name = {
-    Text = "So sprach das Tier"
+    Text = "So spricht das Biest"
   },
   Task_43891_Desc = {
-    Text = "Vollständig \"Verdrehter Kern\" im Wandern"
+    Text = "Abgeschlossen die Bewusstseinsdrift „Verzerrter Kern“"
   },
   Task_43891_Name = {
-    Text = "Träumen mechanische Puppen?"
+    Text = "Träumen Maschinenmenschen?"
   },
   Task_43892_Desc = {
-    Text = "Vollständig \"Blasse Nachkommen\" in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\""
   },
   Task_43892_Name = {
     Text = "Mein Demian"
@@ -13636,34 +14080,34 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Gift der Realität II"
   },
   Task_43896_Desc = {
-    Text = "Vollständig \"Einen Schritt entfernt\" in harter Schwierigkeit in Der Wanderer"
+    Text = "Clear Psyche Deepdive \"One Step Away\": Hard"
   },
   Task_43896_Name = {
-    Text = "Kreis-Bote·Hart"
+    Text = "Botschafter des Kreises - hart"
   },
   Task_43897_Desc = {
     Text = "10000 Wachrituale durchführen"
   },
   Task_43897_Name = {
-    Text = "Gnosis Sänger"
+    Text = "Wissenssänger"
   },
   Task_43898_Desc = {
-    Text = "Vollständig \"Verdrehter Kern\" im harten Schwierigkeitsgrad im Wandernden"
+    Text = "Abschluss des Wanderns „Der verzerrte Kern\" auf hartem Schwierigkeitsgrad"
   },
   Task_43898_Name = {
-    Text = "Träumen Androiden·Hart"
+    Text = "Machen mechanische Puppen Träume? · Hart"
   },
   Task_43899_Desc = {
     Text = "Kumulative Ausgaben von 100000 das schwarze Siegel"
   },
   Task_43899_Name = {
-    Text = "Willkommen zu \"Licht\"IV"
+    Text = "Willkommen „Licht\" IV"
   },
   Task_43900_Desc = {
     Text = "Kumulative Ausgaben von 50000 das schwarze Siegel"
   },
   Task_43900_Name = {
-    Text = "Willkommen zu \"Light\" III"
+    Text = "Willkommen „Licht\" III"
   },
   Task_43901_Desc = {
     Text = "Kumulative Ausgaben von 25000 das schwarze Siegel"
@@ -13675,281 +14119,275 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Kumulative Ausgaben von 10000 das schwarze Siegel"
   },
   Task_43902_Name = {
-    Text = "Willkommen \"Licht\" I"
+    Text = "Willkommen „Licht\" I"
   },
   Task_43903_Desc = {
-    Text = "Besitze 100 Level 12 Bündnisse"
+    Text = "Besitze 100 Stücke Level 12 Bündnis"
   },
   Task_43903_Name = {
-    Text = "Tabu Wächter III"
+    Text = "Verbotener WächterIII"
   },
   Task_43904_Desc = {
-    Text = "Besitze 150 Bündnisse auf Stufe 12"
+    Text = "Besitze 150 Stücke Level 12 Bündnis"
   },
   Task_43904_Name = {
-    Text = "Tabu Wächter IV"
+    Text = "Verbotener WächterIV"
   },
   Task_43905_Desc = {
-    Text = "Besitze 25 Bündnisse auf Stufe 12"
+    Text = "Besitze 25 Stücke Level 12 Bündnis"
   },
   Task_43905_Name = {
-    Text = "Tabu Wächter I"
+    Text = "Verbotener WächterI"
   },
   Task_43906_Desc = {
-    Text = "Besitze 50 Level 12 Bündnisse"
+    Text = "Besitze 50 Stücke Level 12 Bündnis"
   },
   Task_43906_Name = {
-    Text = "Tabu Wächter II"
+    Text = "Verbotener WächterII"
   },
   Task_43907_Desc = {
     Text = "2500 Wachrituale durchführen"
   },
   Task_43907_Name = {
-    Text = "Seelen Sänger II"
+    Text = "Seelenrezitator II"
   },
   Task_43908_Desc = {
     Text = "5000 Wachrituale durchführen"
   },
   Task_43908_Name = {
-    Text = "Seelen Sänger III"
+    Text = "Seelenrezitator III"
   },
   Task_43909_Desc = {
-    Text = "Führe die Erwachungszeremonie 500 Mal durch"
+    Text = "500 Wachrituale durchführen"
   },
   Task_43909_Name = {
-    Text = "Genius Bewahrer V"
+    Text = "Genialer Geheimnishüter V"
   },
   Task_43910_Desc = {
     Text = "1000 Wachrituale durchführen"
   },
   Task_43910_Name = {
-    Text = "Seelen Gesang I"
+    Text = "Seelenrezitator I"
   },
   Task_43911_Desc = {
-    Text = "Vollständig \"Blasse Nachkommenschaft\" im harten Schwierigkeitsgrad im Wandernden"
+    Text = "Clear Psyche Deepdive \"Pale Descendant\": Hard"
   },
   Task_43911_Name = {
-    Text = "Mein Demian – Hart"
+    Text = "Mein Demian, hart"
   },
   Task_43916_Desc = {
-    Text = "Ändere dein Avatar mehr als 3 Mal an einem Tag"
+    Text = "Ändere dein Profilbild mehr als 3 Mal an einem Tag"
   },
   Task_43916_Name = {
-    Text = "Maskierter Maskenball"
+    Text = "Meister der Verwandlung"
   },
   Task_43917_Desc = {
-    Text = "Sprich 100 Mal im Wohnheim mit dem Erwacher"
+    Text = "Führe 100 Gespräche mit Erwachten im Schlafsaal"
   },
   Task_43917_Name = {
-    Text = "Das ist alles für heute"
+    Text = "Das war's für heute"
   },
   Task_43918_Desc = {
-    Text = "Vervollständige 250 Bündnis-Transkriptionen"
+    Text = "Vollende 250 Transkriptionen des Bündnisses"
   },
   Task_43918_Name = {
-    Text = "Etwas fühlt sich seltsam an"
+    Text = "Etwas stimmt nicht"
   },
   Task_43919_Desc = {
-    Text = "Vollständig 100 Bündnis-Transkripte"
+    Text = "Vollende 100 Transkriptionen des Bündnisses"
   },
   Task_43919_Name = {
-    Text = "Endlose Inspiration"
+    Text = "Schreiben wie ein Gott"
   },
   Task_43921_Desc = {
-    Text = "Vervollständige 500 Bündnis-Transkriptionen"
+    Text = "Vollende 500 Transkriptionen des Bündnisses"
   },
-  Task_43921_Name = {
-    Text = "Eine weitere Überarbeitung"
-  },
+  Task_43921_Name = {Text = "Neuauflage"},
   Task_43923_Desc = {
-    Text = "Handel 10000 Schaden"
+    Text = "Einmaliger Schaden erreicht 10000"
   },
   Task_43923_Name = {
-    Text = "Der unerträgliche Schmerz des Lebens I"
+    Text = "Die unerträgliche Last des Lebens I"
   },
   Task_43928_Desc = {
-    Text = "Erreiche Affinitätslevel 10 mit 30 Erweckten"
+    Text = "Mit 30 Erweckern erreicht das Affinitätslevel 10"
   },
   Task_43928_Name = {
-    Text = "Anatomie der 'Liebe'"
+    Text = "„Analyse der „Liebe„„"
   },
   Task_43930_Desc = {
-    Text = "Erreiche Affinitätslevel 10 mit 16 Erweckten"
+    Text = "Mit 16 Erweckern erreicht das Affinitätslevel 10"
   },
   Task_43930_Name = {
-    Text = "Herz-zu-Seele-Gespräch"
+    Text = "Gespräch von Herz und Seele"
   },
   Task_43932_Desc = {
-    Text = "Erreiche Affinitätslevel 10 mit 20 Erweckten Körpern"
+    Text = "Mit 20 Erweckern erreicht das Affinitätslevel 10"
   },
   Task_43932_Name = {
-    Text = "Seelenleser"
+    Text = "Leser der Seelen"
   },
   Task_43934_Desc = {
-    Text = "Unlock Ramonas Genesis-Form"
+    Text = "Entsperre Ramonas Ursprungsform"
   },
   Task_43934_Name = {
     Text = "Neben dem Mädchen"
   },
   Task_43936_Desc = {
-    Text = "Erreiche Affinitätslevel 10 mit 12 Erweckten"
+    Text = "Mit 12 Erweckern erreicht das Affinitätslevel 10"
   },
   Task_43936_Name = {
-    Text = "Die Seele erwecken"
+    Text = "Leichtes Klopfen weckt die schlafende Seele"
   },
   Task_43937_Desc = {
-    Text = "Kumulativer Login: 300 Tage"
+    Text = "Gesamte Anmeldung 300 Tage"
   },
   Task_43937_Name = {
-    Text = "Ein standhafter Wille"
+    Text = "Ein entschlossener Wille"
   },
   Task_43938_Desc = {
-    Text = "Kumulativer Login für 365 Tage"
+    Text = "Gesamte Anmeldung 365 Tage"
   },
   Task_43938_Name = {
     Text = "Eine sternenklare Nacht"
   },
   Task_43943_Desc = {
-    Text = "Kumulative Anmeldung für 120 Tage"
+    Text = "Gesamte Anmeldung 120 Tage"
   },
   Task_43943_Name = {
     Text = "Ein gewöhnlicher Morgen"
   },
   Task_43944_Desc = {
-    Text = "Kumulative Anmeldung für 150 Tage"
+    Text = "Gesamte Anmeldung 150 Tage"
   },
   Task_43944_Name = {
-    Text = "Ein schwarzer Kaffee"
+    Text = "Eine fade Tasse Kaffee"
   },
   Task_43945_Desc = {
-    Text = "Insgesamt für 180 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 180 Tage"
   },
   Task_43945_Name = {
     Text = "Ein einfaches Gespräch"
   },
   Task_43946_Desc = {
-    Text = "Kumulativer Login für 240 Tage"
+    Text = "Gesamte Anmeldung 240 Tage"
   },
   Task_43946_Name = {
-    Text = "Ein brennendes Herz"
+    Text = "Ein glühendes Herz"
   },
   Task_43948_Desc = {
-    Text = "Erhalte 30 verschiedene Räder des Schicksals"
+    Text = "Erhalte 30 verschiedene Schicksalsräder"
   },
   Task_43948_Name = {
-    Text = "Meister der Ungewissheit"
+    Text = "Herrscher des Unbeständigen"
   },
   Task_43949_Desc = {
-    Text = "Erhalte 20 verschiedene Räder des Schicksals"
+    Text = "Erhalte 20 verschiedene Schicksalsräder"
   },
   Task_43949_Name = {
-    Text = "Schüler des Schicksals II"
+    Text = "Schicksalslehrling II"
   },
   Task_43950_Desc = {
-    Text = "Erhalte 10 verschiedene Räder des Schicksals"
+    Text = "Erhalte 10 verschiedene Schicksalsräder"
   },
   Task_43950_Name = {
-    Text = "Schicksalsakolyt I"
+    Text = "Schicksalslehrling I"
   },
   Task_43953_Desc = {
-    Text = "Erhalte 40 verschiedene Räder des Schicksals"
+    Text = "Erhalte 40 verschiedene Schicksalsräder"
   },
   Task_43953_Name = {
     Text = "Schicksalsweber"
   },
   Task_43957_Desc = {
-    Text = "Verwende Unterstützung einmal"
+    Text = "Verwende 1 Unterstützungsaktion"
   },
   Task_43957_Name = {
-    Text = "Freunde in Not"
+    Text = "Draußen auf Freunde angewiesen"
   },
   Task_43958_Desc = {
-    Text = "Profilnachricht bearbeiten"
+    Text = "Profilnachricht ändern"
   },
   Task_43958_Name = {
     Text = "Hallo, Welt!"
   },
   Task_43959_Desc = {
-    Text = "Erhalte 1000 Likes"
+    Text = "1000 Likes erhalten"
   },
   Task_43959_Name = {
-    Text = "Wenn Lob anklopft"
+    Text = "Wenn das Lob an die Tür klopft"
   },
-  Task_43961_Desc = {
-    Text = "Wie 100 Mal"
-  },
+  Task_43961_Desc = {Text = "100 Likes"},
   Task_43961_Name = {
-    Text = "Kleiner Schritt nach außen"
+    Text = "Ein kleiner Schritt aus dem Inneren"
   },
-  Task_43962_Desc = {Text = "Wie 50 Mal"},
+  Task_43962_Desc = {Text = "50 Likes"},
   Task_43962_Name = {
-    Text = "Bescheidener Versuch"
+    Text = "Unbedeutender Versuch"
   },
   Task_43964_Desc = {
-    Text = "Folgen Sie 100 herausragenden Alumni"
+    Text = "100 Alumni beobachten"
   },
   Task_43964_Name = {
-    Text = "Wenn die Sterne sich ausrichten"
+    Text = "Wenn die Sterne leuchten"
   },
   Task_43965_Desc = {
-    Text = "Folgen Sie 1 Alumni"
+    Text = "1 Alumnus beobachten"
   },
-  Task_43965_Name = {
-    Text = "Wie heißt du?"
-  },
+  Task_43965_Name = {Text = "Dein Name?"},
   Task_43966_Desc = {
-    Text = "Insgesamt 500 Tage angemeldet"
+    Text = "Gesamte Anmeldung 500 Tage"
   },
   Task_43966_Name = {
-    Text = "Die Sonne geht über Kadath auf"
+    Text = "Die Sonne von Kadath geht wie gewohnt auf"
   },
   Task_43967_Desc = {
-    Text = "Aktiviere Erwacher Erleuchten 60 Mal"
+    Text = "Wachkörper hat die Erleuchtung 60 Mal aktiviert"
   },
   Task_43967_Name = {
-    Text = "Treffen der Seelen und Herzen V"
+    Text = "Treffen von Geist und Herz V"
   },
   Task_43968_Desc = {
-    Text = "Aktiviere Erwacher Erleuchten 100 Mal"
+    Text = "Wachkörper hat die Erleuchtung 100 Mal aktiviert"
   },
   Task_43968_Name = {
     Text = "Warten im Schatten"
   },
   Task_43969_Desc = {
-    Text = "Aktiviere den Erwacher 30 Mal mit Erleuchte"
+    Text = "Wachkörper hat die Erleuchtung 30 Mal aktiviert"
   },
   Task_43969_Name = {
-    Text = "Begegnung von Geist und Herz III"
+    Text = "Treffen von Geist und Herz III"
   },
   Task_43970_Desc = {
-    Text = "Erwecker Aktivierung: Erleuchten 45 Mal"
+    Text = "Wachkörper hat die Erleuchtung 45 Mal aktiviert"
   },
   Task_43970_Name = {
-    Text = "Das Treffen von Geist und Herz IV"
+    Text = "Treffen von Geist und Herz IV"
   },
   Task_43972_Desc = {
-    Text = "Aktiviere den Erwacher 15 Mal mit Erleuchte"
+    Text = "Wachkörper hat die Erleuchtung 15 Mal aktiviert"
   },
   Task_43972_Name = {
-    Text = "Begegnung von Geist und Herz II"
+    Text = "Treffen von Geist und Herz II"
   },
   Task_43973_Desc = {
-    Text = "Habe 4 Erwachte auf Stufe 80"
+    Text = "Besitzt 4 Level-80-Erweckte"
   },
   Task_43973_Name = {
-    Text = "\"Macht Jenseits\" IV"
+    Text = "„Kraft der Transzendenz\"IV"
   },
   Task_43975_Desc = {
-    Text = "Erwecker-Aktivierung: Erleuchte 200 Mal"
+    Text = "Wachkörper hat die Erleuchtung 200 Mal aktiviert"
   },
   Task_43975_Name = {
-    Text = "Fusion von Geist und Fleisch I"
+    Text = "Verschmelzung von Geist und Fleisch I"
   },
   Task_43976_Desc = {
-    Text = "Erwecker Aktivierung: Erleuchten 300 Mal"
+    Text = "Wachkörper hat die Erleuchtung 300 Mal aktiviert"
   },
   Task_43976_Name = {
-    Text = "Fusion von Geist und Fleisch II"
+    Text = "Verschmelzung von Geist und Fleisch II"
   },
   Task_44231_Desc = {
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im Sanktuariumsweg 1 Mal gewinnen"
@@ -13961,10 +14399,10 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker 2 Mal im “Sanktuariumsweg“ gewinnen"
   },
   Task_44234_Desc = {
-    Text = "Schließe \"Wettbewerb\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Kampf\" beliebiger Schwierigkeitsgrad"
   },
   Task_44235_Desc = {
-    Text = "Schließe \"Paranoia\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Paranoia\" beliebiger Schwierigkeitsgrad"
   },
   Task_44236_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im Sanktuariumsweg 1 Mal gewinnen"
@@ -13982,22 +14420,22 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Sanktuariumsweg“ dreimal gewinnen"
   },
   Task_44241_Desc = {
-    Text = "Kaufe 150 Mal im \"Big John's Magischer Verkauf\""
+    Text = "„Johns Wunderbasar\" 150 Mal gekauft"
   },
   Task_44242_Desc = {
-    Text = "Kaufe 200 Mal im \"Big John's Magischer Verkauf\""
+    Text = "„Johns Wunderbasar\" 200 Mal gekauft"
   },
   Task_44243_Desc = {
-    Text = "Kaufe 100 Mal in \"Big John's Magischer Verkauf\""
+    Text = "„Johns Wunderbasar\" 100 Mal gekauft"
   },
   Task_44244_Desc = {
-    Text = "Kaufe 200 Mal in \"Frau Grays Laden\""
+    Text = "Kaufe 200 Mal im „Frau Greys Laden\""
   },
   Task_44245_Desc = {
-    Text = "150 Mal im „Laden der Mrs. Gray“ einkaufen"
+    Text = "Kaufe 150 Mal im „Frau Greys Laden\""
   },
   Task_44246_Desc = {
-    Text = "Mache 100 Käufe in \"Frau Grays Laden\""
+    Text = "Kaufe 100 Mal im „Frau Greys Laden\""
   },
   Task_44247_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Sanktuarium-Weg“ dreimal gewinnen"
@@ -14009,86 +14447,86 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Sanktuarium-Weg“ einmal gewinnen"
   },
   Task_44250_Desc = {
-    Text = "Jede Schwierigkeit in \"Reue\" beseitigen"
+    Text = "Abschluss „Beichte\" beliebiger Schwierigkeitsgrad"
   },
   Task_44251_Desc = {
     Text = "Bazar der Kirche"
   },
   Task_44252_Desc = {
-    Text = "\"Kaufe 100 Mal im 'Schmiedeverkauf'\""
+    Text = "100 Mal im „Smith's Sale\" kaufen"
   },
   Task_44253_Desc = {
-    Text = "\"Kaufe 200 Mal im 'Schmiedeverkauf'\""
+    Text = "200 Mal im „Smith's Sale\" kaufen"
   },
   Task_44254_Desc = {
-    Text = "\"Kaufe 150 Mal im 'Schmiedeverkauf'\""
+    Text = "150 Mal im „Smith's Sale\" kaufen"
   },
   Task_44255_Desc = {
-    Text = "Weg der Kirche · Aequor"
+    Text = "Weg zur Kirche · Tiefe"
   },
   Task_44256_Desc = {
-    Text = "Weg der Kirche · Ultra"
+    Text = "Weg zur Kirche · Ultra"
   },
   Task_44257_Desc = {
-    Text = "Weg der Kirche · Chaos"
+    Text = "Weg zur Kirche · Chaos"
   },
   Task_44258_Desc = {
-    Text = "Vollständig jede Schwierigkeit von \"Einforderung\""
+    Text = "Abschluss „Forderung\" beliebiger Schwierigkeitsgrad"
   },
   Task_44259_Desc = {
-    Text = "Unlocks after completing all levels of \"Pfad der Kirche\" on any difficulty"
+    Text = "Alle Stufen von „Weg der Kirche\" in beliebiger Schwierigkeit abgeschlossen"
   },
   Task_44260_Desc = {
-    Text = "\"Accusation\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Vorwurf\" beliebiger Schwierigkeitsgrad"
   },
   Task_44261_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im Sanktuariumsweg zweimal gewinnen"
   },
   Task_44262_Desc = {
-    Text = "Weg der Kirche · Caro"
+    Text = "Weg zur Kirche · Fleisch und Blut"
   },
   Task_44263_Desc = {
-    Text = "Weg der Kirche · Wachstum"
+    Text = "Weg zur Kirche · Wachstum"
   },
   Task_44264_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_44567_Desc = {
-    Text = "Stoppe Sofia"
+    Text = "Sophia stoppen"
   },
   Task_44567_Name = {Text = "Ziel"},
   Task_45665_Desc = {
-    Text = "Vollständig \"Der Wandernde: Gefallene der Riesen\" im Normalmodus"
+    Text = "Clear Psyche Deepdive \"The Fall of A Giant\": Normal"
   },
   Task_45665_Name = {
     Text = "Abschlussbelohnung"
   },
   Task_45666_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_46575_Desc = {
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker “Unbewusstes Gedächtnis“ in beliebigem Modus abschließen"
   },
   Task_46576_Desc = {
-    Text = "Jede Schwierigkeit von \"Spiegel\" beseitigen"
+    Text = "Abschluss von „Spiegel\" in beliebigem Modus"
   },
   Task_46577_Desc = {
     Text = "Schließe “Reptiliengehirn“ mit einem Erwecker des Fleisch-Reichs auf beliebiger Schwierigkeit ab"
   },
   Task_46578_Desc = {
-    Text = "Erinnerungscode: Caro"
+    Text = "Erinnerungscodierung·Fleisch"
   },
   Task_46579_Desc = {
-    Text = "Clear \"Reptilienhirn\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Reptilienhirn\" beliebiger Schwierigkeitsgrad"
   },
   Task_46580_Desc = {
     Text = "Mit einem Fleisch-Reich-Erwecker “Unbewusstes Gedächtnis“ in beliebigem Modus abschließen"
   },
   Task_46581_Desc = {
-    Text = "Erinnerungscode: Aequor"
+    Text = "Erinnerungscodierung: Tiefsee"
   },
   Task_46582_Desc = {
-    Text = "Clear \"Unbewusste Erinnerung\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Unbewusste Erinnerung\" beliebiger Schwierigkeitsgrad"
   },
   Task_46583_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker “Vergessenskurve“ in beliebigem Schwierigkeitsgrad abschließen"
@@ -14121,16 +14559,16 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker das “Amygdala“-Szenario in beliebigem Modus abschließen"
   },
   Task_46593_Desc = {
-    Text = "Wird nach dem Abschluss aller Stufen von \"Erinnerungscodierung\" auf beliebigem Schwierigkeitsgrad freigeschaltet."
+    Text = "Alle Stufen von „Gedächtnis-Kodierung\" in beliebiger Schwierigkeit abgeschlossen"
   },
   Task_46594_Desc = {
-    Text = "Jede Schwierigkeit von \"Vergessenheitskurve\" beseitigen"
+    Text = "Abschluss von „Vergessenskurve\" in beliebigem Modus"
   },
   Task_46595_Desc = {
-    Text = "Erinnerungsencoding·Chaos"
+    Text = "Erinnerungscodierung: Chaos"
   },
   Task_46596_Desc = {
-    Text = "Jede Schwierigkeit von \"Amygdala\" beseitigen"
+    Text = "Abschluss „Amygdala\" beliebiger Schwierigkeitsgrad"
   },
   Task_46597_Desc = {
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker “Vergessenskurve“ in beliebigem Modus abschließen"
@@ -14148,7 +14586,7 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Mit einem Fleisch-Reich-Erwecker “Amygdala“ in beliebigem Schwierigkeitsgrad abschließen"
   },
   Task_46602_Desc = {
-    Text = "Erinnerungsencoding·Emerge"
+    Text = "Erinnerungscodierung: Aufkommen"
   },
   Task_46603_Desc = {
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker “Amygdala“ in beliebigem Schwierigkeitsgrad abschließen"
@@ -14157,881 +14595,881 @@ Finale Schlacht in 11/10/9/8 Runden gewinnen, 250/500/750/1000
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker “Reptiliengehirn“ in beliebigem Modus abschließen"
   },
   Task_46605_Desc = {
-    Text = "Erinnerungscode: Ultra"
+    Text = "Erinnerungscodierung·Hyperdimension"
   },
   Task_46624_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_46798_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46798_Name = {Text = "200 Punkte"},
   Task_46799_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46799_Name = {Text = "450 Punkte"},
   Task_46806_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46806_Name = {Text = "50 Punkte"},
   Task_46807_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46807_Name = {Text = "100 Punkte"},
   Task_46808_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46808_Name = {Text = "150 Punkte"},
   Task_46809_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46809_Name = {
     Text = "1500 Punkte"
   },
   Task_46810_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46810_Name = {Text = "250 Punkte"},
   Task_46811_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46811_Name = {Text = "300 Punkte"},
   Task_46812_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46812_Name = {Text = "350 Punkte"},
   Task_46821_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_46821_Name = {Text = "6 Siege"},
   Task_46822_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_46822_Name = {Text = "3 Siege"},
   Task_46823_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_46823_Name = {Text = "1 Sieg"},
   Task_46826_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46826_Name = {
     Text = "1450 Punkte"
   },
   Task_46827_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46827_Name = {
     Text = "1400 Punkte"
   },
   Task_46828_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46828_Name = {
     Text = "1350 Punkte"
   },
   Task_46829_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46829_Name = {
     Text = "1300 Punkte"
   },
   Task_46830_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46830_Name = {
     Text = "1250 Punkte"
   },
   Task_46831_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46831_Name = {
     Text = "1200 Punkte"
   },
   Task_46832_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46832_Name = {
     Text = "1150 Punkte"
   },
   Task_46833_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46833_Name = {
     Text = "1100 Punkte"
   },
   Task_46834_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46834_Name = {
     Text = "1050 Punkte"
   },
   Task_46835_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46835_Name = {
     Text = "1000 Punkte"
   },
   Task_46836_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46836_Name = {Text = "600 Punkte"},
   Task_46837_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46837_Name = {Text = "650 Punkte"},
   Task_46838_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46838_Name = {Text = "500 Punkte"},
   Task_46839_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46839_Name = {Text = "550 Punkte"},
   Task_46840_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46840_Name = {Text = "800 Punkte"},
   Task_46841_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46841_Name = {Text = "850 Punkte"},
   Task_46842_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46842_Name = {Text = "700 Punkte"},
   Task_46843_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46843_Name = {Text = "750 Punkte"},
   Task_46844_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46844_Name = {Text = "900 Punkte"},
   Task_46845_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46845_Name = {Text = "950 Punkte"},
   Task_46846_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_46846_Name = {Text = "10 Siege"},
   Task_46847_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_46847_Name = {Text = "400 Punkte"},
   Task_46850_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_46850_Name = {Text = "10 Siege"},
   Task_46852_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_46852_Name = {Text = "3 Siege"},
   Task_46853_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_46853_Name = {Text = "6 Siege"},
   Task_46854_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_46854_Name = {Text = "1 Sieg"},
   Task_47794_Desc = {
-    Text = "Vollständig alle Risse im Reich VII im lichtlosen Reich"
+    Text = "Durchführung aller Reich Risse im dunklen Reich VII"
   },
   Task_47795_Desc = {
-    Text = "Vollständig alle Reich Risse I im Lichtlosen Reich"
+    Text = "Durchführung aller Reich Risse im dunklen Reich I"
   },
   Task_47796_Desc = {
-    Text = "Vollständig alle Reich Risse III im Lichtlosen Reich"
+    Text = "Durchführung aller Reich Risse im dunklen Reich III"
   },
   Task_47797_Desc = {
-    Text = "Vollständig alle Reich Risse V im Lichtlosen Reich"
+    Text = "Durchführung aller Reich Risse im dunklen Reich V"
   },
   Task_47799_Desc = {
-    Text = "Vollständig alle Reich Risse IV im Lichtlosen Reich"
+    Text = "Durchführung aller Reich Risse im dunklen Reich IV"
   },
   Task_47800_Desc = {
-    Text = "Vollständig alle Reich Risse VI im Lichtlosen Reich"
+    Text = "Durchführung aller Reich Risse im dunklen Reich VI"
   },
   Task_47801_Desc = {
-    Text = "Vollständig alle Risse im Reich VIII im lichtlosen Reich"
+    Text = "Durchführung aller Reich Risse im dunklen Reich VIII"
   },
   Task_47802_Desc = {
-    Text = "Vollständig alle Reich Risse II im Lichtlosen Reich"
+    Text = "Durchführung aller Reich Risse im dunklen Reich II"
   },
   Task_48166_Desc = {
-    Text = "Wehre Rogers und andere ab"
+    Text = "Vertreibe Rogers und andere"
   },
   Task_48166_Name = {Text = "Ziel"},
   Task_48167_Desc = {
-    Text = "Besiege Shadow \"24\""
+    Text = "Besiege den Schatten „24\""
   },
   Task_48167_Name = {Text = "Ziel"},
   Task_48733_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_48733_Desc = {
-    Text = "Aus den Ruinen der zusammengebrochenen Kirche und zerbrochenen Reliquien erhebt das Museum seine Schätze, und du erhebst deine.\nJeder nimmt, was er braucht."
+    Text = "Aus der eingestürzten Kirche und den zerbrochenen Artefakten erhält das Museum seine Schätze, und du deine.\nJeder nimmt, was er braucht"
   },
   Task_48733_Name = {
-    Text = "Mission: Pantheismus"
+    Text = "Untersuchungsmission: Pantheismus"
   },
   Task_48733_UnlockCondDesc = {
-    Text = "Hüter freigeschaltet auf Level 40."
+    Text = "Hüter ab Stufe 40 verfügbar"
   },
   Task_48734_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_48734_Desc = {
     Text = [[
-Vergiss deine Wahrnehmungen, vergiss deinen Zweck.
-Was ist die Wahrheit? Sie werden es dir sagen.]]
+Vergiss deine Erkenntnisse, vergiss dein Ziel.
+Was die Wahrheit ist, werden sie dir sagen]]
   },
   Task_48734_Name = {
-    Text = "Mission: a priori"
+    Text = "Untersuchungsmission: A-priori-Theorie"
   },
   Task_48734_UnlockCondDesc = {
-    Text = "Hüter freigeschaltet auf Level 30"
+    Text = "Hüter ab Stufe 30 verfügbar"
   },
   Task_48735_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_48735_Desc = {
-    Text = "Geographie ist eine Lüge, die von den Mächtigen erzählt wird.\nHüten Sie sich vor diesen Höhenlinien."
+    Text = "Geografie ist die Lüge der Mächtigen.\nAchte auf die Höhenlinien"
   },
   Task_48735_Name = {
-    Text = "Mission: Recon-Pläne"
+    Text = "Untersuchungsmission: Kartierung"
   },
   Task_48735_UnlockCondDesc = {
-    Text = "Hüter freigeschaltet auf Level 20"
+    Text = "Hüter ab Stufe 20 verfügbar"
   },
   Task_48736_CompleteCondDesc = {
-    Text = "Gesamtzuweisungsniveau>={s1}"
+    Text = "Einsatz Gesamtlevel>={s1}"
   },
   Task_48736_Desc = {
-    Text = "Erhalte zwei unzuverlässige Versprechen und einen unvergesslichen Traum."
+    Text = "Zwei unzuverlässige Versprechen und ein unvergesslicher Traum"
   },
   Task_48736_Name = {
-    Text = "Mission: Phantomreich"
+    Text = "Untersuchungsauftrag: Geheimwelt-Phantasma"
   },
   Task_48736_UnlockCondDesc = {
-    Text = "Hüter freigeschaltet auf Level 50"
+    Text = "Hüter ab Stufe 50 verfügbar"
   },
   Task_48775_Desc = {
-    Text = "Lilys Affinität hat Level 10 erreicht."
+    Text = "Lily hat die Affinität von Level 10 erreicht"
   },
   Task_48776_Desc = {
-    Text = "Auritas Affinität hat Level 10 erreicht"
+    Text = "Auris Affinität erreicht Level 10"
   },
   Task_48777_Desc = {
-    Text = "Ohnmacht- Affinität erreicht Level 10"
+    Text = "Ohnmacht erreicht Affinität 10"
   },
   Task_48778_Desc = {
-    Text = "Wandas Affinität hat Level 10 erreicht."
+    Text = "Wanda erreicht Affinität Stufe 10"
   },
   Task_48779_Desc = {
-    Text = "Jenkins Affinität hat Level 10 erreicht."
+    Text = "Jenkins Affinität erreicht Level 10"
   },
   Task_48780_Desc = {
-    Text = "Ogier Affinitätsstufe 10"
+    Text = "Ogier hat die Affinität von 10 erreicht"
   },
   Task_48781_Desc = {
-    Text = "Liz's Affinität erreicht Level 10"
+    Text = "Liz hat die Affinität von Level 10 erreicht"
   },
   Task_48782_Desc = {
-    Text = "Die Affinität zur Narzisse hat Level 10 erreicht."
+    Text = "Narzisse hat eine Abstammungsrate von 10 erreicht"
   },
   Task_48783_Desc = {
-    Text = "Dolls Affinität erreicht Level 10"
+    Text = "Doll erreicht den 10. Grad der Affinität"
   },
   Task_48784_Desc = {
-    Text = "Celeste Affinität erreicht Stufe 10"
+    Text = "Celestes Affinität erreicht Stufe 10"
   },
   Task_48785_Desc = {
-    Text = "Aigis hat Affinitätslevel 10 erreicht."
+    Text = "Aigis hat den Affinitätsgrad 10 erreicht"
   },
   Task_48786_Desc = {
-    Text = "Murphys Affinität hat Stufe 10 erreicht."
+    Text = "Murphys Affinität erreicht Level 10"
   },
   Task_48787_Desc = {
-    Text = "Sangas Affinität hat Level 10 erreicht."
+    Text = "Sanga Affinität erreichte Stufe 10"
   },
   Task_48788_Desc = {
-    Text = "Uvhashs Affinität hat Level 10 erreicht."
+    Text = "Uvhashi hat ein Synchronisationsniveau von 10 erreicht"
   },
   Task_48789_Desc = {
-    Text = "Nautila Affinität hat Level 10 erreicht"
+    Text = "Der Nautila-Affinitätswert hat Stufe 10 erreicht"
   },
   Task_48790_Desc = {
-    Text = "\"24\" Affinität erreicht Level 10"
+    Text = "„24\" hat eine Affinität von Stufe 10 erreicht"
   },
   Task_48791_Desc = {
-    Text = "Agrippas Affinität hat Stufe 10 erreicht."
+    Text = "Agrippa hat die Affinität Stufe 10 erreicht"
   },
   Task_48792_Desc = {
-    Text = "Faros Affinitätslevel 10"
+    Text = "Faros Affinität erreicht Level 10"
   },
   Task_48793_Desc = {
-    Text = "Winkles Affinität erreicht Level 10"
+    Text = "Zwinkern erreicht Stufe 10 der Affinität"
   },
   Task_48794_Desc = {
-    Text = "Salvadors Affinität hat Level 10 erreicht."
+    Text = "Salvador hat Stufe 10 der Affinität erreicht"
   },
   Task_48795_Desc = {
-    Text = "Helot Affinität hat Level 10 erreicht."
+    Text = "Helots Affinität hat Level 10 erreicht"
   },
   Task_48796_Desc = {
-    Text = "Ericas Affinität hat Stufe 10 erreicht."
+    Text = "Erica erreicht den Affinitätslevel 10"
   },
   Task_48797_Desc = {
-    Text = "Ramonas Affinität hat Level 10 erreicht."
+    Text = "Ramonas Affinität erreicht Stufe 10"
   },
   Task_48798_Desc = {
-    Text = "Sorels Affinität hat Stufe 10 erreicht."
+    Text = "Sorel erreicht die Affinität Stufe 10"
   },
   Task_48799_Desc = {
-    Text = "Thais' Affinität erreicht Level 10"
+    Text = "Thais Affinität erreicht Level 10"
   },
   Task_48800_Desc = {
-    Text = "Goliath's Affinität hat Level 10 erreicht."
+    Text = "Goliath hat eine Affinität von Stufe 10 erreicht"
   },
   Task_48801_Desc = {
-    Text = "Leighs Affinität hat Level 10 erreicht."
+    Text = "Leigh erreicht die 10. Stufe der Affinität"
   },
   Task_48802_Desc = {
-    Text = "Alvas Affinität hat Level 10 erreicht."
+    Text = "Elva hat Affinität 10 erreicht"
   },
   Task_48803_Desc = {
-    Text = "Caecus Affinitätslevel 10"
+    Text = "Caecus erreicht Affinität zu Stufe 10"
   },
   Task_48804_Desc = {
-    Text = "Tulus Affinität erreicht Level 10"
+    Text = "Tulu erreicht den Affinitätsgrad 10"
   },
   Task_48805_Desc = {
-    Text = "Casiahs Affinität erreicht Level 10"
+    Text = "Casiah erreicht Affinität 10"
   },
   Task_48806_Desc = {
-    Text = "Karen Affinität hat Stufe 10 erreicht."
+    Text = "Karens Affinität erreichte Stufe 10"
   },
   Task_48807_Desc = {
-    Text = "Pandias Affinitätslevel hat 10 erreicht."
+    Text = "Pandia- Affinität erreicht Level 10"
   },
   Task_48808_Desc = {
-    Text = "Tinktur Affinität erreicht Stufe 10"
+    Text = "Tinktur hat den Synchronisationsgrad von 10 erreicht"
   },
   Task_48809_Desc = {
-    Text = "Nymphaea Affinität hat Level 10 erreicht."
+    Text = "Nymphaea erreicht 10 Stufen Affinität"
   },
   Task_48810_Desc = {
-    Text = "Die Lotan-Affinität hat Level 10 erreicht"
+    Text = "Lotan hat den Affinitätswert erreicht 10"
   },
   Task_48829_Desc = {
-    Text = "Kumulativer Login: 11 Tage"
+    Text = "Gesamte Anmeldung 11 Tage"
   },
   Task_48830_Desc = {
-    Text = "14-tägliche kumulierte Anmeldung"
+    Text = "Gesamte Anmeldung 14 Tage"
   },
   Task_48831_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_48832_Desc = {
-    Text = "Insgesamt 16 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 16 Tage"
   },
   Task_48833_Desc = {
-    Text = "Kumulativer Login: 12 Tage"
+    Text = "Gesamte Anmeldung 12 Tage"
   },
   Task_48834_Desc = {
-    Text = "Kumulativer Login: 13 Tage"
+    Text = "Gesamte Anmeldung 13 Tage"
   },
   Task_48835_Desc = {
-    Text = "Logge dich insgesamt 10 Tage lang ein"
+    Text = "Gesamte Anmeldung 10 Tage"
   },
   Task_48836_Desc = {
-    Text = "Logge dich an insgesamt 5 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 5 Tage"
   },
   Task_48837_Desc = {
-    Text = "Kumulativer Login für 6 Tage"
+    Text = "Gesamte Anmeldung 6 Tage"
   },
   Task_48838_Desc = {
-    Text = "Logge dich insgesamt 7 Tage lang ein"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_48839_Desc = {
-    Text = "Logge dich insgesamt 2 Tage lang ein"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_48840_Desc = {
-    Text = "Logge dich an insgesamt 3 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 3 Tage"
   },
   Task_48841_Desc = {
-    Text = "Logge dich insgesamt 8 Tage lang ein"
+    Text = "Gesamte Anmeldung 8 Tage"
   },
   Task_48842_Desc = {
-    Text = "Insgesamt 9 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 9 Tage"
   },
   Task_48843_Desc = {
-    Text = "Logge dich insgesamt 15 Tage lang ein"
+    Text = "Gesamte Anmeldung 15 Tage"
   },
   Task_48844_Desc = {
-    Text = "Logge dich insgesamt 4 Tage lang ein"
+    Text = "Gesamte Anmeldung 4 Tage"
   },
   Task_49241_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_49241_Name = {Text = "1 Sieg"},
   Task_49242_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_49242_Name = {Text = "3 Siege"},
   Task_49243_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_49243_Name = {Text = "6 Siege"},
   Task_49244_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_49244_Name = {Text = "10 Siege"},
   Task_49245_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_49245_Name = {Text = "10 Siege"},
   Task_49246_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_49246_Name = {Text = "1 Sieg"},
   Task_49247_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_49247_Name = {Text = "6 Siege"},
   Task_49248_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_49248_Name = {Text = "3 Siege"},
   Task_49262_Desc = {
-    Text = "Gewinne die finale Schlacht innerhalb von 30 Zügen"
+    Text = "Im Finalkampf in 30 Runden gewinnen"
   },
   Task_49262_Name = {
-    Text = "Gewinne die finale Schlacht innerhalb von 30 Zügen"
+    Text = "Im Finalkampf in 30 Runden gewinnen"
   },
   Task_49380_Desc = {
-    Text = "Clear \"Regeneration Flower\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Wiedergeburt\" beliebiger Schwierigkeitsgrad"
   },
   Task_49381_Desc = {
-    Text = "Chaotisches Verlangen·Wiederauferstehung"
+    Text = "Chaotisches Verlangen·Wiederholung"
   },
   Task_49382_Desc = {
     Text = "Vollende alle Erfolge von „chaotisches Verlangen“"
   },
   Task_49383_Desc = {
-    Text = "Chaotischer Wunsch·Gereinigt"
+    Text = "Chaotisches Verlangen·Durchgang"
   },
   Task_49384_Desc = {
-    Text = "Schließe \"Multiple Embryos\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Polyembryonie\" beliebiger Schwierigkeitsgrad"
   },
   Task_49385_Desc = {
-    Text = "Schließe \"Gefallene Früchte\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Fallobst\" in beliebigem Modus"
   },
   Task_49386_Desc = {
-    Text = "Reproduziere 30 Mal in \"Chaotisches Verlangen\""
+    Text = "In „Chaotisches Verlangen\" 30 Mal wiederholen"
   },
   Task_49387_Desc = {
-    Text = "Vollständig jede Schwierigkeit von \"Nektar-Drüse\""
+    Text = "Abschluss von „Nektardrüse\" in beliebigem Modus"
   },
   Task_49388_Desc = {
-    Text = "Reproduziere 10 Mal in \"Chaotisches Verlangen\""
+    Text = "In „Chaotisches Verlangen\" 10 Mal wiederholen"
   },
   Task_49389_Desc = {
-    Text = "Clear \"Junge Wurzel\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Keim\" beliebiger Schwierigkeitsgrad"
   },
   Task_49390_Desc = {
-    Text = "Clear \"Sprouting\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Keimung\" beliebiger Schwierigkeitsgrad"
   },
   Task_49391_Desc = {
-    Text = "Reproduziere 20 Mal in \"Chaotisches Verlangen\""
+    Text = "In „Chaotisches Verlangen\" 20 Mal wiederholen"
   },
   Task_49392_Desc = {
-    Text = "Reproduziere 50 Mal in \"Chaotisches Verlangen\""
+    Text = "In „Chaotisches Verlangen\" 50 Mal wiederholen"
   },
   Task_49393_Desc = {
-    Text = "Erstelle 40 Mal in \"Chaotischem Verlangen\""
+    Text = "In „Chaotisches Verlangen\" 40 Mal wiederholen"
   },
   Task_49394_Desc = {
-    Text = "Schließe \"Blüte\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Kelchblatt\" in beliebigem Modus"
   },
   Task_49395_Desc = {
-    Text = "Schließe \"Embryo Perle\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Samenanlage\" in beliebigem Modus"
   },
   Task_49396_Desc = {
-    Text = "Jede Schwierigkeit von \"Bestäubung\" beseitigen"
+    Text = "Abschluss „Bestäubung\" beliebiger Schwierigkeitsgrad"
   },
   Task_49397_Desc = {
-    Text = "Clear \"Jahresring\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Jahresringe\" beliebiger Schwierigkeitsgrad"
   },
   Task_49769_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 50% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 50% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_49769_Name = {Text = "Ironclad"},
+  Task_49769_Name = {
+    Text = "Stahlkörper"
+  },
   Task_49770_Desc = {
-    Text = "Füge in einer Runde während eines Elite-Kampfes mindestens 3000 Schadenspunkte zu."
+    Text = "In einer Runde im Elite-Kampf mindestens 3000 Schaden verursachen"
   },
   Task_49770_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_49771_Desc = {
-    Text = "Besiege mindestens 2 Monster in einer Runde eines beliebigen Kampfes"
+    Text = "Besiege in einem Kampf in einer Runde mindestens 2 Monster"
   },
-  Task_49771_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_49771_Name = {Text = "Ausrotten"},
   Task_49772_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_49772_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_49773_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_49773_Name = {Text = "Seelenmark"},
+  Task_49773_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_49774_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_49774_Name = {
     Text = "Elegant und präzise"
   },
   Task_49775_Desc = {
-    Text = "Spiele mindestens 7 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 7 Karten ausspielen"
   },
-  Task_49775_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_49775_Name = {Text = "Mein Zug"},
   Task_49776_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_49776_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_49777_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_49777_Name = {
     Text = "Energiesparmodus"
   },
   Task_49778_Desc = {
-    Text = "Besiege mindestens 2 Monster in einer Runde eines beliebigen Kampfes"
+    Text = "Besiege in einem Kampf in einer Runde mindestens 2 Monster"
   },
-  Task_49778_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_49778_Name = {Text = "Ausrotten"},
   Task_49779_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_49779_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_49780_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_49780_Name = {Text = "Seelenmark"},
+  Task_49780_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_49781_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_49781_Name = {
     Text = "Elegant und präzise"
   },
   Task_49782_Desc = {
-    Text = "Spiele mindestens 7 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 7 Karten ausspielen"
   },
-  Task_49782_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_49782_Name = {Text = "Mein Zug"},
   Task_49783_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_49783_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_49784_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_49784_Name = {
     Text = "Energiesparmodus"
   },
   Task_49785_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 50% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 50% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_49785_Name = {Text = "Ironclad"},
+  Task_49785_Name = {
+    Text = "Stahlkörper"
+  },
   Task_49786_Desc = {
-    Text = "Füge in einer Runde während eines Elite-Kampfes mindestens 4500 Schadenspunkte zu."
+    Text = "In einer Runde im Elite-Kampf mindestens 4500 Schaden verursachen"
   },
   Task_49786_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_49787_Desc = {
     Text = "In einer Runde im Elite-Kampf mindestens 7300 Schaden verursachen"
   },
   Task_49787_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_49788_Desc = {
-    Text = "Erhalte mindestens 6 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 6 verschiedene Arten von Orison"
   },
-  Task_49788_Name = {Text = "Seelenmark"},
+  Task_49788_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_49789_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_49789_Name = {
     Text = "Elegant und präzise"
   },
   Task_49790_Desc = {
-    Text = "Trage mindestens 7 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 7 Schöpfungen"
   },
   Task_49790_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_49791_Desc = {
-    Text = "Keine Lebenswiederherstellung von der Verbindung nach Abschluss"
+    Text = "Durchführung ohne Nutzung von Verbindungspunkten zur Heilung von Leben"
   },
   Task_49791_Name = {
-    Text = "Die Ungeweckten"
+    Text = "Feuerloser Mensch"
   },
   Task_49792_Desc = {
     Text = "In einer Runde im Elite-Kampf mindestens 9000 Schaden verursachen"
   },
   Task_49792_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_49793_Desc = {
-    Text = "Erhalte mindestens 6 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 6 verschiedene Arten von Orison"
   },
-  Task_49793_Name = {Text = "Seelenmark"},
+  Task_49793_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_49794_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_49794_Name = {
     Text = "Elegant und präzise"
   },
   Task_49795_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49795_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49796_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49796_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49797_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49797_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49798_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49798_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49799_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49799_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49800_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49800_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49801_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49801_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49802_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49802_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49803_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49803_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49804_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49804_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49805_Desc = {
-    Text = "Trage mindestens 7 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 7 Schöpfungen"
   },
   Task_49805_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_49806_Desc = {
-    Text = "Keine Lebenswiederherstellung von der Verbindung nach Abschluss"
+    Text = "Durchführung ohne Nutzung von Verbindungspunkten zur Heilung von Leben"
   },
   Task_49806_Name = {
-    Text = "Die Ungeweckten"
+    Text = "Feuerloser Mensch"
   },
   Task_49807_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49807_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49808_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49808_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49809_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49809_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49810_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49810_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49811_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49811_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49812_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49812_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49813_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49813_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49814_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49814_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49815_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49815_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49816_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49816_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49817_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_49817_Name = {
     Text = "Energiesparmodus"
   },
   Task_49818_Desc = {
-    Text = "Töte mindestens 4 Monster in einem einzigen Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde mindestens 4 Monster killen"
   },
-  Task_49818_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_49818_Name = {Text = "Ausrotten"},
   Task_49819_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_49819_Name = {
     Text = "Energiesparmodus"
   },
   Task_49820_Desc = {
-    Text = "Töte mindestens 4 Monster in einem einzigen Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde mindestens 4 Monster killen"
   },
-  Task_49820_Name = {
-    Text = "Wurzel und Stamm"
-  },
+  Task_49820_Name = {Text = "Ausrotten"},
   Task_49821_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 18 Zügen"
+    Text = "Finalkampf nicht länger als 18 Runden gewinnen"
   },
   Task_49821_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49822_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49822_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49823_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_49823_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_49824_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_49824_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_49852_Desc = {
-    Text = "Nubia: Räumt das Bedrohungslager auf"
+    Text = "Nubier beseitigen, die das Lager bedrohen"
   },
   Task_49852_Name = {Text = "Ziel"},
   Task_49853_Desc = {
-    Text = "Bewege dich durch die Sturmwand"
+    Text = "Durch die Sturmwand gehen"
   },
   Task_49853_Name = {Text = "Ziel"},
   Task_49854_Desc = {
-    Text = "Entführe einen Aran-Soldaten, um den Standort des Skeletts zu finden."
+    Text = "Frage die gefangenen Aram-Soldaten nach dem Standort der Überreste"
   },
   Task_49854_Name = {Text = "Ziel"},
   Task_49855_Desc = {
-    Text = "Finde Wasserquelle"
+    Text = "Wasserquelle suchen"
   },
   Task_49855_Name = {Text = "Ziel"},
   Task_49856_Desc = {
-    Text = "Besiege Casiah und hole das Skelett zurück."
+    Text = "Besiege Casiah und hole die Überreste zurück"
   },
   Task_49856_Name = {Text = "Ziel"},
   Task_49857_Desc = {
-    Text = "Kämpfe an der Seite von Thais"
+    Text = "Gemeinsam mit Thais kämpfen"
   },
   Task_49857_Name = {Text = "Ziel"},
   Task_49858_Desc = {
-    Text = "Entkomme Casiahs Griff"
+    Text = "Flucht vor den Klauen von Casiah"
   },
   Task_49858_Name = {Text = "Ziel"},
   Task_49859_Desc = {
-    Text = "Stoppe das Ritual zur Wiederbelebung des Mutterbaums"
+    Text = "Stoppen des Wiederbelebungsrituals des Mutterbaums"
   },
   Task_49859_Name = {Text = "Ziel"},
   Task_49860_Desc = {
-    Text = "Tauche ein in das Meer des Bewusstseins des Mutterbaums"
+    Text = "In das Bewusstsein des Mutterbaums eintauchen"
   },
   Task_49860_Name = {Text = "Ziel"},
   Task_49861_Desc = {
-    Text = "Hilf den Aram, die Nubier abzuträngen"
+    Text = "Helft den Aram, die Nubien zu vertreiben"
   },
   Task_49861_Name = {Text = "Ziel"},
   Task_49862_Desc = {
-    Text = "Suche nach dem Skelett des Mutterbaums"
+    Text = "Suche nach den Überresten des Mutterbaums"
   },
   Task_49862_Name = {Text = "Ziel"},
   Task_49863_Desc = {
@@ -15039,67 +15477,67 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_49863_Name = {Text = "Ziel"},
   Task_49879_Desc = {
-    Text = "Ramona: Verwitterte Affinitätsstufe 10 wurde erreicht"
+    Text = "Kreisende・Ramona Affinität erreicht Stufe 10"
   },
   Task_50033_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_50033_Desc2 = {
-    Text = "In der Untersuchung Veranstaltung \"Fluss des Verlangens\" 6 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„Wunschfluss\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_50033_Name2 = {
-    Text = "Echo der Besessenheit II"
+    Text = "Echo der Wahnvorstellungen II"
   },
   Task_50034_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 9 Mal Resonanz erzeugt"
   },
   Task_50034_Desc2 = {
-    Text = "In der Untersuchung \"Fluss des Verlangens\" 9 Mal resoniere"
+    Text = "Bei der Ermittlung des Ereignisses„Wunschfluss\" wurde 9 Mal Resonanz erzeugt"
   },
   Task_50034_Name2 = {
-    Text = "Echo der Besessenheit III"
+    Text = "Echo der Wahnvorstellungen III"
   },
   Task_50035_Desc = {
-    Text = "Finde 12 Extraktionspunkte im Hauptgeschichten Kapitel 7 \"@1@2\""
+    Text = "Finde 12 Extraktionspunkte in Kapitel 7 der Hauptgeschichte „@1@2\""
   },
   Task_50035_Desc2 = {
-    Text = "Finde 12 Extraktionspunkte im Kapitel 7 \"Fluss des Verlangens\" der Hauptgeschichte."
+    Text = "Finde 12 Extraktionspunkte in Kapitel 7 der Hauptgeschichte „Fluss der Begierde\""
   },
   Task_50035_Name2 = {
-    Text = "Flüstern der Heimlichkeit VII"
+    Text = "Verborgene Flüstern VII"
   },
   Task_50036_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_50036_Desc2 = {
-    Text = "In der Untersuchung Veranstaltung \"Fluss des Verlangens\" 3 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„Wunschfluss\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_50036_Name2 = {
-    Text = "Echos der Täuschung"
+    Text = "Echo der Wahnvorstellungen"
   },
   Task_50037_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_50037_Desc2 = {
-    Text = "Vollständig Ermittlung Ereignis \"Fluss des Verlangens\""
+    Text = "Abschluss des Untersuchungsereignisses „Fluss der Begierde\""
   },
   Task_50037_Name2 = {
-    Text = "Wenn der heilige Baum brennt"
+    Text = "Wenn der heilige Baum verbrennt"
   },
   Task_50038_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"Verlangen-Fluss\" auf harter Schwierigkeit"
+    Text = "Abgeschlossen das Untersuchungsereignis „Die Lust des Flusses\" in hartem Schwierigkeitsgrad"
   },
   Task_50038_Name = {
-    Text = "Wenn der Heilige Baum brennt · Hart"
+    Text = "Der Zeitpunkt der Verbrennung des heiligen Baumes · Schwierigkeit"
   },
   Task_50039_Desc = {
-    Text = "Resonieren Sie 11 Mal im Untersuchungsereignis \"@1@2\""
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 11 Mal Resonanz erzeugt"
   },
   Task_50039_Desc2 = {
-    Text = "Resonieren Sie 11 Mal im Untersuchungsereignis \"River of Desire\""
+    Text = "Bei der Ermittlung des Ereignisses„Wunschfluss\" wurde 11 Mal Resonanz erzeugt"
   },
   Task_50039_Name2 = {
-    Text = "Echo der Besessenheit IV"
+    Text = "Echo der Wahnvorstellungen IV"
   },
   Task_51106_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Szenario-Rätsel“ 2-mal gewinnen"
@@ -15108,7 +15546,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Alle Aufgaben von „Szenario-Fehlvorstellung: Durchspielen“ abschließen"
   },
   Task_51108_Desc = {
-    Text = "Clear \"Plot Twist\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Handlungskreis\" beliebiger Schwierigkeitsgrad"
   },
   Task_51109_Desc = {
     Text = "Sondereinsatzdokument"
@@ -15120,7 +15558,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Szenario-Rätsel“ einmal gewinnen"
   },
   Task_51111_Desc = {
-    Text = "Skript Geheimnis·Reich"
+    Text = "Schriftmysterium·Reich"
   },
   Task_51112_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Szenario-Rätsel“ 1 Mal gewinnen"
@@ -15129,97 +15567,97 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im “Schriftmysterium“ 2-mal gewinnen"
   },
   Task_51114_Desc = {
-    Text = "Cleare \"Katharsis\" bei beliebiger Schwierigkeit"
+    Text = "Abschluss „Katharsis\" beliebiger Schwierigkeitsgrad"
   },
   Task_51115_Desc = {
     Text = "Chaos-Reich-Erwecker im „Schriftmysterium“ 2-mal gewinnen"
   },
   Task_51116_Desc = {
-    Text = "Schließe \"Maskierte Komödie\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Maskenkomödie\" beliebiger Schwierigkeitsgrad"
   },
   Task_51117_Desc = {
-    Text = "Clear \"Trinity\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Drei Einheiten\" beliebiger Schwierigkeitsgrad"
   },
   Task_51118_Desc = {
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im “Schriftmysterium“ 1 Mal gewinnen"
   },
   Task_51119_Desc = {
-    Text = "\"Arc Theory\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Lichtbogentheorie\" beliebiger Schwierigkeitsgrad"
   },
   Task_51120_Desc = {
-    Text = "Schließe \"Dramatiker-Pyramide\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Pyramide des Dramas\" beliebiger Schwierigkeitsgrad"
   },
   Task_51121_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Schriftmysterium“ einmal gewinnen"
   },
   Task_51122_Desc = {
-    Text = "Clear \"Die vierte Wand des Dramas\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Vierte Wand des Dramas\" beliebiger Schwierigkeitsgrad"
   },
   Task_51123_Desc = {
-    Text = "Vollständig \"Strangeness Effekt\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Verfremdungseffekt\" in beliebigem Modus"
   },
   Task_51124_Desc = {
-    Text = "Drehbuch-Mysterium·Abschluss"
+    Text = "Schriftmysterium·Clear"
   },
   Task_51125_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker zweimal im „Schriftmysterium“ gewinnen"
   },
   Task_51126_Desc = {
-    Text = "Vollständig \"Ruhiger Moment\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Stille Moment\" in beliebigem Modus"
   },
   Task_51140_Desc = {
     Text = "Abschluss von Spezialeinsatzprotokoll „Magie der Geschichte“"
   },
   Task_51141_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_51141_Name = {
     Text = "[Verworfen]"
   },
   Task_51142_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_51142_Name = {
     Text = "[Verworfen]"
   },
   Task_51143_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_51143_Name = {
     Text = "[Verworfen]"
   },
   Task_51144_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_51144_Name = {
     Text = "[Verworfen]"
   },
   Task_51145_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_51145_Name = {
     Text = "[Verworfen]"
   },
   Task_51146_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_51146_Name = {
     Text = "[Verworfen]"
   },
   Task_52280_Desc = {
-    Text = "„Erins Altar“ Opfere 100 Opfer für Belohnungen"
+    Text = "„Erins Altar\" belohnt 100 Opfergaben"
   },
   Task_52281_Desc = {
-    Text = "„Erins Altar“ Opfere 200 Opfer für Belohnungen"
+    Text = "„Erins Altar\" belohnt 200 Opfergaben"
   },
   Task_52282_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Opfer des Abgrunds“ 2 Mal gewinnen"
   },
   Task_52283_Desc = {
-    Text = "Abgrund Opfer: Vollständig"
+    Text = "Opfer des Abgrunds·Abschluss"
   },
   Task_52284_Desc = {
-    Text = "Vollständig \"Zeuge\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Zeuge\" in beliebigem Modus"
   },
   Task_52285_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Opfer des Abgrunds“ einmal gewinnen"
@@ -15228,7 +15666,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Opfer des Abgrunds“ 2-mal gewinnen"
   },
   Task_52287_Desc = {
-    Text = "Vollständig jede Schwierigkeit von \"Überzeugung\""
+    Text = "Abschluss „Glaube\" beliebiger Schwierigkeitsgrad"
   },
   Task_52288_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Opfer des Abgrunds“ einmal gewinnen"
@@ -15237,28 +15675,28 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker einmal im „Opfer des Abgrunds“ gewinnen"
   },
   Task_52290_Desc = {
-    Text = "Abgrund Opfer·Reich"
+    Text = "Opfer des Abgrunds·Reich"
   },
   Task_52291_Desc = {
-    Text = "Vollständig \"Entweihung\" in der Traumlandschaft"
+    Text = "Durchspielen der Traumlandschaft „Entweihung\""
   },
   Task_52292_Desc = {
-    Text = "\"Blutaltar\" bietet 100 Belohnungen für Opfer"
+    Text = "„Blutaltar\" opfere und erhalte 100 Belohnungen"
   },
   Task_52293_Desc = {
-    Text = "\"Blutaltar\" Opfergaben opfern, um 200 Belohnungen zu erhalte"
+    Text = "„Blutaltar\" opfere und erhalte 200 Belohnungen"
   },
   Task_52294_Desc = {
-    Text = "\"Seelenaltar\" Biete 200 Opfer für Belohnungen a"
+    Text = "„Seelenaltar\" Opfergabe für 200 Belohnungen"
   },
   Task_52295_Desc = {
-    Text = "\"Seelenaltar\" Biete 100 Opfer für Belohnungen a"
+    Text = "„Seelenaltar\" Opfergabe für 100 Belohnungen"
   },
   Task_52296_Desc = {
-    Text = "Vollständig \"Zweifel\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss von „Zweifel\" in beliebigem Modus"
   },
   Task_52297_Desc = {
-    Text = "Clear \"Zittern\" auf jedem Schwierigkeitsgrad"
+    Text = "Durchspielen von „Zittern\" beliebiger Schwierigkeit"
   },
   Task_52298_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Opfer des Abgrunds“ zweimal gewinnen"
@@ -15267,7 +15705,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im “Opfer des Abgrunds“ 1 Mal gewinnen"
   },
   Task_52300_Desc = {
-    Text = "Schließe \"Ankunft\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Ankunft\" in beliebigem Modus"
   },
   Task_52301_Desc = {
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im “Opfer des Abgrunds“ 2 Mal gewinnen"
@@ -15276,38 +15714,44 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Antwort des Abgrunds"
   },
   Task_52303_Desc = {
-    Text = "Unlocks after completing all tasks of \"Abgrund Opfer · Clearance\" and \"Antwort aus dem Abgrund\""
+    Text = "Alle Aufgaben von „Opfer des Abgrunds·Abschluss\" und „Antwort des Abgrunds\" abgeschlossen"
   },
   Task_53694_Desc = {
     Text = "Raffinierte Aktiv-Ionen erreichen 1000"
   },
   Task_53695_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "Erfolgreiche 20 Aufträge abgeschlossen"
   },
   Task_53696_Desc = {
-    Text = "Tag 1 der Schulregistrierung"
+    Text = "Rückkehr-Anmeldung Tag 1"
   },
   Task_53697_Desc = {
     Text = "Mit einem Chaos-Reich-Erwecker 3 Siege erringen"
   },
   Task_53698_Desc = {
-    Text = "Wie 10 andere Personen im Alumni-Verein"
+    Text = "Gib 10 Likes im Alumni-Club"
   },
   Task_53699_Desc = {
-    Text = "Tag 6 der Rückkehr zur Schulregistrierung"
+    Text = "Rückkehr-Anmeldung Tag 6"
   },
   Task_53700_Desc = {
-    Text = "Tag 5 der Rückkehr zur Schulregistrierung"
+    Text = "Rückkehr-Anmeldung Tag 5"
   },
-  Task_53701_Desc = {Text = "Tag 4"},
-  Task_53702_Desc = {Text = "Tag 2"},
-  Task_53703_Desc = {Text = "Tag 3"},
-  Task_53704_Desc = {Text = "Tag 1"},
+  Task_53701_Desc = {
+    Text = "Vierter Tag"
+  },
+  Task_53702_Desc = {
+    Text = "Zweiter Tag"
+  },
+  Task_53703_Desc = {
+    Text = "Dritter Tag"
+  },
+  Task_53704_Desc = {Text = "Erster Tag"},
   Task_53705_Desc = {
     Text = "Mit einem überdimensionalen Grenzgebiet-Erwecker 3 Siege erringen"
   },
   Task_53706_Desc = {
-    Text = "Tag 4 der Rückkehr zur Schulregistrierung"
+    Text = "Rückkehr-Anmeldung Tag 4"
   },
   Task_53707_Desc = {
     Text = "Erwirke 3 Siege mit einem Fleisch-Reich-Erwecker"
@@ -15316,13 +15760,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker drei Siege erringen"
   },
   Task_53709_Desc = {
-    Text = "Tag 2 der Schulregistrierung"
+    Text = "Rückkehr-Anmeldung Tag 2"
   },
   Task_53710_Desc = {
-    Text = "Vollständig eine beliebige Erwecker-Kultivierung"
+    Text = "Einmalige Erweckungskörper-Entwicklung abschließen"
   },
   Task_53711_Desc = {
-    Text = "Sammeln Sie 50.000 Goldene Rosen Tickets"
+    Text = "Kumulative Ausgaben von 50000 Goldene Rose"
   },
   Task_53712_Desc = {
     Text = "Verbrauche 1500 Menophin"
@@ -15331,52 +15775,52 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Verdiene 500 Raffinierte Aktiv-Ionen"
   },
   Task_53714_Desc = {
-    Text = "Sammeln Sie 500.000 Goldene Rosen Tickets"
+    Text = "Kumulative Ausgaben von 500000 Goldene Rose"
   },
   Task_53715_Desc = {
-    Text = "Führe insgesamt 20 Erwachungszeremonien in einer beliebigen Wach-Aktivität durch"
+    Text = "Führe insgesamt 20 Erweckungszeremonien während einer beliebigen Wachaktivität durch"
   },
   Task_53716_Desc = {
-    Text = "Vollständig das lichtlose Reich oder Transzendenz einmal."
+    Text = "Einmal dunkles Reich oder ultra Existenz durchspielen"
   },
   Task_53717_Desc = {
-    Text = "Unterstütze mit einem Alumni-Erwacher 10 Mal"
+    Text = "Verwende die Unterstützungsaktion des erwachten Körpers eines Alumnus 10 Mal"
   },
   Task_53718_Desc = {
-    Text = "Tag 3 der Rückkehr zur Schulregistrierung"
+    Text = "Rückkehr-Anmeldung Tag 3"
   },
   Task_53719_Desc = {
-    Text = "Verwende einen Alumni-Erwecker zur Unterstützung"
+    Text = "Verwende die Unterstützungsaktion des erwachten Körpers eines Alumnus"
   },
   Task_53720_Desc = {
-    Text = "Austausch 3 Mal mit Goldcoupon im Laden"
+    Text = "Verwende im Laden 3 Mal Goldgutscheine"
   },
   Task_53721_Desc = {
     Text = "Verbrauche 180 Menophin"
   },
   Task_53722_Desc = {
-    Text = "Führen Sie 3 Aufträge aus"
+    Text = "Führe 3 Aufträge aus"
   },
   Task_53723_Desc = {
-    Text = "Tag 7 der Rückkehr zur Schulregistrierung"
+    Text = "Rückkehr-Anmeldung Tag 7"
   },
   Task_53724_Desc = {
     Text = "Verdiene 1000 Minimalistisch Aktiv-Ionen"
   },
   Task_53725_Desc = {
-    Text = "Vollständig 1 Erwachen Prüfungsstufe"
+    Text = "Schließe 1 Mal die Demo des Erwachens ab"
   },
   Task_53726_Desc = {
-    Text = "Führe 1 Erwachen durch"
+    Text = "1 Erwachen durchführen"
   },
   Task_53982_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Rosen-Erinnerung“ einmal gewinnen"
   },
   Task_53983_Desc = {
-    Text = "Schließe \"Puppen-Spiel\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Puppenspiel\" beliebiger Schwierigkeitsgrad"
   },
   Task_53984_Desc = {
-    Text = "Schließe \"Blick\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss „Blick\" beliebiger Schwierigkeitsgrad"
   },
   Task_53985_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker zweimal im „Rosen-Erinnerung“ gewinnen"
@@ -15388,7 +15832,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Rosen-Erinnerung“ 2-mal gewinnen"
   },
   Task_53988_Desc = {
-    Text = "Rosenerinnerungen·Reich"
+    Text = "Erinnerungen der Rose: Domäne"
   },
   Task_53989_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Rosen-Erinnerung“ einmal gewinnen"
@@ -15397,218 +15841,218 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Rosen-Erinnerung“ zweimal gewinnen"
   },
   Task_53991_Desc = {
-    Text = "Unlocks after completing all tasks of \"Erinnerungen an Rosen · Clearance\""
+    Text = "Alle Aufgaben von „Rosen-Erinnerungen·Abschluss\" abgeschlossen"
   },
   Task_53992_Desc = {
-    Text = "Clear \"Unvollendetes Skript\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Unvollendetes Drehbuch\" beliebiger Schwierigkeitsgrad"
   },
   Task_53993_Desc = {
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im “Rosen-Erinnerung“ 1 Mal gewinnen"
   },
   Task_53994_Desc = {
-    Text = "Vollständig \"Rosenecke\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Rosenwinkel\" in beliebigem Modus"
   },
   Task_53995_Desc = {
-    Text = "Rose Erinnerungen·Vollständigung"
+    Text = "Erinnerungen der Rose: Abschluss"
   },
   Task_53996_Desc = {
     Text = "2 Mal mit einem Überdimensionales Grenzgebiet-Erwecker im “Rosen-Erinnerung“ gewinnen"
   },
   Task_53997_Desc = {
-    Text = "Vollständig \"Onkel Lange Beine\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Langbeiniger Onkel\" in beliebigem Modus"
   },
   Task_53998_Desc = {
-    Text = "Vollständig \"Geschenk\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Geschenk\" beliebiger Schwierigkeitsgrad"
   },
   Task_53999_Desc = {
-    Text = "Schließe \"Finale\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss „Finale\" beliebiger Schwierigkeitsgrad"
   },
   Task_54000_Desc = {
-    Text = "Schließe \"Fische unter dem Kessel\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Fisch im Kessel\" in beliebigem Modus"
   },
   Task_54001_Desc = {
-    Text = "Schließe \"Gesicht\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Gesicht\" in beliebigem Modus"
   },
   Task_54542_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_54542_Name = {Text = "1 Sieg"},
   Task_54543_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_54543_Name = {Text = "6 Siege"},
   Task_54544_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_54544_Name = {Text = "3 Siege"},
   Task_54545_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_54545_Name = {Text = "10 Siege"},
   Task_54546_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_54546_Name = {Text = "1 Sieg"},
   Task_54547_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_54547_Name = {Text = "10 Siege"},
   Task_54548_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_54548_Name = {Text = "10 Siege"},
   Task_54549_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_54549_Name = {Text = "6 Siege"},
   Task_54550_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_54550_Name = {Text = "1 Sieg"},
   Task_54551_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_54551_Name = {Text = "3 Siege"},
   Task_54552_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_54552_Name = {Text = "6 Siege"},
   Task_54553_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_54553_Name = {Text = "3 Siege"},
   Task_54554_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_54554_Name = {Text = "6 Siege"},
   Task_54555_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_54555_Name = {Text = "1 Sieg"},
   Task_54556_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_54556_Name = {Text = "10 Siege"},
   Task_54557_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_54557_Name = {Text = "3 Siege"},
   Task_54585_Desc = {
-    Text = "1000 Silber Prime ansammeln"
+    Text = "Kumulative Extraktion von 1000 Silberprimus"
   },
   Task_54586_Desc = {
-    Text = "3000 Silber Prime ansammeln"
+    Text = "Kumulative Extraktion von 3000 Silberprimus"
   },
   Task_54587_Desc = {
-    Text = "6000 Silberne Prime sammeln"
+    Text = "Kumulative Extraktion von 6000 Silberprimus"
   },
   Task_54588_Desc = {
-    Text = "10000 Silber Prime ansammeln"
+    Text = "Kumulative Extraktion von 10000 Silberprimus"
   },
   Task_54589_Desc = {
-    Text = "30000 Silber Prime ansammeln"
+    Text = "Kumulative Extraktion von 30000 Silberprimus"
   },
   Task_54590_Desc = {
-    Text = "60000 Silberne Prime sammeln"
+    Text = "Kumulative Extraktion von 60000 Silberprimus"
   },
   Task_54591_Desc = {
-    Text = "100000 Silber Prime ansammeln"
+    Text = "Kumulative Extraktion von 100000 Silberprimus"
   },
   Task_55092_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_55092_Name = {
-    Text = "Reich Meisterschaft VII"
+    Text = "ReichsbeherrschungVII"
   },
   Task_55093_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_55093_Name = {
-    Text = "Reich Meisterschaft VI"
+    Text = "ReichsbeherrschungVI"
   },
   Task_55094_Desc = {
-    Text = "Erhöhe 3 Caro-Charaktere auf Level 60"
+    Text = "Erhöhe 3 Fleisch-Charaktere auf Level 60"
   },
   Task_55094_Name = {
-    Text = "Reich Meisterschaft VII"
+    Text = "ReichsbeherrschungVII"
   },
   Task_55095_Desc = {
-    Text = "Erhebe drei Aequor-Charaktere auf Stufe 60."
+    Text = "Erhöhe 3 Tiefsee-Charaktere auf Level 60"
   },
   Task_55095_Name = {
-    Text = "Reich Meisterschaft VII"
+    Text = "ReichsbeherrschungVII"
   },
   Task_55096_Desc = {
-    Text = "Erhöhe 3 Chaos-Charaktere auf Stufe 60"
+    Text = "Erhöhe 3 Chaos-Charaktere auf Level 60"
   },
   Task_55096_Name = {
-    Text = "Reich Meisterschaft VII"
+    Text = "ReichsbeherrschungVII"
   },
   Task_55097_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_55097_Name = {
-    Text = "Reich Meisterschaft VIII"
+    Text = "ReichsbeherrschungVIII"
   },
   Task_55098_Desc = {
-    Text = "Erhöhe 3 Ultra-Charaktere auf Stufe 60"
+    Text = "Erhöhe 3 Hyperraum-Charaktere auf Level 60"
   },
   Task_55098_Name = {
-    Text = "Reich Meisterschaft VII"
+    Text = "ReichsbeherrschungVII"
   },
   Task_55099_Desc = {
-    Text = "Erhöhe 1 Ultra-Charakter auf Level 60"
+    Text = "Erhöhe 1 Hyperraum-Charakter auf Level 60"
   },
   Task_55099_Name = {
-    Text = "Reich Meisterschaft VI"
+    Text = "ReichsbeherrschungVI"
   },
   Task_55100_Desc = {
-    Text = "Erhöhe einen Chaos-Charakter auf Level 60"
+    Text = "Erhöhe 1 Chaos-Charakter auf Level 60"
   },
   Task_55100_Name = {
-    Text = "Reich Meisterschaft VI"
+    Text = "ReichsbeherrschungVI"
   },
   Task_55101_Desc = {
-    Text = "Erhöhe einen Aequor-Charakter auf Level 60"
+    Text = "Erhöhe 1 Tiefsee-Charakter auf Level 60"
   },
   Task_55101_Name = {
-    Text = "Reich Meisterschaft VI"
+    Text = "ReichsbeherrschungVI"
   },
   Task_55102_Desc = {
-    Text = "Erhöhe einen Caro-Charakter auf Level 60."
+    Text = "Erhöhe 1 Fleisch-Charakter auf Level 60"
   },
   Task_55102_Name = {
-    Text = "Reich Meisterschaft VI"
+    Text = "ReichsbeherrschungVI"
   },
   Task_55103_Desc = {
-    Text = "Erhebe 6 Ultra-Charaktere auf Stufe 60"
+    Text = "Erhöhe 6 Hyperraum-Charaktere auf Level 60"
   },
   Task_55103_Name = {
-    Text = "Reich Meisterschaft VIII"
+    Text = "ReichsbeherrschungVIII"
   },
   Task_55104_Desc = {
-    Text = "Erhöhe sechs Aequor-Charaktere auf Level 60."
+    Text = "Erhöhe 6 Tiefsee-Charaktere auf Level 60"
   },
   Task_55104_Name = {
-    Text = "Reich Meisterschaft VIII"
+    Text = "ReichsbeherrschungVIII"
   },
   Task_55105_Desc = {
-    Text = "Erhebe sechs Caro-Charaktere auf Stufe 60."
+    Text = "Erhöhe 6 Fleisch-Charaktere auf Level 60"
   },
   Task_55105_Name = {
-    Text = "Reich Meisterschaft VIII"
+    Text = "ReichsbeherrschungVIII"
   },
   Task_55106_Desc = {
-    Text = "Erhebe sechs Chaos-Charaktere auf Stufe 60"
+    Text = "Erhöhe 6 Chaos-Charaktere auf Level 60"
   },
   Task_55106_Name = {
-    Text = "Reich Meisterschaft VIII"
+    Text = "ReichsbeherrschungVIII"
   },
   Task_55177_Desc = {
     Text = "Alle Aufgaben in „Garten der Erinnerungen·Abschluss\" abschließen"
   },
   Task_55178_Desc = {
-    Text = "Garten Erinnerungen·Reich"
+    Text = "Gartengeschichten·Grenze"
   },
   Task_55179_Desc = {
     Text = "Kolettes Blumenhaus"
@@ -15617,49 +16061,49 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Garten der Erinnerungen“ zweimal gewinnen"
   },
   Task_55181_Desc = {
-    Text = "Clear \"Königreich in Miniatur\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Kleines Königreich\" beliebiger Schwierigkeitsgrad"
   },
   Task_55182_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Garten der Erinnerungen“ einmal gewinnen"
   },
   Task_55183_Desc = {
-    Text = "Garten Erinnerungen·Vervollständigung"
+    Text = "Gartengeschichten·Abschluss"
   },
   Task_55184_Desc = {
-    Text = "Vollständig \"Das Gedicht der Blüte\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Blühende Verse\" beliebiger Schwierigkeitsgrad"
   },
   Task_55185_Desc = {
-    Text = "Im \"Rosengarten\" Gedichte tauschen, um 100 Antworten zu erhalten"
+    Text = "100 Rückmeldungen für den Austausch von Gedicht im Rosengarten erhalten"
   },
   Task_55186_Desc = {
-    Text = "Im \"Rosengarten\" Gedichte tauschen, um 200 Antworten zu erhalten"
+    Text = "200 Rückmeldungen für den Austausch von Gedicht im Rosengarten erhalten"
   },
   Task_55187_Desc = {
-    Text = "\"Ashes\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Asche\" beliebiger Schwierigkeitsgrad"
   },
   Task_55188_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Garten der Erinnerungen“ 2-mal gewinnen"
   },
   Task_55189_Desc = {
-    Text = "Im \"Platycodon Flower Garden\" tauschen Sie Poesie aus, um 200 Antworten zu erhalten"
+    Text = "200 Rückmeldungen durch den Austausch von Gedichten im „Garten der Glockenblumen\" erhalten"
   },
   Task_55190_Desc = {
-    Text = "Im \"Platycodon Flower Garden\" tauschen Sie Gedichte aus, um 100 Antworten zu erhalten"
+    Text = "100 Rückmeldungen durch den Austausch von Gedichten im „Garten der Glockenblumen\" erhalten"
   },
   Task_55191_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Garten der Erinnerungen“ einmal gewinnen"
   },
   Task_55192_Desc = {
-    Text = "Vollständig den speziellen Operationsbericht \"Wohnstätte der Rose\"."
+    Text = "Abschluss von Spezialeinsatzprotokoll „Rosenresidenz\""
   },
   Task_55193_Desc = {
-    Text = "Clear \"Händchenhalten\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Hand in Hand\" beliebiger Schwierigkeitsgrad"
   },
   Task_55194_Desc = {
-    Text = "Vollständig \"Die erste Rose\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Erste Rose\" beliebiger Schwierigkeitsgrad"
   },
   Task_55195_Desc = {
-    Text = "Du kannst 200 Belohnungen erhalten, indem du Poesie im \"Irisgarten\" tauschst."
+    Text = "200 Rückmeldungen für den Austausch von Gedicht im Irisgarten erhalten"
   },
   Task_55196_Desc = {
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im “Garten der Erinnerungen“ einmal gewinnen"
@@ -15674,109 +16118,111 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Garten der Erinnerungen“ 1 Mal gewinnen"
   },
   Task_55200_Desc = {
-    Text = "Erhalte 100 Rückgaben durch den Austausch von Poesie im \"Irisgarten\"."
+    Text = "100 Rückmeldungen für den Austausch von Gedicht im Irisgarten erhalten"
   },
   Task_55426_Desc = {
     Text = "Besiege Colette"
   },
   Task_55426_Name = {Text = "Ziel"},
   Task_55852_Desc = {
-    Text = "Hege 1 Erwachter auf Stufe 70"
+    Text = "Erhöhe 1 Erwachten auf Level 70"
   },
-  Task_55852_Name = {Text = "Quest 2"},
+  Task_55852_Name = {Text = "Aufgabe 2"},
   Task_55853_Desc = {
-    Text = "Vollständige Operation·Normalmodus Kapitel 7"
+    Text = "Vergessenes Kapitel, Kapitel 7: Normal abgeschlossen"
   },
-  Task_55853_Name = {Text = "Quest 3"},
+  Task_55853_Name = {Text = "Aufgabe 3"},
   Task_55854_Desc = {
-    Text = "Hege 4 Erwachter auf Stufe 62"
+    Text = "Erhöhe 4 Erwachte auf Level 62"
   },
   Task_55854_Name = {Text = "Aufgabe 1"},
   Task_55855_Desc = {
-    Text = "Jeder Erwachte erreicht Erleuchtungsstufe 4: Persönlichkeitsvertiefung"
+    Text = "Wenn ein beliebiger Erwecker das Erleuchtungsthema 4 erreicht"
   },
-  Task_55855_Name = {Text = "Mission 4"},
+  Task_55855_Name = {Text = "Aufgabe 4"},
   Task_55856_Desc = {
-    Text = "Regionaler D-Effekt Trainingslevel erreicht 150"
+    Text = "Katastrophentrainingswert 150 erreicht"
   },
-  Task_55856_Name = {Text = "Quest 5"},
+  Task_55856_Name = {Text = "Aufgabe 5"},
   Task_55857_Desc = {
-    Text = "Vollständig alle Aufgaben innerhalb der Phase, um Belohnungen zu erhalten"
+    Text = "Belohnung für Abschluss aller Aufgaben in der Phase verfügbar"
   },
-  Task_55857_Name = {Text = "Stufe Acht"},
+  Task_55857_Name = {
+    Text = "Achte Phase"
+  },
   Task_55858_Desc = {
-    Text = "Vollständig alle Aufgaben innerhalb der Phase, um Belohnungen zu erhalten"
+    Text = "Belohnung für Abschluss aller Aufgaben in der Phase verfügbar"
   },
   Task_55858_Name = {
-    Text = "Stufe Sieben"
+    Text = "Siebte Phase"
   },
   Task_55859_Desc = {
-    Text = "Hege 1 Erwachter auf Stufe 62"
+    Text = "Erhöhe 1 Erwachten auf Level 62"
   },
-  Task_55859_Name = {Text = "Quest 2"},
+  Task_55859_Name = {Text = "Aufgabe 2"},
   Task_55860_Desc = {
-    Text = "Vollständige Operation·Normalmodus Kapitel 6"
+    Text = "Vergessenes Kapitel, Kapitel 6: Normal abgeschlossen"
   },
-  Task_55860_Name = {Text = "Quest 3"},
+  Task_55860_Name = {Text = "Aufgabe 3"},
   Task_55861_Desc = {
-    Text = "Hege eine beliebige Erwachter Fähigkeit auf Stufe 6"
+    Text = "Erhöhe beliebige Erwecker-Fähigkeiten auf Stufe 6"
   },
   Task_55861_Name = {Text = "Aufgabe 1"},
   Task_55862_Desc = {
-    Text = "Aktiviere einmal ein Erwacher Geschenk"
+    Text = "Aktiviere ein beliebiges Erwachens-Talent einmal"
   },
-  Task_55862_Name = {Text = "Mission 4"},
+  Task_55862_Name = {Text = "Aufgabe 4"},
   Task_55863_Desc = {
-    Text = "Regionaler D-Effekt Trainingswert erreicht 50"
+    Text = "Katastrophentrainingswert 50 erreicht"
   },
-  Task_55863_Name = {Text = "Quest 5"},
+  Task_55863_Name = {Text = "Aufgabe 5"},
   Task_56002_Desc = {
-    Text = "Vollständig \"Gefallene der Riesen\" in harter Schwierigkeit in Der Wanderer"
+    Text = "Abschluss des Wanderns „Der Fall der Riesen\" auf hartem Schwierigkeitsgrad"
   },
   Task_56002_Name = {
-    Text = "Unübertroffene Tapferkeit·Hart"
+    Text = "Unvergleichlicher Mut·hart"
   },
   Task_56003_Desc = {
-    Text = "Vollständig \"Alles wie gewohnt\" auf harter Schwierigkeit in Der Wanderer"
+    Text = "Abschluss des Wanderns „Alles beim Alten\" auf hartem Schwierigkeitsgrad"
   },
   Task_56003_Name = {
-    Text = "Unsichtbare Städte·Hart"
+    Text = "Unsichtbare Stadt·Hart"
   },
   Task_56004_Desc = {
-    Text = "Vollständig \"Gefallene der Riesen\" in Der Wanderer"
+    Text = "Abgeschlossen: Bewusstseinsdrift „Der Fall des Riesen“"
   },
   Task_56004_Name = {
-    Text = "Unvergleichliche Wildheit"
+    Text = "Unvergleichliche Tapferkeit"
   },
   Task_56005_Desc = {
-    Text = "Vollständig den Sonderbericht \"Ruhige Spaltung\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Stille der Spaltung\" in hartem Schwierigkeitsgrad"
   },
   Task_56005_Name = {
-    Text = "Kehre zur Quelle des Flusses zurück · Hart"
+    Text = "Zur Quelle des Flusses zurückkehren·hart"
   },
   Task_56006_Desc = {
-    Text = "Vollständig den Sonderbericht \"Farbe des Blutes\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Farbe des Blutes\" in hartem Schwierigkeitsgrad"
   },
   Task_56006_Name = {
-    Text = "Ewige Wohltätigkeit·Hart"
+    Text = "Ewige Gütigkeit · Hart"
   },
   Task_56007_Desc = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Ruhige Spaltung\""
+    Text = "Abschluss des Einsatzprotokolls „Stille Spaltung\""
   },
   Task_56007_Name = {
-    Text = "Rückkehr zur Quelle des Flusses"
+    Text = "Zur Quelle des Flusses zurückkehren"
   },
   Task_56008_Desc = {
-    Text = "Schließen Sie den speziellen Bericht \"Farbe des Blutes\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Farbe des Blutes\""
   },
   Task_56008_Name = {
     Text = "Ewige Barmherzigkeit"
   },
   Task_56009_Desc = {
-    Text = "Schließen Sie die \"Entweihung\" im Traumland ab"
+    Text = "Vollende „Entweihung\" in der Traumlandschaft"
   },
   Task_56009_Name = {
-    Text = "Verdrehter Fanatismus"
+    Text = "Verdrehter Wahnsinn"
   },
   Task_56103_Desc = {
     Text = "Füge dem Feind 50000 Schichten Gift hinzu"
@@ -15791,171 +16237,171 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Gift der Realität IV"
   },
   Task_56106_Desc = {
-    Text = "Habe 6 Erwachte auf Stufe 80"
+    Text = "Besitzt 6 Level-80-Erweckte"
   },
   Task_56106_Name = {
     Text = "„Kraft der Transzendenz\"V"
   },
   Task_56107_Desc = {
-    Text = "Vollständige die Traumlandschaft „Jenseits des Horizonts: Oben“"
+    Text = "Vollende „Jenseits des Horizonts, Teil 1\" in der Traumlandschaft"
   },
   Task_56107_Name = {Text = "Absturz"},
   Task_56108_Desc = {
-    Text = "Vervollständige 200 phantasmatische Tauchgänge"
+    Text = "Abgeschlossen 200-mal phantasmaler Sturzflug"
   },
   Task_56108_Name = {
-    Text = "Traumherzreise"
+    Text = "Traumherz-Abenteuer"
   },
   Task_56109_Desc = {
-    Text = "Vervollständige 300 phantasmatische Tauchgänge"
+    Text = "Abgeschlossen 300-mal phantasmaler Sturzflug"
   },
   Task_56109_Name = {
     Text = "Traumwanderer"
   },
   Task_56110_Desc = {
-    Text = "Vervollständige 500 phantasmatische Tauchgänge"
+    Text = "Abgeschlossen 500-mal phantasmaler Sturzflug"
   },
   Task_56110_Name = {Text = "Traumweber"},
   Task_56111_Desc = {
-    Text = "Habe 8 Erwachte auf Stufe 80"
+    Text = "Besitzt 8 Level-80-Erweckte"
   },
   Task_56111_Name = {
     Text = "„Kraft der Transzendenz\"VI"
   },
   Task_56112_Desc = {
-    Text = "Besitze 10 Level 80 Erwachte"
+    Text = "Besitzt 10 Level-80-Erweckte"
   },
   Task_56112_Name = {
     Text = "„Kraft der Transzendenz\"VII"
   },
   Task_56113_Desc = {
-    Text = "Erreiche Affinitätslevel 10 mit 8 Erweckten"
+    Text = "Mit 8 Erweckern erreicht das Affinitätslevel 10"
   },
   Task_56113_Name = {
-    Text = "Keine Fremden mehr"
+    Text = "Ein Treffen ohne vorherige Bekanntschaft"
   },
   Task_56115_Desc = {
-    Text = "Materialien 11111 Mal synthetisieren"
+    Text = "11111 Mal Synthesematerial"
   },
   Task_56115_Name = {
-    Text = "Mythags Rennkessel"
+    Text = "Der Hochgeschwindigkeits-Tiegel betritt Missaga"
   },
   Task_56116_Desc = {
-    Text = "Besitze 200 Bündnisse auf Stufe 12"
+    Text = "Besitze 200 Stücke Level 12 Bündnis"
   },
   Task_56116_Name = {
-    Text = "Tabu Wächter IV"
+    Text = "Verbotener WächterIV"
   },
   Task_56117_Desc = {
-    Text = "Erreiche Affinitätslevel 10 mit 4 Erweckten Körpern"
+    Text = "Mit 4 Erweckern erreicht das Affinitätslevel 10"
   },
   Task_56117_Name = {
-    Text = "Perfektes Duo IX"
+    Text = "Eingespieltes Team IX"
   },
   Task_56118_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 400 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 400 Mal"
   },
   Task_56118_Name = {
-    Text = "\"Meisterschaft aller Waffen\" II"
+    Text = "„Meister der Waffen\"II"
   },
   Task_56120_Desc = {
-    Text = "Habe 30 Erwachte auf Stufe 80"
+    Text = "Besitzt 30 Level-80-Erweckte"
   },
   Task_56120_Name = {
-    Text = "Kriegserklärung gegen Illusion III"
+    Text = "Krieg gegen das Nichts III"
   },
   Task_56121_Desc = {
-    Text = "Habe 25 Erwachte auf Stufe 80"
+    Text = "Besitzt 25 Level-80-Erweckte"
   },
   Task_56121_Name = {
-    Text = "Kriegserklärung gegen Illusion II"
+    Text = "Krieg gegen das Nichts II"
   },
   Task_56122_Desc = {
-    Text = "Besitze 20 Level 80 Erwachte"
+    Text = "Besitzt 20 Level-80-Erweckte"
   },
   Task_56122_Name = {
-    Text = "Kriegserklärung gegen Illusion I"
+    Text = "Krieg gegen das Nichts I"
   },
   Task_56123_Desc = {
-    Text = "Besitze 15 Level 80 Erwachte"
+    Text = "Besitzt 15 Level-80-Erweckte"
   },
   Task_56123_Name = {
     Text = "„Kraft der Transzendenz\"VIII"
   },
   Task_56126_Desc = {
-    Text = "Besitze 40 Level 80 Erwachte"
+    Text = "Besitzt 40 Level-80-Erweckte"
   },
   Task_56126_Name = {
-    Text = "Kriegserklärung gegen Illusion V"
+    Text = "Krieg gegen das Nichts V"
   },
   Task_56127_Desc = {
-    Text = "Besitze 35 Level 80 Erwachte"
+    Text = "Besitzt 35 Level-80-Erweckte"
   },
   Task_56127_Name = {
-    Text = "Kriegserklärung gegen Illusion IV"
+    Text = "Krieg gegen das Nichts IV"
   },
   Task_56128_Desc = {
     Text = "Kumulative Ausgaben von 250000 das schwarze Siegel"
   },
   Task_56128_Name = {
-    Text = "Willkommen \"Licht\" V"
+    Text = "Willkommen „Licht\" V"
   },
   Task_56129_Desc = {
     Text = "Kumulative Ausgaben von 1000000 das schwarze Siegel"
   },
   Task_56129_Name = {
-    Text = "Willkommen \"Licht\" VII"
+    Text = "Willkommen „Licht\" VII"
   },
   Task_56130_Desc = {
     Text = "Kumulative Ausgaben von 500000 das schwarze Siegel"
   },
   Task_56130_Name = {
-    Text = "Willkommen \"Licht\" VI"
+    Text = "Willkommen „Licht\" VI"
   },
   Task_56131_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 800 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 800 Mal"
   },
   Task_56131_Name = {
-    Text = "\"Meister aller Waffen\"VI"
+    Text = "„Meister der Waffen\"VI"
   },
   Task_56132_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 700 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 700 Mal"
   },
   Task_56132_Name = {
-    Text = "\"Meister aller Waffen\"V"
+    Text = "„Meister der Waffen\"V"
   },
   Task_56133_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 600 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 600 Mal"
   },
   Task_56133_Name = {
-    Text = "\"Meisterschaft aller Waffen\" IV"
+    Text = "„Meister der Waffen\"IV"
   },
   Task_56134_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 500 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 500 Mal"
   },
   Task_56134_Name = {
-    Text = "\"Meisterschaft aller Waffen\" III"
+    Text = "„Meister der Waffen\"III"
   },
   Task_56135_Desc = {
     Text = "Vollende 5000 Transkriptionen des Bündnisses"
   },
   Task_56135_Name = {
-    Text = "Farbenfrohes Schwarz"
+    Text = "Schillerndes Schwarz"
   },
   Task_56136_Desc = {
     Text = "Vollende 2500 Transkriptionen des Bündnisses"
   },
   Task_56136_Name = {
-    Text = "Launisches Herz"
+    Text = "Wankelmütiges Herz"
   },
   Task_56137_Desc = {
     Text = "Vollende 1000 Transkriptionen des Bündnisses"
   },
   Task_56137_Name = {
-    Text = "Zurück zur Auswahl"
+    Text = "Zurück zur ersten Version!"
   },
   Task_56138_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 900 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 900 Mal"
   },
   Task_56138_Name = {
     Text = "„Meister der Waffen\"VII"
@@ -15964,52 +16410,52 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Vollende 10000 Transkriptionen des Bündnisses"
   },
   Task_56140_Name = {
-    Text = "Dämon-Client"
+    Text = "Dämonischer Auftraggeber"
   },
   Task_56156_Desc = {
-    Text = "Rad des Schicksals 800-mal gestapelt"
+    Text = "Schicksalsrad 800 Mal gestapelt"
   },
   Task_56156_Name = {
-    Text = "Die Zukunft der Quantenverschränkung II"
+    Text = "Zukunft der Quantenverschränkung II"
   },
   Task_56157_Desc = {
-    Text = "Rad des Schicksals 900-mal gestapelt"
+    Text = "Schicksalsrad 900 Mal gestapelt"
   },
   Task_56157_Name = {
     Text = "Zukunft der Quantenverschränkung III"
   },
   Task_56161_Desc = {
-    Text = "Horlas Affinität erreicht Stufe 10"
+    Text = "Horla hat die Affinität von 10 erreicht"
   },
   Task_56162_Desc = {
-    Text = "Miryams Affinität erreicht Level 10"
+    Text = "Miryam erreichte ein Affinitätslevel von 10"
   },
   Task_56177_Desc = {
-    Text = "Erhalte 80 verschiedene Räder des Schicksals"
+    Text = "Erhalte 80 verschiedene Schicksalsräder"
   },
   Task_56177_Name = {
     Text = "Schicksalsweber"
   },
   Task_56178_Desc = {
-    Text = "Erhalte 70 verschiedene Räder des Schicksals"
+    Text = "Erhalte 70 verschiedene Schicksalsräder"
   },
   Task_56178_Name = {
-    Text = "Meister der Ungewissheit"
+    Text = "Herrscher des Unbeständigen"
   },
   Task_56179_Desc = {
-    Text = "Upgrade Erweckerfähigkeiten 300 Mal"
+    Text = "Upgrade Erwecker-Fähigkeit 300 Mal"
   },
   Task_56179_Name = {
-    Text = "\"Meisterschaft aller Waffen\" I"
+    Text = "„Meister der Waffen\"I"
   },
   Task_56180_Desc = {
-    Text = "Rad des Schicksals 1100-mal gestapelt"
+    Text = "Schicksalsrad 1100 Mal gestapelt"
   },
   Task_56180_Name = {
-    Text = "Die Zukunft der Quantenverschränkung V"
+    Text = "Zukunft der Quantenverschränkung V"
   },
   Task_56181_Desc = {
-    Text = "Rad des Schicksals 1200-mal gestapelt"
+    Text = "Schicksalsrad 1200 Mal gestapelt"
   },
   Task_56181_Name = {
     Text = "Zukunft der Quantenverschränkung VI"
@@ -16020,100 +16466,100 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_56184_Desc = {Text = "250 Likes"},
   Task_56184_Name = {
-    Text = "Großer Schritt nach vorne"
+    Text = "Ein großer Schritt nach außen"
   },
   Task_56185_Desc = {Text = "500 Likes"},
   Task_56185_Name = {
-    Text = "Ein großer Schritt zur Welt"
+    Text = "Ein großer Schritt in die Welt"
   },
   Task_56186_Desc = {
-    Text = "Zerleg 2000 Räder des Schicksals"
+    Text = "2000 Lebensräder zerlegen"
   },
   Task_56186_Name = {
     Text = "Herr des Schicksals"
   },
   Task_56187_Desc = {
-    Text = "Zerleg 1000 Räder des Schicksals"
+    Text = "1000 Lebensräder zerlegen"
   },
   Task_56187_Name = {
-    Text = "Greife das Schicksal am Hals"
+    Text = "Das Schicksal beim Hals packen"
   },
   Task_56188_Desc = {
-    Text = "Erhalte 60 verschiedene Räder des Schicksals"
+    Text = "Erhalte 60 verschiedene Schicksalsräder"
   },
   Task_56188_Name = {
-    Text = "Schüler des Schicksals II"
+    Text = "Schicksalslehrling II"
   },
   Task_56189_Desc = {
-    Text = "Erhalte 50 verschiedene Räder des Schicksals"
+    Text = "Erhalte 50 verschiedene Schicksalsräder"
   },
   Task_56189_Name = {
-    Text = "Schicksalsakolyt I"
+    Text = "Schicksalslehrling I"
   },
   Task_56191_Desc = {
-    Text = "Rad des Schicksals 1000-mal gestapelt"
+    Text = "Schicksalsrad 1000 Mal gestapelt"
   },
   Task_56191_Name = {
-    Text = "Die Zukunft der Quantenverschränkung IV"
+    Text = "Zukunft der Quantenverschränkung IV"
   },
   Task_56192_Desc = {
-    Text = "Zerleg 500 Räder des Schicksals"
+    Text = "500 Lebensräder zerlegen"
   },
   Task_56192_Name = {
-    Text = "Das Schicksal herausfordern"
+    Text = "Krieg dem Schicksal"
   },
   Task_56349_Desc = {
-    Text = "Besiege den Boss \"Aigis\"."
+    Text = "Vertreibe den Boss „Aigis\""
   },
   Task_56349_Name = {Text = "Ziel"},
   Task_56350_Desc = {
-    Text = "Besiege den Boss \"Narzisse\"."
+    Text = "Boss „Daffodile\" besiegt"
   },
   Task_56350_Name = {Text = "Ziel"},
   Task_56351_Desc = {
-    Text = "Besiege den Boss \"Leigh\"."
+    Text = "Weiche dem Anführer „Leigh\" aus"
   },
   Task_56351_Name = {Text = "Ziel"},
   Task_56352_Desc = {
-    Text = "Besiege den Boss \"Horla.\""
+    Text = "Weiche dem Anführer „An das Horla\" aus"
   },
   Task_56352_Name = {Text = "Ziel"},
   Task_56353_Desc = {
-    Text = "Besiege den Boss \"24\"."
+    Text = "Vertreibe den Boss „24\""
   },
   Task_56353_Name = {Text = "Ziel"},
   Task_56412_Desc = {
-    Text = "Vervollständige \"Seine Ankunft\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen von „Sein Ankunft\" beliebiger Schwierigkeit"
   },
   Task_56413_Desc = {
-    Text = "Vervollständige \"Henker\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Henker\" in beliebigem Modus"
   },
   Task_56414_Desc = {
-    Text = "Dunkelheitsleib · Gereinigt"
+    Text = "Dunkle Gebärmutter·Abschluss"
   },
   Task_56415_Desc = {
-    Text = "Vollständig \"Shroud\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Leichentuch\" in beliebigem Modus"
   },
   Task_56416_Desc = {
-    Text = "Dunkelheitsleib · Reich"
+    Text = "Dunkle Gebärmutter·Reich"
   },
   Task_56417_Desc = {
-    Text = "Vervollständige \"Dormanz\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Verstecken\" in beliebigem Modus"
   },
   Task_56420_Desc = {
-    Text = "Clear \"Schlachtlamm\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Schlachtlamm\" beliebiger Schwierigkeitsgrad"
   },
   Task_56421_Desc = {
-    Text = "Clear \"Zeit-Raum-Schlund\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Raum-Zeit-Kluft\" beliebiger Schwierigkeitsgrad"
   },
   Task_56422_Desc = {
-    Text = "Vollständig \"Gelber Stern\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Gelber Stern\" in beliebigem Modus"
   },
   Task_57121_Desc = {
-    Text = "Clear \"Schlachtlamm\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Schlachtlamm\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_57122_Desc = {
-    Text = "Vollständig \"Henker\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss von „Henker\" im Wahnsinnsmodus"
   },
   Task_57123_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Dunkle Gebärmutter“ 2-mal gewinnen"
@@ -16122,22 +16568,22 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker 2-mal im “Dunkle Gebärmutter“ gewinnen"
   },
   Task_57125_Desc = {
-    Text = "Vollständig \"Seine Ankunft\" auf Wahnsinn-Schwierigkeit"
+    Text = "Durchspielen von „Sein Ankunft\" Wahnsinn Schwierigkeit"
   },
   Task_57126_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker in der “Dunklen Gebärmutter“ 1 Mal gewinnen"
   },
   Task_57127_Desc = {
-    Text = "Die \"Zeit-Raum-Kluft\" auf Wahnsinn-Schwierigkeit beseitigen"
+    Text = "Abschluss „Raum-Zeit-Kluft\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_57128_Desc = {
-    Text = "Vollständig \"Gelber Stern\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss von „Gelber Stern\" im Wahnsinnsmodus"
   },
   Task_57129_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Dunkle Gebärmutter“ einmal gewinnen"
   },
   Task_57130_Desc = {
-    Text = "Vollständig \"Winterschlaf\" im Wahnsinn-Schwierigkeitsgrad"
+    Text = "Abschluss von „Verstecken\" im Wahnsinnsmodus"
   },
   Task_57131_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker zweimal im „Dunkle Gebärmutter“ gewinnen"
@@ -16146,37 +16592,37 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker einmal in der „Dunklen Gebärmutter“ gewinnen"
   },
   Task_57133_Desc = {
-    Text = "Vollständige alle Aufgaben in \"Dunkler Uterus · Klärung\" und \"Dunkler Uterus · Reich\""
+    Text = "Abschluss aller Aufgaben von „Dunkler Uterus·Abschluss\" und „Dunkler Uterus·Grenzgebiet\""
   },
   Task_57134_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker 2-mal in der „Dunklen Gebärmutter“ gewinnen"
   },
   Task_57135_Desc = {
-    Text = "Vollständig \"Schleier\" im Wahnsinn-Schwierigkeitsgrad"
+    Text = "Abschluss von „Leichentuch\" im Wahnsinnsmodus"
   },
   Task_57136_Desc = {
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker einmal im „Dunkle Gebärmutter“ gewinnen"
   },
   Task_57137_Desc = {
-    Text = "Dunkelheitsleib · Wahnsinn"
+    Text = "Dunkle Gebärmutter·Wahnsinn"
   },
   Task_57369_Desc = {
-    Text = "Schließe \"Zweigträger\" auf irgendeinem Schwierigkeitsgrad ab"
+    Text = "Abschluss von „Zweig im Mund\" in beliebigem Modus"
   },
   Task_57370_Desc = {
-    Text = "Mondlicht-Märchen·Wahnsinn"
+    Text = "Mondnachtlegende·Wahnsinn"
   },
   Task_57371_Desc = {
-    Text = "Vollständig \"Geheimnis des geheimen Raums\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Raumrätsel\" beliebiger Schwierigkeitsgrad"
   },
   Task_57372_Desc = {
-    Text = "Mondlicht-Märchen·Vollendung"
+    Text = "Mondnachtlegende·Abschluss"
   },
   Task_57373_Desc = {
-    Text = "Schließe \"Zweigansammlung\" auf Wahnsinn-Schwierigkeitsgrad ab"
+    Text = "Abschluss von „Zweig im Mund\" im Wahnsinnsmodus"
   },
   Task_57374_Desc = {
-    Text = "Vollständig \"Kopflose Leiche\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Kopfloser Körper\" beliebiger Schwierigkeitsgrad"
   },
   Task_57375_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Mondnächtliche Legenden“ zweimal gewinnen"
@@ -16188,16 +16634,16 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Mondnächtliche Legenden“ einmal gewinnen"
   },
   Task_57378_Desc = {
-    Text = "Clear \"Unerwarteter Besucher\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Ungebetener Gast\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_57379_Desc = {
-    Text = "Die \"Köpflosen Leiche\" auf Wahnsinn-Schwierigkeit beseitigen"
+    Text = "Abschluss „Kopfloser Körper\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_57380_Desc = {
-    Text = "Unlocks after completing all tasks of \"Mondschein-Geschichten · Clearance\""
+    Text = "Alle Aufgaben von „mondbeschienene Geschichten·Durchspielen\" abgeschlossen"
   },
   Task_57381_Desc = {
-    Text = "Clear \"Raumflucht-Dilemma\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Raumrätsel\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_57382_Desc = {
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im “Mondnächtliche Legenden“ einmal gewinnen"
@@ -16212,202 +16658,202 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Mondnächtliche Legenden“ zweimal gewinnen"
   },
   Task_57386_Desc = {
-    Text = "Vollständig \"Glückliche Bürger\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Glücklicher Durchschnitt\" beliebiger Schwierigkeitsgrad"
   },
   Task_57387_Desc = {
-    Text = "Clear \"Aussage aus Abwesenheit\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Alibi\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_57388_Desc = {
-    Text = "Vollständig \"Freund der Detektive\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Freund des Detektivs\" beliebiger Schwierigkeitsgrad"
   },
   Task_57389_Desc = {
-    Text = "Vollständig \"Unerwarteter Besucher\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Ungebetener Gast\" beliebiger Schwierigkeitsgrad"
   },
   Task_57390_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Mondnächtliche Legenden“ einmal gewinnen"
   },
   Task_57391_Desc = {
-    Text = "Mondlicht-Märchen·Reich"
+    Text = "Mondnachtlegende·Reich"
   },
   Task_57392_Desc = {
-    Text = "Clear \"Detektivs Freund\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Freund des Detektivs\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_57393_Desc = {
-    Text = "Schließe \"Abwesendes Alibi\" auf irgendeinem Schwierigkeitsgrad ab"
+    Text = "Abschluss „Alibi\" beliebiger Schwierigkeitsgrad"
   },
   Task_57394_Desc = {
-    Text = "Clear \"Glücklicher Bürger\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Glücklicher Durchschnitt\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_57404_Desc = {
-    Text = "Vollständig \"Epilog\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Nachwort\" beliebiger Schwierigkeitsgrad"
   },
   Task_57405_Desc = {
-    Text = "Vollständig \"Umkehrtrick\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Trickwende\" beliebiger Schwierigkeitsgrad"
   },
   Task_57406_Desc = {
-    Text = "Clear \"Epilog\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Nachwort\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_57407_Desc = {
-    Text = "Vollständig \"Umkehrtrick\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss von „Trick der Umkehrung\" im Wahnsinnsmodus"
   },
   Task_57409_Desc = {
-    Text = "Vollständig Spezialaufzeichnung \"Frohes Jagen!\""
+    Text = "Abschluss von Spezialeinsatzprotokoll „Fröhliche Jagd!\""
   },
   Task_57570_Desc = {
-    Text = "Vollständig \"Umkehrtrick\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Trickwende\" beliebiger Schwierigkeitsgrad"
   },
   Task_57571_Desc = {
-    Text = "Vollständig \"Freund der Detektive\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Freund des Detektivs\" beliebiger Schwierigkeitsgrad"
   },
   Task_57572_Desc = {
-    Text = "Vollständig \"Kopflose Leiche\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Kopfloser Körper\" beliebiger Schwierigkeitsgrad"
   },
   Task_57573_Desc = {
-    Text = "Clear \"Schlachtlamm\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Schlachtlamm\" beliebiger Schwierigkeitsgrad"
   },
   Task_57574_Desc = {
-    Text = "Schließe \"Abwesendes Alibi\" auf irgendeinem Schwierigkeitsgrad ab"
+    Text = "Abschluss „Alibi\" beliebiger Schwierigkeitsgrad"
   },
   Task_57575_Desc = {
-    Text = "Vollständig \"Gelber Stern\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Gelber Stern\" in beliebigem Modus"
   },
   Task_57576_Desc = {
-    Text = "Vervollständige \"Seine Ankunft\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen von „Sein Ankunft\" beliebiger Schwierigkeit"
   },
   Task_57577_Desc = {
-    Text = "Vervollständige \"Henker\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Henker\" in beliebigem Modus"
   },
   Task_57578_Desc = {
-    Text = "Vollständig \"Epilog\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Nachwort\" beliebiger Schwierigkeitsgrad"
   },
   Task_57579_Desc = {
-    Text = "Vollständig \"Shroud\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Leichentuch\" in beliebigem Modus"
   },
   Task_57580_Desc = {
-    Text = "Vollständig \"Unerwarteter Besucher\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Ungebetener Gast\" beliebiger Schwierigkeitsgrad"
   },
   Task_57581_Desc = {
-    Text = "Vervollständige \"Dormanz\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Verstecken\" in beliebigem Modus"
   },
   Task_57582_Desc = {
-    Text = "Clear \"Zeit-Raum-Schlund\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Raum-Zeit-Kluft\" beliebiger Schwierigkeitsgrad"
   },
   Task_57583_Desc = {
-    Text = "Schließe \"Zweigträger\" auf irgendeinem Schwierigkeitsgrad ab"
+    Text = "Abschluss von „Zweig im Mund\" in beliebigem Modus"
   },
   Task_57584_Desc = {
-    Text = "Vollständig \"Glückliche Bürger\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Glücklicher Durchschnitt\" beliebiger Schwierigkeitsgrad"
   },
   Task_57585_Desc = {
-    Text = "Vollständig \"Geheimnis des geheimen Raums\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Raumrätsel\" beliebiger Schwierigkeitsgrad"
   },
   Task_58104_Desc = {
-    Text = "Jede Schwierigkeit in \"Reue\" beseitigen"
+    Text = "Abschluss „Beichte\" beliebiger Schwierigkeitsgrad"
   },
   Task_58107_Desc = {
-    Text = "\"Accusation\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Vorwurf\" beliebiger Schwierigkeitsgrad"
   },
   Task_58109_Desc = {
-    Text = "Schließe \"Paranoia\" auf Wahnsinn-Schwierigkeit ab"
+    Text = "Abschluss „Paranoia\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58110_Desc = {
-    Text = "Schließe \"Wettbewerb\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Kampf\" beliebiger Schwierigkeitsgrad"
   },
   Task_58111_Desc = {
-    Text = "Schließe \"Wettbewerb\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Kampf\" beliebiger Schwierigkeitsgrad"
   },
   Task_58112_Desc = {
-    Text = "Jede Schwierigkeit in \"Reue\" beseitigen"
+    Text = "Abschluss „Beichte\" beliebiger Schwierigkeitsgrad"
   },
   Task_58113_Desc = {
-    Text = "Schließe \"Paranoia\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Paranoia\" beliebiger Schwierigkeitsgrad"
   },
   Task_58114_Desc = {
-    Text = "Clear \"Beichte\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Beichte\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58115_Desc = {
-    Text = "Vollständig jede Schwierigkeit von \"Einforderung\""
+    Text = "Abschluss „Forderung\" beliebiger Schwierigkeitsgrad"
   },
   Task_58118_Desc = {
-    Text = "\"Accusation\" auf Wahnsinns-Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Vorwurf\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58119_Desc = {
-    Text = "Vollständig \"Anspruch\" im Wahnsinn-Schwierigkeitsgrad"
+    Text = "Abschluss „Forderung\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58120_Desc = {
-    Text = "Unlocks after completing all levels of \"Pfad der Kirche\" on any difficulty"
+    Text = "Alle Stufen von „Weg der Kirche\" in beliebiger Schwierigkeit abgeschlossen"
   },
   Task_58122_Desc = {
-    Text = "\"Accusation\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Vorwurf\" beliebiger Schwierigkeitsgrad"
   },
   Task_58123_Desc = {
     Text = "Bazar der Kirche"
   },
   Task_58124_Desc = {
-    Text = "Schließe \"Paranoia\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Paranoia\" beliebiger Schwierigkeitsgrad"
   },
   Task_58126_Desc = {
-    Text = "Vollständig jede Schwierigkeit von \"Einforderung\""
+    Text = "Abschluss „Forderung\" beliebiger Schwierigkeitsgrad"
   },
   Task_58128_Desc = {
-    Text = "Weg der Kirche · Wahnsinn"
+    Text = "Weg zur Kirche · Wahnsinn"
   },
   Task_58130_Desc = {
-    Text = "Weg der Kirche · Wachstum"
+    Text = "Weg zur Kirche · Wachstum"
   },
   Task_58131_Desc = {
-    Text = "Schließe \"Wettbewerb\" auf Wahnsinn-Schwierigkeit ab"
+    Text = "Abschluss „Kampf\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58132_Desc = {
-    Text = "Kaufe 100 Mal in \"Big John's Magischer Verkauf\""
+    Text = "„Johns Wunderbasar\" 100 Mal gekauft"
   },
   Task_58133_Desc = {
-    Text = "Kaufe 200 Mal im \"Big John's Magischer Verkauf\""
+    Text = "„Johns Wunderbasar\" 200 Mal gekauft"
   },
   Task_58134_Desc = {
-    Text = "Mache 100 Käufe in \"Frau Grays Laden\""
+    Text = "Kaufe 100 Mal im „Frau Greys Laden\""
   },
   Task_58135_Desc = {
-    Text = "Kaufe 200 Mal in \"Frau Grays Laden\""
+    Text = "Kaufe 200 Mal im „Frau Greys Laden\""
   },
   Task_58136_Desc = {
-    Text = "\"Kaufe 200 Mal im 'Schmiedeverkauf'\""
+    Text = "200 Mal im „Smith's Sale\" kaufen"
   },
   Task_58137_Desc = {
-    Text = "\"Kaufe 100 Mal im 'Schmiedeverkauf'\""
+    Text = "100 Mal im „Smith's Sale\" kaufen"
   },
   Task_58138_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"{s1}\""
+    Text = "Abschluss des Untersuchungsereignisses „{s1}\""
   },
   Task_58500_Desc = {
-    Text = "Brüllender Klang·Vollständig"
+    Text = "Donnergrollen·Abschluss"
   },
   Task_58501_Desc = {
-    Text = "Vollständig \"Orchestrierung\" im Wahnsinn-Schwierigkeitsgrad"
+    Text = "Abschluss „Orchestrierung\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58502_Desc = {
-    Text = "Clear \"Prelude\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Ouvertüre\" beliebiger Schwierigkeitsgrad"
   },
   Task_58503_Desc = {
-    Text = "Schließe \"Kleiner Walzer\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Menuett\" beliebiger Schwierigkeitsgrad"
   },
   Task_58504_Desc = {
-    Text = "Schließe \"Echo\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Nachklang\" beliebiger Schwierigkeitsgrad"
   },
   Task_58505_Desc = {
-    Text = "Schließe \"Finale\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss „Finale\" beliebiger Schwierigkeitsgrad"
   },
   Task_58506_Desc = {
-    Text = "Clear \"Largo\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Adagio\" beliebiger Schwierigkeitsgrad"
   },
   Task_58507_Desc = {
-    Text = "Den \"Allegretto\" auf Wahnsinn-Schwierigkeit beseitigen"
+    Text = "Abschluss „Allegro\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58508_Desc = {
-    Text = "Clear \"Menuett\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Menuett\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58509_Desc = {
-    Text = "Schließe \"Echo\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Nachklang\" beliebiger Schwierigkeitsgrad"
   },
   Task_58510_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Donnernder Klang“ einmal gewinnen"
@@ -16416,34 +16862,34 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Donnernder Klang“ zweimal gewinnen"
   },
   Task_58512_Desc = {
-    Text = "Vollständig \"Der verlorene Traumführer\" in jedem Schwierigkeitsgrad"
+    Text = "Abschluss von „Verirrter Traum\" in beliebigem Modus"
   },
   Task_58513_Desc = {
-    Text = "Brüllendes Geräusch·Reich"
+    Text = "Donnergrollen·Reich"
   },
   Task_58514_Desc = {
-    Text = "Schließe \"Echo\" auf Wahnsinn-Schwierigkeit ab"
+    Text = "Abschluss „Nachklang\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58515_Desc = {
-    Text = "Schließe \"Kleiner Walzer\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Menuett\" beliebiger Schwierigkeitsgrad"
   },
   Task_58516_Desc = {
-    Text = "Brüllender Klang·Wahnsinn"
+    Text = "Donnergrollen·Wahnsinn"
   },
   Task_58517_Desc = {
-    Text = "\"Allegretto\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Allegro\" beliebiger Schwierigkeitsgrad"
   },
   Task_58518_Desc = {
-    Text = "Clear \"Prelude\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Ouvertüre\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58519_Desc = {
-    Text = "Vollständig \"Orchestrierung\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Orchestrierung\" beliebiger Schwierigkeitsgrad"
   },
   Task_58520_Desc = {
-    Text = "„Largo“ auf Schwierigkeitsgrad Wahnsinn abschließen"
+    Text = "Abschluss „Adagio\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58521_Desc = {
-    Text = "Clear \"Largo\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Adagio\" beliebiger Schwierigkeitsgrad"
   },
   Task_58522_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Donnernde Klänge“ zweimal gewinnen"
@@ -16452,13 +16898,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Donnernden Klang“ einmal gewinnen"
   },
   Task_58524_Desc = {
-    Text = "Clear \"Vorhang Fall\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Vorhang\" beliebiger Schwierigkeitsgrad"
   },
   Task_58525_Desc = {
-    Text = "Vollständig \"Finale\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Finale\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58526_Desc = {
-    Text = "Vollständig \"Irreführender Traum\" im Wahnsinn-Schwierigkeitsgrad"
+    Text = "Abschluss von „Verirrter Traum\" im Wahnsinnsmodus"
   },
   Task_58527_Desc = {
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im “Donnernder Klang“ 2 Mal gewinnen"
@@ -16467,28 +16913,28 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im “Donnernder Klang“ 1 Mal gewinnen"
   },
   Task_58529_Desc = {
-    Text = "\"Allegretto\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Allegro\" beliebiger Schwierigkeitsgrad"
   },
   Task_58530_Desc = {
-    Text = "Vollständig alle Aufgaben in \"Tosender Klang·Klar\""
+    Text = "Abschluss aller Aufgaben von „Donnerndes Echo·Abschluss\""
   },
   Task_58531_Desc = {
-    Text = "Clear \"Prelude\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Ouvertüre\" beliebiger Schwierigkeitsgrad"
   },
   Task_58532_Desc = {
-    Text = "Clear \"Vorhang Fall\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Vorhang\" beliebiger Schwierigkeitsgrad"
   },
   Task_58533_Desc = {
-    Text = "Vollständig \"Orchestrierung\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Orchestrierung\" beliebiger Schwierigkeitsgrad"
   },
   Task_58534_Desc = {
-    Text = "Vollständig \"Der verlorene Traumführer\" in jedem Schwierigkeitsgrad"
+    Text = "Abschluss von „Verirrter Traum\" in beliebigem Modus"
   },
   Task_58535_Desc = {
-    Text = "Schließe \"Finale\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss „Finale\" beliebiger Schwierigkeitsgrad"
   },
   Task_58536_Desc = {
-    Text = "Clear \"Vorhang Fall\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Vorhang\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_58537_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Donnernder Klang“ einmal gewinnen"
@@ -16497,860 +16943,872 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Donnernden Klang“ 2-mal gewinnen"
   },
   Task_58989_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_58989_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_58990_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_58990_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_58991_Desc = {
-    Text = "Ziehe mindestens 5 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 5 Karten ziehen"
   },
-  Task_58991_Name = {Text = "Draw!"},
+  Task_58991_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_58992_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_58992_Name = {
     Text = "Energiesparmodus"
   },
   Task_58993_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_58993_Name = {Text = "Seelenmark"},
+  Task_58993_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_58994_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_58994_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_58995_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_58995_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_58996_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_58996_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_58997_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_58997_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_58998_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_58998_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_58999_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_58999_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_59000_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_59000_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_59001_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59001_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59002_Desc = {
-    Text = "Habe nicht mehr als 3 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 3 Symptomkarten"
   },
   Task_59002_Name = {
     Text = "Energiesparmodus"
   },
   Task_59003_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_59003_Name = {
     Text = "Energiesparmodus"
   },
   Task_59004_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59004_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59005_Desc = {
-    Text = "Trage mindestens 8 Relikte bei Abschluss."
+    Text = "Abschluss mit mindestens 8 Schöpfungen"
   },
   Task_59005_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_59006_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59006_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59007_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_59007_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_59008_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59008_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59009_Desc = {
-    Text = "Spiele mindestens 6 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 6 Karten ausspielen"
   },
-  Task_59009_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_59009_Name = {Text = "Mein Zug"},
   Task_59010_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 65% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 65% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_59010_Name = {Text = "Ironclad"},
+  Task_59010_Name = {
+    Text = "Stahlkörper"
+  },
   Task_59011_Desc = {
-    Text = "Spiele mindestens 6 Karten in einem Zug während des Finalen Kampfes"
+    Text = "Im Finalkampf in einer Runde mindestens 6 Karten ausspielen"
   },
-  Task_59011_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_59011_Name = {Text = "Mein Zug"},
   Task_59012_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 65% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 65% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_59012_Name = {Text = "Ironclad"},
+  Task_59012_Name = {
+    Text = "Stahlkörper"
+  },
   Task_59013_Desc = {
-    Text = "Ziehe mindestens 5 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 5 Karten ziehen"
   },
-  Task_59013_Name = {Text = "Draw!"},
+  Task_59013_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_59014_Desc = {
     Text = "Im Finalkampf in einer Runde mindestens 20000 Punkte Schaden verursachen"
   },
   Task_59014_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_59015_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_59015_Name = {
     Text = "Elegant und präzise"
   },
   Task_59016_Desc = {
-    Text = "Erhalte mindestens 4 verschiedene Arten von Orisons"
+    Text = "Erhalte mindestens 4 verschiedene Arten von Orison"
   },
-  Task_59016_Name = {Text = "Seelenmark"},
+  Task_59016_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_59017_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_59017_Name = {
     Text = "Elegant und präzise"
   },
   Task_59018_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_59018_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_59019_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_59019_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_59020_Desc = {
-    Text = "Trage mindestens 2 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 2 Schöpfungen"
   },
   Task_59020_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_59021_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_59021_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_59022_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_59022_Name = {
     Text = "Energiesparmodus"
   },
   Task_59023_Desc = {
-    Text = "Ziehe mindestens 4 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 4 Karten ziehen"
   },
-  Task_59023_Name = {Text = "Draw!"},
+  Task_59023_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_59024_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59024_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59025_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59025_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59026_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59026_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59027_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59027_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59028_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59028_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59029_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59029_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59030_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59030_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59031_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59031_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59032_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_59032_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_59033_Desc = {
-    Text = "Wecke alle Erwachten nach Abschluss"
+    Text = "Durchführung mit allen erweckten Erweckern"
   },
   Task_59033_Name = {
     Text = "Unendliche Umarmung"
   },
   Task_59034_Desc = {
-    Text = "Trage mindestens 2 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 2 Schöpfungen"
   },
   Task_59034_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_59035_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_59035_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_59036_Desc = {
-    Text = "Trage mindestens 1 verfluchtes Relikt bei Abschluss."
+    Text = "Durchführung mit mindestens 1 verfluchtem Relikt"
   },
   Task_59036_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_59037_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 18 Zügen"
+    Text = "Finalkampf nicht länger als 18 Runden gewinnen"
   },
   Task_59037_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_59038_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 12 Zügen"
+    Text = "Finalkampf nicht länger als 12 Runden gewinnen"
   },
   Task_59038_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_59039_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 60% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 60% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_59039_Name = {Text = "Ironclad"},
+  Task_59039_Name = {
+    Text = "Stahlkörper"
+  },
   Task_59040_Desc = {
-    Text = "Spiele mindestens 5 Karten in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde mindestens 5 Karten ausspielen"
   },
-  Task_59040_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_59040_Name = {Text = "Mein Zug"},
   Task_59041_Desc = {
-    Text = "In einem Zug des finalen Kampfes staple einen Schild in Höhe von mindestens 60% der maximalen Gesundheit."
+    Text = "Im Finalkampf in einer Runde mindestens 60% der maximalen Gesundheit als Schild aufstacken"
   },
-  Task_59041_Name = {Text = "Ironclad"},
+  Task_59041_Name = {
+    Text = "Stahlkörper"
+  },
   Task_59042_Desc = {
-    Text = "Habe nicht mehr als 3 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 3 Symptomkarten"
   },
   Task_59042_Name = {
     Text = "Energiesparmodus"
   },
   Task_59043_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_59043_Name = {
     Text = "Elegant und präzise"
   },
   Task_59044_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 18 Zügen"
+    Text = "Finalkampf nicht länger als 18 Runden gewinnen"
   },
   Task_59044_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_59045_Desc = {
-    Text = "Ziehe mindestens 4 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 4 Karten ziehen"
   },
-  Task_59045_Name = {Text = "Draw!"},
+  Task_59045_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_59046_Desc = {
-    Text = "Trage mindestens 8 Relikte bei Abschluss."
+    Text = "Abschluss mit mindestens 8 Schöpfungen"
   },
   Task_59046_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_59047_Desc = {
-    Text = "Spiele mindestens 5 Karten in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde mindestens 5 Karten ausspielen"
   },
-  Task_59047_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_59047_Name = {Text = "Mein Zug"},
   Task_59048_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_59048_Name = {
     Text = "Elegant und präzise"
   },
   Task_59438_Desc = {
-    Text = "Rykers Affinität hat Level 10 erreicht."
+    Text = "Ryker erreicht Affinität 10"
   },
   Task_60163_Desc = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_60163_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_60163_UnlockCondDesc = {
-    Text = "Wird nach dem Abschluss von Stufe 8-9 freigeschaltet"
+    Text = "Freischaltung nach Abschluss von Level 8-9"
   },
   Task_60164_Desc = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_60164_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_60164_UnlockCondDesc = {
-    Text = "Wird nach dem Abschluss von Stufe 8-11 freigeschaltet"
+    Text = "Freischaltung nach Abschluss von Level 8-11"
   },
   Task_60165_Desc = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_60165_Name = {
-    Text = "Vollständig das Level"
+    Text = "Abschluss eines Levels"
   },
   Task_60165_UnlockCondDesc = {
-    Text = "Wird nach dem Abschluss von Stufe 8-10 freigeschaltet"
+    Text = "Freischaltung nach Abschluss von Level 8-10"
   },
   Task_60443_Desc = {
-    Text = "Schließen Sie die Hauptuntersuchung Kapitel 4 \"In Stille\" ab"
+    Text = "Schließe Level 4-16 ab"
   },
   Task_60444_Desc = {
-    Text = "Erstes Mal 150 Trainingspunkte erreicht"
+    Text = "Spezialtrainingswert erreicht erstmals 150"
   },
   Task_60445_Desc = {
-    Text = "Erstes Mal 325 Trainingspunkte erreicht"
+    Text = "Spezialtrainingswert erreicht erstmals 325"
   },
   Task_60446_Desc = {
-    Text = "Erste Mal 50 Trainingspunkte erreicht"
+    Text = "Spezialtrainingswert erreicht erstmals 50"
   },
   Task_60447_Desc = {
-    Text = "Trainingspunkte erreichen zum ersten Mal 100"
+    Text = "Spezialtrainingswert erreicht erstmals 100"
   },
   Task_60448_Desc = {
-    Text = "Vollständig das Hauptuntersuchungskapitel 4 \"In Stille\" auf harter Schwierigkeit"
+    Text = "Vergessenes Kapitel, Kapitel 4 „In der Stille“: Schwierig abgeschlossen"
   },
   Task_60449_Desc = {
-    Text = "Erstes Mal 300 Trainingspunkte erreicht"
+    Text = "Spezialtrainingswert erreicht erstmals 300"
   },
   Task_60450_Desc = {
-    Text = "Vollständig das Hauptuntersuchungskapitel 2: \"Im Namen der Wachskulpturen\""
+    Text = "Schließe Level 2-16 ab"
   },
   Task_60451_Desc = {
-    Text = "Vollständig Ermittlung Hauptgeschichte Kapitel 5 \"Sturmauge\" im Schwierigkeitsgrad Hart"
+    Text = "Vergessenes Kapitel, Kapitel 5 „Sturm Auge“: Schwierig abgeschlossen"
   },
   Task_60452_Desc = {
-    Text = "Der Sondertrainingswert erreicht erstmals 225"
+    Text = "Spezialtrainingswert erreicht erstmals 225"
   },
   Task_60453_Desc = {
-    Text = "Vollständig Kapitel 1 der Hauptermittlung \"Ost Geheimnis\""
+    Text = "Schließe Level 1-15 ab"
   },
   Task_60454_Desc = {
-    Text = "Vollständig Ermittlung Hauptmission Kapitel 6 \"Verdrehte Sterne\" im Schwierigkeitsgrad Hart"
+    Text = "Freigeschaltet nach Abschluss von Level 6–10 (Schwierig)"
   },
   Task_60455_Desc = {
-    Text = "Vollständig das Hauptuntersuchungskapitel 2 \"Im Namen der Wachskulpturen\" auf harter Schwierigkeit"
+    Text = "Vergessenes Kapitel, Kapitel 2 „Im Namen der Wachsfiguren“: Schwierig abgeschlossen"
   },
   Task_60456_Desc = {
-    Text = "Vollständige Ermittlung Hauptverlauf Kapitel 5 \"Augen des Sturms\""
+    Text = "Schließe Level 5-15 ab"
   },
   Task_60457_Desc = {
-    Text = "Vollständig Ermittlung Hauptgeschichte Kapitel 3 \"Vorsicht vor Hunden\" im Schwierigkeitsgrad Hart"
+    Text = "Vergessenes Kapitel, Kapitel 3 „Vorsicht vor bösen Hunden“: Schwierig abgeschlossen"
   },
   Task_60458_Desc = {
-    Text = "Vollständig Ermittlung Hauptmission Kapitel 1 \"Östliches Geheimnis\" im Schwierigkeitsgrad Hart"
+    Text = "Vergessenes Kapitel, Kapitel 1 „Ostviertel Geheimnis“: Schwierig abgeschlossen"
   },
   Task_60459_Desc = {
-    Text = "Vollständige Ermittlung Hauptverlauf Kapitel 3 \"Achte auf die Hunde\""
+    Text = "Schließe Level 3-14 ab"
   },
   Task_60460_Desc = {
-    Text = "Vollständige Ermittlung Hauptmission Kapitel 6 \"Verdrehte Sterne\""
+    Text = "Freigeschaltet nach Abschluss von Level 6–15"
   },
   Task_60461_Desc = {
-    Text = "Der Sondertrainingswert erreicht erstmals 350"
+    Text = "Spezialtrainingswert erreicht erstmals 350"
   },
   Task_60601_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60602_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60603_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60604_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60606_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60607_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60608_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60609_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60610_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60611_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60612_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60613_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60614_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60615_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60616_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60617_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60618_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60619_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60620_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60622_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60623_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60624_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60625_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60626_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60627_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60628_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60629_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60630_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60631_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60633_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60634_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60635_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60636_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60637_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60638_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60639_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60640_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60641_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60642_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60643_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60644_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60645_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60646_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60647_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60648_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60649_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60650_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60651_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60653_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60654_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60655_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60656_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60657_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60658_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60659_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60660_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60661_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60663_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60664_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60665_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60666_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60667_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60668_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60669_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60670_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60671_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60672_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60673_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60674_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60675_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60676_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60677_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60678_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60680_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60681_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60682_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60683_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60684_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60685_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60686_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60687_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60688_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60689_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60690_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60691_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60692_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60694_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60696_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60697_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60699_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60742_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60743_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60747_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60748_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60749_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60750_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60751_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60752_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60754_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60755_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60757_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60758_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60759_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60760_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60761_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60763_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60765_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60766_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60768_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60769_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60770_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60772_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60773_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60774_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60777_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60778_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60779_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60780_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60781_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60782_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60783_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60784_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60785_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60787_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60788_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60789_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60790_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60793_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60795_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60796_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60797_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60798_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60799_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60800_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60801_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60803_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60804_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60805_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_60829_Desc = {
-    Text = "Hameln's Affinität erreicht Level 10"
+    Text = "Hameln Affinität erreicht Level 10"
   },
   Task_61103_Desc = {
-    Text = "Erhalte Genesis-Puppe"
+    Text = "Erwirb Ursprung Puppe"
   },
   Task_61103_Name = {
-    Text = "Erhalte Genesis-Puppe"
+    Text = "Erwirb Ursprung Puppe"
   },
   Task_61104_Desc = {
-    Text = "Erhalte Genesis-Helot"
+    Text = "Erwirb Ursprung Helot"
   },
   Task_61104_Name = {
-    Text = "Erhalte Genesis-Helot"
+    Text = "Erwirb Ursprung Helot"
   },
   Task_61105_Desc = {
     Text = "Lily erhalten"
@@ -17359,22 +17817,22 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Lily erhalten"
   },
   Task_61106_Desc = {
-    Text = "Horla erhalten"
+    Text = "Erwirb Horla"
   },
   Task_61106_Name = {
-    Text = "Horla erhalten"
+    Text = "Erwirb Horla"
   },
   Task_61107_Desc = {
-    Text = "Miryam erhalten"
+    Text = "Erwirb Miryam"
   },
   Task_61107_Name = {
-    Text = "Miryam erhalten"
+    Text = "Erwirb Miryam"
   },
   Task_61108_Desc = {
-    Text = "Ryker erhalten"
+    Text = "Erhalte Ryker"
   },
   Task_61108_Name = {
-    Text = "Ryker erhalten"
+    Text = "Erhalte Ryker"
   },
   Task_61109_Desc = {
     Text = "Sorel erhalten"
@@ -17389,82 +17847,82 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Salvador erhalten"
   },
   Task_61111_Desc = {
-    Text = "Wanda erhalten"
+    Text = "Erhalte Wanda"
   },
   Task_61111_Name = {
-    Text = "Wanda erhalten"
+    Text = "Erhalte Wanda"
   },
   Task_61112_Desc = {
-    Text = "Tulu erhalten"
+    Text = "Erhalte Tulu"
   },
   Task_61112_Name = {
-    Text = "Tulu erhalten"
+    Text = "Erhalte Tulu"
   },
   Task_61113_Desc = {
-    Text = "Erhöhe \"24\""
+    Text = "Erhalte „24\""
   },
   Task_61113_Name = {
-    Text = "Erhöhe \"24\""
+    Text = "Erhalte „24\""
   },
   Task_61114_Desc = {
-    Text = "Tawil erhalten"
+    Text = "Erwirb Tawil"
   },
   Task_61114_Name = {
-    Text = "Tawil erhalten"
+    Text = "Erwirb Tawil"
   },
   Task_61115_Desc = {
-    Text = "Thais erhalten"
+    Text = "Erwirb Thais"
   },
   Task_61115_Name = {
-    Text = "Thais erhalten"
+    Text = "Erwirb Thais"
   },
   Task_61116_Desc = {
-    Text = "Hameln erhalten"
+    Text = "Erhalte Hameln"
   },
   Task_61116_Name = {
-    Text = "Hameln erhalten"
+    Text = "Erhalte Hameln"
   },
   Task_61117_Desc = {
-    Text = "Narzisse erhalten"
+    Text = "Daffodil erhalten"
   },
   Task_61117_Name = {
-    Text = "Narzisse erhalten"
+    Text = "Daffodil erhalten"
   },
   Task_61118_Desc = {
-    Text = "Murphy erhalten"
+    Text = "Erhalte Murphy"
   },
   Task_61118_Name = {
-    Text = "Murphy erhalten"
+    Text = "Erhalte Murphy"
   },
   Task_61157_Desc = {
-    Text = "Vollständig Ermittlung Kapitel 8 \"Letzte Symphonie\" im Schwierigkeitsgrad Hart"
+    Text = "Schließe Level 8-10 auf Schwierig ab"
   },
   Task_61158_Desc = {
-    Text = "Vollständig Ermittlungen Kapitel 7 \"Fluss des Verlangens\""
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   Task_61159_Desc = {
-    Text = "Vollständig Ermittlung Kapitel 7 \"Fluss des Verlangens\" im Schwierigkeitsgrad Hart"
+    Text = "Schließe Level 7-12 auf Schwierig ab"
   },
   Task_61160_Desc = {
-    Text = "Vollständig Ermittlung Kapitel 8 \"Letzte Symphonie\" im Schwierigkeitsgrad Hart"
+    Text = "Schließe Level 8-10 auf Schwierig ab"
   },
   Task_61161_Desc = {
-    Text = "Vollständig Ermittlungen Kapitel 8 \"Finale Symphonie\""
+    Text = "Schließe Level 8-14 ab"
   },
   Task_61162_Desc = {
-    Text = "Vollständig Ermittlung Kapitel 7 \"Fluss des Verlangens\" im Schwierigkeitsgrad Hart"
+    Text = "Schließe Level 7-12 auf Schwierig ab"
   },
   Task_61163_Desc = {
-    Text = "Vollständig Ermittlungen Kapitel 7 \"Fluss des Verlangens\""
+    Text = "Freigeschaltet nach Abschluss von Level 7–19"
   },
   Task_61164_Desc = {
-    Text = "Vollständig Ermittlungen Kapitel 8 \"Finale Symphonie\""
+    Text = "Schließe Level 8-14 ab"
   },
   Task_61186_Desc = {
-    Text = "Cleare \"Ein Segment der Erinnerung\" bei beliebiger Schwierigkeit"
+    Text = "Abschluss „Eine Erinnerung\" beliebiger Schwierigkeitsgrad"
   },
   Task_61187_Desc = {
-    Text = "Vervollständige \"Stadt aus Gold\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Goldene Stadt\" in beliebigem Modus"
   },
   Task_61188_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker in der “Stadt im See“ 1 Mal gewinnen"
@@ -17473,28 +17931,28 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Alle Aufgaben von „Stadt im See·Abschluss\" abgeschlossen"
   },
   Task_61190_Desc = {
-    Text = "Clear \"Offenbarung\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Apokalypse\" beliebiger Schwierigkeitsgrad"
   },
   Task_61191_Desc = {
-    Text = "Vollständig \"Realität\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Wahrheit\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_61192_Desc = {
-    Text = "Schließe \"Stadt aus Gold\" auf Wahnsinn-Schwierigkeitsgrad ab"
+    Text = "Abschluss von „Goldene Stadt\" im Wahnsinnsmodus"
   },
   Task_61193_Desc = {
-    Text = "Clear \"Fata Morgana\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Fata Morgana\" beliebiger Schwierigkeitsgrad"
   },
   Task_61194_Desc = {
-    Text = "Stadt im See: Vollständig"
+    Text = "Stadt im See·Abschluss"
   },
   Task_61195_Desc = {
-    Text = "Vollständig \"Realität\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Wahrheit\" beliebiger Schwierigkeitsgrad"
   },
   Task_61196_Desc = {
-    Text = "Clear \"Kleine Canna\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Freesie\" beliebiger Schwierigkeitsgrad"
   },
   Task_61197_Desc = {
-    Text = "Clear \"Fata Morgana\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Fata Morgana\" beliebiger Schwierigkeitsgrad"
   },
   Task_61198_Desc = {
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker einmal im „Stadt im See“ gewinnen."
@@ -17503,823 +17961,823 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker in der “Stadt im See“ 1 Mal gewinnen"
   },
   Task_61200_Desc = {
-    Text = "„Fata Morgana“ auf Schwierigkeitsgrad Wahnsinn abschließen"
+    Text = "Abschluss „Fata Morgana\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_61201_Desc = {
-    Text = "Stadt im See·Reich"
+    Text = "Stadt im See·Grenzgebiet"
   },
   Task_61202_Desc = {
-    Text = "Vervollständige \"Stadt aus Gold\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Goldene Stadt\" in beliebigem Modus"
   },
   Task_61203_Desc = {
-    Text = "Clear \"Offenbarung\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Apokalypse\" beliebiger Schwierigkeitsgrad"
   },
   Task_61204_Desc = {
-    Text = "Clear \"Brunnen\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Brunnen\" beliebiger Schwierigkeitsgrad"
   },
   Task_61205_Desc = {
-    Text = "Cleare \"Ein Segment der Erinnerung\" bei beliebiger Schwierigkeit"
+    Text = "Abschluss „Eine Erinnerung\" beliebiger Schwierigkeitsgrad"
   },
   Task_61206_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker einmal im „Stadt im See“ gewinnen"
   },
   Task_61207_Desc = {
-    Text = "Clear \"Kleine Canna\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Freesie\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_61208_Desc = {
-    Text = "Clear \"Offenbarung\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Apokalypse\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_61209_Desc = {
-    Text = "Clear \"Brunnen\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Brunnen\" beliebiger Schwierigkeitsgrad"
   },
   Task_61210_Desc = {
-    Text = "Clear \"Kleine Canna\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Freesie\" beliebiger Schwierigkeitsgrad"
   },
   Task_61211_Desc = {
-    Text = "City im See·Wahnsinn"
+    Text = "Stadt im See·Wahnsinn"
   },
   Task_61212_Desc = {
-    Text = "Vollständig \"Realität\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Wahrheit\" beliebiger Schwierigkeitsgrad"
   },
   Task_61213_Desc = {
-    Text = "\"A Segment of Memory\" auf Wahnsinns-Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Eine Erinnerung\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_61214_Desc = {
-    Text = "Clear \"Brunnen\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Brunnen\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_61215_Desc = {
-    Text = "Vervollständige \"Brennendes Festmahl\" in The Wandering"
+    Text = "Durchführung des Bewusstseinswanderns „Brennendes Festmahl\""
   },
   Task_61375_Desc = {
-    Text = "Kumulativer Login: 12 Tage"
+    Text = "Gesamte Anmeldung 12 Tage"
   },
   Task_61376_Desc = {
-    Text = "Logge dich an insgesamt 3 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 3 Tage"
   },
   Task_61377_Desc = {
-    Text = "Insgesamt 9 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 9 Tage"
   },
   Task_61378_Desc = {
-    Text = "Kumulativer Login: 11 Tage"
+    Text = "Gesamte Anmeldung 11 Tage"
   },
   Task_61379_Desc = {
-    Text = "Logge dich insgesamt 10 Tage lang ein"
+    Text = "Gesamte Anmeldung 10 Tage"
   },
   Task_61380_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_61381_Desc = {
-    Text = "Logge dich insgesamt 4 Tage lang ein"
+    Text = "Gesamte Anmeldung 4 Tage"
   },
   Task_61382_Desc = {
-    Text = "Logge dich insgesamt 15 Tage lang ein"
+    Text = "Gesamte Anmeldung 15 Tage"
   },
   Task_61383_Desc = {
-    Text = "14-tägliche kumulierte Anmeldung"
+    Text = "Gesamte Anmeldung 14 Tage"
   },
   Task_61384_Desc = {
-    Text = "Logge dich an insgesamt 5 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 5 Tage"
   },
   Task_61385_Desc = {
-    Text = "Logge dich insgesamt 8 Tage lang ein"
+    Text = "Gesamte Anmeldung 8 Tage"
   },
   Task_61386_Desc = {
-    Text = "Logge dich insgesamt 2 Tage lang ein"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_61387_Desc = {
-    Text = "Kumulativer Login: 13 Tage"
+    Text = "Gesamte Anmeldung 13 Tage"
   },
   Task_61388_Desc = {
-    Text = "Kumulativer Login für 6 Tage"
+    Text = "Gesamte Anmeldung 6 Tage"
   },
   Task_61389_Desc = {
-    Text = "Insgesamt 16 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 16 Tage"
   },
   Task_61390_Desc = {
-    Text = "Logge dich insgesamt 7 Tage lang ein"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_61394_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61395_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61396_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61397_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61398_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61399_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61400_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61401_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61402_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61403_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61404_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61405_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61407_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61408_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61409_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61410_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61411_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61412_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61413_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61414_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61415_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61416_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61417_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61418_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61419_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61420_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61421_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61422_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61425_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61426_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61427_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61428_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61430_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61431_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61432_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61433_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61434_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61435_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61436_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61438_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61439_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61440_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61441_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61442_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61443_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61444_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61445_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61446_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61447_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61448_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61449_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61450_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61451_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61452_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61453_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61455_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61456_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61457_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61458_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61459_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61460_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61461_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61462_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61463_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61464_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61465_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61466_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61468_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61469_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61470_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61471_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61472_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61473_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61474_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61475_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61476_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61477_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61478_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61479_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61481_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61519_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61520_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61521_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61522_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61523_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61524_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61525_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61526_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61527_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61528_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61616_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61617_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61620_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61621_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61622_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61623_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61626_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61627_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61628_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61629_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61631_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61633_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61634_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61636_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61637_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61639_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61640_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61642_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61643_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61644_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61645_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61648_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61649_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61650_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61652_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61653_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61654_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61655_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61657_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61659_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61660_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61661_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61662_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61665_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61666_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61668_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61669_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61671_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61672_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61673_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61675_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61676_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61678_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61679_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61681_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61682_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61684_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61685_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61687_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61688_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61690_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61691_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61693_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61694_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61696_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61697_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61699_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61700_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61701_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61702_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61704_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61705_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61706_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61707_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61709_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61710_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61712_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61713_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61716_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61717_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61719_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61720_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61722_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61723_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61725_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61726_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61727_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61729_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61731_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61733_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61734_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61735_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61736_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61739_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61740_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61743_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61744_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61748_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61749_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61750_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61751_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61753_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61754_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61756_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61757_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61758_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61759_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61762_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61763_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61765_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61766_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61767_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61769_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61770_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61771_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61772_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61774_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61777_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61778_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61781_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61782_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61783_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61784_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61785_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61788_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61789_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61791_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61792_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61794_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61795_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61796_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61797_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61798_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61801_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61802_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61804_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61805_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61807_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61808_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61810_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61811_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61814_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61815_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61816_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61817_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61819_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61820_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61821_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61824_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_61825_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_62002_Desc = {
-    Text = "Vollständig \"Bergsicht\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss von „Bergsicht\" im Wahnsinnsmodus"
   },
   Task_62003_Desc = {
-    Text = "Schließe \"Boden brechen\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss „Durchbruch\" beliebiger Schwierigkeitsgrad"
   },
   Task_62004_Desc = {
-    Text = "Tierische Ambitionen·Reich"
+    Text = "Bestienambition · Grenzgebiet"
   },
   Task_62005_Desc = {
-    Text = "Schließe \"Kaltes Nacht\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Kalte Nacht\" beliebiger Schwierigkeitsgrad"
   },
   Task_62006_Desc = {
-    Text = "Austausch von Blütenknospen für 200 Belohnungen in \"Ambition des Verschlingens\""
+    Text = "Erhalte 200 Rückmeldungen durch den Austausch von Blütenknospen in „Der verschlungenen Ambitionen\""
   },
   Task_62007_Desc = {
-    Text = "Austausch von Blütenknospen für 100 Belohnungen in \"Ambition des Verschlingens\""
+    Text = "Im „Verzehrte Ambitionen\" erhalte 100 Rückgaben durch den Austausch von Knospen"
   },
   Task_62008_Desc = {
-    Text = "Cleare \"Kaltes Nacht\" Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Kalte Nacht\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_62009_Desc = {
-    Text = "Schließe \"Kaltes Nacht\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Kalte Nacht\" beliebiger Schwierigkeitsgrad"
   },
   Task_62010_Desc = {
-    Text = "Vollständig \"Bergsicht\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Bergsicht\" in beliebigem Modus"
   },
   Task_62011_Desc = {
-    Text = "\"Beast Fight\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Tierkampf\" beliebiger Schwierigkeitsgrad"
   },
   Task_62012_Desc = {
-    Text = "Vollständig \"Bergsicht\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Bergsicht\" in beliebigem Modus"
   },
   Task_62013_Desc = {
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im “Tierischer Ehrgeiz“ einmal gewinnen"
@@ -18328,28 +18786,28 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Riesenmaul des Berges"
   },
   Task_62015_Desc = {
-    Text = "Schließe \"Bodenbrechen\" auf Wahnsinn-Schwierigkeitsgrad ab"
+    Text = "Abschluss „Durchbruch\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_62016_Desc = {
-    Text = "Tierische Ambition·Wahnsinn"
+    Text = "Bestienambition · Wahnsinn"
   },
   Task_62017_Desc = {
-    Text = "Clear \"Rückkehr\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Rückkehr\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_62018_Desc = {
-    Text = "Tierische Ambitionen: Vollständig"
+    Text = "Bestienambition · Abschluss"
   },
   Task_62019_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Tierischer Ehrgeiz“ 1 Mal gewinnen"
   },
   Task_62020_Desc = {
-    Text = "Du kannst 100 Belohnungen erhalten, indem du Knospen in \"Wiederauferstehung Hoffnung\" eintauschst"
+    Text = "100 Rückmeldungen für den Austausch von Knospen in „Auferstehungshoffnung\" erhalten"
   },
   Task_62021_Desc = {
-    Text = "Austausch von Blütenknospen für 200 Belohnungen in \"Geist der Vergeltung\""
+    Text = "Erhalte 200 Rückmeldungen durch den Austausch von Blütenknospen in „Der Rachegeist\""
   },
   Task_62022_Desc = {
-    Text = "Austausch von Blütenknospen für 100 Belohnungen in \"Geist der Vergeltung\""
+    Text = "Erhalte 100 Rückmeldungen durch den Austausch von Blütenknospen in „Der Rachegeist\""
   },
   Task_62023_Desc = {
     Text = "Alle Aufgaben von “Bestie des Herzens · Komplett durchgespielt“ abschließen"
@@ -18358,767 +18816,767 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im Modus „Tierischer Ehrgeiz“ einmal gewinnen"
   },
   Task_62025_Desc = {
-    Text = "Du kannst 200 Belohnungen erhalten, indem du Knospen in \"Wiederauferstehung Hoffnung\" eintauschst."
+    Text = "200 Rückmeldungen für den Austausch von Knospen in „Auferstehungshoffnung\" erhalten"
   },
   Task_62026_Desc = {
-    Text = "Clear \"Rückkehr\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Rückkehr\" beliebiger Schwierigkeitsgrad"
   },
   Task_62027_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Tierischer Ehrgeiz“ einmal gewinnen"
   },
   Task_62028_Desc = {
-    Text = "\"Beast Fight\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Tierkampf\" beliebiger Schwierigkeitsgrad"
   },
   Task_62029_Desc = {
-    Text = "Den \"Tierkampf\" auf Wahnsinn-Schwierigkeit beseitigen"
+    Text = "Abschluss „Tierkampf\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_62030_Desc = {
-    Text = "Clear \"Rückkehr\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Rückkehr\" beliebiger Schwierigkeitsgrad"
   },
   Task_62031_Desc = {
-    Text = "Schließe \"Boden brechen\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss „Durchbruch\" beliebiger Schwierigkeitsgrad"
   },
   Task_62092_Desc = {
-    Text = "Vollständig den speziellen Operationsbericht \"Rückkehr von Elworth\"."
+    Text = "Durchspielen der Sonderoperation „Rückkehr des Elworth\""
   },
   Task_62207_Desc = {
-    Text = "Helot: Catena Affinität hat Level 10 erreicht."
+    Text = "Die Blutkette·Helot hat eine Abstimmungsrate von 10 erreicht"
   },
   Task_62209_Desc = {
-    Text = "Entkomme vom Schneeberg"
+    Text = "Flucht aus dem Schneeberg"
   },
   Task_62209_Name = {Text = "Ziel"},
   Task_62231_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Ryker"
+    Text = "Erhalte Ryker bei der Erleuchtung 6"
   },
   Task_62231_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Ryker"
+    Text = "Erhalte Ryker bei der Erleuchtung 6"
   },
   Task_62231_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Ryker Erleuchtung Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Ryker Erleuchten Paket 2 Aktivität"
   },
   Task_62232_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Jenkin"
+    Text = "Erhalte Jenkin bei der Erleuchtung 2"
   },
   Task_62232_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Jenkin"
+    Text = "Erhalte Jenkin bei der Erleuchtung 2"
   },
   Task_62232_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Jenkin Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Jenkin Erleuchten Paket 1 Aktivität"
   },
   Task_62233_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Jenkin"
+    Text = "Erhalte Jenkin bei der Erleuchtung 6"
   },
   Task_62233_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Jenkin"
+    Text = "Erhalte Jenkin bei der Erleuchtung 6"
   },
   Task_62233_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Jenkin Erleuchtungspaket 2 Ereignis"
+    Text = "Aktivität @Erwecker Jenkin Erleuchten Paket 2 Aktivität"
   },
   Task_62234_Desc = {
-    Text = "Erleuchte 2 beim Erhalt von Hameln"
+    Text = "Erhalte bei Hameln Erleuchtung 2"
   },
   Task_62234_Name = {
-    Text = "Erleuchte 2 beim Erhalt von Hameln"
+    Text = "Erhalte bei Hameln Erleuchtung 2"
   },
   Task_62234_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Hameln Erleuchtungspaket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Hameln Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62235_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Wanda"
+    Text = "Erwirb wanda bei Erleuchtung 2"
   },
   Task_62235_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Wanda"
+    Text = "Erwirb wanda bei Erleuchtung 2"
   },
   Task_62235_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Wanda Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Wanda Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62236_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Nymphaea"
+    Text = "Erwirb Nymphaea bei Erleuchtung 6"
   },
   Task_62236_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Nymphaea"
+    Text = "Erwirb Nymphaea bei Erleuchtung 6"
   },
   Task_62236_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Nymphaea Erleuchtung Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Nymphaea Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62237_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Horla"
+    Text = "Erwirb Horla bei Erleuchtung 2"
   },
   Task_62237_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Horla"
+    Text = "Erwirb Horla bei Erleuchtung 2"
   },
   Task_62237_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Horla Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Horla Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62238_Desc = {
-    Text = "Erleuchten 6 beim Erwerb von Wanda"
+    Text = "Erwirb wanda bei Erleuchtung 6"
   },
   Task_62238_Name = {
-    Text = "Erleuchten 6 beim Erwerb von Wanda"
+    Text = "Erwirb wanda bei Erleuchtung 6"
   },
   Task_62238_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Wanda Erleuchtung Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Wanda Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62239_Desc = {
-    Text = "Erleuchte 2 beim Erhalt von Casiah"
+    Text = "Erhalte bei Casiah Erleuchtung 2"
   },
   Task_62239_Name = {
-    Text = "Erleuchte 2 beim Erhalt von Casiah"
+    Text = "Erhalte bei Casiah Erleuchtung 2"
   },
   Task_62239_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Casiah Erleuchten Geschenkpaket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Casiah Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62240_Desc = {
-    Text = "Erleuchte 2 beim Erhalt von Faros"
+    Text = "Erwirb Faros bei Erleuchtung 2"
   },
   Task_62240_Name = {
-    Text = "Erleuchte 2 beim Erhalt von Faros"
+    Text = "Erwirb Faros bei Erleuchtung 2"
   },
   Task_62240_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Faros Erleuchtungspaket 1 Ereignis"
+    Text = "Aktivität @Erwecker Faros Erleuchten Paket 1 Aktivität"
   },
   Task_62241_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Hameln"
+    Text = "Erhalte bei Hameln Erleuchtung 6"
   },
   Task_62241_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Hameln"
+    Text = "Erhalte bei Hameln Erleuchtung 6"
   },
   Task_62241_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Hameln Erleuchtungspaket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Hameln Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62242_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Tinktur"
+    Text = "Erwirb Tinktur bei Erleuchtung 6"
   },
   Task_62242_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Tinktur"
+    Text = "Erwirb Tinktur bei Erleuchtung 6"
   },
   Task_62242_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Tinktur Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Tinktur Erleuchten Paket 2 Aktivität"
   },
   Task_62243_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Goliath"
+    Text = "Erwirb Goliath bei Erleuchtung 6"
   },
   Task_62243_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Goliath"
+    Text = "Erwirb Goliath bei Erleuchtung 6"
   },
   Task_62243_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Goliath Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Goliath Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62244_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Tinktur"
+    Text = "Erwirb Tinktur bei Erleuchtung 2"
   },
   Task_62244_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Tinktur"
+    Text = "Erwirb Tinktur bei Erleuchtung 2"
   },
   Task_62244_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Tinktur Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Tinktur Erleuchten Paket 1 Aktivität"
   },
   Task_62245_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Leigh"
+    Text = "Erhalte Leigh bei der Erleuchtung 6"
   },
   Task_62245_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Leigh"
+    Text = "Erhalte Leigh bei der Erleuchtung 6"
   },
   Task_62245_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Leigh Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Leigh Erleuchten Paket 2 Aktivität"
   },
   Task_62246_Desc = {
-    Text = "Erleuchten 6 beim Erwerb von Tulu"
+    Text = "Erwirb tulu bei Erleuchtung 6"
   },
   Task_62246_Name = {
-    Text = "Erleuchten 6 beim Erwerb von Tulu"
+    Text = "Erwirb tulu bei Erleuchtung 6"
   },
   Task_62246_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Tulu Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Tulu Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62247_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Uvhash"
+    Text = "Erwirb Uvhash bei Erleuchtung 2"
   },
   Task_62247_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Uvhash"
+    Text = "Erwirb Uvhash bei Erleuchtung 2"
   },
   Task_62247_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Uvhash Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Uvhash Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62248_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Tulu"
+    Text = "Erwirb tulu bei Erleuchtung 2"
   },
   Task_62248_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Tulu"
+    Text = "Erwirb tulu bei Erleuchtung 2"
   },
   Task_62248_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Tulu Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Tulu Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62249_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Lily"
+    Text = "Erhalte Lily bei der Erleuchtung 6"
   },
   Task_62249_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Lily"
+    Text = "Erhalte Lily bei der Erleuchtung 6"
   },
   Task_62249_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Lily Erleuchtungspaket 2 Ereignis"
+    Text = "Aktivität @Erwecker Lily Erleuchten Paket 2 Aktivität"
   },
   Task_62250_Desc = {
-    Text = "Erleuchte 2 beim Erhalt von Ohnmacht"
+    Text = "Erhalte Ohnmacht bei der Erleuchtung 2"
   },
   Task_62250_Name = {
-    Text = "Erleuchte 2 beim Erhalt von Ohnmacht"
+    Text = "Erhalte Ohnmacht bei der Erleuchtung 2"
   },
   Task_62250_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Ohnmacht Erleuchtungspaket 1 Ereignis"
+    Text = "Aktivität @Erwecker Ohnmacht Erleuchten Paket 1 Aktivität"
   },
   Task_62251_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Narzisse"
+    Text = "Erhalte Narzisse bei der Erleuchtung 6"
   },
   Task_62251_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Narzisse"
+    Text = "Erhalte Narzisse bei der Erleuchtung 6"
   },
   Task_62251_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Narzisse Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Narzisse Erleuchten Paket 2 Aktivität"
   },
   Task_62252_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Agrippa"
+    Text = "Erhalte Agrippa bei der Erleuchtung 6"
   },
   Task_62252_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Agrippa"
+    Text = "Erhalte Agrippa bei der Erleuchtung 6"
   },
   Task_62252_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Agrippa Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Agrippa Erleuchten Paket 2 Aktivität"
   },
   Task_62253_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Pandia"
+    Text = "Erwirb Pandia bei Erleuchtung 2"
   },
   Task_62253_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Pandia"
+    Text = "Erwirb Pandia bei Erleuchtung 2"
   },
   Task_62253_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Pandia Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Pandia Erleuchten Paket 1 Aktivität"
   },
   Task_62254_Desc = {
-    Text = "Erleuchte 2 beim Erhalt von Narzisse"
+    Text = "Erhalte Narzisse bei der Erleuchtung 2"
   },
   Task_62254_Name = {
-    Text = "Erleuchte 2 beim Erhalt von Narzisse"
+    Text = "Erhalte Narzisse bei der Erleuchtung 2"
   },
   Task_62254_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Narzisse Erleuchtungspaket 1 Ereignis"
+    Text = "Aktivität @Erwecker Narzisse Erleuchten Paket 1 Aktivität"
   },
   Task_62255_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Sorel"
+    Text = "Erleuchte 2 bei Erhalt von Sorel"
   },
   Task_62255_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Sorel"
+    Text = "Erleuchte 2 bei Erhalt von Sorel"
   },
   Task_62255_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Sorel Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Sorel Erleuchten Paket 1 Aktivität"
   },
   Task_62256_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Pandia"
+    Text = "Erwirb Pandia bei Erleuchtung 6"
   },
   Task_62256_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Pandia"
+    Text = "Erwirb Pandia bei Erleuchtung 6"
   },
   Task_62256_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Pandia Erleuchtung Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Pandia Erleuchten Paket 2 Aktivität"
   },
   Task_62257_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von \"24\""
+    Text = "Erleuchte 6 bei Erhalt von „24\""
   },
   Task_62257_Name = {
-    Text = "Erleuchten 6 beim Erhalten von \"24\""
+    Text = "Erleuchte 6 bei Erhalt von „24\""
   },
   Task_62257_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher \"24\" Erleuchten Geschenkpaket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen „24\" Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62258_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Liz"
+    Text = "Erhalte Liz bei der Erleuchtung 2"
   },
   Task_62258_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Liz"
+    Text = "Erhalte Liz bei der Erleuchtung 2"
   },
   Task_62258_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Liz Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Liz Erleuchten Paket 1 Aktivität"
   },
   Task_62259_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von \"24\""
+    Text = "Erleuchte 2 bei Erhalt von „24\""
   },
   Task_62259_Name = {
-    Text = "Erleuchten 2 beim Erhalten von \"24\""
+    Text = "Erleuchte 2 bei Erhalt von „24\""
   },
   Task_62259_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher \"24\" Erleuchten Geschenkpaket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen „24\" Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62260_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Liz"
+    Text = "Erhalte Liz bei der Erleuchtung 6"
   },
   Task_62260_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Liz"
+    Text = "Erhalte Liz bei der Erleuchtung 6"
   },
   Task_62260_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Liz Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Liz Erleuchten Paket 2 Aktivität"
   },
   Task_62261_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Helot"
+    Text = "Erwirb Helot bei Erleuchtung 2"
   },
   Task_62261_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Helot"
+    Text = "Erwirb Helot bei Erleuchtung 2"
   },
   Task_62261_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Helot Erleuchtungspaket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Helot Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62262_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Salvador"
+    Text = "Erhalte Salvador bei der Erleuchtung 2"
   },
   Task_62262_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Salvador"
+    Text = "Erhalte Salvador bei der Erleuchtung 2"
   },
   Task_62262_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Salvador Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Salvador Erleuchten Paket 1 Aktivität"
   },
   Task_62263_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Helot"
+    Text = "Erwirb Helot bei Erleuchtung 6"
   },
   Task_62263_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Helot"
+    Text = "Erwirb Helot bei Erleuchtung 6"
   },
   Task_62263_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Helot Erleuchtungspaket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Helot Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62264_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Salvador"
+    Text = "Erhalte Salvador bei der Erleuchtung 6"
   },
   Task_62264_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Salvador"
+    Text = "Erhalte Salvador bei der Erleuchtung 6"
   },
   Task_62264_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Salvador Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Salvador Erleuchten Paket 2 Aktivität"
   },
   Task_62265_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Nymphaea"
+    Text = "Erwirb Nymphaea bei Erleuchtung 2"
   },
   Task_62265_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Nymphaea"
+    Text = "Erwirb Nymphaea bei Erleuchtung 2"
   },
   Task_62265_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Nymphaea Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Nymphaea Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62266_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Murphy"
+    Text = "Erwirb Murphy bei Erleuchtung 2"
   },
   Task_62266_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Murphy"
+    Text = "Erwirb Murphy bei Erleuchtung 2"
   },
   Task_62266_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Murphy Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Murphy Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62267_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Ryker"
+    Text = "Erhalte Ryker bei der Erleuchtung 2"
   },
   Task_62267_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Ryker"
+    Text = "Erhalte Ryker bei der Erleuchtung 2"
   },
   Task_62267_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Ryker Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Ryker Erleuchten Paket 1 Aktivität"
   },
   Task_62268_Desc = {
-    Text = "Erleuchten 6 beim Erwerb von Tawil"
+    Text = "Erwirb Tawil bei Erleuchtung 6"
   },
   Task_62268_Name = {
-    Text = "Erleuchten 6 beim Erwerb von Tawil"
+    Text = "Erwirb Tawil bei Erleuchtung 6"
   },
   Task_62268_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Tawil Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Tawil Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62269_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Faros"
+    Text = "Erwirb Faros bei Erleuchtung 6"
   },
   Task_62269_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Faros"
+    Text = "Erwirb Faros bei Erleuchtung 6"
   },
   Task_62269_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Faros Erleuchtungspaket 2 Ereignis"
+    Text = "Aktivität @Erwecker Faros Erleuchten Paket 2 Aktivität"
   },
   Task_62270_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Tawil"
+    Text = "Erwirb Tawil bei Erleuchtung 2"
   },
   Task_62270_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Tawil"
+    Text = "Erwirb Tawil bei Erleuchtung 2"
   },
   Task_62270_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Tawil Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Tawil Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62271_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Ohnmacht"
+    Text = "Erhalte Ohnmacht bei der Erleuchtung 6"
   },
   Task_62271_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Ohnmacht"
+    Text = "Erhalte Ohnmacht bei der Erleuchtung 6"
   },
   Task_62271_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Ohnmacht Erleuchtungspaket 2 Ereignis"
+    Text = "Aktivität @Erwecker Ohnmacht Erleuchten Paket 2 Aktivität"
   },
   Task_62272_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Sorel"
+    Text = "Erleuchte 6 bei Erhalt von Sorel"
   },
   Task_62272_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Sorel"
+    Text = "Erleuchte 6 bei Erhalt von Sorel"
   },
   Task_62272_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Sorel Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Sorel Erleuchten Paket 2 Aktivität"
   },
   Task_62273_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Sanga"
+    Text = "Erhalte bei Sanga Erleuchtung 2"
   },
   Task_62273_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Sanga"
+    Text = "Erhalte bei Sanga Erleuchtung 2"
   },
   Task_62273_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Sanga Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Sanga Erleuchten Paket 1 Aktivität"
   },
   Task_62274_Desc = {
-    Text = "Erleuchte 2 beim Erwerb von Goliath"
+    Text = "Erwirb Goliath bei Erleuchtung 2"
   },
   Task_62274_Name = {
-    Text = "Erleuchte 2 beim Erwerb von Goliath"
+    Text = "Erwirb Goliath bei Erleuchtung 2"
   },
   Task_62274_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Goliath Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Goliath Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62275_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Miryam"
+    Text = "Erwirb Miryam bei Erleuchtung 2"
   },
   Task_62275_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Miryam"
+    Text = "Erwirb Miryam bei Erleuchtung 2"
   },
   Task_62275_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Miryam Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Miryam Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62276_Desc = {
-    Text = "Erleuchten 6 beim Erwerb von Zwinker"
+    Text = "Erwirb Zwinkern bei Erleuchtung 6"
   },
   Task_62276_Name = {
-    Text = "Erleuchten 6 beim Erwerb von Zwinker"
+    Text = "Erwirb Zwinkern bei Erleuchtung 6"
   },
   Task_62276_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Zwinkern Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Zwinkern Erleuchten Paket 2 Aktivität"
   },
   Task_62277_Desc = {
-    Text = "Erleuchte 2 beim Erhalt von Caecus"
+    Text = "Erhalte bei Caecus Erleuchtung 2"
   },
   Task_62277_Name = {
-    Text = "Erleuchte 2 beim Erhalt von Caecus"
+    Text = "Erhalte bei Caecus Erleuchtung 2"
   },
   Task_62277_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Caecus Erleuchten Geschenkpaket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Caecus Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62278_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Miryam"
+    Text = "Erwirb Miryam bei Erleuchtung 6"
   },
   Task_62278_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Miryam"
+    Text = "Erwirb Miryam bei Erleuchtung 6"
   },
   Task_62278_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Miryam Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Miryam Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62279_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Zwinkern"
+    Text = "Erwirb Zwinkern bei Erleuchtung 2"
   },
   Task_62279_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Zwinkern"
+    Text = "Erwirb Zwinkern bei Erleuchtung 2"
   },
   Task_62279_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Zwinkern Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Zwinkern Erleuchten Paket 1 Aktivität"
   },
   Task_62280_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Caecus"
+    Text = "Erhalte bei Caecus Erleuchtung 6"
   },
   Task_62280_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Caecus"
+    Text = "Erhalte bei Caecus Erleuchtung 6"
   },
   Task_62280_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Caecus Erleuchten Geschenkpaket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Caecus Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62281_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Nautila"
+    Text = "Erhalte Nautila bei der Erleuchtung 2"
   },
   Task_62281_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Nautila"
+    Text = "Erhalte Nautila bei der Erleuchtung 2"
   },
   Task_62281_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Nautila Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Nautila Erleuchten Paket 1 Aktivität"
   },
   Task_62282_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Leigh"
+    Text = "Erhalte Leigh bei der Erleuchtung 2"
   },
   Task_62282_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Leigh"
+    Text = "Erhalte Leigh bei der Erleuchtung 2"
   },
   Task_62282_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Leigh Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Leigh Erleuchten Paket 1 Aktivität"
   },
   Task_62283_Desc = {
-    Text = "Erleuchte 2 beim Erhalt von Celeste"
+    Text = "Erwirb Celeste bei Erleuchtung 2"
   },
   Task_62283_Name = {
-    Text = "Erleuchte 2 beim Erhalt von Celeste"
+    Text = "Erwirb Celeste bei Erleuchtung 2"
   },
   Task_62283_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Celeste Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erweckungswesen Celeste Erleuchtungs-Geschenkpaket 1 Aktivität"
   },
   Task_62284_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Karen"
+    Text = "Erhalte bei Karen Erleuchtung 2"
   },
   Task_62284_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Karen"
+    Text = "Erhalte bei Karen Erleuchtung 2"
   },
   Task_62284_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Karen Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Karen Erleuchten Paket 1 Aktivität"
   },
   Task_62285_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Sanga"
+    Text = "Erhalte bei Sanga Erleuchtung 6"
   },
   Task_62285_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Sanga"
+    Text = "Erhalte bei Sanga Erleuchtung 6"
   },
   Task_62285_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Sanga Erleuchtung Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Sanga Erleuchten Paket 2 Aktivität"
   },
   Task_62286_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Celeste"
+    Text = "Erwirb Celeste bei Erleuchtung 6"
   },
   Task_62286_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Celeste"
+    Text = "Erwirb Celeste bei Erleuchtung 6"
   },
   Task_62286_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Celeste Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Celeste Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62287_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Karen"
+    Text = "Erhalte bei Karen Erleuchtung 6"
   },
   Task_62287_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Karen"
+    Text = "Erhalte bei Karen Erleuchtung 6"
   },
   Task_62287_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Karen Erleuchtungspaket 2 Ereignis"
+    Text = "Aktivität @Erwecker Karen Erleuchten Paket 2 Aktivität"
   },
   Task_62288_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Nautila"
+    Text = "Erhalte Nautila bei der Erleuchtung 6"
   },
   Task_62288_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Nautila"
+    Text = "Erhalte Nautila bei der Erleuchtung 6"
   },
   Task_62288_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Nautila Erleuchtung Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Nautila Erleuchten Paket 2 Aktivität"
   },
   Task_62289_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Murphy"
+    Text = "Erwirb Murphy bei Erleuchtung 6"
   },
   Task_62289_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Murphy"
+    Text = "Erwirb Murphy bei Erleuchtung 6"
   },
   Task_62289_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Murphy Erleuchtung Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Murphy Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62290_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Horla"
+    Text = "Erwirb Horla bei Erleuchtung 6"
   },
   Task_62290_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Horla"
+    Text = "Erwirb Horla bei Erleuchtung 6"
   },
   Task_62290_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Horla Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Horla Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62291_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Thais"
+    Text = "Erwirb Thais bei Erleuchtung 2"
   },
   Task_62291_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Thais"
+    Text = "Erwirb Thais bei Erleuchtung 2"
   },
   Task_62291_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Thais Erleuchtung Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Thais Erleuchten Paket 1 Aktivität"
   },
   Task_62292_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Alva"
+    Text = "Erhalte Alva bei der Erleuchtung 6"
   },
   Task_62292_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Alva"
+    Text = "Erhalte Alva bei der Erleuchtung 6"
   },
   Task_62292_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Alva Erleuchtungspaket 2 Ereignis"
+    Text = "Aktivität @Erwecker Alva Erleuchten Paket 2 Aktivität"
   },
   Task_62293_Desc = {
-    Text = "Erleuchte 2 beim Erhalt von Agrippa"
+    Text = "Erhalte Agrippa bei der Erleuchtung 2"
   },
   Task_62293_Name = {
-    Text = "Erleuchte 2 beim Erhalt von Agrippa"
+    Text = "Erhalte Agrippa bei der Erleuchtung 2"
   },
   Task_62293_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Agrippa Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Agrippa Erleuchten Paket 1 Aktivität"
   },
   Task_62294_Desc = {
-    Text = "Erleuchten 2 beim Erhalten von Lily"
+    Text = "Erhalte Lily bei der Erleuchtung 2"
   },
   Task_62294_Name = {
-    Text = "Erleuchten 2 beim Erhalten von Lily"
+    Text = "Erhalte Lily bei der Erleuchtung 2"
   },
   Task_62294_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Lily Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Lily Erleuchten Paket 1 Aktivität"
   },
   Task_62295_Desc = {
-    Text = "Erleuchten 6 beim Erwerb von Thais"
+    Text = "Erwirb Thais bei Erleuchtung 6"
   },
   Task_62295_Name = {
-    Text = "Erleuchten 6 beim Erwerb von Thais"
+    Text = "Erwirb Thais bei Erleuchtung 6"
   },
   Task_62295_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Thais Erleuchtung Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Thais Erleuchten Paket 2 Aktivität"
   },
   Task_62296_Desc = {
-    Text = "Erleuchte 2 beim Erhalt von Alva"
+    Text = "Erhalte Alva bei der Erleuchtung 2"
   },
   Task_62296_Name = {
-    Text = "Erleuchte 2 beim Erhalt von Alva"
+    Text = "Erhalte Alva bei der Erleuchtung 2"
   },
   Task_62296_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Alva Erleuchtungspaket 1 Ereignis"
+    Text = "Aktivität @Erwecker Alva Erleuchten Paket 1 Aktivität"
   },
   Task_62297_Desc = {
-    Text = "Erleuchten 6 beim Erwerb von Uvhash"
+    Text = "Erwirb Uvhash bei Erleuchtung 6"
   },
   Task_62297_Name = {
-    Text = "Erleuchten 6 beim Erwerb von Uvhash"
+    Text = "Erwirb Uvhash bei Erleuchtung 6"
   },
   Task_62297_UnlockCondDesc = {
-    Text = "Ereignis @ Erwachter Uvhash Erleuchtung Paket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Uvhash Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62298_Desc = {
-    Text = "Beim Erwerb von Genesis-Helot, Erleuchte 2"
+    Text = "Erwirb Ursprung Helot bei Erleuchtung 2"
   },
   Task_62298_Name = {
-    Text = "Beim Erwerb von Genesis-Helot, Erleuchte 2"
+    Text = "Erwirb Ursprung Helot bei Erleuchtung 2"
   },
   Task_62298_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Genesis Helot Erleuchten Paket 1 Ereignis"
+    Text = "Aktivität @Erwecker Genesis Helot Erleuchten Paket 1 Aktivität"
   },
   Task_62299_Desc = {
-    Text = "Beim Erwerb von Genesis-Helot, Erleuchte 6"
+    Text = "Erwirb Ursprung Helot bei Erleuchtung 6"
   },
   Task_62299_Name = {
-    Text = "Beim Erwerb von Genesis-Helot, Erleuchte 6"
+    Text = "Erwirb Ursprung Helot bei Erleuchtung 6"
   },
   Task_62299_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Genesis Helot Erleuchten Paket 2 Ereignis"
+    Text = "Aktivität @Erwecker Genesis Helot Erleuchten Paket 2 Aktivität"
   },
   Task_62300_Desc = {
-    Text = "Erleuchten 6 beim Erhalten von Casiah"
+    Text = "Erhalte bei Casiah Erleuchtung 6"
   },
   Task_62300_Name = {
-    Text = "Erleuchten 6 beim Erhalten von Casiah"
+    Text = "Erhalte bei Casiah Erleuchtung 6"
   },
   Task_62300_UnlockCondDesc = {
-    Text = "Ereignis @ Erwacher Casiah Erleuchtungspaket 2 Ereignis"
+    Text = "Aktivität @Erweckungswesen Casiah Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_62320_Desc = {
-    Text = "Vollständig den Sonderbericht \"Rückkehrer von Elworth\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Rückkehr des Elworth\" in hartem Schwierigkeitsgrad"
   },
   Task_62320_Name = {
-    Text = "Leben, den Berg durchbrechen·Hart"
+    Text = "Leben, die Bergspitze durchdringen・hart"
   },
   Task_62321_Desc = {
-    Text = "Vollständig Ermittlung Ereignis \"Letzte Symphonie\" im Schwierigkeitsgrad Hart"
+    Text = "Abgeschlossen das Untersuchungsereignis „finale Symphonie\" in hartem Schwierigkeitsgrad"
   },
   Task_62321_Name = {
-    Text = "Kampf im Namen der Erinnerung - Hart"
+    Text = "Kampf, im Namen des Gedenkens · hart"
   },
   Task_62322_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_62322_Desc2 = {
-    Text = "Vollständig Ermittlungen Ereignis \"Finale Symphonie\""
+    Text = "Abgeschlossen das Untersuchungsereignis „finale Symphonie\""
   },
   Task_62322_Name2 = {
-    Text = "Kampf um die Erinnerung"
+    Text = "Kampf, im Namen der Erinnerung"
   },
   Task_62323_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_62323_Desc2 = {
-    Text = "3 Mal in der Ermittlungsveranstaltung \"Finale Symphonie\" resonieren"
+    Text = "Bei der Ermittlung des Ereignisses„finale Symphonie\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_62323_Name2 = {
-    Text = "Echoklang der Resilienz"
+    Text = "Echo der Zähigkeit"
   },
   Task_62324_Desc = {
-    Text = "Schließen Sie den speziellen Bericht \"Frohes Jagen!\" ab"
+    Text = "Abschluss des Einsatzprotokolls „Viel Spaß bei der Jagd!\""
   },
   Task_62324_Name = {
-    Text = "Schicksals grausamer Scherz"
+    Text = "Ironie des Schicksals"
   },
   Task_62325_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 9 Mal Resonanz erzeugt"
   },
   Task_62325_Desc2 = {
-    Text = "Resonieren Sie 9 Mal im Ermittlungsereignis \"Final Symphony\""
+    Text = "Bei der Ermittlung des Ereignisses„finale Symphonie\" wurde 9 Mal Resonanz erzeugt"
   },
   Task_62325_Name2 = {
-    Text = "Hartnäckigkeitsresonanz III"
+    Text = "Echo der Zähigkeit III"
   },
   Task_62326_Desc = {
-    Text = "Finde 10 Extraktionspunkte im Hauptquest Kapitel 8 \"@1@2\""
+    Text = "Finde 10 Extraktionspunkte in Kapitel 8 der Hauptgeschichte „@1@2\""
   },
   Task_62326_Desc2 = {
-    Text = "Finde 10 Entnahmepunkte in der Hauptgeschichte Kapitel 8 \"Finale Symphonie\""
+    Text = "Finde 10 Extraktionspunkte der Hauptstory Kapitel 8 „finale Symphonie\""
   },
   Task_62326_Name2 = {
-    Text = "Flüsternde Schatten VIII"
+    Text = "Verborgene Flüstern VIII"
   },
   Task_62327_Desc = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Rückkehrer von Elworth\""
+    Text = "Abgeschlossen die Sonderaufzeichnung „Die Rückkehr des Elworth\""
   },
   Task_62327_Name = {
-    Text = "Leben bricht durch den Berg"
+    Text = "Leben, das den Berg durchbricht"
   },
   Task_62328_Desc = {
-    Text = "Vollständig den Sonderbericht \"Frohes Jagen!\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abgeschlossen die Sonderaufzeichnung „Viel Spaß beim Jagen!\" in hartem Schwierigkeitsgrad"
   },
   Task_62328_Name = {
-    Text = "Verspottung des Schicksals·Hart"
+    Text = "Das Schicksal der Ironie - Schwierig"
   },
   Task_62329_Desc = {
-    Text = "Abschließen Sie den besonderen Aufzeichnung \"Lebensraum der Rose\""
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz\""
   },
   Task_62329_Name = {
-    Text = "Duft von Blumen und Poesie"
+    Text = "Der Nachklang von Blumen und Gedichten"
   },
   Task_62330_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_62330_Desc2 = {
-    Text = "Resonieren Sie 6 Mal im Ermittlungsereignis \"Final Symphony\""
+    Text = "Bei der Ermittlung des Ereignisses„finale Symphonie\" wurde 6 Mal Resonanz erzeugt"
   },
   Task_62330_Name2 = {
-    Text = "Resonanz der Hartnäckigkeit II"
+    Text = "Echo der Zähigkeit II"
   },
   Task_62331_Desc = {
-    Text = "Resonieren Sie 13 Mal im Untersuchungsereignis \"@1@2\""
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 13 Mal Resonanz erzeugt"
   },
   Task_62331_Desc2 = {
-    Text = "13 Mal in der Ermittlungsveranstaltung \"Finale Symphonie\" resonieren"
+    Text = "Bei der Ermittlung des Ereignisses„finale Symphonie\" wurde 13 Mal Resonanz erzeugt"
   },
   Task_62331_Name2 = {
-    Text = "Hartnäckigkeitsresonanz IV"
+    Text = "Echo der Zähigkeit IV"
   },
   Task_62332_Desc = {
-    Text = "Vollständig den Sonderbericht \"Lebensraum der Rose\" im Schwierigkeitsgrad Hart abschließen"
+    Text = "Abschluss des Einsatzprotokolls „Rosenresidenz \"(Schwierig)"
   },
   Task_62332_Name = {
-    Text = "Duft der Blumen und Poesie·Hart"
+    Text = "Glockenblüten und Poesie: hart"
   },
   Task_62346_Desc = {
-    Text = "Besiege \"Die Theorie der vollständigen Vergessenheit\", ohne auf Ramonas Hilfe angewiesen zu sein."
+    Text = "Besiege „Vollständige Vergessenheit\" ohne Ramonas Hilfe"
   },
   Task_62346_Name = {
-    Text = "Einsame höchste Majestät"
+    Text = "Einsame Majestät"
   },
   Task_62371_Desc = {
     Text = "Besiege mit Ramonas Unterstützung „vergessene Anfänge\""
@@ -19127,195 +19585,195 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Halte meine Hand, Hüter"
   },
   Task_65510_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65511_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65512_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65513_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65514_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65515_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65516_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65517_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65518_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65519_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_65722_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Speicher-Encoding“ einmal gewinnen"
   },
   Task_65723_Desc = {
-    Text = "Jede Schwierigkeit von \"Spiegel\" beseitigen"
+    Text = "Abschluss von „Spiegel\" in beliebigem Modus"
   },
   Task_65724_Desc = {
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im Speicher-Encoding 1 Mal gewinnen"
   },
   Task_65725_Desc = {
-    Text = "Erinnerungscodierung·Vollständig"
+    Text = "Erinnerungscodierung·Abschluss"
   },
   Task_65726_Desc = {
-    Text = "Erinnerungscode: Reich"
+    Text = "Erinnerungscodierung·Grenze"
   },
   Task_65727_Desc = {
-    Text = "Die \"Amygdala\" auf Wahnsinn-Schwierigkeit beseitigen"
+    Text = "Abschluss „Amygdala\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_65728_Desc = {
-    Text = "Vollständig \"Kurve des Vergessens\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss von „Vergessenskurve\" im Wahnsinnsmodus"
   },
   Task_65729_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Speicher-Encoding“ einmal gewinnen"
   },
   Task_65730_Desc = {
-    Text = "Jede Schwierigkeit von \"Amygdala\" beseitigen"
+    Text = "Abschluss „Amygdala\" beliebiger Schwierigkeitsgrad"
   },
   Task_65731_Desc = {
-    Text = "Jede Schwierigkeit von \"Amygdala\" beseitigen"
+    Text = "Abschluss „Amygdala\" beliebiger Schwierigkeitsgrad"
   },
   Task_65732_Desc = {
-    Text = "Jede Schwierigkeit von \"Spiegel\" beseitigen"
+    Text = "Abschluss von „Spiegel\" in beliebigem Modus"
   },
   Task_65733_Desc = {
-    Text = "Jede Schwierigkeit von \"Vergessenheitskurve\" beseitigen"
+    Text = "Abschluss von „Vergessenskurve\" in beliebigem Modus"
   },
   Task_65734_Desc = {
-    Text = "Clear \"Reptilienhirn\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Reptilienhirn\" beliebiger Schwierigkeitsgrad"
   },
   Task_65735_Desc = {
-    Text = "Unlocks after completing all tasks of \"Erinnerungsenkodierung · Clearance\""
+    Text = "Alle Aufgaben von „Gedächtnis-Kodierung·Abschluss\" abgeschlossen"
   },
   Task_65736_Desc = {
-    Text = "Jede Schwierigkeit von \"Vergessenheitskurve\" beseitigen"
+    Text = "Abschluss von „Vergessenskurve\" in beliebigem Modus"
   },
   Task_65737_Desc = {
-    Text = "Clear \"Unbewusste Erinnerung\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Unbewusste Erinnerung\" beliebiger Schwierigkeitsgrad"
   },
   Task_65738_Desc = {
-    Text = "Vollständig \"Spiegel\" im Wahnsinn-Schwierigkeitsgrad"
+    Text = "Abschluss von „Spiegel\" im Wahnsinnsmodus"
   },
   Task_65739_Desc = {
-    Text = "Erinnerungscode: Wahnsinn"
+    Text = "Erinnerungscodierung·Wahnsinn"
   },
   Task_65740_Desc = {
-    Text = "Clear \"Unbewusste Erinnerung\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Unbewusste Erinnerung\" beliebiger Schwierigkeitsgrad"
   },
   Task_65741_Desc = {
-    Text = "Vollständig den speziellen Operationsbericht \"Friedliche Spaltung\"."
+    Text = "Abschluss von Spezialeinsatzprotokoll „Stille Spaltung\""
   },
   Task_65742_Desc = {
-    Text = "Clear \"Unbewusste Erinnerung\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Unbewusste Erinnerung\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_65743_Desc = {
-    Text = "Clear \"Reptilienhirn\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Reptilienhirn\" beliebiger Schwierigkeitsgrad"
   },
   Task_65744_Desc = {
-    Text = "Clear \"Reptilienhirn\" auf Schwierigkeitsgrad Wahnsi"
+    Text = "Abschluss „Reptilienhirn\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_65745_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Speicher-Encoding“ einmal gewinnen"
   },
   Task_66015_Desc = {
-    Text = "Tawils Affinität erreicht Level 10"
+    Text = "Tawils Affinität hat Stufe 10 erreicht"
   },
   Task_66213_Desc = {
-    Text = "Geburt des Gottesreichs · Wahnsinn"
+    Text = "Die Geburt des Gottes Reiches - Wahnsinn"
   },
   Task_66214_Desc = {
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im “Göttliches Reich - Geburt“ 1 Mal gewinnen"
   },
   Task_66215_Desc = {
-    Text = "Vollständig \"Zeuge\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Zeuge\" in beliebigem Modus"
   },
   Task_66216_Desc = {
-    Text = "Clear \"Zittern\" im Wahnsinns-Schwierigkeitsgrad"
+    Text = "Durchspielen von „Zittern\" Wahnsinn Schwierigkeit"
   },
   Task_66217_Desc = {
-    Text = "Schließe \"Ankunft\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Ankunft\" in beliebigem Modus"
   },
   Task_66218_Desc = {
-    Text = "Vollständig \"Glaube\" im Wahnsinn-Schwierigkeitsgrad"
+    Text = "Abschluss „Glaube\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_66219_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Göttliches Reich“ einmal gewinnen"
   },
   Task_66220_Desc = {
-    Text = "Vollständig jede Schwierigkeit von \"Überzeugung\""
+    Text = "Abschluss „Glaube\" beliebiger Schwierigkeitsgrad"
   },
   Task_66221_Desc = {
-    Text = "Vollständig \"Zeuge\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Zeuge\" in beliebigem Modus"
   },
   Task_66224_Desc = {
-    Text = "Vollständig \"Zweifel\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss von „Zweifel\" in beliebigem Modus"
   },
   Task_66227_Desc = {
-    Text = "Vollständig \"Entweihung\" in der Traumlandschaft"
+    Text = "Durchspielen der Traumlandschaft „Entweihung\""
   },
   Task_66228_Desc = {
     Text = "Alle Aufgaben von “Göttliches Reich betreten – Durchspielmodus“ abschließen"
   },
   Task_66229_Desc = {
-    Text = "Vollständig \"Zeuge\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss von „Zeuge\" im Wahnsinnsmodus"
   },
   Task_66230_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Göttliches Reich - Geburt“ 1 Mal gewinnen"
   },
   Task_66231_Desc = {
-    Text = "Vollständig \"Ankunft\" im Wahnsinn-Schwierigkeitsgrad"
+    Text = "Abschluss von „Ankunft\" im Wahnsinnsmodus"
   },
   Task_66232_Desc = {
-    Text = "Die Geburt des Gottesreichs · Reich"
+    Text = "Die Geburt des Gottes Reiches - Reich"
   },
   Task_66233_Desc = {
-    Text = "Clear \"Zittern\" auf jedem Schwierigkeitsgrad"
+    Text = "Durchspielen von „Zittern\" beliebiger Schwierigkeit"
   },
   Task_66235_Desc = {
-    Text = "Vollständig \"Fragen\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss von „Zweifel\" im Wahnsinnsmodus"
   },
   Task_66236_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Göttliches Reich - Geburt“ 1 Mal gewinnen"
   },
   Task_66237_Desc = {
-    Text = "Schließe \"Ankunft\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Ankunft\" in beliebigem Modus"
   },
   Task_66238_Desc = {
-    Text = "Clear \"Zittern\" auf jedem Schwierigkeitsgrad"
+    Text = "Durchspielen von „Zittern\" beliebiger Schwierigkeit"
   },
   Task_66240_Desc = {
-    Text = "Geburt des Gottesreichs · Klar"
+    Text = "Die Geburt des Gottes Reiches - Durchgang"
   },
   Task_66241_Desc = {
-    Text = "Vollständig jede Schwierigkeit von \"Überzeugung\""
+    Text = "Abschluss „Glaube\" beliebiger Schwierigkeitsgrad"
   },
   Task_66242_Desc = {
-    Text = "Vollständig \"Zweifel\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss von „Zweifel\" in beliebigem Modus"
   },
   Task_66243_Desc = {
     Text = "Antwort des Abgrunds"
   },
   Task_66335_Desc = {
-    Text = "Entkomme der Verfolgung des Ausschusses"
+    Text = "Flucht vor der Verfolgung des Ausschusses"
   },
   Task_66335_Name = {Text = "Ziel"},
   Task_66336_Desc = {
-    Text = "Halt den Cynocephalus davon ab, Bericht zu erstatte"
+    Text = "Halte den Hundemenschen auf"
   },
   Task_66336_Name = {Text = "Ziel"},
   Task_66337_Desc = {
-    Text = "Durch die Blockade des Ausschusses brechen"
+    Text = "Durchbreche die Sperre des Ausschusses"
   },
   Task_66337_Name = {Text = "Ziel"},
   Task_66338_Desc = {
@@ -19325,105 +19783,105 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   Task_66339_Desc = {Text = "Besiege N"},
   Task_66339_Name = {Text = "Ziel"},
   Task_66340_Desc = {
-    Text = "Stoppe die Invasion des Ausschusses"
+    Text = "Die Invasion des Ausschusses stoppen"
   },
   Task_66340_Name = {Text = "Ziel"},
   Task_66341_Desc = {
-    Text = "Zerstöre die Zwillingsgötter-Statuen"
+    Text = "Zerstöre die Zwillingstatuen"
   },
   Task_66341_Name = {Text = "Ziel"},
   Task_66342_Desc = {
-    Text = "Hameln Widerstehen"
+    Text = "Widerstand gegen Hameln"
   },
   Task_66342_Name = {Text = "Ziel"},
   Task_66343_Desc = {
-    Text = "Finde Tawil"
+    Text = "Tawil gefunden"
   },
   Task_66343_Name = {Text = "Ziel"},
   Task_66344_Desc = {
-    Text = "Stoppe Juliette"
+    Text = "Juliette abhalten"
   },
   Task_66344_Name = {Text = "Ziel"},
   Task_66422_Name = {
-    Text = "Besiege BOSS 1 N-mal"
+    Text = "Defeat BOSS1 N times"
   },
   Task_66423_Name = {
-    Text = "Besiege BOSS 2 N-mal"
+    Text = "Defeat BOSS2 N times"
   },
   Task_66424_Name = {
-    Text = "Besiege BOSS 3 N-mal"
+    Text = "Defeat BOSS3 N times"
   },
   Task_66425_Name = {
-    Text = "Besiege BOSS 4 N-mal"
+    Text = "Defeat BOSS4 N times"
   },
   Task_66426_Name = {
-    Text = "Besiege BOSS 5 Mal"
+    Text = "Defeat BOSS5 N times"
   },
   Task_66428_Name = {
-    Text = "Besiege alle Bosse"
+    Text = "Töte alle BOSSE"
   },
   Task_66580_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_66580_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_66581_Desc = {
-    Text = "Trage mindestens 8 Relikte bei Abschluss."
+    Text = "Abschluss mit mindestens 8 Schöpfungen"
   },
   Task_66581_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_66582_Desc = {
     Text = "Finalkampf nicht länger als 25 Runden gewinnen"
   },
   Task_66582_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_66583_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_66583_Name = {
     Text = "Elegant und präzise"
   },
   Task_66584_Desc = {
-    Text = "Trage mindestens 8 Relikte bei Abschluss."
+    Text = "Abschluss mit mindestens 8 Schöpfungen"
   },
   Task_66584_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_66585_Desc = {
     Text = "Im Finalkampf in einer Runde mindestens 200000 Punkte Schaden verursachen"
   },
   Task_66585_Name = {
-    Text = "Volltreffer"
+    Text = "Voller Einsatz"
   },
   Task_66724_Desc = {
-    Text = "Schließe \"Abreise\" auf Wahnsinn-Schwierigkeit ab"
+    Text = "Durchspielen von „Aufbruch\" Wahnsinn Schwierigkeit"
   },
   Task_66725_Desc = {
-    Text = "Vollständig \"Die Tür der Welten\" auf Wahnsinn-Schwierigkeit"
+    Text = "Durchspielen des „Tor der Welten\" Wahnsinn Schwierigkeit"
   },
   Task_66726_Desc = {
-    Text = "Vollständig \"Die Tür des Wissens und Handelns\" auf Wahnsinn-Schwierigkeit"
+    Text = "Durchspielen des „Tor des Wissens\" Wahnsinn Schwierigkeit"
   },
   Task_66727_Desc = {
-    Text = "Vollständig \"Die Tür der Extreme\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor der Extreme\" beliebiger Schwierigkeit"
   },
   Task_66728_Desc = {
-    Text = "Clear das \"Tor der Wahrheit\" auf Wahn-Schwierigkeit"
+    Text = "Durchspielen des „Tor der Rechtfertigung\" Wahnsinn Schwierigkeit"
   },
   Task_66729_Desc = {
-    Text = "Räume das \"Tor der Vereinigung\" auf beliebiger Schwierigkeit frei"
+    Text = "Durchspielen des „Tor der Einheit\" beliebiger Schwierigkeit"
   },
   Task_66730_Desc = {
-    Text = "Schließe \"Abreise\" auf beliebiger Schwierigkeit ab"
+    Text = "Durchspielen von „Aufbruch\" beliebiger Schwierigkeit"
   },
   Task_66731_Desc = {
-    Text = "Clear \"Das Tor von Wahrheit oder Falschheit\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor der Rechtfertigung\" beliebiger Schwierigkeit"
   },
   Task_66732_Desc = {
-    Text = "Vollständig \"Hinter der Tür\" auf Wahnsinn-Schwierigkeit"
+    Text = "Durchspielen von „Innerhalb der Tür\" Wahnsinn Schwierigkeit"
   },
   Task_66733_Desc = {
     Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im“Letzter Test“1x gewinnen"
@@ -19438,28 +19896,28 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im “Letzter Test“ 1 Mal gewinnen"
   },
   Task_66737_Desc = {
-    Text = "Clear \"Das Tor von Wahrheit oder Falschheit\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor der Rechtfertigung\" beliebiger Schwierigkeit"
   },
   Task_66738_Desc = {
-    Text = "Vollständig \"Die Tür des Wissens und Handelns\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor des Wissens\" beliebiger Schwierigkeit"
   },
   Task_66739_Desc = {
-    Text = "Finaler Test·Wahnsinn"
+    Text = "Letzter Test·Ausschweifung"
   },
   Task_66740_Desc = {
-    Text = "Vollständig \"Die Tür des Wissens und Handelns\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor des Wissens\" beliebiger Schwierigkeit"
   },
   Task_66741_Desc = {
-    Text = "Vollständig \"Die Tür der Welten\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor der Welten\" beliebiger Schwierigkeit"
   },
   Task_66742_Desc = {
-    Text = "Vollständig \"Die Tür der Extreme\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor der Extreme\" beliebiger Schwierigkeit"
   },
   Task_66743_Desc = {
-    Text = "Vollständig \"Tür\" auf beliebiger Schwierigkeit"
+    Text = "Durchspielen von „Innerhalb der Tür\" beliebiger Schwierigkeit"
   },
   Task_66744_Desc = {
-    Text = "Letzte Prüfung: Abschluss"
+    Text = "Letzter Test·Abschluss"
   },
   Task_66745_Desc = {
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Letzter Test“ zweimal gewinnen"
@@ -19468,13 +19926,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Letzter Test“ einmal gewinnen"
   },
   Task_66747_Desc = {
-    Text = "Das \"Tor zur Rationalität\" auf Wahnsinn-Schwierigkeit beseitigen"
+    Text = "Durchspielen des „Tor des Verstandes\" Wahnsinn Schwierigkeit"
   },
   Task_66748_Desc = {
-    Text = "Das \"Tor zur Einigung\" auf Wahnsinn-Schwierigkeit beseitigen"
+    Text = "Durchspielen des „Tor der Einheit\" Wahnsinn Schwierigkeit"
   },
   Task_66749_Desc = {
-    Text = "Schließe \"Abreise\" auf beliebiger Schwierigkeit ab"
+    Text = "Durchspielen von „Aufbruch\" beliebiger Schwierigkeit"
   },
   Task_66750_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im“Letzter Test“zweimal gewinnen"
@@ -19483,67 +19941,67 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im“Letzter Test“ 1× gewinnen"
   },
   Task_66752_Desc = {
-    Text = "Vollständig \"Tür\" auf beliebiger Schwierigkeit"
+    Text = "Durchspielen von „Innerhalb der Tür\" beliebiger Schwierigkeit"
   },
   Task_66753_Desc = {
-    Text = "Clear das \"Tor der Natur\" auf jedem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor der Natur\" beliebiger Schwierigkeit"
   },
   Task_66754_Desc = {
-    Text = "Das \"Tor zur Natur\" auf Wahnsinn-Schwierigkeit beseitigen"
+    Text = "Durchspielen des „Tor der Natur\" Wahnsinn Schwierigkeit"
   },
   Task_66755_Desc = {
-    Text = "Vollständig \"Die Tür der Extreme\" auf Wahnsinn-Schwierigkeit"
+    Text = "Durchspielen des „Tor der Extreme\" Wahnsinn Schwierigkeit"
   },
   Task_66756_Desc = {
-    Text = "Finaler Test·Reich"
+    Text = "Letzter Test·Reich"
   },
   Task_66757_Desc = {
-    Text = "Wird nach dem Abschluss aller Aufgaben in \"Letzter Test · Räumung\" freigeschaltet"
+    Text = "Alle Aufgaben von „Finaler Test·Durchspielen\" abgeschlossen"
   },
   Task_66758_Desc = {
-    Text = "Clear das \"Tor der Rationalität\" auf jedem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor des Verstandes\" beliebiger Schwierigkeit"
   },
   Task_66759_Desc = {
-    Text = "Clear das \"Tor der Natur\" auf jedem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor der Natur\" beliebiger Schwierigkeit"
   },
   Task_66760_Desc = {
-    Text = "Vollständig \"Die Tür der Welten\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor der Welten\" beliebiger Schwierigkeit"
   },
   Task_66761_Desc = {
-    Text = "Clear das \"Tor der Rationalität\" auf jedem Schwierigkeitsgrad"
+    Text = "Durchspielen des „Tor des Verstandes\" beliebiger Schwierigkeit"
   },
   Task_66762_Desc = {
-    Text = "Räume das \"Tor der Vereinigung\" auf beliebiger Schwierigkeit frei"
+    Text = "Durchspielen des „Tor der Einheit\" beliebiger Schwierigkeit"
   },
   Task_67066_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67067_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67068_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67069_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67070_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67071_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67072_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67073_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67075_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67076_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_67113_Desc = {
     Text = "Finde 2 Ausscheidungspunkte in der Schlussfolgerung der Hauptgeschichte „@1@2“"
@@ -19552,113 +20010,113 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "2 Ablagerungspunkte im Schlusskapitel “Langer Traum endet“ gefunden"
   },
   Task_67113_Name2 = {
-    Text = "Versteckte Flüstereien IX"
+    Text = "Verborgenes Flüstern IX"
   },
   Task_67114_Desc = {
-    Text = "Vollständig Ermittlung Ereignis \"Wenn der lange Traum endet\" im Schwierigkeitsgrad Hart"
+    Text = "Abgeschlossen das Untersuchungsereignis „Das Ende des langen Traums\" in hartem Schwierigkeitsgrad"
   },
   Task_67114_Name = {
-    Text = "Bis zum Tod·Hart ansehen"
+    Text = "Wacht, bis zum Tod · hart"
   },
   Task_67115_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_67115_Desc2 = {
-    Text = "Vollständig Ermittlungen Ereignis \"Wenn der Lange Traum endet\""
+    Text = "Abgeschlossen das Untersuchungsereignis „Das Ende des langen Traums\""
   },
   Task_67115_Name2 = {
-    Text = "Bis zum Tod anschauen"
+    Text = "Wacht, bis zum Tod"
   },
   Task_67116_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_67116_Desc2 = {
-    Text = "In der Untersuchung Veranstaltung \"Ende des langen Traums\" 3 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„Wenn der lange Traum endet\" wurde 3 Mal Resonanz erzeugt"
   },
   Task_67116_Name2 = {
-    Text = "Echos der Extremität"
+    Text = "Extremes Echo"
   },
   Task_67125_Name = {
-    Text = "Besiege BOSS 6 N-mal"
+    Text = "Defeat BOSS6 N times"
   },
   Task_67126_Name = {
-    Text = "Besiege BOSS 7 N-mal"
+    Text = "Defeat BOSS7 N times"
   },
   Task_67408_Desc = {
-    Text = "Blockiere Tohuwabohu, schließe die Tür"
+    Text = "Tohwapo abwehren, Tür schließen"
   },
   Task_67408_Name = {Text = "Ziel"},
   Task_67409_Desc = {
-    Text = "Finde den Maulwurf innerhalb von Mythag"
+    Text = "Den Verräter von Mythag gefunden"
   },
   Task_67409_Name = {Text = "Ziel"},
   Task_67410_Desc = {
-    Text = "Blockieren Tohuwabohu"
+    Text = "Den Tohwapo abwehren"
   },
   Task_67410_Name = {Text = "Ziel"},
   Task_67411_Desc = {
-    Text = "Abschied von den Erwachten"
+    Text = "Von den Erweckern Abschied nehmen"
   },
   Task_67411_Name = {Text = "Ziel"},
   Task_67827_Desc = {
-    Text = "Unterwerfen... unterwerfen dem ewigen Wahrheit des Chaos..."
+    Text = "Ergebe dich... in diesen ewigen chaotischen Wahrheiten"
   },
   Task_67827_Name = {
-    Text = "Unterwerfen... unterwerfen dem ewigen Wahrheit des Chaos..."
+    Text = "Ergebe dich... in diesen ewigen chaotischen Wahrheiten"
   },
   Task_67828_Desc = {
-    Text = "Sein Wahnwitz, jenseits des Widerstands."
+    Text = "Seine Torheit ist unanfechtbar"
   },
   Task_67828_Name = {
-    Text = "Sein Wahnwitz, jenseits des Widerstands."
+    Text = "Seine Torheit ist unanfechtbar"
   },
   Task_67829_Desc = {
-    Text = "Seine Majestät, nicht direkt angesehen werden."
+    Text = "Seine Majestät ist nicht direkt ansehbar"
   },
   Task_67829_Name = {
-    Text = "Seine Majestät, nicht direkt angesehen werden."
+    Text = "Seine Majestät ist nicht direkt ansehbar"
   },
   Task_67919_Desc = {
     Text = "Zerstöre alle Klone von “Sona-Nyl: Auge des Wahnsinns“ und entsperre"
   },
   Task_67919_Name = {
-    Text = "Besiege Boss 6"
+    Text = "BOSS töten 6"
   },
   Task_67920_Desc = {
     Text = "Zerstöre alle Klone im “Wachsfigurenkabinett – Der Anblick des Grauens“ und entsperre"
   },
   Task_67920_Name = {
-    Text = "Besiege BOSS2"
+    Text = "Töte BOSS2"
   },
   Task_67921_Desc = {
     Text = "Zerstöre alle Klone von “Pflegeheim – Trügerliches Auge“ und entsperre"
   },
   Task_67921_Name = {
-    Text = "Besiege BOSS4"
+    Text = "Töte BOSS4"
   },
   Task_67922_Desc = {
     Text = "Vernichte alle Duplikate von “Brillpert, der Verderbte Glaube“, um die Freischaltung zu erhalten"
   },
   Task_67922_Name = {
-    Text = "Besiege BOSS 5"
+    Text = "Töte BOSS5"
   },
   Task_67923_Desc = {
     Text = "Zerstöre alle Klone von “Almosenhaus des weinenden Blicks“, um es freizuschalten"
   },
   Task_67923_Name = {
-    Text = "Besiege BOSS1"
+    Text = "Töte BOSS1"
   },
   Task_67924_Desc = {
     Text = "Vernichte alle Duplikate von “Lemvashi, der Anblick der Geburt“, um die Freischaltung zu aktivieren"
   },
   Task_67924_Name = {
-    Text = "Besiege Boss 7"
+    Text = "BOSS töten 7"
   },
   Task_67925_Desc = {
     Text = "Vernichte alle Kopien von „Lai, der Stich des Knochens“ zur Freischaltung"
   },
   Task_67925_Name = {
-    Text = "Besiege Boss 3"
+    Text = "Töte BOSS3"
   },
   Task_67926_Name = {
     Text = "Fünf Uraugen-Kopien aller Tötungs-Confirmed"
@@ -19673,7 +20131,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Sechs Uraugen-Kopien aller Feinde wurden getötet"
   },
   Task_67930_Name = {
-    Text = "Alle Avatare der Urvision wurden besiegt"
+    Text = "Ein Urauge-Klon aller Tötungs-Confirmed"
   },
   Task_67931_Name = {
     Text = "Sieben Urauge-Kopien wurden vollständig eliminiert"
@@ -19706,64 +20164,64 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Über die Sterne hinaus · Kostenlos"
   },
   Task_68377_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68378_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68379_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68380_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68382_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68383_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68384_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68385_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68386_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68387_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68388_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68389_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68390_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68391_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68392_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68393_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68394_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68395_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68396_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68397_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_68418_Name = {
     Text = "Weltboss-Aktivität beendet"
@@ -19838,35 +20296,35 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss von „Auge der Götter“ in beliebigem Modus"
   },
   Task_68860_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_68860_Name = {Text = "1 Sieg"},
   Task_68861_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_68861_Name = {Text = "6 Siege"},
   Task_68862_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_68862_Name = {Text = "3 Siege"},
   Task_68863_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_68863_Name = {Text = "10 Siege"},
   Task_68864_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_68864_Name = {Text = "3 Siege"},
   Task_68865_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_68865_Name = {Text = "6 Siege"},
   Task_68866_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_68866_Name = {Text = "1 Sieg"},
   Task_68867_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_68867_Name = {Text = "10 Siege"},
   Task_69819_Desc = {
@@ -19885,16 +20343,16 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Erwecker des Tiefsee-Grenzgebiets im „Chaos der Begierde“ 2-mal gewinnen"
   },
   Task_70115_Desc = {
-    Text = "Clear \"Junge Wurzel\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Keim\" beliebiger Schwierigkeitsgrad"
   },
   Task_70116_Desc = {
-    Text = "Jede Schwierigkeit von \"Bestäubung\" beseitigen"
+    Text = "Abschluss „Bestäubung\" beliebiger Schwierigkeitsgrad"
   },
   Task_70117_Desc = {
     Text = "Abschluss „Keim“ Wahnsinn-Schwierigkeitsgrad"
   },
   Task_70118_Desc = {
-    Text = "Clear \"Sprouting\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Keimung\" beliebiger Schwierigkeitsgrad"
   },
   Task_70119_Desc = {
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker einmal im „Chaos der Begierde“ gewinnen."
@@ -19918,7 +20376,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss von „Kelchblatt“ im Wahnsinnsmodus"
   },
   Task_70126_Desc = {
-    Text = "Clear \"Regeneration Flower\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Wiedergeburt\" beliebiger Schwierigkeitsgrad"
   },
   Task_70127_Desc = {
     Text = "Abschluss von „Wiedergeburt“ im Wahnsinnsmodus"
@@ -19927,25 +20385,25 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss von „Keimung“ im Wahnsinnsmodus"
   },
   Task_70129_Desc = {
-    Text = "Vollständig jede Schwierigkeit von \"Nektar-Drüse\""
+    Text = "Abschluss von „Nektardrüse\" in beliebigem Modus"
   },
   Task_70130_Desc = {
-    Text = "Clear \"Jahresring\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Jahresringe\" beliebiger Schwierigkeitsgrad"
   },
   Task_70131_Desc = {
-    Text = "Schließe \"Embryo Perle\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Samenanlage\" in beliebigem Modus"
   },
   Task_70132_Desc = {
-    Text = "Schließe \"Gefallene Früchte\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Fallobst\" in beliebigem Modus"
   },
   Task_70133_Desc = {
-    Text = "通关“胚珠“癫狂难度"
+    Text = "Clear \"Ovule's Spark\" on Madness Difficulty"
   },
   Task_70134_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Chaos der Begierde“ zweimal gewinnen"
   },
   Task_70135_Desc = {
-    Text = "Schließe \"Blüte\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Kelchblatt\" in beliebigem Modus"
   },
   Task_70136_Desc = {
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Chaos der Begierde“ einmal gewinnen"
@@ -19960,7 +20418,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im „Chaos der Begierde“ 1x gewinnen"
   },
   Task_70140_Desc = {
-    Text = "Schließe \"Multiple Embryos\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Polyembryonie\" beliebiger Schwierigkeitsgrad"
   },
   Task_70141_Desc = {
     Text = "Abschluss von „Nektardrüse“ im Wahnsinnsmodus"
@@ -20092,23 +20550,25 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Wiederholter Abschluss des Nebenschauplatzes \"Vanda\" - Normal 4"
   },
   Task_70941_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70941_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_70942_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_70942_Name = {
     Text = "Elegant und präzise"
   },
   Task_70943_Desc = {
-    Text = "Ziehe mindestens 5 zusätzliche Karten in einem Zug während des Endkampfes"
+    Text = "Im Finalkampf in einer Runde zusätzlich mindestens 5 Karten ziehen"
   },
-  Task_70943_Name = {Text = "Draw!"},
+  Task_70943_Name = {
+    Text = "Karten ziehen!"
+  },
   Task_70944_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_70944_Name = {
     Text = "Energiesparmodus"
@@ -20116,9 +20576,11 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   Task_70945_Desc = {
     Text = "Erhalte mindestens 1 Orison"
   },
-  Task_70945_Name = {Text = "Seelenmark"},
+  Task_70945_Name = {
+    Text = "Seelenbrandmal"
+  },
   Task_70946_Desc = {
-    Text = "Räume aus mit Leben nicht unter 50%"
+    Text = "Abschluss mit mindestens 50% Leben"
   },
   Task_70946_Name = {
     Text = "Elegant und präzise"
@@ -20127,85 +20589,83 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss mit mindestens 1 goldenen Schöpfung"
   },
   Task_70947_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_70948_Desc = {
-    Text = "Habe nicht mehr als 2 Symptomkarten bei Abschluss"
+    Text = "Durchführung mit nicht mehr als 2 Symptomkarten"
   },
   Task_70948_Name = {
     Text = "Energiesparmodus"
   },
   Task_70949_Desc = {
-    Text = "Trage mindestens 2 Relikte bei Abschluss"
+    Text = "Abschluss mit mindestens 2 Schöpfungen"
   },
   Task_70949_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_70950_Desc = {
     Text = "Abschluss mit mindestens 1 goldenen Schöpfung"
   },
   Task_70950_Name = {
-    Text = "Geheimes Versteck"
+    Text = "Geheimlager der Wunderwaffen"
   },
   Task_70951_Desc = {
-    Text = "Spiele mindestens 5 Karten in einem Zug während des Finalen Kampfes."
+    Text = "Im Finalkampf in einer Runde mindestens 5 Karten ausspielen"
   },
-  Task_70951_Name = {
-    Text = "Ich bin dran!"
-  },
+  Task_70951_Name = {Text = "Mein Zug"},
   Task_70952_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70952_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_70953_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70953_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_70954_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70954_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_70955_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70955_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_70956_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70956_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_70957_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70957_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_70958_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70958_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_70959_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70959_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_70960_Desc = {
-    Text = "Gewinne die Endschlacht innerhalb von 10 Zügen"
+    Text = "Finalkampf nicht länger als 10 Runden gewinnen"
   },
   Task_70960_Name = {
-    Text = "Schnelle Lösung"
+    Text = "Schnell erledigen"
   },
   Task_71343_Desc = {
     Text = "Abschluss von „Katastrophe“ im Wahnsinnsmodus"
@@ -20328,19 +20788,19 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschließen der „Komödie der Masken“ im Wahnsinnsmodus"
   },
   Task_71758_Desc = {
-    Text = "Clear \"Plot Twist\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Handlungskreis\" beliebiger Schwierigkeitsgrad"
   },
   Task_71759_Desc = {
     Text = "Abschließen der „Stillen Phase“ im Wahnsinnsmodus"
   },
   Task_71760_Desc = {
-    Text = "Vollständig \"Ruhiger Moment\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Stille Moment\" in beliebigem Modus"
   },
   Task_71761_Desc = {
     Text = "Absolvieren von „Katharsis“ im Wahnsinnsmodus"
   },
   Task_71762_Desc = {
-    Text = "\"Arc Theory\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Lichtbogentheorie\" beliebiger Schwierigkeitsgrad"
   },
   Task_71763_Desc = {
     Text = "Abschluss von „Episodenrotation“ im Wahnsinnsmodus"
@@ -20352,22 +20812,22 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss der „Einheit“-Mission im Wahnsinn-Schwierigkeitsgrad"
   },
   Task_71766_Desc = {
-    Text = "Clear \"Trinity\" auf jedem Schwierigkeitsgrad"
+    Text = "Abschluss „Drei Einheiten\" beliebiger Schwierigkeitsgrad"
   },
   Task_71767_Desc = {
-    Text = "Cleare \"Katharsis\" bei beliebiger Schwierigkeit"
+    Text = "Abschluss „Katharsis\" beliebiger Schwierigkeitsgrad"
   },
   Task_71768_Desc = {
-    Text = "Schließe \"Maskierte Komödie\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Maskenkomödie\" beliebiger Schwierigkeitsgrad"
   },
   Task_71769_Desc = {
     Text = "Abschluss von „Die vierte Wand des Theaters“ im Wahnsinnsmodus"
   },
   Task_71770_Desc = {
-    Text = "Clear \"Die vierte Wand des Dramas\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Vierte Wand des Dramas\" beliebiger Schwierigkeitsgrad"
   },
   Task_71771_Desc = {
-    Text = "Vollständig \"Strangeness Effekt\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Verfremdungseffekt\" in beliebigem Modus"
   },
   Task_71772_Desc = {
     Text = "Absolviere “Arkustheorie“ im Wahnsinnsmodus"
@@ -20376,133 +20836,133 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Absolvieren von „Dramaturgische Pyramide“ im Wahnsinnsmodus"
   },
   Task_71774_Desc = {
-    Text = "Schließe \"Dramatiker-Pyramide\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Pyramide des Dramas\" beliebiger Schwierigkeitsgrad"
   },
   Task_71775_Desc = {
     Text = "Schriftmysterium·Wahnsinn"
   },
   Task_71795_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71795_Name = {
     Text = "2800 Punkte"
   },
   Task_71796_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71796_Name = {
     Text = "2700 Punkte"
   },
   Task_71797_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71797_Name = {
     Text = "2900 Punkte"
   },
   Task_71798_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71798_Name = {
     Text = "2600 Punkte"
   },
   Task_71799_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71799_Name = {
     Text = "2300 Punkte"
   },
   Task_71800_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71800_Name = {
     Text = "2400 Punkte"
   },
   Task_71801_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71801_Name = {
     Text = "2500 Punkte"
   },
   Task_71802_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71802_Name = {
     Text = "1900 Punkte"
   },
   Task_71803_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71803_Name = {
     Text = "2000 Punkte"
   },
   Task_71804_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71804_Name = {
     Text = "2100 Punkte"
   },
   Task_71805_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71805_Name = {
     Text = "2200 Punkte"
   },
   Task_71806_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71806_Name = {
     Text = "3000 Punkte"
   },
   Task_71807_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71807_Name = {
     Text = "1600 Punkte"
   },
   Task_71808_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71808_Name = {
     Text = "1700 Punkte"
   },
   Task_71809_Desc = {
-    Text = "Höchste Punktzahl erreicht"
+    Text = "Höchste Schachwertung"
   },
   Task_71809_Name = {
     Text = "1800 Punkte"
   },
   Task_71819_Desc = {
-    Text = "Schließe \"Finale\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss „Finale\" beliebiger Schwierigkeitsgrad"
   },
   Task_71820_Desc = {
-    Text = "Schließe \"Gesicht\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Gesicht\" in beliebigem Modus"
   },
   Task_71821_Desc = {
-    Text = "Vollständig \"Onkel Lange Beine\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Langbeiniger Onkel\" in beliebigem Modus"
   },
   Task_71822_Desc = {
-    Text = "Schließe \"Blick\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss „Blick\" beliebiger Schwierigkeitsgrad"
   },
   Task_71823_Desc = {
-    Text = "Schließe \"Puppen-Spiel\" auf beliebiger Schwierigkeit ab"
+    Text = "Abschluss „Puppenspiel\" beliebiger Schwierigkeitsgrad"
   },
   Task_71824_Desc = {
-    Text = "Clear \"Unvollendetes Skript\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Unvollendetes Drehbuch\" beliebiger Schwierigkeitsgrad"
   },
   Task_71825_Desc = {
-    Text = "Vollständig \"Rosenecke\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss von „Rosenwinkel\" in beliebigem Modus"
   },
   Task_71826_Desc = {
-    Text = "Schließe \"Fische unter dem Kessel\" auf beliebiger Schwierigkeitsstufe ab"
+    Text = "Abschluss von „Fisch im Kessel\" in beliebigem Modus"
   },
   Task_71827_Desc = {
-    Text = "Vollständig \"Geschenk\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Geschenk\" beliebiger Schwierigkeitsgrad"
   },
   Task_71867_Desc = {
     Text = "Besitze 5/6/7/8 Artefakte, erhalte 250/500/750/1000 Punkte."
   },
   Task_71867_Name = {
-    Text = "Realitätskollektion<size=20><color=#747474>Besitze 8 Relikte</color></size>"
+    Text = "Realitätssammlung<size=20><color=#747474>Besitze 8 Schöpfungen</color></size>"
   },
   Task_71868_Desc = {
     Text = "Bei jedem Gebrauch von 1 Mal Muskelgedächtnis sinkt die Untersuchungsbewertung um 20 %."
@@ -20511,79 +20971,79 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Somnambulist<size=20><color=#747474>Bei jedem Gebrauch von Muskelgedächtnis sinkt die Untersuchungsbewertung um 20 %</color></size>"
   },
   Task_71934_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71935_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71936_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71937_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71939_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71940_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71941_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71942_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71943_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71944_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71945_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71946_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71947_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71948_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71949_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71950_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71952_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71953_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71954_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71955_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71977_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71978_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71980_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_71981_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_72038_Name = {
-    Text = "图鲁支线关卡重新通关 - 普通 4"
+    Text = "Reclear Tulu's Subquest on Normal 4 again"
   },
   Task_72039_Desc = {
     Text = "Abschluss von „Blick“ im Wahnsinnsmodus"
@@ -20613,7 +21073,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss von „Gesicht“ im Wahnsinnsmodus"
   },
   Task_72048_Desc = {
-    Text = "Vollständig \"Finale\" auf Wahnsinn-Schwierigkeit"
+    Text = "Abschluss „Finale\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_72049_Desc = {
     Text = "Erinnerungen der Rose · Wahnsinn"
@@ -21783,80 +22243,80 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Verwende “Saugen“, um 1-mal zu gewinnen"
   },
   Task_73584_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_73584_Name = {Text = "10 Siege"},
   Task_73585_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_73585_Name = {Text = "1 Sieg"},
   Task_73586_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_73586_Name = {Text = "6 Siege"},
   Task_73587_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_73587_Name = {Text = "3 Siege"},
   Task_73588_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73588_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73589_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73589_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73590_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73590_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73591_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73591_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73592_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73592_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73593_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73593_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73594_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73594_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73595_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73595_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73596_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73596_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73597_Desc = {
     Text = "Magische Eichel erreicht"
   },
   Task_73597_UnlockCondDesc = {
-    Text = "Entsperren nach dem Abschluss von \"Umkehrung: Der Moment des Umkehrens des Omniversums,\" möchtest du zu \"Umkehrung\" fortfahren?"
+    Text = "Nach Abschluss von „Runde umkehren: Der Moment des umkehrbaren Universums\" freigeschaltet. Möchtest du zu „Runde umkehren\" gehen?"
   },
   Task_73672_Desc = {
     Text = "Erwirb die Urtöchterin bei Erleuchtung 2"
@@ -21868,16 +22328,16 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erwecker Genesis Dore Erleuchten Paket 1 Aktivität"
   },
   Task_73673_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_73674_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_73676_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_73677_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_73679_Desc = {
     Text = "Erwirb die Ursängerin der Blüten bei Erleuchtung 6"
@@ -21932,34 +22392,34 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_73889_Name = {Text = "Ziel"},
   Task_74202_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74203_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74204_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74205_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74206_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74207_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74208_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74210_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74211_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74212_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_74222_Desc = {
     Text = "Abgeschlossen das Wandern „Tag der Krönung“"
@@ -21983,7 +22443,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Leerecho IV"
   },
   Task_74225_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_74225_Desc2 = {
     Text = "Abschluss des Untersuchungsereignisses „Wiederkehr zur Nebelstadt“"
@@ -22010,7 +22470,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Echo der Leere II"
   },
   Task_74228_Desc = {
-    Text = "In der Untersuchung Veranstaltung \"@1@2\" 8 Mal resoniert"
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 8 Mal Resonanz erzeugt"
   },
   Task_74228_Desc2 = {
     Text = "Bei der Untersuchung des Ereignisses „Wiederkehr zur Nebelstadt“ entstand 8-mal Resonanz."
@@ -23251,7 +23711,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "825 Karten mit einem Verteidigungs-Charakter ausspielen"
   },
   Task_75738_Desc = {
-    Text = "Vollständig \"Kopflose Leiche\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Kopfloser Körper\" beliebiger Schwierigkeitsgrad"
   },
   Task_75739_Desc = {
     Text = "Abschluss von „Gehöre dem Meer aus Asche“ in einem beliebigen Modus"
@@ -23266,52 +23726,52 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschließen von „Es und sie“ im beliebigen Modus"
   },
   Task_76237_Desc = {
-    Text = "Abschließen des Sternenkapitels - Kapitel 1, 1-5 auf schwerem Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Sternekapitel – Kapitel 1, 1-5 im Schwierigkeitsgrad „Schwierig“"
   },
   Task_76238_Desc = {
-    Text = "Schlusskapitel “Langer Traum endet“ abgeschlossen"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   Task_76239_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel Kapitel 1, 1-6"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 1-6"
   },
   Task_76240_Desc = {
-    Text = "Abschluss des finalen Kapitels 9-3 in hartem Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale 9-3: Schwierig"
   },
   Task_76241_Desc = {
-    Text = "Abschluss des letzten Kapitels „Langer Traum endet“ im schweren Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“: Schwierig"
   },
   Task_76242_Desc = {
-    Text = "Abschluss des Schlusskapitels „Langer Traum endet“"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“"
   },
   Task_76243_Desc = {
-    Text = "Abschließen des Sternenkapitels Kapitel 1 „Rückkehr in die Nebelstadt“ im schweren Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 1 „Wiederkehr in die Nebelstadt“ im Schwierigkeitsgrad „Schwierig“"
   },
   Task_76244_Desc = {
-    Text = "Durchspielen des Sternenkapitels Kapitel 1 „Rückkehr in die Nebelstadt“ im schweren Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 1 „Wiederkehr in die Nebelstadt“ im Schwierigkeitsgrad „Schwierig“"
   },
   Task_76245_Desc = {
-    Text = "Abschluss des Schlusskapitels 9-4"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale 9-4"
   },
   Task_76246_Desc = {
-    Text = "Sternenkapitel - Kapitel 1, Mission 1-6 abgeschlossen"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 1-6"
   },
   Task_76247_Desc = {
-    Text = "Durchqueren des Sternenkapitels Kapitel 1 „Rückkehr in die Nebelstadt“"
+    Text = "Schließe Sternekapitel 1-14 ab"
   },
   Task_76248_Desc = {
-    Text = "Abschluss des Sternenkapitels – Kapitel 1, 1-5 im Schwierigkeitsgrad „Schwer“"
+    Text = "Abgeschlossen: Sternekapitel – Kapitel 1, 1-5 im Schwierigkeitsgrad „Schwierig“"
   },
   Task_76249_Desc = {
-    Text = "Abschluss des letzten Kapitels „Langer Traum endet“ im schweren Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale „Ende eines langen Traums“: Schwierig"
   },
   Task_76250_Desc = {
-    Text = "Abschluss des finalen Kapitels 9-3 in hartem Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale 9-3: Schwierig"
   },
   Task_76251_Desc = {
-    Text = "Abschluss des Schlusskapitels 9-4"
+    Text = "Abgeschlossen: Vergessenes Kapitel Finale 9-4"
   },
   Task_76252_Desc = {
-    Text = "Durchqueren des Sternenkapitels Kapitel 1 “Wiederkehr in die Nebelstadt“"
+    Text = "Schließe Sternekapitel 1-14 ab"
   },
   Task_76339_Desc = {
     Text = "Abschließen von „Gehöre dem Meer aus Asche“ in einem beliebigen Modus"
@@ -23338,7 +23798,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "150 Gegenstände im „Prächtischer Schatz“-Austausch erhalten"
   },
   Task_76347_Desc = {
-    Text = "Die \"Köpflosen Leiche\" auf Wahnsinn-Schwierigkeit beseitigen"
+    Text = "Abschluss „Kopfloser Körper\" Wahnsinn-Schwierigkeitsgrad"
   },
   Task_76348_Desc = {
     Text = "Abschluss von „Regennachtjagd“ in beliebigem Modus"
@@ -23374,22 +23834,22 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Hexenladen·Abschluss"
   },
   Task_76359_Desc = {
-    Text = "Vollständig \"Kopflose Leiche\" auf beliebiger Schwierigkeit"
+    Text = "Abschluss „Kopfloser Körper\" beliebiger Schwierigkeitsgrad"
   },
   Task_77674_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_77674_Name = {Text = "10 Siege"},
   Task_77675_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_77675_Name = {Text = "1 Sieg"},
   Task_77676_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_77676_Name = {Text = "3 Siege"},
   Task_77677_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_77677_Name = {Text = "6 Siege"},
   Task_78106_Desc = {
@@ -24002,10 +24462,10 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Castor erreicht die Affinität von Stufe 10"
   },
   Task_78366_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78367_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78368_Desc = {
     Text = "Erwirb den Shatan-Vogel bei Erleuchtungsstufe 6"
@@ -24062,13 +24522,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erwecker Pollux Erleuchten Paket 2 Aktivität"
   },
   Task_78375_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78379_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78380_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78382_Desc = {
     Text = "Erwachen 6 beim Erwerb von Arachne"
@@ -24089,34 +24549,34 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität@ErweckerArachneErwachenGeschenkpaket2Aktivität"
   },
   Task_78384_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78385_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78390_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78391_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78394_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78395_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78396_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78397_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78400_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78401_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78402_Desc = {
     Text = "Erwirb Pickman bei Erleuchtung 6"
@@ -24155,37 +24615,37 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erweckungswesen Kastor Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_78409_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78415_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78416_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78418_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78419_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78421_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78423_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78424_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78426_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78429_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78430_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78431_Desc = {
     Text = "Erhalte Carab bei Erleuchtung 2"
@@ -24206,10 +24666,10 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erweckungswesen Karabu Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_78435_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78436_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78437_Desc = {
     Text = "Erwirb Aforgamon bei Erleuchtung Stufe 2"
@@ -24230,7 +24690,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erwecker Clementine Erleuchten Paket 2 Aktivität"
   },
   Task_78440_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78441_Desc = {
     Text = "Erwirb Clementine bei Erleuchtungsstufe 6"
@@ -24242,16 +24702,16 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erwecker Clementine Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_78446_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78447_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78449_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78450_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78451_Desc = {
     Text = "Erhalte Schwarzer Pharao bei Erleuchtung 2"
@@ -24263,22 +24723,22 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erweckungswesen Schwarzer Pharao Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_78453_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78458_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78459_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78460_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78466_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78468_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78470_Desc = {
     Text = "Erwirb den Schwarzen Pharao bei Erleuchtung 6"
@@ -24308,13 +24768,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erwecker Lantigos Erleuchten Paket 2 Aktivität"
   },
   Task_78481_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78483_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78484_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78485_Desc = {
     Text = "Erwirb Geier bei Erleuchtung 2"
@@ -24344,16 +24804,16 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erwecker Aforgamon Erleuchten Paket 2 Aktivität"
   },
   Task_78488_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78489_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78492_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78493_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78495_Desc = {
     Text = "Erwirb die Kupferspange bei Erleuchtungsstufe 6"
@@ -24365,28 +24825,31 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erwecker Kupfersang Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_78496_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78497_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78499_Desc = {
+    Text = "Erwirb Kupferspange bei Erleuchtung Stufe 2"
+  },
+  Task_78499_Name = {
     Text = "Erwirb Kupferspange bei Erleuchtung Stufe 2"
   },
   Task_78499_UnlockCondDesc = {
     Text = "Aktivität @Erweckungswesen Kupfersang Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_78573_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78574_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78576_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78577_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78599_Desc = {
     Text = "Im Finalkampf innerhalb von 13 Runden gewinnen"
@@ -24436,44 +24899,11 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   Task_78730_Desc = {
     Text = "Dunkle Flüsterinsekten IV"
   },
-  Task_78740_Desc = {
-    Text = "Erwirb „Genesis, Herr des Schlafes“ bei Erleuchtung Stufe 6"
-  },
-  Task_78740_Name = {
-    Text = "Erwirb 'Genesis, Herr des Schlafes' bei Erleuchtung 6"
-  },
-  Task_78740_UnlockCondDesc = {
-    Text = "Aktivität @Erwecker Genesis Schlafender Tyrann Erleuchten Paket 2 Aktivität"
-  },
-  Task_78741_Desc = {
-    Text = "Genesis, Herr des Schlafes, erreicht Affinitätsstufe 10"
-  },
-  Task_78742_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_78743_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_78745_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_78746_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
-  },
-  Task_78748_Desc = {
-    Text = "Erwirb 'Genesis, Herr des Schlafes' bei Erleuchtung 2"
-  },
-  Task_78748_Name = {
-    Text = "Erwirb 'Genesis, Herr des Schlafes' bei Erleuchtung 2"
-  },
-  Task_78748_UnlockCondDesc = {
-    Text = "Aktivität @Erwecker Genesis Schlafender Tyrann Erleuchten Paket 2 Aktivität"
-  },
   Task_78763_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78764_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78766_Desc = {
     Text = "Erwirb die Genesis-Tiefseedame bei Erleuchtungsstufe 2"
@@ -24497,76 +24927,76 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Ursängerin der Tiefsee erreicht Affinität Stufe 10"
   },
   Task_78769_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_78770_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_79259_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79259_Name = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79283_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79283_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79284_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79284_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79285_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79285_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79286_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79286_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79287_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79287_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79288_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79288_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79289_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79289_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79290_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79290_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79291_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79291_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79292_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_79292_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_79304_Desc = {
     Text = "Verwende “Reines Weiß beim ersten Treffen“, um einen Sieg zu erringen"
@@ -24920,76 +25350,76 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_80220_Name = {Text = "Ziel"},
   Task_80221_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80221_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80222_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80222_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80223_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80223_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80224_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80224_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80225_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80225_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80226_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80226_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80227_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80227_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80228_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80228_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80229_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80229_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80230_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80230_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80231_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80231_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80232_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_80232_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_80233_Desc = {
     Text = "Bestätige „Ramona“"
@@ -25026,13 +25456,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_80241_Name = {Text = "Ziel"},
   Task_80286_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel Kapitel 2 Mission 2-9"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 2, 2-9"
   },
   Task_80287_Desc = {
-    Text = "Abschließen des Sternenkapitels, Kapitel 2-6, auf schwerem Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Sternekapitel, Kapitel 2, 2-6, Schwierigkeitsgrad: Schwierig"
   },
   Task_80288_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_80288_Desc2 = {
     Text = "Abschluss des Untersuchungsereignisses „Verwandlung“"
@@ -25047,19 +25477,19 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Höre das Summen des Universums·hart"
   },
   Task_80290_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80291_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80292_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel Kapitel 2 „Verwandlung“"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   Task_80293_Desc = {
-    Text = "Abschließen von Kapitel 2 „Verwandlung“ des Sternenkapitels im Schwierigkeitsgrad „Schwer“"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 2 „Metamorphose“ im Schwierigkeitsgrad „Schwierig“"
   },
   Task_80294_Desc = {
-    Text = "Abschluss des Sternenkapitels, Kapitel 2, 2-6, Schwierigkeitsgrad: Schwer"
+    Text = "Abgeschlossen: Sternekapitel, Kapitel 2, 2-6, Schwierigkeitsgrad: Schwierig"
   },
   Task_80295_Desc = {
     Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 9 Mal Resonanz erzeugt"
@@ -25089,10 +25519,10 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Echo der Veränderung"
   },
   Task_80298_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel Kapitel 2, 2-9"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 2, 2-9"
   },
   Task_80299_Desc = {
-    Text = "Resonieren Sie 11 Mal im Untersuchungsereignis \"@1@2\""
+    Text = "Bei der Ermittlung des Ereignisses„@1@2\" wurde 11 Mal Resonanz erzeugt"
   },
   Task_80299_Desc2 = {
     Text = "Bei der Untersuchung des Ereignisses „Verwandlung“ entstand 11-mal Resonanz"
@@ -25101,52 +25531,52 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Echo der Umwandlung IV"
   },
   Task_80300_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80301_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel Kapitel 2 „Verwandlung“"
+    Text = "Schließe Sternekapitel 2-18 ab"
   },
   Task_80302_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80303_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80304_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80305_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80306_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80307_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80309_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_80310_Desc = {
-    Text = "Abschließen des Sternenkapitels Kapitel 2 „Verwandlung“ im Schwierigkeitsgrad „Schwer“"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 2 „Metamorphose“ im Schwierigkeitsgrad „Schwierig“"
   },
   Task_80419_Name = {
     Text = "Sternenkapitel 2_18 erneut abgeschlossen"
   },
   Task_80433_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_80433_Name = {Text = "10 Siege"},
   Task_80434_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_80434_Name = {Text = "6 Siege"},
   Task_80435_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_80435_Name = {Text = "3 Siege"},
   Task_80436_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_80436_Name = {Text = "1 Sieg"},
   Task_80993_Desc = {
@@ -25177,7 +25607,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Reinigungswerkzeug erreicht"
   },
   Task_81000_Desc = {
-    Text = "Kumulativer Login für 6 Tage"
+    Text = "Gesamte Anmeldung 6 Tage"
   },
   Task_81001_Desc = {
     Text = "Einmaliger Abschluss einer beliebigen Ermittlungsoperation"
@@ -25186,7 +25616,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Erinnerungsstaub entfernen"
   },
   Task_81002_Desc = {
-    Text = "Logge dich an insgesamt 3 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 3 Tage"
   },
   Task_81003_Desc = {
     Text = "Reinigungswerkzeug erreicht"
@@ -25207,22 +25637,22 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Dimensionsdesinfektion"
   },
   Task_81008_Desc = {
-    Text = "Logge dich an insgesamt 5 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 5 Tage"
   },
   Task_81009_Desc = {
-    Text = "Logge dich insgesamt 7 Tage lang ein"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_81010_Desc = {
     Text = "Reinigungswerkzeug erreicht"
   },
   Task_81011_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_81012_Desc = {
-    Text = "Logge dich insgesamt 4 Tage lang ein"
+    Text = "Gesamte Anmeldung 4 Tage"
   },
   Task_81013_Desc = {
-    Text = "Logge dich insgesamt 2 Tage lang ein"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_81014_Desc = {
     Text = "Reinigungswerkzeug erreicht"
@@ -25372,40 +25802,40 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Höre das Brummen des Universums · Verstecken"
   },
   Task_81772_Name = {
-    Text = "Besiege BOSS 1 N-mal"
+    Text = "Defeat BOSS1 N times"
   },
   Task_81773_Name = {
-    Text = "Besiege BOSS 7 N-mal"
+    Text = "Defeat BOSS7 N times"
   },
   Task_81774_Name = {
-    Text = "Besiege alle Bosse"
+    Text = "Töte alle BOSSE"
   },
   Task_81775_Name = {
-    Text = "Besiege BOSS 3 N-mal"
+    Text = "Defeat BOSS3 N times"
   },
   Task_81776_Name = {
-    Text = "Besiege BOSS 2 N-mal"
+    Text = "Defeat BOSS2 N times"
   },
   Task_81777_Name = {
-    Text = "Besiege BOSS 6 N-mal"
+    Text = "Defeat BOSS6 N times"
   },
   Task_81778_Name = {
-    Text = "Besiege BOSS 4 N-mal"
+    Text = "Defeat BOSS4 N times"
   },
   Task_81779_Name = {
-    Text = "Besiege BOSS 5 Mal"
+    Text = "Defeat BOSS5 N times"
   },
   Task_84111_Name = {
     Text = "Neu abgeschlossene Nebenmissionen von Kupferspange - Normal 4"
   },
   Task_84143_Desc = {
-    Text = "Kumulativer Login für 2 Tage"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_84144_Desc = {
     Text = "Gesamte Anmeldung 3 Tage"
   },
   Task_84145_Desc = {
-    Text = "Kumulativer Login für 2 Tage"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_84146_Desc = {
     Text = "Gesamte Anmeldung 5 Tage"
@@ -25414,7 +25844,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Gesamte Anmeldung 8 Tage"
   },
   Task_84148_Desc = {
-    Text = "Kumulativer Login für 2 Tage"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_84149_Desc = {
     Text = "Gesamte Anmeldung 5 Tage"
@@ -25441,7 +25871,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Gesamte Anmeldung 6 Tage"
   },
   Task_84157_Desc = {
-    Text = "Kumulativer Login für 2 Tage"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_84158_Desc = {
     Text = "Gesamte Anmeldung 4 Tage"
@@ -25453,7 +25883,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_84161_Desc = {
-    Text = "7-tägiger kumulativer Login"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_84162_Desc = {
     Text = "Gesamte Anmeldung 5 Tage"
@@ -25468,7 +25898,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Gesamte Anmeldung 8 Tage"
   },
   Task_84166_Desc = {
-    Text = "7-tägiger kumulativer Login"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_84167_Desc = {
     Text = "Gesamte Anmeldung 4 Tage"
@@ -25489,23 +25919,23 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "3 Tage lang täglich angemeldet"
   },
   Task_84323_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_84323_Name = {Text = "3 Siege"},
   Task_84324_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_84324_Name = {Text = "6 Siege"},
   Task_84325_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_84325_Name = {Text = "1 Sieg"},
   Task_84326_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_84326_Name = {Text = "10 Siege"},
   Task_84349_Desc = {
-    Text = "Schließe das Bewusstseinswandern \"Die letzte Navigation\" ab"
+    Text = "Abgeschlossen: Bewusstseinsdrift „Letzte Steuerung“"
   },
   Task_84349_Name = {
     Text = "Sterne und die Führung des Abgrunds"
@@ -25613,52 +26043,52 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss „Narren“ beliebiger Schwierigkeitsgrad"
   },
   Task_89577_Desc = {
-    Text = "Kumulativer Login: 12 Tage"
+    Text = "Gesamte Anmeldung 12 Tage"
   },
   Task_89578_Desc = {
-    Text = "Logge dich insgesamt 15 Tage lang ein"
+    Text = "Gesamte Anmeldung 15 Tage"
   },
   Task_89579_Desc = {
-    Text = "Logge dich insgesamt 2 Tage lang ein"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_89580_Desc = {
-    Text = "Logge dich insgesamt 10 Tage lang ein"
+    Text = "Gesamte Anmeldung 10 Tage"
   },
   Task_89581_Desc = {
-    Text = "Kumulativer Login: 11 Tage"
+    Text = "Gesamte Anmeldung 11 Tage"
   },
   Task_89582_Desc = {
-    Text = "Logge dich an insgesamt 3 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 3 Tage"
   },
   Task_89583_Desc = {
-    Text = "Kumulativer Login für 6 Tage"
+    Text = "Gesamte Anmeldung 6 Tage"
   },
   Task_89584_Desc = {
-    Text = "Insgesamt 16 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 16 Tage"
   },
   Task_89585_Desc = {
-    Text = "Logge dich insgesamt 4 Tage lang ein"
+    Text = "Gesamte Anmeldung 4 Tage"
   },
   Task_89586_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_89587_Desc = {
-    Text = "Logge dich insgesamt 7 Tage lang ein"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_89588_Desc = {
-    Text = "14-tägliche kumulierte Anmeldung"
+    Text = "Gesamte Anmeldung 14 Tage"
   },
   Task_89589_Desc = {
-    Text = "Logge dich insgesamt 8 Tage lang ein"
+    Text = "Gesamte Anmeldung 8 Tage"
   },
   Task_89590_Desc = {
-    Text = "Logge dich an insgesamt 5 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 5 Tage"
   },
   Task_89591_Desc = {
-    Text = "Kumulativer Login: 13 Tage"
+    Text = "Gesamte Anmeldung 13 Tage"
   },
   Task_89592_Desc = {
-    Text = "Insgesamt 9 Tage eingeloggt"
+    Text = "Gesamte Anmeldung 9 Tage"
   },
   Task_89844_Desc = {
     Text = "Erste Schicksalsbahn-Bindungserweckung({s1}/1)"
@@ -25679,19 +26109,19 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aufgabe abschließen und Phantasma-Robe-Zeichnungs-Gutschein erhalten"
   },
   Task_90036_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_90036_Name = {Text = "6 Siege"},
   Task_90037_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_90037_Name = {Text = "3 Siege"},
   Task_90038_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_90038_Name = {Text = "10 Siege"},
   Task_90039_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_90039_Name = {Text = "1 Sieg"},
   Task_90495_Desc = {
@@ -25706,14 +26136,8 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   Task_90867_Desc = {
     Text = "Tausend Wünsche I"
   },
-  Task_90868_Desc = {
-    Text = "Vorübergehender Text · Frei"
-  },
   Task_90869_Desc = {
     Text = "Schädelhofklage VII"
-  },
-  Task_90870_Desc = {
-    Text = "Vorübergehender Text IV"
   },
   Task_90871_Desc = {
     Text = "Konjugierte Schicksale III"
@@ -25726,9 +26150,6 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_90874_Desc = {
     Text = "Vorübergehender Text VI"
-  },
-  Task_90875_Desc = {
-    Text = "Vorübergehender Text I"
   },
   Task_90876_Desc = {
     Text = "Vorübergehender Text · Kostenlos"
@@ -25751,17 +26172,8 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   Task_90882_Desc = {
     Text = "Konjugierte SchicksaleII"
   },
-  Task_90883_Desc = {
-    Text = "Vorübergehender Text V"
-  },
   Task_90884_Desc = {
     Text = "Schädelhofklage V"
-  },
-  Task_90885_Desc = {
-    Text = "Vorübergehender Text VI"
-  },
-  Task_90886_Desc = {
-    Text = "Vorübergehender Text VII"
   },
   Task_90887_Desc = {
     Text = "Konjugierter Lebensweg VI"
@@ -25783,9 +26195,6 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_90893_Desc = {
     Text = "Vorübergehender Text II"
-  },
-  Task_90894_Desc = {
-    Text = "Vorübergehender Text III"
   },
   Task_90895_Desc = {
     Text = "Konjugierter Lebensweg VII"
@@ -25816,9 +26225,6 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_90904_Desc = {
     Text = "Tausend Wünsche VII"
-  },
-  Task_90905_Desc = {
-    Text = "Vorübergehender Text II"
   },
   Task_91028_Desc = {
     Text = "Abschließen von „Kriegerkranz“ im Wahnsinnsmodus"
@@ -25933,34 +26339,34 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_91335_Name = {Text = "Ziel"},
   Task_91336_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91336_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91337_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91337_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91338_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91338_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91339_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91339_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91340_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91340_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91341_Desc = {
     Text = "Zerstöre Pickmans «Werk»"
@@ -25975,55 +26381,55 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
   },
   Task_91343_Name = {Text = "Ziel"},
   Task_91344_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91344_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91345_Desc = {
     Text = "Besiege den Auflöser"
   },
   Task_91345_Name = {Text = "Ziel"},
   Task_91346_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91346_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91347_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91347_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91348_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91348_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91349_Desc = {
     Text = "Goliath vertreiben und den magischen Kreis zerstören"
   },
   Task_91349_Name = {Text = "Ziel"},
   Task_91350_Desc = {
-    Text = "Vollständig ohne das Auslösen von Notfall-Gnosis"
+    Text = "Kein Notfallwissen aktiviert"
   },
   Task_91350_Name = {
-    Text = "Perfekter Pass"
+    Text = "Perfekt bestanden"
   },
   Task_91351_Desc = {
     Text = "Besiege Butler Frank"
   },
   Task_91351_Name = {Text = "Ziel"},
   Task_91357_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91358_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel, Kapitel 3, 3-5"
+    Text = "Clear Astral Reign Chapter 3-5"
   },
   Task_91359_Desc = {
-    Text = "Vollständig das Ermittlungsereignis \"@1@2\""
+    Text = "Abschluss des Untersuchungsereignisses „@1@2\""
   },
   Task_91359_Desc2 = {
     Text = "Abschluss des Untersuchungsereignisses „Vollschmaus“"
@@ -26032,13 +26438,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Gemeinsames Mahl von Knochen und Seele"
   },
   Task_91360_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91361_Desc = {
-    Text = "Abschluss des Sternenkapitels, Kapitel 3, 3-5, Schwierigkeitsgrad: Schwer"
+    Text = "Clear Astral Reign Chapter 3 Stage 3-5: Hard"
   },
   Task_91362_Desc = {
-    Text = "Abschließen des Sternenkapitels Kapitel 3 „Vollkost“ im schweren Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“ im Schwierigkeitsgrad „Schwierig“"
   },
   Task_91363_Desc = {
     Text = "Abschluss des Untersuchungsereignisses „Vollschmaus“ in hartem Schwierigkeitsgrad"
@@ -26047,58 +26453,58 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Gemeinsames Mahl aus Knochen und Geist · Schwierigkeitsgrad"
   },
   Task_91364_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91365_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel Kapitel 3 „Sättigendes Mahl“"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“"
   },
   Task_91366_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91367_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91368_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91370_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91371_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91372_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91373_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_91379_Desc = {
-    Text = "Durchspielung des Sternenkapitels Kapitel 3, Abschnitt 2-5 im Schwierigkeitsgrad „Schwer“"
+    Text = "Clear Astral Reign Chapter 3 Stage 3-5: Hard"
   },
   Task_91380_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel 3, 2-5"
+    Text = "Clear Astral Reign Chapter 3-5"
   },
   Task_91381_Desc = {
-    Text = "Durchspielung des Sternenkapitels Kapitel 3 „Sättigung“ im schweren Schwierigkeitsgrad"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“ im Schwierigkeitsgrad „Schwierig“"
   },
   Task_91382_Desc = {
-    Text = "Abgeschlossen: Sternenkapitel Kapitel 3 “Sättigendes Mahl“"
+    Text = "Abgeschlossen: Sternekapitel Kapitel 3 „Satisfaction“"
   },
   Task_91436_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_91436_Name = {Text = "1 Sieg"},
   Task_91437_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_91437_Name = {Text = "3 Siege"},
   Task_91438_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_91438_Name = {Text = "6 Siege"},
   Task_91439_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_91439_Name = {Text = "10 Siege"},
   Task_91720_Desc = {
@@ -26174,13 +26580,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "ReichsbeherrschungⅩ"
   },
   Task_94497_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_94497_Name = {
     Text = "ReichsbeherrschungⅩ"
   },
   Task_94498_Desc = {
-    Text = "Vollständig alle Aufgaben in diesem Kapitel, um Belohnungen zu erhalten."
+    Text = "Nach Abschluss aller Aufgaben dieses Kapitels abholen"
   },
   Task_94498_Name = {
     Text = "ReichsbeherrschungⅨ"
@@ -26210,10 +26616,10 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "1.800 Menophin-Punkte verbrauchen"
   },
   Task_94863_Desc = {
-    Text = "Kumulativ 100 Mal erwacht"
+    Text = "Insgesamt 100× geweckt"
   },
   Task_94865_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_94867_Desc = {
     Text = "Katastrophentrainingswert in der Schmelzkatastrophen-Zone erreicht 100"
@@ -26228,10 +26634,10 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "1.800 Menophin-Punkte verbrauchen"
   },
   Task_94877_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_94882_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_94885_Desc = {
     Text = "2 Wochen wöchentliche Prüfungen abschließen"
@@ -26240,19 +26646,19 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Schließe den Probier-Checkpunkt von Kätigula 1-mal ab"
   },
   Task_94888_Desc = {
-    Text = "Verwende Unterstützung 3 Mal"
+    Text = "Verwende 3 Unterstützungsaktionen"
   },
   Task_94891_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_94895_Desc = {
     Text = "Katastrophentrainingswert 100 erreicht"
   },
   Task_94898_Desc = {
-    Text = "Kumulativ 100 Mal erwacht"
+    Text = "Insgesamt 100× geweckt"
   },
   Task_94901_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_95192_Desc = {
     Text = "Abschluss von „Sonne der Erdoberfläche“ im Wahnsinnsmodus"
@@ -26401,19 +26807,19 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss von „Blühendes Gedicht“ im Wahnsinnsmodus"
   },
   Task_95543_Desc = {
-    Text = "Vollständig \"Die erste Rose\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Erste Rose\" beliebiger Schwierigkeitsgrad"
   },
   Task_95544_Desc = {
-    Text = "Clear \"Händchenhalten\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Hand in Hand\" beliebiger Schwierigkeitsgrad"
   },
   Task_95545_Desc = {
-    Text = "Vollständig \"Das Gedicht der Blüte\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Blühende Verse\" beliebiger Schwierigkeitsgrad"
   },
   Task_95546_Desc = {
-    Text = "\"Ashes\" auf jeder Schwierigkeit erfolgreich abschließen"
+    Text = "Abschluss „Asche\" beliebiger Schwierigkeitsgrad"
   },
   Task_95547_Desc = {
-    Text = "Clear \"Königreich in Miniatur\" auf beliebigem Schwierigkeitsgrad"
+    Text = "Abschluss „Kleines Königreich\" beliebiger Schwierigkeitsgrad"
   },
   Task_95830_Desc = {
     Text = "Verzehrendes Seelenmahl·Reich"
@@ -26443,10 +26849,10 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Aktivität @Erwecker Dulsay Erleuchtungs-Geschenkpaket 2 Aktivität"
   },
   Task_95837_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_95838_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_95839_Desc = {
     Text = "Abschluss von „Sarg öffnen“ in beliebigem Modus"
@@ -26524,38 +26930,38 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker zweimal im „Seelenfresser-Mahl“ gewinnen"
   },
   Task_95865_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_95866_UnlockCondDesc = {
-    Text = "Bitte fordere das vorherige Geschenkpaket an."
+    Text = "Bitte hole zuerst das vorherige Paket"
   },
   Task_96333_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_96333_Name = {Text = "10 Siege"},
   Task_96334_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_96334_Name = {Text = "3 Siege"},
   Task_96335_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_96335_Name = {Text = "6 Siege"},
   Task_96336_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_96336_Name = {Text = "1 Sieg"},
   Task_96618_Desc = {
-    Text = "Austausch 3 Mal mit Goldcoupon im Laden"
+    Text = "Verwende im Laden 3 Mal Goldgutscheine"
   },
   Task_96619_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_96620_Desc = {
     Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
   },
   Task_96621_Desc = {
-    Text = "Schließe die „24“ Chaos-Prüfung 1 Mal ab"
+    Text = "Schließe 1 Mal das „24\" Chaos-Demo-Level ab"
   },
   Task_96622_Desc = {
     Text = "Schließe alle wöchentlichen Prüfungsaufgaben für 2 Wochen ab"
@@ -26564,10 +26970,10 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_96624_Desc = {
-    Text = "Logge dich insgesamt 15 Tage lang ein"
+    Text = "Gesamte Anmeldung 15 Tage"
   },
   Task_96625_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_96626_Desc = {
     Text = "Katastrophentrainingswert 100 in der Schmelzkatastrophen-Zone erreicht"
@@ -26579,19 +26985,19 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Verbrauche 1800 Menophin-Punkte"
   },
   Task_96629_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_96630_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_96631_Desc = {
-    Text = "Austausch 3 Mal mit Goldcoupon im Laden"
+    Text = "Verwende im Laden 3 Mal Goldgutscheine"
   },
   Task_96632_Desc = {
     Text = "Verbrauche 1800 Menophin-Punkte"
   },
   Task_96633_Desc = {
-    Text = "Schließe die „24“ Chaos-Prüfung 1 Mal ab"
+    Text = "Schließe 1 Mal das „24\" Chaos-Demo-Level ab"
   },
   Task_96840_Desc = {
     Text = "Traumlandschaft-Karte·Abschluss"
@@ -26696,13 +27102,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Überdimensionalen Grenzgebiet-Erwecker im “Fremde Welt - Rollbild“ 1 Mal gewinnen"
   },
   Task_97192_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_97193_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_97194_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_97195_Desc = {
     Text = "1x Durschein-Demo-Level durchspielen"
@@ -26732,7 +27138,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "1x Durschein-Demo-Level abschließen"
   },
   Task_97243_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_97244_Desc = {
     Text = "2 Wochen lang wöchentliche Prüfungen abschließen"
@@ -26801,7 +27207,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss von “Vorübergehender Text“ in beliebiger Schwierigkeit"
   },
   Task_97678_Desc = {
-    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Temporärer Text“ einmal gewinnen"
+    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Schöpfung sieben Tage“ einmal gewinnen"
   },
   Task_97679_Desc = {
     Text = "Alle Erfolge von „Vorübergehender Text · Abschlossen“ abschließen"
@@ -26825,10 +27231,10 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss «Vorübergehender Text» Wahnsinn-Schwierigkeitsgrad"
   },
   Task_97686_Desc = {
-    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im “Temporärer Text“ einmal gewinnen"
+    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im “Schöpfung sieben Tage“ einmal gewinnen"
   },
   Task_97687_Desc = {
-    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Temporärer Text“ einmal gewinnen"
+    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Schöpfung sieben Tage“ einmal gewinnen"
   },
   Task_97688_Desc = {
     Text = "Absolvieren von „Vorübergehender Text“ im Wahnsinnsmodus"
@@ -26837,25 +27243,25 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Absolvieren von „Vorübergehender Text“ in beliebiger Schwierigkeit"
   },
   Task_97690_Desc = {
-    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im “Temporärer Text“ zweimal gewinnen"
+    Text = "Mit einem Überdimensionales Grenzgebiet-Erwecker im “Schöpfung sieben Tage“ zweimal gewinnen"
   },
   Task_97691_Desc = {
     Text = "Abschließen von “Vorübergehender Text“ in beliebiger Schwierigkeit"
   },
   Task_97692_Desc = {
-    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Temporärer Text“ 1 Mal gewinnen"
+    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im „Schöpfung sieben Tage“ 1 Mal gewinnen"
   },
   Task_97693_Desc = {
     Text = "Beliebige Schwierigkeit von “Vorübergehender Text“ abschließen"
   },
   Task_97694_Desc = {
-    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Temporärer Text“ zweimal gewinnen"
+    Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Schöpfung sieben Tage“ zweimal gewinnen"
   },
   Task_97695_Desc = {
     Text = "Abschluss von “Vorübergehender Text“ in beliebiger Schwierigkeit"
   },
   Task_97696_Desc = {
-    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im „Temporärer Text“ 2-mal gewinnen"
+    Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im „Schöpfung sieben Tage“ 2-mal gewinnen"
   },
   Task_97697_Desc = {
     Text = "Abschluss des „Vorübergehenden Textes“ im Wahnsinn-Schwierigkeitsgrad"
@@ -26870,7 +27276,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Vorübergehender Text · Bereich"
   },
   Task_97701_Desc = {
-    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Temporärer Text“ zweimal gewinnen"
+    Text = "Mit einem Tiefsee-Grenzgebiet-Erwecker im “Schöpfung sieben Tage“ zweimal gewinnen"
   },
   Task_97702_Desc = {
     Text = "Beliebige Schwierigkeit von “Vorübergehender Text“ abschließen"
@@ -26888,10 +27294,10 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Neue Dinge im Sonnenlicht“ einmal gewinnen"
   },
   Task_97856_Desc = {
-    Text = "Kumulativer Login für 6 Tage"
+    Text = "Gesamte Anmeldung 6 Tage"
   },
   Task_97857_Desc = {
-    Text = "Logge dich insgesamt 4 Tage lang ein"
+    Text = "Gesamte Anmeldung 4 Tage"
   },
   Task_97858_Desc = {
     Text = "Abschluss von “Poesie Garten“ im Wahnsinnsmodus"
@@ -26900,7 +27306,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss der Traumlandschaft “Leb wohl, Niemandsland“"
   },
   Task_97860_Desc = {
-    Text = "Logge dich an insgesamt 3 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 3 Tage"
   },
   Task_97861_Desc = {
     Text = "Alle Erfolge von “Neue Dinge unter der Sonne – Durchspielen“ abschließen"
@@ -26945,13 +27351,13 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Fleisch-Grenzgebiet-Erwecker im “Neues unter Sonnenlicht“ zweimal gewinnen"
   },
   Task_97875_Desc = {
-    Text = "Logge dich an insgesamt 5 aufeinander folgenden Tagen ein"
+    Text = "Gesamte Anmeldung 5 Tage"
   },
   Task_97876_Desc = {
     Text = "Abschluss “Wiederbesuch“ beliebiger Schwierigkeitsgrad"
   },
   Task_97877_Desc = {
-    Text = "Logge dich insgesamt 7 Tage lang ein"
+    Text = "Gesamte Anmeldung 7 Tage"
   },
   Task_97878_Desc = {
     Text = "Abschluss von “Mechanischer Traum“ im Wahnsinnsmodus"
@@ -26960,7 +27366,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Abschluss von “Konfrontation mit der Dunkelheit“ in beliebigem Modus"
   },
   Task_97880_Desc = {
-    Text = "Logge dich insgesamt 2 Tage lang ein"
+    Text = "Gesamte Anmeldung 2 Tage"
   },
   Task_97881_Desc = {
     Text = "Abschluss von “Perfekte Märchen“ in beliebiger Schwierigkeit"
@@ -26972,7 +27378,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Mit einem Chaos-Grenzgebiet-Erwecker im “Neue Dinge im Sonnenlicht“ einmal gewinnen"
   },
   Task_97884_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_97885_Desc = {
     Text = "Neuigkeiten im Sonnenlicht·Wahnsinn"
@@ -27002,28 +27408,28 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Insgesamt 100-mal geweckt"
   },
   Task_97955_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_97956_Desc = {
     Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_97957_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_97958_Desc = {
     Text = "20 Aufträge abgeschlossen"
   },
   Task_97959_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_97960_Desc = {
-    Text = "3-mal tägliches Training abschließen"
+    Text = "Verbrauche 1.500 Menophin"
   },
   Task_97961_Desc = {
-    Text = "Kumulative Ausgaben von 500 000 Goldene Rose"
+    Text = "Insgesamt 100 000 Rosen-Scrip sammeln"
   },
   Task_97962_Desc = {
-    Text = "Vollständig 20 Aufgaben"
+    Text = "20-mal Senden abschließen"
   },
   Task_97963_Desc = {
     Text = "2 Wochen lang wöchentliche Prüfungen abschließen"
@@ -27032,31 +27438,31 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "2 wöchentliche Prüfungen abschließen"
   },
   Task_97965_Desc = {
-    Text = "Kumulative Ausgaben von 500.000 Goldene Rose"
+    Text = "Insgesamt 100 000 Rosen-Scrip sammeln"
   },
   Task_97966_Desc = {
     Text = "1 Mal Transzendente Existenz abschließen"
   },
   Task_97967_Desc = {
-    Text = "Kumulative Anmeldung für 1 Tag"
+    Text = "Gesamte Anmeldung 1 Tag"
   },
   Task_98151_Desc = {
     Text = "Vorübergehender Text · Zeitlich begrenzt exklusiv"
   },
   Task_98347_Desc = {
-    Text = "Erziele 10 Siege in dieser Saiso"
+    Text = "In dieser Saison 10 Siege erreichen"
   },
   Task_98347_Name = {Text = "10 Siege"},
   Task_98348_Desc = {
-    Text = "Erziele insgesamt 3 Siege in dieser Saiso"
+    Text = "In dieser Saison 3 Siege erreichen"
   },
   Task_98348_Name = {Text = "3 Siege"},
   Task_98349_Desc = {
-    Text = "Erziele insgesamt 6 Siege in dieser Saiso"
+    Text = "In dieser Saison 6 Siege erreichen"
   },
   Task_98349_Name = {Text = "6 Siege"},
   Task_98350_Desc = {
-    Text = "Erziele 1 Sieg in dieser Saiso"
+    Text = "In dieser Saison 1 Sieg erreichen"
   },
   Task_98350_Name = {Text = "1 Sieg"},
   Task_98505_Desc = {
@@ -27066,7 +27472,7 @@ Was ist die Wahrheit? Sie werden es dir sagen.]]
     Text = "Tag des zerbrochenen Glücks"
   },
   Task_98700_Desc = {
-    Text = "Logge dich insgesamt 15 Tage lang ein"
+    Text = "Gesamte Anmeldung 15 Tage"
   },
   Task_98701_Desc = {
     Text = "Schließe alle wöchentlichen Prüfungsaufgaben für 2 Wochen ab"

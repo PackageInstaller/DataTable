@@ -10,8 +10,7 @@ function AwakerMessageListPanel:OnBind(binder)
   binder:BindButtonClick(self.ui.UI_Common_Btn_Back1, System.fn(self, self.Close))
   binder:BindButtonClick(self.ui.Btn_Dialogs, System.fn(self, self.OnBtnConfirm))
   binder:BindToVisible(self.ui.Btn_Dialogs, function()
-    do return end
-    return AwakerChatDataUtils.IsHaveCompletedDialogs, nil
+    return AwakerChatDataUtils.IsHaveCompletedDialogs()
   end)
   self:CreateMessageTable()
   self:RefreshMessage()

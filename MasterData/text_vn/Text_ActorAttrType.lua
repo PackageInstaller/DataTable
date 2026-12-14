@@ -42,7 +42,7 @@ local Text_ActorAttrType = readonly({
     Text = "Điều chỉnh phần trăm lá chắn chịu"
   },
   ActorAttrType_18112_AttributeUpText = {
-    Text = "Phòng thủ+{ s1 }"
+    Text = "Phòng thủ+{s1}"
   },
   ActorAttrType_18112_Text = {
     Text = "Phòng thủ tăng cường"
@@ -292,7 +292,7 @@ local Text_ActorAttrType = readonly({
     Text = "Sửa chữa giá trị cố định của thương"
   },
   ActorAttrType_18159_AttributeUpText = {
-    Text = "Tỷ lệ chí mạng+{s1 }"
+    Text = "Tỷ lệ chí mạng+{s1}"
   },
   ActorAttrType_18159_Text = {
     Text = "Tỉ lệ chí mạng"
@@ -325,7 +325,7 @@ local Text_ActorAttrType = readonly({
     Text = "Điều chỉnh phần trăm tăng sát thương"
   },
   ActorAttrType_18167_AttributeUpText = {
-    Text = "Phòng thủ+{ s1 }"
+    Text = "Phòng thủ+{s1}"
   },
   ActorAttrType_18167_Text = {
     Text = "phòng thủ"

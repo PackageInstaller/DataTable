@@ -116,8 +116,7 @@ function FreeChoiceChestPanel:OnBind(binder)
         end
       end, title, desc)
     end, nil, function()
-      do return LT.Text end
-      return LT.Text, "CommonReceive"
+      return LT.Text("CommonReceive")
     end)
   end
 end

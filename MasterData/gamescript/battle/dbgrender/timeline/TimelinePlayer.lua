@@ -46,6 +46,13 @@ end
 
 function TimelinePlayer:Play(config)
   Logger.Info("TimelinePlayer:Play", config.assetPath)
+  if IsNil(self.player) then
+    Logger.Warn("TimelinePlayer:Play 挂载节点已销毁，跳过播放", config.assetPath)
+    if config.onComplete then
+      config.onComplete()
+    end
+    return
+  end
   if self.amPlayer then
     self.amPlayer:Stop()
     CS.UnityEngine.GameObject.Destroy(self.amPlayer)
@@ -83,6 +90,9 @@ function TimelinePlayer:Play(config)
   end
   local direction = TimelineConfig.CheckFinalDirection(config.assetPath, config.direction)
   self.amPlayer:Play(self.player, config.assetPath, direction, function(evtType)
+    if self.isDisposed then
+      return
+    end
     if evtType == EvtAMplayedFinished then
       TimelineTargetSlashController.Instance:Restore(self, false)
       self.isPlaying = false
@@ -178,6 +188,7 @@ function TimelinePlayer:Dispose()
   self.amPlayer = nil
   self.isPlaying = false
   self:ClearBindingGameObject()
+  self.isDisposed = true
   if not IsNil(amPlayer) then
     amPlayer:Stop()
     amPlayer.enabled = false
@@ -259,15 +270,13 @@ end
 
 function TimelinePlayer:GetAMObject(name)
   if self.amPlayer then
-    do return self.amPlayer.GetAMObject, self.amPlayer end
-    return self.amPlayer.GetAMObject, self.amPlayer, name
+    return self.amPlayer:GetAMObject(name)
   end
 end
 
 function TimelinePlayer:GetBindingGameObject(name)
   if self.amPlayer then
-    do return self.amPlayer.GetBindingGameObject, self.amPlayer end
-    return self.amPlayer.GetBindingGameObject, self.amPlayer, name
+    return self.amPlayer:GetBindingGameObject(name)
   end
 end
 

@@ -1143,19 +1143,10 @@ local ItemConversion = readonly({
     ConsumeItem = {78879, 1},
     Sort = 64
   },
-  [78887] = {
-    ID = 78887,
-    CnID = "炼金@SR命轮拆解公式49",
-    BaseSortID = 107,
-    ConversionType = "Decompose",
-    ItemsGet = {10108, 4000},
-    ConsumeItem = {68688, 1},
-    Sort = 65
-  },
   [78893] = {
     ID = 78893,
     CnID = "炼金@SR命轮拆解公式50",
-    BaseSortID = 108,
+    BaseSortID = 107,
     ConversionType = "Decompose",
     ItemsGet = {10108, 4000},
     ConsumeItem = {78872, 1},
@@ -1164,7 +1155,7 @@ local ItemConversion = readonly({
   [79767] = {
     ID = 79767,
     CnID = "炼金@SR命轮拆解公式51",
-    BaseSortID = 109,
+    BaseSortID = 108,
     ConversionType = "Decompose",
     ItemsGet = {10108, 4000},
     ConsumeItem = {78881, 1},
@@ -1173,7 +1164,7 @@ local ItemConversion = readonly({
   [94454] = {
     ID = 94454,
     CnID = "炼金@SR命轮拆解公式52",
-    BaseSortID = 110,
+    BaseSortID = 109,
     ConversionType = "Decompose",
     ItemsGet = {10108, 4000},
     ConsumeItem = {94443, 1},
@@ -1182,16 +1173,16 @@ local ItemConversion = readonly({
   [94453] = {
     ID = 94453,
     CnID = "炼金@SR命轮拆解公式53",
-    BaseSortID = 111,
+    BaseSortID = 110,
     ConversionType = "Decompose",
     ItemsGet = {10108, 4000},
-    ConsumeItem = {94447, 1},
+    ConsumeItem = {148665, 1},
     Sort = 69
   },
   [130178] = {
     ID = 130178,
     CnID = "炼金@SR命轮拆解公式54",
-    BaseSortID = 112,
+    BaseSortID = 111,
     ConversionType = "Decompose",
     ItemsGet = {10108, 4000},
     ConsumeItem = {130039, 1},
@@ -1200,7 +1191,7 @@ local ItemConversion = readonly({
   [130464] = {
     ID = 130464,
     CnID = "炼金@SR命轮拆解公式55",
-    BaseSortID = 113,
+    BaseSortID = 112,
     ConversionType = "Decompose",
     ItemsGet = {10108, 4000},
     ConsumeItem = {141202, 1},
@@ -1209,7 +1200,7 @@ local ItemConversion = readonly({
   [145861] = {
     ID = 145861,
     CnID = "炼金@SR命轮拆解公式蚀灭·萝坦SR",
-    BaseSortID = 114,
+    BaseSortID = 113,
     ConversionType = "Decompose",
     ItemsGet = {10108, 4000},
     ConsumeItem = {145277, 1},
@@ -1218,29 +1209,33 @@ local ItemConversion = readonly({
   [130463] = {
     ID = 130463,
     CnID = "炼金@SR命轮拆解公式56",
+    BaseSortID = 114,
+    ConversionType = "Decompose",
+    ItemsGet = {10108, 4000},
+    ConsumeItem = {151763, 1},
+    Sort = 73
+  },
+  [153842] = {
+    ID = 153842,
+    CnID = "炼金@SR命轮拆解公式神王·图鲁SR",
     BaseSortID = 115,
     ConversionType = "Decompose",
     ItemsGet = {10108, 4000},
-    ConsumeItem = {130468, 1},
-    Sort = 73
+    ConsumeItem = {153745, 1},
+    Sort = 74
+  },
+  [152739] = {
+    ID = 152739,
+    CnID = "炼金@SR命轮拆解公式57",
+    BaseSortID = 116,
+    ConversionType = "Decompose",
+    ItemsGet = {10108, 4000},
+    ConsumeItem = {144225, 1},
+    Sort = 75
   },
   [21995] = {
     ID = 21995,
     CnID = "炼金@SSR命轮拆解公式1",
-    BaseSortID = 116,
-    ConversionType = "Decompose",
-    ItemsGet = {
-      133767,
-      1,
-      10108,
-      20000
-    },
-    ConsumeItem = {9625, 1},
-    Sort = 74
-  },
-  [21994] = {
-    ID = 21994,
-    CnID = "炼金@SSR命轮拆解公式2",
     BaseSortID = 117,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1249,12 +1244,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9703, 1},
-    Sort = 75
+    ConsumeItem = {9625, 1},
+    Sort = 76
   },
-  [21993] = {
-    ID = 21993,
-    CnID = "炼金@SSR命轮拆解公式3",
+  [21994] = {
+    ID = 21994,
+    CnID = "炼金@SSR命轮拆解公式2",
     BaseSortID = 118,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1263,12 +1258,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9704, 1},
-    Sort = 76
+    ConsumeItem = {9703, 1},
+    Sort = 77
   },
-  [21992] = {
-    ID = 21992,
-    CnID = "炼金@SSR命轮拆解公式4",
+  [21993] = {
+    ID = 21993,
+    CnID = "炼金@SSR命轮拆解公式3",
     BaseSortID = 119,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1277,12 +1272,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9516, 1},
-    Sort = 77
+    ConsumeItem = {9704, 1},
+    Sort = 78
   },
-  [21991] = {
-    ID = 21991,
-    CnID = "炼金@SSR命轮拆解公式5",
+  [21992] = {
+    ID = 21992,
+    CnID = "炼金@SSR命轮拆解公式4",
     BaseSortID = 120,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1291,12 +1286,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9689, 1},
-    Sort = 78
+    ConsumeItem = {9516, 1},
+    Sort = 79
   },
-  [21990] = {
-    ID = 21990,
-    CnID = "炼金@SSR命轮拆解公式6",
+  [21991] = {
+    ID = 21991,
+    CnID = "炼金@SSR命轮拆解公式5",
     BaseSortID = 121,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1305,12 +1300,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9873, 1},
-    Sort = 79
+    ConsumeItem = {9689, 1},
+    Sort = 80
   },
-  [21989] = {
-    ID = 21989,
-    CnID = "炼金@SSR命轮拆解公式7",
+  [21990] = {
+    ID = 21990,
+    CnID = "炼金@SSR命轮拆解公式6",
     BaseSortID = 122,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1319,12 +1314,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9849, 1},
-    Sort = 80
+    ConsumeItem = {9873, 1},
+    Sort = 81
   },
-  [21988] = {
-    ID = 21988,
-    CnID = "炼金@SSR命轮拆解公式8",
+  [21989] = {
+    ID = 21989,
+    CnID = "炼金@SSR命轮拆解公式7",
     BaseSortID = 123,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1333,12 +1328,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9817, 1},
-    Sort = 81
+    ConsumeItem = {9849, 1},
+    Sort = 82
   },
-  [21987] = {
-    ID = 21987,
-    CnID = "炼金@SSR命轮拆解公式9",
+  [21988] = {
+    ID = 21988,
+    CnID = "炼金@SSR命轮拆解公式8",
     BaseSortID = 124,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1347,12 +1342,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9589, 1},
-    Sort = 82
+    ConsumeItem = {9817, 1},
+    Sort = 83
   },
-  [22010] = {
-    ID = 22010,
-    CnID = "炼金@SSR命轮拆解公式10",
+  [21987] = {
+    ID = 21987,
+    CnID = "炼金@SSR命轮拆解公式9",
     BaseSortID = 125,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1361,12 +1356,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9974, 1},
-    Sort = 83
+    ConsumeItem = {9589, 1},
+    Sort = 84
   },
-  [22009] = {
-    ID = 22009,
-    CnID = "炼金@SSR命轮拆解公式11",
+  [22010] = {
+    ID = 22010,
+    CnID = "炼金@SSR命轮拆解公式10",
     BaseSortID = 126,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1375,12 +1370,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9943, 1},
-    Sort = 84
+    ConsumeItem = {9974, 1},
+    Sort = 85
   },
-  [22008] = {
-    ID = 22008,
-    CnID = "炼金@SSR命轮拆解公式12",
+  [22009] = {
+    ID = 22009,
+    CnID = "炼金@SSR命轮拆解公式11",
     BaseSortID = 127,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1389,12 +1384,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9529, 1},
-    Sort = 85
+    ConsumeItem = {9943, 1},
+    Sort = 86
   },
-  [22007] = {
-    ID = 22007,
-    CnID = "炼金@SSR命轮拆解公式13",
+  [22008] = {
+    ID = 22008,
+    CnID = "炼金@SSR命轮拆解公式12",
     BaseSortID = 128,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1403,12 +1398,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9876, 1},
-    Sort = 86
+    ConsumeItem = {9529, 1},
+    Sort = 87
   },
-  [21986] = {
-    ID = 21986,
-    CnID = "炼金@SSR命轮拆解公式14",
+  [22007] = {
+    ID = 22007,
+    CnID = "炼金@SSR命轮拆解公式13",
     BaseSortID = 129,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1417,12 +1412,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9630, 1},
-    Sort = 87
+    ConsumeItem = {9876, 1},
+    Sort = 88
   },
-  [22005] = {
-    ID = 22005,
-    CnID = "炼金@SSR命轮拆解公式15",
+  [21986] = {
+    ID = 21986,
+    CnID = "炼金@SSR命轮拆解公式14",
     BaseSortID = 130,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1431,12 +1426,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9642, 1},
-    Sort = 88
+    ConsumeItem = {9630, 1},
+    Sort = 89
   },
-  [22029] = {
-    ID = 22029,
-    CnID = "炼金@SSR命轮拆解公式16",
+  [22005] = {
+    ID = 22005,
+    CnID = "炼金@SSR命轮拆解公式15",
     BaseSortID = 131,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1445,12 +1440,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9530, 1},
-    Sort = 89
+    ConsumeItem = {9642, 1},
+    Sort = 90
   },
-  [22003] = {
-    ID = 22003,
-    CnID = "炼金@SSR命轮拆解公式17",
+  [22029] = {
+    ID = 22029,
+    CnID = "炼金@SSR命轮拆解公式16",
     BaseSortID = 132,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1459,12 +1454,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9877, 1},
-    Sort = 90
+    ConsumeItem = {9530, 1},
+    Sort = 91
   },
-  [22018] = {
-    ID = 22018,
-    CnID = "炼金@SSR命轮拆解公式18",
+  [22003] = {
+    ID = 22003,
+    CnID = "炼金@SSR命轮拆解公式17",
     BaseSortID = 133,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1473,12 +1468,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {10025, 1},
-    Sort = 91
+    ConsumeItem = {9877, 1},
+    Sort = 92
   },
-  [22017] = {
-    ID = 22017,
-    CnID = "炼金@SSR命轮拆解公式19",
+  [22018] = {
+    ID = 22018,
+    CnID = "炼金@SSR命轮拆解公式18",
     BaseSortID = 134,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1487,12 +1482,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9786, 1},
-    Sort = 92
+    ConsumeItem = {10025, 1},
+    Sort = 93
   },
-  [21984] = {
-    ID = 21984,
-    CnID = "炼金@SSR命轮拆解公式20",
+  [22017] = {
+    ID = 22017,
+    CnID = "炼金@SSR命轮拆解公式19",
     BaseSortID = 135,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1501,12 +1496,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9998, 1},
-    Sort = 93
+    ConsumeItem = {9786, 1},
+    Sort = 94
   },
-  [21985] = {
-    ID = 21985,
-    CnID = "炼金@SSR命轮拆解公式21",
+  [21984] = {
+    ID = 21984,
+    CnID = "炼金@SSR命轮拆解公式20",
     BaseSortID = 136,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1515,12 +1510,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9667, 1},
-    Sort = 94
+    ConsumeItem = {9998, 1},
+    Sort = 95
   },
-  [21982] = {
-    ID = 21982,
-    CnID = "炼金@SSR命轮拆解公式22",
+  [21985] = {
+    ID = 21985,
+    CnID = "炼金@SSR命轮拆解公式21",
     BaseSortID = 137,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1529,12 +1524,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9845, 1},
-    Sort = 95
+    ConsumeItem = {9667, 1},
+    Sort = 96
   },
-  [22000] = {
-    ID = 22000,
-    CnID = "炼金@SSR命轮拆解公式23",
+  [21982] = {
+    ID = 21982,
+    CnID = "炼金@SSR命轮拆解公式22",
     BaseSortID = 138,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1543,12 +1538,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9616, 1},
-    Sort = 96
+    ConsumeItem = {9845, 1},
+    Sort = 97
   },
-  [21980] = {
-    ID = 21980,
-    CnID = "炼金@SSR命轮拆解公式24",
+  [22000] = {
+    ID = 22000,
+    CnID = "炼金@SSR命轮拆解公式23",
     BaseSortID = 139,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1557,12 +1552,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9947, 1},
-    Sort = 97
+    ConsumeItem = {9616, 1},
+    Sort = 98
   },
-  [21981] = {
-    ID = 21981,
-    CnID = "炼金@SSR命轮拆解公式25",
+  [21980] = {
+    ID = 21980,
+    CnID = "炼金@SSR命轮拆解公式24",
     BaseSortID = 140,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1571,26 +1566,26 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9736, 1},
-    Sort = 98
+    ConsumeItem = {9947, 1},
+    Sort = 99
   },
-  [21978] = {
-    ID = 21978,
-    CnID = "炼金@SSR命轮拆解公式26",
+  [21981] = {
+    ID = 21981,
+    CnID = "炼金@SSR命轮拆解公式25",
     BaseSortID = 141,
     ConversionType = "Decompose",
     ItemsGet = {
       133767,
-      2,
+      1,
       10108,
       20000
     },
-    ConsumeItem = {9570, 1},
-    Sort = 99
+    ConsumeItem = {9736, 1},
+    Sort = 100
   },
-  [21979] = {
-    ID = 21979,
-    CnID = "炼金@SSR命轮拆解公式27",
+  [21978] = {
+    ID = 21978,
+    CnID = "炼金@SSR命轮拆解公式26",
     BaseSortID = 142,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1599,13 +1594,27 @@ local ItemConversion = readonly({
       10108,
       20000
     },
+    ConsumeItem = {9570, 1},
+    Sort = 101
+  },
+  [21979] = {
+    ID = 21979,
+    CnID = "炼金@SSR命轮拆解公式27",
+    BaseSortID = 143,
+    ConversionType = "Decompose",
+    ItemsGet = {
+      133767,
+      2,
+      10108,
+      20000
+    },
     ConsumeItem = {9588, 1},
-    Sort = 100
+    Sort = 102
   },
   [21976] = {
     ID = 21976,
     CnID = "炼金@SSR命轮拆解公式28",
-    BaseSortID = 143,
+    BaseSortID = 144,
     ConversionType = "Decompose",
     ItemsGet = {
       133767,
@@ -1614,25 +1623,11 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {9856, 1},
-    Sort = 101
+    Sort = 103
   },
   [21977] = {
     ID = 21977,
     CnID = "炼金@SSR命轮拆解公式29",
-    BaseSortID = 144,
-    ConversionType = "Decompose",
-    ItemsGet = {
-      133767,
-      2,
-      10108,
-      20000
-    },
-    ConsumeItem = {9734, 1},
-    Sort = 102
-  },
-  [22016] = {
-    ID = 22016,
-    CnID = "炼金@SSR命轮拆解公式30",
     BaseSortID = 145,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1641,12 +1636,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {10100, 1},
-    Sort = 103
+    ConsumeItem = {9734, 1},
+    Sort = 104
   },
-  [22015] = {
-    ID = 22015,
-    CnID = "炼金@SSR命轮拆解公式31",
+  [22016] = {
+    ID = 22016,
+    CnID = "炼金@SSR命轮拆解公式30",
     BaseSortID = 146,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1655,13 +1650,27 @@ local ItemConversion = readonly({
       10108,
       20000
     },
+    ConsumeItem = {10100, 1},
+    Sort = 105
+  },
+  [22015] = {
+    ID = 22015,
+    CnID = "炼金@SSR命轮拆解公式31",
+    BaseSortID = 147,
+    ConversionType = "Decompose",
+    ItemsGet = {
+      133767,
+      2,
+      10108,
+      20000
+    },
     ConsumeItem = {10101, 1},
-    Sort = 104
+    Sort = 106
   },
   [22024] = {
     ID = 22024,
     CnID = "炼金@SSR命轮拆解公式32",
-    BaseSortID = 147,
+    BaseSortID = 148,
     ConversionType = "Decompose",
     ItemsGet = {
       133767,
@@ -1670,25 +1679,11 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {9827, 1},
-    Sort = 105
+    Sort = 107
   },
   [22021] = {
     ID = 22021,
     CnID = "炼金@SSR命轮拆解公式33",
-    BaseSortID = 148,
-    ConversionType = "Decompose",
-    ItemsGet = {
-      133767,
-      2,
-      10108,
-      20000
-    },
-    ConsumeItem = {9581, 1},
-    Sort = 106
-  },
-  [22012] = {
-    ID = 22012,
-    CnID = "炼金@SSR命轮拆解公式34",
     BaseSortID = 149,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1697,12 +1692,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9644, 1},
-    Sort = 107
+    ConsumeItem = {9581, 1},
+    Sort = 108
   },
-  [22011] = {
-    ID = 22011,
-    CnID = "炼金@SSR命轮拆解公式35",
+  [22012] = {
+    ID = 22012,
+    CnID = "炼金@SSR命轮拆解公式34",
     BaseSortID = 150,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1711,12 +1706,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {10069, 1},
-    Sort = 108
+    ConsumeItem = {9644, 1},
+    Sort = 109
   },
-  [22014] = {
-    ID = 22014,
-    CnID = "炼金@SSR命轮拆解公式36",
+  [22011] = {
+    ID = 22011,
+    CnID = "炼金@SSR命轮拆解公式35",
     BaseSortID = 151,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1725,12 +1720,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9881, 1},
-    Sort = 109
+    ConsumeItem = {10069, 1},
+    Sort = 110
   },
-  [22013] = {
-    ID = 22013,
-    CnID = "炼金@SSR命轮拆解公式37",
+  [22014] = {
+    ID = 22014,
+    CnID = "炼金@SSR命轮拆解公式36",
     BaseSortID = 152,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1739,26 +1734,26 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9884, 1},
-    Sort = 110
+    ConsumeItem = {9881, 1},
+    Sort = 111
   },
-  [21998] = {
-    ID = 21998,
-    CnID = "炼金@SSR命轮拆解公式38",
+  [22013] = {
+    ID = 22013,
+    CnID = "炼金@SSR命轮拆解公式37",
     BaseSortID = 153,
     ConversionType = "Decompose",
     ItemsGet = {
       133767,
-      1,
+      2,
       10108,
       20000
     },
-    ConsumeItem = {9846, 1},
-    Sort = 111
+    ConsumeItem = {9884, 1},
+    Sort = 112
   },
-  [22002] = {
-    ID = 22002,
-    CnID = "炼金@SSR命轮拆解公式39",
+  [21998] = {
+    ID = 21998,
+    CnID = "炼金@SSR命轮拆解公式38",
     BaseSortID = 154,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1767,12 +1762,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9623, 1},
-    Sort = 112
+    ConsumeItem = {9846, 1},
+    Sort = 113
   },
-  [22030] = {
-    ID = 22030,
-    CnID = "炼金@SSR命轮拆解公式40",
+  [22002] = {
+    ID = 22002,
+    CnID = "炼金@SSR命轮拆解公式39",
     BaseSortID = 155,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1781,26 +1776,26 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {9789, 1},
-    Sort = 113
+    ConsumeItem = {9623, 1},
+    Sort = 114
   },
-  [22031] = {
-    ID = 22031,
-    CnID = "炼金@SSR命轮拆解公式41",
+  [22030] = {
+    ID = 22030,
+    CnID = "炼金@SSR命轮拆解公式40",
     BaseSortID = 156,
     ConversionType = "Decompose",
     ItemsGet = {
       133767,
-      2,
+      1,
       10108,
       20000
     },
-    ConsumeItem = {9577, 1},
-    Sort = 114
+    ConsumeItem = {9789, 1},
+    Sort = 115
   },
-  [22032] = {
-    ID = 22032,
-    CnID = "炼金@SSR命轮拆解公式42",
+  [22031] = {
+    ID = 22031,
+    CnID = "炼金@SSR命轮拆解公式41",
     BaseSortID = 157,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1809,13 +1804,27 @@ local ItemConversion = readonly({
       10108,
       20000
     },
+    ConsumeItem = {9577, 1},
+    Sort = 116
+  },
+  [22032] = {
+    ID = 22032,
+    CnID = "炼金@SSR命轮拆解公式42",
+    BaseSortID = 158,
+    ConversionType = "Decompose",
+    ItemsGet = {
+      133767,
+      2,
+      10108,
+      20000
+    },
     ConsumeItem = {9677, 1},
-    Sort = 115
+    Sort = 117
   },
   [60017] = {
     ID = 60017,
     CnID = "炼金@SSR命轮拆解公式43",
-    BaseSortID = 158,
+    BaseSortID = 159,
     ConversionType = "Decompose",
     ItemsGet = {
       133767,
@@ -1824,25 +1833,11 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {48828, 1},
-    Sort = 116
+    Sort = 118
   },
   [60013] = {
     ID = 60013,
     CnID = "炼金@SSR命轮拆解公式44",
-    BaseSortID = 159,
-    ConversionType = "Decompose",
-    ItemsGet = {
-      133767,
-      2,
-      10108,
-      20000
-    },
-    ConsumeItem = {54115, 1},
-    Sort = 117
-  },
-  [60014] = {
-    ID = 60014,
-    CnID = "炼金@SSR命轮拆解公式45",
     BaseSortID = 160,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1851,12 +1846,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {54113, 1},
-    Sort = 118
+    ConsumeItem = {54115, 1},
+    Sort = 119
   },
-  [60015] = {
-    ID = 60015,
-    CnID = "炼金@SSR命轮拆解公式46",
+  [60014] = {
+    ID = 60014,
+    CnID = "炼金@SSR命轮拆解公式45",
     BaseSortID = 161,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1865,12 +1860,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {54114, 1},
-    Sort = 119
+    ConsumeItem = {54113, 1},
+    Sort = 120
   },
-  [60016] = {
-    ID = 60016,
-    CnID = "炼金@SSR命轮拆解公式47",
+  [60015] = {
+    ID = 60015,
+    CnID = "炼金@SSR命轮拆解公式46",
     BaseSortID = 162,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1879,13 +1874,27 @@ local ItemConversion = readonly({
       10108,
       20000
     },
+    ConsumeItem = {54114, 1},
+    Sort = 121
+  },
+  [60016] = {
+    ID = 60016,
+    CnID = "炼金@SSR命轮拆解公式47",
+    BaseSortID = 163,
+    ConversionType = "Decompose",
+    ItemsGet = {
+      133767,
+      2,
+      10108,
+      20000
+    },
     ConsumeItem = {54105, 1},
-    Sort = 120
+    Sort = 122
   },
   [66966] = {
     ID = 66966,
     CnID = "炼金@SSR命轮拆解公式48",
-    BaseSortID = 163,
+    BaseSortID = 164,
     ConversionType = "Decompose",
     ItemsGet = {
       133767,
@@ -1894,25 +1903,11 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {61391, 1},
-    Sort = 121
+    Sort = 123
   },
   [78588] = {
     ID = 78588,
     CnID = "炼金@SSR命轮拆解公式49",
-    BaseSortID = 164,
-    ConversionType = "Decompose",
-    ItemsGet = {
-      133767,
-      2,
-      10108,
-      20000
-    },
-    ConsumeItem = {77888, 1},
-    Sort = 122
-  },
-  [78592] = {
-    ID = 78592,
-    CnID = "炼金@SSR命轮拆解公式50",
     BaseSortID = 165,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1921,12 +1916,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77882, 1},
-    Sort = 123
+    ConsumeItem = {77888, 1},
+    Sort = 124
   },
-  [78591] = {
-    ID = 78591,
-    CnID = "炼金@SSR命轮拆解公式51",
+  [78592] = {
+    ID = 78592,
+    CnID = "炼金@SSR命轮拆解公式50",
     BaseSortID = 166,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1935,12 +1930,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77859, 1},
-    Sort = 124
+    ConsumeItem = {77882, 1},
+    Sort = 125
   },
-  [78590] = {
-    ID = 78590,
-    CnID = "炼金@SSR命轮拆解公式52",
+  [78591] = {
+    ID = 78591,
+    CnID = "炼金@SSR命轮拆解公式51",
     BaseSortID = 167,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1949,12 +1944,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {95699, 1},
-    Sort = 125
+    ConsumeItem = {77859, 1},
+    Sort = 126
   },
-  [78589] = {
-    ID = 78589,
-    CnID = "炼金@SSR命轮拆解公式53",
+  [78590] = {
+    ID = 78590,
+    CnID = "炼金@SSR命轮拆解公式52",
     BaseSortID = 168,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1963,12 +1958,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77909, 1},
-    Sort = 126
+    ConsumeItem = {95699, 1},
+    Sort = 127
   },
-  [78596] = {
-    ID = 78596,
-    CnID = "炼金@SSR命轮拆解公式54",
+  [78589] = {
+    ID = 78589,
+    CnID = "炼金@SSR命轮拆解公式53",
     BaseSortID = 169,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1977,12 +1972,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77877, 1},
-    Sort = 127
+    ConsumeItem = {77909, 1},
+    Sort = 128
   },
-  [78595] = {
-    ID = 78595,
-    CnID = "炼金@SSR命轮拆解公式55",
+  [78596] = {
+    ID = 78596,
+    CnID = "炼金@SSR命轮拆解公式54",
     BaseSortID = 170,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -1991,12 +1986,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {78774, 1},
-    Sort = 128
+    ConsumeItem = {77877, 1},
+    Sort = 129
   },
-  [78594] = {
-    ID = 78594,
-    CnID = "炼金@SSR命轮拆解公式56",
+  [78595] = {
+    ID = 78595,
+    CnID = "炼金@SSR命轮拆解公式55",
     BaseSortID = 171,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2005,12 +2000,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77889, 1},
-    Sort = 129
+    ConsumeItem = {78774, 1},
+    Sort = 130
   },
-  [78593] = {
-    ID = 78593,
-    CnID = "炼金@SSR命轮拆解公式57",
+  [78594] = {
+    ID = 78594,
+    CnID = "炼金@SSR命轮拆解公式56",
     BaseSortID = 172,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2019,12 +2014,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {125195, 1},
-    Sort = 130
+    ConsumeItem = {77889, 1},
+    Sort = 131
   },
-  [78587] = {
-    ID = 78587,
-    CnID = "炼金@SSR命轮拆解公式58",
+  [78593] = {
+    ID = 78593,
+    CnID = "炼金@SSR命轮拆解公式57",
     BaseSortID = 173,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2033,12 +2028,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77893, 1},
-    Sort = 131
+    ConsumeItem = {125195, 1},
+    Sort = 132
   },
-  [78586] = {
-    ID = 78586,
-    CnID = "炼金@SSR命轮拆解公式59",
+  [78587] = {
+    ID = 78587,
+    CnID = "炼金@SSR命轮拆解公式58",
     BaseSortID = 174,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2047,12 +2042,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {130704, 1},
-    Sort = 132
+    ConsumeItem = {77893, 1},
+    Sort = 133
   },
-  [78581] = {
-    ID = 78581,
-    CnID = "炼金@SSR命轮拆解公式60",
+  [78586] = {
+    ID = 78586,
+    CnID = "炼金@SSR命轮拆解公式59",
     BaseSortID = 175,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2061,12 +2056,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77906, 1},
-    Sort = 133
+    ConsumeItem = {130704, 1},
+    Sort = 134
   },
-  [78582] = {
-    ID = 78582,
-    CnID = "炼金@SSR命轮拆解公式61",
+  [78581] = {
+    ID = 78581,
+    CnID = "炼金@SSR命轮拆解公式60",
     BaseSortID = 176,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2075,12 +2070,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77900, 1},
-    Sort = 134
+    ConsumeItem = {77906, 1},
+    Sort = 135
   },
-  [78579] = {
-    ID = 78579,
-    CnID = "炼金@SSR命轮拆解公式62",
+  [78582] = {
+    ID = 78582,
+    CnID = "炼金@SSR命轮拆解公式61",
     BaseSortID = 177,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2089,12 +2084,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77891, 1},
-    Sort = 135
+    ConsumeItem = {77900, 1},
+    Sort = 136
   },
-  [78580] = {
-    ID = 78580,
-    CnID = "炼金@SSR命轮拆解公式63",
+  [78579] = {
+    ID = 78579,
+    CnID = "炼金@SSR命轮拆解公式62",
     BaseSortID = 178,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2103,12 +2098,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {147238, 1},
-    Sort = 136
+    ConsumeItem = {77891, 1},
+    Sort = 137
   },
-  [78584] = {
-    ID = 78584,
-    CnID = "炼金@SSR命轮拆解公式64",
+  [78580] = {
+    ID = 78580,
+    CnID = "炼金@SSR命轮拆解公式63",
     BaseSortID = 179,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2117,12 +2112,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {77908, 1},
-    Sort = 137
+    ConsumeItem = {147238, 1},
+    Sort = 138
   },
-  [78585] = {
-    ID = 78585,
-    CnID = "炼金@SSR命轮拆解公式65",
+  [78584] = {
+    ID = 78584,
+    CnID = "炼金@SSR命轮拆解公式64",
     BaseSortID = 180,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2131,8 +2126,8 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {78759, 1},
-    Sort = 138
+    ConsumeItem = {77908, 1},
+    Sort = 139
   },
   [78583] = {
     ID = 78583,
@@ -2146,7 +2141,7 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {77905, 1},
-    Sort = 139
+    Sort = 141
   },
   [79768] = {
     ID = 79768,
@@ -2160,7 +2155,7 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {77866, 1},
-    Sort = 140
+    Sort = 142
   },
   [94452] = {
     ID = 94452,
@@ -2174,7 +2169,7 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {94448, 1},
-    Sort = 141
+    Sort = 143
   },
   [94455] = {
     ID = 94455,
@@ -2187,8 +2182,8 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {94449, 1},
-    Sort = 142
+    ConsumeItem = {148660, 1},
+    Sort = 144
   },
   [130179] = {
     ID = 130179,
@@ -2202,7 +2197,7 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {130053, 1},
-    Sort = 143
+    Sort = 145
   },
   [141310] = {
     ID = 141310,
@@ -2216,7 +2211,7 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {141205, 1},
-    Sort = 144
+    Sort = 146
   },
   [145860] = {
     ID = 145860,
@@ -2230,11 +2225,11 @@ local ItemConversion = readonly({
       20000
     },
     ConsumeItem = {145300, 1},
-    Sort = 145
+    Sort = 147
   },
-  [130465] = {
-    ID = 130465,
-    CnID = "炼金@SSR命轮拆解公式撒托古亚专武",
+  [151856] = {
+    ID = 151856,
+    CnID = "炼金@SSR命轮拆解公式薇薇安专武",
     BaseSortID = 188,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2243,40 +2238,40 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {130366, 1},
-    Sort = 146
+    ConsumeItem = {151737, 1},
+    Sort = 148
   },
-  [90241] = {
-    ID = 90241,
-    CnID = "炼金@SSR命轮拆解公式68",
+  [153841] = {
+    ID = 153841,
+    CnID = "炼金@SSR命轮拆解公式神王·图鲁专武",
     BaseSortID = 189,
     ConversionType = "Decompose",
     ItemsGet = {
       133767,
-      1,
+      2,
       10108,
       20000
     },
-    ConsumeItem = {89573, 1},
-    Sort = 147
+    ConsumeItem = {153747, 1},
+    Sort = 149
   },
-  [121338] = {
-    ID = 121338,
-    CnID = "炼金@SSR命轮拆解公式73",
+  [152740] = {
+    ID = 152740,
+    CnID = "炼金@SSR命轮拆解公式太岁专武",
     BaseSortID = 190,
     ConversionType = "Decompose",
     ItemsGet = {
       133767,
-      1,
+      2,
       10108,
-      20000
+      20001
     },
-    ConsumeItem = {116878, 1},
-    Sort = 148
+    ConsumeItem = {143939, 1},
+    Sort = 150
   },
-  [134412] = {
-    ID = 134412,
-    CnID = "炼金@SSR命轮拆解公式79",
+  [90241] = {
+    ID = 90241,
+    CnID = "炼金@SSR命轮拆解公式68",
     BaseSortID = 191,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2285,12 +2280,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {134392, 1},
-    Sort = 149
+    ConsumeItem = {89573, 1},
+    Sort = 151
   },
-  [121335] = {
-    ID = 121335,
-    CnID = "炼金@SSR命轮拆解公式71",
+  [121338] = {
+    ID = 121338,
+    CnID = "炼金@SSR命轮拆解公式73",
     BaseSortID = 192,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2299,12 +2294,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {89652, 1},
-    Sort = 150
+    ConsumeItem = {116878, 1},
+    Sort = 152
   },
-  [121336] = {
-    ID = 121336,
-    CnID = "炼金@SSR命轮拆解公式72",
+  [134412] = {
+    ID = 134412,
+    CnID = "炼金@SSR命轮拆解公式79",
     BaseSortID = 193,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2313,12 +2308,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {89651, 1},
-    Sort = 151
+    ConsumeItem = {134392, 1},
+    Sort = 153
   },
-  [125012] = {
-    ID = 125012,
-    CnID = "炼金@SSR命轮拆解公式74",
+  [121335] = {
+    ID = 121335,
+    CnID = "炼金@SSR命轮拆解公式71",
     BaseSortID = 194,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2327,12 +2322,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {122106, 1},
-    Sort = 152
+    ConsumeItem = {89652, 1},
+    Sort = 154
   },
-  [125011] = {
-    ID = 125011,
-    CnID = "炼金@SSR命轮拆解公式75",
+  [121336] = {
+    ID = 121336,
+    CnID = "炼金@SSR命轮拆解公式72",
     BaseSortID = 195,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2341,12 +2336,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {122107, 1},
-    Sort = 153
+    ConsumeItem = {89651, 1},
+    Sort = 155
   },
-  [131799] = {
-    ID = 131799,
-    CnID = "炼金@SSR命轮拆解公式76",
+  [125012] = {
+    ID = 125012,
+    CnID = "炼金@SSR命轮拆解公式74",
     BaseSortID = 196,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2355,12 +2350,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {131369, 1},
-    Sort = 154
+    ConsumeItem = {122106, 1},
+    Sort = 156
   },
-  [133340] = {
-    ID = 133340,
-    CnID = "炼金@SSR命轮拆解公式77",
+  [125011] = {
+    ID = 125011,
+    CnID = "炼金@SSR命轮拆解公式75",
     BaseSortID = 197,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2369,12 +2364,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {133338, 1},
-    Sort = 155
+    ConsumeItem = {122107, 1},
+    Sort = 157
   },
-  [133708] = {
-    ID = 133708,
-    CnID = "炼金@SSR命轮拆解公式78",
+  [131799] = {
+    ID = 131799,
+    CnID = "炼金@SSR命轮拆解公式76",
     BaseSortID = 198,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2383,12 +2378,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {133355, 1},
-    Sort = 156
+    ConsumeItem = {131369, 1},
+    Sort = 158
   },
-  [141510] = {
-    ID = 141510,
-    CnID = "炼金@SSR命轮拆解公式80",
+  [133340] = {
+    ID = 133340,
+    CnID = "炼金@SSR命轮拆解公式77",
     BaseSortID = 199,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2397,12 +2392,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {141508, 1},
-    Sort = 157
+    ConsumeItem = {133338, 1},
+    Sort = 159
   },
-  [145662] = {
-    ID = 145662,
-    CnID = "炼金@SSR命轮拆解公式81",
+  [133708] = {
+    ID = 133708,
+    CnID = "炼金@SSR命轮拆解公式78",
     BaseSortID = 200,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2411,12 +2406,12 @@ local ItemConversion = readonly({
       10108,
       20000
     },
-    ConsumeItem = {144378, 1},
-    Sort = 158
+    ConsumeItem = {133355, 1},
+    Sort = 160
   },
-  [148120] = {
-    ID = 148120,
-    CnID = "炼金@SSR命轮拆解公式熔朵纪念插画命轮",
+  [141510] = {
+    ID = 141510,
+    CnID = "炼金@SSR命轮拆解公式80",
     BaseSortID = 201,
     ConversionType = "Decompose",
     ItemsGet = {
@@ -2425,13 +2420,55 @@ local ItemConversion = readonly({
       10108,
       20000
     },
+    ConsumeItem = {141508, 1},
+    Sort = 161
+  },
+  [145662] = {
+    ID = 145662,
+    CnID = "炼金@SSR命轮拆解公式81",
+    BaseSortID = 202,
+    ConversionType = "Decompose",
+    ItemsGet = {
+      133767,
+      1,
+      10108,
+      20000
+    },
+    ConsumeItem = {144378, 1},
+    Sort = 162
+  },
+  [148120] = {
+    ID = 148120,
+    CnID = "炼金@SSR命轮拆解公式熔朵纪念插画命轮",
+    BaseSortID = 203,
+    ConversionType = "Decompose",
+    ItemsGet = {
+      133767,
+      1,
+      10108,
+      20000
+    },
     ConsumeItem = {148117, 1},
-    Sort = 159
+    Sort = 163
+  },
+  [152971] = {
+    ID = 152971,
+    CnID = "炼金@SSR命轮拆解公式克莱门汀纪念插画命轮",
+    BaseSortID = 204,
+    ConversionType = "Decompose",
+    ItemsGet = {
+      133767,
+      1,
+      10108,
+      20000
+    },
+    ConsumeItem = {152952, 1},
+    Sort = 164
   },
   [17231] = {
     ID = 17231,
     CnID = "炼金@密契拆解公式1",
-    BaseSortID = 202,
+    BaseSortID = 205,
     ConversionType = "Decompose",
     ItemsGet = {51840, 1},
     ConsumeItem = {9867, 1},
@@ -2440,7 +2477,7 @@ local ItemConversion = readonly({
   [17232] = {
     ID = 17232,
     CnID = "炼金@密契拆解公式2",
-    BaseSortID = 203,
+    BaseSortID = 206,
     ConversionType = "Decompose",
     ItemsGet = {51840, 1},
     ConsumeItem = {10059, 1},
@@ -2449,7 +2486,7 @@ local ItemConversion = readonly({
   [17237] = {
     ID = 17237,
     CnID = "炼金@密契拆解公式3",
-    BaseSortID = 204,
+    BaseSortID = 207,
     ConversionType = "Decompose",
     ItemsGet = {51840, 1},
     ConsumeItem = {10029, 1},
@@ -2458,7 +2495,7 @@ local ItemConversion = readonly({
   [17220] = {
     ID = 17220,
     CnID = "炼金@密契拆解公式4",
-    BaseSortID = 205,
+    BaseSortID = 208,
     ConversionType = "Decompose",
     ItemsGet = {51840, 1},
     ConsumeItem = {9872, 1},
@@ -2467,7 +2504,7 @@ local ItemConversion = readonly({
   [17077] = {
     ID = 17077,
     CnID = "炼金@密契拆解公式5",
-    BaseSortID = 206,
+    BaseSortID = 209,
     ConversionType = "Decompose",
     ItemsGet = {51840, 1},
     ConsumeItem = {9893, 1},
@@ -2476,7 +2513,7 @@ local ItemConversion = readonly({
   [17228] = {
     ID = 17228,
     CnID = "炼金@密契拆解公式6",
-    BaseSortID = 207,
+    BaseSortID = 210,
     ConversionType = "Decompose",
     ItemsGet = {51840, 1},
     ConsumeItem = {10110, 1},
@@ -2485,7 +2522,7 @@ local ItemConversion = readonly({
   [17229] = {
     ID = 17229,
     CnID = "炼金@密契拆解公式7",
-    BaseSortID = 208,
+    BaseSortID = 211,
     ConversionType = "Decompose",
     ItemsGet = {51858, 1},
     ConsumeItem = {9682, 1},
@@ -2494,7 +2531,7 @@ local ItemConversion = readonly({
   [17222] = {
     ID = 17222,
     CnID = "炼金@密契拆解公式8",
-    BaseSortID = 209,
+    BaseSortID = 212,
     ConversionType = "Decompose",
     ItemsGet = {51858, 1},
     ConsumeItem = {9978, 1},
@@ -2503,7 +2540,7 @@ local ItemConversion = readonly({
   [17223] = {
     ID = 17223,
     CnID = "炼金@密契拆解公式9",
-    BaseSortID = 210,
+    BaseSortID = 213,
     ConversionType = "Decompose",
     ItemsGet = {51858, 1},
     ConsumeItem = {9891, 1},
@@ -2512,7 +2549,7 @@ local ItemConversion = readonly({
   [17147] = {
     ID = 17147,
     CnID = "炼金@密契拆解公式10",
-    BaseSortID = 211,
+    BaseSortID = 214,
     ConversionType = "Decompose",
     ItemsGet = {51858, 1},
     ConsumeItem = {9582, 1},
@@ -2521,7 +2558,7 @@ local ItemConversion = readonly({
   [17148] = {
     ID = 17148,
     CnID = "炼金@密契拆解公式11",
-    BaseSortID = 212,
+    BaseSortID = 215,
     ConversionType = "Decompose",
     ItemsGet = {51858, 1},
     ConsumeItem = {10016, 1},
@@ -2530,7 +2567,7 @@ local ItemConversion = readonly({
   [17145] = {
     ID = 17145,
     CnID = "炼金@密契拆解公式12",
-    BaseSortID = 213,
+    BaseSortID = 216,
     ConversionType = "Decompose",
     ItemsGet = {51858, 1},
     ConsumeItem = {9706, 1},
@@ -2539,7 +2576,7 @@ local ItemConversion = readonly({
   [17146] = {
     ID = 17146,
     CnID = "炼金@密契拆解公式13",
-    BaseSortID = 214,
+    BaseSortID = 217,
     ConversionType = "Decompose",
     ItemsGet = {51855, 1},
     ConsumeItem = {9961, 1},
@@ -2549,7 +2586,7 @@ local ItemConversion = readonly({
   [17143] = {
     ID = 17143,
     CnID = "炼金@密契拆解公式14",
-    BaseSortID = 215,
+    BaseSortID = 218,
     ConversionType = "Decompose",
     ItemsGet = {51855, 1},
     ConsumeItem = {10091, 1},
@@ -2559,7 +2596,7 @@ local ItemConversion = readonly({
   [17144] = {
     ID = 17144,
     CnID = "炼金@密契拆解公式15",
-    BaseSortID = 216,
+    BaseSortID = 219,
     ConversionType = "Decompose",
     ItemsGet = {51855, 1},
     ConsumeItem = {9747, 1},
@@ -2569,7 +2606,7 @@ local ItemConversion = readonly({
   [17141] = {
     ID = 17141,
     CnID = "炼金@密契拆解公式16",
-    BaseSortID = 217,
+    BaseSortID = 220,
     ConversionType = "Decompose",
     ItemsGet = {51855, 1},
     ConsumeItem = {9990, 1},
@@ -2579,7 +2616,7 @@ local ItemConversion = readonly({
   [17142] = {
     ID = 17142,
     CnID = "炼金@密契拆解公式17",
-    BaseSortID = 218,
+    BaseSortID = 221,
     ConversionType = "Decompose",
     ItemsGet = {51855, 1},
     ConsumeItem = {9507, 1},
@@ -2589,7 +2626,7 @@ local ItemConversion = readonly({
   [17139] = {
     ID = 17139,
     CnID = "炼金@密契拆解公式18",
-    BaseSortID = 219,
+    BaseSortID = 222,
     ConversionType = "Decompose",
     ItemsGet = {51855, 1},
     ConsumeItem = {9564, 1},
@@ -2599,7 +2636,7 @@ local ItemConversion = readonly({
   [17140] = {
     ID = 17140,
     CnID = "炼金@密契拆解公式19",
-    BaseSortID = 220,
+    BaseSortID = 223,
     ConversionType = "Decompose",
     ItemsGet = {51843, 1},
     ConsumeItem = {9980, 1},
@@ -2608,7 +2645,7 @@ local ItemConversion = readonly({
   [17183] = {
     ID = 17183,
     CnID = "炼金@密契拆解公式20",
-    BaseSortID = 221,
+    BaseSortID = 224,
     ConversionType = "Decompose",
     ItemsGet = {51843, 1},
     ConsumeItem = {10051, 1},
@@ -2617,7 +2654,7 @@ local ItemConversion = readonly({
   [17214] = {
     ID = 17214,
     CnID = "炼金@密契拆解公式21",
-    BaseSortID = 222,
+    BaseSortID = 225,
     ConversionType = "Decompose",
     ItemsGet = {51843, 1},
     ConsumeItem = {9631, 1},
@@ -2626,7 +2663,7 @@ local ItemConversion = readonly({
   [17213] = {
     ID = 17213,
     CnID = "炼金@密契拆解公式22",
-    BaseSortID = 223,
+    BaseSortID = 226,
     ConversionType = "Decompose",
     ItemsGet = {51843, 1},
     ConsumeItem = {9659, 1},
@@ -2635,7 +2672,7 @@ local ItemConversion = readonly({
   [17212] = {
     ID = 17212,
     CnID = "炼金@密契拆解公式23",
-    BaseSortID = 224,
+    BaseSortID = 227,
     ConversionType = "Decompose",
     ItemsGet = {51843, 1},
     ConsumeItem = {9854, 1},
@@ -2644,7 +2681,7 @@ local ItemConversion = readonly({
   [17211] = {
     ID = 17211,
     CnID = "炼金@密契拆解公式24",
-    BaseSortID = 225,
+    BaseSortID = 228,
     ConversionType = "Decompose",
     ItemsGet = {51843, 1},
     ConsumeItem = {9519, 1},
@@ -2653,7 +2690,7 @@ local ItemConversion = readonly({
   [17210] = {
     ID = 17210,
     CnID = "炼金@密契拆解公式25",
-    BaseSortID = 226,
+    BaseSortID = 229,
     ConversionType = "Decompose",
     ItemsGet = {51841, 1},
     ConsumeItem = {10103, 1},
@@ -2662,7 +2699,7 @@ local ItemConversion = readonly({
   [17209] = {
     ID = 17209,
     CnID = "炼金@密契拆解公式26",
-    BaseSortID = 227,
+    BaseSortID = 230,
     ConversionType = "Decompose",
     ItemsGet = {51841, 1},
     ConsumeItem = {10115, 1},
@@ -2671,7 +2708,7 @@ local ItemConversion = readonly({
   [17208] = {
     ID = 17208,
     CnID = "炼金@密契拆解公式27",
-    BaseSortID = 228,
+    BaseSortID = 231,
     ConversionType = "Decompose",
     ItemsGet = {51841, 1},
     ConsumeItem = {9655, 1},
@@ -2680,7 +2717,7 @@ local ItemConversion = readonly({
   [17219] = {
     ID = 17219,
     CnID = "炼金@密契拆解公式28",
-    BaseSortID = 229,
+    BaseSortID = 232,
     ConversionType = "Decompose",
     ItemsGet = {51841, 1},
     ConsumeItem = {9554, 1},
@@ -2689,7 +2726,7 @@ local ItemConversion = readonly({
   [17218] = {
     ID = 17218,
     CnID = "炼金@密契拆解公式29",
-    BaseSortID = 230,
+    BaseSortID = 233,
     ConversionType = "Decompose",
     ItemsGet = {51841, 1},
     ConsumeItem = {10102, 1},
@@ -2698,7 +2735,7 @@ local ItemConversion = readonly({
   [17243] = {
     ID = 17243,
     CnID = "炼金@密契拆解公式30",
-    BaseSortID = 231,
+    BaseSortID = 234,
     ConversionType = "Decompose",
     ItemsGet = {51841, 1},
     ConsumeItem = {9627, 1},
@@ -2707,7 +2744,7 @@ local ItemConversion = readonly({
   [17244] = {
     ID = 17244,
     CnID = "炼金@密契拆解公式31",
-    BaseSortID = 232,
+    BaseSortID = 235,
     ConversionType = "Decompose",
     ItemsGet = {51856, 1},
     ConsumeItem = {9962, 1},
@@ -2716,7 +2753,7 @@ local ItemConversion = readonly({
   [17245] = {
     ID = 17245,
     CnID = "炼金@密契拆解公式32",
-    BaseSortID = 233,
+    BaseSortID = 236,
     ConversionType = "Decompose",
     ItemsGet = {51856, 1},
     ConsumeItem = {10041, 1},
@@ -2725,7 +2762,7 @@ local ItemConversion = readonly({
   [17246] = {
     ID = 17246,
     CnID = "炼金@密契拆解公式33",
-    BaseSortID = 234,
+    BaseSortID = 237,
     ConversionType = "Decompose",
     ItemsGet = {51856, 1},
     ConsumeItem = {9894, 1},
@@ -2734,7 +2771,7 @@ local ItemConversion = readonly({
   [17239] = {
     ID = 17239,
     CnID = "炼金@密契拆解公式34",
-    BaseSortID = 235,
+    BaseSortID = 238,
     ConversionType = "Decompose",
     ItemsGet = {51856, 1},
     ConsumeItem = {9879, 1},
@@ -2743,7 +2780,7 @@ local ItemConversion = readonly({
   [17240] = {
     ID = 17240,
     CnID = "炼金@密契拆解公式35",
-    BaseSortID = 236,
+    BaseSortID = 239,
     ConversionType = "Decompose",
     ItemsGet = {51856, 1},
     ConsumeItem = {9650, 1},
@@ -2752,7 +2789,7 @@ local ItemConversion = readonly({
   [17241] = {
     ID = 17241,
     CnID = "炼金@密契拆解公式36",
-    BaseSortID = 237,
+    BaseSortID = 240,
     ConversionType = "Decompose",
     ItemsGet = {51856, 1},
     ConsumeItem = {9797, 1},
@@ -2761,7 +2798,7 @@ local ItemConversion = readonly({
   [17242] = {
     ID = 17242,
     CnID = "炼金@密契拆解公式37",
-    BaseSortID = 238,
+    BaseSortID = 241,
     ConversionType = "Decompose",
     ItemsGet = {51852, 1},
     ConsumeItem = {9883, 1},
@@ -2771,7 +2808,7 @@ local ItemConversion = readonly({
   [17251] = {
     ID = 17251,
     CnID = "炼金@密契拆解公式38",
-    BaseSortID = 239,
+    BaseSortID = 242,
     ConversionType = "Decompose",
     ItemsGet = {51852, 1},
     ConsumeItem = {9992, 1},
@@ -2781,7 +2818,7 @@ local ItemConversion = readonly({
   [17252] = {
     ID = 17252,
     CnID = "炼金@密契拆解公式39",
-    BaseSortID = 240,
+    BaseSortID = 243,
     ConversionType = "Decompose",
     ItemsGet = {51852, 1},
     ConsumeItem = {9700, 1},
@@ -2791,7 +2828,7 @@ local ItemConversion = readonly({
   [17169] = {
     ID = 17169,
     CnID = "炼金@密契拆解公式40",
-    BaseSortID = 241,
+    BaseSortID = 244,
     ConversionType = "Decompose",
     ItemsGet = {51852, 1},
     ConsumeItem = {9956, 1},
@@ -2801,7 +2838,7 @@ local ItemConversion = readonly({
   [17168] = {
     ID = 17168,
     CnID = "炼金@密契拆解公式41",
-    BaseSortID = 242,
+    BaseSortID = 245,
     ConversionType = "Decompose",
     ItemsGet = {51852, 1},
     ConsumeItem = {9841, 1},
@@ -2811,7 +2848,7 @@ local ItemConversion = readonly({
   [17171] = {
     ID = 17171,
     CnID = "炼金@密契拆解公式42",
-    BaseSortID = 243,
+    BaseSortID = 246,
     ConversionType = "Decompose",
     ItemsGet = {51852, 1},
     ConsumeItem = {9906, 1},
@@ -2821,7 +2858,7 @@ local ItemConversion = readonly({
   [17170] = {
     ID = 17170,
     CnID = "炼金@密契拆解公式43",
-    BaseSortID = 244,
+    BaseSortID = 247,
     ConversionType = "Decompose",
     ItemsGet = {51861, 1},
     ConsumeItem = {9865, 1},
@@ -2830,7 +2867,7 @@ local ItemConversion = readonly({
   [17165] = {
     ID = 17165,
     CnID = "炼金@密契拆解公式44",
-    BaseSortID = 245,
+    BaseSortID = 248,
     ConversionType = "Decompose",
     ItemsGet = {51861, 1},
     ConsumeItem = {9951, 1},
@@ -2839,7 +2876,7 @@ local ItemConversion = readonly({
   [17164] = {
     ID = 17164,
     CnID = "炼金@密契拆解公式45",
-    BaseSortID = 246,
+    BaseSortID = 249,
     ConversionType = "Decompose",
     ItemsGet = {51861, 1},
     ConsumeItem = {9636, 1},
@@ -2848,7 +2885,7 @@ local ItemConversion = readonly({
   [17167] = {
     ID = 17167,
     CnID = "炼金@密契拆解公式46",
-    BaseSortID = 247,
+    BaseSortID = 250,
     ConversionType = "Decompose",
     ItemsGet = {51861, 1},
     ConsumeItem = {9672, 1},
@@ -2857,7 +2894,7 @@ local ItemConversion = readonly({
   [17166] = {
     ID = 17166,
     CnID = "炼金@密契拆解公式47",
-    BaseSortID = 248,
+    BaseSortID = 251,
     ConversionType = "Decompose",
     ItemsGet = {51861, 1},
     ConsumeItem = {9861, 1},
@@ -2866,7 +2903,7 @@ local ItemConversion = readonly({
   [17163] = {
     ID = 17163,
     CnID = "炼金@密契拆解公式48",
-    BaseSortID = 249,
+    BaseSortID = 252,
     ConversionType = "Decompose",
     ItemsGet = {51861, 1},
     ConsumeItem = {9749, 1},
@@ -2875,7 +2912,7 @@ local ItemConversion = readonly({
   [17162] = {
     ID = 17162,
     CnID = "炼金@密契拆解公式49",
-    BaseSortID = 250,
+    BaseSortID = 253,
     ConversionType = "Decompose",
     ItemsGet = {51854, 1},
     ConsumeItem = {9576, 1},
@@ -2884,7 +2921,7 @@ local ItemConversion = readonly({
   [17189] = {
     ID = 17189,
     CnID = "炼金@密契拆解公式50",
-    BaseSortID = 251,
+    BaseSortID = 254,
     ConversionType = "Decompose",
     ItemsGet = {51854, 1},
     ConsumeItem = {9731, 1},
@@ -2893,7 +2930,7 @@ local ItemConversion = readonly({
   [17221] = {
     ID = 17221,
     CnID = "炼金@密契拆解公式51",
-    BaseSortID = 252,
+    BaseSortID = 255,
     ConversionType = "Decompose",
     ItemsGet = {51854, 1},
     ConsumeItem = {9648, 1},
@@ -2902,7 +2939,7 @@ local ItemConversion = readonly({
   [17187] = {
     ID = 17187,
     CnID = "炼金@密契拆解公式52",
-    BaseSortID = 253,
+    BaseSortID = 256,
     ConversionType = "Decompose",
     ItemsGet = {51854, 1},
     ConsumeItem = {9952, 1},
@@ -2911,7 +2948,7 @@ local ItemConversion = readonly({
   [17215] = {
     ID = 17215,
     CnID = "炼金@密契拆解公式53",
-    BaseSortID = 254,
+    BaseSortID = 257,
     ConversionType = "Decompose",
     ItemsGet = {51854, 1},
     ConsumeItem = {9665, 1},
@@ -2920,7 +2957,7 @@ local ItemConversion = readonly({
   [17193] = {
     ID = 17193,
     CnID = "炼金@密契拆解公式54",
-    BaseSortID = 255,
+    BaseSortID = 258,
     ConversionType = "Decompose",
     ItemsGet = {51854, 1},
     ConsumeItem = {9509, 1},
@@ -2929,7 +2966,7 @@ local ItemConversion = readonly({
   [17194] = {
     ID = 17194,
     CnID = "炼金@密契拆解公式55",
-    BaseSortID = 256,
+    BaseSortID = 259,
     ConversionType = "Decompose",
     ItemsGet = {51850, 1},
     ConsumeItem = {9813, 1},
@@ -2938,7 +2975,7 @@ local ItemConversion = readonly({
   [17191] = {
     ID = 17191,
     CnID = "炼金@密契拆解公式56",
-    BaseSortID = 257,
+    BaseSortID = 260,
     ConversionType = "Decompose",
     ItemsGet = {51850, 1},
     ConsumeItem = {9662, 1},
@@ -2947,7 +2984,7 @@ local ItemConversion = readonly({
   [17233] = {
     ID = 17233,
     CnID = "炼金@密契拆解公式57",
-    BaseSortID = 258,
+    BaseSortID = 261,
     ConversionType = "Decompose",
     ItemsGet = {51850, 1},
     ConsumeItem = {9968, 1},
@@ -2956,7 +2993,7 @@ local ItemConversion = readonly({
   [17195] = {
     ID = 17195,
     CnID = "炼金@密契拆解公式58",
-    BaseSortID = 259,
+    BaseSortID = 262,
     ConversionType = "Decompose",
     ItemsGet = {51850, 1},
     ConsumeItem = {9953, 1},
@@ -2965,7 +3002,7 @@ local ItemConversion = readonly({
   [17196] = {
     ID = 17196,
     CnID = "炼金@密契拆解公式59",
-    BaseSortID = 260,
+    BaseSortID = 263,
     ConversionType = "Decompose",
     ItemsGet = {51850, 1},
     ConsumeItem = {9923, 1},
@@ -2974,7 +3011,7 @@ local ItemConversion = readonly({
   [17190] = {
     ID = 17190,
     CnID = "炼金@密契拆解公式60",
-    BaseSortID = 261,
+    BaseSortID = 264,
     ConversionType = "Decompose",
     ItemsGet = {51850, 1},
     ConsumeItem = {9724, 1},
@@ -2983,7 +3020,7 @@ local ItemConversion = readonly({
   [17186] = {
     ID = 17186,
     CnID = "炼金@密契拆解公式61",
-    BaseSortID = 262,
+    BaseSortID = 265,
     ConversionType = "Decompose",
     ItemsGet = {51860, 1},
     ConsumeItem = {9742, 1},
@@ -2992,7 +3029,7 @@ local ItemConversion = readonly({
   [17185] = {
     ID = 17185,
     CnID = "炼金@密契拆解公式62",
-    BaseSortID = 263,
+    BaseSortID = 266,
     ConversionType = "Decompose",
     ItemsGet = {51860, 1},
     ConsumeItem = {9705, 1},
@@ -3001,7 +3038,7 @@ local ItemConversion = readonly({
   [17184] = {
     ID = 17184,
     CnID = "炼金@密契拆解公式63",
-    BaseSortID = 264,
+    BaseSortID = 267,
     ConversionType = "Decompose",
     ItemsGet = {51860, 1},
     ConsumeItem = {9759, 1},
@@ -3010,7 +3047,7 @@ local ItemConversion = readonly({
   [17126] = {
     ID = 17126,
     CnID = "炼金@密契拆解公式64",
-    BaseSortID = 265,
+    BaseSortID = 268,
     ConversionType = "Decompose",
     ItemsGet = {51860, 1},
     ConsumeItem = {9942, 1},
@@ -3019,7 +3056,7 @@ local ItemConversion = readonly({
   [17125] = {
     ID = 17125,
     CnID = "炼金@密契拆解公式65",
-    BaseSortID = 266,
+    BaseSortID = 269,
     ConversionType = "Decompose",
     ItemsGet = {51860, 1},
     ConsumeItem = {9994, 1},
@@ -3028,7 +3065,7 @@ local ItemConversion = readonly({
   [17124] = {
     ID = 17124,
     CnID = "炼金@密契拆解公式66",
-    BaseSortID = 267,
+    BaseSortID = 270,
     ConversionType = "Decompose",
     ItemsGet = {51860, 1},
     ConsumeItem = {9752, 1},
@@ -3037,7 +3074,7 @@ local ItemConversion = readonly({
   [17123] = {
     ID = 17123,
     CnID = "炼金@密契拆解公式67",
-    BaseSortID = 268,
+    BaseSortID = 271,
     ConversionType = "Decompose",
     ItemsGet = {51845, 1},
     ConsumeItem = {9917, 1},
@@ -3046,7 +3083,7 @@ local ItemConversion = readonly({
   [17118] = {
     ID = 17118,
     CnID = "炼金@密契拆解公式68",
-    BaseSortID = 269,
+    BaseSortID = 272,
     ConversionType = "Decompose",
     ItemsGet = {51845, 1},
     ConsumeItem = {9599, 1},
@@ -3055,7 +3092,7 @@ local ItemConversion = readonly({
   [17117] = {
     ID = 17117,
     CnID = "炼金@密契拆解公式69",
-    BaseSortID = 270,
+    BaseSortID = 273,
     ConversionType = "Decompose",
     ItemsGet = {51845, 1},
     ConsumeItem = {9526, 1},
@@ -3064,7 +3101,7 @@ local ItemConversion = readonly({
   [17138] = {
     ID = 17138,
     CnID = "炼金@密契拆解公式70",
-    BaseSortID = 271,
+    BaseSortID = 274,
     ConversionType = "Decompose",
     ItemsGet = {51845, 1},
     ConsumeItem = {9666, 1},
@@ -3073,7 +3110,7 @@ local ItemConversion = readonly({
   [17153] = {
     ID = 17153,
     CnID = "炼金@密契拆解公式71",
-    BaseSortID = 272,
+    BaseSortID = 275,
     ConversionType = "Decompose",
     ItemsGet = {51845, 1},
     ConsumeItem = {9824, 1},
@@ -3082,7 +3119,7 @@ local ItemConversion = readonly({
   [17154] = {
     ID = 17154,
     CnID = "炼金@密契拆解公式72",
-    BaseSortID = 273,
+    BaseSortID = 276,
     ConversionType = "Decompose",
     ItemsGet = {51845, 1},
     ConsumeItem = {9760, 1},
@@ -3091,7 +3128,7 @@ local ItemConversion = readonly({
   [17151] = {
     ID = 17151,
     CnID = "炼金@密契拆解公式73",
-    BaseSortID = 274,
+    BaseSortID = 277,
     ConversionType = "Decompose",
     ItemsGet = {51848, 1},
     ConsumeItem = {9640, 1},
@@ -3100,7 +3137,7 @@ local ItemConversion = readonly({
   [17115] = {
     ID = 17115,
     CnID = "炼金@密契拆解公式74",
-    BaseSortID = 275,
+    BaseSortID = 278,
     ConversionType = "Decompose",
     ItemsGet = {51848, 1},
     ConsumeItem = {9922, 1},
@@ -3109,7 +3146,7 @@ local ItemConversion = readonly({
   [17159] = {
     ID = 17159,
     CnID = "炼金@密契拆解公式75",
-    BaseSortID = 276,
+    BaseSortID = 279,
     ConversionType = "Decompose",
     ItemsGet = {51848, 1},
     ConsumeItem = {9931, 1},
@@ -3118,7 +3155,7 @@ local ItemConversion = readonly({
   [17160] = {
     ID = 17160,
     CnID = "炼金@密契拆解公式76",
-    BaseSortID = 277,
+    BaseSortID = 280,
     ConversionType = "Decompose",
     ItemsGet = {51848, 1},
     ConsumeItem = {9831, 1},
@@ -3127,7 +3164,7 @@ local ItemConversion = readonly({
   [17216] = {
     ID = 17216,
     CnID = "炼金@密契拆解公式77",
-    BaseSortID = 278,
+    BaseSortID = 281,
     ConversionType = "Decompose",
     ItemsGet = {51848, 1},
     ConsumeItem = {9587, 1},
@@ -3136,7 +3173,7 @@ local ItemConversion = readonly({
   [17149] = {
     ID = 17149,
     CnID = "炼金@密契拆解公式78",
-    BaseSortID = 279,
+    BaseSortID = 282,
     ConversionType = "Decompose",
     ItemsGet = {51848, 1},
     ConsumeItem = {9996, 1},
@@ -3145,7 +3182,7 @@ local ItemConversion = readonly({
   [17150] = {
     ID = 17150,
     CnID = "炼金@密契拆解公式79",
-    BaseSortID = 280,
+    BaseSortID = 283,
     ConversionType = "Decompose",
     ItemsGet = {51844, 1},
     ConsumeItem = {10111, 1},
@@ -3154,7 +3191,7 @@ local ItemConversion = readonly({
   [17100] = {
     ID = 17100,
     CnID = "炼金@密契拆解公式80",
-    BaseSortID = 281,
+    BaseSortID = 284,
     ConversionType = "Decompose",
     ItemsGet = {51844, 1},
     ConsumeItem = {10045, 1},
@@ -3163,7 +3200,7 @@ local ItemConversion = readonly({
   [17099] = {
     ID = 17099,
     CnID = "炼金@密契拆解公式81",
-    BaseSortID = 282,
+    BaseSortID = 285,
     ConversionType = "Decompose",
     ItemsGet = {51844, 1},
     ConsumeItem = {9722, 1},
@@ -3172,7 +3209,7 @@ local ItemConversion = readonly({
   [17102] = {
     ID = 17102,
     CnID = "炼金@密契拆解公式82",
-    BaseSortID = 283,
+    BaseSortID = 286,
     ConversionType = "Decompose",
     ItemsGet = {51844, 1},
     ConsumeItem = {9569, 1},
@@ -3181,7 +3218,7 @@ local ItemConversion = readonly({
   [17101] = {
     ID = 17101,
     CnID = "炼金@密契拆解公式83",
-    BaseSortID = 284,
+    BaseSortID = 287,
     ConversionType = "Decompose",
     ItemsGet = {51844, 1},
     ConsumeItem = {9852, 1},
@@ -3190,7 +3227,7 @@ local ItemConversion = readonly({
   [17197] = {
     ID = 17197,
     CnID = "炼金@密契拆解公式84",
-    BaseSortID = 285,
+    BaseSortID = 288,
     ConversionType = "Decompose",
     ItemsGet = {51844, 1},
     ConsumeItem = {10055, 1},
@@ -3199,7 +3236,7 @@ local ItemConversion = readonly({
   [17096] = {
     ID = 17096,
     CnID = "炼金@密契拆解公式85",
-    BaseSortID = 286,
+    BaseSortID = 289,
     ConversionType = "Decompose",
     ItemsGet = {51859, 1},
     ConsumeItem = {10099, 1},
@@ -3208,7 +3245,7 @@ local ItemConversion = readonly({
   [17106] = {
     ID = 17106,
     CnID = "炼金@密契拆解公式86",
-    BaseSortID = 287,
+    BaseSortID = 290,
     ConversionType = "Decompose",
     ItemsGet = {51859, 1},
     ConsumeItem = {9535, 1},
@@ -3217,7 +3254,7 @@ local ItemConversion = readonly({
   [17105] = {
     ID = 17105,
     CnID = "炼金@密契拆解公式87",
-    BaseSortID = 288,
+    BaseSortID = 291,
     ConversionType = "Decompose",
     ItemsGet = {51859, 1},
     ConsumeItem = {10094, 1},
@@ -3226,7 +3263,7 @@ local ItemConversion = readonly({
   [17116] = {
     ID = 17116,
     CnID = "炼金@密契拆解公式88",
-    BaseSortID = 289,
+    BaseSortID = 292,
     ConversionType = "Decompose",
     ItemsGet = {51859, 1},
     ConsumeItem = {10116, 1},
@@ -3235,7 +3272,7 @@ local ItemConversion = readonly({
   [17114] = {
     ID = 17114,
     CnID = "炼金@密契拆解公式89",
-    BaseSortID = 290,
+    BaseSortID = 293,
     ConversionType = "Decompose",
     ItemsGet = {51859, 1},
     ConsumeItem = {9635, 1},
@@ -3244,7 +3281,7 @@ local ItemConversion = readonly({
   [17134] = {
     ID = 17134,
     CnID = "炼金@密契拆解公式90",
-    BaseSortID = 291,
+    BaseSortID = 294,
     ConversionType = "Decompose",
     ItemsGet = {51859, 1},
     ConsumeItem = {9815, 1},
@@ -3253,7 +3290,7 @@ local ItemConversion = readonly({
   [17135] = {
     ID = 17135,
     CnID = "炼金@密契拆解公式91",
-    BaseSortID = 292,
+    BaseSortID = 295,
     ConversionType = "Decompose",
     ItemsGet = {51847, 1},
     ConsumeItem = {9836, 1},
@@ -3262,7 +3299,7 @@ local ItemConversion = readonly({
   [17132] = {
     ID = 17132,
     CnID = "炼金@密契拆解公式92",
-    BaseSortID = 293,
+    BaseSortID = 296,
     ConversionType = "Decompose",
     ItemsGet = {51847, 1},
     ConsumeItem = {9723, 1},
@@ -3271,7 +3308,7 @@ local ItemConversion = readonly({
   [17133] = {
     ID = 17133,
     CnID = "炼金@密契拆解公式93",
-    BaseSortID = 294,
+    BaseSortID = 297,
     ConversionType = "Decompose",
     ItemsGet = {51847, 1},
     ConsumeItem = {9520, 1},
@@ -3280,7 +3317,7 @@ local ItemConversion = readonly({
   [17130] = {
     ID = 17130,
     CnID = "炼金@密契拆解公式94",
-    BaseSortID = 295,
+    BaseSortID = 298,
     ConversionType = "Decompose",
     ItemsGet = {51847, 1},
     ConsumeItem = {9652, 1},
@@ -3289,7 +3326,7 @@ local ItemConversion = readonly({
   [17131] = {
     ID = 17131,
     CnID = "炼金@密契拆解公式95",
-    BaseSortID = 296,
+    BaseSortID = 299,
     ConversionType = "Decompose",
     ItemsGet = {51847, 1},
     ConsumeItem = {9645, 1},
@@ -3298,7 +3335,7 @@ local ItemConversion = readonly({
   [17128] = {
     ID = 17128,
     CnID = "炼金@密契拆解公式96",
-    BaseSortID = 297,
+    BaseSortID = 300,
     ConversionType = "Decompose",
     ItemsGet = {51847, 1},
     ConsumeItem = {9868, 1},
@@ -3307,7 +3344,7 @@ local ItemConversion = readonly({
   [17129] = {
     ID = 17129,
     CnID = "炼金@密契拆解公式97",
-    BaseSortID = 298,
+    BaseSortID = 301,
     ConversionType = "Decompose",
     ItemsGet = {51851, 1},
     ConsumeItem = {9634, 1},
@@ -3316,7 +3353,7 @@ local ItemConversion = readonly({
   [17136] = {
     ID = 17136,
     CnID = "炼金@密契拆解公式98",
-    BaseSortID = 299,
+    BaseSortID = 302,
     ConversionType = "Decompose",
     ItemsGet = {51851, 1},
     ConsumeItem = {9517, 1},
@@ -3325,7 +3362,7 @@ local ItemConversion = readonly({
   [17137] = {
     ID = 17137,
     CnID = "炼金@密契拆解公式99",
-    BaseSortID = 300,
+    BaseSortID = 303,
     ConversionType = "Decompose",
     ItemsGet = {51851, 1},
     ConsumeItem = {9860, 1},
@@ -3334,7 +3371,7 @@ local ItemConversion = readonly({
   [17201] = {
     ID = 17201,
     CnID = "炼金@密契拆解公式100",
-    BaseSortID = 301,
+    BaseSortID = 304,
     ConversionType = "Decompose",
     ItemsGet = {51851, 1},
     ConsumeItem = {9871, 1},
@@ -3343,7 +3380,7 @@ local ItemConversion = readonly({
   [17200] = {
     ID = 17200,
     CnID = "炼金@密契拆解公式101",
-    BaseSortID = 302,
+    BaseSortID = 305,
     ConversionType = "Decompose",
     ItemsGet = {51851, 1},
     ConsumeItem = {9853, 1},
@@ -3352,7 +3389,7 @@ local ItemConversion = readonly({
   [17199] = {
     ID = 17199,
     CnID = "炼金@密契拆解公式102",
-    BaseSortID = 303,
+    BaseSortID = 306,
     ConversionType = "Decompose",
     ItemsGet = {51851, 1},
     ConsumeItem = {9626, 1},
@@ -3361,7 +3398,7 @@ local ItemConversion = readonly({
   [17198] = {
     ID = 17198,
     CnID = "炼金@密契拆解公式103",
-    BaseSortID = 304,
+    BaseSortID = 307,
     ConversionType = "Decompose",
     ItemsGet = {51846, 1},
     ConsumeItem = {9718, 1},
@@ -3370,7 +3407,7 @@ local ItemConversion = readonly({
   [17205] = {
     ID = 17205,
     CnID = "炼金@密契拆解公式104",
-    BaseSortID = 305,
+    BaseSortID = 308,
     ConversionType = "Decompose",
     ItemsGet = {51846, 1},
     ConsumeItem = {10003, 1},
@@ -3379,7 +3416,7 @@ local ItemConversion = readonly({
   [17204] = {
     ID = 17204,
     CnID = "炼金@密契拆解公式105",
-    BaseSortID = 306,
+    BaseSortID = 309,
     ConversionType = "Decompose",
     ItemsGet = {51846, 1},
     ConsumeItem = {9796, 1},
@@ -3388,7 +3425,7 @@ local ItemConversion = readonly({
   [17203] = {
     ID = 17203,
     CnID = "炼金@密契拆解公式106",
-    BaseSortID = 307,
+    BaseSortID = 310,
     ConversionType = "Decompose",
     ItemsGet = {51846, 1},
     ConsumeItem = {9620, 1},
@@ -3397,7 +3434,7 @@ local ItemConversion = readonly({
   [17202] = {
     ID = 17202,
     CnID = "炼金@密契拆解公式107",
-    BaseSortID = 308,
+    BaseSortID = 311,
     ConversionType = "Decompose",
     ItemsGet = {51846, 1},
     ConsumeItem = {10021, 1},
@@ -3406,7 +3443,7 @@ local ItemConversion = readonly({
   [17207] = {
     ID = 17207,
     CnID = "炼金@密契拆解公式108",
-    BaseSortID = 309,
+    BaseSortID = 312,
     ConversionType = "Decompose",
     ItemsGet = {51846, 1},
     ConsumeItem = {9988, 1},
@@ -3415,7 +3452,7 @@ local ItemConversion = readonly({
   [17206] = {
     ID = 17206,
     CnID = "炼金@密契拆解公式109",
-    BaseSortID = 310,
+    BaseSortID = 313,
     ConversionType = "Decompose",
     ItemsGet = {51849, 1},
     ConsumeItem = {9683, 1},
@@ -3424,7 +3461,7 @@ local ItemConversion = readonly({
   [17172] = {
     ID = 17172,
     CnID = "炼金@密契拆解公式110",
-    BaseSortID = 311,
+    BaseSortID = 314,
     ConversionType = "Decompose",
     ItemsGet = {51849, 1},
     ConsumeItem = {9900, 1},
@@ -3433,7 +3470,7 @@ local ItemConversion = readonly({
   [17173] = {
     ID = 17173,
     CnID = "炼金@密契拆解公式111",
-    BaseSortID = 312,
+    BaseSortID = 315,
     ConversionType = "Decompose",
     ItemsGet = {51849, 1},
     ConsumeItem = {9525, 1},
@@ -3442,7 +3479,7 @@ local ItemConversion = readonly({
   [17174] = {
     ID = 17174,
     CnID = "炼金@密契拆解公式112",
-    BaseSortID = 313,
+    BaseSortID = 316,
     ConversionType = "Decompose",
     ItemsGet = {51849, 1},
     ConsumeItem = {9889, 1},
@@ -3451,7 +3488,7 @@ local ItemConversion = readonly({
   [17175] = {
     ID = 17175,
     CnID = "炼金@密契拆解公式113",
-    BaseSortID = 314,
+    BaseSortID = 317,
     ConversionType = "Decompose",
     ItemsGet = {51849, 1},
     ConsumeItem = {9573, 1},
@@ -3460,7 +3497,7 @@ local ItemConversion = readonly({
   [17176] = {
     ID = 17176,
     CnID = "炼金@密契拆解公式114",
-    BaseSortID = 315,
+    BaseSortID = 318,
     ConversionType = "Decompose",
     ItemsGet = {51849, 1},
     ConsumeItem = {9788, 1},
@@ -3469,7 +3506,7 @@ local ItemConversion = readonly({
   [17177] = {
     ID = 17177,
     CnID = "炼金@密契拆解公式115",
-    BaseSortID = 316,
+    BaseSortID = 319,
     ConversionType = "Decompose",
     ItemsGet = {51842, 1},
     ConsumeItem = {10105, 1},
@@ -3478,7 +3515,7 @@ local ItemConversion = readonly({
   [17178] = {
     ID = 17178,
     CnID = "炼金@密契拆解公式116",
-    BaseSortID = 317,
+    BaseSortID = 320,
     ConversionType = "Decompose",
     ItemsGet = {51842, 1},
     ConsumeItem = {9679, 1},
@@ -3487,7 +3524,7 @@ local ItemConversion = readonly({
   [17179] = {
     ID = 17179,
     CnID = "炼金@密契拆解公式117",
-    BaseSortID = 318,
+    BaseSortID = 321,
     ConversionType = "Decompose",
     ItemsGet = {51842, 1},
     ConsumeItem = {10087, 1},
@@ -3496,7 +3533,7 @@ local ItemConversion = readonly({
   [17180] = {
     ID = 17180,
     CnID = "炼金@密契拆解公式118",
-    BaseSortID = 319,
+    BaseSortID = 322,
     ConversionType = "Decompose",
     ItemsGet = {51842, 1},
     ConsumeItem = {10071, 1},
@@ -3505,7 +3542,7 @@ local ItemConversion = readonly({
   [17181] = {
     ID = 17181,
     CnID = "炼金@密契拆解公式119",
-    BaseSortID = 320,
+    BaseSortID = 323,
     ConversionType = "Decompose",
     ItemsGet = {51842, 1},
     ConsumeItem = {9858, 1},
@@ -3514,7 +3551,7 @@ local ItemConversion = readonly({
   [17258] = {
     ID = 17258,
     CnID = "炼金@密契拆解公式120",
-    BaseSortID = 321,
+    BaseSortID = 324,
     ConversionType = "Decompose",
     ItemsGet = {51842, 1},
     ConsumeItem = {9976, 1},
@@ -3523,7 +3560,7 @@ local ItemConversion = readonly({
   [17257] = {
     ID = 17257,
     CnID = "炼金@密契拆解公式121",
-    BaseSortID = 322,
+    BaseSortID = 325,
     ConversionType = "Decompose",
     ItemsGet = {51857, 1},
     ConsumeItem = {10057, 1},
@@ -3532,7 +3569,7 @@ local ItemConversion = readonly({
   [17260] = {
     ID = 17260,
     CnID = "炼金@密契拆解公式122",
-    BaseSortID = 323,
+    BaseSortID = 326,
     ConversionType = "Decompose",
     ItemsGet = {51857, 1},
     ConsumeItem = {9790, 1},
@@ -3541,7 +3578,7 @@ local ItemConversion = readonly({
   [17259] = {
     ID = 17259,
     CnID = "炼金@密契拆解公式123",
-    BaseSortID = 324,
+    BaseSortID = 327,
     ConversionType = "Decompose",
     ItemsGet = {51857, 1},
     ConsumeItem = {10119, 1},
@@ -3550,7 +3587,7 @@ local ItemConversion = readonly({
   [17262] = {
     ID = 17262,
     CnID = "炼金@密契拆解公式124",
-    BaseSortID = 325,
+    BaseSortID = 328,
     ConversionType = "Decompose",
     ItemsGet = {51857, 1},
     ConsumeItem = {9969, 1},
@@ -3559,7 +3596,7 @@ local ItemConversion = readonly({
   [17261] = {
     ID = 17261,
     CnID = "炼金@密契拆解公式125",
-    BaseSortID = 326,
+    BaseSortID = 329,
     ConversionType = "Decompose",
     ItemsGet = {51857, 1},
     ConsumeItem = {9663, 1},
@@ -3568,7 +3605,7 @@ local ItemConversion = readonly({
   [17264] = {
     ID = 17264,
     CnID = "炼金@密契拆解公式126",
-    BaseSortID = 327,
+    BaseSortID = 330,
     ConversionType = "Decompose",
     ItemsGet = {51857, 1},
     ConsumeItem = {9869, 1},
@@ -3577,7 +3614,7 @@ local ItemConversion = readonly({
   [17263] = {
     ID = 17263,
     CnID = "炼金@密契拆解公式127",
-    BaseSortID = 328,
+    BaseSortID = 331,
     ConversionType = "Decompose",
     ItemsGet = {51853, 1},
     ConsumeItem = {9513, 1},
@@ -3586,7 +3623,7 @@ local ItemConversion = readonly({
   [17256] = {
     ID = 17256,
     CnID = "炼金@密契拆解公式128",
-    BaseSortID = 329,
+    BaseSortID = 332,
     ConversionType = "Decompose",
     ItemsGet = {51853, 1},
     ConsumeItem = {9565, 1},
@@ -3595,7 +3632,7 @@ local ItemConversion = readonly({
   [17255] = {
     ID = 17255,
     CnID = "炼金@密契拆解公式129",
-    BaseSortID = 330,
+    BaseSortID = 333,
     ConversionType = "Decompose",
     ItemsGet = {51853, 1},
     ConsumeItem = {9596, 1},
@@ -3604,7 +3641,7 @@ local ItemConversion = readonly({
   [17236] = {
     ID = 17236,
     CnID = "炼金@密契拆解公式130",
-    BaseSortID = 331,
+    BaseSortID = 334,
     ConversionType = "Decompose",
     ItemsGet = {51853, 1},
     ConsumeItem = {9656, 1},
@@ -3613,7 +3650,7 @@ local ItemConversion = readonly({
   [17076] = {
     ID = 17076,
     CnID = "炼金@密契拆解公式131",
-    BaseSortID = 332,
+    BaseSortID = 335,
     ConversionType = "Decompose",
     ItemsGet = {51853, 1},
     ConsumeItem = {9960, 1},
@@ -3622,7 +3659,7 @@ local ItemConversion = readonly({
   [17230] = {
     ID = 17230,
     CnID = "炼金@密契拆解公式132",
-    BaseSortID = 333,
+    BaseSortID = 336,
     ConversionType = "Decompose",
     ItemsGet = {51853, 1},
     ConsumeItem = {10090, 1},
@@ -3631,7 +3668,7 @@ local ItemConversion = readonly({
   [17235] = {
     ID = 17235,
     CnID = "炼金@密契拆解公式133",
-    BaseSortID = 334,
+    BaseSortID = 337,
     ConversionType = "Decompose",
     ItemsGet = {51862, 1},
     ConsumeItem = {9774, 1},
@@ -3640,7 +3677,7 @@ local ItemConversion = readonly({
   [17238] = {
     ID = 17238,
     CnID = "炼金@密契拆解公式134",
-    BaseSortID = 335,
+    BaseSortID = 338,
     ConversionType = "Decompose",
     ItemsGet = {51862, 1},
     ConsumeItem = {9524, 1},
@@ -3649,7 +3686,7 @@ local ItemConversion = readonly({
   [17234] = {
     ID = 17234,
     CnID = "炼金@密契拆解公式135",
-    BaseSortID = 336,
+    BaseSortID = 339,
     ConversionType = "Decompose",
     ItemsGet = {51862, 1},
     ConsumeItem = {9657, 1},
@@ -3658,7 +3695,7 @@ local ItemConversion = readonly({
   [17226] = {
     ID = 17226,
     CnID = "炼金@密契拆解公式136",
-    BaseSortID = 337,
+    BaseSortID = 340,
     ConversionType = "Decompose",
     ItemsGet = {51862, 1},
     ConsumeItem = {9585, 1},
@@ -3667,7 +3704,7 @@ local ItemConversion = readonly({
   [17225] = {
     ID = 17225,
     CnID = "炼金@密契拆解公式137",
-    BaseSortID = 338,
+    BaseSortID = 341,
     ConversionType = "Decompose",
     ItemsGet = {51862, 1},
     ConsumeItem = {9628, 1},
@@ -3676,7 +3713,7 @@ local ItemConversion = readonly({
   [17224] = {
     ID = 17224,
     CnID = "炼金@密契拆解公式138",
-    BaseSortID = 339,
+    BaseSortID = 342,
     ConversionType = "Decompose",
     ItemsGet = {51862, 1},
     ConsumeItem = {9918, 1},
@@ -3685,7 +3722,7 @@ local ItemConversion = readonly({
   [99550] = {
     ID = 99550,
     CnID = "炼金@密契拆解公式139",
-    BaseSortID = 340,
+    BaseSortID = 343,
     ConversionType = "Decompose",
     ItemsGet = {99221, 1},
     ConsumeItem = {99217, 1},
@@ -3695,7 +3732,7 @@ local ItemConversion = readonly({
   [99548] = {
     ID = 99548,
     CnID = "炼金@密契拆解公式140",
-    BaseSortID = 341,
+    BaseSortID = 344,
     ConversionType = "Decompose",
     ItemsGet = {99221, 1},
     ConsumeItem = {99231, 1},
@@ -3705,7 +3742,7 @@ local ItemConversion = readonly({
   [99546] = {
     ID = 99546,
     CnID = "炼金@密契拆解公式141",
-    BaseSortID = 342,
+    BaseSortID = 345,
     ConversionType = "Decompose",
     ItemsGet = {99221, 1},
     ConsumeItem = {99220, 1},
@@ -3715,7 +3752,7 @@ local ItemConversion = readonly({
   [99549] = {
     ID = 99549,
     CnID = "炼金@密契拆解公式142",
-    BaseSortID = 343,
+    BaseSortID = 346,
     ConversionType = "Decompose",
     ItemsGet = {99221, 1},
     ConsumeItem = {99219, 1},
@@ -3725,7 +3762,7 @@ local ItemConversion = readonly({
   [99555] = {
     ID = 99555,
     CnID = "炼金@密契拆解公式143",
-    BaseSortID = 344,
+    BaseSortID = 347,
     ConversionType = "Decompose",
     ItemsGet = {99221, 1},
     ConsumeItem = {99215, 1},
@@ -3735,7 +3772,7 @@ local ItemConversion = readonly({
   [99539] = {
     ID = 99539,
     CnID = "炼金@密契拆解公式144",
-    BaseSortID = 345,
+    BaseSortID = 348,
     ConversionType = "Decompose",
     ItemsGet = {99221, 1},
     ConsumeItem = {99214, 1},
@@ -3745,7 +3782,7 @@ local ItemConversion = readonly({
   [99552] = {
     ID = 99552,
     CnID = "炼金@密契拆解公式145",
-    BaseSortID = 346,
+    BaseSortID = 349,
     ConversionType = "Decompose",
     ItemsGet = {99228, 1},
     ConsumeItem = {99213, 1},
@@ -3755,7 +3792,7 @@ local ItemConversion = readonly({
   [99554] = {
     ID = 99554,
     CnID = "炼金@密契拆解公式146",
-    BaseSortID = 347,
+    BaseSortID = 350,
     ConversionType = "Decompose",
     ItemsGet = {99228, 1},
     ConsumeItem = {99216, 1},
@@ -3765,7 +3802,7 @@ local ItemConversion = readonly({
   [99551] = {
     ID = 99551,
     CnID = "炼金@密契拆解公式147",
-    BaseSortID = 348,
+    BaseSortID = 351,
     ConversionType = "Decompose",
     ItemsGet = {99228, 1},
     ConsumeItem = {99223, 1},
@@ -3775,7 +3812,7 @@ local ItemConversion = readonly({
   [99540] = {
     ID = 99540,
     CnID = "炼金@密契拆解公式148",
-    BaseSortID = 349,
+    BaseSortID = 352,
     ConversionType = "Decompose",
     ItemsGet = {99228, 1},
     ConsumeItem = {99224, 1},
@@ -3785,7 +3822,7 @@ local ItemConversion = readonly({
   [99543] = {
     ID = 99543,
     CnID = "炼金@密契拆解公式149",
-    BaseSortID = 350,
+    BaseSortID = 353,
     ConversionType = "Decompose",
     ItemsGet = {99228, 1},
     ConsumeItem = {99233, 1},
@@ -3795,7 +3832,7 @@ local ItemConversion = readonly({
   [99542] = {
     ID = 99542,
     CnID = "炼金@密契拆解公式150",
-    BaseSortID = 351,
+    BaseSortID = 354,
     ConversionType = "Decompose",
     ItemsGet = {99228, 1},
     ConsumeItem = {99225, 1},
@@ -3805,7 +3842,7 @@ local ItemConversion = readonly({
   [99544] = {
     ID = 99544,
     CnID = "炼金@密契拆解公式151",
-    BaseSortID = 352,
+    BaseSortID = 355,
     ConversionType = "Decompose",
     ItemsGet = {99218, 1},
     ConsumeItem = {99230, 1},
@@ -3815,7 +3852,7 @@ local ItemConversion = readonly({
   [99553] = {
     ID = 99553,
     CnID = "炼金@密契拆解公式152",
-    BaseSortID = 353,
+    BaseSortID = 356,
     ConversionType = "Decompose",
     ItemsGet = {99218, 1},
     ConsumeItem = {99222, 1},
@@ -3825,7 +3862,7 @@ local ItemConversion = readonly({
   [99545] = {
     ID = 99545,
     CnID = "炼金@密契拆解公式153",
-    BaseSortID = 354,
+    BaseSortID = 357,
     ConversionType = "Decompose",
     ItemsGet = {99218, 1},
     ConsumeItem = {99226, 1},
@@ -3835,7 +3872,7 @@ local ItemConversion = readonly({
   [99547] = {
     ID = 99547,
     CnID = "炼金@密契拆解公式154",
-    BaseSortID = 355,
+    BaseSortID = 358,
     ConversionType = "Decompose",
     ItemsGet = {99218, 1},
     ConsumeItem = {99229, 1},
@@ -3845,7 +3882,7 @@ local ItemConversion = readonly({
   [99538] = {
     ID = 99538,
     CnID = "炼金@密契拆解公式155",
-    BaseSortID = 356,
+    BaseSortID = 359,
     ConversionType = "Decompose",
     ItemsGet = {99218, 1},
     ConsumeItem = {99227, 1},
@@ -3855,7 +3892,7 @@ local ItemConversion = readonly({
   [99541] = {
     ID = 99541,
     CnID = "炼金@密契拆解公式156",
-    BaseSortID = 357,
+    BaseSortID = 360,
     ConversionType = "Decompose",
     ItemsGet = {99218, 1},
     ConsumeItem = {99232, 1},
@@ -3865,7 +3902,7 @@ local ItemConversion = readonly({
   [17188] = {
     ID = 17188,
     CnID = "炼金@置换公式1",
-    BaseSortID = 358,
+    BaseSortID = 361,
     ConversionType = "Exchange",
     ItemsGet = {9776, 1},
     ConsumeItem = {
@@ -3878,7 +3915,7 @@ local ItemConversion = readonly({
   [17217] = {
     ID = 17217,
     CnID = "炼金@置换公式2",
-    BaseSortID = 359,
+    BaseSortID = 362,
     ConversionType = "Exchange",
     ItemsGet = {9779, 1},
     ConsumeItem = {
@@ -3891,7 +3928,7 @@ local ItemConversion = readonly({
   [17182] = {
     ID = 17182,
     CnID = "炼金@置换公式3",
-    BaseSortID = 360,
+    BaseSortID = 363,
     ConversionType = "Exchange",
     ItemsGet = {9778, 1},
     ConsumeItem = {
@@ -3904,7 +3941,7 @@ local ItemConversion = readonly({
   [17227] = {
     ID = 17227,
     CnID = "炼金@置换公式4",
-    BaseSortID = 361,
+    BaseSortID = 364,
     ConversionType = "Exchange",
     ItemsGet = {9781, 1},
     ConsumeItem = {
@@ -3917,7 +3954,7 @@ local ItemConversion = readonly({
   [17192] = {
     ID = 17192,
     CnID = "炼金@置换公式5",
-    BaseSortID = 362,
+    BaseSortID = 365,
     ConversionType = "Exchange",
     ItemsGet = {9780, 1},
     ConsumeItem = {
@@ -3930,7 +3967,7 @@ local ItemConversion = readonly({
   [36134] = {
     ID = 36134,
     CnID = "炼金@置换公式6",
-    BaseSortID = 363,
+    BaseSortID = 366,
     ConversionType = "Exchange",
     ItemsGet = {9783, 1},
     ConsumeItem = {
@@ -3943,7 +3980,7 @@ local ItemConversion = readonly({
   [50020] = {
     ID = 50020,
     CnID = "炼金@置换公式7",
-    BaseSortID = 364,
+    BaseSortID = 367,
     ConversionType = "Exchange",
     ItemsGet = {9782, 1},
     ConsumeItem = {
@@ -3956,7 +3993,7 @@ local ItemConversion = readonly({
   [59156] = {
     ID = 59156,
     CnID = "炼金@置换公式32",
-    BaseSortID = 365,
+    BaseSortID = 368,
     ConversionType = "Exchange",
     ItemsGet = {9785, 1},
     ConsumeItem = {
@@ -3970,7 +4007,7 @@ local ItemConversion = readonly({
   [80979] = {
     ID = 80979,
     CnID = "炼金@置换公式33",
-    BaseSortID = 366,
+    BaseSortID = 369,
     ConversionType = "Exchange",
     ItemsGet = {74093, 3},
     ConsumeItem = {
@@ -3984,7 +4021,7 @@ local ItemConversion = readonly({
   [51875] = {
     ID = 51875,
     CnID = "炼金@置换公式8",
-    BaseSortID = 367,
+    BaseSortID = 370,
     ConversionType = "Exchange",
     ItemsGet = {9619, 1},
     ConsumeItem = {
@@ -3997,7 +4034,7 @@ local ItemConversion = readonly({
   [51876] = {
     ID = 51876,
     CnID = "炼金@置换公式9",
-    BaseSortID = 368,
+    BaseSortID = 371,
     ConversionType = "Exchange",
     ItemsGet = {51840, 20},
     ConsumeItem = {
@@ -4010,7 +4047,7 @@ local ItemConversion = readonly({
   [51867] = {
     ID = 51867,
     CnID = "炼金@置换公式10",
-    BaseSortID = 369,
+    BaseSortID = 372,
     ConversionType = "Exchange",
     ItemsGet = {51858, 20},
     ConsumeItem = {
@@ -4023,7 +4060,7 @@ local ItemConversion = readonly({
   [51868] = {
     ID = 51868,
     CnID = "炼金@置换公式11",
-    BaseSortID = 370,
+    BaseSortID = 373,
     ConversionType = "Exchange",
     ItemsGet = {51855, 20},
     ConsumeItem = {
@@ -4037,7 +4074,7 @@ local ItemConversion = readonly({
   [51865] = {
     ID = 51865,
     CnID = "炼金@置换公式12",
-    BaseSortID = 371,
+    BaseSortID = 374,
     ConversionType = "Exchange",
     ItemsGet = {51843, 20},
     ConsumeItem = {
@@ -4050,7 +4087,7 @@ local ItemConversion = readonly({
   [51866] = {
     ID = 51866,
     CnID = "炼金@置换公式13",
-    BaseSortID = 372,
+    BaseSortID = 375,
     ConversionType = "Exchange",
     ItemsGet = {51841, 20},
     ConsumeItem = {
@@ -4063,7 +4100,7 @@ local ItemConversion = readonly({
   [51871] = {
     ID = 51871,
     CnID = "炼金@置换公式14",
-    BaseSortID = 373,
+    BaseSortID = 376,
     ConversionType = "Exchange",
     ItemsGet = {51856, 20},
     ConsumeItem = {
@@ -4076,7 +4113,7 @@ local ItemConversion = readonly({
   [51872] = {
     ID = 51872,
     CnID = "炼金@置换公式15",
-    BaseSortID = 374,
+    BaseSortID = 377,
     ConversionType = "Exchange",
     ItemsGet = {51852, 20},
     ConsumeItem = {
@@ -4090,7 +4127,7 @@ local ItemConversion = readonly({
   [51869] = {
     ID = 51869,
     CnID = "炼金@置换公式16",
-    BaseSortID = 375,
+    BaseSortID = 378,
     ConversionType = "Exchange",
     ItemsGet = {51861, 20},
     ConsumeItem = {
@@ -4103,7 +4140,7 @@ local ItemConversion = readonly({
   [51870] = {
     ID = 51870,
     CnID = "炼金@置换公式17",
-    BaseSortID = 376,
+    BaseSortID = 379,
     ConversionType = "Exchange",
     ItemsGet = {51854, 20},
     ConsumeItem = {
@@ -4116,7 +4153,7 @@ local ItemConversion = readonly({
   [51873] = {
     ID = 51873,
     CnID = "炼金@置换公式18",
-    BaseSortID = 377,
+    BaseSortID = 380,
     ConversionType = "Exchange",
     ItemsGet = {51850, 20},
     ConsumeItem = {
@@ -4129,7 +4166,7 @@ local ItemConversion = readonly({
   [51874] = {
     ID = 51874,
     CnID = "炼金@置换公式19",
-    BaseSortID = 378,
+    BaseSortID = 381,
     ConversionType = "Exchange",
     ItemsGet = {51860, 20},
     ConsumeItem = {
@@ -4142,7 +4179,7 @@ local ItemConversion = readonly({
   [51884] = {
     ID = 51884,
     CnID = "炼金@置换公式20",
-    BaseSortID = 379,
+    BaseSortID = 382,
     ConversionType = "Exchange",
     ItemsGet = {51845, 20},
     ConsumeItem = {
@@ -4156,7 +4193,7 @@ local ItemConversion = readonly({
   [51883] = {
     ID = 51883,
     CnID = "炼金@置换公式21",
-    BaseSortID = 380,
+    BaseSortID = 383,
     ConversionType = "Exchange",
     ItemsGet = {51848, 20},
     ConsumeItem = {
@@ -4169,7 +4206,7 @@ local ItemConversion = readonly({
   [51882] = {
     ID = 51882,
     CnID = "炼金@置换公式22",
-    BaseSortID = 381,
+    BaseSortID = 384,
     ConversionType = "Exchange",
     ItemsGet = {51844, 20},
     ConsumeItem = {
@@ -4182,7 +4219,7 @@ local ItemConversion = readonly({
   [51881] = {
     ID = 51881,
     CnID = "炼金@置换公式23",
-    BaseSortID = 382,
+    BaseSortID = 385,
     ConversionType = "Exchange",
     ItemsGet = {51859, 20},
     ConsumeItem = {
@@ -4195,7 +4232,7 @@ local ItemConversion = readonly({
   [51880] = {
     ID = 51880,
     CnID = "炼金@置换公式24",
-    BaseSortID = 383,
+    BaseSortID = 386,
     ConversionType = "Exchange",
     ItemsGet = {51847, 20},
     ConsumeItem = {
@@ -4208,7 +4245,7 @@ local ItemConversion = readonly({
   [51879] = {
     ID = 51879,
     CnID = "炼金@置换公式25",
-    BaseSortID = 384,
+    BaseSortID = 387,
     ConversionType = "Exchange",
     ItemsGet = {51851, 20},
     ConsumeItem = {
@@ -4221,7 +4258,7 @@ local ItemConversion = readonly({
   [51878] = {
     ID = 51878,
     CnID = "炼金@置换公式26",
-    BaseSortID = 385,
+    BaseSortID = 388,
     ConversionType = "Exchange",
     ItemsGet = {51846, 20},
     ConsumeItem = {
@@ -4235,7 +4272,7 @@ local ItemConversion = readonly({
   [51877] = {
     ID = 51877,
     CnID = "炼金@置换公式27",
-    BaseSortID = 386,
+    BaseSortID = 389,
     ConversionType = "Exchange",
     ItemsGet = {51849, 20},
     ConsumeItem = {
@@ -4248,7 +4285,7 @@ local ItemConversion = readonly({
   [51886] = {
     ID = 51886,
     CnID = "炼金@置换公式28",
-    BaseSortID = 387,
+    BaseSortID = 390,
     ConversionType = "Exchange",
     ItemsGet = {51857, 20},
     ConsumeItem = {
@@ -4261,7 +4298,7 @@ local ItemConversion = readonly({
   [51885] = {
     ID = 51885,
     CnID = "炼金@置换公式29",
-    BaseSortID = 388,
+    BaseSortID = 391,
     ConversionType = "Exchange",
     ItemsGet = {51853, 20},
     ConsumeItem = {
@@ -4274,7 +4311,7 @@ local ItemConversion = readonly({
   [51863] = {
     ID = 51863,
     CnID = "炼金@置换公式30",
-    BaseSortID = 389,
+    BaseSortID = 392,
     ConversionType = "Exchange",
     ItemsGet = {51862, 20},
     ConsumeItem = {
@@ -4287,7 +4324,7 @@ local ItemConversion = readonly({
   [51864] = {
     ID = 51864,
     CnID = "炼金@置换公式31",
-    BaseSortID = 390,
+    BaseSortID = 393,
     ConversionType = "Exchange",
     ItemsGet = {51842, 20},
     ConsumeItem = {

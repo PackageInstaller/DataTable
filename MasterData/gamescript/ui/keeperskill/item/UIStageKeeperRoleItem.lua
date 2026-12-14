@@ -68,8 +68,7 @@ function UIStageKeeperRoleItem:OnBind(binder)
     return keeper_energy * 10000 + max_keeper_energy * 1000000 + keeper_energy_cost_per * 100
   end)
   self.binder:BindToImage(self.ui.Icon_Awaker, function()
-    do return GenderDataUtils.GetBattleMainHeadRes end
-    return GenderDataUtils.GetBattleMainHeadRes, self.roleInfo.gender
+    return GenderDataUtils.GetBattleMainHeadRes(self.roleInfo.gender)
   end)
   self.binder:BindButtonClick(self.ui.Btn_Click, function()
     self:OpenKeeperRoleTips()

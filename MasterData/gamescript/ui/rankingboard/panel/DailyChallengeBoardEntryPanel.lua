@@ -2,13 +2,14 @@ local DailyChallengeBoardEntryPanel, Super = System.NewClass("DailyChallengeBoar
 DailyChallengeBoardEntryPanel.uiResCls = UI_Dungeons_Popup_List_TipResource
 local Vector3 = CS.UnityEngine.Vector3
 local Strategy = SeasonRankStrategy.DailyChallenge
-local RankAwardTab = "RankAward"
 local TabKeys = {
   SurveyRanking = "SurveyRanking",
-  RankAward = "RankAward"
+  RankAward = "RankAward",
+  Attention = "Attention"
 }
 local RankTypeMap = {
-  [TabKeys.SurveyRanking] = RankDefine.RankType.SeasonRoDailyChallenge
+  [TabKeys.SurveyRanking] = RankDefine.RankType.SeasonRoDailyChallenge,
+  [TabKeys.Attention] = RankDefine.RankType.FriendSeasonRoDailyChallenge
 }
 local INITIAL_QUERY_NUM = 10
 local T_ScrollRect = typeof(CS.UnityEngine.UI.ScrollRect)
@@ -16,6 +17,7 @@ local T_ScrollRect = typeof(CS.UnityEngine.UI.ScrollRect)
 function DailyChallengeBoardEntryPanel:ctor()
   Super.ctor(self)
   self._tabKey = TabKeys.SurveyRanking
+  self._lastReqRankType = RankTypeMap[TabKeys.SurveyRanking]
   AwakerFilterListController.Instance:SetFilterType(CommonDefine.AwakerFilterType.DailyChallengeRank)
   for _, rankType in pairs(RankTypeMap) do
     SdkMgr.Instance:JfCommitEvent(CommonDefine.SdkJfEventNameType.RankBoard, {rankType = rankType})
@@ -63,7 +65,9 @@ function DailyChallengeBoardEntryPanel:RegisterEvents()
   end)
   self:AddButtonClickListener(self.ui.Btn_Activity, function()
     self:SetShowingBoard(TabKeys.RankAward)
-    self:_RequestRankRewardInfo(RankTypeMap[TabKeys.RankAward])
+  end)
+  self:AddButtonClickListener(self.ui.Btn_Attention, function()
+    self:SetShowingBoard(TabKeys.Attention)
   end)
   self:AddButtonClickListener(self.ui.UI_Common_Btn_Question, System.fn(self, self._OnClickRule))
   self:AddButtonClickListener(self.ui.Btn_FilterAwaker, System.fn(self, self._OnClickFilterAwaker))
@@ -231,7 +235,7 @@ function DailyChallengeBoardEntryPanel:_CreateRankTableView()
     local list = self.model and self.model.showPlayerRankingGroup
     local playerData = list and list[index]
     if playerData then
-      local component = DailyChallengeBoardPlayerItem(gameObj, playerData, RankTypeMap[TabKeys.SurveyRanking])
+      local component = DailyChallengeBoardPlayerItem(gameObj, playerData, self:_GetCurRankType())
       cellComps[gameObj] = self.binder:BindComponent(component)
     end
     return cell
@@ -311,11 +315,14 @@ function DailyChallengeBoardEntryPanel:_RequestMoreRankData()
     return
   end
   self._rankIsRequesting = true
-  local rankType = RankTypeMap[TabKeys.SurveyRanking]
+  local rankType = self:_GetCurRankType()
   local subTid = self:_GetRankSubTid()
-  local awakerMap = {
-    dailyTeamAwaker = AwakerFilterListController.Instance:GetDailyChallengeRankFilterAwakerMap()
-  }
+  local awakerMap
+  if rankType ~= RankTypeMap[TabKeys.Attention] then
+    awakerMap = {
+      dailyTeamAwaker = AwakerFilterListController.Instance:GetDailyChallengeRankFilterAwakerMap()
+    }
+  end
   RankController.Instance:QueryRankData(rankType, subTid, curListNum + 1, perQueryNum, function()
     self._rankIsRequesting = false
     if self.ui then
@@ -328,10 +335,8 @@ function DailyChallengeBoardEntryPanel:_RequestMoreRankData()
 end
 
 function DailyChallengeBoardEntryPanel:_RequestCurrentBoardData()
-  if self.model.showingBoard == TabKeys.SurveyRanking then
+  if RankTypeMap[self.model.showingBoard or 0] then
     self:_RequestRankData()
-  elseif self.model.showingBoard == TabKeys.RankAward then
-    self:_RequestRankRewardInfo(RankTypeMap[TabKeys.RankAward])
   end
 end
 
@@ -345,11 +350,10 @@ function DailyChallengeBoardEntryPanel:_RefreshRoleBoardIfActive()
   if self._isRequesting then
     return
   end
-  local boardIndex = self._tabKey
   local list = self.model.showPlayerRankingGroup or {}
   local rankViewData = self.model:GetRankViewData() or {}
   local isSettling = rankViewData.settling
-  local groupNull = self.ui["Group_Null_" .. boardIndex]
+  local groupNull = self.ui.Group_Null_SurveyRanking
   if groupNull then
     self:SetActive(groupNull, 0 == #list or isSettling)
     self:SetText(groupNull, isSettling and LT.Text("DailyChallengeLiquidation") or LT.Text("DailyChallengeEmptyTips"))
@@ -363,7 +367,7 @@ function DailyChallengeBoardEntryPanel:_RefreshRoleBoardIfActive()
       self:SetText(self.ui.Text_C_NoTask, "")
     end
   end
-  local scrollViewRole = self.ui["ScrollView_Role_" .. boardIndex]
+  local scrollViewRole = self.ui.ScrollView_Role_SurveyRanking
   if scrollViewRole then
     self:SetActive(scrollViewRole, not isSettling)
   end
@@ -373,26 +377,49 @@ function DailyChallengeBoardEntryPanel:_RefreshRoleBoardIfActive()
   self:RefreshMeInfo()
 end
 
-function DailyChallengeBoardEntryPanel:_RefreshAwardRuleBoardIfActive()
-  if self.model.showingBoard ~= RankAwardTab then
-    return
-  end
-end
-
 function DailyChallengeBoardEntryPanel:SetShowingBoard(boardIndex)
   self._tabKey = boardIndex
+  if not RankTypeMap[boardIndex] then
+    self:_RefreshView()
+    self:_RefreshRankListSettlementNotice()
+    return
+  end
+  local curRankType = self:_GetCurRankType()
+  self.model:SetRankType(curRankType)
+  local isModeSwitch = self._lastReqRankType ~= curRankType
   self.model:SetShowingBoard(boardIndex)
   self:_RefreshView()
   self:_RefreshRankListSettlementNotice()
+  if isModeSwitch then
+    RankModel.Instance:ClearRank(curRankType, self:_GetRankSubTid())
+    self.model:SetRankViewData()
+    self:_RefreshRoleBoardIfActive()
+    self:_ResetRankScrollPos()
+    self:_RequestRankData()
+  end
 end
 
 function DailyChallengeBoardEntryPanel:_RefreshView()
-  local isSurvey = self._tabKey == TabKeys.SurveyRanking
+  local isSurvey = RankTypeMap[self._tabKey]
   local isAward = self._tabKey == TabKeys.RankAward
+  local isFriendMode = self._tabKey == TabKeys.Attention
+  if self.ui.Btn_FilterAwaker then
+    self:SetActive(self.ui.Btn_FilterAwaker, not isFriendMode)
+    if not isFriendMode then
+      self:_RefreshFilterAwakerBtnState()
+    end
+  end
   self:SetActive(self.ui.Group_SurveyRanking, isSurvey)
   self:SetActive(self.ui.Group_RankAward, isAward)
-  self:SetButtonChosen(self.ui.Btn_Game, isSurvey)
-  self:SetButtonChosen(self.ui.Btn_Activity, isAward)
+  if self.ui.Btn_Game then
+    self:SetButtonChosen(self.ui.Btn_Game, self._tabKey == TabKeys.SurveyRanking)
+  end
+  if self.ui.Btn_Activity then
+    self:SetButtonChosen(self.ui.Btn_Activity, self._tabKey == TabKeys.RankAward)
+  end
+  if self.ui.Btn_Attention then
+    self:SetButtonChosen(self.ui.Btn_Attention, self._tabKey == TabKeys.Attention)
+  end
   if isSurvey then
     self._roleTableView:ReloadData()
   end
@@ -414,6 +441,9 @@ function DailyChallengeBoardEntryPanel:_OnSaveAwakerFilter(filterType)
   if filterType ~= CommonDefine.AwakerFilterType.DailyChallengeRank then
     return
   end
+  if self._tabKey == TabKeys.Attention then
+    return
+  end
   self:_RefreshFilterAwakerBtnState()
   self:SetShowingBoard(self._tabKey)
   self:_ResetRankScrollPos()
@@ -426,15 +456,15 @@ function DailyChallengeBoardEntryPanel:RefreshMeInfo()
   end
   local boardIndex = self.model.showingBoard
   local UI_MeInfo
-  if boardIndex == TabKeys.SurveyRanking then
-    UI_MeInfo = self.ui.UI_MeInfo_SurveyRanking
-  elseif boardIndex == TabKeys.RankAward then
+  if boardIndex == TabKeys.RankAward then
     UI_MeInfo = self.ui.UI_MeInfo_RankAward
+  else
+    UI_MeInfo = self.ui.UI_MeInfo_SurveyRanking
   end
   if not UI_MeInfo then
     return
   end
-  local rankType = self._surveyRankType
+  local rankType = self:_GetCurRankType()
   local rankCfg
   local rankViewData = self.model:GetRankViewData() or {}
   local rankIdx = rankViewData.personalIndex or 0
@@ -480,8 +510,7 @@ function DailyChallengeBoardEntryPanel:InitAwardShowData()
     return self._awardShowData
   end
   local currentSeasonId = DailyChallengeDataUtils.GetNowSeasonTid() or 0
-  do return SeasonRankStrategy.GetSortedRewardShowData, Strategy end
-  return SeasonRankStrategy.GetSortedRewardShowData, Strategy, currentSeasonId
+  return SeasonRankStrategy.GetSortedRewardShowData(Strategy, currentSeasonId)
 end
 
 function DailyChallengeBoardEntryPanel:OnClose()
@@ -493,7 +522,7 @@ function DailyChallengeBoardEntryPanel:_ReqDailyChallengeData()
 end
 
 function DailyChallengeBoardEntryPanel:_CheckAndShowFirstLoadTip()
-  local rankType = RankTypeMap[TabKeys.SurveyRanking]
+  local rankType = self:_GetCurRankType()
   local subTid = self:_GetRankSubTid()
   local rankList = RankModel.Instance:GetRankListData(rankType, subTid)
   self._isRequesting = true
@@ -512,20 +541,29 @@ function DailyChallengeBoardEntryPanel:_CheckAndShowFirstLoadTip()
   end
 end
 
+function DailyChallengeBoardEntryPanel:_GetCurRankType()
+  return RankTypeMap[self._tabKey] or RankTypeMap[TabKeys.SurveyRanking]
+end
+
 function DailyChallengeBoardEntryPanel:_RequestRankData(dontReset)
-  if TabKeys.SurveyRanking ~= self._tabKey then
+  if not RankTypeMap[self._tabKey] then
     return
   end
   self._rankIsRequesting = false
   self._isRequesting = true
+  local rankType = self:_GetCurRankType()
+  self.model:SetRankType(rankType)
+  self._lastReqRankType = rankType
   if not dontReset then
-    RankModel.Instance:ResetRankType(RankTypeMap[TabKeys.SurveyRanking], self:_GetRankSubTid())
+    RankModel.Instance:ResetRankType(rankType, self:_GetRankSubTid())
   end
-  local rankType = RankTypeMap[TabKeys.SurveyRanking]
   local subTid = self:_GetRankSubTid()
-  local awakerMap = {
-    dailyTeamAwaker = AwakerFilterListController.Instance:GetDailyChallengeRankFilterAwakerMap()
-  }
+  local awakerMap
+  if rankType ~= RankTypeMap[TabKeys.Attention] then
+    awakerMap = {
+      dailyTeamAwaker = AwakerFilterListController.Instance:GetDailyChallengeRankFilterAwakerMap()
+    }
+  end
   NetBlockMgr.Instance:CancelBlocked(true)
   RankController.Instance:QueryRankData(rankType, subTid, 1, INITIAL_QUERY_NUM, function()
     self._isRequesting = false
@@ -550,15 +588,6 @@ end
 function DailyChallengeBoardEntryPanel:_GetRankSubTid()
   local seasonTid = self.model and self.model:GetSeasonTid() or 0
   return seasonTid > 0 and seasonTid or nil
-end
-
-function DailyChallengeBoardEntryPanel:_RequestRankRewardInfo(rankType)
-  if not rankType then
-    return
-  end
-  self.model:RequestRankRewardInfo(rankType, function()
-    self:_RefreshAwardRuleBoardIfActive()
-  end)
 end
 
 return DailyChallengeBoardEntryPanel

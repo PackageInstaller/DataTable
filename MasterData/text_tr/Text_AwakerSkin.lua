@@ -15,7 +15,7 @@ local Text_AwakerSkin = readonly({
     Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
   },
   AwakerSkin_133479_Name = {
-    Text = "Zincir Kırıcı An"
+    Text = "Zincir Kırıcı"
   },
   AwakerSkin_133707_Name = {
     Text = "Sarmal Anımsama"

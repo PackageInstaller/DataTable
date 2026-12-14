@@ -36,8 +36,7 @@ end
 
 function ClientDataUtils.GetClientSubData(subKey, defaultValue)
   local mainKey = cd.ClientDataMainKey.Client
-  do return ClientDataUtils.GetData, mainKey, subKey end
-  return ClientDataUtils.GetData, mainKey, subKey, defaultValue
+  return ClientDataUtils.GetData(mainKey, subKey, defaultValue)
 end
 
 function ClientDataUtils.SetClientSubData(subKey, value, isSave)

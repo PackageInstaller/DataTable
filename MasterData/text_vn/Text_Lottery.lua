@@ -96,24 +96,6 @@ local Text_Lottery = readonly({
   Lottery_141554_Name = {
     Text = "Phép Màu Thuần Bạch"
   },
-  Lottery_143761_DrawBtnText = {
-    Text = "Văn bản tạm thời"
-  },
-  Lottery_143761_DrawTitle = {
-    Text = "Văn bản tạm thời"
-  },
-  Lottery_143761_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Lottery_143761_RuleContent = {
-    Text = "<Title:Giới thiệu>\n1, Mỗi lần đổi sẽ tiêu tốn \"Tạm thời\"/\"Tạm thời\"/\"Tạm thời\" × 750, ngẫu nhiên nhận được năm phần thưởng vật phẩm trong \"Tạm thời\".\n2, Phần thưởng vật phẩm của mỗi \"Tạm thời\"được chia thành hai loại: \"Đặc biệt vật phẩm\" và \"Vật phẩm bình thường\". Khi đặt lại có thể khôi phục số lượng còn lại của phần thưởng đặc biệt về giới hạn tối đa, quy tắc cụ thể như sau:\n(1)2 lần đặt lại đầu tiên: Khi \"Đặc biệt vật phẩm\" không còn số lượng, Người giữ gìn có thể chọn đặt lại, sau khi đặt lại sẽ khôi phục số lượng còn lại của \"Đặc biệt vật phẩm\" và \"Vật phẩm bình thường\" về giới hạn tối đa; cũng có thể chọn tiếp tục đổi, khi \"Vật phẩm bình thường\" cũng không còn số lượng thì phải đặt lại mới có thể tiếp tục đổi.\n(2)Từ lần đặt lại thứ 3 trở đi: Chỉ có thể đặt lại khi \"Vật phẩm bình thường\" không còn số lượng, việc đặt lại sẽ khôi phục số lượng còn lại của \"Vật phẩm bình thường\" về giới hạn tối đa, \"Đặc biệt vật phẩm\" sẽ không được đặt lại nữa."
-  },
-  Lottery_143762_Name = {
-    Text = "Văn bản tạm thời"
-  },
-  Lottery_143763_Name = {
-    Text = "Văn bản tạm thời"
-  },
   Lottery_147104_Name = {
     Text = "Văn bản tạm thời"
   },
@@ -131,6 +113,24 @@ local Text_Lottery = readonly({
   },
   Lottery_147106_Name = {
     Text = "Văn bản tạm thời"
+  },
+  Lottery_151581_Name = {
+    Text = "Điệu nhảy đôi lãng mạn"
+  },
+  Lottery_151582_DrawBtnText = {
+    Text = "Luyện thuốc"
+  },
+  Lottery_151582_DrawTitle = {
+    Text = "Vạc Ma Dược"
+  },
+  Lottery_151582_Name = {
+    Text = "Đấu súng đôi"
+  },
+  Lottery_151582_RuleContent = {
+    Text = "<Title:Giới thiệu>\n1, Mỗi lần trao đổi sẽ tiêu hao \"Dấu Ấn Cóc Đen\"/\"Dấu Ấn Cóc Trắng\"/\"Dấu Ấn Cóc Xinh Đẹp\" × 750, nhận ngẫu nhiên phần thưởng gồm năm vật phẩm từ \"Vạc Ma Dược\".\n2, Phần thưởng vật phẩm trong mỗi \"Vạc Ma Dược\" được chia thành \"Đặc biệt vật phẩm\" và \"Vật phẩm bình thường\". Khi đặt lại, có thể đưa số lượng còn lại của phần thưởng \"Đặc biệt vật phẩm\" về giới hạn tối đa. Quy tắc cụ thể như sau:\n(1) Trong 2 lần đặt lại đầu tiên: Khi \"Đặc biệt vật phẩm\" không còn số lượng, người giữ bí mật có thể chọn đặt lại; sau khi đặt lại, số lượng còn lại của \"Đặc biệt vật phẩm\" và \"Vật phẩm bình thường\" sẽ được đưa về giới hạn tối đa. Người giữ bí mật cũng có thể chọn tiếp tục trao đổi; khi \"Vật phẩm bình thường\" cũng không còn số lượng, bắt buộc phải đặt lại mới có thể tiếp tục trao đổi.\n(2) Từ lần đặt lại thứ 3 trở đi: Chỉ có thể đặt lại khi \"Vật phẩm bình thường\" không còn số lượng. Việc đặt lại sẽ đưa số lượng còn lại của \"Vật phẩm bình thường\" về giới hạn tối đa; \"Đặc biệt vật phẩm\" sẽ không được đặt lại nữa."
+  },
+  Lottery_151583_Name = {
+    Text = "Xe tải tự sát"
   },
   Lottery_44279_DrawBtnText = {
     Text = "Đổi sản phẩm"
@@ -292,7 +292,7 @@ local Text_Lottery = readonly({
     Text = "Phòng khám thần kinh"
   },
   Lottery_79567_RuleContent = {
-    Text = "<Title:Tổng quan>\n1. Mỗi lần \"Nộp báo cáo\" sẽ tiêu tốn 1000 \"Báo cáo chẩn đoán\", ngẫu nhiên nhận được 5 phần thưởng vật phẩm trong \"Phòng trị liệu thần kinh\".\n2. Phần thưởng vật phẩm trong \"Phòng trị liệu thần kinh\"được chia thành 2 loại: \"Vật phẩm đặc biệt\" và \"Vật phẩm thông thường\", khi thiết lập lại có thể làm cho số lượng phần thưởng vật phẩm đặc biệt còn lại được đặt lại về giới hạn tối đa, quy tắc cụ thể như sau:\n(1)5 lần thiết lập đầu tiên: Khi \"Vật phẩm đặc biệt\" không còn số lượng còn lại, Người giữ gìn có thể chọn cách thiết lập lại, sau khi thiết lập lại sẽ đưa \"Vật phẩm đặc biệt\" và \"Vật phẩm thông thường\" số lượng còn lại reset về giới hạn tối đa; cũng có thể chọn tiếp tục đổi, khi \"Vật phẩm thông thường\" cũng không còn số lượng còn lại, phải thiết lập lại mới có thể tiếp tục đổi.\n(2)Khi thiết lập lại lần thứ 6 và các lần sau: Chỉ có thể thiết lập lại khi \"Vật phẩm thông thường\" không còn số lượng còn lại, thiết lập lại sẽ đưa số lượng còn lại của \"Vật phẩm thông thường\" về giới hạn tối đa, \"Vật phẩm đặc biệt\" sẽ không còn được thiết lập lại."
+    Text = "<Title:Giới thiệu>\n1, Mỗi lần \"Nộp báo cáo\" sẽ tiêu hao 1000 \"Báo cáo chẩn đoán\", ngẫu nhiên nhận được 5 phần thưởng vật phẩm trong \"Phòng khám thần kinh\".\n2, Phần thưởng vật phẩm của \"Phòng khám thần kinh\" chia làm hai loại là \"Đặc biệt vật phẩm\" và \"Vật phẩm bình thường\", khi đặt lại có thể đặt lại số lượng còn lại của phần thưởng Đặc biệt vật phẩm về giới hạn tối đa, quy tắc cụ thể là:\n(1) 5 lần đặt lại đầu: Khi \"Đặc biệt vật phẩm\" không còn số lượng còn lại, người giữ bí mật có thể chọn đặt lại, sau khi đặt lại sẽ đặt lại số lượng còn lại của \"Đặc biệt vật phẩm\" và \"Vật phẩm bình thường\" về giới hạn tối đa; cũng có thể chọn tiếp tục đổi, khi \"Vật phẩm bình thường\" cũng không còn số lượng còn lại, phải tiến hành đặt lại mới có thể tiếp tục đổi.\n(2) Lần đặt lại thứ 6 trở đi: Chỉ sau khi \"Vật phẩm bình thường\" không còn số lượng còn lại mới có thể tiến hành đặt lại, đặt lại sẽ đặt lại số lượng còn lại của \"Vật phẩm bình thường\" về giới hạn tối đa, \"Đặc biệt vật phẩm\" sẽ không đặt lại nữa."
   },
   Lottery_81263_DrawBtnText = {
     Text = "Giao phó lá cờ"

@@ -63,33 +63,27 @@ function M:remove_download(cb)
 end
 
 function M:get_download_state()
-  do return self._data.multi_task_impl.get_download_state_impl end
-  return self._data.multi_task_impl.get_download_state_impl, self._data.multi_task_impl
+  return self._data.multi_task_impl:get_download_state_impl()
 end
 
 function M:task_id()
-  do return self._data.multi_task_impl.task_id_impl end
-  return self._data.multi_task_impl.task_id_impl, self._data.multi_task_impl
+  return self._data.multi_task_impl:task_id_impl()
 end
 
 function M:task_tag_name()
-  do return self._data.multi_task_impl.task_tag_name_impl end
-  return self._data.multi_task_impl.task_tag_name_impl, self._data.multi_task_impl
+  return self._data.multi_task_impl:task_tag_name_impl()
 end
 
 function M:task_info()
-  do return self._data.multi_task_impl.task_info_impl end
-  return self._data.multi_task_impl.task_info_impl, self._data.multi_task_impl
+  return self._data.multi_task_impl:task_info_impl()
 end
 
 function M:is_downloading()
-  do return self._data.multi_task_impl.is_downloading_impl end
-  return self._data.multi_task_impl.is_downloading_impl, self._data.multi_task_impl
+  return self._data.multi_task_impl:is_downloading_impl()
 end
 
 function M:get_download_properties()
-  do return self._data.multi_task_impl.get_download_properties end
-  return self._data.multi_task_impl.get_download_properties, self._data.multi_task_impl
+  return self._data.multi_task_impl:get_download_properties()
 end
 
 function M:update_download_properties(properties)

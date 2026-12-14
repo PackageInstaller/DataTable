@@ -381,13 +381,11 @@ end
 get_sys_network_type_async()
 
 function Sysinfo.network_type()
-  do return get_network_type end
-  return get_network_type, last_network_name
+  return get_network_type(last_network_name)
 end
 
 function Sysinfo.network_type_cache()
-  do return get_network_type end
-  return get_network_type, last_network_name
+  return get_network_type(last_network_name)
 end
 
 function Sysinfo.network_type_name()
@@ -545,8 +543,7 @@ function Sysinfo.manifest_meta_data()
 end
 
 function Sysinfo.idfa()
-  do return end
-  return M.Sysinfo.utdid, nil
+  return M.Sysinfo.utdid()
 end
 
 local uuid
@@ -827,8 +824,7 @@ function Sysinfo.battery_ext(_filter, cb)
 end
 
 function Sysinfo.launch_battery()
-  do return end
-  return M.Sysinfo.battery, nil
+  return M.Sysinfo.battery()
 end
 
 function Sysinfo.device_info(_types, _cb)
@@ -945,8 +941,7 @@ function File.writefile(filename, filedata, append, is_b64)
     js_log("writefile error!!! invalid data")
     return false
   end
-  do return File.writefile_fullpath, file_path, filedata end
-  return File.writefile_fullpath, file_path, filedata, append
+  return File.writefile_fullpath(file_path, filedata, append)
 end
 
 function File.writefile_fullpath(filepath, filedata, append, is_b64)
@@ -985,8 +980,7 @@ end
 function File.readfile(filename, from_bundle)
   local path = string.format("%s/%s", user_dir_cache, filename)
   if from_bundle then
-    do return _ejoysdk.lread end
-    return _ejoysdk.lread, filename, filename, nil
+    return _ejoysdk.lread(filename)
   else
     local ret, data = pcall(wx_fs.readFileSync, path, "utf-8")
     return ret and data or nil
@@ -1056,8 +1050,7 @@ end
 File.sep = "/"
 
 function File.join(path)
-  do return table.concat, path end
-  return table.concat, path, File.sep
+  return table.concat(path, File.sep)
 end
 
 function File.dirname(path)
@@ -1066,8 +1059,7 @@ function File.dirname(path)
 end
 
 function File.process_rename(src_fullpath, dst_fullpath)
-  do return LUA_FILE.rename, src_fullpath end
-  return LUA_FILE.rename, src_fullpath, dst_fullpath
+  return LUA_FILE.rename(src_fullpath, dst_fullpath)
 end
 
 function File.process_batch_rename(map, cb)
@@ -1196,8 +1188,7 @@ function File.file_md5(_path)
 end
 
 function File.process_md5(file_path)
-  do return File.file_md5 end
-  return File.file_md5, file_path
+  return File.file_md5(file_path)
 end
 
 function File.process_batch_md5(file_list, cb)
@@ -1354,8 +1345,7 @@ M.UnRecoverKeyStore = KeyStore
 local SPRawKeyStore = {}
 
 function SPRawKeyStore.get(sp_name, key)
-  do return M.KeyStore.get end
-  return M.KeyStore.get, sp_name .. key, key
+  return M.KeyStore.get(sp_name .. key)
 end
 
 function SPRawKeyStore.set(sp_name, key, value, _apply)
@@ -1979,15 +1969,13 @@ function WebSocket:_init(params)
   if params.onclose then
     self.ws_task:onClose(function(res)
       js_log("onClose:", res)
-      do return params.onclose end
-      return params.onclose, res, res
+      return params.onclose(res)
     end)
   end
   if params.onerror then
     self.ws_task:onError(function(res)
       js_log("onError:", res)
-      do return params.onerror end
-      return params.onerror, res, res
+      return params.onerror(res)
     end)
   end
 end

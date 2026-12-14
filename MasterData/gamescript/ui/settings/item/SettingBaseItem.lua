@@ -24,35 +24,28 @@ function SettingBaseItem:InitBaseUIElement()
       titleComp.fontSize = defaultFontSize
     end
   end, function()
-    do return LT.Text end
-    return LT.Text, model.titleText
+    return LT.Text(model.titleText)
   end)
   binder:BindToText(self.ui.Text_Tips, function()
-    do return LT.Text end
-    return LT.Text, model.tipsText
+    return LT.Text(model.tipsText)
   end)
   binder:BindToVisible(self.ui.Text_Tips, function()
     return model.tipsText ~= ""
   end)
   binder:BindToVisible(self.ui.Group_Slider1, function()
-    do return self.IsSettingItemType, self end
-    return self.IsSettingItemType, self, SettingItemType.SliderNoText
+    return self:IsSettingItemType(SettingItemType.SliderNoText)
   end)
   binder:BindToVisible(self.ui.Group_Slider2, function()
-    do return self.IsSettingItemType, self end
-    return self.IsSettingItemType, self, SettingItemType.SliderText
+    return self:IsSettingItemType(SettingItemType.SliderText)
   end)
   binder:BindToVisible(self.ui.Group_Btn1, function()
-    do return self.IsSettingItemType, self end
-    return self.IsSettingItemType, self, SettingItemType.BtnToggle
+    return self:IsSettingItemType(SettingItemType.BtnToggle)
   end)
   binder:BindToVisible(self.ui.Group_Btn2, function()
-    do return self.IsSettingItemType, self end
-    return self.IsSettingItemType, self, SettingItemType.BtnSingle
+    return self:IsSettingItemType(SettingItemType.BtnSingle)
   end)
   binder:BindToVisible(self.ui.Group_Drop, function()
-    do return self.IsSettingItemType, self end
-    return self.IsSettingItemType, self, SettingItemType.BtnDrop
+    return self:IsSettingItemType(SettingItemType.BtnDrop)
   end)
 end
 

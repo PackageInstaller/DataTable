@@ -79,8 +79,7 @@ function CompGuideNoteTaskItem:_GetDisplayTaskState()
   if self:_IsGuideNoteActivityFull() then
     return TaskState.Done
   end
-  do return BpTaskModel.Instance.GetTaskState, BpTaskModel.Instance end
-  return BpTaskModel.Instance.GetTaskState, BpTaskModel.Instance, self.uid
+  return BpTaskModel.Instance:GetTaskState(self.uid)
 end
 
 function CompGuideNoteTaskItem:_OnBindRewards()
@@ -143,18 +142,13 @@ function CompGuideNoteTaskItem:OnReceiveClick()
   local weeklyLimit = DT.GetConstant("BPExpWeeklyLimit")
   local taskCfg = TaskDataUtils.GetConfig(self.tid)
   local taskType = taskCfg and taskCfg.TaskType or nil
-  Logger.Debug("[CompGuideNoteTaskItem] OnReceiveClick uid =", self.uid, "tid =", self.tid, "weeklyExp =", weeklyExp, "weeklyLimit =", weeklyLimit, "taskCfg.TaskType =", taskType or "nil")
   if weeklyExp >= weeklyLimit and taskType and taskType ~= CommonDefine.TaskType.TaskType_Period then
-    Logger.Debug("[CompGuideNoteTaskItem] OnReceiveClick 已达周经验上限，拦截领奖")
     Alert.ShowStr(LT.Text("BPExpWeeklyLimitTxt"))
   end
   local taskSvrIdx = self.taskSvrIndex or 0
-  Logger.Debug("[CompGuideNoteTaskItem] OnReceiveClick taskSvrIdx =", taskSvrIdx)
   if taskSvrIdx == CommonDefine.TaskServerIndex.Daily or taskSvrIdx == CommonDefine.TaskServerIndex.Weekly then
-    Logger.Debug("[CompGuideNoteTaskItem] OnReceiveClick ReqOnTaskGainAllPrize taskSvrIdx =", taskSvrIdx)
     TaskController.Instance:ReqOnTaskGainAllPrize(taskSvrIdx)
   else
-    Logger.Debug("[CompGuideNoteTaskItem] OnReceiveClick TaskComplete uid =", self.uid)
     TaskDataUtils.TaskComplete(self.uid)
   end
 end

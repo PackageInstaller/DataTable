@@ -21,14 +21,16 @@ end
 function CommonCoinCostCom:UpdateCoinCost(itemTid, costNum, costFormatOrNil, oriFormatOrNil)
   self:UpdateItem(itemTid)
   local ownNum = ItemDataUtils.GetItemNum(itemTid)
+  local costStr = UICurrencyUtils.FormatTradeNum(costNum)
+  local ownStr = UICurrencyUtils.FormatTradeNum(ownNum)
   local nowStr = costFormatOrNil or "{2}/{1}"
   for i = 1, 2 do
-    nowStr = string.gsub(nowStr, "{" .. i .. "}", 1 == i and costNum or ownNum)
+    nowStr = string.gsub(nowStr, "{" .. i .. "}", 1 == i and costStr or ownStr)
   end
   self:UpdateNow(nowStr)
   local oriStr = oriFormatOrNil or ""
   for i = 1, 2 do
-    oriStr = string.gsub(oriStr, "{" .. i .. "}", 1 == i and costNum or ownNum)
+    oriStr = string.gsub(oriStr, "{" .. i .. "}", 1 == i and costStr or ownStr)
   end
   self:UpdateOriValue(oriStr)
   self.ui.Text_Coin_Original:SetActive("" ~= oriStr)
@@ -41,6 +43,9 @@ function CommonCoinCostCom:UpdateItem(itemId)
 end
 
 function CommonCoinCostCom:UpdateNow(needStr)
+  if type(needStr) == "number" then
+    needStr = UICurrencyUtils.FormatTradeNum(needStr)
+  end
   self.binder:SetText(self.ui.Text_Coin_Now, LT.Text(needStr))
 end
 

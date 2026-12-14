@@ -54,8 +54,7 @@ function DungeonMaterialCell:_RefreshInfo()
     self:AddButtonClickListener(self.ui.Btn_Click, System.fn(self, self._OnClick))
   end
   self.binder:BindComponent(RedDotComponent(self.ui.Com_RedDot, CommonDefine.RedDotType.TextNew, nil, function()
-    do return self.redFunc end
-    return self.redFunc, self.stageGroupId
+    return self.redFunc(self.stageGroupId)
   end))
 end
 

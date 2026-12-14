@@ -18,14 +18,12 @@ end
 
 function M.is_in_log_blacklist(event_name)
   local blacklist = Cfg.get_log_blacklist()
-  do return is_in_blacklist, blacklist end
-  return is_in_blacklist, blacklist, event_name
+  return is_in_blacklist(blacklist, event_name)
 end
 
 function M.is_in_event_blacklist(event_name)
   local blacklist = Cfg.get_event_blacklist()
-  do return is_in_blacklist, blacklist end
-  return is_in_blacklist, blacklist, event_name
+  return is_in_blacklist(blacklist, event_name)
 end
 
 return M

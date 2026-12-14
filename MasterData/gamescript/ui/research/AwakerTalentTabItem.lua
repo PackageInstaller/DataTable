@@ -37,8 +37,7 @@ function AwakerTalentTabItem:BindRedDotComponent(uiRed)
 end
 
 function AwakerTalentTabItem:ShowRedDot()
-  do return TalentDataUtils.HasCanUnlockTalentBySchool end
-  return TalentDataUtils.HasCanUnlockTalentBySchool, self.tabType
+  return TalentDataUtils.HasCanUnlockTalentBySchool(self.tabType)
 end
 
 return AwakerTalentTabItem

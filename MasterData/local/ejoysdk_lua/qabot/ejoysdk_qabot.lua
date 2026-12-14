@@ -36,8 +36,7 @@ function M.gen_cache_concat_sorted_kv(category_tags)
   for _, key in ipairs(keys) do
     table.insert(result, key .. "=" .. tostring(category_tags[key]))
   end
-  do return table.concat, result end
-  return table.concat, result, "&", ipairs(keys)
+  return table.concat(result, "&")
 end
 
 function M.ask_question(params, cb)

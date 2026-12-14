@@ -308,8 +308,7 @@ function M.update_local_progress_notification(task_info, ext, config)
     ext = ext or {},
     config = config or {}
   }
-  do return M.update_local_progress_notification_custom end
-  return M.update_local_progress_notification_custom, params
+  return M.update_local_progress_notification_custom(params)
 end
 
 function M.update_local_progress_notification_custom(_params)

@@ -676,8 +676,7 @@ function M.publish_using_res_version(_res_key, version)
 end
 
 function M.is_sub_pkg()
-  do return end
-  return SUB_PKG_INTERCEPTOR.is_sub_pkg, nil
+  return SUB_PKG_INTERCEPTOR.is_sub_pkg()
 end
 
 return M

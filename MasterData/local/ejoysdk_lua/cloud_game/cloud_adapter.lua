@@ -248,8 +248,7 @@ function M.get_cloud_mode()
 end
 
 function M.get_play_config()
-  do return end
-  return CG.get_current_play_config, nil
+  return CG.get_current_play_config()
 end
 
 function M.show_tips(msg)
@@ -269,8 +268,7 @@ function M.clip_plain_text(label, text)
 end
 
 function M.get_server_config_data()
-  do return end
-  return CG.get_server_config_data, nil
+  return CG.get_server_config_data()
 end
 
 function M.request_cloud_server_config(cb)
@@ -286,19 +284,16 @@ function M.observer_cloud_static_config_refresh(cb)
 end
 
 function M.get_cloud_static_config()
-  do return end
-  return CG.get_cloud_static_config, nil
+  return CG.get_cloud_static_config()
 end
 
 function M.get_cloud_server_config()
   E.LOG.debug(TAG, "get_cloud_config begin")
-  do return end
-  return CG.get_cloud_server_config, TAG, "get_cloud_config begin"
+  return CG.get_cloud_server_config()
 end
 
 function M.get_cloud_env()
-  do return end
-  return CG.get_cloud_env, nil
+  return CG.get_cloud_env()
 end
 
 function M.check_game_file_valid(params, cb)
@@ -306,8 +301,7 @@ function M.check_game_file_valid(params, cb)
 end
 
 function M.get_config_game_res_info()
-  do return end
-  return CG.get_config_game_res_info, nil
+  return CG.get_config_game_res_info()
 end
 
 function M.resume_game()
@@ -316,8 +310,7 @@ function M.resume_game()
 end
 
 function M.get_min_download_speed()
-  do return end
-  return CG.get_min_download_speed, nil
+  return CG.get_min_download_speed()
 end
 
 function M.set_cloud_game_visibility_change_listener(listener)

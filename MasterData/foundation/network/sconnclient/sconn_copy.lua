@@ -16,8 +16,7 @@ local function cache_create()
     top = 0,
     cache = {}
   }
-  do return setmetatable, raw end
-  return setmetatable, raw, {__index = cache_mt}, cache_mt
+  return setmetatable(raw, {__index = cache_mt})
 end
 
 function cache_mt:insert(data)
@@ -56,8 +55,7 @@ function cache_mt:get(nbytes)
     count = count + n
     i = i - 1
   end
-  do return table.concat end
-  return table.concat, ret, sub_n, sub_v, table.insert, ret, 1, vv, pos + 1
+  return table.concat(ret)
 end
 
 function cache_mt:clear()
@@ -453,8 +451,7 @@ function mt:send(data)
 end
 
 function mt:get_local_address()
-  do return self.v_sock.getsockname end
-  return self.v_sock.getsockname, self.v_sock
+  return self.v_sock:getsockname()
 end
 
 function mt:send_msg(data, header_len, endian)
@@ -468,16 +465,14 @@ end
 
 function mt:recv(out)
   local recv_buf = self.v_recv_buf
-  do return recv_buf.pop_all, recv_buf end
-  return recv_buf.pop_all, recv_buf, out
+  return recv_buf:pop_all(out)
 end
 
 function mt:recv_msg(out_msg, header_len, endian)
   header_len = header_len or DEF_MSG_HEADER_LEN
   endian = endian or DEF_MSG_ENDIAN
   local recv_buf = self.v_recv_buf
-  do return recv_buf.pop_all_block, recv_buf, out_msg, header_len end
-  return recv_buf.pop_all_block, recv_buf, out_msg, header_len, endian
+  return recv_buf:pop_all_block(out_msg, header_len, endian)
 end
 
 function mt:close()

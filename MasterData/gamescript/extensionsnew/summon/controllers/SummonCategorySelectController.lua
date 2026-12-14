@@ -28,7 +28,7 @@ function SummonCategorySelectController:OnOpenSelectPopup(poolId)
     return
   end
   SummonCategorySelectModel.Instance:InitDraft(poolId)
-  UIManager.Instance:Reopen(Urls.SummonMixPoolLimitPanel, {poolTid = poolId})
+  UIManager.Instance:Reopen(Urls.SummonMixPoolLimitView, {poolTid = poolId})
 end
 
 function SummonCategorySelectController:_BuildOptionalLimitViewData(slot)
@@ -65,8 +65,7 @@ function SummonCategorySelectController:OnOpenCategoryList(slot)
 end
 
 function SummonCategorySelectController:OnSelectForSlot(slot, itemTid)
-  do return SummonCategorySelectModel.Instance.SelectForSlot, SummonCategorySelectModel.Instance, slot end
-  return SummonCategorySelectModel.Instance.SelectForSlot, SummonCategorySelectModel.Instance, slot, itemTid
+  return SummonCategorySelectModel.Instance:SelectForSlot(slot, itemTid)
 end
 
 function SummonCategorySelectController:OnResetDraft()

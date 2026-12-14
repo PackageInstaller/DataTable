@@ -50,6 +50,131 @@ function SummonDataUtils.IsLuckyBagPool(poolId)
   return poolCfg and poolCfg.Type == SummonPoolType.LuckyBag
 end
 
+local WEAPON_POOL_TYPE_SET = {
+  [SummonPoolType.NormalWeapon] = true,
+  [SummonPoolType.LimitWeapon] = true
+}
+local weapon2PoolTidListCache
+
+local function BuildWeaponPoolCache()
+  local cache = {}
+  for poolTid, poolCfg in pairs(DT.Summon) do
+    if WEAPON_POOL_TYPE_SET[poolCfg.Type] then
+      local addedItemMap = {}
+      local awardFieldList = {
+        poolCfg.SSRAward,
+        poolCfg.SRAward,
+        poolCfg.RAward
+      }
+      for _, dropTid in ipairs(awardFieldList) do
+        local itemTidList = dropTid and (ItemDataUtils.GetDropItemList(dropTid) or {}) or {}
+        for _, itemTid in ipairs(itemTidList) do
+          local itemCfg = DT.Item[itemTid]
+          if itemCfg and itemCfg.Type == CommonDefine.ItemType.Weapon and not addedItemMap[itemTid] then
+            addedItemMap[itemTid] = true
+            local poolList = cache[itemTid]
+            if not poolList then
+              poolList = {}
+              cache[itemTid] = poolList
+            end
+            table.insert(poolList, poolTid)
+          end
+        end
+      end
+    end
+  end
+  return cache
+end
+
+function SummonDataUtils.GetWeaponSummonPools(weaponTid)
+  if nil == weapon2PoolTidListCache then
+    weapon2PoolTidListCache = BuildWeaponPoolCache()
+  end
+  return weapon2PoolTidListCache[weaponTid] or {}
+end
+
+function SummonDataUtils.IsPoolOpenByConfig(poolTid)
+  local poolCfg = DT.Summon[poolTid]
+  if not poolCfg then
+    return false
+  end
+  local now = TimeUtils.GetServerTime()
+  if poolCfg.OpenDate and now < poolCfg.OpenDate or poolCfg.CloseDate and now > poolCfg.CloseDate then
+    return false
+  end
+  return true
+end
+
+function SummonDataUtils.GetWeaponOpenSummonPool(weaponTid)
+  local activityPoolTid
+  for _, poolTid in ipairs(SummonDataUtils.GetWeaponSummonPools(weaponTid)) do
+    local poolCfg = DT.Summon[poolTid]
+    if poolCfg and poolCfg.Type == SummonPoolType.NormalWeapon then
+      return poolTid
+    elseif nil == activityPoolTid and poolCfg and poolCfg.Type == SummonPoolType.LimitWeapon and SummonDataUtils.IsPoolOpenByConfig(poolTid) then
+      activityPoolTid = poolTid
+    end
+  end
+  return activityPoolTid
+end
+
+local awakerNormalPoolCache
+
+function SummonDataUtils.BuildAwakerNormalPoolCache()
+  local cache = {}
+  for poolTid, poolCfg in pairs(DT.Summon) do
+    if poolCfg.Type == SummonPoolType.NormalAwaker and poolCfg.ShowSchool then
+      local awakerSet = {}
+      local awardFieldList = {
+        poolCfg.SSRAward,
+        poolCfg.SRAward,
+        poolCfg.RAward
+      }
+      for _, dropTid in ipairs(awardFieldList) do
+        local itemTidList = dropTid and (ItemDataUtils.GetDropItemList(dropTid) or {}) or {}
+        for _, itemTid in ipairs(itemTidList) do
+          local itemCfg = DT.Item[itemTid]
+          if itemCfg and itemCfg.SubType == cd.ItemSubType.Awaker and itemCfg.SpParam and itemCfg.SpParam[1] then
+            awakerSet[itemCfg.SpParam[1]] = true
+          end
+        end
+      end
+      cache[poolCfg.ShowSchool] = {poolTid = poolTid, awakerSet = awakerSet}
+    end
+  end
+  return cache
+end
+
+function SummonDataUtils.GetAwakerNormalPool(awakerTid)
+  if nil == awakerNormalPoolCache then
+    awakerNormalPoolCache = SummonDataUtils.BuildAwakerNormalPoolCache()
+  end
+  local school = AwakerDataUtils.GetAwakerSchool(awakerTid)
+  local entry = school and awakerNormalPoolCache[school] or nil
+  if entry and entry.awakerSet[awakerTid] then
+    return entry.poolTid
+  end
+  return nil
+end
+
+function SummonDataUtils.GetAwakerUpPool(awakerTid)
+  for poolTid, poolCfg in pairs(DT.Summon) do
+    if poolCfg.Type == SummonPoolType.LimitAwaker and SummonDataUtils.IsPoolOpenByConfig(poolTid) then
+      for _, itemTid in ipairs(poolCfg.DetailItem or {}) do
+        local itemCfg = DT.Item[itemTid]
+        if itemCfg and itemCfg.SubType == cd.ItemSubType.Awaker and itemCfg.SpParam and itemCfg.SpParam[1] == awakerTid then
+          return poolTid
+        end
+      end
+    end
+  end
+  return nil
+end
+
+function SummonDataUtils.GetAwakerOpenSummonPool(awakerTid)
+  return SummonDataUtils.GetAwakerUpPool(awakerTid) or SummonDataUtils.GetAwakerNormalPool(awakerTid)
+end
+
 function SummonDataUtils.IsWishPool(poolId)
   local poolCfg = SummonDataUtils.GetSummonConfig(poolId)
   return poolCfg and poolCfg.Type == SummonPoolType.WishPool
@@ -61,14 +186,12 @@ function SummonDataUtils.IsCategorySelectPool(poolId)
 end
 
 function SummonDataUtils.GetSelectedAwakerTidList(poolId)
-  do return SummonCategorySelectDataUtils.BuildSlotListFromServerData, SummonDataUtils.GetId2SummonData(poolId) end
-  return SummonCategorySelectDataUtils.BuildSlotListFromServerData, SummonDataUtils.GetId2SummonData(poolId)
+  return SummonCategorySelectDataUtils.BuildSlotListFromServerData(SummonDataUtils.GetId2SummonData(poolId))
 end
 
 function SummonDataUtils.HasConfirmedSelection(poolId)
   if SummonDataUtils.IsCategorySelectPool(poolId) then
-    do return SummonCategorySelectDataUtils.IsSelectionConfirmed end
-    return SummonCategorySelectDataUtils.IsSelectionConfirmed, poolId, nil
+    return SummonCategorySelectDataUtils.IsSelectionConfirmed(poolId)
   end
   local selectedMap = SummonDataUtils.GetWishedAwakerMap(poolId)
   return nil ~= selectedMap and nil ~= next(selectedMap)
@@ -96,6 +219,7 @@ function SummonDataUtils.ReqChooseUpAwaker(poolType, summonPoolTid, itemTid, cal
   ProtoManager.Instance:ReqServer("GameRequest", "OnChooseUpAwaker", function(data)
     Logger.Info("OnChooseUpAwaker Successful")
     SummonDataUtils.SetChooseUpSSR(poolType, data)
+    EventMgr.Instance.OnChooseUpAwaker:Dispatch()
     if callback then
       callback()
     end
@@ -424,6 +548,7 @@ function SummonDataUtils.CheckCloseSummonGuide()
   local isFindNewbiePool = false
   for tid, _ in pairs(SummonData.summonPoolData) do
     local poolCfg = SummonDataUtils.GetSummonConfig(tid)
+    assert(poolCfg, "SummonDataUtils.GetSummonConfig(tid) is nil:" .. tid)
     if poolCfg.Type == SummonPoolType.NewbiePool then
       isFindNewbiePool = true
       break
@@ -652,6 +777,9 @@ end
 
 function SummonDataUtils.GetBgImage(poolId)
   local poolCfg = SummonDataUtils.GetSummonConfig(poolId)
+  if poolCfg.Type == SummonPoolType.NormalWeapon and SummonDataUtils.GetChooseUpMapByType(SummonPoolType.NormalWeapon) then
+    return nil
+  end
   local bgImage = poolCfg.BackgroundImage
   if bgImage and string.contains(bgImage, ";") then
     local imgPathList = string.split(bgImage, ";")
@@ -742,8 +870,27 @@ function SummonDataUtils.GetShowPoolList()
       table.insert(showList, SummonDataUtils.CreateEmptyPoolGroup(nil, poolData.tid))
     end
   end
-  if not showLuckyBag and hasLuckyBag then
-    EventMgr.Instance.OnSummonPoolClosed:Dispatch()
+  for i = #showList, 1, -1 do
+    local group = showList[i]
+    if group.poolGroupId and (SummonDataUtils.IsLuckyBagPool(group.poolTidList[1]) or SummonCfgUtils.IsTripleLuckyBagPool(group.poolTidList[1])) then
+      local allOut = true
+      for _, poolTid in ipairs(group.poolTidList) do
+        if not SummonDataUtils.CheckPoolIsSummonOut(poolTid) then
+          allOut = false
+          break
+        end
+      end
+      if allOut then
+        table.remove(showList, i)
+      end
+    end
+  end
+  if not showLuckyBag and hasLuckyBag and not SummonDataUtils._isSummonPoolClosedDispatching then
+    SummonDataUtils._isSummonPoolClosedDispatching = true
+    xpcall(EventMgr.Instance.OnSummonPoolClosed.Dispatch, function(err)
+      Logger.Error("OnSummonPoolClosed Dispatch error: ", err)
+    end, EventMgr.Instance.OnSummonPoolClosed)
+    SummonDataUtils._isSummonPoolClosedDispatching = false
   end
   return showList
 end
@@ -757,13 +904,11 @@ function SummonDataUtils.GetDefaultPoolTidByGroup(poolTidList)
   if SummonDataUtils.IsLuckyBagPool(poolId) and SummonDataUtils.CheckPoolIsSummonOut(poolId) then
     for i = 1, #poolTidList do
       if not SummonDataUtils.CheckPoolIsSummonOut(poolTidList[i]) then
-        do return tonumber end
-        return tonumber, poolTidList[i]
+        return tonumber(poolTidList[i])
       end
     end
   end
-  do return tonumber end
-  return tonumber, poolId, 1, nil, tonumber, poolTidList[i]
+  return tonumber(poolId)
 end
 
 function SummonDataUtils.SetLastSelectedGroupPoolTid(poolTidList, tid)
@@ -943,8 +1088,7 @@ function SummonDataUtils.GetChooseUpSSRAwakerTid(summonPoolType, summonTid)
   if not awakerItemTid then
     return nil
   end
-  do return ItemDataUtils.GetAwakerTidByItemTid end
-  return ItemDataUtils.GetAwakerTidByItemTid, awakerItemTid
+  return ItemDataUtils.GetAwakerTidByItemTid(awakerItemTid)
 end
 
 function SummonDataUtils.GetChooseUpSSRWeaponTid(summonPoolType, summonTid)
@@ -952,8 +1096,7 @@ function SummonDataUtils.GetChooseUpSSRWeaponTid(summonPoolType, summonTid)
   if not awakerTid then
     return nil
   end
-  do return AwakerCfgUtils.GetFirstRecommendWeapon end
-  return AwakerCfgUtils.GetFirstRecommendWeapon, awakerTid
+  return AwakerCfgUtils.GetFirstRecommendWeapon(awakerTid)
 end
 
 function SummonDataUtils.GetChooseUpSSRShool(summonPoolType, summonTid)
@@ -961,8 +1104,7 @@ function SummonDataUtils.GetChooseUpSSRShool(summonPoolType, summonTid)
   if not awakerTid then
     return nil
   end
-  do return AwakerCfgUtils.GetCfgField, "School" end
-  return AwakerCfgUtils.GetCfgField, "School", awakerTid
+  return AwakerCfgUtils.GetCfgField("School", awakerTid)
 end
 
 function SummonDataUtils.SetChooseUpSSR(summonPoolType, tbl)
@@ -1078,6 +1220,7 @@ function SummonDataUtils.SyncSummonPool(data)
     clone.tid = tid
     SummonData.summonPoolData[tid] = clone
   end
+  SummonDataUtils.FilterCloseSummonList()
 end
 
 function SummonDataUtils.FilterCloseSummonList()
@@ -1270,8 +1413,8 @@ function SummonDataUtils.CheckDiscountSummon(poolId)
   return poolCfg and poolCfg.DiscountTicket
 end
 
-function SummonDataUtils.OpenIntroPanel(model)
-  UIManager.Instance:Reopen(Urls.SummonIntroPanel, model)
+function SummonDataUtils.OpenIntroPanel()
+  UIManager.Instance:Reopen(Urls.SummonIntroPanel)
 end
 
 function SummonDataUtils.OpenSummonPanel(poolId, isMainBanner)
@@ -1279,8 +1422,8 @@ function SummonDataUtils.OpenSummonPanel(poolId, isMainBanner)
   UIManager.Instance:Reopen(Urls.SummonPanel, poolId, isMainBanner)
 end
 
-function SummonDataUtils.OpenCareerSelectPanel(model)
-  UIManager.Instance:Reopen(Urls.SummonCareerSelectPanel, model)
+function SummonDataUtils.OpenCareerSelectPanel()
+  UIManager.Instance:Reopen(Urls.SummonCareerSelectPanel)
 end
 
 function SummonDataUtils.IsSummonGainShowPanelOpen()
@@ -1408,8 +1551,7 @@ end
 
 function SummonDataUtils.GetPoolSSRItem(poolTid)
   local dropId = SummonDataUtils.GetCfgByField("SSRAward", poolTid)
-  do return DropDataUtils.GetDropItemTids end
-  return DropDataUtils.GetDropItemTids, dropId
+  return DropDataUtils.GetDropItemTids(dropId)
 end
 
 function SummonDataUtils.GetUpAndNormalList(poolTid)
@@ -1471,12 +1613,15 @@ function SummonDataUtils.OpenItemBuyPanel(shopId)
   local buyTid = goodCfg.Item[1]
   local costId, costNum = table.unpack(goodCfg.Price)
   local maxBuyCount = SummonDataUtils.GetMaxTicketBuyCount(shopId)
+  local goodCfg = DT.Shop[shopId]
+  local stockCount = goodCfg.BuyLimit or 9999999
   local buyData = {
     shopId = shopId,
     buyTid = buyTid,
     costTid = costId,
     costNum = costNum,
     maxBuyCount = maxBuyCount,
+    stockCount = stockCount,
     buyFunc = function(buyCount)
       local isMoneyEnough = costNum <= ItemDataUtils.GetItemNum(costId)
       if not isMoneyEnough then
@@ -1497,8 +1642,7 @@ function SummonDataUtils.GetMaxTicketBuyCount(shopId)
   local buyMaxNum = goodCfg.BuyLimit or 9999999
   local costTid, price = table.unpack(goodCfg.Price)
   local haveMoney = ItemDataUtils.GetItemNum(costTid)
-  do return math.min, (math.floor(haveMoney / price)) end
-  return math.min, math.floor(haveMoney / price), buyMaxNum
+  return math.min(math.floor(haveMoney / price), buyMaxNum)
 end
 
 function SummonDataUtils.CheckSummonHint()
@@ -1534,7 +1678,7 @@ function SummonDataUtils.UseFreeFiveSummon(poolId, count)
   EventMgr.Instance.OnFreeSummon:Dispatch(poolId, SummonDataUtils.id2FivePullFreeCounts[poolId])
 end
 
-function SummonDataUtils.BuildSummonResultCallback(poolId, modelData, onComplete)
+function SummonDataUtils.BuildSummonResultCallback(poolId, onComplete)
   return function(summonResult)
     UIManager.Instance:CloseByUrl(Urls.SummonedAwakerPanel)
     if SummonUiUtils.isQuickSummon then
@@ -1546,14 +1690,14 @@ function SummonDataUtils.BuildSummonResultCallback(poolId, modelData, onComplete
         end
       end
       if not haveFirstSSR then
-        UIManager.Instance:Reopen(Urls.SummonedAwakerPanel, summonResult, poolId, modelData)
+        UIManager.Instance:Reopen(Urls.SummonedAwakerPanel, summonResult, poolId)
       else
-        UIManager.Instance:Reopen(Urls.SummonResultPanel, summonResult, poolId, false, nil, true, modelData)
+        UIManager.Instance:Reopen(Urls.SummonResultPanel, summonResult, poolId, false, nil, true)
       end
     else
-      UIManager.Instance:Reopen(Urls.SummonResultPanel, summonResult, poolId, false, nil, nil, modelData)
+      UIManager.Instance:Reopen(Urls.SummonResultPanel, summonResult, poolId, false, nil, nil)
     end
-    if SummonDataUtils.IsLuckyBagPool(poolId) then
+    if SummonDataUtils.IsLuckyBagPool(poolId) or SummonCfgUtils.IsTripleLuckyBagPool(poolId) then
       EventMgr.Instance.OnLuckyBagSummon:Dispatch()
     end
     if SummonDataUtils.IsFirstResummon(poolId) then
@@ -1589,7 +1733,7 @@ function SummonDataUtils.TryAutoSummonByItemCount(poolId)
   if consumeNum > itemNum then
     return false
   end
-  SummonDataUtils.ReqSummon(poolId, CommonDefine.MultiSummonTimes, CommonDefine.SummonType.Normal, SummonDataUtils.BuildSummonResultCallback(poolId, nil, nil))
+  SummonDataUtils.ReqSummon(poolId, CommonDefine.MultiSummonTimes, CommonDefine.SummonType.Normal, SummonDataUtils.BuildSummonResultCallback(poolId, nil))
   return true
 end
 

@@ -33,8 +33,7 @@ function AwakerDataExpression:GetAttr(attrName)
 end
 
 function AwakerDataExpression:GetStateLayer(stateId)
-  do return StateDataUtils.GetLayer end
-  return StateDataUtils.GetLayer, stateId
+  return StateDataUtils.GetLayer(stateId)
 end
 
 return AwakerDataExpression

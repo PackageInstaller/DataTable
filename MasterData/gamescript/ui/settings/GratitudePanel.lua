@@ -38,8 +38,7 @@ end
 function GratitudePanel:_CalTextWidth(binder, nameStr)
   local nameStr = nameStr .. ","
   binder:SetText(self.ui.Text_Volunteer_Cal, nameStr)
-  do return binder.GetTextPreferredWH, binder end
-  return binder.GetTextPreferredWH, binder, self.ui.Text_Volunteer_Cal, nameStr
+  return binder:GetTextPreferredWH(self.ui.Text_Volunteer_Cal)
 end
 
 function GratitudePanel:_CalcHeight()

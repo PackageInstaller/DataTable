@@ -9,8 +9,7 @@ end
 
 function M.get_backup_dirs()
   local pdir = E.File.get_sys_dirs().program_dir
-  do return E.File.join end
-  return E.File.join, {pdir, surfix}, pdir, surfix
+  return E.File.join({pdir, surfix})
 end
 
 function M.update(file_list, no_need_restart)

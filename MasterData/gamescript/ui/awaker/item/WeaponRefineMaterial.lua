@@ -10,13 +10,11 @@ end
 function WeaponRefineMaterial:OnBind(binder)
   self.binder = binder
   binder:BindToImage(self.ui.Icon_Article, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, self.mtrl.tid
+    return ItemDataUtils.GetItemIcon(self.mtrl.tid)
   end)
   binder:BindToImage(self.ui.Image_Quality, function()
     local config = DT.Item[self.mtrl.tid]
-    do return ItemDataUtils.GetCommonItemBottomQualityFrame, config end
-    return ItemDataUtils.GetCommonItemBottomQualityFrame, config, self.ui.Image_Bg_Black
+    return ItemDataUtils.GetCommonItemBottomQualityFrame(config, self.ui.Image_Bg_Black)
   end)
   binder:BindLongPressButton(self.ui.Btn_Sub_Subtract, function()
   end, function()

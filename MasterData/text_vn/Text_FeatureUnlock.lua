@@ -9,10 +9,10 @@ local Text_FeatureUnlock = readonly({
     Text = "Sau khi hoàn thành nhiệm vụ \"điều tra hành động\" 2-15·thông thường, tính năng sẽ được mở khóa"
   },
   FeatureUnlock_116229_LockTip = {
-    Text = "<Posse:hoàn thành nhiệm vụ 「Tái kiến, Vô Vĩnh Quốc Gia」·phổ thông sau khi mở khóa>"
+    Text = "<Posse:hoàn thành nhiệm vụ \"Tái kiến, Vô Vĩnh Quốc Gia\"·phổ thông sau khi mở khóa>"
   },
   FeatureUnlock_116599_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_116600_FeatureName = {
     Text = "Hoạt động Pollux"
@@ -30,31 +30,28 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành chương 3 · Bình thường của \"Hoạt động điều tra\" tiểu thuyết sao"
   },
   FeatureUnlock_120493_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hoạt động điều tra「Chính vị ngôi sao·Thiên đường」 đã được mở>\n\n<FeatureUnlockDesc:Đuổi theo tin tức của William đã trôi dạt trên biển nhiều tháng, bạn đã đột nhập vào một cơn bão kỳ lạ khó nắm bắt……>"
+    Text = "<FeatureUnlockTitle:Hoạt động điều tra\"Chính vị ngôi sao·Thiên đường\" đã được mở>\n\n<FeatureUnlockDesc:Đuổi theo tin tức của William đã trôi dạt trên biển nhiều tháng, bạn đã đột nhập vào một cơn bão kỳ lạ khó nắm bắt……>"
   },
   FeatureUnlock_120494_FeatureName = {
     Text = "\"Điều tra hoạt động\" Chương 4 Âm tinh · Khó khăn"
   },
   FeatureUnlock_120494_LockTip = {
-    Text = "Hoàn thành chương 3 · Khó khăn và chương 4 · Bình thường của \"Hoạt động điều tra\" tiểu thuyết sao"
-  },
-  FeatureUnlock_120494_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hoạt động điều tra「Thiên đường」·Độ khó khắc nghiệt đã được mở>"
+    Text = "Hoàn thành chương 3 · Bình thường của \"Hoạt động điều tra\" tiểu thuyết sao"
   },
   FeatureUnlock_120989_LockTip = {
     Text = "Chưa được mở"
   },
   FeatureUnlock_120990_LockTip = {
-    Text = "<Posse:Hoàn thành 「Hoạt động điều tra」 chương thứ 4· thường sau khi mở khóa>"
+    Text = "<Posse:Hoàn thành \"Hoạt động điều tra\" chương thứ 4· thường sau khi mở khóa>"
   },
   FeatureUnlock_120991_LockTip = {
-    Text = "<Posse:Hoàn thành 「Khúc nhạc vinh quang của các vì sao」·Thường sau khi mở khóa>"
+    Text = "<Posse:Hoàn thành \"Khúc nhạc vinh quang của các vì sao\"·Thường sau khi mở khóa>"
   },
   FeatureUnlock_122563_FeatureName = {
     Text = "Sự kiện Mùa hè"
   },
   FeatureUnlock_122564_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_123278_LockTip = {
     Text = "Hoàn thành \"Lễ rửa tội bằng bạc và máu\"·Bình thường để mở khóa"
@@ -63,7 +60,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Chưa được mở"
   },
   FeatureUnlock_125344_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_125345_FeatureName = {
     Text = "Hoạt động của Tuần"
@@ -84,10 +81,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Điều tra hành động\" Chương 5 Bài sao ·khó khăn"
   },
   FeatureUnlock_126364_LockTip = {
-    Text = "Hoàn thành \"điều tra hành động\" Bài sao chương 4 · khó khăn và chương 5·bình thường để được mở khóa"
-  },
-  FeatureUnlock_126364_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hành động điều tra \"Nhà Hát Dệt Mệnh\" · Độ khó Khó đã mở>"
+    Text = "Hoàn thành \"điều tra hành động\" Bài sao chương 4·Phổ thông sẽ được mở khóa"
   },
   FeatureUnlock_128099_FeatureName = {
     Text = "Hành Lang Ký Ức"
@@ -99,19 +93,19 @@ local Text_FeatureUnlock = readonly({
     Text = "Tàu hỏa hạnh phúc lao nhanh"
   },
   FeatureUnlock_129507_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_129645_LockTip = {
     Text = "Hoàn thành Điều tra Chương 1-9 chế độ Thường để mở khóa"
   },
   FeatureUnlock_130172_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_130173_FeatureName = {
     Text = "Hoạt động Saya"
   },
   FeatureUnlock_130899_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_130900_FeatureName = {
     Text = "Hoạt động Mosk"
@@ -153,7 +147,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sự kiện Pontos"
   },
   FeatureUnlock_141301_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_141798_FeatureName = {
     Text = "Sự kiện Caraboo"
@@ -168,7 +162,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sự kiện Lotan: Ngư Thần"
   },
   FeatureUnlock_145362_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_146356_FeatureName = {
     Text = "\"Điều tra hành động\" Bài sao Chương 6"
@@ -183,25 +177,10 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Điều tra hành động\" Bài sao Chương 6 ·Khó"
   },
   FeatureUnlock_146357_LockTip = {
-    Text = "Hoàn thành \"Điều tra hành động\" Bài sao Chương 5 · Khó và Chương 6·Thường sau khi mở khóa"
-  },
-  FeatureUnlock_146357_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động \"Đại Tiệc Trên Núi Tuyết\"·Độ khó Khó đã mở>"
-  },
-  FeatureUnlock_147083_LockTip = {
-    Text = "Hoàn thành \"Ngũ Nhật Đàm\"·Thường để mở khóa"
-  },
-  FeatureUnlock_147084_LockTip = {
-    Text = "Chưa được mở"
-  },
-  FeatureUnlock_147085_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
-  },
-  FeatureUnlock_147086_FeatureName = {
-    Text = "Hoạt động nguồn gốc Orci"
+    Text = "Hoàn thành \"Điều tra hành động\" Bài sao Chương 5·Thường sau khi mở khóa"
   },
   FeatureUnlock_147392_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_147393_LockTip = {
     Text = "Chưa được mở"
@@ -233,6 +212,48 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_148488_UnlockDesc = {
     Text = "<FeatureUnlockTitle:Kết hợp mật khế đã mở>\n\n<FeatureUnlockDesc:Misaque đã giải mã từ các văn tịch cổ điển thuật thức kết hợp khắc mật khế vào linh nhân, có thể nâng cao đáng kể hiệu quả tăng cường của mật khế. Hãy thử xem nhé.\nKết hợp mật khế với thể thức tỉnh, nhận thêm thuộc tính chính bổ sung.>"
   },
+  FeatureUnlock_148880_FeatureName = {
+    Text = "Sự kiện Ogier: Tử Thệ"
+  },
+  FeatureUnlock_148881_LockTip = {
+    Text = "Mở khóa sau khi hoàn thành \"Năm Ngày Năm Đêm\"· Thường"
+  },
+  FeatureUnlock_148882_LockTip = {
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
+  },
+  FeatureUnlock_148883_LockTip = {
+    Text = "Chưa được mở"
+  },
+  FeatureUnlock_151449_FeatureName = {
+    Text = "\"Điều tra hành động\" Phần Tinh Thần - Chương 7"
+  },
+  FeatureUnlock_151449_LockTip = {
+    Text = "Mở khóa sau khi hoàn thành \"Điều tra hành động\" Phần Tinh Thần - Chương 6 · Thường"
+  },
+  FeatureUnlock_151449_UnlockDesc = {
+    Text = "<FeatureUnlockTitle:Điều tra hành động \"Thời Khắc Tinh Thần Chính Vị · Văn Bản Tạm\" đã mở>\n\n<FeatureUnlockDesc:Văn bản tạm>"
+  },
+  FeatureUnlock_151450_FeatureName = {
+    Text = "\"Điều tra hành động\" Phần Tinh Thần - Chương 7 · Khó"
+  },
+  FeatureUnlock_151450_LockTip = {
+    Text = "Mở khóa sau khi hoàn thành \"Điều tra hành động\" Phần Tinh Thần - Chương 6 · Thường"
+  },
+  FeatureUnlock_151842_FeatureName = {
+    Text = "Sự kiện Vivian"
+  },
+  FeatureUnlock_151843_LockTip = {
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
+  },
+  FeatureUnlock_152736_FeatureName = {
+    Text = "Sự kiện Thái Tuế"
+  },
+  FeatureUnlock_152737_LockTip = {
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
+  },
+  FeatureUnlock_153714_FeatureName = {
+    Text = "Sự kiện Thần Vương·Tulô"
+  },
   FeatureUnlock_16955_FeatureName = {
     Text = "Vật liệu tổng hợp"
   },
@@ -255,7 +276,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sau khi mở khóa, hoàn thành \"điều tra hành động\" Chương 1·Phổ thông"
   },
   FeatureUnlock_16958_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động 「Với tên sáp tượng」 đã mở>\n\n<FeatureUnlockDesc:Theo manh mối do Jenkin cung cấp, các bạn quyết định đến số 44 phố Southwark để tìm kiếm sự thật đằng sau bình tượng nến…>"
+    Text = "<FeatureUnlockTitle:Điều tra hành động \"Với tên sáp tượng\" đã mở>\n\n<FeatureUnlockDesc:Theo manh mối do Jenkin cung cấp, các bạn quyết định đến số 44 phố Southwark để tìm kiếm sự thật đằng sau bình tượng nến…>"
   },
   FeatureUnlock_16959_FeatureName = {
     Text = "\"điều tra hành động\" thứ3 chương"
@@ -264,7 +285,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành \"điều tra hành động\" Chương 2·Phổ thông sau khi mở khóa"
   },
   FeatureUnlock_16959_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hoạt động điều tra 「Cẩn thận chó dữ」 đã được mở>\n\n<FeatureUnlockDesc:Theo dấu tin đồn về chó địa ngục 「Cerberus」, các điều tra viên của Misaque đã đến thị trấn Rai ở vùng ngoại ô Lentiennam, để tìm hiểu bí ẩn đằng sau các vụ mất tích…>"
+    Text = "<FeatureUnlockTitle:Hoạt động điều tra \"Cẩn thận chó dữ\" đã được mở>\n\n<FeatureUnlockDesc:Theo dấu tin đồn về chó địa ngục \"Cerberus\", các điều tra viên của Misaque đã đến thị trấn Rai ở vùng ngoại ô Lentiennam, để tìm hiểu bí ẩn đằng sau các vụ mất tích…>"
   },
   FeatureUnlock_16960_FeatureName = {
     Text = "Thị trấn hỗn loạn"
@@ -336,7 +357,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Xin hãy mong chờ"
   },
   FeatureUnlock_16971_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động「Mắt Bão」· Độ khó điên cuồng đã mở khóa>"
+    Text = "<FeatureUnlockTitle:Điều tra hành động\"Mắt Bão\"· Độ khó điên cuồng đã mở khóa>"
   },
   FeatureUnlock_16972_FeatureName = {
     Text = "Giấc mơ thám hiểm"
@@ -354,7 +375,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Xin hãy mong chờ"
   },
   FeatureUnlock_16973_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:điều tra hành động 「Cẩn thận chó dữ」·độ khó điên cuồng đã được kích hoạt>"
+    Text = "<FeatureUnlockTitle:điều tra hành động \"Cẩn thận chó dữ\"·độ khó điên cuồng đã được kích hoạt>"
   },
   FeatureUnlock_16977_FeatureName = {
     Text = "\"điều tra hành động\" Chương thứ 4"
@@ -363,7 +384,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sau khi hoàn thành \"điều tra hành động\" Chương 3·Bình thường sẽ được mở khóa"
   },
   FeatureUnlock_16977_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động「Tại nơi yên lặng」đã được mở>\n\n<FeatureUnlockDesc:Bệnh viện tinh thần Rai không phải là ngôi nhà hạnh phúc. Để lật tẩy lớp mặt nạ giả dối, điều tra viên buộc phải đi sâu vào đó……>"
+    Text = "<FeatureUnlockTitle:Điều tra hành động\"Tại nơi yên lặng\"đã được mở>\n\n<FeatureUnlockDesc:Bệnh viện tinh thần Rai không phải là ngôi nhà hạnh phúc. Để lật tẩy lớp mặt nạ giả dối, điều tra viên buộc phải đi sâu vào đó……>"
   },
   FeatureUnlock_16978_FeatureName = {
     Text = "Bảo tàng sáp điên rồ"
@@ -378,7 +399,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sau khi hoàn thành Chương 4·Phổ thông của \"điều tra hành động\""
   },
   FeatureUnlock_16979_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:điều tra hành động 「Mắt Bão」 đã được mở>\n\n<FeatureUnlockDesc:Con tàu xa lạ, cô gái xa lạ, kẻ địch xa lạ. Trôi dạt giữa biển cả, các điều tra viên sẽ phải đối mặt với cuộc đấu tranh định mệnh……>"
+    Text = "<FeatureUnlockTitle:điều tra hành động \"Mắt Bão\" đã được mở>\n\n<FeatureUnlockDesc:Con tàu xa lạ, cô gái xa lạ, kẻ địch xa lạ. Trôi dạt giữa biển cả, các điều tra viên sẽ phải đối mặt với cuộc đấu tranh định mệnh……>"
   },
   FeatureUnlock_16980_FeatureName = {
     Text = "Nâng cấp bí ẩn"
@@ -402,7 +423,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành \"điều tra hành động\" 3-10·thường để mở khóa"
   },
   FeatureUnlock_16983_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_16984_FeatureName = {
     Text = "\"điều tra hành động\" Chương 6"
@@ -411,7 +432,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sau khi hoàn thành \"điều tra hành động\" Chương 5·Phổ thông, sẽ được mở khóa"
   },
   FeatureUnlock_16984_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:điều tra hành động「sao sao đảo ngược」đã mở>\n\n<FeatureUnlockDesc:Con tàu Sơnaniel là hòn đảo Crete di động, nó mang theo hy vọng của tất cả mọi người bay tới bờ bên kia và tự do…>"
+    Text = "<FeatureUnlockTitle:điều tra hành động\"sao sao đảo ngược\"đã mở>\n\n<FeatureUnlockDesc:Con tàu Sơnaniel là hòn đảo Crete di động, nó mang theo hy vọng của tất cả mọi người bay tới bờ bên kia và tự do…>"
   },
   FeatureUnlock_16985_FeatureName = {
     Text = "Bản ghi cấm"
@@ -429,7 +450,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Xin hãy mong chờ"
   },
   FeatureUnlock_16986_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hoạt động điều tra「bầu trời đảo ngược」· Độ khó điên cuồng đã mở>"
+    Text = "<FeatureUnlockTitle:Hoạt động điều tra\"bầu trời đảo ngược\"· Độ khó điên cuồng đã mở>"
   },
   FeatureUnlock_16988_FeatureName = {
     Text = "Sarang Cacing"
@@ -444,7 +465,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Xin hãy mong chờ"
   },
   FeatureUnlock_16989_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động 「Nhân danh bình tượng nến」· Độ khó điên cuồng đã mở khóa>"
+    Text = "<FeatureUnlockTitle:Điều tra hành động \"Nhân danh bình tượng nến\"· Độ khó điên cuồng đã mở khóa>"
   },
   FeatureUnlock_16990_FeatureName = {
     Text = "Vùng hỗn loạn · Khe hở vòng xoay"
@@ -510,10 +531,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Điều tra hành động\" Chương 4 - Khó khăn"
   },
   FeatureUnlock_17003_LockTip = {
-    Text = "Hoàn thành \"điều tra hành động\" chương 3·khó khăn và chương 4·bình thường để mở khóa"
-  },
-  FeatureUnlock_17003_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:điều tra hành động「trong im lặng」·khó khăn đã mở>"
+    Text = "Sau khi hoàn thành \"điều tra hành động\" Chương 3·Bình thường sẽ được mở khóa"
   },
   FeatureUnlock_17004_FeatureName = {
     Text = "Họng Schwarzschild"
@@ -588,7 +606,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành chương mở đầu để mở khóa"
   },
   FeatureUnlock_17015_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Lễ thức đánh thức đã mở>\n\n<FeatureUnlockDesc:Có thể sử dụng 「Hạt Nhân Sạch Will」 và 「Hạt Nhân Lưu Minh」 để thu được thân thể được đánh thức và vòng mệnh. \nThông qua lễ thức đánh thức, người chơi còn có thể nhận được 「căn nguyên lắng đọng」, dùng để đổi vật liệu quý hiếm tại cửa hàng Misaq.>"
+    Text = "<FeatureUnlockTitle:Lễ thức đánh thức đã mở>\n\n<FeatureUnlockDesc:Có thể sử dụng \"Hạt Nhân Sạch Will\" và \"Hạt Nhân Lưu Minh\" để thu được thân thể được đánh thức và vòng mệnh. \nThông qua lễ thức đánh thức, người chơi còn có thể nhận được \"căn nguyên lắng đọng\", dùng để đổi vật liệu quý hiếm tại cửa hàng Misaq.>"
   },
   FeatureUnlock_17016_FeatureName = {
     Text = "Giả kim thuật"
@@ -642,10 +660,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Điều tra hành động\" Chương 2 · Khó"
   },
   FeatureUnlock_17025_LockTip = {
-    Text = "Sau khi hoàn thành \"điều tra hành động\" 1-8·khó khăn, sẽ được mở khóa"
-  },
-  FeatureUnlock_17025_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động 「Với tên bình tượng nến」· Khó đã được mở khóa>"
+    Text = "Sau khi mở khóa, hoàn thành \"điều tra hành động\" Chương 1·Phổ thông"
   },
   FeatureUnlock_17026_LockTip = {
     Text = "Điều tra cấp 35 được mở"
@@ -709,10 +724,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Điều tra hành động\" Chương 5 - Khó khăn"
   },
   FeatureUnlock_17038_LockTip = {
-    Text = "Hoàn thành \"điều tra hành động\" Chương 4·khó khăn và Chương 5·bình thường để được mở khóa"
-  },
-  FeatureUnlock_17038_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động「Mắt Bão」· Khó khăn đã mở khóa>"
+    Text = "Sau khi hoàn thành Chương 4·Phổ thông của \"điều tra hành động\""
   },
   FeatureUnlock_17039_FeatureName = {
     Text = "Cáo ca của Thánh thai"
@@ -752,10 +764,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Điều tra hành động\" Chương 3 Khó khăn"
   },
   FeatureUnlock_17044_LockTip = {
-    Text = "Mở khóa sau khi hoàn thành \"điều tra hành động\" 3-5·phổ thông và Chương 2·khó khăn"
-  },
-  FeatureUnlock_17044_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:điều tra hành động「Cẩn thận chó dữ」·khó khăn đã được mở>"
+    Text = "Hoàn thành \"điều tra hành động\" Chương 2·Phổ thông sau khi mở khóa"
   },
   FeatureUnlock_17045_FeatureName = {
     Text = "Vòng mệnh phân giải"
@@ -800,7 +809,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Thịt máu vũng lầy·khe hở Ⅷ hoàn thành để mở khóa"
   },
   FeatureUnlock_17052_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_17053_FeatureName = {
     Text = "Quy đổi Pha"
@@ -830,7 +839,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Xin hãy mong chờ"
   },
   FeatureUnlock_17056_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: 「điều tra hành động」·độ điên cuồng đã mở>"
+    Text = "<FeatureUnlockTitle: \"điều tra hành động\"·độ điên cuồng đã mở>"
   },
   FeatureUnlock_17057_LockTip = {
     Text = "Hoàn thành Điều tra Chương 1-9 chế độ Thường để mở khóa"
@@ -884,7 +893,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Xin hãy mong chờ"
   },
   FeatureUnlock_17066_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:điều tra hành động「trong im lặng sâu thẳm」·độ khó điên cuồng đã mở>"
+    Text = "<FeatureUnlockTitle:điều tra hành động\"trong im lặng sâu thẳm\"·độ khó điên cuồng đã mở>"
   },
   FeatureUnlock_17067_FeatureName = {
     Text = "Hỗn Loạn · Khe Hở"
@@ -895,9 +904,6 @@ local Text_FeatureUnlock = readonly({
   FeatureUnlock_17068_FeatureName = {
     Text = "\"điều tra hành động\" thứ1 Chương ·khó khăn"
   },
-  FeatureUnlock_17068_LockTip = {
-    Text = "Hoàn thành \"điều tra hành động\" 3-5·phổ thông để mở khóa"
-  },
   FeatureUnlock_17069_FeatureName = {
     Text = "“điều tra hành động”·khó khăn"
   },
@@ -905,16 +911,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành \"điều tra hành động\" 3-5·phổ thông để mở khóa"
   },
   FeatureUnlock_17069_UnlockDesc = {
-    Text = "<FeatureUnlockTitle: 「điều tra hành động」· độ khó đã được mở>"
+    Text = "<FeatureUnlockTitle: \"điều tra hành động\"· độ khó đã được mở>"
   },
   FeatureUnlock_17070_FeatureName = {
     Text = "\"điều tra hành động\" Chương 6 · Khó khăn"
   },
   FeatureUnlock_17070_LockTip = {
-    Text = "Mở khóa sau khi hoàn thành \"điều tra hành động\" Chương 5·khó khăn và Chương 6·bình thường"
-  },
-  FeatureUnlock_17070_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động「Sao sao đảo ngược」· Đã mở khóa độ khó>"
+    Text = "Sau khi hoàn thành \"điều tra hành động\" Chương 5·Phổ thông, sẽ được mở khóa"
   },
   FeatureUnlock_17071_FeatureName = {
     Text = "Thuyền Biển Tối"
@@ -957,13 +960,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Chưa được mở"
   },
   FeatureUnlock_20227_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_20455_LockTip = {
     Text = "Sau khi mở khóa, hoàn thành \"mong ước của hiệp sĩ\"·bình thường"
   },
   FeatureUnlock_20456_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_20457_LockTip = {
     Text = "Chưa được mở"
@@ -975,7 +978,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Chưa được mở"
   },
   FeatureUnlock_20460_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_20461_LockTip = {
     Text = "Hoàn thành \"Chúa tể tái nhợt\"·Thường để mở khóa"
@@ -984,7 +987,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Chưa được mở"
   },
   FeatureUnlock_20463_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_20785_FeatureName = {
     Text = "Điều tra đổi quà"
@@ -1041,7 +1044,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Chưa được mở"
   },
   FeatureUnlock_23701_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_24502_LockTip = {
     Text = "Hoàn thành \"Lời khen ngợi hoa hồng\"·Thường để mở khóa"
@@ -1050,7 +1053,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Chưa được mở"
   },
   FeatureUnlock_24504_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_25070_LockTip = {
     Text = "Hoàn thành \"chỉ một bước nữa\"·bình thường để mở khóa"
@@ -1059,7 +1062,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Chưa được mở"
   },
   FeatureUnlock_25072_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_25256_FeatureName = {
     Text = "Vùng cấm hòa hợp với thiên tai"
@@ -1077,7 +1080,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sau khi hoàn thành \"điều tra hành động\" 1-10 ·thông thường, sẽ được mở khóa"
   },
   FeatureUnlock_36165_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_36166_LockTip = {
     Text = "Hoàn thành \"Như Thường\"·Bình Thường sau để mở khóa"
@@ -1092,7 +1095,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành \"buổi tiệc bùng cháy\"·thường để mở khóa"
   },
   FeatureUnlock_36630_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_38850_FeatureName = {
     Text = "hòm báu kỳ diệu của Wanda"
@@ -1110,7 +1113,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành \"Sự sụp đổ của người khổng lồ\"·Thường để mở khóa"
   },
   FeatureUnlock_43520_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_44550_FeatureName = {Text = "Salvador"},
   FeatureUnlock_44568_LockTip = {
@@ -1120,7 +1123,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành \"màu của máu\"·bình thường để mở khóa"
   },
   FeatureUnlock_44570_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_44700_LockTip = {
     Text = "Hoàn thành \"Bản ghi đặc nhiệm: Màu máu\" sau khi hoàn thành \"Giết chóc vì ghen tị\"để mở khóa"
@@ -1138,7 +1141,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Trong \"Nhiệm vụ đặc biệt: Màu máu\", hoàn thành \"Hy vọng trắng bừng cháy\"để mở khóa"
   },
   FeatureUnlock_46186_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_46187_LockTip = {
     Text = "Hoàn thành \"Sự chia đôi yên bình\"·Thường để mở khóa"
@@ -1171,16 +1174,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Mở khóa sau khi hoàn thành \"điều tra hành động\" Chương 6·Phổ thông"
   },
   FeatureUnlock_48920_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:điều tra hành động 「Yù Hé」đã mở>\n\n<FeatureUnlockDesc:Sông thiêng liêng Karage ở phía bắc Lemvahi, nuôi dưỡng dòng chảy quá khứ và tương lai của dân du mục Aran…>"
+    Text = "<FeatureUnlockTitle:điều tra hành động \"Yù Hé\"đã mở>\n\n<FeatureUnlockDesc:Sông thiêng liêng Karage ở phía bắc Lemvahi, nuôi dưỡng dòng chảy quá khứ và tương lai của dân du mục Aran…>"
   },
   FeatureUnlock_48921_FeatureName = {
     Text = "\"Điều tra hành động\" Chương 7·Khó khăn"
   },
   FeatureUnlock_48921_LockTip = {
-    Text = "Hoàn thành \"điều tra hành động\" Chương 6(khó khăn) và Chương 7(bình thường) để mở khóa"
-  },
-  FeatureUnlock_48921_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động「Dục Hà」· Mức độ khó đã được mở>"
+    Text = "Mở khóa sau khi hoàn thành \"điều tra hành động\" Chương 6·Phổ thông"
   },
   FeatureUnlock_48922_FeatureName = {
     Text = "\"điều tra hành động\" Chương 7 · điên cuồng"
@@ -1189,7 +1189,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Xin hãy mong chờ"
   },
   FeatureUnlock_48922_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động「Dục Hà」· Độ khó Điên cuồng đã mở khóa>"
+    Text = "<FeatureUnlockTitle:Điều tra hành động\"Dục Hà\"· Độ khó Điên cuồng đã mở khóa>"
   },
   FeatureUnlock_49170_FeatureName = {
     Text = "Di sản sa mạc"
@@ -1297,7 +1297,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sau khi hoàn thành \"điều tra hành động\" 7-3·phổ thông, sẽ mở khóa"
   },
   FeatureUnlock_49567_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Phát triển cuồng nhiệt đã được kích hoạt>\n\n<FeatureUnlockDesc:Bị ảnh hưởng bởi lực lượng huyền bí, các thân thể được đánh thức đã lâm vào trạng thái 「phát triển cuồng nhiệt」… Xin hãy cẩn thận, các Người Giữ Gìn!>"
+    Text = "<FeatureUnlockTitle:Phát triển cuồng nhiệt đã được kích hoạt>\n\n<FeatureUnlockDesc:Bị ảnh hưởng bởi lực lượng huyền bí, các thân thể được đánh thức đã lâm vào trạng thái \"phát triển cuồng nhiệt\"… Xin hãy cẩn thận, các Người Giữ Gìn!>"
   },
   FeatureUnlock_50092_FeatureName = {
     Text = "Sóng Dục Vọng"
@@ -1339,7 +1339,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Mở khóa sau khi hoàn thành chương mở đầu"
   },
   FeatureUnlock_51759_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_54118_FeatureName = {
     Text = "Với cuốn sách hồng"
@@ -1348,7 +1348,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Trước khi khu vườn úa tàn"
   },
   FeatureUnlock_55458_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_55459_LockTip = {
     Text = "Hoàn thành \"Nơi trú ngụ của hoa hồng\"·Thường để mở khóa"
@@ -1363,7 +1363,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành \"Chúc bạn săn bắn vui vẻ!\"·Bình thường để mở khóa"
   },
   FeatureUnlock_57709_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_57710_LockTip = {
     Text = "Chưa được mở"
@@ -1372,7 +1372,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành \"Người trở về của Elworth\"·Thường để mở khóa"
   },
   FeatureUnlock_57714_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_58025_FeatureName = {
     Text = "Hoạt động Muphí"
@@ -1411,7 +1411,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành \"điều tra hành động\" Chương 7·Phổ thông để mở khóa"
   },
   FeatureUnlock_58907_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động 「Bản giao hưởng cuối cùng」 đã mở>\n\n<FeatureUnlockDesc:Bước vào. Ngồi yên. Chờ đợi. Khát khao.\nDải chỉ huy nhẹ nhàng nâng lên. Bạn đã sẵn sàng, lắng nghe bí mật sâu kín nhất của vũ trụ chưa?>"
+    Text = "<FeatureUnlockTitle:Điều tra hành động \"Bản giao hưởng cuối cùng\" đã mở>\n\n<FeatureUnlockDesc:Bước vào. Ngồi yên. Chờ đợi. Khát khao.\nDải chỉ huy nhẹ nhàng nâng lên. Bạn đã sẵn sàng, lắng nghe bí mật sâu kín nhất của vũ trụ chưa?>"
   },
   FeatureUnlock_58908_FeatureName = {
     Text = "\"điều tra hành động\" Chương cuối cùng"
@@ -1420,25 +1420,19 @@ local Text_FeatureUnlock = readonly({
     Text = "Sau khi mở khóa, hoàn thành \"điều tra hành động\" Chương 8·Phổ thông"
   },
   FeatureUnlock_58908_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động 「Khi giấc mơ dài kết thúc」 đã mở>\n\n<FeatureUnlockDesc:Ngài ấy đã có một giấc mơ dài. \nNgài ấy mơ thấy thần và các vì sao, mơ thấy bụi bặm hóa thành văn minh, văn minh lại hóa thành bụi bặm. \nNgài ấy mơ thấy hận và yêu, mơ thấy vui sướng và sợ hãi. \nNgài ấy tỉnh dậy từ giấc mơ. Mọi thứ trong giấc mơ, chưa từng tồn tại.>"
+    Text = "<FeatureUnlockTitle:Điều tra hành động \"Khi giấc mơ dài kết thúc\" đã mở>\n\n<FeatureUnlockDesc:Ngài ấy đã có một giấc mơ dài. \nNgài ấy mơ thấy thần và các vì sao, mơ thấy bụi bặm hóa thành văn minh, văn minh lại hóa thành bụi bặm. \nNgài ấy mơ thấy hận và yêu, mơ thấy vui sướng và sợ hãi. \nNgài ấy tỉnh dậy từ giấc mơ. Mọi thứ trong giấc mơ, chưa từng tồn tại.>"
   },
   FeatureUnlock_58909_FeatureName = {
     Text = "\"Điều tra hành động\" Chương kết · khó khăn"
   },
   FeatureUnlock_58909_LockTip = {
-    Text = "Sau khi mở khóa, hoàn thành \"điều tra hành động\" Chương 8·khó khăn và Chương 9·bình thường"
-  },
-  FeatureUnlock_58909_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động「Giấc mơ dài kết thúc」· Độ khó khăn đã mở>"
+    Text = "Sau khi mở khóa, hoàn thành \"điều tra hành động\" Chương 8·Phổ thông"
   },
   FeatureUnlock_58911_FeatureName = {
     Text = "\"Điều tra hành động\" Chương 8 · Khó"
   },
   FeatureUnlock_58911_LockTip = {
-    Text = "Sau khi hoàn thành \"điều tra hành động\" Chương 7·khó khăn và Chương 8·bình thường sẽ mở khóa"
-  },
-  FeatureUnlock_58911_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động「Bản giao hưởng cuối cùng」· Độ khó đã mở>"
+    Text = "Hoàn thành \"điều tra hành động\" Chương 7·Phổ thông để mở khóa"
   },
   FeatureUnlock_58912_FeatureName = {
     Text = "\"Điều tra hành động\" Chương 8 · Điên cuồng"
@@ -1447,7 +1441,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Xin hãy mong chờ"
   },
   FeatureUnlock_58912_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hoạt động điều tra「Bản giao hưởng cuối cùng」· Độ khó điên cuồng đã mở>"
+    Text = "<FeatureUnlockTitle:Hoạt động điều tra\"Bản giao hưởng cuối cùng\"· Độ khó điên cuồng đã mở>"
   },
   FeatureUnlock_58913_FeatureName = {
     Text = "Khe nứt Nguyên thủy"
@@ -1468,7 +1462,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Xin hãy mong chờ"
   },
   FeatureUnlock_58915_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:điều tra hành động「Kết thúc Giấc Mơ Dài」·độ khó điên cuồng đã được mở khóa>"
+    Text = "<FeatureUnlockTitle:điều tra hành động\"Kết thúc Giấc Mơ Dài\"·độ khó điên cuồng đã được mở khóa>"
   },
   FeatureUnlock_60580_FeatureName = {
     Text = "Truyền thông bạc tâm"
@@ -1481,9 +1475,6 @@ local Text_FeatureUnlock = readonly({
   },
   FeatureUnlock_68887_FeatureName = {
     Text = "Hoạt động của Clementine"
-  },
-  FeatureUnlock_68888_FeatureName = {
-    Text = "Sự kiện nguồn gốc tulô"
   },
   FeatureUnlock_68889_FeatureName = {
     Text = "Hoạt động tulô"
@@ -1510,7 +1501,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Hiện chưa có bộ sưu tập nào liên quan"
   },
   FeatureUnlock_71851_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_72031_FeatureName = {
     Text = "\"điều tra hành động\" Chương 1: Vì sao"
@@ -1519,7 +1510,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Mở khóa sau khi hoàn thành \"điều tra hành động\" Chương 9·Phổ thông"
   },
   FeatureUnlock_72031_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Điều tra hành động 「Thời khắc chính vị sao · Trở lại sương đô」 đã mở>\n\n<FeatureUnlockDesc:Giữa hơi thở, bụi bặm nổi lên, mặt trời héo úa khó có thể chiếu thấu>"
+    Text = "<FeatureUnlockTitle:Điều tra hành động \"Thời khắc chính vị sao · Trở lại sương đô\" đã mở>\n\n<FeatureUnlockDesc:Giữa hơi thở, bụi bặm nổi lên, mặt trời héo úa khó có thể chiếu thấu>"
   },
   FeatureUnlock_72035_FeatureName = {
     Text = "Hoàn thành cốt truyện Chương Quên Lãng"
@@ -1531,10 +1522,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Điều tra hành động\" Chương 1 Sao Băng ·khó khăn"
   },
   FeatureUnlock_72076_LockTip = {
-    Text = "Sau khi hoàn thành \"điều tra hành động\" Chòm sao chương 1·Phổ thông sẽ được mở khóa"
-  },
-  FeatureUnlock_72076_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:điều tra hành động「Trở lại Thành phố Sương」·khó khăn đã mở>"
+    Text = "Mở khóa sau khi hoàn thành \"điều tra hành động\" Chương 9·Phổ thông"
   },
   FeatureUnlock_73800_FeatureName = {
     Text = "Sự kiện tái hiện Muphí"
@@ -1546,13 +1534,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Chưa được mở"
   },
   FeatureUnlock_74241_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_74337_FeatureName = {
     Text = "Hoạt động vòng ngược"
   },
   FeatureUnlock_74341_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_74348_FeatureName = {
     Text = "Hoạt động tái bản Salvador"
@@ -1591,10 +1579,7 @@ local Text_FeatureUnlock = readonly({
     Text = "\"Hoạt động điều tra\" Chương 2 của sao ·Khó khăn"
   },
   FeatureUnlock_80317_LockTip = {
-    Text = "Hoàn thành chương 1 · Khó khăn và chương 2 · Bình thường của hoạt động \"Điều tra\" tinh tú mới mở khóa"
-  },
-  FeatureUnlock_80317_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hành Động Điều Tra「Biến Hình」Độ Khó Cao Đã Mở Khóa>"
+    Text = "Sau khi hoàn thành \"điều tra hành động\" Chòm sao chương 1·Phổ thông sẽ được mở khóa"
   },
   FeatureUnlock_80318_FeatureName = {
     Text = "\"Hoạt động điều tra\" Chương 2 của sao"
@@ -1603,7 +1588,7 @@ local Text_FeatureUnlock = readonly({
     Text = "Sau khi hoàn thành \"điều tra hành động\" Chòm sao chương 1·Phổ thông sẽ được mở khóa"
   },
   FeatureUnlock_80318_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hành Động Điều Tra「Giây Phút Định Vị Chân Trời·Biến Hình」Đã Mở Khóa>\n\n<FeatureUnlockDesc:Theo dấu hình bóng quen thuộc màu vàng, Người giữ gìn đã đến một bệnh viện dưỡng lão không xác định. Nơi đây, ẩn chứa vô số bí mật và linh hồn tan vỡ.>"
+    Text = "<FeatureUnlockTitle:Hành Động Điều Tra\"Giây Phút Định Vị Chân Trời·Biến Hình\"Đã Mở Khóa>\n\n<FeatureUnlockDesc:Theo dấu hình bóng quen thuộc màu vàng, Người giữ gìn đã đến một bệnh viện dưỡng lão không xác định. Nơi đây, ẩn chứa vô số bí mật và linh hồn tan vỡ.>"
   },
   FeatureUnlock_83813_LockTip = {
     Text = "Hoàn thành Điều tra Chương 1-9 chế độ Thường để mở khóa"
@@ -1612,10 +1597,10 @@ local Text_FeatureUnlock = readonly({
     Text = "Cỏ Sanga hoạt động"
   },
   FeatureUnlock_84356_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_88941_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_88942_FeatureName = {
     Text = "Hoạt động của Cas Tor"
@@ -1642,19 +1627,16 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoàn thành chương 2 của cuộc hành trình điều tra - Chương tinh tú bình thường thì sẽ mở khóa"
   },
   FeatureUnlock_91202_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hoạt động điều tra「Thời khắc vị trí sao」đã mở>\n\n<FeatureUnlockDesc:Đi qua sương mù nghĩa trang, thành phố vĩ đại hạ xuống trước mặt bạn.\nVị vua xác sống đang kiên nhẫn chờ đợi, chờ bạn tham gia bữa tiệc của hắn.>"
+    Text = "<FeatureUnlockTitle:Hoạt động điều tra\"Thời khắc vị trí sao\"đã mở>\n\n<FeatureUnlockDesc:Đi qua sương mù nghĩa trang, thành phố vĩ đại hạ xuống trước mặt bạn.\nVị vua xác sống đang kiên nhẫn chờ đợi, chờ bạn tham gia bữa tiệc của hắn.>"
   },
   FeatureUnlock_91203_FeatureName = {
     Text = "\"Hoạt động điều tra\" Chương 3 của sao · Khó khăn"
   },
   FeatureUnlock_91203_LockTip = {
-    Text = "Hoàn thành chương 2 của cuộc hành trình điều tra - Chương tinh tú khó khăn và chương 3 bình thường thì sẽ mở khóa"
-  },
-  FeatureUnlock_91203_UnlockDesc = {
-    Text = "<FeatureUnlockTitle:Hoạt động điều tra「Tiệc đường ngọc」·Đã mở độ khó>"
+    Text = "Hoàn thành chương 2 của cuộc hành trình điều tra - Chương tinh tú bình thường thì sẽ mở khóa"
   },
   FeatureUnlock_91238_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_91239_FeatureName = {
     Text = "Sự kiện Roma"
@@ -1663,16 +1645,16 @@ local Text_FeatureUnlock = readonly({
     Text = "Sự kiện mùa hè đặc biệt·Phần đầu"
   },
   FeatureUnlock_94857_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_95783_FeatureName = {
     Text = "Hoạt động của Dullesain"
   },
   FeatureUnlock_97143_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_97144_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_97145_FeatureName = {
     Text = "Sự kiện Katie Gula"
@@ -1684,13 +1666,13 @@ local Text_FeatureUnlock = readonly({
     Text = "Hoạt động Nguồn Gốc Nàng Thơ Biển Sâu"
   },
   FeatureUnlock_97894_LockTip = {
-    Text = "<Posse:Mở khóa sau khi hoàn thành 「Điều Tra Hành Động」1-2·Phổ Thông>"
+    Text = "<Posse:Mở khóa sau khi hoàn thành \"Điều Tra Hành Động\"1-2·Phổ Thông>"
   },
   FeatureUnlock_97895_FeatureName = {
     Text = "Sự kiện mùa hè đặc biệt·Phần dưới"
   },
   FeatureUnlock_97929_LockTip = {
-    Text = "<Posse:Hoàn thành 「Tạm Biệt Vĩnh Viễn」·Bình Thường sau khi mở khóa>"
+    Text = "<Posse:Hoàn thành \"Tạm Biệt Vĩnh Viễn\"·Bình Thường sau khi mở khóa>"
   }
 })
 return Text_FeatureUnlock

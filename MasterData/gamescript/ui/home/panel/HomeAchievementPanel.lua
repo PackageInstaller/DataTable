@@ -72,8 +72,7 @@ function HomeAchievementPanel:BindTrophyGroup(binder)
   }
   for type, obj in pairs(textObjGroup) do
     binder:BindToText(obj, function()
-      do return LT.Text end
-      return LT.Text, self.model.showTrophyNumGroup[type], type
+      return LT.Text(self.model.showTrophyNumGroup[type])
     end)
   end
 end

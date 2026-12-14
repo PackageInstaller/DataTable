@@ -38,6 +38,7 @@ function BattleAwakerSkillItem:OnBind(binder)
   binder:BindLongPressButton(self.ui.Btn_Click, function()
     self.shortPress = nil
     self:ShowTips()
+    VirtualCursorManager.Instance:TransferPressToCurrentTarget()
   end, function()
     self:OnClickAwakerHead()
   end, tonumber(DT.GetConstant("Role_Press_Time")))
@@ -59,8 +60,7 @@ function BattleAwakerSkillItem:OnBind(binder)
       AudioManager.Instance:PostSoundEvent("FIGHT_EXSKILL_MAX_NOTICE")
     end
   end, function()
-    do return roleDataModel.GetProperty, roleDataModel end
-    return roleDataModel.GetProperty, roleDataModel, BP.ulti_energy
+    return roleDataModel:GetProperty(BP.ulti_energy)
   end, true)
   binder:BindToRaw(function(_, _)
   end, function()

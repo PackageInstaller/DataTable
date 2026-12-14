@@ -31,8 +31,7 @@ function PvPFriendGameTeamPanel:OnBindBottomBtn()
     end
     return CommonDefine.BtnType.High
   end, function()
-    do return LT.Text end
-    return LT.Text, "PvPChallengeBtnText"
+    return LT.Text("PvPChallengeBtnText")
   end)
   binder:BindEvent(EventMgr.Instance.FriendMatchCancel, System.fn(self, self.OnMatchCancel))
 end

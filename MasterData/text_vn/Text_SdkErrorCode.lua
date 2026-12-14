@@ -147,22 +147,22 @@ local Text_SdkErrorCode = readonly({
     Text = "Kết nối mạng bất thường, vui lòng thử khởi động lại trò chơi hoặc kiểm tra mạng"
   },
   SdkErrorCode_68158_Content = {
-    Text = "Mạng bận, xin vui lòng thử lại sau"
+    Text = "Mạng bận, vui lòng thử lại sau"
   },
   SdkErrorCode_68159_Content = {
     Text = "Lỗi tải file, vui lòng kiểm tra dung lượng còn lại trên thiết bị"
   },
   SdkErrorCode_68170_Content = {
-    Text = "Mạng bận, xin vui lòng thử lại sau"
+    Text = "Mạng bận, vui lòng thử lại sau"
   },
   SdkErrorCode_68173_Content = {
-    Text = "Mạng bận, xin vui lòng thử lại sau"
+    Text = "Mạng bận, vui lòng thử lại sau"
   },
   SdkErrorCode_68174_Content = {
-    Text = "Mạng bận, xin vui lòng thử lại sau"
+    Text = "Mạng bận, vui lòng thử lại sau"
   },
   SdkErrorCode_68175_Content = {
-    Text = "Mạng bận, xin vui lòng thử lại sau"
+    Text = "Mạng bận, vui lòng thử lại sau"
   },
   SdkErrorCode_68176_Content = {
     Text = "Không có kết nối mạng, vui lòng kiểm tra mạng"
@@ -207,7 +207,7 @@ local Text_SdkErrorCode = readonly({
     Text = "Mạng không ổn định, vui lòng kiểm tra kết nối mạng và thử lại"
   },
   SdkErrorCode_68248_Content = {
-    Text = "Mạng bận, xin vui lòng thử lại sau"
+    Text = "Mạng bận, vui lòng thử lại sau"
   },
   SdkErrorCode_68250_Content = {
     Text = "Lỗi tải file, vui lòng kiểm tra dung lượng còn lại trên thiết bị"

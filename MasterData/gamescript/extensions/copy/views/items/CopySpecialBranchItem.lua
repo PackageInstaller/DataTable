@@ -53,21 +53,18 @@ function CopySpecialBranchItem:_GetUnlockConditionDesc()
   end
   local isFeatureLocked = CopyDataUtils.IsStageGroupFeatureLocked(self.stageGroupId)
   if isFeatureLocked then
-    do return PlayerDataUtils.GetFeatureLogicUnlockTips, feature end
-    return PlayerDataUtils.GetFeatureLogicUnlockTips, feature, self.stageGroupId
+    return PlayerDataUtils.GetFeatureLogicUnlockTips(feature, self.stageGroupId)
   end
   if not CopyDataUtils.IsStageGroupNeedUnlockItem(self.stageGroupId) then
     return
   end
   if ActivityManager.Instance:HasOpeningSubplotActivity(self.stageGroupId) then
-    do return LT.Text end
-    return LT.Text, "SubplotFreeTips", self.stageGroupId
+    return LT.Text("SubplotFreeTips")
   end
   if CopyDataUtils.IsStageGroupUseUnlockItem(self.stageGroupId) then
     return
   end
-  do return LT.Text end
-  return LT.Text, "Unlockable", self.stageGroupId
+  return LT.Text("Unlockable")
 end
 
 function CopySpecialBranchItem:_OnStageDataChanged(stageGroupId)
@@ -187,8 +184,7 @@ function CopySpecialBranchItem:OnExitComponent()
 end
 
 function CopySpecialBranchItem:_CheckIsLockState()
-  do return CopyDataUtils.CheckSubplotIsLockState end
-  return CopyDataUtils.CheckSubplotIsLockState, self.stageGroupId
+  return CopyDataUtils.CheckSubplotIsLockState(self.stageGroupId)
 end
 
 function CopySpecialBranchItem:Hide()
@@ -218,11 +214,9 @@ end
 
 function CopySpecialBranchItem:_GetEnterAnimClipName()
   if self:_CheckIsLockState() then
-    do return self._GetAnimName, self end
-    return self._GetAnimName, self, "Lock_Open"
+    return self:_GetAnimName("Lock_Open")
   end
-  do return self._GetAnimName, self end
-  return self._GetAnimName, self, "Open"
+  return self:_GetAnimName("Open")
 end
 
 function CopySpecialBranchItem:_GetAnimCtr()

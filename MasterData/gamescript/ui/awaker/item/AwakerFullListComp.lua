@@ -138,13 +138,11 @@ function AwakerFullListComp:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Filter_Normal, function()
     local tid = self.model.curSchool
-    do return self.model.GetSchoolName, self.model end
-    return self.model.GetSchoolName, self.model, tid
+    return self.model:GetSchoolName(tid)
   end)
   binder:BindToText(self.ui.Text_Filter_Select, function()
     local tid = self.model.curSchool
-    do return self.model.GetSchoolName, self.model end
-    return self.model.GetSchoolName, self.model, tid
+    return self.model:GetSchoolName(tid)
   end)
   binder:BindToCircularListView(self.ui.ScrollView_Sort_List, function()
     return self.model.sortTypeList
@@ -175,13 +173,11 @@ function AwakerFullListComp:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Level_Normal, function()
     local sortType = self.model.sortType
-    do return self.model.GetSortTypeName, self.model end
-    return self.model.GetSortTypeName, self.model, sortType
+    return self.model:GetSortTypeName(sortType)
   end)
   binder:BindToText(self.ui.Text_Level_Select, function()
     local sortType = self.model.sortType
-    do return self.model.GetSortTypeName, self.model end
-    return self.model.GetSortTypeName, self.model, sortType
+    return self.model:GetSortTypeName(sortType)
   end)
   binder:SetZ1Toggle(self.ui.Btn_Filter, false)
   binder:BindToZ1Toggle(self.ui.Btn_Filter, nil, function(isOn)
@@ -202,8 +198,7 @@ function AwakerFullListComp:OnBind(binder)
   end)
   binder:BindToText(self.ui.Text_Sort_Normal, function()
     local sortOrder = self.model.sortOrder
-    do return self.model.GetSortOrderName, self.model end
-    return self.model.GetSortOrderName, self.model, sortOrder
+    return self.model:GetSortOrderName(sortOrder)
   end)
 end
 

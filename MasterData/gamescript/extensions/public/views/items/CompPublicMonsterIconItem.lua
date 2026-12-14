@@ -61,8 +61,7 @@ function CompPublicMonsterIconItem:_GetMonsterTypeStr()
   if not CopyDataUtils.HasMonsterTypeName(monsterTid) then
     return ""
   end
-  do return CopyDataUtils.GetMonsterTypeName end
-  return CopyDataUtils.GetMonsterTypeName, monsterTid, monsterTid
+  return CopyDataUtils.GetMonsterTypeName(monsterTid)
 end
 
 function CompPublicMonsterIconItem:_IsShowMonsterTypeName()
@@ -73,8 +72,7 @@ function CompPublicMonsterIconItem:_IsShowMonsterTypeName()
   if not self:_CheckValueValid(monsterTid) then
     return
   end
-  do return CopyDataUtils.HasMonsterTypeName end
-  return CopyDataUtils.HasMonsterTypeName, monsterTid, monsterTid
+  return CopyDataUtils.HasMonsterTypeName(monsterTid)
 end
 
 function CompPublicMonsterIconItem:_OnClick()

@@ -19,7 +19,7 @@ function StageStarComponent:OnBind(binder)
   end)
   binder:BindButtonClick(self.ui.Btn_Star, function()
     if self.data.stageTid then
-      UIManager.Instance:Reopen(Urls.StageStarDetailPanel, self.data)
+      UIManager.Instance:Reopen(Urls.WorldStageStarDetailView, self.data)
     else
       Logger.Warn("没有传入stageTid")
     end

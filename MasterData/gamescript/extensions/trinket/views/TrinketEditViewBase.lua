@@ -3,8 +3,7 @@ local TrinketEditViewBase, Super = NewClass("TrinketEditViewBase", BaseView)
 function TrinketEditViewBase:OnBuildView()
   self.compCloseBtn = self:AddViewComponent(self.ui.UI_Common_Btn_Back2, UICompBtnCloseItem, System.fn(self, self.OnClose))
   self.trinketsIconInfoComp = self:AddViewComponent(self.ui.Group_Parts, UICompEquipedTrinketsInfo, function(uid)
-    do return self._IsContextAwakerBoundTrinket, self end
-    return self._IsContextAwakerBoundTrinket, self, uid
+    return self:_IsContextAwakerBoundTrinket(uid)
   end)
   self.trinketsIconInfoComp:SetDelegate(self)
   self.trinketDetailsComp = self:AddViewComponent(self.ui.UI_Team_Item_Trinket_Detail, UICompTrinketDetails, self.ui.NodeEffectLink)
@@ -127,7 +126,7 @@ function TrinketEditViewBase:_OnClickBtnStrengthen()
     return
   end
   local curSelectUid = self:_GetCurChoosenTrinketUid()
-  UIManager.Instance:Reopen(Urls.TrinketStrengthenPanel, nil, curSelectUid)
+  UIManager.Instance:Reopen(Urls.TrinketStrengthenPanel, nil, curSelectUid, nil, AwakerTrinketExtModel.Instance:GetCurAwakerTid())
 end
 
 function TrinketEditViewBase:_RefreshBtnStrengthen()

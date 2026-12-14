@@ -4,9 +4,11 @@ local readonly = System.readonly
 local Text_Event = readonly({
   Event_116371_ChoiceDesc1 = {Text = "[Leave]"},
   Event_116371_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_116371_Name = {Text = "Kavşak"},
+  Event_116371_Name = {
+    Text = "Temas Noktası"
+  },
   Event_116372_ChoiceDesc1 = {Text = "[Leave]"},
   Event_116372_Desc = {
     Text = "Bilinmeyen bir odayı tetikledin."
@@ -25,7 +27,9 @@ local Text_Event = readonly({
   Event_116374_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_116374_Name = {Text = "Kavşak"},
+  Event_116374_Name = {
+    Text = "Temas Noktası"
+  },
   Event_116389_ChoiceDesc1 = {Text = "[Leave]"},
   Event_116389_Desc = {
     Text = "Pinch hâlâ uyuyor...zzZZ"
@@ -70,15 +74,9 @@ local Text_Event = readonly({
   Event_117280_Name = {
     Text = "Murphy'nin İllüzyonu"
   },
-  Event_118414_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_118414_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_118414_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_118414_ChoiceDesc1 = {Text = "[3]"},
+  Event_118414_ChoiceDesc2 = {Text = "[6]"},
+  Event_118414_ChoiceDesc3 = {Text = "[1]"},
   Event_118414_Desc = {
     Text = "Zarlar yuvarlanıyor, gluk gluk eden bir ses çıkarıyor.\nNe zaman duracak?\nBilmiyorsun, ama bir cevap vermek zorundasın."
   },
@@ -149,7 +147,7 @@ local Text_Event = readonly({
     Text = "[Perceive the Soul] [(Skill.Arg1)] geliştir, yeniden Damga bas, en fazla 2 kez"
   },
   Event_118421_Desc = {
-    Text = "İnsanın ilk kafesi, kendi bedenidir.\nBu kafesin içinde, beyin son ve en önemli zindandır.\n“Tatlım, yalnızca hayatta olup nefes aldığın için güvende olduğunu mu sanıyorsun?”\nBeynin ruhuna ihanet ettiğinde, dünyadaki en acı verici azabı tadacaksın.\nVe bu azap, bir ömür boyu sana eşlik edecek."
+    Text = "İnsanın ilk kafesi, kendi bedenidir.\nBu kafesin içinde, beyin son ve en önemli zindandır.\n \"Tatlım, yalnızca hayatta olup nefes aldığın için güvende olduğunu mu sanıyorsun?\"\nBeynin ruhuna ihanet ettiğinde, dünyadaki en acı verici azabı tadacaksın.\nVe bu azap, bir ömür boyu sana eşlik edecek."
   },
   Event_118421_Name = {
     Text = "Beyin Zindanı"
@@ -188,7 +186,7 @@ local Text_Event = readonly({
     Text = "[Perceive the Brain] 3 Komut Kartı arasından 1 seçerek Yakarış: [(EnchantConfig.Arg1)] kazan"
   },
   Event_118424_Desc = {
-    Text = "Beyin dokunda bir seğirme hissettin.\n“Bunun özel bir anlamı var mı?”\nDiye kendine sordun, ama beynin sessiz kaldı.\nİnsanın kendine yönelttiği her Soru bir yanıt vermez."
+    Text = "Beyin dokunda bir seğirme hissettin.\n \"Bunun özel bir anlamı var mı?\"\nDiye kendine sordun, ama beynin sessiz kaldı.\nİnsanın kendine yönelttiği her Soru bir yanıt vermez."
   },
   Event_118424_Name = {
     Text = "Beyin Zindanı"
@@ -321,7 +319,7 @@ local Text_Event = readonly({
     Text = "[Leave] 50 Kara Mühür al"
   },
   Event_118436_Desc = {
-    Text = "“Güzel cevap, ama ne yazık ki doğru cevap değil.”\n“Peki doğru cevap nedir?”\nBilinmeyen Yaratık soruna cevap vermedi, yalnızca küçümseyen bir kahkaha salıverdi.\n“Kim söyledi sana kaderin doğru bir cevabı olduğunu?”"
+    Text = "\"Güzel cevap, ama ne yazık ki doğru cevap değil.\"\n \"Peki doğru cevap nedir?\"\nBilinmeyen Yaratık soruna cevap vermedi, yalnızca küçümseyen bir kahkaha salıverdi.\n \"Kim söyledi sana kaderin doğru bir cevabı olduğunu?\""
   },
   Event_118436_Name = {
     Text = "Kader Oyunu"
@@ -340,7 +338,7 @@ local Text_Event = readonly({
     Text = "[Ignore It] Ayrıl"
   },
   Event_118438_Desc = {
-    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n“Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.”"
+    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n \"Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.\""
   },
   Event_118438_Name = {
     Text = "Algılanmayan Feryat"
@@ -411,7 +409,7 @@ local Text_Event = readonly({
     Text = "[Leave] Altın Kalıntı [(RelicConfig.Arg1)]yı elde et"
   },
   Event_118446_Desc = {
-    Text = "Kısa bir sessizliğin ardından, kollarına bir şey fırlatıldı.\n“Al bunu ve git.”\n“Kader, talihlilere karşı daima cömerttir.”"
+    Text = "Kısa bir sessizliğin ardından, kollarına bir şey fırlatıldı.\n \"Al bunu ve git.\"\n \"Kader, talihlilere karşı daima cömerttir.\""
   },
   Event_118446_Name = {
     Text = "Kader Oyunu"
@@ -449,7 +447,7 @@ local Text_Event = readonly({
     Text = "[Leave] 50 Kara Mühür elde et, ancak [(Skill.Arg1)] Semptomunu geliştir."
   },
   Event_118450_Desc = {
-    Text = "“Aslında, ben de sana dünya hakkında anlatmak istediğim bir gerçek biliyorum…”\n“Dünya, ikisi de bilge köfte gözlerinden oluşan ve sonsuz yeteneği simgeleyen makarnadan müteşekkil uçan bir makarna tanrısı tarafından yaratıldı…”\nCiddi bir tavırla, duyduğun komik bir hikâyeyi uydurup anlatıyor, karşı tarafın tepkisini bekliyorsun.\nAma uzun bir süre geçmesine rağmen, karşı taraf sessiz kalıyor.\n“Ah, demek ki ateşli müminler mizahı anlamıyor.”\nİç çekerek, yalnızca oradan ayrılabiliyorsun."
+    Text = "\"Aslında, ben de sana dünya hakkında anlatmak istediğim bir gerçek biliyorum...\"\n \"Dünya, ikisi de bilge köfte gözlerinden oluşan ve sonsuz yeteneği simgeleyen makarnadan müteşekkil uçan bir makarna tanrısı tarafından yaratıldı...\"\nCiddi bir tavırla, duyduğun komik bir hikâyeyi uydurup anlatıyor, karşı tarafın tepkisini bekliyorsun.\nAma uzun bir süre geçmesine rağmen, karşı taraf sessiz kalıyor.\n \"Ah, demek ki ateşli müminler mizahı anlamıyor.\"\nİç çekerek, yalnızca oradan ayrılabiliyorsun."
   },
   Event_118450_Name = {
     Text = "Soyutun Vaazı"
@@ -510,7 +508,7 @@ local Text_Event = readonly({
     Text = "[Ignore It] Ayrıl"
   },
   Event_118458_Desc = {
-    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n“Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.”"
+    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n \"Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.\""
   },
   Event_118458_Name = {
     Text = "Algılanmayan Feryat"
@@ -546,7 +544,7 @@ local Text_Event = readonly({
     Text = "[Ignore It] 25 Kara Mühür elde et ve ayrıl."
   },
   Event_118462_Desc = {
-    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n“Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.”"
+    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n \"Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.\""
   },
   Event_118462_Name = {
     Text = "Algılanmayan Feryat"
@@ -609,7 +607,7 @@ local Text_Event = readonly({
     Text = "[Ignore It] Ayrıl"
   },
   Event_118468_Desc = {
-    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n“Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.”"
+    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n \"Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.\""
   },
   Event_118468_Name = {
     Text = "Algılanmayan Feryat"
@@ -650,7 +648,7 @@ local Text_Event = readonly({
     Text = "[Ignore It] Ayrıl"
   },
   Event_118472_Desc = {
-    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n“Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.”"
+    Text = "Zifiri siyah karga ağlıyor.\nZifiri siyah karga çığlık atıyor.\nZifiri siyah karga uluyor.\nYine de insanlara, yalnızca şarkı söylüyormuş gibi gelir.\n \"Ah, ne kaygısız bir şarkı. Keşke ben de bir karga olsaydım, dünyanın dertlerinden uzakta.\""
   },
   Event_118472_Name = {
     Text = "Algılanmayan Feryat"
@@ -700,7 +698,7 @@ local Text_Event = readonly({
     Text = "[Leave] 50 Kara Mühür al"
   },
   Event_118479_Desc = {
-    Text = "“Bu gemideki her şey, sonsuzca çözünüp yeniden başlayan bu cennetin bir parçası olmalı.”\nÇılgın melodiler zihninde yankılandı; maddesiz bir iradeden gelen bir vahiydi bu.\n“Burada gözyaşı yok, hüzün yok; yalnızca saf, kutsal müzik ve ebedi kahkaha var.”\n“Paradise’a katılmak, bu kusursuz melodinin bir parçası olmak ister misin?”"
+    Text = "\"Bu gemideki her şey, sonsuzca çözünüp yeniden başlayan bu cennetin bir parçası olmalı.\"\nÇılgın melodiler zihninde yankılandı; maddesiz bir iradeden gelen bir vahiydi bu.\n \"Burada gözyaşı yok, hüzün yok; yalnızca saf, kutsal müzik ve ebedi kahkaha var.\"\n \"Paradise’a katılmak, bu kusursuz melodinin bir parçası olmak ister misin?\""
   },
   Event_118479_Name = {
     Text = "\"Mükemmel\" İlahi"
@@ -1323,15 +1321,9 @@ local Text_Event = readonly({
   Event_125760_Name = {
     Text = "Geçmiş, Gelecek"
   },
-  Event_125761_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_125761_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_125761_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_125761_ChoiceDesc1 = {Text = "[3]"},
+  Event_125761_ChoiceDesc2 = {Text = "[6]"},
+  Event_125761_ChoiceDesc3 = {Text = "[1]"},
   Event_125761_Desc = {
     Text = "Öylece çekip gidebilirdin, ama zarın zarafeti seni tamamen büyülüyor.\nArkandaki takipçileri unutarak, onu saygıyla eline alıp silindir şapkanın içine atıyorsun—"
   },
@@ -1670,14 +1662,14 @@ local Text_Event = readonly({
   },
   Event_125869_ChoiceDesc1 = {Text = "[Leave]"},
   Event_125869_Desc = {
-    Text = "\"Artık o senin.\"\nKediler bacağınıza sürtünüyor ve kısa sürede kayboluyor.\nKayboldukları yerde bir hediye sizi bekliyor."
+    Text = "\"Artık bu senin.\"\nKediler kaval kemiğine sürtünüp çok geçmeden gözden kayboluyor.\nKayboldukları yerde bir hediye bekliyor."
   },
   Event_125869_Name = {
     Text = "İlk Karşılaşmanın Hediyesi"
   },
   Event_125870_ChoiceDesc1 = {Text = "[Leave]"},
   Event_125870_Desc = {
-    Text = "\"Artık o senin.\"\nKediler bacağınıza sürtünüyor ve kısa sürede kayboluyor.\nKayboldukları yerde bir hediye sizi bekliyor."
+    Text = "\"Artık bu senin.\"\nKediler kaval kemiğine sürtünüp çok geçmeden gözden kayboluyor.\nKayboldukları yerde bir hediye bekliyor."
   },
   Event_125870_Name = {
     Text = "İlk Karşılaşmanın Hediyesi"
@@ -1734,7 +1726,7 @@ local Text_Event = readonly({
     Text = "[Run Away] 50 Kara Mühür al"
   },
   Event_129180_Desc = {
-    Text = "Birkaç balmumu heykel bloğu yolunu kapatıyor.\nEğri büğrü ve kaba görünüyorlar; Rogers’tan beklenen ustalığa hiç benzemiyorlar.\n“Emirler... efendinin emirleri...”"
+    Text = "Birkaç balmumu heykel bloğu yolunu kapatıyor.\nEğri büğrü ve kaba görünüyorlar; Rogers’tan beklenen ustalığa hiç benzemiyorlar.\n \"Emirler... efendinin emirleri...\""
   },
   Event_129180_Name = {Text = "Taslak"},
   Event_129181_ChoiceDesc1 = {
@@ -1924,7 +1916,7 @@ local Text_Event = readonly({
     Text = "[Put it back] 50 Kara Mühür kazan"
   },
   Event_129200_Desc = {
-    Text = "İhmal edilmiş bir köşede, geride bırakılmış bir mektup duruyor.\nMektuptaki birçok kelime artık seçilemiyor, ama bir kelime kalmış. Kâğıdı delip geçiyor.\nO kelime “Anne”."
+    Text = "İhmal edilmiş bir köşede, geride bırakılmış bir mektup duruyor.\nMektuptaki birçok kelime artık seçilemiyor, ama bir kelime kalmış. Kâğıdı delip geçiyor.\nO kelime \"Anne\"."
   },
   Event_129200_Name = {
     Text = "Fading Longing"
@@ -2041,7 +2033,7 @@ local Text_Event = readonly({
     Text = "[Leave] 25 Kara Mühür al"
   },
   Event_129211_Desc = {
-    Text = "Sakinler gelir gider, ama fare sürüsü sonsuza dek uzayıp gidiyor.\nİnsanlarla kıyaslandığında, bu kalenin gerçek “yerlileri” onlardır.\nYine de insanların içeri taşınmasına hiçbir itirazları yoktur.\nÇünkü o yumuşak ve beyaz, çirkin şeyler onlara aynı derecede yumuşak ve beyaz, çirkin şeyler yedirecektir.\n“Ve sen, çirkin şey, hangi türe aitsin?”"
+    Text = "Sakinler gelir gider, ama sıçan sürüsü sonsuza dek varlığını sürdürür.\nİnsanlarla kıyaslandığında, bu kalenin gerçek \"yerlileri\" onlardır.\nAma insanların içeri taşınmasına hiçbir itirazları yoktur.\nÇünkü o yumuşak, beyaz, çirkin şeyler onlara, aynı derecede yumuşak, beyaz, çirkin şeyler yedirecektir.\n\"Ve sen, çirkin şey, sen hangisindensin?\""
   },
   Event_129211_Name = {
     Text = "Citadel's Secret"
@@ -2368,7 +2360,7 @@ local Text_Event = readonly({
     Text = "[Refuse to Choose] 25 Kara Mühür al"
   },
   Event_129245_Desc = {
-    Text = "“Seç, seç.”\nKoşarcasına akıp giden karanlıkta sayısız fısıltı yankılandı.\nSes hafifçe hipnotiktir, sende çılgın bir fantazma uyandıran sonsuz bir büyü taşıyormuş gibidir.\nBeyninin deliliğe gömülüp bedenden kıvranarak uzaklaştığını, kalbinin ise bir tür bilinç kazanmış gibi çığlık atıp seni çağırdığını hissediyorsun.\n“Seç, seç.”\n“Akılcılığı mı yoksa duyguyu mu koruyacaksın; bir seçim yapmak zorundasın.”"
+    Text = "\"Seç, seç.\"\nKoşarcasına akıp giden karanlıkta sayısız fısıltı yankılandı.\nSes hafifçe hipnotiktir, sende çılgın bir fantazma uyandıran sonsuz bir büyü taşıyormuş gibidir.\nBeyninin deliliğe gömülüp bedenden kıvranarak uzaklaştığını, kalbinin ise bir tür bilinç kazanmış gibi çığlık atıp seni çağırdığını hissediyorsun.\n \"Seç, seç.\"\n \"Akılcılığı mı yoksa duyguyu mu koruyacaksın; bir seçim yapmak zorundasın.\""
   },
   Event_129245_Name = {
     Text = "Humanity's Toll"
@@ -2408,7 +2400,7 @@ local Text_Event = readonly({
     Text = "[Sabırla Bekle] 3 Komut Kartından 1 tanesini seçerek Mühür kazan: [(EnchantConfig.Arg1)] iki kez"
   },
   Event_129249_Desc = {
-    Text = "Boylu boyunca ileri itiliyorsun, her seçimin görünmez ipliklerce yönlendiriliyor.\nÖnem verdiğin her şeyi kavramak için çırpınıyorsun.\nDünyanın kaderi parmak uçlarının hemen önünde sallanıyor.\nSayısız iplik birbirine dolanıyor, tüm bedenini bağlayıp sarıyor."
+    Text = "Tüm yol boyunca ileri itiliyorsun, her seçimin görünmez iplikler tarafından yönlendiriliyor.\nÖnemsediğin her şeyi kavramak için çabalıyorsun.\nDünyanın kaderi parmak uçlarının hemen önünde asılı duruyor.\nSayısız iplik birbirine dolanarak tüm bedenini bağlıyor."
   },
   Event_129249_Name = {
     Text = "Puppet Hands"
@@ -2473,9 +2465,7 @@ local Text_Event = readonly({
   Event_129255_Desc = {
     Text = "\"Ben kafese kapatılmış bir kuşum, birçok odadan oluşan bir avluya hapsedilmiş.\"\nKaranlıkta belirsiz silüetler dolaşır—ölülerin Takıntı’larından geriye kalan Kalıntı Nüsha’lar.\n\"Adına akıl hastanesi diyorlar, ama biliyorum ki bu, toplumsal Kurallar’a boyun eğmeyen özgür kuşları tutsak eden, insanlara özgü özel bir kafes.\"\n\"Ama bir kuş uçamıyorsa, hâlâ kuş sayılır mı?\"\nTakıntı’lar etrafında toplanır, Kurtuluş için yalvarır.\n\"Lütfen kanatlarımı Kırılma’ya uğrat, uçmaktan yoruldum.\""
   },
-  Event_129255_Name = {
-    Text = "İçi Boş İnsan"
-  },
+  Event_129255_Name = {Text = "Boş Olan"},
   Event_129256_ChoiceDesc1 = {
     Text = "[Placeholder]Geçici metin."
   },
@@ -2552,7 +2542,7 @@ local Text_Event = readonly({
     Text = "[Dokun] Rastgele 1 Komut Kartına Kazıma: \"(EnchantConfig.Arg1)\" iki kez, \"(Skill.Arg2)\" iki kez geliştir"
   },
   Event_129263_Desc = {
-    Text = "Sporlara benzeyen tuhaf bir şey dikkatini çekti.\nEt ve kandan yapılmış narin bir denizanasını andırıyordu; aynı zamanda beynin derinliklerinde sinyaller taşıyan sinir liflerine de benziyordu.\n“Gel, dokun bana,” diye sessizce ayartıyor, “sana zalim bir anı göstereceğim.”"
+    Text = "Sporlara benzeyen tuhaf bir şey dikkatini çekti.\nEt ve kandan yapılmış narin bir denizanasını andırıyordu; aynı zamanda beynin derinliklerinde sinyaller taşıyan sinir liflerine de benziyordu.\n \"Gel, dokun bana,\" diye sessizce ayartıyor, \"sana zalim bir anı göstereceğim.\""
   },
   Event_129263_Name = {
     Text = "Derin Hafıza"
@@ -3095,14 +3085,14 @@ local Text_Event = readonly({
   },
   Event_142118_ChoiceDesc2 = {Text = "[Leave]"},
   Event_142118_Desc = {
-    Text = "Tüccar, uzattığın eşyayı aldı ve ay ışığına tutarak defalarca inceledi; gözleri neredeyse fırlayacaktı. Uzun süre bekledin; sonunda köşe bucak sırıttı ve çantasından paslı bir demir kutu çıkardı. \"Haydi aç bakalım, bu sıralar en moda kör kutu bu.\"\nAçtın; ancak içinde yalnızca pek de hoş olmayan birkaç Kara Mühür olduğunu keşfettin. Tüccar ellerini ovuşturdu ve özür dolu gözlerle bir kez daha deneyebileceğini söyledi."
+    Text = "Tüccar uzattığın eşyayı alıyor ve gözleri neredeyse yuvalarından fırlayacakmış gibi ay ışığına doğru evirip çeviriyor. Sonsuzluk gibi gelen bir sürenin ardından nihayet sırıtıyor ve çantasından paslı bir demir kutu çıkarıyor. \"Aç da bak bakalım. Bu bir sürpriz kutu—bugünlerde çok revaçta.\"\nAçıyorsun ama hayal kırıklığı yaratan birkaç Kara Mühür'den başka bir şey bulamıyorsun. Tüccar ellerini birbirine sürtüyor, özürlerini bildiriyor ve bir kez daha denemeni öneriyor."
   },
   Event_142118_Name = {
     Text = "Perişan Tüccar"
   },
   Event_142119_ChoiceDesc1 = {Text = "[Leave]"},
   Event_142119_Desc = {
-    Text = "Tüccar, uzattığın eşyayı aldı ve ay ışığına tutarak defalarca inceledi; gözleri neredeyse fırlayacaktı. Uzun süre bekledin; sonunda köşe bucak sırıttı ve çantasından paslı bir demir kutu çıkardı. \"Haydi aç bakalım, bu sıralar en moda kör kutu bu.\"\nAçtın; içinde bir şey yatıyordu."
+    Text = "Tüccar uzattığın eşyayı alıyor ve gözleri neredeyse yuvalarından fırlayacakmış gibi ay ışığına doğru evirip çeviriyor. Sonsuzluk gibi gelen bir sürenin ardından nihayet sırıtıyor ve çantasından paslı bir demir kutu çıkarıyor. \"Aç da bak bakalım. Bu bir sürpriz kutu—bugünlerde çok revaçta.\"\nAçıyorsun ve içinde bir şey yatıyor."
   },
   Event_142119_Name = {
     Text = "Perişan Tüccar"
@@ -3426,7 +3416,7 @@ local Text_Event = readonly({
     Text = "Nazik Dalış"
   },
   Event_146267_ChoiceDesc1 = {
-    Text = "[Leave] [(RelicConfig.Arg1)] Gümüş Kalıntıyı edin"
+    Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
   },
   Event_146267_Desc = {
     Text = "\"Geri ver, geri ver! Bu benim gücüm!\"\n\nDağ ağlıyor; dağ feryat ediyor. Bir zamanlar sahip olduğu her şeyden soyulup atılmaya dayanamıyor."
@@ -3787,7 +3777,7 @@ local Text_Event = readonly({
     Text = "Pavlov Refleksi"
   },
   Event_146312_ChoiceDesc1 = {
-    Text = "[Leave] 50 Kara Mühür elde et, ancak [(Skill.Arg1)] Semptomunu geliştir."
+    Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
   },
   Event_146312_Desc = {
     Text = "\"Aç, çok aç.\"\n\n\nDağ ağlıyor; dağ feryat ediyor. Karnındaki o uçsuz bucaksız, boş uçuruma dayanamıyor."
@@ -3985,7 +3975,7 @@ local Text_Event = readonly({
   },
   Event_146335_ChoiceDesc1 = {Text = "[Leave]"},
   Event_146335_Desc = {
-    Text = "Yaklaşıyor, burnu neredeyse alnına değecek, seni içine çekiyor; sanki en tatlı balın ta kendisiymişsin gibi coşkulu, sarhoş bir adanmışlıkla.\n\nDinmeyen, çalkalanan kaygıların zihninden yalayıp temizleniyor.\n\nTatmin olmuş, alçak bir mırıltıyla geri çekiliyor; içi boş gözlerinde vahşi, baştan çıkarıcı bir ışık titreşiyor. Göğsün şimdi boş hissettiriyor, eksik bir parça—yine de, tuhaf biçimde, daha hafif hissediyorsun."
+    Text = "Burnu neredeyse alnına değecek kadar yaklaşıyor, sanki en tatlı balmışsın gibi kendinden geçmiş, sarhoş bir bağlılıkla kokunu içine çekiyor.\n\nZihnindeki o huzursuz, çalkantılı endişeler yalanıp temizleniyor.\n\nBoş gözlerinde vahşi, baştan çıkarıcı bir ışık parıldayarak hoşnut, boğuk bir mırıltıyla geri çekiliyor. Şimdi göğsün boş, bir parçası eksilmiş gibi hissediyorsun—yine de tuhaf bir şekilde, daha hafiflemiş durumdasın."
   },
   Event_146335_Name = {Text = "Yutıcı"},
   Event_146336_ChoiceDesc1 = {Text = "[Leave]"},
@@ -4044,7 +4034,7 @@ local Text_Event = readonly({
     Text = "Saçma Adalet"
   },
   Event_146342_ChoiceDesc1 = {
-    Text = "[Leave] 50 Kara Mühür elde et, ancak [(Skill.Arg1)] Semptomunu geliştir."
+    Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
   },
   Event_146342_Desc = {
     Text = "\"Ölmeyebilirim! Henüz değil!\"\nDağ ağlıyor; dağ feryat ediyor. Doyumsuz açgözlülüğüyle kendi yarınını yutup bitirmiş."
@@ -4068,6 +4058,1261 @@ local Text_Event = readonly({
   Event_148532_Name = {
     Text = "Gökyüzü Serabi"
   },
+  Event_151112_ChoiceDesc1 = {
+    Text = "[Accept] 3 Gümüş Kalıntıdan 1 tanesini edin"
+  },
+  Event_151112_ChoiceDesc2 = {
+    Text = "[Flee] \"(RelicConfig.Arg1)\" ve \"(RelicConfig.Arg2)\" Gümüş Kalıntılarını edin, ancak \"(Skill.Arg3)\" iki kez gelişir"
+  },
+  Event_151112_Desc = {
+    Text = "Tak-tak, tak-tak... Topuklar sahne tahtalarına parlak, neşeli bir çıtırtıyla vuruyor.\nOkul üniformalı iki kukla sahnede dans ediyor. Aniden adımlarını durduruyor—ve ellerini sana doğru uzatıyorlar."
+  },
+  Event_151112_Name = {
+    Text = "Üçlü Pas"
+  },
+  Event_151113_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151113_Desc = {
+    Text = "Kalemi eline aldığın anda, mektup Gizli Diyar’da tutuşur, Küller avucuna dökülür.\nKendine geldiğinde, mektupla birlikte bir şeyin de yok olduğunu fark edersin."
+  },
+  Event_151113_Name = {
+    Text = "İç Monolog"
+  },
+  Event_151114_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151114_Desc = {
+    Text = "Kaba kuvvet kaderi çözemez, ama belki bilgelik çözebilir?\nAğı yakından inceliyorsun, içinde kaderin tasarımına dair bir iplik arıyorsun..."
+  },
+  Event_151114_Name = {
+    Text = "Kaderin Tuzağı"
+  },
+  Event_151115_ChoiceDesc1 = {
+    Text = "[Dağ Açlıktan Korkar]"
+  },
+  Event_151115_ChoiceDesc2 = {
+    Text = "[Dağ Kayıptan Korkar]"
+  },
+  Event_151115_ChoiceDesc3 = {
+    Text = "[Dağ Ölümden Korkar]"
+  },
+  Event_151115_Desc = {
+    Text = "Dağın bedeni üzerinde yürüyorsun. Titremeleri sırlarını ele veriyor. Dağın arzuladığı şey, dağın korktuğu şeyi tanımlar."
+  },
+  Event_151115_Name = {
+    Text = "Dağın Sırrı"
+  },
+  Event_151116_ChoiceDesc1 = {
+    Text = "[Feed the Rats] Gümüş Kalıntı [(RelicConfig.Arg1)] kazan, 1 Semptom geliştir"
+  },
+  Event_151116_ChoiceDesc2 = {
+    Text = "[Drive the Rats Away] 3 kart arasından 1’ine Yakarış kazı: \"(EnchantConfig.Arg1)\", ancak \"(Skill.Arg2)\" geliştir"
+  },
+  Event_151116_ChoiceDesc3 = {
+    Text = "[Ignore the Rats] 25 Kara Mühür kazan"
+  },
+  Event_151116_Desc = {
+    Text = "Bu gemideki her şey Zaman Döngüsü’ne hapsolmuş.\nBurada hayatta kalmak için debelenen o iğrenç, tüylü küçük yaratıklar bile kaderlerinden kaçamaz.\nDöngü üstüne döngü, gözlerinin gördüğü her şeyi Yutarlar, ama açlıkları asla dinmez.\n \"Çok... açız...\"\nSürü sürü sıçan, hastalıklı, delici Çığlıklar salar.\nBitmek bilmeyen döngüler onları Açlıktan Kıvranan ve çılgın bırakmıştır—bir şey yemeliler.\nŞimdi. Hemen."
+  },
+  Event_151116_Name = {
+    Text = "Aç Fare Sürüsü"
+  },
+  Event_151117_ChoiceDesc1 = {
+    Text = "[Embrace Pain] Gümüş Kalıntı \"(RelicConfig.Arg1)\"yı elde et, ancak \"(Skill.Arg2)\" Becerisini geliştir."
+  },
+  Event_151117_ChoiceDesc2 = {
+    Text = "[Refuse Pain] Altın Kalıntı \"(RelicConfig.Arg1)\"yı elde et, ancak \"(Skill.Arg2)\" ve \"(Skill.Arg3)\" Becerilerini geliştir."
+  },
+  Event_151117_ChoiceDesc3 = {
+    Text = "[Ignore Pain] 25 Kara Mühür al"
+  },
+  Event_151117_Desc = {
+    Text = "Acı, zihnine inatçı bir kaya gibi kök salmış. Yayılıp duran ıstırap her siniri Sarmalamakta, bilincini bükmektedir."
+  },
+  Event_151117_Name = {
+    Text = "Bedensel Acı"
+  },
+  Event_151118_ChoiceDesc1 = {
+    Text = "[Recipient: ∞] [(Skill.Arg1)] Semptomunu Geliştir"
+  },
+  Event_151118_ChoiceDesc2 = {
+    Text = "[Recipient: Self] Bir Kartı İmha Et"
+  },
+  Event_151118_ChoiceDesc3 = {
+    Text = "[Recipient: Teacher] 25 Kara Mühür al"
+  },
+  Event_151118_Desc = {
+    Text = "Gizli Diyar Yürüyenine bir fırsat sundu: Bilinmeyen Yaratık ile bağ kurma fırsatı.\nBirkaç yırtık pırtık kâğıt, mürekkep saçan bir Daktilo ve Bilinmeyen Yaratık, Tek Yön bir alıcı.\nBelki de irade, mesajının nereye iletileceğini belirleyebilir."
+  },
+  Event_151118_Name = {
+    Text = "İç Monolog"
+  },
+  Event_151119_ChoiceDesc1 = {
+    Text = "[Leave] Gümüş Kalıntı \"(RelicConfig.Arg1)\"yı elde et, ancak \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151119_Desc = {
+    Text = "\"Kurnaz... ve Düzgün bir cevap.\"\nSes, yanıttan etkilenmiş gibiydi; sudan Gümüş bir nesne Belirme yaptı.\n\"Unutma, her şeyin bir bedeli vardır.\""
+  },
+  Event_151119_Name = {
+    Text = "Ötelerden Gelen Sesler"
+  },
+  Event_151120_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151120_Desc = {
+    Text = "Genişleme, daralma, uçurumun eşiğinde."
+  },
+  Event_151120_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151121_ChoiceDesc1 = {
+    Text = "[Gaze into the Abyss]"
+  },
+  Event_151121_ChoiceDesc2 = {
+    Text = "[Pull Away] 25 Kara Mühür al"
+  },
+  Event_151121_Desc = {
+    Text = "Bordo penceresinden deniz yüzeyi kaybolmuş.\nCam, solgun yüzünü yansıtırken, gözbebeğinde \"sen\" tekrar borda penceresine bakarsın.\nGerçeklik ve Gizli Diyar üst üste biner, iç içe geçer ve sonunda karmaşık bir sarmala bükülür."
+  },
+  Event_151121_Name = {Text = "Uçurum"},
+  Event_151122_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151122_Desc = {
+    Text = "O huzursuz elleri okşamayı sürdürür, onları sakinleştirmeye çalışırsın.\nÇok geçmeden, dünyan bütünüyle sessizliğe gömülür.\nAşk, daima kendi ödülünü beraberinde getirir."
+  },
+  Event_151122_Name = {
+    Text = "Kasvet Bataklığı"
+  },
+  Event_151123_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151123_Desc = {
+    Text = "\"Sıkıcı.\" Tembel bir esneme yapıyor.\n\"Al gücünü de git kulüpte kavga et.\""
+  },
+  Event_151123_Name = {
+    Text = "Kaderin Zincirleri"
+  },
+  Event_151124_ChoiceDesc1 = {
+    Text = "[Leave] 25 Kara Mühür al, ancak [(Skill.Arg1)] Semptomunu geliştir."
+  },
+  Event_151124_Desc = {
+    Text = "\"Siz insanların başka cevabı yok mu?\"\nSesin sahibi sabırsız bir homurtu saldı, tüm mekânı titretti.\n\"Açgözlü ve cahilsiniz... İşte bu yüzden sizden yoruldum.\""
+  },
+  Event_151124_Name = {
+    Text = "Ötelerden Gelen Sesler"
+  },
+  Event_151125_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151125_Desc = {
+    Text = "Yapışkan sıvının içine batıyorsunuz.\nNe kadar çırpınırsanız çırpının, yalnızca daha derine batıyorsunuz.\nBu bataklıktan tek başınıza kurtulamazsınız."
+  },
+  Event_151125_Name = {
+    Text = "Uçurumun Mahkûmu"
+  },
+  Event_151126_ChoiceDesc1 = {
+    Text = "[Let Pointer] \"(RelicConfig.Arg1)\" Altın Kalıntı’yı elde et, ancak \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151126_ChoiceDesc2 = {
+    Text = "[Hold Pointer] \"(RelicConfig.Arg1)\" Altın Kalıntı’yı elde et, ancak \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151126_ChoiceDesc3 = {
+    Text = "[Leave] 50 Kara Mühür al"
+  },
+  Event_151126_Desc = {
+    Text = "Çat, çıtır, çat—\nKaderin elleri milim milim ileri sarıyor, dişlilerin soğuk tıkırtısı, senin ürktüğün yöne amansızca ilerliyor."
+  },
+  Event_151126_Name = {
+    Text = "Beyond the Needle"
+  },
+  Event_151127_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151127_Desc = {
+    Text = "Olağandışı bir el fark edersin. İnce, solgun ve başından beri sarsılmaz bir dinginlikte.\nDaha da önemlisi—onun kendi elin olduğunu tanırsın.\nNazikçe kavrarsın.\nEl karşılık verir. İliklerine işleyen bir soğuk ve bir düş hissedersin, sonra bataklık yok olur."
+  },
+  Event_151127_Name = {
+    Text = "Kasvet Bataklığı"
+  },
+  Event_151128_ChoiceDesc1 = {
+    Text = "[Onunla Tartış] Bir Komut Kartını İmha Et ve Arg1 Kara Mühür al"
+  },
+  Event_151128_ChoiceDesc2 = {
+    Text = "[Sessiz Kal]"
+  },
+  Event_151128_Desc = {
+    Text = "\"Trajik bir son gerçekçi, ama gerçekliğimiz zaten bu kadar sefil. Bir hikâyenin içinde bile ona daha yumuşak bir kader bahşedemez miyiz...?\"\nOyun yazarı gözlerini kapatıp düşünceye dalıyor. Bu sonuçtan memnun değil."
+  },
+  Event_151128_Name = {
+    Text = "Oyunun Sonu"
+  },
+  Event_151129_ChoiceDesc1 = {
+    Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
+  },
+  Event_151129_Desc = {
+    Text = "Makineler söküldü, gerçek açığa çıktı.\nCıvıl cıvıl hayat hiçliğe silinirken, seni yalnızca gerçeği ortaya çıkarmanın verdiği tatmin duygusu ile baş başa bırakıyor."
+  },
+  Event_151129_Name = {Text = "Kart Falı"},
+  Event_151130_ChoiceDesc1 = {
+    Text = "[Throw into the Flames] Bir Kartı İmha Et"
+  },
+  Event_151130_ChoiceDesc2 = {
+    Text = "[Attempt Interpretation] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
+  },
+  Event_151130_Desc = {
+    Text = "Bilinç, sonsuz bir kara sis denizinde süzülüp sürüklenir; sayısız canlı ve ölü ruhun zihinsel manzaralarından geçip gider.\nSenin rüyanda, tuhaf bir daktilo, yabancı dizelerden oluşan bir geçit üretir. Kimin hikâyesidir bu?\nBilinmeyen kökenli bir kâğıda damgalanmıştır; çarpık el yazısı, ayık bir sarhoşun yazısını andırır.\nRüyanın içindeki tarif edilemez bir dürtüyle kâğıdı eline alırsın—mürekkep, ocağın titreşen ışığında dans eder."
+  },
+  Event_151130_Name = {
+    Text = "Rüyanın Vahyi"
+  },
+  Event_151131_ChoiceDesc1 = {
+    Text = "[Stare Back] Altın Kalıntı \"(RelicConfig.Arg1)\"yı elde et, fakat \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151131_ChoiceDesc2 = {
+    Text = "[Tear Curtain] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Yakarışını kazı."
+  },
+  Event_151131_Desc = {
+    Text = "Perde, sayısız burulmuş gözü açığa çıkarır.\nArdalarında pusuda bekleyen devasa varlık, üstüne atlamaya can atan şiddetli bir açlık saçar."
+  },
+  Event_151131_Name = {
+    Text = "Sihirli Göz"
+  },
+  Event_151132_ChoiceDesc1 = {
+    Text = "[Koruma Gücü] [(RelicConfig.Arg1)] Gümüş Kalıntı'sını edin"
+  },
+  Event_151132_ChoiceDesc2 = {
+    Text = "[Kaçış Özgürlüğü] 1 rastgele Komut Kartı'na [(EnchantConfig.Arg1)] Mührü'nü kazı"
+  },
+  Event_151132_ChoiceDesc3 = {
+    Text = "[Cevap Vermeyi Reddet] 50 Kara Mühür al"
+  },
+  Event_151132_Desc = {
+    Text = "Gece Yarısı Maskeli Balo'nun likörü, sıkıca sarılan zincirler gibi zihnine sızıyor. Soğuk demir halkaların boyunca, genç bir kadının sesi bilincine musallat oluyor.\n\"Söyle bana, canım. Gerçekten hangi kaderi arzuluyorsun?\""
+  },
+  Event_151132_Name = {
+    Text = "Kaderin Zincirleri"
+  },
+  Event_151133_ChoiceDesc1 = {
+    Text = "[Farklı Bir Yol] 3 Komut Kartı arasından 1 tanesini seçerek Mühür kazan: [(EnchantConfig.Arg1)]"
+  },
+  Event_151133_ChoiceDesc2 = {
+    Text = "[Let It Be] Rastgele 3 Komut Kartına \"(EnchantConfig.Arg1)\" Yakarışını kazı, fakat \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151133_Desc = {
+    Text = "\"Ruhu sür—ölüleri sona kadar götürmelisin.\"\nDoresain konuşurken, aniden bir aydınlanma yaşarsın.\nBu ne bilgi, ne de anıdır—daha çok bir ağırlık gibidir; gözlerinden içeri sızar, bir sel gibi zihnini doldurur.\nDuyguların artık bu ana ait değilmiş gibi gelir; geri çekilir ve evrenin gözden kaçırdığı bir yarığı açığa çıkarır.\nAlgılayabildiğin her şey tam orada durur, sanki bir patikanın sonuna varmışsın gibi."
+  },
+  Event_151133_Name = {Text = "Ruhun Sonu"},
+  Event_151134_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151134_Desc = {
+    Text = "Tuhaf bir şekilde, hiç öğrenmediğin bir dil olmasına rağmen, anlamını bir şekilde kavrıyorsun.\nDizeler, sevdiklerine duyulan özlemle dolu; yaşamı ve ölümü aşan bir özlem bu, senin rüyan aracılığıyla sana iletilmiş.\nŞiirin sonundaki el yazısını belli belirsiz tanıyorsun—\nCelina'nınki bu."
+  },
+  Event_151134_Name = {
+    Text = "Rüyanın Vahyi"
+  },
+  Event_151135_ChoiceDesc1 = {
+    Text = "[Gaze at Light] \"(EnchantConfig.Arg1)\" Yakarışını 3 Komut Kartından 1’ine kazı, ancak \"(Skill.Arg2)\" Becerisini geliştir."
+  },
+  Event_151135_ChoiceDesc2 = {
+    Text = "[Touch Chest] Bir Uyandırıcıyı Uyanışa çağır, ancak [(Skill.Arg1)] Semptomunu geliştir."
+  },
+  Event_151135_ChoiceDesc3 = {
+    Text = "[Keep Running] 25 Kara Mühür al"
+  },
+  Event_151135_Desc = {
+    Text = "Kaybolmuş durumdasın ve çılgınca koşmaktan başka çaren yok, düşünmeye zamanın bile yok.\nAniden göğsünde bir boşluk hissediyorsun.\nAşağı baktığında, kalbinin olması gereken yerde anahtar şeklinde bir ışık görüyorsun.\nIşık giderek parlaklaşıyor, tüm bedenine yayılıyor.\nKendinin bir yıldıza dönüştüğünü görüyorsun.\nBirden anlıyorsun ki belki de görevin hep buymuş."
+  },
+  Event_151135_Name = {Text = "Gözle"},
+  Event_151136_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151136_Desc = {
+    Text = "\"Muhafız, eğer dayanamıyorsan, lütfen acıyı tek başına yüklenme.\"\nAcıdan kaçınmayacaksın, çünkü o, gelip geçen hayatın bir parçası.\nGecenin gölgelerinden korkmayacaksın, çünkü karanlığı tarafından yutulmaktan ürkmüyorsun."
+  },
+  Event_151136_Name = {
+    Text = "Bedensel Acı"
+  },
+  Event_151137_ChoiceDesc1 = {
+    Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
+  },
+  Event_151137_Desc = {
+    Text = "\"Geri ver, geri ver! Bu benim gücüm!\"\n\nDağ ağlıyor; dağ feryat ediyor. Bir zamanlar sahip olduğu her şeyden soyulup atılmaya dayanamıyor."
+  },
+  Event_151137_Name = {
+    Text = "Dağın Sırrı"
+  },
+  Event_151138_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151138_Desc = {
+    Text = "\"Korkak.\" Kahkahasındaki alaycılığı gizlemeye bile çalışmıyor.\n\"Git o zaman. Ne kadar uzağa, o kadar iyi.\""
+  },
+  Event_151138_Name = {
+    Text = "Kaderin Zincirleri"
+  },
+  Event_151139_ChoiceDesc1 = {
+    Text = "[Başını Kaldır] 3 Komut Kartı arasından 1 tanesini seçerek Mühür kazan: \"(EnchantConfig.Arg1)\", \"(Skill.Arg2)\" ile enfekte ol"
+  },
+  Event_151139_ChoiceDesc2 = {
+    Text = "[Leave] 25 Kara Mühür al"
+  },
+  Event_151139_Desc = {
+    Text = "Kakofoni bir anlığına kaybolur. Sokaktaki kalabalıklar sessizliğe gömülür ve başlarını gökyüzüne kaldırır."
+  },
+  Event_151139_Name = {
+    Text = "Yukarı Bakmak"
+  },
+  Event_151140_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151140_Desc = {
+    Text = "Merakınla sürüklenerek Gölge Havuzu'na eğilirsin.\nİmgeler al kızıl sıvının içinde boğulmuş, kara pisliğe bulanmış günahkârın yüzü ise seninkinin birebir aynısı."
+  },
+  Event_151140_Name = {Text = "Unutuş"},
+  Event_151141_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151141_Desc = {
+    Text = "Belki de haklı. Bu sensin—ruhunun derinliklerindeki en gizli, en iğrenç düşünceler.\nHer insan bencildir; sen hiçbir zaman başkalarının inandığı kadar asil değildin.\nO sefil acıyı tadıyorsun. Geçmişin gittiğini ve kurtuluşunun önünde olduğunu biliyorsun."
+  },
+  Event_151141_Name = {
+    Text = "Yayılan Izdırap"
+  },
+  Event_151142_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151142_Desc = {
+    Text = "Karşılaşma, ayrılık ve gelip geçiş."
+  },
+  Event_151142_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151143_ChoiceDesc1 = {
+    Text = "[Listen to the Moon] [(Skill.Arg1)] Semptomunu geliştir"
+  },
+  Event_151143_ChoiceDesc2 = {
+    Text = "[Listen to the Dwarf Star] [(Skill.Arg1)] Semptomunu geliştir"
+  },
+  Event_151143_ChoiceDesc3 = {
+    Text = "[Listen to the Meteor] 25 Kara Mühür kaybet"
+  },
+  Event_151143_Desc = {
+    Text = "Hararetli, parlak, hiç bitmeyen."
+  },
+  Event_151143_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151144_ChoiceDesc1 = {
+    Text = "[Descend Further] [(Skill.Arg1)] Semptomunu geliştir"
+  },
+  Event_151144_ChoiceDesc2 = {
+    Text = "[Pull Away] 25 Kara Mühür al"
+  },
+  Event_151144_Desc = {
+    Text = "\"Sen\" seni daha derine davet ediyor.\nSarmalın derinliklerinde, geçmişteki ve gelecekteki \"sen\" sana farklı boyutlardan \"hediyeler\" gönderiyor."
+  },
+  Event_151144_Name = {Text = "Uçurum"},
+  Event_151145_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151145_Desc = {
+    Text = "Bilinçini sarıp sarmaladın, böylece kendini bilinmeyen ayartılardan yalıttın.\nRuhunun ucunda kayboldun, yalnızca kendini görüyordun.\nBeklendiği gibi, yaşayan biri olarak bir gulyanın yeteneklerine sahip olamazsın."
+  },
+  Event_151145_Name = {Text = "Ruhun Sonu"},
+  Event_151146_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151146_Desc = {
+    Text = "Mektup Mıntıka’da dağılıp giderken, yumuşak ama zayıf bir kaygı ifadesi duyuyorsun.\n\"Böyle bir durumda beni hatırlaman, bir öğretmenin olarak benim için bir onur.\nNe var ki, Mıntıka’da en son yürüyüşümün üzerinden çok uzun zaman geçti. Şimdi sana ancak bu kadar yardımcı olabilirim...\""
+  },
+  Event_151146_Name = {
+    Text = "İç Monolog"
+  },
+  Event_151147_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151147_Desc = {
+    Text = "\"Ne yazık, ihtiyatın, gerçeği öğrenebileceğin tek fırsatı kaçırmana neden oldu.\"\nİç çeker, sessizce çözülür."
+  },
+  Event_151147_Name = {
+    Text = "Derin Hafıza"
+  },
+  Event_151148_ChoiceDesc1 = {
+    Text = "[It's the Memphis Ritual Mirror]"
+  },
+  Event_151148_ChoiceDesc2 = {
+    Text = "[It's a True North Compass]"
+  },
+  Event_151148_ChoiceDesc3 = {
+    Text = "[I Haven't Dropped Anything]"
+  },
+  Event_151148_Desc = {
+    Text = "\"Ey Boyut Aşımının Öncüsü.\"\n\nKulaklarında, sanki tarih öncesinden kopup gelen, çağları aşan bir Kadim Ses yankılanır.\n\nAşırı bir gerilim içinde, sesin sana tuhaf biçimde tanıdık gelen bir Soru sorduğunu işitirsin.\n\n\"Tur başında kart çekmeni sağlayan, düşürdüğün şu tur nesnesi nedir?\""
+  },
+  Event_151148_Name = {
+    Text = "Ötelerden Gelen Sesler"
+  },
+  Event_151149_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151149_Desc = {
+    Text = "Etrafındaki bakışlara göz gezdiriyorsun ve selamlayarak elini kaldırıyorsun.\nYakında, onlara hikâyenin doruk noktasını sunacaksın."
+  },
+  Event_151149_Name = {
+    Text = "Huzura Kabul"
+  },
+  Event_151150_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151150_Desc = {
+    Text = "Arkana dönüyorsun, ardındaki gözleri unutmaya çalışıyorsun. Ama bedeninin artık eskisi kadar özgürce hareket etmediğini fark ediyorsun.\nBiliyorsun—o dikilen bakışlardan asla kaçamayacaksın."
+  },
+  Event_151150_Name = {
+    Text = "Huzura Kabul"
+  },
+  Event_151151_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151151_Desc = {
+    Text = "Gözlerinin önünde gümüş bir ışık perdesi parıldadı ve boğuk bir rüzgâr tüm sesleri alıp götürdü."
+  },
+  Event_151151_Name = {
+    Text = "Unbidden Thought"
+  },
+  Event_151152_ChoiceDesc1 = {
+    Text = "[Cut the Rope] \"(Skill.Arg1)\" Geliştir, Lanetli Kalıntı \"(RelicConfig.Arg2)\" elde et"
+  },
+  Event_151152_ChoiceDesc2 = {
+    Text = "[Loosen His Bonds] \"(Skill.Arg1)\"i iki kez Geliştir, Gümüş Kalıntılar \"(RelicConfig.Arg2)\" ve \"(RelicConfig.Arg3)\" elde et"
+  },
+  Event_151152_ChoiceDesc3 = {
+    Text = "[Help Him Break Free] Gümüş Kalıntı [(RelicConfig.Arg1)] elde et"
+  },
+  Event_151152_Desc = {
+    Text = "“Bazıları, sonu gelmeyen arzunun ilerlemenin itici gücü olduğunu söyler.\nAma o arzu öyle güçlenir ki artık ne görmezden gelinebilir ne de koparılabilir hale geldiğinde… içimde bir kafese dönüştüğünü hissediyorum.”\nKaranlıktan zayıf bir ses belirdi. Konuşanın yüzünü göremiyordun, yalnızca bağlanmış iki el seçilebiliyordu.\n“Bu arzular korkumla, zayıflığımla, umudumla, acımla besleniyor… ve böylece yalnızca daha da güçleniyorlar.”\nSes, son bir umutsuz yakarışta bulundu.\n“Her şeyi feda etmeye hazırım! Merhametli ruh, lütfen… beni kurtar. Ya da bana nihai kurtuluşu bahşet.”"
+  },
+  Event_151152_Name = {
+    Text = "Bağlayan Arzular"
+  },
+  Event_151153_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151153_Desc = {
+    Text = "Mektup Alan’da dağılırken, soğuk bir iç çekiş duyarsın.\n \"Keşke sınavlardan kalınca yardım istemeye bu kadar hevesli olsaydın.\""
+  },
+  Event_151153_Name = {
+    Text = "İç Monolog"
+  },
+  Event_151154_ChoiceDesc1 = {
+    Text = "[Leave with Sorrow] Bir kart kopyala. Eğer bir Semptom kartı kopyalanırsa, 75 Kara Mühür al."
+  },
+  Event_151154_ChoiceDesc2 = {
+    Text = "[Öfkeyle Ayrıl] 3 Komut Kartı arasından 1 tanesini seçerek Mühür kazan: [(EnchantConfig.Arg1)]"
+  },
+  Event_151154_Desc = {
+    Text = "Göz bebeksinden soğuk ve azgın bir sıvı fışkırdı, ruhun bir parçasını da beraberinde götürerek."
+  },
+  Event_151154_Name = {
+    Text = "Stiks'in Ağıtı"
+  },
+  Event_151155_ChoiceDesc1 = {
+    Text = "[Recipient: Academic Office] Gümüş Kalıntı [(RelicConfig.Arg1)] elde et."
+  },
+  Event_151155_ChoiceDesc2 = {
+    Text = "[Recipient: My Partner] Gümüş Kalıntı [(RelicConfig.Arg1)] elde et."
+  },
+  Event_151155_Desc = {
+    Text = "Alıcının adını yazarken mektuptan duman yükselir. Görünmez bir el onu zorla kavrayışından kapar—\nÇiğneme sesleri eşliğinde bedenin birden ağırlaşır.\nAma elindeki yadigâr, bu yolculuğun bütünüyle boşuna olmadığını fısıldar."
+  },
+  Event_151155_Name = {
+    Text = "İç Monolog"
+  },
+  Event_151156_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151156_Desc = {
+    Text = "Rakipler saldırıya geçtiğinde, derhal karşılık verirsiniz.\nOnların gerçek doğasını zekice fark ettiniz—dişlerini gösteren birer canavarden başka bir şey değiller.\nGalip gelme şansına sahip olduğunuz için şanslısınız.\nŞimdi, canınız için kaçın ve sizi yakalamadıklarından emin olun."
+  },
+  Event_151156_Name = {
+    Text = "Uçurumun Mahkûmu"
+  },
+  Event_151157_ChoiceDesc1 = {
+    Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
+  },
+  Event_151157_Desc = {
+    Text = "\"Aç, çok aç.\"\n\n\nDağ ağlıyor; dağ feryat ediyor. Karnındaki o uçsuz bucaksız, boş uçuruma dayanamıyor."
+  },
+  Event_151157_Name = {
+    Text = "Dağın Sırrı"
+  },
+  Event_151158_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151158_Desc = {
+    Text = "Fısıltısını duymak için yaklaşıyorsunuz.\nKelebek kanatlarını çırpıp avucunuzdan ayrılıyor.\nHiçbir şey duymuyorsunuz."
+  },
+  Event_151158_Name = {
+    Text = "Bir Kelebeğin Huzuru"
+  },
+  Event_151159_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151159_Desc = {
+    Text = "Safsata seni asla yolundan çeviremez. Yürüdüğün yolu ve aradığın varış noktasını açıkça biliyorsun.\nDikenler içinde eriyor. Her zaman olduğu gibi yola koyuluyorsun."
+  },
+  Event_151159_Name = {
+    Text = "Yayılan Izdırap"
+  },
+  Event_151160_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151160_Desc = {
+    Text = "Kameranın önünde bir poz veriyorsunuz—sakin, meraklı, kendini kaptırmış. Gerçek bir seyirci gibi.\nGurultu—\nDeklanşör tıklıyor. Kameranın gövdesinden siyah bir çamur fışkırıyor, tüm sahneye sıçrıyor.\nKameranın gövdesinin boş merkezinde, film hâlâ boş duruyor."
+  },
+  Event_151160_Name = {
+    Text = "Tribün Anlık Görüntüleri"
+  },
+  Event_151161_ChoiceDesc1 = {
+    Text = "[Patch Her Up] Bir Komut Kartını İmha Et ve [(RelicConfig.Arg1)] adlı Kalıntıyı edin."
+  },
+  Event_151161_ChoiceDesc2 = {
+    Text = "[Touch] Bir Darbe ya da Savunma kartını İmha Et ve 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
+  },
+  Event_151161_ChoiceDesc3 = {
+    Text = "[Disgust] 25 Kara Mühür al"
+  },
+  Event_151161_Desc = {
+    Text = "\"Kalıntılarımı beğendin mi? Mümkünse, bedenimi benim için birleştirir misin?\"\nAlçıdan yarım beden heykelin dudakları kıpırdadı ve sert, soğuk olması gereken dudaklarından ipek kadar yumuşak, narin bir ses süzüldü."
+  },
+  Event_151161_Name = {
+    Text = "Patchwork Remains"
+  },
+  Event_151162_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151162_Desc = {
+    Text = "Yırtık, paramparça kâğıdı okurken, bozuk cümleler dudaklarından dökülüyor. \"Atalar\", \"Divus\", \"Ebedî Ölüm\" ve \"Uzun Hafıza\" gibi sözcükler zihnini dolduruyor, karabasanlarla kemirilen zaten Kırılgan sinirlerini daha da galeyana getiriyor."
+  },
+  Event_151162_Name = {
+    Text = "Şifreli Emir·Bölüm I"
+  },
+  Event_151163_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151163_Desc = {
+    Text = "Alveollerindeki hava yavaş yavaş tükendi, suyun altında nefes almayı denedin.\nNe kadar aptalca bir hareket, ama başardın.\nAlveollerin yeniden doldu, rahatça nefes alıp verebiliyorsun.\nFakat durmaksızın içine çektiğin şey aslında tam olarak ne?"
+  },
+  Event_151163_Name = {
+    Text = "Uçurumun Mahkûmu"
+  },
+  Event_151164_ChoiceDesc1 = {
+    Text = "[Avoid Gaze] Rastgele bir Uyandırıcıyı Uyanışa Çağır"
+  },
+  Event_151164_ChoiceDesc2 = {
+    Text = "[Stare] Uyanışa geçirecek bir Uyandırıcı seç, o Kartın Arithmetica Maliyetini 2 azalt, ancak [(Skill.Arg1)]yi geliştir."
+  },
+  Event_151164_ChoiceDesc3 = {
+    Text = "[Leave] 50 Kara Mühür al"
+  },
+  Event_151164_Desc = {
+    Text = "Sahneye adım attığında, bir fısıltı dalgası duyuyorsun. Dönüyorsun; on binlerce çift göz sahnenin etrafında süzülüyor, sana bakıyor.\nGel! diyorlar. Bu enfes drama burada bitmez, değil mi?\nDans et! diyorlar. Bize bu dansın doruk noktasını getir!"
+  },
+  Event_151164_Name = {
+    Text = "Huzura Kabul"
+  },
+  Event_151165_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151165_Desc = {
+    Text = "O parçalanmış bedendeki solgun gözbebekleri yavaşça döndü, uzaklaşan siluetini izleyerek yüzünde kederli bir gülümseme belirdi."
+  },
+  Event_151165_Name = {
+    Text = "Patchwork Remains"
+  },
+  Event_151166_ChoiceDesc1 = {
+    Text = "[Fotoğrafı Al] En fazla 3 Semptom kartı kaldır"
+  },
+  Event_151166_ChoiceDesc2 = {
+    Text = "[Observe It] %100 ihtimalle 25 Kara Mühür elde et"
+  },
+  Event_151166_Desc = {
+    Text = "\n \"Demek her şeyi dürüstçe kaydettin.\"\n \"Evet, gerçek filmde saklı.\"\nKonuşma aniden kesildi ve sayısız görünmez göz sana çevrildi, sanki son hükmünü bekliyormuş gibi."
+  },
+  Event_151166_Name = {Text = "Unutuş"},
+  Event_151167_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151167_Desc = {
+    Text = "Bilinç ötesi bir anı beynine zerk edilir, doğrudan sağduyunu paramparça eder.\nO hızla sarıp geçen sahnede yalnızca tek bir şeyi hatırlarsın: üçgen Tapınak.\nBu, Shag@2ais tarafından Kör Ahmak Tanrı @4 için inşa edilmiş büyük bir başarıydı."
+  },
+  Event_151167_Name = {
+    Text = "Derin Hafıza"
+  },
+  Event_151168_ChoiceDesc1 = {
+    Text = "[Read] [(EnchantConfig.Arg1)] Yakarışını 3 Komut Kartından 1’ine kazı."
+  },
+  Event_151168_ChoiceDesc2 = {
+    Text = "[Store in Suitcase] \"(RelicConfig.Arg2)\" Kalıntısını elde et, ancak \"(Skill.Arg1)\" Semptomunu geliştir."
+  },
+  Event_151168_Desc = {
+    Text = "Işık Taşıyıcı müridinin cübbesinden sararmış bir sayfa düştü.\nÜzeri tuhaf yazılarla kaplıydı; bazıları hiyeroglife benziyor, bazıları garip biçimde eğik, bazılarıysa üst üste biniyordu. Yalnızca birkaç sözcük güçlükle seçilebiliyordu."
+  },
+  Event_151168_Name = {
+    Text = "Şifreli Emir·Bölüm I"
+  },
+  Event_151169_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151169_Desc = {
+    Text = "Uçuruma hitaben yazılmış bir telgraf.\n\"Endişelenmeyin, çocuklarım. Hapishanenin kapıları yakında ardına kadar açılacak; kurtuluşunuz yakındır.\""
+  },
+  Event_151169_Name = {
+    Text = "Boyutsal Telgraf"
+  },
+  Event_151170_ChoiceDesc1 = {
+    Text = "[Descend Further] [(Skill.Arg1)] Semptomunu geliştir"
+  },
+  Event_151170_ChoiceDesc2 = {
+    Text = "[Pull Away] 25 Kara Mühür al"
+  },
+  Event_151170_Desc = {
+    Text = "\"Sen\", seni daha derinlere davet eder.\nSarmalın dibinde, geçmişteki ve gelecekteki \"sen\", sana farklı boyutlardan \"armağanlar\" yollar."
+  },
+  Event_151170_Name = {Text = "Uçurum"},
+  Event_151171_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151171_Desc = {
+    Text = "\"Anlıyorum. Şimdi anladım, abla...\"\n\"Bir oyun yazarı, bir karakterin sonunu asla yeniden yazamaz. O sefil kader çoktan mühürlenmişti; sen bile onu değiştiremezdin...\"\nHüzünlü hıçkırıklar sönüyor. Oyun yazarının daktilosi kelebeklere dönüşüyor, boş Kader Tiyatrosu'na saçılarak iz bırakmadan yok oluyor."
+  },
+  Event_151171_Name = {
+    Text = "Oyunun Sonu"
+  },
+  Event_151172_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151172_Desc = {
+    Text = "Sarsılmaz bir odakla perdeyi yırtarsın.\nElinin altında, o dev göz düz, parçalanmış bir kumaş parçasına dönüşür."
+  },
+  Event_151172_Name = {
+    Text = "Sihirli Göz"
+  },
+  Event_151173_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151173_Desc = {
+    Text = "\"Kaderden hiçbir şey istemeyen biri, kaderin cevabını nasıl umabilir?\""
+  },
+  Event_151173_Name = {
+    Text = "Kaderin Zincirleri"
+  },
+  Event_151174_ChoiceDesc1 = {
+    Text = "[Ignore It] 3 Yakarış arasından 1’ini Oyarak Kazı"
+  },
+  Event_151174_ChoiceDesc2 = {
+    Text = "[Ona Dokun] Rastgele 1 Komut Kartı Mühür kazanır: \"(EnchantConfig.Arg1)\", \"(Skill.Arg2)\" bulaşır"
+  },
+  Event_151174_Desc = {
+    Text = "Sporlara benzeyen tuhaf bir şey dikkatini çekti.\nEt ve kandan yapılmış narin bir denizanasını andırıyordu; aynı zamanda beynin derinliklerinde sinyaller taşıyan sinir liflerine de benziyordu.\n \"Gel, dokun bana,\" diye sessizce ayartıyor, \"sana zalim bir anı göstereceğim.\""
+  },
+  Event_151174_Name = {
+    Text = "Derin Hafıza"
+  },
+  Event_151175_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151175_Desc = {
+    Text = "Ellerine ve tüm bedenine bakıyorsun, umut ve kararlılıkla dolu.\nEğer tüm bunlar kaderin tasarımının bir parçasıysa, her şeyle yüzleşmeye hazırsın.\nSon anlarda, cennete ya da cehenneme açılan kapılar olursa, onları dünya için açacak olan sen olacaksın."
+  },
+  Event_151175_Name = {Text = "Gözle"},
+  Event_151176_ChoiceDesc1 = {
+    Text = "[Wait and See] Hayatta Kalmaya Çalış"
+  },
+  Event_151176_ChoiceDesc2 = {
+    Text = "[Swing Weapon] Yarılmayı Denemeye Çalış"
+  },
+  Event_151176_ChoiceDesc3 = {
+    Text = "[Hold a Hand] 25 Kara Mühür al"
+  },
+  Event_151176_Desc = {
+    Text = "Ayaklarının altında aniden siyah bir bataklık beliriyor, içinden sayısız el yükseliyor.\nTavuskuşu mavisi, pullu ya da gözlü… türlü renk, doku ve maddeden oluşan bu eller, sayısız Boyut ve uzamı aşmış gibi, bir sonraki talihsiz ruhu ailelerine sürüklemeye çalışıyor.\nSen ise şöyle yapmaya karar veriyorsun—"
+  },
+  Event_151176_Name = {
+    Text = "Kasvet Bataklığı"
+  },
+  Event_151177_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151177_Desc = {
+    Text = "Her zamanki gibi, Yıkım söz verildiği gibi gelir. Kıymetli eşyalar, yanmamış kalıntı nüshaların içine gömülür; gölgelerde göz kamaştırıcı bir ışıkla parlarlar."
+  },
+  Event_151177_Name = {
+    Text = "Beyond the Needle"
+  },
+  Event_151178_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151178_Desc = {
+    Text = "Bilinmeyen aktörler, tehlikeli adımlar. Gerçekten de kaçış tek güvenli liman.\nDönüp koşuyorsun, tiyatro perdelerini yırtarak geçiyorsun—ama kendini sahnede buluyorsun. Kuklalar elini tutuyor ve seni neşeli bir dansa çekiyor.\nKaderin sahnesinde asla bir seçenek yoktur."
+  },
+  Event_151178_Name = {
+    Text = "Üçlü Pas"
+  },
+  Event_151179_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151179_Desc = {
+    Text = "Makineler söküldü, gerçek açığa çıktı.\nCıvıl cıvıl hayat hiçliğe silinirken, seni yalnızca gerçeği ortaya çıkarmanın verdiği tatmin duygusu ile baş başa bırakıyor."
+  },
+  Event_151179_Name = {
+    Text = "Kalıntı Yuvası"
+  },
+  Event_151180_ChoiceDesc1 = {
+    Text = "[Fotoğraf Çek] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı"
+  },
+  Event_151180_Desc = {
+    Text = "Merceğin önünde hafif bir ürperti hissediyorsunuz. Belki şu poz daha iyi olur? Ya da bu?\nHâlâ kararsızsınız, ama kameranın artan sinirini hissedebiliyorsunuz."
+  },
+  Event_151180_Name = {
+    Text = "Tribün Anlık Görüntüleri"
+  },
+  Event_151181_ChoiceDesc1 = {
+    Text = "[Resist Malice] Gümüş Kalıntı \"(RelicConfig.Arg1)\" elde et, ancak \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151181_ChoiceDesc2 = {
+    Text = "[Embrace Malice] Gümüş Kalıntı \"(RelicConfig.Arg1)\" elde et, ancak \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151181_ChoiceDesc3 = {
+    Text = "[Clear-Minded Departure] 25 Kara Mühür al"
+  },
+  Event_151181_Desc = {
+    Text = "Kötü düşünceler bıçaklara, yahut keskin dişlere dönüşür.\nGizli Diyar’daki zayıflayan sağduyuyu kemirir, geriye kalan iradeyi yutarlar; tıpkı gerçekliğin sana acımasızlığını tattırdığı gibi..."
+  },
+  Event_151181_Name = {
+    Text = "Unbidden Thought"
+  },
+  Event_151182_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151182_Desc = {
+    Text = "Bükülerek, kıvranarak, sürünerek... O rahatsız edici kollarından kaçmak için her yolu denedin.\nSonunda, yepyeni bir üniforma, iki kaburga ve yüzlerce saç telin pahasına kaçmayı başardın."
+  },
+  Event_151182_Name = {
+    Text = "Kasvet Bataklığı"
+  },
+  Event_151183_ChoiceDesc1 = {
+    Text = "[Struggle] 3 rastgele Komut Kartı'ndan 1'ini İmha Et ve 75 Kara Mühür al"
+  },
+  Event_151183_ChoiceDesc2 = {
+    Text = "[Rest] 3 Komut Kartı'ndan 1'ini kopyala ve 25 Kara Mühür al"
+  },
+  Event_151183_ChoiceDesc3 = {
+    Text = "[Rest] 50 Kara Mühür al"
+  },
+  Event_151183_Desc = {
+    Text = "Tanıdık bir his seni kuşatıyor. Ama bu sefer, o yapışkan dokunuş ve çaresizlik içgüdüsü daha yoğun, daha öldürücü.\nGüve örümcek ağına düşer. Ve sen çoktan sahneye adım attın."
+  },
+  Event_151183_Name = {
+    Text = "Kaderin Tuzağı"
+  },
+  Event_151184_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151184_Desc = {
+    Text = "Panikleyip keskin bir çığlık atarsın.\nSesinle dikkati dağılan, az önce huzursuzca kıpırdayan el bir an tereddüt eder.\nFırsatı yakalayıp derhal kaçarsın."
+  },
+  Event_151184_Name = {
+    Text = "Kasvet Bataklığı"
+  },
+  Event_151185_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151185_Desc = {
+    Text = "Ruhunun uzaklara sürüklenmesine izin veriyorsun.\n \"Benlik\" sınırında, ölülerin fısıltısını duyar gibi oluyorsun.\nAma dikkat kesilip dinlediğinde, her şey yok olup gidiyor."
+  },
+  Event_151185_Name = {Text = "Ruhun Sonu"},
+  Event_151186_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151186_Desc = {
+    Text = "Sıradışı bir el fark edersin. İnce, beyaz ve baştan sona sakindir.\nDaha da önemlisi—onun sana ait olduğunu tanırsın.\nTereddüt etmeden, onu acımasızca koparırsın.\nSayısız tiz çığlık yankılanır ve bataklık nihayet yok olur."
+  },
+  Event_151186_Name = {
+    Text = "Kasvet Bataklığı"
+  },
+  Event_151187_ChoiceDesc1 = {
+    Text = "[Perceive] 1 Kalıntıyı [(RelicConfig.Arg1)] Altın Kalıntısına yükselt"
+  },
+  Event_151187_ChoiceDesc2 = {
+    Text = "[Stare] Gümüş Kalıntı \"(RelicConfig.Arg1)\" edin, ancak \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151187_ChoiceDesc3 = {
+    Text = "[Ignore] 25 Kara Mühür al"
+  },
+  Event_151187_Desc = {
+    Text = "Kasalim sokaklarında, bir kristal dükkânının göz kamaştırıcı parıltısı sizi içeri çeker. Vitrin önünde durur ve Gümüş Çekirdek şeklinde bir kristal alırsınız."
+  },
+  Event_151187_Name = {
+    Text = "Kristalin Sırrı"
+  },
+  Event_151188_ChoiceDesc1 = {
+    Text = "[Kovala] Rastgele 1 Komut Kartı Mühür kazan: \"(EnchantConfig.Arg1)\", \"(Skill.Arg2)\" ile enfekte ol"
+  },
+  Event_151188_ChoiceDesc2 = {
+    Text = "[Listen] 3 Komut Kartı'ndan 1'ine [(EnchantConfig.Arg1)] Mühür'ünü kazı"
+  },
+  Event_151188_ChoiceDesc3 = {
+    Text = "[Leave] 25 Kara Mühür al"
+  },
+  Event_151188_Desc = {
+    Text = "Bir kelebek nazikçe avucunuza konar. Zarif desenleri, kırpılmayan gözler gibi sessizce size bakıyor.\nBelki de size bir şey anlatmak istiyor?"
+  },
+  Event_151188_Name = {
+    Text = "Bir Kelebeğin Huzuru"
+  },
+  Event_151189_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151189_Desc = {
+    Text = "\"Yukarı bakma. Buradan ayrıl.\"\nKaderin sesini duyarsınız. Gökyüzüne bakmayı çok istemenize rağmen, onun haklı olduğunu bilirsiniz."
+  },
+  Event_151189_Name = {
+    Text = "Yukarı Bakmak"
+  },
+  Event_151190_ChoiceDesc1 = {
+    Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
+  },
+  Event_151190_Desc = {
+    Text = "Merakınla sürüklenerek Gölge Havuzu'na eğilirsin.\nİmgeler al kızıl sıvının içinde boğulmuş, kara pisliğe bulanmış günahkârın yüzü ise seninkinin birebir aynısı."
+  },
+  Event_151190_Name = {Text = "Kart Falı"},
+  Event_151191_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151191_Desc = {
+    Text = "Kaderi asla kabul etmezsin. Esareti asla kabul etmezsin.\nVar gücünle çırpınırsın. Bir güvenin uzuvlarını feda ettikten sonra, sonunda kaçmayı başarırsın..."
+  },
+  Event_151191_Name = {
+    Text = "Kaderin Tuzağı"
+  },
+  Event_151192_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151192_Desc = {
+    Text = "\"Onları koparmaya çalışmadığımı mı sanıyorsun? Hayır—arzuya direnmek onu sadece daha da güçlendiriyor!\"\nArzu ipleri sıkılaştıkça, eti keserken, ses umutsuz bir ulumaya dönüşüyor.\n\"Onlardan asla kurtulamayacağım... asla!\""
+  },
+  Event_151192_Name = {
+    Text = "Bağlayan Arzular"
+  },
+  Event_151193_ChoiceDesc1 = {
+    Text = "[Listen to the Sun] Gümüş Kalıntı [(RelicConfig.Arg1)]i elde et"
+  },
+  Event_151193_ChoiceDesc2 = {
+    Text = "[Leave] 25 Kara Mühür al"
+  },
+  Event_151193_Desc = {
+    Text = "Gerçeklik ile Düş'ün birbirine dolandığı yerde, gök cisimleri ezelden belirlenmiş yörüngelerinde sonsuza dek döner.\nSayısız teğet geçiş, tuhaf ve tekinsiz bir senfoni çalmıştır..."
+  },
+  Event_151193_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151194_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151194_Desc = {
+    Text = "Önemli fiziksel kanıtlar özenle muhafaza edilmeli ve araştırma ile analiz için tarih bölümüne teslim edilmelidir."
+  },
+  Event_151194_Name = {
+    Text = "Şifreli Emir·Bölüm I"
+  },
+  Event_151195_ChoiceDesc1 = {
+    Text = "[Descend Further] Gümüş Kalıntı [(RelicConfig.Arg1)]i elde et"
+  },
+  Event_151195_ChoiceDesc2 = {
+    Text = "[Pull Away] 25 Kara Mühür al"
+  },
+  Event_151195_Desc = {
+    Text = "\"Sen\", seni daha derinlere davet eder.\nSarmalın dibinde, geçmişteki ve gelecekteki \"sen\", sana farklı boyutlardan \"armağanlar\" yollar."
+  },
+  Event_151195_Name = {Text = "Uçurum"},
+  Event_151196_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151196_Desc = {
+    Text = "Değişken, soğuk ve uzak."
+  },
+  Event_151196_Name = {
+    Text = "Astral Harmonies"
+  },
+  Event_151197_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151197_Desc = {
+    Text = "Kandırılmadın. Kararlılıkla arkanı döndün ve uzaklaştın."
+  },
+  Event_151197_Name = {
+    Text = "Sürünen Çatlak"
+  },
+  Event_151198_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151198_Desc = {
+    Text = "İğneyi durdurursun, gümüş kıymıklar yumuşak avucuna saplanırken parıldar. Yıkım henüz gelmemiştir, ama ayaklarının altındaki gölge mürekkep karası bir Karanlık tarafından Yutulma üzeredir."
+  },
+  Event_151198_Name = {
+    Text = "Beyond the Needle"
+  },
+  Event_151199_ChoiceDesc1 = {Text = "[Withdraw]"},
+  Event_151199_Desc = {
+    Text = "Bu yalnızca bir Gizli Diyar.\nKorumak istediğin ve kaçmaya çalıştığın şey ise benzersiz bir gerçekliktir."
+  },
+  Event_151199_Name = {Text = "Uçurum"},
+  Event_151200_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151200_Desc = {
+    Text = "Alevler, mürekkep lekelerinin etrafında kıvrılır, geride bir kan sıçraması izi bırakır.\nO anda, rüya ile gerçekliğin sınırında yere düştün. Kendini küçük bir kıza dönüşmüş, Doresain’in elini tutup onunla dans ederken gördün.\nUyandığında ve Doresain’e yeniden baktığında, ağır bir keder zihnini boğdu."
+  },
+  Event_151200_Name = {
+    Text = "Rüyanın Vahyi"
+  },
+  Event_151201_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151201_Desc = {
+    Text = "Merakınla sürüklenerek Gölge Havuzu'na eğilirsin.\nİmgeler al kızıl sıvının içinde boğulmuş, kara pisliğe bulanmış günahkârın yüzü ise seninkinin birebir aynısı."
+  },
+  Event_151201_Name = {Text = "Rehin"},
+  Event_151202_ChoiceDesc1 = {
+    Text = "[Strike One by One] Rastgele bir Gümüş Kalıntı’yı Yaldızlı Kalıntı [(RelicConfig.Arg1)]ya Yükselt."
+  },
+  Event_151202_ChoiceDesc2 = {
+    Text = "[Surround the Two] Gümüş Kalıntı \"(RelicConfig.Arg1)\" edin, ancak \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151202_ChoiceDesc3 = {
+    Text = "[Eavesdrop] 25 Kara Mühür al"
+  },
+  Event_151202_Desc = {
+    Text = "İki Aramit muhafız fabrika kapısında nöbet tutuyor.\nOnlardan biri aylak aylak dolanıyor, diğeriyle sohbete dalıyor.\n\"Bazıları Leydi Juliette’in, Fırtına Duvarı’nı aşmaya çalışan ekipleri yine saymakla meşgul olduğunu söylüyor.\"\n\"Umarım seçilenlerden biri olmam.\""
+  },
+  Event_151202_Name = {
+    Text = "Aylak Kapı Bekçisi"
+  },
+  Event_151202_Tips1 = {
+    Text = "Henüz edinilmemiş Gümüş Kalıntı"
+  },
+  Event_151203_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151203_Desc = {
+    Text = "Makineler söküldü, gerçek açığa çıktı.\nCıvıl cıvıl hayat hiçliğe silinirken, seni yalnızca gerçeği ortaya çıkarmanın verdiği tatmin duygusu ile baş başa bırakıyor."
+  },
+  Event_151203_Name = {Text = "Unutuş"},
+  Event_151204_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151204_Desc = {
+    Text = "Parmak uçların heykele dokunuyor, beklenmedik biçimde yumuşak çöküntüleri hissediyorsun. Bunun hep bir Düş olduğunu varsaymıştın."
+  },
+  Event_151204_Name = {
+    Text = "Patchwork Remains"
+  },
+  Event_151205_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151205_Desc = {
+    Text = "Cesaretini toplayıp karşılık verircesine bakışlarını dikersin.\nPerdenin ardındaki devasa göz iğrenç bir sırıtışa bürünür ve metanetli direncin sarsılıp Sur Çöküşü’ne uğrar."
+  },
+  Event_151205_Name = {
+    Text = "Sihirli Göz"
+  },
+  Event_151206_ChoiceDesc1 = {
+    Text = "[Cut Off Hand] 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
+  },
+  Event_151206_ChoiceDesc2 = {
+    Text = "[Soothe Them] 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
+  },
+  Event_151206_Desc = {
+    Text = "Kılıcını savurur, onları birer birer biçersin.\nKan bedenine, yüzüne, saçlarına sıçrar, ama sen bunun farkında bile değilsin.\nSayısız el acı içinde çığlık atar ve bataklık yok olur.\nÇığlıkların karabasanlarını terk etmesi bir haftanı alır."
+  },
+  Event_151206_Name = {
+    Text = "Kasvet Bataklığı"
+  },
+  Event_151207_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151207_Desc = {
+    Text = "Duygusallığa ayıracak zamanın yok; tek amacın bu çökmekte olan dünyayı kurtarmak.\nEğer bir yıldız olman gerekiyorsa, o zaman bir kayan yıldız ol.\nDüşsen bile, gece göğünü aydınlattığın sürece."
+  },
+  Event_151207_Name = {Text = "Gözle"},
+  Event_151208_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151208_Desc = {
+    Text = "Sayıları çok olsa da, pis sıçanlar güçten çok cesarete sahip.\nSenin azimli duruşundan yılgınlığa kapılır, paniğe kapılıp sağa sola saçılırlar."
+  },
+  Event_151208_Name = {
+    Text = "Aç Fare Sürüsü"
+  },
+  Event_151209_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151209_Desc = {
+    Text = "Tökezlesen de, düşsen de, ilerlemeye devam etmen gerektiğini biliyorsun."
+  },
+  Event_151209_Name = {
+    Text = "Bedensel Acı"
+  },
+  Event_151210_ChoiceDesc1 = {
+    Text = "[Descend Further] [(EnchantConfig.Arg1)] Yakarışını rastgele bir Komut Kartına kazı."
+  },
+  Event_151210_ChoiceDesc2 = {
+    Text = "[Pull Away] 25 Kara Mühür al"
+  },
+  Event_151210_Desc = {
+    Text = "\"Sen\" seni daha derine davet ediyor.\nSarmalın derinliklerinde, geçmişteki ve gelecekteki \"sen\" sana farklı boyutlardan \"hediyeler\" gönderiyor."
+  },
+  Event_151210_Name = {Text = "Uçurum"},
+  Event_151211_ChoiceDesc1 = {
+    Text = "[Fotoğrafı Al] Kalıntı Kapasitesi -1, Altın Kalıntı \"(RelicConfig.Arg1)\" elde et"
+  },
+  Event_151211_ChoiceDesc2 = {
+    Text = "[Onu İncele] Kalıntı Kapasitesi -2, Altın Kalıntı \"(RelicConfig.Arg1)\" elde et, Gümüş Kalıntı \"(RelicConfig.Arg2)\" elde et"
+  },
+  Event_151211_Desc = {
+    Text = "\n \"Demek her şeyi dürüstçe kaydettin.\"\n \"Evet, gerçek filmde saklı.\"\nKonuşma aniden kesildi ve sayısız görünmez göz sana çevrildi, sanki son hükmünü bekliyormuş gibi."
+  },
+  Event_151211_Name = {Text = "Rehin"},
+  Event_151212_ChoiceDesc1 = {
+    Text = "[Leave] [(Skill.Arg1)] Semptomunu Geliştir"
+  },
+  Event_151212_ChoiceDesc2 = {
+    Text = "[Leave] [(Skill.Arg1)] Semptomunu Geliştir"
+  },
+  Event_151212_ChoiceDesc3 = {
+    Text = "[Leave] [(Skill.Arg1)] Semptomunu Geliştir"
+  },
+  Event_151212_Desc = {
+    Text = "\"Hayır! Bunu reddediyoruz! Biz çok daha... leziz bir şey arzuluyoruz.\"\n\"Öyleyse olacak olan... kanın ve etin!\"\nBir sıçan sürüsü çığlıklar atarak sana doğru hücum ediyor.\nGörünüşe göre taşan iyi bir yürek, bazen ferahlıktan çok bela getiriyor."
+  },
+  Event_151212_Name = {
+    Text = "Aç Fare Sürüsü"
+  },
+  Event_151213_ChoiceDesc1 = {
+    Text = "[Izdıraba Tahammül Et] Maksimum canı Arg1 artır"
+  },
+  Event_151213_ChoiceDesc2 = {
+    Text = "[Acıya İtiraz Et] Rastgele 1 Komut Kartı Mühür kazan: \"(EnchantConfig.Arg1)\", 1 \"(Skill.Arg2)\" ile enfekte ol"
+  },
+  Event_151213_Desc = {
+    Text = "\"Liz'in ölümünü hiç umursamadın. Hiç kimseyi umursamadın.\"\n\"Sadece kendini önemsiyorsun... etrafındaki herkes, özgürlüğe ve huzura giden yolculuğunda birer araçtan ibaret.\"\n\"Öyle değil mi... Koruyucu?\"\nSunucunun fısıltısı kulağını tırmalıyor. Kalbini bir pençe sıkıyor; onun sözleriyle keskin bir Izdırap bedenine yayılıyor..."
+  },
+  Event_151213_Name = {
+    Text = "Yayılan Izdırap"
+  },
+  Event_151214_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151214_Desc = {
+    Text = "İki gruba ayrılıyorsunuz. Sen ve Ramona sola, Ryker sağa gidiyor, iki yandan kuşatıyorsunuz.\nİşaret veriyorsun ve Ramona ile Ryker aynı anda saldırıyor. İki Aramlı muhafız sessizce yere düşüyor."
+  },
+  Event_151214_Name = {
+    Text = "Aylak Kapı Bekçisi"
+  },
+  Event_151215_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151215_Desc = {
+    Text = "Kadere karşı herhangi bir direniş ya da onu kurcalama çabası nafile. Sessizce gözlerini kapatıyorsun, kaderin seni götürmesi gereken yere götürmesine izin veriyorsun."
+  },
+  Event_151215_Name = {
+    Text = "Kaderin Tuzağı"
+  },
+  Event_151216_ChoiceDesc1 = {
+    Text = "[Fotoğraf Çek] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı"
+  },
+  Event_151216_ChoiceDesc2 = {
+    Text = "[Tekrar Değiştir] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Mührü değiştir.(Kullanım: 1/2)"
+  },
+  Event_151216_Desc = {
+    Text = "Merceğin önünde hafif bir ürperti hissediyorsunuz. Belki şu poz daha iyi olur? Ya da bu?"
+  },
+  Event_151216_Name = {
+    Text = "Tribün Anlık Görüntüleri"
+  },
+  Event_151217_ChoiceDesc1 = {
+    Text = "[Ignore] Bir Komut Kartı'nı İmha Et ve 25 Kara Mühür al"
+  },
+  Event_151217_ChoiceDesc2 = {
+    Text = "[Read] Desteden 1 Kart'ı kopyala, ancak [(Skill.Arg1)] Semptomu geliştirilir"
+  },
+  Event_151217_Desc = {
+    Text = "Tık, tık, tık... Tık, tık, tık...\nBarın köşesi ıssız; faks makinesi zarif bir piyano sonatı gibi net, ritmik bir kadansla çalıyor."
+  },
+  Event_151217_Name = {
+    Text = "Boyutsal Telgraf"
+  },
+  Event_151218_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151218_Desc = {
+    Text = "Kelebek jestlerinize aldırmıyor.\nSessiz bir ısrarla avucunuzun peşinden geliyor—ve ancak kolunuzu son bir kez kaldırdığınızda ayrılmayı seçiyor.\nBir pişmanlık kıpırtısı uyanıyor. Belki de... dinlemeliydiniz?"
+  },
+  Event_151218_Name = {
+    Text = "Bir Kelebeğin Huzuru"
+  },
+  Event_151219_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151219_Desc = {
+    Text = "\n \"Kaçamazsın; hiç kimse içindeki kötülüğe direnemez.\"\nKötücül düşünceler sinirlerini parçalıyor, seni uçuruma sürüklemeye çalışıyor. Ama acı, zihnini eşi benzeri görülmemiş bir berraklığa kavuşturuyor.\nKötülük seni ele geçiremiyor; sen, sen olarak kalacaksın."
+  },
+  Event_151219_Name = {
+    Text = "Unbidden Thought"
+  },
+  Event_151220_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151220_Desc = {
+    Text = "\"Neden olmasın?\"\nO dehşet verici düşünceleri bir kez kucakladığında, tüm zorluklar kolayca çözülecek ve dünyada artık \"etik\" denen bir paradoks kalmayacak."
+  },
+  Event_151220_Name = {
+    Text = "Unbidden Thought"
+  },
+  Event_151221_ChoiceDesc1 = {
+    Text = "[Ignore It] Bir Kalıntı edin, ancak [(Skill.Arg1)] Semptomunu geliştir."
+  },
+  Event_151221_ChoiceDesc2 = {
+    Text = "[Turn Away] Rastgele bir Uyandırıcıyı uyandır."
+  },
+  Event_151221_Desc = {
+    Text = "Zalim kader, seyyahın ayaklarının altında sürünür. Fitil Yolu ayna gibi berraktır, arkadaysa hafif bir çatlama sesi.\nKimin kaderi ayaklar altında ezildi? Bu bir Düş mü, tuzak mı, yoksa yalnızca Mırıltılar, Hile...\nGözlerinin önünde, ağır ağır ilerleyen bir çatlak belirir.\n<Italic:Sanki Uyanış Gnosis’i için dibe çökecekmiş gibi.>"
+  },
+  Event_151221_Name = {
+    Text = "Sürünen Çatlak"
+  },
+  Event_151222_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151222_Desc = {
+    Text = "Arzu’nun halatına dokunduğun an, ruhunun derinliklerinden keskin bir acı fışkırır.\nKorkun, Zayıflığın, umudun ve ıstırabın kabarır; ellerini bağlayan kanlı bir urgan hâline bükülür.\nO anda, kötücül bir sevinçle tezahür eden bir ses duyarsın.\n \"İyi yürekli olan, hem ödüllendirilecek... hem de lanetlenecek.\""
+  },
+  Event_151222_Name = {
+    Text = "Bağlayan Arzular"
+  },
+  Event_151223_ChoiceDesc1 = {
+    Text = "[Onunla Tartış] Bir Komut Kartını İmha Et ve Arg1 Kara Mühür al"
+  },
+  Event_151223_ChoiceDesc2 = {
+    Text = "[Sessiz Kal]"
+  },
+  Event_151223_Desc = {
+    Text = "\"Ne hüzünlü bir oyun... O zavallı kız, sevdiği kişi tarafından terk mi edildi, abla?\"\nO tanıdık seste ne delilik ne de kötülük var. Berrak ve kederli, ormandaki nazik bir dere gibi.\n\"Şarkıcı, çaresizce sürüklenen solmuş bir yaprak, kaderin insafına bırakılmış... Ne acınası bir ruh...\"\n\"Abla, eğer yazar ben olsaydım... onun için nasıl bir son yazmalıydım?\""
+  },
+  Event_151223_Name = {
+    Text = "Oyunun Sonu"
+  },
+  Event_151224_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151224_Desc = {
+    Text = "Eğilir, ona dikkatle bakarsınız.\nGözlerinizdeki bir ışık parıltısı titreşir, sanki size bir şey anlatmak ister gibi..."
+  },
+  Event_151224_Name = {
+    Text = "Kristalin Sırrı"
+  },
+  Event_151225_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151225_Desc = {
+    Text = "Senin işaretinle, Ryker sessiz Aram muhafızını bir zarla bayıltır, sonra hâlâ gevezelik eden diğer adama sessizce yaklaşır.\n \"Hey kardeş, ya o Leydi Juliette bir sahtekârsaysa?\"\n \"Ben de bilmiyorum.\"\nRyker keyifle sırıtınca, muhafızın içini bir ürperti kaplar. Tam çığlık atmak üzereyken, Ryker onun ağzını ve burnunu kapatır."
+  },
+  Event_151225_Name = {
+    Text = "Aylak Kapı Bekçisi"
+  },
+  Event_151226_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151226_Desc = {
+    Text = "Merak alevlenir. Kalabalığa karışır ve onlar gibi başınızı kaldırırsınız.\nOrada hiçbir şey yok, ama nedense gözlerinizi ayırmak istemezsiniz. Böyle izlemek istersiniz—sonsuza dek izlemek..."
+  },
+  Event_151226_Name = {
+    Text = "Yukarı Bakmak"
+  },
+  Event_151227_ChoiceDesc1 = {
+    Text = "[Fotoğraf Çek] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı"
+  },
+  Event_151227_ChoiceDesc2 = {
+    Text = "[Poz Değiştir] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Mührü değiştir.(Kullanım: 2/2)"
+  },
+  Event_151227_Desc = {
+    Text = "Sahnenin üzerinde yalnız bir kamera duruyor, zifiri karanlık merceği, mekanik bir tanrının işlediği esrarengiz bir bileşik göz gibi size dikilmiş.\nBu tiyatro çok uzun süredir boş... Hoş geldiniz! Hoş geldiniz! Gelin, bir fotoğraf çektirin! Tamamen ücretsiz!\nKamera heyecandan çığlık atıyor. Bu terk edilmiş sahnede, tek başrol oyuncusu o."
+  },
+  Event_151227_Name = {
+    Text = "Tribün Anlık Görüntüleri"
+  },
+  Event_151228_ChoiceDesc1 = {
+    Text = "[Fotoğrafı Al] 1 Altın Kalıntı seçip onu rastgele bir Gümüş Kalıntı ile değiştir ve Kalıntı Kapasitesi +2"
+  },
+  Event_151228_ChoiceDesc2 = {
+    Text = "[Observe It] %100 ihtimalle 25 Kara Mühür elde et"
+  },
+  Event_151228_Desc = {
+    Text = "\n \"Demek her şeyi dürüstçe kaydettin.\"\n \"Evet, gerçek filmde saklı.\"\nKonuşma aniden kesildi ve sayısız görünmez göz sana çevrildi, sanki son hükmünü bekliyormuş gibi."
+  },
+  Event_151228_Name = {
+    Text = "Kalıntı Yuvası"
+  },
+  Event_151229_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151229_Desc = {
+    Text = "Öfkenin bir kısmı kaynıyor, fakat gözyaşları bilinmeyen bir geçmişe doğru akmaya devam ediyor."
+  },
+  Event_151229_Name = {
+    Text = "Stiks'in Ağıtı"
+  },
+  Event_151230_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151230_Desc = {
+    Text = "\"Hey kardeş, ya şu Juliette yalancıysa? Sence ne yapmalıyız?\"\n\"Saçmalama. Juliette geldiğinden beri her şey düzenli ve tertipli. Eğer yalancı olsaydı, Aramlılara bu kadar neden yardım etsin?\"\nOnlar sohbet ederken Ryker sessizce pusu pozisyonuna geçer ve bir pat sesiyle iki zar fırlayıp ikisini birden yere serer."
+  },
+  Event_151230_Name = {
+    Text = "Aylak Kapı Bekçisi"
+  },
+  Event_151231_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151231_Desc = {
+    Text = "Bilinmeyen aktörler, tehlikeli adımlar... ne önemi var? Hiçbir şey kaderin kendisinden daha kötü olamaz.\nElini uzatıp sahneye çıkıyorsun. Kuklalar elini tutuyor ve seni neşeli bir dansa çekiyor.\nAlkışları duyuyorsun."
+  },
+  Event_151231_Name = {
+    Text = "Üçlü Pas"
+  },
+  Event_151232_ChoiceDesc1 = {
+    Text = "[Move Slowly] 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
+  },
+  Event_151232_ChoiceDesc2 = {
+    Text = "[Lie Down] 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
+  },
+  Event_151232_Desc = {
+    Text = "\"Bataklıkla karşılaştığında, sakın çırpınma.\"\nBu hayatta kalma kuralını aklında tutarak, Paskalya Adası heykeli gibi kıpırtısız durursun.\nBeş dakika, on dakika, bir saat... siyah çamur sonunda sabrını yitirir ve ayaklarının altından çekilip gider."
+  },
+  Event_151232_Name = {
+    Text = "Kasvet Bataklığı"
+  },
+  Event_151233_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151233_Desc = {
+    Text = "Başını eğip alçı parçalarını toplarsın, onu yavaş yavaş yeniden birleştirirsin. Ellerin altında bedeninin bir kısmı yavaşça şekil kazanır."
+  },
+  Event_151233_Name = {
+    Text = "Patchwork Remains"
+  },
+  Event_151234_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151234_Desc = {
+    Text = "Kendini, içinde bulunduğun krize odaklanmaya zorluyor, acıyı görmezden gelmeni sertçe emrediyorsun."
+  },
+  Event_151234_Name = {
+    Text = "Bedensel Acı"
+  },
+  Event_151235_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151235_Desc = {
+    Text = "Hüznün bir kısmı buharlaşıyor, ama gözyaşları gizemli geçmişe doğru durmaksızın akmaya devam ediyor."
+  },
+  Event_151235_Name = {
+    Text = "Stiks'in Ağıtı"
+  },
+  Event_151236_ChoiceDesc1 = {
+    Text = "[Leave] 3’ten az Uyanışçı uyandığında bir Gümüş Kalıntı elde et [(RelicConfig.Arg1)]"
+  },
+  Event_151236_ChoiceDesc2 = {
+    Text = "[Ayrıl] Uyanmış Uyandırıcı sayısı en az 3 olduğunda, Altın Kalıntı \"(RelicConfig.Arg1)\" elde et"
+  },
+  Event_151236_Desc = {
+    Text = "İşareti görmezden gelip ileri adım atarsın.\n<Italic:Uyanmış Gnosis’in ağırlığı öylesine ağırdır ki>, adımlarınla birlikte işaret genişler ve bükülür; sanki her an o çatlaklardan bir el uzanıp seni derinliklere sürükleyebilirmiş gibi."
+  },
+  Event_151236_Name = {
+    Text = "Sürünen Çatlak"
+  },
+  Event_151237_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151237_Desc = {
+    Text = "Parmakların Gümüş Anahtar'ın tanıdık dokunuşuna değiyor, tüm ışığın özü.\nO, hayatını ve kaderini simgeliyor.\nAnılar gözlerinin önünden akıp geçiyor.\nSeçimlerin artık dünyanın kaderiyle ayrılmaz biçimde bağlı.\nKaderin pek çok başkasının kaderiyle iç içe geçmiş durumda."
+  },
+  Event_151237_Name = {Text = "Gözle"},
+  Event_151238_ChoiceDesc1 = {
+    Text = "[Leave] 25 Kara Mühür al"
+  },
+  Event_151238_Desc = {
+    Text = "Soğukluğun, sesin sahibini pişmanlığa sürüklüyor; su tembelce dalgalanıp yeniden durgunluğa dönüyor."
+  },
+  Event_151238_Name = {
+    Text = "Ötelerden Gelen Sesler"
+  },
+  Event_151239_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151239_Desc = {
+    Text = "Sesler ve yazılar, bir arı kovanı gibi zihninize işliyor. Nefesinizi tutarak bilincinizden işe yaramaz parazitleri temizliyorsunuz.\nGörmezden gelmek, okumaktan çok daha zorlu—ama başardınız."
+  },
+  Event_151239_Name = {
+    Text = "Boyutsal Telgraf"
+  },
+  Event_151240_ChoiceDesc1 = {
+    Text = "[Breath] Gümüş Kalıntı \"(RelicConfig.Arg1)\"i elde et, fakat \"(Skill.Arg2)\" geliştir."
+  },
+  Event_151240_ChoiceDesc2 = {
+    Text = "[Counterattack] Altın Kalıntı \"(RelicConfig.Arg1)\" elde et, ancak \"(Skill.Arg2)\" ve \"(Skill.Arg3)\" Semptomlarını geliştir."
+  },
+  Event_151240_ChoiceDesc3 = {
+    Text = "[Struggle] 25 Kara Mühür al"
+  },
+  Event_151240_Desc = {
+    Text = "Bir grup Komite Ajanı yolunuzu keserken ağır ayak sesleri yankılanır.\n\"Lütfen soruşturmamıza işbirliği yapın.\"\nSoğuk ses, bir parça kötü niyet taşır.\nBir şıpırtıyla, durgun su bozulur ve sizi derinliklere atarlar."
+  },
+  Event_151240_Name = {
+    Text = "Uçurumun Mahkûmu"
+  },
+  Event_151241_ChoiceDesc1 = {
+    Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
+  },
+  Event_151241_Desc = {
+    Text = "\"Ölmeyebilirim! Henüz değil!\"\nDağ ağlıyor; dağ feryat ediyor. Doyumsuz açgözlülüğüyle kendi yarınını yutup bitirmiş."
+  },
+  Event_151241_Name = {
+    Text = "Dağın Sırrı"
+  },
+  Event_151242_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151242_Desc = {
+    Text = "Tek, hızlı ve kararlı bir hamleyle eller gevşiyor.\nAma diğerinin son nefesini kaçırmıyorsun.\nNihayet, bitmek bilmeyen arzularından kurtuluyor."
+  },
+  Event_151242_Name = {
+    Text = "Bağlayan Arzular"
+  },
+  Event_151243_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151243_Desc = {
+    Text = "Gözlerinizi kapatır, onu dikkatle hissedersiniz.\nBilincinizdeki bir ışık parıltısı titreşir, sanki size bir şey anlatmak ister gibi..."
+  },
+  Event_151243_Name = {
+    Text = "Kristalin Sırrı"
+  },
+  Event_151244_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151244_Desc = {
+    Text = "Merakınla sürüklenerek Gölge Havuzu'na eğilirsin.\nİmgeler al kızıl sıvının içinde boğulmuş, kara pisliğe bulanmış günahkârın yüzü ise seninkinin birebir aynısı."
+  },
+  Event_151244_Name = {
+    Text = "Kalıntı Yuvası"
+  },
+  Event_151245_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151245_Desc = {
+    Text = "Mektup kâğıdı gizemli âlemde dağılıp yok olduğu anda telaşlı bir haykırış duydun.\n\"Koruyucu, eğer kendini herhangi bir şekilde rahatsız hissedersen lütfen mutlaka bana haber ver.\nOrtağın olarak sana yardım etmek için elimden gelen her şeyi yapacağım.\""
+  },
+  Event_151245_Name = {
+    Text = "İç Monolog"
+  },
+  Event_151246_ChoiceDesc1 = {
+    Text = "[Onunla Tartış] Bir Komut Kartını İmha Et ve Arg1 Kara Mühür al"
+  },
+  Event_151246_ChoiceDesc2 = {
+    Text = "[Sessiz Kal]"
+  },
+  Event_151246_Desc = {
+    Text = "\"Mutlu son güzel, ama böyle içi boş bir sevinç seyircinin yüreğine asla dokunamaz...\"\nOyun yazarı gözlerini kapatıp düşünceye dalıyor. Bu sonuçtan memnun değil."
+  },
+  Event_151246_Name = {
+    Text = "Oyunun Sonu"
+  },
+  Event_151247_ChoiceDesc1 = {
+    Text = "[Fotoğrafı Al]"
+  },
+  Event_151247_ChoiceDesc2 = {
+    Text = "[Onu İncele]"
+  },
+  Event_151247_Desc = {
+    Text = "\n \"Demek her şeyi dürüstçe kaydettin.\"\n \"Evet, gerçek filmde saklı.\"\nKonuşma aniden kesildi ve sayısız görünmez göz sana çevrildi, sanki son hükmünü bekliyormuş gibi."
+  },
+  Event_151247_Name = {Text = "Kart Falı"},
+  Event_151248_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_151248_Desc = {
+    Text = "Makineler söküldü, gerçek açığa çıktı.\nCıvıl cıvıl hayat hiçliğe silinirken, seni yalnızca gerçeği ortaya çıkarmanın verdiği tatmin duygusu ile baş başa bırakıyor."
+  },
+  Event_151248_Name = {Text = "Rehin"},
+  Event_151499_ChoiceDesc1 = {
+    Text = "[Bereketi Al] Savaşın başında, destene 1 rastgele \"Değişken Meyve\" ekle."
+  },
+  Event_151499_Desc = {
+    Text = "Geçici metin olay açıklaması"
+  },
+  Event_151499_Name = {
+    Text = "Ana istatistik, Krit. Oranı, Krit. Hasar, Anahtar Parıltısı Yenilenme Seviyesi veya Aliemus Dolum Seviyesi arasından rastgele seçilir."
+  },
   Event_20778_ChoiceDesc1 = {
     Text = "[Leave It to Her] Tüm Uyanışçılar Arg1 Aliemus kazanır"
   },
@@ -4082,7 +5327,7 @@ local Text_Event = readonly({
   },
   Event_20779_ChoiceDesc1 = {Text = "[Leave]"},
   Event_20779_Desc = {
-    Text = "“Acil yardım sağlandı. Teslim aldıktan sonra lütfen broşa üç kez dokunarak onaylayın.”"
+    Text = "\"Acil yardım sağlandı. Teslim aldıktan sonra lütfen broşa üç kez dokunarak onaylayın.\""
   },
   Event_20779_Name = {
     Text = "Destek İletişimi"
@@ -4121,7 +5366,7 @@ local Text_Event = readonly({
     Text = "Destek İletişimi"
   },
   Event_21398_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] 3 Komut Kartı’ndan 1’ine [(EnchantConfig.Arg1)] Yakarı’nı kazır."
+    Text = "[Fotoğrafı Al] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı."
   },
   Event_21398_Desc = {
     Text = "Makineler söküldü, gerçek açığa çıktı.\nCıvıl cıvıl hayat hiçliğe silinirken, seni yalnızca gerçeği ortaya çıkarmanın verdiği tatmin duygusu ile baş başa bırakıyor."
@@ -4130,7 +5375,7 @@ local Text_Event = readonly({
     Text = "Görgü Tanığı İfadesi"
   },
   Event_21399_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] 3 Komut Kartı’ndan 1’ine [(EnchantConfig.Arg1)] Yakarı’nı kazır."
+    Text = "[Fotoğrafı Al] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı."
   },
   Event_21399_ChoiceDesc2 = {
     Text = "[Check Film] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Yakarışı değiştir.(Kullanım: 1/2)"
@@ -4157,14 +5402,14 @@ local Text_Event = readonly({
   },
   Event_22058_ChoiceDesc1 = {Text = "[Leave]"},
   Event_22058_Desc = {
-    Text = "\n“Hayır, aç değilim.”\nSıcak daveti kibarca geri çevirdin.\nRuhunu bunun için ipotek etmeye asla razı olmayacaktın."
+    Text = "\n \"Hayır, aç değilim.\"\nSıcak daveti kibarca geri çevirdin.\nRuhunu bunun için ipotek etmeye asla razı olmayacaktın."
   },
   Event_22058_Name = {
     Text = "Flesh Banquet"
   },
   Event_22059_ChoiceDesc1 = {Text = "[Leave]"},
   Event_22059_Desc = {
-    Text = "Kan Akıtma içindeki çöreği açlıkla ısırırsın; hamura işlenmiş, biberli bir kalbin kokusu duyularını tanıdık bir rayihayla doldurur.\n“Güç kazanmanın bir bedeli vardır.”\nSon kan damlasını da içersin."
+    Text = "Kan Akıtma içindeki çöreği açlıkla ısırırsın; hamura işlenmiş, biberli bir kalbin kokusu duyularını tanıdık bir rayihayla doldurur.\n \"Güç kazanmanın bir bedeli vardır.\"\nSon kan damlasını da içersin."
   },
   Event_22059_Name = {
     Text = "Flesh Banquet"
@@ -4206,7 +5451,7 @@ local Text_Event = readonly({
   },
   Event_22065_ChoiceDesc1 = {Text = "[Leave]"},
   Event_22065_Desc = {
-    Text = "“Ah, böyle bir dosta sahip olmak ne büyük onur!” O eller coşkuyla harekete geçti ve sen hızlarına yetişemedin. Gösteri bittikten çok sonra bile, o coşturucu ses hâlâ yüreğini titretiyordu."
+    Text = "\"Ah, böyle bir dosta sahip olmak ne büyük onur!\" O eller coşkuyla harekete geçti ve sen hızlarına yetişemedin. Gösteri bittikten çok sonra bile, o coşturucu ses hâlâ yüreğini titretiyordu."
   },
   Event_22065_Name = {
     Text = "Arp'ın Hayaleti"
@@ -4285,7 +5530,7 @@ local Text_Event = readonly({
   },
   Event_22185_ChoiceDesc1 = {Text = "[Leave]"},
   Event_22185_Desc = {
-    Text = "\n“Kaçamazsın; hiç kimse içindeki kötülüğe direnemez.”\nKötücül düşünceler sinirlerini parçalıyor, seni uçuruma sürüklemeye çalışıyor. Ama acı, zihnini eşi benzeri görülmemiş bir berraklığa kavuşturuyor.\nKötülük seni ele geçiremiyor; sen, sen olarak kalacaksın."
+    Text = "\n \"Kaçamazsın; hiç kimse içindeki kötülüğe direnemez.\"\nKötücül düşünceler sinirlerini parçalıyor, seni uçuruma sürüklemeye çalışıyor. Ama acı, zihnini eşi benzeri görülmemiş bir berraklığa kavuşturuyor.\nKötülük seni ele geçiremiyor; sen, sen olarak kalacaksın."
   },
   Event_22185_Name = {
     Text = "Unbidden Thought"
@@ -4299,7 +5544,7 @@ local Text_Event = readonly({
   },
   Event_22187_ChoiceDesc1 = {Text = "[Leave]"},
   Event_22187_Desc = {
-    Text = "Gözlerimin önünde gümüş bir ışık çaktı ve kör bir rüzgâr tüm sesleri süpürüp götürdü."
+    Text = "Gözlerinin önünde gümüş bir ışık perdesi parıldadı ve boğuk bir rüzgâr tüm sesleri alıp götürdü."
   },
   Event_22187_Name = {
     Text = "Unbidden Thought"
@@ -4372,14 +5617,14 @@ local Text_Event = readonly({
   },
   Event_22295_ChoiceDesc1 = {Text = "[Leave]"},
   Event_22295_Desc = {
-    Text = "Mektup Boyut içinde dağılırken, acil bir haykırış duydun.\n\"Koruyucu, eğer en ufak bir rahatsızlık hissedersen, lütfen mutlaka bana söyle.\nOrtağın olarak, sana yardım etmek için hiçbir çabadan kaçınmayacağım.\""
+    Text = "Mektup kâğıdı gizemli âlemde dağılıp yok olduğu anda telaşlı bir haykırış duydun.\n\"Koruyucu, eğer kendini herhangi bir şekilde rahatsız hissedersen lütfen mutlaka bana haber ver.\nOrtağın olarak sana yardım etmek için elimden gelen her şeyi yapacağım.\""
   },
   Event_22295_Name = {
     Text = "İç Monolog"
   },
   Event_22296_ChoiceDesc1 = {Text = "[Leave]"},
   Event_22296_Desc = {
-    Text = "Mektup Alan’da dağılırken, soğuk bir iç çekiş duyarsın.\n“Keşke sınavlardan kalınca yardım istemeye bu kadar hevesli olsaydın.”"
+    Text = "Mektup Alan’da dağılırken, soğuk bir iç çekiş duyarsın.\n \"Keşke sınavlardan kalınca yardım istemeye bu kadar hevesli olsaydın.\""
   },
   Event_22296_Name = {
     Text = "İç Monolog"
@@ -4421,7 +5666,7 @@ local Text_Event = readonly({
   },
   Event_24254_ChoiceDesc1 = {Text = "[Leave]"},
   Event_24254_Desc = {
-    Text = "Gnosis fırtınası Tulu’yu kuşatıyor. Onunla göz göze gelirsin ve peş peşe Karanlık’a adım atarsınız."
+    Text = "Gnosis fırtınası Tulu’yu sarar. Onunla bakışlarını Borsa edip hemen ardından karanlığa adım atarsın."
   },
   Event_24254_Name = {
     Text = "Denizden Gelen"
@@ -4446,7 +5691,7 @@ local Text_Event = readonly({
     Text = "[Hold the Tentacle] Tulu ile git"
   },
   Event_24257_Desc = {
-    Text = "Tulu derin bir nefes alır ve uzakta Miryam’a bakar.\nSanki tarihi, eski dostları ve kendi hayatını anımsıyormuş gibi...\nYüzündeki karmaşık ifade, bakışlarını Miryam’dan çevirene dek yalnızca bir anlığına kalır.\n“Gidelim, bırak onu.”"
+    Text = "Tulu derin bir nefes alır ve uzakta Miryam’a bakar.\nSanki tarihi, eski dostları ve kendi hayatını anımsıyormuş gibi...\nYüzündeki karmaşık ifade, bakışlarını Miryam’dan çevirene dek yalnızca bir anlığına kalır.\n \"Gidelim, bırak onu.\""
   },
   Event_24257_Name = {
     Text = "Uçurumla Yüzleş"
@@ -4483,7 +5728,7 @@ local Text_Event = readonly({
   },
   Event_24542_ChoiceDesc1 = {Text = "[Leave]"},
   Event_24542_Desc = {
-    Text = "“Dünya için, İnsanlığın Işığı için, değer verdiğimiz her şey için.\nElbette, en önemlisi şu ki—o senin için var.”"
+    Text = "\"Dünya için, İnsanlığın Işığı için, değer verdiğimiz her şey için.\nElbette, en önemlisi şu ki—o senin için var.\""
   },
   Event_24542_Name = {
     Text = "Strange-Yet-Familiar"
@@ -4538,7 +5783,7 @@ local Text_Event = readonly({
     Text = "\"‘Usta Houdini’nin Sinema Rehberi’nde’ açıkça belirtilmiştir ki Casiah, yani ben, yapımcı ve yönetmen olarak, tüm filmi denetleme görev ve gücüne sahibim. Bu nedenle, Casiah’nın cesur çalışanları, lütfen bir sonraki eylem takviminizi seçin!\"\n\"Takvim mi? Bir dakika, ben ne zaman senin çalışanların oldum?!\"\n\"Fırsat kapıyı yalnızca bir kez çalar, tereddüt etmeyin!\""
   },
   Event_35039_Name = {
-    Text = "Producer's Myth"
+    Text = "Yapımcının Efsanesi"
   },
   Event_35103_ChoiceDesc1 = {
     Text = "[Connect] Arg2 YP yenile. [ExDesc1] [ExDesc2]"
@@ -4552,7 +5797,9 @@ local Text_Event = readonly({
   Event_35103_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_35103_Name = {Text = "Kavşak"},
+  Event_35103_Name = {
+    Text = "Temas Noktası"
+  },
   Event_35103_Tips3 = {
     Text = "Şu anda hiçbir Semptom göstermiyorsun."
   },
@@ -4561,14 +5808,14 @@ local Text_Event = readonly({
     Text = "Tereddüt anında, inisiyatifi alıp gizemli hayırseverle iletişime geçtin.\n \"Artık bu noktadan sonra geri dönüş yok. Lütfen, Asil olan, cömert davran...\"\nGümüş iletişimci’nin diğer ucundan gür bir kahkaha yankılandı ve sonunda gülümseyerek isteğini kabul ettiler.\n \"Bu arada, bunu Ramona’dan sakladığından emin ol.\""
   },
   Event_35165_Name = {
-    Text = "Producer's Myth"
+    Text = "Yapımcının Efsanesi"
   },
   Event_35236_ChoiceDesc1 = {Text = "[Leave]"},
   Event_35236_Desc = {
     Text = "\"Bir prodüksiyon koordinatörü ne yapar? Casiah'ın farkında olmadan Gnosis Aktarıcısı'na sıkıştırdığı bir tomar belgeyi çıkardın ve dikkatle incelemeye başladın.\nSonra başın ağrımaya başladı.\nLotan'ın set düzenlemesi sırasında yaptığı harcamalar, Aurita ve Brown'un tükettiği atıştırmalıklar, Casiah'ın satın aldığı büyü küreleri için masraf iadesi talebi... Her bir Yerleşim önüne serilmiş, seni acı içinde çömelip Hesaplama yapmaya zorluyordu.\nBu arada, Casiah'ın büyü küreleri de neyin nesi?\""
   },
   Event_35236_Name = {
-    Text = "Producer's Myth"
+    Text = "Yapımcının Efsanesi"
   },
   Event_35259_ChoiceDesc1 = {
     Text = "[Dispel the Illusion] [ExDesc1][ExDesc2] Semptomunu geliştir."
@@ -4583,7 +5830,7 @@ local Text_Event = readonly({
     Text = "Aşırı fanatizm olgusunun ardında mutlaka bir kolaylaştırıcı vardır ve “kolaylaştırıcı” denince akla hep yeşil saçlı bir kız gelir.\n\"Mythag Üniversitesi’nin bir numaralı simsarı, Hannah Peaslee hizmetinizde!\"\n\"Eğer bu Koruyucu’nun ilk hizmet talebiyse, yalnızca üç öğün yemekhane körisi bedeli ödemeniz yeterli!\""
   },
   Event_35497_Name = {
-    Text = "Producer's Myth"
+    Text = "Yapımcının Efsanesi"
   },
   Event_35887_ChoiceDesc1 = {
     Text = "[Move Forward]"
@@ -4592,7 +5839,7 @@ local Text_Event = readonly({
     Text = "Yelkeni kaldırırsınız, ama altında hiçbir şey olmadığını görürsünüz. Kendinize geldiğinizde, yelken çoktan kaybolmuştur.\nSaf beyaz yelken ve bir kızın silik yüzü bir mesaj oluşturur; size, yol ne kadar uzun olursa olsun, aslında yalnız olmadığınızı hatırlatır."
   },
   Event_35887_Name = {
-    Text = "Solgun Yelkenler"
+    Text = "Saf Beyaz Yelkenler"
   },
   Event_35888_ChoiceDesc1 = {
     Text = "[Raise the Sail]"
@@ -4601,7 +5848,7 @@ local Text_Event = readonly({
     Text = "Burada rüzgâr yok, yine de bembeyaz, tertemiz bir yelkenli, yelkeni gururla çekili halde, dingin mavi denize demir atmış duruyor.\nGenç bir kızın yüzünü silik silik seçersin; sanki ince bir sisin ya da dalgalanan bir su yüzeyinin ardından bakıyormuşsun gibi hatları bulanıktır. Varlığı, etrafındaki her şeyden yalıtılmış gibidir, ama yine de bu sahnenin odak noktası odur.\nGörüntüsü kimi zaman berraklaşır, kimi zaman silikleşir; ama hiç kuşku yok—onun kim olduğunu biliyorsun."
   },
   Event_35888_Name = {
-    Text = "Solgun Yelkenler"
+    Text = "Saf Beyaz Yelkenler"
   },
   Event_35894_ChoiceDesc1 = {
     Text = "[Fall Downwards] 35 Kara Mühür al, [(Skill.Arg2)] becerisini geliştir ve seçim yapmaya devam et."
@@ -4747,7 +5994,7 @@ local Text_Event = readonly({
   },
   Event_35908_ChoiceDesc1 = {Text = "[Leave]"},
   Event_35908_Desc = {
-    Text = "Zihin odaklanıp içsel kaos dinerken, karmakarışık düşler yavaşça çözünmeye, çekilen bir gelgit gibi geri çekilmeye başlar.\nSonunda, beyindeki gürültü iz bırakmadan yok olur—ama ne kadarını özleyeceksin? Bu, bilinmezliğini korur."
+    Text = "Zihin odaklanıp içteki kaos dindikçe, kaotik yanılsamalar yavaşça çözülmeye ve gelgit gibi geri çekilmeye başlıyor.\nSonunda, beyindeki gürültü ardında iz bırakmadan kayboluyor—fakat ne kadarını kaçıracaksın? Bu hâlâ bilinmiyor."
   },
   Event_35908_Name = {
     Text = "Gelecek Uyarısı"
@@ -4857,7 +6104,7 @@ local Text_Event = readonly({
   },
   Event_35919_ChoiceDesc1 = {Text = "[Leave]"},
   Event_35919_Desc = {
-    Text = "Parmak uçların temas ettiği anda, karmaşık bir his kabarır—hem yakıcı hem dondurucu.\nDünya tarafından unutulmuş ruhlar, sonsuzluğu arayarak ulur."
+    Text = "Parmak uçların temas ettiği anda, karmaşık bir his kabarır — hem yakıcı hem dondurucu.\nDünya tarafından unutulmuş ruhlar ulumakta, ebediyet aramaktadır."
   },
   Event_35919_Name = {
     Text = "Mithril Anıtı"
@@ -4983,7 +6230,7 @@ local Text_Event = readonly({
   Event_35933_Name = {
     Text = "Ölümün Eşiği"
   },
-  Event_35934_ChoiceDesc1 = {Text = "[Chase]"},
+  Event_35934_ChoiceDesc1 = {Text = "[Chase It]"},
   Event_35934_ChoiceDesc2 = {
     Text = "[Ignore It]"
   },
@@ -5010,7 +6257,7 @@ local Text_Event = readonly({
     Text = "[Stop Thinking] 25 Kara Mühür al"
   },
   Event_35936_Desc = {
-    Text = "Yaşamın rüzgârı ruhuna dokunur, seni gerçekliğin girdabında sarsar ve sisle örtülü bilinmeyene doğru çeker.\nKafandaki sese sormadan edemezsin: “Bu ben miyim?”"
+    Text = "Yaşamın rüzgârı ruhuna dokunur, seni gerçekliğin girdabında sarsar ve sisle örtülü bilinmeyene doğru çeker.\nKafandaki sese sormadan edemezsin: \"Bu ben miyim?\""
   },
   Event_35936_Name = {
     Text = "Inverted Fate"
@@ -5024,7 +6271,7 @@ local Text_Event = readonly({
   },
   Event_36722_ChoiceDesc1 = {Text = "[Leave]"},
   Event_36722_Desc = {
-    Text = "Parmak uçların temas ettiği anda, karmaşık bir his kabarır—hem yakıcı hem dondurucu.\nDünya tarafından unutulmuş ruhlar, sonsuzluğu arayarak ulur."
+    Text = "Parmak uçların temas ettiği anda, karmaşık bir his kabarır — hem yakıcı hem dondurucu.\nDünya tarafından unutulmuş ruhlar ulumakta, ebediyet aramaktadır."
   },
   Event_36722_Name = {
     Text = "Gnosis Anıtı"
@@ -5162,7 +6409,7 @@ local Text_Event = readonly({
     Text = "Denizden Gelen"
   },
   Event_36738_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] 3 Komut Kartı’ndan 1’ine [(EnchantConfig.Arg1)] Yakarı’nı kazır."
+    Text = "[Fotoğrafı Al] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı."
   },
   Event_36738_Desc = {
     Text = "Bakışları derin ve berrak, Derin Deniz'deki ışık gibi parlak ve sıcak.\nKonuşmazlar, görünmezler; ama varlıklarını hissedersin, yaz esintisinin nazik okşayışı gibi."
@@ -5294,7 +6541,7 @@ local Text_Event = readonly({
     Text = "Denizden Gelen"
   },
   Event_36752_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] 3 Komut Kartı’ndan 1’ine [(EnchantConfig.Arg1)] Yakarı’nı kazır."
+    Text = "[Fotoğrafı Al] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı."
   },
   Event_36752_ChoiceDesc2 = {
     Text = "[Check Film] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Yakarışı değiştir.(Kullanım: 1/2)"
@@ -5312,7 +6559,7 @@ local Text_Event = readonly({
     Text = "[Uneducated] 75 Kara Mühür al, ancak [(Skill.Arg2)] Semptomunu geliştir."
   },
   Event_36874_Desc = {
-    Text = "Bir harabenin yanından geçerken Aurita’nın gözleri birden parladı.\n“Büyükannem, buranın eskiden bir okul olduğunu, ama öğrenciler olmadığı için çoktan terk edildiğini söylemişti!”\n“Aurita hiç okula gitmedi. Peki ya sen, dostum? Sen hiç okula gittin mi?”"
+    Text = "Bir harabenin yanından geçerken Aurita’nın gözleri birden parladı.\n \"Büyükannem, buranın eskiden bir okul olduğunu, ama öğrenciler olmadığı için çoktan terk edildiğini söylemişti!\"\n \"Aurita hiç okula gitmedi. Peki ya sen, dostum? Sen hiç okula gittin mi?\""
   },
   Event_36874_Name = {
     Text = "Yitik Neşe"
@@ -5333,7 +6580,7 @@ local Text_Event = readonly({
   },
   Event_36877_ChoiceDesc1 = {Text = "[Leave]"},
   Event_36877_Desc = {
-    Text = "\n“ N-neden?”\nAurita, senin tarafından ürkmüş, sert bir ifadeyle seni yönlendirmeye devam ediyordu.\n“Burası Aurita’nın evi. Aurita biliyor ki meydan—hemen içeride!”"
+    Text = "\n \" N-neden?\"\nAurita, senin tarafından ürkmüş, sert bir ifadeyle seni yönlendirmeye devam ediyordu.\n \"Burası Aurita’nın evi. Aurita biliyor ki meydan—hemen içeride!\""
   },
   Event_36877_Name = {
     Text = "Görülemeyen Karanlık"
@@ -5376,12 +6623,16 @@ local Text_Event = readonly({
   Event_37983_Desc = {
     Text = "\"Hiçbir lord, hele ki bir keşiş, gizemli bir konuğu gözetimsiz bırakmaz.\"\nKraliçe, Taht'ında yüksekte oturuyordu; Onun Gözleri'nde tiranlığın bir titreşimi yanıp söndü.\n\"Yararlılığını kanıtla, yoksa...\"\nYararlılık mı? Pencereden dışarıdaki kısır toprağa göz gezdiriyorsun, bir düşünce birden beliriyor: belki ekonomik Bilgi'ni kullanarak Wanda'ya mülkü yönetmede yardım edebilirsin?\nZihnini zorlayıp derslerini hatırlamaya çalışıyorsun—Mythag'da iktisat sadece küçük bir seçmeli dersti...\nSabır tükeniyor. Kraliçe esniyor.\n\"Hayal kırıklığı. İnfaz edin—\"\nGiyotin tam düşerken, Adam Smith, Malthus, David Ricardo ve diğer büyük öncüllerin ruhları zihnine iniyor.\nİşbölümü! Vergilendirme! Nüfus, lanet olası nüfus!\nBelki hatırlarsın..."
   },
-  Event_37983_Name = {Text = "Vekil Kodu"},
+  Event_37983_Name = {
+    Text = "Gizli Tarikat"
+  },
   Event_37984_ChoiceDesc1 = {Text = "[Leave]"},
   Event_37984_Desc = {
     Text = "İsteksizce fermanı sunarsın.\nKraliçe göz ucuyla bakar ve soğuk bir gülümsemeyle der ki:\n\"Eğer işe yaramazsa, ne olacağını biliyorsun.\""
   },
-  Event_37984_Name = {Text = "Vekil Kodu"},
+  Event_37984_Name = {
+    Text = "Gizli Tarikat"
+  },
   Event_37985_ChoiceDesc1 = {
     Text = "[Propose Decree] [(RelicConfig.Arg1)] adlı Gümüş Kalıntı’yı elde et"
   },
@@ -5394,7 +6645,9 @@ local Text_Event = readonly({
   Event_37985_Desc = {
     Text = "\n \"Paramı aldıysan, bana hizmet etmek zorundasın.\"\nKraliçe çenesini eline dayamış, seni umursamaz bir tavırla süzüyordu.\nKabul etse de etmese de, buna gerçekten merak duyduğu açıktı.\n \"Şimdi söyle bakalım, büyük reformcu, planın nedir?\""
   },
-  Event_37985_Name = {Text = "Vekil Kodu"},
+  Event_37985_Name = {
+    Text = "Gizli Tarikat"
+  },
   Event_38700_ChoiceDesc1 = {
     Text = "[Connect] Arg2 YP yenile. [ExDesc1]"
   },
@@ -5407,7 +6660,9 @@ local Text_Event = readonly({
   Event_38700_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_38700_Name = {Text = "Kavşak"},
+  Event_38700_Name = {
+    Text = "Temas Noktası"
+  },
   Event_38700_Tips3 = {
     Text = "Şu anda hiçbir Semptom göstermiyorsun."
   },
@@ -5434,7 +6689,9 @@ local Text_Event = readonly({
   Event_38715_Desc = {
     Text = "\n \"Paramı aldıysan, bana hizmet etmek zorundasın.\"\nKraliçe çenesini eline dayamış, seni umursamaz bir tavırla süzüyordu.\nKabul etse de etmese de, buna gerçekten merak duyduğu açıktı.\n \"Şimdi söyle bakalım, büyük reformcu, planın nedir?\""
   },
-  Event_38715_Name = {Text = "Vekil Kodu"},
+  Event_38715_Name = {
+    Text = "Gizli Tarikat"
+  },
   Event_40452_ChoiceDesc1 = {
     Text = "[Kimliği Sor] 3 Komut Kartı arasından 1 tanesini seçerek Mühür kazanır: [(EnchantConfig.Arg1)]"
   },
@@ -5442,7 +6699,7 @@ local Text_Event = readonly({
     Text = "[Leave] Rastgele 3 Komut Kartına \"(EnchantConfig.Arg1)\" Yakarışını kazı, fakat \"(Skill.Arg2)\" geliştir."
   },
   Event_40452_Desc = {
-    Text = "Üç hayalet yolu kesti.\nKumar masasını çevrelediler, gözleri zarların üzerindeydi.\n“Gulp, gulp.”\nZarlar sayısız kez atıldı ve düştü.\nBu, sonu olmayan bir kumardır."
+    Text = "Üç hayalet yolu kesti.\nKumar masasını çevrelediler, gözleri zarların üzerindeydi.\n \"Gulp, gulp.\"\nZarlar sayısız kez atıldı ve düştü.\nBu, sonu olmayan bir kumardır."
   },
   Event_40452_Name = {
     Text = "Sonsuz Kumar"
@@ -5461,7 +6718,7 @@ local Text_Event = readonly({
     Text = "[Leave] 3 Yakarış arasından 1’ini Oyarak Kazı"
   },
   Event_40454_Desc = {
-    Text = "Bir kafesin yanından geçerlerken, içerden bir el uzandı.\n“Beni bırakma, Rebecca...”\nSesi yaşlı ve solgundu, yıpranmış körükler gibi."
+    Text = "Bir kafesin yanından geçerlerken, içerden bir el uzandı.\n \"Beni bırakma, Rebecca...\"\nSesi yaşlı ve solgundu, yıpranmış körükler gibi."
   },
   Event_40454_Name = {Text = "Tutsak"},
   Event_40455_ChoiceDesc1 = {Text = "[Leave]"},
@@ -5505,14 +6762,14 @@ local Text_Event = readonly({
   },
   Event_40460_ChoiceDesc1 = {Text = "[Leave]"},
   Event_40460_Desc = {
-    Text = "Kumar masasının yanından, ikinci bir düşünce bile olmadan geçip gidersin.\nArkanı dönerken, hayaletler hep bir ağızdan konuşur:\n“Ortak eski karımız Bayan Wanda’ya selamlarımızı iletin.”"
+    Text = "Kumar masasının yanından, ikinci bir düşünce bile olmadan geçip gidersin.\nArkanı dönerken, hayaletler hep bir ağızdan konuşur:\n \"Ortak eski karımız Bayan Wanda’ya selamlarımızı iletin.\""
   },
   Event_40460_Name = {
     Text = "Sonsuz Kumar"
   },
   Event_40461_ChoiceDesc1 = {Text = "[Leave]"},
   Event_40461_Desc = {
-    Text = "Cevabını mektubun sonuna itinayla yazıyorsun:\n“Lanet alındı. Sana her şeyin en iyisini diliyorum.”\nSon çizgi düşerken, kâğıt üzerinde öfkeli mavi alevler tutuşuyor.\nKülü topluyorsun."
+    Text = "Cevabını mektubun sonuna itinayla yazıyorsun:\n \"Lanet alındı. Sana her şeyin en iyisini diliyorum.\"\nSon çizgi düşerken, kâğıt üzerinde öfkeli mavi alevler tutuşuyor.\nKülü topluyorsun."
   },
   Event_40461_Name = {
     Text = "Sevgili Hanımefendiye"
@@ -5565,7 +6822,7 @@ local Text_Event = readonly({
     Text = "[Want for More] 4 veya daha fazla Semptomun varsa, Piskopos daha fazlasını alabilir."
   },
   Event_44395_Desc = {
-    Text = "\nİllüzyonvari ruh, silik bir siluet hâlinde şekillendi; kırık bedenini ve kararmış kalbinin Kalıntı Nüsha’sını sergilemek için piskoposun önünde diz çöktü.\n“Bana rehberlik, bağışlanma ve kurtuluş sundunuz; fakat merhametli piskopos, bu asla yeterli değil.\n“Yoksulum ve Veba ile lanetlenmişim. Hayatım pamuk ipliğine bağlı ve siz benim tek kurtuluşumsunuz. Lütfen beni kurtarın, piskopos, artık acı çekmeyeyim.”"
+    Text = "\nİllüzyonvari ruh, silik bir siluet hâlinde şekillendi; kırık bedenini ve kararmış kalbinin Kalıntı Nüsha’sını sergilemek için piskoposun önünde diz çöktü.\n \"Bana rehberlik, bağışlanma ve kurtuluş sundunuz; fakat merhametli piskopos, bu asla yeterli değil.\n\" Yoksulum ve Veba ile lanetlenmişim. Hayatım pamuk ipliğine bağlı ve siz benim tek kurtuluşumsunuz. Lütfen beni kurtarın, piskopos, artık acı çekmeyeyim.\""
   },
   Event_44395_Name = {
     Text = "The Bishop's \"Blessing\""
@@ -5633,7 +6890,7 @@ local Text_Event = readonly({
   },
   Event_44469_ChoiceDesc3 = {Text = "[Return]"},
   Event_44469_Desc = {
-    Text = "\nİllüzyonvari ruh, silik bir siluet hâlinde şekillendi; kırık bedenini ve kararmış kalbinin Kalıntı Nüsha’sını sergilemek için piskoposun önünde diz çöktü.\n“Bana rehberlik, bağışlanma ve kurtuluş sundunuz; fakat merhametli piskopos, bu asla yeterli değil.\n“Yoksulum ve Veba ile lanetlenmişim. Hayatım pamuk ipliğine bağlı ve siz benim tek kurtuluşumsunuz. Lütfen beni kurtarın, piskopos, artık acı çekmeyeyim.”"
+    Text = "\nİllüzyonvari ruh, silik bir siluet hâlinde şekillendi; kırık bedenini ve kararmış kalbinin Kalıntı Nüsha’sını sergilemek için piskoposun önünde diz çöktü.\n \"Bana rehberlik, bağışlanma ve kurtuluş sundunuz; fakat merhametli piskopos, bu asla yeterli değil.\n\" Yoksulum ve Veba ile lanetlenmişim. Hayatım pamuk ipliğine bağlı ve siz benim tek kurtuluşumsunuz. Lütfen beni kurtarın, piskopos, artık acı çekmeyeyim.\""
   },
   Event_44469_Name = {
     Text = "The Bishop's \"Blessing\""
@@ -5672,7 +6929,7 @@ local Text_Event = readonly({
     Text = "[Learn to Let Go] Rastgele 3 Komut Kartına \"(EnchantConfig.Arg1)\" Yakarışını kazı, fakat \"(Skill.Arg2)\" geliştir."
   },
   Event_44916_Desc = {
-    Text = "Solgun ruh azap içinde.\nTüm olası seçimler ve sonuçları arasında şaşkınlıkla dolaşıyor.\n“Ne seçmeliyim?” diye fısıldıyor, “Ne yapmalıyım?”\n“Nasıl hepsine birden sahip olabilirim?”"
+    Text = "Solgun ruh azap içinde.\nTüm olası seçimler ve sonuçları arasında şaşkınlıkla dolaşıyor.\n \"Ne seçmeliyim?\" diye fısıldıyor, \"Ne yapmalıyım?\"\n \"Nasıl hepsine birden sahip olabilirim?\""
   },
   Event_44916_Name = {
     Text = "Ne Kazandın?"
@@ -5684,7 +6941,7 @@ local Text_Event = readonly({
     Text = "[Look Around] 3 Yakarıştan 1’ini Oyarak Yaz"
   },
   Event_44919_Desc = {
-    Text = "Yüzen ruh bir ikileme yakalanmış.\nDurur, arzular arasında bocalar.\n“Ne seçmeliyim?” diye fısıldar usulca, “Ne yapmalıyım?”\n“Hangisi benim gerçek arzum?”"
+    Text = "Yüzen ruh bir ikileme yakalanmış.\nDurur, arzular arasında bocalar.\n \"Ne seçmeliyim?\" diye fısıldar usulca, \"Ne yapmalıyım?\"\n \"Hangisi benim gerçek arzum?\""
   },
   Event_44919_Name = {
     Text = "Arzun Nedir?"
@@ -5843,7 +7100,7 @@ local Text_Event = readonly({
     Text = "[Enter Hypnosis] Bir Uyanan seç ve Ruh Bölünmesi’ne uğrat; başlangıçtaki dört Komut Kartını kaybeder."
   },
   Event_47463_Desc = {
-    Text = "Doktor, devasa kitap yığınından başını kaldırdı:\n“Sen nadir bir örneksin, bu yüzden senden ücret almayacağım.\nAma başka tür bir ödeme istiyorum: hipnoz.\nBu, hiçbir şey saklamayan, bütünüyle çıplak bir bilinci ortaya çıkaran yeni bir terapi yöntemi.\nEe, ne dersin? Denemek ister misin?”"
+    Text = "Doktor, devasa kitap yığınından başını kaldırdı:\n \"Sen nadir bir örneksin, bu yüzden senden ücret almayacağım.\nAma başka tür bir ödeme istiyorum: hipnoz.\nBu, hiçbir şey saklamayan, bütünüyle çıplak bir bilinci ortaya çıkaran yeni bir terapi yöntemi.\nEe, ne dersin? Denemek ister misin?\""
   },
   Event_47463_Name = {
     Text = "\"Hypnosis Snake\""
@@ -5855,7 +7112,7 @@ local Text_Event = readonly({
     Text = "[Faded Memory] Kazınmış tüm Topluluk Yakarışlarının Yakarış niteliğini güçlendir."
   },
   Event_47464_Desc = {
-    Text = "Bilinç Denizi'nin kıyısında dolaşıyor.\nDalgaların etekleri ayaklarını yalıyor, saçılmış anıları kıyıya taşıyor.\nBazıları parlak, bazıları soluk, bazılarıysa Londinium'un yağmur mevsiminin kokusunu taşıyor.\nHangi hafızayı almayı seçeceksin? Bilinç Denizi'nin kıyısında dolaşıyor."
+    Text = "Bilinç Denizi'nin sahilinde dolaşıyor.\nDalgaların ucu ayaklarını yalıyor, dağınık anıları kıyıya taşıyor.\nBazıları parlak, bazıları soluk, bazıları ise Londinium'un yağmur mevsiminin kokusunu taşıyor.\nHangi anıyı toplamayı seçeceksin? Bilinç Denizi'nin sahilinde dolaşıyor."
   },
   Event_47464_Name = {
     Text = "\"Çekirdek Füzyonu\""
@@ -5870,7 +7127,7 @@ local Text_Event = readonly({
     Text = "[Accept Experiment] [(RelicConfig.Arg1)] Edin"
   },
   Event_47465_Desc = {
-    Text = "Doktor, zümrüt renkli çözeltiyi heyecanla çalkaladı ve ona şöyle dedi:\n“Bir yudum iç, ve bir berrak rüyaya gireceksin.\nBu, kolektif bilinçdışının psişik tezahürüdür.\nŞimdi, sayısız varlıkla aynı bilinç denizini paylaşacaksın.\nDenemek ister misin?”"
+    Text = "Doktor, zümrüt renkli çözeltiyi heyecanla çalkaladı ve ona şöyle dedi:\n \"Bir yudum iç, ve bir berrak rüyaya gireceksin.\nBu, kolektif bilinçdışının psişik tezahürüdür.\nŞimdi, sayısız varlıkla aynı bilinç denizini paylaşacaksın.\nDenemek ister misin?\""
   },
   Event_47465_Name = {
     Text = "\"Berrak Rüya\""
@@ -5879,7 +7136,7 @@ local Text_Event = readonly({
     Text = "[Answer Voice] Ruh Bölünmesi Uyandırıcısı'ndan 1 Komut Kartı elde et."
   },
   Event_47466_Desc = {
-    Text = "Beden bir kafes, parçalanmış kişilikleri hapseden bir zindan.\n“24” denen hapishane artık tıka basa dolu.\n“Uyuma, huzur bulma.”\nKaranlıkta, yumuşak bir ses fısıldıyor."
+    Text = "Beden bir kafes, parçalanmış kişilikleri hapseden bir zindan.\n \"24\" denen hapishane artık tıka basa dolu.\n \"Uyuma, huzur bulma.\"\nKaranlıkta, yumuşak bir ses fısıldıyor."
   },
   Event_47466_Name = {
     Text = "\"Öz Farkındalık\""
@@ -5922,7 +7179,7 @@ local Text_Event = readonly({
   },
   Event_47879_ChoiceDesc1 = {Text = "[Leave]"},
   Event_47879_Desc = {
-    Text = "Çatırtı! Şişeyi paramparça edersin.\nYeşil çözelti hızla zemini aşındırır.\n“Bu, cehaletin pervasızlığıydı. Ama umarım bir dahası olmaz.\nYoksa, üzüntüden gözyaşı dökebilirim.”"
+    Text = "Çatırtı! Şişeyi paramparça edersin.\nYeşil çözelti hızla zemini aşındırır.\n \"Bu, cehaletin pervasızlığıydı. Ama umarım bir dahası olmaz.\nYoksa, üzüntüden gözyaşı dökebilirim.\""
   },
   Event_47879_Name = {
     Text = "\"Berrak Rüya\""
@@ -6000,7 +7257,9 @@ local Text_Event = readonly({
   Event_47992_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_47992_Name = {Text = "Kavşak"},
+  Event_47992_Name = {
+    Text = "Temas Noktası"
+  },
   Event_47992_Tips3 = {
     Text = "Şu anda hiçbir Semptom göstermiyorsun."
   },
@@ -6009,19 +7268,21 @@ local Text_Event = readonly({
     Text = "[Leave] Rastgele bir Komut Kartını kopyala ve kopyaya [(EnchantConfig.Arg1)] Yakarışını kazı."
   },
   Event_47993_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_47993_Name = {Text = "Kavşak"},
+  Event_47993_Name = {
+    Text = "Temas Noktası"
+  },
   Event_48225_ChoiceDesc1 = {Text = "[Leave]"},
   Event_48225_Desc = {
-    Text = "Kedi mutlulukla elinin arkasını yaladı.\n“Teşekkür ederim. Benim için endişelenme, miyav.\nBuradaki kişilikler hep ölür ve yeniden doğar.\nKesinlikle geri geleceğim!\nMiyav miyav, miyav miyav miyav!”"
+    Text = "Kedi mutlulukla elinin arkasını yaladı.\n \"Teşekkür ederim. Benim için endişelenme, miyav.\nBuradaki kişilikler hep ölür ve yeniden doğar.\nKesinlikle geri geleceğim!\nMiyav miyav, miyav miyav miyav!\""
   },
   Event_48225_Name = {
     Text = "Son Sözler"
   },
   Event_48226_ChoiceDesc1 = {Text = "[Leave]"},
   Event_48226_Desc = {
-    Text = "Kedi seni anlamadığını sanıp eline sokuluyor.\n“Eğer kabul edersen, tüm sakladığım atıştırmalıkları sana veririm.\nHepsi Cambre Bölgesi @2’de güvenle saklı...”"
+    Text = "Kedi seni anlamadığını sanıp eline sokuluyor.\n \"Eğer kabul edersen, tüm sakladığım atıştırmalıkları sana veririm.\nHepsi Cambre Bölgesi @2’de güvenle saklı...\""
   },
   Event_48226_Name = {
     Text = "Son Sözler"
@@ -6079,7 +7340,7 @@ local Text_Event = readonly({
   },
   Event_48232_ChoiceDesc1 = {Text = "[Leave]"},
   Event_48232_Desc = {
-    Text = "George’un lanetini geride bırakarak ileriye doğru yürüdün.\nArdından hıçkırık sesleri duyuldu; George yüksek sesle ağlıyordu.\n“Vuu... Benim gibi güzel biri nasıl olur da—\nİğrenç! İğrenç!\nGeorge, Pandia’nın kamçısının altında ölmeyi tercih eder!”"
+    Text = "George’un lanetini geride bırakarak ileriye doğru yürüdün.\nArdından hıçkırık sesleri duyuldu; George yüksek sesle ağlıyordu.\n \"Vuu... Benim gibi güzel biri nasıl olur da—\nİğrenç! İğrenç!\nGeorge, Pandia’nın kamçısının altında ölmeyi tercih eder!\""
   },
   Event_48232_Name = {
     Text = "George'un Hayaleti"
@@ -6188,7 +7449,7 @@ local Text_Event = readonly({
     Text = "[Leave] Bir Komut Kartını Kopyala"
   },
   Event_49912_Desc = {
-    Text = "\n“Ne tahmin ediyorsun?”\n“Şşş,” diye fısıldar, sana doğru eğilir. Boynuzunun ucunun yanağını sıyırdığını hissedersin; serin ve karıncalandıran bir his bırakır..."
+    Text = "\n \"Ne tahmin ediyorsun?\"\n \"Şşş,\" diye fısıldar, sana doğru eğilir. Boynuzunun ucunun yanağını sıyırdığını hissedersin; serin ve karıncalandıran bir his bırakır..."
   },
   Event_49912_Name = {
     Text = "Boynuzlu Olan"
@@ -6330,7 +7591,7 @@ local Text_Event = readonly({
   },
   Event_49943_ChoiceDesc1 = {Text = "[Leave]"},
   Event_49943_Desc = {
-    Text = "Kendini mahcup hissedersin ama yine de hasta Ramona’ya umutla bakarsın.\n“Ben hallederim.”\nYanakları kızararak, sonsuz kapasiteli el çantasından yeni bir toplama şişesi çıkarır ve hızla örümceğin üzerine kapatır."
+    Text = "Kendini mahcup hissedersin ama yine de hasta Ramona’ya umutla bakarsın.\n \"Ben hallederim.\"\nYanakları kızararak, sonsuz kapasiteli el çantasından yeni bir toplama şişesi çıkarır ve hızla örümceğin üzerine kapatır."
   },
   Event_49943_Name = {
     Text = "Zehir Örümceği"
@@ -6454,7 +7715,7 @@ local Text_Event = readonly({
   },
   Event_50029_ChoiceDesc1 = {Text = "[Leave]"},
   Event_50029_Desc = {
-    Text = "“Geri dönecek mi? Yoksa seni bu uçsuz bucaksız çöldе sonsuza dek terk mi edecek?”\n“Seni bulabilecek mi? Yoksa değişen rüzgârlar ve kum tepeleri, onun senin koordinatlarını yitirmesine mi neden olacak?”\n“Başkalarına yüklediğin umut gerçekten güvenilir mi?”"
+    Text = "\"Geri dönecek mi? Yoksa seni bu uçsuz bucaksız çöldе sonsuza dek terk mi edecek?\"\n \"Seni bulabilecek mi? Yoksa değişen rüzgârlar ve kum tepeleri, onun senin koordinatlarını yitirmesine mi neden olacak?\"\n \"Başkalarına yüklediğin umut gerçekten güvenilir mi?\""
   },
   Event_50029_Name = {
     Text = "Kayıp Sığlık"
@@ -6844,7 +8105,7 @@ local Text_Event = readonly({
     Text = "[Offer Additional Sacrifices] Bir Komut Kartını İmha Et ve 3 tür [Tanrı Diyarı Hayaleti] kartının her birinden 1 adet al."
   },
   Event_52376_Desc = {
-    Text = "Yıkılmakta olan Lemuria tahtının önünde durup son ziyaretini sunuyorsun.\nSonsuz Uçurum önünde açılıyor. Gülümseyerek, gözyaşların süzülürken diz çöküyorsun.\n“Bakın, Baba, Deborah. Bakın, yüce Kralım—İlahi Diyar önümde tecelli etti!”"
+    Text = "Yıkılmakta olan Lemuria tahtının önünde durup son ziyaretini sunuyorsun.\nSonsuz Uçurum önünde açılıyor. Gülümseyerek, gözyaşların süzülürken diz çöküyorsun.\n \"Bakın, Baba, Deborah. Bakın, yüce Kralım—İlahi Diyar önümde tecelli etti!\""
   },
   Event_52376_Name = {
     Text = "Hail the Divine Realm"
@@ -6918,9 +8179,11 @@ local Text_Event = readonly({
   },
   Event_53140_ChoiceDesc1 = {Text = "[Leave]"},
   Event_53140_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_53140_Name = {Text = "Kavşak"},
+  Event_53140_Name = {
+    Text = "Temas Noktası"
+  },
   Event_53141_ChoiceDesc1 = {
     Text = "[Connect] Arg2 HP Yenile."
   },
@@ -6939,20 +8202,26 @@ local Text_Event = readonly({
   Event_53141_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_53141_Name = {Text = "Kavşak"},
+  Event_53141_Name = {
+    Text = "Temas Noktası"
+  },
   Event_53141_Tips3 = {
     Text = "Şu anda hiçbir Semptom göstermiyorsun."
   },
   Event_53142_ChoiceDesc1 = {Text = "[Leave]"},
   Event_53142_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_53142_Name = {Text = "Kavşak"},
+  Event_53142_Name = {
+    Text = "Temas Noktası"
+  },
   Event_53143_ChoiceDesc1 = {Text = "[Leave]"},
   Event_53143_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_53143_Name = {Text = "Kavşak"},
+  Event_53143_Name = {
+    Text = "Temas Noktası"
+  },
   Event_53147_ChoiceDesc1 = {
     Text = "[Expel] En fazla 3 Semptom kartını İmha Et ve Arg2 Kara Mühür elde et."
   },
@@ -6962,7 +8231,9 @@ local Text_Event = readonly({
   Event_53147_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_53147_Name = {Text = "Kavşak"},
+  Event_53147_Name = {
+    Text = "Temas Noktası"
+  },
   Event_53147_Tips1 = {
     Text = "Şu anda hiçbir Semptom göstermiyorsun."
   },
@@ -6970,7 +8241,9 @@ local Text_Event = readonly({
   Event_53148_Desc = {
     Text = "Bağlantıyı kuruyorsun. Hem delirtici hem de baştan çıkarıcı bir ses, aygıttan süzülüyor.\n \"Şunu unutma: bu, İlahi Diyar’ın bir lütfudur.\""
   },
-  Event_53148_Name = {Text = "Kavşak"},
+  Event_53148_Name = {
+    Text = "Temas Noktası"
+  },
   Event_55782_ChoiceDesc1 = {
     Text = "[Cut Through Thorns] Arg1 adet [(Skill.Arg2)] İmgesi bestele. Sonraki Savaşta, düşmanların HP’si %30 artar ve %15 daha fazla Hasar verirler."
   },
@@ -7077,9 +8350,11 @@ local Text_Event = readonly({
   },
   Event_56147_ChoiceDesc2 = {Text = "[Leave]"},
   Event_56147_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_56147_Name = {Text = "Kavşak"},
+  Event_56147_Name = {
+    Text = "Temas Noktası"
+  },
   Event_56147_Tips1 = {
     Text = "Yetersiz İmge. En az 3 tane gerekli."
   },
@@ -7087,7 +8362,9 @@ local Text_Event = readonly({
   Event_56148_Desc = {
     Text = "Armadadaki gümüş ışık duygularını harekete geçiriyor. Yüreğinin rehberliğini izleyerek elindekini dikenlerin arasına fırlatıyorsun. Altındaki ışık parlamaya başlıyor— o ışığın içinde yeni bir ilham kazanıyorsun."
   },
-  Event_56148_Name = {Text = "Kavşak"},
+  Event_56148_Name = {
+    Text = "Temas Noktası"
+  },
   Event_56149_ChoiceDesc1 = {
     Text = "[Approach Light Points] Bir İmge kartını Yükselt, ancak Maksimum HP’ni %10 azalt."
   },
@@ -7105,15 +8382,19 @@ local Text_Event = readonly({
   Event_56150_Desc = {
     Text = "Armadaki gümüş ışık duygularını harekete geçiriyor. Şiiri zihnine kazıma isteğiyle dolup taşıyorsun."
   },
-  Event_56150_Name = {Text = "Kavşak"},
+  Event_56150_Name = {
+    Text = "Temas Noktası"
+  },
   Event_56151_ChoiceDesc1 = {
     Text = "[New Inspiration] Bir İmge kartını İmha Et ve rastgele bir İmge kartını Yükselt."
   },
   Event_56151_ChoiceDesc2 = {Text = "[Leave]"},
   Event_56151_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_56151_Name = {Text = "Kavşak"},
+  Event_56151_Name = {
+    Text = "Temas Noktası"
+  },
   Event_56151_Tips1 = {
     Text = "Yetersiz İmge"
   },
@@ -7130,14 +8411,14 @@ local Text_Event = readonly({
     Text = "Köşedeki kör noktadan başını uzatıyorsun. Komite Ajanları başka bir yöne bakıyor, varlığından habersizler.\nGeçmiş eğitimlerinin anıları zihninde çakıyor ve yolunu kesen düşmanlarla başa çıkmak için hızla bir yöntem buluyorsun."
   },
   Event_57738_Name = {
-    Text = "Komite'nin Ajanı"
+    Text = "Komite Ajanları"
   },
   Event_57738_Tips3 = {
     Text = "Hiçbir Uyanışçı Aliemus’a sahip değil."
   },
   Event_57739_ChoiceDesc1 = {Text = "[Leave]"},
   Event_57739_Desc = {
-    Text = "Dikkatle gözlemledin. Komite Ajanları yolunu kesti, çevreyi titizlikle gözetliyorlardı.\nSayısız düşmanla karşı karşıyayken, onlarla savaşamazdın.\nİlerlemek mi, geri çekilmek mi?"
+    Text = "Dikkatle gözlemliyorsun. Komite Ajanları yolunu Engelliyor, bölgeyi titizlikle gözetliyor.\nSayısız düşman karşısında onlara asla denk değilsin.\nİlerlemek mi, geri çekilmek mi?"
   },
   Event_57739_Name = {
     Text = "Tutuklama Noktası"
@@ -7150,10 +8431,10 @@ local Text_Event = readonly({
     Text = "[Intrude] Bu bölgeyi keşfettikten sonra Tutuklama Noktası’na aktarılır ve Arg1 HP kaybedersin."
   },
   Event_57776_Desc = {
-    Text = "Dikkatle gözlemledin. Komite Ajanları yolunu kesti, çevreyi titizlikle gözetliyorlardı.\nSayısız düşmanla karşı karşıyayken, onlarla savaşamazdın.\nİlerlemek mi, geri çekilmek mi?"
+    Text = "Dikkatle gözlemliyorsun. Komite Ajanları yolunu Engelliyor, bölgeyi titizlikle gözetliyor.\nSayısız düşman karşısında onlara asla denk değilsin.\nİlerlemek mi, geri çekilmek mi?"
   },
   Event_57776_Name = {
-    Text = "Gözetleme Noktası"
+    Text = "Gözetim Noktası"
   },
   Event_57776_Tips3 = {
     Text = "Yeterli CP’n yok."
@@ -7201,7 +8482,7 @@ local Text_Event = readonly({
     Text = "[Eyes Open] Rastgele 3 Komut Kartına \"(EnchantConfig.Arg1)\" Yakarışını kazı, fakat \"(Skill.Arg2)\" geliştir."
   },
   Event_59566_Desc = {
-    Text = "Sayılamayacak kadar çok dilek birleşir. Bir zamanlar aynı kökene sahiptiniz, şimdi aynı bedeni paylaşıyorsunuz.\nSayısız göz birlikte açılır, ulu gözle yüzleşir.\nSayısız göz birlikte parçalanır, kuru kan gözyaşları döker."
+    Text = "Sayısız dilek birleşiyor. Bir zamanlar aynı kökeni paylaştınız, şimdi de aynı bedeni paylaşıyorsunuz.\nSayısız göz birlikte açılıyor, o büyük göze meydan okuyor.\nSayısız göz birlikte paramparça oluyor, kuru kan gözyaşları döküyor."
   },
   Event_59566_Name = {
     Text = "Benliklerin Birleşimi"
@@ -7227,7 +8508,7 @@ local Text_Event = readonly({
     Text = "[Joint Discussion] 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
   },
   Event_59569_Desc = {
-    Text = "Her şey o kadar aniden oldu ki. Bir sis seni sarıyor ve etrafına bakmaya çabalasan da hiçbir şeyi net göremiyorsun.\nUyananlar senin emrini bekliyor.\nArtık Yalıtılmışsın; yalnızca kendi Gücüne güvenmek zorundasın."
+    Text = "Her şey çok ani oldu. Bir sis seni sarıyor ve etrafına bakmak için ne kadar çabalasan da hiçbir şeyi net göremiyorsun.\nUyandırıcılar komutunu bekliyor.\nŞimdi, yalnız kalmış hâlde, kendi Gücüne güvenmek zorundasın."
   },
   Event_59569_Name = {
     Text = "Cahil Bakış"
@@ -7242,7 +8523,7 @@ local Text_Event = readonly({
     Text = "[With Direct Stare] 50 Kara Mühür al"
   },
   Event_59570_Desc = {
-    Text = "Sonsuz dünyalarda sayısız versiyonun, omuz omuza, el ele, kardeşler gibi yan yana duruyor.\nŞimdi hepiniz büyük Gölge’nin altında, başlarınız dik, tek bir adım geri atmadan duruyorsunuz.\nNe yapmalı?\nKendinin o son versiyonunu nasıl yenebilirsin?"
+    Text = "Sayısız dünyadaki sayısız versiyonun omuz omuza, el ele, kardeşler gibi duruyor.\nŞimdi hepiniz o büyük Gölge'nin altında, başlarınız dik, tek bir adım geri atmadan duruyorsunuz.\nNe yapmalı?\nKendinizin o son versiyonunu nasıl yenebilirsiniz?"
   },
   Event_59570_Name = {
     Text = "Kendine Verilen Yanıt"
@@ -7266,14 +8547,14 @@ local Text_Event = readonly({
     Text = "[Exchange Fortune] Maksimum HP’yi Arg1 kadar artır, ancak [(Skill.Arg2)] Semptomunu geliştir."
   },
   Event_59572_Desc = {
-    Text = "Her seçim bir bedel ister.\nHayat, ruh, duygu, hafıza...\nKaderle neyi takas etmek istiyorsun ve terazinin kefesine neyi koyacaksın?"
+    Text = "Her seçimin bir bedeli vardır.\nHayat, ruh, duygu, hafıza...\nKaderle neyi takas etmek istiyorsun ve teraziye neyi koyacaksın?"
   },
   Event_59572_Name = {
     Text = "Kaderin Seçimi"
   },
   Event_59573_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59573_Desc = {
-    Text = "İnsan kalpsiz nasıl yaşar?\nÇılgınca etrafı arıyorsun, her geçen an nefesin hızlanıyor, ölüm korkusu zihnini kaplıyor.\n“Nefes alamıyorum... Kalbim duruyor...”\nBekle, artık kalp atışına ihtiyacın olmadığını fark ediyorsun.\nSonunda anlıyor ve sevinçle gülüyorsun."
+    Text = "Kalpsiz nasıl yaşanır?\nÇılgınca etrafı arıyorsun, her geçen an nefesin hızlanıyor, ölüm korkusu zihnini bulandırıyor.\n\"Nefes alamıyorum... Kalbim duruyor...\"\nBekle, artık kalp atışına ihtiyacın olmadığını fark ediyorsun.\nSonunda anlıyorsun ve sevinçle gülüyorsun."
   },
   Event_59573_Name = {
     Text = "Boş Göğüs"
@@ -7288,14 +8569,14 @@ local Text_Event = readonly({
     Text = "[Leave] 50 Kara Mühür al"
   },
   Event_59574_Desc = {
-    Text = "Boşlukta seni izleyen bir varlığın farkına varıyorsun.\nNereye gidersen git, o bakış gölge gibi peşini bırakmıyor.\nKendini hedef alınmış küçük bir av gibi hissediyorsun ve sırtın, iğne batıyormuşçasına sızlamaya başlıyor."
+    Text = "Boşlukta sizi izleyen bir varlık hissediyorsunuz.\nNereye giderseniz gidin, o Bakış bir gölge gibi sizi takip ediyor.\nHedef alınmış küçük bir av gibi hissediyorsunuz ve sırtınız iğnelerle batırılıyormuş gibi ağrımaya başlıyor."
   },
   Event_59574_Name = {
     Text = "O'nun Bakışı"
   },
   Event_59575_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59575_Desc = {
-    Text = "Kaotik gösteriden etkilenmeden, kendi ritmini metanetli bir şekilde korursun.\nRakibin saldırıları ve ayartmaları sonuçsuz kalır. Piyanoda aynı anda iki melodi çalınır ve sona kadar kim dayanırsa tüm notalara hükmedecek olan odur."
+    Text = "Kaotik performanstan etkilenmeden, kararlılıkla kendi ritminizi sürdürüyorsunuz.\nRakibin saldırıları ve ayartmaları etkisiz kalıyor. Piyanoda aynı anda iki melodi çalınıyor ve sonuna kadar dayanan tüm notalara hükmedecek."
   },
   Event_59575_Name = {
     Text = "Kıyamet Rapsodisi"
@@ -7321,14 +8602,14 @@ local Text_Event = readonly({
     Text = "[Doldurmayı Dene] 3 Komut Kartı arasından 1 tanesini seçerek Mühür kazan: \"(EnchantConfig.Arg1)\", \"(Skill.Arg2)\" ile enfekte ol"
   },
   Event_59578_Desc = {
-    Text = "Göğsünde bir boşluk ve hafiflik hissediyorsun. Aşağı baktığında, bir anahtar deliği gibi açıldığını görüyorsun.\nKalbin yerinde yok."
+    Text = "Göğsünde bir boşluk ve hafiflik hissediyorsun. Aşağı baktığında, bir anahtar deliği gibi açıldığını görüyorsun.\nKalbin kayıp."
   },
   Event_59578_Name = {
     Text = "Boş Göğüs"
   },
   Event_59579_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59579_Desc = {
-    Text = "Niyetini yüksek sesle sorgularsın, ama aldığın tek şey değişmemiş bir gülümsemedir.\n\nO dünyayı çoktan terk etmiştir. Kopmuş bir birey hiçbir sorumluluk taşımaz.\nDirencin nafile."
+    Text = "Niyetini yüksek sesle sorguluyorsun ama karşılığında değişmeyen bir gülümseme alıyorsun.\n\nDünyayı çoktan terk etmiş. Kopmuş bir birey hiçbir sorumluluk taşımaz.\nDirenişin boşuna."
   },
   Event_59579_Name = {
     Text = "Çılgın Beyefendi"
@@ -7340,14 +8621,14 @@ local Text_Event = readonly({
     Text = "[Self-Preservation] 3 Yakarış arasından 1’ini Oyarak Kazı"
   },
   Event_59580_Desc = {
-    Text = "Yanınızda bir delinin varlığı eşlik ediyormuşçasına çalarsınız; sizi tuşlara bağlar, çılgın ezgisine sürükler.\nOnun ritmine ayak uydurmaya çalışır, sendeleyerek peşinden gidersiniz.\nEzginin kontrolünü ele geçirmek için mücadele edersiniz."
+    Text = "Sanki deli bir kadınla birlikte çalıyormuşsunuz gibi, sizi tuşlara bağlıyor ve çılgın melodisine sürüklüyor.\nOnun ritmine ayak uydurmakta zorlanıyorsunuz, tökezleyerek ilerliyorsunuz.\nMelodinin kontrolünü ele geçirmek için mücadele ediyorsunuz."
   },
   Event_59580_Name = {
     Text = "Kıyamet Rapsodisi"
   },
   Event_59581_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59581_Desc = {
-    Text = "Tüm zincirleri ve bariyerleri paramparça edecek eşsiz bir güç arzularsın.\nNe var ki insan gücünün sınırları vardır. Çelimsiz bir bedenle tanrılara meydan okumak, sonunda ömrünü bir kibrit çöpü gibi yakıp tüketecektir."
+    Text = "Tüm zincirleri ve engelleri paramparça edecek eşsiz bir güç istiyorsun.\nAncak insan gücünün sınırları vardır. Tanrılara kırılgan bir bedenle meydan okumak, sonunda hayatını bir kibrit çöpü gibi yakıp kül edecektir."
   },
   Event_59581_Name = {
     Text = "Kaderin Seçimi"
@@ -7387,14 +8668,14 @@ local Text_Event = readonly({
   },
   Event_59586_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59586_Desc = {
-    Text = "Kımıldamadan duruyor, yanıtın üzerindeki sözcüklere dikkatle bakıyorsun.\nBakışının altında sözcükler yavaşça bulanıklaşıp bükülüyor, yüzüne doğru uçuşan kelebeklere dönüşüyor.\nEllerini sallayıp onları kovuyorsun; ama yanıt kâğıdının artık tamamen boş olduğunu görüyorsun.\nGerçek olamayacak kadar güzel rüyalar, elbette daima sahtedir."
+    Text = "Kıpırdamadan, yanıttaki kelimelere dikkatle bakıyorsun.\nBakışların altında kelimeler yavaşça bulanıklaşıp bükülüyor, yüzüne doğru uçuşan kelebeklere dönüşüyor.\nOnları kovmak için ellerini sallıyorsun, ancak yanıt kâğıdının artık tamamen boş olduğunu görüyorsun.\nGerçekten de, gerçek olamayacak kadar güzel rüyalar her zaman sahte olur."
   },
   Event_59586_Name = {
     Text = "Sanrının Yankısı"
   },
   Event_59587_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59587_Desc = {
-    Text = "Bu alçakça ipliklerden tiksiniyorsun.\nTüm gücünle çekiyorsun; bazıları kopuyor, ama sayısız diğerleri yeniden birbirine dolanıyor.\nOnlarla boğuşurken bütün gücünü tüketiyorsun."
+    Text = "Bu aşağılık ipliklerden nefret ediyorsun.\nOnları tüm gücünle çekiyorsun; bazıları kopuyor, ama sayısız diğerleri tekrar birbirine dolanıyor.\nOnlara karşı mücadelede tüm gücünü tüketiyorsun."
   },
   Event_59587_Name = {
     Text = "Puppet Hands"
@@ -7445,7 +8726,7 @@ local Text_Event = readonly({
   },
   Event_59592_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59592_Desc = {
-    Text = "O kedi bir yalancı mı?\nEtrafında yankılanan kahkahalar eşliğinde, havuz gibi mavi gözlerinden şüphe duymaya başlarsın.\n“Yalancı, yalancı, kandırıldın!”\nİçinde bir kaygı dalgası kabarır."
+    Text = "O kedi gerçekten yalancı mı?\nEtrafında kahkahalar yankılanırken o göl gibi mavi gözlerden şüphe duymaya başlıyorsun.\n\"Yalancı, yalancı, kandırıldın!\"\nİçinde bir endişe duygusu yükseliyor."
   },
   Event_59592_Name = {
     Text = "Secret Whisper"
@@ -7459,7 +8740,7 @@ local Text_Event = readonly({
   },
   Event_59594_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59594_Desc = {
-    Text = "O gülümseyen yüz yerinden kıpırdamaz; ne mantıklı argümanların ne de duygusal yakarışların onu sarsabilir.\nİnsan arzuları onun için hiçbir anlam taşımaz.\nSözlerin, insan hayal gücünün sınırlarını aşabilir mi?"
+    Text = "O gülümseyen yüz kıpırdamıyor; ne mantıksal argümanların ne de duygusal çağrıların onu etkileyebiliyor.\nİnsan arzuları onu ilgilendirmiyor.\nSözlerin insan hayal gücünün sınırlarını aşabilir mi?"
   },
   Event_59594_Name = {
     Text = "Çılgın Beyefendi"
@@ -7497,14 +8778,14 @@ local Text_Event = readonly({
   },
   Event_59598_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59598_Desc = {
-    Text = "Henüz değil. Dayanmalı ve beklemelisin.\nKininle nefretini yutuyor, belirleyici anı bekliyorsun."
+    Text = "Henüz değil. Dayanmalı ve beklemelisin.\nKinini ve nefretini yutarak belirleyici anı bekliyorsun."
   },
   Event_59598_Name = {
     Text = "Puppet Hands"
   },
   Event_59599_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59599_Desc = {
-    Text = "Tarif edilemez bir çekim hissediyorsun; sanki görünmeyen bakışların kaynağına doğru çekiliyorsun.\nBoşluğa bakıyor, bir şeyin gölgesini yakalamışsın gibi hissediyorsun.\nGörüş Alanın bir anlığına kar benzeri bulanıklıklarla örtülüyor ve gözlerinin önündeki dünya değişmiş gibi oluyor.\nGözlerini ovuşturduğunda, yüzünden aşağı süzülen iki ince kanlı gözyaşı şeridi fark ediyorsun."
+    Text = "Açıklanamaz bir çekim hissediyorsunuz, sanki görünmez bakışların kaynağına doğru çekiliyorsunuz.\nBoşluğa bakıyorsunuz, bir şeyi gördüğünüzü hissediyorsunuz.\nGörüşünüz bir anlığına kar gibi bulanıklıklarla örtülüyor ve gözlerinizin önündeki dünya dönüşmüş gibi görünüyor.\nGözlerinizi ovuştururken, yüzünüzden akan iki kan gözyaşı akıntısı fark ediyorsunuz."
   },
   Event_59599_Name = {
     Text = "O'nun Bakışı"
@@ -7519,14 +8800,14 @@ local Text_Event = readonly({
     Text = "[Accept Silently] 25 Kara Mühür al"
   },
   Event_59600_Desc = {
-    Text = "Sanki en hassas beyin ameliyatından geçiyormuşsun gibi, zihninden özenle sakladığın anıların sökülüp alındığını, düşüncelerinin beynin eriyormuşçasına bulanıklaştığını apaçık hissediyorsun.\nAcıyla titriyor, karşı koyan elini bastırıyorsun.\nBillur gibi gözyaşları süzülüyor, ama neden akıyorlar?\nGaliba unuttun.\nİzahsız bir keder hissediyorsun."
+    Text = "Sanki en hassas beyin ameliyatını geçiriyormuşsun gibi, değerli anıların zihninden çekip alındığını açıkça hissedebiliyorsun; düşüncelerin bulanıklaşıyor, sanki beynin eriyor.\nAcıyla titreyerek, direnen elini bastırıyorsun.\nBerrak gözyaşları süzülüyor, ama neden akıyorlar?\nUnutmuş gibisin.\nAçıklanamaz bir hüzün hissediyorsun."
   },
   Event_59600_Name = {
     Text = "Hafıza Ayrışması"
   },
   Event_59601_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59601_Desc = {
-    Text = "Kediyle bağın tartışılmazdır. El sallayıp arkana bakmadan ilerlersin.\n\"Ahmak! Ahmak!\"\nArdından gelen ses öfkeyle haykırır."
+    Text = "Kediyle olan bağınız şüphe götürmez. El sallayıp arkaya bakmadan ilerlemeye devam edersiniz.\n\"Aptal! Aptal!\"\nArkanızdaki ses hayal kırıklığıyla bağırır."
   },
   Event_59601_Name = {
     Text = "Secret Whisper"
@@ -7559,14 +8840,14 @@ local Text_Event = readonly({
   },
   Event_59605_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59605_Desc = {
-    Text = "Eğer tanrılara karşı koymanın tüm yolları, karıncanın ağacı sarsmaya çalışması kadar nafileyse, tutunabileceğin tek şey sarsılmaz cesarettir.\nSonsuz Yıkım tepende dolaşırken, en önde duran kişi sen olacaksın."
+    Text = "Tanrılara karşı koymanın tüm yolları, ağacı sallamaya çalışan karıncalar kadar beyhudeyse, tutunabileceğin tek şey sarsılmaz cesarettir.\nSonsuz yıkım tepende belirdiğinde, en önde duran sen olacaksın."
   },
   Event_59605_Name = {
     Text = "Kendine Verilen Yanıt"
   },
   Event_59606_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59606_Desc = {
-    Text = "Düşen gözyaşlarına dokunur, aklın alamayacağı bir kederi yeniden yaşarsın.\nSanki çok kıymetli bir şeyi yitirmişsindir, ama ne olduğunu bir türlü hatırlayamazsın.\nNe yazık.\nGözyaşlarını güçsüzce siler, yüzüne acı bir gülümseme zorla kondurursun."
+    Text = "Düşen gözyaşlarına dokunuyorsun, kavranamaz bir kederi yeniden yaşıyorsun.\nSanki değerli bir şey kaybetmişsin gibi hissediyorsun, ama ne olduğunu hatırlayamıyorsun.\nNe yazık.\nGözyaşlarını güçsüzce siliyorsun, acı bir gülümseme zorluyorsun."
   },
   Event_59606_Name = {
     Text = "Hafıza Ayrışması"
@@ -7600,7 +8881,7 @@ local Text_Event = readonly({
     Text = "[Leave] Arg1 Kara Mühür al"
   },
   Event_59609_Desc = {
-    Text = "Uzun bekleyişin içinde, İletişimci’yi yeniden açıyorsun. Belki özlemin ve Duaların karşılık bulmuştur; mektubun üzerinde tanıdık ve şefkatli yanıtların belirdiğini görüyorsun.\nŞu anda çok güvende, hocalarının ayarladığı her şey yerli yerinde ve Mythag sorunsuz işliyor...\nHaberler kar taneleri gibi peş peşe geldikçe, yüreğinde bir kıpırtı hissetmemek elde değil."
+    Text = "Uzun bekleyişte, iletişim cihazını yeniden açıyorsun. Belki de özlemin ve duaların meyvesini vermiştir; mektupta tanıdık ve sevecen yanıtların belirdiğini görüyorsun.\nŞu an çok güvende, her şey mentörleri tarafından ayarlanmış ve Mythag sorunsuz çalışıyor...\nKar taneleri gibi gelen iyi haberleri görünce, kalbinde bir kıpırtı hissetmekten kendini alamıyorsun."
   },
   Event_59609_Name = {
     Text = "Sanrının Yankısı"
@@ -7622,7 +8903,7 @@ local Text_Event = readonly({
   },
   Event_59611_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59611_Desc = {
-    Text = "Bunların yalnızca geçmişin gölgeleri olduğunu biliyorsun; bir zamanlar seninle konuşanları, en ufak bir duygu taşımadan acımasızca katlediyorsun.\nKahkahaları ve gözyaşları avuçlarının arasında paramparça oluyor, tereddüde yer bırakmıyor.\nEğer bu zorunlu bir sınavsa, o hâlde sen en acımasız cellat olacaksın."
+    Text = "Bunların yalnızca geçmişin gölgeleri olduğunu biliyorsun; bir zamanlar seninle sohbet edenleri acımasızca katlediyorsun, hiçbir duygu taşımadan.\nOnların kahkahaları ve gözyaşları avucunda paramparça oluyor, tereddüde yer bırakmıyorsun.\nEğer bu gerekli bir sınav ise, o zaman en acımasız cellat sen olacaksın."
   },
   Event_59611_Name = {
     Text = "Geçmişin Gölgeleri"
@@ -7660,28 +8941,28 @@ local Text_Event = readonly({
     Text = "[Arbitrary] 75 Kara Mühür kazan, ancak [(Skill.Arg2)] Semptomunu geliştir"
   },
   Event_59615_Desc = {
-    Text = "N’nin alayıyla birlikte, tanıdığın herkes hakkında şüpheye düşmeye başlıyorsun.\nHangileri onun suretleri, hangileri senin gerçek hocaların ve dostların?\nGölgeleri durmadan şekil değiştiriyor, sayısız yüz açığa çıkıyor, hepsi sana sırıtarak bakıyor."
+    Text = "N'nin alaylarıyla, tanıştığın herkesten şüphe duymaya başlıyorsun.\nHangileri onun avatarları, hangileri gerçek akıl hocaların ve dostların?\nOnun gölgeleri sürekli değişiyor, sayısız yüz ortaya çıkarıyor, hepsi sana sırıtıyor."
   },
   Event_59615_Name = {
     Text = "Gölgenin Yüz Yüzü"
   },
   Event_59616_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59616_Desc = {
-    Text = "Eğer Herkes ihanet edebiliyorsa, kimseye güvenme.\nKaranlıkta yalnızca tek bir gerçeği doğrulayabilirsin.\nEn azından hâlâ kendin varsın—güvenebileceğin en sadık hâlin."
+    Text = "Eğer herkes ihanet edebiliyorsa, o zaman kimseye güvenme.\nKaranlıkta, yalnızca bir gerçeği teyit edebilirsin.\nEn azından hâlâ kendin varsın—güvenebileceğin en sadık versiyonun."
   },
   Event_59616_Name = {
     Text = "Gölgenin Yüz Yüzü"
   },
   Event_59617_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59617_Desc = {
-    Text = "Parıldayan kristali avucunda ezip toza dönüştürürsün.\nGeçmişten sızan duyguları açgözlülükle içine çekersin.\nYoğun bir sevinç dalgası beynini istila eder, sonra bir fantazma gibi dağılır.\nDudakların hızla yukarı kıvrılır, ardından yavaşça iner.\nYüzün giderek sakinleşir, ifadesizleşir."
+    Text = "Parlayan kristali sıkarak toz haline getiriyorsun.\nGeçmişten gelen duyguları açgözlülükle içine çekiyorsun.\nYoğun bir haz dalgası beynini kaplıyor ama sonra bir hayalet gibi dağılıyor.\nDudakların yukarı kıvrılıyor, sonra yavaşça düşüyor.\nYüzün giderek sakin ve ifadesiz bir hal alıyor."
   },
   Event_59617_Name = {
     Text = "Kristalleşmiş Duygu"
   },
   Event_59618_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59618_Desc = {
-    Text = "Her şeyin bir bedeli olduğunu biliyorsun; kurtuluşun bedeli kurbansa, onu sonuna dek ödemeye hazırsın.\nHer an, kendini bütünüyle feda etmeye hazır durumdasın."
+    Text = "Her şeyin bir bedeli olduğunu biliyorsun ve eğer kurtuluşun bedeli fedakârlıksa, onu tamamen ödemeye hazırsın.\nHer an her şeyini vermeye hazırsın."
   },
   Event_59618_Name = {
     Text = "Kendine Verilen Yanıt"
@@ -7707,14 +8988,14 @@ local Text_Event = readonly({
   },
   Event_59621_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59621_Desc = {
-    Text = "Bu anda, en şanslı kişi olmayı, en kusursuz sona ulaşmayı diliyorsun.\nAma iyi talihin bedeli bazen daha zalim olabilir. Şans ve talihsizlik çoğu zaman el ele yürür. Bir şey kazandığında, neleri kaybettiğini de unutma."
+    Text = "Bu anda, en şanslı kişi olmayı, en mükemmel sona ulaşmayı umuyorsun.\nAma talihin bedeli bazen daha acımasız olabilir. Şans ve talihsizlik çoğu zaman el ele yürür. Bir şey kazandığında, neyi kaybettiğini kontrol etmeyi unutma."
   },
   Event_59621_Name = {
     Text = "Kaderin Seçimi"
   },
   Event_59622_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59622_Desc = {
-    Text = "Direksiyon için kavga eder gibi, ellerin her yana savruluyor, müziğin ritmini ele geçirmeye çalışıyorsun.\nMücadelenin hararetinde, bir anda bir sıra tuşa abanıyorsun.\nKaotik icra sekteye uğruyor; dişlerini gösterip gülümsüyorsun ve daha da derin bir deliliğe dalıyorsun."
+    Text = "Bir arabanın direksiyonu için kavga etmek gibi, elleriniz her yere uçuşuyor, müziğin ritminin kontrolünü ele geçirmeye çalışıyorsunuz.\nMücadelenin kızıştığı bir anda, aniden bir dizi tuşa basıyorsunuz.\nKaotik performans bozuluyor; sırıtıyorsunuz ve daha da derin bir çılgınlığa dalıyorsunuz."
   },
   Event_59622_Name = {
     Text = "Kıyamet Rapsodisi"
@@ -7726,7 +9007,7 @@ local Text_Event = readonly({
     Text = "[Gaze] %50 ihtimalle 50 Kara Mühür kazan, %50 ihtimalle hiçbir şey kazanma."
   },
   Event_59623_Desc = {
-    Text = "Bir kedi seni takip ediyor; tüyleri parlak ve temiz, ön patileri kar kadar beyaz.\nKedi, en sadık hizmetkârınmış gibi, adım adım yanında kalıyor.\nTüm Şaşkınlığın, çaresizliğin, acın ve kaygın yatışıyor."
+    Text = "Bir kedi sizi takip ediyor, tüyleri parlak ve temiz, ön patileri kar kadar beyaz.\nKedi adım adım yanınızda kalıyor, en sadık hizmetkârınız gibi.\nTüm kafa karışıklığınız, çaresizliğiniz, acınız ve kaygınız yatışıyor."
   },
   Event_59623_Name = {
     Text = "Kedinin Cazibesi"
@@ -7748,14 +9029,14 @@ local Text_Event = readonly({
   },
   Event_59625_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59625_Desc = {
-    Text = "Hayır, bu yanlış, bu gerçek değil.\nÇılgın sesleri durmaksızın reddediyorsun, ama gri gölgeler kımıldamadan kalıyor, sanki hayali bir sonu tasdikler gibi.\nKahkahalar büyüyor, çaresizliğinle alay ediyor."
+    Text = "Hayır, bu yanlış, bu gerçek değil.\nÇılgın sesleri sürekli reddedersiniz, ama gri gölgeler kıpırdamaz, sanki hayali bir sonu doğruluyorlarmış gibi.\nKahkaha yükselir, çaresizliğinizle alay eder."
   },
   Event_59625_Name = {
     Text = "Lambs to Slaughter"
   },
   Event_59626_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59626_Desc = {
-    Text = "İçini derin bir pişmanlık ve isteksizlik kaplıyor; içgüdüsel olarak Geçmişi Hatırlamaya çabalıyor, izlerini hafızanın parçaları arasında arıyorsun.\nBulanık yansımalar hızla geri çekiliyor ve sen onları umutsuzca kavramaya çalışsan da parmaklarının arasından kayıp gidiyorlar.\nHer şeyi kaybetmek üzere olduğunu fark ediyorsun."
+    Text = "Derin bir pişmanlık ve isteksizlik seni ele geçiriyor; içgüdüsel olarak geçmişi hatırlamaya çabalıyorsun, hafıza kırıntıları arasında izlerini arıyorsun.\nBulanık yansımalar hızla uzaklaşıyor ve umutsuzca onları yakalamaya çalışsan da parmaklarının arasından kayıp gidiyorlar.\nHer şeyi kaybetmek üzere olduğunu fark ediyorsun."
   },
   Event_59626_Name = {
     Text = "Hafıza Ayrışması"
@@ -7767,7 +9048,7 @@ local Text_Event = readonly({
     Text = "[Gaze] %50 ihtimalle 50 Kara Mühür kazan, %50 ihtimalle hiçbir şey kazanma."
   },
   Event_59627_Desc = {
-    Text = "Bir kedi seni takip ediyor; tüyleri parlak ve temiz, ön patileri kar kadar beyaz.\nKedi, en sadık hizmetkârınmış gibi, adım adım yanında kalıyor.\nTüm Şaşkınlığın, çaresizliğin, acın ve kaygın yatışıyor."
+    Text = "Bir kedi sizi takip ediyor, tüyleri parlak ve temiz, ön patileri kar kadar beyaz.\nKedi adım adım yanınızda kalıyor, en sadık hizmetkârınız gibi.\nTüm kafa karışıklığınız, çaresizliğiniz, acınız ve kaygınız yatışıyor."
   },
   Event_59627_Name = {
     Text = "Kedinin Cazibesi"
@@ -7796,7 +9077,7 @@ local Text_Event = readonly({
   },
   Event_59630_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59630_Desc = {
-    Text = "Umutsuzca çırpınırsın.\nİleri, sadece biraz daha.\nBedeli ne olursa olsun, her şeyi korumak zorundasın.\nİpler etini keserken elini uzatırsın, ama hiçbir şey hissetmezsin."
+    Text = "Umutsuzca çırpınıyorsun.\nİleri, sadece biraz daha ileri.\nBedeli ne olursa olsun, her şeyi korumalısın.\nİplikler etine keserken elini uzatıyorsun, ama hiçbir şey hissetmiyorsun."
   },
   Event_59630_Name = {
     Text = "Puppet Hands"
@@ -7824,7 +9105,7 @@ local Text_Event = readonly({
     Text = "[Give Up] Ayrıl"
   },
   Event_59633_Desc = {
-    Text = "Birileri ağlıyor.\nYasla dolu, sevdiklerini kucaklamayı arzuluyorlar.\nEn büyük pişmanlıkları, Yıkım sırasında sevdiklerinin yanında olamamak.\nSen de acılarını paylaşırken, kalbin sızlıyor."
+    Text = "Biri ağlar.\nKederle dolu, sevdiklerine sarılmayı özlerler.\nEn büyük pişmanlıkları, yıkım sırasında önemsedikleri kişilerin yanında olamamaktır.\nOnların acısını paylaşırken kalbiniz sızlar."
   },
   Event_59633_Name = {
     Text = "Kendi Sorgulamam"
@@ -7838,21 +9119,21 @@ local Text_Event = readonly({
   },
   Event_59635_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59635_Desc = {
-    Text = "Alveollerinizdeki hava yavaş yavaş tükenir ve su altında nefes almaya çalışırsınız.\nNe aptalca bir davranış, ama yine de başarırsınız.\nAlveolleriniz yeniden dolar ve bir kez daha özgürce nefes alabilirsiniz.\nAma tam olarak ne soluyorsunuz?"
+    Text = "Alveollerindeki hava yavaş yavaş tükendi, suyun altında nefes almayı denedin.\nNe kadar aptalca bir hareket, ama başardın.\nAlveollerin yeniden doldu, rahatça nefes alıp verebiliyorsun.\nFakat durmaksızın içine çektiğin şey aslında tam olarak ne?"
   },
   Event_59635_Name = {
     Text = "Uçurumun Mahkûmu"
   },
   Event_59636_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59636_Desc = {
-    Text = "Yapışkan sıvının içine gömülüyorsun.\nNe kadar çabalarsan çabala, yalnızca daha derine batıyorsun.\nBu bataklıktan tek başına kaçamazsın."
+    Text = "Yapışkan sıvının içine batıyorsunuz.\nNe kadar çırpınırsanız çırpının, yalnızca daha derine batıyorsunuz.\nBu bataklıktan tek başınıza kurtulamazsınız."
   },
   Event_59636_Name = {
     Text = "Uçurumun Mahkûmu"
   },
   Event_59637_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59637_Desc = {
-    Text = "Kendini bu şüpheleri unutmaya zorluyorsun.\nBu anda şüphenin beyhude olduğunu biliyorsun; yalnızca güvenebilirsin.\nMühürlü kutu açılana dek, içindeki hakikat sana bilinmeyen kalacak.\nBazen, şaşkın bir budalanın rolünü oynamak insana huzur getirir."
+    Text = "Kendini bu şüpheleri unutmaya zorluyorsun.\nBiliyorsun ki şüphe bu anda faydasız; sadece güvenebilirsin.\nMühürlü kutu açılana kadar, gerçeği senin için bilinmez kalır.\nBazen, kafası karışık bir budala rolü oynamak huzur getirir."
   },
   Event_59637_Name = {
     Text = "Gölgenin Yüz Yüzü"
@@ -7874,14 +9155,14 @@ local Text_Event = readonly({
     Text = "[Ignore] Gümüş Kalıntı [(RelicConfig.Arg1)]i elde et"
   },
   Event_59639_Desc = {
-    Text = "Üç tereddütlü siluet önünde bir şeyler mırıldanıyor.\nDinlemek için eğiliyorsun; sözleri nefesleriyle karışıp giderek berraklaşıyor.\n“O kediye güvenme; o bir yalancı.”\nAniden arkanı dönüyorsun, ama yanında kimseyi bulamıyorsun."
+    Text = "Üç tereddütlü figür önünde bir şeyler mırıldanıyor.\nDinlemek için eğiliyorsun, nefesleriyle karışan sözleri netleşiyor.\n\"O kediye güvenme; o bir yalancı.\"\nAniden dönüyorsun, ama yanında kimseyi bulamıyorsun."
   },
   Event_59639_Name = {
     Text = "Secret Whisper"
   },
   Event_59640_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59640_Desc = {
-    Text = "Yıldızlar öyle iştah açıcı görünür ki, güçlerine göz dikersiniz ve birini bütünüyle yutarsınız.\nGulp.\nRuhunuz hiç olmadığı kadar dolu hisseder ve yan görüşünüzde bir ışık belirir.\nAşağı baktığınızda, yıldızın hâlâ karnınızda parladığını görürsünüz."
+    Text = "Yıldızlar öyle iştah açıcı görünüyor ki, güçlerine göz dikip birini olduğu gibi yutarsınız.\nGluk.\nRuhunuz her zamankinden daha dolu hissediyor ve görüş alanınızın kenarında bir ışık parlıyor.\nAşağı bakarsınız ve yıldızın hâlâ midenizde parladığını görürsünüz."
   },
   Event_59640_Name = {
     Text = "Dilek Yıldızı"
@@ -7896,14 +9177,14 @@ local Text_Event = readonly({
     Text = "[Endure] 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
   },
   Event_59641_Desc = {
-    Text = "Boylu boyunca ileri itiliyorsun, her seçimin görünmez ipliklerce yönlendiriliyor.\nÖnem verdiğin her şeyi kavramak için çırpınıyorsun.\nDünyanın kaderi parmak uçlarının hemen önünde sallanıyor.\nSayısız iplik birbirine dolanıyor, tüm bedenini bağlayıp sarıyor."
+    Text = "Tüm yol boyunca ileri itiliyorsun, her seçimin görünmez iplikler tarafından yönlendiriliyor.\nÖnemsediğin her şeyi kavramak için çabalıyorsun.\nDünyanın kaderi parmak uçlarının hemen önünde asılı duruyor.\nSayısız iplik birbirine dolanarak tüm bedenini bağlıyor."
   },
   Event_59641_Name = {
     Text = "Puppet Hands"
   },
   Event_59642_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59642_Desc = {
-    Text = "Kanlı gözyaşlarını siliyorsun, ama daha fazlası akmaya devam ediyor.\nKızıl, görüşünü bulandırıyor; sanki kanlı bir kurbanı önceden haber veriyor.\nTitreyerek, acı içinde silmeye devam ediyorsun, ama içinde zerre kadar korku yok."
+    Text = "Kan gözyaşlarını silersiniz, ama daha fazlası akmaya devam eder.\nKırmızı görüşünüzü bulandırır, sanki kanlı bir kurbanı haber verir gibi.\nSilmeye devam edersiniz, acıyla titreyerek, ama bir gram korku duymadan."
   },
   Event_59642_Name = {
     Text = "Benliklerin Birleşimi"
@@ -7917,7 +9198,7 @@ local Text_Event = readonly({
   },
   Event_59644_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59644_Desc = {
-    Text = "Her şeye rağmen gözlerini sonuna dek açık tuttun, saf iradeyi meydan okuyan bir kükreyişe dönüştürdün.\nParamparça olup silinsen bile, tek bir adım geri çekilmeyeceksin."
+    Text = "Ne olursa olsun, gözlerinizi sonuna kadar açık tuttunuz, salt iradeyi meydan okuyan bir kükreyişe dönüştürdünüz.\nParçalanıp yok olsanız bile, tek bir adım geri çekilmeyeceksiniz."
   },
   Event_59644_Name = {
     Text = "Benliklerin Birleşimi"
@@ -7931,7 +9212,7 @@ local Text_Event = readonly({
   },
   Event_59646_ChoiceDesc1 = {Text = "[Leave]"},
   Event_59646_Desc = {
-    Text = "Elini uzatır, sayısız kayan yıldızı yakalamaya çalışırsın; ışıklı kristaller parmak uçlarına sürtünür.\nNeşe, ağıt, öfke, korku...\nHer duyguyu açgözlülükle kaparsın, sadece parmaklarının arasından kayıp gidişlerini izlemek için.\nGöz alıcı ışık yüzünü aydınlatır, gözlerin yavaşça derin ve karanlık bir hâl alır."
+    Text = "Elini uzatıyorsun, sayısız kayan yıldızı yakalamaya çalışıyorsun; parlak kristaller parmak uçlarına değiyor.\nHaz, keder, öfke, korku...\nHer duyguyu açgözlülükle kavrıyorsun ama parmaklarının arasından kayıp gitmelerini izliyorsun.\nParlak ışık yüzünü aydınlatıyor, gözlerin yavaş yavaş derin ve karanlık bir hal alıyor."
   },
   Event_59646_Name = {
     Text = "Kristalleşmiş Duygu"
@@ -7967,42 +9248,42 @@ local Text_Event = readonly({
     Text = "Zaman daralıyor, bu yüzden en dolaysız yolu seçip ablukayı yararak geçiyorsun. Uyandırıcılar ilham bulup coşkuya kapılıyor.\nArtan düşman Alarmı’na gelince, bu pek de kayda değer bir endişe değil."
   },
   Event_60944_Name = {
-    Text = "Komite'nin Ajanı"
+    Text = "Komite Ajanları"
   },
   Event_60945_ChoiceDesc1 = {Text = "[Leave]"},
   Event_60945_Desc = {
     Text = "Ajan tepki veremeden arkasına dolanır ve silahını kaparsın.\nTakviye kuvvetler gelmeden de kaçmayı başarırsın.\nNe yazık ki söylenti yayılmıştır; bir sonraki düşmanlar daha hazırlıklı olacaktır.\nHazırlan."
   },
   Event_60945_Name = {
-    Text = "Komite'nin Ajanı"
+    Text = "Komite Ajanları"
   },
   Event_60946_ChoiceDesc1 = {Text = "[Leave]"},
   Event_60946_Desc = {
     Text = "Ajan, bir ıslığın çekimine kapılıp saklandığın yere yaklaşır. Yeterince yaklaştığında, bekleyişteki Uyananlar saldırıya geçer.\nKusursuz bir pusu. Buradaki tehdit kalıcı olarak ortadan kaldırıldı."
   },
   Event_60946_Name = {
-    Text = "Komite'nin Ajanı"
+    Text = "Komite Ajanları"
   },
   Event_60947_ChoiceDesc1 = {Text = "[Leave]"},
   Event_60947_Desc = {
     Text = "Sayısız düşmanla yüz yüze, karşılık veremez hâlde kalırsın. Bilerek, direnmeden görüş alanlarına adım atarsın.\nYakında bir Tutuklama Noktası’na götürüleceğini biliyorsun; bu da planın bir parçası.\nOradan kaçacak ve yeni bir yol bulacaksın."
   },
   Event_60947_Name = {
-    Text = "Gözetleme Noktası"
+    Text = "Gözetim Noktası"
   },
   Event_60948_ChoiceDesc1 = {Text = "[Leave]"},
   Event_60948_Desc = {
     Text = "Sayısız düşmanla karşı karşıya, onlarla boy ölçüşemezsin. Kısa bir çarpışmanın ardından direnmekten vazgeçersin.\nBir tutma noktasına götürülmek üzere olduğunu biliyorsun; bu planın bir parçası.\nOradan kaçacak ve yeni bir yol bulacaksın."
   },
   Event_60948_Name = {
-    Text = "Gözetleme Noktası"
+    Text = "Gözetim Noktası"
   },
   Event_60949_ChoiceDesc1 = {Text = "[Leave]"},
   Event_60949_Desc = {
     Text = "Sayısız düşmanla karşı karşıya, onlarla baş edemiyorsun.\nGeçici olarak çekilmeyi ve yeni bir yol aramayı seçiyorsun."
   },
   Event_60949_Name = {
-    Text = "Gözetleme Noktası"
+    Text = "Gözetim Noktası"
   },
   Event_61058_ChoiceDesc1 = {Text = "[Leave]"},
   Event_61058_Desc = {
@@ -8019,7 +9300,7 @@ local Text_Event = readonly({
     Text = "Savaşa atılmak için acele etmiyor, sakince durumu anlamaya çalışıyorsun. Bu aniden beliren şef hem dost hem düşman gibi; niyetinden emin değilsin. Yine de, tümüyle Hazırlanmayı seçiyor, gerçek amacını gözlemlemeden önce meydan okumasıyla yüzleşmeye hazır bekliyorsun."
   },
   Event_61059_Name = {
-    Text = "İblis Kondüktör"
+    Text = "İblis Şef"
   },
   Event_61060_ChoiceDesc1 = {
     Text = "[Listen] 3 İleri Yakarıştan 1’ini Oyarak Kazı"
@@ -8046,7 +9327,7 @@ local Text_Event = readonly({
     Text = "[Call to the Ghosts] 25 Kara Mühür al"
   },
   Event_61061_Desc = {
-    Text = "İleri atılırsın ve zemin bir anda geçilmez bir denize dönüşür.\nToprağın içine gömülürsün.\nMezarlıktaki hayaletler gibi koyu ve yapışkan bir karanlık seni sarar, açgözlülükle ağzına ve burnuna sızar."
+    Text = "İleri atılıyorsun ve zemin aniden geçilmez bir denize dönüşüyor.\nToprağın içine batıyorsun.\nKaranlık, bir mezarlıktaki hayaletler gibi yapışkan ve yoğun, seni sarıyor, açgözlülükle ağzına ve burnuna sızıyor."
   },
   Event_61061_Name = {
     Text = "Yerin Altına Batış"
@@ -8060,7 +9341,7 @@ local Text_Event = readonly({
   },
   Event_61063_ChoiceDesc1 = {Text = "[Leave]"},
   Event_61063_Desc = {
-    Text = "Hayır, bu kadar çok şeyi göremezsin.\nKaç tane gözün vardı senin? Sadece... birkaçı mı?\nAceleyle gözlerini kapatıp yüzünü yoklarsın.\nBir, iki...\nGözlerini yeniden açtığında, görüş alanın dar ve cahilce olur.\nAh, sadece iki gözün var. Ne yazık."
+    Text = "Hayır, bu kadar çok şey göremezsiniz.\nKaç gözünüz vardı ki? Sadece... birkaç mı?\nTelaşla gözlerinizi kapatıp yüzünüzü yoklarsınız.\nBir, iki...\nGözlerinizi tekrar açtığınızda, görüşünüz dar ve cahil hale gelir.\nAh, sadece iki gözünüz var. Ne yazık."
   },
   Event_61063_Name = {
     Text = "Bilginin Açgözlülüğü"
@@ -8079,7 +9360,7 @@ local Text_Event = readonly({
   },
   Event_61065_ChoiceDesc1 = {Text = "[Leave]"},
   Event_61065_Desc = {
-    Text = "Kendini en çevik balıkmışsın gibi hayal ederek toprağın içinde yüzüyorsun.\nBir balık olmak için, insan bacaklarından vazgeçmelisin.\nBu, anlaşmanın bedeli.\nÇok geçmeden, yeraltındaki en özgür varlığa dönüşürken eşi benzeri görülmemiş bir özgürlük hissi kaplıyor içini.\nYüzeye geri dönüyorsun, ama yürümeyi nasıl yaptığını unutmuşsun."
+    Text = "Toprağın içinde yüzüyorsun, kendini en çevik balık olarak hayal ediyorsun.\nBir balık olmak için insan bacaklarından vazgeçmelisin.\nBu, anlaşmanın bedeli.\nÇok geçmeden, yeraltının en özgür varlığı olurken daha önce hiç hissetmediğin bir özgürlük duygusu yaşıyorsun.\nYüzeye dönüyorsun, ama yürümeyi unutmuşsun."
   },
   Event_61065_Name = {
     Text = "Yerin Altına Batış"
@@ -8091,19 +9372,19 @@ local Text_Event = readonly({
   Event_61066_Name = {Text = "Gözle"},
   Event_61067_ChoiceDesc1 = {Text = "[Leave]"},
   Event_61067_Desc = {
-    Text = "Kendini birçok tanıdık varlığın arasında hissedersin.\nBelki de hiç var olmayan hayaletlere seslenmeye çalışırsın.\nBir mucize gerçekleşir ve kendini yeniden yerde bulursun.\nSayılamayacak kadar çok mezar taşı sessizce dikilir."
+    Text = "Etrafında birçok tanıdık varlık hissediyorsun.\nVar olmayabilecek hayaletlere seslenmaya çalışıyorsun.\nBir mucize gerçekleşiyor ve kendini yeniden yerin üstünde buluyorsun.\nSayısız mezar taşı sessizce dikilmiş duruyor."
   },
   Event_61067_Name = {
     Text = "Yerin Altına Batış"
   },
   Event_61068_ChoiceDesc1 = {Text = "[Leave]"},
   Event_61068_Desc = {
-    Text = "Duygusallığa ayıracak vaktin yok; tek amacın bu çökmekte olan dünyayı kurtarmak.\nEğer bir yıldız olmak zorundaysan, bir kayan yıldız ol.\nDüşsen bile, gece göğünü aydınlattığın sürece."
+    Text = "Duygusallığa ayıracak zamanın yok; tek amacın bu çökmekte olan dünyayı kurtarmak.\nEğer bir yıldız olman gerekiyorsa, o zaman bir kayan yıldız ol.\nDüşsen bile, gece göğünü aydınlattığın sürece."
   },
   Event_61068_Name = {Text = "Gözle"},
   Event_61069_ChoiceDesc1 = {Text = "[Leave]"},
   Event_61069_Desc = {
-    Text = "En ufak sesi bile yakalayabilmek için kulağını daha da yaklaştırıyorsun.\n“Ben...”\n“Mutlaka...”\nYalnızca kopuk kopuk sözler duyabiliyorsun, anlam çıkaramıyorsun.\nAma tek bir kelimeyi bile kaçırmaktan korktuğun için ses etmeye cesaret edemiyorsun.\nNe var ki kader merhamet nedir bilmiyor.\nSon ses kırıntısı da sönüp gidiyor, geriye yalnızca sessizlik kalıyor."
+    Text = "Kulağınızı daha da yaklaştırıyor, her küçük sesi yakalamaya çalışıyorsunuz.\n\"Ben...\"\n\"Sen mutlaka...\"\nYalnızca kırık cümleler duyabiliyorsunuz, herhangi bir anlam çıkaramıyorsunuz.\nAma ses çıkarmaya cesaret edemiyorsunuz, tek bir kelimeyi bile kaçırmaktan korkuyorsunuz.\nAncak kader merhamet göstermiyor.\nSesin son izi de sönüp gidiyor, geride yalnızca sessizlik kalıyor."
   },
   Event_61069_Name = {
     Text = "Özlemin Yankısı"
@@ -8113,18 +9394,18 @@ local Text_Event = readonly({
     Text = "Daha fazla düşünmeyi bırakır ve Uyananlara, onun meydan okumasıyla yüzleşmek için sıraya girmelerini emredersin."
   },
   Event_61070_Name = {
-    Text = "İblis Kondüktör"
+    Text = "İblis Şef"
   },
   Event_61071_ChoiceDesc1 = {Text = "[Leave]"},
   Event_61071_Desc = {
-    Text = "Onun adını durmadan çağırıyor, duygularından en azından bir kırıntıyı iletmeye çalışıyorsun.\nSeni duyup duymadığını bilmiyorsun. Mikrofondan gelen o hafif sesleri seçebilmek için kulak kesiliyorsun.\nBu, onun cevabı olabilir ya da belki de geçmişin durmaksızın dönen parçalarıdır.\nBir zamanlar birlikte paylaştığınız sevinçleri ve ağıtları yeniden yaşıyorsun."
+    Text = "Onun adını çağırmaya devam ediyorsunuz, duygularınızdan bir kırıntı bile iletmeye çalışıyorsunuz.\nSizi duyup duymadığını bilmiyorsunuz. Mikrofondan gelen belli belirsiz sesleri seçmeye çabalıyorsunuz.\nOnun yanıtı olabilir ya da belki de geçmişin parçaları sonsuza dek tekrarlanıyor.\nBirlikte paylaştığınız sevinçleri ve hüzünleri yeniden yaşıyorsunuz."
   },
   Event_61071_Name = {
     Text = "Özlemin Yankısı"
   },
   Event_61072_ChoiceDesc1 = {Text = "[Leave]"},
   Event_61072_Desc = {
-    Text = "Belki de gerçek dünya bu karanlıktır. Ona katılmakta ne sakınca var?\nKaranlığı bütünüyle kucaklıyorsun ve o artık seni reddetmiyor. Rahatça nefes alabiliyorsun.\nBir sonraki saniye yüzeye dönüyorsun. Belki aşağıda bir şeyler kalıyor, ama artık önemi yok."
+    Text = "Belki de bu karanlık gerçek dünyadır. Ona katılmanın nesi yanlış?\nKaranlığı tamamen kucaklıyorsun ve o artık seni reddetmiyor. Özgürce nefes alabiliyorsun.\nBir sonraki saniye yüzeye dönüyorsun. Belki yeraltında bir şeyler kalmıştır, ama artık önemi yok."
   },
   Event_61072_Name = {
     Text = "Yerin Altına Batış"
@@ -8139,7 +9420,7 @@ local Text_Event = readonly({
     Text = "[Keep Running] 25 Kara Mühür al"
   },
   Event_61073_Desc = {
-    Text = "Kaybolmuş durumdasın ve yalnızca delicesine koşabiliyorsun; düşünmeye vaktin yok.\nAniden göğsünde bir boşluk hissediyorsun.\nAşağı baktığında, kalbinin olması gereken yerde anahtar biçimli bir ışık görüyorsun.\nIşık giderek parlaklaşıyor, tüm bedenine yayılıyor.\nKendinin bir yıldıza dönüştüğünü görüyorsun.\nBirden, belki de bunun her zaman senin görevin olduğunu fark ediyorsun."
+    Text = "Kaybolmuş durumdasın ve çılgınca koşmaktan başka çaren yok, düşünmeye zamanın bile yok.\nAniden göğsünde bir boşluk hissediyorsun.\nAşağı baktığında, kalbinin olması gereken yerde anahtar şeklinde bir ışık görüyorsun.\nIşık giderek parlaklaşıyor, tüm bedenine yayılıyor.\nKendinin bir yıldıza dönüştüğünü görüyorsun.\nBirden anlıyorsun ki belki de görevin hep buymuş."
   },
   Event_61073_Name = {Text = "Gözle"},
   Event_61074_ChoiceDesc1 = {
@@ -8149,10 +9430,10 @@ local Text_Event = readonly({
     Text = "[Observe Carefully] [(Skill.Arg1)] Semptomunu geliştir ve Yakarışı kazıma ile değiştir.(Kullanım: 2/2)"
   },
   Event_61074_Desc = {
-    Text = "\"Hey... bekle! Neler oluyor...\"\n\"Prova.\"\nAdam ifadesiz bir yüzle sana bakıyor.\n\"Müzikle Uyandıran bağlantısını sürdürmek yeni bir deney. Orkestranın kalitesini güvenceye almak, kusursuz bir icrayı güvenceye alır.\"\nŞef çubuğunu zarifçe kaldırıyor, başlangıcı işaret ederek.\n\"Çal, Koruyucu. Bana neler yapabildiğini göster.\""
+    Text = "\"Hey... dur! Neler oluyor...\"\n\"Prova.\"\nAdam sana ifadesiz bir şekilde bakıyor.\n\"Uyandırıcı bağlantısını sürdürmek için müzik kullanmak yeni bir deney. Orkestranın kalitesini sağlamak, mükemmel bir performans sağlar.\"\nBatonunu zarif bir şekilde kaldırarak başlangıcı işaret ediyor.\n\"Çal, Koruyucu. Bana neler yapabildiğini göster.\""
   },
   Event_61074_Name = {
-    Text = "İblis Kondüktör"
+    Text = "İblis Şef"
   },
   Event_61075_ChoiceDesc1 = {
     Text = "[Ready for Battle] 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
@@ -8161,16 +9442,18 @@ local Text_Event = readonly({
     Text = "Niyeti ne olursa olsun, seni Komite’nin infazcılarından kurtardı. Sana zarar vermek isteseydi, yardım etmezdi. Kendini toparlayıp en kötüsüne hazırlanırsın."
   },
   Event_61075_Name = {
-    Text = "İblis Kondüktör"
+    Text = "İblis Şef"
   },
   Event_65400_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65400_Desc = {
     Text = "Bir aracı, dışarıdan gelecek kurtuluş vaatlerini iletti; kurtarma ekibi dağa ulaşmaya çalışırken umut yeniden alevlendi."
   },
-  Event_65400_Name = {Text = "Kavşak"},
+  Event_65400_Name = {
+    Text = "Temas Noktası"
+  },
   Event_65401_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65401_Desc = {
-    Text = "Keşif ekibinin hiçbir üyesi Karlı Dağ’dan sağ çıkamadı. Felaket karşısında her zaman kendini seçiyorsun ve sıradan insanların hayatlarının senin için hiçbir anlamı yok. İnsanlığın Işığını terk ettin ve sağ salim sona ulaştın.\nKurtarma ekibi sana karmaşık duygularla baktı, ama sen aldırış etmeden kar fırtınasının içine yürüdün. Belki gece yarısı, kayıtsızlığın yüzünden ölenlerin ruhları yatağının etrafında toplanıp sessizce seni izleyecek."
+    Text = "Keşif ekibi üyelerinden hiçbiri kar dağından çıkamadı. Felaket karşısında her zaman kendinizi seçtiniz ve sıradan insanların hayatları sizin için hiçbir anlam ifade etmedi. İnsanlığınızı terk ettiniz ve sona güvenle ulaştınız.\nKurtarma ekibi size karmaşık duygularla baktı, ama siz hiç etkilenmediniz ve kar fırtınasına yürüdünüz. Belki gece yarısı, kayıtsızlığınız yüzünden hayatını kaybeden ruhlar yatağınızın etrafında toplanıp sessizce sizi izleyecekler."
   },
   Event_65401_Name = {
     Text = "Güvenli Tahliye Noktası"
@@ -8196,7 +9479,9 @@ local Text_Event = readonly({
   Event_65403_Desc = {
     Text = "Kar fırtınasında bata çıka ilerler, uzaktaki acil irtibat noktasının titrek ışıklarını takip edersin.\n○ Nihayet, sayısız duadan sonra, umudu barındıran küçük kulübeyi görürsün."
   },
-  Event_65403_Name = {Text = "Kavşak"},
+  Event_65403_Name = {
+    Text = "Temas Noktası"
+  },
   Event_65403_Tips3 = {
     Text = "Keşif Üyesi Sayısı Çok Az"
   },
@@ -8204,7 +9489,9 @@ local Text_Event = readonly({
   Event_65404_Desc = {
     Text = "Bağlantı görevlisinden depo şifresini aldın ve Herkes için iki günlük Envanter buldun. En azından karlı dağda açlıktan ya da soğuktan ölmeyeceksiniz."
   },
-  Event_65404_Name = {Text = "Kavşak"},
+  Event_65404_Name = {
+    Text = "Temas Noktası"
+  },
   Event_65415_ChoiceDesc1 = {Text = "[Confirm]"},
   Event_65415_Desc = {
     Text = "Karlı Dağ, \"yemeğini\" bir anda tamamladı; iki kişi sonsuza dek dipsiz yarıklarda kayboldu ve hiçbiriniz bunu fark etmediniz."
@@ -8232,17 +9519,19 @@ local Text_Event = readonly({
   Event_65468_Desc = {
     Text = "Ekibin hareket kabiliyetini güvenceye almak için çırpınanları geride bırakıp onları Yalıtılmış bir kulübeye terk ettin. Bu, geriye kalanların hayatta kalma oranını artırabilir, ama onların kin dolu bakışlarıyla yüzleşirken gerçekten hiçbir şey hissetmiyor musun?"
   },
-  Event_65468_Name = {Text = "Kavşak"},
+  Event_65468_Name = {
+    Text = "Temas Noktası"
+  },
   Event_65483_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65483_Desc = {
-    Text = "Bazı insanları kurtardın, ama karlı dağda daha fazlası kaldı. En azından elinden geleni yaptın.\nKurtarma ekibi, çabalarının sonra takdir edileceğini söyledi. Onlara el sallayıp kar fırtınasının içine geri yürüdün."
+    Text = "Bazı insanları kurtardınız, ama daha fazlası kar dağında kaldı. En azından elinizden gelenin en iyisini yaptınız.\nKurtarma ekibi çabalarınızın daha sonra takdir edileceğini söyledi. Elinizi salladınız ve kar fırtınasına geri yürüdünüz."
   },
   Event_65483_Name = {
     Text = "Güvenli Tahliye Noktası"
   },
   Event_65484_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65484_Desc = {
-    Text = "Tüm odağını karlı dağdan kaçmaya verdin, en verimli yolu seçtin. Son hayatta kalanın gözünde bir iblis gibi görünebilirsin.\nKurtarıcılar, katkılarının yakında onurlandırılacağını söyledi. Sen onları elinle savuşturup kar fırtınasının içine yürüdün."
+    Text = "Yalnızca kar dağından kaçmaya odaklandınız, en verimli yolu seçtiniz. Hayatta kalan son kişinin gözünde bir iblis gibi görünmüş olabilirsiniz.\nKurtarma ekibi katkılarınızın yakında onurlandırılacağını belirtti. Elinizi salladınız ve kar fırtınasına yürüdünüz."
   },
   Event_65484_Name = {
     Text = "Güvenli Tahliye Noktası"
@@ -8256,14 +9545,14 @@ local Text_Event = readonly({
   },
   Event_65486_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65486_Desc = {
-    Text = "İnsanların hayatını gerçekten önemsiyorsun. Çoğunu sen kurtardın, gözyaşları içinde sana teşekkür edip durdular, koruman için minnet duydular.\nKurtarıcılar, olağanüstü katkının yakında takdir edileceğine dair ciddi bir söz verdiler. Sen gülümsedin, el salladın ve kar fırtınasının içine yürüdün."
+    Text = "İnsanların hayatlarını gerçekten önemsiyorsunuz. Çoğu sizin tarafınızdan kurtarıldı ve korumanız için ağlayarak size durmaksızın teşekkür ettiler.\nKurtarma ekibi olağanüstü katkınızın yakında takdir edileceğini ciddiyetle söz verdi. Gülümsediniz, elinizi salladınız ve kar fırtınasına yürüdünüz."
   },
   Event_65486_Name = {
     Text = "Güvenli Tahliye Noktası"
   },
   Event_65487_ChoiceDesc1 = {Text = "[Leave]"},
   Event_65487_Desc = {
-    Text = "Sürekli şekil değiştiren felakete karşı savaştın ve insanları Ölümün Eşiği’nden geri çektin. Çabaların sayesinde trajik son biraz olsun saptı.\nKurtarma ekibi, paha biçilmez katkını ağırbaşlılıkla kabul etti ve onurlandırılacağını ilan etti. Sen gülümsedin, el salladın ve yeniden kar fırtınasının içine yürüdün."
+    Text = "Sürekli değişen felaketle savaştınız ve insanları ölümün eşiğinden geri çektiniz. Çabalarınız sayesinde trajik son bir nebze değişti.\nKurtarma ekibi paha biçilmez katkınızı ciddiyetle takdir etti ve ödüllendirileceğinizi duyurdu. Gülümsediniz, elinizi salladınız ve kar fırtınasına geri yürüdünüz."
   },
   Event_65487_Name = {
     Text = "Güvenli Tahliye Noktası"
@@ -8290,7 +9579,7 @@ local Text_Event = readonly({
     Text = "[Leave] 3 Yakarış arasından 1’ini Oyarak Kazı"
   },
   Event_6818_Desc = {
-    Text = "Piyano sesi aniden kulaklarına ulaşıyor. Eterik yeşil parmaklar tuşların üzerinde dans ediyor, akıp giden bir dere kadar zarif bir melodi yaratıyor.\n“Sevgili dostum, benimle bir düete katılmak ister misin?”\nEller konuşmuyor; müzik aracılığıyla sana soruyorlar."
+    Text = "Piyano sesi aniden kulaklarına ulaşıyor. Eterik yeşil parmaklar tuşların üzerinde dans ediyor, akıp giden bir dere kadar zarif bir melodi yaratıyor.\n \"Sevgili dostum, benimle bir düete katılmak ister misin?\"\nEller konuşmuyor; müzik aracılığıyla sana soruyorlar."
   },
   Event_6818_Name = {
     Text = "Arp'ın Hayaleti"
@@ -8333,7 +9622,7 @@ local Text_Event = readonly({
   },
   Event_6823_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6823_Desc = {
-    Text = "Kâğıttaki bulanık yazıyı çözmek için kendini zorluyorsun. Sözcükler bükülüyor ve sonra bambaşka bir şeyi açığa çıkarıyor.\n“@2Sanırım gazetede haberi görmüşsündür.\nEvet, baban seni veraset sıralamasından çıkardı... Biz @2 istememiştik\nŞeytan, şeytan...\nBay Herbert’le derhal görüşmeyi kes, yoksa mali desteğini keseceğim...”"
+    Text = "Kâğıttaki bulanık yazıyı çözmek için kendini zorluyorsun. Sözcükler bükülüyor ve sonra bambaşka bir şeyi açığa çıkarıyor.\n \"@2Sanırım gazetede haberi görmüşsündür.\nEvet, baban seni veraset sıralamasından çıkardı... Biz @2 istememiştik\nŞeytan, şeytan...\nBay Herbert’le derhal görüşmeyi kes, yoksa mali desteğini keseceğim...\""
   },
   Event_6823_Name = {
     Text = "Yazıyla Buluşma"
@@ -8430,7 +9719,7 @@ local Text_Event = readonly({
     Text = "Tren Araması"
   },
   Event_6833_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] 3 Komut Kartı’ndan 1’ine [(EnchantConfig.Arg1)] Yakarı’nı kazır."
+    Text = "[Fotoğrafı Al] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı."
   },
   Event_6833_ChoiceDesc2 = {
     Text = "[Check Film] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Yakarışı değiştir.(Kullanım: 2/2)"
@@ -8811,7 +10100,7 @@ local Text_Event = readonly({
   },
   Event_6874_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6874_Desc = {
-    Text = "Çok geçmeden, bağlar aniden gevşedi ve sendelemeni sağladı.\nSessiz ipliklere dönüp baktın—“Kum saatini rahatsız etme” sözü, belki de Alan’da da geçerlidir."
+    Text = "Çok geçmeden, bağlar aniden gevşedi ve sendelemeni sağladı.\nSessiz ipliklere dönüp baktın—\"Kum saatini rahatsız etme\" sözü, belki de Alan’da da geçerlidir."
   },
   Event_6874_Name = {
     Text = "Saplanmış"
@@ -8896,7 +10185,7 @@ local Text_Event = readonly({
     Text = "Kutuya kahkaha dolar ve sıcak parıltı söndüğünde, üzerinde üç çöp adamın olduğu bir kart görürsün: sen, gümüş saçlı Ramona ve sarı saçlı Ogier. Yanında şu satır yazılıdır:\n\"Hepinize teşekkürler!\""
   },
   Event_6886_Name = {
-    Text = "İyi Niyetin Hediyesi"
+    Text = "Nezaket Hediyesi"
   },
   Event_6887_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6887_Desc = {
@@ -9255,7 +10544,7 @@ local Text_Event = readonly({
   },
   Event_6925_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6925_Desc = {
-    Text = "Gnosis fırtınası Tulu’yu kuşatıyor. Onunla göz göze gelirsin ve peş peşe Karanlık’a adım atarsınız."
+    Text = "Gnosis fırtınası Tulu’yu sarar. Onunla bakışlarını Borsa edip hemen ardından karanlığa adım atarsın."
   },
   Event_6925_Name = {
     Text = "Elçi'nin Sözü"
@@ -9268,10 +10557,10 @@ local Text_Event = readonly({
     Text = "Karanlığa düşersin.\nGörüş alanının kenarında, anahtar deliğini andıran bir yarıktan ince bir ışık sızar.\nGümüş Anahtar, seni Gizli Geçit’e yönlendiren hafif bir parıltı yayar."
   },
   Event_6926_Name = {
-    Text = "Tek Yönlü Geçit"
+    Text = "Tek Yönlü Yol"
   },
   Event_6927_ChoiceDesc1 = {
-    Text = "[Infect \"(Skill.Arg1)\", acquire Relic: \"(RelicConfig.Arg2)\"]"
+    Text = "[\"(Skill.Arg1)\" bulaştır, Kalıntı elde et: \"(RelicConfig.Arg2)\"]"
   },
   Event_6927_ChoiceDesc2 = {
     Text = "[Choose 1 out of 3 Command Cards to gain the Orison: \"(EnchantConfig.Arg1)\"]"
@@ -9292,7 +10581,7 @@ local Text_Event = readonly({
     Text = "[Disgust] 25 Kara Mühür al"
   },
   Event_6928_Desc = {
-    Text = "“Kalıntılarımı beğendin mi? Mümkünse, bedenimi benim için birleştirir misin?”\nAlçıdan yarım beden heykelin dudakları kıpırdadı ve sert, soğuk olması gereken dudaklarından ipek kadar yumuşak, narin bir ses süzüldü."
+    Text = "\"Kalıntılarımı beğendin mi? Mümkünse, bedenimi benim için birleştirir misin?\"\nAlçıdan yarım beden heykelin dudakları kıpırdadı ve sert, soğuk olması gereken dudaklarından ipek kadar yumuşak, narin bir ses süzüldü."
   },
   Event_6928_Name = {
     Text = "Patchwork Remains"
@@ -9304,14 +10593,14 @@ local Text_Event = readonly({
     Text = "[Tucked in the Chest] \"(RelicConfig.Arg2)\" adlı Kalıntıyı edin, fakat \"(Skill.Arg1)\" Semptomunu geliştir."
   },
   Event_6929_Desc = {
-    Text = "Bu bir İmdat Mektubu. Yazan kişi sakin kalmaya çalışıyor, ama arada titreyen harfler, kök salmış dehşetini ele veriyor.\n“Bu, beklentilerimin tamamen ötesinde. Biri bana ağır bir lanetin altında olduğumu söylese, yemin ederim inanırım.”\n“Bazıları deli olduğumu söylüyor. Yarı haklılar. Akıl sağlığımın uçurum kenarındayım.”\n“Ama onu gerçekten gördüm! Değişip kayboluyor; çoğalan siyah sümüksü kütle, tüm bedenimi sarmaya çalışıyor!”\n“Koştum! Yapabildiğim kadar hızlı koştum, ama bakış bir an bile üzerimden ayrılmadı. Beni bulacağını hissediyorum! O iğrenç siyah çamur yine kafatasıma sızacak. Bu mektubu kim alırsa, lütfen, beni kurtarın—”"
+    Text = "Bu bir İmdat Mektubu. Yazan kişi sakin kalmaya çalışıyor, ama arada titreyen harfler, kök salmış dehşetini ele veriyor.\n \"Bu, beklentilerimin tamamen ötesinde. Biri bana ağır bir lanetin altında olduğumu söylese, yemin ederim inanırım.\"\n \"Bazıları deli olduğumu söylüyor. Yarı haklılar. Akıl sağlığımın uçurum kenarındayım.\"\n \"Ama onu gerçekten gördüm! Değişip kayboluyor; çoğalan siyah sümüksü kütle, tüm bedenimi sarmaya çalışıyor!\"\n \"Koştum! Yapabildiğim kadar hızlı koştum, ama bakış bir an bile üzerimden ayrılmadı. Beni bulacağını hissediyorum! O iğrenç siyah çamur yine kafatasıma sızacak. Bu mektubu kim alırsa, lütfen, beni kurtarın—\""
   },
   Event_6929_Name = {
     Text = "Distress Letter"
   },
   Event_6930_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6930_Desc = {
-    Text = "“Sakin ol,” Ramona başına hafifçe vurur, “sadece geçmişin parçaları. Kim bıraktıysa bu boyutsal geçide, bilmiyorum.”\nGerçekten de, havada nostaljik bir koku var."
+    Text = "\"Sakin ol,\" Ramona başına hafifçe vurur, \"sadece geçmişin parçaları. Kim bıraktıysa bu boyutsal geçide, bilmiyorum.\"\nGerçekten de, havada nostaljik bir koku var."
   },
   Event_6930_Name = {
     Text = "Acil Mektup"
@@ -9348,7 +10637,7 @@ local Text_Event = readonly({
   },
   Event_6933_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6933_Desc = {
-    Text = "Yalnız ay gökyüzünde yüksekte asılı duruyor, yine de onun duasını—çürümüşlüğün fısıltılarını andıran tuhaf bir ilahiyi—apaçık işitebiliyorsun.\nDua kesiliyor ve sen tam ayrılmak üzereyken, arkanda beyaz bir hayalet beliriyor.\n“Kadere ve duaya tecavüz edenlere, hem lütuflar hem de ceza, vaat edildiği gibi gelecektir.”"
+    Text = "Yalnız ay gökyüzünde yüksekte asılı duruyor, yine de onun duasını—çürümüşlüğün fısıltılarını andıran tuhaf bir ilahiyi—apaçık işitebiliyorsun.\nDua kesiliyor ve sen tam ayrılmak üzereyken, arkanda beyaz bir hayalet beliriyor.\n \"Kadere ve duaya tecavüz edenlere, hem lütuflar hem de ceza, vaat edildiği gibi gelecektir.\""
   },
   Event_6933_Name = {
     Text = "Ay Gümüşü Kırığı"
@@ -9392,7 +10681,7 @@ local Text_Event = readonly({
   },
   Event_6939_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6939_Desc = {
-    Text = "Talebi kabul ettiniz ama ufak bir sorunla karşılaştınız.\n“O balmumu heykel nasıl görünüyor?”\n“Benim büstüm tabii ki, elbette bana benziyor.”\n“Ama...”\n“Yüzün çoktan tamamen çürüyüp gitti. Bilmiyor musun?”"
+    Text = "Talebi kabul ettiniz ama ufak bir sorunla karşılaştınız.\n \"O balmumu heykel nasıl görünüyor?\"\n \"Benim büstüm tabii ki, elbette bana benziyor.\"\n \"Ama...\"\n \"Yüzün çoktan tamamen çürüyüp gitti. Bilmiyor musun?\""
   },
   Event_6939_Name = {
     Text = "Diğer Yarım"
@@ -9450,7 +10739,7 @@ local Text_Event = readonly({
     Text = "[Pet It] %50 ihtimalle 50 Kara Mühür kazan, %50 ihtimalle hiçbir şey kazanma."
   },
   Event_6944_Desc = {
-    Text = "Bir kara kedi aniden yandaki bir ara sokaktan fırlayıp çıktı, sevgiyle ayaklarına dolandı. Uğursuz yeşil dikey gözbebekleri, “Beni kovalama, gel biraz benimle oyna,” dercesine ürpertici bir ışıkla parladı.\n“Onu zaten gördün. O hemen yanında—delilikle kirlenmiş olanlar, kudurmuş gölgeler... Anahatlarına doğrudan bakma.”"
+    Text = "Bir kara kedi aniden yandaki bir ara sokaktan fırlayıp çıktı, sevgiyle ayaklarına dolandı. Uğursuz yeşil dikey gözbebekleri, \"Beni kovalama, gel biraz benimle oyna,\" dercesine ürpertici bir ışıkla parladı.\n \"Onu zaten gördün. O hemen yanında—delilikle kirlenmiş olanlar, kudurmuş gölgeler... Anahatlarına doğrudan bakma.\""
   },
   Event_6944_Name = {
     Text = "Gece Perisi"
@@ -9469,7 +10758,7 @@ local Text_Event = readonly({
     Text = "[Check Camera] 50 Kara Mühür al"
   },
   Event_6946_Desc = {
-    Text = "Sanki iç organlardan bir parça sökülüyormuş gibi, kameranın içindeki film lime lime yırtıldı; içi boşaltılmış, kenara atılmış ve görmezden gelinmişti.\nKör edici bir beyaz parıltı, sokağın köşesine terk edilmiş kamerayı yana eğdi; deklanşörü görünmeyen bir güç tarafından çekildi.\n“Klik—”\nŞaşkın, donakalmış ifaden filmde sadakatle kaydedildi."
+    Text = "Sanki iç organlardan bir parça sökülüyormuş gibi, kameranın içindeki film lime lime yırtıldı; içi boşaltılmış, kenara atılmış ve görmezden gelinmişti.\nKör edici bir beyaz parıltı, sokağın köşesine terk edilmiş kamerayı yana eğdi; deklanşörü görünmeyen bir güç tarafından çekildi.\n \"Klik—\"\nŞaşkın, donakalmış ifaden filmde sadakatle kaydedildi."
   },
   Event_6946_Name = {
     Text = "Masumiyeti Kaydet"
@@ -9500,7 +10789,7 @@ local Text_Event = readonly({
     Text = "[Claim] Bir Gümüş Kalıntı Seç"
   },
   Event_6949_Desc = {
-    Text = "\nBu belki de “ben”im.\nZamanın gölgeleri arasından, boyutsal savunma duvarlarını aşarak, çatlak bir yarıktan “kendimle” yüz yüze geldim."
+    Text = "\nBu belki de \"ben\" im.\nZamanın gölgeleri arasından, boyutsal savunma duvarlarını aşarak, çatlak bir yarıktan \"kendimle\" yüz yüze geldim."
   },
   Event_6949_Name = {
     Text = "Ruh Rezonansı"
@@ -9618,14 +10907,14 @@ local Text_Event = readonly({
     Text = "[Observe Coldly]"
   },
   Event_6962_Desc = {
-    Text = "Çocuk sahnede duruyordu, solgun bir ışık yüzüne vuruyordu.\n“Ad-adanmıştır...”\nÇocuğun yüzü kızardı. Ağzını açtı ama tek bir ses çıkaramadı.\nAçık duran ağzı gitgide daha da büyüdü..."
+    Text = "Çocuk sahnede duruyordu, solgun bir ışık yüzüne vuruyordu.\n \"Ad-adanmıştır...\"\nÇocuğun yüzü kızardı. Ağzını açtı ama tek bir ses çıkaramadı.\nAçık duran ağzı gitgide daha da büyüdü..."
   },
   Event_6962_Name = {
     Text = "Son Perde III"
   },
   Event_6963_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6963_Desc = {
-    Text = "“Lanet olsun, lanet olsun!” Sanki bir düğmeye basmışsın gibi, kara kedi aniden vahşileşiyor, kolunu ısırmaya çalışıyor. Neyse ki tam zamanında geri çekiliyorsun, yalnızca ceketin bir parçasını kaybediyorsun. Kara kedi sokak köşesine fırlayıp kanalizasyonda kayboluyor."
+    Text = "\"Lanet olsun, lanet olsun!\" Sanki bir düğmeye basmışsın gibi, kara kedi aniden vahşileşiyor, kolunu ısırmaya çalışıyor. Neyse ki tam zamanında geri çekiliyorsun, yalnızca ceketin bir parçasını kaybediyorsun. Kara kedi sokak köşesine fırlayıp kanalizasyonda kayboluyor."
   },
   Event_6963_Name = {
     Text = "Gece Perisi"
@@ -9680,7 +10969,7 @@ local Text_Event = readonly({
   },
   Event_6970_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6970_Desc = {
-    Text = "Kâğıdın üst kısmına özenle “Mérimée” basılmıştır, hiçbir zaman bir Mason olmamıştır.\nAşırı şüphe iyiye işaret değildir, Koruyucu."
+    Text = "Kâğıdın üst kısmına özenle \"Mérimée\" basılmıştır, hiçbir zaman bir Mason olmamıştır.\nAşırı şüphe iyiye işaret değildir, Koruyucu."
   },
   Event_6970_Name = {Text = "Daktilo"},
   Event_6971_ChoiceDesc1 = {
@@ -9758,7 +11047,7 @@ local Text_Event = readonly({
   },
   Event_6980_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6980_Desc = {
-    Text = "『Sen Lily'nin 'annesisin', ama onu yalnızca araştırma ve savaş için bir araç olarak kullanıyorsun,』 diye karşılık verirsin. 『Bir çocuk annesine itaat edebilir, ama sen Lily'nin 'annesi' olmamalısın.』"
+    Text = "'Sen Lily'nin 'annesisin', ama onu yalnızca araştırma ve savaş için bir araç olarak kullanıyorsun,' diye karşılık verirsin. 'Bir çocuk annesine itaat edebilir, ama sen Lily'nin 'annesi' olmamalısın.'"
   },
   Event_6980_Name = {
     Text = "Onun Seçimi"
@@ -9835,14 +11124,16 @@ local Text_Event = readonly({
     Text = "[Pull Away] 25 Kara Mühür al"
   },
   Event_6985_Desc = {
-    Text = "Bordo penceresinden deniz yüzeyi kaybolmuş.\nCam, solgun yüzünü yansıtırken, gözbebeğinde “sen” tekrar borda penceresine bakarsın.\nGerçeklik ve Gizli Diyar üst üste biner, iç içe geçer ve sonunda karmaşık bir sarmala bükülür."
+    Text = "Bordo penceresinden deniz yüzeyi kaybolmuş.\nCam, solgun yüzünü yansıtırken, gözbebeğinde \"sen\" tekrar borda penceresine bakarsın.\nGerçeklik ve Gizli Diyar üst üste biner, iç içe geçer ve sonunda karmaşık bir sarmala bükülür."
   },
   Event_6985_Name = {Text = "Uçurum"},
   Event_6986_ChoiceDesc1 = {Text = "[Leave]"},
   Event_6986_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_6986_Name = {Text = "Kavşak"},
+  Event_6986_Name = {
+    Text = "Temas Noktası"
+  },
   Event_6987_ChoiceDesc1 = {Text = "[Agree]"},
   Event_6987_ChoiceDesc2 = {Text = "[Disagree]"},
   Event_6987_ChoiceDesc3 = {
@@ -10019,7 +11310,7 @@ local Text_Event = readonly({
   },
   Event_7002_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7002_Desc = {
-    Text = "Korku bazen somut bir şeyden kaynaklanmaz.\n“Cehennem Köpeği” nereye gitse ardında kırmızı damlalar bırakır, senin siluetini yansıtır."
+    Text = "Korku bazen somut bir şeyden kaynaklanmaz.\n \"Cehennem Köpeği\" nereye gitse ardında kırmızı damlalar bırakır, senin siluetini yansıtır."
   },
   Event_7002_Name = {
     Text = "Biçimsiz Yansıma"
@@ -10159,7 +11450,7 @@ local Text_Event = readonly({
   },
   Event_7019_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7019_Desc = {
-    Text = "“Merak etme, sadece açgözlü misafire ufak bir cezalandırma verdim. Ne yapayım—bira sevmiyorum~”"
+    Text = "\"Merak etme, sadece açgözlü misafire ufak bir cezalandırma verdim. Ne yapayım—bira sevmiyorum~\""
   },
   Event_7019_Name = {
     Text = "Hafıza Kırık Parçası: Bira"
@@ -10325,7 +11616,7 @@ local Text_Event = readonly({
     Text = "[Would Love to Hear More]"
   },
   Event_7037_Desc = {
-    Text = "“Affedersiniz, lütfen bekleyin. Ciddi ve telaşlı görünüyorsunuz; belli ki bir tür açmazın içine düşmüş olmalısınız.\nNe var ki insan, içinde bulunduğu çıkmaz yüzünden ne genel bakışını ne de sükûnetini yitirmemelidir.\nMesela ben, son birkaç gündür Kerberos efsanesiyle mevcut durum arasındaki pek çok tutarsızlığı ciddiyetle düşünüp duruyorum.”"
+    Text = "\"Affedersiniz, lütfen bekleyin. Ciddi ve telaşlı görünüyorsunuz; belli ki bir tür açmazın içine düşmüş olmalısınız.\nNe var ki insan, içinde bulunduğu çıkmaz yüzünden ne genel bakışını ne de sükûnetini yitirmemelidir.\nMesela ben, son birkaç gündür Kerberos efsanesiyle mevcut durum arasındaki pek çok tutarsızlığı ciddiyetle düşünüp duruyorum.\""
   },
   Event_7037_Name = {
     Text = "Garip Yol Arkadaşı II"
@@ -10337,7 +11628,7 @@ local Text_Event = readonly({
     Text = "[Decline Kindly]"
   },
   Event_7038_Desc = {
-    Text = "Çocuk pencere pervazına oturmuş, sana bakıyor. Uzun zamandır seni Bekleyiş içindeydi.\n“Gösteri başarılı oldu, t-teşekkür ederim.”\n“Ben yakında gideceğim... Bu da senin için bir hediye.”\nÇocuk elini sana uzatır.\nGüzelce paketlenmiş bir hediye kutusu görürsün; içinden sızan kan, çocuğun elini boyamaktadır."
+    Text = "Çocuk pencere pervazına oturmuş, sana bakıyor. Uzun zamandır seni Bekleyiş içindeydi.\n \"Gösteri başarılı oldu, t-teşekkür ederim.\"\n \"Ben yakında gideceğim... Bu da senin için bir hediye.\"\nÇocuk elini sana uzatır.\nGüzelce paketlenmiş bir hediye kutusu görürsün; içinden sızan kan, çocuğun elini boyamaktadır."
   },
   Event_7038_Name = {
     Text = "Son Perde VI"
@@ -10440,7 +11731,9 @@ local Text_Event = readonly({
   Event_7049_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_7049_Name = {Text = "Kavşak"},
+  Event_7049_Name = {
+    Text = "Temas Noktası"
+  },
   Event_7050_ChoiceDesc1 = {
     Text = "[Handle Carefully] Maks. HP’yi Arg1 kadar artır"
   },
@@ -10568,7 +11861,7 @@ local Text_Event = readonly({
     Text = "[They're Searching for Something] Bir Kartı kopyala, ancak [(Skill.Arg1)] Semptomunu geliştir."
   },
   Event_7065_Desc = {
-    Text = "Işık Taşıyıcı Tarikatçıları neden Rye’da ortaya çıktı? Burada fazlasıyla sır var.\nCehennem Köpeği Cerberus, Francis, Rye Sanatoryumu’nun müdürü, Heykeltıraşlar Birliği, Işık Taşıyıcı Kilisesi...\nHepsini bu ıssız kasabaya çeken bir kaynak olmalı.\nDaktilo aniden siyah mürekkep tükürüyor, sanki senden bir şeyler yazmanı talep eder gibi."
+    Text = "Fener Kilisesi Müminleri neden Rye'da ortaya çıktı? Burada çok fazla gizem var.\nCehennem Köpeği Kerberos, Francis, Rye Sanatoryumu'nun müdürü, Heykeltıraşlar Birliği, Işık Taşıyıcılar Kilisesi...\nHepsini bu ıssız kasabaya getiren bir kaynak olmalı.\nDaktilo, sanki bir şeyler yazman için seni zorluyormuş gibi aniden siyah mürekkep püskürtüyor."
   },
   Event_7065_Name = {
     Text = "Gizem Girdisi"
@@ -10586,7 +11879,7 @@ local Text_Event = readonly({
     Text = "Son Perde V"
   },
   Event_7067_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] 3 Komut Kartı’ndan 1’ine [(EnchantConfig.Arg1)] Yakarı’nı kazır."
+    Text = "[Fotoğrafı Al] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı."
   },
   Event_7067_ChoiceDesc2 = {
     Text = "[Check Film] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Yakarışı değiştir.(Kullanım: 1/2)"
@@ -10643,7 +11936,7 @@ local Text_Event = readonly({
     Text = "Lanetli Özlem"
   },
   Event_7073_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] 3 Komut Kartı’ndan 1’ine [(EnchantConfig.Arg1)] Yakarı’nı kazır."
+    Text = "[Fotoğrafı Al] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı."
   },
   Event_7073_ChoiceDesc2 = {
     Text = "[Check Film] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Yakarışı değiştir.(Kullanım: 2/2)"
@@ -10658,7 +11951,7 @@ local Text_Event = readonly({
     Text = "[Leave] Azami CP’yi Arg1 kadar artır ve 25 Kara Mühür kazan."
   },
   Event_7074_Desc = {
-    Text = "Sesin uğuldayan rüzgâr tarafından yutuluyor.\n“Beni tanıman gerekmiyor,” tıslama gitgide berraklaşıyor, “Herbert, aradığın kişi Herbert. Bırak sahte düşten sert, soğuk gerçeğe düşsün.”\n“Sana lütfumu bahşedeceğim, sana en leziz olanı sunacağım...”"
+    Text = "Sesin uğuldayan rüzgâr tarafından yutuluyor.\n \"Beni tanıman gerekmiyor,\" tıslama gitgide berraklaşıyor, \"Herbert, aradığın kişi Herbert. Bırak sahte düşten sert, soğuk gerçeğe düşsün.\"\n \"Sana lütfumu bahşedeceğim, sana en leziz olanı sunacağım...\""
   },
   Event_7074_Name = {
     Text = "Garip Yol Arkadaşı VI"
@@ -10738,7 +12031,9 @@ local Text_Event = readonly({
   Event_7082_Desc = {
     Text = "Sevinci hissettin. Kederi hissettin. Şimdi seni boğan duyguların sana ait olmadığını fark ediyorsun.\nGözlerini kapatıp kulaklarını tıkarken, Gümüş Anahtar göz alıcı bir ışıkla parlar.\nHer şey yoluna girecek. Sonunda derin bir nefes alabilirsin."
   },
-  Event_7082_Name = {Text = "İhtiras"},
+  Event_7082_Name = {
+    Text = "Kıyı Artık Yok"
+  },
   Event_7083_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7083_Desc = {
     Text = "Hançer’i kuşanan, gece yarısı mezarlığında öten bir ölüm kuşunu andıran bir çığlık salıverir.\nSes anında yok olur, diğer iki Denizci de kaybolur... Meğer hepsi, Gizli Diyar’ın yansıttığı bir Düş’ten ibaretmiş."
@@ -10899,7 +12194,7 @@ local Text_Event = readonly({
     Text = "[Reject Request] 3 Yakarış arasından 1’ini Oyarak Kazı"
   },
   Event_7100_Desc = {
-    Text = "Zarif notalar parmak uçlarından çağlayan gibi dökülüyor.\nMahzun balmumu piyanist, penceresinin yanında tek başına oturuyor.\nBilinç kazandığından beri, balmumu müzesi onun tüm dünyası olmuş.\nFarklı bir şey duymayı arzuluyor, özellikle de... caz denen bir müzik türünü.\nSonunda, kulaklarından birini koparıp onu yanında götürmeni istiyor.\n“Dışarıdaki müziği duymama izin ver... cebine koyman yeter.”"
+    Text = "Zarif notalar parmak uçlarından çağlayan gibi dökülüyor.\nMahzun balmumu piyanist, penceresinin yanında tek başına oturuyor.\nBilinç kazandığından beri, balmumu müzesi onun tüm dünyası olmuş.\nFarklı bir şey duymayı arzuluyor, özellikle de... caz denen bir müzik türünü.\nSonunda, kulaklarından birini koparıp onu yanında götürmeni istiyor.\n \"Dışarıdaki müziği duymama izin ver... cebine koyman yeter.\""
   },
   Event_7100_Name = {Text = "Kulak Ver"},
   Event_7101_ChoiceDesc1 = {
@@ -10914,7 +12209,9 @@ local Text_Event = readonly({
   Event_7101_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_7101_Name = {Text = "Kavşak"},
+  Event_7101_Name = {
+    Text = "Temas Noktası"
+  },
   Event_7101_Tips3 = {
     Text = "Şu anda hiçbir Semptom göstermiyorsun."
   },
@@ -10981,20 +12278,14 @@ local Text_Event = readonly({
   },
   Event_7109_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7109_Desc = {
-    Text = "Yalnız ay gökyüzünde yüksekte asılı duruyor, yine de onun duasını—çürümüşlüğün fısıltılarını andıran tuhaf bir ilahiyi—apaçık işitebiliyorsun.\nDua kesiliyor ve sen tam ayrılmak üzereyken, arkanda beyaz bir hayalet beliriyor.\n“Kadere ve duaya tecavüz edenlere, hem lütuflar hem de ceza, vaat edildiği gibi gelecektir.”"
+    Text = "Yalnız ay gökyüzünde yüksekte asılı duruyor, yine de onun duasını—çürümüşlüğün fısıltılarını andıran tuhaf bir ilahiyi—apaçık işitebiliyorsun.\nDua kesiliyor ve sen tam ayrılmak üzereyken, arkanda beyaz bir hayalet beliriyor.\n \"Kadere ve duaya tecavüz edenlere, hem lütuflar hem de ceza, vaat edildiği gibi gelecektir.\""
   },
   Event_7109_Name = {
     Text = "Ay Gümüşü Kırığı"
   },
-  Event_7110_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_7110_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_7110_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_7110_ChoiceDesc1 = {Text = "[3]"},
+  Event_7110_ChoiceDesc2 = {Text = "[6]"},
+  Event_7110_ChoiceDesc3 = {Text = "[1]"},
   Event_7110_Desc = {
     Text = "Bugün şansın yerinde gibi görünüyor.\nZarlar titriyor ve heyecanlı bir uğultu yayıyor.\nBir sayı tahmin etmeye karar veriyorsun."
   },
@@ -11018,7 +12309,7 @@ local Text_Event = readonly({
     Text = "[Put Back in Drawer] 25 Kara Mühür al"
   },
   Event_7112_Desc = {
-    Text = "Masandaki çekmecenin sağ taraftaki ikinci gözünde, yapayalnız bir Gümüş Çekirdek yatıyor. Ona dokunduğunda, fırtınaların ulumasını, kar tanelerinin parçalanışını ve bir flütün ağlayışını işitirsin..."
+    Text = "Masanın sağ tarafındaki ikinci çekmecede tek başına bir Gümüş Çekirdek yatıyor. Ona dokunduğunda fırtınaların ulumasını, kar tanelerinin parçalanışını ve bir flütün feryadını işitiyorsun..."
   },
   Event_7112_Name = {
     Text = "Yalnız Gümüş Çekirdek"
@@ -11196,7 +12487,7 @@ local Text_Event = readonly({
   },
   Event_7130_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7130_Desc = {
-    Text = "Balmumu Heykeli onarmaya karar veriyorsun.\nEtrafta dağılmış bazı aletler var ve “Prusya Mavisi” adlı bir boya seçiyorsun.\nBir hastalık kadar mavi."
+    Text = "Balmumu Heykeli onarmaya karar veriyorsun.\nEtrafta dağılmış bazı aletler var ve \"Prusya Mavisi\" adlı bir boya seçiyorsun.\nBir hastalık kadar mavi."
   },
   Event_7130_Name = {
     Text = "Tamamlanmamış Balmumu Heykel"
@@ -11227,7 +12518,7 @@ local Text_Event = readonly({
   },
   Event_7134_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7134_Desc = {
-    Text = "O sakatlanmış bedenin solgun gözbebekleri yavaşça döndü, uzaklaşan siluetini izlerken belli belirsiz bir gülümseme açığa çıktı."
+    Text = "O parçalanmış bedendeki solgun gözbebekleri yavaşça döndü, uzaklaşan siluetini izleyerek yüzünde kederli bir gülümseme belirdi."
   },
   Event_7134_Name = {
     Text = "Patchwork Remains"
@@ -11242,7 +12533,7 @@ local Text_Event = readonly({
     Text = "[Run Away] 50 Kara Mühür al"
   },
   Event_7135_Desc = {
-    Text = "Birkaç balmumu heykel bloğu yolunu kapatıyor.\nEğri büğrü ve kaba görünüyorlar; Rogers’tan beklenen ustalığa hiç benzemiyorlar.\n“Emirler... efendinin emirleri...”"
+    Text = "Birkaç balmumu heykel bloğu yolunu kapatıyor.\nEğri büğrü ve kaba görünüyorlar; Rogers’tan beklenen ustalığa hiç benzemiyorlar.\n \"Emirler... efendinin emirleri...\""
   },
   Event_7135_Name = {Text = "Taslak"},
   Event_7136_ChoiceDesc1 = {Text = "[Leave]"},
@@ -11315,7 +12606,7 @@ local Text_Event = readonly({
     Text = "[Leave] Üç Gümüş Kalıntıdan birini elde et, fakat [(Skill.Arg1)] Semptomunu geliştir."
   },
   Event_7144_Desc = {
-    Text = "Kızın yüzü bu geceki ay ışığı kadar dingin. Sana karşılık vermez, ama elindeki pusulayı havaya kaldırır—titremektedir; sanki o küçük pusulayı kaldırmak bile tüm gücünü tüketmiştir."
+    Text = "Kızın yüzü bu geceki ay ışığı kadar dingin. Sana cevap vermiyor ama elindeki pusulayı havaya kaldırıyor—titriyor, sanki o küçük pusulayı kaldırmak tüm gücünü tüketmiş gibi."
   },
   Event_7144_Name = {
     Text = "Beyaz Elbiseli Kız"
@@ -11337,7 +12628,7 @@ local Text_Event = readonly({
   Event_7147_ChoiceDesc1 = {Text = "[Guide]"},
   Event_7147_ChoiceDesc2 = {Text = "[Leave]"},
   Event_7147_Desc = {
-    Text = "Birisi usulca kolunu çekiştiriyor.\nDaha önce gördüğün çocuk bu. Köşeye çömelmiş, sana hüzünlü bir ifadeyle bakıyor.\n“-Ş-şey, akademinin gösterisine katılmak istiyorum.\nAma sahneye giden yolu bulamıyorum.”"
+    Text = "Birisi usulca kolunu çekiştiriyor.\nDaha önce gördüğün çocuk bu. Köşeye çömelmiş, sana hüzünlü bir ifadeyle bakıyor.\n \"-Ş-şey, akademinin gösterisine katılmak istiyorum.\nAma sahneye giden yolu bulamıyorum.\""
   },
   Event_7147_Name = {
     Text = "Son Perde II"
@@ -11366,7 +12657,7 @@ local Text_Event = readonly({
     Text = "[How to Change Your Mindset?]"
   },
   Event_7150_Desc = {
-    Text = "Uzun saçlı bir adam yine yolunu kesiyor. Önceki deneyimden sonra, Ramona’nın İfadesi dostane olmaktan çok uzak.\n“Sakin ol, dostum,” adam ağır ağır konuşuyor. Sesi mıknatıs gibi çekici ve baştan çıkarıcı; sanki dar bir hava yolundan süzülüp gelen, tıslayan bir sürtünmeyle karışmış bir ses.\n“Bir süredir seni gözlemliyorum; ancak zihniyetini değiştirerek hedefine yaklaşabilirsin.”"
+    Text = "Uzun saçlı bir adam yine yolunu kesiyor. Önceki deneyimden sonra, Ramona’nın İfadesi dostane olmaktan çok uzak.\n \"Sakin ol, dostum,\" adam ağır ağır konuşuyor. Sesi mıknatıs gibi çekici ve baştan çıkarıcı; sanki dar bir hava yolundan süzülüp gelen, tıslayan bir sürtünmeyle karışmış bir ses.\n \"Bir süredir seni gözlemliyorum; ancak zihniyetini değiştirerek hedefine yaklaşabilirsin.\""
   },
   Event_7150_Name = {
     Text = "Garip Yol Arkadaşı III"
@@ -11448,7 +12739,7 @@ local Text_Event = readonly({
     Text = "[Sing Along] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Yakarışı değiştir.(Kullanım: 2/2)"
   },
   Event_7158_Desc = {
-    Text = "Uzak şarkı yıldız tozuna parçalandı:\n“Gece sokağındaki pis su birikintisini lanetliyorum, çürümüş çiçekler dökülen duvara tutunuyor, zincirler zihni çamura sürüklüyor. Sis varlığımı silmeden önce, alacakaranlık en derin @2’e batacak.”"
+    Text = "Uzak şarkı yıldız tozuna parçalandı:\n \"Gece sokağındaki pis su birikintisini lanetliyorum, çürümüş çiçekler dökülen duvara tutunuyor, zincirler zihni çamura sürüklüyor. Sis varlığımı silmeden önce, alacakaranlık en derin @2’e batacak.\""
   },
   Event_7158_Name = {
     Text = "Soluk Lanet"
@@ -11603,7 +12894,7 @@ local Text_Event = readonly({
     Text = "[Ask Who He Is]"
   },
   Event_7173_Desc = {
-    Text = "Loş ışıklarla aydınlanan bir vagona adım atıyorsun, içinde tekinsiz bir his kabarıyor.\nVagon bomboş; yolcular çoktan kaçmış, geride yavaşça dağılan dağınık canavar kalıntı bedenleri bırakmış.\nVagonun ortasında bir adam duruyor.\n“Kadere inanırım, ve aynı metroya binmemizi sağlayan şey de kaderdir.”"
+    Text = "Loş ışıklarla aydınlanan bir vagona adım atıyorsun, içinde tekinsiz bir his kabarıyor.\nVagon bomboş; yolcular çoktan kaçmış, geride yavaşça dağılan dağınık canavar kalıntı bedenleri bırakmış.\nVagonun ortasında bir adam duruyor.\n \"Kadere inanırım, ve aynı metroya binmemizi sağlayan şey de kaderdir.\""
   },
   Event_7173_Name = {
     Text = "Garip Yol Arkadaşı IV"
@@ -11653,7 +12944,7 @@ local Text_Event = readonly({
     Text = "[Refuse Request] 25 Kara Mühür al"
   },
   Event_7178_Desc = {
-    Text = "Çene, belli bir ritmi olan düzenli bir tınıyla çatırdıyor ve tam da bu sırada, yoldaşın biraz kriptografi biliyor.\nÇözülen metin şöyledir:\n“Merhaba, lütfen bana Dr.@2 deyin. Bir zamanlar koleksiyoner ve doğa bilimciydim…\n(Bu bölümde meslekler ve unvanlar üzerine uzun, geveze bir giriş yer alır.)\nKısacası, bana Diğer Yarım’ımı bulmamda yardım edebilir misiniz? Küçük bir üst çene kemiği parçası.\nBulunduğunda, özel hazinem kapılarını size açacak.”"
+    Text = "Çene, belli bir ritmi olan düzenli bir tınıyla çatırdıyor ve tam da bu sırada, yoldaşın biraz kriptografi biliyor.\nÇözülen metin şöyledir:\n \"Merhaba, lütfen bana Dr.@2 deyin. Bir zamanlar koleksiyoner ve doğa bilimciydim...\n(Bu bölümde meslekler ve unvanlar üzerine uzun, geveze bir giriş yer alır.)\nKısacası, bana Diğer Yarım’ımı bulmamda yardım edebilir misiniz? Küçük bir üst çene kemiği parçası.\nBulunduğunda, özel hazinem kapılarını size açacak.\""
   },
   Event_7178_Name = {
     Text = "Gıcırdama"
@@ -11756,10 +13047,10 @@ local Text_Event = readonly({
     Text = "[Open Gift] [Masum Dönüş Hediyesi] al"
   },
   Event_7187_Desc = {
-    Text = "Yanınızdan bir çocuğun gölgesi titreşerek geçer; bunun gerçek bir çocuk mu, yoksa Gizli Diyar’daki bir ruhun yansıtması mı olduğunu ayırt edemezsiniz. Ama—yere bırakılmış, üzerinde çocuksu bir yazıyla “Hediye” yazan kutuya bakarsınız."
+    Text = "Yanınızdan bir çocuğun gölgesi titreşerek geçer; bunun gerçek bir çocuk mu, yoksa Gizli Diyar’daki bir ruhun yansıtması mı olduğunu ayırt edemezsiniz. Ama—yere bırakılmış, üzerinde çocuksu bir yazıyla \"Hediye\" yazan kutuya bakarsınız."
   },
   Event_7187_Name = {
-    Text = "İyi Niyetin Hediyesi"
+    Text = "Nezaket Hediyesi"
   },
   Event_7188_ChoiceDesc1 = {
     Text = "[Call the Crow] 40 Kara Mühür al, [(Skill.Arg2)] becerisini geliştir ve seçim yapmaya devam et."
@@ -11800,7 +13091,7 @@ local Text_Event = readonly({
     Text = "[Leave] 50 Kara Mühür kazan, ancak [(Skill.Arg1)] Semptomunu geliştir"
   },
   Event_7192_Desc = {
-    Text = "\nOmzuna hafifçe vurdun.\nÇocuk arkasını döndü. Gözleri yoktu, yalnızca karanlık boşluklar vardı.\n“İyi akşamlar. Balmumu müzesine giden yolu arıyorum.”\nÇocuk ileriyi işaret etti. Arkasında, kırmızı bir parıltının tehlikeli biçimde sallandığını gördün.\nİçgüdülerin balmumu müzesinin tam orada olduğunu söyledi.\nKendine geldiğinde, çocuk çoktan gitmişti, geride yalnızca sokak lambasının düşürdüğü gölge kalmıştı."
+    Text = "\nOmzuna hafifçe vurdun.\nÇocuk arkasını döndü. Gözleri yoktu, yalnızca karanlık boşluklar vardı.\n \"İyi akşamlar. Balmumu müzesine giden yolu arıyorum.\"\nÇocuk ileriyi işaret etti. Arkasında, kırmızı bir parıltının tehlikeli biçimde sallandığını gördün.\nİçgüdülerin balmumu müzesinin tam orada olduğunu söyledi.\nKendine geldiğinde, çocuk çoktan gitmişti, geride yalnızca sokak lambasının düşürdüğü gölge kalmıştı."
   },
   Event_7192_Name = {
     Text = "Son Perde I"
@@ -12116,7 +13407,9 @@ local Text_Event = readonly({
   Event_7229_Desc = {
     Text = "\"Çok acı çekiyorum, çok acı...\"\n\"Neden ben? Neden buna katlanmak zorundayım?\"\n\"Merhametli Baba, ne yaptım ben?\"\nKeder, acı, öfke, çaresizlik... empatiyle boğulurken bu \"hastalar\"ın duyguları üzerine ağır bir yük gibi çöker. Göğsünü kavrarken nefes almakta zorlanırsın."
   },
-  Event_7229_Name = {Text = "İhtiras"},
+  Event_7229_Name = {
+    Text = "Kıyı Artık Yok"
+  },
   Event_7230_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7230_Desc = {
     Text = "Bakış, eti Delici bir şekilde aşar, öncünün retinasına damgasını vurur.\nHiç kimse kaçamaz, tıpkı hiç kimsenin@2"
@@ -12249,7 +13542,7 @@ local Text_Event = readonly({
   },
   Event_7245_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7245_Desc = {
-    Text = "“Pekâlâ, pekâlâ. O her zaman boyutlar arası yaratıklara meraklıydı. Bu Boyutsal Yarıklar arasında özgürce dolaşabilmek için epey çaba harcadım. Ah, sanırım bu 3.000 yıl önceydi.”"
+    Text = "\"Pekâlâ, pekâlâ. O her zaman boyutlar arası yaratıklara meraklıydı. Bu Boyutsal Yarıklar arasında özgürce dolaşabilmek için epey çaba harcadım. Ah, sanırım bu 3.000 yıl önceydi.\""
   },
   Event_7245_Name = {
     Text = "İpucu Süresi"
@@ -12265,7 +13558,7 @@ local Text_Event = readonly({
     Text = "[Leave] Bir Komut Kartı İmha Et ve 25 Kara Mühür kazan."
   },
   Event_7247_Desc = {
-    Text = "“Kaybolmuşlara yol gösteren iyi yürekli bir yabancı,” diye sırıttı, “Hafif seyahat et. Kerberos bekler.”\nElindeki cihaz aniden titreşti."
+    Text = "\"Kaybolmuşlara yol gösteren iyi yürekli bir yabancı,\" diye sırıttı, \"Hafif seyahat et. Kerberos bekler.\"\nElindeki cihaz aniden titreşti."
   },
   Event_7247_Name = {
     Text = "Garip Yol Arkadaşı III"
@@ -12277,7 +13570,7 @@ local Text_Event = readonly({
     Text = "[Lie Down] 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
   },
   Event_7248_Desc = {
-    Text = "“Bataklıkla karşılaştığında, sakın çırpınma.”\nBu hayatta kalma kuralını aklında tutarak, Paskalya Adası heykeli gibi kıpırtısız durursun.\nBeş dakika, on dakika, bir saat... siyah çamur sonunda sabrını yitirir ve ayaklarının altından çekilip gider."
+    Text = "\"Bataklıkla karşılaştığında, sakın çırpınma.\"\nBu hayatta kalma kuralını aklında tutarak, Paskalya Adası heykeli gibi kıpırtısız durursun.\nBeş dakika, on dakika, bir saat... siyah çamur sonunda sabrını yitirir ve ayaklarının altından çekilip gider."
   },
   Event_7248_Name = {
     Text = "Kasvet Bataklığı"
@@ -12374,7 +13667,7 @@ local Text_Event = readonly({
     Text = "[Leave] [(Skill.Arg1)] Semptomunu Geliştir"
   },
   Event_7257_Desc = {
-    Text = "\n“Hayır, bu doğru değil. Hamamböcekleriyle kıyaslayınca, en azından sizin tüylü bedenleriniz var.\nKimse tüylü bir bedene karşı koyamaz.”\nFareler kendi aralarında fısıldaştı ve sonunda senin fikrine katıldılar.\n“Gerçi o kadar da çok tüy yok ya.”\nİltifat edilmek her zaman hoştur. Ayrılmadan önce, fareler sana küçük bir hediye verdi"
+    Text = "\n \"Hayır, bu doğru değil. Hamamböcekleriyle kıyaslayınca, en azından sizin tüylü bedenleriniz var.\nKimse tüylü bir bedene karşı koyamaz.\"\nFareler kendi aralarında fısıldaştı ve sonunda senin fikrine katıldılar.\n \"Gerçi o kadar da çok tüy yok ya.\"\nİltifat edilmek her zaman hoştur. Ayrılmadan önce, fareler sana küçük bir hediye verdi"
   },
   Event_7257_Name = {Text = "Veba"},
   Event_7258_ChoiceDesc1 = {Text = "[Leave]"},
@@ -12427,7 +13720,7 @@ local Text_Event = readonly({
   },
   Event_7264_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7264_Desc = {
-    Text = "“Miyav, miyav miyav, miyav miyav miyav...”\nSesini zorluyor, kendini zayıf ve zararsız göstermeye çalışıyordun.\n“Miyav! Miyav miyav! Miyav miyav miyav!”\nKedi sürüsü, iyi niyetini kabul etmişe benziyordu; neşeli miyavlamalarla karşılık verdiler. Çığlıkların gece gündüz durmaksızın yankılandı, ayı bile korkutup bulutların ardına saklanmaya zorladı."
+    Text = "\"Miyav, miyav miyav, miyav miyav miyav...\"\nSesini zorluyor, kendini zayıf ve zararsız göstermeye çalışıyordun.\n \"Miyav! Miyav miyav! Miyav miyav miyav!\"\nKedi sürüsü, iyi niyetini kabul etmişe benziyordu; neşeli miyavlamalarla karşılık verdiler. Çığlıkların gece gündüz durmaksızın yankılandı, ayı bile korkutup bulutların ardına saklanmaya zorladı."
   },
   Event_7264_Name = {
     Text = "Kediler Şehri"
@@ -12502,7 +13795,7 @@ local Text_Event = readonly({
     Text = "[Sing Along] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Yakarışı değiştir.(Kullanım: 1/2)"
   },
   Event_7272_Desc = {
-    Text = "Uzak şarkı yıldız tozuna parçalanır:\n“Gece sokağındaki pis su birikintisini lanetliyorum, dökülen duvara tutunan çürümüş çiçekleri, çamura gömülürken beyni saran zincirleri. Sis varlığımı silmeden önce, alacakaranlık en derin @3’e çökecek.”"
+    Text = "Uzak şarkı yıldız tozuna parçalanır:\n \"Gece sokağındaki pis su birikintisini lanetliyorum, dökülen duvara tutunan çürümüş çiçekleri, çamura gömülürken beyni saran zincirleri. Sis varlığımı silmeden önce, alacakaranlık en derin @3’e çökecek.\""
   },
   Event_7272_Name = {
     Text = "Soluk Lanet"
@@ -12511,7 +13804,7 @@ local Text_Event = readonly({
     Text = "[Chase the Song] 3 Komut Kartından 1’ine [(EnchantConfig.Arg1)] Yakarışını kazı."
   },
   Event_7273_Desc = {
-    Text = "Uzak şarkı yıldız tozuna parçalanır:\n“Gece sokağındaki pis su birikintisini lanetliyorum, çürümüş çiçekler dökülen duvara tutunuyor, zincirler çamura gömülen beyni sarıp sarmalıyor. Sis varlığımı silmeden önce, alacakaranlık en derin @4’e batacak.”"
+    Text = "Uzak şarkı yıldız tozuna parçalanır:\n \"Gece sokağındaki pis su birikintisini lanetliyorum, çürümüş çiçekler dökülen duvara tutunuyor, zincirler çamura gömülen beyni sarıp sarmalıyor. Sis varlığımı silmeden önce, alacakaranlık en derin @4’e batacak.\""
   },
   Event_7273_Name = {
     Text = "Soluk Lanet"
@@ -12651,9 +13944,11 @@ local Text_Event = readonly({
   },
   Event_7289_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7289_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_7289_Name = {Text = "Kavşak"},
+  Event_7289_Name = {
+    Text = "Temas Noktası"
+  },
   Event_7290_ChoiceDesc1 = {
     Text = "[Stay Here] Gümüş Kalıntı [(RelicConfig.Arg1)]yı elde et"
   },
@@ -12689,7 +13984,9 @@ local Text_Event = readonly({
   Event_7293_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_7293_Name = {Text = "Kavşak"},
+  Event_7293_Name = {
+    Text = "Temas Noktası"
+  },
   Event_7294_ChoiceDesc1 = {
     Text = "[Feel Fear] Altın Kalıntı \"(RelicConfig.Arg1)\"yı elde et, fakat \"(Skill.Arg2)\" geliştir."
   },
@@ -12964,7 +14261,9 @@ local Text_Event = readonly({
   Event_7323_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_7323_Name = {Text = "Kavşak"},
+  Event_7323_Name = {
+    Text = "Temas Noktası"
+  },
   Event_7324_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7324_Desc = {
     Text = "Önemli fiziksel kanıtlar özenle muhafaza edilmeli ve araştırma ile analiz için tarih bölümüne teslim edilmelidir."
@@ -13066,7 +14365,7 @@ local Text_Event = readonly({
   Event_7335_Name = {
     Text = "Kalan Sıcaklık"
   },
-  Event_7336_ChoiceDesc1 = {Text = "[Chase]"},
+  Event_7336_ChoiceDesc1 = {Text = "[Chase It]"},
   Event_7336_Desc = {
     Text = "Duvarı dikkatle aradın ve sonunda çalıların ardında gizli bir lağım girişi keşfettin. Lağımdan sürünerek geçtin, fakat canavar çoktan kaçmıştı."
   },
@@ -13347,7 +14646,7 @@ local Text_Event = readonly({
   },
   Event_7370_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7370_Desc = {
-    Text = "\n“Hayır, bu doğru değil. Hamamböcekleriyle kıyaslayınca, en azından sizin tüylü bedenleriniz var.\nKimse tüylü bir bedene karşı koyamaz.”\nFareler kendi aralarında fısıldaştı ve sonunda senin fikrine katıldılar.\n“Gerçi o kadar da çok tüy yok ya.”\nİltifat edilmek her zaman hoştur. Ayrılmadan önce, fareler sana küçük bir hediye verdi"
+    Text = "\n \"Hayır, bu doğru değil. Hamamböcekleriyle kıyaslayınca, en azından sizin tüylü bedenleriniz var.\nKimse tüylü bir bedene karşı koyamaz.\"\nFareler kendi aralarında fısıldaştı ve sonunda senin fikrine katıldılar.\n \"Gerçi o kadar da çok tüy yok ya.\"\nİltifat edilmek her zaman hoştur. Ayrılmadan önce, fareler sana küçük bir hediye verdi"
   },
   Event_7370_Name = {Text = "Veba"},
   Event_7371_ChoiceDesc1 = {Text = "[Leave]"},
@@ -13461,7 +14760,7 @@ local Text_Event = readonly({
     Text = "[Leave] Arg1 Kara Mühür al"
   },
   Event_7382_Desc = {
-    Text = "Yeni bir Daktilo.\nKendine özgü bir tuş takımına sahip; bir mikroskop kadar girift ve zarif.\nMükemmel mekanik yapısına hayranlıkla bakarken, aniden siyah harfler belirir.\n“Sayın Bay Rogers,\nAğır bir kalple bildiririz ki akademiden atıldınız.\nBildiğiniz üzere, @2 Akademisi, krallık genelinde katı akademik standartlarıyla Ünlü’dür ve o şoke edici söylentiler @3 bizleri derinden huzursuz etmiştir...”"
+    Text = "Yeni bir Daktilo.\nKendine özgü bir tuş takımına sahip; bir mikroskop kadar girift ve zarif.\nMükemmel mekanik yapısına hayranlıkla bakarken, aniden siyah harfler belirir.\n \"Sayın Bay Rogers,\nAğır bir kalple bildiririz ki akademiden atıldınız.\nBildiğiniz üzere, @2 Akademisi, krallık genelinde katı akademik standartlarıyla Ünlü’dür ve o şoke edici söylentiler @3 bizleri derinden huzursuz etmiştir...\""
   },
   Event_7382_Name = {
     Text = "Yazıyla Buluşma"
@@ -13508,7 +14807,7 @@ local Text_Event = readonly({
   },
   Event_7388_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7388_Desc = {
-    Text = "“Bayan Nergis mizahınızı takdir edecektir.” Ramona el salladı ve fantazma dağıldı. “Kendini boyutlar arası yolculuğun bedeli haline getirme.”"
+    Text = "\"Bayan Nergis mizahınızı takdir edecektir.\" Ramona el salladı ve fantazma dağıldı. \"Kendini boyutlar arası yolculuğun bedeli haline getirme.\""
   },
   Event_7388_Name = {
     Text = "Anı Parçası: Eski Rüyanın Yeniden Belirişi"
@@ -13544,7 +14843,7 @@ local Text_Event = readonly({
     Text = "[Dismantle the Phonograph] 3 Yakarıştan 1'ini kazı."
   },
   Event_7391_Desc = {
-    Text = "\nKarşına bir Eski Gramofon çıkıyor.\nKurup, iğneyi çizik içindeki Vinil Plak’ın üzerine bırakıyorsun. Senfoni bozulmuş, sanki bant paramparça edilirken pirinç ve yaylı çalgılar birbirine çarpıyor—hiçbir ses bu eserden yara almadan çıkamıyor.\nTını, çıtırtılar eşliğinde sona yaklaşırken ritmik bir vuruntu duyuyorsun.\n“Güm güm... güm güm güm... güm...”\nKaşlarını çatarak iğneyi kaldırıyorsun, ama vuruntu aynı şekilde sürüyor."
+    Text = "\nKarşına bir Eski Gramofon çıkıyor.\nKurup, iğneyi çizik içindeki Vinil Plak’ın üzerine bırakıyorsun. Senfoni bozulmuş, sanki bant paramparça edilirken pirinç ve yaylı çalgılar birbirine çarpıyor—hiçbir ses bu eserden yara almadan çıkamıyor.\nTını, çıtırtılar eşliğinde sona yaklaşırken ritmik bir vuruntu duyuyorsun.\n \"Güm güm... güm güm güm... güm...\"\nKaşlarını çatarak iğneyi kaldırıyorsun, ama vuruntu aynı şekilde sürüyor."
   },
   Event_7391_Name = {
     Text = "Yitik Yankı"
@@ -13684,7 +14983,7 @@ local Text_Event = readonly({
   },
   Event_7403_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7403_Desc = {
-    Text = "Krallığın dört bir yanında buna benzer portreler görmüştün.\n“Kraliçe”, siyah güllerin ortasında, ışık saçarak ayakta durur.\nYalnızca bir farkla—yüzü zalimce oyulmuş, geriye kömürleşmiş, kara bir boşluk bırakılmıştır.\nBugüne dek, Kraliçe’nin gerçek çehresini hâlâ göremedin."
+    Text = "Krallığın dört bir yanında buna benzer portreler görmüştün.\n \"Kraliçe\", siyah güllerin ortasında, ışık saçarak ayakta durur.\nYalnızca bir farkla—yüzü zalimce oyulmuş, geriye kömürleşmiş, kara bir boşluk bırakılmıştır.\nBugüne dek, Kraliçe’nin gerçek çehresini hâlâ göremedin."
   },
   Event_7403_Name = {
     Text = "Portre Galerisi"
@@ -13724,7 +15023,7 @@ local Text_Event = readonly({
     Text = "[Continue Containment] Deste içinden en fazla 2 Komut Kartı seçip çıkar ve onları [Yedek Beyin Tankı]na yerleştir."
   },
   Event_74069_Desc = {
-    Text = "“Onları gördüm. Çok insan, çok mırıltı; bilge, sığ, aklı başında, deli. Bazen, küllerin içinde bile bir umut kıvılcımı doğar.”"
+    Text = "\"Onları gördüm. Çok insan, çok mırıltı; bilge, sığ, aklı başında, deli. Bazen, küllerin içinde bile bir umut kıvılcımı doğar.\""
   },
   Event_74069_Name = {
     Text = "Lingering Consciousness"
@@ -13745,7 +15044,7 @@ local Text_Event = readonly({
   },
   Event_7408_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7408_Desc = {
-    Text = "『O çocukla pek aşina değilim, ama Francis hakkında bir hipotezim var. Onu kontrol altına alan ve ona ‘görme’ gücünü bahşeden duygunun derin bir pişmanlık olduğuna inanıyorum. Merak ediyorum, bu pişmanlık yüzünden nasıl bir seçim yapacak...』"
+    Text = "'O çocukla pek aşina değilim, ama Francis hakkında bir hipotezim var. Onu kontrol altına alan ve ona ‘görme’ gücünü bahşeden duygunun derin bir pişmanlık olduğuna inanıyorum. Merak ediyorum, bu pişmanlık yüzünden nasıl bir seçim yapacak...'"
   },
   Event_7408_Name = {
     Text = "İpucu Süresi"
@@ -13812,7 +15111,7 @@ local Text_Event = readonly({
   },
   Event_74146_ChoiceDesc1 = {Text = "[Leave]"},
   Event_74146_Desc = {
-    Text = "Karanlık bir sokağa adım atıyorsun; sis giysilerini kemirirken, arkandaki gölgeler sayısız göz çiftine bölünüyor. Paslı çanın çınlayışı, beraberinde nemli bir alamet taşıyor.\n\nBütün dolambaçlı yolların sonunda döngülerden örülmüş bir kozaya çökeceğini biliyorsun—çürümüş şafaktan önce, kendi yansımanla yeniden buluşacaksın."
+    Text = "Karanlık bir sokağa adım atıyorsun, sis giysilerini kemiriyor, arkandaki gölgeler sayısız çift göze bölünüyor. Paslı çanın sesi, nemli bir kehaneti taşıyor.\n\nTüm dolambaçlı yolların eninde sonunda bir döngü kozasına çökeceğini biliyorsun—çürümüş şafaktan önce, kendi yansımanla yeniden buluşacaksın."
   },
   Event_74146_Name = {
     Text = "Zamanın Külleri"
@@ -13882,14 +15181,14 @@ local Text_Event = readonly({
   },
   Event_74154_ChoiceDesc1 = {Text = "[Leave]"},
   Event_74154_Desc = {
-    Text = "Tedirgin edici fısıltılar duyuyorsun.\n\n\"Uzak yıldızların dağlarından ve bataklıklarından geliyoruz. Bedenlerimiz fenerlerin fitili ve yakıtı, ve biz yeryüzünün odunlarını tutuşturup yeni bir dünyaya giden yolu aydınlatacağız.\""
+    Text = "Tedirgin edici fısıltılar duyuyorsun.\n\n\"Uzak yıldızların dağlarından ve bataklıklarından geliyoruz. Bedenlerimiz fenerlerin fitili ve yakıtıdır, ve biz dünyanın odunlarını tutuşturacağız, yeni bir dünyaya giden yolu aydınlatacağız.\""
   },
   Event_74154_Name = {
     Text = "Kedinin Mırıltısı"
   },
   Event_74155_ChoiceDesc1 = {Text = "[Leave]"},
   Event_74155_Desc = {
-    Text = "Gün batımı, çan kulesi, uçan kuşlar...\nKız göz bandını çıkardı, gri gözbebeklerinin bakışı seni olduğun yere çiviledi.\nDüşler, seraplar gibi, belirir belirmez yok oldu; ama geride kalan kaygılar bir türlü dağılmadı."
+    Text = "Gün batımı, çan kulesi, uçan kuşlar...\nKız göz bandını çıkardı ve gri gözbebeklerinin bakışı seni olduğun yere çiviledi.\nİllüzyonlar, seraplar gibi, ortaya çıkar çıkmaz kayboldu, ama ardında bıraktığı endişeler bir türlü dağılmadı."
   },
   Event_74155_Name = {
     Text = "Beyaz Göz Bandı"
@@ -13978,7 +15277,7 @@ local Text_Event = readonly({
     Text = "[Leave] [(RelicConfig.Arg1)] Gümüş Kalıntıyı edin"
   },
   Event_74163_Desc = {
-    Text = "Toz, sokakların üzerine ağır bir perde gibi çökmüş; attığın her adımda, sanki zamanın küllerine basıyormuşsun gibi hissedersin.\nUzakta, sisin içinde iki gölgeli siluet belirir; geçmişin hayaletleri gibi, çoktan unutulmuş hikâyeleri fısıldarlar.\nAzgın hayal gücü, dehşet verici Fantazmalar yaratır; kıvrılıp bükülerek yayılır, sanki yaklaşan bir felaketin habercileriymişçesine nefesinin üzerine çöker.\nİlerideki yolun yalnızca daha da karanlıklaşacağını bilirsin; yine de adımların duramaz, durmamalıdır."
+    Text = "Toz, sokakların üzerine kalın bir perde gibi çökmüş ve her adım zamanın külleri üzerinde yürüyormuşsun gibi hissettiriyor.\nUzakta, sisin içinde iki karanlık figür beliriyor, geçmişin hayaletleri gibi, çoktan unutulmuş hikayeleri fısıldıyorlar.\nBaşıboş hayal gücü korkunç hayaller yaratıyor, kıvrılıp yayılıyor, sanki gelecekteki felaketin habercileri, nefesini ağırlaştırıyor.\nÖnündeki yolun yalnızca daha karanlık olacağını biliyorsun, ama adımların duramaz ve durmamalı."
   },
   Event_74163_Name = {
     Text = "Zamanın Külleri"
@@ -14055,7 +15354,7 @@ local Text_Event = readonly({
     Text = "[Complete the Fragments] Özel Yadigâr yok, \"(Skill.Arg1)\" ile enfekte ol, \"(Skill.Arg2)\" enfeksiyonu kazan"
   },
   Event_7416_Desc = {
-    Text = "Solgun uzuvlar önünüzde yavaşça kıvranıyor. Eğilip size doğru kırık kolunu uzatıyor. Acıyla kısılmış gözlerinden, beyaz, alçıya benzer yaşlar taşıyor.\n“Yalnızca... bir parça daha, o zaman yapabileceğim...”"
+    Text = "Solgun uzuvlar önünüzde yavaşça kıvranıyor. Eğilip size doğru kırık kolunu uzatıyor. Acıyla kısılmış gözlerinden, beyaz, alçıya benzer yaşlar taşıyor.\n \"Yalnızca... bir parça daha, o zaman yapabileceğim...\""
   },
   Event_7416_Name = {
     Text = "Flesh Reforged"
@@ -14238,7 +15537,7 @@ local Text_Event = readonly({
     Text = "[Leave] [(RelicConfig.Arg1)] Gümüş Kalıntıyı edin"
   },
   Event_74245_Desc = {
-    Text = "Takır tukur, zarlar kupanın içinde coşkuyla dans ediyor, tükenene dek dönüp duruyor.\n\n\"Kaybettin. Yine de, beni eğlendirdiğin için bir ödül alabilirsin.\""
+    Text = "Takır tukur, zarlar bardağın içinde heyecanla dans ediyor, tükenene kadar dans ediyorlar.\n\n\"Kaybettin. Ama beni eğlendirdiğin için yine de bir ödül alabilirsin.\""
   },
   Event_74245_Name = {
     Text = "N'nin Mesajı"
@@ -14253,7 +15552,7 @@ local Text_Event = readonly({
     Text = "[Ignore] Rastgele bir Komut Kartına [(EnchantConfig.Arg1)] Yakarışını kazı."
   },
   Event_74246_Desc = {
-    Text = "Buhar ve dişlilerden örülmüş bir labirentin içine derinlemesine hapsolmuş durumdasın; yukarıda, pirinç borular örümcek ağı gibi kıvrılıyor. Her nefes alışın, kalın makine yağı sisini dalgalandırıyor.\nKontrolden çıkmış mekanik göstergeler duvarlarda seğiriyor; ibreleri, ölçeklere sürtünerek, Viktoryen bir laboratuvardaki can çekişen ateşböceklerine benzeyen tek tük kıvılcımlar saçıyor. Perçinlerin aralıklarından bakır pas sızıyor; bu çelik devin iltihaplı Yaraları’nı andırıyor ve cep saatin çoktan durdu—burada zaman, iç içe geçen dişlilerin yalnızca bir Dua’sı."
+    Text = "Buhar ve dişlilerden oluşan bir labirentin derinliklerinde kaybolmuş durumdasın; pirinç borular tepende örümcek ağları gibi kıvrılıyor. Her nefes, makine yağının yoğun sisini harekete geçiriyor.\nKontrolden çıkmış mekanik kadranllar duvarlarda seğiriyor, ibre uçları ölçeklere sürtünerek, bir Viktorya dönemi laboratuvarındaki ölmekte olan ateşböcekleri gibi aralıklı kıvılcımlar saçıyor. Perçin dikişlerinden bakır pas sızıyor, bu çelik devin iltihaplı yaralarını andırıyor ve cep saatin çoktan durmuş—burada zaman, yalnızca birbirine kenetlenen dişlilerin duasıdır."
   },
   Event_74246_Name = {
     Text = "Steam Labyrinth"
@@ -14272,14 +15571,14 @@ local Text_Event = readonly({
   },
   Event_74248_ChoiceDesc1 = {Text = "[Leave]"},
   Event_74248_Desc = {
-    Text = "“Her şeyi süpürüp götüren, geçmişin ihtişamını boğan bir Felaket gördüm rüyamda. Hayata öfke, umuttan yoksun bir geleceğe karşı çaresizlik hissediyorum. Ruhum korkuyla paramparça oluyor; bu yaklaşan çöküşün ortasında, umarım tetikte kalır ve bu korkunç kaderin gelişini engellersin.”"
+    Text = "\"Her şeyi süpürüp götüren, geçmişin ihtişamını boğan bir Felaket gördüm rüyamda. Hayata öfke, umuttan yoksun bir geleceğe karşı çaresizlik hissediyorum. Ruhum korkuyla paramparça oluyor; bu yaklaşan çöküşün ortasında, umarım tetikte kalır ve bu korkunç kaderin gelişini engellersin.\""
   },
   Event_74248_Name = {
     Text = "Last Words' Whisper"
   },
   Event_74249_ChoiceDesc1 = {Text = "[Leave]"},
   Event_74249_Desc = {
-    Text = "Siyah duman umutsuzluk içinde titriyor.\nSonra zarlar bir göz açıp kapayıncaya dek yok oluyor.\n\nAklında tek bir soru asılı kalıyor:\nBu zarlar gerçekte neyden yapılmış?"
+    Text = "Kara duman çaresizlik içinde titriyor.\nSonra zarlar göz açıp kapayıncaya kadar kayboluyor.\n\nAklında tek bir soru kalıyor:\nBu zarlar gerçekte neden yapılmış?"
   },
   Event_74249_Name = {
     Text = "N'nin Mesajı"
@@ -14316,7 +15615,7 @@ local Text_Event = readonly({
     Text = "[Look Back] 50 Kara Mühür al"
   },
   Event_74251_Desc = {
-    Text = "Issız sokaklarda yürür, her adımında küllerin içine derin damgalar bırakırsın.\n\nŞehrin yolları örümcek ağları gibidir ve sen, onlara dolanmış bir güvesin."
+    Text = "Issız sokaklarda yürüyorsunuz, her adımda küllerde derin izler bırakıyorsunuz.\n\nŞehrin yolları örümcek ağları gibi ve siz onlara takılmış bir güvesiniz."
   },
   Event_74251_Name = {
     Text = "Kasvet Şehri"
@@ -14342,15 +15641,9 @@ local Text_Event = readonly({
   Event_74254_Name = {
     Text = "Steam Labyrinth"
   },
-  Event_74255_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_74255_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_74255_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_74255_ChoiceDesc1 = {Text = "[3]"},
+  Event_74255_ChoiceDesc2 = {Text = "[6]"},
+  Event_74255_ChoiceDesc3 = {Text = "[1]"},
   Event_74255_Desc = {
     Text = "Talihsizlik ve delilik taşıyan bu zarları kim atmaya cesaret edebilir?\nSen, işte sensin.\nSeçimini yapıyorsun—"
   },
@@ -14361,7 +15654,7 @@ local Text_Event = readonly({
     Text = "[Leave] 50 Kara Mühür al"
   },
   Event_74256_Desc = {
-    Text = "Takır tukur, zarlar kupanın içinde coşkuyla dans ediyor, tükenene dek dönüp duruyor.\n\n\"Kaybettin. Yine de, beni eğlendirdiğin için bir ödül alabilirsin.\""
+    Text = "Takır tukur, zarlar bardağın içinde heyecanla dans ediyor, tükenene kadar dans ediyorlar.\n\n\"Kaybettin. Ama beni eğlendirdiğin için yine de bir ödül alabilirsin.\""
   },
   Event_74256_Name = {
     Text = "N'nin Mesajı"
@@ -14414,7 +15707,7 @@ local Text_Event = readonly({
     Text = "[Leave] Altın Kalıntı [(RelicConfig.Arg1)]yı elde et"
   },
   Event_74262_Desc = {
-    Text = "Takır tukur, zarlar kupanın içinde coşkuyla dans ediyor, tükenene dek dönüp duruyor.\n\n\"Kaybettin. Yine de, beni eğlendirdiğin için bir ödül alabilirsin.\""
+    Text = "Takır tukur, zarlar bardağın içinde heyecanla dans ediyor, tükenene kadar dans ediyorlar.\n\n\"Kaybettin. Ama beni eğlendirdiğin için yine de bir ödül alabilirsin.\""
   },
   Event_74262_Name = {
     Text = "N'nin Mesajı"
@@ -14528,14 +15821,18 @@ local Text_Event = readonly({
   },
   Event_7438_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7438_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_7438_Name = {Text = "Kavşak"},
+  Event_7438_Name = {
+    Text = "Temas Noktası"
+  },
   Event_7439_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7439_Desc = {
-    Text = "Okuldan gelen bir iletişim isteğini kabul ettin. Tanıdık Ses zihnini sakinleştiriyor. Kendini toparlayıp ilerliyorsun."
+    Text = "You've accepted a contact request from the school. The familiar voice calms your mind. You gather your spirits and move forward."
   },
-  Event_7439_Name = {Text = "Kavşak"},
+  Event_7439_Name = {
+    Text = "Temas Noktası"
+  },
   Event_7440_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7440_Desc = {
     Text = "Şüphelerin havada asılı kalır, cevapsız. Pencereden süzülen sıcak sarı ışık, Anılar kadar teselli vericidir."
@@ -14550,7 +15847,7 @@ local Text_Event = readonly({
     Text = "[Hesitate] 25 Kara Mühür al"
   },
   Event_7441_Desc = {
-    Text = "Sokağın köşesindeki tahta bir fıçının içinde, tuhaf renkte bir nesne süzülüyor. Alışılmadık görünüşü sanki seni “Dokunma” diye uyarıyor."
+    Text = "Sokağın köşesindeki tahta bir fıçının içinde, tuhaf renkte bir nesne süzülüyor. Alışılmadık görünüşü sanki seni \"Dokunma\" diye uyarıyor."
   },
   Event_7441_Name = {
     Text = "Barrel Flotsam"
@@ -14603,7 +15900,7 @@ local Text_Event = readonly({
   },
   Event_7447_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7447_Desc = {
-    Text = "“Sakin ol,” Ramona başına hafifçe vurur, “sadece geçmişin parçaları. Kim bıraktıysa bu boyutsal geçide, bilmiyorum.”\nGerçekten de, havada nostaljik bir koku var."
+    Text = "\"Sakin ol,\" Ramona başına hafifçe vurur, \"sadece geçmişin parçaları. Kim bıraktıysa bu boyutsal geçide, bilmiyorum.\"\nGerçekten de, havada nostaljik bir koku var."
   },
   Event_7447_Name = {
     Text = "Anı Parçası: Viski"
@@ -14750,7 +16047,7 @@ local Text_Event = readonly({
   },
   Event_7465_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7465_Desc = {
-    Text = "Bu tuhaf isteği kabul ettin ve Bay Çene Kemiği’ni de yanında getirdin.\nCebinde yatıyor, durmaksızın şakırdıyor. Yoldaşının tercümesine göre, sözleri çoğunlukla minnettarlık, nostalji ve pişmanlık ifade ediyor.\nPeki nasıl bu hâle geldiğine gelince? Bay Çene Kemiği ayrıntıya girmeye yanaşmıyor, yalnızca şunu söylüyor:\n“Bilirsin. Sen @2’e baktığında, @2 de sana bakar.”"
+    Text = "Bu tuhaf isteği kabul ettin ve Bay Çene Kemiği’ni de yanında getirdin.\nCebinde yatıyor, durmaksızın şakırdıyor. Yoldaşının tercümesine göre, sözleri çoğunlukla minnettarlık, nostalji ve pişmanlık ifade ediyor.\nPeki nasıl bu hâle geldiğine gelince? Bay Çene Kemiği ayrıntıya girmeye yanaşmıyor, yalnızca şunu söylüyor:\n \"Bilirsin. Sen @2’e baktığında, @2 de sana bakar.\""
   },
   Event_7465_Name = {
     Text = "Gıcırdama"
@@ -14789,7 +16086,7 @@ local Text_Event = readonly({
     Text = "Dünün Kucağı"
   },
   Event_7471_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] 3 Komut Kartı’ndan 1’ine [(EnchantConfig.Arg1)] Yakarı’nı kazır."
+    Text = "[Fotoğrafı Al] 3 Komut Kartından 1'ine [(EnchantConfig.Arg1)] Mührünü kazı."
   },
   Event_7471_Desc = {
     Text = "Bu bir grup fotoğrafı.\nÜzgün insanlar demir parmaklıkların ardında çömelmiş, yüzleri acıyla dolu.\nBir fotoğraf gözünü takılıyor. Zayıf bir genç kadın, yüzü bomboş.\nKutsal değerlere küfreden urumsu çıkıntılar bedenini sarmalamış.\nYüzünü göremiyorsun, ama ifadesiz olacağını hayal ediyorsun."
@@ -14823,7 +16120,7 @@ local Text_Event = readonly({
     Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
   },
   Event_7476_Desc = {
-    Text = "“Öyleyse, lütfen gözlerini kapa ve yaklaşan Ayak Sesleri’nin sesini sessizce hisset.”\nTavsiyesine uyarak gözlerini kapattın. Bir anda, tuhaf bir canavar nefesi kulaklarında uğuldadı.\nŞokla gözlerini açtığında, az önceki adam çoktan ortadan kaybolmuştu."
+    Text = "\"Öyleyse, lütfen gözlerini kapa ve yaklaşan Ayak Sesleri’nin sesini sessizce hisset.\"\nTavsiyesine uyarak gözlerini kapattın. Bir anda, tuhaf bir canavar nefesi kulaklarında uğuldadı.\nŞokla gözlerini açtığında, az önceki adam çoktan ortadan kaybolmuştu."
   },
   Event_7476_Name = {
     Text = "Garip Yol Arkadaşı I"
@@ -14832,7 +16129,7 @@ local Text_Event = readonly({
     Text = "[Leave] 25 Kara Mühür al"
   },
   Event_7477_Desc = {
-    Text = "“Bu gerçekten üzücü.”\nAdam gözlüğünü düzeltti, sesi alçaktı.\n“Yine de, onu hiç duymadıysanız, bu saatte buraya neden geldiniz?”\nBir cevap beklemeden kenara çekildi."
+    Text = "\"Bu gerçekten üzücü.\"\nAdam gözlüğünü düzeltti, sesi alçaktı.\n \"Yine de, onu hiç duymadıysanız, bu saatte buraya neden geldiniz?\"\nBir cevap beklemeden kenara çekildi."
   },
   Event_7477_Name = {
     Text = "Garip Yol Arkadaşı I"
@@ -14902,7 +16199,7 @@ local Text_Event = readonly({
     Text = "Kasvet Bataklığı"
   },
   Event_7486_ChoiceDesc1 = {
-    Text = "[Struggle] Gümüş Kalıntı \"(RelicConfig.Arg2)\" elde et, ancak \"(Skill.Arg1)\" geliştir."
+    Text = "[Mücadele Et] \"(RelicConfig.Arg2)\" Gümüş Kalıntısını elde et ancak \"(Skill.Arg1)\" geliştir."
   },
   Event_7486_ChoiceDesc2 = {
     Text = "[Give Up] Gümüş Kalıntı \"(RelicConfig.Arg2)\" elde et, ancak \"(Skill.Arg1)\" geliştir."
@@ -15127,7 +16424,9 @@ local Text_Event = readonly({
   Event_7507_Desc = {
     Text = "Sis ağır ağır yapışırken, rozetin solgun bir gümüş titreşimle yanıp sönüyor. İletişimci cızırtıyla hayata dönüyor. Biri arıyor."
   },
-  Event_7507_Name = {Text = "Kavşak"},
+  Event_7507_Name = {
+    Text = "Temas Noktası"
+  },
   Event_7508_ChoiceDesc1 = {Text = "[Tail Him]"},
   Event_7508_ChoiceDesc2 = {
     Text = "[Greet Them]"
@@ -15358,7 +16657,7 @@ local Text_Event = readonly({
   },
   Event_7532_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7532_Desc = {
-    Text = "“Miyav, miyav miyav, miyav miyav miyav...”\nSesini zorluyor, kendini zayıf ve zararsız göstermeye çalışıyordun.\n“Miyav! Miyav miyav! Miyav miyav miyav!”\nKedi sürüsü, iyi niyetini kabul etmişe benziyordu; neşeli miyavlamalarla karşılık verdiler. Çığlıkların gece gündüz durmaksızın yankılandı, ayı bile korkutup bulutların ardına saklanmaya zorladı."
+    Text = "\"Miyav, miyav miyav, miyav miyav miyav...\"\nSesini zorluyor, kendini zayıf ve zararsız göstermeye çalışıyordun.\n \"Miyav! Miyav miyav! Miyav miyav miyav!\"\nKedi sürüsü, iyi niyetini kabul etmişe benziyordu; neşeli miyavlamalarla karşılık verdiler. Çığlıkların gece gündüz durmaksızın yankılandı, ayı bile korkutup bulutların ardına saklanmaya zorladı."
   },
   Event_7532_Name = {
     Text = "Kediler Şehri"
@@ -15457,7 +16756,7 @@ local Text_Event = readonly({
     Text = "[Taunt It] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Yakarışı değiştir.(Kullanım: 2/2)"
   },
   Event_7542_Desc = {
-    Text = "Zihin der ki: Zincirler ön beynimi, beyin sapımı, serebral korteksimi bağlıyor, ama gerçeğin peşine düşmüş 10 milyardan fazla ufacık hücreyi bağlayamıyor.\nSen dersin ki: Seni buraya kim hapsetti? Peki ya bedenin?\nZihin der ki: Beden mi? Şaka etme! Eskiden bana “Domuzcu Yaşlı Johnny” derlerdi.\nBir bedenim varken, ondan küçük sayıları bile kavrayamazdım.\nAma küratör fazlalık etimi aldıktan sonra, bak neye dönüştüm! Bir fizikçi, bir filozof ve amatör bir şair."
+    Text = "Zihin der ki: Zincirler ön beynimi, beyin sapımı, serebral korteksimi bağlıyor, ama gerçeğin peşine düşmüş 10 milyardan fazla ufacık hücreyi bağlayamıyor.\nSen dersin ki: Seni buraya kim hapsetti? Peki ya bedenin?\nZihin der ki: Beden mi? Şaka etme! Eskiden bana \"Domuzcu Yaşlı Johnny\" derlerdi.\nBir bedenim varken, ondan küçük sayıları bile kavrayamazdım.\nAma küratör fazlalık etimi aldıktan sonra, bak neye dönüştüm! Bir fizikçi, bir filozof ve amatör bir şair."
   },
   Event_7542_Name = {
     Text = "Filozofun Beyni"
@@ -15535,7 +16834,7 @@ local Text_Event = readonly({
     Text = "[Leave] 3’ten az Uyanışçı uyandığında bir Gümüş Kalıntı elde et [(RelicConfig.Arg1)]"
   },
   Event_7549_ChoiceDesc2 = {
-    Text = "[Leave] En az 3 Uyanışçı uyandığında Altın Bir Hatıra Relik’i elde et [(RelicConfig.Arg1)]"
+    Text = "[Ayrıl] Uyanmış Uyandırıcı sayısı en az 3 olduğunda, Altın Kalıntı \"(RelicConfig.Arg1)\" elde et"
   },
   Event_7549_Desc = {
     Text = "İşareti görmezden gelip ileri adım atarsın.\n<Italic:Uyanmış Gnosis’in ağırlığı öylesine ağırdır ki>, adımlarınla birlikte işaret genişler ve bükülür; sanki her an o çatlaklardan bir el uzanıp seni derinliklere sürükleyebilirmiş gibi."
@@ -15634,7 +16933,9 @@ local Text_Event = readonly({
   Event_7560_Desc = {
     Text = "Sevinç, ağıt, keder, sıkıntı... Bunlar senin duyguların.\nSen ve farklı boyutlardaki sayısız sen."
   },
-  Event_7560_Name = {Text = "İhtiras"},
+  Event_7560_Name = {
+    Text = "Kıyı Artık Yok"
+  },
   Event_7561_ChoiceDesc1 = {
     Text = "[Sessizce Dinle] 3 Komut Kartı arasından 1 tanesini seçerek Mühür kazanır: \"(EnchantConfig.Arg1)\", \"(Skill.Arg2)\" bulaşır"
   },
@@ -15664,7 +16965,7 @@ local Text_Event = readonly({
     Text = "[I've heard of it]"
   },
   Event_7563_Desc = {
-    Text = "『Affedersiniz, vaktinizden biraz çalabilir miyim?\nSize birkaç dakika boyunca yerel bir halk efsanesini tanıtmak istiyorum.\n'Kerberos' denen bir yaratığı duydunuz mu?』"
+    Text = "'Affedersiniz, vaktinizden biraz çalabilir miyim?\nSize birkaç dakika boyunca yerel bir halk efsanesini tanıtmak istiyorum.\n'Kerberos' denen bir yaratığı duydunuz mu?'"
   },
   Event_7563_Name = {
     Text = "Garip Yol Arkadaşı I"
@@ -15688,7 +16989,7 @@ local Text_Event = readonly({
     Text = "[Hatırlamaya Çalış] 3 Komut Kartı arasından 1 tanesini seçerek Mühür kazan: \"(EnchantConfig.Arg1)\", \"(Skill.Arg2)\" ile enfekte ol"
   },
   Event_7565_Desc = {
-    Text = "Lily’nin yanaklarından siyah gözyaşları süzülür. “Gördük, anne,” diye fısıldar usulca, “Elworth’un yanardağında...”"
+    Text = "Lily’nin yanaklarından siyah gözyaşları süzülür. \"Gördük, anne,\" diye fısıldar usulca, \"Elworth’un yanardağında...\""
   },
   Event_7565_Name = {
     Text = "Yanardağ Anısı"
@@ -15721,7 +17022,7 @@ local Text_Event = readonly({
     Text = "[Pet It] %50 ihtimalle 50 Kara Mühür kazan, %50 ihtimalle hiçbir şey kazanma."
   },
   Event_7569_Desc = {
-    Text = "Bir kara kedi aniden yandaki bir ara sokaktan fırlayıp çıktı, sevgiyle ayaklarına dolandı. Uğursuz yeşil dikey gözbebekleri, “Beni kovalama, gel biraz benimle oyna,” dercesine ürpertici bir ışıkla parladı.\n“Onu zaten gördün. O hemen yanında—delilikle kirlenmiş olanlar, kudurmuş gölgeler... Anahatlarına doğrudan bakma.”"
+    Text = "Bir kara kedi aniden yandaki bir ara sokaktan fırlayıp çıktı, sevgiyle ayaklarına dolandı. Uğursuz yeşil dikey gözbebekleri, \"Beni kovalama, gel biraz benimle oyna,\" dercesine ürpertici bir ışıkla parladı.\n \"Onu zaten gördün. O hemen yanında—delilikle kirlenmiş olanlar, kudurmuş gölgeler... Anahatlarına doğrudan bakma.\""
   },
   Event_7569_Name = {
     Text = "Gece Perisi"
@@ -15893,7 +17194,7 @@ local Text_Event = readonly({
     Text = "[Check Camera] [(EnchantConfig.Arg1)] Yakarışını 3 Komut Kartından 1’ine kazı."
   },
   Event_7590_Desc = {
-    Text = "Sanki iç organlardan bir parça sökülüyormuş gibi, kameranın içindeki film lime lime yırtıldı; içi boşaltılmış, kenara atılmış ve görmezden gelinmişti.\nKör edici bir beyaz parıltı, sokağın köşesine terk edilmiş kamerayı yana eğdi; deklanşörü görünmeyen bir güç tarafından çekildi.\n“Klik—”\nŞaşkın, donakalmış ifaden filmde sadakatle kaydedildi."
+    Text = "Sanki iç organlardan bir parça sökülüyormuş gibi, kameranın içindeki film lime lime yırtıldı; içi boşaltılmış, kenara atılmış ve görmezden gelinmişti.\nKör edici bir beyaz parıltı, sokağın köşesine terk edilmiş kamerayı yana eğdi; deklanşörü görünmeyen bir güç tarafından çekildi.\n \"Klik—\"\nŞaşkın, donakalmış ifaden filmde sadakatle kaydedildi."
   },
   Event_7590_Name = {
     Text = "Masumiyeti Kaydet"
@@ -15947,7 +17248,7 @@ local Text_Event = readonly({
   Event_7595_Name = {Text = "Gözle"},
   Event_7596_ChoiceDesc1 = {Text = "[Leave]"},
   Event_7596_Desc = {
-    Text = "\nGözlerin içine cesurca bakmayı seçiyorsun.\nOnlar, karanlıkta titreşen parlak yıldızlar.\nSonra gülüp sayısız hilal aya dönüşüyorlar.\nGözler şöyle diyor: “Bakışlardan korkmuyorsun. Korkmamalısın da... Uzun zaman oldu görüşmeyeli, @2.”\nYok olup gitmeden önce, sana küçük bir hatıra bırakıyorlar; bir “Kavuşma Anısı”."
+    Text = "\nGözlerin içine cesurca bakmayı seçiyorsun.\nOnlar, karanlıkta titreşen parlak yıldızlar.\nSonra gülüp sayısız hilal aya dönüşüyorlar.\nGözler şöyle diyor: \"Bakışlardan korkmuyorsun. Korkmamalısın da... Uzun zaman oldu görüşmeyeli, @2.\"\nYok olup gitmeden önce, sana küçük bir hatıra bırakıyorlar; bir \"Kavuşma Anısı\"."
   },
   Event_7596_Name = {Text = "Göz"},
   Event_7597_ChoiceDesc1 = {Text = "[Leave]"},
@@ -15983,7 +17284,7 @@ local Text_Event = readonly({
     Text = "[Taunt It] [(Skill.Arg1)] Semptomunu geliştir ve kazınacak Yakarışı değiştir.(Kullanım: 1/2)"
   },
   Event_7600_Desc = {
-    Text = "Jenkin şöyle dedi: \"Johnny! Gerçekten de... her bakımdan eskisinden çok farklısın.\"\nSen şöyle dedin: \"Sen de gerçekten çalışkan ve hırslı bir beyinmişsin.\"\nBeyin hafifçe kıvrılıp büküldü, belli ki çok memnun olmuştu.\nBeyin şöyle dedi: \"Hadi bakalım! Madem başarılarımı takdir ediyorsun, sana tüm ömür boyu biriktirdiğim Bilgi’yi aktaracağım...\""
+    Text = "Jenkin dedi ki: \"Johnny! Gerçekten... her bakımdan eskisine göre çok farklısın.\"\nSen dedin ki: \"Gerçekten çalışkan ve hırslı bir beyinsin.\"\nBeyin biraz kıpırdanıp kıvrıldı, son derece memnun olmuştu.\nBeyin dedi ki: \"Hadi ama! Başarılarımı takdir ettiğine göre, ömrüm boyunca edindiğim tüm bilgileri sana aktaracağım...\""
   },
   Event_7600_Name = {
     Text = "Filozofun Beyni"
@@ -16054,7 +17355,7 @@ local Text_Event = readonly({
     Text = "[Leave] [(RelicConfig.Arg1)] Gümüş Kalıntıyı edin"
   },
   Event_7607_Desc = {
-    Text = "Gözlerinin önünde, havada süzülen, viskoz bir sıvı biçiminde, gümüşi ışık saçan iki siluet beliriyor.\n“Tam olarak burada can verdim.” Figürlerden biri çömeliyor.\n“Tanrı’nın hastalıksız âleminde, arzu ve kayıp diye bir şey yoktur. Sen gerçekten anlamıyorsun—yok olmanın ne demek olduğunu.”\nDiğer figür iç çekiyor, O'nun Bakışı’nı sana çeviriyor."
+    Text = "Gözlerinin önünde, havada süzülen, viskoz bir sıvı biçiminde, gümüşi ışık saçan iki siluet beliriyor.\n \"Tam olarak burada can verdim.\" Figürlerden biri çömeliyor.\n \"Tanrı’nın hastalıksız âleminde, arzu ve kayıp diye bir şey yoktur. Sen gerçekten anlamıyorsun—yok olmanın ne demek olduğunu.\"\nDiğer figür iç çekiyor, O'nun Bakışı’nı sana çeviriyor."
   },
   Event_7607_Name = {
     Text = "Kayıp Panteon"
@@ -16173,7 +17474,7 @@ local Text_Event = readonly({
     Text = "[Leave] 75 Kara Mühür kazan, ancak [(Skill.Arg2)] Semptomunu geliştir"
   },
   Event_7621_Desc = {
-    Text = "Mythag’da çocukluğundan beri aldığın eğitim, bu damgayı görmezden gelmeni imkânsız kılmıştı. Tozlu ayak izlerini silip süpürdün ve o anda, uzak bir boyuttan gelen bir yanıt duymuş gibi oldun: “Teşekkürler.”"
+    Text = "Mythag’da çocukluğundan beri aldığın eğitim, bu damgayı görmezden gelmeni imkânsız kılmıştı. Tozlu ayak izlerini silip süpürdün ve o anda, uzak bir boyuttan gelen bir yanıt duymuş gibi oldun: \"Teşekkürler.\""
   },
   Event_7621_Name = {
     Text = "Devasa Yaratığın İzi"
@@ -16291,7 +17592,7 @@ local Text_Event = readonly({
     Text = "[Leave] Üç Gümüş Kalıntıdan birini elde et, fakat [(Skill.Arg1)] Semptomunu geliştir."
   },
   Event_80463_Desc = {
-    Text = "Bir yol seçip küçük William’ı sürükleyerek delicesine koşuyorsun.\nNeyse ki seçimin doğru çıkıyor.\nO zihinsel bükülmelerden, o birbirinin aynı Clementine’lerden sonunda sıyrılmayı başarıyorsun.\nElbette, bunun bir bedeli oldu."
+    Text = "Bir yol seçip Küçük William’ı sürükleyerek can havliyle koşuyorsunuz.Neyse ki içgüdünüz doğru çıkıyor.\nO zihinsel bükülmeler, o birbirinin aynı Clementine’ler sonunda karanlığın gerisinde kalıyor.\nElbette, zaferin bir bedeli var."
   },
   Event_80463_Name = {
     Text = "\"Clementine\"'ler"
@@ -16307,7 +17608,7 @@ local Text_Event = readonly({
     Text = "[Leave] Bir Uyandırıcıyı Uyanışa çağır, fakat [(Skill.Arg1)] Semptomunu geliştir."
   },
   Event_80465_Desc = {
-    Text = "Bir yol seçip küçük William’ı sürükleyerek delicesine koşuyorsun.\nNeyse ki seçimin doğru çıkıyor.\nO zihinsel bükülmelerden, o birbirinin aynı Clementine’lerden sonunda sıyrılmayı başarıyorsun.\nElbette, bunun bir bedeli oldu."
+    Text = "Bir yol seçip Küçük William’ı sürükleyerek can havliyle koşuyorsunuz.Neyse ki içgüdünüz doğru çıkıyor.\nO zihinsel bükülmeler, o birbirinin aynı Clementine’ler sonunda karanlığın gerisinde kalıyor.\nElbette, zaferin bir bedeli var."
   },
   Event_80465_Name = {
     Text = "\"Clementine\"'ler"
@@ -16375,7 +17676,7 @@ local Text_Event = readonly({
     Text = "[Pull out the Scales]"
   },
   Event_80472_Desc = {
-    Text = "“Lütfen bana inan, kötü bir niyetim yok, sadece sana yardım etmek istiyorum.”\nClementine peşinden koşuyor, yüksek sesle bağırıyordu.\nSesi inanılmaz derecede içten geliyor, ama artık hiçbir şeye güvenemiyorsun.\nAhlakın “Bedenleşmiş Biliş Kuramı” tarafından paramparça edildi ve aklın çöküşün eşiğinde.\nEtinde filizlenen böcek pullarına, ruhuna yavaş yavaş sızan deliliğe ve umutsuzluğa karşı koymak için bir şey yapmalısın, mutlaka yapmalısın."
+    Text = "\"Lütfen bana inan, kötü bir niyetim yok, sadece sana yardım etmek istiyorum.\"\nClementine peşinden koşuyor, yüksek sesle bağırıyordu.\nSesi inanılmaz derecede içten geliyor, ama artık hiçbir şeye güvenemiyorsun.\nAhlakın \"Bedenleşmiş Biliş Kuramı\" tarafından paramparça edildi ve aklın çöküşün eşiğinde.\nEtinde filizlenen böcek pullarına, ruhuna yavaş yavaş sızan deliliğe ve umutsuzluğa karşı koymak için bir şey yapmalısın, mutlaka yapmalısın."
   },
   Event_80472_Name = {
     Text = "Çırpınan Ruhlar"
@@ -16396,7 +17697,7 @@ local Text_Event = readonly({
     Text = "[Ona Dokun] Rastgele 1 Komut Kartı Mühür kazanır: \"(EnchantConfig.Arg1)\", \"(Skill.Arg2)\" bulaşır"
   },
   Event_80474_Desc = {
-    Text = "Sporlara benzeyen tuhaf bir şey dikkatini çekti.\nEt ve kandan yapılmış narin bir denizanasını andırıyordu; aynı zamanda beynin derinliklerinde sinyaller taşıyan sinir liflerine de benziyordu.\n“Gel, dokun bana,” diye sessizce ayartıyor, “sana zalim bir anı göstereceğim.”"
+    Text = "Sporlara benzeyen tuhaf bir şey dikkatini çekti.\nEt ve kandan yapılmış narin bir denizanasını andırıyordu; aynı zamanda beynin derinliklerinde sinyaller taşıyan sinir liflerine de benziyordu.\n \"Gel, dokun bana,\" diye sessizce ayartıyor, \"sana zalim bir anı göstereceğim.\""
   },
   Event_80474_Name = {
     Text = "Derin Hafıza"
@@ -16423,7 +17724,7 @@ local Text_Event = readonly({
     Text = "[Leave] \"(RelicConfig.Arg1)\" Kalıntısını elde et, fakat \"(Skill.Arg2)\" Semptomunu geliştir."
   },
   Event_80477_Desc = {
-    Text = "Hiçbir şeyi saklamadan, tüm gücünü ortaya koyarsın. Bu tavır, Clementine’in gözünden kaçmaz, belli ki hoşuna gider.\n“Ne kadar uslu bir çocuk.”\n“Öyleyse, sana küçük bir ödül vereyim. Elbette, bir bedeli olacak.”\n“Bu yanan, zalim dünyada, hayatta kalmanın kendisi bile bir bedel ister.”"
+    Text = "Hiçbir şeyi saklamadan, tüm gücünü ortaya koyarsın. Bu tavır, Clementine’in gözünden kaçmaz, belli ki hoşuna gider.\n \"Ne kadar uslu bir çocuk.\"\n \"Öyleyse, sana küçük bir ödül vereyim. Elbette, bir bedeli olacak.\"\n \"Bu yanan, zalim dünyada, hayatta kalmanın kendisi bile bir bedel ister.\""
   },
   Event_80477_Name = {
     Text = "Özel Sınama"
@@ -16522,7 +17823,7 @@ local Text_Event = readonly({
     Text = "[Leave] 25 Kara Mühür al"
   },
   Event_80612_Desc = {
-    Text = "Sakinler gelir gider, ama fare sürüsü sonsuza dek uzayıp gidiyor.\nİnsanlarla kıyaslandığında, bu kalenin gerçek “yerlileri” onlardır.\nYine de insanların içeri taşınmasına hiçbir itirazları yoktur.\nÇünkü o yumuşak ve beyaz, çirkin şeyler onlara aynı derecede yumuşak ve beyaz, çirkin şeyler yedirecektir.\n“Ve sen, çirkin şey, hangi türe aitsin?”"
+    Text = "Sakinler gelir gider, ama sıçan sürüsü sonsuza dek varlığını sürdürür.\nİnsanlarla kıyaslandığında, bu kalenin gerçek \"yerlileri\" onlardır.\nAma insanların içeri taşınmasına hiçbir itirazları yoktur.\nÇünkü o yumuşak, beyaz, çirkin şeyler onlara, aynı derecede yumuşak, beyaz, çirkin şeyler yedirecektir.\n\"Ve sen, çirkin şey, sen hangisindensin?\""
   },
   Event_80612_Name = {
     Text = "Citadel's Secret"
@@ -16538,17 +17839,19 @@ local Text_Event = readonly({
   Event_80614_Desc = {
     Text = "\"Kes sesini, kes sesini, berbat tınlıyorsun.\"\nSiyah kedi, benzersiz bir insan tavrıyla patileriyle kulaklarını kapatıyor.\n \"İnsan, kedi dilin çok kötü, söylediğin hiçbir şeyin anlamı yok!\"\nBöyle söylese de, siyah kedinin ifadesi yumuşar.\n \"Beni memnun etmek için miyavladığın için, sana bir hediye bırakacağım.\"\n \"Hediyenin içeriği ise, şansına kalmış.\""
   },
-  Event_80614_Name = {Text = "Nigelman"},
+  Event_80614_Name = {
+    Text = "Gölgelerin Dölü"
+  },
   Event_80615_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80615_Desc = {
-    Text = "\n\"Anne, arkadaşlarımı, kocamı ve oğlumu kaybettikten sonra, şimdi de küçük kızım Diana'yı sonsuza dek yitirdim.\"\n\"Önümde küle döndüğünde, zihnim bomboş oldu...\" Sonraki yazılar artık okunamıyor.\nSadece bir sonraki satıra dönüp bakabiliyorsun.\nKararımı verdim. Seni bir daha görürsem, lütfen beni suçlama; ben sadece... hepinizi fazlasıyla özlüyorum."
+    Text = "\n\"Anne, arkadaşlarımı, kocamı ve oğlumu kaybettikten sonra, şimdi de Diana’yı sonsuza dek kaybettim—küçük kızımı.\"\n\"Önümde küle dönüştüğü anda, zihnim bomboş kaldı...\" Sonrasındaki yazılar artık okunamıyor.\nSadece başını çevirip bir sonraki satırı okuyabiliyorsun.\n\"Kararımı verdim. Eğer beni bir daha görürsen, lütfen beni suçlama; ben sadece... hepinizi çok özlüyorum.\""
   },
   Event_80615_Name = {
     Text = "Fading Longing"
   },
   Event_80616_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80616_Desc = {
-    Text = "Kovma ritüelin etkisini gösterir. Belirsiz birkaç beden bükülerek kaçar, çoğu ise kalır.\nArtık gülmez, ilahi söylemezler; yüksek sesle ağlarlar.\nKulaklarında bir çocuğun çığlığı patlar, tek bir cümleyi durmadan tekrarlar.\n\"Canavarı öldür!\""
+    Text = "Onları kovma çabaların bir Etki yaratır. Bulanık, bükülmüş figürlerden birkaçı kaçar, ama çoğu yerinden kıpırdamaz.\nArtık gülmez, ilahi söylemezler; yüksek sesle ağlarlar.\nKulaklarında, tek bir cümleyi yineleyen çocuk ağlamaları patlar:\n\"Ucubeyi öldür!\""
   },
   Event_80616_Name = {
     Text = "\"Onun\"Çocukluğu"
@@ -16563,7 +17866,7 @@ local Text_Event = readonly({
     Text = "[Leave] [(Skill.Arg1)] Semptomunu Geliştir"
   },
   Event_80617_Desc = {
-    Text = "Beslenmen, sıçan sürüsünü memnun ediyor.\nDevasa sürü kıvranıyor ve sana kaba saba sarılmış bir hediye sunuyor.\nŞeklini seçemiyorsun, yalnızca sargısına işlemiş büyük miktarda kan görüyorsun."
+    Text = "Sununuz sıçan sürüsünü memnun ediyor.\nDevasa sürü kıvranıyor ve size kabaca sarılmış bir hediye sunuyor.\nŞeklini seçemiyorsunuz, yalnızca sargısına işlemiş büyük miktarda kan görüyorsunuz."
   },
   Event_80617_Name = {
     Text = "Citadel's Secret"
@@ -16572,9 +17875,7 @@ local Text_Event = readonly({
   Event_80618_Desc = {
     Text = "\"...\"\n\"......\"\n\".........\"\nGölge sessiz kalıyor; ağlamak istiyor, ama bunu yapma yetisini yitirmiş.\nSonunda yalnızca derin bir iç çekiyor.\n\"Dostum, umarım en kıymetli şeylerini koruyabilirsin.\""
   },
-  Event_80618_Name = {
-    Text = "İçi Boş İnsan"
-  },
+  Event_80618_Name = {Text = "Boş Olan"},
   Event_80619_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80619_Desc = {
     Text = "Azarların hiçbir işe yaramıyor, sadece onları daha çılgınca sevinçli yapıyor.\nKahkahalar ve ilahiler daha da yükseliyor ve yeni bir tekerlemeye başlıyorlar:\n\"Küçük William, yüksek kalede,\nİnsan yiyen fareler duvarda koşar.\nİnsan kurbanı bittiğinde,\nHerkes kemirilerek yok olur.\""
@@ -16606,7 +17907,7 @@ local Text_Event = readonly({
   },
   Event_80622_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80622_Desc = {
-    Text = "Dr. Clementine beni kurtardı.\nGerçekten de çok, çok iyi bir insan, beni dinlemeye istekli.\nNeşeli ve mutlu bir şeyler söylemek istiyorum, oysa şu anda sahip olduğum tek şey acı ve umutsuzluk.\nDoktorun beklentilerini boşa çıkaracağımdan korkuyorum.\nSeni kaybettikten sonra, hayat benim için ıssızlaştı."
+    Text = "Dr. Clementine beni kurtardı.\nGerçekten de dinlemeye hazır, çok, ama çok iyi bir insan.\nNeşeli, mutlu şeylerden söz etmeyi içtenlikle isterdim, ama şu anda elimde acı ve umutsuzluktan başka hiçbir şey yok.\nDoktorun beklentilerini boşa çıkaracağımdan korkuyorum.\nSizi kaybettikten sonra, hayat benim için çorak bir atıktan ibaret."
   },
   Event_80622_Name = {
     Text = "Fading Longing"
@@ -16615,7 +17916,9 @@ local Text_Event = readonly({
   Event_80623_Desc = {
     Text = "\"Sen, sen...\"\n\"Hıh, fena teknik değil—bu sefer geçtin. Bir dahaki sefere bu kadar kolay olmayacak!\"\nKara kedi çevik bir sıçrayışla uzaklaşıyor, diğerleri de peşinden gidiyor."
   },
-  Event_80623_Name = {Text = "Nigelman"},
+  Event_80623_Name = {
+    Text = "Gölgelerin Dölü"
+  },
   Event_80624_ChoiceDesc1 = {
     Text = "[Attack the Cat] %50 ihtimalle 125 Kara Mühür al, %50 ihtimalle [(Skill.Arg2)] Semptomunu geliştir."
   },
@@ -16628,10 +17931,12 @@ local Text_Event = readonly({
   Event_80624_Desc = {
     Text = "\"Hey! Sen, orada dur bakalım.\"\nSiyah kediler gölgelerden fırlayarak yolunu keser.\nZarifçe patilerini yalarlar, tavırları kibirli ve gururludur.\n\"İlerideki Fitil Yolu tehlikelerle dolu; senin gibi zayıf bir insanın keşfedebileceği bir yer değil.\"\nİlerlemekteki kararlılığını dile getirirsin. Sürünün liderinin dikey Göz Bebeği kayar, avıyla oynama Niyeti’ni açığa vuran zalim bir parıltı belirir. \"Öyleyse göster bize kararlılığını.\""
   },
-  Event_80624_Name = {Text = "Nigelman"},
+  Event_80624_Name = {
+    Text = "Gölgelerin Dölü"
+  },
   Event_80625_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80625_Desc = {
-    Text = "\nİhmalkârlığın fare sürüsünü öfkelendirdi; çığlıklar atarak sana doğru hücum ediyorlar, oysa sen, fare seli kabarmadan çok önce uzaklara kaçmış bulunuyorsun."
+    Text = "\nİhmaliniz sıçan sürüsünü öfkelendiriyor. Çığlıklar atarak üzerinize hücum ediyorlar ve siz, sıçan seli kabarmadan çok önce, çoktan kaçıp gitmiş oluyorsunuz."
   },
   Event_80625_Name = {
     Text = "Citadel's Secret"
@@ -16640,9 +17945,7 @@ local Text_Event = readonly({
   Event_80626_Desc = {
     Text = "\"Ah, işte böyle, kır kanatlarımı.\"\n \"Zaman, sağlık, onur, hayat; benden fazlasıyla aldılar.\"\n \"Bu son rüya elbette bana ait değil.\"\n \"Çünkü ben, kapatılmış ve özgürlüğü elinden alınmış bir kuştan ibaretim.\""
   },
-  Event_80626_Name = {
-    Text = "İçi Boş İnsan"
-  },
+  Event_80626_Name = {Text = "Boş Olan"},
   Event_80627_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80627_Desc = {
     Text = "\"Duygusal mı? İlginç bir cevap.\"\n\"Umarım Seçiminden pişman olmazsın.\""
@@ -16679,7 +17982,7 @@ local Text_Event = readonly({
     Text = "[Put it back] 50 Kara Mühür kazan"
   },
   Event_80630_Desc = {
-    Text = "İhmal edilmiş bir köşede, geride bırakılmış bir mektup duruyor.\nMektuptaki birçok kelime artık seçilemiyor, ama bir kelime kalmış. Kâğıdı delip geçiyor.\nO kelime “Anne”."
+    Text = "İhmal edilmiş bir köşede, geride bırakılmış bir mektup duruyor.\nMektuptaki birçok kelime artık seçilemiyor, ama bir kelime kalmış. Kâğıdı delip geçiyor.\nO kelime \"Anne\"."
   },
   Event_80630_Name = {
     Text = "Fading Longing"
@@ -16688,7 +17991,9 @@ local Text_Event = readonly({
   Event_80631_Desc = {
     Text = "\"Heh, önemsiz insan, yanlış seçimi yaptın.\"\nKara kediler sana soğuk gözlerle bakar, sonra aniden karşı saldırıya geçer.\n\"Cesurlara saygımız var ama bedelini ödemelisin.\""
   },
-  Event_80631_Name = {Text = "Nigelman"},
+  Event_80631_Name = {
+    Text = "Gölgelerin Dölü"
+  },
   Event_80632_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80632_Desc = {
     Text = "\nKaranlıktan yumuşak bir kahkaha yükselir.\n\"Seninle buluşmak için, seni bekliyorum.\"\n\"Sevimli küçük böcek.\""
@@ -16698,7 +18003,7 @@ local Text_Event = readonly({
   },
   Event_80633_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80633_Desc = {
-    Text = "Saldırın altında, bu çarpık ve tuhaf siluetler sonunda kaçıp kurtuldu.\nÇevre sessiz, yalnızca kalbin sessizce ağlıyor.\nMeğer bu, \"Onun\"Çocukluğu imiş."
+    Text = "Saldırın altında, bükülmüş, Grotesk figürler grubu sonunda kaçar.\nSessizlik seni sarar; yalnızca kalp atışların sessizce ağlar.\nDemek \"Onun\"Çocukluğu böyle görünüyor."
   },
   Event_80633_Name = {
     Text = "\"Onun\"Çocukluğu"
@@ -16712,7 +18017,7 @@ local Text_Event = readonly({
   },
   Event_80636_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80636_Desc = {
-    Text = "\"@3 İsyankâr\"\nVızıldayan ses yavaşça zayıflar, ta ki yok olana dek; geriye yalnızca son sözler kalır.\n“İnsanlığın Işığı’nı koruyarak bu zalim dünyada hayatta kalamazsın.”"
+    Text = "\"@3 İsyankâr\"\nVızıldayan ses yavaşça zayıflar, ta ki yok olana dek; geriye yalnızca son sözler kalır.\n \"İnsanlığın Işığı’nı koruyarak bu zalim dünyada hayatta kalamazsın.\""
   },
   Event_80636_Name = {
     Text = "Karanlık Kurtuluş"
@@ -16729,16 +18034,12 @@ local Text_Event = readonly({
   Event_80637_Desc = {
     Text = "\"Ben kafese kapatılmış bir kuşum, birçok odadan oluşan bir avluya hapsedilmiş.\"\nKaranlıkta belirsiz silüetler dolaşır—ölülerin Takıntı’larından geriye kalan Kalıntı Nüsha’lar.\n\"Adına akıl hastanesi diyorlar, ama biliyorum ki bu, toplumsal Kurallar’a boyun eğmeyen özgür kuşları tutsak eden, insanlara özgü özel bir kafes.\"\n\"Ama bir kuş uçamıyorsa, hâlâ kuş sayılır mı?\"\nTakıntı’lar etrafında toplanır, Kurtuluş için yalvarır.\n\"Lütfen kanatlarımı Kırılma’ya uğrat, uçmaktan yoruldum.\""
   },
-  Event_80637_Name = {
-    Text = "İçi Boş İnsan"
-  },
+  Event_80637_Name = {Text = "Boş Olan"},
   Event_80638_ChoiceDesc1 = {Text = "[Leave]"},
   Event_80638_Desc = {
-    Text = "\"...\"\n\"......\"\n\".........\"\nGölge aniden titriyor ve bedenine karışıp eriyor.\n\"Dostum, en kıymetli şeylerini korumak için ilerle.\"\n\"Biz çoktan göçüp gitmiş olsak da, son lütfumuzu sunmaya hâlâ razıyız... senin rüyan için.\""
+    Text = "\"...\"\n\"......\"\n\".........\"\nGölge aniden titriyor ve vücudunun içinde eriyor.\n\"Dostum, en değerli şeylerini korumak için ilerle.\"\n\"Bizler çoktan göçüp gitmiş olsak da, hayalin uğruna... son lütfumuzu bahşetmeye hâlâ hazırız.\""
   },
-  Event_80638_Name = {
-    Text = "İçi Boş İnsan"
-  },
+  Event_80638_Name = {Text = "Boş Olan"},
   Event_80639_ChoiceDesc1 = {
     Text = "[Choose Emotion] Arg1 YP Kurtar"
   },
@@ -16749,7 +18050,7 @@ local Text_Event = readonly({
     Text = "[Refuse to Choose] 25 Kara Mühür al"
   },
   Event_80639_Desc = {
-    Text = "“Seç, seç.”\nKoşarcasına akıp giden karanlıkta sayısız fısıltı yankılandı.\nSes hafifçe hipnotiktir, sende çılgın bir fantazma uyandıran sonsuz bir büyü taşıyormuş gibidir.\nBeyninin deliliğe gömülüp bedenden kıvranarak uzaklaştığını, kalbinin ise bir tür bilinç kazanmış gibi çığlık atıp seni çağırdığını hissediyorsun.\n“Seç, seç.”\n“Akılcılığı mı yoksa duyguyu mu koruyacaksın; bir seçim yapmak zorundasın.”"
+    Text = "\"Seç, seç.\"\nKoşarcasına akıp giden karanlıkta sayısız fısıltı yankılandı.\nSes hafifçe hipnotiktir, sende çılgın bir fantazma uyandıran sonsuz bir büyü taşıyormuş gibidir.\nBeyninin deliliğe gömülüp bedenden kıvranarak uzaklaştığını, kalbinin ise bir tür bilinç kazanmış gibi çığlık atıp seni çağırdığını hissediyorsun.\n \"Seç, seç.\"\n \"Akılcılığı mı yoksa duyguyu mu koruyacaksın; bir seçim yapmak zorundasın.\""
   },
   Event_80639_Name = {
     Text = "Humanity's Toll"
@@ -17227,7 +18528,7 @@ local Text_Event = readonly({
     Text = "Lezzetin Tadını Çıkar"
   },
   Event_91509_ChoiceDesc1 = {
-    Text = "[Ignite] Gümüş Kalıntı \"(RelicConfig.Arg2)\"yı elde et, ancak \"(Skill.Arg1)\" geliştir."
+    Text = "[Ateşle] \"(RelicConfig.Arg2)\" Gümüş Kalıntısını elde et ancak \"(Skill.Arg1)\" geliştir."
   },
   Event_91509_ChoiceDesc2 = {
     Text = "[The Vigil] Gümüş Kalıntı \"(RelicConfig.Arg2)\"yı elde et, ancak \"(Skill.Arg1)\" geliştir."

@@ -13,8 +13,7 @@ function ActivityTurntableItem:OnBind(binder)
   binder:BindToText(self.ui.Text_PrizeInfo, function()
     local leftNum = self:GetLeftNum()
     local maxNum = self:GetMaxNum()
-    do return LT.Text end
-    return LT.Text, "PrizeNum" .. self.idx + 1, self.idx + 1
+    return LT.Text("PrizeNum" .. self.idx + 1)
   end)
   self:BindRewards()
 end
@@ -51,12 +50,10 @@ function ActivityTurntableItem:BindRewards()
       ItemDataUtils.ShowItemDetailTips(self.binder, self.ui.uiNode, nil, item.itemTid)
     end)
     self.binder:BindToText(itemResUI.Text_RemainCount, function()
-      do return LT.Textf, "Event_ItemUseLeftCnt", TurntableDataUtils.GetDropLeftNum(self.turntableTid, item.dropItemId) end
-      return LT.Textf, "Event_ItemUseLeftCnt", TurntableDataUtils.GetDropLeftNum(self.turntableTid, item.dropItemId)
+      return LT.Textf("Event_ItemUseLeftCnt", TurntableDataUtils.GetDropLeftNum(self.turntableTid, item.dropItemId))
     end)
     self.binder:BindToVisible(itemResUI.Image_Get, function()
-      do return TurntableDataUtils.IsGot, self.turntableTid end
-      return TurntableDataUtils.IsGot, self.turntableTid, item.dropItemId
+      return TurntableDataUtils.IsGot(self.turntableTid, item.dropItemId)
     end)
   end
 end

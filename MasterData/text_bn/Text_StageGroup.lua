@@ -66,7 +66,7 @@ local Text_StageGroup = readonly({
     Text = "স্বর্গলোক"
   },
   StageGroup_118157_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_118158_Desc = {
     Text = "বৃহৎ ক্রুজ জাহাজ “প্যারাডাইস” হলো সাগরচারীদের অর্ডারের নিবাস, যারা সীমাহীন সাগর পাড়ি দেয়。\nতোমার মনোবাঞ্ছা এই জাহাজে অর্পণ করো, আর যে সুখ তুমি খুঁজছ, তার শেষ আর থাকবে না।"
@@ -261,7 +261,7 @@ local Text_StageGroup = readonly({
     Text = "ভাগ্যবুনন মঞ্চ"
   },
   StageGroup_125685_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_126265_Name = {
     Text = "স্পয়লার দেবেন না"
@@ -381,7 +381,7 @@ local Text_StageGroup = readonly({
     Text = "লোভীদের ওপর আরও বর্ষিত হয়; যারা সহজে তৃপ্ত, তাদের হাত থেকে একসময় যা কিছু ছিল, সবই ছিনিয়ে নেওয়া হয়।\nআমরা যখন সাগরের দিকে তাকাই, কেবল তার বিস্তার আর সৌন্দর্যের দিকে তাকাই না; সাগর গিলে নেয় স্মৃতিচারণ, সাগর গিলে নেয় ভয়, আর তার স্রোতগুলোর সব সংযোগ বিন্দু এক নিমেষে বিলীন হয়ে যায়।\nসাগর তোমাকে ডাকে, নীরবতার চিরন্তন নিঃসঙ্গতায় ডুবে যেতে।"
   },
   StageGroup_130895_Name = {
-    Text = "আসক্তি"
+    Text = "তীর আর নয়"
   },
   StageGroup_130895_TypeText = {
     Text = "মানসের গভীর অবগাহন"
@@ -681,7 +681,7 @@ local Text_StageGroup = readonly({
     Text = "পর্বত ভোজ"
   },
   StageGroup_146256_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_146257_Desc = {
     Text = "পর্বতমালা বিশ্বের শেষ প্রান্তে দাঁড়িয়ে আছে।\nচিরতুষারাবৃত বিস্তীর্ণ বরফের উপর, প্রাচীন ক্ষুধা দীর্ঘ গভীর নিদ্রা থেকে জাগরণ লাভ করছে।\nপর্বত তার বিশাল রক্তাক্ত মুখ হাঁ করে, গভীর ও বিদ্রূপাত্মক হাসিতে ফেটে পড়ে।\nধৈর্য ধরে প্রহরা করো—প্রার্থনাকারীরা ইতিমধ্যে ভোজের পথে রওনা হয়েছে।"
@@ -691,87 +691,6 @@ local Text_StageGroup = readonly({
   },
   StageGroup_146257_TypeText = {
     Text = "তদন্ত"
-  },
-  StageGroup_146787_Desc = {
-    Text = "যে প্রজন্ম চলে গেছে, কেউ তাদের স্মরণ করে না, আর যে প্রজন্ম আসবে, পরবর্তী মানুষেরাও তাদের স্মরণ করবে না।\nবিগত দিনের প্রতি আসক্তি যেন বায়ু ধরার চেষ্টা, তাই আমি জীবনকে ঘৃণা করি।"
-  },
-  StageGroup_146787_Name = {
-    Text = "পাঁচ দিনের গল্প"
-  },
-  StageGroup_146787_TypeText = {
-    Text = "মানসের গভীর অবগাহন"
-  },
-  StageGroup_146788_Name = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146788_TypeText = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146789_Name = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146789_TypeText = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146790_Name = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146790_TypeText = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146791_Name = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146791_TypeText = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146792_Desc = {
-    Text = "যে প্রজন্ম চলে গেছে, কেউ তাদের স্মরণ করে না, আর যে প্রজন্ম আসবে, পরবর্তী মানুষেরাও তাদের স্মরণ করবে না।\nবিগত দিনের প্রতি আসক্তি যেন বায়ু ধরার চেষ্টা, তাই আমি জীবনকে ঘৃণা করি।"
-  },
-  StageGroup_146792_Name = {
-    Text = "পাঁচ দিনের গল্প"
-  },
-  StageGroup_146792_TypeText = {
-    Text = "মানসের গভীর অবগাহন"
-  },
-  StageGroup_146793_Name = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146793_TypeText = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146794_Name = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146794_TypeText = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146795_Desc = {
-    Text = "যে প্রজন্ম চলে গেছে, কেউ তাদের স্মরণ করে না, আর যে প্রজন্ম আসবে, পরবর্তী মানুষেরাও তাদের স্মরণ করবে না।\nবিগত দিনের প্রতি আসক্তি যেন বায়ু ধরার চেষ্টা, তাই আমি জীবনকে ঘৃণা করি।"
-  },
-  StageGroup_146795_Name = {
-    Text = "পাঁচ দিনের গল্প"
-  },
-  StageGroup_146795_TypeText = {
-    Text = "মানসের গভীর অবগাহন"
-  },
-  StageGroup_146796_Name = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146796_TypeText = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146797_Name = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146797_TypeText = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146798_Name = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
-  },
-  StageGroup_146798_TypeText = {
-    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
   },
   StageGroup_147362_Name = {
     Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
@@ -848,6 +767,198 @@ local Text_StageGroup = readonly({
   StageGroup_147780_TypeText = {
     Text = "উন্মত্ত আকাশগামী রেল"
   },
+  StageGroup_148848_Name = {
+    Text = "বিপজ্জনক আসন"
+  },
+  StageGroup_148848_TypeText = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  StageGroup_148849_Name = {
+    Text = "ক্ষোভের পানে তীর্থযাত্রা"
+  },
+  StageGroup_148849_TypeText = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  StageGroup_148850_Name = {
+    Text = "অদৃশ্য নাইট"
+  },
+  StageGroup_148850_TypeText = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  StageGroup_148851_Desc = {
+    Text = "যে প্রজন্ম চলে গেছে, কেউ তাদের স্মরণ করে না, আর যে প্রজন্ম আসবে, পরবর্তী মানুষেরাও তাদের স্মরণ করবে না।\nবিগত দিনের প্রতি আসক্তি যেন বায়ু ধরার চেষ্টা, তাই আমি জীবনকে ঘৃণা করি।"
+  },
+  StageGroup_148851_Name = {
+    Text = "পাঁচ দিনের গল্প"
+  },
+  StageGroup_148851_TypeText = {
+    Text = "মানসের গভীর অবগাহন"
+  },
+  StageGroup_148852_Name = {
+    Text = "ঊষর প্রান্তরের শেষপ্রান্ত"
+  },
+  StageGroup_148852_TypeText = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  StageGroup_148853_Name = {
+    Text = "অপূর্ণ সাক্ষাৎ"
+  },
+  StageGroup_148853_TypeText = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  StageGroup_148854_Name = {
+    Text = "আলোয় প্রত্যাবর্তন"
+  },
+  StageGroup_148854_TypeText = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  StageGroup_148855_Desc = {
+    Text = "যে প্রজন্ম চলে গেছে, কেউ তাদের স্মরণ করে না, আর যে প্রজন্ম আসবে, পরবর্তী মানুষেরাও তাদের স্মরণ করবে না।\nবিগত দিনের প্রতি আসক্তি যেন বায়ু ধরার চেষ্টা, তাই আমি জীবনকে ঘৃণা করি।"
+  },
+  StageGroup_148855_Name = {
+    Text = "পাঁচ দিনের গল্প"
+  },
+  StageGroup_148855_TypeText = {
+    Text = "মানসের গভীর অবগাহন"
+  },
+  StageGroup_148856_Name = {
+    Text = "যুদ্ধের অবশিষ্ট শুষ্ক কঙ্কাল"
+  },
+  StageGroup_148856_TypeText = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  StageGroup_148857_Desc = {
+    Text = "যে প্রজন্ম চলে গেছে, কেউ তাদের স্মরণ করে না, আর যে প্রজন্ম আসবে, পরবর্তী মানুষেরাও তাদের স্মরণ করবে না।\nবিগত দিনের প্রতি আসক্তি যেন বায়ু ধরার চেষ্টা, তাই আমি জীবনকে ঘৃণা করি।"
+  },
+  StageGroup_148857_Name = {
+    Text = "পাঁচ দিনের গল্প"
+  },
+  StageGroup_148857_TypeText = {
+    Text = "মানসের গভীর অবগাহন"
+  },
+  StageGroup_148858_Name = {
+    Text = "অন্ধকার মিনার"
+  },
+  StageGroup_148858_TypeText = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  StageGroup_148859_Name = {
+    Text = "মায়াবী ছায়ার প্রলোভন"
+  },
+  StageGroup_148859_TypeText = {
+    Text = "পবিত্র গ্রেইল সন্ধানের যাত্রা"
+  },
+  StageGroup_151447_Desc = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_151447_Name = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_151447_TypeText = {
+    Text = "তদন্ত: কঠিন"
+  },
+  StageGroup_151448_Desc = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_151448_Name = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_151448_TypeText = {
+    Text = "তদন্ত"
+  },
+  StageGroup_151834_Name = {
+    Text = "ভোর এসে গেছে"
+  },
+  StageGroup_151834_TypeText = {
+    Text = "খুনের রহস্যের রাত"
+  },
+  StageGroup_151835_Name = {
+    Text = "ওষুধ প্রয়োগ"
+  },
+  StageGroup_151835_TypeText = {
+    Text = "খুনের রহস্যের রাত"
+  },
+  StageGroup_151836_Name = {
+    Text = "স্নাইপিং"
+  },
+  StageGroup_151836_TypeText = {
+    Text = "খুনের রহস্যের রাত"
+  },
+  StageGroup_151837_Desc = {
+    Text = "আমরা সবাই জানি গল্পের শেষ কী, চলো শুরু থেকে আবার একবার শুরু করি。\nঅনেক、অনেক কাল আগে, একটি কোকিল, চড়ুই পাখির বাসায় চোখ মেলল।"
+  },
+  StageGroup_151837_Name = {
+    Text = "রাজকুমারীর ডায়েরি"
+  },
+  StageGroup_151837_TypeText = {
+    Text = "মানসের গভীর অবগাহন"
+  },
+  StageGroup_151838_Name = {
+    Text = "হত্যাযজ্ঞ"
+  },
+  StageGroup_151838_TypeText = {
+    Text = "খুনের রহস্যের রাত"
+  },
+  StageGroup_151839_Name = {
+    Text = "ভবিষ্যদ্বাণী"
+  },
+  StageGroup_151839_TypeText = {
+    Text = "খুনের রহস্যের রাত"
+  },
+  StageGroup_151840_Name = {
+    Text = "পাহারা"
+  },
+  StageGroup_151840_TypeText = {
+    Text = "খুনের রহস্যের রাত"
+  },
+  StageGroup_151841_Name = {
+    Text = "রাত নামলে চোখ বন্ধ করো"
+  },
+  StageGroup_151841_TypeText = {
+    Text = "খুনের রহস্যের রাত"
+  },
+  StageGroup_152734_Name = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_152734_TypeText = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_152735_Name = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_152735_TypeText = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153806_Name = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153806_TypeText = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153807_Name = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153807_TypeText = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153808_Name = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153808_TypeText = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153809_Name = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153809_TypeText = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153810_Name = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
+  StageGroup_153810_TypeText = {
+    Text = "প্রধান গুণ এলোমেলোভাবে বাছাই হবে ক্রিটিক্যাল হার, ক্রিটিক্যাল ক্ষতি, কীফ্লেয়ার পুনরুৎপাদন স্তর, অথবা অ্যালিমাস পুনরুদ্ধার স্তর থেকে।"
+  },
   StageGroup_15868_Desc = {
     Text = "ধসে পড়া মূর্তি তার জনগণকে নির্নিমেষে দেখে;\nতাদের টিকে থাকা, বংশবৃদ্ধি, সংঘাত—আর সময়ের সঙ্গে সঙ্গে তাকে সম্পূর্ণ ভুলে যাওয়া—সবই সে দেখে।\nধসে পড়া মূর্তি তার জনগণকে আকুল হয়ে কামনা করে..."
   },
@@ -897,7 +1008,7 @@ local Text_StageGroup = readonly({
     Text = "মহাজাগতিক অবশেষ"
   },
   StageGroup_15873_Desc = {
-    Text = "লন্ডিনিয়াম তার দ্যুতিময় শিল্পসভ্যতা এবং শহরকে আচ্ছন্ন করে রাখা সীসাভারী কুয়াশার জন্য সুবিখ্যাত।\nকুয়াশা সর্বত্র—পথচারীদের কাছে, তা কেবলই এক আকস্মিক, অর্থহীন অসুবিধা মাত্র।"
+    Text = "লন্ডিনিয়াম তার উজ্জ্বল শিল্প সভ্যতা এবং শহরকে ঢেকে রাখা সীসা-ধূসর ঘন কুয়াশার জন্য সুপরিচিত。\nকুয়াশা সর্বত্র বিদ্যমান, যা পথচারীদের কাছে বরং এক ধরণের আকস্মিক、অর্থহীন অসুবিধা ছাড়া কিছুই নয়。"
   },
   StageGroup_15873_Name = {
     Text = "বিচিত্র কুয়াশার নগরী"
@@ -1119,7 +1230,7 @@ local Text_StageGroup = readonly({
     Text = "মোমের প্রতিকৃতির নামে"
   },
   StageGroup_15895_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_15896_Desc = {
     Text = "কুয়াশা ঢেকে রেখেছে প্রাচীন নগরী লন্ডিনিয়ামকে, আর যেখানে ম্লান রাস্তার আলো পৌঁছায় না, সেখানে ওত পেতে আছে অন্ধকার।"
@@ -1218,7 +1329,7 @@ local Text_StageGroup = readonly({
     Text = "ঝড়ের চক্ষু"
   },
   StageGroup_15905_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_15906_Desc = {
     Text = "অতিথিপরায়ণ শহর রাই-এ তোমাকে স্বাগত—যেখানে শীতের রাতে কুকুরের ঘেউঘেউ প্রতিটি আগন্তুককে ঘরের মতো অনুভূতি দেয়।"
@@ -1227,7 +1338,7 @@ local Text_StageGroup = readonly({
     Text = "শিকারী কুকুর থেকে সাবধান"
   },
   StageGroup_15906_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_15907_Desc = {
     Text = "এক অদ্ভুত জাহাজ; এক অদ্ভুত মেয়ে; আর অদ্ভুত শত্রুরা। সাগরে ভেসে চলতে চলতে, আমাদের অনুসন্ধান কর্মকর্তাদের জন্য অপেক্ষা করছে নিয়তির বিরুদ্ধে এক সংগ্রাম..."
@@ -1335,7 +1446,7 @@ local Text_StageGroup = readonly({
     Text = "পূর্ব জেলার রহস্য"
   },
   StageGroup_15917_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_15918_Desc = {
     Text = "একটি মোম জাদুঘর, যেখানে প্রবেশ ফ্রি。\nএর কালো, গহ্বরের মতো দরজা কেবল মধ্যরাতে খোলে, অশুভ অভিপ্রায় নিয়ে আসা অতিথিদের নীরব অভ্যর্থনা জানিয়ে..."
@@ -1371,7 +1482,7 @@ local Text_StageGroup = readonly({
     Text = "নীরবতার রাজ্যে"
   },
   StageGroup_15921_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_15922_Desc = {
     Text = "অতিথিপরায়ণ শহর রাই-এ তোমাকে স্বাগত—যেখানে শীতের রাতে কুকুরের ঘেউঘেউ প্রতিটি আগন্তুককে ঘরের মতো অনুভূতি দেয়।"
@@ -1614,7 +1725,7 @@ local Text_StageGroup = readonly({
     Text = "বিকৃত তারকারাজি"
   },
   StageGroup_15946_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_15947_Desc = {
     Text = "প্রতিটি বৃষ্টিভেজা রাতই খুনের এক ফিসফিসানি নিয়ে আসে。\nএইবার, তুমি একাই রওনা হয়েছ রাই-এর উত্তরে অবস্থিত রেনি টাউনে, এক অদ্ভুত কেসের অনুসন্ধানে..."
@@ -1956,7 +2067,7 @@ local Text_StageGroup = readonly({
     Text = "বিশেষ অপস"
   },
   StageGroup_24552_Desc = {
-    Text = "তুমি এক পা বাড়াও, আর পেরিয়ে যাও অন্য এক কাল ও পরিসরে।"
+    Text = "তুমি এক পা এগিয়ে গেলে, আরেকটি সময়-স্থানে প্রবেশ করলে।"
   },
   StageGroup_24552_Name = {
     Text = "এক পা দূরে"
@@ -1965,7 +2076,7 @@ local Text_StageGroup = readonly({
     Text = "মানসের গভীর অবগাহন"
   },
   StageGroup_24553_Desc = {
-    Text = "তুমি এক পা বাড়াও, আর পেরিয়ে যাও অন্য এক কাল ও পরিসরে।"
+    Text = "তুমি এক পা এগিয়ে গেলে, আরেকটি সময়-স্থানে প্রবেশ করলে।"
   },
   StageGroup_24553_Name = {
     Text = "এক পা দূরে"
@@ -1974,7 +2085,7 @@ local Text_StageGroup = readonly({
     Text = "মানসের গভীর অবগাহন"
   },
   StageGroup_24554_Desc = {
-    Text = "তুমি এক পা বাড়াও, আর পেরিয়ে যাও অন্য এক কাল ও পরিসরে।"
+    Text = "তুমি এক পা এগিয়ে গেলে, আরেকটি সময়-স্থানে প্রবেশ করলে।"
   },
   StageGroup_24554_Name = {
     Text = "এক পা দূরে"
@@ -2491,7 +2602,7 @@ local Text_StageGroup = readonly({
     Text = "কামনার স্রোত"
   },
   StageGroup_48869_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_48870_Desc = {
     Text = "রেমুয়াহে, কাদাথের মধ্যভাগে অবস্থিত এক মরুভূমি-রাষ্ট্র।\n\"পবিত্র নদী\"র স্নেহে লালিত আরাম সভ্যতা নীরবে উত্থিত হয়—আর নীরবেই মিলিয়ে যায়..."
@@ -2527,7 +2638,7 @@ local Text_StageGroup = readonly({
     Text = "বালুসাগরের ধ্বংসাবশেষ"
   },
   StageGroup_49370_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ১০"
+    Text = "থাইস ইভেন্ট স্টেজ 10"
   },
   StageGroup_49370_Name = {
     Text = "ডিম্বকের স্ফুলিঙ্গ"
@@ -2536,7 +2647,7 @@ local Text_StageGroup = readonly({
     Text = "বিশৃঙ্খল কামনা"
   },
   StageGroup_49371_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ৯"
+    Text = "থাইস ইভেন্ট স্টেজ 9"
   },
   StageGroup_49371_Name = {
     Text = "পুনর্জন্ম পুষ্প"
@@ -2545,7 +2656,7 @@ local Text_StageGroup = readonly({
     Text = "বিশৃঙ্খল কামনা"
   },
   StageGroup_49372_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ৮"
+    Text = "থাইস ইভেন্ট স্টেজ 8"
   },
   StageGroup_49372_Name = {
     Text = "বৃদ্ধির বলয়"
@@ -2554,7 +2665,7 @@ local Text_StageGroup = readonly({
     Text = "বিশৃঙ্খল কামনা"
   },
   StageGroup_49373_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ৩"
+    Text = "থাইস ইভেন্ট স্টেজ 3"
   },
   StageGroup_49373_Name = {
     Text = "পরাগায়নের নৃত্য"
@@ -2563,7 +2674,7 @@ local Text_StageGroup = readonly({
     Text = "বিশৃঙ্খল কামনা"
   },
   StageGroup_49374_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ২"
+    Text = "থাইস ইভেন্ট স্টেজ 2"
   },
   StageGroup_49374_Name = {
     Text = "মধুগ্রন্থির দীপ্তি"
@@ -2572,7 +2683,7 @@ local Text_StageGroup = readonly({
     Text = "বিশৃঙ্খল কামনা"
   },
   StageGroup_49375_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ১"
+    Text = "থাইস ইভেন্ট স্টেজ 1"
   },
   StageGroup_49375_Name = {
     Text = "বৃতির আলিঙ্গন"
@@ -2581,7 +2692,7 @@ local Text_StageGroup = readonly({
     Text = "বিশৃঙ্খল কামনা"
   },
   StageGroup_49376_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ৭"
+    Text = "থাইস ইভেন্ট স্টেজ 7"
   },
   StageGroup_49376_Name = {
     Text = "অঙ্কুরিত আশা"
@@ -2590,7 +2701,7 @@ local Text_StageGroup = readonly({
     Text = "বিশৃঙ্খল কামনা"
   },
   StageGroup_49377_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ৬"
+    Text = "থাইস ইভেন্ট স্টেজ 6"
   },
   StageGroup_49377_Name = {
     Text = "মূলের সূচনা"
@@ -2599,7 +2710,7 @@ local Text_StageGroup = readonly({
     Text = "বিশৃঙ্খল কামনা"
   },
   StageGroup_49378_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ৫"
+    Text = "থাইস ইভেন্ট স্টেজ 5"
   },
   StageGroup_49378_Name = {
     Text = "ঝরা ফসল"
@@ -2608,7 +2719,7 @@ local Text_StageGroup = readonly({
     Text = "বিশৃঙ্খল কামনা"
   },
   StageGroup_49379_Desc = {
-    Text = "থাইস ইভেন্ট স্টেজ ৪"
+    Text = "থাইস ইভেন্ট স্টেজ 4"
   },
   StageGroup_49379_Name = {
     Text = "বহুভ্রূণ প্রজনন"
@@ -3361,7 +3472,7 @@ local Text_StageGroup = readonly({
     Text = "বন্যপশুর উচ্চাকাঙ্ক্ষা"
   },
   StageGroup_55796_Name = {
-    Text = "প্রত্যাবর্তন"
+    Text = "প্রত্যাবর্তক"
   },
   StageGroup_55796_TypeText = {
     Text = "বন্যপশুর উচ্চাকাঙ্ক্ষা"
@@ -3761,7 +3872,7 @@ local Text_StageGroup = readonly({
     Text = "অন্তিম সুরলহরী"
   },
   StageGroup_58906_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_66376_Name = {
     Text = "দরিদ্রাশ্রম: বিলাপের দৃশ্য"
@@ -3812,7 +3923,7 @@ local Text_StageGroup = readonly({
     Text = "দীর্ঘ স্বপ্নের সমাপ্তি"
   },
   StageGroup_67785_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_67786_Desc = {
     Text = "তার একটি দীর্ঘ স্বপ্ন ছিল।\nসে স্বপ্ন দেখেছিল দেবতা আর তারার; ধুলো থেকে সভ্যতার জন্ম, আর সভ্যতার ধুলোয় ফিরে যাওয়া।\nসে স্বপ্ন দেখেছিল ঘৃণা আর ভালোবাসার; আনন্দ আর ভয়ের।\nহঠাৎ চমকে উঠে তার ঘুম ভাঙল। তার স্বপ্নের সবকিছু—কখনোই ছিল না।"
@@ -4217,7 +4328,7 @@ local Text_StageGroup = readonly({
     Text = "অস্থিভোজ উৎসব"
   },
   StageGroup_72073_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_72074_Desc = {
     Text = "সমষ্টিগত অবচেতন মনের গড়া এক স্যানাটোরিয়াম।\nএখানে খোলসের ডিজলিউশন শেষ নয়; শেষ হচ্ছে মনের মৃত্যুতে।\nযারা প্রবেশ করবে, অনুগ্রহ করে তোমার সুস্থতা অটুট রেখো। নিজের মনের গোলকধাঁধা পেরোতে গিয়ে তোমার একমাত্র ভরসা হবে তোমার মানবতার দীপ্তি।"
@@ -4226,7 +4337,7 @@ local Text_StageGroup = readonly({
     Text = "রূপান্তর"
   },
   StageGroup_72074_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_72075_Desc = {
     Text = "ধূসর কুয়াশার গর্ভে চাপা পড়ে আছে এক প্রাচীন নগরের ধ্বংসাবশেষ।\nআলোহীন নক্ষত্রের শূন্যতা পেরিয়ে যাও, ক্ষতবিক্ষত মাত্রা-জুড়ে পরম ইচ্ছাশক্তি‑র বিচ্ছিন্ন চিন্তাখণ্ডের সঙ্গে পুনর্মিলিত হতে।"
@@ -4235,7 +4346,7 @@ local Text_StageGroup = readonly({
     Text = "কুয়াশা নগরে প্রত্যাবর্তন"
   },
   StageGroup_72075_TypeText = {
-    Text = "তদন্তের জটিলতা"
+    Text = "তদন্ত: কঠিন"
   },
   StageGroup_74236_Desc = {
     Text = "সেই রাতে, যখন আকাশ অগ্নিশিখায় দাউদাউ করে জ্বলছিল, তখন শুধু তার শিল্পই পুনর্জন্ম লাভ করেনি।"
@@ -4268,7 +4379,7 @@ local Text_StageGroup = readonly({
     Text = "এক রহস্যময় উপস্থিতি এসে পৌঁছেছে ট্র্যাফেজে—শিংওয়ালা এক মেয়ে সকলের সামনে বাজি ছুড়ে দিল।\nশিশিরবিন্দু সংগ্রহ করো, শক্তিশালী প্রতিদ্বন্দ্বীদের পরাজিত করো, সবই আবারও একবার স্থানকে উল্টে দেওয়ার জন্য।\nযখন আকাশ চিরে নামা সিলভার আলো সবকিছুকে আলোকিত করা জ্বলন্ত সূর্যকে ভেঙে চুরমার করে দেয়, তখন মেয়েটি অবশেষে বুঝতে পারে।\nযা সে কখনোই ছাড়তে পারেনি, তা হলো অতীতে গেঁথে থাকা এক গভীর আবেশ।\nশৃঙ্খল ভেঙে গেলে, আবেশ ঝরে পড়লে, যাত্রার অন্তিম প্রান্তে পৌঁছানো সেই মেয়ে তার বন্ধুদের প্রতি সবচেয়ে আন্তরিক আশীর্বাদ নিবেদন করে।"
   },
   StageGroup_74338_Name = {
-    Text = "আমার পালা"
+    Text = "আমার পালা!"
   },
   StageGroup_74338_TypeText = {
     Text = "বহুমাত্রিক সংযোগ"
@@ -5669,7 +5780,7 @@ local Text_StageGroup = readonly({
     Text = "বিষণ্ণ জোয়ার"
   },
   StageGroup_81765_Name = {
-    Text = "পবিত্র প্রতিমার দৃষ্টি"
+    Text = "মূর্তির দৃষ্টি"
   },
   StageGroup_81765_TypeText = {
     Text = "বিষণ্ণ জোয়ার"
@@ -5705,241 +5816,241 @@ local Text_StageGroup = readonly({
     Text = "বিষণ্ণ জোয়ার"
   },
   StageGroup_83339_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83339_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83340_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83340_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83341_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83341_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83342_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83342_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83343_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83343_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83344_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83344_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83345_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83345_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83346_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83346_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83347_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83347_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83348_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83348_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83349_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83349_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83350_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83350_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83351_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83351_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83352_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83352_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83353_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83353_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83354_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83354_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83355_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83355_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83356_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83356_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83357_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83357_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83358_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83358_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83359_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83359_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83360_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83360_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83361_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83361_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83362_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83362_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83363_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83363_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83364_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83364_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83365_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83365_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83366_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83366_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83367_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83367_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83368_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83368_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83369_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83369_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83370_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83370_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83371_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83371_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83372_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83372_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83373_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83373_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83374_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83374_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83375_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83375_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83376_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83376_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83377_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83377_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83378_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83378_TypeText = {
     Text = "দল গঠন"
@@ -6065,661 +6176,661 @@ local Text_StageGroup = readonly({
     Text = "দল গঠন"
   },
   StageGroup_83399_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83399_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83400_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83400_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83401_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83401_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83402_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83402_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83403_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83403_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83404_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83404_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83405_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83405_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83406_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83406_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83407_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83407_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83408_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83408_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83409_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83409_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83410_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83410_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83411_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83411_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83412_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83412_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83413_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83413_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83414_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83414_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83415_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83415_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83416_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83416_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83417_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83417_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83418_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83418_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83419_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83419_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83420_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83420_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83421_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83421_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83422_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83422_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83423_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83423_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83424_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83424_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83425_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83425_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83426_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83426_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83427_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83427_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83428_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83428_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83429_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83429_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83430_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83430_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83431_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83431_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83432_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83432_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83433_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83433_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83434_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83434_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83435_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83435_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83436_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83436_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83437_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83437_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83438_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83438_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83439_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83439_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83440_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83440_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83441_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83441_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83442_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83442_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83443_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83443_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83444_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83444_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83445_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83445_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83446_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83446_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83447_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83447_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83448_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83448_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83449_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83449_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83450_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83450_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83451_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83451_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83452_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83452_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83453_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83453_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83454_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83454_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83455_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83455_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83456_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83456_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83457_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83457_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83458_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83458_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83459_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83459_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83460_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83460_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83461_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83461_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83462_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83462_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83463_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83463_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83464_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83464_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83465_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83465_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83466_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83466_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83467_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83467_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83468_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83468_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83469_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83469_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83470_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83470_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83471_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83471_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83472_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83472_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83473_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83473_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83474_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83474_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83475_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83475_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83476_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83476_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83477_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83477_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83478_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83478_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83479_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83479_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83480_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83480_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83481_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83481_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83482_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83482_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83483_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83483_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83484_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83484_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83485_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83485_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83486_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83486_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83487_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83487_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83488_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83488_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83489_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83489_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83490_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83490_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83491_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83491_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83492_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83492_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83493_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83493_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83494_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83494_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83495_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83495_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83496_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83496_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83497_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83497_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83498_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83498_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83499_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83499_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83500_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83500_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83501_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83501_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83502_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83502_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83503_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83503_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83504_Name = {
-    Text = "ওয়েভ 4"
+    Text = "চতুর্থ নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83504_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83505_Name = {
-    Text = "ওয়েভ 5"
+    Text = "পঞ্চম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83505_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83506_Name = {
-    Text = "ওয়েভ 1"
+    Text = "প্রথম নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83506_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83507_Name = {
-    Text = "ওয়েভ 2"
+    Text = "দ্বিতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83507_TypeText = {
     Text = "দল গঠন"
   },
   StageGroup_83508_Name = {
-    Text = "ওয়েভ 3"
+    Text = "তৃতীয় নিষিদ্ধ অঞ্চল"
   },
   StageGroup_83508_TypeText = {
     Text = "দল গঠন"

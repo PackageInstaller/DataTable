@@ -86,18 +86,13 @@ function AwakerSelectShowingView:_RefreshList()
 end
 
 function AwakerSelectShowingView:_BuildAwakerListView()
-  local cellPrefab = UIUtils.ReplaceCircularListWithTable(self.ui.ScrollView_Awaker_List)
-  if not cellPrefab then
-    return
-  end
-  self._cellPrefab = cellPrefab
-  local cellW = cellPrefab.transform.sizeDelta.x
-  local cellH = cellPrefab.transform.sizeDelta.y
+  local cellTrans = self.ui.UI_Awaker_Item_List.transform
+  local cellW = cellTrans.sizeDelta.x
+  local cellH = cellTrans.sizeDelta.y
   self._tableView = self:CreateTableview(self.ui.ScrollView_Awaker_List, function()
     return self._awakerGroup and #self._awakerGroup or 0
   end, function(view, idx)
-    do return self._OnAwakerCellAtIndex, self, view end
-    return self._OnAwakerCellAtIndex, self, view, idx
+    return self:_OnAwakerCellAtIndex(view, idx)
   end, function()
     return cellW, cellH
   end)
@@ -108,7 +103,7 @@ function AwakerSelectShowingView:_OnAwakerCellAtIndex(view, idx)
   if not awakerData then
     return nil
   end
-  local cell = self:DequeueCell(view, self._cellPrefab)
+  local cell = self:DequeueCell(view, self.ui.UI_Awaker_Item_List)
   local itemData = {
     awakerData = awakerData,
     clickFunc = function()

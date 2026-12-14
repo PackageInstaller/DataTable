@@ -2,19 +2,27 @@ __reload_all = true
 local System = require("System.System")
 local readonly = System.readonly
 local Text_Event = readonly({
-  Event_116371_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_116371_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_116371_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_116371_Name = {Text = "Crocevia"},
-  Event_116372_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_116371_Name = {
+    Text = "Punto di Contatto"
+  },
+  Event_116372_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_116372_Desc = {
     Text = "Hai attivato una stanza sconosciuta."
   },
   Event_116372_Name = {
     Text = "Sconosciuto"
   },
-  Event_116373_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_116373_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_116373_Desc = {
     Text = "Hai trovato il tesoro."
   },
@@ -27,27 +35,37 @@ local Text_Event = readonly({
   Event_116374_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_116374_Name = {Text = "Crocevia"},
-  Event_116389_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_116374_Name = {
+    Text = "Punto di Contatto"
+  },
+  Event_116389_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_116389_Desc = {
     Text = "Pinch sta ancora dormendo...zzZZ"
   },
   Event_116389_Name = {Text = "Pinch"},
-  Event_116429_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_116429_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_116429_Desc = {
     Text = "Hai attivato l'evento casuale 3."
   },
   Event_116429_Name = {
     Text = "Evento casuale 3"
   },
-  Event_116430_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_116430_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_116430_Desc = {
     Text = "Hai attivato l'evento casuale 1."
   },
   Event_116430_Name = {
     Text = "Evento casuale 1"
   },
-  Event_116431_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_116431_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_116431_Desc = {
     Text = "Hai attivato l'evento casuale 2."
   },
@@ -72,15 +90,9 @@ local Text_Event = readonly({
   Event_117280_Name = {
     Text = "Illusione di Murphy"
   },
-  Event_118414_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_118414_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_118414_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_118414_ChoiceDesc1 = {Text = "[3]"},
+  Event_118414_ChoiceDesc2 = {Text = "[6]"},
+  Event_118414_ChoiceDesc3 = {Text = "[1]"},
   Event_118414_Desc = {
     Text = [[
 I dadi rotolano, emettendo un suono gorgogliante.
@@ -90,7 +102,9 @@ Non lo sai, ma devi dare una risposta.]]
   Event_118414_Name = {
     Text = "Scommessa del Destino"
   },
-  Event_118415_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118415_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118415_Desc = {
     Text = "La tua risposta addolcisce il \"Cielo.\"\nTi bacia dolcemente la fronte.\nE lì, un fiore a forma d'onda sboccia."
   },
@@ -124,7 +138,9 @@ Non lo sai, ma devi dare una risposta.]]
   Event_118417_Name = {
     Text = "Scommessa del Destino"
   },
-  Event_118418_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118418_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118418_Desc = {
     Text = "Le esperienze trascendenti sono fugaci. Giungono senza preavviso e svaniscono altrettanto improvvisamente.\nMa almeno la tua testa è ancora intatta—non è davvero esplosa."
   },
@@ -140,7 +156,9 @@ Non lo sai, ma devi dare una risposta.]]
   Event_118419_Name = {
     Text = "Scommessa del Destino"
   },
-  Event_118420_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118420_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118420_Desc = {
     Text = "Lentamente, la melodia frenetica si trasforma in qualcosa di armonioso e sacro.\nFinalmente comprendi perché viene chiamato l'\"Inno Perfetto\"—\npoiché è, in verità, impeccabile."
   },
@@ -198,21 +216,27 @@ Non lo sai, ma devi dare una risposta.]]
   Event_118424_Name = {
     Text = "Prigione Cerebrale"
   },
-  Event_118425_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118425_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118425_Desc = {
     Text = "Nuoti disperatamente verso l'alto e rompi la superficie.\nAria, densa del profumo del mare, inonda i tuoi polmoni—un monito che il pericolo è ancora in agguato.\nMa sai che il vero cielo è sopra di te.\nProprio come la verità, non può essere celato da dolci menzogne."
   },
   Event_118425_Name = {
     Text = "Abbraccio del mare"
   },
-  Event_118426_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118426_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118426_Desc = {
     Text = "Nel momento in cui tocchi la corda del Desiderio, un dolore acuto sgorga dalle profondità della tua anima.\nLa tua paura, la tua Debolezza, la tua speranza e la tua agonia erompono, torcendosi in un cordone insanguinato che ti lega le mani.\nIn quell'istante, odi una voce esultare con malizia.\n\"Anima dal cuore buono, sarai ricompensata… e maledetta.\""
   },
   Event_118426_Name = {
     Text = "Desiderio Vincolante"
   },
-  Event_118427_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118427_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118427_Desc = {
     Text = "Il tuo tocco fa tremare le farfalle.\nDalla loro creazione, non hanno mai conosciuto tale dolcezza.\nSopraffatte, dimenticano come volare.\nInnumerevoli farfalle precipitano, rivelando la Macchina da scrivere nascosta sotto le loro ali.\nQuello strumento pietoso, ormai privo di vita, ha usato le sue ultime forze per battere una sola parola: \"libertà.\""
   },
@@ -231,7 +255,9 @@ Non lo sai, ma devi dare una risposta.]]
   Event_118428_Name = {
     Text = "Veglia sotto le Stelle"
   },
-  Event_118429_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118429_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118429_Desc = {
     Text = "Istintivamente ti copri le orecchie.\nMiracolosamente, il suono proveniente dal profondo della tua anima tace.\nMa è solo temporaneo."
   },
@@ -335,7 +361,9 @@ Non disturbare la follia del mare profondo.]]
   Event_118436_Name = {
     Text = "Scommessa del Destino"
   },
-  Event_118437_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118437_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118437_Desc = {
     Text = "\"Credi che non abbia tentato di reciderle? No—resistere al desiderio non fa che renderlo più forte!\"\nMentre le corde del desiderio si stringono, incidendo la carne, la voce emette un urlo disperato.\n\"Non potrò mai liberarmene... mai!\""
   },
@@ -359,7 +387,9 @@ Eppure per la gente, sembra solo un canto.
   Event_118438_Name = {
     Text = "Lamento impercepito"
   },
-  Event_118439_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118439_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118439_Desc = {
     Text = [[
 Quando le farfalle svaniscono, finalmente scorgi la macchina da scrivere sottostante.
@@ -368,7 +398,9 @@ Quel povero oggetto senza vita ha usato il suo ultimo respiro per battere due pa
   Event_118439_Name = {
     Text = "L'anima danza come una Farfalla"
   },
-  Event_118440_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118440_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118440_Desc = {
     Text = [[
 Nell'ombra del passato, una ragazza in un soffice cappotto ti saluta con la mano.
@@ -377,7 +409,9 @@ Non riesci a udire le sue parole, ma vedi il suo sorriso.]]
   Event_118440_Name = {
     Text = "Frattura Temporale"
   },
-  Event_118441_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118441_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118441_Desc = {
     Text = [[
 Il mare profondo torna al silenzio e all'ombra.
@@ -388,14 +422,18 @@ Per gli altri, non sei che un cuore pulsante alla deriva nell'abisso.]]
   Event_118441_Name = {
     Text = "Legge del Più Forte"
   },
-  Event_118442_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118442_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118442_Desc = {
     Text = "Questa volta non è l'ostacolo, ma i Navigatori a ridursi in cenere.\nLe stelle osservano in silenzio la scena, come hanno fatto per secoli, senza offrire risposta."
   },
   Event_118442_Name = {
     Text = "Veglia sotto le Stelle"
   },
-  Event_118443_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118443_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118443_Desc = {
     Text = "Nonostante il loro numero, i luridi ratti possiedono più coraggio che forza.\nIntimiditi dalla tua postura tenace, si disperdono nel panico."
   },
@@ -462,7 +500,9 @@ Per gli altri, non sei che un cuore pulsante alla deriva nell'abisso.]]
   Event_118448_Name = {
     Text = "Predica dell'Intangibile"
   },
-  Event_118449_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118449_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118449_Desc = {
     Text = "[@2 of @3……]\nUn'ondata di conoscenza, accompagnata da quella melodia blasfema, si riversa nel tuo cervello.\nMa la tua forma mortale ti limita, rendendo la saggezza cosmica al di là della tua portata.\nChe doloroso rimpianto."
   },
@@ -478,28 +518,36 @@ Per gli altri, non sei che un cuore pulsante alla deriva nell'abisso.]]
   Event_118450_Name = {
     Text = "Predica dell'Intangibile"
   },
-  Event_118451_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118451_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118451_Desc = {
     Text = "La tua accordatura non riesce a portare armonia alle sillabe caotiche.\nEppure la volontà invisibile ha riconosciuto il tuo sforzo.\nÈ un inizio."
   },
   Event_118451_Name = {
     Text = "L'Inno \"Perfetto\""
   },
-  Event_118452_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118452_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118452_Desc = {
     Text = "Tre figure tremavano, piangendo in silenzio.\nLa loro fede era stata messa in dubbio da te, e quella era la più grande offesa che un fanatico non poteva tollerare."
   },
   Event_118452_Name = {
     Text = "Il miglior sacrificio"
   },
-  Event_118453_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118453_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118453_Desc = {
     Text = "Nell'immagine del futuro, la ragazza con i tentacoli ti lanciò uno sguardo sprezzante e ti rimproverò.\n\"La vera forma della Madre Divina non può essere profanata.\"\nPoi l'immagine svanì e la frattura spazio-temporale si richiuse all'istante, lasciandoti a ricordare la scena di poco prima."
   },
   Event_118453_Name = {
     Text = "Frattura Temporale"
   },
-  Event_118454_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118454_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118454_Desc = {
     Text = [[
 Eludi i Navigatori e prosegui.
@@ -508,21 +556,27 @@ In alto, le stelle brillano sommessamente, come fanno da millenni.]]
   Event_118454_Name = {
     Text = "Veglia sotto le Stelle"
   },
-  Event_118455_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118455_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118455_Desc = {
     Text = "L'esistenza sconosciuta non ti ostacolò.\n\"Un giorno, farai Ritorno.\"\n\"Nessuno può rifiutare il Fato.\""
   },
   Event_118455_Name = {
     Text = "Scommessa del Destino"
   },
-  Event_118456_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118456_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118456_Desc = {
     Text = "Con un gesto rapido e deciso, le mani si afflosciano.\nMa non ti sfugge l'ultimo sospiro dell'altro.\nFinalmente è libero dai suoi desideri senza fine."
   },
   Event_118456_Name = {
     Text = "Desiderio Vincolante"
   },
-  Event_118457_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118457_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118457_Desc = {
     Text = "Non essere percepiti è il destino inevitabile del mondo.\nNessuno può provare completa empatia per un altro essere."
   },
@@ -558,14 +612,18 @@ Eppure per la gente, sembra solo un canto.
   Event_118459_Name = {
     Text = "Melodia Profanatrice"
   },
-  Event_118460_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118460_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118460_Desc = {
     Text = "Quelle ispirazioni, pensieri e fantasie si intrecciano, fondendosi nei colori più brillanti che si possano immaginare.\nVedi lo spazio piegarsi dentro il tuo corpo, il tempo vorticare al tuo comando.\nIn questo istante, sei onnipotente, onnisciente—un tutt'uno con il tempo e lo spazio.\nMa un tale potere ha sempre un prezzo."
   },
   Event_118460_Name = {
     Text = "Caleidoscopio del pensiero"
   },
-  Event_118461_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118461_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118461_Desc = {
     Text = "L'anima caotica guida il tuo cammino con lamenti striduli.\nÈ sicuro? Non puoi saperlo.\nLa tua unica scelta è andare avanti."
   },
@@ -589,7 +647,9 @@ Eppure per la gente, sembra solo un canto.
   Event_118462_Name = {
     Text = "Lamento impercepito"
   },
-  Event_118463_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118463_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118463_Desc = {
     Text = "L'anima caotica emette un sospiro dolente.\nSvanisce lentamente, eppure quel suono di pianto, quasi tangibile, si posa sul tuo cuore.\nTum, tum—il tuo battito cardiaco si sincronizza con la melodia del rito."
   },
@@ -605,7 +665,9 @@ Eppure per la gente, sembra solo un canto.
   Event_118464_Name = {
     Text = "Predica dell'Intangibile"
   },
-  Event_118465_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118465_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118465_Desc = {
     Text = "\"Il Cielo\" abbraccia la tua indisciplina.\nUn giorno, il figlio perduto tornerà nell'abbraccio della madre.\nPerché sei Senza Via di Fuga."
   },
@@ -674,7 +736,9 @@ Eppure per la gente, sembra solo un canto.
   Event_118469_Name = {
     Text = "Branco di Ratti Affamati"
   },
-  Event_118470_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118470_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118470_Desc = {
     Text = [[
 Il tuo rispetto conquista il favore di quegli occhi invisibili.
@@ -684,7 +748,9 @@ un marchio del Mare Profondo impresso su di te.]]
   Event_118470_Name = {
     Text = "Occhio del Mare Profondo"
   },
-  Event_118471_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118471_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118471_Desc = {
     Text = "Sotto il tuo sguardo imperterrito, il mare profondo lentamente si desta.\nOnde caotiche ribollono intorno a te, portando deliri indescrivibili.\nSenti l'ira dell'abisso—una benedizione e una maledizione intrecciate."
   },
@@ -708,14 +774,18 @@ Eppure per la gente, sembra solo un canto.
   Event_118472_Name = {
     Text = "Lamento impercepito"
   },
-  Event_118473_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118473_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118473_Desc = {
     Text = "Sangue, carne, vita.\nIl sacrificio è pronto, ora non resta che attendere in silenzio il banchetto divino."
   },
   Event_118473_Name = {
     Text = "Il miglior sacrificio"
   },
-  Event_118474_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118474_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118474_Desc = {
     Text = [[
 La farfalla comprende il tuo rifiuto.
@@ -725,21 +795,27 @@ Presto le ombre la inghiottono di nuovo. Questa volta le mancano le forze per lo
   Event_118474_Name = {
     Text = "Richiesta della Farfalla"
   },
-  Event_118475_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118475_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118475_Desc = {
     Text = "La farfalla si posa nel tuo palmo, come Fiamma del Cuore, insieme alla melma nera delle sue ali variopinte.\nMentre sospiri, le ali vivaci si sciolgono lentamente, fondendosi col catrame in una forma indistinta e caotica.\nQuesta farfalla non conoscerà mai più l'oscurità.\nDorme serena nella tua mano."
   },
   Event_118475_Name = {
     Text = "Richiesta della Farfalla"
   },
-  Event_118477_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118477_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118477_Desc = {
     Text = "Il corvo rauco infine chiuse gli occhi.\nNel risentimento misconosciuto e inosservato, esalò l'ultimo respiro, trasformandosi in una pozza di melma nera."
   },
   Event_118477_Name = {
     Text = "Lamento impercepito"
   },
-  Event_118478_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118478_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118478_Desc = {
     Text = "\"Grazie...\"\nIl cuore pulsante balza verso l'orizzonte.\nBen presto, il suono di carne masticata riecheggiò dall'Aequor nero come la pece."
   },
@@ -761,7 +837,9 @@ Presto le ombre la inghiottono di nuovo. Questa volta le mancano le forze per lo
   Event_118479_Name = {
     Text = "L'Inno \"Perfetto\""
   },
-  Event_118480_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_118480_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_118480_Desc = {
     Text = [[
 Nel tuo silenzio, le anime si dissipano senza un suono.
@@ -783,14 +861,18 @@ Ottieni il Pacchetto Reliquia Standard.]]
   Event_123616_Name = {
     Text = "Salta il Sentiero"
   },
-  Event_125696_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125696_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125696_Desc = {
     Text = "Una rabbia immotivata ti pervade. Alzi una mano, colpendo per scacciarli. Sei rimasto troppo a lungo tra gli enigmi; forse brami una battaglia senza tregua, o semplicemente una fine...\nMa i corvi non fanno nulla. Sotto il tuo sguardo, l'abisso si dissolve.\nLo stormo svanisce verso la fine del palcoscenico—il luogo dove devi andare."
   },
   Event_125696_Name = {
     Text = "Abisso dei corvi"
   },
-  Event_125697_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125697_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125697_Desc = {
     Text = "\"Codardo.\" Non fa alcuno sforzo per nascondere la derisione nella sua risata.\n\"Vai, allora. Più lontano, meglio è.\""
   },
@@ -812,21 +894,27 @@ Ottieni il Pacchetto Reliquia Standard.]]
   Event_125698_Name = {
     Text = "Il crepuscolo di una Farfalla"
   },
-  Event_125699_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125699_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125699_Desc = {
     Text = "I suoni e le scritture si insinuano nella tua mente come uno sciame ronzante. Trattieni il respiro, purgando le interferenze inutili dalla tua coscienza.\nIgnorare è ben più arduo che leggere—eppure, ci sei riuscito."
   },
   Event_125699_Name = {
     Text = "Telegramma dimensionale"
   },
-  Event_125700_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125700_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125700_Desc = {
     Text = "È un'illusione evocata dal nemico!\nScuoti la testa, la lucidità ritorna, e stringi la presa sulla Chiave d'argento."
   },
   Event_125700_Name = {
     Text = "Riflesso nel Vetro"
   },
-  Event_125701_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125701_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125701_Desc = {
     Text = "Fissi lo sguardo su quell'occhio, sforzandoti di guardare, di ascoltare. Tenti di entrare nel cuore dell'attore e sentire l'agonia che sopporta.\nTi avvicini, e ancora di più. Attraversi il suo corpo e tocchi la sua stessa anima...\nSpalanchi gli occhi e ti ritrovi al centro del palco, lacrime che scorrono lungo le tue dita.\nQuesta è la confessione che offri al pubblico."
   },
@@ -888,7 +976,9 @@ Centomila corvi gridano all'unisono, come una profezia beffarda.]]
   Event_125705_Name = {
     Text = "Abisso dei corvi"
   },
-  Event_125706_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125706_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125706_Desc = {
     Text = "Tu e Arachne vi sforzate di stabilizzare il destino che crolla accanto a voi. I vostri sforzi producono poco, eppure è sufficiente.\nSfruttando il tempo conquistato a caro prezzo, continui ad avvicinarti a Nefraea.\nSei venuto qui per concederle la liberazione."
   },
@@ -907,7 +997,9 @@ Centomila corvi gridano all'unisono, come una profezia beffarda.]]
   Event_125707_Name = {
     Text = "La Profezia Finale"
   },
-  Event_125708_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125708_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125708_Desc = {
     Text = "È un telegramma indirizzato all'Abisso.\n\"Non temete, figli miei. Le porte della prigione si spalancheranno presto; la vostra liberazione è vicina.\""
   },
@@ -931,7 +1023,9 @@ Forse cerca di dirti qualcosa?]]
   Event_125709_Name = {
     Text = "Il riposo della Farfalla"
   },
-  Event_125710_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125710_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125710_Desc = {
     Text = "Venti paia di occhi addolorati si fissano su di te. Il corvo cessa il suo canto, abbandonando questa rete fatiscente con la sua ultima profezia."
   },
@@ -962,7 +1056,9 @@ Forse cerca di dirti qualcosa?]]
   Event_125712_Name = {
     Text = "La gabbia del destino"
   },
-  Event_125713_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125713_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125713_Desc = {
     Text = "\"Sciocco umano, ci conosciamo forse?\"\nIl gatto nero alza gli occhi al cielo con disprezzo e si volta.\n\"Vattene. E non fare mai più una cosa così stupida.\""
   },
@@ -970,7 +1066,7 @@ Forse cerca di dirti qualcosa?]]
     Text = "Forme Mutevoli"
   },
   Event_125714_ChoiceDesc1 = {
-    Text = "[Scatta foto] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando"
+    Text = "[Scatta foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_125714_ChoiceDesc2 = {
     Text = "[Cambia posa] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 2/2)"
@@ -981,7 +1077,9 @@ Forse cerca di dirti qualcosa?]]
   Event_125714_Name = {
     Text = "Istantanee dalle Tribune"
   },
-  Event_125715_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125715_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125715_Desc = {
     Text = "\"Come può chi non chiede nulla al fato sperare in una risposta dal fato?\""
   },
@@ -1001,7 +1099,9 @@ Forse cerca di dirti qualcosa?]]
     Text = "Un nuovo palcoscenico. Due vite intrecciate... Mentre sfuggi agli ufficiali, riordini le verità che Arachne ha condiviso con te.\nFra i pensieri aggrovigliati, sprofondi in un mare profondo e tranquillo."
   },
   Event_125716_Name = {Text = "Placido"},
-  Event_125717_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125717_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125717_Desc = {
     Text = "La farfalla si posa sulla tua spalla, avvicinandosi al tuo orecchio. Ascolti attentamente, eppure odi solo il debole ronzio delle ali—un suono simile a un sospiro senza voce.\nMentre ascolti, le ali iridescenti cominciano a dissolversi, e la farfalla cade in un sonno eterno sulla tua spalla.\nIl messaggio che portava è perduto per te per sempre."
   },
@@ -1023,7 +1123,9 @@ Una voce viscosa si leva da dietro il bancone. Ti volti, ma non vedi nulla.
   Event_125718_Name = {
     Text = "Il sapore del destino"
   },
-  Event_125719_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125719_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125719_Desc = {
     Text = [[
 Non osi leggere il testo all'interno, scegliendo invece di osservare la busta squisita.
@@ -1034,14 +1136,18 @@ Il sigillo di ceralacca reca uno stemma sfocato, con un'elegante scrittura corsi
   Event_125719_Name = {
     Text = "Buonanotte, Signor Edgar"
   },
-  Event_125720_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125720_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125720_Desc = {
     Text = "\"Capisco. Ora comprendo, sorella...\"\n\"Una drammaturga non può mai riscrivere il finale di un personaggio. Quel destino miserabile era segnato da tempo; nemmeno tu potresti cambiarlo...\"\nIl singhiozzo triste svanisce. La macchina da scrivere della drammaturga si dissolve in farfalle, disperdendosi nel Teatro del Destino vuoto fino a non lasciare traccia."
   },
   Event_125720_Name = {
     Text = "Fine dello Spettacolo"
   },
-  Event_125721_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125721_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125721_Desc = {
     Text = "Attori sconosciuti, passi pericolosi... che importa? Nulla può essere peggiore del destino stesso.\nTendi la mano e sali sul palcoscenico. Le marionette ti prendono per mano, trascinandoti in una danza gioiosa.\nSenti gli applausi."
   },
@@ -1060,7 +1166,9 @@ Il sigillo di ceralacca reca uno stemma sfocato, con un'elegante scrittura corsi
   Event_125722_Name = {
     Text = "La Profezia Finale"
   },
-  Event_125723_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125723_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125723_Desc = {
     Text = "La guida, il compagno—l'unico alleato in questa dimensione solitaria.\nRisolverete tutto qui insieme e tornerete a Kadath. Non ne hai mai dubitato."
   },
@@ -1091,14 +1199,18 @@ Il sigillo di ceralacca reca uno stemma sfocato, con un'elegante scrittura corsi
   Event_125725_Name = {
     Text = "Telegramma dimensionale"
   },
-  Event_125726_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125726_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125726_Desc = {
     Text = "\"Silenzio. Sono un gatto. Non ho alcun interesse per le tue noiose storie.\"\n\nIl gatto sospira e si volta.\n\n\"Vattene. E non fare mai più una cosa così stupida.\""
   },
   Event_125726_Name = {
     Text = "Forme Mutevoli"
   },
-  Event_125727_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125727_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125727_Desc = {
     Text = "Forse ha ragione. Quello sei tu—i pensieri più oscuri e abietti nel profondo della tua anima.\nOgni uomo è egoista; non sei mai stato nobile come gli altri credevano.\nAssapori quel dolore miserabile. Sai che il passato è andato, e la tua salvezza è davanti a te."
   },
@@ -1126,7 +1238,9 @@ Il sigillo di ceralacca reca uno stemma sfocato, con un'elegante scrittura corsi
   Event_125729_Name = {
     Text = "Scommessa di Strada"
   },
-  Event_125730_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125730_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125730_Desc = {
     Text = [[
 Ti avvicini, sforzandoti di udire il suo sussurro.
@@ -1136,14 +1250,18 @@ Non senti assolutamente nulla.]]
   Event_125730_Name = {
     Text = "Il riposo della Farfalla"
   },
-  Event_125731_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125731_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125731_Desc = {
     Text = "La farfalla non si lascia commuovere dai tuoi gesti.\nInsegue il tuo palmo con una quieta persistenza—e solo quando alzi il braccio un'ultima volta sceglie di andarsene.\nUn fremito di rimpianto si agita. Forse... avresti dovuto ascoltare?"
   },
   Event_125731_Name = {
     Text = "Il riposo della Farfalla"
   },
-  Event_125732_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125732_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125732_Desc = {
     Text = [[
 La nebbia nera freme nella desolazione; le grida agonizzanti del mendicante sono strazianti.
@@ -1179,21 +1297,27 @@ In un batter d'occhio, il dado e il mendicante svaniscono. Nel cappello logoro, 
   Event_125734_Name = {
     Text = "Ode al Destino"
   },
-  Event_125735_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125735_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125735_Desc = {
     Text = "Non riesci a discernere il significato di questo suono, ma sai che deve cessare.\nLa luce d'Argento fende come una lama impazzita. Il suo ritmo, in qualche modo, cade perfettamente a tempo con le note.\nPrima che tu te ne renda conto, la musica è cessata. Non senti più nulla. Vedi solo la notte; odi solo il silenzio.\nCacofonia disordinata o silenzio assoluto — cosa è più terrificante... Custode?"
   },
   Event_125735_Name = {
     Text = "Ode al Destino"
   },
-  Event_125736_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125736_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125736_Desc = {
     Text = "Tendi la mano; una farfalla si posa delicatamente sul tuo palmo.\nIn effetti. La morte, la dissoluzione, lo scorrere del tempo... La farfalla nasce dal bozzolo; l'agonia è il terreno eterno dell'arte.\nCome eccellente spettatore, questa è una verità che devi comprendere."
   },
   Event_125736_Name = {
     Text = "Fioritura nella Dissoluzione"
   },
-  Event_125737_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125737_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125737_Desc = {
     Text = "Forse questo non è che un altro dei trucchi di Nefraea.\nLa farfalla comprende le tue parole; un sospiro silenzioso riecheggia nell'oscurità. Ali ricoperte di melma nera tremano, e presto, la sua forma appesantita viene inghiottita dall'oscurità sconfinata.\nIl messaggio che portava è perduto per te per sempre."
   },
@@ -1209,12 +1333,16 @@ In un batter d'occhio, il dado e il mendicante svaniscono. Nel cappello logoro, 
   Event_125738_Name = {
     Text = "Scommessa di Strada"
   },
-  Event_125739_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125739_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125739_Desc = {
     Text = "Lasciare vagare i pensieri senza controllo ora è pericoloso. Scuoti la testa e riemergi immediatamente."
   },
   Event_125739_Name = {Text = "Placido"},
-  Event_125740_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125740_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125740_Desc = {
     Text = [[
 Non ogni nota richiede un ascoltatore; non ogni destino richiede una risposta.
@@ -1224,7 +1352,9 @@ Rimani curioso riguardo al significato di quella musica discordante, eppure sai 
   Event_125740_Name = {
     Text = "Ode al Destino"
   },
-  Event_125741_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125741_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125741_Desc = {
     Text = "La luce argentea squarcia l'illusione; i gatti neri si dissolvono in pozze di melma nera.\nMutare in forma felina per nascondersi... il mostro non può sfuggire ai tuoi occhi."
   },
@@ -1252,7 +1382,9 @@ Rimani curioso riguardo al significato di quella musica discordante, eppure sai 
   Event_125743_Name = {
     Text = "La Profezia Finale"
   },
-  Event_125744_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125744_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125744_Desc = {
     Text = "Alzi lo sguardo verso il vortice dell'abisso, sforzandoti di udire l'oracolo dei corvi.\nMa non dicono nulla. Sotto il tuo sguardo, l'abisso si dissolve.\nLo stormo svanisce verso la fine del palcoscenico—il luogo dove devi andare."
   },
@@ -1277,7 +1409,9 @@ Il cadavere della danzatrice ti sorride. Senti il battito delle ali.]]
   Event_125745_Name = {
     Text = "Fioritura nella Dissoluzione"
   },
-  Event_125746_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125746_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125746_Desc = {
     Text = [[
 I sofismi non potranno mai piegarti. Sai chiaramente il sentiero che percorri e la destinazione che cerchi.
@@ -1286,14 +1420,18 @@ Le spine si dissolvono dentro di te. Ti incammini sulla strada, come hai sempre 
   Event_125746_Name = {
     Text = "Agonia dilagante"
   },
-  Event_125747_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125747_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125747_Desc = {
     Text = "Ti volti, tentando di dimenticare gli occhi alle tue spalle. Ma scopri che il tuo corpo non si muove più liberamente come un tempo.\nLo sai—da quegli sguardi fissi, non sfuggirai mai."
   },
   Event_125747_Name = {
     Text = "Il pubblico"
   },
-  Event_125748_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125748_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125748_Desc = {
     Text = [[
 Che sia per rispetto o per timore, non riesci a disturbarla, e riponi la busta al suo posto. Mentre ti volti per andartene, una voce roca ma gentile emerge dalle ombre dietro la lettera:
@@ -1319,26 +1457,34 @@ Il liquore del Ballo in Maschera di Mezzanotte si insinua nella tua mente come c
   Event_125749_Name = {
     Text = "Le Catene del Destino"
   },
-  Event_125750_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125750_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125750_Desc = {
     Text = "Anche gli affari più complicati devono essere risolti dalla tua mano.\nIl peso si fa più gravoso, eppure con esso sorge una forza nuova e sconosciuta."
   },
   Event_125750_Name = {Text = "Placido"},
-  Event_125751_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125751_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125751_Desc = {
     Text = "Attori sconosciuti, passi pericolosi. In effetti, la fuga è l'unico porto sicuro.\nTi volti e corri, squarciando i tendoni del teatro, solo per ritrovarti in piedi sul palcoscenico. Le marionette ti prendono per mano, trascinandoti in una danza gioiosa.\nSul palcoscenico del destino, non esiste mai una scelta."
   },
   Event_125751_Name = {
     Text = "Pas de Trois"
   },
-  Event_125752_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125752_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125752_Desc = {
     Text = "Non è il momento per un film."
   },
   Event_125752_Name = {
     Text = "Cinema della memoria"
   },
-  Event_125753_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125753_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125753_Desc = {
     Text = "I pericoli del viaggio non sfiorano mai la tua mente. Cammini tra i frammenti del destino che crolla, avvicinandoti sempre più a Nefraea.\nSei venuto qui per concederle la liberazione."
   },
@@ -1362,21 +1508,27 @@ Il suo peso supera di gran lunga quello che un sottile foglio di carta dovrebbe 
   Event_125754_Name = {
     Text = "Buonanotte, Signor Edgar"
   },
-  Event_125755_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125755_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125755_Desc = {
     Text = "Lacrime cadono dagli occhi del corvo. Sangue cola dal suo becco. Con le ultime forze, il corvo canta la sua profezia finale per te."
   },
   Event_125755_Name = {
     Text = "La Profezia Finale"
   },
-  Event_125756_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125756_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125756_Desc = {
     Text = "\"Hehe... Hahahaha!\"\n\"Com'è, mio ospite? Il sapore del destino... scoprirai di desiderarlo, follemente, senza fine…\""
   },
   Event_125756_Name = {
     Text = "Il sapore del destino"
   },
-  Event_125757_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125757_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125757_Desc = {
     Text = [[
 "Noioso." Emette uno sbadiglio svogliato.
@@ -1412,22 +1564,18 @@ Il suo peso supera di gran lunga quello che un sottile foglio di carta dovrebbe 
   Event_125759_Name = {
     Text = "La confessione di un attore"
   },
-  Event_125760_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125760_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125760_Desc = {
     Text = "Tendi la mano verso destra.\nLì giace il tuo futuro: il tuo desiderio più intenso, il tuo rifugio ultimo e la destinazione che alla fine raggiungerai.\nLa tua esistenza serve solo a inseguire il sole che ti precede."
   },
   Event_125760_Name = {
     Text = "Passato, Futuro"
   },
-  Event_125761_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_125761_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_125761_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_125761_ChoiceDesc1 = {Text = "[3]"},
+  Event_125761_ChoiceDesc2 = {Text = "[6]"},
+  Event_125761_ChoiceDesc3 = {Text = "[1]"},
   Event_125761_Desc = {
     Text = "Potresti semplicemente andartene, eppure il dado squisito ti affascina completamente.\nDimenticando gli inseguitori alle tue spalle, lo raccogli con reverenza e lo lanci nel cilindro—"
   },
@@ -1455,7 +1603,9 @@ Il suo peso supera di gran lunga quello che un sottile foglio di carta dovrebbe 
   Event_125763_Name = {
     Text = "La gabbia del destino"
   },
-  Event_125764_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125764_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125764_Desc = {
     Text = [[
 Ti guardi intorno verso quegli sguardi e alzi una mano in saluto.
@@ -1464,7 +1614,9 @@ Presto, concederai loro il crescendo della storia.]]
   Event_125764_Name = {
     Text = "Il pubblico"
   },
-  Event_125765_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125765_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125765_Desc = {
     Text = "\"Cara signorina Arachne, oggi è il giorno della vostra nascita. Provo gioia per il Padrone, la Signora e per voi. Benvenuta in questo mondo meraviglioso. Vi offro questa dolce ninna nanna, augurandovi una vita libera da preoccupazioni da questo giorno in poi...\""
   },
@@ -1472,7 +1624,7 @@ Presto, concederai loro il crescendo della storia.]]
     Text = "Buonanotte, Signor Edgar"
   },
   Event_125766_ChoiceDesc1 = {
-    Text = "[Scatta foto] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando"
+    Text = "[Scatta foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_125766_ChoiceDesc2 = {
     Text = "[Cambia ancora] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 1/2)"
@@ -1483,7 +1635,9 @@ Presto, concederai loro il crescendo della storia.]]
   Event_125766_Name = {
     Text = "Istantanee dalle Tribune"
   },
-  Event_125767_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125767_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125767_Desc = {
     Text = "Vorresti vederne il contenuto, ma lo schermo è vuoto. Solo il suono della pellicola che gira riecheggia nella sala.\nForse passerà molto tempo prima che tu scopra cosa si cela nelle bobine."
   },
@@ -1508,14 +1662,18 @@ Danza! dicono. Regalaci il climax di questa danza!]]
   Event_125768_Name = {
     Text = "Il pubblico"
   },
-  Event_125769_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125769_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125769_Desc = {
     Text = "Non comprendi il suo dolore, né ne hai bisogno.\nIl teatro ospita molti palchi, e i palchi molte marionette; tu sei solo una di esse.\nHai cose più importanti da fare."
   },
   Event_125769_Name = {
     Text = "La confessione di un attore"
   },
-  Event_125770_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125770_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125770_Desc = {
     Text = "La morte, la dissoluzione, lo scorrere del tempo... L'arte non esiste per infliggere dolore. Se la bellezza risiede solo nella sofferenza, allora è meglio che tale bellezza non nasca affatto.\nColpisci per scacciarle. Le farfalle si disperdono, lasciando dietro un cadavere addolorato."
   },
@@ -1534,7 +1692,9 @@ Danza! dicono. Regalaci il climax di questa danza!]]
   Event_125771_Name = {
     Text = "La Profezia Finale"
   },
-  Event_125772_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125772_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125772_Desc = {
     Text = "Tendi la mano verso sinistra.\nLì giace il tuo passato: i tuoi ricordi più preziosi, il cammino che hai percorso e il luogo a cui alla fine farai ritorno.\nTutto ciò che è stato forma tutto ciò che sei."
   },
@@ -1542,7 +1702,7 @@ Danza! dicono. Regalaci il climax di questa danza!]]
     Text = "Passato, Futuro"
   },
   Event_125773_ChoiceDesc1 = {
-    Text = "[Scatta foto] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando"
+    Text = "[Scatta foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_125773_Desc = {
     Text = [[
@@ -1552,7 +1712,9 @@ Esiti ancora, ma percepisci la crescente irritazione della macchina fotografica.
   Event_125773_Name = {
     Text = "Istantanee dalle Tribune"
   },
-  Event_125774_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125774_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125774_Desc = {
     Text = "Assumi una posa davanti alla macchina fotografica—composto, curioso, assorto. Come un vero spettatore.\nGorgoglio—\nL'otturatore scatta. Fanghiglia nera erutta dal corpo della macchina fotografica, schizzando su tutto il palco.\nNel centro cavo del corpo della macchina, la pellicola rimane vuota."
   },
@@ -1585,19 +1747,25 @@ Due marionette in uniforme scolastica danzano sul palcoscenico. All'improvviso, 
   Event_125776_Name = {
     Text = "Agonia dilagante"
   },
-  Event_125777_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125777_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125777_Desc = {
     Text = "Abbandonati alla discesa; il mare possiede la propria spinta, e il fato rivelerà il cammino per entrambi."
   },
   Event_125777_Name = {Text = "Placido"},
-  Event_125778_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125778_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125778_Desc = {
     Text = "Sei tu stesso. La fonte del potere, il portatore del dovere, l'unico oggetto di lealtà.\nPercorri il sentiero che appartiene solo a te."
   },
   Event_125778_Name = {
     Text = "Riflesso nel Vetro"
   },
-  Event_125779_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125779_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125779_Desc = {
     Text = "\"Che peccato, mio ospite. Il sapore del destino... non avrai mai più la possibilità di assaporarlo...\""
   },
@@ -1664,7 +1832,9 @@ Mentre insegui il mostro nel vicolo dietro il bar, la sua sagoma svanisce. Un gr
   Event_125855_Name = {
     Text = "Il Segreto del Cristallo"
   },
-  Event_125856_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125856_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125856_Desc = {
     Text = [[
 Chiudi gli occhi, percependolo con cura.
@@ -1673,14 +1843,18 @@ Un barlume di luce tremola nella tua coscienza, come se cercasse di dirti qualco
   Event_125856_Name = {
     Text = "Il Segreto del Cristallo"
   },
-  Event_125857_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125857_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125857_Desc = {
     Text = "Qualsiasi resistenza o indagine sul destino è futile. Chiudi silenziosamente gli occhi, permettendo al fato di portarti dove sei destinato ad andare."
   },
   Event_125857_Name = {
     Text = "La Trappola del Destino"
   },
-  Event_125858_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125858_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125858_Desc = {
     Text = "\"L'emozione è il senso dell'esistenza. Che tu non debba mai rimpiangere la tua scelta.\""
   },
@@ -1702,7 +1876,9 @@ Un barlume di luce tremola nella tua coscienza, come se cercasse di dirti qualco
   Event_125859_Name = {
     Text = "Il Prezzo della Scelta"
   },
-  Event_125860_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125860_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125860_Desc = {
     Text = [[
 "Non guardare in alto. Lascia questo luogo."
@@ -1711,7 +1887,9 @@ Odi la voce del destino. Sebbene tu brami di contemplare il cielo, sai che ha ra
   Event_125860_Name = {
     Text = "Guardando in Alto"
   },
-  Event_125861_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125861_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125861_Desc = {
     Text = [[
 Non accetti mai il destino. Non accetti mai la prigionia.
@@ -1732,14 +1910,18 @@ Lotti con tutte le tue forze. Dopo aver sacrificato un arto di falena, finalment
   Event_125862_Name = {
     Text = "Dono del primo incontro"
   },
-  Event_125863_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125863_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125863_Desc = {
     Text = "La forza bruta non può svelare il destino, ma forse la saggezza sì?\nOsservi la tela da vicino, cercando al suo interno qualche filo del disegno del fato..."
   },
   Event_125863_Name = {
     Text = "La Trappola del Destino"
   },
-  Event_125864_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125864_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125864_Desc = {
     Text = [[
 Ti avvicini, fissandolo intensamente.
@@ -1763,37 +1945,47 @@ Un barlume di luce tremola nei tuoi occhi, come se cercasse di dirti qualcosa...
   Event_125865_Name = {
     Text = "La Trappola del Destino"
   },
-  Event_125866_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125866_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125866_Desc = {
     Text = "\"La ragione è il senso dell'esistenza. Che tu non debba mai rimpiangere la tua scelta.\""
   },
   Event_125866_Name = {
     Text = "Il Prezzo della Scelta"
   },
-  Event_125867_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125867_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125867_Desc = {
     Text = "La curiosità si accende. Ti fondi nella folla e alzi la testa come loro.\nLassù non c'è nulla, eppure per ragioni ignote, non riesci a distogliere lo sguardo. Desideri guardare così — guardare per sempre..."
   },
   Event_125867_Name = {
     Text = "Guardando in Alto"
   },
-  Event_125868_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125868_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125868_Desc = {
     Text = "\"Rifiutare la scelta è di per sé una scelta—questa è la maledizione del fato. Che tu non debba mai rimpiangere la scelta che hai fatto.\""
   },
   Event_125868_Name = {
     Text = "Il Prezzo della Scelta"
   },
-  Event_125869_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125869_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125869_Desc = {
-    Text = "\"Ora è tuo.\"\nI gatti si strusciano contro il tuo stinco e presto svaniscono.\nDove sono scomparsi, un dono ti attende."
+    Text = "\"Ora è tuo.\"\nI gatti si strofinano contro i tuoi stinchi e svaniscono poco dopo.\nNel punto in cui sono scomparsi, ti attende un dono."
   },
   Event_125869_Name = {
     Text = "Dono del primo incontro"
   },
-  Event_125870_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_125870_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_125870_Desc = {
-    Text = "\"Ora è tuo.\"\nI gatti si strusciano contro il tuo stinco e presto svaniscono.\nDove sono scomparsi, un dono ti attende."
+    Text = "\"Ora è tuo.\"\nI gatti si strofinano contro i tuoi stinchi e svaniscono poco dopo.\nNel punto in cui sono scomparsi, ti attende un dono."
   },
   Event_125870_Name = {
     Text = "Dono del primo incontro"
@@ -2164,7 +2356,7 @@ Ti tendono le mani, invitandoti a unirti alla celebrazione della carne e della r
     Text = "[Leave] Ricevi 25 Sigilli Neri"
   },
   Event_129211_Desc = {
-    Text = "I Residenti vanno e vengono, eppure lo sciame di topi si estende all'infinito.\nRispetto agli umani, sono loro i veri \"nativi\" di questo castello.\nMa non hanno obiezioni al trasferimento degli umani.\nPerché quelle cose brutte, molli e bianche daranno loro da mangiare cose altrettanto brutte, molli e bianche.\n\"E tu, cosa brutta, a quale tipo appartieni?\""
+    Text = "I Residenti vanno e vengono, eppure lo sciame di ratti persiste indefinitamente.\nRispetto agli umani, sono loro i veri \"nativi\" di questo castello.\nMa non hanno obiezioni al trasferimento degli umani.\nPerché quelle cose molli, bianche e orrende daranno loro in pasto cose altrettanto molli, bianche e orrende.\n\"E tu, cosa orrenda, a quale tipo appartieni?\""
   },
   Event_129211_Name = {
     Text = "Segreto della Cittadella"
@@ -2550,7 +2742,7 @@ Non riesci a resistere e allunghi la mano; la Fragile tela si dissolve all'istan
     Text = "[Trattenersi] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando due volte"
   },
   Event_129249_Desc = {
-    Text = "Per tutto il cammino vieni sospinto in avanti, ogni tua scelta manipolata da fili invisibili.\nLotti per aggrapparti a tutto ciò che ti sta a cuore.\nIl destino del mondo pende appena oltre la punta delle tue dita.\nInnumerevoli fili si intrecciano, imprigionando il tuo corpo intero."
+    Text = "Per tutto il cammino vieni spinto avanti, ogni tua scelta manipolata da fili invisibili.\nLotti per aggrapparti a tutto ciò che ti sta a cuore.\nIl destino del mondo pende proprio davanti alla punta delle tue dita.\nInnumerevoli fili si intrecciano, avvolgendo il tuo corpo intero."
   },
   Event_129249_Name = {
     Text = "Mani Burattino"
@@ -2616,7 +2808,7 @@ Non riesci a resistere e allunghi la mano; la Fragile tela si dissolve all'istan
     Text = "\"Sono un uccello in gabbia, intrappolato in un cortile pieno di molte stanze.\"\nFigure vaghe vagano nell'Oscurità—Frammenti Residui delle Ossessioni del defunto.\n\"Dicono che sia un Manicomio, ma io so che è una gabbia speciale per gli esseri umani, che imprigiona uccelli liberi che rifiutano di obbedire alle Regole sociali.\"\n\"Ma se un uccello non può volare, può ancora essere chiamato uccello?\"\nLe Ossessioni si radunano intorno a te, implorando la Redenzione.\n\"Per favore, spezzami le ali, sono stanco di volare.\""
   },
   Event_129255_Name = {
-    Text = "L'uomo vuoto"
+    Text = "Il Senz'anima"
   },
   Event_129256_ChoiceDesc1 = {
     Text = "[Placeholder]Testo temporaneo."
@@ -2911,14 +3103,18 @@ La farfalla si posa delicatamente sul tuo palmo, zittendo gli orrendi ululati. A
   Event_130337_Name = {
     Text = "Il palcoscenico del destino"
   },
-  Event_131264_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_131264_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_131264_Desc = {
     Text = "Scegli il potere. Scegli una convinzione incrollabile e il coraggio di andare sempre avanti.\nEppure, il prezzo... Lo scopo stesso di un prezzo è essere pagato, non è vero?"
   },
   Event_131264_Name = {
     Text = "Sguardo nel passato"
   },
-  Event_131265_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_131265_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_131265_Desc = {
     Text = [[
 Sopportando l'agonia nella tua mente, afferri saldamente i frammenti frastagliati alla deriva. Grazie alla tua cupa perseveranza, le fratture iniziano a risanarsi.
@@ -2939,14 +3135,18 @@ Parti per ricordare, e combatti per ricordare. Non lascerai che alcun ricordo sv
   Event_131266_Name = {
     Text = "Ricordi infranti"
   },
-  Event_131267_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_131267_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_131267_Desc = {
     Text = "Un'ondata di energia spirituale inonda la tua mente, ricucendo le orribili lacerazioni. Con ogni briciolo di volontà, ripristini le fratture fino a renderle integre.\nParti per ricordare, e combatti per ricordare. Non lascerai che alcun ricordo svanisca."
   },
   Event_131267_Name = {
     Text = "Ricordi infranti"
   },
-  Event_131268_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_131268_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_131268_Desc = {
     Text = [[
 "Ooh... Hahahha!!"
@@ -2955,14 +3155,18 @@ Nessuno capisce la tua domanda. Rispondono con pianti e risate stridule.]]
   Event_131268_Name = {
     Text = "Gli Abbandonati"
   },
-  Event_131269_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_131269_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_131269_Desc = {
     Text = "Ricambi il loro sguardo. I fili si agitano; il tuo sguardo gentile attira i ricordi vicino, avvolgendoli in un abbraccio.\nOsservi in silenzio il burattinaio del destino. Se le fosse data un'altra possibilità, quale scelta farebbe?"
   },
   Event_131269_Name = {
     Text = "Sguardo nel passato"
   },
-  Event_131270_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_131270_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_131270_Desc = {
     Text = [[
 "Ooh... Hahahha!!"
@@ -3064,7 +3268,9 @@ Bussi alla porta di una stanza illuminata da una luce fioca e gialla; una person
   Event_141998_ChoiceDesc2 = {
     Text = "[Tentare il baro] Elimina una Carta sintomo"
   },
-  Event_141998_ChoiceDesc3 = {Text = "[Leave]"},
+  Event_141998_ChoiceDesc3 = {
+    Text = "[Andatevene]"
+  },
   Event_141998_Desc = {
     Text = "Giungi in un luogo estremamente animato, dove tutti hanno un'espressione felice e le luci colorate lampeggiano sfrenate, non lasciando spazio alla notte. Ovunque si vedono cartelli con scritto: \"Benvenuti al Carnevale! Qui i Sogni non hanno mai Fine, qui la Gioia non Cala mai il Sipario!\"\nTrascinato dalla folla, vieni spinto all'interno di un edificio sfarzoso: la sala è riccamente decorata, piena di voci e impregnata di un dolce profumo di vino. Un dado rotola fino ai tuoi piedi, e un cameriere con un sorriso adulatorio ti dice che è un simbolo di buona fortuna. Mosso dalla curiosità, fai un passo avanti — forse potresti metterti in mostra in questo gioco."
   },
@@ -3074,7 +3280,9 @@ Bussi alla porta di una stanza illuminata da una luce fioca e gialla; una person
   Event_141999_ChoiceDesc1 = {
     Text = "[Baratto] Rimuovi 1 Reliquia, 50% Probabilità di ottenere 1 Reliquia d'oro a scelta tra 3, 50% Probabilità di ottenere 25 Il sigillo nero"
   },
-  Event_141999_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_141999_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_141999_Desc = {
     Text = "Giungi in un luogo estremamente animato, dove tutti hanno un'espressione felice sul Il Volto, e le luci colorate che brillano sfrenate non lasciano spazio alla notte. Ovunque si vedono cartelli con scritto: \"Benvenuto al Carnevale! Qui il Sogno non ha mai Fine, qui la Gioia non Cala il Sipario!\"\nTra la Folla, un Mercante dall'aspetto lacero ma con un pacco incredibilmente grande ti fa cenno con la mano. Batte la mano sul pacco accanto a sé, si avvicina abbassando la voce e ti propone un Baratto. Il vecchio sacchetto di tela oscilla dolcemente mentre lui parla, emettendo di tanto in tanto un crepitio."
   },
@@ -3145,7 +3353,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142004_ChoiceDesc1 = {
     Text = "[Usarla un momento]"
   },
-  Event_142004_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_142004_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_142004_Desc = {
     Text = "Il Vento soffia sulla campagna, tutto intorno regna il silenzio, rotto solo dal fruscio degli alberi.\nAll'improvviso, scorgi una vecchia capanna di paglia: al centro campeggia un'incudine, affiancata da numerose armi metalliche arrugginite. Sembra una fucina abbandonata da tempo. Accanto all'incudine è posta una guida dettagliata sull'utilizzo, che ti informa che puoi portarvi le Reliquie per modificarle."
   },
@@ -3156,7 +3366,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142005_ChoiceDesc2 = {
     Text = "[Tentare il baro] Elimina una Carta sintomo"
   },
-  Event_142005_ChoiceDesc3 = {Text = "[Leave]"},
+  Event_142005_ChoiceDesc3 = {
+    Text = "[Andatevene]"
+  },
   Event_142005_Desc = {
     Text = "Le Evviva degli astanti proclamano la tua vittoria. Tra le voci caotiche, anche tu, come loro, ti sei lasciato inebriare da questo Sogno bizzarro in cui si scommette tutto. Guardi le fiches tra le mani, Come Se fossero i compagni più fedeli che ti portano gloria. Un Sussurro giunge dal profondo del tavolo da gioco, avvolto in una richiesta ambigua: \"farlo di nuovo, vincere ancora una volta.\""
   },
@@ -3175,7 +3387,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142013_Name = {
     Text = "Casinò chiassoso"
   },
-  Event_142073_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142073_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142073_Desc = {
     Text = "Il cameriere solleva il bussolotto e per pochi secondi l'aria sembra Stagnare. Nel momento in cui la risposta viene rivelata, senti urla di gioia e lamenti mischiarsi insieme. La fortuna non ti ha Benedetto: i dadi posati in silenzio sul tavolo hanno dato una risposta opposta alla tua. Dai un ultimo sguardo in giro, osservando quei giocatori in preda alla Follia. È ora di andare."
   },
@@ -3191,7 +3405,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142074_Name = {
     Text = "Casinò chiassoso"
   },
-  Event_142103_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142103_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142103_Desc = {
     Text = "Riesci a sgattaiolare dal casinò con mezzi fisici, lasciandoti alle spalle il clamore della Folla e accelerando il passo per allontanarti — quanto al caos lasciato dietro, ci penserà qualcun altro a sistemarlo."
   },
@@ -3243,7 +3459,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142108_Name = {
     Text = "Sfida della lotteria"
   },
-  Event_142109_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142109_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142109_Desc = {
     Text = "Ascoltando il battito del cuore, Tu hai scoperto il biglietto della lotteria, e le abbaglianti lettere dorate ti sono saltate agli Occhi. Il Venditore ha agitato il campanello con Euforia, e tutti i passanti ti hanno lanciato sguardi invidiosi.\n\"Il premio maggiore è stato estratto!\""
   },
@@ -3265,16 +3483,20 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142118_ChoiceDesc1 = {
     Text = "[Baratto] Rimuovi 1 Reliquia, 25% Probabilità di ottenere 1 Pendolo crono a scelta tra 3, 50% Probabilità di ottenere 2 Reliquie d'oro casuali, 25% Probabilità di ottenere 25 Il sigillo nero"
   },
-  Event_142118_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_142118_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_142118_Desc = {
-    Text = "Il Mercante prende l'oggetto che gli porgi e lo esamina alla luce della luna, girandolo e rivoltandolo, con gli Occhi quasi sul punto di uscire dalle orbite. Dopo una lunga attesa, finalmente si apre in un sorriso e tira fuori dal sacco una scatola di ferro arrugginita. \"Aprila e vedi, è la blind box più di tendenza del momento.\"\nLa apri, ma scopri che Dentro ci sono Solo alcuni Sigilli Neri tutt'altro che soddisfacenti. Il Mercante si strofina le mani e, con uno sguardo pieno di scuse, ti dice che puoi riprovare."
+    Text = "Il mercante prende l'oggetto che gli porgi e lo gira e rigira contro la luce della luna, con gli occhi quasi fuori dalle orbite. Dopo quella che sembra un'eternità, finalmente accenna un sorriso e tira fuori una scatola di ferro arrugginita dalla sua borsa. \"Aprila e guarda. Questa è una blind box: va tanto di moda oggigiorno.\"\nLa apri, solo per non trovarvi nient'altro che dei deludenti Sigilli neri. Il mercante si sfrega le mani e si scusa, suggerendoti di fare un altro tentativo."
   },
   Event_142118_Name = {
     Text = "Mercante Lacero"
   },
-  Event_142119_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142119_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142119_Desc = {
-    Text = "Il Mercante prende l'oggetto che gli porgi e lo esamina alla luce della luna, girandolo e rivoltandolo, con gli Occhi quasi sul punto di uscire dalle orbite. Dopo una lunga attesa, finalmente si apre in un sorriso e tira fuori dal sacco una scatola di ferro arrugginita. \"Aprila e vedi, è la blind box più di tendenza del momento.\"\nLa apri, e dentro c'è qualcosa."
+    Text = "Il mercante prende l'oggetto che gli porgi e lo gira e rigira contro la luce della luna, con gli occhi quasi fuori dalle orbite. Dopo quella che sembra un'eternità, finalmente accenna un sorriso e tira fuori una scatola di ferro arrugginita dalla sua borsa. \"Aprila e guarda. Questa è una blind box: va tanto di moda oggigiorno.\"\nLa apri, e dentro c'è qualcosa."
   },
   Event_142119_Name = {
     Text = "Mercante Lacero"
@@ -3282,7 +3504,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142120_ChoiceDesc1 = {
     Text = "[Baratto] Rimuovi 1 Reliquia d'oro, 50% Probabilità di ottenere 1 Pendolo crono a scelta tra 3, 50% Probabilità di ottenere 1 Reliquia Benedetta a scelta tra 3"
   },
-  Event_142120_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_142120_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_142120_Desc = {
     Text = "Apri di nuovo la blind box, ma scopri che non c'è ancora l'oggetto che desideri. Il Mercante si affretta a sorridere imbarazzato e tira fuori un'altra scatola di ferro, porgendotela con entrambe le mani.\n\"Non arrabbiarti, cliente! Ti giuro, questa volta ci sarà sicuramente qualcosa di straordinario...\" dice, ma nel frattempo sposta di nascosto una mano verso di te, aprendola nel tuo senso, \"Naturalmente, un tesoro va scambiato con un tesoro.\""
   },
@@ -3292,7 +3516,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142138_ChoiceDesc1 = {
     Text = "[Usarla un momento]"
   },
-  Event_142138_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_142138_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_142138_Desc = {
     Text = "Hai usato con successo questi strumenti; nonostante qualche danno, sembrano ancora funzionare."
   },
@@ -3313,7 +3539,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142140_ChoiceDesc1 = {
     Text = "[Usarla un momento]"
   },
-  Event_142140_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_142140_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_142140_Desc = {
     Text = "Hai usato con successo questi strumenti; nonostante qualche danno, sembrano ancora funzionare."
   },
@@ -3344,7 +3572,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
     Text = "Prendi il martello lì accanto e ti prepari a..."
   },
   Event_142142_Name = {Text = "Fucina"},
-  Event_142167_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142167_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142167_Desc = {
     Text = "Dopo tre utilizzi, l'incudine si è completamente incavata e il martello è pieno di segni di usura: sembra ormai inutilizzabile."
   },
@@ -3361,7 +3591,9 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142235_Name = {
     Text = "Il Capolinea si Avvicina"
   },
-  Event_142925_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142925_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142925_Desc = {
     Text = "Il personale del club ha accettato il compenso e ti ha fornito il servizio base. Hanno portato gli oggetti che hai consegnato in uno scompartimento buio; l'attesa non è stata lunga e, quando sono riapparsi, le cose erano già sul vassoio, sembravano leggermente diverse da prima."
   },
@@ -3374,11 +3606,15 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142926_ChoiceDesc2 = {
     Text = "[Sono disponibili Reliquie con Potenziare (Forged)]"
   },
-  Event_142926_ChoiceDesc3 = {Text = "[Leave]"},
+  Event_142926_ChoiceDesc3 = {
+    Text = "[Andatevene]"
+  },
   Event_142926_Desc = {
     Text = "Test \"Quantità di Reliquie\" \"Lista di selezione Reliquie\""
   },
-  Event_142927_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142927_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142927_Desc = {
     Text = "Il personale del club ha accettato il compenso e ti ha fornito il servizio deluxe. Hanno riposto solennemente i tuoi oggetti in una scatola e li hanno portati in uno scompartimento buio. Hai atteso a lungo, finché non sono riapparsi, offrendoti gli oggetti con entrambe le mani, con un'espressione serena come sempre."
   },
@@ -3391,109 +3627,141 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_142928_ChoiceDesc2 = {
     Text = "[È necessario scegliere 2 Risvegliatori con Aliemus al massimo]"
   },
-  Event_142928_ChoiceDesc3 = {Text = "[Leave]"},
+  Event_142928_ChoiceDesc3 = {
+    Text = "[Andatevene]"
+  },
   Event_142928_Desc = {
     Text = "Test \"Selezione condizionale Risvegliatore\""
   },
-  Event_142929_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142929_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142929_Desc = {
     Text = "Il Ricercatore ti ha girato intorno più e più volte, osservandoti attentamente a lungo, prima di iniziare a lavorare — senza chiederti il permesso. Dopo un po', quando ti prepari a lasciare questo strano laboratorio, sai chiaramente di aver perso molto, eppure lui batte le mani per congratularsi con te: \"Questa è la vera essenza dell'evoluzione!\""
   },
   Event_142929_Name = {
     Text = "Evoluzionista"
   },
-  Event_142930_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142930_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142930_Desc = {
     Text = "Hai allungato la mano nell'acqua Cremisi della vasca, tastando il fondo, e hai trovato qualcosa di utile."
   },
   Event_142930_Name = {
     Text = "Fonte di Sangue"
   },
-  Event_142931_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142931_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142931_Desc = {
     Text = "La voce si allontana, il tuo cuore è colmo di determinazione e senti il Potere emergere."
   },
   Event_142931_Name = {
     Text = "Il Capolinea si Avvicina"
   },
-  Event_142932_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142932_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142932_Desc = {
     Text = "La voce si allontana, il tuo cuore è colmo di determinazione e la mente è più lucida."
   },
   Event_142932_Name = {
     Text = "Il Capolinea si Avvicina"
   },
-  Event_142933_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142933_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142933_Desc = {
     Text = "Hai preso un po' di cose dal mucchio di Offerte ammassate come una montagna, poi te ne sei andato rapidamente. Mentre ti allontanavi, gli Occhi della statua sembravano essersi mossi."
   },
   Event_142933_Name = {
     Text = "Altare del Dare e Avere"
   },
-  Event_142934_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142934_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142934_Desc = {
     Text = "Ti sei allenato concentrandoti sulla Difesa e, di fronte all'Imboscata del tuo Rivale, hai continuato a parare con le armi, migliorando le tue capacità difensive e i tuoi riflessi."
   },
   Event_142934_Name = {
     Text = "Ora di allenamento speciale"
   },
-  Event_142935_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142935_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142935_Desc = {
     Text = "Il Ricercatore ha indossato i guanti, ha preso dall'armadio alcuni strumenti dalla forma strana e li ha agitati davanti a te. Non sai cosa abbia fatto esattamente, ma sembra che tu ti senta davvero un po' più leggero."
   },
   Event_142935_Name = {
     Text = "Evoluzionista"
   },
-  Event_142936_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142936_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142936_Desc = {
     Text = "Non hai scelto una direzione specifica, ma ti sei allenato con gli altri ignorando i limiti del tuo corpo, finché Tutti non erano esausti. Sai di aver migliorato molto, ma allo stesso tempo hai pagato un prezzo."
   },
   Event_142936_Name = {
     Text = "Ora di allenamento speciale"
   },
-  Event_142937_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142937_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142937_Desc = {
     Text = "Hai preso a caso alcune cose dal tuo zaino come Offerta e hai ricevuto una ricompensa di pari valore."
   },
   Event_142937_Name = {
     Text = "Altare del Dare e Avere"
   },
-  Event_142938_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142938_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142938_Desc = {
     Text = "Hai offerto alcune preziose Offerte e hai ricevuto una ricompensa di pari valore."
   },
   Event_142938_Name = {
     Text = "Altare del Dare e Avere"
   },
-  Event_142939_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142939_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142939_Desc = {
     Text = "Sei pieno di dubbi sul suo metodo di ricerca e, dopo un acceso dibattito, lui accetta di lasciarti usare gli strumenti da solo, per cercare l'\"evoluzione\" a modo tuo.\nGli stessi attrezzi, eppure per caso e per errore hai fatto \"proliferare\" in abbondanza ciò che avrebbe dovuto essere \"eliminato\"; prima di andartene, hai sentito le urla disperate del Ricercatore."
   },
   Event_142939_Name = {
     Text = "Evoluzionista"
   },
-  Event_142940_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142940_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142940_Desc = {
     Text = "Il personale del club ti ha offerto il servizio gratuito. Hanno portato gli oggetti che hai consegnato in uno scompartimento buio e, poco dopo, sono tornati, ti hanno restituito le cose in mano senza dire una parola."
   },
   Event_142940_Name = {
     Text = "Club Esclusivo"
   },
-  Event_142941_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142941_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142941_Desc = {
     Text = "Hai offerto una grande quantità di Sangue alla vasca dei desideri, e un dono prezioso è emerso dalle sue acque."
   },
   Event_142941_Name = {
     Text = "Fonte di Sangue"
   },
-  Event_142942_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142942_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142942_Desc = {
     Text = "Ti sei allenato concentrandoti sull'attacco e, nello scontro tra le lame, le tue tecniche di Colpo e la tua velocità sono migliorate."
   },
   Event_142942_Name = {
     Text = "Ora di allenamento speciale"
   },
-  Event_142943_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_142943_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_142943_Desc = {
     Text = "Hai offerto una piccola quantità di Sangue alla vasca dei desideri, e un dono è emerso dalle sue acque."
   },
@@ -3527,14 +3795,18 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_146258_Name = {
     Text = "Un Vecchio Sogno: III"
   },
-  Event_146259_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146259_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146259_Desc = {
     Text = "Non farci caso. È solo l'ululato del vento nevoso, il sospiro del lago ghiacciato, o il lamento delle vette.\n\nSono i rami secchi e morti che sussurrano sfregandosi l'uno contro l'altro.\n\nMormorano in un eterno, malinconico dolore per ogni pioniere che sia mai morto nelle gelide crepacce."
   },
   Event_146259_Name = {
     Text = "Aria del Lago Ghiacciato"
   },
-  Event_146260_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146260_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146260_Desc = {
     Text = "Se la giustizia significa assoluta parità, Helot-catena condivide il tuo diritto di esprimere un desiderio?\n\nIn tal caso, dovresti semplicemente scrollarti di dosso il fatto che ti abbia superato e abbia eliminato la concorrenza?\n\n\"Smettila di sognare ad occhi aperti e continua a scalare!\" La voce di Caraboo ti abbaia nell'orecchio."
   },
@@ -3556,28 +3828,36 @@ Un piccolo edificio illuminato da luci calde si erge silenzioso in un angolo del
   Event_146261_Name = {
     Text = "Segreto della Montagna"
   },
-  Event_146262_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146262_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146262_Desc = {
     Text = "Ti perdi nella seta del suo pelo, prigioniero volontario dei tuoi stessi desideri. Accarezzare il gatto è così soddisfacente. Che importa cosa si cela sotto la pelle? Ha davvero importanza?"
   },
   Event_146262_Name = {
     Text = "Il Gatto Nero Strisciante"
   },
-  Event_146263_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146263_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146263_Desc = {
     Text = "Prendi in silenzio l'estremità del filo e lo annodi intorno al tuo polso.\n\nPollux fa lo stesso. Ben presto, un sottile filo rosso vi unisce entrambi.\n\nLimita quanto terreno potete coprire, ma eravate sempre destinati a vivere e morire insieme, no?\n\nLascerai che il destino si occupi del resto."
   },
   Event_146263_Name = {
     Text = "Un Vecchio Sogno: I"
   },
-  Event_146264_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146264_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146264_Desc = {
     Text = "\"So che è difficile, figlio mio. Certo che lo so. Ma il mondo non è mai stato un posto gentile per nessuno di noi.\"\n\n\"Un giorno, la farfalla sfuggirà al tuo palmo, e sarà perduta per sempre.\""
   },
   Event_146264_Name = {
     Text = "Illusione, Non Verità"
   },
-  Event_146265_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146265_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146265_Desc = {
     Text = [[
 William alza lo sguardo, i suoi occhi ti sfiorano prima di posarsi sulle creste innevate in lontananza.
@@ -3589,7 +3869,9 @@ William alza lo sguardo, i suoi occhi ti sfiorano prima di posarsi sulle creste 
   Event_146265_Name = {
     Text = "Immersione Delicata"
   },
-  Event_146266_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146266_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146266_Desc = {
     Text = "Gli occhi di William vacillano.\n\nApri la bocca, ma scegli di non dire nulla. Il silenzio è la scelta migliore in questo momento. Tra voi due esiste ancora una rara e silenziosa comprensione; non c'è bisogno di rovinarla."
   },
@@ -3597,7 +3879,7 @@ William alza lo sguardo, i suoi occhi ti sfiorano prima di posarsi sulle creste 
     Text = "Immersione Delicata"
   },
   Event_146267_ChoiceDesc1 = {
-    Text = "[Leave] Acquisisci la Reliquia d'argento [(RelicConfig.Arg1)]"
+    Text = "[Leave] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
   },
   Event_146267_Desc = {
     Text = "\"Ridammelo, ridammelo! Quello è il mio potere!\"\n\nLa montagna piange; la montagna si lamenta. Non riesce a sopportare di essere spogliata di tutto ciò che un tempo possedeva."
@@ -3620,7 +3902,9 @@ William alza lo sguardo, i suoi occhi ti sfiorano prima di posarsi sulle creste 
   Event_146268_Name = {
     Text = "Un Vecchio Sogno: II"
   },
-  Event_146269_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146269_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146269_Desc = {
     Text = [[
 Ricordi gli avvertimenti del tuo addestramento: non fare mai affidamento esclusivo sulla corda di sicurezza.
@@ -3659,14 +3943,18 @@ Non importa. Almeno sei vivo.]]
   Event_146271_Name = {
     Text = "Riflesso Pavloviano"
   },
-  Event_146272_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146272_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146272_Desc = {
     Text = "Non guardare indietro. William è proprio lì, a portata di mano. Non lasciare che il dolore ti inghiotta. Ti sei perso molto, ma puoi ancora rimediare."
   },
   Event_146272_Name = {
     Text = "Dall'Altra Riva"
   },
-  Event_146273_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146273_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146273_Desc = {
     Text = "\"Chiudi la mano.\"\n\n\"Ciò che un tempo era squisito si dissolverà in nient'altro che fango nero nella tua stretta.\""
   },
@@ -3685,28 +3973,36 @@ Non importa. Almeno sei vivo.]]
   Event_146274_Name = {
     Text = "Il Gatto Nero Strisciante"
   },
-  Event_146275_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146275_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146275_Desc = {
     Text = "Non emetti un suono. Ti limiti a lasciare che il tuo sguardo vaghi attraverso la foschia, posandosi sugli occhi di Pollux, rifiutandoti di distoglierlo.\n\nNemmeno lui schiva il tuo sguardo. Tuo fratello è sempre stato così — testardo fino al midollo, rifiutandosi di essere il primo ad abbassare la testa.\n\nIl canto nella sala, l'odore di cenere, il sermone di Juliette sulla misericordia e il sacrificio... all'improvviso, tutto sfuma in lontananza. È come se rimaneste solo voi due, a fissarvi attraverso questa sala di vuota pietà, attraverso il vasto arco del tempo."
   },
   Event_146275_Name = {
     Text = "Un Vecchio Sogno: III"
   },
-  Event_146276_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146276_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146276_Desc = {
     Text = "In questo momento, sei l'unico custode dei tuoi lunghi e pallidi ricordi.\n\nIl Wendigo allunga artigli simili a rami, puntando dritto al tuo cuore, ma tu lo respingi con la sola forza di volontà.\n\nInciampa, ritirandosi nella nebbia divoratrice, lasciando solo un sussurro rauco e secco:\n\n\"Prima o poi, li offrirai a me... e lo farai di buon grado.\""
   },
   Event_146276_Name = {
     Text = "Il Divoratore"
   },
-  Event_146277_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146277_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146277_Desc = {
     Text = "È un sogno lontano. Un sogno della tua infanzia.\n\n\"Scuotiti,\" ti ricordi. \"Non siamo più lì.\"\n\nTorni alla realtà, solo per ritrovarti in piedi nella neve gelida, circondato da un cerchio di cultisti, con la lama di Pollux puntata direttamente al tuo petto."
   },
   Event_146277_Name = {
     Text = "Un Vecchio Sogno: I"
   },
-  Event_146278_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146278_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146278_Desc = {
     Text = [[
 "Accetto che la morte debba venire."
@@ -3718,21 +4014,27 @@ Non importa. Almeno sei vivo.]]
   Event_146278_Name = {
     Text = "Presagio di Morte"
   },
-  Event_146279_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146279_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146279_Desc = {
     Text = "Un riflesso non è altro che un gioco di luce. Quello che Tintura ha visto era probabilmente solo la sua stessa ombra.\n\nIl suo pianeta natale è a milioni di anni luce di distanza; il minimo errore di navigazione li avrebbe dispersi in galassie diverse. Consolandoti con questi pensieri, smetti di ossessionarti su ciò che si trova sotto i tuoi piedi."
   },
   Event_146279_Name = {
     Text = "Il Riflesso Sommerso"
   },
-  Event_146280_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146280_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146280_Desc = {
     Text = "Viene dalle stelle. Dal profondo albore del tempo. Da cose che l'umanità non conosce ancora, e forse non conoscerà mai.\n\nNon chiedere Loro risposte.\n\nNon conosci il prezzo."
   },
   Event_146280_Name = {
     Text = "Aria del Lago Ghiacciato"
   },
-  Event_146281_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146281_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146281_Desc = {
     Text = "Ti fermi, lasciando che quella musica tetra ti riempia le orecchie.\n\nIl vento è un violino, la neve pungente un ritmo di tamburi, e il rombo lontano del ghiaccio che si spacca un'armonia bassa e a lungo repressa.\n\nNon riesci a decifrarne il tema, ma sai che, sia nel passato che nel futuro, continuerà a suonare all'infinito per i tanti viaggiatori sepolti qui."
   },
@@ -3751,21 +4053,27 @@ Non importa. Almeno sei vivo.]]
   Event_146283_Name = {
     Text = "Toccare la Vetta"
   },
-  Event_146284_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146284_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146284_Desc = {
     Text = "\"No, non è colpa tua. Sei solo un giocattolo a molla, caricato dal destino.\""
   },
   Event_146284_Name = {
     Text = "Ratto Ingordo"
   },
-  Event_146285_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146285_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146285_Desc = {
     Text = "\"Capisco. Sei il tipo che si affida all'esperienza oggettiva. Ma non dimenticare: a volte, sotto superfici identiche, si celano verità completamente diverse.\"\n\nLa risata del campanello si allontana nell'ombra."
   },
   Event_146285_Name = {
     Text = "Riflesso Pavloviano"
   },
-  Event_146286_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146286_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146286_Desc = {
     Text = "Se la giustizia significa che il bene e il male ricevono ciò che meritano, allora chi siede in giudizio?\n\nAnubi e la sua bilancia? Se la gravità dell'oltretomba obbedisce alle leggi della fisica, non sei particolarmente sicuro che il tuo cuore sia più leggero della sua piuma."
   },
@@ -3787,7 +4095,9 @@ Non importa. Almeno sei vivo.]]
   Event_146287_Name = {
     Text = "Immersione Delicata"
   },
-  Event_146288_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146288_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146288_Desc = {
     Text = "\"Così cieco all'arte, così terribilmente cieco,\" mormora un'ombra oscura, scuotendo il capo mentre emerge dal buio. \"La verità potrebbe essere veleno. A volte, un'illusione ben custodita è l'unica cosa che preserva la nostra fragile felicità, non è forse così?\""
   },
@@ -3809,14 +4119,18 @@ Non importa. Almeno sei vivo.]]
   Event_146290_Name = {
     Text = "Ratto Ingordo"
   },
-  Event_146291_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146291_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146291_Desc = {
     Text = "Ti inginocchi e asciughi l'umidità dalla sua guancia. Non chiedi se le lacrime siano vere.\n\"Non importa se sono vere,\" dici. \"Non devi dimostrare nulla a nessuno.\"\nCaraboo apre la bocca, ma la risposta arguta e disinvolta che aveva preparato le muore in gola. Invece, la diga cede. Le sue lacrime scorrono senza preavviso, calde e pesanti sul dorso della tua mano."
   },
   Event_146291_Name = {
     Text = "Lacrime di Coccodrillo"
   },
-  Event_146292_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146292_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146292_Desc = {
     Text = "\"È meglio non chiedere. Ci sono domande che non hanno bisogno di risposte.\""
   },
@@ -3838,14 +4152,18 @@ Non importa. Almeno sei vivo.]]
   Event_146293_Name = {
     Text = "Echi Persistenti"
   },
-  Event_146294_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146294_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146294_Desc = {
     Text = "Abbassi la testa, lasciando che il fumo offuschi il profilo di Pollux, nascondendo la sua espressione nella nebbia grigio-bianca.\n\nÈ la cosa più sicura, ti dici. Non c'è bisogno di guardare, non c'è bisogno di pensare.\n\nIl sermone di Juliette continua a scorrerti addosso. Fissi le mani intrecciate, in silenzio.\n\nSolo quando la campana del rito suona osi alzare di nuovo gli occhi.\n\nPollux ha mantenuto la sua postura devota per tutto il tempo.\n\nAttraverso il vasto spazio del tempo e dell'illusione, non puoi essere certo se qualcosa sia scivolato via proprio in quell'istante."
   },
   Event_146294_Name = {
     Text = "Un Vecchio Sogno: III"
   },
-  Event_146295_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146295_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146295_Desc = {
     Text = [[
 "Pollux!"
@@ -3860,21 +4178,27 @@ Non risponde. Tiene soltanto gli occhi abbassati, ma le sue dita si stringono si
   Event_146295_Name = {
     Text = "Un Vecchio Sogno: III"
   },
-  Event_146297_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146297_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146297_Desc = {
     Text = "Almeno, non avresti potuto restare a guardare mentre veniva esclusa da sola in quel momento. Lascia che i problemi di oggi spettino al sé di oggi."
   },
   Event_146297_Name = {
     Text = "Ingranaggi negli Ingranaggi"
   },
-  Event_146298_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146298_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146298_Desc = {
     Text = "\"Pollux, dovremmo separarci. Avremo più possibilità di trovare il margine del bosco in quel modo.\n\"\n\"Ma come farai a trovarmi, fratello?\n\"\nAttraverso la nebbia dei ricordi, vedi il suo volto addolorato. Un dolore acuto ti trafigge il cuore. Fai un respiro lento e profondo.\n\n\"Non preoccuparti. Siamo gemelli; possiamo sentire i battiti del cuore l'uno dell'altro.\n\"\n\"Non siamo mai davvero separati.\""
   },
   Event_146298_Name = {
     Text = "Un Vecchio Sogno: I"
   },
-  Event_146299_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146299_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146299_Desc = {
     Text = "Giudica. Interroga. Consegnerà una fine gelida e silenziosa a tutti coloro che hanno osato sfidarla."
   },
@@ -3896,7 +4220,9 @@ Non risponde. Tiene soltanto gli occhi abbassati, ma le sue dita si stringono si
   Event_146300_Name = {
     Text = "Illusione, Non Verità"
   },
-  Event_146301_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146301_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146301_Desc = {
     Text = "\"Certo. Ma come potrebbe un topo così piccolo conoscere mai il prezzo della sua fame?\""
   },
@@ -3918,21 +4244,27 @@ Non risponde. Tiene soltanto gli occhi abbassati, ma le sue dita si stringono si
   Event_146302_Name = {
     Text = "Un Vecchio Sogno: I"
   },
-  Event_146304_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146304_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146304_Desc = {
     Text = "Senti una risata.\n\nGiocosa, beffarda, colma di divertimento.\n\nLa disperata lotta dell'umanità per esplorare il cosmo è, ai loro occhi, nient'altro che il trascinarsi delle formiche."
   },
   Event_146304_Name = {
     Text = "Coloro Sotto lo Sguardo"
   },
-  Event_146306_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146306_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146306_Desc = {
     Text = "Purifica. Cancella. Raccoglierà nel suo silenzioso abbraccio tutti coloro che scalano e non fanno mai ritorno."
   },
   Event_146306_Name = {
     Text = "Verdetto della Linea Nevosa"
   },
-  Event_146307_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146307_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146307_Desc = {
     Text = "Tu e il corvo vi fissate a vicenda.\n\nÈ ovvio che non vincerai questo stallo.\n\nMa poi, con Juliette, sembra che non vinca mai."
   },
@@ -3963,14 +4295,18 @@ Non risponde. Tiene soltanto gli occhi abbassati, ma le sue dita si stringono si
   Event_146309_Name = {
     Text = "Maledizione Subconscia"
   },
-  Event_146310_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146310_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146310_Desc = {
     Text = "William evita il tuo sguardo.\n\"La mente è il nostro unico scudo contro l'illusione. Ma una mente è forgiata da una vita intera di esperienze. Non può essere condivisa, e non può essere insegnata.\"\n\n\"L'unica cosa che posso dirti è questa: non lasciare che la tua stessa debolezza ti inghiotta.\""
   },
   Event_146310_Name = {
     Text = "Immersione Delicata"
   },
-  Event_146311_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146311_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146311_Desc = {
     Text = [[
 "Capisco. Sei il tipo che vuole fare il filosofo. Ma non dimenticare: l'assenza di speranza non significa l'assenza di dolore."
@@ -3980,7 +4316,7 @@ La risata del campanello si allontana nell'ombra.]]
     Text = "Riflesso Pavloviano"
   },
   Event_146312_ChoiceDesc1 = {
-    Text = "[Leave] Ottieni 50 Sigilli Neri, ma sviluppi il Sintomo [(Skill.Arg1)]."
+    Text = "[Leave] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
   },
   Event_146312_Desc = {
     Text = [[
@@ -4004,7 +4340,9 @@ La montagna piange; la montagna si lamenta. Non riesce a sopportare il vasto e v
   Event_146313_Name = {
     Text = "Caduta Silenziosa"
   },
-  Event_146314_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146314_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146314_Desc = {
     Text = "Vieni da me nei tuoi sogni. Lasciami vivere ancora una volta la mia vita.\n\nIl grammofono emette un gemito lamentoso. Poi, il suono del respiro svanisce nell'oscurità. Non rimane nulla tranne l'eco. Solo l'eco."
   },
@@ -4028,7 +4366,9 @@ Forse, quando Naraka voleva escluderla dal gruppo, avresti dovuto fare una scelt
   Event_146315_Name = {
     Text = "Ingranaggi negli Ingranaggi"
   },
-  Event_146316_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146316_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146316_Desc = {
     Text = "Quanti sono stati inghiottiti da questo luogo?\n\nMani nere si protendono dalla pozza densa e appiccicosa, cercando di trascinarti nel loro mondo. Ma tu continui semplicemente a camminare. Non fanno nulla per fermarti, scivolando silenziosamente di nuovo nelle profondità.\n\nLa vetta ti aspetta ancora davanti."
   },
@@ -4047,7 +4387,9 @@ Forse, quando Naraka voleva escluderla dal gruppo, avresti dovuto fare una scelt
   Event_146317_Name = {
     Text = "Il Riflesso Sommerso"
   },
-  Event_146318_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146318_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146318_Desc = {
     Text = "L'unico modo per fermare la fame è lasciar andare. Nessuno può perdere ciò che non possiede. Il Wendigo mostra i denti, lasciando sfuggire un ringhio frustrato, e si intrufola di nuovo nella nebbia."
   },
@@ -4066,7 +4408,9 @@ Forse, quando Naraka voleva escluderla dal gruppo, avresti dovuto fare una scelt
   Event_146319_Name = {
     Text = "Verdetto della Linea Nevosa"
   },
-  Event_146320_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146320_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146320_Desc = {
     Text = "Non perdere nessun dettaglio della visione. Imprimili nella tua mente. Imprimici il vuoto improvviso, il dolore sordo, e il dolore acuto che ne seguì. Non lasciarli andare mai, mai più."
   },
@@ -4085,28 +4429,36 @@ Forse, quando Naraka voleva escluderla dal gruppo, avresti dovuto fare una scelt
   Event_146321_Name = {
     Text = "Lacrime di Coccodrillo"
   },
-  Event_146322_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146322_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146322_Desc = {
     Text = "Non fai domande. Ti limiti a prendere posto al suo fianco.\n\"Alzati,\" dici. \"Sei solo a metà del tuo numero. Non mollare adesso.\"\nCaraboo esita, poi si asciuga il viso con una mano brusca e improvvisa. Si rialza barcollando, con le nocche bianche sull'arma, per affrontare la bocca spalancata e cremisi al tuo fianco.\nHa detto così tante bugie che nemmeno lei riesce a distinguere quali lacrime siano acqua e quali siano sale. Ma per ora, nessuno sta tenendo il conto."
   },
   Event_146322_Name = {
     Text = "Lacrime di Coccodrillo"
   },
-  Event_146323_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146323_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146323_Desc = {
     Text = "\"Capisco. Sei il tipo che si vanta di vedere attraverso le illusioni. Ma non dimenticare: in quel breve momento di realtà, il cibo esisteva solo nella tua memoria e nel tuo desiderio.\"\nLa risata del campanello si allontana nell'ombra."
   },
   Event_146323_Name = {
     Text = "Riflesso Pavloviano"
   },
-  Event_146324_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146324_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146324_Desc = {
     Text = "Rallenti il passo, ammorbidendo i tuoi passi.\n\nPiano, lentamente, senza fare rumore...\n\nScivolando oltre l'angolo successivo, svanisci.\n\nIl corvo ti ha mai seguito?\n\nNon lo ricordi più."
   },
   Event_146324_Name = {
     Text = "Un Vecchio Sogno: II"
   },
-  Event_146325_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146325_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146325_Desc = {
     Text = [[
 La melodia si interrompe.
@@ -4116,7 +4468,9 @@ Dalla palude nera, un paio di occhi ansiosi e bagnati si aprono per guardarti. S
   Event_146325_Name = {
     Text = "Echi Persistenti"
   },
-  Event_146326_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146326_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146326_Desc = {
     Text = "Non ti attardi. Lasciandoti la melodia alle spalle, i tuoi stivali affondano nella neve, producendo un suono più affrettato del vento stesso.\n\nEppure, per quanto veloce tu cammini, quella melodia desolata si aggrappa ostinatamente ai tuoi talloni, senza mai restare indietro.\n\nNon puoi sfuggirle — è il respiro della montagna stessa. E tu sei soltanto un piccolo, fugace ascoltatore che per caso l'ha udita."
   },
@@ -4138,14 +4492,18 @@ Dalla palude nera, un paio di occhi ansiosi e bagnati si aprono per guardarti. S
   Event_146327_Name = {
     Text = "Aria del Lago Ghiacciato"
   },
-  Event_146328_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146328_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146328_Desc = {
     Text = "\"O Stella del Malaugurio, questa non è l'ora del tuo splendore.\"\n\n\"Il mio pellegrinaggio ha mete che non ha ancora raggiunto.\"\n\n\"Spegniti, se non altro per ora, e lascia che la pace torni al cielo di questa notte.\""
   },
   Event_146328_Name = {
     Text = "Presagio di Morte"
   },
-  Event_146329_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146329_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146329_Desc = {
     Text = "Un'inutile ondata di rimpianto ti travolge. Ma poi, siamo sempre costretti a ripulire i disastri lasciati dal nostro passato."
   },
@@ -4176,35 +4534,45 @@ Dalla palude nera, un paio di occhi ansiosi e bagnati si aprono per guardarti. S
   Event_146332_Name = {
     Text = "Presagio di Morte"
   },
-  Event_146333_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146333_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146333_Desc = {
     Text = "Fidati delle tue gambe. Conquisterai questa vetta."
   },
   Event_146333_Name = {
     Text = "Toccare la Vetta"
   },
-  Event_146334_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146334_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146334_Desc = {
     Text = "Nel momento in cui il desiderio divampa, sai di non poterlo combattere. Puoi solo guardare mentre sfonda i tuoi caveau a lungo sigillati. Zanne pallide e affilate affondano nelle tue tempie, strappando via i tuoi ricordi, fotogramma per fotogramma, dalle loro stesse radici."
   },
   Event_146334_Name = {
     Text = "Maledizione Subconscia"
   },
-  Event_146335_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146335_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146335_Desc = {
-    Text = "Si avvicina, il naso quasi a sfiorare la tua fronte, respirandoti con una devozione estatica e inebriata, come se fossi il miele più dolce.\n\nLe tue ansie inquiete e vorticanti vengono leccate via dalla tua mente.\n\nSi ritira con un basso ronzio soddisfatto, una luce selvaggia e seducente che guizza nei suoi occhi cavi. Il tuo petto si sente vuoto ora, un pezzo mancante — eppure, stranamente, ti senti più leggero."
+    Text = "Si avvicina, con il naso che quasi ti sfiora la fronte, respirandoti con una devozione estasiata ed ebbra, come se tu fossi il miele più dolce.\n\nLe tue ansie irrequiete e tumultuose vengono ripulite via dalla tua mente con una leccata.\n\nSi ritira emettendo un ronzio sommesso e soddisfatto, con una luce selvaggia e seducente che tremola nei suoi occhi vuoti. Ora senti il petto vuoto, come se mancasse un pezzo... eppure, stranamente, ti senti più leggero."
   },
   Event_146335_Name = {
     Text = "Il Divoratore"
   },
-  Event_146336_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146336_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146336_Desc = {
     Text = "\"Bada a dove metti i piedi. Assicurati che ogni passo sia solido,\" la voce di Naraka risuona nel tuo orecchio. \"Non aspettarti che gli altri ti prendano quando cadi.\""
   },
   Event_146336_Name = {
     Text = "Coloro Sotto lo Sguardo"
   },
-  Event_146337_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146337_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146337_Desc = {
     Text = "L'umanità appartiene ai cieli. Un vero scopo fa dimenticare il precipizio sotto di sé. Il cielo è aperto, in attesa proprio lassù."
   },
@@ -4229,7 +4597,9 @@ Nell'aria stagnante e nauseabonda della tenda di Aram, i ricordi emergono come f
   Event_146338_Name = {
     Text = "Dall'Altra Riva"
   },
-  Event_146339_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146339_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146339_Desc = {
     Text = [[
 La corda di sicurezza si spezza all'istante sotto il tuo peso.
@@ -4241,7 +4611,9 @@ In fondo alle sue orbite vuote e cave, qualcosa brilla.]]
   Event_146339_Name = {
     Text = "Caduta Silenziosa"
   },
-  Event_146340_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146340_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146340_Desc = {
     Text = "Non c'è via d'uscita. Stringi i denti e scatti in avanti, cercando disperatamente di seminare il tuo sorvegliante. Il corvo emette un grido rauco, sbatte le ali e ti segue senza sforzo dall'alto, facendo persino dei giri per prendersi gioco di te. Una fredda disperazione ti penetra nella pelle sotto il suo sguardo.\n\nNon puoi scappare da loro."
   },
@@ -4261,7 +4633,7 @@ In fondo alle sue orbite vuote e cave, qualcosa brilla.]]
     Text = "Equità Assurda"
   },
   Event_146342_ChoiceDesc1 = {
-    Text = "[Leave] Ottieni 50 Sigilli Neri, ma sviluppi il Sintomo [(Skill.Arg1)]."
+    Text = "[Leave] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
   },
   Event_146342_Desc = {
     Text = [[
@@ -4271,7 +4643,9 @@ La montagna piange; la montagna si lamenta. Nella sua ingordigia insaziabile, ha
   Event_146342_Name = {
     Text = "Segreto della Montagna"
   },
-  Event_146343_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_146343_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_146343_Desc = {
     Text = "Ti chini finché la tua guancia tocca il ghiaccio.\n\nUn freddo profondo e pungente penetra attraverso la pelle fino alle ossa, facendoti rabbrividire. Qualcosa di insondabile e lento si muove sotto la superficie ghiacciata. È una corrente, o qualche essere vivente?\n\nIn ogni caso, non ha nulla a che fare con il tuo viaggio."
   },
@@ -4287,6 +4661,1487 @@ La montagna piange; la montagna si lamenta. Nella sua ingordigia insaziabile, ha
   Event_148532_Name = {
     Text = "Miraggio Celeste"
   },
+  Event_151112_ChoiceDesc1 = {
+    Text = "[Accept] Ottieni 1 Reliquia d'argento su 3"
+  },
+  Event_151112_ChoiceDesc2 = {
+    Text = "[Flee] Ottieni le Reliquie d'argento \"(RelicConfig.Arg1)\" e \"(RelicConfig.Arg2)\", ma sviluppa \"(Skill.Arg3)\" due volte"
+  },
+  Event_151112_Desc = {
+    Text = [[
+Tac-tac, tac-tac... I tacchi colpiscono le assi del palco con un suono vivace e allegro.
+Due marionette in uniforme scolastica danzano sul palcoscenico. All'improvviso, arrestano i loro passi e si voltano per tendere le mani verso di te.]]
+  },
+  Event_151112_Name = {
+    Text = "Pas de Trois"
+  },
+  Event_151113_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151113_Desc = {
+    Text = "Nel momento in cui afferri la penna, la lettera arde nel Dominio, le ceneri cadono nella mano.\nQuando torni in te, qualcosa è svanito insieme alla lettera."
+  },
+  Event_151113_Name = {Text = "Monologo"},
+  Event_151114_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151114_Desc = {
+    Text = "La forza bruta non può svelare il destino, ma forse la saggezza sì?\nOsservi la tela da vicino, cercando al suo interno qualche filo del disegno del fato..."
+  },
+  Event_151114_Name = {
+    Text = "La Trappola del Destino"
+  },
+  Event_151115_ChoiceDesc1 = {
+    Text = "[La Montagna Teme la Fame]"
+  },
+  Event_151115_ChoiceDesc2 = {
+    Text = "[La Montagna Teme la Perdita]"
+  },
+  Event_151115_ChoiceDesc3 = {
+    Text = "[La Montagna Teme la Morte]"
+  },
+  Event_151115_Desc = {
+    Text = "Cammini sul corpo della montagna. I suoi fremiti tradiscono i suoi segreti. Ciò che la montagna brama definisce ciò che la montagna teme."
+  },
+  Event_151115_Name = {
+    Text = "Segreto della Montagna"
+  },
+  Event_151116_ChoiceDesc1 = {
+    Text = "[Feed the Rats] Ottieni la Reliquia d'argento [(RelicConfig.Arg1)], sviluppa 1 Sintomo"
+  },
+  Event_151116_ChoiceDesc2 = {
+    Text = "[Drive the Rats Away] Incidi un'Orazione su 1 carta tra 3: \"(EnchantConfig.Arg1)\", ma sviluppa \"(Skill.Arg2)\""
+  },
+  Event_151116_ChoiceDesc3 = {
+    Text = "[Ignore the Rats] Ottieni 25 Sigilli Neri"
+  },
+  Event_151116_Desc = {
+    Text = "Tutto su questa nave è intrappolato nel Ciclo Temporale.\nPersino quelle disgustose, pelose piccole creature che lottano per sopravvivere qui non possono sfuggire al proprio destino.\nCiclo dopo ciclo, divorano tutto ciò che trovano, eppure la loro fame non è mai saziata.\n\"Così... affamati...\"\nOrde di ratti emettono Stridi striduli e malsani.\nI cicli infiniti li hanno resi affamati e folli — devono mangiare qualcosa.\nOra. Immediatamente."
+  },
+  Event_151116_Name = {
+    Text = "Branco di Ratti Affamati"
+  },
+  Event_151117_ChoiceDesc1 = {
+    Text = "[Embrace Pain] Ottieni la Reliquia d'argento \"(RelicConfig.Arg1)\", ma sviluppi \"(Skill.Arg2)\"."
+  },
+  Event_151117_ChoiceDesc2 = {
+    Text = "[Refuse Pain] Ottieni la Reliquia d'oro \"(RelicConfig.Arg1)\", ma sviluppi \"(Skill.Arg2)\" e \"(Skill.Arg3)\"."
+  },
+  Event_151117_ChoiceDesc3 = {
+    Text = "[Ignore Pain] Ricevi 25 Sigilli Neri"
+  },
+  Event_151117_Desc = {
+    Text = "Il dolore è radicato nella tua mente come una roccia ostinata. L'agonia che si diffonde si intreccia a ogni nervo, distorcendo la tua coscienza."
+  },
+  Event_151117_Name = {
+    Text = "Tormento della Carne"
+  },
+  Event_151118_ChoiceDesc1 = {
+    Text = "[Recipient: ∞] Sviluppa il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151118_ChoiceDesc2 = {
+    Text = "[Recipient: Self] Distruggi una Carta"
+  },
+  Event_151118_ChoiceDesc3 = {
+    Text = "[Recipient: Teacher] Ricevi 25 Sigilli Neri"
+  },
+  Event_151118_Desc = {
+    Text = "Offrì al Camminatore del Dominio un'opportunità: un'opportunità di connettersi con la Creatura Sconosciuta.\nAlcune pagine logore, una Macchina da scrivere che trasudava inchiostro e un destinatario Sconosciuto, Unidirezionale.\nForse la volontà può determinare dove il tuo messaggio verrà recapitato."
+  },
+  Event_151118_Name = {Text = "Monologo"},
+  Event_151119_ChoiceDesc1 = {
+    Text = "[Leave] Ottieni la Reliquia d'argento \"(RelicConfig.Arg1)\", ma sviluppa \"(Skill.Arg2)\"."
+  },
+  Event_151119_Desc = {
+    Text = [[
+"Astuto... e una risposta corretta."
+La voce sembrava incuriosita dalla risposta, mentre un oggetto d'Argento emergeva dall'acqua.
+"Ricorda, ogni cosa ha un prezzo."]]
+  },
+  Event_151119_Name = {
+    Text = "Voci dall'Oltre"
+  },
+  Event_151120_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151120_Desc = {
+    Text = "Espansione, contrazione, sull'orlo del baratro."
+  },
+  Event_151120_Name = {
+    Text = "Armonie Astrali"
+  },
+  Event_151121_ChoiceDesc1 = {
+    Text = "[Gaze into the Abyss]"
+  },
+  Event_151121_ChoiceDesc2 = {
+    Text = "[Pull Away] Ricevi 25 Sigilli Neri"
+  },
+  Event_151121_Desc = {
+    Text = "La superficie del mare è scomparsa dall'oblò.\nIl vetro riflette il tuo volto pallido, mentre nella tua pupilla, \"tu\" fissi l'oblò.\nRealtà e Dominio si sovrappongono e si intrecciano, distorcendosi infine in un'intricata spirale."
+  },
+  Event_151121_Name = {Text = "Abisso"},
+  Event_151122_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151122_Desc = {
+    Text = [[
+Continui ad accarezzare quelle mani irrequiete, cercando di calmarle.
+In un istante, il tuo mondo diventa completamente silenzioso.
+L'amore porta sempre la sua ricompensa.]]
+  },
+  Event_151122_Name = {
+    Text = "Palude Cupa"
+  },
+  Event_151123_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151123_Desc = {
+    Text = [[
+"Noioso." Emette uno sbadiglio svogliato.
+"Prendi il tuo potere e vai a fare a pugni al club."]]
+  },
+  Event_151123_Name = {
+    Text = "Le Catene del Destino"
+  },
+  Event_151124_ChoiceDesc1 = {
+    Text = "[Leave] Ricevi 25 Sigilli Neri, ma sviluppi il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151124_Desc = {
+    Text = "\"Voi umani non avete altre risposte?\"\nIl proprietario della voce emise un ringhio impaziente, scuotendo l'intero spazio.\n\"Avidi e ignoranti... Ecco perché sono stanco di voi.\""
+  },
+  Event_151124_Name = {
+    Text = "Voci dall'Oltre"
+  },
+  Event_151125_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151125_Desc = {
+    Text = "Sprofondi nel liquido viscoso.\nPer quanto tu lotti, affondi soltanto di più.\nNon puoi sfuggire a questa melma da solo."
+  },
+  Event_151125_Name = {
+    Text = "Verso l'Abisso"
+  },
+  Event_151126_ChoiceDesc1 = {
+    Text = "[Let Pointer] Ottieni la Reliquia d'oro \"(RelicConfig.Arg1)\", ma sviluppa \"(Skill.Arg2)\"."
+  },
+  Event_151126_ChoiceDesc2 = {
+    Text = "[Hold Pointer] Ottieni la Reliquia d'oro \"(RelicConfig.Arg1)\", ma sviluppa \"(Skill.Arg2)\"."
+  },
+  Event_151126_ChoiceDesc3 = {
+    Text = "[Leave] Ricevi 50 Sigilli Neri"
+  },
+  Event_151126_Desc = {
+    Text = "Crac, scroc, crac—\nLe lancette del destino avanzano pollice dopo pollice, il freddo scattare degli ingranaggi che si muove inesorabilmente verso la direzione che temete."
+  },
+  Event_151126_Name = {
+    Text = "Oltre la cruna"
+  },
+  Event_151127_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151127_Desc = {
+    Text = "Noti una mano insolita. È delicata, pallida, e per tutto il tempo è rimasta calma.\nMa soprattutto — la riconosci come la tua stessa mano.\nLa afferri dolcemente.\nLa mano ricambia la stretta. Avverti un freddo che gela le ossa e un'Illusione, poi la palude svanisce."
+  },
+  Event_151127_Name = {
+    Text = "Palude Cupa"
+  },
+  Event_151128_ChoiceDesc1 = {
+    Text = "[Discuti con lei] Distruggi una Carta di comando e ricevi Arg1 Sigilli neri"
+  },
+  Event_151128_ChoiceDesc2 = {
+    Text = "[Resta in silenzio]"
+  },
+  Event_151128_Desc = {
+    Text = "\"Un finale tragico è veritiero, eppure la nostra realtà è già così miserabile. Non possiamo concederle un destino più gentile almeno in una storia...?\"\nLa drammaturga chiude gli occhi, assorta nei pensieri. Non è soddisfatta di questa conclusione."
+  },
+  Event_151128_Name = {
+    Text = "Fine dello Spettacolo"
+  },
+  Event_151129_ChoiceDesc1 = {
+    Text = "[Leave] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
+  },
+  Event_151129_Desc = {
+    Text = "Macchine smantellate, verità svelata.\nLa vita brulicante svanisce nel nulla, lasciandoti con la soddisfazione di aver portato alla luce la verità."
+  },
+  Event_151129_Name = {
+    Text = "Cartomanzia"
+  },
+  Event_151130_ChoiceDesc1 = {
+    Text = "[Throw into the Flames] Distruggi una Carta"
+  },
+  Event_151130_ChoiceDesc2 = {
+    Text = "[Attempt Interpretation] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
+  },
+  Event_151130_Desc = {
+    Text = "La tua coscienza fluttua e vaga in un mare infinito di nebbia nera, attraversando i paesaggi mentali di innumerevoli anime vive e morte.\nNel tuo sogno, una strana macchina da scrivere produce un passaggio di versi sconosciuti. Di chi è questa storia?\nÈ impressa su carta di origine ignota, la sua grafia distorta somiglia a quella di un ubriaco sobrio.\nSpinto da un impulso indescrivibile nel sogno, raccogli il foglio — l'inchiostro danza nella luce tremolante del focolare."
+  },
+  Event_151130_Name = {
+    Text = "Rivelazione del Sogno"
+  },
+  Event_151131_ChoiceDesc1 = {
+    Text = "[Stare Back] Ottieni la Reliquia d'Oro \"(RelicConfig.Arg1)\", ma sviluppa \"(Skill.Arg2)\"."
+  },
+  Event_151131_ChoiceDesc2 = {
+    Text = "[Tear Curtain] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+  },
+  Event_151131_Desc = {
+    Text = [[
+Il sipario rivela innumerevoli occhi contorti.
+L'essere immenso che si cela dietro di essi emana una fame intensa, pronto a balzare.]]
+  },
+  Event_151131_Name = {
+    Text = "Occhio Magico"
+  },
+  Event_151132_ChoiceDesc1 = {
+    Text = "[Potere per proteggere] Ottieni la Reliquia d'argento [(RelicConfig.Arg1)]"
+  },
+  Event_151132_ChoiceDesc2 = {
+    Text = "[Libertà di fuggire] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 Carta di comando casuale"
+  },
+  Event_151132_ChoiceDesc3 = {
+    Text = "[Rifiuta di rispondere] Ricevi 50 Sigilli neri"
+  },
+  Event_151132_Desc = {
+    Text = [[
+Il liquore del Ballo in Maschera di Mezzanotte si insinua nella tua mente come catene che si stringono. Lungo i freddi anelli di ferro, la voce di una giovane donna perseguita la tua coscienza.
+"Dimmi, caro. Quale destino desideri davvero?"]]
+  },
+  Event_151132_Name = {
+    Text = "Le Catene del Destino"
+  },
+  Event_151133_ChoiceDesc1 = {
+    Text = "[Trovare un'altra via] Scegli 1 tra 3 Carte di comando per ottenere l'Orazione: [(EnchantConfig.Arg1)]"
+  },
+  Event_151133_ChoiceDesc2 = {
+    Text = "[Let It Be] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 3 Carte di comando casuali, ma sviluppa \"(Skill.Arg2)\"."
+  },
+  Event_151133_Desc = {
+    Text = "\"Guida l'anima — devi condurre i morti fino alla fine.\"\nMentre Doresain parla, avverti un'improvvisa epifania.\nNon è conoscenza, né memoria — sembra piuttosto un peso, che entra attraverso i tuoi occhi e inonda la tua mente come un torrente.\nLe tue emozioni non sembrano più appartenere a questo istante; si ritraggono, rivelando una fessura trascurata dall'universo.\nTutto ciò che riesci a percepire semplicemente si arresta lì, come se avessi raggiunto la fine ultima di un sentiero."
+  },
+  Event_151133_Name = {
+    Text = "Fine dell'Anima"
+  },
+  Event_151134_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151134_Desc = {
+    Text = "Stranamente, sebbene sia una lingua che non hai mai studiato, in qualche modo ne comprendi il significato.\nIl verso è colmo di nostalgia per le persone amate, una nostalgia che trascende la vita e la morte, trasmessa a te attraverso il tuo sogno.\nRiconosci vagamente la calligrafia in fondo al poema—\nÈ Celina."
+  },
+  Event_151134_Name = {
+    Text = "Rivelazione del Sogno"
+  },
+  Event_151135_ChoiceDesc1 = {
+    Text = "[Gaze at Light] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando, ma sviluppi \"(Skill.Arg2)\"."
+  },
+  Event_151135_ChoiceDesc2 = {
+    Text = "[Touch Chest] Risveglia un Risvegliato, ma sviluppi il Sintomo [(Skill.Arg1)]."
+  },
+  Event_151135_ChoiceDesc3 = {
+    Text = "[Keep Running] Ricevi 25 Sigilli Neri"
+  },
+  Event_151135_Desc = {
+    Text = "Sei perso e puoi solo correre freneticamente, senza tempo per pensare.\nAll'improvviso, senti un vuoto nel petto.\nGuardando in basso, vedi una luce a forma di chiave dove dovrebbe esserci il tuo cuore.\nLa luce si fa più intensa, diffondendosi su tutto il corpo.\nTi vedi trasformare in una stella.\nRealizzi improvvisamente che forse questa è sempre stata la tua missione."
+  },
+  Event_151135_Name = {Text = "Sbircia"},
+  Event_151136_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151136_Desc = {
+    Text = "\"Custode, se non riesci a resistere, ti prego, non sopportare il dolore da solo.\"\nNon eviterai il dolore, poiché è parte della vita fugace.\nNon temerai le ombre della notte, perché non paventi l'essere divorato dalla sua oscurità."
+  },
+  Event_151136_Name = {
+    Text = "Tormento della Carne"
+  },
+  Event_151137_ChoiceDesc1 = {
+    Text = "[Leave] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
+  },
+  Event_151137_Desc = {
+    Text = "\"Ridammelo, ridammelo! Quello è il mio potere!\"\n\nLa montagna piange; la montagna si lamenta. Non riesce a sopportare di essere spogliata di tutto ciò che un tempo possedeva."
+  },
+  Event_151137_Name = {
+    Text = "Segreto della Montagna"
+  },
+  Event_151138_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151138_Desc = {
+    Text = "\"Codardo.\" Non fa alcuno sforzo per nascondere la derisione nella sua risata.\n\"Vai, allora. Più lontano, meglio è.\""
+  },
+  Event_151138_Name = {
+    Text = "Le Catene del Destino"
+  },
+  Event_151139_ChoiceDesc1 = {
+    Text = "[Alzare la testa] Scegli 1 tra 3 Carte di comando per ottenere l'Orazione: \"(EnchantConfig.Arg1)\", infetta \"(Skill.Arg2)\""
+  },
+  Event_151139_ChoiceDesc2 = {
+    Text = "[Leave] Ricevi 25 Sigilli Neri"
+  },
+  Event_151139_Desc = {
+    Text = "La cacofonia svanisce per un istante fugace. La folla per le strade cade in silenzio, alzando lo sguardo verso il cielo."
+  },
+  Event_151139_Name = {
+    Text = "Guardando in Alto"
+  },
+  Event_151140_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151140_Desc = {
+    Text = "Spinto dalla curiosità, scruti nella Pozza d'Ombra.\nLe immagini sono sommerse nel liquido scarlatto, e il peccatore ricoperto di nera lordura porta un volto identico al tuo."
+  },
+  Event_151140_Name = {Text = "Oblio"},
+  Event_151141_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151141_Desc = {
+    Text = "Forse ha ragione. Quello sei tu—i pensieri più oscuri e abietti nel profondo della tua anima.\nOgni uomo è egoista; non sei mai stato nobile come gli altri credevano.\nAssapori quel dolore miserabile. Sai che il passato è andato, e la tua salvezza è davanti a te."
+  },
+  Event_151141_Name = {
+    Text = "Agonia dilagante"
+  },
+  Event_151142_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151142_Desc = {
+    Text = "Incontro, separazione e passaggio."
+  },
+  Event_151142_Name = {
+    Text = "Armonie Astrali"
+  },
+  Event_151143_ChoiceDesc1 = {
+    Text = "[Listen to the Moon] Sviluppa il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151143_ChoiceDesc2 = {
+    Text = "[Listen to the Dwarf Star] Sviluppa il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151143_ChoiceDesc3 = {
+    Text = "[Listen to the Meteor] Perdi 25 Sigilli Neri"
+  },
+  Event_151143_Desc = {
+    Text = "Fervente, luminoso, senza fine."
+  },
+  Event_151143_Name = {
+    Text = "Armonie Astrali"
+  },
+  Event_151144_ChoiceDesc1 = {
+    Text = "[Descend Further] Sviluppa il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151144_ChoiceDesc2 = {
+    Text = "[Pull Away] Ricevi 25 Sigilli Neri"
+  },
+  Event_151144_Desc = {
+    Text = "\"Tu\" ti invita ad andare più a fondo.\nNelle profondità della spirale, il \"tu\" del passato e del futuro ti inviano \"doni\" da dimensioni diverse."
+  },
+  Event_151144_Name = {Text = "Abisso"},
+  Event_151145_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151145_Desc = {
+    Text = "Hai avvolto la tua coscienza, isolandoti così dalle tentazioni sconosciute.\nTi sei smarrito ai confini della tua anima, vedendo soltanto te stesso.\nCome previsto, in quanto persona vivente, non puoi possedere le capacità di un ghoul."
+  },
+  Event_151145_Name = {
+    Text = "Fine dell'Anima"
+  },
+  Event_151146_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151146_Desc = {
+    Text = "Mentre la lettera si dissolve nel Dominio, odi un'espressione di premura gentile ma debole.\n\"In una simile situazione, ricordarsi di me è un onore in quanto tuo maestro.\nTuttavia, è passato fin troppo tempo dall'ultima volta che ho percorso il Dominio. Ora, posso assisterti solo in questa misura...\""
+  },
+  Event_151146_Name = {Text = "Monologo"},
+  Event_151147_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151147_Desc = {
+    Text = "\"Che peccato, la tua cautela ti ha fatto perdere l'unica opportunità di scoprire la verità.\"\nSospira, dissolvendosi in silenzio."
+  },
+  Event_151147_Name = {
+    Text = "Memoria Profonda"
+  },
+  Event_151148_ChoiceDesc1 = {
+    Text = "[It's the Memphis Ritual Mirror]"
+  },
+  Event_151148_ChoiceDesc2 = {
+    Text = "[It's a True North Compass]"
+  },
+  Event_151148_ChoiceDesc3 = {
+    Text = "[I Haven't Dropped Anything]"
+  },
+  Event_151148_Desc = {
+    Text = "\"O Pioniere dell'Attraversamento di Dimensione.\"\n\nUna Voce Antica riecheggia nelle tue orecchie, come proveniente dalla preistoria, trascendendo le ere.\n\nIn uno stato di estrema tensione, odi la voce porre una Domanda in qualche modo familiare.\n\n\"Cos'è quest'oggetto di turno che hai lasciato cadere e che ti permette di pescare carte a inizio turno?\""
+  },
+  Event_151148_Name = {
+    Text = "Voci dall'Oltre"
+  },
+  Event_151149_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151149_Desc = {
+    Text = [[
+Ti guardi intorno verso quegli sguardi e alzi una mano in saluto.
+Presto, concederai loro il crescendo della storia.]]
+  },
+  Event_151149_Name = {
+    Text = "Il pubblico"
+  },
+  Event_151150_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151150_Desc = {
+    Text = "Ti volti, tentando di dimenticare gli occhi alle tue spalle. Ma scopri che il tuo corpo non si muove più liberamente come un tempo.\nLo sai—da quegli sguardi fissi, non sfuggirai mai."
+  },
+  Event_151150_Name = {
+    Text = "Il pubblico"
+  },
+  Event_151151_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151151_Desc = {
+    Text = "Una barriera di luce argentata lampeggia davanti ai tuoi occhi e una raffica di vento sordo porta via ogni suono."
+  },
+  Event_151151_Name = {
+    Text = "Pensiero Inatteso"
+  },
+  Event_151152_ChoiceDesc1 = {
+    Text = "[Cut the Rope] Sviluppa \"(Skill.Arg1)\", ottieni la Reliquia maledetta \"(RelicConfig.Arg2)\""
+  },
+  Event_151152_ChoiceDesc2 = {
+    Text = "[Loosen His Bonds] Sviluppa \"(Skill.Arg1)\" due volte, ottieni le Reliquie d'argento \"(RelicConfig.Arg2)\" e \"(RelicConfig.Arg3)\""
+  },
+  Event_151152_ChoiceDesc3 = {
+    Text = "[Help Him Break Free] Ottieni la Reliquia d'argento [(RelicConfig.Arg1)]"
+  },
+  Event_151152_Desc = {
+    Text = "\"Alcuni dicono che il desiderio senza fine sia la forza motrice del progresso.\nMa quando quel desiderio cresce così potente da non poter più essere ignorato né reciso... sento che si trasforma dall'interno in una gabbia.\"\nUna voce debole emerse dall'oscurità. Non potevate vedere il volto di chi parlava, solo un paio di mani legate.\n\"Questi desideri si nutrono della mia paura, della mia debolezza, della mia speranza, del mio dolore... e così facendo, non fanno che crescere.\"\nLa voce pronunciò un'ultima, disperata supplica.\n\"Sono disposto a sacrificare tutto! Anima gentile, vi prego... salvatemi. O concedetemi la liberazione.\""
+  },
+  Event_151152_Name = {
+    Text = "Desiderio Vincolante"
+  },
+  Event_151153_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151153_Desc = {
+    Text = "Mentre la lettera si dissolve nel Dominio, odi un freddo sospiro.\n\"Se solo fossi così sollecito nel chiedere aiuto quando non superi gli esami.\""
+  },
+  Event_151153_Name = {Text = "Monologo"},
+  Event_151154_ChoiceDesc1 = {
+    Text = "[Leave with Sorrow] Copia una carta. Se viene copiata una Carta sintomo, ricevi 75 Sigilli Neri."
+  },
+  Event_151154_ChoiceDesc2 = {
+    Text = "[Andarsene con Rabbia] Scegli 1 tra 3 Carte di comando per ottenere l'Orazione: [(EnchantConfig.Arg1)]"
+  },
+  Event_151154_Desc = {
+    Text = "Un liquido sgorgò dalle pupille, freddo e turbolento, portando via un frammento dell'anima."
+  },
+  Event_151154_Name = {
+    Text = "Lamento dello Stige"
+  },
+  Event_151155_ChoiceDesc1 = {
+    Text = "[Recipient: Academic Office] Ottieni la Reliquia d'argento [(RelicConfig.Arg1)]"
+  },
+  Event_151155_ChoiceDesc2 = {
+    Text = "[Recipient: My Partner] Ottieni la Reliquia d'argento [(RelicConfig.Arg1)]"
+  },
+  Event_151155_Desc = {
+    Text = "Mentre scrivi il nome del destinatario, dal foglio si leva del fumo. Una mano invisibile te lo strappa con forza—\nAccompagnato da un suono di masticazione, il tuo corpo si fa improvvisamente pesante.\nMa la reliquia nella tua mano ti dice che questo viaggio non è stato del tutto vano."
+  },
+  Event_151155_Name = {Text = "Monologo"},
+  Event_151156_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151156_Desc = {
+    Text = "Quando gli avversari lanciano il loro attacco, contrattacchi immediatamente.\nHai identificato astutamente la loro vera natura—non sono altro che bestie che mostrano le zanne.\nSei fortunato a uscirne vittorioso.\nOra, fuggi per salvarti la vita e assicurati che non ti catturino."
+  },
+  Event_151156_Name = {
+    Text = "Verso l'Abisso"
+  },
+  Event_151157_ChoiceDesc1 = {
+    Text = "[Leave] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
+  },
+  Event_151157_Desc = {
+    Text = [[
+"Fame, tanta fame."
+
+
+La montagna piange; la montagna si lamenta. Non riesce a sopportare il vasto e vuoto abisso nel suo ventre.]]
+  },
+  Event_151157_Name = {
+    Text = "Segreto della Montagna"
+  },
+  Event_151158_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151158_Desc = {
+    Text = [[
+Ti avvicini, sforzandoti di udire il suo sussurro.
+La farfalla batte le ali e si allontana dal tuo palmo.
+Non senti assolutamente nulla.]]
+  },
+  Event_151158_Name = {
+    Text = "Il riposo della Farfalla"
+  },
+  Event_151159_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151159_Desc = {
+    Text = [[
+I sofismi non potranno mai piegarti. Sai chiaramente il sentiero che percorri e la destinazione che cerchi.
+Le spine si dissolvono dentro di te. Ti incammini sulla strada, come hai sempre fatto.]]
+  },
+  Event_151159_Name = {
+    Text = "Agonia dilagante"
+  },
+  Event_151160_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151160_Desc = {
+    Text = "Assumi una posa davanti alla macchina fotografica—composto, curioso, assorto. Come un vero spettatore.\nGorgoglio—\nL'otturatore scatta. Fanghiglia nera erutta dal corpo della macchina fotografica, schizzando su tutto il palco.\nNel centro cavo del corpo della macchina, la pellicola rimane vuota."
+  },
+  Event_151160_Name = {
+    Text = "Istantanee dalle Tribune"
+  },
+  Event_151161_ChoiceDesc1 = {
+    Text = "[Patch Her Up] Distruggi una Carta di comando e ottieni la Reliquia [(RelicConfig.Arg1)]."
+  },
+  Event_151161_ChoiceDesc2 = {
+    Text = "[Touch] Distruggi una carta Colpo o Difesa e incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+  },
+  Event_151161_ChoiceDesc3 = {
+    Text = "[Disgust] Ricevi 25 Sigilli Neri"
+  },
+  Event_151161_Desc = {
+    Text = [[
+"Ti piacciono i miei resti? Se possibile, potresti aiutarmi a ricomporre il mio corpo?"
+Le labbra della statua di gesso dimezzata si mossero, e una voce delicata, morbida come seta, emerse da quelle labbra che avrebbero dovuto essere dure e fredde.]]
+  },
+  Event_151161_Name = {
+    Text = "Resti Rattoppati"
+  },
+  Event_151162_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151162_Desc = {
+    Text = "Leggi il foglio logoro e frammentario, frasi spezzate che sgorgano dalle tue labbra. Parole come \"Antenati\", \"Divus\", \"Morte Eterna\" e \"Lunga Memoria\" inondano la tua mente, agitando i tuoi nervi già Fragili, tormentati dagli Incubi."
+  },
+  Event_151162_Name = {
+    Text = "Editto Cifrato: Parte I"
+  },
+  Event_151163_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151163_Desc = {
+    Text = "L'aria negli alveoli polmonari scompare a poco a poco, eppure provi a respirare sott'acqua.\nChe gesto insensato, eppure ci riesci.\nI tuoi polmoni si riempiono di nuovo e riesci a respirare a pieni polmoni.\nMa cos'è esattamente ciò che continui a inalare?"
+  },
+  Event_151163_Name = {
+    Text = "Verso l'Abisso"
+  },
+  Event_151164_ChoiceDesc1 = {
+    Text = "[Avoid Gaze] Risveglio di un Risvegliatore casuale"
+  },
+  Event_151164_ChoiceDesc2 = {
+    Text = "[Stare] Scegli un Risvegliatore da Risvegliare, riduci il Costo di Arithmetica di quella Carta di 2, ma sviluppa [(Skill.Arg1)]."
+  },
+  Event_151164_ChoiceDesc3 = {
+    Text = "[Leave] Ricevi 50 Sigilli Neri"
+  },
+  Event_151164_Desc = {
+    Text = [[
+Mentre sali sul palco, senti un frusciare di sussurri. Ti volti; diecimila paia di occhi fluttuano attorno al palco, fissandoti.
+Vieni! dicono. Sicuramente lo squisito dramma non finisce qui?
+Danza! dicono. Regalaci il climax di questa danza!]]
+  },
+  Event_151164_Name = {
+    Text = "Il pubblico"
+  },
+  Event_151165_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151165_Desc = {
+    Text = "Le pallide pupille su quel corpo mutilato si muovono lentamente, fissando la tua figura che si allontana, accennando un sorriso spettrale."
+  },
+  Event_151165_Name = {
+    Text = "Resti Rattoppati"
+  },
+  Event_151166_ChoiceDesc1 = {
+    Text = "[Raccogli la foto] Rimuovi fino a 3 Carte sintomo"
+  },
+  Event_151166_ChoiceDesc2 = {
+    Text = "[Observe It] 100% di probabilità di ottenere 25 Sigilli Neri"
+  },
+  Event_151166_Desc = {
+    Text = "\n\"Dunque, hai registrato tutto fedelmente.\"\n\"Sì, la verità giace nella pellicola.\"\nLa conversazione si interruppe bruscamente, e innumerevoli occhi invisibili si volsero verso di te, come in attesa del tuo verdetto finale."
+  },
+  Event_151166_Name = {Text = "Oblio"},
+  Event_151167_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151167_Desc = {
+    Text = "Un ricordo al di là di ogni cognizione viene infuso nel tuo cervello, frantumando direttamente la tua ragione.\nIn quella scena accelerata, ricordi solo un'immagine: il Tempio triangolare.\nEra una grandiosa opera edificata dagli Shag@2ais per il Dio Cieco e Idiota @4."
+  },
+  Event_151167_Name = {
+    Text = "Memoria Profonda"
+  },
+  Event_151168_ChoiceDesc1 = {
+    Text = "[Read] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+  },
+  Event_151168_ChoiceDesc2 = {
+    Text = "[Store in Suitcase] Ottieni la Reliquia \"(RelicConfig.Arg2)\", ma sviluppa il Sintomo \"(Skill.Arg1)\"."
+  },
+  Event_151168_Desc = {
+    Text = [[
+Una pagina ingiallita cadde dalla veste del Devoto del Portatore di Luce.
+Era ricoperta di testi strani, alcuni simili a geroglifici, altri curiosamente inclinati, altri ancora sovrapposti. Solo poche parole erano a malapena leggibili.]]
+  },
+  Event_151168_Name = {
+    Text = "Editto Cifrato: Parte I"
+  },
+  Event_151169_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151169_Desc = {
+    Text = "È un telegramma indirizzato all'Abisso.\n\"Non temete, figli miei. Le porte della prigione si spalancheranno presto; la vostra liberazione è vicina.\""
+  },
+  Event_151169_Name = {
+    Text = "Telegramma dimensionale"
+  },
+  Event_151170_ChoiceDesc1 = {
+    Text = "[Descend Further] Sviluppa il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151170_ChoiceDesc2 = {
+    Text = "[Pull Away] Ricevi 25 Sigilli Neri"
+  },
+  Event_151170_Desc = {
+    Text = "\"Tu\" ti invita ad andare più in profondità.\nNelle profondità della spirale, il \"tu\" del passato e del futuro ti inviano \"doni\" da diverse dimensioni."
+  },
+  Event_151170_Name = {Text = "Abisso"},
+  Event_151171_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151171_Desc = {
+    Text = "\"Capisco. Ora comprendo, sorella...\"\n\"Una drammaturga non può mai riscrivere il finale di un personaggio. Quel destino miserabile era segnato da tempo; nemmeno tu potresti cambiarlo...\"\nIl singhiozzo triste svanisce. La macchina da scrivere della drammaturga si dissolve in farfalle, disperdendosi nel Teatro del Destino vuoto fino a non lasciare traccia."
+  },
+  Event_151171_Name = {
+    Text = "Fine dello Spettacolo"
+  },
+  Event_151172_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151172_Desc = {
+    Text = [[
+Squarci la tenda con concentrazione incrollabile.
+Sotto la tua mano, l'occhio gigante si trasforma in un pezzo di tessuto piatto e lacerato.]]
+  },
+  Event_151172_Name = {
+    Text = "Occhio Magico"
+  },
+  Event_151173_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151173_Desc = {
+    Text = "\"Come può chi non chiede nulla al fato sperare in una risposta dal fato?\""
+  },
+  Event_151173_Name = {
+    Text = "Le Catene del Destino"
+  },
+  Event_151174_ChoiceDesc1 = {
+    Text = "[Ignore It] Incidi 1 Orazione su 3"
+  },
+  Event_151174_ChoiceDesc2 = {
+    Text = "[Toccarlo] 1 Carta di comando casuale ottiene Orazione: \"(EnchantConfig.Arg1)\", infetta \"(Skill.Arg2)\""
+  },
+  Event_151174_Desc = {
+    Text = "Una strana cosa simile a spore ha catturato la tua attenzione.\nEra come una delicata medusa fatta di carne e sangue, simile anche a fibre nervose che trattengono segnali nel profondo del cervello.\n\"Vieni a toccarmi,\" ti tenta in silenzio, \"ti mostrerò un ricordo crudele.\""
+  },
+  Event_151174_Name = {
+    Text = "Memoria Profonda"
+  },
+  Event_151175_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151175_Desc = {
+    Text = [[
+Osservi le tue mani e il tuo intero corpo, colmo di speranza e determinazione.
+Se tutto questo fa parte del disegno del destino, sei pronto ad affrontare ogni cosa.
+Negli istanti finali, se ci saranno porte per il paradiso o l'inferno, sarai tu ad aprirle per il mondo.]]
+  },
+  Event_151175_Name = {Text = "Sbircia"},
+  Event_151176_ChoiceDesc1 = {
+    Text = "[Wait and See] Cerca di sopravvivere"
+  },
+  Event_151176_ChoiceDesc2 = {
+    Text = "[Swing Weapon] Tenta di sfondare"
+  },
+  Event_151176_ChoiceDesc3 = {
+    Text = "[Hold a Hand] Ricevi 25 Sigilli Neri"
+  },
+  Event_151176_Desc = {
+    Text = "Una palude nera si forma improvvisamente sotto i vostri piedi, con innumerevoli mani che ne emergono.\nEsibiscono una varietà di colori, texture e materiali — blu pavone, squamose, o persino dotate di occhi — sembrano attraversare innumerevoli dimensioni e spazi, tentando di trascinare la prossima anima sfortunata nella loro famiglia.\nDecidete di—"
+  },
+  Event_151176_Name = {
+    Text = "Palude Cupa"
+  },
+  Event_151177_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151177_Desc = {
+    Text = "Come sempre, la Distruzione giunge puntuale. Oggetti preziosi giacciono sepolti tra i resti non arsi, brillando splendidamente nell'Ombra."
+  },
+  Event_151177_Name = {
+    Text = "Oltre la cruna"
+  },
+  Event_151178_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151178_Desc = {
+    Text = "Attori sconosciuti, passi pericolosi. In effetti, la fuga è l'unico porto sicuro.\nTi volti e corri, squarciando i tendoni del teatro, solo per ritrovarti in piedi sul palcoscenico. Le marionette ti prendono per mano, trascinandoti in una danza gioiosa.\nSul palcoscenico del destino, non esiste mai una scelta."
+  },
+  Event_151178_Name = {
+    Text = "Pas de Trois"
+  },
+  Event_151179_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151179_Desc = {
+    Text = "Macchine smantellate, verità svelata.\nLa vita brulicante svanisce nel nulla, lasciandoti con la soddisfazione di aver portato alla luce la verità."
+  },
+  Event_151179_Name = {
+    Text = "Slot Reliquia"
+  },
+  Event_151180_ChoiceDesc1 = {
+    Text = "[Scatta foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
+  },
+  Event_151180_Desc = {
+    Text = [[
+Senti un brivido di trepidazione davanti all'obiettivo. Forse questa posa sarebbe migliore? O quella?
+Esiti ancora, ma percepisci la crescente irritazione della macchina fotografica.]]
+  },
+  Event_151180_Name = {
+    Text = "Istantanee dalle Tribune"
+  },
+  Event_151181_ChoiceDesc1 = {
+    Text = "[Resist Malice] Ottieni la Reliquia d'argento \"(RelicConfig.Arg1)\", ma sviluppi \"(Skill.Arg2)\"."
+  },
+  Event_151181_ChoiceDesc2 = {
+    Text = "[Embrace Malice] Ottieni la Reliquia d'argento \"(RelicConfig.Arg1)\", ma sviluppi \"(Skill.Arg2)\"."
+  },
+  Event_151181_ChoiceDesc3 = {
+    Text = "[Clear-Minded Departure] Ricevi 25 Sigilli Neri"
+  },
+  Event_151181_Desc = {
+    Text = "I pensieri malvagi diventano lame, o denti affilati.\nRodono la sanità mentale che si indebolisce nel Dominio, divorando la volontà residua, proprio come la realtà infligge crudeltà su di te..."
+  },
+  Event_151181_Name = {
+    Text = "Pensiero Inatteso"
+  },
+  Event_151182_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151182_Desc = {
+    Text = [[
+Torcendoti, contorcendoti, strisciando... Hai tentato ogni metodo per sfuggire a quelle fastidiose braccia.
+Alla fine, sei riuscito a fuggire al costo di un'uniforme nuova di zecca, due costole e centinaia di capelli.]]
+  },
+  Event_151182_Name = {
+    Text = "Palude Cupa"
+  },
+  Event_151183_ChoiceDesc1 = {
+    Text = "[Struggle] Distruggi 1 di 3 Carte di comando casuali e ricevi 75 Sigilli neri"
+  },
+  Event_151183_ChoiceDesc2 = {
+    Text = "[Rest] Duplica 1 di 3 Carte di comando e ricevi 25 Sigilli neri"
+  },
+  Event_151183_ChoiceDesc3 = {
+    Text = "[Rest] Ricevi 50 Sigilli neri"
+  },
+  Event_151183_Desc = {
+    Text = "Una sensazione familiare ti assale. Eppure questa volta, il tocco viscoso e l'istinto di impotenza sono più intensi, più letali.\nLa falena cade nella tela del ragno. E tu hai già messo piede sul palcoscenico."
+  },
+  Event_151183_Name = {
+    Text = "La Trappola del Destino"
+  },
+  Event_151184_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151184_Desc = {
+    Text = [[
+Nel panico, emetti un grido acuto.
+Distratta dalla tua voce, la mano prima irrequieta esita per un istante.
+Cogliendo l'occasione, fuggi immediatamente.]]
+  },
+  Event_151184_Name = {
+    Text = "Palude Cupa"
+  },
+  Event_151185_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151185_Desc = {
+    Text = "Lasci vagare la tua anima lontano.\nAl confine del \"sé\", ti sembra di udire il sussurro dei defunti.\nMa quando tendi l'orecchio, tutto svanisce."
+  },
+  Event_151185_Name = {
+    Text = "Fine dell'Anima"
+  },
+  Event_151186_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151186_Desc = {
+    Text = "Noti una mano insolita. È delicata, candida, e resta calma per tutto il tempo.\nSoprattutto — la riconosci come la tua.\nSenza esitazione, la strappi via con forza.\nInnumerevoli grida acute risuonano, e la palude infine svanisce."
+  },
+  Event_151186_Name = {
+    Text = "Palude Cupa"
+  },
+  Event_151187_ChoiceDesc1 = {
+    Text = "[Perceive] Potenzia 1 Reliquia nella Reliquia d'oro [(RelicConfig.Arg1)]"
+  },
+  Event_151187_ChoiceDesc2 = {
+    Text = "[Stare] Ottieni la Reliquia d'argento \"(RelicConfig.Arg1)\", ma sviluppa \"(Skill.Arg2)\"."
+  },
+  Event_151187_ChoiceDesc3 = {
+    Text = "[Ignore] Ricevi 25 Sigilli Neri"
+  },
+  Event_151187_Desc = {
+    Text = "Per le strade di Kasalim, lo splendido bagliore di un negozio di cristalli ti attira. Ti fermi davanti alla vetrina e raccogli un cristallo a forma di Nucleo d'argento."
+  },
+  Event_151187_Name = {
+    Text = "Il Segreto del Cristallo"
+  },
+  Event_151188_ChoiceDesc1 = {
+    Text = "[Scacciare] 1 Carta di comando casuale ottiene l'Orazione: \"(EnchantConfig.Arg1)\", infetta \"(Skill.Arg2)\""
+  },
+  Event_151188_ChoiceDesc2 = {
+    Text = "[Listen] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando"
+  },
+  Event_151188_ChoiceDesc3 = {
+    Text = "[Leave] Ricevi 25 Sigilli Neri"
+  },
+  Event_151188_Desc = {
+    Text = [[
+Una farfalla si posa delicatamente sul tuo palmo. I suoi motivi squisiti ricordano occhi che non battono ciglio, fissandoti in silenzio.
+Forse cerca di dirti qualcosa?]]
+  },
+  Event_151188_Name = {
+    Text = "Il riposo della Farfalla"
+  },
+  Event_151189_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151189_Desc = {
+    Text = [[
+"Non guardare in alto. Lascia questo luogo."
+Odi la voce del destino. Sebbene tu brami di contemplare il cielo, sai che ha ragione.]]
+  },
+  Event_151189_Name = {
+    Text = "Guardando in Alto"
+  },
+  Event_151190_ChoiceDesc1 = {
+    Text = "[Leave] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
+  },
+  Event_151190_Desc = {
+    Text = "Spinto dalla curiosità, scruti nella Pozza d'Ombra.\nLe immagini sono sommerse nel liquido scarlatto, e il peccatore ricoperto di nera lordura porta un volto identico al tuo."
+  },
+  Event_151190_Name = {
+    Text = "Cartomanzia"
+  },
+  Event_151191_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151191_Desc = {
+    Text = [[
+Non accetti mai il destino. Non accetti mai la prigionia.
+Lotti con tutte le tue forze. Dopo aver sacrificato un arto di falena, finalmente conquisti la fuga...]]
+  },
+  Event_151191_Name = {
+    Text = "La Trappola del Destino"
+  },
+  Event_151192_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151192_Desc = {
+    Text = "\"Credi che non abbia tentato di reciderle? No—resistere al desiderio non fa che renderlo più forte!\"\nMentre le corde del desiderio si stringono, incidendo la carne, la voce emette un urlo disperato.\n\"Non potrò mai liberarmene... mai!\""
+  },
+  Event_151192_Name = {
+    Text = "Desiderio Vincolante"
+  },
+  Event_151193_ChoiceDesc1 = {
+    Text = "[Listen to the Sun] Ottieni la Reliquia d'argento [(RelicConfig.Arg1)]"
+  },
+  Event_151193_ChoiceDesc2 = {
+    Text = "[Leave] Ricevi 25 Sigilli Neri"
+  },
+  Event_151193_Desc = {
+    Text = "Nell'intreccio tra realtà e Illusione, i corpi celesti ruotano eternamente lungo le loro orbite predeterminate.\nInnumerevoli incontri sfiorati hanno composto una sinfonia strana e inquietante..."
+  },
+  Event_151193_Name = {
+    Text = "Armonie Astrali"
+  },
+  Event_151194_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151194_Desc = {
+    Text = "Le prove fisiche importanti dovrebbero essere accuratamente conservate e consegnate al dipartimento di storia per ricerca e analisi."
+  },
+  Event_151194_Name = {
+    Text = "Editto Cifrato: Parte I"
+  },
+  Event_151195_ChoiceDesc1 = {
+    Text = "[Descend Further] Ottieni la Reliquia d'argento [(RelicConfig.Arg1)]"
+  },
+  Event_151195_ChoiceDesc2 = {
+    Text = "[Pull Away] Ricevi 25 Sigilli Neri"
+  },
+  Event_151195_Desc = {
+    Text = "\"Tu\" ti invita ad andare più in profondità.\nNelle profondità della spirale, il \"tu\" del passato e del futuro ti inviano \"doni\" da diverse dimensioni."
+  },
+  Event_151195_Name = {Text = "Abisso"},
+  Event_151196_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151196_Desc = {
+    Text = "Volubile, freddo e distante."
+  },
+  Event_151196_Name = {
+    Text = "Armonie Astrali"
+  },
+  Event_151197_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151197_Desc = {
+    Text = "Non ci sei cascato. Ti sei voltato con decisione e te ne sei andato."
+  },
+  Event_151197_Name = {
+    Text = "Fessura Strisciante"
+  },
+  Event_151198_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151198_Desc = {
+    Text = "Fermi l'ago, schegge d'Argento che lampeggiano mentre incidono il tuo palmo morbido. La Distruzione non è ancora giunta, ma l'Ombra sotto i tuoi piedi viene Divorata da un'Oscurità d'inchiostro."
+  },
+  Event_151198_Name = {
+    Text = "Oltre la cruna"
+  },
+  Event_151199_ChoiceDesc1 = {Text = "[Withdraw]"},
+  Event_151199_Desc = {
+    Text = "Questo è soltanto un Dominio.\nCiò che desideri proteggere e da cui cerchi di fuggire è una realtà unica."
+  },
+  Event_151199_Name = {Text = "Abisso"},
+  Event_151200_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151200_Desc = {
+    Text = "Le fiamme si avvolsero attorno alle macchie d'inchiostro, lasciando dietro di sé una scia di schizzi di sangue.\nIn quell'istante, cadesti sul confine tra sogno e realtà. Ti vedesti trasformato in una bambina, che prendeva la mano di Doresain e danzava con lui.\nQuando ti svegliasti e guardasti di nuovo Doresain, una profonda tristezza sopraffece la tua mente."
+  },
+  Event_151200_Name = {
+    Text = "Rivelazione del Sogno"
+  },
+  Event_151201_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151201_Desc = {
+    Text = "Spinto dalla curiosità, scruti nella Pozza d'Ombra.\nLe immagini sono sommerse nel liquido scarlatto, e il peccatore ricoperto di nera lordura porta un volto identico al tuo."
+  },
+  Event_151201_Name = {Text = "Pegno"},
+  Event_151202_ChoiceDesc1 = {
+    Text = "[Strike One by One] Potenzia una Reliquia d'argento casuale nella Reliquia dorata [(RelicConfig.Arg1)]"
+  },
+  Event_151202_ChoiceDesc2 = {
+    Text = "[Surround the Two] Ottieni la Reliquia d'argento \"(RelicConfig.Arg1)\", ma sviluppi \"(Skill.Arg2)\"."
+  },
+  Event_151202_ChoiceDesc3 = {
+    Text = "[Eavesdrop] Ricevi 25 Sigilli Neri"
+  },
+  Event_151202_Desc = {
+    Text = [[
+Due guardie aramite sorvegliano il cancello della fabbrica.
+Una di loro vaga pigramente nei dintorni, attaccando bottone con l'altra.
+"Dicono che Lady Juliette stia di nuovo contando le squadre che tentano di sfondare il Muro della Tempesta."
+"Spero davvero di non essere selezionato."]]
+  },
+  Event_151202_Name = {
+    Text = "Guardiano Ozioso"
+  },
+  Event_151202_Tips1 = {
+    Text = "Reliquia d'argento non ancora acquisita"
+  },
+  Event_151203_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151203_Desc = {
+    Text = "Macchine smantellate, verità svelata.\nLa vita brulicante svanisce nel nulla, lasciandoti con la soddisfazione di aver portato alla luce la verità."
+  },
+  Event_151203_Name = {Text = "Oblio"},
+  Event_151204_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151204_Desc = {
+    Text = "Le vostre dita sfiorano la statua, percependo rientranze inaspettatamente morbide. Avevate sempre creduto fosse un'Illusione."
+  },
+  Event_151204_Name = {
+    Text = "Resti Rattoppati"
+  },
+  Event_151205_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151205_Desc = {
+    Text = [[
+Trovi il coraggio di ricambiare lo sguardo con fierezza.
+L'occhio gigantesco dietro la tenda si contorce in un ghigno orrendo, e la tua irremovibile resistenza vacilla e crolla.]]
+  },
+  Event_151205_Name = {
+    Text = "Occhio Magico"
+  },
+  Event_151206_ChoiceDesc1 = {
+    Text = "[Cut Off Hand] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+  },
+  Event_151206_ChoiceDesc2 = {
+    Text = "[Soothe Them] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+  },
+  Event_151206_Desc = {
+    Text = "Brandisci la lama, abbattendole una dopo l'altra.\nIl sangue schizza sul tuo corpo, sul viso e tra i capelli, ma tu resti ignaro.\nInnumerevoli mani urlano di agonia, e la palude svanisce.\nCi vuole una settimana perché le grida smettano di tormentare i tuoi incubi."
+  },
+  Event_151206_Name = {
+    Text = "Palude Cupa"
+  },
+  Event_151207_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151207_Desc = {
+    Text = "Non hai tempo per i sentimentalismi; il tuo unico obiettivo è salvare questo mondo che crolla.\nSe devi diventare una stella, allora sii una stella cadente.\nAnche se cadi, purché tu illumini il cielo notturno."
+  },
+  Event_151207_Name = {Text = "Sbircia"},
+  Event_151208_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151208_Desc = {
+    Text = "Nonostante il loro numero, i luridi ratti possiedono più coraggio che forza.\nIntimiditi dalla tua postura tenace, si disperdono nel panico."
+  },
+  Event_151208_Name = {
+    Text = "Branco di Ratti Affamati"
+  },
+  Event_151209_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151209_Desc = {
+    Text = "Sai che devi continuare ad andare avanti, anche se inciampi, anche se cadi."
+  },
+  Event_151209_Name = {
+    Text = "Tormento della Carne"
+  },
+  Event_151210_ChoiceDesc1 = {
+    Text = "[Descend Further] Incidi l'Orazione [(EnchantConfig.Arg1)] su una Carta di comando casuale."
+  },
+  Event_151210_ChoiceDesc2 = {
+    Text = "[Pull Away] Ricevi 25 Sigilli Neri"
+  },
+  Event_151210_Desc = {
+    Text = "\"Tu\" ti invita ad andare più a fondo.\nNelle profondità della spirale, il \"tu\" del passato e del futuro ti inviano \"doni\" da dimensioni diverse."
+  },
+  Event_151210_Name = {Text = "Abisso"},
+  Event_151211_ChoiceDesc1 = {
+    Text = "[Raccogli la foto] Capacità Reliquie -1, ottieni la Reliquia d'oro \"(RelicConfig.Arg1)\""
+  },
+  Event_151211_ChoiceDesc2 = {
+    Text = "[Osservalo] Capacità Reliquie -2, ottieni la Reliquia d'oro \"(RelicConfig.Arg1)\", ottieni la Reliquia d'argento \"(RelicConfig.Arg2)\""
+  },
+  Event_151211_Desc = {
+    Text = "\n\"Dunque, hai registrato tutto fedelmente.\"\n\"Sì, la verità giace nella pellicola.\"\nLa conversazione si interruppe bruscamente, e innumerevoli occhi invisibili si volsero verso di te, come in attesa del tuo verdetto finale."
+  },
+  Event_151211_Name = {Text = "Pegno"},
+  Event_151212_ChoiceDesc1 = {
+    Text = "[Leave] Sviluppa il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151212_ChoiceDesc2 = {
+    Text = "[Leave] Sviluppa il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151212_ChoiceDesc3 = {
+    Text = "[Leave] Sviluppa il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151212_Desc = {
+    Text = "\"No! Rifiutiamo! Bramiamo qualcosa di più... delizioso.\"\n\"E allora sia... il vostro sangue e la vostra carne!\"\nUno sciame di ratti stride, avventandosi su di te.\nSembra che un cuore traboccante di bontà possa talvolta portare più guai che sollievo."
+  },
+  Event_151212_Name = {
+    Text = "Branco di Ratti Affamati"
+  },
+  Event_151213_ChoiceDesc1 = {
+    Text = "[Sopportare l'Agonia] Aumenta la Salute massima di Arg1"
+  },
+  Event_151213_ChoiceDesc2 = {
+    Text = "[Confutare il dolore] 1 Carta di comando casuale ottiene l'Orazione: \"(EnchantConfig.Arg1)\", infetta 1 \"(Skill.Arg2)\""
+  },
+  Event_151213_Desc = {
+    Text = "\"Non ti è mai importato della morte di Liz. Non ti è mai importato di nessuno.\"\n\"Ti importa solo di te stesso... tutti intorno a te non sono che strumenti per il tuo cammino verso la libertà e la pace.\"\n\"Non è forse così... Custode?\"\nIl sussurro dell'Annunciatrice ti graffia l'orecchio. Il tuo cuore si stringe; un'agonia acuta si diffonde nel tuo corpo con le sue parole..."
+  },
+  Event_151213_Name = {
+    Text = "Agonia dilagante"
+  },
+  Event_151214_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151214_Desc = {
+    Text = [[
+Vi dividete in due gruppi. Tu e Ramona andate a sinistra, Ryker va a destra, attaccando da entrambi i lati.
+Dai il segnale, e Ramona e Ryker colpiscono simultaneamente. Le due guardie aramite cadono in silenzio.]]
+  },
+  Event_151214_Name = {
+    Text = "Guardiano Ozioso"
+  },
+  Event_151215_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151215_Desc = {
+    Text = "Qualsiasi resistenza o indagine sul destino è futile. Chiudi silenziosamente gli occhi, permettendo al fato di portarti dove sei destinato ad andare."
+  },
+  Event_151215_Name = {
+    Text = "La Trappola del Destino"
+  },
+  Event_151216_ChoiceDesc1 = {
+    Text = "[Scatta foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
+  },
+  Event_151216_ChoiceDesc2 = {
+    Text = "[Cambia ancora] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 1/2)"
+  },
+  Event_151216_Desc = {
+    Text = "Senti un brivido di trepidazione davanti all'obiettivo. Forse questa posa sarebbe migliore? O quella?"
+  },
+  Event_151216_Name = {
+    Text = "Istantanee dalle Tribune"
+  },
+  Event_151217_ChoiceDesc1 = {
+    Text = "[Ignore] Distruggere una Carta di comando e ricevere 25 Sigilli neri"
+  },
+  Event_151217_ChoiceDesc2 = {
+    Text = "[Read] Duplica 1 Carta dal mazzo, ma sviluppi il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151217_Desc = {
+    Text = "Tac, tac, tac... Tac, tac, tac...\nL'angolo del bar è deserto; il fax squilla con una cadenza nitida e ritmica, come una graziosa sonata per pianoforte."
+  },
+  Event_151217_Name = {
+    Text = "Telegramma dimensionale"
+  },
+  Event_151218_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151218_Desc = {
+    Text = "La farfalla non si lascia commuovere dai tuoi gesti.\nInsegue il tuo palmo con una quieta persistenza—e solo quando alzi il braccio un'ultima volta sceglie di andarsene.\nUn fremito di rimpianto si agita. Forse... avresti dovuto ascoltare?"
+  },
+  Event_151218_Name = {
+    Text = "Il riposo della Farfalla"
+  },
+  Event_151219_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151219_Desc = {
+    Text = "\n\"Non puoi fuggire; nessuno può resistere al male interiore.\"\nPensieri malevoli lacerano i tuoi nervi, tentando di trascinarti nell'abisso. Ma il dolore dona alla tua mente una lucidità senza precedenti.\nIl male non può possederti; rimarrai te stesso."
+  },
+  Event_151219_Name = {
+    Text = "Pensiero Inatteso"
+  },
+  Event_151220_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151220_Desc = {
+    Text = "\"Perché no?\"\nUna volta che abbracci quei pensieri terrificanti, tutte le difficoltà si risolveranno con facilità, e il mondo non avrà più un Paradosso chiamato 'etica'.\""
+  },
+  Event_151220_Name = {
+    Text = "Pensiero Inatteso"
+  },
+  Event_151221_ChoiceDesc1 = {
+    Text = "[Ignore It] Ottieni una Reliquia, ma sviluppi il Sintomo [(Skill.Arg1)]"
+  },
+  Event_151221_ChoiceDesc2 = {
+    Text = "[Turn Away] Risveglia un Risvegliatore casuale"
+  },
+  Event_151221_Desc = {
+    Text = "Un destino crudele striscia sotto i piedi del viaggiatore. Il sentiero è limpido come uno specchio, con un debole suono di crepe alle spalle.\nChi ha calpestato il destino? È un'illusione, una trappola, o semplici deliri, inganni...\nDavanti ai vostri occhi appare una crepa che avanza lentamente.\n<Italic:Come se stesse per sprofondare per la Gnosi che si risveglia.>"
+  },
+  Event_151221_Name = {
+    Text = "Fessura Strisciante"
+  },
+  Event_151222_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151222_Desc = {
+    Text = "Nel momento in cui tocchi la corda del Desiderio, un dolore acuto sgorga dalle profondità della tua anima.\nLa tua paura, la tua Debolezza, la tua speranza e la tua agonia erompono, torcendosi in un cordone insanguinato che ti lega le mani.\nIn quell'istante, odi una voce esultare con malizia.\n\"Anima dal cuore buono, sarai ricompensata… e maledetta.\""
+  },
+  Event_151222_Name = {
+    Text = "Desiderio Vincolante"
+  },
+  Event_151223_ChoiceDesc1 = {
+    Text = "[Discuti con lei] Distruggi una Carta di comando e ricevi Arg1 Sigilli neri"
+  },
+  Event_151223_ChoiceDesc2 = {
+    Text = "[Resta in silenzio]"
+  },
+  Event_151223_Desc = {
+    Text = "\"Che spettacolo triste... Quella povera ragazza è stata abbandonata da colui che amava, sorella?\"\nIn quella voce familiare, non percepisci traccia di follia o malvagità. È limpida e malinconica, come un dolce ruscello nel bosco.\n\"La cantante, una foglia appassita alla deriva, indifesa, lasciata in balia del destino... Che anima miseranda...\"\n\"Sorella, se io fossi l'autrice... che finale dovrei scrivere per lei?\""
+  },
+  Event_151223_Name = {
+    Text = "Fine dello Spettacolo"
+  },
+  Event_151224_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151224_Desc = {
+    Text = [[
+Ti avvicini, fissandolo intensamente.
+Un barlume di luce tremola nei tuoi occhi, come se cercasse di dirti qualcosa...]]
+  },
+  Event_151224_Name = {
+    Text = "Il Segreto del Cristallo"
+  },
+  Event_151225_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151225_Desc = {
+    Text = [[
+Al tuo segnale, Ryker stende la guardia silenziosa di Aram con un dado, poi si avvicina furtivamente a un altro tizio che sta ancora blaterando.
+"Ehi, fratello, e se quella Lady Juliette fosse un'impostora?"
+"Non lo so neanch'io."
+Ryker sfoggia un ghigno compiaciuto, facendo rabbrividire la guardia. Proprio mentre sta per urlare, Ryker gli copre bocca e naso.]]
+  },
+  Event_151225_Name = {
+    Text = "Guardiano Ozioso"
+  },
+  Event_151226_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151226_Desc = {
+    Text = "La curiosità si accende. Ti fondi nella folla e alzi la testa come loro.\nLassù non c'è nulla, eppure per ragioni ignote, non riesci a distogliere lo sguardo. Desideri guardare così — guardare per sempre..."
+  },
+  Event_151226_Name = {
+    Text = "Guardando in Alto"
+  },
+  Event_151227_ChoiceDesc1 = {
+    Text = "[Scatta foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
+  },
+  Event_151227_ChoiceDesc2 = {
+    Text = "[Cambia posa] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 2/2)"
+  },
+  Event_151227_Desc = {
+    Text = "Una macchina fotografica solitaria si erge sul palco, il suo obiettivo nero pece fisso su di te come il criptico occhio composto forgiato da una divinità meccanica.\nQuesto teatro è rimasto vuoto per così tanto tempo... Benvenuto! Benvenuto! Avanti, scatta una foto! È completamente gratis!\nLa macchina fotografica strilla di eccitazione. Su questo palco abbandonato, è l'unica protagonista."
+  },
+  Event_151227_Name = {
+    Text = "Istantanee dalle Tribune"
+  },
+  Event_151228_ChoiceDesc1 = {
+    Text = "[Raccogli la foto] Sostituisci 1 Reliquia d'oro scelta con una Reliquia d'argento casuale e Capacità Reliquie +2"
+  },
+  Event_151228_ChoiceDesc2 = {
+    Text = "[Observe It] 100% di probabilità di ottenere 25 Sigilli Neri"
+  },
+  Event_151228_Desc = {
+    Text = "\n\"Dunque, hai registrato tutto fedelmente.\"\n\"Sì, la verità giace nella pellicola.\"\nLa conversazione si interruppe bruscamente, e innumerevoli occhi invisibili si volsero verso di te, come in attesa del tuo verdetto finale."
+  },
+  Event_151228_Name = {
+    Text = "Slot Reliquia"
+  },
+  Event_151229_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151229_Desc = {
+    Text = "Una parte della rabbia ribolle, ma le lacrime continuano a scorrere verso un passato ignoto."
+  },
+  Event_151229_Name = {
+    Text = "Lamento dello Stige"
+  },
+  Event_151230_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151230_Desc = {
+    Text = "\"Ehi, fratello, e se quella Juliette fosse una bugiarda? Tu che ne pensi?\"\n\"Non dire sciocchezze. Da quando Juliette è arrivata, tutto è stato gestito in modo impeccabile. Se fosse una bugiarda, perché aiuterebbe così tanto gli Aramiti?\"\nMentre chiacchierano, Ryker si sposta silenziosamente nella sua posizione d'imboscata e, con un colpo secco, due dadi volano fuori, stendendo entrambi a terra."
+  },
+  Event_151230_Name = {
+    Text = "Guardiano Ozioso"
+  },
+  Event_151231_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151231_Desc = {
+    Text = "Attori sconosciuti, passi pericolosi... che importa? Nulla può essere peggiore del destino stesso.\nTendi la mano e sali sul palcoscenico. Le marionette ti prendono per mano, trascinandoti in una danza gioiosa.\nSenti gli applausi."
+  },
+  Event_151231_Name = {
+    Text = "Pas de Trois"
+  },
+  Event_151232_ChoiceDesc1 = {
+    Text = "[Move Slowly] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+  },
+  Event_151232_ChoiceDesc2 = {
+    Text = "[Lie Down] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+  },
+  Event_151232_Desc = {
+    Text = "\"Quando incontri delle paludi, non agitarti mai.\"\nTieni a mente questa regola di sopravvivenza, restando immobile come una statua dell'Isola di Pasqua.\nCinque minuti, dieci minuti, un'ora... il fango nero alla fine ha perso la pazienza ed è scomparso da sotto i tuoi piedi."
+  },
+  Event_151232_Name = {
+    Text = "Palude Cupa"
+  },
+  Event_151233_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151233_Desc = {
+    Text = "Abbassi lo sguardo, raccogliendo frammenti di gesso, ricomponendola pezzo dopo pezzo. Parte del suo corpo prende gradualmente forma sotto le tue mani."
+  },
+  Event_151233_Name = {
+    Text = "Resti Rattoppati"
+  },
+  Event_151234_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151234_Desc = {
+    Text = "Vi sforzate di concentrarvi sulla crisi immediata, imponendovi severamente di ignorare il dolore."
+  },
+  Event_151234_Name = {
+    Text = "Tormento della Carne"
+  },
+  Event_151235_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151235_Desc = {
+    Text = "Una parte del dolore sta evaporando, eppure le lacrime continuano a scorrere senza fine verso il passato mistico."
+  },
+  Event_151235_Name = {
+    Text = "Lamento dello Stige"
+  },
+  Event_151236_ChoiceDesc1 = {
+    Text = "[Leave] Ottieni una Reliquia d'argento quando meno di 3 Risvegliatori sono risvegliati [(RelicConfig.Arg1)]"
+  },
+  Event_151236_ChoiceDesc2 = {
+    Text = "[Lascia] Quando ci sono almeno 3 Risvegliatori risvegliati, ottieni la Reliquia d'oro \"(RelicConfig.Arg1)\""
+  },
+  Event_151236_Desc = {
+    Text = "Ignori il segno e avanzi.\n<Italic:Il peso della Gnosi risvegliata è così opprimente>, il segno si allarga e si contorce al tuo passaggio, come se una mano potesse emergere dalla crepa in qualsiasi momento e trascinarti negli abissi."
+  },
+  Event_151236_Name = {
+    Text = "Fessura Strisciante"
+  },
+  Event_151237_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151237_Desc = {
+    Text = "Le tue dita toccano la sensazione familiare della Chiave d'argento, il nucleo di tutta la luce.\nEssa incarna la tua vita e il tuo destino.\nI ricordi lampeggiano davanti ai tuoi occhi.\nLe tue scelte sono ormai indissolubilmente legate al destino del mondo.\nIl tuo destino è legato a quello di molti altri."
+  },
+  Event_151237_Name = {Text = "Sbircia"},
+  Event_151238_ChoiceDesc1 = {
+    Text = "[Leave] Ricevi 25 Sigilli Neri"
+  },
+  Event_151238_Desc = {
+    Text = "La vostra freddezza lascia il proprietario della voce colmo di rimpianto, mentre l'acqua increspa pigramente e poi torna alla quiete."
+  },
+  Event_151238_Name = {
+    Text = "Voci dall'Oltre"
+  },
+  Event_151239_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151239_Desc = {
+    Text = "I suoni e le scritture si insinuano nella tua mente come uno sciame ronzante. Trattieni il respiro, purgando le interferenze inutili dalla tua coscienza.\nIgnorare è ben più arduo che leggere—eppure, ci sei riuscito."
+  },
+  Event_151239_Name = {
+    Text = "Telegramma dimensionale"
+  },
+  Event_151240_ChoiceDesc1 = {
+    Text = "[Breath] Ottieni la Reliquia d'argento \"(RelicConfig.Arg1)\", ma sviluppa \"(Skill.Arg2)\"."
+  },
+  Event_151240_ChoiceDesc2 = {
+    Text = "[Counterattack] Ottieni la Reliquia dorata \"(RelicConfig.Arg1)\", ma sviluppi \"(Skill.Arg2)\" e \"(Skill.Arg3)\"."
+  },
+  Event_151240_ChoiceDesc3 = {
+    Text = "[Struggle] Ricevi 25 Sigilli Neri"
+  },
+  Event_151240_Desc = {
+    Text = [[
+Passi pesanti riecheggiano mentre un gruppo di Agenti del Comitato ti blocca la strada.
+"La preghiamo di collaborare con la nostra indagine."
+La voce fredda porta un accenno di malevolenza.
+Con un tonfo, l'acqua calma viene disturbata, e ti gettano negli abissi.]]
+  },
+  Event_151240_Name = {
+    Text = "Verso l'Abisso"
+  },
+  Event_151241_ChoiceDesc1 = {
+    Text = "[Leave] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
+  },
+  Event_151241_Desc = {
+    Text = [[
+"Non posso morire! Non ancora!"
+La montagna piange; la montagna si lamenta. Nella sua ingordigia insaziabile, ha consumato il proprio domani.]]
+  },
+  Event_151241_Name = {
+    Text = "Segreto della Montagna"
+  },
+  Event_151242_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151242_Desc = {
+    Text = "Con un gesto rapido e deciso, le mani si afflosciano.\nMa non ti sfugge l'ultimo sospiro dell'altro.\nFinalmente è libero dai suoi desideri senza fine."
+  },
+  Event_151242_Name = {
+    Text = "Desiderio Vincolante"
+  },
+  Event_151243_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151243_Desc = {
+    Text = [[
+Chiudi gli occhi, percependolo con cura.
+Un barlume di luce tremola nella tua coscienza, come se cercasse di dirti qualcosa...]]
+  },
+  Event_151243_Name = {
+    Text = "Il Segreto del Cristallo"
+  },
+  Event_151244_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151244_Desc = {
+    Text = "Spinto dalla curiosità, scruti nella Pozza d'Ombra.\nLe immagini sono sommerse nel liquido scarlatto, e il peccatore ricoperto di nera lordura porta un volto identico al tuo."
+  },
+  Event_151244_Name = {
+    Text = "Slot Reliquia"
+  },
+  Event_151245_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151245_Desc = {
+    Text = "Nell'istante in cui la lettera svanisce nel regno segreto, senti un'esclamazione concitata.\n\"Custode, se dovessi avvertire qualsiasi malessere, ti prego di farmelo sapere.\nIn qualità di tuo partner, farò tutto il possibile per aiutarti.\""
+  },
+  Event_151245_Name = {Text = "Monologo"},
+  Event_151246_ChoiceDesc1 = {
+    Text = "[Discuti con lei] Distruggi una Carta di comando e ricevi Arg1 Sigilli neri"
+  },
+  Event_151246_ChoiceDesc2 = {
+    Text = "[Resta in silenzio]"
+  },
+  Event_151246_Desc = {
+    Text = "\"Un lieto fine va bene, eppure una gioia così vuota non potrà mai toccare i cuori del pubblico...\"\nLa drammaturga chiude gli occhi, assorta nei pensieri. Non è soddisfatta di questa conclusione."
+  },
+  Event_151246_Name = {
+    Text = "Fine dello Spettacolo"
+  },
+  Event_151247_ChoiceDesc1 = {
+    Text = "[Raccogli la foto]"
+  },
+  Event_151247_ChoiceDesc2 = {
+    Text = "[Osservalo]"
+  },
+  Event_151247_Desc = {
+    Text = "\n\"Dunque, hai registrato tutto fedelmente.\"\n\"Sì, la verità giace nella pellicola.\"\nLa conversazione si interruppe bruscamente, e innumerevoli occhi invisibili si volsero verso di te, come in attesa del tuo verdetto finale."
+  },
+  Event_151247_Name = {
+    Text = "Cartomanzia"
+  },
+  Event_151248_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
+  Event_151248_Desc = {
+    Text = "Macchine smantellate, verità svelata.\nLa vita brulicante svanisce nel nulla, lasciandoti con la soddisfazione di aver portato alla luce la verità."
+  },
+  Event_151248_Name = {Text = "Pegno"},
+  Event_151499_ChoiceDesc1 = {
+    Text = "[Ricevi la Benedizione] All'inizio della battaglia, aggiungi 1 \"Frutto Proteiforme\" casuale al tuo mazzo."
+  },
+  Event_151499_Desc = {
+    Text = "Descrizione evento testo provvisorio"
+  },
+  Event_151499_Name = {
+    Text = "Statistica principale scelta casualmente tra Tasso Crit., Danno Crit., Livello di Ricarica della Chiave d'Argento o Livello Ricarica Aliemus."
+  },
   Event_20778_ChoiceDesc1 = {
     Text = "[Leave It to Her] Tutti i Risvegliati ottengono Arg1 Aliemus"
   },
@@ -4299,14 +6154,18 @@ La montagna piange; la montagna si lamenta. Nella sua ingordigia insaziabile, ha
   Event_20778_Name = {
     Text = "Comunicazione di supporto"
   },
-  Event_20779_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_20779_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_20779_Desc = {
     Text = "\"Il soccorso d'emergenza è stato fornito. Si prega di toccare la spilla tre volte per confermare la ricezione.\""
   },
   Event_20779_Name = {
     Text = "Comunicazione di supporto"
   },
-  Event_20780_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_20780_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_20780_Desc = {
     Text = "Un Fantasma da un futuro remoto, occultato nei burroni di Elworth."
   },
@@ -4325,14 +6184,18 @@ La montagna piange; la montagna si lamenta. Nella sua ingordigia insaziabile, ha
   Event_20781_Name = {
     Text = "Fantasma del Vulcano"
   },
-  Event_20782_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_20782_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_20782_Desc = {
     Text = "Il fantasma ti saluta con un cenno prima di svanire. Non restano che la neve gelida e le montagne imponenti."
   },
   Event_20782_Name = {
     Text = "Fantasma del Vulcano"
   },
-  Event_20783_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_20783_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_20783_Desc = {
     Text = "\"Ricevuto. Consegneremo le risorse Base. Si prega di verificare.\""
   },
@@ -4340,7 +6203,7 @@ La montagna piange; la montagna si lamenta. Nella sua ingordigia insaziabile, ha
     Text = "Comunicazione di supporto"
   },
   Event_21398_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+    Text = "[Prendi la foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_21398_Desc = {
     Text = "Macchine smantellate, verità svelata.\nLa vita brulicante svanisce nel nulla, lasciandoti con la soddisfazione di aver portato alla luce la verità."
@@ -4349,7 +6212,7 @@ La montagna piange; la montagna si lamenta. Nella sua ingordigia insaziabile, ha
     Text = "Testimonianza Oculare"
   },
   Event_21399_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+    Text = "[Prendi la foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_21399_ChoiceDesc2 = {
     Text = "[Check Film] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 1/2)"
@@ -4360,21 +6223,27 @@ La montagna piange; la montagna si lamenta. Nella sua ingordigia insaziabile, ha
   Event_21399_Name = {
     Text = "Testimonianza Oculare"
   },
-  Event_21400_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_21400_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_21400_Desc = {
     Text = "Macchine smantellate, verità svelata.\nLa vita brulicante svanisce nel nulla, lasciandoti con la soddisfazione di aver portato alla luce la verità."
   },
   Event_21400_Name = {
     Text = "Testimonianza Oculare"
   },
-  Event_21811_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_21811_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_21811_Desc = {
     Text = "\n\"Venticinque anni... sì, mi ha fatto dormire per venticinque anni.\"\nLa ragazza ti risponde cupa e a bassa voce.\nAl suo risveglio, coloro che si erano presi cura di lei fin dall'Infanzia sono diventati nel corso degli anni Navigatori a tutti gli effetti.\nNessuno comprende più la sua angoscia, nessuno si cura del suo dolore, lasciandola sola nel culto.\nAvrebbe preferito che il giorno prima del suo sonno fosse stato \"Il Giorno dell'Allineamento Stellare\"."
   },
   Event_21811_Name = {
     Text = "Vita Imprigionata"
   },
-  Event_22058_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22058_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22058_Desc = {
     Text = [[
 
@@ -4385,7 +6254,9 @@ Non saresti mai disposto a ipotecare la tua anima per quello]]
   Event_22058_Name = {
     Text = "Banchetto di Carne"
   },
-  Event_22059_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22059_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22059_Desc = {
     Text = [[
 Mordi avidamente lo scone sanguinante, l'aroma di un cuore pepato cotto nell'impasto riempie i tuoi sensi di un profumo familiare.
@@ -4395,14 +6266,18 @@ Bevi l'ultima goccia di sangue.]]
   Event_22059_Name = {
     Text = "Banchetto di Carne"
   },
-  Event_22060_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22060_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22060_Desc = {
     Text = "Ingurgitasti il brodo e la carne, asciugandoti i resti con la manica.\nLa carne era tenera, il brodo saporito, ma a chi apparteneva un tempo?\nEra solo la punta dell'iceberg di ciò che avevi perduto."
   },
   Event_22060_Name = {
     Text = "Banchetto di Carne"
   },
-  Event_22061_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22061_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22061_Desc = {
     Text = [[
 Esamini con attenzione le antiche Orazioni incise sul carillon a vento.
@@ -4412,14 +6287,18 @@ Se non comprese, allora indisturbate.]]
   Event_22061_Name = {
     Text = "Carillon arrugginito"
   },
-  Event_22062_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22062_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22062_Desc = {
     Text = "\"Niente male, sei molto cauto.\"\nAll'improvviso, una Voce Lontana giunse dai campanelli a vento.\n\"La cautela ti porterà una piccola ricompensa, ma nulla di più.\""
   },
   Event_22062_Name = {
     Text = "Carillon arrugginito"
   },
-  Event_22063_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22063_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22063_Desc = {
     Text = [[
 Tocchi l'antica Orazione incisa sul carillon a vento.
@@ -4429,21 +6308,27 @@ Essere fraintese significa restare indisturbate.]]
   Event_22063_Name = {
     Text = "Carillon arrugginito"
   },
-  Event_22064_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22064_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22064_Desc = {
     Text = "\"Ah, che peccato... Suppongo che continuerò la mia esibizione solitaria.\" Non sai quando la cetra e le mani siano scomparse, ma la melodia, come acqua che scorre, resta nel tuo cuore per sempre."
   },
   Event_22064_Name = {
     Text = "Fantasma dell'arpa"
   },
-  Event_22065_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22065_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22065_Desc = {
     Text = "\"Ah, che onore avere un amico così!\" Quelle mani si fecero frenetiche, e non riuscivi a stare al passo con la loro velocità. Anche molto tempo dopo la fine dell'esibizione, quel suono esaltante continuava a scuoterti il cuore."
   },
   Event_22065_Name = {
     Text = "Fantasma dell'arpa"
   },
-  Event_22175_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22175_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22175_Desc = {
     Text = [[
 La planchette si muove con sicurezza, il tuo sguardo ne segue ogni movimento.
@@ -4452,28 +6337,36 @@ Tuttavia, riesce a indicare appena due lettere prima di dissolversi in una polti
   Event_22175_Name = {
     Text = "Tavola Spiritica"
   },
-  Event_22176_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22176_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22176_Desc = {
     Text = "\n\"Matematica! Matematica!!\"\nLa donna digrignò i denti, la tavola oracolare scivolava rapida tra i numeri, producendo un aspro suono di frizione lignea.\n\"Togli la tua matematica dalla mia vista!\""
   },
   Event_22176_Name = {
     Text = "Tavola Spiritica"
   },
-  Event_22177_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22177_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22177_Desc = {
     Text = "\"Aspetta, aspetta!!\"\n\"Chiedi a me! Perché non chiedi!\""
   },
   Event_22177_Name = {
     Text = "Tavola Spiritica"
   },
-  Event_22178_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22178_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22178_Desc = {
     Text = "Non ha mai pulsato con tanta intensità come in questo istante, eppure, al contrario, il vuoto nel mio cuore si sta lacerando..."
   },
   Event_22178_Name = {
     Text = "Brama Maledetta"
   },
-  Event_22179_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22179_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22179_Desc = {
     Text = [[
 L'anima e lo spirito colmano i tuoi polmoni, e tu fluttui verso l'alto in silenzio.
@@ -4482,144 +6375,188 @@ I suoni del mondo emergono gradualmente, componendo la sinfonia della vita.]]
   Event_22179_Name = {
     Text = "Acque del Lete"
   },
-  Event_22180_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22180_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22180_Desc = {
     Text = "Come sempre, la Distruzione giunge puntuale. Oggetti preziosi giacciono sepolti tra i resti non arsi, brillando splendidamente nell'Ombra."
   },
   Event_22180_Name = {
     Text = "Oltre la cruna"
   },
-  Event_22181_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22181_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22181_Desc = {
     Text = "Incontro, separazione e passaggio."
   },
   Event_22181_Name = {
     Text = "Armonie Astrali"
   },
-  Event_22182_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22182_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22182_Desc = {
     Text = "Il cuore rallenta gradualmente, ma forse la \"coscienza\" ha trovato un po' di conforto..."
   },
   Event_22182_Name = {
     Text = "Brama Maledetta"
   },
-  Event_22183_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22183_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22183_Desc = {
     Text = "Chiudesti gli occhi, assaporando quel raro istante di Illusione e libertà. A poco a poco, sentisti il mondo emergere dal Silenzio, la vita sbocciare in quiete."
   },
   Event_22183_Name = {
     Text = "Acque del Lete"
   },
-  Event_22184_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22184_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22184_Desc = {
     Text = "Fermi l'ago, schegge d'Argento che lampeggiano mentre incidono il tuo palmo morbido. La Distruzione non è ancora giunta, ma l'Ombra sotto i tuoi piedi viene Divorata da un'Oscurità d'inchiostro."
   },
   Event_22184_Name = {
     Text = "Oltre la cruna"
   },
-  Event_22185_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22185_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22185_Desc = {
     Text = "\n\"Non puoi fuggire; nessuno può resistere al male interiore.\"\nPensieri malevoli lacerano i tuoi nervi, tentando di trascinarti nell'abisso. Ma il dolore dona alla tua mente una lucidità senza precedenti.\nIl male non può possederti; rimarrai te stesso."
   },
   Event_22185_Name = {
     Text = "Pensiero Inatteso"
   },
-  Event_22186_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22186_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22186_Desc = {
     Text = "\"Perché no?\"\nUna volta che abbracci quei pensieri terrificanti, tutte le difficoltà si risolveranno con facilità, e il mondo non avrà più un Paradosso chiamato 'etica'.\""
   },
   Event_22186_Name = {
     Text = "Pensiero Inatteso"
   },
-  Event_22187_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22187_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22187_Desc = {
-    Text = "Una luce argentea balenò davanti ai miei occhi, e un vento sordo spazzò via ogni suono."
+    Text = "Una barriera di luce argentata lampeggia davanti ai tuoi occhi e una raffica di vento sordo porta via ogni suono."
   },
   Event_22187_Name = {
     Text = "Pensiero Inatteso"
   },
-  Event_22188_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22188_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22188_Desc = {
     Text = "Volubile, freddo e distante."
   },
   Event_22188_Name = {
     Text = "Armonie Astrali"
   },
-  Event_22189_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22189_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22189_Desc = {
     Text = "Espansione, contrazione, sull'orlo del baratro."
   },
   Event_22189_Name = {
     Text = "Armonie Astrali"
   },
-  Event_22190_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22190_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22190_Desc = {
     Text = "Perché non essere un po' spericolati?\nAbbattere ogni barriera e lanciarsi verso il traguardo.\nAnche se sollevi una tempesta nel lago dei pensieri, anche se diventi Icaro in caccia del sole, almeno avrai raggiunto il tuo obiettivo, no?"
   },
   Event_22190_Name = {
     Text = "Labirinto mentale"
   },
-  Event_22191_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22191_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22191_Desc = {
     Text = "Il tuo cervello è un labirinto, e tu sei la sua Arianna.\nIn questo universo, nessuno conosce il labirinto meglio di te.\nNessuno."
   },
   Event_22191_Name = {
     Text = "Labirinto mentale"
   },
-  Event_22192_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22192_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22192_Desc = {
     Text = "Con la giusta accordatura, gli intervalli dissonanti si sono ammorbiditi un poco.\nMa forse c'è ancora qualcosa che puoi fare."
   },
   Event_22192_Name = {Text = "Dissonanza"},
-  Event_22193_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22193_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22193_Desc = {
     Text = [[
 Sei al contempo un maestro della musica e un comune stonato.
 Sotto la tua guida, le note adempiono al loro ruolo, e la vita finalmente risuona nel Dominio.]]
   },
   Event_22193_Name = {Text = "Dissonanza"},
-  Event_22194_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22194_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22194_Desc = {
     Text = "La tua voce viene divorata dal silenzio. Il silenzio si fa sempre più forte e intenso, finché non si frantuma, lasciando dietro di sé solo frammenti residui."
   },
   Event_22194_Name = {
     Text = "Acque del Lete"
   },
-  Event_22195_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22195_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22195_Desc = {
     Text = "Non ci sei cascato. Ti sei voltato con decisione e te ne sei andato."
   },
   Event_22195_Name = {
     Text = "Fessura Strisciante"
   },
-  Event_22293_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22293_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22293_Desc = {
     Text = "Nel momento in cui afferri la penna, la lettera arde nel Dominio, le ceneri cadono nella mano.\nQuando torni in te, qualcosa è svanito insieme alla lettera."
   },
   Event_22293_Name = {Text = "Monologo"},
-  Event_22294_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22294_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22294_Desc = {
     Text = "Mentre la lettera si dissolve nel Dominio, odi un'espressione di premura gentile ma debole.\n\"In una simile situazione, ricordarsi di me è un onore in quanto tuo maestro.\nTuttavia, è passato fin troppo tempo dall'ultima volta che ho percorso il Dominio. Ora, posso assisterti solo in questa misura...\""
   },
   Event_22294_Name = {Text = "Monologo"},
-  Event_22295_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22295_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22295_Desc = {
-    Text = "Quando la lettera si disintegrò nel Dominio, udisti un'esclamazione urgente.\n\"Custode, se c'è qualcosa che non va, per favore non esiti a farmelo sapere.\nIn qualità di suo partner, non risparmierò alcuno sforzo per assisterla.\""
+    Text = "Nell'istante in cui la lettera svanisce nel regno segreto, senti un'esclamazione concitata.\n\"Custode, se dovessi avvertire qualsiasi malessere, ti prego di farmelo sapere.\nIn qualità di tuo partner, farò tutto il possibile per aiutarti.\""
   },
   Event_22295_Name = {Text = "Monologo"},
-  Event_22296_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22296_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22296_Desc = {
     Text = "Mentre la lettera si dissolve nel Dominio, odi un freddo sospiro.\n\"Se solo fossi così sollecito nel chiedere aiuto quando non superi gli esami.\""
   },
   Event_22296_Name = {Text = "Monologo"},
-  Event_22397_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22397_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22397_Desc = {
     Text = "Il tuo Avvento lasciò le ombre disorientate. Un raggio di luce stellare sfiorò le punte dei tuoi piedi, e La Folla si disperse all'improvviso, lasciando solo l'ombra più densa nella tua mano."
   },
   Event_22397_Name = {
     Text = "Voto Stellare"
   },
-  Event_22398_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_22398_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_22398_Desc = {
     Text = "I sussurri rumorosi si interrompono bruscamente. Ombre scure come inchiostro si voltano verso di te, fissandoti. Dai loro volti privi di lineamenti, percepisci un accenno di scherno..."
   },
@@ -4647,12 +6584,16 @@ Sotto la tua guida, le note adempiono al loro ruolo, e la vita finalmente risuon
   Event_22411_Name = {
     Text = "Fabbricazione di Trappole"
   },
-  Event_24254_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_24254_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_24254_Desc = {
-    Text = "La tempesta della Gnosi circonda Tulu. Scambi uno sguardo con lui e vi addentrate nell'Oscurità uno dopo l'altro."
+    Text = "La tempesta di Gnosi avvolge Tulu. Scambiate uno sguardo e ti addentri nell'Oscurità subito dopo di lui."
   },
   Event_24254_Name = {Text = "Dal mare"},
-  Event_24255_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_24255_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_24255_Desc = {
     Text = "La tempesta della Gnosi avvolge Tulu, mentre il pianto imperituro e il senso di colpa si propagano nello spazio."
   },
@@ -4688,35 +6629,45 @@ L'espressione complessa sul suo volto indugia solo un istante, prima che distolg
   Event_24277_Name = {
     Text = "Ricongiungimento Gioioso"
   },
-  Event_24278_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_24278_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_24278_Desc = {
     Text = "Ramona non ti diede la possibilità di spiegarti. Ti trascinò nella cabina in penombra e chiuse con cura la porta..."
   },
   Event_24278_Name = {
     Text = "Ricongiungimento Gioioso"
   },
-  Event_24540_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_24540_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_24540_Desc = {
     Text = "\"Lei è il tuo scudo saldo, la spada nella tua mano.\nLei è la tua compagna, la tua alleata, la tua amica fidata—non importa come cambi.\""
   },
   Event_24540_Name = {
     Text = "Estraneo Eppure Familiare"
   },
-  Event_24541_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_24541_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_24541_Desc = {
     Text = "\n\"Sei tu... No, non può essere. Questa reincarnazione di te è già... E anch'io, ormai, ho già...\"\nLa voce svanì insieme alla figura, lasciando solo tristezza a indugiare nella nebbia."
   },
   Event_24541_Name = {
     Text = "Figura Familiare Eppure Sconosciuta"
   },
-  Event_24542_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_24542_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_24542_Desc = {
     Text = "\"Per il mondo, per l'umanità, per tutto ciò che ci è caro.\nNaturalmente, la cosa più importante è—lei è per te.\""
   },
   Event_24542_Name = {
     Text = "Estraneo Eppure Familiare"
   },
-  Event_24543_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_24543_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_24543_Desc = {
     Text = [[
 Non ti sei nemmeno avvicinato quando ti nota. Si immobilizza, come sotto shock, poi sembra sopraffatto da un dolore profondo.
@@ -4768,7 +6719,7 @@ Prima che tu possa pronunciare una parola, svanisce insieme alla nebbia.]]
     Text = "\"Nel 'Guida alla Regia della Maestra Houdini', è chiaramente stabilito che Casiah, ovvero io, in qualità di produttore e regista, ha il dovere e il potere di supervisionare l'intero film. Pertanto, coraggiosi dipendenti di Casiah, scegliete il vostro prossimo programma d'azione!\"\n\"Programma? Un momento, quando sarei diventato un tuo dipendente?!\"\n\"L'occasione bussa una volta sola, non esitate!\""
   },
   Event_35039_Name = {
-    Text = "Il Mito del Produttore"
+    Text = "Mito del Produttore"
   },
   Event_35103_ChoiceDesc1 = {
     Text = "[Connect] Recupera Arg2 HP. [ExDesc1] [ExDesc2]"
@@ -4782,18 +6733,24 @@ Prima che tu possa pronunciare una parola, svanisce insieme alla nebbia.]]
   Event_35103_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_35103_Name = {Text = "Crocevia"},
+  Event_35103_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_35103_Tips3 = {
     Text = "Al momento non manifesti alcun Sintomo."
   },
-  Event_35165_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35165_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35165_Desc = {
     Text = "Nel tuo momento di esitazione, hai preso l'iniziativa di contattare il misterioso benefattore.\n\"A questo punto, non si può più tornare indietro. Vi prego, Nobile, siate generoso...\"\nUna risata cordiale riecheggiò dall'altro lato del comunicatore d'Argento, e alla fine acconsentirono alla tua richiesta con un sorriso.\n\"A proposito, assicurati di nasconderlo a Ramona.\""
   },
   Event_35165_Name = {
-    Text = "Il Mito del Produttore"
+    Text = "Mito del Produttore"
   },
-  Event_35236_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35236_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35236_Desc = {
     Text = [[
 Cosa fa un coordinatore di produzione? Hai tirato fuori una pila di documenti che Casiah aveva inconsapevolmente infilato nel Trasferimento di gnosi e hai cominciato a esaminarli con attenzione.
@@ -4802,22 +6759,26 @@ Le spese sostenute da Lotan durante l'allestimento del set, gli snack consumati 
 A proposito, cosa sono le sfere magiche di Casiah?]]
   },
   Event_35236_Name = {
-    Text = "Il Mito del Produttore"
+    Text = "Mito del Produttore"
   },
   Event_35259_ChoiceDesc1 = {
     Text = "[Dispel the Illusion] Sviluppi il Sintomo [ExDesc1][ExDesc2]."
   },
-  Event_35259_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_35259_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_35259_Desc = {
     Text = "Volti sfocati appaiono all'improvviso, circondandoti e gemendo disperatamente con corde vocali inesistenti."
   },
   Event_35259_Name = {Text = "Illusione"},
-  Event_35497_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35497_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35497_Desc = {
     Text = "Dietro il fenomeno del fanatismo estremo, serve un intermediario, e ogni volta che si menziona \"intermediario\", viene in mente una ragazza dai capelli verdi.\n\"Prima mediatrice dell'Università di Mythag, Hannah Peaslee al vostro servizio!\"\n\"Se questa è la prima richiesta di servizio del Custode, dovrete pagare soltanto il costo di tre pasti al curry della mensa!\""
   },
   Event_35497_Name = {
-    Text = "Il Mito del Produttore"
+    Text = "Mito del Produttore"
   },
   Event_35887_ChoiceDesc1 = {
     Text = "[Move Forward]"
@@ -4826,7 +6787,7 @@ A proposito, cosa sono le sfere magiche di Casiah?]]
     Text = "Alzi la vela, solo per scoprire che sotto non c'è nulla. Quando torni in te, la vela è già svanita.\nLa vela bianca come la neve e il tenue volto di una ragazza formano un messaggio, ricordandoti che qualunque sia il viaggio che ti attende, non sei solo."
   },
   Event_35887_Name = {
-    Text = "Vele Pallide"
+    Text = "Vele Bianco Puro"
   },
   Event_35888_ChoiceDesc1 = {
     Text = "[Raise the Sail]"
@@ -4835,7 +6796,7 @@ A proposito, cosa sono le sfere magiche di Casiah?]]
     Text = "Qui non c'è vento, eppure una candida barca a vela si erge con la sua vela fieramente spiegata, ancorata sul tranquillo mare blu.\nIntravedi vagamente il volto di una giovane ragazza, i suoi lineamenti sfocati, come osservati attraverso una sottile foschia o una superficie d'acqua increspata. La sua presenza sembra isolata da tutto ciò che la circonda, eppure resta il punto focale di questa scena.\nSebbene la sua immagine alterni chiarezza e oscurità, non vi è alcun dubbio—sai chi è."
   },
   Event_35888_Name = {
-    Text = "Vele Pallide"
+    Text = "Vele Bianco Puro"
   },
   Event_35894_ChoiceDesc1 = {
     Text = "[Fall Downwards] Ricevi 35 Sigilli Neri, sviluppa [(Skill.Arg2)] e continua a scegliere."
@@ -4888,7 +6849,9 @@ A proposito, cosa sono le sfere magiche di Casiah?]]
   Event_35897_Name = {
     Text = "Fantasma perduto"
   },
-  Event_35898_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35898_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35898_Desc = {
     Text = "In questa oscurità indifferenziata, una serie di impronte sfocate si estende, come quelle lasciate da un viandante notturno in un deserto invisibile."
   },
@@ -4958,35 +6921,45 @@ A proposito, cosa sono le sfere magiche di Casiah?]]
   Event_35904_Name = {
     Text = "L'Affondamento della Sona-Nyl"
   },
-  Event_35905_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35905_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35905_Desc = {
     Text = "Il dominio che si apre davanti è irto di pericoli, insondabilmente profondo.\nI tuoi occhi sono fissi sul caos invisibile, ma prima che possa divorarti, Ramona, dopo aver affrontato gli inseguitori, ti afferra e ti trascina in un'altra direzione."
   },
   Event_35905_Name = {
     Text = "La Via d'Uscita"
   },
-  Event_35906_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35906_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35906_Desc = {
     Text = "È questo il frutto della tua anima misteriosa? Tutto ciò che stai vivendo è una collisione tra l'io e il super-io?\nPiù ci pensi, più il rumore nella tua testa si fa nitido. La tua Visuale trafigge una nebbia, ma un istante prima che tu possa scorgere la figura al suo interno, l'anima ti respinge."
   },
   Event_35906_Name = {
     Text = "Destino Invertito"
   },
-  Event_35907_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35907_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35907_Desc = {
     Text = "Essa ribolle dentro, trasformandosi in potere impavido, sostenendoti nel squarciare la nebbia e lacerare la paura."
   },
   Event_35907_Name = {
     Text = "Cacciatrice di Luce"
   },
-  Event_35908_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35908_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35908_Desc = {
-    Text = "Quando la mente si concentra e il caos interiore si placa, le illusioni caotiche iniziano a dissolversi lentamente, ritirandosi come la marea.\nAlla fine, il rumore nel cervello svanisce senza lasciare traccia—ma quanto ti mancherà? Resta ignoto."
+    Text = "Mentre la mente si concentra e il caos interiore si placa, le caotiche illusioni iniziano a dissolversi lentamente, ritirandosi come la marea.\nAlla fine, il rumore nel cervello svanisce senza lasciare traccia... ma quanto ti mancherà? Rimane un mistero."
   },
   Event_35908_Name = {
     Text = "Premonizione del Futuro"
   },
-  Event_35909_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35909_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35909_Desc = {
     Text = "La tua anima è completamente perduta nell'acufene, cerca disperatamente di liberarsi e decifrare il dolore, eppure puoi solo indugiare sul confine della coscienza..."
   },
@@ -5093,9 +7066,11 @@ Le parole preoccupate di Murphy svaniscono dalla tua coscienza, come i lamenti d
   Event_35918_Name = {
     Text = "Fantasma perduto"
   },
-  Event_35919_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35919_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35919_Desc = {
-    Text = "Nell'istante in cui le punte delle dita entrano in contatto, un'onda di sensazioni complesse ti travolge: al contempo rovente e gelida.\nLe anime dimenticate dal mondo urlano, cercando l'eternità."
+    Text = "Nell'istante in cui le punte delle tue dita entrano in contatto, una sensazione complessa ti invade — al tempo stesso bruciante e gelida.\nLe anime dimenticate dal mondo urlano, cercando l'eternità."
   },
   Event_35919_Name = {
     Text = "Monumento di mithril"
@@ -5127,49 +7102,63 @@ Le parole preoccupate di Murphy svaniscono dalla tua coscienza, come i lamenti d
   Event_35921_Name = {
     Text = "Premonizione del Futuro"
   },
-  Event_35922_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35922_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35922_Desc = {
     Text = "Colori abbaglianti danzano davanti ai tuoi occhi, sussurri riempiono le tue orecchie, e scene fugaci con volti sfocati si intrecciano, come a narrare una serie di storie sconosciute. Le illusioni ti fanno sentire distaccato dalla realtà, trascinato in un Paesaggio Onirico al contempo familiare e alieno."
   },
   Event_35922_Name = {
     Text = "Premonizione del Futuro"
   },
-  Event_35923_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35923_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35923_Desc = {
     Text = "Il tremore non proviene da rumori esterni né da vibrazioni fisiche, ma da un'indescrivibile, profonda premonizione interiore. È come un richiamo dal futuro, che pulsa nella tua coscienza."
   },
   Event_35923_Name = {
     Text = "Premonizione del Futuro"
   },
-  Event_35924_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35924_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35924_Desc = {
     Text = "La sua mano si muove istintivamente verso il petto, cercando di controllare la sensazione di soffocamento.\nLa paura la costringe a serrare i denti, forzandosi a ignorare il dolore lancinante nel petto. Ogni minima contrazione sul volto di Murphy viene rapidamente occultata, celando la sofferenza dietro una facciata maldestra.\n—Finché non le prendi la mano, e la sorpresa colora la sua espressione."
   },
   Event_35924_Name = {
     Text = "Gestione del Dolore"
   },
-  Event_35925_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35925_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35925_Desc = {
     Text = "\n\"Murphy? Stai bene?\"\n— Non ti risponde.\nLa palpabile stranezza le corrode il cuore, rendendole quasi impossibile respirare."
   },
   Event_35925_Name = {
     Text = "Gestione del Dolore"
   },
-  Event_35926_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35926_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35926_Desc = {
     Text = "Non esiti più e ti addentri nell'ignoto più oscuro. Ovunque tu vada, si dischiude un sentiero che conduce a un tenue Bagliore."
   },
   Event_35926_Name = {
     Text = "La Via d'Uscita"
   },
-  Event_35927_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35927_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35927_Desc = {
     Text = "\nDavanti a te c'è un fuoco pulsante.\nÈ fervido, vivo, avvolge una fiamma fredda tremolante, dissipando con splendore quei suoni discordanti.\nQuando torni in te, trovi Murphy che ti guarda con sconcerto —\n\"Stai davvero bene?\""
   },
   Event_35927_Name = {
     Text = "Soglia della Morte"
   },
-  Event_35928_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35928_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35928_Desc = {
     Text = "Senti la tua coscienza iniziare a separarsi, lentamente trascinata via dal tuo corpo.\nVedi la tua anima danzare con i Frammenti Residui della coscienza di Argento, poi sprofondare in un abisso invisibile...\nLà giace pura Illusione."
   },
@@ -5188,7 +7177,9 @@ Poi, non restano che Spoglie.]]
   Event_35929_Name = {
     Text = "Battito di ciglia"
   },
-  Event_35930_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35930_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35930_Desc = {
     Text = "Come potrebbe essere te?\nSe quello fossi tu, perché non ti ha salvato quando il Pianto è disceso?\nSe quello fossi tu, perché non ti ha aiutato nelle tue avversità?\nDunque, è tutta un'Illusione."
   },
@@ -5205,7 +7196,9 @@ Poi, non restano che Spoglie.]]
   Event_35931_Name = {
     Text = "L'Affondamento della Sona-Nyl"
   },
-  Event_35932_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35932_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35932_Desc = {
     Text = "Hai paura; è tutta l'Adrenalina.\nTemi che le tue decisioni possano ferire le anime che condividono l'oscurità con te."
   },
@@ -5224,7 +7217,7 @@ Poi, non restano che Spoglie.]]
   Event_35933_Name = {
     Text = "Soglia della Morte"
   },
-  Event_35934_ChoiceDesc1 = {Text = "[Chase]"},
+  Event_35934_ChoiceDesc1 = {Text = "[Chase It]"},
   Event_35934_ChoiceDesc2 = {
     Text = "[Ignore It]"
   },
@@ -5234,7 +7227,9 @@ Poi, non restano che Spoglie.]]
   Event_35934_Name = {
     Text = "Battito di ciglia"
   },
-  Event_35935_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_35935_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_35935_Desc = {
     Text = [[
 A che serve soffermarsi su queste cose?
@@ -5258,16 +7253,20 @@ Sei come una foglia sospesa a mezz'aria, sospinta dai venti del destino. Nient'a
   Event_35936_Name = {
     Text = "Destino Invertito"
   },
-  Event_36146_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36146_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36146_Desc = {
     Text = "\nMurphy finalmente nota il tuo sguardo; forse è davvero troppo intenso.\nFa qualche respiro profondo, emettendo un debole \"hmm\" dal naso. Infine, prende Celeste per mano e ti segue da vicino."
   },
   Event_36146_Name = {
     Text = "Gestione del Dolore"
   },
-  Event_36722_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36722_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36722_Desc = {
-    Text = "Nell'istante in cui le punte delle dita entrano in contatto, un'onda di sensazioni complesse ti travolge: al contempo rovente e gelida.\nLe anime dimenticate dal mondo urlano, cercando l'eternità."
+    Text = "Nell'istante in cui le punte delle tue dita entrano in contatto, una sensazione complessa ti invade — al tempo stesso bruciante e gelida.\nLe anime dimenticate dal mondo urlano, cercando l'eternità."
   },
   Event_36722_Name = {
     Text = "Monumento della Gnosi"
@@ -5301,7 +7300,9 @@ Diverse ombre feline si muovono indistintamente lungo lo scafo freddo.]]
   Event_36724_Name = {
     Text = "Gatti di Bordo"
   },
-  Event_36725_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36725_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36725_Desc = {
     Text = "Le \"Memorie\" non rispondono. Si aggrappano alla parete della cabina, fissandoti finché non svolti dietro l'angolo successivo."
   },
@@ -5326,35 +7327,45 @@ Non sono fantasmi, ma soltanto i pensieri persistenti del Capitano Elton per l'e
   Event_36726_Name = {
     Text = "Il Padrone della Sona-Nyl"
   },
-  Event_36727_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36727_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36727_Desc = {
     Text = "\nLe \"Memorie\" si staccano dalla paratia, distorcendo il proprio volto mentre emettono un lamento straziante.\n—Il faro.\n—Il faro isolato li aveva condotti nella tempesta."
   },
   Event_36727_Name = {
     Text = "Il Padrone della Sona-Nyl"
   },
-  Event_36728_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36728_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36728_Desc = {
     Text = "Hai scelto di seguire il sentiero tracciato da anime gentili e libere, anche se le trappole oscure si celano più avanti"
   },
   Event_36728_Name = {
     Text = "Gatti di Bordo"
   },
-  Event_36729_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36729_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36729_Desc = {
     Text = "Non disturbare i morti, né destare le Memorie di coloro che sono nel Dormiveglia."
   },
   Event_36729_Name = {
     Text = "Il Padrone della Sona-Nyl"
   },
-  Event_36730_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36730_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36730_Desc = {
     Text = "Senti la tua coscienza iniziare a separarsi, lentamente trascinata via dal tuo corpo.\nVedi la tua anima danzare con il Pianeta, poi sprofondare in un abisso invisibile...\nLà giace il puro vuoto."
   },
   Event_36730_Name = {
     Text = "Monumento della Gnosi"
   },
-  Event_36731_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36731_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36731_Desc = {
     Text = [[
 Creature gentili, sono un lusso proibito in questo Dominio, meri fantasmi.
@@ -5363,14 +7374,18 @@ Pur comprendendolo, un tenue calore si increspa ancora nel tuo cuore.]]
   Event_36731_Name = {
     Text = "Gatti di Bordo"
   },
-  Event_36732_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36732_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36732_Desc = {
     Text = "Le loro figure sono sfocate, come un dipinto dissolto dai torrenti del tempo e dello spazio. Le profonde macchie nere ricordano nuvole alla deriva nel cielo notturno, ma i loro occhi brillano come il bagliore di stelle lontane, emanando una radiosità misteriosa e profonda.\nNon puoi resistere al loro richiamo, protendendoti verso un reame d'illusione."
   },
   Event_36732_Name = {
     Text = "Gatti di Bordo"
   },
-  Event_36733_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36733_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36733_Desc = {
     Text = "Sai che devi continuare ad andare avanti, anche se inciampi, anche se cadi."
   },
@@ -5380,14 +7395,18 @@ Pur comprendendolo, un tenue calore si increspa ancora nel tuo cuore.]]
   Event_36734_ChoiceDesc1 = {
     Text = "[Attempt to Call Him] Aumenta gli HP massimi di Arg1"
   },
-  Event_36734_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_36734_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_36734_Desc = {
     Text = "Questo luogo è colmo di desideri celati e paure inviolate, un ricco arazzo dei suoi sogni e delle sue Memorie."
   },
   Event_36734_Name = {
     Text = "Alba Metamorfica"
   },
-  Event_36735_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36735_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36735_Desc = {
     Text = "\"Custode, se non riesci a resistere, ti prego, non sopportare il dolore da solo.\"\nNon eviterai il dolore, poiché è parte della vita fugace.\nNon temerai le ombre della notte, perché non paventi l'essere divorato dalla sua oscurità."
   },
@@ -5397,20 +7416,24 @@ Pur comprendendolo, un tenue calore si increspa ancora nel tuo cuore.]]
   Event_36736_ChoiceDesc1 = {
     Text = "[Keep Calling Him] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_36736_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_36736_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_36736_Desc = {
     Text = "Questo mondo è composto da scarabocchi ingenui."
   },
   Event_36736_Name = {
     Text = "Alba Metamorfica"
   },
-  Event_36737_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36737_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36737_Desc = {
     Text = "Le preghiere dei Navigatori risuonano tutt'intorno, alienanti e soffocanti.\nMa non influenzeranno la tua volontà, assolutamente no."
   },
   Event_36737_Name = {Text = "Dal mare"},
   Event_36738_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+    Text = "[Prendi la foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_36738_Desc = {
     Text = "Il loro sguardo è profondo e limpido, come luce nel mare profondo, luminoso e caldo.\nNon parlano né appaiono, ma puoi percepire la loro presenza, come la carezza gentile di una brezza estiva."
@@ -5418,21 +7441,27 @@ Pur comprendendolo, un tenue calore si increspa ancora nel tuo cuore.]]
   Event_36738_Name = {
     Text = "Sguardo Benevolo"
   },
-  Event_36739_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36739_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36739_Desc = {
     Text = "Vi sforzate di concentrarvi sulla crisi immediata, imponendovi severamente di ignorare il dolore."
   },
   Event_36739_Name = {
     Text = "Tormento della Carne"
   },
-  Event_36740_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36740_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36740_Desc = {
     Text = "Sono i segni della vita, la prova dell'esistenza. Narrano storie, ma gradualmente perdono la voce sotto la furia della tempesta."
   },
   Event_36740_Name = {
     Text = "Addio, Icaro"
   },
-  Event_36741_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36741_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36741_Desc = {
     Text = "Il loro sguardo è profondo e limpido, come luce nel mare profondo, luminoso e caldo.\nNon parlano né appaiono, ma puoi percepire la loro presenza, come la carezza gentile di una brezza estiva."
   },
@@ -5442,7 +7471,9 @@ Pur comprendendolo, un tenue calore si increspa ancora nel tuo cuore.]]
   Event_36742_ChoiceDesc1 = {
     Text = "[The Last Call] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_36742_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_36742_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_36742_Desc = {
     Text = "Il mondo è fatto di dolorose fratture."
   },
@@ -5467,7 +7498,9 @@ Pur comprendendolo, un tenue calore si increspa ancora nel tuo cuore.]]
   Event_36744_ChoiceDesc1 = {
     Text = "[Firm Call] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_36744_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_36744_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_36744_Desc = {
     Text = "Il desiderio di riconoscimento plasma questo mondo."
   },
@@ -5486,7 +7519,9 @@ Pur comprendendolo, un tenue calore si increspa ancora nel tuo cuore.]]
   Event_36745_Name = {
     Text = "Sguardo Benevolo"
   },
-  Event_36746_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36746_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36746_Desc = {
     Text = "Se non riuscirai a comprenderli, non potrai sfuggire a questo inferno caotico.\nQuando le stelle si riflettono sulla superficie dell'acqua, quei desideri e suppliche pulsanti, quelle preghiere, salgono come bolle verso il mare, solo per essere silenziosamente divorate dall'oscurità."
   },
@@ -5494,14 +7529,18 @@ Pur comprendendolo, un tenue calore si increspa ancora nel tuo cuore.]]
   Event_36747_ChoiceDesc1 = {
     Text = "[Eager Call] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_36747_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_36747_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_36747_Desc = {
     Text = "Parole orribili compongono questo mondo."
   },
   Event_36747_Name = {
     Text = "Alba Metamorfica"
   },
-  Event_36748_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36748_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36748_Desc = {
     Text = "Ti ergi dinanzi a lui, osservando la sua anima divorata da strane Memorie."
   },
@@ -5520,7 +7559,9 @@ Pur comprendendolo, un tenue calore si increspa ancora nel tuo cuore.]]
   Event_36749_Name = {
     Text = "Addio, Icaro"
   },
-  Event_36750_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36750_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36750_Desc = {
     Text = [[
 Fissi le macchie che si espandono lentamente, cercando di discernerne la natura. Al confine dove cielo e terra si incontrano, la distinzione tra pioggia e sangue si fa sfumata.
@@ -5541,7 +7582,7 @@ Non lo sai.]]
   },
   Event_36751_Name = {Text = "Dal mare"},
   Event_36752_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+    Text = "[Prendi la foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_36752_ChoiceDesc2 = {
     Text = "[Check Film] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 1/2)"
@@ -5564,7 +7605,9 @@ Non lo sai.]]
   Event_36874_Name = {
     Text = "Gioia Perduta"
   },
-  Event_36875_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36875_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36875_Desc = {
     Text = [[
 Ricevendo una risposta negativa da te, Aurita scosse la testa con aria cupa.
@@ -5573,28 +7616,36 @@ Ricevendo una risposta negativa da te, Aurita scosse la testa con aria cupa.
   Event_36875_Name = {
     Text = "Gioia Perduta"
   },
-  Event_36876_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36876_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36876_Desc = {
     Text = "\"Ospizio dei Poveri, Topolino, Scultura di Cera... Evviva! Avventura, è un'avventura!\"\nDisse Aurita, con un punto interrogativo invisibile che fluttuava sopra la sua testa.\n\"Però la nonna ha detto che la scuola è un posto che renderà Aurita più intelligente, ma...\"\nPrima che Aurita potesse proseguire con i suoi pensieri, la spinsi dietro un altro angolo."
   },
   Event_36876_Name = {
     Text = "Gioia Perduta"
   },
-  Event_36877_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36877_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36877_Desc = {
     Text = "\n\"P-perché?\"\nAurita è rimasta spaventata da te e ha continuato a guidarti con un'espressione severa.\n\"Questa è la casa di Aurita. Aurita sa che la piazza—è proprio qui dentro!\""
   },
   Event_36877_Name = {
     Text = "Oscurità Invisibile"
   },
-  Event_36878_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36878_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36878_Desc = {
     Text = "\"Non voglio prendere questa strada. Aurita conosce un'altra via per la piazza?\"\nAurita fece il broncio, con aria confusa, ma alla fine tirò il tuo mantello e ti guidò in una direzione diversa."
   },
   Event_36878_Name = {
     Text = "Oscurità Invisibile"
   },
-  Event_36879_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_36879_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_36879_Desc = {
     Text = "Questo è un sogno, solo un sogno.\nTe lo ripeti come un monito, o forse come una consolazione, mentre conduci Aurita nell'Oscurità invisibile."
   },
@@ -5626,14 +7677,16 @@ Ricevendo una risposta negativa da te, Aurita scosse la testa con aria cupa.
     Text = "\"Nessun signore lascerebbe un ospite misterioso senza sorveglianza, men che meno un monaco.\"\nLa regina sedeva in alto sul suo Trono, un Tremolio di tirannia nei suoi occhi.\n\"Dimostrate la vostra utilità, oppure...\"\nUtilità? Gettate lo sguardo sulla terra arida oltre la finestra, e un pensiero sorge d'improvviso: forse potreste usare la vostra Conoscenza economica per aiutare Wanda ad amministrare la tenuta?\nVi sforzate di richiamare alla mente i vostri studi—a Mythag, economia era solo un esame opzionale secondario...\nLa pazienza si esaurisce. La regina sbadiglia.\n\"Deludente. Esegu—\"\nProprio mentre la ghigliottina cala, gli spiriti di Adam Smith, Malthus, David Ricardo e altri grandi predecessori discendono nella vostra mente.\nDivisione del lavoro! Tassazione! Popolazione, maledetta popolazione!\nForse ricordate..."
   },
   Event_37983_Name = {
-    Text = "Codice dell'Emissario"
+    Text = "Ordine Segreto"
   },
-  Event_37984_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_37984_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_37984_Desc = {
     Text = "Presenti con riluttanza il decreto.\nLa regina vi getta un'occhiata e abbozza un sorriso gelido:\n\"Se si rivelerà inutile, sai cosa accadrà.\""
   },
   Event_37984_Name = {
-    Text = "Codice dell'Emissario"
+    Text = "Ordine Segreto"
   },
   Event_37985_ChoiceDesc1 = {
     Text = "[Propose Decree] Acquisisci la Reliquia d'argento [(RelicConfig.Arg1)]"
@@ -5648,7 +7701,7 @@ Ricevendo una risposta negativa da te, Aurita scosse la testa con aria cupa.
     Text = "\n\"Avendo preso i miei soldi, devi servirmi.\"\nLa regina posava il mento su una mano, guardandoti con noncuranza.\nChe lo ammetta o meno, è davvero curiosa al riguardo.\n\"Ora dunque, esponimi il tuo piano, grande riformatore.\""
   },
   Event_37985_Name = {
-    Text = "Codice dell'Emissario"
+    Text = "Ordine Segreto"
   },
   Event_38700_ChoiceDesc1 = {
     Text = "[Connect] Recupera Arg2 HP. [ExDesc1]"
@@ -5662,7 +7715,9 @@ Ricevendo una risposta negativa da te, Aurita scosse la testa con aria cupa.
   Event_38700_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_38700_Name = {Text = "Crocevia"},
+  Event_38700_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_38700_Tips3 = {
     Text = "Al momento non manifesti alcun Sintomo."
   },
@@ -5672,7 +7727,9 @@ Ricevendo una risposta negativa da te, Aurita scosse la testa con aria cupa.
   Event_38707_ChoiceDesc2 = {
     Text = "[Absorb Illusion] Perdi Arg1 HP e ottieni Arg2 Sigilli Neri"
   },
-  Event_38707_ChoiceDesc3 = {Text = "[Leave]"},
+  Event_38707_ChoiceDesc3 = {
+    Text = "[Andatevene]"
+  },
   Event_38707_Desc = {
     Text = "Volti sfocati appaiono all'improvviso, circondandoti e gemendo disperatamente con corde vocali inesistenti."
   },
@@ -5690,7 +7747,7 @@ Ricevendo una risposta negativa da te, Aurita scosse la testa con aria cupa.
     Text = "\n\"Avendo preso i miei soldi, devi servirmi.\"\nLa regina posava il mento su una mano, guardandoti con noncuranza.\nChe lo ammetta o meno, è davvero curiosa al riguardo.\n\"Ora dunque, esponimi il tuo piano, grande riformatore.\""
   },
   Event_38715_Name = {
-    Text = "Codice dell'Emissario"
+    Text = "Ordine Segreto"
   },
   Event_40452_ChoiceDesc1 = {
     Text = "[Chiedere l'Identità] Scegli 1 tra 3 Carte di comando per ottenere l'Orazione: [(EnchantConfig.Arg1)]"
@@ -5704,7 +7761,9 @@ Ricevendo una risposta negativa da te, Aurita scosse la testa con aria cupa.
   Event_40452_Name = {
     Text = "Scommessa Infinita"
   },
-  Event_40453_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_40453_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_40453_Desc = {
     Text = "\n\"Salve, siamo il primo, il secondo e il terzo marito di Wanda.\"\n\"Come? Chiedete dov'è il quarto marito?\nBeh... a dire il vero, a John mancava il senso dell'umorismo, così la signora lo ha trasformato in un Accolito Cieco.\"\n\"Ci manca a tutti. Naturalmente, solo un pochino.\""
   },
@@ -5726,21 +7785,27 @@ La voce era vecchia e riarsa, come un mantice logoro.]]
   Event_40454_Name = {
     Text = "Prigioniero"
   },
-  Event_40455_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_40455_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_40455_Desc = {
     Text = "Il palmo della mano è appiccicoso: è D-melma.\nIl proprietario della voce è svanito, celato negli angoli d'ombra."
   },
   Event_40455_Name = {
     Text = "Prigioniero"
   },
-  Event_40456_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_40456_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_40456_Desc = {
     Text = "Te ne sei andato senza pensarci, perdendoti il racconto drammatico sul retro della lettera.\nMa ha importanza?\nOceani sconfinati, albe e tramonti, deserti equatoriali...\nIncontrerai di più, e perderai di più."
   },
   Event_40456_Name = {
     Text = "Alla mia amata signora"
   },
-  Event_40457_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_40457_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_40457_Desc = {
     Text = "In un certo senso, non sei diverso da questo Prigioniero.\nNon è il momento di dare l'allarme.\nIgnori le suppliche del Prigioniero e te ne vai."
   },
@@ -5768,14 +7833,18 @@ Ti maledico @1, ti maledico @2, ti maledico, ti maledico...]]
   Event_40458_Name = {
     Text = "Alla mia amata signora"
   },
-  Event_40459_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_40459_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_40459_Desc = {
     Text = "Hai usato il metodo più diretto per spezzare la maledizione.\nNon è successo nulla. Il foglio è caduto a terra, inerte.\nHai alzato le spalle e te ne sei andato, ma non riuscivi a scrollarti di dosso la sensazione che qualcosa non andasse."
   },
   Event_40459_Name = {
     Text = "Alla mia amata signora"
   },
-  Event_40460_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_40460_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_40460_Desc = {
     Text = [[
 Passi oltre il tavolo da gioco senza pensarci due volte.
@@ -5785,7 +7854,9 @@ Mentre te ne vai, i fantasmi parlano all'unisono:
   Event_40460_Name = {
     Text = "Scommessa Infinita"
   },
-  Event_40461_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_40461_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_40461_Desc = {
     Text = [[
 Scrivi con cura la tua risposta in fondo alla lettera:
@@ -5811,7 +7882,9 @@ Raccogli le ceneri.]]
   Event_44187_Name = {
     Text = "L'Oscurità Interiore"
   },
-  Event_44188_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_44188_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_44188_Desc = {
     Text = "\"Questo è il mio peccato, il mio fardello. Come posso salvarti, anima mia contraddittoria?\""
   },
@@ -5827,7 +7900,9 @@ Raccogli le ceneri.]]
   Event_44299_Name = {
     Text = "Colpa e Perdono"
   },
-  Event_44301_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_44301_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_44301_Desc = {
     Text = [[
 "Percorri un sentiero di sofferenza, smarrito lontano dalla gloria del Padre Supremo.
@@ -5888,7 +7963,9 @@ Raccogli le ceneri.]]
   Event_44407_ChoiceDesc2 = {
     Text = "[Embrace Delusion] Ricevi Arg1 Sigilli Neri, ma sviluppi 2 Sintomi casuali."
   },
-  Event_44407_ChoiceDesc3 = {Text = "[Leave]"},
+  Event_44407_ChoiceDesc3 = {
+    Text = "[Andatevene]"
+  },
   Event_44407_Desc = {
     Text = "Volti sfocati appaiono all'improvviso, circondandoti e gemendo disperatamente con corde vocali inesistenti."
   },
@@ -5925,14 +8002,18 @@ Raccogli le ceneri.]]
   Event_44474_ChoiceDesc2 = {
     Text = "[Plea] Ricevi la Benedizione del Vescovo"
   },
-  Event_44474_ChoiceDesc3 = {Text = "[Leave]"},
+  Event_44474_ChoiceDesc3 = {
+    Text = "[Andatevene]"
+  },
   Event_44474_Desc = {
     Text = "\"Questo è il mio peccato, il mio fardello. Come posso salvarti, anima mia contraddittoria?\""
   },
   Event_44474_Name = {
     Text = "L'Oscurità Interiore"
   },
-  Event_44911_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_44911_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_44911_Desc = {
     Text = [[
 
@@ -5943,7 +8024,9 @@ Ottenne qualcosa, ma perse ogni cosa.]]
   Event_44911_Name = {
     Text = "Cosa Hai Ottenuto?"
   },
-  Event_44913_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_44913_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_44913_Desc = {
     Text = "\"Solo il più importante... il più cruciale...\"\nL'Anima si accovacciò, dissotterrò un radioso desiderio dal suolo dell'Illusione e lo cullò tra le mani."
   },
@@ -5974,21 +8057,27 @@ Ottenne qualcosa, ma perse ogni cosa.]]
   Event_44919_Name = {
     Text = "Qual È il Tuo Desiderio?"
   },
-  Event_44920_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_44920_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_44920_Desc = {
     Text = "\n\"Hai ragione, devo vedere, devo vedere...\"\nAbbassa il capo, le mani che frugano nella cavità toracica, estraendo un cuore fantasmatico: una metà nera come l'inchiostro, l'altra luminosa come una stella."
   },
   Event_44920_Name = {
     Text = "Qual È il Tuo Desiderio?"
   },
-  Event_44921_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_44921_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_44921_Desc = {
     Text = "\n\"Sì, sì... La gente dice che gli altri possono essere un riflesso... Devo vedere...\"\nSi avvicinò, guardandoti con il suo volto privo di fattezze.\n\"Perché non sei turbato? Che invidia, che invidia...\""
   },
   Event_44921_Name = {
     Text = "Qual È il Tuo Desiderio?"
   },
-  Event_44998_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_44998_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_44998_Desc = {
     Text = "\"Dicono che la sofferenza attuale sia temporanea, e che dopo la morte gioiremo eternamente nell'abbraccio del Padre di Tutto.\n\"Io non voglio aspettare fino a dopo la morte.\"\nLe ombre divorano avidamente ogni cosa; le anime si affievoliscono, quasi fondendosi con l'oscurità circostante.\nVorresti agire, ma ti senti impotente."
   },
@@ -6013,7 +8102,9 @@ Ottenne qualcosa, ma perse ogni cosa.]]
   Event_45001_Name = {
     Text = "La \"benedizione\" del Vescovo"
   },
-  Event_45002_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_45002_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_45002_Desc = {
     Text = "Ti avvicini a quei volti, e quando riapri gli occhi, tutto è avvolto dall'oscurità. Solo risate di origine ignota echeggiano intorno a te."
   },
@@ -6054,7 +8145,9 @@ Ottenne qualcosa, ma perse ogni cosa.]]
   Event_46145_Name = {
     Text = "Fine Ultima III"
   },
-  Event_47309_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47309_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47309_Desc = {
     Text = "In quel giorno, gli dèi puniranno i Filistei con le loro spade possenti e potenti,\na causa della strage che hanno \"commesso\".\nCosa? Dici che è ingiusto?\nNo, questo è il destino del predatore."
   },
@@ -6103,21 +8196,27 @@ Ottenne qualcosa, ma perse ogni cosa.]]
   Event_47312_Name = {
     Text = "Il Ragazzo nella Botte"
   },
-  Event_47313_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47313_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47313_Desc = {
     Text = "Il gigante allora disse:\n\"Lo tengo al mio fianco perché è al tempo stesso malinconico e comico.\nE non potrà mai uccidermi.\""
   },
   Event_47313_Name = {
     Text = "Il Ragazzo nella Botte"
   },
-  Event_47314_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47314_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47314_Desc = {
     Text = "\nNon hai udito la parte finale, ma il testo ti ha ricordato un'altra canzone:\n\"Questo raro squalo gigante, tra tempesta e pioggia,\nL'oceano è la sua dimora,\nPoiché il potere è giustizia, esso è il gigante della forza,\nIl re dell'oceano sconfinato.\""
   },
   Event_47314_Name = {
     Text = "Canto dei Marinai"
   },
-  Event_47315_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47315_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47315_Desc = {
     Text = "Non è il momento adatto per leggere.\nGetti rapidamente il libro da parte, perdendo le ultime righe:\n..\nEgli si nasconde nelle ombre, non per invidia,\nma per puro terrore.\nUna volta nella luce, la sua meschina anima sarà completamente annientata.\nNon resteranno nemmeno le ceneri."
   },
@@ -6141,10 +8240,10 @@ Ottenne qualcosa, ma perse ogni cosa.]]
   },
   Event_47464_Desc = {
     Text = [[
-Vaga lungo la spiaggia del Mare della Coscienza.
-L'orlo delle onde le lambisce i piedi, trascinando a riva memorie disperse.
-Alcune sono luminose, altre fioche, altre ancora portano il profumo della stagione delle piogge di Londinium.
-Quale memoria sceglierai di raccogliere? Vaga lungo la spiaggia del Mare della Coscienza.]]
+Lei vaga lungo la spiaggia del Mare della Coscienza.
+Il lembo delle onde le lecca i piedi, trasportando ricordi sparsi verso la riva.
+Alcuni sono luminosi, altri fiochi, e altri ancora portano il profumo della stagione delle piogge di Londinium.
+Quale ricordo sceglierai di raccogliere? Lei vaga lungo la spiaggia del Mare della Coscienza.]]
   },
   Event_47464_Name = {
     Text = "\"Fusione del Nucleo\""
@@ -6188,42 +8287,54 @@ Quale memoria sceglierai di raccogliere? Vaga lungo la spiaggia del Mare della C
   Event_47848_Name = {
     Text = "\"Serpente Ipnotico\""
   },
-  Event_47876_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47876_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47876_Desc = {
     Text = "Si chinò a raccogliere le memorie scintillanti.\nUna, due... innumerevoli gioie la inondarono.\nAprì le braccia e danzò volteggiando tra di esse."
   },
   Event_47876_Name = {
     Text = "\"Fusione del Nucleo\""
   },
-  Event_47877_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47877_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47877_Desc = {
     Text = "Si chinò a raccogliere i ricordi sbiaditi.\nUno, due... innumerevoli piccoli ricordi si riversarono dentro,\nAprì le braccia e li abbracciò tutti."
   },
   Event_47877_Name = {
     Text = "\"Fusione del Nucleo\""
   },
-  Event_47878_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47878_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47878_Desc = {
     Text = "Ti rifiuti di diventare vittima di questi bizzarri solventi.\nIl Dottore è alquanto deluso, ma non ti costringe.\n\"Perdono la codardia e la miopia dell'umanità.\""
   },
   Event_47878_Name = {
     Text = "\"Sogno Lucido\""
   },
-  Event_47879_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47879_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47879_Desc = {
     Text = "Crash! Frantumi la bottiglia.\nLa soluzione verde corrode rapidamente il pavimento.\n\"Be', è stata un'ignoranza avventata. Ma spero che non ci sarà una prossima volta.\nAltrimenti, potrei versare lacrime di tristezza.\""
   },
   Event_47879_Name = {
     Text = "\"Sogno Lucido\""
   },
-  Event_47880_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47880_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47880_Desc = {
     Text = "L'hai mandata giù d'un fiato.\nGlug, glug... Bolle eruppero nel tuo cervello e nella tua gola.\nCome piccoli fuochi d'artificio scoppiettanti.\n\"Lode a te, coraggioso umano. Avrai la possibilità di sfiorare l'infinito.\nE io ne sarò testimone.\""
   },
   Event_47880_Name = {
     Text = "\"Sogno Lucido\""
   },
-  Event_47881_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47881_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47881_Desc = {
     Text = "Aprì gli occhi e disse:\n\"Sì, è tutto sbagliato.\nLe lacrime vanno versate, e la Resistenza va opposta.\"\nNell'Oscurità, si udivano fruscii, segnale di una risposta benevola."
   },
@@ -6242,35 +8353,45 @@ Quale memoria sceglierai di raccogliere? Vaga lungo la spiaggia del Mare della C
   Event_47900_Name = {
     Text = "\"Serpente Ipnotico\""
   },
-  Event_47901_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47901_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47901_Desc = {
     Text = "Aprì gli occhi.\nNel vago gioco di luci e ombre, le parve di scorgere un placido serpente bianco avvolto nell'Oscurità, che si muoveva lentamente.\nOh, e i suoi occhi —\nOro puro, immacolato.\nNessun dolore, nessuna gioia, nessun Giudizio,\nAbbastanza da svegliare un ghiro da un Incubo di mezza estate."
   },
   Event_47901_Name = {
     Text = "\"Serpente Ipnotico\""
   },
-  Event_47909_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47909_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47909_Desc = {
     Text = "Aprì silenziosamente un occhio.\nCiò che vide fu una luce bianca sfocata, che si contorceva lentamente nell'oscurità.\nUn tenue bagliore dorato guizzava all'interno della luce, come ad ammonirla per la sua trasgressione.\nNon osò guardare oltre."
   },
   Event_47909_Name = {
     Text = "\"Serpente Ipnotico\""
   },
-  Event_47910_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47910_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47910_Desc = {
     Text = "Seguì gli ordini del dottore, senza mai aprire gli occhi.\nUna brezza gelida attraversò l'aria intorno a lei, indugiando sul suo volto.\nDopo un po', tutto tornò alla normalità.\nCome se nulla fosse accaduto."
   },
   Event_47910_Name = {
     Text = "\"Serpente Ipnotico\""
   },
-  Event_47911_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47911_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47911_Desc = {
     Text = "\n\"Ho visto... un serpente molto bello.\"\nIl dottore si fermò un istante, penna in mano.\n\"Che tipo di serpente?\"\n\"È bellissimo! È completamente bianco con motivi dorati...\"\nIl dottore non aggiunse altro, un accenno appena percettibile di sorriso agli angoli della bocca.\n\"Grazie.\""
   },
   Event_47911_Name = {
     Text = "\"Serpente Ipnotico\""
   },
-  Event_47912_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47912_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47912_Desc = {
     Text = "Fissa dritto negli occhi giallo-cobalto del dottore.\n\"Vedo che ti sei trasformato in un serpente.\"\n\"Oh. Come puoi esserne così sicura che sono io?\"\nPerché è misterioso, immobile e complesso.\nE...\nAppare affaticato, come se si fosse appena risvegliato da un millennio di ibernazione."
   },
@@ -6289,33 +8410,45 @@ Quale memoria sceglierai di raccogliere? Vaga lungo la spiaggia del Mare della C
   Event_47992_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_47992_Name = {Text = "Crocevia"},
+  Event_47992_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_47992_Tips3 = {
     Text = "Al momento non manifesti alcun Sintomo."
   },
-  Event_47993_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47993_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_47993_ChoiceDesc2 = {
     Text = "[Leave] Duplica una Carta di comando casuale e incidi l'Orazione [(EnchantConfig.Arg1)] sulla copia."
   },
   Event_47993_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_47993_Name = {Text = "Crocevia"},
-  Event_48225_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_47993_Name = {
+    Text = "Punto di Contatto"
+  },
+  Event_48225_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_48225_Desc = {
     Text = "Il gatto leccò felicemente il dorso della tua mano.\n\"Grazie. Non preoccuparti per me, miao.\nLe personalità qui muoiono e rinascono di continuo.\nTornerò sicuramente!\nMiao miao, miao miao miao!\""
   },
   Event_48225_Name = {
     Text = "Ultime Parole"
   },
-  Event_48226_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_48226_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_48226_Desc = {
     Text = "Il gatto pensa che tu non l'abbia capito, così ti strofina il muso sulla mano.\n\"Se accetti, ti darò tutti i miei snack nascosti.\nSono custoditi al sicuro nel Distretto di Cambre @2...\""
   },
   Event_48226_Name = {
     Text = "Ultime Parole"
   },
-  Event_48227_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_48227_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_48227_Desc = {
     Text = "Ti sei scusato sinceramente con George.\n\"Hmph, almeno conosci le buone maniere.\nGeorge prenderà in considerazione di ridurre il potere della maledizione del 10%,\nfino al 15%—quello è il limite di George.\""
   },
@@ -6337,7 +8470,9 @@ Quale memoria sceglierai di raccogliere? Vaga lungo la spiaggia del Mare della C
   Event_48228_Name = {
     Text = "Ultime Parole"
   },
-  Event_48229_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_48229_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_48229_Desc = {
     Text = "Il gatto si sentì un po' deluso.\nMa era sempre stato un micio educato e obbediente, che non forzava mai nessuno.\nAlla fine, chiuse gli occhi con rammarico."
   },
@@ -6359,14 +8494,18 @@ Quale memoria sceglierai di raccogliere? Vaga lungo la spiaggia del Mare della C
   Event_48230_Name = {
     Text = "Fantasma di George"
   },
-  Event_48231_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_48231_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_48231_Desc = {
     Text = "\"Hehe, come osi prendere in giro George.\nNon preoccuparti, che tu stia mangiando, dormendo o cantando...\nGeorge fluttuerà sempre intorno a te, per ricordarti e tormentarti.\nCosì che tu ricordi per sempre i tuoi peccati.\nNon catturerai mai un fantasma, la la la~\""
   },
   Event_48231_Name = {
     Text = "Fantasma di George"
   },
-  Event_48232_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_48232_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_48232_Desc = {
     Text = "Avanzasti a grandi passi, lasciandoti alle spalle la maledizione di George.\nDa dietro, si udì un singhiozzo; George piangeva a dirotto.\n\"Uuu... come può qualcuno adorabile come me finire per essere—\nDisgusto! Disgusto!\nGeorge preferirebbe morire sotto la frusta di Pandia!\""
   },
@@ -6408,21 +8547,27 @@ Il sangue cremisi-nero protende innumerevoli braccia, aggrappandosi alle tue cav
   Event_49098_Name = {
     Text = "Madre Nutrice"
   },
-  Event_49312_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49312_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49312_Desc = {
     Text = "La Chiave d'argento emette un Bagliore; le braccia sembrano intimidite da una qualche forza, ritirandosi nella pozza per poi scomparire."
   },
   Event_49312_Name = {
     Text = "Pozza di Sangue Corrotto"
   },
-  Event_49313_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49313_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49313_Desc = {
     Text = "Lotti disperatamente, ma sprofondi sempre più, tormentato da Sussurri maledetti nella tua mente.\nQuando riprendi i sensi, i Tentacoli rosso sangue si sono ritirati, soddisfatti. Ti senti stranamente rigenerato, eppure qualcosa sembra perduto per sempre..."
   },
   Event_49313_Name = {
     Text = "Pozza di Sangue Corrotto"
   },
-  Event_49314_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49314_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49314_Desc = {
     Text = "Il Risvegliatore emerso ti trascina fuori dalla pozza di sangue senza esitazione. Il tuo braccio collegato viene strappato, l'acqua fangosa schizza, e innumerevoli creature appena visibili si contorcono nell'acqua come se bramassero e divorassero qualcosa."
   },
@@ -6624,21 +8769,27 @@ Persino come Illusione lontana, il suo dolore risuona nel tuo cuore attraverso l
   Event_49939_Name = {
     Text = "Detective Fortunato"
   },
-  Event_49940_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49940_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49940_Desc = {
     Text = "Ryker eccelle in tre cose: ricognizione, ascolto e lancio di dadi.\nIn altre parole, non è abile in battaglia.\nLa tua preoccupazione cresce in modo incontrollabile, e la follia si diffonde."
   },
   Event_49940_Name = {
     Text = "Detective Fortunato"
   },
-  Event_49941_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49941_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49941_Desc = {
     Text = "Il cuore che crede è magia; egli supererà senza dubbio ogni ostacolo che gli si para dinanzi."
   },
   Event_49941_Name = {
     Text = "Detective Fortunato"
   },
-  Event_49943_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49943_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49943_Desc = {
     Text = [[
 Ti senti in imbarazzo, ma guardi comunque con speranza la malata Ramona.
@@ -6648,7 +8799,9 @@ Arrossendo, estrae una nuova fiala di raccolta dalla sua borsa a capienza infini
   Event_49943_Name = {
     Text = "Ragno Velenoso"
   },
-  Event_49944_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49944_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49944_Desc = {
     Text = "Ryker schiocca le dita, poi tende il suo peloso indice verso un ragno che solleva le zampe anteriori.\nQueste specie dai motivi colorati sono spesso velenose. Stai per avvertirlo, ma il ragno un tempo ostile balza lievemente sulla punta del suo dito e si raggomitola.\nPazienza, il destino è destino."
   },
@@ -6667,14 +8820,18 @@ Arrossendo, estrae una nuova fiala di raccolta dalla sua borsa a capienza infini
   Event_49945_Name = {
     Text = "Ragno Velenoso"
   },
-  Event_49946_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49946_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49946_Desc = {
     Text = "\"L'avidità che ignora il momento giusto è una malattia.\""
   },
   Event_49946_Name = {
     Text = "La tua risposta"
   },
-  Event_49947_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49947_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49947_Desc = {
     Text = "\"Recitare il copione non ti farà guadagnare alcun affetto, bambina.\""
   },
@@ -6696,21 +8853,27 @@ Arrossendo, estrae una nuova fiala di raccolta dalla sua borsa a capienza infini
   Event_49948_Name = {
     Text = "La tua risposta"
   },
-  Event_49949_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_49949_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_49949_Desc = {
     Text = "\"L'onestà conduce spesso a esiti più sicuri, ma al contempo potresti lasciarti sfuggire qualcosa.\""
   },
   Event_49949_Name = {
     Text = "La tua risposta"
   },
-  Event_50013_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50013_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50013_Desc = {
     Text = "Cerchi di distinguere il volto della persona, ma esso ondeggia con l'acqua, restando sfocato.\n\nPiù ti concentri, più il tuo respiro vacilla, e un senso vertiginoso di mancanza d'ossigeno ti annebbia la mente. Solo quando senti Ramona chiamare il tuo nome riesci a malapena a tornare alla realtà.\nIl riflesso del sole sull'acqua è accecante, ma qualcosa sembra luccicare sotto la superficie."
   },
   Event_50013_Name = {
     Text = "Miraggio della Morte"
   },
-  Event_50014_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50014_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50014_Desc = {
     Text = "Il Fantasma svanisce all'istante dalle tue mani, lasciando solo un dolore acuto alle tempie.\nIl sole riflesso sull'acqua è accecante, ma qualcosa sembra luccicare sotto la superficie."
   },
@@ -6732,14 +8895,18 @@ Arrossendo, estrae una nuova fiala di raccolta dalla sua borsa a capienza infini
   Event_50015_Name = {
     Text = "Miraggio della Morte"
   },
-  Event_50016_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50016_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50016_Desc = {
     Text = "Il panico corrode la tua mente, il dolore offusca la tua coscienza. Ti dibatti disperatamente, ma le liane si stringono ancora di più; un muco maleodorante ti penetra nelle narici, ogni respiro intriso di appiccicosa disperazione.\nRamona colpisce. Nubia fugge con un piede mozzato. Strappi l'ultimo Tentacolo aggrappato al tuo volto, ricoperto di carne infangata."
   },
   Event_50016_Name = {
     Text = "Assalto Incombente"
   },
-  Event_50017_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50017_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50017_Desc = {
     Text = [[
 La luce argentea trafigge il corpo di Nubia, e la sensazione della carne che esplode viaggia attraverso la Chiave d'Argento fino alle tue dita e al tuo polso.
@@ -6760,7 +8927,9 @@ Gli arti contorti di Nubia si levano verso il cielo, emettendo uno strido terrif
   Event_50018_Name = {
     Text = "Assalto Incombente"
   },
-  Event_50019_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50019_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50019_Desc = {
     Text = [[
 La superficie dell'acqua brilla di riflessi increspati.
@@ -6770,7 +8939,9 @@ L'immagine di prima indugia ancora nella tua mente, rifiutandosi di svanire.]]
   Event_50019_Name = {
     Text = "Miraggio della Morte"
   },
-  Event_50029_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50029_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50029_Desc = {
     Text = "\"Tornerà? O ti abbandonerà per sempre in questo deserto sconfinato?\"\n\"Riuscirà a trovarti? O i venti mutevoli e le dune gli faranno perdere le tue coordinate?\"\n\"La speranza che riponi negli altri è davvero affidabile?\""
   },
@@ -6789,7 +8960,9 @@ L'immagine di prima indugia ancora nella tua mente, rifiutandosi di svanire.]]
   Event_50030_Name = {
     Text = "Banco Disperso"
   },
-  Event_50031_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50031_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50031_Desc = {
     Text = "\"Forse non potrai andare oltre, ma il tuo spirito e la tua carne sono saldamente legati, e traggono forza l'uno dall'altra.\"\n\"Questa è la tua scelta.\"\nNon appena queste parole vengono pronunciate, il sole ardente in alto chiude il suo occhio."
   },
@@ -6811,7 +8984,9 @@ L'immagine di prima indugia ancora nella tua mente, rifiutandosi di svanire.]]
   Event_50064_Name = {
     Text = "Seta Attorcigliata"
   },
-  Event_50065_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50065_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50065_Desc = {
     Text = [[
 Il picchiettio nitido e intermittente echeggia tra i tubi intrecciati sopra di te, come un fantasma che danza da solo, agitando debolmente le braccia in questo spazio di silenzio mortale.
@@ -6854,7 +9029,9 @@ Una di loro vaga pigramente nei dintorni, attaccando bottone con l'altra.
   Event_50067_Tips1 = {
     Text = "Reliquia d'argento non ancora acquisita"
   },
-  Event_50068_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50068_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50068_Desc = {
     Text = [[
 Non guardare, non ascoltare, non pensare.
@@ -6863,14 +9040,18 @@ Senza chiederti da dove provenga quel suono inopportuno, ti dirigi dritto verso 
   Event_50068_Name = {
     Text = "Scala Inquietante"
   },
-  Event_50069_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50069_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50069_Desc = {
     Text = "Ramona sferra un affondo con la spada contro Casiah, che sta agitando la seta rossa. Casiah schiva in fretta, facendo sì che la seta che ti avviluppa si allenti all'istante."
   },
   Event_50069_Name = {
     Text = "Seta Attorcigliata"
   },
-  Event_50070_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50070_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50070_Desc = {
     Text = [[
 Vi dividete in due gruppi. Tu e Ramona andate a sinistra, Ryker va a destra, attaccando da entrambi i lati.
@@ -6879,14 +9060,18 @@ Dai il segnale, e Ramona e Ryker colpiscono simultaneamente. Le due guardie aram
   Event_50070_Name = {
     Text = "Guardiano Ozioso"
   },
-  Event_50071_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50071_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50071_Desc = {
     Text = "Non è il momento di addentrarsi nelle trappole. Anche solo sostando all'ingresso della caverna, riesci quasi a percepire il pulsare maligno che throb nelle vene della roccia."
   },
   Event_50071_Name = {
     Text = "Caverna Oscura"
   },
-  Event_50072_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50072_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50072_Desc = {
     Text = [[
 Al tuo segnale, Ryker stende la guardia silenziosa di Aram con un dado, poi si avvicina furtivamente a un altro tizio che sta ancora blaterando.
@@ -6912,14 +9097,18 @@ Ryker sfoggia un ghigno compiaciuto, facendo rabbrividire la guardia. Proprio me
   Event_50073_Name = {
     Text = "Scala Inquietante"
   },
-  Event_50074_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50074_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50074_Desc = {
     Text = "\"Ehi, fratello, e se quella Juliette fosse una bugiarda? Tu che ne pensi?\"\n\"Non dire sciocchezze. Da quando Juliette è arrivata, tutto è stato gestito in modo impeccabile. Se fosse una bugiarda, perché aiuterebbe così tanto gli Aramiti?\"\nMentre chiacchierano, Ryker si sposta silenziosamente nella sua posizione d'imboscata e, con un colpo secco, due dadi volano fuori, stendendo entrambi a terra."
   },
   Event_50074_Name = {
     Text = "Guardiano Ozioso"
   },
-  Event_50075_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50075_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50075_Desc = {
     Text = [[
 Trovi il coraggio di ricambiare lo sguardo con fierezza.
@@ -6928,7 +9117,9 @@ L'occhio gigantesco dietro la tenda si contorce in un ghigno orrendo, e la tua i
   Event_50075_Name = {
     Text = "Occhio Magico"
   },
-  Event_50076_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50076_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50076_Desc = {
     Text = [[
 Squarci la tenda con concentrazione incrollabile.
@@ -6951,28 +9142,36 @@ L'essere immenso che si cela dietro di essi emana una fame intensa, pronto a bal
   Event_50077_Name = {
     Text = "Occhio Magico"
   },
-  Event_50078_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50078_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50078_Desc = {
     Text = "Si tratta di un componente allungato e abbandonato, smosso dai tuoi movimenti, che oscilla e batte contro il tubo di ferro."
   },
   Event_50078_Name = {
     Text = "Scala Inquietante"
   },
-  Event_50079_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50079_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50079_Desc = {
     Text = "Thais entra con calma nella grotta, e tu la segui con cautela mentre esplorate.\n\"Attento!\" Vieni tirato indietro all'improvviso e cadi in un morbido abbraccio. Davanti a te, un colosso nero come la pece carica fuori dalla grotta con rapidità ineguagliabile.\n\"Guarda qui,\" dice Thais mentre resti attonito, i suoi occhi brillano debolmente nell'oscurità, \"Potrebbe essere il suo tesoro.\""
   },
   Event_50079_Name = {
     Text = "Caverna Oscura"
   },
-  Event_50080_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50080_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50080_Desc = {
     Text = "Ti aggrappi disperatamente alla maniglia della valigia, lottando contro la seta rossa.\nMa la seta rossa è di una forza travolgente, facendo scivolare la valigia dalla tua presa e sparpagliando oggetti ovunque."
   },
   Event_50080_Name = {
     Text = "Seta Attorcigliata"
   },
-  Event_50081_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50081_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50081_Desc = {
     Text = [[
 Detesti la sensazione di essere vincolato.
@@ -7012,7 +9211,9 @@ Nella polvere vorticante, innumerevoli occhi giganteschi sembrano scrutare dall'
   Event_50277_Name = {
     Text = "Colosso di Polvere"
   },
-  Event_50278_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50278_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50278_Desc = {
     Text = [[
 Le scene che non vuoi ricordare riappaiono davanti ai tuoi occhi.
@@ -7022,7 +9223,9 @@ Senti la nausea salire.]]
   Event_50278_Name = {
     Text = "Viaggio Solitario II"
   },
-  Event_50279_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50279_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50279_Desc = {
     Text = "Lei non è qui; non è nel mezzo della più pericolosa tempesta.\nQuesto solo dovrebbe darti pace."
   },
@@ -7043,7 +9246,9 @@ I suoi quattro zoccoli sono profondamente conficcati nella sabbia gialla, cercan
   Event_50280_Name = {
     Text = "Tempesta di sabbia naturale"
   },
-  Event_50281_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50281_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50281_Desc = {
     Text = [[
 Ti precipiti dentro, tagliando le corde tra le grida degli Aramiti.
@@ -7052,42 +9257,54 @@ Un guerriero aramita si avvicina; afferri la sua lancia e la punti verso la foll
   Event_50281_Name = {
     Text = "Tre Offerte"
   },
-  Event_50282_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50282_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50282_Desc = {
     Text = "La ragione ti dice che non tornerà.\nGià, chi si aspetterebbe che un giocatore d'azzardo mantenga la sua promessa?\nNon ti resta altro che la solitudine. Hai solo la solitudine."
   },
   Event_50282_Name = {
     Text = "Viaggio Solitario III"
   },
-  Event_50283_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50283_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50283_Desc = {
     Text = "La febbre anomala peggiorerà con la Rinascita dell'Albero Madre?\nRamona riuscirà a cavarsela da sola oltre il Muro della Tempesta?\nNon è il momento di distrarsi, ma non puoi fare a meno di preoccuparti per la tua compagna."
   },
   Event_50283_Name = {
     Text = "Viaggio Solitario I"
   },
-  Event_50284_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50284_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50284_Desc = {
     Text = "Decidi di affrontare la sfida a viso aperto, mentre Nubia sembra trovare un raro appiglio e balza su per aggrapparsi alla tua testa.\nSei intrappolato nel duplice groviglio della tempesta di sabbia e di Nubia.\n\"Il coraggio cieco da solo non è la via della vittoria,\" la voce fredda di William suona come un vangelo angelico alle tue orecchie ostruite. \"Impara a cogliere le opportunità.\""
   },
   Event_50284_Name = {
     Text = "Tempesta di sabbia naturale"
   },
-  Event_50285_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50285_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50285_Desc = {
     Text = "Non è il momento di leggere il giornale con calma."
   },
   Event_50285_Name = {
     Text = "La Sua Ammonizione"
   },
-  Event_50286_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50286_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50286_Desc = {
     Text = "Non pensi, non ricordi.\nNon vuoi pensare, non vuoi ricordare.\nLa leggenda di Mythag giungerà al termine, ma il suo viaggio non si fermerà.\nDevi continuare ad andare avanti. Devi continuare ad andare avanti."
   },
   Event_50286_Name = {
     Text = "Viaggio Solitario II"
   },
-  Event_50287_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50287_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50287_Desc = {
     Text = "\n\"Caro Custode:\nSpero che questa lettera ti trovi in buona salute.\nMi dispiace di non aver potuto restare al tuo fianco durante questo viaggio a Remouahe, a causa della mia negligenza verso il mio corpo.\nMa nei momenti cruciali, ti prego, fidati della tua unica assistente.\nOgni volta che hai bisogno di me, io sono sempre lì.\"\nPer mancanza di tempo, non hai potuto leggere oltre.\nMa la calligrafia familiare ti ha donato una rassicurante sensazione di serenità."
   },
@@ -7106,7 +9323,9 @@ Un guerriero aramita si avvicina; afferri la sua lancia e la punti verso la foll
   Event_50288_Name = {
     Text = "Viaggio Solitario III"
   },
-  Event_50289_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50289_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50289_Desc = {
     Text = [[
 Gorgogliando, tre orrori dei turni rotolano nel luogo del rituale.
@@ -7115,14 +9334,18 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_50289_Name = {
     Text = "Tre Offerte"
   },
-  Event_50290_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50290_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50290_Desc = {
     Text = "La fede degli Aramiti è così devota che si lasciano seppellire dalla sabbia ancora e ancora.\nMa quando alzi lo sguardo, nella tempesta non c'è alcun sole."
   },
   Event_50290_Name = {
     Text = "Colosso di Polvere"
   },
-  Event_50291_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50291_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50291_Desc = {
     Text = "Possa il Mare di Sabbia rispondere alla loro devozione."
   },
@@ -7153,7 +9376,9 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_50293_Name = {
     Text = "Viaggio Solitario I"
   },
-  Event_50294_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50294_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50294_Desc = {
     Text = "Colpisci il piede di Nubia, facendole perdere l'Equilibrio. I suoi arti simili a liane si agitano freneticamente nell'aria prima di essere travolti dalla tempesta di sabbia."
   },
@@ -7172,35 +9397,45 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_50295_Name = {
     Text = "La Sua Ammonizione"
   },
-  Event_50296_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50296_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50296_Desc = {
     Text = "Ryker ha una fortuna straordinaria.\nSe ti promette qualcosa, manterrà sicuramente la parola.\nSenza alcun dubbio."
   },
   Event_50296_Name = {
     Text = "Viaggio Solitario III"
   },
-  Event_50297_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_50297_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_50297_Desc = {
     Text = "Non sono affari tuoi.\nQuello che devi fare ora è avvicinarti rapidamente e distruggere i Resti dell'Albero Madre."
   },
   Event_50297_Name = {
     Text = "Tre Offerte"
   },
-  Event_52373_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_52373_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_52373_Desc = {
     Text = "Sei sopravvissuto. Vedi innumerevoli tumuli e corpi carbonizzati.\nSembra che anche tu abbia bruciato qualcosa, ma ormai non ha più importanza.\nOdi le campane del Reame Divino risuonare."
   },
   Event_52373_Name = {
     Text = "Assalto della Pestilenza"
   },
-  Event_52374_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_52374_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_52374_Desc = {
     Text = "Sei sopravvissuto. Vedi innumerevoli tumuli e corpi carbonizzati.\nHai combattuto con ferocia per proteggere ciò che avevi caro, pagando un prezzo altissimo. Ma ormai non ha più importanza.\nOdi le campane del Reame Divino risuonare."
   },
   Event_52374_Name = {
     Text = "Assalto della Pestilenza"
   },
-  Event_52375_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_52375_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_52375_Desc = {
     Text = "La furia del gigante si è temporaneamente placata. Le nubi si sono diradate e regna la calma. L'oceano, come una madre eterna, accarezza dolcemente il dorso di Lemuria con maree soavi. Tutto ciò che resta su Lemuria sono cadaveri e rovine.\nHai combattuto disperatamente per proteggere ciò che avevi caro, pagando un prezzo altissimo. Ma ormai non ha più importanza.\nNell'oceano, hai intravisto il profilo del Regno Divino."
   },
@@ -7243,28 +9478,36 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_52379_Name = {
     Text = "Assalto della Pestilenza"
   },
-  Event_52380_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_52380_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_52380_Desc = {
     Text = "Il violento tremore si placò. Le strade erano macchiate di sangue Cremisi, e innumerevoli persone giacevano sepolte sotto le case crollate.\nHai combattuto con ferocia per proteggere ciò che avevi caro, pagando un prezzo altissimo. Ma ormai non ha più importanza.\nL'unica cosa che conta è che sei un passo più vicino al Reame Divino."
   },
   Event_52380_Name = {
     Text = "Tremito della Terra"
   },
-  Event_52381_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_52381_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_52381_Desc = {
     Text = "In piedi dinanzi al Trono in rovina di Lemuria, reciti l'ultima Preghiera.\nL'Abisso senza fine si rivela davanti a te. Ti inginocchi, sorridente, le lacrime che rigano il volto.\n\"Guarda, padre, Deborah. Contemplate, mio re supremo: il Reame Divino è disceso dinanzi a me!\""
   },
   Event_52381_Name = {
     Text = "Saluta il Regno Divino"
   },
-  Event_52382_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_52382_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_52382_Desc = {
     Text = "Il violento tremore si placò. Le strade erano macchiate di sangue Cremisi, e innumerevoli persone giacevano sepolte sotto le case crollate.\nQualcosa di tuo sembrava essere rimasto sepolto tra le macerie, ma ormai non ha più importanza.\nL'unica cosa che conta è che sei un passo più vicino al Reame Divino."
   },
   Event_52382_Name = {
     Text = "Tremito della Terra"
   },
-  Event_52383_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_52383_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_52383_Desc = {
     Text = "La furia del gigante si è temporaneamente placata. Le nubi si sono diradate e regna la calma. L'oceano, come una madre eterna, accarezza dolcemente il dorso di Lemuria con maree soavi. Tutto ciò che resta su Lemuria sono cadaveri e rovine.\nQualcosa di tuo sembra essere andato perduto in mare, ma ormai non ha più importanza.\nNell'oceano, hai intravisto il profilo del Reame Divino."
   },
@@ -7283,11 +9526,15 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_52384_Name = {
     Text = "Saluta il Regno Divino"
   },
-  Event_53140_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_53140_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_53140_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_53140_Name = {Text = "Crocevia"},
+  Event_53140_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_53141_ChoiceDesc1 = {
     Text = "[Connect] Recupera Arg2 PV."
   },
@@ -7306,20 +9553,30 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_53141_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_53141_Name = {Text = "Crocevia"},
+  Event_53141_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_53141_Tips3 = {
     Text = "Al momento non manifesti alcun Sintomo."
   },
-  Event_53142_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_53142_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_53142_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_53142_Name = {Text = "Crocevia"},
-  Event_53143_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_53142_Name = {
+    Text = "Punto di Contatto"
+  },
+  Event_53143_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_53143_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_53143_Name = {Text = "Crocevia"},
+  Event_53143_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_53147_ChoiceDesc1 = {
     Text = "[Expel] Distruggi fino a 3 Carte sintomo e ottieni Arg2 Sigilli Neri."
   },
@@ -7329,15 +9586,21 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_53147_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_53147_Name = {Text = "Crocevia"},
+  Event_53147_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_53147_Tips1 = {
     Text = "Al momento non manifesti alcun Sintomo."
   },
-  Event_53148_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_53148_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_53148_Desc = {
     Text = "Stabilisci la connessione. Una Voce, tanto folle quanto inebriante, giunge attraverso il dispositivo.\n\"Ricorda questo: è una Benedizione del Reame Divino.\""
   },
-  Event_53148_Name = {Text = "Crocevia"},
+  Event_53148_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_55782_ChoiceDesc1 = {
     Text = "[Cut Through Thorns] Componi Arg1 Immagini [(Skill.Arg2)]. Nella prossima battaglia, i nemici hanno +30% HP e infliggono +15% DAN."
   },
@@ -7365,7 +9628,9 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_55783_ChoiceDesc1 = {
     Text = "[Create Offering] Scegli 3 carte Immagine e lascia che Horla crei un'[Offerta] per te."
   },
-  Event_55783_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_55783_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_55783_Desc = {
     Text = "Giungi a una splendida serra e guardi all'interno attraverso la finestra, ma non vedi nulla.\nUna folata di vento soffia, agitando i petali e le foglie all'interno. Tra i fiori e le foglie, scorgi la figura di una ragazza.\n\"Ah! Un ospite nel giardino!\" La ragazza ti guarda con sorpresa e nervosismo. \"Mi dispiace, Colette è uscita... Non conosco i prezzi di questi fiori...\"\nLa ragazza si ferma all'improvviso, si avvicina e ti osserva attentamente. \"Ah, caro ospite, percepisco un'immagine poetica in te... Forse potremmo comporre una poesia insieme?\""
   },
@@ -7375,7 +9640,9 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_55783_Tips1 = {
     Text = "Immagini insufficienti. Ne sono necessarie almeno 3."
   },
-  Event_55799_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_55799_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_55799_Desc = {
     Text = "Le spine viventi sembrano irrequiete, ma questi costi sono irrisori— in quella scintilla di luce, odi il richiamo della Musa."
   },
@@ -7394,28 +9661,36 @@ Ti senti distaccato da te stesso; il fervore morboso del rituale ti inghiotte in
   Event_55819_Name = {
     Text = "Memoria Muscolare"
   },
-  Event_55997_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_55997_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_55997_Desc = {
     Text = "Hai selezionato alcune delle immagini raccolte e le hai consegnate alla ragazza.\n\"Che immagini meravigliose! Stimato ospite, attenda un momento... Ecco. Questa è un'offerta unica della primavera, esclusivamente per lei!\"\nUna poesia si materializzò nella tua mano, come un fiore che sboccia solo per te.\nVolevi ringraziare la ragazza, ma quando alzasti lo sguardo, la sua figura era già svanita. Nella serra desolata, restavano solo fiori e foglie appassite.\n—Le ceneri lasciate dopo l'incendio della primavera."
   },
   Event_55997_Name = {
     Text = "Dono della Primavera"
   },
-  Event_55999_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_55999_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_55999_Desc = {
     Text = "Le spine fitte ti fanno esitare. Lasci il punto di luce, ma il breve sguardo riempie comunque il tuo cuore di nuova Ispirazione— in quel punto, odi il richiamo della Musa."
   },
   Event_55999_Name = {
     Text = "Benedizione di Muzus"
   },
-  Event_56000_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_56000_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_56000_Desc = {
     Text = "Scosti le spine con la mano, riportando ferite lievi, ma il prezzo è trascurabile—in quel punto di luce, odi il richiamo della Musa."
   },
   Event_56000_Name = {
     Text = "Benedizione di Muzus"
   },
-  Event_56024_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_56024_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_56024_Desc = {
     Text = [[
 Non basta... Continui verso la luce. Le spine si agitano, rivelando le loro punte affilate. Ma ne vale la pena.
@@ -7427,14 +9702,18 @@ La luce si disperde dal tuo palmo, e nel bagliore dello schermo luminoso, senti 
   Event_56025_ChoiceDesc1 = {
     Text = "[Approach Light Points] Potenzia una carta Immagine. Nella prossima battaglia, i nemici hanno +30% HP e infliggono +15% DAN."
   },
-  Event_56025_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_56025_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_56025_Desc = {
     Text = "Hai usato i tuoi strumenti per tagliare le spine. Le spine viventi sembravano irrequiete, ma il prezzo era trascurabile— in quel punto luminoso, hai udito il richiamo della Musa."
   },
   Event_56025_Name = {
     Text = "Benedizione di Muzus"
   },
-  Event_56146_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_56146_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_56146_Desc = {
     Text = [[
 Non basta... Ti avvicini alla luce. Spine affilate ti perforano la mano, facendo scorrere il sangue senza sosta. Ma ne vale la pena.
@@ -7446,23 +9725,33 @@ La luce si disperde dal tuo palmo, e nel bagliore dello schermo luminoso, senti 
   Event_56147_ChoiceDesc1 = {
     Text = "[Creative Impulse] Tutti i Risvegliatori perdono tutto l'Aliemus. Scegli 3 carte Immagine e lascia che Horla crei un'[Offerta] per te."
   },
-  Event_56147_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_56147_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_56147_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_56147_Name = {Text = "Crocevia"},
+  Event_56147_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_56147_Tips1 = {
     Text = "Immagini insufficienti. Ne sono necessarie almeno 3."
   },
-  Event_56148_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_56148_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_56148_Desc = {
     Text = "La luce argentea sull'emblema risveglia le tue emozioni. Seguendo la guida del tuo cuore, getti ciò che hai tra le spine. La luce sottostante comincia a risplendere — in quella luce, ottieni nuova ispirazione."
   },
-  Event_56148_Name = {Text = "Crocevia"},
+  Event_56148_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_56149_ChoiceDesc1 = {
     Text = "[Approach Light Points] Potenzia una carta Immagine, ma riduci i tuoi HP massimi del 10%."
   },
-  Event_56149_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_56149_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_56149_Desc = {
     Text = "Scosti le spine con la mano, riportando ferite lievi, ma il prezzo è trascurabile—in quel punto di luce, odi il richiamo della Musa."
   },
@@ -7472,19 +9761,27 @@ La luce si disperde dal tuo palmo, e nel bagliore dello schermo luminoso, senti 
   Event_56149_Tips1 = {
     Text = "Quell'Immagine non può essere potenziata."
   },
-  Event_56150_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_56150_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_56150_Desc = {
     Text = "La luce argentea sull'emblema suscita le tue emozioni. Senti un forte impulso a trascrivere il poema nella tua mente."
   },
-  Event_56150_Name = {Text = "Crocevia"},
+  Event_56150_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_56151_ChoiceDesc1 = {
     Text = "[New Inspiration] Distruggi una carta Immagine e potenzia una carta Immagine casuale."
   },
-  Event_56151_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_56151_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_56151_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_56151_Name = {Text = "Crocevia"},
+  Event_56151_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_56151_Tips1 = {
     Text = "Immagini insufficienti"
   },
@@ -7503,22 +9800,23 @@ Sbirci dal punto cieco all'angolo. Gli Agenti del Comitato stanno guardando in u
 Memorie dell'addestramento passato ti balenano nella mente, e trovi rapidamente un modo per affrontare i nemici che bloccano il tuo cammino.]]
   },
   Event_57738_Name = {
-    Text = "Agente del Comitato"
+    Text = "Agenti del Comitato"
   },
   Event_57738_Tips3 = {
     Text = "Nessun Risvegliato possiede Aliemus."
   },
-  Event_57739_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_57739_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_57739_Desc = {
-    Text = [[
-Hai osservato con attenzione. Gli Agenti del Comitato ti sbarravano la strada, sorvegliando diligentemente l'area.
-Di fronte a numerosi nemici, non potevi combatterli.
-Avanzare o ritirarsi?]]
+    Text = "Osservi con attenzione. Gli Agenti del Comitato bloccano il tuo cammino, sorvegliando diligentemente l'area.\nDi fronte a nemici così numerosi, non sei alla loro altezza.\nAvanzare o ritirarsi?"
   },
   Event_57739_Name = {
     Text = "Punto di Detenzione"
   },
-  Event_57776_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_57776_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_57776_ChoiceDesc2 = {
     Text = "[Feign Surrender] Dopo aver esplorato quest'area, vieni trasferito al Punto di Detenzione e sviluppi due Sintomi casuali."
   },
@@ -7526,13 +9824,10 @@ Avanzare o ritirarsi?]]
     Text = "[Intrude] Dopo aver esplorato quest'area, vieni trasferito al Punto di Detenzione e perdi Arg1 HP."
   },
   Event_57776_Desc = {
-    Text = [[
-Hai osservato con attenzione. Gli Agenti del Comitato ti sbarravano la strada, sorvegliando diligentemente l'area.
-Di fronte a numerosi nemici, non potevi combatterli.
-Avanzare o ritirarsi?]]
+    Text = "Osservi con attenzione. Gli Agenti del Comitato bloccano il tuo cammino, sorvegliando diligentemente l'area.\nDi fronte a nemici così numerosi, non sei alla loro altezza.\nAvanzare o ritirarsi?"
   },
   Event_57776_Name = {
-    Text = "Punto d'Osservazione"
+    Text = "Punto di Monitoraggio"
   },
   Event_57776_Tips3 = {
     Text = "Non hai abbastanza HP."
@@ -7588,14 +9883,18 @@ Innumerevoli occhi si frantumano insieme, versando lacrime di sangue secco.]]
   Event_59566_Name = {
     Text = "Fusione degli Io"
   },
-  Event_59567_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59567_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59567_Desc = {
     Text = "Cerchi di discutere con la voce folle, confutando l'ideologia del vuoto.\n\"Tutto muore, questo rende la vita priva di significato?\"\nDiscuti con veemenza, ma le risate persistono, deridendo la tua stupidità."
   },
   Event_59567_Name = {
     Text = "Agnelli al Macello"
   },
-  Event_59568_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59568_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59568_Desc = {
     Text = [[
 Fissi il portale, incapace di sopportare l'angoscia dell'ignoranza.
@@ -7613,7 +9912,7 @@ Senza il tempo di comprendere, un'ondata infinita di informazioni inonda il tuo 
     Text = "[Joint Discussion] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
   },
   Event_59569_Desc = {
-    Text = "Tutto è accaduto così all'improvviso. Una nebbia ti avvolge e, nonostante i tuoi sforzi di guardarti intorno, non riesci a distinguere nulla.\nI Risvegliati attendono i tuoi ordini.\nOra, Isolato, devi fare affidamento sul tuo stesso Potere."
+    Text = "Tutto è accaduto così all'improvviso. Una nebbia ti avvolge, e nonostante i tuoi sforzi di guardarti intorno, non riesci a vedere nulla chiaramente.\nI Risvegliatori attendono il tuo comando.\nOra, isolato, devi fare affidamento sul tuo stesso Potere."
   },
   Event_59569_Name = {
     Text = "Sguardo dell'Ignoranza"
@@ -7630,7 +9929,7 @@ Senza il tempo di comprendere, un'ondata infinita di informazioni inonda il tuo 
   Event_59570_Desc = {
     Text = [[
 Innumerevoli versioni di te si ergono in innumerevoli mondi, spalla a spalla, mano nella mano, come fratelli.
-Ora siete tutti sotto la grande Ombra, a testa alta, senza indietreggiare di un solo passo.
+Ora vi trovate tutti sotto la grande Ombra, a testa alta, senza indietreggiare di un solo passo.
 Che fare?
 Come puoi sconfiggere quell'ultima versione di te stesso?]]
   },
@@ -7663,15 +9962,17 @@ Tenti di conversare con innumerevoli versioni di te stesso attraverso il tempo e
   Event_59572_Desc = {
     Text = [[
 Ogni scelta ha un prezzo.
-Vita, spirito, emozione, memoria...
+Vita, spirito, emozioni, ricordi...
 Cosa desideri scambiare con il destino, e cosa porrai sulla bilancia?]]
   },
   Event_59572_Name = {
     Text = "Scelta del Destino"
   },
-  Event_59573_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59573_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59573_Desc = {
-    Text = "Come si può vivere senza un cuore?\nCerchi freneticamente tutt'intorno, il tuo respiro si fa più affannoso ad ogni istante che passa, la paura della morte che offusca la tua mente.\n\"Non riesco a respirare... Il mio cuore si sta fermando...\"\nAspetta, ti rendi conto che non hai più bisogno del battito cardiaco.\nFinalmente comprendi e ridi di gioia."
+    Text = "Come si può vivere senza un cuore?\nCerchi freneticamente intorno a te, il respiro che si fa sempre più affannoso, la paura della morte che offusca la tua mente.\n\"Non riesco a respirare... Il mio cuore si sta fermando...\"\nAspetta, ti rendi conto che non hai più bisogno del battito cardiaco.\nFinalmente capisci e ridi di gioia."
   },
   Event_59573_Name = {
     Text = "Petto Vuoto"
@@ -7689,26 +9990,32 @@ Cosa desideri scambiare con il destino, e cosa porrai sulla bilancia?]]
     Text = [[
 Avverti una presenza nel vuoto che ti osserva.
 Ovunque tu vada, quello sguardo ti segue come un'ombra.
-Ti senti una piccola preda presa di mira, e la schiena comincia a dolerti come se fosse trafitta da aghi.]]
+Ti senti come una piccola preda presa di mira, e la schiena inizia a dolorarti come punta da aghi.]]
   },
   Event_59574_Name = {
     Text = "Il Suo Sguardo"
   },
-  Event_59575_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59575_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59575_Desc = {
-    Text = "Imperturbabile di fronte all'esibizione caotica, mantieni Irremovibile il tuo ritmo.\nGli attacchi e le tentazioni dell'avversario si rivelano inefficaci. Due melodie vengono suonate simultaneamente al pianoforte, e chi resiste fino alla fine padroneggerà tutte le note."
+    Text = "Imperterrito dalla performance caotica, mantieni saldamente il tuo ritmo.\nGli attacchi e le tentazioni dell'avversario si rivelano inefficaci. Due melodie vengono suonate simultaneamente al pianoforte, e chi resisterà fino alla fine padroneggerà tutte le note."
   },
   Event_59575_Name = {
     Text = "Rapsodia dell'Apocalisse"
   },
-  Event_59576_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59576_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59576_Desc = {
     Text = "Con tutto il vostro coraggio, qualunque cosa accada, continuerete ad andare avanti al fianco dei vostri compagni."
   },
   Event_59576_Name = {
     Text = "Futuro Cristallizzato"
   },
-  Event_59577_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59577_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59577_Desc = {
     Text = "\"Dove sei ora?\"\n\"Cosa stanno pianificando i maestri?\"\n\"Cosa dovrei fare dopo?\"\nChiedi ansiosamente, sperando di poter contare su quella presenza affidabile come sempre.\nIl comunicatore si blocca e perde la risposta. Scuoti il dispositivo, e le parole sulla risposta si contorcono in uno sciame di farfalle, svolazzando sul tuo viso.\nTi strofini gli occhi, rendendoti conto che è solo un fantasma.\nIl foglio di risposta è bianco."
   },
@@ -7722,14 +10029,16 @@ Ti senti una piccola preda presa di mira, e la schiena comincia a dolerti come s
     Text = "[Tentare di riempire] Scegli 1 Carta di comando tra 3 per ottenere l'Orazione: \"(EnchantConfig.Arg1)\", infetta \"(Skill.Arg2)\""
   },
   Event_59578_Desc = {
-    Text = "Avverti un vuoto e una leggerezza nel petto. Abbassando lo sguardo, vedi che si è aperto come una serratura.\nIl tuo cuore è scomparso."
+    Text = "Senti un vuoto e una leggerezza nel petto. Guardando in basso, vedi che si è aperto come una serratura.\nIl tuo cuore è scomparso."
   },
   Event_59578_Name = {
     Text = "Petto Vuoto"
   },
-  Event_59579_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59579_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59579_Desc = {
-    Text = "Metti in discussione ad alta voce le sue intenzioni, ma ricevi soltanto un sorriso immutato.\n\nHa abbandonato il mondo da tempo. Un individuo distaccato non porta alcuna responsabilità.\nLa tua resistenza è vana."
+    Text = "Metti in discussione ad alta voce le sue intenzioni, ma ricevi solo lo stesso sorriso immutato.\n\nHa abbandonato il mondo da tempo. Un individuo distaccato non porta alcuna responsabilità.\nLa tua resistenza è vana."
   },
   Event_59579_Name = {
     Text = "Gentiluomo Folle"
@@ -7743,20 +10052,24 @@ Ti senti una piccola preda presa di mira, e la schiena comincia a dolerti come s
   Event_59580_Desc = {
     Text = [[
 Suoni come se fossi accompagnato da una folle, lei ti lega ai tasti, trascinandoti nella sua melodia frenetica.
-Fatichi a tenere il passo con il suo ritmo, procedendo a tentoni.
+Fatichi a stare al passo con il suo ritmo, procedendo a tentoni.
 Lotti per prendere il controllo della melodia.]]
   },
   Event_59580_Name = {
     Text = "Rapsodia dell'Apocalisse"
   },
-  Event_59581_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59581_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59581_Desc = {
-    Text = "Desideri un potere senza pari per infrangere ogni catena e barriera.\nTuttavia, la forza umana ha i suoi limiti. Sfidare gli dèi con un corpo fragile finirà per consumare la tua vita come un fiammifero."
+    Text = "Desideri un potere senza pari per spezzare ogni catena e barriera.\nTuttavia, la forza umana ha i suoi limiti. Sfidare gli dèi con un corpo fragile finirà per consumare la tua vita come un fiammifero."
   },
   Event_59581_Name = {
     Text = "Scelta del Destino"
   },
-  Event_59582_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59582_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59582_Desc = {
     Text = "\"Sparito... Tutto sparito...\"\nTi senti vuoto e raccogli un orologio da tasca, una mela e una giacca scolastica per colmare il vuoto.\nIl tuo petto si sente di nuovo pieno, anche se fin troppo.\nVa bene così; le cose non sono mai perfette."
   },
@@ -7775,14 +10088,18 @@ Lotti per prendere il controllo della melodia.]]
   Event_59583_Name = {
     Text = "Gentiluomo Folle"
   },
-  Event_59584_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59584_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59584_Desc = {
     Text = "I Risvegliatori non ne sanno molto più di te, ma sono da tempo i tuoi compagni più leali, camerati e sostegno.\nDiscuti strategie con i Risvegliatori. Sebbene ancora incerti, trovate tutti il coraggio di andare avanti."
   },
   Event_59584_Name = {
     Text = "Sguardo dell'Ignoranza"
   },
-  Event_59585_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59585_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59585_Desc = {
     Text = [[
 Come a consolidare la tua determinazione, rispondi con voce forte e ferma.
@@ -7792,18 +10109,22 @@ Ora sei pronto ad affrontare ogni cosa.]]
   Event_59585_Name = {
     Text = "La Sua Inquisizione"
   },
-  Event_59586_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59586_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59586_Desc = {
-    Text = "Restate immobili, fissando intensamente le parole sulla risposta.\nSotto il vostro Sguardo, le parole sfumano e si contorcono gradualmente, trasformandosi in farfalle che svolazzano verso il vostro volto.\nAgitate le mani per scacciarle, solo per scoprire che il foglio di risposta è ora completamente bianco.\nIn effetti, i sogni troppo belli per essere veri sono sempre falsi."
+    Text = "Resti immobile, fissando intensamente le parole sulla risposta.\nSotto il tuo sguardo, le parole gradualmente si sfocano e si contorcono, trasformandosi in farfalle che svolazzano verso il tuo viso.\nAgiti le mani per scacciarle, solo per scoprire che il foglio di risposta è ora completamente bianco.\nIn effetti, i sogni troppo belli per essere veri sono sempre falsi."
   },
   Event_59586_Name = {
     Text = "Eco del Delirio"
   },
-  Event_59587_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59587_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59587_Desc = {
     Text = [[
 Detesti questi fili spregevoli.
-Li tiri con tutte le tue forze; alcuni si spezzano, mentre innumerevoli altri si aggrovigliano di nuovo.
+Li tiri con tutte le tue forze; alcuni si spezzano, mentre innumerevoli altri si riannodano.
 Esaurisci ogni energia nella lotta contro di essi.]]
   },
   Event_59587_Name = {
@@ -7828,7 +10149,9 @@ Ti tendono le mani, invitandoti a unirti alla celebrazione della carne e della r
   Event_59588_Name = {
     Text = "Ombre del Passato"
   },
-  Event_59589_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59589_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59589_Desc = {
     Text = [[
 Prima di allungare la mano, ricordi improvvisamente di non aver mai posseduto un gatto simile.
@@ -7857,30 +10180,38 @@ Una stella cade dalla galassia nel palmo della tua mano, irradiando un bagliore 
   Event_59590_Name = {
     Text = "Stella dei Desideri"
   },
-  Event_59591_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59591_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59591_Desc = {
     Text = "Rispondi con il silenzio. Nessuna parola viene scambiata; il silenzio è la risposta.\nSei pronto ad affrontare ogni cosa."
   },
   Event_59591_Name = {
     Text = "La Sua Inquisizione"
   },
-  Event_59592_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59592_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59592_Desc = {
-    Text = "Quel gatto è un bugiardo?\nInizi a dubitare di quegli occhi blu profondi come pozze, mentre risate echeggiano intorno a te.\n\"Bugiardo, bugiardo, sei stato ingannato!\"\nUn senso di inquietudine affiora dentro di te."
+    Text = "Quel gatto è un bugiardo?\nInizi a dubitare di quegli occhi blu profondi come laghi mentre risate echeggiano intorno a te.\n\"Bugiardo, bugiardo, sei stato ingannato!\"\nUn senso di preoccupazione cresce dentro di te."
   },
   Event_59592_Name = {
     Text = "Sussurro segreto"
   },
-  Event_59593_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59593_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59593_Desc = {
     Text = "Come un osservatore, guardi in silenzio le emozioni che diventano gradualmente estranee.\nReprimi ogni desiderio residuo e senti la tua anima farsi fredda.\nQuesto è il tuo destino, il cammino che ti è stato assegnato."
   },
   Event_59593_Name = {
     Text = "Emozione Cristallizzata"
   },
-  Event_59594_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59594_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59594_Desc = {
-    Text = "Quel volto sorridente resta impassibile; né le tue argomentazioni logiche né i tuoi appelli emotivi riescono a smuoverlo.\nI desideri umani non lo riguardano.\nPossono le tue parole trascendere i limiti dell'immaginazione umana?"
+    Text = "Quel volto sorridente resta impassibile; né le tue argomentazioni logiche né i tuoi appelli emotivi riescono a scalfirlo.\nI desideri umani non lo riguardano.\nLe tue parole possono trascendere i limiti dell'immaginazione umana?"
   },
   Event_59594_Name = {
     Text = "Gentiluomo Folle"
@@ -7901,7 +10232,9 @@ Pronto a sopportare ogni cosa?]]
   Event_59595_Name = {
     Text = "La Sua Inquisizione"
   },
-  Event_59596_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59596_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59596_Desc = {
     Text = "Quando gli avversari lanciano il loro attacco, contrattacchi immediatamente.\nHai identificato astutamente la loro vera natura—non sono altro che bestie che mostrano le zanne.\nSei fortunato a uscirne vittorioso.\nOra, fuggi per salvarti la vita e assicurati che non ti catturino."
   },
@@ -7923,18 +10256,26 @@ Come aggrappandoti a un filo di speranza, cerchi e ascolti disperatamente, spera
   Event_59597_Name = {
     Text = "La Mia Domanda"
   },
-  Event_59598_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59598_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59598_Desc = {
     Text = [[
 Non ancora. Devi resistere e attendere.
-Ingoi il risentimento e l'odio, in attesa del momento decisivo.]]
+Inghiotti il risentimento e l'odio, aspettando il momento decisivo.]]
   },
   Event_59598_Name = {
     Text = "Mani Burattino"
   },
-  Event_59599_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59599_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59599_Desc = {
-    Text = "Avverti un richiamo inspiegabile, come se fossi attratto verso la fonte di sguardi invisibili.\nScruti nel vuoto, con la sensazione di aver intravisto qualcosa.\nLa tua Visuale è momentaneamente offuscata da sfocature simili a neve, e il mondo davanti ai tuoi occhi sembra trasformato.\nMentre ti strofini gli occhi, noti due rivoli di lacrime di sangue che ti scorrono lungo il volto."
+    Text = [[
+Senti un'attrazione inspiegabile, come se fossi trascinato verso la fonte di sguardi invisibili.
+Fissi il vuoto, sentendo di aver intravisto qualcosa.
+La tua visione viene momentaneamente offuscata da sfocature simili a neve, e il mondo davanti ai tuoi occhi sembra trasformato.
+Mentre ti strofini gli occhi, noti due rivoli di lacrime di sangue che scorrono lungo il tuo viso.]]
   },
   Event_59599_Name = {
     Text = "Il Suo Sguardo"
@@ -7949,19 +10290,23 @@ Ingoi il risentimento e l'odio, in attesa del momento decisivo.]]
     Text = "[Accept Silently] Ricevi 25 Sigilli Neri"
   },
   Event_59600_Desc = {
-    Text = "Come se stessi subendo il più preciso degli interventi chirurgici al cervello, puoi sentire distintamente i ricordi più cari venire estratti dalla tua mente, lasciando i tuoi pensieri offuscati come se il cervello si stesse sciogliendo.\nTremi dal dolore, premendo sulla mano che oppone resistenza.\nLacrime cristalline scorrono lungo il viso, ma perché stanno cadendo?\nSembra che tu l'abbia dimenticato.\nProvi una tristezza inspiegabile."
+    Text = "Come se stessi subendo il più preciso degli interventi chirurgici al cervello, riesci a sentire distintamente i ricordi più cari venire estratti dalla tua mente, lasciando i tuoi pensieri offuscati come se il cervello si stesse sciogliendo.\nTremi dal dolore, premendo sulla mano che resiste.\nLacrime cristalline scorrono lungo il viso, ma perché stanno cadendo?\nSembra che tu l'abbia dimenticato.\nProvi una tristezza inspiegabile."
   },
   Event_59600_Name = {
     Text = "Dissociazione Mnemonica"
   },
-  Event_59601_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59601_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59601_Desc = {
-    Text = "Il tuo legame con il gatto è fuori discussione. Saluti con la mano e prosegui senza voltarti.\n\"Sciocco! Sciocco!\"\nLa voce alle tue spalle urla con frustrazione."
+    Text = "Il tuo legame con il gatto è fuori discussione. Saluti con la mano e avanzi senza voltarti.\n\"Sciocco! Sciocco!\"\nLa voce dietro di te urla con frustrazione."
   },
   Event_59601_Name = {
     Text = "Sussurro segreto"
   },
-  Event_59602_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59602_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59602_Desc = {
     Text = "Determinato/a, decidi di combattere fino alla fine, portando con te la Speranza di Tutti, a qualunque costo."
   },
@@ -7980,28 +10325,36 @@ Ingoi il risentimento e l'odio, in attesa del momento decisivo.]]
   Event_59603_Name = {
     Text = "Oltre il portale"
   },
-  Event_59604_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59604_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59604_Desc = {
     Text = "\nMostra rispetto per l'ignoto; evitarne il filo è una scelta saggia.\nAbbassi lo sguardo e stringi la Chiave d'argento al petto, sentendoti leggermente confortato.\nAlmeno hai ancora il tuo potere e i tuoi Risvegliatori.\nCerchi di ignorare quegli sguardi e concentrarti sulla strada davanti a te.\nMa quegli sguardi sono davvero scomparsi? Conosci la risposta."
   },
   Event_59604_Name = {
     Text = "Il Suo Sguardo"
   },
-  Event_59605_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59605_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59605_Desc = {
-    Text = "Se ogni mezzo per opporsi agli dèi è futile quanto formiche che tentano di scuotere un albero, l'unica cosa a cui puoi aggrapparti è un coraggio incrollabile.\nQuando la Distruzione infinita incombe dall'alto, sarai tu a stare in prima linea."
+    Text = "Se tutti i mezzi per opporsi agli dèi sono futili come formiche che cercano di scuotere un albero, l'unica cosa a cui puoi aggrapparti è un coraggio incrollabile.\nQuando la distruzione infinita incomberà dall'alto, tu sarai quello in prima linea."
   },
   Event_59605_Name = {
     Text = "Risposta a sé stessi"
   },
-  Event_59606_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59606_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59606_Desc = {
-    Text = "Tocchi le lacrime che cadono, rivivendo un dolore insondabile.\nÈ come se avessi perso qualcosa di prezioso, ma non riesci a ricordare cosa fosse.\nChe peccato.\nTi asciughi debolmente le lacrime, forzando un amaro sorriso."
+    Text = "Tocchi le lacrime che cadono, rivivendo un dolore insondabile.\nÈ come se avessi perso qualcosa di prezioso, ma non riesci a ricordare cosa fosse.\nChe peccato.\nTi asciughi debolmente le lacrime, forzando un sorriso amaro."
   },
   Event_59606_Name = {
     Text = "Dissociazione Mnemonica"
   },
-  Event_59607_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59607_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59607_Desc = {
     Text = "Ignori le loro voci.\nNon ti importa se il gatto è un bugiardo; ti fidi solo del tuo potere.\nVoci sospirano nelle tue orecchie."
   },
@@ -8030,7 +10383,7 @@ Ingoi il risentimento e l'odio, in attesa del momento decisivo.]]
     Text = "[Leave] Ricevi Arg1 Sigilli Neri"
   },
   Event_59609_Desc = {
-    Text = "Nella lunga attesa, riapri il Comunicatore. Forse la tua nostalgia e le tue Preghiere hanno dato frutto; vedi risposte familiari e affettuose comparire sulla lettera.\nOra è al sicuro, con tutto organizzato dai suoi mentori, e Mythag funziona senza intoppi...\nVedendo le buone notizie giungere come fiocchi di neve, non puoi fare a meno di sentire un fremito nel cuore."
+    Text = "Nella lunga attesa, riapri il comunicatore. Forse la tua nostalgia e le tue preghiere hanno dato i loro frutti; vedi risposte familiari e affettuose apparire sulla lettera.\nLei è al sicuro ora, con tutto organizzato dai suoi mentori, e il Mythag funziona senza problemi...\nVedendo le buone notizie arrivare come fiocchi di neve, non puoi fare a meno di sentire un fremito nel cuore."
   },
   Event_59609_Name = {
     Text = "Eco del Delirio"
@@ -8050,14 +10403,18 @@ Ingoi il risentimento e l'odio, in attesa del momento decisivo.]]
   Event_59610_Name = {
     Text = "Emozione Cristallizzata"
   },
-  Event_59611_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59611_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59611_Desc = {
-    Text = "Sai che queste sono soltanto Ombre del Passato; massacri senza pietà coloro che un tempo conversavano con te, privo di qualsiasi emozione.\nLe loro risate e lacrime si frantumano nella tua stretta, senza lasciare spazio all'esitazione.\nSe questa è una prova necessaria, allora diventerai il più spietato dei carnefici."
+    Text = "Sai che queste sono solo ombre del passato; massacri senza pietà coloro con cui un tempo conversavi, privo di qualsiasi emozione.\nLe loro risate e lacrime si frantumano nella tua stretta, senza lasciare spazio all'esitazione.\nSe questa è una prova necessaria, allora diventerai il più spietato dei carnefici."
   },
   Event_59611_Name = {
     Text = "Ombre del Passato"
   },
-  Event_59612_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59612_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59612_Desc = {
     Text = [[
 Il suo pelo morbido e i suoi occhi limpidi ispirano naturalmente fiducia.
@@ -8067,7 +10424,9 @@ Nessuno dei due parla, ma la sua coda si erge dritta.]]
   Event_59612_Name = {
     Text = "Fascino Felino"
   },
-  Event_59613_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59613_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59613_Desc = {
     Text = "Reprimi la tua curiosità, sapendo che questo portale non deve mai essere aperto.\nTroppa verità a volte può essere una maledizione.\nStringendo la Chiave d'argento al petto, decidi di mantenere questo portale sigillato per sempre."
   },
@@ -8098,35 +10457,41 @@ Quale destino attende il mondo nel prossimo istante?]]
   },
   Event_59615_Desc = {
     Text = [[
-Con le beffe di N, cominci a dubitare di tutti coloro che hai incontrato.
+Con le beffe di N, cominci a dubitare di tutti quelli che hai incontrato.
 Quali sono i suoi avatar, e quali i tuoi veri mentori e amici?
 Le sue ombre continuano a mutare, rivelando innumerevoli volti, tutti ghignanti verso di te.]]
   },
   Event_59615_Name = {
     Text = "Cento Volti dell'Ombra"
   },
-  Event_59616_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59616_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59616_Desc = {
-    Text = "Se tutti sono capaci di tradimento, allora non affidarti a nessuno.\nNell'oscurità, puoi confermare una sola verità.\nAlmeno hai ancora te stesso — la versione più leale di te in cui puoi confidare."
+    Text = "Se tutti sono capaci di tradire, allora non fare affidamento su nessuno.\nNell'oscurità, puoi confermare una sola verità.\nAlmeno hai ancora te stesso—la versione più leale di te stesso di cui puoi fidarti."
   },
   Event_59616_Name = {
     Text = "Cento Volti dell'Ombra"
   },
-  Event_59617_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59617_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59617_Desc = {
     Text = [[
 Stringi il cristallo luminoso fino a ridurlo in polvere.
 Inali avidamente le emozioni del passato.
-Un'intensa ondata di gioia inonda il tuo cervello, per poi dissolversi come un Fantasma.
-Le tue labbra si incurvano verso l'alto, prima di ricadere lentamente.
-Il tuo volto diviene gradualmente calmo e privo di Espressione.]]
+Un'intensa ondata di Gioia inonda il tuo cervello, per poi dissolversi come un fantasma.
+Le tue labbra si curvano verso l'alto prima di abbassarsi lentamente.
+Il tuo volto diventa gradualmente calmo e inespressivo.]]
   },
   Event_59617_Name = {
     Text = "Emozione Cristallizzata"
   },
-  Event_59618_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59618_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59618_Desc = {
-    Text = "Sai che ogni cosa ha un prezzo, e se il prezzo della salvezza è il Sacrificio, allora sei pronto a pagarlo per intero.\nSei pronto a dare tutto te stesso in qualsiasi momento."
+    Text = "Sai che tutto ha un costo, e se il prezzo della salvezza è il sacrificio, allora sei pronto a pagarlo per intero.\nSei pronto a dare tutto in qualsiasi momento."
   },
   Event_59618_Name = {
     Text = "Risposta a sé stessi"
@@ -8143,23 +10508,29 @@ Il tuo volto diviene gradualmente calmo e privo di Espressione.]]
   Event_59619_Name = {
     Text = "La Mia Domanda"
   },
-  Event_59620_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59620_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59620_Desc = {
     Text = "Conosci la terrificante velocità di proliferazione degli embrioni; la nuova vita qui è una maledizione simile alle locuste.\nSchiacci i neonati prima che possano piangere.\nLe figure fatte di carne e sangue ti guardano con odio velenoso, accusandoti di profanare la vita sacra.\nRispondi con una strage implacabile."
   },
   Event_59620_Name = {
     Text = "Ombre del Passato"
   },
-  Event_59621_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59621_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59621_Desc = {
-    Text = "In questo momento, speri di essere la persona più fortunata, di raggiungere il finale più perfetto.\nMa il prezzo della buona sorte può talvolta essere più crudele. Fortuna e sventura camminano spesso mano nella mano. Quando ottieni qualcosa, non dimenticare di controllare ciò che hai perso."
+    Text = "In questo momento, speri di essere la persona più fortunata, di ottenere il finale più perfetto.\nMa il costo della buona sorte può talvolta essere più crudele. Fortuna e sventura vanno spesso di pari passo. Quando ottieni qualcosa, non dimenticare di controllare cosa hai perso."
   },
   Event_59621_Name = {
     Text = "Scelta del Destino"
   },
-  Event_59622_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59622_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59622_Desc = {
-    Text = "È come lottare per il volante di un'auto: le tue mani volano ovunque, cercando di prendere il controllo del ritmo della musica.\nNel vivo della contesa, premi improvvisamente un'intera fila di tasti.\nL'esecuzione caotica si spezza; sorridi beffardo e sprofondi in una follia ancora più profonda."
+    Text = "È come lottare per il volante di un'auto, le tue mani volano ovunque, cercando di prendere il controllo del ritmo della musica.\nNel pieno della lotta, premi improvvisamente una fila di tasti.\nL'esecuzione caotica viene interrotta; sorridi e sprofondi in una follia ancora più profonda."
   },
   Event_59622_Name = {
     Text = "Rapsodia dell'Apocalisse"
@@ -8171,7 +10542,7 @@ Il tuo volto diviene gradualmente calmo e privo di Espressione.]]
     Text = "[Gaze] 50% di probabilità di ottenere 50 Sigilli Neri, 50% di probabilità di non ottenere nulla."
   },
   Event_59623_Desc = {
-    Text = "Un gatto ti segue, il pelo liscio e pulito, le zampe anteriori bianche come la neve.\nIl gatto resta al tuo fianco, Passo dopo Passo, come il tuo servitore più fedele.\nOgni tua Confusione, impotenza, dolore e angoscia vengono leniti."
+    Text = "Un gatto ti segue, il pelo liscio e pulito, le zampe anteriori bianche come la neve.\nIl gatto resta al tuo fianco, passo dopo passo, come il tuo servitore più fedele.\nTutta la tua confusione, impotenza, sofferenza e ansia vengono lenite."
   },
   Event_59623_Name = {
     Text = "Fascino Felino"
@@ -8191,16 +10562,20 @@ Il tuo volto diviene gradualmente calmo e privo di Espressione.]]
   Event_59624_Name = {
     Text = "Agnelli al Macello"
   },
-  Event_59625_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59625_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59625_Desc = {
-    Text = "No, questo è sbagliato, questo non è reale.\nContinui a negare le voci folli, ma le ombre grigie restano immobili, come a confermare una fine illusoria.\nLe risate si fanno più forti, deridendo la tua impotenza"
+    Text = "No, questo è sbagliato, questo non è reale.\nNeghi continuamente le voci folli, ma le ombre grigie restano immobili, sembrando confermare una fine illusoria.\nLe risate si fanno più forti, deridendo la tua impotenza"
   },
   Event_59625_Name = {
     Text = "Agnelli al Macello"
   },
-  Event_59626_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59626_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59626_Desc = {
-    Text = "Un profondo senso di rimpianto e riluttanza ti sopraffà; istintivamente lotti per Ricordare il Passato, cercandone le tracce tra i frammenti della Memoria.\nI riflessi sfocati si ritraggono rapidamente, e per quanto tu tenti disperatamente di afferrarli, scivolano tra le tue dita.\nTi rendi conto che stai per perdere tutto."
+    Text = "Un profondo senso di rimpianto e riluttanza ti sopraffà; istintivamente lotti per ricordare il passato, cercandone le tracce tra i frammenti della memoria.\nI riflessi sfocati si ritirano rapidamente, e per quanto tu tenti disperatamente di afferrarli, scivolano tra le tue dita.\nRealizzi che stai per perdere tutto."
   },
   Event_59626_Name = {
     Text = "Dissociazione Mnemonica"
@@ -8212,12 +10587,14 @@ Il tuo volto diviene gradualmente calmo e privo di Espressione.]]
     Text = "[Gaze] 50% di probabilità di ottenere 50 Sigilli Neri, 50% di probabilità di non ottenere nulla."
   },
   Event_59627_Desc = {
-    Text = "Un gatto ti segue, il pelo liscio e pulito, le zampe anteriori bianche come la neve.\nIl gatto resta al tuo fianco, Passo dopo Passo, come il tuo servitore più fedele.\nOgni tua Confusione, impotenza, dolore e angoscia vengono leniti."
+    Text = "Un gatto ti segue, il pelo liscio e pulito, le zampe anteriori bianche come la neve.\nIl gatto resta al tuo fianco, passo dopo passo, come il tuo servitore più fedele.\nTutta la tua confusione, impotenza, sofferenza e ansia vengono lenite."
   },
   Event_59627_Name = {
     Text = "Fascino Felino"
   },
-  Event_59628_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59628_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59628_Desc = {
     Text = "Qui incontri il tuo sé supremo; la battaglia per distruggere il mondo non è che uno scambio di sguardi.\nQuando Esso ti guarda, devi ricambiare fermamente il Suo sguardo finché uno dei due non svanisce."
   },
@@ -8243,18 +10620,18 @@ Con un tonfo, l'acqua calma viene disturbata, e ti gettano negli abissi.]]
   Event_59629_Name = {
     Text = "Verso l'Abisso"
   },
-  Event_59630_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59630_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59630_Desc = {
-    Text = [[
-Ti dibatti disperatamente.
-Avanti, solo un poco ancora.
-A qualunque costo, devi proteggere ogni cosa.
-Tendi la mano mentre i fili ti incidono la carne, eppure non senti nulla.]]
+    Text = "Lotti disperatamente.\nAvanti, solo un po' più avanti.\nA qualunque costo, devi proteggere tutto.\nTendi la mano mentre i fili ti incidono la carne, eppure non senti nulla."
   },
   Event_59630_Name = {
     Text = "Mani Burattino"
   },
-  Event_59631_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59631_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59631_Desc = {
     Text = [[
 Scuoti violentemente la testa, scacciando i ricordi caotici dalla mente.
@@ -8283,12 +10660,14 @@ Al gatto non importa della tua indifferenza; sembra amarti comunque allo stesso 
     Text = "[Give Up] Congedo"
   },
   Event_59633_Desc = {
-    Text = "Qualcuno piange.\nColmo di dolore, anela ad abbracciare i propri cari.\nIl suo più grande rimpianto è non essere stato accanto a chi amava durante la Distruzione.\nIl tuo cuore si stringe mentre condividi il suo dolore."
+    Text = "Qualcuno piange.\nColmo di dolore, desidera ardentemente abbracciare i propri cari.\nIl suo più grande rimpianto è non essere stato con coloro a cui teneva durante la distruzione.\nIl tuo cuore si stringe mentre condividi il suo dolore."
   },
   Event_59633_Name = {
     Text = "La Mia Domanda"
   },
-  Event_59634_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59634_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59634_Desc = {
     Text = [[
 Fissi innumerevoli figure grigie, ignorando le risate beffarde.
@@ -8298,32 +10677,36 @@ Mediti nel mezzo dell'estinzione silenziosa.]]
   Event_59634_Name = {
     Text = "Agnelli al Macello"
   },
-  Event_59635_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59635_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59635_Desc = {
-    Text = [[
-L'aria nei tuoi alveoli scompare gradualmente, e tenti di respirare sott'acqua.
-Che atto sciocco, eppure ci riesci.
-I tuoi alveoli si riempiono di nuovo, e puoi respirare liberamente ancora una volta.
-Ma cosa stai inalando esattamente?]]
+    Text = "L'aria negli alveoli polmonari scompare a poco a poco, eppure provi a respirare sott'acqua.\nChe gesto insensato, eppure ci riesci.\nI tuoi polmoni si riempiono di nuovo e riesci a respirare a pieni polmoni.\nMa cos'è esattamente ciò che continui a inalare?"
   },
   Event_59635_Name = {
     Text = "Verso l'Abisso"
   },
-  Event_59636_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59636_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59636_Desc = {
-    Text = "Sprofondi nel liquido viscoso.\nPer quanto ti dibatta, non fai che sprofondare ancora di più.\nDa questa melma non puoi fuggire da solo."
+    Text = "Sprofondi nel liquido viscoso.\nPer quanto tu lotti, affondi soltanto di più.\nNon puoi sfuggire a questa melma da solo."
   },
   Event_59636_Name = {
     Text = "Verso l'Abisso"
   },
-  Event_59637_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59637_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59637_Desc = {
-    Text = "Ti sforzi di dimenticare questi dubbi.\nSai che la diffidenza è futile in questo momento; puoi solo fidarti.\nFinché la scatola sigillata non verrà aperta, la sua verità ti resterà ignota.\nA volte, recitare la parte dello sciocco ignaro porta pace."
+    Text = "Ti sforzi di dimenticare questi dubbi.\nSai che il sospetto è futile in questo momento; puoi solo fidarti.\nFinché la scatola sigillata non verrà aperta, la sua verità ti resterà ignota.\nA volte, recitare la parte dello sciocco confuso porta pace."
   },
   Event_59637_Name = {
     Text = "Cento Volti dell'Ombra"
   },
-  Event_59638_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59638_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59638_Desc = {
     Text = "Tutti gli occhi sono puntati su di te. Come leader, non devi mostrare alcuna fragilità.\n\"Dirigetevi verso la Pozza Nera, andrà tutto bene.\"\nImpartisci con calma il comando, facendo una promessa a cui tu stesso fai fatica a credere."
   },
@@ -8340,14 +10723,16 @@ Ma cosa stai inalando esattamente?]]
     Text = "[Ignore] Ottieni la Reliquia d'argento [(RelicConfig.Arg1)]"
   },
   Event_59639_Desc = {
-    Text = "Tre figure esitanti mormorano qualcosa davanti a te.\nTi avvicini per ascoltare, le loro parole si fondono con il respiro, facendosi più chiare.\n\"Non fidarti di quel gatto; è un bugiardo.\"\nTi volti di scatto, ma non trovi nessuno accanto a te."
+    Text = "Tre figure esitanti mormorano qualcosa davanti a te.\nTi avvicini per ascoltare, le loro parole si mescolano al respiro diventando più chiare.\n\"Non fidarti di quel gatto; è un bugiardo.\"\nTi volti bruscamente, solo per scoprire che non c'è nessuno accanto a te."
   },
   Event_59639_Name = {
     Text = "Sussurro segreto"
   },
-  Event_59640_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59640_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59640_Desc = {
-    Text = "Le stelle sembrano così appetitose, brami il loro potere e ne inghiotti una intera.\nGlup.\nIl tuo Spirito si sente più colmo che mai, e una luce brilla nella tua visione periferica.\nAbbassi lo sguardo e vedi la stella ancora luminosa nel tuo stomaco."
+    Text = "Le stelle sembrano così invitanti, brami il loro potere e ne inghiotti una intera.\nGlup.\nIl tuo spirito si sente più pieno che mai, e una luce brilla nella tua visione periferica.\nAbbassi lo sguardo e vedi la stella ancora brillare nel tuo stomaco."
   },
   Event_59640_Name = {
     Text = "Stella dei Desideri"
@@ -8362,22 +10747,26 @@ Ma cosa stai inalando esattamente?]]
     Text = "[Endure] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
   },
   Event_59641_Desc = {
-    Text = "Per tutto il cammino vieni sospinto in avanti, ogni tua scelta manipolata da fili invisibili.\nLotti per aggrapparti a tutto ciò che ti sta a cuore.\nIl destino del mondo pende appena oltre la punta delle tue dita.\nInnumerevoli fili si intrecciano, imprigionando il tuo corpo intero."
+    Text = "Per tutto il cammino vieni spinto avanti, ogni tua scelta manipolata da fili invisibili.\nLotti per aggrapparti a tutto ciò che ti sta a cuore.\nIl destino del mondo pende proprio davanti alla punta delle tue dita.\nInnumerevoli fili si intrecciano, avvolgendo il tuo corpo intero."
   },
   Event_59641_Name = {
     Text = "Mani Burattino"
   },
-  Event_59642_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59642_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59642_Desc = {
     Text = [[
 Ti asciughi le lacrime di sangue, ma altre continuano a scorrere.
-Il rosso offusca la tua vista, come a presagire un sacrificio cruento.
-Continui ad asciugarle, tremando dal dolore, ma senza un briciolo di paura.]]
+Il rosso offusca la tua visione, come a presagire un sacrificio sanguinoso.
+Continui ad asciugarle, tremando di dolore, ma senza un briciolo di paura.]]
   },
   Event_59642_Name = {
     Text = "Fusione degli Io"
   },
-  Event_59643_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59643_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59643_Desc = {
     Text = [[
 Accarezzi la gemma magica e la incastoni nella Chiave d'argento.
@@ -8387,27 +10776,33 @@ Ne resti abbagliato]]
   Event_59643_Name = {
     Text = "Stella dei Desideri"
   },
-  Event_59644_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59644_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59644_Desc = {
-    Text = "Nonostante tutto, hai tenuto gli occhi spalancati, trasformando la pura volontà in un ruggito di sfida.\nAnche se dovessi frantumarti e svanire, non arretrerai di un solo passo."
+    Text = "A prescindere da tutto, hai tenuto gli occhi spalancati, trasformando la pura volontà in un ruggito di sfida.\nAnche se dovessi frantumarti e svanire, non arretrerai di un solo passo."
   },
   Event_59644_Name = {
     Text = "Fusione degli Io"
   },
-  Event_59645_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59645_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59645_Desc = {
     Text = "Qualcuno resta in silenzio.\nVedendo il volto del sé disperato, sai che nessuno di loro è arrivato alla fine.\nHai viaggiato più lontano di tutti i tuoi sé; solo la tua risposta custodisce l'ultima speranza."
   },
   Event_59645_Name = {
     Text = "La Mia Domanda"
   },
-  Event_59646_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59646_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59646_Desc = {
     Text = [[
-Tendi la mano, afferrando innumerevoli stelle cadenti, cristalli luminosi che sfiorano i tuoi polpastrelli.
-Gioia, pianto, rabbia, paura...
-Avidamente ghermisci ogni emozione, solo per vederla scivolare tra le dita.
-Una luce brillante ti illumina il volto, i tuoi occhi si fanno gradualmente profondi e oscuri.]]
+Allunghi la mano, afferrando innumerevoli stelle cadenti, cristalli luminosi che sfiorano le tue dita.
+Gioia, dolore, rabbia, paura...
+Afferri avidamente ogni emozione, solo per vederle scivolare tra le dita.
+Una luce brillante illumina il tuo volto, i tuoi occhi diventano gradualmente profondi e oscuri.]]
   },
   Event_59646_Name = {
     Text = "Emozione Cristallizzata"
@@ -8424,65 +10819,83 @@ Una luce brillante ti illumina il volto, i tuoi occhi si fanno gradualmente prof
   Event_59657_Name = {
     Text = "Lacrima dell'Automa"
   },
-  Event_59658_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59658_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59658_Desc = {
     Text = "Ti rifiuti di arrenderti e tenti di raggiungere il suo nucleo energetico.\nSe è una macchina, può essere riavviata, giusto?\nTuttavia, l'automa spietato non ti concede quell'ingenua opportunità.\nLa tua moderazione non riesce a suscitare pietà nell'automa, costringendoti a combattere con tutto ciò che hai."
   },
   Event_59658_Name = {
     Text = "Lacrima dell'Automa"
   },
-  Event_59659_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_59659_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_59659_Desc = {
     Text = "Non vuoi danneggiare la tua ex compagna.\nChiami disperatamente il suo nome e impartisci ogni comando, ma è tutto inutile.\nL'automa ti ha tradito, tornando alla freddezza di un oggetto inanimato."
   },
   Event_59659_Name = {
     Text = "Lacrima dell'Automa"
   },
-  Event_60944_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_60944_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_60944_Desc = {
     Text = "Il tempo stringe, quindi scegli l'approccio più diretto e sfondare il blocco. I Risvegliati si sentono ispirati e si galvanizzano.\nQuanto all'aumentata Allerta dei nemici, non è motivo di preoccupazione."
   },
   Event_60944_Name = {
-    Text = "Agente del Comitato"
+    Text = "Agenti del Comitato"
   },
-  Event_60945_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_60945_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_60945_Desc = {
     Text = "Prima che l'agente possa reagire, gli giri alle spalle e gli strappi l'arma. Prima che i rinforzi arrivino, riesci a fuggire.\nPurtroppo, la voce si è sparsa, e i prossimi nemici saranno più preparati. Tieniti pronto."
   },
   Event_60945_Name = {
-    Text = "Agente del Comitato"
+    Text = "Agenti del Comitato"
   },
-  Event_60946_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_60946_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_60946_Desc = {
     Text = "L'agente è attirato da un fischio, avvicinandosi al tuo nascondiglio. Quando si avvicina, i Risvegliati in attesa lanciano il loro attacco.\nUn'imboscata perfetta. La minaccia qui è stata eliminata permanentemente."
   },
   Event_60946_Name = {
-    Text = "Agente del Comitato"
+    Text = "Agenti del Comitato"
   },
-  Event_60947_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_60947_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_60947_Desc = {
     Text = "Di fronte a nemici numerosi, sei incapace di reagire. Ti esponi deliberatamente alla loro linea di vista, senza opporre resistenza.\nSai che presto verrai condotto a un Punto di Detenzione, e questo fa parte del piano.\nFuggirai da lì e troverai un nuovo cammino."
   },
   Event_60947_Name = {
-    Text = "Punto d'Osservazione"
+    Text = "Punto di Monitoraggio"
   },
-  Event_60948_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_60948_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_60948_Desc = {
     Text = "Di fronte a numerosi nemici, non puoi competere con loro. Dopo un breve scontro, rinunci a resistere.\nSai che stai per essere condotto in un punto di detenzione, il che fa parte del piano.\nFuggirai da lì e troverai un nuovo cammino."
   },
   Event_60948_Name = {
-    Text = "Punto d'Osservazione"
+    Text = "Punto di Monitoraggio"
   },
-  Event_60949_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_60949_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_60949_Desc = {
     Text = [[
 Di fronte a numerosi nemici, non puoi competere con loro.
 Scegli di ritirarti temporaneamente e cercare un nuovo sentiero.]]
   },
   Event_60949_Name = {
-    Text = "Punto d'Osservazione"
+    Text = "Punto di Monitoraggio"
   },
-  Event_61058_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61058_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61058_Desc = {
     Text = [[
 Osservi le tue mani e il tuo intero corpo, colmo di speranza e determinazione.
@@ -8527,12 +10940,14 @@ Negli istanti finali, se ci saranno porte per il paradiso o l'inferno, sarai tu 
     Text = "[Call to the Ghosts] Ricevi 25 Sigilli Neri"
   },
   Event_61061_Desc = {
-    Text = "Ti slanci in avanti, e il terreno si trasforma improvvisamente in un mare invalicabile.\nSprofoni nel suolo.\nL'Oscurità, densa e appiccicosa come spettri in un cimitero, ti circonda, invadendo avidamente la tua bocca e le tue narici."
+    Text = "Ti precipiti in avanti, e il terreno si trasforma improvvisamente in un mare invalicabile.\nSprofondi nel suolo.\nL'oscurità, densa e appiccicosa come fantasmi in un cimitero, ti circonda, invadendo avidamente la tua bocca e il tuo naso."
   },
   Event_61061_Name = {
     Text = "Sprofondamento nel Sottosuolo"
   },
-  Event_61062_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61062_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61062_Desc = {
     Text = [[
 Spalanchi gli occhi, cercando ogni indizio.
@@ -8544,9 +10959,11 @@ Sembra essere uno dei tuoi.]]
   Event_61062_Name = {
     Text = "Avidità di Sapere"
   },
-  Event_61063_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61063_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61063_Desc = {
-    Text = "No, non puoi vedere così tante cose.\nQuanti occhi hai, poi? Solo... pochi?\nIn fretta, chiudi gli occhi e ti tasti il viso.\nUno, due...\nQuando riapri gli occhi, la tua Visuale si fa angusta e ignara.\nAh, hai solo due occhi. Che peccato."
+    Text = "No, non puoi vedere così tante cose.\nQuanti occhi hai, poi? Solo... pochi?\nIn fretta, chiudi gli occhi e ti tasti il viso.\nUno, due...\nQuando riapri gli occhi, la tua visione diventa stretta e ignorante.\nAh, hai solo due occhi. Che peccato."
   },
   Event_61063_Name = {
     Text = "Avidità di Sapere"
@@ -8563,62 +10980,78 @@ Sembra essere uno dei tuoi.]]
   Event_61064_Name = {
     Text = "Avidità di Sapere"
   },
-  Event_61065_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61065_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61065_Desc = {
-    Text = "Nuoti attraverso il terreno, immaginandoti il pesce più agile.\nPer diventare un pesce, devi rinunciare alle tue gambe umane.\nQuesto è il prezzo del patto.\nPresto, avverti un senso di libertà senza precedenti mentre divieni l'essere più libero del sottosuolo.\nRitorni in superficie, ma hai dimenticato come camminare."
+    Text = "Nuoti attraverso il suolo, immaginandoti come il pesce più agile.\nPer diventare un pesce, devi rinunciare alle tue gambe umane.\nQuesto è il costo del patto.\nPresto, provi un senso di libertà senza precedenti mentre diventi l'essere più libero del sottosuolo.\nTorni in superficie, ma hai dimenticato come camminare."
   },
   Event_61065_Name = {
     Text = "Sprofondamento nel Sottosuolo"
   },
-  Event_61066_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61066_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61066_Desc = {
     Text = "Le tue dita toccano la sensazione familiare della Chiave d'argento, il nucleo di tutta la luce.\nEssa incarna la tua vita e il tuo destino.\nI ricordi lampeggiano davanti ai tuoi occhi.\nLe tue scelte sono ormai indissolubilmente legate al destino del mondo.\nIl tuo destino è legato a quello di molti altri."
   },
   Event_61066_Name = {Text = "Sbircia"},
-  Event_61067_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61067_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61067_Desc = {
     Text = [[
 Senti intorno a te molte presenze familiari.
 Tenti di chiamare i fantasmi che forse non esistono.
-Un miracolo accade, e ti ritrovi di nuovo a terra.
+Un miracolo accade, e ti ritrovi di nuovo sulla terraferma.
 Innumerevoli lapidi restano in silenzio.]]
   },
   Event_61067_Name = {
     Text = "Sprofondamento nel Sottosuolo"
   },
-  Event_61068_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61068_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61068_Desc = {
-    Text = "Non hai tempo per i sentimentalismi; il tuo unico scopo è salvare questo mondo che crolla.\nSe devi diventare una stella, allora sii una stella cadente.\nAnche se precipiti, purché tu illumini il cielo notturno."
+    Text = "Non hai tempo per i sentimentalismi; il tuo unico obiettivo è salvare questo mondo che crolla.\nSe devi diventare una stella, allora sii una stella cadente.\nAnche se cadi, purché tu illumini il cielo notturno."
   },
   Event_61068_Name = {Text = "Sbircia"},
-  Event_61069_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61069_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61069_Desc = {
-    Text = "Premi l'orecchio più vicino, cercando di cogliere ogni minimo suono.\n\"Io...\"\n\"Devi...\"\nRiesci a percepire solo frasi spezzate, impossibili da decifrare.\nMa non osi emettere un suono, per timore di perdere anche una sola parola.\nTuttavia, il destino non mostra pietà.\nL'ultima traccia di suono svanisce, lasciando solo silenzio."
+    Text = "Premi l'orecchio più vicino, cercando di cogliere ogni minimo suono.\n\"Io...\"\n\"Tu devi...\"\nRiesci a sentire solo frasi spezzate, incapace di discernere alcun significato.\nMa non osi emettere un suono, temendo di perdere anche una sola parola.\nTuttavia, il destino non mostra pietà.\nL'ultima traccia di suono svanisce, lasciando solo silenzio."
   },
   Event_61069_Name = {
     Text = "Eco della nostalgia"
   },
-  Event_61070_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61070_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61070_Desc = {
     Text = "Smetti di pensare oltre e ordini ai Risveglio di mettersi in fila per affrontare la sua sfida."
   },
   Event_61070_Name = {
     Text = "Direttore Demoniaco"
   },
-  Event_61071_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61071_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61071_Desc = {
     Text = [[
 Continui a chiamare il suo nome, cercando di trasmettere anche solo una traccia dei tuoi sentimenti.
-Non sai se ti abbia udito. Ti sforzi di distinguere i suoni flebili che giungono attraverso il microfono.
+Non sai se ti ha sentito. Ti sforzi di distinguere i deboli suoni che giungono attraverso il microfono.
 Potrebbe essere la sua risposta, o forse frammenti del passato che si ripetono all'infinito.
-Rivivendo le gioie e i dolori che un tempo condivideste insieme.]]
+Rivivendo le gioie e i dolori che un tempo avete condiviso insieme.]]
   },
   Event_61071_Name = {
     Text = "Eco della nostalgia"
   },
-  Event_61072_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_61072_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_61072_Desc = {
-    Text = "Forse questa oscurità è il mondo reale. Cosa c'è di male nell'abbracciarlo?\nTi abbandoni completamente alle tenebre, e queste non ti respingono più. Puoi respirare liberamente.\nL'istante dopo, riemergi in superficie. Forse qualcosa è rimasto sottoterra, ma non ha più importanza."
+    Text = "Forse questa oscurità è il vero mondo. Cosa c'è di sbagliato nell'unirsi ad essa?\nAbbracci completamente l'oscurità, e lei non ti respinge più. Puoi respirare liberamente.\nUn istante dopo, torni in superficie. Forse qualcosa è rimasto sottoterra, ma non ha più importanza."
   },
   Event_61072_Name = {
     Text = "Sprofondamento nel Sottosuolo"
@@ -8633,7 +11066,7 @@ Rivivendo le gioie e i dolori che un tempo condivideste insieme.]]
     Text = "[Keep Running] Ricevi 25 Sigilli Neri"
   },
   Event_61073_Desc = {
-    Text = "Sei perso e puoi solo correre freneticamente, senza tempo per pensare.\nAll'improvviso, avverti un vuoto nel petto.\nAbbassando lo sguardo, vedi una luce a forma di chiave là dove dovrebbe trovarsi il tuo cuore.\nLa luce si fa più intensa, propagandosi su tutto il tuo corpo.\nTi vedi trasformare in una stella.\nComprendi d'un tratto che forse questa è sempre stata la tua missione."
+    Text = "Sei perso e puoi solo correre freneticamente, senza tempo per pensare.\nAll'improvviso, senti un vuoto nel petto.\nGuardando in basso, vedi una luce a forma di chiave dove dovrebbe esserci il tuo cuore.\nLa luce si fa più intensa, diffondendosi su tutto il corpo.\nTi vedi trasformare in una stella.\nRealizzi improvvisamente che forse questa è sempre stata la tua missione."
   },
   Event_61073_Name = {Text = "Sbircia"},
   Event_61074_ChoiceDesc1 = {
@@ -8643,7 +11076,7 @@ Rivivendo le gioie e i dolori che un tempo condivideste insieme.]]
     Text = "[Observe Carefully] Sviluppa il Sintomo [(Skill.Arg1)] e trasforma l'Orazione in incisione.(Utilizzi: 2/2)"
   },
   Event_61074_Desc = {
-    Text = "\"Ehi... aspetta! Cosa sta succedendo...\"\n\"Prova generale.\"\nL'uomo ti guarda senza espressione.\n\"Usare la musica per mantenere il legame con il Risvegliatore è un nuovo esperimento. Garantire la qualità dell'orchestra assicura un'esecuzione perfetta.\"\nSolleva la bacchetta con grazia, segnando l'inizio.\n\"Suona, Custode. Mostrami cosa sai fare.\""
+    Text = "\"Ehi... aspetta! Cosa sta succedendo...\"\n\"Prova generale.\"\nL'uomo ti guarda inespressivo.\n\"Usare la musica per mantenere il collegamento con il Risvegliatore è un nuovo esperimento. Garantire la qualità dell'orchestra assicura un'esecuzione perfetta.\"\nSolleva la bacchetta con eleganza, segnando l'inizio.\n\"Suona, Custode. Mostrami cosa sai fare.\""
   },
   Event_61074_Name = {
     Text = "Direttore Demoniaco"
@@ -8657,14 +11090,20 @@ Rivivendo le gioie e i dolori che un tempo condivideste insieme.]]
   Event_61075_Name = {
     Text = "Direttore Demoniaco"
   },
-  Event_65400_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_65400_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_65400_Desc = {
     Text = "Un emissario trasmise promesse di soccorso dall'esterno, riaccendendo la speranza mentre la squadra di salvataggio tentava di raggiungere la montagna."
   },
-  Event_65400_Name = {Text = "Crocevia"},
-  Event_65401_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_65400_Name = {
+    Text = "Punto di Contatto"
+  },
+  Event_65401_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_65401_Desc = {
-    Text = "Nessuno dei membri della spedizione è riuscito a uscire dalla Montagna Innevata. Di fronte al disastro, scegli sempre te stesso, e le vite della gente comune non significano nulla per te. Hai abbandonato la tua Umanità e hai raggiunto la fine in sicurezza.\nI soccorritori ti hanno guardato con emozioni contrastanti, ma tu sei rimasto impassibile e ti sei incamminato nella tempesta di neve. Forse a mezzanotte, le anime perite a causa della tua indifferenza si raduneranno attorno al tuo letto, osservandoti in silenzio."
+    Text = "Nessuno dei membri della spedizione è uscito dalla montagna innevata. Di fronte al disastro, scegli sempre te stesso, e le vite della gente comune non significano nulla per te. Hai abbandonato la tua umanità e hai raggiunto la fine in sicurezza.\nI soccorritori ti hanno guardato con emozioni contrastanti, ma tu sei rimasto impassibile e ti sei incamminato nella tormenta di neve. Forse a mezzanotte, le anime perite a causa della tua indifferenza si raduneranno attorno al tuo letto, osservandoti in silenzio."
   },
   Event_65401_Name = {
     Text = "Punto di Evacuazione Sicuro"
@@ -8690,15 +11129,21 @@ Rivivendo le gioie e i dolori che un tempo condivideste insieme.]]
   Event_65403_Desc = {
     Text = "Avanzi a fatica nella tempesta di neve, seguendo le luci tremolanti del lontano Punto di Contatto d'emergenza.\n○ Infine, dopo innumerevoli preghiere, scorgi la piccola capanna che custodisce la speranza."
   },
-  Event_65403_Name = {Text = "Crocevia"},
+  Event_65403_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_65403_Tips3 = {
     Text = "Membri della Spedizione insufficienti"
   },
-  Event_65404_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_65404_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_65404_Desc = {
     Text = "Hai ottenuto il codice del magazzino dal contatto e hai trovato scorte di inventario sufficienti per due giorni per tutti. Almeno non morirete di fame né di freddo sulla Montagna Innevata."
   },
-  Event_65404_Name = {Text = "Crocevia"},
+  Event_65404_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_65415_ChoiceDesc1 = {Text = "[Confirm]"},
   Event_65415_Desc = {
     Text = "La Montagna Innevata completò istantaneamente il suo \"pasto\": due persone scomparvero per sempre negli abissi senza fondo dei crepacci, del tutto inosservate da tutti voi."
@@ -8719,51 +11164,67 @@ Sei costretto a fermarti, piantando saldamente le gambe nella neve per evitare d
   Event_65417_ChoiceDesc1 = {
     Text = "[Silent Evaporation] Perdi 2 Membri della Spedizione"
   },
-  Event_65417_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_65417_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_65417_Desc = {
     Text = [[
 Suoni ruggenti emergono dalle viscere della Montagna Innevata, simili ai ringhi di una bestia affamata. Il terreno trema, il ghiaccio sotto la neve si incrina silenziosamente, come se la Montagna Innevata avesse spalancato le sue fauci.
 Quando i tremori infine cessano, la gente si guarda intorno confusa, e tu ti volti a controllare il gruppo.]]
   },
   Event_65417_Name = {Text = "Illusione"},
-  Event_65468_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_65468_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_65468_Desc = {
     Text = "Per garantire la mobilità della squadra, hai abbandonato coloro che lottavano per sopravvivere, lasciandoli in una capanna isolata. Potrebbe aumentare il tasso di sopravvivenza degli altri, ma non provi nulla di fronte ai loro sguardi carichi di rancore?"
   },
-  Event_65468_Name = {Text = "Crocevia"},
-  Event_65483_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_65468_Name = {
+    Text = "Punto di Contatto"
+  },
+  Event_65483_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_65483_Desc = {
     Text = [[
-Hai salvato alcune persone, ma molte altre sono rimaste sulla Montagna Innevata. Almeno hai fatto del tuo meglio.
-I soccorritori hanno detto che i tuoi sforzi sarebbero stati riconosciuti in seguito. Li hai congedati con un cenno e sei tornato nella tormenta di neve.]]
+Hai salvato alcune persone, ma molte altre sono rimaste sulla montagna innevata. Almeno hai fatto del tuo meglio.
+I soccorritori hanno detto che i tuoi sforzi sarebbero stati riconosciuti in seguito. Li hai congedati con un gesto della mano e sei tornato nella tormenta di neve.]]
   },
   Event_65483_Name = {
     Text = "Punto di Evacuazione Sicuro"
   },
-  Event_65484_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_65484_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_65484_Desc = {
-    Text = "Ti sei concentrato unicamente sulla fuga dalla Montagna Innevata, scegliendo il percorso più efficiente. Agli occhi dell'ultimo sopravvissuto, potresti essere apparso come un demone.\nI soccorritori hanno menzionato che i tuoi contributi sarebbero stati presto onorati. Li hai congedati con un gesto e sei entrato nella tempesta di neve."
+    Text = "Ti sei concentrato unicamente sulla fuga dalla montagna innevata, scegliendo il percorso più efficiente. Agli occhi dell'ultimo sopravvissuto, potresti apparire come un demone.\nI soccorritori hanno menzionato che i tuoi contributi sarebbero stati presto onorati. Li hai congedati con un gesto della mano e ti sei incamminato nella tormenta di neve."
   },
   Event_65484_Name = {
     Text = "Punto di Evacuazione Sicuro"
   },
-  Event_65485_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_65485_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_65485_Desc = {
     Text = "Sotto la tua instancabile protezione, l'intera squadra di spedizione ne è uscita illesa. Incontrarti è stata la loro più grande fortuna nella sventura; sei il loro vero salvatore.\nHai creato un miracolo nel mezzo del disastro, e presto le storie dell'eroe della Montagna Innevata si diffonderanno ovunque. I soccorritori hanno dichiarato solennemente che i tuoi straordinari contributi sarebbero stati presto onorati. Con un sorriso, hai salutato con la mano e sei tornato nella tormenta di neve."
   },
   Event_65485_Name = {
     Text = "Punto di Evacuazione Sicuro"
   },
-  Event_65486_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_65486_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_65486_Desc = {
-    Text = "Ti preoccupi davvero della vita delle persone. La maggior parte di loro è stata salvata da te, e piangevano ringraziandoti senza sosta per la tua protezione.\nI soccorritori hanno promesso solennemente che il tuo contributo eccezionale sarebbe stato presto riconosciuto. Hai sorriso, salutato con la mano e ti sei incamminato nella tempesta di neve."
+    Text = "Ti preoccupi davvero della vita delle persone. La maggior parte di loro è stata salvata da te, e ti hanno ringraziato piangendo senza sosta per la tua protezione.\nI soccorritori hanno promesso solennemente che il tuo eccezionale contributo sarebbe stato presto riconosciuto. Hai sorriso, salutato con la mano e ti sei incamminato nella tormenta di neve."
   },
   Event_65486_Name = {
     Text = "Punto di Evacuazione Sicuro"
   },
-  Event_65487_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_65487_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_65487_Desc = {
-    Text = "Hai lottato contro il disastro in continuo mutamento e hai strappato le persone dalla Soglia della Morte. Grazie ai tuoi sforzi, il tragico epilogo si è lievemente alterato.\nLa squadra di soccorso ha solennemente riconosciuto il tuo inestimabile contributo e ha annunciato che saresti stato encomiato. Hai sorriso, salutato con la mano e sei tornato nella tempesta di neve."
+    Text = "Hai lottato contro il disastro in continuo mutamento e hai strappato le persone dalle soglie della morte. Grazie ai tuoi sforzi, il tragico epilogo si è leggermente spostato.\nLa squadra di soccorso ha riconosciuto solennemente il tuo inestimabile contributo e ha annunciato che saresti stato encomiato. Hai sorriso, salutato con la mano e sei tornato nella tormenta di neve."
   },
   Event_65487_Name = {
     Text = "Punto di Evacuazione Sicuro"
@@ -8798,7 +11259,9 @@ Le mani non parlano; te lo chiedono attraverso la musica.]]
   Event_6818_Name = {
     Text = "Fantasma dell'arpa"
   },
-  Event_6819_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6819_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6819_Desc = {
     Text = "Ramona volse lo sguardo verso la fonte del suono, ma colse soltanto un Fantasma evanescente, come un grammofono che si dissolveva nel muro."
   },
@@ -8817,7 +11280,9 @@ Le mani non parlano; te lo chiedono attraverso la musica.]]
   Event_6820_Name = {
     Text = "Sussurro della Macchina da Scrivere"
   },
-  Event_6821_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6821_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6821_Desc = {
     Text = "Mentre il tuo pugno disperde il fantasma, le memorie irrompono nella tua mente, colpendo la tua anima con dolore"
   },
@@ -8834,7 +11299,9 @@ Le mani non parlano; te lo chiedono attraverso la musica.]]
   Event_6822_Name = {
     Text = "Lettera Macchiata"
   },
-  Event_6823_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6823_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6823_Desc = {
     Text = "Ti sforzi di decifrare la scrittura sfocata sul foglio. Le parole si contorcono e poi rivelano qualcosa di completamente diverso.\n\"@2Presumo tu abbia visto la notizia sul giornale.\nSì, tuo padre ti ha rimosso dalla linea di successione... Non volevamo @2\nDiavolo, diavolo...\nSmetti immediatamente di frequentare il signor Herbert, o ti taglierò i fondi...\""
   },
@@ -8856,14 +11323,18 @@ Le mani non parlano; te lo chiedono attraverso la musica.]]
   Event_6824_Name = {
     Text = "Sguardo del Guardiano"
   },
-  Event_6825_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6825_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6825_Desc = {
     Text = "Consegnalo al Custode perché se ne occupi; chissà che tipo di individuo potrebbe Risvegliare."
   },
   Event_6825_Name = {
     Text = "Nucleo d'Argento Solitario"
   },
-  Event_6826_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6826_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6826_Desc = {
     Text = "Una melodia malinconica scorre all'orecchio, colmando la mente e l'anima di angoscia e dolore. Prima ancora di rendersene conto, le lacrime hanno già riempito gli occhi di qualcuno."
   },
@@ -8897,7 +11368,9 @@ Nella melodia inquietante, motivi familiari vengono trascinati, graffiando i tuo
   Event_6828_Name = {
     Text = "Tono Proibito"
   },
-  Event_6829_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6829_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6829_Desc = {
     Text = "\"L'Investigatore William ha predisposto una consegna d'emergenza dall'Inventario; toccate la vostra spilla tre volte dopo la ricezione per conferma.\""
   },
@@ -8930,7 +11403,9 @@ Apri incontrollabilmente la valigia, e le lettere si disperdono come farfalle li
   Event_6831_Name = {
     Text = "Missiva Inattesa"
   },
-  Event_6832_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6832_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6832_Desc = {
     Text = "Lo squillo insistente ti fa accelerare il battito. Sollevi la cornetta e la posi sul tavolo. Lo squillo si interrompe bruscamente, come se qualcuno l'avesse afferrato per la gola, lasciando solo un'eco a indugiare nella tua mente."
   },
@@ -8938,7 +11413,7 @@ Apri incontrollabilmente la valigia, e le lettere si disperdono come farfalle li
     Text = "Chiamata dal Treno"
   },
   Event_6833_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+    Text = "[Prendi la foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_6833_ChoiceDesc2 = {
     Text = "[Check Film] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 2/2)"
@@ -8961,7 +11436,9 @@ Apri incontrollabilmente la valigia, e le lettere si disperdono come farfalle li
   Event_6834_Name = {
     Text = "Portatore della Chiave d'Argento"
   },
-  Event_6835_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6835_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6835_Desc = {
     Text = "Esprimi apertamente il tuo consenso ai Deliri folli, e sotto il fascino di quell'entità demente, rischi quasi di finire sulla sua tavola imbandita."
   },
@@ -8994,7 +11471,9 @@ Una strana corda lega i vostri spiriti; sembra che abbiano qualcosa da dirti.]]
   Event_6837_Name = {
     Text = "Impeto d'Ispirazione"
   },
-  Event_6838_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6838_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6838_Desc = {
     Text = "Ci sono questioni più importanti di cui occuparsi adesso. Chiudi la scatola, deciso a ignorarla, e la macchina da scrivere gradualmente tace."
   },
@@ -9016,7 +11495,9 @@ Una strana corda lega i vostri spiriti; sembra che abbiano qualcosa da dirti.]]
   Event_6839_Name = {
     Text = "Armonie Astrali"
   },
-  Event_6840_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6840_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6840_Desc = {
     Text = "Al centro del bagliore vi è una goccia di Argento solidificato, eppure la tua ragione ti dice che non sta brillando.\nIl tuo sguardo segue la fonte della luce, solo per incontrare Oscurità e trappole sconosciute..."
   },
@@ -9030,7 +11511,9 @@ Una strana corda lega i vostri spiriti; sembra che abbiano qualcosa da dirti.]]
     Text = "Lato nord, uscita nord!\nSe Ramona ha deciso così, dev'esserci una via d'uscita a settentrione."
   },
   Event_6841_Name = {Text = "Verso Nord"},
-  Event_6842_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6842_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6842_Desc = {
     Text = "Oh... l'argento immacolato, uno scherzo che la tua anima ti gioca.\nDunque, qual è la tua prossima scelta?"
   },
@@ -9134,7 +11617,9 @@ Un sospiro appena udibile offre un po' di assistenza.]]
   Event_6851_Name = {
     Text = "Miraggio della Ferrovia"
   },
-  Event_6852_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6852_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6852_Desc = {
     Text = "Sì, stai fuggendo, inseguito da qualche creatura. Il tuo istinto di sopravvivenza ti fa correre disperatamente finché non c'è più via d'uscita. Aspetta, non dovrebbero essere... i segugi infernali da cui non c'è nessuna via di fuga?"
   },
@@ -9151,7 +11636,9 @@ Un sospiro appena udibile offre un po' di assistenza.]]
   Event_6853_Name = {
     Text = "Specchio nello Specchio"
   },
-  Event_6854_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6854_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6854_Desc = {
     Text = [[
 Fissi attraverso la finestra coperta di neve la montagna innevata, molte formiche nere che inseguono una singola formica nera...
@@ -9174,14 +11661,18 @@ Questa indistinta Proiezione osserva Ramona con occhi saggi, alza la zampa bianc
   Event_6855_Name = {
     Text = "Abitante Errante"
   },
-  Event_6856_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6856_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6856_Desc = {
     Text = "Un vivace ritratto di gruppo.\nLe sculture di cera sono agghindate e sedute in bell'ordine, tutte con lo stesso sorriso esagerato.\nAppaiono armoniose quanto ciò che si potrebbe vedere in un qualsiasi manicomio.\n\nDatato: P.S. 305, @2 Rogers"
   },
   Event_6856_Name = {
     Text = "Galleria dei Ritratti"
   },
-  Event_6857_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6857_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6857_Desc = {
     Text = "\nRaccogli con cura i frammenti e li esamini da vicino. È di nuovo immobile.\n\"Attento a quelle mani maldestre, non muoverti,\" Doll ti dà un leggero colpetto sulla nuca, \"non posso fabbricarne un secondo pezzo in poco tempo.\""
   },
@@ -9189,7 +11680,9 @@ Questa indistinta Proiezione osserva Ramona con occhi saggi, alza la zampa bianc
     Text = "Spilla Inquieta"
   },
   Event_6858_ChoiceDesc1 = {Text = "[Use Key]"},
-  Event_6858_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_6858_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_6858_Desc = {
     Text = "Una porta blocca il tuo cammino. Hai provato ogni metodo, eppure resta saldamente al suo posto."
   },
@@ -9199,19 +11692,25 @@ Questa indistinta Proiezione osserva Ramona con occhi saggi, alza la zampa bianc
   Event_6858_Tips1 = {
     Text = "Devi trovare la \"Chiave arrugginita\"."
   },
-  Event_6859_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6859_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6859_Desc = {
     Text = "Ti sei vergognato della tua fretta.\nUn Custode qualificato deve essere rigoroso; non dovresti giudicare avventatamente che non siano \"Beni di pregio.\"\nCosì hai deciso di osservarli attentamente. Cinque minuti sono passati, dieci minuti sono passati...\nBene, ora puoi esprimere un giudizio—\nSono davvero cianfrusaglie."
   },
   Event_6859_Name = {
     Text = "Anima Incatenata"
   },
-  Event_6860_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6860_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6860_Desc = {
     Text = "Tu e i tuoi compagni deponete le armi.\nNon è per bontà d'animo; sapete che i loro corpi fragili non possono resistere a lungo.\nSi scopre che avevate ragione."
   },
   Event_6860_Name = {Text = "Bozzetto"},
-  Event_6861_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6861_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6861_Desc = {
     Text = [[
 
@@ -9228,7 +11727,9 @@ La voce dell'adulto era senza fiato.]]
   Event_6862_ChoiceDesc1 = {
     Text = "[Enter] Guada attraverso la nebbia per raggiungere l'altro lato."
   },
-  Event_6862_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_6862_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_6862_Desc = {
     Text = "Ecco la persona che stavi cercando. Hai completato il compito."
   },
@@ -9264,7 +11765,9 @@ Ah, a che ora hanno votato?]]
   Event_6865_Name = {
     Text = "Scommessa Senza Fine"
   },
-  Event_6866_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6866_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6866_Desc = {
     Text = "Abbassi lo sguardo, raccogliendo frammenti di gesso, ricomponendola pezzo dopo pezzo. Parte del suo corpo prende gradualmente forma sotto le tue mani."
   },
@@ -9306,7 +11809,9 @@ Scegli di andartene.]]
   Event_6869_Name = {
     Text = "Giocatore d'Azzardo Famigerato"
   },
-  Event_6870_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6870_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6870_Desc = {
     Text = [[
 "Custode."
@@ -9315,7 +11820,9 @@ La voce di Ramona ti riporta in te, ma la sensazione di cadere non si dissipa.]]
   Event_6870_Name = {
     Text = "Specchio nello Specchio"
   },
-  Event_6871_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6871_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6871_Desc = {
     Text = [[
 Si dice che le serenate siano canti nati dall'amore.
@@ -9326,7 +11833,9 @@ Forse solo lui ne conosce il motivo.]]
   Event_6871_Name = {
     Text = "Cattivo Gusto"
   },
-  Event_6872_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6872_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6872_Desc = {
     Text = "\nRifiuti di cedere alla tentazione dei loro sussurri.\nHai detto: \"Bugiardi! Siete intrappolati nella Notte Eterna più oscura. Come potreste attraversare l'universo?\"\nGli occhi risero. Innumerevoli risate confluirono in un fragore immenso, facendo tremare il tuo cuore.\nGli occhi dissero: \"Depredando altri occhi. Ogni occhio è un universo. Quando possiederai mille occhi, intraprenderai un vero viaggio attraverso il tempo e lo spazio.\""
   },
@@ -9340,56 +11849,72 @@ Forse solo lui ne conosce il motivo.]]
   Event_6873_Name = {
     Text = "Sotto lo Specchio"
   },
-  Event_6874_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6874_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6874_Desc = {
     Text = "Dopo poco, i vincoli si allentarono improvvisamente, facendoti inciampare.\nTi voltasti a guardare i fili silenziosi — \"Non disturbare le sabbie mobili\", questo detto potrebbe valere anche nel Dominio."
   },
   Event_6874_Name = {
     Text = "Intrappolato"
   },
-  Event_6875_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6875_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6875_Desc = {
     Text = "Il Fuoco della Gnosi si accende, bruciando ogni vincolo—\nAlmeno, è ciò che credi."
   },
   Event_6875_Name = {
     Text = "Intrappolato"
   },
-  Event_6876_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6876_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6876_Desc = {
     Text = "Ti liberi con tutte le tue forze. I fili strappano i tuoi vestiti, lasciando sottili tagli sulla pelle.\nSebbene la ragnatela abbia esatto il suo tributo, ti senti sollevato— sei libero."
   },
   Event_6876_Name = {
     Text = "Intrappolato"
   },
-  Event_6877_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6877_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6877_Desc = {
     Text = "La lettera prodotta dall'escrescenza della Dissoluzione ha spesso la maggior parte delle informazioni cancellate.\nNon sei riuscito a estrarne alcuna informazione utile, così hai strappato la lettera e ne hai disperso i frammenti."
   },
   Event_6877_Name = {
     Text = "Capitolo della Farfalla"
   },
-  Event_6878_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6878_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6878_Desc = {
     Text = "Anche se le parole sono state deliberatamente cancellate, riesci ancora a percepire chiaramente il valore della lettera."
   },
   Event_6878_Name = {
     Text = "Capitolo della Farfalla"
   },
-  Event_6879_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6879_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6879_Desc = {
     Text = "Meglio prevenire che curare.\nRamona si accovacciò, tornò nel corridoio e si intrufolò nella stanza successiva."
   },
   Event_6879_Name = {
     Text = "Riflesso nella Finestra"
   },
-  Event_6880_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6880_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6880_Desc = {
     Text = "Emetti uno Strido disperato.\nLo stormo di corvi, apparentemente attirato dalla tua voce, svanisce rapidamente, lasciando dietro di sé tracce oscure."
   },
   Event_6880_Name = {
     Text = "Canto dei Corvi"
   },
-  Event_6881_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6881_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6881_Desc = {
     Text = [[
 Rannicchi il tuo corpo, cercando di rimpicciolirti in un minuscolo punto nero.
@@ -9400,14 +11925,18 @@ Vedi la luce.]]
   Event_6881_Name = {
     Text = "Canto dei Corvi"
   },
-  Event_6882_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6882_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6882_Desc = {
     Text = "L'ombra scivola dolcemente tra le mie dita, lasciando dietro di sé una scia di polvere dorata."
   },
   Event_6882_Name = {
     Text = "Portatore della Chiave d'Argento"
   },
-  Event_6883_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6883_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6883_Desc = {
     Text = [[
 Ti scompigli i capelli con foga mentre immaginazioni selvagge e deliri ti attraversano la mente, con grumi neri e viscidi nascosti nel profondo.
@@ -9416,7 +11945,9 @@ Che tipo di dono riceverai se li dissezionassi?]]
   Event_6883_Name = {
     Text = "Agitazione mentale"
   },
-  Event_6884_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6884_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6884_Desc = {
     Text = "Macchie d'olio variopinte riempiono gradualmente la tua Visuale, trascinando le tue emozioni in un tripudio caotico."
   },
@@ -9428,16 +11959,20 @@ Che tipo di dono riceverai se li dissezionassi?]]
     Text = "Una sostanza argentea simile al mercurio, raffinata dalla D-melma, contenente un forte potere mentale, utilizzata per collegare più Risvegliatori nei rituali Una sostanza argentea simile al mercurio, raffinata dalla D-melma, contenente un forte potere mentale, utilizzata per collegare più Risvegliatori nei rituali."
   },
   Event_6885_Name = {Text = "Argento"},
-  Event_6886_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6886_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6886_Desc = {
     Text = [[
 Una risata sgorga dalla scatola e, dopo che il caldo bagliore svanisce, scorgi una cartolina con tre figure stilizzate: tu, Ramona dai capelli argentei e Ogier dai capelli biondi. Accanto, una riga di testo recita:
 "Grazie a tutti!"]]
   },
   Event_6886_Name = {
-    Text = "Un Dono di Gentilezza"
+    Text = "Un dono di gentilezza"
   },
-  Event_6887_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6887_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6887_Desc = {
     Text = "Il tuo corpo ha schivato lo sciame di farfalle, ma esse non hanno perso il loro bersaglio. Si sono infilate nella tua valigia, succhiando avidamente l'inchiostro dalla tua Macchina da scrivere."
   },
@@ -9471,33 +12006,43 @@ Una risata sgorga dalla scatola e, dopo che il caldo bagliore svanisce, scorgi u
   Event_6889_Name = {
     Text = "Impeto d'Ispirazione"
   },
-  Event_6890_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6890_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6890_Desc = {
     Text = "\nHai sollevato il foglio contro la luce rosso scuro, temendo di perdere un dettaglio.\nEra un referto medico, e il soggetto esaminato era Mason.\n\"Peso 40 kg, livello di ossigeno nel sangue normale, Affinità 30%, valore di Risonanza...\"\nVolevi continuare a leggere, ma la scrittura svanì gradualmente.\nPulito, come se nulla fosse mai accaduto."
   },
   Event_6890_Name = {
     Text = "Macchina da scrivere"
   },
-  Event_6891_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6891_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6891_Desc = {
     Text = "Sì, non stai fuggendo; stai inseguendo un bersaglio preciso — il \"Segugio infernale\" che sfreccia tra i vicoli umidi, angusti e innevati. Non lo dimenticherai, così come non dimenticherai il volto di colui che ti trasse dalle rovine quel giorno a Tunguska... Chi era, poi?"
   },
   Event_6891_Name = {Text = "Corri"},
-  Event_6892_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6892_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6892_Desc = {
     Text = "In questo spazio isolato da tutto il resto, puoi contare solo su te stesso."
   },
   Event_6892_Name = {
     Text = "Viandante dell'Incubo"
   },
-  Event_6893_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6893_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6893_Desc = {
     Text = "Crisi e rischio coesistono. Nel momento in cui tocchi la serratura di ferro, una melma corrosiva brucia il tuo palmo. Si spera che la reliquia dietro la porta ne valga la pena."
   },
   Event_6893_Name = {
     Text = "Dietro i Cancelli di Ferro"
   },
-  Event_6894_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6894_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6894_Desc = {
     Text = "Vagando incautamente per mondi inesplorati, la tua fragile sanità mentale non si è ancora deteriorata al punto di perdere la ragione.\nL'orrore dell'ignoto è qualcosa che comprendi nel profondo."
   },
@@ -9523,7 +12068,9 @@ Alzi lo sguardo, come un minuscolo punto che contempla le stelle.]]
   Event_6895_Name = {
     Text = "Acque del Lete"
   },
-  Event_6896_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6896_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6896_Desc = {
     Text = [[
 Tendi le orecchie, cercando la fonte del suono, tentando di cogliere il disturbatore.
@@ -9533,14 +12080,18 @@ Frustrato, sfoghi un calcio contro un muro di mattoni, facendone cadere uno che 
   Event_6896_Name = {
     Text = "Eco Perduta"
   },
-  Event_6897_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6897_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6897_Desc = {
     Text = "Dev'essere un problema di riproduzione, deve esserlo.\nCon scetticismo riporti indietro la puntina, sopportando la terribile prima metà, ma il familiare suono di bussare non arriva mai.\nDietro di te, nel vuoto, una piccola ombra sul pavimento sgattaiola via in silenzio."
   },
   Event_6897_Name = {
     Text = "Eco Perduta"
   },
-  Event_6898_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6898_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6898_Desc = {
     Text = "Non c'è nessuno intorno a te. Il Segreto del ticchettio dev'essere nascosto nel meccanismo all'interno del Fonografo.\nFidandoti del tuo Giudizio, smonti il vecchio Fonografo.\nA parte parti metalliche corrose e uno spesso strato di polvere, non trovi nulla.\nSolo una risatina sommessa si dissolve nella nebbia, lieve come un Sogno."
   },
@@ -9642,7 +12193,9 @@ Frustrato, sfoghi un calcio contro un muro di mattoni, facendone cadere uno che 
   Event_6905_Name = {
     Text = "Lacrima di Magma"
   },
-  Event_6906_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6906_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6906_Desc = {
     Text = "Rosso, appassionato, vibrante e sorprendente. Mi capita di conoscere una tale bellezza, e la incontrerai a tempo debito.\nQuindi, qual è la tua prossima scelta?"
   },
@@ -9680,28 +12233,36 @@ Forse, puoi dipanare la Gnosi e aprire un sentiero davanti a te.]]
   Event_6909_Name = {
     Text = "Fine Ultima V"
   },
-  Event_6910_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6910_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6910_Desc = {
     Text = "Non opponi resistenza, ma neppure ti abbandoni."
   },
   Event_6910_Name = {
     Text = "Ulcera Cranica"
   },
-  Event_6911_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6911_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6911_Desc = {
     Text = "Hai smesso di resistere, lasciando che la lordura divorasse il tuo corpo e il tuo spirito. Dopo un lungo dormiveglia, la luce argentea cadde nelle tue mani giunte."
   },
   Event_6911_Name = {
     Text = "Ulcera Cranica"
   },
-  Event_6912_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6912_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6912_Desc = {
     Text = "Più ti dibatti, più la lordura affonda nella tua mente. Sepolto nelle profondità di un cervello oppresso dal peccato giace un dono enigmatico."
   },
   Event_6912_Name = {
     Text = "Ulcera Cranica"
   },
-  Event_6913_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6913_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6913_Desc = {
     Text = "Quando la rete si frantuma, qualcosa lampeggia nella tua mente: sembrano i volti sorridenti di alcuni fanciulli."
   },
@@ -9732,12 +12293,16 @@ Forse, puoi dipanare la Gnosi e aprire un sentiero davanti a te.]]
   Event_6916_ChoiceDesc1 = {
     Text = "[Enter] Guada attraverso la nebbia per raggiungere l'altro lato."
   },
-  Event_6916_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_6916_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_6916_Desc = {
     Text = "Un tunnel nascosto appare sulla strada davanti a te, avvolto da una nebbia nera. La sua destinazione è sconosciuta."
   },
   Event_6916_Name = {Text = "Tunnel"},
-  Event_6917_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6917_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6917_Desc = {
     Text = [[
 Decidi di porre fine alla sua sofferenza, allungando la mano per afferrare il suo corpo morbido, stringendo... stringendo...
@@ -9746,14 +12311,18 @@ Si dibatte disperatamente nel tuo palmo, esplodendo infine in un caldo schizzo d
   Event_6917_Name = {
     Text = "Lacrima di Magma"
   },
-  Event_6918_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6918_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6918_Desc = {
     Text = "Non preoccuparti, questi sono solo frammenti delle memorie altrui nella Dimensione. Tu hai un'ombra. Ma la persona nell'ombra è davvero ancora te?"
   },
   Event_6918_Name = {
     Text = "Frammento di Memoria: Birra"
   },
-  Event_6919_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6919_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6919_Desc = {
     Text = [[
 Allontani con forza il becco del corvo che si strappa le Piume, ma quello si contorce di nuovo implacabile, la sua forza fa Scricchiolare le tue ossa.
@@ -9763,7 +12332,9 @@ Proprio mentre tiri un sospiro di sollievo, il collo mezzo spennato del corvo sc
   Event_6919_Name = {
     Text = "Lacrima di Magma"
   },
-  Event_6920_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6920_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6920_Desc = {
     Text = "Hai ignorato con freddezza quegli squilli disperati.\nAnche se il secondo dopo saresti stato scaraventato nel mondo primitivo, anche se tu e la tua grande missione sareste stati sepolti insieme.\nUna chiamata a cui non si deve rispondere semplicemente non può ricevere risposta.\nComprendi bene questa semplice verità."
   },
@@ -9782,7 +12353,9 @@ Proprio mentre tiri un sospiro di sollievo, il collo mezzo spennato del corvo sc
   Event_6921_Name = {
     Text = "Ciò che Non Dovresti Cercare"
   },
-  Event_6922_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6922_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6922_Desc = {
     Text = "Una scelta sicura."
   },
@@ -9803,16 +12376,20 @@ Ma ne senti chiaramente il gracchiare. Una forza invisibile osserva dalle ombre,
   Event_6923_Name = {
     Text = "Corvo della Lanterna"
   },
-  Event_6924_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6924_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6924_Desc = {
     Text = "Non temere la lordura; ne guadagni più di quanto perdi."
   },
   Event_6924_Name = {
     Text = "Sottovento del Pagliaio"
   },
-  Event_6925_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6925_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6925_Desc = {
-    Text = "La tempesta della Gnosi circonda Tulu. Scambi uno sguardo con lui e vi addentrate nell'Oscurità uno dopo l'altro."
+    Text = "La tempesta di Gnosi avvolge Tulu. Scambiate uno sguardo e ti addentri nell'Oscurità subito dopo di lui."
   },
   Event_6925_Name = {
     Text = "Promessa dell'Emissario"
@@ -9820,15 +12397,17 @@ Ma ne senti chiaramente il gracchiare. Una forza invisibile osserva dalle ombre,
   Event_6926_ChoiceDesc1 = {
     Text = "[Enter] Guada attraverso la nebbia per raggiungere l'altro lato."
   },
-  Event_6926_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_6926_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_6926_Desc = {
     Text = "Sprofondi nell'Oscurità.\nAl margine del tuo campo visivo, un filo di luce filtra attraverso una fessura simile a un buco della serratura.\nLa Chiave d'Argento emette un debole bagliore, guidandoti nel Passaggio Segreto."
   },
   Event_6926_Name = {
-    Text = "Passaggio a Senso Unico"
+    Text = "Sentiero a Senso Unico"
   },
   Event_6927_ChoiceDesc1 = {
-    Text = "[Infect \"(Skill.Arg1)\", acquire Relic: \"(RelicConfig.Arg2)\"]"
+    Text = "[Infetta \"(Skill.Arg1),\" ottieni la Reliquia: \"(RelicConfig.Arg2)\"]"
   },
   Event_6927_ChoiceDesc2 = {
     Text = "[Choose 1 out of 3 Command Cards to gain the Orison: \"(EnchantConfig.Arg1)\"]"
@@ -9868,7 +12447,9 @@ Le labbra della statua di gesso dimezzata si mossero, e una voce delicata, morbi
   Event_6929_Name = {
     Text = "Lettera di soccorso"
   },
-  Event_6930_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6930_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6930_Desc = {
     Text = "\"Calmati,\" Ramona ti dà un colpetto sulla testa, \"sono solo frammenti del passato. Non so chi li abbia lasciati in questo passaggio dimensionale.\"\nIn effetti, c'è un profumo nostalgico."
   },
@@ -9905,28 +12486,36 @@ Le labbra della statua di gesso dimezzata si mossero, e una voce delicata, morbi
   Event_6932_Name = {
     Text = "Evento 204 (In sviluppo)"
   },
-  Event_6933_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6933_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6933_Desc = {
     Text = "La luna solitaria pende alta nel cielo, eppure puoi udire chiaramente la sua preghiera — una strana cantilena simile ai sussurri della corruzione.\nLa preghiera cessa, e mentre stai per andartene, un fantasma bianco appare alle tue spalle.\n\"Coloro che trasgrediscono il fato e la preghiera, tanto le benedizioni quanto la punizione giungeranno come promesso.\""
   },
   Event_6933_Name = {
     Text = "Frammento di Luna d'Argento"
   },
-  Event_6934_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6934_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6934_Desc = {
     Text = "Un nitido suono di frantumi giunge da dietro. Ti fermi un istante, perso nei pensieri, poi ti volti dall'altra parte."
   },
   Event_6934_Name = {
     Text = "Frammento di Luna d'Argento"
   },
-  Event_6935_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6935_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6935_Desc = {
     Text = "Un pugno di luce lunare, raccolto nel palmo, fu cosparso sulla Tavoletta di pietra.\nQualcuno fu sepolto sotto uno spesso strato di fango, e gli astanti dichiararono che si trattava di una morte naturale, asserendo che avrebbe riposato in pace sottoterra.\nTuttavia, il fango che ricopriva il sepolto prese a ribollire, e tra le urla, una luna floscia ne strisciò fuori."
   },
   Event_6935_Name = {
     Text = "Frammento di Luna d'Argento"
   },
-  Event_6936_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6936_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6936_Desc = {
     Text = [[
 Nient'altro che un essere vivente che lotta per sopravvivere, in cerca di un pezzo di legno alla deriva su cui riposare...
@@ -9935,7 +12524,9 @@ Sospiri, lasciando che la melma nera fluisca dalla coda della Farfalla.]]
   Event_6936_Name = {
     Text = "Ciò che Non Dovrebbe Esistere"
   },
-  Event_6937_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6937_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6937_Desc = {
     Text = "Questa è una trappola premeditata, e sei ben consapevole del suo pericolo.\nRispetto ai gioielli, tu stessa— sei chiaramente la gemma più preziosa."
   },
@@ -9951,14 +12542,18 @@ Sospiri, lasciando che la melma nera fluisca dalla coda della Farfalla.]]
   Event_6938_Name = {
     Text = "Punto di Estrazione"
   },
-  Event_6939_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6939_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6939_Desc = {
     Text = "Hai accettato l'incarico, ma ti sei imbattuto in un piccolo problema.\n\"Che aspetto ha quella Scultura di Cera?\"\n\"È un busto di me, ovviamente mi somiglia in tutto e per tutto.\"\n\"Ma...\"\n\"Il tuo volto è ormai completamente marcito da tempo. Non lo sapevi?\""
   },
   Event_6939_Name = {
     Text = "La Mia Metà"
   },
-  Event_6940_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6940_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6940_Desc = {
     Text = "Stringi forte la mano del tuo compagno. Ramona ti lancia uno sguardo perplesso, ma alla fine accetta la tua scortesia."
   },
@@ -10014,7 +12609,9 @@ Sospiri, lasciando che la melma nera fluisca dalla coda della Farfalla.]]
   Event_6944_Name = {
     Text = "Spiritello notturno"
   },
-  Event_6945_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6945_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6945_Desc = {
     Text = "I Risvegliati attendono il tuo comando; non hai tempo per nient'altro."
   },
@@ -10033,7 +12630,9 @@ Sospiri, lasciando che la melma nera fluisca dalla coda della Farfalla.]]
   Event_6946_Name = {
     Text = "Innocenza Registrata"
   },
-  Event_6947_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6947_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6947_Desc = {
     Text = "È solo il suono del vento che scuote le Serrature di ferro, nulla di cui preoccuparsi. Ignoralo."
   },
@@ -10081,14 +12680,18 @@ Inghiotti le tue domande mentre lei si porta la mano al cuore e inizia a raccont
   Event_6950_Name = {
     Text = "Vita Imprigionata"
   },
-  Event_6951_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6951_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6951_Desc = {
     Text = "Getti la carta e i trucioli di legno tra le fiamme. Il fuoco li divora avidamente e lascia sfuggire un rutto soddisfatto. È pronto per la Distruzione, ma non prima di concederti una Benedizione."
   },
   Event_6951_Name = {
     Text = "Fuoco Pallido"
   },
-  Event_6952_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6952_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6952_Desc = {
     Text = "Avete spento senza pietà l'ultima brace dell'odio, e il Risentimento e la riluttanza che aleggiavano intorno sembrarono placarsi."
   },
@@ -10116,21 +12719,27 @@ Inghiotti le tue domande mentre lei si porta la mano al cuore e inizia a raccont
   Event_6954_Name = {
     Text = "Compagno di viaggio insolito VI"
   },
-  Event_6955_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6955_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6955_Desc = {
     Text = "Dipanare gli accumuli, Passo dopo Passo, è il tuo forte.\nUn lampo di Ispirazione ti schiarisce la mente, permettendoti di vedere la realtà davanti a te—\nNon importa chi tiri i fili, fuggi e sopravvivi."
   },
   Event_6955_Name = {
     Text = "Impeto d'Ispirazione"
   },
-  Event_6956_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6956_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6956_Desc = {
     Text = "Una farfalla si frantuma nel tuo palmo, come un soffitto di vetro che improvvisamente va in pezzi, frammenti che cadono, cadono, cadono a terra—"
   },
   Event_6956_Name = {
     Text = "Miraggio della Ferrovia"
   },
-  Event_6957_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6957_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6957_Desc = {
     Text = "Vedendo Ramona riluttante ad avvicinarsi, il gatto scosse la testa e si dissolse in un'Ombra."
   },
@@ -10172,7 +12781,9 @@ La corrente le solleva la gonna verso l'alto, ma lei affonda, come un fiore mai 
   Event_6960_Name = {
     Text = "Punto di Estrazione"
   },
-  Event_6961_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6961_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6961_Desc = {
     Text = "Non cedere alla tentazione del nemico; potrebbe essere una trappola."
   },
@@ -10189,28 +12800,36 @@ La corrente le solleva la gonna verso l'alto, ma lei affonda, come un fiore mai 
   Event_6962_Name = {
     Text = "Fine Ultima III"
   },
-  Event_6963_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6963_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6963_Desc = {
     Text = "\"Maledizione, maledizione!\" Come se avessi premuto un interruttore, il gatto nero diventa improvvisamente feroce, mordendo il tuo braccio. Per fortuna schivi appena in tempo, perdendo solo un pezzo della manica. Il gatto nero schizza verso l'angolo della strada e scompare nella fogna."
   },
   Event_6963_Name = {
     Text = "Spiritello notturno"
   },
-  Event_6964_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6964_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6964_Desc = {
     Text = "Avvolto dai pensieri tumultuosi nella tua mente, spingi la porta e ti incammini su un sentiero senza ritorno.\nLa luce bianca ardente oltre la soglia è salvezza o distruzione?"
   },
   Event_6964_Name = {
     Text = "Oltre il portale"
   },
-  Event_6965_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6965_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6965_Desc = {
     Text = "Avanzi con cautela per ispezionare, e la melma che ricopre il tavolo si spacca improvvisamente, rivelando ciò che si cela sotto."
   },
   Event_6965_Name = {
     Text = "Oltre il portale"
   },
-  Event_6966_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6966_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6966_Desc = {
     Text = [[
 Inghiotti i tuoi dubbi, concentrati sul nemico.
@@ -10246,7 +12865,9 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
   Event_6969_Name = {
     Text = "Sepolto nel Profondo"
   },
-  Event_6970_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6970_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6970_Desc = {
     Text = "In cima al foglio è stampato con cura \"Mérimée\", non c'è mai stato alcun Mason.\nL'eccessiva Diffidenza non è un buon segno, Custode."
   },
@@ -10262,7 +12883,9 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
   Event_6971_Name = {
     Text = "Sepolto nel Profondo"
   },
-  Event_6972_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6972_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6972_Desc = {
     Text = "Gli uccelli seguono le proprie regole. Non agiscono secondo la tua volontà, né hai il diritto di interferire con le leggi della natura."
   },
@@ -10278,14 +12901,18 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
   Event_6973_Name = {
     Text = "Mare Sommerso"
   },
-  Event_6974_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6974_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6974_Desc = {
     Text = "\"Conducente! Siamo sotto attacco!...Bzzz...\"\nSembra essere una chiamata dal conducente. Stavi per riagganciare.\n\"Ripeto, qui Squadra Operativa 4 di Mythag. Stavamo scortando ostaggi liberati sull'espresso notturno verso nord quando siamo stati... Ah!\"\nLa voce al telefono si trasforma in un sussurro rauco, mescolato a urla sinistre.\n\"Il rito è completo. Agnello smarrito, possa questo sacro bagno purificare la tua anima...\""
   },
   Event_6974_Name = {
     Text = "Chiamata dal Treno"
   },
-  Event_6975_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6975_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6975_Desc = {
     Text = "Raccogliere Argenti è anch'esso uno dei compiti dei Custodi.\nLe anime che vagano nei cristalli bianco puro, in futuro, torneranno al mondo con un aspetto del tutto nuovo."
   },
@@ -10314,42 +12941,54 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
   Event_6977_Name = {
     Text = "Fantasmi Mnemonici"
   },
-  Event_6978_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6978_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6978_Desc = {
     Text = "Ignora le distrazioni e concentrati sul presente.\nHai cose più importanti da fare."
   },
   Event_6978_Name = {
     Text = "La Mia Metà"
   },
-  Event_6979_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6979_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6979_Desc = {
     Text = "Una reliquia perduta, un cimelio inestimabile, un dispositivo che esaudisce desideri...\nForse solo i tesori segreti possono essere così seducenti."
   },
   Event_6979_Name = {
     Text = "Input Enigmatico"
   },
-  Event_6980_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6980_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6980_Desc = {
-    Text = "『Sei la 'madre' di Lily, eppure la usi solo come strumento per la ricerca e la battaglia, 』 rispondi. 『Una figlia può obbedire alla madre, ma tu non dovresti essere la 'madre' di Lily.』"
+    Text = "'Sei la 'madre' di Lily, eppure la usi solo come strumento per la ricerca e la battaglia, ' rispondi. 'Una figlia può obbedire alla madre, ma tu non dovresti essere la 'madre' di Lily.'"
   },
   Event_6980_Name = {
     Text = "La Sua Scelta"
   },
-  Event_69813_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_69813_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_69813_Desc = {
     Text = "La Chiave d'argento emette un Bagliore; le braccia sembrano intimidite da una qualche forza, ritirandosi nella pozza per poi scomparire."
   },
   Event_69813_Name = {
     Text = "Pozza di Sangue Corrotto"
   },
-  Event_69814_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_69814_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_69814_Desc = {
     Text = "Più sprofondi, più odi i sussurri caotici della Volontà suprema nella tua mente. Chiudi gli occhi, invocando l'Autorità dentro di te.\nAll'improvviso, tutti i suoni e le sensazioni estranee svaniscono. Ti trovi dietro la Porta, i Tentacoli rosso sangue accanto a te sono scomparsi senza lasciare traccia, come se non fossero mai esistiti.\nTi senti rinvigorito. Comprendi il prezzo che hai pagato, ma è insignificante— affronterai quell'esistenza suprema in una forma più Forte."
   },
   Event_69814_Name = {
     Text = "Pozza di Sangue Corrotto"
   },
-  Event_69815_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_69815_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_69815_Desc = {
     Text = "Il Risvegliatore plasmato dai tuoi ricordi ha agito senza un attimo di esitazione, trascinandoti fuori dalla pozza intrisa di sangue. Il tuo braccio lacerato è stato riconnesso mentre l'acqua fangosa schizzava, innumerevoli creature indistinguibili che si contorcevano nell'acqua. La Reliquia e il Distruttore originali bramavano disperatamente di divorare."
   },
@@ -10399,7 +13038,9 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
   Event_6983_Name = {
     Text = "Coro dei Corvi"
   },
-  Event_6984_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6984_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6984_Desc = {
     Text = "Il potere della retrospezione non riesce a trovare un'altra Giunzione per te nel breve termine, ma almeno provi un Sollievo temporaneo."
   },
@@ -10416,11 +13057,15 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
     Text = "La superficie del mare è scomparsa dall'oblò.\nIl vetro riflette il tuo volto pallido, mentre nella tua pupilla, \"tu\" fissi l'oblò.\nRealtà e Dominio si sovrappongono e si intrecciano, distorcendosi infine in un'intricata spirale."
   },
   Event_6985_Name = {Text = "Abisso"},
-  Event_6986_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6986_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6986_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_6986_Name = {Text = "Crocevia"},
+  Event_6986_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_6987_ChoiceDesc1 = {Text = "[Agree]"},
   Event_6987_ChoiceDesc2 = {Text = "[Disagree]"},
   Event_6987_ChoiceDesc3 = {
@@ -10454,7 +13099,9 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
   Event_6989_Name = {
     Text = "Spazio Fantasma"
   },
-  Event_6990_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6990_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6990_Desc = {
     Text = "\"Ho così tanto dolore... Sorella Sasha...\"\nLanci un'occhiata a Sarah. Lei sta — nervosamente — facendo scudo a due dei fanciulli, fingendo di non sentire nulla.\nLa voce svanisce gradualmente."
   },
@@ -10470,7 +13117,9 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
   Event_6991_Name = {
     Text = "Fine Ultima IV"
   },
-  Event_6992_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6992_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6992_Desc = {
     Text = "Una parte del dolore sta evaporando, eppure le lacrime continuano a scorrere senza fine verso il passato mistico."
   },
@@ -10492,7 +13141,9 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
   Event_6993_Name = {
     Text = "Bruto del Sentiero Stretto"
   },
-  Event_6994_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_6994_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_6994_Desc = {
     Text = "Una parte della rabbia ribolle, ma le lacrime continuano a scorrere verso un passato ignoto."
   },
@@ -10595,28 +13246,36 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
   Event_7001_Name = {
     Text = "Corvo Solitario"
   },
-  Event_7002_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7002_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7002_Desc = {
     Text = "La paura talvolta non nasce da qualcosa di tangibile.\nIl \"Segugio infernale\" lascia dietro di sé gocce rosse ovunque passi, riflettendo la tua sagoma."
   },
   Event_7002_Name = {
     Text = "Riflesso Informe"
   },
-  Event_7003_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7003_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7003_Desc = {
     Text = "Con un debole ronzio, odi il sussurro della donna.\nTra le lacrime, racconta incessantemente la sua storia.\nPassa un'ora, poi un giorno... finché hai da tempo dimenticato perché fosse triste.\nInfine, riattacca allegramente e promette di inviarti un regalo.\nLo accetti. Dopotutto, i regali fanno sempre piacere."
   },
   Event_7003_Name = {
     Text = "Rispondi alla Chiamata"
   },
-  Event_7004_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7004_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7004_Desc = {
     Text = "Sotto gli sguardi perplessi dei tuoi compagni, abbassi il capo, pieghi un ginocchio a terra e posi il pugno destro sulla fronte.\nPerfetto, questo coprirà completamente il tuo volto."
   },
   Event_7004_Name = {
     Text = "Travestimento perfetto"
   },
-  Event_7005_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7005_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7005_Desc = {
     Text = "\n\"Mi hai drappeggiato il velo addosso.\"\nLa Scultura di Cera ti sorride serenamente.\n\"Ti offro La Verità come ricompensa per il tuo duro lavoro.\"\nDal suo ventre cola incessantemente un liquido nero, che ti avvolge strettamente.\nIl mondo è nero pece, eppure immensamente caldo.\nTi rannicchi e sbadigli, entrando nel mondo dei sogni per la @1ª volta..."
   },
@@ -10655,21 +13314,27 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
     Text = "È un Miraggio nel Dominio? O un altro Ricordo da cui non si può sfuggire?\nTi strofini gli occhi. Un Fantasma si avvicina — è il mercato brulicante, il Museo delle Cere perduto nella Dissoluzione, l'asilo del villaggio innevato, o la sfocata Jakutsk?"
   },
   Event_7008_Name = {Text = "Miraggio"},
-  Event_7009_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7009_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7009_Desc = {
     Text = "Come scottato dall'acqua bollente, istintivamente ti copri le orecchie, bloccando la musica malevola."
   },
   Event_7009_Name = {
     Text = "Tono Proibito"
   },
-  Event_7010_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7010_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7010_Desc = {
     Text = "Un luminoso accordo maggiore dissipa la tensione e la paura. Sei appassionato, radioso, esuberante. Avanzi a grandi passi, lasciando Ramona molto indietro—\"Custode?! Non camminare così veloce!\""
   },
   Event_7010_Name = {
     Text = "Eco Senza Nome"
   },
-  Event_7011_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7011_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7011_Desc = {
     Text = "\n\"Fermo lì!!! Persino il mostro in dissoluzione che striscia sul ventre conosce i propri arti meglio di te!\"\nLascia andare il pubblico...\nLo implori nel tuo cuore"
   },
@@ -10681,14 +13346,18 @@ Lascia che le farfalle indugiino dentro il tuo corpo, anche se le loro ali ti la
     Text = "Questo è soltanto un Dominio.\nCiò che desideri proteggere e da cui cerchi di fuggire è una realtà unica."
   },
   Event_7012_Name = {Text = "Abisso"},
-  Event_7013_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7013_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7013_Desc = {
     Text = "\n\"Tu sei il più detestabile.\"\nStrappi il manoscritto in frammenti, disperdendoli nel vento, frantumandoli in diversi grappoli di petali volanti.\nIl Poeta alza lo sguardo verso i caratteri che turbinano nel vento, un'espressione di ossessione che si increspa agli angoli della bocca.\n\"Bellissimo...\""
   },
   Event_7013_Name = {
     Text = "Bruto del Sentiero Stretto"
   },
-  Event_7014_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7014_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7014_Desc = {
     Text = "\nHai strappato il manifesto e sul retro hai trovato delle spese frettolosamente annotate relative al museo delle cere.\nChi le aveva scritte non aveva evidentemente né pazienza né talento per l'aritmetica, e quei conti non tornavano in alcun modo.\nLe hai scorte brevemente, e la voce di spesa più consistente sembrava essere \"Manutenzione e Pulizia delle Sculture in Cera\".\nLe spese per il personale erano pietosamente basse, e l'esborso più recente riguardava 12 fruste di crine di cavallo a circa 20 Fang ciascuna.\nC'era anche una spesa particolare— \"Il Loro Cibo\".\nChi sono \"loro\"?"
   },
@@ -10742,14 +13411,18 @@ Con domande nella mente, ti addentri in una tempesta di farfalle.]]
   Event_7018_Name = {
     Text = "Voci dall'Oltre"
   },
-  Event_7019_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7019_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7019_Desc = {
     Text = "\"Non preoccuparti, ho solo dato un po' di punizione all'ospite avido. Non ci posso fare nulla—non mi piace la birra~\""
   },
   Event_7019_Name = {
     Text = "Frammento di Memoria: Birra"
   },
-  Event_7020_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7020_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7020_Desc = {
     Text = "\"Smetti di cantare—\"\nAvverti il cantante stonato, rifiutandoti di lasciargli torturare oltre le tue orecchie."
   },
@@ -10774,7 +13447,9 @@ Con domande nella mente, ti addentri in una tempesta di farfalle.]]
   Event_7022_Name = {
     Text = "Idromele al Miele"
   },
-  Event_7023_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7023_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7023_Desc = {
     Text = "Hai provato a esaminare questa porta. Quando l'hai toccata, la porta è svanita e hai udito qualcosa aprirsi in lontananza."
   },
@@ -10793,7 +13468,9 @@ Con domande nella mente, ti addentri in una tempesta di farfalle.]]
   Event_7024_Name = {
     Text = "Impronta del Colosso"
   },
-  Event_7025_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7025_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7025_Desc = {
     Text = "I soggetti del test Psyche Deepdive vi hanno sfinito, e persino un breve istante di tregua sembra pioggia nel deserto."
   },
@@ -10855,7 +13532,9 @@ Con domande nella mente, ti addentri in una tempesta di farfalle.]]
   Event_7030_Name = {
     Text = "Punto di Estrazione"
   },
-  Event_7031_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7031_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7031_Desc = {
     Text = "Aspettiamo che emergano dalle ombre."
   },
@@ -10879,26 +13558,34 @@ Volano di nuovo sull'albero maestro, fissandoti con sguardi intensi.]]
   Event_7033_ChoiceDesc1 = {
     Text = "[Enter Cave]"
   },
-  Event_7033_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7033_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7033_Desc = {
     Text = "\"Cough, cough, cough...\"\nUna voce così familiare... La riconosco, squeak!\nGli umani fanno questo suono quando sono malati o in punto di morte!\nPresto, andiamo a vedere, squeak!"
   },
   Event_7033_Name = {
     Text = "Profondità della caverna"
   },
-  Event_7034_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7034_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7034_Desc = {
     Text = "Hai studiato tutto ciò che riguarda gli Argenti, incluso come valutarne il grado.\nChiaramente, questi Argenti non soddisfano i requisiti minimi per la raffinazione.\nDevi abbandonarli, insieme alle Anime frammentate che potrebbero essere intrappolate.\nImparare a lasciar andare è una lezione essenziale per un Custode."
   },
   Event_7034_Name = {
     Text = "Anima Incatenata"
   },
-  Event_7035_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7035_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7035_Desc = {
     Text = "Questo è un Passaggio Unidirezionale; non puoi tornare all'ingresso attraverso di esso."
   },
   Event_7035_Name = {Text = "Passaggio"},
-  Event_7036_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7036_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7036_Desc = {
     Text = "Prima finisce, prima potremo riposare. Gli Investigatori Mythag non temono il pericolo."
   },
@@ -10929,28 +13616,36 @@ Volano di nuovo sull'albero maestro, fissandoti con sguardi intensi.]]
   Event_7038_Name = {
     Text = "Fine Ultima VI"
   },
-  Event_7039_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7039_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7039_Desc = {
     Text = "Spero che tu possa avere sempre questo genere di sicurezza."
   },
   Event_7039_Name = {
     Text = "Riflesso Informe"
   },
-  Event_7040_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7040_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7040_Desc = {
     Text = "Prendi questo piccolo, morbido orecchio.\nÈ avvolto in cera appiccicosa, adagiato silenziosamente al centro del tuo palmo.\nUn forte senso di responsabilità sgorga dentro di te.\nPrimo, il bar è fuori discussione; la musica lì è troppo chiassosa.\nSecondo, anche il Wellington Garden Theatre è da escludere; la sua orchestra è ormai superata da tempo.\nE allora...\nTu e i tuoi compagni accettate di buon grado il fatto di avere un nuovo piccolo animale da compagnia."
   },
   Event_7040_Name = {
     Text = "Ascolta attentamente"
   },
-  Event_7041_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7041_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7041_Desc = {
     Text = "\"Il Professor Alistair è la pietra angolare di Mythag. Senza di lui, tutto cesserà di funzionare.\"\nRicordi vagamente Czort che diceva questo durante una lezione sonnolenta, battendo sulla lavagna con un'espressione severa.\nSe questa pietra angolare dovesse sgretolarsi, come faresti a farcela? Una paura profonda ti avvolge.\n\"Dove stai andando?\" La voce di Ramona ti riporta alla realtà.\nEra il passato o il futuro, reale o immaginario, o un sogno da un'altra dimensione? Non riesci a distinguerlo.\nNella tua mano appare un \"Dono\"."
   },
   Event_7041_Name = {
     Text = "Ululato del Caos"
   },
-  Event_7042_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7042_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7042_Desc = {
     Text = "\"Questa sedia a rotelle è il mio secondo paio di gambe; probabilmente non me ne separerò mai in questa vita,\" disse il Professor Alistair con un sorriso amaro, \"ma la cosa sfortunata è che mi ha reso molto più basso.\"\n\nQuindi, questo non può essere il vero Professor Alistair."
   },
@@ -10972,21 +13667,27 @@ Volano di nuovo sull'albero maestro, fissandoti con sguardi intensi.]]
   Event_7043_Name = {
     Text = "Frammento di Ricordi: Whiskey"
   },
-  Event_7044_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7044_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7044_Desc = {
     Text = "Afferri i Tentacoli del Risvegliatore; lui si volta a guardarti, i suoi occhi balenano di una luce oscura.\nNon dice nulla, ma comprendi il messaggio celato—\n\"Stai oltrepassando i limiti.\""
   },
   Event_7044_Name = {
     Text = "L'Effetto Farfalla"
   },
-  Event_7045_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7045_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7045_Desc = {
     Text = "Il telegrafo è completamente rotto. Puoi immaginare la disperazione del suo proprietario durante la tempesta... proprio come ti senti adesso."
   },
   Event_7045_Name = {
     Text = "Eredità Antica"
   },
-  Event_7046_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7046_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7046_Desc = {
     Text = "Nome: Leigh\nEtà: 20\nComplicazioni: Sete di Sangue accompagnata da grave Isteria\nIperplasia: Tentacoli rosso intenso @2 apparato boccale\nInnesti: Organi e tessuti da consanguinei diretti @3\nMotivo del trasferimento: Nessun motivo particolare. Semplicemente non mi piace.\n(Il resto è cancellato)"
   },
@@ -11029,7 +13730,9 @@ Volano di nuovo sull'albero maestro, fissandoti con sguardi intensi.]]
   Event_7049_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_7049_Name = {Text = "Crocevia"},
+  Event_7049_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_7050_ChoiceDesc1 = {
     Text = "[Handle Carefully] Aumenta gli HP massimi di Arg1"
   },
@@ -11065,7 +13768,9 @@ Volano di nuovo sull'albero maestro, fissandoti con sguardi intensi.]]
     Text = "Una sostanza argentea simile al mercurio, raffinata dalla D-melma, contenente un forte potere mentale, utilizzata per collegare più Risvegliatori nei rituali Una sostanza argentea simile al mercurio, raffinata dalla D-melma, contenente un forte potere mentale, utilizzata per collegare più Risvegliatori nei rituali."
   },
   Event_7053_Name = {Text = "Argento"},
-  Event_7054_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7054_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7054_Desc = {
     Text = [[
 Ti incammini verso un nuovo bivio.
@@ -11075,45 +13780,59 @@ Nulla sembra nuovo.]]
   Event_7054_Name = {
     Text = "Labirinto di Occhi"
   },
-  Event_7055_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7055_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7055_Desc = {
     Text = "Sembra un'Ombra distorta, rifratta dalla luce."
   },
   Event_7055_Name = {
     Text = "Relitti nel Barile"
   },
-  Event_7056_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7056_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7056_Desc = {
     Text = "Ti volti e vedi un paio solitario di scarpe di cuoio.\n\"Mi scusi, non ho cattive intenzioni.\"\n\"Se trova il mio corpo, gli dica che il suo più fedele compagno di cammino lo attende nella Vetrina 45, Sala Espositiva 1.\"\n\"— Ricordi, quelle di vacchetta, non quelle di capretto.\""
   },
   Event_7056_Name = {Text = "Oxford"},
-  Event_7057_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7057_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7057_Desc = {
     Text = "Dev'essere l'ex allievo — gli apri le braccia, ma ciò che segue è un dolore gelido che penetra fino alle ossa.\nQuando il dolore svanisce, i tuoi arti diventano straordinariamente forti, più forti che mai."
   },
   Event_7057_Name = {
     Text = "Portatore della Chiave d'Argento"
   },
-  Event_7058_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7058_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7058_Desc = {
     Text = "La nebbia davanti a te sembra diradarsi.\n\nSenti la tua Visuale farsi più nitida per la prossima mossa."
   },
   Event_7058_Name = {
     Text = "Prova Demoniaca"
   },
-  Event_7059_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7059_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7059_Desc = {
     Text = "Il Fantasma si avvicina, le Memorie riaffiorano e la lucidità colpisce."
   },
   Event_7059_Name = {Text = "Miraggio"},
-  Event_7060_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7060_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7060_Desc = {
     Text = "Il suo subconscio continua ad alterare qualcosa nell'invisibile."
   },
   Event_7060_Name = {
     Text = "Sguardo Divino"
   },
-  Event_7061_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7061_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7061_Desc = {
     Text = "Nel pieno di una crisi, non è il momento di raccogliere Nuclei d'Argento."
   },
@@ -11129,7 +13848,9 @@ Nulla sembra nuovo.]]
   Event_7062_Name = {
     Text = "Figura Avvolta nella Nebbia"
   },
-  Event_7063_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7063_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7063_Desc = {
     Text = "Quando il blocco di gesso si frantumò al suolo, il suo corpo si spezzò. Ululati riluttanti invasero la tua mente, ma fortunatamente ti ritraesti in tempo."
   },
@@ -11158,7 +13879,7 @@ Nulla sembra nuovo.]]
     Text = "[They're Searching for Something] Duplica una Carta, ma sviluppa il Sintomo [(Skill.Arg1)]."
   },
   Event_7065_Desc = {
-    Text = "Perché i Devoti del Portatore di Luce sono comparsi a Rye? Ci sono troppi misteri qui.\nIl Segugio infernale Cerberus, Francis, la direttrice del Sanatorio di Rye, l'Associazione degli Scultori, la Chiesa dei Portatori di Luce...\nDeve esserci un'origine che li ha condotti tutti in questa desolata cittadina.\nLa macchina da scrivere sputa improvvisamente inchiostro nero, come a esortarti a digitare qualcosa."
+    Text = "Perché i Fedeli della luce del tempio sono apparsi a Rye? Ci sono troppi misteri qui.\nIl Segugio infernale Cerbero, Francis, il direttore del Sanatorio di Rye, l'Associazione degli Scultori, la Chiesa dei Portatori di Luce...\nCi deve essere un'origine che li ha portati tutti in questa città desolata.\nLa macchina da scrivere sputa improvvisamente inchiostro nero, come se ti stesse incitando a digitare qualcosa."
   },
   Event_7065_Name = {
     Text = "Input Enigmatico"
@@ -11176,7 +13897,7 @@ Nulla sembra nuovo.]]
     Text = "Fine Ultima V"
   },
   Event_7067_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+    Text = "[Prendi la foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_7067_ChoiceDesc2 = {
     Text = "[Check Film] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 1/2)"
@@ -11199,21 +13920,27 @@ Nulla sembra nuovo.]]
   Event_7068_Name = {
     Text = "Travestimento perfetto"
   },
-  Event_7069_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7069_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7069_Desc = {
     Text = "\"Bene, bene!\" La voce traboccava di gioia. \"Finalmente sei diventata come me, Sorella Sasha!\""
   },
   Event_7069_Name = {
     Text = "\"Sorella Sasha\""
   },
-  Event_7070_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7070_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7070_Desc = {
     Text = "Forse qualcuno li ha condotti qui.\nProseguendo nell'esplorazione, l'identità di quella persona verrà infine alla luce."
   },
   Event_7070_Name = {
     Text = "Input Enigmatico"
   },
-  Event_7071_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7071_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7071_Desc = {
     Text = "Prima finisce, prima potremo riposare. Gli Investigatori Mythag non temono il pericolo."
   },
@@ -11236,7 +13963,7 @@ Ma a un certo punto ha rallentato. Come se, stretto tra la vita e la morale, pot
     Text = "Brama Maledetta"
   },
   Event_7073_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+    Text = "[Prendi la foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_7073_ChoiceDesc2 = {
     Text = "[Check Film] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 2/2)"
@@ -11265,7 +13992,9 @@ Ma a un certo punto ha rallentato. Come se, stretto tra la vita e la morale, pot
   Event_7075_Name = {
     Text = "Compagno di viaggio insolito VI"
   },
-  Event_7076_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7076_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7076_Desc = {
     Text = "\"La cautela è una virtù, ma la cautela eccessiva è una forma di inopportunità,\" osservò una voce monotona venata di disappunto, \"il moto delle stelle disturberà la genesi del dormiveglia del Risvegliato, e il momento giusto può far gonfiare rapidamente il suo Aliemus, come un palloncino che si dilata. In breve, c'è ancora tempo per afferrare la coda della cometa; ricordati di ottimizzare la tua velocità di reazione, che non è migliore di quella di una tartaruga, la prossima volta.\""
   },
@@ -11327,12 +14056,18 @@ Ma a un certo punto ha rallentato. Come se, stretto tra la vita e la morale, pot
   Event_7081_Name = {
     Text = "L'Invisibile"
   },
-  Event_7082_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7082_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7082_Desc = {
     Text = "Hai provato gioia. Hai provato dolore. Ora riconosci che non sono le tue emozioni a sopraffarti.\nChiudendo gli occhi e coprendoti le orecchie, la Chiave d'argento risplende di una luce abbagliante.\nAndrà tutto bene. Finalmente, riesci a fare un respiro profondo."
   },
-  Event_7082_Name = {Text = "Indulgenza"},
-  Event_7083_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7082_Name = {
+    Text = "Mai più la riva"
+  },
+  Event_7083_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7083_Desc = {
     Text = [[
 Il Portatore del Pugnale emette un grido simile a un uccello di morte in un cimitero a mezzanotte.
@@ -11341,7 +14076,9 @@ Il suono svanisce all'istante, e gli altri due Navigatori scompaiono anch'essi..
   Event_7083_Name = {
     Text = "Caccia implacabile"
   },
-  Event_7084_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7084_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7084_Desc = {
     Text = "Fluttua silenzioso nell'aria, senza battere ciglio, lo sguardo intenso — come se cercasse di dirti qualcosa.\nGli occhi possono celare un'anima, ma senza parole puoi solo percepire una traccia di urgenza e un accenno di dolore.\nSvanisce nel nulla."
   },
@@ -11384,7 +14121,9 @@ Il suono svanisce all'istante, e gli altri due Navigatori scompaiono anch'essi..
   Event_7087_Name = {
     Text = "Fanciulla in Bianco"
   },
-  Event_7088_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7088_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7088_Desc = {
     Text = "Chi parla?\nAbbасsi lo sguardo e vedi un riflesso sfocato—indossa i tuoi stessi abiti ma tiene un coltello, sorridendoti."
   },
@@ -11413,7 +14152,9 @@ Il suono svanisce all'istante, e gli altri due Navigatori scompaiono anch'essi..
     Text = "Koum morse la nuca di un soggetto sperimentale, pronto a scagliarlo via. All'improvviso, il soggetto ruotò la testa di 180° come un gufo e beccò il volto di Koum."
   },
   Event_7089_Name = {Text = "Arena"},
-  Event_7090_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7090_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7090_Desc = {
     Text = [[
 Stringi la chiave d'argento, percependo il richiamo della genesi attraverso lo sconvolgimento della dimensione.
@@ -11422,28 +14163,36 @@ Per combattere il malvagio Segugio infernale sconosciuto, devi usare ogni potere
   Event_7090_Name = {
     Text = "Fantasma Dimensionale"
   },
-  Event_7091_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7091_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7091_Desc = {
     Text = "\n\"Quanto a quell'investigatore, il curatore intende interrogarlo personalmente...\nPortatemelo vivo...\"\nLa voce si affievolì gradualmente, dissolvendosi infine nell'Oscurità."
   },
   Event_7091_Name = {
     Text = "Orecchio indiscreto"
   },
-  Event_7092_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7092_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7092_Desc = {
     Text = "La sensazione di assenza di gravità ti scuote dal torpore. Il suolo sotto i tuoi piedi è solido e affidabile, e ai tuoi piedi giace uno specchio quadrato di fattura squisita."
   },
   Event_7092_Name = {
     Text = "Specchio nello Specchio"
   },
-  Event_7093_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7093_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7093_Desc = {
     Text = "Tu non discuti mai con chi è già caduto nella Follia e non ha speranza di guarigione, questo lascerebbe la tua anima completamente Divorata dalle domande di mezzanotte — risparmia te stesso!"
   },
   Event_7093_Name = {
     Text = "Rito Acquatico"
   },
-  Event_7094_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7094_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7094_Desc = {
     Text = [[
 Che aspetto dovrebbe avere il volto della scultura di cera?
@@ -11483,7 +14232,9 @@ Un paio di bulbi oculari riposa silenzioso nella scatola.
   Event_7096_Name = {
     Text = "Fine Ultima VI"
   },
-  Event_7097_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7097_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7097_Desc = {
     Text = "Allungando la mano attraverso il centro della luce, raccogli un Argento solidificato. Questo prezioso vascello di Memoria e Anima è rovente, e rifrange colori innaturali.\nPrima che distorca tutta la luce, il dolore bruciante ti costringe a rigettarlo nell'oscurità."
   },
@@ -11526,7 +14277,9 @@ Un paio di bulbi oculari riposa silenzioso nella scatola.
   Event_7101_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_7101_Name = {Text = "Crocevia"},
+  Event_7101_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_7101_Tips3 = {
     Text = "Al momento non manifesti alcun Sintomo."
   },
@@ -11564,14 +14317,18 @@ Le fiches tricolori si dispiegano davanti a te; a meno che tu non giochi una "pa
   Event_7104_Name = {
     Text = "Abbraccio del Passato"
   },
-  Event_7105_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7105_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7105_Desc = {
     Text = "Hai estratto senza pietà un'altra pellicola nascosta dentro la fotocamera, rivelando immagini che ti hanno lasciato senza parole.\nLa pellicola non sviluppata aveva fedelmente registrato— te, disteso in una pozza di fango nero."
   },
   Event_7105_Name = {
     Text = "Innocenza Registrata"
   },
-  Event_7106_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7106_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7106_Desc = {
     Text = [[
 Hai esaminato attentamente la fotocamera, la cui pelle e le finiture nero-oro emanavano una lucentezza elegante.
@@ -11580,36 +14337,36 @@ L'obiettivo era puntato su di te, come se scrutasse e spiasse...]]
   Event_7106_Name = {
     Text = "Innocenza Registrata"
   },
-  Event_7107_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7107_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7107_Desc = {
     Text = "Un pugno di luce lunare, raccolto nel palmo, fu cosparso sulla Tavoletta di pietra.\nQualcuno fu sepolto sotto uno spesso strato di fango, e gli astanti dichiararono che si trattava di una morte naturale, asserendo che avrebbe riposato in pace sottoterra.\nTuttavia, il fango che ricopriva il sepolto prese a ribollire, e tra le urla, una luna floscia ne strisciò fuori."
   },
   Event_7107_Name = {
     Text = "Frammento di Luna d'Argento"
   },
-  Event_7108_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7108_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7108_Desc = {
     Text = "Sfiori delicatamente le fragili ali nere della farfalla. Essa freme lievemente, poi si trasforma in gocce di nero pece, cadendo nel palmo della tua mano."
   },
   Event_7108_Name = {
     Text = "Ciò che Non Dovrebbe Esistere"
   },
-  Event_7109_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7109_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7109_Desc = {
     Text = "La luna solitaria pende alta nel cielo, eppure puoi udire chiaramente la sua preghiera — una strana cantilena simile ai sussurri della corruzione.\nLa preghiera cessa, e mentre stai per andartene, un fantasma bianco appare alle tue spalle.\n\"Coloro che trasgrediscono il fato e la preghiera, tanto le benedizioni quanto la punizione giungeranno come promesso.\""
   },
   Event_7109_Name = {
     Text = "Frammento di Luna d'Argento"
   },
-  Event_7110_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_7110_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_7110_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_7110_ChoiceDesc1 = {Text = "[3]"},
+  Event_7110_ChoiceDesc2 = {Text = "[6]"},
+  Event_7110_ChoiceDesc3 = {Text = "[1]"},
   Event_7110_Desc = {
     Text = [[
 Sembra che oggi la fortuna ti sorrida.
@@ -11619,7 +14376,9 @@ Decidi di indovinare un numero.]]
   Event_7110_Name = {
     Text = "Scommessa Senza Fine"
   },
-  Event_7111_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7111_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7111_Desc = {
     Text = "Questa scommessa è un'enorme truffa!\nScatti in piedi con un \"tseng\", solo per avvertire un'ondata di vertigini.\nI dadi emettono un ronzio assordante, e una voce seducente continua a indugiare nella tua mente:\n\"L'unico... l'ultimo...\""
   },
@@ -11636,7 +14395,7 @@ Decidi di indovinare un numero.]]
     Text = "[Put Back in Drawer] Ricevi 25 Sigilli Neri"
   },
   Event_7112_Desc = {
-    Text = "Nel secondo cassetto sul lato destro della tua scrivania giace un solitario Nucleo d'Argento. Al toccarlo, odi l'ululare delle tempeste, il frantumarsi dei fiocchi di neve e il lamento di un flauto..."
+    Text = "Nel secondo cassetto a destra della tua scrivania si trova un Nucleo d'argento solitario. Toccandolo, senti l'ululato delle tempeste, il frantumarsi dei fiocchi di neve e il lamento di un flauto..."
   },
   Event_7112_Name = {
     Text = "Nucleo d'Argento Solitario"
@@ -11668,7 +14427,9 @@ La pura dissonanza compone un lamento.]]
   Event_7114_Name = {
     Text = "Sottovento del Pagliaio"
   },
-  Event_7115_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7115_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7115_Desc = {
     Text = "La figura non si avvicina. Ti fissa per un istante, poi si dissolve in un pugno di sabbia argentata."
   },
@@ -11693,28 +14454,36 @@ La pura dissonanza compone un lamento.]]
   Event_7117_Name = {
     Text = "Chiave Suprema"
   },
-  Event_7118_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7118_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7118_Desc = {
     Text = "È solo una scommessa. Non perderai.\nLa moneta, incisa con motivi intricati, viene lanciata in alto nell'aria, ridiscende rapidamente e si scalda nel palmo della tua mano."
   },
   Event_7118_Name = {
     Text = "Giocatore d'Azzardo Famigerato"
   },
-  Event_7119_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7119_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7119_Desc = {
     Text = "È solo una scommessa. Non perderai.\nLa moneta, incisa con motivi intricati, viene lanciata in alto nell'aria, ridiscende rapidamente e si scalda nel palmo della tua mano."
   },
   Event_7119_Name = {
     Text = "Giocatore d'Azzardo Famigerato"
   },
-  Event_7120_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7120_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7120_Desc = {
     Text = "È solo una scommessa. Non perderai.\nLa moneta, incisa con motivi intricati, viene lanciata in alto nell'aria, ridiscende rapidamente e si scalda nel palmo della tua mano."
   },
   Event_7120_Name = {
     Text = "Giocatore d'Azzardo Famigerato"
   },
-  Event_7121_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7121_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7121_Desc = {
     Text = "Non hai alcuna Intenzione di unirti a questa seria Lezione di pianoforte.\nDopo ogni battuta, gli Studenti si sforzano di girare la testa, fingendo di ascoltare.\nL'insegnante si china leggermente, le labbra si muovono, gli occhi fissi su uno spartito inesistente.\nChiaramente non sanno cosa stanno facendo e non capiranno mai perché gli esseri umani trascorrano anni in questa pratica meccanica.\nStanno solo imitando."
   },
@@ -11818,21 +14587,27 @@ L'ingresso emette un bagliore sinistro sotto i raggi lunari.]]
   Event_7129_Name = {
     Text = "Sala Silente"
   },
-  Event_7130_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7130_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7130_Desc = {
     Text = "Decidi di riparare la scultura di cera.\nSparsi lì vicino ci sono alcuni strumenti, e scegli un pigmento chiamato \"Blu di Prussia\".\nÈ blu come una malattia."
   },
   Event_7130_Name = {
     Text = "Scultura di Cera Incompiuta"
   },
-  Event_7131_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7131_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7131_Desc = {
     Text = "La Pustola emise uno Strido acuto e sinistro, accompagnato da un fischio innaturale nelle orecchie, suoni fantasmatici di flauto e la Risonanza proibita di fluidi gocciolanti.\nLa Pustola sussultò in modo bizzarro per un istante prima di irrigidirsi nel Silenzio. Assistendo alla scena, il Risveglio accanto a te sembrò ricevere una sorta di richiamo."
   },
   Event_7131_Name = {
     Text = "Pustola Bizzarra"
   },
-  Event_7132_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7132_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7132_Desc = {
     Text = "Le vostre dita sfiorano la statua, percependo rientranze inaspettatamente morbide. Avevate sempre creduto fosse un'Illusione."
   },
@@ -11851,9 +14626,11 @@ L'ingresso emette un bagliore sinistro sotto i raggi lunari.]]
   Event_7133_Name = {
     Text = "Riti Pre-Viaggio"
   },
-  Event_7134_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7134_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7134_Desc = {
-    Text = "Le pallide pupille di quel corpo mutilato ruotarono lentamente, seguendo la tua figura che si allontanava e rivelando un debole sorriso."
+    Text = "Le pallide pupille su quel corpo mutilato si muovono lentamente, fissando la tua figura che si allontana, accennando un sorriso spettrale."
   },
   Event_7134_Name = {
     Text = "Resti Rattoppati"
@@ -11874,7 +14651,9 @@ Sono storti e rozzi nell'aspetto, ben lontani dalla maestria che ci si aspettere
 "Ordini... gli ordini del padrone..."]]
   },
   Event_7135_Name = {Text = "Bozzetto"},
-  Event_7136_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7136_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7136_Desc = {
     Text = "\nScegliete di fissare coraggiosamente quegli occhi.\nSono stelle brillanti, scintillanti nell'oscurità.\nPoi risero e si trasformarono in innumerevoli lune crescenti.\n\"Non hai paura degli sguardi. Non dovresti avere paura di...\nÈ da tanto che non ci vediamo, @2\"\nPrima di svanire, vi lasciarono un piccolo dono come \"memoriale del ricongiungimento\"."
   },
@@ -11888,7 +14667,9 @@ Un antico dispositivo di illuminazione dissipa la Nebbia nera che lo circonda.
 La Nebbia attorno ad esso fluttua ritmicamente, come se fosse perturbata dal suo respiro.]]
   },
   Event_7137_Name = {Text = "Riflettore"},
-  Event_7138_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7138_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7138_Desc = {
     Text = "Dalla tua schiena si dispiegano ali trasparenti, che volteggiano e turbinano con i corvi nel fondale marino silenzioso."
   },
@@ -11928,7 +14709,9 @@ La Nebbia attorno ad esso fluttua ritmicamente, come se fosse perturbata dal suo
   Event_7141_Name = {
     Text = "Temporaneo 2_6"
   },
-  Event_7142_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7142_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7142_Desc = {
     Text = "Hai scelto di proseguire.\nRispetto ai danni mentali e fisici inflitti da quelle orrende opere in Arte della Cera, questo piccolo inconveniente non è nulla.\nHai missioni più grandi da compiere."
   },
@@ -11946,19 +14729,23 @@ La Nebbia attorno ad esso fluttua ritmicamente, come se fosse perturbata dal suo
     Text = "[Leave] Ottieni 1 di 3 Reliquie d'argento, ma sviluppi il Sintomo [(Skill.Arg1)]."
   },
   Event_7144_Desc = {
-    Text = "Il volto della ragazza è sereno come il chiaro di luna di questa notte. Non ti risponde, ma solleva in alto la bussola che tiene in mano — sta tremando, come se sollevare quella piccola bussola avesse prosciugato tutte le sue forze."
+    Text = "Il volto della ragazza è sereno come la luce della luna di questa notte. Non ti risponde, ma solleva in alto la bussola che ha in mano: sta tremando, come se sollevare quella piccola bussola le avesse prosciugato tutte le forze."
   },
   Event_7144_Name = {
     Text = "Fanciulla in Bianco"
   },
-  Event_7145_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7145_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7145_Desc = {
     Text = "\"Delizioso! Delizioso!\" Il corvo gracchiò, e il fetore della decomposizione si propagò fino al tuo naso mentre dispiegava le ali."
   },
   Event_7145_Name = {
     Text = "Corvo Maledetto"
   },
-  Event_7146_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7146_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7146_Desc = {
     Text = "A mio parere, il rumore è il modello di una nuova era.\nAvanza implacabile attraverso il mondo con ritmi irregolari e melodie che conducono alla follia.\nNessuna pietà, nessuna esitazione, nessun compromesso.\nDetestando l'ordine, scartando i temi, il rumore non cerca mai di compiacere —\nE questo include il nostro Scultore di cera."
   },
@@ -11966,7 +14753,9 @@ La Nebbia attorno ad esso fluttua ritmicamente, come se fosse perturbata dal suo
     Text = "Cattivo Gusto"
   },
   Event_7147_ChoiceDesc1 = {Text = "[Guide]"},
-  Event_7147_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7147_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7147_Desc = {
     Text = "Qualcuno ti tira delicatamente la manica.\nÈ il ragazzo che hai visto prima. È accovacciato nell'angolo e ti guarda con un'espressione triste.\n\"I-io voglio partecipare allo spettacolo dell'accademia.\nMa non riesco a trovare la strada per il palco.\""
   },
@@ -11976,14 +14765,18 @@ La Nebbia attorno ad esso fluttua ritmicamente, come se fosse perturbata dal suo
   Event_7148_ChoiceDesc1 = {
     Text = "[Keep Searching] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_7148_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7148_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7148_Desc = {
     Text = "La punta del tuo naso coglie un profumo familiare, casalingo e appagante. Proprio mentre cerchi di annusare ancora l'aroma della mensa, svanisce completamente."
   },
   Event_7148_Name = {
     Text = "Contatto Anomalo"
   },
-  Event_7149_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7149_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7149_Desc = {
     Text = [[
 Sono colori caldi.
@@ -12042,7 +14835,9 @@ Hanno donato alla ragazza un abbraccio nostalgico, poi sono svaniti come il vent
   Event_7153_Name = {
     Text = "Risonanza dell'Anima"
   },
-  Event_7154_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7154_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7154_Desc = {
     Text = [[
 La visione trascende la storia e il tempo. Potrebbe essere non lineare, e osservarti dal caos precedente alla nascita del pianeta.
@@ -12058,7 +14853,9 @@ O forse, ti attende in un giorno lontano nel futuro.]]
   Event_7155_Name = {
     Text = "Sotto lo Specchio"
   },
-  Event_7156_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7156_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7156_Desc = {
     Text = "\"Sei una persona così generosa. Ti auguro tutti i tuoi desideri oggi, domani e dopodomani.\"\n\"A proposito, questa è un'offerta irripetibile...\"\nLa fata si leccò le labbra soddisfatta e a malincuore ti disse addio."
   },
@@ -12150,7 +14947,9 @@ Si stanca e si posa sulla punta del tuo naso.]]
   Event_7162_Name = {
     Text = "Lepidotteri d'Ossidiana"
   },
-  Event_7163_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7163_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7163_Desc = {
     Text = "\"Vedo coraggio, forza di volontà e uno spirito che brilla come le stelle. Avanza verso quel ricordo sigillato con la cera, e il tuo desiderio sarà esaudito.\""
   },
@@ -12263,7 +15062,9 @@ Verso l'unica... culla cosmica.]]
   Event_7173_Name = {
     Text = "Compagno di viaggio insolito IV"
   },
-  Event_7174_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7174_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7174_Desc = {
     Text = "\"I tuoi occhi sono bellissimi, come stelle.\"\nCharlotte ridacchiò, i suoi capelli selvaggiamente vaganti si posarono dolcemente.\n\"Devi essere popolare a scuola. Mi piaci anche tu.\"\nPrima di andarsene, ti baciò sulla fronte.\nSentisti il tuo corpo scaldarsi e qualcosa sembrò cambiare."
   },
@@ -12284,7 +15085,9 @@ Era ricoperta di testi strani, alcuni simili a geroglifici, altri curiosamente i
   Event_7175_Name = {
     Text = "Editto Cifrato: Parte I"
   },
-  Event_7176_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7176_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7176_Desc = {
     Text = "Dici: \"Oh, Charlotte! Non è possibile!\"\nI capelli di Charlotte si attorcigliano selvaggiamente, ed è furiosa.\n\"Te lo dimostrerò! Guarda le mie abilità!\""
   },
@@ -12378,7 +15181,9 @@ Era ricoperta di testi strani, alcuni simili a geroglifici, altri curiosamente i
   Event_7183_Name = {
     Text = "Chiamata dal Treno"
   },
-  Event_7184_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7184_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7184_Desc = {
     Text = "Fioco, eppure innegabilmente reale.\nUn Nucleo d'Argento così debole non può evocare un Risvegliato, ma è perfetto per il potenziamento — questa è l'essenza della Tecnologia di Chip d'Argento."
   },
@@ -12416,7 +15221,7 @@ Era ricoperta di testi strani, alcuni simili a geroglifici, altri curiosamente i
     Text = "L'Ombra di un bambino tremola davanti a te; non riesci a discernere se sia un bambino reale o la Proiezione di qualche Spirito nel Dominio. Ma — guardi la scatola lasciata a terra, sulla quale c'è scritto \"Regalo\" in una calligrafia infantile."
   },
   Event_7187_Name = {
-    Text = "Un Dono di Gentilezza"
+    Text = "Un dono di gentilezza"
   },
   Event_7188_ChoiceDesc1 = {
     Text = "[Call the Crow] Ricevi 40 Sigilli Neri, sviluppa [(Skill.Arg2)] e continua a scegliere."
@@ -12430,14 +15235,18 @@ Era ricoperta di testi strani, alcuni simili a geroglifici, altri curiosamente i
   Event_7188_Name = {
     Text = "Corvo Solitario"
   },
-  Event_7189_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7189_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7189_Desc = {
     Text = "Hai riconosciuto che il canto era un adattamento di una canzone d'amore.\nAlla fine di quella canzone d'amore, il poeta disse:\n\"Finché la voce dell'Umanità non ci risveglierà, annegheremo.\"\nNon ora, pensasti.\nStai ancora aspettando che l'Umanità ti risvegli."
   },
   Event_7189_Name = {
     Text = "Coro dei Corvi"
   },
-  Event_7190_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7190_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7190_Desc = {
     Text = "Una bobina di pellicola impolverata. Tuttavia, non c'è un proiettore in questa stanza, e non è il momento di godersi con calma il maniero, il film e il tè del pomeriggio.\nForse passerà molto tempo prima che tu abbia l'occasione di scoprire cosa contiene la bobina."
   },
@@ -12474,14 +15283,18 @@ Era ricoperta di testi strani, alcuni simili a geroglifici, altri curiosamente i
   Event_7193_Name = {
     Text = "Lacrima di Magma"
   },
-  Event_7194_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7194_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7194_Desc = {
     Text = "Una conoscenza inestimabile inonda la tua mente, poi si tramuta in nebbia... Quando riprendi i sensi, lo strano libro dalla copertina gialla è svanito..."
   },
   Event_7194_Name = {
     Text = "Tomo Giallo"
   },
-  Event_7195_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7195_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7195_Desc = {
     Text = [[
 Hai sconfitto facilmente le Sculture di Cera. Si accasciano davanti a te.
@@ -12516,28 +15329,36 @@ Ricordi che Rogers studiava Scultura in una scuola d'arte. Queste goffe Sculture
   Event_7198_ChoiceDesc1 = {
     Text = "[Keep Searching] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_7198_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7198_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7198_Desc = {
     Text = "È come se un paio di mani forti e salde si fossero posate sulle tue spalle, ma quando ti volti a guardare, il tocco un tempo tangibile diventa sfuggente."
   },
   Event_7198_Name = {
     Text = "Contatto Anomalo"
   },
-  Event_7199_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7199_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7199_Desc = {
     Text = "Il ponte di Ryelway, sangue e nervi di Londinium, collega il cuore e le membra della città. L'Ospedale di Lai attende silenzioso sulla punta delle membra, pronto a ricevere sangue e segnali."
   },
   Event_7199_Name = {
     Text = "Miraggio della Ferrovia"
   },
-  Event_7200_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7200_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7200_Desc = {
     Text = "Calpesti la valigia a terra finché non smette di tremare, poi la raccogli di nuovo.\nDopo aver spolverato la polvere, prosegui sotto lo sguardo perplesso di Murphy."
   },
   Event_7200_Name = {
     Text = "Missiva Inattesa"
   },
-  Event_7201_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7201_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7201_Desc = {
     Text = "Il pericolo si cela dietro una porta di legno; non è un luogo in cui indugiare. Riponilo nella tua valigia."
   },
@@ -12556,14 +15377,18 @@ Ricordi che Rogers studiava Scultura in una scuola d'arte. Queste goffe Sculture
   Event_7202_Name = {
     Text = "Corvo della Lanterna"
   },
-  Event_7203_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7203_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7203_Desc = {
     Text = "Questa è la Dimensione dello Spirito, il mondo della Gnosi.\nNon possono fare altro che tormentare la tua mente."
   },
   Event_7203_Name = {
     Text = "Tempesta di Gnosi"
   },
-  Event_7204_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7204_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7204_Desc = {
     Text = [[
 Cranio: Hank Tillinghast A.F.186-A.F.203 Isola Creola
@@ -12586,7 +15411,9 @@ Spina dorsale: Andy Crawford A.F.177-A.F.203 Narragansett
   Event_7205_Name = {
     Text = "Spilla Inquieta"
   },
-  Event_7206_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7206_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7206_Desc = {
     Text = "\"Attende in silenzio al traguardo, non importa dove tu fissi il punto d'arrivo — guarda quella giovane guardiana; la sua elusione conduce infine alla Follia.\""
   },
@@ -12654,7 +15481,9 @@ Spina dorsale: Andy Crawford A.F.177-A.F.203 Narragansett
   Event_7213_Name = {
     Text = "Fine Ultima III"
   },
-  Event_7215_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7215_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7215_Desc = {
     Text = "Quella non è una finestra, è uno specchio. Il volto teso di Ramona vi si riflette.\nPerché non ci sono finestre in questa stanza, solo un enorme specchio appeso alla parete?"
   },
@@ -12673,7 +15502,9 @@ Spina dorsale: Andy Crawford A.F.177-A.F.203 Narragansett
   Event_7216_Name = {
     Text = "Sguardo del Guardiano"
   },
-  Event_7217_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7217_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7217_Desc = {
     Text = "I colori della galassia mutano, formando disegni indescrivibili ai tuoi piedi. Sono belli come rubini, eppure gonfi come meduse. Un bagliore rosso emana dalla valigia..."
   },
@@ -12683,7 +15514,9 @@ Spina dorsale: Andy Crawford A.F.177-A.F.203 Narragansett
   Event_7218_ChoiceDesc1 = {
     Text = "[Dispel the Illusion] Aumenta lo Stress di 10."
   },
-  Event_7218_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7218_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7218_Desc = {
     Text = "Volti sfocati appaiono all'improvviso, circondandoti e gemendo disperatamente con corde vocali inesistenti."
   },
@@ -12703,7 +15536,9 @@ Spina dorsale: Andy Crawford A.F.177-A.F.203 Narragansett
   Event_7222_ChoiceDesc1 = {
     Text = "[Follow the Instructions] Aumenta gli HP massimi di Arg1"
   },
-  Event_7222_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7222_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7222_Desc = {
     Text = "Tenti di usare il potere di tracciamento della Chiave d'argento per localizzare la Giunzione più vicina, ma le informazioni che ricevi contengono sottili anomalie, come se fossero state alterate da un'interferenza."
   },
@@ -12720,7 +15555,9 @@ Spina dorsale: Andy Crawford A.F.177-A.F.203 Narragansett
     Text = "Dall'esperimento sconfitto dell'Associazione degli Scultori, è caduta una targhetta con cornice metallica. La Chiave d'argento la percepisce e si illumina debolmente."
   },
   Event_7223_Name = {Text = "Targhetta"},
-  Event_7224_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7224_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7224_Desc = {
     Text = [[
 Il Portatore della lama emette un lungo ululato, un suono capace di fendere montagne e mari.
@@ -12738,14 +15575,18 @@ Il suono svanisce all'istante, e anche gli altri due Navigatori scompaiono... Si
   Event_7225_Name = {
     Text = "Scultura di Cera Incompiuta"
   },
-  Event_7226_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7226_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7226_Desc = {
     Text = "\"Certo, ho assistito all'estinzione con i miei stessi occhi.\" Rispondesti.\nSì, non era che la morte violenta di un topolino, il marcire di un cuore, e un bouquet di iris immerso nel funerale della notte."
   },
   Event_7226_Name = {
     Text = "Pantheon Perduto"
   },
-  Event_7227_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7227_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7227_Desc = {
     Text = [[
 "il Reame Divino... la fine... argomenti illusori... Non so cosa possa considerarsi fine."
@@ -12785,13 +15626,19 @@ Intitolata "La Nascita del Divus @2"]]
   Event_7229_Desc = {
     Text = "\"Ho così tanto dolore, così tanto...\"\n\"Perché proprio a me? Perché devo sopportare tutto questo?\"\n\"Padre misericordioso, cosa ho fatto di sbagliato?\"\nDolore, sofferenza, rabbia, frustrazione... annegando nell'empatia, le emozioni di questi \"pazienti\" gravano pesantemente su di te. Stringendoti il petto, fai fatica a respirare."
   },
-  Event_7229_Name = {Text = "Indulgenza"},
-  Event_7230_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7229_Name = {
+    Text = "Mai più la riva"
+  },
+  Event_7230_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7230_Desc = {
     Text = "Lo Sguardo trafigge la carne, marchiando la retina dell'apripista.\nNessuno può sfuggire, così come nessuno@2"
   },
   Event_7230_Name = {Text = "Sbircia"},
-  Event_7231_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7231_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7231_Desc = {
     Text = [[
 Concentra la mente, identifica le parole, e poi senti le frasi caotiche schiantarsi contro la nuca.
@@ -12812,21 +15659,27 @@ Sono parole che trascendono la comprensione umana.]]
   Event_7232_Name = {
     Text = "Sotto lo Specchio"
   },
-  Event_7233_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7233_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7233_Desc = {
     Text = "Ignori la misteriosa lettera anonima e la bruci distrattamente, riducendola in cenere."
   },
   Event_7233_Name = {
     Text = "Un'altra Lettera di Soccorso"
   },
-  Event_7234_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7234_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7234_Desc = {
     Text = "Esamini la lettera stessa. Il sigillo è ricoperto di un liquido appiccicoso, apparentemente una miscela di sangue e melma nera, con alcuni fili di capelli rimasti attaccati."
   },
   Event_7234_Name = {
     Text = "Un'altra Lettera di Soccorso"
   },
-  Event_7235_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7235_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7235_Desc = {
     Text = "Segui la direzione in cui la lettera è andata alla deriva. All'angolo del muro, scorgi qualcosa di lucente."
   },
@@ -12836,7 +15689,9 @@ Sono parole che trascendono la comprensione umana.]]
   Event_7236_ChoiceDesc1 = {
     Text = "[Keep Searching] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_7236_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7236_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7236_Desc = {
     Text = "Una debole luce apparve, luminosa e calda. Tuttavia, svanì all'improvviso non appena tentasti di seguirla."
   },
@@ -12855,7 +15710,9 @@ Sono parole che trascendono la comprensione umana.]]
   Event_7238_ChoiceDesc1 = {
     Text = "[Keep Searching] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_7238_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7238_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7238_Desc = {
     Text = "La punta del tuo naso coglie un profumo familiare, casalingo e appagante. Proprio mentre cerchi di annusare ancora l'aroma della mensa, svanisce completamente."
   },
@@ -12865,14 +15722,18 @@ Sono parole che trascendono la comprensione umana.]]
   Event_7239_ChoiceDesc1 = {
     Text = "[Keep Searching] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_7239_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7239_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7239_Desc = {
     Text = "Una voce familiare mi sussurrò all'orecchio, calda e confortante. Ma quando cercai di seguirla, il suono si interruppe bruscamente."
   },
   Event_7239_Name = {
     Text = "Contatto Anomalo"
   },
-  Event_7240_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7240_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7240_Desc = {
     Text = "Il potere della retrospezione non riesce a trovare un'altra Giunzione per te nel breve termine, ma almeno provi un Sollievo temporaneo."
   },
@@ -12882,19 +15743,25 @@ Sono parole che trascendono la comprensione umana.]]
   Event_7241_ChoiceDesc1 = {
     Text = "[Keep Searching] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_7241_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7241_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7241_Desc = {
     Text = "È come se un paio di mani forti e salde si fossero posate sulle tue spalle, ma quando ti volti a guardare, il tocco un tempo tangibile diventa sfuggente."
   },
   Event_7241_Name = {
     Text = "Contatto Anomalo"
   },
-  Event_7242_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7242_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7242_Desc = {
     Text = "L'Ombra di \"N\" viene dispersa dal pugno, particelle nere si fondono con la nebbia del Dominio, difficili da rintracciare.\n\"Non divertente, eppure intrigante. Attenderò con impazienza il nostro vero incontro...\""
   },
   Event_7242_Name = {Text = "Showtime"},
-  Event_7243_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7243_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7243_Desc = {
     Text = "\n\"Brava bambina. Ma devo comunque darti una piccola Punizione.\"\nLa lieve risata di Daffodil svanì nella Fenditura Dimensionale."
   },
@@ -12916,14 +15783,18 @@ Bene... bene...
 Ora, scegli il chip che desideri.]]
   },
   Event_7244_Name = {Text = "Showtime"},
-  Event_7245_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7245_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7245_Desc = {
     Text = "\"Va bene, va bene. Quel tizio ha sempre avuto un debole per le creature interdimensionali. Mi è costata parecchia fatica navigare liberamente attraverso queste Fenditura Dimensionale. Ah, dev'essere stato 3.000 anni fa.\""
   },
   Event_7245_Name = {
     Text = "Tempo suggerimento"
   },
-  Event_7246_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7246_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7246_Desc = {
     Text = "Speriamo che il direttore della ricerca non vi installi una bomba sul petto."
   },
@@ -12951,7 +15822,9 @@ Ora, scegli il chip che desideri.]]
   Event_7248_Name = {
     Text = "Palude Cupa"
   },
-  Event_7249_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7249_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7249_Desc = {
     Text = "Noti una mano insolita. È delicata, pallida, e per tutto il tempo è rimasta calma.\nMa soprattutto — la riconosci come la tua stessa mano.\nLa afferri dolcemente.\nLa mano ricambia la stretta. Avverti un freddo che gela le ossa e un'Illusione, poi la palude svanisce."
   },
@@ -13011,7 +15884,9 @@ Istintivamente sai che devi fare una scelta.]]
   Event_7253_Name = {
     Text = "Figura Avvolta nella Nebbia"
   },
-  Event_7254_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7254_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7254_Desc = {
     Text = [[
 Estrai la Chiave d'argento, stringendola con dolore e reverenza. Un tenue bagliore simile a nebbia ti avvolge.
@@ -13032,7 +15907,9 @@ Nel silenzio, solo un sospiro permane.]]
   Event_7255_Name = {
     Text = "Crocevia Stellare"
   },
-  Event_7256_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7256_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7256_Desc = {
     Text = [[
 Sguardi persistenti continuano a osservarti, mentre le cellule sotto la tua pelle urlano e fuggono, le tue vene si contorcono come vermi.
@@ -13054,7 +15931,9 @@ Senti un flusso di potere che monta, che esplode nello stato grottesco dei tuoi 
     Text = "\n\"No, non è vero. Rispetto agli scarafaggi, almeno voi avete dei corpicini pelosi.\nNessuno può resistere a un corpicino peloso.\"\nI topi sussurrarono tra loro e alla fine concordarono con il tuo punto di vista.\n\"Beh, non è che ci sia poi tutto questo pelo.\"\nRicevere un complimento fa sempre piacere. Prima di andarsene, i topi ti fecero un piccolo regalo"
   },
   Event_7257_Name = {Text = "Peste"},
-  Event_7258_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7258_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7258_Desc = {
     Text = "\"Sono d'accordo! Umani e ratti non possono coesistere!\"\nI ratti sembravano un po' arrabbiati, mostrando le loro zanne bianche.\n\"Allora perché sei ancora qui? Prendi le tue cose e non tornare mai più.\""
   },
@@ -13071,7 +15950,9 @@ Senti un flusso di potere che monta, che esplode nello stato grottesco dei tuoi 
   Event_7260_ChoiceDesc1 = {
     Text = "[Unlock] Usa la chiave."
   },
-  Event_7260_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7260_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7260_Desc = {
     Text = "Una porta blocca il tuo cammino. Hai provato ogni metodo, eppure resta saldamente al suo posto."
   },
@@ -13081,35 +15962,45 @@ Senti un flusso di potere che monta, che esplode nello stato grottesco dei tuoi 
   Event_7260_Tips1 = {
     Text = "Devi trovare la \"Chiave arrugginita\"."
   },
-  Event_7261_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7261_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7261_Desc = {
     Text = "Volgi lo sguardo verso quella che credi essere la fonte dello Sguardo. Il soffitto del laboratorio sembra improvvisamente lontano, e le ombre sovrapposte di un'immensa pupilla incombono dall'alto. Sebbene incroci solo parzialmente il tuo sguardo, avverti comunque una pressione immane."
   },
   Event_7261_Name = {
     Text = "Di chi è lo sguardo?"
   },
-  Event_7262_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7262_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7262_Desc = {
     Text = "Il gatto nero si avvicina con cautela e rigurgita una massa oscura nel palmo della tua mano."
   },
   Event_7262_Name = {
     Text = "Flagello del Gatto Notturno"
   },
-  Event_7263_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7263_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7263_Desc = {
     Text = "\"Una scelta saggia. Quando si affronta un nemico formidabile, conoscere sé stessi e il proprio avversario è essenziale, non è vero? Ma attenzione: apprendere troppo sui segreti delle dimensioni potrebbe turbare la vostra mente.\"\n\"Quel tizio non riesce a smettere di ossessionarsi con gli esseri interdimensionali. Mi ci sono volute ere per muovermi liberamente attraverso queste fratture dimensionali. Ah, era 3.000 anni fa.\""
   },
   Event_7263_Name = {
     Text = "Tempo suggerimento"
   },
-  Event_7264_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7264_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7264_Desc = {
     Text = "\"Miao, miao miao, miao miao miao...\"\nSforzavi la voce, cercando con ogni mezzo di apparire debole e innocuo.\n\"Miao! Miao miao! Miao miao miao!\"\nIl gruppo di gatti sembrò accettare la tua buona volontà, rispondendo con richiami allegri. I vostri versi si rincorrevano avanti e indietro, giorno e notte senza sosta, spaventando persino la luna che si nascose dietro le nuvole."
   },
   Event_7264_Name = {
     Text = "Città dei Gatti"
   },
-  Event_7265_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7265_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7265_Desc = {
     Text = [[
 Allontani con forza il becco del corvo che si strappa le Piume, ma quello si contorce di nuovo implacabile, la sua forza fa Scricchiolare le tue ossa.
@@ -13131,7 +16022,9 @@ Proprio mentre tiri un sospiro di sollievo, il collo mezzo spennato del corvo sc
   Event_7266_Name = {
     Text = "Lacrima di Magma"
   },
-  Event_7267_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7267_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7267_Desc = {
     Text = [[
 Il corvo si strappa le piume, proprio come gli esseri umani si mordono il proprio corpo.
@@ -13149,7 +16042,9 @@ In questo mondo di paura, scene simili sono comuni. Non puoi salvare tutti gli e
   Event_7268_Name = {
     Text = "Veglia della Fanciulla Sacra"
   },
-  Event_7269_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7269_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7269_Desc = {
     Text = "Haha, nero, il mio preferito. Caos, Confusione, dolore... Ormai dovresti averlo capito—il nero non è mai un buon presagio.\nQuindi, qual è la tua prossima Scelta?"
   },
@@ -13196,35 +16091,45 @@ In questo mondo di paura, scene simili sono comuni. Non puoi salvare tutti gli e
   Event_7273_Name = {
     Text = "Maledizione Pallida"
   },
-  Event_7274_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7274_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7274_Desc = {
     Text = "Il Nucleo d'Argento non ha risposto al tuo Risveglio, ma ha emanato un'aura calda."
   },
   Event_7274_Name = {
     Text = "Nucleo d'Argento Solitario"
   },
-  Event_7275_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7275_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7275_Desc = {
     Text = "Una vorticosa nebbia nera ti risale lungo la spina dorsale finché non crolli a terra, ripetendo questa frase all'infinito."
   },
   Event_7275_Name = {
     Text = "L'Invisibile"
   },
-  Event_7276_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7276_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7276_Desc = {
     Text = "Sì, l'umor vitreo che scorre lentamente dalle tue pupille è la prova della corruzione indotta dal tabù.\nL'onestà, in questo istante, si erge in opposizione alla virtù."
   },
   Event_7276_Name = {
     Text = "L'Invisibile"
   },
-  Event_7277_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7277_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7277_Desc = {
     Text = "L'antica moneta è appiccicosa e umida, come se fosse ricoperta di residui immondi, da cui emanano visibili fumi neri."
   },
   Event_7277_Name = {
     Text = "Reliquia Bifronte"
   },
-  Event_7278_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7278_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7278_Desc = {
     Text = [[
 Le tue acute terminazioni nervose inviano un avvertimento fatale. Indietreggi bruscamente, ritraendoti a malincuore.
@@ -13252,7 +16157,9 @@ Una maledizione? O forse una rinascita dalla terra?]]
   Event_7280_ChoiceDesc1 = {
     Text = "[Dispel the Illusion] Perdi Arg3 PV"
   },
-  Event_7280_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7280_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7280_Desc = {
     Text = "Volti sfocati appaiono all'improvviso, circondandoti e gemendo disperatamente con corde vocali inesistenti."
   },
@@ -13276,7 +16183,9 @@ I sussurri dei devoti formano infine parole che riesci a comprendere, ma con ess
   Event_7281_Name = {
     Text = "Preghiera Onirica"
   },
-  Event_7282_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7282_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7282_Desc = {
     Text = "Lanci i pezzi di carne rimasti nello sciame di gatti.\nI gatti si precipitano come una Marea nera, dilaniando freneticamente la carne prima di disperdersi rapidamente.\nSfortunatamente, la carne è scaduta. Riempie i loro stomaci vuoti, ma porta ben poca soddisfazione."
   },
@@ -13291,12 +16200,16 @@ I sussurri dei devoti formano infine parole che riesci a comprendere, ma con ess
   Event_7284_ChoiceDesc1 = {
     Text = "[Leave] Risveglia un Risvegliatore, riduci il Costo di Arithmetica di quella Carta di 2, ma sviluppa [(Skill.Arg1)]."
   },
-  Event_7284_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7284_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7284_Desc = {
     Text = "Forse ora non ti sentono, ma alla fine udranno il tuo richiamo."
   },
   Event_7284_Name = {Text = "Voce Guida"},
-  Event_7285_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7285_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7285_Desc = {
     Text = "I soggetti del test Psyche Deepdive vi hanno sfinito, e persino un breve istante di tregua sembra pioggia nel deserto."
   },
@@ -13306,7 +16219,9 @@ I sussurri dei devoti formano infine parole che riesci a comprendere, ma con ess
   Event_7286_ChoiceDesc1 = {
     Text = "[Leave] Risveglia un Risvegliatore casuale"
   },
-  Event_7286_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7286_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7286_Desc = {
     Text = "Quella voce ti guiderà senza dubbio alla tua destinazione, la risposta a questa indagine."
   },
@@ -13332,11 +16247,15 @@ I sussurri dei devoti formano infine parole che riesci a comprendere, ma con ess
   Event_7288_Name = {
     Text = "Corvo della Lanterna"
   },
-  Event_7289_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7289_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7289_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_7289_Name = {Text = "Crocevia"},
+  Event_7289_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_7290_ChoiceDesc1 = {
     Text = "[Stay Here] Ottieni la Reliquia d'argento [(RelicConfig.Arg1)]"
   },
@@ -13361,7 +16280,9 @@ I sussurri dei devoti formano infine parole che riesci a comprendere, ma con ess
   Event_7291_Name = {
     Text = "Agitazione mentale"
   },
-  Event_7292_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7292_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7292_Desc = {
     Text = "Rispetto all'improvvisa comparsa dei Segugi infernali, una comune nevicata non merita la tua attenzione. Ignorando i fiocchi di neve che cadono gradualmente, ti lanci nella notte."
   },
@@ -13372,7 +16293,9 @@ I sussurri dei devoti formano infine parole che riesci a comprendere, ma con ess
   Event_7293_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_7293_Name = {Text = "Crocevia"},
+  Event_7293_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_7294_ChoiceDesc1 = {
     Text = "[Feel Fear] Ottieni la Reliquia d'Oro \"(RelicConfig.Arg1)\", ma sviluppa \"(Skill.Arg2)\"."
   },
@@ -13432,14 +16355,18 @@ Il gatto nero sfreccia come un fantasma, lasciando un oscuro dono ai tuoi piedi.
   Event_7298_Name = {
     Text = "Flagello del Gatto Notturno"
   },
-  Event_7299_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7299_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7299_Desc = {
     Text = "È scivolato nella tua borsa come un pezzo di seta, il lieve aumento di peso appena percettibile, come se sussurrasse un sommesso ringraziamento.\nDopo di che, tutto fu silenzio."
   },
   Event_7299_Name = {
     Text = "Spirito del Caos"
   },
-  Event_7300_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7300_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7300_Desc = {
     Text = "Le grida dello Spirito del Caos si fecero più acute, trasformandosi infine in un urlo lacerante che riecheggiò tutt'intorno.\nCon le tue offerte e un dolore ineluttabile, Esso sprofondò nuovamente nella melma."
   },
@@ -13458,7 +16385,9 @@ Il gatto nero sfreccia come un fantasma, lasciando un oscuro dono ai tuoi piedi.
   Event_7301_Name = {
     Text = "Valutazione Psicologica"
   },
-  Event_7302_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7302_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7302_Desc = {
     Text = "\"Anche questa fu una mia decisione,\" dice la figura che stringe delle caramelle. \"Ma lei diventerà il suo pedone, e prima o poi sarai costretto a fare una Scelta.\nNon esistono finali perfetti in questo mondo.\"\nUn profondo dolore ti sopraffà. Le sagome svaniscono, lasciandoti con le mani strette al petto, incerto se si trattasse di una Proiezione o di un Fantasma generato dallo Stress mentale."
   },
@@ -13492,7 +16421,9 @@ Ti volti rapidamente e corri via, quasi perdendoti il sussurro alle tue spalle.
   Event_7304_Name = {
     Text = "Valutazione Psicologica"
   },
-  Event_7305_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7305_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7305_Desc = {
     Text = "\n\"Chi sei?\"\n\"Sono l'ombra del portatore della Chiave d'Argento, tragicamente assassinato. L'assassino è un astuto serpente albino.\"\n\"Serpente albino? Che cos'è?\"\n\"Un errore. Una blasfemia nata dall'unione di uomo e serpente...\"\nVorresti continuare a interrogarla, ma l'ombra si dissolve all'improvviso, lasciando dietro di sé un terreno ricoperto di polvere dorata."
   },
@@ -13511,7 +16442,9 @@ Ti volti rapidamente e corri via, quasi perdendoti il sussurro alle tue spalle.
   Event_7306_Name = {
     Text = "Evento 355 (In Sviluppo)"
   },
-  Event_7307_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7307_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7307_Desc = {
     Text = "Sprofondare nello stomaco, danzando con le farfalle.\nLe squame del pensiero intrecciate con le farfalle scendono come una neve lieve al tuo interno.\nRicomponi gradualmente ogni cosa e parlerai quando si presenterà la prossima occasione."
   },
@@ -13575,42 +16508,54 @@ Il proprietario della voce sembra deluso, causando qualche increspatura sulla su
   Event_7312_Name = {
     Text = "Voci dall'Oltre"
   },
-  Event_7313_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7313_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7313_Desc = {
     Text = "Accetta la disposizione del Dominio, guadagna nella perdita e abbraccia il dono maledetto."
   },
   Event_7313_Name = {
     Text = "Eruzione di Delirio"
   },
-  Event_7314_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7314_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7314_Desc = {
     Text = "Gli occhi battono lentamente le palpebre, incerti se abbiano compreso la tua domanda.\nUna singola lacrima dorata e vermiglia scende dall'angolo dell'occhio, come una piccola stella che irradia un caldo bagliore solare. La sua caduta porta con sé tristezza e pietà, finché non si frantuma in polvere sui mattoni.\nTorni bruscamente alla realtà: gli occhi sono scomparsi."
   },
   Event_7314_Name = {
     Text = "Sguardo Cieco"
   },
-  Event_7315_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7315_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7315_Desc = {
     Text = "Alcuni bambini vestiti in modo semplice, persino un po' sporchi, corrono per la strada, inseguiti da un adulto in uniforme da poliziotto. Uno dei bambini indossa un cappuccio marrone che sembra vagamente familiare."
   },
   Event_7315_Name = {
     Text = "I Nostri Ricordi"
   },
-  Event_7316_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7316_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7316_Desc = {
     Text = "\"Smetti di cantare—\"\nAvverti il cantante stonato, rifiutandoti di lasciargli torturare oltre le tue orecchie."
   },
   Event_7316_Name = {
     Text = "Bruto del Sentiero Stretto"
   },
-  Event_7317_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7317_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7317_Desc = {
     Text = "\n\"Fermo lì!!! Persino il mostro in dissoluzione che striscia sul ventre conosce i propri arti meglio di te!\"\nLascia andare il pubblico...\nLo implori nel tuo cuore"
   },
   Event_7317_Name = {
     Text = "Bruto del Sentiero Stretto"
   },
-  Event_7318_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7318_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7318_Desc = {
     Text = [[
 Fanghiglia nera ti gocciola sul viso, provocando un prurito pungente.
@@ -13629,7 +16574,9 @@ La farfalla schiva il tuo gesto ostile e svanisce silenziosamente in lontananza.
   Event_7319_Name = {
     Text = "Cervello del Filosofo"
   },
-  Event_7320_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7320_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7320_Desc = {
     Text = "Il pianoforte emette un lieve sospiro, persistente ma confortante, simile al sorriso di qualcuno giunto alla fine della propria melodia.\n\"Finché i fanciulli... finché...\"\nPrima che tu riesca a distinguere chiaramente le parole, il fantasma del pianoforte svanisce col vento."
   },
@@ -13663,27 +16610,37 @@ La farfalla schiva il tuo gesto ostile e svanisce silenziosamente in lontananza.
   Event_7323_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_7323_Name = {Text = "Crocevia"},
-  Event_7324_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7323_Name = {
+    Text = "Punto di Contatto"
+  },
+  Event_7324_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7324_Desc = {
     Text = "Le prove fisiche importanti dovrebbero essere accuratamente conservate e consegnate al dipartimento di storia per ricerca e analisi."
   },
   Event_7324_Name = {
     Text = "Editto Cifrato: Parte I"
   },
-  Event_7325_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7325_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7325_Desc = {
     Text = "Il sole ardente risplende dall'alto dei cieli, squarciando la foschia e ridestando le anime stanche."
   },
   Event_7325_Name = {Text = "Elevazione"},
-  Event_7326_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7326_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7326_Desc = {
     Text = "Avverti un senso di appagamento. Il loro sguardo tremola nel cielo notturno sopra di te, per poi fissarsi su un altro."
   },
   Event_7326_Name = {
     Text = "Occhio della Cupola"
   },
-  Event_7327_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7327_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7327_Desc = {
     Text = "Non puoi sfuggire a quello sguardo inquietante, né puoi resistere ai doni degli dèi."
   },
@@ -13699,7 +16656,9 @@ La farfalla schiva il tuo gesto ostile e svanisce silenziosamente in lontananza.
   Event_7328_Name = {
     Text = "Compagno di viaggio insolito IV"
   },
-  Event_7329_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7329_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7329_Desc = {
     Text = "Ramona si sporse in avanti, sperando di sentire di più sul \"Camice Bianco\". \"Qualcuno sta origliando!\" La voce del fonografo si alzò improvvisamente: \"Origliando, origliando, origliando!\""
   },
@@ -13740,7 +16699,9 @@ Il ragazzo ti stringe la mano per esprimere la sua gratitudine.
   Event_7332_Name = {
     Text = "Flagello del Gatto Notturno"
   },
-  Event_7333_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7333_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7333_Desc = {
     Text = "Gli chiedi indicazioni per il Museo delle Cere.\nStrano, è la quinta volta che lo incontri stanotte. Gli hai acceso il fuoco cinque volte e chiesto indicazioni cinque volte.\nEppure, non riesci ancora a ricordare dove si trovi il Museo delle Cere, così come continui a imbatterti in lui."
   },
@@ -13768,14 +16729,16 @@ Il ragazzo ti stringe la mano per esprimere la sua gratitudine.
   Event_7335_Name = {
     Text = "Calore Residuo"
   },
-  Event_7336_ChoiceDesc1 = {Text = "[Chase]"},
+  Event_7336_ChoiceDesc1 = {Text = "[Chase It]"},
   Event_7336_Desc = {
     Text = "Hai perquisito con cura la parete e infine hai scoperto un ingresso nascosto alla fogna dietro i cespugli. Ti sei trascinato attraverso la fogna, ma il Mostro era già fuggito."
   },
   Event_7336_Name = {
     Text = "Vicolo Cieco"
   },
-  Event_7337_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7337_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7337_Desc = {
     Text = "Gli uccelli seguono le proprie regole. Non agiscono secondo la tua volontà, né hai il diritto di interferire con le leggi della natura."
   },
@@ -13794,7 +16757,9 @@ Il ragazzo ti stringe la mano per esprimere la sua gratitudine.
   Event_7338_Name = {
     Text = "Frammento di Memoria: Birra"
   },
-  Event_7339_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7339_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7339_Desc = {
     Text = [[
 "Vorrei tanto cantare di nuovo con te..."
@@ -13824,7 +16789,9 @@ I lamenti folli e distorti di Sarah si interruppero all'improvviso, il suo volto
   Event_7341_Name = {
     Text = "Cartelle Cliniche"
   },
-  Event_7342_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7342_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7342_Desc = {
     Text = "Un muro apparentemente ordinario. Non hai potuto fare a meno di bussarvi, ma non sembrava solido."
   },
@@ -13849,21 +16816,27 @@ I lamenti folli e distorti di Sarah si interruppero all'improvviso, il suo volto
   Event_7343_Tips1 = {
     Text = "Reliquia d'argento non ancora acquisita"
   },
-  Event_7344_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7344_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7344_Desc = {
     Text = "Un Fantasma da un futuro remoto, occultato nei burroni di Elworth."
   },
   Event_7344_Name = {
     Text = "Fantasma del Vulcano"
   },
-  Event_7345_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7345_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7345_Desc = {
     Text = "Una farfalla si frantuma nel tuo palmo, come un soffitto di vetro che improvvisamente va in pezzi, frammenti che cadono, cadono, cadono a terra—"
   },
   Event_7345_Name = {
     Text = "Miraggio del ponte d'acciaio"
   },
-  Event_7346_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7346_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7346_Desc = {
     Text = "Aspettiamo che emergano dalle ombre."
   },
@@ -13900,14 +16873,18 @@ La Nebbia attorno ad esso fluttua ritmicamente, come se fosse perturbata dal suo
   Event_7349_Name = {
     Text = "Riti Pre-Viaggio"
   },
-  Event_7350_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7350_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7350_Desc = {
     Text = "In ogni caso, è scortese ficcare il naso nella vita privata altrui."
   },
   Event_7350_Name = {
     Text = "Presenza Inscritta"
   },
-  Event_7351_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7351_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7351_Desc = {
     Text = "Dev'essere un'Illusione momentanea."
   },
@@ -13932,7 +16909,9 @@ La Nebbia attorno ad esso fluttua ritmicamente, come se fosse perturbata dal suo
   Event_7353_Name = {
     Text = "Spiritello notturno"
   },
-  Event_7354_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7354_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7354_Desc = {
     Text = [[
 Nel panico, emetti un grido acuto.
@@ -13942,7 +16921,9 @@ Cogliendo l'occasione, fuggi immediatamente.]]
   Event_7354_Name = {
     Text = "Palude Cupa"
   },
-  Event_7355_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7355_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7355_Desc = {
     Text = [[
 Torcendoti, contorcendoti, strisciando... Hai tentato ogni metodo per sfuggire a quelle fastidiose braccia.
@@ -13951,7 +16932,9 @@ Alla fine, sei riuscito a fuggire al costo di un'uniforme nuova di zecca, due co
   Event_7355_Name = {
     Text = "Palude Cupa"
   },
-  Event_7356_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7356_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7356_Desc = {
     Text = [[
 
@@ -13961,7 +16944,9 @@ Doll si avvicina, aggiustando la posizione della tua spilla. "Indica che ci sono
   Event_7356_Name = {
     Text = "Spilla Inquieta"
   },
-  Event_7357_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7357_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7357_Desc = {
     Text = [[
 Non hai alcun motivo di accettare le offerte somministrate dai Devoti del Portatore di Luce.
@@ -13970,7 +16955,9 @@ Un corvo, scuotendo con disappunto le sue sudice e grottesche teste ammassate, e
   Event_7357_Name = {
     Text = "Corvo Maledetto"
   },
-  Event_7358_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7358_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7358_Desc = {
     Text = "\"Anche questa fu una mia decisione,\" dice la figura che stringe un orso. \"Ma lei diventerà la sua marionetta, e moriranno tutti.\nE tu sarai stato complice di questa tragedia.\"\nUn senso di colpa lacerante ti sopraffà. Le sagome svaniscono, lasciandoti con le mani strette al petto, incerto se si trattasse di una Proiezione o di un Fantasma generato dallo Stress mentale."
   },
@@ -14003,7 +16990,9 @@ Si dibatte disperatamente nella tua mano, poi esplode in un caldo schizzo.]]
   Event_7360_Name = {
     Text = "Canto dei Corvi"
   },
-  Event_7361_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7361_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7361_Desc = {
     Text = [[
 Ti copri le orecchie e chiudi gli occhi.
@@ -14013,45 +17002,59 @@ In questo istante, avverti una calma senza precedenti.]]
   Event_7361_Name = {
     Text = "Canto dei Corvi"
   },
-  Event_7362_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7362_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7362_Desc = {
     Text = "Il Dominio è irto di pericoli. Non tutte le luci servono da fari guida.\nAlcune sono candele che attirano le falene verso la loro rovina."
   },
   Event_7362_Name = {
     Text = "Bagliore Notturno"
   },
-  Event_7363_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7363_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7363_Desc = {
     Text = "\"Sei morto da tempo, e non puoi tornare a La Nostra Casa.\" La tua voce è fredda Come Se fosse l'Ululato del Vento sulla Distesa di Neve di Ross. L'Espressione del viaggiatore non cambia affatto, Come Se le cose dovessero andare così. Ti afferra di nuovo la mano: \"Aiutami! Sono un Soldato, incaricato di recarmi nelle lontane terre d'Oriente…\""
   },
   Event_7363_Name = {Text = "Divoratore"},
-  Event_7364_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7364_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7364_Desc = {
     Text = "Il telegrafo è rotto. Immagina la disperazione del suo proprietario nella tempesta... proprio come la tua, adesso."
   },
   Event_7364_Name = {
     Text = "Telegramma Silenzioso"
   },
-  Event_7365_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7365_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7365_Desc = {
     Text = "\"Vai avanti cinquanta iarde, gira a sinistra, poi a destra, poi di nuovo a sinistra...\nPoi continua a camminare fino in fondo, e la tua casa sarà proprio lì.\"\nIl viaggiatore fu colmo di gioia. Salutò con un cenno e poi se ne andò.\nHai fatto un respiro profondo, e all'improvviso hai sentito qualcuno afferrarti la mano. Quella voce familiare riecheggiò nel tuo orecchio ancora una volta:\n\"Per favore, salvami.\nSono un soldato, inviato nel lontano Oriente...\""
   },
   Event_7365_Name = {Text = "Divoratore"},
-  Event_7366_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7366_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7366_Desc = {
     Text = "Sei finalmente riuscito a uscire dal labirinto.\nIn quell'istante, realizzi improvvisamente che questo Museo delle Cere è vivo.\nTutta la stranezza, la bellezza e la crudeltà sono intrecciate attraverso un antico Rito.\nE al cuore del Rito si trova Rogers."
   },
   Event_7366_Name = {
     Text = "Labirinto di Occhi"
   },
-  Event_7367_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7367_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7367_Desc = {
     Text = "\"È divertente il Gioco di Ruolo, Custode?\" Ramona ti tira la manica. \"L'uscita non è lontana. Spero che riuscirai a mantenere questo umorismo davanti a Lady Daffodil.\""
   },
   Event_7367_Name = {
     Text = "Frammento di Ricordi: Sogno del Passato Ritrovato"
   },
-  Event_7368_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7368_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7368_Desc = {
     Text = "\"È difficile per un Risvegliatore resistere alla volontà del Connettore,\" rispondi, \"ma non rinunceremo.\""
   },
@@ -14061,19 +17064,25 @@ In questo istante, avverti una calma senza precedenti.]]
   Event_7369_ChoiceDesc1 = {
     Text = "[Enter] Attraverso il muro, addentrati più in profondità."
   },
-  Event_7369_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7369_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7369_Desc = {
     Text = "Ti avvicini al muro, e questo si contorce improvvisamente come se cercasse di risucchiarti."
   },
   Event_7369_Name = {
     Text = "Spazio Distorto"
   },
-  Event_7370_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7370_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7370_Desc = {
     Text = "\n\"No, non è vero. Rispetto agli scarafaggi, almeno voi avete dei corpicini pelosi.\nNessuno può resistere a un corpicino peloso.\"\nI topi sussurrarono tra loro e alla fine concordarono con il tuo punto di vista.\n\"Beh, non è che ci sia poi tutto questo pelo.\"\nRicevere un complimento fa sempre piacere. Prima di andarsene, i topi ti fecero un piccolo regalo"
   },
   Event_7370_Name = {Text = "Peste"},
-  Event_7371_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7371_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7371_Desc = {
     Text = "\"Sono d'accordo! Umani e ratti non possono coesistere!\"\nI ratti sembravano un po' arrabbiati, mostrando le loro zanne bianche.\n\"Allora perché sei ancora qui? Prendi le tue cose e non tornare mai più.\""
   },
@@ -14092,7 +17101,10 @@ In questo istante, avverti una calma senza precedenti.]]
     Text = "[Take a closer look] Ottieni la Reliquia \"(RelicConfig.Arg1)\", ma sviluppi il Sintomo \"(Skill.Arg2)\"."
   },
   Event_7373_Desc = {
-    Text = "\"Tap tap...\"\nLa macchina da scrivere, come un vecchio ubriacone che aveva bevuto un whiskey di troppo, balbettava mentre sputava inchiostro nero.\nNotasti subito il nome «Mason» e sfilasti prontamente il foglio dal rullo."
+    Text = [[
+"Tap tap..."
+La macchina da scrivere, come un vecchio ubriacone che aveva bevuto un whiskey di troppo, balbettava mentre sputava inchiostro nero.
+Notasti subito il nome "Mason" e sfilasti prontamente il foglio dal rullo.]]
   },
   Event_7373_Name = {
     Text = "Macchina da scrivere"
@@ -14117,14 +17129,18 @@ Siamo da tempo affascinati dai misteri dell'universo."]]
   Event_7375_ChoiceDesc1 = {
     Text = "[Follow the Instructions] Aumenta gli HP massimi di Arg1"
   },
-  Event_7375_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7375_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7375_Desc = {
     Text = "Tenti di usare il potere di tracciamento della Chiave d'argento per localizzare la Giunzione più vicina, ma le informazioni che ricevi contengono sottili anomalie, come se fossero state alterate da un'interferenza."
   },
   Event_7375_Name = {
     Text = "Contatto Anomalo"
   },
-  Event_7376_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7376_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7376_Desc = {
     Text = [[
 Pulisci delicatamente la Macchina da scrivere con il fazzoletto di lino standard del tuo kit da Studente Mythag.
@@ -14133,7 +17149,9 @@ La Macchina da scrivere si calma. Quanto al fazzoletto sporco... resta nel Domin
   Event_7376_Name = {
     Text = "Sussurro della Macchina da Scrivere"
   },
-  Event_7377_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7377_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7377_Desc = {
     Text = "Osservi attentamente e, attraverso le macchie d'inchiostro ondeggianti e sovrapposte, un nome emerge debolmente: \"Fingal Johansen\".\nChi è costui?"
   },
@@ -14165,7 +17183,9 @@ La Macchina da scrivere si calma. Quanto al fazzoletto sporco... resta nel Domin
   Event_7379_Name = {
     Text = "Evento 354 (In Sviluppo)"
   },
-  Event_7380_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7380_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7380_Desc = {
     Text = [[
 Voci di fanciulli fluiscono da sotto i tasti del pianoforte.
@@ -14204,14 +17224,18 @@ Si intrecciano con i tuoi passi, echeggiando nella sala espositiva deserta.]]
   Event_7382_Name = {
     Text = "Presenza Inscritta"
   },
-  Event_7383_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7383_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7383_Desc = {
     Text = "Il lontano, immobile orologio da tasca sembra incalzarti, ricordandoti di non cadere nelle trappole del tempo e dello spazio."
   },
   Event_7383_Name = {
     Text = "Sguardo Divino"
   },
-  Event_7384_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7384_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7384_Desc = {
     Text = [[
 Fanghiglia nera ti gocciola sul viso, provocando un prurito pungente.
@@ -14240,14 +17264,18 @@ La farfalla schiva il tuo gesto ostile e svanisce silenziosamente in lontananza.
   Event_7386_Name = {
     Text = "Sotto lo Specchio"
   },
-  Event_7387_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7387_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7387_Desc = {
     Text = "Ali nere caddero sul suolo umido del vicolo, trasformandosi in una D-melma nera e fangosa."
   },
   Event_7387_Name = {
     Text = "Stormo di Corvi Frenetici"
   },
-  Event_7388_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7388_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7388_Desc = {
     Text = "\"La signorina Daffodil apprezzerà il suo umorismo.\" Ramona fece un cenno, e il Fantasma si dissolse. \"Non lasci che lei stessa diventi il prezzo del viaggio dimensionale.\""
   },
@@ -14320,7 +17348,9 @@ La farfalla schiva il tuo gesto ostile e svanisce silenziosamente in lontananza.
   Event_7393_Name = {
     Text = "Frammento di Luna d'Argento"
   },
-  Event_7394_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7394_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7394_Desc = {
     Text = "Raccogli alcuni fiocchi di neve che cadono e li osservi da vicino. Si sciolgono in una D-melma scura e densa invece che in gocce limpide."
   },
@@ -14343,7 +17373,9 @@ La farfalla schiva il tuo gesto ostile e svanisce silenziosamente in lontananza.
   Event_7395_Tips1 = {
     Text = "Reliquia d'argento non ancora acquisita"
   },
-  Event_7396_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7396_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7396_Desc = {
     Text = "Il fantasma ti saluta con un cenno prima di svanire. Non restano che la neve gelida e le montagne imponenti."
   },
@@ -14377,7 +17409,9 @@ La farfalla schiva il tuo gesto ostile e svanisce silenziosamente in lontananza.
   Event_7398_Name = {
     Text = "Fuoco Pallido"
   },
-  Event_7399_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7399_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7399_Desc = {
     Text = [[
 Tu e l'ombra restavate sotto il lampione, in silenzio.
@@ -14429,7 +17463,9 @@ Non riesci a resistere e allunghi la mano; la Fragile tela si dissolve all'istan
   Event_7402_Name = {
     Text = "Eredità Antica"
   },
-  Event_7403_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7403_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7403_Desc = {
     Text = "Hai visto simili ritratti in molti luoghi del regno.\n\"La Regina\" si erge al centro, raggiante tra rose nere.\nTranne per un dettaglio — il suo volto è stato crudelmente scavato via, lasciando un vuoto annerito e carbonizzato.\nA tutt'oggi, non riesci ancora a scorgere il vero volto della Regina."
   },
@@ -14451,7 +17487,9 @@ Non riesci a resistere e allunghi la mano; la Fragile tela si dissolve all'istan
   Event_7404_Name = {
     Text = "Sentieri Biforcati"
   },
-  Event_7405_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7405_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7405_Desc = {
     Text = "La voce di Daffodil si interruppe per un istante.\n\"Oh, hai scelto questo? Un'ottima scelta. Come ricompensa, ti farò un regalo speciale.\"\n\"Non conosco bene quella bambina, ma ho una congettura riguardo a Francis. Credo che l'emozione che la domina e le conferisce il potere di 'vedere' sia un intenso rimorso. Mi chiedo quale scelta farà riguardo a questo rimorso...\""
   },
@@ -14476,14 +17514,18 @@ Non riesci a resistere e allunghi la mano; la Fragile tela si dissolve all'istan
   Event_74069_Name = {
     Text = "Coscienza Non Ancora Perduta"
   },
-  Event_7406_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7406_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7406_Desc = {
     Text = "Sollevi con cura il roditore dalla bilancia. Il suo respiro è regolare, il corpicino peloso è caldo nel palmo della tua mano."
   },
   Event_7406_Name = {
     Text = "Ragione e sentimento"
   },
-  Event_7407_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7407_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7407_Desc = {
     Text = [[
 Il fioco Nucleo d'Argento esplode in uno splendore abbagliante, ma svanisce in un istante, lasciando nella mano solo cenere indistinguibile dal suolo.
@@ -14492,9 +17534,11 @@ Il Nucleo d'Argento, prosciugato della sua ultima Gnosi, non riesce a riforgiare
   Event_7407_Name = {
     Text = "Prova dell'Essere"
   },
-  Event_7408_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7408_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7408_Desc = {
-    Text = "『Non conosco quella bambina, ma ho un'ipotesi riguardo a Francis. Credo che l'emozione che l'ha controllata e le ha conferito il potere di 'vedere' sia un profondo rimpianto. Mi chiedo quale scelta farà a causa di questo rimpianto...』"
+    Text = "'Non conosco quella bambina, ma ho un'ipotesi riguardo a Francis. Credo che l'emozione che l'ha controllata e le ha conferito il potere di 'vedere' sia un profondo rimpianto. Mi chiedo quale scelta farà a causa di questo rimpianto...'"
   },
   Event_7408_Name = {
     Text = "Tempo suggerimento"
@@ -14526,14 +17570,18 @@ Il Nucleo d'Argento, prosciugato della sua ultima Gnosi, non riesce a riforgiare
   Event_7410_Name = {
     Text = "Labirinto di Occhi"
   },
-  Event_7411_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7411_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7411_Desc = {
     Text = "Ritrai le mani con grande sforzo, udendo chiaramente il suono delle ossa che si spezzano.\nQuesto è il prezzo che paghi per la tua curiosità."
   },
   Event_7411_Name = {
     Text = "Impeto d'Ispirazione"
   },
-  Event_7412_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7412_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7412_Desc = {
     Text = [[
 Hai esaminato attentamente la fotocamera, la cui pelle e le finiture nero-oro emanavano una lucentezza elegante.
@@ -14542,7 +17590,9 @@ L'obiettivo era puntato su di te, come se scrutasse e spiasse...]]
   Event_7412_Name = {
     Text = "Innocenza Registrata"
   },
-  Event_7413_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7413_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7413_Desc = {
     Text = "Hai estratto senza pietà un'altra pellicola nascosta dentro la fotocamera, rivelando immagini che ti hanno lasciato senza parole.\nLa pellicola non sviluppata aveva fedelmente registrato— te, disteso in una pozza di fango nero."
   },
@@ -14564,28 +17614,36 @@ Sembra esserci un indizio nascosto nella tastiera, in attesa che dita innocenti 
   Event_74145_Name = {
     Text = "Inchiostro Spettrale"
   },
-  Event_74146_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74146_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74146_Desc = {
-    Text = "Ti addentri in un vicolo buio, la nebbia rode i tuoi vestiti, mentre le ombre alle tue spalle si scindono in innumerevoli paia di occhi. Il rintocco della campana arrugginita porta con sé un presagio umido.\n\nSai che tutti i sentieri tortuosi finiranno per collassare in un bozzolo di cicli — prima dell'alba putrida, ti ricongiungerai con il tuo stesso riflesso."
+    Text = "Ti addentri in un vicolo buio, la nebbia rode i tuoi vestiti, mentre le ombre dietro di te si dividono in innumerevoli paia di occhi. Il rintocco della campana arrugginita porta con sé un presagio umido.\n\nSai che tutti i sentieri tortuosi finiranno per collassare in un bozzolo di cicli—prima dell'alba marcia, ti ricongiungerai con il tuo stesso riflesso."
   },
   Event_74146_Name = {
     Text = "Ceneri del Tempo"
   },
-  Event_74147_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74147_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74147_Desc = {
     Text = "In silenzio, tracci un segno sul petto, offrendo una preghiera muta per i defunti.\nIn questo mondo annientato, troppe cose sfuggono alla tua capacità di salvare.\nL'osso riluce, rivelando un barlume di un Tesoro segreto un tempo caro al suo proprietario ormai defunto."
   },
   Event_74147_Name = {
     Text = "Ossa Sbiadite"
   },
-  Event_74148_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74148_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74148_Desc = {
     Text = "\"L'Onnipotente ricorda la tua misericordia. L'Onnipotente veglierà su di noi, riscattandoci dal peso della sofferenza.\"\n\nIl suo fantasma svanisce gradualmente, e il suono della musica sacra si trasforma nell'incessante ululare del vento."
   },
   Event_74148_Name = {
     Text = "Preghiera dell'Organo"
   },
-  Event_74149_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74149_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74149_Desc = {
     Text = [[
 Spingi delicatamente lo Scheletro esposto, che lentamente sprofonda nella melma nera, svanendo senza lasciare traccia.
@@ -14605,21 +17663,27 @@ Mentre le parole di Daffodil svaniscono, un enorme mostro appare dinanzi a te.]]
   Event_7414_Name = {
     Text = "Tempo suggerimento"
   },
-  Event_74150_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74150_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74150_Desc = {
     Text = "Giocattoli così macabri non dovrebbero esistere nella torre dell'orologio dove si nasconde Jenkin; questo suono ha origine nella tua mente, nella tua memoria.\nRicordi le sensazioni che provasti quando eri un Cervello in una Vasca — le correnti elettriche convertite dalle onde sonore.\nQuello strano rumore diventa gradualmente normale e rassicurante, trasformandosi in una fluida melodia classica che si ripete incessantemente nella tua mente."
   },
   Event_74150_Name = {
     Text = "Echi del campanile"
   },
-  Event_74151_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74151_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74151_Desc = {
     Text = "Quelli non sono gatti... sono i Fedeli della luce del tempio agitati.\nSotto il velo nero, odio e ostilità trasudano. I mormorii graffiano la tua coscienza, portando allucinazioni bizzarre e inspiegabili."
   },
   Event_74151_Name = {
     Text = "Mormorio Felino"
   },
-  Event_74152_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74152_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74152_Desc = {
     Text = [[
 Si aggrappano alle tue scarpe, ti afferrano la caviglia; sono avidi, sono affamati, e si sforzano di trascinarti nell'abisso in cui dimorano.
@@ -14641,19 +17705,23 @@ Involontariamente, qualcosa ti cade.]]
   Event_74153_Name = {
     Text = "Incubo Rinato"
   },
-  Event_74154_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74154_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74154_Desc = {
     Text = [[
-Odi sussurri inquietanti.
+Senti sussurri inquietanti.
 
-"Veniamo dalle montagne e dalle paludi di stelle lontane. I nostri corpi sono lo stoppino e il combustibile delle lanterne, e daremo fuoco alla legna della terra, illuminando il sentiero verso un nuovo mondo."]]
+"Veniamo dalle montagne e dalle paludi di stelle lontane. I nostri corpi sono lo stoppino e il combustibile delle lanterne, e incendieremo la legna della terra, illuminando il cammino verso un nuovo mondo."]]
   },
   Event_74154_Name = {
     Text = "Mormorio Felino"
   },
-  Event_74155_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74155_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74155_Desc = {
-    Text = "Tramonto, campanile, uccelli in volo...\nLa ragazza si tolse la benda dall'occhio, e Lo Sguardo delle sue pupille grigie ti inchiodò sul posto.\nIllusioni, come Miraggi, svanirono non appena apparvero, eppure le inquietudini persistenti non potevano essere dissipate."
+    Text = "Tramonto, campanile, uccelli in volo...\nLa ragazza si tolse la benda dall'occhio, e lo sguardo delle sue pupille grigie ti immobilizzò.\nIllusioni, come miraggi, svanirono non appena apparvero, eppure le preoccupazioni persistenti non potevano essere dissipate."
   },
   Event_74155_Name = {
     Text = "Benda Bianca"
@@ -14672,21 +17740,27 @@ Le Memorie ti stringono il cuore.]]
   Event_74156_Name = {
     Text = "Benda Bianca"
   },
-  Event_74157_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74157_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74157_Desc = {
     Text = "La mano trasparente scivola con grazia sui tasti bianchi e neri, eppure le onde sonore che produce sono frammentate, simili a un carillon discordante. Ogni nota emette un lamento dissonante, come un grido d'aiuto nell'angoscia.\nInfine, l'esecuzione si arresta bruscamente su un accordo inerme.\nCiò che non si è potuto ottenere in vita ora indugia in questo istante, lasciando dietro di sé un profondo senso di rimpianto."
   },
   Event_74157_Name = {
     Text = "Sonata del Rimpianto"
   },
-  Event_74158_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74158_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74158_Desc = {
     Text = "\"Cara Sig.ra Sarah:\nCon la presente rassegno le mie dimissioni dalla posizione di assistente presso l'ospizio.\nNon posso più sostenere la vostra filosofia. I vostri insegnamenti sono fuorvianti; i bambini del Distretto Est non dovrebbero crescere sotto la vostra influenza, né dovrebbero credere nella pura bontà e nel dare disinteressato.\nUn giorno, usciranno da sotto le vostre ali per apprendere le regole di sopravvivenza del Distretto Est.\n.....\"\n\nIl resto della lettera è sfocato e illeggibile, macchiato da un liquido scuro."
   },
   Event_74158_Name = {
     Text = "Inchiostro Spettrale"
   },
-  Event_74159_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74159_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74159_Desc = {
     Text = "\"Ciò che posso offrire ai fanciulli è solo un tetto per ripararli dalla pioggia e cibo appena sufficiente a non farli morire di fame. Se non fosse per il gentile Sig. Rogers che porta il dottore, non avrebbero nemmeno una pillola quando si ammalano.\nNon ho letto molti libri; assicurarmi che non muoiano di freddo o di fame per le strade è tutto ciò che posso fare.\nNon ho mai interferito con il tipo di persone che scelgono di diventare, ma devono sopravvivere.\n.....\""
   },
@@ -14708,7 +17782,9 @@ Le Memorie ti stringono il cuore.]]
   Event_7415_Name = {
     Text = "Un'altra Lettera di Soccorso"
   },
-  Event_74160_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74160_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74160_Desc = {
     Text = "\"Grazie. Il potere creativo dell'Onnipotente rimodellerà infine le nostre forme, portandoci luce e fiamma eterne.\n\nQuando raggiungerò la fine, offrirò benedizioni per te al cospetto dell'Onnipotente.\"\n\nIl suo fantasma svanisce gradualmente, e il suono della musica sacra si trasforma nell'incessante ululare del vento."
   },
@@ -14727,7 +17803,9 @@ Le Memorie ti stringono il cuore.]]
   Event_74161_Name = {
     Text = "Ossa Sbiadite"
   },
-  Event_74162_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74162_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74162_Desc = {
     Text = [[
 Ti addentri dritto nella nebbia, i fantasmi si aggrappano al tuo corpo come una ragnatela, sensazioni gelide penetrano nelle ossa.
@@ -14747,12 +17825,14 @@ Quando li oltrepassi, dietro di te non resta che illusione, e davanti, altre fig
     Text = "[Leave] Acquisisci la Reliquia d'argento [(RelicConfig.Arg1)]"
   },
   Event_74163_Desc = {
-    Text = "La polvere giace fitta come una pesante cortina sulle strade, e ogni passo sembra come se stessi calpestando le ceneri del tempo.\nIn lontananza, due figure oscure si stagliano nella foschia, come fantasmi del passato, sussurrando racconti da tempo dimenticati.\nL'immaginazione in fuga evoca fantasmi terrificanti, contorti e striscianti, come presagi di sventura futura, che gravano pesantemente sul tuo respiro.\nSai che la strada davanti a te non farà che oscurarsi, eppure i tuoi passi non possono e non devono arrestarsi."
+    Text = "La polvere giace fitta come un pesante sipario sulle strade, e ogni passo sembra come se stessi calpestando le ceneri del tempo.\nIn lontananza, due figure oscure si stagliano nella nebbia, come fantasmi del passato, sussurrando storie dimenticate da tempo.\nL'immaginazione sfrenata evoca spaventosi fantasmi, contorti e striscianti, come presagi di sventura futura, gravando pesantemente sul tuo respiro.\nSai che la strada davanti a te diventerà solo più cupa, eppure i tuoi passi non possono e non devono fermarsi."
   },
   Event_74163_Name = {
     Text = "Ceneri del Tempo"
   },
-  Event_74164_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74164_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74164_Desc = {
     Text = [[
 Schivi per un soffio il primo feroce attacco di Sarah.
@@ -14800,7 +17880,9 @@ La prossima volta, potresti non essere altrettanto fortunato.]]
   Event_74167_Name = {
     Text = "Mormorio Felino"
   },
-  Event_74168_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74168_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74168_Desc = {
     Text = "Il tessuto economico è un po' ruvido al tatto, ma è stato comunque accuratamente pulito.\nPrenditene cura e attendi il giorno in cui verrà restituito al suo legittimo proprietario."
   },
@@ -14834,7 +17916,9 @@ Hai davvero il diritto di giudicarli?]]
   Event_7416_Name = {
     Text = "Carne Riforgiata"
   },
-  Event_74170_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74170_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74170_Desc = {
     Text = [[
 Devi cercare di salvarli.
@@ -14855,14 +17939,18 @@ Ma non lasciarti assimilare da loro.]]
   Event_74171_Name = {
     Text = "Ultimo Sguardo"
   },
-  Event_74172_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74172_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74172_Desc = {
     Text = "Alzi la mano per sfiorare goffamente i tasti illusori del pianoforte.\nI tasti risuonano e si intrecciano, ogni nota come una goccia di rugiada—limpida e trasparente. L'esecuzione sapiente e squisita non proviene dalle tue dita.\nIn uno stato di torpore, scorgi un paio di mani informi e affusolate che ricoprono le tue, muovendosi su e giù seguendo il flusso dell'esecuzione.\nIl tempo sembra congelarsi, finché l'ultima nota persistente del pianoforte non svanisce.\nOdi un sospiro di appagamento."
   },
   Event_74172_Name = {
     Text = "Sonata del Rimpianto"
   },
-  Event_74173_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74173_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74173_Desc = {
     Text = "La coscienza che muta di continuo è instabile, e devi eliminare le distrazioni prive di senso.\nConcentri l'attenzione su Jenkin davanti a te, e il suono del Fonografo sfuma gradualmente, dissolvendosi nella nebbia."
   },
@@ -14901,14 +17989,18 @@ La puntina distorta scivola sui solchi a spirale danneggiati, producendo un trem
   Event_74175_Name = {
     Text = "Sonata del Rimpianto"
   },
-  Event_74176_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74176_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74176_Desc = {
     Text = "Il Desiderio di sopravvivere vi ribolle nel petto, e impartite il comando senza esitazione.\nDopo aver sfondato l'assedio e voltandovi a guardare, quella stella è stata sommersa dalla D-melma.\nNel vortice della D-melma, un suono acuto e ritmico riecheggia.\nToccate la superficie della D-melma, e una stella decomposta vi cade nel palmo."
   },
   Event_74176_Name = {
     Text = "Una Stella Caduta"
   },
-  Event_74177_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74177_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74177_Desc = {
     Text = [[
 Raccogli la stella, ma essa ha perso la sua lucentezza nel tuo palmo.
@@ -14918,7 +18010,9 @@ Nell'istante tra la vita e la morte, scarti di lato per schivare un attacco fero
   Event_74177_Name = {
     Text = "Una Stella Caduta"
   },
-  Event_74178_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74178_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74178_Desc = {
     Text = [[
 Le zanne aguzze celate nei Tentacoli ti lacerano la manica, e sangue caldo scorre lungo il polso come un rivolo cremisi.
@@ -14927,7 +18021,9 @@ Non riesci a leggere l'Espressione di Sarah, ma il cranio crepato emette un debo
   Event_74178_Name = {
     Text = "Incubo Rinato"
   },
-  Event_74179_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74179_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74179_Desc = {
     Text = "Vi guardate intorno, spostandovi a sinistra e a destra. Il suono è come un topo che gioca a nascondino con voi — a volte a sinistra, a volte a destra, ora lontano, ora vicino.\nVagate qua e là, ma il rumore si fa più forte. Lo stridio metallico acuisce il vostro disagio.\nD'impulso, vi toccate la tasca. Sebbene non troviate la fonte del suono, raccogliete un piccolo Tesoro segreto."
   },
@@ -14943,7 +18039,9 @@ Non riesci a leggere l'Espressione di Sarah, ma il cranio crepato emette un debo
   Event_7417_Name = {
     Text = "Tempo suggerimento"
   },
-  Event_74180_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74180_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74180_Desc = {
     Text = [[
 Distogli lo sguardo, evitando di incrociare i suoi occhi.
@@ -14952,7 +18050,9 @@ Eppure una forza ti fa ancora battere il cuore con ansia.]]
   Event_74180_Name = {
     Text = "Ultimo Sguardo"
   },
-  Event_74181_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74181_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74181_Desc = {
     Text = [[
 Juliette incrocia il tuo sguardo.
@@ -15007,21 +18107,27 @@ Tuttavia, il sorriso svanisce in un attimo, e gli altri non reagiscono... Sembra
   Event_7420_Name = {
     Text = "Eruzione di Delirio"
   },
-  Event_7421_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7421_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7421_Desc = {
     Text = "Premi delicatamente lo scacciapensieri. Tintinna sommessamente qualche volta prima di ammutolire. Si è già ritirato — per fare Ritorno solo negli Incubi."
   },
   Event_7421_Name = {
     Text = "Piccolo Carillon"
   },
-  Event_7422_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7422_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7422_Desc = {
     Text = "Il rintocco risuona brevemente prima di spegnersi nel silenzio. Si è ritirato — per tornare soltanto negli incubi."
   },
   Event_7422_Name = {
     Text = "Piccolo Carillon"
   },
-  Event_7423_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7423_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7423_Desc = {
     Text = "\"Niente male, sei molto cauto.\"\nAll'improvviso, una Voce Lontana giunse dai campanelli a vento.\n\"La cautela ti porterà una piccola ricompensa, ma nulla di più.\""
   },
@@ -15033,7 +18139,7 @@ Tuttavia, il sorriso svanisce in un attimo, e gli altri non reagiscono... Sembra
   },
   Event_74245_Desc = {
     Text = [[
-Tric trac, i dadi danzano eccitati dentro il bicchiere, danzano fino allo sfinimento.
+Tric trac, i dadi danzano eccitati dentro il bicchiere, danzando fino allo sfinimento.
 
 "Hai perso. Tuttavia, come ricompensa per avermi intrattenuto, puoi comunque ricevere un premio."]]
   },
@@ -15050,7 +18156,7 @@ Tric trac, i dadi danzano eccitati dentro il bicchiere, danzano fino allo sfinim
     Text = "[Ignore] Incidi l'Orazione [(EnchantConfig.Arg1)] su una Carta di comando casuale."
   },
   Event_74246_Desc = {
-    Text = "Sei profondamente intrappolato in un labirinto costruito di vapore e ingranaggi, con tubi d'ottone che si attorcigliano come ragnatele sopra la tua testa. Ogni respiro agita la densa nebbia di olio meccanico.\nQuadranti meccanici fuori controllo fremono sulle pareti, le loro lancette graffiano le scale graduali sprigionando scintille sporadiche, simili a lucciole morenti in un laboratorio vittoriano. Le giunture dei rivetti trasudano ruggine di rame, simili alle Ferite purulente di questo gigante d'acciaio, e il tuo orologio da tasca si è fermato da tempo—qui, il tempo è soltanto la Preghiera di ingranaggi che si intrecciano."
+    Text = "Sei profondamente intrappolato in un labirinto costruito di vapore e ingranaggi, con tubi d'ottone che si attorcigliano come ragnatele sopra di te. Ogni respiro agita la densa nebbia di olio meccanico.\nQuadranti meccanici fuori controllo tremano sulle pareti, i loro indicatori grattano contro le scale emettendo scintille sporadiche, simili a lucciole morenti in un laboratorio vittoriano. Le giunture dei rivetti trasudano ruggine di rame, simili alle ferite purulente di questo gigante d'acciaio, e il tuo orologio da tasca si è fermato da tempo—qui, il tempo non è che la preghiera di ingranaggi che si incastrano."
   },
   Event_74246_Name = {
     Text = "Labirinto di Vapore"
@@ -15071,17 +18177,21 @@ Giacciono silenziosamente sulle tavole viscide, come in attesa di un richiamo sc
   Event_74247_Name = {
     Text = "Messaggio di N"
   },
-  Event_74248_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74248_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74248_Desc = {
     Text = "\"Ho sognato un cataclisma che spazzava via ogni cosa, annegando lo splendore del passato. Provo rabbia verso la vita e impotenza di fronte a un futuro privo di speranza. Il mio spirito è dilaniato dalla paura; in questo imminente crollo, possa tu restare vigile e impedire a questo terribile fato di compiersi.\""
   },
   Event_74248_Name = {
     Text = "Sussurro delle Ultime Parole"
   },
-  Event_74249_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74249_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74249_Desc = {
     Text = [[
-Il fumo nero freme nella disperazione.
+Il fumo nero freme di disperazione.
 Poi i dadi svaniscono in un batter d'occhio.
 
 Solo una domanda persiste nella tua mente:
@@ -15090,7 +18200,9 @@ Di cosa sono fatti davvero questi dadi?]]
   Event_74249_Name = {
     Text = "Messaggio di N"
   },
-  Event_7424_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7424_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7424_Desc = {
     Text = "Ti volti e vedi un paio di scarpe di cuoio insieme a un riflesso umano sfocato.\nSembra essere un giovane gentiluomo.\n\"Scusi il disturbo, ma ha visto per caso un paio di scarpe Oxford nere?\"\n\"Ce n'è un paio proprio davanti a lei.\"\n\"No, no... Queste sono di pelle di capra, non di vacchetta.\nSono intrappolato in questo Museo delle Cere da dodici anni — devono essere le scarpe sbagliate...\"\nLa voce mormora, dissolvendosi a poco a poco."
   },
@@ -15120,41 +18232,41 @@ Di cosa sono fatti davvero questi dadi?]]
     Text = "[Look Back] Ricevi 50 Sigilli Neri"
   },
   Event_74251_Desc = {
-    Text = "Cammini per strade deserte, lasciando ad ogni passo impronte profonde nella cenere.\n\nLe vie della città sono come ragnatele, e tu sei una falena intrappolata in esse."
+    Text = "Cammini per strade deserte, lasciando impronte profonde a ogni passo nella cenere.\n\nLe strade della città sono come ragnatele, e tu sei una falena intrappolata in esse."
   },
   Event_74251_Name = {
     Text = "Città Cupa"
   },
-  Event_74252_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74252_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74252_Desc = {
     Text = "Nel momento in cui il portone a vapore si chiuse con un rombo, udisti la tua ombra venire strappata centimetro dopo centimetro dagli ingranaggi che si incastravano."
   },
   Event_74252_Name = {
     Text = "Labirinto di Vapore"
   },
-  Event_74253_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74253_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74253_Desc = {
     Text = "Scene ripetute continuano ad Aggiornarsi davanti ai tuoi occhi, e non hai via di fuga."
   },
   Event_74253_Name = {
     Text = "Labirinto di Vapore"
   },
-  Event_74254_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74254_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74254_Desc = {
     Text = "Il tempo è una coordinata priva di significato; solo La Verità è ciò che aneli."
   },
   Event_74254_Name = {
     Text = "Labirinto di Vapore"
   },
-  Event_74255_ChoiceDesc1 = {
-    Text = "[Three Points]"
-  },
-  Event_74255_ChoiceDesc2 = {
-    Text = "[Six Points]"
-  },
-  Event_74255_ChoiceDesc3 = {
-    Text = "[One Point]"
-  },
+  Event_74255_ChoiceDesc1 = {Text = "[3]"},
+  Event_74255_ChoiceDesc2 = {Text = "[6]"},
+  Event_74255_ChoiceDesc3 = {Text = "[1]"},
   Event_74255_Desc = {
     Text = "Chi oserebbe lanciare questi dadi portatori di sventura e follia?\nTu, sei tu.\nScegli—"
   },
@@ -15166,28 +18278,34 @@ Di cosa sono fatti davvero questi dadi?]]
   },
   Event_74256_Desc = {
     Text = [[
-Tric trac, i dadi danzano eccitati dentro il bicchiere, danzano fino allo sfinimento.
+Tric trac, i dadi danzano eccitati dentro il bicchiere, danzando fino allo sfinimento.
 
 "Hai perso. Tuttavia, come ricompensa per avermi intrattenuto, puoi comunque ricevere un premio."]]
   },
   Event_74256_Name = {
     Text = "Messaggio di N"
   },
-  Event_74257_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74257_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74257_Desc = {
     Text = "Il viaggio è avvolto in un'oscurità senza fine e un caos sconfinato.\nNon c'è tempo per contemplare il tuo destino. Devi dissipare la paura e raggiungere la tua destinazione prima che il giudizio finale discenda."
   },
   Event_74257_Name = {
     Text = "Città Cupa"
   },
-  Event_74258_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74258_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74258_Desc = {
     Text = "\"Mentre siedo nell'ombra degli anni, sentendo la mano gelida della morte avvicinarsi, il mondo esterno si fa sempre più cupo, colmo di sussurri di calamità. Temo il giudizio imminente, la resa dei conti per la nostra follia. Le strade sono pervase da un'aura minacciosa; temo che il nostro Giorno del Giudizio si avvicini rapidamente. La nostra civiltà vacilla sull'orlo del baratro, come se stesse per essere divorata dalla Distruzione, intrappolata dalla nostra stolta Arroganza.\""
   },
   Event_74258_Name = {
     Text = "Sussurro delle Ultime Parole"
   },
-  Event_74259_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74259_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74259_Desc = {
     Text = "Essere sfuggiti alla morte è già un'impresa rara; non dovresti chiedere di più.\nLe ombre di resti infranti e rovine ti chiamano ancora."
   },
@@ -15206,14 +18324,18 @@ Ripiega il questionario e ti indica la direzione in cui sono andati i fanciulli.
   Event_7425_Name = {
     Text = "Valutazione Psicologica"
   },
-  Event_74260_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74260_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74260_Desc = {
     Text = "Sei sotto il controllo di un grande potere o di un destino possente.\nUn breve riposo non può cambiare questa situazione, ma può almeno dare alle tue gambe stanche la forza per continuare a muoversi."
   },
   Event_74260_Name = {
     Text = "Città Cupa"
   },
-  Event_74261_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_74261_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_74261_Desc = {
     Text = "\"...La città non è più un rifugio caldo, ma una tomba nascosta, che nutre terrore e disperazione. Quei sogni un tempo vividi ora restano come schegge di paura. Non posso più fingere di essere impavido; il mondo davanti a me è come un Incubo dal quale non riesco a risvegliarmi.\""
   },
@@ -15225,7 +18347,7 @@ Ripiega il questionario e ti indica la direzione in cui sono andati i fanciulli.
   },
   Event_74262_Desc = {
     Text = [[
-Tric trac, i dadi danzano eccitati dentro il bicchiere, danzano fino allo sfinimento.
+Tric trac, i dadi danzano eccitati dentro il bicchiere, danzando fino allo sfinimento.
 
 "Hai perso. Tuttavia, come ricompensa per avermi intrattenuto, puoi comunque ricevere un premio."]]
   },
@@ -15259,14 +18381,18 @@ Tric trac, i dadi danzano eccitati dentro il bicchiere, danzano fino allo sfinim
   Event_7428_Name = {
     Text = "Compagno di viaggio insolito V"
   },
-  Event_7429_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7429_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7429_Desc = {
     Text = "I suoni caotici svaniscono gradualmente, le tue mani sono vuote, ma le emozioni fugaci sono già state registrate dalla chiave d'argento"
   },
   Event_7429_Name = {
     Text = "Libro del Nulla"
   },
-  Event_7430_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7430_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7430_Desc = {
     Text = "Tendi la mano nel caos, afferrando qualcosa dalla consistenza insolita che gradualmente prende forma nella tua mano."
   },
@@ -15282,14 +18408,18 @@ Tric trac, i dadi danzano eccitati dentro il bicchiere, danzano fino allo sfinim
   Event_7431_Name = {
     Text = "Compagno di viaggio insolito III"
   },
-  Event_7432_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7432_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7432_Desc = {
     Text = "Spaventato, il gatto nero dal pelo lucido lascia una sensazione bruciante sui tuoi polpastrelli prima di svanire nelle profondità della nebbia."
   },
   Event_7432_Name = {
     Text = "Flagello del Gatto Notturno"
   },
-  Event_7433_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7433_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7433_Desc = {
     Text = "Solo gli assurdi sogni di quegli stolti credenti nella follia."
   },
@@ -15332,7 +18462,9 @@ Tric trac, i dadi danzano eccitati dentro il bicchiere, danzano fino allo sfinim
   Event_7436_Name = {
     Text = "Impeto d'Ispirazione"
   },
-  Event_7437_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7437_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7437_Desc = {
     Text = [[
 Solo una creatura in affanno che cerca un pezzo di legno alla deriva su cui riposare...
@@ -15341,17 +18473,27 @@ Sospiri mentre il fluido nero dalla coda della farfalla ti gocciola sulla guanci
   Event_7437_Name = {
     Text = "Lepidotteri d'Ossidiana"
   },
-  Event_7438_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7438_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7438_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_7438_Name = {Text = "Crocevia"},
-  Event_7439_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7438_Name = {
+    Text = "Punto di Contatto"
+  },
+  Event_7439_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7439_Desc = {
     Text = "Hai accettato una richiesta di contatto dalla scuola. La voce familiare calma la tua mente. Raccogli le forze e prosegui."
   },
-  Event_7439_Name = {Text = "Crocevia"},
-  Event_7440_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7439_Name = {
+    Text = "Punto di Contatto"
+  },
+  Event_7440_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7440_Desc = {
     Text = "I tuoi dubbi restano sospesi nell'aria, senza risposta. Una calda luce gialla filtra dalla finestra, confortante come le memorie."
   },
@@ -15382,21 +18524,27 @@ Sospiri mentre il fluido nero dalla coda della farfalla ti gocciola sulla guanci
   Event_7442_Name = {
     Text = "Comunicazione di supporto"
   },
-  Event_7443_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7443_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7443_Desc = {
     Text = "Hai ceduto ai sussurri malevoli nel tuo orecchio. Un dolore lacerante, acuto come un ago, si torce in profondità nel tuo cranio.\n\n\"Smettila—ti prego smettila—ho fatto quello che chiedevi—falla smettere—\"\n\nTi stringi la testa in agonia, sentendo solo la risata beffarda e lontana dei corvi."
   },
   Event_7443_Name = {
     Text = "Canto dei Corvi"
   },
-  Event_7444_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7444_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7444_Desc = {
     Text = "Posto qui, potrebbe trattarsi di una delle due possibilità: qualcosa di trascurato o qualcosa di caro. Se è quest'ultimo caso, è meglio lasciarlo al suo proprietario."
   },
   Event_7444_Name = {
     Text = "Nucleo d'Argento Solitario"
   },
-  Event_7445_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7445_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7445_Desc = {
     Text = "I più felici sono coloro che ignorano."
   },
@@ -15416,7 +18564,9 @@ Sospiri mentre il fluido nero dalla coda della farfalla ti gocciola sulla guanci
   Event_7446_Name = {
     Text = "[To Be Packaged]"
   },
-  Event_7447_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7447_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7447_Desc = {
     Text = "\"Calmati,\" Ramona ti dà un colpetto sulla testa, \"sono solo frammenti del passato. Non so chi li abbia lasciati in questo passaggio dimensionale.\"\nIn effetti, c'è un profumo nostalgico."
   },
@@ -15447,14 +18597,18 @@ Sospiri mentre il fluido nero dalla coda della farfalla ti gocciola sulla guanci
   Event_7449_Name = {
     Text = "Calore Residuo"
   },
-  Event_7450_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7450_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7450_Desc = {
     Text = "Possano il vento e la neve concederti eterna tranquillità."
   },
   Event_7450_Name = {
     Text = "Eredità Antica"
   },
-  Event_7451_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7451_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7451_Desc = {
     Text = "Rimanete saldi, recitando la cantilena restando fedeli a voi stessi.\nNon vi fidate dei sussurri nelle vostre orecchie, affidandovi unicamente alla ragione umana.\nTuttavia... quando il terreno solido su cui fate affidamento viene inghiottito da una densa melma nera, cavarvi gli occhi per usarli come strumenti di osservazione sarà la vostra unica scelta nei vostri ultimi istanti."
   },
@@ -15468,14 +18622,18 @@ Sospiri mentre il fluido nero dalla coda della farfalla ti gocciola sulla guanci
     Text = "Koum è stata tirata via da te, schivando per un soffio un colpo. Ti ha rivolto un cenno di gratitudine e si è lanciata di nuovo contro il soggetto sperimentale."
   },
   Event_7452_Name = {Text = "Arena"},
-  Event_7453_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7453_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7453_Desc = {
     Text = "Din din...\nLe monete tintinnano nel portafoglio, producendo un suono nitido e piacevole.\nIl portafoglio mastica soddisfatto e lascia sfuggire un rutto.\nCommosso dalla tua generosità, abbassa completamente la guardia.\nOra è ai tuoi ordini."
   },
   Event_7453_Name = {
     Text = "Borsa Golosa"
   },
-  Event_7454_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7454_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7454_Desc = {
     Text = [[
 Una moneta di ottone cadde nell'abisso senza fondo, senza emettere alcun suono.
@@ -15495,7 +18653,9 @@ Questa era la sua silenziosa protesta.]]
     Text = "Celeste scuote la bussola che tiene in mano. Non parla, eppure un canto flebile riecheggia intorno a lei.\nQui, i canti dei marinai si intrecciano e si sovrappongono attraverso il tempo, uno shanty caotico eppure possente che ti guida e dirige il tuo sguardo verso l'altra estremità della nave."
   },
   Event_7455_Name = {Text = "Shanty"},
-  Event_7456_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7456_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7456_Desc = {
     Text = "Intervieni e interrompi la piccola sessione di esercitazione.\nDalla posizione delle dita alla teoria musicale di base, critichi ogni dettaglio senza pietà.\nLa musica si interrompe bruscamente, e sia il ragazzo che l'insegnante si voltano verso di te con lo stesso inquietante sorriso.\n133, 355, 244...\nIl pianoforte riprende a suonare, ancora orribilmente stonato.\nA quanto pare, non riescono a sentire nulla."
   },
@@ -15509,14 +18669,18 @@ Questa era la sua silenziosa protesta.]]
   Event_7457_Name = {
     Text = "Sigillo Nero"
   },
-  Event_7458_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7458_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7458_Desc = {
     Text = "Trovare quella persona misteriosa è più importante in questo momento. Con questo pensiero, Ramona se ne andò in fretta."
   },
   Event_7458_Name = {
     Text = "Orecchie Altrui"
   },
-  Event_7459_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7459_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7459_Desc = {
     Text = [[
 Abbandonati alla coscienza, sprofondando nel Mare profondo seguendo Il Sentiero delle Preghiere.
@@ -15533,7 +18697,9 @@ Vedi il paese dorato inabissato sul fondale, vedi le sculture di pietra immortal
     Text = "Ramona trafisse la gola del soggetto sperimentale con un singolo Affondo. Koum gettò via il corpo esanime e si lanciò verso il bersaglio successivo."
   },
   Event_7460_Name = {Text = "Arena"},
-  Event_7461_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7461_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7461_Desc = {
     Text = [[
 Il corvo si strappa le piume, proprio come gli esseri umani si mordono il proprio corpo.
@@ -15564,21 +18730,27 @@ In questo mondo di paura, scene simili sono comuni. Non puoi salvare tutti gli e
     Text = "Davanti a te si stende una fitta nebbia nera; addentrarsi avventatamente porterà sciagura.\nForse dovresti trovare un \"Riflettore\" per disperdere la nebbia."
   },
   Event_7463_Name = {Text = "???"},
-  Event_7464_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7464_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7464_Desc = {
     Text = "\"Una mascella che scricchiola come la tua? Non ho mai visto nulla di simile in vita mia.\"\nHai rifiutato la sgarbata richiesta del Signor Mascella. Il Signor Mascella ne fu estremamente deluso, ma riuscì a mantenere la Compostezza.\nPer ringraziarti del tuo paziente ascolto, ti ha fatto un piccolo dono."
   },
   Event_7464_Name = {
     Text = "Scricchiolio"
   },
-  Event_7465_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7465_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7465_Desc = {
     Text = "Hai acconsentito a questa bizzarra richiesta e hai portato con te il Signor Mandibola.\nRiposa nella tua tasca, schioccando incessantemente. Secondo la traduzione del tuo compagno, le sue parole esprimono per lo più gratitudine, nostalgia e rimpianto.\nQuanto al perché sia finito così? Il Signor Mandibola non vuole dilungarsi, dice soltanto:\n\"Lo sai. Quando fissi l'abisso di @2, @2 ricambia il tuo sguardo.\""
   },
   Event_7465_Name = {
     Text = "Scricchiolio"
   },
-  Event_7466_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7466_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7466_Desc = {
     Text = "È scivolato nella tua borsa come un pezzo di seta, il lieve aumento di peso appena percettibile, come se sussurrasse un sommesso ringraziamento.\nDopo di che, tutto fu silenzio."
   },
@@ -15595,21 +18767,27 @@ L'intero processo fila liscio, rafforzando la tua fiducia per l'indagine che ti 
   Event_7467_Name = {
     Text = "Porta arrugginita"
   },
-  Event_7468_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7468_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7468_Desc = {
     Text = "La voce ridacchiò profondamente, e increspature si formarono nel liquido ai tuoi piedi.\n\"Presto ti renderai conto che non c'è nulla che tu debba fare, se non affrontare la morte.\""
   },
   Event_7468_Name = {
     Text = "Ciò che Non Dovresti Cercare"
   },
-  Event_7469_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7469_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7469_Desc = {
     Text = "Scarti questa Memoria, strappando la tua coscienza dal conforto illusorio."
   },
   Event_7469_Name = {
     Text = "Abbraccio del Passato"
   },
-  Event_7470_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7470_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7470_Desc = {
     Text = "Solo un breve dormiveglia. Senza conforto, come potrai sopportare questa notte senza fine...?"
   },
@@ -15617,7 +18795,7 @@ L'intero processo fila liscio, rafforzando la tua fiducia per l'indagine che ti 
     Text = "Abbraccio del Passato"
   },
   Event_7471_ChoiceDesc1 = {
-    Text = "[Pick up the Photo] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
+    Text = "[Prendi la foto] Incidi l'Orazione \"(EnchantConfig.Arg1)\" su 1 di 3 Carte di comando."
   },
   Event_7471_Desc = {
     Text = "È una foto di gruppo.\nPersone abbattute accovacciate dietro sbarre di ferro, i volti colmi di sofferenza.\nUna foto cattura il tuo sguardo. È una giovane donna esile, il viso inespressivo.\nEscrescenze blasfeme si intrecciano attorno al suo corpo.\nNon riesci a vederne il volto, ma immagini che sarebbe priva di espressione."
@@ -15625,28 +18803,36 @@ L'intero processo fila liscio, rafforzando la tua fiducia per l'indagine che ti 
   Event_7471_Name = {
     Text = "Verbale Fedele"
   },
-  Event_7472_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7472_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7472_Desc = {
     Text = "Quelle sono le spoglie dell'uccello."
   },
   Event_7472_Name = {
     Text = "Stormo di Corvi Frenetici"
   },
-  Event_7473_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7473_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7473_Desc = {
     Text = "Hai rifiutato freddamente la richiesta del pianista.\nIl pianista, profondamente deluso, si strappò l'altro orecchio e li gettò entrambi dalla finestra.\n\"Tanto non mi servono.\"\nIl pianista malinconico, con le lacrime che gli rigavano il volto, suonò una serie di note strazianti."
   },
   Event_7473_Name = {
     Text = "Ascolta attentamente"
   },
-  Event_7474_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7474_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7474_Desc = {
     Text = "Le grida dello Spirito del Caos si fecero più acute, trasformandosi infine in un urlo lacerante che riecheggiò tutt'intorno.\nCon le tue offerte e un dolore ineluttabile, Esso sprofondò nuovamente nella melma."
   },
   Event_7474_Name = {
     Text = "Spirito del Caos"
   },
-  Event_7475_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7475_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7475_Desc = {
     Text = "Questo è un Passaggio Unidirezionale; non puoi tornare all'ingresso attraverso di esso."
   },
@@ -15669,12 +18855,16 @@ L'intero processo fila liscio, rafforzando la tua fiducia per l'indagine che ti 
   Event_7477_Name = {
     Text = "Compagno di viaggio insolito I"
   },
-  Event_7478_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7478_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7478_Desc = {
     Text = "Avanzi con passi tenaci.\nUn passo, due passi, tre passi...\nI passi alle tue spalle svaniscono nell'oscurità.\nVi incontrerete di nuovo."
   },
   Event_7478_Name = {Text = "Oxford"},
-  Event_7479_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7479_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7479_Desc = {
     Text = "Vi inchinate leggermente, sollevando il vassoio dal tavolo accanto a voi, trasformandovi nella Guardia della Principessa.\nQuanto a chi è diventata la fortunata Principessa — è stata, naturalmente, la vostra compagna più leale.\n\"Versami ancora il tè in faccia, e puoi scordarti gli appunti del mese prossimo.\"\nQuesto è l'avvertimento della Principessa per voi."
   },
@@ -15695,7 +18885,9 @@ Le urla di Sarah riecheggiano nella tua mente. Una debole, familiare voce emerge
   Event_7480_Name = {
     Text = "\"Sorella Sasha\""
   },
-  Event_7481_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7481_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7481_Desc = {
     Text = "\"...Non posso dire che non ci sia del vero in questo, ma il solo desiderio non risolverà il tuo problema con l'Entità Dissolta. Facciamo qualcosa di concreto.\""
   },
@@ -15712,21 +18904,27 @@ Le urla di Sarah riecheggiano nella tua mente. Una debole, familiare voce emerge
     Text = "Le reliquie formate dalla Gnosi stabilizzata possono forse generare melodie armoniose."
   },
   Event_7482_Name = {Text = "Dissonanza"},
-  Event_7483_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7483_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7483_Desc = {
     Text = "\"È un frammento di memoria di qualcuno che è entrato in questa dimensione,\" rispose Ramona, \"È facile imbattersi in questo mentre si attraversano le dimensioni. Fai attenzione a non confonderlo con le tue memorie.\""
   },
   Event_7483_Name = {
     Text = "Frammento di Ricordi: Whiskey"
   },
-  Event_7484_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7484_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7484_Desc = {
     Text = "Segui il ritmo del battito cardiaco e insegui il Bagliore. Non sarete separati, così come nessuno può distinguere con precisione il giorno dalla notte."
   },
   Event_7484_Name = {
     Text = "Atrio Sinistro"
   },
-  Event_7485_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7485_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7485_Desc = {
     Text = [[
 Continui ad accarezzare quelle mani irrequiete, cercando di calmarle.
@@ -15737,7 +18935,7 @@ L'amore porta sempre la sua ricompensa.]]
     Text = "Palude Cupa"
   },
   Event_7486_ChoiceDesc1 = {
-    Text = "[Struggle] Ottieni la Reliquia d'argento \"(RelicConfig.Arg2)\", ma sviluppi \"(Skill.Arg1)\"."
+    Text = "[Lotta] Ottieni la Reliquia d'argento \"(RelicConfig.Arg2),\" ma sviluppa \"(Skill.Arg1)\"."
   },
   Event_7486_ChoiceDesc2 = {
     Text = "[Give Up] Ottieni la Reliquia d'argento \"(RelicConfig.Arg2)\", ma sviluppi \"(Skill.Arg1)\"."
@@ -15766,7 +18964,9 @@ L'amore porta sempre la sua ricompensa.]]
   Event_7487_Name = {
     Text = "Voci dall'Oltre"
   },
-  Event_7488_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7488_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7488_Desc = {
     Text = "\"Questo non è un deposito di rottami,\" mormora Doll, accettandolo, \"ma va bene, posso ancora ricavarne qualcosa di utile.\""
   },
@@ -15774,7 +18974,9 @@ L'amore porta sempre la sua ricompensa.]]
   Event_7489_ChoiceDesc1 = {
     Text = "Orazione Comune casuale"
   },
-  Event_7490_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7490_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7490_Desc = {
     Text = [[
 
@@ -15897,14 +19099,18 @@ Una figura esile e curva ti lancia alcune monete, il tintinnio metallico che att
   Event_7498_Name = {
     Text = "Missiva Urgente"
   },
-  Event_7499_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7499_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7499_Desc = {
     Text = "Applichi l'ultimo pezzo di cerotto. Lei scoppia in una risata acuta, una nebbia nera si intreccia verso l'alto e la sua figura fluttuante svanisce dalla tua vista."
   },
   Event_7499_Name = {
     Text = "Carne Riforgiata"
   },
-  Event_7500_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7500_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7500_Desc = {
     Text = [[
 Estrai la Chiave d'argento, stringendola con dolore e reverenza. Un tenue bagliore simile a nebbia ti avvolge.
@@ -15913,7 +19119,9 @@ Nel silenzio, solo un sospiro permane.]]
   Event_7500_Name = {
     Text = "Sguardo del Guardiano"
   },
-  Event_7501_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7501_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7501_Desc = {
     Text = [[
 Sguardi persistenti continuano a osservarti, mentre le cellule sotto la tua pelle urlano e fuggono, le tue vene si contorcono come vermi.
@@ -15937,7 +19145,9 @@ Senti un flusso di potere che monta, che esplode nello stato grottesco dei tuoi 
   Event_7502_Name = {
     Text = "Sguardo Divino"
   },
-  Event_7503_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7503_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7503_Desc = {
     Text = "È caos, caos totale.\nTutti i pensieri vengono spazzati via in un istante, trascinati dal torrente della mente.\nNegli abissi del cervello, restano soltanto infinita confusione e dolore, che sprofondano insieme."
   },
@@ -15979,7 +19189,9 @@ Affila lo sguardo e osserva i tuoi avversari. Non devi sconfiggerli tutti; abbat
   Event_7507_Desc = {
     Text = "La nebbia si aggrappa densa mentre il tuo distintivo emette un pallido bagliore argenteo. Il comunicatore crepita, prendendo vita. Qualcuno sta chiamando."
   },
-  Event_7507_Name = {Text = "Crocevia"},
+  Event_7507_Name = {
+    Text = "Punto di Contatto"
+  },
   Event_7508_ChoiceDesc1 = {Text = "[Tail Him]"},
   Event_7508_ChoiceDesc2 = {
     Text = "[Greet Them]"
@@ -16026,14 +19238,18 @@ Ascoltando i suoi passi stanchi, prendi una decisione nel tuo cuore.]]
   Event_7511_Name = {
     Text = "Compagno di viaggio insolito VI"
   },
-  Event_7512_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7512_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7512_Desc = {
     Text = "Chi farebbe caso a un rullino di pellicola sotto lo sguardo di un segugio infernale?"
   },
   Event_7512_Name = {
     Text = "Fantasmi Mnemonici"
   },
-  Event_7513_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7513_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7513_Desc = {
     Text = "Non guardare, non discutere, non ascoltare, e non pensare nemmeno— la scelta dei saggi."
   },
@@ -16051,14 +19267,18 @@ Attraverso la cacofonia di rumori, riesci a malapena a distinguere uno strano ro
   Event_7514_Name = {
     Text = "Ipnoterapia"
   },
-  Event_7515_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7515_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7515_Desc = {
     Text = "Puoi ignorare tutto ciò che ti circonda, ma non il battito del tuo cuore. Accelera il suo ritmo, incalzandoti e rimproverandoti."
   },
   Event_7515_Name = {
     Text = "Atrio Sinistro"
   },
-  Event_7516_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7516_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7516_Desc = {
     Text = "\"Fantastico!!! I capelli di William sono salvi ora!!\"\nIl testo del telegramma è breve, ma le parole praticamente vibrano sulla pagina."
   },
@@ -16110,14 +19330,18 @@ Attraverso la cacofonia di rumori, riesci a malapena a distinguere uno strano ro
   Event_7521_ChoiceDesc1 = {
     Text = "[Keep Searching] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_7521_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7521_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7521_Desc = {
     Text = "Una voce familiare mi sussurrò all'orecchio, calda e confortante. Ma quando cercai di seguirla, il suono si interruppe bruscamente."
   },
   Event_7521_Name = {
     Text = "Contatto Anomalo"
   },
-  Event_7522_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7522_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7522_Desc = {
     Text = [[
 "Quella era una melodia blasfema."
@@ -16126,7 +19350,9 @@ Ti sei coperto le orecchie, il sangue scorreva fuori, e lo hai affermato con cer
   Event_7522_Name = {
     Text = "Tono Proibito"
   },
-  Event_7523_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7523_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7523_Desc = {
     Text = "I colori si contorcono vagamente in due forme umanoidi, ma restano immobili in quell'angolo, offrendoti le loro ultime benedizioni con lo sguardo."
   },
@@ -16178,7 +19404,9 @@ Insegui il Segugio infernale per le strade della cittadina.
 Fiocchi di neve gelidi iniziano a cadere dal cielo, posandosi delicatamente sulle tue guance e sul petto, placando il tuo cuore inquieto.]]
   },
   Event_7527_Name = {Text = "Neve"},
-  Event_7528_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7528_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7528_Desc = {
     Text = [[
 Agiti le braccia, cercando di scacciare questi fastidiosi corvi.
@@ -16200,7 +19428,9 @@ Ciononostante, il tuo coraggio li commuove, e ne ricevi la dovuta ricompensa.]]
   Event_7529_Name = {
     Text = "Tempo suggerimento"
   },
-  Event_7530_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7530_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7530_Desc = {
     Text = "Rimanete saldi, recitando la cantilena restando fedeli a voi stessi.\nNon vi fidate dei sussurri nelle vostre orecchie, affidandovi unicamente alla ragione umana.\nTuttavia... quando il terreno solido su cui fate affidamento viene inghiottito da una densa melma nera, cavarvi gli occhi per usarli come strumenti di osservazione sarà la vostra unica scelta nei vostri ultimi istanti."
   },
@@ -16221,14 +19451,18 @@ Il suo corpo collega le crepe nei muri, rivelando sinistre Illusioni.]]
   Event_7531_Name = {
     Text = "Dalla Prospettiva"
   },
-  Event_7532_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7532_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7532_Desc = {
     Text = "\"Miao, miao miao, miao miao miao...\"\nSforzavi la voce, cercando con ogni mezzo di apparire debole e innocuo.\n\"Miao! Miao miao! Miao miao miao!\"\nIl gruppo di gatti sembrò accettare la tua buona volontà, rispondendo con richiami allegri. I vostri versi si rincorrevano avanti e indietro, giorno e notte senza sosta, spaventando persino la luna che si nascose dietro le nuvole."
   },
   Event_7532_Name = {
     Text = "Città dei Gatti"
   },
-  Event_7533_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7533_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7533_Desc = {
     Text = [[
 Solo una creatura in affanno che cerca un pezzo di legno alla deriva su cui riposare...
@@ -16237,14 +19471,18 @@ Sospiri mentre il fluido nero dalla coda della farfalla ti gocciola sulla guanci
   Event_7533_Name = {
     Text = "Lepidotteri d'Ossidiana"
   },
-  Event_7534_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7534_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7534_Desc = {
     Text = "Hai usato ogni briciolo di forza per allontanarti dal gruppo di gatti.\nQuando ti sei voltato a guardare, i gatti avevano già ripreso le loro attività abituali: leccarsi il pelo, sonnecchiare, e persino azzuffarsi tra loro...\nA dire il vero, degli esseri umani non gli importa nulla."
   },
   Event_7534_Name = {
     Text = "Città dei Gatti"
   },
-  Event_7535_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7535_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7535_Desc = {
     Text = "Lanci i pezzi di carne rimasti nello sciame di gatti.\nI gatti si precipitano come una Marea nera, dilaniando freneticamente la carne prima di disperdersi rapidamente.\nSfortunatamente, la carne è scaduta. Riempie i loro stomaci vuoti, ma porta ben poca soddisfazione."
   },
@@ -16307,14 +19545,18 @@ Siamo da tempo affascinati dai misteri dell'universo."]]
   Event_7539_Name = {
     Text = "Città dei Gatti"
   },
-  Event_7540_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7540_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7540_Desc = {
     Text = "Noti una mano insolita. È delicata, candida, e resta calma per tutto il tempo.\nSoprattutto — la riconosci come la tua.\nSenza esitazione, la strappi via con forza.\nInnumerevoli grida acute risuonano, e la palude infine svanisce."
   },
   Event_7540_Name = {
     Text = "Palude Cupa"
   },
-  Event_7541_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7541_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7541_Desc = {
     Text = [[
 "Una decisione saggia," dice la figura a mani vuote. "Le scelte preordinate conducono a esiti predeterminati, mentre le azioni imprevedibili aprono la strada a nuovi futuri."
@@ -16350,14 +19592,18 @@ Un sottile senso di Speranza ti avvolge delicatamente. Le sagome svaniscono, las
   Event_7543_Name = {
     Text = "Tavola Spiritica"
   },
-  Event_7544_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7544_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7544_Desc = {
     Text = "Leggi il foglio logoro e frammentario, frasi spezzate che sgorgano dalle tue labbra. Parole come \"Antenati\", \"Divus\", \"Morte Eterna\" e \"Lunga Memoria\" inondano la tua mente, agitando i tuoi nervi già Fragili, tormentati dagli Incubi."
   },
   Event_7544_Name = {
     Text = "Editto Cifrato: Parte I"
   },
-  Event_7545_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7545_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7545_Desc = {
     Text = [[
 Fanghiglia nera ti gocciola sul viso, provocando un prurito pungente.
@@ -16413,7 +19659,7 @@ La farfalla si posa delicatamente sul tuo palmo, zittendo gli orrendi ululati. A
     Text = "[Leave] Ottieni una Reliquia d'argento quando meno di 3 Risvegliatori sono risvegliati [(RelicConfig.Arg1)]"
   },
   Event_7549_ChoiceDesc2 = {
-    Text = "[Leave] Ottieni una Reliquia Dorata quando almeno 3 Risvegliati sono al Risveglio[(RelicConfig.Arg1)]"
+    Text = "[Lascia] Quando ci sono almeno 3 Risvegliatori risvegliati, ottieni la Reliquia d'oro \"(RelicConfig.Arg1)\""
   },
   Event_7549_Desc = {
     Text = "Ignori il segno e avanzi.\n<Italic:Il peso della Gnosi risvegliata è così opprimente>, il segno si allarga e si contorce al tuo passaggio, come se una mano potesse emergere dalla crepa in qualsiasi momento e trascinarti negli abissi."
@@ -16439,14 +19685,18 @@ La farfalla si posa delicatamente sul tuo palmo, zittendo gli orrendi ululati. A
   Event_7551_ChoiceDesc1 = {
     Text = "[Keep Searching] Aumenta gli HP massimi di Arg1, ma sviluppa il Sintomo [(Skill.Arg2)]."
   },
-  Event_7551_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7551_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7551_Desc = {
     Text = "Una debole luce apparve, luminosa e calda. Tuttavia, svanì all'improvviso non appena tentasti di seguirla."
   },
   Event_7551_Name = {
     Text = "Contatto Anomalo"
   },
-  Event_7552_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7552_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7552_Desc = {
     Text = "Sussurrando sommessamente le Loro cantilene, le correnti calde ti portano benedizioni di casa."
   },
@@ -16504,27 +19754,35 @@ Forse, puoi dipanare la Gnosi e aprire un sentiero davanti a te.]]
   Event_7557_Name = {
     Text = "Sentiero Intrecciato"
   },
-  Event_7558_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7558_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7558_Desc = {
     Text = "Ti attendono ancora diverse battaglie feroci. Non è il momento per un'indagine tranquilla."
   },
   Event_7558_Name = {
     Text = "Registro degli Organi"
   },
-  Event_7559_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7559_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7559_Desc = {
     Text = "I caratteri sulla carta diventano improvvisamente completi e vividi, parole terrificanti capaci di scuotere la fede e le fondamenta di qualsiasi ignaro lettore. Più leggi, più ti senti confuso e atterrito, grattandoti il cuoio capelluto in modo incontrollabile.\nAll'improvviso, quei simboli maledetti svaniscono. Ramona interrompe la tua lettura e ficca a forza le pagine nella valigia."
   },
   Event_7559_Name = {
     Text = "Editto Cifrato: Parte II"
   },
-  Event_7560_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7560_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7560_Desc = {
     Text = [[
 Gioia, pianto, tristezza, angoscia... Queste sono le tue emozioni.
 Tu, e innumerevoli versioni di te attraverso dimensioni differenti.]]
   },
-  Event_7560_Name = {Text = "Indulgenza"},
+  Event_7560_Name = {
+    Text = "Mai più la riva"
+  },
   Event_7561_ChoiceDesc1 = {
     Text = "[Ascoltare in silenzio] Scegli 1 tra 3 Carte di comando e ottieni Orazione: \"(EnchantConfig.Arg1)\", infetta \"(Skill.Arg2)\""
   },
@@ -16540,7 +19798,9 @@ Tu, e innumerevoli versioni di te attraverso dimensioni differenti.]]
   Event_7561_Name = {
     Text = "\"Sorella Sasha\""
   },
-  Event_7562_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7562_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7562_Desc = {
     Text = [[
 "Unisciti a Lui, unisciti a loro, unisciti a noi.
@@ -16558,7 +19818,10 @@ Le Preghiere caotiche agitano la tua mente. Dopo che le voci svaniscono, ti ritr
     Text = "[I've heard of it]"
   },
   Event_7563_Desc = {
-    Text = "『Mi scusi, posso rubarle un momento?\nSpero di trattenerla qualche minuto per presentarle alcune leggende locali.\nHa mai sentito parlare di una creatura chiamata 'Cerbero'?』"
+    Text = [[
+'Mi scusi, posso rubarle un momento?
+Spero di trattenerla qualche minuto per presentarle alcune leggende locali.
+Ha mai sentito parlare di una creatura chiamata 'Cerbero'?']]
   },
   Event_7563_Name = {
     Text = "Compagno di viaggio insolito I"
@@ -16587,21 +19850,27 @@ Le Preghiere caotiche agitano la tua mente. Dopo che le voci svaniscono, ti ritr
   Event_7565_Name = {
     Text = "Memoria Vulcanica"
   },
-  Event_7566_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7566_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7566_Desc = {
     Text = "\"Navi@1... gatore...\"\nRune tremolano apparendo e scomparendo davanti ai tuoi occhi, e non puoi fare a meno di protendere la mano nel vuoto, cercando di afferrarle—\n\"Che stai facendo?! Ci stanno raggiungendo!\"\nUna ragazza misteriosa ti trascina verso l'altra estremità del ponte, interrompendo la tua connessione con le rune.\nMa c'è sicuramente un potere che ha lasciato un segno sulla punta delle tue dita."
   },
   Event_7566_Name = {
     Text = "Frenesia Runica"
   },
-  Event_7567_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7567_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7567_Desc = {
     Text = "Non hai alcun interesse per quei vaneggiamenti mistici, né vuoi rischiare la Follia avventurandoti nella notte oscura."
   },
   Event_7567_Name = {
     Text = "Lettera di soccorso"
   },
-  Event_7568_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7568_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7568_Desc = {
     Text = "A prescindere da tutto, il dovere del Custode ti gonfia il petto. Non puoi abbandonare la speranza di trovare il mittente, per quanto vaga e oscura essa sia."
   },
@@ -16620,21 +19889,27 @@ Le Preghiere caotiche agitano la tua mente. Dopo che le voci svaniscono, ti ritr
   Event_7569_Name = {
     Text = "Spiritello notturno"
   },
-  Event_7570_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7570_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7570_Desc = {
     Text = "\"Impossibile, incredibile!\" La voce urlò, \"Quella donna che mi ha mandato da questo demone NON è Sorella Sasha!\""
   },
   Event_7570_Name = {
     Text = "\"Sorella Sasha\""
   },
-  Event_7571_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7571_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7571_Desc = {
     Text = "\"Ricevuto. Procederemo con la consegna dell'Inventario Base. Si prega di verificare e confermare.\""
   },
   Event_7571_Name = {
     Text = "Comunicazione di supporto"
   },
-  Event_7572_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7572_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7572_Desc = {
     Text = "Non è più utile."
   },
@@ -16655,7 +19930,9 @@ Alla luce arancione e inquietante, noti un poster disegnato a mano sulla parete.
   Event_7573_Name = {
     Text = "Ilarità nelle Tenebre"
   },
-  Event_7574_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7574_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7574_Desc = {
     Text = [[
 "Lily ha un cuore tutto suo; non ha bisogno di ascoltare nessuno." Rispondi con calma.
@@ -16664,14 +19941,18 @@ Francis sbuffa, senza offrire risposta.]]
   Event_7574_Name = {
     Text = "La Sua Scelta"
   },
-  Event_7575_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7575_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7575_Desc = {
     Text = "È una foto di gruppo.\nPersone abbattute accovacciate dietro sbarre di ferro, i volti colmi di sofferenza.\nUna foto cattura il tuo sguardo. È una giovane donna esile, il viso inespressivo.\nEscrescenze blasfeme si intrecciano attorno al suo corpo.\nNon riesci a vederne il volto, ma immagini che sarebbe priva di espressione."
   },
   Event_7575_Name = {
     Text = "Verbale Fedele"
   },
-  Event_7576_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7576_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7576_Desc = {
     Text = "Fissi con ossessione quei gioielli scintillanti, e senza accorgertene hai già stretto la mano scheletrica e nera di melma.\nLei stringe appena la mano, poi la lascia andare.\nNon è successo nulla, solo un filo di nebbia nera che scivola lungo le tue dita dentro la manica."
   },
@@ -16690,7 +19971,9 @@ Francis sbuffa, senza offrire risposta.]]
   Event_7577_Name = {
     Text = "Filastrocca"
   },
-  Event_7578_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7578_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7578_Desc = {
     Text = [[
 Il Portatore di lancia geme, piagnucolando come un bambino maltrattato.
@@ -16714,12 +19997,16 @@ Il proprietario della voce era molto soddisfatto di questa risposta, e un oggett
   Event_7580_ChoiceDesc1 = {
     Text = "[Dispel the Illusion] Sviluppa un Sintomo casuale."
   },
-  Event_7580_ChoiceDesc2 = {Text = "[Leave]"},
+  Event_7580_ChoiceDesc2 = {
+    Text = "[Andatevene]"
+  },
   Event_7580_Desc = {
     Text = "Volti sfocati appaiono all'improvviso, circondandoti e gemendo disperatamente con corde vocali inesistenti."
   },
   Event_7580_Name = {Text = "Illusione"},
-  Event_7581_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7581_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7581_Desc = {
     Text = [[
 Ignori il marchio e avanzi.
@@ -16728,28 +20015,36 @@ Ma sembra infuriato, si espande e si contorce a ogni tuo passo, come se una mano
   Event_7581_Name = {
     Text = "Fessura Strisciante"
   },
-  Event_7582_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7582_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7582_Desc = {
     Text = "Non ci sei cascato. Ti sei voltato con decisione e te ne sei andato."
   },
   Event_7582_Name = {
     Text = "Fessura Strisciante"
   },
-  Event_7583_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7583_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7583_Desc = {
     Text = "Noti la crepa insolita e ti accovacci per esaminarla. Stranamente, la crepa che si stava espandendo solo un istante fa si arresta all'improvviso, sprofondando in un silenzio eterno."
   },
   Event_7583_Name = {
     Text = "Fessura Strisciante"
   },
-  Event_7584_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7584_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7584_Desc = {
     Text = "\"No, è una mente lucida. La determinazione non ti aiuterà a fronteggiare l'Entità Dissolta, Custode. Rifletti sulla tua strategia.\""
   },
   Event_7584_Name = {
     Text = "Regola di Rogues"
   },
-  Event_7585_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7585_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7585_Desc = {
     Text = "Non riesci a resistere all'impulso che ti pervade.\nLe tue dita vagano e danzano sulla tastiera come fanciulli smarriti in una foresta...\nA poco a poco, farfalle emergono dalla macchina da scrivere.\nUna, due, tre...\nSul tuo volto, sulle tue dita, sciami di farfalle scintillano come fuochi d'artificio, brillando come gemme nell'oscurità.\nQuesta macchina da scrivere non ha alcun uso pratico, ma è maestra nel creare bellezza."
   },
@@ -16820,12 +20115,16 @@ Ma sembra infuriato, si espande e si contorce a ogni tuo passo, come se una mano
   Event_7591_Name = {
     Text = "Bruto del Sentiero Stretto"
   },
-  Event_7592_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7592_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7592_Desc = {
     Text = "\n\"No! Il progresso dell'umanità non dipende dalla storia o dalla tecnologia, ma dai topi.\"\n\"I ratti hanno inaugurato l'era oscura, e solo allora l'umanità ha potuto accogliere l'alba della rinascita.\"\n\"L'umanità ha bisogno di voi... anche se non tutti lo comprendono.\"\nI topi rimasero alquanto confusi dal tuo lungo discorso, ma ti lasciarono andare comunque."
   },
   Event_7592_Name = {Text = "Peste"},
-  Event_7593_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7593_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7593_Desc = {
     Text = [[
 Ti sforzi di vedere attraverso gli spasmi del tuo nervo ottico...
@@ -16835,7 +20134,9 @@ Al suo interno vi sono innumerevoli archi, statici eppure fluenti, ipnotici.]]
   Event_7593_Name = {
     Text = "Dalla Prospettiva"
   },
-  Event_7594_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7594_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7594_Desc = {
     Text = "<Bold>Museo delle Cere Rogers\n44 Via Nanhua, Città di Londinium, Distretto @2\nOrario di visita: 21:00-6:00\n3:00 chiusura ingressi (chiuso nei fine settimana)\n\n<Bold>Mostra in corso\nVladimir @2:\nFilosofia del Sorriso"
   },
@@ -16855,19 +20156,25 @@ Al suo interno vi sono innumerevoli archi, statici eppure fluenti, ipnotici.]]
     Text = "Non dovresti poter vedere le stelle.\nNel Dominio di Sona-Nyl, il cielo risplende di una brillantezza fluida, celando le stelle e la luna.\nNella cabina in penombra, non dovresti poter vedere le stelle nemmeno qui.\nDovrebbero esserci solo rare lampadine a incandescenza e vecchie lanterne — allora perché avverti ancora Lo Sguardo dall'alto?"
   },
   Event_7595_Name = {Text = "Sbircia"},
-  Event_7596_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7596_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7596_Desc = {
     Text = "\nScegli di fissare coraggiosamente quegli occhi.\nSono Stelle brillanti, scintillanti nell'oscurità.\nPoi risero e si trasformarono in innumerevoli lune crescenti.\nGli occhi dissero: \"Non hai paura degli sguardi. Non dovresti avere paura di... È da tanto che non ci vediamo, @2.\"\nPrima di svanire, ti donarono un piccolo pegno come \"Memoriale del ricongiungimento.\""
   },
   Event_7596_Name = {Text = "Occhio"},
-  Event_7597_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7597_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7597_Desc = {
     Text = "Il ponte ferroviario, sangue e nervi di Londinium, collega il cuore e le membra della città. Finché il sole non sarà tramontato qui, il cuore di Londinium pulserà vigorosamente."
   },
   Event_7597_Name = {
     Text = "Miraggio del ponte d'acciaio"
   },
-  Event_7598_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7598_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7598_Desc = {
     Text = "Una fuga squisita, compositore ignoto.\nInnumerevoli voci dai temi affini si intrecciano, ogni nota precisa e fredda come il bisturi di un chirurgo.\nPrecisione e splendore: questa è l'estetica di Rogers.\nFuga, prendi il volo!"
   },
@@ -16893,7 +20200,7 @@ Al suo interno vi sono innumerevoli archi, statici eppure fluenti, ipnotici.]]
     Text = "[Taunt It] Sviluppa il Sintomo [(Skill.Arg1)] e cambia l'Orazione da incidere.(Utilizzi: 1/2)"
   },
   Event_7600_Desc = {
-    Text = "Jenkin disse: \"Johnny! Sei davvero... diverso da prima, sotto ogni aspetto.\"\nDicesti: \"Sei davvero un cervello diligente e ambizioso.\"\nIl cervello si contorse e si agitò un poco, chiaramente molto compiaciuto.\nIl cervello disse: \"Avanti! Poiché apprezzi le mie conquiste, ti impartirò tutta la Conoscenza accumulata nella mia vita...\""
+    Text = "Jenkin disse: \"Johnny! Sei davvero... diverso da prima, sotto ogni aspetto.\"\nTu dicesti: \"Sei davvero un cervello diligente e ambizioso.\"\nIl cervello si contorse e si dimenò un po', chiaramente molto compiaciuto.\nIl cervello disse: \"Avanti! Visto che apprezzi i miei risultati, ti trasmetterò tutto il sapere di una vita intera...\""
   },
   Event_7600_Name = {
     Text = "Cervello del Filosofo"
@@ -16925,12 +20232,16 @@ Al suo interno vi sono innumerevoli archi, statici eppure fluenti, ipnotici.]]
   Event_7602_Name = {
     Text = "Evento 253 (In sviluppo)"
   },
-  Event_7603_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7603_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7603_Desc = {
     Text = "Fuggi più veloce che puoi.\nOra stai affrontando i Mostri più fastidiosi e disgustosi di sempre — le Sculture di Cera brulicanti.\nA confronto, queste rozze figure d'argilla non sono nulla.\nStabilire le priorità — questo è un principio a cui ogni Custode deve attenersi."
   },
   Event_7603_Name = {Text = "Bozzetto"},
-  Event_7604_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7604_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7604_Desc = {
     Text = [[
 La Chiave d'argento brilla, colmando lo spazio di un bagliore argenteo e trasformando i densi colori fluenti in argento puro.
@@ -16939,7 +20250,9 @@ La luce svanisce in un istante, lasciando solo il lamento lugubre del vento.]]
   Event_7604_Name = {
     Text = "Sfumatura di Nostalgia"
   },
-  Event_7605_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7605_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7605_Desc = {
     Text = "L'iridescenza vi abbaglia e, prima che ve ne rendiate conto, siete in trance..."
   },
@@ -16984,14 +20297,18 @@ La luce svanisce in un istante, lasciando solo il lamento lugubre del vento.]]
     Text = "Davanti a te si stende una fitta nebbia nera; addentrarsi avventatamente porterà sciagura.\nForse dovresti trovare un \"Riflettore\" per disperdere la nebbia."
   },
   Event_7608_Name = {Text = "???"},
-  Event_7609_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7609_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7609_Desc = {
     Text = "\"Quella è la proiezione della memoria,\" ti spiegò Ramona, \"Potrebbe appartenere a una certa persona, o potrebbe essere un ricordo condiviso di più persone.\"\nI ricordi preziosi meritano di essere custoditi con cura."
   },
   Event_7609_Name = {
     Text = "I Nostri Ricordi"
   },
-  Event_7610_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7610_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7610_Desc = {
     Text = [[
 Anche se non riesci a decifrarla ora, non ti arrendi. La pieghi con cura e la infili in tasca, progettando di trovare un altro modo per leggerla una volta tornato a scuola.
@@ -17000,21 +20317,27 @@ Tuttavia, mentre la lettera si accartoccia misteriosamente a mezz'aria, un debol
   Event_7610_Name = {
     Text = "Lettera Macchiata"
   },
-  Event_7611_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7611_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7611_Desc = {
     Text = "La candela si accende nell'istante in cui lascia la bilancia, versando lacrime bianco latte che scivolano rapidamente tra le tue dita e scompaiono."
   },
   Event_7611_Name = {
     Text = "Ragione e sentimento"
   },
-  Event_7612_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7612_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7612_Desc = {
     Text = "In fretta, strappi il foglio dalla macchina da scrivere, ma essa continua a funzionare. In questo momento di panico, una Carta di comando cade dentro e viene irrimediabilmente macchiata dal più nero degli inchiostri.\nTi prendi un istante per disfartene con cura, ma non puoi fare a meno di notare il testo minaccioso e ripetuto ora impresso su di essa;\n<Bold:NON GUARDARE DIRETTAMENTE>\n<Bold:NON GUARDARE DIRETTAMENTE>\n<Bold:NON GUARDARE DIRETTAMENTE>\n<Bold:NON GUARDARE DIRETTAMENTE>\n<Bold:NON GUARDARE DIRETTAMENTE>\n<Bold:NON GUARDARE DIRETTAMENTE>\n<Bold:NON GUARDARE DIRETTAMENTE>\n<Bold:NON GUARDARE DIRETTAMENTE>"
   },
   Event_7612_Name = {
     Text = "Avvertimento non richiesto"
   },
-  Event_7613_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7613_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7613_Desc = {
     Text = [[
 Quando le tue dita hanno toccato il bordo ghiacciato della coppa, freddo abbastanza da congelare il midollo delle ossa, hai rabbrividito e ti sei ridestato di colpo.
@@ -17023,7 +20346,9 @@ Comunque sia, non andrebbe lasciata sul ciglio della strada. Meglio riporla nell
   Event_7613_Name = {
     Text = "Idromele al Miele"
   },
-  Event_7614_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7614_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7614_Desc = {
     Text = "Tossisci violentemente.\nIl suono sembra Spaventato, poi cade nel silenzio.\nSenti di aver perso un indizio importante...\nMa la vita è sempre piena di occasioni mancate e rimpianti, non è vero?"
   },
@@ -17042,14 +20367,18 @@ Comunque sia, non andrebbe lasciata sul ciglio della strada. Meglio riporla nell
   Event_7615_Name = {
     Text = "Flagello del Gatto Notturno"
   },
-  Event_7616_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7616_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7616_Desc = {
     Text = "Mentre esitavi, si è dissolto nel D-segno ed è scomparso rapidamente."
   },
   Event_7616_Name = {
     Text = "Relitti nel Barile"
   },
-  Event_7617_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7617_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7617_Desc = {
     Text = "Accartocciate la lettera con frustrazione e la gettate ai vostri piedi."
   },
@@ -17094,7 +20423,9 @@ Comunque sia, non andrebbe lasciata sul ciglio della strada. Meglio riporla nell
   Event_7621_Name = {
     Text = "Impronta del Colosso"
   },
-  Event_7622_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7622_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7622_Desc = {
     Text = "Hai stretto la Chiave d'Argento, la cui tenue luce argentea e le lievi vibrazioni ti hanno portato conforto. Lo Sguardo sembrava svanire, eppure persisteva, lasciando su di te un marchio invisibile."
   },
@@ -17134,7 +20465,9 @@ Lo raggiungi, ma ti trovi di fronte a un Vicolo Cieco, tre alte mura che racchiu
   Event_7625_Name = {
     Text = "Bagliore dorato"
   },
-  Event_7626_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7626_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7626_Desc = {
     Text = "Un'ondata di insolita delusione affiora nel tuo cuore mentre la trama illusoria si dissolve gradualmente, rivelando il sentiero davanti a te."
   },
@@ -17153,7 +20486,9 @@ Lo raggiungi, ma ti trovi di fronte a un Vicolo Cieco, tre alte mura che racchiu
   Event_7627_Name = {
     Text = "Frenesia Runica"
   },
-  Event_7628_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7628_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7628_Desc = {
     Text = [[
 Stringi i denti e cerchi di resistere al caotico fantasma. Ramona ti pone un oggetto freddo nel palmo della mano.
@@ -17171,7 +20506,9 @@ Stringi i denti e cerchi di resistere al caotico fantasma. Ramona ti pone un ogg
   Event_7630_ChoiceDesc2 = {
     Text = "[Kill Crow] Incidi 1 Orazione su 3"
   },
-  Event_7630_ChoiceDesc3 = {Text = "[Leave]"},
+  Event_7630_ChoiceDesc3 = {
+    Text = "[Andatevene]"
+  },
   Event_7630_Desc = {
     Text = "Il corvo solitario gracchia raucamente, strappandosi le piume nere una a una.\nTrema di dolore, strillando senza controllo mentre i suoi movimenti frenetici si intensificano.\n\"Cra—Cra—\"\nLacrime azzurre miste a melma nera gli scorrono dagli occhi, e nessuno ne è testimone se non tu.\n"
   },
@@ -17196,7 +20533,9 @@ Stringi i denti e cerchi di resistere al caotico fantasma. Ramona ti pone un ogg
   Event_7632_Name = {
     Text = "Richiamo dell'Amicizia"
   },
-  Event_7633_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_7633_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_7633_Desc = {
     Text = "Non è più utile."
   },
@@ -17216,16 +20555,14 @@ Stringi i denti e cerchi di resistere al caotico fantasma. Ramona ti pone un ogg
     Text = "[Leave] Ottieni 1 di 3 Reliquie d'argento, ma sviluppi il Sintomo [(Skill.Arg1)]."
   },
   Event_80463_Desc = {
-    Text = [[
-Scegli un sentiero, trascinando il piccolo William mentre corri freneticamente.
-Per fortuna, la tua scelta era corretta.
-Quelle distorsioni mentali, quelle Clementine identiche, sei finalmente riuscito a seminarle.
-Naturalmente, hai pagato un prezzo.]]
+    Text = "Scegli un sentiero, trascinando il piccolo William mentre correte per salvarvi la vita.\nPer fortuna, il tuo istinto si rivela giusto.\nQuelle distorsioni mentali, quelle Clementine identiche, vengono finalmente lasciate indietro nell'oscurità.\nNaturalmente, la vittoria ha un prezzo."
   },
   Event_80463_Name = {
     Text = "Le\"Clementine\""
   },
-  Event_80464_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80464_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80464_Desc = {
     Text = "Un ricordo al di là di ogni cognizione viene infuso nel tuo cervello, frantumando direttamente la tua ragione.\nIn quella scena accelerata, ricordi solo un'immagine: il Tempio triangolare.\nEra una grandiosa opera edificata dagli Shag@2ais per il Dio Cieco e Idiota @4."
   },
@@ -17236,16 +20573,14 @@ Naturalmente, hai pagato un prezzo.]]
     Text = "[Leave] Risveglia un Risvegliatore, ma sviluppi il Sintomo [(Skill.Arg1)]."
   },
   Event_80465_Desc = {
-    Text = [[
-Scegli un sentiero, trascinando il piccolo William mentre corri freneticamente.
-Per fortuna, la tua scelta era corretta.
-Quelle distorsioni mentali, quelle Clementine identiche, sei finalmente riuscito a seminarle.
-Naturalmente, hai pagato un prezzo.]]
+    Text = "Scegli un sentiero, trascinando il piccolo William mentre correte per salvarvi la vita.\nPer fortuna, il tuo istinto si rivela giusto.\nQuelle distorsioni mentali, quelle Clementine identiche, vengono finalmente lasciate indietro nell'oscurità.\nNaturalmente, la vittoria ha un prezzo."
   },
   Event_80465_Name = {
     Text = "Le\"Clementine\""
   },
-  Event_80466_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80466_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80466_Desc = {
     Text = "\"Click. Click. Click\"\nIl \"lavoro\" è finalmente completato, ma a parte il \"lavoro\" stesso, cosa hai davvero ottenuto?"
   },
@@ -17284,7 +20619,9 @@ Naturalmente, hai pagato un prezzo.]]
   Event_80469_Name = {
     Text = "Tormento Eterno"
   },
-  Event_80470_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80470_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80470_Desc = {
     Text = "\"Che peccato, la tua cautela ti ha fatto perdere l'unica opportunità di scoprire la verità.\"\nSospira, dissolvendosi in silenzio."
   },
@@ -17422,14 +20759,18 @@ Nella visione offuscata, Clementine sorride dolcemente.
   Event_80481_Name = {
     Text = "Richiamo Onirico"
   },
-  Event_80595_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80595_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80595_Desc = {
     Text = "\nIn risposta al tuo tentativo di scacciarla, la farfalla resta indifferente.\nInsegue ostinatamente il tuo palmo, perdendo la sua vitalità nella tua mano.\n\"Ah, così caldo...\"\nQuesto fu il suo ultimo sussurro."
   },
   Event_80595_Name = {
     Text = "Sogno di Lepidottero"
   },
-  Event_80596_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80596_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80596_Desc = {
     Text = "\"Voglio che i fiori sboccino per sempre, voglio che i sorrisi durino in eterno.\"\n\"Desidero che tutti coloro afflitti dalla Dissoluzione possano guarire in pace, desidero che questo mondo possa tornare al suo passato e smettere di bruciare.\"\n\"Voglio...\"\nLa piccola farfalla batté le ali, perdendo la sua vitalità nel palmo della tua mano.\nAlmeno, qualcuno ha ascoltato la sua voce."
   },
@@ -17451,7 +20792,9 @@ Nella visione offuscata, Clementine sorride dolcemente.
   Event_80597_Name = {
     Text = "Sogno di Lepidottero"
   },
-  Event_80610_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80610_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80610_Desc = {
     Text = "\"Razionalità? Una risposta interessante.\"\n\"Spero che non rimpiangerai la tua Scelta.\""
   },
@@ -17468,33 +20811,43 @@ Nella visione offuscata, Clementine sorride dolcemente.
     Text = "[Leave] Ricevi 25 Sigilli Neri"
   },
   Event_80612_Desc = {
-    Text = "I Residenti vanno e vengono, eppure lo sciame di topi si estende all'infinito.\nRispetto agli umani, sono loro i veri \"nativi\" di questo castello.\nMa non hanno obiezioni al trasferimento degli umani.\nPerché quelle cose brutte, molli e bianche daranno loro da mangiare cose altrettanto brutte, molli e bianche.\n\"E tu, cosa brutta, a quale tipo appartieni?\""
+    Text = "I Residenti vanno e vengono, eppure lo sciame di ratti persiste indefinitamente.\nRispetto agli umani, sono loro i veri \"nativi\" di questo castello.\nMa non hanno obiezioni al trasferimento degli umani.\nPerché quelle cose molli, bianche e orrende daranno loro in pasto cose altrettanto molli, bianche e orrende.\n\"E tu, cosa orrenda, a quale tipo appartieni?\""
   },
   Event_80612_Name = {
     Text = "Segreto della Cittadella"
   },
-  Event_80613_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80613_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80613_Desc = {
     Text = "\nUna risata sommessa emerge dall'oscurità.\n\"Ti sto aspettando, perché tu venga a trovarmi.\"\n\"Coraggioso piccolo insetto.\""
   },
   Event_80613_Name = {
     Text = "Sguardo di \"Lei\""
   },
-  Event_80614_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80614_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80614_Desc = {
     Text = "\"Taci, taci, sei insopportabile.\"\nIl gatto nero si copre le orecchie con le zampe in un gesto singolarmente umano.\n\"Umano, il tuo parlare felino è pessimo, quello che dici non ha alcun senso!\"\nNonostante queste parole, l'espressione del gatto nero si addolcisce.\n\"Dato che hai miagolato per compiacermi, ti lascerò un dono.\"\n\"Quanto al contenuto del dono, dipende dalla tua fortuna.\""
   },
-  Event_80614_Name = {Text = "Nigelman"},
-  Event_80615_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80614_Name = {
+    Text = "Progenie delle Ombre"
+  },
+  Event_80615_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80615_Desc = {
-    Text = "\n\"Madre, dopo aver perso amici, marito e figlio, ora ho perduto per sempre Diana, la mia piccola.\"\n\"Quando si è ridotta in cenere davanti ai miei occhi, la mia mente si è svuotata...\" La scrittura che segue non è più leggibile.\nNon puoi fare altro che passare a leggere la riga successiva.\nHo preso la mia decisione. Se dovessi rivedervi, vi prego, non biasimatemi; io solo... mi mancate tutti troppo."
+    Text = "\n\"Madre, dopo aver perso i miei amici, mio marito e mio figlio, ora ho perso Diana per sempre—la mia piccola bambina.\"\n\"Quando si è ridotta in cenere davanti ai miei occhi, la mia mente si è svuotata...\" La scrittura che segue non è più leggibile.\nNon puoi fare altro che voltare pagina e leggere la riga successiva.\n\"Ho preso la mia decisione. Se mi rivedrete, vi prego, non biasimatemi; io solo... mi mancate tutti troppo.\""
   },
   Event_80615_Name = {
     Text = "Nostalgia Svanita"
   },
-  Event_80616_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80616_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80616_Desc = {
-    Text = "Il tuo tentativo di scacciarli ha effetto. Alcune figure indistinte si contorcono e fuggono, la maggior parte resta.\nNon ridono più né intonano canti, ma piangono a dirotto.\nIl pianto di un bambino ti esplode nelle orecchie, ripetendo una sola frase.\n\"Uccidete il mostro!\""
+    Text = "I tuoi tentativi di scacciarli producono un Effetto. Alcune delle figure sfocate e contorte fuggono, ma la maggior parte resta inchiodata al suolo.\nNon ridono più, non cantano più, ma piangono a dirotto.\nIl suono di Fanciulli che piangono esplode nelle tue orecchie, ripetendo una sola frase:\n\"Uccidete il mostro!\""
   },
   Event_80616_Name = {
     Text = "\"Sua\"Infanzia"
@@ -17509,19 +20862,23 @@ Nella visione offuscata, Clementine sorride dolcemente.
     Text = "[Leave] Sviluppa il Sintomo [(Skill.Arg1)]"
   },
   Event_80617_Desc = {
-    Text = "Il tuo nutrimento compiace lo sciame di ratti.\nL'enorme sciame si contorce, donandoti un regalo avvolto rozzamente.\nNon riesci a distinguerne la forma, vedi solo una grande quantità di sangue che ne imbeve l'involucro."
+    Text = "La tua offerta compiace lo sciame di ratti.\nL'immensa massa si contorce, donandoti un regalo avvolto rozzamente.\nNon riesci a distinguerne la forma, noti solo una grande quantità di sangue imbevuta nell'involucro."
   },
   Event_80617_Name = {
     Text = "Segreto della Cittadella"
   },
-  Event_80618_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80618_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80618_Desc = {
     Text = "\"...\"\n\"......\"\n\".........\"\nL'ombra resta in silenzio, vorrebbe piangere ma ha perso la capacità di farlo.\nAlla fine, emette solo un profondo sospiro.\n\"Amico, spero che tu possa custodire le tue cose più preziose.\""
   },
   Event_80618_Name = {
-    Text = "L'uomo vuoto"
+    Text = "Il Senz'anima"
   },
-  Event_80619_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80619_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80619_Desc = {
     Text = "I tuoi rimproveri non hanno alcun effetto, li rendono solo più fanaticamente gioiosi.\nLe risate e i canti si fanno ancora più forti mentre intonano un'altra filastrocca:\n\"Il piccolo William, nel castello alto,\nTopi mangia-uomini corrono nel muro senza fallo.\nQuando il sacrificio umano è compiuto,\nOgnuno viene rosicchiato, uno per uno, in assoluto.\""
   },
@@ -17543,25 +20900,33 @@ Nella visione offuscata, Clementine sorride dolcemente.
   Event_80620_Name = {
     Text = "Sguardo di \"Lei\""
   },
-  Event_80621_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80621_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80621_Desc = {
     Text = "Rimetti la busta al suo posto e ti prepari ad andartene, ma all'improvviso odi un mormorio sognante.\n\"Dietro mia insistenza, la Dottoressa Clementine ha infine ceduto.\nNel vasto e misterioso universo che mi ha descritto, deve esserci un modo per salvarvi tutti.\nSono già pronta per la \"rinascita.\" Non importa quanti anni luce dovrò vagare, desidero ardentemente rivedervi ancora una volta.\""
   },
   Event_80621_Name = {
     Text = "Nostalgia Svanita"
   },
-  Event_80622_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80622_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80622_Desc = {
-    Text = "La Dott.ssa Clementine mi ha salvato.\nÈ davvero una persona molto, molto buona, disposta ad ascoltarmi.\nVorrei tanto dire qualcosa di gioioso e felice, eppure in questo momento non ho che dolore e disperazione.\nTemo di non riuscire a soddisfare le aspettative del Dottore.\nDopo averti perso, la vita per me è desolazione."
+    Text = "La dottoressa Clementine mi ha salvato.\nÈ davvero una persona molto, molto buona, disposta ad ascoltarmi.\nDesidero sinceramente parlare di cose gioiose e felici, eppure in questo momento non ho altro che dolore e disperazione.\nTemo di non riuscire a soddisfare le aspettative della dottoressa.\nDopo aver perso tutti voi, la vita non è per me che una landa desolata."
   },
   Event_80622_Name = {
     Text = "Nostalgia Svanita"
   },
-  Event_80623_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80623_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80623_Desc = {
     Text = "\"Tu, tu...\"\n\"Hmph, tecnica niente male—questa volta, passi. La prossima non sarà così facile!\"\nIl gatto nero balza via agilmente, e gli altri lo seguono a ruota."
   },
-  Event_80623_Name = {Text = "Nigelman"},
+  Event_80623_Name = {
+    Text = "Progenie delle Ombre"
+  },
   Event_80624_ChoiceDesc1 = {
     Text = "[Attack the Cat] 50% di probabilità di ricevere 125 Sigilli Neri, 50% di probabilità di sviluppare [(Skill.Arg2)]"
   },
@@ -17574,22 +20939,30 @@ Nella visione offuscata, Clementine sorride dolcemente.
   Event_80624_Desc = {
     Text = "\"Ehi! Tu, fermo lì.\"\nDei gatti neri balzano fuori dalle ombre, bloccandoti il cammino.\nSi leccano le zampe con eleganza, il portamento arrogante e fiero.\n\"Il sentiero che ti attende è colmo di pericoli, non è cosa che un debole umano come te possa esplorare.\"\nEsprimi la tua determinazione a proseguire. Le pupille verticali del capo della colonia si spostano, rivelando una crudele intenzione di giocare con la preda. \"Allora mostraci la tua determinazione.\""
   },
-  Event_80624_Name = {Text = "Nigelman"},
-  Event_80625_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80624_Name = {
+    Text = "Progenie delle Ombre"
+  },
+  Event_80625_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80625_Desc = {
-    Text = "\nLa tua negligenza ha fatto infuriare lo sciame di ratti, che si precipitano verso di te con stridii, e tu, sei già fuggito lontano prima che la marea di ratti dilagasse."
+    Text = "\nLa tua negligenza infuria lo sciame di ratti. Si lanciano verso di te con stridii, ma tu sei già fuggito lontano prima che la marea di ratti potesse sommergerti."
   },
   Event_80625_Name = {
     Text = "Segreto della Cittadella"
   },
-  Event_80626_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80626_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80626_Desc = {
     Text = "\"Ah, proprio così, spezzate le mie ali.\"\n\"Tempo, salute, dignità, vita... mi hanno portato via troppo.\"\n\"Quest'ultimo sogno, naturalmente, non mi appartiene.\"\n\"Perché non sono che un uccello rinchiuso e privato della libertà.\""
   },
   Event_80626_Name = {
-    Text = "L'uomo vuoto"
+    Text = "Il Senz'anima"
   },
-  Event_80627_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80627_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80627_Desc = {
     Text = [[
 "Emotivo? Una risposta interessante."
@@ -17598,7 +20971,9 @@ Nella visione offuscata, Clementine sorride dolcemente.
   Event_80627_Name = {
     Text = "Il Prezzo dell'Umanità"
   },
-  Event_80628_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80628_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80628_Desc = {
     Text = "\"Accolgo la tua preghiera.\"\nIl ronzio si avvicinò, penetrando lentamente nel tuo cervello attraverso il condotto uditivo.\nIl tuo cervello tremò, e in quel tremito udisti la 'voce' dell'universo.\n\"Connettiti con me.\""
   },
@@ -17632,36 +21007,48 @@ Nella visione offuscata, Clementine sorride dolcemente.
   Event_80630_Name = {
     Text = "Nostalgia Svanita"
   },
-  Event_80631_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80631_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80631_Desc = {
     Text = [[
 "Heh, insignificante umano, hai fatto la scelta sbagliata."
 I gatti neri ti fissano freddamente, poi improvvisamente contrattaccano.
 "Per quanto rispettiamo i coraggiosi, devi pagarne il prezzo."]]
   },
-  Event_80631_Name = {Text = "Nigelman"},
-  Event_80632_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80631_Name = {
+    Text = "Progenie delle Ombre"
+  },
+  Event_80632_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80632_Desc = {
     Text = "\nUna risata sommessa emerge dall'oscurità.\n\"Ti sto aspettando, perché tu venga a trovarmi.\"\n\"Adorabile piccolo insetto.\""
   },
   Event_80632_Name = {
     Text = "Sguardo di \"Lei\""
   },
-  Event_80633_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80633_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80633_Desc = {
-    Text = "Sotto il tuo attacco, queste figure contorte e bizzarre finalmente fuggirono.\nL'ambiente è silenzioso, solo il tuo battito cardiaco piange sommessamente.\nSi scopre che questa è la «Sua» Infanzia."
+    Text = "Sotto il tuo Attacco, il gruppo di figure contorte e Grottesche finalmente fugge.\nIl Silenzio ti circonda; solo il tuo battito cardiaco piange senza suono.\nDunque, è così che appare la \"Sua\" Infanzia."
   },
   Event_80633_Name = {
     Text = "\"Sua\"Infanzia"
   },
-  Event_80635_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80635_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80635_Desc = {
     Text = "\"Ah, la piccola trappola testuale è stata scoperta.\"\n\"Questa è una ricompensa. Perché...\"\n\"Non ogni scelta deve essere compiuta.\""
   },
   Event_80635_Name = {
     Text = "Il Prezzo dell'Umanità"
   },
-  Event_80636_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80636_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80636_Desc = {
     Text = "\"@3 Ribelle\"\nIl ronzio si affievolisce gradualmente fino a scomparire, lasciando solo le ultime parole.\n\"Mantenere l'Umanità non permette di sopravvivere in questo mondo crudele.\""
   },
@@ -17681,14 +21068,16 @@ I gatti neri ti fissano freddamente, poi improvvisamente contrattaccano.
     Text = "\"Sono un uccello in gabbia, intrappolato in un cortile pieno di molte stanze.\"\nFigure vaghe vagano nell'Oscurità—Frammenti Residui delle Ossessioni del defunto.\n\"Dicono che sia un Manicomio, ma io so che è una gabbia speciale per gli esseri umani, che imprigiona uccelli liberi che rifiutano di obbedire alle Regole sociali.\"\n\"Ma se un uccello non può volare, può ancora essere chiamato uccello?\"\nLe Ossessioni si radunano intorno a te, implorando la Redenzione.\n\"Per favore, spezzami le ali, sono stanco di volare.\""
   },
   Event_80637_Name = {
-    Text = "L'uomo vuoto"
+    Text = "Il Senz'anima"
   },
-  Event_80638_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_80638_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_80638_Desc = {
-    Text = "\"...\"\n\"......\"\n\".........\"\nL'ombra trema improvvisamente e si fonde nel tuo corpo.\n\"Amico, vai avanti, per proteggere le tue cose più preziose.\"\n\"Sebbene siamo già trapassati, siamo ancora disposti a offrirti la nostra ultima benedizione... per il tuo sogno.\""
+    Text = "\"...\"\n\"......\"\n\".........\"\nL'ombra improvvisamente trema e si scioglie nel tuo corpo.\n\"Amico, va' avanti, per proteggere le cose a te più care.\"\n\"Anche se siamo già scomparsi, desideriamo comunque offrirti la nostra benedizione finale... per il tuo sogno.\""
   },
   Event_80638_Name = {
-    Text = "L'uomo vuoto"
+    Text = "Il Senz'anima"
   },
   Event_80639_ChoiceDesc1 = {
     Text = "[Choose Emotion] Recupera Arg1 HP"
@@ -17729,28 +21118,36 @@ I gatti neri ti fissano freddamente, poi improvvisamente contrattaccano.
   Event_90571_Name = {
     Text = "Rituale Pre-Banchetto"
   },
-  Event_91460_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91460_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91460_Desc = {
     Text = "Non hai difese, e puoi solo lasciare che il suono ti trafigga.\nUn grido acuto ti squarcia il cervello, e una paura dimenticata ne fuoriesce—ne avverti la fame.\nUna terrificante creatura cannibale..."
   },
   Event_91460_Name = {
     Text = "Confessione Silenziosa"
   },
-  Event_91461_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91461_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91461_Desc = {
     Text = "Non ti trattieni più, lasciando che quella passione ardente si scateni pienamente, mentre tutte le parole mai dette erompono senza sosta dalla tua mente.\nAvverti una meravigliosa Intuizione, immergendoti nel Talento di Pickman."
   },
   Event_91461_Name = {
     Text = "Vulcano Dormiente"
   },
-  Event_91462_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91462_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91462_Desc = {
     Text = "Le fiamme si avvolsero attorno alle macchie d'inchiostro, lasciando dietro di sé una scia di schizzi di sangue.\nIn quell'istante, cadesti sul confine tra sogno e realtà. Ti vedesti trasformato in una bambina, che prendeva la mano di Doresain e danzava con lui.\nQuando ti svegliasti e guardasti di nuovo Doresain, una profonda tristezza sopraffece la tua mente."
   },
   Event_91462_Name = {
     Text = "Rivelazione del Sogno"
   },
-  Event_91463_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91463_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91463_Desc = {
     Text = "Ti slanci in avanti, le fiamme svaniscono sotto la tua pelle. Quanto al dipinto, chiunque lo osservi non vi scorge altro che un comune ritratto.\nNei sogni che seguono, ti vedi sempre ardere — arrostito alla perfezione — prima di essere servito sulla tua stessa tavola da pranzo, un giorno."
   },
@@ -17769,7 +21166,9 @@ I gatti neri ti fissano freddamente, poi improvvisamente contrattaccano.
   Event_91464_Name = {
     Text = "Confessione Silenziosa"
   },
-  Event_91465_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91465_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91465_Desc = {
     Text = "Raccogli una Pietra e risvegli le Ombre dei ratti, concentrate e intente a rodere.\nTi fissano con avidità.\nSenti l'odore umido e lurido dei loro corpi, come se fosse una sorta di presagio."
   },
@@ -17816,7 +21215,9 @@ I gatti neri ti fissano freddamente, poi improvvisamente contrattaccano.
   Event_91468_Name = {
     Text = "Ritratto in Fiamme"
   },
-  Event_91469_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91469_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91469_Desc = {
     Text = [[
 Ti rifiuti di rispondere, osservando in silenzio le vibrazioni fino a quando cessano.
@@ -17825,19 +21226,23 @@ Nel corso degli anni, hai imparato da tempo a combattere contro la Follia.]]
   Event_91469_Name = {
     Text = "Chiamata Persa"
   },
-  Event_91470_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91470_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91470_Desc = {
     Text = "Fai un passo indietro e lasci che la tela bruci tra le fiamme.\nOsservi la tua immagine assumere un invitante color bruno dorato, il grasso che sfrigola e crepita. Quasi ti sembra di percepire l'aroma di carne arrostita attraverso la tela.\nÈ questa la tentazione che prova Doresain?"
   },
   Event_91470_Name = {
     Text = "Ritratto in Fiamme"
   },
-  Event_91471_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91471_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91471_Desc = {
     Text = "Spinta da una curiosità quasi sacrilega, o forse da un disperato coraggio di affrontare l'ignoto, cerchi la rivelazione tra le ombre del passato.\nVedi una ragazza danzare con un uomo alto dal volto indistinto, e una gioia inspiegabile ti colma il cuore."
   },
   Event_91471_Name = {
-    Text = "Ombre del Passato"
+    Text = "Ombre del passato"
   },
   Event_91472_ChoiceDesc1 = {
     Text = "[End Record] Distruggi 2 Carte qualsiasi"
@@ -17854,14 +21259,18 @@ Nel corso degli anni, hai imparato da tempo a combattere contro la Follia.]]
   Event_91472_Name = {
     Text = "Ombre di Farfalle"
   },
-  Event_91473_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91473_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91473_Desc = {
     Text = "Stranamente, sebbene sia una lingua che non hai mai studiato, in qualche modo ne comprendi il significato.\nIl verso è colmo di nostalgia per le persone amate, una nostalgia che trascende la vita e la morte, trasmessa a te attraverso il tuo sogno.\nRiconosci vagamente la calligrafia in fondo al poema—\nÈ Celina."
   },
   Event_91473_Name = {
     Text = "Rivelazione del Sogno"
   },
-  Event_91474_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91474_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91474_Desc = {
     Text = [[
 Sopporti il dolore mentre tagli la pelle del palmo, usando le fiamme per bruciare la carne alata appena formatasi.
@@ -17870,28 +21279,36 @@ Tutto diventa pulito e privo di segni, eppure non puoi fare a meno di avvertire 
 Doresain non esprime alcuna opinione al riguardo, limitandosi a raccogliere il sangue che hai lasciato.]]
   },
   Event_91474_Name = {Text = "Parassita"},
-  Event_91475_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91475_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91475_Desc = {
     Text = "Sai che un'Intuizione fervente conduce sempre al Cataclisma, perciò sigilli ogni cosa con la ragione."
   },
   Event_91475_Name = {
     Text = "Vulcano Dormiente"
   },
-  Event_91476_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91476_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91476_Desc = {
     Text = "Fissi intensamente l'Occhio, cercando di decifrare il messaggio che trasmette.\nSebbene tu sia ormai temprato da innumerevoli battaglie, questa volta di fronte a Golia... la paura ti attanaglia il cuore.\n\"Quasi Normale— è la forma più quieta prima che il Cataclisma si manifesti.\""
   },
   Event_91476_Name = {
     Text = "Quasi Normale"
   },
-  Event_91477_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91477_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91477_Desc = {
     Text = "Chiudi gli occhi e ti volti per incamminarti nelle terre selvagge.\nPercepisci il desiderio e il presagio nascosti, ma non sarai mai in grado di sedarli con le tue stesse mani.\nTi guardi intorno tra le lapidi senza nome. Forse è così che la tua storia finisce."
   },
   Event_91477_Name = {
     Text = "Banchetto dei Corvi"
   },
-  Event_91478_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91478_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91478_Desc = {
     Text = "Sollevi lentamente il capo. In quell'istante, la luce trafigge le tue pupille e un calore bruciante sboccia in un vuoto dentro la tua mente.\nLe stelle di Necrovia non sono diverse da quelle di altrove, eppure persino i ghoul apparentemente eterni possono solo vivere sotto le stelle, privi di libertà."
   },
@@ -17937,7 +21354,9 @@ Doresain non esprime alcuna opinione al riguardo, limitandosi a raccogliere il s
   Event_91481_Name = {
     Text = "Banchetto dei Corvi"
   },
-  Event_91482_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91482_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91482_Desc = {
     Text = "Lasci che continui a scrivere, con il tuo battito, il tuo senso del dolore, il tuo passato e la tua immaginazione.\nLa farfalla si libera dai vincoli della carta, e la tua anima la segue in volo.\nCominci a immaginarti mentre ti godi il parco divertimenti. Quello che non hai detto a Doresain è che, in verità, i parchi divertimenti ti piacciono davvero — anche se si tratta di uno a tema cadaveri...\nSpero... che non sia troppo bizzarro."
   },
@@ -17951,7 +21370,7 @@ Doresain non esprime alcuna opinione al riguardo, limitandosi a raccogliere il s
     Text = "La cena un tempo limpida si è trasformata in un banchetto sanguinolento e indistinto. Ricordi gli ingredienti sui fornelli, e il fetore della decomposizione ti assale le narici.\nLa paura ti attanaglia il cuore—devi fare una scelta."
   },
   Event_91483_Name = {
-    Text = "Ombre del Passato"
+    Text = "Ombre del passato"
   },
   Event_91484_ChoiceDesc1 = {
     Text = "[Ignore the Ring] Incidi 1 Orazione Avanzata su 3"
@@ -17968,14 +21387,18 @@ Doresain non esprime alcuna opinione al riguardo, limitandosi a raccogliere il s
   Event_91484_Name = {
     Text = "Chiamata Persa"
   },
-  Event_91485_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91485_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91485_Desc = {
     Text = "Culli il cervello freddo, ma in un istante si tramuta in acqua, scivolando silenziosamente tra le tue dita.\nLa bilancia perde immediatamente l'equilibrio, e il cuore collassa come un frutto marcio, dissolvendosi in una pozza di acqua nera e silenziosa.\nOgni fame svanisce; ora possiedi una calma agghiacciante, nessun rimpianto, e una fugace lucidità."
   },
   Event_91485_Name = {
     Text = "Giochi della Fame"
   },
-  Event_91486_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91486_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91486_Desc = {
     Text = [[
 Nessun suono, nessuna risposta. Potrebbe essere stato solo uno scherzo?
@@ -17984,7 +21407,9 @@ Mentre posi la cornetta, un'emozione greve ti risale dentro.]]
   Event_91486_Name = {
     Text = "Chiamata Persa"
   },
-  Event_91487_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91487_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91487_Desc = {
     Text = "Il corvo scompare.\nMa ti vedi riflesso nello specchio di un'altra notte, intento a fissare questo corvo.\nAnche lì stride in silenzio, come se attendesse la tua risposta."
   },
@@ -18001,7 +21426,7 @@ Mentre posi la cornetta, un'emozione greve ti risale dentro.]]
     Text = "Distogli risolutamente lo sguardo, eppure quelle immagini persistono come fantasmi nella tua Visuale...\nÈ un duetto di Pianto."
   },
   Event_91488_Name = {
-    Text = "Ombre del Passato"
+    Text = "Ombre del passato"
   },
   Event_91489_ChoiceDesc1 = {
     Text = "[Consume] Incidi l'Orazione [(EnchantConfig.Arg1)] su 1 di 3 Carte di comando."
@@ -18027,35 +21452,45 @@ Mentre posi la cornetta, un'emozione greve ti risale dentro.]]
   Event_91490_Name = {
     Text = "Confessione Silenziosa"
   },
-  Event_91491_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91491_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91491_Desc = {
     Text = "Lentamente tendi la mano verso quel cuore ancora tiepido; esso pulsa e si contrae, fino a dissiparsi in un fragrante sbuffo di calore.\nLa bilancia trema violentemente, e il tuo cervello precipita in un'oscurità senza fine.\nUna sensazione di sazietà sostituisce la fame, e giungi a comprendere la passione, il dolore e la vera Memoria."
   },
   Event_91491_Name = {
     Text = "Giochi della Fame"
   },
-  Event_91492_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91492_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91492_Desc = {
     Text = "Alzi il capo, accogliendo la rotazione silenziosa, come un pellegrino in un antico rito.\nBanchettano gioiosamente sulla tua carne; provi dolore, eppure lucidità.\nVedi il tuo io perduto—le parti che non sono riuscite a morire—finalmente portate via.\nQuando la coscienza ritorna, ti ritrovi illeso."
   },
   Event_91492_Name = {
     Text = "Banchetto dei Corvi"
   },
-  Event_91493_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91493_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91493_Desc = {
     Text = "Hai usato cemento fatto di memorie ed emozioni per sigillare il buco della serratura, lasciando la verità impotente nel tentarti.\nVedendo la tua postura, come se ti trovassi di fronte a un nemico formidabile, Doresain si leccò le labbra.\n\"Vorresti riprovare? Questa è una Mozzarella di Fogliacerebrale preparata appositamente, creata in esclusiva per {Male=Sig.,Female=Sig.na} Custode.\""
   },
   Event_91493_Name = {
     Text = "Rivelazione"
   },
-  Event_91494_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91494_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91494_Desc = {
     Text = "In realtà, sei sempre stato curioso di sapere cosa si provi a essere un ghoul.\n\"Così ti addentri nello sciame di ratti e diventi uno di loro—\"\nDevi ammetterlo, l'Avvento del Navigatore ha reso la tua mente un po' annebbiata."
   },
   Event_91494_Name = {
     Text = "Regno dell'Esilio"
   },
-  Event_91495_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91495_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91495_Desc = {
     Text = [[
 Rifiuti di essere contaminato dalla corruzione e dal Caos.
@@ -18102,7 +21537,7 @@ Vorresti davvero prenderne un altro boccone.]]
     Text = "In un angolo umido dell'antico castello, scopristi quella bobina di pellicola.\nLe immagini somigliano a fantasmi annegati nel fiume del tempo, che si cristallizzano al rallentatore — talvolta espandendosi in forme colossali indescrivibili, talvolta collassando in stelle tremolanti.\nPerso in esse, un'improvvisa vertigine ti ricordò il passaggio del tempo."
   },
   Event_91498_Name = {
-    Text = "Ombre del Passato"
+    Text = "Ombre del passato"
   },
   Event_91499_ChoiceDesc1 = {
     Text = "[Gaze at the Stars] Ottieni la Reliquia d'oro \"(RelicConfig.Arg1)\", ma sviluppa \"(Skill.Arg2)\"."
@@ -18143,21 +21578,27 @@ Vorresti davvero prenderne un altro boccone.]]
   Event_91501_Name = {
     Text = "Rivelazione"
   },
-  Event_91502_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91502_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91502_Desc = {
     Text = "Hai usato la lama residua della tua coscienza per scrutare attraverso quella serratura.\nNon sapevi cosa fosse una chiave, così ti sei affidato unicamente all'ossessione per tentare.\nIn quell'istante, i tuoi pensieri bruciarono completamente, lasciando solo qualcosa di disumano a sussurrare nel vuoto della serratura.\nÈ questa la sensazione della rivelazione? L'hai condivisa con entusiasmo con Doresain.\n\"Vorresti provare? Questa è una speciale mozzarella cerebrale preparata esclusivamente per il {Male=Sig.,Female=Sig.na} Custode.\""
   },
   Event_91502_Name = {
     Text = "Rivelazione"
   },
-  Event_91503_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91503_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91503_Desc = {
     Text = "Non la fai detonare, né la sopprimi.\nIn un sottile Stato di distaccata Osservazione, consideri i pensieri tumultuosi come parte del mutare del clima, lasciandoli fluire naturalmente verso una conclusione ignota.\nNel dipinto di sangue e carne, giungi ad apprezzare l'arte dell'eternità."
   },
   Event_91503_Name = {
     Text = "Vulcano Dormiente"
   },
-  Event_91504_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91504_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91504_Desc = {
     Text = [[
 I tasti si fermano all'improvviso, e le ombre di farfalle svaniscono in un istante.
@@ -18168,7 +21609,9 @@ Forse dovrei dare ascolto a Doresain e comprare qualche foglia di cervello dal n
   Event_91504_Name = {
     Text = "Ombre di Farfalle"
   },
-  Event_91505_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91505_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91505_Desc = {
     Text = "Smetti di lottare e permetti alle ali e al liquido nero di Perforare il tuo palmo.\nDiventi il suo vascello, e quello ti usa come guscio, proseguendo i suoi pensieri.\nLa Farfalla cresce sempre di più, finché non riesci più a sopportarne il peso.\nVedendo ciò, Doresain recide avidamente il legame tra te e la Farfalla con un coltello da tavola. Lo sguardo famelico nei suoi occhi rivela chiaramente il suo Desiderio...\nRifiuti la sua richiesta."
   },
@@ -18185,7 +21628,9 @@ Forse dovrei dare ascolto a Doresain e comprare qualche foglia di cervello dal n
   Event_91506_Name = {
     Text = "Confessione Silenziosa"
   },
-  Event_91507_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91507_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91507_Desc = {
     Text = "Chiudi gli occhi e avanzi nell'infinita, soffice foschia di polvere, dove la nebulosa ti avvolge e perdi la tua forma — una presenza più stabile del tuo corpo si insedia dentro di te.\nQuella notte, le stelle continuarono a ruotare, luminose come sempre.\nPer un essere immortale, cosa significa il cielo stellato? Forse dovresti andare a chiederlo a Doresain."
   },
@@ -18202,7 +21647,7 @@ Forse dovrei dare ascolto a Doresain e comprare qualche foglia di cervello dal n
     Text = "Assaporare la Prelibatezza"
   },
   Event_91509_ChoiceDesc1 = {
-    Text = "[Ignite] Ottieni la Reliquia d'argento \"(RelicConfig.Arg2)\", ma sviluppa \"(Skill.Arg1)\"."
+    Text = "[Accendi] Ottieni la Reliquia d'argento \"(RelicConfig.Arg2),\" ma sviluppa \"(Skill.Arg1)\"."
   },
   Event_91509_ChoiceDesc2 = {
     Text = "[The Vigil] Ottieni la Reliquia d'argento \"(RelicConfig.Arg2)\", ma sviluppa \"(Skill.Arg1)\"."
@@ -18228,7 +21673,9 @@ Forse dovrei dare ascolto a Doresain e comprare qualche foglia di cervello dal n
   Event_91510_Name = {
     Text = "Giochi della Fame"
   },
-  Event_91511_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91511_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91511_Desc = {
     Text = "Deve essere un sogno, continui a convincerti.\nPrima di rendertene conto, ti sei davvero addormentato.\nForse a causa delle troppe interazioni recenti, hai effettivamente sognato Doresain—lasciare intenzionalmente che Doresain consumi il tuo stesso sangue e la tua carne? Che razza di storia dell'orrore è questa?"
   },
@@ -18247,14 +21694,18 @@ Forse dovrei dare ascolto a Doresain e comprare qualche foglia di cervello dal n
   Event_91660_Name = {
     Text = "Fine dell'Anima"
   },
-  Event_91661_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91661_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91661_Desc = {
     Text = "Lasci vagare la tua anima lontano.\nAl confine del \"sé\", ti sembra di udire il sussurro dei defunti.\nMa quando tendi l'orecchio, tutto svanisce."
   },
   Event_91661_Name = {
     Text = "Fine dell'Anima"
   },
-  Event_91662_ChoiceDesc1 = {Text = "[Leave]"},
+  Event_91662_ChoiceDesc1 = {
+    Text = "[Andatevene]"
+  },
   Event_91662_Desc = {
     Text = "Hai avvolto la tua coscienza, isolandoti così dalle tentazioni sconosciute.\nTi sei smarrito ai confini della tua anima, vedendo soltanto te stesso.\nCome previsto, in quanto persona vivente, non puoi possedere le capacità di un ghoul."
   },

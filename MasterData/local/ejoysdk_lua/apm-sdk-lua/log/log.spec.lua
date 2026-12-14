@@ -118,8 +118,7 @@ describe("log", function()
       local function check_suffix(main_str, sub_str)
         local suff = string.sub(main_str, #main_str - #sub_str + 1)
         
-        do return assert.is_truthy end
-        return assert.is_truthy, suff == sub_str, #sub_str
+        return assert.is_truthy(suff == sub_str)
       end
       
       function test_bucket:expect(expect)

@@ -9,9 +9,13 @@ end
 
 function CursorManager:Awake()
   Super.Awake(self)
-  if ApplicationUtils.IsWindowsOrEditor() then
-    self:SetDefaultCursor()
+  if not ApplicationUtils.IsWindowsOrEditor() then
+    return
   end
+  if SettingManager.Instance and SettingManager.Instance:GetBoolSettingData(CommonDefine.SettingUniqueName.MouseCustomization) then
+    return
+  end
+  self:SetDefaultCursor()
 end
 
 function CursorManager:SetDefaultCursor()

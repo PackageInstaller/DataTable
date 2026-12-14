@@ -42,8 +42,7 @@ function ActivityDoubleExpComp:OnBind(binder)
 end
 
 function ActivityDoubleExpComp:_GetBgImage()
-  do return ActivityDataUtils.GetBgImage end
-  return ActivityDataUtils.GetBgImage, self.activityTid
+  return ActivityDataUtils.GetBgImage(self.activityTid)
 end
 
 function ActivityDoubleExpComp:OnOpenAnim(callback)

@@ -32,23 +32,19 @@ function DBGTeamManageItem:OnBind(binder)
   end)
   binder:BindToVisible(self.ui.Image_Current, function()
     if self.fightedFunc then
-      do return end
-      return self.fightedFunc, nil
+      return self.fightedFunc()
     end
   end)
   binder:BindToVisible(self.ui.Image_D_Bg, function()
     if self.selectedFunc then
-      do return end
-      return self.selectedFunc, nil
+      return self.selectedFunc()
     end
   end)
   binder:BindToText(self.ui.Text_Number, function()
-    do return LT.Text end
-    return LT.Text, self.model.indexTranMap[self.index], self.index
+    return LT.Text(self.model.indexTranMap[self.index])
   end)
   binder:BindToText(self.ui.Text_Team_Name, function()
-    do return LT.Text, DBGTeamDataUtils.GetDBGTeamName(self.model.teamType, self.index) end
-    return LT.Text, DBGTeamDataUtils.GetDBGTeamName(self.model.teamType, self.index)
+    return LT.Text(DBGTeamDataUtils.GetDBGTeamName(self.model.teamType, self.index))
   end)
   binder:BindToVisible(self.ui.Image_Locked, function()
     return not self.model:IsTeamUnlocked(self.index)
@@ -86,8 +82,7 @@ function DBGTeamManageItem:_OnBindKeeperSkillInfo(binder)
   local keeperSkillTid = self.teamData.keeperSkillTid
   self.ui.Image_KeeperSkill:SetActive(0 ~= keeperSkillTid)
   binder:BindToImage(self.ui.Image_KeeperSkill, function()
-    do return ItemDataUtils.GetItemIcon end
-    return ItemDataUtils.GetItemIcon, keeperSkillTid
+    return ItemDataUtils.GetItemIcon(keeperSkillTid)
   end)
 end
 

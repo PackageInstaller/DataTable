@@ -23,8 +23,7 @@ function GmKeyInput.ProcessKeyInput()
     package.loaded.LocalTest = nil
     local mdu = require("LocalTest")
     if type(mdu) == "function" then
-      do return end
-      return mdu, mdu, nil, nil, nil, nil
+      return mdu()
     end
   end
   if Input.GetKey(KeyCode.LeftControl) and Input.GetKeyDown(KeyCode.G) then

@@ -215,16 +215,14 @@ local function format_size(byte_size)
   if not byte_size then
     return 0
   end
-  do return math.floor end
-  return math.floor, byte_size / 1024 / 1024
+  return math.floor(byte_size / 1024 / 1024)
 end
 
 local function format_time(minute)
   if not minute then
     return 0
   end
-  do return math.floor end
-  return math.floor, minute
+  return math.floor(minute)
 end
 
 function M.get_download_info_for_ui()
@@ -295,8 +293,7 @@ function M.get_download_info_for_ui()
 end
 
 function M.is_download_res_init_succ()
-  do return end
-  return DOWNLOAD_BIZ.is_download_res_init_succ, nil
+  return DOWNLOAD_BIZ.is_download_res_init_succ()
 end
 
 function M.register_cloud_state_change_listener(cb)

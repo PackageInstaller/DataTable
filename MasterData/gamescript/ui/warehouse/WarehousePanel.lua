@@ -103,8 +103,7 @@ function WarehousePanel:OnBagListChange()
   end
   
   local function sortFunc(a, b)
-    do return ItemDataUtils.CommonItemSortFunc, a.tid end
-    return ItemDataUtils.CommonItemSortFunc, a.tid, b.tid
+    return ItemDataUtils.CommonItemSortFunc(a.tid, b.tid)
   end
   
   table.sort(self.allItems.value, sortFunc)

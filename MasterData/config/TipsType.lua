@@ -1524,7 +1524,7 @@ local TipsType = readonly({
   ["10103"] = {
     ID = "10103",
     Type = 1,
-    Desc = "TipsType_10103_Desc|升级/建设所需要的的道具不足"
+    Desc = "TipsType_10103_Desc|升级/建设所需要的道具不足"
   },
   ["10104"] = {
     ID = "10104",
@@ -1674,12 +1674,12 @@ local TipsType = readonly({
   ["10133"] = {
     ID = "10133",
     Type = 1,
-    Desc = "TipsType_10133_Desc|GM 添加道具根据道具名【\"..arg1..\"】没有找到对应的道具"
+    Desc = "TipsType_10133_Desc|GM 添加道具根据道具名【{s1}】没有找到对应的道具"
   },
   ["10134"] = {
     ID = "10134",
     Type = 1,
-    Desc = "TipsType_10134_Desc|事件【\"..arg1..\"】不存在"
+    Desc = "TipsType_10134_Desc|事件【{s1}】不存在"
   },
   ["10135"] = {
     ID = "10135",
@@ -1874,7 +1874,7 @@ local TipsType = readonly({
   ["10173"] = {
     ID = "10173",
     Type = 1,
-    Desc = "TipsType_10173_Desc|已复制到剪切板"
+    Desc = "TipsType_10173_Desc|已复制到剪贴板"
   },
   ["10174"] = {
     ID = "10174",
@@ -2369,7 +2369,7 @@ local TipsType = readonly({
   ["10272"] = {
     ID = "10272",
     Type = 1,
-    Desc = "TipsType_10272_Desc|服务器尚未开放，请稍后再试。"
+    Desc = "TipsType_10272_Desc|服务器尚未开放，请稍候再试。"
   },
   ["10273"] = {
     ID = "10273",
@@ -3780,7 +3780,7 @@ local TipsType = readonly({
     ID = "10558",
     Type = 2,
     Title = "TipsType_10558_Title|启用粘贴功能",
-    Desc = "TipsType_10558_Desc|即将获得系统剪切板中的内容并进行<Positive:【粘贴】>，\n是否确认？",
+    Desc = "TipsType_10558_Desc|即将获得系统剪贴板中的内容并进行<Positive:【粘贴】>，\n是否确认？",
     LeftBtn = 1,
     LeftBtnDesc = "TipsType_10558_LeftBtnDesc|取消",
     RightBtn = 2,
@@ -3824,7 +3824,7 @@ local TipsType = readonly({
   ["10566"] = {
     ID = "10566",
     Type = 1,
-    Desc = "TipsType_10566_Desc|银芯通讯异常，请稍后重试({s1})"
+    Desc = "TipsType_10566_Desc|银芯通讯异常，请稍候重试({s1})"
   },
   ["1056601"] = {
     ID = "1056601",
@@ -4201,7 +4201,7 @@ local TipsType = readonly({
   ["10628"] = {
     ID = "10628",
     Type = 1,
-    Desc = "TipsType_10628_Desc|新的名字不可与当前重复"
+    Desc = "TipsType_10628_Desc|更改名称不能与当前名称一致"
   },
   ["10629"] = {
     ID = "10629",
@@ -4519,7 +4519,7 @@ local TipsType = readonly({
   ["10722"] = {
     ID = "10722",
     Type = 1,
-    Desc = "TipsType_10722_Desc|校园入口拥堵中，请稍后重试"
+    Desc = "TipsType_10722_Desc|校园入口拥堵中，请稍候重试"
   },
   ["10723"] = {
     ID = "10723",
@@ -4597,7 +4597,7 @@ local TipsType = readonly({
   ["10746"] = {
     ID = "10746",
     Type = 1,
-    Desc = "TipsType_10746_Desc|已复制到剪切板"
+    Desc = "TipsType_10746_Desc|已复制到剪贴板"
   },
   ["10747"] = {
     ID = "10747",
@@ -5192,7 +5192,7 @@ local TipsType = readonly({
   ["10821"] = {
     ID = "10821",
     Type = 1,
-    Desc = "TipsType_10821_Desc|当前暂无物资，请稍后再来"
+    Desc = "TipsType_10821_Desc|当前暂无物资，请稍候再来"
   },
   ["10822"] = {
     ID = "10822",
@@ -5868,7 +5868,7 @@ local TipsType = readonly({
   ["20188"] = {
     ID = "20188",
     Type = 2,
-    Desc = "TipsType_20188_Desc|存储空间不足，需要预留至少{s1}存储空间，否则运行时可能导致资源丢失，是否继续下载新？",
+    Desc = "TipsType_20188_Desc|存储空间不足，需要预留至少{s1}存储空间，否则运行时可能导致资源丢失，是否继续下载新资源？",
     LeftBtn = 1,
     LeftBtnDesc = "TipsType_20188_LeftBtnDesc|取消",
     RightBtn = 2,
@@ -6077,7 +6077,7 @@ local TipsType = readonly({
   ["20222"] = {
     ID = "20222",
     Type = 2,
-    Desc = "TipsType_20222_Desc|存储空间不足，需要预留至少{s1}存储空间，否则运行时可能导致资源丢失，是否继续下载新？",
+    Desc = "TipsType_20222_Desc|存储空间不足，需要预留至少{s1}存储空间，否则运行时可能导致资源丢失，是否继续下载新资源？",
     LeftBtn = 1,
     LeftBtnDesc = "TipsType_20222_LeftBtnDesc|取消",
     RightBtn = 2,
@@ -6169,7 +6169,7 @@ local TipsType = readonly({
   ["20353"] = {
     ID = "20353",
     Type = 1,
-    Desc = "TipsType_20353_Desc|邀请码已复制至剪切板。"
+    Desc = "TipsType_20353_Desc|邀请码已复制至剪贴板。"
   },
   ["20354"] = {
     ID = "20354",
@@ -6410,7 +6410,7 @@ local TipsType = readonly({
   Password_CopiedTips = {
     ID = "Password_CopiedTips",
     Type = 1,
-    Desc = "TipsType_Password_CopiedTips_Desc|<color=#5EF2FF>相位值</color> 已复制到剪切板"
+    Desc = "TipsType_Password_CopiedTips_Desc|<color=#5EF2FF>相位值</color> 已复制到剪贴板"
   },
   WaitOthersEnter = {
     ID = "WaitOthersEnter",
@@ -6430,7 +6430,7 @@ local TipsType = readonly({
   TryAgainLaterTips = {
     ID = "TryAgainLaterTips",
     Type = 1,
-    Desc = "TipsType_TryAgainLaterTips_Desc|该 <color=#5EF2FF>相位值</color> 正在被使用，请稍后再试"
+    Desc = "TipsType_TryAgainLaterTips_Desc|该 <color=#5EF2FF>相位值</color> 正在被使用，请稍候再试"
   },
   WaitOppositeSideAccept = {
     ID = "WaitOppositeSideAccept",
@@ -6495,6 +6495,18 @@ local TipsType = readonly({
     RightBtnDesc = "TipsType_SubBestExperienceTips_ChapterS2_RightBtnDesc|仍要调查",
     DonotRemind = 1,
     QuickJump = {117106, 117120}
+  },
+  SubBestExperienceTips_GenesisOgierSubStage = {
+    ID = "SubBestExperienceTips_GenesisOgierSubStage",
+    Type = 8,
+    Title = "TipsType_SubBestExperienceTips_GenesisOgierSubStage_Title|调查确认",
+    Desc = "TipsType_SubBestExperienceTips_GenesisOgierSubStage_Desc|为确保最佳剧情体验，建议完成以下调查关卡。",
+    LeftBtn = 1,
+    LeftBtnDesc = "TipsType_SubBestExperienceTips_GenesisOgierSubStage_LeftBtnDesc|退出",
+    RightBtn = 2,
+    RightBtnDesc = "TipsType_SubBestExperienceTips_GenesisOgierSubStage_RightBtnDesc|仍要调查",
+    DonotRemind = 1,
+    QuickJump = {148891, 117120}
   },
   BestExperienceTips_Chapter3 = {
     ID = "BestExperienceTips_Chapter3",
@@ -6672,7 +6684,7 @@ local TipsType = readonly({
   PVETeamShareCodeError = {
     ID = "PVETeamShareCodeError",
     Type = 1,
-    Desc = "TipsType_PVETeamShareCodeError_Desc|未能正确识别到剪切板内有 <color=#5EF2FF>调查行动</color> 编队"
+    Desc = "TipsType_PVETeamShareCodeError_Desc|未能正确识别到剪贴板内有 <color=#5EF2FF>调查行动</color> 编队"
   },
   PVETeamShareCodeSaveTips = {
     ID = "PVETeamShareCodeSaveTips",
@@ -6687,7 +6699,7 @@ local TipsType = readonly({
   PVETeamShareCodeCopyTips = {
     ID = "PVETeamShareCodeCopyTips",
     Type = 1,
-    Desc = "TipsType_PVETeamShareCodeCopyTips_Desc|已复制到剪切板"
+    Desc = "TipsType_PVETeamShareCodeCopyTips_Desc|已复制到剪贴板"
   },
   PVETeamShareCodeSpecialTeamAssignTips = {
     ID = "PVETeamShareCodeSpecialTeamAssignTips",
@@ -6718,7 +6730,7 @@ local TipsType = readonly({
     ID = "PVEReplayMaxRounds",
     Type = 2,
     Title = "TipsType_PVEReplayMaxRounds_Title|结束确认",
-    Desc = "TipsType_PVEReplayMaxRounds_Desc|回放已达到25回合的最大限制，\n回放结束。",
+    Desc = "TipsType_PVEReplayMaxRounds_Desc|回放已达到 {s1} 回合的最大限制，\n回放结束。",
     RightBtn = 2,
     RightBtnDesc = "TipsType_PVEReplayMaxRounds_RightBtnDesc|确认"
   },
@@ -6740,12 +6752,12 @@ local TipsType = readonly({
   PVPTeamShareCodeError = {
     ID = "PVPTeamShareCodeError",
     Type = 1,
-    Desc = "TipsType_PVPTeamShareCodeError_Desc|未能正确识别到剪切板内有 <color=#5EF2FF>相位对弈</color> 编队"
+    Desc = "TipsType_PVPTeamShareCodeError_Desc|未能正确识别到剪贴板内有 <color=#5EF2FF>相位对弈</color> 编队"
   },
   PVEReplayErrorTips = {
     ID = "PVEReplayErrorTips",
     Type = 1,
-    Desc = "TipsType_PVEReplayErrorTips_Desc|获取战斗回放错误，请稍后重试"
+    Desc = "TipsType_PVEReplayErrorTips_Desc|获取战斗回放错误，请稍候重试"
   },
   PVEReplaySpecialTeamAssignTips = {
     ID = "PVEReplaySpecialTeamAssignTips",
@@ -6765,7 +6777,7 @@ local TipsType = readonly({
   PassportHoistTips2 = {
     ID = "PassportHoistTips2",
     Type = 7,
-    Desc = "TipsType_PassportHoistTips2_Desc|「时序逆行」\n·可在战斗中返回经历过的回合。\n·可返回至战斗的前 25 回合中的任意一个回合。\n·重新挑战后依然可以使用逆行功能回到之前的回合。"
+    Desc = "TipsType_PassportHoistTips2_Desc|「时序逆行」\n·守密人每日有 5 次「时序逆行」机会。\n·解锁核心课题后，可<color=#5EF2FF>不限次</color>使用「时序逆行」。\n·「时序逆行」可在战斗中回溯至战斗经历的任意一个回合。\n·重新挑战后依然可以使用时序逆行功能回到之前的回合。"
   },
   PassportHoistTips3 = {
     ID = "PassportHoistTips3",
@@ -6979,7 +6991,7 @@ local TipsType = readonly({
     ID = "ServerRankDataLoading",
     Type = 2,
     Title = "TipsType_ServerRankDataLoading_Title|服务器排行榜数据初始化中",
-    Desc = "TipsType_ServerRankDataLoading_Desc|该榜单数据尚未加载完成，请稍后重新打开界面。",
+    Desc = "TipsType_ServerRankDataLoading_Desc|该榜单数据尚未加载完成，请稍候重新打开界面。",
     RightBtn = 2,
     RightBtnDesc = "TipsType_ServerRankDataLoading_RightBtnDesc|确认"
   },
@@ -7125,7 +7137,7 @@ local TipsType = readonly({
     ID = "CoinBulkBuyConfirm",
     Type = 2,
     Title = "TipsType_CoinBulkBuyConfirm_Title|购买确认",
-    Desc = "TipsType_CoinBulkBuyConfirm_Desc|是否消耗「蔷薇金券」× {s1} 进行购买？",
+    Desc = "TipsType_CoinBulkBuyConfirm_Desc|是否消耗「{s1}」× {s2} 进行购买？",
     LeftBtn = 1,
     LeftBtnDesc = "TipsType_CoinBulkBuyConfirm_LeftBtnDesc|取消",
     RightBtn = 2,
@@ -7267,6 +7279,90 @@ local TipsType = readonly({
     LeftBtnDesc = "TipsType_AbyssChallengeRevivalTips_LeftBtnDesc|取消",
     RightBtn = 2,
     RightBtnDesc = "TipsType_AbyssChallengeRevivalTips_RightBtnDesc|确认"
+  },
+  FirstFreeRevivalTips = {
+    ID = "FirstFreeRevivalTips",
+    Type = 2,
+    Title = "TipsType_FirstFreeRevivalTips_Title|复活确认",
+    Desc = "TipsType_FirstFreeRevivalTips_Desc|银钥感知到致命危机，是否启用应急灵知体？\n<Blue:（首次复活不消耗应急灵知体）>",
+    RightBtn = 2,
+    RightBtnDesc = "TipsType_FirstFreeRevivalTips_RightBtnDesc|确认"
+  },
+  GMVersionCheckTips = {
+    ID = "GMVersionCheckTips",
+    Type = 2,
+    Title = "TipsType_GMVersionCheckTips_Title|版本信息",
+    Desc = "TipsType_GMVersionCheckTips_Desc|检测到有新版本，请及时更新：\n{s1}\n(可在GM中关闭)",
+    RightBtn = 2,
+    RightBtnDesc = "TipsType_GMVersionCheckTips_RightBtnDesc|确认"
+  },
+  MainCopyHardUnlockTips = {
+    ID = "MainCopyHardUnlockTips",
+    Type = 1,
+    Desc = "TipsType_MainCopyHardUnlockTips_Desc|完成{s1}关卡「{s2}」后解锁。"
+  },
+  StageOverkillTips = {
+    ID = "StageOverkillTips",
+    Type = 2,
+    Title = "TipsType_StageOverkillTips_Title|游刃有余",
+    Desc = "TipsType_StageOverkillTips_Desc|这样的难度对守密人而言已毫无悬念，困难难度设有专属奖励，是否想要尝试挑战？",
+    LeftBtn = 1,
+    LeftBtnDesc = "TipsType_StageOverkillTips_LeftBtnDesc|下次一定",
+    RightBtn = 2,
+    RightBtnDesc = "TipsType_StageOverkillTips_RightBtnDesc|确认"
+  },
+  PvpRecoverHideCommentConfirm = {
+    ID = "PvpRecoverHideCommentConfirm",
+    Type = 2,
+    Title = "TipsType_PvpRecoverHideCommentConfirm_Title|恢复隐藏",
+    Desc = "TipsType_PvpRecoverHideCommentConfirm_Desc|是否恢复其所有评论？",
+    LeftBtn = 1,
+    LeftBtnDesc = "TipsType_PvpRecoverHideCommentConfirm_LeftBtnDesc|否",
+    RightBtn = 2,
+    RightBtnDesc = "TipsType_PvpRecoverHideCommentConfirm_RightBtnDesc|是"
+  },
+  PvpSpectateNotCorAttentionTip = {
+    ID = "PvpSpectateNotCorAttentionTip",
+    Type = 1,
+    Desc = "TipsType_PvpSpectateNotCorAttentionTip_Desc|互相关注才能进行观战"
+  },
+  PvpSpectateNotOnlineTip = {
+    ID = "PvpSpectateNotOnlineTip",
+    Type = 1,
+    Desc = "TipsType_PvpSpectateNotOnlineTip_Desc|对方目前不在相位对弈，无法观战"
+  },
+  PvpSpectateNotOpenTip = {
+    ID = "PvpSpectateNotOpenTip",
+    Type = 1,
+    Desc = "TipsType_PvpSpectateNotOpenTip_Desc|该守密人未开启观战"
+  },
+  PvpSpectateNotKickTip = {
+    ID = "PvpSpectateNotKickTip",
+    Type = 2,
+    Title = "TipsType_PvpSpectateNotKickTip_Title|提示",
+    Desc = "TipsType_PvpSpectateNotKickTip_Desc|您已被请离本场观战",
+    RightBtn = 2,
+    RightBtnDesc = "TipsType_PvpSpectateNotKickTip_RightBtnDesc|确认"
+  },
+  BacktrackJumptoPassportTips = {
+    ID = "BacktrackJumptoPassportTips",
+    Type = 2,
+    Title = "TipsType_BacktrackJumptoPassportTips_Title|时序逆行",
+    Desc = "TipsType_BacktrackJumptoPassportTips_Desc|解锁核心课题，可在本期课题持续期间进行不限次战斗回溯。\n是否前往解锁？",
+    LeftBtn = 1,
+    LeftBtnDesc = "TipsType_BacktrackJumptoPassportTips_LeftBtnDesc|取消",
+    RightBtn = 2,
+    RightBtnDesc = "TipsType_BacktrackJumptoPassportTips_RightBtnDesc|确认"
+  },
+  BacktrackNoActionTips = {
+    ID = "BacktrackNoActionTips",
+    Type = 2,
+    Title = "TipsType_BacktrackNoActionTips_Title|时序逆行",
+    Desc = "TipsType_BacktrackNoActionTips_Desc|本回合还未进行任何操作。\n是否确认回溯？",
+    LeftBtn = 1,
+    LeftBtnDesc = "TipsType_BacktrackNoActionTips_LeftBtnDesc|取消",
+    RightBtn = 2,
+    RightBtnDesc = "TipsType_BacktrackNoActionTips_RightBtnDesc|确认"
   }
 })
 return TipsType

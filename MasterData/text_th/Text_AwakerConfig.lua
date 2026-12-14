@@ -23,9 +23,7 @@ local Text_AwakerConfig = readonly({
     Text = "เธอมองดูความงามที่ทำให้ขนลุกนี้ เธอ「รัก」คุณ พระองค์จะ「อยู่เคียงข้าง」คุณตลอดไป ตลอดไป."
   },
   AwakerConfig_125346_Title = {Text = "ซู่"},
-  AwakerConfig_125346_VoiceActor = {
-    Text = "ทานากะ ริเอะ"
-  },
+  AwakerConfig_125346_VoiceActor = {Text = "Tanaka Rie"},
   AwakerConfig_125346_Weight = {Text = "?+105lbs"},
   AwakerConfig_130226_Age = {
     Text = "ไม่รู้จัก"
@@ -53,25 +51,9 @@ local Text_AwakerConfig = readonly({
     Text = "ซายะ"
   },
   AwakerConfig_130226_VoiceActor = {
-    Text = "คาวามูระ มิโดริ"
+    Text = "Kawamura Midori"
   },
   AwakerConfig_130226_Weight = {Text = "?"},
-  AwakerConfig_130384_Age = {Text = "?"},
-  AwakerConfig_130384_Gender = {
-    Text = "หญิง"
-  },
-  AwakerConfig_130384_Gi = {Text = "?"},
-  AwakerConfig_130384_Height = {Text = "?"},
-  AwakerConfig_130384_Name = {
-    Text = "ซาโตกัวร์"
-  },
-  AwakerConfig_130384_Painter = {
-    Text = "บาราบารา"
-  },
-  AwakerConfig_130384_Title = {
-    Text = "ซาโตกัวร์"
-  },
-  AwakerConfig_130384_Weight = {Text = "?"},
   AwakerConfig_130901_Age = {
     Text = "13 กรกฎาคม"
   },
@@ -93,7 +75,7 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_130901_Title = {Text = "มอส"},
   AwakerConfig_130901_VoiceActor = {
-    Text = "สนโมโตะ นาไนฮะ"
+    Text = "Matsumoto Nanami"
   },
   AwakerConfig_130901_Weight = {
     Text = "เนื่องจากการประกอบร่างกายของมันพิเศษ ไม่สามารถคำนวณได้"
@@ -114,6 +96,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132340_Title = {
     Text = "สิ่งทดลองต้องห้าม"
   },
+  AwakerConfig_132340_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132340_Weight = {Text = "?"},
   AwakerConfig_132374_Age = {Text = "?"},
   AwakerConfig_132374_Gender = {Text = "ชาย"},
@@ -131,6 +114,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132374_Title = {
     Text = "สิ่งทดลองต้องห้าม"
   },
+  AwakerConfig_132374_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132374_Weight = {Text = "?"},
   AwakerConfig_132375_Age = {Text = "?"},
   AwakerConfig_132375_Gender = {Text = "ชาย"},
@@ -148,6 +132,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132375_Title = {
     Text = "สิ่งทดลองต้องห้าม"
   },
+  AwakerConfig_132375_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132375_Weight = {Text = "?"},
   AwakerConfig_132376_Age = {Text = "?"},
   AwakerConfig_132376_Gender = {Text = "ชาย"},
@@ -165,6 +150,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_132376_Title = {
     Text = "สิ่งทดลองต้องห้าม"
   },
+  AwakerConfig_132376_VoiceActor = {Text = "Maruna"},
   AwakerConfig_132376_Weight = {Text = "?"},
   AwakerConfig_141302_Age = {
     Text = "27 สิงหาคม"
@@ -189,7 +175,7 @@ local Text_AwakerConfig = readonly({
     Text = "พอนทอส"
   },
   AwakerConfig_141302_VoiceActor = {
-    Text = "Junichi Suwabe"
+    Text = "Suwabe Junichi"
   },
   AwakerConfig_141302_Weight = {
     Text = "ไม่สามารถวัดได้"
@@ -209,6 +195,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_143941_Title = {
     Text = "ไท้ซุ่ย"
   },
+  AwakerConfig_143941_VoiceActor = {Text = "Maruna"},
   AwakerConfig_143941_Weight = {Text = "?"},
   AwakerConfig_145363_Age = {
     Text = "21 มีนาคม"
@@ -238,7 +225,7 @@ local Text_AwakerConfig = readonly({
     Text = "โลธัน: เทพวาฬเวหา"
   },
   AwakerConfig_145363_VoiceActor = {
-    Text = "มิยาโกะ มิอุระ"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_147397_Age = {
     Text = "7 มีนาคม"
@@ -262,8 +249,82 @@ local Text_AwakerConfig = readonly({
     Text = "ดาวสนธยา·ทิงเคอร์"
   },
   AwakerConfig_147397_VoiceActor = {
-    Text = "โคมัตสึ มิกะ"
+    Text = "Okamoto Mika"
   },
+  AwakerConfig_148578_Age = {
+    Text = "5 มิถุนายน"
+  },
+  AwakerConfig_148578_AwakerIntroduction = {
+    Text = "·อดีตอัศวินผู้สิ้นชีพไปด้วยความเคียดแค้น บัดนี้ภายในกายยังคงมีโคลนสีดำที่ควบคุมไม่ได้พลุกพล่าน ต่อสู้เพื่อสิ่งที่คุ้มค่าแก่การปกป้องที่เพิ่งค้นพบใหม่\n·เมื่อสะสม「คลื่นใต้น้ำ」อย่างต่อเนื่อง ความเสียหายจะยิ่งมหาศาล และภาระที่ตนเองต้องแบกรับก็จะยิ่งหนักหน่วงขึ้น ในช่วงเวลาสำคัญจะเปลี่ยน「คลื่นใต้น้ำ」ทั้งหมดเป็นพลังแห่งการปกป้อง\n·ในด่านนี้ จะนำโอเกียร์: ผู้ทรยศคำสัตย์ เลเวล 50 เลเวลสกิล 5 การตื่นรู้ 3 เข้าร่วมรบ เมื่อเริ่มเทิร์นจะจั่วการ์ด 3 ใบ ได้รับพลังการคำนวณ 3 แต้ม และผู้ตื่นรู้ทั้งหมดจะได้รับความคลั่ง 20 หน่วย"
+  },
+  AwakerConfig_148578_Gender = {Text = "ชาย"},
+  AwakerConfig_148578_Introduction = {
+    Text = "อย่าฟังเสียงกระซิบที่เต็มไปด้วยการล่อลวง พระองค์จะนำพาคุณดิ่งตรงลงสู่นรก เส้นทางตรงหน้าได้แยกออกแล้ว มุ่งสู่การเข่นฆ่าหรือการ์เดียน คำตอบอยู่ในใจของคุณ"
+  },
+  AwakerConfig_148578_Name = {
+    Text = "โอเกียร์: ผู้ทรยศคำสัตย์"
+  },
+  AwakerConfig_148578_Painter = {
+    Text = "บาราบารา"
+  },
+  AwakerConfig_148578_SummonSlogan = {
+    Text = "อัศวินยกโล่และหอกขึ้นต่อเงามืดที่ไม่อาจเอาชนะได้อีกครั้ง เขาจะคว้าเกียรติยศมาให้ตนเอง หรือไม่ก็คว้าความตาย."
+  },
+  AwakerConfig_148578_Title = {
+    Text = "โอเกียร์: ผู้ทรยศคำสัตย์"
+  },
+  AwakerConfig_148578_VoiceActor = {Text = "Otowa Rina"},
+  AwakerConfig_151844_Age = {
+    Text = "22 กุมภาพันธ์"
+  },
+  AwakerConfig_151844_AwakerIntroduction = {
+    Text = "·แม่มดผู้เกียจคร้านและรอบรู้ สามารถปรุงยาที่มีสรรพคุณหลากหลายเพื่อช่วยเหลือเพื่อนร่วมทีม หรือก่อกวนศัตรูได้ แต่ทุกครั้งที่ลงมือจะหลับไปชั่วครู่\n·หากคนที่นางหวงแหนถูกคุกคามหรือทำร้าย นางผู้ปกติไม่ใส่ใจสิ่งใดจะปะทุพลังอันน่าสะพรึงกลัวออกมา ไม่มีศัตรูคนใดรับโทสะของนางได้โดยไม่เป็นอะไร\n·ในด่านนี้ วิเวียนและโลทันจะเข้าร่วมการต่อสู้ที่ระดับ 50 ระดับทักษะ 5 และการตื่นพลัง 3 เมื่อเริ่มการต่อสู้จะได้รับพลัง 300 แต้ม จั่วไพ่เพิ่ม 2 ใบในแต่ละเทิร์น และได้รับอริธเมทิกา 2 แต้ม"
+  },
+  AwakerConfig_151844_Gender = {
+    Text = "หญิง"
+  },
+  AwakerConfig_151844_Introduction = {
+    Text = "อย่ารบกวนการหลับใหลของแม่มดเด็ดขาด นางจะระบายโทสะที่ยากจะต้านทานใส่เจ้า"
+  },
+  AwakerConfig_151844_Name = {
+    Text = "วิเวียน"
+  },
+  AwakerConfig_151844_Painter = {
+    Text = "บาราบารา"
+  },
+  AwakerConfig_151844_SummonSlogan = {
+    Text = "มหันตภัยที่ไม่มีใครรอดชีวิตกำลังจะมาถึงแล้วเหรอ? เอาล่ะ, เอาล่ะ ให้เธอนอนต่ออีกสักงีบก่อน..."
+  },
+  AwakerConfig_151844_Title = {
+    Text = "วิเวียน"
+  },
+  AwakerConfig_151844_VoiceActor = {
+    Text = "Yuduki Kazuka"
+  },
+  AwakerConfig_151844_Weight = {
+    Text = "คุณมีมารยาทไหม?"
+  },
+  AwakerConfig_153811_Age = {Text = "?"},
+  AwakerConfig_153811_Gender = {Text = "ชาย"},
+  AwakerConfig_153811_Gi = {Text = "?"},
+  AwakerConfig_153811_Height = {Text = "?"},
+  AwakerConfig_153811_Introduction = {
+    Text = "ข้อความชั่วคราว"
+  },
+  AwakerConfig_153811_Name = {
+    Text = "ธูลู: เทวราช"
+  },
+  AwakerConfig_153811_Painter = {
+    Text = "บาราบารา"
+  },
+  AwakerConfig_153811_SummonSlogan = {
+    Text = "ข้อความชั่วคราว"
+  },
+  AwakerConfig_153811_Title = {
+    Text = "ธูลู: เทวราช"
+  },
+  AwakerConfig_153811_VoiceActor = {Text = "Maruna"},
+  AwakerConfig_153811_Weight = {Text = "?"},
   AwakerConfig_15560_Age = {
     Text = "28 ตุลาคม"
   },
@@ -295,7 +356,7 @@ local Text_AwakerConfig = readonly({
     Text = "แพนเดีย"
   },
   AwakerConfig_15560_VoiceActor = {
-    Text = "ส้ม ยูคิ"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15562_Age = {
     Text = "31 มกราคม"
@@ -324,9 +385,7 @@ local Text_AwakerConfig = readonly({
     Text = "รองเท้าเต้นบัลเล่ต์ที่หมุนได้บรรทุกความฝันของเธอ ความปรารถนาของเธอ และเปลวไฟสีเขียวที่ลุกโชนขึ้นจากความเกลียดชังและความสิ้นหวังหลังจากทุกสิ่งทุกอย่างล่มสลาย。"
   },
   AwakerConfig_15562_Title = {Text = "ลิซ"},
-  AwakerConfig_15562_VoiceActor = {
-    Text = "เซย์จิ ยูกะ"
-  },
+  AwakerConfig_15562_VoiceActor = {Text = "Aoike Yuka"},
   AwakerConfig_15562_Weight = {Text = "?"},
   AwakerConfig_15563_Age = {
     Text = "20 สิงหาคม"
@@ -357,7 +416,7 @@ local Text_AwakerConfig = readonly({
     Text = "ธูลู"
   },
   AwakerConfig_15563_VoiceActor = {
-    Text = "มิยาโกะ มิอุระ"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15564_Age = {
     Text = "20 พฤษภาคม"
@@ -389,7 +448,7 @@ local Text_AwakerConfig = readonly({
     Text = "โกไลแอท"
   },
   AwakerConfig_15564_VoiceActor = {
-    Text = "คิโนชิตะ อาキツグ"
+    Text = "Kinoshita Akitsugu"
   },
   AwakerConfig_15564_Weight = {Text = "?"},
   AwakerConfig_15565_Age = {
@@ -457,7 +516,7 @@ local Text_AwakerConfig = readonly({
     Text = "เซเลสเท"
   },
   AwakerConfig_15566_VoiceActor = {
-    Text = "ฟูจิซากิ โมโมโกะ"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15566_Weight = {Text = "?"},
   AwakerConfig_15567_Age = {
@@ -515,7 +574,7 @@ local Text_AwakerConfig = readonly({
     Text = "ราโมน่า: วัฏกาล"
   },
   AwakerConfig_15568_VoiceActor = {
-    Text = "ยามาโมโตะ ไอ"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15569_Age = {
     Text = "21 มีนาคม"
@@ -545,7 +604,7 @@ local Text_AwakerConfig = readonly({
     Text = "โลทัน"
   },
   AwakerConfig_15569_VoiceActor = {
-    Text = "มิยาโกะ มิอุระ"
+    Text = "Miyazono Miumi"
   },
   AwakerConfig_15570_Age = {
     Text = "11 มกราคม"
@@ -575,7 +634,7 @@ local Text_AwakerConfig = readonly({
     Text = "ดอลล์"
   },
   AwakerConfig_15570_VoiceActor = {
-    Text = "ยูกิ คาโยะ"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15571_Age = {
     Text = "9 กันยายน"
@@ -608,7 +667,7 @@ local Text_AwakerConfig = readonly({
     Text = "คาเรน"
   },
   AwakerConfig_15571_VoiceActor = {
-    Text = "นิโนมิยะ ยูกิโนะ"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15572_Age = {
     Text = "1 เมษายน"
@@ -640,9 +699,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15572_Title = {
     Text = "คาเซียห์"
   },
-  AwakerConfig_15572_VoiceActor = {
-    Text = "ชิบะ ริน"
-  },
+  AwakerConfig_15572_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15573_Age = {
     Text = "8 มิถุนายน"
   },
@@ -671,7 +728,7 @@ local Text_AwakerConfig = readonly({
     Text = "ออริตา"
   },
   AwakerConfig_15573_VoiceActor = {
-    Text = "ทาмуระ ยูคาริ"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15574_Age = {
     Text = "7 มีนาคม"
@@ -704,7 +761,7 @@ local Text_AwakerConfig = readonly({
     Text = "ทิงค์"
   },
   AwakerConfig_15574_VoiceActor = {
-    Text = "โคมัตสึ มิกะ"
+    Text = "Okamoto Mika"
   },
   AwakerConfig_15575_Age = {
     Text = "8 เมษายน"
@@ -737,7 +794,7 @@ local Text_AwakerConfig = readonly({
     Text = "ฟารอส"
   },
   AwakerConfig_15575_VoiceActor = {
-    Text = "ฟูจิซากิ โมโมโกะ"
+    Text = "Fujisaki Momoko"
   },
   AwakerConfig_15575_Weight = {Text = "?"},
   AwakerConfig_15576_Age = {
@@ -771,13 +828,13 @@ local Text_AwakerConfig = readonly({
     Text = "เมอร์ฟี่"
   },
   AwakerConfig_15576_VoiceActor = {
-    Text = "โอไน ชิน"
+    Text = "Ouchi Akane"
   },
   AwakerConfig_15577_Age = {
     Text = "7 มีนาคม"
   },
   AwakerConfig_15577_AwakerIntroduction = {
-    Text = "·ระเบิดพลังสามารถมอบการต่อต้านความตายถาวรให้กับฝ่ายเรา.\n·เมื่อเกิดการต่อต้านความตาย ความสามารถในการป้องกันและการฟื้นฟูจะได้รับการปรับปรุง.\n·วิญญาณตื่นรู้และการ์ดคำสั่งสามารถได้รับการโต้กลับและลด<PowerIconKeywords:พละกำลัง>ศัตรูจำนวนมาก มีข้อได้เปรียบเมื่อเผชิญหน้ากับศัตรูหลายคนและความเสียหายหลายครั้ง.\n·ในระดับนี้ จะมีเฟนท์ที่มีระดับ 50,      ระดับทักษะ 5,      การตื่นพลัง 3 ออกต่อสู้ ทุกเทิร์นจะได้รับ 30 <EmbryoFusionIconKeywords:หลอมรวมตัวอ่อน>และความคลั่ง 10 หน่วย ศัตรูจะได้รับการเสริมสร้างในสองเทิร์นแรก."
+    Text = "·ระเบิดพลังสามารถมอบการต่อต้านความตายถาวรให้แก่ฝ่ายเรา\n·หลังจากเปิดใช้งานการต่อต้านความตาย ความสามารถในการป้องกันและความสามารถในการตอบกลับจะได้รับการเพิ่มขึ้น\n·วิญญาณตื่นรู้และการ์ดคำสั่งล้วนสามารถรับการโต้กลับจำนวนมากและลดทอน<PowerIconKeywords:พลัง>ของศัตรู ซึ่งได้เปรียบเมื่อเผชิญหน้ากับศัตรูหลายตัวและดาเมจหลายครั้ง\n·ในด่านนี้ จะนำเฟนท์ระดับ 50 ระดับทักษะ 5 การตื่นพลัง 3 เข้าร่วมรบ แต่ละรอบจะได้รับ 30 <EmbryoFusionIconKeywords:หลอมรวมตัวอ่อน>, อาลีมัส 10 แต้ม ศัตรูจะได้รับการเสริมสร้างใน 2 รอบแรก"
   },
   AwakerConfig_15577_Characteristic = {
     Text = "การต่อต้านความตาย    พลังที่แย่งชิงมา"
@@ -827,6 +884,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15578_Title = {
     Text = "เจนกิน"
   },
+  AwakerConfig_15578_VoiceActor = {Text = "Maruna"},
   AwakerConfig_15579_Age = {
     Text = "7 กันยายน"
   },
@@ -857,9 +915,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15579_Title = {
     Text = "วิงเกิล"
   },
-  AwakerConfig_15579_VoiceActor = {
-    Text = "ชิบะ ริน"
-  },
+  AwakerConfig_15579_VoiceActor = {Text = "Nanao Rin"},
   AwakerConfig_15580_Age = {
     Text = "7 ธันวาคม"
   },
@@ -890,9 +946,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15580_Title = {
     Text = "นิมเฟีย"
   },
-  AwakerConfig_15580_VoiceActor = {
-    Text = "Shuugen Aayo"
-  },
+  AwakerConfig_15580_VoiceActor = {Text = "Shoji Ayu"},
   AwakerConfig_15581_Age = {
     Text = "15 มิถุนายน"
   },
@@ -923,9 +977,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15581_Title = {
     Text = "ลิลลี่"
   },
-  AwakerConfig_15581_VoiceActor = {
-    Text = "เซิ่งฮุ่ยหลี่ฮวา"
-  },
+  AwakerConfig_15581_VoiceActor = {Text = "Mori Erika"},
   AwakerConfig_15582_Age = {
     Text = "2 กรกฎาคม"
   },
@@ -957,7 +1009,7 @@ local Text_AwakerConfig = readonly({
     Text = "มิเรียม"
   },
   AwakerConfig_15582_VoiceActor = {
-    Text = "ฮิโตมิ คิตะซากิ"
+    Text = "Kitazaki Hitomi"
   },
   AwakerConfig_15583_Age = {
     Text = "14 กุมภาพันธ์"
@@ -987,13 +1039,13 @@ local Text_AwakerConfig = readonly({
     Text = "ฮอร์ลา"
   },
   AwakerConfig_15583_VoiceActor = {
-    Text = "ส้ม ยูคิ"
+    Text = "Tachibana Yuki"
   },
   AwakerConfig_15584_Age = {
     Text = "9 กุมภาพันธ์"
   },
   AwakerConfig_15584_AwakerIntroduction = {
-    Text = "\n·ยิ่ง HP ต่ำ ความเสียหายและการตอบกลับก็จะยิ่งเพิ่มขึ้น\n·สะสมตัวอ่อนไว้ล่วงหน้า และใช้ระเบิดพลังที่กลืนกินอย่างไม่จำกัดเพื่อสร้างความเสียหายจำนวนมากในการโจมตีครั้งเดียว\n·ในด่านนี้ จะนำโซเรลระดับ 50 พร้อมระดับสกิล 5 และการตื่นพลัง 3 ออกต่อสู้ โดยมี HP เริ่มต้นที่ 40%"
+    Text = "\n·ยิ่ง HP ต่ำ ความเสียหายและการตอบกลับก็จะยิ่งเพิ่มขึ้น\n·สะสมตัวอ่อนไว้ล่วงหน้า และใช้ระเบิดพลังที่<DevouredIconKeywords:กลืนกิน>อย่างไม่จำกัดเพื่อสร้างความเสียหายจำนวนมากในการโจมตีครั้งเดียว\n·ในด่านนี้ จะนำโซเรลระดับ 50 พร้อมระดับสกิล 5 และการตื่นพลัง 3 ออกต่อสู้ โดยมี HP เริ่มต้นที่ 40%"
   },
   AwakerConfig_15584_Characteristic = {
     Text = "ความเสียหายซ้ำๆ    การฟื้นฟูชีวิต"
@@ -1020,7 +1072,7 @@ local Text_AwakerConfig = readonly({
     Text = "โซเรล"
   },
   AwakerConfig_15584_VoiceActor = {
-    Text = "ทาмуระ ยูคาริ"
+    Text = "Tamura Yukari"
   },
   AwakerConfig_15585_Age = {
     Text = "5 มิถุนายน"
@@ -1047,9 +1099,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15585_Title = {
     Text = "โอเกียร์"
   },
-  AwakerConfig_15585_VoiceActor = {
-    Text = "โอโตวะริโอ"
-  },
+  AwakerConfig_15585_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15586_Age = {
     Text = "2 พฤศจิกายน"
   },
@@ -1081,7 +1131,7 @@ local Text_AwakerConfig = readonly({
     Text = "วานด้า"
   },
   AwakerConfig_15586_VoiceActor = {
-    Text = "ฮอนดะ มาริโกะ"
+    Text = "Honda Mariko"
   },
   AwakerConfig_15587_Age = {
     Text = "25 ธันวาคม"
@@ -1144,7 +1194,7 @@ local Text_AwakerConfig = readonly({
     Text = "อัลวา"
   },
   AwakerConfig_15588_VoiceActor = {
-    Text = "นิโนมิยะ ยูกิโนะ"
+    Text = "Ninomiya Yukino"
   },
   AwakerConfig_15589_Age = {
     Text = "22 ธันวาคม"
@@ -1177,7 +1227,7 @@ local Text_AwakerConfig = readonly({
     Text = "ต้นกำเนิดมอร์ฟี่"
   },
   AwakerConfig_15589_VoiceActor = {
-    Text = "โนโตะ มามิโกะ"
+    Text = "Noto Mamiko"
   },
   AwakerConfig_15590_Age = {
     Text = "10 ตุลาคม"
@@ -1210,7 +1260,7 @@ local Text_AwakerConfig = readonly({
     Text = "ดาฟโฟดิล"
   },
   AwakerConfig_15590_VoiceActor = {
-    Text = "โคชิมิซุ อา미"
+    Text = "Koshimizu Ami"
   },
   AwakerConfig_15591_Age = {
     Text = "27 มิถุนายน"
@@ -1240,7 +1290,7 @@ local Text_AwakerConfig = readonly({
     Text = "ไอจิส"
   },
   AwakerConfig_15591_VoiceActor = {
-    Text = "ยามาโมโตะ อายะโนะ"
+    Text = "Yamamoto Ayano"
   },
   AwakerConfig_15592_Age = {
     Text = "31 ตุลาคม"
@@ -1272,9 +1322,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15592_Title = {
     Text = "ซังก้า"
   },
-  AwakerConfig_15592_VoiceActor = {
-    Text = "โอโตวะริโอ"
-  },
+  AwakerConfig_15592_VoiceActor = {Text = "Otowa Rina"},
   AwakerConfig_15593_Age = {
     Text = "1 มกราคม"
   },
@@ -1305,6 +1353,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15593_Title = {
     Text = "เจนกิน"
   },
+  AwakerConfig_15593_VoiceActor = {Text = "Maruna"},
   AwakerConfig_15594_Age = {
     Text = "11 พฤศจิกายน"
   },
@@ -1334,7 +1383,7 @@ local Text_AwakerConfig = readonly({
     Text = "เคคัส"
   },
   AwakerConfig_15594_VoiceActor = {
-    Text = "โฮชิโนะ เคย์โก"
+    Text = "Hoshino Keigo"
   },
   AwakerConfig_15595_Age = {
     Text = "12 ธันวาคม"
@@ -1364,7 +1413,7 @@ local Text_AwakerConfig = readonly({
     Text = "ราโมน่า"
   },
   AwakerConfig_15595_VoiceActor = {
-    Text = "ยามาโมโตะ ไอ"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15596_Age = {
     Text = "19 เมษายน"
@@ -1397,7 +1446,7 @@ local Text_AwakerConfig = readonly({
     Text = "ทาอิส"
   },
   AwakerConfig_15596_VoiceActor = {
-    Text = "ยามาโมโตะ ไอ"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_15597_Age = {
     Text = "28 มิถุนายน"
@@ -1430,7 +1479,7 @@ local Text_AwakerConfig = readonly({
     Text = "ลีห์"
   },
   AwakerConfig_15597_VoiceActor = {
-    Text = "โคบายาชิ โฮกะนะ"
+    Text = "Kosaka Honoka"
   },
   AwakerConfig_15598_Age = {
     Text = "4 เมษายน"
@@ -1461,7 +1510,7 @@ local Text_AwakerConfig = readonly({
     Text = "อูฟฮาช"
   },
   AwakerConfig_15598_VoiceActor = {
-    Text = "โมริตะ เอบุเนะ"
+    Text = "Morita Kaito"
   },
   AwakerConfig_15599_Age = {
     Text = "30 พฤษภาคม"
@@ -1492,7 +1541,7 @@ local Text_AwakerConfig = readonly({
     Text = "ซัลวาดอร์"
   },
   AwakerConfig_15599_VoiceActor = {
-    Text = "นันไดเท็น"
+    Text = "Kusunoki Taiten"
   },
   AwakerConfig_15600_Age = {
     Text = "15 เมษายน"
@@ -1526,7 +1575,7 @@ local Text_AwakerConfig = readonly({
     Text = "อกริปปา"
   },
   AwakerConfig_15600_VoiceActor = {
-    Text = "อิชิกาวะ อาสึนะ"
+    Text = "Ishikawa Anna"
   },
   AwakerConfig_15601_Age = {
     Text = "19 กรกฎาคม"
@@ -1587,7 +1636,7 @@ local Text_AwakerConfig = readonly({
     Text = "ดอลล์: มลายทราม"
   },
   AwakerConfig_15602_VoiceActor = {
-    Text = "ยูกิ คาโยะ"
+    Text = "Uotani Kayo"
   },
   AwakerConfig_15603_Age = {
     Text = "29 กันยายน"
@@ -1619,9 +1668,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_15603_Title = {
     Text = "เอริกา"
   },
-  AwakerConfig_15603_VoiceActor = {
-    Text = "มิอุระ โคจิ"
-  },
+  AwakerConfig_15603_VoiceActor = {Text = "Miura Saki"},
   AwakerConfig_15604_Age = {
     Text = "6 มิถุนายน"
   },
@@ -1648,6 +1695,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_15604_Title = {
     Text = "ไรเกอร์"
+  },
+  AwakerConfig_15604_VoiceActor = {
+    Text = "Takanaka Yusei"
   },
   AwakerConfig_54116_Age = {
     Text = "31 ธันวาคม"
@@ -1680,7 +1730,7 @@ local Text_AwakerConfig = readonly({
     Text = "ทาวิล"
   },
   AwakerConfig_54116_VoiceActor = {
-    Text = "ยามาโมโตะ ไอ"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_54116_Weight = {
     Text = "ไม่รู้จัก"
@@ -1711,7 +1761,7 @@ local Text_AwakerConfig = readonly({
     Text = "ฮาเมลน์"
   },
   AwakerConfig_54117_VoiceActor = {
-    Text = "โนมิยะ คาซุฮิโระ"
+    Text = "Nomiya Kazunori"
   },
   AwakerConfig_77911_Age = {Text = "?"},
   AwakerConfig_77911_Gender = {
@@ -1728,6 +1778,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77911_Title = {
     Text = "นกอีแร้ง"
   },
+  AwakerConfig_77911_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77911_Weight = {Text = "?"},
   AwakerConfig_77913_Age = {
     Text = "30 สิงหาคม"
@@ -1756,9 +1807,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77913_Title = {
     Text = "เคธี่กูลา"
   },
-  AwakerConfig_77913_VoiceActor = {
-    Text = "ขนนกนกยูง"
-  },
+  AwakerConfig_77913_VoiceActor = {Text = "Toba Yuko"},
   AwakerConfig_77914_Age = {Text = "?"},
   AwakerConfig_77914_Gender = {
     Text = "หญิง"
@@ -1774,6 +1823,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77914_Title = {
     Text = "ลันติโกส"
   },
+  AwakerConfig_77914_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77914_Weight = {Text = "?"},
   AwakerConfig_77917_Age = {
     Text = "20 มิถุนายน"
@@ -1801,7 +1851,7 @@ local Text_AwakerConfig = readonly({
     Text = "โพลลักซ์"
   },
   AwakerConfig_77917_VoiceActor = {
-    Text = "โทมิซาวะ มิทสึอากิ"
+    Text = "Aizawa Mitsuaki"
   },
   AwakerConfig_77918_Age = {
     Text = "24 พฤษภาคม"
@@ -1831,7 +1881,10 @@ local Text_AwakerConfig = readonly({
     Text = "อารัคเน"
   },
   AwakerConfig_77918_VoiceActor = {
-    Text = "โอนิชิ ซาโอริ"
+    Text = "Onishi Saori"
+  },
+  AwakerConfig_77921_Age = {
+    Text = "27 เมษายน"
   },
   AwakerConfig_77921_AwakerIntroduction = {
     Text = "·เด็กสาวร่างเล็กที่เรียกตัวเองว่า「แม่ทูนหัวนางฟ้า」มักมองเห็นความปรารถนาลึกๆ ของผู้อื่นเสมอ จึงได้รับการเครื่องบูชาอย่างศรัทธาจากบรรดาสาวก.\n·เธอชอบแลกพระพรกับเครื่องบูชาของผู้ศรัทธา เมื่อสะสมเครื่องบูชาได้เพียงพอแล้ว ก็จะนำมาใช้ประโยชน์ทั้งหมด แปรเปลี่ยนเป็นพลังหล่อเลี้ยงตนเอง การให้พรและการเรียกร้อง คือสองด้านของเธอที่แยกกันไม่ออก.\n·ในด่านนี้ จะนำคาราบูระดับ 50, ระดับสกิล 5, การตื่นพลัง 3 ออกสู้ เมื่อเริ่มต้นการต่อสู้จะได้รับพลัง 300 คะแนน. เมื่อเริ่มต้นรอบ จะวาง「ตัวอ่อน」1 ใบลงในมือ, ผู้ปลุกตื่นทั้งหมดได้รับอาลีมัส 20."
@@ -1853,6 +1906,9 @@ local Text_AwakerConfig = readonly({
   },
   AwakerConfig_77921_Title = {
     Text = "คาราบู"
+  },
+  AwakerConfig_77921_VoiceActor = {
+    Text = "Kugimiya Rie"
   },
   AwakerConfig_77922_Age = {
     Text = "3 ตุลาคม"
@@ -1881,6 +1937,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77922_Title = {
     Text = "คอร์โปซานต์"
   },
+  AwakerConfig_77922_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77923_Age = {
     Text = "20 มิถุนายน"
   },
@@ -1907,7 +1964,7 @@ local Text_AwakerConfig = readonly({
     Text = "คาสเตอร์"
   },
   AwakerConfig_77923_VoiceActor = {
-    Text = "คาโตะ ชินยะ"
+    Text = "Kato Shinya"
   },
   AwakerConfig_77923_Weight = {
     Text = "205 ปอนด์"
@@ -1927,6 +1984,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77924_Title = {
     Text = "นกชากัค"
   },
+  AwakerConfig_77924_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77924_Weight = {Text = "?"},
   AwakerConfig_77925_Age = {
     Text = "16 สิงหาคม"
@@ -1999,6 +2057,7 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77927_Title = {
     Text = "ฟาโรห์ดำ"
   },
+  AwakerConfig_77927_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77927_Weight = {Text = "?"},
   AwakerConfig_77928_Age = {Text = "?"},
   AwakerConfig_77928_Gender = {
@@ -2015,23 +2074,8 @@ local Text_AwakerConfig = readonly({
   AwakerConfig_77928_Title = {
     Text = "อาฟโกร์มง"
   },
+  AwakerConfig_77928_VoiceActor = {Text = "Maruna"},
   AwakerConfig_77928_Weight = {Text = "?"},
-  AwakerConfig_78754_Age = {Text = "?"},
-  AwakerConfig_78754_Gender = {
-    Text = "หญิง"
-  },
-  AwakerConfig_78754_Gi = {Text = "?"},
-  AwakerConfig_78754_Height = {Text = "?"},
-  AwakerConfig_78754_Name = {
-    Text = "ผู้ปกครองที่หลับอยู่แห่งต้นกำเนิด"
-  },
-  AwakerConfig_78754_Painter = {
-    Text = "บาราบารา"
-  },
-  AwakerConfig_78754_Title = {
-    Text = "ผู้ปกครองที่หลับอยู่แห่งต้นกำเนิด"
-  },
-  AwakerConfig_78754_Weight = {Text = "?"},
   AwakerConfig_78840_Age = {Text = "?"},
   AwakerConfig_78840_Characteristic = {
     Text = "การ์ดค้นหา ความเสียหายหลายครั้ง"
@@ -2049,7 +2093,7 @@ local Text_AwakerConfig = readonly({
     Text = "แมวโรงเรียนมิซากะ"
   },
   AwakerConfig_78840_VoiceActor = {
-    Text = "ยามาโมโตะ ไอ"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78840_Weight = {Text = "?"},
   AwakerConfig_78841_Age = {Text = "?"},
@@ -2069,7 +2113,7 @@ local Text_AwakerConfig = readonly({
     Text = "แมวโรงเรียนมิซากะ"
   },
   AwakerConfig_78841_VoiceActor = {
-    Text = "ยามาโมโตะ ไอ"
+    Text = "Yamamoto Ai"
   },
   AwakerConfig_78841_Weight = {Text = "?"},
   AwakerConfig_94450_Age = {
@@ -2100,26 +2144,7 @@ local Text_AwakerConfig = readonly({
     Text = "โมช่า"
   },
   AwakerConfig_94450_VoiceActor = {
-    Text = "ฮาเซกาวะ อิคุมิ"
-  },
-  AwakerConfig_94451_Age = {
-    Text = "5 มิถุนายน"
-  },
-  AwakerConfig_94451_AwakerIntroduction = {
-    Text = "·เคยเป็นอัศวินที่ตายไปพร้อมความแค้น บัดนี้ภายในร่างยังคงเดือดพล่านด้วยโคลนดำที่ควบคุมไม่ได้ ต่อสู้เพื่อสิ่งที่ค้นพบใหม่ซึ่งคู่ควรแก่การปกป้อง.\n·เมื่อ「กระแสมืด」สะสมมากขึ้นเรื่อยๆ ความเสียหายก็ยิ่งน่าเกรงขาม แต่ภาระที่ตนแบกรับก็หนักขึ้นตามไปด้วย；ในช่วงเวลาสำคัญจะแปลง「กระแสมืด」ทั้งหมดให้กลายเป็นพลังการ์เดียน.\n·ในด่านนี้ จะนำโอเกียร์·ผู้สาบานมืดระดับ 50, ระดับสกิล 5, การตื่นพลัง 3 ออกสู้ เมื่อเริ่มต้นรอบจะจั่วไพ่ 3 ใบ, ได้รับอริธเมทิกา 3 คะแนน, ผู้ปลุกตื่นทั้งหมดได้รับอาลีมัส 20."
-  },
-  AwakerConfig_94451_Gender = {Text = "ชาย"},
-  AwakerConfig_94451_Introduction = {
-    Text = "อัศวินผู้เคยสูญเสียทุกสิ่ง เมื่อแบกรับบาปทั้งหมดไว้แล้ว เขาได้ปฏิญาณตนเป็นการ์เดียนขึ้นมาอีกครั้ง."
-  },
-  AwakerConfig_94451_Name = {
-    Text = "ผู้ทรยศคำสาบาน·โอเกียร์"
-  },
-  AwakerConfig_94451_Painter = {
-    Text = "บาราบารา"
-  },
-  AwakerConfig_94451_Title = {
-    Text = "ปฐมกาล·โอเกียร์"
+    Text = "Hasegawa Ikumi"
   },
   AwakerConfig_95786_Age = {
     Text = "20 พฤศจิกายน"
@@ -2147,7 +2172,7 @@ local Text_AwakerConfig = readonly({
     Text = "ดูเรซิน"
   },
   AwakerConfig_95786_VoiceActor = {
-    Text = "จื้ออันอู่เหม่ย"
+    Text = "Koyasu Takehito"
   }
 })
 return Text_AwakerConfig

@@ -19,8 +19,7 @@ end
 
 function loader.load(index)
   local sp = core.loadproto(index)
-  do return sproto.sharenew end
-  return sproto.sharenew, sp
+  return sproto.sharenew(sp)
 end
 
 return loader

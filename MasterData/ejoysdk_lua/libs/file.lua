@@ -21,16 +21,14 @@ function M.rename(src, dst, opts)
     src_full_path = src
     dst_full_path = dst
   end
-  do return M.rename_fullpath, src_full_path end
-  return M.rename_fullpath, src_full_path, dst_full_path
+  return M.rename_fullpath(src_full_path, dst_full_path)
 end
 
 function M.rename_fullpath(src_fullpath, dst_fullpath)
   if src_fullpath == dst_fullpath then
     return false, CC.EJOY_LIB_ERROR.FILE_DST_PATH_SAME_WITH_SRC, "dst path same with src"
   end
-  do return E.File.process_rename, src_fullpath end
-  return E.File.process_rename, src_fullpath, dst_fullpath
+  return E.File.process_rename(src_fullpath, dst_fullpath)
 end
 
 local function batch_result_ext_cb_wrapper(src_full_rela_map, dst_full_src_map, cb)
@@ -102,16 +100,14 @@ function M.copy(src, dst, opts)
     src_full_path = src
     dst_full_path = dst
   end
-  do return M.copy_fullpath, src_full_path, dst_full_path end
-  return M.copy_fullpath, src_full_path, dst_full_path, opts
+  return M.copy_fullpath(src_full_path, dst_full_path, opts)
 end
 
 function M.copy_fullpath(src, dst, opts)
   if src == dst then
     return false, CC.EJOY_LIB_ERROR.FILE_DST_PATH_SAME_WITH_SRC, "dst path same with src"
   end
-  do return E.File.process_copy, src, dst end
-  return E.File.process_copy, src, dst, opts
+  return E.File.process_copy(src, dst, opts)
 end
 
 function M.batch_copy(map, cb, opts)
@@ -155,16 +151,14 @@ function M.remove(path)
     return false, CC.EJOY_LIB_ERROR.PARAMETER_INVALID, "path is empty"
   end
   local full_path = to_fullpath(path)
-  do return M.remove_fullpath end
-  return M.remove_fullpath, full_path
+  return M.remove_fullpath(full_path)
 end
 
 function M.remove_fullpath(path)
   if not path then
     return false, CC.EJOY_LIB_ERROR.PARAMETER_INVALID, "path is empty"
   end
-  do return E.File.process_remove end
-  return E.File.process_remove, path, "path is empty"
+  return E.File.process_remove(path)
 end
 
 function M.batch_remove(file_list, cb, opts)
@@ -208,21 +202,18 @@ function M.exists(path, is_full_path)
   else
     abs_path = path
   end
-  do return E.File.process_exists end
-  return E.File.process_exists, abs_path
+  return E.File.process_exists(abs_path)
 end
 
 function M.exists_fullpath(path)
   if not path or "" == path then
     return false
   end
-  do return E.File.process_exists end
-  return E.File.process_exists, path
+  return E.File.process_exists(path)
 end
 
 function M.make_dirs(path)
-  do return E.File.process_make_dirs end
-  return E.File.process_make_dirs, path
+  return E.File.process_make_dirs(path)
 end
 
 function M.md5(file_path, is_full_path)
@@ -232,13 +223,11 @@ function M.md5(file_path, is_full_path)
   else
     abs_path = file_path
   end
-  do return E.File.process_md5 end
-  return E.File.process_md5, abs_path
+  return E.File.process_md5(abs_path)
 end
 
 function M.md5_fullpath(file_path)
-  do return E.File.process_md5 end
-  return E.File.process_md5, file_path
+  return E.File.process_md5(file_path)
 end
 
 function M.batch_md5(file_list, cb, is_full_path, base_path)
@@ -336,16 +325,14 @@ function M.is_directory(file_path, is_full_path)
   else
     abs_path = file_path
   end
-  do return E.File.process_is_directory end
-  return E.File.process_is_directory, abs_path
+  return E.File.process_is_directory(abs_path)
 end
 
 function M.is_directory_fullpath(file_path)
   if not file_path or "" == file_path then
     return false, CC.EJOY_LIB_ERROR.PARAMETER_INVALID, "path is nil"
   end
-  do return E.File.process_is_directory end
-  return E.File.process_is_directory, file_path, "path is nil"
+  return E.File.process_is_directory(file_path)
 end
 
 function M.list_directory(dir_path, recursive, is_full_path, cb)

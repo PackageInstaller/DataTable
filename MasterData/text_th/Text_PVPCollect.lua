@@ -41,8 +41,14 @@ local Text_PVPCollect = readonly({
   PVPCollect_147576_UnknownName = {
     Text = "ข้อความชั่วคราว"
   },
-  PVPCollect_149734_UnknownName = {
-    Text = "บทใหม่ถาวร"
+  PVPCollect_152050_UnknownName = {
+    Text = "ตำนานบทใหม่ไม่เคยดับสูญ"
+  },
+  PVPCollect_153965_UnknownName = {
+    Text = "ความชั่วร้ายจากราตรี"
+  },
+  PVPCollect_153966_UnknownName = {
+    Text = "ข้อความชั่วคราว"
   },
   PVPCollect_18229_UnknownName = {
     Text = "มรณานุสรณ์ชั่วกัลป์"

@@ -12,82 +12,82 @@ local Text_Produce = readonly({
     Text = "Bienveillance des citoyens"
   },
   Produce_44283_UnlockTips = {
-    Text = "Débloqué après avoir activé la \"Méthode Facile\" dans \"Résonance : La Fourche de l'Âme\""
+    Text = "Dans «Résonance : la fourche de l'âme», activez «Méthode facile» pour déverrouiller"
   },
   Produce_44283_WorldviewText = {
-    Text = "Les Âmes Grises Se Réjouissent : Le Père nous enseigne à traiter les autres avec bonté. Quel meilleur moyen de montrer de l'amour que par une vente de charité ?\nVenez ici pour réclamer vos coupons de charité et laissez votre bonne volonté se répandre à travers le papier et les biens."
+    Text = "Les âmes grises exultaient : le Père nous a enseigné à être bons envers les autres. Quoi de mieux qu'une vente de charité pour montrer notre amour ?\nVenez chercher vos coupons de charité ici, et laissez votre bonté se transmettre à travers les articles"
   },
   Produce_47535_Name = {
-    Text = "Stockage de Bord"
+    Text = "Stockage en bordure"
   },
   Produce_47535_UnlockTips = {
-    Text = "Débloqué après avoir activé \"Diagnostic : Trouble de l'identité dissociative\" dans \"Résonance : Syndrome de séparation\""
+    Text = "Débloqué après avoir activé «Diagnostic : Schizophrénie» dans «Résonance : Syndrome de séparation»"
   },
   Produce_47535_WorldviewText = {
-    Text = "Le Système Limbique, également connu sous le nom de \"Cerveau des Mammifères Anciens\", stocke les émotions plutôt que les instincts. C'est la zone la plus abondante dans le cerveau de \"24\", qui est ouverte à tous les étrangers."
+    Text = "Le système de bordure, également appelé «cerveau des anciens mammifères», stocke les émotions plutôt que les instincts. C'est la zone la plus riche du cerveau de «24», elle est ouverte à tous les étrangers"
   },
   Produce_52089_Name = {
-    Text = "Décret du Souverain"
+    Text = "Décret royal"
   },
   Produce_52089_UnlockTips = {
-    Text = "Déverrouillé après avoir activé le \"Procès Sacrificiel\" dans \"Résonance : Rite Abyssal\""
+    Text = "Débloqué après avoir activé «Épreuve de sacrifice» dans «Résonance : Rituel abyssal»"
   },
   Produce_52089_WorldviewText = {
-    Text = "Le Roi de Lémurie repose sur le trône sacré. Vous attendez que le Roi se réveille et délivre des décrets divins provenant du royaume des rêves à Son peuple."
+    Text = "Le roi de Lemuria repose sur le trône sacré. Vous attendez, attendant que le roi se réveille et apporte à son peuple les décrets sacrés du rêve"
   },
   Produce_55173_Name = {
-    Text = "Baiser de la muse"
+    Text = "Baiser de la Muse"
   },
   Produce_55173_UnlockTips = {
-    Text = "Débloqué après avoir activé \"Tout Croît\" dans \"Résonance : Élégie du Jardin\""
+    Text = "Débloqué après avoir activé «Croissance universelle» dans «Résonance : Élégie du jardin»"
   },
   Produce_55173_WorldviewText = {
-    Text = "Errant à travers le monde de la poésie et expérimentant le baptême de la beauté.\nQuand tu t'y attends le moins, la Muse viendra embrasser ton front."
+    Text = "Flânez dans le monde des poèmes, ressentez la beauté.\nÀ un moment inattendu, la muse vous embrassera le front"
   },
   Produce_56437_Name = {
-    Text = "Décret du Souverain"
+    Text = "Décret royal"
   },
   Produce_56437_UnlockTips = {
-    Text = "Déverrouillé après avoir activé le \"Procès Sacrificiel\" dans \"Résonance : Rite Abyssal\""
+    Text = "Débloqué après avoir activé «Épreuve de sacrifice» dans «Résonance : Rituel abyssal»"
   },
   Produce_56437_WorldviewText = {
-    Text = "Le Roi de Lémurie repose sur le trône sacré. Vous attendez que le Roi se réveille et délivre des décrets divins provenant du royaume des rêves à Son peuple."
+    Text = "Le roi de Lemuria repose sur le trône sacré. Vous attendez, attendant que le roi se réveille et apporte à son peuple les décrets sacrés du rêve"
   },
   Produce_56438_Name = {
     Text = "Bienveillance des citoyens"
   },
   Produce_56438_UnlockTips = {
-    Text = "Débloqué après avoir activé la \"Méthode Facile\" dans \"Résonance : La Fourche de l'Âme\""
+    Text = "Dans «Résonance : la fourche de l'âme», activez «Méthode facile» pour déverrouiller"
   },
   Produce_56438_WorldviewText = {
-    Text = "Les Âmes Grises Se Réjouissent : Le Père nous enseigne à traiter les autres avec bonté. Quel meilleur moyen de montrer de l'amour que par une vente de charité ?\nVenez ici pour réclamer vos coupons de charité et laissez votre bonne volonté se répandre à travers le papier et les biens."
+    Text = "Les âmes grises exultaient : le Père nous a enseigné à être bons envers les autres. Quoi de mieux qu'une vente de charité pour montrer notre amour ?\nVenez chercher vos coupons de charité ici, et laissez votre bonté se transmettre à travers les articles"
   },
   Produce_56439_Name = {
-    Text = "Stockage de Bord"
+    Text = "Stockage en bordure"
   },
   Produce_56439_UnlockTips = {
-    Text = "Débloqué après avoir activé \"Diagnostic : Trouble de l'identité dissociative\" dans \"Résonance : Syndrome de séparation\""
+    Text = "Débloqué après avoir activé «Diagnostic : Schizophrénie» dans «Résonance : Syndrome de séparation»"
   },
   Produce_56439_WorldviewText = {
-    Text = "Le Système Limbique, également connu sous le nom de \"Cerveau des Mammifères Anciens\", stocke les émotions plutôt que les instincts. C'est la zone la plus abondante dans le cerveau de \"24\", qui est ouverte à tous les étrangers."
+    Text = "Le système de bordure, également appelé «cerveau des anciens mammifères», stocke les émotions plutôt que les instincts. C'est la zone la plus riche du cerveau de «24», elle est ouverte à tous les étrangers"
   },
   Produce_88982_Name = {
     Text = "Rêve voyageur"
   },
   Produce_88982_WorldviewText = {
-    Text = "C'est le rêve de Castor, errant à travers les ténèbres souterraines pendant d'innombrables nuits, cherchant constamment cette sortie rayonnant de lumière chaude. Veuillez le suivre, l'accompagner et le guider vers cet avenir plein d'espoir."
+    Text = "C'est le rêve de Castor. Il a erré dans les profondeurs sombres pendant d'innombrables nuits, cherchant sans cesse la sortie d'où émanait une lumière chaleureuse. Suivez-le, accompagnez-le, guidez-le vers ce futur plein d'espoir."
   },
   Produce_95258_Name = {
-    Text = "Le feu de camp silencieux"
+    Text = "Banquet sans conflit"
   },
   Produce_95258_WorldviewText = {
-    Text = "Ce banquet n'a ni chaos, ni tumulte, seulement la nostalgie du passé. Le vin dans les coupes est si délicieux que personne ne veut se réveiller."
+    Text = "Ce banquet est sans tumulte, sans bruit, seulement un passé émouvant. Le vin dans les verres est si délicieux que personne ne souhaite se réveiller."
   },
   Produce_97706_Name = {
-    Text = "Texte temporaire"
+    Text = "Fête de la Prière Profane"
   },
   Produce_97706_WorldviewText = {
-    Text = "Texte temporaire"
+    Text = "Des milliers de tentacules s'enroulent autour des prières de profanation, les héritiers de la mer dansent frénétiquement dans la marée sanglante du Père Dieu, le roi va revenir, le roi va se réveiller !\nPour cette grande renaissance, le sacrifice n'a pas d'importance, la douleur n'a pas d'importance, chantez, chantez éternellement dans cette boucle sans fin"
   }
 })
 return Text_Produce

@@ -16,8 +16,7 @@ M.SESSION_FROM = {
 }
 
 function M.get_session_type(session_id)
-  do return EC.get_session_type end
-  return EC.get_session_type, session_id
+  return EC.get_session_type(session_id)
 end
 
 E_UTILS.do_export_wrapping(M, "chat")
