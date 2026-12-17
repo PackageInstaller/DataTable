@@ -1,0 +1,154 @@
+{
+  "register": [
+    {
+      "step_num": 10000,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 750
+      }
+    },
+    {
+      "step_num": 30000,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 750
+      }
+    },
+    {
+      "step_num": 50000,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 750
+      }
+    }
+  ],
+  "follower": [
+    {
+      "step_num": 5000,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 500
+      }
+    },
+    {
+      "step_num": 10000,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 500
+      }
+    }
+  ],
+  "gacha_total": [
+    {
+      "step_num": 500,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 200
+      }
+    },
+    {
+      "step_num": 1000,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 200
+      }
+    },
+    {
+      "step_num": 1500,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 200
+      }
+    }
+  ],
+  "gacha_individual": [
+    {
+      "step_num": 10,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 100
+      }
+    },
+    {
+      "step_num": 20,
+      "reward": {
+        "type": 9,
+        "id": "IGG001",
+        "num": 100
+      }
+    },
+    {
+      "step_num": 30,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 200
+      }
+    },
+    {
+      "step_num": 40,
+      "reward": {
+        "type": 3,
+        "id": "ISP001",
+        "num": 3
+      }
+    },
+    {
+      "step_num": 50,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 200
+      }
+    },
+    {
+      "step_num": 60,
+      "reward": {
+        "type": 4,
+        "id": "R1AP31",
+        "num": 20
+      }
+    },
+    {
+      "step_num": 70,
+      "reward": {
+        "type": 4,
+        "id": "R1AM31",
+        "num": 20
+      }
+    },
+    {
+      "step_num": 80,
+      "reward": {
+        "type": 9,
+        "id": "IGG001",
+        "num": 200
+      }
+    },
+    {
+      "step_num": 90,
+      "reward": {
+        "type": 3,
+        "id": "ISP001",
+        "num": 6
+      }
+    },
+    {
+      "step_num": 100,
+      "reward": {
+        "type": 2,
+        "id": "IGM002",
+        "num": 200
+      }
+    }
+  ]
+}

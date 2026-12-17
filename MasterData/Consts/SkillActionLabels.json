@@ -1,0 +1,709 @@
+[
+  {
+    "category_type": 3,
+    "buffdebuff_type": 1,
+    "ailment_type": 0,
+    "icon_name": "IconBuffAtk",
+    "text": "物攻アップ"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 2,
+    "ailment_type": 0,
+    "icon_name": "IconBuffMagicAtk",
+    "text": "魔攻アップ",
+    "color_str": "00AF50"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 3,
+    "ailment_type": 0,
+    "icon_name": "IconBuffAtkYodame",
+    "text": "物与ダメアップ",
+    "color_str": "00B0F0"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 4,
+    "ailment_type": 0,
+    "icon_name": "IconBuffMagicAtkYodame",
+    "text": "魔与ダメアップ",
+    "color_str": "00AF50"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 5,
+    "ailment_type": 0,
+    "icon_name": "IconBuffAtkCri",
+    "text": "物クリアップ",
+    "color_str": "FEC000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 6,
+    "ailment_type": 0,
+    "icon_name": "IconBuffMagicAtkCri",
+    "text": "魔クリアップ",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 7,
+    "ailment_type": 0,
+    "icon_name": "IconBuffAtkCriYodame",
+    "text": "物クリ与ダメアップ",
+    "color_str": "FEC000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 8,
+    "ailment_type": 0,
+    "icon_name": "IconBuffMagicAtkCriYodame",
+    "text": "魔クリ与ダメアップ",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 9,
+    "ailment_type": 0,
+    "icon_name": "IconBuffRecast01",
+    "text": "スキル1リキャスト短縮",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 10,
+    "ailment_type": 0,
+    "icon_name": "IconBuffRecast02",
+    "text": "スキル2リキャスト短縮",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 11,
+    "ailment_type": 0,
+    "icon_name": "IconBuffRecast03",
+    "text": "スキル3リキャスト短縮",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 12,
+    "ailment_type": 0,
+    "icon_name": "IconBuffOugiGauge",
+    "text": "奥義ゲージアップ",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 13,
+    "ailment_type": 0,
+    "icon_name": "IconBuffHitUp",
+    "text": "スキルヒット数アップ",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 14,
+    "ailment_type": 0,
+    "icon_name": "IconBuffOugiYodame",
+    "text": "奥義与ダメアップ",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 15,
+    "ailment_type": 0,
+    "icon_name": "IconBuffDef",
+    "text": "物防アップ",
+    "color_str": "00B0F0"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 16,
+    "ailment_type": 0,
+    "icon_name": "IconBuffMagicDef",
+    "text": "魔防アップ",
+    "color_str": "00AF50"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 17,
+    "ailment_type": 0,
+    "icon_name": "IconBuffDameDec",
+    "text": "物被ダメ軽減",
+    "color_str": "00B0F0"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 18,
+    "ailment_type": 0,
+    "icon_name": "IconBuffMagicDameDec",
+    "text": "魔被ダメ軽減",
+    "color_str": "00AF50"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 19,
+    "ailment_type": 0,
+    "icon_name": "IconBuffSpead",
+    "text": "素早さアップ",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 20,
+    "ailment_type": 0,
+    "icon_name": "IconBuffKaihi",
+    "text": "回避アップ",
+    "color_str": "012060"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 21,
+    "ailment_type": 0,
+    "icon_name": "IconBuffHate",
+    "text": "ヘイトアップ",
+    "color_str": "012060"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 1,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffAtk",
+    "text": "物攻ダウン",
+    "color_str": "00B0F0"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 2,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffMagicAtk",
+    "text": "魔攻ダウン",
+    "color_str": "00AF50"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 3,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffAtkYodame",
+    "text": "物与ダメダウン",
+    "color_str": "00B0F0"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 4,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffMagicAtkYodame",
+    "text": "魔与ダメダウン",
+    "color_str": "00AF50"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 5,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffAtkCri",
+    "text": "物クリダウン",
+    "color_str": "FEC000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 6,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffMagicAtkCri",
+    "text": "魔クリダウン",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 7,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffAtkCriYodame",
+    "text": "物クリ与ダメダウン",
+    "color_str": "FEC000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 8,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffMagicAtkCriYodame",
+    "text": "魔クリ与ダメダウン",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 9,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffRecast01",
+    "text": "スキル1リキャスト延長",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 10,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffRecast02",
+    "text": "スキル2リキャスト延長",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 11,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffRecast03",
+    "text": "スキル3リキャスト延長",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 12,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffOugiGauge",
+    "text": "奥義ゲージダウン",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 13,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffHitDown",
+    "text": "スキルヒット数ダウン",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 14,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffOugiYodame",
+    "text": "奥義与ダメダウン",
+    "color_str": "BF0000"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 15,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffDef",
+    "text": "物防ダウン",
+    "color_str": "00B0F0"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 16,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffMagicDef",
+    "text": "魔防ダウン",
+    "color_str": "00AF50"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 17,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffDameUp",
+    "text": "物被ダメアップ",
+    "color_str": "00B0F0"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 18,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffMagicDameUp",
+    "text": "魔被ダメアップ",
+    "color_str": "00AF50"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 19,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffSpead",
+    "text": "素早さダウン",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 20,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffKaihi",
+    "text": "回避ダウン",
+    "color_str": "012060"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 202,
+    "ailment_type": 0,
+    "icon_name": "IconDeBuffHate",
+    "text": "ヘイトリセット",
+    "color_str": "012060"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 22,
+    "ailment_type": 0,
+    "icon_name": "IconRestBuff",
+    "text": "バフのみリセット",
+    "color_str": "012060"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 23,
+    "ailment_type": 0,
+    "icon_name": "IconResetDeBuff",
+    "text": "デバフのみリセット",
+    "color_str": "012060"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 204,
+    "ailment_type": 0,
+    "icon_name": "IconRestBuff",
+    "text": "バフ・デバフリセット",
+    "color_str": "012060"
+  },
+  {
+    "category_type": 5,
+    "buffdebuff_type": 203,
+    "ailment_type": 0,
+    "icon_name": "IconSupHp",
+    "text": "HP継続回復",
+    "color_str": "012060"
+  },
+  {
+    "category_type": 6,
+    "buffdebuff_type": 102,
+    "ailment_type": 0,
+    "icon_name": "IconSupBarrierAtk",
+    "text": "物理無効バリア",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 6,
+    "buffdebuff_type": 103,
+    "ailment_type": 0,
+    "icon_name": "IconSupBarrierMagicAtk",
+    "text": "魔法無効バリア",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 6,
+    "buffdebuff_type": 101,
+    "ailment_type": 0,
+    "icon_name": "IconSupBarrier",
+    "text": "物理・魔法無効バリア",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 1,
+    "icon_name": "IconStatusKrayami",
+    "text": "暗闇",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 2,
+    "icon_name": "IconStatusChinmoku",
+    "text": "沈黙",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 3,
+    "icon_name": "IconStatusToketu",
+    "text": "凍結",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 4,
+    "icon_name": "IconStatusSokubaku",
+    "text": "束縛",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 5,
+    "icon_name": "IconStatusMahi",
+    "text": "麻痺",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 6,
+    "icon_name": "IconStatusSuimin",
+    "text": "睡眠",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 7,
+    "icon_name": "IconStatusKonsui",
+    "text": "昏睡",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 8,
+    "icon_name": "IconStatusSekka",
+    "text": "石化",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 9,
+    "icon_name": "IconStatusDoku",
+    "text": "毒",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 10,
+    "icon_name": "IconStatusModoku",
+    "text": "猛毒",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 11,
+    "icon_name": "IconStatusNoroi",
+    "text": "呪い",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 7,
+    "buffdebuff_type": 0,
+    "ailment_type": 12,
+    "icon_name": "IconStatusZetumei",
+    "text": "絶命",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 1,
+    "icon_name": "IconTeikoKurayami",
+    "text": "暗闇抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 2,
+    "icon_name": "IconTeikoChinmoku",
+    "text": "沈黙抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 3,
+    "icon_name": "IconTeikoToketu",
+    "text": "凍結抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 4,
+    "icon_name": "IconTeikoSokubaku",
+    "text": "束縛抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 5,
+    "icon_name": "IconTeikoMahi",
+    "text": "麻痺抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 6,
+    "icon_name": "IconTeikoSuimin",
+    "text": "睡眠抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 7,
+    "icon_name": "IconTeikoKonsui",
+    "text": "昏睡抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 8,
+    "icon_name": "IconTeikoSekka",
+    "text": "石化抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 9,
+    "icon_name": "IconTeikoDoku",
+    "text": "毒抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 10,
+    "icon_name": "IconTeikoModoku",
+    "text": "猛毒抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 11,
+    "icon_name": "IconTeikoNoroi",
+    "text": "呪い抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 107,
+    "buffdebuff_type": 0,
+    "ailment_type": 12,
+    "icon_name": "IconTeikoZetumei",
+    "text": "絶命抵抗",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 207,
+    "buffdebuff_type": 0,
+    "ailment_type": 6,
+    "icon_name": "IconTeikoSuimin",
+    "text": "睡眠解除",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 207,
+    "buffdebuff_type": 0,
+    "ailment_type": 7,
+    "icon_name": "IconTeikoKonsui",
+    "text": "昏睡解除",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 1,
+    "icon_name": "IconTeikoKurayami",
+    "text": "暗闇無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 2,
+    "icon_name": "IconTeikoChinmoku",
+    "text": "沈黙無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 3,
+    "icon_name": "IconTeikoToketu",
+    "text": "凍結無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 4,
+    "icon_name": "IconTeikoSokubaku",
+    "text": "束縛無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 5,
+    "icon_name": "IconTeikoMahi",
+    "text": "麻痺無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 6,
+    "icon_name": "IconTeikoSuimin",
+    "text": "睡眠無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 7,
+    "icon_name": "IconTeikoKonsui",
+    "text": "昏睡無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 8,
+    "icon_name": "IconTeikoSekka",
+    "text": "石化無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 9,
+    "icon_name": "IconTeikoDoku",
+    "text": "毒無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 10,
+    "icon_name": "IconTeikoModoku",
+    "text": "猛毒無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 11,
+    "icon_name": "IconTeikoNoroi",
+    "text": "呪い無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 307,
+    "buffdebuff_type": 0,
+    "ailment_type": 12,
+    "icon_name": "IconTeikoZetumei",
+    "text": "絶命無効",
+    "color_str": "6F30A0"
+  },
+  {
+    "category_type": 3,
+    "buffdebuff_type": 201,
+    "icon_name": "IconBuffHp",
+    "text": "最大HPアップ"
+  },
+  {
+    "category_type": 4,
+    "buffdebuff_type": 201,
+    "icon_name": "IconDebuffHp",
+    "text": "最大HPダウン"
+  }
+]

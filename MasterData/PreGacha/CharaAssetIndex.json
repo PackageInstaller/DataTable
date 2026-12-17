@@ -1,0 +1,1809 @@
+{
+  "total_characters": 75,
+  "pre_gacha_count": 74,
+  "catalog_only_characters": [
+    "CNP0080KSA"
+  ],
+  "characters": [
+    {
+      "chara_id": "CPC0001TLP",
+      "name": "ゼウス",
+      "order": 1,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0001tlp_assets_all_26333a3e1d57f898c75168b575a7632c.bundle",
+        "size": 3394650,
+        "hash": "26333a3e1d57f898c75168b575a7632c"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0001tlp_back_65c3f163e1bb6ed006ae7950eaedd08c.bundle",
+          "size": 425461,
+          "hash": "65c3f163e1bb6ed006ae7950eaedd08c"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0001tlp_chara_7ce930f28265372bc194e60c5a5d8639.bundle",
+          "size": 9689750,
+          "hash": "7ce930f28265372bc194e60c5a5d8639"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0002RLR",
+      "name": "デウスエクスマキナ",
+      "order": 2,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0002rlr_assets_all_12665b84fe75680886053147e816c0e6.bundle",
+        "size": 2697292,
+        "hash": "12665b84fe75680886053147e816c0e6"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0002rlr_back_0e88b4aa476abafb37522330ca86a683.bundle",
+          "size": 1102343,
+          "hash": "0e88b4aa476abafb37522330ca86a683"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0002rlr_chara_c4cd257fa3541861d11d0791a9234ff7.bundle",
+          "size": 10630350,
+          "hash": "c4cd257fa3541861d11d0791a9234ff7"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0003PWZ",
+      "name": "ヴェルダンディ",
+      "order": 3,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0003pwz_assets_all_f7acd69a60a1a13b387dec6c3db4ea5a.bundle",
+        "size": 2618511,
+        "hash": "f7acd69a60a1a13b387dec6c3db4ea5a"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0003pwz_back_e099f2d3a0079d2c7545968d28e31b8c.bundle",
+          "size": 1794749,
+          "hash": "e099f2d3a0079d2c7545968d28e31b8c"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0003pwz_chara_24c7d4dcfbd3cd7c7cb4ebbdc4ec18cb.bundle",
+          "size": 9146211,
+          "hash": "24c7d4dcfbd3cd7c7cb4ebbdc4ec18cb"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0004I9U",
+      "name": "ヘラ",
+      "order": 4,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0004i9u_assets_all_16f9ea2b6bcfb38b6ce102a9503da1c3.bundle",
+        "size": 2456036,
+        "hash": "16f9ea2b6bcfb38b6ce102a9503da1c3"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0004i9u_back_59dd0d76d4982b7bed5410dc7c0ec91f.bundle",
+          "size": 895696,
+          "hash": "59dd0d76d4982b7bed5410dc7c0ec91f"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0004i9u_chara_b40cdf59e1e23140aff9c7f64e3d4d41.bundle",
+          "size": 9669868,
+          "hash": "b40cdf59e1e23140aff9c7f64e3d4d41"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0005WWY",
+      "name": "ヴァルキリー",
+      "order": 5,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0005wwy_assets_all_bce4b0012ff8654f0fd21fdff5bb4935.bundle",
+        "size": 3327980,
+        "hash": "bce4b0012ff8654f0fd21fdff5bb4935"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0005wwy_back_abb7ca8a57a41f0f70f06632ce60a257.bundle",
+          "size": 811956,
+          "hash": "abb7ca8a57a41f0f70f06632ce60a257"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0005wwy_chara_f8f1baf17d093bc96134bcbdee043fd6.bundle",
+          "size": 10748203,
+          "hash": "f8f1baf17d093bc96134bcbdee043fd6"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0006B22",
+      "name": "アテナ",
+      "order": 6,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0006b22_assets_all_79a6b760b3715303a023c9d9bc069633.bundle",
+        "size": 2608838,
+        "hash": "79a6b760b3715303a023c9d9bc069633"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0006b22_back_051128377a0d1fb919053865f5a11943.bundle",
+          "size": 2090536,
+          "hash": "051128377a0d1fb919053865f5a11943"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0006b22_chara_ff446235085c13c6007ae92e8e7ff1ac.bundle",
+          "size": 7890373,
+          "hash": "ff446235085c13c6007ae92e8e7ff1ac"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0007MBW",
+      "name": "バハムート",
+      "order": 7,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0007mbw_assets_all_49ceafc9864010891395803f3ffa262b.bundle",
+        "size": 3433609,
+        "hash": "49ceafc9864010891395803f3ffa262b"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0007mbw_back_eb1fa7ad1bf39fcd737ab873e368cf1a.bundle",
+          "size": 612226,
+          "hash": "eb1fa7ad1bf39fcd737ab873e368cf1a"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0007mbw_chara_a76e5cf18a56cc612528f16791a08d84.bundle",
+          "size": 10669065,
+          "hash": "a76e5cf18a56cc612528f16791a08d84"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0008MUA",
+      "name": "フェニックス",
+      "order": 8,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0008mua_assets_all_ec05e6d532498e90d0a4f54b8fc4999e.bundle",
+        "size": 2084994,
+        "hash": "ec05e6d532498e90d0a4f54b8fc4999e"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0008mua_back_7656cf4a4e36008a06c5e3406f1cdfe3.bundle",
+          "size": 1527784,
+          "hash": "7656cf4a4e36008a06c5e3406f1cdfe3"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0008mua_chara_e3e9710febd8e8af1832282b27ece877.bundle",
+          "size": 9048986,
+          "hash": "e3e9710febd8e8af1832282b27ece877"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0009RBI",
+      "name": "ヘルメス",
+      "order": 9,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0009rbi_assets_all_baccd52ac60f6466a0c20e6a700b1fde.bundle",
+        "size": 3015736,
+        "hash": "baccd52ac60f6466a0c20e6a700b1fde"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0009rbi_back_b57d597d9f51fbe68788fdc8816e095c.bundle",
+          "size": 3118760,
+          "hash": "b57d597d9f51fbe68788fdc8816e095c"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0009rbi_chara_31fdf159484dfc3ee3c6cefc37629e5f.bundle",
+          "size": 6469144,
+          "hash": "31fdf159484dfc3ee3c6cefc37629e5f"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0010ETI",
+      "name": "アポロン",
+      "order": 10,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0010eti_assets_all_536fb249942cb60204b4d3c3764a4f5f.bundle",
+        "size": 2259774,
+        "hash": "536fb249942cb60204b4d3c3764a4f5f"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0010eti_back_eb792522429307544bfade026ef88bf0.bundle",
+          "size": 1102147,
+          "hash": "eb792522429307544bfade026ef88bf0"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0010eti_chara_8b3c6fd928d30252bc87164f269105d7.bundle",
+          "size": 10493242,
+          "hash": "8b3c6fd928d30252bc87164f269105d7"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0011Y5Y",
+      "name": "イシス",
+      "order": 11,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0011y5y_assets_all_7888169f89e586c759701cfe3245d6d1.bundle",
+        "size": 3382281,
+        "hash": "7888169f89e586c759701cfe3245d6d1"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0011y5y_back_81cf0ccc10b315fe2345765a2fe59109.bundle",
+          "size": 3747362,
+          "hash": "81cf0ccc10b315fe2345765a2fe59109"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0011y5y_chara_a11250a4c25d226ed0796337e747edd4.bundle",
+          "size": 10987506,
+          "hash": "a11250a4c25d226ed0796337e747edd4"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0012VF8",
+      "name": "タケミカヅチ",
+      "order": 12,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0012vf8_assets_all_422161b94090e2ad61d8f4aced3ca62d.bundle",
+        "size": 2726565,
+        "hash": "422161b94090e2ad61d8f4aced3ca62d"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0012vf8_back_1f8aaf3563a28f5474b184f5c6c44932.bundle",
+          "size": 2584031,
+          "hash": "1f8aaf3563a28f5474b184f5c6c44932"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0012vf8_chara_9cd3c47e77a74fe34bfe7c230db740ea.bundle",
+          "size": 8659860,
+          "hash": "9cd3c47e77a74fe34bfe7c230db740ea"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0013B2W",
+      "name": "ラクシュミ",
+      "order": 13,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0013b2w_assets_all_2bb2ee9bc37f678e8d46a4c0a524ad47.bundle",
+        "size": 2975873,
+        "hash": "2bb2ee9bc37f678e8d46a4c0a524ad47"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0013b2w_back_7f15ee426b058391ac7641a0a1386e2b.bundle",
+          "size": 2113037,
+          "hash": "7f15ee426b058391ac7641a0a1386e2b"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0013b2w_chara_2df61ad88ad4a372af80d77ba3835876.bundle",
+          "size": 10074688,
+          "hash": "2df61ad88ad4a372af80d77ba3835876"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0014VWE",
+      "name": "イズン",
+      "order": 14,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0014vwe_assets_all_797c46a5a329b12cbba95b5f304b3920.bundle",
+        "size": 2277465,
+        "hash": "797c46a5a329b12cbba95b5f304b3920"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0014vwe_back_5ca6b5cca1dcd7823576629cd4803363.bundle",
+          "size": 997110,
+          "hash": "5ca6b5cca1dcd7823576629cd4803363"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0014vwe_chara_84bd9bfe0c546bad2c2ba48d0ebb5c5d.bundle",
+          "size": 7530503,
+          "hash": "84bd9bfe0c546bad2c2ba48d0ebb5c5d"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0015OV0",
+      "name": "ユニコーン",
+      "order": 15,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0015ov0_assets_all_6f59eb6f345b48a17b7bfeac0fbf75bd.bundle",
+        "size": 2117535,
+        "hash": "6f59eb6f345b48a17b7bfeac0fbf75bd"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0015ov0_back_622662f9170a7e5583fc961c56436642.bundle",
+          "size": 1740326,
+          "hash": "622662f9170a7e5583fc961c56436642"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0015ov0_chara_d90f7915ca57672dc002d8bbc7da4c9b.bundle",
+          "size": 6390472,
+          "hash": "d90f7915ca57672dc002d8bbc7da4c9b"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0016ESY",
+      "name": "ケルベロス",
+      "order": 16,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0016esy_assets_all_4ca674054aff2a9d03c9768549a5f024.bundle",
+        "size": 2393261,
+        "hash": "4ca674054aff2a9d03c9768549a5f024"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0016esy_back_c0edad9d1e4ad49e3f28f8c3ea6cc2ef.bundle",
+          "size": 665678,
+          "hash": "c0edad9d1e4ad49e3f28f8c3ea6cc2ef"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0016esy_chara_bca93b0f2e82b031c4a720fa7c235e5e.bundle",
+          "size": 10083647,
+          "hash": "bca93b0f2e82b031c4a720fa7c235e5e"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0017YWB",
+      "name": "アイリス",
+      "order": 17,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0017ywb_assets_all_81a2b4bf26a963d4862d09686b71ffe8.bundle",
+        "size": 2965854,
+        "hash": "81a2b4bf26a963d4862d09686b71ffe8"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0017ywb_back_6cd90438acf55073b74de05958f9c263.bundle",
+          "size": 2693819,
+          "hash": "6cd90438acf55073b74de05958f9c263"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0017ywb_chara_928499cacf47ed829a07a984ff795c81.bundle",
+          "size": 8812075,
+          "hash": "928499cacf47ed829a07a984ff795c81"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0018LHZ",
+      "name": "アヌビス",
+      "order": 18,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0018lhz_assets_all_5ce82f9560575af3f2baaa7094f32e20.bundle",
+        "size": 2788995,
+        "hash": "5ce82f9560575af3f2baaa7094f32e20"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0018lhz_back_e7b0332d203a0b4c779a65e12b221e39.bundle",
+          "size": 1606458,
+          "hash": "e7b0332d203a0b4c779a65e12b221e39"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0018lhz_chara_05f22185406f46795a8dcb80b82a4c42.bundle",
+          "size": 8468845,
+          "hash": "05f22185406f46795a8dcb80b82a4c42"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0019A7J",
+      "name": "アレス",
+      "order": 19,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0019a7j_assets_all_9020ece40ccf750bdb821a01dbeccf14.bundle",
+        "size": 2522272,
+        "hash": "9020ece40ccf750bdb821a01dbeccf14"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0019a7j_back_67efb18c759a2462781651c9d3b349d0.bundle",
+          "size": 4039739,
+          "hash": "67efb18c759a2462781651c9d3b349d0"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0019a7j_chara_77d755799da777e98df313b4e61a64d6.bundle",
+          "size": 7311969,
+          "hash": "77d755799da777e98df313b4e61a64d6"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0020FIZ",
+      "name": "パールヴァティ",
+      "order": 20,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0020fiz_assets_all_61785dc73e1e9d4a332e21572543a5d8.bundle",
+        "size": 2322767,
+        "hash": "61785dc73e1e9d4a332e21572543a5d8"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0020fiz_back_7e065b2dd242d2f47046c438dee87009.bundle",
+          "size": 1971471,
+          "hash": "7e065b2dd242d2f47046c438dee87009"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0020fiz_chara_375845d2cb29772fc1004e871abe9e79.bundle",
+          "size": 7679771,
+          "hash": "375845d2cb29772fc1004e871abe9e79"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0021SS9",
+      "name": "ヘイムダル",
+      "order": 21,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0021ss9_assets_all_66488a223f12775c4f20dbfd7d55a376.bundle",
+        "size": 2756796,
+        "hash": "66488a223f12775c4f20dbfd7d55a376"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0021ss9_back_bde438cb069e72095f3f66ddbecadc52.bundle",
+          "size": 1480455,
+          "hash": "bde438cb069e72095f3f66ddbecadc52"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0021ss9_chara_6b1c3bb235356d9ac94303a2c33187c5.bundle",
+          "size": 8246958,
+          "hash": "6b1c3bb235356d9ac94303a2c33187c5"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0022SDJ",
+      "name": "猫将軍",
+      "order": 22,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0022sdj_assets_all_07ff64de84e5ffa7d1cec337fde7abf3.bundle",
+        "size": 3049881,
+        "hash": "07ff64de84e5ffa7d1cec337fde7abf3"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0022sdj_back_2623cbf0728f7341708a2824a2ff1865.bundle",
+          "size": 10832387,
+          "hash": "2623cbf0728f7341708a2824a2ff1865"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0022sdj_chara_fbe66dc1f2bfe99ddf5dde0caab26631.bundle",
+          "size": 10858628,
+          "hash": "fbe66dc1f2bfe99ddf5dde0caab26631"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0023AGZ",
+      "name": "メドゥーサ",
+      "order": 23,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0023agz_assets_all_260740591d28c4d45413e8770a26b5af.bundle",
+        "size": 2343064,
+        "hash": "260740591d28c4d45413e8770a26b5af"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0023agz_back_b51630a97847854dfbd1a10383f12d27.bundle",
+          "size": 722849,
+          "hash": "b51630a97847854dfbd1a10383f12d27"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0023agz_chara_ea4927738b5eca6314667ed7455f4faa.bundle",
+          "size": 10128473,
+          "hash": "ea4927738b5eca6314667ed7455f4faa"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0024JQ5",
+      "name": "ドリアード",
+      "order": 24,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0024jq5_assets_all_6e58b883b853fd6dcfb03e83c4a55b68.bundle",
+        "size": 2388388,
+        "hash": "6e58b883b853fd6dcfb03e83c4a55b68"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0024jq5_back_44a069b88b16bd2522ef2f13922bf792.bundle",
+          "size": 2329997,
+          "hash": "44a069b88b16bd2522ef2f13922bf792"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0024jq5_chara_46337b08c1262c3fe49eeb60627f2027.bundle",
+          "size": 7797768,
+          "hash": "46337b08c1262c3fe49eeb60627f2027"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0025M2D",
+      "name": "アリエス",
+      "order": 25,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0025m2d_assets_all_fdb313d53ef2f9998ab351b4595decfc.bundle",
+        "size": 2240096,
+        "hash": "fdb313d53ef2f9998ab351b4595decfc"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0025m2d_back_400c51ffc46d31c0676e153cee682d00.bundle",
+          "size": 2398391,
+          "hash": "400c51ffc46d31c0676e153cee682d00"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0025m2d_chara_cb5a40a8e4a9b4ed45dd3a32f8486440.bundle",
+          "size": 9447301,
+          "hash": "cb5a40a8e4a9b4ed45dd3a32f8486440"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0026UQU",
+      "name": "イシュタル",
+      "order": 26,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0026uqu_assets_all_2f7dabf689e7ec174af629c509bf816a.bundle",
+        "size": 3732994,
+        "hash": "2f7dabf689e7ec174af629c509bf816a"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0026uqu_back_55ab669b503995c97a99c512d836916e.bundle",
+          "size": 597359,
+          "hash": "55ab669b503995c97a99c512d836916e"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0026uqu_chara_ddf5e48b007b32c8409eaed7b921b907.bundle",
+          "size": 11112079,
+          "hash": "ddf5e48b007b32c8409eaed7b921b907"
+        }
+      }
+    },
+    {
+      "chara_id": "CPC0027O20",
+      "name": "ヘスティア",
+      "order": 27,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cpc0027o20_assets_all_fd81f51d109f48300836333859692f8a.bundle",
+        "size": 2434935,
+        "hash": "fd81f51d109f48300836333859692f8a"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cpc0027o20_back_c9b9666c9828c7377faef2be76f6ee1a.bundle",
+          "size": 1877345,
+          "hash": "c9b9666c9828c7377faef2be76f6ee1a"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cpc0027o20_chara_da32df50b0c7a15fd504267bd98c8d8d.bundle",
+          "size": 10114600,
+          "hash": "da32df50b0c7a15fd504267bd98c8d8d"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0031PJS",
+      "name": "エーデルワイス",
+      "order": 28,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0031pjs_assets_all_d85a1061315fa0b06ec108eaa705e76d.bundle",
+        "size": 2731307,
+        "hash": "d85a1061315fa0b06ec108eaa705e76d"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0031pjs_back_5ad2cce20c76d9324ea0b814cc2deed9.bundle",
+          "size": 2838584,
+          "hash": "5ad2cce20c76d9324ea0b814cc2deed9"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0031pjs_chara_a8dffa91954e69bcf33fa2addc1aae75.bundle",
+          "size": 7857384,
+          "hash": "a8dffa91954e69bcf33fa2addc1aae75"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0032EFA",
+      "name": "パパイヤ",
+      "order": 29,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0032efa_assets_all_4d8a9c7d9f53d15403eaf49e9b52402f.bundle",
+        "size": 2251910,
+        "hash": "4d8a9c7d9f53d15403eaf49e9b52402f"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0032efa_back_b46efabd624d54aadf98f95db26ebc5a.bundle",
+          "size": 1609268,
+          "hash": "b46efabd624d54aadf98f95db26ebc5a"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0032efa_chara_4e4dc67404e6444109e78cef9dd7b293.bundle",
+          "size": 8358057,
+          "hash": "4e4dc67404e6444109e78cef9dd7b293"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0033S72",
+      "name": "巴御前",
+      "order": 30,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0033s72_assets_all_956c570cddc0b1ed0d1dcfcb08ade6e6.bundle",
+        "size": 3030135,
+        "hash": "956c570cddc0b1ed0d1dcfcb08ade6e6"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0033s72_back_2caadb59bfd3561d215542c1fa10fc7c.bundle",
+          "size": 4775449,
+          "hash": "2caadb59bfd3561d215542c1fa10fc7c"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0033s72_chara_c2f10678cfba7d64840e719bf6a1c198.bundle",
+          "size": 5730298,
+          "hash": "c2f10678cfba7d64840e719bf6a1c198"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0034JM0",
+      "name": "サクラ",
+      "order": 31,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0034jm0_assets_all_e2133a144c872510d603f88c4e1462e6.bundle",
+        "size": 3213908,
+        "hash": "e2133a144c872510d603f88c4e1462e6"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0034jm0_back_a565b0850eeb5a2a06804baee359786d.bundle",
+          "size": 3093797,
+          "hash": "a565b0850eeb5a2a06804baee359786d"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0034jm0_chara_9bc5743bf4afa87028905f6a3d0433cf.bundle",
+          "size": 8009264,
+          "hash": "9bc5743bf4afa87028905f6a3d0433cf"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0035K5T",
+      "name": "アーサー",
+      "order": 32,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0035k5t_assets_all_dccd1868466a4134e98b52fdeefa39b6.bundle",
+        "size": 2592415,
+        "hash": "dccd1868466a4134e98b52fdeefa39b6"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0035k5t_back_d8833f88a75294bac0ec759921838c59.bundle",
+          "size": 1649347,
+          "hash": "d8833f88a75294bac0ec759921838c59"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0035k5t_chara_cd56bed0ad78d0898c446226d4a25871.bundle",
+          "size": 9168661,
+          "hash": "cd56bed0ad78d0898c446226d4a25871"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0036I2W",
+      "name": "ソロモン",
+      "order": 33,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0036i2w_assets_all_70cfffaae46c69fd3a5e1b11ee0cbea4.bundle",
+        "size": 2554695,
+        "hash": "70cfffaae46c69fd3a5e1b11ee0cbea4"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0036i2w_back_01f47926f17f6bb125cd0ae4593e24b6.bundle",
+          "size": 1319496,
+          "hash": "01f47926f17f6bb125cd0ae4593e24b6"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0036i2w_chara_a6709600cd0f243bccfbeaf0c47a382d.bundle",
+          "size": 8063398,
+          "hash": "a6709600cd0f243bccfbeaf0c47a382d"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0037Y9W",
+      "name": "カーミラ",
+      "order": 34,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0037y9w_assets_all_3f0614ddc7dafda7fe7d45f9ce7396c4.bundle",
+        "size": 2553110,
+        "hash": "3f0614ddc7dafda7fe7d45f9ce7396c4"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0037y9w_back_22e36d5022063f97ec606e60a6dbc114.bundle",
+          "size": 3302082,
+          "hash": "22e36d5022063f97ec606e60a6dbc114"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0037y9w_chara_34f68808942cd0a9ed6d817dcc0b0941.bundle",
+          "size": 7237633,
+          "hash": "34f68808942cd0a9ed6d817dcc0b0941"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0038K9P",
+      "name": "カモミール",
+      "order": 35,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0038k9p_assets_all_a75d28151d4c1525e6b11d9ee2113c8c.bundle",
+        "size": 3071885,
+        "hash": "a75d28151d4c1525e6b11d9ee2113c8c"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0038k9p_back_e04cf782838b0e7fbb011ab6e2ccc8e8.bundle",
+          "size": 2163856,
+          "hash": "e04cf782838b0e7fbb011ab6e2ccc8e8"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0038k9p_chara_be14d70147a31eaf71e808523f54c7ba.bundle",
+          "size": 7842856,
+          "hash": "be14d70147a31eaf71e808523f54c7ba"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0039BVE",
+      "name": "シトラス",
+      "order": 36,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0039bve_assets_all_f1cd46e39e64091b46fc4f23ad8a4db5.bundle",
+        "size": 2327741,
+        "hash": "f1cd46e39e64091b46fc4f23ad8a4db5"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0039bve_back_16f873fba59ff22248d6860952dffa09.bundle",
+          "size": 2064988,
+          "hash": "16f873fba59ff22248d6860952dffa09"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0039bve_chara_556212f592deadc8686f86c833fdf1c4.bundle",
+          "size": 7478596,
+          "hash": "556212f592deadc8686f86c833fdf1c4"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0040KP6",
+      "name": "ティアラ",
+      "order": 37,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0040kp6_assets_all_fad64f5c2f363cb0ab3503221f3be287.bundle",
+        "size": 2592035,
+        "hash": "fad64f5c2f363cb0ab3503221f3be287"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0040kp6_back_036a59f0a924b6f6e28db1fa967f6a6d.bundle",
+          "size": 2308068,
+          "hash": "036a59f0a924b6f6e28db1fa967f6a6d"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0040kp6_chara_a951cbca14c8374dffc4be18fd27f326.bundle",
+          "size": 7817387,
+          "hash": "a951cbca14c8374dffc4be18fd27f326"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0041NE3",
+      "name": "ラピスラズリ",
+      "order": 38,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0041ne3_assets_all_cdee849f109ae9937cdcddc968f47375.bundle",
+        "size": 2459466,
+        "hash": "cdee849f109ae9937cdcddc968f47375"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0041ne3_back_5139deca33056f78b8c46227db611bfb.bundle",
+          "size": 661821,
+          "hash": "5139deca33056f78b8c46227db611bfb"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0041ne3_chara_a7d53dadc41c38356554ab8138da0524.bundle",
+          "size": 12584343,
+          "hash": "a7d53dadc41c38356554ab8138da0524"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0042BQI",
+      "name": "ティラミス",
+      "order": 39,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0042bqi_assets_all_ca5b449e3c84f42b4b26d703a27d433d.bundle",
+        "size": 3209988,
+        "hash": "ca5b449e3c84f42b4b26d703a27d433d"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0042bqi_back_42471948ec07e39b5a31a58bb0b4796e.bundle",
+          "size": 3854322,
+          "hash": "42471948ec07e39b5a31a58bb0b4796e"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0042bqi_chara_1fc3720dcd0ab2e071b726e02dc6596d.bundle",
+          "size": 7355764,
+          "hash": "1fc3720dcd0ab2e071b726e02dc6596d"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0043HUG",
+      "name": "ミルフィーユ",
+      "order": 40,
+      "rarity": 5,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0043hug_assets_all_a4cb27eaed2838dce1692c0ac5989084.bundle",
+        "size": 2445871,
+        "hash": "a4cb27eaed2838dce1692c0ac5989084"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0043hug_back_a92637e96e5ad72d642235e50d925bd2.bundle",
+          "size": 2819031,
+          "hash": "a92637e96e5ad72d642235e50d925bd2"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0043hug_chara_aa13a75b62344626abdfb8fdec9c3896.bundle",
+          "size": 8301937,
+          "hash": "aa13a75b62344626abdfb8fdec9c3896"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0044CAU",
+      "name": "リンゴ",
+      "order": 41,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0044cau_assets_all_141551bc364a37bd98cab99c566dd62d.bundle",
+        "size": 2887251,
+        "hash": "141551bc364a37bd98cab99c566dd62d"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0044cau_back_66d40266810e1830fee7293f54057d5c.bundle",
+          "size": 2087500,
+          "hash": "66d40266810e1830fee7293f54057d5c"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0044cau_chara_a8655f1ea435eed1c76d5f149f3406a3.bundle",
+          "size": 10701562,
+          "hash": "a8655f1ea435eed1c76d5f149f3406a3"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0045K4C",
+      "name": "ユリ",
+      "order": 42,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0045k4c_assets_all_ea914e1d9d8ce5210c40d9c70a131161.bundle",
+        "size": 2397771,
+        "hash": "ea914e1d9d8ce5210c40d9c70a131161"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0045k4c_back_760177d182726d5208fe8bc2301cd402.bundle",
+          "size": 2670509,
+          "hash": "760177d182726d5208fe8bc2301cd402"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0045k4c_chara_5b13c5d2b03e062ecc7cc738e90996ad.bundle",
+          "size": 6231331,
+          "hash": "5b13c5d2b03e062ecc7cc738e90996ad"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0046INZ",
+      "name": "風魔小太郎",
+      "order": 43,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0046inz_assets_all_9d963148a8ace1149fd29679303f1630.bundle",
+        "size": 2973268,
+        "hash": "9d963148a8ace1149fd29679303f1630"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0046inz_back_cc2a9b0e24bcd04a36edd479c9868410.bundle",
+          "size": 195344,
+          "hash": "cc2a9b0e24bcd04a36edd479c9868410"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0046inz_chara_cae9fb2f4d12f72f15bab6349c97823e.bundle",
+          "size": 12328810,
+          "hash": "cae9fb2f4d12f72f15bab6349c97823e"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0047BWH",
+      "name": "かんざし",
+      "order": 44,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0047bwh_assets_all_9a96568a94b2266fddc0a984d4353f30.bundle",
+        "size": 2557551,
+        "hash": "9a96568a94b2266fddc0a984d4353f30"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0047bwh_back_b29b5afc543e280ea42c34a172c26f6e.bundle",
+          "size": 3022129,
+          "hash": "b29b5afc543e280ea42c34a172c26f6e"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0047bwh_chara_42c14d014505b723db03b9337bd3e176.bundle",
+          "size": 8069890,
+          "hash": "42c14d014505b723db03b9337bd3e176"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0048MX8",
+      "name": "ペルセウス",
+      "order": 45,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0048mx8_assets_all_b187b2021e06987289cbb78d1801dcb0.bundle",
+        "size": 3242439,
+        "hash": "b187b2021e06987289cbb78d1801dcb0"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0048mx8_back_a1c650c7f8f4b19bc98c35f689ef801c.bundle",
+          "size": 1928972,
+          "hash": "a1c650c7f8f4b19bc98c35f689ef801c"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0048mx8_chara_ed16f54c5e93ba4c67fba1dd70a69fba.bundle",
+          "size": 7857698,
+          "hash": "ed16f54c5e93ba4c67fba1dd70a69fba"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0049JBP",
+      "name": "カエサル",
+      "order": 46,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0049jbp_assets_all_955e1e07f82e57ebdff2203f888350a8.bundle",
+        "size": 2892002,
+        "hash": "955e1e07f82e57ebdff2203f888350a8"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0049jbp_back_6cad208c213c7e83007aacc6a81ec046.bundle",
+          "size": 2912420,
+          "hash": "6cad208c213c7e83007aacc6a81ec046"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0049jbp_chara_58a1acef14274a4b707dc9af412d7d7d.bundle",
+          "size": 10366982,
+          "hash": "58a1acef14274a4b707dc9af412d7d7d"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0050I23",
+      "name": "ローレライ",
+      "order": 47,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0050i23_assets_all_b45ed3d3c127ae7091bbb22493914fc6.bundle",
+        "size": 2638787,
+        "hash": "b45ed3d3c127ae7091bbb22493914fc6"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0050i23_back_33a99f95a23d3759e25609b3e9a71dce.bundle",
+          "size": 3281422,
+          "hash": "33a99f95a23d3759e25609b3e9a71dce"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0050i23_chara_b958ebc546297bb80d5fa1bd2eb3d358.bundle",
+          "size": 10470989,
+          "hash": "b958ebc546297bb80d5fa1bd2eb3d358"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0051A3L",
+      "name": "ファム・ファタール",
+      "order": 48,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0051a3l_assets_all_69f0d9e63d97a72f31e9bd208c02502d.bundle",
+        "size": 2394202,
+        "hash": "69f0d9e63d97a72f31e9bd208c02502d"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0051a3l_back_ff97fa596e070022f7a5f240c9603452.bundle",
+          "size": 707698,
+          "hash": "ff97fa596e070022f7a5f240c9603452"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0051a3l_chara_861679b7594dc02d54c6568feae4cd15.bundle",
+          "size": 10741850,
+          "hash": "861679b7594dc02d54c6568feae4cd15"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0052JTF",
+      "name": "メタトロン",
+      "order": 49,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0052jtf_assets_all_27d23b9b904a0f221a4ab723f7f168a9.bundle",
+        "size": 2491418,
+        "hash": "27d23b9b904a0f221a4ab723f7f168a9"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0052jtf_back_e3fc870af2bfdc7cbefc4f5170efbf70.bundle",
+          "size": 2531657,
+          "hash": "e3fc870af2bfdc7cbefc4f5170efbf70"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0052jtf_chara_261fb974721179da810bc7c1974df504.bundle",
+          "size": 8703774,
+          "hash": "261fb974721179da810bc7c1974df504"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0053SYB",
+      "name": "ペパーミント",
+      "order": 50,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0053syb_assets_all_9253ffa183d6bfba1e9a34c42653f01b.bundle",
+        "size": 2348881,
+        "hash": "9253ffa183d6bfba1e9a34c42653f01b"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0053syb_back_d151caa6efb0437456bdbada27c7bd57.bundle",
+          "size": 1692650,
+          "hash": "d151caa6efb0437456bdbada27c7bd57"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0053syb_chara_ff204fb79c219ddaa1ae902603e3f518.bundle",
+          "size": 8095965,
+          "hash": "ff204fb79c219ddaa1ae902603e3f518"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0054NPK",
+      "name": "ラベンダー",
+      "order": 51,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0054npk_assets_all_d66b500fbb5a020127bf48aeb7dfeb43.bundle",
+        "size": 2773868,
+        "hash": "d66b500fbb5a020127bf48aeb7dfeb43"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0054npk_back_553c66f3c26a901f15c8bd1f482822e4.bundle",
+          "size": 3087322,
+          "hash": "553c66f3c26a901f15c8bd1f482822e4"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0054npk_chara_e37a3bccc072b52433df8e34581f2aae.bundle",
+          "size": 6301393,
+          "hash": "e37a3bccc072b52433df8e34581f2aae"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0055YQB",
+      "name": "イヤリング",
+      "order": 52,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0055yqb_assets_all_84eb1af666c8bf14f2fca635e6af1bca.bundle",
+        "size": 2627618,
+        "hash": "84eb1af666c8bf14f2fca635e6af1bca"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0055yqb_back_8ec0d595b4ef52d6e11114836ccae84b.bundle",
+          "size": 874638,
+          "hash": "8ec0d595b4ef52d6e11114836ccae84b"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0055yqb_chara_96ac0a2fd34e1f9ba38d579b6cc86ab4.bundle",
+          "size": 11030534,
+          "hash": "96ac0a2fd34e1f9ba38d579b6cc86ab4"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0056YKV",
+      "name": "トパーズ",
+      "order": 53,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0056ykv_assets_all_0e49c39e687dad03d7a1551b01439d55.bundle",
+        "size": 2296818,
+        "hash": "0e49c39e687dad03d7a1551b01439d55"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0056ykv_back_19d0d87beadbfa9e35193ecec09f0851.bundle",
+          "size": 581849,
+          "hash": "19d0d87beadbfa9e35193ecec09f0851"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0056ykv_chara_d2cd39b4daa09c69786dd301782b55f4.bundle",
+          "size": 9571504,
+          "hash": "d2cd39b4daa09c69786dd301782b55f4"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0057LDA",
+      "name": "ドーナッツ",
+      "order": 54,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0057lda_assets_all_49187fefa9eecd6d47f4f5ea511bcc47.bundle",
+        "size": 2363874,
+        "hash": "49187fefa9eecd6d47f4f5ea511bcc47"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0057lda_back_eee41ef97a0ce43d0b64017cf75a71ec.bundle",
+          "size": 1372619,
+          "hash": "eee41ef97a0ce43d0b64017cf75a71ec"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0057lda_chara_f2b57b578840a2865b06e75f0e35d1a8.bundle",
+          "size": 7830122,
+          "hash": "f2b57b578840a2865b06e75f0e35d1a8"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0058Q42",
+      "name": "ショートケーキ",
+      "order": 55,
+      "rarity": 4,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0058q42_assets_all_bcd072a4d3d528f2e685d4279424ea12.bundle",
+        "size": 2804806,
+        "hash": "bcd072a4d3d528f2e685d4279424ea12"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0058q42_back_31052016ef3cc2302adea404c5ba723c.bundle",
+          "size": 1116549,
+          "hash": "31052016ef3cc2302adea404c5ba723c"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0058q42_chara_dcdf8e228c35c41d2edb1d47bee09009.bundle",
+          "size": 8982372,
+          "hash": "dcdf8e228c35c41d2edb1d47bee09009"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0059DA7",
+      "name": "アクアマリン",
+      "order": 56,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0059da7_assets_all_112ffbb506dba7d4f1c5584bbcb63383.bundle",
+        "size": 3107834,
+        "hash": "112ffbb506dba7d4f1c5584bbcb63383"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0059da7_back_dde3437abf6f6b205da09361a478dd72.bundle",
+          "size": 1349721,
+          "hash": "dde3437abf6f6b205da09361a478dd72"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0059da7_chara_9e1a7aa5862426e240ab6996f63dbadd.bundle",
+          "size": 12277709,
+          "hash": "9e1a7aa5862426e240ab6996f63dbadd"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0060QKN",
+      "name": "ヒナギク",
+      "order": 57,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0060qkn_assets_all_fe1953bf2fb7e7fb2e42ffe500d4e757.bundle",
+        "size": 2821118,
+        "hash": "fe1953bf2fb7e7fb2e42ffe500d4e757"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0060qkn_back_582680634cab3be6a6484f8ca77df433.bundle",
+          "size": 1829029,
+          "hash": "582680634cab3be6a6484f8ca77df433"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0060qkn_chara_8192b648050c20c1090532bb88eaa436.bundle",
+          "size": 7928144,
+          "hash": "8192b648050c20c1090532bb88eaa436"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0061NE8",
+      "name": "マモン(元魔王)",
+      "order": 58,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0061ne8_assets_all_4effa1966eeb5051a75618bd1c10aa35.bundle",
+        "size": 3125041,
+        "hash": "4effa1966eeb5051a75618bd1c10aa35"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0061ne8_back_01fbb584c261106c586a75d169774d89.bundle",
+          "size": 7397558,
+          "hash": "01fbb584c261106c586a75d169774d89"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0061ne8_chara_3b402e8bd03ca2d941ef11b4c75c1e17.bundle",
+          "size": 6138503,
+          "hash": "3b402e8bd03ca2d941ef11b4c75c1e17"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0062ST1",
+      "name": "ドクダミ",
+      "order": 59,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0062st1_assets_all_fff66cd33b221b4c2ce692de5dc6548b.bundle",
+        "size": 2336986,
+        "hash": "fff66cd33b221b4c2ce692de5dc6548b"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0062st1_back_83166ff5f8cd84aa1a845a037713953d.bundle",
+          "size": 2936384,
+          "hash": "83166ff5f8cd84aa1a845a037713953d"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0062st1_chara_4f939aa66d73e8bf1eaae5890d5e599c.bundle",
+          "size": 7599938,
+          "hash": "4f939aa66d73e8bf1eaae5890d5e599c"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0063O5U",
+      "name": "風鈴",
+      "order": 60,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0063o5u_assets_all_e2745ce02c3d86deae4941a57670d0c9.bundle",
+        "size": 2548580,
+        "hash": "e2745ce02c3d86deae4941a57670d0c9"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0063o5u_back_6e473f0969ceecf6b9627626845e4c3b.bundle",
+          "size": 1824574,
+          "hash": "6e473f0969ceecf6b9627626845e4c3b"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0063o5u_chara_2809762f563b8532b1785682b540eb0e.bundle",
+          "size": 9067203,
+          "hash": "2809762f563b8532b1785682b540eb0e"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0064Y9K",
+      "name": "手毬",
+      "order": 61,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0064y9k_assets_all_ae8ea8666f7a4077a0b4f42ddedca8e5.bundle",
+        "size": 2989517,
+        "hash": "ae8ea8666f7a4077a0b4f42ddedca8e5"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0064y9k_back_d2f89cfa4247101bd4112afb9846c8b0.bundle",
+          "size": 3698578,
+          "hash": "d2f89cfa4247101bd4112afb9846c8b0"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0064y9k_chara_bcef978e9b46dfc85150236c70cc851f.bundle",
+          "size": 9761026,
+          "hash": "bcef978e9b46dfc85150236c70cc851f"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0065WH6",
+      "name": "コロンブス",
+      "order": 62,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0065wh6_assets_all_5e8259128cfbf5c9fca12fe191667cfa.bundle",
+        "size": 2988300,
+        "hash": "5e8259128cfbf5c9fca12fe191667cfa"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0065wh6_back_3bd5d5caa14f77af62dc3557f3727365.bundle",
+          "size": 2280691,
+          "hash": "3bd5d5caa14f77af62dc3557f3727365"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0065wh6_chara_e3b72ad94ac609776814c3fc4c519896.bundle",
+          "size": 6520610,
+          "hash": "e3b72ad94ac609776814c3fc4c519896"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0066EET",
+      "name": "ロビンフッド",
+      "order": 63,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0066eet_assets_all_43034feb9022595abcb468519682c43b.bundle",
+        "size": 2654176,
+        "hash": "43034feb9022595abcb468519682c43b"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0066eet_back_4ad4f74d101bb28069c9bf06eaab5a8e.bundle",
+          "size": 1697000,
+          "hash": "4ad4f74d101bb28069c9bf06eaab5a8e"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0066eet_chara_763aca0314d5e10f22f6f698371f5ac4.bundle",
+          "size": 7293711,
+          "hash": "763aca0314d5e10f22f6f698371f5ac4"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0067Q87",
+      "name": "ホムンクルス",
+      "order": 64,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0067q87_assets_all_075b0c990eff97c6f81d43ab0b33ced9.bundle",
+        "size": 2444858,
+        "hash": "075b0c990eff97c6f81d43ab0b33ced9"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0067q87_back_a660389c5cb40223c02e6bb3e3835633.bundle",
+          "size": 6053296,
+          "hash": "a660389c5cb40223c02e6bb3e3835633"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0067q87_chara_26812562e2a22d1439ec93447e676b0a.bundle",
+          "size": 3794580,
+          "hash": "26812562e2a22d1439ec93447e676b0a"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0068QBX",
+      "name": "シダーウッド",
+      "order": 65,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0068qbx_assets_all_38fa6f436391277b79ac611a144560dd.bundle",
+        "size": 2410764,
+        "hash": "38fa6f436391277b79ac611a144560dd"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0068qbx_back_5c799e6a4110332dbc9a545e69a3c7fd.bundle",
+          "size": 5554983,
+          "hash": "5c799e6a4110332dbc9a545e69a3c7fd"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0068qbx_chara_6b23fcd37ab1f2c3e73b1e6ad42ec2c8.bundle",
+          "size": 7196201,
+          "hash": "6b23fcd37ab1f2c3e73b1e6ad42ec2c8"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0069BO2",
+      "name": "クローブ",
+      "order": 66,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0069bo2_assets_all_3ddc6213684275d32f62891b9fb1855e.bundle",
+        "size": 2683268,
+        "hash": "3ddc6213684275d32f62891b9fb1855e"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0069bo2_back_74032d6e10db36b40780ef1f85ccf4e2.bundle",
+          "size": 1936633,
+          "hash": "74032d6e10db36b40780ef1f85ccf4e2"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0069bo2_chara_79a2cac7057e565c732cc6225280b0f9.bundle",
+          "size": 9371319,
+          "hash": "79a2cac7057e565c732cc6225280b0f9"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0070LU6",
+      "name": "ターコイズ",
+      "order": 67,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0070lu6_assets_all_8dac5909453a2fe2fd8fb95c67fe9cf8.bundle",
+        "size": 2441322,
+        "hash": "8dac5909453a2fe2fd8fb95c67fe9cf8"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0070lu6_back_37fcdfbc4fb8511eb89be9ce051c3943.bundle",
+          "size": 2467245,
+          "hash": "37fcdfbc4fb8511eb89be9ce051c3943"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0070lu6_chara_6bc7a240deda408e5d7c919bc53b4982.bundle",
+          "size": 6083089,
+          "hash": "6bc7a240deda408e5d7c919bc53b4982"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0071XG6",
+      "name": "ビスケット",
+      "order": 68,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0071xg6_assets_all_ca8aff3c8413ae2d7ba25d8e1f03202a.bundle",
+        "size": 2249481,
+        "hash": "ca8aff3c8413ae2d7ba25d8e1f03202a"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0071xg6_back_f577eccafbc2fa0bde9eb0eb15281f2c.bundle",
+          "size": 4169175,
+          "hash": "f577eccafbc2fa0bde9eb0eb15281f2c"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0071xg6_chara_52098fa77a2e7f08dd644030db8b99d2.bundle",
+          "size": 7654156,
+          "hash": "52098fa77a2e7f08dd644030db8b99d2"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0072DNA",
+      "name": "アイスクリーム",
+      "order": 69,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0072dna_assets_all_ead9236ec47c53712f87e7b24545af4d.bundle",
+        "size": 2377271,
+        "hash": "ead9236ec47c53712f87e7b24545af4d"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0072dna_back_2f64d0a8a6df878613e145c79b30b3e1.bundle",
+          "size": 2048330,
+          "hash": "2f64d0a8a6df878613e145c79b30b3e1"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0072dna_chara_64cb7456555a253015a241665b53b016.bundle",
+          "size": 10360617,
+          "hash": "64cb7456555a253015a241665b53b016"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0117TX6",
+      "name": "ヒナギク(記念)",
+      "order": 70,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0117tx6_assets_all_20c996fc5ca71b859881cde63197e2ea.bundle",
+        "size": 2604620,
+        "hash": "20c996fc5ca71b859881cde63197e2ea"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0117tx6_back_0cad22eed30ad78471413929505fd401.bundle",
+          "size": 3192793,
+          "hash": "0cad22eed30ad78471413929505fd401"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0117tx6_chara_4ece2fb00fef820557a70b33cb06cf42.bundle",
+          "size": 8459729,
+          "hash": "4ece2fb00fef820557a70b33cb06cf42"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0118HUZ",
+      "name": "狐火",
+      "order": 71,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0118huz_assets_all_7b04b6c4f59943a2bcfa6523a3923ad0.bundle",
+        "size": 2552058,
+        "hash": "7b04b6c4f59943a2bcfa6523a3923ad0"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0118huz_back_4349547bf9b67c01416e9852b1b69211.bundle",
+          "size": 3492174,
+          "hash": "4349547bf9b67c01416e9852b1b69211"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0118huz_chara_b4d39b19151e13539bac5e39659b94d4.bundle",
+          "size": 7569372,
+          "hash": "b4d39b19151e13539bac5e39659b94d4"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0119IUN",
+      "name": "ドミニオン",
+      "order": 72,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0119iun_assets_all_bdcf90c5d30ba19f0e81472ae06b5214.bundle",
+        "size": 2379278,
+        "hash": "bdcf90c5d30ba19f0e81472ae06b5214"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0119iun_back_68dd684bd3b7561345d96da5509dd6e9.bundle",
+          "size": 3141183,
+          "hash": "68dd684bd3b7561345d96da5509dd6e9"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0119iun_chara_c56d126ebbd2250febdbda99b7ee80a7.bundle",
+          "size": 8158834,
+          "hash": "c56d126ebbd2250febdbda99b7ee80a7"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0120YAF",
+      "name": "プディング",
+      "order": 73,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0120yaf_assets_all_864c1a2328c352ea15689aa106bf96ad.bundle",
+        "size": 2585340,
+        "hash": "864c1a2328c352ea15689aa106bf96ad"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0120yaf_back_0216648fe8d9c318d8da3d3d9c38164b.bundle",
+          "size": 2019549,
+          "hash": "0216648fe8d9c318d8da3d3d9c38164b"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0120yaf_chara_f6e4bfe3c5e6293c9d9a881fc3a73c46.bundle",
+          "size": 8554205,
+          "hash": "f6e4bfe3c5e6293c9d9a881fc3a73c46"
+        }
+      }
+    },
+    {
+      "chara_id": "CNC0121W70",
+      "name": "シロツメクサ",
+      "order": 74,
+      "rarity": 3,
+      "in_pre_gacha_fallback": true,
+      "gravure": {
+        "bundle": "externalcharagravure_cnc0121w70_assets_all_aaa062a33e824181563846e5da5902bf.bundle",
+        "size": 2875726,
+        "hash": "aaa062a33e824181563846e5da5902bf"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnc0121w70_back_ed11bfb6672139699676b78daa7ec71e.bundle",
+          "size": 2575444,
+          "hash": "ed11bfb6672139699676b78daa7ec71e"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnc0121w70_chara_667b6955579d885e5ad27a31f35268c6.bundle",
+          "size": 9897455,
+          "hash": "667b6955579d885e5ad27a31f35268c6"
+        }
+      }
+    },
+    {
+      "chara_id": "CNP0080KSA",
+      "name": null,
+      "order": null,
+      "rarity": null,
+      "in_pre_gacha_fallback": false,
+      "gravure": {
+        "bundle": "externalcharagravure_cnp0080ksa_assets_all_dfdf982941cdbbe103fc12001e822504.bundle",
+        "size": 2791453,
+        "hash": "dfdf982941cdbbe103fc12001e822504"
+      },
+      "spine_home": {
+        "back": {
+          "bundle": "spinehome_assets_spinehome_cnp0080ksa_back_754073bee618e5df2072e213a4257cd8.bundle",
+          "size": 2130175,
+          "hash": "754073bee618e5df2072e213a4257cd8"
+        },
+        "chara": {
+          "bundle": "spinehome_assets_spinehome_cnp0080ksa_chara_ce7f0b0bc69339bc96efb8b1bb5b8df6.bundle",
+          "size": 10662878,
+          "hash": "ce7f0b0bc69339bc96efb8b1bb5b8df6"
+        }
+      }
+    }
+  ]
+}

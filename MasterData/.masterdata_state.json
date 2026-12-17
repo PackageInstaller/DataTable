@@ -1,0 +1,38 @@
+{
+  "platform": "StandaloneWindows64",
+  "catalog_hash": "2524bb56e54b0c7260f8cba4c25c1b03",
+  "generated_at_unix": 1797485372,
+  "env_source": "/home/rikka/Games/RelecolleX/EnvData.txt",
+  "consts_tables": {
+    "Elements": 8,
+    "SkillActionLabels": 89,
+    "ParamString": 10,
+    "TribeString": 9,
+    "GeneratorsContentOpen": 4
+  },
+  "pre_gacha_chara_count": 74,
+  "spine_textassets_count": 16,
+  "files": [
+    "EnvData.json",
+    "BillingMode.json",
+    "Consts.json",
+    "Consts/Elements.json",
+    "Consts/SkillActionLabels.json",
+    "Consts/ParamString.json",
+    "Consts/TribeString.json",
+    "Consts/GeneratorsContentOpen.json",
+    "Misc/PerformanceTestRunInfo.json",
+    "Misc/PerformanceTestRunSettings.json",
+    "Misc/LineBreaking Following Characters.txt",
+    "Misc/LineBreaking Leading Characters.txt",
+    "StaticTables/PlayerStaticTable.json",
+    "StaticTables/PetStaticTable.json",
+    "StaticTables/ItemTypeEnum.json",
+    "PreGacha/CharaList.json",
+    "PreGacha/Rewards.json",
+    "Catalog/CatalogSummary.json",
+    "Catalog/CatalogBundles.json",
+    "PreGacha/CharaAssetIndex.json",
+    "ApiSnapshot.json"
+  ]
+}
