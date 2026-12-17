@@ -49,6 +49,7 @@ git clone -b game/xxxxx --single-branch --depth 1 https://github.com/PackageInst
 | `game/IMYSR`                     | IMYSR                     | 爱丽丝圣礼                                            |
 | `game/IllusionConnect`           | IllusionConnect           | 梦境链接                                              |
 | `game/IronSaga`                  | IronSaga                  | 机动战队大作战                                        |
+| `game/KaleidoRider` | KaleidoRider |
 | `game/KalpaOfUniverse`           | KalpaOfUniverse           | 天地劫                                                |
 | `game/LeapOverTheRainbow`        | LeapOverTheRainbow        | 飞跃虹境                                              |
 | `game/LegendOfAoqi`              | LegendOfAoqi              | 奥奇传说                                              |
